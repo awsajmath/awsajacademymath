@@ -25,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 13 counters on two ten frames.",
+   "example": "Put 13 counters on two ten frames: 10 and 3.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -38,14 +38,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "50 straws per student (550 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Is that 200 straws? No.",
+   "example": "Bundle the 10 loose straws.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -55,7 +55,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 16)",
-    "... 13 more"
+    "... 14 more"
    ]
   },
   {
@@ -68,8 +68,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.",
+   "example": "Put a counter on 97 on your desk number track, 97 to 102.",
    "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 15)",
+    "Exit 1",
+    "You Do (slide 27)",
     "Support line (Student sheet note)"
    ]
   },
@@ -83,8 +87,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.",
+   "example": "Use a printed 120 chart.",
    "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 24)",
+    "You Do (slide 30)",
     "Support line (Student sheet note)"
    ]
   },
@@ -98,14 +105,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 103 to 107 and 113 to 117 in 2 rows.",
+   "example": "Put digit cards under the hundred, tens and ones.",
    "sources": [
-    "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 21)",
-    "You Do (slide 24)",
-    "You Do (slide 28)",
-    "You Do (slide 30)"
+    "You Do (slide 28)"
    ]
   },
   {

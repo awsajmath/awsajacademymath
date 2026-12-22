@@ -7,6 +7,7 @@
   "base10_rods",
   "base10_units",
   "cubes",
+  "straws",
   "hundred_chart",
   "digit_cards",
   "word_cards",
@@ -24,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 9 rods and 1 cubes.",
+   "example": "Build 83: 8 rods and 3 cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
@@ -34,7 +35,7 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 15 more"
+    "... 13 more"
    ]
   },
   {
@@ -57,22 +58,21 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 11 more"
+    "... 10 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out 48 cubes in rows of 10.",
+   "example": "Count the cubes.",
    "sources": [
-    "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -80,7 +80,24 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 10 more"
+    "2 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Build 29: 2 bundles of 10 sticks and 9 sticks.",
+   "sources": [
+    "We Do (slide 15)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -126,17 +143,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Copy it from the word card.",
+   "example": "Find the word card for 9.",
    "sources": [
+    "Check 5",
     "Check 6",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "1 · ★",
-    "... 6 more"
+    "... 5 more"
    ]
   },
   {
@@ -152,7 +169,8 @@
    "example": "Put 15 counters on 2 ten frames.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 2"
+    "Warm-up 2",
+    "Check 5"
    ]
   },
   {
@@ -168,7 +186,8 @@
    "example": "Put 15 counters on 2 ten frames.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 2"
+    "Warm-up 2",
+    "Check 5"
    ]
   }
  ],

@@ -5,10 +5,11 @@
  "class_size": 10,
  "manipulatives": [
   "fraction_pieces",
-  "paper_to_fold",
   "counters",
   "cubes",
-  "coins_notes"
+  "paper_to_fold",
+  "coins_notes",
+  "clock"
  ],
  "materials": [
   {
@@ -21,40 +22,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper strip into 11 equal parts (or use 11 fraction bar pieces of 1 eleventh).",
+   "example": "Fraction bars and paper strips on the tables.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "Exit 1",
-    "You Do (slide 20)",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "... 2 more"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a strip into 7 parts. Color 3, then 2 more.",
-   "sources": [
-    "Check 5",
-    "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "... 9 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -75,17 +45,33 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 6 towers of 5 cubes. Count in 5s.",
+   "example": "Make a tower of 9 cubes and a tower of 3 cubes.",
    "sources": [
     "Warm-up 1",
     "Check 6"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper strip into 6 equal parts.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -98,9 +84,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay 3 coins of 25 dh. Count on: 25, 50, 75.",
+   "example": "Lay out 3 play coins of 25 dh.",
    "sources": [
     "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Use a play clock.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

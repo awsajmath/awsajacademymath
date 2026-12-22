@@ -208,10 +208,15 @@ def scan_problem(lines, found, where):
                     continue
                 if iid == 'coins_notes' and re.search(r'\bnote (?:it|the|down|that)|\bnotes? (?:the|it)\b', low):
                     continue
+                # 'a 100 counter', 'the 700 counters': the number is the value printed on it, not how many
+                value = iid == 'counters' and re.search(r'(?:^|[^\d,.])(?:\d[1-9]?0|0\.\d+|\d00|\d,000) $' if m.group(0).lower() == 'counter'
+                                                        else r'(?:^|[^\d,.])(?:0\.\d+|\d00|\d,000) $', line[:m.start()])
+                if value:
+                    use = 'pv_counters'
                 if any(a <= m.start() < b for a, b in spans):
                     continue
                 spans.append((m.start(), m.end()))
-                n = count_before(line, m.start())
+                n = None if value else count_before(line, m.start())
                 per = re.match(r'\s*\((?:about )?(\d+) per (?:student|child|pair)', line[m.end():])
                 if per:
                     n = int(per.group(1))

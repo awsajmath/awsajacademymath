@@ -4,27 +4,61 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "base10_rods",
+  "base10_units",
   "cubes",
   "part_whole_mat",
-  "objects",
+  "word_cards",
   "counters",
-  "base10_rods",
   "ten_frames",
   "plates",
   "ruler"
  ],
  "materials": [
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a cube train of 20 cubes on top.",
+   "example": "Lay 4 ten rods: 40.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 12)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Under them, lay 1 rod and 6 cubes: 16.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a cube train of 12 cubes on top.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -53,25 +87,18 @@
    ]
   },
   {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
    "used_in": "lesson",
-   "example": "Use a real house or a toy house if you have one.",
+   "example": "Take the printed tree picture and the 4 word cards.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 13)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "4 · ★★★",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "We Do (slide 10)"
    ]
   },
   {
@@ -88,21 +115,6 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay 4 ten rods: 40.",
-   "sources": [
-    "Warm-up 3"
    ]
   },
   {

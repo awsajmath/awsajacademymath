@@ -6,12 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "cubes",
   "number_line",
   "mult_chart",
   "plates",
   "base10_rods",
-  "base10_units",
-  "cubes"
+  "base10_units"
  ],
  "materials": [
   {
@@ -32,14 +32,14 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 34 counters.",
+   "example": "Count out 29 counters. They are the dates.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -49,7 +49,24 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 17 more"
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Break them into towers of 4 cubes.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 17)",
+    "3 · ★★★"
    ]
   },
   {
@@ -102,7 +119,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 15 more"
+    "... 13 more"
    ]
   },
   {
@@ -135,21 +152,6 @@
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make towers of 3 cubes: 3, 6, 9 ... 24.",
-   "sources": [
-    "Check 7"
    ]
   }
  ],

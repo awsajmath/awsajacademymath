@@ -7,31 +7,30 @@
   "counters",
   "grid_paper",
   "straws",
-  "plates",
   "coins_notes"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 72 counters.",
+   "example": "Put a counter on 0 on a grid mat.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
+    "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 13)",
     "You Do (slide 15)",
-    "... 11 more"
+    "You Do (slide 16)",
+    "... 10 more"
    ]
   },
   {
@@ -44,7 +43,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut out the shape from grid paper.",
+   "example": "Cut out a 3 by 2 rectangle from grid paper.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 12)",
@@ -66,21 +65,6 @@
    "example": "Lay all 4 straws in a line and measure: 16 cm.",
    "sources": [
     "Warm-up 3"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "8 plates per student (88 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 8,
-   "class_total": 88,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Share them into 8 cups.",
-   "sources": [
-    "Warm-up 2"
    ]
   },
   {

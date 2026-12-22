@@ -25,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 hundreds counters and 1 dh on a H T O chart.",
+   "example": "Put 3 hundreds counters on an H T O chart: QR 3 is 300 dh.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 11)",
@@ -52,12 +52,13 @@
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 18)",
-    "2 · ★",
-    "5 · ★★",
-    "Exit 2"
+    "... 9 more"
    ]
   },
   {
@@ -101,24 +102,24 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out the 8 coins.",
+   "example": "Put 50 dh coins together until they make QR 1.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "You Do (slide 16)",
     "You Do (slide 17)",
-    "... 8 more"
+    "3 · ★",
+    "4 · ★★",
+    "You Do (slide 24)",
+    "... 1 more"
    ]
   },
   {
@@ -146,7 +147,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 5 tens rods. Add rods until you have 10 rods.",
+   "example": "Add rods until you have 10 rods.",
    "sources": [
     "Warm-up 1",
     "Check 5"

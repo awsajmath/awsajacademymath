@@ -10,7 +10,6 @@
   "cubes",
   "number_line",
   "hundred_chart",
-  "plates",
   "digit_cards",
   "straws",
   "ten_frames"
@@ -42,7 +41,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 90 and 89: 9 rods and 8 rods. 90 is greater.",
+   "example": "Build 90 and 89 with rods and cubes.",
    "sources": [
     "Warm-up 2",
     "Check 5",
@@ -52,7 +51,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "... 17 more"
    ]
   },
   {
@@ -65,7 +64,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 34 and 36 with base 10: rods are tens, cubes are ones.",
+   "example": "Build 75 and 68 with rods and cubes.",
    "sources": [
     "Warm-up 2",
     "Check 5",
@@ -75,7 +74,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 14 more"
+    "... 16 more"
    ]
   },
   {
@@ -91,6 +90,8 @@
    "example": "Build a tower of 8 cubes and a tower of 3.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
     "Check 7",
     "You Do (slide 19)",
     "5 · ★★"
@@ -121,24 +122,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Shade 48 and 61 on a hundred square.",
+   "example": "Shade 48 and 61 on a hundred chart.",
    "sources": [
     "You Do (slide 25)"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "lesson",
-   "example": "Put the ones greater than 45 in a hoop: 54 and 47.",
-   "sources": [
-    "You Do (slide 23)"
    ]
   },
   {
@@ -151,7 +137,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give digit cards 2 and 6.",
+   "example": "Make a number with digit cards 2 and 6.",
    "sources": [
     "You Do (slide 24)"
    ]

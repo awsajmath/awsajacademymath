@@ -23,7 +23,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Fill 4 cups: full, half, full, empty.",
+   "example": "Fill 4 clear cups like A, B, C and D on the slide.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -92,14 +92,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add cubes until it is level.",
+   "example": "Say: the pear is 4 cubes.",
    "sources": [
     "Warm-up 2"
    ]
@@ -129,7 +129,7 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "warm-up or check only",
-   "example": "Put a fruit on a balance.",
+   "example": "Build a tower of cubes like the one on the balance.",
    "sources": [
     "Warm-up 2"
    ]

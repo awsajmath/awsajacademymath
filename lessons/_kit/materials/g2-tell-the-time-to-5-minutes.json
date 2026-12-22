@@ -25,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Turn the minute hand on a clock once all the way round.",
+   "example": "Turn the minute hand on a clock once all the way around.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -65,7 +65,8 @@
    "used_in": "warm-up or check only",
    "example": "Share 18 counters onto 2 plates, 1 at a time.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 4",
+    "Check 6"
    ]
   },
   {
@@ -78,7 +79,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 34 and 25 with rods and cubes.",
+   "example": "Make 34: 3 rods and 4 cubes.",
    "sources": [
     "Warm-up 3"
    ]
@@ -86,14 +87,14 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 34 and 25 with rods and cubes.",
+   "example": "Make 25: 2 rods and 5 cubes.",
    "sources": [
     "Warm-up 3"
    ]
@@ -101,17 +102,16 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 8 towers of 5 cubes.",
+   "example": "Push the cubes together: 9 ones. 59.",
    "sources": [
-    "Warm-up 1",
-    "Check 6"
+    "Warm-up 3"
    ]
   },
   {

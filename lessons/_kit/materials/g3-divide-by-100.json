@@ -7,34 +7,33 @@
   "pv_counters",
   "counters",
   "base10_flats",
-  "pv_chart",
   "coins_notes",
   "base10_rods",
-  "cubes",
-  "straws"
+  "straws",
+  "pv_chart"
  ],
  "materials": [
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "? ÷ 100 = 52: the number has 52 hundreds. Build 52 hundred counters: 5,200.",
+   "example": "Put 1 thousand counter on a place value chart.",
    "sources": [
+    "Warm-up 2",
+    "Check 5",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "... 8 more"
+    "... 15 more"
    ]
   },
   {
@@ -50,56 +49,37 @@
    "example": "Take 12 counters. Make 3 rows of 4.",
    "sources": [
     "Warm-up 3",
-    "We Do (slide 13)",
-    "You Do (slide 17)",
-    "4 · ★★",
-    "You Do (slide 21)"
+    "You Do (slide 23)"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "10 flats per student (110 for the class with the teacher set)",
+   "amount": "8 flats per student (88 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 8,
+   "class_total": 88,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count 10 hundred flats.",
+   "example": "Build 800 with hundred flats.",
    "sources": [
-    "Check 5",
     "Check 6",
     "Check 7",
     "Exit 2"
    ]
   },
   {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Place value counters (100 and 1,000), a Th | H | T | O chart, base 10.",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "15 coins and notes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange each pile for a QR 1 note: 6 notes.",
+   "example": "Put out 12 coins of 50 dh.",
    "sources": [
     "We Do (slide 12)"
    ]
@@ -114,24 +94,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange each flat for 10 ten rods: 30 tens.",
+   "example": "Exchange each flat for 10 ten rods.",
    "sources": [
     "Check 6"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Stack them: the same as 1 thousand cube.",
-   "sources": [
-    "Check 5"
    ]
   },
   {
@@ -147,6 +112,22 @@
    "example": "Make a pentagon with 5 straws.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 1 thousand counter on a place value chart.",
+   "sources": [
+    "Check 5",
+    "Support line (Student sheet note)"
    ]
   }
  ],

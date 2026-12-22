@@ -5,30 +5,31 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "ruler"
+  "ruler",
+  "cubes"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 rows of 6 counters.",
+   "example": "Put 3 counters on the ruler line.",
    "sources": [
-    "Warm-up 1",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 17 more"
+    "... 23 more"
    ]
   },
   {
@@ -41,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a ruler across the bottom of a grid: the x-axis.",
+   "example": "Lay a ruler across the bottom of a grid.",
    "sources": [
     "Check 5",
     "I Do (slide 10)",
@@ -51,7 +52,22 @@
     "You Do (slide 22)",
     "5 · ★★",
     "7 · ★★★",
-    "... 2 more"
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 cube sticks of 6 cubes.",
+   "sources": [
+    "Warm-up 1"
    ]
   }
  ],
@@ -60,6 +76,11 @@
    "item": "Student sheet",
    "file": "lessons/g3-plot-coordinates/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-plot-coordinates/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -81,5 +102,5 @@
   }
  ],
  "support_line": "Grids with colored axes, rulers, a sharp pencil.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

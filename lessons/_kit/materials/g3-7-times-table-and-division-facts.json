@@ -12,7 +12,6 @@
   "number_track",
   "mult_chart",
   "plates",
-  "base10_flats",
   "straws"
  ],
  "materials": [
@@ -45,13 +44,13 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "Check 5",
     "Check 6",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 14 more"
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 6 more"
    ]
   },
   {
@@ -64,8 +63,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 28 ten rods into 7 groups: 4 tens = 40.",
+   "example": "Share the 28 rods into 7 groups.",
    "sources": [
+    "Warm-up 4",
     "Check 7",
     "I Do (slide 9)",
     "You Do (slide 22)"
@@ -74,15 +74,16 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 28 with 2 ten rods and 8 cubes.",
+   "example": "Make 63 and 28 with rods and cubes.",
    "sources": [
+    "Warm-up 4",
     "Check 7",
     "I Do (slide 9)",
     "You Do (slide 22)"
@@ -98,9 +99,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 × 3 with 3 groups of 7 cubes: 21.",
+   "example": "Make 9 cube sticks of 7 for the packs of pencils.",
    "sources": [
-    "I Do (slide 9)"
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "3 · ★★★",
+    "Exit 2",
+    "... 1 more"
    ]
   },
   {
@@ -113,8 +122,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, a multiplication chart, a 7s number track, place value counters for × 10.",
+   "example": "Jump it along a printed number track in 7s to 63.",
    "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },
@@ -146,29 +157,11 @@
    "example": "Make 11 cups. Put 33 counters in them equally: 3 in each.",
    "sources": [
     "Check 6",
-    "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "2 · ★★",
     "Exit 2",
     "You Do (slide 20)",
     "You Do (slide 21)",
-    "... 2 more"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange each piece for one 10 times bigger: 2 flats and 8 rods: 280.",
-   "sources": [
-    "Check 7"
+    "You Do (slide 24)"
    ]
   },
   {

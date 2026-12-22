@@ -4,6 +4,7 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "base10_units",
   "cubes",
   "word_cards",
   "shapes_3d",
@@ -11,31 +12,47 @@
   "stickers",
   "counters",
   "base10_rods",
-  "base10_units",
   "shapes_2d"
  ],
  "materials": [
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 4 towers of 5 cubes.",
+   "example": "Make 45 and 38 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 16)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Join the cubes: 13 cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
+    "Warm-up 4",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
+    "We Do (slide 10)",
     "We Do (slide 13)",
-    "You Do (slide 16)",
-    "3 · ★★★",
-    "... 2 more"
+    "... 6 more"
    ]
   },
   {
@@ -48,13 +65,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Match it to its word card.",
+   "example": "Match each solid to its word card.",
    "sources": [
     "We Do (slide 10)",
     "You Do (slide 14)",
-    "1 · ★",
-    "You Do (slide 21)",
-    "You Do (slide 25)"
+    "1 · ★"
    ]
   },
   {
@@ -67,8 +82,9 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Hold each real solid.",
+   "example": "Find the one that is solid.",
    "sources": [
+    "Check 5",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
@@ -76,8 +92,7 @@
     "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
-    "Exit 1",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {
@@ -108,13 +123,14 @@
    "example": "Put a sticker on each face as you count.",
    "sources": [
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
     "Exit 1",
     "You Do (slide 19)",
-    "Support line (Student sheet note)"
+    "... 1 more"
    ]
   },
   {
@@ -135,29 +151,14 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Join the cubes: 13. Exchange 10 cubes for 1 rod.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Join the cubes: 13. Exchange 10 cubes for 1 rod.",
+   "example": "Count: 8 rods and 3 cubes is 83.",
    "sources": [
     "Warm-up 4"
    ]

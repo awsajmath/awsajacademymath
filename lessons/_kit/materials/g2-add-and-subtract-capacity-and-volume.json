@@ -58,8 +58,7 @@
    "used_in": "lesson",
    "example": "Pour out 310 mL into a cup.",
    "sources": [
-    "I Do (slide 10)",
-    "We Do (slide 13)"
+    "I Do (slide 10)"
    ]
   },
   {
@@ -72,7 +71,7 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Liters: take 2 of 5 bottles: 3 L.",
+   "example": "Put out 5 liter bottles and a jug with 800 mL.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -110,7 +109,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 3 hundred flats, then 6 more.",
+   "example": "Put out 3 hundred flats.",
    "sources": [
     "Check 7"
    ]

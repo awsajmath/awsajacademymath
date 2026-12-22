@@ -4,57 +4,34 @@
  "grade": "K",
  "class_size": 10,
  "manipulatives": [
-  "counters",
   "cubes",
   "number_track",
   "digit_cards",
+  "counters",
   "ten_frames"
  ],
  "materials": [
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 9 counters on a ten frame. Add 1: the frame is full, 10.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 3",
-    "Warm-up 4",
-    "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 14)",
-    "... 6 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build a tower taller than 3 and shorter than 6: 4 or 5 cubes.",
+   "example": "Build towers of 4 and 7 cubes.",
    "sources": [
     "Warm-up 2",
     "Check 5",
     "Check 6",
+    "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "Exit 1",
-    "You Do (slide 19)",
-    "... 7 more"
+    "... 17 more"
    ]
   },
   {
@@ -88,6 +65,25 @@
    ]
   },
   {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters on a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "ten_frames",
    "item": "Ten frames",
    "amount": "1 frame per student (11 for the class with the teacher set)",
@@ -97,7 +93,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 9 counters on a ten frame. Add 1: the frame is full, 10.",
+   "example": "Put 9 counters on a ten frame.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"

@@ -22,17 +22,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 counters on a ten frame.",
+   "example": "Put 9 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
     "Check 6",
-    "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 12 more"
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 13 more"
    ]
   },
   {
@@ -85,13 +85,10 @@
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Put 7 real bears (or counters) in a line.",
+   "example": "Put out 1 counter for each bear on the slide.",
    "sources": [
-    "We Do (slide 14)",
     "You Do (slide 16)",
-    "2 · ★",
-    "You Do (slide 23)",
-    "You Do (slide 25)"
+    "2 · ★"
    ]
   },
   {

@@ -34,20 +34,20 @@
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 13 more"
+    "... 14 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use 6 red, 5 blue and 4 green cubes.",
+   "example": "Count on the 5 green cubes.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 13)",
@@ -72,9 +72,9 @@
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 11)",
-    "Exit 2",
-    "You Do (slide 22)",
-    "... 1 more"
+    "You Do (slide 16)",
+    "2 · ★★",
+    "... 4 more"
    ]
   },
   {
@@ -102,9 +102,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use 3 number cards: 5, 9, 1.",
+   "example": "Lay out the 4 number cards: 9, 1, 5 and 4.",
    "sources": [
-    "I Do (slide 9)"
+    "You Do (slide 24)"
    ]
   },
   {

@@ -8,9 +8,9 @@
   "plates",
   "word_cards",
   "shapes_2d",
+  "tiles",
   "objects",
-  "counters",
-  "tiles"
+  "counters"
  ],
  "materials": [
   {
@@ -23,8 +23,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up 3 blue cubes and 1 red cube.",
+   "example": "Make a line of 2 cubes and a line of 5 cubes.",
    "sources": [
+    "Warm-up 3",
     "Warm-up 4",
     "Check 5",
     "Check 7",
@@ -32,8 +33,7 @@
     "You Do (slide 20)",
     "You Do (slide 21)",
     "You Do (slide 22)",
-    "You Do (slide 26)",
-    "... 1 more"
+    "... 2 more"
    ]
   },
   {
@@ -69,8 +69,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put toy dogs and cats (or picture cards) in 2 hoops.",
+   "example": "Put out a picture card for each thing on the slide.",
    "sources": [
+    "Check 6",
     "You Do (slide 16)",
     "2 · ★"
    ]
@@ -92,23 +93,35 @@
    ]
   },
   {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold a triangle, a square and a circle tile.",
+   "sources": [
+    "Warm-up 2",
+    "You Do (slide 25)"
+   ]
+  },
+  {
    "id": "objects",
    "item": "Small toys or objects to count and sort",
-   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Put 3 toy cars and 4 balls, mixed.",
+   "example": "Give real buttons like the ones on the slide. Put them in the same 2 groups.",
    "sources": [
-    "We Do (slide 11)",
     "We Do (slide 14)",
-    "You Do (slide 16)",
-    "2 · ★",
     "You Do (slide 19)",
-    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -124,23 +137,7 @@
    "used_in": "warm-up or check only",
    "example": "Put 4 counters in a line.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 3"
-   ]
-  },
-  {
-   "id": "tiles",
-   "item": "Square tiles",
-   "amount": "12 tiles per student (132 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 12,
-   "class_total": 132,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Hold a triangle, a square and a circle tile.",
-   "sources": [
-    "Warm-up 2"
+    "Warm-up 1"
    ]
   }
  ],

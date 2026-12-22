@@ -9,7 +9,7 @@
   "base10_units",
   "cubes",
   "ten_frames",
-  "bead_string"
+  "plates"
  ],
  "materials": [
   {
@@ -45,97 +45,93 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 ten rods in a line: 50.",
+   "example": "Show 5 ten rods.",
    "sources": [
     "Warm-up 3",
+    "Check 6",
     "Check 7",
     "We Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "You Do (slide 14)",
     "3 · ★★",
-    "Exit 1",
-    "... 4 more"
+    "... 5 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put a bag of 10 cubes (or a ten rod) on each box you say.",
-   "sources": [
-    "Warm-up 3",
-    "We Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 14)",
-    "3 · ★★",
-    "Exit 1",
-    "You Do (slide 18)",
-    "... 2 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "40 cubes per student (440 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Line up 40 cubes next to 50: 50 is more. Yes, enough.",
-   "sources": [
-    "Warm-up 3",
-    "Warm-up 4",
-    "Check 7",
-    "You Do (slide 19)",
-    "You Do (slide 20)"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "5 frames per student (55 for the class with the teacher set)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
    "per": "student",
    "per_amount": 5,
    "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Show 5 full ten frames: fif-TY, 50.",
+   "example": "Show 3 ten rods and 8 cubes: 38.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "We Do (slide 11)",
+    "You Do (slide 19)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a row of 6 cubes and a row of 9.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4",
+    "I Do (slide 8)",
+    "You Do (slide 20)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "3 frames per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill 3 ten frames with counters.",
    "sources": [
     "Check 5",
-    "Check 6",
     "You Do (slide 12)",
     "You Do (slide 13)",
     "1 · ★",
     "2 · ★",
     "You Do (slide 17)",
     "You Do (slide 23)",
-    "... 1 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "bead_string",
-   "item": "Bead string or rekenrek",
-   "amount": "1 string per student (11 for the class with the teacher set)",
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "real",
-   "print_instead": "bead strip card with a paper clip marker",
+   "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Use a real bead string of 50 in color blocks of 10.",
+   "example": "Fill a real ten frame with counters for each tray.",
    "sources": [
-    "I Do (slide 8)"
+    "You Do (slide 12)",
+    "1 · ★"
    ]
   }
  ],

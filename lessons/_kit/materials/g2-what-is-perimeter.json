@@ -5,16 +5,15 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "cubes",
   "straws",
   "word_cards",
   "ruler",
   "string",
   "tiles",
   "grid_paper",
-  "objects",
   "base10_rods",
   "base10_units",
-  "cubes",
   "ten_frames"
  ],
  "materials": [
@@ -28,17 +27,34 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters in a ten frame and 6 in another.",
+   "example": "Put 6 counters in a ten frame.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
     "Check 5",
+    "I Do (slide 8)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "You Do (slide 19)",
     "You Do (slide 21)",
-    "You Do (slide 22)",
-    "... 1 more"
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 4 cube sticks: 6, 4, 6 and 4 cubes.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 16)",
+    "3 · ★★★"
    ]
   },
   {
@@ -87,8 +103,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "String, rulers, squared paper, shape cards (open and closed).",
+   "example": "Measure the line with a ruler.",
    "sources": [
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "2 · ★★",
+    "Exit 1",
     "Support line (Student sheet note)"
    ]
   },
@@ -102,7 +123,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make shape A and shape B with string on the table.",
+   "example": "Make a closed square with string.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 13)",
@@ -148,21 +169,6 @@
    ]
   },
   {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Walk a toy car around each one.",
-   "sources": [
-    "I Do (slide 8)"
-   ]
-  },
-  {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
    "amount": "10 rods per student (110 for the class with the teacher set)",
@@ -172,7 +178,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 82 with rods and cubes.",
+   "example": "Build 82 with 8 rods and 2 cubes.",
    "sources": [
     "Warm-up 2",
     "Warm-up 4"
@@ -188,24 +194,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 82 with rods and cubes.",
+   "example": "Build 82 with 8 rods and 2 cubes.",
    "sources": [
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put a cube on each side. Count the cubes: 5.",
-   "sources": [
-    "Check 7"
    ]
   },
   {
@@ -218,7 +209,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 6 counters in a ten frame and 6 in another.",
+   "example": "Put 6 counters in a ten frame.",
    "sources": [
     "Check 5"
    ]

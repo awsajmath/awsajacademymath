@@ -27,10 +27,14 @@
    "example": "Put 10 counters on a ten frame, 1 at a time.",
    "sources": [
     "Warm-up 1",
+    "Check 6",
     "Check 7",
-    "We Do (slide 14)",
-    "You Do (slide 23)",
-    "Support line (Student sheet note)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 20 more"
    ]
   },
   {
@@ -43,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk along a floor number line from 0.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 10.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -81,7 +85,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give 4 stickers (or counters). Give 2 away.",
+   "example": "Put 4 counters. They are Saad's stickers.",
    "sources": [
     "We Do (slide 14)",
     "You Do (slide 23)"
@@ -90,14 +94,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 1 more cube off: 5.",
+   "example": "Make a tower of 8 cubes.",
    "sources": [
     "Check 5"
    ]
@@ -114,6 +118,7 @@
    "used_in": "warm-up or check only",
    "example": "Lay 3 bundles of 10 straws in a line.",
    "sources": [
+    "Warm-up 3",
     "Warm-up 4"
    ]
   },
@@ -142,7 +147,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Take 2 into a cup. Count the rest: 5.",
+   "example": "Take 2 into a cup.",
    "sources": [
     "Check 7"
    ]

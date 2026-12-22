@@ -7,12 +7,12 @@
   "cubes",
   "number_line",
   "paper_to_fold",
-  "coins_notes",
   "ruler",
   "string",
   "balance",
-  "stickers",
-  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
@@ -26,7 +26,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make the line plot with cubes on a floor line.",
+   "example": "Make the line plot with cubes on your desk number line.",
    "sources": [
     "Check 6",
     "I Do (slide 9)",
@@ -49,13 +49,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line with tape. Write the scale under it.",
+   "example": "Make the line plot with cubes on your desk number line.",
    "sources": [
+    "Check 6",
     "I Do (slide 9)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "Exit 1",
-    "You Do (slide 21)",
-    "You Do (slide 22)"
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 5 more"
    ]
   },
   {
@@ -76,22 +80,6 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 2 to 3. Put sticky notes at 2 and 3.",
-   "sources": [
-    "You Do (slide 18)",
-    "4 · ★★★"
-   ]
-  },
-  {
    "id": "ruler",
    "item": "Ruler (cm)",
    "amount": "1 ruler per student (11 for the class with the teacher set)",
@@ -101,7 +89,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay the crayon on a ruler. Put one end on 0.",
+   "example": "Put 0 on the ruler at one end of the crayon.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -124,7 +112,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay the ribbon on a ruler. Put one end on 0.",
+   "example": "Take the printed ribbon picture.",
    "sources": [
     "You Do (slide 16)",
     "2 · ★"
@@ -152,34 +140,48 @@
    ]
   },
   {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 2 to 3. Put sticky notes at 2 and 3.",
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
    "sources": [
-    "You Do (slide 18)",
-    "4 · ★★★"
+    "Warm-up 3"
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 6 rows of 8 counters.",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 3"
    ]
   },
   {

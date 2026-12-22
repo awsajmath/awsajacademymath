@@ -32,7 +32,7 @@
     "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 14)",
-    "... 8 more"
+    "... 13 more"
    ]
   },
   {
@@ -55,7 +55,7 @@
     "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 14)",
-    "... 5 more"
+    "... 9 more"
    ]
   },
   {
@@ -73,7 +73,10 @@
     "Check 5",
     "We Do (slide 12)",
     "You Do (slide 15)",
-    "3 · ★★"
+    "3 · ★★",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -133,6 +136,11 @@
    "item": "No-pencil cards",
    "file": "lessons/pk-find-a-balance/cards.pdf",
    "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-find-a-balance/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -150,5 +158,5 @@
   }
  ],
  "support_line": "Real cubes to count beside the picture.",
- "problems_scanned": 26
+ "problems_scanned": 31
 }

@@ -9,6 +9,7 @@
   "fraction_pieces",
   "base10_rods",
   "base10_units",
+  "cubes",
   "paper_to_fold",
   "coins_notes"
  ],
@@ -23,11 +24,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 20 counters. Make groups of 10: 2.",
+   "example": "Count 20 counters in groups of 10.",
    "sources": [
     "Warm-up 4",
-    "You Do (slide 21)",
-    "You Do (slide 24)"
+    "I Do (slide 8)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 9 more"
    ]
   },
   {
@@ -40,8 +47,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fraction strips and a 0 to 3 number line.",
+   "example": "Move a counter 5 jumps of 1 fourth on your desk number line.",
    "sources": [
+    "I Do (slide 10)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -55,8 +64,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fraction strips and a 0 to 3 number line.",
+   "example": "Shade that many parts on printed fraction strips.",
    "sources": [
+    "We Do (slide 14)",
+    "Exit 2",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -70,7 +82,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 57 and 26 with rods and cubes.",
+   "example": "Count: 8 rods and 3 cubes, 83.",
    "sources": [
     "Warm-up 1"
    ]
@@ -91,6 +103,21 @@
    ]
   },
   {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put the cubes together: 13.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
    "amount": "3 pieces per student (33 for the class with the teacher set)",
@@ -100,22 +127,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fold a paper strip into 3 equal parts.",
+   "example": "Fold a paper strip into thirds.",
    "sources": [
-    "Check 5"
+    "Check 5",
+    "Check 6",
+    "Check 7"
    ]
   },
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a QR 1 note next to 2 coins of 50 dh.",
+   "example": "Put a QR 1 bill next to 2 coins of 50 dh.",
    "sources": [
     "Warm-up 2"
    ]

@@ -7,12 +7,12 @@
   "cubes",
   "part_whole_mat",
   "fraction_pieces",
+  "paper_to_fold",
   "containers",
   "counters",
   "base10_flats",
   "base10_units",
   "plates",
-  "paper_to_fold",
   "coins_notes"
  ],
  "materials": [
@@ -29,14 +29,14 @@
    "example": "Line up 28 cubes: the whole class.",
    "sources": [
     "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "... 12 more"
+    "... 14 more"
    ]
   },
   {
@@ -61,6 +61,21 @@
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fraction bars, paper strips, part-whole mats.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
@@ -143,22 +158,6 @@
    "example": "Put 5 counters on each of 4 plates.",
    "sources": [
     "Warm-up 1"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold one strip into 3 and one into 5.",
-   "sources": [
-    "Warm-up 4",
-    "Support line (Student sheet note)"
    ]
   },
   {
