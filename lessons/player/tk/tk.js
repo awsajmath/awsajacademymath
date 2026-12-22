@@ -710,6 +710,10 @@
     const out = []; String(t || '').replace(/(\d+\s+\d+\/\d+|\d+\/\d+|\d[\d,]*(?:\.\d+)?|\.\d+)/g, m => { const v = parseNum(m.replace(/\s+/, ' ')); if (Number.isFinite(v)) out.push(v); return m; });
     return out;
   }
+  // the printed answer with its working ("6 × 2 = 12; 5 × 1 = 5; 12 + 5 = 17"): never shown, a plan reads the order of its steps from it
+  function probWork(el) {
+    el = el || probEl(); return el ? [...el.querySelectorAll(ANSQ)].map(x => textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim() : '';
+  }
   function answersOf(rec, cfg) {
     const a = [];
     if (rec && rec.answer != null) (Array.isArray(rec.answer) ? rec.answer : [rec.answer]).forEach(x => a.push(...numsIn(String(x))));
@@ -729,8 +733,10 @@
   const near = (a, b) => Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(a));
   function prepare(key, cfg, rec) {
     const def = DEFS[key]; if (!def || !def.hideAnswer) return cfg;
-    const ans = answersOf(rec, cfg), giv = givensOf(rec);
+    let ans = answersOf(rec, cfg); const giv = givensOf(rec);
     if (!ans.length) return cfg;
+    // "50 cm (3 m = 300 cm; 300 ÷ 6 = 50)": the working in brackets is not the answer, its numbers stay in the set-up
+    if (!(rec && rec.answer != null)) { const w = probWork(), out = numsIn(w.replace(/\([^()]*=[^()]*\)/g, ' ')); if (/\([^()]*=/.test(w) && out.length) ans = out; }
     // A.hit(v): v is the problem's answer and not a number the problem gives
     const A = { vals: ans, gives: giv, hit: v => { const x = typeof v === 'number' ? v : parseNum(v); return Number.isFinite(x) && ans.some(a => near(a, x)) && !giv.some(g => near(g, x)); } };
     try { return def.hideAnswer(norm(cfg), A) || cfg; } catch (e) { return cfg; }
@@ -881,9 +887,7 @@
     // exA: a missing FIRST number ("? × 2 = 14", "□ + 5 = 9"); kept apart from ex so the tools that read ex stay as they are
     const ma = String(words).replace(/[□_]+/g, ' ? ').match(/(?<![\d.,])\?\s*([+\-−–×÷x])\s*(\d[\d,]*(?:\.\d+)?)\s*=\s*(\d[\d,]*(?:\.\d+)?)(?![\d.,]\d|\s*[+\-−–×÷])/);
     const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
-    // the printed working ("6 × 2 = 12; 5 × 1 = 5; 12 + 5 = 17"): never shown, a plan reads the order of its steps from it
-    const an = el && [...el.querySelectorAll(ANSQ)].map(x => textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim();
-    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: an || '', gives: givensOf(rec), grade: grade() };
+    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: probWork(el), gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
     stopAnim(ctx);

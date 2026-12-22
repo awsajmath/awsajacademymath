@@ -421,7 +421,7 @@
     }
     /* ---- order and compare */
     const M = S.marks.filter(m => m.v != null).map(m => rnd(m.v)), wn = numsOf(W);
-    const cmp = /greater|smaller|less than|smallest|greatest|biggest|bigger|order|ascending|descending|compare|longest|shortest|longer|shorter|taller|heavier|coldest|warmest|hottest|colder|warmer|lightest|heaviest|cheapest|tallest|[<>]/i.test(W) || /^\s*[<>=]\s*$/.test(Q.ans) || /^(greater|less) than/i.test(Q.ans);
+    const cmp = /greater|smaller|less than|smallest|greatest|biggest|bigger|order|ascending|descending|compare|longest|shortest|longer|shorter|taller|heavier|coldest|warmest|hottest|colder|warmer|lightest|heaviest|cheapest|tallest|[<>]/i.test(W) || /^\s*(?:[\d,.]+\s*)?[<>=]\s*(?:[\d,.]+\s*)?$/.test(Q.ans) || /^(greater|less) than/i.test(Q.ans);
     if (cmp && !n0 && !S.marks.some(m => m.q) && !/\bdigit|worth|true|false|agree|correct|between|□\s*[+−×÷]|[+−×÷]\s*□/i.test(W)) {
       const uniq = l => l.filter((x, i) => l.findIndex(y => near(x, y)) === i), V = uniq(wn.length >= 2 && wn.length <= 6 && wn.every(v => fits([v])) && M.every(m => has(wn, m)) ? wn : M);
       const span = V.length > 1 ? Math.max(...V) - Math.min(...V) : 0;

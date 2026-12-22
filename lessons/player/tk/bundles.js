@@ -455,7 +455,9 @@
       if (c - b === d && [1, 2, 5, 10].includes(k)) { const sh = shift(c, k, d > 0, d > 0 ? 'more' : 'less'); if (sh) return sh; return null; }
     }
     // compare two numbers
-    if (/greater|smaller|bigger|larger|fewer|compare|[<>]|more than|less than/i.test(text)) {
+    // two numbers and a sign to write ("45 ○ 54", the printed answer is <)
+    const sign = /^\s*(?:\d+\s*)?[<>=]\s*(?:\d+)?\s*$/.test(P.work || '');
+    if (sign || /greater|smaller|bigger|larger|fewer|compare|[<>]|more than|less than/i.test(text)) {
       const sA = String(n0), C = new Set();
       (text.match(/\d+/g) || []).forEach(tk => {
         if (tk.length <= 2) C.add(+tk);

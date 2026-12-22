@@ -762,7 +762,10 @@
     fromProb(cfg, P) { return ARR.fitCfg(cfg, P); },
     // two 2-digit sides belong on the area model; a perimeter belongs on grid paper (walk round the edge)
     redirect(c, P) {
-      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P || !(r >= 1 && k >= 1)) return null;
+      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P) return null;
+      // "Is 29 a prime number?" with a hidden side (1 is in the printed answer)
+      const pm = !(r >= 1 && k >= 1) && (P.text || '').match(/is (\d+) (?:a )?prime/i); if (pm && +pm[1] <= 100 && [r, k].some(x => x === +pm[1])) return { k: 'factorpairs', n: +pm[1] };
+      if (!(r >= 1 && k >= 1)) return null;
       if (/\bperimeter\b/i.test(P.text || '') && !/\barea\b/i.test(P.text || '') && r <= 20 && k <= 30) return { k: 'grid', cols: Math.max(r, k), rows: Math.min(r, k) };
       // every factor of a number, or is it prime: the factor pairs are found in order there
       const fm = (P.text || '').match(/(?:all (?:the )?(?:factors?|factor pairs)|factor pairs?|factor bug|factor rainbow|^.{0,40}factors) (?:of|for) (\d+)(?!\d)(?! and)/i) || (P.text || '').match(/is (\d+) (?:a )?prime/i);

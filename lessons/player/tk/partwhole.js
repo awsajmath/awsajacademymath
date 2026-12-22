@@ -316,7 +316,7 @@
     if (/(which|circle|find|what|colou?r|point|ring|tick)\b[^.?!]{0,40}(?<!part[- ])\bwhole\b(?![- ]model)/i.test(t)) return 'which';
     // 952 ÷ 7 with 700 and 252, 14 × 6 with 10 and 4: the same thing is done to each part
     if (/[×÷]|\bdivided? by \d/.test(t)) return eachOf(D) ? 'eachop' : false;
-    if (D.n === 2 && D.ps[0] > 0 && D.ps[1] > 0 && /\bfacts?\b|\bsubtractions?\b|\binverse\b|check with|to check\b|check it\b|\bso \d+ − \d+/i.test(t)) return 'facts';
+    if (D.n === 2 && D.ps[0] > 0 && D.ps[1] > 0 && /\bfacts?\b|\bsubtractions?\b|\binverse\b|check with|to check\b|checks? it\b|\bso \d+ − \d+/i.test(t)) return 'facts';
     const pl2 = D.n === 2 && !D.ctr && D.ps.map(place), tens2 = pl2 && pl2.every(Boolean) && pl2[0][2] !== pl2[1][2];
     if (tens2 && /complete the part-whole|\bpartition|that makes \d/i.test(t)) return 'split';
     const a = (D.P.ans || []).filter(fin), inV = a.every(x => D.V.some(y => near(x, y)));

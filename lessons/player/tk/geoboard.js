@@ -349,7 +349,7 @@
       if (ans.length && !ans.every(x => x === k || x === 1)) return null;
       return { kind: 'line', dir, len: k, n: N, given: !!L };
     }
-    const perimQ = /\bperimeter\b|all the way around|distance around|\bwalks? (?:all )?(?:the way )?around\b|\bfence around\b|\bhow far\b[^.?]*\baround\b/i.test(t)
+    const perimQ = /\bperimeter\b|\badd (?:all )?the sides\b|all the way around|distance around|\bwalks? (?:all )?(?:the way )?around\b|\bfence around\b|\bhow far\b[^.?]*\baround\b/i.test(t)
     // a word question about perimeter ("Perimeter means: the distance around, or the space inside?") has no number to find
       && !/\bperimeter (?:means|is)\b\s*:|\bwhat does perimeter mean\b|,? or the\b[^.?]*\?/i.test(t);
     if (perimQ) {
@@ -389,7 +389,7 @@
       return { kind: 'angles', p: I.p, n, info: I, name: named[0] || null };
     }
     // name the shape
-    if (/\bname (?:of )?(?:the|this) (?:shape|triangle|quadrilateral|polygon)\b|\bname the (?:shape|triangle|quadrilateral|polygon)\b|\bbest name\b|\bwrite the name\b|\bwhat (?:shape|kind of shape|type of shape) is\b|\bname it\b/i.test(t) && !/\b2 ways\b|\btwo ways\b/i.test(t)) {
+    if (/\bname (?:of )?(?:the|this) (?:shape|triangle|quadrilateral|polygon)\b|\bname the (?:shape|triangle|quadrilateral|polygon)\b|\bbest name\b|\bwrite the name\b|\bwhat (?:shape|kind of shape|type of shape) is\b|\bname it\b/i.test(t) && !/\b2 ways\b|\btwo ways\b|\bcount the (?:sides|vertices|corners)\b/i.test(t)) {
       let nm = null;
       const aw = wordsOf(at), choices = wordsOf(t.slice(ask.length));
       if (aw.length) nm = aw[0];
