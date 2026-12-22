@@ -209,7 +209,7 @@
     const words = plainT(TK.textOf(c, false, true).replace(/_{2,}/g, ' □ ').replace(/[★]+/g, ' '));
     if (!words && !ans) return null;
     const An = numsOf(ans); if (/QR/.test(words) && /dh/.test(words) && An.length === 2 && An.every(v => Number.isInteger(v) && v >= 0) && An[1] < 100) An.push(An[0] * 100 + An[1]);
-    return { words, ans: plainT(ans), A: An, key };
+    return { words, ans: plainT(ans), A: An, key, el };
   }
   // the sums in a text: { v: [values, null = a box], s: [as written], op, r: given result, res: worked out, miss: index or -1, val: the unknown }
   function sums(text) {
