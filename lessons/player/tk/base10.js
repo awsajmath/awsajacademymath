@@ -219,10 +219,13 @@
     const n2 = most(s, 2), n3 = most(s, 3);
     if (!(rm.w > 40 && rm.h > 40)) return set({ fc: n2 <= 3 ? n2 : n2 <= 4 ? 2 : 3, tc: Math.min(n3, 3) });
     const k = f => { set(f); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); };
-    const can = s.colm && two(s) && s.op !== 'show';
+    // in a Guide-panel tab (or with the controls beside the mat) the written column goes in the empty space under the
+    // buttons (Tim, 21 Dec: "put it on the left side where there is extra room"), so the mat keeps its big blocks
+    const can = s.colm && two(s) && s.op !== 'show' && !sideW(ctx);
     let best = null;
     for (const wc of can ? [true, false] : [false]) for (const fc of ways(n2)) for (const tc of ways(n3)) {
-      // the written column stays unless it makes the blocks much smaller (0.92)
+      // the written column only when it does not make the blocks smaller at all (Tim, 21 Dec, 27 + 15: the big blocks
+      // filling the mat, controls beside it, look best)
       const f = { wc, fc, tc }, v = k(f) * (wc ? 1 / 0.92 : 1);
       if (!best || v > best.v + 1e-9) best = { f, v };
     }
@@ -256,6 +259,12 @@
     if (p) g += `<path class="b10-gl" d="${p}"/>`;
     g += `<path class="b10-o" d="${top}${sd}M${x} ${fy}h${fw}v${fh}h${-fw}Z"/>`;
     return `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${g}</g>`;
+  }
+  const sideW = ctx => !!(ctx.root && (ctx.root.classList.contains('wy-side') || (ctx.root.closest && ctx.root.closest('.appane-tool'))));
+  // the written column on its own, for the empty space under the buttons
+  function sideWritten(s, G, sel) {
+    const z = TS, cw = (G.E.length + 1) * CW + 40 * z, G2 = Object.assign({}, G, { colX: 0, colW: cw, matH: HEAD + 294 * z });
+    return `<svg viewBox="0 ${HEAD - 28 * z} ${cw} ${324 * z}" xmlns="${NS}" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Written">${written(s, G2, sel)}</svg>`;
   }
   function written(s, G, sel) {          // the column method beside the mat, filled in from the blocks
     const E = G.E, x0 = G.colX, z = TS, y0 = HEAD + 30 * z, cx = i => x0 + 20 * z + (i + 1) * CW + CW / 2, dn = done(s), dpAt = E.indexOf(0);
@@ -603,6 +612,14 @@
       const { s, v } = ctx; s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
+      let wb = ctx.root.querySelector(':scope > .b10-wside');
+      if (ctx.root.classList.contains('wy-side') && s.colm && two(s) && s.op !== 'show' && !(s.hv && s.half)) {
+        if (!wb) {
+          wb = document.createElement('div'); wb.className = 'b10-wside'; ctx.root.appendChild(wb);
+          wb.addEventListener('click', e => { const d = e.target.closest && e.target.closest('[data-dig]'); if (d) { const k = +d.dataset.dig; ctx.hl = ctx.hl === k ? null : k; ctx.draw(); } });
+        }
+        wb.innerHTML = sideWritten(s, R.G, ctx.hl != null ? ctx.hl : (ctx.sel || {}).e);
+      } else if (wb) wb.remove();
     },
     parts: '[data-p], [data-cell], [data-xch]',
     partLabel(ctx, el) {
