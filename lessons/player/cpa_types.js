@@ -21589,38 +21589,146 @@
     const m = new RegExp(`(?:^|[^a-z0-9])(${v.map(esc).join('|')})(?![a-z0-9])`).exec(ql);
     return m ? m.index : -1;
   }
+  // every step of a part gets a picture: a step with none keeps the picture of the step before it (or the next one, for a first step)
+  const gdFill = L => { L.forEach((x, i) => { if (!x.pic) { const p = L.slice(0, i).reverse().find(z => z.pic) || L.slice(i + 1).find(z => z.pic); if (p) x.pic = p.pic; } }); return L; };
+  const GD_COL = { red: ['#d62828', '#FDECEC'], blue: ['#1565C0', '#E8F0FB'], green: ['#2E7D32', '#E3F2E1'], yellow: ['#8A6500', '#FFE66B'], orange: ['#B85C00', '#FFD9AE'], pink: ['#B83280', '#FFD6E8'], purple: ['#6A1B9A', '#EBDCF5'],
+    white: ['#444', '#FFFFFF'], black: ['#222', '#B9BEC6'], brown: ['#6D4C41', '#E3D2C8'], gray: ['#5F6B7A', '#E2E6EB'], grey: ['#5F6B7A', '#E2E6EB'] };
+  const gdCol = nm => GD_COL[String(nm || '').toLowerCase().trim()] || null;
+  // counters in a block from (x, y), per in a line; pv: place value counters (tens first, then ones); r: the size
+  function tdtDots(x, y, n, o) {
+    const it = o.pv ? tdtPV(n) : Array(n).fill(-1), p = o.pv ? 25 : 19, per = o.per || 5; let s = '';
+    it.forEach((k, i) => { const cx = x + (i % per) * p + p / 2, cy = y + Math.floor(i / per) * p + p / 2; s += o.pv ? dvCtr(cx, cy, k, { r: 11 }) : `<circle cx="${cx}" cy="${cy}" r="8" fill="${o.col}" stroke="${INK}" stroke-width="1.4"/>`; });
+    return s;
+  }
+  const tdtPV = n => { const a = []; for (let k = 2; k >= 0; k--) for (let q = 0; q < Math.floor(n / 10 ** k) % 10; q++) a.push(k); return a; };
+  const TDT_CTR = ['#d62828', '#1565C0', '#2E7D32', '#E0A800', '#8E44AD', '#E67E22'];
   // the table drawn again. o.row / o.col: highlighted rows / columns (Sets of indexes); o.mask: cells shown as "?" ("r,c");
-  // o.ring: cells ringed in gold; o.strip: paper strips (Make it) in place of the colour
+  // o.ring: cells ringed in gold; o.strip: paper strips (Make it) in place of the colour; o.ctr {"r,c": n}: counters in these cells
+  // (o.pv: place value counters); o.room {"r,c": n}: the cells kept as big as if the counters were there (the same table in every step);
+  // o.slide [r, c]: an arrow along the row to that cell; o.notes {"r,c": n}: n paper notes in the cell; o.mark {"r,c": color}: a ring in a color;
+  // o.names: Set of cells whose empty box is not asked: left blank and gray (o.gray)
   function tdtTable(Tb, o) {
     o = o || {}; const row = o.row || new Set(), col = o.col || new Set(), mask = o.mask || new Set(), ring = o.ring || new Set();
-    const cw = Tb.cl.map((_, j) => Math.max(j ? 92 : 110, ...Tb.cell.map(r => r[j].s.length * 13 + 30))), RH = 52, X0 = 10, Y0 = 10;
-    const cx = j => X0 + cw.slice(0, j).reduce((a, b) => a + b, 0), W = cx(Tb.C) + X0, H = Y0 * 2 + RH * Tb.R; let s = '';
-    for (let i = 0; i < Tb.R; i++) for (let j = 0; j < Tb.C; j++) { const c = Tb.cell[i][j], x = cx(j), y = Y0 + i * RH, k = `${i},${j}`;
-      const hr = row.has(i) && !o.strip, hc = col.has(j) && !o.strip;
-      const f = !i ? '#dcebfa' : hr && hc ? '#FFE08A' : hr ? '#FFF4CC' : hc ? '#E3F2FD' : !j ? '#F3F7FC' : o.paper ? '#FFFDF5' : '#fff';
-      s += `<rect x="${x}" y="${y}" width="${cw[j]}" height="${RH}" fill="${f}" stroke="${INK}" stroke-width="2"/>`;
-      const sh = mask.has(k) ? '?' : c.s;
-      if (sh) s += txt(x + cw[j] / 2, y + RH / 2 + 1, sh, { size: 22, w: !i || !j ? 700 : 500, fill: mask.has(k) || c.k === 'unk' ? RED : INK }); }
+    const room = o.room || {}, ns = Object.entries(room), p = o.pv ? 25 : 19, one = Tb.C === 2, per = one ? 10 : 5;
+    const len = n => o.pv ? tdtPV(n).length : n, mxN = Math.max(0, ...ns.map(([, n]) => len(n)));
+    const cw = Tb.cl.map((_, j) => Math.max(j ? 92 : 110, ...Tb.cell.map(r => r[j].s.length * 13 + 30), j && ns.some(([k]) => +k.split(',')[1] === j) ? 50 + Math.min(per, mxN) * p + 12 : 0, j && o.noteW ? o.noteW : 0)), RH = Math.max(52, mxN ? Math.ceil(mxN / per) * p + 14 : 0), HH = 52, X0 = 10, Y0 = 10;
+    const cx = j => X0 + cw.slice(0, j).reduce((a, b) => a + b, 0), ry = i => i ? Y0 + HH + (i - 1) * RH : Y0, rh = i => i ? RH : HH, W = cx(Tb.C) + X0, H = Y0 * 2 + HH + RH * (Tb.R - 1); let s = defs;
+    for (let i = 0; i < Tb.R; i++) for (let j = 0; j < Tb.C; j++) { const c = Tb.cell[i][j], x = cx(j), y = ry(i), k = `${i},${j}`;
+      const hr = row.has(i) && !o.strip, hc = col.has(j) && !o.strip, off = i && j && !o.notes && !mask.has(k) && (c.k === 'blank' || (c.k === 'unk' && c.s === '?'));
+      const f = !i ? '#dcebfa' : off ? '#E7EAEE' : hr && hc ? '#FFE08A' : hr ? '#FFF4CC' : hc ? '#E3F2FD' : !j ? '#F3F7FC' : o.paper ? '#FFFDF5' : '#fff';
+      s += `<rect x="${x}" y="${y}" width="${cw[j]}" height="${rh(i)}" fill="${f}" stroke="${INK}" stroke-width="2"/>`;
+      const sh = mask.has(k) ? '?' : off ? '' : c.s, wide = room[k] != null;
+      if (sh) s += txt(wide ? x + 25 : x + cw[j] / 2, y + rh(i) / 2 + 1, sh, { size: 22, w: !i || !j ? 700 : 500, fill: mask.has(k) || c.k === 'unk' ? RED : INK }); }
     if (o.strip) {
-      row.forEach(i => { s += `<rect x="${X0 - 4}" y="${Y0 + i * RH + 6}" width="${W - 2 * X0 + 8}" height="${RH - 12}" rx="6" fill="${GOLD}" fill-opacity=".22" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 4"/>`; });
+      row.forEach(i => { s += `<rect x="${X0 - 4}" y="${ry(i) + 6}" width="${W - 2 * X0 + 8}" height="${RH - 12}" rx="6" fill="${GOLD}" fill-opacity=".22" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 4"/>`; });
       col.forEach(j => { s += `<rect x="${cx(j) + 6}" y="${Y0 - 4}" width="${cw[j] - 12}" height="${H - 2 * Y0 + 8}" rx="6" fill="${BLUE}" fill-opacity=".14" stroke="${BLUE}" stroke-width="2" stroke-dasharray="6 4"/>`; }); }
-    ring.forEach(k => { const [i, j] = k.split(',').map(Number); s += `<rect x="${cx(j) + 3}" y="${Y0 + i * RH + 3}" width="${cw[j] - 6}" height="${RH - 6}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
+    Object.entries(o.ctr || {}).forEach(([k, n], q) => { const [i, j] = k.split(',').map(Number), rows = Math.ceil(len(n) / per); s += tdtDots(cx(j) + 48, ry(i) + (RH - rows * p) / 2, n, { pv: o.pv, per, col: TDT_CTR[q % 6] }); });
+    Object.entries(o.notes || {}).forEach(([k, a]) => { const [i, j] = k.split(',').map(Number); a.forEach((v, q) => { s += tdtNote(cx(j) + 12 + q * 38, ry(i) + 9, v, 32); }); });
+    if (o.slide) { const [i, j] = o.slide; s += `<path d="M${cx(1) - 22} ${ry(i) + RH - 9}H${cx(j) + cw[j] / 2 - 24}" stroke="${GOLD}" stroke-width="5" fill="none" marker-end="url(#cpaAh)"/>`; }
+    const rg = (k, c, w) => { const [i, j] = k.split(',').map(Number); s += `<rect x="${cx(j) + 3}" y="${ry(i) + 3}" width="${cw[j] - 6}" height="${rh(i) - 6}" rx="8" fill="none" stroke="${c}" stroke-width="${w}"/>`; };
+    Object.entries(o.mark || {}).forEach(([k, c]) => rg(k, c, 4.5));
+    ring.forEach(k => rg(k, GOLD, 4));
     return svg(W, H, s);
   }
-  // rows of counters (a name left of each row; numbers up to 20), lined up from the same start
-  function tdtCtr(rows) {
-    const LW = Math.max(90, ...rows.map(r => r.lab.length * 12 + 24)), mx = Math.max(...rows.map(r => r.n)), W = LW + mx * 34 + 30; let s = '';
+  // a paper note (or card) with a number; o: {tick, ring, gray}
+  function tdtNote(x, y, v, z, o) {
+    o = o || {}; return `<rect x="${x}" y="${y}" width="${z}" height="${z}" rx="4" fill="${o.gray ? '#EEF1F5' : '#FFF3B0'}" stroke="${o.ring || INK}" stroke-width="${o.ring ? 4 : 1.8}"/>` + txt(x + z / 2, y + z / 2 + 1, v, { size: z * .5, fill: o.gray ? '#7A8593' : INK })
+      + (o.tick ? `<path d="M${x + z * .3} ${y + z + 13}l${z * .16} ${z * .16}l${z * .3} -${z * .36}" fill="none" stroke="${o.tick}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>` : ''); }
+  // a row of notes (o.at(i) -> how the note looks), then a picture under it
+  function tdtNotes(L, o, under) {
+    o = o || {}; const z = 50, W0 = L.length * 64 + 20; let s = ''; L.forEach((v, i) => { s += tdtNote(12 + i * 64, 8, v, z, o.at ? o.at(i, v) : {}); });
+    const m = under ? /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(under) : null, H0 = 88;
+    if (!m) return svg(W0, H0, s);
+    return svg(Math.max(W0, +m[1]), H0 + +m[2], s + under.replace('<svg ', `<svg x="0" y="${H0}" `));
+  }
+  // cards in piles, one pile for each number (smallest first), the number of a pile under it; o.ring: this number's pile ringed
+  function tdtPiles(L, o) {
+    o = o || {}; const vs = [...new Set(L)].sort((a, b) => a - b), mx = Math.max(...vs.map(v => L.filter(x => x === v).length)), z = 50, B = 14 + mx * 58, W = 20 + vs.length * 110; let s = '';
+    vs.forEach((v, i) => { const n = L.filter(x => x === v).length, x = 40 + i * 110; for (let q = 0; q < n; q++) s += tdtNote(x, B - (q + 1) * 58 + 4, v, z); if (o.ring === v) s += `<rect x="${x - 12}" y="${B - n * 58 - 4}" width="${z + 24}" height="${n * 58 + 8}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
+    s += `<line x1="14" x2="${W}" y1="${B + 6}" y2="${B + 6}" stroke="${INK}" stroke-width="3"/>`;
+    return svg(W + 14, B + 16, s);
+  }
+  // rows of counters (a name left of each row; numbers up to 20), lined up from the same start; o.extra: the counters with no partner ringed
+  function tdtCtr(rows, o) {
+    o = o || {}; const LW = Math.max(90, ...rows.map(r => r.lab.length * 12 + 24)), mx = Math.max(...rows.map(r => r.n)), W = LW + mx * 34 + 30; let s = '';
     rows.forEach((r, i) => { const y = 34 + i * 50; s += txt(LW - 10, y + 1, r.lab, { size: 20, anchor: 'end' });
       for (let q = 0; q < r.n; q++) s += `<circle cx="${LW + 20 + q * 34}" cy="${y}" r="14" fill="${r.col}" stroke="${INK}" stroke-width="1.6"/>`; });
+    if (o.extra) { const a = rows.reduce((p, r, i) => r.n > rows[p].n ? i : p, 0), mn = Math.min(...rows.map(r => r.n)); s += `<rect x="${LW + 2 + mn * 34}" y="${34 + a * 50 - 21}" width="${(rows[a].n - mn) * 34}" height="42" rx="14" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="8 5"/>`; }
     return svg(W, 18 + rows.length * 50, s);
   }
-  // two bars to compare: the longer on top; a dashed gap with "?" after the shorter one
+  // counters pushed together, 10 in a line, each group in its own color
+  function tdtPush(vs) {
+    const it = vs.flatMap((v, i) => Array(v).fill(TDT_CTR[i % 6])), p = 40; let s = '';
+    it.forEach((c, i) => { s += `<circle cx="${34 + (i % 10) * p}" cy="${32 + Math.floor(i / 10) * p}" r="16" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`; });
+    return svg(Math.max(430, 40), 24 + Math.ceil(it.length / 10) * p, s);
+  }
+  // place value counters on a mat: hundreds, tens, ones side by side. have {h, t, o}: how many of each; o.gone {h, t, o}: this many crossed;
+  // o.tens: rings around groups of 10 ones; o.hund: rings around 10 tens; o.isNew {t / o: n}: the last n outlined in gold; o.lab: a name above; o.fix [columns' counts]: width kept
+  function tdtMat(have, o) {
+    o = o || {}; const P = 30, G = 36, ks = ['h', 't', 'o'].filter(k => (o.show || have)[k]), per = 5; let x = 16, s = '', H = 0; const top = o.lab ? 40 : 10;
+    const fix = o.fix || have, nm = { h: 'hundreds', t: 'tens', o: 'ones' }, pl = { h: 2, t: 1, o: 0 };
+    ks.forEach(k => { const n = have[k] || 0, w = Math.max(per * P, nm[k].length * 11), g = (o.gone || {})[k] || 0, nw = (o.isNew || {})[k] || 0, rows = Math.max(1, Math.ceil(Math.max(n, fix[k] || 0) / per));
+      s += txt(x + w / 2, top + 14, nm[k], { size: 18, w: 600, fill: '#5F6B7A' });
+      for (let q = 0; q < n; q++) s += dvCtr(x + (q % per) * P + P / 2, top + 44 + Math.floor(q / per) * P, pl[k], { r: 13, gone: q >= n - g, isNew: q >= n - nw });
+      if (o.tens === k) for (let z = 0; z < Math.floor(n / 10); z++) s += `<rect x="${x - 3}" y="${top + 28 + z * 2 * P}" width="${per * P + 6}" height="${2 * P + 2}" rx="12" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+      H = Math.max(H, top + 40 + rows * P); x += w + G; });
+    const W = Math.max(x, 220); if (o.lab) s += txt(16, 20, o.lab, { size: 20, anchor: 'start' });
+    return svg(W, H + 12, `<rect x="2" y="2" width="${W - 4}" height="${H + 6}" rx="10" fill="#FBF7EC" stroke="#D8CFB8" stroke-width="2"/>` + s);
+  }
+  // 2 pictures, one under the other
+  const tdtStack = (a, b) => { const z = x => /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(x), p = z(a), q = z(b); return svg(Math.max(+p[1], +q[1]), +p[2] + 12 + +q[2], a + b.replace('<svg ', `<svg x="0" y="${+p[2] + 12}" `)); };
+  const tdtHTO = n => ({ h: Math.floor(n / 100), t: Math.floor(n / 10) % 10, o: n % 10 });
+  const tdtSay = n => { const d = tdtHTO(n), w = [[d.h, 'hundred'], [d.t, 'ten'], [d.o, 'one']].filter(x => x[0]).map(([v, u]) => `${v} ${u}${v === 1 ? '' : 's'}`); return cmdList(w); };
+  // take b away from a with place value counters: the steps (texts and pictures; what is left can be counted, no number is written)
+  function tdtTake(a, b, lead, end) {
+    const A = tdtHTO(a), B = tdtHTO(b), st = [{ text: `${lead}: ${tdtSay(a)}.`, now: Object.assign({}, A) }]; let c = Object.assign({}, A);
+    if (c.o < B.o) { if (!c.t) { c = { h: c.h - 1, t: 10, o: c.o }; st.push({ text: 'There are no tens. Exchange 1 hundred for 10 tens.', now: Object.assign({}, c), isNew: { t: 10 } }); }
+      c = { h: c.h, t: c.t - 1, o: c.o + 10 }; st.push({ text: 'You need more ones. Exchange 1 ten for 10 ones.', now: Object.assign({}, c), isNew: { o: 10 } }); }
+    if (c.t < B.t) { c = { h: c.h - 1, t: c.t + 10, o: c.o }; st.push({ text: 'You need more tens. Exchange 1 hundred for 10 tens.', now: Object.assign({}, c), isNew: { t: 10 } }); }
+    st.push({ text: `Take away ${b}: ${tdtSay(b)}. ${end}`, now: Object.assign({}, c), gone: B });
+    const mx = k => Math.max(...st.map(z => z.now[k])), fix = { h: mx('h'), t: mx('t'), o: mx('o') };
+    return st.map(z => ({ text: z.text, pic: () => tdtMat(z.now, { gone: z.gone, isNew: z.isNew, fix, show: fix }) }));
+  }
+  // add numbers with place value counters: pushed together, then 10 ones exchanged for 1 ten
+  function tdtAddPV(vs, end) {
+    const all = vs.reduce((p, v) => { const d = tdtHTO(v); return { h: p.h + d.h, t: p.t + d.t, o: p.o + d.o }; }, { h: 0, t: 0, o: 0 }), ex = all.o >= 10, n = Math.floor(all.o / 10), fix = Object.assign({}, all, { t: all.t + n });
+    const st = [{ text: `Push all the counters together: tens with tens, ones with ones.${ex ? '' : ' ' + end}`, pic: () => tdtMat(all, { fix, show: fix, tens: ex ? 'o' : null }) }];
+    if (ex) st.push({ text: `10 ones make 1 ten. Exchange ${n === 1 ? '10 ones for 1 ten' : `${n * 10} ones for ${n} tens`}. ${end}`, pic: () => tdtMat({ h: all.h, t: all.t + n, o: all.o - 10 * n }, { fix, show: fix, isNew: { t: n } }) });
+    return st;
+  }
+  // two bars to compare: the longer on top; a dashed gap with "?" after the shorter one. A name that is a color gives the bar that color
   function tdtCmp(a, b, la, lb) {
-    const LW = Math.max(90, la.length * 12 + 24, lb.length * 12 + 24), L = 480, W = LW + L + 40, wa = L, wb = Math.max(40, L * b / a); let s = '';
-    s += txt(LW - 10, 46, la, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="22" width="${wa}" height="48" fill="#FDECEC" stroke="${RED}" stroke-width="2.5"/>` + txt(LW + wa / 2, 47, a, { size: 22, fill: RED });
-    s += txt(LW - 10, 110, lb, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="86" width="${wb}" height="48" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2.5"/>` + txt(LW + wb / 2, 111, b, { size: 22, fill: BLUE });
-    s += `<rect x="${LW + wb}" y="86" width="${wa - wb}" height="48" fill="#fff" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="8 6"/>` + txt(LW + wb + (wa - wb) / 2, 111, '?', { size: 24, fill: GOLD });
-    return svg(W, 150, s);
+    const LW = Math.max(90, la.length * 12 + 24, lb.length * 12 + 24), L = 520, W = LW + L + 16, wb = Math.max(40, L * b / a), c1 = gdCol(la) || GD_COL.red, c2 = gdCol(lb) || (gdCol(la) === GD_COL.blue ? GD_COL.red : GD_COL.blue), h = 78; let s = '';
+    s += txt(LW - 10, 14 + h / 2, la, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="12" width="${L}" height="${h}" fill="${c1[1]}" stroke="${c1[0]}" stroke-width="2.5"/>` + txt(LW + L / 2, 14 + h / 2, a, { size: 28, fill: c1[0] });
+    s += txt(LW - 10, 32 + h * 1.5, lb, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="${30 + h}" width="${wb}" height="${h}" fill="${c2[1]}" stroke="${c2[0]}" stroke-width="2.5"/>` + txt(LW + wb / 2, 32 + h * 1.5, b, { size: 28, fill: c2[0] });
+    s += `<rect x="${LW + wb}" y="${30 + h}" width="${L - wb}" height="${h}" fill="#fff" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="8 6"/>` + txt(LW + wb + (L - wb) / 2, 32 + h * 1.5, '?', { size: 30, fill: GOLD });
+    return svg(W, 42 + 2 * h, s);
+  }
+  // a tall part-whole bar: parts [{w, lab, dash}], the whole over a brace
+  function tdtBar(parts, top) {
+    const W = 640, x0 = 12, x1 = W - 12, tot = parts.reduce((p, q) => p + q.w, 0), h = 96; let x = x0, s = `<path d="M${x0} 66V52H${x1}V66" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, 28, top, { size: 30, fill: top === '?' ? GOLD : INK });
+    parts.forEach(p => { const w = (x1 - x0) * p.w / tot; s += `<rect x="${x}" y="76" width="${w}" height="${h}" fill="${p.dash ? '#fff' : '#E3F2E1'}" stroke="${p.dash ? GOLD : INK}" stroke-width="2.5" ${p.dash ? 'stroke-dasharray="8 6"' : ''}/>`;
+      if (p.lab) s += txt(x + w / 2, 76 + h / 2 + 2, p.lab, { size: w < 40 ? 18 : w < 90 ? 22 : 28, fill: p.dash ? GOLD : INK }); x += w; });
+    return svg(W, 76 + h + 10, s);
+  }
+  // cube towers for tens: each cube is 10 (2 names)
+  function tdtTens(rows, o) {
+    o = o || {}; const z = 38, mx = Math.max(...rows.map(r => r.n)), B = 16 + mx * z, W = 40 + rows.length * 130, mn = Math.min(...rows.map(r => r.n)); let s = '';
+    rows.forEach((r, i) => { const x = 40 + i * 110; for (let q = 0; q < r.n; q++) s += `<rect x="${x}" y="${B - (q + 1) * z}" width="58" height="${z}" fill="${o.extra && q >= mn ? '#fff' : r.col}" stroke="${o.extra && q >= mn ? GOLD : INK}" stroke-width="${o.extra && q >= mn ? 3.5 : 1.8}" ${o.extra && q >= mn ? 'stroke-dasharray="7 5"' : ''}/>` + txt(x + 29, B - (q + .5) * z + 1, 10, { size: 18, fill: o.extra && q >= mn ? '#6E4300' : '#fff' }); s += txt(x + 29, B + 24, r.lab, { size: 20 }); });
+    return svg(W, B + 44, s + `<line x1="20" x2="${W - 40}" y1="${B}" y2="${B}" stroke="${INK}" stroke-width="3"/>`);
+  }
+  // 2 small tables side by side, each with a title over it ("Grade 2", "Grade 4"): [{title, Tb}, {title, Tb}] or null
+  function tdtPair(el) {
+    const tops = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (tops.length !== 1) return null;
+    const kids = [...tops[0].children], gs = kids.filter(e => e.tagName.toLowerCase() === 'g').map(e => ({ e, x: +(/translate\(\s*([\d.]+)/.exec(e.getAttribute('transform') || '') || [0, 0])[1] })).sort((a, b) => a.x - b.x);
+    const ts = kids.filter(e => e.tagName.toLowerCase() === 'text').sort((a, b) => a.getAttribute('x') - b.getAttribute('x')); if (gs.length !== 2 || ts.length !== 2 || kids.length !== 4) return null;
+    const out = gs.map((g, i) => { const d = el.ownerDocument.createElement('div'), c = tops[0].cloneNode(false); [...g.e.children].filter(e => String(e.getAttribute('fill') || '') !== 'none').forEach(e => c.appendChild(e.cloneNode(true))); d.appendChild(c); const Tb = tdtRead(d); return Tb ? { title: ts[i].textContent.trim(), Tb } : null; });
+    return out.every(Boolean) && out[0].Tb.C === 2 && out[1].Tb.C === 2 ? out : null;
+  }
+  function tdtTwo(P, o) {   // the 2 tables drawn side by side, their titles over them; o.ring [row in table 1, row in table 2]
+    let x = 0, s = '', H = 0; P.forEach((p, i) => { const r = o.ring[i], t = tdtTable(p.Tb, { row: r ? new Set([r]) : new Set(), ring: r ? new Set([`${r},1`]) : new Set() }), m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(t); s += txt(x + +m[1] / 2, 20, p.title, { size: 22 }) + t.replace('<svg ', `<svg x="${x}" y="34" `); x += +m[1] + 24; H = Math.max(H, +m[2]); });
+    return svg(x - 24, H + 34, s);
   }
   T.push({ id: 'tables-data', match(t, ctx) {
     ctx = ctx || {};
@@ -21629,12 +21737,24 @@
     let w = cmdWords(ctx.el) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|Draw|Shade|Colou?r|Choose|Show|Yes|No)\b|\bsays?\b|\bright\b|\bwrong\b|\bbest\b|\b1\.|[a-d]\)|QR|\$|¢|\bchange\b|\bpays?\b|\bbuys?\b|\bwinner\b|\bmost popular\b|\bleast\b/.test(w)) return null;
-    const Tb = tdtRead(ctx.el); if (!Tb) return null;
+    const Tb = tdtRead(ctx.el);
+    if (!Tb) {   // 2 tables side by side: "Find how many more Grade 4 children than Grade 2 children chose Running."
+      const m2 = /^Find how many more ([A-Z][a-z]+ \d) children than ([A-Z][a-z]+ \d) children chose ([A-Z]?[a-z]+)\.(?: more children)?$/.exec(w), P2 = m2 && !quick ? tdtPair(ctx.el) : null; if (!P2) return null;
+      const ia = P2.findIndex(p => p.title === m2[1]), ib = P2.findIndex(p => p.title === m2[2]); if (ia < 0 || ib < 0 || ia === ib) return null;
+      const at2 = p => p.Tb.rl.findIndex((r, i) => i && r.toLowerCase() === m2[3].toLowerCase()), ra = at2(P2[ia]), rb = at2(P2[ib]); if (ra < 0 || rb < 0) return null;
+      const ca = P2[ia].Tb.cell[ra][1], cb = P2[ib].Tb.cell[rb][1]; if (ca.k !== 'num' || cb.k !== 'num' || ca.v <= cb.v || ca.v > 20) return null;
+      const la = m2[1], lb = m2[2], rg = (x, y) => ({ ring: [0, 1].map(i => i === ia ? x : y) }), rows = [{ lab: la, n: ca.v, col: RED }, { lab: lb, n: cb.v, col: BLUE }];
+      return { type: 'tables-data', kind: 'more', make: gdFill([{ text: `Make 2 rows of counters: ${ca.v} for ${la} and ${cb.v} for ${lb}. Line them up.`, pic: () => tdtCtr(rows) }, { text: 'Count the counters with no partner.', pic: () => tdtCtr(rows, { extra: true }) }]),
+        see: gdFill([{ text: `There are 2 tables. Find ${m2[3]} in the ${la} table: ${ca.v}.`, pic: () => tdtTwo(P2, rg(ra, 0)) }, { text: `Find ${m2[3]} in the ${lb} table: ${cb.v}.`, pic: () => tdtTwo(P2, rg(ra, rb)) },
+          { text: 'Draw 2 bars. Line them up. Find the extra part.', pic: () => tdtCmp(ca.v, cb.v, la, lb) }, { text: `Subtract: ${ca.v} − ${cb.v}.` }, { text: 'So write the number.' }]) };
+    }
     const { R, C: CN, cell, tc, tr, rl } = Tb, cl = Tb.cl.map(x => x.replace(/\s*\([^)]*\)$/, ''));   // names said without "(in)"
     const two = CN >= 3, num = (i, j) => cell[i][j].k === 'num', val = (i, j) => cell[i][j].v;
-    const ret = (kind, make, see) => quick ? { type: 'tables-data', kind, make: [], see: [see[0]] } : { type: 'tables-data', kind, make, see };
+    const ret = (kind, make, see) => quick ? { type: 'tables-data', kind, make: [], see: [see[0]] } : { type: 'tables-data', kind, make: gdFill(make), see: gdFill(see) };
     const K = (i, j) => `${i},${j}`, S1 = (...a) => new Set(a);
-    const small = a => /^(K|G[12])$/.test(G) && a.every(v => v >= 1 && v <= 20);   // counters: small numbers, K-G2
+    const small = a => /^(K|G[123])$/.test(G) && a.every(v => v >= 1 && v <= 20);   // counters: small numbers, K-G3
+    const strip = o => Object.assign({}, o, { strip: true, paper: true }), DONE = { text: 'So write the number.' }, tens = a => /^(K|G[123])$/.test(G) && a.every(v => v % 10 === 0 && v > 0 && v <= 100);
+    const roomOf = (cs, vs) => Object.fromEntries(cs.map((c, q) => [`${c[0]},${c[1]}`, vs[q]]));
     const sents = (w.match(/[^.?:]+[.?:]?/g) || []).map(s => s.trim()).filter(Boolean);
     // the answer words on the card after the question ("girls", "more children") and the a = / b = lines
     const tail = s => /^(?:[a-z]+ ?){1,2}$/.test(s) || /^[ab] =/.test(s) || /^Write the number\.$/.test(s);
@@ -21653,27 +21773,33 @@
       const sum = known.reduce((p, i) => p + val(i, 1), 0); if (sum >= N) return null;
       const span = rows.length === 2 ? `${rl[a]} and ${rl[b]}` : `${rl[a]} to ${rl[b]}`, mk = S1(K(g, 1));
       const pic = () => tdtTable(Tb, { row: new Set(rows), mask: mk, ring: mk });
-      const see = [{ text: `${span} make ${N} ${nn} in all. ${rl[g]} is the one we do not know.`, pic }];
-      if (known.length === 1) see.push({ text: `${rl[known[0]]} is ${val(known[0], 1)}. Take it away from ${N}.`, pic: () => tdBar([{ w: val(known[0], 1), lab: `${rl[known[0]]} ${val(known[0], 1)}` }, { w: N - sum, lab: `${rl[g]} ?`, dash: true }], String(N)) },
-        { text: `So subtract ${N} − ${val(known[0], 1)} and write the number of ${nn} on ${rl[g]}.` });
-      else see.push({ text: `Add the days you know: ${known.map(i => val(i, 1)).join(' + ')}.`, pic: () => tdBar(known.map(i => ({ w: val(i, 1), lab: String(val(i, 1)) })).concat([{ w: N - sum, lab: '?', dash: true }]), String(N)) },
-        { text: `So subtract that sum from ${N} and write the number of ${nn} on ${rl[g]}.` });
-      return ret('part-of-total', [{ text: `Draw the table on paper. Lay a paper strip on each row from ${rl[a]} to ${rl[b]}.`, pic: () => tdtTable(Tb, { row: new Set(rows), mask: mk, strip: true, paper: true }) },
-        { text: `Draw a bar for all ${N}. Mark the parts you know. The part left is ${rl[g]}.` }], see);
+      const vs = known.map(i => val(i, 1)), cs = known.map(i => [i, 1]), rowSet = new Set(rows), plain = () => tdtTable(Tb, { mask: mk });
+      const see = [{ text: 'Read the story two times.', pic: plain }, { text: `Circle ${N}.`, pic: plain },
+        { text: `${span} make ${N} ${nn} in all. ${rl[g]} is the one we do not know.`, pic }];
+      const bar = () => tdtBar(known.map(i => ({ w: val(i, 1), lab: known.length === 1 ? `${rl[i]} ${val(i, 1)}` : String(val(i, 1)) })).concat([{ w: N - sum, lab: known.length === 1 ? `${rl[g]} ?` : '?', dash: true }]), String(N));
+      if (known.length === 1) see.push({ text: `Draw a bar for all ${N}. Mark ${rl[known[0]]}: ${vs[0]}. The part left is ${rl[g]}.`, pic: bar }, { text: `Take the part away from the total: ${N} − ${vs[0]}.` }, DONE);
+      else see.push({ text: `Draw a bar for all ${N}. Mark the days you know. The part left is ${rl[g]}.`, pic: bar }, { text: `Add the days you know: ${vs.join(' + ')}.` }, { text: `Subtract that sum from ${N}.` }, DONE);
+      const room = roomOf(cs, vs), base = { row: rowSet, mask: mk, pv: true, room };
+      const make = [{ text: `Draw the table on paper. Lay a paper strip on each row from ${rl[a]} to ${rl[b]}.`, pic: () => tdtTable(Tb, strip(base)) }];
+      if (known.length === 1) make.push(...tdtTake(N, vs[0], `Make all ${N} with place value counters`, `What is left is ${rl[g]}. Count it.`));
+      else make.push({ text: 'Put place value counters in the rows you know.', pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, base))) }, ...tdtAddPV(vs, 'Count them: that is all the days you know.'),
+        { text: `Make ${N} with place value counters: ${tdtSay(N)}.`, pic: () => tdtMat(tdtHTO(N)) }, { text: `Take away the days you know. Exchange if you need to. What is left is ${rl[g]}. Count it.`, pic: tdtTake(N, sum, '', '').pop().pic });
+      return ret('part-of-total', make, see);
     }
     // a list of lengths to count into a table
     if (!two && (m = /^The lengths are ((?:\d+, )+\d+) (inches|cm)\.$/.exec(sents[i0] || '')) && sents[i0 + 1] === 'Complete the table.' && sents.length === i0 + 2) {
       const L = m[1].split(', ').map(Number), rows = []; for (let i = 1; i < R; i++) rows.push(i);
       if (!/^how many$/i.test(cl[1]) || rows.some(i => !/^\d+$/.test(rl[i]) || cell[i][1].k !== 'blank') || L.some(v => !rows.some(i => +rl[i] === v))) return null;
       const mk = new Set(rows.map(i => K(i, 1)));
-      return ret('list-to-table', [{ text: `Write each length on a sticky note: ${L.join(', ')}.` }, { text: 'Put each note in the row with the same number. Count the notes in each row.', pic: () => tdtTable(Tb, { col: S1(0), mask: mk, strip: true, paper: true }) }],
-        [{ text: `The lengths are ${L.join(', ')}. The table has a row for each length.`, pic: () => tdtTable(Tb, { col: S1(0), mask: mk }) },
-          { text: `Start with ${rl[1]}. Find each ${rl[1]} in the list and count. Then do the same for each row.` }, { text: 'So write how many of each length in the table.' }]);
+      const nW = Math.max(92, 24 + 38 * Math.max(...rows.map(i => L.filter(v => v === +rl[i]).length))), inRow = Object.fromEntries(rows.map(i => [K(i, 1), L.filter(v => v === +rl[i])])), done = v => rows.findIndex(i => +rl[i] === v);
+      const see = (q, tk) => () => tdtNotes(L, { at: (i, v) => { const z = done(v); return z === q ? { ring: GOLD, tick: GOLD } : z < q && tk ? { gray: true, tick: MUTE } : {}; } }, tdtTable(Tb, { row: q < 0 || q > 50 ? new Set() : S1(rows[q]), mask: mk, ring: q < 0 || q > 50 ? new Set() : S1(K(rows[q], 1)) }));
+      return ret('list-to-table', [{ text: `Write each length on a paper note: ${L.join(', ')}.`, pic: () => tdtNotes(L) }, { text: 'Put each note in the row with the same number.', pic: () => tdtTable(Tb, { notes: inRow, noteW: nW, paper: true }) }, { text: 'Count the notes in each row.', pic: () => tdtTable(Tb, { notes: inRow, noteW: nW, paper: true, ring: mk }) }],
+        [{ text: `The lengths are ${L.join(', ')}. The table has a row for each length.`, pic: see(-1) }].concat(rows.map((i, q) => ({ text: q ? `Now find each ${rl[i]}. Tick it. Count the ticks.` : `Start with ${rl[i]}. Find each ${rl[i]} in the list. Tick it. Count the ticks.`, pic: see(q, true) })), [{ text: 'So write the numbers in the table.', pic: see(99, true) }]));
     }
     // children measure: "4 children measure the same book." before a count question
     if (i0 < sents.length && /^\d+ children measure the same [a-z]+\.$/.test(sents[i0])) { pre.push(sents[i0]); i0++; }
     q = sents[i0]; if (!q) return null;
-    if (sents.slice(i0 + 1).some(s => !tail(s))) return null;
+    if (sents.slice(i0 + 1).some(s => !tail(s) && !(q === 'Complete the table.' && s === 'Use the totals.'))) return null;
     const ql = q.toLowerCase();
     const hits = labs => labs.map((l, i) => ({ i, at: i ? tdtAt(l, ql) : -1 })).filter(h => h.at >= 0).sort((a, b) => a.at - b.at).map(h => h.i);
     const rh = hits(rl).filter(i => i !== tr), ch = two ? hits(cl).filter(j => j !== tc) : [];
@@ -21682,24 +21808,27 @@
       if ((m = /^Count the ([a-z]+) (?:who write|that are) (\d+) (inch|inches|cm)(?: long)?\.$/.exec(q))) {
         const v = +m[2], rows = []; for (let i = 1; i < R; i++) { if (!num(i, 1)) return null; rows.push(i); }
         if (!rows.some(i => val(i, 1) === v) || !/length/i.test(cl[1])) return null;
-        return ret('count-equal', [{ text: `Write each length from the table on a card. Put the cards with ${v} in a pile.` }, { text: 'Count the cards in the pile.' }],
-          [{ text: `Look down the ${cl[1]} column. Find each ${v}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: `Touch each ${v} and count.` }, { text: `So write how many ${m[1]}.` }]);
+        const L = rows.map(i => val(i, 1)), hit = new Set(rows.filter(i => val(i, 1) === v).map(i => K(i, 1)));
+        return ret('count-equal', [{ text: 'Write each length from the table on a card.', pic: () => tdtNotes(L) }, { text: 'Put the cards with the same number in one pile.', pic: () => tdtPiles(L) }, { text: `Count the cards in the pile of ${v}s.`, pic: () => tdtPiles(L, { ring: v }) }],
+          [{ text: `Look down the ${cl[1]} column. Find each ${v}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: `Touch each ${v} and count.`, pic: () => tdtTable(Tb, { col: S1(1), ring: hit }) }, { text: `So write how many ${m[1]}.` }]);
       }
       if ((m = /^Find the length that most ([a-z]+) write\.$/.exec(q))) {
         const L = []; for (let i = 1; i < R; i++) { if (!num(i, 1)) return null; L.push(val(i, 1)); }
         const cnt = {}; L.forEach(v => { cnt[v] = (cnt[v] || 0) + 1; }); const mx = Math.max(...Object.values(cnt));
         if (Object.values(cnt).filter(c => c === mx).length !== 1 || mx < 2 || !/length/i.test(cl[1])) return null;
-        return ret('most-common', [{ text: 'Write each length on a card. Put the cards with the same number in one pile.' }, { text: 'Find the tallest pile.' }],
-          [{ text: `Look down the ${cl[1]} column: ${L.join(', ')}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: 'Count how many times each length is there.' }, { text: `So write the length that the most ${m[1]} write.` }]);
+        const vs = [...new Set(L)].sort((a, b) => a - b), mark = Object.fromEntries(L.map((v, i) => [K(i + 1, 1), TDT_CTR[vs.indexOf(v) % 6]]));
+        return ret('most-common', [{ text: 'Write each length from the table on a card.', pic: () => tdtNotes(L) }, { text: 'Put the cards with the same number in one pile.', pic: () => tdtPiles(L) }, { text: 'Find the tallest pile.' }],
+          [{ text: `Look down the ${cl[1]} column: ${L.join(', ')}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: 'Ring the same lengths in the same color.', pic: () => tdtTable(Tb, { col: S1(1), mark }) }, { text: 'Count how many times each length is there. Find the one with the most.' }, { text: 'So write that length.' }]);
       }
       if ((m = /^Find how many ([a-z]+) saw more than (\d+) ([a-z]+)\.$/.exec(q))) {
         const n = +m[2], rows = [];
         for (let i = 1; i < R; i++) { const mm = /^(\d+)( or more)?$/.exec(rl[i]); if (!mm || !num(i, 1)) return null; if (+mm[1] > n) rows.push(i); }
         if (rows.length < 2) return null;
         const vs = rows.map(i => val(i, 1));
-        return ret('more-than', [{ text: `Draw the table on paper. Lay a paper strip on each row after ${n}.`, pic: () => tdtTable(Tb, { row: new Set(rows), strip: true, paper: true }) }, { text: 'Put counters for the numbers in those rows. Count them all.' }],
+        const room = roomOf(rows.map(i => [i, 1]), vs), bs = { row: new Set(rows), room };
+        return ret('more-than', [{ text: `Draw the table on paper. Lay a paper strip on each row after ${n}.`, pic: () => tdtTable(Tb, strip(bs)) }, { text: 'Put counters in the boxes for the numbers in those rows.', pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }, { text: 'Push them all together and count.', pic: () => tdtPush(vs) }],
           [{ text: `More than ${n} ${m[3]} means the ${cmdList(rows.map(i => `"${rl[i]}"`))} rows.`, pic: () => tdtTable(Tb, { row: new Set(rows) }) },
-            { text: `Those rows have ${cmdList(vs.map(String))} ${m[1]}.` }, { text: `So add ${vs.join(' + ')} and write how many ${m[1]}.` }]);
+            { text: `Look at the numbers in those rows: ${cmdList(vs.map(String))}.`, pic: () => tdtTable(Tb, { row: new Set(rows), ring: new Set(rows.map(i => K(i, 1))) }) }, { text: `Add them: ${vs.join(' + ')}.`, pic: () => tdtBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, DONE]);
       }
     }
     if (pre.length) return null;
@@ -21723,6 +21852,12 @@
         if (tr >= 0 && j !== tc) { const cs = []; for (let ii = 1; ii < R; ii++) cs.push([ii, j]); opts.push({ cs, tot: [tr, j], name: `${cl[j]} column`, row: false }); }
         if (tc >= 0 && i === tr) { const cs = []; for (let jj = 1; jj < CN; jj++) cs.push([i, jj]); opts.push({ cs, tot: [i, tc], name: 'Total row', row: true }); }
         if (tr >= 0 && j === tc) { const cs = []; for (let ii = 1; ii < R; ii++) cs.push([ii, j]); opts.push({ cs, tot: [tr, j], name: 'Total column', row: false }); }
+        // b under a (a letter found just before): add the 2 numbers of its column, a and the given one (the way the card does it)
+        const prev = want[want.findIndex(z => z[0] === i && z[1] === j) - 1], viaA = prev && /^[ab]$/.test(cell[i][j].s) && i === tr && j !== tc && prev[1] === j && want.length === 2 && opts.find(o => !o.row && o.cs.every(([x, y]) => (x === i && y === j) || (x === prev[0] && y === prev[1]) || num(x, y)));
+        if (viaA) { const pt = viaA.cs.filter(([x]) => x !== i).map(([x, y]) => x === prev[0] ? cell[x][y].s : val(x, y)); if (pt.length !== 2) return null;
+          pt.sort((x, y) => (typeof x === 'string') - (typeof y === 'string'));
+          const oth = []; for (let jj = 1; jj < CN; jj++) if (jj !== j && jj !== tc) oth.push([i, jj]);
+          lines.push({ i, j, nm: cell[i][j].s, o: viaA, via: pt, check: tc >= 0 && num(i, tc) && oth.length === 1 && num(...oth[0]) ? { v: val(...oth[0]), t: val(i, tc) } : null }); continue; }
         const ok = opts.find(o => o.cs.every(([a, b]) => (a === i && b === j) || num(a, b)));
         if (!ok) return null;
         const isTot = ok.tot[0] === i && ok.tot[1] === j, parts = ok.cs.filter(([a, b]) => !(a === ok.tot[0] && b === ok.tot[1]));
@@ -21734,22 +21869,23 @@
       }
       const mk = new Set(want.filter(([i, j]) => cell[i][j].k === 'blank').map(([i, j]) => K(i, j)));
       const hl = L => ({ row: L.o.row ? S1(L.i) : new Set(), col: L.o.row ? new Set() : S1(L.j), mask: mk, ring: S1(K(L.i, L.j)) });
-      const say = L => L.op === '+' ? `The total is all the parts: ${L.parts.join(' and ')}.` : `${L.T0} is the total. ${L.others.join(' and ')} ${L.others.length === 1 ? 'is' : 'are'} the part${L.others.length === 1 ? '' : 's'} we know.`;
-      const bar = L => () => L.op === '+' ? tdBar(L.parts.map(v => ({ w: v, lab: String(v) })), '?') : tdBar(L.others.map(v => ({ w: v, lab: String(v) })).concat([{ w: L.T0 - L.others.reduce((p, v) => p + v, 0), lab: '?', dash: true }]), String(L.T0));
-      const L0 = lines[0], smallL = L0.op === '+' ? small(L0.parts) : small([L0.T0]);
-      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${L0.o.name}.`, pic: () => tdtTable(Tb, Object.assign(hl(L0), { strip: true, paper: true })) },
-        L0.op === '+' ? (smallL ? { text: `Put ${L0.parts.join(' and ')} counters in the boxes of the strip. Push them together and count.`, pic: () => tdtCtr(L0.parts.map((v, q) => ({ lab: String(v), n: v, col: q % 2 ? BLUE : RED }))) } : { text: `Draw a bar model: the parts are ${L0.parts.join(' and ')}. The whole is the total.`, pic: bar(L0) })
-          : (smallL ? { text: `Count out ${L0.T0} counters for the total. Take away ${L0.others.join(' and ')}. Count the counters left.` } : { text: `Draw a bar model: the whole is ${L0.T0}. Mark the part${L0.others.length === 1 ? '' : 's'} you know. The part left is missing.`, pic: bar(L0) })];
-      if (lines.length === 1) {
-        const L = L0;
-        return ret('missing', make, [{ text: `Look at the ${L.o.name}. ${say(L)}`, pic: () => tdtTable(Tb, hl(L)) },
-          { text: L.op === '+' ? 'Add the parts to find the total.' : 'Take the parts away from the total.', pic: bar(L) },
-          { text: `So work out ${L.eq} and write ${/^[ab]$/.test(L.nm) ? L.nm : 'the missing number'}.` }]);
-      }
-      const all = { row: new Set(lines.filter(L => L.o.row).map(L => L.i)), col: new Set(lines.filter(L => !L.o.row).map(L => L.j)), mask: mk, ring: new Set(lines.map(L => K(L.i, L.j))) };
-      return ret('missing', make, [{ text: `There ${lines.length === 1 ? 'is' : 'are'} ${lines.length} boxes to find. Each one has a row or a column with a total.`, pic: () => tdtTable(Tb, all) }]
-        .concat(lines.map(L => ({ text: L.nm.length === 1 ? `${L.nm}: look at the ${L.o.name}. ${L.nm} = ${L.eq}.` : `${L.nm[0].toUpperCase() + L.nm.slice(1)}: look at the ${L.o.name}. Work out ${L.eq}.`, pic: () => tdtTable(Tb, hl(L)) })))
-        .concat([{ text: lines.every(L => /^[ab]$/.test(L.nm)) ? `So work out ${lines.map(L => L.nm).join(' and ')} and write them.` : 'So work out each one and write the missing numbers in the table.' }]));
+      const say = L => L.op === '+' ? `${cmdList(L.parts.map(String))} are the parts.` : `${L.T0} is the total. ${cmdList(L.others.map(String))} ${L.others.length === 1 ? 'is the part' : 'are the parts'} we know.`;
+      const act = L => L.op === '+' ? `Add the parts to find the total: ${L.eq}.` : `Take the ${L.others.length === 1 ? 'part' : 'parts'} away from the total: ${L.eq}.`;
+      const bar = L => () => L.op === '+' ? tdtBar(L.parts.map(v => ({ w: v, lab: String(v) })), '?') : tdtBar(L.others.map(v => ({ w: v, lab: String(v) })).concat([{ w: L.T0 - L.others.reduce((p, v) => p + v, 0), lab: '?', dash: true }]), String(L.T0));
+      const L0 = lines[0], sm = L0.op === '+' ? small(L0.parts) : small([L0.T0]), h0 = hl(L0);
+      const cs0 = L0.op === '+' ? L0.o.cs.filter(([a, b]) => !(a === L0.i && b === L0.j)) : [], room = L0.op === '+' ? roomOf(cs0, L0.parts) : {}, bs = Object.assign({}, h0, { pv: !sm, room });
+      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${L0.o.name}.`, pic: () => tdtTable(Tb, strip(bs)) }];
+      if (L0.op === '+') make.push({ text: `Put ${sm ? '' : 'place value '}counters for ${cmdList(L0.parts.map(String))} in the boxes of the strip.`, pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }, ...(sm ? [{ text: 'Push them together and count. That is the missing total.', pic: () => tdtPush(L0.parts) }] : tdtAddPV(L0.parts, 'Count them.')));
+      else if (sm) { const tk = L0.others.reduce((p, v) => p + v, 0), row = g => () => { let s = ''; for (let z = 0; z < L0.T0; z++) { const X = 34 + (z % 10) * 40, Y = 32 + Math.floor(z / 10) * 40, gone = g && z >= L0.T0 - tk; s += `<circle cx="${X}" cy="${Y}" r="16" fill="${gone ? '#fff' : RED}" stroke="${gone ? MUTE : INK}" stroke-width="1.8" ${gone ? 'stroke-dasharray="4 3"' : ''}/>` + (gone ? `<path d="M${X - 11} ${Y - 11}l22 22M${X + 11} ${Y - 11}l-22 22" stroke="#7B5E57" stroke-width="4" stroke-linecap="round"/>` : ''); } return svg(430, 24 + Math.ceil(L0.T0 / 10) * 40, s); };
+        make.push({ text: `Count out ${L0.T0} counters for the total.`, pic: row(false) }, { text: `Take away ${L0.others.join(' and ')}. Count the counters left.`, pic: row(true) }); }
+      else make.push(...tdtTake(L0.T0, L0.others.reduce((p, v) => p + v, 0), `Make the total, ${L0.T0}, with place value counters`, 'Count what is left.'));
+      if (lines.length > 1) make.push({ text: `Then find ${lines.length === 2 ? 'the other box' : 'the other boxes'}. Use ${lines.length === 2 ? 'its row or its column' : 'a row or a column each time'}.`, pic: () => tdtTable(Tb, strip({ row: new Set(lines.slice(1).filter(L => L.o.row).map(L => L.i)), col: new Set(lines.slice(1).filter(L => !L.o.row).map(L => L.j)), mask: mk, room, pv: !sm })) });
+      if (lines.length === 1) return ret('missing', make, [{ text: `Look at the ${L0.o.name}. ${say(L0)}`, pic: () => tdtTable(Tb, h0) }, { text: act(L0), pic: bar(L0) }, { text: /^[ab]$/.test(L0.nm) ? `So write ${L0.nm}.` : 'So write the number.' }]);
+      const letters = lines.every(L => /^[ab]$/.test(L.nm)), all = { mask: mk, ring: new Set(lines.map(L => K(L.i, L.j))) }, see = [{ text: `There are ${lines.length} boxes to find. Do one at a time.`, pic: () => tdtTable(Tb, all) }];
+      lines.forEach(L => { const nm = L.nm.length === 1 ? L.nm : L.nm[0].toUpperCase() + L.nm.slice(1);
+        if (L.via) { see.push({ text: `${nm}: look at the column with ${nm}. Add its 2 numbers: ${L.via.join(' + ')}.`, pic: () => tdtTable(Tb, hl(L)) }); if (L.check) see.push({ text: `Check with the Total row: ${nm} and ${L.check.v} make ${L.check.t}.`, pic: () => tdtTable(Tb, { row: S1(L.i), ring: S1(K(L.i, L.j)) }) }); }
+        else see.push({ text: `${nm}: look at the ${L.o.name}. ${act(L)}`, pic: () => tdtTable(Tb, hl(L)) }); });
+      return ret('missing', make, see.concat([{ text: letters ? `So write ${lines.map(L => L.nm).join(' and ')}.` : 'So write the numbers in the table.', pic: () => tdtTable(Tb, all) }]));
     }
     if (/\bmissing\b|\bcomplete\b|\b[ab]\b/i.test(q)) return null;
     if (!/^(?:Find|How|Count)\b|:$/.test(q)) return null;
@@ -21772,12 +21908,14 @@
       la = nameOf(shorter ? B : A); lb = nameOf(shorter ? A : B);
       const rs = new Set([A[0], B[0]]), cs = two ? new Set([A[1], B[1]]) : new Set([1]);
       const tbl = () => tdtTable(Tb, { row: A[0] === B[0] ? new Set() : rs, col: A[1] === B[1] ? new Set([A[1]]) : (two ? cs : new Set()), ring: S1(K(...A), K(...B)) });
-      const word = /how much (longer|shorter|taller)/.exec(ql), unitW = word ? `how much ${word[1]}` : 'how many more';
-      const make = small([a, b]) ? [{ text: `Make 2 rows of counters: ${a} for ${la} and ${b} for ${lb}. Line them up.`, pic: () => tdtCtr([{ lab: la, n: a, col: RED }, { lab: lb, n: b, col: BLUE }]) }, { text: 'Count the counters with no partner.' }]
-        : [{ text: `Draw 2 bars: ${a} for ${la} and ${b} for ${lb}. Start them at the same place.`, pic: () => tdtCmp(a, b, la, lb) }, { text: 'The extra part of the long bar is the difference.' }];
+      const cr = (gdCol(la) || GD_COL.red)[0], cr2 = (gdCol(lb) || (gdCol(la) === GD_COL.blue ? GD_COL.red : GD_COL.blue))[0], rw = [{ lab: la, n: a, col: cr }, { lab: lb, n: b, col: cr2 }];
+      let make;
+      if (small([a, b])) make = [{ text: `Make 2 rows of counters: ${a} for ${la} and ${b} for ${lb}. Line them up.`, pic: () => tdtCtr(rw) }, { text: 'Count the counters with no partner.', pic: () => tdtCtr(rw, { extra: true }) }];
+      else if (tens([a, b])) { const tw = [{ lab: la, n: a / 10, col: cr }, { lab: lb, n: b / 10, col: cr2 }]; make = [{ text: `Make 2 cube towers: ${a / 10} cubes for ${la} and ${b / 10} cubes for ${lb}. Each cube is 10.`, pic: () => tdtTens(tw) }, { text: 'Stand them side by side. Count the extra cubes in 10s.', pic: () => tdtTens(tw, { extra: true }) }]; }
+      else make = [{ text: `Make ${la} and ${lb} with place value counters: ${a} and ${b}.`, pic: () => tdtStack(tdtMat(tdtHTO(a), { lab: `${la} ${a}`, show: { t: 1, o: 1 } }), tdtMat(tdtHTO(b), { lab: `${lb} ${b}`, show: { t: 1, o: 1 } })) }].concat(tdtTake(a, b, 'x', `What is left is how many more ${la} has.`).slice(1).map((z, q, A) => q === A.length - 1 ? { text: `Take away the same as ${lb}, ${b}: ${tdtSay(b)}. Count what is left.`, pic: z.pic } : { text: `Look at ${la}. ${z.text}`, pic: z.pic }));
       const useTot = two && (A[1] === tc || A[0] === tr), said = useTot ? `the ${la} total is ${a} and the ${lb} total is ${b}` : `${la} is ${a} and ${lb} is ${b}`;
       return ret('more', make, [{ text: `Find ${la} and ${lb} in the table: ${said}.`, pic: tbl },
-        { text: `Compare: the extra part is what we find.`, pic: () => tdtCmp(a, b, la, lb) }, { text: `So subtract ${a} − ${b} and write ${unitW}.` }]);
+        { text: 'Draw 2 bars. Line them up. Find the extra part.', pic: () => tdtCmp(a, b, la, lb) }, { text: `Subtract: ${a} − ${b}.` }, DONE]);
     }
     // a total: a whole row or a whole column (or the Total box when the table has it)
     if (isSum) {
@@ -21791,15 +21929,15 @@
       if (line.tot && num(...line.tot)) {   // the table shows the total: read it
         const tk = K(...line.tot), o = { row: line.row ? S1(line.i) : S1(tr), col: line.row ? S1(tc) : S1(line.j), mask: S1(tk), ring: S1(tk) };
         return ret('total', [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name} and one along the Total ${line.row ? 'column' : 'row'}.`, pic: () => tdtTable(Tb, Object.assign({}, o, { strip: true, paper: true, ring: new Set() })) },
-          { text: 'The box under both strips is the total.' }],
-          [{ text: `Find the ${line.name}. The Total box at its end is all of them.`, pic: () => tdtTable(Tb, o) }, { text: `It is the same as ${vs.join(' + ')}.` }, { text: 'So read the Total box and write the number.' }]);
+          { text: 'The box under both strips is the total. Read it.', pic: () => tdtTable(Tb, Object.assign({}, o, { strip: true, paper: true })) }],
+          [{ text: `Find the ${line.name}. The Total box at its end is all of them: ${vs.join(' + ')}.`, pic: () => tdtTable(Tb, o) }, { text: 'Read the number in the Total box.' }, DONE]);
       }
       const hl = { row: line.row ? S1(line.i) : new Set(), col: line.row ? new Set() : S1(line.j), mask: mk, ring: mk };
-      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name}.`, pic: () => tdtTable(Tb, Object.assign({}, hl, { strip: true, paper: true, ring: new Set() })) },
-        small(vs) && vs.length <= 4 ? { text: `Put ${cmdList(vs.map(String))} counters in its boxes. Push them all together and count.`, pic: () => tdtCtr(line.cs.map((c, q) => ({ lab: line.row ? cl[c[1]] : rl[c[0]], n: val(...c), col: [RED, BLUE, '#2E7D32', GOLD][q % 4] }))) }
-          : { text: `Draw a bar model: the parts are ${cmdList(vs.map(String))}. The whole is the total.`, pic: () => tdBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }];
+      const sm = small(vs), room = roomOf(line.cs, vs), bs = Object.assign({}, hl, { ring: new Set(), room, pv: !sm });
+      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name}.`, pic: () => tdtTable(Tb, strip(bs)) },
+        { text: `Put ${sm ? '' : 'place value '}counters for ${cmdList(vs.map(String))} in its boxes.`, pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }].concat(sm ? [{ text: 'Push them all together and count.', pic: () => tdtPush(vs) }] : tdtAddPV(vs, 'Count them.'));
       return ret('total', make, [{ text: `Find the ${line.name}: ${cmdList(vs.map(String))}.`, pic: () => tdtTable(Tb, hl) },
-        { text: 'The total is all the parts put together.', pic: () => tdBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, { text: `So add ${vs.join(' + ')} and write the total.` }]);
+        { text: `Put all the parts together. Add: ${vs.join(' + ')}.`, pic: () => tdtBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, DONE]);
     }
     // one cell: a row name (and a column name in a two-way table)
     if (!/^(?:Find how many|How many|Find the [a-z]+ (?:on|of|for)|How long is)\b/.test(q) && !(two && /^[A-Z][a-z]+ [a-z]+:$/.test(q))) return null;
@@ -21810,12 +21948,12 @@
     if (!num(I, J)) return null;
     const k = K(I, J), mk = S1(k);
     if (!two) return ret('read', [{ text: `Draw the table on paper. Lay a paper strip along the ${rl[I]} row.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk, strip: true, paper: true }) },
-      { text: `Slide your finger along the strip to the ${cl[1]} column. Read the box.` }],
-      [{ text: `Find ${rl[I]} in the ${cl[0] || 'first'} column. Go across to the ${cl[1]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(1), mask: mk, ring: mk }) }, { text: 'So read the number in that box and write it.' }]);
+      { text: `Slide your finger along the strip to the ${cl[1]} column. Read the box.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk, ring: mk, slide: [I, 1], strip: true, paper: true }) }],
+      [{ text: `Find ${rl[I]} in the ${cl[0] || 'first'} column. Go across to the ${cl[1]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(1), mask: mk, ring: mk }) }, { text: 'Read the number in that box.' }, DONE]);
     return ret('read', [{ text: `Draw the table on paper. Lay one paper strip along the ${rl[I]} row and one down the ${cl[J]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, strip: true, paper: true }) },
-      { text: 'The box under both strips is the one to read.' }],
+      { text: 'Find the box under both strips. Read it.', pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk, strip: true, paper: true }) }],
       quick ? [{ text: `Find the ${rl[I]} row and the ${cl[J]} column. Look where they meet.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk }) }] : [{ text: `Find the ${rl[I]} row.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk }) }, { text: `Find the ${cl[J]} column. Look where the row and the column meet.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk }) },
-        { text: 'So read the number in that box and write it.' }]);
+        { text: 'Read the number in that box.' }, DONE]);
   } });
 
   /* ---------------------------------------------------------------- bar-chart: bar charts and the mean (G2, G3, G5)
