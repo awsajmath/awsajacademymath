@@ -352,7 +352,7 @@
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
     // a tool laid out for its room (def.fluid): drawn again when the room's width changes (never for a height change)
     if (def.fluid && ctx._rw != null && (Math.abs(aw - ctx._rw) > 1 || (def.fluid === 'both' && Math.abs(ah - ctx._rh) > 8)) && !ctx._rq) {
-      ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (LIVE.has(ctx) && ctx.root.isConnected) ctx.draw(); });
+      ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (!LIVE.has(ctx) || !ctx.root.isConnected) return; animAgain(ctx); ctx.draw(); });
     }
     let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
     // A+ grows the picture by growing its room (tool audit A8): the window, tab, band or split is z times bigger
@@ -897,7 +897,7 @@
     const st = ctx.stp; if (!st) return;
     stopAnim(ctx);
     const fwd = i === st.i + 1, step = st.list[i - 1];
-    if (fwd && step && step.anim && !RM()) ctx._anim = () => { ctx.hop = step.anim(ctx) || null; };
+    if (fwd && step && step.anim && !RM()) ctx._anim = ctx._animF = () => { ctx._animT = performance.now(); ctx.hop = step.anim(ctx) || null; };
     goStep(ctx, i);
   }
   // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
@@ -910,9 +910,15 @@
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
       goDemo(ctx, st.i + 1);
       if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
-      const nx = st.list[st.i]; st.t = setTimeout(tick, nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs);
+      const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
+      st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
     if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }
+  }
+  // the room changed while a step was moving (its words made the step card taller): the new drawing moves from the start too
+  function animAgain(ctx) {
+    const h = ctx.hop, f = ctx._animF; if (!h || !f || performance.now() - ctx._animT > (h.ms || 1200)) return;
+    if (h.stop) { try { h.stop(); } catch (e) { /* */ } } ctx.hop = null; ctx._anim = f;
   }
   function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
   function setMode(ctx, m) {
