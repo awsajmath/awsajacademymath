@@ -177,7 +177,7 @@
   // ---------- a guide on every section: light up each part of the page, one at a time
   // pageKey -> [selectors for each step of AwsajHowto.PAGES[pageKey] (first one on the screen wins), the guide for Full guide]
   const TOURS = {
-    home: [['.hm2-path', '#hm2Groups, .hm2-groups', '.hm2-path', '.hm2-path', '.hm2-lessons'], 'groups'],
+    home: [['#hm2Row, #hm2Groups', '.hm2-lessons, #hm2Groups', '#hm2Row, #hm2Groups', '#hm2Iv, #hm2Groups', '#hm2Row .hm2-rh, .hm2-row.start, .hm2-path'], 'groups'],
     grade: [['.gp-poster', '.gp-year', '.gp-teach, .gp-main', '.gp-steps, .gp-cd, .gp-dx', '[data-grade-tab=plan], .gp-tabs'], 'units'],
     'assess-home': [['.an-card, .an-key, .al-rule', '.al-cards', '.al-sc', '.ab3', '.al-blk:last-of-type, .al-row.al-c-violet'], 'assess'],
     'assess-grade': [['.al-pace, .al-paces', '.ll-tr-strand, .al-place', '.ll-tr-unit', '.ll-tr-quiz, .al-q', '.ll-tr-domain, .gp-dx'], 'assess'],
