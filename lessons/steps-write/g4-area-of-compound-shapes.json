@@ -303,5 +303,385 @@
    "It is false."
   ],
   "answer": "False. A corner is missing. The area is 16 + 30 = 46 cm²."
+ },
+ "warm-1": {
+  "goal": "We decide: is a rectangle a regular polygon?",
+  "steps": [
+   "A regular polygon has all sides equal and all angles equal.",
+   "A rectangle has 4 right angles. The angles are equal.",
+   "A rectangle can have 2 long sides and 2 short sides.",
+   "So the sides are not all equal. Circle no."
+  ],
+  "why": "A regular polygon needs both: equal sides and equal angles.",
+  "say": [
+   "The angles are equal.",
+   "The sides are not all equal."
+  ],
+  "answer": "No, a rectangle is not a regular polygon.",
+  "pic": {
+   "fp": "184acwv",
+   "see": [
+    [
+     "Regular means 2 things: all angles are equal AND all sides are equal. Check the angles first.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "b",
+        "right": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now check the sides. Put 1 mark on each long side and 2 marks on each short side.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "b",
+        "right": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "ticks": [
+         1,
+         2,
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So decide: are all the angles equal AND all the sides equal? Circle yes or no.",
+     "="
+    ]
+   ]
+  },
+  "note": "A square is a special rectangle, and it is regular. The card means rectangles in general."
+ },
+ "warm-2": {
+  "goal": "We decide: how 2/8 and 5/8 compare.",
+  "steps": [
+   "Both fractions are eighths. The parts are the same size.",
+   "2/8 has 2 parts. 5/8 has 5 parts.",
+   "So 5 parts is more than 2 parts. Circle 5/8."
+  ],
+  "why": "When the parts are the same size, more parts is a bigger fraction.",
+  "say": [
+   "The parts are the same size.",
+   "I compare how many parts."
+  ],
+  "answer": "5/8 is bigger.",
+  "pic": {
+   "fp": "1sza92f",
+   "see": [
+    [
+     "Draw 2 bars of the same length. Cut each one into 8 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8,
+        "2/8"
+       ],
+       [
+        0,
+        8,
+        "5/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade 2 parts of the first bar and 5 parts of the second bar.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        8,
+        "2/8",
+        "o"
+       ],
+       [
+        5,
+        8,
+        "5/8",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fraction with more of the bar shaded.",
+     "="
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a compound shape with an area of 20 squares.",
+  "steps": [
+   "Draw a 4 by 4 square: 4 × 4 = 16.",
+   "Find how many more: 20 − 16 = 4 squares.",
+   "Draw a 2 by 2 square that touches it: 2 × 2 = 4.",
+   "So 16 + 4 = 20. The shape has an area of 20 squares."
+  ],
+  "why": "The areas of the 2 rectangles add up to the area of the whole shape.",
+  "say": [
+   "I draw 2 rectangles.",
+   "I add the 2 areas.",
+   "The total must be 20."
+  ],
+  "answer": "One answer is a 4 by 4 square joined to a 2 by 2 square: 16 + 4 = 20 squares.",
+  "pic": {
+   "fp": "148v8na",
+   "make": [
+    [
+     "Take 20 square tiles.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "as": "sq"
+     }
+    ],
+    [
+     "Use some tiles to make 1 rectangle. Here are 3 rows of 4: 12 tiles.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 4,
+      "as": "sq"
+     }
+    ],
+    [
+     "Count the tiles that are left: 8. Make them into another rectangle.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": [
+       12,
+       8
+      ],
+      "as": "cube",
+      "names": [
+       "used",
+       "left"
+      ],
+      "c": "b"
+     }
+    ],
+    [
+     "Push the 2 rectangles together along a side. If they make 1 big rectangle, slide one.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          5,
+          1
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "12 tiles"
+       }
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "A compound shape is made of 2 rectangles. Draw the first one: 4 by 3 is 12 squares.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          5,
+          1
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "We need 20 squares. How many more squares do we need? 20 − 12 = 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20 squares",
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          8,
+          "8 more",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Think of a rectangle with 8 squares. It must touch the first one, but not make 1 big rectangle.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          5,
+          1
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "12"
+       }
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "So draw 2 rectangles that touch. Count all the squares to check that there are 20.",
+     "="
+    ]
+   ]
+  },
+  "note": "Many answers: any shape made of rectangles with 20 squares in all."
  }
 }

@@ -15,7 +15,55 @@
    "42 is in the count.",
    "Circle 42."
   ],
-  "answer": "42 is a multiple of 6."
+  "answer": "42 is a multiple of 6.",
+  "pic": {
+   "fp": "1u4vwa4",
+   "see": [
+    [
+     "Count in 6s. Shade 6, 12, 18, 24, 30.",
+     {
+      "k": "sq100",
+      "nums": true,
+      "shade": [
+       6,
+       12,
+       18,
+       24,
+       30
+      ]
+     }
+    ],
+    [
+     "Keep counting in 6s. Go past 50.",
+     {
+      "+": 1,
+      "shade": [
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54
+      ]
+     }
+    ],
+    [
+     "So find 26, 32, 42 and 50. Circle the one that is shaded.",
+     {
+      "+": 1,
+      "ring": [
+       26,
+       32,
+       42,
+       50
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: 0.7 as hundredths.",

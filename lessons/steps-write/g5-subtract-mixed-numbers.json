@@ -329,5 +329,76 @@
    "The answer is 3 1/4."
   ],
   "answer": "5 1/2 − 2 1/4 = 3 1/4."
+ },
+ "pre-2": {
+  "goal": "We decide: is 3/8 enough to take away 1/2?",
+  "steps": [
+   "Change 1/2 to eighths: 1/2 = 4/8.",
+   "Compare 3/8 and 4/8.",
+   "So 3/8 is less than 4/8. Write No. 3/8 is not enough."
+  ],
+  "why": "To take away 1/2, we need 4 eighths or more.",
+  "say": [
+   "1/2 is 4 eighths.",
+   "3 is less than 4."
+  ],
+  "answer": "No. 1/2 = 4/8, and 3/8 is less than 4/8.",
+  "pic": {
+   "fp": "1g4nbo",
+   "see": [
+    [
+     "Draw 3/8: 8 equal parts, 3 colored.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 1/2 on a bar of the same length. Cut it into eighths: 1/2 = 4/8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ],
+       [
+        1,
+        2,
+        "1/2",
+        "g",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare the lengths. Can you take 1/2 out of 3/8? Write Yes or No.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ],
+       [
+        4,
+        8,
+        "4/8",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -59,7 +59,262 @@
    "1 year is 12 months.",
    "52 weeks, 365 days."
   ],
-  "answer": "1 day = 24 hours. 1 year = 12 months = 52 weeks = 365 days (366 in a leap year)."
+  "answer": "1 day = 24 hours. 1 year = 12 months = 52 weeks = 365 days (366 in a leap year).",
+  "pic": {
+   "fp": "1pjls84",
+   "make": [
+    [
+     "Turn the hour hand once around: midnight to noon. Turn it again: noon to midnight. That is 1 day.",
+     {
+      "k": "clock",
+      "times": [
+       "12:00",
+       "12:00",
+       "12:00"
+      ],
+      "names": [
+       "midnight",
+       "noon",
+       "midnight"
+      ]
+     }
+    ],
+    [
+     "Put the month cards in order. Count them.",
+     {
+      "k": "cards",
+      "items": [
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr",
+       "May",
+       "Jun",
+       "Jul",
+       "Aug",
+       "Sep",
+       "Oct",
+       "Nov",
+       "Dec"
+      ],
+      "w": 4
+     }
+    ],
+    [
+     "Look at a calendar. 1 row is 1 week: 7 days. Count all the rows in a year.",
+     {
+      "k": "tab",
+      "head": [
+       "Sun",
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu",
+       "Fri",
+       "Sat"
+      ],
+      "rows": [
+       [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 day. The clock goes around 2 times: 12 hours and 12 hours.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 day = ? hours",
+        "parts": [
+         [
+          12,
+          "12 hours",
+          "o"
+         ],
+         [
+          12,
+          "12 hours",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "midnight to noon"
+         ],
+         [
+          1,
+          1,
+          "noon to midnight"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 1 year. Write a part for each month. Count the parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 year = ? months",
+        "parts": [
+         [
+          1,
+          "Jan",
+          "o"
+         ],
+         [
+          1,
+          "Feb",
+          "o"
+         ],
+         [
+          1,
+          "Mar",
+          "o"
+         ],
+         [
+          1,
+          "Apr",
+          "o"
+         ],
+         [
+          1,
+          "May",
+          "o"
+         ],
+         [
+          1,
+          "Jun",
+          "o"
+         ],
+         [
+          1,
+          "Jul",
+          "o"
+         ],
+         [
+          1,
+          "Aug",
+          "o"
+         ],
+         [
+          1,
+          "Sep",
+          "o"
+         ],
+         [
+          1,
+          "Oct",
+          "o"
+         ],
+         [
+          1,
+          "Nov",
+          "o"
+         ],
+         [
+          1,
+          "Dec",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the weeks. 3 months is 13 weeks. A year has 4 of these.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 13,
+      "as": "sq",
+      "c1": "o",
+      "top": "1 year: 13 weeks in each row"
+     }
+    ],
+    [
+     "Write the days of each month. Add them all. A leap year has 1 more day.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "Jan 31",
+        "Feb 28",
+        "Mar 31",
+        "Apr 30"
+       ],
+       [
+        "May 31",
+        "Jun 30",
+        "Jul 31",
+        "Aug 31"
+       ],
+       [
+        "Sep 30",
+        "Oct 31",
+        "Nov 30",
+        "Dec 31"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the 4 facts.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 day",
+        "? hours"
+       ],
+       [
+        "1 year",
+        "? months"
+       ],
+       [
+        "1 year",
+        "? weeks"
+       ],
+       [
+        "1 year",
+        "? days"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 3 weeks in days on the double number line.",
@@ -157,7 +412,160 @@
    "2 weeks = 14 days: true.",
    "2 days = 48 hours: true."
   ],
-  "answer": "1 hour = 100 minutes: False. 2 weeks = 14 days: True. 2 days = 48 hours: True."
+  "answer": "1 hour = 100 minutes: False. 2 weeks = 14 days: True. 2 days = 48 hours: True.",
+  "pic": {
+   "fp": "4faa7c",
+   "make": [
+    [
+     "Turn the minute hand once around: 1 hour. Count in 5s. Do you get to 100?",
+     {
+      "k": "clock",
+      "times": [
+       "1:00",
+       "2:00"
+      ],
+      "names": [
+       "start",
+       "1 hour later"
+      ]
+     }
+    ],
+    [
+     "Lay out 2 weeks of calendar days. Each row has 7 days. Count them.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 7,
+      "as": "sq",
+      "c1": "o",
+      "top": "7 days in each row"
+     }
+    ],
+    [
+     "Lay 2 strips for 2 days. Each day is 24 hours. Add them.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2 days",
+        "n": [
+         2,
+         24,
+         "24 hours",
+         "o"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 1 hour = 100 minutes. Draw 1 hour: 60 minutes. Draw 100 minutes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 hour",
+        "parts": [
+         [
+          60,
+          "60 min",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "100 min",
+        "parts": [
+         [
+          100,
+          "100 min",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 2 weeks = 14 days. Jump 7 days for each week. Where do you land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "lab": [
+       0,
+       7
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "1 week"
+       ],
+       [
+        7,
+        14,
+        "1 week"
+       ]
+      ],
+      "ask": [
+       14
+      ]
+     }
+    ],
+    [
+     "Look at 2 days = 48 hours. Draw 24 hours 2 times. Add 24 + 24.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2 days",
+        "n": [
+         2,
+         24,
+         "24 hours",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So use the 3 pictures. Circle True or False for each one.",
+     {
+      "k": "tab",
+      "head": [
+       "Sentence",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "1 hour = 100 minutes",
+        "?"
+       ],
+       [
+        "2 weeks = 14 days",
+        "?"
+       ],
+       [
+        "2 days = 48 hours",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 2 days in hours.",
@@ -227,17 +635,173 @@
   "goal": "We decide: is Joud right about 52 days?",
   "steps": [
    "1 week is 7 days. Count in 7s: 7 × 7 = 49.",
-   "52 − 49 = 3 days are left over.",
-   "52 days is 7 weeks and 3 days.",
-   "So circle No. 52 days = 7 weeks and 3 days."
+   "52 is not a multiple of 7. Some days are left over.",
+   "Left-over days are still days. We can write weeks and days.",
+   "So 52 − 49 = 3. 52 days = 7 weeks and 3 days. Circle No."
   ],
-  "why": "Days left over are still days: 52 days is 7 weeks and 3 days.",
+  "why": "Days left over are still days: write the weeks, then the days.",
   "say": [
    "7 × 7 = 49.",
    "3 days are left over.",
    "Joud is not right."
   ],
-  "answer": "No. 52 days = 7 weeks and 3 days."
+  "answer": "No. 52 days = 7 weeks and 3 days.",
+  "pic": {
+   "fp": "sb9ugp",
+   "make": [
+    [
+     "Take 52 counters. Each counter is 1 day.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 13,
+      "c1": "o"
+     }
+    ],
+    [
+     "1 week is 7 days. Put 7 counters in each group.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 7,
+      "names": "1 week",
+      "c": "o"
+     }
+    ],
+    [
+     "Keep making groups of 7. Look at the counters that are left over.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 7,
+      "names": "1 week",
+      "left": 3,
+      "c": "o"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 0 to 52 days. 1 week is a jump of 7.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 52,
+      "step": 1,
+      "lab": [
+       0,
+       7,
+       52
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "+ 7"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 7. The last jump lands on 49, not on 52.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 52,
+      "step": 1,
+      "lab": [
+       0,
+       7,
+       14,
+       21,
+       28,
+       35,
+       42,
+       49
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        ""
+       ],
+       [
+        7,
+        14,
+        ""
+       ],
+       [
+        14,
+        21,
+        ""
+       ],
+       [
+        21,
+        28,
+        ""
+       ],
+       [
+        28,
+        35,
+        ""
+       ],
+       [
+        35,
+        42,
+        ""
+       ],
+       [
+        42,
+        49,
+        ""
+       ]
+      ],
+      "pts": [
+       [
+        52,
+        "52",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Joud is right that 52 is not a multiple of 7. Look at the days from 49 to 52.",
+     {
+      "k": "line",
+      "lo": 42,
+      "hi": 54,
+      "step": 1,
+      "lab": [
+       42,
+       49,
+       52
+      ],
+      "jumps": [
+       [
+        42,
+        49,
+        "1 week"
+       ],
+       [
+        49,
+        52,
+        "? days"
+       ]
+      ]
+     }
+    ],
+    [
+     "So can you write weeks and days? Circle Yes or No. Fill the boxes.",
+     {
+      "k": "eq",
+      "rows": [
+       "52 days = ? weeks and ? days"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 7 minutes in seconds.",
@@ -305,7 +869,160 @@
    "Weeks are too long.",
    "A school day is 6 hours."
   ],
-  "answer": "A school day is about c) 6 hours."
+  "answer": "A school day is about c) 6 hours.",
+  "pic": {
+   "fp": "1nf43f1",
+   "make": [
+    [
+     "Clap 6 times. That is about 6 seconds. Is it a school day?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "c1": "o",
+      "top": "6 claps"
+     }
+    ],
+    [
+     "Look at 6 minutes on a clock. You can read a short story.",
+     {
+      "k": "clock",
+      "times": [
+       "7:00"
+      ],
+      "shade": [
+       0,
+       6
+      ],
+      "names": [
+       "6 minutes"
+      ]
+     }
+    ],
+    [
+     "Turn the clock from 7:00, school starts, to 1:00, school ends. Count the hours.",
+     {
+      "k": "clock",
+      "times": [
+       "7:00",
+       "1:00"
+      ],
+      "names": [
+       "school starts",
+       "school ends"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a time line for a school day. Start at 7:00 and end at 1:00.",
+     {
+      "k": "open",
+      "stops": [
+       "7:00",
+       "8:00",
+       "9:00",
+       "10:00",
+       "11:00",
+       "12:00",
+       "1:00"
+      ]
+     }
+    ],
+    [
+     "Jump 1 hour at a time. Count the jumps.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "1 h"
+       ],
+       [
+        1,
+        2,
+        "1 h"
+       ],
+       [
+        2,
+        3,
+        "1 h"
+       ],
+       [
+        3,
+        4,
+        "1 h"
+       ],
+       [
+        4,
+        5,
+        "1 h"
+       ],
+       [
+        5,
+        6,
+        "1 h"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 6 minutes next to it. It is tiny. 6 seconds is even shorter.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "school day",
+        "n": [
+         6,
+         60,
+         "1 h",
+         "o"
+        ]
+       },
+       {
+        "lab": "6 minutes",
+        "parts": [
+         [
+          6,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 6 weeks. Each box is 1 day. One school day fits in 1 box.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 7,
+      "as": "sq",
+      "on": 1,
+      "c1": "o",
+      "side": "weeks",
+      "top": "7 days in a week"
+     }
+    ],
+    [
+     "So cross out what is too short or too long. Circle 1 answer.",
+     {
+      "k": "cards",
+      "items": [
+       "6 seconds",
+       "6 minutes",
+       "6 hours",
+       "6 weeks"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: who is faster.",
@@ -322,7 +1039,213 @@
    "Mo is 306 seconds.",
    "Eman is faster."
   ],
-  "answer": "Eman is faster: 298 seconds is less than 306 seconds."
+  "answer": "Eman is faster: 298 seconds is less than 306 seconds.",
+  "pic": {
+   "fp": "op1ugq",
+   "make": [
+    [
+     "Put 5 cards of 60 seconds on the table for Mo's 5 minutes.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "60 s",
+        "1 min"
+       ],
+       [
+        "60 s",
+        "1 min"
+       ],
+       [
+        "60 s",
+        "1 min"
+       ],
+       [
+        "60 s",
+        "1 min"
+       ],
+       [
+        "60 s",
+        "1 min"
+       ]
+      ],
+      "w": 6
+     }
+    ],
+    [
+     "Add a card of 6 seconds. Add all of Mo's seconds.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        [
+         "60 s",
+         "1 min"
+        ],
+        [
+         "60 s",
+         "1 min"
+        ],
+        [
+         "60 s",
+         "1 min"
+        ],
+        [
+         "60 s",
+         "1 min"
+        ],
+        [
+         "60 s",
+         "1 min"
+        ],
+        [
+         "6 s",
+         ""
+        ]
+       ],
+       "w": 6
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "60 + 60 + 60 + 60 + 60 + 6 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Put Eman's card next to Mo's: 298 seconds. The runner with less time is faster.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "5 min 6 s",
+        "Mo"
+       ],
+       [
+        "298 s",
+        "Eman"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 5 minutes, 6 seconds and 298 seconds.",
+     {
+      "k": "story",
+      "nums": [
+       "Mo: 5 minutes 6 seconds",
+       "Eman: 298 seconds"
+      ],
+      "q": "Who is faster?"
+     }
+    ],
+    [
+     "Draw Mo's time. 5 minutes is 5 × 60 = 300 seconds. The small green part is 6 seconds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Mo",
+        "parts": [
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          6,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "300 s"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add 6 seconds: 300 + 6 = 306. Mark 306 and 298 on a line.",
+     {
+      "k": "line",
+      "lo": 294,
+      "hi": 308,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        306,
+        "Mo",
+        "g"
+       ],
+       [
+        298,
+        "Eman",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare 306 and 298. Fewer seconds is faster. Write the name.",
+     [
+      {
+       "k": "line",
+       "lo": 294,
+       "hi": 308,
+       "step": 1,
+       "lab": 2,
+       "pts": [
+        [
+         306,
+         "Mo",
+         "g"
+        ],
+        [
+         298,
+         "Eman",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "? is faster"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",

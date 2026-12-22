@@ -252,5 +252,369 @@
    "The input is 13."
   ],
   "answer": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13."
+ },
+ "pre-1": {
+  "goal": "We find: what undoes × 5.",
+  "steps": [
+   "Try 2: 2 × 5 = 10.",
+   "Now go back from 10 to 2.",
+   "Share 10 into 5 equal parts. Keep 1 part.",
+   "So 10 ÷ 5 = 2. We are back at 2: ÷ 5 undoes × 5."
+  ],
+  "why": "× makes 5 equal groups. ÷ goes back to 1 group.",
+  "say": [
+   "× 5 makes 5 equal groups.",
+   "÷ 5 goes back to 1 group."
+  ],
+  "answer": "÷ 5 undoes × 5.",
+  "pic": {
+   "fp": "1fhf98x",
+   "see": [
+    [
+     "Start with 2. × 5 makes 5 equal parts of 2. That is 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ],
+        "lab": "start"
+       },
+       {
+        "lab": "× 5",
+        "n": [
+         5,
+         2,
+         "2",
+         "o"
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "Now go back. How do you get from 10 to just 1 of the 5 equal parts?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ],
+        "lab": "start"
+       },
+       {
+        "lab": "go back",
+        "n": [
+         5,
+         2,
+         "2",
+         "o"
+        ],
+        "shade": 1,
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "So write what takes 10 back to 2.",
+     {
+      "k": "mach",
+      "ops": [
+       "× 5"
+      ],
+      "out": "10",
+      "in": "2",
+      "back": [
+       "?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 3.47 rounded to the nearest tenth.",
+  "steps": [
+   "3.47 is between 3.4 and 3.5.",
+   "Look at the hundredths digit: 7.",
+   "7 is 5 or more, and 5 or more rounds up.",
+   "So 3.47 rounds to 3.5."
+  ],
+  "why": "3.47 is only 3 hundredths from 3.5. It is 7 hundredths from 3.4.",
+  "say": [
+   "3.47 is between 3.4 and 3.5.",
+   "It is closer to 3.5."
+  ],
+  "answer": "3.47 rounded to the nearest tenth is 3.5.",
+  "pic": {
+   "fp": "16jdxuk",
+   "see": [
+    [
+     "3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.",
+     {
+      "k": "line",
+      "lo": 3.4,
+      "hi": 3.5,
+      "step": 0.01,
+      "lab": "ends",
+      "pts": [
+       [
+        3.47,
+        "3.47"
+       ]
+      ],
+      "fmt": "d1"
+     }
+    ],
+    [
+     "Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        3.47,
+        3.4,
+        "7 hundredths",
+        "b"
+       ],
+       [
+        3.47,
+        3.5,
+        "3 hundredths",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the end that is closer to 3.47.",
+     {
+      "+": 1,
+      "half": 3.45
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: one step that does the same as two steps.",
+  "steps": [
+   "× 5 then × 2: input 1 gives 10. Input 2 gives 20.",
+   "+ 12 then − 2: input 1 gives 11. Input 2 gives 12.",
+   "× 8 then ÷ 2: input 1 gives 4. Input 2 gives 8.",
+   "Find one step that works for both inputs.",
+   "So the one steps are × 10, + 10 and × 4."
+  ],
+  "why": "5 groups of 2 are 10. 12 on and 2 back is 10 on. Half of 8 groups is 4 groups.",
+  "say": [
+   "Two steps can be one step.",
+   "Test it with two inputs."
+  ],
+  "answer": "The one steps are × 10, + 10 and × 4.",
+  "pic": {
+   "fp": "hzikic",
+   "make": [
+    [
+     "Take 1 cube. × 5 makes 5 cubes. × 2 makes 2 groups of 5. Count the cubes.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 5,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 1 cube. Put 12 more, then take 2 away. How many more than 1 are there now?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 13,
+      "as": "cube",
+      "cuts": [
+       1
+      ],
+      "xo": 2
+     }
+    ],
+    [
+     "Take 1 cube. × 8 makes 8 cubes. ÷ 2: share them into 2 groups and keep 1 group.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 4,
+      "as": "cube",
+      "names": [
+       "keep",
+       ""
+      ],
+      "ring": [
+       0
+      ]
+     }
+    ],
+    [
+     "Now start with 2 cubes. Do the 2 steps, then your one step. Do both end the same?",
+     [
+      {
+       "k": "mach",
+       "ops": [
+        "× 5",
+        "× 2"
+       ],
+       "out": "20",
+       "in": "2",
+       "mid": [
+        "10"
+       ]
+      },
+      {
+       "k": "mach",
+       "ops": [
+        "?"
+       ],
+       "out": "20",
+       "in": "2"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Put in 1. Do × 5, then × 2. What one step goes from 1 to 10?",
+     [
+      {
+       "k": "mach",
+       "ops": [
+        "× 5",
+        "× 2"
+       ],
+       "out": "10",
+       "in": "1",
+       "mid": [
+        "5"
+       ]
+      },
+      {
+       "k": "mach",
+       "ops": [
+        "?"
+       ],
+       "out": "10",
+       "in": "1"
+      }
+     ]
+    ],
+    [
+     "Put in 1. Jump 12 on, then 2 back. How far from 1 is the end?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 14,
+      "step": 1,
+      "jumps": [
+       [
+        1,
+        13,
+        "+ 12"
+       ],
+       [
+        13,
+        11,
+        "− 2",
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        1,
+        ""
+       ],
+       [
+        11,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Put in 1. Do × 8, then ÷ 2. What one step goes from 1 to 4?",
+     [
+      {
+       "k": "mach",
+       "ops": [
+        "× 8",
+        "÷ 2"
+       ],
+       "out": "4",
+       "in": "1",
+       "mid": [
+        "8"
+       ]
+      },
+      {
+       "k": "mach",
+       "ops": [
+        "?"
+       ],
+       "out": "4",
+       "in": "1"
+      }
+     ]
+    ],
+    [
+     "Put in 2 as well. Your one step must work for 1 and for 2.",
+     {
+      "k": "tab",
+      "head": [
+       "Two steps",
+       "input 1",
+       "input 2"
+      ],
+      "rows": [
+       [
+        "× 5 then × 2",
+        "10",
+        "20"
+       ],
+       [
+        "+ 12 then − 2",
+        "11",
+        "12"
+       ],
+       [
+        "× 8 then ÷ 2",
+        "4",
+        "8"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "So write one step for each line.",
+     {
+      "k": "eq",
+      "rows": [
+       "× 5 then × 2 = ?",
+       "+ 12 then − 2 = ?",
+       "× 8 then ÷ 2 = ?"
+      ],
+      "size": 32
+     }
+    ]
+   ]
+  }
  }
 }

@@ -315,5 +315,560 @@
    "6.3 − 2.5 = 3.8."
   ],
   "answer": "a) 3.8"
+ },
+ "youdo-7": {
+  "goal": "We decide: is Jaber right that 6.4 − 2.7 = 4.3?",
+  "steps": [
+   "4 tenths is not enough to take away 7 tenths.",
+   "Exchange 1 one for 10 tenths: 14 − 7 = 7 tenths.",
+   "Ones: 5 − 2 = 3.",
+   "So circle No. 6.4 − 2.7 = 3.7, not 4.3. Jaber did 7 − 4 in the tenths."
+  ],
+  "why": "We take the bottom number from the top number. When the top digit is too small, we exchange.",
+  "say": [
+   "4 tenths is not enough.",
+   "Exchange 1 one for 10 tenths.",
+   "14 minus 7 is 7."
+  ],
+  "answer": "No. 6.4 − 2.7 = 3.7. Jaber did 7 − 4 and did not exchange.",
+  "pic": {
+   "fp": "bl27rh",
+   "make": [
+    [
+     "Make 6.4 with counters: 6 ones and 4 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 6,
+        "t": 4
+       }
+      ],
+      "rows": [
+       "6.4"
+      ]
+     }
+    ],
+    [
+     "Exchange 1 one for 10 tenths. It is still 6.4. There are 14 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 5,
+        "t": 14
+       }
+      ],
+      "add": {
+       "t": 10
+      }
+     }
+    ],
+    [
+     "Take away 2.7: 7 tenths and 2 ones. Count what is left. Is it 4.3?",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 5,
+        "t": 14
+       }
+      ],
+      "gone": {
+       "O": 2,
+       "t": 7
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at what Jaber did. The tenths say 3. Jaber did 7 − 4, not 4 − 7.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.4",
+       "2.7"
+      ],
+      "ans": "4.3",
+      "hi": [
+       -1
+      ],
+      "heads": true
+     }
+    ],
+    [
+     "Look at 6.4. We have 4 tenths. Can we take 7 tenths away?",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 6,
+        "t": 4
+       }
+      ],
+      "hl": [
+       "t"
+      ],
+      "rows": [
+       "6.4"
+      ]
+     }
+    ],
+    [
+     "4 is not enough. Exchange 1 one for 10 tenths. Now there are 14 tenths.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.4",
+       "2.7"
+      ],
+      "ans": "?",
+      "ex": {
+       "0": "5",
+       "-1": "14"
+      },
+      "hi": [
+       -1
+      ],
+      "heads": true
+     }
+    ],
+    [
+     "Tenths: 14 − 7 = 7. The answer must end in 7 tenths, not 3.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.4",
+       "2.7"
+      ],
+      "ans": "_.7",
+      "ex": {
+       "0": "5",
+       "-1": "14"
+      },
+      "hi": [
+       -1
+      ],
+      "heads": true
+     }
+    ],
+    [
+     "So finish the subtraction. Is it the same as Jaber's answer? Circle Yes or No.",
+     {
+      "k": "eq",
+      "rows": [
+       "6.4 − 2.7 = ?",
+       [
+        "Jaber: 4.3"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "1 tenth = 10 hundredths. They are the same size. True.",
+   "4.6 − 1.9 = 2.7, not 3.3. False.",
+   "5.0 − 2.4 = 2.6. True.",
+   "So circle True, False, True."
+  ],
+  "why": "A sentence is true only when both sides have the same value.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "Work it out, then compare."
+  ],
+  "answer": "True. False (4.6 − 1.9 = 2.7). True.",
+  "pic": {
+   "fp": "1ovi3ec",
+   "make": [
+    [
+     "Take 1 tenth. Exchange it for hundredths. How many hundredths do you get?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 1
+       },
+       {
+        "h": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Make 4.6. Exchange 1 one for 10 tenths. Take away 1.9. Is 3.3 left?",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 16
+       }
+      ],
+      "gone": {
+       "O": 1,
+       "t": 9
+      }
+     }
+    ],
+    [
+     "Make 5.0. Exchange 1 one for 10 tenths. Take away 2.4. Is 2.6 left?",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "cnt": [
+       {
+        "O": 4,
+        "t": 10
+       }
+      ],
+      "gone": {
+       "O": 2,
+       "t": 4
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at sentence 1. Shade 1 tenth, 1 column. Then shade 10 hundredths, 10 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       10,
+       10
+      ],
+      "names": [
+       "1 tenth",
+       "10 hundredths"
+      ]
+     }
+    ],
+    [
+     "Look at 4.6 − 1.9. Start at 4.6. Jump back 1, then back 0.9. Is it 3.3?",
+     {
+      "k": "line",
+      "lo": 2,
+      "hi": 5,
+      "step": 0.1,
+      "lab": 1,
+      "pts": [
+       [
+        4.6,
+        "4.6"
+       ]
+      ],
+      "ring": [
+       3.3
+      ],
+      "jumps": [
+       [
+        4.6,
+        3.6,
+        "− 1"
+       ],
+       [
+        3.6,
+        2.7,
+        "− 0.9"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 5.0 − 2.4. Start at 5. Jump back 2, then back 0.4. Is it 2.6?",
+     {
+      "k": "line",
+      "lo": 2,
+      "hi": 5,
+      "step": 0.1,
+      "lab": 1,
+      "pts": [
+       [
+        5,
+        "5.0"
+       ]
+      ],
+      "ring": [
+       2.6
+      ],
+      "jumps": [
+       [
+        5,
+        3,
+        "− 2"
+       ],
+       [
+        3,
+        2.6,
+        "− 0.4"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "eq",
+      "rows": [
+       "1 tenth = 10 hundredths",
+       "4.6 − 1.9 = 3.3",
+       "5.0 − 2.4 = 2.6"
+      ],
+      "size": 32
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much further Dana walks, and how far they walk in total.",
+  "steps": [
+   "1. How much further: subtract. Exchange 1 tenth for 10 hundredths.",
+   "Hundredths: 12 − 5 = 7. Tenths: 5 − 2 = 3. Ones: 5 − 3 = 2.",
+   "2. In total: add. Hundredths: 2 + 5 = 7. Tenths: 6 + 2 = 8. Ones: 5 + 3 = 8.",
+   "So 5.62 − 3.25 = 2.37 km further. 5.62 + 3.25 = 8.87 km in total."
+  ],
+  "why": "The gap between 2 amounts is a subtraction. Both amounts together are an addition.",
+  "say": [
+   "Subtract to find the gap.",
+   "Add to find the total."
+  ],
+  "answer": "1. Dana walks 2.37 km further. 2. They walk 8.87 km in total.",
+  "pic": {
+   "fp": "swavmh",
+   "make": [
+    [
+     "Cut a paper strip for each walk. Line them up at the left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Dana",
+        "parts": [
+         [
+          5.62,
+          "5.62 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Rashid",
+        "parts": [
+         [
+          3.25,
+          "3.25 km",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the extra part of Dana's strip. That is how much further Dana walks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Dana",
+        "parts": [
+         [
+          5.62,
+          "5.62 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Rashid",
+        "parts": [
+         [
+          3.25,
+          "3.25 km",
+          "g"
+         ],
+         [
+          2.37,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 strips end to end. That is how far they walk in total.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          5.62,
+          "5.62 km",
+          "o"
+         ],
+         [
+          3.25,
+          "3.25 km",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "Dana"
+         ],
+         [
+          1,
+          1,
+          "Rashid"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 5.62 km and 3.25 km.",
+     {
+      "k": "story",
+      "nums": [
+       "Dana 5.62 km",
+       "Rashid 3.25 km"
+      ],
+      "q": "How much further does Dana walk? How far do they walk in total?"
+     }
+    ],
+    [
+     "Question 1. Draw 2 bars. The gap is how much further.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Dana",
+        "parts": [
+         [
+          5.62,
+          "5.62 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Rashid",
+        "parts": [
+         [
+          3.25,
+          "3.25 km",
+          "g"
+         ],
+         [
+          2.37,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find the gap: subtract. 2 hundredths is not enough to take 5 away. Exchange 1 tenth for 10 hundredths.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "5.62",
+       "3.25"
+      ],
+      "ans": "?",
+      "ex": {
+       "-1": "5",
+       "-2": "12"
+      },
+      "heads": true
+     }
+    ],
+    [
+     "Question 2. Draw the bars end to end. Find the whole: add.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           5.62,
+           "5.62 km",
+           "o"
+          ],
+          [
+           3.25,
+           "3.25 km",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "Dana"
+          ],
+          [
+           1,
+           1,
+           "Rashid"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "5.62",
+        "3.25"
+       ],
+       "ans": "?"
+      }
+     ]
+    ],
+    [
+     "So work out both. Write the 2 answers in km.",
+     {
+      "k": "eq",
+      "rows": [
+       "5.62 − 3.25 = ? km",
+       "5.62 + 3.25 = ? km"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

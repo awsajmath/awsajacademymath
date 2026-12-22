@@ -74,7 +74,204 @@
    "Pounds are too heavy.",
    "Circle 5 ounces."
   ],
-  "answer": "Circle 5 ounces."
+  "answer": "Circle 5 ounces.",
+  "pic": {
+   "fp": "1gfv3u5",
+   "make": [
+    [
+     "Put an apple on one side and a 1-pound bag on the other side. The bag is heavier.",
+     {
+      "k": "bal",
+      "l": [
+       "apple"
+      ],
+      "r": [
+       "1 pound"
+      ],
+      "tilt": "r"
+     }
+    ],
+    [
+     "Take the bag off. Put on 1-ounce weights, one at a time. After 2 ounces the apple is still heavier.",
+     {
+      "k": "bal",
+      "l": [
+       "apple"
+      ],
+      "r": [
+       "1 oz",
+       "1 oz"
+      ],
+      "tilt": "l"
+     }
+    ],
+    [
+     "Put the apple on a scale. Once around is 16 ounces: 1 pound. How far does the pointer go?",
+     {
+      "k": "dial",
+      "max": 16,
+      "step": 1,
+      "lab": 4,
+      "unit": "ounces"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "An apple is lighter than a 1-pound bag. Draw 1 pound: 16 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 pound",
+        "n": [
+         16,
+         1,
+         "1",
+         "y"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 5 ounces and 5 pounds. Which one is less than the 1-pound bag?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 pound",
+        "parts": [
+         [
+          16,
+          "16 oz",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "5 ounces",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "5 pounds",
+        "n": [
+         5,
+         16,
+         "16 oz",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 kilogram is about 35 ounces. 5 kilograms is heavier than 5 pounds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 pound",
+        "parts": [
+         [
+          16,
+          "16",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "5 ounces",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "5 pounds",
+        "n": [
+         5,
+         16,
+         "16",
+         "g"
+        ]
+       },
+       {
+        "lab": "5 kilograms",
+        "n": [
+         5,
+         35.27,
+         "35",
+         "p"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "A ton is as heavy as a car. 5 tons is like 5 cars.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "5 ounces",
+        "5 slices of bread"
+       ],
+       [
+        "5 pounds",
+        "5 bags of sugar"
+       ],
+       [
+        "5 kilograms",
+        "5 liters of water"
+       ],
+       [
+        "5 tons",
+        "about 5 cars"
+       ]
+      ],
+      "w": 2,
+      "now": [
+       3
+      ]
+     }
+    ],
+    [
+     "So circle the mass that is lighter than a 1-pound bag.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "5 ounces",
+        "5 slices of bread"
+       ],
+       [
+        "5 pounds",
+        "5 bags of sugar"
+       ],
+       [
+        "5 kilograms",
+        "5 liters of water"
+       ],
+       [
+        "5 tons",
+        "about 5 cars"
+       ]
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 3 pounds in ounces.",
@@ -123,7 +320,180 @@
    "2 feet = 24 inches.",
    "Circle >."
   ],
-  "answer": "2 feet > 20 inches. Circle >."
+  "answer": "2 feet > 20 inches. Circle >.",
+  "pic": {
+   "fp": "v4yh1c",
+   "make": [
+    [
+     "Take a 1-foot ruler. Look at the end: 1 foot is 12 inches.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Put 2 rulers end to end. That is 2 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 feet",
+        "n": [
+         2,
+         12,
+         "12 inches",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a strip 20 inches long. Put it under the rulers. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 feet",
+        "n": [
+         2,
+         12,
+         "12 inches",
+         "o"
+        ]
+       },
+       {
+        "lab": "strip",
+        "parts": [
+         [
+          20,
+          "20 inches",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 foot is 12 inches: jump 12.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ]
+      ]
+     }
+    ],
+    [
+     "2 feet: jump 12 again. 12 + 12 = 24 inches.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ],
+       [
+        12,
+        24,
+        "1 foot"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark 20 inches on the same line. Which is farther from 0?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       20,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ],
+       [
+        12,
+        24,
+        "1 foot"
+       ]
+      ],
+      "ring": [
+       20
+      ]
+     }
+    ],
+    [
+     "So write the sign: >, < or =.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        20,
+        24
+       ],
+       "jumps": [
+        [
+         0,
+         12,
+         "1 foot"
+        ],
+        [
+         12,
+         24,
+         "1 foot"
+        ]
+       ],
+       "ring": [
+        20
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 feet ? 20 inches"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the missing number in the table.",
@@ -253,7 +623,170 @@
    "3 pounds = 48 ounces.",
    "Circle <."
   ],
-  "answer": "3 pounds < 50 ounces. Circle <."
+  "answer": "3 pounds < 50 ounces. Circle <.",
+  "pic": {
+   "fp": "q7k4p1",
+   "make": [
+    [
+     "1 cube is 1 ounce. Put 16 cubes in a bag. That is 1 pound.",
+     {
+      "k": "grp",
+      "n": 1,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Make 3 bags: 3 pounds.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Put the cubes from the bags in rows of 10. Do they fill 5 rows, 50 cubes?",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 10,
+      "as": "cube",
+      "on": 48,
+      "top": "3 pounds"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 pound is 16 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 pound",
+        "parts": [
+         [
+          16,
+          "16 oz",
+          "o"
+         ],
+         [
+          32,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "3 pounds is 3 groups of 16 ounces: 3 × 16 = 48 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 pounds",
+        "n": [
+         3,
+         16,
+         "16 oz",
+         "o"
+        ],
+        "top": "48 ounces"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 50 ounces under it. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 pounds",
+        "n": [
+         3,
+         16,
+         "16 oz",
+         "o"
+        ],
+        "top": "48 ounces"
+       },
+       {
+        "lab": "50 ounces",
+        "parts": [
+         [
+          50,
+          "50 oz",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look closer on a number line. Which is farther along: 48 or 50?",
+     {
+      "k": "line",
+      "lo": 46,
+      "hi": 51,
+      "step": 1,
+      "pts": [
+       [
+        48,
+        "3 pounds",
+        "o"
+       ],
+       [
+        50,
+        "50 ounces",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the sign: >, < or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "3 pounds",
+         "n": [
+          3,
+          16,
+          "16 oz",
+          "o"
+         ]
+        },
+        {
+         "lab": "50 ounces",
+         "parts": [
+          [
+           50,
+           "50 oz",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 pounds ? 50 ounces"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing numbers in the table.",
@@ -286,7 +819,264 @@
    "Add 6 inches.",
    "Hamad is 54 inches."
   ],
-  "answer": "Hamad is 54 inches tall."
+  "answer": "Hamad is 54 inches tall.",
+  "pic": {
+   "fp": "e9rv2k",
+   "make": [
+    [
+     "Put 1 ruler on the floor. 1 foot is 12 inches.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Put 4 rulers end to end: 4 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         12,
+         "12 in",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Hamad is 6 inches more. Put a 6-inch strip at the end. Count on from the rulers.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          12,
+          "12 in",
+          "o"
+         ],
+         [
+          12,
+          "12 in",
+          "o"
+         ],
+         [
+          12,
+          "12 in",
+          "o"
+         ],
+         [
+          12,
+          "12 in",
+          "o"
+         ],
+         [
+          6,
+          "6 in",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 4 feet and 6 inches.",
+     {
+      "k": "story",
+      "nums": [
+       "4 feet",
+       "6 inches"
+      ],
+      "q": "How tall is Hamad in inches?"
+     }
+    ],
+    [
+     "Draw the height up the wall. 1 foot is 12 inches: jump 12.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 6,
+      "vert": true,
+      "lab": [
+       0,
+       12
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+ 12"
+       ]
+      ]
+     }
+    ],
+    [
+     "4 feet is 4 jumps of 12: 12, 24, 36, 48.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 6,
+      "vert": true,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       48
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+ 12"
+       ],
+       [
+        12,
+        24,
+        "+ 12"
+       ],
+       [
+        24,
+        36,
+        "+ 12"
+       ],
+       [
+        36,
+        48,
+        "+ 12"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now jump the extra 6 inches.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 6,
+      "vert": true,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       48
+      ],
+      "pts": [
+       [
+        54,
+        "?"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+ 12"
+       ],
+       [
+        12,
+        24,
+        "+ 12"
+       ],
+       [
+        24,
+        36,
+        "+ 12"
+       ],
+       [
+        36,
+        48,
+        "+ 12"
+       ],
+       [
+        48,
+        54,
+        "+ 6"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the inches and write the height.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           6,
+           "6",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "48"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "48 + 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: the best estimate for a laptop.",
@@ -302,7 +1092,168 @@
    "A laptop is about 4.",
    "Circle 4 pounds."
   ],
-  "answer": "Circle b) 4 pounds."
+  "answer": "Circle b) 4 pounds.",
+  "pic": {
+   "fp": "72p820",
+   "make": [
+    [
+     "Put the laptop on one side. Put 4 slices of bread, about 4 ounces, on the other side. The laptop is heavier.",
+     {
+      "k": "bal",
+      "l": [
+       "laptop"
+      ],
+      "r": [
+       "1 oz",
+       "1 oz",
+       "1 oz",
+       "1 oz"
+      ],
+      "tilt": "l"
+     }
+    ],
+    [
+     "Now try 4 paper clips, about 4 grams. The laptop is much heavier.",
+     {
+      "k": "bal",
+      "l": [
+       "laptop"
+      ],
+      "r": [
+       "1 g",
+       "1 g",
+       "1 g",
+       "1 g"
+      ],
+      "tilt": "l"
+     }
+    ],
+    [
+     "Hold a 1-pound bag of sugar. Then hold the laptop. How many bags feel like the laptop?",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1 pound",
+        "a bag of sugar"
+       ],
+       [
+        "laptop",
+        "how many bags?"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Every choice says 4. Only the unit changes. Picture a real thing for each unit.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "a) 4 ounces",
+        "4 slices of bread"
+       ],
+       [
+        "b) 4 pounds",
+        "4 bags of sugar"
+       ],
+       [
+        "c) 4 grams",
+        "4 paper clips"
+       ],
+       [
+        "d) 4 tons",
+        "about 2 cars"
+       ]
+      ],
+      "w": 2
+     }
+    ],
+    [
+     "1 pound is 16 ounces. 4 pounds is much heavier than 4 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4 ounces",
+        "parts": [
+         [
+          4,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "4 pounds",
+        "n": [
+         4,
+         16,
+         "16 oz",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 grams is even lighter than 4 ounces. 4 tons is as heavy as 2 cars.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "a) 4 ounces",
+        "4 slices of bread"
+       ],
+       [
+        "b) 4 pounds",
+        "4 bags of sugar"
+       ],
+       [
+        "c) 4 grams",
+        "4 paper clips"
+       ],
+       [
+        "d) 4 tons",
+        "about 2 cars"
+       ]
+      ],
+      "w": 2,
+      "now": [
+       2,
+       3
+      ]
+     }
+    ],
+    [
+     "So circle the choice that feels like a laptop in your hands.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "a) 4 ounces",
+        "4 slices of bread"
+       ],
+       [
+        "b) 4 pounds",
+        "4 bags of sugar"
+       ],
+       [
+        "c) 4 grams",
+        "4 paper clips"
+       ],
+       [
+        "d) 4 tons",
+        "about 2 cars"
+       ]
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",

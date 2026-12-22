@@ -143,7 +143,137 @@
    "1,000: 3 places.",
    "265.3, 607, 382."
   ],
-  "answer": "26.53 × 10 = 265.3. 6.07 × 100 = 607. 0.382 × 1,000 = 382."
+  "answer": "26.53 × 10 = 265.3. 6.07 × 100 = 607. 0.382 × 1,000 = 382.",
+  "pic": {
+   "fp": "1eje4ez",
+   "make": [
+    [
+     "Make 26.53 with counters. × 10: move every counter 1 column left.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "T": 2,
+        "O": 6,
+        "t": 5,
+        "h": 3
+       },
+       {
+        "H": 2,
+        "T": 6,
+        "O": 5,
+        "t": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Make 6.07. × 100: move every counter 2 columns left.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "O": 6,
+        "h": 7
+       },
+       {
+        "H": 6,
+        "O": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.382. × 1,000: move every counter 3 columns left.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "t": 3,
+        "h": 8,
+        "th": 2
+       },
+       {
+        "H": 3,
+        "T": 8,
+        "O": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "26.53 × 10: every digit moves 1 place left. The decimal point stays.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "26.53",
+       "???.?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "6.07 × 100: every digit moves 2 places left. The 0 moves too.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "6.07",
+       "???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "0.382 × 1,000: every digit moves 3 places left. The tenths go to the hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "0.382",
+       "???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So follow the arrows. Write the 3 answers.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       [
+        "26.53 × 10",
+        "???.?"
+       ],
+       [
+        "6.07 × 100",
+        "???"
+       ],
+       [
+        "0.382 × 1,000",
+        "???"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 4.7 × 100.",
@@ -178,20 +308,161 @@
   "answer": "0.629 × 1,000 = 629."
  },
  "youdo-4": {
-  "goal": "We find: 1.03 × 100.",
+  "goal": "We find: the 3 missing numbers.",
   "steps": [
-   "Write 1.03 in a place value chart: 1 one and 3 hundredths.",
-   "× 100: every digit moves 2 places to the left.",
-   "1 one becomes 1 hundred. 3 hundredths become 3 ones.",
-   "So 1.03 × 100 = 103."
+   "5.5 to 5,500: the digits move 3 places left. That is × 1,000.",
+   "1.03 × 100: the digits move 2 places left. That is 103.",
+   "Something × 10 is 30.44. Go back: 30.44 ÷ 10.",
+   "÷ 10: the digits move 1 place right. That is 3.044.",
+   "So the missing numbers are 1,000, 103 and 3.044."
   ],
-  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 103 ÷ 100 = 1.03.",
+  "why": "× moves digits left. To find a missing first number, go back with ÷: digits move right.",
   "say": [
-   "× 100: 2 places left.",
-   "The digits move.",
-   "1.03 × 100 = 103."
+   "Count the places.",
+   "3 places left is × 1,000.",
+   "Go back with ÷ 10."
   ],
-  "answer": "1.03 × 100 = 103."
+  "answer": "5.5 × 1,000 = 5,500. 1.03 × 100 = 103. 3.044 × 10 = 30.44.",
+  "pic": {
+   "fp": "1klpl63",
+   "make": [
+    [
+     "Make 5.5 and 5,500 with counters. Count the columns from one row to the other.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "O": 5,
+        "t": 5
+       },
+       {
+        "Th": 5,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1.03. × 100: move every counter 2 columns left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "O": 1,
+        "h": 3
+       },
+       {
+        "H": 1,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Make 30.44. It is the number after × 10. To go back, move every counter 1 column right.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "T": 3,
+        "t": 4,
+        "h": 4
+       },
+       {
+        "O": 3,
+        "h": 4,
+        "th": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "5.5 × ? = 5,500. Count how many places each digit moved left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "rows": [
+       "5.5",
+       "5,500"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "1 place is × 10. 2 places is × 100. 3 places is × 1,000. Match your count.",
+     {
+      "k": "tab",
+      "head": [
+       "Digits move left",
+       "Multiply by"
+      ],
+      "rows": [
+       [
+        "1 place",
+        "× 10"
+       ],
+       [
+        "2 places",
+        "× 100"
+       ],
+       [
+        "3 places",
+        "× 1,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "1.03 × 100: every digit moves 2 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "rows": [
+       "1.03",
+       "???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "? × 10 = 30.44. Work backwards: ÷ 10 moves every digit 1 place right.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "rows": [
+       "30.44",
+       "?.???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the 3 missing numbers.",
+     {
+      "k": "eq",
+      "rows": [
+       "5.5 × ? = 5,500",
+       "1.03 × 100 = ?",
+       "? × 10 = 30.44"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 6.058 × 1,000.",
@@ -229,8 +500,8 @@
   "steps": [
    "7.2 × 10 × 10 is 7.2 × 100: 720.",
    "7.2 × 1,000: digits move 3 places left. 7,200.",
-   "720 is less than 7,200.",
-   "So circle <."
+   "Compare 720 and 7,200. Look at the thousands.",
+   "So 720 < 7,200. Circle <."
   ],
   "why": "× 10 × 10 is × 100, which is less than × 1,000.",
   "say": [
@@ -238,15 +509,169 @@
    "720 and 7,200.",
    "Circle <."
   ],
-  "answer": "< (720 is less than 7,200)."
+  "answer": "< (720 is less than 7,200).",
+  "pic": {
+   "fp": "8e5tjm",
+   "make": [
+    [
+     "Take counters for 7.2: 7 ones and 2 tenths.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "O": 7,
+        "t": 2
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: move every counter 1 column left. × 10 again: 1 more column left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "O": 7,
+        "t": 2
+       },
+       {
+        "T": 7,
+        "O": 2
+       },
+       {
+        "H": 7,
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Start with 7.2 again. × 1,000: move every counter 3 columns left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "O": 7,
+        "t": 2
+       },
+       {
+        "Th": 7,
+        "H": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 last rows together. Compare the greatest places.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "H": 7,
+        "T": 2
+       },
+       {
+        "Th": 7,
+        "H": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "7.2 × 10 × 10: the digits move 1 place left, 2 times. 7.2, 72, 720.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "7.2",
+       "72",
+       "720"
+      ]
+     }
+    ],
+    [
+     "7.2 × 1,000: the digits move 3 places left. 7,200.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "7.2",
+       "7,200"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Put both products on a number line. Which one is more to the right?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 8000,
+      "step": 1000,
+      "lab": 2000,
+      "pts": [
+       [
+        720,
+        "720",
+        "r"
+       ],
+       [
+        7200,
+        "7,200",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle <, > or = between the 2 products.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 8000,
+       "step": 1000,
+       "lab": 2000,
+       "pts": [
+        [
+         720,
+         "720",
+         "r"
+        ],
+        [
+         7200,
+         "7,200",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7.2 × 10 × 10 ? 7.2 × 1,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the one equal to 3.6 × 100.",
   "steps": [
    "× 100: every digit moves 2 places left.",
    "3 ones become 3 hundreds. 6 tenths become 6 tens.",
-   "Write 0 in the empty ones place: 360.",
-   "So circle b) 360."
+   "The ones place is empty. Write 0 there.",
+   "So 3.6 × 100 = 360. Circle b) 360."
   ],
   "why": "Check: 360 ÷ 100 = 3.6.",
   "say": [
@@ -254,7 +679,146 @@
    "3.6 becomes 360.",
    "Circle b."
   ],
-  "answer": "Circle b) 360."
+  "answer": "Circle b) 360.",
+  "pic": {
+   "fp": "1oqpd56",
+   "make": [
+    [
+     "Take counters for 3.6: 3 ones and 6 tenths.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 6
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each counter for one 10 times bigger. Everything goes 1 column left.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 6
+       },
+       {
+        "T": 3,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "× 100 is × 10 again. Everything goes 1 more column left. Read the last row.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 6
+       },
+       {
+        "T": 3,
+        "O": 6
+       },
+       {
+        "H": 3,
+        "T": 6
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 3.6 in the chart: 3 ones and 6 tenths.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       "3.6"
+      ]
+     }
+    ],
+    [
+     "× 100: every digit moves 2 places left. Ones go to hundreds. Tenths go to tens.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       "3.6",
+       "???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Look at a) 36. The digits moved only 1 place. That is × 10.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       "3.6",
+       "36"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Look at c) 3.600. No digit moved. It is still 3.6.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "3.6",
+       "3.600"
+      ]
+     }
+    ],
+    [
+     "So find the choice with the 3 in the hundreds. Circle it.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O . t",
+       "rows": [
+        "3.6",
+        "???"
+       ],
+       "move": [
+        0,
+        1
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 36",
+        "b) 360",
+        "c) 3.600",
+        "d) 3,600"
+       ],
+       "w": 4
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is Khadija right that 14.3 × 200 = 28.600?",
@@ -287,7 +851,162 @@
    "0.4 × 100 = 40.",
    "True, false, true."
   ],
-  "answer": "True. False (0.4 × 100 = 40). True."
+  "answer": "True. False (0.4 × 100 = 40). True.",
+  "pic": {
+   "fp": "ls2ffb",
+   "make": [
+    [
+     "Make 2.5. × 10: move every counter 1 column left. Compare with 25 on the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       },
+       {
+        "T": 2,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.4. × 100: move the 4 counters 2 columns left. Compare with 4 on the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1.2. × 1,000: move every counter 3 columns left. Compare with 1,200 on the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "cnt": [
+       {
+        "O": 1,
+        "t": 2
+       },
+       {
+        "Th": 1,
+        "H": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "2.5 × 10: digits move 1 place left. Compare your row with the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "2.5",
+        "2.5"
+       ],
+       [
+        "× 10",
+        "25"
+       ],
+       [
+        "card",
+        "25"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "0.4 × 100: the 4 moves 2 places left, to the tens. Compare with the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "0.4",
+        "0.4"
+       ],
+       [
+        "× 100",
+        "40"
+       ],
+       [
+        "card",
+        "4"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "1.2 × 1,000: digits move 3 places left. Compare with the card.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "1.2",
+        "1.2"
+       ],
+       [
+        "× 1,000",
+        "1,200"
+       ],
+       [
+        "card",
+        "1,200"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So circle True when the 2 rows match. Circle False when they do not.",
+     {
+      "k": "tab",
+      "head": [
+       "Card says",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "2.5 × 10 = 25",
+        "?"
+       ],
+       [
+        "0.4 × 100 = 4",
+        "?"
+       ],
+       [
+        "1.2 × 1,000 = 1,200",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -353,5 +1072,255 @@
    "6,203 − 2,875 = 3,328."
   ],
   "answer": "6,203 − 2,875 = 3,328."
+ },
+ "pre-0": {
+  "goal": "We find: 32 × 100.",
+  "steps": [
+   "× 100: every digit moves 2 places left.",
+   "3 tens become 3 thousands. 2 ones become 2 hundreds.",
+   "Write 0 in the empty tens and ones places.",
+   "So 32 × 100 is 3,200."
+  ],
+  "why": "× 100 is × 10 and × 10 again: 32, 320, 3,200.",
+  "say": [
+   "× 100: 2 places left.",
+   "32 becomes 3,200."
+  ],
+  "answer": "32 × 100 = 3,200.",
+  "pic": {
+   "fp": "106q2i3",
+   "see": [
+    [
+     "Write 32 in the chart. × 10 moves each digit 1 place left. That makes 320.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "32",
+       "320"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 100 is × 10 and × 10 again. Each digit moves 2 places left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "32",
+       "????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So read the new number. Circle 320, 3,200 or 32,000.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "32",
+        "????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "320",
+        "3,200",
+        "32,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many times the size of 0.3 the number 3 is.",
+  "steps": [
+   "3 is 3 ones. 0.3 is 3 tenths.",
+   "10 tenths make 1 one.",
+   "So 0.3 × 10 = 3. 3 is 10 times the size of 0.3."
+  ],
+  "why": "The digit 3 is 1 place more to the left. One place left is 10 times the size.",
+  "say": [
+   "0.3 is 3 tenths.",
+   "10 groups of 0.3 make 3.",
+   "3 is 10 times the size."
+  ],
+  "answer": "3 is 10 times the size of 0.3.",
+  "pic": {
+   "fp": "1lr5o5i",
+   "see": [
+    [
+     "Draw a line from 0 to 3. Make 1 jump of 0.3.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 3,
+      "step": 0.3,
+      "lab": [
+       0,
+       0.3,
+       3
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.3,
+        "0.3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 0.3 until you land on 3.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0.0,
+        0.3,
+        "0.3"
+       ],
+       [
+        0.3,
+        0.6,
+        "0.3"
+       ],
+       [
+        0.6,
+        0.9,
+        "0.3"
+       ],
+       [
+        0.9,
+        1.2,
+        "0.3"
+       ],
+       [
+        1.2,
+        1.5,
+        "0.3"
+       ],
+       [
+        1.5,
+        1.8,
+        "0.3"
+       ],
+       [
+        1.8,
+        2.1,
+        "0.3"
+       ],
+       [
+        2.1,
+        2.4,
+        "0.3"
+       ],
+       [
+        2.4,
+        2.7,
+        "0.3"
+       ],
+       [
+        2.7,
+        3.0,
+        "0.3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Circle 10, 100 or 1,000.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 3,
+       "step": 0.3,
+       "lab": [
+        0,
+        0.3,
+        3
+       ],
+       "jumps": [
+        [
+         0.0,
+         0.3,
+         "0.3"
+        ],
+        [
+         0.3,
+         0.6,
+         "0.3"
+        ],
+        [
+         0.6,
+         0.9,
+         "0.3"
+        ],
+        [
+         0.9,
+         1.2,
+         "0.3"
+        ],
+        [
+         1.2,
+         1.5,
+         "0.3"
+        ],
+        [
+         1.5,
+         1.8,
+         "0.3"
+        ],
+        [
+         1.8,
+         2.1,
+         "0.3"
+        ],
+        [
+         2.1,
+         2.4,
+         "0.3"
+        ],
+        [
+         2.4,
+         2.7,
+         "0.3"
+        ],
+        [
+         2.7,
+         3.0,
+         "0.3"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "10",
+        "100",
+        "1,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

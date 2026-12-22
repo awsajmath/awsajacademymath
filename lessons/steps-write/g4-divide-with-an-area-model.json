@@ -340,5 +340,253 @@
    "3,605 − 1,248 = 2,357."
   ],
   "answer": "3,605 − 1,248 = 2,357."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 20.",
+  "steps": [
+   "20 is 2 tens.",
+   "4 × 2 tens = 8 tens.",
+   "So 4 × 20 = 80."
+  ],
+  "why": "We use 4 × 2 = 8, and we count tens.",
+  "say": [
+   "4 times 2 tens is 8 tens.",
+   "8 tens is 80."
+  ],
+  "answer": "4 × 20 = 80.",
+  "pic": {
+   "fp": "375znf",
+   "see": [
+    [
+     "Draw 4 rows of 20. Each row is 2 tens.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 20,
+      "as": "cube",
+      "cuts": [
+       10
+      ],
+      "top": "20",
+      "side": "4"
+     }
+    ],
+    [
+     "Show it with tens counters. 4 rows of 2 tens make 8 tens.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much 8 tens are worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O",
+       "cnt": [
+        {
+         "T": 2
+        },
+        {
+         "T": 2
+        },
+        {
+         "T": 2
+        },
+        {
+         "T": 2
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 tens = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 96 − 80.",
+  "steps": [
+   "96 is 9 tens and 6 ones.",
+   "Take away 8 tens. 1 ten and 6 ones are left.",
+   "So 96 − 80 = 16."
+  ],
+  "why": "80 is only tens, and the 6 ones stay.",
+  "say": [
+   "9 tens take away 8 tens.",
+   "1 ten and 6 ones are left."
+  ],
+  "answer": "96 − 80 = 16.",
+  "pic": {
+   "fp": "yjhkqp",
+   "see": [
+    [
+     "Make 96: 9 tens and 6 ones.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 9,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "80 is 8 tens. Cross out 8 tens.",
+     {
+      "+": 1,
+      "gone": {
+       "T": 8
+      }
+     }
+    ],
+    [
+     "So write how much is not crossed out.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O",
+       "cnt": [
+        {
+         "T": 9,
+         "O": 6
+        }
+       ],
+       "gone": {
+        "T": 8
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "96 − 80 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: which fact is not more than 96?",
+  "steps": [
+   "4 × 20 = 80. 80 is less than 96. It fits.",
+   "4 × 30 = 120. 120 is more than 96. It is too big.",
+   "So circle 4 × 20 = 80."
+  ],
+  "why": "A part must fit inside the number we divide.",
+  "say": [
+   "80 is less than 96.",
+   "120 is too big.",
+   "Circle 4 × 20."
+  ],
+  "answer": "4 × 20 = 80 is not more than 96.",
+  "pic": {
+   "fp": "1152orz",
+   "see": [
+    [
+     "Mark 96 on a number line. The part must stop in the green, at 96 or before.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 130,
+      "step": 10,
+      "lab": 20,
+      "shade": [
+       [
+        0,
+        96,
+        "g"
+       ]
+      ],
+      "pts": [
+       [
+        96,
+        "96",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 4 jumps of 20 over the line. Draw 4 jumps of 30 under the line.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        20,
+        "20"
+       ],
+       [
+        20,
+        40,
+        "20"
+       ],
+       [
+        40,
+        60,
+        "20"
+       ],
+       [
+        60,
+        80,
+        "20"
+       ],
+       [
+        0,
+        30,
+        "30",
+        "b"
+       ],
+       [
+        30,
+        60,
+        "30",
+        "b"
+       ],
+       [
+        60,
+        90,
+        "30",
+        "b"
+       ],
+       [
+        90,
+        120,
+        "30",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fact whose jumps stop in the green.",
+     "="
+    ]
+   ]
+  }
  }
 }
