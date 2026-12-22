@@ -317,16 +317,16 @@
  "warm-3": {
   "goal": "We find: the difference between 7 and 4.",
   "steps": [
-   "Line up 7 cubes and 4 cubes.",
-   "Match each of the 4 cubes with 1 cube.",
-   "Count the cubes with no match: 3.",
+   "Draw a row of 7 cubes. Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
    "So the difference is 3."
   ],
   "why": "The cubes with no match show how many more 7 is than 4.",
   "say": [
-   "I match the cubes.",
-   "The extra cubes are the difference.",
-   "7 is 3 more than 4."
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 3."
   ],
   "answer": "The difference is 3."
  }

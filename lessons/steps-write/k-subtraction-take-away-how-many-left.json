@@ -232,12 +232,12 @@
  "exit-0": {
   "goal": "We find: the subtraction for 8 counters, cross out 2.",
   "steps": [
-   "Start with 8.",
-   "Cross out 2.",
-   "Count the ones left: 1, 2, 3, 4, 5, 6.",
-   "So 8 − 2 = 6."
+   "Draw 8 dots.",
+   "Cross out 2 dots.",
+   "Count the dots that are not crossed out.",
+   "So 6 are left. 8 − 2 = 6."
   ],
-  "why": "The crossed out ones are gone, so we count only the 6 left.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 8.",
    "Cross out 2.",
@@ -249,12 +249,12 @@
  "youdo-1": {
   "goal": "We find: 5 − 4.",
   "steps": [
-   "Start with 5.",
-   "Cross out 4.",
-   "Count the ones left: 1.",
+   "Draw 5 cubes.",
+   "Cross out 4 cubes.",
+   "Count the cubes that are not crossed out.",
    "So 5 − 4 = 1."
   ],
-  "why": "The crossed out ones are gone, so we count only the 1 left.",
+  "why": "The crossed out cubes are taken away. We count only the cubes that stay.",
   "say": [
    "Start with 5.",
    "Cross out 4.",
@@ -265,12 +265,12 @@
  "youdo-2": {
   "goal": "We find: 4 − 4.",
   "steps": [
-   "Start with 4.",
-   "Cross out 4.",
-   "Count the ones left: there are none, 0.",
-   "So 4 − 4 = 0."
+   "Draw 4 dots.",
+   "Cross out 4 dots.",
+   "Count the dots that are not crossed out.",
+   "So no dots are left. 4 − 4 = 0."
   ],
-  "why": "We crossed out all 4, so none are left.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 4.",
    "Cross out 4.",
@@ -279,19 +279,35 @@
   "answer": "4 − 4 = 0."
  },
  "youdo-4": {
-  "goal": "We find: ? = 7 − 4",
+  "goal": "We find: ? = 7 − 4.",
   "steps": [
-   "Start with 7.",
-   "Cross out 4.",
-   "Count the ones left: 1, 2, 3.",
+   "Draw 7 dots.",
+   "Cross out 4 dots.",
+   "Count the dots that are not crossed out.",
    "So 3 = 7 − 4. Write 3 before the =."
   ],
-  "why": "The crossed out ones are gone, so we count only the 3 left.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 7.",
    "Cross out 4.",
-   "7 − 4 = 3."
+   "3 = 7 − 4."
   ],
   "answer": "3 = 7 − 4."
+ },
+ "pre-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Look at the counters on the card. 2 are crossed out.",
+   "Count the counters that are not crossed out.",
+   "So 4 are left."
+  ],
+  "why": "The crossed out counters are taken away. We count only the counters that stay.",
+  "say": [
+   "2 are crossed out.",
+   "Count the others.",
+   "4 are left."
+  ],
+  "answer": "4 are left.",
+  "note": "The number of counters is only in the card's picture; it is taken from the key and guide."
  }
 }

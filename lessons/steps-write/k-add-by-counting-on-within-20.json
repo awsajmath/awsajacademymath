@@ -245,20 +245,20 @@
   "answer": "4 + 4 = 8."
  },
  "warm-1": {
-  "goal": "We find: 5 take away 2. How many are left.",
+  "goal": "We find: how many are left.",
   "steps": [
-   "Start with 5. Draw 5 dots.",
-   "Cross out 2 of them.",
-   "Count the dots left: 3.",
-   "So 5 − 2 = 3."
+   "Draw 5 dots, 1 for each counter.",
+   "Cross out 2 dots.",
+   "Count the dots that are not crossed out.",
+   "So 3 are left. 5 − 2 = 3."
   ],
-  "why": "We take away 2, so we count only the ones not crossed out: 5 − 2 = 3.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 5.",
    "Cross out 2.",
    "3 are left."
   ],
-  "answer": "3 are left: 5 − 2 = 3."
+  "answer": "3 are left. 5 − 2 = 3."
  },
  "youdo-4": {
   "goal": "We find: 6 + 3. Then we circle it.",

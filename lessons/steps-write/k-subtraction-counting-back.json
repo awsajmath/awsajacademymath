@@ -79,12 +79,11 @@
  "exit-0": {
   "goal": "We find: 10 − 7.",
   "steps": [
-   "Start at 10. Circle it.",
-   "Jump back 7: 9, 8, 7, 6, 5, 4, 3.",
-   "I land on 3.",
-   "So 10 − 7 = 3."
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1, 7 times. Say each number.",
+   "So you land on 3. 10 − 7 = 3."
   ],
-  "why": "Each jump back takes away 1. 7 jumps back from 10 lands on 3.",
+  "why": "Each jump back takes away 1. We start at 10 and count back 7.",
   "say": [
    "Start at 10.",
    "Jump back 7.",
@@ -96,46 +95,45 @@
  "ido-0": {
   "goal": "We find: 9 − 4.",
   "steps": [
-   "9 cookies. 4 are eaten. Take away 4.",
-   "Start at 9. Circle it.",
-   "Jump back 4: 8, 7, 6, 5.",
-   "I land on 5.",
-   "So 9 − 4 = 5."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 4.",
+   "Start at 9 on the number line. Circle it.",
+   "Jump back 1, 4 times. Say each number.",
+   "So 9 − 4 = 5. 5 cookies are left."
   ],
-  "why": "Each jump back takes away 1. 4 jumps back from 9 lands on 5.",
+  "why": "Each jump back takes away 1. We start at 9 and count back 4.",
   "say": [
    "Start at 9.",
    "Jump back 4.",
    "9 − 4 = 5."
   ],
-  "answer": "9 − 4 = 5."
+  "answer": "9 − 4 = 5. 5 cookies are left."
  },
  "ido-1": {
   "goal": "We find: 8 − 5.",
   "steps": [
-   "8 stars. 5 go away. Take away 5.",
-   "Start at 8. Circle it.",
-   "Jump back 5: 7, 6, 5, 4, 3.",
-   "I land on 3.",
-   "So 8 − 5 = 3."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 5.",
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1, 5 times. Say each number.",
+   "So 8 − 5 = 3. 3 stars are left."
   ],
-  "why": "Each jump back takes away 1. 5 jumps back from 8 lands on 3.",
+  "why": "Each jump back takes away 1. We start at 8 and count back 5.",
   "say": [
    "Start at 8.",
    "Jump back 5.",
    "8 − 5 = 3."
   ],
-  "answer": "8 − 5 = 3."
+  "answer": "8 − 5 = 3. 3 stars are left."
  },
  "ido-2": {
   "goal": "We find: 10 − 6.",
   "steps": [
-   "Start at 10. Circle it.",
-   "Jump back 6: 9, 8, 7, 6, 5, 4.",
-   "I land on 4.",
-   "So 10 − 6 = 4."
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1, 6 times. Say each number.",
+   "So you land on 4. 10 − 6 = 4."
   ],
-  "why": "Each jump back takes away 1. 6 jumps back from 10 lands on 4.",
+  "why": "Each jump back takes away 1. We start at 10 and count back 6.",
   "say": [
    "Start at 10.",
    "Jump back 6.",
@@ -146,28 +144,27 @@
  "pre-2": {
   "goal": "We find: how many are left.",
   "steps": [
-   "Start with 8.",
-   "Cross out 3.",
-   "Count the ones left: 1, 2, 3, 4, 5.",
-   "So 5 are left."
+   "Draw 8 dots, 1 for each counter.",
+   "Cross out 3 dots.",
+   "Count the dots that are not crossed out.",
+   "So 5 are left. 8 − 3 = 5."
   ],
-  "why": "The crossed out ones are gone, so we count only the 5 left.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 8.",
    "Cross out 3.",
-   "8 take away 3 is 5."
+   "5 are left."
   ],
-  "answer": "5 are left."
+  "answer": "5 are left. 8 − 3 = 5."
  },
  "wedo-0": {
   "goal": "We find: 7 − 2.",
   "steps": [
-   "Start at 7. Circle it.",
-   "Jump back 2: 6, 5.",
-   "I land on 5.",
-   "So 7 − 2 = 5."
+   "Start at 7 on the number line. Circle it.",
+   "Jump back 1, 2 times. Say each number.",
+   "So you land on 5. 7 − 2 = 5."
   ],
-  "why": "Each jump back takes away 1. 2 jumps back from 7 lands on 5.",
+  "why": "Each jump back takes away 1. We start at 7 and count back 2.",
   "say": [
    "Start at 7.",
    "Jump back 2.",
@@ -178,12 +175,11 @@
  "wedo-1": {
   "goal": "We find: 10 − 3.",
   "steps": [
-   "Start at 10. Circle it.",
-   "Jump back 3: 9, 8, 7.",
-   "I land on 7.",
-   "So 10 − 3 = 7."
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1, 3 times. Say each number.",
+   "So you land on 7. 10 − 3 = 7."
   ],
-  "why": "Each jump back takes away 1. 3 jumps back from 10 lands on 7.",
+  "why": "Each jump back takes away 1. We start at 10 and count back 3.",
   "say": [
    "Start at 10.",
    "Jump back 3.",
@@ -194,12 +190,11 @@
  "youdo-0": {
   "goal": "We find: 9 − 3.",
   "steps": [
-   "Start at 9. Circle it.",
-   "Jump back 3: 8, 7, 6.",
-   "I land on 6.",
-   "So 9 − 3 = 6."
+   "Start at 9 on the number line. Circle it.",
+   "Jump back 1, 3 times. Say each number.",
+   "So you land on 6. 9 − 3 = 6."
   ],
-  "why": "Each jump back takes away 1. 3 jumps back from 9 lands on 6.",
+  "why": "Each jump back takes away 1. We start at 9 and count back 3.",
   "say": [
    "Start at 9.",
    "Jump back 3.",
@@ -210,12 +205,11 @@
  "youdo-1": {
   "goal": "We find: 6 − 2.",
   "steps": [
-   "Start at 6. Circle it.",
-   "Jump back 2: 5, 4.",
-   "I land on 4.",
-   "So 6 − 2 = 4."
+   "Start at 6 on the number line. Circle it.",
+   "Jump back 1, 2 times. Say each number.",
+   "So you land on 4. 6 − 2 = 4."
   ],
-  "why": "Each jump back takes away 1. 2 jumps back from 6 lands on 4.",
+  "why": "Each jump back takes away 1. We start at 6 and count back 2.",
   "say": [
    "Start at 6.",
    "Jump back 2.",
@@ -226,12 +220,11 @@
  "youdo-2": {
   "goal": "We find: 7 − 4.",
   "steps": [
-   "Start at 7. Circle it.",
-   "Jump back 4: 6, 5, 4, 3.",
-   "I land on 3.",
-   "So 7 − 4 = 3."
+   "Start at 7 on the number line. Circle it.",
+   "Jump back 1, 4 times. Say each number.",
+   "So you land on 3. 7 − 4 = 3."
   ],
-  "why": "Each jump back takes away 1. 4 jumps back from 7 lands on 3.",
+  "why": "Each jump back takes away 1. We start at 7 and count back 4.",
   "say": [
    "Start at 7.",
    "Jump back 4.",
@@ -242,12 +235,11 @@
  "youdo-3": {
   "goal": "We find: 10 − 5.",
   "steps": [
-   "Start at 10. Circle it.",
-   "Jump back 5: 9, 8, 7, 6, 5.",
-   "I land on 5.",
-   "So 10 − 5 = 5."
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1, 5 times. Say each number.",
+   "So you land on 5. 10 − 5 = 5."
   ],
-  "why": "Each jump back takes away 1. 5 jumps back from 10 lands on 5.",
+  "why": "Each jump back takes away 1. We start at 10 and count back 5.",
   "say": [
    "Start at 10.",
    "Jump back 5.",
@@ -258,12 +250,11 @@
  "youdo-4": {
   "goal": "We find: where we end after counting back 5 from 8.",
   "steps": [
-   "Start at 8. Circle it.",
-   "Jump back 5: 7, 6, 5, 4, 3.",
-   "I land on 3.",
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1, 5 times. Say each number.",
    "So I end on 3. 8 − 5 = 3."
   ],
-  "why": "Each jump back takes away 1. 5 jumps back from 8 lands on 3.",
+  "why": "Each jump back takes away 1. We start at 8 and count back 5.",
   "say": [
    "Start at 8.",
    "Jump back 5.",
@@ -274,12 +265,11 @@
  "youdo-5": {
   "goal": "We find: 9 − 5.",
   "steps": [
-   "Start at 9. Circle it.",
-   "Jump back 5: 8, 7, 6, 5, 4.",
-   "I land on 4.",
-   "So 9 − 5 = 4."
+   "Start at 9 on the number line. Circle it.",
+   "Jump back 1, 5 times. Say each number.",
+   "So you land on 4. 9 − 5 = 4."
   ],
-  "why": "Each jump back takes away 1. 5 jumps back from 9 lands on 4.",
+  "why": "Each jump back takes away 1. We start at 9 and count back 5.",
   "say": [
    "Start at 9.",
    "Jump back 5.",
@@ -290,18 +280,67 @@
  "youdo-7": {
   "goal": "We find: 8 − 3.",
   "steps": [
-   "8 birds. 3 fly away. Take away 3.",
-   "Start at 8. Circle it.",
-   "Jump back 3: 7, 6, 5.",
-   "I land on 5.",
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 3.",
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1, 3 times. Say each number.",
    "So 8 − 3 = 5. 5 birds are left."
   ],
-  "why": "Each jump back takes away 1. 3 jumps back from 8 lands on 5.",
+  "why": "Each jump back takes away 1. We start at 8 and count back 3.",
   "say": [
    "Start at 8.",
    "Jump back 3.",
    "8 − 3 = 5."
   ],
   "answer": "8 − 3 = 5. 5 birds are left."
+ },
+ "wedo-3": {
+  "goal": "We find: 9 − ? = 5.",
+  "steps": [
+   "Start at 9 on the number line. Circle it.",
+   "Jump back 1 at a time. Stop at 5.",
+   "Count the jumps.",
+   "So there are 4 jumps. 9 − 4 = 5."
+  ],
+  "why": "Each jump back takes away 1. The jumps from 9 to 5 show how many we take away.",
+  "say": [
+   "Start at 9. Stop at 5.",
+   "4 jumps back.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5. 4 jumps back from 9 to 5."
+ },
+ "exit-1": {
+  "goal": "We find: 8 − ? = 4.",
+  "steps": [
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1 at a time. Stop at 4.",
+   "Count the jumps.",
+   "So there are 4 jumps. 8 − 4 = 4."
+  ],
+  "why": "Each jump back takes away 1. The jumps from 8 to 4 show how many we take away.",
+  "say": [
+   "Start at 8. Stop at 4.",
+   "4 jumps back.",
+   "8 − 4 = 4."
+  ],
+  "answer": "8 − 4 = 4. 4 jumps back from 8 to 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: 10 − ? = 4.",
+  "steps": [
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1 at a time. Stop at 4.",
+   "Count the jumps.",
+   "So there are 6 jumps. 10 − 6 = 4."
+  ],
+  "why": "Each jump back takes away 1. The jumps from 10 to 4 show how many we take away.",
+  "say": [
+   "Start at 10. Stop at 4.",
+   "6 jumps back.",
+   "10 − 6 = 4."
+  ],
+  "answer": "10 − 6 = 4. 6 jumps back from 10 to 4."
  }
 }

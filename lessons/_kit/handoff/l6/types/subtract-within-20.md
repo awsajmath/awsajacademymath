@@ -13,6 +13,13 @@
 - New claims (7): take-away-how-many-left pre-0; counting-back wedo-3, youdo-6, exit-1 (new kind jumps: count the jumps); compare-mass ido-2, youdo-4, exit-1 (difference).
 - Not claimed: number-line wedo-2, youdo-2 and finding-the-difference youdo-0, youdo-1 (the numbers are only in the card's picture).
 
+## Write it (22 Dec)
+- 79 of 79 written: 75 changed, 4 new (take-away-how-many-left pre-0; counting-back wedo-3, youdo-6, exit-1). The answer is only in the So line.
+- Follows See it: draw and cross out; start on the number line and jump back 1 at a time; whole, part, count the dots with no ring; 2 rows matched 1 to 1; teen: the ones first, the ten stays.
+- The 14 stories open with Read it two times and Circle.
+- "I know" cards keep the given fact and stop before the teen answer.
+- Compare-mass: the old note "the numbers are only in the picture" is gone (9 − 3 is printed on the card).
+
 ## Card faults
 None found.
 
