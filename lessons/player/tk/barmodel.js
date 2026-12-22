@@ -327,7 +327,10 @@
     const A = cfg.answer == null ? NaN : (mix && (mix === sayDh || mix.dh)) ? (typeof cfg.answer === 'number' ? rnd(cfg.answer * (S0.dhIn ? 1 : 100)) : dhOf(cfg.answer)) : num(cfg.answer) * (mix && mix.of || 1), inAns = v => ans.some((a, i) => near(a, v) || i + 1 < ans.length && [60, 100, 1000].some(k => ans[i + 1] < k && (mix || hm(v)) && near(a * k + ans[i + 1], v))) || !!mix && ans.some(a => near(a * ((mix && (mix === sayDh || mix.dh)) ? 100 : 1000), v)), seen = v => ns.some(n => near(n, v));
     // a set-up made for another problem: its answer is not one of this problem's, and its numbers are not in the words
     const giv = it.filter(x => !x.q).map(x => num(x.v)).filter(fin);
-    const z = ans.length ? ans[ans.length - 1] : NaN;
+    // 672 ÷ 16 = 42 worked in parts (40 + 2 = 42): the parts are the working, the answer is the first one
+    const whole = () => { const m = [...text.matchAll(/(\d[\d,]*)\s*([÷×])\s*(\d[\d,]*)\s*=/g)].pop(); if (!m || ans.length < 3) return false;
+      const a = num(m[1].replace(/,/g, '')), b = num(m[3].replace(/,/g, '')); return near(m[2] === '÷' ? a / b : a * b, ans[0]) && near(ans.slice(1).reduce((x, y) => x + y, 0), ans[0]); };
+    const z = ans.length ? ans[whole() ? 0 : ans.length - 1] : NaN;
     // a scale cut into equal parts: the set-up finds one part, the problem reads the arrow (3 parts along: 60)
     const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval|volume|jug|number line)\b/i.test(text) ? ans.filter(a => a >= A).map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
     if (one && one.length && near(gn0 * A, tn0) && one.every(k => Number.isInteger(k) && k >= 1 && k <= gn0) && one[one.length - 1] > 1 && one[one.length - 1] < gn0) return window.AwsajBarShow.share(D, tn0, gn0, A, F, U, { a: one[one.length - 1], scale: one });

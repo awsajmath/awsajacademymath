@@ -103,6 +103,9 @@ const CASES = [
     ['12 squares and 6 circles.', 'Make the same number of equal groups in both bars. 6 groups fit both: divide both by 6. 12 ÷ 6 = 2 and 6 ÷ 6 = 1.', 'Look at 1 group. For every 2 squares, there is 1 circle. Why? 6 groups of 2 make 12. 6 groups of 1 make 6. Class echo For every 2 squares, there is 1 circle.']],
   ['put the same letters together','Simplify. 3y + 4 + 2y =',[],{mode:'partwhole',whole:'?',parts:['3y',4,'2y']},
     ['One part is y. We do not know its number yet.', 'There are 5 equal parts of y. Equal parts: multiply. 5 × y is written 5y.', 'One more part is 4. Put it with 5y: add. 5y + 4. Why? 5y is 5 × y, and 4 more. Class echo 5 times y, add 4.']],
+  // the answer worked in parts (40 + 2) is not a second question: stop at 672 ÷ 16 = 42
+  ['long division with an area model','Find 672 ÷ 16. Use the area model. 40+=What is left?672−64032− 672 ÷ 16 =',[42,40,2],{mode:'group',total:672,each:16,groups:'?',answer:42},
+    ["We know the whole: 672.", "One part is 16. Mark one part.", "We know the whole and one part. How many parts is ? . How many 16s fit in 672? Divide.", "Fit in 40 parts first. 40 × 16 = 640.", "32 is left. Fit in 2 more. 2 × 16 = 32.", "40 + 2 = 42. 672 ÷ 16 = 42. 42 parts. Why? 42 × 16 = 672. Class echo There are 42 groups of 16 in 672."]],
   ['a sentence of its own: fits, gets, then','300 people chose a color.',[60],{mode:'share',total:300,groups:10,each:'?',fits:'Find 20% of 300.',gets:60,then:'Circle 60.'},
     ['The whole is 300. That is 100%.', 'Cut the bar into 10 equal parts. Each part is 10%.', 'We know the whole. The parts are equal. One part is ? . Share equally: divide.', 'Think: 10 times what number is 300? 10 × ? = 300.', '300 ÷ 10 = 30. One part is 30.', 'We want 20%: 2 equal parts. Equal parts: multiply. 2 × 30 = 60. Circle 60. Why? One part is 30, so 2 parts are 60. Class echo 20% of 300 is 60.']],
 ];
