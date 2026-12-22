@@ -351,3 +351,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-so:not(.ps-bm)::before{content:"✓ ";font-weight:800}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm > :last-child::after{content:none}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm:not(.ps-hasso) .ps-bm::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.7em}
+
+/* Back and Next step always in view (fitNav in probsteps.js): a long step on a small screen gives up the earlier steps and some room */
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-prev{display:none}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-stepnav{row-gap:.3em}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-big{min-height:0}
+.ps-layer.ps-new.ps-navtight .ps-big .cpa-fold{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:.15em .7em}
+.ps-layer.ps-new.ps-navscroll:not(.ps-all) .ps-scroll{overflow-y:auto}

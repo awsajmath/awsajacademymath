@@ -4135,7 +4135,7 @@
     if (!st || !st.pop) return;
     let bot = 0, top = 0;
     // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
-    ['#apbar', '#sbar', '#bar', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    ['#apbar', '#sbar', '#bar', '#lyBot', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
       const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
       if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
       else if (r.top > innerHeight / 2 && r.top < innerHeight) bot = Math.max(bot, innerHeight - r.top); });
@@ -4168,8 +4168,22 @@
     try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
     if (api.override) api.override({ get, set, redraw, save: saveInk });
   }
+  // Back and Next step always in view (22 Dec: on a laptop screen a long step pushed them past the bottom edge): first the
+  // earlier steps give way, then the step's words get smaller, a little at a time, and only on the steps that need it
+  function fitNav(st) {
+    const box = st && st.box; if (!box || !box.isConnected || !box.classList.contains('ps-new') || box.classList.contains('ps-all')) return;
+    const sc = box.querySelector('.ps-scroll'), nx = box.querySelector('.ps-stepnav .ps-next'), note = box.querySelector('.ps-big .ps-note'); if (!sc || !nx || !note) return;
+    box.classList.remove('ps-navtight', 'ps-navscroll'); note.style.fontSize = '';
+    const over = () => { const n = nx.getBoundingClientRect(); return n.height > 0 && n.bottom > Math.min(sc.getBoundingClientRect().bottom, box.getBoundingClientRect().bottom) + 1; };
+    if (!over()) return;
+    box.classList.add('ps-navtight');
+    const fs = parseFloat(getComputedStyle(note).fontSize) || 0;
+    for (let f = 0.94; fs && f > 0.57 && over(); f -= 0.06) note.style.fontSize = (fs * f).toFixed(1) + 'px';
+    if (over()) box.classList.add('ps-navscroll');   // the longest steps on the smallest screens: the step scrolls, never cut
+  }
   function sizeInk(st) {
     const cv = st && st.cv; if (!cv || !cv.isConnected) return;
+    fitNav(st); clearTimeout(st.fnT); st.fnT = setTimeout(() => fitNav(st), 160);   // again once a just-opened window has its size and its Make it line
     const sc = cv.parentElement;
     cv.style.height = '0px';
     const w = sc.clientWidth, h = Math.max(sc.scrollHeight, sc.clientHeight);
