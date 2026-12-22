@@ -24292,7 +24292,7 @@
         see = [{ text: 'Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?', pic: cor }, { text: 'About how much? Write your estimate.', pic: cor }].concat(see, [{ text: 'So write the angle you measured.', pic: ask }]);
         return ret('estimate-measure', make, see); }
       see.push({ text: 'So write the angle.', pic: ask });
-      if (quick) see = [{ text: `Find ${R.prot ? zw : 'the 0 on one arm'}. Count up in 10s on that scale to the other arm.${near ? ` It is ${acute ? 'smaller' : 'bigger'} than a square corner: ${acute ? 'less' : 'more'} than 90.` : ''}`, pic: ask }];
+      if (quick) see = [{ text: `Find ${R.prot ? zw : 'the 0 on one arm'}. Count up in 10s from it to the other arm.${near ? ` It is ${acute ? 'smaller' : 'bigger'} than a square corner: ${acute ? 'less' : 'more'} than 90.` : ''}`, pic: ask }];
       return ret('measure', make, see);
     }
     // ---- draw an angle
