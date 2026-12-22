@@ -1,8 +1,8 @@
 {
  "slug": "pk-select-shapes-for-a-purpose",
  "scripts": {
-  "ac23ec3c60": "The last number / is *how many*. | 1, 2, 3, 4. / [4] dots.",
-  "cd7eba7dfc": "2 more come. / Now there are *more*. | 3, then 4, 5. / [5] cars.",
+  "ac23ec3c60": "The last number / is *how many*. | 1, 2, 3, [4]. / [4] dots.",
+  "cd7eba7dfc": "2 more come. / Now there are *more*. | 3, then 4, [5]. / [5] cars.",
   "0fd48900b5": "Line up the ends. / The *longer* one / goes further. | The [red] ribbon / is longer.",
   "c0a2ee9af1": "Red, blue / *repeats*. | After red / comes [blue].",
   "176356296b": "A *triangle* has / 3 sides, 3 corners. | I circle / the [triangle].",
@@ -16,7 +16,7 @@
   "abd0ccd226": "The *sides* tell me / which shape. | The [red] shape / for the bottom. / A [triangle] for the sail.",
   "92f2280881": "Same shape. / One is a *different* color. | The [blue] circle / does not belong.",
   "d261519939": "A door is *tall*. / 4 sides. | I circle / the [tall rectangle].",
-  "7fe00fe9c2": "A turned square / is still / a *square*. | [Yes]. / Both are squares.",
+  "7fe00fe9c2": "A turned square / is still / a *square*. | [Yes]. / Both are [squares].",
   "7464e59b2c": "All triangles. / One is a different *size*. | The [small] triangle / does not belong.",
   "058b95b634": "The space has / 3 sides, *3 corners*. | I draw / a [triangle]."
  }

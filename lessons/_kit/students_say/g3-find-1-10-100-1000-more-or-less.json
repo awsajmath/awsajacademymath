@@ -1,13 +1,13 @@
 {
  "slug": "g3-find-1-10-100-1000-more-or-less",
  "scripts": {
-  "cb66f51931": "× 4 is *double*, / then double again. | Double 9 is 18. / Double 18 is 36. / 9 × 4 = [36].",
+  "cb66f51931": "× 4 is *double*, / then double again. | Double 9 is [18]. / Double [18] is [36]. / 9 × 4 = [36].",
   "4be9ffb9fc": "*Divide undoes multiply*. / 4 groups of what / make 28? | 4 × [7] = 28.",
   "81dec3ed09": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 73 − 28 = [45].",
   "491a0464ce": "The long hand / counts in *5s*. | The long hand on 5 / is [25] minutes. / It is [3:25].",
   "19de56cf9a": "The digit's *place* / gives its value. | The hundreds digit / of 3,615 is [6].",
-  "3f1df3701e": "10 more: / only the *tens* digit / changes. | 3 tens become 4 tens. / 10 more than 132 / is [142].",
-  "3ff1700338": "10 tens make / *1 hundred*. | Ten tens make / one [hundred].",
+  "3f1df3701e": "10 more: / only the *tens* digit / changes. | 3 tens become [4] tens. / 10 more than 132 / is [142].",
+  "3ff1700338": "10 tens make / [1 hundred]. | Ten tens make / one [hundred].",
   "3c3caf850b": "Only the *matching place* / changes. / 10 in a place: I exchange. | I exchange [10 for 1] / in the next place.",
   "f890665fa4": "Only the *matching place* / changes. | More: [4,615], [3,715], [3,625], [3,616]. / Less: [2,615], [3,515], [3,605], [3,614].",
   "b0e1acd58c": "10 hundreds make / *1 thousand*. / I exchange. | 100 more than 4,907 / is [5,007].",

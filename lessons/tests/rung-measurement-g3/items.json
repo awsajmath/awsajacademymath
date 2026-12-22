@@ -1018,14 +1018,16 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. The rectangle is 4 cm long and 3 cm wide. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 4; 12",
        "accept": [
         "3; 4; 12",
-        "3, 4, 12"
+        "4; 3; 12",
+        "3, 4, 12",
+        "4, 3, 12"
        ],
        "paper_answer": "3 × 4 = 12 square cm",
        "answer_full": "3 × 4 = 12 square cm",
@@ -1648,14 +1650,18 @@
        "review": false,
        "ccss_label": "3.MD.D.8",
        "prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
-       "form_prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
+       "form_prompt": "A rectangle is 7 cm long and 3 cm wide. True or False? Perimeter = 7 + 3 (a) ___ Perimeter = 2 × (7 + 3) (b) ___ Perimeter = 20 cm (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "False, True, True",
+       "answer": "False; True; True",
        "accept": [
+        "False; True; True",
+        "false; true; true",
+        "F; T; T",
         "False, True, True",
-        "false, true, true"
+        "false, true, true",
+        "F, T, T"
        ],
        "paper_answer": "False, True, True",
        "answer_full": "False, True, True",
@@ -1698,11 +1704,11 @@
         "c) 7 cm by 4 cm",
         "d) 9 cm by 1 cm"
        ],
-       "answer": "a), b) and d)",
+       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; d) 9 cm by 1 cm",
        "accept": [
-        "a), b) and d)",
-        "a",
-        ", b) and d)"
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "d) 9 cm by 1 cm"
        ],
        "paper_answer": "a), b) and d)",
        "answer_full": "a), b) and d)",
@@ -1725,7 +1731,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-perimeter-of-a-rectangle"
+       "step": "g3-perimeter-of-a-rectangle",
+       "multi": true
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-7",

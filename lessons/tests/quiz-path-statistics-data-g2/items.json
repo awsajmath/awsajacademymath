@@ -129,9 +129,10 @@
         "red",
         "blue"
        ],
-       "answer": "red and white",
+       "answer": "white; red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
        "paper_answer": "red and white",
        "answer_full": "red and white",
@@ -162,7 +163,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-statistics-data-g2-w01-2",
@@ -175,11 +177,13 @@
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2",
+        "12 − 10 = 2",
+        "12 - 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -270,14 +274,20 @@
         "2.MD.D.10"
        ],
        "prompt": "Use the chart. Circle True or False for each one.",
-       "form_prompt": "Use the chart. Circle True or False for each one.",
+       "form_prompt": "Use the chart. Type True or False for each one. Ali read 6 books. (a) ___ Mona read the most books. (b) ___ Sara read 2 more than Omar. (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "True; False; False",
        "accept": [
-        "True",
-        "true"
+        "True; False; False",
+        "true; false; false",
+        "T; F; F",
+        "t; f; f",
+        "True, False, False",
+        "true, false, false",
+        "T, F, F",
+        "t, f, f"
        ],
        "paper_answer": "True",
        "answer_full": "True. False (Sara read the most). False (10 − 9 = 1 more).",

@@ -434,14 +434,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -578,13 +577,14 @@
         "2.MD.B.5"
        ],
        "prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
-       "form_prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = (a) ___ cm (b) ___ cm = (c) ___ m and (d) ___ cm Type the answers in order, with a ; between them.",
+       "form_prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = (a) ___ cm. (b) ___ cm = (c) ___ m and (d) ___ cm. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "126 cm = 1 m and 26 cm",
+       "answer": "126; 126; 1; 26",
        "accept": [
-        "126 cm = 1 m and 26 cm"
+        "126; 126; 1; 26",
+        "126, 126, 1, 26"
        ],
        "paper_answer": "126 cm = 1 m and 26 cm",
        "answer_full": "126 cm = 1 m and 26 cm",
@@ -690,7 +690,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Complete the column subtraction. The lengths are in cm.",
-       "form_prompt": "Complete the column subtraction. The lengths are in cm. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -784,15 +784,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
-       "prompt": "Find the length of the brush in inches and in centimeters.",
-       "form_prompt": "Find the length of the brush in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Find the length of the brush in inches and to the nearest centimeter.",
+       "form_prompt": "Find the length of the brush in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "5; 13",
        "accept": [
         "5; 13",
-        "5, 13"
+        "5; about 13",
+        "5, 13",
+        "5, about 13"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
@@ -801,7 +803,7 @@
        "read_aloud": "Find the length of the brush in inches and in centimeters.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1049,10 +1051,11 @@
        "prompt": "Find the length of the crayon to the nearest inch.",
        "form_prompt": "Find the length of the crayon to the nearest inch. ___ inches",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 3",
+       "answer": "3",
        "accept": [
+        "3",
         "about 3"
        ],
        "paper_answer": "about 3 inches",
@@ -1097,10 +1100,11 @@
        "prompt": "Find the length of the stick to the nearest centimeter.",
        "form_prompt": "Find the length of the stick to the nearest centimeter. ___ cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 cm",
@@ -2234,16 +2238,16 @@
         "2.MD.C.7"
        ],
        "prompt": "Draw the hands. Show 20 minutes to 2.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 2. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the hands. Show 20 minutes to 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "Long hand on 4",
-       "answer_full": "Long hand on 4. Short hand nearly at 2.",
+       "paper_answer": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
+       "answer_full": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
        "points": 1,
        "help": "Draw the hands. Show 20 minutes to 2.",
        "read_aloud": "Draw the hands. Show 20 minutes to 2.",
@@ -2285,16 +2289,16 @@
         "2.MD.C.7"
        ],
        "prompt": "Draw the hands. Show 20 minutes to 3.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 3. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the hands. Show 20 minutes to 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
-       "paper_answer": "Long hand on 6",
-       "answer_full": "Long hand on 6. Short hand nearly at 3.",
+       "paper_answer": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
+       "answer_full": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
        "points": 1,
        "help": "Draw the hands. Show 20 minutes to 3.",
        "read_aloud": "Draw the hands. Show 20 minutes to 3.",
@@ -2445,9 +2449,9 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
        "paper_answer": "8:15 p.m",
        "answer_full": "8:15 p.m.",
@@ -2493,9 +2497,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am",
+        "AM",
+        "7:30 a.m.",
+        "7:30 am"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",

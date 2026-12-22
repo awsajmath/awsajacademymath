@@ -1,11 +1,11 @@
 {
  "slug": "pk-create-own-pattern-rules",
  "scripts": {
-  "330ce0d1e0": "I touch each star / *once*. | 1, 2, 3, 4, 5, 6. / [6] stars.",
-  "03b4dee3b4": "A *double* is the same / on each side. | 3 and 3. / [The first ladybug].",
+  "330ce0d1e0": "I touch each star / *once*. | 1, 2, 3, 4, 5, [6]. / [6] stars.",
+  "03b4dee3b4": "A *double* is the same / on each side. | [3] and [3]. / [The first ladybug].",
   "c4b1e6de66": "*Under* means below. | The ball is under. / [The second picture].",
   "554c4fa823": "The *heavier* side / goes down. | [The melon] / is heavier.",
-  "1479e9188d": "The *repeat* goes / again and again. | Red, red, blue. / [The red, red, blue card].",
+  "1479e9188d": "The *repeat* goes / again and again. | [Red, red, blue]. / [The red, red, blue card].",
   "ddbbea8a79": "Stone, stick / *repeats*. | After stone, / the [stick] comes next.",
   "ca8aac1a02": "I choose a *rule*. / I do it / again and again. | My rule repeats. / It is [a pattern].",
   "ddb17abc73": "The *rule* is the part / that goes again. | The rule is / [green, blue, red].",

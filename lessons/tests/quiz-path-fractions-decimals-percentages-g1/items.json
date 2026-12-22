@@ -129,9 +129,11 @@
         "door",
         "window"
        ],
-       "answer": "roof, door, window",
+       "answer": "roof; door; window",
        "accept": [
-        "roof, door, window"
+        "roof",
+        "door",
+        "window"
        ],
        "paper_answer": "roof, door, window",
        "answer_full": "roof, door, window",
@@ -162,7 +164,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-fractions-decimals-percentages-g1-w01-2",
@@ -182,9 +185,11 @@
         "nail",
         "thumb"
        ],
-       "answer": "finger, thumb, nail",
+       "answer": "finger; nail; thumb",
        "accept": [
-        "finger, thumb, nail"
+        "finger",
+        "nail",
+        "thumb"
        ],
        "paper_answer": "finger, thumb, nail",
        "answer_full": "finger, thumb, nail",
@@ -212,7 +217,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-fractions-decimals-percentages-g1-w01-3",
@@ -223,13 +229,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -378,7 +384,7 @@
         "one half",
         "one whole",
         "one quarter",
-        "two quarters"
+        "three quarters"
        ],
        "answer": "one half",
        "accept": [
@@ -678,13 +684,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw lines. Make 4 equal parts. Color 1 quarter.",
-       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2 lines",
        "answer_full": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",

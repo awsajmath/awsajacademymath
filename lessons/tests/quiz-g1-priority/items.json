@@ -367,13 +367,18 @@
         "1.NBT.B.2"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 34. The parts are (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "30",
+       "answer": "30; 4",
        "accept": [
-        "30"
+        "30; 4",
+        "30, 4",
+        "4; 30",
+        "4, 30",
+        "30 and 4",
+        "4 and 30"
        ],
        "paper_answer": "30",
        "answer_full": "30 · 4",
@@ -415,13 +420,18 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count the cubes. Write how many in numerals and in words.",
-       "form_prompt": "Count the cubes. Write how many in numerals and in words.",
+       "form_prompt": "Count the cubes. Write how many in numerals: (a) ___ and in words: (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "53; fifty-three",
        "accept": [
-        "53"
+        "53; fifty-three",
+        "53, fifty-three",
+        "53; fifty three",
+        "53, fifty three",
+        "53; fiftythree",
+        "53, fiftythree"
        ],
        "paper_answer": "53; fifty-three",
        "answer_full": "53; fifty-three",
@@ -2017,13 +2027,14 @@
         "1.NBT.C.6"
        ],
        "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "30; 45",
        "accept": [
-        "90 − 60 = 30"
+        "30; 45",
+        "30, 45"
        ],
        "paper_answer": "90 − 60 = 30",
        "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
@@ -2306,9 +2317,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7; 7",
        "accept": [
-        "7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "7",
        "answer_full": "7",
@@ -2357,7 +2369,12 @@
        "choices": [],
        "answer": "42",
        "accept": [
-        "42"
+        "42",
+        "41",
+        "43",
+        "about 42",
+        "about 41",
+        "about 43"
        ],
        "paper_answer": "About 42",
        "answer_full": "About 42 (41 to 43).",
@@ -2526,15 +2543,14 @@
         "1.G.A.1"
        ],
        "prompt": "Draw a square.",
-       "form_prompt": "Draw a square. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form_prompt": "Draw a square. A square has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "e.g. 3 by 3 squares. A square has 4; 4",
+       "answer": "4; 4",
        "accept": [
-        "e.g. 3 by 3 squares. A square has 4; 4",
-        "e.g. 3 by 3 squares. A square has 4, 4",
-        "e.g. 3 by 3 squares. a square has 4; 4"
+        "4; 4",
+        "4, 4"
        ],
        "paper_answer": "e.g",
        "answer_full": "e.g. 3 by 3 squares. A square has 4 sides and 4 vertices.",
@@ -2543,7 +2559,7 @@
        "read_aloud": "Draw a square. How many sides and how many vertices?",
        "model_boxes": false,
        "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2575,15 +2591,21 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Order by number of sides. Fewest first.",
-       "form_prompt": "Order by number of sides. Fewest first. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order by number of sides. Fewest first. Write the letters.",
+       "form_prompt": "Order by number of sides. Fewest first. Write the letters. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 3; 4; 5; 8",
+       "answer": "E; D; B; A; C",
        "accept": [
-        "0; 3; 4; 5; 8",
-        "0, 3, 4, 5, 8"
+        "E; D; B; A; C",
+        "e; d; b; a; c",
+        "E, D, B, A, C",
+        "e, d, b, a, c",
+        "E D B A C",
+        "e d b a c",
+        "EDBAC",
+        "edbac"
        ],
        "paper_answer": "E",
        "answer_full": "E (0), D (3), B (4), A (5), C (8)",
@@ -2825,12 +2847,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A cube has 6",
+       "answer": "6",
        "accept": [
-        "A cube has 6",
-        "a cube has 6"
+        "6"
        ],
        "paper_answer": "A cube has 6 faces",
        "answer_full": "A cube has 6 faces.",
@@ -3168,9 +3189,11 @@
         "door",
         "window"
        ],
-       "answer": "roof, door, window",
+       "answer": "roof; door; window",
        "accept": [
-        "roof, door, window"
+        "roof",
+        "door",
+        "window"
        ],
        "paper_answer": "roof, door, window",
        "answer_full": "roof, door, window",
@@ -3201,7 +3224,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-priority-w12-2",
@@ -3212,13 +3236,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -3662,12 +3686,14 @@
         "1.G.A.3"
        ],
        "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "(a) ___ parts. Write the fraction that is circled: 1/ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1/4",
+       "answer": "4; 4",
        "accept": [
+        "4; 4",
+        "4, 4",
         "4; 1/4",
         "4, 1/4"
        ],
@@ -4000,12 +4026,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A rectangular prism has 6",
+       "answer": "6",
        "accept": [
-        "A rectangular prism has 6",
-        "a rectangular prism has 6"
+        "6"
        ],
        "paper_answer": "A rectangular prism has 6 faces",
        "answer_full": "A rectangular prism has 6 faces.",
@@ -4111,14 +4136,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 cubes",
+       "answer": "4; 5",
        "accept": [
-        "A: 4 cubes",
-        "a: 4 cubes"
+        "4; 5",
+        "4, 5"
        ],
        "paper_answer": "A: 4 cubes",
        "answer_full": "A: 4 cubes · B: 5 cubes",
@@ -4364,9 +4389,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -4394,7 +4420,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-priority-w16-2",
@@ -4755,9 +4782,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -4785,7 +4813,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-priority-w17-3",
@@ -4800,13 +4829,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw lines. Make 4 equal parts. Color 1 quarter.",
-       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2 lines",
        "answer_full": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
@@ -5082,9 +5111,10 @@
         "yellow",
         "green"
        ],
-       "answer": "yellow and purple",
+       "answer": "purple; yellow",
        "accept": [
-        "yellow and purple"
+        "purple",
+        "yellow"
        ],
        "paper_answer": "yellow and purple",
        "answer_full": "yellow and purple",
@@ -5115,7 +5145,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-priority-w18-5",
@@ -5139,10 +5170,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -5173,7 +5204,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-priority-w18-6",
@@ -5406,14 +5438,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 cubes",
+       "answer": "2; 5",
        "accept": [
-        "A: 2 cubes",
-        "a: 2 cubes"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "A: 2 cubes",
        "answer_full": "A: 2 cubes · B: 5 cubes",
@@ -5735,9 +5767,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -5765,7 +5798,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -6009,13 +6043,14 @@
         "1.NBT.C.4"
        ],
        "prompt": "Find the wholes.",
-       "form_prompt": "Find the wholes.",
+       "form_prompt": "Find the wholes. Parts 6 and 2: the whole is (a) ___ . Parts 60 and 20: the whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "8; 80",
        "accept": [
-        "8"
+        "8; 80",
+        "8, 80"
        ],
        "paper_answer": "8",
        "answer_full": "8 · 80",

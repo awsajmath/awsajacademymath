@@ -3561,7 +3561,8 @@
             { text: 'Put the places together.', change: A + ' ÷ ' + b + ' = ' + fmt(q) + '; ' + ans.map(String).join(', '), say: 'The answer is ' + fmt(q) + '.' }],
           mistake: fmt(q * 10) + ' = wrote a 0 that is not there.', meta: { max: a } };
       }
-      var at = v.at, name = PDV_PLACE[at], dig = Math.floor(q / Math.pow(10, at)) % 10;
+      var pa = v.at != null ? v.at : P.at, at = pa === 1 || pa === 'tens' ? 1 : 2, name = PDV_PLACE[at],   // a lesson's own problem names the place
+          dig = Math.floor(q / Math.pow(10, at)) % 10;
       var prompt = 'Find ' + A + ' ÷ ' + b + '. ' + (at === 2 ? 'Write the digit in the hundreds place.' : 'What goes in the tens place?');
       return { prompt: prompt, frame: 'In the ' + name + ' place I write []\n' + A + ' ÷ ' + b + ' = []', picture: '', ans: [String(dig), fmt(q)], join: ', ', leak: 'joined',
         steps: [{ text: 'Look at the ' + name + '.', change: 'no group of ' + b + ' fits, so 0', say: 'There are not enough ' + name + ' to share. Write 0 and exchange.' },

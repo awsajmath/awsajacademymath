@@ -1,10 +1,10 @@
 {
  "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
  "scripts": {
-  "92698b7956": "*Divide undoes multiply*. / 7 × 8 = 56. | 56 ÷ 7 = [8].",
-  "bffbff8c6b": "A *factor* makes / equal groups / with none left. | 7 × 6 = 42. / 7 is a factor of 42: [Yes].",
+  "92698b7956": "*Divide undoes multiply*. / 7 × [8] = 56. | 56 ÷ 7 = [8].",
+  "bffbff8c6b": "A *factor* makes / equal groups / with none left. | 7 × [6] = 42. / 7 is a factor of 42: [Yes].",
   "e5e5a4ace6": "The digit's *place* / gives its value. / 0 holds the tens place. | The number is [3,405].",
-  "bd4c1f1ba5": "Both sides / are *equal*. / 47 + 3 = 50. | 38 − 3 = 35. / 47 + 38 = 50 + [35].",
+  "bd4c1f1ba5": "Both sides / are *equal*. / 47 + [3] = 50. | 38 − [3] = [35]. / 47 + 38 = 50 + [35].",
   "56149c5912": "I make *equal groups* of 4. / The rest are left over. | 14 ÷ 4 = [3] r [2].",
   "97f600aa71": "I make *equal groups* of 6. / The rest are left over. | 29 ÷ 6 = [4] r [5].",
   "abd871f1f3": "1 whole in 4 *equal parts* / is fourths. | Each person gets / [1 fourth].",
@@ -23,8 +23,12 @@
   "1f761989d3": "*Needed* means / everyone must fit. / I *round up*. | 51 ÷ 6 = [8] r [3]. / [9] tables are needed.",
   "b207ea8b63": "*Left over* means / the remainder. / The remainder is the answer. | 25 ÷ 4 = [6] r [1]. / [1] pencil is left over.",
   "92ba511234": "*Needed* means / everyone must ride. / I *round up*. | 60 ÷ 8 = [7] r [4]. / [8] trips are needed.",
-  "7c0be145fd": "First I find b. / 2 beads cannot make / a bracelet. I *drop* it. | 5 × 10 = [50]. / 50 ÷ 8 = [6] r [2]. / [6] bracelets.",
+  "7c0be145fd": "First I find b. / 2 beads cannot make / a bracelet. I *drop* it. | 5 × 10 = [50]. / [50] ÷ 8 = [6] r [2]. / [6] bracelets.",
   "93e9b6ae28": "I *round up*. | 3 × 25 = [75]. / 75 ÷ 30 = [2] r [15]. / [3] buses, [15] empty seats.",
-  "fffaabfd36": "First I find the cookies. / *Full* plates only. / I drop the remainder. | 4 × 12 = [48]. / 48 ÷ 5 = [9] r [3]. / [9] full plates."
+  "fffaabfd36": "First I find the cookies. / *Full* plates only. / I drop the remainder. | 4 × 12 = [48]. / 48 ÷ 5 = [9] r [3]. / [9] full plates.",
+  "86dcdb84e5": "First I find c. / Then I divide. / *Full* pages only. | 3 × 15 = [45]. / [45] ÷ 6 = [7] r [3]. / [7] full pages.",
+  "4a57d63f5c": "First I find n. / *Needed* means / I round up. | 4 × 23 = [92]. / [92] ÷ 6 = [15] r [2]. / [16] tables are needed.",
+  "692316516d": "I *round up*. | 3 × 25 = [75]. / [75] ÷ 30 = [2] r [15]. / [3] buses, [15] empty seats.",
+  "1110e1fe1f": "First I find the cookies. / *Full* plates only. / I drop the remainder. | 4 × 12 = [48]. / [48] ÷ 5 = [9] r [3]. / [9] full plates."
  }
 }

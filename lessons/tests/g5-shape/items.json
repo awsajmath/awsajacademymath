@@ -382,10 +382,10 @@
         "True",
         "False"
        ],
-       "answer": "False: a parallelogram does not always have right angles",
+       "answer": "False",
        "accept": [
-        "False: a parallelogram does not always have right angles",
-        "false: a parallelogram does not always have right angles"
+        "False",
+        "false"
        ],
        "paper_answer": "False: a parallelogram does not always have right angles",
        "answer_full": "False: a parallelogram does not always have right angles.",
@@ -428,10 +428,11 @@
         "D",
         "E"
        ],
-       "answer": "A, C and E",
+       "answer": "A; C; E",
        "accept": [
-        "A, C and E",
-        "a, c and e"
+        "A",
+        "C",
+        "E"
        ],
        "paper_answer": "A, C and E",
        "answer_full": "A, C and E (square, rhombus, rectangle)",
@@ -452,7 +453,8 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     }
@@ -816,10 +818,10 @@
         "True",
         "False"
        ],
-       "answer": "False: a parallelogram does not always have right angles",
+       "answer": "False",
        "accept": [
-        "False: a parallelogram does not always have right angles",
-        "false: a parallelogram does not always have right angles"
+        "False",
+        "false"
        ],
        "paper_answer": "False: a parallelogram does not always have right angles",
        "answer_full": "False: a parallelogram does not always have right angles.",
@@ -862,10 +864,11 @@
         "D",
         "E"
        ],
-       "answer": "A, C and E",
+       "answer": "A; C; E",
        "accept": [
-        "A, C and E",
-        "a, c and e"
+        "A",
+        "C",
+        "E"
        ],
        "paper_answer": "A, C and E",
        "answer_full": "A, C and E (square, rhombus, rectangle)",
@@ -886,7 +889,8 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     }
@@ -1071,10 +1075,10 @@
         "True",
         "False"
        ],
-       "answer": "False: a parallelogram does not always have right angles",
+       "answer": "False",
        "accept": [
-        "False: a parallelogram does not always have right angles",
-        "false: a parallelogram does not always have right angles"
+        "False",
+        "false"
        ],
        "paper_answer": "False: a parallelogram does not always have right angles",
        "answer_full": "False: a parallelogram does not always have right angles.",
@@ -1128,10 +1132,11 @@
         "D",
         "E"
        ],
-       "answer": "A, C and E",
+       "answer": "A; C; E",
        "accept": [
-        "A, C and E",
-        "a, c and e"
+        "A",
+        "C",
+        "E"
        ],
        "paper_answer": "A, C and E",
        "answer_full": "A, C and E (square, rhombus, rectangle)",
@@ -1152,7 +1157,8 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_G_1-essential-post-2",
@@ -1403,9 +1409,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

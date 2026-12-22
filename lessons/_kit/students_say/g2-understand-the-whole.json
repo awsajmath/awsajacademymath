@@ -4,7 +4,7 @@
   "3108b4b1f5": "10 ones make *1 ten*. / I count in 10s. | 7 tens = [70].",
   "2376e46eca": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 13 − 5 = [8]. / 70 − 30 = [40]. / 83 − 35 = [48].",
   "acf1de31b4": "I start with the *greatest* coin. / Then I count on. | 50, 75, [85]. / There are [85] dirhams.",
-  "80e96ae854": "A *pentagon* has / 5 straight sides. | A pentagon has [5] sides.",
+  "80e96ae854": "A *pentagon* has / [5] straight sides. | A pentagon has [5] sides.",
   "79054d282a": "Halves, thirds, fourths / need *equal parts*. | The parts are [not] equal. / I say [No].",
   "e21ac8a8a4": "I count the *parts*, / not the lines. | The bar has [4] equal parts.",
   "0bd51b1604": "1 of 2 equal parts / is *1 half*. | It is [a half].",
@@ -26,6 +26,7 @@
   "198b5b3ea1": "It is *1 whole* / when all the parts / are there. | I circle [3 thirds], / [2 halves] and [4 fourths].",
   "2194d66130": "All the equal parts / make *1 whole*. | [4] fourths make 1 whole. / [3] thirds make 1 whole.",
   "eb52fa01a4": "More equal parts means / *smaller parts*. | 1 fourth and 1 third / are [not] the same. / It is [false].",
-  "6ee4bdb4c8": "*4 fourths* / make 1 whole. | 4 fourths = [1] whole. / Faisal is [not] right. / I circle [No]."
+  "6ee4bdb4c8": "*4 fourths* / make [1] whole. | 4 fourths = [1] whole. / Faisal is [not] right. / I circle [No].",
+  "27bc66fefb": "1 of 2 equal parts / is [1 half]. | It is [a half]."
  }
 }
