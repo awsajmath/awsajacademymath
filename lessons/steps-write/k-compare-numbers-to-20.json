@@ -177,15 +177,15 @@
  "warm-1": {
   "goal": "We find: what comes next in the pattern.",
   "steps": [
-   "Say the pattern: circle, square, circle, square.",
-   "The part that repeats is circle, square.",
-   "Say it again past the end: circle.",
-   "So draw a circle."
+   "Touch each shape and say its name.",
+   "The part that repeats is circle, square. Ring each part.",
+   "The last ring is full. Start the part again.",
+   "So the next shape is a circle. Draw a circle."
   ],
-  "why": "The pattern repeats circle, square, so after a square comes a circle.",
+  "why": "Circle, square repeats in the same order. After the end of the part, it starts again.",
   "say": [
-   "A pattern repeats.",
-   "Circle, square, circle, square.",
+   "Circle, square repeats.",
+   "Start the part again.",
    "Next is a circle."
   ],
   "answer": "a circle",

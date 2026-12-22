@@ -80,14 +80,14 @@
   "goal": "We find: 2/3 × 4.",
   "steps": [
    "2/3 × 4 is 4 groups of 2/3.",
-   "Multiply the numerator: 2 × 4 = 8. The denominator stays 3.",
-   "So 2/3 × 4 is 8/3."
+   "Multiply the numerator: 2 × 4. The denominator stays 3.",
+   "So 2 × 4 = 8. 2/3 × 4 = 8/3."
   ],
-  "why": "Every group is thirds, so we count thirds: 4 groups of 2 make 8.",
+  "why": "Each group is 2 thirds. The parts stay thirds, and only the count of parts changes.",
   "say": [
    "4 groups of 2/3.",
-   "2 × 4 = 8.",
-   "The answer is 8/3."
+   "Multiply the numerator.",
+   "The denominator stays 3."
   ],
   "answer": "8/3"
  },
@@ -95,30 +95,32 @@
   "goal": "We find: 3/5 × 2.",
   "steps": [
    "3/5 × 2 is 2 groups of 3/5.",
-   "Multiply the numerator: 3 × 2 = 6. The denominator stays 5.",
-   "So 3/5 × 2 is 6/5."
+   "Multiply the numerator: 3 × 2. The denominator stays 5.",
+   "So 3 × 2 = 6. 3/5 × 2 = 6/5."
   ],
-  "why": "Every group is fifths, so we count fifths: 2 groups of 3 make 6.",
+  "why": "Each group is 3 fifths. The parts stay fifths, and only the count of parts changes.",
   "say": [
    "2 groups of 3/5.",
-   "3 × 2 = 6.",
-   "The answer is 6/5."
+   "Multiply the numerator.",
+   "The denominator stays 5."
   ],
   "answer": "6/5"
  },
  "wedo-2": {
-  "goal": "We find: 2/5 × 6 as a fraction and a mixed number.",
+  "goal": "We find: 2/5 × 6.",
   "steps": [
-   "2/5 × 6 is 6 groups of 2/5.",
-   "Multiply the numerator: 2 × 6 = 12. The denominator stays 5.",
-   "10 fifths make 2 wholes. 2 fifths are left: 2 2/5.",
-   "So 2/5 × 6 is 12/5 = 2 2/5."
+   "2/5 × 6 means 6 groups of 2/5.",
+   "Draw bars split into 5 equal parts. Each bar is 1 whole.",
+   "Shade 2 fifths for each group, one group after the other. Change color for each new group.",
+   "The parts are all fifths. The denominator stays 5. Count the shaded fifths.",
+   "5 fifths make 1 whole. Ring each full bar. Count the full bars and the fifths left.",
+   "So 2 × 6 = 12 shaded fifths: 2 full bars and 2 fifths left. 2/5 × 6 = 12/5 = 2 2/5."
   ],
-  "why": "Every group is fifths, so we count fifths: 6 groups of 2 make 12.",
+  "why": "2/5 × 6 is 6 groups of 2 fifths. The parts stay fifths. We count them. 5 fifths make 1 whole.",
   "say": [
    "6 groups of 2/5.",
-   "2 × 6 = 12.",
-   "The answer is 12/5 = 2 2/5."
+   "The parts stay fifths.",
+   "Count the shaded parts."
   ],
   "answer": "12/5 = 2 2/5",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -126,34 +128,36 @@
  "exit-0": {
   "goal": "We find: 1/5 × 1/2.",
   "steps": [
-   "Split a square into 5 columns and 2 rows: 5 × 2 = 10 parts.",
-   "Shade 1 column red and 1 row blue.",
-   "Purple parts are shaded both ways: 1 × 1 = 1.",
-   "So 1/5 × 1/2 is 1/10."
+   "Draw a square. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 1 column orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 1 × 1.",
+   "So 5 × 2 = 10 small parts. 1 × 1 = 1 part with both colors. 1/5 × 1/2 = 1/10."
   ],
-  "why": "The square has 10 equal parts, and 1 of them is shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 10 parts.",
-   "Purple parts: 1.",
-   "1/5 × 1/2 is 1/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/10",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 3/4 × 2/9 in simplest form.",
+  "goal": "We find: 3/4 × 2/9.",
   "steps": [
-   "Split a square into 4 columns and 9 rows: 4 × 9 = 36 parts.",
-   "Shade 3 columns red and 2 rows blue.",
-   "Purple parts are shaded both ways: 3 × 2 = 6.",
-   "Simplify: 6 ÷ 6 = 1 and 36 ÷ 6 = 6.",
-   "So 3/4 × 2/9 is 6/36 = 1/6."
+   "Draw a square. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 9 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 4 × 9. Count the parts with both colors: 3 × 2.",
+   "Divide the numerator and the denominator by 6.",
+   "So 4 × 9 = 36 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/9 = 6/36 = 1/6."
   ],
-  "why": "The square has 36 equal parts, and 6 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 36 parts.",
-   "Purple parts: 6.",
-   "3/4 × 2/9 is 1/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/36 = 1/6",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -161,16 +165,17 @@
  "ido-0": {
   "goal": "We find: 1/2 × 1/3.",
   "steps": [
-   "Split a square into 2 columns and 3 rows: 2 × 3 = 6 parts.",
-   "Shade 1 column red and 1 row blue.",
-   "Purple parts are shaded both ways: 1 × 1 = 1.",
-   "So 1/2 × 1/3 is 1/6."
+   "Draw a square. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 3. Count the parts with both colors: 1 × 1.",
+   "So 2 × 3 = 6 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/3 = 1/6."
   ],
-  "why": "The square has 6 equal parts, and 1 of them is shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 6 parts.",
-   "Purple parts: 1.",
-   "1/2 × 1/3 is 1/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/6",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -178,16 +183,17 @@
  "ido-1": {
   "goal": "We find: 2/3 × 4/5.",
   "steps": [
-   "Split a square into 3 columns and 5 rows: 3 × 5 = 15 parts.",
-   "Shade 2 columns red and 4 rows blue.",
-   "Purple parts are shaded both ways: 2 × 4 = 8.",
-   "So 2/3 × 4/5 is 8/15."
+   "Draw a square. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 5 equal rows. Shade 4 rows green.",
+   "Count the small parts in 1 square: 3 × 5. Count the parts with both colors: 2 × 4.",
+   "So 3 × 5 = 15 small parts. 2 × 4 = 8 parts with both colors. 2/3 × 4/5 = 8/15."
   ],
-  "why": "The square has 15 equal parts, and 8 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 15 parts.",
-   "Purple parts: 8.",
-   "2/3 × 4/5 is 8/15."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "8/15",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -195,16 +201,17 @@
  "wedo-0": {
   "goal": "We find: 1/4 × 1/3.",
   "steps": [
-   "Split a square into 4 columns and 3 rows: 4 × 3 = 12 parts.",
-   "Shade 1 column red and 1 row blue.",
-   "Purple parts are shaded both ways: 1 × 1 = 1.",
-   "So 1/4 × 1/3 is 1/12."
+   "Draw a square. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 1 column orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 3. Count the parts with both colors: 1 × 1.",
+   "So 4 × 3 = 12 small parts. 1 × 1 = 1 part with both colors. 1/4 × 1/3 = 1/12."
   ],
-  "why": "The square has 12 equal parts, and 1 of them is shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 12 parts.",
-   "Purple parts: 1.",
-   "1/4 × 1/3 is 1/12."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/12",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -212,16 +219,17 @@
  "wedo-1": {
   "goal": "We find: 3/4 × 1/2.",
   "steps": [
-   "Split a square into 4 columns and 2 rows: 4 × 2 = 8 parts.",
-   "Shade 3 columns red and 1 row blue.",
-   "Purple parts are shaded both ways: 3 × 1 = 3.",
-   "So 3/4 × 1/2 is 3/8."
+   "Draw a square. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
+   "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8."
   ],
-  "why": "The square has 8 equal parts, and 3 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 8 parts.",
-   "Purple parts: 3.",
-   "3/4 × 1/2 is 3/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/8",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -229,16 +237,17 @@
  "youdo-0": {
   "goal": "We find: 1/2 × 1/4.",
   "steps": [
-   "Split a square into 2 columns and 4 rows: 2 × 4 = 8 parts.",
-   "Shade 1 column red and 1 row blue.",
-   "Purple parts are shaded both ways: 1 × 1 = 1.",
-   "So 1/2 × 1/4 is 1/8."
+   "Draw a square. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 4 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 4. Count the parts with both colors: 1 × 1.",
+   "So 2 × 4 = 8 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/4 = 1/8."
   ],
-  "why": "The square has 8 equal parts, and 1 of them is shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 8 parts.",
-   "Purple parts: 1.",
-   "1/2 × 1/4 is 1/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/8",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -246,16 +255,17 @@
  "youdo-1": {
   "goal": "We find: 1/3 × 1/5.",
   "steps": [
-   "Split a square into 3 columns and 5 rows: 3 × 5 = 15 parts.",
-   "Shade 1 column red and 1 row blue.",
-   "Purple parts are shaded both ways: 1 × 1 = 1.",
-   "So 1/3 × 1/5 is 1/15."
+   "Draw a square. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 1 column orange.",
+   "Split it the other way into 5 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 5. Count the parts with both colors: 1 × 1.",
+   "So 3 × 5 = 15 small parts. 1 × 1 = 1 part with both colors. 1/3 × 1/5 = 1/15."
   ],
-  "why": "The square has 15 equal parts, and 1 of them is shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 15 parts.",
-   "Purple parts: 1.",
-   "1/3 × 1/5 is 1/15."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/15",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -263,52 +273,54 @@
  "youdo-2": {
   "goal": "We find: 2/3 × 1/2.",
   "steps": [
-   "Split a square into 3 columns and 2 rows: 3 × 2 = 6 parts.",
-   "Shade 2 columns red and 1 row blue.",
-   "Purple parts are shaded both ways: 2 × 1 = 2.",
-   "So 2/3 × 1/2 is 2/6."
+   "Draw a square. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 2. Count the parts with both colors: 2 × 1.",
+   "So 3 × 2 = 6 small parts. 2 × 1 = 2 parts with both colors. 2/3 × 1/2 = 2/6."
   ],
-  "why": "The square has 6 equal parts, and 2 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 6 parts.",
-   "Purple parts: 2.",
-   "2/3 × 1/2 is 2/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "2/6",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: 3/8 × 2/5 in simplest form.",
+  "goal": "We find: 3/8 × 2/5.",
   "steps": [
-   "Split a square into 8 columns and 5 rows: 8 × 5 = 40 parts.",
-   "Shade 3 columns red and 2 rows blue.",
-   "Purple parts are shaded both ways: 3 × 2 = 6.",
-   "Simplify: 6 ÷ 2 = 3 and 40 ÷ 2 = 20.",
-   "So 3/8 × 2/5 is 6/40 = 3/20."
+   "Draw a square. It is 1 whole.",
+   "Split it into 8 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 5 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 8 × 5. Count the parts with both colors: 3 × 2.",
+   "Divide the numerator and the denominator by 2.",
+   "So 8 × 5 = 40 small parts. 3 × 2 = 6 parts with both colors. 3/8 × 2/5 = 6/40 = 3/20."
   ],
-  "why": "The square has 40 equal parts, and 6 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 40 parts.",
-   "Purple parts: 6.",
-   "3/8 × 2/5 is 3/20."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/40 = 3/20",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: the area of the rectangle.",
+  "goal": "We find: the area.",
   "steps": [
-   "Area is length × width: 4/5 × 2/3.",
-   "Split a square into 5 columns and 3 rows: 5 × 3 = 15 parts.",
-   "Shade 4 columns red and 2 rows blue.",
-   "Purple parts are shaded both ways: 4 × 2 = 8.",
-   "So 4/5 × 2/3 is 8/15 m²."
+   "The area is length × width: 4/5 × 2/3. Draw a square, 1 m by 1 m. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 4 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 5 × 3. Count the parts with both colors: 4 × 2.",
+   "So 5 × 3 = 15 small parts. 4 × 2 = 8 parts with both colors. 4/5 × 2/3 = 8/15 m²."
   ],
-  "why": "The square has 15 equal parts, and 8 of them are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "Columns times rows: 15 parts.",
-   "Purple parts: 8.",
-   "4/5 × 2/3 is 8/15 m²."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "The area is 8/15 m².",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

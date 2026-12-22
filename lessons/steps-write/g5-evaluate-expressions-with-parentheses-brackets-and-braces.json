@@ -118,10 +118,10 @@
   "steps": [
    "Work out 8 + 2 first. It is inside the ( ): 10.",
    "Then the [ ]: 10 × 3 = 30.",
-   "Then the − outside: 30 − 4 = 26.",
-   "So ( ) = 10, [ ] = 30, and the answer is 26."
+   "Then take 4 away from 30.",
+   "So 30 − 4 = 26. ( ) = 10, [ ] = 30, and the answer is 26."
   ],
-  "why": "We work from the inside out: each layer becomes one number before the next.",
+  "why": "We work from the inside out. Each layer becomes one number before the next.",
   "say": [
    "I work from the inside out.",
    "8 + 2 = 10.",
@@ -137,10 +137,10 @@
    "Work out 1 + 2 first. It is inside the ( ): 3.",
    "Then the [ ]: 2 × 3 = 6.",
    "Then the { }: 24 ÷ 6 = 4.",
-   "Then the + outside: 4 + 5 = 9.",
-   "So the layers are 3, 6 and 4. The answer is 9."
+   "Then add 4 and 5.",
+   "So 4 + 5 = 9. ( ) = 3, [ ] = 6, { } = 4, and the answer is 9."
   ],
-  "why": "We work from the inside out, so the ÷ waits until the [ ] is one number.",
+  "why": "We work from the inside out. The ÷ waits until the [ ] is one number.",
   "say": [
    "Parentheses, then brackets, then braces.",
    "Layers: 3, then 6, then 4.",
@@ -155,8 +155,8 @@
    "Work out 10 − 4 first. It is inside the ( ): 6.",
    "Rewrite the line: 2 × [3 + 6].",
    "Then the [ ]: 3 + 6 = 9. Rewrite: 2 × 9.",
-   "Then 2 × 9 = 18.",
-   "So 2 × [3 + (10 − 4)] = 18."
+   "Then multiply 2 by 9.",
+   "So 2 × 9 = 18. 2 × [3 + (10 − 4)] = 18."
   ],
   "why": "We work from the inside out: parentheses first, then brackets, then the × outside.",
   "say": [
@@ -175,8 +175,8 @@
    "Rewrite the line: {20 − [2 × 4]} ÷ 4.",
    "Then the [ ]: 2 × 4 = 8. Rewrite: {20 − 8} ÷ 4.",
    "Then the { }: 20 − 8 = 12. Rewrite: 12 ÷ 4.",
-   "Then the ÷ outside: 12 ÷ 4 = 3.",
-   "So {20 − [2 × (3 + 1)]} ÷ 4 = 3."
+   "Then divide 12 by 4.",
+   "So 12 ÷ 4 = 3. {20 − [2 × (3 + 1)]} ÷ 4 = 3."
   ],
   "why": "We work from the inside out and copy every part we did not use yet.",
   "say": [
@@ -191,10 +191,10 @@
   "goal": "We find: (3 + 4) × 2.",
   "steps": [
    "Work out 3 + 4 first. It is inside the ( ): 7.",
-   "Then 7 × 2 = 14.",
-   "So (3 + 4) × 2 = 14."
+   "Then multiply 7 by 2.",
+   "So 7 × 2 = 14. (3 + 4) × 2 = 14."
   ],
-  "why": "The ( ) is a group, so we work it out before we multiply.",
+  "why": "The ( ) is a group. We work it out before we multiply.",
   "say": [
    "Parentheses first.",
    "3 + 4 = 7.",
@@ -207,10 +207,10 @@
   "steps": [
    "Work out 6 + 4 first. It is inside the ( ): 10.",
    "Then the [ ]: 10 × 3 = 30.",
-   "Then the − outside: 30 − 5 = 25.",
-   "So ( ) = 10, [ ] = 30, and the answer is 25."
+   "Then take 5 away from 30.",
+   "So 30 − 5 = 25. ( ) = 10, [ ] = 30, and the answer is 25."
   ],
-  "why": "The − 5 is outside the [ ], so we finish the [ ] first.",
+  "why": "The − 5 is outside the [ ]. We finish the [ ] first.",
   "say": [
    "I work from the inside out.",
    "6 + 4 = 10.",
@@ -225,8 +225,8 @@
   "steps": [
    "Work out 7 − 2 first. It is inside the ( ): 5.",
    "Then the [ ]: 2 × 5 = 10.",
-   "Then the ÷ outside: 40 ÷ 10 = 4.",
-   "So ( ) = 5, [ ] = 10, and the answer is 4."
+   "Then divide 40 by 10.",
+   "So 40 ÷ 10 = 4. ( ) = 5, [ ] = 10, and the answer is 4."
   ],
   "why": "The ÷ waits outside until the [ ] is one number.",
   "say": [
@@ -243,10 +243,10 @@
   "steps": [
    "Work out 5 + 3 first. It is inside the ( ): 8.",
    "Rewrite the line: 8 × 2.",
-   "Then 8 × 2 = 16.",
-   "So ( ) = 8, and the answer is 16."
+   "Then multiply 8 by 2.",
+   "So 8 × 2 = 16. ( ) = 8, and the answer is 16."
   ],
-  "why": "The ( ) comes first, so × does not go first here.",
+  "why": "The ( ) comes first. Here × does not go first.",
   "say": [
    "Parentheses first.",
    "5 + 3 = 8.",
@@ -260,8 +260,8 @@
   "steps": [
    "Work out 2 + 3 first. It is inside the ( ): 5.",
    "Then the [ ]: 10 − 5 = 5.",
-   "Then the × outside: 5 × 4 = 20.",
-   "So ( ) = 5, [ ] = 5, and the answer is 20."
+   "Then multiply 5 by 4.",
+   "So 5 × 4 = 20. ( ) = 5, [ ] = 5, and the answer is 20."
   ],
   "why": "We start with the inside layer, then work out to the next one.",
   "say": [
@@ -278,8 +278,8 @@
   "steps": [
    "Work out 4 + 5 first. It is inside the ( ): 9.",
    "Then the [ ]: 12 − 9 = 3.",
-   "Then the × outside: 2 × 3 = 6.",
-   "So ( ) = 9, [ ] = 3, and the answer is 6."
+   "Then multiply 2 by 3.",
+   "So 2 × 3 = 6. ( ) = 9, [ ] = 3, and the answer is 6."
   ],
   "why": "The 2 × waits outside until the [ ] is one number.",
   "say": [
@@ -296,8 +296,8 @@
   "steps": [
    "Work out 9 − 3 first. It is inside the ( ): 6.",
    "Then the [ ]: 6 × 5 = 30.",
-   "Then the ÷ outside: 30 ÷ 3 = 10.",
-   "So ( ) = 6, [ ] = 30, and the answer is 10."
+   "Then divide 30 by 3.",
+   "So 30 ÷ 3 = 10. ( ) = 6, [ ] = 30, and the answer is 10."
   ],
   "why": "We work from the inside out, then do the ÷ that waits outside.",
   "say": [
@@ -315,8 +315,8 @@
    "Work out 2 + 3 first. It is inside the ( ): 5.",
    "Then the [ ]: 4 × 5 = 20.",
    "Then the { }: 50 − 20 = 30.",
-   "Then the ÷ outside: 30 ÷ 3 = 10.",
-   "So the layers are 5, 20 and 30. The answer is 10."
+   "Then divide 30 by 3.",
+   "So 30 ÷ 3 = 10. ( ) = 5, [ ] = 20, { } = 30, and the answer is 10."
   ],
   "why": "We work from the inside out: parentheses, brackets, braces, then outside.",
   "say": [
@@ -333,10 +333,10 @@
    "Work out 3 + 5 first. It is inside the ( ): 8.",
    "Then the [ ]: 8 × 2 = 16.",
    "Then the { }: 16 − 6 = 10.",
-   "Then the × outside: 10 × 5 = 50.",
-   "So the layers are 8, 16 and 10. The answer is 50."
+   "Then multiply 10 by 5.",
+   "So 10 × 5 = 50. ( ) = 8, [ ] = 16, { } = 10, and the answer is 50."
   ],
-  "why": "We keep the braces until there is one number inside, then multiply.",
+  "why": "We keep the braces until there is one number inside. Then we multiply.",
   "say": [
    "Parentheses, then brackets, then braces.",
    "8, then 16, then 10.",

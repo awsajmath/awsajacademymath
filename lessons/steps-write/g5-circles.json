@@ -369,5 +369,20 @@
    "Eman ran 10 km."
   ],
   "answer": "2 × 5 = 10. Eman ran 10 km."
+ },
+ "warm-1": {
+  "goal": "We find: the next number after 0.25, 0.5, 0.75.",
+  "steps": [
+   "Look at 0.25 and 0.5. Find the jump from 0.25 to 0.5.",
+   "Make the same jump from 0.75.",
+   "So 0.75 + 0.25 = 1."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Make the same jump.",
+   "The next number is 1."
+  ],
+  "answer": "1"
  }
 }

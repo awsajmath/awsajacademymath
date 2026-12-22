@@ -141,6 +141,10 @@
 
   /* ---------------------------------------------------------------- build */
   let bar, menu;
+  let pinRail = [];
+  const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing' };   // short rail words (the rail is 72 px)
+  // the pinned buttons as rail buttons (word under the icon, like Pointer and Pen); aplus.js puts them under Undo / Redo
+  const railPinsHtml = () => pinRail.length ? '<hr><i class="ap-rg" aria-hidden="true">Pinned</i>' + pinRail.map(it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${icon(it.ic)}</button>`).join('') : '';
   const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
@@ -173,7 +177,14 @@
     });
     // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
     root.classList.toggle('sb-pin-np', pins.includes('np'));
-    pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
+    // the one-top-bar layout (ly44): pinned buttons go on the pen rail at the left (aplus.js asks railPins()), which always
+    // shows; the bottom bar folds away behind "Buttons" in the PDF view, so pins put there looked like they did nothing (Tim 22 Dec)
+    const toRail = !!(ly && window.AwsajAplus && window.AwsajAplus.railRender);
+    pinRail = toRail ? pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())) : [];
+    if (!toRail) pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
+    if (window.AwsajAplus && window.AwsajAplus.railRender) setTimeout(() => window.AwsajAplus.railRender(), 0);
+    const rail = document.getElementById('apPen');
+    if (rail && !rail._sbPins) { rail._sbPins = true; rail.addEventListener('click', e => { const b = e.target.closest('[data-sb]'); if (!b || !rail.contains(b)) return; e.stopPropagation(); const it = byId(b.dataset.sb); if (it && !b.disabled) { run(it); later(); } }); }
     // the one-top-bar layout: More is the top bar's own button (same id), so the row leaves it out
     if (!(ly && $('#aphdr #sbMoreBtn'))) h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button>`;
     h += '</div>';
@@ -330,5 +341,6 @@
     const dk = $('#apdeck'); if (dk) new MutationObserver(later).observe(dk, { attributes: true, attributeFilter: ['class'] });
     setTimeout(fillColors, 1500);
   })();
+  Object.assign(B, { railPins: railPinsHtml });
   Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, isOpen: () => !!(menu && !menu.hidden), rebuild: () => build(), sync: () => sync(), reset: resetPins, pin: togglePin });
 })();

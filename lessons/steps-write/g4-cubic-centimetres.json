@@ -50,13 +50,14 @@
  "exit-0": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 4 cubes. Next layer: 4 cubes.",
-   "Top layer: 2 cubes on the left end.",
-   "Add the layers: 4 + 4 + 2 = 10.",
-   "So the volume is 10 cm³."
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 4 cubes.",
+   "Next layer: 4 cubes.",
+   "Top layer, on the left end: 2 cubes.",
+   "Add the layers: 4 + 4 + 2.",
+   "So 4 + 4 + 2 = 10. The volume is 10 cm³."
   ],
-  "why": "Each cube is 1 cm³, so the number of cubes is the volume.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
    "I count layer by layer.",
    "4 + 4 + 2 = 10.",
@@ -68,15 +69,15 @@
  "ido-0": {
   "goal": "We find: the volume of the shape in cubes.",
   "steps": [
-   "Take the shape apart into layers.",
-   "Bottom layer: 3 in a row and 1 behind. 3 + 1 = 4.",
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 in a row and 1 behind. That is 4 cubes.",
    "Top layer: 1 cube.",
-   "Add the layers: 4 + 1 = 5.",
-   "So the volume is 5 cubes."
+   "Add the layers: 4 + 1.",
+   "So 4 + 1 = 5. The volume is 5 cubes."
   ],
-  "why": "Volume is how many cubes make the shape.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "Volume is how many cubes.",
+   "I count layer by layer.",
    "4 + 1 = 5.",
    "The volume is 5 cubes."
   ],
@@ -86,18 +87,17 @@
  "ido-2": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 2 cubes. That is 4.",
-   "There are 2 layers. Every layer is the same.",
-   "1 cube is hidden at the back. It still counts.",
-   "Multiply: 4 × 2 = 8.",
-   "So the volume is 8 cm³."
+   "Look at the top layer: 2 rows of 2 cubes.",
+   "1 layer: 2 × 2 = 4 cubes.",
+   "Count the layers: 2. 1 cube is hidden at the back. It still counts.",
+   "Multiply the cubes in 1 layer by 2: 4 × 2.",
+   "So 4 × 2 = 8. The volume is 8 cm³."
   ],
-  "why": "Every layer has the same cubes, even the ones we cannot see.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "I count by layers.",
-   "1 cube is hidden.",
-   "4 × 2 = 8.",
-   "The volume is 8 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "4 × 2 = 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -105,14 +105,14 @@
  "pre-0": {
   "goal": "We find: how many cubes there are.",
   "steps": [
-   "Touch each cube once.",
-   "Say 1, 2, 3, 4.",
-   "So there are 4 cubes."
+   "Touch each cube once as you count it.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4. There are 4 cubes."
   ],
-  "why": "Each cube gets one number, so we count every cube once.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
    "I touch each cube once.",
-   "1, 2, 3, 4.",
+   "One number for each cube.",
    "There are 4 cubes."
   ],
   "answer": "There are 4 cubes.",
@@ -121,16 +121,16 @@
  "wedo-0": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 3 cubes in a row.",
-   "The tower on the left has 2 more cubes above.",
-   "Count the corner cube once. 3 + 2 = 5.",
-   "So the volume is 5 cm³."
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 cubes in a row. That is 3 cubes.",
+   "Top layer: 2 cubes on the left. That is 2 cubes.",
+   "Add the layers: 3 + 2.",
+   "So 3 + 2 = 5. The volume is 5 cm³."
   ],
-  "why": "Each cube is 1 cm³, so we count each cube once.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "Each cube is 1 cm³.",
-   "I count each cube once.",
+   "I count layer by layer.",
+   "3 + 2 = 5.",
    "The volume is 5 cm³."
   ],
   "answer": "The volume is 5 cm³.",
@@ -140,13 +140,13 @@
   "goal": "We find: the volume of the tower in cm³.",
   "steps": [
    "Touch each cube once as you count it.",
-   "1, 2, 3, 4, 5. There are 5 cubes.",
-   "So the volume is 5 cm³."
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4, 5. The volume is 5 cm³."
   ],
-  "why": "Each cube is 1 cm³, so 5 cubes make 5 cm³.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
-   "Each cube is 1 cm³.",
    "I touch each cube once.",
+   "One number for each cube.",
    "The volume is 5 cm³."
   ],
   "answer": "The volume is 5 cm³.",
@@ -155,15 +155,15 @@
  "youdo-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 3 in front, 2 going back. 3 + 2 = 5.",
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 in front, 2 going back. That is 5 cubes.",
    "Top layer: 1 cube.",
-   "Add the layers: 5 + 1 = 6.",
-   "So the volume is 6 cm³."
+   "Add the layers: 5 + 1.",
+   "So 5 + 1 = 6. The volume is 6 cm³."
   ],
-  "why": "Each cube is 1 cm³, so we count each cube once.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "I count each cube once.",
+   "I count layer by layer.",
    "5 + 1 = 6.",
    "The volume is 6 cm³."
   ],
@@ -173,15 +173,16 @@
  "youdo-3": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 3 cubes. That is 6.",
-   "There are 2 layers. Every layer is the same.",
-   "Multiply: 6 × 2 = 12.",
-   "So the volume is 12 cm³."
+   "Look at the top layer: 2 rows of 3 cubes.",
+   "1 layer: 3 × 2 = 6 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 6 × 2.",
+   "So 6 × 2 = 12. The volume is 12 cm³."
   ],
-  "why": "Every layer has 6 cubes, so 2 layers is 6 × 2.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "The top layer has 6.",
-   "There are 2 layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "6 × 2 = 12 cm³."
   ],
   "answer": "The volume is 12 cm³.",
@@ -190,17 +191,17 @@
  "youdo-4": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cube shows.",
-   "Bottom layer: 2 rows of 2 cubes. That is 4.",
+   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
+   "Bottom layer: 2 rows of 2 cubes. That is 4 cubes.",
    "Top layer: 2 cubes.",
-   "Add the layers: 4 + 2 = 6.",
-   "So the volume is 6 cm³."
+   "Add the layers: 4 + 2.",
+   "So 4 + 2 = 6. The volume is 6 cm³."
   ],
-  "why": "The hidden cube holds up a top cube, so it counts.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "1 cube is hidden.",
-   "4 on the bottom, 2 on top.",
-   "4 + 2 = 6 cm³."
+   "I count layer by layer.",
+   "4 + 2 = 6.",
+   "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

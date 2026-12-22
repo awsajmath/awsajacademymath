@@ -378,18 +378,18 @@
  "warm-2": {
   "goal": "We find: 2,436 + 1,258.",
   "steps": [
-   "Write 2,436 and 1,258 in a chart, ones under ones.",
-   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
-   "Tens: 3 + 5 + the exchanged 1 = 9.",
-   "Hundreds: 4 + 2 = 6.",
-   "Thousands: 2 + 1 = 3.",
+   "Write 2,436 and 1,258 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 3 + 5 + the exchanged 1 = 9. Write 9.",
+   "Hundreds: 4 + 2 = 6. Write 6.",
+   "Thousands: 2 + 1 = 3. Write 3.",
    "So 2,436 + 1,258 = 3,694."
   ],
-  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "2,436 + 1,258 = 3,694."
   ],
   "answer": "2,436 + 1,258 = 3,694."

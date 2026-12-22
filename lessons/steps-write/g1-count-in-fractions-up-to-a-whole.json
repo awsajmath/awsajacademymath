@@ -35,14 +35,13 @@
   "goal": "We find: the missing numbers on the line.",
   "steps": [
    "0 to 4/4 has 4 equal intervals. Each interval is 1 fourth.",
-   "Start at 1/4. Count on 1 fourth: 2/4.",
-   "Count on 1 more fourth: 3/4. Then 4/4.",
-   "So the boxes are 2/4 and 3/4."
+   "Start at 1/4. Count on 1 fourth for each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The boxes are 2/4 and 3/4."
   ],
-  "why": "Each jump adds 1 fourth, so the top number goes up 1 each time.",
+  "why": "Each jump adds 1 fourth. Every part is a fourth. Only the count changes.",
   "say": [
    "Each interval is 1 fourth.",
-   "1/4, 2/4, 3/4, 4/4."
+   "Count on 1 fourth each jump."
   ],
   "answer": "2/4 and 3/4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -50,16 +49,16 @@
  "wedo-1": {
   "goal": "We find: the missing fraction in the count.",
   "steps": [
-   "The line is in fourths. The bottom number stays 4.",
-   "Count on 1 fourth each jump: 1/4, 2/4.",
-   "Next comes 3/4. Then 4/4.",
-   "So the missing fraction is 3/4."
+   "The line is in fourths. Every part is a fourth. Only the count changes.",
+   "Mark the numbers you know.",
+   "Count on 1 fourth each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The missing fraction is 3/4."
   ],
-  "why": "Counting in fourths adds 1 fourth each time, so the top number goes up 1.",
+  "why": "Counting in fourths adds 1 fourth each time.",
   "say": [
    "Count in fourths.",
-   "The bottom stays 4.",
-   "1/4, 2/4, 3/4, 4/4."
+   "Every part is a fourth.",
+   "Only the count changes."
   ],
   "answer": "3/4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -67,16 +66,16 @@
  "youdo-2": {
   "goal": "We find: the missing fraction in the count.",
   "steps": [
-   "The line is in fifths. The bottom number stays 5.",
-   "Count on 1 fifth each jump: 1/5, 2/5, 3/5.",
-   "Next comes 4/5. Then 5/5.",
-   "So the missing fraction is 4/5."
+   "The line is in fifths. Every part is a fifth. Only the count changes.",
+   "Mark the numbers you know.",
+   "Count on 1 fifth each jump. Say each number.",
+   "So 1/5, 2/5, 3/5, 4/5, 5/5. The missing fraction is 4/5."
   ],
-  "why": "Counting in fifths adds 1 fifth each time, so the top number goes up 1.",
+  "why": "Counting in fifths adds 1 fifth each time.",
   "say": [
    "Count in fifths.",
-   "The bottom stays 5.",
-   "3/5, 4/5, 5/5."
+   "Every part is a fifth.",
+   "Only the count changes."
   ],
   "answer": "4/5",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -85,14 +84,13 @@
   "goal": "We find: the missing numbers on the line.",
   "steps": [
    "0 to 3/3 has 3 equal intervals. Each interval is 1 third.",
-   "Start at 0. Count on 1 third: 1/3.",
-   "Count on 1 more third: 2/3. Then 3/3.",
-   "So the boxes are 1/3 and 2/3."
+   "Start at 0. Count on 1 third for each jump. Say each number.",
+   "So 1/3, 2/3, 3/3. The boxes are 1/3 and 2/3."
   ],
-  "why": "Each jump adds 1 third, and 3 thirds make 1 whole.",
+  "why": "Each jump adds 1 third. 3 thirds make 1 whole.",
   "say": [
    "Each interval is 1 third.",
-   "1/3, 2/3, 3/3."
+   "Count on 1 third each jump."
   ],
   "answer": "1/3 and 2/3",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

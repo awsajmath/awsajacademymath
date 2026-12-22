@@ -51,14 +51,14 @@
   "goal": "We find: 3a + 2 + a + a in its simplest form.",
   "steps": [
    "Find the a terms: 3a, a and a. Find the ones: 2.",
-   "Put the a terms together: 3a + a + a is 5a.",
+   "Put the a terms together. a is 1a. Add the numbers in front of a: 3 + 1 + 1.",
    "The 2 ones stay apart. a and 1 are not the same.",
-   "So 3a + 2 + a + a = 5a + 2."
+   "So 3 + 1 + 1 = 5. 3a + 2 + a + a = 5a + 2."
   ],
   "why": "We can only put like terms together: a terms with a terms, ones with ones.",
   "say": [
-   "a terms with a terms.",
-   "3a, a and a make 5a.",
+   "Put a terms with a terms.",
+   "a is the same as 1a.",
    "The ones stay apart."
   ],
   "answer": "3a + 2 + a + a = 5a + 2.",
@@ -68,15 +68,15 @@
   "goal": "We find: 3y + 4 + 2y in its simplest form.",
   "steps": [
    "Find the y terms: 3y and 2y. Find the ones: 4.",
-   "Put the y terms together: 3y and 2y make 5y.",
-   "The 4 ones stay apart. y and 1 are not the same.",
-   "So 3y + 4 + 2y = 5y + 4."
+   "Put the y terms together. Add the numbers in front of y: 3 + 2.",
+   "The ones stay apart. y and 1 are not the same.",
+   "So 3 + 2 = 5. 3y + 4 + 2y = 5y + 4."
   ],
   "why": "We can only put like terms together: cubes with cubes, ones with ones.",
   "say": [
    "Cubes with cubes.",
    "Ones with ones.",
-   "3y and 2y make 5y."
+   "Add the numbers in front of y."
   ],
   "answer": "3y + 4 + 2y = 5y + 4."
  },
@@ -84,15 +84,15 @@
   "goal": "We find: 4b + 1 + 2b in its simplest form.",
   "steps": [
    "Find the b terms: 4b and 2b. Find the ones: 1.",
-   "Put the b terms together: 4b and 2b make 6b.",
+   "Put the b terms together. Add the numbers in front of b: 4 + 2.",
    "The 1 stays apart. b and 1 are not the same.",
-   "So 4b + 1 + 2b = 6b + 1."
+   "So 4 + 2 = 6. 4b + 1 + 2b = 6b + 1."
   ],
   "why": "We can only put like terms together: cubes with cubes, ones with ones.",
   "say": [
    "Cubes with cubes.",
    "The 1 stays apart.",
-   "4b and 2b make 6b."
+   "Add the numbers in front of b."
   ],
   "answer": "4b + 1 + 2b = 6b + 1."
  }

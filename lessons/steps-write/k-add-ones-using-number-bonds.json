@@ -112,47 +112,46 @@
   "steps": [
    "16 is 1 ten and 6 ones.",
    "Add the ones: 6 + 2 = 8.",
-   "The ten stays: 10 and 8 make 18.",
+   "The ten stays. Put 10 and 8 together.",
    "So 16 + 2 = 18."
   ],
-  "why": "6 + 2 = 8, and the full ten stays, so 18.",
+  "why": "6 + 2 = 8. The ten stays the same. Only the ones change.",
   "say": [
    "16 is 1 ten, 6 ones.",
    "6 + 2 = 8.",
-   "The ten stays.",
-   "So 16 + 2 = 18."
+   "The ten stays."
   ],
   "answer": "16 + 2 = 18."
  },
  "ido-1": {
   "goal": "We find: 14 + 5 = ? We add the cubes.",
   "steps": [
-   "The rod is 1 ten. 4 cubes are ones.",
-   "Add the ones: 4 + 5 = 9.",
-   "Add the ten rod: 10 and 9 make 19.",
+   "The rod is 1 ten. The 4 cubes are ones.",
+   "Add the 5 cubes to the ones: 4 + 5 = 9.",
+   "The rod stays. Put 10 and 9 together.",
    "So 14 + 5 = 19."
   ],
-  "why": "4 + 5 = 9, and the ten rod stays, so 19.",
+  "why": "4 + 5 = 9. The ten rod stays the same.",
   "say": [
    "The rod is 1 ten.",
    "4 + 5 = 9.",
-   "So 14 + 5 = 19."
+   "The rod stays."
   ],
   "answer": "14 + 5 = 19."
  },
  "wedo-0": {
   "goal": "We find: the whole. The parts are 13 and 4.",
   "steps": [
-   "The parts are 13 and 4.",
+   "The parts are 13 and 4. 13 is 1 ten and 3 ones.",
    "Add the ones: 3 + 4 = 7.",
-   "The ten stays: 10 and 7 make 17.",
-   "So the whole is 17. 13 + 4 = 17."
+   "The ten stays. Put 10 and 7 together.",
+   "So 13 + 4 = 17. Write 17 in the top circle."
   ],
-  "why": "3 and 4 make 7, and the ten stays, so 17.",
+  "why": "3 + 4 = 7. The ten stays the same. Only the ones change.",
   "say": [
    "3 and 4 make 7.",
    "The ten stays.",
-   "So 13 + 4 = 17."
+   "Write the whole on top."
   ],
   "answer": "The whole is 17."
  },
@@ -161,14 +160,14 @@
   "steps": [
    "15 is 1 ten and 5 ones.",
    "Add the ones: 5 + 3 = 8.",
-   "The ten stays: 10 and 8 make 18.",
+   "The ten stays. Put 10 and 8 together.",
    "So 15 + 3 = 18."
   ],
-  "why": "5 + 3 = 8, and the ten stays, so 18.",
+  "why": "5 + 3 = 8. The ten stays the same. Only the ones change.",
   "say": [
    "15 is 1 ten, 5 ones.",
    "5 + 3 = 8.",
-   "So 15 + 3 = 18."
+   "The ten stays."
   ],
   "answer": "15 + 3 = 18."
  },
@@ -211,30 +210,30 @@
   "steps": [
    "13 is 1 ten and 3 ones.",
    "Add the ones: 3 + 5 = 8.",
-   "The ten stays: 10 and 8 make 18.",
+   "The ten stays. Put 10 and 8 together.",
    "So 13 + 5 = 18."
   ],
-  "why": "3 + 5 = 8, and the ten stays, so 18.",
+  "why": "3 + 5 = 8. The ten stays the same. Only the ones change.",
   "say": [
    "13 is 1 ten, 3 ones.",
    "3 + 5 = 8.",
-   "So 13 + 5 = 18."
+   "The ten stays."
   ],
   "answer": "13 + 5 = 18."
  },
  "youdo-1": {
   "goal": "We find: 12 + 4 = ? We add the cubes.",
   "steps": [
-   "The rod is 1 ten. 2 cubes are ones.",
-   "Add the ones: 2 + 4 = 6.",
-   "Add the ten rod: 10 and 6 make 16.",
+   "The rod is 1 ten. The 2 cubes are ones.",
+   "Add the 4 cubes to the ones: 2 + 4 = 6.",
+   "The rod stays. Put 10 and 6 together.",
    "So 12 + 4 = 16."
   ],
-  "why": "2 + 4 = 6, and the ten rod stays, so 16.",
+  "why": "2 + 4 = 6. The ten rod stays the same.",
   "say": [
    "The rod is 1 ten.",
    "2 + 4 = 6.",
-   "So 12 + 4 = 16."
+   "The rod stays."
   ],
   "answer": "12 + 4 = 16."
  },
@@ -257,35 +256,34 @@
  "youdo-3": {
   "goal": "We find: the whole. The parts are 11 and 6.",
   "steps": [
-   "The parts are 11 and 6.",
+   "The parts are 11 and 6. 11 is 1 ten and 1 one.",
    "Add the ones: 1 + 6 = 7.",
-   "The ten stays: 10 and 7 make 17.",
-   "So the whole is 17. 11 + 6 = 17."
+   "The ten stays. Put 10 and 7 together.",
+   "So 11 + 6 = 17. Write 17 in the top circle."
   ],
-  "why": "1 and 6 make 7, and the ten stays, so 17.",
+  "why": "1 + 6 = 7. The ten stays the same. Only the ones change.",
   "say": [
    "1 and 6 make 7.",
    "The ten stays.",
-   "So 11 + 6 = 17."
+   "Write the whole on top."
   ],
   "answer": "The whole is 17."
  },
  "youdo-4": {
   "goal": "We find: what is 13 + 6? Then we circle it.",
   "steps": [
+   "13 is 1 ten and 3 ones.",
    "Add the ones: 3 + 6 = 9.",
-   "The ten stays: 10 and 9 make 19.",
-   "a) 9: no. b) 19: yes. c) 20: no.",
+   "The ten stays. Put 10 and 9 together.",
    "So 13 + 6 = 19. Circle b) 19."
   ],
-  "why": "3 + 6 = 9 and the ten stays, so 19, not 9 or 20.",
+  "why": "3 + 6 = 9. The ten stays the same. Only the ones change.",
   "say": [
    "I add the ones.",
    "The ten stays.",
-   "13 + 6 = 19.",
    "I circle b."
   ],
-  "answer": "13 + 6 = 19, so the answer is b) 19."
+  "answer": "13 + 6 = 19. Circle b) 19."
  },
  "youdo-5": {
   "goal": "We decide: is it true? 12 + 4 = 15",
@@ -340,16 +338,17 @@
   "steps": [
    "16 is 1 ten and 6 ones.",
    "Add the ones: 6 + 3 = 9.",
-   "The ten stays: 10 and 9 make 19.",
+   "The ten stays. Put 10 and 9 together.",
    "So 16 + 3 = 19."
   ],
-  "why": "6 + 3 = 9, and the ten stays, so 19.",
+  "why": "6 + 3 = 9. The ten stays the same. Only the ones change.",
   "say": [
    "I use the fact.",
    "6 + 3 = 9.",
-   "So 16 + 3 = 19."
+   "The ten stays."
   ],
-  "answer": "16 + 3 = 19."
+  "answer": "16 + 3 = 19.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
   "goal": "We find: 3 + ? = 18",

@@ -48,18 +48,18 @@
  "warm-3": {
   "goal": "We find: 4,826 + 3,597.",
   "steps": [
-   "Write 4,826 and 3,597 in a chart, ones under ones.",
-   "Ones: 6 + 7 = 13. Write 3, exchange 10 ones for 1 ten.",
-   "Tens: 2 + 9 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
-   "Hundreds: 8 + 5 + the exchanged 1 = 14. Write 4, exchange 1 thousand.",
-   "Thousands: 4 + 3 + the exchanged 1 = 8.",
+   "Write 4,826 and 3,597 in columns, ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 9 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 8 + 5 + the exchanged 1 = 14. Write 4. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
    "So 4,826 + 3,597 = 8,423."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange three times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,826 + 3,597 = 8,423."
   ],
   "answer": "4,826 + 3,597 = 8,423."
@@ -68,8 +68,8 @@
   "goal": "We find: red : yellow, then yellow : red.",
   "steps": [
    "For every 4 red, there are 5 yellow. Draw 1 group.",
-   "red : yellow: write the red number first. 4 : 5.",
-   "yellow : red: write the yellow number first. 5 : 4.",
+   "red : yellow: the red number goes first.",
+   "yellow : red: the yellow number goes first.",
    "So red : yellow = 4 : 5 and yellow : red = 5 : 4."
   ],
   "why": "The order of the words is the order of the numbers.",
@@ -110,5 +110,22 @@
    "The denominator stays 5."
   ],
   "answer": "4/5"
+ },
+ "youdo-7": {
+  "goal": "We find: the groups of 3, then the blue pens.",
+  "steps": [
+   "Ratio table: 3 red pens, 5 blue pens.",
+   "15 red pens: how many groups of 3? Find 15 ÷ 3.",
+   "Do the same to the blue pens: 5 × the number of groups.",
+   "So there are 15 ÷ 3 = 5 groups and 5 × 5 = 25 blue pens."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 red, 5 blue.",
+   "Find the groups of 3.",
+   "Do the same to the blue.",
+   "5 groups, 25 blue pens."
+  ],
+  "answer": "5 groups; 25 blue pens"
  }
 }

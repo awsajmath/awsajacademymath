@@ -294,16 +294,17 @@
   "goal": "We find: 2,346 + 5,879.",
   "steps": [
    "Write 2,346 and 5,879 in columns, ones under ones.",
-   "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 8 + 1 = 12. Exchange 10 hundreds for 1 thousand.",
-   "So thousands: 2 + 5 + the exchanged 1 = 8. 2,346 + 5,879 = 8,225."
+   "Ones: 6 + 9 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 8 + the exchanged 1 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 2 + 5 + the exchanged 1 = 8. Write 8.",
+   "So 2,346 + 5,879 = 8,225."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "2,346 + 5,879 = 8,225."
   ],
   "answer": "2,346 + 5,879 = 8,225."

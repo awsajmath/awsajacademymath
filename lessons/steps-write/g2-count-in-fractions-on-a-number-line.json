@@ -79,15 +79,14 @@
  "exit-0": {
   "goal": "We find: the missing fractions, counting on in fifths.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 2/5. Count on 1/5 each jump.",
-   "2/5, 3/5, 4/5. Then 5/5 is 1.",
-   "So the missing fractions are 3/5 and 4/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 2/5. Count on 1 fifth for each jump. Say each number.",
+   "So 3/5, 4/5, then 5/5 is 1. The missing fractions are 3/5 and 4/5."
   ],
-  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fifth. 5 fifths make 1.",
   "say": [
    "Each jump is 1 fifth.",
-   "2 fifths, 3 fifths, 4 fifths.",
+   "Start at 2 fifths.",
    "5 fifths is 1."
   ],
   "answer": "The missing fractions are 3/5 and 4/5.",
@@ -96,15 +95,15 @@
  "exit-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
-   "Start at 0. Count each jump to the arrow: 1/6, 2/6, 3/6, 4/6.",
-   "So the arrow points to 4/6."
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "Start at 0. Count 1 sixth for each jump to the arrow.",
+   "So 1/6, 2/6, 3/6, 4/6. The arrow points to 4/6."
   ],
-  "why": "6 equal intervals make 1 whole, so each jump is 1 sixth.",
+  "why": "6 equal intervals make 1 whole. Each jump is 1 sixth.",
   "say": [
    "6 equal parts: sixths.",
    "I count the jumps from 0.",
-   "The arrow is at 4 sixths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 4/6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -112,15 +111,14 @@
  "ido-0": {
   "goal": "We find: the missing fractions, counting on in fourths.",
   "steps": [
-   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
-   "Start at 0. Count on 1/4 each jump.",
-   "1/4, 2/4, 3/4. Then 4/4 is 1.",
-   "So the missing fractions are 1/4, 2/4 and 3/4."
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 0. Count on 1 fourth for each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The missing fractions are 1/4, 2/4 and 3/4."
   ],
-  "why": "Each jump adds 1 fourth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fourth. 4 fourths make 1.",
   "say": [
    "4 equal parts: fourths.",
-   "1 fourth, 2 fourths, 3 fourths.",
+   "Count on 1 fourth each jump.",
    "4 fourths is 1."
   ],
   "answer": "The missing fractions are 1/4, 2/4 and 3/4."
@@ -128,15 +126,15 @@
  "ido-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 0. Count each jump to the arrow: 1/5, 2/5, 3/5.",
-   "So the arrow points to 3/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 0. Count 1 fifth for each jump to the arrow.",
+   "So 1/5, 2/5, 3/5. The arrow points to 3/5."
   ],
-  "why": "5 equal intervals make 1 whole, so each jump is 1 fifth.",
+  "why": "5 equal intervals make 1 whole. Each jump is 1 fifth.",
   "say": [
    "5 equal parts: fifths.",
    "I count the jumps from 0.",
-   "The arrow is at 3 fifths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 3/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -144,15 +142,14 @@
  "wedo-0": {
   "goal": "We find: the missing fractions, counting on in sixths.",
   "steps": [
-   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
-   "Start at 2/6. Count on 1/6 each jump.",
-   "2/6, 3/6, 4/6, 5/6. Then 6/6 is 1.",
-   "So the missing fractions are 3/6, 4/6 and 5/6."
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "Start at 2/6. Count on 1 sixth for each jump. Say each number.",
+   "So 3/6, 4/6, 5/6, then 6/6 is 1. The missing fractions are 3/6, 4/6 and 5/6."
   ],
-  "why": "Each jump adds 1 sixth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 sixth. 6 sixths make 1.",
   "say": [
    "Each jump is 1 sixth.",
-   "3 sixths, 4 sixths, 5 sixths.",
+   "Start at 2 sixths.",
    "6 sixths is 1."
   ],
   "answer": "The missing fractions are 3/6, 4/6 and 5/6."
@@ -160,31 +157,30 @@
  "wedo-1": {
   "goal": "We find: the missing fractions, counting back in sevenths.",
   "steps": [
-   "0 to 1 has 7 equal intervals. Each interval is 1/7.",
-   "Start at 5/7. Count back 1/7 each jump.",
-   "5/7, 4/7, 3/7, 2/7.",
-   "So the missing fractions are 4/7, 3/7 and 2/7."
+   "0 to 1 has 7 equal intervals. Each interval is 1 seventh.",
+   "Start at 5/7. Count back 1 seventh for each jump. Say each number.",
+   "So 5/7, 4/7, 3/7, 2/7. The missing fractions are 4/7, 3/7 and 2/7."
   ],
-  "why": "Each jump back takes away 1 seventh, so the top number gets 1 smaller.",
+  "why": "Each jump back takes away 1 seventh.",
   "say": [
    "Count back 1 seventh.",
-   "5 sevenths, 4 sevenths,",
-   "3 sevenths, 2 sevenths."
+   "Start at 5 sevenths.",
+   "Say each number."
   ],
   "answer": "The missing fractions are 4/7, 3/7 and 2/7."
  },
  "wedo-2": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 10 equal intervals. Each interval is 1/10.",
-   "Start at 0. Count the jumps to the arrow: 7 jumps.",
-   "So the arrow points to 7/10."
+   "0 to 1 has 10 equal intervals. Each interval is 1 tenth.",
+   "Start at 0. Count 1 tenth for each jump to the arrow.",
+   "So 7 jumps of 1 tenth. The arrow points to 7/10."
   ],
-  "why": "10 equal intervals make 1 whole, so each jump is 1 tenth.",
+  "why": "10 equal intervals make 1 whole. Each jump is 1 tenth.",
   "say": [
    "10 equal parts: tenths.",
    "I count the jumps from 0.",
-   "The arrow is at 7 tenths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 7/10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -192,15 +188,14 @@
  "youdo-0": {
   "goal": "We find: the missing fractions, counting on in fifths.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 2/5. Count on 1/5 each jump.",
-   "2/5, 3/5, 4/5. Then 5/5 is 1.",
-   "So the missing fractions are 3/5 and 4/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 2/5. Count on 1 fifth for each jump. Say each number.",
+   "So 3/5, 4/5, then 5/5 is 1. The missing fractions are 3/5 and 4/5."
   ],
-  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fifth. 5 fifths make 1.",
   "say": [
    "Each jump is 1 fifth.",
-   "2 fifths, 3 fifths, 4 fifths.",
+   "Start at 2 fifths.",
    "5 fifths is 1."
   ],
   "answer": "The missing fractions are 3/5 and 4/5."
@@ -208,15 +203,15 @@
  "youdo-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
-   "Start at 0. Count each jump to the arrow: 1/4, 2/4, 3/4.",
-   "So the arrow points to 3/4."
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 0. Count 1 fourth for each jump to the arrow.",
+   "So 1/4, 2/4, 3/4. The arrow points to 3/4."
   ],
-  "why": "4 equal intervals make 1 whole, so each jump is 1 fourth.",
+  "why": "4 equal intervals make 1 whole. Each jump is 1 fourth.",
   "say": [
    "4 equal parts: fourths.",
    "I count the jumps from 0.",
-   "The arrow is at 3 fourths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 3/4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -224,31 +219,30 @@
  "youdo-2": {
   "goal": "We find: the missing fractions, counting back in eighths.",
   "steps": [
-   "0 to 1 has 8 equal intervals. Each interval is 1/8.",
-   "Start at 6/8. Count back 1/8 each jump.",
-   "6/8, 5/8, 4/8, 3/8.",
-   "So the missing fractions are 5/8, 4/8 and 3/8."
+   "0 to 1 has 8 equal intervals. Each interval is 1 eighth.",
+   "Start at 6/8. Count back 1 eighth for each jump. Say each number.",
+   "So 6/8, 5/8, 4/8, 3/8. The missing fractions are 5/8, 4/8 and 3/8."
   ],
-  "why": "Each jump back takes away 1 eighth, so the top number gets 1 smaller.",
+  "why": "Each jump back takes away 1 eighth.",
   "say": [
    "Count back 1 eighth.",
-   "6 eighths, 5 eighths,",
-   "4 eighths, 3 eighths."
+   "Start at 6 eighths.",
+   "Say each number."
   ],
   "answer": "The missing fractions are 5/8, 4/8 and 3/8."
  },
  "youdo-4": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 9 equal intervals. Each interval is 1/9.",
-   "Start at 0. Count each jump to the arrow: 1/9, 2/9, 3/9, 4/9, 5/9.",
-   "So the arrow points to 5/9."
+   "0 to 1 has 9 equal intervals. Each interval is 1 ninth.",
+   "Start at 0. Count 1 ninth for each jump to the arrow.",
+   "So 1/9, 2/9, 3/9, 4/9, 5/9. The arrow points to 5/9."
   ],
-  "why": "9 equal intervals make 1 whole, so each jump is 1 ninth.",
+  "why": "9 equal intervals make 1 whole. Each jump is 1 ninth.",
   "say": [
    "9 equal parts: ninths.",
    "I count the jumps from 0.",
-   "The arrow is at 5 ninths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 5/9.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -256,16 +250,16 @@
  "youdo-7": {
   "goal": "We find: the next 2 fractions, counting on in tenths.",
   "steps": [
-   "Each jump is 1/10. The bottom number stays 10.",
-   "The last fraction is 5/10.",
-   "5/10 and 1/10 more is 6/10. Then 7/10.",
-   "So the next 2 fractions are 6/10 and 7/10."
+   "Draw a number line from 0 to 1 in tenths. Mark the numbers you know.",
+   "Each jump is 1/10. Every part is a tenth. Only the count changes.",
+   "The last fraction is 5/10. Count on 1 tenth, two times.",
+   "So 6/10, 7/10. The next 2 fractions are 6/10 and 7/10."
   ],
-  "why": "Each jump adds 1 tenth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 tenth.",
   "say": [
    "Each jump is 1 tenth.",
-   "5 tenths, 6 tenths,",
-   "7 tenths."
+   "Start at 5 tenths.",
+   "Count on two times."
   ],
   "answer": "The next 2 fractions are 6/10 and 7/10."
  }

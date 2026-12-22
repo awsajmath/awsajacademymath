@@ -99,14 +99,14 @@
   "goal": "We find: 2 and 3 fourths as an improper fraction.",
   "steps": [
    "Each whole is 4 fourths.",
-   "2 wholes are 8 fourths.",
-   "8 fourths and 3 fourths make 11 fourths.",
-   "So 2 3/4 = 11/4."
+   "Count the fourths in 2 wholes: 4, 8.",
+   "Add the 3 fourths: 8 + 3.",
+   "So 8 + 3 = 11. 2 3/4 = 11/4."
   ],
-  "why": "Each whole is 4 fourths, so we count all the fourths in the wholes and the part.",
+  "why": "Each whole is 4 fourths. We count the fourths in the wholes, then add the part.",
   "say": [
    "Each whole is 4 fourths.",
-   "8 and 3 make 11.",
+   "Count the wholes, then add the part.",
    "2 3/4 = 11/4."
   ],
   "answer": "2 3/4 = 11/4 (11 fourths)."

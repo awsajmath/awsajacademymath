@@ -221,19 +221,18 @@
   "answer": "Draw a line through the middle (up and down, across or corner to corner)."
  },
  "youdo-6": {
-  "goal": "We find: how many dates go on each plate.",
+  "goal": "We find: how many on each plate when we share 10 onto 2.",
   "steps": [
-   "Count the dates: 10.",
-   "Share 10 into 2 equal groups.",
-   "Put 1 date on each plate. Keep going until none are left.",
-   "Count each plate: 5 and 5.",
+   "Draw 2 plates. Draw 10 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 10 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So there are 5 dates on each plate."
   ],
-  "why": "10 shared 1 at a time onto 2 plates gives 5 and 5.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I share 1 at a time.",
-   "5 and 5.",
-   "One plate has 5."
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "5 on each plate."
   ],
   "answer": "There are 5 dates on each plate."
  },

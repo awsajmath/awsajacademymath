@@ -150,15 +150,17 @@
  "ido-2": {
   "goal": "We find: the cubes in 1 layer and the volume.",
   "steps": [
-   "Count 1 layer: 3 by 2.",
-   "1 layer is 6 cubes.",
-   "Count the layers: 2. Every layer is the same.",
-   "So 1 layer = 6 cubes. The volume is 6 × 2 = 12 cm³."
+   "Look at the top layer: 2 rows of 3 cubes.",
+   "1 layer: 3 × 2 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2.",
+   "So 1 layer = 3 × 2 = 6 cubes. The volume is 6 × 2 = 12 cm³."
   ],
-  "why": "Every layer has the same cubes, so 2 layers of 6 is 6 × 2.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "There are 2 equal layers.",
-   "The volume is 12 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "6 × 2 = 12 cm³."
   ],
   "answer": "1 layer is 6 cubes. The volume is 12 cm³.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
@@ -181,14 +183,16 @@
  "youdo-0": {
   "goal": "We find: the volume of the shape.",
   "steps": [
-   "Each cube is 1 cm³. Count each cube once.",
-   "The bottom row has 3 cubes.",
-   "On top there are 1 and 2 more: 3.",
-   "So the volume is 3 + 3 = 6 cm³."
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 in a row. That is 3 cubes.",
+   "Top layer: 1 and 2 more. That is 3 cubes.",
+   "Add the layers: 3 + 3.",
+   "So 3 + 3 = 6. The volume is 6 cm³."
   ],
-  "why": "Count every cube once: 3 on the bottom and 3 on top.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "I count each cube once.",
+   "I count layer by layer.",
+   "3 + 3 = 6.",
    "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
@@ -197,16 +201,17 @@
  "youdo-3": {
   "goal": "We find: the cubes in 1 layer and the volume.",
   "steps": [
-   "Count 1 layer: 4 by 2.",
-   "1 layer is 8 cubes.",
-   "Count the layers: 2. Every layer is the same.",
-   "So 1 layer = 8 cubes. The volume is 8 × 2 = 16 cm³."
+   "Look at the top layer: 2 rows of 4 cubes.",
+   "1 layer: 4 × 2 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2.",
+   "So 1 layer = 4 × 2 = 8 cubes. The volume is 8 × 2 = 16 cm³."
   ],
-  "why": "Every layer has the same cubes, so 2 layers of 8 is 8 × 2.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Every layer is the same.",
-   "1 layer is 4 by 2.",
-   "There are 2 layers."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16 cm³."
   ],
   "answer": "1 layer is 8 cubes. The volume is 16 cm³.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
@@ -229,15 +234,16 @@
  "exit-1": {
   "goal": "We find: the volume of 3 layers of 4 cubes.",
   "steps": [
-   "Each layer has 4 cubes.",
+   "1 layer is 4 cubes.",
    "There are 3 layers. Every layer is the same.",
-   "3 groups of 4: 4 × 3.",
-   "So the volume is 12 cm³."
+   "Multiply: 4 × 3.",
+   "So 4 × 3 = 12. The volume is 12 cm³."
   ],
-  "why": "3 layers of 4 cubes is 4 × 3 = 12.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
    "Every layer is the same.",
-   "3 layers of 4 cubes."
+   "3 layers of 4 cubes.",
+   "The volume is 12 cm³."
   ],
   "answer": "The volume is 12 cm³.",
   "note": "Empty Exit key; the answer is from the guide."
@@ -245,15 +251,17 @@
  "youdo-4": {
   "goal": "We find: the volume in cubic inches.",
   "steps": [
-   "Each cube is 1 cubic inch. Some cubes are hidden.",
-   "Count 1 layer: 4 by 3. 4 × 3 = 12 cubes.",
-   "Count the layers: 2.",
-   "So the volume is 12 × 2 = 24 cubic inches."
+   "Look at the top layer: 3 rows of 4 cubes.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cubic inches."
   ],
-  "why": "Count by layers: 12 in a layer, 2 layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Some cubes are hidden.",
-   "I count by layers."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "12 × 2 = 24 cubic inches."
   ],
   "answer": "The volume is 24 cubic inches.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
@@ -342,16 +350,32 @@
  "pre-1": {
   "goal": "We find: how many cubes are in the tower.",
   "steps": [
-   "Start at the bottom cube.",
-   "Touch each cube once and count up: 1, 2, 3, 4.",
-   "So there are 4 cubes in the tower."
+   "Start at the bottom cube. Touch each cube once as you count it.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4. There are 4 cubes in the tower."
   ],
-  "why": "Touching each cube once means we count every cube one time.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
    "I touch each cube once.",
-   "There are 4 cubes."
+   "One number for each cube.",
+   "There are 4 cubes in the tower."
   ],
   "answer": "4 cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, −3 or −7.",
+  "steps": [
+   "Find −3 and −7 on the number line.",
+   "Further right is greater. Point to the number further right.",
+   "So −3 is further right. Circle −3."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "−3 is further right.",
+   "Circle −3."
+  ],
+  "answer": "−3"
  }
 }
