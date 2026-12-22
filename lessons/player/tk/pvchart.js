@@ -806,7 +806,7 @@
     }
     if ((m = t.match(/equal to 10[³²¹]/)) || (m = t.match(/power of 10/i))) { const k = Math.round(Math.log10(v)); if (k > 1 && near(Math.pow(10, k), v)) return { kind: 'pow', v: N, eq: null, steps: [S(`${N} has ${k} zeros.`), S(`${N} = ${Array(k).fill('10').join(' × ')}.<br>That is ${k} tens multiplied.`), D1(`${N} = ${A1(`10<sup>${k}</sup>`)}.`, 'The small number counts the zeros.', `${N} has ${B(k)} zeros.`)] }; }
     // Roman numerals: a number partitioned, each part written; or numerals read part by part
-    if (/roman|\b[IVXLCDM]{2,}\b/.test(t + ' ' + String((window.LESSON || {}).title || '')) && Number.isInteger(v) && v < 4000 && v > 0) {
+    if ((/roman/i.test(t + ' ' + String((window.LESSON || {}).title || '')) || /\b[IVXLCDM]{2,}\b/.test(t)) && Number.isInteger(v) && v < 4000 && v > 0) {
       const R = toRom(v), rm = p => toRom(dAt(v, p) * Math.pow(10, p)), known = [...t.matchAll(/\b[IVXLCDM]+\b/g)].map(x => unRom(x[0]));
       const wr = (/roman numeral/i.test(t) || new RegExp(`(?<!\\d)${v} =\\s*$|(?<!\\d)${v} =`).test(t)) && inT(v) && !/<|>/.test(t), rd = !wr && known.length === 1 && known[0] === v;
       const why = p => { const d = dAt(v, p); return d === 4 ? ` (${toRom(Math.pow(10, p))} before ${toRom(5 * Math.pow(10, p))}: ${fmt(5 * Math.pow(10, p))} − ${fmt(Math.pow(10, p))})` : d === 9 ? ` (${toRom(Math.pow(10, p))} before ${toRom(Math.pow(10, p + 1))}: ${fmt(Math.pow(10, p + 1))} − ${fmt(Math.pow(10, p))})` : ''; }, tag = k => used.slice(0, k).map(p => ({ p, t: rm(p) }));
@@ -1033,6 +1033,8 @@
   function shareOf(P, v) {
     const t = probWords(P).replace(/(\d),(?=\d{3})/g, '$1'), w = String(P.work || '').replace(/(\d),(?=\d{3})/g, '$1'), an = (P.ans || []).filter(Number.isFinite);
     if (/true or false|\btrue\b.*\bfalse\b|which (?:one|calculation|number|division)|estimate|remainder is|<|>|◯|mistake|compare|percent|%|\/\d|match|write (?:the|a) (?:division|multiplication) (?:sentence|fact)/i.test(t)) return null;
+    // a fact is given for another sum (36 ÷ 4 = 9, so 360 ÷ 4 = ?): that is the related facts plan, not this one
+    if (!P.again && [...t.matchAll(/(?<![\d.])(\d+(?:\.\d+)?) ?([×÷]) ?(\d+(?:\.\d+)?) = (\d+(?:\.\d+)?)(?!\.?\d| ?[×÷+−])/g)].some(m => near(m[2] === '÷' ? m[1] / m[3] : m[1] * m[3], +m[4])) && (t.match(/\d ?[×÷] ?\d/g) || []).length > 1) return null;
     const tidy = [], add = (a, b, op, why) => { a = nv(a); b = nv(b); if (a > 0 && b > 0) tidy.push({ a, b, op, why }); };
     const NM = '(\\d+(?:\\.\\d+)?)', okA = `(?<![\\d.,×÷+−-]\\s?)`;
     [...t.matchAll(new RegExp(`(?:find|work out|calculate|solve|complete|divide|to do|cannot do)[:.]?\\s+${NM}\\s*([÷×])\\s*(\\d+)(?!\\d|\\.\\d)(?!\\s*[×÷+−-]\\s*\\d)`, 'gi'))].forEach(m => add(m[1], m[3], m[2], 2));
@@ -1217,7 +1219,7 @@
       }
     });
     [].concat(s.tag || []).filter(g => s.cols.includes(g.p)).forEach((g, i, L) => {
-      const t = String(g.t), many = L.length > 1, fs = many ? Math.min(40, (G.cw - 30) / (t.length * 0.58)) : 40, w = many ? G.cw - 8 : Math.max(110, t.length * 27 + 34), cx = many ? G.X(g.p) + G.cw / 2 : Math.min(Math.max(G.X(g.p) + G.cw / 2, w / 2 + 4), G.W - w / 2 - 4), y = G.by + 8 + R.length * G.RH + 2;
+      const t = String(g.t), many = L.length > 1, fs = many ? Math.min(40, (G.cw - 34) / (t.length * 0.58)) : 40, w = many ? G.cw - 22 : Math.max(110, t.length * 27 + 34), cx = many ? G.X(g.p) + G.cw / 2 : Math.min(Math.max(G.X(g.p) + G.cw / 2, w / 2 + 4), G.W - w / 2 - 4), y = G.by + 8 + R.length * G.RH + 2;
       o += `<g class="pv-tag"><rect x="${cx - w / 2}" y="${y}" width="${w}" height="60" rx="30" style="fill:${BLUE_SOFT};stroke:${BLUE};stroke-width:4"/>` +
         `<text x="${cx}" y="${y + 32}" font-size="${fs}" font-weight="900" text-anchor="middle" dominant-baseline="middle" style="fill:${BLUE}">${esc(t)}</text></g>`;
     });
