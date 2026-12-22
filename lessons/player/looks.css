@@ -1,6 +1,6 @@
 /* Looks (looks.js; UX wave 3, mockups ux-audit 46 and 46g): Light (as approved), Dark, Soft lavender for the lesson
    player (the "ly44" layout) and Number Fluency (the in-lesson panel and number-fluency.html). One set of colours per
-   look; every rule below starts with html[data-look=...], so Light stays exactly as it is (except the part names'
+   look; every rule below starts with html[data-look=...]; Light got its white bars on 22 Dec (end of file) (and the part names'
    contrast, fixed for all looks). Gold #F6C96A stays "now" in every look; green = PDF / Paper; purple = Key.
    The student PDF sheet (.spage) is never recoloured. */
 html[data-look=dark]{--lk-bar:#0E0C0B;--lk-panel:#27221F;--lk-stage:#211D1A;--lk-box:#2E2824;--lk-card:#36302B;--lk-text:#F6EEDC;--lk-mute:#D2C7B4;
@@ -444,8 +444,9 @@ html[data-look=dark][data-nf=home] body{background:#27221F;color:#F6EEDC}
 html[data-look=dark][data-nf=home] #nfTop{background:#36302B;border-bottom:1px solid #5A5048}
 html[data-look=dark][data-nf=home] .logo{color:#F6EEDC}
 html[data-look=dark][data-nf=home] .tb{border:1px solid #5A5048;background:#36302B;color:#F6EEDC}
-html[data-look=dark][data-nf=home] .tb.dark{border-color:#A39887}
-html[data-look=dark][data-nf=home] .tb.on{border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .tb.on{border-color:#A39887}
+html[data-look=dark][data-nf=home] .tb.on::after{box-shadow:0 0 0 1.5px #000;color:#1A1614}
+html[data-look=dark][data-nf=home] .tb:focus-visible,html[data-look=dark][data-nf=home] .logo:focus-visible{outline:3px solid #8FB8F0}
 html[data-look=dark][data-nf=home] .poster{border:3px solid #A39887;box-shadow:6px 6px 0 #000}
 html[data-look=dark][data-nf=home] .pg{color:#1A1614}
 html[data-look=dark][data-nf=home] .how{border:2px solid #A39887;background:#36302B;color:#F6EEDC;box-shadow:3px 3px 0 #000}
@@ -471,6 +472,9 @@ html[data-look=dark][data-nf=home] .lad button.on{outline:3px solid #A39887;colo
 html[data-look=dark][data-nf=home] .lvl{background:#36302B;border:2px solid #A39887}
 html[data-look=dark][data-nf=home] .lvl .tag{color:#1A1614}
 html[data-look=dark][data-nf=home] .note{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .gnote button{color:#1A1614}
+html[data-look=dark][data-nf=home] .ladw .here:after{border-top-color:#A39887}
+html[data-look=dark][data-nf=home] .other{border:2px dashed #A39887;background:#36302B}
 html[data-look=dark][data-nf=home] .two select{border:2px solid #A39887;background:#36302B}
 html[data-look=dark][data-nf=home] .two button{border:2px solid #A39887;background:#36302B}
 html[data-look=dark][data-nf=home] .every{background:#36302B;border:3px solid #A39887}
@@ -499,3 +503,61 @@ html[data-look=dark].ly44 .fl-end .fe-t *:not(button):not(svg):not(path){color:i
 :host([data-look=dark]) .fdw .fdnote,:host([data-look=dark]) .fdw .fds{color:#D2C7B4}
 :host([data-look=dark]) .fdw .fdk i,:host([data-look=dark]) .fdw .fdk b,:host([data-look=dark]) .fdw .fdk span{color:#1A1614}
 :host([data-look=dark]) .fdw .fdmix{background:#211D1A;border-color:#A39887}
+
+/* ---------- Light = "White, like before" (Tim 22 Dec, mockup ux-audit 47 choice A): the bars were black in Light; now white
+   bars, ink words, thin warm grey lines, gold for active (with an ink outline). */
+html.ly44[data-look=light]{--wl-line:#DDD5C6;--wl-ink:#1A1614;--wl-mute:#5D544C;--wl-soft:#F4F0E8}
+html.aplus[data-look=light] body{background:#ECE8E0}
+
+/* top bar */
+html.aplus.ly44[data-look=light] #aphdr{background:#fff;color:var(--wl-ink);border-bottom:2px solid var(--wl-line)}
+html.ly44[data-look=light] #aphdr .ly-gh,html.ly44[data-look=light] #aphdr .ttl .ly-k{color:var(--wl-mute)}
+html.coach.ly44[data-look=light] #aphdr .ttl b{color:var(--wl-ink)}
+html.aplus.ly44[data-look=light] #aphdr #apBack{background:#fff;color:var(--wl-ink);border-color:var(--wl-ink);box-shadow:3px 3px 0 var(--wl-ink)}
+html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn,html.aplus.ly44[data-look=light] #aphdr #apRes{background:#fff;color:var(--wl-ink);border-color:var(--wl-ink)}
+html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn:hover{background:var(--wl-soft)}
+html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn.on,html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn[aria-expanded=true],html.aplus.ly44[data-look=light] #aphdr #apRes.on{background:var(--ly-gold);border-color:var(--wl-ink);color:var(--wl-ink)}
+html.ly44[data-look=light] #aphdr .ly-seg{background:#fff;border-color:var(--wl-ink)}
+html.ly44[data-look=light] #aphdr .ly-seg button{color:var(--wl-ink);border-left-color:var(--wl-ink)}
+html.ly44[data-look=light] #aphdr .ly-seg button:hover:not(.on):not(:disabled){background:var(--wl-soft)}
+html.ly44[data-look=light] #aphdr .ly-seg button.on{background:var(--ly-gold);color:var(--wl-ink)}
+html.ly44[data-look=light] #aphdr .ly-seg button.pdf svg,html.ly44[data-look=light] #aphdr .ly-seg button.on.pdf svg{color:var(--ly-green)}
+html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf svg{color:#B7791F}
+html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf.on svg{color:var(--wl-ink)}
+html.ly44[data-look=light] #aphdr .ly-seg button:focus-visible{outline-color:#1F4E8C}
+
+/* parts row */
+html.coach.ly44[data-look=light] #coachRow{background:#fff;border-bottom:2px solid var(--wl-line)}
+html.coach.ly44[data-look=light] #coachRow #partbar .pb-part{border-right-color:var(--wl-line)}
+html.coach.ly44[data-look=light] #coachRow #partbar .pb-part.here{background:#FFF4D9;box-shadow:inset 0 0 0 2px var(--wl-ink)}
+
+/* pen rail */
+html.aplus.ly44[data-look=light] #apPen.ap-rail{background:#fff;color:var(--wl-ink);border-right:2px solid var(--wl-line)}
+html.aplus.ly44[data-look=light] #apPen .ap-rg{color:var(--wl-mute)}
+html.aplus.ly44[data-look=light] #apPen .ap-rb{color:var(--wl-ink)}
+html.aplus.ly44[data-look=light] #apPen .ap-rb:hover{background:var(--wl-soft)}
+html.aplus.ly44[data-look=light] #apPen .ap-rb.on{background:var(--ly-gold);border-color:var(--wl-ink);color:var(--wl-ink)}
+html.aplus.ly44[data-look=light] #apPen .ap-rb:disabled{color:#8A8178}
+html.aplus.ly44[data-look=light] #apPen .ap-rb .mini{border-color:#fff;box-shadow:0 0 0 1px var(--wl-ink)}
+
+/* Guide / Support panel */
+html.aplus.ly44[data-look=light] #apdeck{border-left:2px solid var(--wl-line)}
+html.aplus.ly44[data-look=light] #apTabbar{background:#fff;border-bottom:2px solid var(--wl-line)}
+html.aplus.ly44[data-look=light] #apTabbar .ap-tab{color:var(--wl-ink)}
+html.aplus.ly44[data-look=light] #apTabbar .ap-tab.on{background:var(--ly-gold);color:var(--wl-ink);border:2px solid var(--wl-ink)}
+html.aplus.ly44[data-look=light] #apTabbar #apTsz,html.aplus.ly44[data-look=light] #apTabbar #apCollapse{color:var(--wl-ink);border-color:var(--wl-ink);background:#fff}
+html.aplus.ly44[data-look=light] #apTabbar #apTsz:hover,html.aplus.ly44[data-look=light] #apTabbar #apCollapse:hover{background:var(--wl-soft)}
+/* Guide box headings: light grey strip with ink words in place of the black strip */
+html.ly44[data-look=light] #guide .g3moretools .g3mth,html.ly44[data-look=light] #guide .g3teach>.g3gh2,html.ly44[data-look=light] #guide .g3lesson>.g3gh2{background:var(--wl-soft);color:var(--wl-ink)!important;border-bottom:2px solid var(--wl-ink)}
+html.ly44[data-look=light] #guide .g3besth{background:var(--wl-soft)!important}
+html.ly44[data-look=light] #guide .g3besth .g3secn{color:var(--wl-ink)!important}
+html.ly44[data-look=light] #guide :is(.g3moretools,.g3matw,.g3teach,.g3lesson,.gbest-top){background:#fff!important}
+
+/* bottom bar */
+html.ly44[data-look=light] #lyBot{background:#fff;border-top:2px solid var(--wl-line)}
+html.ly44[data-look=light] #lyBot .ly-this,html.ly44[data-look=light] #lyBot #sbCount small,html.ly44[data-look=light] #lyBot .ly-ut small{color:var(--wl-mute)}
+html.ly44[data-look=light] #lyBot #sbCount{color:var(--wl-ink)}
+
+/* More menu over the light bars */
+html[data-look=light] #sbMore{background:#fff;color:var(--wl-ink,#1A1614);border:2px solid #1A1614;box-shadow:6px 6px 0 rgba(26,22,20,.25)}
+html[data-look=light] #sbMore .sb-mb.on{background:#FFF4D9;color:#1A1614}
