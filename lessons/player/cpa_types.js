@@ -1075,6 +1075,12 @@
   }
   // a paper strip (o.strip) or a number line from lo to hi: 10 small steps, halfway (o.mid), the number (o.at); no arrow
   // o.cap: a small caption "each mark is 1,000" (G4-G5)
+  const esc0 = t => String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // number lines one under the other in one picture
+  function rnStack(ps) {
+    let y = 0; const g = ps.map(p => { const h = +/viewBox="0 0 \d+ (\d+)"/.exec(p)[1], s = `<g transform="translate(0,${y})">${p.replace(/^<svg[^>]*>|<\/svg>$/g, '')}</g>`; y += h + 10; return s; });
+    return ps.length === 1 ? ps[0] : svg(640, y - 10, g.join(''));
+  }
   function rnLine(x, o) {
     o = o || {}; const W = 640, L0 = Math.max(60, Math.max(x.loS.length, x.hiS.length) * 8 + 16), R0 = W - L0, Y = o.strip ? 110 : 120, X = v => L0 + (v - x.lo) / (x.hi - x.lo) * (R0 - L0);
     let s = '';
@@ -1094,6 +1100,8 @@
       drop = near;
       s += `<circle cx="${xn}" cy="${Y}" r="13" fill="#E07B00" stroke="#fff" stroke-width="3"/>`;
       const ly = near ? LY + 46 : LY; s += `<rect x="${xn - lw / 2}" y="${ly - 20}" width="${lw}" height="40" rx="6" fill="#FFF1E0" stroke="#E07B00" stroke-width="2.4"/>` + txt(xn, ly + 1, x.shown, { size: 24, fill: '#B35500' }); }
+    if (o.jump) { const up = x.half || x.n > x.mid, xe = up ? R0 : L0, xn = X(x.n), h = Math.min(40, 16 + Math.abs(xe - xn) / 5);
+      s += `<path d="M${xn.toFixed(1)} ${Y - 14}Q${((xn + xe) / 2).toFixed(1)} ${(Y - 14 - h * 1.6).toFixed(1)} ${xe} ${Y - 16}" fill="none" stroke="#2E7D32" stroke-width="5"/><path d="M${xe - 9} ${Y - 26}L${xe} ${Y - 10}L${xe + 9} ${Y - 26}Z" fill="#2E7D32"/><rect x="${xe - (up ? x.hiS : x.loS).length * 8 - 8}" y="${LY - 20}" width="${(up ? x.hiS : x.loS).length * 16 + 16}" height="40" rx="7" fill="none" stroke="#1565C0" stroke-width="3"/>`; }
     s += ends;   // the end ticks over the counter, so a counter near an end never hides it
     return svg(W, drop ? 256 : o.at ? 240 : 200, s);
   }
@@ -1116,7 +1124,8 @@
         { text: `Make a strip from ${b.loSW} to ${b.hiSW} for ${b.shownW} the same way.`, pic: () => rnLine(b, { strip: true, mid: true, at: true, cap }) }];
       const see = [{ text: `On a number line from ${a.loSW} to ${a.hiSW}, halfway is ${a.midSW}. ${q(a)}`, pic: () => rnLine(a, { mid: true, at: true }) },
         { text: `On a number line from ${b.loSW} to ${b.hiSW}, halfway is ${b.midSW}. ${q(b)}`, pic: () => rnLine(b, { mid: true, at: true }) },
-        { text: chk ? `${op} the two rounded numbers. That is the estimate. Is your answer near it?` : `${op} the two rounded numbers. That is the estimate.` }];
+        { text: chk ? `${op} the two rounded numbers. That is the estimate. Is your answer near it?` : `${op} the two rounded numbers. That is the estimate.`, pic: () => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true }))),
+        write: said => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true, jump: new RegExp(`${esc0(y.shown)} is between[^]*rounds to`).test(said) }))) }];   // both lines; in Write it each number jumps to its rounded number on its own step
       if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: see.slice(0, 1) };
       return { type: 'rounding', make, see };
     }
@@ -1134,14 +1143,15 @@
     if (rest.length) {
       const list = arr => arr.length > 1 ? `${arr.slice(0, -1).join(', ')} and ${arr[arr.length - 1]}` : arr[0], pn = e => `the nearest ${rnName(e)}`;
       const sameN = rest.every(y => y.raw === x.raw);
+      const more = strip => () => rnStack(rest.slice(0, 2).map(y => rnLine(y, { strip, mid: true, at: true, cap })));   // the next numbers, each on its own line, done the same way
       if (sameN) {   // "Now round 62 to the nearest 100. Make a new strip."
         const ps = list(rest.map(y => rnName(y.e))), m1 = rest.length > 1 ? ' for each' : '';
-        make.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Make a new strip${m1}.` });
-        see.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Draw a new number line${m1}.` });
+        make.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Make a new strip${m1}.`, pic: more(true) });
+        see.push({ text: `Now round ${x.shownW} to the nearest ${ps}. Draw a new number line${m1}.`, pic: more(false) });
       } else {       // "Do the same for 1,705 and 7,511 to the nearest 1,000."
         const allE = rest.every(y => y.e === rest[0].e), tx = rest.every(y => y.e === x.e) ? `Do the same for ${list(rest.map(y => y.shownW))}.`
           : allE ? `Do the same for ${list(rest.map(y => y.shownW))} to ${pn(rest[0].e)}.` : `Do the same for ${list(rest.map(y => `${y.shownW} to ${pn(y.e)}`))}.`;
-        make.push({ text: tx }); see.push({ text: tx });
+        make.push({ text: tx, pic: more(true) }); see.push({ text: tx, pic: more(false) });
       }
     }
     if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loSW} to ${x.hiSW}, halfway is ${x.midSW}. ${x.half ? `${x.shownW} is right on halfway. Which way does halfway go?` : `Is ${x.shownW} ${nr} ${x.loSW} or ${x.hiSW}?`}`, pic: () => rnLine(x, { mid: true, at: true }) }] };

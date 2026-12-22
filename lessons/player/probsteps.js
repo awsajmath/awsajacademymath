@@ -496,12 +496,13 @@
     for (let x = e - 1; x >= Math.min(bot, e - 1); x--) ansDig[x] = 0;
     const aTop = e + uS.length - 1;
     const ansV = units * Math.pow(10, e), ansN = e >= 0 ? ansV : +ansV.toFixed(-e);
-    const ansS = e >= 0 ? fmt(ansN) : ansN.toFixed(-e);
+    const cm = v => String(v).replace(/^\d+/, i => fmt(+i));   // 3086.2 reads 3,086.2, as the steps say it
+    const ansS = e >= 0 ? fmt(ansN) : cm(ansN.toFixed(-e));
     const lo = Math.floor(+t / Math.pow(10, e) + 1e-9) * Math.pow(10, e), hi = lo + Math.pow(10, e), dec = Math.max(0, -e, dp.length);
-    const fx = v => e >= 0 ? fmt(v) : (+v.toFixed(dec)).toFixed(-e);
+    const fx = v => e >= 0 ? fmt(v) : cm((+v.toFixed(dec)).toFixed(-e));
     return { raw, pre, post, shown: qr ? raw : pre + raw.replace(/^\$\s?/, ''), n: +t, e, r, dd, up, half: dd === 5 && [...Array(Math.max(0, e - 1 - bot))].every((_, i) => at(e - 2 - i) === 0),
       dig, ansDig, top: Math.max(top, e, aTop), aTop, bot: Math.min(bot, e - 1), ansN, ansS: pre + ansS, lo, hi, loS: pre + fx(lo), hiS: pre + fx(hi),
-      midS: pre + (e >= 1 ? fmt(lo + Math.pow(10, e) / 2) : (lo + Math.pow(10, e) / 2).toFixed(1 - e)), mid: lo + Math.pow(10, e) / 2,
+      midS: pre + (e >= 1 ? fmt(lo + Math.pow(10, e) / 2) : cm((lo + Math.pow(10, e) / 2).toFixed(1 - e))), mid: lo + Math.pow(10, e) / 2,
       pad: e > top };
   }
   const rpLabel = x => x.e === 0 && x.pre === 'QR ' ? 'riyal' : x.e === 0 ? (x.bot < 0 ? 'whole number' : 'one') : x.e > 0 ? fmt(Math.pow(10, x.e)) : rpWord(x.e, 1);
@@ -625,6 +626,7 @@
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
   // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
+  const midSay = x => String(x.shown).includes('dh') ? String(x.midS).replace(/^(QR [\d,]+)\.(\d)0?$/, '$1 and $20 dh') : x.midS;   // "QR 6 and 50 dh", as the step says it
   function drawRoundLine(p, st) {
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item];
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
@@ -633,7 +635,7 @@
     const L0 = lng ? 130 : 90, R0 = lng ? 870 : 910, NY = 190, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0), fin = !!v.final, ansHi = x.up;
     s += `<line x1="${L0 - 30}" y1="${NY}" x2="${R0 + 30}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 20 : 10)}" x2="${X}" y2="${NY + (big ? 20 : 10)}" stroke="${v.half && i === 5 ? RD.olive : RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
-    if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + x.midS, ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
+    if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', LF) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="${LF}" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     const nX = NX(x.n);
@@ -718,7 +720,7 @@
     s += `<line x1="${L0 - 26}" y1="${NY}" x2="${R0 + 26}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 18 : 10)}" x2="${X}" y2="${NY + (big ? 18 : 10)}" stroke="${RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
     const fin = !!v.final, ansHi = x.up, nX = NX(x.n);
-    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + x.midS, ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
+    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 56, str, 'res', 36) : tx(X, NY + 62, str, ` text-anchor="middle" font-size="36" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     if (fin) { const arc = hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 60, ' class="ps-hop rd-ans"'); s += arc.svg; }
@@ -4213,12 +4215,13 @@
     if (ft) { const a = +ft[1], b = +ft[2], d = b >= a ? 1 : -1;
       if (/\b(?:in 1s|ones|1 at a time|count (?:on|back))\b/i.test(t0) && Math.abs(b - a) <= 10) { const L = []; for (let v = a; v !== b + d; v += d) L.push(v); return L.join(', '); }
       return `${a} → ${b}`; }
-    const t = clean(s0.text || '').replace(/[.!?]+$/, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
+    const t = clean(s0.text || '').replace(/[.!?]+$/, '').replace(/\s*\((?:the )?nearest [^)]*\)/g, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
     // a comparison ("So 401 < 426", "So 56 < 65, 71 > 70 and 40 = 40"): the signed sentences, never the last number alone (L5 compare pass, 18 Dec)
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
     if (eq && eq[0].trim().length <= 28) return eq[0].trim();
-    const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
+    const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) { const v = ns[ns.length - 1];
+      return !/\s(?:is|are|was|and|or|to|than|has|have|in|on|of|by|from|with|rounds?|goes|go|so|the|at|for)$/i.test(v) ? v : t.length <= 28 ? t : v.replace(/\s+[a-z]+$/i, ''); }   // "73 is before halfway", never "73 is"
     return t.length <= 28 ? t : t.split(/\s+/).slice(0, 4).join(' ') + ' ...';
   }
   // a label in a band added under the drawing (the viewBox grows, nothing moves)

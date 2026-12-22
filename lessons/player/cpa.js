@@ -132,7 +132,7 @@
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
-      see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic }));
+      see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write }));
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
     return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
@@ -182,7 +182,9 @@
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
-    let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
+    let pic = ''; const like = !x.pic && /\bdo the same\b/i.test(x.text) ? L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop() : null;   // "Do the same for ..." with no picture of its own: the one to copy stays
+    if (like) try { pic = `<div class="cpa-pic cpa-own">${like.pic()}</div>`; } catch (e) { /* no picture */ }
+    try { if (x.pic) pic = `<div class="cpa-pic cpa-own">${x.pic()}</div>`; } catch (e) { console.warn('cpa pic', e); }
     box.classList.toggle('cpa-ownpic', !!pic);   // the step has its own picture: the slide's picture steps aside until Write it (it sat under the step card, and did not show what the words say)
     const card = cardPicShown(box);   // multi-part look with no picture of its own: the slide's picture stays, the step keeps its column
     pic = card ? '' : pic || slidePic(st);
@@ -191,7 +193,7 @@
     host.innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
-    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
+    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text.replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' '))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
     if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${esc(y.text)}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(i, N);
@@ -214,7 +216,8 @@
   // need to" line, then its words get smaller (22 Dec: on 1 in 3 problems the answer step hid the Next step button)
   function fitNav(st) {
     const box = st.box, nav = box.querySelector('.ps-stepnav'), nx = nav && nav.querySelector('.ps-next'); if (!nx || !box.isConnected) return;
-    const over = () => nx.getBoundingClientRect().bottom > box.getBoundingClientRect().bottom - 2 || nav.getBoundingClientRect().top < (box.querySelector('.ps-head') || box).getBoundingClientRect().top;
+    const hid = () => { const r = nx.getBoundingClientRect(), e = document.elementFromPoint(r.left + r.width / 2, r.bottom - 2); return !!e && !box.contains(e) && !e.contains(box); };   // under the player's bottom bar
+    const over = () => hid() || nx.getBoundingClientRect().bottom > box.getBoundingClientRect().bottom - 2 || nav.getBoundingClientRect().top < (box.querySelector('.ps-head') || box).getBoundingClientRect().top;
     const sc = box.querySelector('.ps-scroll'), note = box.querySelector('.ps-big .ps-note'), prev = nav.querySelector('.ps-prev'), fold = nav.querySelector('.cpa-fold');
     if (prev) prev.style.display = ''; if (note && !note.classList.contains('cpa-know')) note.style.fontSize = '';
     if (sc) sc.scrollTop = 0;
@@ -228,7 +231,8 @@
   function keepPic(st) {
     const host = st.box.querySelector('.ps-parts'); if (!host || host.querySelector('svg, img, table') || host.textContent.trim() || cardPicShown(st.box)) return;
     const own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!own) return;
-    let h = ''; try { h = own.pic(); } catch (e) { return; } if (!h) return;
+    const said = own.write ? ((st.data.src || {}).steps || []).slice(0, st.k + 1).map(s => s.text || '').join(' ') : '';
+    let h = ''; try { h = own.write ? own.write(said) : own.pic(); } catch (e) { return; } if (!h) return;
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     if (a && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
