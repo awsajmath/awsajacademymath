@@ -84,16 +84,14 @@
    "Split the solid into 2 prisms, A and B.",
    "A: 3 × 2 × 4 = 24 cm³.",
    "B: 2 × 2 × 2 = 8 cm³.",
-   "A and B do not overlap, so we add.",
-   "24 + 8 = 32.",
-   "So the total volume is 32 cm³."
+   "A and B do not overlap. Add A and B: 24 + 8.",
+   "So 24 + 8 = 32. The volume is 32 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "24 + 8 = 32.",
-   "The volume is 32 cm³."
+   "24 + 8 = 32 cm³."
   ],
   "answer": "A = 24 cm³, B = 8 cm³. Total = 32 cm³.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
@@ -104,16 +102,14 @@
    "Split the solid into 2 prisms, A and B.",
    "A: 5 × 3 × 2 = 30 cm³.",
    "B: 3 × 3 × 2 = 18 cm³.",
-   "A and B do not overlap, so we add.",
-   "30 + 18 = 48.",
-   "So the total volume is 48 cm³."
+   "A and B do not overlap. Add A and B: 30 + 18.",
+   "So 30 + 18 = 48. The volume is 48 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "30 + 18 = 48.",
-   "The volume is 48 cm³."
+   "30 + 18 = 48 cm³."
   ],
   "answer": "A = 30 cm³, B = 18 cm³. Total = 48 cm³.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
@@ -121,17 +117,16 @@
  "ido-0": {
   "goal": "We find: the cubes in A, the cubes in B, and the total.",
   "steps": [
-   "A: 6 cubes in 1 layer. Count the hidden cubes too.",
-   "A has 2 layers: 6 × 2 = 12 cubes.",
-   "B: count the yellow cubes. B has 4 cubes.",
-   "Add: 12 + 4 = 16.",
-   "So A has 12, B has 4, and the total is 16 cubes."
+   "Count the blue cubes in A, layer by layer: 6 in 1 layer, 2 layers.",
+   "Count the hidden cubes too: 6 × 2.",
+   "Count the yellow cubes in B, 1 at a time.",
+   "Add the cubes in A and the cubes in B.",
+   "So A = 6 × 2 = 12 and B = 4. 12 + 4 = 16 cubes."
   ],
-  "why": "A and B do not overlap, so the total is A + B.",
+  "why": "A and B do not overlap. The total is A + B.",
   "say": [
    "I count each part.",
    "Then I add.",
-   "A is 12, B is 4.",
    "12 + 4 = 16 cubes."
   ],
   "answer": "A: 12 cubes; B: 4 cubes; Total: 16 cubes.",
@@ -143,16 +138,14 @@
    "Split the solid into 2 prisms, A and B.",
    "A: 3 × 4 × 5 = 60 cm³.",
    "B: 4 × 4 × 2 = 32 cm³.",
-   "A and B do not overlap, so we add.",
-   "60 + 32 = 92.",
-   "So the total volume is 92 cm³."
+   "A and B do not overlap. Add A and B: 60 + 32.",
+   "So 60 + 32 = 92. The volume is 92 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "60 + 32 = 92.",
-   "The volume is 92 cm³."
+   "60 + 32 = 92 cm³."
   ],
   "answer": "A = 60 cm³, B = 32 cm³. Total = 92 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -160,16 +153,15 @@
  "pre-0": {
   "goal": "We find: how many cubes are in the prism.",
   "steps": [
-   "Count the cubes on top: 2 rows of 3 is 6.",
-   "Count the layers: 2.",
-   "Some cubes are hidden. Multiply: 6 × 2 = 12.",
-   "So there are 12 cubes."
+   "1 layer has 2 rows of 3 cubes: 3 × 2 = 6.",
+   "Count the layers: 2. Multiply: 6 × 2.",
+   "So 6 × 2 = 12. There are 12 cubes."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts the hidden ones too.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube. The hidden cubes count too.",
   "say": [
-   "Cubes in 1 layer × the layers.",
-   "6 × 2 = 12.",
-   "There are 12 cubes."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "6 × 2 = 12."
   ],
   "answer": "12 cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -177,34 +169,31 @@
  "pre-1": {
   "goal": "We find: the volume of the prism.",
   "steps": [
-   "Read the 3 lengths: 4 cm, 3 cm and 2 cm.",
    "1 layer: 4 × 3 = 12 cubes.",
-   "2 layers: 12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "There are 2 layers. Multiply by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Length × width counts the cubes in 1 layer; × height counts the layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Volume = length × width × height.",
+   "1 layer, times the layers.",
    "4 × 3 = 12.",
-   "12 × 2 = 24.",
-   "The volume is 24 cm³."
+   "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³."
  },
  "wedo-0": {
   "goal": "We find: the cubes in A, the cubes in B, and the total.",
   "steps": [
-   "A: 4 cubes in 1 layer. Count the hidden cubes too.",
-   "A has 3 layers: 4 × 3 = 12 cubes.",
-   "B: count the yellow cubes. B has 6 cubes.",
-   "Add: 12 + 6 = 18.",
-   "So A has 12, B has 6, and the total is 18 cubes."
+   "Count the blue cubes in A, layer by layer: 4 in 1 layer, 3 layers.",
+   "Count the hidden cubes too: 4 × 3.",
+   "Count the yellow cubes in B, 1 at a time.",
+   "Add the cubes in A and the cubes in B.",
+   "So A = 4 × 3 = 12 and B = 6. 12 + 6 = 18 cubes."
   ],
-  "why": "A and B do not overlap, so the total is A + B.",
+  "why": "A and B do not overlap. The total is A + B.",
   "say": [
    "I count each part.",
    "Then I add.",
-   "A is 12, B is 6.",
    "12 + 6 = 18 cubes."
   ],
   "answer": "A: 12 cubes; B: 6 cubes; Total: 18 cubes.",
@@ -216,16 +205,14 @@
    "Split the solid into 2 prisms, A and B.",
    "A: 2 × 3 × 4 = 24 cm³.",
    "B: 5 × 3 × 2 = 30 cm³.",
-   "A and B do not overlap, so we add.",
-   "24 + 30 = 54.",
-   "So the total volume is 54 cm³."
+   "A and B do not overlap. Add A and B: 24 + 30.",
+   "So 24 + 30 = 54. The volume is 54 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "24 + 30 = 54.",
-   "The volume is 54 cm³."
+   "24 + 30 = 54 cm³."
   ],
   "answer": "A = 24 cm³, B = 30 cm³. Total = 54 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -236,16 +223,14 @@
    "Split across: A is the bottom prism. B is on top.",
    "A: 5 × 3 × 2 = 30 cm³.",
    "B: 2 × 3 × 2 = 12 cm³.",
-   "A and B do not overlap, so we add.",
-   "30 + 12 = 42.",
-   "So the total volume is 42 cm³."
+   "A and B do not overlap. Add A and B: 30 + 12.",
+   "So 30 + 12 = 42. The volume is 42 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "30 + 12 = 42.",
-   "The volume is 42 cm³."
+   "30 + 12 = 42 cm³."
   ],
   "answer": "A = 30 cm³, B = 12 cm³. Total = 42 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -253,19 +238,18 @@
  "wedo-3": {
   "goal": "We find: the total volume of the stage.",
   "steps": [
-   "Split the stage into 2 blocks, A and B.",
-   "A: 6 × 3 × 1 = 18 m³.",
-   "B: 3 × 3 × 1 = 9 m³.",
-   "A and B do not overlap, so we add.",
-   "18 + 9 = 27.",
-   "So the total volume is 27 m³."
+   "Read the story two times.",
+   "Circle 2 blocks. Call them A and B.",
+   "Block A: 6 × 3 × 1 = 18 m³.",
+   "Block B: 3 × 3 × 1 = 9 m³.",
+   "A and B do not overlap. Add A and B: 18 + 9.",
+   "So 18 + 9 = 27. The volume is 27 m³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "18 + 9 = 27.",
-   "The volume is 27 m³."
+   "18 + 9 = 27 m³."
   ],
   "answer": "A = 18 m³, B = 9 m³. Total = 27 m³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -273,17 +257,16 @@
  "youdo-0": {
   "goal": "We find: the cubes in A, the cubes in B, and the total.",
   "steps": [
-   "A: 4 cubes in 1 layer. Count the hidden cubes too.",
-   "A has 2 layers: 4 × 2 = 8 cubes.",
-   "B: count the yellow cubes. B has 4 cubes.",
-   "Add: 8 + 4 = 12.",
-   "So A has 8, B has 4, and the total is 12 cubes."
+   "Count the blue cubes in A, layer by layer: 4 in 1 layer, 2 layers.",
+   "Count the hidden cubes too: 4 × 2.",
+   "Count the yellow cubes in B, 1 at a time.",
+   "Add the cubes in A and the cubes in B.",
+   "So A = 4 × 2 = 8 and B = 4. 8 + 4 = 12 cubes."
   ],
-  "why": "A and B do not overlap, so the total is A + B.",
+  "why": "A and B do not overlap. The total is A + B.",
   "say": [
    "I count each part.",
    "Then I add.",
-   "A is 8, B is 4.",
    "8 + 4 = 12 cubes."
   ],
   "answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes.",
@@ -295,16 +278,14 @@
    "Split the solid into 2 prisms, A and B.",
    "A: 2 × 2 × 3 = 12 cm³.",
    "B: 3 × 2 × 1 = 6 cm³.",
-   "A and B do not overlap, so we add.",
-   "12 + 6 = 18.",
-   "So the total volume is 18 cm³."
+   "A and B do not overlap. Add A and B: 12 + 6.",
+   "So 12 + 6 = 18. The volume is 18 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "12 + 6 = 18.",
-   "The volume is 18 cm³."
+   "12 + 6 = 18 cm³."
   ],
   "answer": "A = 12 cm³, B = 6 cm³. Total = 18 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -315,16 +296,14 @@
    "Split the solid: A at the bottom, B on top.",
    "A: 4 × 2 × 1 = 8 cm³.",
    "B: 2 × 2 × 2 = 8 cm³.",
-   "A and B do not overlap, so we add.",
-   "8 + 8 = 16.",
-   "So the total volume is 16 cm³."
+   "A and B do not overlap. Add A and B: 8 + 8.",
+   "So 8 + 8 = 16. The volume is 16 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "8 + 8 = 16.",
-   "The volume is 16 cm³."
+   "8 + 8 = 16 cm³."
   ],
   "answer": "A = 8 cm³, B = 8 cm³. Total = 16 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -335,16 +314,14 @@
    "Draw a line to split the solid into 2 prisms, A and B.",
    "A: 3 × 5 × 4 = 60 cm³.",
    "B: 4 × 5 × 2 = 40 cm³.",
-   "A and B do not overlap, so we add.",
-   "60 + 40 = 100.",
-   "So the total volume is 100 cm³."
+   "A and B do not overlap. Add A and B: 60 + 40.",
+   "So 60 + 40 = 100. The volume is 100 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "60 + 40 = 100.",
-   "The volume is 100 cm³."
+   "60 + 40 = 100 cm³."
   ],
   "answer": "A = 60 cm³, B = 40 cm³. Total = 100 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -355,16 +332,14 @@
    "Split the solid: bottom prism A, top prism B.",
    "A: 5 × 4 × 2 = 40 m³.",
    "B: 5 × 2 × 3 = 30 m³.",
-   "A and B do not overlap, so we add.",
-   "40 + 30 = 70.",
-   "So the total volume is 70 m³."
+   "A and B do not overlap. Add A and B: 40 + 30.",
+   "So 40 + 30 = 70. The volume is 70 m³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "40 + 30 = 70.",
-   "The volume is 70 m³."
+   "40 + 30 = 70 m³."
   ],
   "answer": "A = 40 m³, B = 30 m³. Total = 70 m³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -373,18 +348,16 @@
   "goal": "We find: the volume of A, of B, and the total.",
   "steps": [
    "Draw prism A and prism B side by side.",
-   "A: 4 × 3 × 2 = 24 cm³.",
-   "B: 5 × 2 × 2 = 20 cm³.",
-   "A and B do not overlap, so we add.",
-   "24 + 20 = 44.",
-   "So the total volume is 44 cm³."
+   "A: 4 × 3 × 2. 1 layer, then the layers.",
+   "B: 5 × 2 × 2.",
+   "Add the volume of A and the volume of B.",
+   "So A = 24 cm³ and B = 20 cm³. 24 + 20 = 44 cm³."
   ],
-  "why": "The 2 prisms do not overlap, so the volume of the solid is A + B.",
+  "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
   "say": [
    "I find each volume.",
    "Then I add.",
-   "24 + 20 = 44.",
-   "The volume is 44 cm³."
+   "24 + 20 = 44 cm³."
   ],
   "answer": "A = 24 cm³, B = 20 cm³. Total = 44 cm³."
  }

@@ -441,7 +441,7 @@
   }
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const bestTop = () => document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
+  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
 
   /* ---------- Your groups (ELL, Tier 2-3): which group lines go up with "Always show" ---------- */
   const GROUPS = [['ell', 'ELL', 'ELL access'], ['tier23', 'Tier 2-3', 'Tier 2-3 access']];
@@ -540,10 +540,10 @@
   }
 
   /* ---------- A+: one Teach it box (Tim, 15 Dec; mockups /mnt/project-files/teach-it/mockups/, option B) ----------
-     Guide, top to bottom: Best tools, More tools (tools not in Best tools), Materials, then Teach it, always open and with
+     Guide, top to bottom: Best tools (with the tools that are not in it after Class echo), Materials, then Teach it, always open and with
      no switches: This problem + Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
      mistake that repeats the Look for mistake shows once, its Say under the ✗), Class echo. Class and tools is split up:
-     This problem goes to Teach it, Tools to More tools, Prerequisite check to Support (Access, Ready check), the lesson's
+     This problem goes to Teach it, Tools to the Best tools row, Prerequisite check to Support (Access, Ready check), the lesson's
      notes (Teaching route, Student sheet, ...) to This lesson under Teach it. No wording is left out. */
   const PRE = /prerequisite/i;
   const words = t => norm2(t).split(' ').filter(w => w.length > 1);
@@ -553,6 +553,26 @@
     const [S, Lg] = A.length <= B.length ? [A, new Set(B)] : [B, new Set(A)]; return S.every(w => Lg.has(w)); };
   function sub(name, cls) { const d = document.createElement('div'); d.className = 'g3tsub' + (cls ? ' ' + cls : '');
     d.innerHTML = `<small class="g3tsh">${esc(name)}</small><div class="g3secb"></div>`; return d; }
+  // the other tools as buttons after Class echo, numbered on; each tap is the tool's own button (kept, hidden, in `more`)
+  function joinTools(top, more) {
+    const row = top.querySelector('.gbrow'); if (!row) return false;
+    const src = [...more.querySelectorAll('.gtb, .gbb')].filter(b => !b.closest('.g3hid')); if (!src.length) return false;
+    const np = row.querySelector('.gbnp');
+    src.forEach(b => {
+      const c = document.createElement('button'), role = (b.closest('.gstool') || { dataset: {} }).dataset.role, off = b.classList.contains('planned');
+      const name = b.querySelector('.gbt') || b, copy = name.cloneNode(true); copy.querySelectorAll('.gbsub, .gbn, .gbs').forEach(x => x.remove());
+      const hand = role ? (role === 'visual' ? ['👁', 'Visual tool'] : ['✋', 'Concrete tool']) : null;
+      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k;
+      c.innerHTML = '<span class="gbn"></span>' + (hand ? `<span class="g3xh" role="img" aria-label="${hand[1]}">${hand[0]}</span>` : '') + `<span class="gbt">${esc(txt(copy))}</span>` + (off ? '<span class="gbs">coming soon</span>' : '');
+      if (b.title) c.title = b.title;
+      c.onclick = e => { e.preventDefault(); e.stopPropagation();
+        const old = top.querySelector('.gbpop'); if (old) { old.remove(); if (off && old.dataset.k === c.dataset.k) return; }
+        b.click(); const pop = more.querySelector('.gbpop'); if (pop) top.appendChild(pop); };       // "coming soon" note: under the row
+      np ? row.insertBefore(c, np) : row.appendChild(c);
+    });
+    const S = window.AwsajStems; if (S && S.numTools) S.numTools(row);
+    return true;
+  }
   function teachFill(card, C, best, top, bestUp, matH, L) {
     const q = x => card.querySelector(x);
     // This problem (from For the class) and Point
@@ -590,11 +610,12 @@
     const k = look.querySelector('.g3k');
     if (k) k.textContent = hasLook && look.querySelector('.g3tsub, .g3fix') ? 'Look for · Watch for' : hasLook ? 'Look for' : 'Watch for';
     if (!look.querySelector('.g3ok, .g3no, .g3tsub, .g3fix')) look.remove();
-    // More tools (Tools not in Best tools) under Best tools; Best tools switched off: its buttons wait here too
+    // Tools not in Best tools join the Best tools row (one box only, Tim 22 Dec); with no row on top they keep a box of their own
     const more = document.createElement('div'); more.className = 'g3own g3moretools';
     more.innerHTML = '<b class="g3mth">More tools:</b><div class="g3secb"></div>';
     const okT = fill('tools', more.lastChild, C.tools, best), okB = !bestUp && bestCopy(more.lastChild);
     if (okT || okB) { more.firstChild.textContent = okB && !okT ? 'Best tools:' : top ? 'More tools:' : 'Tools:'; card.before(more); }
+    if (okT && bestUp && joinTools(top, more)) more.classList.add('g3joined');
     if (matH) { const m = document.createElement('div'); m.className = 'g3own g3matw'; m.innerHTML = matH; card.before(m); }
     // This lesson (Tim, 15 Dec): the part's notes (Teaching route, Student sheet, Partner talk, ...) under Teach it
     const les = C.stu.filter(it => it.tag !== PROB && !PRE.test(it.tag));

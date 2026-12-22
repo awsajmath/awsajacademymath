@@ -2,100 +2,153 @@
 
 93 problems in 12 lessons (by grade: G4 37, G5 56). Template: lessons/player/cpa_types.js, fraction-times-whole. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
 
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-fraction-times-whole/REPORT.md, all 9 L6 faults. Decided: tool colors (orange and green parts, purple for a third group, brown crosses, blue only for the answer: the overlap in the area model); text never names the old colors.
+- Strips where the card shows strips (Make it says fraction strips, not circles).
+- Fraction × whole: "means n groups" / "Draw 1 bar" (or bars) / "Shade 2 ninths for each group, a new color for each group" / "The denominator stays the same." / "Count the shaded ninths." / ring and count full bars / "Divide the top and the bottom by g." / "So write the fraction." (or mixed number). Quick whole answers add "How many wholes is that many halves?"
+- Mixed × whole: fraction strips Make it (3 steps); partition, multiply the wholes, multiply the fraction, ring, add, So.
+- Fraction × fraction (area): "Draw a square." / "Shade 1 of the 2 columns orange." / "Shade 1 of the 3 rows green." / "The parts with both colors show the product." / count / "So write the parts with both colors over the small parts in 1 square." Make it on multi-square cards too.
+- Operators: one idea per step, "Divide by b." (no mid "so").
+- Stories (drinks, rice, ribbon, comic, tiles): "Read the story two times." / "Circle ...".
+
+## Claims (21 Dec): 93 (G4 37, G5 56), unchanged
+- Not added: g4-multiply-a-unit-fraction-by-an-integer ido-0, ido-1, wedo-0, wedo-2, youdo-1 (the numbers are only inside the card pictures, which cannot be read cleanly), g4-multiply-a-non-unit-fraction-by-an-integer youdo-1 (missing number, not a product). Possible claims not added (number line jumps, 1/2 × mixed stories).
+
+## Left out
+- See Claims.
+
+## Card faults (lesson data, for Tim)
+- None found.
+
+## Questions for Tim
+- None.
 
 ## g4-multiply-a-mixed-number-by-an-integer
 - **pre-0** (quick): 2/5 × 3 =
   - S: 2/5 × 3 is 3 groups of 2/5. Multiply the numerator: 2 × 3. The denominator stays 5.
 - **ido-0** (full): Multiply 2 1/5 × 3. Partition first. 2 1/5 × 3 = /
-  - M: Make 2 1/5 with fraction circles: 2 whole circles and 1 fifth piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. Count the wholes and the pieces.
+  - M: Make 2 1/5 with fraction strips: 2 whole strips and 1 fifth piece. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together.
+  - M: Count the wholes and the pieces.
   - S: Partition 2 1/5 into 2 and 1/5.
-  - S: 2 1/5 × 3 is 3 groups of 2 1/5. Multiply the wholes: 2 × 3.
+  - S: 2 1/5 × 3 is 3 groups of 2 1/5.
+  - S: Multiply the wholes: 2 × 3.
   - S: Multiply the fraction: 1/5 × 3. Put the fifths together, bar after bar.
-  - S: So add the wholes and the fifths. Write a mixed number.
+  - S: Add the wholes and the fifths.
+  - S: So write the mixed number.
 - **ido-1** (full): Multiply 1 4/5 × 4. The fraction part is more than 1. 4/5 × 4 = / 1 4/5 × 4 = /
-  - M: Make 1 4/5 with fraction circles: 1 whole circle and 4 fifth pieces. Make 4 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. 5 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 1 4/5 with fraction strips: 1 whole strip and 4 fifth pieces. Make 4 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together. 5 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
   - S: Partition 1 4/5 into 1 and 4/5.
-  - S: 1 4/5 × 4 is 4 groups of 1 4/5. Multiply the wholes: 1 × 4.
-  - S: Multiply the fraction: 4/5 × 4. Put the fifths together, bar after bar. That is 4 × 4 fifths.
+  - S: 1 4/5 × 4 is 4 groups of 1 4/5.
+  - S: Multiply the wholes: 1 × 4.
+  - S: Multiply the fraction: 4/5 × 4. Put the fifths together, bar after bar.
   - S: 5 fifths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fifths left. Write a mixed number.
+  - S: Add the wholes, the full bars and the fifths left.
+  - S: So write the mixed number.
 - **ido-2** (full): Use the bars. 1 1/4 × 3. Each color is 1 1/4 . 1 1/4 × 3 = /
-  - M: Make 1 1/4 with fraction circles: 1 whole circle and 1 fourth piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fourth pieces together. Count the wholes and the pieces.
-  - S: Partition 1 1/4 into 1 and 1/4.
-  - S: 1 1/4 × 3 is 3 groups of 1 1/4. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 1/4 × 3. Put the fourths together, bar after bar.
-  - S: So add the wholes and the fourths. Write a mixed number.
+  - M: Make 1 1/4 with fraction strips: 1 whole strip of fourths and 1 fourth piece. Make 3 sets like this.
+  - M: Lay all the fourth pieces end to end under whole strips. 4 pieces fill 1 whole strip.
+  - S: 1 1/4 × 3 is 3 groups of 1 1/4.
+  - S: 1 1/4 is 5 fourths. Each color is 1 group of 1 1/4.
+  - S: 4 fourths make 1 whole. Ring each full bar in gold.
+  - S: Count the full bars and the fourths left.
+  - S: So write the mixed number.
 - **wedo-0** (full): Multiply 1 2/7 × 3. Partition first. 1 2/7 × 3 = /
-  - M: Make 1 2/7 with fraction circles: 1 whole circle and 2 seventh pieces. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the seventh pieces together. Count the wholes and the pieces.
+  - M: Make 1 2/7 with fraction strips: 1 whole strip and 2 seventh pieces. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the seventh pieces together.
+  - M: Count the wholes and the pieces.
   - S: Partition 1 2/7 into 1 and 2/7.
-  - S: 1 2/7 × 3 is 3 groups of 1 2/7. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 2/7 × 3. Put the sevenths together, bar after bar. That is 2 × 3 sevenths.
-  - S: So add the wholes and the sevenths. Write a mixed number.
+  - S: 1 2/7 × 3 is 3 groups of 1 2/7.
+  - S: Multiply the wholes: 1 × 3.
+  - S: Multiply the fraction: 2/7 × 3. Put the sevenths together, bar after bar.
+  - S: Add the wholes and the sevenths.
+  - S: So write the mixed number.
 - **wedo-1** (line): Multiply 2 3/4 × 2. 2 3/4 × 2 = /
-  - M: Make 2 3/4 with fraction circles: 2 whole circles and 3 fourth pieces. Make 2 sets like this.
-  - M: Put all the whole circles together. Put all the fourth pieces together. 4 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 2 3/4 with fraction strips: 2 whole strips and 3 fourth pieces. Make 2 sets like this.
+  - M: Put all the whole strips together. Put all the fourth pieces together. 4 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
   - S: Partition 2 3/4 into 2 and 3/4.
-  - S: 2 3/4 × 2 is 2 groups of 2 3/4. Multiply the wholes: 2 × 2.
-  - S: Multiply the fraction: 3/4 × 2. Put the fourths together, bar after bar. That is 3 × 2 fourths.
+  - S: 2 3/4 × 2 is 2 groups of 2 3/4.
+  - S: Multiply the wholes: 2 × 2.
+  - S: Multiply the fraction: 3/4 × 2. Put the fourths together, bar after bar.
   - S: 4 fourths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fourths left. Write a mixed number.
+  - S: Add the wholes, the full bars and the fourths left.
+  - S: So write the mixed number.
 - **youdo-0** (line): ★ Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = /
-  - M: Make 1 1/6 with fraction circles: 1 whole circle and 1 sixth piece. Make 4 sets like this.
-  - M: Put all the whole circles together. Put all the sixth pieces together. Count the wholes and the pieces.
+  - M: Make 1 1/6 with fraction strips: 1 whole strip and 1 sixth piece. Make 4 sets like this.
+  - M: Put all the whole strips together. Put all the sixth pieces together.
+  - M: Count the wholes and the pieces.
   - S: Partition 1 1/6 into 1 and 1/6.
-  - S: 1 1/6 × 4 is 4 groups of 1 1/6. Multiply the wholes: 1 × 4.
+  - S: 1 1/6 × 4 is 4 groups of 1 1/6.
+  - S: Multiply the wholes: 1 × 4.
   - S: Multiply the fraction: 1/6 × 4. Put the sixths together, bar after bar.
-  - S: So add the wholes and the sixths. Write a mixed number.
+  - S: Add the wholes and the sixths.
+  - S: So write the mixed number.
 - **youdo-3** (line): ★★ A ribbon is 2 2/5 m long. Fatima needs 4 ribbons. Find how many meters of ribbon Fatima needs.
-  - M: Make 2 2/5 with fraction circles: 2 whole circles and 2 fifth pieces. Make 4 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. 5 pieces make 1 more whole circle. Count the wholes and the pieces.
-  - S: Fatima needs 4 ribbons. Each ribbon is 2 2/5 m long. Partition 2 2/5 into 2 and 2/5.
-  - S: 2 2/5 × 4 is 4 groups of 2 2/5. Multiply the wholes: 2 × 4.
-  - S: Multiply the fraction: 2/5 × 4. Put the fifths together, bar after bar. That is 2 × 4 fifths.
-  - S: 5 fifths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fifths left. Write a mixed number.
-- **exit-0** (pill): Multiply 1 1/7 × 3. Partition first. 1 1/7 × 3 = /
-  - M: Make 1 1/7 with fraction circles: 1 whole circle and 1 seventh piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the seventh pieces together. Count the wholes and the pieces.
-  - S: Partition 1 1/7 into 1 and 1/7.
-  - S: 1 1/7 × 3 is 3 groups of 1 1/7. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 1/7 × 3. Put the sevenths together, bar after bar.
-  - S: So add the wholes and the sevenths. Write a mixed number.
-- **youdo-1** (line): ★ Multiply. 2 1/9 × 3 = /
-  - M: Make 2 1/9 with fraction circles: 2 whole circles and 1 ninth piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the ninth pieces together. Count the wholes and the pieces.
-  - S: Partition 2 1/9 into 2 and 1/9.
-  - S: 2 1/9 × 3 is 3 groups of 2 1/9. Multiply the wholes: 2 × 3.
-  - S: Multiply the fraction: 1/9 × 3. Put the ninths together, bar after bar.
-  - S: So add the wholes and the ninths. Write a mixed number.
-- **youdo-2** (line): ★ Use the bars. 1 1/2 × 3. Each color is 1 1/2 . 1 1/2 × 3 = /
-  - M: Make 1 1/2 with fraction circles: 1 whole circle and 1 half piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the half pieces together. 2 pieces make 1 more whole circle. Count the wholes and the pieces.
-  - S: Partition 1 1/2 into 1 and 1/2.
-  - S: 1 1/2 × 3 is 3 groups of 1 1/2. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 1/2 × 3. Put the halves together, bar after bar.
-  - S: 2 halves make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the halves left. Write a mixed number.
-- **youdo-4** (line): ★★ Multiply 1 3/4 × 3. 1 3/4 × 3 = /
-  - M: Make 1 3/4 with fraction circles: 1 whole circle and 3 fourth pieces. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fourth pieces together. 4 pieces make 1 more whole circle. Count the wholes and the pieces.
-  - S: Partition 1 3/4 into 1 and 3/4.
-  - S: 1 3/4 × 3 is 3 groups of 1 3/4. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar. That is 3 × 3 fourths.
-  - S: 4 fourths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fourths left. Write a mixed number.
-- **exit-1** (line): Multiply 3 × 2 2/5 . Write a mixed number. 3 × 2 2/5 = /
-  - M: Make 2 2/5 with fraction circles: 2 whole circles and 2 fifth pieces. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. 5 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 2 2/5 with fraction strips: 2 whole strips and 2 fifth pieces. Make 4 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together. 5 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
+  - S: Read the story two times.
+  - S: Circle 2 2/5 and 4.
   - S: Partition 2 2/5 into 2 and 2/5.
-  - S: 3 × 2 2/5 is 3 groups of 2 2/5. Multiply the wholes: 2 × 3.
-  - S: Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar. That is 2 × 3 fifths.
+  - S: 2 2/5 × 4 is 4 groups of 2 2/5.
+  - S: Multiply the wholes: 2 × 4.
+  - S: Multiply the fraction: 2/5 × 4. Put the fifths together, bar after bar.
   - S: 5 fifths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fifths left. Write a mixed number.
+  - S: Add the wholes, the full bars and the fifths left.
+  - S: So write the mixed number.
+- **exit-0** (pill): Multiply 1 1/7 × 3. Partition first. 1 1/7 × 3 = /
+  - M: Make 1 1/7 with fraction strips: 1 whole strip and 1 seventh piece. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the seventh pieces together.
+  - M: Count the wholes and the pieces.
+  - S: Partition 1 1/7 into 1 and 1/7.
+  - S: 1 1/7 × 3 is 3 groups of 1 1/7.
+  - S: Multiply the wholes: 1 × 3.
+  - S: Multiply the fraction: 1/7 × 3. Put the sevenths together, bar after bar.
+  - S: Add the wholes and the sevenths.
+  - S: So write the mixed number.
+- **youdo-1** (line): ★ Multiply. 2 1/9 × 3 = /
+  - M: Make 2 1/9 with fraction strips: 2 whole strips and 1 ninth piece. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the ninth pieces together.
+  - M: Count the wholes and the pieces.
+  - S: Partition 2 1/9 into 2 and 1/9.
+  - S: 2 1/9 × 3 is 3 groups of 2 1/9.
+  - S: Multiply the wholes: 2 × 3.
+  - S: Multiply the fraction: 1/9 × 3. Put the ninths together, bar after bar.
+  - S: Add the wholes and the ninths.
+  - S: So write the mixed number.
+- **youdo-2** (line): ★ Use the bars. 1 1/2 × 3. Each color is 1 1/2 . 1 1/2 × 3 = /
+  - M: Make 1 1/2 with fraction strips: 1 whole strip of halves and 1 half piece. Make 3 sets like this.
+  - M: Lay all the half pieces end to end under whole strips. 2 pieces fill 1 whole strip.
+  - S: 1 1/2 × 3 is 3 groups of 1 1/2.
+  - S: 1 1/2 is 3 halves. Each color is 1 group of 1 1/2.
+  - S: 2 halves make 1 whole. Ring each full bar in gold.
+  - S: Count the full bars and the halves left.
+  - S: So write the mixed number.
+- **youdo-4** (line): ★★ Multiply 1 3/4 × 3. 1 3/4 × 3 = /
+  - M: Make 1 3/4 with fraction strips: 1 whole strip and 3 fourth pieces. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fourth pieces together. 4 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
+  - S: Partition 1 3/4 into 1 and 3/4.
+  - S: 1 3/4 × 3 is 3 groups of 1 3/4.
+  - S: Multiply the wholes: 1 × 3.
+  - S: Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar.
+  - S: 4 fourths make 1 whole. Ring each full bar: it is 1 more whole.
+  - S: Add the wholes, the full bars and the fourths left.
+  - S: So write the mixed number.
+- **exit-1** (line): Multiply 3 × 2 2/5 . Write a mixed number. 3 × 2 2/5 = /
+  - M: Make 2 2/5 with fraction strips: 2 whole strips and 2 fifth pieces. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together. 5 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
+  - S: Partition 2 2/5 into 2 and 2/5.
+  - S: 3 × 2 2/5 is 3 groups of 2 2/5.
+  - S: Multiply the wholes: 2 × 3.
+  - S: Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar.
+  - S: 5 fifths make 1 whole. Ring each full bar: it is 1 more whole.
+  - S: Add the wholes, the full bars and the fifths left.
+  - S: So write the mixed number.
 
 ## g4-multiply-a-non-unit-fraction-by-an-integer
 - **pre-0** (quick): 1/5 × 3 =
@@ -103,126 +156,171 @@
 - **ido-0** (full): Rashid drinks 2/9 of a jug each day. He drinks for 3 days. How much does he drink? 2/9 + 2/9 + 2/9 = / 2/9 × 3 = /
   - M: Take 3 groups of 2 ninth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the ninth pieces.
-  - S: Rashid drinks 2/9 of a jug each day, for 3 days. 2/9 × 3 means 3 groups of 2/9. Draw 3 bars, each split into 9 equal parts. Shade 2/9 of each bar.
-  - S: Add the groups: 2/9 + 2/9 + 2/9. The parts are all ninths, so the denominator stays 9.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 ninths: work out 2 × 3 to count the ninths.
-  - S: So write the number of ninths over 9.
+  - S: Read the story two times.
+  - S: Circle 2/9 and 3.
+  - S: 2/9 × 3 means 3 groups of 2/9.
+  - S: Draw 1 bar split into 9 equal parts.
+  - S: Shade 2/9 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all ninths. The denominator stays 9.
+  - S: Count the shaded ninths.
+  - S: So write the fraction.
 - **ido-2** (full): Multiply. Then simplify to a whole number. 5/6 × 6 = / =
   - M: Take 6 groups of 5 sixth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the sixth pieces. 6 pieces fill 1 whole strip.
-  - S: 5/6 × 6 means 6 groups of 5/6. Draw 6 bars, each split into 6 equal parts. Shade 5/6 of each bar.
-  - S: Add the groups: 5/6 + 5/6 + ... (6 times). The parts are all sixths, so the denominator stays 6.
-  - S: Put the shaded parts together, bar after bar. Each group is 5 sixths: work out 5 × 6 to count the sixths.
+  - S: 5/6 × 6 means 6 groups of 5/6.
+  - S: Draw bars split into 6 equal parts. Each bar is 1 whole.
+  - S: Shade 5/6 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all sixths. The denominator stays 6.
+  - S: Count the shaded sixths.
   - S: 6 sixths make 1 whole. Ring each full bar in gold.
-  - S: So write the number of sixths over 6. Then write the number of full bars.
+  - S: Count the full bars.
+  - S: So write the fraction. Then write the whole number.
 - **wedo-0** (full): Use the bar. Complete. 3/8 × 2 = /
   - M: Take 2 groups of 3 eighth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the eighth pieces.
-  - S: 3/8 × 2 means 2 groups of 3/8. Draw 2 bars, each split into 8 equal parts. Shade 3/8 of each bar.
-  - S: Add the groups: 3/8 + 3/8. The parts are all eighths, so the denominator stays 8.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 eighths: work out 3 × 2 to count the eighths.
-  - S: So write the number of eighths over 8.
+  - S: 3/8 × 2 means 2 groups of 3/8.
+  - S: Draw 1 bar split into 8 equal parts.
+  - S: Shade 3/8 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all eighths. The denominator stays 8.
+  - S: Count the shaded eighths.
+  - S: So write the fraction.
 - **wedo-1** (line): Multiply. Write a mixed number. 1/2 × 7 = / = /
   - M: Take 7 groups of 1 half piece from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the half pieces. 2 pieces fill 1 whole strip.
-  - S: 1/2 × 7 means 7 groups of 1/2. Draw 7 bars, each split into 2 equal parts. Shade 1/2 of each bar.
-  - S: Add the groups: 1/2 + 1/2 + ... (7 times). The parts are all halves, so the denominator stays 2.
-  - S: Put the shaded parts together, bar after bar. Each group is 1 half. Count the halves.
+  - S: 1/2 × 7 means 7 groups of 1/2.
+  - S: Draw bars split into 2 equal parts. Each bar is 1 whole.
+  - S: Shade 1/2 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all halves. The denominator stays 2.
+  - S: Count the shaded halves.
   - S: 2 halves make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the halves left as the fraction.
+  - S: Count the full bars and the halves left.
+  - S: So write the mixed number.
 - **youdo-0** (line): ★ Use the bar. Complete. 2/7 × 3 = /
   - M: Take 3 groups of 2 seventh pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the seventh pieces.
-  - S: 2/7 × 3 means 3 groups of 2/7. Draw 3 bars, each split into 7 equal parts. Shade 2/7 of each bar.
-  - S: Add the groups: 2/7 + 2/7 + 2/7. The parts are all sevenths, so the denominator stays 7.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 sevenths: work out 2 × 3 to count the sevenths.
-  - S: So write the number of sevenths over 7.
+  - S: 2/7 × 3 means 3 groups of 2/7.
+  - S: Draw 1 bar split into 7 equal parts.
+  - S: Shade 2/7 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all sevenths. The denominator stays 7.
+  - S: Count the shaded sevenths.
+  - S: So write the fraction.
 - **youdo-3** (line): ★★ Multiply. Write a mixed number. 3 × 5/8 = / = /
   - M: Take 3 groups of 5 eighth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the eighth pieces. 8 pieces fill 1 whole strip.
-  - S: 3 × 5/8 means 3 groups of 5/8. Draw 3 bars, each split into 8 equal parts. Shade 5/8 of each bar.
-  - S: Add the groups: 5/8 + 5/8 + 5/8. The parts are all eighths, so the denominator stays 8.
-  - S: Put the shaded parts together, bar after bar. Each group is 5 eighths: work out 5 × 3 to count the eighths.
+  - S: 3 × 5/8 means 3 groups of 5/8.
+  - S: Draw bars split into 8 equal parts. Each bar is 1 whole.
+  - S: Shade 5/8 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all eighths. The denominator stays 8.
+  - S: Count the shaded eighths.
   - S: 8 eighths make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the eighths left as the fraction.
+  - S: Count the full bars and the eighths left.
+  - S: So write the mixed number.
 - **exit-0** (pill): Multiply. 2/9 × 4 = /
   - M: Take 4 groups of 2 ninth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the ninth pieces.
-  - S: 2/9 × 4 means 4 groups of 2/9. Draw 4 bars, each split into 9 equal parts. Shade 2/9 of each bar.
-  - S: Add the groups: 2/9 + 2/9 + 2/9 + 2/9. The parts are all ninths, so the denominator stays 9.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 ninths: work out 2 × 4 to count the ninths.
-  - S: So write the number of ninths over 9.
+  - S: 2/9 × 4 means 4 groups of 2/9.
+  - S: Draw 1 bar split into 9 equal parts.
+  - S: Shade 2/9 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all ninths. The denominator stays 9.
+  - S: Count the shaded ninths.
+  - S: So write the fraction.
 - **exit-1** (pill): Multiply. Write a mixed number. 4/5 × 3 = / = /
   - M: Take 3 groups of 4 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 4/5 × 3 means 3 groups of 4/5. Draw 3 bars, each split into 5 equal parts. Shade 4/5 of each bar.
-  - S: Add the groups: 4/5 + 4/5 + 4/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 4 fifths: work out 4 × 3 to count the fifths.
+  - S: 4/5 × 3 means 3 groups of 4/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 4/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
   - S: 5 fifths make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the fifths left as the fraction.
+  - S: Count the full bars and the fifths left.
+  - S: So write the mixed number.
 - **youdo-2** (line): ★ Multiply. 3/10 × 3 = /
   - M: Take 3 groups of 3 tenth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the tenth pieces.
-  - S: 3/10 × 3 means 3 groups of 3/10. Draw 3 bars, each split into 10 equal parts. Shade 3/10 of each bar.
-  - S: Add the groups: 3/10 + 3/10 + 3/10. The parts are all tenths, so the denominator stays 10.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 tenths: work out 3 × 3 to count the tenths.
-  - S: So write the number of tenths over 10.
+  - S: 3/10 × 3 means 3 groups of 3/10.
+  - S: Draw 1 bar split into 10 equal parts.
+  - S: Shade 3/10 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all tenths. The denominator stays 10.
+  - S: Count the shaded tenths.
+  - S: So write the fraction.
 - **youdo-5** (line): ★★ Amna uses 3/4 of a cup of rice for 1 pot. She makes 5 pots. How many cups of rice does she use? Write a mixed number.
   - M: Take 5 groups of 3 fourth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fourth pieces. 4 pieces fill 1 whole strip.
-  - S: Amna makes 5 pots. Each pot needs 3/4 of a cup of rice. 3/4 × 5 means 5 groups of 3/4. Draw 5 bars, each split into 4 equal parts. Shade 3/4 of each bar.
-  - S: Add the groups: 3/4 + 3/4 + 3/4 + 3/4 + 3/4. The parts are all fourths, so the denominator stays 4.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 fourths: work out 3 × 5 to count the fourths.
+  - S: Read the story two times.
+  - S: Circle 3/4 and 5.
+  - S: 3/4 × 5 means 5 groups of 3/4.
+  - S: Draw bars split into 4 equal parts. Each bar is 1 whole.
+  - S: Shade 3/4 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fourths. The denominator stays 4.
+  - S: Count the shaded fourths.
   - S: 4 fourths make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the fourths left as the fraction.
+  - S: Count the full bars and the fourths left.
+  - S: So write the mixed number.
 
 ## g4-multiply-a-unit-fraction-by-an-integer
 - **wedo-1** (line): Find the product.
   - M: Take 6 groups of 1 seventh piece from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the seventh pieces.
-  - S: 6 × 1/7 means 6 groups of 1/7. Draw 6 bars, each split into 7 equal parts. Shade 1/7 of each bar.
-  - S: Add the groups: 1/7 + 1/7 + ... (6 times). The parts are all sevenths, so the denominator stays 7.
-  - S: Put the shaded parts together, bar after bar. Each group is 1 seventh. Count the sevenths.
-  - S: So write the number of sevenths over 7.
+  - S: 6 × 1/7 means 6 groups of 1/7.
+  - S: Draw 1 bar split into 7 equal parts.
+  - S: Shade 1/7 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all sevenths. The denominator stays 7.
+  - S: Count the shaded sevenths.
+  - S: So write the fraction.
 - **youdo-0** (line): ★ Find the product.
   - M: Take 2 groups of 1 fifth piece from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces.
-  - S: 2 × 1/5 means 2 groups of 1/5. Draw 2 bars, each split into 5 equal parts. Shade 1/5 of each bar.
-  - S: Add the groups: 1/5 + 1/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 1 fifth. Count the fifths.
-  - S: So write the number of fifths over 5.
+  - S: 2 × 1/5 means 2 groups of 1/5.
+  - S: Draw 1 bar split into 5 equal parts.
+  - S: Shade 1/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
+  - S: So write the fraction.
 - **youdo-6** (line): ★★★ Find the product. Write it as a mixed number.
   - M: Take 3 groups of 2 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 3 × 2/5 means 3 groups of 2/5. Draw 3 bars, each split into 5 equal parts. Shade 2/5 of each bar.
-  - S: Add the groups: 2/5 + 2/5 + 2/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 fifths: work out 2 × 3 to count the fifths.
+  - S: 3 × 2/5 means 3 groups of 2/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 2/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
   - S: 5 fifths make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the fifths left as the fraction.
+  - S: Count the full bars and the fifths left.
+  - S: So write the mixed number.
 - **exit-0** (pill): Write the answer as an improper fraction and as a mixed number.
   - M: Take 5 groups of 1 third piece from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the third pieces. 3 pieces fill 1 whole strip.
-  - S: 5 × 1/3 means 5 groups of 1/3. Draw 5 bars, each split into 3 equal parts. Shade 1/3 of each bar.
-  - S: Add the groups: 1/3 + 1/3 + 1/3 + 1/3 + 1/3. The parts are all thirds, so the denominator stays 3.
-  - S: Put the shaded parts together, bar after bar. Each group is 1 third. Count the thirds.
+  - S: 5 × 1/3 means 5 groups of 1/3.
+  - S: Draw bars split into 3 equal parts. Each bar is 1 whole.
+  - S: Shade 1/3 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all thirds. The denominator stays 3.
+  - S: Count the shaded thirds.
   - S: 3 thirds make 1 whole. Ring each full bar in gold.
-  - S: So write the number of thirds over 3. Then write it as a mixed number: the full bars and the thirds left.
+  - S: Count the full bars and the thirds left.
+  - S: So write it as a fraction and as a mixed number.
 - **exit-1** (pill): Write the answer as a mixed number.
   - M: Take 3 groups of 3 fourth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fourth pieces. 4 pieces fill 1 whole strip.
-  - S: 3 × 3/4 means 3 groups of 3/4. Draw 3 bars, each split into 4 equal parts. Shade 3/4 of each bar.
-  - S: Add the groups: 3/4 + 3/4 + 3/4. The parts are all fourths, so the denominator stays 4.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 fourths: work out 3 × 3 to count the fourths.
+  - S: 3 × 3/4 means 3 groups of 3/4.
+  - S: Draw bars split into 4 equal parts. Each bar is 1 whole.
+  - S: Shade 3/4 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fourths. The denominator stays 4.
+  - S: Count the shaded fourths.
   - S: 4 fourths make 1 whole. Ring each full bar in gold.
-  - S: So write the full bars as the whole number and the fourths left as the fraction.
+  - S: Count the full bars and the fourths left.
+  - S: So write the mixed number.
 - **youdo-5** (line): ★★ Write the answer 2 ways.
   - M: Take 9 groups of 1 half piece from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the half pieces. 2 pieces fill 1 whole strip.
-  - S: 1/2 × 9 means 9 groups of 1/2. Draw 9 bars, each split into 2 equal parts. Shade 1/2 of each bar.
-  - S: Add the groups: 1/2 + 1/2 + ... (9 times). The parts are all halves, so the denominator stays 2.
-  - S: Put the shaded parts together, bar after bar. Each group is 1 half. Count the halves.
+  - S: 1/2 × 9 means 9 groups of 1/2.
+  - S: Draw bars split into 2 equal parts. Each bar is 1 whole.
+  - S: Shade 1/2 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all halves. The denominator stays 2.
+  - S: Count the shaded halves.
   - S: 2 halves make 1 whole. Ring each full bar in gold.
-  - S: So write the number of halves over 2. Then write it as a mixed number: the full bars and the halves left.
+  - S: Count the full bars and the halves left.
+  - S: So write it as a fraction and as a mixed number.
 
 ## g4-use-fractions-as-operators
 - **pre-2** (quick): 2 × 3/5 =
@@ -230,49 +328,61 @@
 - **ido-0** (full): Find 1/3 × 6 and 1/3 of 6. 1/3 × 6 = 6/3 = 1/3 of 6 = 6 ÷ 3 =
   - M: Take 6 counters. Share them into 3 equal groups, 1 at a time.
   - M: Keep 1 group. Count the counters.
-  - S: 1/3 of 6: draw a bar for 6. Split it into 3 equal parts.
+  - S: 1/3 of 6: draw a bar for 6.
+  - S: Split it into 3 equal parts.
   - S: Each part is 6 ÷ 3. Shade 1 part: that is 1/3 of 6.
-  - S: 1/3 × 6 is 6 groups of 1/3: 1 × 6 thirds. 3 thirds make 1 whole, so divide by 3.
+  - S: 1/3 × 6 is 6 groups of 1/3: 1 × 6 thirds.
+  - S: 3 thirds make 1 whole. Divide by 3.
   - S: So write both answers. 1/3 × 6 and 1/3 of 6 are the same.
 - **ido-1** (full): Find 2/3 of 6 and 2/3 × 6. 2/3 of 6 = 6 ÷ 3 × 2 = 2/3 × 6 = 12/3 =
   - M: Take 6 counters. Share them into 3 equal groups, 1 at a time.
   - M: Keep 2 groups. Count the counters.
-  - S: 2/3 of 6: draw a bar for 6. Split it into 3 equal parts.
+  - S: 2/3 of 6: draw a bar for 6.
+  - S: Split it into 3 equal parts.
   - S: Each part is 6 ÷ 3. Shade 2 parts: that is 2/3 of 6.
-  - S: 2/3 × 6 is 6 groups of 2/3: 2 × 6 thirds. 3 thirds make 1 whole, so divide by 3.
+  - S: 2/3 × 6 is 6 groups of 2/3: 2 × 6 thirds.
+  - S: 3 thirds make 1 whole. Divide by 3.
   - S: So write both answers. 2/3 × 6 and 2/3 of 6 are the same.
 - **wedo-0** (full): Complete. 1/4 × 12 = 1/4 of 12 =
   - M: Take 12 counters. Share them into 4 equal groups, 1 at a time.
   - M: Keep 1 group. Count the counters.
-  - S: 1/4 of 12: draw a bar for 12. Split it into 4 equal parts.
+  - S: 1/4 of 12: draw a bar for 12.
+  - S: Split it into 4 equal parts.
   - S: Each part is 12 ÷ 4. Shade 1 part: that is 1/4 of 12.
-  - S: 1/4 × 12 is 12 groups of 1/4: 1 × 12 fourths. 4 fourths make 1 whole, so divide by 4.
+  - S: 1/4 × 12 is 12 groups of 1/4: 1 × 12 fourths.
+  - S: 4 fourths make 1 whole. Divide by 4.
   - S: So write both answers. 1/4 × 12 and 1/4 of 12 are the same.
 - **wedo-1** (line): Complete. 3/4 × 12 = 3/4 of 12 =
   - M: Take 12 counters. Share them into 4 equal groups, 1 at a time.
   - M: Keep 3 groups. Count the counters.
-  - S: 3/4 of 12: draw a bar for 12. Split it into 4 equal parts.
+  - S: 3/4 of 12: draw a bar for 12.
+  - S: Split it into 4 equal parts.
   - S: Each part is 12 ÷ 4. Shade 3 parts: that is 3/4 of 12.
-  - S: 3/4 × 12 is 12 groups of 3/4: 3 × 12 fourths. 4 fourths make 1 whole, so divide by 4.
+  - S: 3/4 × 12 is 12 groups of 3/4: 3 × 12 fourths.
+  - S: 4 fourths make 1 whole. Divide by 4.
   - S: So write both answers. 3/4 × 12 and 3/4 of 12 are the same.
 - **youdo-0** (line): ★ Use the bar model. Complete. 1/4 of 20 = 1/4 × 20 =
   - M: Take 20 counters. Share them into 4 equal groups, 1 at a time.
   - M: Keep 1 group. Count the counters.
-  - S: 1/4 of 20: draw a bar for 20. Split it into 4 equal parts.
+  - S: 1/4 of 20: draw a bar for 20.
+  - S: Split it into 4 equal parts.
   - S: Each part is 20 ÷ 4. Shade 1 part: that is 1/4 of 20.
-  - S: 1/4 × 20 is 20 groups of 1/4: 1 × 20 fourths. 4 fourths make 1 whole, so divide by 4.
+  - S: 1/4 × 20 is 20 groups of 1/4: 1 × 20 fourths.
+  - S: 4 fourths make 1 whole. Divide by 4.
   - S: So write both answers. 1/4 × 20 and 1/4 of 20 are the same.
 - **youdo-1** (line): ★ Complete. 5/6 × 12 = 5/6 of 12 =
   - M: Take 12 counters. Share them into 6 equal groups, 1 at a time.
   - M: Keep 5 groups. Count the counters.
-  - S: 5/6 of 12: draw a bar for 12. Split it into 6 equal parts.
+  - S: 5/6 of 12: draw a bar for 12.
+  - S: Split it into 6 equal parts.
   - S: Each part is 12 ÷ 6. Shade 5 parts: that is 5/6 of 12.
-  - S: 5/6 × 12 is 12 groups of 5/6: 5 × 12 sixths. 6 sixths make 1 whole, so divide by 6.
+  - S: 5/6 × 12 is 12 groups of 5/6: 5 × 12 sixths.
+  - S: 6 sixths make 1 whole. Divide by 6.
   - S: So write both answers. 5/6 × 12 and 5/6 of 12 are the same.
 
 ## g5-area-of-a-parallelogram
 - **warm-3** (quick): Fractions2 thirds × 6 =
-  - S: 2 thirds × 6 is 6 groups of 2/3. Multiply the numerator: 2 × 6. The denominator stays 3.
+  - S: 2 thirds × 6 is 6 groups of 2/3. Multiply the numerator: 2 × 6. The denominator stays 3. How many wholes is that many thirds?
 
 ## g5-divide-a-fraction-by-an-integer
 - **warm-1** (quick): Fractions2 fifths × 3 =
@@ -280,171 +390,235 @@
 
 ## g5-find-the-area-of-a-rectangle-with-fractional-side-lengths
 - **pre-1** (quick): 1/2 × 1/3 =
-  - S: Shade 1/2 of a square one way and 1/3 the other way. The parts shaded both ways show the product: multiply the numerators, multiply the denominators.
+  - S: Shade 1/2 of a square one way and 1/3 the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.
 - **pre-2** (quick): 3/4 × 2/5 =
-  - S: Shade 3/4 of a square one way and 2/5 the other way. The parts shaded both ways show the product: multiply the numerators, multiply the denominators.
+  - S: Shade 3/4 of a square one way and 2/5 the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.
 - **ido-0** (full): Square: 1 unit by 1 unit. Find the shaded area. 1/2 × 1/3 = square units
-  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 3 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 2 equal columns. Shade 1/2 across in red: 1 half.
-  - S: Split the square the other way into 3 equal rows. Shade 1/3 down in blue: 1 third.
-  - S: The purple parts are shaded both ways. They show 1/2 × 1/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 3 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 2 equal columns. Shade 1 of the 2 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 1 of the 3 rows green.
+  - S: The parts with both colors show 1/2 × 1/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **ido-1** (full): Square: 1 unit by 1 unit. Find the shaded area. 3/4 × 2/3 = square units
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 3 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 3 equal rows. Shade 2/3 down in blue: 2 thirds.
-  - S: The purple parts are shaded both ways. They show 3/4 × 2/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 3 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 2 of the 3 rows green.
+  - S: The parts with both colors show 3/4 × 2/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **ido-2** (full): Each square: 1 unit by 1 unit. Find the shaded area. 1 1/2 × 2/3 = square units
-  - S: Draw 2 squares in a row. Each square is 1 unit by 1 unit. Split each square into 2 equal columns. Shade 1 1/2 across in red.
-  - S: Split the squares the other way into 3 equal rows. Shade 2/3 down in blue: 2 thirds.
-  - S: The purple parts are shaded both ways. They show 1 1/2 × 2/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Put 2 paper squares together, side by side. Fold each into 2 equal strips. Shade 3 strips orange.
+  - M: Fold them the other way into 3 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in 1 square, and the parts with both colors.
+  - S: Draw 2 squares in a row. Each square is 1 unit by 1 unit.
+  - S: Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2.
+  - S: Split each square the other way into 3 equal rows. Shade 2 of the 3 rows green.
+  - S: The parts with both colors show 1 1/2 × 2/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **wedo-0** (full): Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 1/2 = square units
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 3 equal columns. Shade 2/3 across in red: 2 thirds.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 2/3 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 2 of the 3 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 2/3 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **wedo-1** (line): Square: 1 unit by 1 unit. Find the shaded area. 3/5 × 1/2 = square units
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 5 equal columns. Shade 3/5 across in red: 3 fifths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 3/5 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 3 of the 5 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 3/5 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **wedo-2** (line): A tile is 3/4 m long and 1/2 m wide. Find its area. m²
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the tile is length × width: 3/4 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 3/4 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Read the story two times.
+  - S: Circle 3/4 and 1/2.
+  - S: The area of the tile is length × width: 3/4 × 1/2.
+  - S: Draw a square, 1 m by 1 m. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 3/4 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 - **wedo-3** (line): Each square: 1 unit by 1 unit. Find the shaded area. 1 1/4 × 1/2 = square units
-  - S: Draw 2 squares in a row. Each square is 1 unit by 1 unit. Split each square into 4 equal columns. Shade 1 1/4 across in red.
-  - S: Split the squares the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 1 1/4 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Put 2 paper squares together, side by side. Fold each into 4 equal strips. Shade 5 strips orange.
+  - M: Fold them the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in 1 square, and the parts with both colors.
+  - S: Draw 2 squares in a row. Each square is 1 unit by 1 unit.
+  - S: Split each square into 4 equal columns. Shade 5 columns orange: 1 1/4.
+  - S: Split each square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 1 1/4 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **youdo-0** (line): ★ Square: 1 unit by 1 unit. Find the shaded area. 1/2 × 1/4 = square units
-  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 4 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 2 equal columns. Shade 1/2 across in red: 1 half.
-  - S: Split the square the other way into 4 equal rows. Shade 1/4 down in blue: 1 fourth.
-  - S: The purple parts are shaded both ways. They show 1/2 × 1/4. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 4 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 2 equal columns. Shade 1 of the 2 columns orange.
+  - S: Split the square the other way into 4 equal rows. Shade 1 of the 4 rows green.
+  - S: The parts with both colors show 1/2 × 1/4.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **youdo-1** (line): ★ Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 1/3 = square units
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 3 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 3 equal columns. Shade 2/3 across in red: 2 thirds.
-  - S: Split the square the other way into 3 equal rows. Shade 1/3 down in blue: 1 third.
-  - S: The purple parts are shaded both ways. They show 2/3 × 1/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 3 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 2 of the 3 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 1 of the 3 rows green.
+  - S: The parts with both colors show 2/3 × 1/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **youdo-3** (line): ★★ Find the area of the rectangle. m²
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the rectangle is length × width: 2/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole. Split it into 5 equal columns. Shade 2/5 across in red: 2 fifths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 2/5 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: The area of the rectangle is length × width: 2/5 × 1/2.
+  - S: Draw a square, 1 m by 1 m. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 2 of the 5 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 2/5 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 - **youdo-6** (line): ★★★ A mat is 1 1/2 m long and 1/2 m wide. Find its area. m²
-  - S: The area of the mat is length × width: 1 1/2 × 1/2. Draw 2 squares in a row. Each square is 1 m by 1 m. Split each square into 2 equal columns. Shade 1 1/2 across in red.
-  - S: Split the squares the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 1 1/2 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Put 2 paper squares together, side by side. Fold each into 2 equal strips. Shade 3 strips orange.
+  - M: Fold them the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in 1 square, and the parts with both colors.
+  - S: Read the story two times.
+  - S: Circle 1 1/2 and 1/2.
+  - S: The area of the mat is length × width: 1 1/2 × 1/2.
+  - S: Draw 2 squares in a row. Each square is 1 m by 1 m.
+  - S: Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2.
+  - S: Split each square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 1 1/2 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 - **exit-0** (pill): Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = square units
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 4 equal strips. Shade 3 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 3 equal columns. Shade 2/3 across in red: 2 thirds.
-  - S: Split the square the other way into 4 equal rows. Shade 3/4 down in blue: 3 fourths.
-  - S: The purple parts are shaded both ways. They show 2/3 × 3/4. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 4 equal strips. Shade 3 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 2 of the 3 columns orange.
+  - S: Split the square the other way into 4 equal rows. Shade 3 of the 4 rows green.
+  - S: The parts with both colors show 2/3 × 3/4.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **youdo-2** (line): ★ Square: 1 unit by 1 unit. Find the shaded area. 3/4 × 1/2 = square units
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 3/4 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 3/4 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **youdo-4** (line): ★★ Find the area of the square. ft²
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 4 equal strips. Shade 3 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the square is length × width: 3/4 × 3/4. Draw a square, 1 ft by 1 ft. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 4 equal rows. Shade 3/4 down in blue: 3 fourths.
-  - S: The purple parts are shaded both ways. They show 3/4 × 3/4. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square feet.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 4 equal strips. Shade 3 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: The area of the square is length × width: 3/4 × 3/4.
+  - S: Draw a square, 1 ft by 1 ft. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 4 equal rows. Shade 3 of the 4 rows green.
+  - S: The parts with both colors show 3/4 × 3/4.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square feet.
 - **youdo-5** (line): ★★ Square: 1 unit by 1 unit. Find the shaded area. 4/5 × 2/3 = square units
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 4 strips red.
-  - M: Fold it the other way into 3 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square, 1 unit by 1 unit. It is 1 whole. Split it into 5 equal columns. Shade 4/5 across in red: 4 fifths.
-  - S: Split the square the other way into 3 equal rows. Shade 2/3 down in blue: 2 thirds.
-  - S: The purple parts are shaded both ways. They show 4/5 × 2/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square units.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 4 strips orange.
+  - M: Fold it the other way into 3 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square, 1 unit by 1 unit. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 4 of the 5 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 2 of the 3 rows green.
+  - S: The parts with both colors show 4/5 × 2/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square units.
 - **exit-1** (line): A card is 3/5 m long and 1/2 m wide. Find its area. m²
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the card is length × width: 3/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole. Split it into 5 equal columns. Shade 3/5 across in red: 3 fifths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 3/5 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Read the story two times.
+  - S: Circle 3/5 and 1/2.
+  - S: The area of the card is length × width: 3/5 × 1/2.
+  - S: Draw a square, 1 m by 1 m. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 3 of the 5 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 3/5 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 
 ## g5-mixed-questions-with-fractions
 - **pre-1** (quick): 2/3 × 3 =
-  - S: 2/3 × 3 is 3 groups of 2/3. Multiply the numerator: 2 × 3. The denominator stays 3.
+  - S: 2/3 × 3 is 3 groups of 2/3. Multiply the numerator: 2 × 3. The denominator stays 3. How many wholes is that many thirds?
 - **pre-2** (quick): 1/2 × 3/5 =
-  - S: Shade 1/2 of a square one way and 3/5 the other way. The parts shaded both ways show the product: multiply the numerators, multiply the denominators.
+  - S: Shade 1/2 of a square one way and 3/5 the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.
 - **wedo-0** (full): A rectangle is 3/4 m long and 2/3 m wide. Find the area. 3/4 × 2/3 = / m²
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 3 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the rectangle is length × width: 3/4 × 2/3. Draw a square, 1 m by 1 m. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 3 equal rows. Shade 2/3 down in blue: 2 thirds.
-  - S: The purple parts are shaded both ways. They show 3/4 × 2/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 3 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: The area of the rectangle is length × width: 3/4 × 2/3.
+  - S: Draw a square, 1 m by 1 m. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 2 of the 3 rows green.
+  - S: The parts with both colors show 3/4 × 2/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 - **youdo-0** (line): ★ Find the answer. 2/5 × 3 =
   - M: Take 3 groups of 2 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 2/5 × 3 means 3 groups of 2/5. Draw 3 bars, each split into 5 equal parts. Shade 2/5 of each bar.
-  - S: Add the groups: 2/5 + 2/5 + 2/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 fifths: work out 2 × 3 to count the fifths.
-  - S: So write the number of fifths over 5.
+  - S: 2/5 × 3 means 3 groups of 2/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 2/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
+  - S: So write the fraction.
 - **youdo-2** (line): ★ Find the answer. 1/2 × 3/5 = /
-  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 5 equal strips. Shade 3 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 2 equal columns. Shade 1/2 across in red: 1 half.
-  - S: Split the square the other way into 5 equal rows. Shade 3/5 down in blue: 3 fifths.
-  - S: The purple parts are shaded both ways. They show 1/2 × 3/5. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 5 equal strips. Shade 3 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 2 equal columns. Shade 1 of the 2 columns orange.
+  - S: Split the square the other way into 5 equal rows. Shade 3 of the 5 rows green.
+  - S: The parts with both colors show 1/2 × 3/5.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **youdo-4** (line): ★★ Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = /
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 6 equal strips. Shade 5 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The comic is 3/4 of 5/6 of an hour: 3/4 × 5/6. Draw a square. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 6 equal rows. Shade 5/6 down in blue: 5 sixths.
-  - S: The purple parts are shaded both ways. They show 3/4 × 5/6. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 6 equal strips. Shade 5 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Read the story two times.
+  - S: Circle 5/6 and 3/4.
+  - S: The comic is 3/4 of 5/6 of an hour: 3/4 × 5/6.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 6 equal rows. Shade 5 of the 6 rows green.
+  - S: The parts with both colors show 3/4 × 5/6.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 
 ## g5-multiplication-as-scaling
 - **pre-0** (quick): 1/2 × 6 =
-  - S: 1/2 × 6 is 6 groups of 1/2. Multiply the numerator: 1 × 6. The denominator stays 2.
+  - S: 1/2 × 6 is 6 groups of 1/2. Multiply the numerator: 1 × 6. The denominator stays 2. How many wholes is that many halves?
 - **pre-1** (quick): 3/4 × 1/2 =
-  - S: Shade 3/4 of a square one way and 1/2 the other way. The parts shaded both ways show the product: multiply the numerators, multiply the denominators.
+  - S: Shade 3/4 of a square one way and 1/2 the other way. The parts with both colors show the product: multiply the numerators, multiply the denominators.
 
 ## g5-multiply-fractions-by-fractions
 - **warm-1** (quick): Fractions 3/5 × 2 =
@@ -452,103 +626,129 @@
 - **pre-1** (quick): 2/3 × 4 =
   - S: 2/3 × 4 is 4 groups of 2/3. Multiply the numerator: 2 × 4. The denominator stays 3.
 - **ido-0** (full): Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 3 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 2 equal columns. Shade 1/2 across in red: 1 half.
-  - S: Split the square the other way into 3 equal rows. Shade 1/3 down in blue: 1 third.
-  - S: The purple parts are shaded both ways. They show 1/2 × 1/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 3 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 2 equal columns. Shade 1 of the 2 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 1 of the 3 rows green.
+  - S: The parts with both colors show 1/2 × 1/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **ido-1** (full): Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 5 equal strips. Shade 4 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 3 equal columns. Shade 2/3 across in red: 2 thirds.
-  - S: Split the square the other way into 5 equal rows. Shade 4/5 down in blue: 4 fifths.
-  - S: The purple parts are shaded both ways. They show 2/3 × 4/5. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 5 equal strips. Shade 4 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 2 of the 3 columns orange.
+  - S: Split the square the other way into 5 equal rows. Shade 4 of the 5 rows green.
+  - S: The parts with both colors show 2/3 × 4/5.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **wedo-0** (full): Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 3 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 4 equal columns. Shade 1/4 across in red: 1 fourth.
-  - S: Split the square the other way into 3 equal rows. Shade 1/3 down in blue: 1 third.
-  - S: The purple parts are shaded both ways. They show 1/4 × 1/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 3 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 1 of the 4 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 1 of the 3 rows green.
+  - S: The parts with both colors show 1/4 × 1/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **wedo-1** (line): Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 3/4 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 3/4 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **wedo-2** (line): Write the answer 2 ways.
   - M: Take 6 groups of 2 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 2/5 × 6 means 6 groups of 2/5. Draw 6 bars, each split into 5 equal parts. Shade 2/5 of each bar.
-  - S: Add the groups: 2/5 + 2/5 + ... (6 times). The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 fifths: work out 2 × 6 to count the fifths.
+  - S: 2/5 × 6 means 6 groups of 2/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 2/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
   - S: 5 fifths make 1 whole. Ring each full bar in gold.
-  - S: So write the number of fifths over 5. Then write it as a mixed number: the full bars and the fifths left.
+  - S: Count the full bars and the fifths left.
+  - S: So write it as a fraction and as a mixed number.
 - **youdo-0** (line): ★ Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 4 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 2 equal columns. Shade 1/2 across in red: 1 half.
-  - S: Split the square the other way into 4 equal rows. Shade 1/4 down in blue: 1 fourth.
-  - S: The purple parts are shaded both ways. They show 1/2 × 1/4. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 2 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 4 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 2 equal columns. Shade 1 of the 2 columns orange.
+  - S: Split the square the other way into 4 equal rows. Shade 1 of the 4 rows green.
+  - S: The parts with both colors show 1/2 × 1/4.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **youdo-6** (line): ★★★ Find the area of the rectangle. m²
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 4 strips red.
-  - M: Fold it the other way into 3 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: The area of the rectangle is length × width: 4/5 × 2/3. Draw a square, 1 m by 1 m. It is 1 whole. Split it into 5 equal columns. Shade 4/5 across in red: 4 fifths.
-  - S: Split the square the other way into 3 equal rows. Shade 2/3 down in blue: 2 thirds.
-  - S: The purple parts are shaded both ways. They show 4/5 × 2/3. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square. The area is in square meters.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 4 strips orange.
+  - M: Fold it the other way into 3 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: The area of the rectangle is length × width: 4/5 × 2/3.
+  - S: Draw a square, 1 m by 1 m. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 4 of the 5 columns orange.
+  - S: Split the square the other way into 3 equal rows. Shade 2 of the 3 rows green.
+  - S: The parts with both colors show 4/5 × 2/3.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square. The area is in square meters.
 - **exit-0** (pill): Find the product.
-  - M: Take a square of paper. Fold it into 5 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 5 equal columns. Shade 1/5 across in red: 1 fifth.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 1/5 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 5 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 5 equal columns. Shade 1 of the 5 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 1/5 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **exit-1** (pill): Find the product in simplest form.
-  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 9 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 4 equal columns. Shade 3/4 across in red: 3 fourths.
-  - S: Split the square the other way into 9 equal rows. Shade 2/9 down in blue: 2 ninths.
-  - S: The purple parts are shaded both ways. They show 3/4 × 2/9. Count the small parts in 1 square, and the purple parts.
-  - S: Simplify: divide the numerator and the denominator by the same number.
-  - S: So write the purple parts over the small parts in 1 square, in simplest form.
+  - M: Take a square of paper. Fold it into 4 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 9 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 4 equal columns. Shade 3 of the 4 columns orange.
+  - S: Split the square the other way into 9 equal rows. Shade 2 of the 9 rows green.
+  - S: The parts with both colors show 3/4 × 2/9.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: Divide the top and the bottom by 6.
+  - S: So write the parts with both colors over the small parts in 1 square, in simplest form.
 - **youdo-1** (line): ★ Find the product.
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 1 strip red.
-  - M: Fold it the other way into 5 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 3 equal columns. Shade 1/3 across in red: 1 third.
-  - S: Split the square the other way into 5 equal rows. Shade 1/5 down in blue: 1 fifth.
-  - S: The purple parts are shaded both ways. They show 1/3 × 1/5. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 1 strip orange.
+  - M: Fold it the other way into 5 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 1 of the 3 columns orange.
+  - S: Split the square the other way into 5 equal rows. Shade 1 of the 5 rows green.
+  - S: The parts with both colors show 1/3 × 1/5.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **youdo-2** (line): ★ Use the grid. Find the product.
-  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips red.
-  - M: Fold it the other way into 2 equal strips. Shade 1 strip blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 3 equal columns. Shade 2/3 across in red: 2 thirds.
-  - S: Split the square the other way into 2 equal rows. Shade 1/2 down in blue: 1 half.
-  - S: The purple parts are shaded both ways. They show 2/3 × 1/2. Count the small parts in 1 square, and the purple parts.
-  - S: So write the purple parts over the small parts in 1 square.
+  - M: Take a square of paper. Fold it into 3 equal strips. Shade 2 strips orange.
+  - M: Fold it the other way into 2 equal strips. Shade 1 strip green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 3 equal columns. Shade 2 of the 3 columns orange.
+  - S: Split the square the other way into 2 equal rows. Shade 1 of the 2 rows green.
+  - S: The parts with both colors show 2/3 × 1/2.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: So write the parts with both colors over the small parts in 1 square.
 - **youdo-4** (line): ★★ Find the product. Write it in simplest form.
-  - M: Take a square of paper. Fold it into 8 equal strips. Shade 3 strips red.
-  - M: Fold it the other way into 5 equal strips. Shade 2 strips blue.
-  - M: Open the paper. Count the small parts in all, and the parts shaded both ways.
-  - S: Draw a square. It is 1 whole. Split it into 8 equal columns. Shade 3/8 across in red: 3 eighths.
-  - S: Split the square the other way into 5 equal rows. Shade 2/5 down in blue: 2 fifths.
-  - S: The purple parts are shaded both ways. They show 3/8 × 2/5. Count the small parts in 1 square, and the purple parts.
-  - S: Simplify: divide the numerator and the denominator by the same number.
-  - S: So write the purple parts over the small parts in 1 square, in simplest form.
+  - M: Take a square of paper. Fold it into 8 equal strips. Shade 3 strips orange.
+  - M: Fold it the other way into 5 equal strips. Shade 2 strips green.
+  - M: Open the paper. Count the small parts in all, and the parts with both colors.
+  - S: Draw a square. It is 1 whole.
+  - S: Split the square into 8 equal columns. Shade 3 of the 8 columns orange.
+  - S: Split the square the other way into 5 equal rows. Shade 2 of the 5 rows green.
+  - S: The parts with both colors show 3/8 × 2/5.
+  - S: Count the small parts in 1 square. Count the parts with both colors.
+  - S: Divide the top and the bottom by 2.
+  - S: So write the parts with both colors over the small parts in 1 square, in simplest form.
 
 ## g5-multiply-fractions-by-integers
 - **pre-2** (quick): 4 × 1/6 =
@@ -556,99 +756,132 @@
 - **ido-0** (full): Find 2/5 × 4. Use the bars. Write the answer 2 ways.
   - M: Take 4 groups of 2 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 2/5 × 4 means 4 groups of 2/5. Draw 4 bars, each split into 5 equal parts. Shade 2/5 of each bar.
-  - S: Add the groups: 2/5 + 2/5 + 2/5 + 2/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 fifths: work out 2 × 4 to count the fifths.
+  - S: 2/5 × 4 means 4 groups of 2/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 2/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
   - S: 5 fifths make 1 whole. Ring each full bar in gold.
-  - S: So write the number of fifths over 5. Then write it as a mixed number: the full bars and the fifths left.
+  - S: Count the full bars and the fifths left.
+  - S: So write it as a fraction and as a mixed number.
 - **ido-1** (full): Find 2 1/5 × 3. Partition the mixed number. Multiply each part.
-  - M: Make 2 1/5 with fraction circles: 2 whole circles and 1 fifth piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. Count the wholes and the pieces.
+  - M: Make 2 1/5 with fraction strips: 2 whole strips and 1 fifth piece. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together.
+  - M: Count the wholes and the pieces.
   - S: Partition 2 1/5 into 2 and 1/5.
-  - S: 2 1/5 × 3 is 3 groups of 2 1/5. Multiply the wholes: 2 × 3.
+  - S: 2 1/5 × 3 is 3 groups of 2 1/5.
+  - S: Multiply the wholes: 2 × 3.
   - S: Multiply the fraction: 1/5 × 3. Put the fifths together, bar after bar.
-  - S: So add the wholes and the fifths. Write a mixed number.
+  - S: Add the wholes and the fifths.
+  - S: So write the mixed number.
 - **wedo-0** (full): Write the answer as a mixed number in simplest form.
   - M: Take 2 groups of 3 fourth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fourth pieces. 4 pieces fill 1 whole strip.
-  - S: 3/4 × 2 means 2 groups of 3/4. Draw 2 bars, each split into 4 equal parts. Shade 3/4 of each bar.
-  - S: Add the groups: 3/4 + 3/4. The parts are all fourths, so the denominator stays 4.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 fourths: work out 3 × 2 to count the fourths.
+  - S: 3/4 × 2 means 2 groups of 3/4.
+  - S: Draw bars split into 4 equal parts. Each bar is 1 whole.
+  - S: Shade 3/4 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fourths. The denominator stays 4.
+  - S: Count the shaded fourths.
   - S: 4 fourths make 1 whole. Ring each full bar in gold.
-  - S: Simplify: divide the numerator and the denominator of the fraction by the same number.
-  - S: So write the full bars as the whole number and the fourths left as the fraction, in simplest form.
+  - S: Count the full bars and the fourths left.
+  - S: Divide the top and the bottom by 2.
+  - S: So write the mixed number in simplest form.
 - **wedo-1** (line): Write the answer as a mixed number in simplest form.
   - M: Take 4 groups of 5 twelfth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the twelfth pieces. 12 pieces fill 1 whole strip.
-  - S: 5/12 × 4 means 4 groups of 5/12. Draw 4 bars, each split into 12 equal parts. Shade 5/12 of each bar.
-  - S: Add the groups: 5/12 + 5/12 + 5/12 + 5/12. The parts are all twelfths, so the denominator stays 12.
-  - S: Put the shaded parts together, bar after bar. Each group is 5 twelfths: work out 5 × 4 to count the twelfths.
+  - S: 5/12 × 4 means 4 groups of 5/12.
+  - S: Draw bars split into 12 equal parts. Each bar is 1 whole.
+  - S: Shade 5/12 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all twelfths. The denominator stays 12.
+  - S: Count the shaded twelfths.
   - S: 12 twelfths make 1 whole. Ring each full bar in gold.
-  - S: Simplify: divide the numerator and the denominator of the fraction by the same number.
-  - S: So write the full bars as the whole number and the twelfths left as the fraction, in simplest form.
+  - S: Count the full bars and the twelfths left.
+  - S: Divide the top and the bottom by 4.
+  - S: So write the mixed number in simplest form.
 - **wedo-2** (line): Partition the mixed number. Multiply each part.
-  - M: Make 1 1/2 with fraction circles: 1 whole circle and 1 half piece. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the half pieces together. 2 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 1 1/2 with fraction strips: 1 whole strip and 1 half piece. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the half pieces together. 2 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
   - S: Partition 1 1/2 into 1 and 1/2.
-  - S: 1 1/2 × 3 is 3 groups of 1 1/2. Multiply the wholes: 1 × 3.
+  - S: 1 1/2 × 3 is 3 groups of 1 1/2.
+  - S: Multiply the wholes: 1 × 3.
   - S: Multiply the fraction: 1/2 × 3. Put the halves together, bar after bar.
   - S: 2 halves make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the halves left. Write a mixed number.
+  - S: Add the wholes, the full bars and the halves left.
+  - S: So write the mixed number.
 - **youdo-0** (line): ★ Find the product.
   - M: Take 3 groups of 2 seventh pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the seventh pieces.
-  - S: 2/7 × 3 means 3 groups of 2/7. Draw 3 bars, each split into 7 equal parts. Shade 2/7 of each bar.
-  - S: Add the groups: 2/7 + 2/7 + 2/7. The parts are all sevenths, so the denominator stays 7.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 sevenths: work out 2 × 3 to count the sevenths.
-  - S: So write the number of sevenths over 7.
+  - S: 2/7 × 3 means 3 groups of 2/7.
+  - S: Draw 1 bar split into 7 equal parts.
+  - S: Shade 2/7 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all sevenths. The denominator stays 7.
+  - S: Count the shaded sevenths.
+  - S: So write the fraction.
 - **exit-0** (pill): Write the answer 2 ways.
   - M: Take 4 groups of 3 seventh pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the seventh pieces. 7 pieces fill 1 whole strip.
-  - S: 3/7 × 4 means 4 groups of 3/7. Draw 4 bars, each split into 7 equal parts. Shade 3/7 of each bar.
-  - S: Add the groups: 3/7 + 3/7 + 3/7 + 3/7. The parts are all sevenths, so the denominator stays 7.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 sevenths: work out 3 × 4 to count the sevenths.
+  - S: 3/7 × 4 means 4 groups of 3/7.
+  - S: Draw bars split into 7 equal parts. Each bar is 1 whole.
+  - S: Shade 3/7 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all sevenths. The denominator stays 7.
+  - S: Count the shaded sevenths.
   - S: 7 sevenths make 1 whole. Ring each full bar in gold.
-  - S: So write the number of sevenths over 7. Then write it as a mixed number: the full bars and the sevenths left.
+  - S: Count the full bars and the sevenths left.
+  - S: So write it as a fraction and as a mixed number.
 - **exit-1** (pill): Find the product.
-  - M: Make 1 3/4 with fraction circles: 1 whole circle and 3 fourth pieces. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fourth pieces together. 4 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 1 3/4 with fraction strips: 1 whole strip and 3 fourth pieces. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fourth pieces together. 4 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
   - S: Partition 1 3/4 into 1 and 3/4.
-  - S: 1 3/4 × 3 is 3 groups of 1 3/4. Multiply the wholes: 1 × 3.
-  - S: Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar. That is 3 × 3 fourths.
+  - S: 1 3/4 × 3 is 3 groups of 1 3/4.
+  - S: Multiply the wholes: 1 × 3.
+  - S: Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar.
   - S: 4 fourths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fourths left. Write a mixed number.
+  - S: Add the wholes, the full bars and the fourths left.
+  - S: So write the mixed number.
 - **youdo-1** (line): ★ Find 3/5 × 2. Use the bars. Write the answer 2 ways.
   - M: Take 2 groups of 3 fifth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the fifth pieces. 5 pieces fill 1 whole strip.
-  - S: 3/5 × 2 means 2 groups of 3/5. Draw 2 bars, each split into 5 equal parts. Shade 3/5 of each bar.
-  - S: Add the groups: 3/5 + 3/5. The parts are all fifths, so the denominator stays 5.
-  - S: Put the shaded parts together, bar after bar. Each group is 3 fifths: work out 3 × 2 to count the fifths.
+  - S: 3/5 × 2 means 2 groups of 3/5.
+  - S: Draw bars split into 5 equal parts. Each bar is 1 whole.
+  - S: Shade 3/5 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all fifths. The denominator stays 5.
+  - S: Count the shaded fifths.
   - S: 5 fifths make 1 whole. Ring each full bar in gold.
-  - S: So write the number of fifths over 5. Then write it as a mixed number: the full bars and the fifths left.
+  - S: Count the full bars and the fifths left.
+  - S: So write it as a fraction and as a mixed number.
 - **youdo-2** (line): ★ Find the product.
   - M: Take 4 groups of 2 ninth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the ninth pieces.
-  - S: 4 × 2/9 means 4 groups of 2/9. Draw 4 bars, each split into 9 equal parts. Shade 2/9 of each bar.
-  - S: Add the groups: 2/9 + 2/9 + 2/9 + 2/9. The parts are all ninths, so the denominator stays 9.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 ninths: work out 2 × 4 to count the ninths.
-  - S: So write the number of ninths over 9.
+  - S: 4 × 2/9 means 4 groups of 2/9.
+  - S: Draw 1 bar split into 9 equal parts.
+  - S: Shade 2/9 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all ninths. The denominator stays 9.
+  - S: Count the shaded ninths.
+  - S: So write the fraction.
 - **youdo-4** (line): ★★ Partition the mixed number. Multiply each part.
-  - M: Make 2 2/5 with fraction circles: 2 whole circles and 2 fifth pieces. Make 3 sets like this.
-  - M: Put all the whole circles together. Put all the fifth pieces together. 5 pieces make 1 more whole circle. Count the wholes and the pieces.
+  - M: Make 2 2/5 with fraction strips: 2 whole strips and 2 fifth pieces. Make 3 sets like this.
+  - M: Put all the whole strips together. Put all the fifth pieces together. 5 pieces make 1 more whole strip.
+  - M: Count the wholes and the pieces.
   - S: Partition 2 2/5 into 2 and 2/5.
-  - S: 2 2/5 × 3 is 3 groups of 2 2/5. Multiply the wholes: 2 × 3.
-  - S: Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar. That is 2 × 3 fifths.
+  - S: 2 2/5 × 3 is 3 groups of 2 2/5.
+  - S: Multiply the wholes: 2 × 3.
+  - S: Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar.
   - S: 5 fifths make 1 whole. Ring each full bar: it is 1 more whole.
-  - S: So add the wholes, the full bars and the fifths left. Write a mixed number.
+  - S: Add the wholes, the full bars and the fifths left.
+  - S: So write the mixed number.
 - **youdo-5** (line): ★★ Write the answer in simplest form.
   - M: Take 3 groups of 2 ninth pieces from a fraction strip set.
   - M: Lay the pieces end to end under strips of 1 whole. Count the ninth pieces.
-  - S: 2/9 × 3 means 3 groups of 2/9. Draw 3 bars, each split into 9 equal parts. Shade 2/9 of each bar.
-  - S: Add the groups: 2/9 + 2/9 + 2/9. The parts are all ninths, so the denominator stays 9.
-  - S: Put the shaded parts together, bar after bar. Each group is 2 ninths: work out 2 × 3 to count the ninths.
-  - S: Simplify: divide the numerator and the denominator of the fraction by the same number.
-  - S: So write the number of ninths over 9. Then write it in simplest form.
+  - S: 2/9 × 3 means 3 groups of 2/9.
+  - S: Draw 1 bar split into 9 equal parts.
+  - S: Shade 2/9 for each group, one group after the other. Each group gets its own color.
+  - S: The parts are all ninths. The denominator stays 9.
+  - S: Count the shaded ninths.
+  - S: Divide the top and the bottom by 3.
+  - S: So write the fraction in simplest form.
 
 ## g5-vertically-opposite-angles
 - **warm-3** (quick): Multiply fractions by integers3 fourths (quarters) × 8 =
-  - S: 3 fourths (quarters) × 8 is 8 groups of 3/4. Multiply the numerator: 3 × 8. The denominator stays 4.
+  - S: 3 fourths (quarters) × 8 is 8 groups of 3/4. Multiply the numerator: 3 × 8. The denominator stays 4. How many wholes is that many fourths?

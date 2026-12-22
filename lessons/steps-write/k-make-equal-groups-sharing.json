@@ -52,8 +52,7 @@
   "goal": "We find: double 4.",
   "steps": [
    "Double 4 is 4 + 4.",
-   "Count 4 dots, then 4 more.",
-   "Count on from 4: 5, 6, 7, 8.",
+   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "Double means the same again: 4 and 4 more.",
@@ -67,17 +66,16 @@
  "exit-0": {
   "goal": "We find: how many in each group when we share 12 into 3.",
   "steps": [
-   "Draw 3 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 12 dots.",
-   "Count the dots on 1 plate: 4.",
-   "Check: 4 + 4 + 4 = 12.",
+   "Draw 3 circles for the 3 groups. Draw 12 dots.",
+   "Deal 1 dot into each group. Keep going until all 12 dots are dealt.",
+   "Count the dots in 1 group.",
    "So 12 shared into 3 groups is 4 in each group."
   ],
-  "why": "We give 1 to each group at a time, so every group gets the same.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each group.",
-   "Again until none are left.",
-   "12 shared into 3 is 4."
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "4 in each group."
   ],
   "answer": "12 shared into 3 groups is 4 in each group.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -85,171 +83,180 @@
  "exit-1": {
   "goal": "We find: how many in each group when we share 15 into 5.",
   "steps": [
-   "Draw 5 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 15 dots.",
-   "Count the dots on 1 plate: 3.",
-   "Check: 3 + 3 + 3 + 3 + 3 = 15.",
+   "Draw 5 circles for the 5 groups. Draw 15 dots.",
+   "Deal 1 dot into each group. Keep going until all 15 dots are dealt.",
+   "Count the dots in 1 group.",
    "So there are 3 in each group."
   ],
-  "why": "We give 1 to each group at a time, so every group gets the same.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each group.",
-   "Again until none are left.",
-   "15 shared into 5 is 3."
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "3 in each group."
   ],
   "answer": "3 in each group."
  },
  "ido-0": {
-  "goal": "We find: how many candies on each plate.",
+  "goal": "We find: how many on each plate when we share 8 onto 2.",
   "steps": [
-   "Draw 2 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 8 dots.",
-   "Count the dots on 1 plate: 4.",
-   "Check: 4 + 4 = 8.",
+   "Draw 2 plates. Draw 8 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 8 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So each plate has 4 candies."
   ],
-  "why": "We give 1 to each plate at a time, so every plate gets the same.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I give 1 to each plate.",
-   "Again until none are left.",
-   "8 shared into 2 is 4."
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "4 on each plate."
   ],
   "answer": "Each plate has 4 candies."
  },
  "wedo-0": {
   "goal": "We find: how many in each group when we share 6 into 3.",
   "steps": [
-   "Draw 3 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 6 dots.",
-   "Count the dots on 1 plate: 2.",
-   "Check: 2 + 2 + 2 = 6.",
+   "Draw 3 circles for the 3 groups. Draw 6 dots.",
+   "Deal 1 dot into each group. Keep going until all 6 dots are dealt.",
+   "Count the dots in 1 group.",
    "So there are 2 in each group."
   ],
-  "why": "We give 1 to each group at a time, so every group gets the same.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each group.",
-   "Again until none are left.",
-   "6 shared into 3 is 2."
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "2 in each group."
   ],
   "answer": "2 in each group."
  },
  "wedo-2": {
   "goal": "We find: how many apples each child gets.",
   "steps": [
-   "Draw 5 plates, 1 for each child. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 10 dots.",
-   "Count the dots on 1 plate: 2.",
-   "Check: 2 + 2 + 2 + 2 + 2 = 10.",
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 10.",
+   "Draw 5 plates, 1 for each child. Draw 10 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 10 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So each child gets 2 apples."
   ],
-  "why": "We give 1 to each child at a time, so every child gets the same.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I give 1 to each child.",
-   "Again until none are left.",
-   "10 shared into 5 is 2."
+   "Read it, say it back.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "2 on each plate."
   ],
   "answer": "Each child gets 2 apples."
  },
  "wedo-3": {
-  "goal": "We find: how many cookies on each plate.",
+  "goal": "We find: how many on each plate when we share 12 onto 2.",
   "steps": [
-   "Draw 2 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 12 dots.",
-   "Count the dots on 1 plate: 6.",
-   "Check: 6 + 6 = 12.",
+   "Draw 2 plates. Draw 12 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 12 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So each plate has 6 cookies."
   ],
-  "why": "We give 1 to each plate at a time, so every plate gets the same.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I give 1 to each plate.",
-   "Again until none are left.",
-   "12 shared into 2 is 6."
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "6 on each plate."
   ],
   "answer": "Each plate has 6 cookies."
  },
  "youdo-0": {
-  "goal": "We find: how many cookies on each plate.",
+  "goal": "We find: how many on each plate when we share 4 onto 2.",
   "steps": [
-   "Draw 2 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 4 dots.",
-   "Count the dots on 1 plate: 2.",
-   "Check: 2 + 2 = 4.",
+   "Draw 2 plates. Draw 4 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 4 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So there are 2 on each plate."
   ],
-  "why": "We give 1 to each plate at a time, so every plate gets the same.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I give 1 to each plate.",
-   "Again until none are left.",
-   "4 shared into 2 is 2."
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "2 on each plate."
   ],
   "answer": "2 on each plate."
  },
  "youdo-1": {
-  "goal": "We find: how many stars on each plate.",
+  "goal": "We find: how many on each plate when we share 6 onto 2.",
   "steps": [
-   "Draw 2 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 6 dots.",
-   "Count the dots on 1 plate: 3.",
-   "Check: 3 + 3 = 6.",
+   "Draw 2 plates. Draw 6 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 6 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So there are 3 on each plate."
   ],
-  "why": "We give 1 to each plate at a time, so every plate gets the same.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "I give 1 to each plate.",
-   "Again until none are left.",
-   "6 shared into 2 is 3."
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "3 on each plate."
   ],
   "answer": "3 on each plate."
  },
  "youdo-2": {
-  "goal": "We find: how many in each group when 10 are shared into 2.",
+  "goal": "We find: how many in each group when we share 10 into 2.",
   "steps": [
-   "Draw 2 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 10 dots.",
-   "Count the dots on 1 plate: 5.",
-   "Check: 5 + 5 = 10.",
+   "Draw 2 circles for the 2 groups. Draw 10 dots.",
+   "Deal 1 dot into each group. Keep going until all 10 dots are dealt.",
+   "Count the dots in 1 group.",
    "So there are 5 in each group."
   ],
-  "why": "We give 1 to each group at a time, so every group gets the same.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each group.",
-   "Again until none are left.",
-   "10 shared into 2 is 5."
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "5 in each group."
   ],
   "answer": "5 in each group."
  },
  "youdo-4": {
   "goal": "We find: how many in each group when we share 9 into 3.",
   "steps": [
-   "Draw 3 plates. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 9 dots.",
-   "Count the dots on 1 plate: 3.",
-   "Check: 3 + 3 + 3 = 9.",
+   "Draw 3 circles for the 3 groups. Draw 9 dots.",
+   "Deal 1 dot into each group. Keep going until all 9 dots are dealt.",
+   "Count the dots in 1 group.",
    "So there are 3 in each group."
   ],
-  "why": "We give 1 to each group at a time, so every group gets the same.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each group.",
-   "Again until none are left.",
-   "9 shared into 3 is 3."
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "3 in each group."
   ],
   "answer": "3 in each group."
  },
  "youdo-6": {
-  "goal": "We find: how many balls in each box.",
+  "goal": "We find: how many in each box when we share 20 into 5.",
   "steps": [
-   "Draw 5 plates, 1 for each box. Draw 1 dot on each plate.",
-   "Keep going, 1 at a time, until you have drawn 20 dots.",
-   "Count the dots on 1 plate: 4.",
-   "Check: 4 + 4 + 4 + 4 + 4 = 20.",
-   "So there are 4 balls in each box."
+   "Draw 5 circles for the 5 boxes. Draw 20 dots.",
+   "Deal 1 dot into each box. Keep going until all 20 dots are dealt.",
+   "Count the dots in 1 box.",
+   "So there are 4 in each box."
   ],
-  "why": "We give 1 to each box at a time, so every box gets the same.",
+  "why": "Dealing 1 at a time keeps every box the same.",
   "say": [
-   "I give 1 to each box.",
-   "Again until none are left.",
-   "20 shared into 5 is 4."
+   "Deal 1 at a time.",
+   "Count 1 box.",
+   "4 in each box."
   ],
   "answer": "4 in each box."
+ },
+ "youdo-5": {
+  "goal": "We find: how many in each group when we share 8 into 4, then circle it.",
+  "steps": [
+   "Draw 4 circles for the 4 groups. Draw 8 dots.",
+   "Deal 1 dot into each group. Keep going until all 8 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So 8 shared into 4 is 2 in each group. Circle a)."
+  ],
+  "why": "Dealing 1 at a time keeps every group the same.",
+  "say": [
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "2 in each group."
+  ],
+  "answer": "a) 2"
  }
 }

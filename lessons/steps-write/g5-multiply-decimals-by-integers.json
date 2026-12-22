@@ -287,17 +287,16 @@
   "goal": "We find: 47 × 36.",
   "steps": [
    "Write 47 with 36 under it. Line up the ones.",
-   "Ones row: 47 × 6 = 282. Exchange 4 tens.",
-   "Tens row: write 0 first. 47 × 30 = 1,410.",
-   "Add the 2 rows: 282 + 1,410 = 1,692.",
-   "So 47 × 36 = 1,692."
+   "Ones row: 47 × 6 = 282. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 47 × 30 = 1,410. Exchange when you get 10 or more.",
+   "Add the 2 rows: 282 + 1,410.",
+   "So 282 + 1,410 = 1,692. 47 × 36 = 1,692."
   ],
-  "why": "36 is 30 and 6, so 47 × 36 is 47 × 6 plus 47 × 30.",
+  "why": "36 is 30 and 6. 47 × 36 is 47 × 6 plus 47 × 30.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "47 × 36 = 1,692."
+   "Add the 2 rows."
   ],
   "answer": "47 × 36 = 1,692."
  },

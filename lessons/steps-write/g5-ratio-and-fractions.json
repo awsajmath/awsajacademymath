@@ -50,15 +50,15 @@
   "goal": "We find: the parts altogether and the fraction that is blue.",
   "steps": [
    "Bar: 2 boxes for blue, 3 boxes for green.",
-   "Count all the boxes: 2 + 3 = 5.",
-   "Blue is 2 boxes out of 5.",
-   "So there are 5 parts altogether, and the fraction that is blue is 2/5."
+   "Count all the boxes: the whole.",
+   "Blue is the blue boxes over all the boxes.",
+   "So there are 2 + 3 = 5 parts altogether. The fraction that is blue is 2/5."
   ],
-  "why": "A fraction is a part over the whole, and the whole is all the parts.",
+  "why": "The whole is all the boxes. Blue is 2 of them.",
   "say": [
-   "Add the parts: the whole.",
-   "2 + 3 = 5 parts.",
-   "Blue is 2/5."
+   "2 blue, 3 green.",
+   "5 parts altogether.",
+   "Blue: 2/5."
   ],
   "answer": "There are 5 parts altogether. The fraction that is blue is 2/5.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -67,18 +67,16 @@
   "goal": "We find: red : yellow, the parts altogether and the fractions.",
   "steps": [
    "Bar: 3 boxes for red, 4 boxes for yellow.",
-   "Red to yellow: 3 : 4.",
-   "Count all the boxes: 3 + 4 = 7 parts.",
-   "Red is 3 boxes out of 7: 3/7.",
-   "Yellow is 4 boxes out of 7: 4/7.",
-   "So red : yellow is 3 : 4, there are 7 parts, red is 3/7."
+   "Red to yellow: the red number first.",
+   "Count all the boxes: the whole.",
+   "Red is the red boxes over all the boxes. Yellow is the yellow boxes over all the boxes.",
+   "So red : yellow = 3 : 4. There are 3 + 4 = 7 parts. Red is 3/7, yellow is 4/7."
   ],
-  "why": "A ratio compares part to part; a fraction compares a part to the whole.",
+  "why": "The whole is all the boxes. A fraction is the part over the whole.",
   "say": [
-   "Ratio: part to part.",
-   "Fraction: part of the whole.",
-   "3 + 4 = 7.",
-   "Red is 3/7."
+   "3 red, 4 yellow.",
+   "7 parts altogether.",
+   "Red 3/7, yellow 4/7."
   ],
   "answer": "red : yellow = 3 : 4. There are 7 parts altogether. Red is 3/7 (yellow is 4/7)."
  },
@@ -87,13 +85,13 @@
   "steps": [
    "Bar of 9 equal boxes: the whole.",
    "Shade 4 boxes for the apples.",
-   "Pears are the rest: 9 − 4 = 5 boxes.",
-   "So apples : pears = 4 : 5."
+   "The pears are the rest of the boxes.",
+   "So pears: 9 − 4 = 5. apples : pears = 4 : 5."
   ],
-  "why": "The whole is 9 parts, so the apples and pears together make 9.",
+  "why": "4/9 is 4 parts of 9. The rest are pears.",
   "say": [
-   "The whole is 9 parts.",
-   "Pears: 9 − 4 = 5.",
+   "9 boxes in all.",
+   "4 shaded for apples.",
    "Apples to pears: 4 : 5."
   ],
   "answer": "apples : pears = 4 : 5"
@@ -102,14 +100,14 @@
   "goal": "We find: the parts altogether in 2 : 3.",
   "steps": [
    "Bar: 2 boxes, then 3 boxes.",
-   "Count all the boxes: 2 + 3 = 5.",
-   "So 2 : 3 has 5 parts altogether."
+   "Count all the boxes.",
+   "So 2 : 3 has 2 + 3 = 5 parts altogether."
   ],
-  "why": "The whole is all the parts added together.",
+  "why": "Each number in the ratio is a number of equal parts.",
   "say": [
-   "Add the parts.",
-   "2 + 3 = 5.",
-   "2 : 3 has 5 parts."
+   "2 boxes, then 3 boxes.",
+   "Count them all.",
+   "5 parts altogether."
   ],
   "answer": "5 parts altogether."
  },
@@ -117,18 +115,15 @@
   "goal": "We find: the fraction of the whole for A, B and C.",
   "steps": [
    "Bar: 1 box for A, 2 for B, 4 for C.",
-   "Count all the boxes: 1 + 2 + 4 = 7.",
-   "A is 1 box out of 7: 1/7.",
-   "B is 2 boxes out of 7: 2/7.",
-   "C is 4 boxes out of 7: 4/7.",
-   "So A = 1/7, B = 2/7, C = 4/7."
+   "Count all the boxes: the denominator.",
+   "Each part goes over all the boxes.",
+   "So 1 + 2 + 4 = 7. A = 1/7, B = 2/7, C = 4/7."
   ],
-  "why": "Each fraction is a part over the whole, and the whole is all 7 parts.",
+  "why": "The whole is all the boxes. Each part is a fraction of it.",
   "say": [
-   "Add all the parts: 7.",
-   "A is 1/7.",
-   "B is 2/7.",
-   "C is 4/7."
+   "1, 2 and 4 boxes.",
+   "7 boxes in all.",
+   "1/7, 2/7, 4/7."
   ],
   "answer": "A = 1/7, B = 2/7, C = 4/7"
  },
@@ -136,14 +131,14 @@
   "goal": "We find: the parts altogether in green : purple.",
   "steps": [
    "Bar: 2 boxes for green, 5 boxes for purple.",
-   "Count all the boxes: 2 + 5 = 7.",
-   "So there are 7 parts altogether."
+   "Count all the boxes.",
+   "So there are 2 + 5 = 7 parts altogether."
   ],
-  "why": "The whole is all the parts added together.",
+  "why": "Each number in the ratio is a number of equal parts.",
   "say": [
-   "Add the parts.",
-   "2 + 5 = 7.",
-   "There are 7 parts."
+   "2 green, 5 purple.",
+   "Count them all.",
+   "7 parts altogether."
   ],
   "answer": "There are 7 parts altogether."
  },
@@ -151,15 +146,15 @@
   "goal": "We find: the fraction that is girls.",
   "steps": [
    "Bar: 4 boxes for boys, 5 boxes for girls.",
-   "Count all the boxes: 4 + 5 = 9.",
-   "Girls are 5 boxes out of 9.",
-   "So the fraction that is girls is 5/9."
+   "Count all the boxes: the denominator.",
+   "Girls are the girls boxes over all the boxes.",
+   "So 4 + 5 = 9. The fraction that is girls is 5/9."
   ],
-  "why": "A fraction is a part over the whole, and the whole is all 9 parts.",
+  "why": "The whole is all the boxes. Girls are 5 of them.",
   "say": [
-   "The whole: 4 + 5 = 9.",
-   "Girls are 5 of 9.",
-   "Girls are 5/9."
+   "4 boys, 5 girls.",
+   "9 parts in all.",
+   "Girls: 5/9."
   ],
   "answer": "The fraction that is girls is 5/9."
  },
@@ -168,13 +163,13 @@
   "steps": [
    "Bar of 7 equal boxes: the whole.",
    "Shade 2 boxes for the red cars.",
-   "White cars are the rest: 7 − 2 = 5 boxes.",
-   "So red : white = 2 : 5."
+   "The white cars are the rest of the boxes.",
+   "So white: 7 − 2 = 5. red : white = 2 : 5."
   ],
-  "why": "The whole is 7 parts, so the red and white cars together make 7.",
+  "why": "2/7 is 2 parts of 7. The rest are white.",
   "say": [
-   "The whole is 7 parts.",
-   "White: 7 − 2 = 5.",
+   "7 boxes in all.",
+   "2 shaded for red.",
    "Red to white: 2 : 5."
   ],
   "answer": "red : white = 2 : 5"
@@ -183,16 +178,17 @@
   "goal": "We find: 3,605 + 2,798.",
   "steps": [
    "Write 3,605 and 2,798 in columns, ones under ones.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 6 + 7 + 1 = 14. Exchange 10 hundreds for 1 thousand.",
-   "So thousands: 3 + 2 + the exchanged 1 = 6. 3,605 + 2,798 = 6,403."
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 7 + the exchanged 1 = 14. Write 4. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
+   "So 3,605 + 2,798 = 6,403."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "3,605 + 2,798 = 6,403."
   ],
   "answer": "3,605 + 2,798 = 6,403."

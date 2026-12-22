@@ -51,15 +51,16 @@
   "goal": "We find: 246 + 138.",
   "steps": [
    "Write 246 and 138 in columns, ones under ones.",
-   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
-   "Tens: 4 + 3 + the exchanged 1 = 8.",
-   "So hundreds: 2 + 1 = 3. 246 + 138 = 384."
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 2 + 1 = 3. Write 3.",
+   "So 246 + 138 = 384."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "246 + 138 = 384."
   ],
   "answer": "246 + 138 = 384."

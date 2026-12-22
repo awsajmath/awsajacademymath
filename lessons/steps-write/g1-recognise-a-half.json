@@ -341,15 +341,14 @@
  "pre-2": {
   "goal": "We find: how many on each plate when we share 10 onto 2.",
   "steps": [
-   "Deal 10 cubes onto 2 plates, 1 at a time.",
-   "Each plate has 5.",
-   "Check: 5 + 5 = 10. The groups are equal.",
-   "So 10 shared onto 2 plates is 5 on each plate."
+   "Deal 10 counters onto 2 plates, 1 at a time.",
+   "Count the counters on 1 plate.",
+   "So there are 5 on each plate."
   ],
-  "why": "Dealing 1 at a time gives every plate the same number.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "1 for each plate.",
-   "Again until none are left.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
    "5 on each plate."
   ],
   "answer": "5 on each plate."

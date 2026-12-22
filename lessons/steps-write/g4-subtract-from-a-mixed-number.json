@@ -81,7 +81,7 @@
   "goal": "We find: 3 4/5 − 2.",
   "steps": [
    "3 4/5 is 3 wholes and 4 fifths.",
-   "Cross out 2 whole squares: 3 − 2 = 1 whole left.",
+   "Cross out 2 whole bars: 3 − 2 = 1 whole left.",
    "The 4 fifths stay.",
    "So 3 4/5 − 2 is 1 4/5."
   ],
@@ -138,7 +138,7 @@
   "goal": "We find: 2 1/3 − 1.",
   "steps": [
    "2 1/3 is 2 wholes and 1 third.",
-   "Cross out 1 whole square: 2 − 1 = 1 whole left.",
+   "Cross out 1 whole bar: 2 − 1 = 1 whole left.",
    "The 1 third stays.",
    "So 2 1/3 − 1 is 1 1/3."
   ],
@@ -174,7 +174,7 @@
   "goal": "We find: 3 4/5 − 2.",
   "steps": [
    "3 4/5 is 3 wholes and 4 fifths.",
-   "Cross out 2 whole squares: 3 − 2 = 1 whole left.",
+   "Cross out 2 whole bars: 3 − 2 = 1 whole left.",
    "The 4 fifths stay.",
    "So 3 4/5 − 2 is 1 4/5."
   ],
@@ -227,7 +227,7 @@
   "goal": "We find: 3 2/5 − 1.",
   "steps": [
    "3 2/5 is 3 wholes and 2 fifths.",
-   "Cross out 1 whole square: 3 − 1 = 2 wholes left.",
+   "Cross out 1 whole bar: 3 − 1 = 2 wholes left.",
    "The 2 fifths stay.",
    "So 3 2/5 − 1 is 2 2/5."
   ],
@@ -294,9 +294,9 @@
   "answer": "3 5/6 − 1/3 = 3 3/6."
  },
  "youdo-5": {
-  "goal": "We find: how much rice is left, 5 3/4 − 1/8.",
+  "goal": "We find: how much rice is left.",
   "steps": [
-   "Uses means take away: 5 3/4 − 1/8.",
+   "The rice gets less. Take 1/8 from 5 3/4.",
    "Make the denominators the same: 8. Split each fourth into 2 parts.",
    "3/4 = 6/8.",
    "Cross out 1 eighth: 6/8 − 1/8 = 5/8.",
@@ -326,5 +326,38 @@
    "The denominator stays 5."
   ],
   "answer": "3/5"
+ },
+ "youdo-2": {
+  "goal": "We find: 4 5/6 − 2.",
+  "steps": [
+   "4 5/6 is 4 wholes and 5 sixths.",
+   "Cross out 2 whole bars: 4 − 2 = 2 wholes left.",
+   "The 5 sixths stay.",
+   "So 4 5/6 − 2 = 2 5/6. Circle 2 5/6."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "4 − 2 = 2.",
+   "The answer is 2 5/6."
+  ],
+  "answer": "4 5/6 − 2 = 2 5/6."
+ },
+ "pre-0": {
+  "goal": "We find: 3 4/5 as a whole number + a fraction.",
+  "steps": [
+   "Draw 3 4/5: the full bars and the part bar.",
+   "The full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "So 3 4/5 = 3 + 4/5."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "Full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "3 4/5 = 3 + 4/5."
+  ],
+  "answer": "3 4/5 = 3 + 4/5."
  }
 }

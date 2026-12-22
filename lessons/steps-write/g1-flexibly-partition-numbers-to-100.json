@@ -404,8 +404,7 @@
   "goal": "We find: double 8.",
   "steps": [
    "Double 8 is 8 + 8.",
-   "Count 8 dots, then 8 more.",
-   "Count on from 8: 9, 10, 11, 12, 13, 14, 15, 16.",
+   "Count 8 dots. Count on 8 more: 9, 10, 11, 12, 13, 14, 15, 16.",
    "So double 8 is 16."
   ],
   "why": "Double means the same again: 8 and 8 more.",

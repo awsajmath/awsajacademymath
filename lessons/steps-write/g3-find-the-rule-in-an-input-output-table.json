@@ -80,15 +80,16 @@
  "exit-0": {
   "goal": "We find: the rule and the output for 7.",
   "steps": [
-   "First pair: 1 goes in, 8 comes out. 1 + 7 = 8.",
-   "Check: 3 + 7 = 10. 5 + 7 = 12.",
-   "Use the rule on 7: 7 + 7 = 14.",
-   "So the rule is add 7, and 7 makes 14."
+   "First pair: 1 goes in, 8 comes out. 8 is more than 1.",
+   "Find how many more: count on from 1 to 8.",
+   "Check the other pairs: 3 and 10, 5 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is add 7: 1 + 7 = 8. 7 + 7 = 14."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
    "Go from In to Out.",
-   "1 + 7 = 8.",
+   "Check every pair.",
    "The rule is add 7."
   ],
   "answer": "The rule is add 7. The missing output is 14.",
@@ -97,18 +98,17 @@
  "exit-1": {
   "goal": "We find: the rule and the output for 4.",
   "steps": [
-   "First pair: 1 goes in, 10 comes out. Add 9?",
-   "Check add 9: 2 + 9 = 11, not 20. No.",
-   "Try × 10: 1 × 10 = 10, 2 × 10 = 20.",
-   "Check: 3 × 10 = 30.",
-   "Use the rule on 4: 4 × 10 = 40.",
-   "So the rule is multiply by 10, and 4 makes 40."
+   "First pair: 1 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 10?",
+   "Check the other pairs: 2 and 20, 3 and 30. The same rule must work for every pair.",
+   "Then use the same rule on 4.",
+   "So the rule is multiply by 10: 1 × 10 = 10. 4 × 10 = 40."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Add 9 works for 1 only.",
-   "Times 10 works for every pair.",
-   "4 × 10 = 40."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 10."
   ],
   "answer": "The rule is multiply by 10. The missing output is 40.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -116,15 +116,15 @@
  "ido-0": {
   "goal": "We find: the rule for the table.",
   "steps": [
-   "First pair: 2 goes in, 6 comes out. 2 + 4 = 6.",
-   "Check: 3 + 4 = 7. 4 + 4 = 8.",
-   "Check: 5 + 4 = 9.",
-   "So the rule is add 4."
+   "First pair: 2 goes in, 6 comes out. 6 is more than 2.",
+   "Find how many more: count on from 2 to 6.",
+   "Check the other pairs: 3 and 7, 4 and 8, 5 and 9. The same rule must work for every pair.",
+   "So the rule is add 4: 2 + 4 = 6, 3 + 4 = 7, 4 + 4 = 8, 5 + 4 = 9."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
    "Go from In to Out.",
-   "2 + 4 = 6.",
+   "Check every pair.",
    "The rule is add 4."
   ],
   "answer": "The rule is add 4 (2 + 4 = 6, 3 + 4 = 7, 4 + 4 = 8, 5 + 4 = 9)."
@@ -132,16 +132,16 @@
  "ido-1": {
   "goal": "We find: the rule that works for every pair.",
   "steps": [
-   "First pair: 1 goes in, 5 comes out. Add 4?",
-   "Check add 4: 2 + 4 = 6, not 10. No.",
-   "Try × 5: 1 × 5 = 5, 2 × 5 = 10.",
-   "Check: 3 × 5 = 15. 4 × 5 = 20.",
-   "So the rule is multiply by 5."
+   "First pair: 1 goes in, 5 comes out. Try add 4: 1 + 4 = 5.",
+   "Check add 4 on 2 and 10: 2 + 4 is not 10. Add 4 fails.",
+   "Try ×: 1 times what makes 5?",
+   "Check the other pairs: 2 and 10, 3 and 15, 4 and 20. The same rule must work for every pair.",
+   "So the rule is multiply by 5: 1 × 5 = 5."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Add 4 works for 1 only.",
-   "Check the next pair.",
+   "Go from In to Out.",
+   "Check every pair.",
    "The rule is multiply by 5."
   ],
   "answer": "The rule is multiply by 5. Add 4 works for 1 → 5 only."
@@ -149,83 +149,85 @@
  "ido-2": {
   "goal": "We find: the outputs for 15 and 20.",
   "steps": [
-   "The rule is subtract 3. Take 3 from each input.",
+   "The rule is subtract 3. Do it to each input.",
    "Check a pair we know: 10 − 3 = 7.",
-   "15 − 3 = 12.",
-   "20 − 3 = 17.",
-   "So the missing outputs are 12 and 17."
+   "Work out 15 − 3 and 20 − 3.",
+   "So 15 − 3 = 12 and 20 − 3 = 17. The missing outputs are 12 and 17."
   ],
-  "why": "The rule tells us what to do to each input.",
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
   "say": [
-   "The rule says subtract 3.",
-   "15 minus 3 is 12.",
-   "20 minus 3 is 17."
+   "The rule is subtract 3.",
+   "Do it to each input.",
+   "The missing outputs are 12 and 17."
   ],
   "answer": "The missing outputs are 12 and 17."
  },
  "wedo-0": {
   "goal": "We find: the rule and the output for 9.",
   "steps": [
-   "First pair: 3 goes in, 13 comes out. 3 + 10 = 13.",
-   "Check: 5 + 10 = 15. 7 + 10 = 17.",
-   "Use the rule on 9: 9 + 10 = 19.",
-   "So the rule is add 10, and 9 makes 19."
+   "First pair: 3 goes in, 13 comes out. 13 is more than 3.",
+   "Find how many more: count on from 3 to 13.",
+   "Check the other pairs: 5 and 15, 7 and 17. The same rule must work for every pair.",
+   "Then use the same rule on 9.",
+   "So the rule is add 10: 3 + 10 = 13. 9 + 10 = 19."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Each output is 10 more.",
-   "The rule is add 10.",
-   "9 + 10 = 19."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 10."
   ],
   "answer": "The rule is add 10. The missing output is 19."
  },
  "wedo-1": {
   "goal": "We find: the rule and the output for 6.",
   "steps": [
-   "First pair: 2 goes in, 6 comes out. Add 4?",
-   "Check add 4: 3 + 4 = 7, not 9. No.",
-   "Try × 3: 2 × 3 = 6, 3 × 3 = 9.",
-   "Check: 4 × 3 = 12.",
-   "Use the rule on 6: 6 × 3 = 18.",
-   "So the rule is multiply by 3, and 6 makes 18."
+   "First pair: 2 goes in, 6 comes out. Try add 4: 2 + 4 = 6.",
+   "Check add 4 on 3 and 9: 3 + 4 is not 9. Add 4 fails.",
+   "Try ×: 2 times what makes 6?",
+   "Check the other pairs: 3 and 9, 4 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 6.",
+   "So the rule is multiply by 3: 2 × 3 = 6. 6 × 3 = 18."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Add 4 fails at 3.",
-   "Times 3 works for every pair.",
-   "6 × 3 = 18."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 3."
   ],
   "answer": "The rule is multiply by 3. The missing output is 18."
  },
  "wedo-3": {
   "goal": "We find: the chairs for 3 tables and 4 tables.",
   "steps": [
-   "1 table has 4 chairs: 1 × 4 = 4.",
-   "Check: 2 × 4 = 8. The rule is multiply by 4.",
-   "3 × 4 = 12.",
-   "4 × 4 = 16.",
-   "So 3 tables have 12 chairs, and 4 tables have 16 chairs."
+   "1 table has 4 chairs.",
+   "First pair: 1 goes in, 4 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 4?",
+   "Check the other pairs: 2 and 8. The same rule must work for every pair.",
+   "Then use the same rule on 3 and 4.",
+   "So the rule is multiply by 4. 3 × 4 = 12 chairs. 4 × 4 = 16 chairs."
   ],
-  "why": "Each table brings 4 chairs, so chairs = tables × 4.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Each table has 4 chairs.",
-   "3 tables have 12 chairs.",
-   "4 tables have 16 chairs."
+   "1 table has 4 chairs.",
+   "Check every pair.",
+   "The rule is multiply by 4."
   ],
   "answer": "The missing numbers are 12 and 16 (multiply by 4)."
  },
  "youdo-0": {
   "goal": "We find: the rule and the output for 4.",
   "steps": [
-   "First pair: 1 goes in, 3 comes out. 1 + 2 = 3.",
-   "Check: 2 + 2 = 4. 3 + 2 = 5.",
-   "Use the rule on 4: 4 + 2 = 6.",
-   "So the rule is add 2, and 4 makes 6."
+   "First pair: 1 goes in, 3 comes out. 3 is more than 1.",
+   "Find how many more: count on from 1 to 3.",
+   "Check the other pairs: 2 and 4, 3 and 5. The same rule must work for every pair.",
+   "Then use the same rule on 4.",
+   "So the rule is add 2: 1 + 2 = 3. 4 + 2 = 6."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
    "Go from In to Out.",
-   "1 + 2 = 3.",
+   "Check every pair.",
    "The rule is add 2."
   ],
   "answer": "The rule is add 2. The missing output is 6."
@@ -233,168 +235,168 @@
  "youdo-1": {
   "goal": "We find: the outputs for 6 and 8.",
   "steps": [
-   "The rule is add 5. Add 5 to each input.",
+   "The rule is add 5. Do it to each input.",
    "Check a pair we know: 2 + 5 = 7.",
-   "6 + 5 = 11.",
-   "8 + 5 = 13.",
-   "So the missing outputs are 11 and 13."
+   "Work out 6 + 5 and 8 + 5.",
+   "So 6 + 5 = 11 and 8 + 5 = 13. The missing outputs are 11 and 13."
   ],
-  "why": "The rule tells us what to do to each input.",
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
   "say": [
-   "The rule says add 5.",
-   "6 plus 5 is 11.",
-   "8 plus 5 is 13."
+   "The rule is add 5.",
+   "Do it to each input.",
+   "The missing outputs are 11 and 13."
   ],
   "answer": "The missing outputs are 11 and 13."
  },
  "youdo-10": {
   "goal": "We find: the rule and the output for 7.",
   "steps": [
-   "First pair: 3 goes in, 6 comes out. Add 3?",
-   "Check add 3: 4 + 3 = 7, not 8. No.",
-   "Try × 2: 3 × 2 = 6, 4 × 2 = 8.",
-   "Check: 5 × 2 = 10.",
-   "Use the rule on 7: 7 × 2 = 14.",
-   "So the rule is multiply by 2, and 7 makes 14."
+   "First pair: 3 goes in, 6 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 3 times what makes 6?",
+   "Check the other pairs: 4 and 8, 5 and 10. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is multiply by 2: 3 × 2 = 6. 7 × 2 = 14."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Add 3 fails at 4.",
-   "Times 2 works for every pair.",
-   "7 × 2 = 14."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 2."
   ],
   "answer": "The rule is multiply by 2. The missing output is 14."
  },
  "youdo-11": {
-  "goal": "We find: the inputs that make 12 and 19.",
+  "goal": "We find: the inputs for 12 and 19.",
   "steps": [
-   "The rule is add 8. Check: 2 + 8 = 10.",
-   "To go back, do the opposite of + 8: − 8.",
-   "12 − 8 = 4. Check: 4 + 8 = 12.",
-   "19 − 8 = 11. Check: 11 + 8 = 19.",
-   "So the missing inputs are 4 and 11."
+   "The rule is add 8. Do it to each input.",
+   "Check a pair we know: 2 + 8 = 10.",
+   "To find an input, go back from the output. Do − 8 to 12 and 19.",
+   "So 12 − 8 = 4 and 19 − 8 = 11. The missing inputs are 4 and 11."
   ],
-  "why": "The output is 8 more than the input, so we take 8 away to go back.",
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
   "say": [
-   "The input comes before the rule.",
-   "Go back: take 8 away.",
-   "4 and 11."
+   "The rule is add 8.",
+   "Do it to each input.",
+   "The missing inputs are 4 and 11."
   ],
   "answer": "The missing inputs are 4 and 11."
  },
  "youdo-12": {
   "goal": "We find: the eggs in 4 boxes and 5 boxes, and the rule.",
   "steps": [
-   "1 box has 6 eggs: 1 × 6 = 6.",
-   "Check: 2 × 6 = 12. The rule is multiply by 6.",
-   "4 × 6 = 24.",
-   "5 × 6 = 30.",
-   "So 4 boxes have 24 eggs, 5 boxes have 30. Rule: multiply by 6."
+   "1 box has 6 eggs.",
+   "First pair: 1 goes in, 6 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 6?",
+   "Check the other pairs: 2 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 4 and 5.",
+   "So the rule is multiply by 6. 4 × 6 = 24 eggs. 5 × 6 = 30 eggs."
   ],
-  "why": "Each box has 6 eggs, so eggs = boxes × 6.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Each box has 6 eggs.",
-   "4 boxes have 24 eggs.",
-   "5 boxes have 30 eggs."
+   "1 box has 6 eggs.",
+   "Check every pair.",
+   "The rule is multiply by 6."
   ],
   "answer": "The missing numbers are 24 and 30. The rule is multiply by 6."
  },
  "youdo-2": {
   "goal": "We find: the rule and the output for 7.",
   "steps": [
-   "First pair: 10 goes in, 8 comes out. 10 − 2 = 8.",
-   "Check: 9 − 2 = 7. 8 − 2 = 6.",
-   "Use the rule on 7: 7 − 2 = 5.",
-   "So the rule is subtract 2, and 7 makes 5."
+   "First pair: 10 goes in, 8 comes out. 8 is less than 10.",
+   "Find how many less: count back from 10 to 8.",
+   "Check the other pairs: 9 and 7, 8 and 6. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is subtract 2: 10 − 2 = 8. 7 − 2 = 5."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The output is smaller.",
-   "The rule is subtract 2.",
-   "7 − 2 = 5."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is subtract 2."
   ],
   "answer": "The rule is subtract 2. The missing output is 5."
  },
  "youdo-3": {
   "goal": "We find: the rule and the output for 5.",
   "steps": [
-   "First pair: 2 goes in, 10 comes out. Add 8?",
-   "Check add 8: 3 + 8 = 11, not 15. No.",
-   "Try × 5: 2 × 5 = 10, 3 × 5 = 15.",
-   "Check: 4 × 5 = 20.",
-   "Use the rule on 5: 5 × 5 = 25.",
-   "So the rule is multiply by 5, and 5 makes 25."
+   "First pair: 2 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 2 times what makes 10?",
+   "Check the other pairs: 3 and 15, 4 and 20. The same rule must work for every pair.",
+   "Then use the same rule on 5.",
+   "So the rule is multiply by 5: 2 × 5 = 10. 5 × 5 = 25."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Add 8 fails at 3.",
-   "Times 5 works for every pair.",
-   "5 × 5 = 25."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 5."
   ],
   "answer": "The rule is multiply by 5. The missing output is 25."
  },
  "youdo-4": {
   "goal": "We find: the rule and the output for 12.",
   "steps": [
-   "First pair: 6 goes in, 3 comes out. 6 ÷ 2 = 3.",
-   "Check: 8 ÷ 2 = 4. 10 ÷ 2 = 5.",
-   "Use the rule on 12: 12 ÷ 2 = 6.",
-   "So the rule is divide by 2, and 12 makes 6."
+   "First pair: 6 goes in, 3 comes out.",
+   "Taking away the same number does not fit every pair. Try ÷: 6 divided by what makes 3?",
+   "Check the other pairs: 8 and 4, 10 and 5. The same rule must work for every pair.",
+   "Then use the same rule on 12.",
+   "So the rule is divide by 2: 6 ÷ 2 = 3. 12 ÷ 2 = 6."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The output is half.",
-   "The rule is divide by 2.",
-   "12 ÷ 2 = 6."
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is divide by 2."
   ],
   "answer": "The rule is divide by 2. The missing output is 6."
  },
  "youdo-5": {
-  "goal": "We find: the inputs that make 13 and 20.",
+  "goal": "We find: the inputs for 13 and 20.",
   "steps": [
-   "The rule is add 6. Check: 4 + 6 = 10.",
-   "To go back, do the opposite of + 6: − 6.",
-   "13 − 6 = 7. Check: 7 + 6 = 13.",
-   "20 − 6 = 14. Check: 14 + 6 = 20.",
-   "So the missing inputs are 7 and 14."
+   "The rule is add 6. Do it to each input.",
+   "Check a pair we know: 4 + 6 = 10.",
+   "To find an input, go back from the output. Do − 6 to 13 and 20.",
+   "So 13 − 6 = 7 and 20 − 6 = 14. The missing inputs are 7 and 14."
   ],
-  "why": "The output is 6 more than the input, so we take 6 away to go back.",
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
   "say": [
-   "The input comes before the rule.",
-   "Go back: take 6 away.",
-   "7 and 14."
+   "The rule is add 6.",
+   "Do it to each input.",
+   "The missing inputs are 7 and 14."
   ],
   "answer": "The missing inputs are 7 and 14."
  },
  "youdo-7": {
   "goal": "We find: the cost of 4 books and 5 books, and the rule.",
   "steps": [
-   "1 book costs QR 3: 1 × 3 = 3.",
-   "Check: 2 × 3 = 6. The rule is multiply by 3.",
-   "4 × 3 = 12, so 4 books cost QR 12.",
-   "5 × 3 = 15, so 5 books cost QR 15.",
-   "So the missing costs are QR 12 and QR 15. Rule: multiply by 3."
+   "1 book costs QR 3.",
+   "First pair: 1 goes in, 3 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 3?",
+   "Check the other pairs: 2 and 6. The same rule must work for every pair.",
+   "Then use the same rule on 4 and 5.",
+   "So the rule is multiply by 3. 4 books cost QR 12. 5 books cost QR 15."
   ],
-  "why": "Each book costs QR 3, so the cost is books × 3.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "Each book costs QR 3.",
-   "4 books cost QR 12.",
-   "5 books cost QR 15."
+   "1 book costs QR 3.",
+   "Check every pair.",
+   "The rule is multiply by 3."
   ],
   "answer": "The missing costs are QR 12 and QR 15. The rule is multiply by 3."
  },
  "youdo-8": {
   "goal": "We find: the rule and the output for 5.",
   "steps": [
-   "First pair: 2 goes in, 5 comes out. 2 + 3 = 5.",
-   "Check: 3 + 3 = 6. 4 + 3 = 7.",
-   "Use the rule on 5: 5 + 3 = 8.",
-   "So the rule is add 3, and 5 makes 8."
+   "First pair: 2 goes in, 5 comes out. 5 is more than 2.",
+   "Find how many more: count on from 2 to 5.",
+   "Check the other pairs: 3 and 6, 4 and 7. The same rule must work for every pair.",
+   "Then use the same rule on 5.",
+   "So the rule is add 3: 2 + 3 = 5. 5 + 3 = 8."
   ],
-  "why": "A rule must make the same change for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
    "Go from In to Out.",
-   "2 + 3 = 5.",
+   "Check every pair.",
    "The rule is add 3."
   ],
   "answer": "The rule is add 3. The missing output is 8."
@@ -402,17 +404,16 @@
  "youdo-9": {
   "goal": "We find: the outputs for 12 and 15.",
   "steps": [
-   "The rule is subtract 4. Take 4 from each input.",
+   "The rule is subtract 4. Do it to each input.",
    "Check a pair we know: 9 − 4 = 5.",
-   "12 − 4 = 8.",
-   "15 − 4 = 11.",
-   "So the missing outputs are 8 and 11."
+   "Work out 12 − 4 and 15 − 4.",
+   "So 12 − 4 = 8 and 15 − 4 = 11. The missing outputs are 8 and 11."
   ],
-  "why": "The rule tells us what to do to each input.",
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
   "say": [
-   "The rule says subtract 4.",
-   "12 take away 4 is 8.",
-   "15 take away 4 is 11."
+   "The rule is subtract 4.",
+   "Do it to each input.",
+   "The missing outputs are 8 and 11."
   ],
   "answer": "The missing outputs are 8 and 11."
  }

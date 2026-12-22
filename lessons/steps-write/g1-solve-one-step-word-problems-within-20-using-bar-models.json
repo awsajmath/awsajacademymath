@@ -339,10 +339,10 @@
   "goal": "We find: 2 + 3 + 5.",
   "steps": [
    "Add 2 + 3 first: 2 + 3 = 5.",
-   "Start at 5. Count on 5: 6, 7, 8, 9, 10.",
-   "So 2 + 3 + 5 = 10."
+   "Start at 5. Count on 5. Say each number.",
+   "So 6, 7, 8, 9, 10. 2 + 3 + 5 = 10."
   ],
-  "why": "We can add in any order. 2 and 3 make 5, and 5 and 5 make 10.",
+  "why": "We can add in any order. 2 and 3 make 5. Then we count on 5 more.",
   "say": [
    "2 + 3 = 5.",
    "Then count on 5.",

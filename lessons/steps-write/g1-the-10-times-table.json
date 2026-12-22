@@ -233,7 +233,7 @@
   "goal": "We find: double 7.",
   "steps": [
    "Double 7 is 7 + 7.",
-   "Count 7 dots, then 7 more: 14.",
+   "Count 7 dots. Count on 7 more: 8, 9, 10, 11, 12, 13, 14.",
    "So double 7 is 14."
   ],
   "why": "Double means the same number again: 7 and 7 more.",

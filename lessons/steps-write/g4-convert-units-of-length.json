@@ -344,17 +344,17 @@
  "warm-3": {
   "goal": "We find: 508 + 294.",
   "steps": [
-   "Write 508 and 294 in a chart, ones under ones.",
-   "Ones: 8 + 4 = 12. Write 2, exchange 10 ones for 1 ten.",
-   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0, exchange 1 hundred.",
-   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "Write 508 and 294 in columns, ones under ones.",
+   "Ones: 8 + 4 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8. Write 8.",
    "So 508 + 294 = 802."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "508 + 294 = 802."
   ],
   "answer": "508 + 294 = 802."

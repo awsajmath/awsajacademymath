@@ -47,16 +47,17 @@
   "goal": "We find: 4,250 + 1,875.",
   "steps": [
    "Write 4,250 and 1,875 in columns, ones under ones.",
-   "Ones: 0 + 5 = 5.",
-   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. Write 2.",
-   "Hundreds: 2 + 8 + 1 = 11. Exchange 10 hundreds for 1 thousand.",
-   "So thousands: 4 + 1 + the exchanged 1 = 6. 4,250 + 1,875 = 6,125."
+   "Ones: 0 + 5 = 5. Write 5.",
+   "Tens: 5 + 7 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 2 + 8 + the exchanged 1 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 1 + the exchanged 1 = 6. Write 6.",
+   "So 4,250 + 1,875 = 6,125."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,250 + 1,875 = 6,125."
   ],
   "answer": "4,250 + 1,875 = 6,125."
@@ -65,11 +66,11 @@
   "goal": "We find: 7 + 3 + 5.",
   "steps": [
    "Find 2 numbers that make 10: 7 and 3.",
-   "7 + 3 = 10.",
-   "Add the 5 to 10: 10 + 5 = 15.",
-   "So 7 + 3 + 5 = 15."
+   "7 + 3 = 10. Draw them as one full ten.",
+   "Add the 5 to 10.",
+   "So 10 + 5 = 15. 7 + 3 + 5 = 15."
   ],
-  "why": "We can add in any order, so we make 10 first. Then 10 and 5 is 15.",
+  "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
   "say": [
    "7 and 3 make 10.",
    "Then add 5.",

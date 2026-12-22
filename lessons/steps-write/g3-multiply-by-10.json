@@ -361,17 +361,17 @@
  "warm-1": {
   "goal": "We find: 472 + 156.",
   "steps": [
-   "Write 472 and 156 in a chart, ones under ones.",
-   "Ones: 2 + 6 = 8.",
-   "Tens: 7 + 5 = 12. Write 2, exchange 10 tens for 1 hundred.",
-   "Hundreds: 4 + 1 + the exchanged 1 = 6.",
+   "Write 472 and 156 in columns, ones under ones.",
+   "Ones: 2 + 6 = 8. Write 8.",
+   "Tens: 7 + 5 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 1 + the exchanged 1 = 6. Write 6.",
    "So 472 + 156 = 628."
   ],
-  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 tens make 1 hundred.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "472 + 156 = 628."
   ],
   "answer": "472 + 156 = 628."

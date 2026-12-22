@@ -95,17 +95,17 @@
   "answer": "3 rectangles and 2 triangles."
  },
  "warm-2": {
-  "goal": "We find: the next number after 19.",
+  "goal": "We find: the next number after 7, 11, 15, 19.",
   "steps": [
-   "The rule is add 4. Each number is 4 more.",
-   "Check: 7 + 4 = 11. 11 + 4 = 15.",
-   "Add 4 to 19: 19 + 4 = 23.",
-   "So the next number is 23."
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 19.",
+   "So 19 + 4 = 23."
   ],
-  "why": "The pattern makes the same jump of 4 every time.",
+  "why": "The rule says add 4 each time.",
   "say": [
    "The rule is add 4.",
-   "19 + 4 = 23."
+   "Add 4 each time.",
+   "The next number is 23."
   ],
   "answer": "The next number is 23."
  },

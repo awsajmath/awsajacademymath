@@ -94,16 +94,13 @@
   "goal": "We find: 6.2 − 2.5.",
   "steps": [
    "Write 6.2 over 2.5. Line up the decimal points.",
-   "Tenths: 2 is less than 5.",
-   "Exchange 1 one for 10 tenths: 5 ones and 12 tenths.",
-   "Tenths: 12 − 5 = 7. Ones: 5 − 2 = 3.",
+   "Take away in each column, from the tenths. Exchange when you need to.",
    "So 6.2 − 2.5 = 3.7."
   ],
-  "why": "Exchanging 1 one for 10 tenths gives enough tenths, and the number keeps its value.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
    "Points under points.",
-   "2 tenths is too few.",
-   "Exchange 1 one.",
+   "Not enough here: I exchange.",
    "6.2 − 2.5 = 3.7."
   ],
   "answer": "6.2 − 2.5 = 3.7."

@@ -357,7 +357,7 @@
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 is 3 + 3.",
-   "Count 3 dots, then 3 more: 6.",
+   "Count 3 dots. Count on 3 more: 4, 5, 6.",
    "So double 3 is 6."
   ],
   "why": "Double means the same number again: 3 and 3 more.",

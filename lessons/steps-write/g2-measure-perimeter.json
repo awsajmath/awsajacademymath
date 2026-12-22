@@ -204,8 +204,9 @@
   "goal": "We decide: is 63 odd or even.",
   "steps": [
    "Look at the ones digit of 63: 3.",
-   "Put 3 dots in pairs: 1 pair, 1 left over.",
-   "So 3 is odd. 63 is odd."
+   "The tens are always in pairs.",
+   "Put 3 dots in pairs. 1 dot is left over.",
+   "So 63 is odd."
   ],
   "why": "The tens are always in pairs, so the ones digit tells odd or even.",
   "say": [
