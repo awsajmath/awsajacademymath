@@ -21,6 +21,8 @@ background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-
 .bd-top > .pfb2{height:40px;flex-shrink:0}
 #stPanel .pfb2{padding:0;margin:0}#stPanel .pfb2 span{display:none}   /* a narrow header: the bubble alone, its tip says what it is */
 #fbm{z-index:99990}
+.ps-layer .pfb2{color:#1565C0;border-color:#1565C0;background:#fff;opacity:1;min-height:44px}
+.fe-x + .pfb2,.pfb2 + .fe-x{margin-left:6px}
 @media print{.pfb2{display:none!important}}`;
   document.head.appendChild(css);
 
@@ -34,7 +36,11 @@ background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-
     ['#coachPlan .cp-h', 'append', 'Lesson timer plan'],
     ['.sh-h > [data-x]', 'before', 'Settings'],
     ['.shh > .sx', 'before', 'Short lesson'],
-    ['.np-top > .np-x', 'before', 'No writing access']
+    ['.np-top > .np-x', 'before', 'No writing access'],
+    // Tim, 22 Dec: "every card, surface and tool": the Steps window (See it / Write it / Know it) and the End of lesson card.
+    // The Steps button is put here, not in probsteps.js, so the Steps code itself is not touched.
+    ['.ps-layer .ps-over', 'before', 'Steps'],
+    ['.fe-x[data-fe="close"]', 'before', 'End of lesson']
   ];
   function mk(part) {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'pfb2'; b.dataset.part = part;
@@ -53,6 +59,18 @@ background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-
       });
     }
   }
+  /* the Steps window: which stage and step is showing, and its problem, so the note says exactly where */
+  const STAGE = { make: 'Make it', see: 'See it', write: 'Write it', know: 'Know it' };
+  function stepsCtx(b) {
+    const S = window.AwsajSteps, st = S && S.state ? S.state() : {}, lay = b.closest('.ps-layer');
+    // the words the teacher sees: the stage and the window's own "Step 1 of 6"
+    const seen = lay ? (lay.textContent.match(/Step \d+ of \d+/) || [''])[0] : '';
+    const where = st.open ? (STAGE[st.stage] || 'Write it') + (seen ? ', ' + seen.replace(/^Step/, 'step') : '') : '';
+    const lab = lay && lay.querySelector('.ps-head .ps-t small'), q = lay && lay.querySelector('.ps-q');
+    const problem = st.problem ? { key: st.problem, label: (lab && lab.textContent.trim()) || 'This problem',
+      text: q ? q.textContent.replace(/\s+/g, ' ').trim().slice(0, 240) : '' } : undefined;
+    return { part: 'Steps' + (where ? ' · ' + where : ''), problem };
+  }
   let t = 0;
   new MutationObserver(() => { if (!t) t = requestAnimationFrame(() => { t = 0; place(); }); }).observe(document.body, { childList: true, subtree: true });
   place();
@@ -60,6 +78,8 @@ background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('.pfb2'); if (!b) return;
     e.preventDefault(); e.stopPropagation();
-    const P = window.AwsajPlayer; if (P && P.feedback) P.feedback({ part: b.dataset.part });
+    const P = window.AwsajPlayer; if (!P || !P.feedback) return;
+    if (b.dataset.part === 'Steps') return P.feedback(stepsCtx(b));
+    P.feedback({ part: b.dataset.part });
   }, true);
 })();
