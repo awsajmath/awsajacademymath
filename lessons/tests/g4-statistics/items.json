@@ -1405,13 +1405,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -1491,9 +1498,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

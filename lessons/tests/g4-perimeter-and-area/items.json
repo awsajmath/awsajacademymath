@@ -236,7 +236,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -311,8 +313,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -349,12 +351,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -387,13 +390,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -519,7 +523,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -557,11 +563,13 @@
        "prompt": "Find the area. Whole − cut-out.",
        "form_prompt": "Find the area. Whole − cut-out. ___ m²",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "70 − 12 = 58",
+       "answer": "58",
        "accept": [
-        "70 − 12 = 58"
+        "58",
+        "70 − 12 = 58",
+        "70 - 12 = 58"
        ],
        "paper_answer": "70 − 12 = 58 m²",
        "answer_full": "70 − 12 = 58 m²",
@@ -593,13 +601,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -669,13 +680,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -930,7 +942,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -966,8 +980,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1004,12 +1018,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -1042,13 +1057,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -1174,7 +1190,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -1210,13 +1228,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -1286,13 +1307,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -1540,8 +1562,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1585,7 +1607,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -1621,12 +1645,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -1659,13 +1684,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -1784,13 +1810,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -1829,7 +1858,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -1903,13 +1934,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -2454,7 +2486,7 @@
     "review": false,
     "ccss_label": "2.MD.B.5",
     "prompt": "Complete the column addition. The lengths are in cm.",
-    "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
     "form": "rephrased",
     "kind": "number",
     "choices": [],

@@ -120,12 +120,22 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. Which square is the triangle in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
@@ -168,13 +178,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -264,12 +274,22 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a dot in the 4th square"
        ],
        "paper_answer": "a dot in the 4th square",
@@ -360,13 +380,13 @@
         "K.G.A.1"
        ],
        "prompt": "Color the top cube red. Color the bottom cube blue.",
-       "form_prompt": "Color the top cube red. Color the bottom cube blue. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the top cube red. Color the bottom cube blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "top cube red, bottom cube blue",
        "answer_full": "top cube red, bottom cube blue",
@@ -623,16 +643,16 @@
         "K.G.A.3"
        ],
        "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: rectangle or triangle. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "rectangle",
-        "triangle"
-       ],
-       "answer": "3 sides",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; triangle",
        "accept": [
-        "3 sides"
+        "3; triangle",
+        "3; Triangle",
+        "3, triangle",
+        "3, Triangle"
        ],
        "paper_answer": "3 sides",
        "answer_full": "3 sides · triangle",
@@ -675,16 +695,16 @@
         "K.G.A.3"
        ],
        "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: triangle or square. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "square"
-       ],
-       "answer": "4 sides",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; square",
        "accept": [
-        "4 sides"
+        "4; square",
+        "4; Square",
+        "4, square",
+        "4, Square"
        ],
        "paper_answer": "4 sides",
        "answer_full": "4 sides · square",
@@ -825,13 +845,13 @@
         "K.G.B.6"
        ],
        "prompt": "Draw 1 line. Make 2 rectangles.",
-       "form_prompt": "Draw 1 line. Make 2 rectangles. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Make 2 rectangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "a line across the middle",
        "answer_full": "a line across the middle (or down the middle)",

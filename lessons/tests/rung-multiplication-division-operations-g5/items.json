@@ -318,15 +318,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -360,15 +360,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -402,14 +402,14 @@
        "review": true,
        "ccss_label": "Review · 4.NBT.B.5",
        "prompt": "Find 63 × 99. Use 63 × 100, then adjust.",
-       "form_prompt": "Find 63 × 99. Use 63 × 100, then adjust. 63 × 100 = (a) ___ (b) ___ − 63 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find 63 × 99. Use 63 × 100, then adjust. 63 × 99 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6,237",
+       "answer": "6237",
        "accept": [
-        "6,237",
-        "6237"
+        "6237",
+        "6,237"
        ],
        "paper_answer": "6,237",
        "answer_full": "6,300; 6,237",
@@ -826,15 +826,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 2,413 × 23. Complete the column method.",
-       "form_prompt": "Find 2,413 × 23. Complete the column method.",
+       "form_prompt": "Find 2,413 × 23. Complete the column method on paper. 2,413 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7,239; 48,260; 55,499",
+       "answer": "55499",
        "accept": [
-        "7,239; 48,260; 55,499",
-        "7239; 48260; 55499",
-        "7,239, 48,260, 55,499"
+        "55499",
+        "55,499",
+        "7239; 48260; 55499"
        ],
        "paper_answer": "7,239; 48,260; 55,499",
        "answer_full": "7,239; 48,260; 55,499",
@@ -909,14 +909,14 @@
        "review": true,
        "ccss_label": "Review · 4.NBT.B.5",
        "prompt": "Find 83 × 99. Use 83 × 100, then adjust.",
-       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 99 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8,217",
+       "answer": "8217",
        "accept": [
-        "8,217",
-        "8217"
+        "8217",
+        "8,217"
        ],
        "paper_answer": "8,217",
        "answer_full": "8,300; 8,217",
@@ -1154,17 +1154,16 @@
        "review": true,
        "ccss_label": "Review · 4.NBT.B.6",
        "prompt": "Use a part-whole model: 952 ÷ 7.",
-       "form_prompt": "Use a part-whole model: 952 ÷ 7. (a) ___ ÷ 7 = (b) ___ (c) ___ ÷ 7 = (d) ___ 952 ÷ 7 = (e) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Use a part-whole model on paper: 952 ÷ 7. 952 ÷ 7 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "700; 100; 252; 36; 136",
+       "answer": "136",
        "accept": [
-        "700; 100; 252; 36; 136",
-        "700, 100, 252, 36, 136"
+        "136"
        ],
-       "paper_answer": "136",
-       "answer_full": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 136",
+       "paper_answer": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
+       "answer_full": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
        "points": 1,
        "help": "Say: \"Use a part-whole model: 952 ÷ 7.\" Point to the picture. Read the answer line: \"blank ÷ 7 = blank blank ÷ 7 = blank 952 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use a part-whole model: 952 ÷ 7.\" Point to the picture. Read the answer line: \"blank ÷ 7 = blank blank ÷ 7 = blank 952 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
@@ -1420,14 +1419,14 @@
        "review": true,
        "ccss_label": "Review · 4.NBT.B.5",
        "prompt": "Find 73 × 99. Use 73 × 100, then adjust.",
-       "form_prompt": "Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find 73 × 99. Use 73 × 100, then adjust. 73 × 99 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7,227",
+       "answer": "7227",
        "accept": [
-        "7,227",
-        "7227"
+        "7227",
+        "7,227"
        ],
        "paper_answer": "7,227",
        "answer_full": "7,300; 7,227",
@@ -1675,11 +1674,11 @@
         "c) 4,800 ÷ 60 = 8",
         "d) 90 ÷ 5 = 18"
        ],
-       "answer": "a), b) and d)",
+       "answer": "a) 500 ÷ 200 = 2.5; b) 1,200 ÷ 300 = 4; d) 90 ÷ 5 = 18",
        "accept": [
-        "a), b) and d)",
-        "a",
-        ", b) and d)"
+        "a) 500 ÷ 200 = 2.5",
+        "b) 1,200 ÷ 300 = 4",
+        "d) 90 ÷ 5 = 18"
        ],
        "paper_answer": "a), b) and d)",
        "answer_full": "a), b) and d). 4,800 ÷ 60 = 80.",
@@ -1702,7 +1701,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g5-solve-problems-with-division"
+       "step": "g5-solve-problems-with-division",
+       "multi": true
       },
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-postb-10",

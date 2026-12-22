@@ -338,11 +338,11 @@
         "c) 7 + 5",
         "d) 6 + 7"
        ],
-       "answer": "a), b) and d)",
+       "answer": "a) 9 + 4; b) 8 + 5; d) 6 + 7",
        "accept": [
-        "a), b) and d)",
-        "a",
-        ", b) and d)"
+        "a) 9 + 4",
+        "b) 8 + 5",
+        "d) 6 + 7"
        ],
        "paper_answer": "a), b) and d)",
        "answer_full": "a), b) and d). 7 + 5 = 12.",
@@ -370,7 +370,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -1263,13 +1264,14 @@
         "1.NBT.C.6"
        ],
        "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "30; 45",
        "accept": [
-        "90 − 60 = 30"
+        "30; 45",
+        "30, 45"
        ],
        "paper_answer": "90 − 60 = 30",
        "answer_full": "90 − 60 = 30 · 75 − 30 = 45",

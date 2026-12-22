@@ -312,7 +312,9 @@
        "answer": "9; 1",
        "accept": [
         "9; 1",
-        "9, 1"
+        "1; 9",
+        "9, 1",
+        "1, 9"
        ],
        "paper_answer": "9 + 1 = 10",
        "answer_full": "9 + 1 = 10",
@@ -353,7 +355,9 @@
        "answer": "0; 10",
        "accept": [
         "0; 10",
-        "0, 10"
+        "10; 0",
+        "0, 10",
+        "10, 0"
        ],
        "paper_answer": "0 + 10 = 10",
        "answer_full": "0 + 10 = 10",
@@ -391,10 +395,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 coins. 2; 3; 5",
+       "answer": "2; 3; 5",
        "accept": [
-        "5 coins. 2; 3; 5",
-        "5 coins. 2, 3, 5"
+        "2; 3; 5",
+        "2, 3, 5",
+        "3; 2; 5",
+        "3, 2, 5",
+        "2 + 3 = 5",
+        "3 + 2 = 5"
        ],
        "paper_answer": "5",
        "answer_full": "5 coins. 2 + 3 = 5",
@@ -436,10 +444,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8 coins. 2; 6; 8",
+       "answer": "2; 6; 8",
        "accept": [
-        "8 coins. 2; 6; 8",
-        "8 coins. 2, 6, 8"
+        "2; 6; 8",
+        "2, 6, 8",
+        "6; 2; 8",
+        "6, 2, 8",
+        "2 + 6 = 8",
+        "6 + 2 = 8"
        ],
        "paper_answer": "8",
        "answer_full": "8 coins. 2 + 6 = 8",
@@ -818,10 +830,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 coins. 3; 4; 7",
+       "answer": "3; 4; 7",
        "accept": [
-        "7 coins. 3; 4; 7",
-        "7 coins. 3, 4, 7"
+        "3; 4; 7",
+        "3, 4, 7",
+        "4; 3; 7",
+        "4, 3, 7",
+        "3 + 4 = 7",
+        "4 + 3 = 7"
        ],
        "paper_answer": "7",
        "answer_full": "7 coins. 3 + 4 = 7",
@@ -863,10 +879,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 coins. 2; 7; 9",
+       "answer": "2; 7; 9",
        "accept": [
-        "9 coins. 2; 7; 9",
-        "9 coins. 2, 7, 9"
+        "2; 7; 9",
+        "2, 7, 9",
+        "7; 2; 9",
+        "7, 2, 9",
+        "2 + 7 = 9",
+        "7 + 2 = 9"
        ],
        "paper_answer": "9",
        "answer_full": "9 coins. 2 + 7 = 9",
@@ -1167,7 +1187,9 @@
        "answer": "9; 1",
        "accept": [
         "9; 1",
-        "9, 1"
+        "1; 9",
+        "9, 1",
+        "1, 9"
        ],
        "paper_answer": "9 + 1 = 10",
        "answer_full": "9 + 1 = 10",
@@ -1208,7 +1230,9 @@
        "answer": "0; 10",
        "accept": [
         "0; 10",
-        "0, 10"
+        "10; 0",
+        "0, 10",
+        "10, 0"
        ],
        "paper_answer": "0 + 10 = 10",
        "answer_full": "0 + 10 = 10",
@@ -1246,10 +1270,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 coins. 3; 6; 9",
+       "answer": "3; 6; 9",
        "accept": [
-        "9 coins. 3; 6; 9",
-        "9 coins. 3, 6, 9"
+        "3; 6; 9",
+        "3, 6, 9",
+        "6; 3; 9",
+        "6, 3, 9",
+        "3 + 6 = 9",
+        "6 + 3 = 9"
        ],
        "paper_answer": "9",
        "answer_full": "9 coins. 3 + 6 = 9",
@@ -1290,10 +1318,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 coins. 2; 4; 6",
+       "answer": "2; 4; 6",
        "accept": [
-        "6 coins. 2; 4; 6",
-        "6 coins. 2, 4, 6"
+        "2; 4; 6",
+        "2, 4, 6",
+        "4; 2; 6",
+        "4, 2, 6",
+        "2 + 4 = 6",
+        "4 + 2 = 6"
        ],
        "paper_answer": "6",
        "answer_full": "6 coins. 2 + 4 = 6",

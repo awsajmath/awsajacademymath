@@ -172,15 +172,15 @@
         "5.NBT.B.5"
        ],
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -222,15 +222,15 @@
         "5.NBT.B.5"
        ],
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -325,9 +325,9 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 86 × 5. Multiply by 10, then halve.",
-       "form_prompt": "Find 86 × 5. Multiply by 10, then halve. 86 × 10 = (a) ___ (b) ___ ÷ 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find 86 × 5. Multiply by 10, then halve. 86 × 5 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
        "answer": "430",
        "accept": [
@@ -516,13 +516,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 637 ÷ 5 = ___ If there is a remainder, type it like this: 12 r 3.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "127 r 2",
        "accept": [
-        "127 r 2"
+        "127 r 2",
+        "127 r2",
+        "127r2",
+        "127 R 2",
+        "127 R2",
+        "127 remainder 2",
+        "127 2/5",
+        "127.4"
        ],
        "paper_answer": "127 r 2",
        "answer_full": "127 r 2",
@@ -877,13 +884,19 @@
         "5.NBT.B.6"
        ],
        "prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
-       "form_prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
+       "form_prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340. 2,924 ÷ 68 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "43 r 0",
+       "answer": "43",
        "accept": [
-        "43 r 0"
+        "43",
+        "43 r 0",
+        "43 r0",
+        "43r0",
+        "43 R 0",
+        "43 R0",
+        "43 remainder 0"
        ],
        "paper_answer": "43 r 0",
        "answer_full": "43 r 0 (it divides exactly)",
@@ -1023,15 +1036,14 @@
         "5.NBT.A.2"
        ],
        "prompt": "Complete the chain. Then work out 6.088 × 1,000.",
-       "form_prompt": "Complete the chain. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
+       "form_prompt": "Complete the chain on paper: 6.088, then × 10, × 10, × 10. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
+       "answer": "6088",
        "accept": [
-        "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
-        "60.88; 608.8; 6088; 6.088; 1000; 6088; 10; 10; 10; 1000",
-        "60.88, 608.8, 6,088, 6.088, 1,000, 6,088, 10, 10, 10, 1,000"
+        "6088",
+        "6,088"
        ],
        "paper_answer": "60.88, 608.8, 6,088",
        "answer_full": "60.88, 608.8, 6,088. 6.088 × 1,000 = 6,088 (× 10 × 10 × 10 = × 1,000).",
@@ -1336,14 +1348,28 @@
         "4.OA.B.4"
        ],
        "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 43. Factors: (a) ___ (b) ___ Is 43 prime? Type Yes or No: (c) ___. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 43",
+       "answer": "1; 43; Yes",
        "accept": [
-        "1; 43",
-        "1, 43"
+        "1; 43; Yes",
+        "1; 43; yes",
+        "1; 43; Y",
+        "1; 43; y",
+        "43; 1; Yes",
+        "43; 1; yes",
+        "43; 1; Y",
+        "43; 1; y",
+        "1, 43, Yes",
+        "1, 43, yes",
+        "1, 43, Y",
+        "1, 43, y",
+        "43, 1, Yes",
+        "43, 1, yes",
+        "43, 1, Y",
+        "43, 1, y"
        ],
        "paper_answer": "1, 43",
        "answer_full": "1, 43. Yes, 43 is prime.",
@@ -1352,7 +1378,7 @@
        "read_aloud": "List the factors of 43. Is 43 prime? Circle Yes or No.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1387,14 +1413,28 @@
         "4.OA.B.4"
        ],
        "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 23. Factors: (a) ___ (b) ___ Is 23 prime? Type Yes or No: (c) ___. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 23",
+       "answer": "1; 23; Yes",
        "accept": [
-        "1; 23",
-        "1, 23"
+        "1; 23; Yes",
+        "1; 23; yes",
+        "1; 23; Y",
+        "1; 23; y",
+        "23; 1; Yes",
+        "23; 1; yes",
+        "23; 1; Y",
+        "23; 1; y",
+        "1, 23, Yes",
+        "1, 23, yes",
+        "1, 23, Y",
+        "1, 23, y",
+        "23, 1, Yes",
+        "23, 1, yes",
+        "23, 1, Y",
+        "23, 1, y"
        ],
        "paper_answer": "1, 23",
        "answer_full": "1, 23. Yes, 23 is prime.",
@@ -1403,7 +1443,7 @@
        "read_aloud": "List the factors of 23. Is 23 prime? Circle Yes or No.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1438,14 +1478,24 @@
         "4.OA.B.4"
        ],
        "prompt": "Write the prime factors of 30. Use a factor tree.",
-       "form_prompt": "Write the prime factors of 30. Use a factor tree. 30 = (a) ___ × (b) ___ × (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the prime factors of 30. Use a factor tree. 30 = (a) ___ × (b) ___ × (c) ___. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "2; 3; 5",
        "accept": [
         "2; 3; 5",
-        "2, 3, 5"
+        "2; 5; 3",
+        "3; 2; 5",
+        "3; 5; 2",
+        "5; 2; 3",
+        "5; 3; 2",
+        "2, 3, 5",
+        "2, 5, 3",
+        "3, 2, 5",
+        "3, 5, 2",
+        "5, 2, 3",
+        "5, 3, 2"
        ],
        "paper_answer": "30 = 2 × 3 × 5",
        "answer_full": "30 = 2 × 3 × 5",

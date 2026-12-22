@@ -225,9 +225,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "27",
+       "answer": "27.50",
        "accept": [
-        "27"
+        "27.50",
+        "27.5"
        ],
        "paper_answer": "QR 27.50",
        "answer_full": "QR 27.50",
@@ -268,9 +269,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "35.55",
        "accept": [
-        "35"
+        "35.55"
        ],
        "paper_answer": "QR 35.55",
        "answer_full": "QR 35.55",
@@ -312,10 +313,13 @@
        "choices": [],
        "answer": "1/5",
        "accept": [
-        "1/5"
+        "1/5",
+        "6/30",
+        "2/10",
+        "3/15"
        ],
-       "paper_answer": "1/5",
-       "answer_full": "1/5",
+       "paper_answer": "1/5 or 6/30",
+       "answer_full": "1/5 or 6/30",
        "points": 1,
        "help": "Say: \"30 students chose a color. 6 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"30 students chose a color. 6 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
@@ -439,9 +443,11 @@
         "0.25",
         "25/100"
        ],
-       "answer": "0.25, 25/100 and 2/8",
+       "answer": "2/8; 0.25; 25/100",
        "accept": [
-        "0.25, 25/100 and 2/8"
+        "2/8",
+        "0.25",
+        "25/100"
        ],
        "paper_answer": "0.25, 25/100 and 2/8",
        "answer_full": "0.25, 25/100 and 2/8",
@@ -462,7 +468,8 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ],
      "part1_items": 6,
@@ -527,9 +534,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "42",
+       "answer": "42.50",
        "accept": [
-        "42"
+        "42.50",
+        "42.5"
        ],
        "paper_answer": "QR 42.50",
        "answer_full": "QR 42.50",
@@ -570,9 +578,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "38",
+       "answer": "38.25",
        "accept": [
-        "38"
+        "38.25"
        ],
        "paper_answer": "QR 38.25",
        "answer_full": "QR 38.25",
@@ -614,10 +622,12 @@
        "choices": [],
        "answer": "1/3",
        "accept": [
-        "1/3"
+        "1/3",
+        "4/12",
+        "2/6"
        ],
-       "paper_answer": "1/3",
-       "answer_full": "1/3",
+       "paper_answer": "1/3 or 4/12",
+       "answer_full": "1/3 or 4/12",
        "points": 1,
        "help": "Say: \"12 students chose a color. 4 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"12 students chose a color. 4 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
@@ -890,9 +900,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "25",
+    "answer": "35; 35; 25",
     "accept": [
-     "25"
+     "35; 35; 25",
+     "35, 35, 25"
     ],
     "paper_answer": "25",
     "answer_full": "35 · 25",
@@ -1057,13 +1068,14 @@
     "review": false,
     "ccss_label": "4.NBT.B.4 · 4.OA.A.3",
     "prompt": "Find the missing part. Then find the difference between the parts.",
-    "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+    "form_prompt": "The whole is 900. One part is 350. Find the missing part. Then find the difference between the parts. Missing part = (a) ___ Difference = (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "550",
+    "answer": "550; 200",
     "accept": [
-     "550"
+     "550; 200",
+     "550, 200"
     ],
     "paper_answer": "550",
     "answer_full": "550. Difference 200.",
@@ -1098,13 +1110,26 @@
     "review": false,
     "ccss_label": "4.OA.A.3",
     "prompt": "22 eggs. A box holds 6. How many full boxes?",
-    "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+    "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___. Answer: (b) ___ full boxes. Type r for the remainder. Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "22 ÷ 6 = 3 r 4",
+    "answer": "3 r 4; 3",
     "accept": [
-     "22 ÷ 6 = 3 r 4"
+     "3 r 4; 3",
+     "3 r 4, 3",
+     "3 r4; 3",
+     "3 r4, 3",
+     "3r4; 3",
+     "3r4, 3",
+     "3 R 4; 3",
+     "3 R 4, 3",
+     "3 R4; 3",
+     "3 R4, 3",
+     "3R4; 3",
+     "3R4, 3",
+     "3 remainder 4; 3",
+     "3 remainder 4, 3"
     ],
     "paper_answer": "22 ÷ 6 = 3 r 4",
     "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -1113,7 +1138,7 @@
     "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G4-2.png",
     "source_lesson": {

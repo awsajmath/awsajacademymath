@@ -163,13 +163,14 @@
         "3.NF.A.1"
        ],
        "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6; 1/6",
        "accept": [
-        "6 equal"
+        "6; 1/6",
+        "6, 1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -262,11 +263,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -406,13 +407,16 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10 = 3/15",
+       "answer": "2; 3",
        "accept": [
-        "1/5 = 2/10 = 3/15"
+        "2; 3",
+        "2/10; 3/15",
+        "2, 3",
+        "2/10, 3/15"
        ],
        "paper_answer": "1/5 = 2/10 = 3/15",
        "answer_full": "1/5 = 2/10 = 3/15",
@@ -454,13 +458,14 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Split each third into 3 equal parts. Complete.",
-       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
-        "2/3 = 6/9"
+        "6",
+        "6/9"
        ],
        "paper_answer": "2/3 = 6/9",
        "answer_full": "2/3 = 6/9",

@@ -115,14 +115,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 cubes",
+       "answer": "4; 5",
        "accept": [
-        "A: 4 cubes",
-        "a: 4 cubes"
+        "4; 5",
+        "4, 5"
        ],
        "paper_answer": "A: 4 cubes",
        "answer_full": "A: 4 cubes · B: 5 cubes",
@@ -168,14 +168,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 cubes",
+       "answer": "2; 5",
        "accept": [
-        "A: 2 cubes",
-        "a: 2 cubes"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "A: 2 cubes",
        "answer_full": "A: 2 cubes · B: 5 cubes",
@@ -229,9 +229,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -259,7 +260,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-measurement-g1-w01-4",
@@ -745,10 +747,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -779,7 +781,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     }

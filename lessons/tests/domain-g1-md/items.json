@@ -558,8 +558,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 7; 7:30",
+       "answer": "7; 7; 30",
        "accept": [
+        "7; 7; 30",
+        "7, 7, 30",
+        "7; 7:30",
+        "7, 7:30",
         "half past 7; 7:30",
         "half past 7, 7:30"
        ],
@@ -570,7 +574,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
        "source_lesson": {
@@ -987,8 +991,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -999,7 +1007,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
        "source_lesson": {
