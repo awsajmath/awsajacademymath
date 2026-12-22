@@ -789,5 +789,5 @@
   }
 
   window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, strandDay: strandDay, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
-    week: weekBlocks, lists: calLists, examDay: examDay, tDate: tDate, sched: sched, placeOf: placeOf, lessonWords: lessonWords, clOf: clOf, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
+    week: weekBlocks, lists: calLists, examDay: examDay, tDate: tDate, sched: sched, placeOf: placeOf, lessonWords: lessonWords, clOf: clOf, Row: Row, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
 })();
