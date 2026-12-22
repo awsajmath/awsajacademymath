@@ -359,5 +359,19 @@
    "435 + 287 = 722."
   ],
   "answer": "435 + 287 = 722."
+ },
+ "pre-1": {
+  "goal": "We find: how many 100s are in 300.",
+  "steps": [
+   "Count in 100s: 100, 200, 300.",
+   "That is 3 counts.",
+   "So there are 3 hundreds in 300."
+  ],
+  "why": "3 × 100 = 300.",
+  "say": [
+   "100, 200, 300.",
+   "3 hundreds make 300."
+  ],
+  "answer": "There are 3 hundreds in 300."
  }
 }

@@ -162,5 +162,107 @@
    "6 × 5 = 30."
   ],
   "answer": "6 × 5 = 30 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: 20, 25, ?",
+  "steps": [
+   "20 to 25 is 5 more.",
+   "Every number goes up 5.",
+   "25 and 5 more is 30.",
+   "So the missing number is 30."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "20, 25, 30."
+  ],
+  "answer": "The missing number is 30."
+ },
+ "pre-1": {
+  "goal": "We find: 60, 70, ?",
+  "steps": [
+   "60 to 70 is 10 more.",
+   "Every number goes up 10.",
+   "70 and 10 more is 80.",
+   "So the missing number is 80."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "60, 70, 80."
+  ],
+  "answer": "The missing number is 80."
+ },
+ "pre-2": {
+  "goal": "We find: the ones digit in 45.",
+  "steps": [
+   "45 is 4 tens and 5 ones.",
+   "The ones digit is the last digit.",
+   "So the ones digit is 5."
+  ],
+  "why": "The ones digit tells how many ones are left after the tens.",
+  "say": [
+   "45 is 4 tens and 5 ones.",
+   "The ones digit is 5."
+  ],
+  "answer": "The ones digit in 45 is 5."
+ },
+ "warm-2": {
+  "goal": "We decide: 70 cm or 70 m?",
+  "steps": [
+   "1 m is as long as a meter stick. 70 m is taller than a big building.",
+   "A desk is a little shorter than 1 meter stick.",
+   "So a desk is 70 cm tall."
+  ],
+  "why": "We use centimeters for small things and meters for big things.",
+  "say": [
+   "70 m is too tall.",
+   "A desk is 70 cm tall."
+  ],
+  "answer": "The unit is cm: a desk is 70 cm tall."
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false for each sentence.",
+  "steps": [
+   "10 = 5 + 5. Every ten is 2 fives.",
+   "10, 20 and 30 are all in the 5s count. True.",
+   "5, 15 and 25 are in the 5s count, but not in the 10s count. False.",
+   "So circle True, then False."
+  ],
+  "why": "25 ends in 5. It is a multiple of 5, but not of 10.",
+  "say": [
+   "Every 10 is 2 fives.",
+   "25 is in the 5s.",
+   "25 is not in the 10s."
+  ],
+  "answer": "True. False: 25 is a multiple of 5 but not of 10."
+ },
+ "youdo-2": {
+  "goal": "We find: the ones digits of multiples of 10 and 5.",
+  "steps": [
+   "10, 20, 30, 40: each number ends in 0.",
+   "5, 10, 15, 20: the numbers end in 5, then 0, then 5, then 0.",
+   "So a multiple of 10 has 0 in the ones place. A multiple of 5 has 5 or 0."
+  ],
+  "why": "10 has no ones left over. 5 can leave 5 ones.",
+  "say": [
+   "Multiples of 10 end in 0.",
+   "The 5s end in 5 or 0."
+  ],
+  "answer": "A multiple of 10 has a 0. A multiple of 5 has a 5 or a 0."
+ },
+ "youdo-7": {
+  "goal": "We find: two pairs that add to 65.",
+  "steps": [
+   "Pick a multiple of 10: 60. 65 − 60 = 5. 5 ends in 5.",
+   "Pick a different one: 50. 65 − 50 = 15. 15 ends in 5.",
+   "So 5 + 60 = 65 and 15 + 50 = 65."
+  ],
+  "why": "A number ending in 5 and a number ending in 0 add to a number ending in 5.",
+  "say": [
+   "65 − 60 = 5.",
+   "65 − 50 = 15."
+  ],
+  "answer": "Example: 5 + 60 = 65 and 15 + 50 = 65. 25 + 40, 35 + 30, 45 + 20 and 55 + 10 are right too."
  }
 }

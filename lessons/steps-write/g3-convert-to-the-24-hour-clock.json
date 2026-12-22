@@ -455,5 +455,19 @@
    "425 + 138 = 563."
   ],
   "answer": "425 + 138 = 563."
+ },
+ "pre-0": {
+  "goal": "We decide: a.m. or p.m. for 2:30, when school ends?",
+  "steps": [
+   "School ends after lunch.",
+   "After 12 noon is p.m.",
+   "So school ends at 2:30 p.m."
+  ],
+  "why": "2:30 a.m. is in the night, when we sleep.",
+  "say": [
+   "After noon is p.m.",
+   "School ends at 2:30 p.m."
+  ],
+  "answer": "School ends at 2:30 p.m."
  }
 }

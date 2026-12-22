@@ -402,5 +402,19 @@
    "10 + 3 = 13."
   ],
   "answer": "6 + 4 + 3 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 8 + ? = 10",
+  "steps": [
+   "Start at 8. Count up to 10.",
+   "8, 9, 10. That is 2 jumps.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 are the 2 parts of 10.",
+  "say": [
+   "The missing number is 2.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
  }
 }

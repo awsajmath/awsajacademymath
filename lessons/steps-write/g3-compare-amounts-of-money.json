@@ -90,5 +90,168 @@
    "2,748 rounds to 2,750."
   ],
   "answer": "2,748 rounds to 2,750."
+ },
+ "ido-0": {
+  "goal": "We find: what is the 3 worth in each amount?",
+  "steps": [
+   "QR 3 and 24 dh: 3 is in the ones of riyals. QR 3.",
+   "QR 13 and 52 dh: 3 is in the ones of riyals. QR 3.",
+   "QR 5 and 35 dh: 3 is in the tens of dirhams. 30 dh.",
+   "So the 3 is worth QR 3, QR 3 and 30 dh."
+  ],
+  "why": "The place of a digit tells what it is worth.",
+  "say": [
+   "3 ones of riyals is QR 3.",
+   "3 tens of dirhams is 30 dh."
+  ],
+  "answer": "The 3 is worth QR 3, QR 3 and 30 dh."
+ },
+ "pre-1": {
+  "goal": "We find: what is the 2 worth in QR 3 and 24 dh?",
+  "steps": [
+   "24 dh is 2 tens and 4 ones.",
+   "The 2 is in the tens of dirhams.",
+   "2 tens = 20.",
+   "So the 2 is worth 20 dh."
+  ],
+  "why": "The 2 stands for 2 coins of 10 dh.",
+  "say": [
+   "24 is 2 tens, 4 ones.",
+   "2 tens is 20.",
+   "The 2 is worth 20 dh."
+  ],
+  "answer": "The 2 is worth 20 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: QR 37 and 40 dh ? QR 37 and 4 dh",
+  "steps": [
+   "Riyals: QR 37 and QR 37. The same.",
+   "Compare the dirhams: 40 dh and 4 dh.",
+   "40 is more than 4.",
+   "So QR 37 and 40 dh > QR 37 and 4 dh."
+  ],
+  "why": "40 dh is 4 tens. 4 dh is only 4 ones.",
+  "say": [
+   "The riyals are the same.",
+   "40 is more than 4.",
+   "Write > in the box."
+  ],
+  "answer": "QR 37 and 40 dh > QR 37 and 4 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: QR 7 and 43 dh ? QR 7 and 34 dh",
+  "steps": [
+   "Riyals: QR 7 and QR 7. The same.",
+   "Compare the dirhams: 43 dh and 34 dh.",
+   "43 is more than 34.",
+   "So QR 7 and 43 dh > QR 7 and 34 dh."
+  ],
+  "why": "43 has 4 tens. 34 has only 3 tens.",
+  "say": [
+   "The riyals are the same.",
+   "43 is more than 34.",
+   "Write > in the box."
+  ],
+  "answer": "QR 7 and 43 dh > QR 7 and 34 dh."
+ },
+ "youdo-1": {
+  "goal": "We find: QR 4 and 7 dh ? QR 4 and 70 dh",
+  "steps": [
+   "Riyals: QR 4 and QR 4. The same.",
+   "Compare the dirhams: 7 dh and 70 dh.",
+   "7 is less than 70.",
+   "So QR 4 and 7 dh < QR 4 and 70 dh."
+  ],
+  "why": "7 dh is 7 ones. 70 dh is 7 tens.",
+  "say": [
+   "The riyals are the same.",
+   "7 is less than 70.",
+   "Write < in the box."
+  ],
+  "answer": "QR 4 and 7 dh < QR 4 and 70 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: is QR 3 and 8 dh > QR 3 and 80 dh true?",
+  "steps": [
+   "Riyals: QR 3 and QR 3. The same.",
+   "Compare the dirhams: 8 dh and 80 dh.",
+   "8 is less than 80.",
+   "So it is False. QR 3 and 8 dh < QR 3 and 80 dh."
+  ],
+  "why": "The riyals are the same, and 8 dh is less than 80 dh.",
+  "say": [
+   "The riyals are the same.",
+   "8 dh is less than 80 dh.",
+   "The sentence is False."
+  ],
+  "answer": "False, because the riyals are the same and 8 dh is less than 80 dh."
+ },
+ "wedo-3": {
+  "goal": "We find: which class saves more?",
+  "steps": [
+   "3A has 24 riyals. 3B has 27 riyals.",
+   "The tens are the same: 2 and 2.",
+   "The ones: 7 is more than 4. 27 > 24.",
+   "We do not need the dirhams.",
+   "So Class 3B saves more."
+  ],
+  "why": "3B has 3 more riyals. 17 dh and 41 dh are both less than 1 riyal.",
+  "say": [
+   "27 is more than 24.",
+   "3B has more riyals.",
+   "3B saves more."
+  ],
+  "answer": "Class 3B saves more."
+ },
+ "youdo-3": {
+  "goal": "We find: the greatest amount.",
+  "steps": [
+   "Look at the riyals: 4, 46, 6 and 45.",
+   "46 and 45 have 4 tens. 4 and 6 have no tens.",
+   "Compare the ones: 6 is more than 5. 46 > 45.",
+   "So b) QR 46 and 50 dh is the greatest."
+  ],
+  "why": "More riyals is more money. 60 dh is less than 1 riyal.",
+  "say": [
+   "46 and 45 have 4 tens.",
+   "46 is more than 45.",
+   "QR 46 and 50 dh is greatest."
+  ],
+  "answer": "b) QR 46 and 50 dh is the greatest."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more money, Noor or Omar?",
+  "steps": [
+   "Noor: QR 5 = 500 dh. 2 coins of 50 dh = 100 dh.",
+   "500 + 100 = 600 dh.",
+   "Omar: QR 3 = 300 dh. 10 coins of 25 dh = 250 dh.",
+   "300 + 250 = 550 dh.",
+   "600 is more than 550.",
+   "So Noor has more: 600 dh and 550 dh."
+  ],
+  "why": "We change both to dirhams, then compare. 600 > 550.",
+  "say": [
+   "Noor has 600 dh.",
+   "Omar has 550 dh.",
+   "Noor has more."
+  ],
+  "answer": "Noor has 600 dh and Omar has 550 dh. Noor has more."
+ },
+ "youdo-7": {
+  "goal": "We find: all the amounts Sara could have.",
+  "steps": [
+   "All the amounts have QR 6. Compare the dirhams.",
+   "Sara has more than 55 dh and less than 73 dh.",
+   "50 is less than 55. No. 80 is more than 73. No.",
+   "60 and 70 are between 55 and 73. Yes.",
+   "So Sara could have QR 6 and 60 dh or QR 6 and 70 dh."
+  ],
+  "why": "Only 60 dh and 70 dh are between 55 dh and 73 dh.",
+  "say": [
+   "More than 55, less than 73.",
+   "60 fits. 70 fits.",
+   "50 and 80 do not fit."
+  ],
+  "answer": "Sara could have QR 6 and 60 dh or QR 6 and 70 dh."
  }
 }

@@ -261,18 +261,19 @@
  "youdo-4": {
   "goal": "We decide: which number is fifteen?",
   "steps": [
-   "fifteen is 1 ten and 5 ones.",
-   "Write 1 for the ten, then 5 for the ones.",
-   "5, 51 and 105 do not show 1 ten and 5 ones.",
+   "Fifteen is 1 ten and 5 ones.",
+   "51 is 5 tens and 1 one. No.",
+   "105 is 1 hundred and 5 ones. No.",
+   "15 is 1 ten and 5 ones. Yes.",
    "So circle 15."
   ],
   "why": "15 has 1 in the tens place and 5 in the ones place.",
   "say": [
-   "fifteen is 1 ten, 5 ones.",
+   "Fifteen is 1 ten, 5 ones.",
    "1, then 5.",
-   "Circle 15."
+   "Fifteen is 15."
   ],
-  "answer": "Circle 15."
+  "answer": "Fifteen is 15."
  },
  "youdo-5": {
   "goal": "We find: 10 + ? = 14",

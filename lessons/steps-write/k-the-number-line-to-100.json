@@ -336,5 +336,35 @@
    "18 is bigger."
   ],
   "answer": "18 is bigger. Circle 18."
+ },
+ "pre-0": {
+  "goal": "We find: 68, 69, ?",
+  "steps": [
+   "68 to 69 is 1 more.",
+   "Every number goes up 1.",
+   "69 and 1 more is 70.",
+   "So the missing number is 70."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "68, 69, 70."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-1": {
+  "goal": "We find: the number after 79.",
+  "steps": [
+   "79 is 7 tens and 9 ones.",
+   "1 more makes 10 ones. That is a new ten.",
+   "7 tens and 1 more ten is 8 tens.",
+   "So 80 comes after 79."
+  ],
+  "why": "9 ones and 1 more make a new ten.",
+  "say": [
+   "79 and 1 more.",
+   "8 tens is 80."
+  ],
+  "answer": "80 comes after 79."
  }
 }

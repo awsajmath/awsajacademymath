@@ -339,5 +339,19 @@
    "It is half past 6."
   ],
   "answer": "The time is half past 6."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer, 1 minute or 1 hour.",
+  "steps": [
+   "In 1 minute the long hand moves 1 tiny mark.",
+   "In 1 hour it goes all the way around.",
+   "So 1 hour is longer."
+  ],
+  "why": "1 hour is 60 minutes. That is much more than 1 minute.",
+  "say": [
+   "1 minute is short.",
+   "1 hour is longer."
+  ],
+  "answer": "1 hour is longer than 1 minute."
  }
 }

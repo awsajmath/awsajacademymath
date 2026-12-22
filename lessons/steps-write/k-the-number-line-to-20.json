@@ -357,5 +357,35 @@
    "5 + 2 = 7."
   ],
   "answer": "5 + 2 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 14, 15, ?",
+  "steps": [
+   "14 to 15 is 1 more.",
+   "Every number goes up 1.",
+   "15 and 1 more is 16.",
+   "So the missing number is 16."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "14, 15, 16."
+  ],
+  "answer": "The missing number is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how to write the number seventeen.",
+  "steps": [
+   "Seventeen is 1 ten and 7 ones.",
+   "Write 1 for the ten.",
+   "Then write 7 for the ones.",
+   "So seventeen is 17."
+  ],
+  "why": "The first digit tells the tens. The next digit tells the ones.",
+  "say": [
+   "Seventeen: 1 ten and 7 ones.",
+   "1, then 7."
+  ],
+  "answer": "Seventeen is 17."
  }
 }

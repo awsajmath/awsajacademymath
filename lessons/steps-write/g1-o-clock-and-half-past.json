@@ -254,5 +254,35 @@
    "Counterclockwise."
   ],
   "answer": "counterclockwise"
+ },
+ "pre-1": {
+  "goal": "We find: is the hour hand long or short?",
+  "steps": [
+   "A clock has 2 hands.",
+   "The minute hand is the long hand.",
+   "So the hour hand is the short hand."
+  ],
+  "why": "The short hand shows the hour.",
+  "say": [
+   "The short hand shows the hour.",
+   "The long hand shows the minutes."
+  ],
+  "answer": "The hour hand is short."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "2 o’clock is the earliest. Its hour is 2.",
+   "3 o’clock is 1 hour later.",
+   "Half past 3 is 30 minutes after 3 o’clock.",
+   "So the order is 2 o’clock, 3 o’clock, half past 3."
+  ],
+  "why": "Half past 3 is after 3 o’clock.",
+  "say": [
+   "First 2 o’clock.",
+   "Then 3 o’clock.",
+   "Last, half past 3."
+  ],
+  "answer": "The order is 2 o’clock, 3 o’clock, half past 3."
  }
 }

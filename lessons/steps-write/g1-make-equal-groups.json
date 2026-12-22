@@ -177,5 +177,37 @@
    "25 dh."
   ],
   "answer": "25 dh"
+ },
+ "pre-2": {
+  "goal": "We find: 2, 4, 6, ?, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "6 and 2 more is 8.",
+   "8 and 2 more is 10.",
+   "So the missing numbers are 8 and 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 8 and 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the groups of 5, then all the dates.",
+  "steps": [
+   "Ali has 2 bags and Sara has 2 bags: 2 + 2 = 4.",
+   "That is 4 equal groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So there are 4 groups of 5 and 20 dates."
+  ],
+  "why": "Every bag has 5 dates, and 4 groups of 5 make 20.",
+  "say": [
+   "2 + 2 = 4 bags.",
+   "5, 10, 15, 20.",
+   "20 dates altogether."
+  ],
+  "answer": "There are 4 equal groups of 5. There are 20 dates altogether."
  }
 }

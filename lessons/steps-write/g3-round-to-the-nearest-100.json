@@ -269,7 +269,7 @@
    "It is after halfway.",
    "63 rounds to 100."
   ],
-  "answer": "the number is 63. It rounds to 100."
+  "answer": "The number is 63. It rounds to 100."
  },
  "youdo-6": {
   "goal": "We find: the smallest and the greatest whole numbers that round to 400.",
@@ -349,5 +349,63 @@
    "The desk is 28 cm longer."
   ],
   "answer": "28 cm."
+ },
+ "pre-1": {
+  "goal": "We find: the tens in 384.",
+  "steps": [
+   "Write 384 in a place value chart.",
+   "Read each column: 3 hundreds, 8 tens, 4 ones.",
+   "So the tens digit in 384 is 8."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "The tens digit in 384 is 8."
+  ],
+  "answer": "The tens digit in 384 is 8."
+ },
+ "pre-0": {
+  "goal": "We find: 270 is between 200 and which hundred?",
+  "steps": [
+   "270 has 2 hundreds. The hundred before is 200.",
+   "The next hundred is 3 hundreds.",
+   "So 270 is between 200 and 300."
+  ],
+  "why": "270 is more than 200 and less than 300.",
+  "say": [
+   "2 hundreds is 200.",
+   "3 hundreds is 300."
+  ],
+  "answer": "270 is between 200 and 300."
+ },
+ "pre-2": {
+  "goal": "We find: how a multiple of 100 ends.",
+  "steps": [
+   "Count in hundreds: 100, 200, 300.",
+   "Each one has 0 tens and 0 ones.",
+   "So a multiple of 100 ends in 00."
+  ],
+  "why": "Full hundreds have no tens and no ones left over.",
+  "say": [
+   "100, 200, 300.",
+   "0 tens and 0 ones.",
+   "It ends in 00."
+  ],
+  "answer": "A multiple of 100 ends in 00."
+ },
+ "warm-1": {
+  "goal": "We find: 14 − 9 = ?",
+  "steps": [
+   "Juice is 14. Water is 9. Find the gap.",
+   "Count on from 9: 10, 11, 12, 13, 14. That is 5.",
+   "So 14 − 9 = 5. 5 more chose juice."
+  ],
+  "why": "9 + 5 = 14, so the gap is 5.",
+  "say": [
+   "Start at 9.",
+   "Count on 5 to 14.",
+   "5 more chose juice."
+  ],
+  "answer": "5 more chose juice."
  }
 }

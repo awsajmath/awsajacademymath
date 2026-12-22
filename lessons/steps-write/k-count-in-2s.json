@@ -319,5 +319,20 @@
    "13 is smaller."
   ],
   "answer": "13 is the smaller number."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 11, 12, ?",
+  "steps": [
+   "10 to 11 is 1 more.",
+   "Every number goes up 1.",
+   "12 and 1 more is 13.",
+   "So the missing number is 13."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "10, 11, 12, 13."
+  ],
+  "answer": "The missing number is 13."
  }
 }

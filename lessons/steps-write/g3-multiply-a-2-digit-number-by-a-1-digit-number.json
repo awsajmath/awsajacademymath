@@ -308,5 +308,69 @@
    "7/4 = 1 3/4."
   ],
   "answer": "7/4 = 1 3/4."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 20 = ?",
+  "steps": [
+   "20 is 2 tens.",
+   "3 × 2 tens = 6 tens.",
+   "So 3 × 20 = 60."
+  ],
+  "why": "6 tens is 60, not 6.",
+  "say": [
+   "3 × 2 tens = 6 tens.",
+   "6 tens is 60.",
+   "3 × 20 = 60."
+  ],
+  "answer": "3 × 20 = 60."
+ },
+ "youdo-5": {
+  "goal": "We find: 29 × 8 = ?",
+  "steps": [
+   "Split 29: 20 and 9.",
+   "9 × 8 = 72.",
+   "20 × 8 = 160.",
+   "Add the parts: 160 + 72 = 232.",
+   "So circle a) 232."
+  ],
+  "why": "8 groups of 20 and 8 groups of 9 make 8 groups of 29.",
+  "say": [
+   "9 × 8 = 72.",
+   "20 × 8 = 160.",
+   "160 + 72 = 232."
+  ],
+  "answer": "29 × 8 = 232. Circle a)."
+ },
+ "youdo-6": {
+  "goal": "We find: how many flowers Reem has now.",
+  "steps": [
+   "8 bunches of 17: 8 × 17.",
+   "8 × 10 = 80 and 8 × 7 = 56. 80 + 56 = 136.",
+   "Reem gives 20 to Noor: 136 − 20.",
+   "So Reem has 116 flowers now."
+  ],
+  "why": "All the flowers less the 20 for Noor are left.",
+  "say": [
+   "8 × 17 = 136.",
+   "136 − 20 = 116.",
+   "Reem has 116 flowers."
+  ],
+  "answer": "Reem has 116 flowers now."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "4 × 25: 25, 50, 75, 100. True.",
+   "3 × 40 = 120 and 3 × 6 = 18.",
+   "120 + 18 = 138, not 128. False.",
+   "So circle True, then False."
+  ],
+  "why": "4 × 25 is 100. 3 × 46 is 138, not 128.",
+  "say": [
+   "4 × 25 = 100. True.",
+   "120 + 18 = 138.",
+   "138 is not 128. False."
+  ],
+  "answer": "4 × 25 = 100 is true. 3 × 46 = 128 is false: it is 138."
  }
 }

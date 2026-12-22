@@ -171,5 +171,52 @@
    "15 = 15."
   ],
   "answer": "15 = 15"
+ },
+ "warm-2": {
+  "goal": "We find: 7 + ? = 15",
+  "steps": [
+   "Start at 7. Count up to 15.",
+   "7, 8, 9, 10, 11, 12, 13, 14, 15. That is 8 jumps.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "7 and 8 are the 2 parts of 15.",
+  "say": [
+   "The missing number is 8.",
+   "7 + 8 = 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "youdo-6": {
+  "goal": "We decide: does Omar have more marbles?",
+  "steps": [
+   "Omar has 29: 2 tens and 9 ones.",
+   "Khalid has 30: 3 tens and 0 ones.",
+   "Compare tens first. 3 tens is more than 2 tens.",
+   "So circle No. 30 > 29. Khalid has more."
+  ],
+  "why": "Tens come first. 3 tens is more than 2 tens and 9 ones.",
+  "say": [
+   "Look at the tens first.",
+   "3 tens is more.",
+   "Khalid has more marbles."
+  ],
+  "answer": "No. Khalid has more, because 3 tens is more than 2 tens: 30 > 29."
+ },
+ "youdo-7": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "2 tens 5 ones is 25. 5 tens 2 ones is 52.",
+   "2 tens is less than 5 tens: 25 < 52.",
+   "4 tens is 40. 40 ones is 40.",
+   "40 and 40 are the same.",
+   "So write < for the first pair and = for the second."
+  ],
+  "why": "The tens decide the first pair. 4 tens and 40 ones are the same.",
+  "say": [
+   "2 tens is less than 5 tens.",
+   "25 is less than 52.",
+   "4 tens is 40 ones."
+  ],
+  "answer": "25 < 52 and 40 = 40."
  }
 }

@@ -326,5 +326,68 @@
    "Jug M has 400 mL more."
   ],
   "answer": "700 mL − 300 mL = 400 mL more."
+ },
+ "pre-1": {
+  "goal": "We find: how many milliliters are in 1 liter.",
+  "steps": [
+   "Each part is 100 mL. There are 10 parts.",
+   "Count in 100s: 100, 200, 300, ... 1,000.",
+   "So 1 liter is 1,000 milliliters."
+  ],
+  "why": "10 hundreds make 1 thousand.",
+  "say": [
+   "10 parts of 100.",
+   "1 liter is 1,000 milliliters."
+  ],
+  "answer": "1 liter is 1,000 milliliters."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 300 mL + 2 L = 302 mL?",
+  "steps": [
+   "2 L is 2 liters, not 2 mL.",
+   "Keep liters with liters: 2 L.",
+   "Keep milliliters with milliliters: 300 mL.",
+   "So circle False. The total is 2 L 300 mL."
+  ],
+  "why": "We cannot add 300 and 2 when the units are different.",
+  "say": [
+   "Look at the units.",
+   "Keep L and mL apart.",
+   "2 L 300 mL."
+  ],
+  "answer": "False. The total is 2 L 300 mL."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 L − 250 mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "1,000 is 4 parts of 250.",
+   "Take away 1 part. 3 parts are left: 250, 500, 750.",
+   "So 1 L − 250 mL = 750 mL. Circle a)."
+  ],
+  "why": "We need the same unit first: mL.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "1,000 − 250 = 750.",
+   "Circle 750 mL."
+  ],
+  "answer": "1 L − 250 mL = 750 mL. Circle a)."
+ },
+ "youdo-7": {
+  "goal": "We decide: which pairs make 1 L (1,000 mL)?",
+  "steps": [
+   "a) 600 + 400 = 1,000. Yes.",
+   "b) 500 + 400 = 900. No.",
+   "c) 750 + 250 = 1,000. Yes.",
+   "d) 300 + 800 = 1,100. No.",
+   "So circle a) and c)."
+  ],
+  "why": "1 L is 1,000 mL, and only a) and c) make 1,000.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "600 + 400 = 1,000.",
+   "750 + 250 = 1,000."
+  ],
+  "answer": "a) and c) make 1 L."
  }
 }

@@ -283,5 +283,86 @@
    "265 − 38 = 227."
   ],
   "answer": "Exchange: 5 tens and 15 ones. 265 − 38 = 227."
+ },
+ "pre-1": {
+  "goal": "We find: 150, 140, 130, ?",
+  "steps": [
+   "150 to 140 is 10 less.",
+   "Every number goes down 10.",
+   "130 and 10 less is 120.",
+   "So the missing number is 120."
+  ],
+  "why": "We count back in 10s. Every jump is the same size.",
+  "say": [
+   "Count back in 10s.",
+   "150, 140, 130, 120."
+  ],
+  "answer": "The missing number is 120."
+ },
+ "pre-0": {
+  "goal": "We find: 12 tens − 4 tens = ? tens",
+  "steps": [
+   "Count tens like ones.",
+   "12 − 4 = 8.",
+   "So 12 tens − 4 tens = 8 tens."
+  ],
+  "why": "12 − 4 = 8, and we are counting tens.",
+  "say": [
+   "12 tens take away 4 tens.",
+   "12 − 4 = 8.",
+   "8 tens."
+  ],
+  "answer": "12 tens − 4 tens is 8 tens."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 531 − 42 = 489?",
+  "steps": [
+   "Ones: 1 is not enough. Exchange a ten: 11 − 2 = 9.",
+   "Tens: 2 is not enough. Exchange a hundred: 12 − 4 = 8.",
+   "Hundreds: 4 are left.",
+   "531 − 42 = 489. It matches.",
+   "So circle True."
+  ],
+  "why": "We work it out, then compare with 489.",
+  "say": [
+   "11 − 2 = 9.",
+   "12 − 4 = 8.",
+   "4 hundreds. 489. True."
+  ],
+  "answer": "True. 531 − 42 = 489."
+ },
+ "youdo-5": {
+  "goal": "We find: 605 − 48 = ?",
+  "steps": [
+   "Ones: 5 is not enough, and there are no tens.",
+   "Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
+   "Ones: 15 − 8 = 7. Tens: 9 − 4 = 5.",
+   "Hundreds: 5 are left.",
+   "So 605 − 48 = 557. Circle 557."
+  ],
+  "why": "605 has no tens, and we exchange 2 times.",
+  "say": [
+   "15 − 8 = 7.",
+   "9 tens − 4 tens = 5 tens.",
+   "605 − 48 = 557."
+  ],
+  "answer": "605 − 48 = 557."
+ },
+ "youdo-6": {
+  "goal": "We find: Fatima’s mistake, and 357 − 29.",
+  "steps": [
+   "Ones: 7 is not enough to take 9.",
+   "Exchange 1 ten: 17 − 9 = 8.",
+   "Tens: 4 − 2 = 2. Hundreds: 3.",
+   "Fatima did 9 − 7 = 2 in the ones, with no exchange.",
+   "So 357 − 29 = 328, not 332."
+  ],
+  "why": "We take the bottom number from the top number, and we exchange when there is not enough.",
+  "say": [
+   "7 is not enough. Exchange.",
+   "17 − 9 = 8.",
+   "357 − 29 = 328."
+  ],
+  "answer": "Fatima did 9 − 7 and did not exchange. 357 − 29 = 328."
  }
 }

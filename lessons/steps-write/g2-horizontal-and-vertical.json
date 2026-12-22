@@ -112,5 +112,50 @@
    "B is acute."
   ],
   "answer": "B."
+ },
+ "exit-1": {
+  "goal": "We find: how to draw 1 horizontal line and 1 vertical line.",
+  "steps": [
+   "Horizontal means straight across.",
+   "Vertical means straight up and down.",
+   "Put the ruler on a grid line each time.",
+   "So draw 1 line straight across and 1 line straight up and down."
+  ],
+  "why": "Grid lines keep each line straight.",
+  "say": [
+   "Horizontal: straight across.",
+   "Vertical: up and down."
+  ],
+  "answer": "One line goes straight across. One line goes straight up and down."
+ },
+ "wedo-2": {
+  "goal": "We find: how to draw a horizontal line 4 squares long.",
+  "steps": [
+   "Start on a corner.",
+   "Go straight across along a grid line.",
+   "Count the squares: 1, 2, 3, 4. Stop.",
+   "So the line goes straight across and is 4 squares long."
+  ],
+  "why": "Horizontal means straight across.",
+  "say": [
+   "Horizontal: straight across.",
+   "Count 4 squares. Stop."
+  ],
+  "answer": "The line goes straight across and is 4 squares long."
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw a vertical line 3 squares long.",
+  "steps": [
+   "Start on a corner.",
+   "Go straight down along a grid line.",
+   "Count the squares: 1, 2, 3. Stop.",
+   "So the line goes straight up and down and is 3 squares long."
+  ],
+  "why": "Vertical means straight up and down.",
+  "say": [
+   "Vertical: up and down.",
+   "Count 3 squares. Stop."
+  ],
+  "answer": "The line goes straight up and down and is 3 squares long."
  }
 }
