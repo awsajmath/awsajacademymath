@@ -97,8 +97,11 @@
     u.hash = hash;
     return u.href;
   }
-  function open() { window.open(url(), '_blank'); }
-  const A = window.AwsajFullLink = { url, open, addState: f => { if (typeof f === 'function') extra.push(f); },
+  // inside PD mode (pd-mode.html: this page in its site frame), full screen is PD mode's own page, so its bar (the
+  // Slides / Site switch) stays: no new tab. Outside PD mode nothing changes.
+  function pdHost() { try { const t = window.top; return t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function' ? t.AwsajPD : null; } catch (e) { return null; } }
+  function open() { const pd = pdHost(); if (pd) return pd.fullscreen(); window.open(url(), '_blank'); }
+  const A = window.AwsajFullLink = { url, open, pdHost, addState: f => { if (typeof f === 'function') extra.push(f); },
     keepKeys: l => { (Array.isArray(l) ? l : [l]).forEach(m => { if (m) keep.push(m); }); } };
 
   // ---- the icon: on pages without the player's toolbar Full screen button
