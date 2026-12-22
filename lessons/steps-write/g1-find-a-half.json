@@ -347,5 +347,20 @@
    "3 on each plate."
   ],
   "answer": "3 on each plate."
+ },
+ "warm-2": {
+  "goal": "We find: 34 + 20 = ?",
+  "steps": [
+   "Add the tens: 3 + 2 = 5 tens.",
+   "The ones stay the same: 4.",
+   "So 34 + 20 = 54."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "34 + 20 = 54."
+  ],
+  "answer": "34 + 20 = 54."
  }
 }

@@ -197,5 +197,21 @@
    "QR 3 and 50 dh."
   ],
   "answer": "QR 3 and 50 dh"
+ },
+ "warm-1": {
+  "goal": "We find: 11:40 plus 30 minutes.",
+  "steps": [
+   "Split 30 minutes: 20 and 10.",
+   "11:40 + 20 minutes = 12:00.",
+   "12:00 + 10 minutes = 12:10.",
+   "So 11:40 plus 30 minutes is 12:10."
+  ],
+  "why": "Stop at the next o'clock first. It is easy to count on from there.",
+  "say": [
+   "Start at 11:40.",
+   "Jump 20 to 12:00.",
+   "Jump 10 to 12:10."
+  ],
+  "answer": "11:40 plus 30 minutes is 12:10."
  }
 }

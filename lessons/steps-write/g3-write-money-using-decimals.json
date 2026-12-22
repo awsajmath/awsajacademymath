@@ -160,5 +160,136 @@
    "345 rounds to 350."
   ],
   "answer": "345 rounds to 350."
+ },
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The minute hand goes all the way around the clock.",
+   "Count in 5s for the 12 numbers: 5, 10, 15 ... 55, 60.",
+   "So 1 hour is 60 minutes."
+  ],
+  "why": "12 groups of 5 minutes is 60 minutes.",
+  "say": [
+   "Count in 5s.",
+   "12 × 5 = 60.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "wedo-1": {
+  "goal": "We find: QR 8 and 60 dh, and QR 8 and 6 dh, as decimals.",
+  "steps": [
+   "Riyals go before the point: 8.",
+   "60 dh is 6 tenths and 0 hundredths: .60.",
+   "6 dh is 0 tenths and 6 hundredths: .06.",
+   "So QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06."
+  ],
+  "why": "10 dh is 1 tenth of QR 1 and 1 dh is 1 hundredth.",
+  "say": [
+   "60 dh is 6 tenths.",
+   "6 dh is 6 hundredths.",
+   "QR 8.60 and QR 8.06."
+  ],
+  "answer": "QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06."
+ },
+ "wedo-3": {
+  "goal": "We decide: is QR 1 and 1 dh = QR 1.1?",
+  "steps": [
+   "100 dh make QR 1. 1 dh is 1 hundredth.",
+   "QR 1 and 1 dh: 1 one, 0 tenths, 1 hundredth.",
+   "QR 1.1 has 1 tenth. That is QR 1 and 10 dh.",
+   "So circle False. QR 1 and 1 dh = QR 1.01."
+  ],
+  "why": "1 dh is 1 hundredth, so the 1 goes in the second place.",
+  "say": [
+   "1 dh is 1 hundredth.",
+   "There are 0 tenths.",
+   "It is QR 1.01."
+  ],
+  "answer": "False. QR 1 and 1 dh = QR 1.01."
+ },
+ "youdo-1": {
+  "goal": "We find: QR 4 and 38 dh, and QR 12 and 9 dh, as decimals.",
+  "steps": [
+   "Riyals go before the point. Dirhams take 2 places after it.",
+   "38 dh is 3 tenths and 8 hundredths: 4.38.",
+   "9 dh is 0 tenths and 9 hundredths: 12.09.",
+   "So we write QR 4.38 and QR 12.09."
+  ],
+  "why": "1 dh is 1 hundredth of QR 1, so 9 dh is .09.",
+  "say": [
+   "38 dh is .38.",
+   "9 dh is .09.",
+   "QR 4.38 and QR 12.09."
+  ],
+  "answer": "QR 4 and 38 dh = QR 4.38. QR 12 and 9 dh = QR 12.09."
+ },
+ "youdo-3": {
+  "goal": "We find: which one shows QR 7 and 40 dh?",
+  "steps": [
+   "QR 7 goes before the point.",
+   "40 dh is 4 tenths and 0 hundredths: .40.",
+   "a) QR 7.04 is QR 7 and 4 dh. No.",
+   "c) QR 74 and d) QR 0.74 do not have 7 ones. No.",
+   "So circle b) QR 7.40."
+  ],
+  "why": "40 dh is 4 tens of dirhams, so the 4 is in the tenths.",
+  "say": [
+   "7 before the point.",
+   "40 dh is .40.",
+   "It is QR 7.40."
+  ],
+  "answer": "b) QR 7.40 shows QR 7 and 40 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: all the ways that show 25 dirhams.",
+  "steps": [
+   "a) QR 0.25 is 25 hundredths: 25 dh. Yes.",
+   "b) 1 hundredth of QR 1 is 1 dh. 25 hundredths is 25 dh. Yes.",
+   "c) QR 25 is 25 riyals. No.",
+   "d) QR 0.52 is 52 dh. No.",
+   "So circle a) and b)."
+  ],
+  "why": "1 dh is 1 hundredth of QR 1.",
+  "say": [
+   "1 dh is 1 hundredth.",
+   "QR 0.25 is 25 dh.",
+   "QR 0.52 is 52 dh."
+  ],
+  "answer": "a) and b) show 25 dirhams."
+ },
+ "youdo-6": {
+  "goal": "We find: Ahmed's money first, and after the 0.50 coin.",
+  "steps": [
+   "3 coins of 25 dh: 25 + 25 + 25 = 75 dh.",
+   "QR 5 and 75 dh = QR 5.75.",
+   "75 dh + 50 dh = 125 dh.",
+   "125 dh = QR 1 and 25 dh. QR 5 + QR 1 = QR 6.",
+   "So he has QR 5.75. Now he has QR 6.25."
+  ],
+  "why": "5.75 + 0.50 = 6.25.",
+  "say": [
+   "3 × 25 = 75.",
+   "75 + 50 = 125.",
+   "125 dh is QR 1.25.",
+   "Now it is QR 6.25."
+  ],
+  "answer": "He has QR 5.75. Now he has QR 6.25."
+ },
+ "youdo-7": {
+  "goal": "We decide: can we make QR 1.50 with 3 coins?",
+  "steps": [
+   "QR 1.50 is 150 dh.",
+   "Try 3 coins of 50 dh.",
+   "50 + 50 + 50 = 150 dh.",
+   "So circle True. 3 coins of 0.50 make QR 1.50."
+  ],
+  "why": "0.50 + 0.50 + 0.50 = 1.50.",
+  "say": [
+   "QR 1.50 is 150 dh.",
+   "50, 100, 150.",
+   "It is true."
+  ],
+  "answer": "True, because 0.50 + 0.50 + 0.50 = QR 1.50."
  }
 }

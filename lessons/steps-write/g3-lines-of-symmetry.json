@@ -247,5 +247,19 @@
    "y stays 3."
   ],
   "answer": "(5, 3)"
+ },
+ "pre-2": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Tick each side as you count.",
+   "Count: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "Each straight edge is 1 side.",
+  "say": [
+   "Count each side one time.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
  }
 }

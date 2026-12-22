@@ -243,5 +243,35 @@
    "The volume is 15 mL."
   ],
   "answer": "15 mL"
+ },
+ "pre-2": {
+  "goal": "We find: 40 + 5 = ?",
+  "steps": [
+   "40 is 4 tens. 5 is 5 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 5 = 45."
+  ],
+  "why": "40 fills the tens. 5 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 5 = 45."
+  ],
+  "answer": "40 + 5 = 45."
+ },
+ "wedo-3": {
+  "goal": "We find: how much 3 spoons hold.",
+  "steps": [
+   "1 spoon is 5 mL.",
+   "2 spoons are 10 mL.",
+   "Add 5 more for spoon 3: 10 + 5.",
+   "So 3 spoons hold 15 mL."
+  ],
+  "why": "3 groups of 5 mL make 15 mL.",
+  "say": [
+   "Count in 5s.",
+   "5, 10, 15.",
+   "3 spoons: 15 mL."
+  ],
+  "answer": "3 spoons hold 15 mL."
  }
 }

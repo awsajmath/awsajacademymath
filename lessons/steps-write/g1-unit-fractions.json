@@ -340,5 +340,19 @@
    "1/2 of 10 is 5."
   ],
   "answer": "1/2 of 10 is 5."
+ },
+ "warm-2": {
+  "goal": "We find: 60 + 2 = ?",
+  "steps": [
+   "60 is 6 tens. 2 is 2 ones.",
+   "Put the tens and the ones together.",
+   "So 60 + 2 = 62."
+  ],
+  "why": "60 fills the tens. 2 fills the ones.",
+  "say": [
+   "60 is 6 tens.",
+   "60 + 2 = 62."
+  ],
+  "answer": "60 + 2 = 62."
  }
 }

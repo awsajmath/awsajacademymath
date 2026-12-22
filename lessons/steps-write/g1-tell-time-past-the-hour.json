@@ -215,5 +215,34 @@
    "It is 25 minutes past 6."
   ],
   "answer": "The time is 25 minutes past 6. Circle a) 25 minutes past 6."
+ },
+ "exit-1": {
+  "goal": "We find: another way to say 15 minutes past 9.",
+  "steps": [
+   "At 15 minutes past, the long hand points to 3.",
+   "From 12 to 3 is a quarter of the way around.",
+   "The time is after 9, not before 9.",
+   "So it is a) quarter past 9."
+  ],
+  "why": "15 minutes is a quarter of an hour.",
+  "say": [
+   "15 minutes is a quarter hour.",
+   "It is quarter past 9."
+  ],
+  "answer": "15 minutes past 9 is a) quarter past 9."
+ },
+ "pre-2": {
+  "goal": "We find: is the minute hand long or short?",
+  "steps": [
+   "A clock has 2 hands.",
+   "The hour hand is the short hand.",
+   "So the minute hand is the long hand."
+  ],
+  "why": "The long hand reaches the minute marks.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour."
+  ],
+  "answer": "The minute hand is long."
  }
 }

@@ -279,5 +279,54 @@
    "305 − 128 = 177."
   ],
   "answer": "305 − 128 = 177."
+ },
+ "warm-1": {
+  "goal": "We find: 3 fourths = ? eighths",
+  "steps": [
+   "1 fourth is the same as 2 eighths.",
+   "3 fourths is 3 groups of 2 eighths.",
+   "So 3 fourths = 6 eighths."
+  ],
+  "why": "Each fourth is cut into 2 eighths.",
+  "say": [
+   "1 fourth is 2 eighths.",
+   "3 × 2 = 6.",
+   "3 fourths is 6 eighths."
+  ],
+  "answer": "3 fourths = 6 eighths."
+ },
+ "wedo-3": {
+  "goal": "We find: the estimate, then 247 × 4.",
+  "steps": [
+   "247 is close to 250. 250 × 4 = 1,000.",
+   "4 × 200 = 800. 4 × 40 = 160. 4 × 7 = 28.",
+   "800 + 160 + 28 = 988.",
+   "988 is close to 1,000. It makes sense.",
+   "So the estimate is 1,000 and 247 × 4 = 988."
+  ],
+  "why": "247 is a little less than 250, so 988 is a little less than 1,000.",
+  "say": [
+   "250 × 4 = 1,000.",
+   "800 + 160 + 28 = 988.",
+   "988 is close to 1,000."
+  ],
+  "answer": "The estimate is 1,000. 247 × 4 = 988."
+ },
+ "youdo-5": {
+  "goal": "We decide: who is correct about 245 × 5?",
+  "steps": [
+   "200 × 5 = 1,000. There is more to add. Rashid is correct.",
+   "5 × 5 = 25. It ends in 5. Talal is correct.",
+   "1,000 + 200 + 25 = 1,225.",
+   "So circle Both. 245 × 5 = 1,225."
+  ],
+  "why": "1,225 is greater than 1,000 and it ends in 5.",
+  "say": [
+   "200 × 5 = 1,000.",
+   "40 × 5 = 200.",
+   "5 × 5 = 25.",
+   "1,225. Both are correct."
+  ],
+  "answer": "Both are correct. 245 × 5 = 1,225."
  }
 }

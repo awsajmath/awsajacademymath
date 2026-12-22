@@ -128,5 +128,21 @@
   ],
   "answer": "There are 5 equal groups of 4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: is 3 the same as 3?",
+  "steps": [
+   "Draw 3 dots and 3 dots.",
+   "Match them 1 to 1.",
+   "No dots are left over.",
+   "So yes, 3 is the same as 3."
+  ],
+  "why": "Both rows have 3 dots, so they are equal.",
+  "say": [
+   "No dots are left over.",
+   "3 is the same as 3.",
+   "3 is equal to 3."
+  ],
+  "answer": "Yes, 3 is the same as 3."
  }
 }

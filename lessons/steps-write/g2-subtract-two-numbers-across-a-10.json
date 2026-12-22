@@ -242,5 +242,69 @@
    "Khalid has 108 marbles."
   ],
   "answer": "Khalid has 108 marbles."
+ },
+ "warm-2": {
+  "goal": "We find: 50, 100, ?",
+  "steps": [
+   "50 to 100 is 50 more.",
+   "Every number goes up 50.",
+   "100 and 50 more is 150.",
+   "So the missing number is 150."
+  ],
+  "why": "We count on in 50s. Every jump is the same size.",
+  "say": [
+   "Count on in 50s.",
+   "50, 100, 150."
+  ],
+  "answer": "The missing number is 150."
+ },
+ "exit-1": {
+  "goal": "We decide: does 325 − 119 need an exchange? What is left?",
+  "steps": [
+   "Ones: 5 is not enough to take 9. Yes, exchange a ten.",
+   "Ones: 15 − 9 = 6.",
+   "Tens: 1 − 1 = 0.",
+   "Hundreds: 3 − 1 = 2.",
+   "So Yes, and 325 − 119 = 206."
+  ],
+  "why": "5 ones is less than 9 ones, and we exchange 1 ten.",
+  "say": [
+   "5 is not enough. Exchange.",
+   "15 − 9 = 6.",
+   "325 − 119 = 206."
+  ],
+  "answer": "Yes, it needs an exchange. 325 − 119 = 206."
+ },
+ "pre-0": {
+  "goal": "We find: 11 ones − 5 ones = ? ones",
+  "steps": [
+   "Start with 11. Take away 1: 10 are left.",
+   "Take away 4 more: 10 − 4 = 6.",
+   "So 11 ones − 5 ones = 6 ones."
+  ],
+  "why": "5 is 1 and 4, and we take both parts.",
+  "say": [
+   "11 − 1 = 10.",
+   "10 − 4 = 6.",
+   "6 ones are left."
+  ],
+  "answer": "11 ones − 5 ones is 6 ones."
+ },
+ "youdo-7": {
+  "goal": "We find: the total for both classes.",
+  "steps": [
+   "3B, ones: exchange a ten. 16 − 8 = 8.",
+   "3B: 426 − 118 = 308.",
+   "Both: 426 + 308. Ones: 6 + 8 = 14.",
+   "426 + 308 = 734.",
+   "So both classes collect 734 riyals."
+  ],
+  "why": "3B is 118 less than 3A, and both means put together.",
+  "say": [
+   "426 − 118 = 308.",
+   "426 + 308 = 734.",
+   "734 riyals in total."
+  ],
+  "answer": "Class 3B collects 308 riyals. Both classes collect 734 riyals."
  }
 }

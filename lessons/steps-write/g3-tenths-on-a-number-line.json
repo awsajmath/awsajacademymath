@@ -236,5 +236,100 @@
    "Count each jump to the arrow."
   ],
   "answer": "The arrow is at 2.5, halfway between 2 and 3."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 0.8 when we count in tenths.",
+  "steps": [
+   "Each step is 1 tenth more.",
+   "8 tenths and 1 more tenth is 9 tenths.",
+   "So the next number is 0.9."
+  ],
+  "why": "0.8 + 0.1 = 0.9.",
+  "say": [
+   "0.6, 0.7, 0.8, 0.9.",
+   "9 tenths is 0.9."
+  ],
+  "answer": "The next number is 0.9."
+ },
+ "pre-1": {
+  "goal": "We find: what comes after 0.9 when we count in tenths.",
+  "steps": [
+   "0.9 is 9 tenths.",
+   "1 more tenth makes 10 tenths.",
+   "So 10 tenths = 1. After 0.9 comes 1."
+  ],
+  "why": "10 tenths make 1 whole.",
+  "say": [
+   "9 tenths and 1 more tenth.",
+   "10 tenths make 1 whole.",
+   "After 0.9 comes 1."
+  ],
+  "answer": "After 0.9 comes 1."
+ },
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The minute hand goes all the way around the clock.",
+   "Count in 5s for the 12 numbers: 5, 10, 15 ... 55, 60.",
+   "So 1 hour is 60 minutes."
+  ],
+  "why": "12 groups of 5 minutes is 60 minutes.",
+  "say": [
+   "Count in 5s.",
+   "12 × 5 = 60.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "wedo-2": {
+  "goal": "We decide: does 1.10 come after 1.9?",
+  "steps": [
+   "1.9 is 1 whole and 9 tenths.",
+   "1 more tenth makes 10 tenths.",
+   "10 tenths make 1 whole: 1 + 1 = 2.",
+   "1.10 has only 1 tenth, the same as 1.1. It is less than 1.9.",
+   "So circle False. After 1.9 comes 2."
+  ],
+  "why": "1.9 + 0.1 = 2, because 10 tenths make 1 whole.",
+  "say": [
+   "10 tenths make 1 whole.",
+   "1.9 and 1 more tenth.",
+   "After 1.9 comes 2."
+  ],
+  "answer": "False. After 1.9 comes 2."
+ },
+ "wedo-3": {
+  "goal": "We find: how much is each of the 5 equal intervals from 0 to 1?",
+  "steps": [
+   "0 to 1 is 10 tenths.",
+   "5 equal intervals: 10 tenths ÷ 5 = 2 tenths.",
+   "2 tenths is 0.2.",
+   "So circle b) 0.2."
+  ],
+  "why": "0.2, 0.4, 0.6, 0.8, 1 is 5 jumps of 0.2.",
+  "say": [
+   "0 to 1 is 10 tenths.",
+   "10 ÷ 5 = 2.",
+   "2 tenths is 0.2."
+  ],
+  "answer": "Each interval is 0.2, so we circle b)."
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers between 2 and 3.",
+  "steps": [
+   "2.5 is 2 ones and 5 tenths. Yes.",
+   "3.2 is after 3. No.",
+   "2.9 is 2 ones and 9 tenths. Yes.",
+   "1.3 is before 2. No.",
+   "So circle 2.5 and 2.9."
+  ],
+  "why": "2.5 and 2.9 are more than 2 and less than 3.",
+  "say": [
+   "2.5 is between 2 and 3.",
+   "2.9 is between 2 and 3.",
+   "3.2 is after 3.",
+   "1.3 is before 2."
+  ],
+  "answer": "2.5 and 2.9 are between 2 and 3."
  }
 }

@@ -92,5 +92,68 @@
    "63 − 27 = 36."
   ],
   "answer": "63 − 27 = 36."
+ },
+ "pre-1": {
+  "goal": "We find: 40 + ? = 100",
+  "steps": [
+   "40 is 4 tens. 100 is 10 tens.",
+   "4 + 6 = 10. We need 6 tens.",
+   "So 40 + 60 = 100."
+  ],
+  "why": "40 and 60 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 60.",
+   "40 + 60 = 100."
+  ],
+  "answer": "40 + 60 = 100."
+ },
+ "youdo-2": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "65 + ? = 100: add the jumps: 5 + 30 = 35.",
+   "17 + ? = 100: add the jumps: 3 + 80 = 83.",
+   "So 65 + 35 = 100 and 17 + 83 = 100."
+  ],
+  "why": "17 and 83 are the 2 parts of 100.",
+  "say": [
+   "65 + 35 = 100.",
+   "17 + 83 = 100."
+  ],
+  "answer": "65 + 35 = 100, 17 + 83 = 100."
+ },
+ "wedo-1": {
+  "goal": "We decide: which pairs make 100?",
+  "steps": [
+   "The ones must make 10 and the tens must make 9.",
+   "45 + 55: ones 10, tens 9. Yes.",
+   "64 + 46: ones 10, tens 10. That is 110. No.",
+   "61 + 39: ones 10, tens 9. Yes.",
+   "25 + 85: ones 10, tens 10. That is 110. No.",
+   "So circle Yes, No, Yes, No."
+  ],
+  "why": "10 ones and 9 tens make 100.",
+  "say": [
+   "Ones make 10.",
+   "Tens make 9.",
+   "That makes 100."
+  ],
+  "answer": "45 + 55 and 61 + 39 make 100. The other 2 pairs make 110."
+ },
+ "youdo-4": {
+  "goal": "We find: 73 + ? = 100.",
+  "steps": [
+   "100 seats. 73 are taken.",
+   "From 73 to 80 is 7.",
+   "From 80 to 100 is 20.",
+   "7 + 20 = 27.",
+   "So 27 seats are empty."
+  ],
+  "why": "73 + 27 = 100.",
+  "say": [
+   "73 and 7 is 80.",
+   "80 and 20 is 100.",
+   "27 seats are empty."
+  ],
+  "answer": "27 seats are empty: 73 + 27 = 100."
  }
 }

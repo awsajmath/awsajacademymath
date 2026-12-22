@@ -75,5 +75,194 @@
    "618 − 245 = 373."
   ],
   "answer": "618 − 245 = 373."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, ?, 40",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "20 and 10 more is 30.",
+   "So the missing number is 30."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 30."
+ },
+ "pre-1": {
+  "goal": "We find: 0, 5, 10, ?",
+  "steps": [
+   "0 to 5 is 5 more.",
+   "Every number goes up 5.",
+   "10 and 5 more is 15.",
+   "So the missing number is 15."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "0, 5, 10, 15."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "ido-0": {
+  "goal": "We find: the best scale for 0 to 70 km.",
+  "steps": [
+   "1s need 70 jumps. That is too many.",
+   "10s need 7 jumps. 70 lands on a mark.",
+   "100s: the first jump goes past 70.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the greatest number in a few equal jumps.",
+  "say": [
+   "The greatest is 70.",
+   "10s fit in 7 jumps.",
+   "Circle 10s."
+  ],
+  "answer": "The best scale is b) 10s."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers in 30, □, 50, □, 70.",
+  "steps": [
+   "The scale goes up in 10s.",
+   "30 + 10 = 40.",
+   "50 + 10 = 60.",
+   "So the scale is 30, 40, 50, 60, 70."
+  ],
+  "why": "Every jump on a scale is the same size.",
+  "say": [
+   "Jump 10 each time.",
+   "30, 40, 50.",
+   "60, 70."
+  ],
+  "answer": "The missing numbers are 40 and 60."
+ },
+ "wedo-2": {
+  "goal": "We find: the best scale for 2, 6, 8 and 12.",
+  "steps": [
+   "1s need 12 jumps. That is a lot.",
+   "2s need 6 jumps. 2, 6, 8 and 12 are all on marks.",
+   "10s and 100s are too big. The numbers miss the marks.",
+   "So circle b) 2s."
+  ],
+  "why": "All the numbers are in the 2s count, and 2s need only 6 jumps.",
+  "say": [
+   "The greatest is 12.",
+   "Count in 2s to 12.",
+   "Circle 2s."
+  ],
+  "answer": "The best scale is b) 2s."
+ },
+ "wedo-3": {
+  "goal": "We find: what the cyclist did from hour 3 to hour 4.",
+  "steps": [
+   "At hour 3 the distance is 30 km.",
+   "At hour 4 the distance is still 30 km.",
+   "The distance did not change.",
+   "So the cyclist stopped. Circle a)."
+  ],
+  "why": "A flat line means the distance stays the same.",
+  "say": [
+   "The line is flat.",
+   "30 km and 30 km.",
+   "The cyclist stopped."
+  ],
+  "answer": "The cyclist a) stopped."
+ },
+ "youdo-0": {
+  "goal": "We find: 0, 5, 10, □, □, 25.",
+  "steps": [
+   "The jumps are 5.",
+   "10 + 5 = 15.",
+   "15 + 5 = 20.",
+   "So the scale is 0, 5, 10, 15, 20, 25."
+  ],
+  "why": "20 + 5 = 25, and 25 is the next number on the scale.",
+  "say": [
+   "Jump 5 each time.",
+   "5, 10, 15.",
+   "20, 25."
+  ],
+  "answer": "The missing numbers are 15 and 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the axis for time.",
+  "steps": [
+   "A graph has an axis across and an axis up.",
+   "The hours 1, 2, 3, 4 are written along the bottom.",
+   "So time goes across. Circle a)."
+  ],
+  "why": "Time goes on the horizontal axis, and that axis goes across.",
+  "say": [
+   "Find the hours.",
+   "They go along the bottom.",
+   "Time goes across."
+  ],
+  "answer": "Time goes on the axis a) across."
+ },
+ "youdo-3": {
+  "goal": "We find: the best scale for 100, 300, 400 and 500.",
+  "steps": [
+   "1s need 500 jumps. That is too many.",
+   "10s need 50 jumps. That is still too many.",
+   "100s need 5 jumps. Every number is on a mark.",
+   "So circle c) 100s."
+  ],
+  "why": "100s reach 500 in only 5 equal jumps.",
+  "say": [
+   "The greatest is 500.",
+   "100s fit in 5 jumps.",
+   "Circle 100s."
+  ],
+  "answer": "The best scale is c) 100s."
+ },
+ "youdo-4": {
+  "goal": "We find: the number Ali missed.",
+  "steps": [
+   "The jumps are 2: 0, 2, 4.",
+   "From 4 to 8 is a jump of 4. That is not equal.",
+   "4 + 2 = 6.",
+   "So Ali missed 6. All the jumps must be 2."
+  ],
+  "why": "A scale must have equal jumps.",
+  "say": [
+   "Count in 2s.",
+   "0, 2, 4, 6, 8, 10.",
+   "Ali missed 6."
+  ],
+  "answer": "Ali missed 6. The jumps must all be 2."
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "Time goes across. That is the horizontal axis: True.",
+   "A ruler makes straight lines between points: True.",
+   "0, 5, 10, 20 jumps 5, then 5, then 10: False.",
+   "So circle True, True, False."
+  ],
+  "why": "A scale needs equal jumps, and 10 to 20 is a bigger jump.",
+  "say": [
+   "Time goes across.",
+   "Join points with a ruler.",
+   "A scale has equal jumps."
+  ],
+  "answer": "True, True, False."
+ },
+ "youdo-7": {
+  "goal": "We find: the cakes after 3 hours and after 5 hours.",
+  "steps": [
+   "10 cakes each hour.",
+   "3 hours: 10 + 10 + 10 = 30.",
+   "5 hours: 5 × 10 = 50.",
+   "So it is 30 cakes after 3 hours and 50 cakes after 5 hours."
+  ],
+  "why": "Each hour adds 1 more group of 10 cakes.",
+  "say": [
+   "10, 20, 30.",
+   "5 groups of 10 is 50.",
+   "30 cakes, then 50 cakes."
+  ],
+  "answer": "30 cakes after 3 hours. 50 cakes after 5 hours."
  }
 }

@@ -202,5 +202,20 @@
    "A sphere has 0 edges."
   ],
   "answer": "A sphere has 0 edges."
+ },
+ "warm-3": {
+  "goal": "We find: 35, 45, ?",
+  "steps": [
+   "35 to 45 is 10 more.",
+   "Every number goes up 10.",
+   "45 and 10 more is 55.",
+   "So the missing number is 55."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "35, 45, 55."
+  ],
+  "answer": "The missing number is 55."
  }
 }

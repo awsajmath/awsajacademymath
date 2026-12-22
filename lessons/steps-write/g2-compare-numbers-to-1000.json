@@ -367,5 +367,50 @@
    "Write 0 or 1."
   ],
   "answer": "The digit is 0 or 1: 621 > 604 and 621 > 614."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
+ },
+ "warm-3": {
+  "goal": "We find: 10 more than 46.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 46 is 56."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 46 + 10.",
+   "10 more than 46 is 56."
+  ],
+  "answer": "10 more than 46 is 56."
+ },
+ "warm-2": {
+  "goal": "We find: 50 more than 150.",
+  "steps": [
+   "150 is 1 hundred and 50.",
+   "50 and 50 more make 100.",
+   "So 50 more than 150 is 200."
+  ],
+  "why": "Two 50s make 1 hundred.",
+  "say": [
+   "Start at 150.",
+   "Jump on 50.",
+   "50 more than 150 is 200."
+  ],
+  "answer": "50 more than 150 is 200."
  }
 }

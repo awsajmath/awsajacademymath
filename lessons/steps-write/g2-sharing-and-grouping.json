@@ -268,5 +268,68 @@
    "16 ÷ 2 = 8."
   ],
   "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+ },
+ "warm-1": {
+  "goal": "We find: 15, ?, 25",
+  "steps": [
+   "The rule is: count in 5s.",
+   "Each number is 5 more than the one before.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "15, 20, 25."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "youdo-4": {
+  "goal": "We find: how many boxes of 10 for 40 cakes.",
+  "steps": [
+   "Each box holds 10 cakes.",
+   "Count in 10s to 40: 10, 20, 30, 40.",
+   "That is 4 tens. 40 ÷ 10 = 4.",
+   "So circle 4. We need 4 boxes."
+  ],
+  "why": "4 tens make 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "That is 4 tens.",
+   "4 boxes."
+  ],
+  "answer": "There are 4 boxes."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 12 shared into 4 groups 3 in each?",
+  "steps": [
+   "Share 12 into 4 equal groups: 12 ÷ 4 = 3.",
+   "Check: 3 + 3 + 3 + 3 = 12.",
+   "So circle True. There are 3 in each group."
+  ],
+  "why": "4 groups of 3 make 12.",
+  "say": [
+   "12 shared into 4 groups.",
+   "3 in each group.",
+   "It is true."
+  ],
+  "answer": "True. 12 ÷ 4 = 3."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways to put 12 into equal groups.",
+  "steps": [
+   "2 groups: 6 in each. 12 ÷ 2 = 6.",
+   "3 groups: 4 in each. 12 ÷ 3 = 4.",
+   "4 groups: 3 in each. 12 ÷ 4 = 3.",
+   "6 groups, 1 group and 12 groups work too.",
+   "So 3 ways are 12 ÷ 2 = 6, 12 ÷ 3 = 4 and 12 ÷ 4 = 3."
+  ],
+  "why": "Equal groups have the same number and none left over.",
+  "say": [
+   "12 ÷ 2 = 6.",
+   "12 ÷ 3 = 4.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "3 ways are 12 ÷ 2 = 6, 12 ÷ 3 = 4 and 12 ÷ 4 = 3."
  }
 }
