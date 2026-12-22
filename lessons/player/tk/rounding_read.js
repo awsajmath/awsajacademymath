@@ -150,7 +150,8 @@
     const ok = it => it && (!an.length || has(an, it.val));
     if (places.length > 1) {
       // each number has its own place ("Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000")
-      if (U.length > 1) { const pair = U.map(n => { const p = near.find(x => x.i > n.i); return p ? item(n.raw, p.e) : null; });
+      // ("Round 86 to the nearest 10. Then to the nearest 100. to the nearest 10: 90": 90 is the first answer, not a number to round)
+      if (U.length > 1 && !U.slice(1).every(n => places.some(e => { const x = item(U[0].raw, e); return x && x.val === val(n.raw); }))) { const pair = U.map(n => { const p = near.find(x => x.i > n.i); return p ? item(n.raw, p.e) : null; });
         if (pair.every(ok) && pair.length <= 6) return { kind: 'list', items: pair }; }
       const it = places.sort((x, y) => x - y).map(e => item(U[0].raw, e)); return it.every(Boolean) && (it.every(ok) || (!byAns && it.some(ok))) && it.length <= 6 ? { kind: 'table', items: it } : null;
     }

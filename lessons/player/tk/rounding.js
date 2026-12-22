@@ -158,7 +158,7 @@
     const W = DW;
     if (st >= 6) {
       // the check: the number, "rounds to", the answer, and the number line under it
-      const fs = Math.min(76, (N() ? W - 40 : 330) / numW(it, 1)), as = Math.min(80, (N() ? W - 60 : 300) / tw(it.ansS, 1)), aw = tw(it.ansS, as) + 36;
+      const fs = Math.min(76, (N() ? W - 40 : 300) / numW(it, 1)), as = Math.min(80, (N() ? W - 60 : 250) / tw(it.ansS, 1)), aw = tw(it.ansS, as) + 36;
       let g, y0; const q0 = numW(it, fs), y = fs + 18;
       if (N()) { const q = number(it, (W - q0) / 2, y, fs, { circle: true, under: true }); g = q.g + T(W / 2, y + 62, 'rounds to', { s: 28, c: SOFT }) + R((W - aw) / 2, y + 82, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(W / 2, y + 82 + as * 0.98, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 82 + as * 1.24 + 128; }
       else { const mid = tw('rounds to', 27) + 36, x = (W - q0 - mid - aw) / 2, q = number(it, x, y, fs, { circle: true, under: true }), ax = x + q0 + mid; g = q.g + T(x + q0 + mid / 2, y - 8, 'rounds to', { s: 27, c: SOFT }) + R(ax, y - fs * 0.36 - as * 0.62, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(ax + aw / 2, y - fs * 0.36 + as * 0.36, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 146; }
