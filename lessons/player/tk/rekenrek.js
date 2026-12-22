@@ -12,7 +12,7 @@
   // (fluid: s._rh is the row height draw picks for the room's shape)
   const X0 = 66;
   const geo = s => {
-    const big = s.rows.length > 2, r = big ? 19 : 33, D = 2 * r + 2, X1 = X0 + 10 * D + 10 + Math.round(1.6 * D), W = X1 + 36;
+    const big = s.rows.length > 2, r = !big ? 33 : s.rows.length < 5 ? 28 : 19, D = 2 * r + 2, X1 = X0 + 10 * D + 10 + Math.round(1.6 * D), W = X1 + 36;
     const rh = s._rh || (big ? 46 : 88); return { r, D, rh, X1, W, H: 30 + s.rows.length * rh };
   };
   const bx = (G, j, c) => j < c ? X0 + G.r + j * G.D + (j >= 5 ? 10 : 0) : G.X1 - G.r - (9 - j) * G.D - (j < 5 ? 10 : 0);
@@ -72,7 +72,7 @@
     if (k === 'share' && !J.grp && J.k === 2 && J.w <= 20 && J.r >= 1) { const { w, r } = J; if (J.role === 'w') return null; go(`Slide ${SP('y', w)}.`, S => { S.rows = fill(2, w); S.mk = {}; S.rl = {}; }); go(`${J.dq ? 'Double' : J.unit === 'half' ? 'Half' : 'Shared by 2'} means 2 equal rows.`, S => { S.rows = [r, r]; rowm(S, 0, 0, r, 'o'); rowm(S, 1, 0, r, 'g'); }); go(`Each row has ${bl(r)}.`, S => { S.rl = { 0: [r, 'a'], 1: [r, 'a'] }; }); return st; }
     // equal groups: a group is a row
     if (/^(times|skip|groups)$/.test(k) || k === 'share' && J.grp) { const m = k === 'skip' ? J.d : k === 'share' ? J.k : J.m, n = k === 'skip' ? J.last : k === 'share' ? J.w : k === 'groups' ? J.n : J.r, g = n / m; if (!Number.isInteger(g) || g < 1 || g > 10 || m < 1 || m > 10 || (k === 'times' && J.role !== 'r')) return null; if (k === 'skip') J.n = n;
-      const R = c => { const q = Array.from({ length: g <= 2 ? 2 : 10 }, () => 0); for (let i = 0; i < c; i++) q[i] = m; return q; }; go(`Slide 1 row of ${SP('o', m)}.`, S => { S.rows = R(1); S.mk = {}; S.rl = {}; }); go(k === 'share' ? `Slide rows of ${m} to make ${SP('y', n)}.` : `Make ${SP('g', g)} ${g === 1 ? 'row' : 'rows'} of ${SP('o', m)}.`, S => { S.rows = R(g); });
+      const R = c => { const q = Array.from({ length: Math.max(2, g) }, () => 0); for (let i = 0; i < c; i++) q[i] = m; return q; }; go(`Slide 1 row of ${SP('o', m)}.`, S => { S.rows = R(1); S.mk = {}; S.rl = {}; }); go(k === 'share' ? `Slide rows of ${m} to make ${SP('y', n)}.` : `Make ${SP('g', g)} ${g === 1 ? 'row' : 'rows'} of ${SP('o', m)}.`, S => { S.rows = R(g); });
       go(k === 'share' ? `Count the rows: ${up(1, g, 1, 1)}.` : k === 'groups' ? `There are ${bl(g)} groups of ${bl(m)}.` : `Count in ${m}s: ${up(m, n, m, 1)}.`, S => { for (let i = 0; i < g; i++) S.rl[i] = [k === 'share' || k === 'groups' ? i + 1 : (i + 1) * m, i === g - 1 ? 'a' : 'g']; }); return st; }
     return null;
   }

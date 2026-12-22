@@ -30,11 +30,12 @@
       const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.it.length, i0 = s0.it[0]; if (!n) return null;
       const gr = []; s0.it.forEach(x => { const k = x.k + x.c, g = gr.find(y => y.id === k); if (g) g.n++; else gr.push({ id: k, k: x.k, c: x.c, n: 1 }); });
       const R = C.read(P), t = R.q.replace(/\s+/g, ' '), one = gr.length === 1, w = one ? [i0.k, nameP(i0.k).toLowerCase()] : ['one', 'things'], yes = /\byes\b/i.test(R.at), no = /\bno\b/i.test(R.at);
-      ctx._obk = s0.it.map(x => [x.k, x.c]); ctx._obg = null;
+      ctx._obk = s0.it.map(x => [x.k, x.c]); ctx._obg = null; ctx._obp = 0;
       // "Can each dog have a bone?": 1 to 1
       const ea = t.match(/\b(?:can|for) each ([a-z]+)/i);
       if (ea && gr.length === 2) { const x = ea[1].toLowerCase(), y = (t.match(/\bhave (?:a|an|1|the) ([a-z]+)/i) || t.match(/\b(seat|hat|cup)s?\b/i) || [0, gr[1].k])[1].toLowerCase(), a = gr[0].n, b = gr[1].n, ok = b >= a;
-        if ((yes || no) && yes !== ok) return null; const J = { kind: 'match', a, b, x, y, yes: ok }, sc = C.scenes(J, w); ctx._obg = gr.map(g => [g.k, g.c]); return sc && C.fromScenes(J, sc); }
+        if ((yes || no) && yes !== ok) return null; const J = { kind: 'match', a, b, x, y, yes: ok }, sc = C.scenes(J, w), is = (g, q) => g.k === q || (g.k === 'teddy' && /^(bear|child)$/.test(q)); ctx._obg = gr.map((g, i) => is(g, i ? y : x) ? [g.k, g.c] : null);        // a picture that is not the word: a plain counter
+        ctx._obp = 1; return sc && C.fromScenes(J, sc); }
       // "Circle the greatest group": count each group, then look for the number
       const mo = t.match(/\b(greatest|most|smallest|fewest)\b/i);
       if (mo && gr.length > 1 && gr.length < 5 && gr.every(g => g.n <= 10)) { const lo = /^[sf]/i.test(mo[1]), v = gr.map(g => g.n), r = lo ? Math.min(...v) : Math.max(...v), i = v.indexOf(r), L = 'ABCD'[i];
@@ -120,7 +121,7 @@
     summary: ctx => { const s = ctx.s; return { n: s.it.length, kinds: s.it.map(x => x.k), hoops: s.hoops, inHoops: s.it.map(x => inHoop(s, x)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const PK = ctx._obk || [['apple', colOf('apple')]];
-      if (window.AwsajCount.scene(ctx, { pic: (c, t) => { const [k, col] = (ctx._obg && t.g != null && ctx._obg[t.g]) || PK[t.id % PK.length]; return W2.pic(k, col, -39, -39, 78); } })) return;
+      if (window.AwsajCount.scene(ctx, { pic: (c, t) => { if (ctx._obp && t.g != null && ctx._obg && !ctx._obg[t.g]) return `<circle r="34" fill="${window.AwsajCount.COL[t.g ? 'g' : 'o']}"/>`; const [k, col] = (ctx._obg && t.g != null && ctx._obg[t.g]) || PK[t.id % PK.length]; return W2.pic(k, col, -39, -39, 78); } })) return;
       const { s, v } = ctx, sel = new Set(ctx.sel && ctx.sel.ids || []), hh = ctx._hh = H(s, ctx.room ? ctx.room() : null);
       let g = `<rect class="w2-tray" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
         `<rect class="w2-mat" data-mat="1" x="6" y="${TRAY + 6}" width="${W - 12}" height="${hh - TRAY - 12}" rx="18"/>`;
