@@ -393,5 +393,20 @@
    "A full frame is 10."
   ],
   "answer": "10 counters fill a ten frame."
+ },
+ "pre-2": {
+  "goal": "We find: 16, 17, 18, ?",
+  "steps": [
+   "16 to 17 is 1 more.",
+   "Every number goes up 1.",
+   "18 and 1 more is 19.",
+   "So the missing number is 19."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "16, 17, 18, 19."
+  ],
+  "answer": "The missing number is 19."
  }
 }

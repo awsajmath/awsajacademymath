@@ -317,5 +317,69 @@
    "2,345 + 1,236 = 3,581."
   ],
   "answer": "2,345 + 1,236 = 3,581."
+ },
+ "warm-1": {
+  "goal": "We find: the improper fraction.",
+  "steps": [
+   "1 whole is 4 fourths.",
+   "3 fourths and 1 fourth are less than 1 whole.",
+   "5 fourths is more than 1 whole.",
+   "So 5 fourths is the improper fraction."
+  ],
+  "why": "In 5 fourths, the numerator 5 is greater than the denominator 4.",
+  "say": [
+   "4 fourths is 1 whole.",
+   "5 fourths is more.",
+   "5 fourths is improper."
+  ],
+  "answer": "5 fourths is the improper fraction."
+ },
+ "wedo-3": {
+  "goal": "We find: the greatest remainder when we divide by 4.",
+  "steps": [
+   "5 left: 4 of them make another group.",
+   "4 left: they make another group.",
+   "3 left: not enough for another group.",
+   "So the greatest remainder is 3."
+  ],
+  "why": "The remainder is always less than the number we divide by.",
+  "say": [
+   "The remainder is less than 4.",
+   "4 makes another group.",
+   "The greatest is 3."
+  ],
+  "answer": "The greatest remainder is 3."
+ },
+ "youdo-5": {
+  "goal": "We find: 50 ÷ 6.",
+  "steps": [
+   "Count in 6s: 6 × 8 = 48. 6 × 9 = 54 is too many.",
+   "50 − 48 = 2. There are 2 left.",
+   "2 is less than 6. We cannot make another group.",
+   "So circle a) 8 r 2."
+  ],
+  "why": "Check: 6 × 8 + 2 = 50.",
+  "say": [
+   "6 × 8 = 48.",
+   "2 are left.",
+   "50 ÷ 6 = 8 r 2."
+  ],
+  "answer": "50 ÷ 6 = 8 r 2. Circle a)."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "4 × 7 = 28. 29 − 28 = 1. 29 ÷ 4 = 7 r 1. True.",
+   "38 ÷ 5 = 6 r 8: 8 left is more than 5. Make another group.",
+   "5 × 7 = 35. 38 − 35 = 3. 38 ÷ 5 = 7 r 3.",
+   "So the first is True. The second is False."
+  ],
+  "why": "The remainder must be less than the number we divide by.",
+  "say": [
+   "29 ÷ 4 = 7 r 1. True.",
+   "8 makes another group of 5.",
+   "38 ÷ 5 = 7 r 3."
+  ],
+  "answer": "True. False (38 ÷ 5 = 7 r 3)."
  }
 }

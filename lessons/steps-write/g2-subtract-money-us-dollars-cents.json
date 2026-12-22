@@ -288,5 +288,53 @@
    "Circle QR 1 and 90 dh."
   ],
   "answer": "QR 1 and 90 dh"
+ },
+ "warm-2": {
+  "goal": "We find: 100 − 35 = ?",
+  "steps": [
+   "Take away the tens: 100 − 30 = 70.",
+   "Take away the ones: 70 − 5 = 65.",
+   "So 100 − 35 = 65."
+  ],
+  "why": "35 is 30 and 5. We take away both parts.",
+  "say": [
+   "Take away the tens.",
+   "100 − 35 = 65."
+  ],
+  "answer": "100 − 35 = 65."
+ },
+ "youdo-5": {
+  "goal": "We decide: is QR 6 − QR 2 and 40 dh = QR 4 and 40 dh?",
+  "steps": [
+   "Exchange QR 1 for 100 dh: QR 6 is QR 5 and 100 dh.",
+   "Riyals: 5 − 2 = 3.",
+   "Dirhams: 100 − 40 = 60.",
+   "QR 3 and 60 dh is left, not QR 4 and 40 dh.",
+   "So circle False. The answer is QR 3 and 60 dh."
+  ],
+  "why": "We must take the 40 dh away too, and it comes from 1 riyal.",
+  "say": [
+   "QR 1 is 100 dirhams.",
+   "5 − 2 = 3 riyals.",
+   "100 − 40 = 60 dirhams.",
+   "It is false."
+  ],
+  "answer": "False. QR 6 − QR 2 and 40 dh = QR 3 and 60 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: the difference between QR 5 and QR 4 and 85 dh.",
+  "steps": [
+   "The amounts are close. Count on is quick.",
+   "QR 5 is QR 4 and 100 dh.",
+   "85 dh + 15 dh = 100 dh.",
+   "So the difference is 15 dh. Circle count on."
+  ],
+  "why": "The gap is small, and it is quick to count on.",
+  "say": [
+   "The amounts are close.",
+   "Count on from 85 to 100.",
+   "The difference is 15 dirhams."
+  ],
+  "answer": "The difference is 15 dh. Count on, because the amounts are close."
  }
 }

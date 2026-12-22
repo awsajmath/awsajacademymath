@@ -261,5 +261,33 @@
    "325 + 487 = 812."
   ],
   "answer": "325 + 487 = 812."
+ },
+ "warm-1": {
+  "goal": "We find: 40 × 2 = ?",
+  "steps": [
+   "40 is 4 tens.",
+   "4 × 2 = 8. That is 8 tens.",
+   "So 40 × 2 = 80."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "4 tens times 2.",
+   "40 × 2 = 80."
+  ],
+  "answer": "40 × 2 = 80."
+ },
+ "pre-2": {
+  "goal": "We find: the order of 15, 9 and 12, smallest first.",
+  "steps": [
+   "9 has no tens. It is the smallest.",
+   "12 and 15 both have 1 ten. 2 ones is less than 5 ones.",
+   "So the order is 9, 12, 15."
+  ],
+  "why": "9 < 12 and 12 < 15.",
+  "say": [
+   "Start with the smallest.",
+   "9, 12, 15."
+  ],
+  "answer": "The order is 9, 12, 15."
  }
 }

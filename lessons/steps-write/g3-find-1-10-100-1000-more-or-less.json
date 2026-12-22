@@ -334,5 +334,47 @@
    "73 − 28 = 45."
   ],
   "answer": "73 − 28 = 45."
+ },
+ "warm-1": {
+  "goal": "We find: 4 × ? = 28",
+  "steps": [
+   "How many 4s make 28?",
+   "Count in 4s: 4, 8, 12, 16, 20, 24, 28. That is 7 counts.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "7 groups of 4 make 28.",
+  "say": [
+   "The missing number is 7.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
+ },
+ "pre-0": {
+  "goal": "We find: the hundreds in 3,615.",
+  "steps": [
+   "Write 3,615 in a place value chart.",
+   "Read each column: 3 thousands, 6 hundreds, 1 ten, 5 ones.",
+   "So 3,615 has 6 hundreds."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the hundreds column.",
+   "3,615 has 6 hundreds."
+  ],
+  "answer": "3,615 has 6 hundreds."
+ },
+ "pre-2": {
+  "goal": "We decide: do ten tens make one ten or one hundred?",
+  "steps": [
+   "Count 10 tens: 10, 20, 30 ... 100.",
+   "10 rods are the same size as 1 hundred flat.",
+   "So ten tens make one hundred."
+  ],
+  "why": "We can exchange 10 tens for 1 hundred.",
+  "say": [
+   "Count in tens to 100.",
+   "10 tens is 1 hundred."
+  ],
+  "answer": "Ten tens make one hundred."
  }
 }

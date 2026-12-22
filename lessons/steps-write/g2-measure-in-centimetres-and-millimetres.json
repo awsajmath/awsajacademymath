@@ -264,5 +264,71 @@
    "50 + 3 = 53."
   ],
   "answer": "46 + 7 = 53."
+ },
+ "exit-1": {
+  "goal": "We decide: is 85 mm the same as 8 cm and 5 mm?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "8 cm is 8 tens: 80 mm.",
+   "80 mm + 5 mm = 85 mm.",
+   "So circle Yes. 8 cm = 80 mm."
+  ],
+  "why": "It is one length, written 2 ways.",
+  "say": [
+   "1 cm is 10 mm.",
+   "8 cm is 80 mm.",
+   "80 + 5 = 85."
+  ],
+  "answer": "Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm."
+ },
+ "wedo-2": {
+  "goal": "We find: how to draw a line 5 cm and 6 mm long.",
+  "steps": [
+   "Put a dot at 0.",
+   "Count 5 cm. Then count 6 small spaces: 6 mm.",
+   "Put a dot there and join the dots.",
+   "5 cm is 50 mm. 50 + 6 = 56 mm.",
+   "So the line is 5 cm and 6 mm long. That is 56 mm."
+  ],
+  "why": "We start at 0, because length is the space from 0 to the end.",
+  "say": [
+   "Start at 0.",
+   "Count 5 cm.",
+   "Count 6 mm more."
+  ],
+  "answer": "The line is 5 cm and 6 mm long: 56 mm."
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw a line 5 cm and 7 mm long.",
+  "steps": [
+   "Put a dot at 0.",
+   "Count 5 cm. Then count 7 small spaces: 7 mm.",
+   "Put a dot there and join the dots.",
+   "5 cm is 50 mm. 50 + 7 = 57 mm.",
+   "So the line is 5 cm and 7 mm long. That is 57 mm."
+  ],
+  "why": "We start at 0, because length is the space from 0 to the end.",
+  "say": [
+   "Start at 0.",
+   "Count 5 cm.",
+   "Count 7 mm more."
+  ],
+  "answer": "The line is 5 cm and 7 mm long: 57 mm."
+ },
+ "wedo-3": {
+  "goal": "We find: 4 cm and 5 mm = ? mm",
+  "steps": [
+   "1 cm = 10 mm.",
+   "4 cm is 4 tens: 40 mm.",
+   "40 mm + 5 mm = 45 mm.",
+   "So circle 45 mm."
+  ],
+  "why": "4 cm is 40 mm, and 5 mm more is 45 mm.",
+  "say": [
+   "1 cm is 10 mm.",
+   "4 cm is 40 mm.",
+   "40 + 5 = 45."
+  ],
+  "answer": "4 cm and 5 mm is the same as 45 mm."
  }
 }

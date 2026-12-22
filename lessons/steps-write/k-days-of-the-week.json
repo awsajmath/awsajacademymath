@@ -91,5 +91,38 @@
    "There are 7 stars."
   ],
   "answer": "There are 7 stars."
+ },
+ "exit-1": {
+  "goal": "We find: the 2 weekend days.",
+  "steps": [
+   "School days are Sunday to Thursday.",
+   "Sunday and Monday are school days.",
+   "Friday and Saturday are not school days.",
+   "So the weekend is Friday and Saturday. Circle them."
+  ],
+  "why": "We go to school 5 days. The other 2 days are the weekend.",
+  "say": [
+   "We go to school on Sunday.",
+   "Friday is the weekend.",
+   "Saturday is the weekend."
+  ],
+  "answer": "The weekend days are Friday and Saturday."
+ },
+ "youdo-5": {
+  "goal": "We find: all the school days.",
+  "steps": [
+   "School days are Sunday to Thursday.",
+   "Sunday is a school day. Friday is not.",
+   "Tuesday is a school day. Saturday is not.",
+   "Thursday is a school day.",
+   "So circle Sunday, Tuesday and Thursday."
+  ],
+  "why": "Friday and Saturday are the weekend.",
+  "say": [
+   "Sunday is a school day.",
+   "Tuesday is a school day.",
+   "Thursday is a school day."
+  ],
+  "answer": "The school days are Sunday, Tuesday and Thursday."
  }
 }

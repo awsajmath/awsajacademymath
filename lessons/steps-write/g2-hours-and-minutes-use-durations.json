@@ -362,5 +362,20 @@
    "56 + 37 = 93."
   ],
   "answer": "56 + 37 = 93."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hour = ? minutes",
+  "steps": [
+   "The minute hand goes around once in 1 hour.",
+   "Each number on the clock is 5 more minutes.",
+   "Count in 5s, 12 times: 5, 10, 15, 20 ... 55, 60.",
+   "So 1 hour is 60 minutes: circle 60."
+  ],
+  "why": "12 jumps of 5 minutes make 60 minutes.",
+  "say": [
+   "Once around is 1 hour.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour is 60 minutes."
  }
 }

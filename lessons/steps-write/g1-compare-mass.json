@@ -336,5 +336,19 @@
    "7 is bigger."
   ],
   "answer": "7 is bigger than 4. Circle 7."
+ },
+ "pre-2": {
+  "goal": "We find: the word that means harder to lift.",
+  "steps": [
+   "The book is harder to lift than the pencil.",
+   "The pencil is light. It is easy to lift.",
+   "So circle heavy."
+  ],
+  "why": "Heavy things are harder to lift.",
+  "say": [
+   "Heavy is harder to lift.",
+   "Light is easy to lift."
+  ],
+  "answer": "Heavy means harder to lift."
  }
 }

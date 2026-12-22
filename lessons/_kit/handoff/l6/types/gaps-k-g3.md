@@ -1,0 +1,462 @@
+# gaps-k-g3: K to Grade 3 problems that had no Steps type
+
+1472 problems in 419 lessons (K 111, G1 385, G2 510, G3 466). They had no type, so their Make it and See it steps were plain text. Code: lessons/player/cpa_types.js, between the GAPS K-G3 and GAPS G4-G5 lines. Write it: lessons/steps-write/<lesson>.json.
+
+## How it works
+- `gkPic` draws a picture from a short list, for example `["bar", [["", [[25, "25", "r"]]]]]`. The blocks are listed below.
+- `GK_D` holds the steps for 1163 problems, by lesson, as [Make it, See it], each step [words, picture]. "=" repeats the picture of the step before. The data stays text until its lesson is open.
+- `gkRules` writes the steps for the other 309: number facts, counting on and back, 1, 10 or 100 more, times after, comparing, digits in a number. `GK_L` lists the problems it may draw, so no other problem changes.
+- A problem is found by `gkKey(badge number + words)`. A problem on the You Do sheet has "sheet " in front, because a slide and a sheet can share the same words and number.
+- If the words of one of these problems change, its key changes and it goes back to plain text. Give it a new entry then.
+
+## Rules the steps follow
+- The answer is never in a Make it or See it step. The last See it step starts with "So" and says what to write or circle.
+- Warm-up and Check problems have See it only.
+- Word problems start with reading the story two times and circling its numbers.
+- Bars, number lines and fraction bars are to scale. Where a small part is drawn bigger, a caption says so.
+
+## Picture blocks
+A pic is one block, or a list of blocks one under another: [["bar", ...], ["eq", "..."]]. At most about 3 blocks. Keep it big and uncluttered. Colors: r red, b blue, g green, o orange, p purple, y gold, k black, m gray, e empty.
+- ["row", block, block, ...] side by side (last item may be {"gap": 40}). ["col", block, ...] one above another, left edges together.
+- ["t", "words", color, size 24] a caption (words that name what the picture shows; not a copy of the step).
+- ["eq", "{r:37} + [?] = {b:40}", size 40] number sentence: {r:..} colored, [] empty box, [?] gold box, [7] boxed 7.
+- ["opt", ["a) 14", ["b) 20","now"], ["c) 9","dim"]], {per}] choices; "now" = the one being checked, "dim" = already checked.
+- ["nl", lo, hi, step, {j: [[from, to, "+5", 1 now or 0 done]], m: {"8":"r","15":"?"}, l: label every n or [list], n: {"60":"1 hour"}}] number line, a tick each step; marks may be off the ticks. "e" as a mark is an empty box.
+- ["b10", hundreds, tens, ones, {x: [h,t,o] crossed out, a: [h,t,o] more in blue, lab: "46"}]. ["pvc", [1000,100,10,1], [counts], {x: [...], a: [...]}] place value counters (0.1 and 0.01 work too).
+- ["pv", ["Hundreds","Tens","Ones"], [["4","5","6"],["4","?","2"]], {hl: column or [columns] lit, names: ["A","B"], pt: column the decimal point follows}] digits in a place value chart.
+- ["cu", [[7,"r"],[5,"b"]], {x: 3 last ones crossed, lab, per: 10}] counters ("e" = empty ring). ["tf", 8, 5, {x, e: 1 empty squares lit}] ten frames.
+- ["grp", groups, each, {k: "ring"|"box", lab: "5" or [labels], t: "text instead of dots", c: ["r","b"], x: groups crossed}] equal groups. ["arr", rows, columns, {s: first s rows red, v: first v columns red, x: crossed, lab: 1 running totals (these give the total: use before the last row only with care)}].
+- ["bar", [["Sara", [[30,"30","r"],[12,"?","e"]]], ["Ali", [[30,"30","b"]]]], {top: "42", under: "?", right: "?"}] bar model; name "" for none.
+- ["cmp", "30 + 7", "5 tens", size] two sides with a ? circle for <, > or =.
+- ["trk", ["5","10","?","20"], {j: "+5" or [list], now: 1, x: [3], per}] a track of boxes: numbers, days, months, any words in order.
+- ["hs", 21, 60, {m: {"37":"r","47":"?"}, a: [[37,47]]}] rows of the hundred square.
+- ["mon", ["n10","n5","c50","c25"], {x: [2], q: 1 an empty place, lab}] QR notes (1 5 10 50 100 200 500) and dirham coins (1 5 10 25 50).
+- ["clk", hour, minute, {a: [from minute, to minute] gold arc, lab, r: 92}] ["dig", "15:45"].
+- ["fr", [[3,4,"3/4"],[2,4,"2/4","g"]], {g: [extra parts in green]}] fraction bars, wholes the same length, n can pass d. ["pie", [[3,4,"3/4"]]].
+- ["pw", "?", ["30","8"]] part-whole. ["tbl", [["","Tens"],["A","?"]], {hl: [[1,1]]}].
+- ["rect", ["6 cm","4 cm","6 cm","4 cm"] top right bottom left, {g: [columns, rows], r: width:height, t}] ["sh", "triangle|square|rectangle|circle|pentagon|hexagon|octagon" or points [[x,y]..] 0-100, {c, n: 1 sides numbered, v: 1 corners dotted, sl: "5 cm", lab, z: 130}] ["sol", "cube|cuboid|cylinder|cone|sphere|pyramid|prism", "name"].
+- ["ruler", 10, {o: [0, 6, "6 cm"] or a list, mm: 1, u: "cm"}] ["bal", "9 kg", "3 kg", -1 left heavier | 0 level | 1 right heavier] ["jug", max, step, level, {u: "mL", l: label every, lab}] ["thm", lo, hi, step, value, {to, lab}].
+- ["turn", start angle (0 up, 90 right), degrees turned (minus = counterclockwise), "label"] ["ang", degrees, {r: 1 right angle dashed, lab, len}].
+- ["grid", columns, rows, {f: [[x,y,color]], m: mirror line x, d: dots, a: arrows [x1,y1,x2,y2], p: shapes [[[x,y],..],color]}] from the top left, 0.
+- ["em", "🌙", "night", size 84] a big emoji with a word: things, day and night, story objects (K to G2 words need them). Do not show a pig.
+
+## Problems
+- g1-10-more-10-less: youdo-6, exit-1
+- g1-add-across-a-10: pre-0, youdo-5
+- g1-add-and-subtract-10s: pre-0
+- g1-add-by-making-10: warm-1 (rule), wedo-2, youdo-5
+- g1-add-equal-groups: warm-1 (rule), warm-2 (rule), pre-1, ido-1, youdo-6, youdo-7
+- g1-add-three-1-digit-numbers: ido-1, wedo-3, youdo-6
+- g1-add-to-the-next-10: pre-2, wedo-1, youdo-6, youdo-2, youdo-4 (rule), youdo-5, exit-1
+- g1-add-two-2-digit-numbers-across-a-10: warm-1, wedo-1, youdo-0, youdo-3, youdo-6, youdo-4, youdo-7, exit-1
+- g1-add-two-2-digit-numbers-not-across-a-10: pre-1, pre-2 (rule), youdo-5
+- g1-bonds-to-10: ido-1, wedo-0, youdo-0, youdo-3, youdo-6, youdo-2 (rule), youdo-4
+- g1-bonds-to-100-tens: wedo-2, wedo-3, youdo-0, youdo-3, youdo-6, youdo-2 (rule), youdo-4, youdo-5, youdo-7, exit-1
+- g1-calculate-with-money: warm-1 (rule)
+- g1-choose-notes-and-coins: youdo-6
+- g1-compare-amounts-of-money: pre-2, ido-2, wedo-1, wedo-2, wedo-3, youdo-3, youdo-6, youdo-2, youdo-5, exit-1
+- g1-compare-lengths-and-heights: pre-1 (rule), wedo-3, youdo-0, youdo-3, youdo-7
+- g1-compare-mass: pre-2, youdo-6
+- g1-compare-number-sentences: warm-2 (rule), pre-2, wedo-3, youdo-1, youdo-3, youdo-8, youdo-2, youdo-5, youdo-6, youdo-7, youdo-9
+- g1-compare-numbers: wedo-4, youdo-5, youdo-6, youdo-7, youdo-9, exit-1
+- g1-compare-objects: warm-2 (rule), youdo-6, youdo-7
+- g1-compare-volume-and-capacity: youdo-0, youdo-3, youdo-6
+- g1-count-edges-on-3d-shapes: warm-3 (rule)
+- g1-count-faces-on-3d-shapes: warm-3 (rule), youdo-3, youdo-6
+- g1-count-in-2s-5s-and-10s: pre-0 (rule), youdo-7, youdo-8, youdo-9
+- g1-count-in-3s: warm-1, pre-0 (rule), wedo-4, youdo-7, youdo-8
+- g1-count-money-pounds-and-pence: wedo-2, youdo-5, exit-1
+- g1-count-money-pounds-notes-and-coins-us-dollars-cents: youdo-7
+- g1-count-objects-to-100-by-making-10s: warm-1 (rule), warm-2 (rule), pre-0 (rule), youdo-0, youdo-1, youdo-2, youdo-6, youdo-7, youdo-8
+- g1-count-on-to-120: wedo-3
+- g1-count-vertices-on-2d-shapes: youdo-3
+- g1-describe-movement: youdo-6
+- g1-describe-turns: youdo-3, youdo-6
+- g1-divide-by-10: warm-1 (rule), youdo-3 (rule), youdo-6
+- g1-divide-by-2: warm-3 (rule), youdo-7
+- g1-divide-by-5: warm-1 (rule), youdo-3, youdo-6
+- g1-draw-2d-shapes: warm-1 (rule), warm-2
+- g1-draw-pictograms-2-5-and-10: warm-2 (rule), wedo-3, youdo-5, youdo-7
+- g1-equal-and-unequal-parts: warm-2 (rule)
+- g1-fact-families-addition-and-subtraction-bonds-within-20: ido-1, wedo-1, youdo-3, youdo-2, youdo-4, youdo-5, exit-1 (rule)
+- g1-find-a-half: warm-2 (rule)
+- g1-find-change-us-dollars-cents: pre-1 (rule), youdo-6
+- g1-find-the-whole: warm-2 (rule), youdo-7
+- g1-find-three-quarters: warm-2 (rule), wedo-3, youdo-4, youdo-7
+- g1-flexibly-partition-numbers-to-100: wedo-3, youdo-5, youdo-6, youdo-7
+- g1-four-operations-with-lengths-and-heights: wedo-1, wedo-2, youdo-6, youdo-2, youdo-4, youdo-5
+- g1-four-operations-with-mass: youdo-6, youdo-4, youdo-7
+- g1-four-operations-with-volume-and-capacity: pre-1 (rule), pre-2 (rule), wedo-3, youdo-7
+- g1-hours-in-a-day: warm-3 (rule), pre-2, wedo-0, wedo-2, wedo-3, youdo-3, youdo-1, youdo-2, youdo-5, youdo-7
+- g1-introduce-the-multiplication-symbol: warm-1, youdo-6, youdo-7
+- g1-introduction-to-parts-and-whole: youdo-3, youdo-6, youdo-5, youdo-7
+- g1-language-of-position: youdo-1, youdo-3, youdo-6
+- g1-lines-of-symmetry-on-shapes: warm-3 (rule)
+- g1-make-a-pound: warm-3 (rule), pre-1 (rule), youdo-1, youdo-3, youdo-4, youdo-7
+- g1-make-equal-groups: pre-2 (rule), youdo-6
+- g1-make-equal-groups-grouping: wedo-3, youdo-7
+- g1-make-equal-groups-sharing: youdo-7
+- g1-make-patterns-with-2d-and-3d-shapes: warm-1 (rule), warm-3 (rule), pre-2, youdo-0, youdo-3, youdo-6
+- g1-make-tally-charts: pre-1
+- g1-make-the-same-amount-us-dollars-cents: youdo-0, youdo-3, youdo-4, youdo-7
+- g1-measure-in-centimetres: pre-2
+- g1-measure-in-grams: pre-2 (rule), youdo-2, youdo-7
+- g1-measure-in-kilograms: pre-2 (rule), wedo-1, youdo-6, youdo-2, youdo-4, youdo-7
+- g1-measure-in-litres: warm-2 (rule), pre-1 (rule), wedo-2, youdo-2
+- g1-measure-in-metres: pre-1, youdo-0, youdo-2, youdo-3, youdo-4, youdo-6
+- g1-measure-in-millilitres: pre-2 (rule), wedo-3
+- g1-minutes-in-an-hour: pre-2, wedo-3, youdo-2, youdo-5, youdo-6
+- g1-missing-number-problems: pre-2
+- g1-mixed-addition-and-subtraction: warm-3 (rule), pre-0, youdo-7
+- g1-multiplication-sentences: pre-0, pre-1, youdo-6, youdo-7
+- g1-non-unit-fractions: youdo-3, youdo-6
+- g1-numbers-to-20: pre-2, youdo-6, youdo-9, exit-1
+- g1-o-clock-and-half-past: pre-1, youdo-6
+- g1-odd-and-even-numbers: pre-0 (rule), wedo-3, youdo-5, youdo-7
+- g1-order-lengths-and-heights: warm-1 (rule), youdo-6, youdo-4, youdo-7
+- g1-order-objects-and-numbers: warm-2 (rule), wedo-3, youdo-8
+- g1-partition-numbers-to-100: pre-1 (rule), wedo-4, youdo-0, youdo-1, youdo-2, youdo-5
+- g1-quarter-past-and-quarter-to: youdo-6
+- g1-recognise-2d-and-3d-shapes: warm-1 (rule), warm-3 (rule), youdo-3, youdo-6
+- g1-recognise-a-quarter: warm-2 (rule), youdo-6
+- g1-recognise-a-third: warm-2 (rule), youdo-6
+- g1-recognise-equal-groups: youdo-5
+- g1-recognise-tens-and-ones: warm-2, warm-3 (rule), pre-1 (rule), youdo-0, youdo-1, youdo-2
+- g1-recognise-three-quarters: warm-1, warm-3 (rule)
+- g1-related-facts: wedo-1, wedo-2, wedo-3, youdo-0, youdo-3, youdo-5, youdo-1, youdo-4, youdo-6, exit-1
+- g1-shape-patterns-with-turns: youdo-5, exit-1
+- g1-sort-2d-shapes: warm-3
+- g1-sort-3d-shapes: youdo-0, youdo-3
+- g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10: pre-0, youdo-0, youdo-4, exit-1
+- g1-subtract-across-10: warm-3, youdo-3
+- g1-subtract-from-a-10: warm-1, pre-2 (rule), wedo-1, youdo-3, exit-1
+- g1-subtract-two-2-digit-numbers-across-a-10: warm-3 (rule), pre-0, wedo-0, youdo-5, youdo-7, exit-1
+- g1-subtract-two-2-digit-numbers-not-across-a-10: warm-1, pre-1 (rule), pre-2 (rule), youdo-6
+- g1-tell-the-time-to-5-minutes: warm-0 (rule), pre-0 (rule)
+- g1-tell-time-past-the-hour: pre-2, exit-1
+- g1-temperature: wedo-3, youdo-0, youdo-1, youdo-3, youdo-6, youdo-5, exit-1
+- g1-the-10-times-table: warm-2 (rule), pre-0 (rule), wedo-2 (rule), youdo-5
+- g1-the-2-times-table: warm-3 (rule), pre-0 (rule), pre-2, wedo-3, youdo-4 (rule), youdo-5
+- g1-the-5-and-10-times-tables: pre-0 (rule), youdo-3, youdo-6, youdo-2, youdo-5
+- g1-the-5-times-table: pre-0 (rule), pre-2 (rule)
+- g1-two-step-problems-us-dollars-cents: warm-2 (rule), youdo-6, youdo-5, youdo-7
+- g1-unit-fractions: warm-2 (rule), youdo-1
+- g1-use-a-place-value-chart: youdo-7, youdo-8
+- g1-use-arrays: pre-0 (rule), youdo-0, youdo-1, youdo-3, youdo-6
+- g1-use-lines-of-symmetry-to-complete-shapes: youdo-7
+- g1-write-numbers-to-100-in-expanded-form: pre-1 (rule), wedo-3, youdo-3, youdo-4, youdo-6, youdo-7, youdo-8
+- g1-write-numbers-to-100-in-words: pre-0, pre-1, wedo-4, youdo-6, youdo-7, youdo-8
+- g2-add-10s-across-a-100: youdo-6, youdo-5, youdo-7
+- g2-add-1s-across-a-10: warm-1 (rule), pre-0 (rule), pre-2 (rule), wedo-2, youdo-4, youdo-5, youdo-7, exit-1
+- g2-add-2-digit-and-3-digit-numbers: warm-2 (rule), pre-1 (rule), youdo-3, youdo-4, exit-1
+- g2-add-and-subtract-100s: youdo-6, youdo-4 (rule)
+- g2-add-and-subtract-10s: youdo-4 (rule), youdo-5
+- g2-add-and-subtract-1s: wedo-3 (rule), youdo-7, exit-1
+- g2-add-and-subtract-capacity-and-volume: pre-1, wedo-2, youdo-4, youdo-7
+- g2-add-and-subtract-mass: pre-1, wedo-2, youdo-6, youdo-5, youdo-7
+- g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones: pre-0 (rule), pre-1 (rule)
+- g2-add-fractions: pre-0
+- g2-add-lengths: warm-2 (rule), wedo-2, youdo-6, youdo-5, youdo-7
+- g2-add-money-us-dollars-cents: warm-1 (rule), youdo-5
+- g2-add-two-numbers-across-a-10: warm-2 (rule), warm-3 (rule), exit-1
+- g2-add-two-numbers-across-a-100: pre-0, youdo-4, youdo-7, exit-1
+- g2-add-two-numbers-no-exchange: warm-3 (rule), pre-0 (rule), youdo-7, exit-1
+- g2-add-up-to-four-two-digit-numbers: warm-3, youdo-6, youdo-7
+- g2-apply-number-bonds-within-10: wedo-0, youdo-6, youdo-2, youdo-5 (rule), exit-1
+- g2-calculate-perimeter: pre-2
+- g2-collect-and-represent-data: pre-1 (rule)
+- g2-compare-and-order-non-unit-fractions: youdo-5, exit-1
+- g2-compare-and-order-unit-fractions: youdo-5
+- g2-compare-angles: youdo-5
+- g2-compare-capacity-and-volume: warm-3, pre-0 (rule), wedo-2, youdo-6, youdo-7
+- g2-compare-lengths: wedo-3, youdo-6, youdo-4, youdo-5
+- g2-compare-mass: pre-2 (rule), wedo-3, youdo-7
+- g2-compare-numbers-to-1000: warm-0 (rule), warm-2, warm-3 (rule), youdo-5, youdo-7, youdo-8
+- g2-compare-units-inches-feet-yards-and-centimetres: warm-3 (rule), pre-2, ido-2, wedo-3, youdo-5, youdo-7, exit-1
+- g2-complements-to-100: pre-1 (rule), wedo-1, youdo-2 (rule), youdo-4
+- g2-convert-pounds-and-pence-us-dollars-cents: pre-0 (rule), wedo-2, wedo-3, youdo-5, youdo-6
+- g2-count-in-50s: warm-3 (rule), youdo-4, youdo-6, exit-1
+- g2-days-and-hours: warm-3, pre-1, wedo-1, wedo-2, youdo-6, youdo-1, youdo-4, youdo-5, youdo-7
+- g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning: warm-3 (rule), wedo-2, wedo-3, youdo-3, youdo-7, exit-1
+- g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange: warm-2 (rule), wedo-3, youdo-7, exit-1
+- g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders: pre-2, wedo-2, wedo-3, youdo-6, youdo-4, youdo-7
+- g2-divide-by-3: warm-3 (rule), youdo-7
+- g2-divide-by-4: wedo-3, youdo-7
+- g2-divide-by-8: wedo-3, youdo-4, youdo-7
+- g2-draw-bar-charts: pre-0 (rule), wedo-2
+- g2-draw-pictograms: warm-0 (rule), warm-1 (rule), warm-2 (rule), youdo-4
+- g2-equivalent-capacities-and-volumes-litres-and-millilitres: ido-2, wedo-2, wedo-3, youdo-5, youdo-7
+- g2-equivalent-fractions-on-a-number-line: warm-2 (rule), pre-2
+- g2-equivalent-lengths-centimetres-and-millimetres: wedo-3, youdo-6, youdo-5
+- g2-equivalent-lengths-metres-and-centimetres: warm-2 (rule), pre-2 (rule), wedo-3, youdo-6, youdo-5
+- g2-equivalent-masses-kilograms-and-grams: wedo-3, youdo-4, youdo-5, youdo-7
+- g2-estimate-answers: warm-1 (rule), pre-1, ido-1, wedo-0, wedo-1, wedo-2, youdo-1, youdo-2, youdo-3, youdo-4, exit-1
+- g2-estimate-on-a-number-line-to-1000: warm-3 (rule), pre-1 (rule)
+- g2-find-1-10-or-100-more-or-less: youdo-6
+- g2-find-change-us-dollars-cents: warm-1 (rule), warm-2 (rule), wedo-2, wedo-3, youdo-5
+- g2-flexible-partitioning-of-numbers-to-1000: warm-3 (rule), pre-2, ido-2, wedo-3, youdo-6, youdo-7, youdo-8
+- g2-fractions-on-a-number-line: warm-1 (rule), youdo-3
+- g2-horizontal-and-vertical: wedo-2, youdo-2, exit-1
+- g2-hours-and-minutes-use-durations: pre-1, wedo-3, youdo-2, youdo-7
+- g2-hours-and-minutes-use-start-and-end-times: warm-1, wedo-2, wedo-3, youdo-6, youdo-2, youdo-7
+- g2-how-many-ways: pre-2 (rule), wedo-2, youdo-6, youdo-7
+- g2-hundreds: youdo-7
+- g2-hundreds-tens-and-ones: youdo-4, youdo-5
+- g2-interpret-bar-charts: pre-0 (rule)
+- g2-interpret-pictograms: warm-0 (rule), warm-1 (rule), warm-2 (rule)
+- g2-inverse-operations: warm-1 (rule), pre-1 (rule), pre-2 (rule), youdo-1, youdo-5, youdo-6, exit-1
+- g2-link-multiplication-and-division: warm-0 (rule), wedo-1, wedo-2, youdo-1, youdo-3, youdo-6, youdo-2, youdo-4, youdo-7
+- g2-make-connections: warm-3, ido-2, wedo-0, wedo-1, youdo-0, youdo-2, youdo-3, youdo-4 (rule), youdo-6, exit-1
+- g2-make-decisions: pre-0, pre-1, pre-2 (rule), wedo-1, youdo-6, youdo-2, youdo-5, youdo-7, exit-1
+- g2-measure-and-draw-accurately: warm-3 (rule), pre-2 (rule), wedo-2, wedo-3, youdo-6, youdo-2, youdo-5, youdo-7, exit-1
+- g2-measure-and-estimate-in-inches-and-feet: warm-3 (rule), pre-1, ido-1, wedo-2, youdo-2, youdo-4, youdo-5, youdo-6
+- g2-measure-capacity-and-volume-in-litres-and-millilitres: wedo-3
+- g2-measure-capacity-and-volume-in-millilitres: pre-1 (rule), pre-2 (rule), youdo-5
+- g2-measure-in-centimetres-and-millimetres: wedo-2, wedo-3, youdo-4, exit-1
+- g2-measure-in-millimetres: warm-0 (rule), warm-3 (rule), pre-1, pre-2 (rule)
+- g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit: pre-2
+- g2-measure-mass-in-grams: warm-2 (rule), warm-3 (rule), pre-1 (rule), youdo-3
+- g2-measure-mass-in-kilograms-and-grams: pre-1 (rule), youdo-2
+- g2-measure-perimeter: warm-2 (rule), pre-0, pre-2, wedo-1, wedo-2, youdo-4, youdo-5
+- g2-minutes-and-seconds: warm-1 (rule), warm-2 (rule), pre-0 (rule), pre-2, wedo-1, wedo-2, youdo-6, youdo-4, youdo-5, youdo-7
+- g2-multiples-of-10: warm-0 (rule), youdo-6 (rule), youdo-5, youdo-7
+- g2-multiples-of-2: warm-1, warm-2 (rule), pre-0 (rule), youdo-6, youdo-4
+- g2-multiples-of-5-and-10: warm-2, pre-0 (rule), pre-1 (rule), pre-2, wedo-2, youdo-2, youdo-7
+- g2-multiplication-equal-groups: pre-2
+- g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange: pre-0 (rule), wedo-2, youdo-3, youdo-5
+- g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange: pre-1 (rule), youdo-6 (rule)
+- g2-multiply-by-3: pre-2 (rule)
+- g2-multiply-by-4: warm-0 (rule)
+- g2-multiply-by-8: wedo-3, youdo-7
+- g2-non-unit-fractions-of-a-set-of-objects: pre-1, pre-2, youdo-6, youdo-4, youdo-7
+- g2-number-line-to-100: warm-0 (rule)
+- g2-odd-and-even-numbers: warm-1 (rule), youdo-7
+- g2-order-numbers-to-1000: warm-3 (rule), wedo-3, wedo-4, youdo-4, youdo-6, exit-1
+- g2-partition-a-rectangle-into-rows-and-columns-of-squares: warm-3 (rule), pre-1 (rule)
+- g2-partition-numbers-to-100: wedo-2, youdo-5, youdo-6, youdo-7, youdo-8
+- g2-partition-numbers-to-1000: warm-3 (rule), pre-1, youdo-6
+- g2-partition-the-whole: youdo-6, youdo-4
+- g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form: youdo-9, youdo-10
+- g2-read-time-on-a-digital-clock: warm-2 (rule), warm-3 (rule), wedo-3
+- g2-reasoning-about-multiplication: warm-2 (rule)
+- g2-reasoning-with-fractions-of-an-amount: pre-0, pre-2, youdo-3, youdo-6, youdo-2, youdo-4
+- g2-recognise-and-describe-3d-shapes: youdo-7
+- g2-record-the-measurement-data-in-a-table: warm-1 (rule), warm-3 (rule)
+- g2-related-calculations: warm-3 (rule), ido-2, wedo-1, wedo-2, youdo-1 (rule), youdo-2 (rule), youdo-3 (rule), youdo-6, youdo-4, youdo-5, youdo-7
+- g2-represent-numbers-to-100: youdo-5, youdo-7
+- g2-right-angles: youdo-5
+- g2-roman-numerals-to-12: wedo-2, youdo-6
+- g2-scaling: pre-0, pre-1, youdo-6, youdo-7
+- g2-sharing-and-grouping: warm-1 (rule), youdo-4, youdo-5, youdo-7
+- g2-show-measurement-data-on-a-line-plot: warm-1 (rule), warm-3 (rule), pre-2
+- g2-solve-longer-by-problems-using-bar-models: warm-3, pre-0 (rule)
+- g2-solve-one-step-word-problems-using-bar-models: pre-1, pre-2 (rule)
+- g2-solve-problems-with-time: warm-1 (rule), youdo-0, youdo-6, youdo-4, youdo-5, youdo-7
+- g2-solve-two-step-word-problems-identifying-both-operations: warm-1 (rule), pre-1, pre-2 (rule), youdo-1
+- g2-spot-the-pattern: warm-1 (rule), wedo-0, youdo-6, youdo-1, youdo-4, youdo-5
+- g2-subtract-10s-across-a-100: wedo-1, youdo-5
+- g2-subtract-1s-across-a-10: warm-1 (rule), pre-0 (rule), wedo-2, youdo-6, youdo-4, youdo-5, youdo-7, exit-1
+- g2-subtract-a-2-digit-number-from-a-3-digit-number: pre-0, pre-1 (rule), wedo-2, youdo-6, youdo-5
+- g2-subtract-fractions: pre-1
+- g2-subtract-lengths: warm-2 (rule), pre-0, pre-1, wedo-3, youdo-5, youdo-7
+- g2-subtract-money-us-dollars-cents: warm-2 (rule), youdo-5, youdo-7
+- g2-subtract-two-numbers-across-a-10: warm-2 (rule), pre-0, youdo-7, exit-1
+- g2-subtract-two-numbers-across-a-100: pre-0, youdo-5, exit-1
+- g2-subtract-two-numbers-no-exchange: pre-0 (rule), youdo-3, youdo-4, exit-1
+- g2-tell-the-time-to-the-minute: warm-2 (rule), pre-1 (rule)
+- g2-the-2-4-and-8-times-tables: youdo-4 (rule)
+- g2-the-3-times-table: youdo-4 (rule), youdo-7
+- g2-the-4-times-table: pre-0 (rule)
+- g2-the-8-times-table: wedo-3, youdo-3 (rule), youdo-5, youdo-7
+- g2-turns-and-angles: pre-0 (rule), youdo-5
+- g2-two-way-tables: warm-3 (rule)
+- g2-understand-the-numerators-of-non-unit-fractions: warm-1 (rule)
+- g2-understand-the-whole: ido-2, youdo-3, youdo-6, youdo-2, youdo-4
+- g2-unit-fractions-of-a-set-of-objects: warm-3 (rule), pre-2, youdo-6, youdo-7
+- g2-units-of-time: pre-2, ido-0, wedo-0, youdo-0, youdo-6, youdo-4, youdo-7
+- g2-use-am-and-pm: pre-2, ido-1, ido-2, wedo-1, youdo-0, youdo-3, youdo-6, youdo-4, youdo-7, exit-1
+- g2-use-arrays: pre-1 (rule), youdo-7
+- g2-use-scales: warm-3
+- g2-what-is-perimeter: warm-0 (rule), pre-1, pre-2, exit-1
+- g2-years-months-and-days: pre-0, pre-1, ido-2, wedo-2, wedo-3, youdo-1, youdo-3, youdo-6, youdo-5, youdo-7
+- g3-11-times-table-and-division-facts: warm-0 (rule), warm-1 (rule), pre-2
+- g3-12-times-table-and-division-facts: warm-1 (rule), youdo-6, youdo-5
+- g3-6-times-table-and-division-facts: warm-1 (rule), youdo-4
+- g3-7-times-table-and-division-facts: warm-0 (rule), warm-2 (rule), ido-1, wedo-2 (rule), youdo-4
+- g3-9-times-table-and-division-facts: warm-1 (rule), youdo-4 (rule)
+- g3-add-and-subtract-1s-10s-100s-and-1000s: youdo-2, youdo-3, youdo-4 (rule)
+- g3-add-fractions-and-mixed-numbers: warm-3
+- g3-add-two-4-digit-numbers-more-than-one-exchange: warm-1, youdo-4, youdo-5, exit-1
+- g3-add-two-4-digit-numbers-one-exchange: pre-0 (rule), pre-1, youdo-4, youdo-5, exit-1
+- g3-add-up-to-two-4-digit-numbers-no-exchange: warm-3 (rule), pre-1
+- g3-area-as-multiplication: warm-1 (rule)
+- g3-calculate-the-perimeter-of-rectilinear-shapes: warm-3 (rule), pre-0, pre-1, wedo-3
+- g3-calculate-with-money-us-dollars-cents: pre-0, pre-1, youdo-5, youdo-7
+- g3-checking-strategies: warm-3, pre-1, pre-2, ido-2, wedo-0, wedo-1, youdo-3, youdo-6, youdo-2, youdo-4, youdo-5, youdo-7
+- g3-compare-amounts-of-money: pre-1, ido-0, wedo-0, wedo-3, youdo-0, youdo-1, youdo-3, youdo-6, youdo-5, youdo-7
+- g3-compare-and-order-angles: youdo-7
+- g3-compare-and-order-mixed-numbers: youdo-3, youdo-6
+- g3-compare-and-order-non-unit-fractions: exit-1
+- g3-compare-areas: warm-1 (rule), pre-2
+- g3-compare-decimals: youdo-6, youdo-7
+- g3-compare-numbers-to-10000: pre-2 (rule), youdo-6
+- g3-comparison-sum-and-difference: warm-1, pre-0
+- g3-complete-a-symmetric-figure: warm-1 (rule), warm-2 (rule), pre-2, youdo-7
+- g3-convert-between-analogue-and-digital-times: warm-1, warm-2 (rule), pre-1, youdo-7
+- g3-convert-between-pounds-and-pence: pre-0, pre-1, wedo-2, youdo-6, youdo-4, youdo-5, youdo-7
+- g3-convert-from-the-24-hour-clock: warm-1, pre-2, youdo-3, youdo-4, youdo-7
+- g3-convert-improper-fractions-to-mixed-numbers: warm-3
+- g3-convert-mixed-numbers-to-improper-fractions: pre-1 (rule), pre-2, youdo-5, youdo-7
+- g3-convert-to-the-24-hour-clock: pre-0, youdo-3, youdo-5, youdo-7, youdo-10, youdo-11
+- g3-correspondence-problems: youdo-5, youdo-7
+- g3-count-squares: warm-2
+- g3-describe-translation-on-a-grid: warm-1, warm-2 (rule)
+- g3-divide-a-1-digit-number-by-10: youdo-6, youdo-4, youdo-5, youdo-7
+- g3-divide-a-1-or-2-digit-number-by-100: youdo-5, youdo-3, youdo-4, youdo-6
+- g3-divide-a-2-digit-number-by-10: warm-2, youdo-3, youdo-6, youdo-5, exit-1
+- g3-divide-a-2-digit-number-by-a-1-digit-number-1: warm-0 (rule), youdo-6, youdo-7
+- g3-divide-a-2-digit-number-by-a-1-digit-number-2: warm-1, wedo-3, youdo-5, youdo-7
+- g3-divide-a-3-digit-number-by-a-1-digit-number: warm-3 (rule), youdo-1, youdo-3, youdo-6, youdo-4, youdo-7
+- g3-divide-a-number-by-1-and-itself: wedo-1, youdo-2, youdo-6, youdo-4, youdo-5
+- g3-divide-by-10: youdo-7
+- g3-divide-by-100: warm-2, pre-2, youdo-1, youdo-3, youdo-6, youdo-7
+- g3-draw-2-d-shapes-on-a-grid: warm-1
+- g3-draw-line-graphs: pre-0 (rule), pre-1 (rule), pre-2 (rule), ido-0, wedo-0, wedo-2, wedo-3, youdo-0, youdo-2, youdo-3, youdo-4, youdo-5, youdo-7
+- g3-draw-scaled-picture-and-bar-graphs: pre-0 (rule), pre-1 (rule), youdo-6
+- g3-efficient-multiplication: warm-0 (rule), pre-2 (rule), youdo-5
+- g3-efficient-subtraction: warm-2, pre-0 (rule), wedo-1, wedo-2, wedo-3, youdo-6, youdo-2, youdo-4, youdo-5, youdo-7
+- g3-equivalent-fractions-on-a-number-line: pre-1
+- g3-equivalent-lengths-kilometres-and-metres: pre-1 (rule), youdo-3, youdo-6, youdo-4, youdo-7
+- g3-estimate-answers: warm-1 (rule), warm-3, ido-2, wedo-1, wedo-2, wedo-3, youdo-3, youdo-6, youdo-5, youdo-7
+- g3-estimate-with-money-us-dollars-cents: pre-1, wedo-3, youdo-3, youdo-6, youdo-4, youdo-5, youdo-7
+- g3-factor-pairs: wedo-2, wedo-3, youdo-1, youdo-2 (rule), youdo-3 (rule), youdo-5, youdo-6, youdo-7
+- g3-find-1-10-100-1000-more-or-less: warm-1 (rule), pre-0 (rule), pre-2, wedo-3, youdo-7
+- g3-find-the-rule-in-an-input-output-table: warm-1 (rule), pre-0 (rule)
+- g3-flexible-partitioning-of-numbers-to-10000: warm-2, pre-1, ido-2, wedo-3, youdo-6, youdo-4, youdo-5, youdo-7
+- g3-fractions-on-a-number-line: warm-1 (rule), youdo-4
+- g3-halves-and-quarters-as-decimals: youdo-6, youdo-4, youdo-7
+- g3-hours-minutes-and-seconds: pre-1 (rule), wedo-1, wedo-3, youdo-2, youdo-4, youdo-5, youdo-7
+- g3-hundredths-as-decimals: youdo-4
+- g3-hundredths-as-fractions: warm-1, wedo-2, youdo-5, youdo-7
+- g3-hundredths-on-a-place-value-chart: warm-1
+- g3-identify-angles: wedo-2, exit-1
+- g3-informal-written-methods-for-multiplication: warm-0 (rule)
+- g3-interpret-charts: warm-1
+- g3-interpret-line-graphs: pre-0 (rule), pre-1 (rule), pre-2 (rule), youdo-7
+- g3-lines-of-symmetry: pre-2
+- g3-make-a-whole-with-hundredths: warm-0 (rule), pre-0 (rule), wedo-3, youdo-5
+- g3-make-a-whole-with-tenths: pre-0 (rule), pre-1 (rule), youdo-6, youdo-5, exit-1
+- g3-make-shapes: pre-0 (rule)
+- g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l: warm-0 (rule), pre-0 (rule), pre-1, ido-2, wedo-2
+- g3-measure-in-kilometres-and-metres: pre-2, wedo-0, wedo-2, youdo-3, youdo-6, youdo-2, youdo-4, youdo-7
+- g3-measure-to-the-half-and-quarter-inch: pre-0
+- g3-multiples-of-3: pre-0 (rule), youdo-6, youdo-2
+- g3-multiply-a-2-digit-number-by-a-1-digit-number: pre-0, youdo-6, youdo-5, youdo-7
+- g3-multiply-a-3-digit-number-by-a-1-digit-number: warm-1, wedo-3, youdo-5
+- g3-multiply-and-divide-by-6: wedo-2
+- g3-multiply-and-divide-by-7: warm-1 (rule), warm-3 (rule), pre-2
+- g3-multiply-and-divide-by-9: warm-1 (rule), warm-3 (rule)
+- g3-multiply-by-1-and-0: wedo-2, youdo-1 (rule), youdo-2, youdo-3, youdo-4, youdo-9 (rule), youdo-11
+- g3-multiply-by-10: wedo-3, youdo-6, youdo-1, youdo-2, youdo-7
+- g3-multiply-by-100: youdo-6, youdo-2, youdo-7
+- g3-multiply-three-numbers: warm-0 (rule)
+- g3-number-lines-with-mixed-numbers: warm-3 (rule)
+- g3-order-decimals: youdo-1, youdo-3, youdo-4, youdo-6, youdo-5, youdo-7
+- g3-order-numbers-to-10000: pre-0, pre-1 (rule), youdo-6
+- g3-partition-a-mixed-number: youdo-5
+- g3-partition-decimals: pre-0
+- g3-partition-numbers-to-1000: pre-2
+- g3-partition-numbers-to-10000: youdo-5, youdo-7, exit-1
+- g3-partition-shapes-into-equal-areas: warm-1 (rule)
+- g3-patterns-on-the-multiplication-table: warm-0 (rule), warm-3 (rule), pre-0
+- g3-perimeter-of-a-rectangle: youdo-4, youdo-7
+- g3-perimeter-of-polygons: pre-2
+- g3-perimeter-of-regular-polygons: youdo-7
+- g3-perimeter-on-a-grid: pre-1, pre-2
+- g3-plot-coordinates: pre-0
+- g3-polygons: warm-1 (rule), warm-2
+- g3-pounds-tens-ones-and-pence-us-dollars-cents: wedo-1, youdo-3, youdo-4, youdo-6, youdo-5
+- g3-properties-of-multiplication-commutative-identity-and-distributive: pre-2, wedo-1 (rule), youdo-1 (rule)
+- g3-related-facts-multiplication-and-division: pre-2, wedo-1, wedo-3, youdo-0, youdo-1, youdo-3, youdo-6, youdo-2 (rule), youdo-4, youdo-5
+- g3-represent-numbers-to-1000: warm-0 (rule), warm-1 (rule)
+- g3-represent-numbers-to-10000: warm-0 (rule)
+- g3-roman-numerals: pre-0, pre-1, youdo-6, youdo-7
+- g3-round-to-the-nearest-10: pre-0 (rule), pre-1, pre-2, wedo-4, youdo-5, youdo-6, youdo-7
+- g3-round-to-the-nearest-10-100-or-1000: pre-0, pre-2 (rule), youdo-5, youdo-6, youdo-7
+- g3-round-to-the-nearest-100: warm-1, pre-0, pre-1 (rule), pre-2, wedo-4, youdo-5, youdo-6, youdo-7
+- g3-round-to-the-nearest-1000: warm-1, pre-2, wedo-2, wedo-3, youdo-6, youdo-4, youdo-7
+- g3-round-to-the-nearest-whole-number: warm-2 (rule), pre-1, wedo-2, youdo-3, youdo-6, youdo-7
+- g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models: pre-1
+- g3-solve-problems-with-money-us-dollars-cents: pre-1 (rule), pre-2 (rule), wedo-2, wedo-3, youdo-6, youdo-4, youdo-5, youdo-7
+- g3-subtract-two-4-digit-numbers-more-than-one-exchange: warm-2 (rule), pre-2, wedo-1, youdo-5, youdo-7
+- g3-subtract-two-4-digit-numbers-no-exchange: pre-1 (rule), wedo-2, youdo-4
+- g3-subtract-two-4-digit-numbers-one-exchange: warm-2, wedo-3, youdo-4, youdo-5
+- g3-subtract-two-fractions: warm-3
+- g3-tenths-as-decimals: youdo-5
+- g3-tenths-as-fractions: warm-0 (rule), youdo-6
+- g3-tenths-on-a-number-line: warm-2, pre-0, pre-1, wedo-2, wedo-3, youdo-4
+- g3-tenths-on-a-place-value-chart: pre-1, pre-2, youdo-4, youdo-7
+- g3-the-3-6-and-9-times-tables: warm-0 (rule), warm-3 (rule), wedo-3
+- g3-thousands: pre-1 (rule), youdo-7
+- g3-translate-on-a-grid: pre-2
+- g3-triangles: warm-1 (rule), youdo-2
+- g3-two-step-word-problems-with-the-four-operations: warm-3 (rule)
+- g3-understand-angles-as-turns: warm-2 (rule), youdo-4, youdo-7
+- g3-understand-improper-fractions: warm-0 (rule)
+- g3-understand-the-numerators-of-non-unit-fractions: wedo-3, youdo-5
+- g3-understand-the-whole: pre-1, youdo-4
+- g3-use-factor-pairs: ido-2, wedo-1, youdo-4 (rule), youdo-5
+- g3-write-money-using-decimals: warm-2, wedo-1, wedo-3, youdo-1, youdo-3, youdo-6, youdo-4, youdo-7
+- g3-years-months-weeks-and-days: pre-0, ido-2, wedo-0, wedo-2, wedo-3, youdo-2, youdo-6, youdo-5, youdo-7
+- k-1-more: exit-1
+- k-1-more-and-1-less: pre-1, exit-1
+- k-20-30-40-and-50: exit-1
+- k-add-and-subtract-within-5-written-vertically-column-form: pre-2
+- k-add-by-counting-on-within-20: warm-2 (rule), wedo-2, youdo-5, youdo-6
+- k-add-ones-using-number-bonds: wedo-2, wedo-3, youdo-5, youdo-7
+- k-addition-problems: warm-2 (rule), warm-3 (rule), pre-0
+- k-compare-any-two-numbers: pre-2 (rule), wedo-2, youdo-7
+- k-compare-lengths-and-heights: pre-2
+- k-compare-numbers: pre-2, youdo-7, youdo-9, exit-1
+- k-compare-numbers-to-20: wedo-2, youdo-5, youdo-7, youdo-8
+- k-compare-numbers-with-the-same-number-of-tens: pre-2 (rule), youdo-4, youdo-7, exit-1
+- k-count-backwards-within-10: youdo-6
+- k-count-by-making-groups-of-tens: youdo-8
+- k-count-from-20-to-50: pre-2, wedo-2
+- k-count-from-50-to-100: wedo-1
+- k-count-in-10s: pre-1, pre-2, wedo-2
+- k-count-in-2s: pre-0 (rule)
+- k-count-within-20: pre-1, pre-2, wedo-2
+- k-days-of-the-week: youdo-5, exit-1
+- k-estimate-on-a-number-line-to-50: warm-3 (rule)
+- k-fact-families-addition-facts: pre-2
+- k-fact-families-the-eight-facts: warm-3 (rule)
+- k-find-and-make-number-bonds-to-20: youdo-3 (rule), youdo-5, youdo-6, youdo-7
+- k-hours-minutes-and-seconds: pre-0, ido-1, wedo-2, youdo-3
+- k-less-than-greater-than-equal-to: youdo-4, youdo-7
+- k-make-arrays: pre-1 (rule)
+- k-measure-capacity: youdo-7
+- k-measure-length-in-centimetres: warm-3 (rule), pre-2 (rule)
+- k-months-of-the-year: warm-2, pre-1, wedo-3, youdo-0, youdo-4, youdo-6
+- k-near-doubles: warm-3, wedo-3, youdo-4
+- k-order-objects-and-numbers: youdo-7
+- k-part-whole-model: warm-2
+- k-partition-into-tens-and-ones: youdo-5, youdo-6
+- k-patterns-with-2d-and-3d-shapes: pre-2
+- k-recognise-coins: pre-0, pre-1, pre-2
+- k-recognise-equal-groups: pre-2
+- k-recognise-numbers-as-words: pre-1, wedo-2, youdo-0, youdo-1, youdo-2, youdo-7, exit-1
+- k-related-facts: pre-0 (rule), youdo-2
+- k-sort-objects: warm-3 (rule)
+- k-subtract-ones-using-number-bonds: youdo-5, youdo-7
+- k-subtraction-find-a-part: warm-3 (rule)
+- k-subtraction-finding-the-difference: pre-2 (rule)
+- k-subtraction-take-away-how-many-left: pre-2
+- k-tell-the-time-to-the-hour: pre-2
+- k-tens-to-100: warm-2, pre-0 (rule), youdo-4, youdo-5
+- k-the-number-line-to-100: pre-0 (rule), pre-1
+- k-the-number-line-to-20: pre-0 (rule), pre-2
+- k-the-number-line-to-50: pre-0, pre-1
+- k-understand-11-12-and-13: wedo-3, youdo-5
+- k-understand-14-15-and-16: youdo-4
+- k-understand-20: pre-2 (rule)

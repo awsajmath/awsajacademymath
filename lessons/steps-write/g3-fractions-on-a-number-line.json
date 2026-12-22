@@ -188,5 +188,36 @@
    "Count the marks inside."
   ],
   "answer": "4 marks"
+ },
+ "warm-1": {
+  "goal": "We find: 47 + 47 = ?",
+  "steps": [
+   "Add the tens: 40 + 40 = 80.",
+   "Add the ones: 7 + 7 = 14.",
+   "Put them together: 80 + 14 = 94.",
+   "So 47 + 47 = 94."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "47 + 47 = 94."
+  ],
+  "answer": "47 + 47 = 94."
+ },
+ "youdo-4": {
+  "goal": "We find: the marks between 0 and 1.",
+  "steps": [
+   "2 intervals need 1 mark. The marks are 1 less.",
+   "8 intervals: 8 − 1 = 7 marks.",
+   "10 intervals: 10 − 1 = 9 marks.",
+   "So draw 7 marks for 8 intervals and 9 marks for 10."
+  ],
+  "why": "The last interval ends at 1, and 1 already has a mark.",
+  "say": [
+   "Marks are 1 less.",
+   "8 intervals, 7 marks.",
+   "10 intervals, 9 marks."
+  ],
+  "answer": "8 equal intervals: 7 marks. 10 equal intervals: 9 marks."
  }
 }

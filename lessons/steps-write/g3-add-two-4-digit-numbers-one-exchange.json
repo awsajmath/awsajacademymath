@@ -254,5 +254,86 @@
    "482 + 365 = 847."
   ],
   "answer": "482 + 365 = 847."
+ },
+ "pre-0": {
+  "goal": "We find: 55 + 37 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 5 + 7 = 12.",
+   "Put them together: 80 + 12 = 92.",
+   "So 55 + 37 = 92."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "55 + 37 = 92."
+  ],
+  "answer": "55 + 37 = 92."
+ },
+ "youdo-5": {
+  "goal": "We find: is 509 + 416 = 925 true?",
+  "steps": [
+   "Ones: 9 + 6 = 15. Write 5. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 1 + 1 = 2.",
+   "Hundreds: 5 + 4 = 9.",
+   "The total is 925. It matches.",
+   "So it is True. 509 + 416 = 925."
+  ],
+  "why": "When we add each column, the total is 925.",
+  "say": [
+   "15 ones: exchange.",
+   "2 tens and 9 hundreds.",
+   "The total is 925."
+  ],
+  "answer": "True. 509 + 416 = 925."
+ },
+ "exit-1": {
+  "goal": "We find: which column needs an exchange in 465 + 273?",
+  "steps": [
+   "Ones: 5 + 3 = 8. No exchange.",
+   "Tens: 6 + 7 = 13. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + 1 = 7. No exchange.",
+   "So the tens column needs an exchange. Circle tens."
+  ],
+  "why": "13 tens is more than 9 tens, and one column holds only 1 digit.",
+  "say": [
+   "6 tens + 7 tens = 13 tens.",
+   "13 is more than 9.",
+   "Exchange in the tens."
+  ],
+  "answer": "The tens column needs an exchange."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 25 ones?",
+  "steps": [
+   "10 ones make 1 ten.",
+   "Count the full groups of 10: 10, 20.",
+   "5 ones are left. That is not a full ten.",
+   "So there are 2 tens in 25 ones."
+  ],
+  "why": "25 is 2 tens and 5 ones.",
+  "say": [
+   "10 ones make 1 ten.",
+   "25 is 2 tens, 5 ones.",
+   "There are 2 tens."
+  ],
+  "answer": "There are 2 tens in 25 ones, and 5 ones left."
+ },
+ "youdo-4": {
+  "goal": "We find: which sum needs an exchange in the tens?",
+  "steps": [
+   "No sum has 10 or more ones. Look at the tens.",
+   "315 + 421: 1 + 2 = 3 tens. No.",
+   "365 + 273: 6 + 7 = 13 tens. Yes.",
+   "204 + 152: 0 + 5 = 5 tens. No.",
+   "So circle 365 + 273. The sum is 638."
+  ],
+  "why": "13 tens is 10 tens and 3 tens. We exchange 10 tens for 1 hundred.",
+  "say": [
+   "Look at the tens.",
+   "6 + 7 = 13 tens.",
+   "365 + 273 needs an exchange."
+  ],
+  "answer": "365 + 273 = 638 needs an exchange in the tens."
  }
 }

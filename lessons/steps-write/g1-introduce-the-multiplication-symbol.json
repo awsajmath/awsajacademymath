@@ -305,5 +305,52 @@
    "2 × 4 = 8."
   ],
   "answer": "2 × 4 = 8. The missing number is 2."
+ },
+ "warm-1": {
+  "goal": "We find: the number between 46 and 48.",
+  "steps": [
+   "Between means after 46 and before 48.",
+   "Start at 46. Count on 1: 47.",
+   "The next number is 48.",
+   "So 47 is between 46 and 48."
+  ],
+  "why": "We count 46, 47, 48.",
+  "say": [
+   "46, 47, 48.",
+   "47 is in the middle."
+  ],
+  "answer": "The number between 46 and 48 is 47."
+ },
+ "youdo-6": {
+  "goal": "We find: the × sentence for 2 groups of 5.",
+  "steps": [
+   "There are 2 groups.",
+   "There are 5 in each group.",
+   "Count in 5s: 5, 10.",
+   "So 2 × 5 = 10."
+  ],
+  "why": "× means groups of, and 2 groups of 5 make 10.",
+  "say": [
+   "2 groups of 5.",
+   "5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 groups of 5 is 2 × 5 = 10."
+ },
+ "youdo-7": {
+  "goal": "We find: a multiplication that makes 16.",
+  "steps": [
+   "Take 16 dots. Put them in equal rows.",
+   "4 rows with 4 in each row use all 16.",
+   "8 rows with 2 in each row use all 16 too.",
+   "So 4 × 4 = 16. Or 8 × 2 = 16."
+  ],
+  "why": "Equal groups with none left make a × sentence.",
+  "say": [
+   "Equal groups. None left.",
+   "4 groups of 4.",
+   "4 × 4 = 16."
+  ],
+  "answer": "4 × 4 = 16 (8 × 2, 2 × 8, 16 × 1 and 1 × 16 are right too)."
  }
 }

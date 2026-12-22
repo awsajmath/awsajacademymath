@@ -145,5 +145,39 @@
    "A triangular pyramid has 4 faces."
   ],
   "answer": "A triangular pyramid has 4 faces."
+ },
+ "youdo-3": {
+  "goal": "We decide: is a cube the only shape with 6 faces?",
+  "steps": [
+   "A cube has 6 faces.",
+   "This shape is a rectangular prism.",
+   "Count its faces: 2 + 2 + 2 = 6.",
+   "It has 6 faces too, and it is not a cube.",
+   "So circle No. A rectangular prism has 6 faces too."
+  ],
+  "why": "A rectangular prism also has 6 faces.",
+  "say": [
+   "A cube has 6 faces.",
+   "A rectangular prism has 6 faces.",
+   "I circle No."
+  ],
+  "answer": "No. A rectangular prism has 6 faces too."
+ },
+ "youdo-6": {
+  "goal": "We find: which shape Joud has.",
+  "steps": [
+   "5 shapes have 10 circle faces.",
+   "Count in 2s: 2, 4, 6, 8, 10. Each shape has 2.",
+   "A cylinder has 2 circle faces.",
+   "A cone has 1. A sphere has 0.",
+   "So Joud has 5 cylinders."
+  ],
+  "why": "5 cylinders have 2 circle faces each: 10 in all.",
+  "say": [
+   "Each shape has 2 circles.",
+   "A cylinder has 2 circle faces.",
+   "Joud has 5 cylinders."
+  ],
+  "answer": "Joud has 5 cylinders."
  }
 }

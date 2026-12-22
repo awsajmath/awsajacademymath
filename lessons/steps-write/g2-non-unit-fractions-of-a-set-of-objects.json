@@ -352,5 +352,35 @@
    "45 + 32 = 77."
   ],
   "answer": "45 + 32 = 77."
+ },
+ "pre-1": {
+  "goal": "We find: 1/3 of 15 = ?",
+  "steps": [
+   "1/3 means 3 equal parts.",
+   "Share 15 into 3 equal parts: 15 ÷ 3 = 5.",
+   "So 1/3 of 15 is 5."
+  ],
+  "why": "5 + 5 + 5 = 15, and 1/3 is one part.",
+  "say": [
+   "3 equal parts.",
+   "15 ÷ 3 = 5.",
+   "1/3 of 15 is 5."
+  ],
+  "answer": "1/3 of 15 is 5."
+ },
+ "pre-2": {
+  "goal": "We find: the denominator of 3/4.",
+  "steps": [
+   "The denominator is under the line.",
+   "It tells how many equal parts: 4.",
+   "So the denominator is 4."
+  ],
+  "why": "The whole is cut into 4 equal parts.",
+  "say": [
+   "The denominator is under the line.",
+   "4 equal parts.",
+   "The denominator is 4."
+  ],
+  "answer": "The denominator of 3/4 is 4."
  }
 }

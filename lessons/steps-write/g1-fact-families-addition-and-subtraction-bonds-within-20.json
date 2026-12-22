@@ -295,15 +295,15 @@
   "goal": "We find: 13 + 7 = ? and 20 − 7 = ?, using 3 + 7 = 10.",
   "steps": [
    "3 + 7 = 10.",
-   "13 is 10 more than 3. So the whole is 10 more: 20.",
-   "13 + 7 = 20.",
+   "13 is 10 more than 3.",
+   "The whole is 10 more than 10: 20. 13 + 7 = 20.",
    "Start with the whole. 20 take away 7 is 13.",
    "So 13 + 7 = 20 and 20 − 7 = 13."
   ],
-  "why": "3 and 7 make 10, so 13 and 7 make 20.",
+  "why": "3 and 7 make 10, and 13 and 7 make 20.",
   "say": [
    "3 and 7 make 10.",
-   "So 13 and 7 make 20.",
+   "13 and 7 make 20.",
    "20 − 7 = 13."
   ],
   "answer": "The answers are 20 and 13."
