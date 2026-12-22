@@ -44,7 +44,7 @@
 .wyt[data-tool="picturegraph"] [data-ck="pick"] .wy-seg button[aria-pressed="true"] { color: ${C.bl}; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="picturegraph"] .wy-mrow { flex-wrap: wrap; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="picturegraph"] .wy-eqn { flex-basis: auto; min-width: 0; }
-.wyt[data-tool="picturegraph"] .pg-eq { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt[data-tool="picturegraph"] .pg-eq { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; font-size: calc(var(--k, 1) * 1em); }
 .wyt.narrow[data-tool="picturegraph"] .pg-eq { font-size: calc(var(--kn, 1) * 1em); }
 `;
     document.head.appendChild(st);
@@ -290,7 +290,7 @@
     (V.hops || []).forEach(h => {
       const y = M.rowY[h.r], fr = (V.rows && V.rows[h.r]) || [], xs = [];
       for (let k = 0; k < h.n && k < fr.length; k++) xs.push(fr[k] < 1 ? M.xs(k) - M.r * 0.45 : M.xs(k));
-      const yb = y - M.r - 6, two = M.slot < 50 && xs.length > 4, sz = M.slot < 44 ? 15 : M.slot < 60 ? 17 : 19;
+      const yb = y - M.r - 6, two = M.slot < 42 && xs.length > 4, sz = M.slot < 44 ? 15 : M.slot < 60 ? 17 : 19;
       let prev = M.axisX;
       xs.forEach((x, k) => {
         g += grp(`hp-${h.r}-${k}`, A.hopArcs([x], yb, { startX: prev }), { seq: k });
@@ -504,8 +504,8 @@
   // draw (from a table) and complete (the "?" row)
   function planDraw(R) {
     const G = R.G, r = R.r, q = R.q, key = G.key, n = G.rows.length, full = allRows(G), complete = R.kind === 'complete';
-    const subs = G.rows.map(x => subOf(G, x.v)), nS = slotsFor(G);
-    const rows0 = full.map((fr, k) => complete && k !== r ? fr : []), empties = G.rows.map((_, k) => rows0[k].length ? 0 : Math.ceil((circlesOf(G.rows[k].v, key) || { c: 0 }).c - 1e-9));
+    const subs = G.rows.map(x => subOf(G, x.v)), nS0 = slotsFor(G), nS = nS0 + (Math.ceil(q.c - 1e-9) >= nS0 ? 1 : 0);   // the same empty spaces in every row, never just the number needed: they do not give the count away
+    const rows0 = full.map((fr, k) => complete && k !== r ? fr : []), empties = G.rows.map((_, k) => rows0[k].length ? 0 : nS);
     const V = { rows: rows0, subs, nS, keyRow: r, empties, botH: 74, hop0: r === 0 }, st = [];
     const nm = G.rows[r].name, v = G.rows[r].v, cw = circWords(q);
     st.push({ say: keyLine(G, q.p) + ` Count in ${key}s.`, D: cp(V, { keyGlow: true }) });
@@ -521,13 +521,13 @@
     const why = q.p ? `Half a circle is half the key: ${key * q.p}.` : `1 circle is ${key}. Draw ${q.w}, not ${v}.`;
     const echo = `1 circle is ${key}${unitOf(G)}. ${v} is ${cw} circles.`;
     st.push({ say: `Count in ${key}s: ${seqWords(key, q.w, q.w * key)}${q.p ? ` and ${key * q.p} more` : ''}. ${tail}` + TK.EQ.end(why, echo),
-      D: cp(V, { rows: done, glow: { [r]: 0 }, empties: [], hops: [{ r, n: labs.length, labels: labs, blue: true, plus: q.p ? '+' + key * q.p : '' }], ro: cw + ' circles', subHi: r }) });
+      D: cp(V, { rows: done, nS: nS0, dim: G.rows.map((_, k) => k !== r && k === r - 1), glow: { [r]: 0 }, empties: [], hops: [{ r, n: labs.length, labels: labs, blue: true, plus: q.p ? '+' + key * q.p : '' }], ro: cw + ' circles', subHi: r }) });
     const lead = complete ? `${nm}: ${subOf(G, v)} =` : `${nm}: ${v}${unitOf(G)} =`;
     return { kind: R.kind, steps: st, eq: on => `${esc(lead)}${TK.EQ.a(cw, on)} circles`, tr: { mode: 'build', rows: complete ? [r] : G.rows.map((_, k) => k).filter(k => k !== r).concat([r]).slice(-3) } };
   }
   function planCircles(R) {
     const G = R.G, r = R.r, q = R.q, key = G.key, v = G.rows[r].v, cw = circWords(q);
-    const V = { rows: G.rows.map(() => []), subs: G.rows.map(x => subOf(G, x.v)), nS: Math.max(3, Math.ceil(q.c - 1e-9)), keyRow: r, empties: G.rows.map((_, k) => k === r ? Math.ceil(q.c - 1e-9) : 0), botH: 74, hop0: r === 0 }, st = [];
+    const V = { rows: G.rows.map(() => []), subs: G.rows.map(x => subOf(G, x.v)), nS: Math.max(4, Math.ceil(q.c - 1e-9) + 1), keyRow: r, empties: G.rows.map((_, k) => k === r ? Math.max(4, Math.ceil(q.c - 1e-9) + 1) : 0), botH: 74, hop0: r === 0 }, st = [];
     const full = fullRow(q), labsW = seqTo(key, q.w);
     st.push({ say: keyLine(G, q.p), D: cp(V, { keyGlow: true }) });
     if (q.p) {
@@ -565,7 +565,7 @@
       kind: p.kind, steps: frameSteps(p.G, p.steps), tr: p.tr,
       eq: done => {
         const tryM = ctx.mode === 'try', s = ctx.s || S0, on = done || (tryM && (!!s.all || !!(s.tr && s.tr.done)));
-        const h = p.eq(on), len = h.replace(/<[^>]+>/g, '').length + (on ? 0 : 3), k = len > 20 ? Math.max(0.6, 20 / len) : 1, kn = len > 15 ? Math.max(0.55, 15 / len) : 1;
+        const h = p.eq(on), len = h.replace(/<[^>]+>/g, '').length + (on ? 0 : 3), k = len > 15 ? Math.max(0.6, 15 / len) : 1, kn = len > 15 ? Math.max(0.55, 15 / len) : 1;
         return `<span class="pg-eq" style="--k:${k.toFixed(2)};--kn:${kn.toFixed(2)}">${h}</span>`;
       },
     };

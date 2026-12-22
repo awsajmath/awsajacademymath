@@ -29,6 +29,28 @@
   const nameOf = k => k.replace(/ 2$/, '');
   const many = (n, w) => `${n} ${n === 1 ? w : /s$/.test(w) ? w + 'es' : w + 's'}`;
   const OUTS = [['', 'None'], ['hexagon', 'Hexagon'], ['triangle', 'Big triangle'], ['square', 'Square'], ['rectangle', 'Rectangle']];
+  /* ---------------- Show me (Tim, 22 Dec): the blocks' shapes, or the shapes the problem's words and answer name, go to the
+     steps of Know your shapes (window.AwsajShapeShow.planFor) */
+  const SM = window.AwsajSM, KEYN = { rhombus: 'rhombus', 'blue rhombus': 'rhombus', 'tan rhombus': 'rhombus', trapezoid: 'trapezium', 'big triangle': 'triangle', 'big triangle 2': 'triangle', 'small triangle': 'triangle', 'small triangle 2': 'triangle', parallelogram: 'parallelogram' }, BYN = { 3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 8: 'octagon' };
+  // the shapes to show: named by the problem first, then the blocks set up; one of three when the problem says "circle the ..."
+  function shapesFor(I, keys, out) {
+    const S = window.AwsajShapeShow, Q = I.low, A = SM.lower(I.answer || ''), B = keys.map(k => KEYN[k] || k), nm = t => S.namesIn(t).map(x => x.k), mk = a => a.map(n => ({ n, reg: true, rot: 0 }));
+    if (/shaded|denominator/.test(Q) && out === 'hexagon') return mk(['hexagon']);
+    if (/not regular/.test(Q) && B.includes('rhombus')) return mk(['rhombus']);
+    if (/called|name of this|names this/.test(Q)) { const h = nm(I.exact ? A : SM.lower(I.how.slice(-1)[0] || '')); if (h.length === 1) return mk(h); }
+    if (/^(trace each side|circle each vertex)/.test(Q)) { const h = [...new Set(nm(A.split('. ')[0]))]; if (h.length > 2) return mk(h); }
+    if (/upside down/.test(Q)) return [{ n: B[0], reg: true, rot: 180 }, { n: B[0], reg: true, rot: 0 }];
+    if (/^(circle|which shape is|find) (the|a)? ?(\w+|shape with \d (sides|corners))\b|which shape/.test(Q) && S.nLet(I) < 4) {
+      const m = Q.match(/(\d) (sides|corners|vertices)/), t = m ? BYN[m[1]] : nm(Q)[0]; if (!t) return mk(B); const o = [...new Set(B.concat('triangle', 'square', 'circle'))].filter(n => n !== t && !(t === 'rectangle' && n === 'square')).slice(0, 2), at = /left|1st/.test(A) ? 0 : /right|3rd/.test(A) ? 2 : 1; o.splice(at, 0, t); return mk(o);
+    }
+    const m = A.match(/(?:it|this shape) has (\d) sides|^\W*(\d) (?:sides|vertices)/), t = nm(A), q = nm(Q);
+    if (m && /says|agree|yes ?no/.test(Q) && BYN[m[1] || m[2]]) return mk([BYN[m[1] || m[2]]]);
+    if (/make the|pieces|bigger/.test(Q)) return mk(B);
+    if (/how many|count the|has (sides|vertices)/.test(Q) && q.length && !/ in the /.test(Q)) return mk(q);
+    return mk(B.length ? B : out ? [out] : []);
+  }
+  function plan(ctx, P) { const S = window.AwsajShapeShow; if (!S || !SM) return null; const I = S.infoOf(P), s = JSON.parse(ctx.start || JSON.stringify(ctx.s)); const L = shapesFor(I, s.pc.map(p => p.k), s.outline); if (s.outline === 'hexagon' && /pieces/.test(I.low)) L.push({ n: 'hexagon', reg: true, rot: 0 }); return S.planFor(L, I); }
+
   const def = {
     key: 'patternblocks', title: 'Pattern blocks', icon: '⬢', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-patternblocks',
     winW: (ctx, AW) => Math.min(AW * 0.6, 880),
@@ -36,6 +58,8 @@
       const s = { set: cfg.set === 'tangram' || (ctx.key === 'tangram' && cfg.set !== 'blocks') ? 'tangram' : 'blocks', outline: ['hexagon', 'triangle', 'square', 'rectangle'].includes(cfg.outline) ? cfg.outline : '', big: !!cfg.big, pc: [], nid: 0, cnt: 0, rev: cfg.hideCount ? {} : { n: true } };
       const L = lib(s), tg = s.set === 'tangram', TP = [[130, 120], [400, 120], [590, 150], [90, 420], [240, 420], [390, 420], [590, 430]];
       (Array.isArray(cfg.pieces) ? cfg.pieces : tg ? Object.keys(L) : []).forEach((p, i) => { const k = typeof p === 'string' ? p : p && p.k; if (!L[k]) return; s.pc.push({ id: s.nid++, k, x: tg ? PAL + (TP[i] || [200, 300])[0] : PAL + 70 + (i % 4) * 110, y: tg ? (TP[i] || [200, 300])[1] : [90, 370, 230][Math.floor(i / 4) % 3], rot: (p && p.rot) || 0, flip: false }); });
+      // an outline the blocks set up cannot fill (a triangle in a square, a square in a hexagon) is left out
+      if (s.outline && !tg && s.pc.length && (/square|rect/.test(s.outline) ? !s.pc.some(p => p.k === 'square') : s.pc.every(p => p.k === 'square'))) s.outline = '';
       return s;
     },
     fix(ctx) { ctx.s.cnt = ctx.s.cnt || 0; },
@@ -85,7 +109,9 @@
       if (o === 'square') { const q = s.set === 'tangram' ? 260 : 2 * k * S60; return [[cx - q / 2, cy - q / 2], [cx + q / 2, cy - q / 2], [cx + q / 2, cy + q / 2], [cx - q / 2, cy + q / 2]]; }
       return [[cx - 2 * k * S60, cy - k * S60 / 2], [cx + 2 * k * S60, cy - k * S60 / 2], [cx + 2 * k * S60, cy + k * S60 / 2], [cx - 2 * k * S60, cy + k * S60 / 2]];
     },
+    demo(ctx, P) { const p = plan(ctx, P); return p ? SM.demo(ctx, p) : null; },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return window.AwsajShapeShow.draw(ctx, ctx.s.dm);
       const { s, v } = ctx, { W, H } = dims(s), sel = ctx.sel || {}, L = lib(s), keys = Object.keys(L), sc = s.set === 'tangram' ? 0.34 : 0.62, dy = (H - 20) / keys.length;
       let g = `<rect class="pb-tray" x="0" y="0" width="${PAL}" height="${H}"/>`;
       keys.forEach((k, i) => { const pts = L[k].pts.map(([x, y]) => [PAL / 2 + x * sc, 10 + dy * (i + 0.5) + y * sc]); g += `<g data-tray="${esc(k)}"><rect class="w3-hit" x="4" y="${10 + dy * i}" width="${PAL - 8}" height="${dy}" rx="10"/><polygon class="pb-b" points="${P(pts)}" style="fill:${s.col['t' + k] || L[k].fill}"/></g>`; });
