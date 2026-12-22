@@ -432,3 +432,12 @@
 ## Card faults
 - g2-two-way-tables pre-0: the card says only "Read the table." and never says which row or number to read (the answer is 6). Not claimed.
 - g4-read-and-interpret-tables ido-0: the card's own table rings the answer, 37.
+
+## Write it (L5, 22 Dec 2026)
+56 entries (54 rewritten, 2 new: g2-two-way-tables youdo-6, g4-read-and-interpret-tables ido-2). Each follows the See it steps.
+- Read a box: find the row, find the column, read the box. The number is only in the So line.
+- Compare: write the 2 numbers, line up 2 bars, find the extra part, subtract. No key words choose the operation.
+- Two or more boxes: one line per box with its answer, then a So line that lists them.
+- a and b (g4-two-way-tables wedo-1, youdo-4, exit-1): a from its row, b from its column with a (15 + 13, 11 + 16, 7 + 13), check with the Total row.
+- Stories (g4-read-and-interpret-tables ido-1, wedo-3) start with "Read the story two times." and "Circle ...".
+- g4-two-way-tables wedo-3: the guide finds girls by bus and the walk total from the columns (31 − 16, 8 + 11); See it and Write it use the rows (26 − 11, 50 − 31), and Write it checks the walk total with 8 + 11.

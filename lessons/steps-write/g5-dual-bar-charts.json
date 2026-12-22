@@ -65,17 +65,18 @@
  "exit-0": {
   "goal": "We find: how many children had school lunch on Thursday.",
   "steps": [
-   "Blue is school lunch. Find the Thu blue bar.",
-   "The scale goes up in 2s.",
+   "Look at the key. Blue is School lunch.",
+   "Find the Thu blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 14 and 16.",
-   "Halfway is 1 more than 14: 14 + 1 = 15.",
-   "So 15 children had school lunch on Thursday."
+   "Halfway is 1 more than 14.",
+   "So 14 + 1 = 15. 15 children had school lunch on Thursday."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
-   "Blue is school lunch.",
-   "Halfway between 14 and 16",
-   "is 15."
+   "The scale goes up in 2s.",
+   "It is halfway between 14 and 16.",
+   "14 + 1 = 15."
   ],
   "answer": "15 children had school lunch on Thursday.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -83,17 +84,19 @@
  "exit-1": {
   "goal": "We find: the difference between adults and children in April.",
   "steps": [
-   "Find the Adults bar and the Children bar for Apr.",
-   "The scale goes up in 200s.",
-   "Adults is 900 and Children is 600.",
-   "Subtract: 900 − 600 = 300.",
-   "So the difference is 300 visitors."
+   "Look at the key. Blue is Adults. Orange is Children.",
+   "Find the 2 Apr bars. The scale goes up in 200s.",
+   "Look across from the top of each bar: Adults is 900 and Children is 600.",
+   "The Adults bar is taller. Find the gap between the 2 bars.",
+   "Subtract: 900 − 600.",
+   "So 900 − 600 = 300. The difference is 300 visitors."
   ],
-  "why": "The difference is the gap between the 2 bars, so we subtract.",
+  "why": "The gap between the tops of the 2 bars is the difference.",
   "say": [
-   "I read both April bars.",
-   "Then I subtract.",
-   "900 − 600 = 300."
+   "Adults is 900.",
+   "Children is 600.",
+   "900 − 600 = 300.",
+   "The difference is 300 visitors."
   ],
   "answer": "900 − 600 = 300 visitors.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -101,18 +104,18 @@
  "ido-0": {
   "goal": "We find: how many children had school lunch on Tuesday.",
   "steps": [
-   "Blue is school lunch. Find the Tue blue bar.",
-   "The scale goes up in 2s.",
+   "Look at the key. Blue is School lunch.",
+   "Find the Tue blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 12 and 14.",
-   "Halfway is 1 more than 12: 12 + 1 = 13.",
-   "So 13 children had school lunch on Tuesday."
+   "Halfway is 1 more than 12.",
+   "So 12 + 1 = 13. 13 children had school lunch on Tuesday."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
-   "Blue is school lunch.",
-   "It stops halfway",
-   "between 12 and 14.",
-   "The bar is 13."
+   "The scale goes up in 2s.",
+   "It is halfway between 12 and 14.",
+   "12 + 1 = 13."
   ],
   "answer": "13 children had school lunch on Tuesday.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -120,16 +123,19 @@
  "ido-2": {
   "goal": "We find: how many more children had school lunch than home lunch on Tuesday.",
   "steps": [
+   "Look at the key. Blue is School lunch. Orange is Home lunch.",
    "Find the 2 Tue bars. The scale goes up in 2s.",
-   "School lunch is 13 and Home lunch is 7.",
-   "How many more: subtract. 13 − 7 = 6.",
-   "So 6 more children had school lunch on Tuesday."
+   "Look across from the top of each bar: School lunch is 13 and Home lunch is 7.",
+   "The School lunch bar is taller. Find the extra part.",
+   "Subtract: 13 − 7.",
+   "So 13 − 7 = 6. 6 more children had school lunch than home lunch on Tuesday."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "I read both bars.",
-   "How many more: subtract.",
-   "13 − 7 = 6."
+   "School lunch is 13.",
+   "Home lunch is 7.",
+   "13 − 7 = 6.",
+   "6 more had school lunch."
   ],
   "answer": "13 − 7 = 6 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -137,15 +143,15 @@
  "pre-0": {
   "goal": "We find: how many children chose apples.",
   "steps": [
-   "Find the Apples bar. The scale goes up in 2s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 8.",
+   "Find the Apples bar.",
+   "The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 8 children chose apples."
   ],
   "why": "We read the scale numbers, not the count of lines.",
   "say": [
-   "The scale counts in 2s.",
-   "I read across from the bar.",
+   "The scale goes up in 2s.",
+   "I read across from the top.",
    "8 children chose apples."
   ],
   "answer": "8 children chose apples.",
@@ -154,17 +160,16 @@
  "wedo-0": {
   "goal": "We find: how many children visited the museum in February.",
   "steps": [
-   "Orange is children. Find the Feb orange bar.",
-   "The scale goes up in 200s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 1,000.",
+   "Look at the key. Orange is Children.",
+   "Find the Feb orange bar. The scale goes up in 200s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 1,000 children visited the museum in February."
   ],
-  "why": "The top of the bar lines up with its number on the scale.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
-   "The scale goes up in 200s.",
-   "The February children bar",
-   "is 1,000."
+   "Orange is Children.",
+   "I read across from the top.",
+   "The bar is 1,000."
   ],
   "answer": "1,000 children visited the museum in February.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -172,17 +177,19 @@
  "wedo-1": {
   "goal": "We find: the difference between adults and children in March.",
   "steps": [
-   "Find the Adults bar and the Children bar for Mar.",
-   "The scale goes up in 200s.",
-   "Adults is 700 and Children is 500.",
-   "Subtract: 700 − 500 = 200.",
-   "So the difference is 200 visitors."
+   "Look at the key. Blue is Adults. Orange is Children.",
+   "Find the 2 Mar bars. The scale goes up in 200s.",
+   "Look across from the top of each bar: Adults is 700 and Children is 500.",
+   "The Adults bar is taller. Find the gap between the 2 bars.",
+   "Subtract: 700 − 500.",
+   "So 700 − 500 = 200. The difference is 200 visitors."
   ],
-  "why": "The difference is the gap between the 2 bars, so we subtract.",
+  "why": "The gap between the tops of the 2 bars is the difference.",
   "say": [
-   "I read both March bars.",
-   "Then I subtract.",
-   "700 − 500 = 200."
+   "Adults is 700.",
+   "Children is 500.",
+   "700 − 500 = 200.",
+   "The difference is 200 visitors."
   ],
   "answer": "700 − 500 = 200 visitors.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -190,33 +197,33 @@
  "wedo-3": {
   "goal": "We find: how tall to draw each Class B bar.",
   "steps": [
-   "The scale goes up in 2s.",
-   "Blue 6 is on the scale: draw from 0 up to 6.",
-   "Yellow 9 is halfway between 8 and 10: draw up to 9.",
-   "Green 10 is on the scale: draw from 0 up to 10.",
-   "Red 7 is halfway between 6 and 8: draw up to 7.",
-   "So the Class B bars go up to 6, 9, 10 and 7."
+   "Look at the key. Class B is orange.",
+   "The scale goes up in 2s. Blue 6 and Green 10 are on the scale.",
+   "Yellow 9 is halfway between 8 and 10.",
+   "Red 7 is halfway between 6 and 8.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw the Class B bars: Blue 6, Yellow 9, Green 10 and Red 7."
   ],
   "why": "A number between 2 marks on the scale sits halfway between them.",
   "say": [
    "The scale goes up in 2s.",
    "9 is halfway between 8 and 10.",
-   "Bars to 6, 9, 10 and 7."
+   "7 is halfway between 6 and 8."
   ],
   "answer": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8)."
  },
  "youdo-0": {
   "goal": "We find: how many Grade 4 students chose football.",
   "steps": [
-   "Blue is Grade 4. Find the Football blue bar.",
-   "The scale goes up in 2s.",
-   "Read across from the top of the bar: it is on 14.",
+   "Look at the key. Blue is Grade 4.",
+   "Find the Football blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 14 Grade 4 students chose football."
   ],
-  "why": "The key tells us which color to read, then the scale gives the number.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
    "Blue is Grade 4.",
-   "I read across from the bar.",
+   "I read across from the top.",
    "The bar is 14."
   ],
   "answer": "14 Grade 4 students chose football.",
@@ -225,15 +232,15 @@
  "youdo-1": {
   "goal": "We find: how many Grade 5 students chose basketball.",
   "steps": [
-   "Orange is Grade 5. Find the Basketball orange bar.",
-   "The scale goes up in 2s.",
-   "Read across from the top of the bar: it is on 12.",
+   "Look at the key. Orange is Grade 5.",
+   "Find the Basketball orange bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 12 Grade 5 students chose basketball."
   ],
-  "why": "The key tells us which color to read, then the scale gives the number.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
    "Orange is Grade 5.",
-   "I read across from the bar.",
+   "I read across from the top.",
    "The bar is 12."
   ],
   "answer": "12 Grade 5 students chose basketball.",
@@ -242,16 +249,19 @@
  "youdo-3": {
   "goal": "We find: how many more Grade 4 than Grade 5 students chose swimming.",
   "steps": [
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
    "Find the 2 Swimming bars. The scale goes up in 2s.",
-   "Grade 4 is 10 and Grade 5 is 6.",
-   "How many more: subtract. 10 − 6 = 4.",
-   "So 4 more Grade 4 students chose swimming."
+   "Look across from the top of each bar: Grade 4 is 10 and Grade 5 is 6.",
+   "The Grade 4 bar is taller. Find the extra part.",
+   "Subtract: 10 − 6.",
+   "So 10 − 6 = 4. 4 more Grade 4 than Grade 5 students chose swimming."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "I read both bars.",
-   "How many more: subtract.",
-   "10 − 6 = 4."
+   "Grade 4 is 10.",
+   "Grade 5 is 6.",
+   "10 − 6 = 4.",
+   "4 more in Grade 4."
   ],
   "answer": "10 − 6 = 4 more students.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -259,15 +269,17 @@
  "youdo-5": {
   "goal": "We find: how many students chose running in all.",
   "steps": [
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
    "Find the 2 Running bars. The scale goes up in 2s.",
-   "Grade 4 is 6 and Grade 5 is 9.",
-   "In all means add: 6 + 9 = 15.",
-   "So 15 students chose running in all."
+   "Look across from the top of each bar: Grade 4 is 6 and Grade 5 is 9.",
+   "Put the 2 bars together: 6 + 9.",
+   "So 6 + 9 = 15. 15 students chose running in all."
   ],
-  "why": "In all means we put both grades together.",
+  "why": "Both grades together make all the students who chose running.",
   "say": [
-   "In all means add.",
-   "6 + 9 = 15."
+   "I put the 2 bars together.",
+   "6 + 9 = 15.",
+   "15 students chose running."
   ],
   "answer": "6 + 9 = 15 students.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -275,16 +287,16 @@
  "youdo-6": {
   "goal": "We find: how many more students chose football than swimming.",
   "steps": [
-   "Find the Football and Swimming bars for both grades. The scale goes up in 2s.",
-   "Football: Grade 4 is 14 and Grade 5 is 10.",
-   "Swimming: Grade 4 is 10 and Grade 5 is 6.",
-   "Football: 14 + 10 = 24. Swimming: 10 + 6 = 16.",
-   "Subtract: 24 − 16 = 8.",
-   "So 8 more students chose football than swimming."
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
+   "Find the Football bars and the Swimming bars. The scale goes up in 2s.",
+   "Put the 2 Football bars together: 14 + 10 = 24.",
+   "Put the 2 Swimming bars together: 10 + 6 = 16.",
+   "Football has more. Find the extra part: 24 − 16.",
+   "So 24 − 16 = 8. 8 more students chose football than swimming."
   ],
-  "why": "We find each total first, then the difference between the 2 totals.",
+  "why": "We find each total first. Then we find the extra part.",
   "say": [
-   "I add each pair.",
+   "I add each pair of bars.",
    "14 + 10 = 24.",
    "10 + 6 = 16.",
    "24 − 16 = 8 more."
