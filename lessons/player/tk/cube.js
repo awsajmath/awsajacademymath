@@ -148,7 +148,7 @@
     }
     if (D.plus) {
       const p = G.pos[D.plus.id];
-      if (p) { const [x, y, qq] = p, lx = x + qq * 2.1, ly = y - qq * 0.25, c = colr(D.plus.c);
+      if (p) { const far = D.plus.far, [x, y, qq] = p, lx = x + qq * 2.1, ly = y - qq * (far ? 0.9 : 0.25), c = colr(D.plus.c);
         g += `<g data-id="plus" pointer-events="none"><path d="M${lx - qq * 0.35} ${ly + 6} Q ${x + qq * 1.3} ${ly + 4} ${x + qq + 8} ${y + qq * 0.3}" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/>${txt('pt', lx + 14, ly - 6, D.plus.t, 50, c)}</g>`; }
     }
     if (D.note) g += txt('note', W / 2, H - 38, D.note.t, 42, colr(D.note.c || 'k'));
@@ -254,11 +254,15 @@
     if (more) {
       const nw = K.C(k, 2, 'new'); D.from = {};
       nw.forEach((c, i) => { let t = D.T[D.T.length - 1]; if (t.cs.length >= 10) { t = tower([], { side: 'r', b: big ? '0' : null }); D.T.push(t); } t.cs.push(c); D.from[c.id] = '@above'; });
+      { const M = cl(D); M.ring = { ids: nw.map(c => c.id), c: 'g', dash: true }; if (big) M.T.forEach(t => { t.b = String(t.cs.length); });
+        st.push({ say: N ? `Put ${k} more ${k === 1 ? 'cube' : 'cubes'} on top.` : `Put ${k} ${k === 1 ? 'cube' : 'cubes'} down.`, D: M }); D.from = {}; }
       labelUp(D.T, big ? 11 : 1, R); D.T.forEach(t => { t.cs.forEach(c => { if (c.s === 'new') c.lc = 'b'; }); if (big) t.b = String(t.cs.length); });
-      D.ring = { ids: nw.map(c => c.id), c: 'g', dash: true }; D.plus = { id: nw[nw.length - 1].id, t: `+${k}`, c: 'g' };
+      D.ring = { ids: nw.map(c => c.id), c: 'g', dash: true }; D.plus = { id: nw[nw.length - 1].id, t: `+${k}`, c: 'g', far: big };
       st.push({ say: `${N} and ${k} more is ${A(R)}.${k === 1 ? ` ${R} is the next number.` : ''}` + TK.EQ.end(k === 1 ? '1 more is the next number when we count.' : `Count on ${k}: ${runOn(N + 1, R)}.`, `${k} more than ${Bb(N)} is ${Bb(R)}.`), D });
     } else {
       const all = D.T.flatMap(t => t.cs), off = all.slice(R);
+      { const M = cl(D), mo = M.T.flatMap(t => t.cs).slice(R); M.ring = { ids: mo.map(c => c.id), c: 'r', dash: true };
+        st.push({ say: `Find the top ${k === 1 ? 'cube' : k + ' cubes'}. ${k === 1 ? 'It comes' : 'They come'} off next.`, D: M }); }
       off.forEach(c => { c.s = 'off'; delete c.l; }); all.forEach(c => { delete c.lc; }); if (all[R - 1] && all[R - 1].l) all[R - 1].lc = 'b';
       if (big) D.T.forEach(t => { t.b = String(t.cs.filter(c => c.s !== 'off').length); });
       D.plus = { id: off[off.length - 1].id, t: `−${k}`, c: 'r' };
@@ -288,8 +292,9 @@
     if (a % 10 === 0 && a >= 10) {      // 10 and 6: a ten, then count on
       const D = { T: tensOf(K, a, 1).concat([tower(K.C(b, 0), { b: String(b) })]) };
       st.push({ say: `${a === 10 ? 'A ten' : a / 10 + ' tens'}: ${Y(a)} cubes. Then ${Y(b)} more.`, D });
+      const M = cl(D); labelUp(M.T, a + 1, -1); st.push({ say: `Start at ${Bb(a)}. Count on: ${Bb(runOn(a + 1, R))}.`, D: M });
       const D1 = cl(D); labelUp(D1.T, a + 1, R);
-      st.push({ say: end(`${a === 10 ? 'A ten' : a / 10 + ' tens'}, then count on: ${Bb(runOn(a + 1, R))}. ${words ? `${a} and ${b} more` : `${a} + ${b}`} is ${A(R)}.`), D: D1 });
+      st.push({ say: end(`${words ? `${a} and ${b} more` : `${a} + ${b}`} is ${A(R)}.`), D: D1 });
       return st;
     }
     const D = { T: [tower(K.C(a, 0), { b: String(a) }), tower(K.C(b, 1), { b: String(b) })] };
@@ -310,16 +315,17 @@
     const K = bag(), st = [];
     const D = { T: tensOf(K, N, 0) };
     if (N <= 10) {
-      D.T[0].b = null; const D1 = cl(D); labelUp(D1.T, 1, N); D1.T[0].side = 'l';
+      D.T[0].b = null; const D1 = cl(D); labelUp(D1.T, 1, N > 1 ? -1 : N); D1.T[0].side = 'l';
+      if (N > 1) { const D0 = cl(D); D0.T[0].side = 'l'; D0.T[0].cs[0].l = '1'; st.push({ say: `Start at the bottom. Say ${Bb(1)}.`, D: D0 }); }
       st.push({ say: `Count the cubes from the bottom: ${Bb(runOn(1, N))}.`, D: D1 });
-      const D2 = cl(D1); D2.T[0].b = String(N);
+      const D2 = cl(D1); labelUp(D2.T, 1, N); D2.T[0].b = String(N);
       st.push({ say: `The last number is how many: ${A(N)} cubes.` + TK.EQ.end('The last number we say tells how many.', `${Bb(N)} cubes.`), D: D2 });
       return st;
     }
     const t = Math.floor(N / 10), r = N % 10, tw = t === 1 ? 'A ten' : `${t} tens`;
     st.push({ say: `${tw}: ${given ? Y(t * 10) : Bb(Array.from({ length: t }, (_, i) => (i + 1) * 10).join(', '))}.${r ? ' The cubes stay big.' : ''}`, D });
-    const D1 = cl(D); if (r) labelUp(D1.T, t * 10 + 1, N);
-    st.push({ say: (r ? `${tw}, then count on: ${Bb(runOn(t * 10 + 1, N))}. ` : '') + `That is ${A(N)}.` + TK.EQ.end('Count the ten as 10, then count on.', r ? `${Bb(t * 10)} and ${Bb(r)} more is ${Bb(N)}.` : `${t === 1 ? '1 ten' : t + ' tens'} is ${Bb(N)}.`), D: D1 });
+    const D1 = cl(D); if (r) { const M = cl(D); labelUp(M.T, t * 10 + 1, -1); st.push({ say: `Count on from ${Bb(t * 10)}: ${Bb(runOn(t * 10 + 1, N))}.`, D: M }); labelUp(D1.T, t * 10 + 1, N); }
+    st.push({ say: `That is ${A(N)}.` + TK.EQ.end('Count the ten as 10, then count on.', r ? `${Bb(t * 10)} and ${Bb(r)} more is ${Bb(N)}.` : `${t === 1 ? '1 ten' : t + ' tens'} is ${Bb(N)}.`), D: D1 });
     return st;
   }
   // odd or even: the cubes in pairs (2 in each column), the one left over
@@ -733,6 +739,7 @@
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     if (!Array.isArray(S0.tw) || !S0.tw.length) return null;
     const plain = Object.assign({}, P, { text: String(P.text || '').replace(/MMake it.*?KKnow it/, ' ').replace(/ ?\bcm(?=\b|[A-Z])|cm³|centimet\w*/g, ' ') });
+    if (/\balways holds?\b/i.test(P.text || '')) return null;      // "The tall one always holds more": a rule to test, not a count
     const Q = readProb(P, S0) || (/\bcm|cm³/.test(P.text || '') ? readProb(plain, S0) : null) || extraProb(P, S0); if (!Q) return null;
     if (Q.st) return Q.st.length >= 2 && Q.st.length <= 6 ? { eq: Q.eq, steps: frameSteps(Q.st) } : null;
     const E = TK.EQ, W = x => `<span class="eq-w">${x}</span>`, eqOp = '<span class="eq-op">=</span>';

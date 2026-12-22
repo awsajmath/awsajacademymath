@@ -105,7 +105,6 @@
 ["k-compare-capacity", "warm-2", "cube", null],
 ["k-compare-capacity", "youdo-2", "cube", "4"],
 ["k-compare-capacity", "wedo-1", "cube", "<"],
-["k-compare-capacity", "youdo-7", "cube", "4"],
 ["k-compare-capacity", "youdo-1", "cube", "10"],
 ["k-recognise-equal-groups", "ido-0", "cube", "No"],
 ["k-recognise-equal-groups", "youdo-3", "cube", "5 4"],
