@@ -319,7 +319,7 @@
   "steps": [
    "Draw a row of 7 cubes. Draw a row of 4 cubes under it.",
    "Match them 1 to 1.",
-   "Count the cubes with no match.",
+   "How many have no match?",
    "So the difference is 3."
   ],
   "why": "The cubes with no match show how many more 7 is than 4.",

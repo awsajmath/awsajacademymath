@@ -229,15 +229,15 @@
    "Draw a long bar for Lily: QR 28.",
    "Split it into 4 equal parts. Saad has 1 of those parts.",
    "1 part is 28 ÷ 4.",
-   "So s = 28 ÷ 4 = 7. Saad has QR 7."
+   "So 28 = 4 × 7. s = 7. Saad has QR 7."
   ],
   "why": "4 copies of Saad's bar make Lily's bar. Check: 4 × 7 = 28.",
   "say": [
    "4 equal parts make QR 28.",
-   "28 ÷ 4 = 7.",
+   "28 = 4 × 7.",
    "Saad has QR 7."
   ],
-  "answer": "s = 28 ÷ 4 = 7. Saad has QR 7.",
+  "answer": "28 = 4 × 7. s = 7. Saad has QR 7.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-2": {

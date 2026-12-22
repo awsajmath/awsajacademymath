@@ -23788,9 +23788,9 @@
     if (st >= 2) s += txt(24 + W + 22, 114, '=', { size: 28 }) + romAsk(24 + W + 70, 114);
     return { s, w: Math.round(24 + W + 110), h: 146 };
   }
-  // rows laid side by side while they fit (640 wide); each keeps its place in every step
-  function romFlow(B) { const L = []; B.forEach(b => { const c = L[L.length - 1]; if (c && c.w + 24 + b.w <= 640) { c.s += `<g transform="translate(${c.w + 24} 0)">${b.s}</g>`; c.w += 24 + b.w; } else L.push({ s: b.s, w: b.w, h: b.h }); }); return L; }
-  const romReadAll = (Rs, st) => romFlow(Rs.map((r, i) => romReadRow(r, st[i])));   // st: a state for each numeral
+  // rows laid side by side while they fit (640 wide; 3 or more numerals to read: 900, 3 in a row, so they stay big); each keeps its place in every step
+  function romFlow(B, max) { const L = []; B.forEach(b => { const c = L[L.length - 1]; if (c && c.w + 24 + b.w <= (max || 640)) { c.s += `<g transform="translate(${c.w + 24} 0)">${b.s}</g>`; c.w += 24 + b.w; } else L.push({ s: b.s, w: b.w, h: b.h }); }); return L; }
+  const romReadAll = (Rs, st) => romFlow(Rs.map((r, i) => romReadRow(r, st[i])), Rs.length > 2 ? 900 : 0);   // st: a state for each numeral
   // the key: letter cards with their values, up to the biggest letter the number needs
   function romKey(x, y, top) {
     let s = txt(x, y + 32, 'Key', { size: 18, anchor: 'start', fill: '#5F6B7A' }); x += 46;

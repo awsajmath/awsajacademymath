@@ -116,7 +116,7 @@
    "Circle 8 and 5.",
    "Start at 8 on the number line. Circle it.",
    "Jump back 1, 5 times. Say each number.",
-   "So 8 − 5 = 3. 3 stars are left."
+   "So 8 − 5 = 3. 3 are left."
   ],
   "why": "Each jump back takes away 1. We start at 8 and count back 5.",
   "say": [
@@ -124,7 +124,7 @@
    "Jump back 5.",
    "8 − 5 = 3."
   ],
-  "answer": "8 − 5 = 3. 3 stars are left."
+  "answer": "8 − 5 = 3. 3 are left."
  },
  "ido-2": {
   "goal": "We find: 10 − 6.",
@@ -144,7 +144,7 @@
  "pre-2": {
   "goal": "We find: how many are left.",
   "steps": [
-   "Draw 8 dots, 1 for each counter.",
+   "Draw 8 dots on a ten frame.",
    "Cross out 3 dots.",
    "Count the dots that are not crossed out.",
    "So 5 are left. 8 − 3 = 5."

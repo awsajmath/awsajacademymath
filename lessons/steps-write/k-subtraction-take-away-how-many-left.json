@@ -298,8 +298,8 @@
   "goal": "We find: how many are left.",
   "steps": [
    "Look at the counters on the card. 2 are crossed out.",
-   "Count the counters that are not crossed out.",
-   "So 4 are left."
+   "How many are not crossed out?",
+   "So write 4."
   ],
   "why": "The crossed out counters are taken away. We count only the counters that stay.",
   "say": [

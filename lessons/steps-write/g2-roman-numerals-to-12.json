@@ -257,8 +257,8 @@
  "ido-0": {
   "goal": "We find: the numbers for I, II, III, IV, V and VI.",
   "steps": [
-   "I, II and III: count the letters.",
-   "V: use the key.",
+   "I and V: use the key.",
+   "II is 1 + 1. III is 1 + 1 + 1.",
    "IV: I is before V. Take away: 5 − 1.",
    "VI: I is after V. Add: 5 + 1.",
    "So I = 1, II = 2, III = 3, IV = 4, V = 5 and VI = 6."

@@ -107,7 +107,7 @@
    "Circle 3 and 5.",
    "Draw a row of 3 for Mo. Draw a row of 5 for Fatima.",
    "Match them 1 to 1.",
-   "Count the ones with no match.",
+   "How many have no match?",
    "So Fatima has 2 more than Mo. The difference between 5 and 3 is 2."
   ],
   "why": "The apples with no match show how many more Fatima has.",
@@ -139,7 +139,7 @@
   "steps": [
    "Draw a row of 6 cubes. Draw a row of 3 cubes under it.",
    "Match them 1 to 1.",
-   "Count the cubes with no match.",
+   "How many have no match?",
    "So the difference is 3."
   ],
   "why": "The cubes with no match show how many more 6 is than 3.",

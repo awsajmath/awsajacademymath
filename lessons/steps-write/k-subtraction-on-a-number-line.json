@@ -110,7 +110,7 @@
  "pre-2": {
   "goal": "We find: how many are left.",
   "steps": [
-   "Draw 7 dots, 1 for each counter.",
+   "Draw 7 dots on a ten frame.",
    "Cross out 2 dots.",
    "Count the dots that are not crossed out.",
    "So 5 are left. 7 − 2 = 5."
