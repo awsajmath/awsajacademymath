@@ -215,6 +215,12 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{font-size:calc(var(--psf) * 1.15);text-align:left;align-items:flex-start;border-left:.2em solid #1565C0;padding:.3em .6em;background:#F2F7FF;border-radius:.3em}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note .ps-l{display:inline}
 .ps-layer.ps-new:not(.ps-all) .ps-dots{grid-column:2;grid-row:3}
+/* the slide's own picture stays in the picture's column, under the drawing: never under the step card (22 Dec) */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic){grid-template-rows:auto minmax(0,1fr) auto}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-cardpic{grid-column:1;grid-row:3;margin:0;min-width:0}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-cardpic .ps-qpic{min-width:0!important;min-height:0!important;max-width:100%;width:auto;height:calc(var(--psf) * 4.6);max-height:calc(var(--psf) * 4.6)}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow):not(.cpa-ownpic) .ps-scroll:has(> .ps-cardpic) .ps-parts{grid-row:2}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-stepnav{grid-row:2 / span 2}
 /* L5 (13 Dec): a step column taller than its row never rises over the problem line (multi-part runs, the count-up part):
    centred while it fits, else from the top of its row */
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav,.ps-layer.ps-new:not(.ps-all) .ps-parts{align-self:safe center}

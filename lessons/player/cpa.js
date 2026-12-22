@@ -183,7 +183,8 @@
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
-    const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
+    box.classList.toggle('cpa-ownpic', !!pic);   // the step has its own picture: the slide's picture steps aside until Write it (it sat under the step card, and did not show what the words say)
+    const card = cardPicShown(box);   // multi-part look with no picture of its own: the slide's picture stays, the step keeps its column
     pic = card ? '' : pic || slidePic(st);
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
@@ -235,7 +236,7 @@
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
-    box.classList.remove('cpa-nopic');
+    box.classList.remove('cpa-nopic', 'cpa-ownpic');
     if (!P0 && !st.pre.fold.length) return;
     keepPic(st); fitSoon(st);
     stageRow(st, show, 'write');
@@ -290,7 +291,7 @@
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
     { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
-    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
+    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
       + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')

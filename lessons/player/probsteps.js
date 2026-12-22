@@ -3991,9 +3991,21 @@
   }
   // the answer box of the problem line: the slide's own joined digit box (its digits empty until the step that fills it),
   // never a "□" glyph; a problem with no box of its own gets one like it (one cell per digit of the answer)
+  // "Write <, > or =": the sign that is true between the two sides of box i ('' when a side can't be worked out)
+  function signAt(prompt, i) {
+    const P = String(prompt || ''); if (!/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return '';
+    const at = [...P.matchAll(/□/g)][i]; if (!at) return '';
+    const N = '\\d[\\d,]*(?:\\.\\d+)?', X = N + '(?:\\s*[+−×÷-]\\s*' + N + ')*';
+    const L = new RegExp('(?:^|[^\\d⁄/.+−×÷-])\\s*(' + X + ')\\s*$').exec(P.slice(0, at.index)), R = new RegExp('^\\s*(' + X + ')(?!\\s*[\\d⁄/+−×÷□%-])').exec(P.slice(at.index + 1)) || new RegExp('^\\s*(' + X + ')(?=\\s+\\d)').exec(P.slice(at.index + 1));
+    const val = e => { const q = e.replace(/(\d),(?=\d{3})/g, '$1').split(/\s*([+−×÷-])\s*/); let sum = 0, cur = +q[0], neg = 1;
+      for (let k = 1; k < q.length; k += 2) { const o = q[k], v = +q[k + 1]; if (o === '×') cur *= v; else if (o === '÷') cur /= v; else { sum += neg * cur; neg = o === '+' ? 1 : -1; cur = v; } } return sum + neg * cur; };
+    if (!L || !R) return ''; const a = val(L[1]), c = val(R[1]);
+    return !isFinite(a) || !isFinite(c) ? '' : Math.abs(a - c) < 1e-9 ? '=' : a < c ? '<' : '>';
+  }
   function ansVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
+    const sg = signAt(data.src.prompt, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
     if (m.kind === 'round' && !(b && b.an)) {           // rounding: each number's answer; "between □ and □" are its two ends
       if (m.items.length > 1) return m.items[i] ? m.items[i].ansS : '';
       const x = m.items[0], P = String(data.src.prompt || ''), at = [...P.matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
@@ -4214,8 +4226,10 @@
     st.moWas = 'write'; { const ag = box.querySelector('.mo-again'); if (ag) ag.hidden = true; }
     wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
-    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
+    // a table with two or more "?" for different answers (10 × 6 = ?, 10 × 9 = ?): one answer never fills them all
+    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null, many = new Set((st.boxes || []).map(b => b.el.dataset.v).filter(Boolean)).size > 1;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
+        if (many && [...t.closest('svg').querySelectorAll('text')].filter(z => z.dataset.psQ != null || z.textContent.trim() === '?').length > 1) return;
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
         if (qa && k === M - 1) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }

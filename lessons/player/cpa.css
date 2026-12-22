@@ -25,6 +25,7 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .ps-layer.ps-new .ps-big:has(.cpa-fold){flex-direction:column;align-items:stretch;gap:.4em}
 .ps-layer.ps-new .ps-big .cpa-fold{width:100%;margin:0}
 /* a Make it / See it step with no picture: the step in the middle, the whole width (no empty half) */
+.ps-layer.ps-new.cpa-ownpic:not(.ps-all) .ps-cardpic{display:none}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-parts{display:none}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-stepnav{grid-column:1 / -1;grid-row:2;justify-self:center;width:min(100%,36em)}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-dots{grid-column:1 / -1}
