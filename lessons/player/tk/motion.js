@@ -42,6 +42,14 @@
   const PAINT = ['fill', 'stroke', 'stroke-width', 'opacity', 'stroke-dasharray', 'font-weight'];
   const geo = e => e.tagName + '|' + [...e.attributes].filter(a => !PAINT.includes(a.name) && !/^(class|style|data-|id$|marker|clip-path)/.test(a.name)).map(a => a.name + '=' + a.value).join(';') + (e.tagName === 'text' ? '|' + e.textContent : '') + '|' + (e.parentNode.tagName === 'g' ? attr(e.parentNode, 'transform') : '');
   const paint = e => PAINT.map(k => attr(e, k)).join('|');
+  // a copy that only fades out: it keeps its look but not its class names, so nothing takes it for a part of the new picture
+  const LOOK = ['fill', 'fill-opacity', 'stroke', 'stroke-width', 'stroke-dasharray', 'stroke-linecap', 'opacity', 'font-size', 'font-weight', 'font-family', 'text-anchor', 'dominant-baseline'];
+  function ghost(e) {
+    const c = e.cloneNode(true);
+    if (e.hasAttribute('class')) { const cs = getComputedStyle(e); LOOK.forEach(k => c.style.setProperty(k, cs.getPropertyValue(k))); c.removeAttribute('class'); }
+    c.querySelectorAll('[class]').forEach(x => x.removeAttribute('class'));
+    return c;
+  }
   const leaves = svg => [...svg.querySelectorAll(SHAPES)].filter(e => !e.closest('defs, clipPath, mask, pattern, marker, symbol, .mo-x'));
   const read = svg => leaves(svg).map(e => { let b = { x: 0, y: 0, width: 0, height: 0 }; try { b = e.getBBox(); } catch (x) { /* not drawn */ }
     return { e, tag: e.tagName, geo: geo(e), paint: paint(e), fill: attr(e, 'fill'), stroke: attr(e, 'stroke'), text: e.tagName === 'text' ? e.textContent.trim() : '', b, m: e.getScreenCTM() }; });
@@ -52,7 +60,7 @@
     if (!host) return null;
     const s = picOf(host); if (!s.length) return null;
     if (host._mo) host._mo.stop();
-    return s.map(svg => ({ m: svg.getScreenCTM(), list: read(svg).map(o => Object.assign(o, { clone: o.e.cloneNode(true) })) }));
+    return s.map(svg => ({ m: svg.getScreenCTM(), list: read(svg).map(o => Object.assign(o, { clone: ghost(o.e) })) }));
   }
   const inv = (m, x, y) => { const i = m.inverse(); return [i.a * x + i.c * y + i.e, i.b * x + i.d * y + i.f]; };
   const at = (o, m) => { const cx = o.b.x + o.b.width / 2, cy = o.b.y + o.b.height / 2; m = m || o.m; return [m.a * cx + m.c * cy + m.e, m.b * cx + m.d * cy + m.f]; };
