@@ -176,18 +176,19 @@
  "ido-2": {
   "goal": "We find: how much heavier the book is.",
   "steps": [
-   "Count the book cubes: 9.",
-   "Count the ball cubes: 3.",
-   "Line up the towers. Count the extra cubes.",
-   "So the book is 6 cubes heavier: 9 − 3 = 6."
+   "Draw a row of 9 cubes for the book.",
+   "Draw a row of 3 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 9 − 3 = 6. The book is 6 cubes heavier."
   ],
-  "why": "The extra cubes are the difference.",
+  "why": "The cubes with no match show how much heavier the book is.",
   "say": [
-   "The extra cubes are the difference.",
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
    "9 − 3 = 6."
   ],
-  "answer": "The book is 6 cubes heavier: 9 − 3 = 6.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "9 − 3 = 6. The book is 6 cubes heavier."
  },
  "wedo-1": {
   "goal": "We decide: is Bilal right that the balloon is heavier?",
@@ -239,18 +240,19 @@
  "youdo-4": {
   "goal": "We find: how much heavier the melon is.",
   "steps": [
-   "Count the melon cubes: 7.",
-   "Count the ball cubes: 2.",
-   "Line up the towers. Count the extra cubes.",
-   "So the melon is 5 cubes heavier: 7 − 2 = 5."
+   "Draw a row of 7 cubes for the melon.",
+   "Draw a row of 2 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 7 − 2 = 5. The melon is 5 cubes heavier."
   ],
-  "why": "The extra cubes are the difference.",
+  "why": "The cubes with no match show how much heavier the melon is.",
   "say": [
-   "The extra cubes are the difference.",
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
    "7 − 2 = 5."
   ],
-  "answer": "The melon is 5 cubes heavier: 7 − 2 = 5.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "7 − 2 = 5. The melon is 5 cubes heavier."
  },
  "youdo-5": {
   "goal": "We decide: is Khawla right that the balloon is heavier?",
@@ -302,18 +304,19 @@
  "exit-1": {
   "goal": "We find: how much heavier the book is.",
   "steps": [
-   "Count the book cubes: 8.",
-   "Count the ball cubes: 4.",
-   "Line up the towers. Count the extra cubes.",
-   "So the book is 4 cubes heavier: 8 − 4 = 4."
+   "Draw a row of 8 cubes for the book.",
+   "Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 8 − 4 = 4. The book is 4 cubes heavier."
   ],
-  "why": "The extra cubes are the difference.",
+  "why": "The cubes with no match show how much heavier the book is.",
   "say": [
-   "The extra cubes are the difference.",
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
    "8 − 4 = 4."
   ],
-  "answer": "The book is 4 cubes heavier: 8 − 4 = 4.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "8 − 4 = 4. The book is 4 cubes heavier."
  },
  "pre-1": {
   "goal": "We decide: which number is bigger, 5 or 8.",
@@ -350,16 +353,16 @@
  "warm-3": {
   "goal": "We find: the difference between 8 and 5.",
   "steps": [
-   "Line up 8 cubes and 5 cubes.",
-   "Match each of the 5 cubes with 1 cube.",
-   "Count the cubes with no match: 3.",
+   "Draw a row of 8 cubes. Draw a row of 5 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
    "So the difference is 3."
   ],
   "why": "The cubes with no match show how many more 8 is than 5.",
   "say": [
-   "I match the cubes.",
-   "The extra cubes are the difference.",
-   "8 is 3 more than 5."
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 3."
   ],
   "answer": "The difference is 3."
  }

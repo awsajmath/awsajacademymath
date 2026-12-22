@@ -90,16 +90,16 @@
  "youdo-8": {
   "goal": "We find: how long the hose is.",
   "steps": [
-   "Rope: 1 bar of 6 m.",
-   "Hose: 3 bars of 6 m.",
-   "3 × 6 = 18.",
-   "Check: 18 ÷ 6 = 3.",
-   "So the hose is 18 m."
+   "Read the story two times.",
+   "Circle 6 and 3 times.",
+   "Draw a bar for the rope: 6 m.",
+   "Draw 3 bars the same size for the hose.",
+   "3 bars of 6 is 3 × 6.",
+   "So 3 × 6 = 18. The hose is 18 m."
   ],
-  "why": "3 times as many means 3 equal bars of 6.",
+  "why": "3 times as long means 3 equal bars of 6 m. Check: 18 ÷ 6 = 3.",
   "say": [
-   "3 times as many",
-   "is 3 equal bars.",
+   "3 times as long is 3 bars.",
    "3 × 6 = 18.",
    "The hose is 18 m."
   ],
@@ -108,16 +108,16 @@
  "youdo-9": {
   "goal": "We find: how many marbles Omar has.",
   "steps": [
-   "Ali: 1 bar of 8 marbles.",
-   "Omar: 4 bars of 8 marbles.",
-   "4 × 8 = 32.",
-   "Check: 32 ÷ 8 = 4.",
-   "So Omar has 32 marbles."
+   "Read the story two times.",
+   "Circle 8 and 4 times.",
+   "Draw a bar for Ali: 8 marbles.",
+   "Draw 4 bars the same size for Omar.",
+   "4 bars of 8 is 4 × 8.",
+   "So 4 × 8 = 32. Omar has 32 marbles."
   ],
-  "why": "4 times as many means 4 equal bars of 8.",
+  "why": "4 times as many means 4 equal bars of 8 marbles. Check: 32 ÷ 8 = 4.",
   "say": [
-   "4 times as many",
-   "is 4 equal bars.",
+   "4 times as many is 4 bars.",
    "4 × 8 = 32.",
    "Omar has 32 marbles."
   ],
