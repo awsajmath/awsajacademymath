@@ -155,6 +155,7 @@
   const lay1 = S => { const o = places(S).filter(p => D(S, p) ? S.out[p] : S.lit.includes(p)); return o.length === 1 && places(S).filter(p => D(S, p)).length > 1; };
   // one placeRead plan in cards
   function cardPlan(K) {
+    if (K.kind === 'where' && K.steps.length > 2 && K.steps[1].lit.length > 1) K = Object.assign({}, K, { steps: [K.steps[0], K.steps[K.steps.length - 1]] });      // the cards already show how big each place is
     let now = K.v; const N = K.steps.length;
     if (K.steps.some(d => d.v && (!parse(d.v) || parse(d.v).big)) || !parse(K.v) || parse(K.v).big) return null;
     const steps = K.steps.map((d, i) => {

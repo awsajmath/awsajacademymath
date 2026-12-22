@@ -39,8 +39,9 @@ const CASES = [
   ['difference A B', 'A is 2,000,000. B is 5,500,000. Find the difference. 010,000,000AB A = B = B − A =', [], { digits: 1000000, cols: ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O'] }, { n: 3, last: '5,500,000 − 2,000,000 = 3,500,000.', val: 3500000 }],
   ['round', 'Round 4,682 to the nearest thousand.', [5000], { digits: '4,682', cols: ['Th', 'H', 'T', 'O'] }, { n: 4, rows: 1, says: [[1, '4,682 is between 4,000 and 5,000. Halfway is 4,500.']], last: '4,682 rounds to 5,000.', val: 5000 }],
   ['round 46', 'Round 46 to the nearest 10.', [50], { digits: '46' }, { n: 4, rows: 1, last: '46 rounds to 50.', val: 50 }],
-  ['other ×', 'Work out. 25 × 5 =', [], { digits: 125 }, null],
-  ['other × facts', 'I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 =', [], { digits: '480', cols: ['Th', 'H', 'T', 'O'] }, null],
+  ['× one digit', 'Work out. 25 × 5 =', [], { digits: 125 }, { n: 4, rows: 1, says: [[1, '2 tens × 5 = 10 tens. 5 ones × 5 = 25 ones.']], last: '25 × 5 = 125.', val: 125 }],
+  ['× two digits', 'Work out. 23 × 47 =', [], { digits: 23 }, null],
+  ['× from a fact', 'I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 =', [], { digits: '80', cols: ['Th', 'H', 'T', 'O'] }, { n: 4, rows: 1, last: '80 × 6 = 480.', val: 480 }],
 ];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage(); let pass = 0, fail = 0;

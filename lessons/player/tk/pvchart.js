@@ -668,12 +668,12 @@
       const [x, k] = m1[0], R = +(x * k).toFixed(3), w = mkRow(x), rr = mkRow(R); if (!w || !rr || !okR(R) || (x < 10 && x % 1 === 0) || topP(R) > 6) return null;
       const all = Object.keys(w.d).map(Number).sort((p, q) => q - p), ps = all.filter(p => dAt(x, p)), raw = {}, X = numTxt(x), Rt = numTxt(R), top = Math.max(topP(x), topP(R)); if (ps.length > 4 || Rt.replace(/\D/g, '').length > 6) return null;
       all.filter(p => p <= topP(x)).forEach(p => { raw[p] = dAt(x, p) * k; });
-      const ln = []; let c = 0; for (let p = Math.min(...all); p <= top; p++) { const n = (raw[p] || 0) + c; if (n > 9) { const u = Math.floor(n / 10), r = n % 10; ln.push(`${c ? `${raw[p] || 0} + ${c} = ` : ''}${n} ${pl(p)} = ${u} ${nmN(p + 1, u)}${r ? ` and ${r} ${nmN(p, r)}` : ''}.`); c = u; } else c = 0; }
+      const ln = [], xp = {}; let c = 0; for (let p = Math.min(...all); p <= top; p++) { const n = (raw[p] || 0) + c; if (raw[p] != null || c) xp[p] = n > 9 ? `${n}−${n - n % 10}` : c ? `${raw[p] || 0}+${c}` : raw[p]; if (n > 9) { const u = Math.floor(n / 10), r = n % 10; ln.push(`${c ? `${raw[p] || 0} + ${c} = ` : ''}${n} ${pl(p)} = ${u} ${nmN(p + 1, u)}${r ? ` and ${r} ${nmN(p, r)}` : ''}.`); c = u; } else c = 0; }
       const ex10 = ln.length > 0, mult = ps.map(p => ps.length > 3 ? `${dAt(x, p)} × ${k} = ${raw[p]} ${pl(p)}.` : `${dAt(x, p)} ${nmN(p, dAt(x, p))} × ${k} = ${raw[p]} ${nmN(p, raw[p])}.`), full = Object.keys(rr.d).map(Number), gap = full.filter(p => raw[p] !== rr.d[p] || !ex10);
       return { kind: 'mul', v: X, eq: done => `${E.g(X)}${E.op('*')}${E.g(k)}${EQOP}${E.a(Rt, done)}`, steps: [
         { say: `Show ${Y1(X)}: ${andList(ps.map(p => `${dAt(x, p)} ${nmN(p, dAt(x, p))}`))}.<br>We want ${k} groups of ${X}.`, lit: [], open: 'all' },
         { say: ps.length > 3 ? mult.slice(0, 2).join(' ') + '<br>' + mult.slice(2).join(' ') : mult.join('<br>'), lit: ps, cnt: raw, as: ex10 ? { d: raw } : { d: {}, gap: all.filter(p => raw[p] != null) }, open: [] },
-        ...(ex10 ? [{ say: (ln.length > 2 ? '' : 'Exchange 10 for 1.<br>') + (ln.length > 3 ? ln.slice(0, 2).join('<br>') + '<br>Then ' + ln.slice(2).join(' ') : ln.join('<br>')), lit: gap, v: Rt, as: { d: Object.fromEntries(full.filter(p => !gap.includes(p)).map(p => [p, rr.d[p]])), gap }, open: [] }] : []),
+        ...(ex10 ? [{ say: (ln.length > 2 ? '' : 'Exchange 10 for 1.<br>') + (ln.length > 3 ? ln.slice(0, 2).join('<br>') + '<br>Then ' + ln.slice(2).join(' ') : ln.join('<br>')), lit: gap, v: Rt, as: { d: xp }, open: [] }] : []),
         { say: `${X} × ${k} = ${A1(Rt)}.` + E.end(ex10 ? 'Multiply each place. Exchange 10 for 1.' : 'Multiply each place.', `${X} times ${k} is ${B(Rt)}.`), v: Rt, lit: [], open: 'all', blue: 'all' }] };
     }
 
@@ -753,7 +753,7 @@
     const L = set.slice().sort((a, b) => a - b).map(p => { const u = Math.pow(10, p), lo = Math.floor(v / u) * u, nx = dAt(v, p - 1), R = nx >= 5 ? lo + u : lo; return { p, u, lo, nx, R }; });
     if (ans.length && L.some(x => !ans.some(y => near(y, x.R)))) return null;
     return { kind: 'round', multi: true, v: N, eq: done => `<span class="eq-w">Round</span>${E.g(N)}<span class="eq-op">→</span>${L.map(x => E.a(fmt(x.R), done)).join(' ')}`, steps: [...L.map(x => ({ say: `Nearest ${fmt(x.u)}: ${fmt(x.lo)} or ${fmt(x.lo + x.u)}?<br>Look at the ${plural(x.p - 1)}: ${SP('y', x.nx)}. ${x.nx >= 5 ? '5 or more: go up.' : 'Less than 5: stay.'}`, lit: [x.p - 1], open: 'all' })),
-      { say: L.map(x => `Nearest ${fmt(x.u)}: ${A1(fmt(x.R))}`).join('<br>') + E.end('The next digit tells: go up or stay.', 'Look at the next digit. Go up or stay.'), lit: [], open: 'all' }] };
+      { say: 'Nearest ' + L.map((x, i) => `${fmt(x.u)}: ${A1(fmt(x.R))}${i === L.length - 1 ? '' : i % 2 ? '<br>' : ' &nbsp; '}`).join('') + E.end('The next digit tells: go up or stay.', 'Look at the next digit. Go up or stay.'), lit: [], open: 'all' }] };
   }
   const topDown = v => { const d = Object.keys(mkRow(v).d).map(Number).sort((x, y) => y - x); return d.length > 1 && v < 1 && v > 0 ? d : d; };
   const nextUp = (v, p) => { let q = p + 1; while (q < 7 && !dAt(v, q)) q++; return q; };
