@@ -57,7 +57,7 @@
   // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
   const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
     return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
-      : /line|jump/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
+      : /line|jump|rounding/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
       : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
   A.ic = ic;
   const LS = {
@@ -1329,7 +1329,7 @@
       if (c === 'settings') settings(true);
       if (c === 'feedback') $('#fbBtn').click();
     });
-    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson')) lessonMenu(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson,#sbMore,#sbMoreBtn')) lessonMenu(false); });
 
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
@@ -1511,8 +1511,8 @@
           (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
       }
       const html = rg('Pens') + rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
-        rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
-        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        rb('pen', 'Pen (P). Tap again for its colors, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
+        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colors, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
         // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
         (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
         '<hr>' + rg('Zoom') + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +

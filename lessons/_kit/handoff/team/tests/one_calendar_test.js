@@ -52,16 +52,16 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(H.req.every(k => k === 'strand' || k === 'domain') && H.sug.every(k => k !== 'domain'), 'required = strand + domain only');
 
   // ---- Home: the Tigers card
-  await p.click('[data-nav=home]').catch(() => { }); await p.waitForSelector('[data-hm2-group]', { timeout: 20000 }); await p.waitForTimeout(600);
+  await p.click('[data-nav=home]').catch(() => { }); await p.waitForSelector('#maBanner [data-aw-rule]'); const homeRule = await p.textContent('#maBanner [data-aw-rule]'); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]', { timeout: 20000 }); await p.waitForTimeout(600);
   const HM = await p.evaluate(() => { const c = document.querySelector('[data-hm2-group="gT"]'), f = document.querySelector('[data-hm2-group="gF"]');
     return { k: c && c.querySelector('[data-hm2-today] .hm2-ak').textContent, l: c && (c.querySelector('[data-hm2-lline]') || {}).textContent, req: document.querySelectorAll('#hm2Groups [data-aw-req]').length,
       where: c && (c.querySelector('[data-hm2-up] [data-aw-where]') || {}).textContent, fwhere: f && (f.querySelector('[data-hm2-up] [data-aw-where]') || {}).textContent,
-      rule: (document.querySelector('#maIntervention [data-aw-rule]') || {}).textContent || '', old: /start of each unit/i.test(document.body.innerText) }; });
+      old: /start of each unit/i.test(document.body.innerText) }; });
   ok(/Week 15/.test(HM.k || ''), 'Home: Tigers next lesson in Week 15: ' + HM.k);
   ok(HM.l === 'Lesson 38 of 40 in this domain · Operations and Algebra, lesson 2 of 4', 'Home: lesson 38 of 40 + unit lesson 2 of 4: ' + HM.l);
   ok(HM.req >= 2, 'Home: REQUIRED / SUGGESTED tags on the group cards: ' + HM.req);
   ok(/Grade 3 · Operations & Algebraic Thinking/.test(HM.where || ''), 'Home: the unit and domain line under the upcoming assessment: ' + HM.where);
-  ok(HM.rule.indexOf(H.rule) >= 0 && !HM.old, 'Home: the rule chip replaces "at the start of each unit"');
+  ok(homeRule.indexOf(H.rule) >= 0 && !HM.old, 'Home: the rule chip replaces "at the start of each unit"');
 
   // ---- My Teaching
   await p.click('[data-nav=track]'); await p.waitForSelector('[data-mt-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(800);
