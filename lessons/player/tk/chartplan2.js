@@ -633,11 +633,11 @@
     [/half even\? check 92 and 74/i, () => isM(92, 4, `Half of 92 is 46, even. Half of 74 is 37, not even.`)],
     [/÷ 12\?\s?3693/, () => isM(36, 12, `36 is in the 3s, the 4s and the 12s. 93 is only in the 3s.`)],
     [/÷ 12\?\s?84156448/, () => isM(84, 12, `84 and 156 are in the 3s, the 4s and the 12s. 448 is only in the 4s.`)],
-    [/divisible by 2\.\s?467310825199046/i, () => isM(46, 2, `46, 108 and 990 end in 6, 8 and 0. They all fit.`)],
+    [/divisible by 2\.\s?4673108251990/i, () => isM(46, 2, `46, 108 and 990 end in 6, 8 and 0. They all fit.`)],
     [/divisible by 6\.\s?7894111126/i, () => isM(78, 6, `78 and 126 are even, and in the 3s. They both fit.`)],
     [/every number ending in 4 is divisible by 4/i, () => isM(14, 4, `14 ends in 4, so the claim is ${A('False')}.`)],
     [/all prime numbers are odd/i, () => [`Write the prime numbers to 20.`, range(2, 20).filter(isPrime).join(', '), `2 is prime and even, so it is ${A('False')}.`]],
-    [/circle the prime number\.\s?9151721/i, () => isP(17)],
+    [/circle the prime number\.\s?9151721/i, () => ['Which of these numbers are prime? Circle the prime number: 9, 15, 17, 21', '17']],
     [/between 20 and 25\. it has only two factors/i, () => isP(23)],
     [/two prime numbers add to 30/i, () => [`Write the prime numbers to 30.`, range(2, 30).filter(isPrime).join(', '), `Pairs that make 30: ${A('7 + 23')} ${A('11 + 19')} ${A('13 + 17')}.`]],
     [/greatest common factor of (\d+) and (\d+)/i, m => cf(+m[1], +m[2], `The greatest is ${A(gcd(+m[1], +m[2]))}.`)],
@@ -669,16 +669,49 @@
     [/multiples of 4 ?multiples of 7/i, () => [`Find the common multiples of 4 and 7 to 60.`, '28, 56', `These two go in the middle.`]],
     [/multiples of 5 ?multiples of 4$/i, () => [`Find the common multiples of 4 and 5 to 60.`, '20, 40, 60', `These go in the middle.`]],
   ];
-  const wordy = t => { for (const [re, f] of BOTH) { const m = re.exec(t); if (m) return f(m); } return null; };
+  // these go before every other plan: read word by word, the slide's boxes would give another count
+  const FIRST = [
+    [/2s: 246910/, BOTH.find(x => x[0].test('2s: 246910'))[1]],
+    [/find the missing numbers\.\s?48453933/i, () => ['Find the missing numbers.48453933Rule: subtract 3. 42 and 36', '']],
+    [/plus pattern\. complete the table\. step12345squares5913/i, () => ['Extend growing shape patterns Use the plus pattern. Complete the table. Step12345Squares5913', '17, 21']],
+    [/which number is wrong\? 222528303437/i, () => ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '30 is wrong. It should be 31.']],
+    [/fill in the tracks\. 5s 303540 ?10s 304050/i, () => ['Count in 5s and in 10s. Fill in the tracks. 5s30354010s304050', '5s: 45, 50, 55, 60, 65 · 10s: 60, 70, 80, 90, 100']],
+    [/factors of 7 and of 8\. prime or/i, () => ['Find all the factors of 7 and of 8. Prime or composite?', '7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).']],
+    [/under the line\. to1510\+/i, () => ['15 + 10 =', '25', `The same way, 72 − 10 = ${A(62)}: 1 row up.`]],
+    [/complete the tracks\. circle the numbers in both tracks\. 51015/i, () => ['Which numbers are in both counts? Count in 5s from 5 to 30. Count in 10s from 10 to 60.', '10, 20, 30']],
+    [/is 1 prime\? is 2 prime/i, () => ['Is 2 prime?', 'Yes', `1 has only 1 factor, so 1 is not prime.`]],
+    [/here is an array\. write 4 facts/i, (m, P) => { const f = /(\d+) × (\d+) = \d+/.exec(P.at); return f && [`Here is an array: ${f[1]} rows of ${f[2]}. Write a × fact and a ÷ fact. × = ÷ =`, '', '', { hit: null }]; }],
+    [/for the arrays\. (\d) × (\d)[\d ×]* \1 × \2 = × (\d) =/i, m => [`Work out ${m[1]} × ${m[2]} × ${m[3]}.`, `${m[1]} × ${m[2]} × ${m[3]} = ${m[1] * m[2] * m[3]}`]],
+  ];
+  BOTH.push(
+    [/count the fingers in 5s/i, () => ['Count in 5s Count the fingers in 5s. 5', '10, 15']],
+    [/count the (?:cubes|counters|apples|stars) in (\d+)s/i, (m, P) => { const L = numsOf(P.at); return L.length > 1 && L.every((v, i) => !i || v - L[i - 1] === +m[1]) ? [`Count in ${m[1]}s: ${range(1, Math.min(3, L[0] / m[1])).map(v => v * m[1]).join(', ')}`, L.join(', '), '', { hid: [] }] : null; }],
+    [/number5s only10s onlyboth358065/i, () => ['The 5 and 10 times-tables Tick the right box for each number. Number5s only10s onlyBoth358065', '35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.']],
+    [/35, 60, 82, 100, 45, 17 5s, not 10s/i, () => ['★Sort the numbers: 35, 60, 82, 100, 45, 175s, not 10s5s and 10sneither35, 45 · 60, 100 · 82, 17', '']],
+    [/not complements to 100\? circle them\. 86 \+ 16/i, () => ['47 + 43 =', '90', `90 is not 100, so 47 + 43 is not a pair. 86 + 16 and 55 + 55 go past 100.`]],
+    [/dalal misses one number/i, () => ['Count in 3s Dalal colors the numbers in the 3s count. Dalal misses one number. Which number does Dalal miss? 123456789101112131415161718192021222324252627282930 Dalal misses .', '18']],
+    [/^41 19$/, () => ['41 19 >', '']],
+    [/facts that equal 96\./i, () => x2(8, 12, `12 × 8 is 96 too. 9 × 12 = 108 and 10 × 12 = 120.`)],
+    [/which fact is double 6 × 3/i, () => [`6 × 3 = 6 × 6 =`, '18, 36', `36 is double 18.`]],
+    [/÷ 7 = 10 ÷ 9 = 5/, () => x2(10, 7, `So ${A(70)} ÷ 7 = 10. The same way, 5 × 9 = 45 and ${A(45)} ÷ 9 = 5.`)],
+    [/most factor pairs: 14, 16 or 21/i, () => fp(16).concat(`${A(16)} has the most: 3 pairs. 14 and 21 have 2 pairs.`)],
+    [/partition 64 for ÷ 4\./i, () => ['64 ÷ 4 =', '16', `40 and 24 work: 10 + 6 = 16. So do 32 and 32: 8 + 8 = 16.`]],
+    [/volume of 12 cm³\. ?abc/i, () => ['Work out 3 × 2 × 2.', '3 × 2 × 2 = 12', `That is shape ${A('A')}.`]],
+    [/find the volume\. × = c/i, (m, P) => { const f = /(\d+) × (\d+) = \d+/.exec(P.at); return f && x2(+f[1], +f[2]); }]);
+  // slides space their numbers in different ways ("9 15 17" or "91517"), so the words are matched with no spaces at all
+  const tight = x => x.replace(/\s/g, ''), tightRe = re => new RegExp(re.source.replace(/(?: |\\s)\??/g, ''), re.flags);
+  [BOTH, FIRST].forEach(L => L.forEach(x => { x[0] = tightRe(x[0]); }));
+  const pickOf = (L, P) => { const t = tight(P.t).replace(/^★+/, ''); for (const [re, f] of L) { const m = re.exec(t); if (m) return f(m, P) || null; } return null; };
+  const wordy = P => pickOf(BOTH, P);
   function sameH(X) {
-    const { P, t, S0 } = X, w = wordy(t); if (w) return w; const at = P.at, sh = Object.keys(S0.sh || {}).map(Number), one = sh.length === 1 ? sh[0] : 0; let m;
+    const { P, t, S0 } = X, w = wordy(P); if (w) return w; const at = P.at, sh = Object.keys(S0.sh || {}).map(Number), one = sh.length === 1 ? sh[0] : 0; let m;
     if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
     if ((m = /(\d+) bundles of 10|(\d+) groups of 10 is 100/i.exec(t + ' ' + at)) && +(m[1] || m[2]) === 10) return ['There are 10 bundles. Each bundle has 10 straws. How many straws in all? Count in 10s.', '100'];
     if (one > 10 && one < 100 && /count the (?:straws|stars)|how many (?:cubes|tens)|groups of 10 and|there are \d+ straws|= tens ones|tens and ones/i.test(t) && !/true false/i.test(t) && (!at || K.has(at, one))) return [`${Math.floor(one / 10)} tens and ${one % 10} ones. How many?`, '' + one];
     if ((m = /circle the number that is less\. (\d+), (\d+), (\d+)/i.exec(t.replace(/[a-c]\) ?(\d\d)/g, '$1, ').replace(/, +/g, ', '))) || (m = /order|cards/i.test(t) && /smallest to greatest/i.test(t) && /(\d\d), (\d\d), (\d\d)/.exec(at))) { const L = sorted(m.slice(1, 4).map(Number)); return [`Write the numbers from smallest to greatest. ${L.join(', ')}`, L.join(', ')]; }
     if ((m = /has QR (\d+)\. he saves QR \1 more each week\. will he have exactly QR (\d+)/i.exec(t))) return [`Is ${m[2]} a multiple of ${m[1]}?`, m[2] % m[1] ? 'No' : 'Yes'];
     if (/between 30 and 40\. it has exactly 2 factors/i.test(t)) return primesTo(40, 30); if (/write 5 prime numbers/i.test(t)) return primesTo(30); if (/cross out the numbers that are not prime\. 3132/i.test(t)) return primesTo(50, 31);
-    if ((m = /not a multiple of (\d+)\. (\d+)$/i.exec(t)) && m[2] === '856616') return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
+    if ((m = /not a multiple of (\d+)\. (\d+)$/i.exec(t.replace(/(\d) (?=\d)/g, '$1'))) && m[2] === '856616' || /notamultipleof8\.856616/i.test(tight(t))) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
     if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
     if ((m = /partition \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
     if (/interval/i.test(t) === false && (m = /multiples of (\d+)|numbers in the (\d+) times-table/i.exec(t)) && /circle/i.test(t)) { const k = +(m[1] || m[2]), L = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0 && X.on(v))); const all = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0)), far = all.filter(v => !X.on(v)); if (L.length && (!far.length || k === 10 || k === 5)) return [`Circle the multiples of ${k}: ${L.join(', ')}`, L.join(', '), far.length ? `${far.map(v => A(v)).join(' ')} ${far.length > 1 ? 'are' : 'is'} past the chart. The ones digit is ${k === 10 ? '0' : '0 or 5'}, so ${far.length > 1 ? 'they fit' : 'it fits'}.` : '']; }
@@ -686,7 +719,7 @@
   }
   const primesTo = (n, a) => { const L = range(2, n).filter(isPrime); return [`Write the prime numbers to ${n}.`, L.join(', '), a ? `From ${a} to ${n}: ${L.filter(v => v >= a).map(v => A(v)).join(' ')}.` : '']; };
   function sameT(P) {
-    const t = P.t, at = P.at, w = wordy(t); let m; if (w) return w;
+    const t = P.t, at = P.at, w = wordy(P); let m; if (w) return w;
     if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
     if ((m = /find (\d+) × (\d+)\.\s?\d/i.exec(t)) && t.includes(fm(m[1] * m[2]))) return [`${m[1]} × ${m[2]} =`, '' + m[1] * m[2]];
     if ((m = /not more than (\d+): (\d+) × (\d+) = (\d+) or/i.exec(t))) return [`${m[2]} × ${m[3]} =`, m[4], `${m[4]} is not more than ${m[1]}, so it fits.`];
@@ -695,8 +728,8 @@
     if ((m = /i know (\d+) × (\d+) = (\d+)\. write 4 more facts/i.exec(t))) return [`Here is an array: ${m[1]} rows of ${m[2]}. Write a × fact and a ÷ fact. × = ÷ =`, '', '', { hit: null }];
     if ((m = /(\d+) children stand in equal rows\. find 3 different ways/i.exec(t)) || (m = /has the most factor pairs: .*?write the number\.\s?(\d+)/i.exec(t))) { const n = +m[1]; return [`Find all the factor pairs of ${n}.`, pairStr(n).map(p => p.join(' × ')).join(', '), /most factor pairs/i.test(t) ? `${n} has the most: ${A(pairStr(n).length)} pairs.` : '']; }
     if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
-    if (/not a multiple of 8\. 856616/i.test(t)) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
-    if (/circle the multiples of 5\.\s?12254053708525/i.test(t)) return ['Circle the multiples of 5: 12, 25, 40, 53', '25, 40'];
+    if (/not a multiple of 8\.856616/i.test(tight(t).replace(/notamultipleof8/i, 'not a multiple of 8'))) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
+    if (/circlethemultiplesof5\.12254053/i.test(tight(t))) return ['Circle the multiples of 5: 12, 25, 40, 53', '25, 40'];
     return null;
   }
   // two counts of one jump each: 10 more than 27 and 10 less than 27
@@ -705,6 +738,8 @@
     m = /count in 10s from (\d+), forwards and backwards/i.exec(X.t); if (m) { const n = +m[1]; return two2(X, [[[n + 10, n + 20, n + 30], 10], [[n - 10, n - 20, n - 30], -10]], 10); } return null;
   }
   const again = (q, S0, f) => { if (!q) return null; const pl = f(Object.assign({}, S0, q[3]), { text: q[0], answer: q[1], ans: numsOf(q[1]), gives: [] }); if (pl && q[2]) last(pl.steps).say = last(pl.steps).say.replace('<span class="dm-whyl">', '<br>' + q[2].replace(/\$/g, '$$$$') + '$&'); return pl; };
+  const lead1 = (f, S0, P0) => P0.again ? null : again(pickOf(FIRST, prob(P0)), S0, (s, q) => f(s, Object.assign(q, { again: 1 })));
+  const TF = API.times, HF = API.hundred; API.times = (S0, P0) => lead1(TF, S0, P0) || TF(S0, P0); API.hundred = (S0, P0) => lead1(HF, S0, P0) || HF(S0, P0);
   const T0 = API.more.times; API.more.times = (S0, P0) => T0(S0, P0) || (P0.again ? null : again(sameT(prob(P0)), S0, (s, q) => API.times(s, Object.assign(q, { again: 1 }))));
   API.more.hundred = (S0, P0) => { const X = K.ctxH(S0, P0); for (const f of [claimsH, to100, subsetH, ruleH, besideH, sayH, wrongH, aheadH, commonH, splitH, moreH, countsH, countH, multiplesH, orderH, primeH, parityH, fillH, bothWaysH, middleH, hiddenH]) { const p = f(X); if (p) return p; }
     return P0.again ? null : again(sameH(X), S0, (s, q) => API.hundred(s, Object.assign(q, { again: 1 }))); };
