@@ -353,7 +353,7 @@
     const res = mxT(c, D), out = JSON.parse(JSON.stringify(base)), W0 = out.groups[0].wh;
     // cross out b's wholes (from the first) and its parts (from the end of the parts, the broken whole's parts after)
     let bw = -1;
-    if (brk) { bw = wa - 1; W0[bw].ring = 2; W0[bw].lab = `broken into ${D}/${D}`; W0[bw].lc = 'b'; }
+    if (brk) { bw = wa - 1; W0[bw].ring = 2; W0[bw].lab = `1 = ${D}/${D}`; W0[bw].lc = 'b'; }
     if (brk) {
       const V2 = JSON.parse(JSON.stringify(out)); V2.notes = [{ t: `Not enough ${U(D, 2)}: break 1 whole into ${D} ${U(D, D)}. ${mxT(ca, D)} = ${wa - 1 ? wa - 1 + ' ' : ''}${ra + D}/${D}.`, c: 'm' }];
       st.push({ say: `${ra ? `Only ${ra} ${U(D, ra)}` : `No ${U(D, 2)}`}: not enough to take away ${rb} ${U(D, rb)}. Break 1 whole into ${D} ${U(D, D)}: ${mxT(ca, D)} = ${wa - 1 ? wa - 1 + ' ' : ''}${ra + D}/${D}.`, D: V2 });
@@ -567,7 +567,23 @@
 
   const def = {
     key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
-    demo,
+    // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, tk/fracplan.js)
+    demo(ctx, P) {
+      const own = demo(ctx, P), X = TK.FracShow; if (!X || !ctx.def) return own; const p = X.demo(ctx), v = own && own.tr.ans.c / own.tr.ans.d;
+      // the shared steps win when the two do not agree; on its own, this tool's plan has to land on the lesson's answer
+      const same = { A: /^(to-improper|parts|count|claim)$/, B: /^(to-mixed|name-more|claim)$/, C: /^add/, D: /^sub/, E: /^(multiply|groups)$/ };
+      if (own && p) return typeof p.ans === 'number' && X.near(p.ans, v) && same[own.tr.kind].test(p.kind) ? own : p;
+      return own && X.judge(ctx.loaded, X.keyOf(ctx.loaded, 'mixedfrac'), v) !== false ? own : p;
+    },
+    // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), mf = cfg.k !== 'fractioncircles', p = X.now(cfg, X.keyOf(cfg, 'mixedfrac')), t = p && p.tr && p.tr[0]; if (!t || t.q || t.d > 12) return null;
+      if (p.kind === 'shade') { const c = Object.assign({}, c0, { den: t.d, num: 0, _c0: c0 }); delete c.whole; delete c.shaded; return c; }   // the children shade it
+      if (mf) return null;
+      const n = num(c0.shaded != null ? c0.shaded : c0.num), d = num(c0.den) || 4, v = n / d, g = X.says(p);
+      if (p.kind === 'name' || (d === t.d && n === t.n) || (Number.isFinite(v) && !X.tells(p, v) && g.some(x => X.near(x, v)))) return null;
+      const c = Object.assign({}, c0, { den: t.d, num: t.n || 0, _c0: c0 }); delete c.shaded; delete c.whole; return c;
+    },
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg, ctx) {
       const fc = (ctx && ctx.key === 'fractioncircles') || cfg.k === 'fractioncircles';
@@ -595,12 +611,12 @@
     },
     hasAnswer: ctx => guided(ctx) || !!(ctx.s && ctx.s.dm),
     controls(ctx) {
-      const s = ctx.s, c = cnt(s), G = guided(ctx), tr = G ? ctx.dplan.tr : null;
+      const s = ctx.s, c = cnt(s), G = guided(ctx), tr = G ? ctx.dplan.tr : null, F = G || !!ctx.dplan;   // F: with a problem on, the steppers wait behind the gear
       const pick = G && (s.tr.st >= 3 || s.tr.done || s.all) ? { t: 'seg', k: 'pick', label: 'Answer', val: s.tr.done || s.all ? tr.ans.c : '', opts: tr.choices.map(x => [x.c, x.h]), pick: v => def.choose(ctx, +v) } : null;
       return [
         pick,
-        { t: 'step', k: 'd', label: 'Parts in a whole', val: s.d, min: 1, max: 12, opt: G, inc: () => def.reshape(s, s.d + 1, s.nW), dec: () => def.reshape(s, s.d - 1, s.nW) },
-        { t: 'step', k: 'w', label: 'Wholes', val: s.nW, min: 1, max: 8, opt: G, inc: () => def.reshape(s, s.d, s.nW + 1), dec: () => def.reshape(s, s.d, s.nW - 1) },
+        { t: 'step', k: 'd', label: 'Parts in a whole', val: s.d, min: 1, max: 12, opt: F, inc: () => def.reshape(s, s.d + 1, s.nW), dec: () => def.reshape(s, s.d - 1, s.nW) },
+        { t: 'step', k: 'w', label: 'Wholes', val: s.nW, min: 1, max: 8, opt: F, inc: () => def.reshape(s, s.d, s.nW + 1), dec: () => def.reshape(s, s.d, s.nW - 1) },
         { t: 'seg', k: 'sh', label: 'Shape', val: shapeOf(ctx), opt: true, opts: FS.KINDS.filter(k => SHAPES.includes(k[0])), pick: v => { def.fsPick(ctx, v, true); } },
         { t: 'seg', k: 'vw', label: 'Count as', val: viewOf(ctx) || 'none', opt: true, opts: [['none', 'Off']].concat(FS.VIEWS), pick: v => { ctx._fsView = v === 'none' ? null : v; } },
         G ? { t: 'btn', k: 'clr', label: 'Clear: start Try it again', ic: 'trash', opt: true, dis: s.tr.st === 1 && !s.tr.done && !(s.tr.tc || []).some(Boolean), why: 'Nothing to clear yet', run: () => { s.tr = freshTr(); } } : null,
@@ -692,6 +708,7 @@
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
       // the pill row; in Show me in a short room (a Guide-panel tab) it waits behind the gear, so the picture keeps its room
       FS.head(ctx, { kinds: SHAPES, shape, view: view || '', hide: !!s.dm && ctx.v.host.clientHeight < 380 });
+      if (s.dm && Array.isArray(s.dm.rows) && TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) { ctx._dmSvg = null; return; }
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; setDW(rm);
       const Hof = (lo, k) => clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : k)), lo, 1100);
       if (s.dm) {
