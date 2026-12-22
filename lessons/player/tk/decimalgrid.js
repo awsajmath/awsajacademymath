@@ -105,6 +105,66 @@
   }
 
 
+  /* more Show me on the grid (22 Dec), only when the shared fraction steps have no plan: a percent of an amount (the whole grid
+     is the amount), dirhams as hundredths of QR 1, halves and quarters as decimals, "6 hundreds" that are hundredths, the
+     number the grid shows. s.gl: labels on the grid ({ t, x0, x1 in columns, c }) */
+  const GC = { o: '#c45f12', g: '#1e7a45', a: '#1857b8', k: '#1d2733' };
+  function gridMore(ctx, P) {
+    const PV = TK.defs.pvchart; if (!ctx.start || !P || !PV) return null; const S0 = JSON.parse(ctx.start), E = TK.EQ, B = E.b, SP = (c, x) => `<span class="dm-${c}">${x}</span>`, bl = x => SP('a', x), EO = '<span class="eq-op">=</span>', W = x => `<span class="eq-w">${x}</span>`;
+    const nc = x => String(x || '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' '), t = nc(P.text), wk = nc(P.work), ans = (P.ans || []).filter(Number.isFinite), near = (x, y) => Math.abs(x - y) < 1e-9, okR = x => !ans.length || ans.some(y => near(x, y)), F = x => PV.numTxt(+(+x).toFixed(3)); let m;
+    const st = [], n0 = count(S0);
+    // a step: parts(n): [[from, to, 1 blue | 2 orange], ...] in squares, labels
+    const go = (say, n, parts, gl, last) => { st.push({ say, run: S => { const a = new Array(n).fill(0); (parts || []).forEach(([x, y, v]) => { for (let i = x; i < y; i++) a[i] = v; }); S.n = n; S.G = 1; S.c = a.join(''); S.col = {}; S.rounded = false; S.gl = gl || []; S.dgm = 1; S.rev.d = !!last && !S.pc; }, anim: st.length ? gridAnim : null }); };
+    const done = (eq, hint) => st.length > 1 && st.length < 8 ? { eq: eq ? PV.fitRow(ctx, eq) : null, steps: st, hint: hint || 'Now you try. Shade the grid.' } : null;
+    /* percent of an amount */
+    { const PC = { 50: 2, 25: 4, 10: 10, 1: 100, 20: 5, 75: 0, 5: 20 }, L = []; [...t.matchAll(/(?<![\d.])(\d+)% (?:of (?:QR )?(\d+)(?! ?[%.]\d)|(?:and|or) (\d+)% of (?:QR )?(\d+))/g)].forEach(x => { if (x[2]) L.push([+x[1], +x[2]]); else L.push([+x[1], +x[4]], [+x[3], +x[4]]); });
+      if (L.length && (m = t.match(/then find (\d+)%/i))) L.push([+m[1], L[0][1]]); const am = [...new Set(L.map(x => x[1]))]; if (am.length === 1) [...t.matchAll(/(?<![\d.])(\d+)% = (?!\d)/g)].forEach(x => { if (/show how|complete|find/i.test(t)) L.push([+x[1], am[0]]); });
+      let U = L.filter((x, i) => PC[x[0]] && L.findIndex(y => y[0] === x[0] && y[1] === x[1]) === i); if (U.length > 1 && am.length === 1) U.sort((x, y) => (x[0] === 10 ? 0 : 1) - (y[0] === 10 ? 0 : 1) && 0);
+      const R = x => +(x[0] * x[1] / 100).toFixed(4), P1 = x => `${x[0]}% of ${F(x[1])}`, one = x => x[0] === 20 ? `10% is ${F(x[1])} ÷ 10 = ${F(x[1] / 10)}.<br>20% is 2 × ${F(x[1] / 10)}` : x[0] === 5 ? `10% is ${F(x[1] / 10)}. 5% is half of it` : `${x[0]}% is ${F(x[1])} ÷ ${PC[x[0]]}`;
+      const cols = p => p / 10, tf = /true.*false/i.test(t);
+      if (L.length && U.length === new Set(L.map(String)).size && U.length < 4 && U.every(x => near(R(x), +R(x).toFixed(3))) && (tf || U.some(x => okR(R(x))) || (/which finds|equal/i.test(t) && U.length === 1))) {
+        if (U.length === 1) { const [p, a] = U[0], r = R(U[0]), d = PC[p], band = []; if (p === 50 || p === 25 || p === 10) for (let i = 0; i < d; i++) band.push([i * p, (i + 1) * p, i % 2 ? 2 : 1]);
+          go(`The whole grid is 100%.<br>Here 100% is ${SP('y', F(a))}.`, 100, [], [{ t: F(a), x0: 0, x1: 10, c: 'k' }]);
+          if (p === 20) { go(`1 column is 10%.<br>${F(a)} ÷ 10 = ${SP('o', F(a / 10))}.`, 100, [[0, 10, 2]], [{ t: F(a / 10), x0: 0, x1: 1, c: 'o' }]); go('20% is 2 columns.', 100, [[0, 10, 2], [10, 20, 2]], [{ t: F(a / 10), x0: 0, x1: 1, c: 'o' }, { t: F(a / 10), x0: 1, x1: 2, c: 'o' }]); }
+          else if (p === 1) { go('Each small square is 1%.<br>There are 100 squares.', 100, [[0, 1, 1]], []); go(`So 1% is ${F(a)} ÷ 100.<br>Every digit moves 2 places right.`, 100, [[0, 1, 1]], []); }
+          else if (p === 5) { go(`1 column is 10%: ${F(a / 10)}.`, 100, [[0, 10, 2]], [{ t: F(a / 10), x0: 0, x1: 1, c: 'o' }]); go('5% is half of a column.', 100, [[0, 5, 1]], []); }
+          else { go(`${p}% goes into 100% ${d} times.<br>Make ${SP('g', d)} equal parts.`, 100, band, []); go(`${p}% is 1 of the ${d} parts.<br>So divide ${F(a)} by ${d}.`, 100, [[0, p, 1]], []); }
+          const cm = t.match(/=\s*(\d+(?:\.\d+)?)\s+true/i); go(`${p === 20 ? `2 × ${F(a / 10)}` : p === 5 ? `Half of ${F(a / 10)}` : `${F(a)} ÷ ${d}`} = ${bl(F(r))}.<br>So ${P1(U[0])} is ${bl(F(r))}.${cm ? `<br>The claim is ${bl(near(+cm[1], r) ? 'true' : 'false')}.` : ''}` + E.end(p === 20 ? '20% is 2 lots of 10%.' : `${d} parts of ${p}% make 100%.`.replace('20 parts of 5%', '20 parts of 5%'), `${p} percent of ${F(a)} is ${B(F(r))}.`), 100, [[0, p, 1]], p >= 10 ? [{ t: F(r), x0: 0, x1: Math.max(1, cols(p)), c: 'a' }] : [], 1);
+          return done(d1 => `${W(P1(U[0]))}${EO}${E.a(F(r), d1)}`); }
+        const left = /\bleft\b/i.test(t) && am.length === 1 && U.length === 2 ? +(U[0][1] - R(U[0]) - R(U[1])).toFixed(3) : null, cl = [...t.matchAll(/(\d+)% of (\d+) = (\d+(?:\.\d+)?)/g)].map(x => [+x[1], +x[2], +x[3]]);
+        if (tf && cl.length !== U.length) return null;
+        go(am.length === 1 ? `The whole grid is 100%.<br>Here 100% is ${SP('y', F(am[0]))}.` : 'The whole grid is 100%.<br>It stands for the whole amount.', 100, [], am.length === 1 ? [{ t: F(am[0]), x0: 0, x1: 10, c: 'k' }] : []);
+        U.forEach((x, i) => { const k = i % 2 ? 'g' : 'o'; go(`${one(x)} = ${SP(k, F(R(x)))}.`, 100, [[0, x[0], i % 2 ? 1 : 2]], x[0] >= 10 ? [{ t: F(R(x)), x0: 0, x1: Math.max(1, cols(x[0])), c: k }] : []); });
+        go((tf ? U.map((x, i) => `${P1(x)} = ${F(cl[i][2])} is ${bl(near(cl[i][2], R(x)) ? 'true' : 'false')}.`).join('<br>') : U.map(x => `${P1(x)} = ${bl(F(R(x)))}.`).join('<br>')) + (left != null && okR(left) ? `<br>${F(am[0])} − ${F(R(U[0]))} − ${F(R(U[1]))} = ${bl(F(left))} left.` : '') + E.end('Think how many equal parts make 100%.', '50 percent: half. 10 percent: a tenth.'), 100, [[0, U[U.length - 1][0], 1]], [], 1);
+        return done(null); }
+      // "To find 50%, I divide by 50."
+      if ((m = t.match(/to find (\d+)%,? I divide by (\d+)/i)) && PC[+m[1]] && +m[1] !== 20 && okR(PC[+m[1]])) { const p = +m[1], d = PC[p], band = []; if (p >= 10) for (let i = 0; i < d; i++) band.push([i * p, (i + 1) * p, i % 2 ? 2 : 1]); go('The whole grid is 100%.', 100, [], [{ t: '100%', x0: 0, x1: 10, c: 'k' }]); go(`${p}% is ${p} of the 100 squares.`, 100, [[0, p, 1]], p >= 20 ? [{ t: p + '%', x0: 0, x1: p / 10, c: 'g' }] : []); go(`Count the equal parts: ${SP('g', d)}.`, 100, band.length ? band : [[0, p, 1]], []); go(`So to find ${p}%, divide by ${bl(d)}.<br>The claim is ${bl(+m[2] === d ? 'true' : 'false')}.` + E.end(`${d} parts of ${p}% make 100%.`, `${p} percent: divide by ${B(d)}.`), 100, [[0, p, 1]], [], 1); return done(null); }
+      if ((m = t.match(/(\d+)% as a fraction/i)) && +m[1] < 100) { const p = +m[1], g = (a, b) => b ? g(b, a % b) : a, k = g(p, 100); go('Percent means out of 100.<br>The grid has 100 squares.', 100, [], []); go(`${p}% is ${SP('g', p)} squares.`, 100, [[0, p, 1]], []); go(`${p}% = ${bl(p + '/100')}${k > 1 ? ` = ${bl(p / k + '/' + 100 / k)}` : ''}.` + E.end('Percent means out of 100.', `${p} percent is ${B(p)} hundredths.`), 100, [[0, p, 1]], [], 1); return done(d1 => `${E.g(p + '%')}${EO}${E.a(k > 1 ? `${p / k}/${100 / k}` : p + '/100', d1)}`); } }
+    /* dirhams: hundredths of QR 1 */
+    { const M = [...t.matchAll(/QR (\d+) and (\d+) dh/g)], dh = M.length === 1 ? +M[0][2] : null, q = M.length === 1 ? +M[0][1] : null, v = dh == null ? null : +(q + dh / 100).toFixed(2), tx = v == null ? '' : `${q}.${String(dh).padStart(2, '0')}`;
+      if (dh > 0 && dh < 100 && /decimal|which shows|true.*false|= QR/i.test(t) && okR(v) && (n0 === dh || !n0)) { const cl = (t.match(/dh = QR (\d+(?:\.\d+)?)(?!\d)[.”"]/) || [])[1], c = Math.floor(dh / 10), o = dh % 10;
+        go('The whole grid is QR 1.<br>QR 1 is 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`1 small square is 1 dirham.<br>It is 1 hundredth of QR 1: 0.01.`, 100, [[0, 1, 1]], []); go(`${dh} dh is ${c ? `${c} column${c > 1 ? 's' : ''}` : ''}${c && o ? ' and ' : ''}${o ? `${o} square${o > 1 ? 's' : ''}` : ''}.<br>That is ${SP('g', dh)} hundredth${dh > 1 ? 's' : ''}: 0.${String(dh).padStart(2, '0')}.`, 100, [[0, dh, 1]], []);
+        go(`${q} whole riyal${q > 1 ? 's' : ''} go${q > 1 ? '' : 'es'} before the point.<br>QR ${q} and ${dh} dh = ${bl('QR ' + tx)}.${cl && +cl !== v ? `<br>So “QR ${cl}” is ${bl('false')}.` : ''}` + E.end('Dirhams need 2 places after the point.', `${dh} dirhams is ${B('0.' + String(dh).padStart(2, '0'))}.`), 100, [[0, dh, 1]], [], 1); return done(d1 => `<span class="eq-g">QR ${q} and ${dh} dh</span>${EO}${E.a('QR ' + tx, d1)}`); }
+      if ((m = t.match(/circle all that show (\d+) dirhams/i)) && +m[1] < 100) { const d = +m[1], T = '0.' + String(d).padStart(2, '0'), O = [...t.matchAll(/([a-h])\) (.*?)(?= [a-h]\)|$)/g)], yes = O.filter(x => { const y = x[2].trim(); return y === 'QR ' + T || y === `${d} hundredths of QR 1` || y === `${d} dh`; }).map(x => x[1] + ')'); if (yes.length) { go('The whole grid is QR 1.<br>QR 1 is 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`Shade ${d} dirhams.<br>That is ${SP('g', d)} hundredths of QR 1.`, 100, [[0, d, 1]], []); go(`${d} hundredths is ${T}.<br>The order of the digits matters.`, 100, [[0, d, 1]], []); go(`${yes.map(bl).join(' and ')} show ${d} dirhams.` + E.end(`QR ${d} is ${d} whole riyals. That is too much.`, `${d} dirhams is QR ${B(T)}.`), 100, [[0, d, 1]], [], 1); return done(null); } }
+      if (/QR 0 to QR 1/i.test(t) && n0 && okR(n0 / S0.n) && S0.n === 100) { const T = '0.' + String(n0).padStart(2, '0'); go('The whole is QR 1: 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`1 column is 1 tenth: 10 dirhams.`, 100, [[0, 10, 1]], []); go(`The arrow is at ${n0 / 10} tenths.<br>That is ${n0} dirhams.`, 100, [[0, n0, 1]], []); go(`The amount is ${bl('QR ' + T)}.` + E.end('Dirhams need 2 places after the point.', `${n0} dirhams is QR ${B(T)}.`), 100, [[0, n0, 1]], [], 1); return n0 % 10 ? null : done(null); } }
+    /* "I can see 6 hundreds": hundredths */
+    if ((m = t.match(/["“].*?(\d) hundreds\b/)) && /correct|right/i.test(t) && n0 === +m[1]) { const d = +m[1]; go(`${d} hundreds is ${d}00.<br>That is ${d}00 whole grids. We have 1.`, 100, [], [{ t: '1', x0: 0, x1: 10, c: 'k' }]); go('The grid has 100 squares.<br>1 square is 1 hundredth.', 100, [[0, 1, 1]], []); go(`There are ${SP('g', d)} squares: ${d} hundredths.`, 100, [[0, d, 1]], []); go(`${bl('No')}. It is ${d} hundredths: ${bl('0.0' + d)}.` + E.end('Hundreds are big. Hundredths are parts of 1.', `Say hundred${B('ths')}. It is 0.0${d}.`), 100, [[0, d, 1]], [], 1); return done(null); }
+    /* halves and quarters */
+    { const H = { '1/2': 50, '1/4': 25, '3/4': 75 }, L = [...t.matchAll(/(?<!\d)([13]\/[24])(?!\d) =/g)].map(x => x[1]).filter(x => H[x]); if (L.length && /as decimals?/i.test(t)) { go('Make 1 whole into 100 squares.', 100, [], [{ t: '1', x0: 0, x1: 10, c: 'k' }]); L.forEach(f => go(`${f} of 100 squares is ${SP('g', H[f])} squares.<br>That is ${H[f]} hundredths.`, 100, [[0, H[f], 1]], [])); go(L.map(f => `${f} = ${bl(F(H[f] / 100))}`).join('. &nbsp;') + '.' + E.end('Hundredths are easy to write as decimals.', `One half is ${B('0.5')}.`), 100, [[0, H[L[L.length - 1]], 1]], [], 1); return done(null); }
+      if ((m = t.match(/write (0\.\d\d?) as a fraction/i))) { const v = +m[1], k = Math.round(v * 100), g = (a, b) => b ? g(b, a % b) : a, z = g(k, 100); go(`Shade ${SP('g', m[1])}. That is ${k} squares.`, 100, [[0, k, 1]], []); go('The whole has 100 squares.', 100, [[0, k, 1], [k, 100, 2]], []); go(`${m[1]} = ${bl(k + '/100')}${z > 1 ? ` = ${bl(k / z + '/' + 100 / z)}` : ''}.` + E.end('Each square is 1 hundredth.', `${m[1]} is ${B(k)} hundredths.`), 100, [[0, k, 1]], [], 1); return done(d1 => `${E.g(m[1])}${EO}${E.a(z > 1 ? `${k / z}/${100 / z}` : k + '/100', d1)}`); } }
+    if (/10 hundredths = 1/i.test(t)) { go('1 square is 1 hundredth.', 100, [[0, 1, 1]], []); go(`Count 10 squares: ${SP('g', '10 hundredths')}.`, 100, [[0, 10, 1]], []); go(`They fill 1 column.<br>10 columns make the whole.`, 100, [[0, 10, 1]], []); go(`10 hundredths = 1 ${bl('tenth')}.` + E.end('1 of 10 equal columns is 1 tenth.', `10 hundredths make 1 ${B('tenth')}.`), 100, [[0, 10, 1]], [], 1); return done(null); }
+    // the number that is shown
+    if (/what number is (?:shown|on the (?:chart|grid))/i.test(t) && n0 && n0 < 100 && S0.n === 100 && okR(n0 / 100) && /0\.1/.test(t)) { const c = Math.floor(n0 / 10), o = n0 % 10, T = F(n0 / 100); go(`Count the 0.1 counters: ${SP('o', c)}.<br>Each is 1 column.`, 100, [[0, c * 10, 2]], []); if (o) go(`Count the 0.01 counters: ${SP('g', o)}.<br>Each is 1 square.`, 100, [[0, c * 10, 2], [c * 10, n0, 1]], []); go(`${c} tenths${o ? ` and ${o} hundredths` : ''} is ${bl(T)}.` + E.end('Tenths first. Then hundredths.', `The number is ${B(T)}.`), 100, [[0, n0, 1]], [], 1); return done(null); }
+    void wk; return null;
+  }
+  // the squares that are new come in, a column at a time
+  function gridAnim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!M || !svg || !st) return null; const A0 = JSON.parse(st.base); for (let k = 0; k < st.i; k++) { const f = st.list[k] && st.list[k].run; if (f) { A0.rev = A0.rev || {}; f(A0); } }
+    const a = String(A0.c || ''), b = ctx.s.c, q = M.seq(svg), G = {}; for (let i = 0; i < b.length; i++) if (b[i] !== '0' && a[i] !== b[i]) (G[Math.floor(i / 10)] = G[Math.floor(i / 10)] || []).push(svg.querySelector(`[data-u="${i}"]`));
+    const L = Object.values(G); L.forEach(g => q.appear(g, { gap: g.length > 1 && L.length < 3 ? 60 : 0 })); const lb = [...svg.querySelectorAll('.dg-gl')]; if (lb.length) q.fade(lb); return q.play();
+  }
+
+
   const def = {
     key: 'decimalgrid', fluid: 'both', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
     winW: (ctx, AW) => Math.min(ctx.s.G > 1 ? 1000 : 760, AW * 0.55),
@@ -136,7 +196,7 @@
     col0: () => ({}),
     // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). The amount shown stays a "?" when it is the answer;
     // a set-up that shows none of the problem's numbers opens with the problem's first one
-    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    demo(ctx, P) { const d = TK.FracShow ? TK.FracShow.demo(ctx) : null; if (d && d.steps && d.steps.length) return d; try { return gridMore(ctx, P); } catch (e) { return d; } },
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;
       const s = def.init(c0), v = count(s) / s.n, t0 = (p.tr || [])[0], given = X.says(p), c = Object.assign({}, c0, { _c0: c0 });
@@ -194,7 +254,7 @@
       return out;
     },
     note(ctx) {
-      if (ctx.s.dm) return '';   // Show me has its own words
+      if (ctx.s.dm || (ctx.s.dgm && ctx.mode === 'show')) return '';   // Show me has its own words
       const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), on = ctx.shown('d'), bits = [];
       if (a && b) bits.push(`${dec(a, n)} + ${dec(b, n)} = ${on ? dec(t, n) : '?'}`);
       else if (on && !ctx.dplan && n >= 100 && t && t % (n / 10) === 0) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
@@ -222,6 +282,7 @@
             `<text x="${cx}" y="${ty + 1}" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">1 whole</text></g>`;
         }
       }
+      if (s.gl && s.gl.length && ctx.mode === 'show') s.gl.forEach(l => { const w = (l.x1 - l.x0) * L.S / 10, f = Math.min(l.x1 - l.x0 < 2 ? 40 : 86, w * 0.92 / Math.max(1, String(l.t).length * 0.6)); g += `<text class="dg-gl" x="${l.x0 * L.S / 10 + w / 2}" y="${L.SY / 2}" font-size="${f}" font-weight="800" fill="${GC[l.c]}" stroke="#fff" stroke-width="${f / 6}" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" dominant-baseline="central" pointer-events="none">${esc(String(l.t))}</text>`; });
       v.box.innerHTML = `<svg viewBox="${-MX} ${-MT} ${L.W + 2 * MX} ${L.H + MT + MX}" xmlns="${NS}" role="img" aria-label="Decimal grid">${g}</svg>`;
       size(ctx, L.W + 2 * MX, L.H + MT + MX);
       this.remember(ctx);
