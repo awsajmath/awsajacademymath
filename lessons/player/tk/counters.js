@@ -81,6 +81,7 @@
     // 2  words
     const w = q.replace(/□\d+#/g, '□'), ok = v => Number.isInteger(v) && v >= 0 && (!known || said(v));
     if ((m = w.match(/\bdouble (\d+)\b/i)) && ok(2 * +m[1])) push({ kind: 'double', a: +m[1], r: 2 * +m[1] });
+    if ((m = w.match(/\bdoubled to make (\d+)/i)) && !(+m[1] % 2) && ok(+m[1] / 2)) push({ kind: 'share', w: +m[1], k: 2, r: +m[1] / 2, role: 'r', unit: '', dq: 1 });
     if ((m = w.match(/\bdouble □ (?:is|=) (\d+)/i)) && !(+m[1] % 2) && ok(+m[1] / 2)) push({ kind: 'share', w: +m[1], k: 2, r: +m[1] / 2, role: 'r', unit: '', dq: 1 });
     // tens and ones: "□ tens and □ ones", "3 ones and 4 tens = □", "□ tens = □", "5 tens. What is the number?"
     { let t = NaN, o = 0, n = NaN; const i0 = (w.split(/□ tens?\b/i)[0].match(/□/g) || []).length;
@@ -164,8 +165,11 @@
   // a job that has the lesson's numbers but not its question (a list to choose from, 3 parts, a comparison ...): no plan
   function off(J, R) {
     const q = String(R.q || '').replace(/[−–]/g, '-').replace(/\s+/g, ' '), at = String(R.at || ''), k = J.kind, u = /\b(?:odd|even|prime|bigger|smaller|greater|larger|fewer|always|order|arrow|tally chart|pictogram|value|numerators?|factors?|missing|fix|comes next|number line|number track|halv|not circled|jumps?|minutes|hundreds|greatest first|middle|spends?|which picture|what shapes|other field|fold|no partner|partner)\b/i;
-    if (/[a-z] : [a-z]|circle the one that is not|circle all\b.* make \d|which one\?/i.test(q) && k !== 'more' && k !== 'ord') return true;
+    if (/[a-z] : [a-z]|circle the one that is not|on the bottom|circle all\b.* make \d|which one\?/i.test(q) && k !== 'more' && k !== 'ord') return true;
     if (/\bexchange\b|\b3 dice\b|\bthirds?\b.*remaining|\broman\b/i.test(q) || /\d there\b.*\d there\b/i.test(at)) return true;
+    if (k === 'even') { const v = numsOf(q); return v.length > 0 && !v.includes(J.n); }
+    if (k === 'count' && (/^circle all\b.* with \d|\bnot circled\b|^sort\b/i.test(q) || J.n && /\bfind zero\b/i.test(q) || (q.match(/\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b ?□/gi) || []).length > 1)) return true;
+    if (k === 'sum' && /count each group/i.test(q) && (at.match(/[a-z]+ \d+/gi) || []).length > 3) return true;
     if (k === 'count') return !J.word && (u.test(q.replace(/\blast number\b/i, '')) && !J.n0 || /how many (?:full )?tens|□ tens?\b|(?<!circle the )groups? of (?!10\b|ten\b)\d|groups of ten\. □ tens/i.test(q) || /\b(?:doubl|halv)/i.test(at) || J.give && (numsOf(q).length > 1 && !/draw \d+ counters?\.?$/i.test(q) || /for each/i.test(q)));
     if (/\d ?[+\-] ?\d+ ?= ?\d+ ?[+\-] ?\d+.*\bright\b/i.test(q) && !J.same) return true;
     if (k === 'sum' && !/[+\-] ?(?:\d|□)|(?:\d|□) ?[+\-]/.test(q)) return /\bfix\b|\bboth have\b|\d ?: ?\d.*\bcircle|counts (?:forwards?|back)|in order|arrow/i.test(q);
@@ -195,6 +199,7 @@
       if (any(a) && any(b) && (any(r) || (!known || !tf) && /in all|whole|total|how many|altogether|see|part/i.test(q)) || has(r) && /in all|whole|total|how many|altogether|build|shows?|count/i.test(q)) J.push({ kind: 'sum', a, op: '+', b, r, role: 'r', set: 1 });
       return J; }
     if (n == null && a > 0) n = a;
+    { const m = q.match(/\bshows? (\d+)\b/i); if (m && +m[1] !== n && !new RegExp('\\bshows? ' + n + '\\b', 'i').test(at)) return J; }      // the set-up is another number: no plan
     if (n === 0) { if (/\b(0|zero|no|none|empty)\b/i.test(at) && /count|how many|show|zero|0/i.test(q)) J.push({ kind: 'count', n: 0 }); return J; }
     if (!(n > 0)) return J;
     if (/how many (?:full )?tens|□ tens?\b/i.test(q) && !/□ ones|\bones\b/i.test(q) && n >= 10 && an.length && new Set(an.concat(n)).size <= 2 && has(Math.floor(n / 10))) { J.push({ kind: 'tens', t: Math.floor(n / 10), o: n % 10, n, ask: 't' }); return J; }
@@ -242,7 +247,7 @@
     return { q: t.replace(/Feedback[\s\S]*$/, ''), at: ((P && P.ans) || []).join(' | '), ans: [] };
   }
   const jobs = (P, H) => { try { const R = window.AwsajCount.read(P), L = jobsOf(R); const M = L.length || !H ? L : setJobs(R, H); // "First 3. Now 5. How many got in?": the number that was added is the one to find
-    const fix = J => { const n = numsOf(noNo(R.q)), f = numsOf(R.at)[0]; return J.kind === 'sum' && J.op === '+' && J.role === 'r' && !J.same && J.tf == null && n.length === 2 && n[0] === J.a && n[1] === J.r && J.b !== J.r && (f === J.b || +(R.ans || [])[0] === J.b) ? Object.assign({}, J, { role: 'b' }) : J; };
+    const fix = J => { if (J.kind !== 'sum' || J.op !== '+' || J.role !== 'r' || J.same || J.tf != null || J.a === J.b) return J; const n = numsOf(noNo(R.q).replace(/\b2 (?=groups|plates|parts|cards|dominoes|ways)/gi, '')), an = numsOf(R.at).concat((R.ans || []).map(Number)), q = v => n.includes(v); return q(J.r) && !q(J.b) && !/[+=]/.test(R.q) && (q(J.a) ? an.includes(J.b) : an[0] === J.b) ? Object.assign({}, J, { role: 'b' }) : J; };
     return M.filter(J => !off(J, R)).map(fix); } catch (e) { return []; } };
 
   /* ---------------- words */
