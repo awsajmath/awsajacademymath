@@ -4118,7 +4118,7 @@
     // one box whose key on the page is another number than the written answer and is not said in its last step ("The mean is 8", keyed 3)
     if (b && b.an && data.src.from === 'write' && data.it.boxes.length === 1) { const wa = nums(ansCore(data.src.answer)), k = nums(b.an), l = nums(String((data.src.steps[data.src.steps.length - 1] || {}).text || ''));
       const say = /\bis (\d[\d,]*(?:\.\d+)?)\.?$/.exec(String((data.src.steps[data.src.steps.length - 1] || {}).text || '').trim());
-      if (say && wa.length === 1 && k.length === 1 && /^\s*\d[\d,.]*\s*$/.test(b.an) && near(wa[0], nums(say[1])[0]) && !near(k[0], wa[0]) && /\bis\s*□\s*\.?\s*$/.test(data.src.prompt || '')) return say[1]; }
+      if (say && wa.length === 1 && k.length === 1 && /^\s*\d[\d,.]*\s*$/.test(b.an) && near(wa[0], nums(say[1])[0]) && !near(k[0], wa[0]) && !nums(data.src.answer).some(x => near(x, k[0])) && /\bis\s*□\s*\.?\s*$/.test(data.src.prompt || '')) return say[1]; }
     if (b && b.an) return b.an;
     if (m.kind === 'seq' && m.blanks[i] != null) return fmt(m.vals[m.blanks[i]]);
     const key = data.src.barAns || data.src.answer, one = /^((?:\d+\s+)?\d+\s*\u2044\s*\d+)[.;,]\s+[A-Z]/.exec(clean(key || '').trim());
