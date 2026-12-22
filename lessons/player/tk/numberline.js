@@ -735,6 +735,7 @@
     if (last) { box.querySelectorAll('.nl-lab').forEach(e => { if (/blue/.test(e.getAttribute('style') || '')) late.push(e); }); box.querySelectorAll('.abox, .atxt').forEach(e => { if (!e.closest('.nl-lab')) late.push(e); }); }
     if (late.first) q.fade(late.first);
     if (V.mk0) q.appear([...box.querySelectorAll('.nl-mk')], { gap: 500 });
+    { const mk = V.mk0 || N > n0 ? [] : Object.keys(V.mc || {}).filter(k => !(was && was.mc && was.mc[k] === V.mc[k])).map(k => box.querySelector(`.nl-mk[data-mark="${k}"]`)).filter(Boolean); if (mk.length) q.appear(mk, { gap: 250 }); }
     let i = n0; while (i < N) { const c = V.J[i].c, g = []; while (i < N && V.J[i].c === c) g.push(i++); const E = g.map(k => box.querySelector(`.nl-jump[data-jump="${k}"]`)).filter(Boolean);
       q.hop(E.map(e => e.querySelector('.nl-arc')), { fill: c, r: 11, show: E.map(e => [...e.querySelectorAll('.nl-head, text, [data-q]')]) }); }
     if (last && n0 === N && V.lb) q.appear([...box.querySelectorAll('.nl-jl')], { gap: 420 });
