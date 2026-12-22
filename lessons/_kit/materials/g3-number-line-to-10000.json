@@ -4,15 +4,38 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "number_line",
   "paper_to_fold",
   "ruler",
   "containers",
-  "counters",
-  "base10_flats",
+  "pv_counters",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 2 counters on 2,400 on your desk number line.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 12 more"
+   ]
+  },
   {
    "id": "number_line",
    "item": "Number line",
@@ -23,17 +46,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk a floor number line from 400 to 500.",
+   "example": "Put a counter on 460 on your desk number line, 400 to 500.",
    "sources": [
     "Warm-up 3",
+    "Check 7",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 11 more"
+    "... 14 more"
    ]
   },
   {
@@ -46,8 +69,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper strip labeled 0 and 1,000 in half.",
+   "example": "Cover 2 rows with a strip of paper.",
    "sources": [
+    "Warm-up 1",
     "Check 5",
     "We Do (slide 14)",
     "Exit 2",
@@ -85,8 +109,8 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
    "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
@@ -94,22 +118,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 7 rows of 6 counters.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "10 flats per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 10 hundred flats (1,000).",
+   "example": "Take 10 hundreds counters: 1,000.",
    "sources": [
     "Check 6"
    ]
@@ -124,7 +133,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out a QR 1 note, a 50 dh coin and a 25 dh coin.",
+   "example": "Put out a play QR 1 bill, a 50 dh coin and a 25 dh coin.",
    "sources": [
     "Warm-up 4"
    ]

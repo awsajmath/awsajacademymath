@@ -4,15 +4,31 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "number_line",
   "fraction_pieces",
-  "counters",
   "paper_to_fold",
   "coins_notes",
   "clock"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 1 and 1 fourth on your desk number line, 1 to 3.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 24)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -26,7 +42,6 @@
    "example": "Make a tower of 7 cubes and a tower of 4 cubes.",
    "sources": [
     "Check 6",
-    "We Do (slide 12)",
     "You Do (slide 21)"
    ]
   },
@@ -40,7 +55,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line from 1 to 3 with tape.",
+   "example": "Put a counter on 1 and 1 fourth on your desk number line, 1 to 3.",
    "sources": [
     "We Do (slide 13)",
     "You Do (slide 24)",
@@ -66,21 +81,6 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 7 rows of 6 counters.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
    "amount": "3 pieces per student (33 for the class with the teacher set)",
@@ -98,14 +98,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put down a QR 1 note and 2 coins of 25 dh.",
+   "example": "Put down a QR 1 bill and 2 coins of 25 dh.",
    "sources": [
     "Warm-up 3"
    ]

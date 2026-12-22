@@ -45,7 +45,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 17 more"
+    "... 22 more"
    ]
   },
   {
@@ -86,6 +86,11 @@
    "item": "Student sheet",
    "file": "lessons/g5-compare-and-order-denominator/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-compare-and-order-denominator/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -107,5 +112,5 @@
   }
  ],
  "support_line": "Fraction strips, the Compare fraction lines tool, multiplication chart for multiples.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

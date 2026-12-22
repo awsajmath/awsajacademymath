@@ -5,11 +5,14 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "straws",
   "ten_frames",
   "pv_chart",
-  "plates"
+  "plates",
+  "balance"
  ],
  "materials": [
   {
@@ -26,7 +29,40 @@
    "sources": [
     "Warm-up 1",
     "Check 5",
+    "You Do (slide 23)",
     "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 1 ten rod on each group of 10 balls on the slide.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 27)",
+    "You Do (slide 29)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 10 cubes into a stick for each rod.",
+   "sources": [
+    "You Do (slide 29)"
    ]
   },
   {
@@ -39,30 +75,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 cubes in a hoop.",
+   "example": "Snap 10 cubes into a stick: 1 ten.",
    "sources": [
     "Warm-up 4",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 14)",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 25)",
-    "... 3 more"
+    "... 12 more"
    ]
   },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "30 straws per student (330 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Give Hamad 24 loose straws.",
+   "example": "Hold up 1 bundle of 10 straws: 10.",
    "sources": [
     "Check 6",
     "We Do (slide 13)",
@@ -74,14 +110,14 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "3 frames per student (33 for the class with the teacher set)",
+   "amount": "4 frames per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill 3 ten frames: 10 each.",
+   "example": "Copy the counters onto 4 ten frames.",
    "sources": [
     "Check 5",
     "You Do (slide 23)",
@@ -113,13 +149,25 @@
    "class_total": 44,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
-   "used_in": "lesson",
+   "used_in": "warm-up or check only",
    "example": "Hold a cup and a book, one in each hand.",
    "sources": [
-    "Warm-up 3",
-    "Check 7",
-    "We Do (slide 14)",
-    "You Do (slide 25)"
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put them on a balance. The book side goes down.",
+   "sources": [
+    "Warm-up 3"
    ]
   }
  ],

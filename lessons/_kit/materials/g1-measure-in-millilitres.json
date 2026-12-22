@@ -10,6 +10,7 @@
   "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "ten_frames",
   "plates"
  ],
@@ -55,7 +56,7 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Pour water into a real beaker with an mL scale.",
+   "example": "Pour water up to the 80 mL line.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -65,7 +66,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 12 more"
+    "... 14 more"
    ]
   },
   {
@@ -114,6 +115,21 @@
    "example": "Build 5 ten rods and 2 cubes.",
    "sources": [
     "Warm-up 2",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count on the cubes.",
+   "sources": [
     "Check 7"
    ]
   },

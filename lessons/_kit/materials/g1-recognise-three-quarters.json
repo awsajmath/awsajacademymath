@@ -4,10 +4,11 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "fraction_circles",
   "paper_to_fold",
-  "counters",
+  "shapes_2d",
   "base10_rods",
   "base10_units",
   "ten_frames",
@@ -15,19 +16,35 @@
  ],
  "materials": [
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "3 of the 4 cubes are red.",
+   "example": "Put 14 counters on 2 ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold a real cube.",
    "sources": [
     "Warm-up 3",
-    "Warm-up 4",
     "We Do (slide 14)",
     "You Do (slide 19)",
     "Support line (Student sheet note)"
@@ -72,18 +89,18 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "4 shapes per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 14 counters on 2 ten frames.",
+   "used_in": "lesson",
+   "example": "Make a big triangle with 4 green pattern block triangles.",
    "sources": [
-    "Warm-up 1"
+    "You Do (slide 21)"
    ]
   },
   {

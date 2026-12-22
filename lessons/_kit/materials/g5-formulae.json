@@ -34,7 +34,7 @@
     "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 17)",
-    "... 13 more"
+    "... 17 more"
    ]
   },
   {
@@ -67,7 +67,9 @@
     "We Do (slide 14)",
     "You Do (slide 18)",
     "4 · ★★",
-    "Exit 1"
+    "Exit 1",
+    "You Do (slide 27)",
+    "You Do (slide 29)"
    ]
   },
   {
@@ -151,6 +153,11 @@
    "item": "Student sheet",
    "file": "lessons/g5-formulae/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-formulae/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -172,5 +179,5 @@
   }
  ],
  "support_line": "A word-to-letter strip, a substitution table, a multiplication chart, counters.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

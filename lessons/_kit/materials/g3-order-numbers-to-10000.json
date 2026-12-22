@@ -5,12 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
-  "counters",
   "number_line",
   "pv_chart",
   "digit_cards",
-  "paper_to_fold",
   "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "coins_notes"
  ],
  "materials": [
@@ -27,27 +28,14 @@
    "example": "2,340 has 2 thousand counters.",
    "sources": [
     "Check 5",
-    "I Do (slide 8)",
-    "I Do (slide 10)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build 625 with counters: 0 thousands.",
-   "sources": [
     "Check 7",
-    "You Do (slide 24)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "... 10 more"
    ]
   },
   {
@@ -75,17 +63,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put the cards one under the other on a Th | H | T | O chart.",
+   "example": "Line up the rows on a place value mat.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 16)",
-    "2 · ★★",
-    "Exit 1",
-    "Exit 2",
-    "... 5 more"
+    "You Do (slide 26)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -107,22 +91,6 @@
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Cut paper strips for each run: 1 cm for every 100 m.",
-   "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 20)"
-   ]
-  },
-  {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
    "amount": "1 flat per student (11 for the class with the teacher set)",
@@ -138,6 +106,53 @@
    ]
   },
   {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 72 with base 10 blocks: 7 rods and 2 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Add cubes to make 50: you add 4.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
    "amount": "10 coins and notes per student (110 for the class with the teacher set)",
@@ -147,7 +162,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put the coins in order, biggest first.",
+   "example": "Take play coins: 50 dh, 10 dh, 10 dh and 5 dh.",
    "sources": [
     "Warm-up 4"
    ]

@@ -4,10 +4,10 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
   "number_line",
-  "counters",
   "cubes",
   "ten_frames",
   "hundred_chart",
@@ -15,6 +15,26 @@
   "objects"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 8 counters on each ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -35,7 +55,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 15)",
-    "... 10 more"
+    "... 11 more"
    ]
   },
   {
@@ -58,7 +78,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 15)",
-    "... 10 more"
+    "... 11 more"
    ]
   },
   {
@@ -71,28 +91,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand on 58 on a floor number line.",
+   "example": "Put a counter on 58 on a desk number line.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 10)",
     "You Do (slide 14)",
     "1 · ★",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 8 counters on each ten frame.",
-   "sources": [
-    "Warm-up 1"
    ]
   },
   {
@@ -105,7 +110,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count 10 cubes.",
+   "example": "Take 1 ten stick of cubes.",
    "sources": [
     "Check 7"
    ]
@@ -135,7 +140,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Point along a hundred square: 97, 98, 99, 100.",
+   "example": "Put a counter on 97 on a hundred chart.",
    "sources": [
     "Warm-up 3"
    ]

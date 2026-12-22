@@ -8,8 +8,8 @@
   "base10_rods",
   "base10_units",
   "cubes",
-  "plates",
   "ten_frames",
+  "plates",
   "coins_notes",
   "clock"
  ],
@@ -40,14 +40,14 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 5 rods and 6 cubes.",
+   "example": "To halve 60, share 6 ten rods onto 2 plates.",
    "sources": [
     "Warm-up 2",
     "We Do (slide 12)",
@@ -67,8 +67,7 @@
    "example": "Build 5 rods and 6 cubes.",
    "sources": [
     "Warm-up 2",
-    "We Do (slide 12)",
-    "You Do (slide 22)"
+    "We Do (slide 12)"
    ]
   },
   {
@@ -87,6 +86,29 @@
    ]
   },
   {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 9 counters in a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "... 5 more"
+   ]
+  },
+  {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
    "amount": "2 plates per student (22 for the class with the teacher set)",
@@ -96,33 +118,17 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Deal them into 2 cups: one for you, one for you.",
+   "example": "Deal them 1 at a time into 2 cups.",
    "sources": [
     "Check 5",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
     "2 · ★★",
-    "3 · ★★★",
     "You Do (slide 20)",
-    "... 3 more"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "1 frame per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 9 counters in a ten frame.",
-   "sources": [
-    "Warm-up 1",
-    "Support line (Student sheet note)"
+    "You Do (slide 21)",
+    "You Do (slide 22)",
+    "... 2 more"
    ]
   },
   {

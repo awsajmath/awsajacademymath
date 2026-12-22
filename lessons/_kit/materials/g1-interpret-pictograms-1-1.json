@@ -26,6 +26,7 @@
    "used_in": "lesson",
    "example": "Build a tower of 9 cubes and a tower of 6 cubes.",
    "sources": [
+    "Warm-up 2",
     "Warm-up 3",
     "Warm-up 4",
     "Check 6",
@@ -33,8 +34,7 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 17 more"
+    "... 18 more"
    ]
   },
   {
@@ -62,9 +62,8 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "The tallest tower is rice.",
+   "example": "Make a cube tower for the rice row.",
    "sources": [
-    "Exit 1",
     "You Do (slide 22)"
    ]
   },

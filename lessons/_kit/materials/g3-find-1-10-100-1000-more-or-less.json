@@ -9,53 +9,53 @@
   "pv_chart",
   "base10_flats",
   "base10_rods",
+  "base10_units",
+  "cubes",
   "clock"
  ],
  "materials": [
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count the hundred counters: 6.",
+   "example": "Take 1 hundred counter from 9,101.",
    "sources": [
-    "Check 5",
-    "Check 6",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 9 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Add one 100 counter. Now 10 hundreds: exchange them for 1 thousand.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 14 more"
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 17 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 28 counters.",
+   "sources": [
+    "Warm-up 2",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 18)",
+    "5 · ★★",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -71,14 +71,14 @@
    "example": "Build 132 with place value counters on a Th H T O chart.",
    "sources": [
     "Check 6",
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 17)",
-    "You Do (slide 19)",
-    "... 5 more"
+    "... 7 more"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay them next to 1 hundred flat: same size.",
+   "example": "Lay them next to 1 hundred flat.",
    "sources": [
     "Check 7"
    ]
@@ -99,16 +99,47 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count out 10 ten rods.",
+   "example": "Build 73: 7 rods and 3 cubes.",
    "sources": [
+    "Warm-up 3",
     "Check 7"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 cube sticks of 4.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {

@@ -6,10 +6,9 @@
  "manipulatives": [
   "counters",
   "cubes",
-  "plates",
-  "objects",
-  "straws",
   "ten_frames",
+  "plates",
+  "straws",
   "tiles"
  ],
  "materials": [
@@ -32,8 +31,8 @@
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 12)",
-    "... 11 more"
+    "We Do (slide 10)",
+    "... 15 more"
    ]
   },
   {
@@ -53,6 +52,21 @@
    ]
   },
   {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, ten frames and a cup to hide the ones taken away.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
    "amount": "4 plates per student (44 for the class with the teacher set)",
@@ -66,29 +80,13 @@
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 10 more"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "First: put out 7 toy cars.",
-   "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 11)"
+    "... 11 more"
    ]
   },
   {
@@ -103,23 +101,8 @@
    "used_in": "warm-up or check only",
    "example": "Lay out 7 bundles of 10 straws.",
    "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "1 frame per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 8, 13 and 20 with ten frames.",
-   "sources": [
     "Warm-up 3",
-    "Support line (Student sheet note)"
+    "Warm-up 4"
    ]
   },
   {

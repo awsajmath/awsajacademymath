@@ -8,6 +8,9 @@
   "grid_paper",
   "mirror",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "straws",
   "coins_notes"
  ],
@@ -15,14 +18,14 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold it on the line. Do the 2 halves match exactly?",
+   "example": "Circle the shapes with more than 1 fold.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -32,7 +35,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 15 more"
+    "... 14 more"
    ]
   },
   {
@@ -45,7 +48,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold squared paper on the line. Shade a square.",
+   "example": "Copy the pattern and the line on squared paper.",
    "sources": [
     "You Do (slide 22)",
     "Support line (Student sheet note)"
@@ -83,16 +86,61 @@
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 flat into 10 rods.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 flat into 10 rods.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 rod into 10 cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Make a pentagon with 5 straws.",
+   "example": "Make a diagonal: lay a straw corner to corner on a sheet of paper.",
    "sources": [
     "Check 6",
     "Check 7"
@@ -108,7 +156,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay 2 QR 1 notes and a 5 dh coin.",
+   "example": "Lay 2 QR 1 bills and a 5 dh coin.",
    "sources": [
     "Warm-up 3"
    ]
