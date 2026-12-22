@@ -141,6 +141,10 @@
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;
       const s = def.init(c0), v = count(s) / s.n, t0 = (p.tr || [])[0], given = X.says(p), c = Object.assign({}, c0, { _c0: c0 });
       if (count(s, 2) && t0 && t0.n && ['compare', 'claim', 'most', 'order', 'pick', 'equiv'].includes(p.kind) && [10, 100, 1000].includes(t0.d) && !/[+]/.test(p.eq(false))) return Object.assign(c, { grid: t0.d, shaded: t0.n, shaded2: 0 });
+      if (p.kind === 'shade' || (p.kind === 'decimal' && p.src === 'shade-dec')) return Object.assign(c, { shaded: 0, shaded2: 0 });   // the children shade it
+      // the same amount written another way: the grid shows it, the number stays a "?"
+      if (v && c0.show !== 'hidden' && ['decimal', 'convert', 'equiv', 'name', 'arrow', 'split'].includes(p.kind) && [].concat(p.ans).some(x => X.near(x, v))) return Object.assign(c, { show: 'hidden' });
+      if (p.kind === 'convert' && typeof p.ans === 'number' && p.ans <= 1 && !X.near(p.ans, v)) return Object.assign(c, { grid: 100, shaded: Math.round(p.ans * 100), shaded2: 0, show: 'hidden' });
       if (v && X.tells(p, v)) return Object.assign(c, { show: 'hidden' });
       if (!given.some(x => X.near(x, v)) && !count(s, 2) && t0 && [10, 100, 1000].includes(t0.d) && t0.n && given.length) return Object.assign(c, { grid: t0.d, shaded: t0.n, shaded2: 0 });
       return null;

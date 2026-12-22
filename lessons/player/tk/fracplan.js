@@ -117,7 +117,7 @@
           const tkW = r.tk ? Math.max(...Object.values(r.tk).map(t => width(t, 15))) : 0, many = r.tk && Object.keys(r.tk).length > 2, two = tkW > st * 0.7 && many, low = r.tk && !many && Wn > 1 && Object.entries(r.tk).some(([i, t]) => i % r.d && width(t, F) > st * 0.8);
           for (let i = 0; i <= Wn * r.d; i++) { const wh = i % r.d === 0, isNew = r.cut && i % r.cut; if (r.hide && !wh) continue; g += `<path data-id="c${ri}_${i}${isNew ? 'n' : ''}" d="M${f1(X + i * st)} ${f1(y - (wh ? tl * 1.35 : tl))}V${f1(y + (wh ? tl * 1.35 : tl))}" stroke="${isNew ? TC.q : TC.k}" stroke-width="${wh ? 5 : st < 12 ? 2 : 3.5}" fill="none"/>`;
             const t = r.tk && r.tk[i] != null ? r.tk[i] : wh ? String(i / r.d) : ''; if (r.up && r.up[i]) g += txt(X + i * st, y - tl - F * 0.7, r.up[i], F, 'a', 'middle', `u${ri}_${i}`); if (t === '') continue; const lo1 = low && !wh; if (lo1) { g += rich(X + i * st, y + tl * 1.35 + 8 + F * 2.05, t, F, r.tkc && r.tkc[i] || 'k', 'middle', `k${ri}_${i}`); continue; } const fs = r.tk && r.tk[i] != null && !wh ? fitF(t, Math.max(st * (two ? 1.75 : 0.92), 22), F * 0.95, 13) : F; g += rich(X + i * st, y + tl * 1.35 + 8 + (hasF(t) ? fs : fs * 0.55) + (two && i % 2 ? fs * (hasF(t) ? 1.9 : 1.15) : 0), t, fs, r.tkc && r.tkc[i] || 'k', 'middle', `k${ri}_${i}`); }
-          (r.pt || []).forEach((t, i) => { if (t != null && t !== '' && st > 20) g += rich(X + (i + 0.5) * st, y - tl - F * 0.55, t, fitF(t, st * 0.9, F * 0.8, 12), r.pc || 'm', 'middle', `t${ri}_${i}`); });
+          (n > 2 && F < 18 ? [] : r.pt || []).forEach((t, i) => { if (t != null && t !== '' && st > 20) g += rich(X + (i + 0.5) * st, y - tl - F * 0.55, t, fitF(t, st * 0.9, F * 0.8, 12), r.pc || 'm', 'middle', `t${ri}_${i}`); });
           const nx = r.c.indexOf('x'), e = nx >= 0 ? nx : endOf(r), gs = r.c.indexOf('g'), at = r.took ? [nx, endOf(r)] : r.over && gs >= 0 ? [gs, endOf(r)] : null, vx = X + (at ? (at[0] + at[1]) / 2 : e) * st;
           if (e && !r.nodot) g += `<circle data-id="o${ri}" cx="${f1(X + e * st)}" cy="${f1(y)}" r="${f1(clamp(F * 0.3, 9, 14))}" fill="${(COLS[r.c[e - 1]] || COLS.o)[1]}" stroke="#fff" stroke-width="3"/>`;
           if (r.val) g += rich(clamp(vx, X, W - 20 - width(r.val, F * 1.05) / 2), y - tl - 10 - F * (hasF(r.val) ? 0.95 : 0.5) - (r.pt && st > 20 ? F * 0.95 : 0), r.val, F * 1.05, r.vc || 'a', 'middle', `v${ri}`);
@@ -269,9 +269,9 @@
     /* shades a fraction the problem gives */
     function pShade(n, d, o) {
       o = o || {}; const W = Math.max(1, Math.ceil(n / d)); if (!okD(d) || W > 4) return null; const f = T(n, d), few = d <= 24;
-      const st = [{ say: `Look at ${Bo(f)}. The bottom number is ${Bo(d)}: cut the whole into ${Bo(d)} equal parts.`, D: { rows: [row(d, W, [], { pt: few && W === 1 ? nums(d) : null, lab: f })] } },
+      const st = [{ say: `Look at ${Bo(f)}. The bottom number is ${Bo(d)}: cut ${W > 1 ? 'each' : 'the'} whole into ${Bo(d)} equal parts.`, D: { rows: [row(d, W, [], { pt: few && W === 1 ? nums(d) : null, lab: f })] } },
         { say: `The top number is ${O(n)}: shade ${O(pl(n, 'part'))}.`, D: { rows: [row(d, W, [['o', n]], { pt: few ? nums(n) : null, lab: f })] } }];
-      st.push({ say: `${n} of the ${d} equal parts ${n === 1 ? 'is' : 'are'} shaded. This shows ${An(f)}.${n === d ? ' It is 1 whole.' : ''}${o.tail ? ' ' + o.tail : ''}` + end('Bottom number: how many equal parts. Top number: how many to shade.', `${Bo(n)} of ${Bo(d)} equal parts is ${Bo(cntW(n, d))}.`), D: { rows: [row(d, W, [['o', n]], { val: f })] } });
+      st.push({ say: `${n > d ? `${cap1(cntW(n, d))} are` : `${n} of the ${d} equal parts ${n === 1 ? 'is' : 'are'}`} shaded. This shows ${An(f)}.${n === d ? ' It is 1 whole.' : ''}${o.tail ? ' ' + o.tail : ''}` + end('Bottom number: how many equal parts. Top number: how many to shade.', n > d ? `${Bo(cntW(d, d))} make 1 whole.` : `${Bo(n)} of ${Bo(d)} equal parts is ${Bo(cntW(n, d))}.`), D: { rows: [row(d, W, [['o', n]], { val: f })] } });
       return { kind: 'shade', ans: n / d, st, eq: x => EQt('Show') + EQg(f) + (x ? EQt('✓') : ''), tr: [{ d, W, n: 0, name: f }] };
     }
     /* how many equal parts are there? */
@@ -361,7 +361,7 @@
     }
     /* which of these are greater / less than / equal to a number (choices), or the greatest of them */
     function pPick(ref, L, rel) {
-      if (!L.length || L.length > 6) return null; const all = [ref].concat(L), W = Math.max(1, Math.ceil(Math.max(...all.map(x => x.v)) - 1e-9)); if (W > 4 || all.some(x => W * x.d > 100)) return null;
+      if (!L.length || L.length > 6) return null; const all = [ref].concat(L), W = Math.max(1, Math.ceil(Math.max(...all.map(x => x.v)) - 1e-9)); if (W > 4 || all.some(x => W * x.d > (x.d === 1000 && gridKey && L.length < 5 && all.every(y => DEC10(y.d)) ? 1000 : 100))) return null;
       const hit = L.filter(x => rel === '=' ? near(x.v, ref.v) : rel === '>' ? x.v > ref.v + 1e-9 : x.v < ref.v - 1e-9); if (!hit.length) return null;
       const r0 = row(ref.d, W, [['o', ref.c]], { lab: ref.t, lc: 'o', end: true }), wd = rel === '=' ? 'equal to' : rel === '>' ? 'greater than' : 'less than';
       return { kind: 'pick', ans: hit.map(x => x.v), set: true, st: [
@@ -371,7 +371,7 @@
         eq: f => EQa(hit.map(x => x.t).join(' , '), f) + EQt((hit.length === 1 ? 'is ' : 'are ') + wd) + EQg(ref.t), tr: all.map(x => ({ d: x.d, W, n: x.c, name: x.t })) };
     }
     function pMost(L, big) {
-      if (L.length < 2 || L.length > 5) return null; const W = Math.max(1, Math.ceil(Math.max(...L.map(x => x.v)) - 1e-9)); if (W > 4 || L.some(x => W * x.d > 120)) return null;
+      if (L.length < 2 || L.length > 5) return null; const W = Math.max(1, Math.ceil(Math.max(...L.map(x => x.v)) - 1e-9)); if (W > 4 || L.some(x => W * x.d > (x.d === 1000 && gridKey && L.length < 5 && L.every(y => DEC10(y.d)) ? 1000 : 120))) return null;
       const S = L.slice().sort((a, b) => big ? b.v - a.v : a.v - b.v); if (near(S[0].v, S[1].v)) return null; const w = S[0], wd = L.length === 2 ? (big ? 'greater' : 'less') : big ? 'the greatest' : 'the smallest', cd = i => i % 2 ? 'g' : 'o';
       const sd = L.every(x => x.d === L[0].d), sn = L.every(x => x.c === L[0].c);
       return { kind: 'most', ans: [w.v], st: [
@@ -404,13 +404,13 @@
     const decT = (c, d) => { const p = d === 10 ? 1 : d === 100 ? 2 : d === 1000 ? 3 : 0; return p ? (c / d).toFixed(p) : String(c / d); };
     function pSub(a, b, o) {
       o = o || {}; const D = lcm(a.d, b.d); if (D < 2 || D > (o.dec ? 1000 : 60)) return null; const ca = a.c * D / a.d, cb = b.c * D / b.d, S = ca - cb, W = Math.max(1, Math.ceil(ca / D)); if (o.on) return pMiss(b, a, o); if (S < 0 || cb === 0 || W > 8 || W * D > (o.dec ? 3000 : 140)) return null;
-      const conv = (a.d !== D && a.d !== 1) || (b.d !== D && b.d !== 1), la = conv ? mxc(ca, D, a) : a.t, lb = conv ? mxc(cb, D, b) : b.t, rt = o.dec ? decT(S, D) : S % D === 0 ? String(S / D) : S > D ? (o.mixed ? mx(S, D) : `${T(S, D)} = ${mx(S, D)}`) : T(S, D), st = [], R0 = row(D, W, [['o', ca]]);
+      const conv = (a.d !== D && a.d !== 1) || (b.d !== D && b.d !== 1), la = conv ? mxc(ca, D, a) : a.t, lb = conv ? mxc(cb, D, b) : b.t, rt = a.pct && b.pct ? S + '%' : o.dec ? decT(S, D) : S % D === 0 ? String(S / D) : S > D ? (o.mixed ? mx(S, D) : `${T(S, D)} = ${mx(S, D)}`) : T(S, D), st = [], R0 = row(D, W, [['o', ca]]);
       if (conv) { st.push({ say: `Show ${O(a.t)} and ${Gr(b.t)}. The parts are not the same size.`, D: { rows: [row(a.d, W, [['o', a.c]], { lab: a.t, lc: 'o' }), row(b.d, W, [['g', b.c]], { lab: b.t, lc: 'g' })] } });
         st.push({ say: `Make the parts the same size: ${U(D, 2)}. ${[[a, ca], [b, cb]].filter(q => q[0].d !== D && q[0].d !== 1).map(q => `${q[0].t} = ${mxc(q[1], D, q[0])}`).join(' and ')}.`, D: { rows: [row(D, W, [['o', ca]], { lab: la, lc: 'o', cut: a.d === D ? 0 : D / a.d }), row(D, W, [['g', cb]], { lab: lb, lc: 'g', cut: b.d === D ? 0 : D / b.d })] } }); }
       else st.push({ say: a.d === 1 ? `Show ${O(wh(a.c))}. Cut ${a.c === 1 ? 'it' : 'each one'} into ${U(D, 2)}: ${a.t} = ${O(T(ca, D))}.` : `Show ${O(a.t)}: ${cntW(ca, D)}.`, D: { rows: [Object.assign({}, R0, { pt: D * W <= 24 ? nums(ca) : null })] } });
-      st.push({ say: `Take away ${O(lb)}: cross out ${cntW(cb, D)}.`, D: { rows: [row(D, W, [['o', S], ['x', cb]])] } });
-      st.push({ say: `Count what is left: ${An(cntW(S, D))}. ${la} - ${lb} = ${An(rt)}.`.replace(/ - /, ' − ') + end(o.dec ? `Take ${U(D, 2)} from ${U(D, 2)}.` : `Same size parts: take away the top numbers. The bottom number stays ${D}.`, `${Bo(cntW(ca, D))} minus ${Bo(cntW(cb, D))} is ${Bo(cntW(S, D))}.`), D: { rows: [row(D, W, [['o', S], ['x', cb]], { pt: D * W <= 24 ? nums(S) : null, val: rt })] } });
-      return { kind: conv ? 'sub-unlike' : a.d === 1 ? 'sub-whole' : 'sub', ans: S / D, st, eq: f => EQg(a.t) + EQo('-') + EQg(b.t) + EQo('=') + EQa(rt, f), tr: conv ? [{ d: a.d, W, n: a.c, name: a.t }, { d: b.d, W, n: b.c, name: b.t }] : [{ d: D, W, n: ca, name: a.t }] };
+      st.push({ say: `Take away ${b.L ? b.L.map(O).join(' and ') : O(lb)}: cross out ${cntW(cb, D)}.`, D: { rows: [row(D, W, [['o', S], ['x', cb]])] } });
+      st.push({ say: `Count what is left: ${An(cntW(S, D))}. ${la} − ${b.L ? b.L.join(' − ') : lb} = ${An(rt)}.` + end(o.dec ? `Take ${U(D, 2)} from ${U(D, 2)}.` : `Same size parts: take away the top numbers. The bottom number stays ${D}.`, `${Bo(cntW(ca, D))} minus ${Bo(cntW(cb, D))} is ${Bo(cntW(S, D))}.`), D: { rows: [row(D, W, [['o', S], ['x', cb]], { pt: D * W <= 24 ? nums(S) : null, val: rt })] } });
+      return { kind: conv ? 'sub-unlike' : a.d === 1 ? 'sub-whole' : 'sub', ans: S / D, st, eq: f => EQg(a.t) + (b.L || [b.t]).map(t => EQo('-') + EQg(t)).join('') + EQo('=') + EQa(rt, f), tr: conv ? [{ d: a.d, W, n: a.c, name: a.t }, { d: b.d, W, n: b.c, name: b.t }] : [{ d: D, W, n: ca, name: a.t }] };
     }
     /* a + ? = t (make a whole when t = 1) */
     function pMiss(a, t, o) {
@@ -583,6 +583,16 @@
         eq: f => EQg(decT(c, 100)) + EQo('=') + EQa(decT(t, 10), f) + EQo('+') + EQa(decT(h, 100), f), tr: [{ d: 100, W, n: 0, name: decT(c, 100) }] };
     }
 
+    /* 243 thousandths: tenths, hundredths and thousandths (f: written as fractions) */
+    function pSplit3(c, f) {
+      const a = Math.floor(c / 100), b = Math.floor(c / 10) % 10, e = c % 10; if (c >= 1000 || !a || !b || !e) return null; const nm = f ? `${c}/1000` : decT(c, 1000), pt = f ? [`${a}/10`, `${b}/100`, `${e}/1000`] : [decT(a, 10), decT(b, 100), decT(e, 1000)], R = (L, m) => ({ rows: [row(1000, 1, L, Object.assign({ lab: nm, lc: 'k' }, m))] });
+      return { kind: 'split', ans: [a, b, e], st: [
+        { say: `Show ${O(nm)}: ${cntW(c, 1000)}. The whole has 1000 equal parts.`, D: R([['o', c]], { lc: 'o' }) },
+        { say: `Each full column is 1 tenth. There ${a === 1 ? 'is' : 'are'} ${O(pl(a, 'full column'))}: ${O(cntW(a, 10))}.`, D: R([['o', a * 100]]) },
+        { say: `Each full small square is 1 hundredth. There ${b === 1 ? 'is' : 'are'} ${Gr(pl(b, 'more square'))}: ${Gr(cntW(b, 100))}.`, D: R([['o', a * 100], ['g', b * 10]]) },
+        { say: `The rest is ${O(cntW(e, 1000))}. ${nm} = ${pt.map(An).join(' + ')}.` + end('10 thousandths make 1 hundredth. 10 hundredths make 1 tenth.', `${Bo(cntW(a, 10))}, ${Bo(cntW(b, 100))}, ${Bo(cntW(e, 1000))}.`), D: R([['o', a * 100], ['g', b * 10], ['o', e]], { lab: nm + ' =', val: pt.join(' + ') }) }],
+        eq: x => EQg(nm) + EQo('=') + pt.map(t => EQa(t, x)).join(EQo('+')), tr: [{ d: 1000, W: 1, n: 0, name: nm }] };
+    }
     /* which number is the top, which the bottom */
     function pTopBot(n, d, bot) {
       if (d < 2 || d > 20 || n > d) return null; const f = T(n, d), w = bot ? 'denominator' : 'numerator', R = o => ({ rows: [row(d, 1, [['o', n]], Object.assign({ lab: f }, o || {}))] });
@@ -781,9 +791,10 @@
     }
     const TURN = /\b(turn|turns|turned|o.clock|half past|quarter past|quarter to|clock|minute hand|hour hand|what time|the time|symmetr|perimeter|angle|degrees?)\b/i;
     const bigNm = 'farther|farthest|heavier|heaviest|greatest|largest|biggest|most|greater|larger|bigger|more|longer|longest', smlNm = 'smallest|least|less|smaller|shorter|shortest|fewest|fewer';
+    const DEC10 = d => [1, 10, 100, 1000].includes(d); let gridKey = false;   // the tool draws grids: thousandths can be compared
     /* the plan for a problem, or null. key: the tool; cfg: its set-up (used for a picture problem: "What fraction is shaded?") */
     function plan(Q, cfg, key) {
-      if (!Q || !Q.q) return null; cfg = cfg || {};
+      if (!Q || !Q.q) return null; cfg = cfg || {}; gridKey = ['decimalgrid', 'percentgrid', 'thousandgrid'].includes(key);
       const raw = Q.q.replace(/★+/g, ' ').replace(/_{2,}/g, ' [] ').replace(/([a-z)\]?!])\.(?=\d)/gi, '$1. ').replace(/(\d)\.(?=\d*\.\d)/g, '$1. ').replace(/([÷×] \d+)\.(?=\d+(?: \d+\/\d+)? [÷×] )/g, '$1. ').replace(/\{(\d+)\} (\d+)(?= ?(?:[{;]|$))/g, '{$1/$2}').replace(/\s+/g, ' ').trim();
       if (TURN.test(raw) || Q.pic.join('|').includes('10|11|12') && /1\|2\|3\|4\|5\|6\|7/.test(Q.pic.join('|')) || (/\b[NESW]\b\|/.test(Q.pic.join('|')) && Q.pic.includes('N'))) return null;
       if (/\bround(s|ed|ing)?\b|dotted line|squares? cover|centimeter|to the nearest|area model|\bbase.ten\b/i.test(raw)) return null;
@@ -797,7 +808,14 @@
         if (p.kind === 'shade' && /how (many|much)|this bar has|same amount/i.test(raw)) return true;
         if (p.kind === 'find-shape' && /not shaded|arrow|\bsays\b|odd one|paint|equal to|how many|same amount|\bline\b/i.test(raw)) return true;
         if (p.kind === 'cut' && /how many|different shapes|\bor\b/i.test(raw) && p.src === 'cut') return true;
-        if (p.kind === 'most' && /\ball\b.*\bthan\b/i.test(raw)) return true;
+        if (p.kind === 'most' && /\ball\b.*\bthan\b|\bthen\b|how far|orders? the/i.test(raw)) return true;
+        if (/^cmp2?$/.test(p.src) && (/missing denominator|\btimes\b|\bthen \w+ \w+s\b.*\bmore\b|more than 1 whole|shade \d+%/i.test(raw) || (p.tr && p.tr.length === 2 && p.tr[0].d === p.tr[1].d && p.tr[0].n === p.tr[1].n))) return true;
+        if (p.kind === 'equiv' && (/missing mixed|in all|altogether/i.test(raw) || (/[<>]/.test(raw) && /[<>]/.test(Q.A || '')))) return true;
+        if (p.kind === 'parts' && /convert|count the marks/i.test(raw)) return true;
+        if (p.kind === 'find-whole' && /\buses?\b/i.test(raw)) return true;
+        if (p.kind === 'make-whole' && /in the full|\d ml\b/i.test(raw)) return true;
+        if (p.kind === 'sub-whole' && /\beach of\b/i.test(raw)) return true;
+        if (/\bthe rest (are|come|is)\b|shared equally by|then \w+ adds\b/i.test(raw)) { const V = values(units((Q.A || '').replace(/\([^)]*\)/g, ' '))); if (/%|percent/i.test(raw) || (V.length && !near(V[V.length - 1], p.ans))) return true; }
         if (p.kind === 'each-part' && /percent|decimal|%/i.test(raw)) return true;
         if (p.kind === 'name' && p.src === 'pic' && /\b(left|remains?|not shaded)\b/i.test(raw)) return true;
         if (p.kind === 'multiply' && /split each/i.test(raw)) return true;
@@ -827,7 +845,7 @@
       const AF = AI.filter(x => !x.int), picFr = () => { const a = AF[0]; if (a) return a; if (/\b1 whole\b/.test(A) && cden && csh === cden) return item(T(csh, cden), cden, csh); if (!A.trim() || !AI.length) { const b = bx.length === 2 && /\[\d+\]\/\[\d+\]/.test(q) ? item(T(+bx[0], +bx[1]), +bx[1], +bx[0]) : null; if (b) return b; const t = I.find(x => x.box != null && !x.int); if (t) return t; if (cden && csh >= 0) return item(T(csh, cden), cden, csh); } return null; };
       const mg0 = /\b(greater|greatest|less|least|smaller|smallest|bigger|biggest|larger|largest|longer|longest|more than|who is right)\b/i.test(q);
       const isDec = ['decimalgrid', 'percentgrid', 'thousandgrid'].includes(key), cmpCue = /write (?:<|>|=|one of)|[<>],? ?(?:or|and) ?[=<>]|\bcompare/i.test(q);
-      const pairUp = L => { const o = []; for (let i = 0; i + 1 < L.length && o.length < 3; i += 2) o.push([same1(L[i], L[i + 1]), same1(L[i + 1], L[i])]); return o; };
+      const pairUp = L => { const o = []; for (let i = 0; i + 1 < L.length && o.length < 2; i += 2) o.push([same1(L[i], L[i + 1]), same1(L[i + 1], L[i])]); return o; };
       const cmpWhy = isDec ? { dec: true, why: (a, b) => { if (a.d === b.d || near(a.v, b.v)) return near(a.v, b.v) ? 'The same amount is shaded.' : `${a.c} ${U(a.d, a.c)} and ${b.c} ${U(b.d, b.c)}: compare the shaded amounts.`; const D = Math.max(a.d, b.d); return `${a.t} is ${cntW(a.c * D / a.d, D)}. ${b.t} is ${cntW(b.c * D / b.d, D)}.`; } } : {};
       const cmp = (L, o) => { const P2 = pairUp(L); return P2.length ? pCmp(P2, Object.assign({ dec: L.some(x => x.dec) }, cmpWhy, o || {})) || pCmp(P2.slice(0, 1), Object.assign({ dec: L.some(x => x.dec) }, cmpWhy, o || {})) : null; };
       const RQ = runs(q), RP = runs(pt).concat(pt2 !== pt ? runs(pt2) : []), RR = RQ.concat(RP);
@@ -840,6 +858,7 @@
       if (/\border\b/i.test(q) && !/order of/i.test(q)) {
         const up = /(smallest|least|shortest|lowest)( number)? (first|to)|ascending|from (the )?(smallest|least)|smallest\s*→/i.test(q + ' ' + pt) ? true : /(greatest|largest|biggest|longest)( number)? (first|to)|descending|from (the )?(greatest|largest)|greatest\s*→/i.test(q + ' ' + pt) ? false : null;
         let L = (chI.filter(Boolean).length > 2 ? chI.filter(Boolean) : Iq.length > 2 ? Iq : Ip.length > 2 ? Ip : I.length > 2 && I.every(x => x.box != null) ? I : []); const u = []; L.forEach(x => { if (!u.some(y => y.t === x.t)) u.push(x); }); L = u.slice(0, 6);
+        if (/:/.test(A)) { const Z = tokens(A.split(':').pop()).filter(x => x.k === 'n').map(itemOf).filter(Boolean); if (Z.length > 2 && Z.every(z => !z.int)) L = Z.slice().sort((a, b) => a.d - b.d || a.c - b.c); }
         if (L.length < 3 && AF.length > 2) L = [...new Map(AF.map(x => [x.v.toFixed(6), x])).values()].reverse().slice(0, 6).reverse();
         if (L.some(x => !x.int)) { const D0 = L.find(x => !x.int); L = L.map(x => x.int ? same1(x, D0) : x); if (up != null && (p = add(() => pOrder(L, up), 'order'))) return p; }
         if (L.length) return null;
@@ -847,6 +866,8 @@
       /* 2 compare signs */
       const cr = RR.filter(r => r.op.includes('?'));
       if (cr.length) { const L = []; cr.slice(0, 3).forEach(r => { const S = sides(r); if (S.S.length === 2) { const a = sideItem(S.S[0]), b = sideItem(S.S[1]); if (a && b && !(a.int && b.int)) L.push(a, b); } }); if (L.length && (p = add(() => cmp(L), 'cmp-box'))) return p; }
+      // a story with 2 fractions: the lesson's last number says if they go together or one is taken away
+      { const S2 = Iq.filter(x => !x.int), V = values(units((Q.A || '').replace(/\([^)]*\)/g, ' '))), v = V[V.length - 1]; if (S2.length === 2 && !ch.length && !yn && V.length && /\b(then|in all|altogether|more|left)\b/i.test(q)) { const o = { dec: DEC(S2), mixed: S2.some(x => x.mix) }; if (near(S2[0].v + S2[1].v, v) && (p = add(() => pAdd(S2, o), 'story2'))) return p; if (near(S2[0].v - S2[1].v, v) && !/count on/i.test(q) && (p = add(() => pSub(S2[0], S2[1], o), 'story2'))) return p; } }
       if (cmpCue || mg0) { const cA = t => runs(t).map(sides).find(s => s.S.length === 2 && /[<>]/.test(s.rel[0]) && s.S.every(k => k.n.length === 1)), r = cA(A.split(/\bso\b/)[1] || '') || cA(A); if (r) { const a = itemOf(r.S[0].n[0]), b = itemOf(r.S[1].n[0]), inQ = x => Iq.concat(Ip).find(y => near(y.v, x.v)); if (a && b && inQ(a) && inQ(b) && !(a.int && b.int)) { const L = [inQ(a), inQ(b)], o = Iq.concat(Ip); if (o.indexOf(L[0]) > o.indexOf(L[1])) L.reverse(); if ((p = add(() => { const P = cmp(L); if (P) { P.words = 1; delete P.signs; P.ans = null; } return P; }, 'cmp-A'))) return p; } } }
       if (cmpCue && !/\bsum\b/.test(low)) { for (const L of [chI.filter(Boolean).length ? [] : Iq.filter(x => !x.int), Ip.filter(x => !x.int)]) if (L.length >= 2 && !RQ.some(r => r.op.some(o => /[+×÷]/.test(o)))) { const M = L.length > 3 && near(L[0].v, L[2].v) && near(L[1].v, L[3].v) ? L.slice(0, 2) : L; const eqv = RQ.concat(RP).some(r => r.op.includes('=') && r.n.some(n => n.box != null)); if ((p = add(() => cmp(eqv ? M.slice(0, 2) : M), 'cmp'))) return p; } }
       /* 3 greater / less than a number, the greatest of the choices, true / false claims */
@@ -861,7 +882,7 @@
       if (yn || /\{(true|false)\}/i.test(q)) {
         for (const c of claims.slice(0, 1)) {
           const [a, b] = c.S.S, rel = c.S.rel[0], sum = a.n.length > 1 ? a : b.n.length > 1 ? b : null, one = sum === a ? b : a;
-          if (!sum) { const x = itemOf(a.n[0]), y = itemOf(b.n[0]); if (!x || !y || (x.int && y.int)) continue; const real = near(x.v, y.v) ? '=' : x.v < y.v ? '<' : '>', tr = real === rel; if ((p = add(() => { const P = cmp([x, y], { tail: () => `${x.t} ${rel} ${y.t} is ${An(tr ? 'true' : 'false')}.` }); if (P) { P.yn = tr; delete P.signs; P.kind = 'claim'; } return P; }, 'claim'))) return p; }
+          if (!sum) { const x = itemOf(a.n[0]), y = itemOf(b.n[0]); if (!x || !y || (x.int && y.int)) continue; const real = near(x.v, y.v) ? '=' : x.v < y.v ? '<' : '>', tr = real === rel; if ((p = add(() => { const P = cmp([x, y], { tail: () => tr ? `This is ${An('true')}.` : `${x.t} ${rel} ${y.t} is ${An('false')}.` }); if (P) { P.yn = tr; delete P.signs; P.kind = 'claim'; } return P; }, 'claim'))) return p; }
           else if (one.n.length === 1) { const y = itemOf(one.n[0]); if (y && (p = add(() => { const P = calc(sum); if (!P || Array.isArray(P.ans)) return null; const v = P.ans, real = near(v, y.v) ? '=' : v < y.v ? '<' : '>', tr = sum === a ? real === rel : (real === '=' ? '=' : real === '<' ? '>' : '<') === rel; P.yn = tr; P.claim = tr; const S = P.st[P.st.length - 1]; S.say = S.say.replace('<span class="dm-whyl">', ` The number sentence is ${An(tr ? 'true' : 'false')}.<span class="dm-whyl">`); return P; }, 'claim-sum'))) return p; }
         }
         const F2 = Iq.filter(x => !x.int); if (F2.length === 2 && /equivalent|equal to|same (amount|as|length|size)|same\b/i.test(q) && !RQ.some(r => r.op.some(o => /[+×÷-]/.test(o)))) { const e = near(F2[0].v, F2[1].v); if ((p = add(() => { const P = cmp(F2, { tail: () => `They are ${An(e ? 'equal' : 'not equal')}.` }); if (P) { P.yn = e; delete P.signs; } return P; }, 'same?'))) return p; }
@@ -988,7 +1009,7 @@
       /* 6 a story: the sum that gives the lesson's own answer */
       const Fp = Ip.filter(x => !x.int), F0 = F.length ? F : Fp.length < 5 ? Fp : [];
       if (F0.length && (AF.length || bx.length) && !ch.length) {
-        const X = F0.slice(0, 4), dec = DEC(X), mixed = X.some(x => x.mix), o = { dec, mixed, on: /\bcount on\b/i.test(raw) }, C = [], sumOf = L => { const D = L.reduce((a, x) => lcm(a, x.d), 1); return item(L.map(x => x.t).join(' + '), D, L.reduce((a, x) => a + x.c * D / x.d, 0), { dec, mix: false }); };
+        const X = F0.slice(0, 4), dec = DEC(X), mixed = X.some(x => x.mix), o = { dec, mixed, on: /\bcount on\b/i.test(raw) }, C = [], sumOf = L => { const D = L.reduce((a, x) => lcm(a, x.d), 1); return Object.assign(item(L.map(x => x.t).join(' + '), D, L.reduce((a, x) => a + x.c * D / x.d, 0), { dec, mix: false }), L.length > 1 ? { L: L.map(x => x.t) } : {}); };
         const less = /\b(left|remains?|remaining|than|difference|gives?|gave|eats?|ate|uses?|used|cuts?|spills?|takes?|pours?|loses?|further|rest|still|other part|subtract|take away|count back|away|how (?:many|much) more)\b/i.test(q), more = /\b(total|altogether|in all|sum|add|adds|then|and|count on|start|how far|how long|how much|part-whole|join|both|together)\b/i.test(q) || RP.some(r => r.op.includes('+')), times = /\b(each|every|times|per|needs?|altogether|for 1|packs?|groups?|same)\b/i.test(q) || RP.some(r => r.op.includes('×'));
         if (X.length >= 2) { const s = () => pAdd(X, o), t = () => X.length > 2 ? pSub(X[0], sumOf(X.slice(1)), o) : X[0].v >= X[1].v ? pSub(X[0], X[1], o) : pSub(X[1], X[0], o); C.push(...(less ? (more ? [t, s] : [t]) : more ? [s] : [])); if (less) C.push(() => pMiss(sumOf(X), item('1', 1, 1), o)); }
         if (X.length < 3) N.filter(x => x.c > 1 && x.c <= 12).slice(0, 2).forEach(n => { C.push(...(less ? [() => pSub(n, X[0], o)] : []), ...(more && X.length === 1 ? [() => pAdd([X[0], n], o)] : []), () => (dec || !times ? null : pMul(X[0], n.c, { first: 'n', mixed })), () => (dec || X[0].mix || !/share|equal|each|split|divid/i.test(q) ? null : pDivF(X[0], n.c)), () => (dec || !/each|how many/i.test(q) ? null : pDivW(n.c, X[0]))); });
@@ -1026,6 +1047,24 @@
         if (/part-?whole model/i.test(q) && Ip.length >= 2 && AI.length === 1 && AI[0].dec && near(Ip[0].v + Ip[1].v, AI[0].v) && (p = add(() => pAdd([Ip[0], Ip[1]], { dec: true }), 'pw-add'))) return p;
         if (yn) { const c = RR.map(sides).find(k => k.S.length > 2 && k.rel.every(x => x === '=') && k.S.every(z => z.n.length === 1 && full(z))), a = c && itemOf(c.S[0].n[0]), b = c && itemOf(c.S[c.S.length - 1].n[0]); if (a && b && c.S.every(z => near(z.n[0].v, a.v)) && (p = add(() => { const P = cmp([a, b], { tail: () => `This is ${An('true')}.` }); if (P) { P.yn = true; P.kind = 'claim'; delete P.signs; } return P; }, 'claim-chain'))) return p; }
       }
+      /* 8 last: plain forms the rules above leave */
+      { const m = raw.match(/^partition\D*(?:(\d{3})\/1000|0\.(\d{3}))\b/i); if (gridKey && m && !/ways/i.test(raw) && (p = add(() => { const P = pSplit3(+(m[1] || m[2]), !!m[1]); if (P) P.ans = null; return P; }, 'split3'))) return p; }
+      { const AT = (Q.A || '').replace(/\([^)]*\)/g, ' '), frs = t => tokens(units(t)).filter(x => x.k === 'n').map(itemOf).filter(Boolean), cl2 = AT.split(/\bso\b/).pop(); let m;
+        // "10/15 < 12/15, so 2/3 < 4/5"
+        if (/[<>]/.test(q) && (m = cl2.match(/([\d\/ .]+?) *([<>=]) *([\d\/ .]+)/))) { const a = frs(m[1]).pop(), b = frs(m[3])[0]; if (a && b && !(a.int && b.int) && (near(a.v, b.v) ? '=' : a.v < b.v ? '<' : '>') === m[2] && (p = add(() => cmp([a, b]), 'end-cmp'))) return p; }
+        // "same amount?" with 2 fractions in the question
+        if (/same amount/i.test(q) && Iq.length === 2 && Iq.every(x => !x.int) && (p = add(() => { const P = cmp(Iq); if (P) P.ans = null; return P; }, 'end-same'))) return p;
+        // "Circle the fraction equal to 1/2 : 2/4 , 1/3 , 3/4"
+        if ((m = q.match(/equal to (\d+\/\d+) *: *(.+)$/i)) && (p = add(() => { const P = pPick(frs(m[1])[0], frs(m[2]), '='); if (P) P.ans = null; return P; }, 'end-pick'))) return p;
+        if ((m = raw.match(/^1 (?:one|whole) = \[?(\d+)?\]? (tenths|hundredths)/i)) && (p = add(() => pWhole(WD[m[2].toLowerCase()]), 'end-whole'))) return p;
+        if ((m = raw.match(/count the (thirds|fourths|quarters|fifths|sixths|eighths|tenths)\b.* in 1 whole/i)) && (p = add(() => pWhole(WD[m[1].toLowerCase()]), 'end-whole'))) return p;
+        if ((m = raw.match(/^(\d+)0 hundredths = \[?\d*\]? tenths?/i)) && (p = add(() => { const P = pEquiv([{ c: +m[1] * 10, d: 100, C: +m[1], D: 10 }]); if (P) P.ans = null; return P; }, 'end-eq'))) return p;
+        if ((m = raw.match(/from 0 to 1 has (\d+) equal (?:intervals|parts)\. what is each/i)) && (p = add(() => pEach(+m[1]), 'end-each'))) return p;
+        if ((m = raw.match(/^(\d+) (\d+)\/(\d+) = \[\] \+ \[\]$/)) && (p = add(() => { const P = pMixParts(+m[1], +m[2], +m[3]); if (P) P.ans = null; return P; }, 'end-mix'))) return p;
+        // "Write the answer 2 ways": 7/2 = 3 1/2; "How many fifths are there?": 4 3/5 = 23/5
+        if (/answer 2 ways/i.test(q) && (m = AT.trim().match(/^(\d+)\/(\d+) = (\d+) (\d+)\/\2$/)) && +m[3] * +m[2] + +m[4] === +m[1] && (p = add(() => pToMixed(+m[1], +m[2]), 'end-2ways'))) return p;
+        if (/how many \w+ are there/i.test(q) && (m = AT.match(/(\d+) (\d+)\/(\d+) = (\d+)\/\3/)) && +m[1] * +m[3] + +m[2] === +m[4] && (p = add(() => pToImproper(+m[1], +m[2], +m[3]), 'end-imp'))) return p;
+      }
       return null;
     }
     // a picture of more than 1 whole: the parts, then the wholes
@@ -1046,7 +1085,6 @@
       if (p) LAY(p.st, p.line); memo = { el, sig, p, Q }; return p;
     }
     const dfl = ctx => (keyOf(ctx.loaded, ctx.key) === 'fractioncircles' ? 'circle' : 'bar');
-    const DEC10 = d => [1, 10, 100, 1000].includes(d);
     // how a tool draws a picture: a line, a tenths / hundredths grid, or the shape picked
     function repOf(ctx, D) {
       const key = ctx.def.key, c = src(ctx.loaded), max = Math.max(...D.rows.map(r => r.d));

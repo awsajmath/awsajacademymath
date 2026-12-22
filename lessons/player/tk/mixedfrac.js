@@ -576,7 +576,9 @@
     },
     // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
     fromProb(cfg) {
-      const X = TK.FracShow; if (!X || cfg.k !== 'fractioncircles') return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractioncircles'), t = p && p.tr && p.tr[0]; if (!t || t.q || t.d > 12) return null;
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), mf = cfg.k !== 'fractioncircles', p = X.now(cfg, X.keyOf(cfg, 'mixedfrac')), t = p && p.tr && p.tr[0]; if (!t || t.q || t.d > 12) return null;
+      if (p.kind === 'shade') { const c = Object.assign({}, c0, { den: t.d, num: 0, _c0: c0 }); delete c.whole; delete c.shaded; return c; }   // the children shade it
+      if (mf) return null;
       const n = num(c0.shaded != null ? c0.shaded : c0.num), d = num(c0.den) || 4, v = n / d, g = X.says(p);
       if (p.kind === 'name' || (d === t.d && n === t.n) || (Number.isFinite(v) && !X.tells(p, v) && g.some(x => X.near(x, v)))) return null;
       const c = Object.assign({}, c0, { den: t.d, num: t.n || 0, _c0: c0 }); delete c.shaded; delete c.whole; return c;

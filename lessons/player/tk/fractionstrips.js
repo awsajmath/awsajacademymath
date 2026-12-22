@@ -126,7 +126,7 @@
       // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, the fraction bar's rule, Tim
       // 8 Dec): one strip per fraction, the same whole, lined up at the left, each shaded to its fraction (3/7 and 6/7 get
       // a strip each). A set-up's own compare list comes first, else the problem's own fractions
-      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') ? def.allFracs() : null;
+      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') && !/^(missing|make-whole|took|shade)$/.test(((TK.FracShow && TK.FracShow.now(cfg, 'fractionstrips')) || {}).kind) ? def.allFracs() : null;
       if (all && all.fr.length >= 2) {
         const used = new Set();
         s.cmp = all.cmp ? [] : null;
@@ -163,6 +163,7 @@
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionstrips'); if (!p || !p.tr || !p.tr.length) return null;
       const s = def.init(c0), G = p.tr.filter(t => !t.q), dens = s.rows.map(r => r.d), told = s.rows.some(r => shN(r) && X.tells(p, shN(r) / r.d));
+      if (p.kind === 'shade') return s.rows.some(r => shN(r)) || !s.rows.some(r => r.d === G[0].d) ? { k: c0.k, dens: [1, G[0].d], shade: {}, _c0: c0 } : null;   // the children shade it
       const has = G.every(t => s.rows.some(r => r.d === t.d && (!t.n || !shN(r) || shN(r) === t.n)));
       if (has && !told) return null;
       const c = Object.assign({}, c0, { _c0: c0 }), ds = G.map(t => t.d), uni = ds.filter((d, i) => ds.indexOf(d) === i);

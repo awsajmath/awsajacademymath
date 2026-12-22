@@ -105,6 +105,7 @@
     fracShape: ctx => toKit(ctx.s.sh) || 'bar',
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'partition'), t = p && p.tr && p.tr[0]; if (!t || t.d < 2 || t.d > MAXN || c0.unequal) return null;
+      if (p.kind === 'shade') return +c0.shade ? Object.assign({}, c0, { parts: t.d, shade: 0, _c0: c0 }) : null;   // the children shade it
       return t.d === int(c0.parts, 2) ? null : Object.assign({}, c0, { parts: t.d, shade: t.n && t.n <= t.d ? t.n : 0, _c0: c0 });
     },
     fix(ctx) { const s = ctx.s; s.P.forEach(p => { const k = this.nParts(s, p); if (typeof p.on !== 'string' || p.on.length !== k) p.on = '0'.repeat(k); }); },

@@ -156,9 +156,9 @@
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionlines'); if (!p || !p.tr) return null;
       const s = def.init(c0), G = p.tr.filter(t => t.d <= 24), dens = s.dens.slice(), miss = G.map(t => t.d).filter((d, i, a) => !dens.includes(d) && a.indexOf(d) === i); let hit = false;
-      const to = Math.min(3, Math.max(s.to, ...G.map(t => t.W || 1))), marks = (Array.isArray(c0.marks) ? c0.marks : c0.marks != null ? [c0.marks] : []).map(m => { const f = fracOf(m); if (f && f[1] && !(m && typeof m === 'object') && X.tells(p, f[0] / f[1])) { hit = true; return { at: f[0] + '/' + f[1], show: '?' }; } return m; });
+      const to = Math.min(3, Math.max(s.to, ...G.map(t => t.W || 1))), marks = (Array.isArray(c0.marks) ? c0.marks : c0.marks != null ? [c0.marks] : []).map(m => { const f = fracOf(m); if (f && f[1] && !(m && typeof m === 'object' && m.show != null) && X.tells(p, f[0] / f[1])) { hit = true; return { at: f[0] + '/' + f[1], show: '?' }; } return m; });
       if (!miss.length && !hit && to === s.to) return null;
-      const L = miss.length ? miss.concat(dens).slice(0, Math.max(miss.length, dens.length)).slice(0, 5).sort((a, b) => a - b) : dens;
+      const L = miss.length ? miss.concat(dens).slice(0, Math.max(G.map(t => t.d).filter((d, i, a) => a.indexOf(d) === i).length, dens.length)).slice(0, 5).sort((a, b) => a - b) : dens;
       return Object.assign({}, c0, { dens: L, to, marks, _c0: c0 });
     },
     fromFJ: J => J.d <= 24 ? { dens: [J.d], to: Math.max(1, Math.ceil(Math.max(J.total, J.n[0]) / J.d)), marks: [{ at: J.total + '/' + J.d, show: '?' }] } : null,
