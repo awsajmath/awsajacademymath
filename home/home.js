@@ -583,7 +583,7 @@
   var lastGo = null;   // the page's navigation, for code outside Home's tree (AwsajHome.go)
   function ClassCard(props) {
     var c = useClass(); lastGo = props.onGo;
-    var pd = React.useState(pending), p = pd[0], setP = pd[1];
+    var pd = React.useState(pending), p = pd[0], setP = pd[1], view = useHomeView();
     React.useEffect(function () { var f = function () { setP(pending); }; window.addEventListener("awsaj-setup-link", f); return function () { window.removeEventListener("awsaj-setup-link", f); }; }, []);
     var banner = p ? h("div", { className: "hm-banner", "data-setup-link": p.done ? "used" : "ask" }, Ic("info", 20),
       p.done ? h("span", null, h("b", null, "Setup restored from your link: "), gradeOf(p.c.grade).name + " · " + p.c.pace + " pacing.")
@@ -594,7 +594,30 @@
     // wave 2 (20 Dec): Your path + Current groups (or Today) on top, then both pathway panels (id maLessons) and the footer.
     // index.html's own lesson navigation steps aside (MaLessonNav reads AwsajHome.ownsLessons) and its poster below is hidden
     // by home.css (.hm2 ~ section); the poster's links live on in the panels and the footer
-    return h(React.Fragment, null, h(HomeTop, { c: c, banner: banner, onGo: props.onGo }), h(Panels, { onGo: props.onGo }), h(Foot, { onGo: props.onGo }));
+    // 22 Dec (Tim, mockup B): the pathway tiles are always on the first screen, under a glowing "Your groups today" row; the full
+    // group cards are one tap away ("groups" view, HV below)
+    return h(React.Fragment, null, h(HomeTop, { c: c, banner: banner, onGo: props.onGo, view: view }), view === "groups" ? null : h(Panels, { onGo: props.onGo }), h(Foot, { onGo: props.onGo }));
+  }
+
+  // ---------- Home's two views: "" = the groups row + both pathways (always first), "groups" = what each group needs today.
+  // The browser's Back closes "groups"; coming Back from a lesson opened there returns there (sessionStorage), a new visit never does.
+  var HVK = "awsajHomeView", HVE = "awsaj-home-view", hv = "";
+  try { if (window.AwsajBackNav && sessionStorage.getItem(HVK) === "groups") hv = "groups"; else sessionStorage.removeItem(HVK); } catch (e) { }
+  function setHomeView(v) {
+    if (hv === v) return; hv = v;
+    try { if (v) sessionStorage.setItem(HVK, v); else sessionStorage.removeItem(HVK); } catch (e) { }
+    window.dispatchEvent(new Event(HVE));
+  }
+  // a groups entry left behind (Home pressed, or a reload) is wiped first, so Back always lands on the tiles
+  function openGroupsView() { try { if (history.state && history.state.awsajHome) history.replaceState(null, ""); history.pushState({ awsajHome: "groups" }, ""); } catch (e) { } setHomeView("groups"); window.scrollTo(0, 0); }
+  function closeGroupsView() { if (history.state && history.state.awsajHome === "groups") history.back(); else setHomeView(""); window.scrollTo(0, 0); }
+  window.addEventListener("popstate", function (e) { setHomeView(e.state && e.state.awsajHome === "groups" ? "groups" : ""); });
+  window.addEventListener("awsaj-pathway", function () { setHomeView(""); });   // the top bar's pathway switch shows that panel
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-nav=home]")) setHomeView(""); }, true);
+  function useHomeView() {
+    var s = React.useState(hv);
+    React.useEffect(function () { var f = function () { s[1](hv); }; window.addEventListener(HVE, f); f(); return function () { window.removeEventListener(HVE, f); }; }, []);
+    return s[0];
   }
 
   // (the old "Welcome! Sign up in 10 seconds" card, QuickStart, gave way to step 1 of Your path: BigPath below, wave 2)
@@ -1353,37 +1376,18 @@
     return [function (k) { s[1](k); }, s[0] >= 0 ? h(StepHelp, { k: s[0], onGo: onGo, onClose: function () { s[1](-1); } }) : null];
   }
 
-  // the big strip: new teacher (step 1 holds the name and grade boxes) or a unit just ended (step 1 = "Check my groups")
+  // the big strip: opened from the slim line, or a unit just ended (step 1 = "Check my groups")
   function BigPath(props) {
     var mode = props.mode, cur = props.cur, help = useHelp(props.onGo);
-    var ns = React.useState(""), gs = React.useState([]);
-    var toggle = function (id) { gs[1](gs[0].indexOf(id) >= 0 ? gs[0].filter(function (x) { return x !== id; }) : gs[0].concat(id)); };
-    var start = function (e) {
-      if (e) e.preventDefault(); if (!gs[0].length) return;
-      var list = GRADE_IDS.filter(function (id) { return gs[0].indexOf(id) >= 0; });
-      saveWho(ns[0], list); openSetup2(1);
-    };
-    var title = mode === "new" ? h(React.Fragment, null, h("b", null, "Set up my class"), " in 4 short steps. Start with step 1.")
-      : mode === "ended" ? h(React.Fragment, null, h("b", null, "New unit. "), props.endTxt || "A unit is finished.", " Steps 1 to 4 come back.")
+    var title = mode === "ended" ? h(React.Fragment, null, h("b", null, "New unit. "), props.endTxt || "A unit is finished.", " Steps 1 to 4 come back.")
       : h(React.Fragment, null, "Step " + (cur + 1) + " of 6. ", h("button", { type: "button", className: "hm2-lk", onClick: props.onFold }, "Fold the steps \u25b4"));
     return h("div", { className: "hm2-path big", "data-hm2-path": mode },
       h("div", { className: "hm2-pk" }, h("span", { className: "mono" }, "Your path" + (mode === "ended" ? " \u00b7 new unit" : "")), h("span", { className: "hm2-pt" }, title),
-        mode === "new" ? h("button", { type: "button", className: "hm-link-btn hm2-ms", "data-act": "setup", onClick: openSetup }, "More settings") : null,
         h("button", { type: "button", className: "aw-how awg-gb", "data-act": "guides", title: "Guides: groups, units and when to give assessments, step by step", onClick: function (e) { if (window.AwsajGuides) window.AwsajGuides.open("groups", 0, e.currentTarget); else location.href = "guides.html"; } }, "Guides"),
         h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works")),
       h("ol", { className: "hm2-steps" }, STEPS.map(function (n, k) {
         var st = k < cur ? "done" : k === cur ? "now" : "";
         var name = k === 0 && mode === "ended" ? "Check my groups" : n;
-        if (k === 0 && mode === "new") return h("li", { key: k, className: "hm2-step now form" },
-          h("form", { "data-act": "signup", onSubmit: start },
-            h("div", { className: "hm2-who" }, h("span", { className: "hm2-sn" }, h("i", null, 1), h("b", null, "Who you are")),
-              h("input", { type: "text", className: "hm-name", "data-signup-name": 1, value: ns[0], maxLength: 40, placeholder: "Your name, e.g. Ms Sara", "aria-label": "Your name", onChange: function (e) { ns[1](e.target.value); } })),
-            h("div", { className: "hm2-who" },
-              h("div", { className: "hm-grades", role: "group", "aria-label": "Grades I teach" }, GRADE_IDS.map(function (id) {
-                var g = gradeOf(id);
-                return h("button", { key: id, type: "button", "data-signup-grade": id, "aria-pressed": gs[0].indexOf(id) >= 0, "aria-label": g.name, title: g.name, onClick: function () { toggle(id); }, style: { background: g.color, color: g.tone } }, short(id));
-              })),
-              h("button", { type: "submit", className: "hm2-gold", "data-act": "setup2", disabled: !gs[0].length }, gs[0].length ? "Next ›" : "Tap a grade"))));
         if (k === 2 && st === "done" && props.later) st = "todo";   // R04: "I will give it later" is not done
         return h("li", { key: k, className: "hm2-step " + st, "data-aw-todo": st === "todo" ? 1 : null },
           h("button", { type: "button", "data-hm2-step": k + 1, onClick: function () { help[0](k); }, title: "What step " + (k + 1) + " is about" },
@@ -1392,7 +1396,7 @@
             k === 0 && mode === "ended" && props.who ? h("small", null, props.who) : null),
           k === 0 && mode === "ended" ? h("button", { type: "button", className: "hm2-black", "data-act": "checknow", onClick: function () { openSetup2(0, "check"); } }, "Check now") : null);
       })),
-      mode === "new" ? null : h("p", { className: "hm2-loop" }, "\u21bb At each new domain the path goes back to step 2: where we are, the strand assessment, check the groups."),
+      h("p", { className: "hm2-loop" }, "\u21bb At each new domain the path goes back to step 2: where we are, the strand assessment, check the groups."),
       help[1]);
   }
   // the slim line while teaching (mockup 01 moment 2): the step and how far the unit is; "Show steps" opens the strip
@@ -1460,7 +1464,7 @@
     var Is = props.Is, c = props.c, hr = new Date().getHours(), more = props.total - Is.length;
     return h("div", { id: "hm2Groups", className: "hm2-groups" },
       h("div", { className: "hm2-gh" }, h("div", null, h("p", { className: "hm-k" }, (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + (props.name ? ", " + props.name : "")),
-        h("h2", { className: "serif" }, "Current groups")),
+        h("h2", { className: "serif" }, props.cls ? "Your class today" : "Your groups today")),
         h("div", { className: "hm2-gacts" }, h("button", { type: "button", className: "hm-link-btn", "data-act": "mygroups", onClick: function () { openSetup2(3); } }, props.cls ? "Make groups" : "Change my groups"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "More settings"))),
       props.cls ? h("div", { className: "hm2-areas n2", "data-hm2-noclass": 1 }, h(GroupArea, { I: props.cls, D: props.D, onGo: props.onGo, cls: true }),
@@ -1470,11 +1474,55 @@
       more > 0 ? h("p", { className: "hm2-more" }, plural(more, "more group") + " in ", h("button", { type: "button", className: "hm-link-btn", onClick: function () { props.onGo({ p: "track" }); } }, "My Teaching")) : null);
   }
 
+  // ---------- the glowing row on top of Home (Tim 22 Dec, mockup B): each group's lesson today in one line. "Lesson" opens a
+  // pop-up with that lesson's full standard row (Taught | Skip for a group) and a link to its place in the Lessons list; the
+  // group's name and "Open all groups" open the full group cards.
+  function StartRow(props) {   // no groups and no class yet
+    return h("div", { id: "hm2Row", className: "hm2-row start", "data-hm2-start": 1 },
+      h("div", null, h("b", null, "Set up my groups"), h("span", null, "4 short steps: your name, the week, the strand assessment, your groups")),
+      h("button", { type: "button", className: "hm2-lk", "data-act": "setup", title: "All the settings for my class on one panel", onClick: openSetup }, "More settings"),
+      h("button", { type: "button", className: "hm2-black big", "data-act": "setup2", onClick: function () { openSetup2(props.step); } }, props.step ? "Continue the set-up \u203a" : "Start \u203a"));
+  }
+  // the lesson in the Lessons list: its grade page row, or its step on the strand page
+  function goLesson(I, q, onGo) {
+    if (I.v.iv) { location.href = "lessons/intervention/" + (q.x.strand || I.g.strand) + "/" + (q.x.L && q.x.L.step ? "#step-" + encodeURIComponent(q.x.L.step) : ""); return; }
+    maOpenGrade(onGo, I.g.grade);
+    var n = 0, iv = setInterval(function () { var a = document.querySelector('#maLessonList [data-open-lesson="' + q.x.path + '"]'), e = a && a.closest("[data-lesson-row]");
+      if (e) { clearInterval(iv); e.scrollIntoView({ block: "center", behavior: "instant" }); e.classList.add("sp-flash"); setTimeout(function () { e.classList.remove("sp-flash"); }, 2400); } else if (++n > 60) clearInterval(iv); }, 100);
+  }
+  function LessonPop(props) {
+    var I = props.I, q = props.q, g = I.g, t = TT(), cls = props.cls, Row = !cls && t.Row;
+    var line = [cls ? "Your class" : g.name, niceD(I.qday), window.AwsajWhen && t.placeOf ? AwsajWhen.lessonLine(t.placeOf(I.v, q, I.qday), { noWeek: true, cap: true, inDomain: !I.v.iv }) : ""].filter(Boolean).join(" \u00b7 ");
+    var fresh = !cls && mtGet().groups.find(function (x) { return x.id === g.id; }) || g;   // Taught | Skip shows its new state
+    return h(MaGlancePop, { at: props.at, cls: "hm2-lpop", kicker: line, title: q.x.title, onClose: props.onClose },
+      Row ? h(Row, { q: { x: q.x, key: q.key }, g: fresh }) : h(MaLessonRow, { gid: g.grade, st: (q.x.L && q.x.L.st) || { n: q.x.title, g: g.grade }, cl: t.clOf(q.x) }),
+      h("button", { type: "button", className: "hm2-lk", "data-hm2-golesson": q.key, onClick: function () { props.onClose(); goLesson(I, q, props.onGo); } }, "See it in the Lessons list \u203a"));
+  }
+  function GroupsRow(props) {
+    var cls = props.cls, Is = cls ? [cls] : props.Is, td = tday(), more = props.total - Is.length, ps = React.useState(null), pop = ps[0];
+    var days = Is.map(function (I) { return I.qday; }).filter(Boolean).sort(), today = days.indexOf(td) >= 0, day = today ? td : days[0] || td;
+    var close = function (back) { ps[1](null); if (back && pop && pop.at) pop.at.focus({ preventScroll: true }); };
+    return h("div", { id: "hm2Row", className: "hm2-row", "data-hm2-row": cls ? "class" : "groups" },
+      h("div", { className: "hm2-rh" }, h("b", null, (cls ? "Your class" : "Your groups") + (today || !days.length ? " today" : " next")),
+        h("span", null, niceD(day) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(day) : "")),
+        h("button", { type: "button", className: "hm2-lk", "data-act": "opengroups", title: "Each group\u2019s full card: today\u2019s lesson, the next assessment and Your path", onClick: openGroupsView }, cls ? "Open my class \u203a" : "Open all groups" + (more > 0 ? " (" + props.total + ")" : "") + " \u203a")),
+      h("div", { className: "hm2-rcs n" + Is.length }, Is.map(function (I) {
+        var g = I.g, q = I.q, x = I.A.up, due = x && x.date <= td, sub = cls ? gradeOf(g.grade).name : I.v.iv ? "Intervention" : gradeOf(g.grade).name;
+        var note = I.ended ? "" : [q && I.qday !== day ? niceD(I.qday) : "", due ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, style: { "--pc": I.col } },
+          h("button", { type: "button", className: "hm2-rn", title: "Open the full card: today's lesson, the next assessment and Your path", onClick: openGroupsView }, h("b", null, cls ? "My class" : g.name), h("small", null, sub)),
+          h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.v.C ? "No lesson left this week" : "Pathway not set yet"), note ? h("small", null, note) : null),
+          I.ended ? h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check")
+            : q ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
+              onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: q }); } }, "Lesson") : null);
+      }), cls ? h("button", { type: "button", className: "hm2-rc hm2-radd", "data-act": "makegroups", onClick: function () { openSetup2(props.step); } }, h("b", null, props.step === 3 ? "+ Make groups" : "Continue the set-up \u203a"), h("small", null, "Up to 3 groups, each with its own lessons")) : null),
+      pop ? h(LessonPop, { at: pop.at, I: pop.I, q: pop.q, cls: !!cls, onGo: props.onGo, onClose: close }) : null);
+  }
+
   // ---------- both pathways at once, in two cream panels with black heading bars (mockup 03 v4, choice 1)
   var lastPw = 0;
   window.addEventListener("awsaj-pathway", function () { lastPw = Date.now(); });
   function Panels(props) {
-    var n = 8;
     // the top bar's Grade level | Intervention switch: on Home it brings that panel into view
     React.useEffect(function () {
       var go = function () { setTimeout(function () { var e = document.getElementById(get("awsaj_pathway", "grade") === "intervention" ? "hm2Iv" : "hm2Grade"); if (e) toTop(e); }, 40); };
@@ -1482,13 +1530,17 @@
       window.addEventListener("awsaj-pathway", go); return function () { window.removeEventListener("awsaj-pathway", go); };
     }, []);
     return h("div", { className: "hm2-lessons", id: "maLessons" },
-      h("h2", { className: "serif hm2-lh" }, "Lessons"),
       h("section", { className: "hm2-panel", id: "hm2Grade", "data-hm2-panel": "grade", "aria-label": "Grade level pathway" },
-        h("div", { className: "hm2-ph" }, h("b", null, "Grade level pathway"), h("span", null, "today's curriculum, grade by grade")),
+        h("div", { className: "hm2-ph" }, h("b", null, "Grade level pathway"), h("span", null, "today's curriculum, grade by grade"),
+          h("span", { className: "hm2-phr" },
+            h("button", { type: "button", "data-act": "guides", title: "Guides: groups, units and when to give assessments, step by step", onClick: function (e) { if (window.AwsajGuides) window.AwsajGuides.open("groups", 0, e.currentTarget); else location.href = "guides.html"; } }, "Guides"),
+            h("button", { type: "button", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works"))),
         h("div", { className: "hm2-pb" }, typeof MaGradeTiles === "function" ? h(MaGradeTiles, { onGo: props.onGo }) : null)),
       h("section", { className: "hm2-panel", id: "hm2Iv", "data-hm2-panel": "intervention", "aria-label": "Intervention pathway" },
-        h("div", { className: "hm2-ph" }, h("b", null, "Intervention pathway"), h("span", null, n + " math strands, for groups that need to go back and build up")),
-        h("div", { className: "hm2-pb" }, typeof MaIntervention === "function" ? h(MaIntervention, null) : null)));   // re-audit 20 Dec (R07): the stray "Pick a grade or a strand" line is gone
+        h("div", { className: "hm2-ph" }, h("b", null, "Intervention pathway"),
+          h("div", { id: "maBanner", className: "hm2-phrule" }, window.AwsajWhen ? AwsajWhen.Rule(h) : null),
+          h("span", { className: "hm2-phr" }, h("a", { href: "lessons/intervention/", "data-act": "allstrands" }, "All strands as a page"))),
+        h("div", { className: "hm2-pb" }, typeof MaIntervention === "function" ? h(MaIntervention, { home: true }) : null)));   // re-audit 20 Dec (R07): the stray "Pick a grade or a strand" line is gone
   }
   // the footer: the old "Across the whole curriculum" tiles live on here as links, with About this site
   function Foot(props) {
@@ -1619,7 +1671,7 @@
               return h("div", { key: sl, className: "hm2-sa", "data-hm2-strand": sl }, h("b", null, strandNm(D, sl)),
                 A && A.block3 ? h("div", { dangerouslySetInnerHTML: { __html: A.block3([["Form A", p.A, p.AKey], ["Form B", p.B, p.BKey]]) } }) : null); }),
             window.AwsajWhen ? AwsajWhen.Rule(h) : null,
-            h("div", { className: "hm2-rule" }, h("b", null, "The rule: "), "stop after the grade where the student gets 0 or 1 right. That grade is the starting place."),
+            h("div", { className: "hm2-phrule" }, h("b", null, "The rule: "), "stop after the grade where the student gets 0 or 1 right. That grade is the starting place."),
             h("div", { className: "hm2-ex", "aria-label": "Example" }, h("span", { className: "mono" }, "Example"),
               [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Stop \u00b7 0 or 1 right", 2], ["3", "Not given", 0], ["4", "", 0], ["5", "", 0]].map(function (x, k) {
                 var g = gradeOf(GRADE_IDS[k + 1]);
@@ -1717,7 +1769,7 @@
     root2.render(h(Setup2, { key: Date.now(), step: step || 0, mode: mode || "", onClose: function (saved) { close(saved); } }));
     function close(saved) {
       root2.render(null); document.documentElement.classList.remove("hm2-lock");
-      if (saved) setTimeout(function () { var e = document.getElementById("hm2Groups"); if (e) toTop(e); }, 120);
+      if (saved) setTimeout(function () { var e = document.getElementById("hm2Row") || document.getElementById("hm2Groups"); if (e) toTop(e); }, 120);
       else { window.scrollTo(0, y); try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } }
     }
   }
@@ -1732,15 +1784,15 @@
     var Is = groups.length && D && t ? groups.map(function (g) { try { return gInfo(g, D, s); } catch (e) { return null; } }).filter(Boolean) : [];
     var name = mt.name || (c ? c.name : "");
     var path;
+    var fresh = !groups.length && !c && !mt.name && !mt.grades.length, ended = false;
     if (!groups.length) {
-      if (!c && !mt.name && !mt.grades.length) path = h(BigPath, { mode: "new", cur: 0, onGo: props.onGo });
-      else { var cur = s.s2 ? (s.a ? 3 : 2) : 1, lat = s.a === "later";
+      if (!fresh) { var cur = s.s2 ? (s.a ? 3 : 2) : 1, lat = s.a === "later";
         path = open ? h(BigPath, { mode: "open", cur: cur, later: lat, onGo: props.onGo, onFold: function () { setOpen(false); } })
           : h(SlimPath, { cur: cur, later: lat, onGo: props.onGo, onOpen: function () { setOpen(true); }, sub: cur === 2 ? "Give it before you make groups." : cur === 3 ? "Then each group shows here." : "The set-up has 4 short steps.", go: "Continue the set-up \u203a" }); }
     } else if (Is.length) {
       var E = Is.filter(function (I) { return I.ended; });
       if (E.length) {
-        var e0 = E[0], Y = yearOf(e0.v.iv ? e0.g.follow : e0.g.grade, D);
+        ended = true; var e0 = E[0], Y = yearOf(e0.v.iv ? e0.g.follow : e0.g.grade, D);
         path = h(BigPath, { mode: "ended", cur: 0, onGo: props.onGo, who: E.map(function (I) { return I.g.name; }).join(", "),
           endTxt: (e0.v.C ? e0.v.C.name + " is finished. " : "") + (Y && Y.next && Y.next !== e0.v.C ? "Next unit: " + Y.next.name + "." : "") });
       } else {
@@ -1762,7 +1814,13 @@
     } catch (e) { CI = null; } }
     var main = groups.length ? (Is.length ? h(CurrentGroups, { Is: Is.slice(0, 3), total: groups.length, D: D, c: c, name: name, onGo: props.onGo }) : h("p", { className: "hm2-fine", style: { padding: "12px 0" } }, "Loading your groups\u2026"))
       : c ? (CI ? h(CurrentGroups, { Is: [], cls: CI, total: 0, D: D, c: c, name: name, onGo: props.onGo }) : h("p", { className: "hm2-fine", style: { padding: "12px 0" } }, D ? "No calendar for this grade yet." : "Loading your class\u2026")) : null;
-    return h("section", { id: "maClass", className: "hm-wrap hm2", "data-class": c ? c.grade : "none", "data-hm2-groups": groups.length }, banner, path, main);
+    var A = { id: "maClass", className: "hm-wrap hm2", "data-class": c ? c.grade : "none", "data-hm2-groups": groups.length };
+    if (props.view === "groups" && !fresh) return h("section", A, banner,
+      h("button", { type: "button", className: "hm2-white hm2-back", "data-act": "homeback", onClick: closeGroupsView }, "\u2039 Back to all grades and strands"),
+      ended ? path : null, main, ended ? null : h("div", { className: "hm2-pathw" }, path));
+    var row = fresh ? h(StartRow, { step: 0 }) : groups.length ? (Is.length ? h(GroupsRow, { Is: Is.slice(0, 3), total: groups.length, D: D, onGo: props.onGo }) : h("div", { className: "hm2-row wait" }, "Loading your groups\u2026"))
+      : CI ? h(GroupsRow, { Is: [], cls: CI, total: 0, D: D, onGo: props.onGo, step: CI.step }) : c && !D ? h("div", { className: "hm2-row wait" }, "Loading your class\u2026") : h(StartRow, { step: s.s2 ? (s.a ? 3 : 2) : 1 });
+    return h("section", A, banner, row);
   }
 
   window.AwsajHome = { switchGrade: switchGrade, load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, ownsLessons: true, openSetup2: openSetup2, setupState: sGet, go: function (o) { if (lastGo) lastGo(o); }, STEPS: STEPS, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };

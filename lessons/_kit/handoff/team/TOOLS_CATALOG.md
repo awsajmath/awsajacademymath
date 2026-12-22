@@ -1,7 +1,7 @@
 # Tool catalog (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**89 tools the player opens today** (78 distinct, 11 variants/aliases) and **26 planned tools** to build.
+**90 tools the player opens today** (79 distinct, 11 variants/aliases) and **26 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -372,6 +372,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `pvchart` | Place value chart (with counters / disks) | Columns millions to thousandths with place value counters for the number, written number tap-to-show; exchange 10 for 1 and break 1 into 10. | reading/writing/partitioning numbers to millions and thousandths, exchange, comparing, x/÷ by 10 | 1.NBT.B.2, 2.NBT.A.1, 4.NBT.A.1-2, 5.NBT.A.1-3 | 1-5 | tools.js | split |
 | `rekenrek` | Rekenrek (bead string) | 20 or 100 beads in fives (red/white); tap to slide. | groups of 5 and 10, doubles and near doubles, counting on, making 10 | K.OA, 1.OA.C.6, 2.OA.B.2 | K-2 | tools.js | band |
 | `rod` | Ten rods (base-10) | n base-10 ten rods side by side (no cfg: one loose rod to drag). | tens as one unit; with cubes, tens and ones | 1.NBT.B.2, 2.NBT.A.1 | K-3 | player.js | tab |
+| `rounding` | Rounding | The number written big: the digit in the place is circled, its neighbor underlined, the rule "5 or more, up the score / 4 or less, let it rest" with the part that fits lit up, a mountain, a place value chart where every digit to the right becomes 0, and a number line check. Table: any number rounded to every place. Estimates: round each number, then + − × ÷. Animated Show me and Try it. | rounding whole numbers and decimals to any place, several numbers or places, "which numbers round to", true/false rounding, estimating a sum, difference, product or quotient | 3.NBT.A.1, 4.NBT.A.3, 5.NBT.A.4, 3.OA.D.8, 4.OA.A.3 | 2-5 | tk/rounding.js | split |
 | `ruler` | Ruler | An inch or cm ruler with an object; drag; starts need not be at 0. | measuring length, starting at 0, length as distance between marks | 2.MD.A.1-4, 3.MD.B.4 | 1-4 | tools2.js | overlay |
 | `ruletable` | Rule table | IN → rule → OUT machine with an In/Out table, outputs tap-to-show. | number patterns, rules, input/output, two numerical patterns | 3.OA.D.9, 4.OA.C.5, 5.OA.B.3 | 2-5 | tools2.js | tab |
 | `scale` | Weighing scale | Balance (objects) or dial scale (value, max, step, unit). | mass: comparing, reading scales with intervals | K.MD.A.2, 2.MD, 3.MD.A.2, 4.MD.A.1-2 | PK-5 | tools2.js | split |
@@ -464,6 +465,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `pvchart`: digits (or n / value: "3,748,215", "3045.27"), cols ["M","HTh","TTh","Th","H","T","O","t","h","th"], show ("number"|"hidden"). Example: `{"k": "pvchart", "digits": "3,045.27"}`
 - `rekenrek`: beads (20|100), show (beads slid across). Example: `{"k": "rekenrek", "beads": 20, "show": 13}`
 - `rod`: n (rods). Example: `{"k": "rod", "n": 4}`
+- `rounding`: n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen. Example: `{"k": "rounding", "n": "6,482", "to": 100}`
 - `ruler`: unit ("in"|"cm"), length, start, end, marks (1|2|4|8), mm, object. Example: `{"k": "ruler", "unit": "cm", "start": 2, "end": 9, "object": "pencil"}`
 - `ruletable`: rule ("× 2 + 1"), inputs, outputs, hideRule. Example: `{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4]}`
 - `scale`: mode ("balance": left, right | "dial": value, max, step, minor, unit). Example: `{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "unit": "g"}`
