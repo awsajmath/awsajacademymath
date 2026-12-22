@@ -1,7 +1,7 @@
 # Tool catalog (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**92 tools the player opens today** (81 distinct, 11 variants/aliases) and **26 planned tools** to build.
+**94 tools the player opens today** (83 distinct, 11 variants/aliases) and **26 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -337,6 +337,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `factorpairs` | Factor pairs | Every factor pair of n as a "?" to tap, with its array. | factors, factor pairs, prime and composite | 4.OA.B.4 | 4-5 | tools2.js | tab |
 | `fingers` | Fingers | Two hands; n fingers up, read as "5 and 2" over 5; flash. | subitizing, 5 and 10 structure, counting on, bonds to 10 | K.CC, K.OA.A.3-5 | PK-1 | tools2.js | tab |
 | `flat` | Hundred flat (base-10) | One hundred flat to drag (no setup). | hundreds as one unit | 2.NBT.A.1 | 2-3 | player.js | tab |
+| `fracamount` | Fraction of an amount | A bar for the whole amount cut into equal parts; the shaded parts are added. Finds the part or the whole. | fractions of an amount, finding the whole | 4.NF.B.4, 5.NF.B.4 | 3-5 | tk/fracamount.js | tab |
 | `fractionbar` | Fraction bars | Bars cut into den equal parts; shade; unit fraction labels; "1 whole" ring. | unit fractions, non-unit fractions, fractions greater than 1, equivalent fractions (stacked bars) | 1.G.A.3, 3.NF.A.1, 3.NF.A.3, 4.NF.A.1, 4.NF.B.3 | 1-5 | tools.js | band |
 | `fractioncircles` | Fraction circles (variant of `mixedfrac`) | Circles cut into den parts, shaded parts filled. | fractions of a whole circle, mixed numbers | 3.NF.A.1, 4.NF | 2-5 | tools.js | tab |
 | `fractionlines` | Compare fraction lines | 2 to 5 aligned number lines (halves, quarters, eighths ...); equal points ringed. | equivalent fractions on number lines, comparing fractions | 3.NF.A.3, 4.NF.A.1-2 | 3-5 | tools.js | band |
@@ -372,6 +373,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `pvchart` | Place value chart (with counters / disks) | Columns millions to thousandths with place value counters for the number, written number tap-to-show; exchange 10 for 1 and break 1 into 10. | reading/writing/partitioning numbers to millions and thousandths, exchange, comparing, x/÷ by 10 | 1.NBT.B.2, 2.NBT.A.1, 4.NBT.A.1-2, 5.NBT.A.1-3 | 1-5 | tools.js | split |
 | `rekenrek` | Rekenrek (bead string) | 20 or 100 beads in fives (red/white); tap to slide. | groups of 5 and 10, doubles and near doubles, counting on, making 10 | K.OA, 1.OA.C.6, 2.OA.B.2 | K-2 | tools.js | band |
 | `rod` | Ten rods (base-10) | n base-10 ten rods side by side (no cfg: one loose rod to drag). | tens as one unit; with cubes, tens and ones | 1.NBT.B.2, 2.NBT.A.1 | K-3 | player.js | tab |
+| `roman` | Roman numerals | Roman numeral cards joined to make a number and read back. | reading and writing Roman numerals | enrichment | 3-5 | tk/roman.js | tab |
 | `rounding` | Rounding | The number written big: the digit in the place is circled, its neighbor underlined, the rule "5 or more, up the score / 4 or less, let it rest" with the part that fits lit up, a mountain, a place value chart where every digit to the right becomes 0, and a number line check. Table: any number rounded to every place. Estimates: round each number, then + − × ÷. Animated Show me and Try it. | rounding whole numbers and decimals to any place, several numbers or places, "which numbers round to", true/false rounding, estimating a sum, difference, product or quotient | 3.NBT.A.1, 4.NBT.A.3, 5.NBT.A.4, 3.OA.D.8, 4.OA.A.3 | 2-5 | tk/rounding.js | split |
 | `ruler` | Ruler | An inch or cm ruler with an object; drag; starts need not be at 0. | measuring length, starting at 0, length as distance between marks | 2.MD.A.1-4, 3.MD.B.4 | 1-4 | tools2.js | overlay |
 | `ruletable` | Rule table | IN → rule → OUT machine with an In/Out table, outputs tap-to-show. | number patterns, rules, input/output, two numerical patterns | 3.OA.D.9, 4.OA.C.5, 5.OA.B.3 | 2-5 | tools2.js | tab |
@@ -432,6 +434,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `factorpairs`: n. Example: `{"k": "factorpairs", "n": 24}`
 - `fingers`: n (0 to 10), hide (number as "?"), flash (seconds). Example: `{"k": "fingers", "n": 7}`
 - `flat`: (none). Example: `{"k": "flat"}`
+- `fracamount`: num, den, total, unknown ("part"|"whole"). Example: `{"k": "fracamount", "num": 3, "den": 4, "total": 200}`
 - `fractionbar`: den, shaded ("?": empty, answer shades), bars, labelParts. Example: `{"k": "fractionbar", "den": 4, "shaded": 3, "labelParts": true}`
 - `fractioncircles`: den, shaded. Example: `{"k": "fractioncircles", "den": 8, "shaded": 5}`
 - `fractionlines`: dens [2, 4, 8], to (1-3), marks ["3/4", {at, show:"?"}], labels (false). Example: `{"k": "fractionlines", "dens": [2, 4, 8], "marks": ["1/2"]}`
@@ -467,6 +470,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `pvchart`: digits (or n / value: "3,748,215", "3045.27"), cols ["M","HTh","TTh","Th","H","T","O","t","h","th"], show ("number"|"hidden"). Example: `{"k": "pvchart", "digits": "3,045.27"}`
 - `rekenrek`: beads (20|100), show (beads slid across). Example: `{"k": "rekenrek", "beads": 20, "show": 13}`
 - `rod`: n (rods). Example: `{"k": "rod", "n": 4}`
+- `roman`: n. Example: `{"k": "roman", "n": 14}`
 - `rounding`: n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen. Example: `{"k": "rounding", "n": "6,482", "to": 100}`
 - `ruler`: unit ("in"|"cm"), length, start, end, marks (1|2|4|8), mm, object; job {t} (own file): the problem's own picture for Show me. Example: `{"k": "ruler", "unit": "cm", "start": 2, "end": 9, "object": "pencil"}`
 - `ruletable`: rule ("× 2 + 1"), inputs, outputs, hideRule. Example: `{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4]}`

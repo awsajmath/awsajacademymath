@@ -259,6 +259,10 @@ T('walkedge', 'Walk the edge', 'tk/walkedge.js', 'A shape with its side lengths;
 T('sortcircles', 'Sort circles', 'tk/sortcircles.js', 'Venn circles or a 2 x 2 grid for 2 or 3 rules; drag the cards in.',
   'sorting shapes and numbers by rules, common multiples and factors', 'K.MD.B.3, 3.G.A.1, 4.OA.B.4, 5.G.B.3', 'PK-5',
   'rules [2 or 3], items, type ("venn"|"carroll")', {'rules': ['even', 'multiple of 5'], 'items': [4, 5, 10], 'type': 'venn'})
+T('fracamount', 'Fraction of an amount', 'tk/fracamount.js', 'A bar for the whole amount cut into equal parts; the shaded parts are added. Finds the part or the whole.',
+  'fractions of an amount, finding the whole', '4.NF.B.4, 5.NF.B.4', '3-5', 'num, den, total, unknown ("part"|"whole")', {'num': 3, 'den': 4, 'total': 200})
+T('roman', 'Roman numerals', 'tk/roman.js', 'Roman numeral cards joined to make a number and read back.',
+  'reading and writing Roman numerals', 'enrichment', '3-5', 'n', {'n': 14})
 T('angle', 'Angle maker', T2, 'Two rays to turn (5° steps); split angle a + b; acute/right/obtuse tap-to-show.',
   'angles as turns, comparing angles, additive angles', '4.MD.C.5-7, 4.G.A.1', '3-5', 'deg, split, parts [a, b], hideDeg, protractor',
   {'deg': 60, 'split': 25})
