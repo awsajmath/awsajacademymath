@@ -304,7 +304,7 @@
     for (let r = 0; r < G.R; r++) {
       const y = G.ry[r], h = G.rh[r];
       G.E.forEach(e => {
-        const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off, hi = lit === e || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
+        const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off, hi = lit === e || (s.lit || []).includes(e) || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
         g += `<rect class="b10-cell c${clamp(k, 0, 3)}${ten ? ' ten' : ''}${hi ? ' hi' : ''}" data-cell="${r}:${e}" x="${G.x[e] + 4}" y="${y}" width="${G.cw[e] - 8}" height="${h}" rx="14"/>`;
         cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.bx[e], y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
         if (ten) {
@@ -373,40 +373,98 @@
   const fmtD = (s, u) => fmtU(s, u).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '');
   const valOf = (s, u) => +fmtU(s, u).replace(/,/g, '').replace('−', '-');
   const near = (x, y) => Math.abs(x - y) < 1e-9;
+  const PV = () => TK.defs.pvchart;
+  /* Show me (22 Dec: every place value kind, and every step moves): the sum (its missing part too), 2 numbers to compare,
+     one question about one number (PV.placeRead: the same words as the place value chart and the arrow cards), what number? */
   function demo(ctx, P) {
-    if (!ctx.start) return null;
+    if (!ctx.start || !PV()) return null;
+    const pl = plan(ctx, P || {}); if (!pl) return null;
+    return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
+  }
+  function plan(ctx, P) {
     const S0 = JSON.parse(ctx.start); S0.col = S0.col || {}; S0.rev = S0.rev || {};
     if (S0.half) return halfDemo(S0, P);
     const E = exps(S0);
     if (E.length > 4 || E.some(e => N(S0, 0, e) > 9 || N(S0, 1, e) > 9)) return null;
     const cfg = ctx.loaded || {};
-    if (isQ(cfg.a) || isQ(cfg.b)) return null;                 // a missing number: not this demo
     const A = valOf(S0, S0.aU), B = S0.bU == null ? null : valOf(S0, S0.bU);
     if (!S0.empty && (rowU(S0, 0) !== S0.aU || (B != null && rowU(S0, 1) !== S0.bU))) return null;
-    const ans = (P.ans || []).map(Number), gives = (P.gives || []).map(Number), ex = P.ex;
+    const ans = (P.ans || []).filter(Number.isFinite), gives = (P.gives || []).map(Number);
     const has = (L, v) => L.some(x => near(x, v));
-    // a number the problem gives: in its words (the page's text can run a problem's number into the one before it)
     const txt = String(P.text || '').replace(/(\d),(?=\d{3})/g, '$1'), inText = v => has(gives, v) || new RegExp(`${String(v).replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(txt);
-    const endsAs = (x, v) => near(x, v) || (x > v && String(x).endsWith(String(v)));
-    // the place colors: ones orange, tens green, hundreds purple (decimals: from the smallest place)
-    const pc = e => DK[e - S0.lo], pcol = e => DC[e - S0.lo];
-    const sp = (e, x) => pc(e) ? SP(pc(e), x) : esc(String(x));
-    // the blocks keep their own colours in Show me (Tim, 21 Dec, the calm look: colour follows the block); the step lights
-    // its column instead. The words still colour the places
-    const paint = (S, r, e) => { void S; void r; void pcol(e); };
+    // the place colours of the words: ones orange, tens green, hundreds purple (decimals: from the smallest place)
+    const pc = e => DK[e - S0.lo], sp = (e, x) => pc(e) ? SP(pc(e), x) : esc(String(x)), paint = () => {};
     if (S0.op === '+' || S0.op === '-') {
       if (B == null || S0.empty) return null;
-      const R = S0.op === '+' ? A + B : A - B; if (R < 0) return null;
-      if (ex) { if (ex.miss || ex.op !== S0.op || !endsAs(ex.a, A) || !near(ex.b, B) || (ex.r != null && !near(ex.r, R))) return null; }
-      else if (!inText(A) || !inText(B)) return null;
-      // the answer is the sum or difference
-      if (ans.length && !has(ans, R)) return null;
-      if (has(ans, A) !== has(ans, B)) return null;          // 19 + ? = 100: the answer is one of the numbers
-      return sumDemo(S0, A, B, R, sp, paint);
+      const R = +(S0.op === '+' ? A + B : A - B).toFixed(6); if (R < 0) return null;
+      let z = PV().sumIn(A, P), col = TK.defs.column && TK.defs.column.sumOf;
+      if (!(z && z.op === S0.op && near(z.a, A) && near(z.b, B))) { const c = col && col({ op: S0.op, a: cfg.a, b: cfg.b }, P); z = c && c.op === S0.op && near(c.a, A) && near(c.b, B) ? { a: A, b: B, op: S0.op, miss: c.line } : null; }
+      const W = z && PV().sumWords(P, z); if (!W) return null;
+      return sumDemo(S0, A, B, R, sp, paint, W);
     }
-    if (ex) return null;                                      // a sum in the problem, but the mat shows numbers
-    if (B != null) return inText(A) && inText(B) ? cmpDemo(S0, A, B, P, ans, sp, paint) : null;
-    return oneDemo(S0, A, ans, txt, inText, sp, paint);
+    if (B != null) {
+      const L = [A, B], cn = PV().cmpNums(P.text, A), pt = PV().probWords(P);
+      // the set-up has both numbers: they are in the words, and the words ask which is more
+      const c = ((cn && cn.length === 2 && cn.some(x => near(x, B))) || (/[<>]|\b(greater|greatest|compare|smaller|less|more|bigger|heavier)\b/i.test(pt) && !/\d\s*[+−×÷-]\s*\d|how (much|many)/.test(pt) && inText(A) && txt.includes(String(B)))) && PV().cmpTwo(L, P); if (!c) return null;
+      return { eq: c.eq, steps: c.steps.map((st, i) => { const X = {}; c.steps.slice(0, i + 1).forEach(x => x.run(X)); const lit = [].concat(X.lit == null ? [] : X.lit);
+        return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
+    }
+    const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
+    if (P.ex) return null;                                     // a sum in the problem, but the mat shows numbers
+    return oneDemo(S0, A, ans, txt, inText, sp, P);
+  }
+  // one placeRead plan in blocks: the row holds the step's number, its places lit; a digit box fills in when it is said
+  function placeDemo(S0, K) {
+    const vs = [K.v].concat(K.steps.map(d => d.v).filter(Boolean)), D = vs.map(v => digitsOf(v)); if (D.some(d => !d)) return null;
+    const dp = Math.max(...D.map(d => d.dp)), off = dp > 2 ? 3 : dp ? Math.max(2, S0.off) : S0.off, lits = [].concat(...K.steps.map(d => d.lit || []));
+    const hi = Math.max(S0.off === off ? S0.hi : 0, ...D.map(d => d.hi), ...lits), lo = Math.min(-dp, S0.off === off ? S0.lo : 0, ...lits);
+    if (hi > 3 - off || lo < -off || hi - lo > 3 || (off && !S0.off && hi > 1)) return null;
+    let now = K.v;
+    return { eq: K.eq, steps: K.steps.map((d, i) => {
+      const was = now, v = now = d.v || now, d0 = digitsOf(was).d, w = digitsOf(v), last = i === K.steps.length - 1, lit = d.lit || [];
+      const all = Object.keys(w.d).map(Number).filter(e => e <= w.hi);
+      return { say: d.say, hi: lit.map(e => `[data-cell="0:${e}"]`), run: S => {
+        if (!i || S.hi !== hi || S.lo !== lo || S.off !== off) { S.hi = hi; S.lo = lo; S.off = off; S.op = 'show'; S.bU = null; if (S0.off !== off || i === 0) { S.r = [{}, {}]; S.col = {}; } }
+        S.lit = lit; S.aU = unitsOf(S, w);
+        const fresh = K.kind === 'shift' && d.v && v !== was;
+        for (let e = hi; e >= lo; e--) { const n = w.d[e] || 0, c = fresh ? [] : (S.r[0][e] || []).slice(0, n); while (c.length < n) c.push(S.nid++); S.r[0][e] = c; }
+        if (d.brk != null) { S.r[0][d.brk] = (S.r[0][d.brk] || []).slice(1); const c = S.r[0][d.brk - 1] = []; while (c.length < 10) c.push(S.nid++); }
+        const keep = d.add || K.kind === 'count' || K.kind === 'words' ? Object.assign({}, S.rev) : {}; S.rev = keep;
+        const open = K.kind === 'ten' ? (last ? [d.brk - 1] : []) : d.hideNew ? all.filter(e => d0[e] === w.d[e]) : d.open === 'all' ? all : d.open || [];
+        open.forEach(e => { S.rev['d0_' + e] = true; });
+      } };
+    }) };
+  }
+  /* what moved in a step, worked out from the picture before it (tk/motion.js on the end picture): a block that changed place
+     slides there, new blocks come in one at a time, 10 exchanged for 1 (or 1 for 10) slide over from their old column, the
+     blocks taken away fade out, a lit column with nothing new is ringed */
+  function moveBlocks(i) {
+    return ctx => {
+      const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!Mo || !svg || !st) return null;
+      const B = ctx.s; if (B.hv) return Mo.seq(svg).fade(svg.querySelectorAll('.b10-p, text')).play();
+      const A = JSON.parse(st.base); A.rev = A.rev || {}; A.col = A.col || {}; for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) f(A); }
+      const place = s => { Object.defineProperty(s, '_fit', { value: ctx.s._fit, writable: true, configurable: true, enumerable: false }); const G = geo(s), o = {}; for (let r = 0; r < G.R; r++) G.E.forEach(e => cell(s, r, e).forEach((id, j) => { o[id] = { r, e, b: blockAt(si(s, e), j, G.bx[e], G.ry[r] + 4) }; })); return { o, G }; };
+      const a = place(A), b = place(B), q = Mo.seq(svg), el = id => svg.querySelector(`[data-p="${id}"]`), ids = Object.keys(b.o), same = A.off === B.off && A.hi === B.hi && A.lo === B.lo && a.G.R === b.G.R;
+      const ko = same ? a.o : {}, gone = Object.keys(ko).filter(id => !b.o[id]), fresh = ids.filter(id => !ko[id]);
+      const ghosts = []; let n = 0;
+      if (i && gone.length) {
+        const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mo-x'); g.setAttribute('pointer-events', 'none');
+        g.innerHTML = gone.map(id => blockSVG(A, si(A, ko[id].e), ko[id].b, 'x', '').replace(/ data-p="x"/, '')).join(''); svg.appendChild(g); ghosts.push(g); g.style.opacity = '0';
+        q.to(g, [{ opacity: 1 }, { opacity: 1, offset: 0.5 }, { opacity: 0 }], { ms: 900 });
+      }
+      const mv = ids.filter(id => ko[id] && (ko[id].r !== b.o[id].r || ko[id].e !== b.o[id].e));
+      mv.forEach((id, k) => { const x = ko[id].b, y = b.o[id].b; q.move(el(id), { dx: x[0] - y[0], dy: x[1] - y[1], ms: 700, with: k > 0 }); n++; });
+      [...new Set(fresh.map(id => b.o[id].r + ':' + b.o[id].e))].sort((x, y) => y.split(':')[1] - x.split(':')[1]).forEach(c => {
+        const L = fresh.filter(id => b.o[id].r + ':' + b.o[id].e === c), e = +c.split(':')[1], up = gone.filter(id => ko[id].e === e + 1), dn = gone.filter(id => ko[id].e === e - 1);
+        const from = i && L.length >= 9 && up.length ? ko[up[0]].b : i && L.length === 1 && dn.length >= 9 ? ko[dn[0]].b : null;
+        if (from) L.forEach((id, k) => { const y = b.o[id].b; q.move(el(id), { dx: from[0] - y[0], dy: from[1] - y[1], ms: 700, with: k > 0 }); }); else q.appear(L.map(el), { gap: Math.min(260, 1400 / L.length) }); n++;
+      });
+      const lit = [].concat(B.lit || []), cells = lit.flatMap(e => (b.G.R > 1 && B.op === 'show' ? [0, 1] : [0]).map(r => svg.querySelector(`[data-cell="${r}:${e}"]`))).filter(Boolean);
+      if (!n && cells.length) q.ring(cells, { gap: 650, pad: -4, sw: 7 });
+      const digs = b.G.E.flatMap(e => [0, 1].map(r => `d${r}_${e}`)).filter(k => ctx.shown(k) && !(i && (A.rev[k] || A.all))).map(k => svg.querySelector(`[data-t="${k}"] text, [data-q="${k}"] text`)).filter(Boolean); if (digs.length) q.appear(digs, { gap: 200 });
+      const run = q.play(), stop = () => { run.stop(); ghosts.forEach(g => g.remove()); }; run.done.then(() => ghosts.forEach(g => g.remove()));
+      return { ms: run.ms, stop, done: run.done };
+    };
   }
   /* the halfway plan (the Hundred flat problem, Tim 21 Dec; sheets 44 and 45): the arrow is between two hundreds, 5 tens
      fill half of the next flat, hundreds + 50 is the number; a second number the same way. Only when the problem's answers
@@ -423,16 +481,18 @@
         steps.push({ say: `${H} + 50 = ${V}.<br>The missing number is ${V}.`, run: S => { S.hv = { i, st: 3 }; } });
       } else steps.push({ say: `Same way: ${h} hundreds and 5 tens.<br>${H} + 50 = ${V}.`, run: S => { S.hv = { i, st: 3 }; } });
     });
+    steps[steps.length - 1].say += TK.EQ.end('Halfway is half of the next 100: 50.', L.map(v => `${fmt(v)} is halfway from ${fmt(v - 50)} to ${fmt(v + 50)}`).slice(-1)[0].replace(/^[\d,]+/, x => TK.EQ.b(x)) + '.');
     const eq = done => `<span class="eq-w">Missing number${L.length > 1 ? 's' : ''}:</span>` + L.map(v => TK.EQ.a(fmt(v), done)).join('');
     return { eq, steps, hint: 'Build the number at the arrow: flats for the hundreds, rods for the tens.' };
   }
   const parts = (S, r, sp) => { const L = exps(S).filter(e => N(S, r, e)).map(e => sp ? sp(e, plural(S, e, N(S, r, e))) : plural(S, e, N(S, r, e)));
     return !L.length ? '0' : L.length < 3 ? L.join(' and ') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]; };
-  function sumDemo(S0, A, B, R, sp, paint) {
+  function sumDemo(S0, A, B, R, sp, paint, W) {
     const add = S0.op === '+', F = v => fmtD(S0, v), steps = [];
     steps.push({ say: `Make ${SP('y', F(S0.aU))}: ${parts(S0, 0)}.<br>` + (add ? `Make ${SP('y', F(S0.bU))}: ${parts(S0, 1)}.` : `We take away ${SP('y', F(S0.bU))}: ${parts(S0, 1)}.`), run: () => {} });
     // play the tool's own steps on a copy, and word each one
-    const X = JSON.parse(JSON.stringify(S0));
+    const X = JSON.parse(JSON.stringify(S0)), runOne = S => { const t = nextStep(S); if (t && !t.stuck) t.run(); };
+    let many = 2; { const Y = JSON.parse(JSON.stringify(S0)); for (let i = 0; i < 20; i++) { const t = nextStep(Y); if (!t || t.stuck) break; t.run(); many++; } }
     for (let i = 0; i < 20; i++) {
       const st = nextStep(X); if (!st) break; if (st.stuck) return null;
       let say;
@@ -452,31 +512,39 @@
       }
       st.run();
       const e = st.e, hi = st.x ? ['.b10-p.new', `[data-cell="0:${e}"]`] : [`[data-cell="0:${e}"]`, `[data-dig="${e}"]`];
-      steps.push({ say, hi, run: S => { const t = nextStep(S); if (t && !t.stuck) t.run(); if (!st.x) paint(S, 0, e); } });
+      const pv = steps[steps.length - 1];
+      // more than 6 steps: the exchange goes with the step it belongs to
+      if (many > 6 && st.x && steps.length > 1 && (add || pv.x)) { const r0 = pv.run; pv.run = S => { r0(S); runOne(S); }; pv.x = 1; pv.say += '<br>' + (add ? `Exchange 10 ${PL[e][2]} for 1 ${PL[e + 1][1]}.` : say.replace(/^.*<br>/, '').replace('Exchange', 'Then exchange')); pv.hi = hi; continue; }
+      steps.push({ say, hi, x: st.x, e, run: runOne });
     }
     if (!near(valOf(X, rowU(X, 0)), R) || steps.length < 2) return null;
-    const last = `Now we have ${parts(X, 0, sp)}.<br>So ${F(S0.aU)} ${add ? '+' : '−'} ${F(S0.bU)} = ${SP('a', F(rowU(X, 0)))}.`;
+    const wl = W.steps[W.steps.length - 1].say, last = `Now we have ${parts(X, 0, sp)}.<br>` + wl.slice(wl.indexOf('<br>') + 4), l0 = /^(.*?<br>)Make /.exec(W.steps[0].say); if (l0) steps[0].say = l0[1] + steps[0].say;
     // the answer gets its own step (one idea a step), even when that makes 7
     if (steps.length + 1 <= 7) steps.push({ say: last, run: () => {} });
     else { const L = steps[steps.length - 1]; L.say += '<br>' + last; }
     if (steps.length > 7) return null;
-    const eq = done => `${TK.EQ.g(F(S0.aU))}${TK.EQ.op(S0.op)}${TK.EQ.g(F(S0.bU))}<span class="eq-op">=</span>${TK.EQ.a(F(rowU(X, 0)), done)}`;
+    const eq = W.eq;
+    // each row's digits are written under its blocks; the last place worked out stays ? until the answer step
+    const lastE = steps.length - 2;
+    steps.forEach((st, i) => { const r0 = st.run; st.run = S => { r0(S); exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); if (i === lastE && st.e != null) S.rev['d0_' + st.e] = false; }; });
     return { eq, steps };
   }
   // one number: count each place (what number is shown?), or put its blocks in (make 34: how many tens and ones?)
-  function oneDemo(S0, A, ans, txt, inText, sp, paint) {
+  function oneDemo(S0, A, ans, txt, inText, sp, P) {
+    const paint = () => {}, E = TK.EQ;
     const F = v => fmtD(S0, v);
     const D = digitsOf(F(S0.aU).replace(/,/g, '')), cnt = e => (D && D.d[e]) || 0;
     const used = exps(S0).filter(e => cnt(e)), pv = e => fmtD(S0, cnt(e) * Math.pow(10, e - S0.lo));
     if (!used.length || used.length > 4) return null;
     // only a place-value question about this number: its answers are the number, its digits or its place values
     if (/\b(greater|less|smaller|bigger|larger|more|fewer|compare|circle|round|nearest|after|before|between|odd|even|money|QR|dh|cents?|pence|dollars?)\b|[$¢<>]/i.test(txt)) return null;
-    if (!inText(A) && !has1(ans, A)) return null;
+    if (!inText(A) && !has1(ans, A) && !(PV().asksNumber(P, A) && !ans.length)) return null;
     const span = exps(S0).filter(e => e <= Math.max(...used) && e >= Math.min(0, ...used));      // 508: 5 hundreds, 0 tens, 8 ones
     const isPart = x => span.some(e => near(x, cnt(e)) || near(x, +pv(e).replace(/,/g, '')));
     if (!ans.every(x => near(x, A) || isPart(x))) return null;
     const asks = /what (is the )?number|which number|the number is|write the (number|numeral)|numeral|count the|is shown/i;
-    if (!ans.length && !(asks.test(txt) || new RegExp(`(=|\\()\\s*${F(S0.aU).replace(/[.,]/g, m => '\\' + m)}\\b`).test(txt))) return null;
+    if (/number line|halfway|missing number|\bcommas?\b|\bestimate|\bcorrect\b|\btrue\b|exchange/i.test(txt)) return null;
+    if (!ans.length && !(asks.test(txt) || PV().asksNumber(P, A) || new RegExp(`(=|\\()\\s*${F(S0.aU).replace(/[.,]/g, m => '\\' + m)}\\b`).test(txt))) return null;
     // "Make 34" (the number given, the answer its tens and ones) or "What number?" (the answer the number)
     const isCnt = S0.empty ? inText(A) : ans.length > 0 && !has1(ans, A) && inText(A), isNum = !isCnt;
     if (S0.empty && !isCnt) return null;
@@ -492,38 +560,20 @@
     const L = span.map(e => SP('a', cnt(e)) + ' ' + pw(S0, e, cnt(e)));
     const say = isNum ? `${sum}So the number is ${SP('a', F(S0.aU))}.`
       : `${sum}So ${F(S0.aU)} is ${L.length < 3 ? L.join(' and ') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]}.`;
-    steps.push({ say, run: () => {} });
+    const lst = used.map(e => plural(S0, e, cnt(e))), join = L => L.length < 3 ? L.join(' and ') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
+    steps.push({ say: say + E.end('Each digit tells how many are in its place.', isNum ? `${join(lst)} is ${E.b(F(S0.aU))}.` : `${F(S0.aU)} is ${join(lst.map(x => x.replace(/^\d+/, d => E.b(d))))}.`), run: () => {} });
     if (steps.length > 6) return null;
-    return { eq: null, steps };
+    const chip = e => `<span class="eq-pv">${E.g(cnt(e))}<span class="eq-w">${pw(S0, e, cnt(e))}</span></span>`;
+    return { eq: isNum ? done => `${used.map(chip).join('')}<span class="eq-op">=</span>${E.a(F(S0.aU), done)}` : done => `${E.g(F(S0.aU))}<span class="eq-op">=</span>${span.map(e => E.a(String(cnt(e)), done) + `<span class="eq-w">${pw(S0, e, cnt(e))}</span>`).join('')}`, steps };
   }
   const has1 = (L, v) => L.some(x => near(x, v));
-  // two numbers to compare: the biggest place first; the first place where they differ decides
-  function cmpDemo(S0, A, B, P, ans, sp, paint) {
-    const F = v => fmtD(S0, v), t = String(P.text || '');
-    const small = /\b(less|smaller|fewer|least|smallest)\b/i.test(t), big = /\b(greater|more|bigger|larger|most|greatest|biggest)\b/i.test(t);
-    const sym = /[<>]|compare|symbol/i.test(t);
-    if (ans.length && !(ans.length === 1 && (near(ans[0], A) || near(ans[0], B)))) return null;
-    if (!ans.length && !sym && big === small) return null;
-    const e = exps(S0).find(x => N(S0, 0, x) !== N(S0, 1, x));
-    if (e == null) return null;
-    const a = N(S0, 0, e), b = N(S0, 1, e), gt = A > B, c = gt ? '>' : '<';
-    const same = exps(S0).filter(x => x > e && (N(S0, 0, x) || N(S0, 1, x)));
-    const steps = [{ say: `Make ${SP('y', F(S0.aU))} and ${SP('y', F(S0.bU))}.`, run: () => {} }];
-    if (same.length) steps.push({ say: `The ${same.map(x => PL[x][2]).join(' and ')} are the same: ${same.map(x => plural(S0, x, N(S0, 0, x))).join(' and ')}.`, run: () => {} });
-    steps.push({ say: `Look at the ${PL[e][2]}: ${sp(e, plural(S0, e, a))} and ${sp(e, plural(S0, e, b))}.`, hi: `[data-cell="0:${e}"], [data-cell="1:${e}"]`,
-      run: S => { paint(S, 0, e); paint(S, 1, e); } });
-    const more = `${plural(S0, e, Math.max(a, b))} is more than ${plural(S0, e, Math.min(a, b))}.`;
-    let so, eq;
-    if (ans.length || !sym) {
-      const pick = ans.length ? ans[0] : big ? Math.max(A, B) : Math.min(A, B), word = near(pick, Math.max(A, B)) ? (big || !small ? 'greater' : null) : (small ? 'smaller' : null);
-      if (!word) return null;
-      so = `So ${SP('a', near(pick, A) ? F(S0.aU) : F(S0.bU))} is ${word}.`; eq = null;
-    } else {
-      so = `So ${F(S0.aU)} ${SP('a', c)} ${F(S0.bU)}.`;
-      eq = done => `${TK.EQ.g(F(S0.aU))}${TK.EQ.a(c, done)}${TK.EQ.g(F(S0.bU))}`;
-    }
-    steps.push({ say: `${more}<br>${so}`, run: () => {} });
-    return { eq, steps };
+  // Try it: the written column shows only when it has room to be read (never a scrap of it), the picked column's − / + stay
+  // inside their column, the Counters button inside the tool (22 Dec)
+  function roomStyle() {
+    if (document.getElementById('b10-room')) return; const e = document.createElement('style'); e.id = 'b10-room';
+    e.textContent = `.wyt.wy-side[data-tool="base10"] > .b10-wside{container-type:size}@container (max-height:110px){.wyt.wy-side > .b10-wside svg{display:none}}` +
+      `html.aplus .wyt.wy-side[data-tool="base10"] .wy-sb{width:54px;min-width:54px;height:54px}.wyt[data-tool="base10"].wy-hasdm:not(.wy-dmon):not(.wy-side) .wy-eqn{min-width:44%}`;
+    document.head.appendChild(e);
   }
 
   /* ---------------- the tool */
@@ -534,10 +584,26 @@
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     // 248 + 376 = with only 248 (or other numbers) loaded: both numbers, the sum's sign
     fromSum(c, ex) {
+      if (c.a != null && c.b != null && (c.op === '+' || c.op === '-')) return null;      // the set-up has its own sum ("2 + 5 = 7" is a line of the column work): fromProb decides
+      if (ex.a == null || ex.b == null) return null;           // a missing number: fromProb finds it
       if ((ex.op !== '+' && ex.op !== '-') || !(ex.a >= 0 && ex.b >= 0) || ex.a >= 1e4 || ex.b >= 1e4 || (ex.op === '-' && ex.b > ex.a)) return null;
       const dp = v => (String(v).split('.')[1] || '').length; if (dp(ex.a) > 3 || dp(ex.b) > 3) return null;
       if (TK.util.num(c.a, NaN) === ex.a && TK.util.num(c.b, NaN) === ex.b && c.op === ex.op) return null;
       const o = Object.assign({}, c, { a: ex.a, b: ex.b, op: ex.op }); delete o.answer; delete o.start; return o;
+    },
+    // the problem's own numbers: a missing part (60 + ? = 100 is 100 − 60), 3/10 + 4/100 in blocks, both numbers of a comparison
+    fromProb(c, P) {
+      if (!c || !P || !PV() || c.start || c.ask || c.words) return null;
+      const n = x => { const D = digitsOf(x); return D ? +String(x).replace(/[,\s]/g, '') : null; }, a = n(c.a), t = String(P.text || ''), two0 = c.op === '+' || c.op === '-';
+      if (a == null && !isQ(c.a)) return null;
+      const fits = L => { const D = L.map(x => digitsOf(String(x))); if (D.some(d => !d || d.dp > 3)) return false; const dp = Math.max(...D.map(d => d.dp)); return Math.max(...D.map(d => d.hi)) <= (dp > 2 ? 0 : dp ? 1 : 3); };
+      const col = TK.defs.column && TK.defs.column.sumOf; let z = null;
+      if (two0 && col) { const k = col({ op: c.op, a: c.a, b: c.b }, P); if (k && (k.op === '+' || k.op === '-')) z = k; if (k && !k.line && k.op === c.op && a != null && near(k.a, a) && near(k.b, n(c.b))) return null; }
+      if (!z && a != null) z = PV().sumIn(a, P);
+      if (z) { const r = +(z.op === '+' ? z.a + z.b : z.a - z.b).toFixed(6); if (r >= 0 && z.b && fits([z.a, z.b, r]) && !(two0 && near(a, z.a) && near(n(c.b), z.b) && c.op === z.op)) {
+        const o = Object.assign({}, c, { a: z.a, b: z.b, op: z.op }); delete o.answer; delete o.cols; if (!/\./.test(String(z.a) + z.b)) delete o.whole; return o; } return null; }
+      if (!two0 && c.b == null && a != null) { const L = PV().cmpNums(t, a); if (L && L.length === 2 && fits(L)) return Object.assign({}, c, { a: L[0], b: L[1], op: 'show' }); }
+      return null;
     },
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },
     onReset(ctx) { ctx.hl = null; },        // Start again: no digit's blocks stay lit (tool audit D16)
@@ -587,7 +653,7 @@
       return out;
     },
     note(ctx) {
-      const s = ctx.s;
+      const s = ctx.s; if (ctx.dplan && ctx.mode === 'show') return '';      // Show me has its own words
       let h = s.note ? `<span class="warn">${esc(s.note)}</span> ` : '';
       if (s.op === 'show' && two(s) && ctx.shown('cmp')) {
         const e = exps(s).find(x => N(s, 0, x) !== N(s, 1, x));
@@ -609,7 +675,7 @@
     },
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx; s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
+      roomStyle(); const { s, v } = ctx; s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
       let wb = ctx.root.querySelector(':scope > .b10-wside');

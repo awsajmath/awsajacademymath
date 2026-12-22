@@ -133,7 +133,7 @@
   }
   const startVal = cfg => { const w = mkRow(cfg.digits != null ? cfg.digits : cfg.n != null ? cfg.n : cfg.value); return w ? rowVal(w) : null; };
   // Compare (spec 1, "Compare 2 numbers"): the numbers to compare, read from the problem's words; the set-up's number is one of them
-  const CMPW = /\b(greater|greatest|smaller|smallest|larger|largest|bigger|biggest|less|least|lowest|highest|compare|order|fewer|fewest|most)\b|[<>]/i;
+  const CMPW = /\b(greater|greatest|smaller|smallest|larger|largest|bigger|biggest|less|least|lowest|highest|compare|order|fewer|fewest|most|heavier|heaviest|lighter|lightest|taller|tallest|shorter|shortest|longer|longest|older|younger)\b|[<>]/i;
   function cmpNums(t, v) {
     // "4,597,0934,597,093": two numbers with commas run together; "8,849 mB6,190 m": a unit and the next letter
     t = String(t || '').replace(/(\d,\d{3})(?=\d{1,3},\d{3})/g, '$1 ').replace(/(?<=\d) ?(?:km|cm|mm|kg|mL|m|g|L)(?=[A-Z])/g, ' ');
@@ -151,6 +151,7 @@
     // "247612247162 247,612 247,162": the digits in the picture's chart run together before the numbers themselves
     L = L.filter(x => x.n < 1e7 || L.length < 3);
     const out = []; L.forEach(x => { if (!out.some(y => near(y, x.n))) out.push(x.n); });
+    if (out.length > 2) { const S2 = out.map(x => numTxt(x).replace(/,/g, '')), j = S2.findIndex((x, i) => x === S2.filter((_, k) => k !== i).join('')); if (j >= 0) out.splice(j, 1); }      // "14 and 20 ... 1420"
     if (out.length === 1 && L.length === 2 && /</.test(t) && near(out[0], v)) return [v, v];
     if (out.length < 2 || out.length > 4 || !out.some(x => near(x, v)) || out.some(x => !(x >= 0 && x < 1e7) || !mkRow(x))) return null;
     return out;
@@ -160,7 +161,7 @@
     if (N < 2 || N > 4) return null;
     const ord = /\border\b|\b(smallest|least|lowest) to\b|\b(greatest|largest|biggest|highest) to\b|ascending|descending/i.test(t);
     if (ord) return orderPlan(S0, P);
-    const tgt = /\b(smaller|smallest|less|least|lowest|fewer|fewest)\b/i.test(t) && !/\b(greater|greatest|larger|largest|bigger|biggest|more|most)\b/i.test(t) ? 'min' : 'max';
+    const tgt = /\b(smaller|smallest|less|least|lowest|fewer|fewest|lighter|lightest|shorter|shortest|younger)\b/i.test(t) && !/\b(greater|greatest|larger|largest|bigger|biggest|more|most|heavier|taller|longer|older)\b/i.test(t) ? 'min' : 'max';
     if (N === 2 && near(vals[0], vals[1])) return /[<>]/.test(t) ? samePlan(R) : null;
     if (new Set(vals.map(v => v.toFixed(3))).size < N) return null;            // two the same: nothing to decide
     const ks = [].concat(...R.map(w => Object.keys(w.d).map(Number))), TOP = Math.max(...ks), LOW = Math.min(...ks);
@@ -394,7 +395,7 @@
   /* × and ÷ by 10, 100, 1,000 (spec 1): "Put 47 in the chart." "Times 10: every digit moves 1 place to the left." (the
      digits slide) "Write 0 in the ones place. 47 × 10 = 470." A missing start ("? ÷ 10 = 36") puts 36 in and undoes ÷ 10. */
   function shiftOf(P) {
-    const t = String(P.text || ''), N = '(\\d[\\d,]*(?:\\.\\d+)?)', K = '(10|100|1,000|1000)(?![\\d,.]\\d|\\d)';
+    const t = probWords(P), N = '(\\d[\\d,]*(?:\\.\\d+)?)', K = '(10|100|1,000|1000)(?![\\d,.]\\d|\\d)';
     const ex = P.ex;
     if (ex && (ex.op === '*' || ex.op === '/') && ex.miss !== 'b' && ex.b != null) {
       if (P10[ex.b] != null && ex.a != null) return { a: ex.a, op: ex.op, k: P10[ex.b] };
@@ -474,6 +475,8 @@
     let t = String(P.text || '').replace(/MMake it\s*›?\s*/g, ' ').replace(/SSee it\s*›?\s*/g, ' ').replace(/WWrite it\s*›?\s*/g, ' ').replace(/KKnow it/g, ' ').replace(/★/g, ' ').replace(/\s+/g, ' ').trim();
     t = t.replace(new RegExp('^' + ORD, 'i'), '').trim();
     const ti = String((window.LESSON || {}).title || '').trim(); if (ti && t.startsWith(ti)) t = t.slice(ti.length).trim();
+    // the answer printed after the problem runs into it: "Find 24 ÷ 10.24 ÷ 10 = 2.4", "37 = 30 + 3730"
+    t = t.replace(/(\d[\d,.]*) ?([×÷+−]) ?(\d[\d,]*)\.\1 ?\2 ?\3(?= ?=)/g, '$1 $2 $3. $1 $2 $3').replace(/(?<![\d.])(\d+) = (\d+) \+ \1\2(?!\d)/g, '$1 = $2 + ?');
     return t.replace(/\bQR\s*(?=\d)|(?<=\d)\s*(?:dh|cm|km|kg|mL|dirhams?|riyals?)\b|\$(?=\d)/g, ' ').replace(/\s+/g, ' ').trim();
   }
   const NUM = '(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', nv = x => +String(x).replace(/,/g, '');
@@ -502,9 +505,9 @@
       if (!ans.length && others.filter(x => !near(x, v) && !near(x, Math.pow(10, p)) && Math.abs(E3(x) - M) > u * 1.01).length) return null;
       const f = x => { const s = numTxt(x / 1000); if (p >= 0) return s; const [i, k = ''] = s.split('.'); return i + '.' + k.padEnd(-p, '0'); }, near1 = p > 0 ? fmt(Math.pow(10, p)) : p === 0 ? 'whole number' : n1(p), half = f(lo / 1) && fromE3(lo + u / 2);
       return { kind: 'round', v: N, eq: done => `<span class="eq-w">Round</span>${E.g(N)}<span class="eq-op">→</span>${E.a(f(up ? hi : lo), done)}`, steps: [
-        { say: `Round to the nearest ${near1}.<br>Find the ${pl(p)}: ${Y1(d)}.`, lit: [p], open: [] },
-        { say: `${N} is between ${f(lo)} and ${f(hi)}.<br>Halfway is ${half}.`, lit: [p], open: [] },
-        { say: `Look at the next place: ${nx} ${nmN(p - 1, nx)}.<br>${nx >= 5 ? (M === lo + u / 2 ? 'It is halfway. Halfway rounds up.' : `5 or more: ${N} is closer to ${f(hi)}.`) : `Less than 5: ${N} is closer to ${f(lo)}.`}`, lit: [p - 1], open: [] },
+        { say: `Round to the nearest ${near1}.<br>Find the ${pl(p)}: ${Y1(d)}.`, lit: [p], open: 'all' },
+        { say: `${N} is between ${f(lo)} and ${f(hi)}.<br>Halfway is ${half}.`, lit: [p], open: 'all' },
+        { say: `Look at the next place: ${nx} ${nmN(p - 1, nx)}.<br>${nx >= 5 ? (M === lo + u / 2 ? 'It is halfway. Halfway rounds up.' : `5 or more: ${N} is closer to ${f(hi)}.`) : `Less than 5: ${N} is closer to ${f(lo)}.`}`, lit: [p - 1], open: 'all' },
         { say: `${N} rounds to ${A1(f(up ? hi : lo))}.` + E.end(M === lo + u / 2 ? 'Halfway rounds up.' : `${N} is ${up ? 'more' : 'less'} than halfway (${half}).`, `${N} rounds to ${B(f(up ? hi : lo))}.`), v: numTxt(R), lit: [], open: 'all', blue: 'all' }] };
     }
 
@@ -639,7 +642,7 @@
     if (m) {
       const x = m[1] ? nv(m[1]) : m[2] * Math.pow(10, pOf(m[3])), w = pOf(m[4]), ds = topDown(x).filter(p => dAt(x, p)), p = ds[0], k = p - w, d = dAt(x, p), f = Math.pow(10, k), T = d * f;
       if (ds.length === 1 && k >= 0 && k <= 2 && okR(T) && near(x, v)) return { kind: 'name', v: numTxt(x), eq: done => `${E.g(m[1] ? numTxt(x) : `${d} ${nmN(p, d)}`)}${EQOP}${E.a(fmt(T), done)}<span class="eq-w">${pl(w)}</span>`, steps: [
-        { say: `${m[1] ? `${Y1(numTxt(x))} is ` : 'Show '}${d} ${nmN(p, d)}.`, lit: [p], open: 'all' },
+        { say: k === 0 ? `Look at ${Y1(numTxt(x))}.` : `${m[1] ? `${Y1(numTxt(x))} is ` : 'Show '}${d} ${nmN(p, d)}.`, lit: [p], open: 'all' },
         k === 0 ? { say: `Read the ${n1(p)}s place: ${Y1(d)}.`, lit: [p], open: 'all' } : { say: `1 ${n1(p)} is ${k === 1 ? '10' : '10 × 10 = 100'} ${pl(w)}.<br>So we have ${d} times ${f} ${pl(w)}.`, lit: [w], as: { d: { [w]: `${d} × ${f}` }, gap: [p] }, open: 'all' },
         k === 0 ? { say: `${numTxt(x)} is ${A1(d)} ${nmN(p, d)}.` + E.end('The place tells what the digit is worth.', `${numTxt(x)} is ${B(d)} ${nmN(p, d)}.`), lit: [], open: 'all', blue: [p] } :
         { say: `${d} × ${f} = ${T}.<br>${d} ${nmN(p, d)} is ${A1(fmt(T))} ${pl(w)}.` + E.end(`Each place is 10 times the place on its right.`, `${d} ${nmN(p, d)} is ${B(fmt(T))} ${pl(w)}.`), lit: [], as: { d: { [w]: T }, gap: [p], blue: w }, open: 'all', blue: [p] }] };
@@ -656,7 +659,7 @@
     /* ---- how many of each place: "How many tens? How many ones?", "Write 690,018 in the chart", "0.83 = ? tenths and ? hundredths" */
     const all = topDown(v), nz = all.filter(p => dAt(v, p)), dg = all.map(p => dAt(v, p));
     const hm = /how many (tens|ones|hundreds|thousands|tenths|hundredths)\b.*how many (tens|ones|hundreds|thousands|tenths|hundredths)/i.test(t) || (/\b(in|on) the (place value )?chart\b|\bcounters to (show|make)\b/i.test(t) && inT(v) && !/number is|what number|add|how many/i.test(t))
-      || (new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}\\s*=\\s*(\\?|_+)?\\s*${PW}\\s*(and|,)`, 'i').test(plain));
+      || (new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}\\s*=\\s*(\\?|_+)?\\s*${PW}\\s*(and|,|(?:_+\\s*|\\?\\s*)?${PW})`, 'i').test(plain));
     if (hm && nz.length && all.length <= 7 && (!ans.length || ans.every(x => dg.some(d => near(d, x)) || near(x, v)))) {
       const C = all.length <= 4 ? all.filter(p => p <= topP(v) || p >= 0).map(p => ({ ps: [p], say: `${dAt(v, p)} in the ${n1(p)}s place.<br>That is ${dAt(v, p) || 'no'} ${nmN(p, dAt(v, p))}.` })) : chunks(v).map(c => ({ ps: c.ps, say: `${c.n} ${c.name}: write ${c.ps.map(p => dAt(v, p)).join(', ')}.` }));
       const L = all.map(p => `${A1(dAt(v, p))} ${nmN(p, dAt(v, p))}`);
@@ -739,8 +742,8 @@
     const L = {}; t.replace(/\b([A-Z]) is (\d[\d,]*)(?![\d,]*\.\d)/g, (m, k, x) => { L[k] = +x.replace(/,/g, ''); return m; });
     const m = t.match(/\b([A-Z])\s*([+−\-–])\s*([A-Z])\s*=/);
     if (m && L[m[1]] != null && L[m[3]] != null) return { a: L[m[1]], op: m[2] === '+' ? '+' : '-', b: L[m[3]] };
-    if (/\bcolumn (addition|subtraction|method)\b|HTO\d/i.test(t) && Number.isInteger(v) && v > 0) {
-      const s = String(v), m2 = t.match(/(\d{3,})\s*([+−\-])/);
+    if (/\bcolumn (addition|subtraction|method)\b|\bH?TO\d/i.test(t) && Number.isInteger(v) && v > 0) {
+      const s = String(v), m2 = t.match(/(\d{2,})\s*([+−\-])/);
       if (m2 && m2[1].length > s.length && m2[1].startsWith(s) && m2[1].length - s.length <= s.length) return { a: v, op: m2[2] === '+' ? '+' : '-', b: +m2[1].slice(s.length) };
     }
     return null;
@@ -764,6 +767,16 @@
     if (!x && y && y.r != null && y.b != null && /^[+-]$/.test(y.op)) return y.op === '+' ? { a: y.r, op: '-', b: y.b, miss: [null, '+', y.b, y.r] } : { a: y.r, op: '+', b: y.b, miss: [null, '-', y.b, y.r] };
     return null;
   }
+  function sumFor(S0, P) {
+    const n0 = milli({ cols: S0.cols, n: S0.n || {} }) / 1000, mz = missOf(P);
+    return fracOf(P) || unitOf(P) || (mz && [mz.a, mz.b, mz.op === '+' ? mz.a + mz.b : mz.a - mz.b].some(x => near(x, n0)) ? mz : null) || pmOf(S0, P);
+  }
+  // for the blocks and the cards: a number as the chart holds it, the sum of the problem, its last words and equation, the
+  // plan that compares 2 numbers
+  const chartOf = v => { const w = mkRow(v); if (!w) return null; const ks = Object.keys(w.d).map(Number), cols = range(Math.max(0, ...ks), Math.min(0, ...ks)), n = {}; cols.forEach(p => { n[p] = w.d[p] || 0; }); return { cols, n, mode: 'counters', rev: {} }; };
+  const sumIn = (v, P) => { const c = chartOf(v); return c ? sumFor(c, P) : null; };
+  const sumWords = (P, z) => pmPlan(chartOf(z.a), P, z);
+  const cmpTwo = (L, P) => cmpPlan({ rows: L.map(mkRow) }, P);
   function pmPlan(S0, P, ex) {
     const { a, b } = ex, r = (ex.op === '+' ? E3(a) + E3(b) : E3(a) - E3(b)) / 1000;
     if (![a, b, r].every(v => v >= 0 && v < 1e7 && Math.abs(v * 1000 - Math.round(v * 1000)) < 1e-6) || !b) return null;
@@ -931,7 +944,7 @@
       const sh = shiftOf(P);
       if (sh) { const pl = shiftPlan(S0, P, sh); if (pl) return pl; }
       const dv = valueOf(probWords(P)); if (dv) { const pl = valuePlan(S0, P, dv); if (pl) return pl; }
-      const mz = missOf(P), pm = fracOf(P) || unitOf(P) || (mz && [mz.a, mz.b, mz.op === '+' ? mz.a + mz.b : mz.a - mz.b].some(x => near(x, n0)) ? mz : null) || pmOf(S0, P); if (pm) { const pl = pmPlan(S0, P, pm); if (pl) return pl; }
+      const pm = sumFor(S0, P); if (pm) { const pl = pmPlan(S0, P, pm); if (pl) return pl; }
       const K = one1(); if (K) return K;
       if (P.ex || /[\d)]\s*[×÷]\s*[\d(]/.test(t)) return null;
       return readPlan(S0, P);
@@ -968,7 +981,7 @@
       s.cols = cols; cols.forEach(p => { if (s.n[p] == null) s.n[p] = 0; }); Object.keys(s.n).forEach(p => { if (!cols.includes(+p)) delete s.n[p]; });
     },
     answer(ctx, on) { void on; },
-    fitRow, placeRead, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
+    fitRow, placeRead, sumIn, sumWords, cmpTwo, cmpNums, pickNums, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; this.sync(s); ctx._inDraw = true; fitRoom(ctx);

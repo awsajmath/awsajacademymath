@@ -256,6 +256,7 @@
     document.head.appendChild(e);
   }
   const def = {
+    sumOf,
     key: 'column', title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column', fluid: 'both', ctrlAt: 'side',
     titleFor: (key, cfg) => { if (cfg.a == null || cfg.b == null) return 'Column method'; return 'Column method: ' + String(cfg.a) + ' ' + SYM[normOp(cfg.op)] + ' ' + String(cfg.b); },
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
