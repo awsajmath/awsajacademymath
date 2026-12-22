@@ -243,7 +243,7 @@
     { k: 'mixtimes', g: ['G4', 'G5'] }, { k: 'divint', g: ['G5'] }];
   function mixed(n, d) { var w = Math.floor(n / d), f = n % d; return w ? (f ? w + ' ' + f + '/' + d : String(w)) : f + '/' + d; }
   Regen.register('check_fraction', {
-    label: 'True or False: a fraction sentence', grades: ['G4', 'G5'], defaults: {},
+    label: 'True or False: a fraction sentence', ownOrder: 'all', grades: ['G4', 'G5'], defaults: {},
     tiers: function (P) { return tiersOf(FR, P); },
     defaultTier: function (P, list) { return dflt(list, P, { G4: 'times', G5: 'rel' }); },
     pick: function (r, t) {

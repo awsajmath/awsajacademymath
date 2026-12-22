@@ -732,7 +732,57 @@ function extra(H) {
   for (const d of [3, 6, 7, 9, 11, 12]) { const p = R.generate('fractions_parts', { grade: 'G3' }, 'harder', d); solve.fractions_parts(p, H); }
 }
 
-module.exports = { strand: 'fractions', solve, params, pages, leak, extra };
+
+// ------------------------------------------------------------ the words and the key of every fractions problem (audit, 22 Dec)
+// One look at every fractions type: singular and plural ("1 tenths"), punctuation ("?." ".."), capitals, a named denominator
+// (not "both in parts (24)"), a mistake that is a mistake (not the right answer, not one that cannot happen), and shaded
+// amounts that are clearly wrong when the parts are not equal.
+const ONE_MANY = /(?:^|[^\d.,\/\s]\s|^\s)1 (?:more |equal |small |decimal )?(?:halves|wholes|ones|tens|hundreds|thousands|marks|jumps|parts|places|pieces|thirds|quarters|[a-z]+ths)\b/;
+function ratio(s) {
+  s = String(s).replace(/,/g, ''); let m;
+  if ((m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s))) return ((+m[1] || 0) * +m[3] + +m[2]) / +m[3];
+  return /^\d+(\.\d+)?$/.test(s) ? +s : null;
+}
+const tenths = (x) => { const m = /^(\d+) (tenth|hundredth)s?$/.exec(x); return m ? +m[1] / (m[2] === 'tenth' ? 10 : 100) : ratio(x); };
+function words(p, s, H) {
+  const t = p.type, key = p.key.mistake || '', say = [p.prompt, p.story, p.frame, key, ...p.steps.map((x) => x.change), ...((p.choices && p.choices.why) || [])], full = [].concat(...p.steps.map((x) => [x.text, x.say]));
+  say.concat(full).filter(Boolean).forEach((x) => {
+    x = String(x).replace(/<svg[\s\S]*<\/svg>/, '');
+    H.ok(!ONE_MANY.test(x), t + ': 1 is singular: ' + x);
+    H.ok(!/\?\.|(?:^|[^.])\.\.(?!\.)/.test(x), t + ': punctuation: ' + x);
+    H.ok(!/\bin parts \(|\bto parts\.|\bUse parts\b|all in parts\b/.test(x), t + ': the denominator has a name: ' + x);
+  });
+  full.forEach((x) => H.ok(!/^[a-z]/.test(x), t + ': a step starts with a capital: ' + x));
+  H.ok(!/^\d+\.\d+\.\d/.test(key), t + ': the mistake is a number: ' + key);
+  const mk = /^(?:QR )?(\d+ \d+\/\d+|\d+\/\d+|[\d,]*\.?\d+)(?: (?:L|m|cm|km|kg|ml))? = /.exec(key);
+  if (mk && !p.choices && p.boxes.length && !/not (?:written|changed)|same value|not fully simplified/.test(key)) {
+    const a = s.answer.length === 3 ? s.answer[0] + ' ' + s.answer[1] + '/' + s.answer[2] : s.answer.length === 2 && p.meta.format === 'fraction' ? s.answer.join('/') : s.answer.length === 1 ? s.answer[0] : null;
+    if (a != null && ratio(a) != null && t !== 'fractions_numline') H.ok(ratio(a) !== ratio(mk[1]), t + ': the mistake is not the right answer: ' + key);
+  }
+  // Forgot to carry / to break a whole: only where there is one to carry or break
+  const two = /^(?:\d+ )(\d+\/\d+) [+−] (?:\d+ )(\d+\/\d+) = /.exec(p.frame || '');
+  if (two && /Forgot to carry/.test(key)) H.ok(ratio(two[1]) + ratio(two[2]) >= 1 - 1e-9, t + ': there is a whole to carry: ' + p.frame);
+  if (two && /Forgot to break/.test(key)) H.ok(ratio(two[1]) < ratio(two[2]), t + ': there is a whole to break: ' + p.frame);
+  p.steps.forEach((x) => { const m = /^(\d+\/\d+) − (\d+\/\d+)(?: =|$)/.exec(x.change); if (m) H.ok(ratio(m[1]) >= ratio(m[2]), t + ': a step never takes more than there is: ' + x.change); });
+  if (/number of digits/.test(key)) { const n = p.answer.match(/\d+\.\d+|\d+/g).map((x) => x.replace('.', '').length); H.ok(new Set(n).size > 1, t + ': digits of different lengths: ' + p.answer); }
+  // no two choices are the same amount ("10 tenths" and "1 whole" are, in the ten for one questions)
+  if (p.choices && p.choices.items && p.choices.style !== 'rows' && !/___|= \?/.test(p.prompt)) {
+    const v = p.choices.items.map((x) => ({ '3 thirds': 1, '4 quarters': 1, '6 sixths': 1, '5 fifths': 1, 'two fourths': 0.5, 'one half': 0.5 }[x] || tenths(x))).filter((x) => x != null);
+    if (!/simplest|unit fraction|improper|mixed/.test(p.prompt)) H.ok(new Set(v).size === v.length, t + ': no two choices are the same amount: ' + p.choices.items.join(', '));
+  }
+  // parts that are not equal: the shaded amount is not close to the fraction asked
+  if (t === 'fractions_equal_shape' && /Is |Does /.test(p.prompt)) {
+    const r = [...p.picture.matchAll(/<rect x="[\d.]+" y="[\d.]+" width="([\d.]+)" height="([\d.]+)" fill="([^"]+)"/g)].map((m) => [m[1] * m[2], m[3] !== '#fff']);
+    if (r.length > 1 && Math.max(...r.map((x) => x[0])) / Math.min(...r.map((x) => x[0])) > 1.05) {
+      const q = r.filter((x) => x[1]).reduce((u, x) => u + x[0], 0) / r.reduce((u, x) => u + x[0], 0), v = /half/.test(p.prompt) ? 0.5 : /three/.test(p.prompt) ? 0.75 : 0.25;
+      H.ok(Math.abs(q - v) > 0.045, t + ': unequal parts are clearly not ' + v + ': ' + q.toFixed(3));
+    }
+  }
+}
+// every fractions module: its solver, then the words
+function withWords(solve) { const o = {}; Object.keys(solve).forEach((t) => { o[t] = (p, H) => { const s = solve[t](p, H); words(p, s, H); return s; }; }); return o; }
+
+module.exports = { strand: 'fractions', solve: withWords(solve), params, pages, leak, extra, withWords };
 
 // ---------------------------------------------------------- run alone: node lessons/regen/strands/fractions_test.js 60
 if (require.main === module) {

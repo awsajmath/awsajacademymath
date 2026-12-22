@@ -66,7 +66,8 @@
     if (!R.TYPES[type].formLadder && !R.TYPES[type].ownOrder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
     var r = rangeOf(P.grade), own = size[at] || { max: 0, dp: 0 };
     var ai = tiers.indexOf(at);
-    tiers = tiers.filter(function (i, j) { return j >= ai || (size[i].max <= Math.max(r.max, own.max) && size[i].dp <= Math.max(r.dp, own.dp) && size[i].max <= Math.max(own.max, 10) * 10); });
+    // (ownOrder 'all', the fraction types: every tier stays, 1/2 of 900 ml is easier than 3/8 of QR 320)
+    if (R.TYPES[type].ownOrder !== 'all') tiers = tiers.filter(function (i, j) { return j >= ai || (size[i].max <= Math.max(r.max, own.max) && size[i].dp <= Math.max(r.dp, own.dp) && size[i].max <= Math.max(own.max, 10) * 10); });
     return (CORE[key] = { tiers: tiers, at: tiers.indexOf(at), model: model });
   }
 
