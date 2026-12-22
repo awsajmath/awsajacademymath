@@ -1249,10 +1249,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 0. 10; 20",
+       "answer": "10; 10; 20",
        "accept": [
-        "1; 0. 10; 20",
-        "1, 0. 10, 20"
+        "10; 10; 20",
+        "10, 10, 20"
        ],
        "paper_answer": "20",
        "answer_full": "2 × 5 = 10. 10 × 2 = 20.",
@@ -1887,10 +1887,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 0. 10; 70",
+       "answer": "10; 10; 70",
        "accept": [
-        "1; 0. 10; 70",
-        "1, 0. 10, 70"
+        "10; 10; 70",
+        "10, 10, 70"
        ],
        "paper_answer": "70",
        "answer_full": "2 × 5 = 10. 10 × 7 = 70.",

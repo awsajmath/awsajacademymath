@@ -6727,9 +6727,10 @@
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8; 6",
        "accept": [
-        "1"
+        "8; 6",
+        "8, 6"
        ],
        "paper_answer": "2 + 6 = 8, 8 − 2 = 6",
        "answer_full": "2 + 6 = 8, 8 − 2 = 6",
@@ -7090,9 +7091,10 @@
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "9; 6",
        "accept": [
-        "1"
+        "9; 6",
+        "9, 6"
        ],
        "paper_answer": "9 = 3 + 6, 6 = 9 − 3",
        "answer_full": "9 = 3 + 6, 6 = 9 − 3",

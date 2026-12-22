@@ -840,6 +840,33 @@
     }
     return null;
   }
+  // number sentences: "6 + 1 = 7. 7 marbles" gives 6, 1, 7 for "[ ] + [ ] = [ ]", never 1 + 7 = 7 (the page builder has the
+  // same rule: render_sheet2._true_answers)
+  const N1 = '\\d[\\d,]*(?:\\.\\d+)?', SUM1 = N1 + '(?:\\s*[-+×÷]\\s*' + N1 + ')*';
+  const SENT = new RegExp('(?:^|[a-z.:;?!]\\s)\\s*(' + SUM1 + '(?:\\s*=\\s*' + SUM1 + ')+)(?!\\s*[-+×÷=/%²³(]|[\\d,.]*\\d|\\s*r\\b|\\s*\\?|\\s*(?:tens?|ones?|hundreds?|thousands?|tenths?|hundredths?)\\b)', 'gi');
+  function sumOf(x) {                            // × and ÷ first, then + and −
+    const t = x.replace(/,/g, '').match(/\d+(?:\.\d+)?|[-+×÷]/g), s = [+t[0]];
+    for (let i = 1; i < t.length; i += 2) { const v = +t[i + 1]; if (t[i] === '×') s.push(s.pop() * v); else if (t[i] === '÷') s.push(s.pop() / v); else s.push(t[i] === '-' ? -v : v); }
+    return s.reduce((a, b) => a + b, 0);
+  }
+  function badLines(boxes, vals) {               // the lines of these boxes that make a false number sentence
+    const SEL = '.box, .sbox, .mg-blank', lines = new Set(boxes.map(b => b.parentNode.closest('p, .frame, .u, li, .cband, .atxt, .ctxt, .wtxt, .etxt, .say') || b.parentNode));
+    return [...lines].filter(l => {
+      const c = l.cloneNode(true), was = [...l.querySelectorAll(SEL)];
+      [...c.querySelectorAll(SEL)].forEach((x, i) => x.replaceWith(' ' + (/^\d/.test(vals.get(was[i]) || '') ? vals.get(was[i]) : '\u25a1') + ' '));
+      c.querySelectorAll('.jbox').forEach(x => x.replaceWith(' ' + (x.getAttribute('data-an') || x.textContent.replace(/\s+/g, '')) + ' '));      // one box per digit
+      c.querySelectorAll('.sfrac').forEach(x => x.replaceWith(' / ')); c.querySelectorAll('.answer, template, svg').forEach(x => x.remove());
+      const t = flat(textOf(c)); let m; SENT.lastIndex = 0;
+      while ((m = SENT.exec(t))) {
+        const v = m[1].split('=').map(sumOf), q = m[1].replace(/,/g, '').match(/^(\d+)\s*÷\s*(\d+)\s*=\s*(\d+)$/);
+        if (q && Math.floor(q[1] / q[2]) === +q[3]) continue;      // the quotient of a problem with a remainder
+        if (/\bof\s*$/.test(t.slice(0, m.index + m[0].indexOf(m[1])))) continue;                        // "1/4 of 8 = 2"
+        if (!/[-+×÷]/.test(m[1])) return true;                     // "9 = 9" or "5 = 9" is no sentence: the space holds words or letters ("x + 5 = 9")
+        if (v.some(x => Math.abs(x - v[0]) > 1e-9)) return true;
+      }
+      return false;
+    });
+  }
   const cache = new WeakMap();
   function solve(prob, ans, sheet) {
     if (cache.has(prob)) return cache.get(prob);
@@ -850,7 +877,16 @@
     // a space in a stacked fraction takes the answer's fraction with the same printed part ("2/4 = [ ]/8")
     S.boxes.forEach(b => { if (!vals.has(b) && b.closest('.sfrac')) { const v = byFraction(b, ans || ''); vals.set(b, v || ''); } });
     const all = [...S.cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
-    const tryMap = (list, a) => { const v = assign(list.length, a, seen); if (v) list.forEach((s, i) => { if (!vals.has(s)) vals.set(s, v[i]); }); return !!v; };
+    const own = b => S.boxes.includes(b) && !pre(b);
+    const tryMap = (list, a) => {
+      const v = assign(list.length, a, seen); if (!v) return false;
+      const free = list.filter(s => !vals.has(s)), put = w => list.forEach((s, i) => { if (free.includes(s)) vals.set(s, w[i]); }), bx = free.filter(own);
+      const ok = () => !bx.length || !badLines(bx, vals).length;
+      put(v); if (ok()) return true;
+      const t = nums(a);                         // the numbers next to each other in the answer that make it true
+      for (let i = 0; i + list.length <= t.length; i++) { put(t.slice(i, i + list.length)); if (ok()) return true; }
+      free.forEach(s => vals.delete(s)); return false;
+    };
     if (ans && all.length && !all.every(s => vals.has(s))) {
       if (!tryMap(all, ans)) {
         const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
@@ -867,6 +903,7 @@
         if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
       }
     }
+    badLines(S.boxes.filter(own), vals).forEach(l => S.boxes.forEach(b => { if (own(b) && l.contains(b)) vals.delete(b); }));   // never show a wrong number
     const ch = choicesOf(prob, sheet, ans);
     const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
     cache.set(prob, r); return r;
