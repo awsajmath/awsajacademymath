@@ -742,7 +742,9 @@
     if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
+      const pw = src.from === 'write' && PVLEAD.test(String((src.steps[0] || {}).text || '')) ? pvWrite(src, P, A) : null; if (pw && pw.none) return { kind: 'words', ans: ansCore(A), html: '' };   // the See it picture stays beside the words; "1 hundred = □ tens": 10 strips, never one ten rod
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
+      if (pw && !src.pic) return pw;
       const sm = sumOf(src, P, keys); if (sm) return sm;
       const amm = amountModel(src, P, A); if (amm) return amm;
       const spm = splitModel(src, P, A); if (spm) return spm;
@@ -825,6 +827,7 @@
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
     if (/tens|ones|hundreds|thousands|digit|value|partition|write the number|place/.test(allLow)) {
+      if (src.from === 'write') { const w = pvWrite(src, P, A); if (w) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
     }
@@ -2372,28 +2375,70 @@
         `<path class="ps-ah" d="M${bx},${by} L${bx + ah * 1.6},${by - ah} L${bx + ah * 1.6},${by + ah} Z" fill="${C.now}" stroke="${C.now}" stroke-width="2" stroke-linejoin="round"/>` + T(x0 + D * cw + 14, 190, '× ' + fmt(p.k), ` font-size="30"` + roleTxt('now')); }
     return s + '</svg>';
   }
+  // the Write it chart (22 Dec): it holds the number the written steps work on ("Write 408,056 in a place value chart."), never the
+  // answer's first number (400,000), and lights the columns, values and commas each step names. {none}: a unit fact ("Split 1
+  // hundred into tens") or an exchange has no digits to read, so the See it picture stays beside its words
+  const PVLEAD = /\bplace value chart\b|^Find the \d in \d|^Say \d[\d,]*\. Find the|^(?:Millions|(?:Hundred |Ten )?thousands|Hundreds|Tens): \d|^Split [\d,]+ at the comma|^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b|^Split 1 (?:hundred|thousand)\b|^Ring (?:a|each) group of 10\b|\b(?:write|goes over the hundreds:) \d/i;
+  function pvWrite(src, P, A) {
+    const tx = src.steps.map(x => String(x.text || '')), N0 = '(\\d{1,3}(?:,\\d{3})+|\\d+)', v = x => +String(x).replace(/,/g, ''); if (!tx.length) return null;
+    const all = tx.join(' '), last = tx[tx.length - 1];
+    if (/^(?:Split 1 |Ring (?:a|each) group|Count in \d|Count the (?:hundred|ten|thousand)|10 )|\beach (?:ring|strip|thousand|hundred) is\b|\bexchange/i.test(tx[0]) || /\bexchange\b/i.test(all)) return { none: true };
+    let list = tx.map(t => new RegExp('^' + N0 + ': the \\d is ').exec(t)).filter(Boolean).map(m => v(m[1])), m;
+    if (!list.length && (m = new RegExp('^(?:Write|Say|Partition|Read|Split|Look at|Find the \\d in) ' + N0 + '\\b').exec(tx[0])) && v(m[1]) >= 10) list = [v(m[1])];
+    if (!list.length && (m = new RegExp('\\bnum(?:ber|eral)s? (?:is|are) ' + N0 + '(?: and ' + N0 + ')?').exec(last))) list = [m[1], m[2]].filter(Boolean).map(v);
+    if (!list.length && /^(?:Millions|(?:Ten |Hundred )?thousands|Hundreds|Tens): \d/i.test(tx[0])) list = nums(A).slice(0, 1);
+    if (!list.length && /^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b/i.test(tx[0]) && (m = new RegExp('= ' + N0 + '\\.?$').exec(last)) && !/\+[^=]*$/.test(last)) list = [v(m[1])];
+    list = list.filter(x => Number.isInteger(x) && x >= 10 && x < 1e7); if (!list.length || list.length > 3) return null;
+    const D = String(Math.max(...list)).length, pn = nums(P), hide = !list.every(n => pn.some(x => near(x, n))) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
+    const COL = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 };
+    let row = 0, groups = 0; const seen = {}, steps = tx.map((t, k) => { const now = new Set(), vals = new Set(), L = t.toLowerCase();
+      const wr = /\bwrite ((?:\d, )+\d)/i.exec(t), nm = list.findIndex(n => new RegExp('(^|[^\\d,])' + fmt(n) + '(?![\\d]|,\\d)').test(t)); if (list.length > 1 && k < tx.length - 1) { const q = wr ? list.indexOf(+wr[1].replace(/\D/g, '')) : nm; if (q >= 0) row = q; }
+      const n = String(list[row]), dg = j => +(n[n.length - 1 - j] || 0);
+      const c3 = /\bcount 3 (?:more )?places\b/i.test(t), g1 = /:\s*(?:write )?(\d{1,3})\.|\bwrite (\d{1,3})\.|\bneeds 3 digits/i.exec(t);
+      if (c3) { [0, 1, 2].forEach(i => now.add(groups * 3 + i)); groups++; }
+      else if (/\bin the millions group\b/.test(L)) now.add(6);
+      else if (/\b(?:millions|thousands|ones) (?:group|part): /.test(L)) for (const w of L.matchAll(/\b(millions|thousands|ones) (?:group|part): /g)) { const g = { millions: 2, thousands: 1, ones: 0 }[w[1]]; [0, 1, 2].forEach(i => now.add(g * 3 + i)); }
+      else if (hide && g1 && !/\b(?:millions|thousands|hundreds|tens|ones): \d\b/.test(L) && D > 3) { const g = /million/.test(L) ? 2 : /thousand/.test(L) ? 1 : 0; [0, 1, 2].forEach(i => now.add(g * 3 + i)); }
+      else for (const w of L.matchAll(/\b(million|hundred thousand|ten thousand|thousand|hundred|ten|one)(s?)\b/g)) { const j = COL[w[1]]; if (w[2] || /\d $/.test(L.slice(0, w.index)) || /\b(?:the|0) $/.test(L.slice(0, w.index)) && /^ (?:digit|place|column|part)/.test(L.slice(w.index + w[0].length))) now.add(j); }
+      if (/\blast 2 digits\b/i.test(t)) [1, 0].forEach(j => now.add(j));
+      if (k < tx.length - 1 && !/^Split/.test(tx[0])) nums(t).forEach(x => { for (let j = 0; j < n.length; j++) if (dg(j) && x === dg(j) * 10 ** j && (j || new RegExp('(?:\\+|ones (?:is|are)|one is) ' + x + '\\b').test(t)) && x !== list[row]) { now.add(j); vals.add(j); } });
+      if (k < tx.length - 1) for (const w of t.matchAll(/(?:^|: |: write |write )(\d{1,3})(?= (?:is|in|before|after)\b|\.)/gi)) { const p = n.length % 3 || 3, i = [n.slice(0, p)].concat(n.slice(p).match(/\d{3}/g) || []).findIndex((x, q, a) => +x === +w[1] && (q ? w[1].length === 3 : true) && !((a.length - 1 - q) * 3 < n.length && seen[row] && seen[row].has((a.length - 1 - q) * 3))); if (D > 3 && i >= 0) { const g = Math.ceil(n.length / 3) - 1 - i; [0, 1, 2].forEach(z => now.add(g * 3 + z)); } }   // "481 is four hundred eighty-one": the thousands group
+      if (/\bvalue of each digit|\bwrite each value\b/i.test(t)) for (let j = 0; j < n.length; j++) if (dg(j)) { now.add(j); vals.add(j); }
+      if (/\bread the digits\b|\bfrom the left\b/i.test(t) || wr) for (let j = 0; j < n.length; j++) now.add(j);
+      if (k === tx.length - 1) { now.clear(); const a = nums(t); for (let j = 1; j < n.length; j++) if (dg(j) && a.some(x => x === dg(j) * 10 ** j) && a.some(x => x !== list[row])) vals.add(j); if (vals.size > 1 && dg(0) && a.includes(dg(0))) vals.add(0);
+        list.forEach((n2, i) => { if (list.length > 1) for (let j = 1; j < String(n2).length; j++) { const d = +String(n2)[String(n2).length - 1 - j]; if (d && (seen[i] || new Set()).has(j) && (seen[i] || []).size === 1 && a.includes(d * 10 ** j)) (seen['v' + i] = seen['v' + i] || new Set()).add(j); } });
+        if (list.length > 1) vals.clear(); }
+      const C2 = [...now].filter(j => j < D); C2.forEach(j => { (seen[row] = seen[row] || new Set()).add(j); }); vals.forEach(j => { (seen['v' + row] = seen['v' + row] || new Set()).add(j); });
+      return { now: C2, row, groups, vals: list.map((_, i) => [...(seen['v' + i] || [])]), shown: list.map((_, i) => [...(seen[i] || [])]) }; });
+    return { kind: 'pv', list, ans: A, blocks: list.length === 1 && list[0] < 1000, hide, steps, commas: /\bcomma\b/i.test(all) };
+  }
   // place-value chart: one row per number, the place shown now lit; base-ten blocks for one number under 1,000
   function drawPV(p, st) {
-    const D = String(Math.max(...p.list)).length, cw = Math.min(150, 700 / D), x0 = 500 - D * cw / 2 + 60, rh = 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    const W = p.steps ? p.steps[Math.min(st.k, p.steps.length - 1)] : null;   // the Write it chart: what each step names
+    const anyV = W && p.steps.some(x => x.vals.some(a => a.length)), D = String(Math.max(...p.list)).length, cw = Math.min(150, (D > 5 ? 860 : 700) / D), x0 = 500 - D * cw / 2 + (D > 5 ? 0 : 60), rh = anyV ? 116 : 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    const PL = PLACE.concat('millions'), on = j => W ? W.now.includes(j) : st.now.includes(j), was = j => W ? W.shown.some(a => a.includes(j)) : st.done.includes(j);
     let s = svgOpen(H, 'ps-pv', 'place value chart');
-    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = st.now.includes(j), done = st.done.includes(j);
+    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = on(j), done = was(j);
       s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
-      s += T(x + cw / 2, 50, PLACE[j], ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done')); }
+      const two = PL[j].split(' '), fz = cw < 125 ? 19 : cw < 150 ? 22 : 26, o = ` text-anchor="middle" font-size="${two[1] ? Math.min(fz, 21) : fz}"` + roleTxt(now ? 'now' : 'done');
+      s += two[1] ? T(x + cw / 2, 37, two[0], o) + T(x + cw / 2, 58, two[1], o) : T(x + cw / 2, 50, PL[j], o); }
     // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
-    const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
-    if (st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+    const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = !W && st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
+    if (!W && st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
     p.list.forEach((n, i) => {
-      const t = String(n), y = 64 + (i + 1) * rh - 18, win = st.final && (ansN.includes(n) && p.list.length > 1);
-      if (st.final && p.list.length === 1) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+      const t = String(n), y = 64 + i * rh + 64, win = !W && st.final && (ansN.includes(n) && p.list.length > 1);
+      if (st.final && p.list.length === 1 && (!W || ansN.includes(n))) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>`;
       if (win) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>` + T(x0 + D * cw + 24, y - 8, '✓', ` font-size="40" fill="${C.res}"`);
-      for (let k = 0; k < t.length; k++) { const j = t.length - 1 - k, x = x0 + (D - 1 - j) * cw + cw / 2;
-        if (p.hide && !st.final && !st.now.includes(j) && !st.done.includes(j)) continue;     // never the answer early: a digit only once its place is read
-        s += T(x, y, t[k], ` text-anchor="middle" font-size="52"` + roleTxt(st.now.includes(j) ? 'now' : 'given')); }
+      for (let k = 0; k < t.length; k++) { const j = t.length - 1 - k, x = x0 + (D - 1 - j) * cw + cw / 2, now = on(j) && (!W || W.row === i);
+        if (p.hide && !st.final && !(W ? W.shown[i].includes(j) : st.now.includes(j) || st.done.includes(j))) continue;     // never the answer early: a digit only once its place is read
+        s += T(x, y, t[k], ` text-anchor="middle" font-size="52"` + roleTxt(now ? 'now' : 'given'));
+        if (W && p.commas && j && j % 3 === 0 && W.groups * 3 >= j) s += T(x + cw / 2, y, ',', ` text-anchor="middle" font-size="60"` + roleTxt(st.final ? 'res' : 'now'));
+        if (W && W.vals[i].includes(j)) s += T(x, y + 38, fmt(+t[k] * 10 ** j), ` text-anchor="middle" font-size="${cw < 125 ? 25 : 28}"` + roleTxt(st.final ? 'res' : now ? 'now' : 'given')); }
     });
     if (p.list.length === 2 && st.final && p.sign) s += tag(x0 - 70, 64 + rh * 1.5 + 6, p.sign, 'res', 48);
     if (p.blocks) {   // hundreds as flats, tens as rods, ones as cubes, under their columns
       const n = p.list[0], by = 80 + p.list.length * rh + 30;
-      for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = st.now.includes(j) || st.done.includes(j) || st.final;
+      for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = on(j) || was(j) || st.final || (W && !p.hide);
         const col = B10C[2 - j] ? B10C[2 - j][0] : C.given, op = lit ? 1 : 0.35;
         for (let q = 0; q < d; q++) {
           if (j === 2) s += `<rect class="ps-b10" x="${x + 8 + (q % 3) * 14}" y="${by + Math.floor(q / 3) * 14}" width="${cw * 0.55}" height="${cw * 0.55}" fill="${col}" opacity="${op}" stroke="#222" stroke-width="2"/>`;
