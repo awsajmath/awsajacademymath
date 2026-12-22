@@ -10,17 +10,22 @@
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
-  const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  const { esc, clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   // when the controls stack (labels over them), "A tap" goes over its buttons too, so both controls share one row
   if (!document.getElementById('tk-css-hundred')) {
     const st = document.createElement('style'); st.id = 'tk-css-hundred';
     st.textContent = `.wyt[data-tool="hundred"] .wy-vals.wy-stack .wy-c[data-ck="tap"] { flex-direction: column; align-items: center; gap: 2px; }
-.wyt[data-tool="hundred"] .wy-vals.wy-stack .wy-c[data-ck="tap"] .wy-cl { font-size: calc(16px * var(--z, 1)); line-height: 1.1; }`;
+.wyt[data-tool="hundred"] .wy-vals.wy-stack .wy-c[data-ck="tap"] .wy-cl { font-size: calc(16px * var(--z, 1)); line-height: 1.1; }
+.wyt .hc-c { stroke: #111827; stroke-width: 2.5; cursor: pointer; }
+.wyt .hc-c.hid { fill: #ffffff; } .wyt .hc-hid { fill: var(--q-soft); stroke: var(--q); stroke-width: 4; stroke-dasharray: 9 6; pointer-events: none; }
+.wyt .hc-tok { stroke: #111827; stroke-width: 3; pointer-events: none; } .wyt .hc-halo { fill: #ffffff; pointer-events: none; }
+.wyt .hc-n { fill: #0b0f16; font-weight: 700; pointer-events: none; } .wyt .hc-n.lt { fill: #ffffff; } .wyt .hc-q { fill: var(--q); font-weight: 700; pointer-events: none; }
+.wyt .hc-edge { fill: none; stroke: #111827; stroke-width: 5; pointer-events: none; }`;
     document.head.appendChild(st);
   }
   const Q = 72, P = 12;
   const RANGES = [['1', '1 to 100'], ['0', '0 to 99'], ['120', '1 to 120']];
-  const name = s => s.rows === 12 ? '120 chart' : s.start === 0 ? '0 to 99 chart' : '100 square';
+  const name = s => s.rows === 12 ? '120 chart' : s.start === 0 ? '0 to 99 chart' : '1 to 100 chart';
   function geo(s) { const n = s.r1 - s.r0 + 1; return { W: 10 * Q + 2 * P, H: n * Q + 2 * P, at: v => { const k = v - s.start, r = Math.floor(k / 10) - s.r0, c = k % 10; return [P + c * Q, P + r * Q]; } }; }
   const onChart = (s, v) => v >= s.start + s.r0 * 10 && v < s.start + (s.r1 + 1) * 10;
   const inRange = (s, v) => v >= s.start && v < s.start + s.rows * 10;
@@ -31,9 +36,15 @@
     if (w.length >= 2) { const rowOf = v => clamp(Math.floor((v - start) / 10), 0, rows - 1); s.r0 = rowOf(Math.min(w[0], w[1])); s.r1 = rowOf(Math.max(w[0], w[1])); }
     return s;
   }
+  // Tim's picture (22 Dec): the columns carry the colours, so the ones digit is easy to see: 5s and 10s bright green, the other
+  // even numbers tan, the odd numbers white; big dark numbers, dark lines. A marked number wears a round chip on its square
+  // (white rim), so a mark is clear on every column: shaded yellow, multiples light blue, a step's own colours, the answer blue
+  const GREEN = '#35e135', TAN = '#f0dc9a', colFill = v => { const d = v % 10; return d % 5 === 0 ? GREEN : d % 2 === 0 ? TAN : '#ffffff'; };
+  const CHIP = { on: '#ffd21f', mult: '#9ed0ff' };
+  const inkOn = c => { const m = /^#([0-9a-f]{6})$/i.exec(c || ''); if (!m) return ''; const n = parseInt(m[1], 16); return 0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255) > 130 ? '' : ' lt'; };
   const isHid = (ctx, v) => ctx.s.hid.includes(v) && !ctx.shown('q' + v);
   const def = {
-    key: 'hundred', title: '100 square', icon: '💯', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-hundred',
+    key: 'hundred', title: '1 to 100 chart', icon: '💯', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-hundred',
     titleFor: (k, cfg) => name({ rows: int(cfg.end, 100) >= 120 ? 12 : 10, start: int(cfg.start, 1) === 0 ? 0 : 1 }),
     winW: (ctx, AW) => Math.min(AW * 0.5, 720),
     init(cfg) {
@@ -87,31 +98,9 @@
       });
       return out;
     },
-    // Show me (M18, the Part A demo look): a + b or a − b on the chart, the problem's own numbers. Start on a (yellow), jump
-    // the tens a row at a time (orange arrows), count on or back the ones (green), land on the answer (blue) and say why
-    demo(ctx, P) {
-      const ex = P && P.ex; if (!ex || (ex.op !== '+' && ex.op !== '-') || !ctx.start) return null;
-      const S0 = JSON.parse(ctx.start), lo = S0.start, hi = S0.start + S0.rows * 10 - 1;
-      let { a, b, r } = ex; const miss = ex.miss === 'b' || b == null;
-      if (miss) { if (!Number.isInteger(r) || !Number.isInteger(a)) return null; b = ex.op === '+' ? r - a : a - r; }
-      else r = ex.op === '+' ? a + b : a - b;
-      if (![a, b, r].every(Number.isInteger) || b <= 0 || b > 99 || a < lo || r < lo || a > hi || r > hi) return null;
-      const up = ex.op === '-', t = Math.floor(b / 10), o = b % 10, sg = up ? '−' : '+', E = TK.EQ, SP = (c, x) => `<span class="dm-${c}">${x}</span>`;
-      const C = { y: '#fde68a', o: '#ffd8b5', g: '#cdeedb', a: '#9fc0f2' }, mid = a + (up ? -10 : 10) * t;
-      const rowOf = v => Math.floor((v - lo) / 10);
-      const fit = S => { S.r0 = Math.max(0, Math.min(S.r0, rowOf(Math.min(a, r)))); S.r1 = Math.min(S.rows - 1, Math.max(S.r1, rowOf(Math.max(a, r)))); };
-      const steps = [{ say: `Start at ${SP('y', a)}.`, run: S => { fit(S); S.jumps = []; S.sh = {}; S.sh[a] = C.y; } }];
-      if (t) steps.push({ say: `${up ? 'Jump up' : 'Jump down'} ${t} row${t === 1 ? '' : 's'}: ${up ? 'take away' : 'add'} ${SP('o', t * 10)}.` +
-        (t <= 4 ? ` ${Array.from({ length: t }, (_, i) => a + (up ? -10 : 10) * (i + 1)).join(', ')}.` : ` ${a} ${sg} ${t * 10} = ${mid}.`),
-        run: S => { for (let i = 0; i < t; i++) { const f = a + (up ? -10 : 10) * i, g = f + (up ? -10 : 10); S.jumps.push([f, g]); S.col['j' + (S.jumps.length - 1)] = '#e07a1f'; S.sh[g] = C.o; } S.sh[mid] = C.o; } });
-      if (o) steps.push({ say: `Count ${up ? 'back' : 'on'} ${SP('g', o)}: ${Array.from({ length: o }, (_, i) => mid + (up ? -1 : 1) * (i + 1)).join(', ')}.`,
-        run: S => { for (let i = 1; i <= o; i++) S.sh[mid + (up ? -i : i)] = C.g; } });
-      const so = miss ? `So ${a} ${sg} ${SP('a', b)} = ${r}.` : `So ${a} ${sg} ${b} = ${SP('a', r)}.`;
-      steps.push({ say: (miss ? `${SP('o', t * 10)} and ${SP('g', o)} make ${SP('a', b)}.` : `We land on ${SP('a', r)}.`) + `<br>${so}`,
-        run: S => { S.sh[r] = C.a; S.rev['q' + r] = true; } });
-      const eq = miss ? done => `${E.g(a)}${E.op(ex.op)}${E.a(b, done)}<span class="eq-op">=</span>${E.g(r)}` : done => `${E.g(a)}${E.op(ex.op)}${E.g(b)}<span class="eq-op">=</span>${E.a(r, done)}`;
-      return steps.length >= 2 && steps.length <= 6 ? { eq, steps } : null;
-    },
+    // Show me: the plan is worked out in tk/chartplan.js (add, take away, 10 more / less, the next number, missing numbers of a
+    // count, multiples, common multiples, primes), checked against the problem's answer
+    demo: (ctx, P) => ctx.start && window.AwsajChart ? window.AwsajChart.hundred(JSON.parse(ctx.start), P) : null,
     // the chart reaches the sum's numbers (a 1 to 100 square for 95 + 12 becomes the 120 chart; a window shows their rows)
     fromSum(c, ex) {
       if (ex.op !== '+' && ex.op !== '-') return null;
@@ -125,10 +114,13 @@
       let g = '';
       for (let r = s.r0; r <= s.r1; r++) for (let c = 0; c < 10; c++) {
         const val = s.start + r * 10 + c, [x, y] = G.at(val), hid = isHid(ctx, val), sh = s.sh[val], mult = s.mult > 0 && val > 0 && val % s.mult === 0;
-        const cls = 'hs-c' + (hid ? ' hid' : sh === 1 ? ' on' : mult && !sh ? ' mult' : '');
-        g += `<g data-v="${val}"><rect class="${cls}" x="${x}" y="${y}" width="${Q}" height="${Q}"${!hid && sh && sh !== 1 ? ` style="fill:${sh}"` : ''}/>` +
-          `<text class="${hid ? 'hs-q' : sh || mult ? 'hs-n' : 'hs-n dk'}" x="${x + Q / 2}" y="${y + Q / 2 + 1}" font-size="${String(val).length > 2 ? 28 : 32}" text-anchor="middle" dominant-baseline="middle">${hid ? '?' : val}</text></g>`;
+        const chip = hid ? null : sh ? (sh === 1 ? CHIP.on : esc(sh)) : mult ? CHIP.mult : null, cx = x + Q / 2, cy = y + Q / 2, w3 = String(val).length > 2;
+        g += `<g data-v="${val}"><rect class="hc-c${hid ? ' hid' : chip ? ' on' : ''}" x="${x}" y="${y}" width="${Q}" height="${Q}"${hid ? '' : ` style="fill:${colFill(val)}"`}/>` +
+          (hid ? `<rect class="hc-hid" x="${x + 6}" y="${y + 6}" width="${Q - 12}" height="${Q - 12}" rx="10"/>` : '') +
+          (chip ? `<g data-chip="${val}"><circle class="hc-halo" cx="${cx}" cy="${cy}" r="34"/><circle class="hc-tok" cx="${cx}" cy="${cy}" r="30" style="fill:${chip}"/>` : '') +
+          `<text class="${hid ? 'hc-q' : 'hc-n' + (chip ? inkOn(chip) : '')}" x="${cx}" y="${cy + 1}" font-size="${w3 ? (chip ? 30 : 36) : chip ? 38 : 44}" text-anchor="middle" dominant-baseline="central">${hid ? '?' : val}</text>${chip ? '</g>' : ''}</g>`;
       }
+      g += `<rect class="hc-edge" x="${P}" y="${P}" width="${10 * Q}" height="${(s.r1 - s.r0 + 1) * Q}"/>`;
       s.jumps.forEach((j, i) => {
         const [a, b] = j; if (!onChart(s, a) || !onChart(s, b)) return;
         const [ax, ay] = G.at(a), [bx, by] = G.at(b), down = b > a, vert = ax === bx, c = s.col['j' + i];

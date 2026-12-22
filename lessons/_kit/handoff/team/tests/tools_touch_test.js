@@ -2058,6 +2058,104 @@ async function geoboardDemo(b) {
   }
 }
 
+// ---------------------------------------------------------------- 22: the multiplication chart and the 1 to 100 chart
+async function chartDemo(b) {
+  if (!KEYS.includes('multchart') && !KEYS.includes('hundred')) return;
+  console.log('22. Multiplication chart and 1 to 100 chart: a Show me plan for every kind of problem, no plan when the numbers do not agree with the answer, each step animates and lands on the still picture');
+  const { ctx, p } = await open(b); if (KEYS.includes('multchart')) await tool(p, 'multchart'); else await tool(p, 'hundred');
+  const M = o => Object.assign({ k: 'multchart' }, o), H = o => Object.assign({ k: 'hundred' }, o);
+  // [text, answer, set-up, want: { kind, n steps, last words, eq answer boxes, blue: the numbers marked blue at the end }]
+  const CASES = [
+    ['7 × 9 =', '', M({ hit: [7, 9] }), { kind: 'mul', n: 3, last: 'So 7 × 9 = 63.', eq: ['63'], blue: [63] }],
+    ['Find the missing number. 6 × ? = 24', '4', M(), { kind: 'miss', n: 3, last: 'So 6 × 4 = 24.', eq: ['4'], blue: [4] }],
+    ['36 ÷ 4 =', '9', M(), { kind: 'div', n: 3, last: 'So 36 ÷ 4 = 9.', eq: ['9'], blue: [9] }],
+    ['26 ÷ 4 =', '6 r 2', M(), { kind: 'rem', n: 4, last: 'So 26 ÷ 4 = 6 r 2.', eq: ['6 r 2'], blue: [6] }],
+    ['4 × 30 =', '120', M(), { kind: 'tens', n: 3, last: '12 × 10 = 120.', eq: ['120'], blue: [12] }],
+    ['5,600 ÷ 80 =', '70', M(), { kind: 'dtens', n: 3, last: 'So 5,600 ÷ 80 = 70.', eq: ['70'], blue: [] }],
+    ['Work out 2 × 9 × 5.', '2 × 5 = 10. 10 × 9 = 90.', M(), { kind: 'chain', n: 4, last: 'So 2 × 9 × 5 = 90.', eq: ['90'], blue: [90] }],
+    ['5 shirts. 2 shorts. How many outfits? ? × ? = ', '5 × 2 = 10', M(), { kind: 'mul', n: 3, last: 'So 5 × 2 = 10.', eq: ['10'], blue: [10] }],
+    ['Circle all the multiples of 9. a) 27b) 36c) 49d) 72', 'a) 27, b) 36 and d) 72', M(), { kind: 'list', n: 3, last: 'The numbers are 27 36 72.', eq: [], blue: [27, 36, 72] }],
+    ['Find the first common multiple of 8 and 12.', '24 (the next is 48)', M(), { kind: 'common', n: 3, last: 'both columns: 24.', eq: ['24'], blue: [24, 24] }],
+    ['Is 24 a multiple of 6?', 'Yes', M(), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Is 51 a multiple of 6?', 'No', M(), { kind: 'is', n: 3, last: 'No, 51 is not a multiple of 6.', eq: ['No'], blue: [] }],
+    ['Find all the factor pairs of 24.', '1 × 24, 2 × 12, 3 × 8, 4 × 6', M(), { kind: 'pairs', n: 4, last: 'All the pairs: 1 × 24 2 × 12 3 × 8 4 × 6.', eq: [], blue: [24, 24, 24] }],
+    ['7 × 9 =', '64', M({ hit: [7, 9] }), null],
+    ['Is 24 a multiple of 6?', 'No', M(), null],
+    ['Find the area.', '24 cm²', M(), null],
+    ['Is 96 a multiple of 4?', 'Yes', M(), null],
+    ['Count in 5s: 5, 10, 15,', '20', H({}), { kind: 'seq', n: 2, last: '15 and 5 more is 20.', eq: [], blue: [20] }],
+    ['Fill in the missing numbers. 605436', '48, 42, 30', H({ multiples: 6 }), { kind: 'seq', n: 4, last: '36 and 6 less is 30.', eq: [], blue: [30, 42, 48] }],
+    ['Start at 71. Subtract 4 each time.', '67, 63, 59', H({}), { kind: 'seq', n: 4, last: '63 and 4 less is 59.', eq: [], blue: [59, 63, 67] }],
+    ['24 + 23 =', '47', H({}), { kind: 'add', n: 4, last: 'So 24 + 23 = 47.', eq: ['47'], blue: [47] }],
+    ['60 − 24 =', '36', H({}), { kind: 'sub', n: 4, last: 'So 60 − 24 = 36.', eq: ['36'], blue: [36] }],
+    ['What is 10 more than 32?', '42', H({}), { kind: 'more', n: 3, last: '10 more than 32 is 42.', eq: ['42'], blue: [42] }],
+    ['I say 10. You say the next number. 10?', '11', H({}), { kind: 'next', n: 3, last: '11 comes after 10.', eq: ['11'], blue: [11] }],
+    ['2 tens and 6 ones. How many?', '26', H({}), { kind: 'place', n: 3, last: '2 tens and 6 ones is 26.', eq: ['26'], blue: [26] }],
+    ['Which number is fifty? Circle. 1550', '', H({}), { kind: 'place', n: 2, last: '5 tens is 50.', eq: ['50'], blue: [50] }],
+    ['Circle the smaller number. 4664', '46', H({}), { kind: 'bigger', n: 3, last: 'So 46 is the smaller number.', eq: ['46'], blue: [46] }],
+    ['Is 38 odd or even?', 'even', H({}), { kind: 'oddeven', n: 3, last: '38 is even.', eq: ['even'], blue: [38] }],
+    ['Circle the multiples of 6: 12, 16, 24, 32, 36', '12, 24, 36', H({}), { kind: 'multiples', n: 3, last: 'Not multiples: 16, 32.', eq: [], blue: [12, 24, 36] }],
+    ['Find the first common multiple of 8 and 12.', '24', H({}), { kind: 'common', n: 3, last: 'In both counts: 24.', eq: ['24'], blue: [24] }],
+    ['Is 24 a multiple of 6?', 'Yes', H({}), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Write the prime numbers to 30.', '2, 3, 5, 7, 11, 13, 17, 19, 23, 29', H({}), { kind: 'primes', n: 4, last: 'The prime numbers to 30 are 2 3 5 7 11 13 17 19 23 29.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
+    ['24 + 23 =', '48', H({}), null],
+    ['Is 38 odd or even?', 'odd', H({}), null],
+    ['Count the dots in the ten frame.', '', H({}), null],
+    ['Circle the bigger number. 3663', '36', H({}), null],
+  ].filter(c => KEYS.includes(c[2].k));
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs[cfg.k], P = { text, ex: TK.probExpr(text), ans: TK.numsIn(answer), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = []; S0.rev = S0.rev || {};
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, mode: 'show' }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); };
+      const blue = () => cfg.k === 'hundred' ? Object.keys(S.sh).filter(v => S.sh[v] === '#1857b8').map(Number)
+        : Object.keys(S.mk || {}).filter(k => S.mk[k] === 'a').map(k => { const [r, c] = k.split('_').map(Number); return r && c ? r * c : r || c; }).concat(S.hit && S.rev.p ? [S.hit[0] * S.hit[1]] : []);
+      const pics = plan.steps.map(st => { st.run(S); return blue(); }), says = plan.steps.map(st => txt(st.say));
+      const eqA = on => { el.innerHTML = plan.eq(on); return [...el.querySelectorAll('.eq-a')].map(x => x.textContent); }, eq0 = eqA(false), eq1 = eqA(true);
+      el.innerHTML = plan.steps[plan.steps.length - 1].say; const x = el.querySelector('.dm-echo');
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0, eq1, blue: pics[pics.length - 1].sort((a, b) => a - b), echo: x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [text, answer, cfg]);
+    const tag = `${cfg.k} "${text.slice(0, 44)}" ("${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the answer box is empty, then ${JSON.stringify(want.eq)} (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(JSON.stringify(r.blue) === JSON.stringify(want.blue), `${tag}: blue at the end: ${want.blue} (${r.blue})`);
+  }
+  ok(!p.errs.length, `chart plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the live tool: each step moves, then stands exactly as the still picture; with reduced motion nothing moves
+  const LIVE = [['multchart', { k: 'multchart', hit: [7, 9] }, '7 × 9 =', '63'], ['hundred', { k: 'hundred' }, '24 + 23 =', '47']].filter(x => KEYS.includes(x[0]));
+  for (const [k, cfg, text, answer] of LIVE) {
+    const still = [];
+    for (const rm of [true, false]) {
+      const o = await open(b, { rm }); await tool(o.p, k);
+      const a = await o.p.evaluate(async ([C, k, cfg, text, answer]) => {
+        const c = eval(C)(k), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = [];
+        const S = d.init(cfg, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S);
+        c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text, ans: window.AwsajTK.numsIn(answer), gives: [], answer }); c.stp = null; c.mode = 'try'; c.loaded = cfg; c.draw();
+        c.v.mrow.querySelector('[data-mode="show"]').click();
+        for (let i = 0; i < c.dplan.steps.length; i++) {
+          if (i) c.v.dm.querySelector('[data-dm="next"]').click();
+          let run = 0; for (let j = 0; j < 8; j++) { await sleep(50); const svg = c.svg(); run = Math.max(run, svg.getAnimations({ subtree: true }).filter(x => x.playState === 'running').length + svg.querySelectorAll('.mo-x').length); }
+          for (let j = 0; j < 70 && (c.svg().querySelector('.mo-x') || c.svg().getAnimations({ subtree: true }).some(x => x.playState === 'running')); j++) await sleep(60);
+          await sleep(60); const e = c.svg().cloneNode(true);
+          out.push({ run, left: e.querySelectorAll('.mo-x').length, pic: [...e.querySelectorAll('rect, circle, text, path')].map(x => [x.tagName, x.getAttribute('class'), x.getAttribute('fill'), x.textContent, x.style.opacity].join('|')).join('\n') });
+        }
+        return out;
+      }, [C, k, cfg, text, answer]);
+      const tag = `${k} Show me ${text}${rm ? ' (reduced motion)' : ''}`;
+      if (rm) { a.forEach(x => still.push(x.pic)); ok(a.every(x => !x.run), `${tag}: nothing moves (${a.map(x => x.run)})`); }
+      else { ok(a.every(x => x.run > 0), `${tag}: every step moves (${a.map(x => x.run)})`); ok(a.every((x, i) => !x.left && x.pic === still[i]), `${tag}: each step ends on the still picture`); }
+      ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+      await o.ctx.close();
+    }
+  }
+}
+
 async function shots(b) {
   if (!SHOTS) return;
   // one tool's shots; a crashed page (a long run) is tried once more
@@ -2080,7 +2178,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
