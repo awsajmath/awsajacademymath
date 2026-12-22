@@ -318,20 +318,15 @@ async function finish(pg, k, cfg, L, remember) {
   await dockCheck(pg, k, L);
   await pg.click(`${P} .ph .x`);
 }
-// arrows: the head is drawn at the very end of its line, tip on the end point, pointing along the line (down), not clipped
+// the frames: the read-down frame goes round column c from its header to the row, the read-across frame round row r; both on view
 async function arrowCheck(pg, L) {
   const a = await pg.evaluate(() => {
-    const g = document.querySelector('.panel.wyp[data-tk="multchart"] .mc-down'); if (!g) return null;
-    const ln = g.querySelector('line'), hd = g.querySelector('path'), bb = hd.getBBox(), x = +g.dataset.x, y2 = +g.dataset.y2;
-    const d = hd.getAttribute('d').match(/-?\d+(\.\d+)?/g).map(Number), tip = [d[4], d[5]], base = [(d[0] + d[2]) / 2, (d[1] + d[3]) / 2];
-    const svg = g.ownerSVGElement, vb = svg.viewBox.baseVal, hr = hd.getBoundingClientRect(), sr = svg.getBoundingClientRect(), host = svg.closest('.wy-host').getBoundingClientRect();
-    const top = document.elementFromPoint(hr.left + hr.width / 2, hr.top + hr.height * 0.6);
-    return { tipOnEnd: Math.abs(tip[1] - y2) < 0.01 && Math.abs(tip[0] - x) < 0.01, down: tip[1] > base[1] && Math.abs(base[0] - tip[0]) < 0.01,
-      lineInHead: Math.abs(+ln.getAttribute('x2') - x) < 0.01 && +ln.getAttribute('y2') >= bb.y && +ln.getAttribute('y2') <= bb.y + bb.height,
-      inView: bb.y + bb.height <= vb.y + vb.height && hr.bottom <= Math.min(sr.bottom, host.bottom) + 1 && hr.top >= sr.top - 1,
-      notUnder: !!top && (top === hd || !!top.closest('.wy-svg')) };
+    const q = s => document.querySelector('.panel.wyp[data-tk="multchart"] ' + s), g = q('.mc-line[data-id^="lc"]'); if (!g) return null;
+    const c = g.dataset.id.slice(2), lr = q('.mc-line[data-id^="lr"]'), r = lr ? lr.dataset.id.slice(2) : 12, R = e => e.getBoundingClientRect(), near = (x, y) => Math.abs(x - y) <= 4;
+    const f = R(g), hd = R(q(`[data-id="h0_${c}"] rect`)), end = R(q(`[data-id="c${r}_${c}"] rect`)), sr = R(g.ownerSVGElement), host = R(g.closest('.wy-host'));
+    return { column: near(f.left, hd.left) && near(f.right, hd.right), top: near(f.top, hd.top), end: near(f.bottom, end.bottom), inView: f.bottom <= Math.min(sr.bottom, host.bottom) + 1 && f.top >= sr.top - 1 };
   });
-  ok(a && a.tipOnEnd && a.down && a.lineInHead && a.inView && a.notUnder, `${L}: the read-down arrow head is at the end of its line, pointing down, on view ${JSON.stringify(a)}`);
+  ok(a && a.column && a.top && a.end && a.inView, `${L}: the read-down frame goes from the column's header to the row, on view ${JSON.stringify(a)}`);
 }
 
 async function multB(pg, W, theme) {
