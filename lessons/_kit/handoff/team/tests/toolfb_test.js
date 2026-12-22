@@ -22,7 +22,8 @@ if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 const LESSON = 'lessons/g3-represent-numbers-to-1000/index.html';
 const TOOLS = ['tenframe', 'counters', 'numberline'];
 const TOOL_TAGS = ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-  'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'];
+  'Too small or too big', 'Wrong numbers', 'Need a feature',
+  'Love it', 'Students got it', 'Idea to improve', 'Add more like this'];   // two groups since 22 Dec: Something wrong? / What works, or an idea
 const ASK = 'What were you trying to do, and what happened?';
 const FORBIDDEN = ['student', 'name', 'id', 'score'];
 let passes = 0, fails = 0; const failList = [];
@@ -167,7 +168,7 @@ async function playerRun(b, o) {
   await p.click('#fbScope button[data-s="general"]');
   const g = await formInfo(p);
   ok(g.tags.includes('Bug') && !g.tags.includes('Wrong numbers'), `${tag}: General scope keeps its own tags`);
-  ok(/specific/.test(g.ph), `${tag}: General scope keeps its own prompt`);
+  ok(/what you like/.test(g.ph), `${tag}: General scope keeps its own prompt (problems, likes or ideas, 22 Dec)`);
   await p.click('#fbCancel');
   ok(!p.errs.length, `${tag}: no page errors (${p.errs.slice(0, 2).join(' / ')})`);
   await ctx.close();
