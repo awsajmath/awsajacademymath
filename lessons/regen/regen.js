@@ -450,6 +450,17 @@
     if (o && typeof o === 'object') { var c = {}; Object.keys(o).forEach(function (k) { c[k] = mapStrings(o[k], fn); }); return c; }
     return o;
   }
+  // the key's small words (22 Dec audit): "1 tenths" is "1 tenth", "There are 1" is "There is 1", "10:35 a.m.." has one point
+  function tidyWords(core) {
+    function fix(s) {
+      return s.replace(/(^|[^\d.,\/])1 (one|tenth|hundredth|thousandth|jump|small mark)s\b(?! (?:place|digit|column|box))/g, '$1' + '1 $2')
+        .replace(/\bThere are 1(?=\.(?!\d)| now\b)/g, 'There is 1').replace(/\b([ap]\.m)\.\.(?!\.)/g, '$1.');
+    }
+    var o = Object.assign({}, core);
+    if (core.steps) o.steps = mapStrings(core.steps, fix);
+    if (core.mistake) o.mistake = fix(core.mistake);
+    return o;
+  }
   function nameMistakes(type, core, values) {
     var all = JSON.stringify(core);
     if (!/\bTiny\b/.test(all)) return core;
@@ -1307,7 +1318,7 @@
   }
   function finish(type, P, level, tierIdx, code, core, values) {
     if (P.lead) { var ld = leadText(P.lead, core.meta); if (ld) core = Object.assign({}, core, { prompt: ld }); }
-    core = nameMistakes(type, core, values);   // the lesson's lead may say "Tiny" too, so after it
+    core = tidyWords(nameMistakes(type, core, values));   // the lesson's lead may say "Tiny" too, so after it
     var a = answerFrom(core.ans, core.join);
     var p = {
       type: type, grade: P.grade, gradeLabel: (core.meta && core.meta.gradeLabel) || T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,

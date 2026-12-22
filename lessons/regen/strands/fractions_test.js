@@ -393,6 +393,8 @@ const solve = {
     return { answer: s, score: [Math.max(...dps), new Set(dps).size > 1 ? 1 : 0, nums.length] };
   },
   fractions_dec_round(p) {
+    const q = /^How many decimal places does (\d+)\.(\d+) have\?$/.exec(p.prompt);
+    if (q) return { answer: [String(q[2].length)], score: [q[2].length, 0, 0, 0] };
     const m = /^Round ([\d.]+) to (the nearest whole number|1 decimal place|the nearest tenth|2 decimal places|the nearest hundredth)\.$/.exec(p.prompt);
     const [u, from] = dparse(m[1]), to = /whole/.test(m[2]) ? 0 : /1 dec|tenth/.test(m[2]) ? 1 : 2, sh = 10 ** (from - to);
     const rem = u % sh, down = (u - rem) / sh, up = rem * 2 >= sh, res = up ? down + 1 : down;

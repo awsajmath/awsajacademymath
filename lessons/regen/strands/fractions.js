@@ -207,7 +207,7 @@
     var items = [right], n = P.nch === 3 ? 3 : 4;
     cand.forEach(function (x) { if (items.length < n && ratOf(x) && ratOf(x)[1] > 0 && items.indexOf(x) < 0 && !items.some(function (y) { return sameVal(x, y); })) items.push(x); });
     if (items.length < n) throw new Error('choices: not enough wrong ones');
-    var r = mulberry(K.fnv(right + '|' + (core.mistake || '') + '|' + core.prompt));
+    var r = mulberry(K.fnv(right + '|' + (core.mistake || '') + '|' + core.prompt + (/\d/.test(core.prompt) ? '' : '|' + core.frame)));   // "Find the missing number.": the numbers are in the frame
     items = shuffle(r, items);
     var steps = core.steps.slice(), last = steps[steps.length - 1], L = 'ABCD'.charAt(items.indexOf(right));
     steps[steps.length - 1] = Object.assign({}, last, { text: last.text.split(' ').length <= 9 ? last.text.replace(/\.$/, '') + '. Circle it.' : last.text,
@@ -1148,6 +1148,7 @@
         if (!t.diff && (/0$/.test(x) || /0$/.test(y))) continue;
         if (t.diff && decCmp(x, y) !== '=' && (/0$/.test(x) || /0$/.test(y))) continue;
         if (/^0\d/.test(x) || /^0\d/.test(y)) continue;
+        if (!Number(x) || !Number(y)) continue;                          // never 0.00 against 0.0
         if (r() < 0.5) { var z = x; x = y; y = z; }
         return { x: x, y: y };
       }
@@ -1158,7 +1159,7 @@
       if (dpOf(v.x) !== dpOf(v.y)) steps.push({ text: 'Make the same number of decimal places.', change: dstr(px, n) + ' and ' + dstr(py, n), say: 'Add a zero. It does not change the value.' });
       steps.push({ text: 'Compare from the biggest place.', change: 'ones, then tenths, then hundredths', say: 'Line up the decimal points. Start on the left.' });
       steps.push({ text: 'Write the sign.', change: v.x + ' ' + sym + ' ' + v.y, say: v.x + ' is ' + (sym === '>' ? 'greater than ' : sym === '<' ? 'less than ' : 'equal to ') + v.y + '.' });
-      return out({ prompt: 'Write <, > or =.', frame: v.x + ' [] ' + v.y, steps: steps, mistake: (sym === '=' ? '> = more digits is not more.' : (sym === '>' ? '<' : '>') + ' = compared the digits as whole numbers.') },
+      return out({ prompt: 'Write <, > or =.', frame: v.x + ' [] ' + v.y, steps: steps, mistake: sym === '=' ? '> = more digits is not more.' : (sym === '>' ? '<' : '>') + ' = ' + ((Number(v.x.replace('.', '')) > Number(v.y.replace('.', ''))) !== (sym === '>') ? 'compared the digits as whole numbers.' : 'turned the sign the wrong way.') },
         { ans: [sym], format: 'number', text: sym }, {});
     }
   });
@@ -1206,9 +1207,11 @@
   reg('fractions_dec_round', {
     label: 'Round decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 4, G5: 4 },
     // { from: 1, to: 0, big: 1 } (18 Dec): a whole part 20 to 99 (21.8 to the nearest whole number), the G3 lessons' own size
-    tiers: function () { return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 1, to: 0, kind: 'clear', big: 1 }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' },
+    tiers: function (P) { if (P && P.ask === 'dps') return [{ dps: 2, simple: 1 }, { dps: 3, simple: 1 }];
+      return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 1, to: 0, kind: 'clear', big: 1 }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' },
       { from: 3, to: 2, kind: 'clear', big: 1 }]; }, // the last (11 Dec): a whole part 20 to 99 (22.745 to the nearest hundredth)
     pick: function (r, t) {
+      if (t.dps) for (;;) { var fr = ri(r, 1, t.dps), Ud = ri(r, Math.pow(10, fr), 20 * Math.pow(10, fr) - 1); if (Ud % 10) return { U: Ud, from: fr, to: 0 }; }
       for (var tries = 0; tries < 2000; tries++) {
         var U = t.big ? ri(r, 20 * Math.pow(10, t.from), 100 * Math.pow(10, t.from) - 1) : ri(r, Math.pow(10, t.from), 20 * Math.pow(10, t.from) - 1), sh = Math.pow(10, t.from - t.to), next = Math.floor(U / (sh / 10)) % 10, kept = Math.floor(U / sh) % 10;
         if (U % 10 === 0 || U % sh === 0) continue;
@@ -1220,6 +1223,14 @@
       throw new Error('dec_round');
     },
     build: function (v, P) {
+      if (P.ask === 'dps') {   // "How many decimal places does 5.213 have?" (the G5 Check): v.from digits after the point
+        var nn = dstr(v.U, v.from), all = nn.replace('.', '').length;
+        return out({ prompt: 'How many decimal places does ' + nn + ' have?', frame: '[]',
+          steps: [{ text: 'Find the decimal point.', change: nn, say: 'Decimal places come after the point.' },
+            { text: 'Count the digits after the point.', change: nn.split('.')[1].split('').join(', '), say: 'Count each digit once.' },
+            { text: 'Write how many.', change: String(v.from), say: nn + ' has ' + v.from + ' decimal place' + (v.from === 1 ? '' : 's') + '.' }],
+          mistake: all + ' = counted the digits before the point too.' }, ansNum(String(v.from)), { from: v.from, ask: 'dps' });
+      }
       var sh = Math.pow(10, v.from - v.to), down = Math.floor(v.U / sh), up = down + 1, rem = v.U % sh, res = rem * 2 >= sh ? up : down;
       var n = dstr(v.U, v.from), ans = dstr(res, v.to), lo = dstr(down, v.to), hi = dstr(up, v.to);
       var place = ['the nearest whole number', P.grade === 'G5' ? 'the nearest tenth' : '1 decimal place', P.grade === 'G5' ? 'the nearest hundredth' : '2 decimal places'][v.to];
@@ -1274,7 +1285,7 @@
       if (dpOf(v.x) !== dpOf(v.y)) steps.push({ text: 'Write a placeholder 0.', change: dstr(units(v.x, n), n) + ' ' + v.op + ' ' + dstr(units(v.y, n), n), say: 'A zero fills the empty place.' });
       steps.push({ text: (add ? 'Add' : 'Subtract') + ' from the right.' + (exchange(v.x, v.y, add) ? ' Exchange.' : ''), change: exchange(v.x, v.y, add) ? (add ? '10 make 1 in the next place' : 'exchange 1 for 10') : 'no exchange', say: add ? 'If a place has 10 or more, exchange.' : 'If the top digit is smaller, exchange first.' });
       steps.push({ text: 'Write the answer.', change: v.x + ' ' + v.op + ' ' + v.y + ' = ' + res, say: 'The answer is ' + res + '.' });
-      return out({ prompt: 'Find ' + v.x + ' ' + v.op + ' ' + v.y + '.', frame: v.x + ' ' + v.op + ' ' + v.y + ' = []', steps: steps, mistake: 'Digits not lined up by the decimal point.' }, ansNum(res), { op: v.op });
+      return out({ prompt: 'Find ' + v.x + ' ' + v.op + ' ' + v.y + '.', frame: v.x + ' ' + v.op + ' ' + v.y + ' = []', steps: steps, mistake: dpOf(v.x) !== dpOf(v.y) ? 'Digits not lined up by the decimal point.' : 'The decimal point left out, or in the wrong place.' }, ansNum(res), { op: v.op });
     }
   });
 
@@ -1306,7 +1317,7 @@
   function tenEach(U, dp, to, ans) {
     var f = dstr(U, dp).split('.')[1], m = f.split('').map(function (c) { return c === '0' ? '0' : String(10 - +c); }).join('');
     var wrong = (to === 1 ? '0' : String(9 - Math.floor(U / Math.pow(10, dp)))) + '.' + m;
-    return wrong !== ans ? wrong + ' = made 10 in every place.' : 'Counted on to the wrong number.';
+    return wrong !== ans ? wrong + ' = made 10 in every place.' : dstr(to * Math.pow(10, dp) - U + 1, dp) + ' = counted the start number too.';
   }
 
   // ================================================================ 25. decimals × and ÷ (G5)

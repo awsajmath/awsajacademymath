@@ -177,6 +177,8 @@
     // 1,000 in three steps, so Easier, Same and Harder keep the lesson's operation (Tim, 5 Dec)
     tiers: function (P) {
       var L = tiersOf(DC, P);
+      // a lesson whose claim is a + or a − keeps that sign too (11.84 − 5.3 never becomes 3.6 × 2; 22 Dec audit)
+      if (P.op === '+' || P.op === MINUS) { var S = L.filter(function (t) { return t.k === 'mixdp' || t.k === (P.op === '+' ? 'tadd' : 'tsub'); }); return S.length ? S : L; }
       if (P.op !== TIMES && P.op !== DIV) return L;
       return [{ k: 'shift', e: 1 }, { k: 'shift', e: 2 }, { k: 'shift', e: 3 }].concat(L.filter(function (t) { return t.k === 'dint' || t.k === 'dmul' && P.op === TIMES; }));
     },
