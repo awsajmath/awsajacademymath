@@ -89,6 +89,7 @@
   // in Show me a zero place has no slot, except when the step is about it
   const slotLit = s => !!s.plain && (s.lit || []).some(p => !D(s, p) && places(s).includes(p));
   function apartLayout(s, G, W) {
+    if (s.one) { const p = places(s).find(q => D(s, q) ? s.out[q] : (s.lit || []).includes(q)), y = STY + CH + 52; if (p == null) return { cards: [], bottom: y + CH + 56 }; const b = cardBox(s, G, p), sx = (W - G.w) / 2; return { cards: [{ p, dx: sx, x: sx + b.l, y, w: cardW(s, G, p) }], bottom: y + CH + 56 }; }
     const rowsA = [[]], rowH = CH + 56 + (blocksOn(s) ? 70 : 0); let x = 40;
     // all pushed together: no pulled-apart places (the stack draws as big as the room allows); one card out: every place
     // keeps its spot (so the cards do not jump about), a zero place as a "0 tens" slot
@@ -130,7 +131,7 @@
      more and less, × and ÷ by 10, rounding, words: PV.placeRead, the same words as the place value chart and the blocks.
      One card a step comes out of the stack; the card that is the answer keeps its "?" until the last step, then it is
      outlined blue. s.hide: cards with "?"; s.lit: outlined orange; s.win: outlined blue; s.plain: no expanded form box */
-  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.big = null; return P; };
+  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; return P; };
   function demo(ctx, P) {
     if (!ctx.start || !PV()) return null;
     const pl = plan(JSON.parse(ctx.start), P || {}); if (!pl) return null;
@@ -138,7 +139,7 @@
   }
   function plan(S0, P) {
     if (S0.note || S0.target != null) return null;
-    const n = numStr(S0), K = PV().placeRead(P, n); if (K) return K.kind === 'ten' ? null : cardPlan(K);
+    const n = numStr(S0), K = PV().placeRead(P, n); if (K) return ['ten', 'mul', 'pct'].includes(K.kind) ? null : cardPlan(K);
     const val = +n.replace(/,/g, ''), nz = places(S0).filter(p => D(S0, p)); if (P.ex || !nz.length || nz.length > 7 || !PV().canRead(P, val)) return null;
     // what number?: one card a step (5 or more: 2 or 3 cards a step), then push them together
     const E = TK.EQ, gs = nz.length <= 4 ? nz.map(p => [p]) : [nz.slice(0, Math.ceil(nz.length / 2)), nz.slice(Math.ceil(nz.length / 2))], z = places(S0).filter(p => !D(S0, p) && p < topOf(S0));
@@ -150,6 +151,8 @@
     return { eq: done => nz.length === 1 ? `${E.g(D(S0, nz[0]))}<span class="eq-w">${name(nz[0], D(S0, nz[0]))}</span><span class="eq-op">=</span>${E.a(n, done)}` : nz.map(p => E.g(valStr(p, D(S0, p)))).join(E.op('+')) + `<span class="eq-op">=</span>${E.a(n, done)}`, steps };
   }
   const SPY = x => `<span class="dm-y">${x}</span>`, SPA = x => `<span class="dm-a">${x}</span>`;
+  // one card out, the others in the stack: it stands under its own place
+  const lay1 = S => { const o = places(S).filter(p => D(S, p) ? S.out[p] : S.lit.includes(p)); return o.length === 1 && places(S).filter(p => D(S, p)).length > 1; };
   // one placeRead plan in cards
   function cardPlan(K) {
     let now = K.v; const N = K.steps.length;
@@ -167,6 +170,7 @@
         else if (last) S.win = all === 'times' || all === 'name' ? [] : (d.blue === 'all' ? ps : d.blue || []).filter(p => D(S, p));
         else if (d.hideNew) { S.lit = lit; (all === 'change' ? ch : ps).forEach(p => { S.out[p] = true; }); S.hide = all === 'change' && ch.length ? ch : ps; }
         else { lit.forEach(p => { S.out[p] = true; }); S.lit = lit; if (all === 'shift' || all === 'tens') ps.forEach(p => { S.out[p] = true; }); }
+        S.one = lay1(S);
       } };
     });
     return { eq: K.eq || (() => ''), steps };
@@ -298,7 +302,7 @@
     // (Tim, 4 Dec: the picture fills the tool area)
     geo(ctx) {
       const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
-      const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(s.plain ? 1500 : W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       const ex = expanded(s), exW = clamp(ex.length * 46 * 0.6 + 80, 260, 480);
       const lay = (W, exB) => { const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
         return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + (s.plain ? 0 : 110) }; };

@@ -312,7 +312,7 @@
     const t = probWords(P), W = wordNums(t);
     if (!/\b(write|read|say)\b|\bcount\b|\bhow many\b|\b(what|which) (is )?(the |this )?number\b|\bthe number (is|the arrow)\b|\bas a (decimal|number|numeral)\b|\bin (digits|numerals|words)\b|(ones?|tens?|hundreds?|tenths?|hundredths?)\s*(=|is)\s*(\?|_|\.|$)/i.test(t)) return false;
     if (/\d\s*[+\-−–×÷=]|[+\-−–×÷=]\s*[\d(]/.test(t) || otherJob(t)) return false;
-    return !(W.length && !W.some(x => near(x.n, val)) && !/\b(write|what|which) (is )?(the |this )?number\b|as a (decimal|number)|\bhow many\b|(ones?|tens?|tenths?|hundredths?)\s*(=|is)/i.test(t));
+    return !(W.length && !W.some(x => near(x.n, val)) && !/\b(write|what|which) (is )?(the |this )?number\b|as a (decimal|number)|\bhow many\b|\bthe number is\b|(ones?|tens?|hundreds?|thousands?|tenths?|hundredths?)\s*(=|is)/i.test(t));
   }
   const NOREAD = /Write <|[<>] or =|\bwhich number has\b|\btakes? away\b|\b(?:how many|there are) [_ ]*(?:ones|tens|hundreds|thousands|ten thousands|tenths|hundredths) (?:are|make|in|equal)\b|\d has [_ ]*(?:ones|tens|hundreds|thousands)\b/i;
   // the problem asks for this number (to read, write or count it)
@@ -369,6 +369,7 @@
     t = String(t || ''); const N = '(\\d[\\d,]*(?:\\.\\d+)?)';
     let m = t.match(new RegExp(`value of (?:the )?(?:digit )?(\\d)\\s+in\\s+(?:the number )?${N}`, 'i')) || t.match(new RegExp(`\\bthe (\\d) in (?:the number )?${N}\\b[^.?]*\\b(worth|stand for|represent|mean)`, 'i'))
       || t.match(new RegExp(`what is the (\\d) worth in ${N}`, 'i')) || t.match(new RegExp(`value of the (\\d)\\.\\s+${N}(?!\\s*[:\\d])`, 'i'));
+    if (!m) { const k = t.match(new RegExp(`\\bin ${N},? (?:what is |how much is )?(?:the )(\\d) (?:is )?(?:worth|stand|represent)`, 'i')); if (k) m = [0, k[2], k[1]]; }
     if (m) return { d: +m[1], n: m[2].replace(/,/g, '').replace(/\.$/, '') };
     m = t.match(new RegExp(`\\bthe ${PLACEW} digit (?:of|in) (?:the number )?${N}`, 'i')) || t.match(new RegExp(`\\bwhat digit is in the ${PLACEW} place (?:of|in) (?:the number )?${N}`, 'i'));
     if (m) { const p = pvCol(m[1].replace(/^(\w)/, x => x.toUpperCase()).replace(/s?$/, 's')); return p == null ? null : { p, n: m[2].replace(/,/g, '').replace(/\.$/, '') }; }
@@ -481,6 +482,7 @@
     const ti = String((window.LESSON || {}).title || '').trim(); if (ti && t.startsWith(ti)) t = t.slice(ti.length).trim();
     // the answer printed after the problem runs into it: "Find 24 ÷ 10.24 ÷ 10 = 2.4", "37 = 30 + 3730"
     t = t.replace(/(\d[\d,.]*) ?([×÷+−]) ?(\d[\d,]*)\.\1 ?\2 ?\3(?= ?=)/g, '$1 $2 $3. $1 $2 $3').replace(/(?<![\d.])(\d+) = (\d+) \+ \1\2(?!\d)/g, '$1 = $2 + ?');
+    t = t.replace(/([A-Za-z]{2}[.:])(?=\d)/g, '$1 ');
     return t.replace(/\bQR\s*(?=\d)|(?<=\d)\s*(?:dh|cm|km|kg|mL|dirhams?|riyals?)\b|\$(?=\d)/g, ' ').replace(/\s+/g, ' ').trim();
   }
   const NUM = '(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', nv = x => +String(x).replace(/,/g, '');
@@ -499,14 +501,17 @@
     if (/\bround|nearest|estimate/i.test(t)) {
       const TG = [...t.matchAll(new RegExp(`nearest\\s+(?:${PW}\\b|(whole number|riyal|dollar|1,000,000|100,000|10,000|1,000|1000|100|10)\\b)`, 'gi'))].map(x => x[1] ? pOf(x[1]) : /whole|riyal|dollar/i.test(x[2]) ? 0 : String(nv(x[2])).length - 1);
       const dp = t.match(/to (\d|one|two) decimal places?/i); if (dp) TG.push(-({ one: 1, two: 2 }[dp[1].toLowerCase()] || +dp[1]));
-      const set = [...new Set(TG)]; if (set.length !== 1 || set[0] == null || !inT(v)) return null;
-      if (/\bcircle all\b|→|true|false|smallest|greatest whole|numbers? that rounds?|which number/i.test(t)) return null;
+      const title = String((window.LESSON || {}).title || '').match(/nearest ([\d,]+)/i); if (!TG.length && title && /\brounds to\b/i.test(t)) TG.push(String(nv(title[1])).length - 1);
+      const more = t.match(/nearest 10, 100 and 1,000/i); if (more) TG.push(1, 2, 3);
+      const set = [...new Set(TG)]; if (set.length > 1) return roundAll(v, set, t, ans); if (set.length !== 1 || set[0] == null || !inT(v)) return null;
+      const arrow = new RegExp(`(?<![\\d.,])${N.replace(/\./g, '\\.')} ?→`).test(t), claim = new RegExp(`${N.replace(/\./g, '\\.')} rounds to\\s*_*\\.?$`).test(t);
+      if ((!arrow && /→/.test(t)) || /\bcircle all\b|true|false|smallest|greatest whole|numbers? that rounds?|which number/i.test(t)) return null;
       const plainRound = new RegExp(`\\bround\\s+\\$?${numTxt(v).replace(/[.]/g, '\\.')}(?![\\d])`, 'i').test(t) && (t.match(/\bround\b/gi) || []).length === 1;
       const others = plainRound ? [] : wordNums(t.replace(/to \d decimal places?/i, ' ').replace(/\b[a-h]\)/g, ' ')).map(x => x.n);
       const p = set[0], u = Math.pow(10, p + 3), M = E3(v); if (!(p > -3) || M % u === 0) return null;
       const lo = Math.floor(M / u) * u, hi = lo + u, d = dAt(v, p), nx = dAt(v, p - 1), up = nx >= 5, R = (up ? hi : lo) / 1000;
-      if (!okR(R) || (ans.length > 1 && ans.some(x => !near(x, R) && !inT(x))) || p > topP(v) + 1) return null;
-      if (!ans.length && others.filter(x => !near(x, v) && !near(x, Math.pow(10, p)) && Math.abs(E3(x) - M) > u * 1.01).length) return null;
+      if (!okR(R) || (!arrow && !claim && ans.length > 1 && ans.some(x => !near(x, R) && !inT(x))) || p > topP(v) + 1) return null;
+      if (!arrow && !ans.length && others.filter(x => !near(x, v) && !near(x, Math.pow(10, p)) && Math.abs(E3(x) - M) > u * 1.01).length) return null;
       const f = x => { const s = numTxt(x / 1000); if (p >= 0) return s; const [i, k = ''] = s.split('.'); return i + '.' + k.padEnd(-p, '0'); }, near1 = p > 0 ? fmt(Math.pow(10, p)) : p === 0 ? 'whole number' : n1(p), half = f(lo / 1) && fromE3(lo + u / 2);
       return { kind: 'round', v: N, eq: done => `<span class="eq-w">Round</span>${E.g(N)}<span class="eq-op">→</span>${E.a(f(up ? hi : lo), done)}`, steps: [
         { say: `Round to the nearest ${near1}.<br>Find the ${pl(p)}: ${Y1(d)}.`, lit: [p], open: 'all' },
@@ -520,12 +525,16 @@
     let a = 0, b = 0;
     if (m) { a = nv(m[2]); b = nv(m[3].replace(new RegExp(`\\.${String(nv(m[2])).replace('.', '\\.')}$`), '')); if (!(b < a)) { const s = String(m[3]).split('.')[0]; b = nv(s); } }
     else { m = t.match(new RegExp(`the (\\d) in the ${PW} place and the \\1 in the ${PW} place`, 'i')); if (m) { a = +m[1] * Math.pow(10, pOf(m[2])); b = +m[1] * Math.pow(10, pOf(m[3])); } }
-    if (m && /times/i.test(t) && a > b && b > 0) {
+    let dvd = null;
+    if (!m) { m = t.match(new RegExp(`compare the two (\\d)s in ${NUM}`, 'i')); const ps = m && near(nv(m[2]), v) ? topDown(v).filter(p => dAt(v, p) === +m[1]) : []; if (ps.length === 2) [a, b] = ps.map(p => +(m[1] * Math.pow(10, p)).toFixed(3)); else m = null; }
+    if (!m) { m = t.match(new RegExp(`(?<![\\d.])${NUM} is (?:_+ )?times ${NUM}`, 'i')) || (dvd = t.match(new RegExp(`(?<![\\d.,])${NUM} ÷ ${NUM}(?![\\d,]*\\d)(?!\\s*=\\s*\\d+\\.?$)`))); const x = m && nv(m[1]), y = m && nv(m[2]), one = z => topDown(z).filter(p => dAt(z, p)), px = m && mkRow(x) && mkRow(y) ? one(x) : [], py = px.length ? one(y) : [];
+      if (px.length === 1 && py.length === 1 && dAt(x, px[0]) === dAt(y, py[0]) && y >= (dvd ? 10 : 0) && (near(v, x) || near(v, y)) && !/how many|share|each/i.test(t)) { m = [0, dAt(x, px[0])]; a = x; b = y; } else { m = null; dvd = null; } }
+    if (m && (dvd || /times/i.test(t)) && a > b && b > 0) {
       const d = +m[1], pa = Math.round(Math.log10(a / d)), pb = Math.round(Math.log10(b / d)), k = pa - pb, K = Math.pow(10, k);
-      if (near(d * Math.pow(10, pa), a) && near(d * Math.pow(10, pb), b) && k > 0 && k < 4 && okR(K)) return { kind: 'times', v: numTxt(b), hold: pa, eq: done => `${E.g(numTxt(a))}${EQOP}${E.a(fmt(K), done)}${E.op('*')}${E.g(numTxt(b))}`, steps: [
+      if (near(d * Math.pow(10, pa), a) && near(d * Math.pow(10, pb), b) && k > 0 && k < 4 && okR(K)) return { kind: 'times', v: numTxt(b), hold: pa, eq: dvd ? done => `${E.g(numTxt(a))}${E.op('/')}${E.g(numTxt(b))}${EQOP}${E.a(fmt(K), done)}` : done => `${E.g(numTxt(a))}${EQOP}${E.a(fmt(K), done)}${E.op('*')}${E.g(numTxt(b))}`, steps: [
         { say: `${numTxt(b)} is ${d} ${nmN(pb, d)}.`, lit: [pb], open: 'all', v: numTxt(b) },
         { say: `${numTxt(a)} is ${d} ${nmN(pa, d)}.<br>The ${d} moves ${k} place${k > 1 ? 's' : ''} to the left.`, lit: [pa], open: 'all', v: numTxt(a) },
-        { say: `${k > 1 ? Array(k).fill('10').join(' × ') + ` = ${fmt(K)}. ` : ''}So ${numTxt(a)} is ${A1(fmt(K))} times ${numTxt(b)}.` + E.end('One place to the left is 10 times as much.', `${numTxt(a)} is ${B(fmt(K))} times ${numTxt(b)}.`), v: numTxt(a), lit: [], open: 'all', blue: [pa] }] };
+        { say: `${k > 1 ? Array(k).fill('10').join(' × ') + ` = ${fmt(K)}. ` : ''}So ${numTxt(a)} is ${dvd ? fmt(K) : A1(fmt(K))} times ${numTxt(b)}.${dvd ? `<br>${numTxt(a)} ÷ ${numTxt(b)} = ${A1(fmt(K))}.` : ''}` + E.end('One place to the left is 10 times as much.', dvd ? `${numTxt(a)} divided by ${numTxt(b)} is ${B(fmt(K))}.` : `${numTxt(a)} is ${B(fmt(K))} times ${numTxt(b)}.`), v: numTxt(a), lit: [], open: 'all', blue: [pa] }] };
     }
 
     /* ---- the value of a digit (also "each 6 in 6,600", "the 8 is worth, the 7 is worth") */
@@ -546,8 +555,28 @@
         { say: `The values are ${A1(val(p1))} and ${A1(val(p2))}.` + E.end('The place tells what the digit is worth.', `${B(val(p1))} and ${B(val(p2))}.`), lit: [], open: 'all', blue: [p1, p2] }] };
     }
 
+    /* ---- which place is the 7 in? */
+    m = t.match(new RegExp(`\\bin ${NUM},? (?:which|what) (?:column|place) is the (\\d)`, 'i')); if (!m) { const k = t.match(new RegExp(`${NUM}: (?:which place is the (\\d)|the (\\d) is in (?:which|what) place)`, 'i')); if (k) m = [0, k[1], k[2] || k[3]]; }
+    if (m && near(nv(m[1]), v)) {
+      const at = topDown(v).filter(p => dAt(v, p) === +m[2]), p = at[0]; if (at.length !== 1) return null;
+      const rt = []; for (let q = Math.min(0, ...topDown(v)); q < p; q++) rt.push(q);
+      return { kind: 'where', v: N, eq: done => `<span class="eq-w">the</span>${E.g(m[2])}<span class="eq-w">in</span>${E.g(N)}${EQOP}${E.a(pl(p), done)}`, steps: [
+        { say: `Find the ${Y1(m[2])} in ${N}.`, lit: [p], open: 'all' },
+        ...(rt.length && p > 0 && v % 1 === 0 ? [{ say: `Count the places from the right:<br>${rt.concat(p).slice(0, rt.length > 3 ? 3 : 9).map(q => INFO(q)[5] + 's').join(', ')}${rt.length > 3 ? ' ...' : ''}`, lit: rt, open: 'all' }] : []),
+        { say: `The ${m[2]} is in the ${A1(pl(p))} place.` + E.end('Each place has its own name.', `The ${m[2]} is in the ${B(pl(p))} place.`), lit: [], open: 'all', blue: [p] }] };
+    }
+    /* ---- 832 has ? tens: the digit in that place */
+    m = t.match(new RegExp(`(?<![\\d.,])${NUM} has (?:_+ )?${PW}(?=[ .]|$)`, 'i'));
+    if (m && near(nv(m[1]), v) && has(dAt(v, pOf(m[2]))) && topP(v) > pOf(m[2]) && !/true|says|right/i.test(t)) {
+      const p = pOf(m[2]), d = dAt(v, p);
+      return { kind: 'where', v: N, eq: done => `${E.g(N)}<span class="eq-w">has</span>${E.a(d, done)}<span class="eq-w">${nmN(p, d)}</span>`, steps: [
+        { say: `Look at ${Y1(N)}.<br>Find the ${n1(p)}s place.`, lit: [], open: 'all' }, { say: `Read the digit in the ${n1(p)}s place.`, lit: [p], open: 'all' },
+        { say: `${N} has ${A1(d)} ${nmN(p, d)}.` + E.end('Each digit tells how many are in its place.', `${N} has ${B(d)} ${nmN(p, d)}.`), lit: [], open: 'all', blue: [p] }] };
+    }
+
     /* ---- write it in words */
-    if (/\bin words\b|\bthe word\b/i.test(t) && inT(v) && Number.isInteger(v) && v < 1e6 && !has(v) && !/circle all|spell/i.test(t)) {
+    const wide = /\bexpanded form\b/i.test(t);      // both: the parts first, then the words
+    if (/\bin words\b|\bthe word\b/i.test(t) && !wide && inT(v) && Number.isInteger(v) && v < 1e6 && !has(v) && !/circle all|spell/i.test(t)) {
       const W = wordsOfN(v), C = chunks(v); if (!W || !C) return null;
       const st = v < 20 ? [{ say: v < 10 ? `${v} ${nmN(0, v)}.` : v === 10 ? '1 ten and 0 ones.' : `1 ten and ${v - 10} ${nmN(0, v - 10)}.<br>We have one word for this number.`, lit: v < 10 ? [0] : [1, 0], open: v < 10 ? [0] : [1, 0] }]
         : C.map(c => ({ say: `${c.n} ${c.name}.<br>We say: ${wordsOfN(c.val)}.`, lit: c.ps, open: c.ps }));
@@ -558,8 +587,11 @@
     /* ---- 346 = 300 + ? + 6 ; expanded form ; partition */
     const plain = t.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
     m = new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}\\s*=\\s*([\\d.?\\s+]*\\+[\\d.?\\s+]*)`).exec(plain);
+    // the answer printed after the blanks: "2156 = 2000 + + + 100, 50, 6"
+    if (m && /^\s*[,;]/.test(plain.slice(m.index + m[0].length)) && /\+\s*[\d.]+\s*$/.test(m[1])) m = [m[0], m[1].replace(/[\d.]+\s*$/, '')];
+    if (!m && wide && !/circle|which|match/i.test(t)) m = ['', ''];
     if (m && inT(v)) {
-      const all = topDown(v).filter(p => dAt(v, p)), val = p => +(dAt(v, p) * Math.pow(10, p)).toFixed(3), given = m[1].split('+').map(x => x.trim()).filter(x => /^\d/.test(x)).map(x => +x.split(/\s/)[0]);
+      const all = topDown(v).filter(p => dAt(v, p)), val = p => +(dAt(v, p) * Math.pow(10, p)).toFixed(3), gv = m[1].split('+').map(x => x.trim()).filter(x => /^\d/.test(x)).map(x => +x.split(/\s/)[0]), given = gv.length === all.length && /^\s*\+\s*\+/.test(m[1]) ? [] : gv;      // only blanks, the answer printed after them
       const miss = all.filter(p => !given.some(x => near(x, val(p)))), bad = given.some(x => !all.some(p => near(val(p), x)));
       if (!bad && miss.length && all.length > 1 && all.length < 8 && miss.every(p => okR(val(p)))) {
         const T = p => numTxt(val(p)), lst = all.map(T);
@@ -568,7 +600,8 @@
         const steps = all.length <= 4 ? all.map(p => ({ say: `The ${dAt(v, p)} is in the ${n1(p)}s place.<br>${dAt(v, p)} ${nmN(p, dAt(v, p))}${miss.includes(p) ? '.' : ` is ${T(p)}.`}`, lit: [p], open: 'all', out: [p] }))
           : miss.length > 3 ? [all.slice(0, Math.ceil(all.length / 2)), all.slice(Math.ceil(all.length / 2))].map(L => ({ say: L.map(p => `${dAt(v, p)} ${nmN(p, dAt(v, p))}`).join('<br>') + '.', lit: L, open: 'all', out: L }))
           : [{ say: `Look at each digit of ${Y1(N)}.<br>Each digit has its own value.`, lit: all, open: 'all' }, { say: `We have ${andList(all.filter(p => !miss.includes(p)).map(T)) || 'no parts yet'}.<br>Find the ${andList(miss.map(p => pl(p)))}.`, lit: miss, open: 'all', out: miss }];
-        steps.push({ say: `${N} = ${all.map(p => miss.includes(p) ? A1(T(p)) : T(p)).join(' + ')}.` + E.end('The values of the digits make the number.', `${N} is ${lst.length < 4 ? lst.map((x, i) => miss.includes(all[i]) ? B(x) : x).join(' plus ') : lst.map((x, i) => miss.includes(all[i]) ? B(x) : x).join(', ')}.`), lit: [], open: 'all', blue: miss, out: all });
+        const wd = wide && /\bin words\b/i.test(t) && wordsOfN(v);
+        steps.push({ say: `${N} = ${all.map(p => miss.includes(p) ? A1(T(p)) : T(p)).join(' + ')}.${wd ? `<br>In words: ${A1(wd)}.` : ''}` + E.end('The values of the digits make the number.', `${N} is ${lst.length < 5 ? lst.map((x, i) => miss.includes(all[i]) ? B(x) : x).join(' plus ') : lst.map((x, i) => miss.includes(all[i]) ? B(x) : x).join(', ')}.`), lit: [], open: 'all', blue: miss, out: all });
         return { kind: 'parts', v: N, eq: done => fitEq(`${E.g(N)}${EQOP}` + all.map(p => miss.includes(p) ? E.a(T(p), done) : E.g(T(p))).join(E.op('+')), N.length + lst.join('').length, all.length + 1), steps };
       }
     }
@@ -629,6 +662,33 @@
         { say: `${r} ${nmN(k, r)} is ${A1(fmt(R))}.` + E.end(`${u} ${dv ? '÷' : '×'} ${y} = ${r}, so ${fmt(x)} ${dv ? '÷' : '×'} ${y} = ${fmt(R)}.`, `${fmt(ex.a)} ${dv ? 'divided by' : 'times'} ${fmt(ex.b)} is ${B(fmt(R))}.`), v: fmt(R), lit: [], open: 'all', blue: 'all' }] };
     }
 
+    /* ---- 2.4 × 3: each place 3 times, then 10 for 1 */
+    const mu = [...t.matchAll(new RegExp(`(?<![\\d.,×÷+−])(?<![×÷+−] )${NUM} × ([2-9])(?![\\d,.]*\\d)(?! ?[×÷+−])`, 'g'))].map(x => [nv(x[1]), +x[2]]).filter(([x, k]) => near(x, v) || near(+(x * k).toFixed(3), v)), m1 = mu.filter((x, i) => mu.findIndex(y => near(y[0], x[0]) && y[1] === x[1]) === i);
+    if (m1.length === 1) {
+      const [x, k] = m1[0], R = +(x * k).toFixed(3), w = mkRow(x), rr = mkRow(R); if (!w || !rr || !okR(R) || (x < 10 && x % 1 === 0) || topP(R) > 6) return null;
+      const all = Object.keys(w.d).map(Number).sort((p, q) => q - p), ps = all.filter(p => dAt(x, p)), raw = {}, X = numTxt(x), Rt = numTxt(R), top = Math.max(topP(x), topP(R)); if (ps.length > 4 || Rt.replace(/\D/g, '').length > 6) return null;
+      all.filter(p => p <= topP(x)).forEach(p => { raw[p] = dAt(x, p) * k; });
+      const ln = []; let c = 0; for (let p = Math.min(...all); p <= top; p++) { const n = (raw[p] || 0) + c; if (n > 9) { const u = Math.floor(n / 10), r = n % 10; ln.push(`${c ? `${raw[p] || 0} + ${c} = ` : ''}${n} ${pl(p)} = ${u} ${nmN(p + 1, u)}${r ? ` and ${r} ${nmN(p, r)}` : ''}.`); c = u; } else c = 0; }
+      const ex10 = ln.length > 0, mult = ps.map(p => ps.length > 3 ? `${dAt(x, p)} × ${k} = ${raw[p]} ${pl(p)}.` : `${dAt(x, p)} ${nmN(p, dAt(x, p))} × ${k} = ${raw[p]} ${nmN(p, raw[p])}.`), full = Object.keys(rr.d).map(Number), gap = full.filter(p => raw[p] !== rr.d[p] || !ex10);
+      return { kind: 'mul', v: X, eq: done => `${E.g(X)}${E.op('*')}${E.g(k)}${EQOP}${E.a(Rt, done)}`, steps: [
+        { say: `Show ${Y1(X)}: ${andList(ps.map(p => `${dAt(x, p)} ${nmN(p, dAt(x, p))}`))}.<br>We want ${k} groups of ${X}.`, lit: [], open: 'all' },
+        { say: ps.length > 3 ? mult.slice(0, 2).join(' ') + '<br>' + mult.slice(2).join(' ') : mult.join('<br>'), lit: ps, cnt: raw, as: ex10 ? { d: raw } : { d: {}, gap: all.filter(p => raw[p] != null) }, open: [] },
+        ...(ex10 ? [{ say: (ln.length > 2 ? '' : 'Exchange 10 for 1.<br>') + (ln.length > 3 ? ln.slice(0, 2).join('<br>') + '<br>Then ' + ln.slice(2).join(' ') : ln.join('<br>')), lit: gap, v: Rt, as: { d: Object.fromEntries(full.filter(p => !gap.includes(p)).map(p => [p, rr.d[p]])), gap }, open: [] }] : []),
+        { say: `${X} × ${k} = ${A1(Rt)}.` + E.end(ex10 ? 'Multiply each place. Exchange 10 for 1.' : 'Multiply each place.', `${X} times ${k} is ${B(Rt)}.`), v: Rt, lit: [], open: 'all', blue: 'all' }] };
+    }
+
+    /* ---- 0.67 = ? % ; 41% as a fraction or a decimal */
+    if (/%|\bpercent/i.test(t) && v > 0 && v < 1 && E3(v) % 10 === 0) {
+      const h = E3(v) / 10, d1 = dAt(v, -1), d2 = dAt(v, -2), toP = new RegExp(`(?<![\\d.])(?:${String(+v).replace('.', '\\.')}0?|${h} out of 100|${d2 ? 'xx' : d1 + ' tenths?'})\\s*(?:=\\s*(?:_+\\s*)?(?:hundredths\\s*=\\s*)?(?:_+\\s*)?%|as a percent)`, 'i').test(t), fr = !toP && new RegExp(`write ${h}% as a fraction`, 'i').test(t), dc = !toP && !fr && new RegExp(`as a decimal\\b[^%]*?\\b${h}%`, 'i').test(t) || new RegExp(`write ${h}% as a decimal`, 'i').test(t);
+      const V = numTxt(+v), parts = [d1 && `${d1} ${nmN(-1, d1)}`, d2 && `${d2} ${nmN(-2, d2)}`].filter(Boolean), H = `${h} ${nmN(-2, h)}`, fx = `<sup>${h}</sup>/<sub>100</sub>`;
+      if (toP && okR(h)) return { kind: 'pct', v: V, eq: done => `${E.g(V)}${EQOP}${E.a(h + '%', done)}`, steps: [
+        { say: `${Y1(V)} is ${andList(parts)}.`, lit: [d1 && -1, d2 && -2].filter(Boolean), open: 'all' }, { say: d1 ? `1 tenth is 10 hundredths.<br>${d1} ${nmN(-1, d1)} is ${d1 * 10} hundredths.${d2 ? ` ${d1 * 10} + ${d2} = ${h}.` : ''}` : `That is ${H}.`, lit: [-1, -2], as: { d: { '-2': h }, gap: [0, -1] }, open: 'all' },
+        { say: `${H} is ${h} out of 100.<br>${V} = ${A1(h + '%')}.` + E.end('Percent means out of 100.', `${V} is ${B(h + ' percent')}.`), lit: [], open: 'all', blue: 'all' }] };
+      if ((fr || dc) && (!ans.length || has(h) || has(v))) return { kind: 'pct', v: V, eq: done => `${E.g(h + '%')}${EQOP}${E.a(fr ? `${h}/100` : V, done)}`, steps: [
+        { say: `Percent means out of 100.<br>${Y1(h + '%')} is ${h} out of 100.`, lit: [], as: { d: {}, gap: [0, -1, -2] }, open: 'all' }, { say: `${h} out of 100 is ${H}.${dc && d1 && d2 ? `<br>That is ${andList(parts)}.` : ''}`, lit: [-2], as: { d: { '-2': h }, gap: [0, -1] }, open: 'all' },
+        { say: `${h}% = ${A1(fr ? `${h}/100` : V)}.` + E.end('Percent means out of 100.', fr ? `${h} percent is ${B(h + ' out of 100')}.` : `${h} percent is ${B(V)}.`), lit: [], open: 'all', as: fr ? { d: { '-2': h }, blue: -2 } : null, blue: 'all' }] };
+    }
+
     /* ---- how many tens are in 2,000? (each bigger place is changed into tens) */
     m = t.match(new RegExp(`(?:how many ${PW} (?:are there in|are in|are|make|equal|in)|there are [_ ]*${PW} in) (${NUM.replace(/^\(|\)$/g, '')})(?![\\d,.]*\\d)`, 'i'));
     if (m && inT(v)) {
@@ -658,6 +718,7 @@
 
     /* ---- 0.6 = ? hundredths, 3 hundreds = ? tens: one place smaller, 10 for each 1 */
     m = new RegExp(`(?<![\\d.])(?:${NUM}|(\\d) ${PW})\\s*(?:=|is|equals)\\s*(?:\\?|_+|how many)?\\s*${PW}[.?]?$`, 'i').exec(t);
+    if (!m) { const k = t.match(new RegExp(`write (\\d) ${PW} as ${PW}`, 'i')); if (k) m = [0, null, k[1], k[2], k[3]]; }
     if (m) {
       const x = m[1] ? nv(m[1]) : m[2] * Math.pow(10, pOf(m[3])), w = pOf(m[4]), ds = topDown(x).filter(p => dAt(x, p)), p = ds[0], k = p - w, d = dAt(x, p), f = Math.pow(10, k), T = d * f;
       if (ds.length === 1 && k >= 0 && k <= 2 && okR(T) && near(x, v)) return { kind: 'name', v: numTxt(x), eq: done => `${E.g(m[1] ? numTxt(x) : `${d} ${nmN(p, d)}`)}${EQOP}${E.a(fmt(T), done)}<span class="eq-w">${pl(w)}</span>`, steps: [
@@ -678,13 +739,21 @@
     /* ---- how many of each place: "How many tens? How many ones?", "Write 690,018 in the chart", "0.83 = ? tenths and ? hundredths" */
     const all = topDown(v), nz = all.filter(p => dAt(v, p)), dg = all.map(p => dAt(v, p));
     const hm = /how many (tens|ones|hundreds|thousands|tenths|hundredths)\b.*how many (tens|ones|hundreds|thousands|tenths|hundredths)/i.test(t) || (/\b(in|on) the (place value )?chart\b|\bcounters to (show|make)\b/i.test(t) && inT(v) && !/number is|what number|add|how many/i.test(t))
-      || (new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}\\s*=\\s*(\\?|_+)?\\s*${PW}\\s*(and|,|(?:_+\\s*|\\?\\s*)?${PW})`, 'i').test(plain));
+      || (new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}\\s*(?:=|is equal to|in|has)\\s*(\\d (?=\\w+, ))?(\\?|_+)?\\s*${PW}\\s*(and|,|(?:_+\\s*|\\?\\s*)?${PW})`, 'i').test(plain));
     if (hm && nz.length && all.length <= 7 && (!ans.length || ans.every(x => dg.some(d => near(d, x)) || near(x, v)))) {
       const C = all.length <= 4 ? all.filter(p => p <= topP(v) || p >= 0).map(p => ({ ps: [p], say: `${dAt(v, p)} in the ${n1(p)}s place.<br>That is ${dAt(v, p) || 'no'} ${nmN(p, dAt(v, p))}.` })) : chunks(v).map(c => ({ ps: c.ps, say: `${c.n} ${c.name}: write ${c.ps.map(p => dAt(v, p)).join(', ')}.` }));
       const L = all.map(p => `${A1(dAt(v, p))} ${nmN(p, dAt(v, p))}`);
       return { kind: 'count', v: N, eq: null, steps: [...C.map(c => ({ say: c.say, lit: c.ps, open: c.ps })), { say: `${N} is ${andList(L)}.` + E.end('Each digit tells how many are in its place.', nz.length < 4 ? `${N} is ${andList(nz.map(p => `${B(dAt(v, p))} ${nmN(p, dAt(v, p))}`))}.` : `Each place holds one digit.`), lit: [], open: 'all', blue: 'all' }] };
     }
     return null;
+  }
+  // "Nearest hundred: Nearest thousand:": one step for each place, the answers in the last
+  function roundAll(v, set, t, ans) {
+    const E = EE(), B = E.b, N = numTxt(v); if (set.includes(null) || set.length > 4 || !Number.isInteger(v) || set.some(p => p < 1 || p > topP(v)) || !t.replace(/,/g, '').includes(String(v)) || /circle|true|→|smallest/i.test(t)) return null;
+    const L = set.slice().sort((a, b) => a - b).map(p => { const u = Math.pow(10, p), lo = Math.floor(v / u) * u, nx = dAt(v, p - 1), R = nx >= 5 ? lo + u : lo; return { p, u, lo, nx, R }; });
+    if (ans.length && L.some(x => !ans.some(y => near(y, x.R)))) return null;
+    return { kind: 'round', multi: true, v: N, eq: done => `<span class="eq-w">Round</span>${E.g(N)}<span class="eq-op">→</span>${L.map(x => E.a(fmt(x.R), done)).join(' ')}`, steps: [...L.map(x => ({ say: `Nearest ${fmt(x.u)}: ${fmt(x.lo)} or ${fmt(x.lo + x.u)}?<br>Look at the ${plural(x.p - 1)}: ${SP('y', x.nx)}. ${x.nx >= 5 ? '5 or more: go up.' : 'Less than 5: stay.'}`, lit: [x.p - 1], open: 'all' })),
+      { say: L.map(x => `Nearest ${fmt(x.u)}: ${A1(fmt(x.R))}`).join('<br>') + E.end('The next digit tells: go up or stay.', 'Look at the next digit. Go up or stay.'), lit: [], open: 'all' }] };
   }
   const topDown = v => { const d = Object.keys(mkRow(v).d).map(Number).sort((x, y) => y - x); return d.length > 1 && v < 1 && v > 0 ? d : d; };
   const nextUp = (v, p) => { let q = p + 1; while (q < 7 && !dAt(v, q)) q++; return q; };
@@ -783,6 +852,7 @@
   function missOf(P) {
     const x = P.ex, y = P.exA, t = probWords(P); if ((t.match(/=/g) || []).length > 1) return null;
     if (x && x.miss === 'b' && x.r != null && x.a != null && /^[+-]$/.test(x.op)) return x.op === '+' ? { a: x.r, op: '-', b: x.a, miss: [x.a, '+', null, x.r] } : { a: x.a, op: '-', b: x.r, miss: [x.a, '-', null, x.r] };
+    if (!x) { const k = t.match(new RegExp(`(?:^|find the missing number\\.\\s*)${NUM}\\s*=\\s*${NUM}\\s*\\+\\s*(?:_+|\\?)?\\s*$`, 'i')); if (k && nv(k[1]) > nv(k[2]) && !topDown(nv(k[1])).some(p => near(dAt(nv(k[1]), p) * Math.pow(10, p), nv(k[2])))) return { a: nv(k[1]), op: '-', b: nv(k[2]), miss: [nv(k[2]), '+', null, nv(k[1])] }; }
     if (!x && y && y.r != null && y.b != null && /^[+-]$/.test(y.op)) return y.op === '+' ? { a: y.r, op: '-', b: y.b, miss: [null, '+', y.b, y.r] } : { a: y.r, op: '+', b: y.b, miss: [null, '-', y.b, y.r] };
     return null;
   }
@@ -971,8 +1041,9 @@
     // a problem that compares numbers ("Which is greater? 46, 64") loads them all, one row each (spec 1)
     fromProb(c, P) {
       if (!c || c.rows) return null;
-      const L = cmpNums(P && P.text, startVal(c)); if (L) return { k: c.k || 'pvchart', rows: L };
-      const K = P && pickNums(P, startVal(c)); return K ? { k: c.k || 'pvchart', rows: K, pick: true } : null;
+      const L = /%/.test((P && P.text) || '') ? null : cmpNums(P && P.text, startVal(c)); if (L) return { k: c.k || 'pvchart', rows: L };
+      const K = P && pickNums(P, startVal(c)); if (K) return { k: c.k || 'pvchart', rows: K, pick: true };
+      const v = P && startVal(c), M = v != null && Number.isFinite(+v) && /×/.test(P.text || '') ? placeRead(P, v) : null; return M && M.kind === 'mul' && nv(M.v) !== +v ? Object.assign({}, c, { digits: M.v }) : null;
     },
     // no plan, no Steps: the old steps read the loaded number, which is not the answer of a rounding problem (spec 1)
     hasAnswer: ctx => !ctx.loaded || !!ctx.dplan,
