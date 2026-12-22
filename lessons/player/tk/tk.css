@@ -382,6 +382,8 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-fb .wy-fbh span { color: var(--muted); font-size: 15px; margin-left: auto; }
 .wy-fb .wy-fbq { font-size: 15px; color: var(--muted); }
 .wy-fb .wy-fbtags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wy-fb .wy-fbg { flex-basis: 100%; font: 700 13px var(--ui); letter-spacing: .06em; text-transform: uppercase; color: #B3261E; }
+.wy-fb .wy-fbg-good { color: #1B5E20; margin-top: 6px; }
 .wy-fb .wy-fbtags button { min-height: 44px; padding: 6px 12px; border-radius: 22px; border: 2px solid var(--line); background: var(--win2); color: var(--ink); font: 15px var(--ui); }
 .wy-fb .wy-fbtags button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .wy-fb .wy-fbctx { font-size: 13px; color: var(--muted); }
