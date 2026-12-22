@@ -660,7 +660,7 @@
      }
     ],
     [
-     "So circle every expression that is as long as 16.",
+     "So circle every expression that is equal to 16 when y = 8.",
      {
       "k": "cards",
       "items": [

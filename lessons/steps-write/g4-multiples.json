@@ -162,7 +162,7 @@
      }
     ],
     [
-     "So circle the numbers that are on colored squares.",
+     "So circle every multiple of 7.",
      {
       "k": "cards",
       "items": [
@@ -411,7 +411,7 @@
      }
     ],
     [
-     "So circle the numbers that are on colored squares.",
+     "So circle every multiple of 5.",
      {
       "k": "cards",
       "items": [
@@ -603,7 +603,7 @@
      }
     ],
     [
-     "So write the numbers where the jumps land in the colored part.",
+     "So keep adding 15. Stop before 160. Write each number.",
      {
       "k": "eq",
       "rows": [
@@ -911,7 +911,7 @@
      }
     ],
     [
-     "So circle the number that the jumps of 8 do not land on.",
+     "So circle the number that is not a multiple of 8.",
      {
       "k": "cards",
       "items": [

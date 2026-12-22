@@ -20,15 +20,9 @@
 - Counters of 10,000 and up have no number on them (the column head names them).
 - The protractor shows one scale. Labels in very thin bar parts are small; use `under` braces.
 
-## Card faults seen, not changed here
-- g5-numbers-to-10000000 youdo-6: the key misses 8,130,562 (its 3 is also worth 30,000). youdo-9: the reason in the key is wrong.
-- g4-multiply-a-mixed-number-by-an-integer wedo-3: choice c) 3 9/8 equals the key b) 4 1/8.
-- g4-draw-line-graphs ido-1: "10 jumps" should be 9.
-- g4-round-to-check-answers wedo-1: the card rounds to 30,000, the Write it to 31,000.
-- g5-similar-shapes wedo-3 d): 2, 6, 8 cm is not a triangle. g5-reasoning-tasks youdo-2: 18 also fits.
-- g4-3d-shapes youdo-4: a cylinder has no vertices either. g4-estimate-volume youdo-4: the guide says 500 to 600, the volume is 640.
-- g4-read-and-write-numbers-to-1000000 pre-1: "the 2" in 214,254 is unclear.
-- Misprints: g5-miles-and-kilometres warm-2 "= <", g4-millimetres-and-millilitres warm-2 "= =", g5-solve-multi-step-problems wedo-1 (candies / sweets).
+## Card faults found, all corrected 22 Dec
+The slide, Guide, student sheet, def file, Steps words and `pic.fp` were changed together, in 13 problems of 12 lessons.
+Warm-up answers: "= " now comes only before a number or an amount (`aval_eq` in render_html.py), so no more "= <", "= =", "= yes".
 
 ## Problems
 - g4-10-100-1000-10000-100000-more-or-less: warm-1, wedo-1, youdo-5, youdo-6

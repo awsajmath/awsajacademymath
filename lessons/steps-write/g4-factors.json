@@ -442,7 +442,7 @@
      }
     ],
     [
-     "So circle every number that lands on 35.",
+     "So circle every number that divides 35 with none left over.",
      {
       "k": "cards",
       "items": [
@@ -851,7 +851,7 @@
      }
     ],
     [
-     "So circle True if the jumps land on the number. Circle False if they do not.",
+     "So check each sentence. Circle True if it is a factor. Circle False if it is not.",
      {
       "k": "cards",
       "items": [
