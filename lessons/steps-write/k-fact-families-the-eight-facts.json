@@ -94,19 +94,20 @@
   "answer": "10 = 8 + 2."
  },
  "pre-2": {
-  "goal": "We find: 7 counters. Take away 1. How many are left?",
+  "goal": "We find: how many are left.",
   "steps": [
-   "There are 7 counters.",
-   "Take away 1.",
-   "Count back 1 from 7: 6.",
-   "So 6 are left."
+   "Draw 7 dots, 1 for each counter.",
+   "Cross out 1 dot.",
+   "Count the dots that are not crossed out.",
+   "So 6 are left. 7 − 1 = 6."
   ],
-  "why": "7 take away 1 is 6.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
-   "Take away makes it less.",
-   "7 take away 1 is 6."
+   "Start with 7.",
+   "Cross out 1.",
+   "6 are left."
   ],
-  "answer": "6 are left."
+  "answer": "6 are left. 7 − 1 = 6."
  },
  "ido-0": {
   "goal": "We find: 2 + 3, 3 + 2, 5 − 2 and 5 − 3.",

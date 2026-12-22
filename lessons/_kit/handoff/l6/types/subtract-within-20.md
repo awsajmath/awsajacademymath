@@ -1,6 +1,27 @@
 # subtract-within-20: problem list for L5 (Write it pass)
 
-72 problems in 13 lessons (by grade: K 72). Template: lessons/player/cpa_types.js, subtract-within-20. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+79 problems in 13 lessons (by grade: K 79). Template: lessons/player/cpa_types.js, subtract-within-20. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Review fixes (22 Dec)
+- Every step has a picture; one canvas per problem (room for the gold ? is always kept).
+- Count back: a real number line with ticks, 0 to 10. Circle the start, jump back 1 at a time, then write.
+- The counting has its own step with a gold ?. The last step only says to write.
+- The 14 stories open with "Read it two times. Teacher reads, class says it back." and "Circle 9 and 4." The numbers of the story stay on top of every See it picture.
+- Find a part: the dots stay red, a gold ring goes round the known part, and "whole, part, ? part" stays on top.
+- Teen pairs: the ones of 7 − 2 sit over the ones of 17 − 2. The ten is ringed when it stays.
+- Mo and Fatima: names on the rows, in the card's order. Cube cards draw cubes.
+- New claims (7): take-away-how-many-left pre-0; counting-back wedo-3, youdo-6, exit-1 (new kind jumps: count the jumps); compare-mass ido-2, youdo-4, exit-1 (difference).
+- Not claimed: number-line wedo-2, youdo-2 and finding-the-difference youdo-0, youdo-1 (the numbers are only in the card's picture).
+
+## Write it (22 Dec)
+- 79 of 79 written: 75 changed, 4 new (take-away-how-many-left pre-0; counting-back wedo-3, youdo-6, exit-1). The answer is only in the So line.
+- Follows See it: draw and cross out; start on the number line and jump back 1 at a time; whole, part, count the dots with no ring; 2 rows matched 1 to 1; teen: the ones first, the ten stays.
+- The 14 stories open with Read it two times and Circle.
+- "I know" cards keep the given fact and stop before the teen answer.
+- Compare-mass: the old note "the numbers are only in the picture" is gone (9 − 3 is printed on the card).
+
+## Card faults
+None found.
 
 
 ## k-add-by-counting-on-within-20
@@ -10,6 +31,33 @@
 ## k-compare-mass
 - **warm-3** (quick): Difference8 cubes and 5 cubes. The difference is .
   - S: Line up 8 cubes and 5 cubes. Count the cubes with no match.
+- **ido-2** (full): How much heavier is the book? 9 − 3 = cubes
+  - M: Make a row of 9 red cubes for the book.
+  - M: Make a row of 3 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 9. Draw a row of 3 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number after the =.
+- **youdo-4** (line): ★★ How much heavier is the melon? 7 − 2 = cubes
+  - M: Make a row of 7 red cubes for the melon.
+  - M: Make a row of 2 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 7. Draw a row of 2 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number after the =.
+- **exit-1** (line): How much heavier is the book? 8 − 4 = cubes
+  - M: Make a row of 8 red cubes for the book.
+  - M: Make a row of 4 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 8. Draw a row of 4 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number after the =.
 
 ## k-compare-volume
 - **warm-3** (quick): Difference9 cubes and 6 cubes. The difference is .
@@ -25,341 +73,616 @@
 
 ## k-subtract-ones-using-number-bonds
 - **ido-0** (full): Complete. 8 − 3 =
-  - M: Put 8 red counters on the ten frame. That is the start.
-  - M: Take away 3: cross out 3 counters.
-  - S: Draw 8 dots. Cross out 3 of them.
-  - S: So count the dots left. Write the number after the =.
+  - M: Put 8 red counters on the ten frame.
+  - M: Cross out 3 counters.
+  - M: Count the counters left.
+  - S: Draw 8 dots.
+  - S: Cross out 3 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number after the =.
 - **ido-1** (full): Complete. 18 − 3 =
-  - M: Make 18: fill one ten frame. Put 8 more on the next one.
-  - M: Take away 3 from the 8: cross out 3 counters. The full ten frame stays the same.
-  - S: Look at the ones: 8 − 3. The ten stays the same.
-  - S: So put the ten and the ones left together. Write the answer.
+  - M: Make 18. Fill one ten frame. Put 8 more on the next one.
+  - M: Cross out 3 counters.
+  - M: The full ten frame stays.
+  - M: Count the ones left. Put them with the ten.
+  - S: Look at the ones: 8 − 3. Cross out 3.
+  - S: The ten stays the same.
+  - S: Count the ones left. Put them with the ten.
+  - S: So write the number after the =.
 - **wedo-0** (full): Complete. 7 − 2 = 17 − 2 =
-  - M: Put 7 counters on a ten frame. Cross out 2.
-  - M: Now make 17: a full ten frame and 7. Cross out 2 of the 7.
-  - S: 7 − 2 and 17 − 2 take away the same 2 ones. The full ten stays.
-  - S: So count the ones left for 7 − 2. For 17 − 2, put the ten with those ones. Write both answers.
+  - M: Put 7 counters on a ten frame.
+  - M: Cross out 2.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 17 − 2.
+  - M: Put the ten with the ones left.
+  - S: 7 − 2: cross out 2 of the 7 ones.
+  - S: 17 − 2: cross out 2 of the 7 ones too. The ten stays.
+  - S: 7 − 2: count the ones left.
+  - S: 17 − 2: put the ten with those ones.
+  - S: So write both answers.
 - **wedo-1** (line): Use the fact. Complete. I know 9 − 4 = 5. 19 − 4 =
-  - M: Make 19: fill one ten frame. Put 9 more on the next one.
-  - M: Take away 4 from the 9: cross out 4 counters. The full ten frame stays the same.
-  - S: You know 9 − 4 = 5. In 19 − 4, the ones are 9 − 4 too. The ten stays.
-  - S: So put the ten and the ones left together. Write the answer.
+  - M: Make 19. Fill one ten frame. Put 9 more on the next one.
+  - M: Cross out 4 counters.
+  - M: The full ten frame stays.
+  - M: Count the ones left. Put them with the ten.
+  - S: You know 9 − 4 = 5.
+  - S: The ones in 19 − 4 are 9 − 4 too.
+  - S: The ten stays the same.
+  - S: Put the ten with the ones left.
+  - S: So write the number after the =.
 - **wedo-3** (line): Complete. 6 − 4 = 16 − 4 =
-  - M: Put 6 counters on a ten frame. Cross out 4.
-  - M: Now make 16: a full ten frame and 6. Cross out 4 of the 6.
-  - S: 6 − 4 and 16 − 4 take away the same 4 ones. The full ten stays.
-  - S: So count the ones left for 6 − 4. For 16 − 4, put the ten with those ones. Write both answers.
+  - M: Put 6 counters on a ten frame.
+  - M: Cross out 4.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 16 − 4.
+  - M: Put the ten with the ones left.
+  - S: 6 − 4: cross out 4 of the 6 ones.
+  - S: 16 − 4: cross out 4 of the 6 ones too. The ten stays.
+  - S: 6 − 4: count the ones left.
+  - S: 16 − 4: put the ten with those ones.
+  - S: So write both answers.
 - **youdo-0** (line): ★ Complete. 7 − 4 =
-  - M: Put 7 red counters on the ten frame. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 7 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number after the =.
+  - M: Put 7 red counters on the ten frame.
+  - M: Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Draw 7 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number after the =.
 - **youdo-1** (line): ★ Complete. 17 − 4 =
-  - M: Make 17: fill one ten frame. Put 7 more on the next one.
-  - M: Take away 4 from the 7: cross out 4 counters. The full ten frame stays the same.
-  - S: Look at the ones: 7 − 4. The ten stays the same.
-  - S: So put the ten and the ones left together. Write the answer.
+  - M: Make 17. Fill one ten frame. Put 7 more on the next one.
+  - M: Cross out 4 counters.
+  - M: The full ten frame stays.
+  - M: Count the ones left. Put them with the ten.
+  - S: Look at the ones: 7 − 4. Cross out 4.
+  - S: The ten stays the same.
+  - S: Count the ones left. Put them with the ten.
+  - S: So write the number after the =.
 - **youdo-2** (line): ★ Complete. 15 − 2 =
-  - M: Make 15: fill one ten frame. Put 5 more on the next one.
-  - M: Take away 2 from the 5: cross out 2 counters. The full ten frame stays the same.
-  - S: Look at the ones: 5 − 2. The ten stays the same.
-  - S: So put the ten and the ones left together. Write the answer.
+  - M: Make 15. Fill one ten frame. Put 5 more on the next one.
+  - M: Cross out 2 counters.
+  - M: The full ten frame stays.
+  - M: Count the ones left. Put them with the ten.
+  - S: Look at the ones: 5 − 2. Cross out 2.
+  - S: The ten stays the same.
+  - S: Count the ones left. Put them with the ten.
+  - S: So write the number after the =.
 - **youdo-3** (line): ★★ Complete. 8 − 1 = 18 − 1 =
-  - M: Put 8 counters on a ten frame. Cross out 1.
-  - M: Now make 18: a full ten frame and 8. Cross out 1 of the 8.
-  - S: 8 − 1 and 18 − 1 take away the same one. The full ten stays.
-  - S: So count the ones left for 8 − 1. For 18 − 1, put the ten with those ones. Write both answers.
+  - M: Put 8 counters on a ten frame.
+  - M: Cross out 1.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 18 − 1.
+  - M: Put the ten with the ones left.
+  - S: 8 − 1: cross out 1 of the 8 ones.
+  - S: 18 − 1: cross out 1 of the 8 ones too. The ten stays.
+  - S: 8 − 1: count the ones left.
+  - S: 18 − 1: put the ten with those ones.
+  - S: So write both answers.
 - **exit-0** (pill): Complete. 6 − 3 = 16 − 3 =
-  - M: Put 6 counters on a ten frame. Cross out 3.
-  - M: Now make 16: a full ten frame and 6. Cross out 3 of the 6.
-  - S: 6 − 3 and 16 − 3 take away the same 3 ones. The full ten stays.
-  - S: So count the ones left for 6 − 3. For 16 − 3, put the ten with those ones. Write both answers.
+  - M: Put 6 counters on a ten frame.
+  - M: Cross out 3.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 16 − 3.
+  - M: Put the ten with the ones left.
+  - S: 6 − 3: cross out 3 of the 6 ones.
+  - S: 16 − 3: cross out 3 of the 6 ones too. The ten stays.
+  - S: 6 − 3: count the ones left.
+  - S: 16 − 3: put the ten with those ones.
+  - S: So write both answers.
 - **youdo-4** (line): ★★ Complete. 9 − 5 = 19 − 5 =
-  - M: Put 9 counters on a ten frame. Cross out 5.
-  - M: Now make 19: a full ten frame and 9. Cross out 5 of the 9.
-  - S: 9 − 5 and 19 − 5 take away the same 5 ones. The full ten stays.
-  - S: So count the ones left for 9 − 5. For 19 − 5, put the ten with those ones. Write both answers.
+  - M: Put 9 counters on a ten frame.
+  - M: Cross out 5.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 19 − 5.
+  - M: Put the ten with the ones left.
+  - S: 9 − 5: cross out 5 of the 9 ones.
+  - S: 19 − 5: cross out 5 of the 9 ones too. The ten stays.
+  - S: 9 − 5: count the ones left.
+  - S: 19 − 5: put the ten with those ones.
+  - S: So write both answers.
 - **youdo-6** (line): ★★★ Complete. 7 − 3 = 17 − 3 =
-  - M: Put 7 counters on a ten frame. Cross out 3.
-  - M: Now make 17: a full ten frame and 7. Cross out 3 of the 7.
-  - S: 7 − 3 and 17 − 3 take away the same 3 ones. The full ten stays.
-  - S: So count the ones left for 7 − 3. For 17 − 3, put the ten with those ones. Write both answers.
+  - M: Put 7 counters on a ten frame.
+  - M: Cross out 3.
+  - M: Count the ones left.
+  - M: Put a full ten frame next to it. That makes 17 − 3.
+  - M: Put the ten with the ones left.
+  - S: 7 − 3: cross out 3 of the 7 ones.
+  - S: 17 − 3: cross out 3 of the 7 ones too. The ten stays.
+  - S: 7 − 3: count the ones left.
+  - S: 17 − 3: put the ten with those ones.
+  - S: So write both answers.
 - **exit-1** (line): Use the fact. Complete. I know 8 − 2 = 6. 18 − 2 =
-  - M: Make 18: fill one ten frame. Put 8 more on the next one.
-  - M: Take away 2 from the 8: cross out 2 counters. The full ten frame stays the same.
-  - S: You know 8 − 2 = 6. In 18 − 2, the ones are 8 − 2 too. The ten stays.
-  - S: So put the ten and the ones left together. Write the answer.
+  - M: Make 18. Fill one ten frame. Put 8 more on the next one.
+  - M: Cross out 2 counters.
+  - M: The full ten frame stays.
+  - M: Count the ones left. Put them with the ten.
+  - S: You know 8 − 2 = 6.
+  - S: The ones in 18 − 2 are 8 − 2 too.
+  - S: The ten stays the same.
+  - S: Put the ten with the ones left.
+  - S: So write the number after the =.
 
 ## k-subtraction-counting-back
 - **pre-2** (quick): 8 counters. Cross out 3. How many are left?
   - S: Start with 8. Cross out 3. Count the ones left.
 - **ido-0** (full): There are 9 cookies. 4 are eaten. Count back. Complete. 9 − 4 =
-  - M: Put 9 red counters on the ten frame: one for each of the cookies.
-  - M: 4 are eaten. Say 9. Take away 4 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 9. Make 4 jumps back of 1.
+  - M: Put 9 red counters on the ten frame, 1 for each cookie.
+  - M: Say 9.
+  - M: Take away 1 counter. Count back 1. Do this 4 times.
+  - M: The last number you say is how many are left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 9 and 4.
+  - S: Start at 9. Circle it.
+  - S: Jump back 1, 4 times.
   - S: So write the number you land on after the =.
 - **ido-1** (full): There are 8 stars. 5 go away. Count back. Complete. 8 − 5 =
-  - M: Put 8 red counters on the ten frame: one for each of the stars.
-  - M: 5 go away. Say 8. Take away 5 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 8. Make 5 jumps back of 1.
+  - M: Put 8 red counters on the ten frame, 1 for each star.
+  - M: Say 8.
+  - M: Take away 1 counter. Count back 1. Do this 5 times.
+  - M: The last number you say is how many are left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 8 and 5.
+  - S: Start at 8. Circle it.
+  - S: Jump back 1, 5 times.
   - S: So write the number you land on after the =.
 - **ido-2** (full): Count back on the number line. Complete. 10 − 6 =
   - M: Put 10 red counters on the ten frame.
-  - M: Say 10. Take away 6 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 10. Make 6 jumps back of 1.
+  - M: Say 10.
+  - M: Take away 1 counter. Count back 1. Do this 6 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 10. Circle it.
+  - S: Jump back 1, 6 times.
   - S: So write the number you land on after the =.
 - **wedo-0** (full): Circle the start. Draw the jumps back. Complete. 7 − 2 =
   - M: Put 7 red counters on the ten frame.
-  - M: Say 7. Take away 2 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 7: circle it. Make 2 jumps back of 1.
+  - M: Say 7.
+  - M: Take away 1 counter. Count back 1. Do this 2 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 7. Circle it.
+  - S: Jump back 1, 2 times.
   - S: So write the number you land on after the =.
 - **wedo-1** (line): Circle the start. Draw the jumps back. Complete. 10 − 3 =
   - M: Put 10 red counters on the ten frame.
-  - M: Say 10. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 10: circle it. Make 3 jumps back of 1.
+  - M: Say 10.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 10. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on after the =.
+- **wedo-3** (line): Count the jumps from 9 to 5. Complete. 9 − = 5
+  - M: Put 9 red counters on the ten frame.
+  - M: Take away 1 counter at a time. Count back to 5.
+  - M: Count the counters you took away.
+  - S: Start at 9. Circle it. You go back to 5.
+  - S: Jump back 1 at a time. Stop at 5.
+  - S: Count the jumps.
+  - S: So write the number of jumps after the −.
 - **youdo-0** (line): ★ Count back on the number line. Complete. 9 − 3 =
   - M: Put 9 red counters on the ten frame.
-  - M: Say 9. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 9. Make 3 jumps back of 1.
+  - M: Say 9.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 9. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on after the =.
 - **youdo-1** (line): ★ Count back on the number line. Complete. 6 − 2 =
   - M: Put 6 red counters on the ten frame.
-  - M: Say 6. Take away 2 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 6. Make 2 jumps back of 1.
+  - M: Say 6.
+  - M: Take away 1 counter. Count back 1. Do this 2 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 6. Circle it.
+  - S: Jump back 1, 2 times.
   - S: So write the number you land on after the =.
 - **youdo-2** (line): ★ Circle the start. Draw the jumps back. Complete. 7 − 4 =
   - M: Put 7 red counters on the ten frame.
-  - M: Say 7. Take away 4 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 7: circle it. Make 4 jumps back of 1.
+  - M: Say 7.
+  - M: Take away 1 counter. Count back 1. Do this 4 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 7. Circle it.
+  - S: Jump back 1, 4 times.
   - S: So write the number you land on after the =.
 - **youdo-3** (line): ★★ Circle the start. Draw the jumps back. Complete. 10 − 5 =
   - M: Put 10 red counters on the ten frame.
-  - M: Say 10. Take away 5 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 10: circle it. Make 5 jumps back of 1.
+  - M: Say 10.
+  - M: Take away 1 counter. Count back 1. Do this 5 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 10. Circle it.
+  - S: Jump back 1, 5 times.
   - S: So write the number you land on after the =.
 - **exit-0** (pill): Use the number line. Find 10 − 7. 10 − 7 =
   - M: Put 10 red counters on the ten frame.
-  - M: Say 10. Take away 7 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 10. Make 7 jumps back of 1.
+  - M: Say 10.
+  - M: Take away 1 counter. Count back 1. Do this 7 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 10. Circle it.
+  - S: Jump back 1, 7 times.
   - S: So write the number you land on after the =.
+- **exit-1** (pill): Draw the jumps from 8 back to 4. Count them. Complete. 8 − = 4
+  - M: Put 8 red counters on the ten frame.
+  - M: Take away 1 counter at a time. Count back to 4.
+  - M: Count the counters you took away.
+  - S: Start at 8. Circle it. You go back to 4.
+  - S: Jump back 1 at a time. Stop at 4.
+  - S: Count the jumps.
+  - S: So write the number of jumps after the −.
 - **youdo-4** (line): ★★ Start at 8. Count back 5. Where do you end? I end on .
   - M: Put 8 red counters on the ten frame.
-  - M: Say 8. Take away 5 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 8. Make 5 jumps back of 1.
+  - M: Say 8.
+  - M: Take away 1 counter. Count back 1. Do this 5 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 8. Circle it.
+  - S: Jump back 1, 5 times.
   - S: So write the number you end on.
 - **youdo-5** (line): ★★ Circle the start. Draw the jumps back. Complete. 9 − 5 =
   - M: Put 9 red counters on the ten frame.
-  - M: Say 9. Take away 5 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 9: circle it. Make 5 jumps back of 1.
+  - M: Say 9.
+  - M: Take away 1 counter. Count back 1. Do this 5 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 9. Circle it.
+  - S: Jump back 1, 5 times.
   - S: So write the number you land on after the =.
+- **youdo-6** (line): ★★★ Draw the jumps from 10 back to 4. Count them. Complete. 10 − = 4
+  - M: Put 10 red counters on the ten frame.
+  - M: Take away 1 counter at a time. Count back to 4.
+  - M: Count the counters you took away.
+  - S: Start at 10. Circle it. You go back to 4.
+  - S: Jump back 1 at a time. Stop at 4.
+  - S: Count the jumps.
+  - S: So write the number of jumps after the −.
 - **youdo-7** (line): ★★★ There are 8 birds. 3 fly away. Count back. How many are left? 8 − 3 =
-  - M: Put 8 red counters on the ten frame: one for each of the birds.
-  - M: 3 fly away. Say 8. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 8. Make 3 jumps back of 1.
+  - M: Put 8 red counters on the ten frame, 1 for each bird.
+  - M: Say 8.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 8 and 3.
+  - S: Start at 8. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on after the =.
 
 ## k-subtraction-find-a-part
 - **ido-1** (full): Write the subtraction. Start with the whole. 8 − 5 =
   - M: Put 8 red counters. That is the whole.
   - M: One part is 5. Make 5 counters blue.
-  - S: The whole is 8. One part is 5. Draw 8 dots. Ring 5 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 8. Draw 8 dots.
+  - S: One part is 5. Ring 5 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 - **wedo-0** (full): 5 tanks. 3 have fish. How many do not have fish? 5 − 3 =
-  - M: Put 5 red counters: one for each of the tanks. That is the whole.
-  - M: 3 have fish. Make 3 counters blue for them.
-  - S: The whole is 5. 3 have fish. Draw 5 dots. Ring 3 of them.
-  - S: So count the red dots: they do not have fish. Write the number after the =.
+  - M: Put 5 red counters, 1 for each tank.
+  - M: 3 have fish. Make 3 counters blue.
+  - M: Count the red counters.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 5 and 3.
+  - S: The whole is 5. Draw 5 dots.
+  - S: 3 have fish. Ring 3 dots.
+  - S: Count the dots with no ring. They do not have fish.
+  - S: So write the number after the =.
 - **wedo-2** (line): Find the other part. 8 − 4 =
   - M: Put 8 red counters. That is the whole.
   - M: One part is 4. Make 4 counters blue.
-  - S: The whole is 8. One part is 4. Draw 8 dots. Ring 4 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 8. Draw 8 dots.
+  - S: One part is 4. Ring 4 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 - **youdo-0** (line): ★ 5 children. 2 have hats. How many do not have hats? 5 − 2 =
-  - M: Put 5 red counters: one for each of the children. That is the whole.
-  - M: 2 have hats. Make 2 counters blue for them.
-  - S: The whole is 5. 2 have hats. Draw 5 dots. Ring 2 of them.
-  - S: So count the red dots: they do not have hats. Write the number after the =.
+  - M: Put 5 red counters, 1 for each child.
+  - M: 2 have hats. Make 2 counters blue.
+  - M: Count the red counters.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 5 and 2.
+  - S: The whole is 5. Draw 5 dots.
+  - S: 2 have hats. Ring 2 dots.
+  - S: Count the dots with no ring. They do not have hats.
+  - S: So write the number after the =.
 - **youdo-1** (line): ★ 7 ice creams. 4 have sprinkles. How many do not have sprinkles? 7 − 4 =
-  - M: Put 7 red counters: one for each of the ice creams. That is the whole.
-  - M: 4 have sprinkles. Make 4 counters blue for them.
-  - S: The whole is 7. 4 have sprinkles. Draw 7 dots. Ring 4 of them.
-  - S: So count the red dots: they do not have sprinkles. Write the number after the =.
+  - M: Put 7 red counters, 1 for each ice cream.
+  - M: 4 have sprinkles. Make 4 counters blue.
+  - M: Count the red counters.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 7 and 4.
+  - S: The whole is 7. Draw 7 dots.
+  - S: 4 have sprinkles. Ring 4 dots.
+  - S: Count the dots with no ring. They do not have sprinkles.
+  - S: So write the number after the =.
 - **youdo-2** (line): ★ Find the other part. 6 − 4 =
   - M: Put 6 red counters. That is the whole.
   - M: One part is 4. Make 4 counters blue.
-  - S: The whole is 6. One part is 4. Draw 6 dots. Ring 4 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 6. Draw 6 dots.
+  - S: One part is 4. Ring 4 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 - **youdo-3** (line): ★★ Find the missing part. 8 − 7 =
   - M: Put 8 red counters. That is the whole.
   - M: One part is 7. Make 7 counters blue.
-  - S: The whole is 8. One part is 7. Draw 8 dots. Ring 7 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 8. Draw 8 dots.
+  - S: One part is 7. Ring 7 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 - **youdo-4** (line): ★★ Find the missing part. 10 − 3 =
   - M: Put 10 red counters. That is the whole.
   - M: One part is 3. Make 3 counters blue.
-  - S: The whole is 10. One part is 3. Draw 10 dots. Ring 3 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 10. Draw 10 dots.
+  - S: One part is 3. Ring 3 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 - **exit-0** (pill): Find the other part. 6 − 2 =
   - M: Put 6 red counters. That is the whole.
   - M: One part is 2. Make 2 counters blue.
-  - S: The whole is 6. One part is 2. Draw 6 dots. Ring 2 of them.
-  - S: So count the red dots: that is the other part. Write it after the =.
+  - M: Count the red counters.
+  - S: The whole is 6. Draw 6 dots.
+  - S: One part is 2. Ring 2 dots.
+  - S: Count the dots with no ring. That is the other part.
+  - S: So write the number after the =.
 
 ## k-subtraction-finding-the-difference
 - **ido-0** (full): Mo has 3 apples. Fatima has 5 apples. How many more does Fatima have? Fatima has more than Mo. The difference between 5 and 3 is .
-  - M: Make a row of 5 red cubes for Fatima. Make a row of 3 blue cubes for Mo under it.
-  - M: Line them up from the left. Match each blue cube with a red cube.
-  - S: Draw the 2 rows and match them. The red ones with no match show the difference.
-  - S: So count the red ones with no match: that is how many more Fatima has. Write it in both blanks.
+  - M: Make a row of 5 red cubes for Fatima.
+  - M: Make a row of 3 blue cubes for Mo.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 3 and 5.
+  - S: Draw the 2 rows.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number in both blanks.
 - **wedo-1** (line): Find the difference. The difference between 7 and 4 is . 7 − 4 =
-  - M: Make a row of 7 red cubes. Make a row of 4 blue cubes under it.
-  - M: Line them up from the left. Match each blue cube with a red cube.
-  - S: Draw the 2 rows and match them. The red ones with no match show the difference.
-  - S: So count the red ones with no match. Write the difference in both blanks.
+  - M: Make a row of 7 red cubes.
+  - M: Make a row of 4 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 7. Draw a row of 4 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number in both blanks.
 - **youdo-2** (line): ★ Find the difference. The difference between 6 and 3 is .
-  - M: Make a row of 6 red cubes. Make a row of 3 blue cubes under it.
-  - M: Line them up from the left. Match each blue cube with a red cube.
-  - S: Draw the 2 rows and match them. The red ones with no match show the difference.
-  - S: So count the red ones with no match. Write the difference.
+  - M: Make a row of 6 red cubes.
+  - M: Make a row of 3 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 6. Draw a row of 3 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number in the sentence.
 - **youdo-4** (line): ★★ Find the difference. The difference between 10 and 7 is . 10 − 7 =
-  - M: Make a row of 10 red cubes. Make a row of 7 blue cubes under it.
-  - M: Line them up from the left. Match each blue cube with a red cube.
-  - S: Draw the 2 rows and match them. The red ones with no match show the difference.
-  - S: So count the red ones with no match. Write the difference in both blanks.
+  - M: Make a row of 10 red cubes.
+  - M: Make a row of 7 blue cubes under it.
+  - M: Match them 1 to 1.
+  - M: Count the red cubes with no match.
+  - S: Draw a row of 10. Draw a row of 7 under it.
+  - S: Match them 1 to 1.
+  - S: Count the ones with no match.
+  - S: So write the number in both blanks.
 
 ## k-subtraction-on-a-number-line
 - **pre-2** (quick): 7 counters. Cross out 2. How many are left?
   - S: Start with 7. Cross out 2. Count the ones left.
 - **ido-0** (full): Use the number line. Complete the subtraction. 7 − 3 = I land on .
   - M: Put 7 red counters on the ten frame.
-  - M: Say 7. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 7. Make 3 jumps back of 1.
+  - M: Say 7.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 7. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on in both blanks.
 - **ido-1** (full): Use the number line. Complete the subtraction. 8 − 5 = I land on .
   - M: Put 8 red counters on the ten frame.
-  - M: Say 8. Take away 5 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 8. Make 5 jumps back of 1.
+  - M: Say 8.
+  - M: Take away 1 counter. Count back 1. Do this 5 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 8. Circle it.
+  - S: Jump back 1, 5 times.
   - S: So write the number you land on in both blanks.
 - **ido-2** (full): Circle 6. Draw 2 jumps back. 6 − 2 =
   - M: Put 6 red counters on the ten frame.
-  - M: Say 6. Take away 2 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 6: circle it. Make 2 jumps back of 1.
+  - M: Say 6.
+  - M: Take away 1 counter. Count back 1. Do this 2 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 6. Circle it.
+  - S: Jump back 1, 2 times.
   - S: So write the number you land on after the =.
 - **wedo-0** (full): Use the number line. Complete the subtraction. 5 − 4 =
   - M: Put 5 red counters on the ten frame.
-  - M: Say 5. Take away 4 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 5. Make 4 jumps back of 1.
+  - M: Say 5.
+  - M: Take away 1 counter. Count back 1. Do this 4 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 5. Circle it.
+  - S: Jump back 1, 4 times.
   - S: So write the number you land on after the =.
 - **youdo-0** (line): ★ Use the number line. Complete the subtraction. 6 − 4 =
   - M: Put 6 red counters on the ten frame.
-  - M: Say 6. Take away 4 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 6. Make 4 jumps back of 1.
+  - M: Say 6.
+  - M: Take away 1 counter. Count back 1. Do this 4 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 6. Circle it.
+  - S: Jump back 1, 4 times.
   - S: So write the number you land on after the =.
 - **youdo-1** (line): ★ Use the number line. Complete the subtraction. 9 − 2 =
   - M: Put 9 red counters on the ten frame.
-  - M: Say 9. Take away 2 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 9. Make 2 jumps back of 1.
+  - M: Say 9.
+  - M: Take away 1 counter. Count back 1. Do this 2 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 9. Circle it.
+  - S: Jump back 1, 2 times.
   - S: So write the number you land on after the =.
 - **youdo-3** (line): ★★ Circle 6. Draw 3 jumps back. 6 − 3 =
   - M: Put 6 red counters on the ten frame.
-  - M: Say 6. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 6: circle it. Make 3 jumps back of 1.
+  - M: Say 6.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 6. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on after the =.
 - **youdo-4** (line): ★★ Circle 10. Draw 8 jumps back. 10 − 8 =
   - M: Put 10 red counters on the ten frame.
-  - M: Say 10. Take away 8 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 10: circle it. Make 8 jumps back of 1.
+  - M: Say 10.
+  - M: Take away 1 counter. Count back 1. Do this 8 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 10. Circle it.
+  - S: Jump back 1, 8 times.
   - S: So write the number you land on after the =.
 - **youdo-5** (line): ★★ Circle 7. Draw 7 jumps back. 7 − 7 =
   - M: Put 7 red counters on the ten frame.
-  - M: Say 7. Take away 7 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 7: circle it. Make 7 jumps back of 1.
+  - M: Say 7.
+  - M: Take away 1 counter. Count back 1. Do this 7 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 7. Circle it.
+  - S: Jump back 1, 7 times.
   - S: So write the number you land on after the =.
 - **exit-0** (pill): Circle 9. Draw 3 jumps back. Complete the subtraction. 9 − 3 =
   - M: Put 9 red counters on the ten frame.
-  - M: Say 9. Take away 3 counters, one at a time. Count back 1 for each one.
-  - S: On the number line, start at 9: circle it. Make 3 jumps back of 1.
+  - M: Say 9.
+  - M: Take away 1 counter. Count back 1. Do this 3 times.
+  - M: The last number you say is how many are left.
+  - S: Start at 9. Circle it.
+  - S: Jump back 1, 3 times.
   - S: So write the number you land on after the =.
 
 ## k-subtraction-take-away-cross-out-how-many-left
 - **ido-0** (full): 5 birds. 3 fly away. Complete the sentence. Now there are .
-  - M: Put 5 red counters on the ten frame: one for each of the birds. That is the start.
-  - M: 3 fly away. Take away 3: cross out 3 counters.
-  - S: Draw 5 dots. Cross out 3 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 5 red counters on the ten frame, 1 for each bird.
+  - M: 3 fly away. Cross out 3 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 5 and 3.
+  - S: Draw 5 dots.
+  - S: Cross out 3 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **ido-1** (full): 7 apples. 5 are eaten. Cross out 5 apples. Count how many are left. Now there are .
-  - M: Put 7 red counters on the ten frame: one for each of the apples. That is the start.
-  - M: 5 are eaten. Take away 5: cross out 5 counters.
-  - S: Draw 7 dots. Cross out 5 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 7 red counters on the ten frame, 1 for each apple.
+  - M: 5 are eaten. Cross out 5 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 7 and 5.
+  - S: Draw 7 dots.
+  - S: Cross out 5 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **wedo-0** (full): 6 children on the bus. 2 get off. Complete the sentence. Now there are .
-  - M: Put 6 red counters on the ten frame: one for each of the children. That is the start.
-  - M: 2 get off. Take away 2: cross out 2 counters.
-  - S: Draw 6 dots. Cross out 2 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 6 red counters on the ten frame, 1 for each child.
+  - M: 2 get off. Cross out 2 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 6 and 2.
+  - S: Draw 6 dots.
+  - S: Cross out 2 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **wedo-2** (line): 8 counters. 3 are taken away. Complete the sentence. Now there are .
-  - M: Put 8 red counters on the ten frame. That is the start.
-  - M: 3 are taken away. Take away 3: cross out 3 counters.
-  - S: Draw 8 dots. Cross out 3 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 8 red counters on the ten frame.
+  - M: 3 are taken away. Cross out 3 counters.
+  - M: Count the counters left.
+  - S: Draw 8 dots.
+  - S: Cross out 3 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **wedo-3** (line): 10 counters. 4 are taken away. Complete the sentence. Now there are .
-  - M: Put 10 red counters on the ten frame. That is the start.
-  - M: 4 are taken away. Take away 4: cross out 4 counters.
-  - S: Draw 10 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 10 red counters on the ten frame.
+  - M: 4 are taken away. Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Draw 10 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **youdo-0** (line): ★ 5 frogs. 1 jumps away. Complete the sentence. Now there are .
-  - M: Put 5 red counters on the ten frame: one for each of the frogs. That is the start.
-  - M: 1 jumps away. Take away 1: cross out 1 counter.
-  - S: Draw 5 dots. Cross out 1 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 5 red counters on the ten frame, 1 for each frog.
+  - M: 1 jumps away. Cross out 1 counter.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 5 and 1.
+  - S: Draw 5 dots.
+  - S: Cross out 1 dot.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **youdo-1** (line): ★ 6 balls. 3 are taken away. Complete the sentence. Now there are .
-  - M: Put 6 red counters on the ten frame: one for each of the balls. That is the start.
-  - M: 3 are taken away. Take away 3: cross out 3 counters.
-  - S: Draw 6 dots. Cross out 3 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 6 red counters on the ten frame, 1 for each ball.
+  - M: 3 are taken away. Cross out 3 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 6 and 3.
+  - S: Draw 6 dots.
+  - S: Cross out 3 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **youdo-2** (line): ★★ 5 cubes take away 4 cubes. Write the number sentence. − =
-  - M: Put 5 red counters on the ten frame: one for each of the cubes. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 5 dots. Cross out 4 of them.
-  - S: So write 5 − 4 and the number left.
+  - M: Put 5 red cubes in a row.
+  - M: Take away 4 cubes.
+  - M: Count the cubes left.
+  - S: Draw 5 cubes.
+  - S: Cross out 4 cubes.
+  - S: Count the cubes that are not crossed out.
+  - S: So write the number sentence.
 - **youdo-3** (line): ★★ 9 apples. 4 are eaten. Cross out 4 apples. Count how many are left. Now there are .
-  - M: Put 9 red counters on the ten frame: one for each of the apples. That is the start.
-  - M: 4 are eaten. Take away 4: cross out 4 counters.
-  - S: Draw 9 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 9 red counters on the ten frame, 1 for each apple.
+  - M: 4 are eaten. Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 9 and 4.
+  - S: Draw 9 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **exit-0** (pill): 6 cookies. Cross out 4. Count how many are left. Now there are .
-  - M: Put 6 red counters on the ten frame: one for each of the cookies. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 6 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 6 red counters on the ten frame, 1 for each cookie.
+  - M: Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 6 and 4.
+  - S: Draw 6 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 - **exit-1** (line): First there were 5. Then 3 were taken away. Complete the sentence. Now there are .
-  - M: Put 5 red counters on the ten frame. That is the start.
-  - M: 3 were taken away. Take away 3: cross out 3 counters.
-  - S: Draw 5 dots. Cross out 3 of them.
-  - S: So count the dots left. Write the number in the sentence.
+  - M: Put 5 red counters on the ten frame.
+  - M: 3 were taken away. Cross out 3 counters.
+  - M: Count the counters left.
+  - S: Draw 5 dots.
+  - S: Cross out 3 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number in the sentence.
 
 ## k-subtraction-take-away-how-many-left
+- **pre-0** (quick): 2 are crossed out. Write how many are left.
+  - S: Count the counters that are not crossed out.
 - **exit-0** (pill): 8 counters. Cross out 2. Write the subtraction. − =
-  - M: Put 8 red counters on the ten frame. That is the start.
-  - M: Take away 2: cross out 2 counters.
-  - S: Draw 8 dots. Cross out 2 of them.
-  - S: So write 8 − 2 and the number left.
+  - M: Put 8 red counters on the ten frame.
+  - M: Cross out 2 counters.
+  - M: Count the counters left.
+  - S: Draw 8 dots.
+  - S: Cross out 2 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the subtraction.
 - **youdo-1** (line): ★ Count the cubes. Write the answer. 5 − 4 =
-  - M: Put 5 red counters on the ten frame: one for each of the cubes. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 5 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number after the =.
+  - M: Put 5 red cubes in a row.
+  - M: Take away 4 cubes.
+  - M: Count the cubes left.
+  - S: Draw 5 cubes.
+  - S: Cross out 4 cubes.
+  - S: Count the cubes that are not crossed out.
+  - S: So write the number after the =.
 - **youdo-2** (line): ★ Cross out 4. Write how many are left. 4 − 4 =
-  - M: Put 4 red counters on the ten frame. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 4 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number after the =.
+  - M: Put 4 red counters on the ten frame.
+  - M: Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Draw 4 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number after the =.
 - **youdo-4** (line): ★★ 7 counters. Cross out 4. Write how many are left. = 7 − 4
-  - M: Put 7 red counters on the ten frame. That is the start.
-  - M: Take away 4: cross out 4 counters.
-  - S: Draw 7 dots. Cross out 4 of them.
-  - S: So count the dots left. Write the number before the =.
+  - M: Put 7 red counters on the ten frame.
+  - M: Cross out 4 counters.
+  - M: Count the counters left.
+  - S: Draw 7 dots.
+  - S: Cross out 4 dots.
+  - S: Count the dots that are not crossed out.
+  - S: So write the number before the =.
 
 ## k-understand-11-12-and-13
 - **warm-3** (quick): Difference6 cubes and 4 cubes. The difference is .
