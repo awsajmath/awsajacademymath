@@ -22509,7 +22509,7 @@
   // cubes: a red tower of a on the left, and on the right a pile (rows of 10) or n towers of a. o: {a, n, B, one: 1 cube stands for a};
   // g: red; pile (how many loose cubes); tw 'all' | 'first' (the rest dashed) | 'start' (1 cube each, a dashed rest); cap; ring: a gold ? on the first tower
   function tamCubes(o, g) {
-    const c = o.one ? 40 : Math.min(22, Math.floor(180 / o.a)), h = o.one ? 1 : o.a, xR = o.noRed ? 24 : 110, gap = Math.max(c + 10, o.noRed ? 40 : 0), pn = o.B <= 60 && !o.one ? Math.ceil(o.B / 10) * 22 : 0, H = Math.max(h * c, pn, 60), yb = 14 + H, wide = Math.max(o.nMax || o.n) * gap, W = xR + Math.max(wide, pn ? 220 : 0) + 24; let s = '';
+    const c = o.one ? 40 : Math.min(22, Math.floor(180 / (o.hMax || o.a))), h = o.one ? 1 : o.a, xR = o.noRed ? 24 : 110, gap = Math.max(c + 10, o.noRed ? 40 : 0), pn = o.B <= 60 && !o.one ? Math.ceil(o.B / 10) * 22 : 0, H = Math.max(h * c, (o.hMax || 0) * c, pn, 60), yb = 14 + H, wide = Math.max(o.nMax || o.n) * gap, W = xR + Math.max(wide, pn ? 220 : 0) + 24; let s = '';
     const cube = (x, y, k, f, d) => `<rect x="${x}" y="${y}" width="${k}" height="${k}" fill="${f}" stroke="${d ? MUTE : INK}" stroke-width="${d ? 1.6 : 1.2}" ${d ? 'stroke-dasharray="4 3"' : ''}/>`;
     const tower = (x, f, d, lab) => { let t = ''; for (let q = 0; q < h; q++) t += cube(x, yb - (q + 1) * c, c, d ? '#fff' : f, d); if (o.one) t += txt(x + c / 2, yb - c / 2 + 1, fmt(o.a), { size: Math.min(20, 34 / (String(o.a).length * 0.6)), fill: d ? MUTE : '#fff' }); return t + (lab ? txt(x + c / 2, yb + 20, lab, { size: 20, fill: RED }) : ''); };
     if (g.red) s += tower(30, RED, false, o.one ? null : fmt(o.a));
@@ -22628,7 +22628,7 @@
       const eqW = /= ×/.test(rest), divW = /÷/.test(rest);
       if (allS.length === 2) {
         if (quick || B > 60) return null;
-        const [a1, a2] = facs, nMax = Math.max(B / a1, B / a2), C = (a, g) => () => tamCubes({ a, n: B / a, B, nMax, noRed: 1 }, g), h = Math.max(a1, a2);
+        const [a1, a2] = facs, nMax = Math.max(B / a1, B / a2), h = Math.max(a1, a2), C = (a, g) => () => tamCubes({ a, n: B / a, B, nMax, hMax: h, noRed: 1 }, g);
         return ret('two-ways', [{ text: `Count out ${B} cubes.`, pic: C(h, { pile: B }) }, { text: `Build towers of ${a1}. Count the towers.`, pic: C(a1, { tw: 'first', cap: '? towers' }) }, { text: `Now break them into towers of ${a2}. Count the towers.`, pic: C(a2, { tw: 'first', cap: '? towers' }) }],
           [{ text: `Draw a long bar for ${B}.`, pic: () => tamTwo(B, facs, 0) }, { text: `How many bars of ${a1} fit in ${B}? ${B} = ? × ${a1}.`, pic: () => tamTwo(B, facs, 1) }, { text: `How many bars of ${a2} fit in ${B}? ${B} = ? × ${a2}.`, pic: () => tamTwo(B, facs, 2) }, { text: 'So write the missing number in each sentence.', pic: () => tamTwo(B, facs, 2) }]);
       }
