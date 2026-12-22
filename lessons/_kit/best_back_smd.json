@@ -124590,6 +124590,11 @@
       ],
       "steps": [
        {
+        "say": "This line shows time in the toaster.",
+        "p": 0,
+        "j": 0
+       },
+       {
         "say": "The dark toast was in for a [g:long time].",
         "p": 1,
         "j": 1
@@ -124604,10 +124609,10 @@
        }
       ],
       "ans": [
-       "the light toast (left)"
+       "the light toast (on the left)"
       ],
       "h": "A short time:",
-      "show": "the light toast (left)"
+      "show": "the light toast (on the left)"
      }
     }
    ]

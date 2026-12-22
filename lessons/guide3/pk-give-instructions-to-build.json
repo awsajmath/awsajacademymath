@@ -11,7 +11,7 @@
   {"n": 9, "say": "I tell the builder where the cow goes.", "ask": "Where is the cow?", "look_for": {"right": "The builder puts the cow under the tree.", "mistake": "Puts the cow next to the tree."}},
   {"n": 10, "say": "Tell the builder where the sheep goes.", "ask": "Where does the sheep go?", "look_for": {"right": "The sheep goes inside the fence.", "mistake": "Points over the screen, with no position word."}},
   {"n": 11, "say": "Tell the builder where the hen goes.", "ask": "Where does the hen go?", "look_for": {"right": "The hen goes on top of the hay.", "mistake": "Says near the hay: the builder puts the hen next to it."}},
-  {"n": 12, "say": "Look at the cow on each farm.", "ask": "Are the farms the same?", "look_for": {"right": "Different: the second cow is next to the hay, not under the tree.", "mistake": "Says the same after a quick look."}},
+  {"n": 12, "say": "Look at the cow on each farm.", "ask": "Are the farms the same?", "look_for": {"right": "Different: the second cow is next to the hay.", "mistake": "Says the same after a quick look."}},
   {"n": 13, "say": "Listen to each step and build my tower.", "ask": "What goes on top of the blue?", "look_for": {"right": "Blue at the bottom, red on the blue, yellow on the red.", "mistake": "Guesses ahead before the next step."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the top picture (the cow is under the tree)", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the bottom picture (the dog is in front of the hay)", "mistake": "Guesses without looking at the picture."}},
