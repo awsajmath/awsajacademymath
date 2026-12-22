@@ -7,6 +7,7 @@
   "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "ten_frames",
   "bead_string",
   "part_whole_mat"
@@ -26,13 +27,13 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
-    "Warm-up 4",
     "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
-    "... 17 more"
+    "We Do (slide 11)",
+    "... 14 more"
    ]
   },
   {
@@ -45,9 +46,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 15: 1 ten rod and 5 cubes.",
+   "example": "Add 1 more rod: 40.",
    "sources": [
     "Warm-up 2",
+    "You Do (slide 16)",
+    "You Do (slide 19)",
     "You Do (slide 20)",
     "You Do (slide 24)",
     "Support line (Student sheet note)"
@@ -63,11 +66,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 16 with a ten rod and 6 cubes.",
+   "example": "Snap 10 cubes into a rod: 1 ten.",
    "sources": [
+    "You Do (slide 16)",
+    "You Do (slide 19)",
     "You Do (slide 20)",
     "You Do (slide 24)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put loose cubes next to it, like the slide.",
+   "sources": [
+    "You Do (slide 16)",
+    "You Do (slide 19)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -80,7 +102,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 7 counters on a ten frame. Take 3 away.",
+   "example": "Put 7 counters on a ten frame.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -90,7 +112,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "... 14 more"
    ]
   },
   {

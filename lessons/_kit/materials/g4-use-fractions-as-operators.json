@@ -11,7 +11,6 @@
   "fraction_pieces",
   "containers",
   "grid_paper",
-  "objects",
   "pv_counters",
   "base10_flats",
   "cubes",
@@ -129,22 +128,6 @@
    "example": "Fraction bars, a multiplication chart, grid paper.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Teddy: make 3 lots of 42 (126), share into 7: 18.",
-   "sources": [
-    "You Do (slide 18)",
-    "5 · ★★★"
    ]
   },
   {

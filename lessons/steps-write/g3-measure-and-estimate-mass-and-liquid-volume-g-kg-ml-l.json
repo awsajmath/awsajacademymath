@@ -236,5 +236,82 @@
    "8 − 3 = 5 kg."
   ],
   "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg. 5 kg of flour is left."
+ },
+ "warm-0": {
+  "goal": "We find: 36 + 45 = ?",
+  "steps": [
+   "Add the tens: 30 + 40 = 70.",
+   "Add the ones: 6 + 5 = 11.",
+   "Put them together: 70 + 11 = 81.",
+   "So 36 + 45 = 81."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "36 + 45 = 81."
+  ],
+  "answer": "36 + 45 = 81."
+ },
+ "pre-0": {
+  "goal": "We find: 100, 200, ?",
+  "steps": [
+   "100 to 200 is 100 more.",
+   "Every number goes up 100.",
+   "200 and 100 more is 300.",
+   "So the missing number is 300."
+  ],
+  "why": "We count on in 100s. Every jump is the same size.",
+  "say": [
+   "Count on in 100s.",
+   "100, 200, 300."
+  ],
+  "answer": "The missing number is 300."
+ },
+ "ido-2": {
+  "goal": "We decide: the better estimate for the cup and the bucket.",
+  "steps": [
+   "1 L is 1,000 mL.",
+   "A cup holds less than 1 L: 250 mL.",
+   "A bucket holds many liters: 10 L.",
+   "So circle 250 mL and 10 L."
+  ],
+  "why": "mL is for small amounts. L is for big amounts.",
+  "say": [
+   "A cup holds a little: mL.",
+   "A bucket holds a lot: L.",
+   "250 mL and 10 L."
+  ],
+  "answer": "A cup holds about 250 mL. A bucket holds about 10 L."
+ },
+ "pre-1": {
+  "goal": "We find: 50 more than 100.",
+  "steps": [
+   "Start at 100.",
+   "50 more: 100 + 50.",
+   "So 100 + 50 = 150."
+  ],
+  "why": "1 hundred and 5 tens is 150.",
+  "say": [
+   "Start at 100.",
+   "Add 50.",
+   "100 + 50 = 150."
+  ],
+  "answer": "50 more than 100 is 150."
+ },
+ "wedo-2": {
+  "goal": "We decide: g or kg for each thing.",
+  "steps": [
+   "g is for light things. kg is for heavy things.",
+   "A paper clip is very light: g.",
+   "A bag of rice is heavy: kg.",
+   "So circle g for the clip and kg for the rice."
+  ],
+  "why": "1 kg is 1,000 g, so kg is for heavy things.",
+  "say": [
+   "Light things: g.",
+   "Heavy things: kg.",
+   "Clip: g. Rice: kg."
+  ],
+  "answer": "The paper clip is g. The bag of rice is kg."
  }
 }

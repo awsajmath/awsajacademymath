@@ -33,7 +33,7 @@ L = dict(
     prereq=[
         dict(q=wq("What time is it?", clock(8, 0, r=100), "{B} o'clock"), a="8", slide="What time does the clock show?"),
         dict(q=wq("How many minutes in 1 hour?", None, None) + choices(["12", "60", "100"]), a="60", slide="How many minutes in 1 hour?"),
-        dict(q=wq("Circle the night.", None, None) + choices(["sun up", "moon up"]), a="moon up", slide="Is it night when the moon is up?"),
+        dict(q=wq("Circle the night.", None, None) + choices(["sun up", "moon up"]), a="moon up", slide="When is it night: sun up or moon up?"),
     ],
     intro=dict(
         vocab=[("hour", "60 minutes"), ("day", "24 hours, the day and the night"), ("hour hand", "the short hand on a clock")],

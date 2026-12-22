@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 91: 9 rods, 1 cube.",
+   "example": "Build 91 with rods and cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -33,20 +33,20 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 19 more"
+    "... 20 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "30 units per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange 1 rod for 10 cubes.",
+   "example": "Exchange rods until there are 32 cubes.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -56,7 +56,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 16 more"
+    "... 10 more"
    ]
   },
   {
@@ -69,17 +69,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 4 + 3: 7 cubes.",
+   "example": "Build 4 + 3 with 7 cubes.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "1 · ★",
-    "... 4 more"
+    "... 9 more"
    ]
   },
   {

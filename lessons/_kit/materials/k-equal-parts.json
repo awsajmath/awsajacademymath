@@ -21,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make it: share 10 counters on 2 plates: 5 and 5.",
+   "example": "Make it: share 10 counters on 2 plates, 1 at a time.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -44,7 +44,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make it: share 6 counters on 2 plates: 4 and 2.",
+   "example": "Share 6 counters on 2 plates: 4 and 2.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -71,13 +71,9 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "We Do (slide 10)",
-    "You Do (slide 12)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "... 5 more"
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
    ]
   },
   {

@@ -6,7 +6,6 @@
  "manipulatives": [
   "straws",
   "angle_tools",
-  "counters",
   "base10_flats",
   "paper_to_fold",
   "coins_notes",
@@ -48,22 +47,7 @@
     "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 18)",
-    "... 7 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 8 rows of 6 counters.",
-   "sources": [
-    "Warm-up 1"
+    "... 8 more"
    ]
   },
   {
@@ -106,7 +90,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out 2 QR 1 notes and a 50 dh coin.",
+   "example": "Put out 2 QR 1 bills and a 50 dh coin.",
    "sources": [
     "Warm-up 2"
    ]

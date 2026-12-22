@@ -354,5 +354,34 @@
    "63 + 28 = 91."
   ],
   "answer": "63 + 28 = 91."
+ },
+ "pre-1": {
+  "goal": "We find: how many numbers are on a clock face.",
+  "steps": [
+   "Start at 1. Count each big number.",
+   "The last number at the top is 12.",
+   "So there are 12 numbers on a clock face."
+  ],
+  "why": "The clock goes from 1 to 12, then starts again.",
+  "say": [
+   "Count from 1 to 12.",
+   "A clock has 12 numbers."
+  ],
+  "answer": "There are 12 numbers on a clock face."
+ },
+ "warm-3": {
+  "goal": "We decide: is a door about 2 cm or 2 m tall?",
+  "steps": [
+   "2 cm is as wide as 2 fingers. That is too short.",
+   "2 m is about 2 big steps. That is taller than you.",
+   "So a door is about 2 m tall."
+  ],
+  "why": "We use meters for tall things.",
+  "say": [
+   "Centimeters are small.",
+   "Meters are long.",
+   "A door is about 2 meters."
+  ],
+  "answer": "A door is about 2 m tall."
  }
 }

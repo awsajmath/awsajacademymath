@@ -124,5 +124,65 @@
    "3 circles show 15."
   ],
   "answer": "3 circles."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 7 = ?",
+  "steps": [
+   "2 × 7 is 2 groups of 7.",
+   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "So 2 × 7 = 14."
+  ],
+  "why": "2 × 7 is the same as 7 × 2.",
+  "say": [
+   "2 groups of 7.",
+   "2 × 7 = 14."
+  ],
+  "answer": "2 × 7 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: 30 minutes after 4:00.",
+  "steps": [
+   "Start at 4:00.",
+   "Count on 30 minutes in 5s.",
+   "The minute hand goes from the 12 to the 6.",
+   "So 30 minutes after 4:00 is 4:30."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 4:30."
+  ],
+  "answer": "30 minutes after 4:00 is 4:30."
+ },
+ "warm-2": {
+  "goal": "We find: 63 − 20 = ?",
+  "steps": [
+   "Take away the tens: 6 − 2 = 4 tens.",
+   "The ones stay the same: 3.",
+   "So 63 − 20 = 43."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "63 − 20 = 43."
+  ],
+  "answer": "63 − 20 = 43."
+ },
+ "youdo-4": {
+  "goal": "We find: the best key for 10, 20 and 45.",
+  "steps": [
+   "Key 1 needs 45 circles for 45. Too many.",
+   "Key 20 needs parts of a circle for 10 and 45. Hard.",
+   "Key 5: 10 is 2 circles, 20 is 4 circles, 45 is 9 circles.",
+   "So circle 1 circle = 5."
+  ],
+  "why": "Key 5 gives whole circles, and not too many.",
+  "say": [
+   "Count in 5s.",
+   "2, 4 and 9 circles.",
+   "Key 5 is best."
+  ],
+  "answer": "1 circle = 5 is the best key."
  }
 }

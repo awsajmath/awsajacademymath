@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 93: 9 rods and 3 cubes.",
+   "example": "Build 93 with rods and cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
@@ -47,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 29: 2 rods and 9 cubes.",
+   "example": "Build 29 with rods and cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",

@@ -7,6 +7,7 @@
   "counters",
   "cubes",
   "ten_frames",
+  "part_whole_mat",
   "string"
  ],
  "materials": [
@@ -73,6 +74,21 @@
     "We Do (slide 11)",
     "You Do (slide 21)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "part_whole_mat",
+   "item": "Part-whole mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 7 cubes in the whole circle of a part-whole mat.",
+   "sources": [
+    "You Do (slide 22)"
    ]
   },
   {

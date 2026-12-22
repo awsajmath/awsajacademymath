@@ -16,18 +16,24 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 6 rows of 7 counters.",
+   "example": "Deal 12 counters, 1 to each shirt in turn.",
    "sources": [
-    "Warm-up 1",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "You Do (slide 16)",
-    "2 · ★"
+    "... 19 more"
    ]
   },
   {
@@ -40,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use 5 red cubes (shirts) and 2 blue cubes (shorts).",
+   "example": "Put 5 red cubes in a column. They are the shirts.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -50,7 +56,7 @@
     "You Do (slide 17)",
     "3 · ★",
     "Exit 1",
-    "... 1 more"
+    "... 2 more"
    ]
   },
   {
@@ -80,7 +86,8 @@
    "used_in": "lesson",
    "example": "Put out 2 cups and 4 juice cards.",
    "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -93,7 +100,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Use 3 cone cards and 6 flavor cards.",
+   "example": "Put out 3 cone cards in a column.",
    "sources": [
     "You Do (slide 20)",
     "6 · ★★"
@@ -109,7 +116,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out a QR 1 note, a 50 dh coin and a 25 dh coin.",
+   "example": "Put out a QR 1 bill, a 50 dh coin and a 25 dh coin.",
    "sources": [
     "Warm-up 3"
    ]
@@ -135,6 +142,11 @@
    "item": "Student sheet",
    "file": "lessons/g3-correspondence-problems/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-correspondence-problems/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -152,5 +164,5 @@
   }
  ],
  "support_line": "Cubes in two colors, a blank table and a multiplication chart.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

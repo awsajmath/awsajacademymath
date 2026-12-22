@@ -323,5 +323,69 @@
    "Circle QR 5 and 65 dh."
   ],
   "answer": "b) QR 5 and 65 dh"
+ },
+ "pre-0": {
+  "goal": "We find: 135 dh = QR ? and ? dh",
+  "steps": [
+   "100 dh = QR 1.",
+   "Split 135 dh into 100 dh and 35 dh.",
+   "100 dh is QR 1. 35 dh are left.",
+   "So 135 dh = QR 1 and 35 dh."
+  ],
+  "why": "There is only one full 100 in 135.",
+  "say": [
+   "100 dh is QR 1.",
+   "135 is 100 and 35.",
+   "QR 1 and 35 dh."
+  ],
+  "answer": "135 dh = QR 1 and 35 dh."
+ },
+ "pre-1": {
+  "goal": "We find: QR 1 more than QR 5 and 42 dh.",
+  "steps": [
+   "Add the riyals: QR 5 + QR 1 = QR 6.",
+   "The coins do not change: 42 dh.",
+   "So it is QR 6 and 42 dh."
+  ],
+  "why": "We add a riyal note, and only the riyals change.",
+  "say": [
+   "QR 5 + QR 1 = QR 6.",
+   "The dirhams stay the same.",
+   "QR 6 and 42 dh."
+  ],
+  "answer": "QR 1 more is QR 6 and 42 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: is the total QR 5 and 10 dh?",
+  "steps": [
+   "Riyals: QR 3 + QR 2 = QR 5.",
+   "Dirhams: 60 dh + 50 dh = 110 dh.",
+   "110 dh = QR 1 and 10 dh.",
+   "QR 5 + QR 1 = QR 6. The total is QR 6 and 10 dh.",
+   "So it is False. The total is QR 6 and 10 dh."
+  ],
+  "why": "100 dh of the 110 dh makes 1 more riyal.",
+  "say": [
+   "60 + 50 = 110 dh.",
+   "110 dh is more than QR 1.",
+   "The total is more than QR 6."
+  ],
+  "answer": "False, because 110 dh is QR 1 and 10 dh. The total is QR 6 and 10 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: QR 4 and 65 dh + ? = QR 7",
+  "steps": [
+   "QR 5 is 100 dh more than QR 4.",
+   "From 65 dh to 100 dh is 35 dh. Now we have QR 5.",
+   "From QR 5 to QR 7 is QR 2.",
+   "So the missing amount is QR 2 and 35 dh."
+  ],
+  "why": "We count up from QR 4 and 65 dh to QR 7: 35 dh, then QR 2.",
+  "say": [
+   "35 dh more makes QR 5.",
+   "QR 2 more makes QR 7.",
+   "QR 2 and 35 dh."
+  ],
+  "answer": "The missing amount is QR 2 and 35 dh."
  }
 }

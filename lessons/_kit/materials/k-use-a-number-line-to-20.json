@@ -5,12 +5,12 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "bead_string",
   "number_line",
   "number_track",
   "digit_cards",
   "cubes",
-  "ten_frames"
+  "ten_frames",
+  "bead_string"
  ],
  "materials": [
   {
@@ -30,30 +30,10 @@
     "Warm-up 4",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "We Do (slide 15)",
-    "... 9 more"
-   ]
-  },
-  {
-   "id": "bead_string",
-   "item": "Bead string or rekenrek",
-   "amount": "1 string per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
-   "print_instead": "bead strip card with a paper clip marker",
-   "used_in": "lesson",
-   "example": "Slide 15 beads on a rekenrek.",
-   "sources": [
-    "Check 6",
-    "Check 7",
-    "We Do (slide 11)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "You Do (slide 19)"
+    "... 16 more"
    ]
   },
   {
@@ -66,11 +46,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a counter on 12 on a floor number line.",
+   "example": "Put a counter on 12 on your desk number line, 10 to 20.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 12)",
     "You Do (slide 22)",
+    "You Do (slide 23)",
     "You Do (slide 24)",
     "You Do (slide 29)",
     "Support line (Student sheet note)"
@@ -101,15 +82,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 10 to 14; turn 12 and 14 face down.",
+   "example": "Lay number cards from 10, like the slide.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
+    "We Do (slide 11)",
     "We Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "You Do (slide 19)",
     "You Do (slide 20)",
-    "You Do (slide 21)",
-    "You Do (slide 25)",
-    "You Do (slide 28)"
+    "... 3 more"
    ]
   },
   {
@@ -143,6 +126,22 @@
     "Warm-up 2",
     "Warm-up 4",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "warm-up or check only",
+   "example": "Slide 15 beads on a rekenrek.",
+   "sources": [
+    "Check 6",
+    "Check 7"
    ]
   }
  ],

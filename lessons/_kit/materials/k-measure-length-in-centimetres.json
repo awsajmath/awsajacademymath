@@ -18,14 +18,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Check with 11 cubes in a line: they fit from 0 to 11.",
+   "example": "Build a tower of 9 cubes and a tower of 5 cubes.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -48,7 +48,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Give a real ruler and a straw (or a paper strip 11 cm long).",
+   "example": "Give a real ruler and a paper strip as long as the straw. It is the straw.",
    "sources": [
     "Exit 1"
    ]
@@ -73,7 +73,7 @@
     "You Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 10 more"
+    "... 8 more"
    ]
   },
   {
@@ -109,9 +109,8 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give a real ruler and a ribbon (or a paper strip 5 cm long).",
+   "example": "Give a real ruler and a paper strip as long as the ribbon. It is the ribbon.",
    "sources": [
-    "We Do (slide 12)",
     "You Do (slide 16)",
     "3 · ★"
    ]
@@ -144,7 +143,8 @@
    "example": "Put a counter on each star.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 3"
+    "Warm-up 3",
+    "Warm-up 4"
    ]
   },
   {
@@ -173,7 +173,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Stand on 20 on a floor number line.",
+   "example": "Put a counter on 20 on your desk number line, 15 to 20.",
    "sources": [
     "Warm-up 4"
    ]

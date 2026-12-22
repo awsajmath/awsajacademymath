@@ -297,5 +297,34 @@
    "52 − 14 = 38."
   ],
   "answer": "52 − 14 = 38."
+ },
+ "warm-2": {
+  "goal": "We find: 40 + ? = 60",
+  "steps": [
+   "40 is 4 tens. 60 is 6 tens.",
+   "4 + 2 = 6. We need 2 tens.",
+   "So 40 + 20 = 60."
+  ],
+  "why": "40 and 20 are the 2 parts of 60.",
+  "say": [
+   "The missing number is 20.",
+   "40 + 20 = 60."
+  ],
+  "answer": "40 + 20 = 60."
+ },
+ "pre-1": {
+  "goal": "We find: 41 + ? = 60",
+  "steps": [
+   "Jump to the next ten: 41 + 9 = 50.",
+   "Jump to 60: 50 + 10 = 60.",
+   "Add the jumps: 9 + 10 = 19.",
+   "So 41 + 19 = 60."
+  ],
+  "why": "41 and 19 are the 2 parts of 60.",
+  "say": [
+   "The missing number is 19.",
+   "41 + 19 = 60."
+  ],
+  "answer": "41 + 19 = 60."
  }
 }

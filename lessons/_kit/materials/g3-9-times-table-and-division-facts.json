@@ -5,6 +5,8 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "cubes",
   "ten_frames",
   "number_track",
   "hundred_chart",
@@ -17,45 +19,77 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 81 counters. Make groups of 9. Count the groups: 9.",
+   "example": "Take 27 counters.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 9 ten rods.",
+   "sources": [
+    "You Do (slide 15)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap off 10 cubes for the eggs Ali uses.",
+   "sources": [
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "... 18 more"
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "... 6 more"
    ]
   },
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "8 frames per student (88 for the class with the teacher set)",
+   "amount": "3 frames per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 8,
-   "class_total": 88,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill 8 ten frames, take 1 from each: 72.",
+   "example": "Fill 3 ten frames: 30.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "2 · ★★",
-    "Exit 1",
     "Exit 2"
    ]
   },
@@ -69,8 +103,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, a hundred square, a multiplication chart, a 9s number track.",
+   "example": "Jump it along a printed number track in 9s to 72.",
    "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -115,16 +151,10 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 63 into 9 cups: 7 in each.",
+   "example": "Share 18 counters into 9 cups.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "Exit 1",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "You Do (slide 24)",
-    "You Do (slide 25)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -153,7 +183,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out a QR 1 note, a 50 dh coin and a 25 dh coin.",
+   "example": "Put out a QR 1 bill, a 50 dh coin and a 25 dh coin.",
    "sources": [
     "Warm-up 3"
    ]

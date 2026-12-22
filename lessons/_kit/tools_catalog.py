@@ -253,6 +253,16 @@ T('shapes2d', '2D shapes', T3D, 'Named 2D shapes; tap sides/vertices to count; s
 T('shapes3d', '3D shapes', T3D, '3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets.',
   'naming and describing 3D shapes, faces/edges/vertices, nets', 'K.G, 1.G.A.1, 2.G.A.1', 'PK-5',
   'shape or shapes, show ["faces","edges","vertices","faces2d","net"], hideNames', {'shape': 'cube', 'show': ['faces']})
+T('walkedge', 'Walk the edge', 'tk/walkedge.js', 'A shape with its side lengths; the walker goes around the edge and each side is added; area by rows beside it.',
+  'perimeter, area and perimeter compared, missing sides', '3.MD.D.8, 4.MD.A.3', '2-5',
+  'sides [6, 4, 6, 4], unknown (side index), units, show; job (a picture of its own: see THING_JOBS below)', {'sides': [12, 8, 12, 8], 'units': 'cm'})
+T('sortcircles', 'Sort circles', 'tk/sortcircles.js', 'Venn circles or a 2 x 2 grid for 2 or 3 rules; drag the cards in.',
+  'sorting shapes and numbers by rules, common multiples and factors', 'K.MD.B.3, 3.G.A.1, 4.OA.B.4, 5.G.B.3', 'PK-5',
+  'rules [2 or 3], items, type ("venn"|"carroll")', {'rules': ['even', 'multiple of 5'], 'items': [4, 5, 10], 'type': 'venn'})
+T('fracamount', 'Fraction of an amount', 'tk/fracamount.js', 'A bar for the whole amount cut into equal parts; the shaded parts are added. Finds the part or the whole.',
+  'fractions of an amount, finding the whole', '4.NF.B.4, 5.NF.B.4', '3-5', 'num, den, total, unknown ("part"|"whole")', {'num': 3, 'den': 4, 'total': 200})
+T('roman', 'Roman numerals', 'tk/roman.js', 'Roman numeral cards joined to make a number and read back.',
+  'reading and writing Roman numerals', 'enrichment', '3-5', 'n', {'n': 14})
 T('angle', 'Angle maker', T2, 'Two rays to turn (5° steps); split angle a + b; acute/right/obtuse tap-to-show.',
   'angles as turns, comparing angles, additive angles', '4.MD.C.5-7, 4.G.A.1', '3-5', 'deg, split, parts [a, b], hideDeg, protractor',
   {'deg': 60, 'split': 25})
@@ -672,6 +682,20 @@ def meta(k):
     return {'name': c['name'], 'why': c.get('purpose') or c.get('shows', ''), 'planned': c['status'] == 'planned'}
 
 
+# THING_JOBS (22 Dec): the problem's own picture for Show me, as one extra field. Try it still uses the normal setup keys.
+# The kinds and their fields are listed in the comment above each block of kinds in the file named here.
+THING_JOBS = {
+    'task (tk/shapes2d.js)': ['shapes2d', 'shapes3d', 'sortcircles', 'symmetry', 'tangram'],
+    'job (tk/position.js + each tool file)': ['position', 'turns', 'patternblocks', 'paperfold', 'walkedge', 'gridmap', 'topview', 'angle', 'protractor'],
+    'job {t} (own file)': ['ruler', 'convert', 'unitmeasure'],
+    'task {t} (tk/scale.js)': ['scale', 'balance', 'jug', 'pour', 'pourfill', 'clock', 'timeline', 'timer'],
+    'work {do} (tk/cube.js)': ['cube', 'sorter', 'matchline', 'patternmaker', 'datatable', 'tally', 'barchart', 'pictogram'],
+}
+for _w, _ks in THING_JOBS.items():
+    for _k in _ks:
+        if _k in EXISTING: EXISTING[_k]['setup'] += '; ' + _w + ": the problem's own picture for Show me"
+
+
 def validate_best(best, where=''):
     """best: an ordered list of 1 to 3 tool setups {"k": key, ...}. Raises ValueError on anything wrong."""
     if not isinstance(best, (list, tuple)):
@@ -784,6 +808,9 @@ def player_keys():
                 depth += {'{': 1, '}': -1}.get(src[i], 0); i += 1
             for m in re.finditer(r'^\s{4}([a-z][a-z0-9]*): \[', src[s:i], re.M):
                 keys.setdefault(m.group(1), f)
+        if f.startswith('tk/'):   # AwsajTK.define({key: 'walkedge', title: ...}) registers itself
+            for m in re.finditer(r"^\s*key: '(\w+)', title:", src, re.M):
+                if m.group(1) in EXISTING: keys.setdefault(m.group(1), f)
     return keys
 
 

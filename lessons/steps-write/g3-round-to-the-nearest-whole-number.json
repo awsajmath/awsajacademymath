@@ -362,5 +362,34 @@
    "500 − 236 = 264."
   ],
   "answer": "500 − 236 = 264."
+ },
+ "warm-2": {
+  "goal": "We find: 3 × 40 = ?",
+  "steps": [
+   "40 is 4 tens.",
+   "3 × 4 = 12. That is 12 tens.",
+   "So 3 × 40 = 120."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "3 groups of 40.",
+   "3 × 40 = 120."
+  ],
+  "answer": "3 × 40 = 120."
+ },
+ "pre-1": {
+  "goal": "We decide: is 4.3 closer to 4 or 5?",
+  "steps": [
+   "4.3 is between 4 and 5. Halfway is 4.5.",
+   "4.3 is 3 tenths from 4 and 7 tenths from 5.",
+   "So 4.3 is closer to 4."
+  ],
+  "why": "4.3 is before halfway, 4.5.",
+  "say": [
+   "Halfway is 4.5.",
+   "4.3 is before halfway.",
+   "It is closer to 4."
+  ],
+  "answer": "4.3 is closer to 4."
  }
 }

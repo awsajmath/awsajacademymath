@@ -46,5 +46,20 @@
    "QR 20."
   ],
   "answer": "QR 20"
+ },
+ "warm-3": {
+  "goal": "We find: how many cakes are left.",
+  "steps": [
+   "All the cakes: 4 × 6 = 24.",
+   "5 cakes are sold: 24 − 5 = 19.",
+   "So 19 cakes are left."
+  ],
+  "why": "19 left and 5 sold make 24.",
+  "say": [
+   "4 × 6 = 24.",
+   "24 − 5 = 19.",
+   "19 cakes are left."
+  ],
+  "answer": "19 cakes are left."
  }
 }

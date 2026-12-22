@@ -8,7 +8,8 @@
   "paper_to_fold",
   "ruler",
   "counters",
-  "ten_frames"
+  "ten_frames",
+  "number_line"
  ],
  "materials": [
   {
@@ -21,7 +22,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Give a paper plate (the pizza).",
+   "example": "Give a paper plate. It is the pizza.",
    "sources": [
     "We Do (slide 10)"
    ]
@@ -36,7 +37,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up 2 strips of paper at one end.",
+   "example": "Line up 2 paper strips at one end.",
    "sources": [
     "Warm-up 2",
     "Check 5",
@@ -67,17 +68,18 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 12 and 15 with a full ten frame and loose counters.",
+   "example": "Put 4 counters on the top row and 4 below.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 3"
+    "Warm-up 3",
+    "Warm-up 4"
    ]
   },
   {
@@ -90,9 +92,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 12 and 15 with a full ten frame and loose counters.",
+   "example": "Make 12 with a full ten frame and 2 loose counters.",
    "sources": [
     "Warm-up 3"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 18 on your desk number line, 10 to 20.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

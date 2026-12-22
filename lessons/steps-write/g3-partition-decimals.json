@@ -350,5 +350,20 @@
    "347 rounds to 350."
   ],
   "answer": "347 rounds to 350."
+ },
+ "pre-0": {
+  "goal": "We find: the column that is worth 0.01.",
+  "steps": [
+   "The ones column is worth 1.",
+   "The next column is tenths, worth 0.1.",
+   "The next column is worth 0.01.",
+   "So write Hundredths."
+  ],
+  "why": "1 hundredth is 0.01.",
+  "say": [
+   "Tenths are worth 0.1.",
+   "Hundredths are worth 0.01."
+  ],
+  "answer": "The Hundredths column is worth 0.01."
  }
 }

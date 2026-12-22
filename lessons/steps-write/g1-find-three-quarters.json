@@ -351,5 +351,20 @@
    "2 in each group."
   ],
   "answer": "2 in each group."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 10 = ?",
+  "steps": [
+   "Add the tens: 4 + 1 = 5 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 10 = 55."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 10 = 55."
+  ],
+  "answer": "45 + 10 = 55."
  }
 }

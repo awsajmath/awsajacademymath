@@ -209,5 +209,35 @@
   ],
   "answer": "The marker is about 4 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 25, 30, 35, ?",
+  "steps": [
+   "25 to 30 is 5 more.",
+   "Every number goes up 5.",
+   "35 and 5 more is 40.",
+   "So the missing number is 40."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "25, 30, 35, 40."
+  ],
+  "answer": "The missing number is 40."
+ },
+ "warm-3": {
+  "goal": "We find: 65 − 40 = ?",
+  "steps": [
+   "Take away the tens: 6 − 4 = 2 tens.",
+   "The ones stay the same: 5.",
+   "So 65 − 40 = 25."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "65 − 40 = 25."
+  ],
+  "answer": "65 − 40 = 25."
  }
 }

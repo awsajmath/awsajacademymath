@@ -297,5 +297,106 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "warm-3": {
+  "goal": "We find: 86 − ? = 60",
+  "steps": [
+   "We take away the gap between 60 and 86.",
+   "Start at 60. Count up to 86.",
+   "60 and 26 more make 86.",
+   "So 86 − 26 = 60."
+  ],
+  "why": "26 is the gap from 60 up to 86.",
+  "say": [
+   "The missing number is 26.",
+   "86 − 26 = 60."
+  ],
+  "answer": "86 − 26 = 60."
+ },
+ "exit-1": {
+  "goal": "We find: why 60 and 27 are good parts for 87 ÷ 3.",
+  "steps": [
+   "60 is 6 tens. 6 tens ÷ 3 = 2 tens: 20.",
+   "27 ÷ 3 = 9.",
+   "Both parts share into 3 with none left. They are multiples of 3.",
+   "b) is not true: 27 is odd. c) is not a reason.",
+   "So circle a). Then 87 ÷ 3 = 20 + 9 = 29."
+  ],
+  "why": "Multiples of 3 share into 3 equal groups with none left.",
+  "say": [
+   "60 is a multiple of 3.",
+   "27 is a multiple of 3.",
+   "Both parts divide by 3."
+  ],
+  "answer": "a) 60 and 27 are multiples of 3."
+ },
+ "wedo-2": {
+  "goal": "We find: the parts that help with 54 ÷ 3.",
+  "steps": [
+   "Both parts must be multiples of 3.",
+   "a) 50 and 4: we do not say them in 3s. No.",
+   "b) 30 and 24: we say both. Yes.",
+   "c) 40 and 14: we do not say them in 3s. No.",
+   "So circle b). 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "30 ÷ 3 = 10 and 24 ÷ 3 = 8, with none left.",
+  "say": [
+   "Count in 3s.",
+   "30 and 24 are multiples of 3.",
+   "10 + 8 = 18."
+  ],
+  "answer": "b) 30 and 24. Both are multiples of 3."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 78 ÷ 3 = 25 true?",
+  "steps": [
+   "70 and 8 are not multiples of 3.",
+   "Use 60 and 18. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 18 ÷ 3 = 6.",
+   "20 + 6 = 26.",
+   "So circle False. 78 ÷ 3 = 26."
+  ],
+  "why": "3 × 26 = 78, but 3 × 25 = 75.",
+  "say": [
+   "Split 78: 60 and 18.",
+   "20 + 6 = 26.",
+   "78 ÷ 3 is 26."
+  ],
+  "answer": "False. 78 ÷ 3 = 26, not 25."
+ },
+ "youdo-3": {
+  "goal": "We find: all the good parts of 64 for ÷ 4.",
+  "steps": [
+   "Both parts must be multiples of 4.",
+   "a) 54 and 10: we do not say them in 4s. No.",
+   "b) 40 and 24: we say both. Yes.",
+   "c) 32 and 32: we say 32. Yes.",
+   "d) 50 and 14: we do not say them in 4s. No.",
+   "So circle b) and c). 64 ÷ 4 = 16."
+  ],
+  "why": "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = 16, and 32 ÷ 4 + 32 ÷ 4 = 8 + 8 = 16.",
+  "say": [
+   "Count in 4s.",
+   "40 and 24: yes.",
+   "32 and 32: yes."
+  ],
+  "answer": "b) 40 and 24, and c) 32 and 32."
+ },
+ "youdo-7": {
+  "goal": "We find: a better way to split 75 for ÷ 3.",
+  "steps": [
+   "70 and 5 are not multiples of 3.",
+   "Split 75 into 60 and 15. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 15 ÷ 3 = 5.",
+   "20 + 5 = 25.",
+   "So 75 = 60 + 15 and 75 ÷ 3 = 25."
+  ],
+  "why": "60 and 15 share into 3 with none left. 3 × 25 = 75.",
+  "say": [
+   "Split 75: 60 and 15.",
+   "20 + 5 = 25.",
+   "75 ÷ 3 is 25."
+  ],
+  "answer": "75 = 60 + 15, and 75 ÷ 3 = 25."
  }
 }

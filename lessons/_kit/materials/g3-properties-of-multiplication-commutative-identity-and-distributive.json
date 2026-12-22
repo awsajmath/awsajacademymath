@@ -5,6 +5,9 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "mult_chart",
   "ruler",
   "grid_paper",
@@ -25,15 +28,70 @@
    "used_in": "lesson",
    "example": "Share 24 counters into 3 cups, 1 at a time.",
    "sources": [
+    "Warm-up 1",
     "Warm-up 2",
     "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 17 more"
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 65 with 6 rods and 5 cubes.",
+   "sources": [
+    "You Do (slide 16)",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 65 with 6 rods and 5 cubes.",
+   "sources": [
+    "You Do (slide 16)",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 4 cube sticks of 12 cubes in 4 rows.",
+   "sources": [
+    "I Do (slide 10)",
+    "We Do (slide 14)",
+    "You Do (slide 18)",
+    "4 · ★★★",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "... 2 more"
    ]
   },
   {
@@ -99,7 +157,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Walk on a floor number line from 70 to 80.",
+   "example": "Put a counter on 74 on your desk number line, 70 to 80.",
    "sources": [
     "Warm-up 1"
    ]

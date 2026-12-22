@@ -23,46 +23,56 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 24 with 2 rods and 4 cubes. Make another 24.",
+   "example": "Make 24 with 2 rods and 4 cubes.",
    "sources": [
     "Warm-up 3",
     "Check 7",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "Exit 2",
+    "... 2 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 24 with 2 rods and 4 cubes. Make another 24.",
+   "example": "Trade 1 rod for 10 cubes when you need cubes.",
    "sources": [
     "Check 7",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "Exit 2",
+    "You Do (slide 22)",
+    "... 1 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "30 cubes per student (330 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 30 cubes in a tower.",
+   "example": "Build 4 towers of 6 cubes for the school hours.",
    "sources": [
     "Warm-up 1",
+    "Check 7",
     "You Do (slide 17)",
     "3 · ★★★",
     "You Do (slide 23)"
@@ -78,7 +88,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out 7 day cards: Sunday to Saturday.",
+   "example": "Give 4 picture cards: sunrise, lunch, after school, dinner.",
    "sources": [
     "Check 5",
     "We Do (slide 12)"
@@ -117,7 +127,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Check each card with a clock and a calendar.",
+   "example": "Count the days in 1 week on a calendar.",
    "sources": [
     "You Do (slide 24)"
    ]

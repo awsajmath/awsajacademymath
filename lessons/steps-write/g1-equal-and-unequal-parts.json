@@ -293,5 +293,19 @@
    "The one that goes further is longer."
   ],
   "answer": "The bottom pencil is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 40 + 3 = ?",
+  "steps": [
+   "40 is 4 tens. 3 is 3 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 3 = 43."
+  ],
+  "why": "40 fills the tens. 3 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 3 = 43."
+  ],
+  "answer": "40 + 3 = 43."
  }
 }

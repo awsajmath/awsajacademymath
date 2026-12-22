@@ -267,5 +267,39 @@
    "9 is less than 10."
   ],
   "answer": "0 < 3 and 9 < 10."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for five and 5, and for 8 and 2.",
+  "steps": [
+   "Five is the word for 5. They are the same.",
+   "The same means =.",
+   "8 is more than 2.",
+   "The open side faces 8.",
+   "So five = 5 and 8 > 2."
+  ],
+  "why": "Five and 5 are the same number. 8 is greater than 2.",
+  "say": [
+   "Five is equal to 5.",
+   "8 is greater than 2."
+  ],
+  "answer": "five = 5 and 8 > 2."
+ },
+ "youdo-7": {
+  "goal": "We find: numbers that make 6 < ? true. 3, 7, 9, 6",
+  "steps": [
+   "Read: 6 is less than my number.",
+   "3 is less than 6. No.",
+   "7 is greater than 6. Yes.",
+   "9 is greater than 6. Yes.",
+   "6 is the same as 6. No.",
+   "So circle 7 and 9."
+  ],
+  "why": "7 and 9 come after 6 when we count.",
+  "say": [
+   "6 is less than 7.",
+   "6 is less than 9.",
+   "7 and 9 fit."
+  ],
+  "answer": "7 and 9 make it true: 6 < 7 and 6 < 9."
  }
 }

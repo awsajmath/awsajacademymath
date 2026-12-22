@@ -157,5 +157,49 @@
    "14 is even."
   ],
   "answer": "14 is even."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 0 = ?",
+  "steps": [
+   "7 groups of 0.",
+   "Every group is empty.",
+   "So 7 × 0 = 0."
+  ],
+  "why": "Empty groups have nothing in all.",
+  "say": [
+   "7 groups of 0.",
+   "7 × 0 = 0."
+  ],
+  "answer": "7 × 0 = 0."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 37 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 6 + 7 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 46 + 37 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 37 = 83."
+  ],
+  "answer": "46 + 37 = 83."
+ },
+ "pre-0": {
+  "goal": "We find: 4 more than 12.",
+  "steps": [
+   "Start at 12.",
+   "Count on 4: 13, 14, 15, 16.",
+   "So 12 + 4 = 16."
+  ],
+  "why": "4 more than 12 is 4 jumps on.",
+  "say": [
+   "Start at 12.",
+   "13, 14, 15, 16.",
+   "12 + 4 = 16."
+  ],
+  "answer": "4 more than 12 is 16."
  }
 }

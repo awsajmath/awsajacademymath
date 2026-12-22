@@ -115,9 +115,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 14 counters on two ten frames.",
+   "example": "Put 14 counters on two ten frames: 10 and 4.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 4"
    ]
   },
   {
@@ -160,7 +161,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 14 counters on two ten frames.",
+   "example": "Put 14 counters on two ten frames: 10 and 4.",
    "sources": [
     "Warm-up 1"
    ]
@@ -175,7 +176,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a floor number line: 0, 10, 20 ... 100.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 100.",
    "sources": [
     "Warm-up 4"
    ]

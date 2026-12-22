@@ -111,5 +111,35 @@
    "I circle 17."
   ],
   "answer": "14 + 3 = 17. Circle 17."
+ },
+ "pre-0": {
+  "goal": "We find: 5 + 4 = ?",
+  "steps": [
+   "Start at 5. Count on 4.",
+   "5, 6, 7, 8, 9.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "9 is 4 more than 5.",
+  "say": [
+   "Start at 5.",
+   "5 + 4 = 9."
+  ],
+  "answer": "5 + 4 = 9."
+ },
+ "youdo-2": {
+  "goal": "We find: 17 − 7 = ?",
+  "steps": [
+   "10 + 7 = 17. The whole is 17.",
+   "The parts are 10 and 7.",
+   "Take away the part 7. The part 10 is left.",
+   "So 17 − 7 = 10. Circle 10."
+  ],
+  "why": "Take away one part, and the other part is left.",
+  "say": [
+   "10 and 7 make 17.",
+   "Take away 7.",
+   "10 is left."
+  ],
+  "answer": "17 − 7 = 10."
  }
 }

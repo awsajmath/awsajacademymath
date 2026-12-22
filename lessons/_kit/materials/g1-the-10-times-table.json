@@ -10,10 +10,10 @@
   "cubes",
   "number_line",
   "hundred_chart",
+  "bags_boxes",
   "straws",
   "ten_frames",
-  "plates",
-  "bags_boxes"
+  "plates"
  ],
  "materials": [
   {
@@ -26,15 +26,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 counters in each of 2 jars (cups).",
+   "example": "Put 5 counters in each cup.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
     "Check 7",
-    "I Do (slide 8)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Exit 1",
+    "You Do (slide 17)",
+    "3 · ★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -48,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 9 rods of 10 cubes (or 9 bags of 10).",
+   "example": "Put out 9 ten rods.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -58,7 +56,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 10 more"
+    "... 11 more"
    ]
   },
   {
@@ -71,8 +69,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 9 rods of 10 cubes (or 9 bags of 10).",
+   "example": "Put out 3 ten rods.",
    "sources": [
+    "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -80,8 +79,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 5 more"
+    "... 8 more"
    ]
   },
   {
@@ -94,10 +92,15 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make Kim's age: 7 cubes.",
+   "example": "Put out 3 bags of 10 cubes.",
    "sources": [
+    "We Do (slide 11)",
     "We Do (slide 14)",
+    "You Do (slide 16)",
+    "2 · ★",
     "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
     "You Do (slide 23)"
    ]
   },
@@ -111,7 +114,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line in 10s.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 60.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★",
@@ -128,10 +131,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Shade the 10s on a hundred square: 10, 20, 30 ...",
+   "example": "Shade the 10s on a hundred chart: 10, 20, 30 and so on.",
    "sources": [
     "You Do (slide 18)",
     "4 · ★★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "bags_boxes",
+   "item": "Bags or boxes to sort into",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "sorting mat (2 or 3 squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put out 2 cups. They are the jars.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 1",
     "Support line (Student sheet note)"
    ]
   },
@@ -169,32 +192,16 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Put 5 counters in each of 2 jars (cups).",
+   "example": "Put out 2 cups. They are the jars.",
    "sources": [
     "Check 7"
-   ]
-  },
-  {
-   "id": "bags_boxes",
-   "item": "Bags or boxes to sort into",
-   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 2,
-   "class_total": 8,
-   "type": "real",
-   "print_instead": "sorting mat (2 or 3 squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Put 5 counters in each of 2 jars (cups).",
-   "sources": [
-    "Check 7",
-    "Support line (Student sheet note)"
    ]
   }
  ],

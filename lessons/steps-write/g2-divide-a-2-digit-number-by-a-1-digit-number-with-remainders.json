@@ -261,5 +261,101 @@
    "35 + 24 = 59."
   ],
   "answer": "35 + 24 = 59."
+ },
+ "pre-2": {
+  "goal": "We find: the multiple of 3 just below 25.",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "27 is past 25. Go back to the number before it.",
+   "So the multiple of 3 just below 25 is 24."
+  ],
+  "why": "8 × 3 = 24, and 1 more is 25.",
+  "say": [
+   "Count in 3s.",
+   "27 is too big.",
+   "24 is just below 25."
+  ],
+  "answer": "The multiple of 3 just below 25 is 24."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 23 ÷ 5 = 3 r 8 true?",
+  "steps": [
+   "The remainder must be less than 5. 8 is more than 5.",
+   "8 makes 1 more group of 5, and 3 are left.",
+   "4 groups of 5 is 20. 23 − 20 = 3.",
+   "So circle False. 23 ÷ 5 = 4 r 3."
+  ],
+  "why": "4 × 5 = 20 and 20 + 3 = 23.",
+  "say": [
+   "8 is more than 5.",
+   "Make 1 more group.",
+   "4 groups, 3 left."
+  ],
+  "answer": "False. 23 ÷ 5 = 4 r 3."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 34 ÷ 4 = 7 r 6 true?",
+  "steps": [
+   "The remainder must be less than 4. 6 is more than 4.",
+   "6 makes 1 more group of 4, and 2 are left.",
+   "8 groups of 4 is 32. 34 − 32 = 2.",
+   "So circle False. 34 ÷ 4 = 8 r 2."
+  ],
+  "why": "8 × 4 = 32 and 32 + 2 = 34.",
+  "say": [
+   "6 is more than 4.",
+   "Make 1 more group.",
+   "8 groups, 2 left."
+  ],
+  "answer": "False. 34 ÷ 4 = 8 r 2."
+ },
+ "wedo-3": {
+  "goal": "We find: the remainder that is not possible when we divide by 4.",
+  "steps": [
+   "A remainder must be less than 4.",
+   "a) 1 is less than 4. Possible.",
+   "b) 3 is less than 4. Possible.",
+   "c) 5 is more than 4. It makes 1 more group.",
+   "So circle c) 5."
+  ],
+  "why": "5 left makes 1 more group of 4, with 1 left.",
+  "say": [
+   "Left over: less than 4.",
+   "1 and 3 are possible.",
+   "5 is not possible."
+  ],
+  "answer": "c) 5 is not possible."
+ },
+ "youdo-4": {
+  "goal": "We find: all the remainders that are possible when we divide by 4.",
+  "steps": [
+   "A remainder must be less than 4.",
+   "1 is less than 4. 3 is less than 4. Both are possible.",
+   "4 makes 1 more group. Not possible.",
+   "5 makes 1 more group too. Not possible.",
+   "So circle a) 1 and b) 3."
+  ],
+  "why": "4 or more left always makes 1 more group.",
+  "say": [
+   "Left over: less than 4.",
+   "1 and 3 are possible.",
+   "4 and 5 are not."
+  ],
+  "answer": "a) 1 and b) 3."
+ },
+ "youdo-7": {
+  "goal": "We find: ? ÷ 5 = 6 r 2.",
+  "steps": [
+   "6 groups of 5 is 6 × 5 = 30.",
+   "2 more are left over: 30 + 2 = 32.",
+   "So 32 ÷ 5 = 6 r 2."
+  ],
+  "why": "We put the groups and the left over back together.",
+  "say": [
+   "6 groups of 5 is 30.",
+   "2 more is 32.",
+   "The number is 32."
+  ],
+  "answer": "The missing number is 32."
  }
 }

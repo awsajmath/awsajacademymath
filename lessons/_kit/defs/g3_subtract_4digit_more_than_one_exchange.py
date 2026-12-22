@@ -155,7 +155,7 @@ finish(L, {
              ell="Partners: A asks “Enough?”, B says the stem.", tier2="Counters on a printed chart.",
              watch="Forgetting the tens is now 5. Response: “You took 1 ten. Use the new digit.”", tools=[PV("461"), COLT("461", "278")]),
         dict(intro="In this problem we find the subtraction with 2 exchanges.", point="Check each column: is the top digit smaller? Count those columns.",
-             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6 and 3 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
+             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6, then 2 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
              ell="Read each subtraction aloud. Frame: “This needs ___ exchanges.”", tier2="Write each one in a column grid first.",
              watch="Counting only the ones. Response: “After the exchange, the tens has 2. Is 2 enough to take 3?”", tools=[COLT("435", "136")]),
         dict(intro="In this problem we check Tamim's answer.", point="Tamim took the smaller digit from the bigger one in each column. The top number is the whole.",

@@ -254,5 +254,36 @@
    "23 + 14 = 37."
   ],
   "answer": "Bar: ? on top, 23 and 14 below. 23 + 14 = ?. ? = 37."
+ },
+ "pre-2": {
+  "goal": "We find: 35 + ? = 55",
+  "steps": [
+   "Jump to the next ten: 35 + 5 = 40.",
+   "Jump to 55: 40 + 15 = 55.",
+   "Add the jumps: 5 + 15 = 20.",
+   "So 35 + 20 = 55."
+  ],
+  "why": "35 and 20 are the 2 parts of 55.",
+  "say": [
+   "The missing number is 20.",
+   "35 + 20 = 55."
+  ],
+  "answer": "35 + 20 = 55."
+ },
+ "pre-1": {
+  "goal": "We decide: add or subtract to find how many altogether?",
+  "steps": [
+   "Altogether means the whole.",
+   "We know the 2 parts. The ? is the whole.",
+   "Put the parts together.",
+   "So we add."
+  ],
+  "why": "We put the parts together to find the whole.",
+  "say": [
+   "The ? is the whole.",
+   "Put the parts together.",
+   "We add."
+  ],
+  "answer": "We add to find how many altogether."
  }
 }

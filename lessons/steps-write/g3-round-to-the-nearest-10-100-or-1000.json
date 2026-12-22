@@ -380,5 +380,33 @@
    "It is 7:15."
   ],
   "answer": "The time is 7:15 (quarter past 7)."
+ },
+ "pre-2": {
+  "goal": "We find: the hundreds in 3,851.",
+  "steps": [
+   "Write 3,851 in a place value chart.",
+   "Read each column: 3 thousands, 8 hundreds, 5 tens, 1 one.",
+   "So the hundreds digit in 3,851 is 8."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the hundreds column.",
+   "The hundreds digit in 3,851 is 8."
+  ],
+  "answer": "The hundreds digit in 3,851 is 8."
+ },
+ "pre-0": {
+  "goal": "We find: 2,478 is between 2,000 and which thousand?",
+  "steps": [
+   "2,478 has 2 thousands. The thousand before is 2,000.",
+   "The next thousand is 3 thousands.",
+   "So 2,478 is between 2,000 and 3,000."
+  ],
+  "why": "2,478 is more than 2,000 and less than 3,000.",
+  "say": [
+   "2 thousands is 2,000.",
+   "3 thousands is 3,000."
+  ],
+  "answer": "2,478 is between 2,000 and 3,000."
  }
 }

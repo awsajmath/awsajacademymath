@@ -7,6 +7,7 @@
   "cubes",
   "number_line",
   "coins_notes",
+  "counters",
   "straws",
   "plates"
  ],
@@ -25,13 +26,13 @@
    "sources": [
     "Warm-up 1",
     "Check 5",
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 16)",
-    "2 · ★★",
-    "... 5 more"
+    "... 6 more"
    ]
   },
   {
@@ -44,7 +45,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk along a floor number line from 10.",
+   "example": "Put a counter on 10 on your desk number line, 10 to 20.",
    "sources": [
     "Warm-up 3",
     "Check 7",
@@ -64,17 +65,33 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 cubes on the QR 5 note. Find 50 on a number line for the QR 50 note.",
+   "example": "Find 50 on a number line for the QR 50 note.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 13 more"
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "Exit 1",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 10 on your desk number line, 10 to 20.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7"
    ]
   },
   {

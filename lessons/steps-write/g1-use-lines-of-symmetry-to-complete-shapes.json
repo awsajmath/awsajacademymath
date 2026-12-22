@@ -297,5 +297,21 @@
   ],
   "answer": "An arrow: the new vertices are 2 and 1 squares right of the line.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: is the sentence true or false?",
+  "steps": [
+   "The dot is 2 squares from the line.",
+   "Fold on the line. The 2 halves match.",
+   "The dot on the other side is 2 squares from the line too.",
+   "So the sentence is True."
+  ],
+  "why": "Both halves are the same distance from the line.",
+  "say": [
+   "2 squares on this side.",
+   "2 squares on that side.",
+   "The same distance: True."
+  ],
+  "answer": "True. Both halves are the same distance from the line."
  }
 }
