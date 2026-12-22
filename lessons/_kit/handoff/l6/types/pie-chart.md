@@ -258,3 +258,10 @@
   - S: Every part is worth the same. Yellow is 3 parts.
   - S: Multiply 1 part by 3.
   - S: So write how many yellow counters.
+
+## Write it (L5, 22 Dec 2026)
+29 entries rewritten. Each follows the See it steps.
+- Percents: 10% first, then 2 times or 4 times 10%, or half of 10% for 5%. 25% is 1 fourth, 50% is half. The answer is only in the So line.
+- Total from one part: groups first, as on the card (4 × 30, 10 × 9, 5 × 16). See it says 30 × 4, 9 × 10, 16 × 5.
+- Degree tables, 8-part circles and problems with 2 answers: one line per item, then a So line that lists them.
+- Stories (g5-read-and-interpret-pie-charts wedo-0, youdo-7) start with "Read the story two times." and "Circle ...".
