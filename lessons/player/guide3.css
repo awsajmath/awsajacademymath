@@ -317,6 +317,9 @@ html.aplus[data-theme=dark] #apSupport .doc{color:#E6EDF7}html.aplus[data-theme=
 :is(#guide,#apSupport) .g3moretools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 8px;padding:6px 10px;background:#fff;border:1.5px dashed #b9c9de;border-radius:10px;font:14px Lexend,sans-serif;color:#3b4a5c}
 :is(#guide,#apSupport) .g3moretools .g3mth{color:#1A56A0}
 :is(#guide,#apSupport) .g3moretools .g3secb{display:contents}
+/* one Best tools box (Tim, 22 Dec): the other tools are buttons in its row (guide3.js joinTools) */
+#guide .g3moretools.g3joined{display:none!important}
+#guide .gbest .g3xh{font-size:17px;line-height:1;flex:none}
 :is(#guide,#apSupport) .g3matw .g3mat{margin:0 0 8px}
 #apSupport .g3supgrp{margin:0 0 12px}
 html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3idea,html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3moretools{background:#1b2433;color:#E6EDF7}
