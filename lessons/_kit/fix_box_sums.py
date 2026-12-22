@@ -274,10 +274,12 @@ def check():
     return bad
 
 
-def main(pdf=False):
+def main(pdf=False, only=''):
+    """only: one folder, as lessons/tests/quiz-g1-standard/."""
     import answer_boxes as AB
     changed = []
     for f in pages():
+        if not f.startswith(only): continue
         p = os.path.join(ROOT, f); s = open(p, encoding='utf-8', newline='').read()
         if f.endswith('.json'):
             d, n = fix_items(s)

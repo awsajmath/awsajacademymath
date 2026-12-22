@@ -286,12 +286,13 @@ def pictures(d, table):
 
 def fix_built(d, fc=None):
     """the builders call this last, once a folder's items.json is written: its pages, keys and list corrected, the changed PDFs printed again."""
-    ch = fix_dir(os.path.abspath(d), load())
+    d = os.path.abspath(d); sys.path.insert(0, B)
+    import fix_box_sums as F, fix_box_words as W                      # their corrections first: the list knows a question as they leave it
+    ch = F.main(only=os.path.relpath(d, ROOT) + '/') + W.fix_tests(only=os.path.basename(d))
+    ch = list(dict.fromkeys(ch + fix_dir(d, load())))
     if any(f.endswith('.html') for f in ch):
-        sys.path.insert(0, B)
-        import fix_box_sums as F
         F.reprint([f for f in ch if f.endswith('.html')])
-    if ch: pictures(os.path.abspath(d), load())
+    if ch: pictures(d, load())
     return ch
 
 
