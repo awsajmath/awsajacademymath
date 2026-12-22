@@ -2279,6 +2279,60 @@ async function chartDemo(b) {
   }
 }
 
+// ------------------------------------------------- 23: the zoom number line in blocks (whole numbers, decimals, rounding)
+async function zoomDemo(b) {
+  if (!KEYS.includes('zoomline')) return;
+  console.log('23. Zoom number line: count the tens, open the next ten, count the ones; decimals; rounding; each step moves; no plan when the answer does not fit');
+  const Z = o => Object.assign({ k: 'zoomline' }, o), T = n => Z({ n, from: 0, to: 100, levels: 2, answer: n });
+  // [the problem's words, its answer, the set-up, { kind, steps, last step has, blue answer(s) in the picture }], null = no plan
+  const CASES = [
+    ['Write the number the arrow points to. It is between □ and □. It is □.', 'Between 40 and 50. It is 47.', T(47), { kind: 'tens', n: 4, last: 'The arrow is on 47.', blue: ['47'] }],
+    ['Write the numbers the arrows point to. The arrows show □ and □.', '72 and 78', T(72), { kind: 'tens', n: 4, last: 'The next arrow is on 78.', blue: ['72', '78'] }],
+    ['0 to 100 in 10s. Write the number the arrow points to.', '70', T(70), { kind: 'tens', n: 3, last: 'The arrow is on 70.', blue: ['70'] }],
+    ['Asma says the arrow is on 58. Find the mistake. The arrow is on □.', 'Asma counted in 10s. Each interval is 1, so the arrow is on 31.', Z({ n: 31, from: 28, to: 38, levels: 1 }), { kind: 'tens', n: 3, last: 'The arrow is on 31, not 58.', blue: ['31'] }],
+    ['Estimate the number the arrow points to. It is between □ and □. It is about □.', 'Between 50 and 60. About 58 (57, 58 or 59).', T(58), { kind: 'tens', n: 4, last: 'The arrow is about 58. 57 and 59 are close too.', blue: ['58'] }],
+    ['Amir says: “The arrow is on 28.” Noor says: “The arrow is on 22.” Who is right? Circle the name.', 'Amir. The arrow is past halfway, closer to 30.', T(28), { kind: 'tens', n: 4, last: 'Amir is right.', blue: ['28'] }],
+    ['Draw arrows to show sixty-one and sixty-eight.', '61: 1 mark after 60. 68: 2 marks before 70.', T(61), { kind: 'tens', n: 4, last: 'Draw an arrow at 68.', blue: ['61', '68'] }],
+    ['Draw arrows to estimate 43, 97 and sixty-one.', '43: just past 40. 97: close to 100. 61: just past 60.', T(43), { kind: 'tens', n: 4, last: '61 is just past 60.', blue: ['61'] }],
+    ['Salma spills paint on the number line. The paint covers a number. What can the number be? It could be □ or □.', 'Any 2 numbers between 40 and 60, e.g. 45 and 52.', T(45), { kind: 'tens', n: 3, last: 'Any number between 40 and 60', blue: ['45', '52'] }],
+    ['4 ones, 2 tenths, 3 hundredths. Write the number. □', '4.23', Z({ n: 4.23, from: 4, to: 5 }), { kind: 'place', n: 5, last: '4 + 0.2 + 0.03 = 4.23.', blue: ['4.23'] }],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '400', Z({ n: 384, from: 300, to: 400, showHalf: true, round: '100' }), { kind: 'round', n: 4, last: '384 is after halfway. Round up to 400.', blue: [] }],
+    ['Round 650 to the nearest 100.', '700', Z({ n: 650, round: '100' }), { kind: 'round', n: 4, last: '650 is halfway. Round up to 700.', blue: [] }],
+    ['Round 6.51 to the nearest tenth.', '6.5', Z({ n: 6.51, round: '0.1' }), { kind: 'round', n: 4, last: 'Round down to 6.5.', blue: [] }],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '300', Z({ n: 384, round: '100' }), null],
+    ['Write the number the arrow points to.', '147', T(47), null],
+  ];
+  const { ctx, p } = await open(b); await tool(p, 'zoomline');
+  for (const [words, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(async ([words, ans, cfg]) => {
+      const TK = window.AwsajTK, NL = window.AwsajNL, keep = NL.problem, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), sl = ms => new Promise(r => setTimeout(r, ms));
+      NL.problem = () => ({ words, ans, A: NL.numsOf(ans), key: '', el: document.createElement('div') }); let q; try { q = d.fromProb(Object.assign({}, cfg), {}); } finally { NL.problem = keep; }
+      if (!q) return { plan: null };
+      const S = d.init(q, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.loaded = q; c.stp = null; c.mode = 'try'; c.dplan = d.demo(c, {}); if (!c.dplan) return { plan: null };
+      c.draw(); c.v.mrow.querySelector('[data-mode="show"]').click(); const el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); }, out = [], early = [];
+      const blue = () => [...c.v.box.querySelectorAll('.pl-ans text')].map(x => x.textContent);
+      for (let i = 0; i < c.dplan.steps.length; i++) { if (i) c.v.dm.querySelector('[data-dm="next"]').click(); let run = 0; for (let j = 0; j < 5; j++) { await sl(40); const v = c.svg(); run = Math.max(run, v.getAnimations({ subtree: true }).filter(a => a.playState === 'running').length + v.querySelectorAll('.mo-x').length); } out.push(run); if (i === 0) early.push(...blue()); }
+      const svg = c.svg(), vb = svg.viewBox.baseVal, off = [...svg.querySelectorAll('text')].filter(t => { const g = t.getBBox(); return g.x < -2 || g.y < -2 || g.x + g.width > vb.width + 2 || g.y + g.height > vb.height + 2; }).map(t => t.textContent);
+      el.innerHTML = c.dplan.steps[c.dplan.steps.length - 1].say; const e = el.querySelector('.dm-echo');
+      return { plan: 1, kind: c.dplan.kind, n: out.length, still: out.map((x, i) => x ? 0 : i + 1).filter((x, i) => x && i), last: txt(c.dplan.steps[c.dplan.steps.length - 1].say), blue: blue(), early, off, echo: e ? e.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [words, ans, cfg]);
+    const tag = `zoomline "${words.slice(0, 40)}" ("${ans.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:,]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    ok(JSON.stringify(r.blue) === JSON.stringify(want.blue) && !r.early.length, `${tag}: blue only at the end: ${want.blue} (${r.early} -> ${r.blue})`);
+    ok(!r.still.length, `${tag}: every step moves (${r.still})`); ok(!r.off.length, `${tag}: nothing outside the picture (${r.off})`);
+  }
+  // Try it: a block opens, the arrow moves by the numbers
+  const t = await p.evaluate(() => { const TK = window.AwsajTK, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), S = d.init({ n: 47, from: 0, to: 100, levels: 1 }, c); Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S, { col: {}, ink: [], rev: S.rev }); c.dplan = null; c.mode = 'try'; c.stp = null; c.draw();
+    d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); const a = c.s.lines.length; d.tap(c, c.svg().querySelector('[data-tick="1_3"]')); const n = c.s.n; d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); return { a, n, z: c.s.lines.length }; });
+  ok(t.a === 2 && t.n === 43 && t.z === 1, `zoomline Try it: tap 40 to 50 opens it, tap 43 moves the arrow, tap again closes (${JSON.stringify(t)})`);
+  ok(!p.errs.length, `zoomline: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 async function shots(b) {
   if (!SHOTS) return;
   // one tool's shots; a crashed page (a long run) is tried once more
@@ -2301,7 +2355,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await zoomDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
