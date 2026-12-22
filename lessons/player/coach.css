@@ -300,3 +300,73 @@ html.aplus.ly44.ap-penR #pspop{left:0!important;right:72px!important}
 /* re-audit 20 Dec (R01): the kicker holds the calendar line "Week 15 · lesson 38 of 40": a little tighter, so it fits whole */
 html.ly44 #aphdr .ttl .ly-k{letter-spacing:.02em;font-size:10px}
 html.ly44 #aphdr .ly-gl .ttl{min-width:158px}
+
+/* ---------- Guide | Support | Tools (Tim, 22 Dec): one switch like Lesson | Number Fluency; the open tools on a second row
+   under it while Tools is chosen (aplus.js render: .tb-row). The folded deck keeps its icon rail. */
+html.aplus:not(.ly44) .ap-tab[data-id=tools],html.aplus:not(.ly44) .ap-add{display:none!important}
+html.ly44{--tb-bg:#fff;--tb-ink:#1A1614;--tb-line:#DDD5C6;--tb-row:#F8F5EF;--tb-edge:#1A1614;--tb-soft:#CFC6B6}
+html.ly44[data-look=dark]{--tb-bg:#27221F;--tb-ink:#F6EEDC;--tb-line:#4A423C;--tb-row:#211D1A;--tb-edge:#A39887;--tb-soft:#5A5048}
+html.ly44[data-look=lavender]{--tb-bg:#fff;--tb-ink:#1B1748;--tb-line:#C9C3EE;--tb-row:#ECE9FF;--tb-edge:#1B1748;--tb-soft:#B7AFE6}
+html.aplus.ly44 #apdeck:not(.collapsed) #apTabbar{height:64px;align-items:center;gap:4px;padding:0 6px 0 8px;container-type:inline-size;overflow:visible}
+html.aplus.ly44 #apdeck:not(.collapsed) #apBody{top:64px}
+html.aplus.ly44 #apdeck:not(.collapsed) #apTabs{position:static;align-items:center;padding:0;gap:0}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins{height:46px;align-items:stretch;gap:0;border:2px solid var(--tb-edge);border-radius:10px;overflow:hidden;background:var(--tb-bg)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab{flex:none;flex-direction:row;gap:5px;height:auto;min-width:0;max-width:none;margin:0;padding:0 8px;border:0;border-radius:0;box-shadow:none;background:transparent;color:var(--tb-ink)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab:not([data-id=guide]){border-left:2px solid var(--tb-edge)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab:is(.on,.here){background:var(--ly-gold);color:#1A1614}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab:is(.on,.here):focus-visible{outline-color:#1F4E8C}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab .ti .ap-ic{width:20px;height:20px}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab .tn{display:block;max-width:none;font-size:16px;white-space:nowrap}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab .tst{display:none}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab .tbadge{position:static;margin:0;min-width:20px;height:20px;border-radius:10px;padding:0 4px;box-sizing:border-box;font:800 12.5px/20px var(--ly-head);text-align:center;background:var(--tb-ink);color:var(--tb-bg)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab:is(.on,.here) .tbadge{background:#1A1614;color:#fff}
+@container (max-width:424px){html.aplus.ly44 #apdeck:not(.collapsed) #apPins .ap-tab .ti{display:none}}
+/* the second row */
+html.aplus.ly44 #apdeck:not(.collapsed):not(.tb-row) #apScroll{display:none}
+html.aplus.ly44 #apdeck.tb-row:not(.collapsed) #apBody{top:122px}
+html.aplus.ly44 #apdeck.tb-row:not(.collapsed) #apScroll{position:absolute;left:0;right:0;top:64px;height:58px;box-sizing:border-box;align-items:center;gap:8px;padding:0 10px;background:var(--tb-row);border-top:2px solid var(--tb-line);border-bottom:2px solid var(--tb-line)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab{flex:none;flex-direction:row;gap:7px;height:44px;min-width:0;max-width:none;margin:0;padding:0 12px;overflow:hidden;border:2px solid var(--tb-soft);border-radius:10px;box-shadow:none;background:var(--tb-bg);color:var(--tb-ink)}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab .ti .ap-ic{width:20px;height:20px}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab .tn{display:block;max-width:none;font-size:16px;white-space:nowrap}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab .tst{position:static}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.on{background:var(--ly-gold);color:#1A1614;border-color:#1A1614;padding-right:0}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.on :is(.tx,.tpl){border-left:2px solid rgba(26,22,20,.22);border-radius:0;color:#1A1614}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.on :is(.tx,.tpl):hover{background:rgba(26,22,20,.12)}
+@container (max-width:710px){html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab .ti{display:none}html.aplus.ly44 #apdeck:not(.collapsed) #apScroll{gap:6px}}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.shadow{border-style:dashed}
+html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab:is(.new,.closing){padding:0;border-width:0}
+html.aplus.ly44 .ap-add{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 12px 0 8px;border:2px dashed var(--tb-soft);border-radius:10px;background:transparent;color:var(--tb-ink);font:800 16px/1 var(--ly-head);cursor:pointer}
+html.aplus.ly44 .ap-add .ap-ic{width:20px;height:20px}
+html.aplus.ly44 .ap-add.on{background:var(--ly-gold);color:#1A1614;border:2px solid #1A1614}
+html.aplus.ly44 #apdeck.collapsed .ap-add{display:none}
+html.aplus.ly44.ly-both #apdeck:not(.collapsed) #apBody{top:64px}
+/* Both: the narrow strip keeps Guide and Tools, so there is always a way back */
+html.aplus.ly44.ly-both #apTabbar #apPins .ap-tab:is([data-id=guide],[data-id=tools]){display:flex!important}
+html.aplus.ly44.ly-both #apdeck:not(.collapsed) #apPins .ap-tab .tbadge{display:none}
+@media (max-height:780px){html.aplus.ly44 #apdeck:not(.collapsed) #apTabbar{height:56px}html.aplus.ly44 #apdeck:not(.collapsed) #apBody{top:56px}
+html.aplus.ly44 #apdeck.tb-row:not(.collapsed) #apScroll{top:56px;height:50px}html.aplus.ly44 #apdeck.tb-row:not(.collapsed) #apBody{top:106px}html.aplus.ly44.ly-both #apdeck:not(.collapsed) #apBody{top:56px}}
+/* a short screen with one tool open: its tab sits beside the switch, so the tool keeps its height */
+@media (max-height:780px) and (min-width:1200px){
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apBody{top:56px}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll{position:static;flex:1;min-width:0;height:56px;padding:0 4px 0 8px;border:0;background:none}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab{flex:0 1 auto}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tn{text-overflow:ellipsis}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) :is(#apPins,#apScroll) .ap-tab .ti,html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) .ap-add{display:none}}
+/* the page of tools to pick from */
+#apToolsHome .doc{color:var(--tb-ink,#1A1614);font-family:Lexend,sans-serif}
+#apToolsHome h3{margin:4px 0 0;font:700 26px/1.2 Lexend,sans-serif}
+#apToolsHome p{margin:4px 0 14px;font-size:18px;opacity:.85}
+#apToolsHome .th-b{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;margin:0 0 10px;padding:6px 14px;box-sizing:border-box;border:2px solid #1F5FA8;border-radius:14px;background:var(--tb-bg,#fff);color:inherit;font:700 20px/1.2 Lexend,sans-serif;text-align:left;cursor:pointer}
+#apToolsHome .th-b i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#f0b429;color:#3b2a00;font-style:normal}
+#apToolsHome .th-all{margin-top:18px;border-color:var(--tb-soft,#CFC6B6)}
+#apToolsHome .th-h{margin:20px 0 10px;font-weight:700;opacity:1}
+#apToolsHome .th-menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+#apToolsHome .th-m{display:flex;align-items:center;gap:10px;min-height:56px;padding:4px 12px;border:2px solid var(--tb-soft,#CFC6B6);border-radius:12px;background:var(--tb-bg,#fff);color:inherit;font:600 17px/1.15 Lexend,sans-serif;text-align:left;cursor:pointer}
+#apToolsHome :is(.th-b,.th-m):hover{background:var(--tb-row,#F8F5EF)}
+#apToolsHome :is(.th-b,.th-m):focus-visible,.ap-add:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+#apToolsHome .th-m .ap-ic{width:22px;height:22px;flex:none}
+html[data-look=dark] #apToolsHome .th-b:not(.th-all){border-color:#8FB8F0}
+/* Best tools buttons a bit smaller (Tim, 22 Dec) */
+html.aplus.ly44 #guide .gbest .gbb{min-height:46px;padding:2px 11px 2px 4px;gap:6px;font-size:15px}
+html.aplus.ly44 #guide .gbest .gbn{width:26px;height:26px;font-size:14px}
+html.aplus.ly44 #guide .gbest .gbrow{gap:5px}
