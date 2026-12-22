@@ -9,8 +9,8 @@ lessons/intervention/pathways.json):
    3). "Review": 2 questions from lessons the same pacing taught about 1, 2 and 4 weeks before (any domain). Never more
    than 8 questions (a week with more new lessons is spread out). A week whose new lessons give no usable problem joins
    the week before (reported).
-2. Pathway review-day quiz: per strand and grade rung, the rung's core steps in order (optional steps only when the rung
-   has too few), 3 new lessons a week (pathway pace: 3 new lessons + 1 review day; the quiz is given on review day),
+2. Pathway review-day quiz: per strand and grade rung, the rung's Short path steps in order (Full path steps only when the
+   rung has too few), 3 new lessons a week (pathway pace: 3 new lessons + 1 review day; the quiz is given on review day),
    2 questions per lesson = 6, no review section.
 
 Questions: real lesson You Do / exit ticket problems via render_unit_test.py and tests/lesson_items.py, drawn by the
@@ -175,8 +175,8 @@ def path_plans(S=None):
 
 def prepare_path(Q):
     g, r, sid, folder = Q['grade'], Q['rung'], Q['strand'], Q['folder']
-    core = [x for x in r['steps'] if x['kind'] != 'optional']
-    opt = [x for x in r['steps'] if x['kind'] == 'optional']
+    core = [x for x in r['steps'] if x.get('short')]           # the Short path, in its order (Tim, 22 Dec)
+    opt = [x for x in r['steps'] if not x.get('short')]
     tl, left, seen = [], [], set()
     pos = [0]                                     # place in the taught order: unusable lessons are still taught that week (QC 15 Dec: weeks drifted)
     def add(x):

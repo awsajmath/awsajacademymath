@@ -4,8 +4,8 @@ One "Grade N step" of a strand pathway (a rung) gets three parallel forms built 
     pre      optional baseline, before the first lesson of the step
     post     Form A, after the last lesson of the step
     postb    Form B, for a student who missed the exit bar, after the missed key skills are taught again
-Key skills = the rung's critical steps (critical=true) that make an item; too few (under 3): the rung's direct
-prerequisites (connection steps, then the steps a critical step requires), then its other core steps; too many: at most
+Only the rung's Short path steps (short=true) are checked. Key skills = the critical ones (critical=true) that make an
+item; too few (under 3): the steps a critical step requires, then the other Short path steps; too many: at most
 MAX_SKILLS, every standard first. Each key skill gets exactly 2 items, grouped, on every form.
 Exit bar (QUESTIONS 11): 80% overall AND every key skill passed (at least 1 of its 2 right).
 Fractions, Decimals and Percentages: G4 and G5 are split (QUESTIONS 22) into Fractions and Decimals and Percents
@@ -68,6 +68,7 @@ def pathways():
 
 
 def dp_part(st):
+    if st.get('part'): return DP if st['part'] == 'decimals' else 'fractions'
     return DP if (DP_RE.search(st.get('title') or '') or DP_CODE.search(st.get('ccss') or '')) else 'fractions'
 
 
@@ -312,11 +313,11 @@ def plan(R, drop=()):
     g, uid = R['grade'], R['uid']
     register(uid, R, 'rung', 'Step check', R['slug'])
     RU.SALT = f'rung|{uid}|'
-    steps = R['steps']
+    steps = [st for st in R['steps'] if st.get('short')]        # only what the Short path teaches (Tim, 22 Dec)
     crit = [st for st in steps if st.get('critical')]
     req = {q for st in crit for q in st.get('requires') or []}
-    pre_ = [st for st in steps if not st.get('critical') and (st.get('connection') or st['step'] in req)]
-    core = [st for st in steps if not st.get('critical') and st not in pre_ and st.get('kind') == 'core']
+    pre_ = [st for st in steps if not st.get('critical') and st['step'] in req]
+    core = [st for st in steps if not st.get('critical') and st not in pre_]
     skills, notes = [], []
     def take(group, role, limit):
         ok = []
@@ -734,9 +735,9 @@ def write_report(deleted=()):
           f'lesson has enough). 2 questions per key skill. Exit bar: 80% and every key skill 1 of 2.', '',
           '| Strand | Grade | Key skills | Critical used | Questions per form | New numbers | Pages pre / A / B | Gate |',
           '|---|---|---|---|---|---|---|---|'] + rows + ['',
-          '## Rungs with too few critical lessons', '',
-          f'A rung needs {MIN_SKILLS} key skills. Under that, the direct prerequisites (connection steps, then steps a critical step requires) '
-          'and then other core steps of the rung fill in; a rung where nothing makes 2 parallel questions has no check.', ''] + few + ['',
+          '## Rungs with too few critical Short path lessons', '',
+          f'A rung needs {MIN_SKILLS} key skills. Under that, the steps a critical step requires '
+          'and then the other Short path steps of the rung fill in; a rung where nothing makes 2 parallel questions has no check.', ''] + few + ['',
           '## Rungs with more critical steps than fit', '',
           f'At most {", ".join(f"{k} {v}" for k, v in MAX_SKILLS.items())} key skills (2 questions each), every standard of the rung first, then '
           'spread over the rung. The other critical steps are taught but not on the check.', ''] + cap + ['']

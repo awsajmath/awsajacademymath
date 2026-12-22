@@ -1905,8 +1905,8 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
-        lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the critical '
-                f'path of the rung: its {n_l} critical and connection lessons (power standard steps and the steps they need), and nothing '
+        lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the Short '
+                f'path of the rung: its {n_l} lessons, and nothing '
                 f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
                 + lead[lead.index('<ul class="rules">'):])

@@ -664,7 +664,7 @@
     if (!c.iv.strand || !pw) return { n: 0, list: [] };
     var S = (pw.strands || []).find(function (s) { return s.id === c.iv.strand; }), R = S && S.rungs.find(function (r) { return r.grade === c.iv.rung; });
     if (!R) return { n: 0, list: [] };
-    var p = c.iv.pace.toLowerCase(), steps = R.steps.filter(function (st) { return st.kind === "core" && (!st.pacings || st.pacings.indexOf(p) >= 0); });
+    var p = c.iv.pace.toLowerCase(), steps = R.steps.filter(function (st) { return st.short; });
     var wks = weeks(), n = Math.max(1, wks.indexOf(w.wk) - Math.max(0, wks.indexOf(c.iv.start || w.wk)) + 1);
     var list = steps.slice((n - 1) * RUNG_PER_WEEK, n * RUNG_PER_WEEK).map(function (st) {
       var L = (st.lessons || []).map(function (id) { return ix[id]; }).filter(Boolean)[0] || {};
@@ -1043,7 +1043,7 @@
     // the pathway (Intervention): from the start week, RUNG_PER_WEEK lessons a week (rungWeek)
     var S = c.iv.strand && pw ? (pw.strands || []).find(function (x) { return x.id === c.iv.strand; }) : null, R = S ? S.rungs.find(function (r) { return r.grade === c.iv.rung; }) : null;
     if (R && A) {
-      var p = c.iv.pace.toLowerCase(), nSteps = R.steps.filter(function (st) { return st.kind === "core" && (!st.pacings || st.pacings.indexOf(p) >= 0); }).length;
+      var p = c.iv.pace.toLowerCase(), nSteps = R.steps.filter(function (st) { return st.short; }).length;
       var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), gn = gradeOf(R.grade).name;
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
