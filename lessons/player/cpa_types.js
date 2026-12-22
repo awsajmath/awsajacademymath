@@ -20658,54 +20658,74 @@
      Claims (says, True or False, Yes or No, Is it right), Circle/Which (but "Circle the start" and "Circle 6. Draw 2 jumps back"),
      missing numbers (9 − = 5, − 5 = 4), numbers only in the card's picture, fact families, "N more than", units and money are left out.
      Make it: counters on ten frames, the ones taken away crossed out in gold (a known part blue and ringed; 2 rows of cubes matched up for a difference).
-     See it: a number track jumping back (the landing box a gold ?), or dots with the ones taken away crossed out and a gold ?. */
-  // counters on ten frames. groups: [{n, gone, part}] each on its own frame(s); the last `gone` counters of a group are crossed out (or the last `part` blue, ringed gold).
-  // o.ten: a "10" under the first frame of a group past 10; o.lab: [a, b] boxes over the frames (a red, − b blue); o.ask: a gold ? at the end
-  function swFrames(groups, o) {
-    o = o || {}; const fw = 5 * C, gap = 28, top = o.lab ? 70 : 14; let s = '', x = 14;
-    groups.forEach((g, gi) => { const nf = Math.max(1, Math.ceil(g.n / 10));
-      for (let f = 0; f < nf; f++) { s += frame(x, top, i => { const k = f * 10 + i; return k >= g.n ? null : k >= g.n - (g.gone || 0) ? { gone: true } : k >= g.n - (g.part || 0) ? { c: BLUE, ring: true } : { c: RED }; });
-        if (o.ten && g.n > 10 && f === 0) s += `<rect x="${x + fw / 2 - 30}" y="${top + 2 * C + 12}" width="60" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.8"/>` + txt(x + fw / 2, top + 2 * C + 32, '10', { size: 20, fill: '#6E4300' });
-        x += fw + (f < nf - 1 ? 14 : gap); }
-      if (gi < groups.length - 1) x += 24; });
-    if (o.lab) { s += box(60, 34, o.lab[0], RED); if (o.lab[1] != null) { s += txt(112, 35, '−', { size: 32, w: 800 }); s += box(164, 34, o.lab[1], BLUE); } }
-    if (o.ask) { s += txt(x + 10, top + C, '?', { size: 46, w: 800, fill: GOLD }); x += 50; }
-    return svg(Math.max(x, 240), top + 2 * C + (o.ten ? 62 : 16), s);
+     See it: a number line jumping back (the landing number a gold ?), or dots with the ones taken away crossed out and a gold ?.
+     Every step has its picture; all the pictures of one problem have one canvas (room for the ? is always kept). */
+  // the pieces return {w, h, s}; swPic draws them. st: a strip on top with the numbers of the story or the whole and part: {a: [number, words], b: [number, words], ring, ask}
+  function swPic(p, st, hide) {
+    const k = st ? 72 : 0; let s = '', x = 14;
+    if (st) [st.a, st.b].concat(st.ask ? [['?', st.ask]] : []).forEach(([n, w], i) => { const q = n === '?', ww = q ? 44 : String(n).length * 20 + 24, tw = w.length * 11, col = q ? GOLD : i ? BLUE : RED;
+      s += `<rect x="${x}" y="14" width="${ww}" height="44" rx="8" fill="${q ? '#FFF8E1' : i ? '#E8F0FB' : '#FDECEC'}" stroke="${col}" stroke-width="3"/>` + txt(x + ww / 2, 37, n, { size: 28, w: 800, fill: q ? '#6E4300' : col }) + txt(x + ww + 16, 37, w, { size: 19, w: 600, anchor: 'start' })
+        + (st.ring ? `<ellipse cx="${x + ww / 2}" cy="36" rx="${ww / 2 + 9}" ry="32" fill="none" stroke="${GOLD}" stroke-width="4"/>` : ''); x += ww + tw + 46; });
+    return svg(Math.max(p.w, x), p.h + k, s + (hide ? '' : `<g transform="translate(0 ${k})">${p.s}</g>`));
   }
-  // dots in rows of 10 (a gap after 5); the last b crossed out in gold (o.part: blue and ringed gold instead); o.ask: a gold ? after them
+  // counters on ten frames: n counters, the last `gone` crossed out (or the last `part` blue, ringed gold). o.ten: a "10" under the first frame of a teen number
+  // (o.stay: ring that frame, o.noTen: not placed yet); o.lab: [a, b] boxes over the frames (a red, − b blue), o.top: keep their room; o.ask: a gold ? at the end
+  function swFrames(g, o) {
+    o = o || {}; const fw = 5 * C, top = o.top ? 70 : 14, nf = Math.max(1, Math.ceil(g.n / 10)); let s = '', x = 14;
+    for (let f = 0; f < nf; f++) { if (!(o.noTen && !f)) s += frame(x, top, i => { const k = f * 10 + i; return k >= g.n ? null : k >= g.n - (g.gone || 0) ? { gone: true } : k >= g.n - (g.part || 0) ? { c: BLUE, ring: true } : { c: RED }; });
+      if (o.ten && g.n > 10 && f === 0 && !o.noTen) s += (o.stay ? `<rect x="${x - 7}" y="${top - 7}" width="${fw + 14}" height="${2 * C + 14}" rx="10" fill="none" stroke="${GOLD}" stroke-width="5"/>` : '') + `<rect x="${x + fw / 2 - 30}" y="${top + 2 * C + 12}" width="60" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.8"/>` + txt(x + fw / 2, top + 2 * C + 32, '10', { size: 20, fill: '#6E4300' });
+      x += fw + 16; }
+    if (o.lab) { s += box(60, 34, o.lab[0], RED); if (o.lab[1] != null) { s += txt(112, 35, '−', { size: 32, w: 800 }); s += box(164, 34, o.lab[1], BLUE); } }
+    if (o.ask) s += txt(x + 18, top + C, '?', { size: 46, w: 800, fill: GOLD });
+    return { w: x + 46, h: top + 2 * C + (o.ten ? 62 : 16), s };
+  }
+  // u − b over 10 + u − b, the ones under the ones. g: x1, x2: cross out in the top, bottom row; stay: ring the ten; q: how many gold ? (1: top, 2: both)
+  function swPair(u, b, g) {
+    const fw = 5 * C, X1 = 14, X2 = X1 + fw + 16, Y1 = 44, Y2 = Y1 + 2 * C + 52, fr = (x, y, n, gone) => frame(x, y, i => i >= n ? null : i >= n - gone ? { gone: true } : { c: RED });
+    let s = txt(X2 + fw / 2, 24, `${u} − ${b}`, { size: 24, w: 800 }) + fr(X2, Y1, u, g.x1 ? b : 0) + txt(X2 + fw / 2, Y2 - 20, `${10 + u} − ${b}`, { size: 24, w: 800 }) + fr(X1, Y2, 10, 0) + fr(X2, Y2, u, g.x2 ? b : 0);
+    if (g.stay) s += `<rect x="${X1 - 7}" y="${Y2 - 7}" width="${fw + 14}" height="${2 * C + 14}" rx="10" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    if (g.q) s += txt(X2 + fw + 26, Y1 + C, '?', { size: 46, w: 800, fill: GOLD }); if (g.q > 1) s += txt(X2 + fw + 26, Y2 + C, '?', { size: 46, w: 800, fill: GOLD });
+    return { w: X2 + fw + 52, h: Y2 + 2 * C + 16, s };
+  }
+  // dots (o.sq: cubes) in rows of 10 (a gap after 5); the last b crossed out in gold (o.part: ringed gold instead); o.ask: a gold ? after them
   function swDots(a, b, o) {
     o = o || {}; const r = 17, dx = 44, rows = Math.ceil(a / 10), X = i => 34 + (i % 10) * dx + (i % 10 >= 5 ? 18 : 0), Y = i => 34 + Math.floor(i / 10) * 50;
+    const one = (x, y, f, k, sw) => o.sq ? `<rect x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" rx="3" fill="${f}" stroke="${k}" stroke-width="${sw}"/>` : `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${k}" stroke-width="${sw}"/>`;
     let s = '';
     for (let i = 0; i < a; i++) { const x = X(i), y = Y(i);
-      if (i >= a - b && o.part) s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${BLUE}" stroke="${GOLD}" stroke-width="4"/>`;
-      else if (i >= a - b) s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${MUTE}" stroke-width="2.4"/><path d="M${x - 13} ${y - 13}L${x + 13} ${y + 13}M${x + 13} ${y - 13}L${x - 13} ${y + 13}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>`;
-      else s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }
+      if (i >= a - b && !o.part) s += one(x, y, '#fff', MUTE, 2.4) + `<path d="M${x - 13} ${y - 13}L${x + 13} ${y + 13}M${x + 13} ${y - 13}L${x - 13} ${y + 13}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>`;
+      else s += one(x, y, RED, INK, 1.6); }
+    if (o.part && b) for (let q = 0; q < rows; q++) { const i0 = Math.max(a - b, q * 10), i1 = Math.min(a, q * 10 + 10) - 1; if (i0 <= i1) s += `<rect x="${X(i0) - 23}" y="${Y(i0) - 24}" width="${X(i1) - X(i0) + 46}" height="48" rx="24" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`; }
     const w = 34 + (Math.min(a, 10) - 1) * dx + (a > 5 ? 18 : 0) + 30;
-    if (o.ask) s += txt(w + 16, 34 + (rows - 1) * 25, '?', { size: 44, w: 800, fill: GOLD });
-    return svg(Math.max(w + (o.ask ? 50 : 0), 200), 34 + rows * 50 - 10, s);
+    if (o.ask) s += txt(w + 20, 34 + (rows - 1) * 25, '?', { size: 44, w: 800, fill: GOLD });
+    return { w: Math.max(w + 50, 200), h: 34 + rows * 50 - 6, s };
   }
-  // a number track: the start a in a red box, b jumps back of 1, the landing box a gold ?
-  function swTrack(a, b) {
-    const end = a - b, lo = Math.max(0, end - 1), hi = Math.min(20, a + 1), n = hi - lo + 1, bw = n > 13 ? 56 : n > 10 ? 64 : 76, W = n * bw + 40, Y = 104;
-    let s = defs; const X = v => 20 + (v - lo) * bw + bw / 2;
-    for (let v = lo; v <= hi; v++) { const x = 20 + (v - lo) * bw, st = v === a, en = v === end;
-      s += `<rect x="${x}" y="${Y}" width="${bw}" height="56" fill="${st ? '#FDECEC' : '#fff'}" stroke="${st ? RED : en ? GOLD : INK}" stroke-width="${st || en ? 4 : 2.2}"/>`;
-      s += en ? txt(X(v), Y + 29, '?', { size: 28, w: 800, fill: GOLD }) : txt(X(v), Y + 29, v, { size: 24, w: st ? 800 : 600, fill: st ? RED : INK }); }
-    for (let v = a; v > end; v--) { const xa = X(v), xb = X(v - 1);
-      s += `<path d="M${xa} ${Y - 4}Q${(xa + xb) / 2} ${Y - 54} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt((xa + xb) / 2, Y - 49, '−1', { size: 18, fill: '#6E4300' }); }
-    return svg(W, Y + 72, s);
+  // the number line 0 to 10 (0 to 20 past 10). st 0: the line, 1: the start a circled, 2: b jumps back of 1, the landing number a gold ?
+  // o.know: the landing number is given and boxed (count the jumps); o.ask: "? jumps" over the line
+  function swLine(a, b, st, o) {
+    o = o || {}; const hi = a > 10 ? 20 : 10, end = a - b, bw = hi > 10 ? 46 : 58, X = v => 34 + v * bw, Y = 88; let s = defs;
+    s += `<line x1="${X(0) - 14}" y1="${Y}" x2="${X(hi) + 14}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let v = 0; v <= hi; v++) { const q = st > 1 && v === end && !o.know, k = st > 0 && v === a;
+      s += `<line x1="${X(v)}" y1="${Y - 9}" x2="${X(v)}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.6"/>` + (k ? `<circle cx="${X(v)}" cy="${Y + 34}" r="21" fill="#FDECEC" stroke="${RED}" stroke-width="3.5"/>` : q || o.know && v === end && st > 0 ? `<rect x="${X(v) - 20}" y="${Y + 14}" width="40" height="40" rx="8" fill="${q ? '#FFF8E1' : '#fff'}" stroke="${GOLD}" stroke-width="3.5"/>` : '')
+        + txt(X(v), Y + 35, q ? '?' : v, { size: 24, w: q || k ? 800 : 600, fill: q ? GOLD : k ? RED : INK }); }
+    if (st > 1) for (let v = a; v > end; v--) s += `<path d="M${X(v)} ${Y - 12}Q${(X(v) + X(v - 1)) / 2} ${Y - 62} ${X(v - 1) + 2} ${Y - 14}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + (o.know ? '' : txt((X(v) + X(v - 1)) / 2, Y - 52, '−1', { size: 17, fill: '#6E4300' }));
+    if (o.ask) s += txt((X(a) + X(end)) / 2, 20, '? jumps', { size: 22, w: 800, fill: '#6E4300' });
+    return { w: X(hi) + 36, h: Y + 64, s };
   }
-  // 2 rows of cubes lined up from the left: big red on top, small blue under; o.match: lines between pairs; o.ring: the ones with no match ringed gold; o.ask: a gold ?
+  // 2 rows of cubes lined up from the left: big red, small blue (o.flip: the small row on top); o.names: [big, small]; o.hide: the blue row is not there yet
+  // o.match: lines between pairs; o.ring: the ones with no match ringed gold; o.ask: a gold ?
   function swRows(big, small, o) {
-    o = o || {}; const S = 38, G = 8, X0 = 96, Y1 = 22, Y2 = 104, X = i => X0 + i * (S + G);
-    let s = box(44, Y1 + S / 2, big, RED) + box(44, Y2 + S / 2, small, BLUE);
-    if (o.ring && big > small) s += `<rect x="${X(small) - 6}" y="${Y1 - 6}" width="${(big - small) * (S + G) - G + 12}" height="${S + 12}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5"/>`;
-    for (let i = 0; i < big; i++) s += `<rect x="${X(i)}" y="${Y1}" width="${S}" height="${S}" rx="4" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`;
-    for (let i = 0; i < small; i++) s += `<rect x="${X(i)}" y="${Y2}" width="${S}" height="${S}" rx="4" fill="${BLUE}" stroke="${INK}" stroke-width="1.6"/>`;
-    if (o.match) for (let i = 0; i < small; i++) s += `<line x1="${X(i) + S / 2}" x2="${X(i) + S / 2}" y1="${Y1 + S + 4}" y2="${Y2 - 4}" stroke="${MUTE}" stroke-width="2.6"/>`;
-    let w = X(big - 1) + S + 20;
-    if (o.ask) { s += txt(w + 14, Y1 + S / 2 + 2, '?', { size: 44, w: 800, fill: GOLD }); w += 50; }
-    return svg(w, Y2 + S + 20, s);
+    o = o || {}; const S = 38, G = 8, nm = o.names || [], L = Math.max(0, ...nm.map(n => n.length)) * 13, X0 = 82 + (L ? L + 16 : 0), Y1 = o.flip ? 104 : 22, Y2 = o.flip ? 22 : 104, X = i => X0 + i * (S + G), bx = X0 - 38;
+    let s = box(bx, Y1 + S / 2, big, RED) + (o.hide ? '' : box(bx, Y2 + S / 2, small, BLUE));
+    nm.forEach((n, i) => { s += txt(10, (i ? Y2 : Y1) + S / 2 + 1, n, { size: 21, anchor: 'start' }); });
+    if (o.ring) s += `<rect x="${X(small) - 6}" y="${Y1 - 6}" width="${(big - small) * (S + G) - G + 12}" height="${S + 12}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5"/>`;
+    const sq = (i, y, c) => `<rect x="${X(i)}" y="${y}" width="${S}" height="${S}" rx="4" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`;
+    for (let i = 0; i < big; i++) s += sq(i, Y1, RED);
+    if (!o.hide) for (let i = 0; i < small; i++) s += sq(i, Y2, BLUE);
+    if (o.match) for (let i = 0; i < small; i++) s += `<line x1="${X(i) + S / 2}" x2="${X(i) + S / 2}" y1="${22 + S + 4}" y2="100" stroke="${MUTE}" stroke-width="2.6"/>`;
+    const w = X(big - 1) + S + 20;
+    if (o.ask) s += txt(w + 14, Y1 + S / 2 + 2, '?', { size: 44, w: 800, fill: GOLD });
+    return { w: w + 50, h: 104 + S + 20, s };
   }
   T.push({ id: 'subtract-within-20', match(t, ctx) {
     ctx = ctx || {};
@@ -20718,10 +20738,14 @@
     if (/Circle/.test(t) && !/^Circle (the start\. Draw the jumps back|\d+\. Draw \d+ jumps back)\./.test(t)) return null;
     const cs = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
     const ret = (kind, make, see) => quick ? { type: 'subtract-within-20', kind, make: [], see: [see[0]] } : { type: 'subtract-within-20', kind, make, see };
-    const fr = (a, b, o) => () => swFrames([{ n: a, gone: b }], o), frP = (a, b, o) => () => swFrames([{ n: a, part: b }], o);
     let m, K = null;
     const AWAY = '(fly away|flies away|jumps? away|go away|goes away|get off|gets off|are eaten|is eaten|are taken away|is taken away)';
 
+    /* ---- the picture has the counters: "2 are crossed out. Write how many are left." */
+    if (quick && el && el.querySelector && (m = /^(\d+) are crossed out\. Write how many are left\.$/.exec(t))) {
+      const v = el.querySelector('svg'), a = v ? v.querySelectorAll('circle').length : 0, x = v ? v.querySelectorAll('line').length : 0, b = +m[1]; if (x !== 2 * b || a <= b || a > 10) return null;
+      return ret('take-away', [], [{ text: 'Count the counters that are not crossed out.', pic: () => swPic(swDots(a, b, { ask: true })) }]);
+    }
     /* ---- take-away and count-back stories: a first, b go away */
     if ((m = new RegExp(`^(?:There are )?(\\d+) ([a-z]+)(?: on the bus)?\\. (\\d+) ${AWAY}\\.( Count back\\.)? (Complete the sentence\\. Now there are\\.|Cross out (\\d+) \\2\\. Count how many are left\\. Now there are\\.|Complete\\. \\1 − \\3 =|How many are left\\? \\1 − \\3 =)$`).exec(t))) {
       if (m[7] && +m[7] !== +m[3]) return null;
@@ -20742,6 +20766,7 @@
     else if ((m = /^Use the number line\. Complete the subtraction\. (\d+) − (\d+) =( I land on\.)?$/.exec(t))) K = { k: 'count-back', a: +m[1], b: +m[2], end: m[3] ? 'both' : 'eq' };
     else if ((m = /^Circle (\d+)\. Draw (\d+) jumps back\.(?: Complete the subtraction\.)? \1 − \2 =$/.exec(t))) K = { k: 'count-back', a: +m[1], b: +m[2], ring: true, end: 'eq' };
     else if ((m = /^Start at (\d+)\. Count back (\d+)\. Where do you end\? I end on\.$/.exec(t))) K = { k: 'count-back', a: +m[1], b: +m[2], end: 'end' };
+    else if ((m = /^(?:Count the jumps from (\d+) to (\d+)|Draw the jumps from (\d+) back to (\d+)\. Count them)\. Complete\. (\d+) − = (\d+)$/.exec(t))) { const a = +(m[1] || m[3]), e = +(m[2] || m[4]); if (+m[5] !== a || +m[6] !== e || e >= a) return null; K = { k: 'jumps', a, b: a - e }; }
     /* ---- a teen number take away ones; or plain a − b */
     else if ((m = /^Complete\. (\d) − (\d) = (1\d) − (\d) =$/.exec(t))) {
       if (+m[3] !== 10 + +m[1] || m[2] !== m[4]) return null;
@@ -20759,65 +20784,69 @@
     else if ((m = /^Find the difference\. The difference between (\d+) and (\d+) is\.( \1 − \2 =)?$/.exec(t))) K = { k: 'difference', a: +m[1], b: +m[2], two: !!m[3] };
     else if (quick && (m = /^(\d+) cubes and (\d+) cubes\. The difference is\.$/.exec(t))) K = { k: 'difference', a: +m[1], b: +m[2], noun: 'cubes' };
     else if ((m = /^([A-Z][a-z]+) has (\d+) ([a-z]+)\. ([A-Z][a-z]+) has (\d+) \3\. How many more does \4 have\? \4 has more than \1\. The difference between \5 and \2 is\.$/.exec(t))) K = { k: 'difference', a: +m[5], b: +m[2], noun: m[3], big: m[4], small: m[1], two: true };
+    else if ((m = /^How much heavier is the ([a-z]+)\? (\d+) − (\d+) = cubes$/.exec(t))) K = { k: 'difference', a: +m[2], b: +m[3], thing: m[1] };
     if (!K) return null;
 
-    if (K.k === 'take-away' || K.k === 'count-back') {
-      const { a, b } = K; if (a < 1 || b < 1 || b > a || a > 20) return null;
-      const each = K.noun ? `: one for each of the ${K.noun}` : '';
-      if (K.k === 'count-back') {
-        if (b > 10) return null;
-        const make = [{ text: `Put ${cs(a, 'red counter')} on the ten frame${a > 10 ? 's' : ''}${each}.`, pic: fr(a, 0, { lab: [a] }) },
-          { text: `${K.verb ? K.verb[0].toUpperCase() + K.verb.slice(1) + '. ' : ''}Say ${a}. Take away ${b === 1 ? '1 counter' : `${b} counters, one at a time`}. Count back 1 for each one.`, pic: fr(a, b, { lab: [a, b] }) }];
-        const see = [{ text: `On the number line, start at ${a}${K.ring ? ': circle it' : ''}. Make ${b === 1 ? '1 jump' : `${b} jumps`} back of 1.`, pic: () => swTrack(a, b) }];
-        if (quick) return ret(K.k, [], [{ text: `Start at ${a}. Count back ${b}.`, pic: () => swTrack(a, b) }]);
-        see.push({ text: K.end === 'both' ? 'So write the number you land on in both blanks.' : K.end === 'end' ? 'So write the number you end on.' : 'So write the number you land on after the =.' });
-        return ret(K.k, make, see);
+    const { a, b } = K, up = x => x[0].toUpperCase() + x.slice(1), story = K.noun && K.noun !== 'cubes', one = K.noun === 'children' ? 'child' : (K.noun || '').replace(/^children/, 'child').replace(/s$/, ''), each = story ? `, 1 for each ${one}` : '';
+    const TF = 'on the ten frame', red = (n, w) => cs(n, `red ${w}`), F = (x, o) => () => swPic(swFrames({ n: a, ...x }, { top: true, ...o }));
+    // the story opening: the strip stays on top of every See it picture
+    const strip = (x, st) => ({ ...st, ring: x }), open = (P, st) => [{ text: 'Read it two times. Teacher reads, class says it back.', pic: () => swPic(P(), strip(0, st), true) }, { text: `Circle ${st.a[0]} and ${st.b[0]}.`, pic: () => swPic(P(), strip(1, st), true) }];
+    if (K.k === 'count-back' || K.k === 'jumps') {
+      if (a < 1 || b < 1 || b > a || a > 20 || b > 10) return null;
+      const times = b === 1 ? 'Do this 1 time.' : `Do this ${b} times.`, put = { text: `Put ${red(a, 'counter')} ${TF}${a > 10 ? 's' : ''}${each}.`, pic: F({}, { lab: [a] }) };
+      if (K.k === 'jumps') {
+        const e = a - b, L = (st, ask) => () => swPic(swLine(a, b, st, { know: true, ask }));
+        return ret('jumps', [put, { text: `Take away 1 counter at a time. Count back to ${e}.`, pic: F({ gone: b }, { lab: [a] }) }, { text: 'Count the counters you took away.', pic: F({ gone: b }, { lab: [a, '?'] }) }],
+          [{ text: `Start at ${a}. Circle it. You go back to ${e}.`, pic: L(1) }, { text: `Jump back 1 at a time. Stop at ${e}.`, pic: L(2) }, { text: 'Count the jumps.', pic: L(2, true) }, { text: 'So write the number of jumps after the −.', pic: L(2, true) }]);
       }
-      const make = [{ text: `Put ${cs(a, 'red counter')} on the ten frame${a > 10 ? 's' : ''}${each}. That is the start.`, pic: fr(a, 0, { lab: [a] }) },
-        { text: `${K.verb ? K.verb[0].toUpperCase() + K.verb.slice(1) + '. ' : ''}Take away ${b}: cross out ${cs(b, 'counter')}.`, pic: fr(a, b, { lab: [a, b] }) }];
-      const see = [{ text: `Draw ${cs(a, 'dot')}. Cross out ${b} of them.`, pic: () => swDots(a, b) }];
-      if (quick) return ret(K.k, [], [{ text: `Start with ${a}. Cross out ${b}. Count the ones left.`, pic: () => swDots(a, b, { ask: true }) }]);
-      see.push({ text: K.end === 'now' ? 'So count the dots left. Write the number in the sentence.' : K.end === 'sent' ? `So write ${a} − ${b} and the number left.` : K.end === 'before' ? 'So count the dots left. Write the number before the =.' : 'So count the dots left. Write the number after the =.', pic: () => swDots(a, b, { ask: true }) });
-      return ret(K.k, make, see);
+      const st = story ? { a: [a, K.noun], b: [b, K.verb.replace(/^\d+ /, '')] } : null, L = x => () => swPic(swLine(a, b, x), st);
+      if (quick) return ret(K.k, [], [{ text: `Start at ${a}. Count back ${b}.`, pic: L(2) }]);
+      return ret(K.k, [put, { text: `Say ${a}.`, pic: F({}, { lab: [a] }) }, { text: `Take away 1 counter. Count back 1. ${times}`, pic: F({ gone: b }, { lab: [a, b] }) }, { text: 'The last number you say is how many are left.', pic: F({ gone: b }, { lab: [a, b], ask: true }) }],
+        (story ? open(() => swLine(a, b, 0), st) : []).concat([{ text: `Start at ${a}. Circle it.`, pic: L(1) }, { text: b === 1 ? 'Jump back 1, 1 time.' : `Jump back 1, ${b} times.`, pic: L(2) },
+          { text: K.end === 'both' ? 'So write the number you land on in both blanks.' : K.end === 'end' ? 'So write the number you end on.' : 'So write the number you land on after the =.', pic: L(2) }]));
+    }
+    if (K.k === 'take-away') {
+      if (a < 1 || b < 1 || b > a || a > 20) return null;
+      const sq = K.noun === 'cubes', d = sq ? 'cube' : 'dot', c = sq ? 'cube' : 'counter', st = story ? { a: [a, K.noun], b: [b, K.verb ? K.verb.replace(/^\d+ /, '') : 'crossed out'] } : null;
+      const D = (x, ask) => () => swPic(swDots(a, x, { sq, ask }), st), FC = sq ? (x, o) => () => swPic(swDots(a, x.gone || 0, { sq, ask: o.ask })) : F;
+      if (quick) return ret(K.k, [], [{ text: `Start with ${a}. Cross out ${b}. Count the ones left.`, pic: D(b, true) }]);
+      return ret(K.k, [{ text: `Put ${red(a, c)} ${sq ? 'in a row' : TF + (a > 10 ? 's' : '')}${each}.`, pic: FC({}, { lab: [a] }) }, { text: `${K.verb ? `${up(K.verb)}. ` : ''}${sq ? `Take away ${cs(b, c)}` : `Cross out ${cs(b, c)}`}.`, pic: FC({ gone: b }, { lab: [a, b] }) }, { text: `Count the ${c}s left.`, pic: FC({ gone: b }, { lab: [a, b], ask: true }) }],
+        (story ? open(() => swDots(a, 0, {}), st) : []).concat([{ text: `Draw ${cs(a, d)}.`, pic: D(0) }, { text: `Cross out ${cs(b, d)}.`, pic: D(b) }, { text: `Count the ${d}s that are not crossed out.`, pic: D(b, true) },
+          { text: K.end === 'now' ? 'So write the number in the sentence.' : K.end === 'sent' ? `So write the ${sq ? 'number sentence' : 'subtraction'}.` : K.end === 'before' ? 'So write the number before the =.' : 'So write the number after the =.', pic: D(b, true) }]));
     }
     if (K.k === 'teen') {
-      const { u, b } = K, n = 10 + u; if (u < 1 || b < 1 || b > u || n > 19) return null;
+      const { u } = K, n = 10 + u; if (u < 1 || b < 1 || b > u || n > 19) return null;
+      const T1 = (x, o) => () => swPic(swFrames({ n, ...x }, { top: true, ten: true, ...o })), T2 = (x, o) => () => swPic(swFrames({ n, ...x }, { ten: true, ...o })), x = { gone: b }, P = g => () => swPic(swPair(u, b, g));
       if (K.pair) {
-        const make = [{ text: `Put ${cs(u, 'counter')} on a ten frame. Cross out ${b}.`, pic: fr(u, b, { lab: [u, b] }) },
-          { text: `Now make ${n}: a full ten frame and ${u}. Cross out ${b} of the ${u}.`, pic: fr(n, b, { ten: true, lab: [n, b] }) }];
-        const both = ask => () => swFrames([{ n: u, gone: b }, { n, gone: b }], { ten: true, ask });
-        const see = [{ text: `${u} − ${b} and ${n} − ${b} take away the same ${b === 1 ? 'one' : `${b} ones`}. The full ten stays.`, pic: both(false) }];
-        if (quick) return ret(K.k, [], see);
-        see.push({ text: `So count the ones left for ${u} − ${b}. For ${n} − ${b}, put the ten with those ones. Write both answers.`, pic: both(true) });
-        return ret(K.k, make, see);
+        const see = [{ text: `${u} − ${b}: cross out ${b} of the ${u} ones.`, pic: P({ x1: 1 }) }, { text: `${n} − ${b}: cross out ${b} of the ${u} ones too. The ten stays.`, pic: P({ x1: 1, x2: 1, stay: 1 }) },
+          { text: `${u} − ${b}: count the ones left.`, pic: P({ x1: 1, x2: 1, q: 1 }) }, { text: `${n} − ${b}: put the ten with those ones.`, pic: P({ x1: 1, x2: 1, stay: 1, q: 2 }) }, { text: 'So write both answers.', pic: P({ x1: 1, x2: 1, q: 2 }) }];
+        if (quick) return ret(K.k, [], [{ text: `Cross out ${b} of the ${u} ones both times. The ten stays.`, pic: P({ x1: 1, x2: 1, q: 2 }) }]);
+        return ret(K.k, [{ text: `Put ${cs(u, 'counter')} on a ten frame.`, pic: T1({}, { noTen: true, lab: [u] }) }, { text: `Cross out ${b}.`, pic: T1(x, { noTen: true, lab: [u, b] }) }, { text: 'Count the ones left.', pic: T1(x, { noTen: true, lab: [u, b], ask: true }) },
+          { text: `Put a full ten frame next to it. That makes ${n} − ${b}.`, pic: T1(x, { stay: true, lab: [n, b] }) }, { text: 'Put the ten with the ones left.', pic: T1(x, { lab: [n, b], ask: true }) }], see);
       }
-      const make = [{ text: `Make ${n}: fill one ten frame. Put ${u} more on the next one.`, pic: fr(n, 0, { ten: true, lab: [n] }) },
-        { text: `Take away ${b} from the ${u}: cross out ${cs(b, 'counter')}. The full ten frame stays the same.`, pic: fr(n, b, { ten: true, lab: [n, b] }) }];
-      const see = [{ text: K.fact != null ? `You know ${u} − ${b} = ${K.fact}. In ${n} − ${b}, the ones are ${u} − ${b} too. The ten stays.` : `Look at the ones: ${u} − ${b}. The ten stays the same.`, pic: fr(n, b, { ten: true }) }];
-      if (quick) return ret(K.k, [], see);
-      see.push({ text: u === b ? 'So only the full ten frame is left. Write the answer.' : 'So put the ten and the ones left together. Write the answer.', pic: fr(n, b, { ten: true, ask: true }) });
-      return ret(K.k, make, see);
+      const left = u === b ? 'Only the full ten is left.' : 'Count the ones left. Put them with the ten.';
+      if (quick) return ret(K.k, [], [{ text: `Look at the ones: ${u} − ${b}. The ten stays the same.`, pic: T2(x, { ask: true }) }]);
+      return ret(K.k, [{ text: `Make ${n}. Fill one ten frame. Put ${u} more on the next one.`, pic: T1({}, { lab: [n] }) }, { text: `Cross out ${cs(b, 'counter')}.`, pic: T1(x, { lab: [n, b] }) }, { text: 'The full ten frame stays.', pic: T1(x, { lab: [n, b], stay: true }) }, { text: left, pic: T1(x, { lab: [n, b], ask: true }) }],
+        (K.fact != null ? [{ text: `You know ${u} − ${b} = ${K.fact}.`, pic: () => swPic(swFrames({ n, ...x }, { ten: true, noTen: true })) }, { text: `The ones in ${n} − ${b} are ${u} − ${b} too.`, pic: T2(x) }] : [{ text: `Look at the ones: ${u} − ${b}. Cross out ${b}.`, pic: T2(x) }])
+          .concat([{ text: 'The ten stays the same.', pic: T2(x, { stay: true }) }, { text: K.fact != null ? 'Put the ten with the ones left.' : left, pic: T2(x, { ask: true }) }, { text: 'So write the number after the =.', pic: T2(x, { ask: true }) }]));
     }
     if (K.k === 'part') {
-      const { a, b } = K; if (a < 2 || b < 1 || b >= a || a > 20) return null;
-      const make = K.noun ? [{ text: `Put ${cs(a, 'red counter')}: one for each of the ${K.noun}. That is the whole.`, pic: fr(a, 0, { lab: [a] }) },
-        { text: `${b} have ${K.has}. Make ${cs(b, 'counter')} blue for them.`, pic: frP(a, b, { lab: [a, b] }) }]
-        : [{ text: `Put ${cs(a, 'red counter')}. That is the whole.`, pic: fr(a, 0, { lab: [a] }) },
-          { text: `One part is ${b}. Make ${cs(b, 'counter')} blue.`, pic: frP(a, b, { lab: [a, b] }) }];
-      const see = [{ text: K.noun ? `The whole is ${a}. ${b} have ${K.has}. Draw ${cs(a, 'dot')}. Ring ${b} of them.` : `The whole is ${a}. One part is ${b}. Draw ${cs(a, 'dot')}. Ring ${b} of them.`, pic: () => swDots(a, b, { part: true }) }];
-      if (quick) return ret(K.k, [], see);
-      see.push({ text: K.noun ? `So count the red dots: they do not have ${K.has}. Write the number after the =.` : 'So count the red dots: that is the other part. Write it after the =.', pic: () => swDots(a, b, { part: true, ask: true }) });
-      return ret(K.k, make, see);
+      if (a < 2 || b < 1 || b >= a || a > 20) return null;
+      const st = K.noun ? { a: [a, K.noun], b: [b, `have ${K.has}`] } : { a: [a, 'whole'], b: [b, 'part'], ask: 'part' }, D = (x, ask) => () => swPic(swDots(a, x, { part: true, ask }), st);
+      if (quick) return ret(K.k, [], [{ text: `The whole is ${a}. Ring ${b}. Count the ones with no ring.`, pic: D(b, true) }]);
+      return ret(K.k, [{ text: `Put ${red(a, 'counter')}${each || '. That is the whole'}.`, pic: F({}, { lab: [a] }) }, { text: K.noun ? `${b} have ${K.has}. Make ${cs(b, 'counter')} blue.` : `One part is ${b}. Make ${cs(b, 'counter')} blue.`, pic: F({ part: b }, { lab: [a, b] }) }, { text: 'Count the red counters.', pic: F({ part: b }, { lab: [a, b], ask: true }) }],
+        (K.noun ? open(() => swDots(a, 0, {}), st) : []).concat([{ text: `The whole is ${a}. Draw ${cs(a, 'dot')}.`, pic: D(0) }, { text: K.noun ? `${b} have ${K.has}. Ring ${cs(b, 'dot')}.` : `One part is ${b}. Ring ${cs(b, 'dot')}.`, pic: D(b) },
+          { text: K.noun ? `Count the dots with no ring. They do not have ${K.has}.` : 'Count the dots with no ring. That is the other part.', pic: D(b, true) }, { text: 'So write the number after the =.', pic: D(b, true) }]));
     }
     if (K.k === 'difference') {
-      const big = Math.max(K.a, K.b), small = Math.min(K.a, K.b); if (small < 1 || big === small || big > 12 || K.a < K.b) return null;
-      const w = 'cube';
-      const make = [{ text: K.big ? `Make a row of ${cs(big, 'red cube')} for ${K.big}. Make a row of ${cs(small, 'blue cube')} for ${K.small} under it.` : `Make a row of ${cs(big, `red ${w}`)}. Make a row of ${cs(small, `blue ${w}`)} under it.`, pic: () => swRows(big, small) },
-        { text: `Line them up from the left. Match each blue ${w} with a red ${w}.`, pic: () => swRows(big, small, { match: true }) }];
-      const see = [{ text: `Draw the 2 rows and match them. The red ones with no match show the difference.`, pic: () => swRows(big, small, { match: true, ring: true }) }];
-      if (quick) return ret(K.k, [], [{ text: `Line up ${big} cubes and ${small} cubes. Count the cubes with no match.`, pic: () => swRows(big, small, { match: true, ring: true, ask: true }) }]);
-      see.push({ text: K.big ? `So count the red ones with no match: that is how many more ${K.big} has. Write it in both blanks.` : `So count the red ones with no match. Write the difference${K.two ? ' in both blanks' : ''}.`, pic: () => swRows(big, small, { match: true, ring: true, ask: true }) });
-      return ret(K.k, make, see);
+      const big = Math.max(a, b), small = Math.min(a, b); if (small < 1 || big === small || big > 12 || a < b) return null;
+      const o = K.big ? { names: [K.big, K.small], flip: true } : {}, M = x => () => swPic(swRows(big, small, { ...o, ...x })), S = x => () => swPic(swRows(big, small, { ...o, ...x }));
+      if (quick) return ret(K.k, [], [{ text: `Line up ${big} cubes and ${small} cubes. Count the cubes with no match.`, pic: S({ match: true, ring: true, ask: true }) }]);
+      const nm = K.big ? ` for ${K.big}` : K.thing ? ` for the ${K.thing}` : '', nk = K.big ? ` for ${K.small}` : ' under it', all = { match: true, ring: true, ask: true };
+      const R = ring => () => { const p = swRows(big, small, o), Y = [104, 22]; return swPic({ ...p, s: [[K.big, big, RED, Y[0]], [K.small, small, BLUE, Y[1]]].map(([n, v, c, y]) => txt(10, y + 20, n, { size: 21, anchor: 'start' }) + box(82 + Math.max(K.big.length, K.small.length) * 13 + 16 - 38, y + 19, v, c) + (ring ? `<ellipse cx="${82 + Math.max(K.big.length, K.small.length) * 13 + 16 - 38}" cy="${y + 19}" rx="34" ry="30" fill="none" stroke="${GOLD}" stroke-width="4"/>` : '')).join('') }); };
+      return ret(K.k, [{ text: `Make a row of ${red(big, 'cube')}${nm}.`, pic: M({ hide: true }) }, { text: `Make a row of ${cs(small, 'blue cube')}${nk}.`, pic: M({}) }, { text: 'Match them 1 to 1.', pic: M({ match: true }) }, { text: 'Count the red cubes with no match.', pic: M(all) }],
+        (K.big ? [{ text: 'Read it two times. Teacher reads, class says it back.', pic: R(0) }, { text: `Circle ${small} and ${big}.`, pic: R(1) }] : []).concat([{ text: K.big ? 'Draw the 2 rows.' : `Draw a row of ${big}. Draw a row of ${small} under it.`, pic: S({}) }, { text: 'Match them 1 to 1.', pic: S({ match: true }) }, { text: 'Count the ones with no match.', pic: S(all) },
+          { text: K.two ? 'So write the number in both blanks.' : K.thing ? 'So write the number after the =.' : 'So write the number in the sentence.', pic: S(all) }]));
     }
     return null;
   } });
