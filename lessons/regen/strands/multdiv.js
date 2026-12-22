@@ -2539,7 +2539,7 @@
         : tens ? 'Moving the digits the wrong way, or the wrong number of places.' : 'Not checking that both sides are equal.');
       var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
       return {
-        prompt: lead || 'Complete.', frame: (P.know ? 'I know: ' : '') + rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
+        prompt: lead || 'Complete.', frame: (P.know ? 'I know: ' : '') + rows.join('\n'), picture: '', ans: ans, join: ', ', leak: ans.length > 1 ? 'joined' : '', // one box: whole numbers are compared (3 is not on the page because 33 is)
         steps: steps.slice(0, 6), mistake: mistake, meta: { max: max, lines: rows.length }
       };
     }
