@@ -408,6 +408,15 @@ def units(P):
     return {u for p in [P.get("pair") or []] + list(P.get("pairs") or []) for u in p}
 
 
+# Kindergarten to Grade 3 multiplication and division: the next two grades' work fills the Enrichment levels before any
+# Grade 6 level (audit, Dec 22: a Grade 2 "Double 6" went to 3,618 ÷ 18)
+UP_MULTDIV = {
+    "G2": [("multdiv_fact", {"grade": "G3", "op": "÷", "table": 4, "tier": 2}, "Times-table facts (Grade 3)"), ("multdiv_missing", {"grade": "G3", "table": 3, "tier": 2}, "Missing number (Grade 3)"),
+           ("multdiv_remainder", {"grade": "G3", "tier": 0}, "Division with remainders (Grade 3)"), ("multdiv_area", {"grade": "G3", "tier": 0}, "Area model (Grade 3)")],
+    "G3": [("multdiv_remainder", {"grade": "G4", "tier": 2}, "Division with remainders (Grade 4)"), ("multdiv_column", {"grade": "G4", "tier": 2}, "Column multiplication (Grade 4)"),
+           ("multdiv_divide", {"grade": "G4", "tier": 2}, "Short division (Grade 4)")],
+}
+UP_MULTDIV.update({"PK": UP_MULTDIV["G2"], "K": UP_MULTDIV["G2"], "G1": UP_MULTDIV["G2"]})
 FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, params, label)
     "cpv": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("sequence", {"grade": "PK", "step": 1, "tier": 0}, "Say the next number"),
             ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
@@ -555,6 +564,8 @@ def ladders(data, grades):
                    for q in [q for q in later[(a, b)] if not units(P) or units(P) & units(q)][:4]]
             prev = [dict(type=a, params=dict(q), kind="pre", grade=b, std="", label="Prerequisite: {label} (" + GNAME[b] + ")")
                     for a, b in sorted({PREV[u] for u in units(P) if u in PREV}) for q in later[(a, b)][:3]]
+            if fam == "multdiv" and g in UP_MULTDIV:  # the next grades' own levels first
+                nxt = [dict(type=a, params=dict(b), kind="enr", grade=b["grade"], label="Enrichment: " + c, std="") for a, b, c in UP_MULTDIV[g]] + nxt
             rt, rp, rl = reason_for(t, P)
             req.append(dict(type=t, params=P, grade=g, pre=own + prev + chain, fallback=fb, enr=ahead, next=nxt + next_levels(fam, g), g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)
