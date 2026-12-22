@@ -237,7 +237,7 @@
   const span = (k, t) => `<span class="dm-${KC[k]}">${TK.util.esc(t)}</span>`;
   const and = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
   if (!document.getElementById('tk-css-sorter')) { const e = document.createElement('style'); e.id = 'tk-css-sorter';
-    const MINE = ['cube', 'datatable', 'tally', 'barchart', 'ruler', 'unitmeasure', 'convert', 'scale', 'jug', 'pour', 'pourfill', 'clock', 'timeline', 'timer', 'shapes2d', 'shapes3d', 'symmetry', 'tangram', 'turns', 'angle', 'patternblocks', 'paperfold', 'walkedge', 'gridmap', 'position', 'topview'];
+    const MINE = ['cube', 'coins', 'datatable', 'tally', 'barchart', 'ruler', 'unitmeasure', 'convert', 'scale', 'jug', 'pour', 'pourfill', 'clock', 'timeline', 'timer', 'shapes2d', 'shapes3d', 'symmetry', 'tangram', 'turns', 'angle', 'patternblocks', 'paperfold', 'walkedge', 'gridmap', 'position', 'topview'];
     // long marked words wrap instead of running under the buttons
     e.textContent = `.wyt:is(${['sorter', 'matchline', 'sortcircles'].concat(MINE).map(k => `[data-tool="${k}"]`).join()}) .wy-dm :is(.dm-y, .dm-o, .dm-g, .dm-p, .dm-a) { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }` +
       // a narrow panel: the step's words take the full width, the buttons go in the row under them (as on the last step)
