@@ -3991,21 +3991,42 @@
   }
   // the answer box of the problem line: the slide's own joined digit box (its digits empty until the step that fills it),
   // never a "□" glyph; a problem with no box of its own gets one like it (one cell per digit of the answer)
+  // a sum in words of the page: 9 + 1 + 5, 4 × 3, 24 ÷ 6 (× and ÷ first); a number that is part of a longer sum or a fraction never starts one
+  const SUM_N = '\\d[\\d,]*(?:\\.\\d+)?', SUM_X = SUM_N + '(?:\\s*[+−×÷-]\\s*' + SUM_N + ')*', SUM_AT = '(?<![\\d,.:□]|[⁄/+−×÷=-]\\s*)(?<!(?<!=\\s*)□\\s*)', SUM_END = '(?![\\d,.:]*\\d|\\s*[⁄/+−×÷=□%-])';
+  function sumVal(e) {
+    const q = e.replace(/,(?=\d{3})/g, '').split(/\s*([+−×÷-])\s*/); let sum = 0, cur = +q[0], neg = 1;
+    for (let k = 1; k < q.length; k += 2) { const o = q[k], v = +q[k + 1]; if (o === '×') cur *= v; else if (o === '÷') cur /= v; else { sum += neg * cur; neg = o === '+' ? 1 : -1; cur = v; } }
+    return sum + neg * cur;
+  }
   // "Write <, > or =": the sign that is true between the two sides of box i ('' when a side can't be worked out)
   function signAt(prompt, i) {
     const P = String(prompt || ''); if (!/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return '';
     const at = [...P.matchAll(/□/g)][i]; if (!at) return '';
-    const N = '\\d[\\d,]*(?:\\.\\d+)?', X = N + '(?:\\s*[+−×÷-]\\s*' + N + ')*';
-    const L = new RegExp('(?:^|[^\\d⁄/.+−×÷-])\\s*(' + X + ')\\s*$').exec(P.slice(0, at.index)), R = new RegExp('^\\s*(' + X + ')(?!\\s*[\\d⁄/+−×÷□%-])').exec(P.slice(at.index + 1)) || new RegExp('^\\s*(' + X + ')(?=\\s+\\d)').exec(P.slice(at.index + 1));
-    const val = e => { const q = e.replace(/(\d),(?=\d{3})/g, '$1').split(/\s*([+−×÷-])\s*/); let sum = 0, cur = +q[0], neg = 1;
-      for (let k = 1; k < q.length; k += 2) { const o = q[k], v = +q[k + 1]; if (o === '×') cur *= v; else if (o === '÷') cur /= v; else { sum += neg * cur; neg = o === '+' ? 1 : -1; cur = v; } } return sum + neg * cur; };
-    if (!L || !R) return ''; const a = val(L[1]), c = val(R[1]);
+    const L = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*$').exec(P.slice(0, at.index)), R = new RegExp('^\\s*(' + SUM_X + ')' + SUM_END + '(?!\\s*[a-zA-Z])').exec(P.slice(at.index + 1));
+    if (!L || !R) return ''; const a = sumVal(L[1]), c = sumVal(R[1]);
     return !isFinite(a) || !isFinite(c) ? '' : Math.abs(a - c) < 1e-9 ? '=' : a < c ? '<' : '>';
   }
+  // box i in a plain number sentence: 8 × 7 = □, □ × 7 = 56, 8 × □ = 56 (whole numbers only; '' for anything else)
+  function sumAt(prompt, i) {
+    const P = String(prompt || ''), at = [...P.matchAll(/□/g)][i]; if (!at || /[<>]|true|false|estimat|round|nearest|remainder|\br\b|\b[a-d]\)/i.test(P)) return '';
+    const n = z => +z.replace(/,/g, ''), ok = v => Number.isInteger(v) && v >= 0 ? String(v) : '', OP = '\\s*([+−×÷-])\\s*', N = '(\\d[\\d,]*)';
+    const L = P.slice(0, at.index), R = P.slice(at.index + 1); let m, q;
+    if ((m = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*=\\s*$').exec(L)) && /[+−×÷-]/.test(m[1])) return /^(?:\d|\s*[⁄/.+−×÷=□%-]|\s*\d[\d,]*(?!\s*[+−×÷-]|[\d,]))/.test(R) ? '' : ok(sumVal(m[1]));
+    if (!/[\d⁄/.+−×÷=-]\s*$/.test(L) && (m = new RegExp('^\\s*=\\s*(' + SUM_X + ')' + SUM_END).exec(R)) && /[+−×÷-]/.test(m[1])) return ok(sumVal(m[1]));                                    // □ = 4 − 1
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*' + N + OP + '$').exec(L)) && !/^(?:\d|\s*[⁄/.+−×÷=%-]|\s*□(?!\s*=))/.test(R)) { const z = n(m[1]), x = n(m[2]), o = m[3]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }   // 4 = 1 + □
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*$').exec(L)) && (q = new RegExp('^' + OP + N + SUM_END).exec(R))) { const z = n(m[1]), y = n(q[2]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }   // 4 = □ + 1
+    if ((q = new RegExp('^\\s*=\\s*' + N + SUM_END).exec(R)) && (m = new RegExp(SUM_AT + N + OP + '$').exec(L))) { const x = n(m[1]), z = n(q[1]), o = m[2]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }
+    if ((q = new RegExp('^' + OP + N + '\\s*=\\s*' + N + SUM_END).exec(R)) && !/(?:\d|[⁄/.+−×÷=□-])\s*$/.test(L)) { const y = n(q[2]), z = n(q[3]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }
+    return '';
+  }
   function ansVal(data, i) {
+    const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
+    const v = keyVal(data, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
+  }
+  function keyVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
-    const sg = signAt(data.src.prompt, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
     if (m.kind === 'round' && !(b && b.an)) {           // rounding: each number's answer; "between □ and □" are its two ends
       if (m.items.length > 1) return m.items[i] ? m.items[i].ansS : '';
       const x = m.items[0], P = String(data.src.prompt || ''), at = [...P.matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
@@ -4229,7 +4250,13 @@
     // a table with two or more "?" for different answers (10 × 6 = ?, 10 × 9 = ?): one answer never fills them all
     try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null, many = new Set((st.boxes || []).map(b => b.el.dataset.v).filter(Boolean)).size > 1;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
-        if (many && [...t.closest('svg').querySelectorAll('text')].filter(z => z.dataset.psQ != null || z.textContent.trim() === '?').length > 1) return;
+        if (many) { const Q = [...t.closest('svg').querySelectorAll('text')].filter(z => z.dataset.psQ != null || z.textContent.trim() === '?'), z = Q.indexOf(t);
+          if (Q.length > 1) {   // as many "?" as boxes: each shows its own answer on the last step; else they stay "?"
+            if (z < 0 || Q.length !== st.boxes.length) return;
+            if (t.dataset.psQ == null) t.dataset.psQ = t.getAttribute('fill') || '';
+            if (k === M - 1) { t.textContent = st.boxes[z].el.dataset.v; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
+            else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); }
+            return; } }
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
         if (qa && k === M - 1) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
@@ -4707,7 +4734,7 @@
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], _boxes: async q => { const it = S.byQ[q], d = await resolve(it), P = String(d.src.prompt || ''); return { P, keyed: (it.boxes || []).map(b => b && b.an || ''), v: [...P.matchAll(/□/g)].map((_, i) => ansVal(d, i)) }; }, colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */

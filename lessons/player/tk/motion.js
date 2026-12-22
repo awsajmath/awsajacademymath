@@ -176,6 +176,8 @@
         const mover = n.moved && n.tag !== 'text', delay = mover ? 350 + GAP * order.get(n) : 0, st = n.e.style, box = { transformBox: 'fill-box', transformOrigin: 'center' };
         void st; const f = go(n.e, [Object.assign({ transform: `translate(${dx.toFixed(2)}px,${dy.toFixed(2)}px) scale(${s.toFixed(4)})` }, box), Object.assign({ transform: 'translate(0,0) scale(1)' }, box)], { duration: mover ? 750 : 350, delay });
         done(f); if (mover) { note('move'); t = Math.max(t, f); } });
+      // the plates are see-through while the counters are dealt, so no counter goes behind one
+      if (deal && t) homes.forEach(h => go(h.h.e, [{ fill: 'none' }, { fill: 'none' }], { duration: t }));
       if (t) t += 150;
       now.forEach(n => { if (!n.repaint) return; const p = n.was; done(go(n.e, [{ fill: p.fill || 'none', stroke: p.stroke || 'none' }, { fill: n.fill || 'none', stroke: n.stroke || 'none' }], { duration: 400, delay: t })); note('color'); });
 
