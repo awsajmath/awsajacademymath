@@ -232,7 +232,7 @@
   // the box beside the model: q the problem's line (its "?" filled at the end), L the lines; n lines on show
   const pan = (q, L, n, done) => ({ q, L, n, done: done || '' });
 
-  function demo(ctx, P) { let d = demo0(ctx, P); if (!d && ctx.start) { try { d = more(ctx, P); } catch (e) { d = null; if (window.__dbg) console.log(e.stack); } }
+  function demo(ctx, P) { let d = demo0(ctx, P); if (!d && ctx.start) { try { d = more(ctx, P); } catch (e) { d = null; } }
     const c = d && d.kind === 'whole' && claimed(P.text); if (c && d.ans.length === 1) { const l = d.steps[d.steps.length - 1], y = near(c.r, d.ans[0]); l.say = l.say.replace('<span class="dm-why', ` The sentence is ${SP('a', y ? 'true' : 'false')}.<span class="dm-why`); }
     return d; }
   // "900,000 + 4,000 + 6 = 904,600. Circle True or False.": three or more parts and the total the problem says

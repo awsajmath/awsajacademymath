@@ -237,7 +237,7 @@
     const Q = Math.floor(Number(D) / d), REM = Number(D) % d, rs = String(REM);
     m.left = Math.max(ld, 1) + 0;
     m.ncol = n + (o.manual ? 3 : REM ? 1 + rs.length : 0);
-    m.pv = []; for (let c = 0; c < m.ncol; c++) m.pv.push(c < n ? n - 1 - c : null);
+    m.pv = []; for (let c = 0; c < m.ncol; c++) m.pv.push(c < n ? (o.pt || n) - 1 - c : null);
     m.row('head');
     const rQ = m.row('big', { ed: [0, o.manual ? n + 2 : n - 1], dir: 'R', g: [0, n - 1], q: true }), rD = m.row('big', { g: [0, n - 1] });
     m.bracket = { r: rD, c1: n };
@@ -254,11 +254,12 @@
     if (short) {
       m.rows[rD].pe = [1, n - 1]; m.short = true;
       m.step('Write ' + fmt(D) + ' under the bar and ' + d + ' outside. Divide one digit at a time, from the left.');
+      if (o.pt) { const k = m.step('Put the decimal point on top, straight above.', { hr: rQ }); m.dots.push({ r: rD, c: o.pt - 1, s: 0 }, { r: rQ, c: o.pt - 1, s: k }); }
       let rem = 0, started = false;
       for (let i = 0; i < n; i++) {
         const cur = rem * 10 + +D[i], q = Math.floor(cur / d), r = cur % d, more = i < n - 1;
         let cap, k;
-        if (q === 0 && !started && more) {
+        if (q === 0 && !started && more && !(o.pt && i >= o.pt - 1)) {
           cap = cur + ' ' + DIV + ' ' + d + ': ' + d + ' does not go into ' + cur + '. Write the small ' + cur + ' in front of the ' + D[i + 1] + '.';
           k = m.step(cap, { hc: [i, i + 1] });
         } else {
@@ -319,8 +320,12 @@
   function build(st) {
     const op = normOp(st.op), whole = op === 'x' ? 'multiplication' : op === '÷' ? 'division' : null;
     const dx = op === 'x' && /\.\d/.test(String(st.a)) && !/\./.test(String(st.b)) ? parseDec(st.a) : null;      // 2.83 × 3: the digits are multiplied, then the point goes in
-    const A = dx ? { int: dx.int + dx.frac, frac: '' } : parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry };
+    const dq = op === '÷' && /\.\d/.test(String(st.a)) && !/\./.test(String(st.b)) ? parseDec(st.a) : null;      // 8.46 ÷ 2: each place in turn, the point straight up
+    let DD = ''; if (dq) { const d = Number(parseDec(st.b, whole).int); DD = dq.int + dq.frac; while (d && Number(DD) % d && DD.length - dq.int.length < 3) DD += '0'; if (!d || d > 9 || Number(DD) % d) throw uerr('For ' + DIV + ' with a decimal, use a one-digit number that leaves no remainder.'); }
+    const A = dq ? { int: DD, frac: '' } : dx ? { int: dx.int + dx.frac, frac: '' } : parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry }; if (dq) { o.pt = dq.int.length; o.layout = 'short'; }
     const m = op === '+' ? bAdd(A, B, o) : op === '-' ? bSub(A, B, o) : op === 'x' ? bMul(A, B, o) : bDiv(A, B, o);
+    if (dq) { const F = DD.length - dq.int.length, P = m.answer.replace(/,/g, '').padStart(F + 1, '0'), end = m.steps.pop(); m.answer = commas(P.slice(0, -F)) + '.' + P.slice(-F); m.dec = F; m.DD = DD; A.int = dq.int; A.frac = dq.frac;
+      m.step('Answer: ' + show(A) + ' ' + DIV + ' ' + show(B) + ' = ' + m.answer + '.', { hr: end.hr }); }
     if (dx) { const F = dx.frac.length, P = m.answer.replace(/,/g, '').padStart(F + 1, '0'), c = m.ncol - 1 - F, rP = m.items.filter(it => it.k === 'ans').pop().r, end = m.steps.pop();
       const k = m.step('Put the decimal point in the answer, under the decimal point above.', { hr: rP });
       m.dots.push({ r: 1, c, s: 0 }, { r: rP, c, s: k }); m.answer = commas(P.slice(0, -F)) + '.' + P.slice(-F); m.dec = F; A.int = dx.int; A.frac = dx.frac;

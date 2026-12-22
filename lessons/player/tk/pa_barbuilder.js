@@ -879,7 +879,7 @@
     return r;
   }
   function demo(ctx, P) {
-    const d = demo0(ctx, P); if (d || !ctx.start) return d; let r = null; try { r = lastModel(JSON.parse(ctx.start), P); } catch (e) { if (window.__dbg) console.log(e.stack); r = null; }
+    const d = demo0(ctx, P); if (d || !ctx.start) return d; let r = null; try { r = lastModel(JSON.parse(ctx.start), P); } catch (e) { r = null; }
     if (!r || r.steps.length < 2 || r.steps.length > 6 || r.steps.some(s => /NaN|undefined/.test(s.say))) return null;
     return { steps: frameSteps(r.steps), eq: done => (ctx.mode === 'try' && !(ctx.s || {}).all && !((ctx.s || {}).tr || {}).done ? storyEq(ctx) : r.eq(done || ctx.mode === 'try')) };
   }

@@ -477,7 +477,7 @@
     return null;
   }
   function demo(ctx, P) {
-    if (!ctx.start) return null; let Z = null, r = null; const go = f => { try { return Z && f(Z); } catch (e) { if (window.__dbg) console.log(e.stack); return null; } }; try { Z = readP(); } catch (e) { Z = null; }
+    if (!ctx.start) return null; let Z = null, r = null; const go = f => { try { return Z && f(Z); } catch (e) { return null; } }; try { Z = readP(); } catch (e) { Z = null; }
     r = go(calcPlan); if (!r) { const d = demo0(ctx, P); if (d) return d; r = go(listPlan); }
     if (!r || r.st.length < 3 || r.st.length > 6 || r.st.some(x => /NaN|undefined/.test(x.say))) return null; try { ctx._P = P; } catch (e) { /* tests */ }
     return { look: 'L', steps: frameSteps(r.st), eq: done => { const s = ctx.s || {}; if (ctx.mode !== 'try') return r.eq(done); return TK.EQ.g(show(s.a)) + TK.EQ.a(right(s), !!s.all || !!(s.tr || {}).done) + TK.EQ.g(show(s.b)); } };
