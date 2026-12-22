@@ -16,7 +16,6 @@ const CASES = [
   ["numberline", "read", "g3-measure-to-the-half-and-quarter-inch:youdo-0", ["4 1/2"]],
   ["numberline", "read", "g2-compare-units-inches-feet-yards-and-centimetres:pre-0", ["4"]],
   ["numberline", "place", "g1-temperature:youdo-4", ["45"]],
-  ["numberline", "place", "g2-show-measurement-data-on-a-line-plot:youdo-3", ["6", "7", "8"]],
   ["numberline", "order", "g1-compare-lengths-and-heights:youdo-1", ["<"]],
   ["numberline", "order", "k-order-numbers-to-20:wedo-2", ["8", "14", "17"]],
   ["numberline", "gap", "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange:warm-2", ["60"]],

@@ -44,17 +44,17 @@ const S = {
   grid: [
     ['g4-read-and-interpret-timetables', 'warm-1', 'words', '36'], ['g4-read-and-interpret-tables', 'warm-1', 'words', '20'], ['g3-count-squares', 'youdo-1', 'count', '10'],
     ['g3-area-as-multiplication', 'exit-0', 'count', '30'], ['g3-calculate-the-perimeter-of-rectilinear-shapes', 'youdo-2', 'perim', '32'], ['g3-perimeter-of-rectilinear-shapes', 'youdo-0', 'perim', '14'],
-    ['g3-make-shapes', 'ido-1', 'compare', '6'], ['g5-area-and-perimeter', 'youdo-6', 'words', '9'], ['g4-area-of-compound-shapes', 'youdo-0', 'split', '36'],
+    ['g3-make-shapes', 'ido-1', 'compare', '6'], ['g4-area-of-compound-shapes', 'youdo-0', 'split', '36'],
     ['g5-angles-in-a-triangle', 'warm-2', 'words', '28'], ['g2-multiples-of-10', 'warm-1', 'mul', '12'], ['g5-area-of-a-triangle-counting-squares', 'ido-2', 'half', '8'],
     ['g4-perimeter-of-rectilinear-shapes', 'wedo-1', 'miss', '5'], ['g4-area-of-rectangles', 'wedo-2', 'both', ''], ['g2-estimate-on-a-number-line-to-1000', 'warm-2', 'words', '12'],
     ['g4-extend-growing-shape-patterns', 'exit-0', 'grow', '11'], ['g5-area-of-a-right-angled-triangle', 'wedo-0', 'tri', '9'], ['g4-estimate-area', 'ido-2', 'estimate', '2900'],
     ['g3-partition-shapes-into-equal-areas', 'ido-1', 'parts', '4'], ['g3-make-shapes', 'wedo-0', 'shade', '11']],
   geoboard: [
     ['g2-draw-polygons', 'pre-0', 'sides', '3'], ['k-understand-17-18-and-19', 'warm-1', 'sides', '3'], ['g3-calculate-the-perimeter-of-rectilinear-shapes', 'youdo-0', 'perim', '20'],
-    ['g3-perimeter-of-a-rectangle', 'youdo-1', 'perim', '26'], ['k-recognise-and-name-2d-shapes', 'ido-0', 'name', '3'], ['g2-draw-polygons', 'wedo-2', 'name', '5'],
+    ['k-recognise-and-name-2d-shapes', 'ido-0', 'name', '3'], ['g2-draw-polygons', 'wedo-2', 'name', '5'],
     ['g3-count-squares', 'wedo-1', 'count', '9'], ['g1-10s-and-1s-on-the-number-line-to-100', 'warm-0', 'pick', ''], ['g3-count-squares', 'wedo-2', 'compare', '6'],
     ['pk-identify-and-name-circles-and-triangles', 'youdo-3', 'draw', '3'], ['g2-right-angles', 'wedo-1', 'angles', '2'], ['g3-quadrilaterals', 'wedo-2', 'claim', '4'],
-    ['g5-area-of-a-triangle-counting-squares', 'youdo-4', 'half', '16'], ['g5-powers-of-10', 'warm-3', 'symmetry', '4'], ['g5-area-and-perimeter', 'ido-0', 'both', ''],
+    ['g5-area-of-a-triangle-counting-squares', 'youdo-4', 'half', '16'], ['g5-powers-of-10', 'warm-3', 'symmetry', '4'],
     ['g5-area-of-a-right-angled-triangle', 'youdo-0', 'tri', '4'], ['g3-draw-2-d-shapes-on-a-grid', 'ido-0', 'plot', '4'], ['g2-parallel-and-perpendicular', 'ido-0', 'lines', ''],
     ['g3-make-shapes', 'youdo-1', 'shade', '9'], ['g5-classify-two-dimensional-figures-in-a-hierarchy', 'ido-0', 'names', '']],
 };

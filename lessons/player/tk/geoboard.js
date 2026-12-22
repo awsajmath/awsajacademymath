@@ -318,9 +318,9 @@
   const SHW = ['triangle', 'square', 'rectangle', 'rhombus', 'parallelogram', 'trapezoid', 'trapezium', 'kite', 'quadrilateral', 'pentagon', 'hexagon', 'heptagon', 'octagon', 'circle', 'oval', 'isosceles', 'scalene', 'equilateral'];
   const SHRE = new RegExp(`\\b(${SHW.join('|')})(?:es|s)?\\b|\\bright[- ]angled\\b|\\bright triangle\\b`, 'gi');
   const wordsOf = t => [...String(t).matchAll(SHRE)].map(m => { const w = m[0].toLowerCase(); return /right/.test(w) ? 'right' : (m[1] || w).toLowerCase().replace('trapezium', 'trapezoid'); });
-  const UNITW = { cm: 'cm', mm: 'mm', m: 'm', km: 'km', ft: 'ft', yd: 'yd', unit: 'units', units: 'units' };
+  const UNITW = { cm: 'cm', mm: 'mm', m: 'm', km: 'km', ft: 'ft', yd: 'yd', feet: 'feet', in: 'in', inches: 'inches', unit: 'units', units: 'units' };
   function unitOf(text, at) {
-    const re = /(?:^|[^\w.])\d+(?:\.\d+)?\s*(cm|mm|km|m|ft|yd|units?)\b/i;
+    const re = /(?:^|[^\w.])\d+(?:\.\d+)?\s*(cm|mm|km|m|ft|yd|feet|inches|units?)(?![a-z])/i;      // also run together: '8 m3 m'
     const m = String(at || '').match(re) || String(text || '').match(re);
     return m ? UNITW[m[1].toLowerCase()] : null;
   }
@@ -461,7 +461,7 @@
     const out = { kind: R.kind, R, steps: [], eq: () => '', tr: null, n: R.n };
     const D0band = c => ({ n: R.n, bands: [{ pts: R.p, c }], aria: `A band with ${R.p.length} sides on a geoboard` });
     if (R.kind === 'perim') {
-      const L = R.L, k = L.length, u = R.unit, u1 = u === 'units' ? 'unit' : u, colS = i => i % 2 ? 'g' : 'o', CL = i => (i % 2 ? Gg : Oo)(String(L[i]));
+      const L = R.L, k = L.length, u = R.unit, u1 = ({ units: 'unit', feet: 'foot', inches: 'inch' }[u] || u), colS = i => i % 2 ? 'g' : 'o', CL = i => (i % 2 ? Gg : Oo)(String(L[i]));
       const D0 = D0band(BAND.red[0]);
       const sumOf = upto => { const a = []; L.forEach((x, i) => { if (i) a.push([' + ', i < upto ? '' : 'm']); a.push(i < upto ? [String(x), colS(i)] : ['?', 'm']); }); return a; };
       const ex = L.join(' + ');

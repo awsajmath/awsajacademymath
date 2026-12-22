@@ -320,7 +320,7 @@
     if (a.length && a.every(x => near(x, D.W))) return 'whole';
     if (!inV) return false;
     if (/\bways?\b|\bpairs?\b|\bsplit\b|\bbreak\b|\bpartition\b|\binto (?:2|3|two|three) (?:parts|groups)|\bbonds?\b|\bparts of\b|models? that show/i.test(t) && new RegExp(`(?<![\\d.,])${F1(D.W)}(?![\\d]|[.,]\\d)`).test(t)) return 'split';
-    if (/\bin all\b|altogether|\bin total\b|number sentence|write the sentence|there are\b|I see\b|full ten|first number|make a whole|\badd\b/i.test(t) && !/true or false|how many more|difference|\bleft\b|away/i.test(t)) return 'say';
+    if (/\bin all\b|altogether|\bin total\b|number sentence|\d+ = \d+ \+ \d+\. is \w+ right|write the sentence|there are\b|I see\b|full ten|first number|make a whole|\badd\b/i.test(t) && !/true or false|how many more|difference|\bleft\b|away/i.test(t)) return 'say';
     // "What do you see?" "Count the legs.": two groups to put together (counters to 20)
     if (D.ctr && /\bcount\b|do you see|\bparts?\b|each child|colou?r/i.test(t) && !/true or false|\bleft\b|away|how many more|difference|[-−<>]/i.test(t) && (!a.length || a.some(x => near(x, D.W)))) return 'say';
     return false;

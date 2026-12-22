@@ -726,6 +726,9 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn { font-size: calc(32px * var(--z, 1) * var(--eqs, 1)); gap: 8px; flex-wrap: nowrap; white-space: nowrap; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn > * { flex: none; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mode button { padding: 6px 12px; }
+/* with the sister tool's button (Counters / Blocks) in the row too: the equation has the first row, the buttons the second */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-swap) { flex-wrap: wrap; row-gap: 4px; justify-content: center; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-swap) .wy-eqn { flex-basis: 100%; }
 /* the step dots give way first: Next step is never cut off at the side */
 .wy-dm .dm-dots { flex: 0 1 auto; min-width: 0; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .wy-dm .dm-next { flex: none; }
