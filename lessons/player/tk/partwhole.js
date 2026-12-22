@@ -163,6 +163,8 @@
     const G = recGives() || pageGives(), shown = v => G.some(g => near(g, num(v))); if (!raw.some(shown)) return cfg;
     // more than one number to hide: only when the problem asks to complete or split (not an "Add facts" box whose set-up
     // is another sum)
+    // "Count the ducks in each place. Circle how many in all.": the parts are in the picture, the whole is the answer
+    { let q = ''; try { q = TK.textOf(TK.probEl()); } catch (e) { q = ''; } if (/how many in all|circle the whole|how many altogether/i.test(q) && !/each part is|the whole is \d/i.test(q)) return Object.assign({}, cfg, { whole: '?' }); }
     if (raw.filter(v => !shown(v)).length > 1) { let t = ''; try { t = TK.textOf(TK.probEl()); } catch (e) { t = ''; } if (!SPLIT_W.test(t)) return cfg; }
     return hideIn(cfg, v => !shown(v));
   }
