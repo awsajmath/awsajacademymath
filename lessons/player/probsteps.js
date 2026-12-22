@@ -4209,7 +4209,10 @@
     keepColors(st);
     fillBoxes(st, k);
     const mg = MGC[st.it.q] || {};
-    const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
+    const prevK = st.shown, Mo = !mg[k] && st.view !== 'all' ? window.AwsajMotion : null, fwd = prevK == null || k > prevK || st.moWas !== 'write', moShot = Mo && fwd ? Mo.shot(wrap) : null, moNew = st.moWas !== 'write';   // the motion kit (tk/motion.js)
+    if (wrap._mo) wrap._mo.stop();
+    st.moWas = 'write'; { const ag = box.querySelector('.mo-again'); if (ag) ag.hidden = true; }
+    wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
     try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
@@ -4222,9 +4225,11 @@
     // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
     // problems and tools"; the shared motion in lessons/player/tk/hop.js), only going forward, one jump after another
     try { if (st.anim) { st.anim.stop(); st.anim = null; }
-      if (window.AwsajHop && !mg[k] && st.view !== 'all' && (prevK == null || k > prevK)) wrap.querySelectorAll('svg.ps-hops').forEach(sv => {
+      if (!Mo && window.AwsajHop && !mg[k] && st.view !== 'all' && (prevK == null || k > prevK)) wrap.querySelectorAll('svg.ps-hops').forEach(sv => {
         const hops = [...sv.querySelectorAll('path.ps-hop.ps-now')].map(p => ({ path: p, head: p.nextElementSibling && p.nextElementSibling.classList.contains('ps-ah') ? p.nextElementSibling : null }));
         if (hops.length) st.anim = window.AwsajHop.play(sv, hops, {}); }); } catch (e) { }
+    // what changed since the step before moves into place, jumps hop (tk/motion.js); the count-by list keeps its own motion (cuStart)
+    if (Mo && fwd && !wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !(st.pi >= 0) && !st.kn && wrap.isConnected && st.view !== 'all') Mo.play(wrap, moShot, { text: (data.src.steps[k] || {}).text, fresh: moNew, again: box.querySelector('.ps-stepnav') }); });
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
     const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
     // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")

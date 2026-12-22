@@ -185,7 +185,7 @@
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
     const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
     pic = card ? '' : pic || slidePic(st);
-    const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || !st.moSeen, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
+    const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
     host.innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -205,15 +205,39 @@
     foldBtn(st, show); stageRow(st, show, x.stage);
     // the picture moves from the step before to this one (tk/motion.js): going forward only
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
-    st.moAt = i; st.moSeen = true;
-    if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: x.text, fresh, again: nav }); });
+    fitSoon(st); st.moAt = i; st.moWas = 'pre';
+    if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
+  }
+  // Next step always in reach: a step column too tall for the slide first drops the small gray steps, then the "Make it if you
+  // need to" line, then its words get smaller (22 Dec: on 1 in 3 problems the answer step hid the Next step button)
+  function fitNav(st) {
+    const box = st.box, nav = box.querySelector('.ps-stepnav'), nx = nav && nav.querySelector('.ps-next'); if (!nx || !box.isConnected) return;
+    const over = () => nx.getBoundingClientRect().bottom > box.getBoundingClientRect().bottom - 2 || nav.getBoundingClientRect().top < (box.querySelector('.ps-head') || box).getBoundingClientRect().top;
+    const sc = box.querySelector('.ps-scroll'), note = box.querySelector('.ps-big .ps-note'), prev = nav.querySelector('.ps-prev'), fold = nav.querySelector('.cpa-fold');
+    if (prev) prev.style.display = ''; if (note && !note.classList.contains('cpa-know')) note.style.fontSize = '';
+    if (sc) sc.scrollTop = 0;
+    if (over() && prev) prev.style.display = 'none';
+    if (over() && fold) fold.style.display = 'none';
+    for (let n = 0; n < 6 && note && over(); n++) note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .92) + 'px';
+  }
+  const fitSoon = st => requestAnimationFrame(() => requestAnimationFrame(() => { if (st.view !== 'all') fitNav(st); }));
+  // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
+  // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
+  function keepPic(st) {
+    const host = st.box.querySelector('.ps-parts'); if (!host || host.querySelector('svg, img, table') || host.textContent.trim() || cardPicShown(st.box)) return;
+    const own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!own) return;
+    let h = ''; try { h = own.pic(); } catch (e) { return; } if (!h) return;
+    host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
+    const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
+    if (a && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
     box.classList.remove('cpa-nopic');
     if (!P0 && !st.pre.fold.length) return;
+    keepPic(st); fitSoon(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
@@ -265,6 +289,7 @@
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
+    { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
     box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
@@ -282,7 +307,7 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
     box.dataset.step = String(N);
     stageRow(st, show, 'know');
-    fitKnow(box, say.length + (ans ? 1 : 0));
+    fitKnow(box, say.length + (ans ? 1 : 0)); fitSoon(st);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
   }
 

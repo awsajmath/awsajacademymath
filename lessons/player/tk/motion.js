@@ -15,7 +15,8 @@
    AwsajMotion.play(host, was, {text, fresh, again}) -> {ms, kinds, stop()}   after
      text   the step's words (they set the pace: "count" and "one at a time" are slow enough to say the numbers)
      fresh  a new stage: nothing slides over from the picture before
-     again  the element that gets the "Play again" button
+     still  the picture is the slide's own (the class has seen it): it only fades in
+     again  the element that gets the "Play again" button (.ps-stepnav)
 
    For tools (their Show me and Play steps): draw the step's END picture first, then say what moves, in order.
      const q = AwsajMotion.seq(svg);        times are ms; each call starts when the one before ends ({with: true}: together)
@@ -60,14 +61,20 @@
   function countersIn(list) {
     const c = list.filter(o => o.tag === 'circle' && solid(o.fill) && +attr(o.e, 'r') >= 7 && +attr(o.e, 'r') <= 32), n = {};
     c.forEach(o => { const r = Math.round(+attr(o.e, 'r')); n[r] = (n[r] || 0) + 1; });
-    return c.filter(o => n[Math.round(+attr(o.e, 'r'))] > 1 || c.length === 1);
+    const sq = list.filter(o => o.tag === 'rect' && solid(o.fill) && o.b.width >= 10 && o.b.width <= 60 && Math.abs(o.b.width - o.b.height) < 3 && !list.some(t => t.tag === 'text' && t.b.x >= o.b.x - 2 && t.b.x + t.b.width <= o.b.x + o.b.width + 2 && t.b.y >= o.b.y - 6 && t.b.y + t.b.height <= o.b.y + o.b.height + 6)), m = {};   // a cube, never a number card
+    sq.forEach(o => { const k = o.fill + Math.round(o.b.width); m[k] = (m[k] || 0) + 1; });
+    return list.filter(o => (c.includes(o) && (n[Math.round(+attr(o.e, 'r'))] > 1 || c.length === 1)) || (sq.includes(o) && (m[o.fill + Math.round(o.b.width)] > 1 || sq.length === 1)));
   }
-  // a number line jump: one curve that starts and lands at about the same height, bending up, with an arrowhead
-  function jumpOf(o) {
-    if (o.tag !== 'path' || !/^(none|)$/.test(o.fill) || !(o.e.hasAttribute('marker-end') || o.e.classList.contains('jump'))) return null;
-    const m = /^\s*M\s*([-\d.]+)[\s,]+([-\d.]+)\s*Q\s*([-\d.]+)[\s,]+([-\d.]+)[\s,]+([-\d.]+)[\s,]+([-\d.]+)\s*$/.exec(attr(o.e, 'd')); if (!m) return null;
-    const [x1, y1, , yc, x2, y2] = m.slice(1).map(Number);
-    return Math.abs(y2 - y1) < Math.abs(x2 - x1) * .35 && yc < Math.min(y1, y2) ? { x1, y1, x2, y2 } : null;
+  // a number line jump: one open curve bending up that starts and lands at about the same height, with an arrowhead
+  // (a marker, or a small filled triangle at its end)
+  function jumpOf(o, all) {
+    if (o.tag !== 'path' || !/^(none|)$/.test(o.fill) || !solid(o.stroke) || attr(o.e, 'stroke-dasharray') || !/^\s*M[^MmZzLlHhVv]*$/.test(attr(o.e, 'd'))) return null;
+    let L = 0; try { L = o.e.getTotalLength(); } catch (e) { /* */ } if (L < 12) return null;
+    const p = o.e.getPointAtLength(0), q = o.e.getPointAtLength(L), m = o.e.getPointAtLength(L / 2), w = Math.abs(q.x - p.x);
+    if (Math.abs(q.y - p.y) > w * .35 || m.y > Math.min(p.y, q.y) - w * .08) return null;
+    const near = z => /^(path|polygon)$/.test(z.tag) && solid(z.fill) && z.b.width < 40 && z.b.height < 40 && Math.hypot(z.b.x + z.b.width / 2 - q.x, z.b.y + z.b.height / 2 - q.y) < 24;
+    const heads = all.filter(near); if (!o.e.hasAttribute('marker-end') && !heads.length) return null;
+    return { x1: Math.min(p.x, q.x), x2: Math.max(p.x, q.x), y: Math.max(p.y, q.y), top: m.y, heads };
   }
 
   function play(host, was, o) {
@@ -91,9 +98,14 @@
       // 3 moved: a counter of the same color and size, or a label with the same words (only one of it in each picture)
       const cn = countersIn(now), size = p => Math.round(p.b.width);
       const co = old ? countersIn(left) : [];
-      cn.forEach(n => { if (n.was) return; const j = co.findIndex(p => p.fill === n.fill && Math.abs(size(p) - size(n)) <= 4); if (j < 0) return; const p = co.splice(j, 1)[0]; n.was = take(left.indexOf(p)); n.moved = true; });
+      cn.forEach(n => { if (n.was) return; const j = co.findIndex(p => p.tag === n.tag && p.fill === n.fill && Math.abs(size(p) - size(n)) <= 4); if (j < 0) return; const p = co.splice(j, 1)[0]; n.was = take(left.indexOf(p)); n.moved = true; });
       now.forEach(n => { if (n.was || n.tag !== 'text' || !n.text) return; const same = left.filter(p => p.tag === 'text' && p.text === n.text), me = now.filter(p => !p.was && p.tag === 'text' && p.text === n.text);
         if (same.length === 1 && me.length === 1) { n.was = take(left.indexOf(same[0])); n.moved = true; } });
+      // 4 the same jump drawn again (a flatter arc, a new color) is the same jump: it does not hop a second time; its arrowhead and label too
+      if (old) { const ends = p => { if (p.tag !== 'path' || !/^(none|)$/.test(p.fill)) return null; const e = p.clone || p.e; let L = 0; try { L = e.getTotalLength(); } catch (x) { /* */ } if (L < 12) return null; const a = e.getPointAtLength(0), b = e.getPointAtLength(L); return [a.x, b.x]; };
+        const oldE = left.map(p => [p, ends(p)]).filter(x => x[1]);
+        now.forEach(n => { if (n.was) return; const e = ends(n); if (!e) return; const i = oldE.findIndex(x => Math.abs(x[1][0] - e[0]) < 3 && Math.abs(x[1][1] - e[1]) < 3); if (i < 0) return; const p = oldE.splice(i, 1)[0][0]; n.was = take(left.indexOf(p)); n.redrawn = true; });
+        now.forEach(n => { if (n.was || !/^(text|path|polygon)$/.test(n.tag)) return; const c = n.b.x + n.b.width / 2, i = left.findIndex(p => p.tag === n.tag && p.text === n.text && Math.abs(p.b.x + p.b.width / 2 - c) < 3 && Math.abs(p.b.width - n.b.width) < 6 && Math.abs(p.b.y - n.b.y) < 60); if (i >= 0) { n.was = take(i); n.redrawn = true; } }); }
 
       // what is gone fades out, under the new picture
       if (left.length) { const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mo-x');
@@ -102,12 +114,12 @@
         svg.insertBefore(g, svg.firstChild); extra.push(g); g.style.opacity = '0'; done(go(g, [{ opacity: 1 }, { opacity: 0 }], { duration: 350 })); note('out'); }
 
       // what stays keeps its place on the screen while the drawing changes size; what moved slides, one after another
-      const movers = now.filter(n => n.was && n.moved && n.tag === 'circle'), GAP = movers.length ? Math.min(260, 2600 / movers.length) : 0;
+      const movers = now.filter(n => n.was && n.moved && n.tag !== 'text'), GAP = movers.length ? Math.min(260, 2600 / movers.length) : 0;
       let t = 0, k = 0;
-      now.forEach(n => { if (!n.was || !n.was.m || n.e.hasAttribute('transform')) return;
+      now.forEach(n => { if (!n.was || !n.was.m || n.redrawn || n.e.hasAttribute('transform')) return;
         const pm = n.e.parentNode.getScreenCTM(), a = inv(pm, ...at(n.was)), b = inv(pm, ...at(n)), dx = a[0] - b[0], dy = a[1] - b[1], s = (n.was.m.a || 1) / (n.m.a || 1) * (n.b.width > 1 && n.was.b.width > 1 ? n.was.b.width / n.b.width : 1);
         if (Math.abs(dx) < .6 && Math.abs(dy) < .6 && Math.abs(s - 1) < .01) return;
-        const mover = n.moved && n.tag === 'circle', delay = mover ? 350 + GAP * k++ : 0, st = n.e.style, box = { transformBox: 'fill-box', transformOrigin: 'center' };
+        const mover = n.moved && n.tag !== 'text', delay = mover ? 350 + GAP * k++ : 0, st = n.e.style, box = { transformBox: 'fill-box', transformOrigin: 'center' };
         void st; const f = go(n.e, [Object.assign({ transform: `translate(${dx.toFixed(2)}px,${dy.toFixed(2)}px) scale(${s.toFixed(4)})` }, box), Object.assign({ transform: 'translate(0,0) scale(1)' }, box)], { duration: mover ? 750 : 350, delay });
         done(f); if (mover) { note('move'); t = Math.max(t, f); } });
       if (t) t += 150;
@@ -116,14 +128,20 @@
       // what is new
       const fresh = now.filter(n => !n.was), jumps = [], pops = [], rest = [];
       const isC = new Set(cn);
-      for (let i = 0; i < fresh.length; i++) { const n = fresh[i], j = svg.classList.contains('ps-hops') ? null : jumpOf(n);
-        if (j) { const lab = []; for (let q = i + 1; q < fresh.length && lab.length < 2; q++) { const z = fresh[q]; if (z.tag !== 'text' && z.tag !== 'rect') break;
-            const x = z.b.x + z.b.width / 2; if (x < Math.min(j.x1, j.x2) - 2 || x > Math.max(j.x1, j.x2) + 2 || z.b.y > Math.max(j.y1, j.y2)) break; lab.push(z); if (z.tag === 'text') break; }
-          jumps.push({ n, j, lab }); i += lab.length; }
-        else if (isC.has(n)) pops.push(n); else rest.push(n); }
-      const scene = !now.some(n => n.was);              // a whole new picture: its frame and words first, all together
-      const lines = scene ? [] : rest.filter(n => /^(path|line|polyline)$/.test(n.tag) && /^(none|)$/.test(n.fill) && solid(n.stroke) && !attr(n.e, 'stroke-dasharray'));
-      const soft = rest.filter(n => !lines.includes(n));
+      const isJ = new Map(); fresh.forEach(n => { const j = jumpOf(n, fresh); if (j) isJ.set(n, j); });
+      const own = new Set();                            // arrowheads and labels that belong to a jump
+      isJ.forEach((j, n) => { const mid = (j.x1 + j.x2) / 2, w = j.x2 - j.x1, cx = z => z.b.x + z.b.width / 2, cy = z => z.b.y + z.b.height / 2;
+        j.heads = j.heads.filter(z => !own.has(z)); j.heads.forEach(z => own.add(z));
+        const t = fresh.filter(z => z.tag === 'text' && !own.has(z) && Math.abs(cx(z) - mid) < Math.max(6, w * .3) && cy(z) < j.y - 4 && cy(z) > j.top - 70).sort((x, y) => Math.abs(cx(x) - mid) - Math.abs(cx(y) - mid))[0];
+        const lab = t ? [t] : []; if (t) { own.add(t); const r = fresh.find(z => z.tag === 'rect' && !own.has(z) && z.b.width < 160 && z.b.x <= t.b.x && z.b.x + z.b.width >= t.b.x + t.b.width && z.b.y <= cy(t) && z.b.y + z.b.height >= cy(t)); if (r) { own.add(r); lab.push(r); } }
+        jumps.push({ n, j, lab: lab.concat(j.heads) }); });
+      if (o.still) { jumps.length = 0; isJ.clear(); own.clear(); }
+      fresh.forEach(n => { if (isJ.has(n) || own.has(n)) return; if (isC.has(n) && !o.still) pops.push(n); else rest.push(n); });
+      const scene = o.still || !now.some(n => n.was);              // a whole new picture: its frame and words first, all together
+      // the number a jump lands on (its box, its color) shows when the ball gets there, not before
+      const lastJ = !scene && jumps.length ? jumps[jumps.length - 1] : null, landing = n => { if (!lastJ) return false; const L = lastJ.n.e.getTotalLength(), q = lastJ.n.e.getPointAtLength(L); return n.b.width < 120 && Math.abs(n.b.x + n.b.width / 2 - q.x) < (lastJ.j.x2 - lastJ.j.x1) * .4; };
+      const lines = scene ? [] : rest.filter(n => !landing(n) && /^(path|line|polyline)$/.test(n.tag) && /^(none|)$/.test(n.fill) && solid(n.stroke) && !attr(n.e, 'stroke-dasharray'));
+      const late = rest.filter(n => !lines.includes(n) && landing(n)), soft = rest.filter(n => !lines.includes(n) && !late.includes(n));
       const t0 = t;
       soft.forEach(n => { done(go(n.e, [{ opacity: 0 }, { opacity: +attr(n.e, 'opacity') || 1 }], { duration: 350, delay: t0 })); });
       if (soft.length) { note('fade'); t = t0 + (scene ? 450 : 250); }
@@ -144,11 +162,19 @@
           go(n.e, h.dash, { duration: MS, delay: d }); go(n.e, [{ markerEnd: 'none' }, { markerEnd: 'none' }], { duration: d + MS });
           lab.forEach(z => go(z.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: d + MS })); note('jump'); });
         done(go(ball, kf, { duration: T, delay: t, fill: 'none', easing: 'linear' })); t += T; }
+      late.forEach(n => { done(go(n.e, [{ opacity: 0 }, { opacity: +attr(n.e, 'opacity') || 1 }], { duration: 300, delay: Math.max(0, t - 400) })); note('land'); });
       // the step counts what is already there: a gold ring goes round each counter in turn
-      if (countStep && !pops.length && !jumps.length && !movers.length && cn.length > 1) { const gap = Math.min(750, 12000 / cn.length); t += 400;
-        cn.forEach((n, i) => { const c = document.createElementNS(NS, 'circle'), r = +attr(n.e, 'r'); c.setAttribute('class', 'mo-x'); ['cx', 'cy', 'transform'].forEach(k => { if (n.e.hasAttribute(k)) c.setAttribute(k, attr(n.e, k)); });
-          c.setAttribute('r', r + 3.5); c.setAttribute('fill', 'none'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', 5); c.style.opacity = '0'; n.e.parentNode.appendChild(c); extra.push(c);
+      const onesStep = /\badd the (?:\d+ cubes to the )?ones\b/i.test(text) && cn.length <= 20, tour = onesStep && cn.length > 10 ? cn.slice(10) : cn;   // "Add the ones: 5 + 3 = 8": the ones are counted, the full ten rests
+      if ((countStep || onesStep) && !o.still && !pops.length && !jumps.length && !movers.length && tour.length > 1) { const gap = Math.min(750, 12000 / tour.length); t += 400;
+        tour.forEach((n, i) => { const c = document.createElementNS(NS, n.tag), r = +attr(n.e, 'r'); c.setAttribute('class', 'mo-x'); ['cx', 'cy', 'x', 'y', 'width', 'height', 'rx', 'transform'].forEach(k => { if (n.e.hasAttribute(k)) c.setAttribute(k, attr(n.e, k)); });
+          if (r) c.setAttribute('r', r + 3.5); c.setAttribute('fill', 'none'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', 5); c.style.opacity = '0'; n.e.parentNode.appendChild(c); extra.push(c);
           done(go(c, [{ opacity: 0 }, { opacity: 1, offset: .12 }, { opacity: 1, offset: .88 }, { opacity: 0 }], { duration: gap, delay: t + i * gap, fill: 'none', easing: 'linear' })); note('count'); }); }
+      // "Put 10 and 8 together": a gold box round the full ten, then round the ones, then round both
+      const ten = cn.length > 10 ? cn.slice(0, 10) : now.filter(n => n.tag === 'rect' && n.b.width > n.b.height * 5 || n.tag === 'rect' && n.b.height > n.b.width * 4).slice(0, 1), one = cn.length > 10 ? cn.slice(10) : cn;
+      if (/\btogether\b/i.test(text) && !/^push/i.test(text) && ten.length && one.length && cn.length < 20 && !pops.length && !jumps.length && !movers.length && !o.still) { t += 300;
+        const bb = g => { const x = Math.min(...g.map(n => n.b.x)), y = Math.min(...g.map(n => n.b.y)); return { x: x - 7, y: y - 7, width: Math.max(...g.map(n => n.b.x + n.b.width)) - x + 14, height: Math.max(...g.map(n => n.b.y + n.b.height)) - y + 14 }; };
+        [ten, one, ten.concat(one)].forEach((g, i) => { const c = document.createElementNS(NS, 'rect'); Object.entries(Object.assign(bb(g), { rx: 10, fill: 'none', stroke: GOLD, 'stroke-width': 5 })).forEach(([k, v]) => c.setAttribute(k, v)); c.setAttribute('class', 'mo-x'); c.style.opacity = '0'; svg.appendChild(c); extra.push(c);
+          done(go(c, [{ opacity: 0 }, { opacity: 1, offset: .15 }, { opacity: 1, offset: .85 }, { opacity: 0 }], { duration: i < 2 ? 1000 : 1500, delay: t + i * 1000, fill: 'none', easing: 'linear' })); }); note('group'); }
     });
 
     let over = false;
@@ -156,18 +182,17 @@
     const tm = setTimeout(stop, end + 60), ctl = { ms: Math.round(end), kinds, stop, anims };
     host._mo = ctl;
     // "Play again", only on a step that really moves
-    if (again) { const moves = Object.keys(kinds).some(k => !/^(fade|out|color)$/.test(k)); let b = btn0;
-      if (!b && moves) { style(); b = document.createElement('button'); b.type = 'button'; b.className = 'mo-again'; b.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span>Play again</span>'; again.appendChild(b); }
+    if (again) { const moves = Object.keys(kinds).some(k => !/^(fade|out|color|land)$/.test(k)); let b = btn0;
+      if (!b && moves) { style(); b = document.createElement('button'); b.type = 'button'; b.className = 'ps-arr mo-again'; b.title = 'Play again'; b.setAttribute('aria-label', 'Play this step again'); b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>'; const nx = again.querySelector('.ps-next'); again.insertBefore(b, nx); }
       if (b) { b.hidden = !moves; b.onclick = ev => { ev.stopPropagation(); play(host, was, o); }; } }
     return ctl;
   }
   let styled = false;
   function style() { if (styled) return; styled = true; const s = document.createElement('style');
-    s.textContent = `.mo-again{display:inline-flex;align-items:center;gap:.35em;justify-self:start;min-height:calc(46px * var(--psu,1));padding:0 .9em 0 .6em;border:2px solid #1565C0;border-radius:999px;background:#fff;color:#1565C0;font:700 calc(var(--psf,28px) * .6)/1 Lexend,Andika,sans-serif;cursor:pointer;position:relative;z-index:5}
-.mo-again svg{width:1.3em;height:1.3em}.mo-again:hover,.mo-again:focus-visible{background:#E8F0FB;outline:none}.mo-again[hidden]{display:none!important}
-.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-stepnav:has(.mo-again:not([hidden])){grid-template-areas:"prog prog" "prev prev" "big big" "back next" ". again"}
-.ps-layer.ps-new:not(.ps-all) .ps-stepnav .mo-again{grid-area:again}
-.ps-layer.ps-new.ps-narrow .ps-stepnav .mo-again{grid-area:auto}@media print{.mo-again{display:none}}`;
+    s.textContent = `.ps-layer.ps-new .ps-stepnav .mo-again{display:inline-flex;align-items:center;justify-content:center;padding:0;border:2px solid #1565C0;border-radius:50%;background:#fff;color:#1565C0;cursor:pointer}.ps-layer.ps-new .ps-stepnav .mo-again svg{width:58%;height:58%;flex:none}.ps-layer.ps-new .ps-stepnav .mo-again:hover{background:#E8F0FB}.mo-again[hidden]{display:none!important}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-stepnav:has(.mo-again:not([hidden])){grid-template-columns:auto auto 1fr;grid-template-areas:"prog prog prog" "prev prev prev" "big big big" "back again next"}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-stepnav .mo-again{grid-area:again}
+.ps-layer.ps-new.ps-narrow .ps-stepnav .mo-again{display:none}`;
     document.head.appendChild(s); }
   /* ---------------------------------------------------------------- the same moves, one by one, for the tools */
   const arr = x => x == null ? [] : (Array.isArray(x) || (typeof NodeList !== 'undefined' && x instanceof NodeList)) ? [...x].filter(Boolean) : [x];
