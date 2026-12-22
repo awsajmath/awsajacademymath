@@ -2303,6 +2303,7 @@ async function zoomDemo(b) {
     ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '6,000 − 2,000 = 4,000', Z({ n: 5867, round: '1000' }), { kind: 'est', n: 5, last: '6,000 − 2,000 = 4,000. So 5,867 − 2,134 is about 4,000.', blue: [] }],
     ['Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000. 4,996 → □ 2,006 → □', '5,000 ; 2,000', Z({ n: 4996, round: '100' }), { kind: 'est', n: 4, last: '2,006 is before halfway. Round down to 2,000.', blue: [] }],
     ['Round 7.349. nearest whole number: □ nearest tenth: □ nearest hundredth: □', '7 ; 7.3 ; 7.35', Z({ n: 7.349, round: '1' }), { kind: 'many', n: 4, last: 'Round up to 7.35.', blue: [] }],
+    ['Round each number to the nearest 10. 34 → □ 145 → □ 898 → □', '30 ; 150 ; 900', Z({ n: 145, round: '10' }), { kind: 'many', n: 4, last: '898 is after halfway (895). Round up to 900.', blue: [] }],
     ['Is 599 closer to 500 or 600?', '600', Z({ n: 599, round: '100' }), { kind: 'round', n: 4, last: 'It is closer to 600.', blue: [] }],
     ['What number is halfway between 400 and 500?', '450', Z({ n: 450, from: 400, to: 500, round: '100' }), { kind: 'half', n: 3, last: 'Halfway between 400 and 500 is 450.', blue: ['450'] }],
     ['4,823 is between 4,000 and □ .', '5,000', Z({ n: 4823, from: 4000, to: 5000 }), { kind: 'betw', n: 3, last: '4,823 is past 4,000. It is before 5,000.', blue: [] }],
