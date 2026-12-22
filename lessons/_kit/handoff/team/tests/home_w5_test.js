@@ -30,7 +30,7 @@ async function ctxWith(b, groups, setup) {
   // ================= two groups, set-up step 3 answered "I will give it later"
   const ctx = await ctxWith(b, GROUPS, { s1: 1, s2: 1, sched: 'grade', a: 'later', s4: 1, chk: { 'gT|d:1|d:1': 1, 'gF|d:1|d:1': 1 } });
   const p = await ctx.newPage(); p.on('pageerror', e => errs.push(String(e)));
-  await p.goto(BASE + 'index.html'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 30000 }); await p.waitForTimeout(800);
+  await p.goto(BASE + 'index.html'); await p.waitForSelector('[data-act=opengroups]', { timeout: 30000 }); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 30000 }); await p.waitForTimeout(800);
   const home = () => p.evaluate(() => { const one = id => { const c = document.querySelector('[data-hm2-group="' + id + '"]'); if (!c) return null; const a = c.querySelector('[data-hm2-today] a, [data-hm2-today] button');
       return { todoDot: !!c.querySelector('.hm2-dots i.todo'), tag: !!c.querySelector('[data-aw-todo-tag]'), line: (c.querySelector('[data-aw-todo-line]') || {}).textContent || '',
         paper: (c.querySelector('[data-aw-todo-paper]') || {}).href || '', step: c.querySelector('.hm2-apk .gold').textContent, name: c.querySelector('.hm2-asn').childNodes[0].textContent,
@@ -63,7 +63,7 @@ async function ctxWith(b, groups, setup) {
     const x = A.all.find(y => y.kind === 'strand' && !y.nb); T.store.give('gT', x.key, 'g'); return x.key; });
   await p.waitForTimeout(600); M = await mt();
   ok(M && !M.todo && !M.line, 'R04: Mark given on ' + key + ' clears the Tigers band');
-  await p.click('[data-nav=home]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(600);
+  await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(600);
   H = await home();
   ok(!H.T.todoDot && !H.T.line && H.F.todoDot && H.F.line, 'R04 Home: Tigers cleared, Falcons still to do');
   // "I have given it" clears every group
@@ -73,6 +73,7 @@ async function ctxWith(b, groups, setup) {
   ok(H.F.ticks.split(',')[2] === 'done', 'R04: step 3 is a black tick once given: ' + H.F.ticks);
 
   // ================= R07 counts
+  await p.click('[data-act=homeback]'); await p.waitForSelector('#maStrands [data-strand]');
   const R7 = await p.evaluate(() => ({ tiles: [...document.querySelectorAll('[data-tile]')].map(e => [e.dataset.tile, e.textContent, getComputedStyle(e).color, +(e.querySelector('[data-tile-count]') || {}).dataset?.tileCount]),
     strands: [...document.querySelectorAll('[data-strand]')].map(e => [e.dataset.strand, (e.querySelector('[data-strand-count]') || {}).textContent || '', getComputedStyle(e).color]) }));
   ok(R7.tiles.length === 7 && R7.tiles.every(t => !/WR /.test(t[1]) && /\d+ lessons · \d+ (domain|block)s?/.test(t[1])), 'R07 grade cards say "N lessons · N domains", no "WR Year": ' + R7.tiles.map(t => t[1]).join(' | '));
@@ -97,13 +98,13 @@ async function ctxWith(b, groups, setup) {
   // ================= R08: no groups yet
   const c2 = await ctxWith(b, [], { s1: 1, s2: 1, sched: 'grade', a: 'later' });
   const q = await c2.newPage(); q.on('pageerror', e => errs.push(String(e)));
-  await q.goto(BASE + 'index.html'); await q.waitForSelector('[data-hm2-class]', { timeout: 30000 }); await q.waitForTimeout(800);
+  await q.goto(BASE + 'index.html'); await q.waitForSelector('[data-act=opengroups]', { timeout: 30000 }); await q.click('[data-act=opengroups]'); await q.waitForSelector('[data-hm2-class]', { timeout: 30000 }); await q.waitForTimeout(800);
   const C = await q.evaluate(() => { const c = document.querySelector('[data-hm2-class]');
     return { head: (document.querySelector('#hm2Groups h2') || {}).textContent, name: c.querySelector('.hm2-ah b').textContent, today: !!document.getElementById('maToday'),
       step: c.querySelector('.hm2-apk .gold').textContent, todo: !!c.querySelector('.hm2-dots i.todo'), lesson: (c.querySelector('[data-hm2-lesson]') || {}).textContent || '',
       btns: [...c.querySelectorAll('[data-hm2-today] a, [data-hm2-today] button')].map(e => e.textContent.trim()), req: c.querySelectorAll('[data-hm2-up] [data-aw-req]').length,
       pack: !!c.querySelector('[data-hm2-pack] summary'), mk: !!c.querySelector('[data-act=makegroups]'), slot: !!document.querySelector('[data-hm2-slot]') }; });
-  ok(C.head === 'Current groups' && C.name === 'Your class (no groups yet)' && !C.today, 'R08: "Current groups" with "Your class (no groups yet)", no old Today card: ' + JSON.stringify([C.head, C.name, C.today]));
+  ok(C.head === 'Your class today' && C.name === 'Your class (no groups yet)' && !C.today, 'R08: "Your class today" with "Your class (no groups yet)", no old Today card: ' + JSON.stringify([C.head, C.name, C.today]));
   ok(C.step === 'Step 4 of 6' && C.todo, 'R08: the class card has Your path (step 4 of 6, step 3 to do)');
   ok(C.lesson && C.btns.some(t => /PDF/.test(t)) && C.btns.some(t => /Slides/.test(t)), 'R08: next lesson with PDF and Slides: ' + C.lesson + ' ' + C.btns.join(','));
   ok(C.req === 1, 'R08: Upcoming assessment with its tag');

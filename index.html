@@ -697,7 +697,7 @@ function MaGradeTiles({ onGo }) {
           (n => React.createElement("span", { "data-tile-count": n[0], style: { fontSize: 14.5, fontWeight: 600 } }, n[0], " lessons · ", n[1], " ", n[2], n[1] === 1 ? "" : "s"))(count(g)))))),
     React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "12px 0 0" } }, "Pick a grade: its units and their lessons open side by side, this week's unit first."));
 }
-function MaIntervention() {
+function MaIntervention({ home } = {}) {   // home: the rule and "All strands" sit in Home's panel heading (home.js Panels)
   const [d, setD] = React.useState(null), [err, setErr] = React.useState(null);
   const [sid, setSid] = React.useState(() => maGet("awsaj_strand", ""));
   React.useEffect(() => { maLoadPathways().then(setD).catch(e => setErr(e.message)); }, []);
@@ -710,7 +710,7 @@ function MaIntervention() {
   const nL = (x, crit) => x.rungs.reduce((a, r) => a + r.steps.filter(t => !crit || t.critical || t.connection).reduce((b, t) => b + Math.max(1, (t.lessons || []).length), 0), 0);
   const nSteps = x => nL(x, false), nShort = x => nL(x, true);
   return React.createElement("div", { id: "maIntervention" },
-    React.createElement("p", { id: "maBanner", style: { display: "flex", alignItems: "center", gap: 10, margin: "0 0 12px", padding: "10px 14px", borderRadius: 12, background: "#FFF4DC", color: "#5A3D00", fontSize: 17, border: "1px solid #E8D2A8" } },
+    home ? null : React.createElement("p", { id: "maBanner", style: { display: "flex", alignItems: "center", gap: 10, margin: "0 0 12px", padding: "10px 14px", borderRadius: 12, background: "#FFF4DC", color: "#5A3D00", fontSize: 17, border: "1px solid #E8D2A8" } },
       window.AwsajWhen ? AwsajWhen.Rule(React.createElement) : React.createElement("span", null, "Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested."),
       React.createElement("a", { href: "lessons/intervention/", "data-act": "allstrands", style: Object.assign({}, MA_B, { marginLeft: "auto", fontSize: 15 }) }, "All strands as a page")),
     React.createElement("div", { id: "maStrands", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 } },
@@ -721,7 +721,7 @@ function MaIntervention() {
         React.createElement(MaIc, { n: x.icon, s: 26 }), React.createElement("b", { style: { fontSize: 17, lineHeight: 1.2 } }, x.name),
         React.createElement("span", { "data-strand-count": nShort(x) + "/" + nSteps(x), style: { fontSize: 14.5, fontWeight: 600, color: "#1A1614" } }, React.createElement("span", { style: { whiteSpace: "nowrap" } }, "Short path ", nShort(x), " ·"), " ", React.createElement("span", { style: { whiteSpace: "nowrap" } }, "Full path ", nSteps(x)))))),
     s ? React.createElement(MaStrand, { s, by: d.by, pw: d.pw, draft: d.pw.draft })
-      : React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "12px 0 0" } }, "Choose a strand to see its ladder: one rung per grade, PK4 to Grade 5, with the lessons for each step."));
+      : home ? null : React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "12px 0 0" } }, "Choose a strand to see its ladder: one rung per grade, PK4 to Grade 5, with the lessons for each step."));
 }
 // ---------- assessments (lessons/tests/assess.js): when to give each one, and links to the test files that exist
 function maUseAssess() {

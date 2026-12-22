@@ -12,27 +12,28 @@
   const { esc, clamp, int, NS, P2S, R2S, elC, HELPBTN, pt, size, svgPt } = TK.util;
   if (!document.getElementById('tk-css-multchart')) {
     const st = document.createElement('style'); st.id = 'tk-css-multchart';
-    st.textContent = `.wyt .mc-c { fill: var(--grid-empty); stroke: var(--grid-line); stroke-width: 1.5; cursor: pointer; }
-.wyt .mc-h { fill: var(--colT); stroke: var(--grid-line); stroke-width: 1.5; cursor: pointer; }
-.wyt .mc-x { fill: var(--colH); stroke: var(--grid-line); stroke-width: 1.5; cursor: pointer; }
-.wyt .mc-c.lit, .wyt .mc-h.lit { fill: var(--accent-soft); }
-.wyt .mc-c.hit { fill: var(--accent); }
-.wyt .mc-c.sel, .wyt .mc-h.sel { stroke: var(--accent); stroke-width: 4; }
-.wyt .mc-t { fill: var(--ink); pointer-events: none; }
-.wyt .mc-t.h { fill: var(--pail-edge); }
-.wyt .mc-t.hit { fill: var(--accent-ink); }
-.wyt .mc-t.dk { fill: #1f2a37; } .wyt .mc-t.lt { fill: #ffffff; }
-.wyt .mc-ring { fill: none; stroke: var(--q); stroke-width: 5; pointer-events: none; }
-.wyt .mc-edge { fill: none; stroke: var(--grid-edge); stroke-width: 3; pointer-events: none; }
-.wyt .mc-arrow { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; fill: none; pointer-events: none; }
-.wyt .mc-head { fill: var(--accent); pointer-events: none; }
-.wyt .mc-t.h.on { fill: #fff; }`;
+    st.textContent = `.wyt .mc-c, .wyt .mc-h { stroke: #1f2a37; stroke-width: 2.5; cursor: pointer; }
+.wyt .mc-c { fill: #ffffff; } .wyt .mc-h { fill: #1f2a37; }
+.wyt .mc-x { fill: #ffffff; stroke: #1f2a37; stroke-width: 2.5; cursor: pointer; }
+.wyt .mc-c.hit { fill: #1857b8; }
+.wyt .mc-c.ask { fill: #ffffff; } .wyt .mc-t.dk { fill: #111827; }
+.wyt .mc-c.sel, .wyt .mc-h.sel { stroke: var(--accent); stroke-width: 5; }
+.wyt .mc-t { fill: #111827; font-weight: 700; pointer-events: none; }
+.wyt .mc-t.dim { fill: #4b5563; }
+.wyt .mc-t.h, .wyt .mc-t.hit, .wyt .mc-t.lt { fill: #ffffff; }
+.wyt .mc-t.x { fill: #1f2a37; }
+.wyt .mc-t.ask { fill: #1857b8; }
+.wyt .mc-line { fill: none; stroke: #111827; stroke-width: 7; pointer-events: none; }
+.wyt .mc-ring { fill: none; stroke: #1857b8; stroke-width: 7; pointer-events: none; }
+.wyt .mc-edge { fill: none; stroke: #111827; stroke-width: 4; pointer-events: none; }`;
     document.head.appendChild(st);
   }
   const Z = N => N > 12 ? 50 : 64;                           // cell size
   // the cells take the room's shape (Tim, 4 Dec: the picture fills the tool area): z tall and zw wide, zw from the room's
   // width over its height (s._ar, kept out of the state's JSON; 1 until the room is known)
-  const geo = s => { const z = Z(s.N), n = s.N + 1, zw = Math.round(z * (s._ar || 1)); return { z, zh: z, zw, W: n * zw, H: n * z, X: c => c * zw, Y: r => r * z }; };
+  // GAP: the white strip between the factors (top and side) and the products (Tim's picture, 22 Dec)
+  const GAP = 10;
+  const geo = s => { const z = Z(s.N), n = s.N + 1, zw = Math.round(z * (s._ar || 1)); return { z, zh: z, zw, W: n * zw + GAP, H: n * z + GAP, X: c => c * zw + (c ? GAP : 0), Y: r => r * z + (r ? GAP : 0) }; };
   const dark = c => { const m = /^#?([0-9a-f]{6})$/i.exec(c || ''); if (!m) return true; const v = parseInt(m[1], 16), r = v >> 16, g = (v >> 8) & 255, b = v & 255; return 0.299 * r + 0.587 * g + 0.114 * b > 150; };
   const fact = s => s.hit ? s.hit.slice() : null;
   function setFact(s, r, c) {
@@ -40,12 +41,14 @@
     if (r && c) { s.hit = [r, c]; s.hc = 0; s.hr = 0; } else if (c) { s.hc = c; s.hr = 0; s.hit = null; } else if (r) { s.hr = r; s.hc = 0; s.hit = null; }
   }
   const curCol = s => s.hit ? s.hit[1] : s.hc;
-  // colour follows the factor (Tim, 13 Dec): row k and column k share one hue, so the chart is a set of matching L shapes
-  // (cell r x c takes the smaller factor's hue, light); the factor numbers on top and side carry the strong hue
-  const HUE = [0, 28, 48, 90, 140, 175, 200, 220, 255, 280, 310, 335];
-  const hue = k => HUE[(k - 1) % 12];
-  const bandFill = k => `hsl(${hue(k)} 78% 90%)`;
-  const headFill = k => `hsl(${hue(k)} 62% 50%)`;
+  // Tim's picture (22 Dec): a solid colour for each times table. A product takes the colour of its LARGER factor, so table k is
+  // an L: along row k to k × k, then up column k. The factors on top and side carry the same colour, dark, with white numbers.
+  // Every cell colour is at least 6.5:1 with the dark numbers and every factor colour at least 5:1 with white.
+  const CELL = ['#8f9cf0', '#b79be6', '#ff86bd', '#e07fc4', '#ffd3a0', '#ffa25c', '#86cf57', '#22b35f', '#45cbc2', '#22bdf7', '#ff8433', '#f5c630'];
+  const HEAD = ['#3f3aa0', '#6a2f98', '#cf1470', '#b81d55', '#8a5f1f', '#b84a00', '#3f7d1f', '#04381b', '#007a6e', '#0067a8', '#c73200', '#9a6200'];
+  const tableFill = k => CELL[(k - 1) % 12], headFill = k => HEAD[(k - 1) % 12];
+  // while a row or column is lit the rest of the chart goes pale, so the lit cells stand out in their own strong colour
+  const pale = h => { const v = parseInt(h.slice(1), 16), m = x => Math.round(x + (255 - x) * 0.74); return `rgb(${m(v >> 16)},${m((v >> 8) & 255)},${m(v & 255)})`; };
   const curRow = s => s.hit ? s.hit[0] : s.hr;
   const cid = (r, c) => r + '_' + c;
   function colourLine(s, a, k, x) {        // a whole column (a = 'c') or row ('r') in one colour
@@ -102,30 +105,9 @@
       }
       return out;
     },
-    // Show me (M18, the Part A demo look): a × b, r ÷ b or a × ? = r with the problem's own numbers. Find the column, read
-    // down it (counting in b), stop at the row, and the row and column meet at the answer (blue)
-    demo(ctx, P) {
-      const ex = P && P.ex; if (!ex || !ctx.start) return null;
-      const S0 = JSON.parse(ctx.start), N = S0.N || 12, SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
-      let rows, col, kind;
-      if (ex.op === '*' && ex.miss !== 'b' && ex.b != null) { rows = ex.a; col = ex.b; kind = 'x'; }
-      else if (ex.op === '*' && Number.isInteger(ex.r) && ex.a) { col = ex.a; rows = ex.r / ex.a; kind = 'm'; }
-      else if (ex.op === '/' && ex.b && Number.isInteger(ex.a)) { col = ex.b; rows = ex.a / ex.b; kind = 'd'; }
-      else return null;
-      if (![rows, col].every(v => Number.isInteger(v) && v >= 1 && v <= N)) return null;
-      const prod = rows * col, seq = Array.from({ length: rows }, (_, i) => col * (i + 1));
-      const read = rows <= 6 ? seq.join(', ') : `${seq.slice(0, 3).join(', ')} … ${seq[rows - 1]}`;
-      const steps = [{ say: `Find ${SP('y', col)} at the top. That is the ${col} column.`, run: S => { S.hit = null; S.hr = 0; S.hc = col; S.rev.p = false; } }];
-      if (kind === 'x') {
-        steps.push({ say: `Read down the column, ${SP('y', rows)} rows: ${read}.`, run: S => { S.hc = 0; S.hit = [rows, col]; S.rev.p = false; } });
-        steps.push({ say: `Row ${rows} and column ${col} meet at ${SP('a', prod)}.<br>So ${rows} × ${col} = ${SP('a', prod)}.`, run: S => { S.rev.p = true; } });
-        return { eq: done => `${E.g(ex.a)}${E.op('*')}${E.g(ex.b)}${eqOp}${E.a(prod, done)}`, steps };
-      }
-      steps.push({ say: `Read down the column to ${SP('y', prod)}: ${read}.`, run: S => { S.hc = 0; S.hit = [rows, col]; S.rev.p = true; } });
-      steps.push({ say: `${prod} is in row ${SP('a', rows)}: ${rows} × ${col} = ${prod}.<br>So ${kind === 'd' ? `${prod} ÷ ${col} = ${SP('a', rows)}` : `${col} × ${SP('a', rows)} = ${prod}`}.`, run: S => { S.hr = 0; } });
-      const eq = kind === 'd' ? done => `${E.g(ex.a)}${E.op('/')}${E.g(ex.b)}${eqOp}${E.a(rows, done)}` : done => `${E.g(ex.a)}${E.op('*')}${E.a(rows, done)}${eqOp}${E.g(ex.r)}`;
-      return { eq, steps };
-    },
+    // Show me: the plan is worked out in tk/chartplan.js (facts, missing factors, division, remainders, tens, multiples, common
+    // multiples, factor pairs, squares, equal fractions), checked against the problem's answer
+    demo: (ctx, P) => ctx.start && window.AwsajChart ? window.AwsajChart.times(JSON.parse(ctx.start), P) : null,
     // the chart is big enough for the sum's numbers (7 × 11 on a 10 chart: up to 12)
     fromSum(c, ex) {
       const big = ex.op === '*' ? Math.max(ex.a || 0, ex.b || 0) : ex.op === '/' ? Math.max(ex.b || 0, (ex.a && ex.b) ? ex.a / ex.b : 0) : 0;
@@ -133,45 +115,47 @@
       return Object.assign({}, c, { upTo: big <= 12 ? 12 : big });
     },
     note(ctx) {
-      const s = ctx.s, c = curCol(s); if (!c) return s.hr ? `Row ${s.hr}: ${Array.from({ length: Math.min(5, s.N) }, (_, i) => s.hr * (i + 1)).join(', ')} …` : 'Tap a top number to read down its column.';
+      const s = ctx.s, c = curCol(s); if (ctx.mode === 'show') return '';   // the step card says it
+      if (!c) return s.hr ? `Row ${s.hr}: ${Array.from({ length: Math.min(5, s.N) }, (_, i) => s.hr * (i + 1)).join(', ')} …` : 'Tap a top number to read down its column.';
       const r = s.hit ? s.hit[0] : Math.min(5, s.N), seq = Array.from({ length: r }, (_, i) => c * (i + 1));
       return `Read down the <b>${c}</b> column: ${seq.map((x, i) => (s.hit && i === r - 1 && !ctx.shown('p')) ? '?' : x).join(', ')}${s.hit ? '' : ' …'}`;
     },
     summary: ctx => { const s = ctx.s; return { upTo: s.N, column: curCol(s), row: curRow(s), hit: s.hit, hidden: Object.keys(s.hid).length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const s0 = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, n0 = s0.N + 1, z0 = Z(s0.N);
-      Object.defineProperty(s0, '_ar', { value: rm.w > 40 && rm.h > 40 ? clamp(((rm.w / rm.h) * (n0 * z0 + 12) - 12) / (n0 * z0), 0.8, 2.2) : 1, writable: true, configurable: true, enumerable: false });
-      const { s, v } = ctx, G = geo(s), z = G.z, zw = G.zw, sel = ctx.sel, f = fact(s);
+      const s0 = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, n0 = s0.N + 1, z0 = Z(s0.N), E0 = GAP + 12;
+      Object.defineProperty(s0, '_ar', { value: rm.w > 40 && rm.h > 40 ? clamp(((rm.w / rm.h) * (n0 * z0 + E0) - E0) / (n0 * z0), 0.8, 1.7) : 1, writable: true, configurable: true, enumerable: false });
+      const { s, v } = ctx, G = geo(s), z = G.z, zw = G.zw, sel = ctx.sel, f = fact(s), N = s.N;
       // the numbers fill more of each cell (half of it, 3 digits as wide as fits) and grow with A+: the chart always fits its
       // room (no scroll at A+ x2, item 18), so the cells stay the same and the writing in them grows (tool audit, small text)
-      const zm = Math.min(z, zw), fs = Math.round(Math.min(zm * 0.6, zm * 0.54 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (zw - 6) / 1.65));
-      const lit = (r, c) => f ? ((c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1])) : (s.hc && c === s.hc) || (s.hr && r === s.hr);
-      let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${zw}" height="${z}"/>` + `<text class="mc-t h" x="${zw / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
-      for (let k = 1; k <= s.N; k++) {
-        const hc = (f && f[1] === k) || s.hc === k, hr = (f && f[0] === k) || s.hr === k, cl = s.plain ? '' : ' on';
-        g += `<rect class="mc-h${hc ? ' lit' : ''}${sel === cid(0, k) ? ' sel' : ''}" data-r="0" data-c="${k}" x="${G.X(k)}" y="0" width="${zw}" height="${z}"${!s.plain && !hc ? ` style="fill:${headFill(k)}"` : ''}/><text class="mc-t h${hc ? '' : cl}" x="${G.X(k) + zw / 2}" y="${z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
-        g += `<rect class="mc-h${hr ? ' lit' : ''}${sel === cid(k, 0) ? ' sel' : ''}" data-r="${k}" data-c="0" x="0" y="${G.Y(k)}" width="${zw}" height="${z}"${!s.plain && !hr ? ` style="fill:${headFill(k)}"` : ''}/><text class="mc-t h${hr ? '' : cl}" x="${zw / 2}" y="${G.Y(k) + z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
+      const zm = Math.min(z, zw), fs = Math.round(Math.min(zm * 0.6, zm * 0.54 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (zw - 8) / 1.75));
+      const segs = s.seg || [], mk = s.mk || {}, any = !!(f || s.hc || s.hr || segs.length || Object.keys(mk).length);
+      const lit = (r, c) => (f ? (c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1]) : (s.hc && c === s.hc) || (s.hr && r === s.hr)) ||
+        segs.some(g => g.c ? c === g.c && r <= (g.to || N) : r === g.r && c <= (g.to || N));
+      const litH = (r, c) => c ? (f && f[1] === c) || s.hc === c || segs.some(g => g.c === c) : (f && f[0] === r) || s.hr === r || segs.some(g => g.r === r);
+      const txt = (x, y, size, cls, t) => `<text class="mc-t ${cls}" x="${x}" y="${y}" font-size="${size}" text-anchor="middle" dominant-baseline="central">${t}</text>`;
+      let g = `<g data-id="x"><rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${zw}" height="${z}"/>${txt(zw / 2, z / 2 + 1, fs + 6, 'x', '×')}</g>`;
+      const head = (r, c) => { const k = r || c, x = G.X(c), y = G.Y(r), on = !any || litH(r, c), m = mk[cid(r, c)], base = m === 'a' ? '#1857b8' : s.plain ? '#1f2a37' : headFill(k);
+        g += `<g data-id="h${cid(r, c)}"><rect class="mc-h${any && litH(r, c) ? ' lit' : ''}${sel === cid(r, c) ? ' sel' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}" style="fill:${base}${on ? '' : ';fill-opacity:.72'}"/>${txt(x + zw / 2, y + z / 2 + 1, fs, 'h', k)}</g>`; };
+      for (let k = 1; k <= N; k++) { head(0, k); head(k, 0); }
+      for (let r = 1; r <= N; r++) for (let c = 1; c <= N; c++) {
+        const id = cid(r, c), col = s.col[id], hit = f && f[0] === r && f[1] === c, hid = s.hid[id] && !s.all, x = G.X(c), y = G.Y(r), L = lit(r, c), m = mk[id];
+        const ask = !hid && ((hit && !ctx.shown('p')) || m === 'q'), ans = !hid && !ask && (hit || m === 'a');
+        const base = s.plain ? '#ffffff' : tableFill(Math.max(r, c));
+        const fill = hid || ask || ans ? null : m === 't' ? '#ffe45c' : col ? esc(col) : !any ? base : L ? (s.plain ? '#cfe2fb' : base) : s.plain ? base : pale(base);
+        g += `<g data-id="c${id}"><rect class="mc-c${ans ? ' hit' : ask ? ' ask' : L ? ' lit' : ''}${sel === id ? ' sel' : ''}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${fill ? ` style="fill:${fill}"` : ''}/>`;
+        const tc = hid ? 'qtxt' : ask ? 'ask' : ans ? 'hit' : col ? (dark(col) ? 'dk' : 'lt') : any && !L ? 'dim' : '';
+        g += txt(x + zw / 2, y + z / 2 + 1, String(r * c).length > 2 ? fs3 : fs, tc, hid || ask ? '?' : r * c) + '</g>';
       }
-      for (let r = 1; r <= s.N; r++) for (let c = 1; c <= s.N; c++) {
-        const id = cid(r, c), col = s.col[id], hit = f && f[0] === r && f[1] === c, hid = s.hid[id] && !s.all, x = G.X(c), y = G.Y(r);
-        const cls = 'mc-c' + (hit ? ' hit' : lit(r, c) ? ' lit' : '') + (sel === id ? ' sel' : '');
-        const tint = !s.plain && !hit && !lit(r, c) && !col && !hid ? bandFill(Math.min(r, c)) : null;
-        g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : tint ? ` style="fill:${tint}"` : ''}/>`;
-        const tc = hid ? 'qtxt' : col ? 'mc-t ' + (dark(col) ? 'dk' : 'lt') : hit ? 'mc-t hit' : 'mc-t';
-        const txt = hid || (hit && !ctx.shown('p')) ? '?' : String(r * c);
-        g += `<text class="${tc}" x="${x + zw / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
-      }
-      g += `<rect class="mc-edge" x="0" y="0" width="${G.W}" height="${G.H}"/><line class="mc-edge" x1="${zw}" y1="0" x2="${zw}" y2="${G.H}"/><line class="mc-edge" x1="0" y1="${z}" x2="${G.W}" y2="${z}"/>`;
-      if (f) g += `<rect class="mc-ring" x="${G.X(f[1]) + 3}" y="${G.Y(f[0]) + 3}" width="${zw - 6}" height="${z - 6}" rx="8"/>`;
-      // read down: an arrow beside the lit column, its tip exactly at the end of the line (pointing down)
-      const c = curCol(s);
-      if (c) {
-        const ax = G.X(c) + zw - 8, y1 = z + 8, y2 = f ? G.Y(f[0]) - 3 : G.H - 5, hh = 14, hw = 6.5;
-        if (y2 - y1 > hh + 8)
-        g += `<g class="mc-down" data-x="${ax}" data-y1="${y1}" data-y2="${y2}"><line class="mc-arrow" x1="${ax}" y1="${y1}" x2="${ax}" y2="${y2 - hh + 2}"/>` +
-          `<path class="mc-head" d="M${ax - hw} ${y2 - hh} L${ax + hw} ${y2 - hh} L${ax} ${y2} Z"/></g>`;
-      }
-      v.box.innerHTML = `<svg viewBox="-6 -6 ${G.W + 12} ${G.H + 12}" xmlns="${NS}" role="img" aria-label="Multiplication chart up to ${s.N}">${g}</svg>`;
+      g += `<rect class="mc-edge" x="${G.X(1)}" y="${G.Y(1)}" width="${N * zw}" height="${N * z}"/>`;
+      // a strong frame round each lit column (from its top number down) and row (from its side number across)
+      const box = (id, x, y, w, h) => `<rect class="mc-line" data-id="${id}" x="${x}" y="${y}" width="${w}" height="${h}" rx="5"/>`;
+      const cols = [], rows = [];
+      if (f) { cols.push([f[1], f[0]]); rows.push([f[0], f[1]]); } else { if (s.hc) cols.push([s.hc, N]); if (s.hr) rows.push([s.hr, N]); }
+      segs.forEach(q => { if (q.c) cols.push([q.c, q.to || N]); else rows.push([q.r, q.to || N]); });
+      cols.forEach(([c, to]) => { g += box('lc' + c, G.X(c), 0, zw, G.Y(to) + z); });
+      rows.forEach(([r, to]) => { g += box('lr' + r, 0, G.Y(r), G.X(to) + zw, z); });
+      if (f) g += `<rect class="mc-ring" data-id="ring" x="${G.X(f[1])}" y="${G.Y(f[0])}" width="${zw}" height="${z}" rx="5"/>`;
+      v.box.innerHTML = `<svg viewBox="-6 -6 ${G.W + 12} ${G.H + 12}" xmlns="${NS}" role="img" aria-label="Multiplication chart up to ${N}">${g}</svg>`;
       size(ctx, G.W + 12, G.H + 12);
     },
     parts: '[data-r]', partLabel: (ctx, el) => { const r = +el.dataset.r, c = +el.dataset.c; return !r && !c ? 'Times sign' : !r ? `Column ${c}` : !c ? `Row ${r}` : `${r} × ${c}`; },
@@ -191,7 +175,7 @@
       if (s.hit && s.hit[0] === r && s.hit[1] === c) return ctx.act(() => { const on = ctx.shown('p'); s.rev.p = !on; if (on) s.all = false; });
       ctx.act(() => { setFact(s, r, c); s.rev.p = false; });
     },
-    cellAt(ctx, e) { const s = ctx.s, G = geo(s), p = svgPt(ctx.svg(), e), r = Math.floor(p[1] / G.z), c = Math.floor(p[0] / G.zw); return r >= 0 && c >= 0 && r <= s.N && c <= s.N ? [r, c] : null; },
+    cellAt(ctx, e) { const s = ctx.s, G = geo(s), p = svgPt(ctx.svg(), e), at = (q, z) => q < z ? Math.floor(q / z) : Math.max(1, Math.floor((q - GAP) / z)), r = at(p[1], G.z), c = at(p[0], G.zw); return r >= 0 && c >= 0 && r <= s.N && c <= s.N ? [r, c] : null; },
     mount(ctx) {
       const { v } = ctx; let g = null;
       v.box.addEventListener('pointerdown', e => { const u = e.target.closest('[data-r]'); if (!u || e.button || !ctx.svg()) return; g = { r: +u.dataset.r, c: +u.dataset.c, x: e.clientX, y: e.clientY, el: u, mode: null }; v.box.setPointerCapture(e.pointerId); });

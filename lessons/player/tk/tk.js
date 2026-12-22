@@ -184,7 +184,7 @@
   function mount(key, host, cfgRaw, opts) {
     opts = opts || {};
     const def = DEFS[key]; if (!def) throw new Error('No kit tool ' + key);
-    const cfg = norm(cfgRaw);
+    let cfg = norm(cfgRaw);
     const root = document.createElement('div');
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
     // the shared tool frame (TOOLS_PLAN, 4 Dec): the picture fills the top; under it the step words, then the tool's own
@@ -199,6 +199,9 @@
     host.appendChild(root);
     const q = x => root.querySelector(x);
     const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say'), gear: q('.wy-gear'), mrow: q('.wy-mrow'), dm: q('.wy-dm') };
+    // a set-up opened from the Guide gets the problem's own numbers too, not only one loaded with Load (Tim, 22 Dec: Grid
+    // paper opened 11 by 6 for "9 cm long and 4 cm wide")
+    if (opts.problem == null && !opts.store) cfg = fitProb(def, key, cfg);
     const pkey = opts.problem != null ? opts.problem : (Object.keys(cfg).length ? probKey() : 'menu');
     const store = opts.store || (K_STATE + lessonId() + ':' + pkey + ':' + def.key + ':' + hash(cfg));
     const pref = LS.get(K_PREF + def.key, {}) || {};
@@ -309,7 +312,7 @@
       try {
         stopLoop(ctx); ctx.stp = null; clearTimeout(ctx._saveT); persist(ctx, true);
         let cfg = { k: ctx.key }, steps = null;
-        if (loadProblem()) { const r = resolve(ctx.key); if (r) { cfg = r.cfg; steps = r.steps; } }
+        if (loadProblem()) { const r = resolve(ctx.key); if (r) { cfg = fitProb(ctx.def, ctx.key, r.cfg); steps = r.steps; } }
         ctx.loaded = real(cfg) ? cfg : null; ctx.ldSteps = steps; ctx.offer = null; ctx._canLoad = null;
         const def = ctx.def, store = K_STATE + lessonId() + ':' + pk + ':' + def.key + ':' + hash(cfg);
         const s0 = def.init(cfg, ctx) || {}; s0.rev = s0.rev || {}; s0.all = !!s0.all; s0.col = s0.col || (def.col0 ? def.col0(s0) : {}); s0.ink = [];
@@ -659,10 +662,22 @@
   // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
   function probEl() {
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
+    // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
+    // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
+    // 9 cm by 4 cm rectangle, no Show me)
+    if (pick && pick.classList.contains('sfocus')) { const el = sheetProb(pick); if (el) return el; }
     if (pick) return pick;
     const sec = document.querySelector('#stage section.on'); if (!sec) return null;
     const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
     return cells.length === 1 ? cells[0] : sec;
+  }
+  function sheetProb(f) {
+    try {
+      const q = f.dataset.q; if (!q) return null;
+      const pg = f.parentElement, fr = pg && pg.querySelector('.hframe'), d = fr && fr.contentDocument;
+      const sel = '[data-q="' + String(q).replace(/["\\]/g, '\\$&') + '"]';
+      return (d && d.querySelector(sel)) || null;
+    } catch (e) { return null; }
   }
   // text with stacked fractions written a/b (nav.js cleanText loses the slash)
   function textOf(el, keepAns, noPic) {
@@ -718,11 +733,22 @@
     else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
     // a fraction tool on a problem with no set-up for it: the problem's own fractions (FJ, Tim 14 Dec)
     if (!cfg && def.fromFJ) { try { const J = FJ.parse(); const c = J && def.fromFJ(J); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'fj'; } } catch (e) { } }
+    // a tool that reads the problem on screen by itself (Rounding): it says what it would load, or null
+    if (!cfg && def.fromScreen) { try { const c = def.fromScreen(); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'screen'; } } catch (e) { } }
     if (!cfg) return null;
     const steps = t && Array.isArray(t.steps) ? t.steps : null;
     ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
     cfg.k = cfg.k || key;
     return { cfg: prepare(key, cfg, rec), steps, src, rec };
+  }
+  // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF
+  // job 2); def.fromProb(cfg, P): the same for a problem with no sum ("Area of a 5 cm by 3 cm rectangle", grid.js)
+  function fitProb(def, key, cfg) {
+    if (!real(cfg)) return cfg;
+    let c = cfg;
+    if (def.fromSum) { try { const ex = probInfo().ex, c2 = ex && def.fromSum(Object.assign({}, c), ex); if (c2) c = Object.assign({ k: key }, c2); } catch (e) { } }
+    if (def.fromProb) { try { const c3 = def.fromProb(Object.assign({}, c), probInfo()); if (c3) c = Object.assign({ k: c.k || key }, c3); } catch (e) { } }
+    return c;
   }
   function canLoad(ctx) {
     const pk = probKey() + '|' + (ctx.offer ? 'o' : '');
@@ -733,10 +759,7 @@
     const r = resolve(ctx.key, ctx.offer);
     if (!r) return ctx.toast('This problem has nothing to load in this tool');
     stopLoop(ctx); ctx.stp = null; ctx.save();
-    // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF job 2)
-    if (ctx.def.fromSum) { try { const ex = probInfo().ex, c2 = ex && ctx.def.fromSum(Object.assign({}, r.cfg), ex); if (c2) r.cfg = Object.assign({ k: ctx.key }, c2); } catch (e) { } }
-    // def.fromProb(cfg, P): the same for a problem with no sum ("Area of a 5 cm by 3 cm rectangle", grid.js)
-    if (ctx.def.fromProb) { try { const c3 = ctx.def.fromProb(Object.assign({}, r.cfg), probInfo()); if (c3) r.cfg = Object.assign({ k: r.cfg.k || ctx.key }, c3); } catch (e) { } }
+    r.cfg = fitProb(ctx.def, ctx.key, r.cfg);
     const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
     ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
     restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);

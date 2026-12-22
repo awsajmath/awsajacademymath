@@ -380,9 +380,10 @@
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "7; 8; 7; 8",
        "accept": [
-        "1"
+        "7; 8; 7; 8",
+        "7, 8, 7, 8"
        ],
        "paper_answer": "8 + 7 = 15",
        "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
@@ -1023,9 +1024,10 @@
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6; 8; 6; 8",
        "accept": [
-        "1"
+        "6; 8; 6; 8",
+        "6, 8, 6, 8"
        ],
        "paper_answer": "8 + 6 = 14",
        "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
