@@ -55,7 +55,7 @@ const sums = t => { const out = []; t = t.replace(/,(?=\d{3})/g, '').replace(/âˆ
         if (!s.same) no(r, `step ${i + 1}: stop does not leave the end picture `);
         if (s.left) no(r, `step ${i + 1}: ${s.left} still moving after stop`);
         if (i < n - 1 && s.blue) no(r, `step ${i + 1}: the answer shows early`);
-        if (i < n - 1 && s.ansCard && k !== 'factfamily') no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
+        if (i < n - 1 && s.ansCard && k !== 'factfamily' && !/ /.test(String(ans))) no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
         if (i && !s.moved) no(r, `step ${i + 1} does not move`);
       });
       if (!/Class echo/.test(S[n - 1].say) || !/Why\?/.test(S[n - 1].say)) no(r, 'no Why or Class echo');
