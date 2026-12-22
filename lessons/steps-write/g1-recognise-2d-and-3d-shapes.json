@@ -29,5 +29,68 @@
    "5 tens and 3 ones is 53."
   ],
   "answer": "5 tens and 3 ones is 53."
+ },
+ "warm-1": {
+  "goal": "We find: 40, 50, ?",
+  "steps": [
+   "40 to 50 is 10 more.",
+   "Every number goes up 10.",
+   "50 and 10 more is 60.",
+   "So the missing number is 60."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "40, 50, 60."
+  ],
+  "answer": "The missing number is 60."
+ },
+ "warm-3": {
+  "goal": "We find: 46 − 20 = ?",
+  "steps": [
+   "Take away the tens: 4 − 2 = 2 tens.",
+   "The ones stay the same: 6.",
+   "So 46 − 20 = 26."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "46 − 20 = 26."
+  ],
+  "answer": "46 − 20 = 26."
+ },
+ "youdo-3": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A is a flat square with 4 sides.",
+   "B and D are flat squares too.",
+   "C is a cube. It is not flat. It has faces.",
+   "So C is the odd one out. It is the only 3D shape."
+  ],
+  "why": "2D shapes are flat. 3D shapes are solid.",
+  "say": [
+   "A, B and D are flat.",
+   "C is a cube.",
+   "C is the odd one out."
+  ],
+  "answer": "C, the cube, is the odd one out. It is the only 3D shape."
+ },
+ "youdo-6": {
+  "goal": "We find: the flat shape with 5 sides.",
+  "steps": [
+   "B is a pyramid. It is 3D, not 2D.",
+   "A has 6 sides.",
+   "D has 4 sides.",
+   "C is flat and has 5 sides.",
+   "So Jaber’s shape is C, the pentagon."
+  ],
+  "why": "A pentagon is a flat shape with 5 sides.",
+  "say": [
+   "2D means flat.",
+   "A pentagon has 5 sides.",
+   "Jaber’s shape is C."
+  ],
+  "answer": "Jaber’s shape is C, the pentagon."
  }
 }

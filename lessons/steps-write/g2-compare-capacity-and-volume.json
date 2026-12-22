@@ -335,5 +335,33 @@
    "56 + 32 = 88."
   ],
   "answer": "56 + 32 = 88."
+ },
+ "pre-0": {
+  "goal": "We decide: which is more, 350 or 400?",
+  "steps": [
+   "Start with the greatest place.",
+   "Look at the hundreds: 3 and 4. 4 is more.",
+   "So 350 < 400."
+  ],
+  "why": "350 is less than 400.",
+  "say": [
+   "Start with the greatest place.",
+   "350 is less than 400."
+  ],
+  "answer": "350 < 400."
+ },
+ "warm-3": {
+  "goal": "We find: how many inches are in 1 foot.",
+  "steps": [
+   "A foot ruler is 1 foot long.",
+   "Count the inches: 1 to 12.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "A foot ruler has 12 inches.",
+  "say": [
+   "Count the inches: 12.",
+   "1 foot is 12 inches."
+  ],
+  "answer": "1 foot is the same as 12 inches."
  }
 }

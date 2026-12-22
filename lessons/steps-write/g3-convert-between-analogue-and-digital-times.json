@@ -330,5 +330,50 @@
    "706 − 348 = 358."
   ],
   "answer": "706 − 348 = 358."
+ },
+ "pre-1": {
+  "goal": "We decide: a.m. or p.m. for lunch?",
+  "steps": [
+   "Before 12 noon is a.m. After 12 noon is p.m.",
+   "We eat lunch after 12 noon.",
+   "So lunch is p.m."
+  ],
+  "why": "Lunch is after noon.",
+  "say": [
+   "After noon is p.m.",
+   "Lunch is p.m."
+  ],
+  "answer": "Lunch is p.m."
+ },
+ "warm-1": {
+  "goal": "We find: how many days are in 2 weeks.",
+  "steps": [
+   "1 week has 7 days.",
+   "2 weeks: 7 + 7 = 14.",
+   "So 2 weeks have 14 days."
+  ],
+  "why": "2 × 7 = 14.",
+  "say": [
+   "1 week is 7 days.",
+   "7 + 7 = 14.",
+   "2 weeks is 14 days."
+  ],
+  "answer": "There are 14 days in 2 weeks."
+ },
+ "youdo-7": {
+  "goal": "We find: why we write a.m. or p.m.",
+  "steps": [
+   "The hour hand goes around the clock 2 times a day.",
+   "The clock shows 7:00 before noon and after noon.",
+   "7:00 a.m. is in the morning. 7:00 p.m. is in the evening.",
+   "So 7:00 happens 2 times a day. 7:00 a.m. is in the morning."
+  ],
+  "why": "a.m. or p.m. tells which 7:00 we mean.",
+  "say": [
+   "7:00 happens 2 times a day.",
+   "a.m. is in the morning.",
+   "p.m. is after noon."
+  ],
+  "answer": "7:00 happens 2 times a day. 7:00 a.m. is in the morning."
  }
 }

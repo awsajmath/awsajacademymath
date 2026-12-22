@@ -250,5 +250,20 @@
    "It is quarter to 2."
   ],
   "answer": "Circle quarter to. Write 2: quarter to 2."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "Quarter to 4 is 15 minutes before 4 o’clock.",
+   "4 o’clock is next.",
+   "Quarter past 4 is 15 minutes after 4 o’clock.",
+   "So the order is quarter to 4, 4 o’clock, quarter past 4."
+  ],
+  "why": "“To” is before the hour. “Past” is after the hour.",
+  "say": [
+   "Quarter to is before.",
+   "Quarter past is after."
+  ],
+  "answer": "The order is quarter to 4, 4 o’clock, quarter past 4."
  }
 }

@@ -78,5 +78,20 @@
    "It is True."
   ],
   "answer": "True. The red shapes are in one hoop and the blue shapes in the other."
+ },
+ "warm-3": {
+  "goal": "We find: 6, 7, ?",
+  "steps": [
+   "6 to 7 is 1 more.",
+   "Every number goes up 1.",
+   "7 and 1 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "6, 7, 8."
+  ],
+  "answer": "The missing number is 8."
  }
 }

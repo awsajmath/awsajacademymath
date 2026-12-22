@@ -207,5 +207,52 @@
    "Half past 7 is 7:30."
   ],
   "answer": "Half past 7 is 7:30."
+ },
+ "warm-0": {
+  "goal": "We find: 63 + 20 = ?",
+  "steps": [
+   "Add the tens: 6 + 2 = 8 tens.",
+   "The ones stay the same: 3.",
+   "So 63 + 20 = 83."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "63 + 20 = 83."
+  ],
+  "answer": "63 + 20 = 83."
+ },
+ "youdo-5": {
+  "goal": "We find: 42 × 10, 10 × 35 and 28 × 10.",
+  "steps": [
+   "42 × 10 is 42 tens. 40 tens are 400 and 2 tens are 20: 420.",
+   "10 × 35 is 35 tens. 30 tens are 300 and 5 tens are 50: 350.",
+   "28 × 10 is 28 tens. 20 tens are 200 and 8 tens are 80: 280.",
+   "So we write 420, 350 and 280."
+  ],
+  "why": "10 tens make 1 hundred, and each digit moves 1 place left.",
+  "say": [
+   "42 tens is 420.",
+   "35 tens is 350.",
+   "28 tens is 280."
+  ],
+  "answer": "42 × 10 = 420, 10 × 35 = 350 and 280 = 28 × 10."
+ },
+ "youdo-7": {
+  "goal": "We find: 10 × ? = 120",
+  "steps": [
+   "Omar saves QR 10 each week.",
+   "Count in 10s to 100: that is 10 weeks.",
+   "110, 120: that is 2 more weeks. 10 + 2 = 12.",
+   "So 10 × 12 = 120. Omar saves for 12 weeks."
+  ],
+  "why": "120 is 12 tens, and each week is 1 ten.",
+  "say": [
+   "Count in 10s to 120.",
+   "120 is 12 tens.",
+   "12 weeks."
+  ],
+  "answer": "Omar needs 12 weeks: 10 × 12 = 120."
  }
 }

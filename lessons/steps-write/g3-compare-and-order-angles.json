@@ -94,5 +94,21 @@
    "500 − 125 = 375."
   ],
   "answer": "500 − 125 = 375."
+ },
+ "youdo-7": {
+  "goal": "We find: is every obtuse angle greater than every acute angle?",
+  "steps": [
+   "An obtuse angle is greater than a right angle.",
+   "An acute angle is less than a right angle.",
+   "The right angle is always in the middle.",
+   "So yes, every obtuse angle is greater than every acute angle."
+  ],
+  "why": "Acute is always below a right angle. Obtuse is always above it.",
+  "say": [
+   "Obtuse is greater.",
+   "Acute is less.",
+   "The right angle is between them."
+  ],
+  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle."
  }
 }

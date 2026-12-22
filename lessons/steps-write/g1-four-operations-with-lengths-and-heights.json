@@ -294,5 +294,99 @@
    "Double 6 is 12."
   ],
   "answer": "Double 6 is 12."
+ },
+ "wedo-1": {
+  "goal": "We find: how tall Majid's card is.",
+  "steps": [
+   "Dawood's card is 12 cm.",
+   "Half is 1 of 2 equal parts: 12 ÷ 2 = 6.",
+   "Check: 6 + 6 = 12.",
+   "So Majid's card is 6 cm tall."
+  ],
+  "why": "2 equal parts of 6 make 12.",
+  "say": [
+   "Half of 12 is 6.",
+   "6 + 6 is 12.",
+   "The card is 6 cm."
+  ],
+  "answer": "Majid's card is 6 cm tall."
+ },
+ "wedo-2": {
+  "goal": "We find: how tall the plant is now.",
+  "steps": [
+   "The plant is 8 cm tall.",
+   "Double is 2 times: 8 + 8.",
+   "8 + 2 = 10. 10 + 6 = 16.",
+   "So the plant is 16 cm tall now."
+  ],
+  "why": "Double 8 is 8 + 8, and 8 + 8 = 16.",
+  "say": [
+   "Double means 2 times.",
+   "8 + 8 is 16.",
+   "It is 16 cm now."
+  ],
+  "answer": "The plant is 16 cm tall now."
+ },
+ "youdo-2": {
+  "goal": "We find: double 7 cm.",
+  "steps": [
+   "Double is 2 times: 7 + 7.",
+   "7 + 3 = 10. 10 + 4 = 14.",
+   "So double 7 cm = 14 cm."
+  ],
+  "why": "Double 7 is 7 + 7, and 7 + 7 = 14.",
+  "say": [
+   "Double means 2 times.",
+   "7 + 7 is 14."
+  ],
+  "answer": "Double 7 cm is 14 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: how much longer Sara's stick is.",
+  "steps": [
+   "Sara's stick is 20 cm. Ali's stick is 12 cm.",
+   "We find the gap. Subtract: 20 − 12.",
+   "20 − 10 = 10. 10 − 2 = 8.",
+   "Check: 12 + 8 = 20.",
+   "So circle subtract. Sara's stick is 8 cm longer."
+  ],
+  "why": "The gap between 20 and 12 is 20 − 12 = 8.",
+  "say": [
+   "Find the gap: subtract.",
+   "20 − 12 is 8.",
+   "It is 8 cm longer."
+  ],
+  "answer": "Subtract: 20 − 12 = 8. Sara's stick is 8 cm longer."
+ },
+ "youdo-5": {
+  "goal": "We decide: do 4 cubes of 5 cm make 20 cm?",
+  "steps": [
+   "There are 4 cubes. Each cube is 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "5 + 5 + 5 + 5 = 20.",
+   "So circle True."
+  ],
+  "why": "4 fives make 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 fives make 20."
+  ],
+  "answer": "True. 5 + 5 + 5 + 5 = 20."
+ },
+ "youdo-6": {
+  "goal": "We find: the difference between Majid's card and Amal's card.",
+  "steps": [
+   "Majid: half of 12 is 6 cm.",
+   "Amal: 12 + 3 = 15 cm.",
+   "Find the gap: 15 − 6 = 9.",
+   "So the difference is 9 cm."
+  ],
+  "why": "Majid's card is 6 cm and Amal's is 15 cm. 15 − 6 = 9.",
+  "say": [
+   "Majid is 6 cm.",
+   "Amal is 15 cm.",
+   "15 − 6 is 9."
+  ],
+  "answer": "The difference is 9 cm."
  }
 }

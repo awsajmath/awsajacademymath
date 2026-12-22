@@ -306,5 +306,66 @@
    "I circle the even numbers."
   ],
   "answer": "12, 26 and 40."
+ },
+ "pre-0": {
+  "goal": "We find: 2 + 2 + 2 = ?",
+  "steps": [
+   "There are 3 groups of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 2.",
+   "2, 4, 6."
+  ],
+  "answer": "2 + 2 + 2 = 6."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 70 odd?",
+  "steps": [
+   "The ones digit of 70 is 0.",
+   "Even numbers end in 0, 2, 4, 6 or 8.",
+   "70 ends in 0, and 0 is even.",
+   "So 70 is even. Circle False."
+  ],
+  "why": "Every rod of 10 makes pairs with none left over.",
+  "say": [
+   "Look at the ones digit.",
+   "0 is even.",
+   "70 is even."
+  ],
+  "answer": "False. 70 is even."
+ },
+ "youdo-5": {
+  "goal": "We find: the next 2 even numbers after 14 and 16.",
+  "steps": [
+   "Even numbers go up in 2s.",
+   "16 + 2 = 18.",
+   "18 + 2 = 20.",
+   "So the next 2 even numbers are 18 and 20."
+  ],
+  "why": "1 more pair is 2 more, and the number stays even.",
+  "say": [
+   "Even numbers go up in 2s.",
+   "14, 16, 18, 20."
+  ],
+  "answer": "The next 2 even numbers are 18 and 20."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 + 5, and is it odd or even?",
+  "steps": [
+   "Start at 3. Count on 5 to 8.",
+   "3 has 1 left over. 5 has 1 left over.",
+   "The 2 left-overs make a pair. Nothing is left over.",
+   "So 3 + 5 = 8, and 8 is even."
+  ],
+  "why": "Two odd left-overs make 1 new pair.",
+  "say": [
+   "3 + 5 = 8.",
+   "8 makes 4 pairs.",
+   "8 is even."
+  ],
+  "answer": "3 + 5 = 8, and 8 is even."
  }
 }

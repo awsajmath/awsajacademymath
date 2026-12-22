@@ -660,5 +660,6 @@
       { at: ctx => { const e = ctx.v.vals.querySelector('[data-ck="deg"]'); return e && e.getBoundingClientRect(); }, say: 'Angle − and + turn the arm too.', side: 'above' }, HELPBTN],
     type,
   };
+  if (window.AwsajJobs) window.AwsajJobs.wrap(def);
   TK.define(def);
 })();

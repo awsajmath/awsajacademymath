@@ -350,5 +350,19 @@
    "3 fourths is greater."
   ],
   "answer": "3 fourths (circle 3 fourths)."
+ },
+ "warm-1": {
+  "goal": "We find: the number halfway between 400 and 500.",
+  "steps": [
+   "From 400 to 500 is 100.",
+   "Half of 100 is 50.",
+   "So 400 + 50 = 450."
+  ],
+  "why": "450 is 50 from 400 and 50 from 500.",
+  "say": [
+   "Half of 100 is 50.",
+   "400 + 50 = 450."
+  ],
+  "answer": "450 is halfway between 400 and 500."
  }
 }

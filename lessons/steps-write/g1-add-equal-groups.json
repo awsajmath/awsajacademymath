@@ -198,5 +198,98 @@
    "16 dirhams."
   ],
   "answer": "16 dirhams"
+ },
+ "warm-1": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
+ },
+ "warm-2": {
+  "goal": "We find: 1 more than 45.",
+  "steps": [
+   "Start at 45.",
+   "Count on 1: 45, 46.",
+   "So 1 more than 45 is 46."
+  ],
+  "why": "46 comes just after 45.",
+  "say": [
+   "1 more: 45 + 1.",
+   "1 more than 45 is 46."
+  ],
+  "answer": "1 more than 45 is 46."
+ },
+ "ido-1": {
+  "goal": "We find: 3 + 3 + 3 + 3 + 3 = ?",
+  "steps": [
+   "Count the 3s. There are 5.",
+   "Draw 5 circles, one for each 3.",
+   "Draw 3 dots in each circle.",
+   "Count in 3s: 3, 6, 9, 12, 15.",
+   "So the picture shows 5 equal groups of 3."
+  ],
+  "why": "Each 3 in the addition is one group.",
+  "say": [
+   "Each 3 is one group.",
+   "5 equal groups of 3.",
+   "That makes 15."
+  ],
+  "answer": "There are 5 equal groups of 3."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 + 5 = ?",
+  "steps": [
+   "5 + 5 = 10.",
+   "10 + 5 = 15.",
+   "So 5 + 5 + 5 = 15. Circle 15."
+  ],
+  "why": "There are 3 groups of 5.",
+  "say": [
+   "Count in 5s.",
+   "5, 10, 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "youdo-6": {
+  "goal": "We find: which additions make 12?",
+  "steps": [
+   "6 + 6 = 12. Yes.",
+   "4 + 4 = 8, and 8 + 4 = 12. Yes.",
+   "5 + 5 = 10. No.",
+   "3, 6, 9, 12: 3 + 3 + 3 + 3 = 12. Yes.",
+   "So circle 6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3."
+  ],
+  "why": "12 can be made with different equal groups.",
+  "say": [
+   "2 sixes make 12.",
+   "3 fours make 12.",
+   "4 threes make 12.",
+   "2 fives make 10."
+  ],
+  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12."
+ },
+ "youdo-7": {
+  "goal": "We decide: are 2, 2, 2 and 3 equal groups?",
+  "steps": [
+   "Equal groups have the same number every time.",
+   "The first 3 groups have 2.",
+   "The last group has 3. 3 is not 2.",
+   "So circle No. One group has 3, not 2."
+  ],
+  "why": "All the groups must have the same number.",
+  "say": [
+   "Equal groups are all the same.",
+   "One group has 3, not 2.",
+   "They are not equal groups."
+  ],
+  "answer": "No. One group has 3, not 2."
  }
 }

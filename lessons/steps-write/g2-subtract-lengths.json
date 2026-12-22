@@ -259,5 +259,100 @@
   ],
   "answer": "7 − 3 = 4 cm",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 83 − 30 = ?",
+  "steps": [
+   "Take away the tens: 8 − 3 = 5 tens.",
+   "The ones stay the same: 3.",
+   "So 83 − 30 = 53."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "83 − 30 = 53."
+  ],
+  "answer": "83 − 30 = 53."
+ },
+ "pre-0": {
+  "goal": "We find: how many mm make 3 cm.",
+  "steps": [
+   "1 cm is 10 mm.",
+   "Count 3 cm in 10s: 10, 20, 30.",
+   "So 3 cm = 30 mm."
+  ],
+  "why": "Each cm has 10 mm, and 3 tens is 30.",
+  "say": [
+   "1 cm is 10 mm.",
+   "10, 20, 30.",
+   "3 cm is 30 mm."
+  ],
+  "answer": "3 cm is 30 mm."
+ },
+ "pre-1": {
+  "goal": "We find: the difference between 2 and 6.",
+  "steps": [
+   "The difference is the gap from 2 to 6.",
+   "Start at 2. Count on: 3, 4, 5, 6. That is 4 jumps.",
+   "So the difference is 4."
+  ],
+  "why": "6 is 4 more than 2: 6 − 2 = 4.",
+  "say": [
+   "Start at 2.",
+   "Count on to 6.",
+   "4 jumps. The difference is 4."
+  ],
+  "answer": "The difference between 2 and 6 is 4."
+ },
+ "wedo-3": {
+  "goal": "We decide: is each row true or false?",
+  "steps": [
+   "Row 1: 20 mm = 2 cm. 6 cm − 2 cm = 4 cm.",
+   "4 cm is not 4 mm. Row 1 is false.",
+   "Row 2: 1 m = 100 cm. 100 − 30 = 70.",
+   "70 cm is left. Row 2 is true.",
+   "So circle False, then True."
+  ],
+  "why": "We change to the same unit first, and we check the unit in the answer.",
+  "say": [
+   "20 mm is 2 cm.",
+   "4 cm is not 4 mm.",
+   "1 m is 100 cm.",
+   "100 − 30 = 70."
+  ],
+  "answer": "Row 1 is false (it is 4 cm). Row 2 is true."
+ },
+ "youdo-5": {
+  "goal": "We find: how long the ribbon is now.",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 − 20 = 80.",
+   "80 − 5 = 75.",
+   "So the ribbon is 75 cm. Circle a)."
+  ],
+  "why": "We cut 25 cm from 100 cm, and 75 cm is left.",
+  "say": [
+   "1 m is 100 cm.",
+   "100 − 25 = 75.",
+   "75 cm is left."
+  ],
+  "answer": "The ribbon is a) 75 cm long now."
+ },
+ "youdo-7": {
+  "goal": "We find: the difference between the length and the width.",
+  "steps": [
+   "Start at 0. Measure the length. For example: 28 cm.",
+   "Start at 0. Measure the width. For example: 21 cm.",
+   "Subtract: 28 − 21 = 7.",
+   "So the difference is 7 cm for this book. Your book can be different."
+  ],
+  "why": "The difference is length − width.",
+  "say": [
+   "Start at 0.",
+   "Length take away width.",
+   "That is the difference."
+  ],
+  "answer": "Answers vary. For example, 28 cm − 21 cm = 7 cm."
  }
 }

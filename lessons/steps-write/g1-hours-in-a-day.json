@@ -329,5 +329,34 @@
    "Add the two doubles."
   ],
   "answer": "12 + 12 = 24."
+ },
+ "warm-3": {
+  "goal": "We find: 24 − 10 = ?",
+  "steps": [
+   "Take away the tens: 2 − 1 = 1 ten.",
+   "The ones stay the same: 4.",
+   "So 24 − 10 = 14."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "24 − 10 = 14."
+  ],
+  "answer": "24 − 10 = 14."
+ },
+ "pre-2": {
+  "goal": "We find: what is up at night.",
+  "steps": [
+   "The sun is up in the day.",
+   "The moon is up when it is dark.",
+   "So yes, it is night. Circle moon up."
+  ],
+  "why": "The sky is dark at night and we see the moon.",
+  "say": [
+   "Sun up: day.",
+   "Moon up: night."
+  ],
+  "answer": "Yes, it is night when the moon is up. Circle moon up."
  }
 }

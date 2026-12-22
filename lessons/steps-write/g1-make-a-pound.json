@@ -338,5 +338,33 @@
    "6 + 4 = 10."
   ],
   "answer": "6 + 4 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + ? = 100",
+  "steps": [
+   "30 is 3 tens. 100 is 10 tens.",
+   "3 + 7 = 10. We need 7 tens.",
+   "So 30 + 70 = 100."
+  ],
+  "why": "30 and 70 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 70.",
+   "30 + 70 = 100."
+  ],
+  "answer": "30 + 70 = 100."
+ },
+ "pre-1": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
  }
 }

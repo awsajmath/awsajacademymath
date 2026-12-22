@@ -125,5 +125,165 @@
    "46 + 37 = 83."
   ],
   "answer": "46 + 37 = 83."
+ },
+ "exit-1": {
+  "goal": "We find: the earlier time.",
+  "steps": [
+   "Earlier means it comes first in the day.",
+   "10:00 a.m. is before noon.",
+   "2:00 p.m. is after noon.",
+   "So 10:00 a.m. is the earlier time."
+  ],
+  "why": "a.m. comes before p.m. in the day.",
+  "say": [
+   "a.m. is before noon.",
+   "p.m. is after noon.",
+   "10:00 a.m. is earlier."
+  ],
+  "answer": "10:00 a.m. is the earlier time."
+ },
+ "ido-1": {
+  "goal": "We find: does school end at 3:10 a.m. or 3:10 p.m.?",
+  "steps": [
+   "3:10 a.m. is in the night. It is dark.",
+   "3:10 p.m. is after noon. It is light.",
+   "School ends in the afternoon.",
+   "So school ends at 3:10 p.m."
+  ],
+  "why": "The afternoon is after noon, and p.m. means after noon.",
+  "say": [
+   "School ends after noon.",
+   "After noon is p.m.",
+   "School ends at 3:10 p.m."
+  ],
+  "answer": "School ends at 3:10 p.m."
+ },
+ "ido-2": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "10:00 a.m. is before noon. It is first.",
+   "2:00 p.m. and 8:00 p.m. are after noon.",
+   "2 hours after noon is before 8 hours after noon.",
+   "So the order is 10:00 a.m., 2:00 p.m., 8:00 p.m."
+  ],
+  "why": "a.m. comes first in the day. Then we compare the p.m. hours.",
+  "say": [
+   "a.m. comes first.",
+   "2:00 p.m. is before 8:00 p.m.",
+   "10:00, 2:00, 8:00."
+  ],
+  "answer": "The order is 10:00 a.m., 2:00 p.m., 8:00 p.m."
+ },
+ "pre-2": {
+  "goal": "We find: what do we do in the morning?",
+  "steps": [
+   "The morning is the start of the day.",
+   "We go to bed at night.",
+   "We eat breakfast after we wake up.",
+   "So we eat breakfast in the morning."
+  ],
+  "why": "Breakfast is the first meal of the day.",
+  "say": [
+   "Wake up in the morning.",
+   "Eat breakfast in the morning."
+  ],
+  "answer": "We eat breakfast in the morning."
+ },
+ "wedo-1": {
+  "goal": "We find: the earliest time.",
+  "steps": [
+   "All the times are a.m.",
+   "Compare the hours: 9, 6, 10 and 7.",
+   "6 is the smallest hour.",
+   "So 6:18 a.m. is the earliest time."
+  ],
+  "why": "When all the times are a.m., the smallest hour comes first.",
+  "say": [
+   "All are a.m.",
+   "Compare the hours.",
+   "6:18 a.m. is the earliest."
+  ],
+  "answer": "The earliest time is 6:18 a.m."
+ },
+ "youdo-3": {
+  "goal": "We find: the latest time.",
+  "steps": [
+   "All the times are p.m.",
+   "Compare the hours: 9, 6, 10 and 7.",
+   "10 is the biggest hour.",
+   "So 10:11 p.m. is the latest time."
+  ],
+  "why": "These are all p.m., from 6 to 10. The biggest hour comes last.",
+  "say": [
+   "All are p.m.",
+   "Compare the hours.",
+   "10:11 p.m. is the latest."
+  ],
+  "answer": "The latest time is 10:11 p.m."
+ },
+ "youdo-0": {
+  "goal": "We find: is lunch at 12:30 a.m. or 12:30 p.m.?",
+  "steps": [
+   "12:30 a.m. is just after midnight. It is dark.",
+   "12:30 p.m. is just after noon. It is light.",
+   "Sara eats lunch in the day.",
+   "So Sara eats lunch at 12:30 p.m."
+  ],
+  "why": "12:30 at lunch is after 12 noon.",
+  "say": [
+   "Lunch is after 12 noon.",
+   "After noon is p.m.",
+   "Lunch is at 12:30 p.m."
+  ],
+  "answer": "Sara eats lunch at 12:30 p.m."
+ },
+ "youdo-4": {
+  "goal": "We find: the earliest time.",
+  "steps": [
+   "a.m. comes before p.m. Look at 12:13 a.m. and 7:59 a.m.",
+   "12:13 a.m. is 13 minutes after midnight.",
+   "7:59 a.m. is almost 8 hours after midnight.",
+   "So 12:13 a.m. is the earliest time."
+  ],
+  "why": "The day starts at 12 midnight, and 12:13 a.m. is just after it.",
+  "say": [
+   "The day starts at midnight.",
+   "12:13 a.m. is just after midnight.",
+   "12:13 a.m. is the earliest."
+  ],
+  "answer": "The earliest time is 12:13 a.m."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "7:15 a.m. is before noon. It is first.",
+   "12:10 p.m. is 10 minutes after noon. It is next.",
+   "10:04 p.m. is at night. It is last.",
+   "So the order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+  ],
+  "why": "12:10 p.m. is just after noon, before the other p.m. hours.",
+  "say": [
+   "a.m. comes first.",
+   "12:10 p.m. is just after noon.",
+   "10:04 p.m. is last."
+  ],
+  "answer": "The order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+ },
+ "youdo-7": {
+  "goal": "We find: why is Mo wrong about 3:00 a.m.?",
+  "steps": [
+   "a.m. is the time before noon.",
+   "3:00 a.m. is 3 hours after midnight.",
+   "It is dark at 3:00 a.m. It is night.",
+   "The afternoon is after noon. It is p.m.",
+   "So a.m. is before noon, and 3:00 a.m. is in the night."
+  ],
+  "why": "The afternoon is p.m. 3:00 a.m. is before noon, in the dark.",
+  "say": [
+   "a.m. is before noon.",
+   "3:00 a.m. is in the night.",
+   "The afternoon is p.m."
+  ],
+  "answer": "a.m. is before noon. It is in the night."
  }
 }

@@ -298,5 +298,37 @@
    "5 in each line."
   ],
   "answer": "5 in each line. 10 = 5 + 5."
+ },
+ "warm-1": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
+ },
+ "youdo-7": {
+  "goal": "We find: the number that fits all the clues.",
+  "steps": [
+   "Between 11 and 15: 12, 13, 14.",
+   "Even: 12 and 14.",
+   "Not 12: only 14 is left.",
+   "14 in 2 equal parts is 7 and 7.",
+   "So the number is 14. 14 = 7 + 7."
+  ],
+  "why": "14 is the only number that fits all 3 clues.",
+  "say": [
+   "12, 13, 14.",
+   "Even: 12 and 14.",
+   "Not 12: it is 14.",
+   "14 = 7 + 7."
+  ],
+  "answer": "The number is 14. 14 = 7 + 7."
  }
 }

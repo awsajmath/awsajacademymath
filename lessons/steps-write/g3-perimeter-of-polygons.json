@@ -270,5 +270,19 @@
    "40 − 37 = 3."
   ],
   "answer": "40 − 37 = 3."
+ },
+ "pre-2": {
+  "goal": "We decide: what perimeter means.",
+  "steps": [
+   "Trace the edge of a shape, all the way around.",
+   "The length of that edge is the perimeter.",
+   "So circle the distance around."
+  ],
+  "why": "Perimeter is the length of the edge. Area is the space inside.",
+  "say": [
+   "Trace the edge.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around."
  }
 }

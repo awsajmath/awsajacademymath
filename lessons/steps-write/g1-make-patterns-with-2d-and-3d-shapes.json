@@ -198,5 +198,97 @@
    "Circle the part."
   ],
   "answer": "triangle, triangle, square"
+ },
+ "warm-1": {
+  "goal": "We find: 14, 16, ?",
+  "steps": [
+   "14 to 16 is 2 more.",
+   "Every number goes up 2.",
+   "16 and 2 more is 18.",
+   "So the missing number is 18."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "14, 16, 18."
+  ],
+  "answer": "The missing number is 18."
+ },
+ "warm-3": {
+  "goal": "We find: 32 + 40 = ?",
+  "steps": [
+   "Add the tens: 3 + 4 = 7 tens.",
+   "The ones stay the same: 2.",
+   "So 32 + 40 = 72."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "32 + 40 = 72."
+  ],
+  "answer": "32 + 40 = 72."
+ },
+ "pre-2": {
+  "goal": "We find: what comes after up, down, up, down.",
+  "steps": [
+   "The part that repeats is up, down.",
+   "The last word is down.",
+   "After down, the part starts again.",
+   "So the next word is up."
+  ],
+  "why": "The pattern up, down repeats again and again.",
+  "say": [
+   "Up, down, up, down.",
+   "After down comes up."
+  ],
+  "answer": "Up comes next."
+ },
+ "youdo-0": {
+  "goal": "We find: the next shape.",
+  "steps": [
+   "Say it: circle, rectangle, circle, rectangle, circle.",
+   "The part that repeats is circle, rectangle.",
+   "The last shape is a circle.",
+   "So the next shape is a rectangle."
+  ],
+  "why": "A rectangle comes after every circle.",
+  "say": [
+   "Circle, rectangle.",
+   "The last one is a circle.",
+   "A rectangle comes next."
+  ],
+  "answer": "The next shape is a rectangle."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing shape.",
+  "steps": [
+   "The cylinder comes 2 times. The pattern starts again there.",
+   "After the second cylinder comes a sphere.",
+   "A sphere must come after the first cylinder too.",
+   "So the missing shape is a sphere."
+  ],
+  "why": "The part that repeats is cylinder, sphere, cone.",
+  "say": [
+   "Cylinder, sphere, cone.",
+   "The part repeats.",
+   "A sphere is missing."
+  ],
+  "answer": "The missing shape is a sphere."
+ },
+ "youdo-6": {
+  "goal": "We find: the 10th shape.",
+  "steps": [
+   "The part that repeats is hexagon, circle.",
+   "Circles are at 2 and 4.",
+   "Count on in 2s: 2, 4, 6, 8, 10.",
+   "So the 10th shape is a circle."
+  ],
+  "why": "Every second shape is a circle, and 10 is in the count by 2s.",
+  "say": [
+   "Circles: 2, 4, 6, 8, 10.",
+   "The 10th is a circle."
+  ],
+  "answer": "The 10th shape is a circle."
  }
 }
