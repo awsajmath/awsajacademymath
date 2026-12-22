@@ -22417,7 +22417,6 @@
      See it: the graph drawn again with a gold reading line: up from the bottom to the line, then across to the numbers on the
      side (for "when", across from the number, then down). No step says a reading, and no picture shows a number that was read. */
   const LG_MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
-  const LG_TOW = ['#FFE08A', '#BFE0FA'];
   // the card's own line graph -> {xs [{lab, x}], d (step of the numbers), g (step of the small lines), top, series [{name, col, pts [v | null]}], xt, yt}
   function lgRead(el) {
     if (!el || !el.querySelectorAll) return null;
@@ -22503,44 +22502,62 @@
   // the value of a line at x (a whole index, or halfway between 2): null if there is no point there and no point on both sides
   const lgAt = (S, x) => { const f = Math.floor(x); if (x === f) { if (S.pts[f] != null) return S.pts[f]; } else if (S.pts[f] != null && S.pts[f + 1] != null) return (S.pts[f] + S.pts[f + 1]) / 2;
     if (x === f && S.pts[f - 1] != null && S.pts[f + 1] != null) return (S.pts[f - 1] + S.pts[f + 1]) / 2; return null; };
-  // the graph drawn again. o.ringX: x indexes ringed in gold at the bottom; o.up [{x, si}]: a gold line up from the bottom to the line
+  // a soft tone of a line's color, for its cubes
+  const lgSoft = col => { const m = /^#([0-9a-f]{6})$/i.exec(col || ''); if (!m) return '#FFE08A'; return '#' + [0, 2, 4].map(i => Math.round(parseInt(m[1].slice(i, i + 2), 16) * .42 + 255 * .58).toString(16).padStart(2, '0')).join(''); };
+  // the graph drawn again, the same size and place in every step, with the card's 2 axis titles and every number of its scale.
+  // o.ringX: x indexes ringed in gold at the bottom; o.up [{x, si}]: a gold line up from the bottom to the line
   // (o.across: then across to the numbers); o.from {v, x}: a gold line across from v on the side to the line at x (o.down: then down);
-  // o.mark: v ringed on the side; o.cubes {si, u, at [x]}: cube towers at these x (o.string: the line as a string); o.pencil: x for a pencil;
+  // o.mark [v]: numbers ringed on the side; o.tickV: a gold tick on the side; o.names [si]: line names ringed;
+  // o.cubes [{si, u, at [x]}]: cube towers in the line's color at these x (o.string: the line as a string); o.pencil: x for a pencil;
   // o.ruler: v for a ruler across the whole graph
   function lgChart(G, o) {
-    o = o || {}; const n = G.xs.length, L = 270, PW = Math.min(470, Math.max(300, n * 52)), cw = PW / Math.max(n - 1, 1);
-    const longN = Math.max(...[G.top].map(v => fmt(v).length)), x0 = longN * 15 + 30, y0 = 24 + L, W = x0 + PW + 40, H = y0 + 52;
-    const vp = v => y0 - v / G.top * L, xp = x => x0 + 16 + x * (PW - 32) / Math.max(n - 1, 1);
+    o = o || {}; const n = G.xs.length, rows = G.top / G.d, L = Math.max(270, rows * 22), PW = Math.min(480, Math.max(310, n * 54)), gap = 40;
+    const longN = Math.max(...[G.top].map(v => fmt(v).length)), nameW = Math.max(0, ...G.series.map(S => (S.name || '').length * 11 + 22)), x0 = longN * 14 + 56, y0 = 34 + L, W = x0 + PW + 16 + nameW, H = y0 + 80;
+    const vp = v => y0 - v / G.top * L, xp = x => x0 + gap + x * (PW - gap - 16) / Math.max(n - 1, 1), cw = xp(1) - xp(0);
     let s = defs;
-    if (G.top / G.g <= 40) for (let v = G.g; v <= G.top; v += G.g) if (v % G.d) s += `<line x1="${x0}" x2="${x0 + PW}" y1="${vp(v)}" y2="${vp(v)}" stroke="#dbe1e8" stroke-width="1.2"/>`;
-    const lStep = G.top / G.d > 10 ? 2 * G.d : G.d;   // crowded: a number on every other line
+    if (G.top / G.g <= 40) for (let v = G.g; v <= G.top; v += G.g) if (v % G.d) s += `<line x1="${x0}" x2="${x0 + PW}" y1="${vp(v)}" y2="${vp(v)}" stroke="#c3ccd6" stroke-width="1.3" stroke-dasharray="4 4"/>`;
     for (let v = 0; v <= G.top; v += G.d) { const p = vp(v);
-      s += `<line x1="${x0}" x2="${x0 + PW}" y1="${p}" y2="${p}" stroke="#c9d1da" stroke-width="1.5"/>`;
-      if (o.mark === v) s += `<rect x="${x0 - 14 - fmt(v).length * 13 - 8}" y="${p - 18}" width="${fmt(v).length * 13 + 16}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
-      if (v % lStep === 0 || o.mark === v) s += txt(x0 - 12, p + 1, fmt(v), { size: 20, w: 600, anchor: 'end' }); }
-    if (o.mark != null && o.mark % G.d) s += `<path d="M${x0 - 16} ${vp(o.mark)}H${x0 + 6}" stroke="${GOLD}" stroke-width="5"/>`;
+      s += `<line x1="${x0}" x2="${x0 + PW}" y1="${p}" y2="${p}" stroke="#b9c3ce" stroke-width="1.5"/>`;
+      if ((o.mark || []).includes(v)) s += `<rect x="${x0 - 12 - fmt(v).length * 12 - 6}" y="${p - 14}" width="${fmt(v).length * 12 + 13}" height="28" rx="9" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      s += txt(x0 - 11, p + 1, fmt(v), { size: 19, w: 600, anchor: 'end' }); }
+    s += `<g transform="rotate(-90 16 ${y0 - L / 2})">${txt(16, y0 - L / 2, G.yt, { size: 17, w: 600, fill: '#44505E' })}</g>` + txt(x0 + PW / 2, y0 + 64, G.xt, { size: 17, w: 600, fill: '#44505E' });
+    if (o.tickV != null) s += `<path d="M${x0 - 9} ${vp(o.tickV)}H${x0 + 9}" stroke="${GOLD}" stroke-width="5"/>`;
     G.xs.forEach((c, i) => { s += `<line x1="${xp(i)}" x2="${xp(i)}" y1="${y0 - L}" y2="${y0}" stroke="#eef1f5" stroke-width="1.2"/>`;
-      if ((o.ringX || []).includes(i)) s += `<rect x="${xp(i) - Math.max(18, c.lab.length * 7 + 8)}" y="${y0 + 8}" width="${Math.max(36, c.lab.length * 14 + 16)}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      if ((o.ringX || []).includes(i)) s += `<rect x="${xp(i) - Math.max(18, c.lab.length * 7 + 6)}" y="${y0 + 9}" width="${Math.max(36, c.lab.length * 14 + 12)}" height="32" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
       s += txt(xp(i), y0 + 26, c.lab, { size: 19, w: 600 }); });
-    if (o.ruler != null) s += `<rect x="${x0 - 4}" y="${vp(o.ruler) - 5}" width="${PW + 12}" height="10" rx="3" fill="#FFE08A" fill-opacity=".55" stroke="${GOLD}" stroke-width="2"/>`;
-    [o.cubes, o.cubes2].forEach((cb, j) => { if (!cb) return; const S = G.series[cb.si], u = cb.u, ch = u / G.top * L, tw = Math.min(30, cw * (o.cubes2 ? .4 : .5)), dx = o.cubes2 ? (j ? 1 : -1) * (tw / 2 + 1) : 0;
+    const cbs = o.cubes || [];
+    cbs.forEach((cb, j) => { const S = G.series[cb.si], u = cb.u, ch = u / G.top * L, two = cbs.length > 1, tw = Math.min(34, cw * (two ? .42 : .56)), dx = two ? (j ? 1 : -1) * (tw / 2 + 1) : 0;
       cb.at.forEach(x => { const v = S.pts[x]; if (v == null) return;
-        for (let q = 0; q < v / u; q++) s += `<rect x="${xp(x) + dx - tw / 2}" y="${vp((q + 1) * u)}" width="${tw}" height="${ch}" fill="${LG_TOW[j]}" stroke="${INK}" stroke-width="1.3"/>`; }); });
-    (o.tick != null ? [o.tick] : []).forEach(x => { s += `<path d="M${xp(x)} ${y0 - 12}V${y0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+        for (let q = 0; q < v / u; q++) { const h = Math.min(1, v / u - q) * ch; s += `<rect x="${xp(x) + dx - tw / 2}" y="${vp(q * u) - h}" width="${tw}" height="${h}" fill="${lgSoft(S.col)}" stroke="${INK}" stroke-width="1.3"/>`; } }); });
+    if (o.ruler != null) s += `<rect x="${x0 - 4}" y="${vp(o.ruler) - 5}" width="${PW + 12}" height="10" rx="3" fill="#FFE08A" fill-opacity=".55" stroke="${GOLD}" stroke-width="2"/>`;
+    if (o.tick != null) s += `<path d="M${xp(o.tick)} ${y0 - 12}V${y0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`;
     if (o.pencil != null) s += `<path d="M${xp(o.pencil)} ${y0}V${y0 - L + 6}" stroke="#7B5E57" stroke-width="5" stroke-linecap="round"/>`;
-    G.series.forEach((S, si) => { const ps = S.pts.map((v, i) => v == null ? null : [xp(i), vp(v)]).filter(Boolean);
-      const col = o.string ? '#8D6E63' : (S.col || INK);
-      s += `<polyline points="${ps.map(p => p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="${o.string ? 4 : 3.5}" stroke-linejoin="round"/>`;
+    const ends = [], late = o.dot != null ? `<circle cx="${xp(o.dot.x)}" cy="${vp(lgAt(G.series[o.dot.si], o.dot.x))}" r="9" fill="${GOLD}" stroke="#fff" stroke-width="2"/>` : '';
+    G.series.forEach((S, si) => { const ps = S.pts.map((v, i) => v == null ? null : [xp(i), vp(v)]).filter(Boolean), col = S.col || INK;
+      s += `<polyline points="${ps.map(p => p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="${o.string ? 4.5 : 3.5}" stroke-linejoin="round"/>`;
       if (!o.string) ps.forEach(p => { s += `<circle cx="${p[0]}" cy="${p[1]}" r="5.5" fill="${col}" stroke="#fff" stroke-width="1.6"/>`; });
-      if (S.name) { const lp = ps[ps.length - 1]; s += txt(lp[0] - 4, lp[1] - 14, S.name, { size: 18, anchor: 'end', fill: col }); } });
+      if (S.name) { let ly = ps[ps.length - 1][1]; if (ends.some(e => Math.abs(e - ly) < 26)) ly = ends[0] + (ly < ends[0] ? -28 : 28); ends.push(ly); const lx = x0 + PW + 14;
+        if ((o.names || []).includes(si)) s += `<rect x="${lx - 8}" y="${ly - 16}" width="${S.name.length * 11 + 16}" height="32" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+        s += txt(lx, ly + 1, S.name, { size: 18, anchor: 'start', fill: col }); } });
     const dash = `stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" fill="none"`;
     (o.up || []).forEach(r => { const v = lgAt(G.series[r.si || 0], r.x), X = xp(r.x), Y = vp(v);
       s += o.across ? `<path d="M${X} ${y0}V${Y}H${x0 + 8}" ${dash} marker-end="url(#cpaAh)"/>` : `<path d="M${X} ${y0}V${Y + 8}" ${dash} marker-end="url(#cpaAh)"/>`; });
     if (o.from) { const X = xp(o.from.x), Y = vp(o.from.v);
       s += o.down ? `<path d="M${x0} ${Y}H${X}V${y0 - 6}" ${dash} marker-end="url(#cpaAh)"/>` : `<path d="M${x0} ${Y}H${X - 8}" ${dash} marker-end="url(#cpaAh)"/>`; }
-    s += `<path d="M${x0} ${y0 - L - 12}V${y0}H${x0 + PW + 14}" fill="none" stroke="${INK}" stroke-width="3"/>`;
-    if (o.cubes && o.cubes.u > 1) s += txt(x0 + PW / 2, 14, `1 cube = ${fmt(o.cubes.u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
+    s += `<path d="M${x0} ${y0 - L - 12}V${y0}H${x0 + PW + 6}" fill="none" stroke="${INK}" stroke-width="3"/>` + late;
+    if (cbs.length && cbs[0].u > 1) s += txt(x0 + PW / 2, 12, `1 cube = ${fmt(cbs[0].u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
     return svg(Math.round(W), Math.round(H), s);
+  }
+  // the towers taken off the graph: tw [{lab, v, col}], cubes of u (a half cube on top when it is needed); 2 towers: the extra cubes outlined
+  function lgTowers(tw, u) {
+    const mx = Math.max(...tw.map(t => t.v / u)), cs = Math.max(14, Math.min(30, Math.floor(270 / mx))), bw = 46, cw = Math.max(76, ...tw.map(t => t.lab.length * 11 + 18)), W = Math.max(200, 24 + tw.length * cw), base = 14 + mx * cs, H = base + 40 + (u > 1 ? 24 : 0), mn = tw.length > 1 ? Math.min(...tw.map(t => t.v / u)) : 1e9; let s = '';
+    tw.forEach((t, i) => { const cx = 12 + cw * (i + .5), x = cx - bw / 2, N = t.v / u;
+      for (let q = 0; q < N; q++) { const h = Math.min(1, N - q) * cs; s += `<rect x="${x}" y="${base - q * cs - h}" width="${bw}" height="${h}" fill="${lgSoft(t.col)}" stroke="${INK}" stroke-width="1.6"/>`; }
+      if (N > mn) s += `<rect x="${x - 4}" y="${base - N * cs - 4}" width="${bw + 8}" height="${(N - mn) * cs + 4}" rx="5" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="8 5"/>`;
+      s += txt(cx, base + 22, t.lab, { size: 19 }); });
+    s += `<line x1="8" x2="${W - 8}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
+    if (u > 1) s += txt(W / 2, base + 50, `1 cube = ${fmt(u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
+    return svg(W, H, s);
   }
   T.push({ id: 'line-graph', match(t, ctx) {
     ctx = ctx || {};
@@ -22550,7 +22567,7 @@
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|circle|Explain|explain|Which|choose|Choose|Yes|No|wrong|mistake|right\?|best|Plot|plot|Draw|draw|Graph|Join|Complete|scale|Count|count|Order|exact)\b|\bsays?\b|(?:^|[.?:]\s+)1\.\s|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see) => ({ type: 'line-graph', kind, make: quick ? [] : make, see: quick ? [see.qk] : see.steps });
+    const ret = (kind, make, see) => ({ type: 'line-graph', kind, make: quick ? [] : gdFill(make), see: quick ? [see.qk] : gdFill(see.steps) });
     // the question: up to the first sentence that ends in . or ?, plus "Go up ..." help
     const q = w.replace(/\s*(?:−\s*=|=)\s*/g, ' ').replace(/\s+(?:about)?\s*(?:°C|cm|m|km|liters|cars|year|months)?\s*$/, '').trim();
     const ql = q.toLowerCase();
@@ -22573,25 +22590,28 @@
     const xName = (() => { const u = unitOf(G.xt).toLowerCase(); if (u === "o'clock") return 'time'; if (u) return u.replace(/s$/, ''); return G.xt.toLowerCase().replace(/\s*\(.*$/, ''); })();
     const yName = G.yt.toLowerCase().replace(/\s*\(.*$/, '').trim();
     const D = G.d, Gs = G.g;
-    // how to read a number on the side
-    const readHow = v => {
-      if (v % D === 0) return 'It is right on a line with a number. Read the number.';
-      const lo = Math.floor(v / D) * D, k = D / Gs;
-      if (v % Gs === 0) return `It is on a small line. From ${fmt(lo)} to ${fmt(lo + D)} there are ${k} small steps, so each step is ${fmt(Gs)}. Start at ${fmt(lo)} and count up in ${fmt(Gs)}s.`;
-      return k > 1 ? `It is between 2 small lines. Each small step is ${fmt(Gs)}. Start at ${fmt(lo)}, count up in ${fmt(Gs)}s, then add half a step.` : `It is halfway between ${fmt(lo)} and ${fmt(lo + D)}.`;
+    // how to read a number on the side, and the picture for it: the 2 numbers around it ringed
+    const loOf = v => Math.floor(v / D) * D, off = v => v % D !== 0, arM = v => off(v) ? [loOf(v), loOf(v) + D] : [];
+    const readHow = v => { if (!off(v)) return 'It is right on a number. Read it.';
+      const lo = loOf(v), hi = `${fmt(lo)} and ${fmt(lo + D)}`;
+      if (v % Gs === 0) return `It is between ${hi}. Each small step is ${fmt(Gs)}. Count up from ${fmt(lo)}.`;
+      return D > Gs ? `It is between ${hi}. Each small step is ${fmt(Gs)}. Count up from ${fmt(lo)}, then add half a step.` : `It is halfway between ${hi}.`;
     };
     // the cube for the towers: every number is a whole number of cubes, 24 cubes at most
-    const cubeU = vs => { const top = Math.max(...vs, 1);
-      return [D, D / 2, D / 4, D / 5, D / 10, Gs, Gs / 2, 1].find(u => u >= 1 && u === Math.round(u) && vs.every(v => v % u === 0) && top / u <= 24 && u / G.top * 270 >= 7) || 0; };
+    const cubeU = vs => { const top = Math.max(...vs, 1), U = [D, D / 2, D / 4, D / 5, D / 10, Gs, Gs / 2, 1].filter(u => u >= 1 && u === Math.round(u));
+      return U.find(u => vs.every(v => v % u === 0) && top / u <= 16) || U.find(u => u % 2 === 0 && vs.every(v => v % (u / 2) === 0) && top / u <= 12) || U.find(u => vs.every(v => v % u === 0) && top / u <= 24) || 0; };
+    const halfU = (u, vs) => vs.some(v => v % u) ? ` Half a cube is ${fmt(u / 2)}.` : '', inU = (u, vs) => `${u > 1 ? ` in ${fmt(u)}s` : ''}.${halfU(u, vs)}`;
+    // 2 lines: which line is which color
+    const twoL = G.series.length > 1, nameStep = L => twoL ? [{ text: L.map(si => `Find the ${G.series[si].name} line. It is ${pcColName(G.series[si].col)}.`).join(' '), pic: () => lgChart(G, { names: L }) }] : [];
     const towers = (si, need, all0) => { const S = G.series[si], all = S.pts.map((v, i) => i).filter(i => S.pts[i] != null && S.pts[i] > 0);
       let u = cubeU(all.map(i => S.pts[i])), at = all;
       if (all0) return u ? { si, u, at, all: true } : null;   // every tower (when: a tower only at the answer would show it)
       if (!u || Math.max(...all.map(i => S.pts[i])) / u > 12 || all.length > 8) { at = need.filter(i => S.pts[i] > 0); u = cubeU(at.map(i => S.pts[i])); }
       return u && at.length ? { si, u, at, all: at.length === all.length } : null; };
     const xLab = i => G.mon ? G.xs[i].lab : oc ? `${G.xs[i].lab} o'clock` : `${xName} ${G.xs[i].lab}`;
-    const each = u => u === 1 ? '' : ` Each cube is ${fmt(u)}.`;
-    const mk1 = (tw, ring) => ({ text: tw.all ? `Make the graph with cubes. At each ${xName}, stack cubes up to the point.${each(tw.u)} Lay a string across the tops.`
-      : `Draw the graph big on paper. Stack cubes at ${cmdList(tw.at.map(xLab))} up to the line.${each(tw.u)} Lay a string along the line.`, pic: () => lgChart(G, { cubes: tw, string: true, ringX: ring || [] }) });
+    const each = u => u === 1 ? '' : ` Each cube is ${fmt(u)}.`, hv = tw => halfU(tw.u, tw.at.map(i => G.series[tw.si].pts[i]));
+    const mk1 = (tw, ring) => ({ text: tw.all ? `Make ${twoL ? `the ${G.series[tw.si].name} line` : 'the graph'} with cubes. At each ${xName}, stack cubes up to the point.${each(tw.u)}${hv(tw)} Lay a string across the tops.`
+      : `Draw the graph big on paper. Stack cubes at ${cmdList(tw.at.map(xLab))} up to the line.${each(tw.u)}${hv(tw)} Lay a string along the line.`, pic: () => lgChart(G, { cubes: [tw], names: twoL ? [tw.si] : [], string: true, ringX: ring || [] }) });
     const isWhen = /^(?:when was it|in which (?:day|week|year|month|hour|minute) (?:was|is|did))\b/.test(ql);
     const isEst = /^(?:there is no point for [a-z]+ \d+\. )?estimate the\b/.test(ql);
     const diffM = /^(?:find )?how (?:much|many) (warmer|colder|more|higher|taller|hotter|cooler)\b.*\bthan\b/.exec(ql);
@@ -22611,10 +22631,10 @@
       for (let i = 0; i < S.pts.length; i++) { const a = S.pts[i]; if (a == null) return null; const b = S.pts[i + 1]; if (b != null && Math.min(a, b) < v && v < Math.max(a, b)) return null; }
       const x = hit[0], vph = q.slice(vm.index, vm.index + vm[0].length).replace(/^\S+ \S+(?: \S+)? (?=\d)/, '');
       const tw = towers(si, [x], true); if (!tw) return null;
-      const s1 = { text: `Find ${vph} on the side. ${v % D === 0 ? 'It is a line with a number.' : v % Gs === 0 ? `It is between ${fmt(Math.floor(v / D) * D)} and ${fmt(Math.floor(v / D) * D + D)}: count up in ${fmt(Gs)}s from ${fmt(Math.floor(v / D) * D)}.` : Gs === D ? `It is halfway between ${fmt(Math.floor(v / D) * D)} and ${fmt(Math.floor(v / D) * D + D)}.` : `It is between 2 small lines: count up in ${fmt(Gs)}s from ${fmt(Math.floor(v / D) * D)}, then add half a step.`}`, pic: () => lgChart(G, { mark: v }) };
-      const s2 = { text: `Go across from ${vph} to ${SN(si)}. Then go down to the bottom.`, pic: () => lgChart(G, { mark: v, from: { v, x }, down: true }) };
-      return ret('when', [mk1(tw), { text: `Lay a ruler across at ${vph}. Find the tower that stops right at the ruler. Look under it.`, pic: () => lgChart(G, { cubes: tw, string: true, ruler: v }) }],
-        { steps: [s1, s2, { text: `So write the ${xName}.` }], qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s2.pic } });
+      const s1 = { text: `Find ${vph} on the side.${off(v) ? ` ${readHow(v)}` : ''}`, pic: () => lgChart(G, off(v) ? { mark: arM(v), tickV: v } : { mark: [v] }) }, mk = off(v) ? { mark: arM(v), tickV: v } : { mark: [v] };
+      const s2 = { text: `Go across from ${vph} to ${SN(si)}.`, pic: () => lgChart(G, Object.assign({ from: { v, x } }, mk)) }, s3 = { text: 'Then go down to the bottom.', pic: () => lgChart(G, Object.assign({ from: { v, x }, down: true }, mk)) };
+      return ret('when', [mk1(tw), { text: `Lay a ruler across at ${vph}. Find the tower that stops right at the ruler. Look under it.`, pic: () => lgChart(G, { cubes: [tw], string: true, ruler: v }) }],
+        { steps: nameStep([si]).concat([s1, s2, s3, { text: `So write the ${xName}.` }]), qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s3.pic } });
     }
     /* ---- the difference: 2 times on one line, or 2 lines at one time */
     if (diffM || grewM) {
@@ -22639,16 +22659,16 @@
       const tA = towers(A.si, two ? [A.x] : [A.x, B.x]), tB = two ? towers(B.si, [B.x]) : tA; if (!tA || !tB) return null;
       let u = two ? cubeU([va, vb]) : tA.u; if (!u) return null;
       const tw = two ? { si: A.si, u, at: [A.x] } : tA;
-      const make = two ? [{ text: `Make 2 cube towers for ${A.ph}: one up to the ${G.series[A.si].name} point and one up to the ${G.series[B.si].name} point.${each(u)}`, pic: () => lgChart(G, { cubes: { si: A.si, u, at: [A.x] }, cubes2: { si: B.si, u, at: [B.x] }, ringX: [A.x] }) },
-        { text: `Stand the 2 towers side by side. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.` }]
-        : [mk1(tw, [A.x, B.x]), { text: `Find the towers at ${A.ph} and at ${B.ph}. Stand them side by side. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.` }];
-      const so = `So subtract: the number for ${nmOf(big)} − the number for ${nmOf(small)}. Write the answer.`;
-      const r1 = { x: A.x, si: A.si }, r2 = { x: B.x, si: B.si };
-      const s1 = two ? { text: `Find ${A.ph} at the bottom. Go up to the ${G.series[A.si].name} line, then across to the side. ${readHow(va)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1], across: true }) }
-        : { text: `Find ${A.ph} at the bottom. Go up to the line, then across to the side. ${readHow(va)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1], across: true }) };
-      const s2 = two ? { text: `Now go up to the ${G.series[B.si].name} line, then across. ${readHow(vb)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1, r2], across: true }) }
-        : { text: `Do the same for ${B.ph}. ${readHow(vb)}`, pic: () => lgChart(G, { ringX: [A.x, B.x], up: [r1, r2], across: true }) };
-      return ret('difference', make, { steps: [s1, s2, { text: so }], qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: s2.pic } });
+      const cA = G.series[A.si].col, cB = G.series[B.si].col, cap1 = z => z[0].toUpperCase() + z.slice(1), side = () => lgTowers([{ lab: nmOf(A), v: va, col: cA }, { lab: nmOf(B), v: vb, col: cB }], tw.u), hf = inU(tw.u, [va, vb]);
+      const make = two ? [{ text: `Make 2 cube towers for ${A.ph}: one up to the ${G.series[A.si].name} point and one up to the ${G.series[B.si].name} point.${each(u)}`, pic: () => lgChart(G, { cubes: [{ si: A.si, u, at: [A.x] }, { si: B.si, u, at: [B.x] }], ringX: [A.x] }) },
+        { text: 'Stand the 2 towers side by side.', pic: side }, { text: `Count the extra cubes on the taller tower${hf}`, pic: side }]
+        : [mk1(tw, [A.x, B.x]), { text: `Take the towers at ${A.ph} and at ${B.ph}. Stand them side by side.`, pic: side }, { text: `Count the extra cubes on the taller tower${hf}`, pic: side }];
+      const r1 = { x: A.x, si: A.si }, r2 = { x: B.x, si: B.si }, rA = { ringX: [A.x], up: [r1], across: true }, rB = { ringX: two ? [A.x] : [A.x, B.x], up: [r1, r2], across: true };
+      const at = (P, first, v, R) => { const L = two ? `the ${G.series[P.si].name} line` : 'the line';
+        const go = first ? `Find ${P.ph} at the bottom. Go up to ${L}, then across.` : two ? `Now go up to ${L}, then across.` : `Do the same for ${P.ph}.`;
+        return off(v) ? [{ text: go, pic: () => lgChart(G, R) }, { text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [{ text: `${go} ${readHow(v)}`, pic: () => lgChart(G, R) }]; };
+      const steps = nameStep([A.si, B.si].filter((z, i, a) => a.indexOf(z) === i)).concat(at(A, true, va, rA), at(B, false, vb, rB), [{ text: 'Write the 2 numbers, the bigger one first.', pic: () => lgChart(G, rB) }, { text: 'Subtract.' }, { text: 'So write the number.' }]);
+      return ret('difference', make, { steps, qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: () => lgChart(G, rB) } });
     }
     /* ---- one reading (or an estimate between 2 points) */
     if (refs.length !== 1) return null;
@@ -22660,10 +22680,13 @@
       const lo = r.x % 1 ? Math.floor(r.x) : r.x - 1, hi = lo + (r.x % 1 ? 1 : 2);
       const where = r.x % 1 ? `It is halfway between ${G.xs[lo].lab} and ${G.xs[hi].lab}.` : `There is no point there.`;
       const tw = towers(si, [lo, hi]); if (!tw) return null;
-      const s1 = { text: `Find ${r.ph} at the bottom. ${where}`, pic: () => lgChart(G, { ringX: r.x % 1 ? [lo, hi] : [r.x], tick: r.x % 1 ? r.x : null }) };
-      const s2 = { text: `Go up to the line, between the points. Then go across to the side.`, pic: () => lgChart(G, { up: [{ x: r.x, si }], across: true }) };
-      return ret('estimate', [mk1(tw), { text: `Stand a pencil at ${r.ph}, between the towers. Mark where the string crosses the pencil. Read the number next to the mark.`, pic: () => lgChart(G, { cubes: tw, string: true, pencil: r.x }) }],
-        { steps: [s1, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } });
+      const rx = { ringX: r.x % 1 ? [lo, hi] : [r.x], tick: r.x % 1 ? r.x : null };
+      const s1 = { text: `Find ${r.ph} at the bottom. ${where}`, pic: () => lgChart(G, rx) };
+      const s2a = { text: 'Go up to the line, between the points.', pic: () => lgChart(G, Object.assign({ up: [{ x: r.x, si }] }, rx)) };
+      const s2 = { text: 'Then go across to the side.', pic: () => lgChart(G, Object.assign({ up: [{ x: r.x, si }], across: true }, rx)) };
+      const pen = () => lgChart(G, { cubes: [tw], string: true, pencil: r.x });
+      return ret('estimate', [mk1(tw), { text: `Stand a pencil at ${r.ph}, between the towers.`, pic: pen }, { text: 'Mark where the string crosses the pencil. Go across to the side. Read the number.', pic: () => lgChart(G, { cubes: [tw], string: true, pencil: r.x, dot: { x: r.x, si } }) }],
+        { steps: [s1, s2a, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } });
     }
     if (!have) return null;
     if (!/^(?:find (?:the |how )|go up from\b)/.test(ql)) return null;
@@ -22677,9 +22700,10 @@
       const sold = /^the ([a-z]+) sold$/.exec(pre); so = sold ? `So write how many ${sold[1]} were sold.` : `So write ${pre}.`; }
     const v = S.pts[r.x], tw = towers(si, [r.x]); if (!tw) return null;
     const s1 = { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}.`, pic: () => lgChart(G, { ringX: [r.x], up: [{ x: r.x, si }] }) };
-    const s2 = { text: `Then go across to the numbers on the side. ${readHow(v)}`, pic: () => lgChart(G, { ringX: [r.x], up: [{ x: r.x, si }], across: true }) };
-    return ret('read', [mk1(tw, [r.x]), { text: `Find the tower at ${r.ph}. Count its cubes${tw.u > 1 ? ` in ${fmt(tw.u)}s` : ''}.` }],
-      { steps: [s1, s2, { text: so }], qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } });
+    const R = { ringX: [r.x], up: [{ x: r.x, si }], across: true };
+    const s2 = { text: `Go across to the numbers on the side.${off(v) ? '' : ` ${readHow(v)}`}`, pic: () => lgChart(G, R) }, s3 = off(v) ? [{ text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [];
+    return ret('read', [mk1(tw, [r.x]), { text: `Take the tower at ${r.ph}. Count its cubes${inU(tw.u, [v])}`, pic: () => lgTowers([{ lab: r.ph, v, col: S.col }], tw.u) }],
+      { steps: nameStep([si]).concat([s1, s2], s3, [{ text: so }]), qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } });
   } });
 
   /* ---------------------------------------------------------------- times-as-many: times as many, scaling, multiplicative comparison (G1-G5)
