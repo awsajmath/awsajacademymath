@@ -12,7 +12,7 @@ const S = [
   {"l": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths", "s": 17, "p": 0, "key": "youdo-0", "c": {"k": "decimalgrid", "shaded": 10, "shaded2": 6, "show": "hidden"}, "kind": "add-unlike", "eq": "1/10 + 6/100 = 16/100", "a": "10/100 + 6/100 = 16/100"},
   {"l": "g3-tenths-on-a-number-line", "s": 18, "p": 0, "key": "youdo-0", "c": {"k": "decimalgrid", "grid": 10, "shaded": 2}, "kind": "arrow", "eq": "Missing = 0.20.50.9", "a": "0.2; 0.5; 0.9"},
   {"l": "g4-order-and-compare-decimals-same-number-of-decimal-places", "s": 11, "p": null, "key": "wedo-2", "c": {"k": "decimalgrid", "shaded": 31}, "kind": "claim", "eq": "0.299<0.312", "a": "No. 3 tenths are more than 2 tenths, so 0.312 is greater."},
-  {"l": "g4-percentages-as-fractions", "s": 16, "p": 1, "key": "youdo-3", "c": {"k": "decimalgrid", "shaded": 50}, "kind": "compare", "eq": "50%>5/10025%<50/100", "a": "50% > 5/100 . 25% < 50/100 . 40/100 = 40%."},
+  {"l": "g4-percentages-as-fractions", "s": 9, "p": null, "key": "wedo-0", "c": {"k": "decimalgrid", "shaded": 41}, "kind": "compare", "eq": "41%=41/100", "a": "41/100 . 41% = 41/100 (=)."},
   {"l": "g5-area-and-perimeter", "s": 1, "p": 2, "key": "warm-2", "c": {"k": "decimalgrid", "shaded": 25}, "kind": "convert", "eq": "1/4 = 0.25", "a": ""},
   {"l": "g3-tenths-on-a-place-value-chart", "s": 10, "p": null, "key": "wedo-1", "c": {"k": "decimalgrid", "grid": 10, "shaded": 6}, "kind": "count", "eq": "Count in tenths:1.11.2", "a": "1, 1.1, 1.2"},
   {"l": "g4-understand-percentages", "s": 10, "p": null, "key": "wedo-1", "c": {"k": "decimalgrid", "shaded": 60}, "kind": "decimal", "eq": "Shaded = 60%", "a": "No. Each part is 10%: 60%."},

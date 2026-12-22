@@ -184,6 +184,8 @@
     }
     /* ---------------- reading the problem */
     const NM = { 1: 'whole', 2: 'half', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth', 10: 'tenth', 11: 'eleventh', 12: 'twelfth', 13: 'thirteenth', 14: 'fourteenth', 15: 'fifteenth', 16: 'sixteenth', 18: 'eighteenth', 20: 'twentieth', 24: 'twenty-fourth', 25: 'twenty-fifth', 30: 'thirtieth', 40: 'fortieth', 50: 'fiftieth', 60: 'sixtieth', 100: 'hundredth', 1000: 'thousandth' };
+    [17, 19].forEach(d => { NM[d] = d === 17 ? 'seventeenth' : 'nineteenth'; });
+    ['twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'].forEach((t, i) => { NM[(i + 2) * 10] = NM[(i + 2) * 10] || t.slice(0, -1) + 'ieth'; ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth'].forEach((o, j) => { NM[(i + 2) * 10 + j + 1] = `${t}-${o}`; }); });
     const U = (d, n) => n === 1 ? NM[d] || d + 'th' : d === 2 ? 'halves' : (NM[d] || d + 'th') + 's';
     const WN = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
     const WD = { half: 2, halves: 2, quarter: 4, quarters: 4 }; Object.keys(NM).forEach(d => { if (+d > 1) { WD[NM[d]] = +d; WD[NM[d] + 's'] = +d; } });
@@ -797,7 +799,7 @@
     /* the plan for a problem, or null. key: the tool; cfg: its set-up (used for a picture problem: "What fraction is shaded?") */
     function plan(Q, cfg, key) {
       if (!Q || !Q.q) return null; cfg = cfg || {}; gridKey = ['decimalgrid', 'percentgrid', 'thousandgrid'].includes(key);
-      const raw = Q.q.replace(/★+/g, ' ').replace(/_{2,}/g, ' [] ').replace(/([a-z)\]?!])\.(?=\d)/gi, '$1. ').replace(/(\d)\.(?=\d*\.\d)/g, '$1. ').replace(/([÷×] \d+)\.(?=\d+(?: \d+\/\d+)? [÷×] )/g, '$1. ').replace(/\{(\d+)\} (\d+)(?= ?(?:[{;]|$))/g, '{$1/$2}').replace(/\s+/g, ' ').trim();
+      const raw = Q.q.replace(/★+/g, ' ').replace(/_{2,}/g, ' [] ').replace(/([a-z)\]?!<>=}%])\.(?=\d)/gi, '$1. ').replace(/(\d)\.(?=\d*\.\d)/g, '$1. ').replace(/([÷×] \d+)\.(?=\d+(?: \d+\/\d+)? [÷×] )/g, '$1. ').replace(/\{(\d+)\} (\d+)(?= ?(?:[{;]|$))/g, '{$1/$2}').replace(/\s+/g, ' ').trim();
       if (TURN.test(raw) || Q.pic.join('|').includes('10|11|12') && /1\|2\|3\|4\|5\|6\|7/.test(Q.pic.join('|')) || (/\b[NESW]\b\|/.test(Q.pic.join('|')) && Q.pic.includes('N'))) return null;
       if (/\bround(s|ed|ing)?\b|dotted line|squares? cover|centimeter|to the nearest|area model|\bbase.ten\b/i.test(raw)) return null;
       const isDec0 = ['decimalgrid', 'percentgrid', 'thousandgrid'].includes(key), q = units(raw).replace(/(\d+\/10{1,3}) and (\d+\/10{1,3})\b/g, (m, a, b) => isDec0 && !/as tenths/i.test(raw) ? a + ' + ' + b + (/\[\d*\.\d+\]/.test(raw) || !Q.A || /\d\.\d/.test(Q.A) ? ' = [0.0]' : '') : m), pw0 = /part-?whole|\bbond\b/i.test(raw), fr0 = /\d\/\d/.test(String(Q.pf)) || !Q.pic.some(t => /\d\.\d/.test(t)) , pt = picText(Q.pic, Q.pf, { pw: pw0, fr: fr0 }), pt2 = picText(Q.pic, Q.pf, { pw: pw0, fr: fr0, alt: true });
