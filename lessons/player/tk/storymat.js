@@ -16,7 +16,13 @@
   const { esc, clamp, int, NS, R2S, HELPBTN, size } = TK.util;
   const W = 600, H = 360, TOP = 54, TX = 452, TY = TOP + 8, TW = 140, TH = 96;
   const C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
+  // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
+  const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
+    return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const isQ = v => typeof v === 'string' && v.trim() === '?';
+  // "Now there are 8", "Now 7", "make 7": how many now
+  const nowOf = t => { const x = String(t || '').replace(/\s+/g, ' '), m = x.match(/\bnow (?:there (?:are|is) |he has |she has |has )?(\d{1,2})\b/i) || x.match(/\b(\d{1,2}) (?:are )?(?:left )?now\b/i) || x.match(/\bto make (\d{1,2})(?:\.\d|\b)/i); return m ? +m[1] : null; };
   const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
   // the few pictures the lessons name that tk/p1.js has not got (each in a 100 x 100 box)
   const SW = 'stroke="#1f2a37" stroke-width="3"';
@@ -44,7 +50,7 @@
     return ['come', 'go away'];
   }
   const third = v => v.replace(/^(\w+)/, m => /[^aeiou]y$/.test(m) ? m.slice(0, -1) + 'ies' : /(s|sh|ch|x|o)$/.test(m) ? m + 'es' : m + 's');
-  const word = (s, n) => { const w = String(s.item || 'counter').toLowerCase(); return /^(fish|sheep|deer)$/.test(w) ? w : P1.kindWord(w, n); };
+  const word = (s, n) => { const w = String(s.item || 'counter').toLowerCase(); return /^(fish|sheep|deer)$/.test(w) ? w : w === 'sweet' ? (n === 1 ? 'candy' : 'candies') : P1.kindWord(w, n); };
   // the numbers of the story: a at first, b change, n now (b may be the question)
   function nums(s) { const b = s.b; return { a: s.a, b, n: s.act === 'leave' ? s.a - b : s.a + b }; }
   // where each item sits: scene slots in rows of 5 (fives help counting), the box at the top right for coming / gone
@@ -88,8 +94,11 @@
       const qa = isQ(cfg.start), qb = isQ(cfg.change), ans = int(cfg.answer, NaN);
       const a = clamp(qa ? (Number.isFinite(ans) ? ans : 3) : int(cfg.start, 3), 0, 20);
       let b = clamp(qb ? (Number.isFinite(ans) ? ans : 1) : int(cfg.change, 1), 0, 20);
+      // the change is the "?" and the set-up does not say it: the words do ("First 9. Now 7.", "Draw more to make 7")
+      let nb = false;
+      if (qb && !Number.isFinite(ans)) { let t = ''; try { t = TK.textOf(TK.probEl()); } catch (e) { t = ''; } const r = nowOf(cfg._words || t); if (r != null && (act === 'leave' ? r <= a : r >= a)) b = Math.abs(r - a); else nb = true; }
       if (act === 'leave') b = Math.min(b, a); else b = Math.min(b, 20 - a);
-      const s = { scene: String(cfg.scene || 'plate'), item: String(cfg.item || 'counter'), a, b, act, qa, qb, ph: 0, cnt: 0, rev: {} };
+      const s = { scene: String(cfg.scene || 'plate'), item: String(cfg.item || 'counter'), a, b, act, qa, qb, nb, ph: 0, cnt: 0, rev: {} };
       s.in = itemsAt(s, 0);
       if (!cfg.hideNow) s.rev.n = true;
       if (!qb) s.rev.b = true;
@@ -108,33 +117,39 @@
     },
     shows(ctx) { const s = ctx.s, out = [String(s.a)]; if (ctx.shown('b')) out.push(String(s.b)); if (ctx.shown('n')) out.push(String(inN(s))); for (let k = 1; k <= s.cnt; k++) out.push(String(k)); return out; },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) {
-      const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || s0.qa) return null;
+    demo(ctx, P) {
+      const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || s0.qa || s0.nb) return null;
+      if (/= [−–-] \d+ =|then .* (?:eats|gives|loses) \d+ more/i.test((P && P.text) || '')) return null;      // two changes: this mat has one
       const s = s0, { a, b, n } = nums(s), [vin, vout] = verbs(s), pl = PLACE[s.scene] || 'here', leave = s.act === 'leave';
       const W1 = k => word(s, k), opS = leave ? '−' : '+';
-      const set = (S, ph, cnt, more) => { S.ph = ph; S.in = itemsAt(S, ph); S.cnt = cnt || 0; S.mark = more || 0; };
+      const set = (S, ph, cnt, more) => { S.cb = false; S.ph = ph; S.in = itemsAt(S, ph); S.cnt = cnt || 0; S.mark = more || 0; };
       const moved = () => { const L = []; for (let i = 0; i < (leave ? a : a + b); i++) if (leave ? i >= a - b : i >= a) L.push(i); return L; };
       const steps = [
-        { say: `First: ${SP('y', a)} ${W1(a)} ${a === 1 ? 'is' : 'are'} ${pl}.`, run: S => set(S, 0, 0, 1) },
+        { say: `First: ${SP('y', a)} ${W1(a)} ${a === 1 ? 'is' : 'are'} ${pl}.`, run: S => set(S, 0, 0, 1), anim: c => def.appear(c, '[data-it]', a) },
         { say: s.qb ? (leave ? `Then some ${W1(2)} ${vout}.` : `Then some more ${W1(2)} ${vin}.`)
           : leave ? `Then ${SP('o', b)} ${W1(b)} ${b === 1 ? (/^are /.test(vout) ? vout.replace(/^are /, 'is ') : third(vout)) : vout}.`
           : s.act === 'together' ? `Then put ${SP('o', b)} more with them.`
           : `Then ${SP('o', b)} more ${b === 1 ? (/^are /.test(vin) ? vin.replace(/^are /, 'is ') : third(vin)) : vin}.`,
           run: S => { set(S, 1, 0, 2); S.rev.b = !s.qb; }, anim: c => def.hopIn(c, moved()) },
-        // a big start and a small change: count on (or back) from the start, as the lessons teach (1 more: the next number)
-        (!s.qb && a > 5 && b <= 3 && b > 0)
-          ? { say: `Now count ${leave ? 'back' : 'on'} from ${a}: ${Array.from({ length: b }, (_, k) => leave ? a - k - 1 : a + k + 1).slice(0, -1).concat([SP('a', n)]).join(', ')}.`, run: S => { set(S, 2, 0, 2); S.rev.n = true; } }
-          : { say: `Now count ${leave ? 'what is left' : 'them all'}: ${n <= 12 ? Array.from({ length: n }, (_, k) => k + 1).slice(0, -1).concat([SP('a', n)]).join(', ') : SP('a', n)}.`, run: S => { set(S, 2, n, 2); S.rev.n = true; } },
       ];
-      if (s.qb) steps.push({ say: `${leave ? 'How many went?' : 'How many came?'} Count the ${leave ? 'gone' : 'new'} ones: ${SP('a', b)}.<br>So ${a} ${opS} ${SP('a', b)} = ${n}.`, run: S => { set(S, 2, n, 2); S.rev.n = true; S.rev.b = true; } });
-      else steps.push({ say: (leave ? `${SP('y', a)} take away ${SP('o', b)} is ${SP('a', n)}.` : `${SP('y', a)} and ${SP('o', b)} more make ${SP('a', n)}.`) + `<br>So ${a} ${opS} ${b} = ${SP('a', n)}.`, run: S => { set(S, 2, 0, 2); S.rev.n = true; } });
+      // a big start and a small change: count on (or back) from the start, as the lessons teach (1 more: the next number)
+      const on = !s.qb && a > 5 && b <= 3 && b > 0, up = Array.from({ length: n }, (_, k) => k + 1), by = Array.from({ length: b }, (_, k) => leave ? a - k - 1 : a + k + 1);
+      const listed = (L, c) => (L.length > 12 ? L.slice(0, 2).concat('…', L.slice(-1)) : L).map((x, i, Z) => i === Z.length - 1 ? SP(c, x) : x).join(', ').replace('…,', '…');
+      const it = W1(2), why = leave ? `${b} ${b === 1 ? 'is' : 'are'} gone. ${n} ${n === 1 ? 'is' : 'are'} left.` : `The ${it} are all in one group now.`;
+      const echo = leave ? `<b>${a}</b> take away <b>${b}</b> is <b>${n}</b>.` : `<b>${a}</b> and <b>${b}</b> make <b>${n}</b>.`;
+      if (s.qb) {
+        steps.push({ say: `Now there ${n === 1 ? 'is' : 'are'} ${SP('y', n)}. How many ${leave ? 'went' : 'came'}?`, run: S => { set(S, 2, 0, 1); S.rev.n = true; S.rev.b = false; }, anim: c => def.appear(c, '[data-it]', 0) });
+        steps.push({ say: b ? `Count the ${leave ? 'gone' : 'new'} ones: ${listed(Array.from({ length: b }, (_, k) => k + 1), 'a')}. ${a} ${opS} ${SP('a', b)} = ${n}.` : `None ${leave ? 'went' : 'came'}: ${SP('a', 0)}.`, run: S => { set(S, 2, 0, 2); S.cb = true; S.rev.n = true; S.rev.b = true; }, anim: c => def.appear(c, '[data-cb]', b) });
+        steps[3].say += TK.EQ.end(`${a} ${opS} ${b} = ${n}, so ${b} ${leave ? 'went' : 'came'}.`, echo);
+      } else steps.push({ say: (n ? on ? `Now count ${leave ? 'back' : 'on'} from ${a}: ${listed(by, 'a')}. ` : `Now count ${leave ? 'what is left' : 'them all'}: ${listed(up, 'a')}. ` : 'Now there are none. ') + `${a} ${opS} ${b} = ${SP('a', n)}.` + TK.EQ.end(why, echo),
+        run: S => { set(S, 2, n && !on ? n : 0, 2); S.cb = on && !leave; S.rev.n = true; }, anim: c => def.appear(c, '[data-cn], [data-cb]', n) });
       const eq = done => `${TK.EQ.g(a)}${TK.EQ.op(leave ? '-' : '+')}${s.qb ? TK.EQ.a(b, done) : `<span class="eq-o">${b}</span>`}<span class="eq-op">=</span>${s.qb ? TK.EQ.g(n) : TK.EQ.a(n, done)}`;
       return { eq, steps, hidden: true };
     },
     // the items that move in this step bounce from the box into the scene (join) or out to the box (leave)
     hopIn(ctx, idx) {
       const s = ctx.s, G = geo(s), leave = s.act === 'leave', svg = ctx.v.box.querySelector('svg'); if (!svg || !svg.animate) return null;
-      const anims = [];
+      const mq = seqOf(svg); if (!mq) return null;
       idx.forEach((i, k) => {
         const el = svg.querySelector(`[data-it="${i}"]`); if (!el || !el.animate) return;
         const j = !leave && idx.length > 1 ? k : outIdx(s, i), [sx, sy] = G.slot(i), [tx, ty] = G.tslot(j);
@@ -142,9 +157,16 @@
         const kf = leave
           ? [{ transform: `translate(${from[0]}px,${from[1]}px)` }, { transform: `translate(${from[0] * 0.5}px,${from[1] * 0.5 + up}px)`, offset: 0.5 }, { transform: 'translate(0,0)', offset: 0.8 }, { transform: 'translate(0,-8px)', offset: 0.9 }, { transform: 'translate(0,0)' }]
           : [{ transform: `translate(${from[0]}px,${from[1]}px)` }, { transform: `translate(${from[0] * 0.5}px,${from[1] * 0.5 + up}px)`, offset: 0.5 }, { transform: 'translate(0,0)', offset: 0.8 }, { transform: 'translate(0,-12px)', offset: 0.9 }, { transform: 'translate(0,0)' }];
-        anims.push(el.animate(kf, { duration: 900, delay: k * 280, easing: 'ease-in-out', fill: 'backwards' }));
+        mq.go(el, kf, k * 280, 900, 'ease-in-out');
       });
-      return { stop() { anims.forEach(a => { try { a.finish(); } catch (e) { /* */ } }); } };
+      return mq.play();
+    },
+    // things come in one after another (the items at first, the count numbers); nothing new: the items light up in turn
+    appear(ctx, sel, n) {
+      const svg = ctx.svg(), mq = seqOf(svg); if (!mq) return null; let L = [...svg.querySelectorAll(sel)];
+      if (n) L.forEach((e, i) => mq.go(e, [{ opacity: 0, transform: 'translate(0px,-14px)' }, { opacity: 1, transform: 'none' }], i * Math.min(260, 2600 / L.length), 320));
+      if (!n || !L.length) [...svg.querySelectorAll('[data-it]')].forEach((e, i) => mq.go(e, [{ opacity: 1 }, { opacity: 0.3 }, { opacity: 1 }], i * 90, 420));
+      return mq.play();
     },
     draw(ctx) {
       const s = ctx.s, G = geo(s), leave = s.act === 'leave', show = ctx.mode === 'show';
@@ -160,12 +182,14 @@
       for (let i = 0; i < tot; i++) {
         const inn = s.in[i], mover = leave ? i >= s.a - s.b : i >= s.a, j = outIdx(s, i);
         const [x, y] = inn ? G.slot(i) : G.tslot(j), z = inn ? G.sz : G.bsz;
-        const ring = s.mark && (s.mark === 1 ? !mover && inn : true) ? (mover ? [C_O, C_OB] : [C_Y, C_YB]) : null;
+        if (show && s.qb && !inn && !leave && !ctx.shown('b')) continue;      // how many will come is the question
+        const ring = s.mark && (s.mark === 1 ? inn : true) ? (mover && !(leave && inn) ? [C_O, C_OB] : [C_Y, C_YB]) : null;
         const hideQ = mover && s.qb && !ctx.shown('b') && s.ph > 0 && show;
         g += `<g data-it="${i}" class="sm-it"><rect class="w2-hit" x="${x - 4}" y="${y - 4}" width="${z + 8}" height="${z + 8}" rx="12" fill="transparent"/>` +
           (ring && inn ? `<circle cx="${x + z / 2}" cy="${y + z / 2}" r="${z * 0.6}" fill="${ring[0]}" stroke="${ring[1]}" stroke-width="3"/>` : '') +
           `<g opacity="${!inn ? 0.55 : 1}">${pic(s.item, x, y, z)}</g>` + (hideQ && !inn ? '' : '') + '</g>';
-        if (inn && s.cnt) { k++; if (k <= s.cnt) g += `<g pointer-events="none"><circle cx="${x + z / 2}" cy="${y - 6}" r="16" fill="#fff" stroke="#1d2733" stroke-width="2"/><text x="${x + z / 2}" y="${y + 1}" text-anchor="middle" font-size="22" font-weight="800" fill="${k === s.cnt && ctx.shown('n') ? '#1857b8' : '#1d2733'}">${k}</text></g>`; }
+        if (s.cb && mover && ctx.mode === 'show') { const c = s.qb ? i - (leave ? s.a - s.b : s.a) + 1 : i + 1, last = s.qb ? c === s.b : i === tot - 1; g += `<g data-cb="${c}" pointer-events="none"><circle cx="${x + z / 2}" cy="${inn ? y - 4 : y + z + 6}" r="${inn ? 16 : 11}" fill="#fff" stroke="#1d2733" stroke-width="2"/><text x="${x + z / 2}" y="${inn ? y + 3 : y + z + 11}" text-anchor="middle" font-size="${inn ? 22 : 15}" font-weight="800" fill="${last ? '#1857b8' : '#1d2733'}">${c}</text></g>`; }
+        if (inn && s.cnt) { k++; if (k <= s.cnt) g += `<g data-cn="${k}" pointer-events="none"><circle cx="${x + z / 2}" cy="${y - 6}" r="16" fill="#fff" stroke="#1d2733" stroke-width="2"/><text x="${x + z / 2}" y="${y + 1}" text-anchor="middle" font-size="22" font-weight="800" fill="${k === s.cnt && ctx.shown('n') ? '#1857b8' : '#1d2733'}">${k}</text></g>`; }
       }
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="A story: ${esc(TABS[s.ph])}, ${inN(s)} ${esc(word(s, 2))} ${esc(PLACE[s.scene] || '')}">${g}</svg>`;
       size(ctx, W, H);
