@@ -1,6 +1,6 @@
 # pie-chart: problem list for L5 (Write it pass)
 
-29 problems in 3 lessons (by grade: G5 29). Template: lessons/player/cpa_types.js, pie-chart. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+29 problems in 3 lessons (by grade: G5 29). Template: lessons/player/cpa_types.js, pie-chart. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps. Every step has a picture.
 
 
 ## g5-draw-pie-charts
@@ -8,184 +8,253 @@
   - S: The colored part is 1 of 4 equal parts. Share 40 into 4 equal parts.
 - **ido-0** (full): 36 children chose a fruit. Find the degrees for each fruit. 360° ÷ 36 = °
   - M: Get 36 counters, 1 for each child. Put them in a ring around a paper circle, fruit by fruit.
-  - M: The 36 counters share the full turn, 360°. Each counter gets 360° ÷ 36. For each fruit, count its counters and multiply.
-  - S: A full turn is 360°. There are 36 children, so each child gets the same angle: 360° ÷ 36.
-  - S: Look at the apple row: it is done for you. Do the same for each fruit: its children × the angle for 1 child.
+  - M: The 36 counters share the full turn, 360°. Divide to find the angle for 1 counter: 360° ÷ 36.
+  - M: For each fruit, count its counters. Multiply by the angle for 1 counter.
+  - S: A full turn is 360°. There are 36 children. Each child gets the same angle.
+  - S: Find the angle for 1 child: 360° ÷ 36.
+  - S: Look at the apple row: it is done for you. For each fruit, multiply its children by the angle for 1 child.
   - S: Check: all the angles add to 360°.
   - S: So write the degrees for each fruit.
 - **ido-1** (full): Draw the pie chart: apple 100°, banana 50°, grapes 30°, orange 180°.
   - M: Cut out a paper circle. Draw a line from the center to the top.
-  - M: Put the protractor on the center, along the line. Mark 100° and draw a line from the center. Start the next angle from the new line.
+  - M: Put the center of the protractor on the dot. Put 0 on the line.
+  - M: Mark 100°.
+  - M: Draw a line from the center to the mark. Color the apple piece.
+  - M: Turn the protractor to the new line. Measure the next angle.
   - S: The angles add to 360°, a full turn: 100 + 50 + 30 + 180.
-  - S: Put the center of the protractor on the dot and 0 on the line to the top. Mark 100°. Draw a line from the center: that is the apple sector.
-  - S: Now measure from the line you drew: 50° and 30°. The part left is orange.
+  - S: Put the center of the protractor on the dot. Put 0 on the line.
+  - S: Mark 100°.
+  - S: Draw the line. This is the apple sector.
+  - S: Turn the protractor to the new line. Measure 50° and 30° the same way. The part left is orange.
   - S: So draw each sector and label it with its name.
 - **wedo-0** (full): 40 children chose a sport: running 1/2 , swimming 1/8 , cycling 1/4 , rowing 1/8 . Draw the pie chart on the circle in 8 parts. Write each angle.
   - M: Lay out a fraction circle of 8 eighths. Each piece is 1/8.
-  - M: Put a 1/2 piece on the circle. Count how many eighths it covers. Then color that many parts for each sport.
+  - M: Put a 1/2 piece on the circle. Count how many eighths it covers.
+  - M: Color the parts for running. Do the same for each sport.
   - S: The circle has 8 equal parts. Each part is 1/8 of the circle.
   - S: Write each fraction in eighths: 1/2 = ?/8 and 1/4 = ?/8.
-  - S: 1 part is 360° ÷ 8. The angle of each sector is its parts × that.
+  - S: Color the parts for running first. Start at the line to the top.
+  - S: Find the angle of 1 part: 360° ÷ 8.
+  - S: For each sector, multiply its parts by the angle of 1 part.
   - S: So color the parts for each sport and write each angle.
 - **youdo-3** (line): ★★ 36 children chose a sport. Complete the table.
   - M: Get 36 counters, 1 for each child. Put them in a ring around a paper circle, sport by sport.
-  - M: The 36 counters share the full turn, 360°. Each counter gets 360° ÷ 36. For each sport, count its counters and multiply.
-  - S: A full turn is 360°. There are 36 children, so each child gets the same angle: 360° ÷ 36.
-  - S: Look at the football row: it is done for you. Do the same for each sport: its children × the angle for 1 child.
+  - M: The 36 counters share the full turn, 360°. Divide to find the angle for 1 counter: 360° ÷ 36.
+  - M: For each sport, count its counters. Multiply by the angle for 1 counter.
+  - S: A full turn is 360°. There are 36 children. Each child gets the same angle.
+  - S: Find the angle for 1 child: 360° ÷ 36.
+  - S: Look at the football row: it is done for you. For each sport, multiply its children by the angle for 1 child.
   - S: Check: all the angles add to 360°.
   - S: So write the degrees for each sport.
 - **exit-0** (pill): 24 children chose a color. Complete the table. 360° ÷ 24 = °
   - M: Get 24 counters, 1 for each child. Put them in a ring around a paper circle, color by color.
-  - M: The 24 counters share the full turn, 360°. Each counter gets 360° ÷ 24. For each color, count its counters and multiply.
-  - S: A full turn is 360°. There are 24 children, so each child gets the same angle: 360° ÷ 24.
-  - S: For each color: multiply its children by the angle for 1 child.
+  - M: The 24 counters share the full turn, 360°. Divide to find the angle for 1 counter: 360° ÷ 24.
+  - M: For each color, count its counters. Multiply by the angle for 1 counter.
+  - S: A full turn is 360°. There are 24 children. Each child gets the same angle.
+  - S: Find the angle for 1 child: 360° ÷ 24.
+  - S: For each color, multiply its children by the angle for 1 child.
   - S: Check: all the angles add to 360°.
   - S: So write the degrees for each color.
 - **youdo-2** (line): ★ 40 children chose a fruit: apple 1/4 , banana 1/8 , orange 3/8 , pear 1/4 . Color the pie chart. Write the key.
   - M: Lay out a fraction circle of 8 eighths. Each piece is 1/8.
-  - M: Put a 1/4 piece on the circle. Count how many eighths it covers. Then color that many parts for each fruit.
+  - M: Put a 1/4 piece on the circle. Count how many eighths it covers.
+  - M: Color the parts for apple. Do the same for each fruit.
   - S: The circle has 8 equal parts. Each part is 1/8 of the circle.
   - S: Write each fraction in eighths: 1/4 = ?/8.
+  - S: Color the parts for apple first. Start at the line to the top.
   - S: So color the parts for each fruit and write the key.
 - **youdo-5** (line): ★★ Draw the pie chart: football 120°, swimming 90°, running 80°, basketball 70°.
   - M: Cut out a paper circle. Draw a line from the center to the top.
-  - M: Put the protractor on the center, along the line. Mark 120° and draw a line from the center. Start the next angle from the new line.
+  - M: Put the center of the protractor on the dot. Put 0 on the line.
+  - M: Mark 120°.
+  - M: Draw a line from the center to the mark. Color the football piece.
+  - M: Turn the protractor to the new line. Measure the next angle.
   - S: The angles add to 360°, a full turn: 120 + 90 + 80 + 70.
-  - S: Put the center of the protractor on the dot and 0 on the line to the top. Mark 120°. Draw a line from the center: that is the football sector.
-  - S: Now measure from the line you drew: 90° and 80°. The part left is basketball.
+  - S: Put the center of the protractor on the dot. Put 0 on the line.
+  - S: Mark 120°.
+  - S: Draw the line. This is the football sector.
+  - S: Turn the protractor to the new line. Measure 90° and 80° the same way. The part left is basketball.
   - S: So draw each sector and label it with its name.
 
 ## g5-pie-charts-with-percentages
 - **ido-1** (full): 200 children chose an activity. Find how many more chose football than dancing. more children
-  - M: Cut a paper circle into 20 equal pieces. Each piece is 5%. The whole circle is all 200 children.
-  - M: Share the 200 children equally onto the 20 pieces: 200 ÷ 20 on each. Then count what is on the football and dancing pieces.
+  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%. Cut 1 tenth in half. Each half is 5%.
+  - M: Share the 200 children equally onto the 10 tenths, with place value counters. A half piece gets half.
+  - M: Count what is on the football pieces and on the dancing piece. Find how many more.
   - S: The whole circle is 100%: all 200 children.
-  - S: Football is 20% and dancing is 5%. 20% is 2 lots of 10%. 5% is half of 10%.
-  - S: Find 10% first: 200 ÷ 10.
-  - S: So find the number for football and for dancing. Subtract and write how many more chose football.
+  - S: Football is 20% and dancing is 5%.
+  - S: Find 10%: 200 ÷ 10.
+  - S: Football: 20% is 2 times 10%. Multiply by 2.
+  - S: Dancing: 5% is half of 10%. Divide by 2.
+  - S: Subtract the 2 numbers.
+  - S: So write how many more chose football.
 - **ido-2** (full): The blue part is 25%. It is worth 30. Find the total. Total =
-  - M: Lay out a fraction circle of 4 fourths. Each piece is 25%. Put 30 counters on 1 piece.
+  - M: Lay out a fraction circle of 4 fourths. Each piece is 25%.
+  - M: Put 30 on 1 piece, with place value counters.
   - M: Put the same on each of the other pieces. Count all the counters: that is the whole.
   - S: The blue part is 25%: 1 of 4 equal parts. 4 × 25% = 100%, the whole.
   - S: Each part is worth the same: 30.
-  - S: So multiply 30 × 4 and write the total.
+  - S: Multiply 30 × 4.
+  - S: So write the total.
 - **wedo-0** (full): 40 children chose a fruit. Find how many chose each fruit. Apple Banana
-  - M: Lay out a fraction circle of 4 fourths. Each piece is 25%. The whole circle is all 40 children.
-  - M: Share the 40 children equally onto the 4 pieces: 40 ÷ 4 on each. Then count what is on the apple and banana pieces.
+  - M: Lay out a fraction circle of 4 fourths. Each piece is 25%.
+  - M: Share the 40 children equally onto the 4 fourths, with place value counters.
+  - M: Count what is on the apple and banana pieces.
   - S: The whole circle is 100%: all 40 children.
-  - S: Apple is 50% and banana is 25%. 50% is 2 fourths (a half). 25% is 1 fourth.
-  - S: Find 1 fourth first: 40 ÷ 4.
-  - S: So find 50% and 25% of 40 and write how many chose apple and banana.
+  - S: Apple is 50% and banana is 25%.
+  - S: Apple: 50% is half. 40 ÷ 2.
+  - S: Banana: 25% is 1 fourth. 40 ÷ 4.
+  - S: So write how many chose apple and banana.
 - **wedo-1** (line): A 10% part is worth 9. Find the total. Total =
-  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%. Put 9 counters on 1 piece.
+  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%.
+  - M: Put 9 on 1 piece.
   - M: Put the same on each of the other pieces. Count all the counters: that is the whole.
   - S: A 10% part is 1 of 10 equal parts. 10 × 10% = 100%, the whole.
   - S: Each part is worth the same: 9.
-  - S: So multiply 9 × 10 and write the total.
+  - S: Multiply 9 × 10.
+  - S: So write the total.
 - **youdo-0** (line): ★ 100 children chose a game. Find how many chose chess. Chess: children
-  - M: Cut a paper circle into 20 equal pieces. Each piece is 5%. The whole circle is all 100 children.
-  - M: Share the 100 children equally onto the 20 pieces: 100 ÷ 20 on each. Then count what is on the chess pieces.
+  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%. Cut 1 tenth in half. Each half is 5%.
+  - M: Share the 100 children equally onto the 10 tenths, with place value counters. A half piece gets half.
+  - M: Count what is on the chess pieces.
   - S: The whole circle is 100%: all 100 children.
-  - S: Chess is 40%. 40% is 4 lots of 10%.
-  - S: Find 10% first: 100 ÷ 10.
-  - S: So take 4 lots of 10% and write how many children chose chess.
+  - S: Chess is 40%.
+  - S: Find 10%: 100 ÷ 10.
+  - S: 40% is 4 times 10%. Multiply by 4.
+  - S: So write how many children chose chess.
 - **youdo-3** (line): ★★ 80 people chose a sport. Find how many chose football and basketball. Football Basketball
-  - M: Cut a paper circle into 20 equal pieces. Each piece is 5%. The whole circle is all 80 people.
-  - M: Share the 80 people equally onto the 20 pieces: 80 ÷ 20 on each. Then count what is on the football and basketball pieces.
+  - M: Lay out fraction circle pieces: 1 fourth for football and 4 tenths for basketball. The whole circle is all 80 people.
+  - M: Put 80 ÷ 4 on a fourth. Put 80 ÷ 10 on each tenth.
+  - M: Count what is on the football and basketball pieces.
   - S: The whole circle is 100%: all 80 people.
-  - S: Football is 25% and basketball is 40%. 25% is 2 lots of 10% and half of 10% more. 40% is 4 lots of 10%.
-  - S: Find 10% first: 80 ÷ 10.
-  - S: So find 25% and 40% of 80 and write how many chose football and basketball.
+  - S: Football is 25% and basketball is 40%.
+  - S: Football: 25% is 1 fourth. 80 ÷ 4.
+  - S: Find 10%: 80 ÷ 10.
+  - S: Basketball: 40% is 4 times 10%. Multiply by 4.
+  - S: So write how many chose football and basketball.
 - **youdo-6** (line): ★★★ The 5% part is worth 4. Find the number in the 40% part. 40% =
-  - M: Cut a paper circle into 20 equal pieces. Each piece is 5%. Put 4 counters on 1 piece.
-  - M: 40% is 8 pieces. Put 4 on each of the 8 pieces and count them.
+  - M: Cut a paper circle into 20 equal pieces. Each piece is 5%.
+  - M: Put 4 counters on 1 piece.
+  - M: 40% is 8 pieces. Put 4 on each of the 8 pieces. Count them all.
   - S: The 5% part is worth 4.
-  - S: 40% is 8 lots of 5%: 8 × 5% = 40%. Each of those parts is worth 4.
-  - S: So multiply 4 × 8 and write the number in the 40% part.
+  - S: 40% is 8 times 5%. Each of those 8 parts is worth 4.
+  - S: Multiply 4 × 8.
+  - S: So write the number in the 40% part.
 - **exit-0** (pill): 200 children chose an activity. Football is 20%. Find how many chose football. children
-  - M: Lay out a fraction circle of 5 fifths. Each piece is 20%. The whole circle is all 200 children.
-  - M: Share the 200 children equally onto the 5 pieces: 200 ÷ 5 on each. Then count what is on the football piece.
+  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%.
+  - M: Share the 200 children equally onto the 10 tenths, with place value counters.
+  - M: Count what is on the football pieces.
   - S: The whole circle is 100%: all 200 children.
-  - S: Football is 20%. 20% is 2 lots of 10%.
-  - S: Find 10% first: 200 ÷ 10.
-  - S: So take 2 lots of 10% and write how many children chose football.
+  - S: Football is 20%.
+  - S: Find 10%: 200 ÷ 10.
+  - S: 20% is 2 times 10%. Multiply by 2.
+  - S: So write how many children chose football.
 - **exit-1** (pill): A 10% part is worth 12. Find the total. Total =
-  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%. Put 12 counters on 1 piece.
+  - M: Lay out a fraction circle of 10 tenths. Each piece is 10%.
+  - M: Put 12 on 1 piece, with place value counters.
   - M: Put the same on each of the other pieces. Count all the counters: that is the whole.
   - S: A 10% part is 1 of 10 equal parts. 10 × 10% = 100%, the whole.
   - S: Each part is worth the same: 12.
-  - S: So multiply 12 × 10 and write the total.
+  - S: Multiply 12 × 10.
+  - S: So write the total.
 - **youdo-1** (line): ★ Find the missing percent. C = %
   - M: Lay out a fraction circle of 10 tenths. Each piece is 10%. Cover A with 5 pieces and B with 3 pieces.
   - M: Count the pieces left over for C. Each one is 10%.
   - S: The whole circle is 100%.
   - S: Add the percents you know: 50% + 30%.
-  - S: So take that away from 100% and write C.
+  - S: Take that away from 100%.
+  - S: So write C.
 - **youdo-2** (line): ★ 60 children chose a club. The games club is 50%. Find how many chose games. children
-  - M: Lay out a fraction circle of 2 halves. Each piece is 50%. The whole circle is all 60 children.
-  - M: Share the 60 children equally onto the 2 pieces: 60 ÷ 2 on each. Then count what is on the games piece.
+  - M: Lay out a fraction circle of 2 halves. Each piece is 50%.
+  - M: Share the 60 children equally onto the 2 halves, with place value counters.
+  - M: Count what is on the games piece.
   - S: The whole circle is 100%: all 60 children.
-  - S: Games is 50%. 50% is 1/2.
-  - S: Find half: 60 ÷ 2.
+  - S: Games is 50%.
+  - S: 50% is half. 60 ÷ 2.
   - S: So write how many children chose games.
 - **youdo-4** (line): ★★ The 20% part is worth 16. Find the total. Total =
-  - M: Lay out a fraction circle of 5 fifths. Each piece is 20%. Put 16 counters on 1 piece.
+  - M: Lay out a fraction circle of 5 fifths. Each piece is 20%.
+  - M: Put 16 on 1 piece, with place value counters.
   - M: Put the same on each of the other pieces. Count all the counters: that is the whole.
   - S: A 20% part is 1 of 5 equal parts. 5 × 20% = 100%, the whole.
   - S: Each part is worth the same: 16.
-  - S: So multiply 16 × 5 and write the total.
+  - S: Multiply 16 × 5.
+  - S: So write the total.
 
 ## g5-read-and-interpret-pie-charts
 - **pre-1** (quick): What fraction of the circle is blue?
   - S: Count all 5 equal parts. Find the blue part. Count its equal parts.
 - **ido-2** (full): 56 children chose a juice. How many chose mango or apple? 4/8 + 1/8 = 5/8 5/8 of 56 =
   - M: Lay out a fraction circle of 8 eighths in the colors of the chart. The whole circle is all 56 children.
-  - M: Share the 56 equally onto the 8 pieces. Then count what is on the mango and apple pieces.
+  - M: Share the 56 equally onto the 8 pieces.
+  - M: Count what is on the mango and apple pieces.
   - S: The whole circle is all 56 children. It is cut into 8 equal parts.
   - S: Find mango and apple in the key. Together they are 5 of the 8 parts: 5/8 of 56.
-  - S: Find 1 part first: 56 ÷ 8.
-  - S: So multiply 1 part by 5 and write how many children chose mango or apple.
+  - S: Find 1 part: 56 ÷ 8.
+  - S: Multiply 1 part by 5.
+  - S: So write how many children chose mango or apple.
 - **wedo-0** (full): There are 5 palm trees in the park. How many trees are there altogether? Altogether: trees
-  - M: Build the pie chart with 6 sixths in the colors of the chart. Put 5 counters on the palm piece.
+  - M: Build the pie chart with 6 sixths in the colors of the chart.
+  - M: Put 5 on the palm piece.
   - M: Every piece gets the same. Put the same on all the other pieces. Count all the counters.
+  - S: Read the story two times.
+  - S: Circle 5 palm trees.
   - S: The circle has 6 equal parts. Palm is 1 part: 5 trees.
-  - S: So multiply 5 by 6 and write how many trees there are altogether.
+  - S: Every part is worth the same.
+  - S: Multiply 5 × 6.
+  - S: So write how many trees there are altogether.
 - **wedo-1** (line): 56 children chose a juice. What fraction did NOT choose lemon? ___
   - M: Build the pie chart with fraction circle pieces: 8 eighths, in the colors of the chart.
-  - M: Take away the lemon pieces. Count the pieces that are left, then count all the pieces.
+  - M: Take away the lemon pieces. Count the pieces that are left.
+  - M: Count all the pieces in the circle.
   - S: The circle is cut into 8 equal parts. Each part is 1/8.
-  - S: Find lemon in the key. The children who did NOT choose it are in all the other sectors. Count their parts.
-  - S: So write the fraction: the parts that are not lemon over all 8 parts.
+  - S: Find lemon in the key. The children who did NOT choose it are in all the other sectors.
+  - S: Count the parts in the other sectors.
+  - S: Write the parts that are not lemon over all 8 parts.
+  - S: So write the fraction.
 - **youdo-1** (line): ★ What fraction of the children chose grapes? ___
   - M: Build the pie chart with fraction circle pieces: 8 eighths, in the colors of the chart.
-  - M: Pull out the pieces for grapes. Count them, then count all the pieces.
+  - M: Pull out the pieces for grapes. Count them.
+  - M: Count all the pieces in the circle.
   - S: The circle is cut into 8 equal parts. Each part is 1/8.
   - S: Find grapes in the key. Find its sector and count its parts.
-  - S: So write the fraction: the grapes parts over all 8 parts.
+  - S: Write the grapes parts over all 8 parts.
+  - S: So write the fraction.
 - **youdo-3** (line): ★★ 1,200 people said how many TVs they have. How many people have 2 TVs? 3/10 of 1,200 =
   - M: Lay out a fraction circle of 10 tenths in the colors of the chart. The whole circle is all 1,200 people.
-  - M: Share the 1,200 equally onto the 10 pieces, with place value counters. Then count what is on the 2 TVs pieces.
+  - M: Share the 1,200 equally onto the 10 pieces, with place value counters.
+  - M: Count what is on the 2 TVs pieces.
   - S: The whole circle is all 1,200 people. It is cut into 10 equal parts.
   - S: Find 2 TVs in the key. Its sector is 3 of the 10 parts: 3/10 of 1,200.
-  - S: Find 1 part first: 1,200 ÷ 10.
-  - S: So multiply 1 part by 3 and write how many people have 2 TVs.
+  - S: Find 1 part: 1,200 ÷ 10.
+  - S: Multiply 1 part by 3.
+  - S: So write how many people have 2 TVs.
 - **exit-0** (pill): 100 children said how many TVs they have. How many children have 1 TV? 3/5 of 100 =
   - M: Lay out a fraction circle of 5 fifths in the colors of the chart. The whole circle is all 100 children.
-  - M: Share the 100 equally onto the 5 pieces, with place value counters. Then count what is on the 1 TV pieces.
+  - M: Share the 100 equally onto the 5 pieces, with place value counters.
+  - M: Count what is on the 1 TV pieces.
   - S: The whole circle is all 100 children. It is cut into 5 equal parts.
   - S: Find 1 TV in the key. Its sector is 3 of the 5 parts: 3/5 of 100.
-  - S: Find 1 part first: 100 ÷ 5.
-  - S: So multiply 1 part by 3 and write how many children have 1 TV.
+  - S: Find 1 part: 100 ÷ 5.
+  - S: Multiply 1 part by 3.
+  - S: So write how many children have 1 TV.
 - **youdo-5** (line): ★★ 1,200 people said how many TVs they have. What fraction have fewer than 3 TVs? Write it in its simplest form. ___
   - M: Build the pie chart with fraction circle pieces: 10 tenths, in the colors of the chart.
-  - M: Pull out the pieces for 1 TV and 2 TVs. Count them, then count all the pieces.
+  - M: Pull out the pieces for 1 TV and 2 TVs. Count them.
+  - M: Count all the pieces in the circle.
   - S: The circle is cut into 10 equal parts. Each part is 1/10.
   - S: Fewer than 3 TVs means 1 TV and 2 TVs. Find their sectors and count their parts.
-  - S: So write those parts over all 10 parts, then write it in its simplest form.
+  - S: Write those parts over all 10 parts.
+  - S: Write it in its simplest form. Divide the top and the bottom by the same number.
+  - S: So write the fraction.
 - **youdo-7** (line): ★★★ A bag has red, blue and yellow counters. There are 30 red counters. How many yellow counters are there? Yellow: counters
-  - M: Build the pie chart with 6 sixths in the colors of the chart. Share 30 counters equally onto the 2 red pieces.
-  - M: Put the same number on each yellow piece. Count the yellow counters.
+  - M: Build the pie chart with 6 sixths in the colors of the chart.
+  - M: Share 30 equally onto the 2 red pieces, with place value counters.
+  - M: Put the same on each yellow piece. Count what is on the yellow pieces.
+  - S: Read the story two times.
+  - S: Circle 30 red counters.
   - S: The circle has 6 equal parts. Red is 2 parts: 30 counters.
   - S: Find 1 part: 30 ÷ 2.
-  - S: Yellow is 3 parts.
-  - S: So multiply 1 part by 3 and write how many yellow counters.
+  - S: Every part is worth the same. Yellow is 3 parts.
+  - S: Multiply 1 part by 3.
+  - S: So write how many yellow counters.

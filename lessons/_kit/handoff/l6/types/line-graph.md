@@ -1,62 +1,75 @@
 # line-graph: problem list for L5 (Write it pass)
 
-26 problems in 3 lessons (by grade: G3 9, G4 8, G5 9). Template: lessons/player/cpa_types.js, line-graph. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+26 problems in 3 lessons (by grade: G3 9, G4 8, G5 9). Template: lessons/player/cpa_types.js, line-graph. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps. Every step has a picture.
 
 
 ## g3-interpret-line-graphs
 - **ido-0** (full): Find the temperature at 10 o'clock. Go up to the line, then across. °C
   - M: Make the graph with cubes. At each time, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
-  - M: Find the tower at 10 o'clock. Count its cubes in 5s.
+  - M: Take the tower at 10 o'clock. Count its cubes in 5s.
   - S: Find 10 o'clock at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is on a small line. From 20 to 30 there are 2 small steps, so each step is 5. Start at 20 and count up in 5s.
+  - S: Go across to the numbers on the side.
+  - S: It is between 20 and 30. Each small step is 5. Count up from 20.
   - S: So write the temperature.
 - **ido-1** (full): When was it 35 °C? Go across to the line, then down.
   - M: Make the graph with cubes. At each time, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
   - M: Lay a ruler across at 35 °C. Find the tower that stops right at the ruler. Look under it.
-  - S: Find 35 °C on the side. It is between 30 and 40: count up in 5s from 30.
-  - S: Go across from 35 °C to the line. Then go down to the bottom.
+  - S: Find 35 °C on the side. It is between 30 and 40. Each small step is 5. Count up from 30.
+  - S: Go across from 35 °C to the line.
+  - S: Then go down to the bottom.
   - S: So write the time.
 - **wedo-0** (full): How much warmer is it at 12 o'clock than at 8 o'clock? − =
   - M: Make the graph with cubes. At each time, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
-  - M: Find the towers at 12 o'clock and at 8 o'clock. Stand them side by side. Count the extra cubes on the taller tower in 5s.
-  - S: Find 12 o'clock at the bottom. Go up to the line, then across to the side. It is on a small line. From 30 to 40 there are 2 small steps, so each step is 5. Start at 30 and count up in 5s.
-  - S: Do the same for 8 o'clock. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for 12 o'clock − the number for 8 o'clock. Write the answer.
+  - M: Take the towers at 12 o'clock and at 8 o'clock. Stand them side by side.
+  - M: Count the extra cubes on the taller tower in 5s.
+  - S: Find 12 o'clock at the bottom. Go up to the line, then across.
+  - S: It is between 30 and 40. Each small step is 5. Count up from 30.
+  - S: Do the same for 8 o'clock. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **wedo-1** (line): There is no point for day 5. Estimate the height on day 5. about cm
   - M: Make the graph with cubes. At each day, stack cubes up to the point. Each cube is 2. Lay a string across the tops.
-  - M: Stand a pencil at day 5, between the towers. Mark where the string crosses the pencil. Read the number next to the mark.
+  - M: Stand a pencil at day 5, between the towers.
+  - M: Mark where the string crosses the pencil. Go across to the side. Read the number.
   - S: Find day 5 at the bottom. There is no point there.
-  - S: Go up to the line, between the points. Then go across to the side.
+  - S: Go up to the line, between the points.
+  - S: Then go across to the side.
   - S: So write about how much the height is.
 - **youdo-0** (line): ★ Find the temperature at 11 o'clock. °C
   - M: Make the graph with cubes. At each time, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
-  - M: Find the tower at 11 o'clock. Count its cubes in 5s.
+  - M: Take the tower at 11 o'clock. Count its cubes in 5s.
   - S: Find 11 o'clock at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the temperature.
 - **youdo-1** (line): ★ Find the height of the plant on day 3. cm
   - M: Make the graph with cubes. At each day, stack cubes up to the point. Each cube is 2. Lay a string across the tops.
-  - M: Find the tower at day 3. Count its cubes in 2s.
+  - M: Take the tower at day 3. Count its cubes in 2s.
   - S: Find day 3 at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the height of the plant.
 - **youdo-3** (line): ★★ How much did the plant grow from day 1 to day 7? − =
   - M: Make the graph with cubes. At each day, stack cubes up to the point. Each cube is 2. Lay a string across the tops.
-  - M: Find the towers at day 1 and at day 7. Stand them side by side. Count the extra cubes on the taller tower in 2s.
-  - S: Find day 1 at the bottom. Go up to the line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Do the same for day 7. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for day 7 − the number for day 1. Write the answer.
+  - M: Take the towers at day 1 and at day 7. Stand them side by side.
+  - M: Count the extra cubes on the taller tower in 2s.
+  - S: Find day 1 at the bottom. Go up to the line, then across. It is right on a number. Read it.
+  - S: Do the same for day 7. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **exit-0** (pill): Find the height of the tree in year 2. m
   - M: Draw the graph big on paper. Stack cubes at year 2 up to the line. Lay a string along the line.
-  - M: Find the tower at year 2. Count its cubes.
+  - M: Take the tower at year 2. Count its cubes.
   - S: Find year 2 at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is halfway between 10 and 12.
+  - S: Go across to the numbers on the side.
+  - S: It is halfway between 10 and 12.
   - S: So write the height of the tree.
 - **exit-1** (pill): In which year was the tree 7 m? year
   - M: Make the graph with cubes. At each year, stack cubes up to the point. Lay a string across the tops.
   - M: Lay a ruler across at 7 m. Find the tower that stops right at the ruler. Look under it.
   - S: Find 7 m on the side. It is halfway between 6 and 8.
-  - S: Go across from 7 m to the line. Then go down to the bottom.
+  - S: Go across from 7 m to the line.
+  - S: Then go down to the bottom.
   - S: So write the year.
 
 ## g4-read-and-interpret-line-graphs
@@ -64,99 +77,128 @@
   - S: Find week 3 at the bottom. Go up to the line, then across to the side.
 - **ido-0** (full): Find how many more cars were sold in March than in January. − =
   - M: Make the graph with cubes. At each month, stack cubes up to the point. Each cube is 500. Lay a string across the tops.
-  - M: Find the towers at March and at January. Stand them side by side. Count the extra cubes on the taller tower in 500s.
-  - S: Find March at the bottom. Go up to the line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Do the same for January. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for March − the number for January. Write the answer.
+  - M: Take the towers at March and at January. Stand them side by side.
+  - M: Count the extra cubes on the taller tower in 500s.
+  - S: Find March at the bottom. Go up to the line, then across. It is right on a number. Read it.
+  - S: Do the same for January. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **ido-1** (full): Estimate the heart rate at 2 and a half minutes. about
-  - M: Draw the graph big on paper. Stack cubes at minute 2 and minute 3 up to the line. Each cube is 5. Lay a string along the line.
-  - M: Stand a pencil at 2 and a half minutes, between the towers. Mark where the string crosses the pencil. Read the number next to the mark.
+  - M: Draw the graph big on paper. Stack cubes at minute 2 and minute 3 up to the line. Each cube is 10. Half a cube is 5. Lay a string along the line.
+  - M: Stand a pencil at 2 and a half minutes, between the towers.
+  - M: Mark where the string crosses the pencil. Go across to the side. Read the number.
   - S: Find 2 and a half minutes at the bottom. It is halfway between 2 and 3.
-  - S: Go up to the line, between the points. Then go across to the side.
+  - S: Go up to the line, between the points.
+  - S: Then go across to the side.
   - S: So write about how much the heart rate is.
 - **wedo-0** (full): Find how much the heart rate went up from minute 0 to minute 1. − =
   - M: Draw the graph big on paper. Stack cubes at minute 0 and minute 1 up to the line. Each cube is 10. Lay a string along the line.
-  - M: Find the towers at minute 0 and at minute 1. Stand them side by side. Count the extra cubes on the taller tower in 10s.
-  - S: Find minute 0 at the bottom. Go up to the line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Do the same for minute 1. It is on a small line. From 60 to 80 there are 4 small steps, so each step is 5. Start at 60 and count up in 5s.
-  - S: So subtract: the number for minute 1 − the number for minute 0. Write the answer.
+  - M: Take the towers at minute 0 and at minute 1. Stand them side by side.
+  - M: Count the extra cubes on the taller tower in 10s.
+  - S: Find minute 0 at the bottom. Go up to the line, then across. It is right on a number. Read it.
+  - S: Do the same for minute 1.
+  - S: It is between 60 and 80. Each small step is 5. Count up from 60.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **wedo-1** (line): Find how much warmer Doha is than London in April. − =
   - M: Make 2 cube towers for April: one up to the Doha point and one up to the London point. Each cube is 5.
-  - M: Stand the 2 towers side by side. Count the extra cubes on the taller tower in 5s.
-  - S: Find April at the bottom. Go up to the Doha line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Now go up to the London line, then across. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for Doha − the number for London. Write the answer.
+  - M: Stand the 2 towers side by side.
+  - M: Count the extra cubes on the taller tower in 5s.
+  - S: Find the Doha line. It is red. Find the London line. It is blue.
+  - S: Find April at the bottom. Go up to the Doha line, then across. It is right on a number. Read it.
+  - S: Now go up to the London line, then across. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **youdo-0** (line): ★ Find the height at week 5. cm
-  - M: Draw the graph big on paper. Stack cubes at week 5 up to the line. Each cube is 10. Lay a string along the line.
-  - M: Find the tower at week 5. Count its cubes in 10s.
+  - M: Make the graph with cubes. At each week, stack cubes up to the point. Each cube is 10. Half a cube is 5. Lay a string across the tops.
+  - M: Take the tower at week 5. Count its cubes in 10s.
   - S: Find week 5 at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the height.
 - **youdo-3** (line): ★★ Find how much the heart rate went up from minute 3 to minute 4. − =
-  - M: Draw the graph big on paper. Stack cubes at minute 3 and minute 4 up to the line. Each cube is 5. Lay a string along the line.
-  - M: Find the towers at minute 3 and at minute 4. Stand them side by side. Count the extra cubes on the taller tower in 5s.
-  - S: Find minute 3 at the bottom. Go up to the line, then across to the side. It is on a small line. From 80 to 100 there are 4 small steps, so each step is 5. Start at 80 and count up in 5s.
-  - S: Do the same for minute 4. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for minute 4 − the number for minute 3. Write the answer.
+  - M: Draw the graph big on paper. Stack cubes at minute 3 and minute 4 up to the line. Each cube is 10. Half a cube is 5. Lay a string along the line.
+  - M: Take the towers at minute 3 and at minute 4. Stand them side by side.
+  - M: Count the extra cubes on the taller tower in 10s. Half a cube is 5.
+  - S: Find minute 3 at the bottom. Go up to the line, then across.
+  - S: It is between 80 and 100. Each small step is 5. Count up from 80.
+  - S: Do the same for minute 4. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **youdo-1** (line): ★ Find the cars sold in April. cars
   - M: Make the graph with cubes. At each month, stack cubes up to the point. Each cube is 500. Lay a string across the tops.
-  - M: Find the tower at April. Count its cubes in 500s.
+  - M: Take the tower at April. Count its cubes in 500s.
   - S: Find April at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write how many cars were sold.
 
 ## g5-line-graphs
 - **ido-0** (full): Find how far the bike has gone after 2 hours. km
   - M: Make the graph with cubes. At each hour, stack cubes up to the point. Each cube is 4. Lay a string across the tops.
-  - M: Find the tower at 2 hours. Count its cubes in 4s.
+  - M: Take the tower at 2 hours. Count its cubes in 4s.
   - S: Find 2 hours at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write how far the bike has gone.
 - **wedo-0** (full): Find the height of the plant after 3 weeks. cm
   - M: Draw the graph big on paper. Stack cubes at week 3 up to the line. Lay a string along the line.
-  - M: Find the tower at 3 weeks. Count its cubes.
+  - M: Take the tower at 3 weeks. Count its cubes.
   - S: Find 3 weeks at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the height of the plant.
 - **wedo-1** (line): Find how much water is in the tank after 1 minute. liters
   - M: Make the graph with cubes. At each minute, stack cubes up to the point. Each cube is 10. Lay a string across the tops.
-  - M: Find the tower at 1 minute. Count its cubes in 10s.
+  - M: Take the tower at 1 minute. Count its cubes in 10s.
   - S: Find 1 minute at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write how much water is in the tank.
 - **youdo-0** (line): ★ Find how far the bike has gone after 1 hour. km
   - M: Make the graph with cubes. At each hour, stack cubes up to the point. Each cube is 4. Lay a string across the tops.
-  - M: Find the tower at 1 hour. Count its cubes in 4s.
+  - M: Take the tower at 1 hour. Count its cubes in 4s.
   - S: Find 1 hour at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write how far the bike has gone.
 - **youdo-1** (line): ★ Find the height of the plant after 5 weeks. cm
   - M: Draw the graph big on paper. Stack cubes at week 5 up to the line. Lay a string along the line.
-  - M: Find the tower at 5 weeks. Count its cubes.
+  - M: Take the tower at 5 weeks. Count its cubes.
   - S: Find 5 weeks at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the height of the plant.
 - **youdo-2** (line): ★ Find the temperature in Doha in April. °C
-  - M: Make the graph with cubes. At each month, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
-  - M: Find the tower at April. Count its cubes in 5s.
+  - M: Make the Doha line with cubes. At each month, stack cubes up to the point. Each cube is 5. Lay a string across the tops.
+  - M: Take the tower at April. Count its cubes in 5s.
+  - S: Find the Doha line. It is red.
   - S: Find April at the bottom. Go up to the Doha line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write the temperature in Doha.
 - **youdo-3** (line): ★★ Find how much the plant grew from week 1 to week 4. − = cm
   - M: Draw the graph big on paper. Stack cubes at week 1 and week 4 up to the line. Lay a string along the line.
-  - M: Find the towers at week 1 and at week 4. Stand them side by side. Count the extra cubes on the taller tower.
-  - S: Find week 1 at the bottom. Go up to the line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Do the same for week 4. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for week 4 − the number for week 1. Write the answer.
+  - M: Take the towers at week 1 and at week 4. Stand them side by side.
+  - M: Count the extra cubes on the taller tower.
+  - S: Find week 1 at the bottom. Go up to the line, then across. It is right on a number. Read it.
+  - S: Do the same for week 4. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
 - **exit-0** (pill): Find how far the bike has gone after 5 hours. km
   - M: Make the graph with cubes. At each hour, stack cubes up to the point. Each cube is 4. Lay a string across the tops.
-  - M: Find the tower at 5 hours. Count its cubes in 4s.
+  - M: Take the tower at 5 hours. Count its cubes in 4s.
   - S: Find 5 hours at the bottom. Go up to the line.
-  - S: Then go across to the numbers on the side. It is right on a line with a number. Read the number.
+  - S: Go across to the numbers on the side. It is right on a number. Read it.
   - S: So write how far the bike has gone.
 - **exit-1** (line): Find how much colder London is than Doha in March. − = °C
   - M: Make 2 cube towers for March: one up to the London point and one up to the Doha point. Each cube is 5.
-  - M: Stand the 2 towers side by side. Count the extra cubes on the taller tower in 5s.
-  - S: Find March at the bottom. Go up to the London line, then across to the side. It is right on a line with a number. Read the number.
-  - S: Now go up to the Doha line, then across. It is right on a line with a number. Read the number.
-  - S: So subtract: the number for Doha − the number for London. Write the answer.
+  - M: Stand the 2 towers side by side.
+  - M: Count the extra cubes on the taller tower in 5s.
+  - S: Find the London line. It is blue. Find the Doha line. It is red.
+  - S: Find March at the bottom. Go up to the London line, then across. It is right on a number. Read it.
+  - S: Now go up to the Doha line, then across. It is right on a number. Read it.
+  - S: Write the 2 numbers, the bigger one first.
+  - S: Subtract.
+  - S: So write the number.
+
+## Card faults
+- g5-line-graphs youdo-3: the key said 9 − 4 = 5. The card's graph reads 4 at week 1 and 12 at week 4. Fixed on 22 Dec to 12 − 4 = 8 in the lesson, sheet page, guide, Write it, materials and their sources. The printed sheet.pdf does not show the key, but its first answer box is still 1 digit wide.
+- tests/rung-statistics-data-g5, item rung-postb-6 (and FORM_REPHRASED.md): the same graph and question still has the old wrong key 9; 4; 5. It should be 12; 4; 8. Not changed: assessments are off limits here.
