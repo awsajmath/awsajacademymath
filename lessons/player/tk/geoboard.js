@@ -19,6 +19,10 @@
      angles       look at each corner, then the square corners marked green: how many right angles.
      name         count the sides, then what names it (right angles, equal sides, parallel sides, corners), the name in blue.
      draw         a shape to draw ("Draw a hexagon"): stretch the band peg by peg, close it, count sides and corners.
+     area ...     (22 Dec) area by rows, half squares, two shapes compared, split, half of a rectangle, area and perimeter, a missing
+                   side: the plans of tk/grid.js (AwsajPoly), read from the problem's own picture, drawn here with a band. And:
+                   find the triangle / the shape with 4 sides, "it is a pentagon" (yes or no), every name, all squares are
+                   rectangles, lines of symmetry, parallel and perpendicular lines, plot points and name the shape.
      line    D    a blank board: a horizontal / vertical line N spaces long (jump arcs, an arrow, the word); 1 of each.
    The last step has a Why line and a plain Class echo (TK.EQ.end). New parts pop in one after another (Web Animations;
    nothing moves with reduced motion). No plan: no Show me (Try it is the free board).
@@ -117,6 +121,17 @@
     const k = n <= 5 ? 1.08 : 1, sp = 400 / (n - 1 + 2 * k), m = sp * k, ox = (x0 || 0) + 20 + m, oy = 16 + m;
     return { n, sp, x0: x0 || 0, X: i => ox + i * sp, Y: j => oy + j * sp, P: q => [ox + q[0] * sp, oy + q[1] * sp], pr: Math.max(4.5, sp * 0.185), cr: Math.max(6, sp * 0.23), lw: Math.max(5, sp * 0.155) };
   }
+  // a step's board in a wide, short room: only the rows (and columns) its shapes need, so the pegs and the shape stay big
+  function geoR(D, side) {
+    if (!side || !D.crop) return Object.assign(geo(D.n, 0), { rows: D.n, cols: D.n, bw: 400 });
+    const [cols, rows] = D.crop, k = Math.max(cols, rows) <= 5 ? 1.08 : 1, sp = Math.min(400 / (rows - 1 + 2 * k), 640 / (cols - 1 + 2 * k)), m = sp * k, bw = sp * (cols - 1 + 2 * k), dy = (400 - sp * (rows - 1 + 2 * k)) / 2, ox = 20 + m, oy = 16 + m + dy;
+    return { n: D.n, sp, x0: 0, X: i => ox + i * sp, Y: j => oy + j * sp, P: q => [ox + q[0] * sp, oy + q[1] * sp], pr: Math.max(4.5, sp * 0.185), cr: Math.max(6, sp * 0.23), lw: Math.max(5, sp * 0.155), rows, cols, bw, bh: 400 - 2 * dy, dy };
+  }
+  // the pegs a plan needs: the same for all its steps, so the board does not jump
+  function cropOf(Ds) {
+    const n = Ds[0].n, a = Ds.flatMap(D => D.bands.flatMap(b => b.pts).concat((D.dash || []).flatMap(d => d.v), (D.polys || []).flatMap(d => d.v), (D.cells || []).map(c => [c[0] + 1, c[1] + 1]), D.pegs || [], D.start ? [D.start] : [])); if (!a.length) return null;
+    if (Ds.some(D => D.arrow || D.arrow2) || a.some(q => q[0] < -0.01 || q[1] < -0.01)) return null; const f = i => clamp(Math.ceil(Math.max(...a.map(q => q[i])) - 1e-6) + 1, 4, n); return [f(0), f(1)];
+  }
   const boardG = (x0, o = '') => `<rect x="${x0 + 20}" y="16" width="400" height="400" rx="24" fill="${C.brd}" stroke="${C.ol}" stroke-width="6"${o}/>`;
   const pegG = (x, y, r, o = '') => `<circle cx="${f2(x)}" cy="${f2(y)}" r="${f2(r)}" fill="${C.peg}"${o}/>`;
   const bandG = (P, c, o = {}) => {
@@ -204,15 +219,37 @@
 
   /* ---------------- Show me: the picture of a step (D, plain data) */
   // the size of a step's picture: the sum (or the read-out) under the board, or beside it in a wide, short room (side)
-  const dimsOf = (D, side) => { const lo = !!(D.sum || D.ro); return { W: lo && side ? DW + 440 : DW, H: lo && !side ? SH : 432 }; };
+  const dimsOf = (D, side) => { const lo = !!(D.sum || D.ro); const w = Math.round(geoR(D, side).bw) + 40; return { W: lo && side ? w + 440 : w, H: lo && !side ? SH : 432, w }; };
+  const FILLK = { o: [C.o, C.oe, C.ink], g: [C.g, C.ge, C.ink], y: ['#FFE784', '#C99700', C.ink], n: ['#fff', C.ink, C.ink], q: ['#fff', C.oe, C.ot], a: ['#fff', C.bl, C.bl], w: ['#fff', C.mut, C.ink], m: ['#fff', C.mut, C.ink] };
+  // squares inside the band (rows orange and green), half squares, the parts of a split
+  function moreUnder(D, g) {
+    let o = ''; const R = {}; (D.cells || []).forEach(c => { (R[c[3]] = R[c[3]] || []).push(c); });
+    Object.keys(R).forEach((k, i) => { o += grp('cl' + k + R[k][0][2], R[k].map(([x, y, h]) => `<rect x="${f2(g.X(x))}" y="${f2(g.Y(y))}" width="${f2(g.sp)}" height="${f2(g.sp)}" fill="${FILLK[h][0]}" stroke="${FILLK[h][1]}" stroke-width="2"/>`).join(''), { pop: true, seq: Math.min(i, 8) }); });
+    (D.polys || []).forEach(p => { o += grp(p.id, `<path d="${pD(p.v.map(g.P), true)}" fill="${FILLK[p.k][0]}" fill-opacity="${p.id === 'fold' ? 0.75 : 1}" stroke="${FILLK[p.k][1]}" stroke-width="3" stroke-linejoin="round"/>`, { pop: true, seq: p.seq || 0 }); });
+    return o;
+  }
+  function moreOver(D, g) {
+    let o = ''; (D.walk || []).forEach(w => { const a = g.P(w.a), b = g.P(w.b); o += grp(w.id + w.k, `<line x1="${f2(a[0])}" y1="${f2(a[1])}" x2="${f2(b[0])}" y2="${f2(b[1])}" stroke="${FILLK[w.k][1]}" stroke-width="${f2(g.lw + 3)}" stroke-linecap="round"/>`, { pop: true, seq: w.seq || 0 }); });
+    (D.dash || []).forEach(d => { o += grp(d.id, `<path d="${pD(d.v.map(g.P), !d.open)}" fill="none" stroke="${FILLK[d.k][1]}" stroke-width="${d.bold ? 7 : 5}" stroke-dasharray="13 10" stroke-linecap="round"/>`, { pop: true }); });
+    if (D.sq) { const [a, b] = D.sq.map(l => l.map(g.P)), c = PC.segX(a[0], a[1], b[0], b[1]) ? null : null; void c; const x = meet(D.sq[0], D.sq[1]); if (x) { const X = g.P(x), u = [a, b].map(l => { const f = Math.hypot(l[1][0] - X[0], l[1][1] - X[1]) > Math.hypot(l[0][0] - X[0], l[0][1] - X[1]) ? l[1] : l[0], L = Math.hypot(f[0] - X[0], f[1] - X[1]) || 1; return [(f[0] - X[0]) / L, (f[1] - X[1]) / L]; }), r = g.sp * 0.34; o += grp('sqc', `<path d="M${f2(X[0] + u[0][0] * r)} ${f2(X[1] + u[0][1] * r)}L${f2(X[0] + (u[0][0] + u[1][0]) * r)} ${f2(X[1] + (u[0][1] + u[1][1]) * r)}L${f2(X[0] + u[1][0] * r)} ${f2(X[1] + u[1][1] * r)}" fill="${C.g}" stroke="${C.ge}" stroke-width="5" stroke-linejoin="round"/>`, { pop: true }); } }
+    (D.tags || []).forEach(t => {
+      const q = g.P([t.x, t.y]), k = FILLK[t.k] || FILLK.n; if (t.k === 'num') { o += grp(t.id, TX(q[0], q[1], t.t, { sz: clamp(g.sp * 0.42, 15, 30) }), { pop: true, seq: t.seq || 0 }); return; }
+      if (t.dot) { o += grp(t.id, numDot(q[0], q[1], t.t, t.k === 'g' ? C.ge : C.ot, clamp(g.sp * 0.32, 14, 24)), { pop: true, seq: t.seq || 0 }); return; }
+      const sz = clamp(Math.min(g.sp * 0.44, t.w ? t.w * g.sp / (wOf(t.t, 1) + 0.7) : 99), 17, 30), h = sz * 1.5, w = Math.max(h, wOf(t.t, sz) + 18), x = clamp(q[0], 22 + w / 2, 20 + g.bw - 2 - w / 2);
+      o += grp(t.id, chipG(x, q[1], String(t.t), k[0], k[1], { sz, h, w, c: k[2] }), { pop: true, seq: t.seq || 0 });
+    });
+    return o;
+  }
+  const meet = (a, b) => { const d = [a[1][0] - a[0][0], a[1][1] - a[0][1]], e = [b[1][0] - b[0][0], b[1][1] - b[0][1]], z = d[0] * e[1] - d[1] * e[0]; if (!z) return null; const t = ((b[0][0] - a[0][0]) * e[1] - (b[0][1] - a[0][1]) * e[0]) / z; return [a[0][0] + d[0] * t, a[0][1] + d[1] * t]; };
   function showSVG(D, side) {
-    const dm = dimsOf(D, side), sx = dm.W > DW ? DW + 220 : DW / 2, sy = dm.W > DW ? 216 : 458;
-    const n = D.n, g = geo(n, 0), sp = g.sp, b0 = D.bands[0], P = b0 ? b0.pts.map(g.P) : [], open = b0 && b0.open;
-    let o = boardG(0);
-    D.bands.forEach((b, k) => { if (!b.open) o += grp('tint' + k, tintG(b.pts.map(g.P), b.c)); });
+    const dm = dimsOf(D, side), wide = dm.W > dm.w, sx = wide ? dm.w + 220 : dm.w / 2, sy = wide ? 216 : 458;
+    const g = geoR(D, side), sp = g.sp, b0 = D.bands[0], P = b0 ? b0.pts.map(g.P) : [], open = b0 && b0.open;
+    let o = g.bh ? `<rect x="20" y="${f2(16 + g.dy)}" width="${f2(g.bw)}" height="${f2(g.bh)}" rx="24" fill="${C.brd}" stroke="${C.ol}" stroke-width="6"/>` : boardG(0);
+    D.bands.forEach((b, k) => { if (!b.open && !b.plain) o += grp('tint' + k, tintG(b.pts.map(g.P), b.c)); });
+    o += moreUnder(D, g);
     const big = new Set(); D.bands.forEach(b => b.pts.forEach(q => big.add(q.join(','))));
-    if (D.start) big.add(D.start.join(','));
-    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (!big.has(i + ',' + j)) o += pegG(g.X(i), g.Y(j), g.pr);
+    if (D.start) big.add(D.start.join(',')); (D.pegs || []).forEach(q => big.add(q.join(',')));
+    for (let i = 0; i < g.cols; i++) for (let j = 0; j < g.rows; j++) if (!big.has(i + ',' + j)) o += pegG(g.X(i), g.Y(j), g.pr);
     D.bands.forEach((b, k) => { o += grp('band' + k + (b.open ? 'o' + b.pts.length : ''), bandG(b.pts.map(g.P), b.c, { w: g.lw, closed: !b.open })); });
     [...big].forEach(t => { const q = t.split(',').map(Number); o += pegG(g.X(q[0]), g.Y(q[1]), g.cr); });
     if (D.start) { const s = g.P(D.start); o += grp('start', `<circle cx="${f2(s[0])}" cy="${f2(s[1])}" r="${f2(sp * 0.48)}" fill="none" stroke="${C.bl}" stroke-width="4" stroke-dasharray="7 7"/>`, { pop: true }); }
@@ -236,8 +273,9 @@
     // a second band's arrow (1 horizontal and 1 vertical line)
     if (D.arrow2 && D.bands[1]) { const P2 = D.bands[1].pts.map(g.P), a = P2[0], b = P2[1], off = sp * 0.95, y1 = Math.min(a[1], b[1]) + 22, y2 = Math.max(a[1], b[1]) - 22, ax = a[0] - off;
       o += grp('arw2', arrowG(ax, y1, ax, y2) + arrowG(ax, y2 - 20, ax, y1, { halo: false }), { pop: true }); }
-    if (D.sum) o += grp('sum', sumG(sy, D.sum, (D.sumSz || 30) + (dm.W > DW ? 14 : 0), sx));
-    if (D.ro) o += grp('ro', readoutG(sx, sy, D.ro, dm.W > DW ? { sz: 42, h: 76 } : {}), { pop: true });
+    o += moreOver(D, g);
+    if (D.sum) o += grp('sum', sumG(sy, D.sum, (D.sumSz || 30) + (wide ? 14 : 0), sx));
+    if (D.ro) o += grp('ro', readoutG(sx, sy, D.ro, wide ? { sz: 42, h: 76 } : {}), { pop: true });
     return `<svg viewBox="0 0 ${dm.W} ${dm.H}" xmlns="${NS}" role="img" aria-label="${esc(D.aria || 'Geoboard')}">${o}</svg>`;
   }
   // the new parts of a step pop in, one after another (the old ones stay)
@@ -245,14 +283,15 @@
   function animate(ctx, prevD) {
     const svg = ctx.svg && ctx.svg(); if (!svg || RMQ() || !Element.prototype.animate) return null;
     const old = {}; if (prevD) { const d = document.createElement('div'); d.innerHTML = showSVG(prevD); d.querySelectorAll('[data-id]').forEach(e => { old[e.dataset.id] = looks(e.outerHTML); }); }
-    const an = [], go = (el, kf, o) => { try { an.push(el.animate(kf, Object.assign({ duration: 380, easing: 'cubic-bezier(.3,.7,.25,1)', fill: 'backwards' }, o))); } catch (e) { /* no animation */ } };
+    let ms = 0; const an = [], go = (el, kf, o) => { ms = Math.max(ms, (o.delay || 0) + (o.duration || 380)); try { an.push(el.animate(kf, Object.assign({ duration: 380, easing: 'cubic-bezier(.3,.7,.25,1)', fill: 'backwards' }, o))); } catch (e) { /* no animation */ } };
     svg.querySelectorAll('[data-id]').forEach(el => {
       const id = el.dataset.id, w = old[id]; if (w && w === looks(el.outerHTML)) return;
       const seq = el.dataset.seq != null ? +el.dataset.seq : 0, delay = 80 + seq * 260 + (id === 'sum' || id === 'ro' ? 240 : 0);
       if (el.hasAttribute('data-gb-pop')) go(el, [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1.08)', offset: 0.65 }, { opacity: 1, transform: 'scale(1)' }], { delay });
       else go(el, [{ opacity: w ? 0.25 : 0 }, { opacity: 1 }], { delay, duration: 420 });
     });
-    return { stop: () => { an.forEach(x => { try { x.finish(); } catch (e) { /* */ } }); } };
+    const done = Promise.all(an.map(x => x.finished.catch(() => {})));
+    return { ms, done, stop: () => { an.forEach(x => { try { x.finish(); } catch (e) { /* */ } }); } };
   }
 
   /* ---------------- reading the problem */
@@ -406,7 +445,13 @@
     right: I => ({ D: { ra: rng(3).filter(i => rightAt(I.p, i)) }, say: `${Gg('1 right angle')}: a square corner.`, sum: '1 right angle', why: 'It has 1 square corner.', echo: 'One square corner. A right triangle.' }),
   };
   function planOf(S0, P) {
-    const R = readProb(S0, P); if (!R) return null;
+    // the shape drawn in the problem comes before the set-up's band, when it fits on the board
+    const DR = /\bperimeter\b|\barea\b|all the way around|distance around/i.test(String(P && P.text)) ? drawn() : [];
+    if (DR.length === 1 && !S0.copy) { const v = DR[0].v; S0 = Object.assign({}, S0, { n: Math.max(5, S0.n > 8 ? 0 : S0.n, ...v.map(q => Math.max(q[0], q[1]) + 1)), bands: [Object.assign({ c: BAND.red[0] }, (S0.bands || [])[0], { pts: v.map(q => q.slice()) })] }); }
+    const R = readProb(S0, P), q = R ? build(R) : null; if (q && !(DR.length === 1 && DR[0].A === 0)) { const V = window.AwsajArr ? window.AwsajArr.vals(P) : []; if (R.kind !== 'perim' || !V.length || V.some(x => Math.abs(x - R.per) < 1e-6)) return q; }
+    return R && R.kind !== 'perim' ? null : more(S0, P);
+  }
+  function build(R) {
     const out = { kind: R.kind, R, steps: [], eq: () => '', tr: null, n: R.n };
     const D0band = c => ({ n: R.n, bands: [{ pts: R.p, c }], aria: `A band with ${R.p.length} sides on a geoboard` });
     if (R.kind === 'perim') {
@@ -517,6 +562,176 @@
     if (POLY[k] && !nm) return { mode: 'shape', k, name: null, title: `Make a shape with ${k} sides`, yes, lab: true };
     return { mode: 'copy', pts: R.p, title: 'Stretch the band round the shape', yes, lab: true };
   }
+  /* ---------------- more kinds (22 Dec), in the same look: shapes that are named, picked, sorted by sides, checked, symmetry,
+     parallel lines, plotted points; and every area / perimeter plan of tk/grid.js (AwsajPoly) drawn on this board with a band */
+  const STD = { triangle: [[2, 0], [4, 3], [0, 3]], square: [[0, 0], [3, 0], [3, 3], [0, 3]], rectangle: [[0, 0], [4, 0], [4, 2], [0, 2]], quadrilateral: [[1, 0], [3, 0], [4, 3], [0, 2]], rhombus: [[2, 0], [4, 1], [2, 2], [0, 1]], parallelogram: [[1, 0], [4, 0], [3, 2], [0, 2]], trapezoid: [[1, 0], [3, 0], [4, 2], [0, 2]], pentagon: [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], hexagon: [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], octagon: [[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]], isosceles: [[2, 0], [4, 4], [0, 4]], right: [[0, 0], [3, 3], [0, 3]], scalene: [[1, 0], [4, 3], [0, 3]] };
+  const stdN = pts => Math.max(5, ...pts.map(q => Math.max(q[0], q[1]) + 1));
+  const shP = pts => { const G = window.AwsajPoly, p = orderCW(corners(pts)), v = p.map(q => q.slice()), n = v.length, ax = v.every((q, i) => axis(v, i)), s = { v, grid: true, sq: true, giv: Array(n).fill(false), miss: Array(n).fill(null), len: v.map((q, i) => +len(q, v[(i + 1) % n]).toFixed(2)), ax, rect: ax && n === 4, A: Math.abs(PC.area(p)), unit: '' }; if (ax) s.cells = G.cellsOf(v).F; if (s.rect) { s.C = Math.max(...v.map(q => q[0])) - Math.min(...v.map(q => q[0])); s.R = Math.max(...v.map(q => q[1])) - Math.min(...v.map(q => q[1])); } return s; };
+  // the shapes drawn in the problem, when they fit on a board of pegs
+  function drawn() { try { const S = window.AwsajPoly ? window.AwsajPoly.now() : []; return S.length && S.length <= 4 && S.every(s => s.v && s.v.length > 2 && s.v.length < 13 && !s.curve && s.v.every(q => Number.isInteger(q[0]) && Number.isInteger(q[1]) && q[0] <= 10 && q[1] <= 10)) ? S : []; } catch (e) { return []; } }
+  // an AwsajPoly step (its picture: shapes with rows, labels, parts) drawn with bands
+  function polyPlan(S0, P, S) {
+    const G = window.AwsajPoly; if (!G || !G.plan) return null; const q = G.plan(P, S); if (!q || q.kind === 'grow' || q.kind === 'estimate') return null;
+    const Ds = []; q.steps.forEach(st => { const T = {}; st.run(T); Ds.push(T.D || T.dm); }); if (Ds.some(d => !d || d.look !== 'poly')) return null;
+    const m = Ds[0].S.length; if (Ds.some(d => d.S.length !== m)) return null; const ptsOf = s => s.v.concat(s.box || [], s.mv || [], ...(s.part || []).map(p => p.v), (s.add || []).flatMap(([r, c]) => [[c, r], [c + 1, r + 1]]));
+    const B = rng(m).map(i => { const a = Ds.flatMap(d => ptsOf(d.S[i])); if (!a.every(p => Number.isInteger(p[0] * 2) && Number.isInteger(p[1] * 2))) return null; const x0 = Math.floor(Math.min(...a.map(p => p[0]))), y0 = Math.floor(Math.min(...a.map(p => p[1]))); return { x0, y0, w: Math.ceil(Math.max(...a.map(p => p[0]))) - x0, h: Math.ceil(Math.max(...a.map(p => p[1]))) - y0 }; }); if (B.some(b => !b)) return null;
+    if (Ds.some(d => d.S.some(s => !s.v.every(p => Number.isInteger(p[0]) && Number.isInteger(p[1]))))) return null;
+    // side by side, one peg apart; three or four shapes may take two rows
+    let O = null, nx = 0, ny = 0; const put = rows => { const o = []; let y = 0, W = 0; rows.forEach(r => { let x = 0; r.forEach(i => { o[i] = [x - B[i].x0, y - B[i].y0]; x += B[i].w + 1; }); W = Math.max(W, x); y += Math.max(...r.map(i => B[i].h)) + 1; }); return { o, W, H: y }; };
+    [[rng(m)]].concat(m > 2 ? [[rng(Math.ceil(m / 2)), rng(m).slice(Math.ceil(m / 2))]] : m === 2 ? [[[0], [1]]] : []).forEach(r => { const z = put(r); if (!O && z.W <= MAXN && z.H <= MAXN) { O = z.o; nx = z.W; ny = z.H; } }); if (!O) return null;
+    // room for the side labels: not at the very edge
+    const n = Math.max(m > 1 ? 0 : S0.n > 7 ? 5 : S0.n, nx, ny, 5), BC = [BAND.purple[0], BAND.teal[0], BAND.pink[0], BAND.yellow[0]], per = /perim|side|miss/.test(q.kind);
+    const conv = d => {
+      const o = { n, bands: [], cells: [], polys: [], walk: [], tags: [], dash: [], aria: 'A shape on a geoboard' };
+      d.S.forEach((s, i) => {
+        const T = p => [p[0] + O[i][0], p[1] + O[i][1]], cl = G.cellsOf(s.v), rs = [...new Set(cl.F.map(c => c[0]))].sort((a, b) => a - b); o.bands.push({ pts: s.v.map(T), c: per || s.walk != null ? BAND.red[0] : BC[i], plain: s.walk != null });
+        if (s.rows != null || s.all) cl.F.forEach(([r, c]) => { const k = s.all || (rs.indexOf(r) < s.rows ? (rs.indexOf(r) % 2 ? 'g' : 'o') : null); if (k) o.cells.push([...T([c, r]), k, `${i}r${rs.indexOf(r)}`]); });
+        if (s.num) cl.F.slice(0, s.num).forEach(([r, c], k) => o.tags.push({ id: `nu${k}`, x: T([c, r])[0] + 0.5, y: T([c, r])[1] + 0.5, t: String(k + 1), k: 'num', seq: k * 0.6 }));
+        if (s.half) cl.H.forEach(([r, c], k) => { const p = G.clipP(s.v, c, r); o.polys.push({ id: `hf${i}-${k}`, v: p.map(T), k: 'g', seq: k }); });
+        (s.add || []).forEach(([r, c], k) => o.cells.push([...T([c, r]), 'g', `ad${k}`]));
+        (s.part || []).forEach((p, k) => { const X = p.v.map(a => a[0]), Y = p.v.map(a => a[1]); o.polys.push({ id: `pa${i}-${k}`, v: p.v.map(T), k: p.k === 'n' ? 'w' : p.k, seq: k }); if (p.t) { const at = T([(Math.min(...X) + Math.max(...X)) / 2, (Math.min(...Y) + Math.max(...Y)) / 2]); o.tags.push({ id: `pt${i}-${k}-${p.t}`, x: at[0], y: at[1], t: p.t, k: 'n', seq: k + 0.5, w: Math.max(...X) - Math.min(...X) }); } });
+        if (s.walk != null) s.v.forEach((p, k) => { const hot = (s.hot || []).includes(k); if (k < s.walk || hot) o.walk.push({ id: `w${i}-${k}`, a: T(p), b: T(s.v[(k + 1) % s.v.length]), k: hot ? 'a' : k % 2 ? 'g' : 'o', seq: k }); });
+        if (s.box) o.dash.push({ id: `bx${i}`, v: s.box.map(T), k: 'a' }); if (s.mv) o.dash.push({ id: `mv${i}`, v: s.mv.map(T), k: 'm' });
+        if (s.hh) { o.dash.push({ id: `hh${i}`, v: [T([s.hh[0], s.hh[1]]), T([s.hh[2], s.hh[3]])], k: 'g', open: true }); o.tags.push({ id: `hl${i}`, x: T([s.hh[0], 0])[0] + 0.55, y: T([0, (s.hh[1] + s.hh[3]) / 2])[1], t: s.hh[4], k: 'g' }); }
+        const pts = s.v.map(T), ins = (x, y) => G.inside(pts, x, y); (s.el || []).forEach((e, k) => { if (!e) return; const a = pts[k], b = pts[(k + 1) % pts.length], L = len(a, b), nx2 = (b[1] - a[1]) / L, ny2 = -(b[0] - a[0]) / L, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, w = /[a-z]{1,2}$/i.test(e.t) && e.t.length > 2 ? 0.75 : 0.6; let x = mx + nx2 * w, y = my + ny2 * 0.6; const hit = o.tags.some(z => Math.abs(z.x - x) < 0.95 && Math.abs(z.y - y) < 0.75); if (hit) { x = mx - nx2 * w; y = my - ny2 * 0.6; void ins; } o.tags.push({ id: `el${i}-${k}-${e.k}`, x, y, t: e.t, k: e.k, seq: k }); });
+        if (s.tot) s.tot.forEach((e, k) => { if (e && rs[k] != null) { const X = Math.max(...pts.map(a => a[0])); o.tags.push({ id: `to${i}-${k}`, x: X + 0.62, y: T([0, rs[k]])[1] + 0.5, t: e.t, k: e.k, seq: k }); } });
+        if (m > 1) { const c = cl.F.length ? cl.F.map(([r, cc]) => T([cc + 0.5, r + 0.5])) : pts, X = c.map(a => a[0]), Y = c.map(a => a[1]), cx = (Math.min(...X) + Math.max(...X)) / 2, cy = (Math.min(...Y) + Math.max(...Y)) / 2, best = c.slice().sort((a, b) => (a[0] - cx) ** 2 + (a[1] - cy) ** 2 - (b[0] - cx) ** 2 - (b[1] - cy) ** 2)[0], nm = s.name || 'ABCD'[i]; o.tags.push({ id: `nm${i}${s.cap ? s.cap.k : ''}`, x: cl.F.length ? best[0] : cx, y: cl.F.length ? best[1] : cy, t: s.cap ? `${nm}: ${s.cap.t}` : nm, k: s.cap && s.cap.k === 'a' ? 'a' : 'n', seq: 1, big: 1 }); }
+        else if (s.cap) { if (s.cap.k === 'a') o.ro = s.cap.t; else o.sum = [[s.cap.t, s.cap.k]]; }
+      });
+      return o;
+    };
+    const L = Ds.map(conv), fin = L[L.length - 1], p0 = L[0].bands[0].pts; if (L.some(d => d.bands.some(b => crosses(b.pts)))) return null;
+    return { kind: q.kind, R: { n, p: p0 }, n, steps: q.steps.map((s, i) => ({ say: s.say, D: L[i] })), eq: q.eq, final: fin, tr: { mode: 'copy', pts: p0, title: 'Stretch the band round the shape', yes: (last => last || 'You made the shape.')((q.steps[q.steps.length - 1].say.split('<span class="dm-why')[0].replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').trim())), lens: /perim/.test(q.kind), ar: /count|half|split/.test(q.kind) } };
+  }
+  function more(S0, P) {
+    const ARR = window.AwsajArr; if (!ARR || !P) return null; const W = ARR.words(P), t = W.t.replace(/\s+/g, ' ').replace(/^(?:★\s*)+/, ''), at = norm(answerText(P) || W.at || ''), V = ARR.vals(P), bands = (S0.copy ? S0.model : S0.bands) || [], n0 = S0.n;
+    const DR = drawn(), areaQ = /\barea\b|perimeter|(?:way|distance) around|how many (?:\w+ )?squares|missing (?:side|length)|side a\b|square units|count (?:all )?the squares/i.test(t);
+    if (areaQ) {
+      let q = DR.length ? polyPlan(S0, P, DR) : null; const any = window.AwsajPoly && window.AwsajPoly.now().length;
+      if (!q && !any && bands.length === 1 && V.length && !/\bdraw\b|different/i.test(t)) { const I = shapeInfo(bands[0].pts); if (I.n > 2 && !I.cross) q = polyPlan(S0, P, [shP(bands[0].pts)]); }
+      return q;
+    }
+    const I = bands.map(b => b.pts.length > 2 ? shapeInfo(b.pts) : null), polyB = rng(bands.length).filter(i => I[i] && I[i].n > 2 && !I[i].cross), lineB = rng(bands.length).filter(i => bands[i].pts.length === 2);
+    const cw = /\bvert(?:ices|ex)\b/i.test(t) ? 'vertices' : 'corners', col = [BAND.purple[0], BAND.teal[0], BAND.pink[0]];
+    const bOf = nm => { const i = polyB.find(i => I[i].best === nm) ?? (['rhombus', 'parallelogram', 'rectangle', 'trapezoid'].includes(nm) ? null : polyB.find(i => I[i].names.has(nm))); return i != null ? { pts: bands[i].pts, n: n0 } : STD[nm] ? { pts: STD[nm], n: stdN(STD[nm]) } : null; };
+    const viaR = R => R ? build(R) : null, mkI = (b, o) => { const f = shapeInfo(b.pts); return Object.assign({ p: f.p, n: b.n, info: f, cw, sticks: /\bsticks?\b/i.test(t) }, o(f)); };
+    const sidesR = (b, nm, ask) => viaR(mkI(b, f => ({ kind: 'sides', ask, name: nm || (POLY[f.n] && f.n !== 4 ? POLY[f.n] : ['square', 'rectangle'].includes(f.best) ? f.best : f.n === 4 ? 'quadrilateral' : null) })));
+    const nameR = (b, nm) => NAMEPLAN[nm] && (nm === 'right' || shapeInfo(b.pts).names.has(nm)) ? viaR(mkI(b, () => ({ kind: 'name', name: nm, word: nm === 'right' ? 'right triangle' : nm === 'isosceles' ? 'isosceles triangle' : nm }))) : null;
+    const pick = (D0, b, i) => cp(D0, { bands: [{ pts: b.pts, c: col[i % 3] }], n: Math.max(b.n, D0.n || 0) }), copyTr = (b, yes) => ({ mode: 'copy', pts: shapeInfo(b.pts).p, title: 'Stretch the band round the shape', yes, lab: true });
+    const done = (kind, steps, eq, b, yes, tr) => ({ kind, R: { n: steps[0].D.n, p: shapeInfo(b.pts).p }, n: steps[0].D.n, steps, eq, final: steps[steps.length - 1].D, tr: tr || copyTr(b, yes) });
+    const yn = at.match(/^\W*(yes|no|true|false)\b/i), YN = yn ? yn[1][0].toUpperCase() + yn[1].slice(1).toLowerCase() : null, tf = /true|false/i.test(t), says = b => tf ? (b ? 'True' : 'False') : b ? 'Yes' : 'No', agrees = b => !YN || /^(yes|true)$/i.test(YN) === b;
+    /* a line of symmetry: does each side match across the line? */
+    if (/symmetr/i.test(t) && !/complete|shade|circle all|circle the shapes|find the shapes|why|explain|both right|diagonal line/i.test(t)) {
+      const i = polyB[0]; if (i == null) return null; const p = I[i].p, X = p.map(q => q[0]), Y = p.map(q => q[1]), cx = (Math.min(...X) + Math.max(...X)) / 2, cy = (Math.min(...Y) + Math.max(...Y)) / 2, key = p.map(q => q.map(x => x.toFixed(2)).join()).sort().join(' ');
+      const isAx = (a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], d = dx * dx + dy * dy; return p.map(q => { const u = ((q[0] - a[0]) * dx + (q[1] - a[1]) * dy) / d, f = [a[0] + u * dx, a[1] + u * dy]; return [2 * f[0] - q[0], 2 * f[1] - q[1]].map(x => (Math.abs(x) < 1e-9 ? 0 : x).toFixed(2)).join(); }).sort().join(' ') === key; };
+      const x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y), all = [[[cx, y0], [cx, y1]], [[x0, cy], [x1, cy]]].concat(x1 - x0 === y1 - y0 ? [[[x0, y0], [x1, y1]], [[x0, y1], [x1, y0]]] : []).filter(l => isAx(...l)); const k = all.length, name = l => l[0][0] === l[1][0] ? 'vertical' : l[0][1] === l[1][1] ? 'horizontal' : 'diagonal';
+      const D0 = { n: n0, bands: [{ pts: p, c: BAND.purple[0] }], aria: 'A shape and a line of symmetry' }, ln = (l, kk, id) => ({ id, v: l, k: kk, open: true, bold: 1 });
+      // the corners that match across a line
+      const pairs = l => { const o = []; p.forEach((q, a) => p.forEach((r, b) => { if (b > a) { const mx = (q[0] + r[0]) / 2, my = (q[1] + r[1]) / 2, on = (l[1][0] - l[0][0]) * (my - l[0][1]) - (l[1][1] - l[0][1]) * (mx - l[0][0]), pr = (r[0] - q[0]) * (l[1][0] - l[0][0]) + (r[1] - q[1]) * (l[1][1] - l[0][1]); if (Math.abs(on) < 1e-6 && Math.abs(pr) < 1e-6) o.push([q, r]); } })); return o; };
+      const tg = l => pairs(l).slice(0, 4).flatMap(([a, b], z) => [a, b].map((q, y) => ({ id: `mt${z}${y}`, x: q[0], y: q[1], t: String(z + 1), k: z % 2 ? 'g' : 'o', dot: 1, seq: z })));
+      if (/is the dashed line/i.test(t)) {
+        const L = lineB.length ? bands[lineB[0]].pts : null; if (!L) return null; const ok = isAx(L[0], L[1]); if (!agrees(ok) || !YN) return null;
+        return done('symmetry', [{ say: 'A line of symmetry makes 2 parts that match.', D: cp(D0, { dash: [ln(L, 'a', 'ln')] }) }, { say: ok ? 'Look across the line. The corners match: same number, same distance.' : 'Fold on the line. The corners do not land on each other.', D: cp(D0, { dash: [ln(L, 'a', 'ln')], tags: ok ? tg(L) : [] , polys: ok ? [] : foldP(p, L) }) }, { say: `The 2 parts ${ok ? 'match' : 'do not match'}. ${Aa(says(ok))}.` + TK.EQ.end(ok ? 'One part folds onto the other part.' : 'Equal parts are not enough. They need to fold onto each other.', ok ? 'Fold it. Both parts match.' : 'Fold it. The parts do not match.'), D: cp(D0, { dash: [ln(L, 'a', 'ln')], tags: ok ? tg(L) : [], polys: ok ? [] : foldP(p, L), ro: ok ? 'match' : 'no match' }) }], on => `Line of symmetry? ${EQA(says(ok), on)}`, { pts: p, n: n0 }, `${says(ok)}. The parts ${ok ? 'match' : 'do not match'}.`);
+      }
+      const how = /how many lines|write how many|has (?:\[\d+\] )?lines? of/i.test(t); if (how) { if (!k || !V.includes(k) && !(at.match(/\d/g) || []).includes(String(k))) return null; } const want = how ? all : all.filter(l => !/vertical/i.test(t) || name(l) === 'vertical').slice(0, 1); if (!want.length) return null; if (!how && at && /vertical|diagonal|horizontal/i.test(at) && !new RegExp(name(want[0]), 'i').test(at)) return null;
+      const st = [{ say: 'A line of symmetry makes 2 parts that match.', D: cp(D0, {}) }]; want.slice(0, 4).forEach((l, z) => { const D = cp(D0, { dash: want.slice(0, z + 1).map((q, y) => ln(q, 'a', 'ln' + y)), tags: tg(l) }); st.push({ say: `${want.length > 1 ? `Line ${z + 1}: ${name(l)}.` : `Try the ${name(l)} line through the middle.`} The corners match across it.`, D }); });
+      if (st.length > 5) return null; const end = how ? `${k} ${k === 1 ? 'line' : 'lines'} of symmetry` : `${name(want[0])} line`; st.push({ say: how ? `${pl(k, 'line')} of symmetry: ${Aa(end)}.` : `The parts match. Draw the ${Aa(end)}.`, D: cp(st[st.length - 1].D, { ro: how ? pl(k, 'line') : name(want[0]) }) }); if (how) st[st.length - 1].say = `Count the lines. ${Aa(end)}.`; st[st.length - 1].say += TK.EQ.end('Each part folds onto the other part.', 'Fold it. Both parts match.');
+      return done('symmetry', st, on => how ? `Lines of symmetry: ${EQA(String(k), on)}` : `Line of symmetry: ${EQA(name(want[0]), on)}`, { pts: p, n: n0 }, `${Cap(end)}.`);
+    }
+    if (/symmetr/i.test(t)) return null;
+    /* parallel or perpendicular */
+    const pp = t.match(/are these lines (parallel|perpendicular)|(parallel|perpendicular) to this line/i);
+    if (pp) {
+      let a, b; const word = (pp[1] || pp[2]).toLowerCase(); if (pp[2]) { if (bands.length !== 1 || bands[0].pts.length !== 2) return null; a = bands[0].pts; } else if (lineB.length === 2) { a = bands[lineB[0]].pts; b = bands[lineB[1]].pts; } else if (bands.length === 1 && bands[0].pts.length === 3) { a = bands[0].pts.slice(0, 2); b = bands[0].pts.slice(1); } else return null;
+      const d = l => [l[1][0] - l[0][0], l[1][1] - l[0][1]], n = n0;
+      if (pp[2]) { const u = d(a); let o = null; if (word === 'parallel') [[0, 1], [0, 2], [1, 0], [2, 0], [0, -1], [0, -2], [-1, 0], [-2, 0]].forEach(s => { const c = a.map(q => [q[0] + s[0], q[1] + s[1]]); if (!o && c.every(q => q.every(x => x >= 0 && x < n)) && u[0] * s[1] - u[1] * s[0]) o = c; }); else { const m = a.map(q => q); rng(n).forEach(x => rng(n).forEach(y => { if (!o) { const c = [[x, y], [x - u[1], y + u[0]]]; const on = len(a[0], c[0]) + len(c[0], a[1]) - len(a[0], a[1]) < 1e-6; if (on && c[1].every(z => z >= 0 && z < n) && x + y > 0 && !same(c[0], a[0]) && !same(c[0], a[1])) o = c; } })); if (!o) rng(2).forEach(z => { [[-u[1], u[0]], [u[1], -u[0]]].forEach(w => { const c = [m[z], [m[z][0] + w[0], m[z][1] + w[1]]]; if (!o && c[1].every(x => x >= 0 && x < n)) o = c; }); }); } if (!o) return null; b = o; }
+      const u = d(a), v = d(b), prl = u[0] * v[1] - u[1] * v[0] === 0, prp = u[0] * v[0] + u[1] * v[1] === 0, ok = word === 'parallel' ? prl : prp; if (!pp[2]) { const neg = /^\W*not\b/i.test(at); if (at && ok === neg) return null; } const mv = l => { const e = d(l), x = Math.abs(e[0]), y = Math.abs(e[1]); return !y ? `${x} across` : !x ? `${y} ${'down'}` : `${x} across, ${y} ${e[0] * e[1] < 0 ? 'up' : 'down'}`; };
+      const D0 = { n, bands: [{ pts: a, c: BAND.red[0] }], aria: 'Two lines on a geoboard' }, D1 = cp(D0, { bands: D0.bands.concat([{ pts: b, c: BAND.teal[0] }]) }), res = pp[2] ? word : ok ? word : `not ${word}`;
+      return done('lines', [{ say: `Look at this line. It goes ${mv(a)}.`, D: D0 }, { say: word === 'parallel' ? `This line goes ${mv(b)}. ${prl ? 'It goes the same way.' : 'It goes a different way.'}` : `This line goes ${mv(b)}. ${prp ? 'They make a square corner.' : 'They do not make a square corner.'}`, D: cp(D1, word !== 'parallel' && prp ? { sq: [a, b] } : {}) }, { say: `The lines are ${Aa(res)}.` + TK.EQ.end(word === 'parallel' ? 'Parallel lines stay the same distance apart.' : 'Perpendicular lines make a right angle.', word === 'parallel' ? 'Parallel lines never meet.' : 'Perpendicular lines: a square corner.'), D: cp(D1, Object.assign({ ro: res }, word !== 'parallel' && prp ? { sq: [a, b] } : {})) }], on => `Lines: ${EQA(res, on)}`, { pts: a, n }, '', { mode: 'line', dir: u[1] === 0 ? 'h' : 'v', len: Math.round(Math.max(Math.abs(u[0]), Math.abs(u[1]))), title: `Make a ${u[1] === 0 ? 'horizontal' : 'vertical'} line`, yes: 'You made a line.' });
+    }
+    /* every name of a shape; "All squares are rectangles" */
+    const REL = { quadrilateral: ['4 sides', I0 => ({ snum: rng(4) })], parallelogram: ['2 pairs of parallel sides', () => NAMEPLAN.parallelogram().D], rectangle: ['4 right angles', () => ({ ra: rng(4) })], rhombus: ['4 equal sides', () => ({ ticks: rng(4).map(s => ({ s, k: 1, c: 'g' })) })], square: ['4 equal sides and 4 right angles', () => ({ ra: rng(4), ticks: rng(4).map(s => ({ s, k: 1, c: 'g' })) })] }, ORD = ['quadrilateral', 'parallelogram', 'rectangle', 'rhombus', 'square'];
+    const ev = t.match(/every name for this (square|rectangle|rhombus|parallelogram)/i);
+    if (ev) {
+      const w = ev[1].toLowerCase(), b = bOf(w), f = shapeInfo(b.pts); if (!f.names.has(w)) return null; const yes = ORD.filter(x => f.names.has(x)), gp = [yes.slice(0, 1), yes.slice(1, 2), yes.slice(2)].filter(x => x.length), D0 = { n: b.n, bands: [{ pts: f.p, c: BAND.purple[0] }] };
+      const st = gp.map(g => { const nm = g[g.length - 1], D = cp(D0, Object.assign({}, ...g.map(x => REL[x][1]()), { sum: [[REL[nm][0], 'g']], sumSz: 24 })); return { say: g.map(x => `${Cap(REL[x][0])}: ${bold(x)}.`).join(' '), D }; }); st.push({ say: `${yes.map(x => Aa(x)).join(', ')}.` + TK.EQ.end('One shape can have many names.', `A ${w} has ${yes.length} names.`), D: cp(D0, { ro: `${yes.length} names` }) });
+      if (st.length < 3) st.splice(1, 0, { say: 'Look at the corners and the sides. No square corners. Not all the sides match.', D: cp(D0, {}) });
+      return done('names', st, on => `Names: ${EQA(String(yes.length), on)}`, b, `It has ${yes.length} names.`);
+    }
+    const all = t.match(/\b(?:all|a) (square|rectangle|rhombus|parallelogram)(?:e?s)? (?:are|is) (?:an? )?(square|rectangle|rhombus|rhombuse|parallelogram|quadrilateral)s?\b/i);
+    if (all && tf) {
+      const a = all[1].toLowerCase(), c = all[2].toLowerCase().replace('rhombuse', 'rhombus'), b = { pts: STD[a], n: stdN(STD[a]) }, f = shapeInfo(b.pts), ok = f.names.has(c); if (YN && !agrees(ok)) return null; const D0 = { n: b.n, bands: [{ pts: f.p, c: BAND.purple[0] }] }, m1 = REL[a][1](), m2 = ok ? REL[c][1]() : c === 'square' ? (f.ra === 4 ? { lens: f.lens.every(whole) ? rng(4).map(s => ({ s, t: Math.round(f.lens[s]), c: s % 2 ? 'g' : 'o' })) : [] } : { cnum: rng(4) }) : c === 'rectangle' ? { cnum: rng(4) } : { lens: f.lens.every(whole) ? rng(4).map(s => ({ s, t: Math.round(f.lens[s]), c: s % 2 ? 'g' : 'o' })) : [] };
+      const need = REL[c][0];
+      return done('claim', [{ say: `This is ${aOf(a)} ${bold(a)}. It has ${Oo(REL[a][0])}.`, D: cp(D0, m1) }, { say: `${Cap(aOf(c))} ${bold(c)} needs ${Gg(need)}.`, D: cp(D0, Object.assign({}, m2, { sum: [[`${c}: ${need}`, 'g']], sumSz: 22 })) }, { say: `${ok ? `Every ${a} has ${need}.` : `This ${a} does not have ${need}.`} ${Aa(ok ? 'True' : 'False')}.` + TK.EQ.end(ok ? `So every ${a} is also ${aOf(c)} ${c}.` : `So not every ${a} is ${aOf(c)} ${c}.`, ok ? `Every ${a} is ${aOf(c)} ${c}.` : `Not every ${a} is ${aOf(c)} ${c}.`), D: cp(D0, Object.assign({}, m2, { ro: ok ? 'True' : 'False' })) }], on => `True or false? ${EQA(ok ? 'True' : 'False', on)}`, b, `${ok ? 'True' : 'False'}.`);
+    }
+    /* plot the points, join them, name the shape */
+    const pt = [...t.matchAll(/\b([A-F]) \((\d+), (\d+)\)/g)];
+    if (pt.length >= 3 && /join them/i.test(t) && polyB.length === 1) {
+      const b = { pts: bands[polyB[0]].pts, n: n0 }, w = pt.map(m => [+m[2], n0 - 1 - m[3]]); if (keyOf(w) !== keyOf(b.pts)) return null; const f = shapeInfo(w), aw = wordsOf(at)[0], nm = aw && f.names.has(aw) ? aw : f.best; if (!nm || V.length && !aw && !V.includes(f.n) && !at) return null; const tags = pt.map((m, z) => ({ id: 'P' + z, x: w[z][0] + (w[z][0] > (n0 - 1) / 2 ? 0.45 : -0.45), y: w[z][1] + (w[z][1] > (n0 - 1) / 2 ? 0.45 : -0.45), t: m[1], k: 'n', seq: z })), D0 = { n: n0, bands: [], aria: 'Points on a geoboard' };
+      return done('plot', [{ say: `Count across, then up. ${pt.slice(0, 4).map(m => `${m[1]}: ${m[2]} across, ${m[3]} up`).join('. ')}.`, D: cp(D0, { pegs: w, tags }) }, { say: `Join them in order: ${pt.map(m => m[1]).join(', ')}, and back to ${pt[0][1]}.`, D: cp(D0, { bands: [{ pts: w, c: BAND.purple[0] }], tags }) }, { say: `Count the sides: ${seqW(f.n)}. It is ${aOf(nm)} ${Aa(nm)}.` + TK.EQ.end(NAMEPLAN[nm] ? NAMEPLAN[nm](f).why : `${f.n} straight sides.`, `${pl(f.n, 'side')}. ${Cap(aOf(nm))} ${nm}.`), D: cp(D0, { bands: [{ pts: f.p, c: BAND.purple[0] }], snum: rng(f.n), ro: nm }) }], on => `Shape: ${EQA(nm, on)}`, b, `It is ${aOf(nm)} ${nm}.`);
+    }
+    if (/\d \+ \d|each term|count each shape|, \w+ and (?:squares|rectangles|rhombuses)|\bfits\b|for the door|2 ways|obtuse|acute|with \d pieces|\bsort\b|order|rule|\bhid|\bpaint|colou?r the shapes\.|join 2|lines? on the|make 2|make 4|different|not a |never|always|closed|curved|straight line|red line|\bsame\b|\bglue|in the (?:mouse|bag)|half|equal parts|polygons\b/i.test(t) && !/not a square\.? ?$|circle the shape/i.test(t)) return null;
+    /* "A pentagon has __ sides. A triangle has __ sides." */
+    const hs = [...t.matchAll(/\b(?:an?|the|does the|does an?) (triangle|square|rectangle|pentagon|hexagon|octagon|quadrilateral|rhombus)(?:s)? (?:has|have)\b(?: \[(\d+)\])? ?(?:straight )?(sides?|vert(?:ices|ex)|corners?|right angles?)/gi)].concat([...t.matchAll(/how many (sides|vertices|corners|right angles) does (?:an?|the) (triangle|square|rectangle|pentagon|hexagon|octagon|quadrilateral)/gi)].map(m => [m[0], m[2], null, m[1]]));
+    const wt = x => /right/i.test(x) ? 'ra' : /side/i.test(x) ? 'sides' : 'corners';
+    if (hs.length && !/says|build a/i.test(t)) {
+      const L = hs.map(m => ({ nm: m[1].toLowerCase(), k: wt(m[3]) })), B = L.map(x => bOf(x.nm)); if (B.some(b => !b)) return null; const Q = L.map((x, i) => { const f = shapeInfo(B[i].pts); return x.k === 'ra' ? f.ra : f.n; }); if (V.length && !Q.every(x => V.includes(x))) return null;
+      if (L.length === 1) return L[0].k === 'ra' ? viaR(mkI(B[0], () => ({ kind: 'angles', name: L[0].nm }))) : sidesR(B[0], L[0].nm, L[0].k); if (L.length > 3) return null;
+      return multi(L.map((x, i) => ({ nm: x.nm, b: B[i], k: x.k })));
+    }
+    function multi(Z) {
+      const st = Z.map((z, i) => { const f = shapeInfo(z.b.pts), D = { n: Math.max(...Z.map(q => q.b.n)), bands: [{ pts: f.p, c: col[i % 3] }], aria: `A ${z.nm} on a geoboard` }, s = z.k === 'sides'; return { say: `${Cap(z.nm)}. Count the ${s ? 'sides' : cw}: ${seqW(f.n)}. ${(s ? Oo : Gg)(s ? pl(f.n, 'side') : cwW(f.n, cw))}.`, D: cp(D, Object.assign(s ? { snum: rng(f.n) } : { cnum: rng(f.n) }, { sum: [[`${z.nm}: ${f.n}`, s ? 'o' : 'g']] })) }; }), last = Z[Z.length - 1], T = Z.map(z => { const f = shapeInfo(z.b.pts); return `${Cap(aOf(z.nm))} ${z.nm} has ${Aa(z.k === 'sides' ? pl(f.n, 'side') : cwW(f.n, cw))}`; });
+      st.push({ say: T.join('. ') + '.' + TK.EQ.end('The number of sides tells the name.', Z.map(z => `${Cap(z.nm)}: ${shapeInfo(z.b.pts).n}`).join('. ') + '.'), D: cp(st[st.length - 1].D, { sum: Z.flatMap((z, i) => (i ? [['   ', '']] : []).concat([[`${z.nm}: ${shapeInfo(z.b.pts).n}`, 'a']])), sumSz: 24 }) });
+      return done('multi', st, on => Z.map(z => `${Cap(z.nm)} ${EQA(String(shapeInfo(z.b.pts).n), on)}`).join(' '), last.b, `${Cap(last.nm)}.`);
+    }
+    // "A shape has 4 right angles ... Circle the name": the name that the lesson gives
+    const an = wordsOf(at)[0] || wordsOf((t.match(/\[([a-z -]+)\]/i) || [])[1] || '')[0]; if (an && /circle the name|what is it\b|what type|my best name/i.test(t) && !/says/i.test(t)) { if (polyB.length === 1 && /this shape|for the shape|of the shape/i.test(t) && (!I[polyB[0]].names.has(an) || /best name/i.test(t) && I[polyB[0]].best !== an)) return null; const b = bOf(an); return b ? nameR(b, an) : null; } if (/what type/i.test(t)) return null;
+    const oq = t.match(/count the (?:equal )?sides of the (square|rectangle|rhombus|triangle)/i); if (oq) return sidesR(bOf(oq[1].toLowerCase()), oq[1].toLowerCase(), 'sides');
+    /* a claim about one shape: "Majid says it is a pentagon." "Is this shape a triangle?" */
+    const cm = t.match(/(?:it is|this is|this shape is|is this(?: shape)?|is it) (?:a|an) (triangle|square|pentagon|hexagon|rectangle|quadrilateral)\b/i);
+    if (cm && polyB.length && /\byes\b|\bno\b|true|false|is this|is it/i.test(t) && !/still|turned| or (?:a|an) /i.test(t)) {
+      const w = cm[1].toLowerCase(); if (!YN && (polyB.length > 1 || tf)) return null; const want = YN ? /^(yes|true)$/i.test(YN) : null, i = polyB.find(i => (want == null || I[i].names.has(w) === want) && (!V.length || V.includes(I[i].n) || !V.some(x => x > 2))); if (i == null || YN && !want && !(V.includes(I[i].n) || new RegExp(`\\b${I[i].n} sides`).test(at))) return null; const f = I[i], ok = f.names.has(w), k = { triangle: 3, square: 4, rectangle: 4, quadrilateral: 4, pentagon: 5, hexagon: 6 }[w], D0 = { n: n0, bands: [{ pts: f.p, c: BAND.purple[0] }] }; if (!ok && f.n === k) return null;
+      return done('claim', [{ say: `Count the sides: ${seqW(f.n)}. ${Oo(pl(f.n, 'side'))}.`, D: cp(D0, { snum: rng(f.n), sum: [[pl(f.n, 'side'), 'o']] }) }, { say: `${Cap(aOf(w))} ${bold(w)} has ${Gg(pl(k, 'side'))}.${w === 'square' && ok ? ' They are all the same.' : ''}`, D: cp(D0, { snum: rng(f.n), sum: [[`${w}: ${pl(k, 'side')}`, 'g']], sumSz: 26 }) }, { say: `${f.n} is ${ok ? 'the same as' : 'not'} ${k}. ${Aa(says(ok))}. It is ${ok ? '' : 'not '}${aOf(w)} ${w}.` + TK.EQ.end('The number of sides tells the name.', `${pl(f.n, 'side')}. ${ok ? '' : 'Not '}${aOf(w)} ${w}.`), D: cp(D0, { snum: rng(f.n), ro: says(ok) }) }], on => `${Cap(w)}? ${EQA(says(ok), on)}`, { pts: f.p, n: n0 }, `${says(ok)}. ${pl(f.n, 'side')}.`);
+    }
+    /* draw a shape by its name or its side */
+    const dq = t.match(/\bdraw (?:a|an|the)? ?(?:(?:tall|thin|big|small),? )*(triangle|square|rectangle|pentagon|hexagon|octagon|quadrilateral|rhombus|(?:right(?:-angled| angled)?|isosceles) triangle)\b/i), sd = t.match(/each side is (\d+)|(\d+) by (\d+)|(\d+) (?:\w+ )?(?:long|across)[^.]*?(\d+) (?:\w+ )?(?:wide|down|tall)/i);
+    if (dq && !/in the middle|above|2 ways/i.test(t)) {
+      const w = dq[1].toLowerCase(), nm = /right/.test(w) ? 'right' : /isos/.test(w) ? 'isosceles' : w, a = sd ? +(sd[1] || sd[2] || sd[4]) : 0, c = sd ? +(sd[1] || sd[3] || sd[5]) : 0; let b = a && c && /square|rectangle/.test(nm) && a < 9 && c < 9 ? { pts: [[0, 0], [a, 0], [a, c], [0, c]], n: Math.max(5, a + 1, c + 1) } : /\d/.test(t.replace(/\[[^\]]*\]/g, '')) ? null : bOf(nm); if (!b) return null; const f = shapeInfo(b.pts); if (!f.names.has(nm)) return null; const R = mkI(b, () => ({ kind: 'draw', name: nm === 'right' ? 'triangle' : nm })); if (nm === 'right' || nm === 'isosceles') return nameR(b, nm); return viaR(R);
+    }
+    if (/\bdraw\b|\bhow would\b/i.test(t)) return null;
+    /* find the shape that is named, or has that many sides: "Circle the triangle." "Circle the shapes with 4 sides." */
+    const pn = t.match(/(?:circle|find|color|which (?:shape|one) is|which is) (?:all )?(?:the |a |an )?(?:shapes? that (?:are|is) )?(triangle|square|rectangle|pentagon|hexagon|octagon|quadrilateral|rhombus|parallelogram|isosceles triangle)s?\b/i), pk = t.match(/(?:shapes?|one) (?:that )?(?:with|has|have) (\d) (?:straight )?(sides|corners|vertices)|has (\d) (sides|corners|vertices)/i);
+    if ((pn || pk) && polyB.length && !/says|build/i.test(t)) {
+      const w = pn && !pk ? pn[1].toLowerCase().replace(' triangle', '') : null, k = pk ? +(pk[1] || pk[3]) : null, hit = i => w ? I[i].names.has(w) : I[i].n === k, yes = polyB.filter(hit), no = polyB.filter(i => !hit(i));
+      if (k && !yes.length) { const nm = POLY[k]; if (!STD[nm] || polyB.length > 1) return null; return sidesR({ pts: STD[nm], n: stdN(STD[nm]) }, nm, /side/i.test(pk[2] || pk[4]) ? 'sides' : 'corners'); }
+      if (!yes.length) return null; if (w === 'parallelogram') return nameR(bOf(w), w); const b = { pts: bands[yes[0]].pts, n: n0 };
+      if (!no.length || w && !['triangle', 'square', 'rectangle', 'pentagon', 'hexagon', 'octagon', 'quadrilateral'].includes(w)) return w && ['square', 'rectangle', 'rhombus', 'isosceles'].includes(w) ? nameR(b, w) : sidesR(b, w || (POLY[k] === 'quadrilateral' ? I[yes[0]].best === 'square' || I[yes[0]].best === 'rectangle' ? I[yes[0]].best : 'quadrilateral' : POLY[k]), pk && !/side/i.test(pk[2] || pk[4]) ? 'corners' : 'sides');
+      const s = !pk || /side/i.test(pk[2] || pk[4]), need = w ? { triangle: 3, square: 4, rectangle: 4, pentagon: 5, hexagon: 6, octagon: 8, quadrilateral: 4 }[w] : k, X = no.slice(0, 2).concat(yes.slice(0, 1)), Q = (w === 'square' || w === 'rectangle') ? 1 : 0, gw = w || `shape with ${k} ${s ? 'sides' : cw}`, cn = x => s ? pl(x, 'side') : cwW(x, cw);
+      const why = i => { const f = I[i]; if (f.n !== need) return `${Cap(cn(f.n))}, not ${need}. ${w ? `Not ${aOf(w)} ${w}.` : 'Not this one.'}`; return w === 'square' && f.ra === 4 ? '4 square corners, but the sides are not all the same. Not a square.' : w === 'rectangle' ? '4 sides, but no square corners. Not a rectangle.' : `Not ${aOf(w)} ${w}.`; };
+      const st = X.map((i, z) => { const f = I[i], D = { n: n0, bands: [{ pts: f.p, c: col[z % 3] }], aria: 'A shape on a geoboard' }, mk = s ? { snum: rng(f.n) } : { cnum: rng(f.n) }; if (hit(i)) return { say: `Count the ${s ? 'sides' : cw}: ${seqW(f.n)}. ${(s ? Oo : Gg)(cn(f.n))}.`, D: cp(D, Object.assign(mk, Q ? { ra: rng(4) } : {}, { sum: [[cn(f.n), s ? 'o' : 'g']] })) }; return { say: `Count the ${s ? 'sides' : cw}: ${seqW(f.n)}. ${why(i)}`, D: cp(D, Object.assign(mk, f.n === need && f.ra === 4 && f.lens.every(whole) ? { snum: [], lens: rng(4).map(q => ({ s: q, t: Math.round(f.lens[q]), c: q % 2 ? 'g' : 'o' })) } : {}, { sum: [[f.n === need ? `not ${aOf(w)} ${w}` : cn(f.n), 'm']] })) }; });
+      const f = I[yes[0]]; st.push({ say: `This is the ${w ? Aa(w) : `shape with ${Aa(cn(k))}`}.` + TK.EQ.end(w ? (NAMEPLAN[w] ? NAMEPLAN[w](f).why : `${need} sides.`) : `It has ${cn(k)}.`, w ? `${pl(need, 'side')}. ${Cap(aOf(w))} ${w}.` : `Count the ${s ? 'sides' : cw}. ${k}.`), D: cp(st[st.length - 1].D, { sum: null, ro: w || cn(k) }) });
+      return done('pick', st, on => w ? `Find the ${EQA(w, on)}` : `${s ? 'Sides' : Cap(cw)}: ${EQA(String(k), on)}`, b, w ? `${Cap(aOf(w))} ${w}.` : `${Cap(cn(k))}.`);
+    }
+    /* name it, or count its sides or corners */
+    const aw = wordsOf(at).concat(wordsOf((t.match(/\[([a-z -]+)\]/i) || [])[1] || '')), nmQ = /\bname\b|what (?:shape|is it)|which shape\?|best name|what is this shape|is it an? [\w, ]+ or an? /i.test(t), cnt = /\bcount\b|how many|mark each|trace each|circle each/i.test(t), nums = V.filter(x => x > 2 && x < 13);
+    const askS = /\bsides\b|\bsticks\b/i.test(t), askC = /\bvertices\b|\bcorners\b|\bvertex\b|\bballs\b|\bdots\b/i.test(t);
+    if (nmQ || cnt || /circle the (?:shape|name|word)/i.test(t)) {
+      let i = polyB.length === 1 ? polyB[0] : polyB.find(i => aw.length ? I[i].best === aw[0] : nums.includes(I[i].n)); if (i == null && aw.length) i = polyB.find(i => I[i].names.has(aw[0]));
+      let b = i != null ? { pts: bands[i].pts, n: n0 } : null, f = b && shapeInfo(b.pts); if (b && aw.length && !f.names.has(aw[0])) { if (!(polyB.length === 1 && STD[aw[0]] && !bands[i])) b = null; } if (!b) return null; if (nums.length && !nums.includes(f.n) && !nums.includes(f.ra)) return null;
+      if (/best name/i.test(t) && aw.length && f.best !== aw[0]) return null;
+      const opt = wordsOf(t).filter(w => f.names.has(w)), nm = aw[0] || opt.filter(w => w === f.best)[0] || (nmQ ? opt[0] || f.best : null); if (/\bright angles?\b/i.test(t) && !askS) return viaR(mkI(b, () => ({ kind: 'angles', name: null })));
+      if (cnt && (askS || askC) || !nmQ && !NAMEPLAN[nm]) return sidesR(b, nm && f.names.has(nm) && nm !== 'right' && nm !== 'isosceles' && nm !== 'scalene' ? nm : null, askS && askC ? 'both' : askC ? 'corners' : 'sides');
+      if (polyB.length > 1 && !aw.length) return null; return nm ? nameR(b, nm) : null;
+    }
+    return null;
+  }
+  const bold = x => `<b>${esc(x)}</b>`;
+  // the part of a shape on one side of a line, folded over it (it does not land on the other part)
+  function foldP(p, L) {
+    const [a, b] = L, dx = b[0] - a[0], dy = b[1] - a[1], d = dx * dx + dy * dy, sd = q => dx * (q[1] - a[1]) - dy * (q[0] - a[0]), O = []; p.forEach((q, i) => { const r = p[(i + 1) % p.length], s = sd(q), u = sd(r); if (s <= 1e-9) O.push(q); if (s * u < -1e-9) { const t = s / (s - u); O.push([q[0] + t * (r[0] - q[0]), q[1] + t * (r[1] - q[1])]); } });
+    const R = O.map(q => { const u = ((q[0] - a[0]) * dx + (q[1] - a[1]) * dy) / d, f = [a[0] + u * dx, a[1] + u * dy]; return [2 * f[0] - q[0], 2 * f[1] - q[1]]; }); return R.length > 2 ? [{ id: 'fold', v: R, k: 'o', seq: 1 }] : [];
+  }
+
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
@@ -525,6 +740,7 @@
     if (p && p.steps.some(x => /NaN|undefined|Infinity/.test(x.say))) p = null;
     ctx._gb = p;
     if (!p) return null;
+    const Dz = p.steps.map(x => x.D).concat(p.final ? [p.final] : []), crop = cropOf(Dz); if (crop) Dz.forEach(D => { D.crop = crop; });
     const steps = p.steps.map((x, i) => { const j = JSON.stringify(x.D), prev = i ? p.steps[i - 1].D : { n: x.D.n, bands: x.D.bands.filter(b => !b.open) };
       return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: ctx2 => animate(ctx2, prev) }; });
     return {
@@ -547,7 +763,7 @@
     const s = ctx.s, T = s.tr, p = ctx._gb; if (!p || !T || T.done) return;
     const tr = p.tr, b = T.bands[T.bands.length - 1]; if (!b) return;
     const I = shapeInfo(b.pts); T.hint = '';
-    const yes = () => { T.done = true; if (tr.lens) T.len[b.id] = true; if (tr.lab) T.lab[b.id] = true; if (tr.ra) T.ra = true; ctx.toast('Yes!'); };
+    const yes = () => { T.done = true; if (tr.lens) T.len[b.id] = true; if (tr.lab) T.lab[b.id] = true; if (tr.ra) T.ra = true; if (tr.ar) T.ar[b.id] = true; ctx.toast('Yes!'); };
     if (tr.mode === 'line' || tr.mode === 'hv') {
       const dOf = x => x.pts[0][1] === x.pts[1][1] ? 'h' : x.pts[0][0] === x.pts[1][0] ? 'v' : 's';
       if (tr.mode === 'hv') { const ds = T.bands.filter(x => x.pts.length === 2).map(dOf); if (ds.includes('h') && ds.includes('v')) return yes(); T.hint = ds.includes('s') ? 'Keep it straight: across or up and down.' : ds.includes('h') ? 'Now make one that goes up and down.' : 'Now make one that goes across.'; return; }

@@ -107,10 +107,11 @@
   const axisV = v => v.length >= 4 && v.every((p, i) => { const q = v[(i + 1) % v.length]; return near(p[0], q[0], 0.02) || near(p[1], q[1], 0.02); });
   const inside = (v, x, y) => { let k = false; for (let i = 0, j = v.length - 1; i < v.length; j = i++) if ((v[i][1] > y) !== (v[j][1] > y) && x < (v[j][0] - v[i][0]) * (y - v[i][1]) / (v[j][1] - v[i][1]) + v[i][0]) k = !k; return k; };
   // the part of a shape in one square
-  function clipA(v, x, y) {
+  function clipP(v, x, y) {
     let P = v; [[0, x, 1], [0, x + 1, -1], [1, y, 1], [1, y + 1, -1]].forEach(([k, at, s]) => { const O = []; P.forEach((p, i) => { const q = P[(i + 1) % P.length], a = s * (p[k] - at) >= 0, b = s * (q[k] - at) >= 0; if (a) O.push(p); if (a !== b) { const t = (at - p[k]) / (q[k] - p[k]); O.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]); } }); P = O; });
-    return P.length > 2 ? areaOf(P) : 0;
+    return P;
   }
+  const clipA = (v, x, y) => { const P = clipP(v, x, y); return P.length > 2 ? areaOf(P) : 0; };
   function cellsOf(v) {
     const X = v.map(p => p[0]), Y = v.map(p => p[1]), F = [], H = [], O = [];
     for (let r = Math.floor(Math.min(...Y)); r < Math.max(...Y) - 1e-6; r++) for (let c = Math.floor(Math.min(...X)); c < Math.max(...X) - 1e-6; c++) { const a = clipA(v, c, r); if (a > 0.995) F.push([r, c]); else if (near(a, 0.5, 0.005)) H.push([r, c]); else if (a > 0.03) O.push([r, c, a]); }
@@ -225,7 +226,7 @@
   POLY.sheetEl = q => { for (const f of ['sheet.html', 'extra.html']) { const d = getPg(f, true), e = d && d.querySelector(`[data-q="${q}"]`); if (e) return document.importNode(e, true); } return null; };
   const probPic = () => { const el = TK.probEl(); if (!el || el.querySelector('svg')) return el; let q = ''; try { const c = window.AwsajPlayer.currentProblem(); q = String(c && c.key || ''); } catch (e) { q = ''; } return /^(youdo|warm|exit)-\d+$/.test(q) && /area|perimeter|squares?|rectangle|shape|side|part/i.test(el.textContent) && POLY.sheetEl(q) || el; };
   const shapesNow = () => { const p = TK.probEl(); if (!p) return []; if (!memo || memo.el !== p || memo.n !== p.querySelectorAll('svg').length) { let S = []; try { S = POLY.read(probPic()); } catch (e) { S = []; } memo = { el: p, n: p.querySelectorAll('svg').length, S }; } return memo.S; };
-  POLY.now = shapesNow;
+  POLY.now = shapesNow; POLY.cellsOf = cellsOf; POLY.clipP = clipP; POLY.inside = inside;
   /* the picture: D.S = the shapes side by side, all in the same size of square. Each: v, gr (squares drawn), rows (that many rows
      lit, orange / green), tot (a label by each row), half (half squares lit), part (colored parts: { v, k, t }), el (a label on
      each side { t, k }), walk (sides walked: thick, orange / green), add (squares put on), name, cap (under it), box (a dashed
@@ -394,7 +395,7 @@
       else { L.push(...a.L.slice(0, 1), { say: `${a.C.map((p, i) => `${'ABC'[i]}: ${fm(p.w)} × ${fm(p.h)} = ${fm(p.a)}`).join('. ')}.<br>${a.sum} = ${spn('a', fm(A))} ${sq}.`, D: Object.assign({}, a.z(3), { S: [Object.assign({}, a.z(3).S[0], { cap: { t: `Area ${fm(A)}`, k: 'a' } })] }), mv: [['in', 'pt'], ['in', 'cap']] }); }
       const p = perSteps(false); L.push({ say: `Perimeter is the way around.<br>Add every side: ${len.map((x, i) => spn(hue(i), fm(x))).join(' + ')}.`, D: D(pic(s, { paint: '#fff', walk: n, el: len.map((x, i) => ({ t: fm(x), k: hue(i) })) })), mv: len.flatMap((_, i) => [['draw', `e${i}.`]]) }); void p;
       L.push({ say: `The perimeter is ${spn('a', fm(Pm))}${un}.` + E.end('Area covers the inside. Perimeter goes around.', `Area is inside. Perimeter is around.`), D: wEnd(), mv: [['in', 'cap']] });
-      return mk('both', d => `<b>area</b> ${E.a(fm(A), d)} <b>around</b> ${E.a(fm(Pm), d)}`, L);
+      return mk('both', d => `<span style="font-size:.76em"><b>area</b> ${E.a(fm(A), d)} <b>perimeter</b> ${E.a(fm(Pm), d)}</span>`, L);
     }
     if (askP) {
       if (!ok(Pm) || pg && !claim && !/true|false|right\?|wrong|correct/i.test(t) && near(+pg[1], Pm) || n > 12 || /number of squares|inside is|means/i.test(t)) return null;
