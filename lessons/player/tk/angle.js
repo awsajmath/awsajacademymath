@@ -198,6 +198,25 @@
     if (/count the rays/.test(Q) && has(3)) { const R = n => ({ span: 180, rays: [0, 40, 80].slice(0, n), sec: [], nums: n }); return fan([{ say: 'A ray starts at a point and goes on 1 way. Start at O.', D: R(0), mo: [] }, { say: `Count each ray from O: ${o('1, 2, 3')}.`, D: R(3), mo: ['rays'] }, { say: `There are ${a('3 rays')}.` + SM.end('Each ray starts at O.', '<b>3</b> rays from 1 point.'), D: { ...R(3), ans: 1 }, mo: [] }], 'count rays', eqT('Rays', 3)); }
     if (/what do you draw first/.test(Q) && all.length > 1 && /base/.test(ANS)) { const [p1, p2] = all, cmx = (Q.match(/(\d+) cm/) || [])[1], B = { tri: [p1, p2, 180 - p1 - p2], tl: [dg(p1), dg(p2), ''], tc: ['o', 'g', 'w'], bl: cmx + ' cm' }; return fan([{ say: `The angles ${o(dg(p1))} and ${g(dg(p2))} sit at the 2 ends of the base.`, D: B, mo: ['shape', 'tri:0', 'tri:1'] }, { say: `So we need the ends first. Draw ${y(cmx + ' cm')}.`, D: { ...B, part: 1 }, mo: ['shape'] }, { say: 'Now the 2 angles fit on the ends.', D: { ...B, part: 2 }, mo: ['tri:0', 'tri:1', 'arms'] }, { say: `First draw ${a('the ' + cmx + ' cm base')}. Circle b).` + SM.end('An angle needs an arm to start from.', 'First the <b>base</b>. Then the angles.'), D: B, mo: ['tri:2'] }], 'draw a triangle', eqT('First', 'the base')); }
     if (/1 horizontal line and 1 vertical/.test(Q)) return fan([{ say: `Draw a line straight across: ${o('horizontal')}.`, D: { span: 360, lines: 1 }, mo: ['ray:0'] }, { say: `Draw a line straight up and down: ${a('vertical')}.` + SM.end('They meet at a square corner.', '<b>Horizontal</b>: across. <b>Vertical</b>: up and down.'), D: { span: 360, lines: 2, cor: 0 }, mo: ['ray:1'] }], 'lines', () => '<span class="eq-op">Across, then up and down</span>');
+    /* 1 part of a known whole: the 2 numbers are in the question, or the line halves a right angle */
+    {
+      const rest = (T, k, nm, more, why) => { const x = T - k, m = [{ a: 0, b: k, c: 'o', t: dg(k) }], B = { span: T, whole: [0, T, dg(T)], rays: [0, k, T] };
+        return fan([{ say: `The whole angle is ${y(dg(T))}: ${T === 90 ? 'a right angle' : 'a straight line'}.`, D: { ...B, rays: [0, T], sec: [] }, mo: ['rays', 'whole'] }, { say: `We know ${o(dg(k))}. Find the other part.`, D: { ...B, sec: m.concat({ a: k, b: T, c: 'w', t: nm || '?' }) }, mo: ['sec:0', 'ray:1'] },
+          { say: `Take the known part away: ${T} − ${k} = ${a(dg(x))}.${more || ''}` + SM.end(why || `${k} + ${x} = ${T}.`, `Whole minus known: <b>${x}</b> degrees.`), D: { ...B, sec: m.concat({ a: k, b: T, c: 'b', t: dg(x) }) }, mo: ['sec:1'] }], T === 90 ? 'right angle' : 'straight line', eqT(`${T}° − ${k}°`, dg(x))); };
+      let m = Q.match(/^angles on a straight line: (\d+)° and \?/); if (m && has(180 - m[1])) return rest(180, +m[1]);
+      if (cl.length === 1 && (m = Q.match(/\b(90|180) [−-] (\d+)(?: =|\s*$)/)) && K0.includes(+m[2]) && has(m[1] - m[2]) && cl[0] !== m[1] - m[2] && /^(no|false)/.test(ANS)) return rest(+m[1], +m[2], '', ` It is not ${cl[0]}°.${verdict(I, false)}`);
+      if (/missing angles/.test(title) && s.deg === 180 && s.split && K0.includes(s.split) && has(180 - s.split) && !/find [ac]\b/.test(Q) && /find b\b/.test(Q)) return rest(180, s.split, 'b', ` So b = ${180 - s.split}°.`);
+      if (d === 90 && (s.split === 45 || s.pro) && has(45) && !cl.length && (/right angle in half/.test(Q) || /half/.test(H) && /circle the size/.test(Q))) { const B = { span: 90, whole: [0, 90, '90°'], rays: [0, 45, 90] }, S2 = (c, t) => [{ a: 0, b: 45, c, t }, { a: 45, b: 90, c, t }];
+        return fan([{ say: `The whole corner is ${y('90°')}: a right angle.`, D: { ...B, rays: [0, 90], sec: [] }, mo: ['rays', 'whole'] }, { say: 'The line cuts it into 2 equal parts.', D: { ...B, sec: S2('o', '?') }, mo: ['ray:1', 'sec:0', 'sec:1'] }, { say: `90 ÷ 2 = ${a('45°')}. So a = 45°.` + SM.end('45 + 45 = 90.', 'Half of 90 is <b>45</b>.'), D: { ...B, sec: S2('b', '45°') }, mo: ['lab:*'] }], 'equal parts', eqT('90° ÷ 2', '45°')); }
+      /* which sets of angles go around a point: add each set */
+      if (/circle all the sets of angles/.test(Q)) {
+        const sets = []; let cur = []; for (const z of I.text.split(/a point\. ?/i).pop().matchAll(/(\d+)°(,)?/g)) { cur.push(+z[1]); if (!z[2]) { sets.push(cur); cur = []; } }
+        const sum = l => l.reduce((t, z) => t + z, 0), good = sets.filter(l => sum(l) === 360), bad = sets.filter(l => sum(l) !== 360), nm = l => l.map(dg).join(', '); if (good.length < 2 || !bad.length || sets.length > 5 || !good.every(l => has(l[0]))) return null;
+        const P1 = l => { let at = 0; const sec = l.map((k, i) => ({ a: at, b: (at += k), c: 'ogp'[i], t: dg(k) })); return { span: 360, rays: [0].concat(sec.map(x => x.b)).filter(x => x < 360), sec, whole: null }; }, add = l => `${l.join(' + ')} = ${sum(l)}`;
+        return fan([{ say: `All the way round a point is ${y('360°')}. Add each set.`, D: { span: 360, rays: [0], sec: [], whole: [0, 360, '360°'] }, mo: ['whole'] }, { say: `${add(good[0])}. It goes all the way round.`, D: { ...P1(good[0]), whole: [0, 360, '360°'] }, mo: ['sec:0', 'sec:1', 'sec:2'] }, { say: `${add(bad[0])}. There is a gap. It does not fit.`, D: P1(bad[0]), mo: ['sec:0', 'sec:1', 'sec:2'] },
+          { say: `${good.slice(1).map(add).join('. ')}. ${good.length > 2 ? 'They fit' : 'It fits'} too. Circle ${good.map(l => a(nm(l))).join(' and ')}.` + SM.end('The angles around a point make a full turn.', 'Around a point: <b>360</b> degrees.'), D: { ...P1(good[good.length - 1]), whole: [0, 360, '360°'] }, mo: ['sec:0', 'sec:1', 'sec:2', 'whole'] }], 'around a point', eqT('Each set', '360°'));
+      }
+    }
     /* sums: the whole, the known parts, what is left */
     const sm = sumPlan(s, I, { Q, title, L, K0, H, has, cg, fan, dg, cl, verdict, d }); if (sm) return sm;
     /* estimate */
@@ -275,7 +294,7 @@
     const near = Math.abs(d - mid) <= 12, where = same ? 'The arm is on this line.' : d < mid ? `The arm is ${near ? 'a little ' : ''}before this line: between ${lo}° and ${mid}°.` : `The arm is ${near ? 'a little ' : ''}past this line: between ${mid}° and ${hi}°.`;
     const sec = c => [{ a: 0, b: d, c, t: c === 'b' ? dg(d) : '?' }];
     return fan([{ say: `Look at the angle. It is ${w1}.`, D: { span, rays: R, cor: d < 180, dash: d > 180 ? 180 : null, dl: d > 180 ? '180°' : '', sec: sec('o') }, mo: [d > 180 ? 'dash' : 'cor'] },
-      { say: `Think of the middle: half way from ${lo}° to ${hi}° is ${y(dg(mid))}. ${where}`, D: { span, rays: R, dash: mid, dl: dg(mid), lims: [lo, hi].filter(z => z), sec: sec('o') }, mo: ['dash'] },
+      { say: `Think of the middle: halfway from ${lo}° to ${hi}° is ${y(dg(mid))}. ${where}`, D: { span, rays: R, dash: mid, dl: dg(mid), lims: [lo, hi].filter(z => z), sec: sec('o') }, mo: ['dash'] },
       { say: `${opt.length ? `Only 1 answer fits: ${a(dg(d))}.` : `It is about ${a(dg(d))}.`}${v}` + SM.end(`It is ${an(kind(d))} angle, between ${lo}° and ${hi}°.`, `It is about <b>${d}</b> degrees.`), D: { span, rays: R, lims: [lo, hi].filter(z => z), sec: sec('b') }, mo: ['lab:0'] }], 'estimate', eqT('About', dg(d)));
   }
 
@@ -298,7 +317,7 @@
     if (gt || li.length > 1 && li.length < 5 && /which|circle the (acute|obtuse)/.test(Q) && !/says|triangle|=/.test(Q) || (ask3 || /draw an acute/.test(Q)) && li.length > 1) {
       const dr3 = /draw an acute/.test(Q), one = !ask3 && !dr3 && (gt ? 'obtuse' : tgt ? tgt[1] : ''), ns = gt ? all.filter(x => ![180].includes(x)).slice(2) : li; const V = (gt ? [...new Set(I.opts.map(z => degs(z.t)[0]).filter(Boolean))] : ns); if (V.length < 2 || V.length > 4) return null;
       const hit = one && V.filter(x => kind(x) === one); if (one && (hit.length !== 1 || !has(hit[0]))) return null; if (!one && !ask3 && !dr3) return null;
-      if (!one && I.answer && !/true/.test(ANS) && !V.every(x => new RegExp(kind(x)).test(ANS))) return null;
+      if (!one && ANS && !/true/.test(ANS) && !V.every(x => new RegExp(kind(x)).test(ANS))) return null;
       const order = ['acute', 'right', 'obtuse', 'reflex'].filter(k => V.some(x => kind(x) === k)), ord = one ? order.filter(k => k !== one).concat(one) : order, C = n => ({ cards: V.map(x => ({ d: x, n: ord.slice(0, n).includes(kind(x)) ? kind(x) : '', on: one && n >= ord.length && kind(x) === one })) });
       const W = { acute: 'less than 90°', right: 'exactly 90°', obtuse: 'more than 90°, less than 180°', reflex: 'more than 180°' };
       const tf = /true false/.test(Q) ? [...I.text.matchAll(/(\d+)° is (acute|less than 90°|a right angle|obtuse|greater than 90°)\. True/g)].map(m => { const k = kind(+m[1]); return /acute|less/.test(m[2]) ? k === 'acute' : /right/.test(m[2]) ? k === 'right' : k === 'obtuse'; }) : null;
@@ -408,7 +427,7 @@
   }
   // a step's moves, in order (names in the plan's mo list)
   function moveDm(x) {
-    const D = x.D; if (D.turn) return x.mo && !Array.isArray(x.mo) ? x.mo : (window.AwsajTurnsDM || {}).move && window.AwsajTurnsDM.move({ D: D.turn, mo: x.mo });
+    const D = x.D; if (D.turn) return typeof x.mo === 'function' ? x.mo : (window.AwsajTurnsDM || {}).move && window.AwsajTurnsDM.move({ D: D.turn, mo: x.mo });
     return (q, svg) => {
       const $ = z => [...svg.querySelectorAll(z)], F = frame(D), org = `${F.cx}px ${F.cy}px`;
       (x.mo || []).forEach(m => {

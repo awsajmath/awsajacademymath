@@ -25,6 +25,7 @@
   /* ---------------- pictures in a 100 x 100 box (the kit's own first: tools2 ICON, p1 MORE) */
   const OWN = {
     circle: c => `<circle cx="50" cy="54" r="38" fill="${c}" ${SW}/>`,
+    'red cube': () => OWN.square('#e53935'), 'blue cube': () => OWN.square('#3b82f6'), 'green cube': () => OWN.square('#3fae5a'), 'yellow cube': () => OWN.square('#f5c518'),
     square: c => `<rect x="14" y="18" width="72" height="72" rx="4" fill="${c}" ${SW}/>`,
     rectangle: c => `<rect x="6" y="34" width="88" height="56" rx="4" fill="${c}" ${SW}/>`,
     triangle: c => `<path d="M50 12 L90 88 H10z" fill="${c}" ${SW}/>`,

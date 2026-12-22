@@ -73,7 +73,7 @@
       return { kind: 'points', eq: eqA('The arrow points', w), steps: [{ say: 'Look at the arrow. Find its point: the sharp end.', D: D({ st: cs, plain: 1 }), mo: 'start' }, { say: `The point is at the ${a(w)}.${let1 ? ` Circle ${let1.toUpperCase()}.` : ''}`.replace('at the ' + a('up'), 'at the top. It points ' + a('up')).replace('at the ' + a('down'), 'at the bottom. It points ' + a('down')) + SM.end('An arrow shows the way with its point.', `The arrow points <b>${w}</b>.`), D: D({ st: cs, plain: 1, lit: cs }), mo: 'lit' }] };
     }
     /* right angles in turns; quarter turns make a ... turn */
-    const mk = Q.match(/(\d) quarter turns (?:left )?(?:make|=)/), ra = /right angles? did|full turn is right angles?/.test(Q);
+    const mk = Q.match(/(\d) quarter turns (?:left )?(?:make|= (?!\d))/), ra = /right angles? did|full turn is right angles?/.test(Q);
     if (ra) {
       const L = /did/.test(Q) ? tt.slice(0, 2) : [{ q: 1 }, { q: 3 }], n = L.reduce((t, z) => t + z.q, 0); if (L.length < 2 || !/did/.test(Q) && n !== 4 || ANS && !TK.numsIn(ANS).includes(n)) return null;
       return { kind: 'right angles', eq: eqA(/did/.test(Q) ? 'Right angles' : 'A full turn', /did/.test(Q) ? n : `${n} right angles`), steps: [first(0), { say: `Turn 1 quarter. That is ${o('1 right angle')}: a square corner.`, D: D({ q: 1, sq: 1 }), mo: 'turn' }, { say: /did/.test(Q) ? `Then ${an(QN[L[1].q])}: ${g(L[1].q + ' more right angles')}.` : `Go on, all the way round. Count the right angles: ${cnt(4)}.`, D: D({ q: n, from: 1, sq: 1 }), mo: 'turn' },
@@ -81,7 +81,7 @@
     }
     if (mk || /4 quarter turns make 1 full turn/.test(Q)) {
       const n = +(mk || [0, 4])[1], cw = !/left/.test(Q), real = QN[n]; if (!real) return null; const list = /for each one/.test(Q), cl = (Q.match(/make (?:a|1) (half|full|quarter|three-quarter)/) || [])[1];
-      if (list) { if (!/true\. true\. false/.test(ANS)) return null; return { kind: 'true or false', eq: eqA('Answers', 'True, True, False'), steps: [first(0), { say: `Turn 2 quarters. That is ${o('a half turn')}, not three-quarters.`, D: D({ q: 2 }), mo: 'turn' }, { say: `Turn 2 more. 4 quarters make ${g('1 full turn')}. It faces the same way as at the start.`, D: D({ q: 4, from: 2 }), mo: 'turn' }, { say: `The answers are ${a('True, True, False')}.` + SM.end('4 quarters go all the way round. 2 quarters go half way.', '<b>4</b> quarter turns make a <b>full</b> turn.'), D: D({ q: 4, from: 4 }), mo: 'light' }] }; }
+      if (list) { if (!/true\. true\. false/.test(ANS)) return null; return { kind: 'true or false', eq: eqA('Answers', 'True, True, False'), steps: [first(0), { say: `Turn 2 quarters. That is ${o('a half turn')}, not three-quarters.`, D: D({ q: 2 }), mo: 'turn' }, { say: `Turn 2 more. 4 quarters make ${g('1 full turn')}. It faces the same way as at the start.`, D: D({ q: 4, from: 2 }), mo: 'turn' }, { say: `The answers are ${a('True, True, False')}.` + SM.end('4 quarters go all the way round. 2 quarters go halfway.', '<b>4</b> quarter turns make a <b>full</b> turn.'), D: D({ q: 4, from: 4 }), mo: 'light' }] }; }
       const v = says || cl ? V(cl === real.split(' ')[0]) : ''; if (v == null || !cl && !okW(real.split(' ')[0])) return null;
       return { kind: 'quarters make', eq: eqA(`${n} quarter turns`, real), steps: [first(0), { say: `Turn 1 quarter${cw ? '' : ' left'}: ${o('1')}.`, D: D({ q: 1, cw }), mo: 'turn' }, { say: `Turn ${n - 1} more. Count the quarters: ${cnt(n)}.`, D: D({ q: n, from: 1, cw }), mo: 'turn' }, { say: `${n} quarter turns make ${a(an(real))}.${v}` + SM.end(n === 4 ? 'It goes all the way round to the start.' : 'It faces the opposite way now.', `<b>${n}</b> quarters: ${an(real)}.`), D: D({ q: n, from: n, cw, lit: m4(cw ? n : -n) }), mo: 'lit' }] };
     }
@@ -153,15 +153,16 @@
       const both = /circle who is right/.test(Q); if (both) { if (!/both/.test(ANS)) return null; }
       else if (c1) { v = V(QW[c1[1]] === q && (!c1[2] || (c1[2] === 'clockwise') === cw)); if (v == null) return null; }
       else if (/true false|yes no/.test(Q)) { v = V(true); if (v == null) return null; }
-      const onlyW = askW && !new RegExp(`\\b${sz}\\b`).test(src) && !c1;
+      // plain: no answer is written, so the start and the end say it
+      const plain = !ANS && !/quarter|half|full|clockwise/.test(H) && (st >= 0 && en >= 0 || s && s.q === q), onlyW = askW && !plain && !new RegExp(`\\b${sz}\\b`).test(src) && !c1;
       if (/which turn is/.test(Q) && !new RegExp('which turn is ' + way(cw)).test(Q)) return null;
-      if (!both && !c1 && !lr && !/which turn is/.test(Q) && !(okW(sz) || onlyW && okW(way(cw)))) return null; if (askW && !lr && !c1 && /clockwise/.test(src) && !okW(way(cw)) && !(/or three-quarter/.test(src))) return null;
+      if (!plain && !both && !c1 && !lr && !/which turn is/.test(Q) && !(okW(sz) || onlyW && okW(way(cw)))) return null; if (!plain && askW && !lr && !c1 && /clockwise/.test(src) && !okW(way(cw)) && !(/or three-quarter/.test(src))) return null;
       const e = S + (cw ? 1 : -1) * q, sideN = cw ? 'right' : 'left', res = onlyW ? way(cw) : lr && /turn leftturn right/.test(Q) ? 'turn ' + sideN : an(QN[q]) + (askW && q < 4 ? ' ' + way(cw) : ''); if (lr && /turn leftturn right/.test(Q) && !okW(sideN)) return null;
       const lp = (src.match(/^\W*([a-d])\) /) || [])[1] || (/which turn is/.test(Q) && ((src.match(/circle ([a-d])\b/) || [])[1] || '').toUpperCase()) || '', each = /each time/.test(Q);
       return { kind: 'name the turn', eq: eqA('The turn', res.replace(/^a /, '')), steps: [first(S), { say: `At the end ${it === 'It' ? 'it' : it} ${is} ${y(show(e))}.${q === 4 ? ' It went all the way round.' : ''}`, D: D({ st: S, end: m4(e) }), mo: 'end' }, { say: `Turn from the start to the end. Count the quarters: ${o(cnt(q))}.${askW ? (cw ? ' It goes the way clock hands go.' : ' It goes the other way from clock hands.') : ''}`, D: D({ st: S, q, cw, end: m4(e) }), mo: 'turn' },
         { say: `It is ${a(res)}${each ? ' each time' : ''}.${lr && !/leftturn/.test(Q) ? ` ${cw ? 'Clockwise is a right turn' : 'Counterclockwise is a left turn'} for an arrow that points up.` : ''}${both ? ` Three-quarters the other way ends in the same place. So ${a('both')} are right.` : ''}${lp ? ` Circle ${lp}${/[A-D]/.test(lp) ? '' : ')'}.` : ''}${v}` + SM.end(onlyW || askW && q !== 2 ? whyW : q === 2 ? 'A half turn ends on the opposite side.' : q === 4 ? '4 quarters go all the way round.' : `It goes past ${q} of the 4 equal parts.`, `${q === 1 ? '<b>1</b> quarter' : `<b>${q}</b> quarters`}: ${an(QN[q])}.`), D: D({ st: S, q, cw, from: q, end: m4(e), lit: m4(e) }), mo: 'lit' }] };
     }
-    if (optT || /each time|makes a turn|is the same as a quarter turn/.test(Q) || clock) { if (!s && st < 0 && !optT) return null; return wayPlan(); }
+    if (optT || I.claim && /did a (quarter|half|full|three-quarter) turn/.test(Q) || /each time|makes a turn|is the same as a quarter turn/.test(Q) || clock) { if (!s && st < 0 && !optT) return null; return wayPlan(); }
     return null;
   }
   /* the dial */

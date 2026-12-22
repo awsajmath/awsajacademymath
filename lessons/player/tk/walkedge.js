@@ -72,7 +72,7 @@
     const xs = s.pts.map(p => p[0]), ys = s.pts.map(p => p[1]), x0 = Math.min(...xs), y0 = Math.min(...ys);
     const wU = Math.max(...xs) - x0 || 1, hU = Math.max(...ys) - y0 || 1, aw = W - 2 * PADX, ah = H - 2 * PADY;
     let sx = aw / wU, sy = ah / hU;
-    if (s.kind === 'poly') { const k = Math.min(sx, sy); sx = sy = k; }
+    if (s.kind === 'poly' || s.tru) { const k = Math.min(sx, sy); sx = sy = k; }
     else { const k = Math.min(sx, sy); sx = Math.min(sx, k * 2); sy = Math.min(sy, k * 2); }
     const ox = (W - wU * sx) / 2, oy = (H - hU * sy) / 2;
     const P = s.pts.map(p => [ox + (p[0] - x0) * sx, oy + (p[1] - y0) * sy]);
@@ -85,6 +85,24 @@
   }
 
   /* ---------------- the problem's own sides: a grid's size is often the paper, not the shape ("12 cm by 5 cm" on 14 by 7) */
+  function drawSides(t) {
+    t = String(t || '').replace(/\s+/g, ' '); let m;
+    if ((m = t.match(/draw a rectangle (\d+) squares long and (\d+) squares wide/i))) return [+m[1], +m[2], +m[1], +m[2]];
+    if ((m = t.match(/draw a square with sides of (\d+) squares/i))) return [+m[1], +m[1], +m[1], +m[1]];
+    if ((m = t.match(/draw a rectangle\. its area is (\d+) squares\. its perimeter is (\d+) squares/i))) { const A = +m[1], P = +m[2] / 2; for (let a = 1; a * a <= A; a++) if (A % a === 0 && a + A / a === P) return [A / a, a, A / a, a]; }
+    return null;
+  }
+  // "Draw a rectangle 6 squares long and 4 squares wide": the walk is the drawing
+  function drawPlan(s, I) {
+    const L = drawSides(I.text); if (!L) return null; const [a, b] = L, sq = a === b, ap = I.low.match(/its area is (\d+)/), own = parse({ sides: L, units: '', show: 'both' }), S = [], W2 = (k, x) => X => { X.walked = Array.from({ length: k }, (_, i) => i); X.fin = false; X.lit = null; if (x) x(X); }, mo = k => ({ mo: (q, svg) => { q.draw([svg.querySelector(`[data-wk="${k}"]`)].filter(Boolean), { gap: 700 }); } });
+    if (I.exact && !SM2().agrees(I, a)) return null; const g = v => `<span class="dm-g">${v}</span>`;
+    if (ap) { const n = +ap[1], F = []; for (let i = 1; i * i <= n; i++) if (n % i === 0) F.push([i, n / i]); S.push({ say: `Area ${B(n)}: ${F.map(f => `${f[0]} × ${f[1]}`).join(', ')}. Half of ${2 * (a + b)} is ${a + b}, and ${b} + ${a} = ${a + b}. So the sides are ${g(a)} and ${g(b)}.`, run: W2(0) }); }
+    S.push({ say: `Start at the green dot. Draw ${B(a + ' squares')} along.`, run: W2(1), ...mo(0) }, { say: `Turn a square corner. Draw ${B(b + ' squares')}.`, run: W2(2), ...mo(1) }, { say: `Turn again. Draw ${B(a + ' squares')} back: opposite sides are equal.`, run: W2(3), ...mo(2) });
+    S.push({ say: `Draw ${A(b + ' squares')} to close it. ${sq ? `All 4 sides are ${A(a)}: a square.` : `It is a ${A(`${a} by ${b}`)} rectangle.`}` + TK.EQ.end(ap ? `${a} × ${b} = ${a * b}. ${a} + ${b} + ${a} + ${b} = ${2 * (a + b)}.` : 'All 4 corners are right angles.', sq ? `4 sides of ${B(a)}. 4 right angles.` : `${B(a)}, ${B(b)}, ${B(a)}, ${B(b)}.`), run: X => { X.walked = [0, 1, 2, 3]; X.fin = false; }, ...mo(3) });
+    const f = S[0].run; S[0].run = X => { Object.assign(X, { sides: own.sides, u: own.u, pts: own.pts, kind: own.kind, unk: -1, tru: true, noT: true }); X.miss = []; f(X); };
+    return { eq: d => `<span class="eq-op">${sq ? 'A square with sides of' : 'A rectangle'}</span>${TK.EQ.a(sq ? a : `${a} by ${b}`, d)}`, steps: S, hint: 'Start at the green dot. Tap each side once.', hidden: true };
+  }
+  const SM2 = () => window.AwsajSM;
   function wordSides(t) {
     t = String(t || '').replace(/\s+/g, ' '); const um = t.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/), units = um ? um[1] : ''; let m, S = null;
     if ((m = t.match(/(\d+(?:\.\d+)?(?:\s*\+\s*\d+(?:\.\d+)?){2,11})\s*=/))) S = m[1].split('+').map(Number);
@@ -111,7 +129,7 @@
     // the words' own sides; a drawing task ("Draw a square ...") or another problem's sides: no plan
     const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null, w = I ? wordSides(P.text) : null;
     if (SM && P && P.text === '') return null;
-    if (I) {
+    if (I) { const dp = drawPlan(s, I); if (dp) return dp;
       const um = (P.text.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/) || [])[1], same = !w || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
       if (!same) s = parse({ sides: w.sides, units: w.units }); else if (um && (!s.u || s.u === 'units')) s.u = um;
       if (!/perimeter|\d \+ \d+ \+ /.test(I.low) || /^\W*draw\b/.test(I.low)) return null;
@@ -159,7 +177,7 @@
     // the problem's own sum wins when it lists the sides ("8 + 5 + 8 + 5 ="; some set-ups carry another problem's sides)
     init(cfg) {
       let c = cfg || {};
-      try { if (c.unknown == null) { const w = wordSides(TK.textOf(TK.probEl())), S = w && w.sides; if (S && S.length >= 3 && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
+      try { if (c.unknown == null) { const t0 = TK.textOf(TK.probEl()), ds = drawSides(t0); if (ds) return Object.assign(parse({ sides: ds, units: '', show: 'both' }), { tru: true }); const w = wordSides(t0), S = w && w.sides; if (S && S.length >= 3 && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
       return parse(c);
     },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.walked = ctx.s.walked || []; ctx.s.seen = ctx.s.seen || {}; },
@@ -209,7 +227,7 @@
         let A2 = 0, cx = 0, cy = 0; G.P.forEach((a, i) => { const b = G.P[(i + 1) % n], c = a[0] * b[1] - b[0] * a[1]; A2 += c; cx += (a[0] + b[0]) * c; cy += (a[1] + b[1]) * c; }); cx /= 3 * A2; cy /= 3 * A2;
         const xs = []; G.P.forEach((a, i) => { const b = G.P[(i + 1) % n]; if ((a[1] - cy) * (b[1] - cy) < 0) xs.push(a[0] + (cy - a[1]) * (b[0] - a[0]) / (b[1] - a[1])); }); xs.sort((p, q) => p - q);
         let best = null; for (let k = 0; k + 1 < xs.length; k += 2) if (!best || xs[k + 1] - xs[k] > best[1] - best[0]) best = [xs[k], xs[k + 1]]; if (best) cx = (best[0] + best[1]) / 2;
-        g += `<text x="${cx}" y="${cy + 12}" text-anchor="middle" font-size="34" font-weight="800" fill="${BLUE}" pointer-events="none">${fmt(total(s))}${u ? ' ' + esc(u) : ''}</text>`; }
+        if (!s.noT) g += `<text x="${cx}" y="${cy + 12}" text-anchor="middle" font-size="34" font-weight="800" fill="${BLUE}" pointer-events="none">${fmt(total(s))}${u ? ' ' + esc(u) : ''}</text>`; }
       if (s.kind === 'poly' || Math.max(G.sx / G.sy, G.sy / G.sx) > 1.3) g += `<text x="${W - 12}" y="${H - 8}" text-anchor="end" font-size="19" fill="${GREY}" pointer-events="none">not to scale</text>`;
       // Try it: the sum so far, on the picture
       if (ctx.mode === 'try' && s.walked.length && !done) g += `<text x="${W / 2}" y="${H - 10}" text-anchor="middle" font-size="24" font-weight="800" fill="${INK}" pointer-events="none">${s.walked.map(i => fmt(s.sides[i])).join(' + ')} = ${fmt(s.walked.reduce((a, i) => a + s.sides[i], 0))}${s.walked.length === n ? (u ? ' ' + esc(u) : '') : ' …'}</text>`;

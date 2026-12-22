@@ -459,7 +459,7 @@
     const sc = 'turnsq', V = { sc }, st = [], s0 = startPose(sc, 'u'), turned = mv(s0, 0.3, 0.3, 180), to = slotPose(sc, 'u');
     st.push({ say: `One triangle is in. The space has its ${Oo('square corner')} at the bottom right.`, D: cp(V, { hiSlot: 'u', labels: [{ u: [2, 2], dx: -24, dy: -24, t: '◢', c: C.ord, sz: 26 }] }) });
     st.push({ say: `Turn the ${Gg('blue')} triangle a half turn. Its square corner goes to the bottom right.`, D: cp(V, { hiSlot: 'u', pos: { u: turned }, mv: { u: ['turn'] }, arrows: [{ k: 'turn', id: 'u', r: 1.05, a0: -120, a1: 60, seq: 0 }], chips: [{ id: 'u', dx: 0, dy: -110, mv: 'turn', seq: 0 }] }) });
-    st.push({ say: `Slide it in. It fits: a square. ${Aa('Turn it')}.` + TK.EQ.end('A turn moves the square corner round.', 'I turn it. Now it fits.'),
+    st.push({ say: `Slide it in. It fits: a square. ${Aa('Turn it')}.` + TK.EQ.end('A turn moves the square corner around.', 'I turn it. Now it fits.'),
       D: cp(V, { pos: { u: to }, mv: { u: ['slide'] }, ticks: ['u'], chips: [{ u: [2.3, 1.0], dx: 50, dy: 0, mv: 'turn' }], ro: 'turn it' }) });
     return { kind: 'turnsq', steps: st, eq: on => `Which way?${TK.EQ.a('turn', on)}`, tr: { mode: 'build', ask: '' } };
   }
@@ -479,7 +479,7 @@
     const over = { x: h1.x, y: h1.y, rot: h0.rot + 180, flip: h0.flip };
     st.push({ say: 'The sail is in. The bottom space leans the other way.', D: cp(V) });
     st.push({ say: `Slide it over and ${Oo('turn')} it: it still does not fit.`, D: cp(V, { pos: { h: over }, mv: { h: ['slide', 'turn'] }, gap: 'h', arrows: [{ k: 'slide', from: cen(polyOf('P', h0)), to: [h1.x, h1.y], bend: -40, seq: 0 }], crosses: [{ id: 'h', dx: 0, dy: 52 }], chips: [{ id: 'h', dx: 120, dy: 10, mv: 'turn' }] }) });
-    st.push({ say: `${Gg('Flip')} it over: it fits. ${Aa('Flip')}.` + TK.EQ.end('A flip shows the other way round. Same piece.', 'I flip it. Now it fits.'),
+    st.push({ say: `${Gg('Flip')} it over: it fits. ${Aa('Flip')}.` + TK.EQ.end('A flip shows the other way around. Same piece.', 'I flip it. Now it fits.'),
       D: cp(V, { pos: { h: h1 }, mv: { h: ['flip'] }, ticks: ['s', 'h'], chips: [{ id: 'h', dx: 124, dy: -36, mv: 'flip' }], boxes: true }) });
     return { kind: 'boat', steps: st, eq: on => `Turn or flip?${TK.EQ.a('flip', on)}`, tr: { mode: 'build', flip: true, ask: '' } };
   }
@@ -778,7 +778,7 @@
       { demo: 'drag', say: 'Try it: drag a piece into the outline. Tap a piece to turn it.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-pc].tg-drag') || elC(ctx, '.wy-svg svg')] }) },
       { demo: 'field', say: 'Show me slides, turns and flips each piece into the outline.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-mode="show"]') || elC(ctx, '.wy-svg svg')] }) },
     ],
-    tips: ['Count the sides of the space first.', 'Slide, turn or flip: the piece stays the same.', 'Turn a little, check, turn again.', 'A flip shows the other way round.'],
+    tips: ['Count the sides of the space first.', 'Slide, turn or flip: the piece stays the same.', 'Turn a little, check, turn again.', 'A flip shows the other way around.'],
     coach: [HELPBTN],
     readProb, planOf, scene, layout,
   };

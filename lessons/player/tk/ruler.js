@@ -41,18 +41,22 @@
   const EQW = t => `<span class="eq-op">${esc(t)}</span>`, EQH = (l, r, d, html) => `${EQW(l)}${TK.EQ.op('=')}${d && html ? `<span class="eq-a">${r}</span>` : TK.EQ.a(r, d)}`;
   function planOf(s, I) {
     const { y, o, g, a } = SM, Q = ` ${SM.lower(I.text.replace(/([a-z])([A-KM-Z])/g, '$1 $2').replace(/(?<=[a-zL.\d])([a-f])\) ?(?=\S)/g, ' ; $1) '))} `, A = SM.lower(I.answer), how = SM.lower(I.how.join(' ; ')).replace(/(\d)\.(?=\d)/g, '$1 . '), all = I.exact ? A : A + ' ; ' + how;
-    if (/best unit|better unit|best estimate|about how long|circle the unit|cm or m\?|tool to|^(?!.*measure each).*line plot|perimeter|(?<!t)angle|triangle|segment|\bray\b|line through|circle the line|name the|day \d|week|year|units? from|units of length\.|each unit|which one is straight|is metric|imperial units?\.|(?:all the|exactly) (?:imperial|metric)|your (book|desk)|marks to|how many marks|common length|in all\.|exactly|a pencil:|kg|missing side|grade|children|coordinates|(?<!radius.*|number line.*)×|a pencil is about/.test(Q) && !/\bcomplete\. 1 foot/.test(Q)) return null;
+    if (!/equal intervals/.test(Q) && /best unit|better unit|best estimate|about how long|circle the unit|cm or m\?|tool to|^(?!.*measure each).*line plot|perimeter|(?<!t)angle|triangle|segment|\bray\b|line through|circle the line|name the|day \d|week|year|units? from|units of length\.|each unit|which one is straight|is metric|imperial units?\.|(?:all the|exactly) (?:imperial|metric)|your (book|desk)|marks to|how many marks|common length|in all\.|exactly|a pencil:|kg|missing side|grade|children|coordinates|(?<!radius.*|number line.*)×|a pencil is about/.test(Q) && !/\bcomplete\. 1 foot/.test(Q)) return null;
     const u = s.cm ? 'cm' : 'in', d = D(s), st = R3(val(s, s.ox)), len = R3(s.olen), en = R3(st + len), P1 = 'Measure from the start to the end.';
     const obj = (Q.match(/\b(paintbrush|glue stick|pencil|crayon|ribbon|eraser|key|spoon|marker|straw|brush|tower|strip|line|bar|stick)\b/) || [])[1] || s.object, shape = /pencil/.test(obj) ? 'pencil' : /crayon/.test(obj) ? 'crayon' : obj === 'line' ? 'line' : /ribbon|strip|bar|tower/.test(obj) ? 'ribbon' : 'stick';
     const inA = v => new RegExp(`(^|[^\\d.,/])${v}(?![\\d/]|[.,]\\d)`).test(all), Lf = m => Math.min(Math.max(s.len, Math.ceil(m)), Math.max(4, Math.ceil(m - 1e-6) + 1)), W1 = v => `${R3(v)} ${uN(u, v)}`;
     const TF = /true or false|true ?false|yes ?no|\bright\?/.test(Q), verdict = ok => /yes ?no|\bright\?/.test(Q) ? (ok ? 'Yes' : 'No') : ok ? 'True' : 'False', okA = ok => { const m = /\b(true|false|yes|no)\b/.exec(all); return !!m && /true|yes/.test(m[1]) === ok; };
     const ms = t => [...t.matchAll(/(?<![\d.,/])(\d+(?:\.\d+)?) ?(cm|mm|inches|inch|in|m|foot|feet)(?![a-z])/g)].map(m => ({ n: +m[1], u: m[2], i: m.index }));
     // the kinds that use the numbers in the words
+    { const m = /add (\d+) (mm|cm) and (\d+) (mm|cm)/.exec(Q); if (m && s.cm) return ops(` ${m[1]} ${m[2]} + ${m[3]} ${m[4]} `); }
+    { const z = less() || pieces() || marks() || rect() || two(); if (z) return z; }
+    if (/= cm \d+ cm = m cm/.test(Q) || /= mm \d+ cm = m cm/.test(Q)) return null;
     const eqm = /(\d+) (cm|mm) = (cm|mm)( ?(?:and )?mm)?(?! ?\+)/.exec(Q) || /(?:write|how many mm make) (\d+) (cm)( in mm)?/.exec(Q);
     if (/(\d+) (cm|mm) ?[+-] ?(\d+) (cm|mm)/.test(Q) && s.cm) return ops();
     if (/radius is|diameter is/.test(Q) && s.cm) return circle();
     if (/foot/.test(Q) && !s.cm) return foot();
     if (/in inches and in|≈|is about (cm|inches)(?! long)|bigger number|number bigger/.test(Q)) return both();
+    if (/\bdraw a line \d/.test(Q)) { const c = draw(); if (c) return c; }
     const many = labels(); if (many) return many;
     if (!/\d{6,}|012345|01234/.test(Q) || eqm && !/find the length/.test(Q)) { const c = conv(); if (c || eqm) return c; } else if (/number line|how many millimeters are in 1 /.test(Q)) return conv();
     if (/\bdraw a line\b/.test(Q)) return draw();
@@ -71,7 +75,7 @@
       else { ansT = W1(len); chk = inA(len) || !from0 && inA(en); }
       if (!chk && (I.exact || /\d/.test(how))) return null;
       // a claim: the number somebody says
-      let ver = '', cl = null; if (TF || I.claim) { const m = ms((Q.match(/says?[:,]? ?.*/) || [Q])[0])[0]; if (!m) return null; cl = m.u === 'mm' ? m.n / 10 : m.n; if (/cm and (\d) mm/.test(Q)) cl += +/cm and (\d) mm/.exec(Q)[1] / 10; const v = near ? Math.round(len) : len, ok = Math.abs(cl - v) < 1e-6; if (!okA(ok)) return null; ver = ok ? 'Yes' : 'No'; ver = verdict(ok); }
+      let ver = '', cl = null, tail = ''; if (TF || I.claim) { const Q1 = Q.replace(/\d{5,} ?(cm|mm|in(?:ches)?)?/g, ' '), gt = /my (\w+) is longest\. it goes to (\d+)/.exec(Q1); if (gt) { const z = /the (\w+) is (\d+) cm/.exec(all); if (!z || +z[2] <= len) return null; tail = ` The ${z[1]} is ${z[2]} cm, so the ${z[1]} is longer.`; } const m = gt ? { n: +gt[2], u: u } : ms((Q1.match(/says?[:,]? ?.*/) || [Q1])[0])[0]; if (!m) return null; cl = m.u === 'mm' ? m.n / 10 : m.n; if (/cm and (\d) mm/.test(Q)) cl += +/cm and (\d) mm/.exec(Q)[1] / 10; const v = near ? Math.round(len) : len, ok = Math.abs(cl - v) < 1e-6; if (!okA(ok)) return null; ver = ok ? 'Yes' : 'No'; ver = verdict(ok); }
       const mmMode = / mm$/.test(ansT) && !/cm/.test(ansT), ed = v => s.cm ? R3(v) : v % 1 ? W3.fracH(v, d, '') : v, aa = ansH ? spn('a')(ansH) : a(ansT);
       S.push({ say: from0 ? `The ${obj} starts at ${y('0')}. Good. We start at 0.` : `The ${obj} starts at ${y(st % 1 ? `${Math.round(st * 10)} mm` : String(st))}, not at 0.`, D: base({ ga: 1 }) });
       if (near && fr) {
@@ -81,7 +85,7 @@
         S.push({ say: `Count the spaces${from0 ? '' : `, not the marks`}: ${o(mmMode ? cnt(W, 10) + (W ? ' mm' : '') : cnt(W, 1))}.`.replace(': <span class="dm-o"></span>', ''), D: base({ ga: !from0, blk: { n: W, k: mmMode ? 10 : 1 } }) });
         if (fr) S.push({ say: s.cm ? `Count the small spaces ${W ? 'that are left' : ''}: ${g(`${Math.round(fr * 10)} mm`)}. Each small space is 1 mm.` : (() => { const p = W3.parts(fr, d); return `The end is after ${W}. Each inch is cut into ${d} equal parts. Count ${p.d === d ? p.n : Math.round(fr * d)} more: ${spn('g')(W3.fracH(fr, d, 'inch'))}.`; })(), D: base({ ga: !from0, gb: 1, blk: { n: W, k: mmMode ? 10 : 1, r: fr } }) });
         const sum = !from0 && !(fr && s.cm) ? `${ed(en)} − ${st} = ${spn('a')(ed(len))}. ` : mmMode && fr ? `${W * 10} + ${Math.round(fr * 10)} = ${a(String(Math.round(len * 10)))}. ` : from0 && !fr ? `It ends at ${mmMode ? `${len} cm` : ed(len)}. ` : '';
-        S.push({ say: `${sum}The ${obj} is ${aa} long.${ver ? ` ${cl !== len ? `Not ${/mm/.test(ansT) && !/cm/.test(ansT) ? `${R3(cl * 10)} mm` : W1(cl)}. ` : ''}${a(ver)}.` : ''}` + SM.end(from0 ? 'It starts at 0, so the end tells the length.' : 'We count the spaces from start to end.', `The ${obj} is <b>${ansH || ansT}</b> long.`), D: base({ ga: !from0, gb: 1, blk: { n: W, k: mmMode ? 10 : 1, r: fr }, ans: ansT }) });
+        S.push({ say: `${sum}The ${obj} is ${aa} long.${ver ? ` ${cl !== len ? `Not ${/mm/.test(ansT) && !/cm/.test(ansT) ? `${R3(cl * 10)} mm` : W1(cl)}.${tail} ` : ''}${a(ver)}.` : ''}${/cm mm = mm/.test(Q) && fr ? ` ${W * 10} + ${Math.round(fr * 10)} = ${a(`${Math.round(len * 10)} mm`)}.` : ''}` + SM.end(from0 ? 'It starts at 0, so the end tells the length.' : 'We count the spaces from start to end.', `The ${obj} is <b>${ansH || ansT}</b> long.`), D: base({ ga: !from0, gb: 1, blk: { n: W, k: mmMode ? 10 : 1, r: fr }, ans: ansT }) });
       }
       return { kind: from0 ? 'read' : 'not from 0', eq: dn => ver ? `${EQW((/T|F/.test(ver) ? z => z.replace('Is it', 'It is').replace('?', ':') : z => z)(`Is it ${cl % 1 ? `${Math.round(cl * 10)} mm` : / mm$/.test(ansT) && !/cm/.test(ansT) ? `${cl * 10} mm` : W1(cl)}?`))}${TK.EQ.a(ver, dn)}` : EQH(cap, ansH || ansT, dn, ansH), steps: S };
     }
@@ -104,7 +108,7 @@
       if (sg) { const op = L[0].v > L[1].v ? '>' : L[0].v < L[1].v ? '<' : '='; if (I.exact && !A.includes(op)) return null; fin = `${R3(L[0].v)} ${op} ${R3(L[1].v)}. So ${a(`${lab(L[0])} ${op} ${lab(L[1])}`)}.`; res = `${lab(L[0])} ${op} ${lab(L[1])}`; win = [L[0].v > L[1].v ? 0 : 1]; echo = `<b>${lab(L[0])}</b> is ${op === '>' ? 'longer' : 'shorter'} than <b>${lab(L[1])}</b>.`; why = 'The longer one ends farther along.'; }
       else if (ord) { const down = /longest\. |with the longest|greatest/.test(Q), X = L.slice().sort((p, q) => down ? q.v - p.v : p.v - q.v); res = X.map(x => x.n).join(', '); objs = O(L.length, X); num = 1; fin = `Put them in order. ${down ? 'Longest' : 'Shortest'} first: ${a(res)}.`; why = 'The shorter one ends sooner.'; echo = `<b>${X[0].n}</b> comes first.`; }
       else if (/longer than (\d+)/.test(Q) && self) return null;
-      else if (/longer|longest/.test(Q)) { const X = L.filter(x => x.v === mx); if (X.length > 1) return null; win = [L.indexOf(X[0])]; fin = `${a(X[0].n)} goes farthest. ${a(X[0].n)} is ${L.length > 2 ? 'the longest' : 'longer'}.`; res = X[0].n; if (!new RegExp(`\\b${X[0].n.toLowerCase()}\\b`).test(all)) return null; why = 'All start at 0. The longest ends last.'; echo = `<b>${X[0].n}</b> is ${L.length > 2 ? 'the longest' : 'longer'}.`; }
+      else if (/longer|longest/.test(Q)) { const X = L.filter(x => x.v === mx); if (X.length > 1) return null; win = [L.indexOf(X[0])]; fin = `${a(X[0].n)} goes ${L.length > 2 ? 'farthest' : 'farther'}. ${a(X[0].n)} is ${L.length > 2 ? 'the longest' : 'longer'}.`; res = X[0].n; if (!new RegExp(`\\b${X[0].n.toLowerCase()}\\b`).test(all)) return null; why = L.length > 2 ? 'All start at 0. The longest one ends last.' : 'Both start at 0. The longer one ends last.'; echo = `<b>${X[0].n}</b> is ${L.length > 2 ? 'the longest' : 'longer'}.`; }
       if (fin) S.push({ say: fin + SM.end(why, echo), D: Dn({ objs, win, num, was: num ? L.map(x => x.n) : null }) }); else S[S.length - 1].say += SM.end(why, echo);
       return { kind: 'many', eq: dn => fin ? `${EQW(sg ? 'A and B' : ord ? 'In order' : 'Longer')}${TK.EQ.op(':')}${TK.EQ.a(res, dn)}` : EQW(`Read ${L.length > 2 ? 'A, B and C' : L.length > 1 ? 'A and B' : 'A'}`), steps: S };
     }
@@ -144,13 +148,43 @@
       else L.push({ say: `So ${toIn ? `${cm} cm is about ${a(`${inch} inches`)}` : `it is ${a(`${inch} inches`)}, or about ${a(`${cm} cm`)}`}.` + SM.end('Centimeters are smaller, so we need more of them.', `<b>${inch}</b> inches is about <b>${cm}</b> cm.`), D: B({ blk: { n: inch, k: 1 }, cm2: cm, ans: `${inch} in, about ${cm} cm` }) });
       return { kind: 'both units', eq: dn => bg ? `${EQW('Bigger number')}${TK.EQ.op(':')}${TK.EQ.a('centimeters', dn)}` : toIn ? `${TK.EQ.g(`${cm} cm`)}${TK.EQ.op('≈')}${TK.EQ.a(`${inch} inches`, dn)}` : /≈|is about/.test(Q) ? `${TK.EQ.g(`${inch} inches`)}${TK.EQ.op('≈')}${TK.EQ.a(`${cm} cm`, dn)}` : `${EQW('Length')}${TK.EQ.op('=')}${TK.EQ.a(`${inch} in, about ${cm} cm`, dn)}`, steps: L };
     }
-    function ops() {
-      const m = /(\d+(?:\.\d+)?) (cm|mm) ?([+-]) ?(\d+(?:\.\d+)?) (cm|mm)(?: = (\d+) (cm|mm))?/.exec(Q), c = (n, k) => k === 'mm' ? n / 10 : +n, x = c(m[1], m[2]), z = c(m[4], m[5]), add = m[3] === '+', r = R3(add ? x + z : x - z); if (/true false.*true false/.test(Q) || Math.max(x, r) > 15 || r <= 0 || !inA(r)) return null;
+    function ops(Qx) {
+      const m = /(\d+(?:\.\d+)?) (cm|mm) ?([+-]) ?(\d+(?:\.\d+)?) (cm|mm)(?: = (\d+) (cm|mm))?/.exec(Qx || Q), c = (n, k) => k === 'mm' ? n / 10 : +n, x = c(m[1], m[2]), z = c(m[4], m[5]), add = m[3] === '+', r = R3(add ? x + z : x - z); if (/true false.*true false/.test(Q) || Math.max(x, r) > 15 || r <= 0 || !inA(r)) return null;
       let v = ''; if (TF) { const k = /= (\d+) (cm|mm)/.exec(Q); if (!k) return null; const ok = c(k[1], k[2]) === r; if (!okA(ok)) return null; v = ` ${a(verdict(ok))}.`; }
       const B = w => Object.assign({ u, d: 10, L: Lf(Math.max(x, r)) }, w), ch = [[m[1], m[2], x], [m[4], m[5], z]].filter(t => t[1] === 'mm').map(t => `${t[0]} mm = ${g(`${t[2]} cm`)}`), A1 = { a: 0, b: x, k: 'ribbon', c: 'o', t: `${x} cm` }, t2 = add ? { a: x, b: r, k: 'ribbon', c: 'g', t: `${z} cm`, row: 0 } : { a: r, b: x, k: 'ribbon', c: 'g', t: `− ${z} cm`, cut: 1 };
       return { kind: 'join', eq: dn => `${TK.EQ.g(`${m[1]} ${m[2]}`)}${TK.EQ.op(add ? '+' : '−')}${TK.EQ.g(`${m[4]} ${m[5]}`)}${TK.EQ.op('=')}${TK.EQ.a(`${r} cm`, dn)}`, steps: [
         ch.length ? { say: `Use the same unit. 10 mm = 1 cm, so ${ch.join(' and ')}.`, D: B({ objs: [], blk: { n: [x, z][m[2] === 'mm' ? 0 : 1], k: 10 } }) } : null, { say: `Put ${o(`${x} cm`)} on the ruler. Start at 0.`, D: B({ objs: [A1], ga: 1 }) },
         { say: add ? `Put ${g(`${z} cm`)} next to it. Start where the first one ends.` : `Cut off ${g(`${z} cm`)} from the end.`, D: B({ objs: add ? [A1, t2] : [A1, t2] }) }, { say: `It ends at ${r}. ${x} ${add ? '+' : '−'} ${z} = ${a(String(r))}. It is ${a(`${r} cm`)}.${v}` + SM.end('We changed to the same unit first.', `<b>${x}</b> ${add ? 'plus' : 'minus'} <b>${z}</b> is <b>${r}</b>.`), D: B({ objs: [A1, t2], gv: r, ans: `${r} cm` }) }].filter(Boolean) };
+    }
+    // one line is some mm shorter than another
+    function less() {
+      const m = /line: (\d+) cm and (\d+) mm\. \w+(?:'s)? line is (\d+) mm (shorter|longer)/.exec(Q); if (!m || !s.cm) return null; const x = +m[1] * 10 + +m[2], k = +m[3], sh = m[4] === 'shorter', r = sh ? x - k : x + k, w = `${Math.floor(r / 10)} cm and ${r % 10} mm`; if (!inA(r) || r > 140) return null;
+      const B = z => Object.assign({ u, d: 10, L: Lf(Math.max(x, r) / 10) }, z), A1 = e => ({ a: 0, b: e / 10, k: 'ribbon', c: 'o', t: `${e} mm` }), A2 = sh ? { a: r / 10, b: x / 10, k: 'ribbon', c: 'g', cut: 1 } : { a: x / 10, b: r / 10, k: 'ribbon', c: 'g', row: 0 };
+      return { kind: 'join', eq: dn => `${TK.EQ.g(`${x} mm`)}${TK.EQ.op(sh ? '−' : '+')}${TK.EQ.g(`${k} mm`)}${TK.EQ.op('=')}${TK.EQ.a(`${r} mm`, dn)}`, steps: [{ say: `Start with ${y(`${m[1]} cm and ${m[2]} mm`)}. 1 cm = 10 mm, so that is ${o(`${x} mm`)}.`, D: B({ objs: [A1(x)], ga: 1 }) }, { say: `${sh ? 'Cut off' : 'Put on'} ${g(`${k} mm`)} ${sh ? 'from' : 'at'} the end.`, D: B({ objs: [A1(sh ? r : x), A2].map((q, i) => i || !sh ? q : Object.assign(q, { t: '?' })) }) },
+        { say: `${x} ${sh ? '−' : '+'} ${k} = ${a(String(r))}. ${r} mm is ${a(w)}.` + SM.end('We changed to the same unit first.', `<b>${r}</b> mm is <b>${w}</b>.`), D: B({ objs: [A1(sh ? r : x), A2], gv: r / 10, ans: `${r} mm` }) }] };
+    }
+    // a ribbon cut into equal pieces
+    function pieces() {
+      const m = /(\d+) cm ribbon is cut into pieces\. each piece is (\d+) cm/.exec(Q); if (!m || !s.cm) return null; const t = +m[1], k = +m[2], n = t / k; if (!Number.isInteger(n) || n > 10 || t > 30 || !inA(n)) return null;
+      const B = z => Object.assign({ u, d: 1, L: t }, z), P = c => Array.from({ length: c }, (_, i) => ({ a: i * k, b: (i + 1) * k, k: 'ribbon', c: i % 2 ? 'g' : 'o', t: c === 1 ? `${k} cm` : String(i + 1), row: 0 }));
+      return { kind: 'pieces', eq: dn => `${TK.EQ.g(t)}${TK.EQ.op('÷')}${TK.EQ.g(k)}${TK.EQ.op('=')}${TK.EQ.a(`${n} pieces`, dn)}`, steps: [{ say: `The ribbon is ${y(`${t} cm`)} long. It starts at 0 and ends at ${t}.`, D: B({ objs: [{ a: 0, b: t, k: 'ribbon', t: `${t} cm` }], ga: 1 }) }, { say: `Cut ${o('1 piece')}. It is ${o(`${k} cm`)} long.`, D: B({ objs: P(1), ga: 1 }) }, { say: `Keep cutting every ${k} cm: ${g(Array.from({ length: n }, (_, i) => (i + 1) * k).join(', '))}.`, D: B({ objs: P(n), pcs: 1 }) },
+        { say: `Count the pieces: ${cnt(n, 1)}. ${t} ÷ ${k} = ${a(`${n} pieces`)}.` + SM.end(`${n} groups of ${k} make ${t}.`, `${t} divided by ${k} is <b>${n}</b>.`), D: B({ objs: P(n), win: P(n).map((_, i) => i) }) }] };
+    }
+    // equal intervals: the marks between the ends are 1 fewer
+    function marks() {
+      const m = /(?:into|want) (\d+) equal intervals/.exec(Q); if (!m || !/how many marks|i drew marks/.test(Q)) return null; const n = +m[1]; if (n < 2 || n > 10 || !inA(n - 1)) return null; const B = z => Object.assign({ nl: n, objs: [], L: 1 }, z);
+      return { kind: 'marks', eq: dn => `${TK.EQ.g(n)}${TK.EQ.op('−')}${TK.EQ.g(1)}${TK.EQ.op('=')}${TK.EQ.a(`${n - 1} marks`, dn)}`, steps: [{ say: `The line goes from ${y('0')} to ${y('1')}. We want ${o(`${n} equal intervals`)}.`, D: B({}) }, { say: `An interval is a space. Make ${n} equal spaces: ${o(cnt(n, 1))}.`, D: B({ sp: 1 }) }, { say: 'Draw a mark where 2 spaces meet.', D: B({ sp: 1, mk: 1 }) },
+        { say: `Count the marks between 0 and 1: ${cnt(n - 1, 1)}. We draw ${a(`${n - 1} mark${n > 2 ? 's' : ''}`)}.` + SM.end('0 and 1 have marks already, so we need 1 fewer mark than spaces.', `<b>${n}</b> spaces, <b>${n - 1}</b> marks.`), D: B({ sp: 1, mk: 2 }) }] };
+    }
+    function rect() {
+      const m = /draw a rectangle (\d+) cm long and (\d+) cm wide/.exec(Q); if (!m || !s.cm) return null; const w = +m[1], h = +m[2]; if (w > 10 || h > 4 || h >= w) return null; const B = z => Object.assign({ u, d: 10, L: Math.max(w + 2, h * 3), objs: [], rect: [w, h] }, z);
+      return { kind: 'draw', eq: () => `${EQW('Draw')}${TK.EQ.g(`${w} cm by ${h} cm`)}`, steps: [{ say: `Put the ruler down. Draw a line from 0 to ${w}. It is ${o(`${w} cm`)} long.`, D: B({ rs: 1 }) }, { say: `Turn the ruler. At each end, draw a line ${g(`${h} cm`)} up. Make square corners.`, D: B({ rs: 2 }) }, { say: `Join the 2 tops. The top is ${w} cm too. The rectangle is ${a(`${w} cm by ${h} cm`)}.` + SM.end('Opposite sides of a rectangle are equal.', `<b>${w}</b> cm long and <b>${h}</b> cm wide.`), D: B({ rs: 3 }) }] };
+    }
+    // 2 lines in different units: which is longer, and how much
+    function two() {
+      const m = /line a is (\d+) (cm|mm) long\. line b is (\d+) (cm|mm) long\. which line is longer\? how much longer/.exec(Q); if (!m || !s.cm) return null; const c = (n, k) => k === 'mm' ? +n : n * 10, p = c(m[1], m[2]), q = c(m[3], m[4]), mx = Math.max(p, q), df = Math.abs(p - q), w = p > q ? 'A' : 'B'; if (!df || !inA(df) || mx > 150) return null;
+      const B = z => Object.assign({ u, d: 10, L: Lf(mx / 10) }, z), O = (n, v, t, k) => ({ a: 0, b: v / 10, k: 'ribbon', n, t, c: k }), ob = z => [O('A', p, z ? `${p} mm` : `${m[1]} ${m[2]}`, 'o'), O('B', q, z ? `${q} mm` : `${m[3]} ${m[4]}`, 'g')];
+      return { kind: 'many', eq: dn => `${EQW('Longer')}${TK.EQ.op(':')}${TK.EQ.a(`${w}, by ${df} mm`, dn)}`, steps: [{ say: `Draw both lines on 1 ruler. A is ${o(`${m[1]} ${m[2]}`)}. B is ${g(`${m[3]} ${m[4]}`)}.`, D: B({ objs: ob(0), ga: 1 }) }, { say: `Use the same unit. 1 cm = 10 mm, so ${m[2] === 'cm' ? `A is ${o(`${p} mm`)}` : `B is ${g(`${q} mm`)}`}.`, D: B({ objs: ob(1), at: m[2] === 'cm' ? 0 : 1 }) }, { say: `${a(`Line ${w}`)} is longer. ${mx} − ${mx - df} = ${df}, so it is ${a(`${df} mm`)} longer.` + SM.end('With the same unit, we can subtract.', `Line <b>${w}</b> is <b>${df}</b> mm longer.`), D: B({ objs: ob(1), win: [w === 'A' ? 0 : 1] }) }] };
     }
     function circle() {
       const m = /(radius|diameter) is (\d+) cm/.exec(Q); if (!m) return null; const n = +m[2], rad = m[1] === 'radius', r = rad ? 2 * n : n / 2; if (!inA(r) && I.exact || Math.max(n, r) > 18) return null; const dia = Math.max(n, r), h = dia / 2, B = w => Object.assign({ u, d: 2, L: Lf(dia) }, w), half = i => ({ a: i * h, b: (i + 1) * h, k: 'ribbon', c: i ? 'g' : 'o', t: `${h} cm`, row: 0 });
@@ -161,6 +195,9 @@
   const tx = (t, x, yy, fs, c, an, dt) => `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${c || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`;
   const fit = (t, w, m) => Math.max(14, Math.min(m, w / (String(t).length * 0.58 + 0.3)));
   function drawDm(ctx, Z) {
+    if (Z.nl) { const n = Z.nl, W = 520 / n, x = i => 40 + i * W; let g = ''; if (Z.sp) for (let i = 0; i < n; i++) g += `<g data-bk="${i}"><rect x="${x(i)}" y="70" width="${W}" height="60" fill="${i % 2 ? '#ffe9d3' : CO.o[0]}" stroke="none"/>${tx(String(i + 1), x(i) + W / 2, 100, 36)}</g>`; g += `<line x1="40" y1="140" x2="560" y2="140" stroke="${INK}" stroke-width="7"/>`; [0, n].forEach(i => { g += `<line x1="${x(i)}" y1="108" x2="${x(i)}" y2="172" stroke="${INK}" stroke-width="7"/>${tx(i ? '1' : '0', x(i), 202, 40)}`; });
+      if (Z.mk) for (let i = 1; i < n; i++) g += `<g data-mk="${i}"><line x1="${x(i)}" y1="62" x2="${x(i)}" y2="172" stroke="${CO.b[1]}" stroke-width="7"/></g>${Z.mk > 1 ? `<g data-mn="${i}"><circle cx="${x(i)}" cy="38" r="22" fill="${CO.b[0]}" stroke="${CO.b[1]}" stroke-width="4"/>${tx(String(i), x(i), 38, 28, CO.b[1])}</g>` : ''}`;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 600 236" xmlns="${NS}" role="img" aria-label="Number line">${g}</svg>`; size(ctx, 600, 236); return; }
     const X0 = 26, p = 548 / Z.L, X = v => X0 + v * p, multi = Z.objs.length > 1 && !Z.objs.some(q => q.row === 0 || q.cut), oh = multi ? (Z.objs.length > 3 ? 40 : 46) : 72; let g = '', yy = 6;
     Z.objs.forEach((q, i) => {
       const x = X(q.a), w = Math.max(3, (q.b - q.a) * p), y0 = multi ? yy + i * (oh + 10) : yy, c = CO[q.c || (q.k === 'ribbon' || q.k === 'stick' ? 'p' : 'o')], win = Z.win && Z.win.includes(i), T = q.t, tw = T ? T.length * 17 + 16 : 0;
@@ -172,6 +209,7 @@
       if (T) { const ins = w > tw + (q.n ? 46 : 0); g += multi && !ins ? tx(T, x + w + 10 + (x + w + 10 + tw > 594 ? -w : 0), y0 + oh / 2, 26, Z.at === i || win ? CO.b[1] : INK, 'start', ` data-ol="${i}"`) : tx(T, x + w / 2 + (q.n ? 18 : 0), y0 + oh / 2, multi ? 27 : fit(T, w - 6, 34), Z.at === i || win ? CO.b[1] : INK, 'middle', ` data-ol="${i}"`); }
       g += '</g>';
     });
+    if (Z.rect) { const [w, h] = Z.rect, H = h * p, y1 = 12 + H, l = (a1, b1, a2, b2, c, k) => `<line data-rs="${k}" x1="${a1}" y1="${b1}" x2="${a2}" y2="${b2}" stroke="${c}" stroke-width="9" stroke-linecap="round"/>`; if (Z.rs > 2) g += `<rect data-rf="1" x="${X(0)}" y="12" width="${w * p}" height="${H}" fill="${CO.b[0]}"/>`; if (Z.rs > 1) g += l(X(0), y1, X(0), 12, CO.g[1], 2) + l(X(w), y1, X(w), 12, CO.g[1], 2) + tx(`${h} cm`, X(w) + 12, 12 + H / 2, 28, '#176b3b', 'start'); if (Z.rs > 2) g += l(X(0), 12, X(w), 12, CO.b[1], 3) + tx(`${w} cm`, X(w / 2), 40, 28, CO.b[1]); g += l(X(0), y1, X(w), y1, CO.o[1], 1) + tx(`${w} cm`, X(w / 2), y1 - 24, 28, INK); yy = y1 + 10; }
     yy += Z.objs.length ? (multi ? Z.objs.length * (oh + 10) : oh + 10) : Z.dot ? 74 : 0;
     const top = yy, a0 = Z.objs[0] ? Z.objs[0].a : 0;
     if (Z.tiny) { for (let i = 0; i < 10; i++) g += `<g data-bk="${i}"><rect x="${X(i / 10)}" y="${yy}" width="${p / 10}" height="50" fill="${CO.g[0]}" stroke="${CO.g[1]}" stroke-width="2"/>${tx(String(i + 1), X((i + 0.5) / 10), yy + 25, 30)}</g>`; yy += 56; }
@@ -197,6 +235,9 @@
   function moveDm(Z, i0) {
     return (q, svg) => {
       const A = t => [...svg.querySelectorAll(t)];
+      if (Z.nl) { if (Z.mk > 1) q.appear(A('[data-mn]'), { gap: 450 }); else if (Z.mk) q.appear(A('[data-mk]'), { gap: 450 }); else if (Z.sp) q.appear(A('[data-bk]'), { gap: 450 }); else q.fade(A('line'), { ms: 500 }); return q; }
+      if (Z.rs) return q.draw(A(`[data-rs="${Z.rs}"]`), { ms: 1100 });
+      if (Z.pcs) return q.appear(A('[data-ob]'), { gap: 450 });
       if (Z.was) { const n = Z.objs.length, oh = n > 3 ? 40 : 46; Z.objs.forEach((o1, i) => q.to(svg.querySelector(`[data-ob="${i}"]`), [{ transform: `translate(0px,${(Z.was.indexOf(o1.t && !o1.n ? o1.t : o1.n) - i) * (oh + 10)}px)` }, { transform: 'translate(0px,0px)' }], { ms: 1100, with: i > 0 })); q.appear(A('[data-num]')); return q; }
       if (Z.ans && !Z.near) { const b = A('[data-gl="b"]'); if (Z.dot) q.grow(A('[data-ob]'), { ms: 1400 }); else if (b.length) q.fade(b, { ms: 500 }); q.fade(A('[data-ans]')); return q; }
       if (Z.near) { if (Z.pick != null) q.ring(A('[data-nr] circle').filter((_, i) => Z.near[i] === Z.pick), { gap: 900 }).fade(A('[data-ans]')); else q.fade(A('[data-gl="b"]'), { ms: 500 }).appear(A('[data-nr]'), { gap: 500 }); return q; }

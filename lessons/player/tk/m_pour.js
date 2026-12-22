@@ -57,7 +57,7 @@
     if (o.deco === 'tap') front += `<rect x="${x1}" y="${y1 - h * 0.2}" width="${Math.max(14, w * 0.09)}" height="${Math.max(12, h * 0.07)}" rx="3" fill="#9aa5b1" stroke="${st}" stroke-width="3"/>`;
     const wy = y1 - o.lv * h, wy0 = y1 - (o.lv0 == null ? o.lv : o.lv0) * h, an = Math.abs(wy - wy0) > 0.5;
     const A = (att, a, b) => an ? `<animate attributeName="${att}" from="${a}" to="${b}" dur="0.7s" fill="freeze"/>` : '';
-    let g = back + `<path d="${body}Z" fill="${o.lit ? '#fff6d6' : GLASS}"/>`;
+    let g = back + (o.lit ? `<path d="${body}" fill="none" stroke="#f2c14b" stroke-width="${sw + 14}" stroke-linejoin="round"/>` : '') + `<path d="${body}Z" fill="${GLASS}"/>`;
     g += `<clipPath id="${id}"><path d="${body}Z"/></clipPath><g clip-path="url(#${id})">`;
     if (o.lv > 0 || an) g += `<rect x="${x0}" y="${wy}" width="${w}" height="${y1 - wy + 2}" fill="${WATER}">${A('y', wy0, wy)}${A('height', y1 - wy0 + 2, y1 - wy + 2)}</rect>` +
       `<rect x="${x0}" y="${wy - 2}" width="${w}" height="4" fill="${SURF}">${A('y', wy0 - 2, wy - 2)}</rect>`;
@@ -293,7 +293,7 @@
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
     demo(ctx, Pb) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null; if (!SM || !SM.demo || !Pb || !(Pb.text || Pb.answer || Pb.note)) return plan(s0);
-      let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } if (!p) return null; const L = s0.C.map(c => c.t || null);
+      let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } if (!p) return null; if (!p.kind) p.kind = s0.mode !== 'scoops' ? 'pour to compare' : s0.C.length > 1 && /holds (?:the )?(?:more|most|less|least)|>B holds/i.test(p.eq(false)) ? 'holds more' : 'count the cups'; const L = s0.C.map(c => c.t || null);
       return SM.demo(ctx, Object.assign(noThe(p), { steps: p.steps.map(x => ({ say: x.say, run: S => { S.C.forEach((c, i) => { if (L[i] && S.C.length === L.length && !c.t) c.t = L[i]; }); x.run && x.run(S); }, mo: moMove })) }));
     },
     draw(ctx) {
