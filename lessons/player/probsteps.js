@@ -3567,6 +3567,8 @@
     if (src.example) return;
     if (src.prompt === text) src.prompt = shownText;
     const a0 = ansShow(src.answer);
+    if (/\u2044/.test(shownAns || '') && src.answer.replace(/\s+/g, '') === ans.replace(/^\s*answer:\s*/i, '').replace(/\s+/g, '')) src.barAns = shownAns.replace(/^\s*answer:\s*/i, '').replace(/\s+/g, ' ').trim();   // the answer boxes read this one: 8\u204410, never 810
+    if (src.barAns && it.data && it.data.model && it.data.model.kind === 'pic' && String(it.data.model.ans).replace(/\s/g, '') === ansShow(src.answer).replace(/\s/g, '')) it.data.model.ans = ansShow(src.barAns).replace(/\s*\u2044\s*/g, '/');   // the label under the picture
     if (src.from === 'guide' || src.from === 'own') { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
     const a1 = ansShow(src.answer);
     if (src.from === 'guide' && !src.lesson) {
@@ -3991,7 +3993,40 @@
   }
   // the answer box of the problem line: the slide's own joined digit box (its digits empty until the step that fills it),
   // never a "□" glyph; a problem with no box of its own gets one like it (one cell per digit of the answer)
+  // a sum in words of the page: 9 + 1 + 5, 4 × 3, 24 ÷ 6 (× and ÷ first); a number that is part of a longer sum or a fraction never starts one
+  const SUM_N = '\\d[\\d,]*(?:\\.\\d+)?', SUM_X = SUM_N + '(?:\\s*[+−×÷-]\\s*' + SUM_N + ')*', SUM_AT = '(?<![\\d,.:□]|[⁄/+−×÷=-]\\s*)(?<!(?<!=\\s*)□\\s*)', SUM_END = '(?![\\d,.:]*\\d|\\s*[⁄/+−×÷=□%-])';
+  function sumVal(e) {
+    const q = e.replace(/,(?=\d{3})/g, '').split(/\s*([+−×÷-])\s*/); let sum = 0, cur = +q[0], neg = 1;
+    for (let k = 1; k < q.length; k += 2) { const o = q[k], v = +q[k + 1]; if (o === '×') cur *= v; else if (o === '÷') cur /= v; else { sum += neg * cur; neg = o === '+' ? 1 : -1; cur = v; } }
+    return sum + neg * cur;
+  }
+  // "Write <, > or =": the sign that is true between the two sides of box i ('' when a side can't be worked out)
+  function signAt(prompt, i) {
+    const P = String(prompt || ''); if (!/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return '';
+    const at = [...P.matchAll(/□/g)][i]; if (!at) return '';
+    const L = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*$').exec(P.slice(0, at.index)), R = new RegExp('^\\s*(' + SUM_X + ')' + SUM_END + '(?!\\s*[a-zA-Z])').exec(P.slice(at.index + 1));
+    if (!L || !R) return ''; const a = sumVal(L[1]), c = sumVal(R[1]);
+    return !isFinite(a) || !isFinite(c) ? '' : Math.abs(a - c) < 1e-9 ? '=' : a < c ? '<' : '>';
+  }
+  // box i in a plain number sentence: 8 × 7 = □, □ × 7 = 56, 8 × □ = 56 (whole numbers only; '' for anything else)
+  function sumAt(prompt, i) {
+    const P = String(prompt || ''), at = [...P.matchAll(/□/g)][i]; if (!at || /[<>]|true|false|estimat|round|nearest|remainder|\br\b|\b[a-d]\)/i.test(P)) return '';
+    const n = z => +z.replace(/,/g, ''), ok = v => Number.isInteger(v) && v >= 0 ? String(v) : '', OP = '\\s*([+−×÷-])\\s*', N = '(\\d[\\d,]*)';
+    const L = P.slice(0, at.index), R = P.slice(at.index + 1); let m, q;
+    if ((m = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*=\\s*$').exec(L)) && /[+−×÷-]/.test(m[1])) return /^(?:\d|\s*[⁄/.+−×÷=□%-]|\s*\d[\d,]*(?!\s*[+−×÷-]|[\d,]))/.test(R) ? '' : ok(sumVal(m[1]));
+    if (!/[\d⁄/.+−×÷=-]\s*$/.test(L) && (m = new RegExp('^\\s*=\\s*(' + SUM_X + ')' + SUM_END).exec(R)) && /[+−×÷-]/.test(m[1])) return ok(sumVal(m[1]));                                    // □ = 4 − 1
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*' + N + OP + '$').exec(L)) && !/^(?:\d|\s*[⁄/.+−×÷=%-]|\s*□(?!\s*=))/.test(R)) { const z = n(m[1]), x = n(m[2]), o = m[3]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }   // 4 = 1 + □
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*$').exec(L)) && (q = new RegExp('^' + OP + N + SUM_END).exec(R))) { const z = n(m[1]), y = n(q[2]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }   // 4 = □ + 1
+    if ((q = new RegExp('^\\s*=\\s*' + N + SUM_END).exec(R)) && (m = new RegExp(SUM_AT + N + OP + '$').exec(L))) { const x = n(m[1]), z = n(q[1]), o = m[2]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }
+    if ((q = new RegExp('^' + OP + N + '\\s*=\\s*' + N + SUM_END).exec(R)) && !/(?:\d|[⁄/.+−×÷=□-])\s*$/.test(L)) { const y = n(q[2]), z = n(q[3]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }
+    return '';
+  }
   function ansVal(data, i) {
+    const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
+    const v = keyVal(data, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
+  }
+  function keyVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
     if (m.kind === 'round' && !(b && b.an)) {           // rounding: each number's answer; "between □ and □" are its two ends
@@ -4003,23 +4038,62 @@
     }
     if (b && b.an) return b.an;
     if (m.kind === 'seq' && m.blanks[i] != null) return fmt(m.vals[m.blanks[i]]);
-    const a = ansCore(data.src.answer);
+    const key = data.src.barAns || data.src.answer, one = /^((?:\d+\s+)?\d+\s*\u2044\s*\d+)[.;,]\s+[A-Z]/.exec(clean(key || '').trim());
+    const a = one ? one[1] : ansCore(key).replace(/^(\d[\d,]*(?:\.\d+)?)\.\s+[A-Z\d][\s\S]*\u2044[\s\S]*[a-z]{3}[\s\S]*$/, '$1');   // "3\u204410. There are 10 flowers.": the fraction; "9. 3\u20445 is more than half": the 9
+    if (data.src.barAns && (data.it.boxes || []).length === 1) {
+      const P = String(data.src.prompt || ''), sg = /^\s*(?:\d+ )?\d+\u2044\d+\s*([<>=])\s*(?:\d+ )?\d+\u2044\d+\s*$/.exec(clean(key).replace(/^=\s*/, ''));
+      if (sg && /\u2044\s*\d+\s*□\s*\d+\s*\u2044/.test(P)) return sg[1];                // 1\u20443 □ 1\u20445, keyed 1\u20443 > 1\u20445: the sign
+      const fs = clean(key).match(/\d+\u2044\d+/g) || [];                              // a fraction with a line or its numerator over the box: the denominator
+      if (fs.length === 1 && /fraction[^□]*(?:_{2,}|\d)\s+□\s*$/i.test(P)) return fs[0].split('\u2044')[1];
+    }
     // a box in a fraction (1/3 = □/6): its part of the answer 2/6 (the numerator 2), never all of it
     const fa = /^\s*(\d+)\s*\u2044\s*(\d+)\s*$/.exec(a), bm = [...String(data.src.prompt || '').matchAll(/□/g)][i];
-    if (fa && bm) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
+    if (fa && bm && ((data.src.prompt || '').match(/□\s*\u2044|(?<!□\s*)\u2044\s*□/g) || []).length < 2) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
       if (/^\s*\u2044/.test(af) && !/\u2044\s*$/.test(bf)) return fa[1];
-      if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2]; }
+      if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2];
+      const pt = /^\s*(halves|thirds|fourths|quarters|fifths|sixths|eighths|tenths|hundredths|thousandths)\b/i.exec(af);      // 2\u20445 = □ tenths, keyed 4\u204410: the 4
+      if (pt && { halves: 2, thirds: 3, fourths: 4, quarters: 4, fifths: 5, sixths: 6, eighths: 8, tenths: 10, hundredths: 100, thousandths: 1000 }[pt[1].toLowerCase()] === +fa[2]) return fa[1]; }
     // one answer per box ("□ × □ = □" keyed "4, 3, 12"): box i gets its own part, never the whole list
     const nb = (String(data.src.prompt || '').match(/□/g) || []).length, parts = String(a).split(/\s*[,;]\s+/);
-    if (nb > 1 && parts.length === nb) return parts[i];
+    if (nb > 1 && parts.length === nb && !(/\u2044/.test(a) && /:/.test(a))) return parts[i];
     // one answer per box, listed with · ("50 · 26 · 38 + 12 > 38 − 12"): box i gets part i (a sign box: its sign)
-    const nbx = (data.it.boxes || []).length, seg = clean(data.src.answer || '').replace(/^answer:\s*/i, '').split(/\s+·\s+/);
+    const nbx = (data.it.boxes || []).length, seg = clean(key || '').replace(/^answer:\s*/i, '').split(/\s+·\s+/);
     // (only when every part is a number or a comparison, so a word answer never fills a box)
     const sgn = (s, k) => { const b2 = [...String(data.src.prompt || '').matchAll(/□/g)][k], af = b2 ? String(data.src.prompt).slice(b2.index + 1) : '';
       return /[<>]/.test(s) && !/^\s*=/.test(af) ? /[<>]/.exec(s)[0] : ''; };
     if (nbx > 1 && seg.length === nbx && seg.every((s, k) => sgn(s, k) || /^[\d,.]+$/.test(ansCore(s)))) return sgn(seg[i], i) || ansCore(seg[i]);
+    // several boxes and nothing on the page that says which part goes where: only an answer with one part per box fills them
+    // ("VII · XII · XXIII", "XL = 40 · VI = 6 · XLVI = 46"), else they stay empty. Never the whole key in box 1, never the
+    // next number of the key in a box it does not belong to ("36. 1.2 × 0.3 = 0.36" put 0.3 in box 3)
+    if (nbx > 1 && !data.src.example) return oneEach(key, nbx, i, data.src.prompt);
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
+  }
+  function oneEach(answer, n, i, prompt) {
+    if (/_{2,}/.test(prompt || '')) return '';                                          // a writing line takes one part of the key too
+    const t = clean(answer || '').replace(/^answer:\s*/i, '').trim().replace(/\.$/, ''), ok = v => /^[\u2212-]?[\d,.]*\d$|^(?:\d+ )?\d+\u2044\d+$|^[IVXLCDM]+$|^[<>=]$/.test(v);
+    const F = '(?:\\d+ )?\\d+\\s*\\u2044\\s*\\d+', P = String(prompt || ''), inFr = /□\s*\u2044|\u2044\s*□/.test(P);
+    if (/\u2044/.test(t)) {                                                              // fractions in the key: over the boxes of □\u2044□, or one for each box
+      const kind = z => (z.match(new RegExp('□\\s+□\\s*\\u2044\\s*□|□\\s*\\u2044\\s*□|□|' + F + '|\\d[\\d,]*(?:\\.\\d+)?', 'g')) || []), low = z => z.replace(/\([^)]*\)/g, ' ');
+      const want = kind(P).filter(z => /□/.test(z)), first = low(t).split(/\.\s+(?=[A-Z])/)[0];
+      for (const w of [low(t), first]) {
+        const got = kind(w); if (got.length !== want.length || /[<>:]/.test(w)) continue;
+        if (inFr ? got.every((g, k) => /\u2044/.test(g) === /\u2044/.test(want[k]) && /\d \d/.test(g) === /□\s+□/.test(want[k])) : !/=/.test(w)) {
+          const out = got.flatMap((g, k) => inFr && /\u2044/.test(want[k]) ? g.split(/\s*\u2044\s*|\s+/) : [g.replace(/\s*\u2044\s*/, '\u2044').replace(/,$/, '')]);
+          return out.length === n ? out[i] : '';
+        }
+      }
+    }
+    const val = x => { x = x.trim(); if (/=\s*\S/.test(x) && !/[a-z]{4}[^=]*=/i.test(x)) x = x.slice(x.lastIndexOf('=') + 1).trim(); return x.replace(/^QR\s+/, ''); };
+    // "18 cm" for a box that has its unit after it ("The perimeter is □ cm"): the 18
+    const after = P.split('□').slice(1), unit = (x, k) => { const u = /^([\u2212-]?[\d,.]*\d) ([A-Za-z]+)$/.exec(x); return u && new RegExp('^\\s*' + u[2] + '\\b').test(after[k] || '') ? u[1] : x; };
+    for (const sep of [/\s+·\s+/, /[.;]\s+/, /[,;]\s+/]) { const seg = t.split(sep).map(val).map(unit); if (seg.length === n && seg.every(ok)) return seg[i]; }
+    if (/\u2044/.test(t)) return '';
+    // a sentence with one number per box: "2 ÷ 3. 4 ÷ 7. 3\u20445", "Between 50 and 60. About 58 (57, 58 or 59)". Not a fraction
+    // whose bar was lost ("610" for 6 tenths), a place value in words ("4 hundredths") or an expression ("2x and x + 2")
+    const w = t.replace(/\([^)]*\)/g, ' '), ns = w.match(/\d[\d,]*(?:\.\d+)?/g) || [];
+    if (ns.length !== n || /[=<>:]|\d[nxyab]\b|\b[nxy]\b|\d (?:ones?|tens?|hundreds?|thousands?|tenths?|hundredths?|thousandths?)\b/.test(w) || /\u2044/.test(prompt || '') && !/\u2044/.test(w)) return '';
+    return ns[i].replace(/,$/, '');
   }
   function ansBox(b, i, data) {
     const v = ansVal(data, i);
@@ -4042,8 +4116,9 @@
       if (want && !has) {
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
-        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v)) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
-        else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${esc(v || '✓')}</span></span>`;
+        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
+        else if (!v && st.boxes.length > 1) { b.el.classList.add('ps-filled'); return; }      // which part goes here is not known: it stays empty
+        else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${stackFr(esc(v || '✓'))}</span></span>`;
         b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
         b.el.classList.add('ps-filled');
       } else if (!want && has) { b.el.innerHTML = b.empty; b.el.classList.remove('ps-filled'); }
@@ -4176,7 +4251,8 @@
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
     if (eq && eq[0].trim().length <= 28) return eq[0].trim();
-    const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
+    const ns = t.match(new RegExp(`(?:\\d+ )?\\d+\\s*[\\u2044/]\\s*\\d+|(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1].replace(/\s*\u2044\s*/, '/');   // a fraction whole: 8/10, never 10
+   
     return t.length <= 28 ? t : t.split(/\s+/).slice(0, 4).join(' ') + ' ...';
   }
   // a label in a band added under the drawing (the viewBox grows, nothing moves)
@@ -4211,7 +4287,7 @@
     const mg = MGC[st.it.q] || {};
     const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
-    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
+    try { const bar = /^\s*((?:\d+ )?\d+)\u2044(\d+)\s*$/.exec(ansCore(data.src.barAns || '')), qa = bar ? bar[1] + '/' + bar[2] : ansNums.length === 1 ? fmt(ansNums[0]) : null;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
@@ -4685,6 +4761,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
