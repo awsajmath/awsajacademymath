@@ -11,6 +11,14 @@ STATUS: audit fixes done. Every step has a picture, in one view for the whole pr
 - Fold-check: the last step is "So circle Yes or No."
 - The 4 warm-ups need Write it entries.
 
+## Write it (L5, 22 Dec)
+- 71 of 71 problems have a Write it entry (4 new: the warm-ups about a square).
+- Fold checks ask "Do the 2 parts fit exactly?". The verdict is only in the So line.
+- Complete and shade: count to the line, count the same past it. The number of squares is only in the So line.
+- All lines: try each fold, draw each line that fits, count. The number is only in the So line.
+- Reflect in an axis: count squares to the axis. No sign rule. g5-reflections youdo-7 lists the vertices after the first reflection as working.
+- Say lines are whole phrases.
+
 ## Card faults (lesson data, for Tim)
 - g4-lines-of-symmetry youdo-3: the "regular" hexagon has sides 101.1 and 105.0. Fix: y 60.6 and 233.4 become 56.1 and 237.9.
 - g3-lines-of-symmetry wedo-1 shape D: sides 67.4 and 70.0. Fix: y 40.4 and 155.6 become 37.4 and 158.6.

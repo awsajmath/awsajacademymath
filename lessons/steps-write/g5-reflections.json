@@ -238,33 +238,36 @@
  "wedo-3": {
   "goal": "We find: the square's vertices after a reflection in the y-axis.",
   "steps": [
-   "In the y-axis, y stays the same. x gets the opposite sign.",
-   "(2, 1) becomes (−2, 1). (5, 1) becomes (−5, 1).",
-   "(5, 4) becomes (−5, 4). (2, 4) becomes (−2, 4).",
-   "So the new vertices are (−2, 1), (−5, 1), (−5, 4), (−2, 4)."
+   "Plot the square on a grid. The y-axis is the mirror line.",
+   "Start at (2, 1). Count the squares across to the y-axis.",
+   "Count the same number on the other side. Mark the new vertex.",
+   "Do the same for each vertex. Join the new vertices.",
+   "Read each new vertex: x first, then y.",
+   "So the new vertices are (−2, 1), (−5, 1), (−5, 4) and (−2, 4)."
   ],
-  "why": "Each vertex stays the same distance from the y-axis, on the other side.",
+  "why": "Each vertex and its reflection are the same distance from the y-axis, on opposite sides.",
   "say": [
-   "In the y-axis,",
-   "x changes sign.",
-   "y stays."
+   "I count to the y-axis.",
+   "I count the same past it.",
+   "I read x first, then y."
   ],
   "answer": "(−2, 1), (−5, 1), (−5, 4), (−2, 4)"
  },
  "youdo-7": {
   "goal": "We find: the rectangle's last vertices after 2 reflections.",
   "steps": [
-   "y-axis first: y stays, x gets the opposite sign.",
-   "New vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
-   "Then the x-axis: x stays, y gets the opposite sign.",
-   "Last vertices: (−1, −2), (−4, −2), (−4, −5), (−1, −5).",
-   "So the last vertices are (−1, −2), (−4, −2), (−4, −5), (−1, −5)."
+   "Plot the rectangle on a grid. First, the y-axis is the mirror line.",
+   "Count from each vertex across to the y-axis. Count the same number on the other side.",
+   "Join the new vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
+   "Now the x-axis is the mirror line. Count from each new vertex to the x-axis. Count the same number on the other side.",
+   "Join the last vertices. Read each one: x first, then y.",
+   "So the last vertices are (−1, −2), (−4, −2), (−4, −5) and (−1, −5)."
   ],
-  "why": "Each reflection keeps every vertex the same distance from the mirror axis.",
+  "why": "Each vertex and its reflection are the same distance from the mirror line, on opposite sides.",
   "say": [
-   "y-axis, then x-axis:",
-   "both signs change.",
-   "(1, 2) to (−1, −2)."
+   "First the y-axis.",
+   "Then the x-axis.",
+   "I read x first, then y."
   ],
   "answer": "After the y-axis: (−1, 2), (−4, 2), (−4, 5), (−1, 5). After the x-axis: (−1, −2), (−4, −2), (−4, −5), (−1, −5)."
  }
