@@ -23370,7 +23370,7 @@
       see.push({ text: 'So write the fraction.', pic: P({ k, pick: true, ask: true }) });
       qk = { text: `Split every part into ${k}. 1 share is 1 small part of each orange part. Count all the small parts in the whole.`, pic: P({ k, pick: true, ask: true }) };
       make = [{ text: strip(n, d), pic: P() },
-        { text: k === 2 && FOLD.includes(d) ? 'Fold it again, so every part is split into 2. Open the strip.' : `Draw lines to split every part into ${k}.`, pic: P({ k }) },
+        { text: k === 2 && FOLD.includes(d) ? 'Fold it in half again to split every part into 2. Open the strip.' : `Draw lines to split every part into ${k}.`, pic: P({ k }) },
         { text: `Color 1 small part of ${n === 1 ? 'the' : 'each'} orange part green. That is 1 share.`, pic: P({ k, pick: true }) },
         { text: 'Count the green parts and all the small parts.', pic: P({ k, pick: true, ask: true }) }];
     } else if (kind === 'equivalent') {
@@ -24113,10 +24113,13 @@
      6 cm. The angles at the base are 50° and 60°. The 3rd angle is °.", "Draw this triangle accurately. The base is 8 cm." with
      the 2 angles printed in the card's picture). The card's picture is read from its SVG: a half-circle protractor with 2 thick
      arms from its center, one along the 0 line, or 2 lines from one point with an arc; readings must be whole multiples of 5°.
-     Claims (says, True or False), Circle/Which, acute-or-obtuse choices, "about" estimates alone and angles over 180° are left out.
-     Make it: a protractor and a ruler on paper. See it: the protractor on the angle, its 0 line on one arm, the 0 ringed in green,
-     the scale that starts there in blue; for a measure the place where the other arm crosses the scale is ringed in gold with a ?
-     and its number hidden. Drawings show the protractor on the line only, never the new arm. */
+     Claims (says, True or False), Circle/Which, acute-or-obtuse choices (but "Draw a 50° angle. Mark 50 ..."), "about" estimates
+     alone and angles over 180° are left out.
+     The same pictures serve Make it and See it, 1 action a step, in 1 view for the whole problem: the angle or the line; the
+     protractor with its middle ringed; its 0 ringed in green; the scale in use in blue and bold; an arrow counting around outside
+     the rim; the mark, or a ? at the end of the arm. The 2 scales sit as on the card (0 on the left outside, 0 on the right
+     inside). For a measure the arrow stops before the arm and the numbers under the arm are left out. A ruler picture for each
+     ruler step. The 3 lines, the triangle and its top corner have their own pictures. */
   // the card's angle: {th (whole degrees), base (math angle of the arm on the 0 line), dir (+1 ccw / -1 cw), prot (the card has a protractor)}
   function maaRead(el) {
     if (!el || !el.querySelectorAll) return null;
@@ -24179,34 +24182,81 @@
     const cx = A(cs[0], 'cx'), cy = A(cs[0], 'cy'); if (Math.abs(cy - y) > 2) return null;
     return Math.abs(cx - x0) < 3 ? { side: 'left' } : Math.abs(cx - x1) < 3 ? { side: 'right' } : null;
   }
-  // a protractor on an angle: o.base (math angle of the 0 line arm), o.dir, o.th (the other arm and a gold ring with ?), o.draw (no other arm)
-  function maaPic(o) {
-    const R = 150, V = [0, 0], P = (t, r) => { const a = (o.base + o.dir * t) * Math.PI / 180; return [r * Math.cos(a), -r * Math.sin(a)]; };
-    const LP = (t, r) => { const p = P(t, r), u = P(90, 8); return [p[0] + u[0], p[1] + u[1]]; };   // a label, a little in from the 0 line
-    const pts = [P(0, R + 46), P(180, R + 20), P(90, R + 44), V];
-    for (let t = 0; t <= 180; t += 30) pts.push(P(t, R + 10));
-    if (!o.draw) pts.push(P(o.th, R + 60));
-    const x0 = Math.min(...pts.map(p => p[0])) - 24, x1 = Math.max(...pts.map(p => p[0])) + 24, y0 = Math.min(...pts.map(p => p[1])) - 24, y1 = Math.max(...pts.map(p => p[1])) + 24;
-    const k = Math.min(520 / (x1 - x0), 340 / (y1 - y0), 1.4), X = p => [((p[0] - x0) * k).toFixed(1), ((p[1] - y0) * k).toFixed(1)];
-    const W = Math.round((x1 - x0) * k), H = Math.round((y1 - y0) * k), fs = Math.round(11 * k);
-    let s = '';
-    const disc = []; for (let t = 0; t <= 180; t += 3) disc.push(X(P(t, R)).join(','));
-    s += `<polygon points="${disc.join(' ')}" fill="#EAF3FC" fill-opacity="0.9" stroke="${INK}" stroke-width="2.4"/>`;
-    for (let t = 0; t <= 180; t += 5) { const a = X(P(t, R)), b = X(P(t, R - (t % 10 ? 9 : 16))); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="${t % 10 ? 1.2 : 2}"/>`; }
-    for (let t = 0; t <= 180; t += 10) { if (!o.draw && t === o.th) continue;
-      const a = X(LP(t, R - 30)), b = X(LP(t, R - 55));
-      s += txt(a[0], a[1], t, { size: fs, w: 800, fill: BLUE }) + txt(b[0], b[1], 180 - t, { size: Math.round(fs * .78), w: 500, fill: MUTE }); }
-    const z = X(LP(0, R - 30)); s += `<circle cx="${z[0]}" cy="${z[1]}" r="${(11 * k).toFixed(1)}" fill="none" stroke="#2E7D32" stroke-width="3.5"/>`;
-    const m = X(P(180, R)), n = X(P(0, R)); s += `<line x1="${m[0]}" y1="${m[1]}" x2="${n[0]}" y2="${n[1]}" stroke="${INK}" stroke-width="2"/>`;
-    const v = X(V), arm = t => { const q = X(P(t, R + 40)); return `<line x1="${v[0]}" y1="${v[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`; };
-    s += arm(0);
-    if (!o.draw) {
-      s += arm(o.th);
-      const g = X(P(o.th, R - 8)), q = X(P(o.th, R + 26));
-      s += `<circle cx="${g[0]}" cy="${g[1]}" r="${(14 * k).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
-      s += `<circle cx="${q[0]}" cy="${q[1]}" r="${(15 * k).toFixed(1)}" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.4"/>` + txt(q[0], q[1], '?', { size: Math.round(fs * 1.4), w: 800, fill: RED }); }
-    s += `<circle cx="${v[0]}" cy="${v[1]}" r="6" fill="${RED}"/>`;
-    return svg(W, H, s);
+  // a protractor of radius R with its middle at V (picture units); o.on: the scale that starts at the arm is in use (blue),
+  // o.mid / o.zero: rings, o.arc: an arrow from the 0 around to this many degrees, o.mark: a mark at the rim, o.hide: no number here
+  function maaProt(V, R, base, dir, o) {
+    const P = (t, r) => { const a = (base + dir * t) * Math.PI / 180; return [+(V[0] + r * Math.cos(a)).toFixed(1), +(V[1] - r * Math.sin(a)).toFixed(1)]; };
+    const u0 = P(90, 9), LP = (t, r) => { const q = P(t, r); return [+(q[0] + u0[0] - V[0]).toFixed(1), +(q[1] + u0[1] - V[1]).toFixed(1)]; };
+    const rO = R - 29, rI = R - 59, use = dir > 0 ? rI : rO, oth = dir > 0 ? rO : rI, fs = Math.round(R / 13);
+    const halo = z => z.replace('<text ', '<text stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" ');
+    let s = ''; const d = P(0, R), e = P(180, R);
+    s += `<path d="M${d.join(' ')}A${R} ${R} 0 0 ${dir > 0 ? 0 : 1} ${e.join(' ')}Z" fill="#EAF3FC" fill-opacity="0.75" stroke="${INK}" stroke-width="2.4"/>`;
+    for (let t = 0; t <= 180; t += 5) { const a = P(t, R), b = P(t, R - (t % 10 ? 8 : 15)); s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="${t % 10 ? 1.3 : 2.2}"/>`; }
+    let n = '';
+    for (let t = 0; t <= 180; t += 10) { if (o.hide != null && Math.abs(t - o.hide) < 1) continue;
+      const a = LP(t, use), b = LP(t, oth);
+      n += halo(txt(a[0], a[1], t, { size: fs, w: o.on ? 800 : 600, fill: o.on ? BLUE : INK })) + halo(txt(b[0], b[1], 180 - t, { size: fs - 2, w: 500, fill: o.on ? '#7C8794' : INK })); }
+    const z = LP(0, use);
+    if (o.zero) n += `<circle cx="${z[0]}" cy="${z[1]}" r="12.5" fill="none" stroke="#2E7D32" stroke-width="3.6"/>`;
+    if (o.mid) n += `<circle cx="${V[0]}" cy="${V[1]}" r="15" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    if (o.arc) { const a = P(1, R + 14), b = P(o.arc, R + 14); n += `<path d="M${a.join(' ')}A${R + 14} ${R + 14} 0 0 ${dir > 0 ? 0 : 1} ${b.join(' ')}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>`; }
+    if (o.mark) { const a = P(o.mark, R - 4), b = P(o.mark, R + 26); n += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`; }
+    return { under: s, over: n };
+  }
+  // a ruler along a flat line from x0, 1 cm = c, its 0 ringed
+  function maaRuler(x0, y, cm, c, len) {
+    let s = `<rect x="${x0 - 14}" y="${y + 5}" width="${len * c + 28}" height="44" rx="4" fill="#FFF6DA" stroke="${INK}" stroke-width="2"/>`;
+    for (let i = 0; i <= len; i++) s += `<line x1="${x0 + i * c}" y1="${y + 5}" x2="${x0 + i * c}" y2="${y + 19}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + i * c, y + 34, i, { size: 17, w: i === cm || !i ? 800 : 600 });
+    return s + `<circle cx="${x0}" cy="${y + 34}" r="13" fill="none" stroke="#2E7D32" stroke-width="3.6"/>`;
+  }
+  const maaLn = (a, b, col, w, dash) => `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${col || INK}" stroke-width="${w || 5}" stroke-linecap="round"${dash ? ' stroke-dasharray="10 8"' : ''}/>`;
+  // 1 angle (or a line to draw one on) in a fixed view: v = {base, dir, th, cm (length of the line), cm2 (length of the new line)},
+  // o = {prot, on, mid, zero, arc, mark, arm, ask, ruler, line: false, corner, hide}
+  function maaPic(v, o) {
+    const R = 230, C = 46, L1 = v.cm ? v.cm * C : R + 40, L2 = v.cm2 ? v.cm2 * C : R + 40, P = (t, r) => { const a = (v.base + v.dir * t) * Math.PI / 180; return [r * Math.cos(a), -r * Math.sin(a)]; };
+    const pts = [P(0, L1), P(v.th, Math.max(L2, R + 28)), P(v.th, R + 82)]; for (let t = 0; t <= 180; t += 15) pts.push(P(t, R + 20));
+    if (v.cm) pts.push([0, 52]);
+    const x0 = Math.min(...pts.map(p => p[0])) - 16, x1 = Math.max(...pts.map(p => p[0])) + 16, y0 = Math.min(...pts.map(p => p[1])) - 14, y1 = Math.max(...pts.map(p => p[1])) + 18, V = [+(-x0).toFixed(1), +(-y0).toFixed(1)], at = p => [p[0] + V[0], p[1] + V[1]];
+    let s = defs, over = '';
+    if (o.prot) { const q = maaProt(V, R, v.base, v.dir, o); s += q.under; over = q.over; }
+    if (o.line !== false) s += maaLn(V, at(P(0, L1)));
+    if (o.arm) s += maaLn(V, at(P(v.th, L2)));
+    if (o.arm && !o.prot) { const a = at(P(0, 44)), b = at(P(v.th, 44)); s += `<path d="M${a.map(n => n.toFixed(1)).join(' ')}A44 44 0 0 ${v.dir > 0 ? 0 : 1} ${b.map(n => n.toFixed(1)).join(' ')}" fill="none" stroke="${GOLD}" stroke-width="3.6"/>`; }
+    if (o.corner) { const k = 96, a = at(P(0, k)), b = at(P(90, k)), c = at([P(0, k)[0] + P(90, k)[0], P(0, k)[1] + P(90, k)[1]]); s += `<polygon points="${[V, a, c, b].map(q => q.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="#FFF6DA" fill-opacity="0.8" stroke="${GOLD}" stroke-width="3"/>`; }
+    if (o.ruler) s += maaRuler(v.base === 180 ? V[0] - L1 : V[0], V[1], v.cm, C, v.cm);
+    if (o.mark && !o.prot) { const a = at(P(v.th, R - 4)), b = at(P(v.th, R + 26)); if (!o.arm || v.cm2) s += maaLn(a, b, RED, 6); }
+    s += over;
+    if (o.ask) { const q = at(o.ask === 'in' ? P(v.th / 2, 84) : P(v.th, R + 64)); s += txt(+q[0].toFixed(1), +q[1].toFixed(1), '?', { size: 36, fill: '#6E4300' }); }
+    if (!o.noDot) s += `<circle cx="${V[0]}" cy="${V[1]}" r="7" fill="${RED}"/>`;
+    return svg(Math.round(x1 - x0), Math.round(y1 - y0), s);
+  }
+  // n lines pointing n different ways: st 'bare' | 'line' (with a dot) | 'mark' (a mark for each) | 'join'
+  function maaWays(n, d, st) {
+    const W = 640, g = W / n, dirs = [0, 125, 235, 60]; let s = '';
+    for (let i = 0; i < n; i++) { const L = Math.min(150, g * .62), b = dirs[i], u = (t, r) => { const a = (b + t) * Math.PI / 180; return [r * Math.cos(a), -r * Math.sin(a)]; };
+      const q = [[0, 0], u(0, L), u(d, L)], mx = q.reduce((a, p) => a + p[0], 0) / 3, bx = [Math.min(...q.map(p => p[0])), Math.max(...q.map(p => p[0]))], by = [Math.min(...q.map(p => p[1])), Math.max(...q.map(p => p[1]))];
+      const V = [g * i + g / 2 - (bx[0] + bx[1]) / 2, 110 - (by[0] + by[1]) / 2], at = p => [p[0] + V[0], p[1] + V[1]];
+      s += maaLn(V, at(u(0, L))); if (st === 'join') s += maaLn(V, at(u(d, L))); if (st === 'mark') s += maaLn(at(u(d, L - 12)), at(u(d, L + 8)), RED, 6);
+      if (st !== 'bare') s += `<circle cx="${V[0].toFixed(1)}" cy="${V[1].toFixed(1)}" r="7" fill="${RED}"/>`; }
+    return svg(W, 220, s);
+  }
+  // a triangle drawn from its base (b cm) and 2 angles; st: base, p1 (protractor on the left end), l1, p2, l2 (the 2 long lines), top, done, ask
+  function maaTriPic(b, a1, a2, st) {
+    const C = 37, R = 196, B = b * C, X0 = R + 22, T1 = Math.tan(a1 * Math.PI / 180), T2 = Math.tan(a2 * Math.PI / 180), h = B * Math.sin(a1 * Math.PI / 180) * Math.sin(a2 * Math.PI / 180) / Math.sin((a1 + a2) * Math.PI / 180), xa = h / T1;
+    const up = Math.max(h + 34, R + 34), Y = up + 8, A = [X0, Y], D = [X0 + B, Y], TP = [X0 + xa, Y - h], ex = (p, k) => [TP[0] + (TP[0] - p[0]) * k, TP[1] + (TP[1] - p[1]) * k], k1 = 26 / Math.hypot(xa, h), k2 = 26 / Math.hypot(B - xa, h);
+    let s = defs, over = '';
+    if (st === 'p1') { const q = maaProt(A, R, 0, 1, { on: true, zero: true, arc: a1 - 3, mark: a1 }); s += q.under; over = q.over; }
+    if (st === 'p2') { const q = maaProt(D, R, 180, -1, { on: true, zero: true, arc: a2 - 3, mark: a2 }); s += q.under; over = q.over; }
+    if (st === 'base') s += maaRuler(X0, Y, b, C, b);
+    if (st === 'done' || st === 'ask') s += `<polygon points="${[A, D, TP].map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="#EAF3FC" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`;
+    else { s += maaLn(A, D); if (st !== 'base' && st !== 'p1') s += maaLn(A, ex(A, k1)); if (st === 'l2' || st === 'top') s += maaLn(D, ex(D, k2)); }
+    if (!/^(base|p1|p2)$/.test(st)) s += txt(+(X0 + 46).toFixed(1), Y - 15, a1 + '°', { size: 19, fill: INK });
+    if (/^(l2|top|done|ask)$/.test(st)) s += txt(+(X0 + B - 44).toFixed(1), Y - 15, a2 + '°', { size: 19, fill: INK });
+    if (st !== 'base') s += txt(X0 + B / 2, Y + 24, `${b} cm`, { size: 20, w: 700 });
+    s += over + [A, D].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${RED}"/>`).join('');
+    if (st === 'top') s += `<circle cx="${TP[0].toFixed(1)}" cy="${TP[1].toFixed(1)}" r="15" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    if (st === 'ask') s += txt(+TP[0].toFixed(1), +(TP[1] + 44).toFixed(1), '?', { size: 30, fill: '#6E4300' });
+    return svg(Math.round(X0 + B + R + 22), Math.round(Y + 56), s);
   }
   T.push({ id: 'measure-angles', match(t, ctx) {
     ctx = ctx || {};
@@ -24214,54 +24264,63 @@
     if (!/^G[45]$/.test(G)) return null;
     let w = (el ? cmdWords(el) : t) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/\b(True|False|Circle|circle|Explain|choose|Choose|says?|wrong|mistake|Which(?! 0)|about|acute|obtuse|reflex|Yes|No)\b/.test(w)) return null;
+    // "Draw a 50° angle. Mark 50 on the scale that starts at 0 on the line. 50° is smaller than 90°. The angle is acute / obtuse"
+    const pick = /^Draw an? (\d{1,3})° angle\. Mark \1 on the scale that starts at 0 on the line\. \1° is (?:smaller|bigger) than 90°\. The angle is acute ?obtuse\.?$/.exec(w);
+    if (!pick && /\b(True|False|Circle|circle|Explain|choose|Choose|says?|wrong|mistake|Which(?! 0)|about|acute|obtuse|reflex|Yes|No)\b/.test(w)) return null;
     const ret = (kind, make, see) => {
       if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
       return quick ? { type: 'measure-angles', kind, make: [], see: [see[0]] } : { type: 'measure-angles', kind, make, see }; };
     const sideW = (base, dir) => base === 0 ? 'the 0 on the right' : base === 180 ? 'the 0 on the left' : 'the 0 on that arm';
-    const place = { text: 'Put the middle of the protractor on the vertex. Turn it so its 0 line lies along one arm.' };
     let m;
     // ---- measure an angle
     const est = /^1\. Estimate the angle\. 2\. Use a protractor\. Measure it\. Estimate: ° Measure: °$/.test(w);
     if (est || /^(?:Use a protractor\. )?Measure the angle(?: to the nearest 5°)?\.(?: Which 0 is on the arm\?)?(?: The angle is °\.| °)?$/.test(w) || /^Read the (?:angle on the )?protractor(?:: °|\.)$/.test(w)) {
       const R = maaRead(el); if (!R || (est && R.prot)) return null;
-      const pic = () => maaPic({ base: R.base, dir: R.dir, th: R.th });
-      const first = { text: R.prot ? `The protractor's middle is on the vertex. Its 0 line lies along one arm. Find ${sideW(R.base)}.` : 'Put the middle of a protractor on the vertex. Lay its 0 line along one arm. Find the 0 on that arm.', pic };
-      const scale = { text: 'The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.' };
-      const near = Math.abs(R.th - 90) < 3 ? null : { text: `The angle is ${R.th < 90 ? 'smaller' : 'bigger'} than a square corner, so the number is ${R.th < 90 ? 'less' : 'more'} than 90.` };
-      const five = R.th % 10 ? { text: 'The arm is halfway between 2 tens. Add 5 to the last ten.' } : null;
-      const make = [{ text: R.prot ? 'Draw the angle on paper with a ruler. Make both arms long.' : 'Look at the angle. Use a ruler to make the arms longer if they are short.' },
-        { text: 'Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.' },
-        { text: 'Find the 0 on that arm. Count in 10s round that scale to the other arm.' }];
-      let see = [first, scale, near, five].filter(Boolean);
-      if (est) { make.unshift({ text: 'Fold a sheet of paper twice to make a square corner: 90°. Hold it next to the angle to estimate.' });
-        see = [{ text: 'First estimate. Hold a square corner (90°) next to the angle. Is it smaller or bigger? About how much?', pic: () => iaAnglePic(iaMk(R.th), { corner: true }) }].concat(see);
-        see.push({ text: 'So write your estimate and the angle you measured.' });
+      const v = { base: R.base, dir: R.dir, th: R.th }, S = o => () => maaPic(v, Object.assign({ arm: true, noDot: true, hide: R.th }, o)), acute = R.th < 90, five = R.th % 10;
+      const bare = S({}), mid = S({ prot: true, mid: true }), zero = S({ prot: true, zero: true }), on = S({ prot: true, on: true, zero: true }), cnt = S({ prot: true, on: true, zero: true, arc: Math.max(6, R.th - 12) }), ask = S({ prot: true, on: true, zero: true, arc: Math.max(6, R.th - 12), ask: true });
+      const near = Math.abs(R.th - 90) < 3 ? null : { text: `Check: it is ${acute ? 'smaller' : 'bigger'} than a square corner: ${acute ? 'acute' : 'obtuse'}. The number is ${acute ? 'less' : 'more'} than 90.`, pic: ask };
+      const half = five ? { text: 'The arm is halfway between 2 tens. Count 5 more from the last ten.', pic: ask } : null, zw = sideW(R.base);
+      const make = [{ text: R.prot ? 'Draw the angle on paper with a ruler. Make both arms long.' : 'Use a ruler to make the arms longer if they are short.', pic: bare },
+        { text: 'Put the middle of your protractor on the vertex.', pic: mid }, { text: `Turn it until the 0 line lies along one arm. Find ${zw}.`, pic: zero },
+        { text: 'Count in 10s around that scale to the other arm.', pic: cnt }, { text: five ? 'Count 5 more from the last ten. Read the number.' : 'Read the number at the arm.', pic: ask }];
+      let see = [{ text: R.prot ? "The protractor's middle is on the vertex." : 'Put the middle of a protractor on the vertex.', pic: mid },
+        { text: `${R.prot ? 'Its 0 line lies' : 'Lay its 0 line'} along one arm. Find ${zw}.`, pic: zero },
+        { text: 'The protractor has 2 scales. Use the blue one: it starts at that 0.', pic: on },
+        { text: 'Count up in 10s along the blue scale to the other arm.', pic: cnt }, half, near].filter(Boolean);
+      if (est) { const cor = S({ corner: true });
+        make.unshift({ text: 'Fold a sheet of paper twice to make a square corner: 90°.', pic: S({ arm: false, line: false, corner: true }) }, { text: 'Hold it next to the angle. Estimate the angle.', pic: cor });
+        see = [{ text: 'Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?', pic: cor }, { text: 'About how much? Write your estimate.', pic: cor }].concat(see, [{ text: 'So write the angle you measured.', pic: ask }]);
         return ret('estimate-measure', make, see); }
-      see.push({ text: 'So write the angle.' });
-      if (quick) see = [{ text: `Find ${R.prot ? sideW(R.base) : 'the 0 on one arm'}. Use that scale. Count up in 10s to the other arm.${near ? ' ' + near.text : ''}`, pic }];
+      see.push({ text: 'So write the angle.', pic: ask });
+      if (quick) see = [{ text: `Find ${R.prot ? zw : 'the 0 on one arm'}. Count up in 10s on that scale to the other arm.${near ? ` It is ${acute ? 'smaller' : 'bigger'} than a square corner: ${acute ? 'less' : 'more'} than 90.` : ''}`, pic: ask }];
       return ret('measure', make, see);
     }
     // ---- draw an angle
-    const drawSteps = (d, side, len, where) => {   // the protractor steps at the vertex; side: where the vertex is on the line; where: its name
-      const base = side === 'right' ? 180 : 0, dir = side === 'right' ? -1 : 1, pic = () => maaPic({ base, dir, draw: true });
-      const kindW = d < 90 ? `${d}° is less than 90°: the angle is smaller than a square corner.` : d === 90 ? '90° is a right angle: a square corner.' : `${d}° is more than 90°: the angle is bigger than a square corner.`;
-      return [{ text: `Put the middle of the protractor on ${where}. Lay its 0 line along the line. Find ${sideW(base)}.`, pic },
-        { text: `Use the scale that starts at that 0 (blue here). Count up in 10s to ${d % 10 ? `${d - 5}, then 5 more to ${d}` : d}. Make a small mark at ${d}.` },
-        { text: kindW },
-        { text: len ? `Take the protractor away. Use the ruler: join the dot to the mark. Make the new line ${len} cm long.` : 'Take the protractor away. Use the ruler: join the dot to the mark.' }]; };
-    if ((m = /^(?:Use a protractor\. )?Draw an? (\d{1,3})° angle(?: on the line)?\.(?: The vertex is the red dot\.)?$/.exec(w))) {
-      const d = +m[1]; if (!(d >= 5 && d <= 180) || d === 180) return null;
-      const L = maaLine(el); if (!L) return null;
-      const side = L.side || 'left', given = !!L.side;
-      const st = drawSteps(d, side, 0, given ? 'the red dot' : 'the dot');
-      const make = [{ text: given ? 'Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.' : 'Use a ruler. Draw a straight line. Mark a dot at the left end: the vertex.' },
-        { text: 'Put the middle of the protractor on the dot. Lay the 0 line along your line.' },
-        { text: `Count round the scale that starts at 0 on your line, up to ${d}. Make a mark. Join the dot to the mark with the ruler.` }];
-      const see = (given ? [] : [{ text: 'Use a ruler. Draw a straight line. Mark a dot at the left end: the vertex.' }]).concat(st);
-      if (given) see[0] = { text: `The red dot is the vertex. ${see[0].text}`, pic: see[0].pic };
-      see[see.length - 1] = { text: `So draw the ${d}° angle: ${see[see.length - 1].text.replace(/^Take the protractor away\. Use the ruler: j/, 'j')}` };
-      if (quick) return ret('draw', [], [{ text: `Put the protractor's middle on the dot, the 0 line on the line. Count up from that 0 to ${d}. Mark it and join it to the dot.`, pic: st[0].pic }]);
+    // the protractor steps at the vertex, for Make it and See it; o = {side: where the vertex is on the line, cm, cm2, dot: its name}
+    const drawKit = (d, o) => {
+      const right = o.side === 'right', v = { base: right ? 180 : 0, dir: right ? -1 : 1, th: d, cm: o.cm, cm2: o.cm2 }, S = q => () => maaPic(v, q), zw = sideW(v.base), dot = o.dot, count = d % 10 ? `${d - 5}, then 5 more to ${d}` : d;
+      const line = S({}), mid = S({ prot: true, mid: true }), zero = S({ prot: true, zero: true }), on = S({ prot: true, on: true, zero: true }), mark = S({ prot: true, on: true, zero: true, arc: d - 3, mark: d }), bare = S({ mark: d }), join = S({ arm: true, mark: d }), done = S({ arm: true, ask: 'in' });
+      const j = o.cm2 ? `Draw from ${dot} toward the mark with a ruler. Stop at ${o.cm2} cm.` : `Join ${dot} to the mark with a ruler.`;
+      return { line, done, S,
+        make: [{ text: `Put the middle of the protractor on ${dot}.`, pic: mid }, { text: `Lay the 0 line along your line. Find ${zw}.`, pic: zero }, { text: `Count around that scale from 0 to ${count}. Make a mark.`, pic: mark }, { text: j, pic: join }],
+        see: [{ text: `Put the middle of the protractor on ${dot}.`, pic: mid }, { text: `Lay its 0 line along the line. Find ${zw}.`, pic: zero }, { text: 'Use the blue scale: it starts at that 0.', pic: on },
+          { text: `Count up in 10s to ${count}. Make a small mark there.`, pic: mark }, { text: 'Take the protractor away.', pic: bare }, { text: j, pic: join },
+          pick ? { text: 'Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?', pic: S({ arm: true, corner: true }) }
+            : { text: d < 90 ? `Check: ${d}° is less than 90°. It is smaller than a square corner: acute.` : d === 90 ? 'Check: 90° is a right angle, a square corner.' : `Check: ${d}° is more than 90°. It is bigger than a square corner: obtuse.`, pic: done }],
+        qk: { text: `Put the protractor's middle on the dot, the 0 line on the line. Count up from that 0 to ${d}. Mark it and join it to the dot.`, pic: mark } }; };
+    if ((m = pick || /^(?:Use a protractor\. )?Draw an? (\d{1,3})° angle(?: on the line)?\.(?: The vertex is the red dot\.)?$/.exec(w))) {
+      const d = +m[1]; if (!(d >= 5 && d < 180)) return null;
+      let L;
+      if (pick) { // the card's protractor lies on the line already: 1 thick flat arm from its middle
+        const S = el && el.querySelector('svg'), n = (e, k) => parseFloat(e.getAttribute(k)), arms = S ? [...S.querySelectorAll('line')].filter(e => n(e, 'stroke-width') >= 3 && !e.hasAttribute('stroke-dasharray') && Math.abs(n(e, 'y1') - n(e, 'y2')) < 1) : [];
+        const h = S && [...S.querySelectorAll('path')].map(e => /^M\s*([-\d.]+)[\s,]+[-\d.]+\s*A\s*([\d.]+)/.exec(e.getAttribute('d') || '')).filter(Boolean)[0]; if (arms.length !== 1 || !h) return null;
+        const c = +h[1] + +h[2], mx = (n(arms[0], 'x1') + n(arms[0], 'x2')) / 2; if (Math.abs(mx - c) < 20) return null; L = { side: mx > c ? 'left' : 'right' }; }
+      else L = maaLine(el);
+      if (!L) return null;
+      const side = L.side || 'left', given = !!L.side && !pick, K = drawKit(d, { side, dot: given ? 'the red dot' : 'the dot' });
+      const make = [{ text: 'Use a ruler. Draw a straight line.', pic: K.S({ noDot: true }) }, { text: given ? `Mark a red dot at the ${side} end: the vertex.` : `Mark a dot at the ${side} end: the vertex.`, pic: K.line }].concat(K.make);
+      const see = (given ? [{ text: 'The red dot is the vertex.', pic: K.line }] : [{ text: `Draw a straight line with a ruler. Mark a dot at the ${side} end: the vertex.`, pic: K.line }]).concat(K.see, [{ text: `So write ${d}° on the angle.${pick ? ' Circle acute or obtuse.' : ''}`, pic: pick ? K.S({ arm: true, corner: true, ask: 'in' }) : K.done }]);
+      if (quick) return ret('draw', [], [K.qk]);
       return ret('draw', make, see);
     }
     if ((m = /^(?:1\. )?Draw a line (\d{1,2}) cm long\. (?:2\. )?(?:At the (left|right) end, draw an? (\d{1,3})° angle|Draw an angle of (\d{1,3})° at one end)\.(?: (?:3\. )?Make the new line (\d{1,2}) cm long\.)?$/.exec(w))) {
@@ -24269,27 +24328,24 @@
       if (!(d >= 5 && d < 180) || !L0) return null;
       const L = maaLine(el), ruler0 = el && [...el.querySelectorAll('svg text')].length > 5 && [...el.querySelectorAll('svg text')].every(x => /^(\d{1,2}|cm)$/.test(x.textContent.trim()));   // a blank box, or a ruler to use
       if ((!L || L.side) && !ruler0) return null;
-      const st = drawSteps(d, side, len, `the ${side} end of the line`);
-      const ruler = { text: `Put the 0 of the ruler at the start. Draw a line to ${L0} cm.${m[2] ? '' : ' Mark a dot at the left end.'}` };
-      const make = [{ text: `Use a ruler. Draw a line ${L0} cm long, from 0 to ${L0} on the ruler.` }, { text: `Put the middle of the protractor on the ${side} end. Lay the 0 line along your line.` },
-        { text: `Count round from that 0 to ${d}. Make a mark. Join the end to the mark${len ? `: a line ${len} cm long` : ''}.` }];
-      const see = [ruler].concat(st);
-      see[see.length - 1] = { text: `So draw the angle: ${see[see.length - 1].text.replace(/^Take the protractor away\. Use the ruler: j/, 'j').replace('the dot', `the ${side} end`)}` };
-      if (quick) return ret('draw-line', [], [ruler]);
+      const K = drawKit(d, { side, cm: L0, cm2: len, dot: 'the dot' }), rl = K.S({ ruler: true, noDot: true }), rd = K.S({ ruler: true });
+      const make = [{ text: `Use a ruler. Draw a line from 0 to ${L0} cm.`, pic: rl }, { text: `Mark a dot at the ${side} end: the vertex.`, pic: rd }].concat(K.make);
+      const see = [{ text: `Put the 0 of the ruler at the start. Draw a line to ${L0} cm.`, pic: rl }, { text: `Mark a dot at the ${side} end: the vertex.`, pic: rd }].concat(K.see, [{ text: `So write ${d}° on the angle.`, pic: K.done }]);
+      if (quick) return ret('draw-line', [], [see[0]]);
       return ret('draw-line', make, see);
     }
     if ((m = /^Draw ([2-4]) angles of (\d{1,3})°\. Turn each one a different way\.$/.exec(w))) {
       const n = +m[1], d = +m[2]; if (!(d >= 5 && d < 180)) return null;
       const L = maaLine(el); if (!L || L.side) return null;
-      const st = drawSteps(d, 'left', 0, 'a dot');
-      const make = [{ text: `Use a ruler. Draw ${n} straight lines, each one pointing a different way. Mark a dot at one end of each.` }, { text: 'Put the middle of the protractor on a dot. Turn it so the 0 line lies along that line.' }, { text: `Count round from that 0 to ${d}. Make a mark. Join the dot to the mark. Do the same on each line.` }];
-      const see = [{ text: `Use a ruler. Draw ${n} lines, each one pointing a different way. Mark a dot at one end of each: the vertex.` }].concat(st.slice(0, 3));
-      see.push({ text: `So draw the ${n} angles: join each dot to its mark. Turn the protractor with each line.` });
-      return ret('draw', make, see);
+      const K = drawKit(d, { side: 'left', dot: 'the dot' }), W = st => () => maaWays(n, d, st);
+      const pre = [{ text: `Use a ruler. Draw ${n} lines. Point each one a different way.`, pic: W('bare') }, { text: 'Mark a dot at one end of each line: the vertex.', pic: W('line') }], rest = [{ text: 'Do the same on each line. Turn the protractor with the line.', pic: W('mark') }, { text: 'Join each dot to its mark with a ruler.', pic: W('join') }];
+      const s1 = K.see[0], onOne = { text: 'Take 1 line. Put the middle of the protractor on its dot.', pic: s1.pic };
+      return ret('draw', pre.concat([onOne], K.make.slice(1, 3), rest), pre.concat([onOne], K.see.slice(1, 4), rest, [{ text: K.see[6].text, pic: W('join') }, { text: `So write ${d}° on each angle.`, pic: W('join') }]));
     }
     // ---- draw a triangle from its base and 2 angles
     let tri = null;
-    if ((m = /^Draw a triangle\. The base is (\d{1,2}) cm\. The angles at the base are (\d{1,3})° and (\d{1,3})°\. (Measure the 3rd angle\. )?The 3rd angle is °\.$/.exec(w))) tri = { b: +m[1], a1: +m[2], a2: +m[3], ask: true };
+    if ((m = /^Draw an isosceles triangle\. The base is (\d{1,2}) cm\. Both base angles are (\d{1,3})°\. Find the top angle\. Top angle = °$/.exec(w))) tri = { b: +m[1], a1: +m[2], a2: +m[2], ask: true, top: true };
+    else if ((m = /^Draw a triangle\. The base is (\d{1,2}) cm\. The angles at the base are (\d{1,3})° and (\d{1,3})°\. (Measure the 3rd angle\. )?The 3rd angle is °\.$/.exec(w))) tri = { b: +m[1], a1: +m[2], a2: +m[3], ask: true };
     else if ((m = /^Draw this triangle accurately\. The base is (\d{1,2}) cm\.$/.exec(w)) && el) {
       const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
       if (svgs.length !== 1 || svgs[0].querySelectorAll('polygon').length !== 1) return null;
@@ -24300,14 +24356,17 @@
     }
     if (tri) {
       const { b, a1, a2 } = tri; if (!(a1 > 0 && a2 > 0 && a1 + a2 < 175)) return null;
-      const make = [{ text: `Use a ruler. Draw the base ${b} cm long.` }, { text: `Use a protractor at the left end: mark ${a1}° and draw a long line. Do the same at the right end with ${a2}°.` },
-        { text: tri.ask ? 'The 2 lines cross at the top: the 3rd corner. Put the protractor on that corner and measure it.' : 'The 2 lines cross at the top: the 3rd corner. That is the triangle.' }];
-      const see = [{ text: tri.ask ? `Sketch it first: the base, ${a1}° at one end, ${a2}° at the other. Then use a ruler: draw the base from 0 to ${b} cm.` : `Use a ruler. Draw the base: from 0 to ${b} cm. Mark both ends.`, pic: tri.ask ? () => maTri([a1, a2], '?') : () => maaPic({ base: 0, dir: 1, draw: true }) },
-        { text: `Put the protractor's middle on the left end, its 0 line along the base. Count up from that 0 to ${a1}. Mark it and draw a long line through the mark.` },
-        { text: `Turn the protractor round. Put its middle on the right end. Count up from the 0 on the base to ${a2}. Draw a long line.` },
-        { text: 'The 2 long lines cross: that is the top corner.' }];
-      if (tri.ask) { see.push({ text: 'Put the protractor on the top corner, its 0 line along one side. Count up to the other side. Check: the 3 angles of a triangle add to 180°.' }, { text: 'So write the 3rd angle.' }); }
-      else see.push({ text: 'So draw the triangle: rub out the bits of the long lines above the top corner.' });
+      const Q = st => () => maaTriPic(b, a1, a2, st), th = 180 - a1 - a2, top = () => maaPic({ base: 180 + a1, dir: 1, th }, { prot: true, on: true, zero: true, arm: true, noDot: true, hide: th, arc: Math.max(6, th - 12), ask: true }), nm = tri.top ? 'top angle' : '3rd angle';
+      const to = a => a % 10 ? `${a - 5}, then 5 more to ${a}` : a;
+      const make = [{ text: `Use a ruler. Draw the base ${b} cm long.`, pic: Q('base') }, { text: `Put the protractor on the left end. Count around to ${to(a1)}. Make a mark.`, pic: Q('p1') }, { text: 'Draw a long line through the mark.', pic: Q('l1') },
+        { text: `Turn the protractor around. Put it on the right end. Count around to ${to(a2)}. Make a mark.`, pic: Q('p2') }, { text: 'Draw a long line through the mark. The 2 lines cross.', pic: Q('l2') }];
+      const see = [{ text: `Use a ruler. Draw the base from 0 to ${b} cm.`, pic: Q('base') },
+        { text: `Put the protractor's middle on the left end. Count up from the 0 on the base to ${to(a1)}. Mark it.`, pic: Q('p1') }, { text: 'Draw a long line through the mark.', pic: Q('l1') },
+        { text: `Now the right end. Count up from the 0 on the base to ${to(a2)}. Mark it.`, pic: Q('p2') }, { text: 'Draw a long line through the mark.', pic: Q('l2') },
+        { text: 'The 2 long lines cross: that is the top corner.', pic: Q('top') }];
+      if (tri.ask) { make.push({ text: 'Put the protractor on the top corner. Measure the angle.', pic: top });
+        see.push({ text: `Put the protractor on the top corner. Count up from the 0 on one side to the other side.${th % 10 ? ' Then count the small marks.' : ''}`, pic: top }, { text: `Check: the 3 angles of a triangle add to 180°. Work out 180 − ${a1} − ${a2}.`, pic: Q('ask') }, { text: `So write the ${nm}.`, pic: Q('ask') }); }
+      else { make.push({ text: 'Erase the extra lines above the top corner.', pic: Q('done') }); see.push({ text: 'Erase the extra lines above the top corner.', pic: Q('done') }, { text: `So check your triangle: write ${a1}°, ${a2}° and ${b} cm on it.`, pic: Q('done') }); }
       return ret('triangle', make, see);
     }
     return null;
