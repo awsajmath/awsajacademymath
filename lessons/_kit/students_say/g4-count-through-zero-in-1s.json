@@ -18,7 +18,7 @@
   "0a386c3630": "I count back. / After 0 comes [−1]. | 3, 2, 1, [0], / [−1], −2.",
   "30aea4109e": "Left of 0 / is *negative*. / I count left from 0. | [−1] and [−4].",
   "5efc8feea4": "The numbers go *down* by 1. / They get less. | −8, −9, / [−10], [−11].",
-  "9815cf3f9b": "1 less than −3 / is [−4]. / −5 is [5] jumps from 0. | [True], [false], [true].",
+  "6804971755": "1 less than −3 / is [−4]. / −5 is [5] jumps from 0. | [True], [false], [true].",
   "8e5c5f4c8e": "I count back. / After 0 comes [−1]. | 1, 0, [−1], / [−2], −3.",
   "16aa768790": "Counting on, / each number is *1 more*. | −3, [−2], −1, / 0, [1].",
   "237d2180d1": "Counting on, / each number is *1 more*. | −5, −4, [−3], / −2, [−1], 0.",
