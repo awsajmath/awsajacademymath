@@ -24,8 +24,8 @@
    "used_in": "lesson",
    "example": "Lay red and white paper strips: red, white, red, white.",
    "sources": [
-    "You Do (slide 17)",
-    "4 · ★★★"
+    "You Do (slide 19)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -115,6 +115,11 @@
    "item": "No-pencil cards",
    "file": "lessons/pk-explore-simple-patterns/cards.pdf",
    "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-explore-simple-patterns/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -128,5 +133,5 @@
   }
  ],
  "support_line": "Real fabric squares to touch and match.",
- "problems_scanned": 27
+ "problems_scanned": 30
 }

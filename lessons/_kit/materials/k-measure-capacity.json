@@ -14,24 +14,23 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a tower of 4 cubes for the jug and 2 cubes for the bottle.",
+   "example": "Build a tower of 9 cubes for A.",
    "sources": [
     "Warm-up 2",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "You Do (slide 18)",
-    "... 4 more"
+    "You Do (slide 23)",
+    "You Do (slide 26)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -44,17 +43,17 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Pour 6 half cups into a bottle.",
+   "example": "Fill 6 cups half way, like the slide.",
    "sources": [
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 11 more"
+    "... 12 more"
    ]
   },
   {
@@ -77,7 +76,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 9 more"
    ]
   },
   {

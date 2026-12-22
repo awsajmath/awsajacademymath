@@ -8,8 +8,12 @@
   "fraction_pieces",
   "paper_to_fold",
   "coins_notes",
+  "tiles",
   "stickers",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
@@ -53,34 +57,49 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a strip into 5 equal parts. Shade 2.",
+   "example": "Fold 2 strips into 6 equal parts.",
    "sources": [
-    "Check 5",
     "Check 6",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 16 more"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "2 · ★★",
+    "... 3 more"
    ]
   },
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "25 coins and notes per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay the note, then the coins.",
+   "example": "Lay out a QR 1 bill, a 25 dh coin and a 10 dh coin.",
    "sources": [
     "Warm-up 3",
     "You Do (slide 17)",
     "3 · ★★★"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a square like the grid on the slide with blue tiles.",
+   "sources": [
+    "You Do (slide 20)"
    ]
   },
   {
@@ -93,7 +112,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a strip into 6 parts. Cover 3 parts with a sticky note (the paint).",
+   "example": "Cover parts 2, 3 and 4 with a sticky note for the paint.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★"
@@ -112,6 +131,51 @@
    "example": "Make 8 rows of 4 counters.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 10 rods for 1 flat.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 10 rods for 1 flat.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 415 and 286 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {

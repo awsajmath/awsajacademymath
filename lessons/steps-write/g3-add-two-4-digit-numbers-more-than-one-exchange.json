@@ -309,5 +309,73 @@
    "658 + 247 = 905."
   ],
   "answer": "658 + 247 = 905."
+ },
+ "exit-1": {
+  "goal": "We find: how many exchanges are in 294 + 528?",
+  "steps": [
+   "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten.",
+   "Tens: 9 + 2 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 5 + 1 = 8. No exchange.",
+   "294 + 528 = 822.",
+   "So there are 2 exchanges. Circle 2."
+  ],
+  "why": "The ones and the tens both make 10 or more.",
+  "say": [
+   "12 ones: exchange.",
+   "12 tens: exchange.",
+   "There are 2 exchanges."
+  ],
+  "answer": "There are 2 exchanges in 294 + 528."
+ },
+ "warm-1": {
+  "goal": "We find: how many minutes are in 1 hour?",
+  "steps": [
+   "The minute hand goes around the clock one time.",
+   "The clock has 12 numbers. Each number is 5 minutes more.",
+   "12 × 5 = 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes make 60 minutes.",
+  "say": [
+   "Count in 5s around the clock.",
+   "12 × 5 = 60.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "youdo-4": {
+  "goal": "We find: which sum has 2 exchanges?",
+  "steps": [
+   "234 + 345: ones 9, tens 7, hundreds 5. 0 exchanges.",
+   "105 + 204: ones 9, tens 0, hundreds 3. 0 exchanges.",
+   "560 + 320: ones 0, tens 8, hundreds 8. 0 exchanges.",
+   "278 + 456: ones 8 + 6 = 14. Exchange.",
+   "Tens 7 + 5 + 1 = 13. Exchange again.",
+   "So 278 + 456 = 734 has 2 exchanges. Circle it."
+  ],
+  "why": "In 278 + 456 the ones and the tens both make 10 or more.",
+  "say": [
+   "14 ones: exchange.",
+   "13 tens: exchange.",
+   "278 + 456 has 2 exchanges."
+  ],
+  "answer": "278 + 456 = 734 has 2 exchanges."
+ },
+ "youdo-5": {
+  "goal": "We find: is 476 + 259 = 735 true?",
+  "steps": [
+   "Ones: 6 + 9 = 15. Write 5. Exchange 10 ones for 1 ten.",
+   "Tens: 7 + 5 + 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + 1 = 7.",
+   "The total is 735. It matches.",
+   "So it is True. 476 + 259 = 735."
+  ],
+  "why": "When we add each column, the total is 735.",
+  "say": [
+   "15 ones: exchange.",
+   "13 tens: exchange.",
+   "The total is 735."
+  ],
+  "answer": "True. 476 + 259 = 735."
  }
 }

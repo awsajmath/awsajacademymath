@@ -4,28 +4,16 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
-  "base10_rods",
   "straws",
   "paper_to_fold",
+  "ruler",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Paper strips, a bar model card, colored pencils to match sides, base ten rods.",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
@@ -59,6 +47,21 @@
    ]
   },
   {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Measure the gap with a ruler.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
    "id": "counters",
    "item": "Two-color counters",
    "amount": "20 counters per student (220 for the class with the teacher set)",
@@ -74,6 +77,52 @@
     "Warm-up 4",
     "Check 5",
     "Check 6"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 532: 5 flats, 3 rods and 2 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 532: 5 flats, 3 rods and 2 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 3"
    ]
   },
   {

@@ -6,12 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "base10_flats",
   "base10_rods",
   "base10_units",
-  "pv_chart",
-  "digit_cards",
   "cubes",
+  "digit_cards",
+  "base10_flats",
+  "pv_chart",
   "coins_notes"
  ],
  "materials": [
@@ -25,9 +25,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Keep a Th | H | T | O chart, base-10 and place value counters on the tables.",
+   "example": "Build 3,235 with place value counters: 3 thousands, 2 hundreds, 3 tens, 5 ones.",
    "sources": [
-    "Support line (Student sheet note)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "... 3 more"
    ]
   },
   {
@@ -49,69 +57,61 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 4 more"
+    "You Do (slide 15)",
+    "... 7 more"
    ]
   },
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "10 flats per student (110 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stack 10 hundred flats.",
+   "example": "Use a 10 counter for each rod and a 1 counter for each small cube.",
    "sources": [
-    "Check 5",
-    "I Do (slide 8)"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build 3,235 with base 10: 3 cubes, 2 flats, 3 rods, 5 ones.",
-   "sources": [
-    "I Do (slide 8)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 3,235 with base 10: 3 cubes, 2 flats, 3 rods, 5 ones.",
+   "example": "Use a 1,000 counter for each big cube and a 100 counter for each flat.",
    "sources": [
-    "I Do (slide 8)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★"
    ]
   },
   {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Keep a Th | H | T | O chart, base-10 and place value counters on the tables.",
+   "example": "Stop when they make a thousand cube.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Check 5",
+    "You Do (slide 16)",
+    "2 · ★★"
    ]
   },
   {
@@ -130,31 +130,47 @@
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "They make 1 thousand cube.",
+   "example": "Stack hundred flats one at a time.",
    "sources": [
     "Check 5"
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out 2 QR 1 notes.",
+   "example": "Copy the counters from the slide onto an H T O mat.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 bill for 100 dh in play coins.",
    "sources": [
     "Warm-up 4"
    ]

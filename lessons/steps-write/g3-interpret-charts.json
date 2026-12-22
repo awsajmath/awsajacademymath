@@ -369,5 +369,20 @@
    "There are 24 children."
   ],
   "answer": "8 + 6 + 10 = 24 children."
+ },
+ "warm-1": {
+  "goal": "We find: 3:00 p.m. in 24-hour time.",
+  "steps": [
+   "p.m. is after 12 noon.",
+   "Count on 3 hours from 12: 13, 14, 15.",
+   "So 3:00 p.m. is 15:00."
+  ],
+  "why": "3 hours after 12 is 15.",
+  "say": [
+   "p.m. is after 12 noon.",
+   "12 + 3 = 15.",
+   "It is 15:00."
+  ],
+  "answer": "3:00 p.m. is 15:00."
  }
 }

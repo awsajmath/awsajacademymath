@@ -213,5 +213,21 @@
    "It is obtuse."
   ],
   "answer": "The angle is obtuse."
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "An acute angle opens less than a right angle. True.",
+   "Longer lines do not change the opening. False.",
+   "An obtuse angle opens more than a right angle. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The size of an angle is how far it opens, not how long the lines are.",
+  "say": [
+   "Acute is smaller.",
+   "Obtuse is greater.",
+   "Line length does not matter."
+  ],
+  "answer": "True. False, because the turn is the same. True."
  }
 }

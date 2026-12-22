@@ -8,8 +8,11 @@
   "word_cards",
   "paper_to_fold",
   "clock",
+  "grid_paper",
   "angle_tools",
-  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "plates"
  ],
  "materials": [
@@ -63,11 +66,12 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "1 · ★",
     "2 · ★",
-    "You Do (slide 21)"
+    "... 1 more"
    ]
   },
   {
@@ -86,6 +90,21 @@
    ]
   },
   {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take a square paper corner.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
    "id": "angle_tools",
    "item": "Right-angle checker or protractor",
    "amount": "1 tool per student (11 for the class with the teacher set)",
@@ -95,30 +114,60 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a paper corner in each corner of a rectangle (a book).",
+   "example": "Put a paper corner in each corner of the book.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "1 · ★",
-    "... 3 more"
+    "... 5 more"
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 72 counters into 3 cups, one at a time.",
+   "example": "Build 72 with base 10: 7 rods and 2 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break the last rod into 10 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share the 12 cubes: 4 each. One cup has 24.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3"
@@ -134,7 +183,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Share 72 counters into 3 cups, one at a time.",
+   "example": "Share the rods into 3 cups: 2 each.",
    "sources": [
     "Warm-up 3"
    ]

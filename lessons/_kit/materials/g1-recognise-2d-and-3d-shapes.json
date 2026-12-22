@@ -4,6 +4,7 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "base10_flats",
   "cubes",
   "straws",
   "plates",
@@ -18,6 +19,21 @@
  ],
  "materials": [
   {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Feel which one is flat (2D) and which one is solid (3D).",
+   "sources": [
+    "Exit 1"
+   ]
+  },
+  {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
    "amount": "10 cubes per student (110 for the class with the teacher set)",
@@ -31,8 +47,8 @@
    "sources": [
     "Check 6",
     "I Do (slide 8)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "2 · ★★",
     "Exit 1",
     "You Do (slide 18)"
    ]
@@ -40,14 +56,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Lay a straw on each side. Count.",
+   "example": "Keep the shapes with 3 straws.",
    "sources": [
     "Check 7",
     "I Do (slide 9)",
@@ -79,14 +95,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 3 card squares and a cube.",
+   "example": "Give card shapes: square, triangle, circle.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "1 · ★",
-    "2 · ★★",
+    "Exit 1",
     "Exit 2",
     "You Do (slide 17)",
     "... 3 more"
@@ -122,12 +138,12 @@
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
+    "2 · ★★",
     "3 · ★★★",
     "Exit 1",
-    "Exit 2",
-    "You Do (slide 17)",
-    "... 3 more"
+    "... 5 more"
    ]
   },
   {
@@ -189,6 +205,7 @@
    "used_in": "warm-up or check only",
    "example": "Build 46 with rods and cubes.",
    "sources": [
+    "Warm-up 2",
     "Warm-up 3",
     "Warm-up 4"
    ]

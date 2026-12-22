@@ -334,5 +334,21 @@
    "8 is greater."
   ],
   "answer": "8 is greater than 5. Circle 8."
+ },
+ "pre-2": {
+  "goal": "We find: the word for height.",
+  "steps": [
+   "Height is how high something stands.",
+   "Long is for a thing that lies flat.",
+   "A giraffe stands up. It is tall.",
+   "So the word for height is tall. Circle tall."
+  ],
+  "why": "Tall tells how high something is.",
+  "say": [
+   "Height is how high.",
+   "A giraffe is tall.",
+   "A road is long."
+  ],
+  "answer": "Tall is the word for height."
  }
 }

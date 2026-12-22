@@ -16,14 +16,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make 2 square corners at the bottom. Join the top with 2 slanted straws.",
+   "example": "Lay straws along grid lines to make 2 square corners.",
    "sources": [
     "You Do (slide 17)",
     "4 · ★★★"
@@ -39,7 +39,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper circle in half, then in half again: a right-angle checker.",
+   "example": "Fold a paper circle in half twice to make a right-angle checker.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 10)",
@@ -62,7 +62,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper circle in half, then in half again: a right-angle checker.",
+   "example": "Fold a paper circle in half twice to make a right-angle checker.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 10)",
@@ -72,7 +72,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "1 · ★",
-    "... 5 more"
+    "... 7 more"
    ]
   },
   {
@@ -97,14 +97,14 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 54: 5 rods, 4 cubes.",
+   "example": "Build 36 and 42 with rods and cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
@@ -113,14 +113,14 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 54: 5 rods, 4 cubes.",
+   "example": "Build 36 and 42 with rods and cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
@@ -136,7 +136,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 6 towers of 5 cubes.",
+   "example": "Make 6 groups of 5 cubes.",
    "sources": [
     "Warm-up 1"
    ]

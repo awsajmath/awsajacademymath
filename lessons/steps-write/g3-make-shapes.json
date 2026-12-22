@@ -201,5 +201,19 @@
    "Add the parts: 68."
   ],
   "answer": "34 × 2 = 68."
+ },
+ "pre-0": {
+  "goal": "We find: 4 + 4 + 4 = ?",
+  "steps": [
+   "There are 3 groups of 4.",
+   "Count in 4s: 4, 8, 12.",
+   "So 4 + 4 + 4 = 12."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12."
+  ],
+  "answer": "4 + 4 + 4 = 12."
  }
 }

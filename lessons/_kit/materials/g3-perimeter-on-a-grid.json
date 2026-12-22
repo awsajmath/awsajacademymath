@@ -9,12 +9,14 @@
   "cubes",
   "straws",
   "number_line",
+  "ruler",
   "tiles",
   "grid_paper",
-  "pv_counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "paper_to_fold",
   "coins_notes",
-  "ruler",
   "string"
  ],
  "materials": [
@@ -34,6 +36,7 @@
     "I Do (slide 10)",
     "We Do (slide 13)",
     "You Do (slide 21)",
+    "You Do (slide 22)",
     "You Do (slide 24)"
    ]
   },
@@ -47,27 +50,28 @@
    "type": "real",
    "print_instead": "cube nets or 1 cm squares",
    "used_in": "lesson",
-   "example": "Put a 1 cm cube on each edge of the outline.",
+   "example": "Line up 1 cm cubes along the strip, one for each square.",
    "sources": [
+    "Check 5",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
-    "You Do (slide 22)"
+    "You Do (slide 19)"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up 5 cubes of 1 cm along the strip.",
+   "example": "Count the cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -76,7 +80,7 @@
     "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
-    "You Do (slide 22)"
+    "You Do (slide 19)"
    ]
   },
   {
@@ -95,8 +99,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "2 · ★★",
-    "3 · ★★★",
-    "You Do (slide 19)"
+    "3 · ★★★"
    ]
   },
   {
@@ -112,6 +115,22 @@
    "example": "1 cm grid paper, colored pencils for tally marks, string to lay around a shape, a number line for adding.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Check with a ruler from 0.",
+   "sources": [
+    "Check 5",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -134,7 +153,7 @@
     "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
-    "... 4 more"
+    "... 5 more"
    ]
   },
   {
@@ -153,16 +172,46 @@
    ]
   },
   {
-   "id": "pv_counters",
-   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 356 and 128 with place value counters.",
+   "example": "Count: 4 flats, 8 rods, 4 cubes: 484.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count: 4 flats, 8 rods, 4 cubes: 484.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put the cubes together: 14. Exchange 10 cubes for 1 rod.",
    "sources": [
     "Warm-up 4"
    ]
@@ -192,24 +241,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange 1 note for two 50 dh coins. Take away 1 coin: 350 dh.",
+   "example": "Exchange 1 bill for two 50 dh coins.",
    "sources": [
     "Warm-up 2"
-   ]
-  },
-  {
-   "id": "ruler",
-   "item": "Ruler (cm)",
-   "amount": "1 ruler per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Check with a ruler from 0: 5 cm.",
-   "sources": [
-    "Check 5"
    ]
   },
   {

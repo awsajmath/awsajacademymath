@@ -292,5 +292,19 @@
   ],
   "answer": "The pencil is 3 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many fourths are in 1 whole.",
+  "steps": [
+   "Cut 1 whole into equal fourths.",
+   "Count the parts: 1, 2, 3, 4.",
+   "So 4 fourths make 1 whole."
+  ],
+  "why": "A fourth is 1 of 4 equal parts.",
+  "say": [
+   "Count the fourths.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "There are 4 fourths in 1 whole."
  }
 }

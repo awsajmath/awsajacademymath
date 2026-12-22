@@ -46,7 +46,9 @@
     "You Do (slide 20)",
     "5 · ★★",
     "6 · ★★",
-    "Support line (Student sheet note)"
+    "You Do (slide 28)",
+    "You Do (slide 29)",
+    "... 1 more"
    ]
   },
   {
@@ -133,6 +135,11 @@
    "item": "Student sheet",
    "file": "lessons/g5-compare-and-order-numerator/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-compare-and-order-numerator/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -154,5 +161,5 @@
   }
  ],
  "support_line": "Fraction strips, the Compare fraction lines tool, multiplication chart.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

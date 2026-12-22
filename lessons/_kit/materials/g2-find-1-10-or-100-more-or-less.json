@@ -25,8 +25,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Place value counters on a hundreds / tens / ones chart; base-10 blocks.",
+   "example": "Add one 10 counter: 255.",
    "sources": [
+    "We Do (slide 11)",
     "Support line (Student sheet note)"
    ]
   },
@@ -40,7 +41,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add one 10 counter: 255.",
+   "example": "Put 8 counters in a ten frame and 6 in another.",
    "sources": [
     "Warm-up 1",
     "We Do (slide 11)"
@@ -66,7 +67,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "We Do (slide 15)",
-    "... 12 more"
+    "... 13 more"
    ]
   },
   {
@@ -79,7 +80,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 699: 6 flats, 9 rods, 9 cubes.",
+   "example": "Exchange 1 flat for 10 rods.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -89,7 +90,7 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
-    "... 14 more"
+    "... 16 more"
    ]
   },
   {
@@ -102,7 +103,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 49: 4 rods, 9 cubes.",
+   "example": "Exchange 10 cubes for 1 rod.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -112,7 +113,7 @@
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 15 more"
    ]
   },
   {
@@ -163,7 +164,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay the 3 coin circles.",
+   "example": "Put out 3 play coins: 25 dh, 25 dh and 10 dh.",
    "sources": [
     "Warm-up 3"
    ]

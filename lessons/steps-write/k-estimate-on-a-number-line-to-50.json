@@ -340,5 +340,19 @@
    "There are 8 stars."
   ],
   "answer": "There are 8 stars."
+ },
+ "warm-3": {
+  "goal": "We find: 1 more than 19.",
+  "steps": [
+   "Start at 19.",
+   "Count on 1: 19, 20.",
+   "So 1 more than 19 is 20."
+  ],
+  "why": "20 comes just after 19.",
+  "say": [
+   "1 more: 19 + 1.",
+   "1 more than 19 is 20."
+  ],
+  "answer": "1 more than 19 is 20."
  }
 }

@@ -249,5 +249,38 @@
    "Draw 10 minutes to 8."
   ],
   "answer": "The long hand points to 10. The short hand is nearly at 8."
+ },
+ "warm-0": {
+  "goal": "We find: 5, 10, 15, ?, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "20 and 5 more is 25.",
+   "So the missing numbers are 20 and 25."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 20 and 25."
+ },
+ "pre-0": {
+  "goal": "We find: 30, 35, 40, ?, ?, ?",
+  "steps": [
+   "30 to 35 is 5 more.",
+   "Every number goes up 5.",
+   "40 and 5 more is 45.",
+   "45 and 5 more is 50.",
+   "50 and 5 more is 55.",
+   "So the missing numbers are 45, 50 and 55."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "30, 35, 40, 45, 50, 55."
+  ],
+  "answer": "The missing numbers are 45, 50 and 55."
  }
 }

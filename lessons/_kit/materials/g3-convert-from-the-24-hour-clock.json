@@ -4,13 +4,37 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
-  "clock",
   "counters",
+  "clock",
   "base10_flats",
+  "cubes",
   "number_line",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 12 on your printed day line.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "... 16 more"
+   ]
+  },
   {
    "id": "clock",
    "item": "Geared or paper clock",
@@ -29,25 +53,9 @@
     "We Do (slide 11)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 11 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "15 counters per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Or take 12 counters from 18.",
-   "sources": [
-    "Warm-up 1",
-    "Check 6"
+    "You Do (slide 19)",
+    "... 8 more"
    ]
   },
   {
@@ -66,6 +74,21 @@
    ]
   },
   {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover each row with a cube stick of 4 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
    "id": "number_line",
    "item": "Number line",
    "amount": "1 line per student (11 for the class with the teacher set)",
@@ -75,7 +98,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count back 12 on a number line from 18.",
+   "example": "Put a counter on 18 on your printed number line.",
    "sources": [
     "Check 6",
     "Support line (Student sheet note)"
@@ -84,14 +107,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add a QR 1 note to make QR 5.",
+   "example": "Add coins to make QR 4: 50 dh and 10 dh.",
    "sources": [
     "Warm-up 3"
    ]

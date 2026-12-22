@@ -25,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a cube tower for 30, or put 30 counters on ten frames.",
+   "example": "Put 30 counters on 3 ten frames.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -48,30 +48,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a tower of 20 cubes in 2s.",
+   "example": "Build a tower of 20 cubes.",
    "sources": [
     "Check 6",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "... 12 more"
+    "1 · ★",
+    "... 5 more"
    ]
   },
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "amount": "3 frames per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 red counters and 5 yellow counters on a ten frame.",
+   "example": "Put 30 counters on 3 ten frames.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -109,7 +109,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a 0 to 20 number track. Hop a counter 2 boxes at a time from 0.",
+   "example": "Put a counter on 0 on a printed number track, 0 to 20.",
    "sources": [
     "You Do (slide 22)"
    ]
@@ -156,7 +156,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 13: 1 ten rod and 3 cubes. Build 31: 3 ten rods and 1 cube.",
+   "example": "Build 31: 3 rods and 1 cube.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
@@ -172,7 +172,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 13: 1 ten rod and 3 cubes. Build 31: 3 ten rods and 1 cube.",
+   "example": "Build 13: 1 rod and 3 cubes.",
    "sources": [
     "Warm-up 3"
    ]

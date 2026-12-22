@@ -234,5 +234,52 @@
    "62 + 29 = 91."
   ],
   "answer": "62 + 29 = 91."
+ },
+ "pre-0": {
+  "goal": "We find: 3, 6, 9, ?, 15",
+  "steps": [
+   "3 to 6 is 3 more.",
+   "Every number goes up 3.",
+   "9 and 3 more is 12.",
+   "So the missing number is 12."
+  ],
+  "why": "We count on in 3s. Every jump is the same size.",
+  "say": [
+   "Count on in 3s.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "The missing number is 12."
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21.",
+   "9, 15 and 18 are in the count.",
+   "14 and 20 are not in the count.",
+   "So circle 9, 15 and 18."
+  ],
+  "why": "9, 15 and 18 make groups of 3 with none left over.",
+  "say": [
+   "Count in 3s.",
+   "3, 6, 9, 12, 15, 18.",
+   "9, 15 and 18."
+  ],
+  "answer": "9, 15 and 18 are multiples of 3."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 16 a multiple of 3?",
+  "steps": [
+   "Count in 3s: 12, 15, 18. 16 is not there.",
+   "16 is 5 groups of 3 and 1 left over.",
+   "The last digit does not tell us about 3s.",
+   "So circle No. 16 is not a multiple of 3."
+  ],
+  "why": "16 makes 5 groups of 3 and 1 left over.",
+  "say": [
+   "Count in 3s: 12, 15, 18.",
+   "16 is not there.",
+   "1 is left over."
+  ],
+  "answer": "No. 16 is 5 groups of 3 and 1 left over."
  }
 }

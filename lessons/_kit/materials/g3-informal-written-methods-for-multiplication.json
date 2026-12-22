@@ -4,26 +4,47 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
+  "number_line",
   "mult_chart",
   "part_whole_mat",
+  "plates",
   "coins_notes",
   "clock"
  ],
  "materials": [
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 56 and 37 with rods and cubes.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 130.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "20 rods per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3 rods and a stick of 5 cubes in each of 6 cups.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -33,53 +54,73 @@
     "We Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 14 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
+   "amount": "30 units per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 56 and 37 with rods and cubes.",
+   "example": "Put 3 rods and a stick of 5 cubes in each of 6 cups.",
    "sources": [
     "Warm-up 1",
     "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "... 9 more"
+    "... 14 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put the cubes on the other side: 4.",
+   "example": "Jump 4 × 7 more for the 4 cubes.",
    "sources": [
+    "Warm-up 1",
     "Check 5",
     "I Do (slide 8)",
     "We Do (slide 10)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
+    "You Do (slide 16)",
     "1 · ★",
-    "Exit 1",
-    "Exit 2",
-    "... 6 more"
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 0 on your desk number line, 0 to 130.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "You Do (slide 19)"
    ]
   },
   {
@@ -113,6 +154,22 @@
    ]
   },
   {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "6 plates per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 3 rods and a stick of 5 cubes in each of 6 cups.",
+   "sources": [
+    "You Do (slide 16)",
+    "3 · ★★★"
+   ]
+  },
+  {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
    "amount": "10 coins and notes per student (110 for the class with the teacher set)",
@@ -122,7 +179,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put down 50 dh, 25 dh and 10 dh coins.",
+   "example": "Put down play coins: 50 dh, 25 dh and 10 dh.",
    "sources": [
     "Warm-up 4"
    ]

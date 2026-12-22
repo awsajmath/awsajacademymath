@@ -4,37 +4,16 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
   "number_line",
   "coins_notes",
-  "string",
+  "counters",
   "ten_frames",
-  "bead_string",
   "plates"
  ],
  "materials": [
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Share 18 counters onto 2 plates, one at a time.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "Warm-up 4",
-    "Check 5",
-    "We Do (slide 11)"
-   ]
-  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -51,11 +30,11 @@
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 10 more"
+    "... 14 more"
    ]
   },
   {
@@ -74,24 +53,24 @@
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "... 4 more"
+    "... 14 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "8 cubes.",
+   "example": "Build 2 cube towers of different heights.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -126,26 +105,27 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build Filip's 56 dh with 10 dh and 1 dh coins.",
+   "example": "Show 92 dh with nine 10 dh coins and two 1 dh coins.",
    "sources": [
-    "We Do (slide 10)",
     "You Do (slide 21)"
    ]
   },
   {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay a 45 cm string for Car A.",
+   "used_in": "warm-up or check only",
+   "example": "Share 18 counters onto 2 plates, one at a time.",
    "sources": [
-    "You Do (slide 16)",
-    "3 · ★★"
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 5"
    ]
   },
   {
@@ -161,21 +141,6 @@
    "example": "Put 7 and 8 counters on 2 ten frames.",
    "sources": [
     "Warm-up 1"
-   ]
-  },
-  {
-   "id": "bead_string",
-   "item": "Bead string or rekenrek",
-   "amount": "1 string per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
-   "print_instead": "bead strip card with a paper clip marker",
-   "used_in": "warm-up or check only",
-   "example": "Put 52 on a bead string or with rods and cubes.",
-   "sources": [
-    "Check 7"
    ]
   },
   {

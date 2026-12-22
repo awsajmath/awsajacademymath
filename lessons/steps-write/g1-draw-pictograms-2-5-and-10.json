@@ -169,5 +169,68 @@
    "4 circles show 8."
   ],
   "answer": "4 circles."
+ },
+ "warm-2": {
+  "goal": "We find: 1 hour after 2 o’clock.",
+  "steps": [
+   "Start at 2 o’clock.",
+   "Move the hour hand on 1 hour.",
+   "The minutes stay the same.",
+   "So 1 hour after 2 o’clock is 3 o’clock."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 3 o’clock."
+  ],
+  "answer": "1 hour after 2 o’clock is 3 o’clock."
+ },
+ "wedo-3": {
+  "goal": "We decide: which key is better for 20, 35 and 40 votes.",
+  "steps": [
+   "1 circle = 1 vote: 40 votes need 40 circles.",
+   "1 circle = 5 votes: 40 votes need 8 circles.",
+   "20 and 35 work in 5s, too: 4 circles and 7 circles.",
+   "So circle 1 circle = 5 votes."
+  ],
+  "why": "8 circles are quicker to draw and count than 40.",
+  "say": [
+   "40 circles is too many.",
+   "8 circles is quicker.",
+   "1 circle = 5 votes."
+  ],
+  "answer": "1 circle = 5 votes is better. There are fewer circles to draw."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 1 circle = 1 vote a good key for 40 votes?",
+  "steps": [
+   "1 circle = 1 vote needs 40 circles. That is too many.",
+   "Count in 10s to 40: 10, 20, 30, 40.",
+   "1 circle = 10 votes needs only 4 circles.",
+   "So circle No. A better key is 1 circle = 10 votes."
+  ],
+  "why": "4 circles are quicker to draw and count than 40.",
+  "say": [
+   "40 circles is too many.",
+   "Count in 10s to 40.",
+   "4 circles is quicker."
+  ],
+  "answer": "No. 40 circles is too many. 1 circle = 10 votes needs 4 circles."
+ },
+ "youdo-7": {
+  "goal": "We find: how to show 35 when 1 circle = 10.",
+  "steps": [
+   "Count in 10s: 10, 20, 30. That is 3 circles.",
+   "30 to 35 is 5 more.",
+   "5 is half of 10. That is half a circle.",
+   "So circle 3 and a half circles."
+  ],
+  "why": "3 circles show 30, and half a circle shows 5.",
+  "say": [
+   "3 circles is 30.",
+   "5 is half of 10.",
+   "3 and a half circles."
+  ],
+  "answer": "3 and a half circles show 35."
  }
 }

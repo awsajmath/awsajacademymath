@@ -27,6 +27,7 @@
    "example": "Put 6 red counters on a ten frame.",
    "sources": [
     "Warm-up 1",
+    "I Do (slide 9)",
     "You Do (slide 15)",
     "2 · ★★",
     "You Do (slide 20)",
@@ -48,7 +49,9 @@
     "Warm-up 3",
     "Check 5",
     "Check 7",
-    "You Do (slide 21)",
+    "We Do (slide 12)",
+    "Exit 1",
+    "You Do (slide 19)",
     "You Do (slide 23)"
    ]
   },
@@ -66,8 +69,9 @@
    "sources": [
     "Warm-up 3",
     "Check 7",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "We Do (slide 12)",
+    "Exit 1",
+    "You Do (slide 19)"
    ]
   },
   {
@@ -80,15 +84,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make towers of 5 cubes and towers of 10 cubes.",
+   "example": "Make 3 towers of 10 cubes.",
    "sources": [
     "Warm-up 4",
     "Check 6",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "Exit 2",
+    "Exit 1",
     "You Do (slide 19)"
    ]
   },
@@ -102,8 +105,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Find 35, 80 and 65 on a 100 square with the 5s shaded and the 10s ringed.",
+   "example": "Count in 5s to 30 on a hundred square. Put a red counter on each number.",
    "sources": [
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 15)",
     "2 · ★★",
@@ -131,21 +135,24 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 4 coins of 10 dh.",
+   "example": "Count 10 coins of 5 dh in 5s.",
    "sources": [
     "Warm-up 2",
     "You Do (slide 14)",
     "You Do (slide 16)",
     "1 · ★",
     "3 · ★★★",
-    "Support line (Student sheet note)"
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {

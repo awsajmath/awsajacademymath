@@ -5,12 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "cubes",
-  "straws",
   "plates",
   "word_cards",
   "paper_to_fold",
+  "geoboard",
   "bags_boxes",
   "counters",
+  "straws",
   "ten_frames"
  ],
  "materials": [
@@ -32,22 +33,6 @@
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Lay out bundles of 10 straws one at a time: 10, 20, 30.",
-   "sources": [
-    "Warm-up 4",
-    "You Do (slide 22)"
-   ]
-  },
-  {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
    "amount": "4 plates per student (44 for the class with the teacher set)",
@@ -60,12 +45,7 @@
    "example": "Sort them into 4 hoops: triangles, squares, rectangles, circles.",
    "sources": [
     "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 16)",
-    "3 · ★",
-    "You Do (slide 20)",
-    "You Do (slide 21)",
-    "You Do (slide 24)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -96,9 +76,31 @@
    "example": "Hold a real cube and a paper square.",
    "sources": [
     "Check 5",
-    "Check 7",
     "You Do (slide 14)",
     "1 · ★"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Make a triangle with a band on a geoboard.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 7 more"
    ]
   },
   {
@@ -130,6 +132,21 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay out bundles of 10 straws one at a time: 10, 20, 30.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {

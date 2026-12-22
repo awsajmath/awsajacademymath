@@ -31,14 +31,14 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "4 pieces per student (44 for the class with the teacher set)",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give 4 paper squares the same size as the picture.",
+   "example": "Fold 2 paper squares into 4.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -61,8 +61,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Open it. Put 1 counter on each part.",
+   "example": "Put 4 rows of 5 counters.",
    "sources": [
+    "Warm-up 3",
     "Check 6",
     "Support line (Student sheet note)"
    ]

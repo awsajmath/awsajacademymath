@@ -10,7 +10,6 @@
   "bead_string",
   "number_line",
   "number_track",
-  "paper_to_fold",
   "digit_cards"
  ],
  "materials": [
@@ -24,17 +23,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 7 counters on a ten frame.",
+   "example": "Put 8 counters in a line. They are the balls.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
     "Warm-up 3",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "... 5 more"
+    "... 11 more"
    ]
   },
   {
@@ -47,13 +46,15 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a stick of 6 cubes. Put 3 loose cubes beside it.",
+   "example": "Build a tower of 2 cubes and a tower of 7 cubes.",
    "sources": [
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 13)",
     "You Do (slide 20)",
     "You Do (slide 22)",
-    "You Do (slide 25)"
+    "You Do (slide 25)",
+    "You Do (slide 27)"
    ]
   },
   {
@@ -102,10 +103,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand on 6 on a floor number line.",
+   "example": "Put a counter on 6 on your desk number line.",
    "sources": [
     "We Do (slide 11)",
     "We Do (slide 14)",
+    "Exit 1",
     "You Do (slide 26)",
     "Support line (Student sheet note)"
    ]
@@ -120,31 +122,15 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand on a floor number track at 6.",
+   "example": "Put a counter on 6 on your desk number track.",
    "sources": [
     "Check 6",
     "We Do (slide 12)",
     "You Do (slide 16)",
     "2 · ★★",
-    "Exit 1",
     "You Do (slide 19)",
     "You Do (slide 23)",
     "You Do (slide 24)"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a finger for each number: 7, 8, 9.",
-   "sources": [
-    "You Do (slide 21)"
    ]
   },
   {

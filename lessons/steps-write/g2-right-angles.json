@@ -245,5 +245,21 @@
    "36 + 42 = 78."
   ],
   "answer": "36 + 42 = 78."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "A quarter turn makes a right angle. Sentence 1 is true.",
+   "A half turn is 2 quarter turns. That is 2 right angles. Sentence 2 is true.",
+   "Turning does not change the size of an angle. Sentence 3 is false.",
+   "So circle True, True, False."
+  ],
+  "why": "A right angle is a quarter turn, and it stays a right angle when we turn it.",
+  "say": [
+   "A quarter turn is a right angle.",
+   "A half turn is 2 right angles.",
+   "Turned? Still a right angle."
+  ],
+  "answer": "True, True, False. A turned right angle is still a right angle."
  }
 }

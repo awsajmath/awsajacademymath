@@ -284,5 +284,71 @@
    "1 < 2 and 9 > 4."
   ],
   "answer": "1 < 2 and 9 > 4."
+ },
+ "exit-1": {
+  "goal": "We find: the numbers less than 8. 9, 7, 8, 2",
+  "steps": [
+   "8 is greater than my number. My number is less than 8.",
+   "9 is more than 8. No.",
+   "7 is less than 8. Yes.",
+   "8 is the same as 8. No.",
+   "2 is less than 8. Yes.",
+   "So circle 7 and 2."
+  ],
+  "why": "7 and 2 come before 8 when we count.",
+  "say": [
+   "My number is less than 8.",
+   "7 is less than 8.",
+   "2 is less than 8."
+  ],
+  "answer": "My number could be 7 or 2."
+ },
+ "pre-2": {
+  "goal": "We find: the sign for less than.",
+  "steps": [
+   "3 is less than 7.",
+   "The small point goes next to 3.",
+   "The open side goes next to 7.",
+   "So we write 3 < 7. Circle <."
+  ],
+  "why": "In 3 < 7 the small point is next to the smaller number.",
+  "say": [
+   "3 is less than 7.",
+   "The small point is by 3.",
+   "< is less than."
+  ],
+  "answer": "The sign for less than is <."
+ },
+ "youdo-7": {
+  "goal": "We find: 7 is equal to or greater than seven?",
+  "steps": [
+   "Read the word seven. It says 7.",
+   "7 and 7 are the same.",
+   "The same means equal to.",
+   "So 7 is equal to seven. Circle equal to."
+  ],
+  "why": "Seven is the word for 7.",
+  "say": [
+   "Seven is the word for 7.",
+   "They are the same.",
+   "7 is equal to seven."
+  ],
+  "answer": "7 is equal to seven."
+ },
+ "youdo-9": {
+  "goal": "We find: numbers that make it true. ? < 2 and 9 = ?",
+  "steps": [
+   "Read: my number is less than 2.",
+   "The numbers before 2 are 0 and 1.",
+   "Read: 9 is equal to my number.",
+   "So write 0 or 1. Then write 9."
+  ],
+  "why": "0 and 1 are less than 2. = means the same, and 9 is the same as 9.",
+  "say": [
+   "1 is less than 2.",
+   "0 is less than 2.",
+   "9 is equal to 9."
+  ],
+  "answer": "0 < 2 or 1 < 2. 9 = 9."
  }
 }

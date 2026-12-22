@@ -4,7 +4,7 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "word_cards",
+  "paper_to_fold",
   "clock",
   "timer",
   "counters",
@@ -15,19 +15,18 @@
  ],
  "materials": [
   {
-   "id": "word_cards",
-   "item": "Word or picture cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out 7 day cards: a week.",
+   "example": "Take 3 paper strips, 1 for each minute.",
    "sources": [
-    "You Do (slide 15)",
-    "1 · ★"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -50,7 +49,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 12 more"
+    "... 13 more"
    ]
   },
   {
@@ -63,11 +62,10 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Start a timer.",
+   "example": "Start a timer for 1 minute.",
    "sources": [
     "Check 7",
-    "I Do (slide 10)",
-    "You Do (slide 22)"
+    "I Do (slide 10)"
    ]
   },
   {

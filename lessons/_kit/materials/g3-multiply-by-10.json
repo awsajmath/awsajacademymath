@@ -12,6 +12,7 @@
   "mult_chart",
   "pv_chart",
   "straws",
+  "paper_to_fold",
   "clock"
  ],
  "materials": [
@@ -29,7 +30,9 @@
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 12)",
+    "We Do (slide 14)",
     "Exit 1",
+    "You Do (slide 22)",
     "You Do (slide 23)"
    ]
   },
@@ -43,57 +46,55 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 6 rows of 8 counters.",
+   "example": "Move each counter 1 column right.",
    "sources": [
-    "Warm-up 1",
-    "We Do (slide 14)",
-    "You Do (slide 21)"
+    "You Do (slide 23)"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "amount": "1 flat per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange 20 rods for 2 hundred flats: 280.",
+   "example": "Build 142 with base 10: 1 flat, 4 rods, 2 cubes.",
    "sources": [
     "Check 7",
     "I Do (slide 10)",
-    "We Do (slide 13)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "2 · ★★",
+    "3 · ★★★",
     "Exit 2",
-    "You Do (slide 20)",
-    "You Do (slide 22)",
+    "You Do (slide 21)",
     "... 1 more"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "20 rods per student (220 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange 20 rods for 2 hundred flats: 280.",
+   "example": "Exchange 10 rods for a hundred flat: 120.",
    "sources": [
     "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 8 more"
+    "You Do (slide 17)",
+    "... 7 more"
    ]
   },
   {
@@ -106,17 +107,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 142 with base 10: 1 flat, 4 rods, 2 cubes.",
+   "example": "Take 5 ten rods.",
    "sources": [
+    "Check 5",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 10)",
-    "We Do (slide 13)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "2 · ★★",
-    "3 · ★★★",
-    "Exit 2",
-    "... 2 more"
+    "... 7 more"
    ]
   },
   {
@@ -159,9 +160,24 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Count bundles of 10 straws: 40, 50. Add 1 more bundle: 60.",
+   "example": "Make 4 bundles of 10 straws: 40.",
    "sources": [
     "Check 6"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover 5 rows with a strip of paper: 40.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {

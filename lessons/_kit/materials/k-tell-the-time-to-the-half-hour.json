@@ -21,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Set a pupil clock to 4 o’clock.",
+   "example": "Set a student clock like the clock on the slide.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -47,7 +47,8 @@
    "example": "Put 6 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 4"
+    "Warm-up 4",
+    "Check 7"
    ]
   },
   {
@@ -91,7 +92,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Walk from 5 to 6 on a floor number line.",
+   "example": "Put a counter on your desk number line where the arrow is.",
    "sources": [
     "Check 7",
     "Support line (Student sheet note)"

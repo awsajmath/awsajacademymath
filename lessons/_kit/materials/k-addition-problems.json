@@ -8,7 +8,6 @@
   "cubes",
   "ten_frames",
   "number_line",
-  "plates",
   "base10_rods",
   "base10_units"
  ],
@@ -23,17 +22,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters for the children on the bus.",
+   "example": "Put 9 counters in a line. They are the balls.",
    "sources": [
     "Warm-up 1",
     "Check 5",
     "Check 6",
+    "Check 7",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "You Do (slide 25)",
-    "... 2 more"
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "... 5 more"
    ]
   },
   {
@@ -56,7 +55,7 @@
     "We Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "... 7 more"
+    "... 9 more"
    ]
   },
   {
@@ -92,27 +91,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand on 7 on a floor number line.",
+   "example": "Put a counter on 7 on your desk number line.",
    "sources": [
     "Check 7",
     "You Do (slide 21)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "lesson",
-   "example": "Put Ann's 2 cats and 2 dogs in one hoop: 4.",
-   "sources": [
-    "You Do (slide 17)",
-    "4 · ★★"
    ]
   },
   {

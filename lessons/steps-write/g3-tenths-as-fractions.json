@@ -306,5 +306,20 @@
    "It is 3:45."
   ],
   "answer": "The time is 3:45 (quarter to 4)."
+ },
+ "warm-0": {
+  "goal": "We find: 36 + 47 = ?",
+  "steps": [
+   "Add the tens: 30 + 40 = 70.",
+   "Add the ones: 6 + 7 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 36 + 47 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "36 + 47 = 83."
+  ],
+  "answer": "36 + 47 = 83."
  }
 }

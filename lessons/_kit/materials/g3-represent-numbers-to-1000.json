@@ -6,32 +6,33 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "pv_chart",
-  "bags_boxes",
   "base10_flats",
   "base10_rods",
+  "base10_units",
+  "cubes",
+  "pv_chart",
+  "bags_boxes",
+  "hundred_chart",
   "clock",
-  "weights"
+  "balance"
  ],
  "materials": [
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 35 with place value counters on an H T O mat.",
+   "example": "Put 3 hundred counters in the hundreds column.",
    "sources": [
-    "Check 7",
     "We Do (slide 14)",
     "Exit 1",
     "You Do (slide 22)",
     "You Do (slide 24)",
-    "You Do (slide 25)",
     "Support line (Student sheet note)"
    ]
   },
@@ -45,9 +46,94 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 406 with counters: 4 hundreds, 0 tens, 6 ones.",
+   "example": "Put the 10 counters in Tens and the 1 counters in Ones.",
    "sources": [
-    "You Do (slide 26)"
+    "Warm-up 2",
+    "Check 7",
+    "Exit 1",
+    "You Do (slide 22)",
+    "You Do (slide 24)",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 4 flats.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 13)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 10 rods on a flat.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3 flats, 6 rods and 4 cubes in their columns.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 21)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a cube for each loose candy.",
+   "sources": [
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "2 · ★",
+    "3 · ★"
    ]
   },
   {
@@ -60,7 +146,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 35 with place value counters on an H T O mat.",
+   "example": "Build 64, 406 and 460 on 3 H T O mats.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
@@ -83,7 +169,7 @@
    "type": "real",
    "print_instead": "sorting mat (2 or 3 squares on a sheet)",
    "used_in": "lesson",
-   "example": "Build 364 with jars of candies or base 10 on an H T O mat.",
+   "example": "Build 364 with base 10 on an H T O mat: a flat for each jar of 100.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 11)",
@@ -97,33 +183,18 @@
    ]
   },
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out 4 flats.",
+   "example": "Put a counter on 35 on a hundred chart.",
    "sources": [
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay 10 rods on a flat.",
-   "sources": [
-    "Check 5"
+    "Warm-up 2"
    ]
   },
   {
@@ -142,16 +213,16 @@
    ]
   },
   {
-   "id": "weights",
-   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "id": "balance",
+   "item": "Balance scale",
    "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
    "per": "group",
    "per_amount": 1,
    "class_total": 4,
    "type": "real",
-   "print_instead": null,
+   "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "warm-up or check only",
-   "example": "Hold a 1 kg bag and an 800 g bag.",
+   "example": "Put 10 masses of 100 g on one pan of a balance. That is 1 kg.",
    "sources": [
     "Warm-up 4"
    ]

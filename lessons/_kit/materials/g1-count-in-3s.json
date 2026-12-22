@@ -34,28 +34,26 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "We Do (slide 15)",
-    "... 14 more"
+    "... 19 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers of 3, 6, 9, 12, 15 cubes.",
+   "example": "Build 5 towers of 3 cubes.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "We Do (slide 11)",
-    "You Do (slide 17)",
-    "2 · ★",
     "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
@@ -73,8 +71,11 @@
    "example": "Put a counter on 0 on a number track.",
    "sources": [
     "I Do (slide 9)",
+    "We Do (slide 13)",
     "You Do (slide 22)",
-    "You Do (slide 23)"
+    "You Do (slide 23)",
+    "You Do (slide 24)",
+    "You Do (slide 31)"
    ]
   },
   {
@@ -90,37 +91,36 @@
    "example": "Put a counter on 36 on a 100 square.",
    "sources": [
     "I Do (slide 10)",
-    "We Do (slide 14)",
     "We Do (slide 15)",
     "Exit 1",
     "Exit 2",
     "You Do (slide 25)",
     "You Do (slide 26)",
     "You Do (slide 28)",
-    "... 3 more"
+    "You Do (slide 29)",
+    "... 1 more"
    ]
   },
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "12 plates per student (132 for the class with the teacher set)",
+   "amount": "6 plates per student (66 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 12,
-   "class_total": 132,
+   "per_amount": 6,
+   "class_total": 66,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make 20 plates of 3 (60).",
+   "example": "Put 3 counters on each of 6 plates.",
    "sources": [
     "Check 7",
     "We Do (slide 12)",
-    "We Do (slide 13)",
     "You Do (slide 16)",
     "You Do (slide 18)",
     "1 · ★",
     "3 · ★",
     "You Do (slide 21)",
-    "... 3 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -133,7 +133,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 12 counters for Khalid's stickers.",
+   "example": "Put out 12 counters for Khalid's stickers.",
    "sources": [
     "You Do (slide 27)"
    ]

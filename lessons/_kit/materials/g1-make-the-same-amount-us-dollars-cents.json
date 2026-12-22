@@ -56,17 +56,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put one QR 50 note on the table.",
+   "example": "Build B with a 50 dh coin and a 10 dh coin.",
    "sources": [
-    "Warm-up 2",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 11 more"
+    "We Do (slide 13)",
+    "1 · ★",
+    "... 10 more"
    ]
   },
   {
@@ -94,7 +94,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Compare the rods first: 5 rods is more.",
+   "example": "Build 54: 5 rods and 4 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -109,7 +109,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45 (4 rods, 5 cubes) and 54 (5 rods, 4 cubes).",
+   "example": "Build 45: 4 rods and 5 cubes.",
    "sources": [
     "Warm-up 4"
    ]

@@ -6,14 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "ten_frames",
-  "pv_chart",
-  "balance",
-  "weights",
   "base10_flats",
   "base10_rods",
   "base10_units",
   "cubes",
+  "ten_frames",
+  "pv_chart",
   "clock"
  ],
  "materials": [
@@ -27,8 +25,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Base 10, place value counters and a place value chart.",
+   "example": "Build 243 and 108 with place value counters.",
    "sources": [
+    "I Do (slide 9)",
     "Support line (Student sheet note)"
    ]
   },
@@ -42,17 +41,94 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 7 counters in one ten frame and 6 in another.",
+   "example": "Exchange 10 one counters for 1 ten counter.",
    "sources": [
     "Warm-up 1",
     "Check 5",
     "I Do (slide 9)",
+    "You Do (slide 15)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 10 rods for 1 flat: 405.",
+   "sources": [
+    "Warm-up 4",
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 10 rods for 1 flat: 405.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 6",
+    "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 526 and 239 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
     "You Do (slide 16)",
-    "... 3 more"
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out 14 cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -84,103 +160,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use counters: 138 and 124 on a place value chart.",
+   "example": "Base 10, place value counters and a place value chart.",
    "sources": [
-    "I Do (slide 8)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "balance",
-   "item": "Balance scale",
-   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 1,
-   "class_total": 4,
-   "type": "real",
-   "print_instead": "picture card of the scale (no real weighing)",
-   "used_in": "lesson",
-   "example": "Put a 526 g bag and a 239 g bag on a scale together.",
-   "sources": [
-    "You Do (slide 19)"
-   ]
-  },
-  {
-   "id": "weights",
-   "item": "Weights or mass objects (1 kg, 100 g ...)",
-   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 1,
-   "class_total": 4,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put a 526 g bag and a 239 g bag on a scale together.",
-   "sources": [
-    "You Do (slide 19)"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 10 rods for 1 flat: 405.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 10 rods for 1 flat: 405.",
-   "sources": [
-    "Warm-up 3",
-    "Warm-up 4",
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 395. Add 1 rod: 10 rods.",
-   "sources": [
-    "Warm-up 4",
-    "Check 6"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "4 cubes are left.",
-   "sources": [
-    "Check 6"
    ]
   },
   {
@@ -193,7 +175,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:00. Move the long hand to 6.",
+   "example": "Set a clock to 3:00.",
    "sources": [
     "Warm-up 2"
    ]

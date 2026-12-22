@@ -304,5 +304,51 @@
    "60 − 5 = 55."
   ],
   "answer": "60 − 5 = 55."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + ? = 60",
+  "steps": [
+   "Jump to the next ten: 45 + 5 = 50.",
+   "Jump to 60: 50 + 10 = 60.",
+   "Add the jumps: 5 + 10 = 15.",
+   "So 45 + 15 = 60."
+  ],
+  "why": "45 and 15 are the 2 parts of 60.",
+  "say": [
+   "The missing number is 15.",
+   "45 + 15 = 60."
+  ],
+  "answer": "45 + 15 = 60."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 45 = ?",
+  "steps": [
+   "Add the tens: 30 + 40 = 70.",
+   "Add the ones: 0 + 5 = 5.",
+   "Put them together: 70 + 5 = 75.",
+   "So 30 + 45 = 75."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "30 + 45 = 75."
+  ],
+  "answer": "30 + 45 = 75."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 20 past 4 written 20:4?",
+  "steps": [
+   "The hour comes first: 4.",
+   "Then the minutes: 20.",
+   "20:4 has the minutes first.",
+   "So circle False. The time is 4:20."
+  ],
+  "why": "A digital clock shows the hour, then the minutes.",
+  "say": [
+   "The hour comes first.",
+   "Then the minutes.",
+   "20 past 4 is 4:20."
+  ],
+  "answer": "False. 20 past 4 is 4:20."
  }
 }

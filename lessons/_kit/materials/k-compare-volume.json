@@ -62,7 +62,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper cup shape in half: the fold is halfway.",
+   "example": "Cut a paper strip as tall as a clear cup.",
    "sources": [
     "I Do (slide 10)",
     "You Do (slide 17)",
@@ -80,8 +80,9 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Pour a little water in a clear cup.",
+   "example": "Point to the water top.",
    "sources": [
+    "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -89,8 +90,7 @@
     "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 9 more"
+    "... 12 more"
    ]
   },
   {
@@ -118,7 +118,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add cubes to the other side until it is level.",
+   "example": "Put 6 cubes on one pan of a balance.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
@@ -150,7 +150,7 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "warm-up or check only",
-   "example": "Put a ball on a balance.",
+   "example": "Put 6 cubes on one pan of a balance.",
    "sources": [
     "Warm-up 3"
    ]

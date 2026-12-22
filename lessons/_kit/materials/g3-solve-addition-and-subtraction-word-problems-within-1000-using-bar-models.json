@@ -5,12 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "base10_flats",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "pv_chart",
-  "paper_to_fold",
   "grid_paper",
-  "stickers",
-  "counters"
+  "counters",
+  "number_line"
  ],
  "materials": [
   {
@@ -29,27 +30,61 @@
     "Check 5",
     "Check 6",
     "We Do (slide 12)",
-    "We Do (slide 14)",
+    "We Do (slide 13)",
     "You Do (slide 16)",
     "2 · ★★",
-    "You Do (slide 20)",
+    "Exit 2",
     "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 1 flat for 10 rods.",
+   "sources": [
+    "Check 7",
+    "We Do (slide 13)",
+    "Exit 2",
+    "You Do (slide 22)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Exit 2",
+    "You Do (slide 23)"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.",
+   "example": "Make Amal's train: 4 cube sticks of 10 and 5 cubes. 1 cube is 10 pages.",
    "sources": [
-    "I Do (slide 10)",
-    "You Do (slide 22)"
+    "I Do (slide 10)"
    ]
   },
   {
@@ -62,25 +97,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 837 with base 10 blocks on a place value mat.",
+   "example": "Build 837 on a place value mat.",
    "sources": [
     "You Do (slide 23)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "2 pieces per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Cut 2 strips of paper: 1 cm for every 10 cm (62 and 39 long, about).",
-   "sources": [
-    "We Do (slide 13)"
    ]
   },
   {
@@ -99,34 +119,34 @@
    ]
   },
   {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "10 stickers per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.",
-   "sources": [
-    "You Do (slide 22)"
-   ]
-  },
-  {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 7 rows of 8 counters.",
+   "example": "Make 2 groups of 4 counters: 8.",
    "sources": [
-    "Warm-up 2",
+    "Warm-up 1",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 74 on your desk number line, 70 to 80.",
+   "sources": [
+    "Warm-up 1"
    ]
   }
  ],

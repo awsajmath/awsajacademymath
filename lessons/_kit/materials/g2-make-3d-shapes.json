@@ -11,7 +11,6 @@
   "base10_rods",
   "base10_units",
   "ten_frames",
-  "dice",
   "coins_notes",
   "stickers"
  ],
@@ -26,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a cube on each dog picture. Count the cubes.",
+   "example": "Put a cube on each dog picture.",
    "sources": [
     "Warm-up 2",
     "Check 6",
@@ -42,14 +41,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Count: 12 straws, 8 balls. Find that kit.",
+   "example": "Compare with 10 straws and 6 balls.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 10)",
@@ -72,8 +71,9 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Build a square-based pyramid with straws and clay balls (or use the 3D tool).",
+   "example": "Hold a solid like the one in box 5.",
    "sources": [
+    "Check 5",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
@@ -81,8 +81,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "1 · ★",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {
@@ -95,7 +94,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 9 and 6 counters in 2 ten frames. Move 1 over: 10 and 5.",
+   "example": "Put 9 counters in one ten frame.",
    "sources": [
     "Warm-up 1"
    ]
@@ -110,7 +109,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 34 and 25. Push the rods together, then the cubes.",
+   "example": "Build 34 with 3 rods and 4 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -118,47 +117,31 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 34 and 25. Push the rods together, then the cubes.",
+   "example": "Build 25 with 2 rods and 5 cubes.",
    "sources": [
-    "Warm-up 4",
-    "Check 5"
+    "Warm-up 4"
    ]
   },
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 9 and 6 counters in 2 ten frames. Move 1 over: 10 and 5.",
+   "example": "Put 9 counters in one ten frame.",
    "sources": [
     "Warm-up 1"
-   ]
-  },
-  {
-   "id": "dice",
-   "item": "Dice",
-   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 2,
-   "class_total": 8,
-   "type": "real",
-   "print_instead": "printed spinner with a pencil and paper clip",
-   "used_in": "warm-up or check only",
-   "example": "Hold a cube (a dice). Feel the flat faces and straight edges.",
-   "sources": [
-    "Check 5"
    ]
   },
   {
@@ -171,7 +154,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out five 10 dh coins. Take 2 away: 30.",
+   "example": "Put out five 10 dh coins.",
    "sources": [
     "Warm-up 3"
    ]
@@ -186,7 +169,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold a cube. Put a sticker on each face as you count: 6.",
+   "example": "Put a sticker on each face as you count.",
    "sources": [
     "Check 6"
    ]

@@ -358,5 +358,35 @@
    "A cube has 6 faces."
   ],
   "answer": "A cube has 6 faces."
+ },
+ "warm-3": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 34.",
+  "steps": [
+   "34 is 3 tens and 4 ones.",
+   "10 more is 1 more ten: 4 tens.",
+   "The ones stay the same: 4.",
+   "So 10 more than 34 is 44."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 more is 1 more ten.",
+   "34, 44."
+  ],
+  "answer": "10 more than 34 is 44."
  }
 }

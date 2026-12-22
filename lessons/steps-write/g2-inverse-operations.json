@@ -30,5 +30,115 @@
    "The number is 407."
   ],
   "answer": "4 hundreds and 7 ones = 407."
+ },
+ "warm-1": {
+  "goal": "We find: 100 − ? = 64",
+  "steps": [
+   "We take away the gap between 64 and 100.",
+   "Jump to the next ten: 64 + 6 = 70.",
+   "Jump to 100: 70 + 30 = 100.",
+   "Add the jumps: 6 + 30 = 36.",
+   "So 100 − 36 = 64."
+  ],
+  "why": "36 is the gap from 64 up to 100.",
+  "say": [
+   "The missing number is 36.",
+   "100 − 36 = 64."
+  ],
+  "answer": "100 − 36 = 64."
+ },
+ "pre-1": {
+  "goal": "We find: 13 − 8 = ?",
+  "steps": [
+   "Take away 3 first: 13 − 3 = 10.",
+   "Then take away 5 more: 10 − 5 = 5.",
+   "So 13 − 8 = 5."
+  ],
+  "why": "8 is 3 and 5.",
+  "say": [
+   "Start at 13.",
+   "13 − 8 = 5."
+  ],
+  "answer": "13 − 8 = 5."
+ },
+ "pre-2": {
+  "goal": "We find: 55 − 10 = ?",
+  "steps": [
+   "Take away the tens: 5 − 1 = 4 tens.",
+   "The ones stay the same: 5.",
+   "So 55 − 10 = 45."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "55 − 10 = 45."
+  ],
+  "answer": "55 − 10 = 45."
+ },
+ "exit-1": {
+  "goal": "We decide: does 22 + 28 make 50?",
+  "steps": [
+   "50 is the whole. 28 and 22 are the parts.",
+   "Add the ones: 2 + 8 = 10.",
+   "Add the tens: 20 + 20 = 40.",
+   "40 + 10 = 50. This is the whole.",
+   "So 22 + 28 = 50: circle Yes."
+  ],
+  "why": "Adding the parts back gives the whole.",
+  "say": [
+   "Addition undoes subtraction.",
+   "22 + 28 = 50.",
+   "Laith is correct."
+  ],
+  "answer": "22 + 28 = 50. Yes, Laith is correct."
+ },
+ "youdo-1": {
+  "goal": "We find: 36 − 10 = ?",
+  "steps": [
+   "26 + 10 = 36.",
+   "Taking away 10 undoes adding 10.",
+   "We go back to the start number.",
+   "So 36 − 10 = 26."
+  ],
+  "why": "Subtraction undoes addition.",
+  "say": [
+   "26 + 10 = 36.",
+   "Undo it: 36 − 10 = 26."
+  ],
+  "answer": "36 − 10 = 26."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 74 − 46 the same as 38?",
+  "steps": [
+   "74 − 40 = 34. Then 34 − 6 = 28.",
+   "28 is not 38. The total 74 is wrong.",
+   "Fix it. Ones: 6 + 8 = 14.",
+   "Tens: 40 + 30 = 70. Then 70 + 14 = 84.",
+   "So 74 − 46 = 28: circle No. The right total is 84."
+  ],
+  "why": "Talal did not count the new ten from 6 + 8 = 14.",
+  "say": [
+   "74 − 46 = 28, not 38.",
+   "Talal is not correct.",
+   "46 + 38 = 84."
+  ],
+  "answer": "74 − 46 = 28, not 38. No. 46 + 38 = 84."
+ },
+ "youdo-6": {
+  "goal": "We find: 90 − 35 − 25 = ?",
+  "steps": [
+   "After the first read: 90 − 35 = 55.",
+   "After the second read: 55 − 25 = 30.",
+   "Check: 35 + 25 = 60, and 60 + 30 = 90.",
+   "So 30 pages are left."
+  ],
+  "why": "The pages read and the pages left make 90.",
+  "say": [
+   "90 − 35 = 55.",
+   "55 − 25 = 30.",
+   "30 + 25 + 35 = 90."
+  ],
+  "answer": "30 pages are left."
  }
 }

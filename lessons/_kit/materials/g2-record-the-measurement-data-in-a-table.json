@@ -4,16 +4,34 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "paper_to_fold",
   "coins_notes",
   "ruler",
-  "string",
   "stickers",
-  "counters",
   "base10_rods",
-  "base10_units"
+  "base10_units",
+  "hundred_chart"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 groups of 5 counters.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "I Do (slide 10)",
+    "We Do (slide 13)"
+   ]
+  },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
@@ -47,6 +65,8 @@
    "example": "Write each length on a sticky note: 6, 4, 6, 5, 6.",
    "sources": [
     "We Do (slide 14)",
+    "You Do (slide 18)",
+    "4 · ★★★",
     "You Do (slide 22)"
    ]
   },
@@ -60,7 +80,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay the crayon on a ruler. One end on 0.",
+   "example": "Lay a crayon on a ruler with one end on 0.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -71,22 +91,6 @@
     "1 · ★",
     "3 · ★★",
     "... 2 more"
-   ]
-  },
-  {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Line up the strips: the ribbon strip is longest.",
-   "sources": [
-    "You Do (slide 16)",
-    "2 · ★"
    ]
   },
   {
@@ -102,22 +106,9 @@
    "example": "Write each length on a sticky note: 6, 4, 6, 5, 6.",
    "sources": [
     "We Do (slide 14)",
+    "You Do (slide 18)",
+    "4 · ★★★",
     "You Do (slide 22)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 7 groups of 5 counters.",
-   "sources": [
-    "Warm-up 3"
    ]
   },
   {
@@ -130,7 +121,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 65. Take away 4 rods.",
+   "example": "Build 65 with 6 rods and 5 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -145,9 +136,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 65. Take away 4 rods.",
+   "example": "Build 65 with 6 rods and 5 cubes.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 25 on a hundred chart.",
+   "sources": [
+    "Warm-up 2"
    ]
   }
  ],

@@ -44,7 +44,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hold a paper rectangle.",
+   "example": "Hold a paper rectangle and a paper circle.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
@@ -88,7 +88,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a hexagon pattern block on the line, its middle on the line.",
+   "example": "Put a hexagon pattern block on the grid.",
    "sources": [
     "You Do (slide 25)"
    ]

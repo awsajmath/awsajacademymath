@@ -24,14 +24,14 @@
    "example": "Put 9 counters on a ten frame.",
    "sources": [
     "Check 6",
+    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
     "We Do (slide 15)",
     "Exit 1",
-    "You Do (slide 21)",
-    "... 9 more"
+    "... 11 more"
    ]
   },
   {
@@ -66,7 +66,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters on a ten frame: 5 on top, 1 below.",
+   "example": "Put counters on a ten frame like the slide.",
    "sources": [
     "Check 6",
     "We Do (slide 12)",
@@ -89,7 +89,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a counter on 8 on a floor number track.",
+   "example": "Put a counter on 8 on your desk number track.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 13)",
@@ -108,12 +108,11 @@
    "class_total": 11,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
+   "used_in": "warm-up or check only",
    "example": "Lay number cards 5, 6, 8.",
    "sources": [
     "Warm-up 4",
-    "Check 5",
-    "You Do (slide 29)"
+    "Check 5"
    ]
   }
  ],
