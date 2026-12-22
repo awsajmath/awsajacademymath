@@ -80,19 +80,17 @@
   "answer": "2,508 × 3 = 7,524."
  },
  "warm-2": {
-  "goal": "We find: d in d ÷ 4 = 9",
+  "goal": "We find: d in d ÷ 4 = 9.",
   "steps": [
-   "Undo ÷ 4: multiply 9 by 4.",
-   "4 × 9 = 36.",
-   "Check: 36 ÷ 4 = 9.",
+   "Undo ÷ 4 with × 4: d is 4 groups of 9.",
    "So d = 36."
   ],
-  "why": "Multiplying undoes dividing: 4 groups of 9 make d.",
+  "why": "Multiplying undoes dividing.",
   "say": [
-   "Multiply undoes divide.",
-   "d = 4 × 9.",
+   "Make the equal groups.",
+   "Count them all.",
    "d = 36."
   ],
-  "answer": "d = 36"
+  "answer": "d = 36."
  }
 }

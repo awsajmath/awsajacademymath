@@ -51,7 +51,7 @@
   "goal": "We find: 3 3/4 − 2.",
   "steps": [
    "3 3/4 is 3 wholes and 3 fourths.",
-   "Cross out 2 whole squares: 3 − 2 = 1 whole left.",
+   "Cross out 2 whole bars: 3 − 2 = 1 whole left.",
    "The 3 fourths stay.",
    "So 3 3/4 − 2 is 1 3/4."
   ],
@@ -85,7 +85,7 @@
   "goal": "We find: 2 2/5 − 1.",
   "steps": [
    "2 2/5 is 2 wholes and 2 fifths.",
-   "Cross out 1 whole square: 2 − 1 = 1 whole left.",
+   "Cross out 1 whole bar: 2 − 1 = 1 whole left.",
    "The 2 fifths stay.",
    "So 2 2/5 − 1 is 1 2/5."
   ],
@@ -138,7 +138,7 @@
   "goal": "We find: 4 1/3 − 2.",
   "steps": [
    "4 1/3 is 4 wholes and 1 third.",
-   "Cross out 2 whole squares: 4 − 2 = 2 wholes left.",
+   "Cross out 2 whole bars: 4 − 2 = 2 wholes left.",
    "The 1 third stays.",
    "So 4 1/3 − 2 is 2 1/3."
   ],
@@ -155,7 +155,7 @@
   "goal": "We find: 2 5/8 − 2.",
   "steps": [
    "2 5/8 is 2 wholes and 5 eighths.",
-   "Cross out 2 whole squares: 2 − 2 = 0 wholes left.",
+   "Cross out 2 whole bars: 2 − 2 = 0 wholes left.",
    "The 5 eighths stay.",
    "So 2 5/8 − 2 is 5/8."
   ],
@@ -204,9 +204,9 @@
   "answer": "2 3/8 − 6/8 = 1 5/8."
  },
  "youdo-5": {
-  "goal": "We find: how long the plank is now, 4 2/5 − 4/5.",
+  "goal": "We find: how long the plank is now.",
   "steps": [
-   "Cuts off means take away: 4 2/5 − 4/5.",
+   "The plank gets shorter. Take 4/5 from 4 2/5.",
    "4 2/5 is 4 wholes and 2 fifths.",
    "2 fifths are not enough to take away 4 fifths.",
    "Exchange 1 whole for 5 fifths: 2 + 5 = 7 fifths.",
@@ -225,14 +225,15 @@
  "pre-0": {
   "goal": "We find: the whole and the fraction in 3 and 2 sixths.",
   "steps": [
-   "The 3 whole bars make the whole number: 3.",
-   "The part bar has 2 of 6 parts shaded: 2/6.",
+   "Draw 3 2/6: the full bars and the part bar.",
+   "The full bars make the whole number.",
+   "The part bar makes the fraction.",
    "So 3 2/6 is the whole 3 and the fraction 2/6."
   ],
   "why": "A mixed number is wholes and a fraction put together.",
   "say": [
-   "The whole number is 3.",
-   "The fraction is 2/6.",
+   "Full bars make the whole number.",
+   "The part bar makes the fraction.",
    "3 and 2 sixths."
   ],
   "answer": "Whole 3 and fraction 2/6 (3 2/6)."
@@ -251,5 +252,38 @@
    "The denominator stays 6."
   ],
   "answer": "1 sixth"
+ },
+ "ido-2": {
+  "goal": "We find: 1 1/4 − 3/4.",
+  "steps": [
+   "1 1/4 is 1 whole and 1 fourth.",
+   "1 fourth is not enough to take away 3 fourths.",
+   "Exchange 1 whole for 4 fourths: 4 + 1 = 5 fourths.",
+   "Cross out 3 fourths. Count the fourths that are left.",
+   "So 1 1/4 − 3/4 = 2/4. It is possible."
+  ],
+  "why": "1 whole is 4 fourths, so 1 1/4 is the same as 5/4. Then we can take away 3/4.",
+  "say": [
+   "Not enough fourths?",
+   "Exchange 1 whole.",
+   "5 − 3 = 2 fourths."
+  ],
+  "answer": "1 1/4 − 3/4 = 2/4. It is possible."
+ },
+ "pre-1": {
+  "goal": "We find: how many thirds are in 2 and 2 thirds.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Count the thirds in 2 wholes: 3, 6.",
+   "Add the 2 thirds: 6 + 2.",
+   "So 6 + 2 = 8. 2 and 2 thirds = 8 thirds."
+  ],
+  "why": "Each whole is 3 thirds. We count the thirds in the wholes, then add the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "Count the wholes, then add the part.",
+   "2 and 2 thirds = 8 thirds."
+  ],
+  "answer": "2 and 2 thirds = 8 thirds (8/3)."
  }
 }

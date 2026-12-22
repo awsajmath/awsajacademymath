@@ -66,15 +66,16 @@
   "goal": "We find: 567 + 285.",
   "steps": [
    "Write 567 and 285 in columns, ones under ones.",
-   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
-   "Tens: 6 + 8 + 1 = 15. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 5 + 2 + the exchanged 1 = 8. 567 + 285 = 852."
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 8 + the exchanged 1 = 15. Write 5. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "So 567 + 285 = 852."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "567 + 285 = 852."
   ],
   "answer": "567 + 285 = 852."

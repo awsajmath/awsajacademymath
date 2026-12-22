@@ -97,19 +97,17 @@
   "answer": "8 × 3 = 24."
  },
  "pre-2": {
-  "goal": "We find: how many groups of 3 in 12?",
+  "goal": "We find: how many groups of 3 in 12.",
   "steps": [
-   "There are 12 counters.",
-   "Circle 3 counters. That is 1 group.",
-   "Circle 3 more. Do it again until none are left.",
-   "Count the groups: 1, 2, 3, 4.",
-   "So 12 in groups of 3 is 4 groups."
+   "Draw 12 dots. Ring each 3.",
+   "Count the rings.",
+   "So there are 4 groups of 3."
   ],
-  "why": "4 × 3 = 12, so 12 makes 4 groups of 3.",
+  "why": "Each ring holds 3. The rings are the groups.",
   "say": [
-   "12 counters.",
-   "Circle groups of 3.",
-   "That makes 4 groups."
+   "Each ring has 3.",
+   "Count the rings.",
+   "4 groups of 3."
   ],
   "answer": "12 in groups of 3 is 4 groups."
  },

@@ -94,69 +94,69 @@
   "answer": "324 × 6 = 1,944."
  },
  "exit-0": {
-  "goal": "We find: the new sides with scale factor 4.",
+  "goal": "We find: the new sides.",
   "steps": [
-   "Draw the rectangle: 5 cm by 3 cm.",
-   "Scale factor 4: every side is 4 times as long. × 4.",
-   "5 × 4 = 20 cm. 3 × 4 = 12 cm.",
-   "So the new rectangle is 20 cm by 12 cm."
+   "The original is 5 cm by 3 cm. Scale factor 4.",
+   "Table: original and new. Write × 4 on the arrow.",
+   "Multiply each side by 4.",
+   "So the new sides are 5 × 4 = 20 cm by 3 × 4 = 12 cm."
   ],
-  "why": "A scale factor multiplies every side by the same number.",
+  "why": "Scale factor 4: every side is 4 times as long.",
   "say": [
-   "Scale factor 4: × 4.",
-   "5 × 4 = 20.",
-   "3 × 4 = 12."
+   "Scale factor 4.",
+   "Every side × 4.",
+   "20 cm by 12 cm."
   ],
   "answer": "20 cm by 12 cm",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-2": {
-  "goal": "We find: the new sides with scale factor 4.",
+  "goal": "We find: the sides of the new rectangle.",
   "steps": [
-   "Draw the rectangle: 6 cm by 5 cm.",
-   "Scale factor 4: every side is 4 times as long. × 4.",
-   "6 × 4 = 24 cm. 5 × 4 = 20 cm.",
-   "So the new rectangle is 24 cm by 20 cm."
+   "The original is 6 cm by 5 cm. Scale factor 4.",
+   "Table: original and new. Write × 4 on the arrow.",
+   "Multiply each side by 4.",
+   "So the new sides are 6 × 4 = 24 cm and 5 × 4 = 20 cm."
   ],
-  "why": "A scale factor multiplies every side by the same number.",
+  "why": "Scale factor 4: every side is 4 times as long.",
   "say": [
-   "Scale factor 4: × 4.",
-   "6 × 4 = 24.",
-   "5 × 4 = 20."
+   "Scale factor 4.",
+   "Every side × 4.",
+   "24 cm and 20 cm."
   ],
-  "answer": "24 cm. 20 cm. (24 cm by 20 cm)"
+  "answer": "24 cm; 20 cm"
  },
  "youdo-1": {
-  "goal": "We find: the new sides with scale factor 3.",
+  "goal": "We find: the sides of the new rectangle.",
   "steps": [
-   "Draw the rectangle: 7 cm by 2 cm.",
-   "Scale factor 3: every side is 3 times as long. × 3.",
-   "7 × 3 = 21 cm. 2 × 3 = 6 cm.",
-   "So the new rectangle is 21 cm by 6 cm."
+   "The original is 7 cm by 2 cm. Scale factor 3.",
+   "Table: original and new. Write × 3 on the arrow.",
+   "Multiply each side by 3.",
+   "So the new sides are 7 × 3 = 21 cm and 2 × 3 = 6 cm."
   ],
-  "why": "A scale factor multiplies every side by the same number.",
+  "why": "Scale factor 3: every side is 3 times as long.",
   "say": [
-   "Scale factor 3: × 3.",
-   "7 × 3 = 21.",
-   "2 × 3 = 6."
+   "Scale factor 3.",
+   "Every side × 3.",
+   "21 cm and 6 cm."
   ],
-  "answer": "21 cm. 6 cm. (21 cm by 6 cm)"
+  "answer": "21 cm; 6 cm"
  },
  "youdo-6": {
   "goal": "We find: the sides of the original rectangle.",
   "steps": [
-   "The new rectangle is 30 cm by 15 cm.",
-   "Go back from new to original: ÷ 5.",
-   "30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm.",
-   "So the original rectangle is 6 cm by 3 cm."
+   "The new rectangle is 30 cm by 15 cm. Scale factor 5.",
+   "Go back from new to original: write ÷ 5 on the arrow.",
+   "Divide each side by 5.",
+   "So the original is 30 ÷ 5 = 6 cm by 15 ÷ 5 = 3 cm."
   ],
-  "why": "Divide undoes multiply. Check: 6 × 5 = 30 and 3 × 5 = 15.",
+  "why": "To go back, divide by the scale factor. Check: × 5.",
   "say": [
-   "Go back: divide.",
-   "30 ÷ 5 = 6.",
-   "15 ÷ 5 = 3."
+   "Go back: ÷ 5.",
+   "Every side ÷ 5.",
+   "6 cm by 3 cm."
   ],
-  "answer": "6 cm by 3 cm (30 ÷ 5 = 6; 15 ÷ 5 = 3)"
+  "answer": "6 cm by 3 cm"
  },
  "pre-0": {
   "goal": "We find: the number 3 times as big as 5.",

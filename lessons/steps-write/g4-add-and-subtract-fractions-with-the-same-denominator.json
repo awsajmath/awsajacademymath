@@ -238,14 +238,15 @@
  "pre-1": {
   "goal": "We find: 6/5 as a mixed number.",
   "steps": [
-   "6 fifths: 5 fifths make 1 whole.",
-   "6 − 5 = 1. 1 fifth is left.",
-   "So 6/5 = 1 1/5."
+   "6/5 is 6 fifths. 5 fifths make 1 whole.",
+   "Shade 6 fifths on bars of 5 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifths left over.",
+   "So 1 full bar and 1 fifth left over. 6/5 = 1 1/5."
   ],
-  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "5 fifths make 1 whole. The full bars are the wholes. The fifths left over are the fraction.",
   "say": [
    "5 fifths make 1 whole.",
-   "1 whole, 1 left.",
+   "Ring the wholes, count the rest.",
    "6/5 = 1 1/5."
   ],
   "answer": "6/5 = 1 1/5."

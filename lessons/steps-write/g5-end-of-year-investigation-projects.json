@@ -84,18 +84,18 @@
  "exit-0": {
   "goal": "We find: the volume of the box.",
   "steps": [
-   "The box is 3 cm long, 2 cm wide and 5 cm tall.",
-   "1 layer: 3 × 2 = 6 cubes.",
+   "Read the story two times.",
+   "Circle 3, 2 and 5.",
+   "1 layer is 3 by 2: 3 × 2 = 6 cubes.",
    "There are 5 layers.",
-   "5 layers: 6 × 5 = 30.",
-   "So the volume is 30 cm³."
+   "Multiply the cubes in 1 layer by 5: 6 × 5.",
+   "So 6 × 5 = 30. 3 × 2 × 5 = 30 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
   "say": [
-   "1 layer is 3 × 2.",
+   "Volume = length × width × height.",
    "3 × 2 = 6.",
-   "6 × 5 = 30.",
-   "The volume is 30 cm³."
+   "6 × 5 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -103,18 +103,15 @@
  "warm-2": {
   "goal": "We find: the volume of the cuboid.",
   "steps": [
-   "The cuboid is 3 by 2 by 2.",
    "1 layer: 3 × 2 = 6 cubes.",
-   "There are 2 layers.",
-   "2 layers: 6 × 2 = 12.",
-   "So the volume is 12 cm³."
+   "There are 2 layers. Multiply by 2: 6 × 2.",
+   "So 6 × 2 = 12. The volume is 12 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 3 × 2.",
+   "1 layer, times the layers.",
    "3 × 2 = 6.",
-   "6 × 2 = 12.",
-   "The volume is 12 cm³."
+   "6 × 2 = 12 cm³."
   ],
   "answer": "The volume is 12 cm³."
  },

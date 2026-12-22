@@ -124,18 +124,17 @@
   "answer": "1,205 × 4 = 4,820."
  },
  "exit-0": {
-  "goal": "We find: the squares on each side of an 8 cm square.",
+  "goal": "We find: the squares on each side.",
   "steps": [
    "Ratio table: 1 square, 2 cm.",
-   "Write 8 cm under the cm. 2 × ? = 8.",
-   "8 ÷ 2 = 4. Check: 2 × 4 = 8.",
-   "So there are 4 squares on each side."
+   "Write 8 in the cm column. 2 × ? = 8.",
+   "So 8 ÷ 2 = 4 squares on each side."
   ],
-  "why": "Each square stands for 2 cm, so we count how many 2s make 8.",
+  "why": "Each square stands for 2 cm. We count how many 2s make 8.",
   "say": [
-   "Each square is 2 cm.",
-   "8 ÷ 2 = 4.",
-   "4 squares on each side."
+   "1 square is 2 cm.",
+   "How many 2s make 8?",
+   "4 squares."
   ],
   "answer": "4 squares",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -144,32 +143,31 @@
   "goal": "We find: the squares for a 10 cm line.",
   "steps": [
    "Ratio table: 1 square, 2 cm.",
-   "Write 10 cm under the cm. 2 × ? = 10.",
-   "10 ÷ 2 = 5. Check: 2 × 5 = 10.",
-   "So the line is 5 squares."
+   "Write 10 in the cm column. 2 × ? = 10.",
+   "So 10 ÷ 2 = 5 squares."
   ],
-  "why": "Each square stands for 2 cm, so we count how many 2s make 10.",
+  "why": "Each square stands for 2 cm. We count how many 2s make 10.",
   "say": [
-   "Each square is 2 cm.",
-   "10 ÷ 2 = 5.",
-   "The line is 5 squares."
+   "1 square is 2 cm.",
+   "How many 2s make 10?",
+   "5 squares."
   ],
   "answer": "5 squares"
  },
  "youdo-6": {
-  "goal": "We find: the real perimeter of the rectangle.",
+  "goal": "We find: the real perimeter.",
   "steps": [
    "Ratio table: 1 square, 5 cm.",
    "Length: 8 squares. 5 × 8 = 40 cm.",
    "Width: 5 squares. 5 × 5 = 25 cm.",
-   "Add the 4 sides: 40 + 25 + 40 + 25 = 130.",
-   "So the real perimeter is 130 cm."
+   "Add the 4 sides: length + width + length + width.",
+   "So the real perimeter is 40 + 25 + 40 + 25 = 130 cm."
   ],
-  "why": "Each square stands for 5 cm, so we find the real sides, then add all 4.",
+  "why": "Each square stands for 5 cm. Find the real sides, then add them.",
   "say": [
-   "Each square is 5 cm.",
+   "1 square is 5 cm.",
    "40 cm and 25 cm.",
-   "The perimeter is 130 cm."
+   "Perimeter: 130 cm."
   ],
   "answer": "130 cm"
  }

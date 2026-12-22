@@ -114,14 +114,15 @@
  "warm-2": {
   "goal": "We find: 9 fourths as a mixed number.",
   "steps": [
-   "9 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 1 fourth is left.",
-   "So 9/4 = 2 1/4."
+   "9/4 is 9 fourths. 4 fourths make 1 whole.",
+   "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 2 full bars and 1 fourth left over. 9 fourths = 2 and 1 fourth (2 1/4)."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "2 wholes, 1 left.",
+   "Ring the wholes, count the rest.",
    "9/4 = 2 1/4."
   ],
   "answer": "9/4 = 2 1/4 (2 and 1 fourth)."
@@ -130,120 +131,133 @@
   "goal": "We find: 2 × 3/5.",
   "steps": [
    "2 × 3/5 is 2 groups of 3/5.",
-   "Multiply the numerator: 3 × 2 = 6. The denominator stays 5.",
-   "So 2 × 3/5 is 6/5."
+   "Multiply the numerator: 3 × 2. The denominator stays 5.",
+   "So 3 × 2 = 6. 2 × 3/5 = 6/5."
   ],
-  "why": "Every group is fifths, so we count fifths: 2 groups of 3 make 6.",
+  "why": "Each group is 3 fifths. The parts stay fifths, and only the count of parts changes.",
   "say": [
    "2 groups of 3/5.",
-   "3 × 2 = 6.",
-   "The answer is 6/5."
+   "Multiply the numerator.",
+   "The denominator stays 5."
   ],
   "answer": "6/5"
  },
  "ido-0": {
   "goal": "We find: 1/3 × 6 and 1/3 of 6.",
   "steps": [
-   "1/3 of 6: a bar for 6 in 3 equal parts.",
-   "1 part: 6 ÷ 3 = 2.",
-   "1/3 × 6 is 6 groups of 1/3: 6 thirds.",
-   "3 thirds make 1 whole: 6 ÷ 3 = 2.",
-   "So 1/3 × 6 is 2 and 1/3 of 6 is 2."
+   "1/3 of 6: draw a bar for 6. Split it into 3 equal parts.",
+   "Each part is 6 ÷ 3. Shade 1 part.",
+   "1/3 × 6 is 6 groups of 1/3: 1 × 6 thirds.",
+   "3 thirds make 1 whole. Divide by 3.",
+   "So 6 ÷ 3 = 2. 1/3 of 6 = 2. 1/3 × 6 = 6/3 = 2. They are the same."
   ],
-  "why": "1/3 × 6 and 1/3 of 6 both share 6 into 3 equal parts and take 1.",
+  "why": "1/3 of 6 and 1/3 × 6 give the same answer. Both share 6 into 3 equal parts.",
   "say": [
-   "1 part: 6 ÷ 3 = 2.",
-   "6 thirds is 2.",
-   "Both are 2."
+   "Split 6 into 3 parts.",
+   "Take 1 part.",
+   "They are the same."
   ],
   "answer": "1/3 × 6 is 6/3 = 2. 1/3 of 6 is 6 ÷ 3 = 2."
  },
  "ido-1": {
-  "goal": "We find: 2/3 of 6 and 2/3 × 6.",
+  "goal": "We find: 2/3 × 6 and 2/3 of 6.",
   "steps": [
-   "2/3 of 6: a bar for 6 in 3 equal parts.",
-   "1 part: 6 ÷ 3 = 2.",
-   "2 parts: 2 × 2 = 4.",
+   "2/3 of 6: draw a bar for 6. Split it into 3 equal parts.",
+   "Each part is 6 ÷ 3 = 2. Shade 2 parts.",
    "2/3 × 6 is 6 groups of 2/3: 2 × 6 = 12 thirds.",
-   "3 thirds make 1 whole: 12 ÷ 3 = 4.",
-   "So 2/3 of 6 is 4 and 2/3 × 6 is 4."
+   "3 thirds make 1 whole. Divide by 3.",
+   "So 2 parts are 4. 2/3 × 6 = 12/3 = 4. They are the same."
   ],
-  "why": "2/3 × 6 and 2/3 of 6 both share 6 into 3 equal parts and take 2.",
+  "why": "2/3 of 6 and 2/3 × 6 give the same answer. Both share 6 into 3 equal parts.",
   "say": [
-   "1 part: 6 ÷ 3 = 2.",
-   "12 thirds is 4.",
-   "Both are 4."
+   "Split 6 into 3 parts.",
+   "Take 2 parts.",
+   "They are the same."
   ],
   "answer": "2/3 of 6 is 4. 2/3 × 6 is 12/3 = 4."
  },
  "wedo-0": {
   "goal": "We find: 1/4 × 12 and 1/4 of 12.",
   "steps": [
-   "1/4 of 12: a bar for 12 in 4 equal parts.",
-   "1 part: 12 ÷ 4 = 3.",
-   "1/4 × 12 is 12 groups of 1/4: 12 fourths.",
-   "4 fourths make 1 whole: 12 ÷ 4 = 3.",
-   "So 1/4 × 12 is 3 and 1/4 of 12 is 3."
+   "1/4 of 12: draw a bar for 12. Split it into 4 equal parts.",
+   "Each part is 12 ÷ 4. Shade 1 part.",
+   "1/4 × 12 is 12 groups of 1/4: 1 × 12 fourths.",
+   "4 fourths make 1 whole. Divide by 4.",
+   "So 12 ÷ 4 = 3. 1/4 of 12 = 3. 1/4 × 12 = 12/4 = 3. They are the same."
   ],
-  "why": "1/4 × 12 and 1/4 of 12 both share 12 into 4 equal parts and take 1.",
+  "why": "1/4 of 12 and 1/4 × 12 give the same answer. Both share 12 into 4 equal parts.",
   "say": [
-   "1 part: 12 ÷ 4 = 3.",
-   "12 fourths is 3.",
-   "Both are 3."
+   "Split 12 into 4 parts.",
+   "Take 1 part.",
+   "They are the same."
   ],
   "answer": "1/4 × 12 is 3. 1/4 of 12 is 3."
  },
  "wedo-1": {
   "goal": "We find: 3/4 × 12 and 3/4 of 12.",
   "steps": [
-   "3/4 of 12: a bar for 12 in 4 equal parts.",
-   "1 part: 12 ÷ 4 = 3.",
-   "3 parts: 3 × 3 = 9.",
+   "3/4 of 12: draw a bar for 12. Split it into 4 equal parts.",
+   "Each part is 12 ÷ 4 = 3. Shade 3 parts.",
    "3/4 × 12 is 12 groups of 3/4: 3 × 12 = 36 fourths.",
-   "4 fourths make 1 whole: 36 ÷ 4 = 9.",
-   "So 3/4 × 12 is 9 and 3/4 of 12 is 9."
+   "4 fourths make 1 whole. Divide by 4.",
+   "So 3 parts are 9. 3/4 × 12 = 36/4 = 9. They are the same."
   ],
-  "why": "3/4 × 12 and 3/4 of 12 both share 12 into 4 equal parts and take 3.",
+  "why": "3/4 of 12 and 3/4 × 12 give the same answer. Both share 12 into 4 equal parts.",
   "say": [
-   "1 part: 12 ÷ 4 = 3.",
-   "36 fourths is 9.",
-   "Both are 9."
+   "Split 12 into 4 parts.",
+   "Take 3 parts.",
+   "They are the same."
   ],
   "answer": "3/4 × 12 is 9. 3/4 of 12 is 9."
  },
  "youdo-0": {
-  "goal": "We find: 1/4 of 20 and 1/4 × 20.",
+  "goal": "We find: 1/4 × 20 and 1/4 of 20.",
   "steps": [
-   "1/4 of 20: a bar for 20 in 4 equal parts.",
-   "1 part: 20 ÷ 4 = 5.",
-   "1/4 × 20 is 20 groups of 1/4: 20 fourths.",
-   "4 fourths make 1 whole: 20 ÷ 4 = 5.",
-   "So 1/4 of 20 is 5 and 1/4 × 20 is 5."
+   "1/4 of 20: draw a bar for 20. Split it into 4 equal parts.",
+   "Each part is 20 ÷ 4. Shade 1 part.",
+   "1/4 × 20 is 20 groups of 1/4: 1 × 20 fourths.",
+   "4 fourths make 1 whole. Divide by 4.",
+   "So 20 ÷ 4 = 5. 1/4 of 20 = 5. 1/4 × 20 = 20/4 = 5. They are the same."
   ],
-  "why": "1/4 × 20 and 1/4 of 20 both share 20 into 4 equal parts and take 1.",
+  "why": "1/4 of 20 and 1/4 × 20 give the same answer. Both share 20 into 4 equal parts.",
   "say": [
-   "1 part: 20 ÷ 4 = 5.",
-   "20 fourths is 5.",
-   "Both are 5."
+   "Split 20 into 4 parts.",
+   "Take 1 part.",
+   "They are the same."
   ],
   "answer": "1/4 of 20 is 5. 1/4 × 20 is 5."
  },
  "youdo-1": {
   "goal": "We find: 5/6 × 12 and 5/6 of 12.",
   "steps": [
-   "5/6 of 12: a bar for 12 in 6 equal parts.",
-   "1 part: 12 ÷ 6 = 2.",
-   "5 parts: 5 × 2 = 10.",
+   "5/6 of 12: draw a bar for 12. Split it into 6 equal parts.",
+   "Each part is 12 ÷ 6 = 2. Shade 5 parts.",
    "5/6 × 12 is 12 groups of 5/6: 5 × 12 = 60 sixths.",
-   "6 sixths make 1 whole: 60 ÷ 6 = 10.",
-   "So 5/6 × 12 is 10 and 5/6 of 12 is 10."
+   "6 sixths make 1 whole. Divide by 6.",
+   "So 5 parts are 10. 5/6 × 12 = 60/6 = 10. They are the same."
   ],
-  "why": "5/6 × 12 and 5/6 of 12 both share 12 into 6 equal parts and take 5.",
+  "why": "5/6 of 12 and 5/6 × 12 give the same answer. Both share 12 into 6 equal parts.",
   "say": [
-   "1 part: 12 ÷ 6 = 2.",
-   "60 sixths is 10.",
-   "Both are 10."
+   "Split 12 into 6 parts.",
+   "Take 5 parts.",
+   "They are the same."
   ],
   "answer": "5/6 × 12 is 10. 5/6 of 12 is 10."
+ },
+ "pre-1": {
+  "goal": "We find: how many wholes are in 8/4.",
+  "steps": [
+   "8/4 is 8 fourths. 4 fourths make 1 whole.",
+   "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 8 fourths fill 2 bars. 8/4 = 2 wholes."
+  ],
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Count the full bars.",
+   "8/4 = 2 wholes."
+  ],
+  "answer": "8/4 = 2 wholes."
  }
 }

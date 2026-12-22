@@ -80,19 +80,17 @@
   "answer": "The parts are unequal because the last part is bigger."
  },
  "wedo-0": {
-  "goal": "We find: how many counters are in each group when 12 counters make 2 equal groups.",
+  "goal": "We find: how many in each group when we share 12 into 2.",
   "steps": [
-   "Draw 2 groups.",
-   "Draw 1 counter in each group, again and again.",
-   "Stop when you have drawn 12 counters.",
-   "Count each group: 6 and 6. They are the same.",
-   "So there are 6 in each group."
+   "Draw 2 circles for the 2 groups. Draw 12 dots.",
+   "Deal 1 dot into each group. Keep going until all 12 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 6 counters in each group."
   ],
-  "why": "12 shared into 2 equal groups gives 6 and 6.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each,",
-   "again and again.",
-   "6 and 6.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "6 in each group."
   ],
   "answer": "There are 6 counters in each group."

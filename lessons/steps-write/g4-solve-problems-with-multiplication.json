@@ -103,20 +103,20 @@
   "answer": "470 + 299 = 769."
  },
  "ido-0": {
-  "goal": "We find: how far the plane flies in 12 flights.",
+  "goal": "We find: how far the plane flies.",
   "steps": [
-   "The story is 1,497 × 12. Write 1,497 with 12 under it.",
-   "Ones row: 1,497 × 2 = 2,994. Exchange 1 ten, then 1 hundred.",
+   "Read the story two times.",
+   "Circle 1,497 and 12. Draw the bar: 12 equal parts of 1,497.",
+   "Write 1,497 with 12 under it. Ones row: 1,497 × 2 = 2,994. Exchange when you get 10 or more.",
    "Tens row: write 0 first. 1,497 × 10 = 14,970.",
-   "Add the 2 rows: 2,994 + 14,970 = 17,964.",
-   "So the plane flies 17,964 miles."
+   "Add the 2 rows: 2,994 + 14,970.",
+   "So 2,994 + 14,970 = 17,964. The plane flies 17,964 miles."
   ],
-  "why": "12 flights of 1,497 miles is 12 equal groups, so we multiply.",
+  "why": "12 is 10 and 2. 1,497 × 12 is 1,497 × 2 plus 1,497 × 10.",
   "say": [
-   "12 flights of 1,497.",
-   "Ones row, then tens row.",
-   "Add the 2 rows.",
-   "It flies 17,964 miles."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "14,970 + 2,994 = 17,964. The plane flies 17,964 miles."
  }

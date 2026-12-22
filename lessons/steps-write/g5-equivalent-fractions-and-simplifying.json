@@ -326,16 +326,17 @@
   "goal": "We find: 4,527 + 1,386.",
   "steps": [
    "Write 4,527 and 1,386 in columns, ones under ones.",
-   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 2 + 8 + 1 = 11. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 5 + 3 + the exchanged 1 = 9.",
-   "So thousands: 4 + 1 = 5. 4,527 + 1,386 = 5,913."
+   "Ones: 7 + 6 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 8 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 3 + the exchanged 1 = 9. Write 9.",
+   "Thousands: 4 + 1 = 5. Write 5.",
+   "So 4,527 + 1,386 = 5,913."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,527 + 1,386 = 5,913."
   ],
   "answer": "4,527 + 1,386 = 5,913."
