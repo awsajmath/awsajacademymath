@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?",
    "kind": "text",
-   "answer_line": "___ sweets",
+   "answer_line": "___ candies",
    "read_aloud": "Say: \"There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?\"",
    "ccss": "4.OA.A.3",
    "source_lesson": {
@@ -33,7 +33,7 @@
    },
    "answer": "12 × 16 = 192; 192 − 9 = 183 candies",
    "answer_full": "12 × 16 = 192; 192 − 9 = 183 candies",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> sweets</p>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> candies</p>",
    "teacher": {
     "introduce": "In this problem we find how many candies are left.",
     "ell": "Remind once: circle the unit word (“candies”).",
