@@ -252,16 +252,17 @@
  "warm-0": {
   "goal": "We find: 46 + 7.",
   "steps": [
-   "Start at 46. 46 needs 4 to make 50.",
-   "7 is 4 and 3. Jump 4 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "46 needs 4 to make 50.",
+   "7 is 4 and 3.",
+   "Start at 46. Jump 4 to 50.",
+   "Then jump 3 more.",
    "So 46 + 7 = 53."
   ],
-  "why": "We made the next ten first: 46 + 4 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "46 needs 4 to make 50.",
    "7 is 4 and 3.",
-   "50 + 3 = 53."
+   "46 + 7 = 53."
   ],
   "answer": "46 + 7 = 53."
  }

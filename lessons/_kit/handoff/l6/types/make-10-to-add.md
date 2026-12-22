@@ -2,6 +2,14 @@
 
 **22 Dec: the current list, steps and review fixes are in make-10-to-add-full.md. The text below is history.**
 
+## Write it (22 Dec)
+- 69 of 69 written: 58 changed, 11 new (add-to-the-next-10 missing jump, 10; subtract a 1-digit number pre-0). The answer is only in the So line.
+- A number the card asks for is not printed before the So line: "the next ten", "and the rest", "How many does 8 need to make 10?". The So line fills every blank.
+- wedo-1 and youdo-3 of add-by-making-10 now answer both sentences.
+- Joud and Amir (True or False): compare with the child's work first, then the verdict.
+
+## History
+
 Go-live fix wave (18 Dec): no longer claims a sum inside a longer expression (8 + 5 + 2, 8 + 3 + 8 + 3, 12 − 6 ÷ 2) or a decimal (12 − 3.6); cards about columns, base 10 or exchange are left out; subtract from 20+: "Make 45: 4 tens and 5. Put 1 ten in a ten frame."; "1 empty cell". 45 to 35 in the full dump.
 
 66 problems in the 3 G1 lessons that teach it (Learn, I Do, We Do, You Do, Exit; Warm-up and Check are typed by their own text, mostly as quick-fact or number-bonds). The catalog counts 74: the other 8 are single K, G2, G3, G4 problems typed by text, picked up in the hand pass. Slide numbers count from 1 (Title = 1). Script: made by the L6 thread from origin/main, 13 Dec.

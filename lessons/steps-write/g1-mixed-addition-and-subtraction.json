@@ -113,31 +113,35 @@
   "answer": "72 − 46 = 26."
  },
  "ido-0": {
-  "goal": "We find: 58 + 5 = ? and 61 − 6.",
+  "goal": "We find: 58 + 5 and 61 − 6.",
   "steps": [
-   "58 + 5: start at 58. Jump 2 to 60. Then jump 3 more: 63.",
-   "61 − 6: start at 61. Back 1 to 60. Then back 5 more: 55.",
+   "58 + 5: 5 is 2 and 3.",
+   "Start at 58. Jump 2 to 60. Then jump 3 more.",
+   "61 − 6: 6 is 1 and 5.",
+   "Start at 61. Jump back 1 to 60. Then jump back 5 more.",
    "So 58 + 5 = 63 and 61 − 6 = 55."
   ],
-  "why": "Adding makes more, so we jump on. Subtracting makes less, so we jump back.",
+  "why": "Adding makes it more: jump on. Subtracting makes it less: jump back.",
   "say": [
-   "Add makes it more: jump on.",
-   "Subtract makes it less.",
-   "Jump back."
+   "Add: jump on.",
+   "Subtract: jump back.",
+   "58 + 5 = 63.",
+   "61 − 6 = 55."
   ],
   "answer": "58 + 5 = 63. 61 − 6 = 55."
  },
  "wedo-0": {
-  "goal": "We find: 37 + 6 = ? and 44 − 7.",
+  "goal": "We find: 37 + 6 and 44 − 7.",
   "steps": [
-   "37 + 6: start at 37. Jump 3 to 40. Then jump 3 more: 43.",
-   "44 − 7: start at 44. Back 4 to 40. Then back 3 more: 37.",
+   "37 + 6: 6 is 3 and 3.",
+   "Start at 37. Jump 3 to 40. Then jump 3 more.",
+   "44 − 7: 7 is 4 and 3.",
+   "Start at 44. Jump back 4 to 40. Then jump back 3 more.",
    "So 37 + 6 = 43 and 44 − 7 = 37."
   ],
   "why": "We read the symbol first: + means jump on, − means jump back.",
   "say": [
-   "I read the symbol,",
-   "then I jump.",
+   "Read the symbol first. Then jump.",
    "37 + 6 = 43.",
    "44 − 7 = 37."
   ],
