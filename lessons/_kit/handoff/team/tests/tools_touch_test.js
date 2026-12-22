@@ -2210,6 +2210,10 @@ async function chartDemo(b) {
     ['Circle the number that is less. a) 74b) 79c) 77', 'a) 74', H(), { kind: 'order', n: 3, last: 'Read along the row: 74 77 79.', eq: ['74, 77, 79'], blue: [74, 77, 79] }],
     ['Circle the multiples of 10. How do you know? 7055300806 I know is a multiple of 10 because', '70 and 300. They end in 0.', H({ multiples: 10 }), { kind: 'multiples', n: 3, last: 'Multiples of 10: 70. 300 is past the chart. The ones digit is 0, so it fits.', eq: [], blue: [70] }],
     ['Estimate where 45 goes on the number line.', '45', H(), null],
+    ['Which pairs have only one common factor? Circle them. 9 and 106 and 87 and 114 and 12', '9 and 10, 7 and 11', M({ col: 3 }), { kind: 'comfac', n: 3, last: 'Common factors of 9 and 10: 1. 9 and 10 share only 1. So do 7 and 11.', eq: ['1'], blue: [1] }],
+    ['Tick the boxes. Number÷ 3?÷ 4?÷ 12?3693', '36: all three. 93: ÷ 3', M({ col: 12 }), { kind: 'is', n: 3, last: '36 is in the column. Yes, 36 is a multiple of 12. 36 is in the 3s, the 4s and the 12s. 93 is only in the 3s.', eq: ['Yes'], blue: [36] }],
+    ['2/5 = 20', '8/20', M({ col: 4 }), { kind: 'mul', n: 3, last: 'Both parts × 4: 2/5 = 8/20.', eq: ['20'], blue: [20] }],
+    ['Two prime numbers add to 30. Find 2 pairs. + = 30 + = 30', '7 + 23, 11 + 19, 13 + 17 (any two).', H({ window: [1, 30] }), { kind: 'primes', n: 4, last: 'Pairs that make 30: 7 + 23 11 + 19 13 + 17.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
     ['Every multiple of 5 is a multiple of 10. True or False', 'True', H(), null],
     ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '31 is wrong.', H({ shade: [22, 25, 28], window: [21, 40] }), null],
   ].filter(c => KEYS.includes(c[2].k));

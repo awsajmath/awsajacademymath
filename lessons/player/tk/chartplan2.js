@@ -170,7 +170,7 @@
     if (cs.length) steps.push({ say: `${cs.length > 1 ? 'These columns have' : `The ${O(cs[0] + 's')} column has`} both ${a} and ${b}${cs.length > 1 ? `: ${cs.map(k => O(k + 's')).join(' ')}` : ''}.${off.length ? ` ${list(off)} ${off.length > 1 ? 'are factors' : 'is a factor'} of ${g}, so ${off.length > 1 ? 'they work' : 'it works'} too.` : ''}`, run: TS(S => { S.seg = seg; cell(a, 0, 't')(S); cell(b, 0, 't')(S); }), anim: land(...cs.reduce((o, k) => o.concat([[a / k, k], [b / k, k]]), [])) });
     else steps.push({ say: `No other column has both ${a} and ${b}.`, run: TS(() => { }), anim: find(...range(2, 6).map(k => [0, k])) });
     steps.push({ say: (big ? `Common factors: ${cf.join(', ')}. The greatest is ${A(g)}.` : `Common factors of ${a} and ${b}: ${cf.map(x => A(x)).join(' ')}.`) + (venn && only(a).length + only(b).length ? `<br>Only ${a}: ${only(a).join(', ') || 'none'}. Only ${b}: ${only(b).join(', ') || 'none'}.` : '') + E.end(`${g} × ${a / g} = ${a} and ${g} × ${b / g} = ${b}.`, `${E.b(g)} is a factor of both.`),
-      run: TS(S => { S.seg = big && g > 1 ? seg.filter(x => x.c === g) : seg; cs.forEach(k => { if (!big || k === g) { S.mk[`0_${k}`] = 'a'; S.mk[`${a / k}_${k}`] = 't'; S.mk[`${b / k}_${k}`] = 't'; } }); }), anim: cs.length ? find(...(big && g > 1 ? [g] : cs).map(k => [0, k])) : null });
+      run: TS(S => { if (!cs.length) S.mk['0_1'] = 'a'; S.seg = big && g > 1 ? seg.filter(x => x.c === g) : seg; cs.forEach(k => { if (!big || k === g) { S.mk[`0_${k}`] = 'a'; S.mk[`${a / k}_${k}`] = 't'; S.mk[`${b / k}_${k}`] = 't'; } }); }), anim: cs.length ? find(...(big && g > 1 ? [g] : cs).map(k => [0, k])) : find([0, 1]) });
     return { kind: 'comfac', eq: done => `${E.g(a)}${op('and')}${E.g(b)}${op(big ? 'greatest common factor:' : 'common factors:')}${E.a(big ? g : cf.join(', '), done)}`, steps };
   }
   // 7 × 5 ? 5 × 8
@@ -626,8 +626,52 @@
   }
   /* The same question in plain words: a slide can say it in many ways ("Count the straws." with 61 on the set-up). Each rule gives
      [text, answer] and the plans above read that; it is used only when nothing above fits, and the numbers still have to agree. */
+  // [slide words, the same question, its answer, one more line]: the slide runs its numbers together, so the plain question is written out
+  const isP = n => [`Is ${n} prime?`, 'Yes'], cf = (a, b, note) => [`Find the common factors of ${a} and ${b}.`, range(1, Math.min(a, b)).filter(v => a % v === 0 && b % v === 0).join(', '), note], fp = n => [`Find all the factor pairs of ${n}.`, pairStr(n).map(x => x.join(' × ')).join(', ')], isM = (n, k, note) => [`Is ${n} a multiple of ${k}?`, n % k ? 'No' : 'Yes', note], x2 = (a, b, note) => [`${a} × ${b} =`, '' + a * b, note], cir = (k, L, note) => [`Circle the multiples of ${k}: ${L.join(', ')}`, L.filter(v => v % k === 0).join(', '), note];
+  const BOTH = [
+    [/divisible by 9\? 6\+3=5\+7=/i, () => isM(63, 9, `6 + 3 = 9, so 63 fits. 5 + 7 = 12, so 57 does not.`)],
+    [/half even\? check 92 and 74/i, () => isM(92, 4, `Half of 92 is 46, even. Half of 74 is 37, not even.`)],
+    [/÷ 12\?\s?3693/, () => isM(36, 12, `36 is in the 3s, the 4s and the 12s. 93 is only in the 3s.`)],
+    [/÷ 12\?\s?84156448/, () => isM(84, 12, `84 and 156 are in the 3s, the 4s and the 12s. 448 is only in the 4s.`)],
+    [/divisible by 2\.\s?467310825199046/i, () => isM(46, 2, `46, 108 and 990 end in 6, 8 and 0. They all fit.`)],
+    [/divisible by 6\.\s?7894111126/i, () => isM(78, 6, `78 and 126 are even, and in the 3s. They both fit.`)],
+    [/every number ending in 4 is divisible by 4/i, () => isM(14, 4, `14 ends in 4, so the claim is ${A('False')}.`)],
+    [/all prime numbers are odd/i, () => [`Write the prime numbers to 20.`, range(2, 20).filter(isPrime).join(', '), `2 is prime and even, so it is ${A('False')}.`]],
+    [/circle the prime number\.\s?9151721/i, () => isP(17)],
+    [/between 20 and 25\. it has only two factors/i, () => isP(23)],
+    [/two prime numbers add to 30/i, () => [`Write the prime numbers to 30.`, range(2, 30).filter(isPrime).join(', '), `Pairs that make 30: ${A('7 + 23')} ${A('11 + 19')} ${A('13 + 17')}.`]],
+    [/greatest common factor of (\d+) and (\d+)/i, m => cf(+m[1], +m[2], `The greatest is ${A(gcd(+m[1], +m[2]))}.`)],
+    [/not a common factor of 20 and 60/i, () => cf(20, 60, `${A(6)} is not in the list.`)],
+    [/only one common factor\? circle them\. 9 and 10/i, () => cf(9, 10, `9 and 10 share only 1. So do 7 and 11.`)],
+    [/is 1 a common factor of every pair/i, () => cf(9, 10, `${A('Yes')}. 1 × any number is that number.`)],
+    [/simplest form\.\s?912/i, () => cf(9, 12, `9 ÷ 3 = 3 and 12 ÷ 3 = 4, so 9/12 = ${A('3/4')}.`)],
+    [/^2\/5 = 20|7\/20 \+ 2\/5/, m => x2(4, 5, /7\/20/.test(m.input) ? `Both parts × 4: 2/5 = 8/20. 7/20 + 8/20 = ${A('15/20')}.` : `Both parts × 4: 2/5 = ${A('8/20')}.`)],
+    [/then compare\.\s?25=1525715/i, () => x2(3, 5, `Both parts × 3: 2/5 = 6/15. 6/15 is ${A('less than')} 7/15.`)],
+    [/^× 10 = 230|missing numbers\.\s?× 10 = 230/i, () => x2(23, 10, `10 × ${A(58)} = 580 works the same way.`)],
+    [/ 24 × 10 = 24 tens/, () => x2(24, 10)],
+    [/42 × 10 = 10 × 35/, () => x2(42, 10)],
+    [/= 11 × 5 35 = × 5/, () => x2(11, 5)],
+    [/use 12 × 3 = 36 to work these out/i, () => x2(13, 3, `13 rows is 1 more 3 than 12 rows: 36 + 3 = 39.`)],
+    [/6 column is double the 3 column/i, () => [`4 × 3 = 4 × 6 =`, '12, 24', `24 is double 12.`]],
+    [/match each calculation to its answer\. 8 × 403,200/i, () => x2(8, 40, `The others work the same way: 4 × 8 = 32, so 4 × 800 = 3,200.`)],
+    [/35 is in the 10 times-table/i, () => isM(35, 10, `The first two facts are True. This one is ${A('False')}.`)],
+    [/circle the factors of 30\.\s?51525330421260/i, () => fp(30)], [/complete the factor pairs of 12/i, () => fp(12)],
+    [/common factors of the two numbers are 1, 3, 5 and 15/i, () => [`Circle the multiples of 15: 26, 30, 35, 45`, '30, 45', `30 is Wafa's. Tamim's number is ${A(45)}.`]],
+    [/multiples of 11\.\s?a\) 22b\) 45c\) 88d\) 121/i, () => cir(11, [22, 45, 88], `121 is 11 more than 110, so it fits too.`)],
+    [/look at the 10 column\. write the last digit|a multiple of 10 has a in the ones place/i, () => cir(10, range(1, 10).map(v => v * 10), `The ones digit is always 0.`)],
+    [/look down the 5 column/i, () => cir(5, range(1, 10).map(v => v * 5), `The numbers go up by 5. They end in 5 or 0.`)],
+    [/product in the 5 column is even/i, () => cir(5, range(1, 10).map(v => v * 5), `They end in 5 or 0. The even ones end in ${A(0)}.`)],
+    [/missing numbers in the 9 column/i, () => cir(9, range(1, 10).map(v => v * 9), `The ones digit goes down by 1 each time.`)],
+    [/missing numbers in the 4 column/i, () => cir(4, range(1, 10).map(v => v * 4))],
+    [/5 groups of 10 and 3 more is 53/i, () => [`5 tens and 3 ones. How many?`, '53', `The first one is ${A('True')}. 8 groups of 10 is 80, so the next is ${A('False')}.`]],
+    [/2s: 246910/, () => cir(2, [2, 4, 6, 9, 10], `${A(9)} does not belong in the 2s. In the 5s, it is ${A(26)}.`)],
+    [/multiples of 2 ?multiples of 9$/i, () => [`Find the common multiples of 2 and 9 to 45.`, '18, 36', `These two go in the middle.`]],
+    [/multiples of 4 ?multiples of 7/i, () => [`Find the common multiples of 4 and 7 to 60.`, '28, 56', `These two go in the middle.`]],
+    [/multiples of 5 ?multiples of 4$/i, () => [`Find the common multiples of 4 and 5 to 60.`, '20, 40, 60', `These go in the middle.`]],
+  ];
+  const wordy = t => { for (const [re, f] of BOTH) { const m = re.exec(t); if (m) return f(m); } return null; };
   function sameH(X) {
-    const { P, t, S0 } = X, at = P.at, sh = Object.keys(S0.sh || {}).map(Number), one = sh.length === 1 ? sh[0] : 0; let m;
+    const { P, t, S0 } = X, w = wordy(t); if (w) return w; const at = P.at, sh = Object.keys(S0.sh || {}).map(Number), one = sh.length === 1 ? sh[0] : 0; let m;
     if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
     if ((m = /(\d+) bundles of 10|(\d+) groups of 10 is 100/i.exec(t + ' ' + at)) && +(m[1] || m[2]) === 10) return ['There are 10 bundles. Each bundle has 10 straws. How many straws in all? Count in 10s.', '100'];
     if (one > 10 && one < 100 && /count the (?:straws|stars)|how many (?:cubes|tens)|groups of 10 and|there are \d+ straws|= tens ones|tens and ones/i.test(t) && !/true false/i.test(t) && (!at || K.has(at, one))) return [`${Math.floor(one / 10)} tens and ${one % 10} ones. How many?`, '' + one];
@@ -642,7 +686,7 @@
   }
   const primesTo = (n, a) => { const L = range(2, n).filter(isPrime); return [`Write the prime numbers to ${n}.`, L.join(', '), a ? `From ${a} to ${n}: ${L.filter(v => v >= a).map(v => A(v)).join(' ')}.` : '']; };
   function sameT(P) {
-    const t = P.t, at = P.at; let m;
+    const t = P.t, at = P.at, w = wordy(t); let m; if (w) return w;
     if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
     if ((m = /find (\d+) × (\d+)\.\s?\d/i.exec(t)) && t.includes(fm(m[1] * m[2]))) return [`${m[1]} × ${m[2]} =`, '' + m[1] * m[2]];
     if ((m = /not more than (\d+): (\d+) × (\d+) = (\d+) or/i.exec(t))) return [`${m[2]} × ${m[3]} =`, m[4], `${m[4]} is not more than ${m[1]}, so it fits.`];
