@@ -495,7 +495,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We check: which equations are true when x = 4?",
+  "goal": "We decide: which equations are true when x = 4?",
   "steps": [
    "2x + 1: 2 × 4 + 1 = 9. True.",
    "3x − 2: 3 × 4 − 2 = 10. True.",

@@ -1222,7 +1222,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We draw: a net of a cube that is not a cross.",
+  "goal": "We find: a net of a cube that is not a cross.",
   "steps": [
    "A cube has 6 faces. Draw 4 squares in a row for the 4 sides.",
    "Draw 1 square above the first square. It folds to the top.",

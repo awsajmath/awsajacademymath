@@ -1463,7 +1463,7 @@
   }
  },
  "warm-2": {
-  "goal": "We compare: 0.45 and 0.5.",
+  "goal": "We decide: how 0.45 and 0.5 compare.",
   "steps": [
    "0.5 is the same as 0.50, or 50 hundredths.",
    "0.45 is 45 hundredths.",

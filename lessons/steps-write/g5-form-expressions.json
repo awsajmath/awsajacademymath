@@ -356,7 +356,7 @@
   }
  },
  "youdo-3": {
-  "goal": "We write: each one as an expression.",
+  "goal": "We find: an expression for each one.",
   "steps": [
    "4 more than n: start with n and add 4.",
    "Double n: 2 groups of n.",

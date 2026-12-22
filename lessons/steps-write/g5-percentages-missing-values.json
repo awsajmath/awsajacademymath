@@ -1758,7 +1758,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Hamad is wrong, and find the number.",
+  "goal": "We find: why Hamad is wrong, and find the number.",
   "steps": [
    "30 is only 60% of the number. The whole must be more than 30.",
    "18 is less than 30. It cannot be the whole.",

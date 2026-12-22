@@ -642,7 +642,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: can Mo make 4 waffles?",
+  "goal": "We decide: can Mo make 4 waffles?",
   "steps": [
    "From 8 waffles to 4 waffles is ÷ 2.",
    "Flour: 140 ÷ 2 = 70 g. Mo has 100 g. Enough.",

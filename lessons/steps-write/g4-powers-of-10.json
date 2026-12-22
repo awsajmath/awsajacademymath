@@ -298,7 +298,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We explain: why 4 × 10 × 10 is not 4 × 20.",
+  "goal": "We find: why 4 × 10 × 10 is not 4 × 20.",
   "steps": [
    "10 × 10 = 100, and 10 + 10 = 20.",
    "4 × 10 × 10 is 4 × 100: the 4 moves 2 places left.",

@@ -221,7 +221,7 @@
   "answer": "52 × 28 = 1,456. 1,456 students can go."
  },
  "exit-1": {
-  "goal": "We explain: why is 47 × 63 = 423 wrong?",
+  "goal": "We find: why is 47 × 63 = 423 wrong?",
   "steps": [
    "Estimate: 47 is about 50 and 63 is about 60.",
    "50 × 60 = 3,000. 423 is far too small.",

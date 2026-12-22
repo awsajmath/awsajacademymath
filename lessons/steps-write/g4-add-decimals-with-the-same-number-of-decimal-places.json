@@ -335,7 +335,7 @@
   "answer": "3.14 + 5.78 = 8.92."
  },
  "exit-1": {
-  "goal": "We check: is 2.43 + 1.42 = 3.85 true?",
+  "goal": "We decide: is 2.43 + 1.42 = 3.85 true?",
   "steps": [
    "Hundredths: 3 + 2 = 5. It matches.",
    "Tenths: 4 + 4 = 8. It matches.",
@@ -452,7 +452,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We compare: 0.64 + 4.79 and 5.01 + 0.23.",
+  "goal": "We decide: how 0.64 + 4.79 and 5.01 + 0.23 compare.",
   "steps": [
    "Left side: 0.64 + 4.79 = 5.43.",
    "Right side: 5.01 + 0.23 = 5.24.",
@@ -825,7 +825,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: is Talal right that 1.62 + 1.18 cannot be 2.8?",
+  "goal": "We decide: is Talal right that 1.62 + 1.18 cannot be 2.8?",
   "steps": [
    "Hundredths: 2 + 8 = 10. Exchange for 1 tenth. 0 hundredths are left.",
    "Tenths: 6 + 1 + 1 = 8. Ones: 1 + 1 = 2.",

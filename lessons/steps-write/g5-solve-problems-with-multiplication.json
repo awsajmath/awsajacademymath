@@ -440,7 +440,7 @@
   }
  },
  "warm-3": {
-  "goal": "We compare: 0.7 and 0.65.",
+  "goal": "We decide: how 0.7 and 0.65 compare.",
   "steps": [
    "Look at the tenths first.",
    "0.7 has 7 tenths. 0.65 has 6 tenths.",
@@ -1558,7 +1558,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why 32 × 25 = 8 × 100.",
+  "goal": "We find: why 32 × 25 = 8 × 100.",
   "steps": [
    "32 = 8 × 4.",
    "4 × 25 = 100.",

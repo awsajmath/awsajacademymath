@@ -491,7 +491,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: does the x-coordinate stay the same on a horizontal line?",
+  "goal": "We decide: does the x-coordinate stay the same on a horizontal line?",
   "steps": [
    "Take 3 points on a horizontal line: (−2, 3), (0, 3), (4, 3).",
    "The x-coordinates are −2, 0 and 4. They change.",
@@ -1663,7 +1663,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Mo is wrong, and we find D.",
+  "goal": "We find: why Mo is wrong, and we find D.",
   "steps": [
    "D is straight below A. D has the x-coordinate of A: −5.",
    "D is level with C. D has the y-coordinate of C: −1.",

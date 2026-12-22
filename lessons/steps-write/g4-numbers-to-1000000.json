@@ -961,7 +961,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We explain: why every 6-digit number is greater than 99,999.",
+  "goal": "We find: why every 6-digit number is greater than 99,999.",
   "steps": [
    "99,999 is the greatest 5-digit number.",
    "1 more than 99,999 is the smallest 6-digit number.",

@@ -253,7 +253,7 @@
   }
  },
  "pre-1": {
-  "goal": "We compare: 0.45 and 0.5.",
+  "goal": "We decide: how 0.45 and 0.5 compare.",
   "steps": [
    "0.45 is 45 hundredths.",
    "0.5 = 0.50. That is 50 hundredths.",
@@ -321,7 +321,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We compare: 3/5 and 35%.",
+  "goal": "We decide: how 3/5 and 35% compare.",
   "steps": [
    "Make the denominator 100: 5 × 20 = 100 and 3 × 20 = 60.",
    "3/5 = 60/100 = 60%.",
@@ -683,7 +683,7 @@
   }
  },
  "youdo-0": {
-  "goal": "We compare: 0.7 and 65%.",
+  "goal": "We decide: how 0.7 and 65% compare.",
   "steps": [
    "0.7 is 7 tenths. 7 tenths = 70 hundredths.",
    "0.7 = 70%.",
@@ -865,7 +865,7 @@
   }
  },
  "youdo-1": {
-  "goal": "We compare: 1/2 and 50%.",
+  "goal": "We decide: how 1/2 and 50% compare.",
   "steps": [
    "The whole is 100%.",
    "1/2 means 1 of 2 equal parts.",

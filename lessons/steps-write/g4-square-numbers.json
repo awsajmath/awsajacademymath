@@ -1316,7 +1316,7 @@
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "youdo-7": {
-  "goal": "We explain: why 16 is a square number.",
+  "goal": "We find: why 16 is a square number.",
   "steps": [
    "A square number is a number times itself.",
    "1 × 1 = 1, 2 × 2 = 4, 3 × 3 = 9. Not 16 yet.",

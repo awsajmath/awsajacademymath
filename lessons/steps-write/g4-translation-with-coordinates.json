@@ -637,7 +637,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is Badr's new point right?",
+  "goal": "We decide: is Badr's new point right?",
   "steps": [
    "Right changes x. It does not change y.",
    "x: 3 + 4 = 7. y stays 2.",
@@ -1750,7 +1750,7 @@
   }
  },
  "youdo-12": {
-  "goal": "We explain: why Mona is wrong, and we find the new point.",
+  "goal": "We find: why Mona is wrong, and we find the new point.",
   "steps": [
    "Mona added 4 to x. That moves the point 4 right, not up.",
    "Up changes y. x stays 6.",
@@ -2013,7 +2013,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Ahmed is wrong, and we find the new point.",
+  "goal": "We find: why Ahmed is wrong, and we find the new point.",
   "steps": [
    "Ahmed added 5 to y. That moves the point 5 up, not right.",
    "Right changes x. y stays 8.",

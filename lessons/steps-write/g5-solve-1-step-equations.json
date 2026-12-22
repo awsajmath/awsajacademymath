@@ -607,7 +607,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is x = 8 right for x + 3 = 5?",
+  "goal": "We decide: is x = 8 right for x + 3 = 5?",
   "steps": [
    "Test 8: 8 + 3 = 11, not 5. Talal added 3.",
    "3 was added to x. We must undo + 3.",
@@ -815,7 +815,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We check: is x = 12 right for x − 8 = 20?",
+  "goal": "We decide: is x = 12 right for x − 8 = 20?",
   "steps": [
    "Test 12: 12 − 8 = 4. It is not 20.",
    "8 is taken away from x. The inverse of − 8 is + 8.",

@@ -939,7 +939,7 @@
   "answer": "7,305,062 = 7,000,000 + 300,000 + 5,000 + 60 + 2."
  },
  "youdo-9": {
-  "goal": "We explain: why 5,002,000 needs 2 zeros between the 5 and the 2.",
+  "goal": "We find: why 5,002,000 needs 2 zeros between the 5 and the 2.",
   "steps": [
    "The 5 is in the millions. The 2 is in the thousands.",
    "There are 2 places between them. Both are empty.",

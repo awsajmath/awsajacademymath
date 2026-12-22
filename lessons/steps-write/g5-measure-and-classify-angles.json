@@ -332,7 +332,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "youdo-7": {
-  "goal": "We explain: why Mo is wrong.",
+  "goal": "We find: why Mo is wrong.",
   "steps": [
    "An acute angle is smaller than a square corner.",
    "A 140° angle is bigger than a square corner. It cannot be acute.",

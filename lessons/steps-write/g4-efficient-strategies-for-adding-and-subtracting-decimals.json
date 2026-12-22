@@ -485,7 +485,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
-  "goal": "We choose: the best way to find 18.02 + 34.19.",
+  "goal": "We decide: the best way to find 18.02 + 34.19.",
   "steps": [
    "Counting on in 1s needs 34 jumps. Counting in 0.1s needs even more.",
    "34.19 is not close to a whole number. It is hard in my head.",

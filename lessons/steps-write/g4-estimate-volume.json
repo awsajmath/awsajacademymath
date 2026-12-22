@@ -504,7 +504,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We choose: the best estimate for the volume of a pencil case.",
+  "goal": "We decide: the best estimate for the volume of a pencil case.",
   "steps": [
    "A pencil case is about 20 cm by 8 cm by 4 cm.",
    "1 layer: 20 × 8 = 160 cubes.",

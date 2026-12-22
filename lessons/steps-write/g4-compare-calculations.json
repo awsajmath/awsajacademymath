@@ -61,7 +61,7 @@
   "answer": "4,372 rounds to 4,400."
  },
  "ido-1": {
-  "goal": "We compare: 47 + 28 and 37 + 28, then 64 + 91 and 91 + 64.",
+  "goal": "We decide: how 47 + 28 and 37 + 28 compare, then 64 + 91 and 91 + 64.",
   "steps": [
    "28 is in both. 47 is greater than 37.",
    "Add the same 28 to both. 47 + 28 has the greater total.",
@@ -274,7 +274,7 @@
   }
  },
  "pre-0": {
-  "goal": "We compare: 47 and 74.",
+  "goal": "We decide: how 47 and 74 compare.",
   "steps": [
    "47 has 4 tens. 74 has 7 tens.",
    "4 tens is less than 7 tens.",
@@ -590,7 +590,7 @@
   }
  },
  "wedo-0": {
-  "goal": "We compare: 651 − 286 and 651 − 283.",
+  "goal": "We decide: how 651 − 286 and 651 − 283 compare.",
   "steps": [
    "651 is the same in both.",
    "286 is more than 283. The first one has more taken away.",
@@ -989,7 +989,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is 564 + 478 = 563 + 479?",
+  "goal": "We decide: is 564 + 478 = 563 + 479?",
   "steps": [
    "563 is 1 less than 564.",
    "479 is 1 more than 478.",
@@ -1209,7 +1209,7 @@
   }
  },
  "wedo-3": {
-  "goal": "We check: which calculations are greater than 478 + 217?",
+  "goal": "We decide: which calculations are greater than 478 + 217?",
   "steps": [
    "478 + 218: 218 is 1 more than 217. Greater. Yes.",
    "479 + 217: 479 is 1 more than 478. Greater. Yes.",
@@ -1423,7 +1423,7 @@
   }
  },
  "youdo-0": {
-  "goal": "We compare: 345 + 120 and 345 + 150.",
+  "goal": "We decide: how 345 + 120 and 345 + 150 compare.",
   "steps": [
    "345 is the same in both.",
    "120 is less than 150.",
@@ -1617,7 +1617,7 @@
   }
  },
  "youdo-1": {
-  "goal": "We compare: 72 + 19 and 19 + 72.",
+  "goal": "We decide: how 72 + 19 and 19 + 72 compare.",
   "steps": [
    "Both have the numbers 72 and 19.",
    "Only the order is different. The total does not change.",
@@ -1774,7 +1774,7 @@
   }
  },
  "youdo-2": {
-  "goal": "We compare: 800 − 250 and 800 − 350.",
+  "goal": "We decide: how 800 − 250 and 800 − 350 compare.",
   "steps": [
    "800 is the same in both.",
    "250 is less than 350. The first one has less taken away.",
@@ -2255,7 +2255,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We compare: 789 − 593 and 889 − 593.",
+  "goal": "We decide: how 789 − 593 and 889 − 593 compare.",
   "steps": [
    "593 is taken away from both.",
    "789 is less than 889. The first one starts with less.",

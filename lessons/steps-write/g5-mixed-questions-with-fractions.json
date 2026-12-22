@@ -434,7 +434,7 @@
   }
  },
  "warm-3": {
-  "goal": "We compare: 0.7 and 0.65.",
+  "goal": "We decide: how 0.7 and 0.65 compare.",
   "steps": [
    "0.7 is 0.70.",
    "The ones are the same: 0 and 0.",

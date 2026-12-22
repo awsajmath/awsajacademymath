@@ -124,7 +124,7 @@
   "answer": "250 × 4 = 1,000."
  },
  "wedo-2": {
-  "goal": "We choose: the best estimate for a spoon.",
+  "goal": "We decide: the best estimate for a spoon.",
   "steps": [
    "500 mL is a small water bottle. Too much.",
    "50 mL is about 10 spoons. Too much.",
@@ -276,7 +276,7 @@
   }
  },
  "youdo-2": {
-  "goal": "We choose: the best estimate for a bucket.",
+  "goal": "We decide: the best estimate for a bucket.",
   "steps": [
    "10 mL is 2 spoons. Too little.",
    "100 mL is less than a cup. Too little.",
@@ -602,7 +602,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We order: bucket, spoon and cup from smallest to largest.",
+  "goal": "We decide: the order of bucket, spoon and cup, smallest to largest.",
   "steps": [
    "A spoon holds about 5 mL.",
    "A cup holds about 250 mL.",
@@ -749,7 +749,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Jaber is wrong.",
+  "goal": "We find: why Jaber is wrong.",
   "steps": [
    "200 mL is inside now. That is the volume.",
    "The jug is half full. The other half holds 200 mL too.",

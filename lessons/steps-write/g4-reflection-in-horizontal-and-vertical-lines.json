@@ -281,7 +281,7 @@
   "answer": "Yes."
  },
  "wedo-3": {
-  "goal": "We check: what Faisal says.",
+  "goal": "We decide: is Faisal right?",
   "steps": [
    "A (2, 6) reflects in x = 5. The image is at (8, 6).",
    "x changes from 2 to 8. y is 6 both times.",

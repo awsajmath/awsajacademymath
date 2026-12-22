@@ -792,7 +792,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We check: is 832 ÷ 16 = 52?",
+  "goal": "We decide: is 832 ÷ 16 = 52?",
   "steps": [
    "Check with multiplication: 16 × 52.",
    "16 × 50 = 800.",

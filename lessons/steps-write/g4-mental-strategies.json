@@ -967,7 +967,7 @@
   }
  },
  "wedo-3": {
-  "goal": "We choose: mental or column for each calculation.",
+  "goal": "We decide: mental or column for each calculation.",
   "steps": [
    "5,020 + 9,060 has many zeros. 5,000 + 9,000 = 14,000 and 20 + 60 = 80.",
    "That is easy in your head: 14,080. Mental.",

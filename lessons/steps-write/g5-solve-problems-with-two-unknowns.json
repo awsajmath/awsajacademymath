@@ -288,7 +288,7 @@
   "answer": "Each part is 6."
  },
  "wedo-3": {
-  "goal": "We check: do a = 20 and b = 20 fit?",
+  "goal": "We decide: do a = 20 and b = 20 fit?",
   "steps": [
    "20 + 20 = 40, but 20 is not 6 more than 20.",
    "Take away the 6 extra: 40 − 6 = 34.",
@@ -490,7 +490,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We check: in which pairs is y double x?",
+  "goal": "We decide: in which pairs is y double x?",
   "steps": [
    "x = 3: 2 × 3 = 6. y is 6. Yes.",
    "x = 4: 2 × 4 = 8. y is 2. No.",

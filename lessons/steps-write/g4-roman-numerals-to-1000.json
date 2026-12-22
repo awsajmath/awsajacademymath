@@ -560,145 +560,6 @@
    ]
   }
  },
- "youdo-1": {
-  "goal": "We find: 300 and 500 in Roman numerals.",
-  "steps": [
-   "C is 100. 300 is 3 hundreds. Write C 3 times.",
-   "500 is 5 hundreds. We do not write C 5 times.",
-   "500 has its own symbol. Find it on the key.",
-   "So 300 = CCC and 500 = D."
-  ],
-  "why": "We can write C 3 times, but not more. 500 has its own symbol.",
-  "say": [
-   "C is 100. D is 500.",
-   "300 is CCC.",
-   "500 is D."
-  ],
-  "answer": "300 = CCC; 500 = D.",
-  "pic": {
-   "fp": "1fs3eea",
-   "make": [
-    [
-     "Take 3 hundred counters. This is 300.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Put 1 symbol card on each hundred. Which symbol is worth 100?",
-     {
-      "k": "grp",
-      "n": 3,
-      "t": "100",
-      "as": "txt",
-      "names": "?"
-     }
-    ],
-    [
-     "Now take 5 hundreds. This is 500. Look for 1 card that is worth all 5 hundreds.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 5
-       }
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the key. Find the symbol for 100 and the symbol for 500.",
-     {
-      "k": "rom",
-      "key": true
-     }
-    ],
-    [
-     "300 is 3 hundreds. Write the symbol for 100 under each part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "300",
-        "n": [
-         3,
-         100,
-         "100",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ],
-         [
-          1,
-          1,
-          "?"
-         ],
-         [
-          2,
-          2,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "500 is 5 hundreds. We never write a symbol 4 or 5 times. 500 has its own symbol.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "500",
-        "n": [
-         5,
-         100,
-         "100",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          4,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write 300 with 3 symbols and 500 with 1 symbol.",
-     [
-      {
-       "k": "rom",
-       "key": true
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "300 = ?",
-        "500 = ?"
-       ],
-       "size": 32
-      }
-     ]
-    ]
-   ]
-  }
- },
  "youdo-3": {
   "goal": "We find: 444 in Roman numerals.",
   "steps": [
@@ -910,7 +771,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We check: is each fact True or False?",
+  "goal": "We decide: is each fact True or False?",
   "steps": [
    "CDL = 500 − 100 + 50 = 450. True.",
    "LXX = 50 + 10 + 10 = 70. True.",
@@ -1227,7 +1088,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why 40 is XL, not XXXX.",
+  "goal": "We find: why 40 is XL, not XXXX.",
   "steps": [
    "We never write the same symbol 4 times. XXXX is not allowed.",
    "L is 50. X is 10.",

@@ -796,7 +796,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We order: 3 °C, −5 °C and −1 °C from coldest to warmest.",
+  "goal": "We decide: the order of 3 °C, −5 °C and −1 °C, coldest to warmest.",
   "steps": [
    "Below 0: −5 °C and −1 °C.",
    "−5 is further below 0 than −1. −5 is colder.",

@@ -65,7 +65,7 @@
   "answer": "3 across, 4 up."
  },
  "ido-1": {
-  "goal": "We choose: the best scale for 20, 45, 60 and 90.",
+  "goal": "We decide: the best scale for 20, 45, 60 and 90.",
   "steps": [
    "The biggest number is 90.",
    "1s: 90 jumps. That is too many.",
@@ -538,7 +538,7 @@
   }
  },
  "wedo-1": {
-  "goal": "We choose: the best scale for 15, 35, 50 and 75.",
+  "goal": "We decide: the best scale for 15, 35, 50 and 75.",
   "steps": [
    "The biggest number is 75.",
    "1s: 75 jumps. That is too many.",
@@ -1459,7 +1459,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We choose: the best scale for 200, 450, 700 and 900.",
+  "goal": "We decide: the best scale for 200, 450, 700 and 900.",
   "steps": [
    "The biggest number is 900.",
    "1s: 900 jumps. That is far too many.",
@@ -1696,7 +1696,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We explain: the mistake in Ali's scale.",
+  "goal": "We find: the mistake in Ali's scale.",
   "steps": [
    "0 to 10 is 10. 10 to 20 is 10.",
    "20 to 40 is 20. This jump is too big.",

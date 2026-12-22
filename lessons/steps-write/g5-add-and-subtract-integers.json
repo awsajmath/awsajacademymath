@@ -813,7 +813,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We check: is 38,621 + 41,507 = 70,128?",
+  "goal": "We decide: is 38,621 + 41,507 = 70,128?",
   "steps": [
    "Estimate: 40,000 + 40,000 = 80,000. 70,128 is not close.",
    "Hundreds: 6 + 5 = 11. Exchange 10 hundreds for 1 thousand.",

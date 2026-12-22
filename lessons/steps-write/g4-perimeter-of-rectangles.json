@@ -506,7 +506,7 @@
   }
  },
  "wedo-3": {
-  "goal": "We check: each perimeter.",
+  "goal": "We decide: is each perimeter right?",
   "steps": [
    "5 + 3 + 5 + 3 = 16. The perimeter is 16 cm. True.",
    "4 + 2 + 4 + 2 = 12. The perimeter is 12 cm, not 6 cm. False.",
@@ -867,7 +867,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We draw: 2 rectangles with a perimeter of 18 cm.",
+  "goal": "We find: 2 rectangles with a perimeter of 18 cm.",
   "steps": [
    "Half of 18 is 9. Length + width = 9.",
    "6 + 3 = 9. Check: 6 + 3 + 6 + 3 = 18.",

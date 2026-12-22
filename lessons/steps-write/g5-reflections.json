@@ -652,7 +652,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is Rania right?",
+  "goal": "We decide: is Rania right?",
   "steps": [
    "The mirror is the y-axis. The point goes straight across.",
    "x changes from 4 to −4.",
@@ -1316,7 +1316,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We check: each reflection.",
+  "goal": "We decide: is each reflection right?",
   "steps": [
    "(5, 2) in the y-axis: x changes sign. It is (−5, 2). True.",
    "(−1, −4) in the x-axis: y changes sign. It is (−1, 4). True.",

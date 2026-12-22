@@ -731,7 +731,7 @@
   "answer": "520; 3,060."
  },
  "youdo-7": {
-  "goal": "We explain: why the 6 moves left in the pattern.",
+  "goal": "We find: why the 6 moves left in the pattern.",
   "steps": [
    "6 × 10 = 60. The 6 ones become 6 tens.",
    "6 × 100 = 600. This is × 10 again: 6 hundreds.",
@@ -1245,136 +1245,6 @@
        ]
       }
      ]
-    ]
-   ]
-  }
- },
- "warm-3": {
-  "goal": "We find: the lines of symmetry of a square.",
-  "steps": [
-   "Fold side to side and top to bottom: 2 lines.",
-   "Fold corner to corner, both ways: 2 more lines.",
-   "So 2 + 2 = 4. A square has 4 lines of symmetry."
-  ],
-  "why": "A line of symmetry folds a shape into 2 matching halves.",
-  "say": [
-   "Fold side to side.",
-   "Fold top to bottom.",
-   "Fold corner to corner."
-  ],
-  "answer": "A square has 4 lines of symmetry.",
-  "pic": {
-   "fp": "16k482",
-   "see": [
-    [
-     "Fold the square side to side, then top to bottom. The halves match. Draw these 2 lines.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "c": "y",
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ],
-        "cut": [
-         [
-          3,
-          0,
-          3,
-          6
-         ],
-         [
-          0,
-          3,
-          6,
-          3
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold corner to corner, both ways. The halves match again. Draw these 2 lines too.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "c": "y",
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ],
-        "cut": [
-         [
-          3,
-          0,
-          3,
-          6
-         ],
-         [
-          0,
-          3,
-          6,
-          3
-         ],
-         [
-          0,
-          2
-         ],
-         [
-          1,
-          3
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count the fold lines. Write how many lines of symmetry.",
-     "="
     ]
    ]
   }

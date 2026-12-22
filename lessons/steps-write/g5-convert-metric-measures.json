@@ -1392,7 +1392,7 @@
   }
  },
  "warm-1": {
-  "goal": "We choose: the best unit for a bag of rice.",
+  "goal": "We decide: the best unit for a bag of rice.",
   "steps": [
    "1 g is about 1 paper clip. That is too light.",
    "1 t is about 1 small car. That is too heavy.",

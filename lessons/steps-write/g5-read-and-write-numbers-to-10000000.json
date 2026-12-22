@@ -15,7 +15,7 @@
   "answer": "2 kilograms = 2,000 grams."
  },
  "youdo-9": {
-  "goal": "We explain: why 1,505,000 says “five hundred five thousand”.",
+  "goal": "We find: why 1,505,000 says “five hundred five thousand”.",
   "steps": [
    "Split 1,505,000 at the commas: 1 | 505 | 000.",
    "The 3 digits between the commas are one part.",

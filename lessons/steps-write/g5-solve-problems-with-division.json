@@ -1738,7 +1738,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why 22 buses are not enough.",
+  "goal": "We find: why 22 buses are not enough.",
   "steps": [
    "22 × 24 = 528. 22 buses take 528 people.",
    "532 − 528 = 4. 4 people are left.",

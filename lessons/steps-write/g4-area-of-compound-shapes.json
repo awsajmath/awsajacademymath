@@ -406,7 +406,7 @@
   "note": "A square is a special rectangle, and it is regular. The card means rectangles in general."
  },
  "warm-2": {
-  "goal": "We compare: 2/8 and 5/8.",
+  "goal": "We decide: how 2/8 and 5/8 compare.",
   "steps": [
    "Both fractions are eighths. The parts are the same size.",
    "2/8 has 2 parts. 5/8 has 5 parts.",
@@ -467,7 +467,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We draw: a compound shape with an area of 20 squares.",
+  "goal": "We find: a compound shape with an area of 20 squares.",
   "steps": [
    "Draw a 4 by 4 square: 4 × 4 = 16.",
    "Find how many more: 20 − 16 = 4 squares.",

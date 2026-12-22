@@ -576,7 +576,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We check: is each number sentence true?",
+  "goal": "We decide: is each number sentence true?",
   "steps": [
    "60 × 30 is 18 hundreds: 1,800. The card says 180. False.",
    "60 × 80 is 48 hundreds: 4,800. 4,800 ÷ 60 = 80 is True.",

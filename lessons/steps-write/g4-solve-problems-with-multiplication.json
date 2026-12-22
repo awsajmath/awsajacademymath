@@ -1121,7 +1121,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We compare: how far the truck and the train go.",
+  "goal": "We decide: which goes farther, the truck or the train?",
   "steps": [
    "Truck: 123 × 43 = 5,289 km.",
    "Train: 132 × 34 = 4,488 km.",

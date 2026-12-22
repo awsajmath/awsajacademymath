@@ -911,7 +911,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We explain: how the comma helps you read 213,640.",
+  "goal": "We find: how the comma helps you read 213,640.",
   "steps": [
    "Find the comma.",
    "The 3 digits before it count thousands.",

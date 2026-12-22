@@ -379,7 +379,7 @@
   }
  },
  "warm-1": {
-  "goal": "We choose: the best scale for 20, 40, 65 and 80.",
+  "goal": "We decide: the best scale for 20, 40, 65 and 80.",
   "steps": [
    "The biggest number is 80.",
    "1s: 80 jumps. That is too many.",

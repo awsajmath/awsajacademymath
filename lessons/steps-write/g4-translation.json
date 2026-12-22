@@ -284,7 +284,7 @@
   "answer": "the point at 4 right, 2 up from A"
  },
  "warm-2": {
-  "goal": "We write: 0.35 as a fraction.",
+  "goal": "We find: 0.35 as a fraction.",
   "steps": [
    "0.35 has 3 tenths and 5 hundredths.",
    "3 tenths is the same as 30 hundredths. There are 5 more hundredths.",

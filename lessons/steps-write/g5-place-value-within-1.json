@@ -483,7 +483,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We check: is each sentence true?",
+  "goal": "We decide: is each sentence true?",
   "steps": [
    "0.07 is 7 hundredths, not 7 tenths: False.",
    "10 thousandths = 0.010 = 0.01, 1 hundredth: True.",
@@ -751,7 +751,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Jassim is wrong.",
+  "goal": "We find: why Jassim is wrong.",
   "steps": [
    "Jassim compares 7 and 1, but they are in different places.",
    "Write both numbers in hundredths.",

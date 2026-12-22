@@ -608,7 +608,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We compare: the price of one can.",
+  "goal": "We find: the price of one can.",
   "steps": [
    "Shop A: 23.40 ÷ 5 = 4.68. One can is QR 4.68.",
    "Shop B: 14.01 ÷ 3 = 4.67. One can is QR 4.67.",

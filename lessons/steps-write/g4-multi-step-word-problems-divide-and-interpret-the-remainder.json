@@ -330,7 +330,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We check: are 7 vans enough?",
+  "goal": "We decide: are 7 vans enough?",
   "steps": [
    "38 ÷ 5 = 7 r 3.",
    "7 vans hold 7 × 5 = 35 people.",

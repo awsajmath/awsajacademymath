@@ -75,7 +75,7 @@
   "answer": "4,862 rounds to 4,900."
  },
  "ido-2": {
-  "goal": "We write: the words as an equation.",
+  "goal": "We find: an equation for the words.",
   "steps": [
    "Multiply n by 2. We write 2n.",
    "Then add 5.",
@@ -386,7 +386,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: does x + 3 mean 3 lots of x?",
+  "goal": "We decide: does x + 3 mean 3 lots of x?",
   "steps": [
    "x + 3 is one x and 3 more.",
    "3 lots of x is 3 groups of x: x + x + x.",
@@ -990,7 +990,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We write: the words as an equation.",
+  "goal": "We find: an equation for the words.",
   "steps": [
    "Multiply n by 3. We write 3n.",
    "Then subtract 4.",
@@ -1247,7 +1247,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We write: an equation for the cost.",
+  "goal": "We find: an equation for the cost.",
   "steps": [
    "5 pens at QR p each: 5 × p. We write 5p.",
    "Then add 3 for the ruler.",
@@ -1584,7 +1584,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: is 3 + 2n = 17 right for the words?",
+  "goal": "We decide: is 3 + 2n = 17 right for the words?",
   "steps": [
    "The words: n times 2 is 2n. Then add 3: 2n + 3.",
    "Badr writes the same 2 parts in a new order.",

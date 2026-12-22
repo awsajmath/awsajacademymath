@@ -819,7 +819,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We compare: 181 × 24 and 112 × 63.",
+  "goal": "We decide: how 181 × 24 and 112 × 63 compare.",
   "steps": [
    "181 × 24: 3,620 + 724 = 4,344.",
    "112 × 63: 6,720 + 336 = 7,056.",
@@ -1389,7 +1389,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why we write a 0 in the tens row of 345 × 23.",
+  "goal": "We find: why we write a 0 in the tens row of 345 × 23.",
   "steps": [
    "The 2 in 23 is 2 tens. It is worth 20.",
    "345 × 2 = 690.",

@@ -1552,7 +1552,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why 20% of 150 is not 150 ÷ 20.",
+  "goal": "We find: why 20% of 150 is not 150 ÷ 20.",
   "steps": [
    "10% of 150: 150 ÷ 10 = 15.",
    "20% is 2 parts of 10%: 2 × 15.",

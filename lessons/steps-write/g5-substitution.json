@@ -341,7 +341,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is 2a = 25 when a = 5?",
+  "goal": "We decide: is 2a = 25 when a = 5?",
   "steps": [
    "2a means 2 × a.",
    "Khadija put the digits 2 and 5 side by side. That is not 2 × 5.",
@@ -473,7 +473,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We check: which expressions are 16 when y = 8?",
+  "goal": "We decide: which expressions are 16 when y = 8?",
   "steps": [
    "2y: 2 × 8 = 16. Yes.",
    "y + 8: 8 + 8 = 16. Yes.",
@@ -675,7 +675,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: is 3a + 1 = 4 when a = 4?",
+  "goal": "We decide: is 3a + 1 = 4 when a = 4?",
   "steps": [
    "The problem gives a = 4. Dhiyab used a = 1.",
    "3a means 3 × a. 3 × 4 = 12.",

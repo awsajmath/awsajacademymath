@@ -77,7 +77,7 @@
   "answer": "The next number is 9."
  },
  "pre-0": {
-  "goal": "We write: the point as an ordered pair.",
+  "goal": "We find: the ordered pair for the point.",
   "steps": [
    "Across comes first: 2.",
    "Up comes second: 6.",

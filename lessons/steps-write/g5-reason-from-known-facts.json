@@ -615,7 +615,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is each number sentence True or False?",
+  "goal": "We decide: is each number sentence True or False?",
   "steps": [
    "6,000 − 2,000 = 4,000.",
    "5,999 − 1,999: both numbers are 1 less. The difference is still 4,000. True.",
@@ -1961,7 +1961,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Esraa is wrong.",
+  "goal": "We find: why Esraa is wrong.",
   "steps": [
    "Esraa takes 9 from 309 but adds 9 to 834. The difference changes.",
    "Take 9 from both numbers. 309 − 9 = 300.",

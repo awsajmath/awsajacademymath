@@ -459,7 +459,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: does 5.08 have 8 tenths?",
+  "goal": "We decide: does 5.08 have 8 tenths?",
   "steps": [
    "Write 5.08 in a chart: 5 ones, 0 tenths, 8 hundredths.",
    "The 8 is in the hundredths column.",

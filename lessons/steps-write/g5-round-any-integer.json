@@ -1257,7 +1257,7 @@
   }
  },
  "warm-1": {
-  "goal": "We compare: 543 and 554.",
+  "goal": "We decide: how 543 and 554 compare.",
   "steps": [
    "Hundreds: 5 and 5. They are the same.",
    "Tens: 4 tens is less than 5 tens.",

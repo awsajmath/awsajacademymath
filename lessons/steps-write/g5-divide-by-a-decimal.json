@@ -377,7 +377,7 @@
   }
  },
  "warm-1": {
-  "goal": "We compare: 0.38 and 0.4.",
+  "goal": "We decide: how 0.38 and 0.4 compare.",
   "steps": [
    "0.38 is 38 hundredths.",
    "0.4 is 4 tenths. That is 40 hundredths.",
@@ -1256,7 +1256,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We check: is 3 ÷ 0.5 = 1.5?",
+  "goal": "We decide: is 3 ÷ 0.5 = 1.5?",
   "steps": [
    "0.5 is 1 half. 2 halves make 1 whole.",
    "3 has 3 wholes. That is 3 groups of 2 halves.",

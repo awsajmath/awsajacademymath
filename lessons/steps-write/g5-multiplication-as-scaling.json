@@ -139,7 +139,7 @@
   "answer": "5/8"
  },
  "exit-1": {
-  "goal": "We compare: 9/4 × 40 and 40.",
+  "goal": "We decide: how 9/4 × 40 and 40 compare.",
   "steps": [
    "Compare 9/4 with 1. 4/4 is 1 whole. 9/4 is more than 2 wholes.",
    "1 × 40 is 40.",
@@ -332,7 +332,7 @@
   }
  },
  "ido-2": {
-  "goal": "We compare: 3/4 × 8 and 8.",
+  "goal": "We decide: how 3/4 × 8 and 8 compare.",
   "steps": [
    "Compare 3/4 with 1. 4/4 is 1 whole. 3/4 is less than 1.",
    "1 × 8 is 8.",
@@ -583,7 +583,7 @@
   }
  },
  "wedo-0": {
-  "goal": "We compare: 5/4 × 10 and 10.",
+  "goal": "We decide: how 5/4 × 10 and 10 compare.",
   "steps": [
    "Compare 5/4 with 1. 4/4 is 1 whole. 5/4 is 1/4 more than 1.",
    "1 × 10 is 10.",
@@ -773,7 +773,7 @@
   }
  },
  "wedo-1": {
-  "goal": "We compare: 2/3 × 9 and 9.",
+  "goal": "We decide: how 2/3 × 9 and 9 compare.",
   "steps": [
    "Compare 2/3 with 1. 3/3 is 1 whole. 2/3 is less than 1.",
    "1 × 9 is 9.",
@@ -934,7 +934,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We compare: 4/4 × 12 and 12.",
+  "goal": "We decide: how 4/4 × 12 and 12 compare.",
   "steps": [
    "Compare 4/4 with 1. 4 fourths make 1 whole. 4/4 is 1.",
    "1 × 12 is 12.",
@@ -1090,7 +1090,7 @@
   }
  },
  "youdo-2": {
-  "goal": "We compare: 1/3 × 7 and 7.",
+  "goal": "We decide: how 1/3 × 7 and 7 compare.",
   "steps": [
    "Compare 1/3 with 1. 3/3 is 1 whole. 1/3 is less than 1.",
    "1 × 7 is 7.",
@@ -1273,7 +1273,7 @@
   }
  },
  "youdo-3": {
-  "goal": "We compare: 6/5 × 20 and 20.",
+  "goal": "We decide: how 6/5 × 20 and 20 compare.",
   "steps": [
    "Compare 6/5 with 1. 5/5 is 1 whole. 6/5 is 1/5 more than 1.",
    "1 × 20 is 20.",

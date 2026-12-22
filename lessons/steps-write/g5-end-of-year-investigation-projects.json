@@ -936,7 +936,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: did most students choose swimming?",
+  "goal": "We decide: did most students choose swimming?",
   "steps": [
    "\"Most\" means the greatest number.",
    "Swimming has 4 students.",

@@ -272,7 +272,7 @@
   }
  },
  "wedo-0": {
-  "goal": "We check: is 5,485 + 4,410 = 9,895 correct?",
+  "goal": "We decide: is 5,485 + 4,410 = 9,895 correct?",
   "steps": [
    "The whole is 9,895. Take away the part 4,410.",
    "Ones: 5 − 0 = 5. Tens: 9 − 1 = 8.",

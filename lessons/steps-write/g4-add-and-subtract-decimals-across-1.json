@@ -371,7 +371,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is 0.9 + 0.4 = 0.13?",
+  "goal": "We decide: is 0.9 + 0.4 = 0.13?",
   "steps": [
    "0.9 is 9 tenths and 0.4 is 4 tenths. 9 + 4 = 13 tenths.",
    "10 tenths make 1 whole. 3 tenths are left.",
@@ -893,7 +893,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We check: is 1.78 − 0.8 more than 1?",
+  "goal": "We decide: is 1.78 − 0.8 more than 1?",
   "steps": [
    "0.8 is 0.80. 0.80 is more than 0.78.",
    "1.78 − 0.78 = 1. We must take 0.02 more.",

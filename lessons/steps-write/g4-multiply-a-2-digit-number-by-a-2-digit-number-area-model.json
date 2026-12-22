@@ -457,7 +457,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We check: is 23 × 57 the same as 20 × 50 + 3 × 7?",
+  "goal": "We decide: is 23 × 57 the same as 20 × 50 + 3 × 7?",
   "steps": [
    "23 × 57 has 4 parts.",
    "Eman has 20 × 50 = 1,000 and 3 × 7 = 21.",

@@ -401,7 +401,7 @@
   }
  },
  "wedo-0": {
-  "goal": "We show: each fraction as a division.",
+  "goal": "We find: each fraction as a division.",
   "steps": [
    "A fraction is top number ÷ bottom number.",
    "2/3 is 2 wholes shared into 3. 4/7 is 4 wholes shared into 7.",
@@ -1430,7 +1430,7 @@
   }
  },
  "youdo-0": {
-  "goal": "We show: each fraction as a division.",
+  "goal": "We find: each fraction as a division.",
   "steps": [
    "Write the top number first. It is the number of wholes.",
    "Write ÷.",
@@ -2224,7 +2224,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We compare: how much pizza each friend gets.",
+  "goal": "We find: how much pizza each friend gets.",
   "steps": [
    "4 friends share 3 pizzas: 3 ÷ 4 = 0.75 each.",
    "5 friends share 4 pizzas: 4 ÷ 5 = 0.8 each.",

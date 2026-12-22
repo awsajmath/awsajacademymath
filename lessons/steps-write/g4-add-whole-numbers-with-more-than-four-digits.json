@@ -615,7 +615,7 @@
   "note": "The jumps on the line are not to scale. They are a sketch."
  },
  "youdo-4": {
-  "goal": "We check: which sums are greater than 50,000?",
+  "goal": "We decide: which sums are greater than 50,000?",
   "steps": [
    "a) 23,000 + 26,500 = 49,500. Less. No.",
    "b) 31,250 + 19,800 = 51,050. Greater. Yes.",

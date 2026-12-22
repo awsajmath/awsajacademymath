@@ -409,7 +409,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We write: one step that does the same as two steps.",
+  "goal": "We find: one step that does the same as two steps.",
   "steps": [
    "× 5 then × 2: input 1 gives 10. Input 2 gives 20.",
    "+ 12 then − 2: input 1 gives 11. Input 2 gives 12.",

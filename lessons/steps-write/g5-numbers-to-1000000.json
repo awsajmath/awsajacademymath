@@ -780,7 +780,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We explain: why the 7 has a different value in 274,815 and 27,481.",
+  "goal": "We find: why the 7 has a different value in 274,815 and 27,481.",
   "steps": [
    "In 274,815 the 7 is in the ten thousands place.",
    "In 27,481 the 7 is in the thousands place.",

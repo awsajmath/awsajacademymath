@@ -1143,7 +1143,7 @@
   "answer": "4,350; 3,350 books"
  },
  "youdo-9": {
-  "goal": "We explain: why 3,050 has a 0 in the hundreds place.",
+  "goal": "We find: why 3,050 has a 0 in the hundreds place.",
   "steps": [
    "Write 3,050 in a chart: Th 3, H 0, T 5, O 0.",
    "Without the first 0 we read 350. The 3 is worth only 300.",

@@ -175,7 +175,7 @@
   "answer": "15 is 3 times as big as 5."
  },
  "wedo-2": {
-  "goal": "We check: does scale factor 3 mean add 3?",
+  "goal": "We decide: does scale factor 3 mean add 3?",
   "steps": [
    "Scale factor 3 means 3 times as long.",
    "A 4 cm side becomes 4 × 3 = 12 cm.",

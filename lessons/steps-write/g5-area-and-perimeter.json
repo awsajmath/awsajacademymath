@@ -244,7 +244,7 @@
   "answer": "345 × 6 = 2,070."
  },
  "pre-2": {
-  "goal": "We choose: area or perimeter.",
+  "goal": "We decide: area or perimeter.",
   "steps": [
    "Area is the space inside a shape.",
    "The question asks for the distance around the shape.",

@@ -575,7 +575,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why 263 ÷ 3 = 86 r 5 is wrong.",
+  "goal": "We find: why 263 ÷ 3 = 86 r 5 is wrong.",
   "steps": [
    "Saad has 5 left over. 5 is more than 3.",
    "1 more group of 3 fits. Add 1 to the 86 groups.",

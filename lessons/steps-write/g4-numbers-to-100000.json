@@ -991,7 +991,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We explain: why 30,500 and 3,500 are not the same.",
+  "goal": "We find: why 30,500 and 3,500 are not the same.",
   "steps": [
    "In 3,500 the 3 is in the thousands. It is worth 3,000.",
    "In 30,500 the 0 holds the thousands. The 3 is in the ten thousands.",
@@ -1261,7 +1261,7 @@
   "note": "The ones place in 2,050 is empty too. The card asks only about hundreds or tens."
  },
  "warm-2": {
-  "goal": "We choose: the unit for the mass of an apple.",
+  "goal": "We decide: the unit for the mass of an apple.",
   "steps": [
    "Mass is how heavy a thing is. L and m do not measure mass.",
    "kg is for heavy things. An apple is much lighter than 1 kg.",

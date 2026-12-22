@@ -314,7 +314,7 @@
   }
  },
  "wedo-1": {
-  "goal": "We check: is 68,945 − 34,758 = 34,213?",
+  "goal": "We decide: is 68,945 − 34,758 = 34,213?",
   "steps": [
    "Ones: 5 − 8. Exchange 1 ten for 10 ones: 15 − 8 = 7.",
    "Tens: 3 − 5. Exchange 1 hundred for 10 tens: 13 − 5 = 8.",

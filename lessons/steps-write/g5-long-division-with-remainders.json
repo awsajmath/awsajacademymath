@@ -300,7 +300,7 @@
   }
  },
  "wedo-1": {
-  "goal": "We check: is 835 ÷ 17 = 48 r 19?",
+  "goal": "We decide: is 835 ÷ 17 = 48 r 19?",
   "steps": [
    "A remainder must be less than 17.",
    "19 is greater than 17. 1 more group of 17 fits.",
@@ -451,7 +451,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We choose: how many boxes are needed for all the cupcakes.",
+  "goal": "We decide: how many boxes are needed for all the cupcakes.",
   "steps": [
    "38 tens hold two 15s. 38 − 30 = 8 tens left.",
    "Bring down the 0: 80. 5 × 15 = 75. 80 − 75 = 5.",

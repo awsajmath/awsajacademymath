@@ -653,7 +653,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: a faster way to find the difference between 54 and −47.",
+  "goal": "We find: a faster way to find the difference between 54 and −47.",
   "steps": [
    "Jump from 54 to 0. That is 54.",
    "Jump from 0 to −47. That is 47.",

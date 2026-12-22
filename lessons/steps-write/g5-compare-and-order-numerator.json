@@ -403,7 +403,7 @@
   "answer": "The next term is 14."
  },
  "pre-2": {
-  "goal": "We compare: 7/12 and 1/2.",
+  "goal": "We decide: how 7/12 and 1/2 compare.",
   "steps": [
    "Half of 12 is 6. 1/2 = 6/12.",
    "Compare 7 parts with 6 parts. 7 is more than 6.",

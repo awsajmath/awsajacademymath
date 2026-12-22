@@ -1934,7 +1934,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We explain: why Omar's pie chart is wrong.",
+  "goal": "We find: why Omar's pie chart is wrong.",
   "steps": [
    "A full pie chart is 360°.",
    "Add 3 angles: 100 + 50 + 30 = 180.",
