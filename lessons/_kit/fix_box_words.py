@@ -22,7 +22,7 @@ def rows(name='box_words.tsv'):
     for l in open(os.path.join(B, name), encoding='utf-8'):
         if l.strip() and not l.startswith('#'):
             s, q, old, new = l.rstrip('\n').split('\t') if name == 'box_words.tsv' else ['', *l.rstrip('\n').split('\t')]
-            out.append((s, q if q.startswith('@') else norm(q), old, new.split('|')))
+            out.append((s, q if q.startswith('@') else '=' + norm(q[1:]) if q.startswith('=') else norm(q), old, new.split('|')))
     return out
 
 
@@ -66,26 +66,35 @@ def draw(an, b, grade):
     return wide(an, b) if slide else blank(an, b)
 
 
+def answer(h, a, z, keys, q):
+    """the answer the page gives for the problem at h[a:z]: the slide's answer line, the answers list or the sheet's key."""
+    m = re.search(r'<div class="answer[^>]*>(.*?)</div>|<span class="a">(.*?)</span></li>', h[a:z], re.S)
+    t = (m.group(1) or m.group(2) or '') if m else str(keys.get(q.group(1), '')) if q else ''
+    return re.sub(r'^\s*Answer:', '', re.sub(r'<[^>]+>', ' ', re.sub(r'(\d)</span>\s*<span class="dp">\.</span>\s*(\d)', r'\1.\2', t)))
+
+
 def fix_page(h, slug, part, table):
     import answer_boxes as AB, render_html as RH
     m = re.match(r'(pk|k|g[1-5])-', slug); grade = AB.GRADE_OF.get(m.group(1)) if m else None
     if grade: RH.GRADE = grade
     done, slides = [], part == 'index'
     mine = [r for r in table if slug.startswith(r[0])]
+    keys = json.loads((re.search(r'id="aw-key">(.*?)</script>', h) or [0, '{}'])[1]).get('q', {})
     for a, z in reversed(F.cells(h, slides)):
         c = h[a:z]
         bs = [m for m in F.BOX.finditer(F.SVG.sub(lambda m: ' ' * len(m.group(0)), c)) if F.val(m.group(0))]
         if not bs: continue
         old, w = '|'.join(H.unescape(F.val(m.group(0))) for m in bs), norm(F.words(c))
         q = re.match(r'<div data-q="([^"]*)"', c)
+        ans = norm(answer(h, a, z, keys, q))
         hit = next((r for r in mine if r[2] == old and len(r[3]) == len(bs) and
-                    (r[1] == f'@{part}:{q.group(1) if q else ""}' if r[1][0] == '@' else r[1] in w)), None)
+                    (r[1] == f'@{part}:{q.group(1) if q else ""}' if r[1][0] == '@' else
+                     ans.startswith(r[1][1:]) if r[1][0] == '=' else r[1] in w)), None)
         if not hit: continue
         for m, an in reversed(list(zip(bs, hit[3]))):
             if H.unescape(F.val(m.group(0))) != an:
                 c = c[:m.start()] + draw(an, m.group(0), grade) + c[m.end():]
-        an = re.search(r'<div class="answer[^>]*>(.*?)</div>|<span class="a">(.*?)</span></li>', h[a:z], re.S)
-        done.append((hit, old, w[-90:], re.sub(r'<[^>]+>', ' ', (an.group(1) or an.group(2)) if an else ''), q.group(1) if q else ''))
+        done.append((hit, old, w[-90:], ans, q.group(1) if q else ''))
         h = h[:a] + c + h[z:]
     return h, done
 

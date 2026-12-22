@@ -4018,8 +4018,23 @@
     const sgn = (s, k) => { const b2 = [...String(data.src.prompt || '').matchAll(/□/g)][k], af = b2 ? String(data.src.prompt).slice(b2.index + 1) : '';
       return /[<>]/.test(s) && !/^\s*=/.test(af) ? /[<>]/.exec(s)[0] : ''; };
     if (nbx > 1 && seg.length === nbx && seg.every((s, k) => sgn(s, k) || /^[\d,.]+$/.test(ansCore(s)))) return sgn(seg[i], i) || ansCore(seg[i]);
+    // several boxes and nothing on the page that says which part goes where: only an answer with one part per box fills them
+    // ("VII · XII · XXIII", "XL = 40 · VI = 6 · XLVI = 46"), else they stay empty. Never the whole key in box 1, never the
+    // next number of the key in a box it does not belong to ("36. 1.2 × 0.3 = 0.36" put 0.3 in box 3)
+    if (nbx > 1 && !data.src.example) return oneEach(data.src.answer, nbx, i, data.src.prompt);
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
+  }
+  function oneEach(answer, n, i, prompt) {
+    if (/_{2,}/.test(prompt || '')) return '';                                          // a writing line takes one part of the key too
+    const t = clean(answer || '').replace(/^answer:\s*/i, '').trim().replace(/\.$/, ''), ok = v => /^[\u2212-]?[\d,.]*\d$|^[IVXLCDM]+$|^[<>=]$/.test(v);
+    const val = x => { x = x.trim(); if (/=\s*\S/.test(x) && !/[a-z]{4}[^=]*=/i.test(x)) x = x.slice(x.lastIndexOf('=') + 1).trim(); return x.replace(/^QR\s+/, ''); };
+    for (const sep of [/\s+·\s+/, /[.;]\s+/, /[,;]\s+/]) { const seg = t.split(sep).map(val); if (seg.length === n && seg.every(ok)) return seg[i]; }
+    // a sentence with one number per box: "2 ÷ 3. 4 ÷ 7. 3\u20445", "Between 50 and 60. About 58 (57, 58 or 59)". Not a fraction
+    // whose bar was lost ("610" for 6 tenths), a place value in words ("4 hundredths") or an expression ("2x and x + 2")
+    const w = t.replace(/\([^)]*\)/g, ' '), ns = w.match(/\d[\d,]*(?:\.\d+)?/g) || [];
+    if (ns.length !== n || /[=<>:]|\d[nxyab]\b|\b[nxy]\b|\d (?:ones?|tens?|hundreds?|thousands?|tenths?|hundredths?|thousandths?)\b/.test(w) || /\u2044/.test(prompt || '') && !/\u2044/.test(w)) return '';
+    return ns[i].replace(/,$/, '');
   }
   function ansBox(b, i, data) {
     const v = ansVal(data, i);
@@ -4043,6 +4058,7 @@
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
         if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v)) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
+        else if (!v && st.boxes.length > 1) { b.el.classList.add('ps-filled'); return; }      // which part goes here is not known: it stays empty
         else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${esc(v || '✓')}</span></span>`;
         b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
         b.el.classList.add('ps-filled');
@@ -4685,6 +4701,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),

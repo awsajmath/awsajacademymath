@@ -352,7 +352,7 @@ k-compare-numbers	6 0	0	>
 k-compare-numbers	1 2 9 4	2|9	<|>
 k-less-than-greater-than-equal-to	4 4	4	=
 k-less-than-greater-than-equal-to	Draw towers to show 1 is less than 3. 1 3	3	<
-k-less-than-greater-than-equal-to	7 9	9	<
+k-less-than-greater-than-equal-to	Write or 7 9	9	<
 k-less-than-greater-than-equal-to	Draw towers to show 4 is greater than 3. 4 3	3	>
 k-less-than-greater-than-equal-to	5 3	3	>
 k-less-than-greater-than-equal-to	6 6	6	=
@@ -410,3 +410,136 @@ g5-solve-problems-with-coordinates	The 2 lines cross at M. Find M.	2|1	2|-1
 g5-solve-problems-with-coordinates	ABCD is a rectangle. Find D.	4|3	-4|-3
 g5-solve-problems-with-coordinates	A is (−4, 6), B is (5, 6), C is (5, −3). Find D.	4|3	-4|-3
 g5-translations	right and 5 squares down. Write the new coordinates.	6|2	6|-2
+k-part-whole-model	The whole is at the bottom	7	8
+k-the-number-line-to-100	The number after 85 is	84	86
+k-the-number-line-to-100	The number after 67 is	63	68
+k-the-number-line-to-100	28 is at	28|65|92	C|A|B
+k-count-objects-from-a-larger-group	Noor needs cubes	7	4
+k-compare-any-two-numbers	Count. Write or 30 60	60	<
+k-compare-numbers-with-the-same-number-of-tens	Count. Write or 32 35	35	<
+k-number-bonds-within-10	Find 2 ways to make 4	3|1|3|1	3|1|2|2
+k-write-number-sentences	Find 2 ways to make 4	3|1|3|1	3|1|2|2
+k-add-or-subtract	eats 1 more	7|8|7	7|7|6
+g2-use-arrays	two multiplications for the array	3|4|12|3|4|12	3|4|12|4|3|12
+g2-use-arrays	14 counters	4|3	2|7
+g1-find-a-quarter	Halve 12. Then halve again	6	3
+g1-order-objects-and-numbers	has the most. has the fewest	40|32	Omar|Rami
+g1-count-edges-on-3d-shapes	number of edges	0|1|8|12	B|D|C|A
+g1-count-sides-on-2d-shapes	Order the letters	6|5|8|3	D|B|A|C
+g1-count-vertices-on-3d-shapes	Write the letters	4|6|8|10	D|C|A|B
+g1-sort-2d-shapes	Fewest sides first	3|4|5|6	B|D|C|A
+g1-sort-2d-shapes	Order by number of sides	0|3|4|5|8	E|D|B|A|C
+g1-shape-patterns-with-turns	The shape makes a turn counterclockwise	2	quarter
+g1-tell-the-time-to-5-minutes	What time is it?	4	quarter past 4
+g1-two-step-problems	My change is QR 16	16	4
+g1-recognise-a-quarter	Color 1 fourth. Write the fraction	1	4
+g1-recognise-2d-and-3d-shapes	This is a square	3	cube
+g1-hours-in-a-day	What time does the clock show	8	8:00
+g2-tell-the-time-to-the-minute	What time does the clock show	20	8:20
+g2-compare-lengths	98 cm Omar 109 cm	98|109|112	98 cm|109 cm|112 cm
+g2-compare-lengths	Start with the longest. 60 mm	8|7|60	8 cm|7 cm|60 mm
+g2-compare-capacity-and-volume	300 mL 1 L 750 mL	1|750|300	1 L|750 mL|300 mL
+g2-compare-mass	1 kg 400 g 3 kg	400|1|3	400 g|1 kg|3 kg
+g2-metres-centimetres-and-millimetres	3 m 2 cm 98 cm	2|98|3	2 cm|98 cm|3 m
+g2-use-am-and-pm	Start with the earliest	10:00|2:00|8:00	10:00 a.m.|2:00 p.m.|8:00 p.m.
+g2-use-am-and-pm	Start with the earliest	7:15|12:10|10:04	7:15 a.m.|12:10 p.m.|10:04 p.m.
+g2-draw-polygons	Write the name of the shape	5	pentagon
+g2-hundreds-tens-and-ones	Write 2 numbers Mo can make	2|2	330|321
+g2-multiples-of-5-and-10	Aisha's mistake	469	470
+g2-recognise-and-describe-2d-shapes	Write the name of the shape	4	quadrilateral
+g2-understand-the-denominators	The parts are not	1	equal
+g2-understand-the-denominators	Write the fraction shaded	1	2
+g3-convert-between-analogue-and-digital-times	a.m. or p.m.	2|7:00	2|morning
+g3-convert-mixed-numbers-to-improper	Count the parts in the wholes	10	13
+g3-divide-by-10	Wafa divides 150 by 10	10|10|15	10|15|15
+g3-draw-2-d-shapes-on-a-grid	=a rectangle	4	rectangle
+g3-draw-2-d-shapes-on-a-grid	=a square	4	square
+g3-draw-2-d-shapes-on-a-grid	=a triangle	3	triangle
+g3-draw-2-d-shapes-on-a-grid	Write the other 2	2|5|2|5	2|5|4|5
+g3-draw-2-d-shapes-on-a-grid	You spend QR 1 and 50 dh	3	QR 3 and 50 dh
+g3-draw-scaled-picture-and-bar-graphs	Class D has QR 35	3	3 1/2
+g3-equivalent-fractions-on-a-number-line	Find the fraction equal to 1 3	1	4
+g3-estimate-with-money	Is QR 12 enough	6	12
+g3-halves-and-quarters-as-decimals	Shade 1 4 of the hundred square	25	0.25
+g3-halves-and-quarters-as-decimals	as a fraction	1|25	1|4
+g3-measure-to-the-half-and-quarter-inch	=2 1 4 inches	4	2 1/4
+g3-measure-to-the-half-and-quarter-inch	=4 3 4 inches	4	4 3/4
+g3-measure-to-the-half-and-quarter-inch	=3 1 4 inches	4	3 1/4
+g3-measure-to-the-half-and-quarter-inch	=2 3 4 inches	4	2 3/4
+g3-measure-to-the-half-and-quarter-inch	=2 1 2 inches	2	2 1/2
+g3-measure-to-the-half-and-quarter-inch	=1 1 2 inches	2	1 1/2
+g3-measure-to-the-half-and-quarter-inch	=4 1 2 inches	2	4 1/2
+g3-measure-to-the-half-and-quarter-inch	=3 3 4 inches	4	3 3/4
+g3-measure-to-the-half-and-quarter-inch	=5 1 4 inches	4	5 1/4
+g3-measure-to-the-half-and-quarter-inch	=It starts at 1	2	2 1/2
+g3-measure-to-the-half-and-quarter-inch	Measure the crayon to the nearest quarter inch	4	1 3/4
+g3-patterns-on-the-multiplication-table	The ones go by 1	45	down
+g3-polygons	Write the name. It is a	6	hexagon
+g3-pounds-tens-ones-and-pence	Huda has a QR 5 note	5|75	6|95
+g3-roman-numerals	XXXXVIIII	49	XLIX
+g3-roman-numerals	XXXXVIIII	9	XLIX
+g3-subtract-from-whole-amounts	Hamad says 3	13	13/5
+g3-tenths-as-fractions	Not shaded	7|3	7/10|3/10
+g3-make-a-whole-with-tenths	How much is shaded	3|7	0.3|0.7
+g4-common-multiples	Bus A leaves school	8:30|30|10|15	8:20|8:30|8:30|8:30
+g4-compare-and-order-fractions-greater-than-1	Who has more juice	3|2	Omar|3 > 2
+g4-compare-and-order-numbers-to-1000000	The first different column	2|4	hundreds|right
+g4-equivalent-fractions-and-decimals-hundredths	=9 100	9|100|0	9|100|0.09
+g4-equivalent-fractions-and-decimals-hundredths	=27 100	27|100|0	27|100|0.27
+g4-equivalent-fractions-and-decimals-hundredths	=63 100	63|100|0	63|100|0.63
+g4-equivalent-fractions-and-decimals-hundredths	=5 100	5|100|0	5|100|0.05
+g4-convert-units-of-length	Order from shortest to longest	150|1,800|2	150 cm|1,800 mm|2 m
+g4-multi-step-word-problems-divide	5 14 ÷ 4	3	3 r 2
+g4-multi-step-word-problems-divide	6 29 ÷ 6	4	4 r 5
+g4-solve-problems-with-multiplication-and-division	7 26 ÷ 4	6	6 r 2
+g4-multiply-a-mixed-number-by-an-integer	Find the missing number	9	3
+g4-read-and-interpret-tables	The winner is	8	Rami
+g4-recognise-equivalent-fractions	common factors of 20 and 24	1	1, 2, 4
+g5-1-step-function-machines	=+ 15	15	+ 15
+g5-1-step-function-machines	Lulwa says the rule	3|3	×|3
+g5-1-step-function-machines	=× 5	5	× 5
+g5-2-step-function-machines	Same output	24	× 24
+g5-2-step-function-machines	Write one step that gives the same output	10|10|4	× 10|+ 10|× 4
+g5-add-and-subtract-decimals	Plank C is	1.12|0.56	0.975|2.655
+g5-angles-in-a-triangle	Amal says b	50	line
+g5-calculate-angles	Saad says b	180	point
+g5-find-the-area-of-a-rectangle-with-fraction	=3 8 m	8	3/8
+g5-find-the-area-of-a-rectangle-with-fraction	=2 10 m	10	2/10
+g5-find-the-area-of-a-rectangle-with-fraction	=3 4 m	4	3/4
+g5-find-the-area-of-a-rectangle-with-fraction	Find the shaded area	12	6/12
+g5-find-the-area-of-a-rectangle-with-fraction	=9 16 ft	16	9/16
+g5-find-the-area-of-a-rectangle-with-fraction	=3 10 m	10	3/10
+g5-form-equations	I multiply it by 4. I add 3	23	4m + 3
+g5-form-expressions	Majid has some frogs	2	f + 2
+g5-form-expressions	3y + 4 + 2y	5	5y + 4
+g5-form-expressions	Joud has some stickers	5	s + 5
+g5-form-expressions	4b + 1 + 2b	6	6b + 1
+g5-form-expressions	3a + 2 + a + a	5	5a + 2
+g5-fraction-line-plots	Share it equally	4	1/2
+g5-fractions-to-percentages	I multiplied by	20|60|60	60|60|20
+g5-generate-two-sequences	What is the rule	5	add 5
+g5-measure-and-classify-angles	Mo read the wrong	90|40	90|scale
+g5-metric-measures	A better estimate	100	m
+g5-multi-step-problems	How much does Noor drink in all	20	19/20
+g5-multi-step-problems	How much taller is the first plant	8	1 5/8
+g5-multi-step-problems	How much more water than milk	20	11/20
+g5-multiply-and-divide-decimals-by-powers-of-10-written	The exponent is the number of	60	zeros
+g5-multiply-and-divide-by-powers	The exponent is the number of	60	zeros
+g5-multiply-and-divide	Find A, B and C	6.5|65|650	C|B|A
+g5-multiply-fractions-by-fractions	Find the area of the rectangle	15	8/15
+g5-place-value-within-1	Jassim says	10|10	10|7
+g5-read-and-plot-points-in-four-quadrants	coordinates of T	3|4	-3|-4
+g5-solve-problems-with-coordinates	The 2 lines cross at K	3|2	-3|2
+g5-scale-drawing	A wall 3 m long	2	1 1/2
+g5-understand-percentages	Shade 36%	3	64
+g5-understand-percentages	2 parts are shaded	20	40
+g5-compare-digit-values	Find the missing angle	90	55
+g5-square-and-cube-numbers	4² = 8	16	4 × 4 = 16
+g5-write-and-interpret-numerical-expressions	add 8 and 7	2	2 × (8 + 7)
+g5-write-and-interpret-numerical-expressions	subtract 3 from 10	4	4 × (10 − 3)
+g5-write-and-interpret-numerical-expressions	add 4 and 5	3	3 × (4 + 5)
+g5-write-and-interpret-numerical-expressions	subtract 2 from 9	6	6 × (9 − 2)
+g5-write-and-interpret-numerical-expressions	add 9 and 6	5	5 × (9 + 6)
+g5-write-and-interpret-numerical-expressions	Saad has 12 stickers	4|5	(12 + 8) ÷ 4|5
+g2-recognise-and-describe-3d	Its faces are	3	squares
+g3-number-line-to-10000	Each interval is	1,500	500
