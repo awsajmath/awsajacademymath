@@ -610,7 +610,7 @@
      }
     ],
     [
-     "So circle every sum that shades 6 full columns and no more.",
+     "So circle every sum that makes exactly 0.6.",
      {
       "k": "cards",
       "items": [

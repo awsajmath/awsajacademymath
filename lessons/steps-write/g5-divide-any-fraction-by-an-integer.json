@@ -885,7 +885,7 @@
      }
     ],
     [
-     "So circle every fraction that is as long as 1 share.",
+     "So circle every fraction that is equal to 1 share.",
      {
       "k": "cards",
       "items": [
@@ -1638,7 +1638,7 @@
      ]
     ],
     [
-     "So write the fraction that 3 shares make. Then write how many small parts are in 1 fifth.",
+     "So write the 2 missing numbers.",
      {
       "k": "eq",
       "rows": [
