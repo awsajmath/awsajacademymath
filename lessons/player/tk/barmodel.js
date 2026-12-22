@@ -612,16 +612,8 @@
         if (Array.isArray(s.m.labels)) L.it.slice(1).forEach((p, i) => { if (s.m.labels[i] != null) { const r = L.R[p.k]; g += W1.textSVG(r[0] + r[2] / 2, L.extra.ly, String(s.m.labels[i]), W1.fitSize(s.m.labels[i], r[2], 30 * tz), 't-muted'); } });
       } else if (s.mode === 'compare') {
         const bs = L.it.filter(x => x.k[0] === 'b');
-        // Show me: a bar not in the story yet (s.dmOff) is not drawn, nor the gap (s.noGap)
-        const off = s.dmOff || {}, anyOff = bs.some(b => off[b.k]);
-        bs.forEach((b, j) => { if (off[b.k]) return; const r = L.R[b.k]; if (isName(b.label)) g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz * kz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
-        if (s.m.tot != null && L.R.b0 && L.R.b1) {
-          // the two bars together: a brace on the right and the total ("?" until its step, then blue)
-          const x0 = L.extra.AW + L.extra.lw + 26, y0 = L.R.b0[1], y1 = L.R.b1[1] + L.R.b1[3], ym = (y0 + y1) / 2, sh = !!s.rev.t, tt = sh ? txt(s, s.m.tot) : '?', cx = x0 + 128;
-          g += `<path class="bm-br" d="M${x0} ${y0} q16 0 16 16 V${ym - 16} q0 16 16 16 q-16 0 -16 16 V${y1 - 16} q0 16 -16 16"/>`;
-          g += `<g data-p="t">` + (sh ? W1.textSVG(cx, ym, tt, W1.fitSize(tt, 180, 40 * tz * kz), s.dmA === 't' ? 'atxt' : 'bm-lab') : `<rect class="qbox" x="${cx - 44}" y="${ym - 28}" width="88" height="56" rx="10"/>` + W1.textSVG(cx, ym, '?', 36 * tz, 'qtxt')) + '</g>';
-        }
-        if (L.R.d && !s.noGap && !anyOff) {
+        bs.forEach((b, j) => { const r = L.R[b.k]; if (isName(b.label)) g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz * kz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
+        if (L.R.d) {
           const r = L.R.d, d = L.it.find(x => x.k === 'd'), hid = this.hidden(ctx, 'd'), t = hid ? '?' : txt(s, d.v), lg = L.extra.long;
           g += `<line class="bm-dash" x1="${lg[0] + lg[2]}" x2="${lg[0] + lg[2]}" y1="16" y2="${L.H - 12}"/>`;
           g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d ? ` style="fill:${s.col.d};fill-opacity:.5${DMS[s.col.d] ? ';stroke:' + DMS[s.col.d] : ''}"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : ctx.mode === 'show' && !d.q ? 'bm-lab' : 'atxt') + '</g>';

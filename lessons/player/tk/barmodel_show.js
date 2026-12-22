@@ -29,7 +29,7 @@
     o = o || {}; const h = o.h || BH, k = C[c] || C.o, col = c === 'q' ? k[1] : c === 'a' ? k[1] : INK;
     const sz = o.sz || (t === '?' ? Math.min(32, w * 0.8) : fitSize(t, w, 30));
     return `<g data-m="${m}" data-p="${o.p || m}"><rect x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${h}" rx="5" fill="${k[0]}" stroke="${k[1]}" stroke-width="${c === 'a' ? 4 : 3}" vector-effect="non-scaling-stroke"${c === 'q' ? ' stroke-dasharray="9 6"' : ''}/>` +
-      (t === '' || t == null || w < 13 || /^\d[\d,]*$/.test(t) && t.length * 6.6 > w ? '' : `<g data-m="${m}t">${sz < 22 && two(x + w / 2, y + h / 2 + 1, t, w - 8, 20, col) || nt(x + w / 2, y + h / 2 + 1, t, sz, col)}</g>`) + '</g>';
+      (t === '' || t == null || w < 13 || /^(QR )?\d[\d,.]*$/.test(t) && t.length * 6.6 > w ? '' : `<g data-m="${m}t">${sz < 22 && two(x + w / 2, y + h / 2 + 1, t, w - 8, 20, col) || nt(x + w / 2, y + h / 2 + 1, t, sz, col)}</g>`) + '</g>';
   }
   const slot = (x, y, w, h) => `<rect x="${f2(x)}" y="${y}" width="${f2(w)}" height="${h || BH}" rx="5" fill="${PAPER}" stroke="${DK}" stroke-width="2.5" stroke-dasharray="9 7" opacity=".75"/>`;
   // a brace over (dir -1) or under (dir 1) x1..x2
