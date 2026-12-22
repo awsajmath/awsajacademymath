@@ -134,7 +134,7 @@
       }
     },
     col0: () => ({}),
-    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js). The amount shown stays a "?" when it is the answer;
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). The amount shown stays a "?" when it is the answer;
     // a set-up that shows none of the problem's numbers opens with the problem's first one
     demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
     fromProb(cfg) {

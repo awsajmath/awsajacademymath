@@ -150,7 +150,7 @@
       return out;
     },
     joinFirst: true,
-    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js) on number lines. A set-up without the problem's
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js) on number lines. A set-up without the problem's
     // lines gets them, and a mark on the answer opens as a "?"
     demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
     fromProb(cfg) {

@@ -100,7 +100,7 @@
       P.forEach((p, i) => { const g = geo(sh, this.cx(s, i)); p.c = cutsFor(g, W[p.w], n, p.uq); p.on = '1'.repeat(sh0) + '0'.repeat(this.nParts(s, p) - sh0); });
       return s;
     },
-    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js) on the shape on screen
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js) on the shape on screen
     demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
     fracShape: ctx => toKit(ctx.s.sh) || 'bar',
     fromProb(cfg) {

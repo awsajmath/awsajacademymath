@@ -567,7 +567,7 @@
 
   const def = {
     key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
-    // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, in fractionbar.js)
+    // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, tk/fracplan.js)
     demo: (ctx, P) => demo(ctx, P) || (TK.FracShow ? TK.FracShow.demo(ctx) : null),
     // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
     fromProb(cfg) {

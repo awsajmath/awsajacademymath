@@ -157,7 +157,7 @@
       s.shp0 = FS.norm(cfg.shape);
       return s;
     },
-    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js). A wall without the problem's fractions, or with its
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). A wall without the problem's fractions, or with its
     // answer shaded, opens with the problem's own strips
     demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
     fromProb(cfg) {
