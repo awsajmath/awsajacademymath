@@ -1207,7 +1207,7 @@
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
     if (me) ['tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel.js', 'tk/column.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
-    if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/motion.js', 'tk/smd.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/timeline.js', 'tk/thermometer_art.js', 'tk/thermometer.js', 'tk/symmetry_art.js', 'tk/symmetry.js', 'tk/tangram_art.js', 'tk/tangram.js', 'tk/picturegraph_art.js', 'tk/picturegraph.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/hands.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // the first planned tools, built (tk/p1.js: shared helpers and styles for base10, fractionstrips, countmat)
