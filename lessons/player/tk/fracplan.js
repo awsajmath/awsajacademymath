@@ -68,7 +68,9 @@
       const partOf = (ri, i, r, p, o) => { const ch = r.c[i] || 'w', f = COLS[ch] || COLS.w;
         return `<g data-id="p${ri}_${i}" data-on="${ch}"><path d="${p.path}" fill="${f[0]}" stroke="${o.thin ? 'none' : TC.k}" stroke-width="${o.sw}" stroke-linejoin="round"/>${ch === 'x' ? cross(p, o.bar) : ''}</g>`; };
       const ptxt = (ri, i, r, p, w, h, fs0) => { const t = r.pt && r.pt[i]; if (t == null || t === '') return ''; const lt = r.pt.reduce((a, b) => (b && width(b, 20) > width(a, 20) ? b : a), t), fs = fitF(r.uq ? t : lt, w * (/^\d+$/.test(lt) ? 0.74 : 0.86), Math.min(fs0, hasF(t) ? h * 0.36 : h * 0.62), 9); return fs < 13 ? '' : rich(p.c[0], p.c[1], t, fs, r.pc || 'k', 'middle', `t${ri}_${i}`); };
-      if (rep === 'bar') {
+      if (D.turns) { const m = D.turns.length, F2 = F * 1.05, lw = Math.max(...D.turns.flatMap(t => [t.lab[1], t.lab[3]]).map(t => width(t || '', F2))), R0 = Math.min((HH - 2 * F2 * 1.5 - 44) / 2, (W / m - 2 * lw - (lw ? 84 : 60)) / 2, 260);
+        D.turns.forEach((t, i) => { g += turnPic(t, i, W * (i + 0.5) / m, pad + HH / 2, R0, F2); }); }
+      else if (rep === 'bar') {
         const Ls = R.map(r => r.lab).concat(L0.labs).filter(Boolean), Rs = R.map(r => r.val).concat(L0.vals).filter(Boolean), lf = F * 1.05;
         const lw = Ls.length ? clamp(Math.max(...Ls.map(s => width(s, lf))) + 30, 70, W * 0.26) : pad, rw = Math.max(Rs.length ? clamp(Math.max(...Rs.map(s => width(s, lf))) + 30, 70, W * 0.3) : 0, D.rr ? W * D.rr : pad);
         const bw = Math.min(W - lw - rw, 1300), X = lw + (W - lw - rw - bw) / 2, wg = maxW > 1 ? 14 : 0, wrap = n === 1 && maxW > 3, cols = wrap ? Math.ceil(maxW / 2) : maxW, Uw = (bw - (cols - 1) * wg) / cols, lg = wrap ? F * 1.7 : 0;
@@ -168,6 +170,21 @@
         }
       }
       if (D.note) g += rich(W / 2, H - pad - noteH / 2 + 2, D.note, noteFs, D.nc || 'k', 'middle', 'note');
+      return g;
+    }
+    /* a turn on a circle cut into 4 quarters (22 Dec): the start arrow, the quarters it turns through (numbered), the curved
+       arrow round the outside, and at the end the arrow after the turn. T: { st (0 up, 1 right, 2 down, 3 left), q, cw, fin,
+       lab: the 4 words round the circle, st2: a second turn from the same start }; two circles: D.turns */
+    function turnPic(T, ti, cx, cy, R, F) {
+      let g = ''; const P = (h, r) => [cx + r * Math.sin(h * Math.PI / 2), cy - r * Math.cos(h * Math.PI / 2)], dir = T.cw ? 1 : -1, f = T.c || 'o', arc = (h0, h1, r) => { const a = P(h0, r), b = P(h1, r), big = Math.abs(h1 - h0) > 2 ? 1 : 0; return `${big && Math.abs(h1 - h0) > 3.9 ? `A${f1(r)} ${f1(r)} 0 0 ${h1 > h0 ? 1 : 0} ${P((h0 + h1) / 2, r).map(f1).join(' ')}` : ''}A${f1(r)} ${f1(r)} 0 ${big && Math.abs(h1 - h0) <= 3.9 ? 1 : 0} ${h1 > h0 ? 1 : 0} ${b.map(f1).join(' ')}`; };
+      for (let i = 0; i < 4; i++) { const h0 = T.st + dir * i, on = i < T.q; g += `<g data-id="p${ti}_${i}" data-on="${on ? f : 'w'}"><path d="M${f1(cx)} ${f1(cy)}L${P(h0, R).map(f1).join(' ')}${arc(h0, h0 + dir, R)}Z" fill="${COLS[on ? f : 'w'][0]}" stroke="${TC.k}" stroke-width="3" stroke-linejoin="round"/></g>`; }
+      g += `<circle data-id="e${ti}_0" cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(R)}" fill="none" stroke="${TC.k}" stroke-width="5"/>`;
+      const arrow = (h, col, id, dash) => { const u = [Math.sin(h * Math.PI / 2), -Math.cos(h * Math.PI / 2)], v = [-u[1], u[0]], L = R * 0.9, hd = clamp(R * 0.2, 16, 40), b = [cx + u[0] * (L - hd), cy + u[1] * (L - hd)], sw = clamp(R * 0.075, 7, 15); return `<g data-id="${id}"><path d="M${f1(cx)} ${f1(cy)}L${b.map(f1).join(' ')}" stroke="${col}" stroke-width="${f1(sw)}" stroke-linecap="round" fill="none"${dash ? ` stroke-dasharray="${f1(sw * 0.9)} ${f1(sw * 1.5)}"` : ''}/><path d="M${f1(cx + u[0] * L)} ${f1(cy + u[1] * L)}L${f1(b[0] + v[0] * hd * 0.72)} ${f1(b[1] + v[1] * hd * 0.72)}L${f1(b[0] - v[0] * hd * 0.72)} ${f1(b[1] - v[1] * hd * 0.72)}Z" fill="${dash ? '#fff' : col}" stroke="${col}" stroke-width="${dash ? 4 : 1}" stroke-linejoin="round"/></g>`; };
+      if (T.q) { const h1 = T.st + dir * (T.q - 0.09), r = R + 13, b = P(h1, r), t = (h1 * 90 + (T.cw ? 90 : -90)) * Math.PI / 180, u = [Math.sin(t), -Math.cos(t)], v = [-u[1], u[0]], hd = 15;
+        g += `<path data-id="c${ti}_turnn" d="M${P(T.st + dir * 0.03, r).map(f1).join(' ')}${arc(T.st + dir * 0.03, h1, r)}" fill="none" stroke="${TC[f]}" stroke-width="7" stroke-linecap="round"/><path data-id="bo${ti}" d="M${f1(b[0] + u[0] * hd)} ${f1(b[1] + u[1] * hd)}L${f1(b[0] + v[0] * hd)} ${f1(b[1] + v[1] * hd)}L${f1(b[0] - v[0] * hd)} ${f1(b[1] - v[1] * hd)}Z" fill="${TC[f]}" stroke="${TC[f]}" stroke-width="3" stroke-linejoin="round"/>`;
+        for (let i = 0; i < T.q; i++) { const c = P(T.st + dir * (i + 0.5), R * 0.62); g += txt(c[0], c[1], String(i + 1), Math.min(F * 1.3, R * 0.3), 'k', 'middle', `t${ti}_${i}`); } }
+      g += arrow(T.st, T.q ? '#5B5148' : TC.k, `d${ti}`, !!T.q) + (T.fin ? arrow(T.st + dir * T.q, TC.a, `v${ti}`) : '') + `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(clamp(R * 0.06, 7, 12))}" fill="${TC.k}"/>`;
+      const at = !T.lab[0] ? -1 : (((T.st + dir * T.q) % 4) + 4) % 4; (T.lab || []).forEach((t, h) => { if (!t) return; const p = P(h, R + 32), hit = T.fin && h === at; g += txt(p[0], p[1] + (h === 0 ? -F * 0.35 : h === 2 ? F * 0.4 : 0), t, F, hit ? 'a' : h === (T.st % 4) || at < 0 ? 'k' : 'm', h === 1 ? 'start' : h === 3 ? 'end' : 'middle', `${hit ? 'v' : 'l'}${ti}${h + 1}`); });
       return g;
     }
     // one whole of a tenths, hundredths or thousandths grid: tenths are the columns
@@ -1073,6 +1090,84 @@
     }
     // a picture of more than 1 whole: the parts, then the wholes
     function pToMixedPic(c, d, mix) { const P = pToMixed(c, d); if (!P || mix) return P; const l = P.st[2]; P.kind = 'name-more'; P.st[0].say = `Each whole has ${d} equal parts. Count the shaded parts: ${O(c)}.`; l.say = l.say.replace(/So .*? = <span class="dm-a">(.*?)<\/span>\./, (m, t) => `The shaded amount is ${An(T(c, d))}, or ${An(t)}.`); P.eq = f => EQt('Shaded') + EQo('=') + EQa(T(c, d), f) + EQo('=') + EQa(mx(c, d), f); P.st.forEach(s => { s.D.rows[0].val = s === l ? `${T(c, d)} = ${mx(c, d)}` : null; }); return P; }
+    /* ---------------- turns on fraction circles (22 Dec): a full turn is 4 quarter turns. The words give the turn, or the
+       two shapes in the picture do (how far each one is rotated); the class sees the start, the quarters, where it ends */
+    const UP4 = ['up', 'right', 'down', 'left'], TNM = ['', 'quarter turn', 'half turn', 'three-quarter turn', 'full turn'], TQ = { quarter: 1, half: 2, 'three-quarter': 3, 'three quarter': 3, full: 4 };
+    function pTurn(o) {
+      const L = o.lab || [null, null, null, null], nm = h => { h = ((h % 4) + 4) % 4; return o.words ? o.words[h] : UP4[h]; }, way = cw => cw ? 'clockwise' : 'counterclockwise', dir = o.cw ? 1 : -1, end1 = o.st + dir * o.q, th = o.th || 'arrow', Th = 'The ' + th, sub = o.name || Th, big = o.q === 4, side = o.way !== false && !(big && !o.sayWay);
+      const t = (q, x) => Object.assign({ st: o.st, q, cw: o.cw, lab: L }, x || {}), D = (T, note) => ({ rows: [], turns: [].concat(T), note: note || null, nc: 'a' });
+      const cnt = Array.from({ length: o.q }, (_, i) => i + 1).join(', '), tn = TNM[o.q], full = `${tn}${side ? ' ' + way(o.cw) : ''}`, AnF = An(tn) + (side ? ' ' + An(way(o.cw)) : '');
+      const s1 = `${o.see || (o.words ? `${sub} starts at ${Bo(nm(o.st))}.` : `${sub} starts pointing ${Bo(nm(o.st))}.`)} All the way around is 4 quarter turns.`, s2 = `${side ? `Turn ${way(o.cw)}: ${o.cw ? 'the way clock hands go' : 'the other way from clock hands'}. ` : ''}Count the quarter turns: ${O(cnt)}.`, echo = o.q === 1 ? `4 ${Bo('quarter turns')} make a ${Bo('full turn')}.` : `${Bo(o.q + ' quarter turns')} make a ${Bo(tn)}.`;
+      let s3;
+      if (o.next) { s3 = `It makes a ${o.ask === 'next' ? Bo(full) : AnF} each time. Do it again: the next one points ${An(nm(end1 + dir * o.q * (o.next - 1)))}.`; }
+      else if (o.ask === 'face') { s3 = `${o.q === 1 ? '1 quarter turn' : `${o.q} quarter turns: a ${tn}`}. Now ${sub.replace(/^The /, 'the ')} ${o.verb || 'points'} ${An(nm(end1))}.${big ? ' It is back at the start.' : ''}`; }
+      else s3 = `${o.q === 1 ? '1 quarter turn' : o.q + ' quarter turns'}: this is a ${AnF}.${o.tail ? ' ' + o.tail : ''}`;
+      const D3 = o.next ? D(Object.assign(t(o.q, { fin: 1 }), { st: o.st + dir * o.q * (o.next - 1) })) : D(t(o.q, { fin: 1 }));
+      return { kind: 'turn', ans: null, st: [{ say: s1, D: D(t(0)) }, { say: s2, D: D(t(o.q)) }, { say: s3 + end(big ? 'A full turn goes all the way around, back to the start.' : o.q === 2 ? 'A half turn goes halfway around. It ends on the opposite side.' : o.q === 1 ? 'A quarter turn is 1 of the 4 equal parts of a full turn.' : 'A three-quarter turn is 3 of the 4 equal parts of a full turn.', echo), D: D3 }],
+        eq: f => o.next ? EQt('Next one:') + EQa(nm(end1 + dir * o.q * (o.next - 1)), f) : o.ask === 'face' ? EQg(full) + EQo('=') + EQa(nm(end1), f) : f ? EQa(full, f) : EQt('The turn:') + EQa(full, f), tr: null };
+    }
+    // the same end place by turning the other way: a quarter turn clockwise = a three-quarter turn counterclockwise
+    function pTurnSame(q, cw, st, tail, th) {
+      const w = c => c ? 'clockwise' : 'counterclockwise', r = 4 - q, L = [null, null, w(cw), null], L2 = [null, null, w(!cw), null], e = ((st + (cw ? q : -q)) % 4 + 4) % 4, a = { st, q, cw, lab: L, fin: 1 }, b = { st, q: r, cw: !cw, lab: L2, c: 'g' }, D = (x, y, n) => ({ rows: [], turns: [x, y], note: n || null, nc: 'a' }), cn = n => Array.from({ length: n }, (_, i) => i + 1).join(', ');
+      return { kind: 'turn-same', ans: null, st: [
+        { say: `Do a ${O(TNM[q])} ${w(cw)}. Count the quarter turns: ${cn(q)}. It ends pointing ${Bo(UP4[e])}.`, D: D(a, Object.assign({}, b, { q: 0 })) },
+        { say: `Start at the same place. Turn the other way, ${Gr(w(!cw))}, until it points ${Bo(UP4[e])} too. Count: ${cn(r)}.`, D: D(a, Object.assign({}, b, { fin: 1 })) },
+        { say: `${r === 1 ? '1 quarter turn' : r + ' quarter turns'}: a ${An(TNM[r])} ${An(w(!cw))} ends at the same place.${tail ? ' ' + tail : ''}` + end(`${q} and ${r} make 4 quarter turns. That is all the way around.`, q === 2 ? `A ${Bo('half turn')} ends the same both ways.` : `${Bo(q)} and ${Bo(r)} make ${Bo(4)} quarter turns.`), D: D(a, Object.assign({}, b, { fin: 1 })) }],
+        eq: f => f ? EQa(`${TNM[r]} ${w(!cw)}`, f) : EQt('Same end:') + EQa('', f), tr: null };
+    }
+    // half past on a clock face: the minute hand goes halfway around
+    function pHalfPast(h, mins) {
+      const lab = ['12', '3', '6', '9'], D = (q, x, n) => ({ rows: [], turns: [Object.assign({ st: 0, q, cw: true, lab }, x || {})], note: n || null, nc: 'a' }), a = mins ? '30 minutes' : `half past ${h}`;
+      return { kind: 'half-past', ans: null, st: [
+        { say: `The minute hand starts at ${Bo(12)}: ${h} o’clock.`, D: D(0) },
+        { say: `It goes ${O('halfway around')} the clock: from 12 to ${Bo(6)}. Count: 2 quarter turns.`, D: D(2) },
+        { say: (mins ? `All the way around is 60 minutes. Half of 60 is ${An('30 minutes')}.` : `Halfway around is half past. The hour hand is past ${h}. The time is ${An(a)}.`) + end('The minute hand goes all the way around in 1 hour. At 6 it is half way.', mins ? `Half an hour is ${Bo('30 minutes')}.` : `Minute hand at ${Bo(6)}: ${Bo('half past')}.`), D: D(2, { fin: 1 }) }],
+        eq: f => EQt(mins ? 'Half an hour =' : 'The time:') + EQa(a, f), tr: null };
+    }
+    function turnOf(Q, cfg, el) {
+      const T = Q.q.replace(/★+/g, ' ').replace(/\s+/g, ' ').trim(), stem = T.replace(/\{[^}]*\}/g, ' ').replace(/ ; .*?(?=$)/, m => /each time|I know/.test(m) ? m : ' '), A = Q.A || '', X = '(three[- ]quarter|quarter|half|full)', one = t => { const m = t.match(new RegExp(X + ' turn', 'i')); return m ? TQ[m[1].toLowerCase()] : 0; }, wy = t => /counterclockwise|anticlockwise/i.test(t) ? false : /clockwise/i.test(t) ? true : null;
+      const clk = Q.pic.includes('12') && Q.pic.includes('6');
+      if (/half past|from \d+:00 to \d+:30/i.test(T + ' ' + A) && !/minute hand|quarter past/i.test(T) && (clk || /minutes|is \d+:/i.test(T))) { const m = T.match(/half past (\d+) is \d+:/i) || T.match(/from (\d+):00 to \1:30/i), h = m ? null : (A.match(/half past (\d+)/i) || T.match(/half past \[(\d+)\]/i)); return m ? pHalfPast(m[1], true) : h && !/\{[^}]*quarter/i.test(T) ? pHalfPast(h[1]) : null; }
+      if (!/\bturn|next (?:\d )?shapes?\b/i.test(T) || /\bsays\b.*\bsays\b/i.test(T) && !/\bboth\b/i.test(A)) return null;
+      const rot = [...el.querySelectorAll('svg [transform*="rotate("]')].map(e => { const m = e.getAttribute('transform').match(/rotate\((-?[\d.]+)/); return m ? ((Math.round(m[1] / 90) % 4) + 4) % 4 : 0; }), th = (T.match(/\b(arrow|pencil|lollipop|car|triangle|flag|shape|minute hand)\b/i) || [0, 'arrow'])[1].toLowerCase(), per = (T.match(/\b([A-Z][a-z]+) (?:faces|makes|turns)\b/) || [])[1], name = per && !/^(The|It|She|He|Each)$/.test(per) ? per : null;
+      const NE = /\b(from|faces?|facing) [NESW]\b/.test(T), nesw = ['N', 'E', 'S', 'W'], q0 = one(stem), cfgQ = cfg.den === 4 && cfg.shaded > 0 ? cfg.shaded : cfg.den === 2 && cfg.shaded === 1 ? 2 : 0;
+      // the same end place the other way round
+      if (/same (?:way|as|place)|ends the same/i.test(T) && q0 && q0 < 4 && wy(stem.split(/same/i)[0] + ' ' + (stem.match(/same as (.*)/) || ['', ''])[1]) != null) { const src = /same as a \S+ turn/i.test(stem) && !/ends the same/i.test(stem) ? stem.match(/same as (.*)/i)[1] : stem.split(/same|\. Find|ends in/i)[0], q = one(src), w = wy(src); if (!q || w == null) return null; const tf = /\{true\}|\{yes\}/i.test(T); return pTurnSame(q, w, 0, tf ? `The sentence is ${An('true')}.` : ''); }
+      if (/\bsays\b/i.test(T)) { const m = T.match(new RegExp(X + ' turn (clockwise|counterclockwise) each time', 'i')); return m && /both/i.test(A) ? pTurnSame(TQ[m[1].toLowerCase()], /^clock/i.test(m[2]), 0, `${An('Both')} are right.`) : null; }
+      // a clock's minute hand, or a compass: from 12 to 3, from N to E
+      { const m = T.match(/from (12|3|6|9) to (12|3|6|9)\b/) || T.match(/from ([NESW]) to ([NESW])\b/); if (m) { const l = /\d/.test(m[1]) ? ['12', '3', '6', '9'] : nesw, a = l.indexOf(m[1]), b = l.indexOf(m[2]), w = wy(A || T.match(/\{[^}]*\}/) + ''), q = ((w === false ? a - b : b - a) + 4) % 4 || 4; return w == null || (one(A) && one(A) !== q) ? null : pTurn({ st: a, q, cw: w, lab: l, words: l, th, sayWay: 1 }); } }
+      const fh = (T.match(/faces? ([NESW])\b/) || T.match(/points? (up|right|down|left)\b/i) || [])[1], st = fh ? (nesw.includes(fh) ? nesw.indexOf(fh) : UP4.indexOf(fh.toLowerCase())) : null, lab = NE ? nesw : UP4, words = NE ? nesw : null;
+      if (new RegExp(X + ' turn.*then.*' + X + ' turn', 'i').test(stem)) { // two turns, one after the other
+        const m = stem.match(new RegExp(X + ' turn ?(clockwise|counterclockwise)?.*then.*?' + X + ' turn ?(clockwise|counterclockwise)?', 'i')); if (st == null || !m) return null; const q1 = TQ[m[1].toLowerCase()], w1 = !/^counter/i.test(m[2] || ''), q2 = TQ[m[3].toLowerCase()], w2 = m[4] ? !/^counter/i.test(m[4]) : true, mid = ((st + (w1 ? q1 : -q1)) % 4 + 4) % 4, e = ((mid + (w2 ? q2 : -q2)) % 4 + 4) % 4, nm = h => lab[h], D = (t, n) => ({ rows: [], turns: [Object.assign({ lab }, t)], note: n || null, nc: 'a' });
+        return { kind: 'turn-2', ans: null, st: [{ say: `${name || 'The ' + th} starts at ${Bo(nm(st))}. All the way around is 4 quarter turns.`, D: D({ st, q: 0, cw: w1 }) }, { say: `First, a ${O(TNM[q1])} ${w1 ? 'clockwise' : 'counterclockwise'}: from ${nm(st)} to ${Bo(nm(mid))}.`, D: D({ st, q: q1, cw: w1, fin: 1 }) }, { say: `Then a ${Gr(TNM[q2])}: from ${nm(mid)} to ${An(nm(e))}.` + end(`Start the second turn where the first turn ends: at ${nm(mid)}.`, `First ${Bo(nm(mid))}, then ${Bo(nm(e))}.`), D: D({ st: mid, q: q2, cw: w2, fin: 1, c: 'g' }) }], eq: f => EQg(nm(st)) + EQt('→') + EQa(nm(mid), f) + EQt('→') + EQa(nm(e), f), tr: null }; }
+      const seq = /next|each time/i.test(T) || /circle the turn/i.test(T) && rot.length > 2, opt = Q.pic.filter(x => /^[A-D]$/.test(x)).length;
+      if (seq) {
+        const R = opt && rot.length > opt + 1 ? rot.slice(0, -opt) : rot; if (R.length < 2 || el.querySelectorAll('svg [transform*="rotate("]').length !== rot.length) return null;
+        const step = (R[1] - R[0] + 4) % 4; if (!step || !R.every((x, i) => !i || (x - R[i - 1] + 4) % 4 === step)) return null;
+        const w0 = wy(stem) != null ? wy(stem) : wy(A) != null ? wy(A.split('(')[0]) : step === 3 ? false : true, q = w0 ? step : (4 - step) % 4, qa = one(A + ' turn') || one(A.split(';')[0].split(',')[0] + ' turn'); if (qa && qa !== q && !/next|\{[A-C]\}/i.test(A) && /quarter|half/.test(A)) return null;
+        const nx = /next/i.test(T), lastH = R[R.length - 1], e = (lastH + (w0 ? q : -q) + 8) % 4, m = A.match(/point\w* (up|right|down|left)/i); if (nx && m && UP4.indexOf(m[1].toLowerCase()) !== e) return null;
+        const P = pTurn({ st: R[0], q, cw: w0, lab: UP4, th, see: `Look at the first ${th} and the next one.`, next: nx ? R.length : 0, ask: nx && !/complete|circle the turn/i.test(T) ? 'next' : 'turn', way: q === 2 ? false : true }); return P; }
+      if (/full turn ends where it started/i.test(T)) return pTurn({ st: 0, q: 4, cw: true, lab: UP4, th, way: false, tail: `It ends where it started. The sentence is ${An('true')}.` });
+      const both = rot.length === 2 && /after/i.test(Q.pic.join(' ')), asksName = !q0 && /circle the (?:size of the )?turn|which way|complete the sentence|the way it turns|is it a/i.test(T);
+      if (q0 && /\b(where|draw|circle where|arrow after)\b/i.test(T) || q0 && NE) {
+        const s0 = st != null ? st : rot.length && !opt ? rot[0] : 0, w = wy(stem) != null ? wy(stem) : wy(A), cw = w == null ? (q0 % 2 ? null : true) : w; if (cw == null) return null;
+        const e = ((s0 + (cw ? q0 : -q0)) % 4 + 4) % 4, m = A.match(/\b(up|right|down|left)\b/i) || (NE && A.match(/\b([NESW])\b(?!.*\b[NESW]\b)/)); if (m && (NE ? nesw.indexOf(m[1]) : UP4.indexOf(m[1].toLowerCase())) !== e) return null;
+        return pTurn({ st: s0, q: q0, cw, lab, words, th, name, ask: 'face', verb: NE ? 'faces' : 'points', way: w == null ? false : true }); }
+      if (asksName) {
+        const w = wy(A), n = one(A) || one(A + ' turn'), s0 = rot.length ? rot[0] : 0, d = both ? (rot[1] - rot[0] + 4) % 4 : 0; let cw = w, q = n;
+        if (NE || opt) return null;
+        if (!q && both) { q = d || 4; cw = true; } if (!q && !A && /circle the turn|is it a/i.test(T)) q = cfgQ; if (!q) return null;
+        if (cw == null) { if (q % 2 && /which way|clockwise/i.test(T)) return null; cw = true; }
+        if (both && ((s0 + (cw ? q : -q)) % 4 + 4) % 4 !== rot[1]) return null;
+        return pTurn({ st: s0, q, cw, lab: UP4, th, way: w == null ? false : true }); }
+      return null;
+    }
+    // the kinds the first planner leaves
+    function more(Q, cfg, key, el) {
+      if (!Q || !Q.q) return null;
+      if (key === 'fractioncircles') { const p = turnOf(Q, cfg, el); if (p) return p; }
+      return null;
+    }
     /* ---------------- the plan as def.demo gives it, its picture and its motion */
     const LAY = (st, ln) => { const all = st.map(x => x.D), byN = {}; if (ln || all.some(D => D.rows.some(r => r.tk))) all.forEach(D => { D.line = true; }); all.forEach(D => { const n = D.rows.length, L = byN[n] = byN[n] || { labs: [], vals: [], ov: {}, un: {}, note: null }; D.rows.forEach((r, i) => { if (r.lab) L.labs.push(r.lab); if (r.val) L.vals.push(r.val); if (r.over) L.ov[i] = r.over.t; if (r.under) L.un[i] = r.under.t; }); if (D.note) L.note = D.note; }); all.forEach(D => { D.L = byN[D.rows.length]; }); };
     const HINT = { name: 'Count all the parts. Then count the shaded parts.', shade: 'Tap the parts to shade them.', parts: 'Tap each part and count.', whole: 'Tap every part to fill the whole.', equiv: 'Shade the second one to match the first.', compare: 'Tap the parts to shade each number. Which is more?', add: 'Shade the first number. Then shade the second number.', 'add-unlike': 'Cut the parts to the same size. Then add.', sub: 'Tap the parts you take away.', 'sub-unlike': 'Cut the parts to the same size. Then take away.', 'sub-whole': 'Tap the parts you take away.', 'make-whole': 'Tap the empty parts to fill the whole.', missing: 'Tap the empty parts to add more.', multiply: 'Shade one group at a time.', 'of-amount': 'Tap the parts you take.', decimal: 'Tap or drag to shade the amount.' };
@@ -1085,13 +1180,14 @@
       let el = null; try { el = TK.probEl(); } catch (e) { /* */ } if (!el) return null;
       const c0 = src(cfg), sig = key + '|' + JSON.stringify(c0) + '|' + el.textContent.length + '|' + el.textContent.slice(0, 200); if (memo && memo.el === el && memo.sig === sig) return memo.p;
       const Q = read(el); try { Q.pf = TK.FJ.svgText(el); } catch (e) { Q.pf = ''; }
-      let p = null; try { p = plan(Q, c0, key); } catch (e) { p = null; }
+      let p = null; try { p = plan(Q, c0, key) || more(Q, c0, key, el); } catch (e) { p = null; }
       if (p) LAY(p.st, p.line); memo = { el, sig, p, Q }; return p;
     }
     const dfl = ctx => (keyOf(ctx.loaded, ctx.key) === 'fractioncircles' ? 'circle' : 'bar');
     // how a tool draws a picture: a line, a tenths / hundredths grid, or the shape picked
     function repOf(ctx, D) {
       const key = ctx.def.key, c = src(ctx.loaded), max = Math.max(...D.rows.map(r => r.d));
+      if (D.turns) return 'circle';
       if (key === 'fractionlines' || D.line) return 'line';
       if (max > 60 && D.rows.every(r => DEC10(r.d))) return 'grid';
       if (key === 'decimalgrid') return D.rows.every(r => DEC10(r.d)) ? 'grid' : 'bar';
@@ -1110,7 +1206,7 @@
     // draws the step's picture; o.kinds: the shapes of the tool's pill row
     function draw(ctx, o) {
       const D = live(ctx); if (!D) return false; const v = ctx.v, rep = repOf(ctx, D);
-      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 380 || rep === 'line' || rep === 'grid' });
+      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 380 || rep === 'line' || rep === 'grid' || !!D.turns });
       const rm = ctx.room(), W = Math.max(320, Math.round(rm.w) - 4), HT = Math.max(150, Math.round(rm.h) - 4), z = ctx.z || 1;
       v.box.innerHTML = `<svg class="fh-svg" viewBox="0 0 ${W} ${HT}" xmlns="${NS}" role="img" aria-label="The fraction picture">${render(D, rep, W, HT, z)}</svg>`;
       ctx._fh = { W, H: HT, z, rep }; ctx.minFs = 0; size(ctx, W, HT); return true;
