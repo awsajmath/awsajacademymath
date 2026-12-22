@@ -561,3 +561,17 @@ html.ly44[data-look=light] #lyBot #sbCount{color:var(--wl-ink)}
 /* More menu over the light bars */
 html[data-look=light] #sbMore{background:#fff;color:var(--wl-ink,#1A1614);border:2px solid #1A1614;box-shadow:6px 6px 0 rgba(26,22,20,.25)}
 html[data-look=light] #sbMore .sb-mb.on{background:#FFF4D9;color:#1A1614}
+
+/* ---------- Number Fluency reading fixes (audit 6, 22 Dec): the generated Dark rules turned gold and blue fills dark but
+   kept their dark ink; switches and picked choices lost their "on" color */
+:host([data-look=dark]) .nf .rdpills button.on,:host([data-look=dark]) .nf .rdwhole:not(.on),:host([data-look=dark]) .nf .rdchain i:last-child{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .rdwhole.on{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdbar b{color:#1A1614}
+:host([data-look=dark]) .nf .nftopic,:host([data-look=dark]) .nf .nftopic :is(b,.sub,.ex){color:#1A1614}
+:host([data-look=dark]) .nf .cgo{background:none}
+:host([data-look=dark]) .nf .thumbs .no{color:#FF8A80;border-color:#FF8A80}
+:host([data-look=dark]) .nf .tog.on{background:#3567AD}
+:host([data-look=dark]) .nf .tog::after{background:#F6EEDC}
+:host([data-look=dark]) .nf .seg button.on{background:#5A5048}
+html[data-look=dark][data-nf=home] .seg button.on{background:#F6C96A;color:#1A1614}
+:host([data-look=lavender]) .nf .rddot:not(.now):not(.done) small{color:#CFC9F2}
