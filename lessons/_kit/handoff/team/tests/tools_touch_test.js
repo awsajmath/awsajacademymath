@@ -510,7 +510,7 @@ async function cubeDemo(b) {
       const pic = {
         ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
         ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
-        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        drop: !!(cubes.some(c => c.s === 'new' && pics.some(D => D && D.from && D.from[c.id] === '@above')) && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
         off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
         pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
         count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
