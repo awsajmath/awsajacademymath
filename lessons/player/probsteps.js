@@ -808,7 +808,7 @@
     if (fromSw.length >= 2 && ((!fromP.length && !exP.length) || (fromP.length === 1 && near(fromSw[0].a, fromP[0].a) && near(fromSw[0].b, fromP[0].b) && fromSw[0].op === fromP[0].op))) { const e1 = fromSw[0], e2 = fromSw.find((e, i) => i > 0 && (near(e.a, e1.r) || near(e.b, e1.r)) && !near(e.r, e1.r) && !near(e.r, e1.a) && !near(e.r, e1.b));   // not the inverse check (335 + 185 = 520)
       if (e2) return { kind: 'parts', parts: [partOf(e1, type, colSteps), partOf(near(e2.a, e1.r) ? e2 : { a: e1.r, op: e2.op, b: e2.a, r: e2.r }, type, colSteps)] }; }
     // one equation with no picture of its own (boxes): the card's picture when it has one (a scale, a number line, loops)
-    if (eqs.length) { const e = eqs[0]; const p = partOf(e, type, colSteps); if (p && (p.vis === 'eq' || p.vis === 'groups') && src.pic) return picM(); if (p) return { kind: 'parts', parts: [p] }; }
+    if (eqs.length) { const an = src.from === 'write' ? nums(ansCore(src.answer))[0] : null, e = (eqs[0].op === '÷' || eqs[0].op === '/') && an != null && !near(eqs[0].r, an) ? eqs.concat(fromS).find(x => !x.op2 && x.op === eqs[0].op && near(x.r, an)) || eqs[0] : eqs[0]; const p = partOf(e, type, colSteps); if (p && (p.vis === 'eq' || p.vis === 'groups') && src.pic && !(SKIPN && sumPic(src.pic))) return picM(); if (p) return { kind: 'parts', parts: [p] }; }
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
@@ -1926,10 +1926,12 @@
   // L5 Q2/Q3 (Ana, 13 Dec): a Write it run that skip counts ("Count in 5s, 6 times", "Count up in 4s to 24") draws the
   // jumps on a number line, not equal groups; SKIP is the size it counts in, set while that run's model is built
   let SKIPN = 0, SHARES = false;   // SHARES: the written steps deal or share, so the parts are the people or plates, not groups of that size
-  function skipOf(src) { if (!src || src.from !== 'write') return 0; if (src.pic || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '')))) return 0;   // an array, a bar or sharing keeps its own picture
+  const bareP = /^\s*\d+\s*×\s*\d+\s*=?\s*□?\s*$/;   // "10 × 7 =" and nothing else
+  const sumPic = pc => !!pc && !/<(circle|ellipse|image|path|polygon)\b/.test(pc.inner || '') && /^[\d\s×=□?]+$/.test(String(pc.inner || '').replace(/<[^>]*>/g, ' '));   // a picture that only writes the sum again
+  function skipOf(src) { if (!src || src.from !== 'write') return 0; if ((src.pic && !sumPic(src.pic)) || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '').replace(/\bgroups? of\b/gi, bareP.test(src.prompt || '') ? '' : '$&')))) return 0;   // an array, a bar or sharing keeps its own picture
     for (const x of src.steps || []) { const m = /\bcount (?:up )?in (\d+)s\b/i.exec(String(x.text || '')); if (m) return +m[1]; } return 0; }
   // "10 × 3 =" with nothing else to look at (no picture, or a picture of the sum itself), and steps that count in jumps
-  function bareFact(it, src) { if (!/^\s*\d+\s*×\s*\d+\s*=?\s*□?\s*$/.test(String(src.prompt || '')) || !skipOf(src) || !/\bjumps?\b|\bcount in \d+s, \d+ times/i.test(src.steps.map(x => x.text).join(' '))) return false;
+  function bareFact(it, src) { if (!bareP.test(String(src.prompt || '')) || !skipOf(src) || !/\bjumps?\b|\bcount in \d+s, \d+ times/i.test(src.steps.map(x => x.text).join(' '))) return false;
     const t = String(cardPicHTML(it) || ''); return !t || (!/<(circle|image|img|ellipse)\b/.test(t) && /^[\d\s×=□?]*$/.test(t.replace(/<[^>]*>/g, ' '))); }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
@@ -3480,7 +3482,7 @@
     SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
     SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
-    if (src.from === 'write' && !src.example && modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
+    if (src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
     if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
     if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
@@ -4040,6 +4042,7 @@
   function seePicHTML(src, cp) {
     const key = nums(ansCore(src.answer || '')), plain = h => { const d = document.createElement('div'); d.innerHTML = h; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()); };
     const L = (cp.lines || []).concat(cp.fold || []).filter(x => x.pic && x.stage === 'see');
+    if (cp.type === 'bar-chart' && /\bmean\b/i.test(src.prompt || '')) for (const x of L) { let h = ''; try { h = x.pic(); } catch (e) { } if (/<svg/.test(h) && !plain(h).some(t => /\?/.test(t))) return h; }
     for (let i = L.length - 1; i >= 0; i--) { let h = ''; try { h = L[i].pic(); } catch (e) { } if (h && /<svg/.test(h) && !plain(h).some(t => key.some(x => nums(t).some(y => near(x, y))))) return h; }
     try { return L.length ? L[0].pic() || '' : ''; } catch (e) { return ''; }   // every one has the answer's number in it (4 + 4): the first, it shows the problem only
   }
@@ -4075,6 +4078,10 @@
       if (/between\s*□\s*and\s*$/i.test(pre)) return x.hiS;
       return x.ansS;
     }
+    // one box whose key on the page is another number than the written answer and is not said in its last step ("The mean is 8", keyed 3)
+    if (b && b.an && data.src.from === 'write' && data.it.boxes.length === 1) { const wa = nums(ansCore(data.src.answer)), k = nums(b.an), l = nums(String((data.src.steps[data.src.steps.length - 1] || {}).text || ''));
+      const say = /\bis (\d[\d,]*(?:\.\d+)?)\.?$/.exec(String((data.src.steps[data.src.steps.length - 1] || {}).text || '').trim());
+      if (say && wa.length === 1 && k.length === 1 && /^\s*\d[\d,.]*\s*$/.test(b.an) && near(wa[0], nums(say[1])[0]) && !near(k[0], wa[0]) && /\bis\s*□\s*\.?\s*$/.test(data.src.prompt || '')) return say[1]; }
     if (b && b.an) return b.an;
     if (m.kind === 'seq' && m.blanks[i] != null) return fmt(m.vals[m.blanks[i]]);
     const a = ansCore(data.src.answer);

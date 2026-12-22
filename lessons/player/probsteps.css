@@ -307,7 +307,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
    clean box with no digit cells; the answer in a step is bold blue with no box */
 .ps-layer .ps-r-given{color:inherit;text-decoration:none;font-weight:700}
 .ps-layer .ps-q .ps-r-given.ps-lit{background:none;box-shadow:none;color:var(--given);font-weight:800}
-.ps-layer .ps-r-res{border:0;padding:0;color:var(--res);font-weight:800}
+.ps-layer .ps-r-res{display:inline;border:0;padding:0;color:var(--res);font-weight:800}
 .ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
 .ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
 .ps-layer .ps-q .ps-abox>.jd{width:.62em}
