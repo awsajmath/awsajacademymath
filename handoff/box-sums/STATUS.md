@@ -12,6 +12,12 @@ boxes by place. `magic.js` (Show answer, Magic answer) had the same rule.
 - `render_sheet2._true_answers` and `magic.js` `badLines`: a filled number sentence must be true, else the boxes stay plain.
 - PDFs of the 96 changed pages re-printed with WeasyPrint 70.0; page counts unchanged; every changed spot looked at.
 
-**Still open.** Boxes that hold a wrong number but are not a plain number sentence, about 130 found by a rough scan (some
-are false alarms). Examples: a mixed number in one box ("[4] inches" for 2 3/4), a unit-fraction product ("1/2 x 1/3 = [6]"),
-"Area = [6], Perimeter = [6]" (24 and 20), "[1] thirds = 1 whole" (3). They need a check problem by problem.
+**Second pass (22 Dec, same day): boxes with some other wrong answer.** The rough scan said about 130; reading every box
+that a sum cannot prove (about 2,100) found many more. A box held a number of the question where the answer is a sign, a word,
+a letter, a fraction, a negative number, an expression, a number with its unit, or another number.
+- `lessons/_kit/box_words.tsv` (lessons) and `box_words_tests.tsv` (quizzes, tests, keys): one row a kind of question, old
+  boxes and right boxes. `lessons/_kit/fix_box_words.py` applies them; `--check` must say 0.
+- Cause fixed in `render_sheet2.annotate_answers` (a sign, a name or a rule gives a plain box), and `render_site.py` runs the
+  table on every page it builds. New lessons: read the filled boxes once, add a row when one is wrong.
+- Steps window: `probsteps.js` fills several boxes only when the answer has one part for each box; else they stay empty.
+- All changed sheets, Extra Practice, tests and keys printed again; page counts unchanged. Changed slides measured and looked at.
