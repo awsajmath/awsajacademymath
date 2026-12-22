@@ -722,14 +722,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 2; 5; 30",
        "accept": [
         "3; 2; 5; 30",
-        "3, 2, 5, 30"
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
        ],
        "paper_answer": "3 × 2 × 5 = 30 cm³",
        "answer_full": "3 × 2 × 5 = 30 cm³",
@@ -764,14 +774,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "10; 4; 2; 80",
        "accept": [
         "10; 4; 2; 80",
-        "10, 4, 2, 80"
+        "10; 2; 4; 80",
+        "4; 10; 2; 80",
+        "4; 2; 10; 80",
+        "2; 10; 4; 80",
+        "2; 4; 10; 80",
+        "10, 4, 2, 80",
+        "10, 2, 4, 80",
+        "4, 10, 2, 80",
+        "4, 2, 10, 80",
+        "2, 10, 4, 80",
+        "2, 4, 10, 80"
        ],
        "paper_answer": "10 × 4 × 2 = 80 cm³",
        "answer_full": "10 × 4 × 2 = 80 cm³",
@@ -806,15 +826,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer": "24; 8; 32",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
-        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
+        "24; 8; 32",
+        "24, 8, 32"
        ],
        "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
@@ -849,18 +868,16 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer": "48",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
-        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
+        "48"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -897,7 +914,12 @@
        "choices": [],
        "answer": "1 1/2",
        "accept": [
-        "1 1/2"
+        "1 1/2",
+        "1 2/4",
+        "3/2",
+        "6/4",
+        "1.5",
+        "1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1147,9 +1169,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80",
+       "answer": "80; 80",
        "accept": [
-        "80"
+        "80; 80",
+        "80, 80",
+        "80 and 80"
        ],
        "paper_answer": "80",
        "answer_full": "80",
@@ -1187,9 +1211,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "4; 4",
        "accept": [
-        "4"
+        "4; 4",
+        "4, 4",
+        "4 and 4"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -1224,14 +1250,20 @@
        "review": false,
        "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. Find the volume.",
-       "form_prompt": "Each cube is 1 cm³. Find the volume. (a) ___ × (b) ___ = (c) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. (a) ___ × (b) ___ = (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "4; 3; 12",
        "accept": [
         "4; 3; 12",
-        "4, 3, 12"
+        "3; 4; 12",
+        "6; 2; 12",
+        "2; 6; 12",
+        "4, 3, 12",
+        "3, 4, 12",
+        "6, 2, 12",
+        "2, 6, 12"
        ],
        "paper_answer": "4 × 3 = 12 cm³",
        "answer_full": "4 × 3 = 12 cm³",
@@ -1309,10 +1341,11 @@
        "prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.",
        "form_prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume. ___ m³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9 × 8 × 7 = 504",
+       "answer": "504",
        "accept": [
+        "504",
         "9 × 8 × 7 = 504"
        ],
        "paper_answer": "9 × 8 × 7 = 504 m³",
@@ -1348,14 +1381,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ m³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ m³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7; 5; 3; 105",
        "accept": [
         "7; 5; 3; 105",
-        "7, 5, 3, 105"
+        "7; 3; 5; 105",
+        "5; 7; 3; 105",
+        "5; 3; 7; 105",
+        "3; 7; 5; 105",
+        "3; 5; 7; 105",
+        "7, 5, 3, 105",
+        "7, 3, 5, 105",
+        "5, 7, 3, 105",
+        "5, 3, 7, 105",
+        "3, 7, 5, 105",
+        "3, 5, 7, 105"
        ],
        "paper_answer": "7 × 5 × 3 = 105 m³",
        "answer_full": "7 × 5 × 3 = 105 m³",
@@ -1390,15 +1433,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Count the cubes in A and B. Find the total.",
-       "form_prompt": "Count the cubes in A and B. Find the total.",
+       "form_prompt": "Count the cubes in A (blue) and B (orange). Find the total. A: (a) ___ B: (b) ___ Total: (c) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
+       "answer": "8; 4; 12",
        "accept": [
-        "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
-        "A: 8 cubes, B: 4 cubes, Total: 12 cubes",
-        "a: 8 cubes; b: 4 cubes; total: 12 cubes"
+        "8; 4; 12",
+        "8, 4, 12"
        ],
        "paper_answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
        "answer_full": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
@@ -1433,15 +1475,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
+       "answer": "12; 6; 18",
        "accept": [
-        "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
-        "A: 2 × 2 × 3 = 12 cm³, B: 3 × 2 × 1 = 6 cm³, Total: 18 cm³",
-        "a: 2 × 2 × 3 = 12 cm³; b: 3 × 2 × 1 = 6 cm³; total: 18 cm³"
+        "12; 6; 18",
+        "12, 6, 18"
        ],
        "paper_answer": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
        "answer_full": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
@@ -1614,10 +1655,10 @@
         "15 cm",
         "0.15 km"
        ],
-       "answer": "150 cm and 1,500 mm",
+       "answer": "1,500 mm; 150 cm",
        "accept": [
-        "150 cm and 1,500 mm",
-        "150 cm and 1500 mm"
+        "1,500 mm",
+        "150 cm"
        ],
        "paper_answer": "150 cm and 1,500 mm",
        "answer_full": "150 cm and 1,500 mm (0.15 km = 150 m).",
@@ -1640,7 +1681,8 @@
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-convert-metric-measures"
+       "step": "g5-convert-metric-measures",
+       "multi": true
       },
       {
        "id": "RUNG_measurement_G5-rung-postb-3",
@@ -1899,14 +1941,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume.",
-       "form_prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "6; 5; 2; 60",
        "accept": [
         "6; 5; 2; 60",
-        "6, 5, 2, 60"
+        "6; 2; 5; 60",
+        "5; 6; 2; 60",
+        "5; 2; 6; 60",
+        "2; 6; 5; 60",
+        "2; 5; 6; 60",
+        "6, 5, 2, 60",
+        "6, 2, 5, 60",
+        "5, 6, 2, 60",
+        "5, 2, 6, 60",
+        "2, 6, 5, 60",
+        "2, 5, 6, 60"
        ],
        "paper_answer": "6 × 5 × 2 = 60 cm³",
        "answer_full": "6 × 5 × 2 = 60 cm³",
@@ -1983,15 +2035,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+       "answer": "8; 8; 16",
        "accept": [
-        "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
-        "A: 4 × 2 × 1 = 8 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 16 cm³",
-        "a: 4 × 2 × 1 = 8 cm³; b: 2 × 2 × 2 = 8 cm³; total: 16 cm³"
+        "8; 8; 16",
+        "8, 8, 16"
        ],
        "paper_answer": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
        "answer_full": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
@@ -2026,18 +2077,16 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
+       "answer": "100",
        "accept": [
-        "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
-        "A: 3 × 5 × 4 = 60 cm³, B: 4 × 5 × 2 = 40 cm³, Total: 100 cm³",
-        "a: 3 × 5 × 4 = 60 cm³; b: 4 × 5 × 2 = 40 cm³; total: 100 cm³"
+        "100"
        ],
-       "paper_answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
-       "answer_full": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
+       "paper_answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³. Or A: 70 and B: 30. A and B can swap.",
+       "answer_full": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³. Or A: 70 and B: 30. A and B can swap.",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",

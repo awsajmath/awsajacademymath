@@ -50,8 +50,8 @@
   "steps": [
    "Each row is one child.",
    "Look down the Length column. Find each 9.",
-   "Touch each 9 and count: 1, 2, 3.",
-   "So 3 children write 9 inches."
+   "Touch each 9 and count.",
+   "So there are 3 rows with 9. 3 children write 9 inches."
   ],
   "why": "Each row is one child, so counting the 9s counts the children.",
   "say": [
@@ -65,7 +65,7 @@
   "goal": "We find: how many toys Noor has.",
   "steps": [
    "Find Noor in the Name column.",
-   "Go across to the Toys column. Read 6.",
+   "Go across to the Toys column. Read the number in that box.",
    "So Noor has 6 toys."
   ],
   "why": "Each row is one child, so Noor's number is in Noor's row.",
@@ -81,8 +81,8 @@
   "steps": [
    "Each row is one pencil.",
    "Look down the Length column. Find each 7.",
-   "Touch each 7 and count: 1, 2.",
-   "So 2 pencils are 7 inches long."
+   "Touch each 7 and count.",
+   "So there are 2 rows with 7. 2 pencils are 7 inches long."
   ],
   "why": "Each row is one pencil, so counting the 7s counts the pencils.",
   "say": [
@@ -96,18 +96,17 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 6, 4, 6, 5, 6.",
-   "Find each 4 and count: 4 is there 1 time.",
-   "Find each 5 and count: 5 is there 1 time.",
-   "Find each 6 and count: 6 is there 3 times.",
+   "Find each 4 and tick it. 4 is there 1 time.",
+   "Find each 5 and tick it. 5 is there 1 time.",
+   "Find each 6 and tick it. 6 is there 3 times.",
    "Check: 1 + 1 + 3 = 5 lengths.",
-   "So 4: 1, 5: 1 and 6: 3."
+   "So 4 inches: 1, 5 inches: 1 and 6 inches: 3."
   ],
   "why": "We count each length once, so the counts add up to all 5 lengths.",
   "say": [
    "Count each length.",
-   "Cross out as you count.",
-   "1 + 1 + 3 = 5.",
-   "4: 1, 5: 1, 6: 3."
+   "Tick each one you count.",
+   "1 + 1 + 3 = 5 lengths."
   ],
   "answer": "4 inches: 1. 5 inches: 1. 6 inches: 3."
  },
@@ -115,7 +114,8 @@
   "goal": "We find: the length of the marker.",
   "steps": [
    "Find marker in the Object column.",
-   "Go across to the Length column. Read 5.",
+   "Go across to the Length column.",
+   "Read the number in that box.",
    "So the marker is 5 inches long."
   ],
   "why": "Each row is one object, so the marker's length is in the marker row.",
@@ -130,18 +130,17 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 3, 5, 3, 4, 3.",
-   "Find each 3 and count: 3 is there 3 times.",
-   "Find each 4 and count: 4 is there 1 time.",
-   "Find each 5 and count: 5 is there 1 time.",
+   "Find each 3 and tick it. 3 is there 3 times.",
+   "Find each 4 and tick it. 4 is there 1 time.",
+   "Find each 5 and tick it. 5 is there 1 time.",
    "Check: 3 + 1 + 1 = 5 lengths.",
-   "So 3: 3, 4: 1 and 5: 1."
+   "So 3 inches: 3, 4 inches: 1 and 5 inches: 1."
   ],
   "why": "We count each length once, so the counts add up to all 5 lengths.",
   "say": [
    "Count each length.",
-   "Cross out as you count.",
-   "3 + 1 + 1 = 5.",
-   "3: 3, 4: 1, 5: 1."
+   "Tick each one you count.",
+   "3 + 1 + 1 = 5 lengths."
   ],
   "answer": "3 inches: 3. 4 inches: 1. 5 inches: 1."
  },
@@ -150,12 +149,14 @@
   "steps": [
    "Find Mariam and Hamad in the table.",
    "Mariam is 8 and Hamad is 6.",
-   "Compare: subtract to find the extra part. 8 − 6 = 2.",
-   "So Mariam's ribbon is 2 inches longer."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 8 − 6.",
+   "So 8 − 6 = 2. Mariam's ribbon is 2 inches longer."
   ],
-  "why": "Both lengths are in inches, so we subtract to find the difference.",
+  "why": "We match the 6 with 6. The part left over is the extra part.",
   "say": [
-   "Same unit: subtract to compare.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "8 − 6 = 2.",
    "Mariam's is 2 inches longer."
   ],
@@ -164,10 +165,11 @@
  "youdo-6": {
   "goal": "We find: the length that most children write.",
   "steps": [
+   "Each row is one child.",
    "Look down the Length column: 24, 25, 24, 24, 23.",
-   "Count each length: 24 is there 3 times.",
-   "25 is there 1 time. 23 is there 1 time.",
-   "So most children write 24 inches."
+   "Tick the same lengths together. How many times is one there?",
+   "Find the length that is there the most times.",
+   "So 24 is there 3 times. Most children write 24 inches."
   ],
   "why": "Most means the length that comes up the most times, not the longest.",
   "say": [
@@ -182,12 +184,14 @@
   "steps": [
    "Find pencil and crayon in the table.",
    "Pencil is 7 and crayon is 4.",
-   "Compare: subtract to find the gap. 7 − 4 = 3.",
-   "So the crayon is 3 inches shorter."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 7 − 4.",
+   "So 7 − 4 = 3. The crayon is 3 inches shorter than the pencil."
   ],
-  "why": "Both lengths are in inches, so we subtract to find the difference.",
+  "why": "We match the 4 with 4. The part left over is the extra part.",
   "say": [
-   "Same unit: subtract to compare.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "7 − 4 = 3.",
    "The crayon is 3 inches shorter."
   ],

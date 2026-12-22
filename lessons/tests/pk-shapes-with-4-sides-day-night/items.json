@@ -335,13 +335,17 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Fold the square. Circle the shape you make.",
-       "form_prompt": "Fold the square. Circle the shape you make.",
+       "form_prompt": "Fold the square. Circle the shape you make. Type A, B or C.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the rectangle",
+       "answer": "A",
        "accept": [
-        "the rectangle"
+        "A",
+        "rectangle",
+        "the rectangle",
+        "a rectangle",
+        "left"
        ],
        "paper_answer": "the rectangle",
        "answer_full": "the rectangle (on the left)",
@@ -374,16 +378,22 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form_prompt": "Circle what we do at night. Choose the 2 letters.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
-       "accept": [
-        "first"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer": "A; C",
+       "accept": [
+        "A",
+        "C"
+       ],
+       "paper_answer": "the pajamas (A) and the bed (C)",
+       "answer_full": "the pajamas (A) and the bed (C)",
        "points": 1,
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -401,7 +411,8 @@
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     },
@@ -421,13 +432,13 @@
        "review": false,
        "ccss_label": "K.G.A.1",
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -543,8 +554,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tall rectangle",
-       "answer_full": "the tall rectangle (on the right)",
+       "paper_answer": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
+       "answer_full": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
        "points": 1,
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -972,16 +983,22 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form_prompt": "Circle what we do at night. Choose the 2 letters.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
-       "accept": [
-        "first"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer": "A; C",
+       "accept": [
+        "A",
+        "C"
+       ],
+       "paper_answer": "the pajamas (A) and the bed (C)",
+       "answer_full": "the pajamas (A) and the bed (C)",
        "points": 1,
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -999,7 +1016,8 @@
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "PK_G_3-priority-pre-6",
@@ -1058,13 +1076,13 @@
        "review": false,
        "ccss_label": "K.G.A.1",
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -1180,8 +1198,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tall rectangle",
-       "answer_full": "the tall rectangle (on the right)",
+       "paper_answer": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
+       "answer_full": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
        "points": 1,
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1501,16 +1519,22 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form_prompt": "Circle what we do at night. Choose the 2 letters.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
-       "accept": [
-        "first"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer": "A; C",
+       "accept": [
+        "A",
+        "C"
+       ],
+       "paper_answer": "the pajamas (A) and the bed (C)",
+       "answer_full": "the pajamas (A) and the bed (C)",
        "points": 1,
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1528,7 +1552,8 @@
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "PK_G_3-essential-pre-4",
@@ -1633,8 +1658,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tall rectangle",
-       "answer_full": "the tall rectangle (on the right)",
+       "paper_answer": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
+       "answer_full": "C, the tall rectangle. (A square is a special rectangle, so A and C is right too.)",
        "points": 1,
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",

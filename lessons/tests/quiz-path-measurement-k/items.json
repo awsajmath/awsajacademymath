@@ -97,13 +97,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cookies 8, stars 3, total 11",
+       "answer": "8; 3; 11",
        "accept": [
-        "cookies 8, stars 3, total 11"
+        "8; 3; 11",
+        "8, 3, 11"
        ],
        "paper_answer": "cookies 8, stars 3, total 11",
        "answer_full": "cookies 8, stars 3, total 11",
@@ -150,13 +151,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cookies 6, stars 4, total 10",
+       "answer": "6; 4; 10",
        "accept": [
-        "cookies 6, stars 4, total 10"
+        "6; 4; 10",
+        "6, 4, 10"
        ],
        "paper_answer": "cookies 6, stars 4, total 10",
        "answer_full": "cookies 6, stars 4, total 10",
@@ -203,17 +205,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -263,9 +264,9 @@
         "tree",
         "Ali"
        ],
-       "answer": "the tree",
+       "answer": "tree",
        "accept": [
-        "the tree"
+        "tree"
        ],
        "paper_answer": "the tree",
        "answer_full": "the tree",
@@ -315,9 +316,9 @@
         "clip",
         "book"
        ],
-       "answer": "the book",
+       "answer": "book",
        "accept": [
-        "the book"
+        "book"
        ],
        "paper_answer": "the book",
        "answer_full": "the book",
@@ -367,9 +368,9 @@
         "spoon",
         "bucket"
        ],
-       "answer": "the spoon",
+       "answer": "spoon",
        "accept": [
-        "the spoon"
+        "spoon"
        ],
        "paper_answer": "the spoon",
        "answer_full": "the spoon",

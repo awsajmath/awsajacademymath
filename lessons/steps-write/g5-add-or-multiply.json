@@ -67,18 +67,49 @@
  "ido-1": {
   "goal": "We find: how many times the size of 2 is 8.",
   "steps": [
-   "Draw a long bar for 8. Draw a bar for 2.",
-   "How many bars of 2 make 8? 8 ÷ 2 = 4.",
-   "Check: 2 × 4 = 8.",
+   "Draw a bar for 2.",
+   "Under it, draw a long bar for 8.",
+   "How many bars of 2 fit in 8? 8 ÷ 2.",
    "So 8 is 4 times the size of 2."
   ],
-  "why": "4 bars of 2 make 8.",
+  "why": "The long bar is made of equal bars of 2. We count them. Check: 4 × 2 = 8.",
   "say": [
    "How many 2s fit in 8?",
-   "2 × 4 = 8.",
+   "8 ÷ 2 = 4.",
    "8 is 4 times the size."
   ],
   "answer": "8 is 4 times the size of 2."
+ },
+ "wedo-0": {
+  "goal": "We find: how much more 12 is than 4, and how many times the size.",
+  "steps": [
+   "Draw a bar for 4. Under it, draw a long bar for 12.",
+   "Adding link: how much more is 12? 12 − 4.",
+   "Multiplying link: how many 4s fit in 12? 12 ÷ 4.",
+   "So 12 is 8 more than 4. 12 is 3 times the size of 4."
+  ],
+  "why": "The adding link is how much more. The multiplying link is how many equal bars. Check: 4 + 8 = 12 and 3 × 4 = 12.",
+  "say": [
+   "12 is 8 more than 4.",
+   "12 is 3 times the size."
+  ],
+  "answer": "12 is 8 more than 4. 12 is 3 times the size of 4."
+ },
+ "exit-0": {
+  "goal": "We find: how much more 9 is than 3, and how many times the size.",
+  "steps": [
+   "Draw a bar for 3. Under it, draw a long bar for 9.",
+   "Adding link: how much more is 9? 9 − 3.",
+   "Multiplying link: how many 3s fit in 9? 9 ÷ 3.",
+   "So 9 is 6 more than 3. 9 is 3 times the size of 3."
+  ],
+  "why": "The adding link is how much more. The multiplying link is how many equal bars. Check: 3 + 6 = 9 and 3 × 3 = 9.",
+  "say": [
+   "9 is 6 more than 3.",
+   "9 is 3 times the size."
+  ],
+  "answer": "9 is 6 more than 3. 9 is 3 times the size of 3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "pre-0": {
   "goal": "We find: how many times the size of 5 is 30.",
@@ -1700,7 +1731,7 @@
      }
     ],
     [
-     "So circle the sentence that matches the bars.",
+     "So circle the sentence that is true for 24 and 6.",
      {
       "k": "cards",
       "items": [

@@ -248,7 +248,7 @@
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number. Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the number line. 0, 100, (a) ___, (b) ___, 400, 500. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],

@@ -152,14 +152,14 @@
   "goal": "We find: 6 + 2.",
   "steps": [
    "The parts are 6 and 2.",
-   "Draw 6 red dots and 2 blue dots.",
-   "Count the red dots. Count on the blue. Say each number.",
-   "So 6 + 2 = 8. Write 8 in the top circle."
+   "Start on 6 on the number track.",
+   "Make 2 jumps of 1. Say each number.",
+   "So 6 + 2 = 8. In the top circle, write 8."
   ],
   "why": "The whole is both parts together: 6 and 2 make 8.",
   "say": [
    "The parts are 6 and 2.",
-   "Count all the dots.",
+   "Start on 6. Count on 2.",
    "The whole is 8."
   ],
   "answer": "6 + 2 = 8. Write 8 in the top circle."

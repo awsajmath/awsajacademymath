@@ -65,7 +65,7 @@ L = dict(
         dict(stars=2, prompt="Complete the table.", svg=table(["shape", "faces", "edges", "vertices"], [["cube", "6", "?", "8"], ["prism", "5", "9", "?"]], cw=[150, 110, 110, 130], fs=28),
              work=fr("cube edges: {S}") + fr("prism vertices: {S}"), a="12; 6"),
         dict(stars=2, prompt="True or false? All 3D shapes have at least 1 vertex. Explain why.", work=TF + fr("because") + lines(1),
-             a="False. A sphere has no vertices."),
+             a="False. A sphere has no vertices. A cylinder has none too."),
         dict(stars=2, prompt="Circle all the shapes with an even number of vertices.", wide=True, svg=solids(["cube", "pyramid", "prism", "tetra"], size=95),
              work=fr("{S}, {S}, {S}"), a="A (8), C (6), D (4)"),
         dict(stars=3, prompt="I have 5 faces. 2 faces are triangles. 3 faces are rectangles. What am I?", work=fr("I am a {B}"), a="triangular prism", multistep=False),

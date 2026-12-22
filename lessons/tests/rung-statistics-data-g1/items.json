@@ -276,13 +276,13 @@
        "review": false,
        "ccss_label": "1.MD.C.4",
        "prompt": "5 children chose red. Draw the circles.",
-       "form_prompt": "5 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "5 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5 circles",
+       "answer": "1",
        "accept": [
-        "5 circles"
+        "1"
        ],
        "paper_answer": "5 circles",
        "answer_full": "5 circles",
@@ -534,13 +534,13 @@
        "review": false,
        "ccss_label": "1.MD.C.4",
        "prompt": "2 children chose red. Draw the circles.",
-       "form_prompt": "2 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "2 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 circles",
+       "answer": "1",
        "accept": [
-        "2 circles"
+        "1"
        ],
        "paper_answer": "2 circles",
        "answer_full": "2 circles",
@@ -793,13 +793,13 @@
        "review": false,
        "ccss_label": "1.MD.C.4",
        "prompt": "3 children chose red. Draw the circles.",
-       "form_prompt": "3 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "3 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 circles",
+       "answer": "1",
        "accept": [
-        "3 circles"
+        "1"
        ],
        "paper_answer": "3 circles",
        "answer_full": "3 circles",

@@ -659,14 +659,24 @@
         "4.G.A.2"
        ],
        "prompt": "Circle all the regular polygons.",
-       "form_prompt": "Circle all the regular polygons. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle all the regular polygons. Type the 2 letters. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
+        "A; C",
+        "A, C",
         "A and C",
-        "a and c"
+        "a; c",
+        "a, c",
+        "a and c",
+        "C; A",
+        "C, A",
+        "C and A",
+        "c; a",
+        "c, a",
+        "AC"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -908,10 +918,10 @@
         "C",
         "D"
        ],
-       "answer": "B and D",
+       "answer": "B; D",
        "accept": [
-        "B and D",
-        "b and d"
+        "B",
+        "D"
        ],
        "paper_answer": "B and D",
        "answer_full": "B and D",
@@ -942,7 +952,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-geometry-g4-w03-3",

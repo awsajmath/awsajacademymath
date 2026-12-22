@@ -108,17 +108,16 @@
         "3.G.A.2"
        ],
        "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
+       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part? (a) ___ (type equal or not equal) (b) ___ (type a fraction with a /) Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "not equal",
-        "equal"
-       ],
-       "answer": "Equal: 4 squares each",
+       "kind": "text",
+       "choices": [],
+       "answer": "equal; 1/3",
        "accept": [
-        "Equal: 4 squares each",
-        "equal: 4 squares each"
+        "equal; 1/3",
+        "yes; 1/3",
+        "equal, 1/3",
+        "yes, 1/3"
        ],
        "paper_answer": "Equal: 4 squares each",
        "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
@@ -212,13 +211,19 @@
         "3.MD.C.5"
        ],
        "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle all the shapes with an area of 6 square units.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": "a; c",
        "accept": [
-        "1"
+        "a",
+        "c"
        ],
        "paper_answer": "a and c",
        "answer_full": "a and c (b is 5, d is 7)",
@@ -249,7 +254,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-measurement-g3-w01-4",
@@ -260,14 +266,18 @@
         "3.MD.C.5"
        ],
        "prompt": "Look at shapes A and B. Circle True or False for each one.",
-       "form_prompt": "Look at shapes A and B. Circle True or False for each one.",
+       "form_prompt": "Look at shapes A and B. True or False? A has an area of 8 square units. (a) ___ B has an area of 6 square units. (b) ___ A has a greater area than B. (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "True; False; True",
        "accept": [
-        "True",
-        "true"
+        "True; False; True",
+        "true; false; true",
+        "T; F; T",
+        "True, False, True",
+        "true, false, true",
+        "T, F, T"
        ],
        "paper_answer": "True",
        "answer_full": "True. False (B is 5). True.",
@@ -485,9 +495,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10 and 12",
+       "answer": "10; 12; <",
        "accept": [
-        "10 and 12"
+        "10; 12; <",
+        "10, 12, <"
        ],
        "paper_answer": "10 and 12",
        "answer_full": "10 and 12. A < B.",
@@ -496,7 +507,7 @@
        "read_aloud": "Find each area. Then write <, > or =.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -578,14 +589,16 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. The rectangle is 7 cm long and 2 cm wide. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "2; 7; 14",
        "accept": [
         "2; 7; 14",
-        "2, 7, 14"
+        "7; 2; 14",
+        "2, 7, 14",
+        "7, 2, 14"
        ],
        "paper_answer": "2 × 7 = 14 square cm",
        "answer_full": "2 × 7 = 14 square cm",
@@ -635,7 +648,9 @@
        "answer": "5; 7; 35",
        "accept": [
         "5; 7; 35",
-        "5, 7, 35"
+        "7; 5; 35",
+        "5, 7, 35",
+        "7, 5, 35"
        ],
        "paper_answer": "5 × 7 = 35 square m",
        "answer_full": "5 × 7 = 35 square m",
@@ -875,7 +890,17 @@
        "answer": "6; 2; 6; 2; 16",
        "accept": [
         "6; 2; 6; 2; 16",
-        "6, 2, 6, 2, 16"
+        "2; 2; 6; 6; 16",
+        "2; 6; 2; 6; 16",
+        "2; 6; 6; 2; 16",
+        "6; 2; 2; 6; 16",
+        "6; 6; 2; 2; 16",
+        "6, 2, 6, 2, 16",
+        "2, 2, 6, 6, 16",
+        "2, 6, 2, 6, 16",
+        "2, 6, 6, 2, 16",
+        "6, 2, 2, 6, 16",
+        "6, 6, 2, 2, 16"
        ],
        "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
        "answer_full": "6 + 2 + 6 + 2 = 16 cm",
@@ -1290,12 +1315,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "730",
+       "answer": "750",
        "accept": [
-        "730"
+        "750"
        ],
-       "paper_answer": "730 g",
-       "answer_full": "730 g",
+       "paper_answer": "750 g",
+       "answer_full": "750 g",
        "points": 1,
        "help": "Read the mass. How many g?",
        "read_aloud": "Read the mass. How many g?",

@@ -1193,7 +1193,7 @@
      }
     ],
     [
-     "So write how much 1 part is. Take it away, then add it.",
+     "So write what to take away from 480. Then write what to add to 480.",
      {
       "k": "eq",
       "rows": [
@@ -1413,7 +1413,7 @@
      }
     ],
     [
-     "So circle the number where you land.",
+     "So circle the number that is 12 more than 180.",
      {
       "k": "cards",
       "items": [
@@ -1754,7 +1754,7 @@
      ]
     ],
     [
-     "So circle each one with a gap of 4,000.",
+     "So circle each one with a difference of 4,000.",
      {
       "k": "cards",
       "items": [

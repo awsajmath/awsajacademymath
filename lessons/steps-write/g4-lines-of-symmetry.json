@@ -46,15 +46,16 @@
  "exit-0": {
   "goal": "We find: all the lines of symmetry on the house shape, and how many.",
   "steps": [
-   "Try a vertical line through the roof point. The halves fit exactly.",
-   "Try a horizontal line. The roof does not fit on the bottom.",
-   "Try lines from corner to corner. The halves do not fit.",
-   "So draw the vertical line only. The house has 1 line of symmetry."
+   "Try a vertical line through the roof point. Do the halves fit exactly?",
+   "Try a horizontal line. Does the top fit on the bottom?",
+   "Try lines from corner to corner. Do the halves fit?",
+   "Draw each line that fits. Count the lines.",
+   "So the house has 1 line of symmetry: the vertical line."
   ],
   "why": "Only a fold where the 2 halves fit exactly is a line of symmetry.",
   "say": [
    "I try each fold.",
-   "Only the vertical fold matches.",
+   "Only the vertical fold fits.",
    "The house has 1 line."
   ],
   "answer": "1 line: the vertical line through the roof point.",
@@ -63,12 +64,12 @@
  "exit-1": {
   "goal": "We decide: is the slanted dashed line a line of symmetry.",
   "steps": [
-   "The dashed line cuts the right triangle into 2 triangles.",
-   "Picture one part folding over the dashed line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
-   "So circle No. The 2 triangles are not mirror images."
+   "The dashed line cuts the triangle into 2 parts.",
+   "Picture 1 part folding over the dashed line.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
+   "So circle No. The 2 parts are not mirror images."
   ],
-  "why": "Parts that look equal must also fit exactly when folded.",
+  "why": "Each part is a mirror image only when it fits exactly on the fold.",
   "say": [
    "I fold in my head.",
    "The parts are not mirror images.",
@@ -79,17 +80,18 @@
  "ido-0": {
   "goal": "We find: all the lines of symmetry on the rectangle, and how many.",
   "steps": [
-   "Every line of symmetry goes through the center.",
-   "Vertical line: the halves fit exactly. Draw it.",
-   "Horizontal line: the halves fit exactly. Draw it.",
-   "Corner to corner: the corners do not meet. Do not draw it.",
-   "So the rectangle has 2 lines: 1 vertical, 1 horizontal."
+   "Find the center. Every line of symmetry goes through it.",
+   "Try a vertical line. Do the halves fit exactly?",
+   "Try a horizontal line. Do the halves fit exactly?",
+   "Try corner to corner, both ways. Do the corners meet?",
+   "Draw each line that fits. Count the lines.",
+   "So the rectangle has 2 lines of symmetry: 1 vertical and 1 horizontal."
   ],
   "why": "Only folds where the 2 halves fit exactly are lines of symmetry.",
   "say": [
    "I try each fold.",
    "Corner to corner does not match.",
-   "A rectangle has 2 lines."
+   "The rectangle has 2 lines."
   ],
   "answer": "2 lines (1 vertical, 1 horizontal)."
  },
@@ -98,10 +100,10 @@
   "steps": [
    "The dashed line cuts the shape into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
-   "So circle No. The line is in the middle, but the parts do not match."
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
+   "So circle No. The line is in the middle, but the 2 parts do not match."
   ],
-  "why": "A line in the middle is not enough; the 2 parts must be mirror images.",
+  "why": "A line in the middle is not enough. The 2 parts must be mirror images.",
   "say": [
    "In the middle is not enough.",
    "The halves must match.",
@@ -112,17 +114,17 @@
  "ido-2": {
   "goal": "We find: all the lines of symmetry on the square, and how many.",
   "steps": [
-   "Every line of symmetry goes through the center.",
-   "Vertical and horizontal lines: the halves fit exactly. That is 2 lines.",
-   "Corner to corner, both ways: the halves fit exactly. That is 2 lines.",
-   "2 + 2 = 4.",
-   "So the square has 4 lines of symmetry."
+   "Find the center. Every line of symmetry goes through it.",
+   "Try a vertical line and a horizontal line. Do the halves fit? Draw each line that fits.",
+   "Try corner to corner, both ways. Do the halves fit? Draw each line that fits.",
+   "Count the lines you drew.",
+   "So 2 + 2 = 4. The square has 4 lines of symmetry."
   ],
   "why": "A square has equal sides and equal corners, so it folds 4 ways.",
   "say": [
-   "A square folds 4 ways.",
-   "Vertical, horizontal, 2 diagonals.",
-   "A square has 4 lines."
+   "I try vertical and horizontal.",
+   "I try the 2 diagonals.",
+   "The square has 4 lines."
   ],
   "answer": "4 lines (vertical, horizontal and 2 diagonals)."
  },
@@ -130,29 +132,30 @@
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
    "Fold the square on the dashed line in your mind.",
-   "Check each corner. The 2 parts fit exactly.",
+   "Check each corner. Do the 2 parts fit exactly?",
    "So yes, it is a line of symmetry."
   ],
   "why": "If the halves land exactly on top of each other, it is a line of symmetry.",
   "say": [
    "I fold on the line.",
    "The halves match.",
-   "I circle Yes."
+   "It is a line of symmetry."
   ],
   "answer": "Yes"
  },
  "wedo-0": {
   "goal": "We find: the squares to shade to make the shape symmetrical.",
   "steps": [
-   "Take one blue square. Count the squares straight across to the line.",
-   "On the right, count the same in the same row. Shade that square.",
-   "Do this for every blue square. Next to the line stays next to it.",
-   "So shade the mirror image on the right: 7 squares shaded."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same row. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade the mirror image on the right: 7 more squares."
   ],
   "why": "Each shaded square has a mirror square the same distance on the other side.",
   "say": [
-   "Each square has a mirror square.",
-   "Same distance from the line.",
+   "I count to the line.",
+   "I count the same past it.",
    "I shade the mirror image."
   ],
   "answer": "The mirror image on the right: each shaded square has a partner the same number of squares from the line (7 squares shaded)."
@@ -160,32 +163,32 @@
  "wedo-2": {
   "goal": "We find: a line of symmetry on each shape.",
   "steps": [
-   "A: the circle fits on any fold through its center.",
-   "B: the trapezoid fits only on a vertical fold.",
-   "C: the octagon fits on any of 8 folds.",
-   "D: the rhombus fits on a vertical or a horizontal fold.",
-   "So draw one line on each shape with a ruler."
+   "A, the circle: more than 1 fold fits. Choose 1.",
+   "B, the trapezoid: try straight down and straight across. Which fold fits?",
+   "C, the octagon: more than 1 fold fits. Choose 1.",
+   "D, the rhombus: more than 1 fold fits. Choose 1.",
+   "So A: any line through the center. B: vertical. C: any 1 of 8 lines. D: vertical or horizontal."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that match, edge on edge.",
   "say": [
-   "Halves must match.",
-   "Try each fold in my mind.",
-   "I draw 1 line each."
+   "I try each fold.",
+   "The halves must match.",
+   "I draw 1 line on each."
   ],
   "answer": "A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal."
  },
  "wedo-3": {
   "goal": "We decide: is the diagonal of the rectangle a line of symmetry.",
   "steps": [
-   "The diagonal cuts the rectangle into 2 equal triangles.",
-   "Picture one triangle folding over the diagonal.",
-   "The corners do not meet. The halves do not fit exactly.",
+   "The dashed line is a diagonal. It cuts the rectangle into 2 equal triangles.",
+   "Picture 1 triangle folding over the diagonal.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
    "So circle No. A diagonal of a rectangle is not a line of symmetry."
   ],
-  "why": "2 equal parts are not always mirror images; they must fit when folded.",
+  "why": "2 equal parts are not always mirror images. They must fit when folded.",
   "say": [
-   "2 equal parts are not",
-   "always mirror images.",
+   "Equal parts can still not match.",
+   "The corners do not meet.",
    "I circle No."
   ],
   "answer": "No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold."
@@ -193,16 +196,16 @@
  "youdo-0": {
   "goal": "We find: the line of symmetry on the triangle.",
   "steps": [
-   "The triangle has 2 equal sides.",
-   "Try a vertical fold from the top vertex. The halves fit exactly.",
-   "Try a horizontal fold. The top does not fit on the bottom.",
-   "So draw 1 vertical line from the top vertex straight down."
+   "Look at the triangle. It has 2 equal sides.",
+   "Try a vertical fold and a horizontal fold.",
+   "Check each fold. Do the 2 halves fit, corner on corner?",
+   "So draw 1 vertical line from the top vertex."
   ],
-  "why": "The 2 equal sides fold onto each other, so the line goes from the top vertex.",
+  "why": "The 2 equal sides fold onto each other. The line starts at the vertex between them.",
   "say": [
-   "2 equal sides.",
-   "The line goes from the top.",
-   "It is vertical."
+   "It has 2 equal sides.",
+   "They fold onto each other.",
+   "The line is vertical."
   ],
   "answer": "1 vertical line from the top vertex."
  },
@@ -211,13 +214,13 @@
   "steps": [
    "The dashed line cuts the heart into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check all around the edge. The 2 parts fit exactly.",
+   "Check all around the edge. Do the 2 parts fit exactly?",
    "So circle Yes. The halves are mirror images."
   ],
-  "why": "Each side is a mirror image of the other, so the halves fit exactly.",
+  "why": "The 2 halves fit exactly on the fold. Each half is a mirror image of the other.",
   "say": [
+   "I fold on the line.",
    "The halves are mirror images.",
-   "The halves match.",
    "I circle Yes."
   ],
   "answer": "Yes"
@@ -225,16 +228,16 @@
  "youdo-2": {
   "goal": "We find: the squares to shade to make the shape symmetrical.",
   "steps": [
-   "The line goes straight across.",
-   "Take one blue square. Count the rows straight down to the line.",
-   "Below the line, count the same rows in the same column. Shade there.",
-   "Do this for every blue square. Next to the line stays next to it.",
-   "So shade the mirror image below the line: 8 squares shaded."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same column. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade the mirror image below the line: 8 more squares."
   ],
   "why": "Each square above the line has a mirror square the same distance below it.",
   "say": [
-   "Count from the line.",
-   "The same rows below.",
+   "I count down to the line.",
+   "I count the same below it.",
    "I shade the mirror image."
   ],
   "answer": "The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded)."
@@ -242,17 +245,17 @@
  "youdo-3": {
   "goal": "We find: all the lines of symmetry on the hexagon, and how many.",
   "steps": [
-   "Every line of symmetry goes through the center.",
-   "Vertex to opposite vertex: the halves fit exactly. That is 3 lines.",
-   "Middle of a side to the opposite side: the halves fit. That is 3 lines.",
-   "3 + 3 = 6.",
-   "So the hexagon has 6 lines of symmetry."
+   "Find the center. Every line of symmetry goes through it.",
+   "Try each line from a vertex to the opposite vertex. Do the halves fit?",
+   "Try each line from the middle of a side to the middle of the opposite side.",
+   "Draw each line that fits. Count the lines.",
+   "So 3 + 3 = 6. The hexagon has 6 lines of symmetry."
   ],
   "why": "A regular hexagon folds exactly through each pair of opposite vertices and opposite sides.",
   "say": [
-   "3 lines go vertex to vertex.",
-   "3 lines go side to side.",
-   "3 + 3 = 6."
+   "I try vertex to vertex.",
+   "I try side to side.",
+   "The hexagon has 6 lines."
   ],
   "answer": "6 lines."
  },

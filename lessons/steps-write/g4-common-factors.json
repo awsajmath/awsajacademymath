@@ -2065,7 +2065,7 @@
      }
     ],
     [
-     "So circle True if you land on both numbers. If not, circle False.",
+     "So circle True if the first number is a factor of both. If not, circle False.",
      {
       "k": "tab",
       "head": [
