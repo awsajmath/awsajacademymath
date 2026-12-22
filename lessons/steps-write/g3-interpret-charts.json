@@ -114,36 +114,34 @@
  "ido-1": {
   "goal": "We find: how many children chose music.",
   "steps": [
-   "Find the Music bar.",
-   "The scale goes up in 2s.",
+   "Find the Music bar. The scale goes up in 2s.",
    "Look across from the top of the bar to the scale.",
    "The top is halfway between 2 and 4.",
-   "Halfway between 2 and 4 is 3.",
-   "So 3 children chose music."
+   "Halfway is 1 more than 2.",
+   "So 2 + 1 = 3. 3 children chose music."
   ],
-  "why": "Halfway between 2 numbers is half a step: 1 more than 2.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 2 and 4",
-   "is 3."
+   "It is halfway between 2 and 4.",
+   "2 + 1 = 3."
   ],
   "answer": "3 children chose music."
  },
  "youdo-4": {
   "goal": "We find: how many goals Team B scored.",
   "steps": [
-   "Find the Team B bar.",
-   "The scale goes up in 2s.",
+   "Find the Team B bar. The scale goes up in 2s.",
    "Look across from the top of the bar to the scale.",
    "The top is halfway between 8 and 10.",
-   "Halfway between 8 and 10 is 9.",
-   "So Team B scored 9 goals."
+   "Halfway is 1 more than 8.",
+   "So 8 + 1 = 9. Team B scored 9 goals."
   ],
-  "why": "Halfway between 2 numbers is half a step: 1 more than 8.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 8 and 10",
-   "is 9."
+   "It is halfway between 8 and 10.",
+   "8 + 1 = 9."
   ],
   "answer": "Team B scored 9 goals."
  },
@@ -152,14 +150,13 @@
   "steps": [
    "Find the Walk bar.",
    "The scale goes up in 5s.",
-   "Look across from the top of the bar to the scale.",
-   "The top is right on 15.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 15 children walk to school."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
    "The scale goes up in 5s.",
-   "I read across.",
+   "I read across from the top.",
    "15 children walk."
   ],
   "answer": "15 children walk to school."
@@ -169,14 +166,13 @@
   "steps": [
    "Find the Water bar.",
    "The scale goes up in 5s.",
-   "Look across from the top of the bar to the scale.",
-   "The top is right on 35.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 35 children chose water."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
    "The scale goes up in 5s.",
-   "I read across.",
+   "I read across from the top.",
    "35 children chose water."
   ],
   "answer": "35 children chose water."
@@ -184,33 +180,35 @@
  "youdo-10": {
   "goal": "We find: how many more chose water than juice.",
   "steps": [
-   "Find the Water bar and the Juice bar.",
-   "The scale goes up in 5s.",
-   "Water is 35 and Juice is 15.",
-   "How many more means subtract: 35 − 15 = 20.",
-   "So 20 more children chose water than juice."
+   "Find the Water bar and the Juice bar. The scale goes up in 5s.",
+   "Look across from the top of each bar: Water is 35 and Juice is 15.",
+   "The Water bar is taller. Find the extra part.",
+   "Subtract: 35 − 15.",
+   "So 35 − 15 = 20. 20 more children chose water than juice."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "Read both bars first.",
+   "Water is 35.",
+   "Juice is 15.",
    "35 − 15 = 20.",
    "20 more chose water."
   ],
-  "answer": "20 more children chose water than juice."
+  "answer": "35 − 15 = 20. 20 more children chose water than juice."
  },
  "wedo-1": {
   "goal": "We find: how tall to draw each bar.",
   "steps": [
    "Read the numbers: Blue 8, Yellow 5, Green 13 and Red 12.",
-   "The scale goes up in 2s.",
-   "8 and 12 are on the scale.",
+   "The scale goes up in 2s. 8 and 12 are on the scale.",
    "5 is halfway between 4 and 6.",
    "13 is halfway between 12 and 14.",
-   "So draw each bar from 0 up to its number."
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Blue 8, Yellow 5, Green 13 and Red 12."
   ],
   "why": "The scale goes up in 2s, so an odd number is halfway between 2 lines.",
   "say": [
    "The scale goes up in 2s.",
+   "Even numbers are on a line.",
    "Odd numbers go halfway."
   ],
   "answer": "Bars to Blue 8, Yellow 5 (between 4 and 6), Green 13 (between 12 and 14) and Red 12."
@@ -219,15 +217,16 @@
   "goal": "We find: how tall to draw each bar.",
   "steps": [
    "Read the numbers: Cats 6, Dogs 11, Fish 3 and Birds 9.",
-   "The scale goes up in 2s.",
-   "6 is on the scale.",
+   "The scale goes up in 2s. 6 is on the scale.",
    "11 is halfway between 10 and 12.",
    "3 is halfway between 2 and 4. 9 is halfway between 8 and 10.",
-   "So draw each bar from 0 up to its number."
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Cats 6, Dogs 11, Fish 3 and Birds 9."
   ],
   "why": "The scale goes up in 2s, so an odd number is halfway between 2 lines.",
   "say": [
    "The scale goes up in 2s.",
+   "Even numbers are on a line.",
    "Odd numbers go halfway."
   ],
   "answer": "Bars to Cats 6, Dogs 11 (between 10 and 12), Fish 3 (between 2 and 4) and Birds 9 (between 8 and 10)."

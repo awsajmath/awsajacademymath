@@ -579,3 +579,12 @@
 - **warm-1** (quick): The meanFind the mean of 4, 7 and 10.
   - S: Add 4 + 7 + 10.
   - S: There are 3 numbers. Divide the total by 3.
+
+## Write it (L5, 22 Dec 2026)
+81 entries (80 rewritten, 1 new: g3-comparison-sum-and-difference wedo-3). Each follows the See it steps.
+- Read a bar: the step says to look across to the scale and read; the number is only in the So line. Halfway bars: "Halfway is 1 more than 6." then "So 6 + 1 = 7."
+- Compare: read both bars, say which bar is taller, find the extra part, subtract. Totals: "Put the bars together." No key words choose the operation.
+- Draw: the numbers are given on the card, so they may show in the steps.
+- Dual charts start with "Look at the key."
+- Mean: total, how many numbers, share the total equally; the mean only in the So line. Stories start with "Read the story two times." and "Circle ...".
+- g3-comparison-sum-and-difference wedo-3: the card's scale goes up in 4s; the guide says 2s.

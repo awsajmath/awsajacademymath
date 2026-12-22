@@ -103,15 +103,17 @@
   "goal": "We find: how many more hours of sun on Wednesday than on Friday.",
   "steps": [
    "Find the Wed bar and the Fri bar. The scale goes up in 2s.",
-   "Wednesday is 5 and Friday is 3.",
-   "How many more: subtract. 5 − 3 = 2.",
-   "So there are 2 more hours of sun on Wednesday."
+   "Look across from the top of each bar: Wed is 5 and Fri is 3.",
+   "The Wed bar is taller. Find the extra part.",
+   "Subtract: 5 − 3.",
+   "So 5 − 3 = 2. There are 2 more hours of sun on Wednesday than on Friday."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
+   "Wed is 5.",
+   "Fri is 3.",
    "5 − 3 = 2.",
-   "2 more hours."
+   "2 more hours on Wednesday."
   ],
   "answer": "5 − 3 = 2 more hours.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -119,14 +121,15 @@
  "exit-1": {
   "goal": "We find: how many hours of sun on Monday and Tuesday in all.",
   "steps": [
-   "Find the Mon and Tue bars. The scale goes up in 2s.",
-   "Monday is 7 and Tuesday is 4.",
-   "In all means add: 7 + 4 = 11.",
-   "So there are 11 hours of sun in all."
+   "Find the Mon bar and the Tue bar. The scale goes up in 2s.",
+   "Look across from the top of each bar: Mon is 7 and Tue is 4.",
+   "Put the 2 bars together.",
+   "Add: 7 + 4.",
+   "So 7 + 4 = 11. There are 11 hours of sun on Monday and Tuesday in all."
   ],
-  "why": "In all means we put the 2 bars together.",
+  "why": "The 2 bars together make the whole.",
   "say": [
-   "In all means add.",
+   "I put the 2 bars together.",
    "7 + 4 = 11.",
    "11 hours in all."
   ],
@@ -137,15 +140,17 @@
   "goal": "We find: how many more hours of sun on Monday than on Friday.",
   "steps": [
    "Find the Mon bar and the Fri bar. The scale goes up in 2s.",
-   "Monday is 7 and Friday is 3.",
-   "How many more: subtract. 7 − 3 = 4.",
-   "So there are 4 more hours of sun on Monday."
+   "Look across from the top of each bar: Mon is 7 and Fri is 3.",
+   "The Mon bar is taller. Find the extra part.",
+   "Subtract: 7 − 3.",
+   "So 7 − 3 = 4. There are 4 more hours of sun on Monday than on Friday."
   ],
-  "why": "How many more is the difference, the gap between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
+   "Mon is 7.",
+   "Fri is 3.",
    "7 − 3 = 4.",
-   "4 more hours."
+   "4 more hours on Monday."
   ],
   "answer": "7 − 3 = 4 more hours.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -154,15 +159,16 @@
   "goal": "We find: how many hours of sun in all.",
   "steps": [
    "Look at every bar. The scale goes up in 2s.",
-   "Mon is 7, Tue is 4, Wed is 5 and Fri is 3.",
-   "Thu has no bar, so Thu is 0.",
-   "Make 10: 7 + 3 = 10. Then 4 + 5 = 9.",
-   "So 7 + 4 + 5 + 0 + 3 = 19 hours."
+   "Mon is 7, Tue is 4, Wed is 5 and Fri is 3. Thu has no bar: that is 0.",
+   "Put all the bars together. Make 10 first: 7 + 3 = 10.",
+   "Add the other bars: 4 + 5 = 9.",
+   "Add the two totals: 10 + 9.",
+   "So 10 + 9 = 19. There are 19 hours of sun in all."
   ],
-  "why": "In all means add every day, even the day with 0.",
+  "why": "All the bars together make the whole week. A day with no bar adds 0.",
   "say": [
-   "In all means add every bar.",
-   "7 and 3 make 10.",
+   "I put all the bars together.",
+   "7 + 3 = 10.",
    "4 + 5 = 9.",
    "10 + 9 = 19 hours."
   ],
@@ -173,14 +179,14 @@
   "goal": "We find: the number the bar shows.",
   "steps": [
    "Find the bar. The scale goes up in 2s.",
-   "Count up the scale in 2s: 0, 2, 4, 6.",
-   "Read across from the top of the bar: it is on 6.",
+   "Look across from the top of the bar to the scale.",
+   "Read the number there.",
    "So the bar shows 6."
   ],
   "why": "We read the scale numbers, not the count of lines.",
   "say": [
-   "I read the scale.",
-   "0, 2, 4, 6.",
+   "The scale goes up in 2s.",
+   "I read across from the top.",
    "The bar shows 6."
   ],
   "answer": "The bar shows 6.",
@@ -189,15 +195,15 @@
  "youdo-0": {
   "goal": "We find: how many children chose banana.",
   "steps": [
-   "Find the Banana bar. The scale goes up in 4s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 20.",
+   "Find the Banana bar.",
+   "The scale goes up in 4s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 20 children chose banana."
   ],
   "why": "The top of the bar lines up with its number on the scale.",
   "say": [
-   "I read the scale,",
-   "then the bar.",
+   "The scale goes up in 4s.",
+   "I read across from the top.",
    "20 children chose banana."
   ],
   "answer": "20 children chose banana.",
@@ -207,15 +213,17 @@
   "goal": "We find: how many more children chose banana than apple.",
   "steps": [
    "Find the Banana bar and the Apple bar. The scale goes up in 4s.",
-   "Banana is 20 and Apple is 12.",
-   "How many more: subtract. 20 − 12 = 8.",
-   "So 8 more children chose banana than apple."
+   "Look across from the top of each bar: Banana is 20 and Apple is 12.",
+   "The Banana bar is taller. Find the extra part.",
+   "Subtract: 20 − 12.",
+   "So 20 − 12 = 8. 8 more children chose banana than apple."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
+   "Banana is 20.",
+   "Apple is 12.",
    "20 − 12 = 8.",
-   "8 more children."
+   "8 more chose banana."
   ],
   "answer": "20 − 12 = 8 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -224,15 +232,17 @@
   "goal": "We find: how many fewer children chose grape than orange.",
   "steps": [
    "Find the Grape bar and the Orange bar. The scale goes up in 4s.",
-   "Grape is 6 and Orange is 8.",
-   "How many fewer: subtract. 8 − 6 = 2.",
-   "So 2 fewer children chose grape than orange."
+   "Look across from the top of each bar: Grape is 6 and Orange is 8.",
+   "The Grape bar is shorter. Find how much shorter.",
+   "Subtract: 8 − 6.",
+   "So 8 − 6 = 2. 2 fewer children chose grape than orange."
   ],
-  "why": "How many fewer is also the difference between the 2 bars.",
+  "why": "The gap between the tops of the 2 bars shows how many fewer.",
   "say": [
-   "How many fewer is a difference.",
+   "Grape is 6.",
+   "Orange is 8.",
    "8 − 6 = 2.",
-   "2 fewer children."
+   "2 fewer chose grape."
   ],
   "answer": "8 − 6 = 2 fewer children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -241,16 +251,18 @@
   "goal": "We find: how many children in all.",
   "steps": [
    "Look at every bar. The scale goes up in 4s.",
-   "Apple is 12, Banana is 20, Grape is 6 and Orange is 8.",
-   "Make 20: 12 + 8 = 20.",
-   "20 + 20 = 40. 40 + 6 = 46.",
-   "So 12 + 20 + 6 + 8 = 46 children."
+   "Look across from the top of each bar: Apple is 12, Banana is 20, Grape is 6 and Orange is 8.",
+   "Put all the bars together. Make 20 first: 12 + 8 = 20.",
+   "Add Banana: 20 + 20 = 40.",
+   "Add Grape: 40 + 6.",
+   "So 40 + 6 = 46. There are 46 children in all."
   ],
-  "why": "In all means we add every bar.",
+  "why": "Every child is in one bar, so all the bars together make the whole.",
   "say": [
-   "Total means add all 4 bars.",
-   "12 and 8 make 20.",
-   "20 + 20 + 6 = 46."
+   "I put all the bars together.",
+   "12 + 8 = 20.",
+   "20 + 20 = 40.",
+   "40 + 6 = 46 children."
   ],
   "answer": "12 + 20 + 6 + 8 = 46 children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -260,11 +272,12 @@
   "steps": [
    "Find the Apple, Grape and Orange bars. The scale goes up in 4s.",
    "Apple is 12, Grape is 6 and Orange is 8.",
-   "Add Apple and Grape: 12 + 6 = 18.",
-   "Subtract Orange: 18 − 8 = 10.",
-   "So 10 more children chose apple and grape than orange."
+   "Put Apple and Grape together: 12 + 6 = 18.",
+   "Line up 18 with Orange, 8. Find the extra part.",
+   "Subtract: 18 − 8.",
+   "So 18 − 8 = 10. 10 more children chose apple and grape than orange."
   ],
-  "why": "We put apple and grape together first, then find the difference with orange.",
+  "why": "We put apple and grape together first. Then we find the extra part next to orange.",
   "say": [
    "First add, then subtract.",
    "12 + 6 = 18.",
@@ -273,5 +286,25 @@
   ],
   "answer": "12 + 6 = 18. 18 − 8 = 10 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many more votes for Green than for Blue.",
+  "steps": [
+   "Find the Green bar and the Blue bar. The scale goes up in 4s.",
+   "From 12 to 16 there are 4 small steps of 1. Green is 1 step above 12: 13.",
+   "The Blue bar is right on 8.",
+   "The Green bar is taller. Find the extra part.",
+   "Subtract: 13 − 8.",
+   "So 13 − 8 = 5. There are 5 more votes for Green than for Blue."
+  ],
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
+  "say": [
+   "Green is 13.",
+   "Blue is 8.",
+   "13 − 8 = 5.",
+   "5 more votes for Green."
+  ],
+  "answer": "13 − 8 = 5 more votes.",
+  "note": "The scale on the card goes up in 4s; the guide says 2s."
  }
 }

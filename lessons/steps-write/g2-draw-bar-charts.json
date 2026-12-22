@@ -53,15 +53,13 @@
    "Find Pear along the bottom.",
    "The scale goes up in 1s.",
    "Find 5 on the scale.",
-   "Go across from 5 to the Pear bar.",
+   "Go across from 5 to the Pear bar. The top of the bar goes there.",
    "So draw the Pear bar from 0 up to 5."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 5",
-   "on the scale.",
-   "The Pear bar",
-   "reaches 5."
+   "I find 5 on the scale.",
+   "The Pear bar reaches 5."
   ],
   "answer": "The Pear bar goes from 0 up to 5.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -72,15 +70,13 @@
    "Find Green along the bottom.",
    "The scale goes up in 1s.",
    "Find 3 on the scale.",
-   "Go across from 3 to the Green bar.",
+   "Go across from 3 to the Green bar. The top of the bar goes there.",
    "So draw the Green bar from 0 up to 3."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 3",
-   "on the scale.",
-   "The Green bar",
-   "reaches 3."
+   "I find 3 on the scale.",
+   "The Green bar reaches 3."
   ],
   "answer": "The Green bar goes from 0 up to 3."
  },
@@ -90,15 +86,13 @@
    "Find Fish along the bottom.",
    "The scale goes up in 1s.",
    "Find 4 on the scale.",
-   "Go across from 4 to the Fish bar.",
+   "Go across from 4 to the Fish bar. The top of the bar goes there.",
    "So draw the Fish bar from 0 up to 4."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 4",
-   "on the scale.",
-   "The Fish bar",
-   "reaches 4."
+   "I find 4 on the scale.",
+   "The Fish bar reaches 4."
   ],
   "answer": "The Fish bar goes from 0 up to 4."
  },
@@ -108,15 +102,13 @@
    "Find Blue along the bottom.",
    "The scale goes up in 1s.",
    "Find 2 on the scale.",
-   "Go across from 2 to the Blue bar.",
+   "Go across from 2 to the Blue bar. The top of the bar goes there.",
    "So draw the Blue bar from 0 up to 2."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 2",
-   "on the scale.",
-   "The Blue bar",
-   "reaches 2."
+   "I find 2 on the scale.",
+   "The Blue bar reaches 2."
   ],
   "answer": "The Blue bar goes from 0 up to 2."
  },
@@ -128,13 +120,12 @@
    "Apple: find 5 on the scale.",
    "Pear: find 2 on the scale.",
    "Plum: find 4 on the scale.",
-   "So draw each bar from 0 up to its number."
+   "So draw each bar from 0 up to its number: Apple 5, Pear 2 and Plum 4."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Apple 5, Pear 2,",
-   "Plum 4."
+   "Apple 5, Pear 2, Plum 4."
   ],
   "answer": "Bars to 5, 2 and 4: Apple 5, Pear 2 and Plum 4."
  },
@@ -146,13 +137,12 @@
    "Sun: find 3 on the scale.",
    "Rain: find 5 on the scale.",
    "Wind: find 1 on the scale.",
-   "So draw each bar from 0 up to its number."
+   "So draw each bar from 0 up to its number: Sun 3, Rain 5 and Wind 1."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Sun 3, Rain 5,",
-   "Wind 1."
+   "Sun 3, Rain 5, Wind 1."
   ],
   "answer": "Bars to 3, 5 and 1: Sun 3, Rain 5 and Wind 1."
  },
@@ -161,14 +151,15 @@
   "steps": [
    "Read the table: Red 3, Blue 6, Yellow 4 and Green 1.",
    "The scale goes up in 1s.",
-   "For each bar, find its number on the scale.",
-   "So draw each bar from 0 up to its number."
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Red 3, Blue 6, Yellow 4 and Green 1."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Red 3, Blue 6,",
-   "Yellow 4, Green 1."
+   "Red 3 and Blue 6.",
+   "Yellow 4 and Green 1."
   ],
   "answer": "Bars to 3, 6, 4 and 1: Red 3, Blue 6, Yellow 4 and Green 1."
  },
@@ -177,14 +168,15 @@
   "steps": [
    "Read the table: Blue 6, Yellow 7, Green 5 and Red 2.",
    "The scale goes up in 1s.",
-   "For each bar, find its number on the scale.",
-   "So draw each bar from 0 up to its number."
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Blue 6, Yellow 7, Green 5 and Red 2."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Blue 6, Yellow 7,",
-   "Green 5, Red 2."
+   "Blue 6 and Yellow 7.",
+   "Green 5 and Red 2."
   ],
   "answer": "Bars to 6, 7, 5 and 2: Blue 6, Yellow 7, Green 5 and Red 2."
  },
@@ -195,13 +187,12 @@
    "The scale goes up in 2s.",
    "7 is not a number on the scale.",
    "Count in 2s: 7 is between 6 and 8.",
-   "So draw the Car bar from 0 up to halfway between 6 and 8."
+   "So draw the Car bar from 0 up to 7, halfway between 6 and 8."
   ],
   "why": "Halfway between 6 and 8 is 7, because 7 is 1 more than 6.",
   "say": [
    "The scale goes up in 2s.",
-   "7 is halfway",
-   "between 6 and 8."
+   "7 is halfway between 6 and 8."
   ],
   "answer": "A bar up to 7, halfway between 6 and 8."
  },
@@ -212,46 +203,46 @@
    "The scale goes up in 2s.",
    "5 is not a number on the scale.",
    "Count in 2s: 5 is between 4 and 6.",
-   "So draw the Run bar from 0 up to halfway between 4 and 6."
+   "So draw the Run bar from 0 up to 5, halfway between 4 and 6."
   ],
   "why": "Halfway between 4 and 6 is 5, because 5 is 1 more than 4.",
   "say": [
    "The scale goes up in 2s.",
-   "5 is halfway",
-   "between 4 and 6."
+   "5 is halfway between 4 and 6."
   ],
   "answer": "A bar up to 5, halfway between 4 and 6."
  },
  "exit-1": {
   "goal": "We find: how many more chose Red than Blue.",
   "steps": [
-   "Find the Red bar and the Blue bar.",
-   "The scale goes up in 1s.",
-   "Red is 7 and Blue is 4.",
-   "How many more means subtract: 7 − 4 = 3.",
-   "So 3 more chose Red than Blue."
+   "Find the Red bar and the Blue bar. The scale goes up in 1s.",
+   "Look across from the top of each bar: Red is 7 and Blue is 4.",
+   "The Red bar is taller. Find the extra part.",
+   "Subtract: 7 − 4.",
+   "So 7 − 4 = 3. 3 more chose Red than Blue."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more means difference.",
+   "Red is 7.",
+   "Blue is 4.",
    "7 − 4 = 3.",
-   "3 more chose red."
+   "3 more chose Red."
   ],
-  "answer": "3 more children chose Red than Blue."
+  "answer": "7 − 4 = 3. 3 more children chose Red than Blue."
  },
  "pre-2": {
   "goal": "We find: the number for the Red bar.",
   "steps": [
    "Find the Red bar.",
    "The scale goes up in 1s.",
-   "Look across from the top of the bar to the scale.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So Red is 5."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
-   "I read across",
-   "from the top of the bar.",
-   "5 children chose red."
+   "I find the Red bar.",
+   "I read across from the top.",
+   "Red is 5."
   ],
   "answer": "Red is 5."
  },
@@ -260,15 +251,14 @@
   "steps": [
    "Find the Dog bar.",
    "The scale goes up in 1s.",
-   "Look across from the top of the bar to the scale.",
-   "The top is right on 7.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 7 children chose Dog."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
-   "I read across",
-   "from the top of the bar.",
-   "7 children chose dog."
+   "The scale goes up in 1s.",
+   "I read across from the top.",
+   "7 children chose Dog."
   ],
   "answer": "7 children chose Dog."
  },

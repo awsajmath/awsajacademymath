@@ -114,14 +114,15 @@
   "steps": [
    "Add all the numbers: 4 + 6 + 8 = 18.",
    "There are 3 numbers.",
-   "Share the total equally: 18 ÷ 3 = 6.",
-   "So the mean is 6."
+   "Share the total equally into 3 parts: 18 ÷ 3.",
+   "So 18 ÷ 3 = 6. The mean is 6."
   ],
   "why": "The mean shares the total equally, like level towers.",
   "say": [
    "The mean shares the total.",
-   "4 + 6 + 8 = 18.",
-   "18 ÷ 3 = 6."
+   "The total is 18.",
+   "18 ÷ 3 = 6.",
+   "The mean is 6."
   ],
   "answer": "The mean is 6."
  },

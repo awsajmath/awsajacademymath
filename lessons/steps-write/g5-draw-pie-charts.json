@@ -18,10 +18,10 @@
  "warm-3": {
   "goal": "We find: the mean of 4, 6 and 11.",
   "steps": [
-   "Add the 3 numbers: 4 + 6 + 11 = 21.",
-   "There are 3 numbers, so share 21 into 3 equal parts.",
-   "21 ÷ 3 = 7.",
-   "So the mean is 7."
+   "Add all the numbers: 4 + 6 + 11 = 21.",
+   "There are 3 numbers.",
+   "Share the total equally into 3 parts: 21 ÷ 3.",
+   "So 21 ÷ 3 = 7. The mean is 7."
   ],
   "why": "The mean shares the total equally between all the numbers.",
   "say": [
