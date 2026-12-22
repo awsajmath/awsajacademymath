@@ -283,7 +283,139 @@
    "0.004 is 4 thousandths.",
    "True, then False."
   ],
-  "answer": "True. False. 0.4 is 4 tenths = 400 thousandths; 0.004 is only 4 thousandths."
+  "answer": "True. False. 0.4 is 4 tenths = 400 thousandths; 0.004 is only 4 thousandths.",
+  "pic": {
+   "fp": "1b9vvn7",
+   "make": [
+    [
+     "Make 0.4 with 4 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       }
+      ],
+      "rows": [
+       "0.4"
+      ]
+     }
+    ],
+    [
+     "Make 0.400: 4 tenths, 0 hundredths, 0 thousandths. Do the counters change?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       }
+      ],
+      "rows": [
+       "0.4",
+       "0.400"
+      ]
+     }
+    ],
+    [
+     "Now make 0.004. Put it under 0.4. Are the counters the same?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "th": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.4 and 0.400 in the chart. Look at the 4. Which column is it in?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "t"
+      ],
+      "ring": [
+       [
+        0,
+        "t"
+       ],
+       [
+        1,
+        "t"
+       ]
+      ],
+      "rows": [
+       "0.4",
+       "0.400"
+      ]
+     }
+    ],
+    [
+     "Write 0.4 and 0.004. Look at the 4 in each number. Is it in the same column?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "ring": [
+       [
+        0,
+        "t"
+       ],
+       [
+        1,
+        "th"
+       ]
+      ],
+      "rows": [
+       "0.4",
+       "0.004"
+      ]
+     }
+    ],
+    [
+     "1 tenth is 100 thousandths. Count 4 tenths: 100, 200, 300, 400 thousandths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "0.4",
+        "n": [
+         4,
+         100,
+         "100",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "thousandths"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one. Say where the 4 is.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.4 = 0.400",
+       "0.4 = 0.004"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 400 − 136 = .",
@@ -302,5 +434,458 @@
    "400 − 136 = 264."
   ],
   "answer": "400 − 136 = 264."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part of 0.016, and how many thousandths it is.",
+  "steps": [
+   "0.016 has 1 hundredth and 6 thousandths.",
+   "1 hundredth is 0.01. The other part is the 6 thousandths.",
+   "1 hundredth is 10 thousandths. Put the 6 thousandths with them.",
+   "So 0.016 = 0.01 + 0.006. It is 10 + 6 = 16 thousandths."
+  ],
+  "why": "1 hundredth is the same as 10 thousandths.",
+  "say": [
+   "1 hundredth is 10 thousandths.",
+   "10 and 6 make 16."
+  ],
+  "answer": "0.016 = 0.01 + 0.006. 0.016 = 16 thousandths.",
+  "pic": {
+   "fp": "jrruqv",
+   "make": [
+    [
+     "Make 0.016 with counters.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "h": 1,
+        "th": 6
+       }
+      ],
+      "rows": [
+       "0.016"
+      ]
+     }
+    ],
+    [
+     "Split it. Put the 0.01 in one row and the other counters in the next row.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "h": 1
+       },
+       {
+        "th": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put it together again. Exchange the 1 hundredth for 10 thousandths. Count the thousandths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "th": 16
+       }
+      ],
+      "add": {
+       "th": 10
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.016 in the chart. It has 1 hundredth and 6 thousandths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "h",
+       "th"
+      ],
+      "rows": [
+       "0.016"
+      ]
+     }
+    ],
+    [
+     "Draw a bar for 0.016. One part is 0.01. What is the other part?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "0.016",
+        "parts": [
+         [
+          10,
+          "0.01",
+          "o"
+         ],
+         [
+          6,
+          "?",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the bar into thousandths. 0.01 is 1 hundredth. It is the same as 10 thousandths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "0.016",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "10 thousandths"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the missing part. Then count all the thousandths and write how many.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "0.01"
+         ],
+         [
+          10,
+          15,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers with 4 thousandths.",
+  "steps": [
+   "The thousandths are the third place after the point.",
+   "0.004: 4 thousandths. Yes. 0.4: 4 tenths. No.",
+   "1.024: 4 thousandths. Yes. 0.040: 4 hundredths. No.",
+   "3.104: 4 thousandths. Yes.",
+   "So circle 0.004, 1.024 and 3.104."
+  ],
+  "why": "The column of the 4 tells if it is 4 tenths, 4 hundredths or 4 thousandths.",
+  "say": [
+   "Look at the third place.",
+   "Is it a 4?"
+  ],
+  "answer": "The numbers with 4 thousandths are 0.004, 1.024 and 3.104.",
+  "pic": {
+   "fp": "11gx01y",
+   "make": [
+    [
+     "Take the 5 number cards and a paper place value chart.",
+     {
+      "k": "cards",
+      "items": [
+       "0.004",
+       "0.4",
+       "1.024",
+       "0.040",
+       "3.104"
+      ]
+     }
+    ],
+    [
+     "Make 0.004, then 0.4 under it. Which columns do the 4 counters go in?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "th": 4
+       },
+       {
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1.024, then 0.040. Which columns do the 4 counters go in?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 1,
+        "h": 2,
+        "th": 4
+       },
+       {
+        "h": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 3.104. Which columns do the counters go in?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 1,
+        "th": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Shade the thousandths column (th). It is the third place after the point. Write 0.004.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "th"
+      ],
+      "rows": [
+       "0.004"
+      ]
+     }
+    ],
+    [
+     "Write 0.4. Which column is the 4 in?",
+     {
+      "+": 1,
+      "rows": [
+       "0.004",
+       "0.4"
+      ]
+     }
+    ],
+    [
+     "Write 1.024. Then write 0.040. Look at the thousandths column.",
+     {
+      "+": 1,
+      "rows": [
+       "0.004",
+       "0.4",
+       "1.024",
+       "0.040"
+      ]
+     }
+    ],
+    [
+     "Write 3.104. Look at the thousandths column.",
+     {
+      "+": 1,
+      "rows": [
+       "0.004",
+       "0.4",
+       "1.024",
+       "0.040",
+       "3.104"
+      ]
+     }
+    ],
+    [
+     "So circle every number with a 4 in the thousandths column.",
+     {
+      "k": "cards",
+      "items": [
+       "0.004",
+       "0.4",
+       "1.024",
+       "0.040",
+       "3.104"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

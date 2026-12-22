@@ -398,5 +398,587 @@
    "d = 32."
   ],
   "answer": "d − 9 = 23, d = 32."
+ },
+ "pre-0": {
+  "goal": "We find: what undoes × 3.",
+  "steps": [
+   "Try 4: 4 × 3 = 12.",
+   "12 + 3 = 15 and 12 − 3 = 9. They do not go back to 4.",
+   "Share 12 into 3 equal parts. Look at 1 part.",
+   "So 12 ÷ 3 = 4. We are back at 4. Circle ÷ 3."
+  ],
+  "why": "× 3 makes 3 equal groups. ÷ 3 goes back to 1 group.",
+  "say": [
+   "× 3 makes 3 equal groups.",
+   "÷ 3 goes back to 1 group."
+  ],
+  "answer": "÷ 3 undoes × 3.",
+  "pic": {
+   "fp": "2mk3qz",
+   "see": [
+    [
+     "Start with 4. × 3 makes 3 equal parts of 4. That is 12.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "o"
+         ]
+        ],
+        "lab": "start"
+       },
+       {
+        "lab": "× 3",
+        "n": [
+         3,
+         4,
+         "4",
+         "o"
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Now go back to 4. Try each one on 12. Which one gives 4?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12",
+          "n"
+         ],
+         [
+          3,
+          "3",
+          "w"
+         ]
+        ],
+        "lab": "+ 3"
+       },
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "n"
+         ],
+         [
+          3,
+          "",
+          "n",
+          "x"
+         ]
+        ],
+        "lab": "− 3",
+        "under": [
+         [
+          1,
+          1,
+          "3 away"
+         ]
+        ]
+       },
+       {
+        "lab": "÷ 3",
+        "n": [
+         3,
+         4,
+         "4",
+         "o"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the one that takes 12 back to 4.",
+     [
+      {
+       "k": "mach",
+       "ops": [
+        "× 3"
+       ],
+       "out": "12",
+       "in": "4",
+       "back": [
+        "?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "+ 3",
+        "÷ 3",
+        "− 3"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the cost of 9 pens.",
+  "steps": [
+   "9 ÷ 3 = 3. 9 pens are 3 groups of 3 pens.",
+   "Each group costs QR 6.",
+   "So 3 × QR 6 = QR 18. 9 pens cost QR 18."
+  ],
+  "why": "3 times as many pens cost 3 times as much.",
+  "say": [
+   "9 pens are 3 groups.",
+   "3 groups cost 3 times 6."
+  ],
+  "answer": "9 pens cost QR 18.",
+  "pic": {
+   "fp": "16jpwsh",
+   "see": [
+    [
+     "Read the story two times. Circle 3 pens, QR 6 and 9 pens.",
+     {
+      "k": "story",
+      "nums": [
+       "3 pens",
+       "QR 6",
+       "9 pens"
+      ],
+      "q": "What do 9 pens cost?"
+     }
+    ],
+    [
+     "Make 9 pens from groups of 3 pens. Each group costs QR 6.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 0,
+      "as": "txt",
+      "t": "3 pens",
+      "names": "QR 6"
+     }
+    ],
+    [
+     "So count in 6s, one 6 for each group. Write what 9 pens cost.",
+     {
+      "k": "dline",
+      "top": [
+       "pens",
+       "0",
+       "3",
+       "6",
+       "9"
+      ],
+      "bot": [
+       "QR",
+       "0",
+       "6",
+       "12",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "3 pens"
+       ],
+       [
+        1,
+        2,
+        "3 pens"
+       ],
+       [
+        2,
+        3,
+        "3 pens"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is x = 8 right for x + 3 = 5?",
+  "steps": [
+   "Test 8: 8 + 3 = 11, not 5. Talal added 3.",
+   "3 was added to x. We must undo + 3.",
+   "Take 3 away from 5 to find x.",
+   "So circle False. The inverse of + 3 is − 3: 5 − 3 = 2, and x = 2."
+  ],
+  "why": "3 was added to x. Take 3 away to go back to x.",
+  "say": [
+   "The inverse undoes + 3.",
+   "Take 3 away from 5."
+  ],
+  "answer": "False. The inverse of + 3 is − 3: x = 2.",
+  "pic": {
+   "fp": "cidt2x",
+   "make": [
+    [
+     "Put a cup for x and 3 counters on one side. Put 5 counters on the other. It is level.",
+     {
+      "k": "bal",
+      "l": [
+       "x",
+       "1",
+       "1",
+       "1"
+      ],
+      "r": [
+       "1",
+       "1",
+       "1",
+       "1",
+       "1"
+      ]
+     }
+    ],
+    [
+     "Try Talal's number. Put 8 in the cup. 8 + 3 is much more than 5.",
+     {
+      "k": "bal",
+      "l": [
+       "8",
+       "1",
+       "1",
+       "1"
+      ],
+      "r": [
+       "1",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      "tilt": "l"
+     }
+    ],
+    [
+     "Go back to the cup. Take 3 counters off both sides. It stays level. What is in the cup?",
+     {
+      "k": "bal",
+      "l": [
+       "x"
+      ],
+      "r": [
+       "?"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "x + 3 = 5. The whole is 5. The parts are x and 3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "n"
+         ]
+        ],
+        "lab": "whole"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "x",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "w"
+         ]
+        ],
+        "lab": "parts"
+       }
+      ]
+     }
+    ],
+    [
+     "Talal says x = 8. Draw 8 and 3 under it. Is it as long as 5?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "n"
+         ]
+        ],
+        "lab": "whole"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "x",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "w"
+         ]
+        ],
+        "lab": "parts"
+       },
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "w"
+         ]
+        ],
+        "lab": "Talal"
+       }
+      ]
+     }
+    ],
+    [
+     "Go back to the true bar. Take the part of 3 away from 5. Only x is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "5",
+        "parts": [
+         [
+          2,
+          "x = ?",
+          "o"
+         ],
+         [
+          3,
+          "",
+          "o",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          1,
+          1,
+          "take 3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write what undoes + 3, then find x.",
+     [
+      {
+       "k": "mach",
+       "ops": [
+        "+ 3"
+       ],
+       "out": "5",
+       "in": "x",
+       "back": [
+        "?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is x = 12 right for x − 8 = 20?",
+  "steps": [
+   "Test 12: 12 − 8 = 4. It is not 20.",
+   "8 is taken away from x. The inverse of − 8 is + 8.",
+   "So x = 20 + 8 = 28. Circle False."
+  ],
+  "why": "Adding 8 undoes taking away 8. Nouf took 8 away again.",
+  "say": [
+   "Minus 8 is undone by plus 8.",
+   "20 plus 8 is 28.",
+   "Check: 28 minus 8 is 20."
+  ],
+  "answer": "False. The inverse of − 8 is + 8, and x = 28.",
+  "pic": {
+   "fp": "wcwypb",
+   "make": [
+    [
+     "Put out 20 counters. This is what is left after 8 are taken away from x.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "top": "20"
+     }
+    ],
+    [
+     "Put the 8 counters back. Now you have all of x.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 14,
+      "cuts": [
+       10
+      ],
+      "top": "x"
+     }
+    ],
+    [
+     "Try Nouf's 12. Put out 12 counters and take 8 away. Are 20 left?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "xo": 8,
+      "top": "12 − 8"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The whole bar is x. Take away 8. The part left is 20.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          20,
+          "20"
+         ],
+         [
+          8,
+          "8",
+          "w",
+          "x"
+         ]
+        ],
+        "top": "x"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Nouf's bar under it. The whole is 12. Take away 8. Only 4 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          20,
+          "20"
+         ],
+         [
+          8,
+          "8",
+          "w",
+          "x"
+         ]
+        ],
+        "lab": "x"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          8,
+          "8",
+          "w",
+          "x"
+         ]
+        ],
+        "lab": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Undo the \"take away 8\". Put the 8 back next to the 20.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          20,
+          "20"
+         ],
+         [
+          8,
+          "8",
+          "w"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write the inverse of − 8 and find x.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           20,
+           "20"
+          ],
+          [
+           8,
+           "8",
+           "w"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "x − 8 = 20",
+        "x = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

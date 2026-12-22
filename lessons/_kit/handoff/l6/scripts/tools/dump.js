@@ -13,6 +13,7 @@ for (const slug of dirs) {
   const body = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
   const dom = new JSDOM(body, { runScripts: 'outside-only' }); const w = dom.window, d = w.document;
   w.LESSON = L; w.console = { warn() {}, log() {} };
+  { const f = path.join(REPO, 'lessons/steps-write', slug + '.json'); try { w.AWSAJ_STEPS_WRITE = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { w.AWSAJ_STEPS_WRITE = {}; } }   // gaps-g4-g5 reads its steps and picture specs from there
   try { w.eval(CPA); } catch (e) { console.error('cpa eval', e.message); process.exit(1); }
   const secs = [...d.querySelectorAll('section')], GP = L.guideProblems || {}, at = {};
   const bar = s => { const b = s.querySelector(':scope > .bar'); return b ? b.textContent.trim() : ''; };

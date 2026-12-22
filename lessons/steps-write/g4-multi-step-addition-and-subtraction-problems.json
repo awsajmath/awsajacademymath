@@ -75,5 +75,273 @@
    "Step 2: 250 + 325 = 575."
   ],
   "answer": "Bilal 325. Altogether 575."
+ },
+ "warm-1": {
+  "goal": "We find: how many sixths are equal to 2/3.",
+  "steps": [
+   "Cut each third into 2 equal parts. Each third is 2 sixths.",
+   "2/3 is 2 groups of 2 sixths.",
+   "So 2 × 2 = 4. 2/3 = 4/6."
+  ],
+  "why": "The parts are smaller, but the shaded amount stays the same.",
+  "say": [
+   "One third is 2 sixths.",
+   "Two thirds is 4 sixths."
+  ],
+  "answer": "2/3 = 4 sixths (4/6).",
+  "pic": {
+   "fp": "1hystol",
+   "see": [
+    [
+     "Draw a bar with 3 equal parts. Shade 2 parts. This is 2/3.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut each third into 2 equal parts. Now the bar has 6 parts: sixths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3",
+        "o",
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the shaded sixths. Write the number.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3"
+       ],
+       [
+        4,
+        6,
+        "?/6"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the other number, then the difference.",
+  "steps": [
+   "The total is 4,600. One number is 1,900.",
+   "Take 1,900 away to find the other number: 4,600 − 1,900 = 2,700.",
+   "The difference is the gap between 2,700 and 1,900.",
+   "So 2,700 − 1,900 = 800. The other number is 2,700. The difference is 800."
+  ],
+  "why": "Total − one part = the other part. Then compare the 2 parts.",
+  "say": [
+   "Find the other number first.",
+   "Then compare the 2 numbers.",
+   "The difference is 800."
+  ],
+  "answer": "The other number is 2,700. The difference is 800.",
+  "pic": {
+   "fp": "d8dxwl",
+   "make": [
+    [
+     "Cut a paper strip for the total, 4,600.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4600,
+          "4,600",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark 1,900 on it. Cut there. The other piece is the other number: 2,700.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ],
+         [
+          2700,
+          "2,700",
+          "g"
+         ]
+        ],
+        "top": "4,600"
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 pieces under each other. How much longer is one piece?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2700,
+          "2,700",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ],
+         [
+          800,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the total as a bar. One part is 1,900.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ],
+         [
+          2700,
+          "?",
+          "g"
+         ]
+        ],
+        "top": "4,600"
+       }
+      ]
+     }
+    ],
+    [
+     "Find the other part. 4,600 − 1,900 = 2,700.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ],
+         [
+          2700,
+          "2,700",
+          "g"
+         ]
+        ],
+        "top": "4,600"
+       }
+      ]
+     }
+    ],
+    [
+     "Difference means how far apart. Draw the 2 numbers from the same start.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2700,
+          "2,700",
+          "g"
+         ]
+        ],
+        "lab": "other"
+       },
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ]
+        ],
+        "lab": "one"
+       }
+      ]
+     }
+    ],
+    [
+     "So find the gap: 2,700 − 1,900. Write the 2 answers.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2700,
+          "2,700",
+          "g"
+         ]
+        ],
+        "lab": "other"
+       },
+       {
+        "parts": [
+         [
+          1900,
+          "1,900",
+          "o"
+         ],
+         [
+          800,
+          "?",
+          "w",
+          "d"
+         ]
+        ],
+        "lab": "one"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

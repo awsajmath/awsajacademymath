@@ -260,5 +260,1097 @@
    "472 + 365 = 837."
   ],
   "answer": "472 + 365 = 837."
+ },
+ "pre-2": {
+  "goal": "We find: the digit in the ten thousands place.",
+  "steps": [
+   "47,382 has 5 digits.",
+   "From the right: ones 2, tens 8, hundreds 3, thousands 7.",
+   "The next place is ten thousands.",
+   "So the digit in the ten thousands place is 4."
+  ],
+  "why": "Each place has a name. The fifth place from the right is ten thousands.",
+  "say": [
+   "Start at the ones.",
+   "Count the places.",
+   "4 is in the ten thousands."
+  ],
+  "answer": "The digit in the ten thousands place is 4.",
+  "pic": {
+   "fp": "5tjh5z",
+   "see": [
+    [
+     "Write 47,382 in the chart. Start with the ones at the right.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "47,382"
+      ]
+     }
+    ],
+    [
+     "Read the names from the right: ones, tens, hundreds, thousands, ten thousands. Stop at TTh.",
+     {
+      "+": 1,
+      "hl": [
+       "TTh"
+      ]
+     }
+    ],
+    [
+     "So write the digit that is under TTh.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "TTh"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is 68,945 − 34,758 = 34,213?",
+  "steps": [
+   "Ones: 5 − 8. Exchange 1 ten for 10 ones: 15 − 8 = 7.",
+   "Tens: 3 − 5. Exchange 1 hundred for 10 tens: 13 − 5 = 8.",
+   "Hundreds: 8 − 7 = 1. Thousands: 8 − 4 = 4. Ten thousands: 6 − 3 = 3.",
+   "So circle False. The difference is 34,187."
+  ],
+  "why": "Amir took the top digit from the bottom digit. We must exchange when the top digit is too small.",
+  "say": [
+   "5 is less than 8.",
+   "Exchange 1 ten for 10 ones.",
+   "It is False."
+  ],
+  "answer": "False. The difference is 34,187.",
+  "pic": {
+   "fp": "11uu57l",
+   "make": [
+    [
+     "Build 68,945. We need to take away 34,758. Can you take 8 ones from 5 ones?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 8,
+        "H": 9,
+        "T": 4,
+        "O": 5
+       }
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. Now there are 3 tens and 15 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 8,
+        "H": 9,
+        "T": 3,
+        "O": 15
+       }
+      ],
+      "add": {
+       "O": 10
+      },
+      "hl": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    [
+     "Take away 8 ones. 7 ones are left. Amir wrote 3 ones. Finish the tens in the same way.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 8,
+        "H": 9,
+        "T": 3,
+        "O": 15
+       }
+      ],
+      "gone": {
+       "O": 8
+      },
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Here is Amir's work. Check it from the ones.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "68,945",
+       "34,758"
+      ],
+      "heads": true,
+      "ans": "34,213"
+     }
+    ],
+    [
+     "Ones: 5 − 8. The top digit is too small. Amir did 8 − 5 = 3. That is the wrong way round.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "68,945",
+       "34,758"
+      ],
+      "heads": true,
+      "ans": "34,213",
+      "hi": [
+       0
+      ]
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. 15 − 8 = 7.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "68,945",
+       "34,758"
+      ],
+      "heads": true,
+      "ans": "____7",
+      "ex": {
+       "1": "3",
+       "0": "15"
+      },
+      "hi": [
+       0
+      ]
+     }
+    ],
+    [
+     "Tens: 3 − 5. Exchange 1 hundred for 10 tens. 13 − 5 = 8.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "68,945",
+       "34,758"
+      ],
+      "heads": true,
+      "ans": "___87",
+      "ex": {
+       "2": "8",
+       "1": "13",
+       "0": "15"
+      },
+      "hi": [
+       1
+      ]
+     }
+    ],
+    [
+     "So finish the other places. Compare with 34,213. Circle True or False.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "68,945",
+       "34,758"
+      ],
+      "heads": true,
+      "ans": "???87",
+      "ex": {
+       "2": "8",
+       "1": "13",
+       "0": "15"
+      }
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 10,000 − 6,727.",
+  "steps": [
+   "6,727 + 3 = 6,730.",
+   "6,730 + 70 = 6,800.",
+   "6,800 + 200 = 7,000.",
+   "7,000 + 3,000 = 10,000.",
+   "So add the jumps: 3,000 + 200 + 70 + 3 = 3,273. Circle a) 3,273."
+  ],
+  "why": "The difference is the gap from 6,727 to 10,000. Small jumps fill the gap.",
+  "say": [
+   "Start at 6,727.",
+   "Jump on to 10,000.",
+   "Add the jumps."
+  ],
+  "answer": "10,000 − 6,727 = 3,273. The answer is a).",
+  "pic": {
+   "fp": "18zjgfa",
+   "make": [
+    [
+     "Take 1 ten thousand counter. It is 10,000. We need smaller counters to take away 6,727.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange it for 10 thousands. Exchange 1 thousand for 10 hundreds. Keep going to the ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "H": 9,
+        "T": 9,
+        "O": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 6 thousands, 7 hundreds, 2 tens and 7 ones. Count what is left.",
+     {
+      "+": 1,
+      "gone": {
+       "Th": 6,
+       "H": 7,
+       "T": 2,
+       "O": 7
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw an empty number line from 6,727 to 10,000. The gap is the difference.",
+     {
+      "k": "open",
+      "stops": [
+       "6,727",
+       "10,000"
+      ],
+      "at": [
+       0,
+       8.4
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 3 to the next ten: 6,730. Jump 70 to 6,800.",
+     {
+      "k": "open",
+      "stops": [
+       "6,727",
+       "6,730",
+       "6,800",
+       "10,000"
+      ],
+      "at": [
+       0,
+       1.4,
+       3.2,
+       8.4
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 3"
+       ],
+       [
+        1,
+        2,
+        "+ 70"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 200 to 7,000. Jump 3,000 to 10,000.",
+     {
+      "k": "open",
+      "stops": [
+       "6,727",
+       "6,730",
+       "6,800",
+       "7,000",
+       "10,000"
+      ],
+      "at": [
+       0,
+       1.4,
+       3.2,
+       5.3,
+       8.4
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 3"
+       ],
+       [
+        1,
+        2,
+        "+ 70"
+       ],
+       [
+        2,
+        3,
+        "+ 200"
+       ],
+       [
+        3,
+        4,
+        "+ 3,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add all the jumps. Circle the answer.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "6,727",
+        "6,730",
+        "6,800",
+        "7,000",
+        "10,000"
+       ],
+       "at": [
+        0,
+        1.4,
+        3.2,
+        5.3,
+        8.4
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 3"
+        ],
+        [
+         1,
+         2,
+         "+ 70"
+        ],
+        [
+         2,
+         3,
+         "+ 200"
+        ],
+        [
+         3,
+         4,
+         "+ 3,000"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3,000 + 200 + 70 + 3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the differences less than 20,000.",
+  "steps": [
+   "a) 45,000 − 26,000 = 19,000. Yes.",
+   "b) 63,200 − 41,100 = 22,100. No.",
+   "c) 30,000 − 10,500 = 19,500. Yes.",
+   "d) 52,800 − 31,900 = 20,900. No.",
+   "So circle a) and c)."
+  ],
+  "why": "Work out each difference first. Then compare it with 20,000.",
+  "say": [
+   "Work out each difference.",
+   "Compare with 20,000.",
+   "a) and c) are less."
+  ],
+  "answer": "a) 19,000 and c) 19,500 are less than 20,000.",
+  "pic": {
+   "fp": "13qotdg",
+   "make": [
+    [
+     "a) Build 45,000. Exchange 1 ten thousand for 10 thousands. Take away 26,000. Are 2 ten thousands left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 15
+       }
+      ],
+      "gone": {
+       "TTh": 2,
+       "Th": 6
+      },
+      "hl": [
+       "TTh"
+      ]
+     }
+    ],
+    [
+     "b) Build 63,200. Take away 41,100. Are 2 ten thousands left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 3,
+        "H": 2
+       }
+      ],
+      "gone": {
+       "TTh": 4,
+       "Th": 1,
+       "H": 1
+      },
+      "hl": [
+       "TTh"
+      ]
+     }
+    ],
+    [
+     "c) Build 30,000. Exchange to get 10 hundreds. Take away 10,500. Are 2 ten thousands left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 9,
+        "H": 10
+       }
+      ],
+      "gone": {
+       "TTh": 1,
+       "H": 5
+      },
+      "hl": [
+       "TTh"
+      ]
+     }
+    ],
+    [
+     "d) Build 52,800. Exchange 1 thousand for 10 hundreds. Take away 31,900. Are 2 ten thousands left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H",
+      "cnt": [
+       {
+        "TTh": 5,
+        "Th": 1,
+        "H": 18
+       }
+      ],
+      "gone": {
+       "TTh": 3,
+       "Th": 1,
+       "H": 9
+      },
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) The top jump is the difference. The green jump is 20,000. Which jump is shorter?",
+     {
+      "k": "line",
+      "lo": 20000,
+      "hi": 50000,
+      "step": 5000,
+      "lab": 10000,
+      "pts": [
+       [
+        26000,
+        "26,000"
+       ],
+       [
+        45000,
+        "45,000"
+       ]
+      ],
+      "jumps": [
+       [
+        26000,
+        45000,
+        "?"
+       ],
+       [
+        26000,
+        46000,
+        "20,000",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) Jump from 41,100 to 63,200. Is it shorter than 20,000?",
+     {
+      "k": "line",
+      "lo": 40000,
+      "hi": 70000,
+      "step": 5000,
+      "lab": 10000,
+      "pts": [
+       [
+        41100,
+        "41,100"
+       ],
+       [
+        63200,
+        "63,200"
+       ]
+      ],
+      "jumps": [
+       [
+        41100,
+        63200,
+        "?"
+       ],
+       [
+        41100,
+        61100,
+        "20,000",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) Jump from 10,500 to 30,000. Is it shorter than 20,000?",
+     {
+      "k": "line",
+      "lo": 10000,
+      "hi": 40000,
+      "step": 5000,
+      "lab": 10000,
+      "pts": [
+       [
+        10500,
+        "10,500"
+       ],
+       [
+        30000,
+        "30,000"
+       ]
+      ],
+      "jumps": [
+       [
+        10500,
+        30000,
+        "?"
+       ],
+       [
+        10500,
+        30500,
+        "20,000",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) Jump from 31,900 to 52,800. Is it shorter than 20,000?",
+     {
+      "k": "line",
+      "lo": 30000,
+      "hi": 60000,
+      "step": 5000,
+      "lab": 10000,
+      "pts": [
+       [
+        31900,
+        "31,900"
+       ],
+       [
+        52800,
+        "52,800"
+       ]
+      ],
+      "jumps": [
+       [
+        31900,
+        52800,
+        "?"
+       ],
+       [
+        31900,
+        51900,
+        "20,000",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every difference with a jump shorter than 20,000.",
+     {
+      "k": "cards",
+      "w": 2,
+      "items": [
+       "a) 45,000 − 26,000",
+       "b) 63,200 − 41,100",
+       "c) 30,000 − 10,500",
+       "d) 52,800 − 31,900"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how much farther plane A flies.",
+  "steps": [
+   "Farther means the gap between the 2 distances: 14,825 − 9,968.",
+   "9,968 + 32 = 10,000.",
+   "10,000 + 4,825 = 14,825.",
+   "So add the 2 jumps: 4,825 + 32 = 4,857. Plane A flies 4,857 km farther."
+  ],
+  "why": "The difference is the part of the long bar that the short bar does not cover.",
+  "say": [
+   "Compare the 2 distances.",
+   "Find the gap.",
+   "Plane A flies farther."
+  ],
+  "answer": "Plane A flies 4,857 km farther.",
+  "pic": {
+   "fp": "4er71u",
+   "make": [
+    [
+     "Build 14,825 for plane A.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "Th": 4,
+        "H": 8,
+        "T": 2,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "We take away 9,968. Every place needs more. Exchange 1 from each column for 10 in the next.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 13,
+        "H": 17,
+        "T": 11,
+        "O": 15
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 9 thousands, 9 hundreds, 6 tens and 8 ones. Count how much farther.",
+     {
+      "+": 1,
+      "gone": {
+       "Th": 9,
+       "H": 9,
+       "T": 6,
+       "O": 8
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 14,825 km and 9,968 km.",
+     {
+      "k": "story",
+      "nums": [
+       "14,825 km",
+       "9,968 km"
+      ],
+      "q": "How much farther does plane A fly?"
+     }
+    ],
+    [
+     "Draw one bar for each plane. Start them at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Plane A",
+        "parts": [
+         [
+          14825,
+          "14,825 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Plane B",
+        "parts": [
+         [
+          9968,
+          "9,968 km",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark the gap. It is how much farther plane A flies: 14,825 − 9,968.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Plane A",
+        "parts": [
+         [
+          14825,
+          "14,825 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Plane B",
+        "parts": [
+         [
+          9968,
+          "9,968 km",
+          "g"
+         ],
+         [
+          4857,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find the gap in jumps. 9,968 to 10,000 is 32. 10,000 to 14,825 is 4,825.",
+     {
+      "k": "open",
+      "stops": [
+       "9,968",
+       "10,000",
+       "14,825"
+      ],
+      "at": [
+       0,
+       2,
+       7
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 32"
+       ],
+       [
+        1,
+        2,
+        "+ 4,825"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write how much farther plane A flies.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "9,968",
+        "10,000",
+        "14,825"
+       ],
+       "at": [
+        0,
+        2,
+        7
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 32"
+        ],
+        [
+         1,
+         2,
+         "+ 4,825"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4,825 + 32 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: Jassim's score and the total score.",
+  "steps": [
+   "36,475 fewer means take away 36,475.",
+   "Jassim: 55,890 − 36,475 = 19,415.",
+   "Total means both scores together. Add them.",
+   "So 55,890 + 19,415 = 75,305. Jassim scores 19,415 points. The total is 75,305 points."
+  ],
+  "why": "Find Jassim's score first. We need it to find the total.",
+  "say": [
+   "Fewer: the bar is shorter.",
+   "Find Jassim's score first.",
+   "Then add both scores."
+  ],
+  "answer": "Jassim scores 19,415 points. The total is 75,305 points.",
+  "pic": {
+   "fp": "1p3z0yy",
+   "make": [
+    [
+     "Build Talal's score: 55,890.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 5,
+        "Th": 5,
+        "H": 8,
+        "T": 9
+       }
+      ]
+     }
+    ],
+    [
+     "We take away 36,475. Exchange 1 ten thousand for 10 thousands. Exchange 1 ten for 10 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "Th": 15,
+        "H": 8,
+        "T": 8,
+        "O": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 36,475. Count what is left. This is Jassim's score.",
+     {
+      "+": 1,
+      "gone": {
+       "TTh": 3,
+       "Th": 6,
+       "H": 4,
+       "T": 7,
+       "O": 5
+      }
+     }
+    ],
+    [
+     "Cut a long paper strip for Talal and a short one for Jassim. Put them end to end for the total.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "total",
+        "parts": [
+         [
+          55890,
+          "Talal",
+          "o"
+         ],
+         [
+          19415,
+          "Jassim",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 55,890 and 36,475 fewer.",
+     {
+      "k": "story",
+      "nums": [
+       "55,890",
+       "36,475 fewer"
+      ],
+      "q": "Find Jassim's score. Then find the total."
+     }
+    ],
+    [
+     "Draw Talal's bar. Jassim has fewer points. Draw a shorter bar. The gap is 36,475.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Talal",
+        "parts": [
+         [
+          55890,
+          "55,890",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Jassim",
+        "parts": [
+         [
+          19415,
+          "?",
+          "g"
+         ],
+         [
+          36475,
+          "36,475 fewer",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1. Take the gap away from Talal's score. This is Jassim's score.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "55,890",
+       "36,475"
+      ],
+      "ans": "?",
+      "heads": true
+     }
+    ],
+    [
+     "2. Total means both scores together. Put the 2 bars end to end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          55890,
+          "55,890",
+          "o"
+         ],
+         [
+          19415,
+          "Jassim",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write Jassim's score first. Then add it to 55,890 and write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           55890,
+           "55,890",
+           "o"
+          ],
+          [
+           19415,
+           "Jassim",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "Jassim = ?     Total = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

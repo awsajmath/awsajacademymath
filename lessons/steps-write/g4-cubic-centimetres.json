@@ -220,5 +220,502 @@
    "The denominator stays 5."
   ],
   "answer": "3"
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each one.",
+  "steps": [
+   "A cube 1 cm on each edge is 1 cm³. True.",
+   "cm² is for flat shapes. Volume is measured in cm³. False.",
+   "6 cubes and 6 cubes fill the same space. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Volume is the space inside. We count it in cubes, cm³.",
+  "say": [
+   "Volume is counted in cubes.",
+   "cm² is flat. cm³ fills space.",
+   "True, False, True."
+  ],
+  "answer": "True. False (volume is in cm³). True.",
+  "pic": {
+   "fp": "1mb6gmz",
+   "make": [
+    [
+     "Take 1 cube. Each edge is 1 cm.",
+     {
+      "k": "box",
+      "l": 1,
+      "w": 1,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "1 cm",
+       "1 cm",
+       "1 cm"
+      ]
+     }
+    ],
+    [
+     "Cut a paper square with sides of 1 cm. It is flat. Can it fill a box?",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "sides": [
+         "1 cm",
+         "1 cm",
+         "",
+         ""
+        ],
+        "t": "paper square"
+       }
+      ]
+     }
+    ],
+    [
+     "Take 6 cubes. Build a long shape. Then build a new shape with the same 6 cubes.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 6,
+       "as": "cube",
+       "c1": "o",
+       "top": "shape 1"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 3,
+       "as": "cube",
+       "c1": "o",
+       "top": "shape 2"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Look at sentence 1. Draw a cube, 1 cm on each edge. It fills 1 cubic centimeter: 1 cm³.",
+     {
+      "k": "box",
+      "l": 1,
+      "w": 1,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "1 cm",
+       "1 cm",
+       "1 cm"
+      ]
+     }
+    ],
+    [
+     "Look at sentence 2. 1 cm² is a flat square. Volume is the space inside. Can a flat square fill space?",
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           1,
+           0
+          ],
+          [
+           1,
+           1
+          ],
+          [
+           0,
+           1
+          ]
+         ],
+         "sides": [
+          "1 cm",
+          "1 cm",
+          "",
+          ""
+         ],
+         "t": "cm^2 is flat"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at sentence 3. Draw 2 shapes. Count the cubes in each one.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 6,
+       "as": "cube",
+       "c1": "o",
+       "top": "shape 1"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 3,
+       "as": "cube",
+       "c1": "o",
+       "top": "shape 2"
+      }
+     ]
+    ],
+    [
+     "So use the 3 pictures. Circle True or False for each one.",
+     {
+      "k": "tab",
+      "head": [
+       "Sentence",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "1 cm cube is 1 cm^3",
+        "?"
+       ],
+       [
+        "Volume is in cm^2",
+        "?"
+       ],
+       [
+        "2 shapes of 6 cubes: same volume",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the volume of the joined tower.",
+  "steps": [
+   "Saad has 6 cubes: 6 cm³.",
+   "Ali has 9 cubes: 9 cm³.",
+   "The towers join. Add the parts: 6 + 9.",
+   "So the volume is 6 + 9 = 15 cm³."
+  ],
+  "why": "Each cube is 1 cm³. Joining keeps all the cubes, and we add them.",
+  "say": [
+   "Each cube is 1 cm³.",
+   "Join means add the parts.",
+   "The volume is 15 cm³."
+  ],
+  "answer": "6 + 9 = 15. The volume is 15 cm³.",
+  "pic": {
+   "fp": "1q2ree8",
+   "make": [
+    [
+     "Take 6 cubes. Build Saad's tower and lay it down.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "cube",
+      "top": "Saad",
+      "c1": "r"
+     }
+    ],
+    [
+     "Take 9 cubes. Build Ali's tower and lay it down.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 6,
+       "as": "cube",
+       "top": "Saad",
+       "c1": "r"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 9,
+       "as": "cube",
+       "top": "Ali",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "Join the towers end to end. Count all the cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "Saad"
+         ],
+         [
+          6,
+          14,
+          "Ali"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 6 cubes, 9 cubes and 1 cm³.",
+     {
+      "k": "story",
+      "nums": [
+       "6 cubes",
+       "9 cubes",
+       "1 cm³"
+      ],
+      "q": "What is the volume of the joined tower?"
+     }
+    ],
+    [
+     "Each cube is 1 cm³. Draw Saad's part: 6 cubes are 6 cm³.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6 cm³",
+          "o"
+         ],
+         [
+          9,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "Saad"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Ali's part next to it: 9 cubes are 9 cm³.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6 cm³",
+          "o"
+         ],
+         [
+          9,
+          "9 cm³",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "Saad"
+         ],
+         [
+          1,
+          1,
+          "Ali"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The towers join. We need the whole bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          6,
+          "6 cm³",
+          "o"
+         ],
+         [
+          9,
+          "9 cm³",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "Saad"
+         ],
+         [
+          1,
+          1,
+          "Ali"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write the volume in cm³.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6 cm³",
+           "o"
+          ],
+          [
+           9,
+           "9 cm³",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "Saad"
+          ],
+          [
+           1,
+           1,
+           "Ali"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 9 = ? cm³"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

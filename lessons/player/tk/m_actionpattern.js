@@ -58,6 +58,7 @@
   };
   const ALIAS = { stomp: 'stamp', 'stamp feet': 'stamp', 'clap hands': 'clap', 'tap knees': 'tap', 'tap knee': 'tap', 'pat knees': 'tap', snap: 'clap', 'touch head': 'tap head', hop: 'jump' };
   const picKey = w => { const k = lc(w); return PIC[k] ? k : ALIAS[k] && PIC[ALIAS[k]] ? ALIAS[k] : null; };
+  window.AwsajActs = { has: w => !!picKey(w), svg: w => PIC[picKey(w)]() };
   // the word under a card: the lesson's word ("hop" shows as jump: Tim's rule)
   const word = w => lc(w) === 'hop' ? 'jump' : String(w);
 
@@ -82,7 +83,7 @@
     if (mk >= 1 && mk <= row.length && order.length > 1) { mis = mk - 1; const j = order.indexOf(row[mis]); row[mis] = order[(j + 1) % order.length]; }
     return { pat, L, order, acts, reps, row, blanks, mis, letters: lc(cfg.show) === 'letters', lit: [], hiAll: false, fin: false, want: row.map((x, i) => L[i % L.length]) };
   }
-  const nameOf = (s, x) => s.acts[x];
+  const nameOf = (s, x) => s.acts[x], asPat = s => ({ pat: s.pat, set: 'objects', names: s.order.map(x => s.acts[x]), row: s.row.map((_, i) => s.L[i % s.L.length]), bl: s.blanks, mis: s.mis });
   const unitWords = s => s.L.map(x => nameOf(s, x));
 
   /* ---------------- geometry: one row (two rows when long), the tray under it */
@@ -100,9 +101,14 @@
 
   const done = s => s.blanks.length && s.blanks.every(b => b.g === b.w);
   const def = {
-    key: 'actionpattern', title: 'Action pattern', icon: '👏', place: 'tab', kit: 'Cards', headH: 0, winId: 'p-actionpattern', ctrlAt: 'under',
+    key: 'actionpattern', title: 'Action pattern', icon: '👏', place: 'tab', kit: 'Cards', fluid: 'both', headH: 0, winId: 'p-actionpattern', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.72, 1040),
-    init(cfg) { const s = parse(cfg || {}); s.k = (cfg || {}).k; s.rev = {}; return s; },
+    init(cfg) {
+      const s = parse(cfg || {}); s.k = (cfg || {}).k; s.rev = {};
+      // the problem names its own things (duck, fish): they go on the cards, not clap and stamp
+      const A = window.AwsajPattern; if (A) try { const T = A.thingsOf(asPat(s)); if (T) s.order.forEach(x => { if (T[x]) s.acts[x] = T[x]; }); } catch (e) { /* the set-up's own actions */ }
+      return s;
+    },
     fix(ctx) { const s = ctx.s; s.lit = s.lit || []; s.rev = s.rev || {}; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     read() { return []; },
@@ -117,8 +123,9 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'), A = window.AwsajPattern; return s0 ? A && window.AwsajSM && P ? A.demo(ctx, asPat(s0), P) : plan(s0) : null; },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show' && window.AwsajPattern) return window.AwsajPattern.draw(ctx, ctx.s.dm);
       const s = ctx.s, G = geo(s), pulse = ctx._pulse; ctx._pulse = null;
       let g = '';
       // the yellow bracket over the first repeat (Show me: over every repeat once the part that repeats is found)
@@ -189,6 +196,7 @@
     let g = `<g ${o.attr}${o.pulse ? ' class="ap-pulse"' : ''}><rect class="w2-hit" x="${x - 4}" y="${y - 4}" width="${cw + 8}" height="${ch + 8}" rx="16" fill="transparent"/>` +
       `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="14" fill="${o.fill}" stroke="${o.stroke}" stroke-width="${o.sw}"/>`;
     if (k) g += `<svg x="${x + (cw - pz) / 2}" y="${y + 6}" width="${pz}" height="${pz}" viewBox="0 0 100 100" pointer-events="none">${PIC[k]()}</svg>`;
+    else if (window.AwsajThing && window.AwsajThing.known(w)) g += `<g pointer-events="none">${window.AwsajThing.svg(w, x + cw / 2, y + 6 + pz / 2, pz * .9)}</g>`;
     else g += `<text x="${x + cw / 2}" y="${y + 6 + ph / 2 + fs * 0.5}" text-anchor="middle" font-size="${Math.min(cw * 0.5, 40)}" font-weight="800" fill="${C_OB}" pointer-events="none">♪</text>`;
     g += `<text x="${x + cw / 2}" y="${y + ch - lh - 10}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${o.ink || INK}" pointer-events="none">${esc(w)}</text>`;
     if (lh) g += `<rect x="${x + 8}" y="${y + ch - lh - 2}" width="${cw - 16}" height="1.5" fill="#d5dae1" pointer-events="none"/><text x="${x + cw / 2}" y="${y + ch - 8}" text-anchor="middle" font-size="24" font-weight="800" fill="${GREY}" pointer-events="none">${esc(o.letter)}</text>`;

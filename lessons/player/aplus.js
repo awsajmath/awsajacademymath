@@ -306,7 +306,7 @@
       const F = freeRect(r.w / r.h), s = Math.max(0.05, Math.min(F.w / r.w, F.h / r.h, cap));
       return { s, x: F.x - ox + (F.w - r.w * s) / 2 - r.x * s, y: F.y - oy + (F.h - r.h * s) / 2 - r.y * s, F };
     }
-    A.area = () => { const m = mainR(); return { l: 4, t: m.y + 4, r: innerWidth - 4, b: m.y + m.h - 4 }; };
+    A.area = () => { const m = mainR(), pen = camW(); return { l: 4 + (SD.pen === 'l' ? pen : 0), t: m.y + 4, r: innerWidth - 4 - (SD.pen === 'r' ? pen : 0), b: m.y + m.h - 4 }; };   // a tool window never opens under the pen rail
 
     /* ================================================================ the slides: fit, focus a box */
     let slideT = { s: 1, x: 0, y: 0 }, animNext = false;

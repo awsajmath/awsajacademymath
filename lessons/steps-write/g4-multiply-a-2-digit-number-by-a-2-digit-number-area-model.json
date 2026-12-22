@@ -297,5 +297,719 @@
    "I add the 4 parts."
   ],
   "answer": "38 × 27 = 600 + 160 + 210 + 56 = 1,026."
+ },
+ "pre-0": {
+  "goal": "We find: the total of 4 parts.",
+  "steps": [
+   "Hundreds: 200 + 100 = 300.",
+   "Tens: 60 + 30 = 90.",
+   "So 300 + 90 = 390."
+  ],
+  "why": "Add hundreds to hundreds and tens to tens.",
+  "say": [
+   "3 hundreds.",
+   "9 tens.",
+   "The total is 390."
+  ],
+  "answer": "200 + 100 + 60 + 30 = 390.",
+  "pic": {
+   "fp": "13mn08m",
+   "see": [
+    [
+     "Make each number: 200, 100, 60 and 30.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2
+       },
+       {
+        "H": 1
+       },
+       {
+        "T": 6
+       },
+       {
+        "T": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put the hundreds together. Put the tens together.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 9
+       }
+      ]
+     }
+    ],
+    [
+     "So count the hundreds, then the tens. Write the total.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 3,
+         "T": 9
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "200 + 100 + 60 + 30 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 30 × 40.",
+  "steps": [
+   "30 is 3 tens. 40 is 4 tens.",
+   "3 × 4 = 12. Tens × tens makes hundreds.",
+   "So 30 × 40 is 12 hundreds: 1,200."
+  ],
+  "why": "10 × 10 is 100. Tens × tens makes hundreds.",
+  "say": [
+   "Tens times tens is hundreds.",
+   "12 hundreds is 1,200."
+  ],
+  "answer": "30 × 40 = 1,200.",
+  "pic": {
+   "fp": "yjct81",
+   "see": [
+    [
+     "Draw a rectangle 30 by 40. Cut each side into tens.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       10,
+       10,
+       10
+      ],
+      "h": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    [
+     "Each square is 10 × 10 = 100. There are 3 rows of 4 squares.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       10,
+       10,
+       10
+      ],
+      "h": [
+       10,
+       10,
+       10
+      ],
+      "cells": [
+       [
+        "100",
+        "100",
+        "100",
+        "100"
+       ],
+       [
+        "100",
+        "100",
+        "100",
+        "100"
+       ],
+       [
+        "100",
+        "100",
+        "100",
+        "100"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the hundreds: 3 × 4. Write how much they make.",
+     {
+      "k": "eq",
+      "rows": [
+       "3 tens × 4 tens = 12 hundreds",
+       "30 × 40 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 23 × 57 the same as 20 × 50 + 3 × 7?",
+  "steps": [
+   "23 × 57 has 4 parts.",
+   "Eman has 20 × 50 = 1,000 and 3 × 7 = 21.",
+   "Eman missed 20 × 7 = 140 and 3 × 50 = 150.",
+   "So it is False. 1,000 + 140 + 150 + 21 = 1,311."
+  ],
+  "why": "Each part of 23 multiplies each part of 57. That makes 4 parts.",
+  "say": [
+   "There are 4 parts.",
+   "Eman used only 2 parts.",
+   "23 × 57 = 1,311."
+  ],
+  "answer": "False. Eman missed 20 × 7 and 3 × 50. 23 × 57 = 1,311.",
+  "pic": {
+   "fp": "ir24la",
+   "make": [
+    [
+     "Take a paper rectangle for 23 × 57. Fold it: 50 and 7 across, 20 and 3 down.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ]
+     }
+    ],
+    [
+     "Put a counter on each part Eman used: 20 × 50 and 3 × 7.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ],
+      "cells": [
+       [
+        "20 × 50",
+        ""
+       ],
+       [
+        "",
+        "3 × 7"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the parts with no counter. What are they?",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ],
+      "cells": [
+       [
+        "20 × 50",
+        "?"
+       ],
+       [
+        "?",
+        "3 × 7"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 23 × 57 as an area. It has 4 parts.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ]
+     }
+    ],
+    [
+     "Eman's 2 parts: 20 × 50 = 1,000 and 3 × 7 = 21.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ],
+      "cells": [
+       [
+        "1,000",
+        ""
+       ],
+       [
+        "",
+        "21"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "The other 2 parts: 20 × 7 = 140 and 3 × 50 = 150.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       7
+      ],
+      "h": [
+       20,
+       3
+      ],
+      "cells": [
+       [
+        "1,000",
+        "140"
+       ],
+       [
+        "150",
+        "21"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide: did Eman use the whole area? Circle True or False. Add the 4 parts.",
+     [
+      {
+       "k": "area",
+       "w": [
+        50,
+        7
+       ],
+       "h": [
+        20,
+        3
+       ],
+       "cells": [
+        [
+         "1,000",
+         "140"
+        ],
+        [
+         "150",
+         "21"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 + 140 + 150 + 21 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the part that is 20 × 4.",
+  "steps": [
+   "27 × 34 has 4 parts. 20 × 4 is 1 part.",
+   "20 is 2 tens.",
+   "2 tens × 4 = 8 tens.",
+   "So 20 × 4 = 80. Circle b)."
+  ],
+  "why": "The other cards are other parts: 20 × 30 = 600, 7 × 30 = 210 and 7 × 4 = 28.",
+  "say": [
+   "20 is 2 tens.",
+   "2 tens times 4 is 8 tens."
+  ],
+  "answer": "20 × 4 is part b) 80.",
+  "pic": {
+   "fp": "pt8xz3",
+   "make": [
+    [
+     "Take a paper rectangle for 27 × 34. Fold it: 20 and 7 across, 30 and 4 down.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       7
+      ],
+      "h": [
+       30,
+       4
+      ]
+     }
+    ],
+    [
+     "Put 1 finger on 20 and 1 finger on 4. Move them until they meet.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       7
+      ],
+      "h": [
+       30,
+       4
+      ],
+      "cells": [
+       [
+        "",
+        ""
+       ],
+       [
+        "20 × 4",
+        ""
+       ]
+      ],
+      "hi": [
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Build this part: 4 rows of 2 tens. How many tens?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 2,
+      "top": "2 tens",
+      "side": "4",
+      "c1": "g"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 27 × 34 as an area with 4 parts.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       7
+      ],
+      "h": [
+       30,
+       4
+      ]
+     }
+    ],
+    [
+     "Name each part with its 2 sides.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       7
+      ],
+      "h": [
+       30,
+       4
+      ],
+      "cells": [
+       [
+        "20 × 30",
+        "7 × 30"
+       ],
+       [
+        "20 × 4",
+        "7 × 4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 20 × 4. It is 2 tens × 4.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       7
+      ],
+      "h": [
+       30,
+       4
+      ],
+      "cells": [
+       [
+        "20 × 30",
+        "7 × 30"
+       ],
+       [
+        "?",
+        "7 × 4"
+       ]
+      ],
+      "hi": [
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "So work out 2 tens × 4. Circle the card.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 600",
+       "b) 80",
+       "c) 210",
+       "d) 28"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how much the class pays for tickets and drinks.",
+  "steps": [
+   "Tickets: 15 × 24 = 360.",
+   "Drinks: 12 × 18 = 216.",
+   "Add the 2 costs.",
+   "So 360 + 216 = 576. The class pays QR 576."
+  ],
+  "why": "There are 2 different costs. Find each cost, then add.",
+  "say": [
+   "The tickets cost 360.",
+   "The drinks cost 216.",
+   "The class pays 576 riyals."
+  ],
+  "answer": "The class pays QR 576.",
+  "pic": {
+   "fp": "o68biw",
+   "make": [
+    [
+     "10 tickets at QR 24 cost QR 240. Put down the notes.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10"
+      ]
+     }
+    ],
+    [
+     "5 more tickets cost half as much: QR 120. Put down the notes.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10"
+      ]
+     }
+    ],
+    [
+     "12 drinks at QR 18: 10 cost QR 180, 2 cost QR 36. Make a new pile.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 50",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 5",
+       "QR 1"
+      ]
+     }
+    ],
+    [
+     "Put the ticket money and the drink money together. Count it.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 100",
+        "QR 100",
+        "QR 100",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 100",
+        "QR 50",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5",
+        "QR 1"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 15 tickets, QR 24, 12 drinks and QR 18.",
+     {
+      "k": "story",
+      "nums": [
+       "15 tickets",
+       "QR 24",
+       "12 drinks",
+       "QR 18"
+      ],
+      "q": "How much does the class pay?"
+     }
+    ],
+    [
+     "Tickets: draw 15 × 24. Add the parts: 200 + 40 + 100 + 20 = 360.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       4
+      ],
+      "h": [
+       10,
+       5
+      ],
+      "cells": [
+       [
+        "200",
+        "40"
+       ],
+       [
+        "100",
+        "20"
+       ]
+      ]
+     }
+    ],
+    [
+     "Drinks: draw 12 × 18. Add the parts: 100 + 80 + 20 + 16 = 216.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       8
+      ],
+      "h": [
+       10,
+       2
+      ],
+      "cells": [
+       [
+        "100",
+        "80"
+       ],
+       [
+        "20",
+        "16"
+       ]
+      ]
+     }
+    ],
+    [
+     "So put the 2 costs together. Write how much the class pays.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          360,
+          "tickets: 360",
+          "o"
+         ],
+         [
+          216,
+          "drinks: 216",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

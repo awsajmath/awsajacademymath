@@ -305,5 +305,78 @@
    "The mean is 6."
   ],
   "answer": "The mean is 6."
+ },
+ "pre-2": {
+  "goal": "We find: what angles on a straight line add to.",
+  "steps": [
+   "A straight line is a half turn.",
+   "2 right angles fill the straight line.",
+   "So 90 + 90 = 180. Circle b) 180°."
+  ],
+  "why": "2 right angles fit on a straight line with no gap.",
+  "say": [
+   "Each right angle is 90 degrees.",
+   "2 right angles fill the line."
+  ],
+  "answer": "Angles on a straight line add to 180°.",
+  "pic": {
+   "fp": "fpkh0q",
+   "see": [
+    [
+     "Draw a straight line with a point in the middle. The angle goes from one side to the other.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        180,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 2 square corners on the line. Each one is a right angle: 90°. They fill the line.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add 90 + 90. Circle the answer that matches.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "90°"
+        ],
+        [
+         90,
+         "90°"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "90°",
+        "180°",
+        "360°"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

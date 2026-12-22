@@ -1485,6 +1485,17 @@ def _one_answer(w, a, seen, new):
     return new[-1]
 
 
+def _asks_who(flat, a, an):
+    """True when a single box asks who or which one ("[ ] has more", "[ ] is greater", "Rule: add [ ]") and the number
+    found is only part of the explanation ("Noor has 42, Rami has 39. Noor has more." must not show 39 has more)."""
+    at = _text(a).strip()
+    if re.search(r'\x00\s*(?:has|have|is|are|scored)\s+(?:the\s+)?(?:more|most|fewer|fewest|less|least|greater|greatest|smaller|smallest|'
+                 r'longer|longest|shorter|shortest|taller|tallest|heavier|heaviest|lighter|lightest|older|oldest|younger|youngest|wrong|right)\b', flat, re.I):
+        return not at.startswith(an)
+    m = re.search(r'\brule\b.*?\b(add|subtract|multiply by|divide by)\s*\x00', flat, re.I | re.S)
+    return bool(m) and not re.search(re.escape(m.group(1)) + r'\s+' + re.escape(an) + r'(?![\d.])', at, re.I)
+
+
 def _line_answers(w, a):
     """several boxes: each line's words and numbers around its boxes, found in the answer ("7,000 − [ ] = [ ]" in
     "... 7,000 − 6,000 = 1,000 ..."; "Dexter: [ ]" in "Dexter 6,000 ..."). [] unless every box gets a number."""
@@ -1557,6 +1568,8 @@ def annotate_answers(p):
     # a negative answer ("−2", "= −3 °C"): digit spaces cannot hold the sign, and the key would show "2" for −2 (G5 read,
     # g5-negative-numbers): keep the plain box
     if re.search(r'(?:^|[\s(=,:])[−-]\d', a): return p
+    # the answer is a sign, the numbers after it explain it ("< (same riyals, 20 < 27)", "= (40 dh and 40 dh)"): plain box
+    if re.match(r'\s*(?:[<>=]|&[lg]t;)\s*(?:\(|$)', a): return p
     out = dict(p)
     for key in ('work', 'q'):
         w = p.get(key)
@@ -1580,6 +1593,7 @@ def annotate_answers(p):
         elif len(new) == len(boxes): ans = new
         else: ans = _line_answers(w, a)           # "7,000 − [ ] = [ ]": the answer's own "7,000 − 6,000 = 1,000"
         ans = ans and _true_answers(w, a, ans)
+        if ans and len(boxes) == 1 and _asks_who(flat, a, ans[0]): continue
         if not ans: continue
         it = iter(ans)
         out[key] = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)

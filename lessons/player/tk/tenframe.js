@@ -19,8 +19,8 @@
     const z = per(s), cols = s.nf > 1 ? (s._cols || 2) : 1, rows = Math.ceil(s.nf / cols), fw = 5 * B, fh = (s.five ? 1 : 2) * B;
     // one frame has no label under it (the tab's title names it): the frame fills the picture (Tim, 4 Dec)
     // Show me take-away (tool audit redesign 1, Tim 11 Dec): a label under each frame ("2 gone", "7 left") and a number bond on the right
-    const lab = s.nf > 1 || !!s.tag, bw = s.bond ? BW : 0;
-    const gy = lab ? GY : 0, W = cols * fw + (cols - 1) * GX + 16 + bw, H = rows * (fh + gy) + (lab ? 4 : 0) + 16;
+    const lab = (s.nf > 1 && !s._sm) || !!s.tag, bw = s.bond || s.br ? BW : 0;
+    const gy = lab ? GY : s.nf > 1 ? 34 : 0, W = cols * fw + (cols - 1) * GX + 16 + bw, H = rows * (fh + gy) - (!lab && s.nf > 1 ? gy : 0) + (lab ? 4 : 0) + 16;
     const F = fi => [8 + (fi % cols) * (fw + GX), 8 + Math.floor(fi / cols) * (fh + gy)];
     const box = i => { const fi = Math.floor(i / z), j = i % z, [x, y] = F(fi); return [x + (j % 5) * B, y + Math.floor(j / 5) * B, B, B]; };
     return { z, cols, rows, fw, fh, W, H, F, box, bx: cols * fw + (cols - 1) * GX + 16 };
@@ -112,10 +112,44 @@
   const gone = (S, i, k, c) => { S.gone = S.gone || {}; for (let x = 0; x < k; x++) { if (S.f[i + x]) S.gone[i + x] = DC[c]; } take(S, i, k); };
   const tag = (S, fi, parts) => { S.tag = Object.assign({}, S.tag || {}, { [fi]: parts }); };
   const upto = (from, to, last) => { const L = []; for (let x = from; x <= to; x++) L.push(x === to && last ? SP('a', x) : String(x)); return L.join(', '); };
+  // a kit job as this file's own problem (null: the kit draws it)
+  function ownQ(J, C, S0) {
+    const k = J.kind, n = N(S0), q = o => Object.assign(o, { J });
+    if (k === 'sum' && J.role !== 'a' && !J.same && J.a <= 20 && J.r <= 20 && J.b >= 1 && (J.a >= 1 || J.op === '-')) return J.op === '+' && J.a <= 10 && J.b > 10 ? null : q({ kind: 'sum', a: J.a, op: J.op, b: J.b, r: J.r, role: J.role, so: () => C.so(J) });
+    if (k === 'part' && J.w <= 20 && J.w >= 1) return q({ kind: 'part', w: J.w, p: J.p, o: J.r });
+    if (k === 'double' && J.a >= 1 && J.a <= 10) return q({ kind: 'double', a: J.a, r: J.r });
+    if (k === 'one' && J.n >= 1 && (J.w === 'less' ? J.n : J.n + 1) <= 20) return q({ kind: 'one', n: J.n, w: J.w, r: J.r });
+    if (k === 'count' && !J.give && J.n >= 1 && J.n <= 20 && n === J.n && S0.f.slice(0, n).every(Boolean) && !(S0.five && n > 5)) return q({ kind: 'count', n });
+    return null;
+  }
+  // the moves from the picture before to this one (tk/motion.js): counters that move, new ones 1 at a time, cross-outs, the count
+  const snap = s => ({ f: s.f.slice(), gone: Object.assign({}, s.gone), num: Object.assign({}, s.num), ring: Object.assign({}, s.ring), tag: JSON.stringify(s.tag || {}), bond: !!s.bond, col: Object.assign({}, s.col), nf: s.nf });
+  function anim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), a = ctx._tf0, b = ctx._tf1; if (!M || !svg || !a || !b || a.nf !== b.nf || a.f.length !== b.f.length) return null;
+    const G = geo(ctx.s), q = M.seq(svg), el = i => svg.querySelector(`[data-ctr="${i}"]`), at = i => G.box(i), gap = (n, x, t) => Math.min(x, t / Math.max(1, n));
+    const nw = b.f.map((x, i) => x && !a.f[i] ? i : -1).filter(i => i >= 0), out = a.f.map((x, i) => x && !b.f[i] && !(b.gone && b.gone[i]) ? i : -1).filter(i => i >= 0), mv = nw.length && nw.length === out.length;
+    if (b.bond && !a.bond) q.fade([svg.querySelector('.tf-bond')]);
+    if (mv) nw.forEach((i, k) => { const [x, y] = at(i), [x0, y0] = at(out[k]); q.move(el(i), { dx: x0 - x, dy: y0 - y, with: k > 0, ms: 800 }); });
+    else if (nw.length) q.appear(nw.map(el), { gap: gap(nw.length, 280, 2400) });
+    const re = b.f.map((x, i) => x && a.f[i] && a.col[i] !== b.col[i] ? i : -1).filter(i => i >= 0); if (re.length) q.fade(re.map(el), { gap: gap(re.length, 140, 900) });
+    const gn = Object.keys(b.gone || {}).filter(i => !(a.gone && a.gone[i]) && !b.f[i]).reverse(); if (gn.length) q.fade(gn.map(i => svg.querySelector(`[data-gone="${i}"]`)), { gap: gap(gn.length, 320, 2400) });
+    const nm = Object.keys(b.num || {}).filter(i => !(a.num && a.num[i])).sort((x, y) => b.num[x] - b.num[y]); if (nm.length) q.appear(nm.map(i => svg.querySelector(`[data-tfn="${i}"]`)), { gap: gap(nm.length, 520, 5200) });
+    if (a.tag !== b.tag) q.fade([...svg.querySelectorAll('.tf-tag')]);
+    return q.play();
+  }
+  // no kit job: this file's own reading, only when the lesson's answer is the same
+  function old(P, S0, C) {
+    const Q = problemOf(P, S0); if (!Q || !C) return Q; const R = C.read(P), an = (R.at + ' ' + (R.ans || []).join(' ')).match(/\d+/g), v = Q.kind === 'count' ? Q.n : Q.role ? Q[Q.role] : Q.r != null ? Q.r : Q.o;
+    if (!an && /\bhow many (?:now|are in|in the other)/i.test(R.q) || /\bfold\b|\bfewer\b|\border\b|\bmiddle\b|QR|\bstickers\b/i.test(R.q) || C.off({ kind: Q.kind, n: Q.n }, R)) return null;
+    return an && !an.includes(String(v)) ? null : Q;
+  }
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start); if (!Array.isArray(S0.f)) return null;
-    const Q = problemOf(P, S0); if (!Q) return null;
+    // the counting kit reads the problem (every number sentence and story of the lessons); what the frame has no steps of its own
+    // for (sharing, equal groups, pairs, 3 numbers, bigger numbers ...) is done with the kit's scenes on ten frames
+    const C = window.AwsajCount, H = NC(S0, 1) && NC(S0, 2) ? { a: NC(S0, 1), b: NC(S0, 2) } : { n: N(S0) }, J = C ? C.jobs(P, H)[0] : null, Q = (J && ownQ(J, C, S0)) || (J ? null : old(P, S0, C));
+    if (!Q) return J ? C.things(ctx, P, ['counter', 'counters'], null, { put: 'Put in', set: H }) : null;
     const steps = Q.kind === 'sum' ? (Q.op === '+' ? addSteps(Q, S0) : subSteps(Q, S0)) : Q.kind === 'part' ? partSteps(Q, S0)
       : Q.kind === 'double' ? doubleSteps(Q, S0) : Q.kind === 'one' ? oneSteps(Q, S0) : countSteps(Q, S0);
     if (!steps || steps.length < 2 || steps.length > 6) return null;
@@ -126,8 +160,10 @@
       const { a, b, r } = Q, ans = x => Q.role === 'b' ? (x === b ? B(x) : x) : (x === r ? B(x) : x);
       if (Q.op === '+') return [`Check: ${r} − ${b} = ${a}.`, `${ans(a)} and ${ans(b)} make ${ans(r)}.`, a < 10 && r > 10 ? '' : ''];
       return [`Check: ${r} + ${b} = ${a}.`, `${ans(a)} take away ${ans(b)} is ${ans(r)}.`, a > 10 && r < 10 ? '' : ''];
-    }, en = endOf(), last = steps[steps.length - 1];
+    }, en = Q.J && (Q.kind === 'sum' || Q.kind === 'part') ? C.end(Q.J) : endOf(), last = steps[steps.length - 1];
     steps[steps.length - 1] = Object.assign({}, last, { say: last.say + TK.EQ.end(en[0], en[1], en[2]) });
+    steps.forEach((x, i) => { if (i) x.anim = anim; });
+    if (Q.J) return { eq: C.eq(Q.J), steps, hint: Q.kind === 'count' ? 'Touch each counter once. Count.' : Q.kind === 'sum' ? 'Now you try. Tap the boxes.' : 'Now you try it.', job: Q.J };
     const E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
     const W = x => `<span class="eq-w">${x}</span>`;
     if (Q.kind === 'count') return { eq: done => `${W('How many?')}${E.a(Q.n, done)}`, steps };
@@ -153,8 +189,8 @@
       if (b > 10) return null;
       // a + ▢ = 5: a five frame (round 2, Fable spec 12 Dec: "how many more make 5")
       st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20, r === 5); put(S, 0, a, 'o'); } });
-      st.push({ say: r === 10 || r === 5 ? `Fill the frame. That makes ${SP('y', r)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'a', 2); } });
-      st.push({ say: `Count the blue ones: ${upto(1, b, true)}.<br>${so}`, run: () => {} });
+      st.push({ say: r === 10 || r === 5 ? `Fill the frame. That makes ${SP('y', r)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'g', 2); } });
+      st.push({ say: `Count the green: ${upto(1, b, true)}.<br>${so}`, run: S => { S.num = {}; for (let x = 0; x < b; x++) S.num[a + x] = x + 1; } });
       return st;
     }
     if (a > 10 && b > 10) return null;
@@ -170,14 +206,12 @@
     } else if (a >= 10 || b === 10) {
       const why = r === 20 ? `Both frames are full. 10 and 10 make ${SP('a', 20)}.` : cnt || `10 and ${r - 10} make ${SP('a', r)}.`;
       st.push({ say: `${why}<br>${so}`, run: () => {} });
-    } else if (a >= b) {        // make a ten: fill the first frame from the second
+    } else {                    // make a ten: fill the first frame from the second number, then add what is left
       const k = 10 - a, e = b - k;
-      st.push({ say: `Make a ten. Move ${SP('g', k)} green counter${k === 1 ? '' : 's'} to the first frame.`, run: S => { take(S, 10 + e, k); put(S, a, k, 'g', 2); } });
+      const p0 = st[0].run; st[0].run = S => { p0(S); S.br = 1; };
+      st.push({ say: `${SP('o', a)} needs ${SP('p', k)} more to make 10. Split ${b} into ${SP('p', k)} and ${SP('g', e)}.`, run: S => { tint(S, 10 + e, k, 'p'); S.bond = { w: b, a: k, b: e, ca: 'p' }; } });
+      st.push({ say: `Move ${SP('p', k)}. Now there are 10.`, run: S => { take(S, 10 + e, k); put(S, a, k, 'p', 2); } });
       st.push({ say: `10 and ${SP('g', e)} make ${SP('a', r)}.<br>${so}`, run: () => {} });
-    } else {                    // make a ten: fill the second frame from the first
-      const k = 10 - b, e = a - k;
-      st.push({ say: `Make a ten. Move ${SP('o', k)} orange counter${k === 1 ? '' : 's'} to the second frame.`, run: S => { take(S, e, k); put(S, 10 + b, k, 'o'); } });
-      st.push({ say: `10 and ${SP('o', e)} make ${SP('a', r)}.<br>${so}`, run: () => {} });
     }
     return st;
   }
@@ -190,11 +224,11 @@
     if (a < 1) return null;
     const two = a > 10;
     // the counters start red (no part color), so what is taken away shows in its own color, crossed out
-    const start = S => { blank(S, S0, a <= 5 ? 5 : a); put(S, 0, a); S.gone = {}; S.tag = null; S.bond = null; if (two) tag(S, 0, [['10']]), tag(S, 1, [[String(a - 10)]]); };
-    st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: start });
+    const start = S => { blank(S, S0, a <= 5 ? 5 : a); put(S, 0, a); S.br = two && b > a - 10 && a > 10 ? 1 : 0; S.gone = {}; S.tag = null; S.bond = null; if (two) tag(S, 0, [['10']]), tag(S, 1, [[String(a - 10)]]); };
+    st.push({ say: `Put in ${SP('y', a)} counter${a === 1 ? '' : 's'}.`, run: start });
     if (Q.role === 'b') {      // a − ? = r
-      st.push({ say: `Take away counters until ${SP('y', r)} ${r === 1 ? 'is' : 'are'} left.`, run: S => { gone(S, r, b, 'g'); leftTag(S, r, [[`${b} gone`, 'g']], a); } });
-      st.push({ say: `${a} take away ${SP('a', b)} leaves ${r}.<br>${so}`, run: () => {} });
+      st.push({ say: `Take away counters until ${SP('y', r)} ${r === 1 ? 'is' : 'are'} left.`, run: S => { gone(S, r, b, 'g'); if (a > 10 && r < 10) S.tag = {}; tag(S, a > 10 && r < 10 ? 0 : a > 10 ? 1 : 0, [[`${r > 10 ? r - 10 : r} left`]]); } });
+      st.push({ say: `Count what is gone: ${b <= 10 ? upto(1, b, true) : SP('a', b)}.<br>${so}`, run: S => { tag(S, a > 10 && r < 10 ? 0 : a > 10 ? 1 : 0, [[`${r > 10 ? r - 10 : r} left`], [`${b} gone`, 'a']]); } });
       return st;
     }
     const t = a - 10;
@@ -206,7 +240,7 @@
       st.push({ say: `${leftWhy(r)}<br>${so}`, run: S => { leftTag(S, r, [[`${u} gone`, 'g']], a); } });
       return st;
     }
-    st.push({ say: `Take away ${SP('g', b)}.`, run: S => { gone(S, a - b, b, 'g'); leftTag(S, r, [[`${b} gone`, 'g']], a); } });
+    st.push({ say: `Take away ${SP('g', b)}.`, run: S => { gone(S, a - b, b, 'g'); if (a > 10) tag(S, 0, [['10']]); tag(S, a - b >= 10 ? 1 : 0, [[`${b} gone`, 'g']]); if (a > 10 && b === a - 10) tag(S, 1, [[`${b} gone`, 'g']]); } });
     st.push({ say: `${leftWhy(r)}<br>${so}`, run: S => { leftTag(S, r, [[`${b} gone`, 'g']], a); } });
     return st;
   }
@@ -364,6 +398,13 @@
       if (ex.b > ex.a || n1 + (n2 || 0) === ex.a) return null;
       return { count: Math.min(ex.a, 10), count2: ex.a > 10 ? ex.a - 10 : undefined, frames: ex.a > 10 ? 2 : 1 };
     },
+    // the problem's own numbers when the set-up has other ones, or none (the answer stays off the frame)
+    fromProb(c, P) {
+      const C = window.AwsajCount, v = C && C.load(P, c, 'v'); if (!v || !(v.a >= 1)) return null;
+      const n1 = int(c.count != null ? c.count : c.n, -1), n2 = c.count2 != null ? int(c.count2, 0) : 0; if (v.hide && n1 >= 0) return null;
+      const b = v.b || 0; if ((n1 === v.a && n2 === b) || (!b && n1 + n2 === v.a) || v.a + b > 100) return null;
+      const five = !!c.five && v.a + b <= 5; return { count: v.a > 10 || b || !n2 ? v.a : v.a, count2: b || undefined, five: five || undefined, frames: five ? 1 : b && v.a <= 10 ? (v.a + b > 10 ? 2 : 1) : Math.max(1, Math.ceil((v.a + b) / 10)) };
+    },
     winW: (ctx, AW) => Math.min(AW * 0.6, ctx.s.nf > 1 ? 1000 : 700),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
     init(cfg) {
@@ -443,6 +484,9 @@
     },
     summary: ctx => { const s = ctx.s; return { frames: s.nf, five: s.five, count: NC(s, 1), count2: NC(s, 2), total: N(s), boxes: s.f.join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      const C = window.AwsajCount; if (C && C.scene(ctx, { plain: true, grid: true, pic: c => `<circle r="39" class="tf-c1"${c ? ` style="fill:${c};stroke:rgba(0,0,0,.45)"` : ''}/>` })) return;
+      { const k = snap(ctx.s), j = JSON.stringify(k); if (ctx._tfk !== j) { ctx._tf0 = ctx._tf1; ctx._tf1 = k; ctx._tfk = j; } }
+      Object.defineProperty(ctx.s, '_sm', { value: !!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo), writable: true, configurable: true, enumerable: false });
       this.fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []), fsel = ctx.sel && ctx.sel.frame;
       let g = '';
@@ -453,7 +497,7 @@
         const tg = s.tag && s.tag[fi];
         if (tg) g += `<g class="tf-fl tf-tag" data-frame="${fi}"><text x="${x + G.fw / 2}" y="${y + G.fh + 36}" font-size="${Math.min(46, 34 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">` +
           tg.map(([t, c], k) => `<tspan${c ? ` class="tf-t${c}"` : ''}>${k ? ' · ' : ''}${t}</tspan>`).join('') + `</text></g>`;
-        else if (s.nf > 1) g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
+        else if (s.nf > 1 && !s._sm) g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
           `<text x="${x + G.fw / 2}" y="${y + G.fh + 33}" font-size="${Math.min(40, 28 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
       }
       s.f.forEach((c, i) => {
@@ -464,23 +508,23 @@
       s.f.forEach((c, i) => {
         if (!c) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.39, cc = s.col[i];
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
-          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
+          `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine"${s._sm ? ' style="display:none"' : ''} cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       // Show me: a blue ring round a counter just put in (1 more), and the number each counter gets as it is counted
       if (s.ring) Object.keys(s.ring).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
         g += `<circle class="tf-ring" cx="${bx + B / 2}" cy="${by + B / 2}" r="${B * 0.45}" fill="none" stroke="${s.ring[k]}" stroke-width="7"/>`; });
       if (s.num) Object.keys(s.num).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
-        g += `<text class="tf-num" x="${bx + B / 2}" y="${by + B / 2 + 2}" text-anchor="middle" dominant-baseline="middle" font-size="${s.num[k] > 9 ? 34 : 40}" font-weight="800" ${s.f[i] === 2 && !s.col[i] ? 'fill="#1d2733" stroke="rgba(255,255,255,.6)"' : 'fill="#fff" stroke="rgba(0,0,0,.35)"'} stroke-width="3" paint-order="stroke" style="pointer-events:none">${s.num[k]}</text>`; });
+        g += `<text class="tf-num" data-tfn="${i}" x="${bx + B / 2}" y="${by + B / 2 + 2}" text-anchor="middle" dominant-baseline="middle" font-size="${s.num[k] > 9 ? 34 : 40}" font-weight="800" ${s.f[i] === 2 && !s.col[i] ? 'fill="#1d2733" stroke="rgba(255,255,255,.6)"' : 'fill="#fff" stroke="rgba(0,0,0,.35)"'} stroke-width="3" paint-order="stroke" style="pointer-events:none">${s.num[k]}</text>`; });
       if (s.gone) Object.keys(s.gone).forEach(k => { const i = +k; if (s.f[i] || i >= s.f.length) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.36, q = r * 0.62, c = s.gone[k];
         g += `<g class="tf-gone" data-gone="${i}" style="stroke:${c}"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke-width="4" stroke-dasharray="7 6"/>` +
           `<path d="M${cx - q} ${cy - q}L${cx + q} ${cy + q}M${cx + q} ${cy - q}L${cx - q} ${cy + q}" stroke-width="6" stroke-linecap="round"/></g>`; });
       if (s.bond) { const bd = s.bond, x0 = G.bx + 20, bs = 64, cy = Math.min(G.H / 2, 8 + G.fh / 2) , mx = x0 + BW / 2 - 10;
-        const bx = (x, y, t, c) => `<rect x="${x - bs / 2}" y="${y - bs / 2}" width="${bs}" height="${bs}" rx="12" class="tf-bd tf-bd${c}"/><text x="${x}" y="${y + 2}" text-anchor="middle" dominant-baseline="middle" font-size="38" class="tf-bdt">${t}</text>`;
+        const bx = (x, y, t, c) => `<rect x="${x - bs / 2}" y="${y - bs / 2}" width="${bs}" height="${bs}" rx="12" class="tf-bd tf-bd${c}"${c === 'p' ? ' style="fill:#e6dcfa;stroke:#7b4fd1"' : ''}/><text x="${x}" y="${y + 2}" text-anchor="middle" dominant-baseline="middle" font-size="38" class="tf-bdt">${t}</text>`;
         const top = cy - 58, bot = cy + 46;
         g += `<g class="tf-bond"><line x1="${mx}" y1="${top + bs / 2}" x2="${mx - 46}" y2="${bot - bs / 2}" class="tf-bdl"/><line x1="${mx}" y1="${top + bs / 2}" x2="${mx + 46}" y2="${bot - bs / 2}" class="tf-bdl"/>` +
-          bx(mx, top, bd.w, 'y') + bx(mx - 46, bot, bd.a, 'o') + bx(mx + 46, bot, bd.b, 'g') + `</g>`; }
+          bx(mx, top, bd.w, 'y') + bx(mx - 46, bot, bd.a, bd.ca || 'o') + bx(mx + 46, bot, bd.b, 'g') + `</g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
-      if (s.nf > 1) ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
+      ctx.minFs = s.nf > 1 && !s._sm ? Math.min(40, 28 * (ctx.z || 1)) : undefined; size(ctx, G.W, G.H);
       fitOne(ctx);
     },
     add(ctx, i) { const s = ctx.s; if (i == null) i = s.f.indexOf(0); if (i < 0) { if (s.nf >= 10) { ctx.toast('Every frame is full'); return false; } this.grow(s, s.f.length + 1); i = s.f.indexOf(0); } s.f[i] = s.paint; delete s.col[i]; },

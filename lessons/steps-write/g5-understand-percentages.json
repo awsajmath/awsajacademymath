@@ -135,7 +135,239 @@
    "75% is 50% and 25%.",
    "75% is 3 × 25%."
   ],
-  "answer": "75% = 50% + 25% is true; 75% = 3 × 25% is true; 75% = 100% − 20% is false."
+  "answer": "75% = 50% + 25% is true; 75% = 3 × 25% is true; 75% = 100% − 20% is false.",
+  "pic": {
+   "fp": "1xqqo55",
+   "make": [
+    [
+     "Take a paper strip. It is 100%. Fold it into 4 equal parts. Each part is 25%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         25,
+         "25%",
+         "o"
+        ],
+        "shade": 0,
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Color 3 parts: 25%, 50%, 75%. This is 75%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         25,
+         "25%",
+         "o"
+        ],
+        "shade": 3,
+        "top": "100%",
+        "under": [
+         [
+          0,
+          2,
+          "75%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take a new strip of 100%. Cut off 20%. Put it under the 75%. Is it the same length?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75%"
+         ]
+        ],
+        "lab": "75%"
+       },
+       {
+        "parts": [
+         [
+          80,
+          "",
+          "g"
+         ],
+         [
+          20,
+          "20%",
+          "w",
+          "x"
+         ]
+        ],
+        "lab": "new"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 75% of a bar. We compare every sentence with this bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75%"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 50% + 25%. Draw 50%, then 25% more. Compare it with 75%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75%"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "parts": [
+         [
+          50,
+          "50%",
+          "g"
+         ],
+         [
+          25,
+          "25%",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 3 × 25%. Draw 3 parts of 25%. Compare it with 75%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75%"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "n": [
+         3,
+         25,
+         "25%",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 100% − 20%. Cross out 20%. The part left is 80%. Compare it with 75%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75%"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "parts": [
+         [
+          80,
+          "80%",
+          "g"
+         ],
+         [
+          20,
+          "20%",
+          "w",
+          "x"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "True or false?"
+      ],
+      "rows": [
+       [
+        "75% = 50% + 25%",
+        "?"
+       ],
+       [
+        "75% = 3 × 25%",
+        "?"
+       ],
+       [
+        "75% = 100% − 20%",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the percent that is shaded.",
@@ -183,7 +415,180 @@
    "45% and 30% is 75%.",
    "The rest is 25%."
   ],
-  "answer": "25% come by car."
+  "answer": "25% come by car.",
+  "pic": {
+   "fp": "nh90sa",
+   "make": [
+    [
+     "Take a hundred square. Each small square is 1 student, or 1% of the class.",
+     {
+      "k": "sq100",
+      "n": 0,
+      "names": [
+       "100 students"
+      ]
+     }
+    ],
+    [
+     "Cover 45 squares for the students who walk.",
+     {
+      "k": "sq100",
+      "n": 45,
+      "names": [
+       "45% walk"
+      ]
+     }
+    ],
+    [
+     "Use a new color. Cover 30 more squares for the bus.",
+     {
+      "k": "sq100",
+      "n": 45,
+      "n2": 30,
+      "names": [
+       "45% walk, 30% bus"
+      ]
+     }
+    ],
+    [
+     "The white squares are the students who come by car. Count them.",
+     {
+      "k": "sq100",
+      "n": 45,
+      "n2": 30,
+      "names": [
+       "white: car"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 100 students, 45% and 30%.",
+     {
+      "k": "story",
+      "nums": [
+       "100 students",
+       "45% walk",
+       "30% bus"
+      ],
+      "q": "What percent come by car?"
+     }
+    ],
+    [
+     "Draw one bar for the whole class, 100%. Mark 45% for walk.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          45,
+          "walk 45%"
+         ],
+         [
+          55,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Mark 30% for the bus. The rest of the bar is car.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          45,
+          "walk 45%"
+         ],
+         [
+          30,
+          "bus 30%",
+          "g"
+         ],
+         [
+          25,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "100%",
+        "under": [
+         [
+          2,
+          2,
+          "car"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put walk and bus together: 45% + 30% = 75%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "walk and bus 75%",
+          "o"
+         ],
+         [
+          25,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "100%",
+        "under": [
+         [
+          1,
+          1,
+          "car"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count on from 75 to 100. Write the percent for car.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 25,
+      "lab": [
+       0,
+       75,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        75,
+        "75"
+       ],
+       [
+        75,
+        100,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the percent shaded and not shaded.",
@@ -296,7 +701,197 @@
    "100% take away 35%."
   ],
   "answer": "For example 65% = 50% + 15% and 65% = 100% − 35%.",
-  "note": "Answers vary, for example 60% + 5% or 75% − 10%."
+  "note": "Answers vary, for example 60% + 5% or 75% − 10%.",
+  "pic": {
+   "fp": "m11mdc",
+   "make": [
+    [
+     "Cover 65 squares on a hundred square. This is 65%.",
+     {
+      "k": "sq100",
+      "n": 65,
+      "names": [
+       "65%"
+      ]
+     }
+    ],
+    [
+     "Make 65 again with 2 colors. Cover 50 first. How many more do you need?",
+     {
+      "k": "sq100",
+      "n": 50,
+      "n2": 15,
+      "names": [
+       "50% and ?"
+      ]
+     }
+    ],
+    [
+     "Now cover all 100 squares. Take squares off until 65 are left. How many did you take?",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       65
+      ],
+      "names": [
+       "100%",
+       "65%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 65% of a bar. The whole bar is 100%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          65,
+          "65%"
+         ],
+         [
+          35,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Way 1: add. Start with 50%. What is missing to make 65%?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          65,
+          "65%"
+         ],
+         [
+          35,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "parts": [
+         [
+          50,
+          "50%",
+          "g"
+         ],
+         [
+          15,
+          "?",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Way 2: take away. Start with 100%. How much do we take off to leave 65%?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          65,
+          "65%"
+         ],
+         [
+          35,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "parts": [
+         [
+          65,
+          "65%",
+          "g"
+         ],
+         [
+          35,
+          "",
+          "w",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          1,
+          1,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "There are more ways. Start with 40%. What is missing to make 65%?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          65,
+          "65%"
+         ],
+         [
+          35,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       },
+       {
+        "parts": [
+         [
+          40,
+          "40%",
+          "g"
+         ],
+         [
+          25,
+          "?",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So choose 1 way to add and 1 way to take away. Write them.",
+     {
+      "k": "eq",
+      "rows": [
+       "65% = ? + ?",
+       "65% = ? − ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -340,5 +935,98 @@
    "a = 27."
   ],
   "answer": "a = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 6 eighths with the smallest numbers.",
+  "steps": [
+   "6/8: 2 divides both 6 and 8.",
+   "Divide the top number by 2. Divide the bottom number by 2.",
+   "So 6 ÷ 2 = 3 and 8 ÷ 2 = 4. 6/8 = 3/4."
+  ],
+  "why": "2 eighths make 1 fourth. The shaded amount stays the same.",
+  "say": [
+   "Divide both numbers by 2.",
+   "6 eighths is 3 fourths."
+  ],
+  "answer": "6/8 = 3/4 (3 fourths).",
+  "pic": {
+   "fp": "1qpng63",
+   "see": [
+    [
+     "Draw a bar with 8 equal parts. Shade 6 of them.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "o"
+        ],
+        "shade": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put the parts in groups of 2. Now there are 4 bigger parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "o"
+        ],
+        "shade": 6,
+        "under": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          2,
+          3,
+          "2"
+         ],
+         [
+          4,
+          5,
+          "3"
+         ],
+         [
+          6,
+          7,
+          "4"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the bigger parts that are shaded. Write them out of all the bigger parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        8,
+        "6/8"
+       ],
+       [
+        3,
+        4,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

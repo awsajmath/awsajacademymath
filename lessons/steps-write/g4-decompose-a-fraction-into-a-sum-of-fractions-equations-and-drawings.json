@@ -182,5 +182,97 @@
    "The change is QR 13."
   ],
   "answer": "QR 13"
+ },
+ "pre-2": {
+  "goal": "We find: the missing part in 5 = 2 + ?",
+  "steps": [
+   "5 is the whole. 2 is one part.",
+   "Take 2 away from 5 to find the other part.",
+   "So 5 − 2 = 3, and 5 = 2 + 3."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "5 is the whole.",
+   "2 and 3 make 5."
+  ],
+  "answer": "5 = 2 + 3.",
+  "pic": {
+   "fp": "3hmx8",
+   "see": [
+    [
+     "Draw 5 boxes. 5 is the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         1,
+         "",
+         "o"
+        ],
+        "top": "5",
+        "shade": 0
+       }
+      ]
+     }
+    ],
+    [
+     "Color 2 boxes. 2 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         1,
+         "",
+         "o"
+        ],
+        "top": "5",
+        "under": [
+         [
+          0,
+          1,
+          "2"
+         ]
+        ],
+        "shade": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So count the boxes that are not colored. Write that number.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         1,
+         "",
+         "o"
+        ],
+        "top": "5",
+        "under": [
+         [
+          0,
+          1,
+          "2"
+         ],
+         [
+          2,
+          4,
+          "?"
+         ]
+        ],
+        "shade": 2
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

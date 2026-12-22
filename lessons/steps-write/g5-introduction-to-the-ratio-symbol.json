@@ -127,5 +127,662 @@
    "5 groups, 25 blue pens."
   ],
   "answer": "5 groups; 25 blue pens"
+ },
+ "wedo-2": {
+  "goal": "We decide: is 2 : 3 the same as 3 : 2?",
+  "steps": [
+   "Use the order red : blue.",
+   "2 : 3 is 2 red for every 3 blue.",
+   "3 : 2 is 3 red for every 2 blue.",
+   "So circle False. 2 : 3 and 3 : 2 are not the same."
+  ],
+  "why": "The order of the numbers matters. The first number is the first thing we name.",
+  "say": [
+   "2 red for every 3 blue.",
+   "3 red for every 2 blue.",
+   "The order matters."
+  ],
+  "answer": "False. 2 : 3 and 3 : 2 compare different amounts.",
+  "pic": {
+   "fp": "esg1qf",
+   "make": [
+    [
+     "Say the colors in this order: red, then blue. Put out 2 red and 3 blue cubes. This is 2 : 3.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5,
+      "as": "cube",
+      "cuts": [
+       2
+      ],
+      "top": "2 : 3"
+     }
+    ],
+    [
+     "Now put out 3 red and 2 blue cubes. This is 3 : 2.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5,
+      "as": "cube",
+      "cuts": [
+       3
+      ],
+      "top": "3 : 2"
+     }
+    ],
+    [
+     "Put the two rows next to each other. Do they have the same number of red cubes?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 5,
+       "as": "cube",
+       "cuts": [
+        2
+       ],
+       "top": "2 : 3"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 5,
+       "as": "cube",
+       "cuts": [
+        3
+       ],
+       "top": "3 : 2"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "2 : 3 means: for every 2 red, there are 3 blue. The first number is red.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 : 3",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "3 : 2 means: for every 3 red, there are 2 blue. Draw it under the first one.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 : 3",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "3 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "In 2 : 3 there is less red than blue. In 3 : 2 there is more red than blue.",
+     {
+      "k": "tab",
+      "head": [
+       "ratio",
+       "red",
+       "blue"
+      ],
+      "rows": [
+       [
+        "2 : 3",
+        "2",
+        "3"
+       ],
+       [
+        "3 : 2",
+        "3",
+        "2"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "So decide: do the two ratios say the same thing? Circle True or False.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 : 3",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "3 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the ratios that are the same as 1 : 2.",
+  "steps": [
+   "In 1 : 2, the second number is double the first.",
+   "a) 2 × 2 = 4. Yes.",
+   "b) 2 : 1. The second number is smaller. No.",
+   "c) 5 × 2 = 10. Yes.",
+   "d) 3 × 2 = 6, not 5. No.",
+   "So circle a) 2 : 4 and c) 5 : 10."
+  ],
+  "why": "Multiply both numbers of a ratio by the same number and it stays the same ratio.",
+  "say": [
+   "The second is double the first.",
+   "Double 5 is 10."
+  ],
+  "answer": "a) 2 : 4 and c) 5 : 10 are the same as 1 : 2.",
+  "pic": {
+   "fp": "il1dxm",
+   "make": [
+    [
+     "Make 1 red and 2 blue cubes. This is 1 : 2.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 3,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Make 2 rows of it. Count the red. Count the blue.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 3,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Make 5 rows of it. Count the red. Count the blue.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 3,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Try 3 red and 5 blue. Make rows of 1 red and 2 blue. Is every row full?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3,
+      "as": "cube",
+      "cuts": [
+       1
+      ],
+      "on": 8
+     }
+    ]
+   ],
+   "see": [
+    [
+     "In 1 : 2, the second number is double the first. Is that so for a) 2 : 4?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "first",
+        "n": [
+         2,
+         1,
+         "",
+         "r"
+        ]
+       },
+       {
+        "lab": "second",
+        "n": [
+         4,
+         1,
+         "",
+         "b"
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "2"
+         ],
+         [
+          2,
+          3,
+          "2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "b) 2 : 1. Is the second number double the first?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "first",
+        "n": [
+         2,
+         1,
+         "",
+         "r"
+        ]
+       },
+       {
+        "lab": "second",
+        "n": [
+         1,
+         1,
+         "",
+         "b"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "c) 5 : 10. Is the second number double the first?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "first",
+        "n": [
+         5,
+         1,
+         "",
+         "r"
+        ]
+       },
+       {
+        "lab": "second",
+        "n": [
+         10,
+         1,
+         "",
+         "b"
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "5"
+         ],
+         [
+          5,
+          9,
+          "5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "d) 3 : 5. Double 3 is 6. Compare it with 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "first",
+        "n": [
+         3,
+         1,
+         "",
+         "r"
+        ]
+       },
+       {
+        "lab": "second",
+        "n": [
+         5,
+         1,
+         "",
+         "b"
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3"
+         ],
+         [
+          3,
+          4,
+          "2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every ratio with a second number that is double the first.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 2 : 4",
+       "b) 2 : 1",
+       "c) 5 : 10",
+       "d) 3 : 5"
+      ],
+      "w": 4
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "3 : 2 is read “3 to 2”. True.",
+   "Red is first: red : blue = 4 : 6, not 6 : 4. False.",
+   "4 × 2 = 8 and 5 × 2 = 10. Both numbers are doubled. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The order of a ratio matters. Multiply both numbers by the same number and the ratio stays the same.",
+  "say": [
+   "The two dots say “to”.",
+   "Red first: 4 to 6.",
+   "Double both numbers."
+  ],
+  "answer": "True. False (red : blue = 4 : 6). True.",
+  "pic": {
+   "fp": "1kp780c",
+   "make": [
+    [
+     "Put out 3 red and 2 blue cubes. Point and say the ratio: the first number, to, the second number.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5,
+      "as": "cube",
+      "cuts": [
+       3
+      ],
+      "top": "3 : 2"
+     }
+    ],
+    [
+     "Put out 4 red and 6 blue cubes. Say red first, then blue.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 10,
+      "as": "cube",
+      "cuts": [
+       4
+      ]
+     }
+    ],
+    [
+     "Put out 4 red and 5 blue cubes. Make a second row the same. Count red and blue.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 9,
+      "as": "cube",
+      "cuts": [
+       4
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 3 : 2. Read from left to right. The two dots are read “to”.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "3",
+        ":",
+        "2"
+       ],
+       [
+        "three",
+        "to",
+        "two"
+       ]
+      ]
+     }
+    ],
+    [
+     "4 red and 6 blue. Red : blue means red first. Is 6 : 4 in that order?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "red",
+        "n": [
+         4,
+         1,
+         "",
+         "r"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4"
+         ]
+        ]
+       },
+       {
+        "lab": "blue",
+        "n": [
+         6,
+         1,
+         "",
+         "b"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "6"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 4 : 5 and 8 : 10. Both numbers are multiplied by 2.",
+     {
+      "k": "tab",
+      "head": [
+       "first",
+       "second"
+      ],
+      "rows": [
+       [
+        "4",
+        "5"
+       ],
+       [
+        "8",
+        "10"
+       ]
+      ],
+      "side": [
+       [
+        0,
+        1,
+        "× 2"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "eq",
+      "rows": [
+       "3 : 2 is read “3 to 2”",
+       "4 red, 6 blue: red : blue = 6 : 4",
+       "4 : 5 is the same as 8 : 10"
+      ],
+      "size": 30
+     }
+    ]
+   ]
+  }
  }
 }

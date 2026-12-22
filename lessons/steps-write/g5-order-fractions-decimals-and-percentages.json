@@ -92,5 +92,1802 @@
    "d = 36."
   ],
   "answer": "d = 36."
+ },
+ "ido-1": {
+  "goal": "We decide: is each amount more or less than 1/2?",
+  "steps": [
+   "1/2 = 50/100. That is 50 hundredths.",
+   "0.45 is 45 hundredths. 45 < 50. It is less.",
+   "51% is 51 hundredths. 51 > 50. It is more.",
+   "So 0.45 is less than 1/2 and 51% is more than 1/2."
+  ],
+  "why": "Change all the amounts to hundredths. Then they are easy to compare.",
+  "say": [
+   "1 half is 50 hundredths.",
+   "45 is less than 50.",
+   "51 is more than 50."
+  ],
+  "answer": "0.45 is less than 1/2. 51% is more than 1/2.",
+  "pic": {
+   "fp": "1hxcabn",
+   "make": [
+    [
+     "Take a hundred square. Shade 1 half: 50 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       50
+      ],
+      "names": [
+       "1 half"
+      ]
+     }
+    ],
+    [
+     "Shade 0.45 on a new square. It is 45 hundredths: 45 squares. Put it beside 1/2.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       45
+      ],
+      "names": [
+       "1 half",
+       "0.45"
+      ]
+     }
+    ],
+    [
+     "Shade 51% on a new square. It is 51 out of 100. Put it beside 1/2.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       51
+      ],
+      "names": [
+       "1 half",
+       "51%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line in hundredths. 1/2 is 50 hundredths: 0.50.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "fmt": "d2",
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "half": 0.5,
+      "pts": []
+     }
+    ],
+    [
+     "0.45 is 45 hundredths. Put a dot at 45 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "fmt": "d2",
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "half": 0.5,
+      "pts": [
+       [
+        0.45,
+        "0.45",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "51% is 51 hundredths. Put a dot at 51 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "fmt": "d2",
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "half": 0.5,
+      "pts": [
+       [
+        0.45,
+        "0.45",
+        "r"
+       ],
+       [
+        0.51,
+        "51%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at each dot. Left of 1/2 is less. Right of 1/2 is more. Circle the word.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "fmt": "d2",
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "half": 0.5,
+      "pts": [
+       [
+        0.45,
+        "0.45",
+        "r"
+       ],
+       [
+        0.51,
+        "51%",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: how 0.45 and 0.5 compare.",
+  "steps": [
+   "0.45 is 45 hundredths.",
+   "0.5 = 0.50. That is 50 hundredths.",
+   "Compare 45 and 50.",
+   "So 45 is less than 50. 0.45 < 0.5."
+  ],
+  "why": "Write both numbers in hundredths before you compare.",
+  "say": [
+   "0.5 is 50 hundredths.",
+   "45 is less than 50."
+  ],
+  "answer": "0.45 < 0.5.",
+  "pic": {
+   "fp": "36wrfc",
+   "see": [
+    [
+     "0.45 is 45 hundredths. Shade 45 squares out of 100.",
+     {
+      "k": "sq100",
+      "n": [
+       45
+      ],
+      "names": [
+       "0.45"
+      ]
+     }
+    ],
+    [
+     "0.5 is 5 tenths. Each tenth is 1 full column. Shade 5 columns.",
+     {
+      "k": "sq100",
+      "n": [
+       45,
+       50
+      ],
+      "names": [
+       "0.45",
+       "0.5"
+      ]
+     }
+    ],
+    [
+     "So compare the shaded squares. Write <, > or =.",
+     [
+      {
+       "k": "sq100",
+       "n": [
+        45,
+        50
+       ],
+       "names": [
+        "0.45",
+        "0.5"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.45 ? 0.5"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: how 3/5 and 35% compare.",
+  "steps": [
+   "Make the denominator 100: 5 × 20 = 100 and 3 × 20 = 60.",
+   "3/5 = 60/100 = 60%.",
+   "Compare 60% and 35%.",
+   "So 60% is more than 35%. 3/5 > 35%."
+  ],
+  "why": "Change both to percents. Then compare.",
+  "say": [
+   "3 fifths is 60 percent.",
+   "60 is more than 35."
+  ],
+  "answer": "3/5 > 35% because 3/5 = 60%.",
+  "pic": {
+   "fp": "1fg9zat",
+   "make": [
+    [
+     "Fold a hundred square into 5 equal parts. Each part has 20 squares. Shade 3 parts for 3/5.",
+     {
+      "k": "sq100",
+      "n": [
+       60
+      ],
+      "names": [
+       "3 fifths"
+      ]
+     }
+    ],
+    [
+     "Shade 35 squares on a new square for 35%. Which has more shaded squares?",
+     {
+      "k": "sq100",
+      "n": [
+       60,
+       35
+      ],
+      "names": [
+       "3 fifths",
+       "35%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for the whole: 100%. Cut it into 5 equal parts: 100 ÷ 5 = 20.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3/5",
+        "top": "100%",
+        "n": [
+         5,
+         20,
+         "20%",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Color 3 parts for 3/5: 3 × 20 = 60. It is 60%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3/5",
+        "top": "100%",
+        "n": [
+         5,
+         20,
+         "20%",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "60%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 35% on a bar of the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3/5",
+        "top": "100%",
+        "n": [
+         5,
+         20,
+         "20%",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "60%"
+         ]
+        ]
+       },
+       {
+        "lab": "35%",
+        "parts": [
+         [
+          35,
+          "35%",
+          "g"
+         ],
+         [
+          65,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So compare the colored lengths. Write <, > or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "3/5",
+         "top": "100%",
+         "n": [
+          5,
+          20,
+          "20%",
+          "o"
+         ],
+         "shade": 3,
+         "under": [
+          [
+           0,
+           2,
+           "60%"
+          ]
+         ]
+        },
+        {
+         "lab": "35%",
+         "parts": [
+          [
+           35,
+           "35%",
+           "g"
+          ],
+          [
+           65,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3/5 ? 35%"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the greatest amount.",
+  "steps": [
+   "0.3 is 30 hundredths. 0.29 is 29 hundredths.",
+   "33% is 33 hundredths.",
+   "7/20 = 35/100. That is 35 hundredths.",
+   "Compare 30, 35, 33 and 29.",
+   "So 35 hundredths is the greatest. Circle b) 7/20."
+  ],
+  "why": "Change every amount to hundredths before you compare.",
+  "say": [
+   "Change all to hundredths.",
+   "35 is the greatest."
+  ],
+  "answer": "b) 7/20 is the greatest. It is 35 hundredths.",
+  "pic": {
+   "fp": "n7so6u",
+   "make": [
+    [
+     "a) 0.3 is 3 tenths. Shade 3 full columns.",
+     {
+      "k": "sq100",
+      "n": [
+       30
+      ],
+      "names": [
+       "0.3"
+      ]
+     }
+    ],
+    [
+     "b) Cut a square into 20 equal parts of 5 squares. Shade 7 parts: 7 × 5 = 35.",
+     {
+      "k": "sq100",
+      "n": [
+       30,
+       35
+      ],
+      "names": [
+       "0.3",
+       "7 twentieths"
+      ]
+     }
+    ],
+    [
+     "c) 33% is 33 squares. d) 0.29 is 29 squares. Which square has the most shaded?",
+     {
+      "k": "sq100",
+      "n": [
+       30,
+       35,
+       33,
+       29
+      ],
+      "names": [
+       "0.3",
+       "7 twentieths",
+       "33%",
+       "0.29"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line in hundredths. 0.3 is 30 hundredths. 0.29 is 29 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.28,
+      "hi": 0.36,
+      "step": 0.01,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.3,
+        "0.3",
+        "r"
+       ],
+       [
+        0.29,
+        "0.29",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "33% is 33 out of 100: 33 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.28,
+      "hi": 0.36,
+      "step": 0.01,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.3,
+        "0.3",
+        "r"
+       ],
+       [
+        0.29,
+        "0.29",
+        "p"
+       ],
+       [
+        0.33,
+        "33%",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "7/20: multiply both numbers by 5. 7/20 = 35/100. Put a dot at 35 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.28,
+      "hi": 0.36,
+      "step": 0.01,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.3,
+        "0.3",
+        "r"
+       ],
+       [
+        0.29,
+        "0.29",
+        "p"
+       ],
+       [
+        0.33,
+        "33%",
+        "o"
+       ],
+       [
+        0.35,
+        "7/20",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So find the dot farthest to the right. Circle that amount.",
+     {
+      "k": "line",
+      "lo": 0.28,
+      "hi": 0.36,
+      "step": 0.01,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.3,
+        "0.3",
+        "r"
+       ],
+       [
+        0.29,
+        "0.29",
+        "p"
+       ],
+       [
+        0.33,
+        "33%",
+        "o"
+       ],
+       [
+        0.35,
+        "7/20",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: how 0.7 and 65% compare.",
+  "steps": [
+   "0.7 is 7 tenths. 7 tenths = 70 hundredths.",
+   "0.7 = 70%.",
+   "Compare 70% and 65%.",
+   "So 70% is more than 65%. 0.7 > 65%."
+  ],
+  "why": "1 tenth is 10%, not 1%.",
+  "say": [
+   "7 tenths is 70 percent.",
+   "70 is more than 65."
+  ],
+  "answer": "0.7 > 65% because 0.7 = 70%.",
+  "pic": {
+   "fp": "1fg7pvb",
+   "make": [
+    [
+     "0.7 is 7 tenths. Shade 7 full columns on a hundred square.",
+     {
+      "k": "sq100",
+      "n": [
+       70
+      ],
+      "names": [
+       "0.7"
+      ]
+     }
+    ],
+    [
+     "65% is 65 out of 100. Shade 65 squares on a new square. Which has more shaded squares?",
+     {
+      "k": "sq100",
+      "n": [
+       70,
+       65
+      ],
+      "names": [
+       "0.7",
+       "65%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 100%. Cut it into 10 equal parts. Each tenth is 10%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "top": "100%",
+        "n": [
+         10,
+         10,
+         "10",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "0.7 is 7 tenths. Color 7 parts: 7 × 10 = 70. It is 70%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "0.7",
+        "top": "100%",
+        "n": [
+         10,
+         10,
+         "10",
+         "o"
+        ],
+        "shade": 7,
+        "under": [
+         [
+          0,
+          6,
+          "70%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 65% on a bar of the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "0.7",
+        "top": "100%",
+        "n": [
+         10,
+         10,
+         "10",
+         "o"
+        ],
+        "shade": 7,
+        "under": [
+         [
+          0,
+          6,
+          "70%"
+         ]
+        ]
+       },
+       {
+        "lab": "65%",
+        "parts": [
+         [
+          65,
+          "65%",
+          "g"
+         ],
+         [
+          35,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So compare the colored lengths. Write <, > or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "0.7",
+         "top": "100%",
+         "n": [
+          10,
+          10,
+          "10",
+          "o"
+         ],
+         "shade": 7,
+         "under": [
+          [
+           0,
+           6,
+           "70%"
+          ]
+         ]
+        },
+        {
+         "lab": "65%",
+         "parts": [
+          [
+           65,
+           "65%",
+           "g"
+          ],
+          [
+           35,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.7 ? 65%"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: how 1/2 and 50% compare.",
+  "steps": [
+   "The whole is 100%.",
+   "1/2 means 1 of 2 equal parts.",
+   "Share 100 into 2 equal parts: 100 ÷ 2 = 50.",
+   "So 1/2 = 50%. Write =."
+  ],
+  "why": "1/2 and 50% are 2 names for the same amount.",
+  "say": [
+   "Half of 100 is 50.",
+   "1 half is 50 percent."
+  ],
+  "answer": "1/2 = 50%.",
+  "pic": {
+   "fp": "1fg8dd9",
+   "make": [
+    [
+     "Take a hundred square. Fold it in half. Shade 1 half.",
+     {
+      "k": "sq100",
+      "n": [
+       50
+      ],
+      "names": [
+       "1 half"
+      ]
+     }
+    ],
+    [
+     "50% is 50 out of 100. Shade 50 squares on a new square.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       50
+      ],
+      "names": [
+       "1 half",
+       "50%"
+      ]
+     }
+    ],
+    [
+     "Put one square on top of the other. Do the shaded parts match?",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       50
+      ],
+      "names": [
+       "1 half",
+       "50%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 100%. Cut it into 2 equal parts. Color 1 part for 1/2.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "top": "100%",
+        "n": [
+         2,
+         50,
+         "",
+         "o"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Share 100% into 2 equal parts: 100 ÷ 2 = 50.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "top": "100%",
+        "n": [
+         2,
+         50,
+         "50%",
+         "o"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 50% on a bar of the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "top": "100%",
+        "n": [
+         2,
+         50,
+         "50%",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "lab": "50%",
+        "parts": [
+         [
+          50,
+          "50%",
+          "g"
+         ],
+         [
+          50,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So compare the colored lengths. Write <, > or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1/2",
+         "top": "100%",
+         "n": [
+          2,
+          50,
+          "50%",
+          "o"
+         ],
+         "shade": 1
+        },
+        {
+         "lab": "50%",
+         "parts": [
+          [
+           50,
+           "50%",
+           "g"
+          ],
+          [
+           50,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/2 ? 50%"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: all the amounts less than 1/2.",
+  "steps": [
+   "1/2 is 50 hundredths.",
+   "0.45 is 45 hundredths. Yes. 51% is 51 hundredths. No.",
+   "2/5 = 40/100. Yes.",
+   "0.6 is 60 hundredths. No. 9% is 9 hundredths. Yes.",
+   "So circle 0.45, 2/5 and 9%."
+  ],
+  "why": "Change each amount to hundredths. Then compare it with 50.",
+  "say": [
+   "1 half is 50 hundredths.",
+   "Less than 50? Circle it."
+  ],
+  "answer": "0.45, 2/5 and 9% are less than 1/2.",
+  "pic": {
+   "fp": "cjz46s",
+   "make": [
+    [
+     "Shade 1/2 of a hundred square: 50 squares. This is your checker.",
+     {
+      "k": "sq100",
+      "n": [
+       50
+      ],
+      "names": [
+       "1 half"
+      ]
+     }
+    ],
+    [
+     "Shade 0.45 and 51% on new squares. Hold each one beside 1/2.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       45,
+       51
+      ],
+      "names": [
+       "1 half",
+       "0.45",
+       "51%"
+      ]
+     }
+    ],
+    [
+     "Shade 2/5: 5 equal parts of 20 squares, 2 parts shaded. Hold it beside 1/2.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       40
+      ],
+      "names": [
+       "1 half",
+       "2 fifths"
+      ]
+     }
+    ],
+    [
+     "Shade 0.6: 6 full columns. Shade 9%: 9 squares. Hold each one beside 1/2.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       60,
+       9
+      ],
+      "names": [
+       "1 half",
+       "0.6",
+       "9%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 0 to 1. Mark 1/2 with a dashed line. 1/2 is 50 hundredths.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "half": 0.5,
+      "lab": [
+       0,
+       0.1,
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1
+      ],
+      "pts": []
+     }
+    ],
+    [
+     "0.6 is 6 tenths. 9% is only 9 hundredths. Put 2 dots.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "half": 0.5,
+      "lab": [
+       0,
+       0.1,
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1
+      ],
+      "pts": [
+       [
+        0.6,
+        "0.6",
+        "g"
+       ],
+       [
+        0.09,
+        "9%",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "2/5 = 4/10. Put a dot at 4 tenths.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "half": 0.5,
+      "lab": [
+       0,
+       0.1,
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1
+      ],
+      "pts": [
+       [
+        0.6,
+        "0.6",
+        "g"
+       ],
+       [
+        0.09,
+        "9%",
+        "r"
+       ],
+       [
+        0.4,
+        "2/5",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely from 0.40 to 0.60. 0.45 is 45 hundredths. 51% is 51 hundredths.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "fmt": "d2",
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "half": 0.5,
+      "pts": [
+       [
+        0.45,
+        "0.45",
+        "r"
+       ],
+       [
+        0.51,
+        "51%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every amount that is left of the 1/2 line.",
+     {
+      "k": "cards",
+      "items": [
+       "0.45",
+       "51%",
+       "2/5",
+       "0.6",
+       "9%"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "0.4 = 40%. 40% is greater than 14%. True.",
+   "3/10 is 3 tenths. 0.3 is 3 tenths. True.",
+   "0.09 = 9%. 9% is less than 10%. False.",
+   "So the answers are True, True, False."
+  ],
+  "why": "Write both amounts the same way before you compare.",
+  "say": [
+   "0.4 is 40 percent.",
+   "3 tenths is 0.3.",
+   "0.09 is 9 percent."
+  ],
+  "answer": "True. True. False: 0.09 = 9%, and that is less than 10%.",
+  "pic": {
+   "fp": "7ovc8r",
+   "make": [
+    [
+     "Shade 0.4: 4 full columns. Shade 14%: 14 squares. Which is more?",
+     {
+      "k": "sq100",
+      "n": [
+       40,
+       14
+      ],
+      "names": [
+       "0.4",
+       "14%"
+      ]
+     }
+    ],
+    [
+     "Fold a paper strip into 10 equal parts. Each part is 0.1. Shade 3/10. Is it 0.3?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        10,
+        "3/10"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade 0.09: 9 squares. Shade 10%: 10 squares. Which is more?",
+     {
+      "k": "sq100",
+      "n": [
+       9,
+       10
+      ],
+      "names": [
+       "0.09",
+       "10%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "14% is 14 hundredths: 0.14. Compare 0.4 and 0.14. Look at the tenths first.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.4",
+        "0.40"
+       ],
+       [
+        "14%",
+        "0.14"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "3/10 is 3 tenths. Look at 0.3. How many tenths does it have?",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         10,
+         "3/10"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        [
+         "0.3",
+         "0.3"
+        ]
+       ],
+       "hl": [
+        "t"
+       ]
+      }
+     ]
+    ],
+    [
+     "10% is 10 hundredths: 0.10. Compare 0.09 and 0.10. Look at the tenths first.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.09",
+        "0.09"
+       ],
+       [
+        "10%",
+        "0.10"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "So check each sentence. Circle True or False.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.4 > 14%",
+       "3/10 = 0.3",
+       "0.09 > 10%"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Aisha right?",
+  "steps": [
+   "Percent means out of 100. Make 40/50 out of 100.",
+   "50 × 2 = 100. Multiply the top by 2 too: 40 × 2.",
+   "Then compare it with 78%.",
+   "So 40/50 = 80/100 = 80%. 80% is more than 78%. Circle No."
+  ],
+  "why": "78 is out of 100, but 40 is out of 50. The parts are not the same size.",
+  "say": [
+   "Make both out of 100.",
+   "40 fiftieths is 80 percent.",
+   "80 is more than 78."
+  ],
+  "answer": "No. 40/50 = 80%, and 80% is more than 78%.",
+  "pic": {
+   "fp": "18p2ttu",
+   "make": [
+    [
+     "Take 50 cubes. Make 40 of them red. This is 40/50.",
+     {
+      "k": "arr",
+      "c": 10,
+      "as": "cube",
+      "c1": "r",
+      "r": 5,
+      "on": 40
+     }
+    ],
+    [
+     "Percent is out of 100. Add the same 50 cubes again. Now there are 100 cubes.",
+     [
+      {
+       "k": "arr",
+       "c": 10,
+       "as": "cube",
+       "c1": "r",
+       "r": 5,
+       "on": 40
+      },
+      {
+       "k": "arr",
+       "c": 10,
+       "as": "cube",
+       "c1": "r",
+       "r": 5,
+       "on": 40
+      }
+     ]
+    ],
+    [
+     "Count the red cubes out of 100: 40 and 40. Compare them with 78 out of 100.",
+     {
+      "k": "sq100",
+      "n": [
+       80,
+       78
+      ],
+      "names": [
+       "?",
+       "78%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Aisha looks only at 78 and 40. Draw both on wholes of the same length.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        78,
+        100,
+        "78%"
+       ],
+       [
+        40,
+        50,
+        "40/50",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "The parts are not the same size. 1/50 is as long as 2 hundredths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/50",
+        "parts": [
+         [
+          2,
+          "1/50",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "2/100",
+        "parts": [
+         [
+          1,
+          "1/100",
+          "o"
+         ],
+         [
+          1,
+          "1/100",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every fiftieth into 2. Now both bars have 100 parts. Multiply: 40 × 2.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        78,
+        100,
+        "78%"
+       ],
+       [
+        80,
+        100,
+        "?",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write 40/50 as a percent. Compare it with 78%. Circle Yes or No and explain.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         78,
+         100,
+         "78%"
+        ],
+        [
+         80,
+         100,
+         "?",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "40/50 = ?/100"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: who eats the most, and what percent is left.",
+  "steps": [
+   "1/4 = 25%. 0.3 = 30%. Cal eats 20%.",
+   "Look for the greatest percent.",
+   "Add the parts: 25 + 30 + 20 = 75.",
+   "The whole cake is 100%. Take away the 75% they eat.",
+   "So Bea eats the most, 30%. 100 − 75 = 25. 25% is left."
+  ],
+  "why": "The whole cake is 100%. Change every part to a percent first.",
+  "say": [
+   "Change each part to percent.",
+   "30 percent is the most.",
+   "The whole cake is 100 percent."
+  ],
+  "answer": "Bea eats the most. 25% is left.",
+  "pic": {
+   "fp": "1mb9y65",
+   "make": [
+    [
+     "The cake is 1 whole: 100 squares. Ali eats 1/4. Cut the square into 4 equal parts and shade 25.",
+     {
+      "k": "sq100",
+      "n": [
+       25
+      ],
+      "names": [
+       "Ali"
+      ]
+     }
+    ],
+    [
+     "Bea eats 0.3: shade 30 squares. Cal eats 20%: shade 20 squares. Who has the most?",
+     {
+      "k": "sq100",
+      "n": [
+       25,
+       30,
+       20
+      ],
+      "names": [
+       "Ali",
+       "Bea",
+       "Cal"
+      ]
+     }
+    ],
+    [
+     "Cut out the 3 parts. Lay them on 1 paper cake. Look at the part that is not covered.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          25,
+          "Ali",
+          "o"
+         ],
+         [
+          30,
+          "Bea",
+          "g"
+         ],
+         [
+          20,
+          "Cal",
+          "p"
+         ],
+         [
+          25,
+          "?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1/4, 0.3 and 20%.",
+     {
+      "k": "story",
+      "nums": [
+       "1/4",
+       "0.3",
+       "20%"
+      ],
+      "q": "Who eats the most? What percent is left?"
+     }
+    ],
+    [
+     "Change each part to a percent. 1/4 = 25%. 0.3 = 30%. Cal eats 20%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          25,
+          "25%",
+          "o"
+         ],
+         [
+          75,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "Bea",
+        "parts": [
+         [
+          30,
+          "30%",
+          "g"
+         ],
+         [
+          70,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "Cal",
+        "parts": [
+         [
+          20,
+          "20%",
+          "p"
+         ],
+         [
+          80,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 parts on one bar for the whole cake: 100%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100%",
+        "parts": [
+         [
+          25,
+          "25%",
+          "o"
+         ],
+         [
+          30,
+          "30%",
+          "g"
+         ],
+         [
+          20,
+          "20%",
+          "p"
+         ],
+         [
+          25,
+          "?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts they eat: 25 + 30 + 20 = 75.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100%",
+        "parts": [
+         [
+          25,
+          "25%",
+          "o"
+         ],
+         [
+          30,
+          "30%",
+          "g"
+         ],
+         [
+          20,
+          "20%",
+          "p"
+         ],
+         [
+          25,
+          "?",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "75%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the name with the longest part. Then take 75% from 100% and write the percent left.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Ali",
+         "parts": [
+          [
+           25,
+           "25%",
+           "o"
+          ],
+          [
+           75,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "Bea",
+         "parts": [
+          [
+           30,
+           "30%",
+           "g"
+          ],
+          [
+           70,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "Cal",
+         "parts": [
+          [
+           20,
+           "20%",
+           "p"
+          ],
+          [
+           80,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "100%",
+         "parts": [
+          [
+           25,
+           "25%",
+           "o"
+          ],
+          [
+           30,
+           "30%",
+           "g"
+          ],
+          [
+           20,
+           "20%",
+           "p"
+          ],
+          [
+           25,
+           "",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "75%"
+          ],
+          [
+           3,
+           3,
+           "?"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }
