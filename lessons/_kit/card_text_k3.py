@@ -25,7 +25,11 @@ CARD = re.compile(r'<details class="gsupport">.*?</details>', re.S)
 PART = {'concrete': 'Concrete (hands-on)', 'visual': 'Visual'}
 WORDS = [(re.compile(r'\blots of\b'), 'groups of'), (re.compile(r'\bLots of\b'), 'Groups of'),
          (re.compile(r'\bhop(s?)\b'), r'jump\1'), (re.compile(r'\bHop(s?)\b'), r'Jump\1'),
-         (re.compile(r'\bhopp(ed|ing)\b'), r'jump\1'), (re.compile(r'\bHopp(ed|ing)\b'), r'Jump\1')]
+         (re.compile(r'\bhopp(ed|ing)\b'), r'jump\1'), (re.compile(r'\bHopp(ed|ing)\b'), r'Jump\1'),
+         # trading 10 for 1 is an "exchange" on this site; swapping two parts, cards or coins stays "swap"
+         (re.compile(r'\bswap(?= (?!in\b)[^.]* for )'), 'exchange'), (re.compile(r'\bSwap(?= (?!in\b)[^.]* for )'), 'Exchange'),
+         (re.compile(r'\bCount (your|the) swaps\b'), r'Count \1 exchanges'), (re.compile(r'\ba swap in the rods\b'), 'an exchange in the rods'),
+         (re.compile(r'\bYou swap(?= [^.]*exchange)'), 'You exchange')]
 
 
 def field(t, name):
@@ -81,7 +85,7 @@ def tool_div(name, tool):
 
 
 def words(card):
-    """lots of -> groups of, hop -> jump in the card's text (not inside tags or attributes)"""
+    """lots of -> groups of, hop -> jump, swap ... for -> exchange ... for in the card's text (not inside tags or attributes)"""
     out = re.split(r'(<[^>]*>)', card)
     for k, seg in enumerate(out):
         if seg.startswith('<'): continue
