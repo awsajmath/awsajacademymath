@@ -192,11 +192,12 @@ def items(o, form, n, w, new):
     return one or [o for o in L if '-part1-' in str(o['id']) and (len(L) == 1 and not set(new) & set('<>=') or fits(o))]
 
 
-def main(write=True):
+def main(write=True, only=()):
+    """only: lesson slugs to look at (render_site.py passes the lesson it just rendered); empty = every lesson."""
     table, used, changed, n = rows(), set(), [], 0
     for f in sorted(glob.glob(os.path.join(LESSONS, '*', '*.html'))):
         part = os.path.basename(f)[:-5]; slug = os.path.basename(os.path.dirname(f))
-        if part not in ('index', 'sheet', 'extra'): continue
+        if part not in ('index', 'sheet', 'extra') or only and slug not in only: continue
         if not any(slug.startswith(r[0]) for r in table): continue
         h = open(f, encoding='utf-8').read(); g, done = fix_page(h, slug, part, table)
         if not done: continue
