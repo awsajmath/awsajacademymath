@@ -102,53 +102,48 @@
   "goal": "We find: the number that went in.",
   "steps": [
    "The output is 495. Start at the output.",
-   "The machine did + 50.",
-   "The opposite of + 50 is − 50. 495 − 50 = 445.",
-   "Check: 445 + 50 = 495.",
-   "So 445 went in."
+   "The machine did + 50. The opposite is − 50.",
+   "Work out 495 − 50.",
+   "So 495 − 50 = 445. The input is 445. Check: 445 + 50 = 495."
   ],
-  "why": "Subtract undoes add, so − 50 takes us back to the input.",
+  "why": "− 50 undoes + 50. It takes us back to the input.",
   "say": [
-   "To go back,",
-   "I subtract 50.",
-   "495 − 50 = 445."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 445."
   ],
-  "answer": "445 went in. 495 − 50 = 445.",
+  "answer": "The input is 445. 495 − 50 = 445.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-2": {
   "goal": "We find: what comes out when 231 goes in.",
   "steps": [
-   "The input is 231.",
-   "The machine does + 50. 50 is 5 tens.",
-   "3 tens + 5 tens = 8 tens.",
-   "231 + 50 = 281.",
-   "So 281 comes out."
+   "The input is 231. It goes into the machine.",
+   "The machine does + 50.",
+   "50 is 5 tens. Add 5 tens to the 3 tens in 231.",
+   "So 231 + 50 = 281. 281 comes out."
   ],
-  "why": "The machine adds 50 to every input, so only the tens change.",
+  "why": "The machine does + 50 to every input.",
   "say": [
-   "50 is 5 tens.",
-   "3 tens + 5 tens",
-   "= 8 tens.",
-   "231 + 50 = 281."
+   "The input is 231.",
+   "The machine does + 50.",
+   "281 comes out."
   ],
   "answer": "281 comes out. 231 + 50 = 281."
  },
  "wedo-1": {
   "goal": "We find: what comes out when 317 goes in.",
   "steps": [
-   "The input is 317.",
-   "The machine does + 50. 50 is 5 tens.",
-   "1 ten + 5 tens = 6 tens.",
-   "317 + 50 = 367.",
-   "So 367 comes out."
+   "The input is 317. It goes into the machine.",
+   "The machine does + 50.",
+   "50 is 5 tens. Add 5 tens to the 1 ten in 317.",
+   "So 317 + 50 = 367. 367 comes out."
   ],
-  "why": "The machine adds 50 to every input, so only the tens change.",
+  "why": "The machine does + 50 to every input.",
   "say": [
-   "50 is 5 tens.",
-   "1 ten + 5 tens",
-   "= 6 tens.",
-   "317 + 50 = 367."
+   "The input is 317.",
+   "The machine does + 50.",
+   "367 comes out."
   ],
   "answer": "367 comes out. 317 + 50 = 367."
  },
@@ -156,34 +151,32 @@
   "goal": "We find: the number that went in.",
   "steps": [
    "The output is 895. Start at the output.",
-   "The machine did + 50.",
-   "The opposite of + 50 is − 50. 895 − 50 = 845.",
-   "Check: 845 + 50 = 895.",
-   "So 845 went in."
+   "The machine did + 50. The opposite is − 50.",
+   "Work out 895 − 50.",
+   "So 895 − 50 = 845. The input is 845. Check: 845 + 50 = 895."
   ],
-  "why": "Subtract undoes add, so − 50 takes us back to the input.",
+  "why": "− 50 undoes + 50. It takes us back to the input.",
   "say": [
-   "To go back,",
-   "I subtract 50.",
-   "895 − 50 = 845."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 845."
   ],
-  "answer": "845 went in. 895 − 50 = 845."
+  "answer": "The input is 845. 895 − 50 = 845."
  },
  "youdo-7": {
   "goal": "We find: the number after each step and the output.",
   "steps": [
-   "The input is 476.",
-   "First box: 476 + 200 = 676.",
-   "Next box: 676 + 20 = 696.",
-   "Last box: 696 + 2 = 698.",
-   "So the numbers are 676, 696 and 698. 698 comes out."
+   "The input is 476. It goes into the machine.",
+   "First box: + 200. Work out 476 + 200. Only the hundreds change.",
+   "Next box: + 20. Do + 20 to the answer from the first box.",
+   "Last box: + 2. Do + 2 to the answer from the box before.",
+   "So 476 + 200 = 676. 676 + 20 = 696. 696 + 2 = 698. 698 comes out."
   ],
   "why": "Each box uses the number from the box before, in order.",
   "say": [
    "Each box changes one digit.",
-   "476 + 200 = 676.",
-   "676 + 20 = 696.",
-   "696 + 2 = 698."
+   "Use the answer from the box before.",
+   "698 comes out."
   ],
   "answer": "676, then 696, then 698. 698 comes out."
  }

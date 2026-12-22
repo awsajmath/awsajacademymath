@@ -42,7 +42,7 @@
     at = clean(at).replace(/^Answer\s*:?\s*/i, '');
     let text = clean(P.text);
     // the slide's furniture before the problem ("We DoMMake it ›SSee it ›WWrite it ›KKnow it Hours in a day ★ ...")
-    text = text.replace(/^(?:Extra ?Practice|I ?Do|We ?Do|You ?Do|Exit ?Ticket|Warm-?up)?\s*(?:MMake it ›\s*SSee it ›\s*WWrite it ›\s*KKnow it)?/i, '');
+    text = clean(text.replace(/^(?:Extra ?Practice|I ?Do|We ?Do|You ?Do|Exit ?Ticket|Warm-?up)?\s*(?:MMake it ›\s*SSee it ›\s*WWrite it ›\s*KKnow it)?/i, ''));
     const title = clean(P.title != null ? P.title : (window.LESSON || {}).title); if (title && text.startsWith(title)) text = clean(text.slice(title.length));
     text = clean(text.replace(/^[★☆\s]+/, ''));
     const answer = at || n.np || n.how[n.how.length - 1] || '', low = lower(text);
@@ -60,6 +60,13 @@
   }
 
   const RM = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  // the last step's card is taller: a tool laid out for its room is drawn once more a frame later, which would leave the
+  // step's end picture standing still. The step then starts its motion again on the new picture
+  function keep(c, go) {
+    const A = { t: Date.now(), go, h: go() }; c._smA = A;
+    if (!c._smDraw && c.draw) { const d = c._smDraw = c.draw; c.draw = () => { const B = c._smA; d(); if (B && B.h && c._smA === B && c.mode === 'show' && c.hop === B.h && Date.now() - B.t < 450) { try { B.h.stop(); } catch (e) { /* its picture is gone */ } c.hop = B.h = B.go(); } }; }
+    return A.h;
+  }
   function demo(ctx, plan) {
     if (!plan || !Array.isArray(plan.steps)) return null;
     const L = plan.steps.filter(Boolean);
@@ -72,10 +79,10 @@
       kind: plan.kind, hint: plan.hint, eq: done => { const h = plan.eq ? plan.eq(done) : ''; return h ? wrap(h) : ''; },
       steps: L.map(x => ({ say: x.say, run: S => { shot(); if (x.run) x.run(S); }, anim: c => {
         const M = window.AwsajMotion, box = c.v.box, svg = c.svg && c.svg(); if (!M || !svg) return null;
-        try {
+        return keep(c, () => { const svg = c.svg(); if (!svg) return null; try {
           if (x.mo) { const q = M.seq(svg), r = x.mo(q, svg, c); return (r && r.play ? r : q).play(); }
           return M.play(box, was, { text: strip(x.say) });
-        } catch (e) { console.warn('steps motion', e); return null; }
+        } catch (e) { console.warn('steps motion', e); return null; } });
       } })),
     };
   }

@@ -250,13 +250,13 @@
   "goal": "We find: 4 and 3 more, how many.",
   "steps": [
    "Start at 4.",
-   "Count on 3: 5, 6, 7.",
-   "So 4 and 3 more is 7. 4 + 3 = 7."
+   "Count on 3. Say each number.",
+   "So 5, 6, 7. 4 and 3 more is 7. 4 + 3 = 7."
   ],
-  "why": "Each jump is 1 more, so 3 jumps from 4 lands on 7.",
+  "why": "Each jump is 1 more. We start at 4 and count on 3.",
   "say": [
    "Start at 4.",
-   "Count on 3: 5, 6, 7.",
+   "Count on 3.",
    "4 + 3 = 7."
   ],
   "answer": "4 + 3 = 7."

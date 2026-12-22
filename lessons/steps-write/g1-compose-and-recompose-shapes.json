@@ -67,31 +67,31 @@
   "goal": "We find: the shape the 2 half circles make.",
   "steps": [
    "Look at the 2 half circles. Each has 1 straight side.",
-   "Join the 2 straight sides. No gaps.",
-   "2 halves make 1 whole circle.",
-   "So circle the circle."
+   "Put the 2 straight sides together. Leave no gap.",
+   "Trace the outside: it is all round. There are no straight sides.",
+   "So 2 halves make 1 whole circle. Circle circle."
   ],
-  "why": "The 2 straight sides are the same length, so the 2 half circles join with no gap to make a circle.",
+  "why": "The 2 straight sides are the same length. The 2 half circles join with no gap.",
   "say": [
    "Join the straight sides.",
-   "2 halves make 1 whole.",
-   "It is a circle."
+   "The outside is all round.",
+   "2 halves make 1 whole."
   ],
   "answer": "The 2 half circles make a circle."
  },
  "youdo-3": {
   "goal": "We find: the shape the 2 quarter circles make.",
   "steps": [
-   "Join the 2 quarter circles on a straight side.",
-   "Trace round the outside: 1 straight side and 1 curve.",
-   "2 fourths (quarters) of a circle make 1 half.",
-   "So circle the half circle."
+   "Put the 2 quarter circles together. Match 2 straight sides.",
+   "Leave no gap between them.",
+   "Trace around the outside: 1 straight side and 1 curve.",
+   "So the 2 quarter circles make a half circle. Circle half circle."
   ],
-  "why": "The new shape has 1 straight side and 1 curve, so it is a half circle.",
+  "why": "The new shape has 1 straight side and 1 curve, like half of a circle.",
   "say": [
    "Join the straight sides.",
-   "2 quarters make 1 half.",
-   "It is a half circle."
+   "1 straight side, 1 curve.",
+   "2 quarters make 1 half."
   ],
   "answer": "The 2 quarter circles make a half circle."
  },
@@ -131,7 +131,7 @@
  "exit-0": {
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
-   "Put the 2 triangles side by side. Match the 2 long sides.",
+   "Put the 2 triangles together. Match the 2 long sides.",
    "Leave no gap between them.",
    "Trace the outside: 4 sides, all the same length, 4 corners.",
    "So they make a square. Circle square."
@@ -139,7 +139,7 @@
   "why": "Joined on the long sides, the 2 triangles make 4 equal sides and 4 corners.",
   "say": [
    "I join the long sides.",
-   "4 equal sides.",
+   "4 equal sides, 4 corners.",
    "I made a square."
   ],
   "answer": "square",
@@ -148,30 +148,30 @@
  "wedo-0": {
   "goal": "We find: the shape the 2 trapezoids make.",
   "steps": [
-   "Put the 2 trapezoids side by side. Match the 2 long sides.",
+   "Put the 2 trapezoids together. Match the 2 long sides.",
+   "Leave no gap between them.",
    "Trace the outside and count the sides: 6.",
-   "A shape with 6 sides is a hexagon.",
-   "So they make a hexagon. Circle hexagon."
+   "So a shape with 6 sides is a hexagon. Circle hexagon."
   ],
-  "why": "The 2 trapezoids are the 2 halves of a hexagon, so the new shape has 6 sides.",
+  "why": "The 2 trapezoids are the 2 halves of a 6-sided shape.",
   "say": [
    "I join the long sides.",
    "I count the sides: 6.",
-   "I made a hexagon."
+   "6 sides make a hexagon."
   ],
   "answer": "hexagon"
  },
  "youdo-0": {
   "goal": "We find: the shape the 2 squares make.",
   "steps": [
-   "Put the 2 squares side by side. Match 2 sides.",
+   "Put the 2 squares together. Match 2 sides that are the same length.",
    "Leave no gap between them.",
    "Trace the outside: 2 long sides, 2 short sides.",
    "So they make a rectangle. Circle rectangle."
   ],
-  "why": "2 squares side by side make 2 long sides and 2 short sides, and that is a rectangle.",
+  "why": "2 squares joined make 2 long sides and 2 short sides.",
   "say": [
-   "I joined 2 squares.",
+   "I join 2 squares.",
    "2 long sides, 2 short.",
    "I made a rectangle."
   ],
@@ -180,16 +180,16 @@
  "youdo-1": {
   "goal": "We find: how many triangles are in the square.",
   "steps": [
-   "Look at the 2 dashed lines inside the square.",
+   "Look at the dashed lines inside the square.",
    "Color one small triangle. Say 1.",
-   "Color each next triangle once: 2, 3, 4.",
-   "So there are 4 triangles. Write 4."
+   "Color each triangle once. Count as you go.",
+   "So 1, 2, 3, 4. There are 4 triangles. Write 4."
   ],
-  "why": "The 2 dashed lines cut the square into small triangles, and we count each one once.",
+  "why": "The 2 dashed lines cut the square into small triangles. We count each one once.",
   "say": [
    "The dashed lines show the pieces.",
    "I touch each piece once.",
-   "The square has 4 triangles."
+   "I count as I go."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

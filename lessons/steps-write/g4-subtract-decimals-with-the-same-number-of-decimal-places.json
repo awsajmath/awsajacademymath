@@ -134,15 +134,15 @@
   "goal": "We find: 7.43 − 2.18.",
   "steps": [
    "Write 7.43 over 2.18. Line up the decimal points.",
-   "Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths.",
-   "Now tenths 3, hundredths 13. 13 − 8 = 5.",
-   "Tenths: 3 − 1 = 2. Ones: 7 − 2 = 5.",
+   "Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths: 13 − 8 = 5.",
+   "Tenths: 3 − 1 = 2.",
+   "Ones: 7 − 2 = 5.",
    "So 7.43 − 2.18 = 5.25."
   ],
-  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "3 − 8: not enough.",
-   "I exchange 1 tenth.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "7.43 − 2.18 = 5.25."
   ],
   "answer": "7.43 − 2.18 = 5.25.",
@@ -154,13 +154,12 @@
    "Write 4.68 over 2.45. Line up the decimal points.",
    "Hundredths: 8 − 5 = 3.",
    "Tenths: 6 − 4 = 2.",
-   "Ones: 4 − 2 = 2. Each column has enough: no exchange.",
+   "Ones: 4 − 2 = 2.",
    "So 4.68 − 2.45 = 2.23."
   ],
-  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
-   "Each column has enough.",
    "4.68 − 2.45 = 2.23."
   ],
   "answer": "4.68 − 2.45 = 2.23 (no exchange).",
@@ -170,15 +169,15 @@
   "goal": "We find: 3.42 − 1.27.",
   "steps": [
    "Write 3.42 over 1.27. Line up the decimal points.",
-   "Hundredths: 2 is less than 7. Exchange 1 tenth for 10 hundredths.",
-   "Now tenths 3, hundredths 12. 12 − 7 = 5.",
-   "Tenths: 3 − 2 = 1. Ones: 3 − 1 = 2.",
+   "Hundredths: 2 is less than 7. Exchange 1 tenth for 10 hundredths: 12 − 7 = 5.",
+   "Tenths: 3 − 2 = 1.",
+   "Ones: 3 − 1 = 2.",
    "So 3.42 − 1.27 = 2.15."
   ],
-  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "2 − 7: not enough.",
-   "I exchange 1 tenth.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "3.42 − 1.27 = 2.15."
   ],
   "answer": "3.42 − 1.27 = 2.15.",
@@ -188,14 +187,12 @@
   "goal": "We find: 6.4 − 3.1.",
   "steps": [
    "Write 6.4 over 3.1. Line up the decimal points.",
-   "Tenths: 4 − 1 = 3.",
-   "Ones: 6 − 3 = 3.",
+   "Take away in each column, from the tenths.",
    "So 6.4 − 3.1 = 3.3."
   ],
-  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
-   "4 − 1 = 3 tenths.",
    "6.4 − 3.1 = 3.3."
   ],
   "answer": "6.4 − 3.1 = 3.3."
@@ -204,15 +201,14 @@
   "goal": "We find: 7.5 − 2.8.",
   "steps": [
    "Write 7.5 over 2.8. Line up the decimal points.",
-   "Tenths: 5 is less than 8. Exchange 1 one for 10 tenths.",
-   "Now ones 6, tenths 15. 15 − 8 = 7.",
+   "Tenths: 5 is less than 8. Exchange 1 one for 10 tenths: 15 − 8 = 7.",
    "Ones: 6 − 2 = 4.",
    "So 7.5 − 2.8 = 4.7."
   ],
-  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "5 − 8: not enough.",
-   "I exchange 1 one.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "7.5 − 2.8 = 4.7."
   ],
   "answer": "7.5 − 2.8 = 4.7.",
@@ -227,10 +223,9 @@
    "Ones: 5 − 3 = 2.",
    "So 5.86 − 3.42 = 2.44."
   ],
-  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
-   "Each column has enough.",
    "5.86 − 3.42 = 2.44."
   ],
   "answer": "5.86 − 3.42 = 2.44.",
@@ -244,10 +239,9 @@
    "Ones: 9 − 4 = 5.",
    "So 9.7 − 4.3 = 5.4."
   ],
-  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
-   "Tenths, then ones.",
-   "7 − 3 = 4 tenths.",
+   "Points under points.",
    "9.7 − 4.3 = 5.4."
   ],
   "answer": "9.7 − 4.3 = 5.4.",
@@ -257,13 +251,14 @@
   "goal": "We find: 0.8 − 0.5.",
   "steps": [
    "0.8 is 8 tenths. 0.5 is 5 tenths.",
-   "Think of whole numbers: 8 − 5 = 3.",
-   "So 8 tenths − 5 tenths = 3 tenths: 0.8 − 0.5 = 0.3."
+   "Shade 8 tenths in red. Cross out 5 of them.",
+   "8 tenths − 5 tenths = 3 tenths.",
+   "So 0.8 − 0.5 = 0.3."
   ],
-  "why": "Tenths take away from tenths just like whole numbers.",
+  "why": "The numbers are tenths. 8 tenths − 5 tenths works like 8 − 5.",
   "say": [
-   "8 tenths − 5 tenths.",
-   "That is 3 tenths.",
+   "0.8 is 8 tenths.",
+   "8 − 5 = 3.",
    "0.8 − 0.5 = 0.3."
   ],
   "answer": "0.8 − 0.5 = 0.3."
@@ -272,15 +267,15 @@
   "goal": "We find: 6.32 − 2.75.",
   "steps": [
    "Write 6.32 over 2.75. Line up the decimal points.",
-   "Hundredths: 2 is less than 5. Exchange 1 tenth: 12 − 5 = 7.",
-   "Tenths: now 2, less than 7. Exchange 1 one: 12 − 7 = 5.",
-   "Ones: now 5. 5 − 2 = 3.",
+   "Hundredths: 2 is less than 5. Exchange 1 tenth for 10 hundredths: 12 − 5 = 7.",
+   "Tenths: 2 is less than 7. Exchange 1 one for 10 tenths: 12 − 7 = 5.",
+   "Ones: 5 − 2 = 3.",
    "So 6.32 − 2.75 = 3.57."
   ],
-  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "Not enough? I exchange.",
-   "There are 2 exchanges.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "6.32 − 2.75 = 3.57."
   ],
   "answer": "6.32 − 2.75 = 3.57.",
@@ -290,19 +285,35 @@
   "goal": "We find: 12.04 − 3.65.",
   "steps": [
    "Write 12.04 over 3.65. Line up the decimal points.",
-   "Hundredths: 4 is less than 5, and there are 0 tenths.",
-   "Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths.",
-   "Hundredths: 14 − 5 = 9. Tenths: 9 − 6 = 3.",
-   "Ones: 1 is less than 3. Exchange 1 ten: 11 − 3 = 8.",
+   "Hundredths: 4 is less than 5, and there are no tenths. Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths: 14 − 5 = 9.",
+   "Tenths: 9 − 6 = 3.",
+   "Ones: 1 is less than 3. Exchange 1 ten for 10 ones: 11 − 3 = 8.",
+   "Tens: nothing is left.",
    "So 12.04 − 3.65 = 8.39."
   ],
-  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "0 tenths: exchange 1 one.",
-   "Then exchange 1 tenth.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "12.04 − 3.65 = 8.39."
   ],
   "answer": "12.04 − 3.65 = 8.39.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: 6.3 − 2.5.",
+  "steps": [
+   "Write 6.3 over 2.5. Line up the decimal points.",
+   "Tenths: 3 is less than 5. Exchange 1 one for 10 tenths: 13 − 5 = 8.",
+   "Ones: 5 − 2 = 3.",
+   "So 6.3 − 2.5 = 3.8. Circle a)."
+  ],
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "say": [
+   "Points under points.",
+   "Not enough here: I exchange.",
+   "6.3 − 2.5 = 3.8."
+  ],
+  "answer": "a) 3.8"
  }
 }

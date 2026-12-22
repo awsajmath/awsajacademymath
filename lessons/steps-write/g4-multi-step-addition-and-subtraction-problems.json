@@ -45,17 +45,17 @@
   "answer": "45 − 30 = 15. Dana has 15 more."
  },
  "warm-2": {
-  "goal": "We find: the next number after 75.",
+  "goal": "We find: the next number after 25, 50, 75.",
   "steps": [
-   "25 to 50 is + 25. The numbers go up.",
-   "Check: 50 to 75 is + 25. Same jump.",
-   "Next: 75 + 25 = 100.",
-   "So the next number is 100."
+   "Look at 25 and 50. Find the jump from 25 to 50.",
+   "Make the same jump from 75.",
+   "So 75 + 25 = 100."
   ],
-  "why": "The pattern makes the same jump of 25 every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "Each jump is + 25.",
-   "75 + 25 = 100."
+   "Find the jump.",
+   "Make the same jump.",
+   "The next term is 100."
   ],
   "answer": "The next number is 100."
  },

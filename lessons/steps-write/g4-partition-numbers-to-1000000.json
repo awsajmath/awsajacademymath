@@ -65,7 +65,7 @@
    "4 hundred thousands is 400,000. 3 ten thousands is 30,000.",
    "8 thousands is 8,000. 3 hundreds is 300.",
    "9 tens is 90.",
-   "A 0 digit gets no part: ones.",
+   "The ones digit is 0: it gets no part.",
    "So 438,390 = 400,000 + 30,000 + 8,000 + 300 + 90."
   ],
   "why": "Each digit is worth its place, so the parts add up to 438,390.",
@@ -78,7 +78,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 70,000 + 500 + 9 = ?",
+  "goal": "We find: the number for 70,000 + 500 + 9.",
   "steps": [
    "70,000 is 7 ten thousands. 500 is 5 hundreds. 9 is 9 ones.",
    "No thousands and tens: write 0 there.",
@@ -99,7 +99,7 @@
    "Write 21,067 in a place value chart.",
    "2 ten thousands is 20,000. 1 thousand is 1,000.",
    "6 tens is 60. 7 ones is 7.",
-   "A 0 digit gets no part: hundreds.",
+   "The hundreds digit is 0: it gets no part.",
    "So 21,067 = 20,000 + 1,000 + 60 + 7."
   ],
   "why": "Each digit is worth its place, so the parts add up to 21,067.",
@@ -131,8 +131,7 @@
   "goal": "We find: the value of the 3 in 231,465.",
   "steps": [
    "Write 231,465 in a place value chart.",
-   "The 3 is in the ten thousands place.",
-   "3 ten thousands is 30,000.",
+   "Ring the 3. It is in the ten thousands place.",
    "So the 3 is worth 30,000."
   ],
   "why": "The 3 is in the ten thousands place, so it is worth 3 ten thousands.",
@@ -193,7 +192,7 @@
   "answer": "one hundred thirty-four thousand, nine hundred twenty-three"
  },
  "wedo-3": {
-  "goal": "We find: 80,000 + 2,000 + 100 + 60 + 3 = ?",
+  "goal": "We find: the number for 80,000 + 2,000 + 100 + 60 + 3.",
   "steps": [
    "80,000 is 8 ten thousands. 2,000 is 2 thousands.",
    "100 is 1 hundred. 60 is 6 tens.",
@@ -248,7 +247,7 @@
    "3 hundred thousands is 300,000. 5 ten thousands is 50,000.",
    "1 thousand is 1,000. 6 hundreds is 600.",
    "4 tens is 40.",
-   "A 0 digit gets no part: ones.",
+   "The ones digit is 0: it gets no part.",
    "So 351,640 = 300,000 + 50,000 + 1,000 + 600 + 40."
   ],
   "why": "Each digit is worth its place, so the parts add up to 351,640.",
@@ -276,7 +275,7 @@
   "answer": "The missing parts are 2,000 and 10."
  },
  "youdo-3": {
-  "goal": "We find: 600,000 + 40,000 + 5,000 + 200 + 7 = ?",
+  "goal": "We find: the number for 600,000 + 40,000 + 5,000 + 200 + 7.",
   "steps": [
    "600,000 is 6 hundred thousands. 40,000 is 4 ten thousands.",
    "5,000 is 5 thousands. 200 is 2 hundreds.",
@@ -296,16 +295,16 @@
   "goal": "We find: the value of the 4 in 45,627.",
   "steps": [
    "Write 45,627 in a place value chart.",
-   "The 4 is in the ten thousands.",
+   "Ring the 4. It is in the ten thousands place.",
    "So the 4 is worth 40,000."
   ],
-  "why": "A digit is worth its place.",
+  "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
   "say": [
-   "Find the column.",
-   "Ten thousands.",
-   "40,000."
+   "Find the 4.",
+   "It is in the ten thousands.",
+   "It is worth 40,000."
   ],
-  "answer": "40,000"
+  "answer": "The 4 in 45,627 is worth 40,000."
  },
  "youdo-5": {
   "goal": "We find: the missing part of 674,000 = 500,000 + ? + 4,000",
@@ -344,7 +343,7 @@
    "Write 408,056 in a place value chart.",
    "4 hundred thousands is 400,000. 8 thousands is 8,000.",
    "5 tens is 50. 6 ones is 6.",
-   "A 0 digit gets no part: ten thousands and hundreds.",
+   "The ten thousands and hundreds digits are 0: they get no part.",
    "So 408,056 = 400,000 + 8,000 + 50 + 6."
   ],
   "why": "Each digit is worth its place, so the parts add up to 408,056.",

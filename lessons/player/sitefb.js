@@ -10,7 +10,21 @@
   const QKEY = 'awsaj_feedback_queue', Q_MAX = 500, VER = 'site 2026-11-27';
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const VIEWER = HERE ? new URL('../feedback.html', HERE).href : 'lessons/feedback.html';
-  const TAGS = ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'];
+  /* Two groups (Tim, 22 Dec, option B): "Something wrong?" with the problems most likely on THIS page, then
+     "What works, or an idea" (the same four as in the lesson player). The page is read when the form opens. */
+  const GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];
+  const PAGES = [
+    ['Answer key', () => /-key\.html$/.test(location.pathname) || /[?&]key\b/.test(location.search), ['An answer is wrong', 'An answer is missing', 'Layout is off', 'Print problem']],
+    ['Homework paper', () => /\/lessons\/paper\//.test(location.pathname), ['Wrong problems', 'Too long', 'Layout is off', 'Print problem']],
+    ['Assessments', () => /weekly-quizzes|domain-exams|\/tests\//.test(location.pathname) || crumb() === 'Assessments', ['Wrong test for this week', 'Answer key is wrong', 'Print problem', 'Hard to find']],
+    ['Intervention pathway', () => /\/intervention\//.test(location.pathname), ['Wrong strand order', 'A lesson is missing', 'Gap in the chain', 'A button doesn\'t work']],
+    ['Lessons list', () => !!crumb() && !/^(Assessments|Standards|Resources|How we teach|My Teaching|Class progress|Fluency Up!|Power Up!)$/.test(crumb()),
+      ['Wrong week or order', 'A button doesn\'t work', 'A resource is missing', 'Support chip is wrong']],
+    ['Home', () => /(\/|index\.html)$/.test(location.pathname) && !crumb(), ['Can\'t find a lesson', 'Numbers don\'t match', 'Link is broken', 'Slow']]];
+  // the home page's "You are here" line: its last part names the page (index.html MaCrumbs)
+  function crumb() { const c = document.querySelectorAll('.ma-crumbs li'); return c.length ? c[c.length - 1].textContent.trim() : ''; }
+  function page() { for (const [name, test, bad] of PAGES) { try { if (test()) return { name, bad }; } catch (e) { } }
+    return { name: '', bad: ['Bug', 'Hard to find', 'Slow'] }; }
   const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
   const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { } count(); };
   const qid = x => x.cid || (x.at + '|' + x.note);
@@ -49,6 +63,7 @@
 #sfbM h3{margin:0 0 4px;font-size:19px}#sfbM .sub{color:#555;font-size:14px;margin-bottom:10px}
 #sfbM .tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}#sfbM .tags button{border-radius:16px;padding:6px 12px;font:14px system-ui,sans-serif;background:#fff;border:2px solid #9aaabd;color:#1d2a3a;cursor:pointer}
 #sfbM .tags button.on{background:#1F5FA8;border-color:#1F5FA8;color:#fff}
+#sfbM .tags .g{flex-basis:100%;font:700 12px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#B3261E}#sfbM .tags .g.good{color:#1B5E20;margin-top:4px}
 #sfbM label{display:block;font-size:14px;color:#333}#sfbM textarea,#sfbM input{width:100%;box-sizing:border-box;font:15px system-ui,sans-serif;padding:8px 10px;border:1.5px solid #bbb;border-radius:8px;margin:4px 0 10px}
 #sfbM textarea{height:110px;resize:vertical}#sfbM .row{display:flex;gap:8px;justify-content:flex-end;align-items:center}
 #sfbM .row a{margin-right:auto;font-size:13px;color:#1F5FA8}#sfbM .row button{font:14px system-ui,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #888;background:#f3f3f3;cursor:pointer}
@@ -62,8 +77,8 @@
   btn.innerHTML = FBI + 'Feedback<span class="ct" hidden></span>';
   const m = document.createElement('div'); m.id = 'sfbM';
   m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>${FBI}Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
-<div class="tags">${TAGS.map(t => `<button type="button" data-t="${t}">${t}</button>`).join('')}</div>
-<label>Your note<textarea id="sfbText" placeholder="What should change? Be as specific as you can."></textarea></label>
+<div class="tags"></div>
+<label>Your note<textarea id="sfbText" placeholder="What's wrong, what you like, or an idea to make it better."></textarea></label>
 <label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>
 <div class="row"><span></span><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
   const toastEl = document.createElement('div'); toastEl.id = 'sfbToast';
@@ -71,7 +86,10 @@
   function count() { const n = queue().length, c = btn.querySelector('.ct'); c.hidden = !n; c.textContent = n; c.title = n + ' note(s) waiting on this device'; }
   const $ = id => document.getElementById(id);
   function open() {
-    m.querySelectorAll('.tags button').forEach(b => b.classList.remove('on'));
+    const pg = open.pg = page(), chip = t => `<button type="button" data-t="${t.replace(/"/g, '&quot;')}">${t}</button>`;
+    m.querySelector('.tags').innerHTML = `<div class="g bad">Something wrong?</div>` + pg.bad.concat(['Other']).map(chip).join('') +
+      `<div class="g good">What works, or an idea</div>` + GOOD.map(chip).join('');
+    m.querySelector('.sub').textContent = (pg.name ? 'About this page: ' + pg.name + '.' : 'About the site.') + ' (For one problem or tool, use the 💬 inside a lesson.)';
     $('sfbText').value = ''; $('sfbMsg').textContent = ''; $('sfbNameRow').style.display = auth().teacher ? 'none' : '';
     const n = queue().length; $('sfbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';
     m.classList.add('open'); setTimeout(() => $('sfbText').focus(), 50);
@@ -82,13 +100,13 @@
     btn.onclick = open; $('sfbCancel').onclick = close;
     m.addEventListener('click', e => { if (e.target === m) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('open')) close(); });
-    m.querySelector('.tags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+    m.querySelector('.tags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
     $('sfbSend').onclick = async () => {
       const note = $('sfbText').value.trim(), tags = [...m.querySelectorAll('.tags button.on')].map(b => b.dataset.t);
       if (!note && !tags.length) { $('sfbMsg').textContent = 'Please pick a tag or write a note first.'; return; }
       const a = auth(), T = a.teacher || null, U = uaShort();
       const item = { type: 'general', lesson: 'site', grade: null, title: document.title, view: 'home', slide: null, section: null, page: null,
-        kind: tags.join(', ') || 'Other', note: (note || '(no note)') + '\n\nGeneral feedback (the site) · ' + location.href, text: note, tags,
+        kind: tags.join(', ') || 'Other', note: (note || '(no note)') + '\n\nGeneral feedback (the site' + (open.pg && open.pg.name ? ': ' + open.pg.name : '') + ') · ' + location.href, text: note, tags,
         name: T ? (T.name || T.email || '') : $('sfbName').value.trim(), teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
         problem: null, problemLabel: null, problemText: null, tool: null, toolCfg: null, toolState: null,
         at: new Date().toISOString(), url: location.pathname + location.search + location.hash, ua: U.ua, device: U.device, version: VER,

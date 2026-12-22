@@ -99,7 +99,7 @@
  "youdo-0": {
   "goal": "We find: 1 1/4 + 2.",
   "steps": [
-   "1 1/4 is 1 wholes and 1 fourth. 2 is 2 wholes.",
+   "1 1/4 is 1 whole and 1 fourth. 2 is 2 wholes.",
    "Put the wholes together: 1 + 2 = 3.",
    "Keep the 1 fourth.",
    "So the total is 3 1/4."
@@ -275,12 +275,12 @@
   "answer": "6 3/6"
  },
  "youdo-5": {
-  "goal": "We find: how far Sara runs, 2 1/2 + 1/4 km.",
+  "goal": "We find: how far Sara runs.",
   "steps": [
    "Keep the 2 wholes.",
    "The parts are not the same size. Split each half into 2: 1/2 = 2/4.",
    "Put the fourths together: 2 + 1 = 3 fourths.",
-   "So Sara runs 2 3/4 km."
+   "So 2 1/2 + 1/4 = 2 3/4. Sara runs 2 3/4 km."
   ],
   "why": "We can only add parts of the same size, so we change to one size first.",
   "say": [
@@ -309,18 +309,17 @@
   "answer": "2 3/6"
  },
  "warm-1": {
-  "goal": "We find: the next term after 17.",
+  "goal": "We find: the next number after 5, 9, 13, 17.",
   "steps": [
-   "The rule is add 4. Each number is 4 more.",
-   "Check: 5 + 4 = 9. 9 + 4 = 13.",
-   "Add 4 to 17: 17 + 4 = 21.",
-   "So the next term is 21."
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 17.",
+   "So 17 + 4 = 21."
   ],
-  "why": "The pattern makes the same jump of 4 every time.",
+  "why": "The rule says add 4 each time.",
   "say": [
    "The rule is add 4.",
-   "17 + 4 = 21.",
-   "The next term is 21."
+   "Add 4 each time.",
+   "The next number is 21."
   ],
   "answer": "The next term is 21."
  },

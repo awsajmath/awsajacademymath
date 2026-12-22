@@ -317,15 +317,13 @@
  "warm-2": {
   "goal": "We find: c in c − 9 = 26.",
   "steps": [
-   "c take away 9 leaves 26.",
-   "Undo − 9: add 9 to 26. 26 + 9 = 35.",
-   "Check: 35 − 9 = 26.",
+   "Undo − 9: add 9 to 26.",
    "So c = 35."
   ],
-  "why": "Adding undoes subtracting, so c is 26 + 9.",
+  "why": "Adding back undoes taking away.",
   "say": [
-   "Add undoes subtract.",
-   "26 + 9 = 35.",
+   "Put back what was taken away.",
+   "Add it to what is left.",
    "c = 35."
   ],
   "answer": "c = 35."
@@ -334,16 +332,13 @@
   "goal": "We find: 5.2 − 1.7.",
   "steps": [
    "Write 5.2 over 1.7. Line up the decimal points.",
-   "Tenths: 2 is less than 7.",
-   "Exchange 1 one for 10 tenths: 4 ones and 12 tenths.",
-   "Tenths: 12 − 7 = 5. Ones: 4 − 1 = 3.",
+   "Take away in each column, from the tenths. Exchange when you need to.",
    "So 5.2 − 1.7 = 3.5."
   ],
-  "why": "Exchanging 1 one for 10 tenths gives enough tenths, and the number keeps its value.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
    "Points under points.",
-   "2 tenths is too few.",
-   "Exchange 1 one.",
+   "Not enough here: I exchange.",
    "5.2 − 1.7 = 3.5."
   ],
   "answer": "5.2 − 1.7 = 3.5."

@@ -97,6 +97,7 @@ async function run(b, base, ap) {
           return { best: !!top && !!top.querySelector('.gbb') && !!c && !!(top.compareDocumentPosition(c) & 4), pt: [...c.querySelectorAll('.tws-pt, .g3t-point')].some(e => e.getBoundingClientRect().height > 0),
             st: [...c.querySelectorAll('.tws-step, .g3stepsec')].some(e => e.getBoundingClientRect().height > 0), w: [...c.querySelectorAll('.tws-wl, .g3t-watch, .g3fix')].length > 0 || !!c.querySelector('.g3no') }; });
         ok(A.best, `${tag}: Best tools at the very top, then Teach it`);
+        ok(await pg.evaluate(() => !document.querySelector('#guide .gbest-top .gbb') || ![...document.querySelectorAll('#guide .g3moretools')].some(e => e.getBoundingClientRect().height > 0)), `${tag}: one Best tools box, no second one`);   // Tim, 22 Dec
         ok(s.teach && !s.oldParts && !s.sw && !s.moreBtn, `${tag}: one Teach it box, always open, no switches (${s.sw})`);
         ok(A.pt && A.st && A.w, `${tag}: Teach it holds Point, Steps and Look for / Watch for`);
         ok(!s.pills, `${tag}: no support pills`);

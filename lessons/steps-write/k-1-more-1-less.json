@@ -374,16 +374,16 @@
  "warm-1": {
   "goal": "We find: what comes next in the pattern.",
   "steps": [
-   "Say the pattern: triangle, circle, triangle, circle.",
-   "The part that repeats is triangle, circle.",
-   "Say it again past the end: triangle.",
-   "So draw a triangle."
+   "Touch each shape and say its name.",
+   "The part that repeats is triangle, circle. Ring each part.",
+   "The last ring is full. Start the part again.",
+   "So the next shape is a triangle. Draw a triangle."
   ],
-  "why": "The pattern repeats triangle, circle, so after a circle comes a triangle.",
+  "why": "Triangle, circle repeats in the same order. After the end of the part, it starts again.",
   "say": [
-   "A pattern repeats.",
-   "Triangle, circle, triangle, circle,",
-   "triangle."
+   "Triangle, circle repeats.",
+   "Start the part again.",
+   "Next is a triangle."
   ],
   "answer": "a triangle",
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
