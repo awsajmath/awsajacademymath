@@ -53,7 +53,7 @@
     const sh = q ? 0 : Math.max(0, Math.round(W1.num(c.shaded)) || 0), need = Math.max(sh, tgt || 0);
     const nb = clamp(Math.round(W1.num(c.bars)) || Math.max(1, Math.ceil(need / d)), 1, MAXW);
     const a = new Array(nb * d).fill(0); for (let i = 0; i < Math.min(sh, a.length); i++) a[i] = 1;
-    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : c.label != null ? String(c.label) : null };
+    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : c.label != null ? String(c.label) : null, ask: c.ask === true };
   }
   // the shape picked (this window, the set-up, the teacher's pick, else bars) and the shape drawn (a bar of more than 50 parts stays a bar)
   const shapeOf = ctx => FS.cur(ctx, ctx.s && ctx.s.shp0, 'bar');
@@ -61,8 +61,9 @@
   // Mixed | Improper | Both: only where a bar can go past 1 whole
   const canView = s => s.m.some(m => m.nb > 1 || cnt(m) > m.d);
   const viewOf = ctx => (canView(ctx.s) ? ctx._fsView || null : null);
-  const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
+  const isHid = (ctx, b) => (ctx.s.m[b].tgt != null || ctx.s.m[b].ask) && !ctx.shown('f' + b);
 
+  const SH = TK.FracShow;   // the shared fraction Show me (tk/fracplan.js)
   const def = {
     key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true, fluid: 'both', fsTool: true,
     winW: (ctx, AW) => Math.min(AW, 1300),
@@ -98,6 +99,13 @@
     },
     joinFirst: true,
     fromFJ: J => ({ den: J.d, shaded: '?', answer: J.total }),
+    // Show me: the shared steps (TK.FracShow); a set-up that misses the problem's numbers, or shows its answer, opens with
+    // the problem's own bars
+    demo: ctx => SH.demo(ctx),
+    fromProb(cfg) {
+      const c0 = SH.src(cfg), D = def.init0(c0, true).m.map(m => ({ d: m.d, on: cnt(m), tgt: m.tgt })), M = SH.fit(c0, 'fractionbar', D);
+      return M ? Object.assign({}, c0, { models: M, _c0: c0 }) : null;
+    },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.m) || !s.m.length) s.m = [bar({ den: 4, shaded: 0 })]; s.b = clamp(s.b || 0, 0, s.m.length - 1); },
     // the numbers on show (tools_touch_test: Load reproduces every given number; the answer stays hidden)
@@ -106,7 +114,7 @@
       s.m.forEach((m, b) => { out.push(nameOf(m.d, 2), '1/' + m.d); if (m.name) out.push(m.name); if (!isHid(ctx, b)) out.push(cnt(m) + '/' + m.d); });
       return out;
     },
-    hasAnswer: ctx => !!ctx.s.cmp || ctx.s.m.some(m => m.tgt != null),
+    hasAnswer: ctx => !!ctx.s.cmp || ctx.s.m.some(m => m.tgt != null || m.ask),
     read: () => [],
     controls(ctx) {
       // one row under the picture (Parts, Shaded) for the bar picked (tap a bar's fraction to pick it; it is outlined)
@@ -223,6 +231,7 @@
     },
     summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length, shape: shapeOf(ctx), drawn: drawnShape(ctx), view: viewOf(ctx) }; },
     draw(ctx) {
+      if (SH.draw(ctx, { kinds: SHAPES })) return;
       const { s, v } = ctx, tz = ctx.z || 1, shp = drawnShape(ctx), vw = viewOf(ctx);
       // the pill row (shapes; Mixed | Improper | Both once a bar goes past 1 whole); a short room keeps it behind the gear
       FS.head(ctx, { kinds: SHAPES, shape: shapeOf(ctx), view: canView(s) ? vw || '' : null, hide: v.host.clientHeight < 250 });
@@ -246,8 +255,8 @@
         const lab = hid ? `?/${m.d}` : (m.name || `${c}/${m.d}`), fy = y0 + (sh ? G.cs[b] : BH) / 2;
         const lh = Math.min((sh ? Math.max(G.cs[b], 110) : BH) - 8, ls * 3.2), ly = fy - lh / 2;
         g += `<g class="fb-l" data-bl="${b}"><rect class="${hid ? 'qbox' : 'fb-lab' + (cur ? ' on' : '')}" x="4" y="${ly}" width="${X - 20}" height="${lh}" rx="16"/>` +
-          (hid ? `<text x="${(X - 12) / 2}" y="${fy - ls * 0.55}" font-size="${ls * 0.9}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + ls * 0.7}" font-size="${ls * 0.8}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
-            : W1.textSVG((X - 12) / 2, fy, lab, ls, 't-ink')) + '</g>';
+          (hid && m.ask ? `<text x="${(X - 12) / 2}" y="${fy}" font-size="${ls * 1.2}" text-anchor="middle" dominant-baseline="central" class="qtxt">?</text>` : hid ? `<text x="${(X - 12) / 2}" y="${fy - ls * 0.55}" font-size="${ls * 0.9}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + ls * 0.7}" font-size="${ls * 0.8}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
+            : W1.textSVG((X - 12) / 2, fy, lab, /\d\s*\/|^.{1,3}$/.test(lab) ? ls : Math.min(ls, 205 / lab.length), 't-ink')) + '</g>';
         let run = 0;
         for (let k = 0; k < m.nb; k++) {
           const P = sh ? G.partsOf(b, k) : null, inW = a.slice(k * m.d, (k + 1) * m.d).filter(Boolean).length;
