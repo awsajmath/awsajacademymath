@@ -11,6 +11,13 @@
 - New claims (3): g4-multiplicative-comparison-times-as-many ido-0 (equation kind); g5-add-or-multiply wedo-0 and exit-0 (new kind two-links: how much more, and how many times).
 - Not claimed: g2-scaling ido-2, wedo-0, youdo-0 and g5-add-or-multiply youdo-2 (numbers only in the card's picture); g4-multiplicative-comparison-times-as-many youdo-5 (shade the card's own bars).
 
+## Write it (22 Dec)
+- 33 of 33 written: 30 changed, 3 new (times-as-many ido-0; add-or-multiply wedo-0, exit-0). The answer is only in the So line.
+- The step before So names the calculation only ("5 bars of 4 is 5 × 4."). Checks are in the why.
+- No key words: "How many bars of 5 fit in 35?", never "Times as tall? I divide."
+- "times as long / as much / as far / as tall" where the story measures.
+- The card guide of unknown-multiplier youdo-1 says "Times as many → divide", a key word rule. Write it does not follow it.
+
 ## Card faults
 None found.
 
