@@ -44741,5 +44741,1351 @@
     "the Hundred flat chip dropped a flat on the slide (no line, no halfway): base-ten blocks now show 450 as 4 flats and half the next flat (5 rods), 400 + 50 = 450, then 850 the same way (Show me, Tim 21 Dec)"
    ]
   }
+ ],
+ "g5-divide-by-a-2-digit-number-with-an-area-model": [
+  {
+   "q": "charts-22dec g5-1",
+   "old": [
+    {
+     "k": "areamodel",
+     "a": 23,
+     "b": 40,
+     "split": "place"
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 23,
+     "each": 40,
+     "total": "?",
+     "answer": 920
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "a": 23,
+     "b": 40,
+     "split": "place"
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 23,
+     "each": 40,
+     "total": "?",
+     "answer": 920
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows and cannot show this problem; its other two tools do (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-2",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1035,
+     "b": 23,
+     "a": "?",
+     "answer": 45
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1035,
+     "b": 23,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1035,
+     "b": 23,
+     "a": "?",
+     "answer": 45
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 23,
+     "total": 1035,
+     "answer": 45
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1035,
+     "b": 23,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-3",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 378,
+     "b": 14,
+     "a": "?",
+     "answer": 27
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 378,
+     "b": 14,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 378,
+     "b": 14,
+     "a": "?",
+     "answer": 27
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 14,
+     "total": 378,
+     "answer": 27
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 378,
+     "b": 14,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-4",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 2592,
+     "b": 24,
+     "a": "?",
+     "answer": 108
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 2592,
+     "b": 24,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 2592,
+     "b": 24,
+     "a": "?",
+     "answer": 108
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 24,
+     "total": 2592,
+     "answer": 108
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 2592,
+     "b": 24,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-5",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 672,
+     "b": 16,
+     "a": "?",
+     "answer": 42
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 672,
+     "b": 16,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 672,
+     "b": 16,
+     "a": "?",
+     "answer": 42
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 16,
+     "total": 672,
+     "answer": 42
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 672,
+     "b": 16,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-6",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 525,
+     "b": 21,
+     "a": "?",
+     "answer": 25
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 525,
+     "b": 21,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 525,
+     "b": 21,
+     "a": "?",
+     "answer": 25
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 21,
+     "total": 525,
+     "answer": 25
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 525,
+     "b": 21,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-7",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1786,
+     "b": 38,
+     "a": "?",
+     "answer": 47
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1786,
+     "b": 38,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1786,
+     "b": 38,
+     "a": "?",
+     "answer": 47
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 38,
+     "total": 1786,
+     "answer": 47
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1786,
+     "b": 38,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-8",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 3600,
+     "b": 15,
+     "a": "?",
+     "answer": 240
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 3600,
+     "b": 15,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 3600,
+     "b": 15,
+     "a": "?",
+     "answer": 240
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 15,
+     "total": 3600,
+     "answer": 240
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 3600,
+     "b": 15,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-9",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 360,
+     "b": 15,
+     "a": "?",
+     "answer": 24
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 360,
+     "b": 15,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 360,
+     "b": 15,
+     "a": "?",
+     "answer": 24
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 15,
+     "total": 360,
+     "answer": 24
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 360,
+     "b": 15,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-10",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 3348,
+     "b": 27,
+     "a": "?",
+     "answer": 124
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 3348,
+     "b": 27,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 3348,
+     "b": 27,
+     "a": "?",
+     "answer": 124
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 27,
+     "total": 3348,
+     "answer": 124
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 3348,
+     "b": 27,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-11",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1000,
+     "b": 24,
+     "a": "?",
+     "answer": "41 r 16"
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1000,
+     "b": 24,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1000,
+     "b": 24,
+     "a": "?",
+     "answer": "41 r 16"
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1000,
+     "b": 24,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows and cannot show this problem; its other two tools do (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-12",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1656,
+     "b": 36,
+     "a": "?",
+     "answer": 46
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1656,
+     "b": 36,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1656,
+     "b": 36,
+     "a": "?",
+     "answer": 46
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 36,
+     "total": 1656,
+     "answer": 46
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1656,
+     "b": 36,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-13",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 896,
+     "b": 28,
+     "a": "?",
+     "answer": 32
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 896,
+     "b": 28,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 896,
+     "b": 28,
+     "a": "?",
+     "answer": 32
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 28,
+     "total": 896,
+     "answer": 32
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 896,
+     "b": 28,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-14",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 468,
+     "b": 13,
+     "a": "?",
+     "answer": 36
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 468,
+     "b": 13,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 468,
+     "b": 13,
+     "a": "?",
+     "answer": 36
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 13,
+     "total": 468,
+     "answer": 36
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 468,
+     "b": 13,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-15",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 704,
+     "b": 22,
+     "a": "?",
+     "answer": 32
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 704,
+     "b": 22,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 704,
+     "b": 22,
+     "a": "?",
+     "answer": 32
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 22,
+     "total": 704,
+     "answer": 32
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 704,
+     "b": 22,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-16",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1296,
+     "b": 54,
+     "a": "?",
+     "answer": 24
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1296,
+     "b": 54,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1296,
+     "b": 54,
+     "a": "?",
+     "answer": 24
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 54,
+     "total": 1296,
+     "answer": 24
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1296,
+     "b": 54,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-17",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 2385,
+     "b": 45,
+     "a": "?",
+     "answer": 53
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 2385,
+     "b": 45,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 2385,
+     "b": 45,
+     "a": "?",
+     "answer": 53
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 45,
+     "total": 2385,
+     "answer": 53
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 2385,
+     "b": 45,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-18",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1152,
+     "b": 32,
+     "a": "?",
+     "answer": 36
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1152,
+     "b": 32,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 1152,
+     "b": 32,
+     "a": "?",
+     "answer": 36
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 32,
+     "total": 1152,
+     "answer": 36
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 1152,
+     "b": 32,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-19",
+   "old": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 4350,
+     "b": 25,
+     "a": "?",
+     "answer": 174
+    },
+    {
+     "k": "multchart",
+     "col": 10
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 4350,
+     "b": 25,
+     "layout": "long"
+    }
+   ],
+   "new": [
+    {
+     "k": "areamodel",
+     "mode": "divide",
+     "area": 4350,
+     "b": 25,
+     "a": "?",
+     "answer": 174
+    },
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": "?",
+     "each": 25,
+     "total": 4350,
+     "answer": 174
+    },
+    {
+     "k": "column",
+     "op": "÷",
+     "a": 4350,
+     "b": 25,
+     "layout": "long"
+    }
+   ],
+   "why": [
+    "the times chart stops at 12 rows: the bar model shows the total cut into equal groups of the divisor (Tim 22 Dec)"
+   ]
+  }
+ ],
+ "g5-volume-counting-cubes": [
+  {
+   "q": "charts-22dec g5-20",
+   "old": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 1,
+     "h": 2,
+     "unit": "cubes",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 3,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 3,
+     "hit": [
+      1,
+      3
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 1,
+     "h": 2,
+     "unit": "cubes",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 3,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-21",
+   "old": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       1
+      ],
+      [
+       3,
+       2,
+       1
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 3,
+     "hit": [
+      2,
+      3
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       1
+      ],
+      [
+       3,
+       2,
+       1
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-22",
+   "old": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       2
+      ],
+      [
+       3,
+       2,
+       2
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 3,
+     "hit": [
+      2,
+      3
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       2
+      ],
+      [
+       3,
+       2,
+       2
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-23",
+   "old": [
+    {
+     "k": "volume",
+     "l": 4,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       1,
+       1
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 4,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 4,
+     "hit": [
+      2,
+      4
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 4,
+     "w": 2,
+     "h": 3,
+     "stack": [
+      [
+       3,
+       2,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       1,
+       1
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 4,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-24",
+   "old": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 2,
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 3,
+     "hit": [
+      2,
+      3
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 3,
+     "w": 2,
+     "h": 2,
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  },
+  {
+   "q": "charts-22dec g5-25",
+   "old": [
+    {
+     "k": "volume",
+     "l": 2,
+     "w": 2,
+     "h": 2,
+     "stack": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 2,
+     "showTotal": true
+    },
+    {
+     "k": "multchart",
+     "col": 2,
+     "hit": [
+      2,
+      2
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "volume",
+     "l": 2,
+     "w": 2,
+     "h": 2,
+     "stack": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "unit": "cm³",
+     "layers": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 2,
+     "showTotal": true
+    }
+   ],
+   "why": [
+    "some cubes are hidden, so rows times columns is not the volume: the times chart comes off (Tim 22 Dec)"
+   ]
+  }
  ]
 }

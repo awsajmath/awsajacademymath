@@ -2215,6 +2215,15 @@ async function chartDemo(b) {
     ['2/5 = 20', '8/20', M({ col: 4 }), { kind: 'mul', n: 3, last: 'Both parts × 4: 2/5 = 8/20.', eq: ['20'], blue: [20] }],
     ['Two prime numbers add to 30. Find 2 pairs. + = 30 + = 30', '7 + 23, 11 + 19, 13 + 17 (any two).', H({ window: [1, 30] }), { kind: 'primes', n: 4, last: 'Pairs that make 30: 7 + 23 11 + 19 13 + 17.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
     ['Every multiple of 5 is a multiple of 10. True or False', 'True', H(), null],
+    // the same problems as the slides give their words now, with spaces between the cards
+    ['Rami counts in 3s. Which number is wrong? 22 25 28 30 34 37 It should be .', '30 is wrong. It should be 31.', H({ shade: [22, 25, 28], window: [21, 40] }), { kind: 'wrong', n: 2, last: '30 is not in the count. After 28 comes 31.', eq: ['30'], blue: [30] }],
+    ['Circle the prime number. 9 15 17 21', '', H({ shade: [9, 15, 17, 21] }), { kind: 'primes', n: 3, last: 'The prime number in the problem is 17.', eq: [], blue: [17] }],
+    ['★★ Write the answers under the line. TO1510+ TO7210−', '25 · 62', H({ shade: [15] }), { kind: 'add', n: 3, last: 'So 15 + 10 = 25. The same way, 72 − 10 = 62: 1 row up.', eq: ['25'], blue: [25] }],
+    ['★★ Circle the number that does not belong. Count in 2s: 2 4 6 9 10 Count in 5s: 15 20 26 30 35', '9 · 26', H({ multiples: 2, window: [1, 10] }), { kind: 'multiples', n: 3, last: '9 does not belong in the 2s. In the 5s, it is 26.', eq: [], blue: [2, 4, 6, 10] }],
+    ['★★★ Find the missing numbers. 48453933', 'Rule: subtract 3. 42 and 36', H({ shade: [48, 45, 42, 39, 36, 33], window: [1, 50] }), { kind: 'seq', n: 3, last: '39 and 3 less is 36.', eq: [], blue: [36, 42] }],
+    ['Count the cubes in 3s. Keep counting.', '18, 21', H({ window: [1, 30], multiples: 3, hide: [18, 21] }), { kind: 'seq', n: 3, last: '18 and 3 more is 21.', eq: [], blue: [18, 21] }],
+    ['★★ Circle all the facts that equal 96. a) 8 × 12 b) 12 × 8 c) 9 × 12 d) 10 × 12', 'a) 8 × 12 and b) 12 × 8', M({ hit: [8, 12] }), { kind: 'mul', n: 3, last: '12 × 8 is 96 too.', eq: ['96'], blue: [96] }],
+    ['Here is an array: 4 groups of 3. Write 4 facts. 4 columns of 3 × = × = ÷ = ÷ =', '4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3', M({ col: 3, hit: [4, 3] }), { kind: 'mul', n: 3, last: 'So 4 × 3 = 12.', eq: ['12'], blue: [12] }],
     ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '31 is wrong.', H({ shade: [22, 25, 28], window: [21, 40] }), null],
   ].filter(c => KEYS.includes(c[2].k));
   for (const [text, answer, cfg, want] of CASES) {

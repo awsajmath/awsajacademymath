@@ -674,7 +674,7 @@
     [/2s: 246910/, BOTH.find(x => x[0].test('2s: 246910'))[1]],
     [/find the missing numbers\.\s?48453933/i, () => ['Find the missing numbers.48453933Rule: subtract 3. 42 and 36', '']],
     [/plus pattern\. complete the table\. step12345squares5913/i, () => ['Extend growing shape patterns Use the plus pattern. Complete the table. Step12345Squares5913', '17, 21']],
-    [/which number is wrong\? 222528303437/i, () => ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '30 is wrong. It should be 31.']],
+    [/which number is wrong\? 222528303437/i, (m, P) => ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', P.at]],
     [/fill in the tracks\. 5s 303540 ?10s 304050/i, () => ['Count in 5s and in 10s. Fill in the tracks. 5s30354010s304050', '5s: 45, 50, 55, 60, 65 · 10s: 60, 70, 80, 90, 100']],
     [/factors of 7 and of 8\. prime or/i, () => ['Find all the factors of 7 and of 8. Prime or composite?', '7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).']],
     [/under the line\. to1510\+/i, () => ['15 + 10 =', '25', `The same way, 72 − 10 = ${A(62)}: 1 row up.`]],
