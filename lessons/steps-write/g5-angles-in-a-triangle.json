@@ -2350,7 +2350,7 @@
      }
     ],
     [
-     "So circle the set with a bar that is exactly as long as 180°.",
+     "So circle the set that adds to exactly 180°.",
      {
       "k": "cards",
       "items": [
@@ -3438,7 +3438,7 @@
      }
     ],
     [
-     "So circle every set that is exactly as long as 180°.",
+     "So circle every set that adds to exactly 180°.",
      {
       "k": "cards",
       "items": [

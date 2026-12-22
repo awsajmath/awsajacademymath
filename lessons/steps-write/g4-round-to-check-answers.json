@@ -857,7 +857,7 @@
      }
     ],
     [
-     "So circle True if you land on 8,000. Circle False if you do not.",
+     "So add 5,000 and 3,000. Circle True if the total is 8,000. Circle False if it is not.",
      [
       {
        "k": "eq",
@@ -1683,7 +1683,7 @@
      }
     ],
     [
-     "So write both estimates. Circle the name with the smaller gap.",
+     "So write both estimates. Circle the name with the estimate closer to 6,684.",
      [
       {
        "k": "eq",
@@ -1850,7 +1850,7 @@
      }
     ],
     [
-     "So circle every number where a jump lands.",
+     "So circle every number you say when you count in 3s.",
      {
       "k": "cards",
       "items": [

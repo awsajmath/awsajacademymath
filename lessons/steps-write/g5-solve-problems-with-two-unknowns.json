@@ -756,7 +756,7 @@
      }
     ],
     [
-     "So circle every pair where y is the same length as double x.",
+     "So circle every pair where y is double x.",
      {
       "k": "cards",
       "items": [
