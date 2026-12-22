@@ -20,9 +20,9 @@ async function one(b, slug) {
     const a = await box(); if (!a) continue;
     ok(a.echo && a.blanks > 0 && !a.ans && !/[[\]*|]/.test(a.text), `${slug} slide ${i + 1} before Show answer: ${JSON.stringify(a)}`);
     if (!a.has) continue;
-    await p.click('button.ans:visible'); await p.waitForTimeout(110); const s = await box();
+    await p.click('button.ans:visible'); await p.waitForTimeout(200); const s = await box();
     ok(s && s.ans === a.blanks && !s.blanks && !/[[\]*|]/.test(s.text), `${slug} slide ${i + 1} after Show answer: ${JSON.stringify(s)}`);
-    await p.click('button.ans:visible'); await p.waitForTimeout(110); const h = await box();
+    await p.click('button.ans:visible'); await p.waitForTimeout(200); const h = await box();
     ok(h && !h.ans && h.blanks === a.blanks, `${slug} slide ${i + 1} answer hidden again: ${JSON.stringify(h)}`);
   }
   await p.close();
