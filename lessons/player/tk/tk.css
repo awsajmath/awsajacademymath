@@ -150,7 +150,10 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 
 /* picture */
 .wy-main { flex: 1; min-height: 0; padding: 8px 16px 12px; display: flex; }
-.wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: flex-start; justify-content: center; }
+.wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: center; justify-content: center; }
+/* the picture sits in the middle of its room, up and down too (Tim, 22 Dec: "The number line should be centered"); a tall
+   picture that scrolls keeps its top in view */
+.wyt.wy-tall .wy-host { align-items: flex-start; }
 /* readable drawings (tool_read): a picture kept at its readable size scrolls in its panel rather than shrinking */
 .wyt.wy-tall .wy-main { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
 /* A+: a slim tool (< 760 px, a band beside the deck): the Show answer button keeps its eye only, so the header fits one row */
