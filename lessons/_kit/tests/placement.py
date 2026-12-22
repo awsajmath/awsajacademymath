@@ -73,42 +73,6 @@ def recommended(student_grade, scores, pass_mark=PASS, behind=BEHIND):
     return 'Grade level'
 
 
-# ------------------------------------------------------------------ the climb (Tim, 13 Dec: strand assessment at the start of
-# each strand). Start 3 grades below the student's grade (PK4 at the lowest); a missed first grade: go down one grade at a
-# time until one is passed (or PK4); then climb, and stop after 2 grades missed in a row (a grade is passed with 2 of 3).
-# Working level = the lowest grade not passed above the grades passed; 3 or more grades below the student's grade:
-# generally the pathway (the teacher decides).
-START_BELOW = 3
-STOP_MISSED = 2
-
-
-def start_grade(student_grade):
-    n = max(-1, NUM[_norm_grade(student_grade)] - START_BELOW)
-    return next(g for g in LEVELS if NUM[g] == n)
-
-
-def climb(student_grade, scores, pass_mark=PASS):
-    """scores {grade: right out of 3} as given -> dict(start, given (the grades the stop rule keeps), working_level
-    (a level or 'Beyond G5'), grades_below, pathway (True: 3 or more grades below, a teacher decision))."""
-    sc = {_norm_grade(g): float(v) for g, v in scores.items() if v not in (None, '')}
-    st = start_grade(student_grade)
-    i = LEVELS.index(st)
-    while i > 0 and LEVELS[i] in sc and sc[LEVELS[i]] < pass_mark and LEVELS[i - 1] in sc: i -= 1   # went down
-    given, missed, work = {}, 0, None
-    for g in LEVELS[i:]:
-        if g not in sc: break
-        given[g] = sc[g]
-        if sc[g] >= pass_mark: missed = 0; continue
-        missed += 1
-        work = work or g
-        if missed >= STOP_MISSED: break
-    if work is None:                    # every grade given was passed: the next grade up
-        top = max(given, key=LEVELS.index) if given else None
-        work = st if top is None else ('Beyond G5' if top == 'G5' else LEVELS[LEVELS.index(top) + 1])
-    gb = NUM[_norm_grade(student_grade)] - NUM[work]
-    return dict(start=st, given=given, working_level=work, grades_below=gb, pathway=gb >= BEHIND)
-
-
 def grades_gained(pre_start, post_start):
     """Unit Results H: post Start at minus pre Start at (levels)."""
     if not pre_start or not post_start: return ''
