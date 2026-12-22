@@ -1203,6 +1203,119 @@
     m = /\b(?:Show|Put) (\d+)(?: red)?(?: counters)? (?:in|on) (?:a|one|the first) ten frame\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
     return null;
   }
+  /* ---- one fact, Write it: the picture grows with the written words (counters on ten frames, a number line, counters of 10, 100 ...) ---- */
+  const QF_DK = '#6E4300', QF_YEL = '#F2B705';
+  const qfTour = (i, s) => i == null ? s : `<g data-tour="${i}">${s}</g>`, qfAt = (i, s) => i == null ? s : `<g data-at="${i}">${s}</g>`;
+  // the fact down the left: the start number, + or − the other one (when it has been said), = and an empty box that takes the answer on the last step
+  function qfEq(w0, a, sg, b, res, last, ys, K2) {
+    const bw = v => Math.max(44, String(v).length * 20 + 20), R = 14 + w0; let s = box(R - bw(a) / 2, ys[0], a, RED, 28);
+    if (b != null) s += sg === '+' ? box(R - bw('+' + b) / 2, ys[1], '+' + b, K2, 28) : txt(R - 8, ys[1], '−' + b, { size: 28, fill: QF_DK, anchor: 'end' });
+    const w = bw(res); s += txt(R - w - 14, ys[2], '=', { size: 28 }) + `<rect x="${R - w}" y="${ys[2] - 24}" width="${w}" height="48" rx="6" fill="${last ? '#E8F0FB' : '#fff'}" stroke="${last ? BLUE : INK}" stroke-width="3"/>`;
+    return s + (last ? txt(R - w / 2, ys[2] + 1, res, { size: 28, w: 800, fill: BLUE }) : '');
+  }
+  const qfEqW = (a, b, res) => Math.max(...[a, '+' + b].map(v => Math.max(44, String(v).length * 20 + 20)), Math.max(44, String(res).length * 20 + 20) + 26);
+  // ten frames: cells[i] = {c: color} or {gone}, n the number counted on it, t its place in the count; o.under [{s, t}]: a label under each frame, o.whole: a box round frame 1
+  function qfWFrames(fr, cells, o) {
+    const x0 = o.w0 + 44, y0 = 20; let s = o.eq;
+    for (let f = 0; f < fr; f++) { const x = x0 + f * (5 * C + 30), u = o.under && o.under[f];
+      s += frame(x, y0, i => { const q = cells[f * 10 + i]; return q && q.gone ? { gone: true } : null; });
+      let g = ''; for (let i = 0; i < 10; i++) { const q = cells[f * 10 + i]; if (!q || q.gone) continue; const [cx, cy] = cellC(x, y0, i);
+        g += qfTour(q.t, `<circle cx="${cx}" cy="${cy}" r="${C * .36}" fill="${q.c}" stroke="${INK}" stroke-width="1.6"/>`) + (q.n != null ? qfAt(q.t, txt(cx, cy + 1, q.n, { size: 20, w: 800, fill: q.c === QF_YEL ? INK : '#fff' })) : ''); }
+      s += g; if (u) s += (u.t == null ? '' : fdpG(u.t, x, y0, 5 * C, 2 * C)) + qfAt(u.t, txt(x + 2.5 * C, y0 + 2 * C + 32, u.s, { size: 25, fill: QF_DK })); }
+    return qfBig(svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 92, s));
+  }
+  // a number line: pts the stops (the start first), done: how many jumps are drawn; o.split {b, p, q, on}: the number that is split, o.gap: "8 needs 2 to make 10"; the answer gets its box on the last step
+  function qfWLine(pts, done, o) {
+    const mn = Math.min(...pts), mx = Math.max(...pts), h5 = Math.max(10, Math.ceil(mx / 5) * 5), wide = mx > 10 && mn < h5 - 10, lo = mx <= 10 ? 0 : wide ? Math.max(0, mn - 1) : h5 - 10, hi = wide ? Math.max(mx + 1, lo + 10) : h5, W = 640, x0 = 34, st = (W - 2 * x0) / (hi - lo), X = v => x0 + (v - lo) * st, kw = Math.min(42, st - 3);
+    const long = Math.max(...pts.slice(1).map((v, i) => Math.abs(v - pts[i]))), hOf = d => 26 + Math.min(44, d * st * .22), top = hOf(long) + 40, Y = (o.split ? 122 : 14) + Math.max(70, top); let s = defs;
+    s += `<line x1="${x0 - 22}" x2="${W - x0 + 22}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    const end = pts[pts.length - 1], at = pts[done], mid = pts.length === 3 && !o.ones && done > 0 ? pts[1] : null;
+    for (let v = lo; v <= hi; v++) { const x = X(v), k = o.last && v === end ? 'ans' : v === pts[0] ? 'start' : v === mid ? 'mid' : v === at ? 'at' : '';
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.2"/>`;
+      if (k && k !== 'at') s += `<rect x="${x - kw / 2}" y="${Y + 17}" width="${kw}" height="38" rx="6" fill="${k === 'ans' ? '#E8F0FB' : k === 'start' ? '#FDECEC' : '#FFF3C4'}" stroke="${k === 'ans' ? BLUE : k === 'start' ? RED : GOLD}" stroke-width="3"/>`;
+      s += txt(x, Y + 37, v, { size: 22, w: k ? 800 : 600, fill: k === 'ans' ? BLUE : k === 'start' ? RED : k ? QF_DK : INK }); }
+    if (o.gap) { const [p, q] = o.gap; s += `<rect x="${X(p)}" y="${Y - 26}" width="${X(q) - X(p)}" height="12" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt((X(p) + X(q)) / 2, Y - 44, q - p, { size: 22, fill: QF_DK }); }
+    for (let i = 0; i < done; i++) { const xa = X(pts[i]), xb = X(pts[i + 1]), m = (xa + xb) / 2, d = pts[i + 1] - pts[i], h = hOf(Math.abs(d)), l = (d > 0 ? '+' : '−') + Math.abs(d), lw = l.length * 12 + 12;
+      s += `<path d="M${xa} ${Y - 6}Q${m} ${Y - 6 - 2 * h} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/><rect x="${m - lw / 2}" y="${Y - h - 38}" width="${lw}" height="28" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, Y - h - 23, l, { size: 19, fill: QF_DK }); }
+    if (o.zero) s += qfTour(o.last ? null : 0, `<rect x="${X(end) - 24}" y="${Y - 46}" width="48" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(X(end), Y - 30, '+0', { size: 20, fill: QF_DK }));
+    if (o.split) { const z = o.split, cx = W / 2, col = z.sub ? GOLD : BLUE, bx = (x, y, v) => `<rect x="${x - 26}" y="${y - 21}" width="52" height="42" rx="6" fill="${z.sub ? '#FFF6DA' : '#E8F0FB'}" stroke="${col}" stroke-width="3"/>` + txt(x, y + 1, v, { size: 25, w: 800, fill: z.sub ? QF_DK : BLUE });
+      if (z.two) s += box(cx - 96, 26, z.two, RED, 25) + txt(cx - 48, 27, '+', { size: 25 });
+      if (z.on || z.two) s += bx(cx, 26, z.b);
+      if (z.on) s += `<path d="M${cx - 12} 47L${cx - 40} 72" fill="none" stroke="${INK}" stroke-width="2.6"/><path d="M${cx + 12} 47L${cx + 40} 72" fill="none" stroke="${INK}" stroke-width="2.6"/>` + bx(cx - 46, 93, z.p) + bx(cx + 46, 93, z.q); }
+    return svg(W, Y + 66, s);
+  }
+  // counters of 10, 100, 1,000 ...: a + b in two rows, a − b in one row with the last ones crossed out; o.n: 'one' counts 1, 2, 3 under them, 'tot' counts 10, 20, 30
+  function qfWTens(P, ma, mb, sub, o) {
+    const lab = fmt(P), g = lab.length > 4 ? 78 : lab.length > 3 ? 70 : 64, r = lab.length > 4 ? 34 : lab.length > 3 ? 31 : 27, fs = lab.length <= 2 ? 22 : lab.length === 3 ? 19 : lab.length < 6 ? 15 : 14, x0 = o.w0 + 44, RH = g + 60;
+    const rows = sub ? (ma > 10 ? [[0, 10], [10, ma]] : [[0, ma]]) : [[0, ma], [ma, ma + mb]], left = sub ? ma - mb : ma + mb; let s = o.eq, wide = 0;
+    rows.forEach(([p, q], j) => { if (!sub && j && !o.showB) return; const y = 16 + j * RH, cy = y + 28 + g / 2, n = q - p; wide = Math.max(wide, n);
+      const cap = sub ? (j ? '' : o.capA) : j ? o.capB : o.capA, tr = sub ? (j ? null : o.tourA) : j ? o.tourB : o.tourA;
+      if (cap) s += qfAt(tr, txt(x0 + n * g / 2, y + 12, cap, { size: 22, fill: QF_DK })); if (cap && tr != null) s += fdpG(tr, x0 + 3, cy - g / 2, n * g - 6, g) + (sub && rows[1] ? fdpG(tr, x0 + 3, cy - g / 2 + RH, (rows[1][1] - 10) * g - 6, g) : '');
+      for (let i = p; i < q; i++) { const cx = x0 + (i - p + .5) * g, gone = sub && o.gone && i >= left, t = o.n && o.now && !gone ? i : null, xd = Math.round(r * .59);
+        s += qfTour(t, `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${gone ? '#fff' : !sub && j ? BLUE : RED}" stroke="${gone ? MUTE : INK}" stroke-width="1.6" ${gone ? 'stroke-dasharray="4 3"' : ''}/>` + (gone ? '' : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' })));
+        if (gone) s += `<path d="M${cx - xd} ${cy - xd}L${cx + xd} ${cy + xd}M${cx + xd} ${cy - xd}L${cx - xd} ${cy + xd}" fill="none" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>`;
+        else if (o.n && i < left) { const v = o.n === 'tot' ? fmt((i + 1) * P) : i + 1; s += qfAt(t, txt(cx, cy + g / 2 + 14, v, { size: String(v).length > 5 ? 17 : String(v).length > 4 ? 19 : 22, fill: QF_DK })); } } });
+    if (sub && o.capB) { const j = rows.length - 1, [p, q] = rows[j], y = 16 + j * RH + 28 + g + 2, xa = x0 + (q - mb - p) * g + 6, xb = x0 + (q - p) * g - 6;
+      if (o.tourB != null) s += fdpG(o.tourB, xa - 3, y - g - 2, xb - xa + 6, g);
+      s += qfAt(o.tourB, `<path d="M${xa} ${y}V${y + 7}H${xb}V${y}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt((xa + xb) / 2, y + 22, o.capB, { size: 22, fill: QF_DK })); }
+    if (sub && o.capL) s += (o.tourL == null ? '' : fdpG(o.tourL, x0 + 3, 16 + 28, left * g - 6, g)) + qfAt(o.tourL, txt(x0 + left * g / 2, 16 + 28 + g + 24, o.capL, { size: 22, fill: QF_DK }));
+    return qfBig(svg(x0 + Math.max(sub ? Math.min(ma, 10) : Math.max(ma, mb), 3) * g + 16, sub ? Math.max(rows.length * RH + 16, 212) : 2 * RH + 90, s));
+  }
+  // the written steps of a (+ or −) b: which picture they talk about, and how much of it has been said
+  function qfWrite(a, b, op, P) {
+    const res = op === '+' ? a + b : a - b, sub = op === '−', flat = z => String(z || '').replace(/\u00a0/g, ' ');
+    return (said0, now0, o) => {
+      const all = (o.all || []).map(flat), k = o.k || 0, L = all.slice(0, k + 1), said = L.join(' '), now = flat(now0), A = all.join(' '), last = !!o.last, has = (re, z) => new RegExp(re).test(z == null ? said : z);
+      if (P) {
+        const ma = a / P, mb = b / P, mr = res / P, u = { 10: 'ten', 100: 'hundred', 1000: 'thousand', 10000: 'ten thousand' }[P], un = v => `${v} ${u}${v === 1 ? '' : 's'}`, w0 = qfEqW(fmt(a), fmt(b), fmt(res)), O = sub ? '−' : '\\+';
+        const cnt = `\\b${ma} (?:${u}s? )?${O} ${mb}\\b`, tot = `\\b${mr} ${u}s? is `, showB = k > 0 || /\bEach\b|[+−]/.test(said) || said.includes(fmt(b)), capN = new RegExp(`\\d ${u}`), before = L.slice(0, -1).join(' ');
+        const caps = capN.test(said), first = capN.test(now) && !capN.test(before) && !has(cnt, now), adds = /\badds 1\b/.test(now), counted = has(cnt), again = has(cnt, now) && has(cnt, before);   // again: "3 + 4 = 7", then "3 tens + 4 tens = 7 tens": the rows, not each counter
+        const n = has(tot) ? 'tot' : counted && !(again && sub) ? 'one' : last && !counted ? 'one' : '', nowN = !last && !again && (has(tot, now) || has(cnt, now)), eq = qfEq(w0, fmt(a), op, showB ? fmt(b) : null, fmt(res), last, sub ? [16 + 28 + 32, 134, 188] : [16 + 28 + 32, 16 + 28 + 32 + (P > 1000 ? 138 : P > 100 ? 130 : 124), 16 + 2 * (P > 1000 ? 138 : P > 100 ? 130 : 124) + 40], BLUE);
+        const wasL = sub && !again && L.filter(z => has(cnt, z)).length > 1;
+        return qfWTens(P, ma, mb, sub, { w0, eq, showB, gone: counted || last, n: again || wasL ? (again && !sub ? 'one' : '') : n, now: nowN, capA: caps ? un(ma) : '', capB: caps && showB ? un(mb) : '', capL: again && sub || wasL ? un(mr) : '', tourL: again ? 0 : null,
+          tourA: first || (again && !sub) ? 0 : null, tourB: adds ? 0 : first || (again && !sub) ? 1 : null });
+      }
+      const K2 = /\byellow\b/i.test(A) ? QF_YEL : BLUE, m0 = /\bStart at (\d+)|\bCount the [a-z ]+: (\d+)|\bPut (\d+)|\b(\d+) needs \d|\b(\d+) and \d+ make 10\b/.exec(A), sv = m0 ? +m0.slice(1).find(v => v != null) : NaN;
+      const s = sub ? a : sv === a || sv === b ? sv : Math.max(a, b), t = sub ? b : a + b - s;
+      const bond = sub && a === 10 && /\bThe whole is\b|\bbond\b/.test(A), ones = /\bCount back\b|\bnumber line\b/.test(A), cross = !sub ? s < 10 && res > 10 : (a > 10 && b > a - 10 && a !== 20) || b > 10;
+      if (!bond && (ones || cross || /\bjump/i.test(A))) {   // the number line
+        if (!t) return qfWLine([s, s], 0, { last, zero: k > 0 });
+        const sg = sub ? -1 : 1; if (!cross) return qfWLine(Array.from({ length: t + 1 }, (_, i) => s + sg * i), k > 0 ? t : 0, { last, ones: true });
+        const p = sub ? (b > 10 ? 10 : a - 10) : 10 - s, q = t - p, mid = s + sg * p; if (!p || !q) return qfWLine([s, s + sg * t], k > 0 ? 1 : 0, { last });
+        const l2 = last || has(sub ? `\\b${mid} − ${q}\\b|\\b${q} more\\b` : `\\b10 (?:and|\\+) ${q}\\b`), l1 = l2 || has(sub ? `\\bback ${p} to\\b|\\bTake ${p}\\b|\\b${a} − ${p} =` : `\\b${s} and ${p} make 10\\b|\\b${s} \\+ ${p} = 10\\b`);
+        const spl = `\\b${t} is ${p} and ${q}\\b|\\bSplit\\b`, dbl = /\bis double\b/.test(A);
+        return qfWLine([s, mid, s + sg * t], l2 ? 2 : l1 ? 1 : 0, { last, gap: !l1 && has(`\\b${s} needs ${p}\\b`) ? [s, 10] : null, split: has(spl, A) ? { b: t, p, q, sub, on: has(spl), two: dbl ? s : null } : null });
+      }
+      // ten frames
+      const n = sub ? a : s + t, fr = n > 10 ? 2 : 1, w0 = qfEqW(a, b, res), Q = Array.from({ length: n }, (_, i) => ({ c: i < s ? RED : K2 })), more = k > 0, un = [null, null];
+      const listed = z => (/:\s*(\d+(?:, \d+)*)\./.exec(z) || [])[1], put = (from, to, v, on) => { for (let i = from; i < to; i++) { Q[i].n = v + i - from; if (on) Q[i].t = i - from; } };
+      if (bond) {   // 10 − 7 as a missing part: the 7, then the rest of the ten
+        Q.forEach((q, i) => { q.c = i < b ? RED : BLUE; }); if (more) { if (/count on/i.test(A)) { Q[b - 1].n = b; put(b, 10, b + 1, !last); } } else { Q.length = b; if (/count on/i.test(A)) Q[b - 1].n = b; }
+        if (more) un[0] = { s: `${b} and ${10 - b} make 10` };
+      } else if (sub) {
+        if (more) for (let i = a - b; i < a; i++) Q[i] = { gone: true };
+        const c = L.slice().reverse().find(z => /\bcount\b/i.test(z) && listed(z));
+        if (c && /\bleft\b/i.test(c)) put(0, res, 1, c === now); else if (!more && c) put(0, a, 1, false);
+      } else {
+        if (!more) Q.length = s;
+        if (/\bCount the\b/.test(all[0] || '')) put(0, s, 1, false); else if (/\bcount on\b/i.test(A)) Q[s - 1].n = s;
+        const c = L.find(z => /\b(count on|keep counting)\b/i.test(z)); if (c && more) put(s, n, s + 1, c === now);
+      }
+      L.forEach(z => { const on = z === now && !last ? 1 : 0; let m;   // what each frame is, under it
+        if (/\bframe is full\b/i.test(z)) un[0] = { s: 'full', t: on ? 0 : null };
+        if (fr < 2) return;
+        if ((m = /\b\d+ is 10 and (\d+)/.exec(z))) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; }
+        else if ((m = /\b(\d+ [+−] \d+ = \d+)/.exec(z)) && !/^\s*So\b/.test(z)) un[1] = { s: m[1], t: on ? 0 : null };
+        else if ((m = /\b10 and (\d+) make\b/.exec(z))) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; }
+        else if (/\bOnly the 10\b/.test(z)) { un[0] = { s: '10', t: on ? 0 : null }; un[1] = { s: '0' }; }
+        else if (/\bTake away the \d+ ones\b/.test(z)) un[1] = { s: String(a - 10 - b), t: on ? 0 : null };
+        else if (/\bone full ten\b/.test(z)) un[0] = { s: '1 ten', t: on ? 0 : null };
+        else if ((m = /\b1 ten and (\d+ ones?)\b/.exec(z))) { un[0] = { s: '1 ten', t: on ? 0 : null }; un[1] = { s: m[1], t: on ? 1 : null }; } });
+      if (last && !sub && res === 10 && !un[0]) un[0] = { s: 'a full ten' };
+      const ys = [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34];
+      return qfWFrames(fr, Q, { w0, eq: qfEq(w0, s, op, more || bond ? t : null, res, last, ys, K2 === QF_YEL ? GOLD : BLUE), under: un });
+    };
+  }
   T.push({ id: 'quick-fact', match(t, ctx) {
     ctx = ctx || {}; if (ctx.mode !== 'quick') return null;
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
@@ -1214,12 +1327,13 @@
     if ((pre.match(/\d[\d,]*/g) || []).some(x => pnum(x) !== a && pnum(x) !== b)) return null;   // other numbers in the words: not one fact
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K';
     const res = op === '+' ? a + b : a - b; if (res < 0) return null;
-    const see = (text, pic) => ({ type: 'quick-fact', make: [], see: [{ text, pic }] });
+    let unit = 0; const see = (text, pic) => ({ type: 'quick-fact', make: [], see: [{ text, pic, write: qfWrite(a, b, op, unit), always: 'all' }] });
     // tens facts: both numbers are whole tens (or hundreds, thousands) and the fact in those units is within 20
     if (Math.max(a, b, res) > 20) {
       let P = 10; while (a % (P * 10) === 0 && b % (P * 10) === 0 && P < 10000 && (a || b)) P *= 10;
       if (a % P || b % P || !a || !b) return null;
       const ma = a / P, mb = b / P; if (Math.max(ma, mb, res / P) > 20) return null;
+      unit = P;
       const u = { 10: ['ten', 'tens'], 100: ['hundred', 'hundreds'], 1000: ['thousand', 'thousands'], 10000: ['ten thousand', 'ten thousands'] }[P], un = v => `${v} ${v === 1 ? u[0] : u[1]}`;
       const tx = /\bcount on\b/i.test(pre) && op === '+' ? `${fmt(a)} is ${un(ma)}. Count on ${un(mb)}.` : /\bcount back\b/i.test(pre) && op === '−' ? `${fmt(a)} is ${un(ma)}. Count back ${un(mb)}.`
         : `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;   // "Count on 1,000: 3,000 + 1,000 =": the card counts on
@@ -1228,8 +1342,8 @@
     // facts within 20
     if (op === '+') {
       if (!a || !b) { const v = a || b; return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${v}. Nothing joins.`, () => qfFrames(v, () => ({ c: RED }), [[v, RED], ['+0', BLUE]])); }
-      const both = () => qfFrames(a + b, i => ({ c: i < a ? RED : BLUE }), [[a, RED], ['+' + b, BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
-      if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} blue ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
+      const yl = /\byellow\b/i.test(t), both = () => qfFrames(a + b, i => ({ c: i < a ? RED : yl ? QF_YEL : BLUE }), [[a, RED], ['+' + b, yl ? GOLD : BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
+      if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} ${yl ? 'yellow' : 'blue'} ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
       // the start: the bigger number (Tim, 6 Dec), unless the card's own lines start somewhere else ("Start at 3",
       // "Make 10: 7 + 3", "Move 5 to fill the first frame", "8 needs 2 to make 10", "Show 3 in a ten frame")
       const cs = qfStart(ctx.card, a, b), big = cs != null ? cs : Math.max(a, b), sm = a + b - big, first = big === Math.max(a, b) && a < b ? `, the bigger number` : '';
