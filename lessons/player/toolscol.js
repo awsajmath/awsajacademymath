@@ -318,8 +318,13 @@
 
   function build(st) {
     const op = normOp(st.op), whole = op === 'x' ? 'multiplication' : op === '÷' ? 'division' : null;
-    const A = parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry };
+    const dx = op === 'x' && /\.\d/.test(String(st.a)) && !/\./.test(String(st.b)) ? parseDec(st.a) : null;      // 2.83 × 3: the digits are multiplied, then the point goes in
+    const A = dx ? { int: dx.int + dx.frac, frac: '' } : parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry };
     const m = op === '+' ? bAdd(A, B, o) : op === '-' ? bSub(A, B, o) : op === 'x' ? bMul(A, B, o) : bDiv(A, B, o);
+    if (dx) { const F = dx.frac.length, P = m.answer.replace(/,/g, '').padStart(F + 1, '0'), c = m.ncol - 1 - F, rP = m.items.filter(it => it.k === 'ans').pop().r, end = m.steps.pop();
+      const k = m.step('Put the decimal point in the answer, under the decimal point above.', { hr: rP });
+      m.dots.push({ r: 1, c, s: 0 }, { r: rP, c, s: k }); m.answer = commas(P.slice(0, -F)) + '.' + P.slice(-F); m.dec = F; A.int = dx.int; A.frac = dx.frac;
+      m.step('Answer: ' + show(A) + ' ' + TIMES + ' ' + show(B) + ' = ' + m.answer + '.', { hr: end.hr }); }
     m.op = op; m.A = A; m.B = B; m.title = show(A) + ' ' + SYM[op] + ' ' + show(B);
     // manual squares: every editable square, and the value each should hold
     m.exp = {}; m.slots = [];

@@ -63,14 +63,15 @@
   const clean = v => String(+(+v).toFixed(6));
   const mk = (op, a, b, o) => { a = numV(a); b = numV(b); const f = v => (String(v).split('.')[1] || '').length, I = v => String(Math.floor(v)).length;
     if (![a, b].every(v => Number.isFinite(v) && v >= 0)) return null;
-    if (op === 'x' || op === '÷') { if (f(a) || f(b)) return null; if (op === 'x' && I(b) > I(a)) [a, b] = [b, a]; if (op === 'x' && (I(a) > 5 || I(b) > 3)) return null; if (op === '÷' && (!b || I(b) > 2 || I(a) > 6 || a < b)) return null; }
+    if (op === 'x' && (f(a) || f(b))) { if (f(b)) [a, b] = [b, a]; if (f(b) || b > 9 || f(a) > 3 || I(a) > 3) return null; }      // 2.83 × 3
+    else if (op === 'x' || op === '÷') { if (f(a) || f(b)) return null; if (op === 'x' && I(b) > I(a)) [a, b] = [b, a]; if (op === 'x' && (I(a) > 5 || I(b) > 3)) return null; if (op === '÷' && (!b || I(b) > 2 || I(a) > 6 || a < b)) return null; }
     else if (f(a) > 3 || f(b) > 3 || I(a) > 7 || I(b) > 7 || (op === '-' && b > a)) return null;
     return Object.assign({ op, a, b, r: +calc(op, a, b).toFixed(6) }, o || {}); };
   // the sum of this problem: the set-up's own when the problem has its numbers, else the sum in the words
   function sumOf(c, P) {
     const op = normOp(c.op), T = String(P.text || '').replace(/(\d),(?=\d{3})/g, '$1'), ex = P.ex, xa = P.exA, ans = (P.ans || []).filter(Number.isFinite); let own = null;
-    const inT = v => new RegExp(String(+v).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(T) || (P.gives || []).some(x => eqN(x, v)) || (own && T.includes(String(own.a) + String(own.b)));      // "HTO10045−": the columns run together
-    const same = (x, y) => numV(x) === numV(y);
+    const inT = v => new RegExp(String(+v).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(T) || (P.gives || []).some(x => eqN(x, v)) || (own && (T.includes(String(own.a) + String(own.b)) || T.includes(run(c.a) + run(c.b))));      // "HTO10045−": the columns run together
+    const run = v => String(v).replace(/[.,]/g, ''), same = (x, y) => numV(x) === numV(y);
     // the answer is the first or the last number of the answer line ("35 + 65 = 100, so 65"); r: the remainder stays out of it
     const okA = z => !ans.length || ans.some(x => eqN(x, z.find != null ? z.find : z.r)) ? z : null;
     if (c.a == null || c.b == null || /\?/.test(String(c.a) + c.b)) return missing() || null;
@@ -79,7 +80,7 @@
     if (ex && ex.a != null && ex.b != null) {
       const o2 = OPQ[ex.op], hit = own && o2 === op && (same(c.a, ex.a) && same(c.b, ex.b) || (op !== '-' && op !== '÷' && same(c.a, ex.b) && same(c.b, ex.a)));
       if (hit) return okA(own) || (ex.r != null && !eqN(ex.r, own.r) ? own : null);           // "65 − 29 = 44. What mistake?" is worked out: 36
-      if (own && ans.length && inT(own.a) && inT(own.b) && okA(own)) return own;
+      if (own && ans.length && okA(own) && [own.a, own.b].every(v => inT(v) || ans.some(x => eqN(x, v)))) return own;      // "37 × 99 = 3,700 − 37 = 3,663"
       const e2 = mk(o2, ex.a, ex.b); if (e2 && ex.r == null && (T.match(/=/g) || []).length <= 1 && okA(e2)) return e2;
       if (!own || !(inT(own.a) && inT(own.b))) return null;
     }
@@ -144,6 +145,16 @@
           L.push({ k, look: inCol(col(p)), say: bd == null ? `${cap(PV[p][1])}: nothing to take away.<br>Write ${r}.` : `Subtract the ${PV[p][1]}: ${val[p]} − ${bd} = ${r}.<br>` + (lead ? 'We do not write 0 at the front.' : `Write ${r}.`) });
         }
       }
+    } else if (op === 'x' && F) {
+      // a decimal times one digit: each place in turn (hundredths, tenths, ones), then the point straight down
+      if (/\./.test(B) || IB > 1) return null; const D = A.replace('.', ''), bj = +B; let c = 0;
+      L.push({ k: 0, say: `Write ${sh(A)}. Write ${B} under the last digit.` });
+      for (let i = 0; i < D.length; i++) {
+        k++; const ad = +D[D.length - 1 - i], p = i - F, t = ad * bj + c, nc = Math.floor(t / 10), end = i === D.length - 1, cc = c;
+        const say = `Multiply the ${PV[p][1]}: ${ad} × ${bj} = ${ad * bj}.` + (c ? ` Add the small ${c}: ${t}.` : '') + '<br>' + (end || !nc ? `Write ${t}.` : `Write ${t % 10}. Exchange ${nc * 10} ${PV[p][1]} for ${plN(nc, p + 1)}: ${q1(nc)}.`);
+        L.push({ k, say, look: it => (it.r === 1 && it.c === m.ncol - 1 - i) || (it.r === 2 && it.k === 'given') || (cc && it.r === 3 && it.c === m.ncol - 1 - i) }); c = nc;
+      }
+      k++; L.push({ k, say: `Put the decimal point in the answer.<br>It goes straight down.` });
     } else if (op === 'x') {
       const big = IB > 1; L.push({ k: 0, say: IA > 1 || big ? 'Write ones under ones, tens under tens.' : 'Write ones under ones.' });
       const rowB = it => it.r === 2 && it.k === 'given';
@@ -201,6 +212,7 @@
     if (op === '+') return `Check: ${f(r)} − ${f(b)} = ${f(a)}.`;
     if (op === '-') return `Check: ${f(r)} + ${f(b)} = ${f(a)}.`;
     if (op === '÷') { const re = a % b; return `Check: ${b} × ${f(r)}${re ? ` + ${re}` : ''} = ${f(a)}.`; }
+    if (/\./.test(String(a))) { const F = String(a).split('.')[1].length, w = Math.round(a), p = PV[-F][1]; return w && w !== a ? `Check: ${f(a)} is close to ${w}. ${w} × ${b} = ${w * b}, close to ${f(r)}.` : `${f(Math.round(a * Math.pow(10, F)))} ${p} × ${b} = ${f(Math.round(r * Math.pow(10, F)))} ${p}.`; }
     const n = +s0.a, k = +s0.b, big = String(k).length > 1 ? k : n, sm = big === k && String(k).length > 1 ? n : k, P = [...String(big)].map((d, i, A) => +d * Math.pow(10, A.length - 1 - i)).filter(Boolean);
     return P.length > 1 ? `${andL(P.map(x => `${f(x)} × ${f(sm)}`))}: ${P.map(x => f(x * sm)).join(' + ')} = ${f(r)}.` : `Check: ${f(r)} ÷ ${f(b)} = ${f(a)}.`;
   }
@@ -214,7 +226,7 @@
     if (String(m.answer).replace(/,/g, '') !== R.replace(/,/g, '') && numV(String(m.answer).split(' ')[0]) !== +z.r) return null;
     if (z.line) L[0].say = `The missing number is ${a} ${sg} ${b}.<br>` + L[0].say.split('<br>')[0];
     const ln = z.line && z.line.map(x => typeof x === 'number' ? sh(clean(x)) : x);
-    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.`) +
+    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.`) +
       E.end(whyOf(z, S0), `${a} ${WORD[z.op]} ${b} is ${E.b(re ? `${sh(clean(z.r))}, remainder ${re}` : R)}.`);
     const steps = L.map((st, i) => ({ say: st.say, run: S => { S.mode = 'steps'; S.k = st.k; S.vals = {}; S.sel = null; S.hid = {}; }, anim: c => animate(c, i ? L[i - 1].k : -1, st) }));
     steps.push({ say: fin, run: S => { S.k = last; }, anim: c => animate(c, L[L.length - 1].k, { k: last, fin: true }) });
@@ -257,7 +269,7 @@
   }
   const def = {
     sumOf,
-    dmBeside: ctx => { const s = ctx.s; return (s.op === '÷' && s.layout !== 'short') || (s.op === '×' && String(s.b).replace(/\D/g, '').length > 1); },
+    dmBeside: ctx => { const s = ctx.s; return (s.op === '÷' && s.layout !== 'short') || (s.op === 'x' && String(s.b).replace(/\D/g, '').length > 1); },
     key: 'column', title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column', fluid: 'both', ctrlAt: 'side',
     titleFor: (key, cfg) => { if (cfg.a == null || cfg.b == null) return 'Column method'; return 'Column method: ' + String(cfg.a) + ' ' + SYM[normOp(cfg.op)] + ' ' + String(cfg.b); },
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
@@ -373,7 +385,7 @@
       const sp = !manual && m.steps[K], bodyTop = Y[1], bodyBot = Y[Y.length - 1] + H[H.length - 1];
       if (sp && K > 0) { (sp.hc || []).forEach(c => { if (c >= 0 && c < m.ncol) o += `<rect class="cm-band" x="${r1(X(c))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}"/>`; }); if (sp.hr != null) o += `<rect class="cm-band" x="${r1(X(0))}" y="${r1(Y[sp.hr])}" width="${C * m.ncol}" height="${r1(H[sp.hr])}"/>`; }
       Object.keys(s.col).forEach(id => { const mm = id.match(/^c(-?\d+)$/); if (mm && +mm[1] < m.ncol) o += `<rect x="${r1(X(+mm[1]))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}" style="fill:${s.col[id]};fill-opacity:.18" pointer-events="none"/>`; });
-      m.pv.forEach((p, c) => { if (p == null || !PV[p]) return; const on = s.hdr === c; o += `<g data-h="${c}"><rect class="cm-h${on ? ' on' : ''}" x="${r1(X(c) + 3)}" y="${r1(Y[0])}" width="${C - 6}" height="${r1(H[0])}" rx="8"/>${T(X(c) + C / 2, Y[0] + H[0] / 2, PV[p][0], PV[p][0].length > 3 ? C * 0.3 : C * 0.36, 'cm-ht')}</g>`; });
+      if (!m.dec) m.pv.forEach((p, c) => { if (p == null || !PV[p]) return; const on = s.hdr === c; o += `<g data-h="${c}"><rect class="cm-h${on ? ' on' : ''}" x="${r1(X(c) + 3)}" y="${r1(Y[0])}" width="${C - 6}" height="${r1(H[0])}" rx="8"/>${T(X(c) + C / 2, Y[0] + H[0] / 2, PV[p][0], PV[p][0].length > 3 ? C * 0.3 : C * 0.36, 'cm-ht')}</g>`; });
       m.rows.forEach((row, r) => { if (row.h !== 'big') return; const [c0, c1] = row.g || [0, m.ncol - 1]; for (let c = c0; c <= c1; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[r])}" width="${C}" height="${r1(H[r])}"/>`; });
       if (m.bracket) for (let c = -m.left; c < 0; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[m.bracket.r])}" width="${C}" height="${r1(H[m.bracket.r])}"/>`;
       if (sp && K > 0) m.items.forEach(it => { if (it.s !== K && it.x !== K) return; const b = boxOf(it, g); o += `<rect class="cm-new" x="${r1(b[0])}" y="${r1(b[1])}" width="${r1(b[2])}" height="${r1(b[3])}" rx="6"/>`; });
