@@ -294,6 +294,20 @@
     const v = S.marks[0].v, st = Math.pow(10, -dpl(rnd(v))), r = (v - S.a) / S.step; if (Math.abs(r - Math.round(r)) < 1e-6) return C;
     const a = rnd(Math.floor(v / (10 * st) + 1e-9) * 10 * st); return Object.assign({}, C, { from: a, to: rnd(a + 10 * st), step: st, decimals: dpl(rnd(v)), labels: 'ends' });
   }
+  // does the plan end on what the problem asks (the same form: 3/6 is not 1/2, a decimal is not a fraction)? If not: no plan
+  const DEN = { half: 2, halves: 2, third: 3, fourth: 4, quarter: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, twelfth: 12, hundredth: 100, thousandth: 1000 };
+  function answers(c) {
+    const p = c._p, Q = problem(); if (!Q) return true; const W = Q.words, An = Q.ans, E = p.E;
+    if ((p.jumps || []).some(j => /^[a-z]$/.test(j.t || ''))) return false;
+    if (E && E.op && E.op[0] === '÷' && E.miss > 0 && p.rem) return false; if (E && E.rem && E.miss > 0) return false;
+    if (/(longer|taller|heavier|shorter) than/i.test(W) && /\d ?cm/.test(W) && /\d ?m\b/.test(W)) return false;
+    if (['part', 'read', 'total', 'land'].includes(p.kind) && !E && /which is (greater|less|smaller|bigger)|greater fraction|write (<|>)|compare\. |most common|simplify/i.test(W)) return false;
+    if (p.kind !== 'read') return true;
+    if (/difference|same amount|split each|equivalent|circle the improper/i.test(W)) return false;
+    const st = p.st, frac = (c.den > 1 || /\//.test(String(c.step || ''))) , dens = [...An.matchAll(/\d\s*\/\s*(\d+)/g)].map(m => +m[1]).concat([...An.matchAll(/\b(half|halves|third|fourth|quarter|fifth|sixth|seventh|eighth|ninth|tenth|twelfth|hundredth|thousandth)s?\b/gi)].map(m => DEN[m[1].toLowerCase()])), dec = /\d\.\d/.test(An);
+    if (frac) { const d = Math.round(1 / (st || 1)); return dens.length ? dens.includes(d) : !dec; }
+    return !(st < 1 && dens.length && !dec);
+  }
   function think(C, P) {
     const Q = problem(); if (!Q) return null;
     C = finer(C, Q);
@@ -667,7 +681,7 @@
     key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
     demo,
     // the problem's own numbers, the answer hidden (22 Dec): think() makes the line for the problem on screen
-    fromProb(c, P) { if (c._p) return c; try { return think(c, P) || null; } catch (e) { return null; } },
+    fromProb(c, P) { if (c._p) return c; try { const t = think(c, P); return t && answers(t) ? t : null; } catch (e) { return null; } },
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
