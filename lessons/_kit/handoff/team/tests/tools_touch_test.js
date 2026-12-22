@@ -35,6 +35,11 @@
 //     complete the "?" row, how many circles, a half circle), the no-plan guard, the pictures match the problem, Try it (real
 //     taps build a row, the right side of a space makes a half, gentle hints; count by the key, then pick; the longer row;
 //     each row, then the total), new pictures and hops animated (nothing moves with reduced motion).
+//  21. Geoboard Show me plans (perimeter with jump arcs, cm or units; sides and corners / vertices; right angles; the name;
+//     draw a shape; a line N spaces long; 1 horizontal and 1 vertical line), the no-plan guard (the answer is not the band's,
+//     a slanted side with no length, claims, area, a set-up from another problem), Try it (real taps stretch the band, the
+//     first peg closes it, gentle hints "That is 3 by 2. Make it 4 by 2.", a colour swatch), the free board with no plan,
+//     the picture fits its room beside the slide, new parts pop in (nothing moves with reduced motion).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -1922,6 +1927,235 @@ async function picturegraphDemo(b) {
 }
 
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
+async function geoboardDemo(b) {
+  if (!KEYS.includes('geoboard')) return;
+  console.log('21. Geoboard: Show me plans (perimeter with jump arcs, sides and corners, right angles, the name, draw a shape, a line, 1 of each line), the no-plan guard, Try it (real taps stretch the band, the first peg closes it, gentle hints), the picture fits its room, new parts pop in');
+  const { ctx, p } = await open(b); await tool(p, 'geoboard');
+  const GB = (size, ...shapes) => Object.assign({ k: 'geoboard', size }, shapes.length ? { shapes } : {});
+  const R42 = GB(5, [[0, 0], [4, 0], [4, 2], [0, 2]]), SQ3 = GB(5, [[0, 0], [3, 0], [3, 3], [0, 3]]), TRI = GB(5, [[0, 0], [4, 0], [2, 3]]);
+  const HEX = GB(5, [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]), PEN = GB(6, [[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]);
+  const CASES = [
+    // perimeter (G2 What is perimeter: = 1 cm; units when the problem gives no unit)
+    ['Find the perimeter. = 1 cm', '12 cm (4 + 2 + 4 + 2)', R42, { kind: 'perim', n: 4, last: 'Add all 4 sides: 4 + 2 + 4 + 2. 12 cm.', eq: ['12 cm'], hops: true }],
+    ['What is the perimeter of the square?', '12 units', SQ3, { kind: 'perim', n: 4, last: '3 + 3 + 3 + 3. 12 units.', eq: ['12 units'], hops: true }],
+    // sides and corners (K build and draw shapes; vertices when the problem says vertices)
+    ['Count the sides', '3', TRI, { kind: 'sides', n: 3, last: '3 sides and 3 corners. A triangle.', eq: ['3'] }],
+    ['How many sides and vertices?', '6 sides, 6 vertices', HEX, { kind: 'sides', n: 3, last: '6 sides and 6 vertices. A hexagon.', eq: ['6', '6'] }],
+    ['How many sides?', '5', PEN, { kind: 'sides', n: 3, last: '5 sides and 5 corners. A pentagon.', eq: ['5'] }],
+    // right angles, the name
+    ['How many right angles does a rectangle have?', '4', GB(6, [[0, 0], [4, 0], [4, 2], [0, 2]]), { kind: 'angles', n: 2, last: '4 right angles.', eq: ['4'] }],
+    ['Name the shape.', 'triangle', GB(6, [[0, 0], [4, 0], [2, 3]]), { kind: 'name', n: 3, last: 'It is a triangle.', eq: ['triangle'] }],
+    ['Name the shape.', 'square', SQ3, { kind: 'name', n: 3, last: '4 equal sides, 4 right angles. It is a square.', eq: ['square'] }],
+    ['Name the shape.', 'rectangle', SQ3, { kind: 'name', n: 3, last: 'It is a rectangle.', eq: ['rectangle'], not: /long sides|short sides/ }],
+    // draw a shape, a line, 1 of each line (G2 horizontal and vertical)
+    ['Draw a hexagon.', '', HEX, { kind: 'draw', n: 3, last: '6 sides and 6 corners. A hexagon.', eq: ['6 sides'] }],
+    ['Draw a horizontal line 4 squares long', '', GB(6), { kind: 'line', n: 3, last: 'The band goes across: 1, 2, 3, 4. A horizontal line.', eq: ['horizontal'], hops: true }],
+    ['Draw a vertical line.', '', GB(5), { kind: 'line', n: 3, last: 'A vertical line.', eq: ['vertical'] }],
+    ['Draw 1 horizontal line and 1 vertical line.', '', GB(5), { kind: 'hv', n: 3, last: '1 horizontal line and 1 vertical line.', eq: ['1', '1'] }],
+    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, area, a set-up from another problem
+    ['Find the perimeter.', '14 cm', R42, null],
+    ['Find the perimeter of the triangle.', '12', TRI, null],
+    ['Esraa says: “Only shape A is a hexagon.” Circle True or False.', 'True', HEX, null],
+    ['Find the area.', '8 square units', R42, null],
+    ['4 × 5 cm = 20 cm', '', GB(6), null],
+    ['What is the best name for this shape?', 'rhombus', GB(5, [[2, 0], [4, 2], [2, 4], [0, 2]]), null],
+    ['Make a rectangle with a perimeter of 10 units.', '', GB(5), null],
+    ['Perimeter means: the distance around, or the space inside?', '', GB(5, [[0, 0], [4, 0], [4, 3], [0, 3]]), null],
+    ['Name the shape.', 'pentagon', TRI, null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.geoboard, P = { text, ex: TK.probExpr(text), ans: (answer.match(/\d+/g) || []).map(Number), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say));
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no sum with the total, no read-out, no blue answer in the words
+      const early = pics.slice(0, -1).some(V => V.ro != null || (V.sum || []).some(([, k]) => k === 'b')) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), hops: pics.some(V => (V.hops || []).length > 0), tr: !!plan.tr };
+    }, [text, answer, cfg]);
+    const tag = `geoboard "${text.slice(0, 40)}" (${JSON.stringify(cfg.shapes || cfg.size)}, "${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    if (want.not) ok(!r.says.some(x => want.not.test(x)), `${tag}: never says ${want.not} (${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.echo && r.echo.split(/[.!?:]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early, `${tag}: the answer shows only at the last step`);
+    if (want.hops) ok(r.hops, `${tag}: jump arcs count the spaces`);
+    ok(r.anim && r.tr, `${tag}: each step after the first animates; Try it has a task`);
+  }
+  // Try it on the live tool: real taps (the mouse, through the tool's gestures)
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('geoboard'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; S.rev = {}; S.all = false; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.loaded = true; c.leaveSteps && c.leaveSteps(); c.draw(); await sleep(80);
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('geoboard'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), head: c.v.mrow ? (c.root.querySelector('.gbx-eq') || {}).textContent || '' : '', target: d.tryTarget(c) }); }, [C]);
+  const clickPeg = async q => { const r = await p.evaluate(([C, q]) => { const el = eval(C)('geoboard').v.box.querySelector(`[data-peg="${q[0]},${q[1]}"] .gb-phit`); if (!el) return null; const b = el.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, q]); if (!r) return false; await p.mouse.click(r[0], r[1]); await p.waitForTimeout(140); return true; };
+  // the rectangle: a 3 by 2 band gets "That is 3 by 2. Make it 4 by 2.", Clear, then the 4 by 2 band is right
+  let s0 = await cfgP(R42, { text: 'Find the perimeter. = 1 cm', ans: [12], gives: [], answer: '12 cm (4 + 2 + 4 + 2)' });
+  const t0 = await state();
+  ok(s0.plan && s0.tr && s0.tr.mode === 'rect' && t0.tryBands.length === 0 && /Make a rectangle: 4 by 2/.test(t0.head) && /Tap pegs to stretch the band/.test(t0.card), `geoboard Try it: an empty board, "Make a rectangle: 4 by 2", the card says to tap pegs ("${t0.head}" / "${t0.card.slice(0, 80)}")`);
+  for (const q of [[0, 0], [3, 0], [3, 2]]) await clickPeg(q); const t1 = await state();
+  ok(t1.tryDraft && t1.tryDraft.length === 3 && t1.tryBands.length === 0, `geoboard Try it: real taps stretch the band peg by peg (${JSON.stringify(t1.tryDraft)})`);
+  for (const q of [[0, 2], [0, 0]]) await clickPeg(q); const t2 = await state();
+  ok(t2.tryBands.length === 1 && !t2.done && t2.hint === 'That is 3 by 2. Make it 4 by 2.' && /That is 3 by 2/.test(t2.card), `geoboard Try it: the first peg closes it; a 3 by 2 band gets a gentle hint ("${t2.hint}")`);
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'), k = c.v.bar.querySelector('[data-t="clear"]'); if (k) k.click(); }, [C]); await p.waitForTimeout(120);
+  const t3 = await state();
+  for (const q of t3.target || []) await clickPeg(q); const t4 = await state();
+  ok(t3.tryBands.length === 0 && t4.done && /Yes!/.test(t4.card) && /12 cm/.test(t4.head), `geoboard Try it: Clear, then the 4 by 2 band is right: Yes!, the answer in the strip (${t3.tryBands.length}, ${t4.done}, "${t4.head}")`);
+  // a line: 3 spaces gets "That line is 3 spaces. Make it 4."; 4 spaces is right
+  s0 = await cfgP(GB(6), { text: 'Draw a horizontal line 4 squares long', ans: [4], gives: [], answer: '' });
+  await clickPeg([0, 2]); await clickPeg([3, 2]); const u1 = await state();
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'); c.act(() => { c.s.tr.bands = []; c.s.tr.dr = null; c.s.tr.hint = ''; }); }, [C]); await p.waitForTimeout(80);
+  for (const q of (await state()).target) await clickPeg(q); const u2 = await state();
+  ok(s0.kind === 'line' && u1.hint === 'That line is 3 spaces. Make it 4.' && !u1.done && u2.done, `geoboard Try it line: 2 pegs make a line; 3 spaces gets a hint, 4 is right ("${u1.hint}", ${u2.done})`);
+  // a colour swatch colours the next band
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'), el = c.v.box.querySelector('[data-sw="purple"]'); if (el) c.def.tap(c, el, el.getBoundingClientRect()); }, [C]); await p.waitForTimeout(80);
+  ok((await state()).pc === 'purple', `geoboard Try it: a colour swatch picks the band's colour`);
+  // no plan: the free board, its old moves (a tap on pegs makes a band)
+  s0 = await cfgP(GB(5), { text: 'Make a rectangle with a perimeter of 10 units.', ans: [10], gives: [], answer: '' });
+  for (const q of [[0, 0], [2, 0], [2, 3], [0, 0]]) await clickPeg(q); const f1 = await state();
+  ok(!s0.plan && f1.bands.length === 1 && f1.bands[0].sides === 3, `geoboard no plan: the free board, taps on pegs make a band (${f1.bands.length}, ${f1.bands[0] && f1.bands[0].sides} sides)`);
+  ok(!p.errs.length, `geoboard plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'); c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // Show me on a real problem (G2 What is perimeter, slide 21): the picture fits its room beside the slide; step 2's arcs
+  // pop in (Web Animations), with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'geoboard');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('geoboard'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [4, 2], [0, 2]]] }, c); S.col = {}; S.ink = []; S.rev = {}; S.all = false; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Find the perimeter. = 1 cm', ans: [12], gives: [], answer: '12 cm (4 + 2 + 4 + 2)' }); c.stp = null; c.mode = 'try'; c.loaded = true; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(150);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(120);
+      const run = document.getAnimations().filter(x => x.playState === 'running').length, hops = c.v.box.querySelectorAll('[data-id^="h0"], [data-id^="h1"]').length;
+      for (let i = 0; i < 3; i++) { if (nx()) nx().click(); await sleep(60); }
+      await sleep(1500);
+      const svg = c.svg(), sb = svg.getBoundingClientRect(), dm = c.v.dm.getBoundingClientRect(), pic = c.v.pic.getBoundingClientRect();
+      return { sw: !!sw, run, hops, all: !!c.s.all, tall: c.root.classList.contains('wy-tall'), over: sb.bottom > dm.top + 2 && sb.top < dm.bottom && dm.height > 0, svgH: sb.height, picH: pic.height,
+        sum: [...svg.querySelectorAll('[data-id="sum"] text')].map(x => x.textContent).join('').replace(/\s+/g, '') };
+    }, [C]);
+    const tag = `geoboard Show me${rm ? ' (reduced motion)' : ''}`;
+    ok(a.sw && a.hops > 0, `${tag}: step 2 draws jump arcs (${a.hops})`);
+    if (!rm) ok(a.run > 0, `${tag}: new parts pop in (${a.run} running)`); else ok(a.run === 0, `${tag}: nothing moves (${a.run} running)`);
+    ok(a.all && a.sum === '4+2+4+2=12', `${tag}: the last step is the answer, 4 + 2 + 4 + 2 = 12 (${a.sum})`);
+    ok(!a.tall && !a.over, `${tag}: the picture fits its room and never covers the step card (tall ${a.tall}, over ${a.over})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+// ---------------------------------------------------------------- 22: the multiplication chart and the 1 to 100 chart
+async function chartDemo(b) {
+  if (!KEYS.includes('multchart') && !KEYS.includes('hundred')) return;
+  console.log('22. Multiplication chart and 1 to 100 chart: a Show me plan for every kind of problem, no plan when the numbers do not agree with the answer, each step animates and lands on the still picture');
+  const { ctx, p } = await open(b); if (KEYS.includes('multchart')) await tool(p, 'multchart'); else await tool(p, 'hundred');
+  const M = o => Object.assign({ k: 'multchart' }, o), H = o => Object.assign({ k: 'hundred' }, o);
+  // [text, answer, set-up, want: { kind, n steps, last words, eq answer boxes, blue: the numbers marked blue at the end }]
+  const CASES = [
+    ['7 × 9 =', '', M({ hit: [7, 9] }), { kind: 'mul', n: 3, last: 'So 7 × 9 = 63.', eq: ['63'], blue: [63] }],
+    ['Find the missing number. 6 × ? = 24', '4', M(), { kind: 'miss', n: 3, last: 'So 6 × 4 = 24.', eq: ['4'], blue: [4] }],
+    ['36 ÷ 4 =', '9', M(), { kind: 'div', n: 3, last: 'So 36 ÷ 4 = 9.', eq: ['9'], blue: [9] }],
+    ['26 ÷ 4 =', '6 r 2', M(), { kind: 'rem', n: 4, last: 'So 26 ÷ 4 = 6 r 2.', eq: ['6 r 2'], blue: [6] }],
+    ['4 × 30 =', '120', M(), { kind: 'tens', n: 3, last: '12 × 10 = 120.', eq: ['120'], blue: [12] }],
+    ['5,600 ÷ 80 =', '70', M(), { kind: 'dtens', n: 3, last: 'So 5,600 ÷ 80 = 70.', eq: ['70'], blue: [] }],
+    ['Work out 2 × 9 × 5.', '2 × 5 = 10. 10 × 9 = 90.', M(), { kind: 'chain', n: 4, last: 'So 2 × 9 × 5 = 90.', eq: ['90'], blue: [90] }],
+    ['5 shirts. 2 shorts. How many outfits? ? × ? = ', '5 × 2 = 10', M(), { kind: 'mul', n: 3, last: 'So 5 × 2 = 10.', eq: ['10'], blue: [10] }],
+    ['Circle all the multiples of 9. a) 27b) 36c) 49d) 72', 'a) 27, b) 36 and d) 72', M(), { kind: 'list', n: 3, last: 'The numbers are 27 36 72.', eq: [], blue: [27, 36, 72] }],
+    ['Find the first common multiple of 8 and 12.', '24 (the next is 48)', M(), { kind: 'common', n: 3, last: 'both columns: 24.', eq: ['24'], blue: [24, 24] }],
+    ['Is 24 a multiple of 6?', 'Yes', M(), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Is 51 a multiple of 6?', 'No', M(), { kind: 'is', n: 3, last: 'No, 51 is not a multiple of 6.', eq: ['No'], blue: [] }],
+    ['Find all the factor pairs of 24.', '1 × 24, 2 × 12, 3 × 8, 4 × 6', M(), { kind: 'pairs', n: 4, last: 'All the pairs: 1 × 24 2 × 12 3 × 8 4 × 6.', eq: [], blue: [24, 24, 24] }],
+    ['7 × 9 =', '64', M({ hit: [7, 9] }), null],
+    ['Is 24 a multiple of 6?', 'No', M(), null],
+    ['Find the area.', '24 cm²', M(), null],
+    ['Is 96 a multiple of 4?', 'Yes', M(), null],
+    ['Count in 5s: 5, 10, 15,', '20', H({}), { kind: 'seq', n: 2, last: '15 and 5 more is 20.', eq: [], blue: [20] }],
+    ['Fill in the missing numbers. 605436', '48, 42, 30', H({ multiples: 6 }), { kind: 'seq', n: 4, last: '36 and 6 less is 30.', eq: [], blue: [30, 42, 48] }],
+    ['Start at 71. Subtract 4 each time.', '67, 63, 59', H({}), { kind: 'seq', n: 4, last: '63 and 4 less is 59.', eq: [], blue: [59, 63, 67] }],
+    ['24 + 23 =', '47', H({}), { kind: 'add', n: 4, last: 'So 24 + 23 = 47.', eq: ['47'], blue: [47] }],
+    ['60 − 24 =', '36', H({}), { kind: 'sub', n: 4, last: 'So 60 − 24 = 36.', eq: ['36'], blue: [36] }],
+    ['What is 10 more than 32?', '42', H({}), { kind: 'more', n: 3, last: '10 more than 32 is 42.', eq: ['42'], blue: [42] }],
+    ['I say 10. You say the next number. 10?', '11', H({}), { kind: 'next', n: 3, last: '11 comes after 10.', eq: ['11'], blue: [11] }],
+    ['2 tens and 6 ones. How many?', '26', H({}), { kind: 'place', n: 3, last: '2 tens and 6 ones is 26.', eq: ['26'], blue: [26] }],
+    ['Which number is fifty? Circle. 1550', '', H({}), { kind: 'place', n: 2, last: '5 tens is 50.', eq: ['50'], blue: [50] }],
+    ['Circle the smaller number. 4664', '46', H({}), { kind: 'bigger', n: 3, last: 'So 46 is the smaller number.', eq: ['46'], blue: [46] }],
+    ['Is 38 odd or even?', 'even', H({}), { kind: 'oddeven', n: 3, last: '38 is even.', eq: ['even'], blue: [38] }],
+    ['Circle the multiples of 6: 12, 16, 24, 32, 36', '12, 24, 36', H({}), { kind: 'multiples', n: 3, last: 'Not multiples: 16, 32.', eq: [], blue: [12, 24, 36] }],
+    ['Find the first common multiple of 8 and 12.', '24', H({}), { kind: 'common', n: 3, last: 'In both counts: 24.', eq: ['24'], blue: [24] }],
+    ['Is 24 a multiple of 6?', 'Yes', H({}), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Write the prime numbers to 30.', '2, 3, 5, 7, 11, 13, 17, 19, 23, 29', H({}), { kind: 'primes', n: 4, last: 'The prime numbers to 30 are 2 3 5 7 11 13 17 19 23 29.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
+    ['24 + 23 =', '48', H({}), null],
+    ['Is 38 odd or even?', 'odd', H({}), null],
+    ['Count the dots in the ten frame.', '', H({}), null],
+    ['Circle the bigger number. 3663', '36', H({}), null],
+  ].filter(c => KEYS.includes(c[2].k));
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs[cfg.k], P = { text, ex: TK.probExpr(text), ans: TK.numsIn(answer), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = []; S0.rev = S0.rev || {};
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, mode: 'show' }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); };
+      const blue = () => cfg.k === 'hundred' ? Object.keys(S.sh).filter(v => S.sh[v] === '#1857b8').map(Number)
+        : Object.keys(S.mk || {}).filter(k => S.mk[k] === 'a').map(k => { const [r, c] = k.split('_').map(Number); return r && c ? r * c : r || c; }).concat(S.hit && S.rev.p ? [S.hit[0] * S.hit[1]] : []);
+      const pics = plan.steps.map(st => { st.run(S); return blue(); }), says = plan.steps.map(st => txt(st.say));
+      const eqA = on => { el.innerHTML = plan.eq(on); return [...el.querySelectorAll('.eq-a')].map(x => x.textContent); }, eq0 = eqA(false), eq1 = eqA(true);
+      el.innerHTML = plan.steps[plan.steps.length - 1].say; const x = el.querySelector('.dm-echo');
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0, eq1, blue: pics[pics.length - 1].sort((a, b) => a - b), echo: x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [text, answer, cfg]);
+    const tag = `${cfg.k} "${text.slice(0, 44)}" ("${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the answer box is empty, then ${JSON.stringify(want.eq)} (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(JSON.stringify(r.blue) === JSON.stringify(want.blue), `${tag}: blue at the end: ${want.blue} (${r.blue})`);
+  }
+  ok(!p.errs.length, `chart plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the live tool: each step moves, then stands exactly as the still picture; with reduced motion nothing moves
+  const LIVE = [['multchart', { k: 'multchart', hit: [7, 9] }, '7 × 9 =', '63'], ['hundred', { k: 'hundred' }, '24 + 23 =', '47']].filter(x => KEYS.includes(x[0]));
+  for (const [k, cfg, text, answer] of LIVE) {
+    const still = [];
+    for (const rm of [true, false]) {
+      const o = await open(b, { rm }); await tool(o.p, k);
+      const a = await o.p.evaluate(async ([C, k, cfg, text, answer]) => {
+        const c = eval(C)(k), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = [];
+        const S = d.init(cfg, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S);
+        c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text, ans: window.AwsajTK.numsIn(answer), gives: [], answer }); c.stp = null; c.mode = 'try'; c.loaded = cfg; c.draw();
+        c.v.mrow.querySelector('[data-mode="show"]').click();
+        for (let i = 0; i < c.dplan.steps.length; i++) {
+          if (i) c.v.dm.querySelector('[data-dm="next"]').click();
+          let run = 0; for (let j = 0; j < 8; j++) { await sleep(50); const svg = c.svg(); run = Math.max(run, svg.getAnimations({ subtree: true }).filter(x => x.playState === 'running').length + svg.querySelectorAll('.mo-x').length); }
+          for (let j = 0; j < 70 && (c.svg().querySelector('.mo-x') || c.svg().getAnimations({ subtree: true }).some(x => x.playState === 'running')); j++) await sleep(60);
+          await sleep(60); const e = c.svg().cloneNode(true);
+          out.push({ run, left: e.querySelectorAll('.mo-x').length, pic: [...e.querySelectorAll('rect, circle, text, path')].map(x => [x.tagName, x.getAttribute('class'), x.getAttribute('fill'), x.textContent, x.style.opacity].join('|')).join('\n') });
+        }
+        return out;
+      }, [C, k, cfg, text, answer]);
+      const tag = `${k} Show me ${text}${rm ? ' (reduced motion)' : ''}`;
+      if (rm) { a.forEach(x => still.push(x.pic)); ok(a.every(x => !x.run), `${tag}: nothing moves (${a.map(x => x.run)})`); }
+      else { ok(a.every(x => x.run > 0), `${tag}: every step moves (${a.map(x => x.run)})`); ok(a.every((x, i) => !x.left && x.pic === still[i]), `${tag}: each step ends on the still picture`); }
+      ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+      await o.ctx.close();
+    }
+  }
+}
+
 async function shots(b) {
   if (!SHOTS) return;
   // one tool's shots; a crashed page (a long run) is tried once more
@@ -1944,7 +2178,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

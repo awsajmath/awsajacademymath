@@ -36,6 +36,9 @@ html[data-tk-theme="dark"] .wyt .b10-hb { fill: var(--muted); }
 .wyt .b10-xch { cursor: pointer; } .wyt .b10-xch rect { fill: var(--accent); } .wyt .b10-xch .b10-xt { fill: var(--accent-ink); }
 .wyt .b10-sep { stroke: var(--line); stroke-width: 3; stroke-dasharray: 10 8; pointer-events: none; }
 .wyt .b10-dot { fill: var(--ink); pointer-events: none; }
+/* the written column in the empty space under the buttons: it takes only the room that is left (never makes the column scroll) */
+.wyt.wy-side > .b10-wside { grid-column: 1; grid-row: 6; position: relative; min-height: 0; overflow: hidden; }
+.wyt > .b10-wside svg { position: absolute; left: 14px; right: 14px; top: 10px; bottom: 10px; width: calc(100% - 28px); height: calc(100% - 20px); max-height: 340px; }
 .wyt .b10-wc { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
 .wyt .b10-wd { cursor: pointer; } .wyt .b10-wd.hi .b10-hit { fill: var(--accent); fill-opacity: .18; }
 .wyt .b10-carry { fill: var(--p1-carry); } .wyt .b10-ans { fill: var(--p1-ans); }
