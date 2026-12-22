@@ -23214,10 +23214,9 @@
      Kinds: read (Roman to number: "Write the numbers. IV = VI =", "What number is XLVI? XL = VI = XLVI =", "What number is
      LXXVI? 50 + 10 + 10 + 5 + 1 =", "Write XIV as a number.", the Warm-up "XI =", a card picture of letters "Eman lives at
      this number."), write (number to Roman: "Write 94 in Roman numerals. 90 = 4 = 94 =", "Write each number in Roman numerals.
-     7 = 12 = 23 =", a card table of numbers "Write in Roman numerals."), table (the card's Number / Words / Roman numeral table:
+     7 = 12 = 23 =", a card table of numbers "Write in Roman numerals."), pick (Check "What number is IV? 4 or 6?"), table (the card's Number / Words / Roman numeral table:
      one row to write, one to read), compare ("Write <, > or =. CCXL CCLX").
-     Left out: a numeral or number that is one letter (V, X, 10, 500: a key fact, the picture would give it), letter values,
-     Circle/choices (IV? 4 or 6?), True or False, says, Explain, missing numerals in a list, function machines, sums and
+     Left out: a card where every numeral or number is one letter (V, X, 10, 500: key facts), letter values, Circle, True or False, says, Explain, missing numerals in a list, function machines, sums and
      stories with Roman numerals, clocks. Only in a Roman numerals lesson or a Warm-up tagged Roman numerals.
      Make it: sticks laid as I, V, X and letter cards for L, C, D, M, each value put under it, a small one before a big one
      takes away (gold bracket); to write: base-10 blocks or cubes split into parts and the key cards. See it: the numeral split
@@ -23246,19 +23245,24 @@
   const romAnd = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
   const romT = (x, y, s, o) => { o = o || {}; return `<text x="${x}" y="${y}" font-family="Georgia,'Times New Roman',serif" font-size="${o.size || 32}" font-weight="700" fill="${o.fill || INK}" text-anchor="${o.anchor || 'middle'}" dominant-baseline="middle">${s}</text>`; };
   const romAsk = (x, y) => `<rect x="${x - 24}" y="${y - 22}" width="48" height="44" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.4"/>` + txt(x, y + 1, '?', { size: 28, w: 800, fill: GOLD });
-  // See it (read): R split into its parts, each part's value under it, then = ?
-  function romReadPic(R) {
-    const G = romGroups(R), ws = G.map(g => Math.max(g.length * 25 + 30, romExpr(g).length * 10.5 + 22));
-    let x = 24, s = '';
-    G.forEach((g, i) => { const w = ws[i], cx = x + w / 2;
+  // every picture of a problem has one size, and a row for each numeral at one place; a part of a picture is {s, w, h}
+  const romOut = a => { let y = 0, s = ''; const w = Math.max(...a.map(b => b.w)); a.forEach(b => { s += y ? `<g transform="translate(0 ${y})">${b.s}</g>` : b.s; y += b.h; });
+    const k = Math.max(1, Math.min(1.6, 640 / w, 470 / y)); return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${y}" width="${Math.round(w * k)}" height="${Math.round(y * k)}" class="cpa-svg" role="img">${s}</svg>`; };
+  // See it (read): st 0 the numeral; 1 split into its parts; 2 each part's value under it, then = ? (one key letter: "on the key")
+  function romReadRow(R, st) {
+    const G = romGroups(R), solo = R.length === 1, ex = g => solo ? 'on the key' : romExpr(g), ws = G.map(g => Math.max(g.length * 25 + 30, ex(g).length * 10.5 + 22));
+    let x = 24, s = '', W = ws.reduce((a, b) => a + b, 0) + 34 * (G.length - 1);
+    if (st < 1 && G.length > 1) s += `<rect x="24" y="18" width="${R.length * 25 + 40}" height="56" rx="8" fill="#FDECEC" stroke="${RED}" stroke-width="3"/>` + romT(24 + (R.length * 25 + 40) / 2, 48, R, { fill: RED });
+    else G.forEach((g, i) => { const w = ws[i], cx = x + w / 2;
       s += `<rect x="${x}" y="18" width="${w}" height="56" rx="8" fill="#FDECEC" stroke="${RED}" stroke-width="3"/>` + romT(cx, 48, g, { fill: RED });
-      s += `<path d="M${x + 6} 84Q${cx} 96 ${x + w - 6} 84" fill="none" stroke="${MUTE}" stroke-width="2"/>` + txt(cx, 114, romExpr(g), { size: 20, w: 600 });
-      x += w; if (i < G.length - 1) { s += txt(x + 17, 114, '+', { size: 26, fill: GOLD }); x += 34; } });
-    s += txt(x + 22, 114, '=', { size: 28 }) + romAsk(x + 70, 114);
-    return { s, w: Math.round(x + 110) };
+      if (st >= 2) s += `<path d="M${x + 6} 84Q${cx} 96 ${x + w - 6} 84" fill="none" stroke="${MUTE}" stroke-width="2"/>` + txt(cx, 114, ex(g), { size: solo ? 17 : 20, w: 600, fill: solo ? '#5F6B7A' : INK });
+      x += w; if (i < G.length - 1) { if (st >= 2) s += txt(x + 17, 114, '+', { size: 26, fill: GOLD }); x += 34; } });
+    if (st >= 2) s += txt(24 + W + 22, 114, '=', { size: 28 }) + romAsk(24 + W + 70, 114);
+    return { s, w: Math.round(24 + W + 110), h: 146 };
   }
-  // all the numerals, one row each
-  const romReadPics = Rs => { const B = Rs.map(romReadPic); return svg(Math.max(...B.map(b => b.w)), 146 * B.length, B.map((b, i) => `<g transform="translate(0 ${146 * i})">${b.s}</g>`).join('')); };
+  // rows laid side by side while they fit (640 wide); each keeps its place in every step
+  function romFlow(B) { const L = []; B.forEach(b => { const c = L[L.length - 1]; if (c && c.w + 24 + b.w <= 640) { c.s += `<g transform="translate(${c.w + 24} 0)">${b.s}</g>`; c.w += 24 + b.w; } else L.push({ s: b.s, w: b.w, h: b.h }); }); return L; }
+  const romReadAll = (Rs, st) => romFlow(Rs.map((r, i) => romReadRow(r, st[i])));   // st: a state for each numeral
   // the key: letter cards with their values, up to the biggest letter the number needs
   function romKey(x, y, top) {
     let s = txt(x, y + 32, 'Key', { size: 18, anchor: 'start', fill: '#5F6B7A' }); x += 46;
@@ -23266,43 +23270,57 @@
     return { s, x };
   }
   const romTop = n => { const P = romParts(n); let t = 0; P.forEach(p => { const d = String(p.v)[0], u = p.v / +d, need = +d === 9 ? u * 10 : +d >= 4 ? u * 5 : u; t = Math.max(t, ROM_L.indexOf(romTo(need))); }); return t; };
-  // See it (write): N split into place value parts, each part's sum of key values under it, a gold ? for its letters; the key below
-  function romWritePic(N) {
-    const P = romParts(N), ws = P.map(p => Math.max(String(fmt(p.v)).length * 20 + 26, p.e.length * 10 + 20, 60));
-    const nw = Math.max(44, fmt(N).length * 20 + 20), solo = P.length === 1;
-    let s = solo ? '' : box(20 + nw / 2, 46, fmt(N), RED), x = solo ? 20 : 20 + nw + 14;
-    if (solo || P.length > 1) { if (!solo) { s += txt(x + 12, 46, '=', { size: 28 }); x += 34; }
-      P.forEach((p, i) => { const w = ws[i], cx = x + w / 2;
-        s += box(cx, 46, fmt(p.v), solo ? RED : BLUE, 26);
-        if (p.e) s += txt(cx, 98, p.e, { size: 19, w: 600 });
-        s += `<path d="M${cx} ${p.e ? 112 : 74}V128" stroke="${MUTE}" stroke-width="2"/>` + romAsk(cx, 150);
-        x += w; if (i < P.length - 1) { s += txt(x + 14, 46, '+', { size: 26, fill: GOLD }); x += 28; } });
-    } else { s += romAsk(x + 30, 46); x += 60; }
-    return { s, w: Math.round(x + 20) };
+  const romFirst = (x, y) => txt(x, y, 'smaller first', { size: 16, fill: '#6E4300' });   // under a part that subtracts
+  const romKeyRow = top => { const K = romKey(20, 8, top); return { s: K.s, w: K.x + 20, h: 80 }; };
+  // See it (write): st 0 the number; 1 split into place value parts; 2 each part's sum of key values and a gold ? for its letters (one key value: "on the key"); 3 the note "smaller first"
+  function romWriteRow(N, st) {
+    const P = romParts(N), solo = P.length === 1, ex = q => q.e || (solo ? 'on the key' : ''), ws = P.map(q => Math.max(String(fmt(q.v)).length * 20 + 26, ex(q).length * 10 + 20, /−/.test(q.e) ? 104 : 60)), nw = Math.max(44, fmt(N).length * 20 + 20);
+    let s = solo ? '' : box(20 + nw / 2, 32, fmt(N), RED), x = solo ? 20 : 20 + nw + 48;
+    if (!solo && st >= 1) s += txt(x - 22, 32, '=', { size: 28 });
+    P.forEach((q, i) => { const w = ws[i], cx = x + w / 2; x += w;
+      if (st >= 1 || solo) s += box(cx, 32, fmt(q.v), solo ? RED : BLUE, 26);
+      if (st >= 2) s += (ex(q) ? txt(cx, 76, ex(q), { size: q.e ? 19 : 16, w: 600, fill: q.e ? INK : '#5F6B7A' }) : '') + `<path d="M${cx} ${ex(q) ? 88 : 60}V100" stroke="${MUTE}" stroke-width="2"/>` + romAsk(cx, 124) + (st >= 3 && /−/.test(q.e) ? romFirst(cx, 160) : '');
+      if (i < P.length - 1) { if (st >= 1) s += txt(x + 14, 32, '+', { size: 26, fill: GOLD }); x += 28; } });
+    return { s, w: Math.round(x + 20), h: 172 };
   }
-  // all the numbers, one row each, and the key below
-  const romWritePics = Ns => { const B = Ns.map(romWritePic), K = romKey(20, 184 * B.length + 6, Math.max(...Ns.map(romTop)));
-    return svg(Math.max(K.x + 20, ...B.map(b => b.w)), 184 * B.length + 84, B.map((b, i) => `<g transform="translate(0 ${184 * i})">${b.s}</g>`).join('') + K.s); };
-  // Make it (write): N in base-10 blocks, one group per place value part, the part under each group
-  function romBlocks(N) {
-    const P = romParts(N); let x = 20, s = '';
-    P.forEach(p => { const d = +String(p.v)[0], u = p.v / d, x0 = x;
-      for (let i = 0; i < d; i++) { const c = i % 5, r = Math.floor(i / 5);
-        if (u >= 1000) { const bx = x0 + i * 52; s += `<rect x="${bx}" y="26" width="44" height="44" fill="#F6C9A8" stroke="${INK}" stroke-width="2"/><path d="M${bx} 26l10 -10h44l-10 10M${bx + 44} 70l10 -10v-44" fill="#F9DCC4" stroke="${INK}" stroke-width="2"/>`; x = Math.max(x, bx + 58); }
-        else if (u === 100) { const bx = x0 + c * 46, by = 14 + r * 46; s += `<rect x="${bx}" y="${by}" width="40" height="40" fill="#BBDEFB" stroke="${INK}" stroke-width="2"/>`;
-          for (let k = 1; k < 5; k++) s += `<path d="M${bx + k * 8} ${by}v40M${bx} ${by + k * 8}h40" stroke="#5C8DBF" stroke-width="1"/>`; x = Math.max(x, bx + 40); }
-        else if (u === 10) { const bx = x0 + i * 15; s += `<rect x="${bx}" y="14" width="10" height="86" fill="#C8E6C9" stroke="${INK}" stroke-width="2"/>`; x = Math.max(x, bx + 10); }
-        else { const bx = x0 + c * 16, by = 60 + r * 16; s += `<rect x="${bx}" y="${by}" width="12" height="12" fill="#FFE08A" stroke="${INK}" stroke-width="1.6"/>`; x = Math.max(x, bx + 12); } }
-      s += txt((x0 + x) / 2, 124, fmt(p.v), { size: 20, fill: BLUE }); x += 34; });
-    return svg(Math.round(x), 140, s);
+  const romWriteAll = (Ns, st) => romFlow(Ns.map((n, i) => romWriteRow(n, st[i]))).concat([romKeyRow(Math.max(...Ns.map(romTop)))]);
+  // Make it (write): the numbers side by side, each in base-10 blocks (or cubes beside a row of 5 or 10), one group per part;
+  // st 1: the key cards below; 2: each part's sum of key values; 2.5 the note "smaller first"; 3: an empty place for the cards of each part
+  const romRef = n => n === 4 || n === 6 || n === 7 || n === 8 ? 5 : n === 9 || n === 11 || n === 12 ? 10 : 0;
+  function romMakeW(Ns, st, small) {
+    let X = 20, s = ''; const sums = P => P.map(q => q.e || '');
+    Ns.forEach((N, k) => { const P = romParts(N), X0 = X; let b = '';
+      if (small) { const ref = romRef(N), w = Math.max(N, ref) * 20, e = N === 4 || N === 9 || N < 10 ? P[0].e : P.length > 1 ? `10 + ${sums(P)[1] || P[1].v}` : '', W = Math.max(w, e.length * 10 + 10, /−/.test(e) ? 100 : 60), cx = X + W / 2, C0 = X + (W - w) / 2;
+        if (ref) for (let i = 0; i < ref; i++) b += `<rect x="${C0 + i * 20}" y="78" width="17" height="17" fill="#EEF1F5" stroke="${MUTE}" stroke-width="1.6"/>`;
+        if (ref) b += txt(C0 + ref * 10 - 1, 64, ref, { size: 17, w: 600, fill: '#5F6B7A' });
+        for (let i = 0; i < N; i++) b += `<rect x="${C0 + i * 20}" y="104" width="17" height="17" fill="#FFE08A" stroke="${INK}" stroke-width="1.8"/>`;
+        if (st >= 2 && e) b += txt(cx, 150, e, { size: 19, w: 600 }) + (st > 2 && /−/.test(e) ? romFirst(cx, 171) : '');
+        if (st >= 3) b += romAsk(cx, 206);
+        X += W; }
+      else P.forEach((q, qi) => { const d = +String(q.v)[0], u = q.v / d, bw = u >= 1000 ? d * 52 + 6 : u === 100 ? Math.min(d, 5) * 46 - 6 : u === 10 ? d * 15 - 5 : Math.min(d, 5) * 16 - 4, W = Math.max(bw, q.e.length * 9.6 + 8, /−/.test(q.e) ? 100 : 56), cx = X + W / 2, x0 = cx - bw / 2;
+        for (let i = 0; i < d; i++) { const c = i % 5, rr = Math.floor(i / 5);
+          if (u >= 1000) { const bx = x0 + i * 52; b += `<rect x="${bx}" y="76" width="44" height="44" fill="#F6C9A8" stroke="${INK}" stroke-width="2"/><path d="M${bx} 76l10 -10h44l-10 10M${bx + 44} 120l10 -10v-44" fill="#F9DCC4" stroke="${INK}" stroke-width="2"/>`; }
+          else if (u === 100) { const bx = x0 + c * 46, by = 60 + rr * 46; b += `<rect x="${bx}" y="${by}" width="40" height="40" fill="#BBDEFB" stroke="${INK}" stroke-width="2"/>`;
+            for (let j = 1; j < 5; j++) b += `<path d="M${bx + j * 8} ${by}v40M${bx} ${by + j * 8}h40" stroke="#5C8DBF" stroke-width="1"/>`; }
+          else if (u === 10) b += `<rect x="${x0 + i * 15}" y="60" width="10" height="86" fill="#C8E6C9" stroke="${INK}" stroke-width="2"/>`;
+          else b += `<rect x="${x0 + c * 16}" y="${116 + rr * 16}" width="12" height="12" fill="#FFE08A" stroke="${INK}" stroke-width="1.6"/>`; }
+        b += txt(cx, 166, fmt(q.v), { size: 20, fill: BLUE });
+        if (st >= 2 && q.e) b += txt(cx, 192, q.e, { size: 18, w: 600 }) + (st > 2 && /−/.test(q.e) ? romFirst(cx, 212) : '');
+        if (st >= 3) b += romAsk(cx, 246);
+        X += W + (qi < P.length - 1 ? 24 : 0); });
+      s += box((X0 + X) / 2, 28, fmt(N), RED, 26) + b;
+      if (k < Ns.length - 1) s += `<line x1="${X + 22}" x2="${X + 22}" y1="10" y2="${small ? 228 : 268}" stroke="#D5DAE1" stroke-width="2"/>`;
+      X += 44; });
+    const K = romKeyRow(Math.max(...Ns.map(romTop)));
+    return [{ s, w: Math.round(X), h: small ? 238 : 278 }, st >= 1 ? K : { s: '', w: K.w, h: K.h }];
   }
-  // Make it: sticks for I, V, X and letter cards for L, C, D, M; stage 1 the value under each, stage 2 a gold bracket on each take-away pair
+  // Make it (read): sticks for I, V, X and letter cards for L, C, D, M; stage 1 the value under each (a numeral of one letter: a ?), 2 a gold bracket on each take-away pair, 3 = ?
   function romSticks(Rs, stage) {
     const stick = (x, y, r, cx, cy) => `<rect x="${x - 5}" y="${y}" width="10" height="66" rx="4" fill="#E9C27A" stroke="#9A6A1C" stroke-width="1.8"${r ? ` transform="rotate(${r} ${cx} ${cy})"` : ''}/>`;
-    const W = c => c === 'I' ? 30 : c === 'V' || c === 'X' ? 58 : 52;
+    const W = c => c === 'I' ? 30 : c === 'V' || c === 'X' ? 58 : 52, anyPair = Rs.some(R => /IV|IX|XL|XC|CD|CM/.test(R));
     const rows = []; let cur = null;
-    Rs.forEach(R => { const w = [...R].reduce((a, c) => a + W(c) + 10, 0) - 10; if (!cur || cur.w + 50 + w > 560) rows.push(cur = { w: 0, items: [] }); cur.items.push({ R, w, x: cur.w ? cur.w + 50 : 0 }); cur.w = cur.w ? cur.w + 50 + w : w; });
-    const RH = stage === 2 ? 150 : stage === 1 ? 118 : 92;
+    Rs.forEach(R => { const w = [...R].reduce((a, c) => a + W(c) + 10, 0) + 84; if (!cur || cur.w + 40 + w > 640) rows.push(cur = { w: 0, items: [] }); cur.items.push({ R, w, x: cur.w ? cur.w + 40 : 0 }); cur.w = cur.w ? cur.w + 40 + w : w; });
+    const RH = anyPair ? 150 : 118;
     let s = '', maxW = 0;
     rows.forEach((row, ri) => { const y = 12 + ri * RH; maxW = Math.max(maxW, row.w);
       row.items.forEach(it => { let x = 20 + it.x; const xs = [];
@@ -23311,12 +23329,13 @@
           else if (c === 'V') s += stick(cx, y, -19, cx, y + 66) + stick(cx, y, 19, cx, y + 66);
           else if (c === 'X') s += stick(cx, y, -32, cx, y + 33) + stick(cx, y, 32, cx, y + 33);
           else s += `<rect x="${x + 2}" y="${y + 1}" width="${w - 4}" height="64" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.5"/>` + romT(cx, y + 34, c, { size: 30 });
-          if (stage >= 1) s += txt(cx, y + 92, fmt(ROM_V[c]), { size: 18, w: 600, fill: '#5F6B7A' });
+          if (stage >= 1 && it.R.length > 1) s += txt(cx, y + 92, fmt(ROM_V[c]), { size: 18, w: 600, fill: '#5F6B7A' });
           x += w + 10; });
-        if (stage === 2) for (let i = 0; i + 1 < it.R.length; i++) if (ROM_V[it.R[i]] < ROM_V[it.R[i + 1]]) {
+        if (stage >= 2) for (let i = 0; i + 1 < it.R.length; i++) if (ROM_V[it.R[i]] < ROM_V[it.R[i + 1]]) {
           const a = xs[i][0] + 2, b = xs[i + 1][0] + xs[i + 1][2] - 2, m = (a + b) / 2;
-          s += `<path d="M${a} ${y + 106}V${y + 114}H${b}V${y + 106}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(m, y + 132, romExpr(it.R[i] + it.R[i + 1]), { size: 18, fill: '#6E4300' }); } }); });
-    return svg(Math.round(maxW + 40), rows.length * RH + 14, s);
+          s += `<path d="M${a} ${y + 106}V${y + 114}H${b}V${y + 106}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(m, y + 132, romExpr(it.R[i] + it.R[i + 1]), { size: 18, fill: '#6E4300' }); }
+        if (stage >= 3 || (stage >= 1 && it.R.length === 1)) s += txt(x + 14, y + 34, '=', { size: 28 }) + romAsk(x + 54, y + 34); }); });
+    return { s, w: Math.round(maxW + 40), h: rows.length * RH + 14 };
   }
   // the card's one picture: its texts with places
   function romSvgT(el) {
@@ -23337,27 +23356,29 @@
     w = w.replace(/^Roman numerals(?=[A-Z])/, '').replace(/[★]/g, ' ').replace(/_{2,}/g, ' ').replace(/\s+([.,?!])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/True|False|Circle|Explain|Which|\bsays?\b|correct|wrong|\bYes\b|\bNo\b|missing|machine|o’clock|o'clock|half past|clock/i.test(w)) return null;
     const R = '[IVXLCDM]+', N = '\\d{1,3}(?:,\\d{3})?|\\d{1,4}', num = s => +String(s).replace(/,/g, '');
-    const one = s => /^[IVXLCDM]$/.test(s) || /^(1|5|10|50|100|500|1,?000)$/.test(String(s));   // one key letter: left out
-    const ret = (kind, make, see) => quick ? { type: 'roman-numerals', kind, make: [], see: [see[0]] } : { type: 'roman-numerals', kind, make, see };
+    const one = s => /^[IVXLCDM]$/.test(s) || /^(1|5|10|50|100|500|1,?000)$/.test(String(s));   // one key letter: only beside a numeral that is not (the key gives it)
+    const ret = (kind, make, see) => ({ type: 'roman-numerals', kind, make: quick ? [] : make, see });
     const items = [];   // {dir: 'read', r, v} | {dir: 'write', n}
-    let kind = null, so = null, extra = null, m;
-    const addR = r => { const v = romFrom(r); if (v == null || one(r)) return false; items.push({ dir: 'read', r, v }); return true; };
-    const addN = s => { const n = num(s); if (!(n >= 2 && n < 4000) || one(s)) return false; items.push({ dir: 'write', n }); return true; };
+    let kind = null, so = null, add = null, parts = false, pick = false, m;
+    const addR = r => { const v = romFrom(r); if (v == null) return false; items.push({ dir: 'read', r, v }); return true; };
+    const addN = s => { const n = num(s); if (!(n >= 1 && n < 4000)) return false; items.push({ dir: 'write', n }); return true; };
     // ---- the words alone
     if ((m = new RegExp(`^((?:(?:Write the numbers?\\.|What number is it\\?|Use the key\\.) )*)((?:${R} = ?)+)$`).exec(w)) || (m = /^(Write )([IVXLCDM]+)( as a number\.)$/.exec(w))) {
       const rs = m[2].match(/[IVXLCDM]+/g); if (rs.length > 3 || !rs.every(addR)) return null; kind = 'read';
+    } else if (quick && (m = new RegExp(`^What number is (${R})\\? \\d+ or \\d+\\?$`).exec(w))) {
+      if (!addR(m[1])) return null; kind = 'read'; pick = true;
     } else if ((m = new RegExp(`^What number is (${R})\\?( How do you know\\?)? (.+) =$`).exec(w))) {
       if (!addR(m[1])) return null; kind = 'read';
       const r = m[1], tail = m[3];
-      if (/^[\d +]+$/.test(tail)) { if (tail.split(' + ').map(Number).join() !== [...r].map(c => ROM_V[c]).join() || romSub(r) || /IV|IX|XL|XC|CD|CM/.test(r)) return null; so = `So add ${tail}. Write the number.`; }
+      if (/^[\d +]+$/.test(tail)) { if (tail.split(' + ').map(Number).join() !== [...r].map(c => ROM_V[c]).join() || romSub(r) || /IV|IX|XL|XC|CD|CM/.test(r)) return null; add = `Add ${tail}.`; }
       else { const ps = tail.split(' = '); if (ps[ps.length - 1] !== r || ps.length < 3 || ps.slice(0, -1).join('') !== r || ps.slice(0, -1).join() !== romGroups(r).join()) return null;
-        so = `So write the value of ${romAnd(ps.slice(0, -1))}. Then add them for ${r}.`; }
+        so = `So write the missing numbers.${m[2] ? ' Say how you know.' : ''}`; }
     } else if ((m = new RegExp(`^Write (?:(each number )|((?:${N})(?: and (?:${N}))?) )?in Roman numerals\\.( Partition first\\.)? ((?:(?:${N}) = ?)+)$`).exec(w))) {
       const given = m[2] ? m[2].split(' and ') : null, blanks = m[4].trim().split(/ = ?/).filter(Boolean).map(x => x.replace(/ =$/, ''));
       if (given && given.length === 1 && blanks.length > 1) {   // 90 = 4 = 94 =: the parts, then the number
         const n = num(given[0]), P = romParts(n);
         if (blanks[blanks.length - 1] !== given[0] || blanks.slice(0, -1).map(num).join() !== P.map(p => p.v).join() || P.length < 2) return null;
-        if (!addN(given[0])) return null; so = `So write each part in Roman numerals. Then join them for ${fmt(n)}, biggest part first.`;
+        if (!addN(given[0])) return null; so = 'So write the missing numerals.';
       } else { if (given && given.join() !== blanks.join()) return null; if (m[3] || blanks.length > 3 || !blanks.every(addN)) return null; }
       kind = 'write';
     } else if ((m = new RegExp(`^Write <, > or =\\. (${R}) (${R})$`).exec(w))) {
@@ -23386,51 +23407,74 @@
         else return null;
       } else if (/What number\b.*\?/.test(w) && TX.every(z => /^[IVXLCDM]$/.test(z.s)) && new Set(TX.map(z => Math.round(z.y))).size === 1) {
         if (!addR(TX.slice().sort((a, b) => a.x - b.x).map(z => z.s).join(''))) return null; kind = 'read';
-        if (/^[A-Z][a-z]+ lives at this number\. What number does ([A-Z][a-z]+) live at\? \1 lives at number$/.test(w)) extra = 'the number';
-        else if (!/^What number is (?:this|it)\?$/.test(w)) return null;
+        if (!/^[A-Z][a-z]+ lives at this number\. What number does ([A-Z][a-z]+) live at\? \1 lives at number$/.test(w) && !/^What number is (?:this|it)\?$/.test(w)) return null;
       } else return null;
     }
-    if (!items.length) return null;
-    const Rs = items.filter(x => x.dir === 'read'), Ns = items.filter(x => x.dir === 'write');
-    // ---- steps
-    const readMake = () => { const rs = Rs.map(x => x.r), all = rs.join(''), sticks = /[IVX]/.test(all), cards = /[LCDM]/.test(all);
-      const uniq = [...new Set(all)].sort((a, b) => ROM_V[a] - ROM_V[b]);
-      const pairs = []; rs.forEach(r => romGroups(r).forEach(g => { if (romSub(g) && !pairs.includes(g)) pairs.push(g); }));
-      const out = [{ text: `Lay out ${romAnd(rs)} with ${sticks && cards ? 'sticks and letter cards' : sticks ? 'sticks' : 'letter cards'}.`, pic: () => romSticks(rs, 0) },
-        { text: `Put the value under each one: ${romAnd(uniq.map(c => `${c} is ${fmt(ROM_V[c])}`))}.`, pic: () => romSticks(rs, 1) }];
-      if (pairs.length) out.push({ text: `A smaller one before a bigger one takes away. ${pairs.map(g => `${g} is ${romExpr(g)}.`).join(' ')}`, pic: () => romSticks(rs, 2) });
-      out.push({ text: rs.length > 1 ? 'Add up the values for each one.' : 'Add up the values.' });
+    if (!items.length || items.every(x => one(x.r || x.n))) return null;
+    const Rs = items.filter(x => x.dir === 'read').map(x => x.r), Ns = items.filter(x => x.dir === 'write').map(x => x.n);
+    // ---- steps. A step's picture is the whole table so far: a state for each numeral (0 not started, 1 split, 2 the values)
+    const g2 = G === 'G2', sub = g2 ? 'take away' : 'subtract', subs = g2 ? 'takes away' : 'subtracts', all = (a, v) => a.map(() => v);
+    const upto = (a, i, v) => a.map((_, k) => k < i ? 2 : k === i ? v : 0), pairsOf = rs => [...new Set([].concat(...rs.map(x => romGroups(x).filter(romSub))))];
+    const Np = Ns.map(romParts), takeN = Np.some(P => P.some(q => /−/.test(q.e))), short = s => s.split(' ').length <= 16;
+    const readMake = pic => { const rs = Rs, al = rs.join(''), sticks = /[IVX]/.test(al), cards = /[LCDM]/.test(al), uniq = [...new Set(al)].sort((a, b) => ROM_V[a] - ROM_V[b]), ones = rs.some(one), P = pairsOf(rs);
+      const out = [{ text: `Lay out ${romAnd(rs)} with ${sticks && cards ? 'sticks and letter cards' : sticks ? 'sticks' : 'letter cards'}.`, pic: pic(0) },
+        { text: ones ? 'Put the value under each one. Use the key.' : uniq.length > 3 ? 'Put the value under each one.' : `Put the value under each one: ${romAnd(uniq.map(c => `${c} is ${fmt(ROM_V[c])}`))}.`, pic: pic(1) }];
+      if (P.length) out.push({ text: `A smaller one before a bigger one ${subs}. ${P.map(g => `${g} is ${romExpr(g)}.`).join(' ')}`, pic: pic(2) });
+      const rest = rs.some(x => !romSub(x) && !one(x));   // something is left to add
+      out.push({ text: P.length ? rs.length > 1 ? `Work out each value. ${mtCap(sub)} for a pair. Add the rest.` : rest ? `${mtCap(sub)} for the pair. Then add the rest.` : 'Work out the value.' : rs.length > 1 ? 'Add up the values for each one.' : 'Add up the values.', pic: pic(3) });
       return out; };
-    const readSee = x => { const g = romGroups(x.r);
-      return { text: g.length > 1 ? `Split ${x.r} into parts: ${romAnd(g)}. ${g.map(p => `${p} is ${romExpr(p)}.`).join(' ')}` : `${x.r} is ${romExpr(x.r)}.`, pic: () => romReadPics([x.r]) }; };
-    const small = Ns.every(x => x.n <= 12);
-    const writeMake = () => { const ns = Ns.map(x => x.n), top = Math.max(...ns.map(romTop)), take = Ns.some(x => romParts(x.n).some(p => /−/.test(p.e)));
-      const whole = n => romParts(n).map(p => p.e || fmt(p.v)).join(' + ');
-      const out = [];
-      if (small) out.push({ text: `Make ${romAnd(ns.map(fmt))} with cubes. Compare with 5 and 10. ${ns.map(n => `${n} is ${whole(n)}.`).join(' ')}` });
-      else if (ns.length === 1) { const P = romParts(ns[0]); out.push({ text: `Make ${fmt(ns[0])} with base-10 blocks. Split the blocks into ${romAnd(P.map(p => fmt(p.v)))}.`, pic: () => romBlocks(ns[0]) }); }
-      else out.push({ text: `Make each number with base-10 blocks. Split it into ${Math.max(...ns) >= 100 ? 'hundreds, tens and ones' : 'tens and ones'}.` });
-      out.push({ text: `Find the ${small ? 'sticks' : 'cards'} on the key: ${romAnd([...ROM_L.slice(0, top + 1)].map(c => `${c} is ${fmt(ROM_V[c])}`))}.`, pic: () => { const K = romKey(20, 10, top); return svg(K.x + 20, 86, K.s); } });
-      out.push({ text: `Lay out the ${small ? 'sticks' : 'cards'} for each part, biggest part first.${take ? ' To take away, put the smaller one just before the bigger one.' : ''}` });
+    const readSee = pic => { const out = [], multi = Rs.length > 1 || quick;
+      if (Rs.length > 3 || Rs.some(one)) {   // I to VI, II V X: a few at a time
+        const st = all(Rs, 0), show = (t, f) => { Rs.forEach((x, i) => { if (f(x)) st[i] = 2; }); const now = st.slice(); out.push({ text: t, pic: pic(now) }); };
+        const tally = Rs.filter(x => /^I+$/.test(x)), key = Rs.filter(x => one(x) && x !== 'I'), others = Rs.filter(x => !tally.includes(x) && !key.includes(x));
+        if (tally.length) show(`${romAnd(tally)}: count the letter${tally.length === 1 && tally[0] === 'I' ? '' : 's'}.`, x => tally.includes(x));
+        if (key.length) show(`${romAnd(key)}: use the key.`, x => key.includes(x));
+        for (let i = 0; i < others.length; i += 2) { const o = others.slice(i, i + 2); show(o.map(x => `${x} is ${romGroups(x).map(romExpr).join(' + ')}.`).join(' '), x => o.includes(x)); }
+        if (others.length) out.push({ text: 'Work out each one.', pic: pic(all(Rs, 2)) });
+        return out; }
+      Rs.forEach((x, i) => { const g = romGroups(x), val = g.map(q => `${q} is ${romExpr(q)}.`).join(' '), sp = `Split ${x}: ${romAnd(g)}.`;
+        if (g.length < 2) out.push({ text: val, pic: pic(upto(Rs, i, 2)) });
+        else if (multi) out.push({ text: short(`${sp} ${val}`) ? `${sp} ${val}` : `Split ${x}: ${val}`, pic: pic(upto(Rs, i, 2)) });
+        else out.push({ text: sp, pic: pic(upto(Rs, i, 1)) }, { text: val, pic: pic(upto(Rs, i, 2)) }); });
+      if (quick) return out;
+      const solo = Rs.every(x => romGroups(x).length === 1), ex = Rs.map(x => romExpr(romGroups(x)[0])), P = pairsOf(Rs).length;
+      out.push({ text: kind === 'compare' ? 'Work out both numbers. Compare them.' : add || (solo ? Rs.length > 1 ? `Work out each one: ${romAnd(ex)}.` : P ? `Work out ${ex[0]}.` : `Add ${ex[0]}.` : `${P ? 'Work out each part. Then add' : 'Add'} the parts${Rs.length > 1 ? ' of each one' : ''}.`), pic: pic(all(Rs, 2)) });
       return out; };
-    const writeSee = x => { const P = romParts(x.n);
-      return { text: P.length > 1 ? `Split ${fmt(x.n)} into parts: ${romAnd(P.map(p => fmt(p.v)))}. ${P.filter(p => p.e).map(p => `${fmt(p.v)} is ${p.e}.`).join(' ')}`.trim() : `${fmt(x.n)} is ${P[0].e}.`, pic: () => romWritePics([x.n]) }; };
+    const small = Ns.every(n => n <= 12), exprs = Np.map((P, i) => P.length === 1 && !P[0].e ? '' : small && P.length > 1 ? `${Ns[i]} is ${P.map(q => q.e || q.v).join(' + ')}.` : P.filter(q => q.e).map(q => `${fmt(q.v)} is ${q.e}.`).join(' ')).filter(Boolean);
+    const writeMake = pic => { const out = [], refs = [...new Set(Ns.map(romRef).filter(Boolean))].sort((a, b) => a - b), th = small ? 'sticks' : 'cards';
+      const splits = Np.some(P => P.length > 1), one1 = Ns.length === 1;
+      if (small) out.push({ text: `Make ${romAnd(Ns.map(fmt))} with cubes.${refs.length ? ` Compare with ${romAnd(refs)}.` : ''}`, pic: pic(0) });
+      else out.push({ text: one1 ? `Make ${fmt(Ns[0])} with base-10 blocks: ${romAnd(Np[0].map(q => fmt(q.v)))}.` : `Make ${romAnd(Ns.map(fmt))} with base-10 blocks.`, pic: pic(0) });
+      out.push({ text: `Find the ${th} on the key.`, pic: pic(1) });
+      const ex = exprs.join(' '); if (ex) out.push({ text: short(ex) ? ex : `Match each part to the key. Add ${takeN ? 'or subtract ' : ''}key values.`, pic: pic(2) });
+      if (takeN) out.push({ text: `To ${sub}, put the smaller one first.`, pic: pic(2.5) });
+      out.push({ text: splits ? `Lay out the ${th} for each part, biggest part first.` : `Lay out the ${th} for each number.`, pic: pic(3) });
+      return out; };
+    const writeSee = pic => { const out = []; let keyed = false;
+      Np.forEach((P, i) => { const val = P.filter(q => q.e).map(q => `${fmt(q.v)} is ${q.e}.`).join(' '), sp = `Split ${fmt(Ns[i])}: ${romAnd(P.map(q => fmt(q.v)))}.`;
+        if (P.length < 2) out.push({ text: val || `${fmt(Ns[i])}: find it on the key.`, pic: pic(upto(Ns, i, 2)) }), keyed = keyed || !val;
+        else if (Ns.length > 1) out.push({ text: !val ? sp : short(`${sp} ${val}`) ? `${sp} ${val}` : `Split ${fmt(Ns[i])}: ${val}`, pic: pic(upto(Ns, i, 2)) });
+        else { out.push({ text: sp, pic: pic(upto(Ns, i, 1)) }); if (val) out.push({ text: val, pic: pic(upto(Ns, i, 2)) }); } });
+      const end = pic(all(Ns, takeN ? 3 : 2)); if (takeN) out.push({ text: `To ${sub}, write the smaller letter first.`, pic: end });
+      const splits = Np.some(P => P.length > 1);
+      if (splits) out.push({ text: 'Write each part with the key.', pic: end }, { text: 'Join the parts, biggest part first.', pic: end });
+      else if (!keyed) out.push({ text: 'Find the letters on the key.', pic: end });
+      return out; };
+    const topR = Math.max(...Rs.map(x => Math.max(...[...x].map(c => ROM_L.indexOf(c))))), keyR = Rs.some(one) ? [romKeyRow(topR)] : [];
+    const last = (see, text) => { see.push({ text, pic: see[see.length - 1].pic }); return see; };
     if (kind === 'read' || kind === 'compare') {
-      const see = Rs.map(readSee), lastPic = () => romReadPics(Rs.map(x => x.r));
-      if (kind === 'compare') so = 'So compare the 2 numbers. Write <, > or =.';
-      else if (!so) so = Rs.length > 1 ? 'So add up the parts of each one. Write the numbers.' : romGroups(Rs[0].r).length > 1 ? `So add up the parts. Write ${extra || 'the number'}.` : `So find ${romExpr(Rs[0].r)}. Write the number.`;
-      return ret(kind, readMake(), see.concat([{ text: so, pic: lastPic }]));
+      const see = readSee(st => () => romOut(romReadAll(Rs, st).concat(keyR)));
+      if (quick && !pick) return ret(kind, [], see);
+      return ret(kind, readMake(k => () => romOut([romSticks(Rs, k)].concat(keyR))), last(see, pick ? 'So choose the number.' : kind === 'compare' ? 'So write <, > or =.' : so || (Rs.length > 1 ? 'So write the numbers.' : 'So write the number.')));
     }
-    if (kind === 'write') {
-      const see = Ns.map(writeSee), lastPic = () => romWritePics(Ns.map(x => x.n));
-      if (!so) so = Ns.length > 1 ? 'So write each number with the key, biggest part first.' : romParts(Ns[0].n).length > 1 ? 'So write each part with the key. Join them, biggest part first.' : 'So write it with the key.';
-      return ret(kind, writeMake(), see.concat([{ text: so, pic: lastPic }]));
-    }
-    // table: one row to write, one to read
+    if (kind === 'write') { const see = writeSee(st => () => romOut(romWriteAll(Ns, st)));
+      return ret(kind, writeMake(k => () => romOut(romMakeW(Ns, k, small))), last(see, so || (Ns.length > 1 ? 'So write each numeral.' : 'So write the numeral.'))); }
+    // table: one row to write, one to read; one picture with both
     if (Ns.length !== 1 || Rs.length !== 1) return null;
-    const make = [writeMake()[0], readMake()[0], readMake()[1]];
-    const see = [writeSee(Ns[0]), readSee(Rs[0])];
-    return ret('table', make, see.concat([{ text: `So write ${fmt(Ns[0].n)} in Roman numerals. Write ${Rs[0].r} as a number${Rs[0].words ? ' and in words' : ''}.`, pic: see[1].pic }]));
+    const seeT = writeSee(st => () => romOut(romWriteAll(Ns, st).concat(romReadAll(Rs, [0])))).concat(readSee(st => () => romOut(romWriteAll(Ns, [3]).concat(romReadAll(Rs, st)))));
+    const blank = b => ({ s: '', w: b.w, h: b.h });
+    const makeT = writeMake(k => () => romOut(romMakeW(Ns, k, small).concat([blank(romSticks(Rs, 3))]))).concat(readMake(k => () => romOut(romMakeW(Ns, 3, small).concat([romSticks(Rs, k)]))));
+    return ret('table', makeT, last(seeT, 'So complete the table.'));
   } });
 
   /* ---------------------------------------------------------------- pie-chart: read and draw pie charts (G5, the pie chart lessons only)

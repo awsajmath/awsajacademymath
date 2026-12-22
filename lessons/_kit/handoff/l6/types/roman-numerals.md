@@ -1,204 +1,353 @@
 # roman-numerals: problem list for L5 (Write it pass)
 
-28 problems in 5 lessons (by grade: G2 6, G3 12, G4 10). Template: lessons/player/cpa_types.js, roman-numerals. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+35 problems in 5 lessons (by grade: G2 10, G3 14, G4 11). Template: lessons/player/cpa_types.js, roman-numerals. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Review fixes (22 Dec)
+- A part that subtracts (4, 9, 40, 90, 400, 900) has its own step: "To take away, write the smaller letter first." (G2) / "To subtract, ..." (G3, G4). "Biggest part first" is only for joining parts.
+- "Work out each one" where a pair subtracts; "Add" only where every part adds. The work has its own step; the last step only says to write.
+- Every step has a picture; one canvas per problem, each numeral at one place. A gold ? for each part or answer. The key is in every write picture.
+- Tables: both rows in one picture, with all the steps for both rows. Cubes: compare only with the numbers used (5, 10).
+- New claims (7): I to VI, VII to XII, 2/3/10, II/V/X, 300 and 500, "What number is IV? 4 or 6?" and IX. A card where every number is one letter is left out.
+- Not claimed: g3-roman-numerals wedo-0 (the value of each letter: the key is the answer).
+
+## Card faults
+None found.
 
 
 ## g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange
 - **warm-2** (quick): Roman numeralsXI =
-  - S: Split XI into parts: X and I. X is 10. I is 1.
+  - S: Split XI: X and I. X is 10. I is 1.
 
 ## g2-roman-numerals-to-12
+- **ido-0** (full): Write the numbers.
+  - M: Lay out I, II, III, IV, V and VI with sticks.
+  - M: Put the value under each one. Use the key.
+  - M: A smaller one before a bigger one takes away. IV is 5 − 1.
+  - M: Work out each value. Take away for a pair. Add the rest.
+  - S: I, II and III: count the letters.
+  - S: V: use the key.
+  - S: IV is 5 − 1. VI is 5 + 1.
+  - S: Work out each one.
+  - S: So write the numbers.
 - **ido-1** (full): Write the numbers. IV = VI =
   - M: Lay out IV and VI with sticks.
   - M: Put the value under each one: I is 1 and V is 5.
   - M: A smaller one before a bigger one takes away. IV is 5 − 1.
-  - M: Add up the values for each one.
+  - M: Work out each value. Take away for a pair. Add the rest.
   - S: IV is 5 − 1.
   - S: VI is 5 + 1.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Work out each one: 5 − 1 and 5 + 1.
+  - S: So write the numbers.
+- **wedo-0** (full): Write the numbers.
+  - M: Lay out VII, VIII, IX, X, XI and XII with sticks.
+  - M: Put the value under each one. Use the key.
+  - M: A smaller one before a bigger one takes away. IX is 10 − 1.
+  - M: Work out each value. Take away for a pair. Add the rest.
+  - S: X: use the key.
+  - S: VII is 5 + 1 + 1. VIII is 5 + 1 + 1 + 1.
+  - S: IX is 10 − 1. XI is 10 + 1.
+  - S: XII is 10 + 1 + 1.
+  - S: Work out each one.
+  - S: So write the numbers.
+- **wedo-1** (line): Write in Roman numerals.
+  - M: Make 2, 3 and 10 with cubes.
+  - M: Find the sticks on the key.
+  - M: 2 is 1 + 1. 3 is 1 + 1 + 1.
+  - M: Lay out the sticks for each number.
+  - S: 2 is 1 + 1.
+  - S: 3 is 1 + 1 + 1.
+  - S: 10: find it on the key.
+  - S: So write each numeral.
+- **youdo-0** (line): ★ Write the numbers.
+  - M: Lay out II, V and X with sticks.
+  - M: Put the value under each one. Use the key.
+  - M: Add up the values for each one.
+  - S: II: count the letters.
+  - S: V and X: use the key.
+  - S: So write the numbers.
 - **youdo-1** (line): ★ Write the number. VIII =
   - M: Lay out VIII with sticks.
   - M: Put the value under each one: I is 1 and V is 5.
   - M: Add up the values.
   - S: VIII is 5 + 1 + 1 + 1.
-  - S: So find 5 + 1 + 1 + 1. Write the number.
+  - S: Add 5 + 1 + 1 + 1.
+  - S: So write the number.
 - **youdo-3** (line): ★★ Write in Roman numerals.
-  - M: Make 4, 6 and 11 with cubes. Compare with 5 and 10. 4 is 5 − 1. 6 is 5 + 1. 11 is 10 + 1.
-  - M: Find the sticks on the key: I is 1, V is 5 and X is 10.
-  - M: Lay out the sticks for each part, biggest part first. To take away, put the smaller one just before the bigger one.
+  - M: Make 4, 6 and 11 with cubes. Compare with 5 and 10.
+  - M: Find the sticks on the key.
+  - M: 4 is 5 − 1. 6 is 5 + 1. 11 is 10 + 1.
+  - M: To take away, put the smaller one first.
+  - M: Lay out the sticks for each part, biggest part first.
   - S: 4 is 5 − 1.
   - S: 6 is 5 + 1.
-  - S: Split 11 into parts: 10 and 1.
-  - S: So write each number with the key, biggest part first.
+  - S: Split 11: 10 and 1.
+  - S: To take away, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write each numeral.
 - **exit-0** (pill): Write the numbers. IX = XI =
   - M: Lay out IX and XI with sticks.
   - M: Put the value under each one: I is 1 and X is 10.
   - M: A smaller one before a bigger one takes away. IX is 10 − 1.
-  - M: Add up the values for each one.
+  - M: Work out each value. Take away for a pair. Add the rest.
   - S: IX is 10 − 1.
-  - S: Split XI into parts: X and I. X is 10. I is 1.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Split XI: X and I. X is 10. I is 1.
+  - S: Work out each part. Then add the parts of each one.
+  - S: So write the numbers.
 - **exit-1** (line): Write in Roman numerals. 4 = 6 =
-  - M: Make 4 and 6 with cubes. Compare with 5 and 10. 4 is 5 − 1. 6 is 5 + 1.
-  - M: Find the sticks on the key: I is 1 and V is 5.
-  - M: Lay out the sticks for each part, biggest part first. To take away, put the smaller one just before the bigger one.
+  - M: Make 4 and 6 with cubes. Compare with 5.
+  - M: Find the sticks on the key.
+  - M: 4 is 5 − 1. 6 is 5 + 1.
+  - M: To take away, put the smaller one first.
+  - M: Lay out the sticks for each number.
   - S: 4 is 5 − 1.
   - S: 6 is 5 + 1.
-  - S: So write each number with the key, biggest part first.
+  - S: To take away, write the smaller letter first.
+  - S: Find the letters on the key.
+  - S: So write each numeral.
 
 ## g3-add-up-to-two-4-digit-numbers-no-exchange
 - **warm-1** (quick): Roman numeralsWrite XIV as a number.
-  - S: Split XIV into parts: X and IV. X is 10. IV is 5 − 1.
+  - S: Split XIV: X and IV. X is 10. IV is 5 − 1.
 
 ## g3-roman-numerals
+- **pre-0** (quick): What number is IV? 4 or 6?
+  - S: IV is 5 − 1.
+  - S: So choose the number.
+- **pre-1** (quick): What number is IX? 9 or 11?
+  - S: IX is 10 − 1.
+  - S: So choose the number.
 - **ido-0** (full): What number is LXXVI? 50 + 10 + 10 + 5 + 1 =
   - M: Lay out LXXVI with sticks and letter cards.
-  - M: Put the value under each one: I is 1, V is 5, X is 10 and L is 50.
+  - M: Put the value under each one.
   - M: Add up the values.
-  - S: Split LXXVI into parts: LXX and VI. LXX is 50 + 10 + 10. VI is 5 + 1.
-  - S: So add 50 + 10 + 10 + 5 + 1. Write the number.
+  - S: Split LXXVI: LXX and VI.
+  - S: LXX is 50 + 10 + 10. VI is 5 + 1.
+  - S: Add 50 + 10 + 10 + 5 + 1.
+  - S: So write the number.
 - **ido-1** (full): What number is XLVI? XL = VI = XLVI =
   - M: Lay out XLVI with sticks and letter cards.
-  - M: Put the value under each one: I is 1, V is 5, X is 10 and L is 50.
-  - M: A smaller one before a bigger one takes away. XL is 50 − 10.
-  - M: Add up the values.
-  - S: Split XLVI into parts: XL and VI. XL is 50 − 10. VI is 5 + 1.
-  - S: So write the value of XL and VI. Then add them for XLVI.
+  - M: Put the value under each one.
+  - M: A smaller one before a bigger one subtracts. XL is 50 − 10.
+  - M: Subtract for the pair. Then add the rest.
+  - S: Split XLVI: XL and VI.
+  - S: XL is 50 − 10. VI is 5 + 1.
+  - S: Work out each part. Then add the parts.
+  - S: So write the missing numbers.
 - **ido-2** (full): Write 94 in Roman numerals. 90 = 4 = 94 =
-  - M: Make 94 with base-10 blocks. Split the blocks into 90 and 4.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50 and C is 100.
-  - M: Lay out the cards for each part, biggest part first. To take away, put the smaller one just before the bigger one.
-  - S: Split 94 into parts: 90 and 4. 90 is 100 − 10. 4 is 5 − 1.
-  - S: So write each part in Roman numerals. Then join them for 94, biggest part first.
+  - M: Make 94 with base-10 blocks: 90 and 4.
+  - M: Find the cards on the key.
+  - M: 90 is 100 − 10. 4 is 5 − 1.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
+  - S: Split 94: 90 and 4.
+  - S: 90 is 100 − 10. 4 is 5 − 1.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write the missing numerals.
 - **wedo-1** (line): Complete the table.
-  - M: Make 59 with base-10 blocks. Split the blocks into 50 and 9.
+  - M: Make 59 with base-10 blocks: 50 and 9.
+  - M: Find the cards on the key.
+  - M: 9 is 10 − 1.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
   - M: Lay out XCV with sticks and letter cards.
   - M: Put the value under each one: V is 5, X is 10 and C is 100.
-  - S: Split 59 into parts: 50 and 9. 9 is 10 − 1.
-  - S: Split XCV into parts: XC and V. XC is 100 − 10. V is 5.
-  - S: So write 59 in Roman numerals. Write XCV as a number.
+  - M: A smaller one before a bigger one subtracts. XC is 100 − 10.
+  - M: Subtract for the pair. Then add the rest.
+  - S: Split 59: 50 and 9.
+  - S: 9 is 10 − 1.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: Split XCV: XC and V.
+  - S: XC is 100 − 10. V is 5.
+  - S: Work out each part. Then add the parts.
+  - S: So complete the table.
 - **youdo-0** (line): ★ Write each number in Roman numerals. 7 = 12 = 23 =
-  - M: Make each number with base-10 blocks. Split it into tens and ones.
-  - M: Find the cards on the key: I is 1, V is 5 and X is 10.
+  - M: Make 7, 12 and 23 with base-10 blocks.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add key values.
   - M: Lay out the cards for each part, biggest part first.
   - S: 7 is 5 + 1 + 1.
-  - S: Split 12 into parts: 10 and 2. 2 is 1 + 1.
-  - S: Split 23 into parts: 20 and 3. 20 is 10 + 10. 3 is 1 + 1 + 1.
-  - S: So write each number with the key, biggest part first.
+  - S: Split 12: 10 and 2. 2 is 1 + 1.
+  - S: Split 23: 20 is 10 + 10. 3 is 1 + 1 + 1.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write each numeral.
 - **youdo-1** (line): ★ Eman lives at this number. What number does Eman live at? Eman lives at number
   - M: Lay out XXIV with sticks.
   - M: Put the value under each one: I is 1, V is 5 and X is 10.
-  - M: A smaller one before a bigger one takes away. IV is 5 − 1.
-  - M: Add up the values.
-  - S: Split XXIV into parts: XX and IV. XX is 10 + 10. IV is 5 − 1.
-  - S: So add up the parts. Write the number.
+  - M: A smaller one before a bigger one subtracts. IV is 5 − 1.
+  - M: Subtract for the pair. Then add the rest.
+  - S: Split XXIV: XX and IV.
+  - S: XX is 10 + 10. IV is 5 − 1.
+  - S: Work out each part. Then add the parts.
+  - S: So write the number.
 - **youdo-3** (line): ★★ Write each number in Roman numerals. 55 = 72 = 41 =
-  - M: Make each number with base-10 blocks. Split it into tens and ones.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10 and L is 50.
-  - M: Lay out the cards for each part, biggest part first. To take away, put the smaller one just before the bigger one.
-  - S: Split 55 into parts: 50 and 5.
-  - S: Split 72 into parts: 70 and 2. 70 is 50 + 10 + 10. 2 is 1 + 1.
-  - S: Split 41 into parts: 40 and 1. 40 is 50 − 10.
-  - S: So write each number with the key, biggest part first.
+  - M: Make 55, 72 and 41 with base-10 blocks.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add or subtract key values.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
+  - S: Split 55: 50 and 5.
+  - S: Split 72: 70 is 50 + 10 + 10. 2 is 1 + 1.
+  - S: Split 41: 40 and 1. 40 is 50 − 10.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write each numeral.
 - **exit-0** (pill): Write 64 and 99 in Roman numerals. 64 = 99 =
-  - M: Make each number with base-10 blocks. Split it into tens and ones.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50 and C is 100.
-  - M: Lay out the cards for each part, biggest part first. To take away, put the smaller one just before the bigger one.
-  - S: Split 64 into parts: 60 and 4. 60 is 50 + 10. 4 is 5 − 1.
-  - S: Split 99 into parts: 90 and 9. 90 is 100 − 10. 9 is 10 − 1.
-  - S: So write each number with the key, biggest part first.
+  - M: Make 64 and 99 with base-10 blocks.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add or subtract key values.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
+  - S: Split 64: 60 and 4. 60 is 50 + 10. 4 is 5 − 1.
+  - S: Split 99: 90 and 9. 90 is 100 − 10. 9 is 10 − 1.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write each numeral.
 - **exit-1** (pill): What number is XCVII? How do you know? XC = VII = XCVII =
   - M: Lay out XCVII with sticks and letter cards.
-  - M: Put the value under each one: I is 1, V is 5, X is 10 and C is 100.
-  - M: A smaller one before a bigger one takes away. XC is 100 − 10.
-  - M: Add up the values.
-  - S: Split XCVII into parts: XC and VII. XC is 100 − 10. VII is 5 + 1 + 1.
-  - S: So write the value of XC and VII. Then add them for XCVII.
+  - M: Put the value under each one.
+  - M: A smaller one before a bigger one subtracts. XC is 100 − 10.
+  - M: Subtract for the pair. Then add the rest.
+  - S: Split XCVII: XC and VII.
+  - S: XC is 100 − 10. VII is 5 + 1 + 1.
+  - S: Work out each part. Then add the parts.
+  - S: So write the missing numbers. Say how you know.
 - **youdo-2** (line): ★ What number is it? LXXI = XVIII =
   - M: Lay out LXXI and XVIII with sticks and letter cards.
-  - M: Put the value under each one: I is 1, V is 5, X is 10 and L is 50.
+  - M: Put the value under each one.
   - M: Add up the values for each one.
-  - S: Split LXXI into parts: LXX and I. LXX is 50 + 10 + 10. I is 1.
-  - S: Split XVIII into parts: X and VIII. X is 10. VIII is 5 + 1 + 1 + 1.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Split LXXI: LXX and I. LXX is 50 + 10 + 10. I is 1.
+  - S: Split XVIII: X is 10. VIII is 5 + 1 + 1 + 1.
+  - S: Add the parts of each one.
+  - S: So write the numbers.
 - **youdo-5** (line): ★★ Complete the table.
-  - M: Make 26 with base-10 blocks. Split the blocks into 20 and 6.
+  - M: Make 26 with base-10 blocks: 20 and 6.
+  - M: Find the cards on the key.
+  - M: 20 is 10 + 10. 6 is 5 + 1.
+  - M: Lay out the cards for each part, biggest part first.
   - M: Lay out XIII with sticks.
   - M: Put the value under each one: I is 1 and X is 10.
-  - S: Split 26 into parts: 20 and 6. 20 is 10 + 10. 6 is 5 + 1.
-  - S: Split XIII into parts: X and III. X is 10. III is 1 + 1 + 1.
-  - S: So write 26 in Roman numerals. Write XIII as a number and in words.
+  - M: Add up the values.
+  - S: Split 26: 20 and 6.
+  - S: 20 is 10 + 10. 6 is 5 + 1.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: Split XIII: X and III.
+  - S: X is 10. III is 1 + 1 + 1.
+  - S: Add the parts.
+  - S: So complete the table.
 
 ## g4-roman-numerals-to-1000
 - **ido-0** (full): Write the numbers. Use the key. DC = CD =
   - M: Lay out DC and CD with letter cards.
   - M: Put the value under each one: C is 100 and D is 500.
-  - M: A smaller one before a bigger one takes away. CD is 500 − 100.
-  - M: Add up the values for each one.
+  - M: A smaller one before a bigger one subtracts. CD is 500 − 100.
+  - M: Work out each value. Subtract for a pair. Add the rest.
   - S: DC is 500 + 100.
   - S: CD is 500 − 100.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Work out each one: 500 + 100 and 500 − 100.
+  - S: So write the numbers.
 - **ido-1** (full): Write 974 in Roman numerals. Partition first. 900 = 70 = 4 = 974 =
-  - M: Make 974 with base-10 blocks. Split the blocks into 900, 70 and 4.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50, C is 100, D is 500 and M is 1,000.
-  - M: Lay out the cards for each part, biggest part first. To take away, put the smaller one just before the bigger one.
-  - S: Split 974 into parts: 900, 70 and 4. 900 is 1,000 − 100. 70 is 50 + 10 + 10. 4 is 5 − 1.
-  - S: So write each part in Roman numerals. Then join them for 974, biggest part first.
+  - M: Make 974 with base-10 blocks: 900, 70 and 4.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add or subtract key values.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
+  - S: Split 974: 900, 70 and 4.
+  - S: 900 is 1,000 − 100. 70 is 50 + 10 + 10. 4 is 5 − 1.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write the missing numerals.
 - **wedo-0** (full): Write the numbers. CCL = XC =
   - M: Lay out CCL and XC with sticks and letter cards.
   - M: Put the value under each one: X is 10, L is 50 and C is 100.
-  - M: A smaller one before a bigger one takes away. XC is 100 − 10.
-  - M: Add up the values for each one.
-  - S: Split CCL into parts: CC and L. CC is 100 + 100. L is 50.
+  - M: A smaller one before a bigger one subtracts. XC is 100 − 10.
+  - M: Work out each value. Subtract for a pair. Add the rest.
+  - S: Split CCL: CC and L. CC is 100 + 100. L is 50.
   - S: XC is 100 − 10.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Work out each part. Then add the parts of each one.
+  - S: So write the numbers.
 - **wedo-1** (line): Write 238 in Roman numerals. 200 = 30 = 8 = 238 =
-  - M: Make 238 with base-10 blocks. Split the blocks into 200, 30 and 8.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50 and C is 100.
+  - M: Make 238 with base-10 blocks: 200, 30 and 8.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add key values.
   - M: Lay out the cards for each part, biggest part first.
-  - S: Split 238 into parts: 200, 30 and 8. 200 is 100 + 100. 30 is 10 + 10 + 10. 8 is 5 + 1 + 1 + 1.
-  - S: So write each part in Roman numerals. Then join them for 238, biggest part first.
+  - S: Split 238: 200, 30 and 8.
+  - S: 200 is 100 + 100. 30 is 10 + 10 + 10. 8 is 5 + 1 + 1 + 1.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write the missing numerals.
 - **wedo-3** (line): Write 456 in Roman numerals. 400 = 50 = 6 = 456 =
-  - M: Make 456 with base-10 blocks. Split the blocks into 400, 50 and 6.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50, C is 100 and D is 500.
-  - M: Lay out the cards for each part, biggest part first. To take away, put the smaller one just before the bigger one.
-  - S: Split 456 into parts: 400, 50 and 6. 400 is 500 − 100. 6 is 5 + 1.
-  - S: So write each part in Roman numerals. Then join them for 456, biggest part first.
+  - M: Make 456 with base-10 blocks: 400, 50 and 6.
+  - M: Find the cards on the key.
+  - M: 400 is 500 − 100. 6 is 5 + 1.
+  - M: To subtract, put the smaller one first.
+  - M: Lay out the cards for each part, biggest part first.
+  - S: Split 456: 400, 50 and 6.
+  - S: 400 is 500 − 100. 6 is 5 + 1.
+  - S: To subtract, write the smaller letter first.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write the missing numerals.
 - **youdo-0** (line): ★ Write the numbers. XL = LX =
   - M: Lay out XL and LX with sticks and letter cards.
   - M: Put the value under each one: X is 10 and L is 50.
-  - M: A smaller one before a bigger one takes away. XL is 50 − 10.
-  - M: Add up the values for each one.
+  - M: A smaller one before a bigger one subtracts. XL is 50 − 10.
+  - M: Work out each value. Subtract for a pair. Add the rest.
   - S: XL is 50 − 10.
   - S: LX is 50 + 10.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Work out each one: 50 − 10 and 50 + 10.
+  - S: So write the numbers.
+- **youdo-1** (line): ★ Write in Roman numerals. 300 = 500 =
+  - M: Make 300 and 500 with base-10 blocks.
+  - M: Find the cards on the key.
+  - M: 300 is 100 + 100 + 100.
+  - M: Lay out the cards for each number.
+  - S: 300 is 100 + 100 + 100.
+  - S: 500: find it on the key.
+  - S: So write each numeral.
 - **youdo-2** (line): ★ Write the numbers. DCC = CM =
   - M: Lay out DCC and CM with letter cards.
   - M: Put the value under each one: C is 100, D is 500 and M is 1,000.
-  - M: A smaller one before a bigger one takes away. CM is 1,000 − 100.
-  - M: Add up the values for each one.
+  - M: A smaller one before a bigger one subtracts. CM is 1,000 − 100.
+  - M: Work out each value. Subtract for a pair. Add the rest.
   - S: DCC is 500 + 100 + 100.
   - S: CM is 1,000 − 100.
-  - S: So add up the parts of each one. Write the numbers.
+  - S: Work out each one: 500 + 100 + 100 and 1,000 − 100.
+  - S: So write the numbers.
 - **exit-0** (pill): Write 683 in Roman numerals. 683 =
-  - M: Make 683 with base-10 blocks. Split the blocks into 600, 80 and 3.
-  - M: Find the cards on the key: I is 1, V is 5, X is 10, L is 50, C is 100 and D is 500.
+  - M: Make 683 with base-10 blocks: 600, 80 and 3.
+  - M: Find the cards on the key.
+  - M: Match each part to the key. Add key values.
   - M: Lay out the cards for each part, biggest part first.
-  - S: Split 683 into parts: 600, 80 and 3. 600 is 500 + 100. 80 is 50 + 10 + 10 + 10. 3 is 1 + 1 + 1.
-  - S: So write each part with the key. Join them, biggest part first.
+  - S: Split 683: 600, 80 and 3.
+  - S: 600 is 500 + 100. 80 is 50 + 10 + 10 + 10. 3 is 1 + 1 + 1.
+  - S: Write each part with the key.
+  - S: Join the parts, biggest part first.
+  - S: So write the numeral.
 - **exit-1** (pill): Write the numbers. DCX = CDX =
   - M: Lay out DCX and CDX with sticks and letter cards.
   - M: Put the value under each one: X is 10, C is 100 and D is 500.
-  - M: A smaller one before a bigger one takes away. CD is 500 − 100.
-  - M: Add up the values for each one.
-  - S: Split DCX into parts: DC and X. DC is 500 + 100. X is 10.
-  - S: Split CDX into parts: CD and X. CD is 500 − 100. X is 10.
-  - S: So add up the parts of each one. Write the numbers.
+  - M: A smaller one before a bigger one subtracts. CD is 500 − 100.
+  - M: Work out each value. Subtract for a pair. Add the rest.
+  - S: Split DCX: DC and X. DC is 500 + 100. X is 10.
+  - S: Split CDX: CD and X. CD is 500 − 100. X is 10.
+  - S: Work out each part. Then add the parts of each one.
+  - S: So write the numbers.
 - **youdo-5** (line): ★★ Write <, > or =. CCXL CCLX
   - M: Lay out CCXL and CCLX with sticks and letter cards.
   - M: Put the value under each one: X is 10, L is 50 and C is 100.
-  - M: A smaller one before a bigger one takes away. XL is 50 − 10.
-  - M: Add up the values for each one.
-  - S: Split CCXL into parts: CC and XL. CC is 100 + 100. XL is 50 − 10.
-  - S: Split CCLX into parts: CC and LX. CC is 100 + 100. LX is 50 + 10.
-  - S: So compare the 2 numbers. Write <, > or =.
+  - M: A smaller one before a bigger one subtracts. XL is 50 − 10.
+  - M: Work out each value. Subtract for a pair. Add the rest.
+  - S: Split CCXL: CC and XL. CC is 100 + 100. XL is 50 − 10.
+  - S: Split CCLX: CC and LX. CC is 100 + 100. LX is 50 + 10.
+  - S: Work out both numbers. Compare them.
+  - S: So write <, > or =.
