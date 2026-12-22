@@ -282,8 +282,8 @@
   "goal": "We find: 8 + 5.",
   "steps": [
    "5 is 2 and 3.",
-   "8 + 2 = 10. That fills the ten.",
-   "Then add the 3 left to 10.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump the 3 left: jump 3 more from 10.",
    "So 10 + 3 = 13. 8 + 5 = 13."
   ],
   "why": "We made 10 first. Then we added the 3 left.",

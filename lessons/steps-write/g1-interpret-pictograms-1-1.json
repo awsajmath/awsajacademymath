@@ -278,14 +278,14 @@
  "warm-3": {
   "goal": "We find: 3 + 5 + 7.",
   "steps": [
-   "Find 2 numbers that make 10: 3 and 7.",
-   "3 + 7 = 10. Draw them as one full ten.",
-   "Add the 5 to 10.",
+   "7 and 3 make 10. Add them first.",
+   "Start on 7 on the number track. Jump 3 to 10.",
+   "Then jump 5 more from 10.",
    "So 10 + 5 = 15. 3 + 5 + 7 = 15."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
   "say": [
-   "3 and 7 make 10.",
+   "7 and 3 make 10.",
    "Then add 5.",
    "10 + 5 = 15."
   ],
