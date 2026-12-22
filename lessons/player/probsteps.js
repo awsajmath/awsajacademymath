@@ -4034,6 +4034,28 @@
     for (let i = L.length - 1; i >= 0; i--) { let h = ''; try { h = L[i].pic(); } catch (e) { } if (h && /<svg/.test(h) && !plain(h).some(t => key.some(x => nums(t).some(y => near(x, y))))) return h; }
     try { return L.length ? L[0].pic() || '' : ''; } catch (e) { return ''; }   // every one has the answer's number in it (4 + 4): the first, it shows the problem only
   }
+  function saidEq(before, last) {
+    const T = '[A-Za-z\\d][\\w,.\\u2044]*', pre = new RegExp('((?:' + T + '\\s*[×÷+−-]\\s*)*' + T + ')\\s*=\\s*$').exec(before); if (!pre) return '';
+    const sq = t => t.replace(/\s+/g, ''), want = sq(pre[1]);
+    for (const c of last.replace(/^So\s+/, '').split(/[.,;:](?=\s|$)|\s+and\s+/)) { const p = c.split('='); if (p.length < 2) continue;
+      const m = new RegExp('((?:' + T + '\\s*[×÷+−-]\\s*)*' + T + ')\\s*$').exec(p[0]), v = p[p.length - 1].trim();
+      if (m && sq(m[1]) === want && /^(?:[A-Za-z]+|\d[\d,.]*(?:\u2044\d+)?|\d+ r \d+)$/.test(v)) return v; }
+    return '';
+  }
+  // a sum with several boxes ("□ × □ = □", "35 ÷ □ = 7"): the same sum said in the steps, the last one first; two sums of the same
+  // shape take the first and the second one said. Only a true whole number sum is used
+  function saidSum(P, i, steps) {
+    const E = /(?:\d[\d,]*|□)(?:\s*[×÷+−]\s*(?:\d[\d,]*|□))+\s*=\s*(?:\d[\d,]*|□)(?![\d.]*\s*[\u2044×÷+−])/g; let k = 0; const seen = {};
+    for (const m of P.matchAll(E)) { if (/[\d.\u2044×÷+−=]\s*$/.test(P.slice(0, m.index)) && !/=\s*□\s*$|\d\s$/.test(P.slice(0, m.index))) continue;
+      const first = (P.slice(0, m.index).match(/□/g) || []).length, n = (m[0].match(/□/g) || []).length, sh = m[0].replace(/\s+/g, ''); const nth = seen[sh] = (seen[sh] || 0) + 1;
+      if (i < first || i >= first + n || n < 1) continue;
+      const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.replace(/[+]/g, '\\+').split('').join('\\s*').replace(/□/g, '(\\d[\\d,]*)') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
+      for (let j = steps.length - 1; j >= 0; j--) { const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
+          return o.length === 1 && near({ '×': a[0] * a[1], '÷': a[0] / a[1], '+': a[0] + a[1], '−': a[0] - a[1] }[o[0]], Number(t[1])); });
+        if (h.length >= nth) return h[nth - 1][1 + i - first].replace(/,$/, ''); }
+      return ''; }
+    return '';
+  }
   function ansVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
@@ -4063,9 +4085,10 @@
     const sgn = (s, k) => { const b2 = [...String(data.src.prompt || '').matchAll(/□/g)][k], af = b2 ? String(data.src.prompt).slice(b2.index + 1) : '';
       return /[<>]/.test(s) && !/^\s*=/.test(af) ? /[<>]/.exec(s)[0] : ''; };
     if (nbx > 1 && seg.length === nbx && seg.every((s, k) => sgn(s, k) || /^[\d,.]+$/.test(ansCore(s)))) return sgn(seg[i], i) || ansCore(seg[i]);
-    // several boxes, each after its own "300 = □": what the written last step says it equals ("So 300 = CCC and 500 = D.")
-    if (nbx > 1 && data.src.from === 'write' && bm) { const pre = /([A-Za-z\d,.]+)\s*=\s*$/.exec(String(data.src.prompt).slice(0, bm.index)), L = String((data.src.steps[data.src.steps.length - 1] || {}).text || '');
-      if (pre) { const m2 = new RegExp('(?:^|[^\\w,.])' + pre[1].replace(/[.]/g, '\\.') + '\\s*=\\s*([A-Za-z\\d][\\w,.]*?)[.,;]?(?=\\s|$)(?!\\s*[×÷+−])').exec(L); if (m2) return m2[1]; } }
+    // several boxes, each after its own sum ("12 ÷ 3 = □", "300 = □"): what the written last step says that same sum equals
+    // ("So 525 ÷ 5 = 100 + 5 = 105" gives 105); the whole left side must match, never only the number before the =
+    if (nbx > 1 && data.src.from === 'write' && bm) { const v = saidEq(String(data.src.prompt).slice(0, bm.index), String((data.src.steps[data.src.steps.length - 1] || {}).text || '')); if (v) return v; }
+    if (Math.max(nbx, nb) > 1 && !data.src.example) { const v = saidSum(String(data.src.prompt || ''), i, data.src.steps || []); if (v) return v; }
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
   }
