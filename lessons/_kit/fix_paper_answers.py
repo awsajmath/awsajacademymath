@@ -94,8 +94,8 @@ def picture(it):
     if len(sl) > 2 and ' ' in _word(sl[0]) and any(_at(sl[i + 1], 'x') - _at(sl[i], 'x') < (wide[i] + wide[i + 1]) / 2 + 6 for i in range(len(sl) - 1)):
         for t in sl:
             n, u = _word(t).split(' ')
-            new = t.replace(f'>{n} {u}<', f'>{n}<').replace('font-size="28"', 'font-size="24"')
-            if t is sl[-1]: new += re.sub(r' x="[\d.]+"', f' x="{_at(t, "x") + len(n) * 24 * .3 + 8 + 6 * len(u):.1f}"', new.replace(f'>{n}<', f'>{u}<'), count=1)
+            new = t.replace(f'>{n} {u}<', f'>{n}<')
+            if t is sl[-1]: new += re.sub(r' x="[\d.]+"', f' x="{_at(t, "x") + len(n) * 28 * .3 + 4 + 8 * len(u):.1f}"', new.replace(f'>{n}<', f'>{u}<'), count=1)
             v = v.replace(t, new)
     # a place value chart: the answer 50 does not go in its tens column: a "?" there, the answer in its own box
     if 'data-pv=' in v and it.get('inline_answer') and re.match(r'(10 ×|1/10 of)', it['prompt']):

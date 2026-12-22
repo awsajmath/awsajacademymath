@@ -183,14 +183,14 @@ def nscale(lo, hi, n, at, labels='ends', unit='', W=380, lab=None, fs=28, y=70):
     ks = sorted(show)
     wide = [len(lab(lo + (hi - lo) * k / n)) * fs * .56 for k in ks]
     once = bool(unit) and any((ks[i + 1] - ks[i]) * step < (wide[i] + wide[i + 1]) / 2 + 6 for i in range(len(ks) - 1))
-    if once: lab, fs = fmt, min(fs, 24)
+    if once: lab = fmt
     for k in range(n + 1):
         x = m + k * step
         big = k in (0, n) or k in show
         b += f'<line x1="{x:.1f}" y1="{y - (16 if big else 11)}" x2="{x:.1f}" y2="{y + (16 if big else 11)}" stroke="{INK}" stroke-width="{3 if big else 2}"/>'
         if k in show:
             b += T(x, y + 26 + fs * .8, lab(lo + (hi - lo) * k / n), fs, cls='sl')
-    if once: b += T(W - m + len(fmt(hi)) * fs * .3 + 8 + 6 * len(unit), y + 26 + fs * .8, unit, fs, cls='sl')
+    if once: b += T(W - m + len(fmt(hi)) * fs * .3 + 4 + 8 * len(unit), y + 26 + fs * .8, unit, fs, cls='sl')
     if at is not None:
         x = m + at * step
         b += (f'<line x1="{x:.1f}" y1="{y - 58}" x2="{x:.1f}" y2="{y - 22}" stroke="{RED}" stroke-width="5"/>'

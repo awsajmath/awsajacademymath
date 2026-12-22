@@ -748,8 +748,11 @@
     });
   }
   // the joined answer box (DESIGN_RULES 1, Option 2): one box, dashed dividers, one space per digit; keys in red
+  // one space per digit: a decimal point or a clock's colon is written with the digit before it ("0." "0" "5", "7:" "1" "5"),
+  // a minus sign with the digit after it (22 Dec: the key left these boxes empty)
+  const cells = v => String(v).replace(/,/g, '').match(/[−-]?\d[.:]?|[<>=]/g) || [];
   function digitBox(n, digits, hide) {
-    const d = digits == null ? [] : String(digits).replace(/,/g, '').split('');
+    const d = digits == null ? [] : cells(digits);
     n = Math.max(n || d.length || 1, d.length);
     let h = '<span class="pp-box">';
     for (let i = 0; i < n; i++) { const c = d[d.length - n + i] || ''; h += `<i>${hide && c ? `<span class="pp-kd">${esc(c)}</span>` : esc(c)}</i>`; }
@@ -758,6 +761,8 @@
   // a box for a word or expression answer (no digit spaces)
   const wideBox = t => `<span class="pp-box pp-wbox"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
+  // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
+  const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
@@ -765,7 +770,7 @@
     // "Circle 2 numbers": an answer "550,000 and 1,500,000" (or "12, 24 and 36") rings each of them
     const both = key ? String(o.answer).split(/\s+and\s+|,\s+/).map(x => x.trim().toLowerCase()) : [];
     const right = (c, j) => key && (j === ri || (j == null && (plain(c).toLowerCase() === String(o.answer).toLowerCase() || (both.length > 1 && both.indexOf(plain(c).toLowerCase()) >= 0)))) ? ' class="pp-right"' : '';
-    const kd = key && isDigits(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
+    const kd = key && fitsBoxes(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
@@ -785,7 +790,7 @@
     else if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
-      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
+      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, cells(kdig).length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
       const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
       const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
       const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
@@ -802,7 +807,7 @@
       let bi = 0;
       const boxes = t => esc(t).replace(/_{3,}/g, () => { const i = bi++;
         const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
-        const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
+        const b = digitBox(n || (d ? cells(d).length : 1), d, true);
         return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; });
       // a sequence with a blank (M13): the run of numbers and boxes is one unbreakable piece, the box in its place
       const segs = xy ? [[o.answer_line, false]] : seqSplit(o.answer_line);
