@@ -123,10 +123,13 @@
       const s = s0, { a, b, n } = nums(s), [vin, vout] = verbs(s), pl = PLACE[s.scene] || 'here', leave = s.act === 'leave';
       const W1 = k => word(s, k), opS = leave ? '−' : '+';
       const set = (S, ph, cnt, more) => { S.cb = false; S.ph = ph; S.in = itemsAt(S, ph); S.cnt = cnt || 0; S.mark = more || 0; };
+      // "Mo has 2 fewer than Rashid": nothing is eaten, so the step says fewer / more
+      const cw = !s.qb && String((P && P.text) || '').match(/has (\d+) (more|fewer|less) than/i), cmp = cw && +cw[1] === b && (/more/i.test(cw[2]) ? !leave : leave) ? cw[2].toLowerCase() : null;
       const moved = () => { const L = []; for (let i = 0; i < (leave ? a : a + b); i++) if (leave ? i >= a - b : i >= a) L.push(i); return L; };
       const steps = [
         { say: `First: ${SP('y', a)} ${W1(a)} ${a === 1 ? 'is' : 'are'} ${pl}.`, run: S => set(S, 0, 0, 1), anim: c => def.appear(c, '[data-it]', a) },
         { say: s.qb ? (leave ? `Then some ${W1(2)} ${vout}.` : `Then some more ${W1(2)} ${vin}.`)
+          : cmp ? `${SP('o', b)} ${cmp}: ${leave ? 'take' : 'put'} ${b} ${leave ? 'away' : 'more on'}.`
           : leave ? `Then ${SP('o', b)} ${W1(b)} ${b === 1 ? (/^are /.test(vout) ? vout.replace(/^are /, 'is ') : third(vout)) : vout}.`
           : s.act === 'together' ? `Then put ${SP('o', b)} more with them.`
           : `Then ${SP('o', b)} more ${b === 1 ? (/^are /.test(vin) ? vin.replace(/^are /, 'is ') : third(vin)) : vin}.`,

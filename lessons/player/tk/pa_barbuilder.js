@@ -747,7 +747,9 @@
     const eq = isEx ? done => Ea(full, done) + Eis + Ea(Z, done) : done => Ew(ex) + Eo(sg[op2]) + Eg(c) + Eis + Ea(Z, done);
     if (op2 === '/' && !Number.isInteger(Z)) { const q = Math.floor(R / c), up = hasA(q + 1) || /needed|need\b/i.test(st), r = remPlan(R, c, up), s1 = planOf(M1).steps; if (!Number.isInteger(R) || q < 1 || !lands(up ? q + 1 : q)) return null; return { steps: [soft(s1[0]), soft(s1[s1.length - 1])].concat(r.steps.slice(1)), eq: up ? done => Ew(ex) + Eo('/') + Eg(c) + Eis + (done ? Ew(`${q} r ${R - q * c}, so`) : '') + Ea(q + 1, done) : done => Ew(ex) + Eo('/') + Eg(c) + Eis + Ea(`${q} r ${R - q * c}`, done) }; }
     if (!isEx && !lands(Z)) return null;
-    const M2 = op2 === '-' ? mPw([c, Z], R, 'p1', { unit }) : op2 === '+' ? mPw([R, c], Z, 'w', { unit }) : op2 === '/' ? mEq(c, Z, 'e', { unit }) : Number.isInteger(c) && c <= 60 ? mEq(c, R, 't', { unit }) : null;
+    // "12 candies in a bag … 9 of the 16 bags are eaten": what is left is 7 bags, so 7 groups of 12 candies
+    const per = op2 === '*' && Number.isInteger(R) && R <= 60 && st.match(/(?<![\d.])(\d+) (\w+) (?:in|on) (?:a|an|each|every|one|1) (\w+)/i), grp = per && +per[1] === c && new RegExp(`(?<!\\d)${F(a)} ${per[3]}`, 'i').test(st);
+    const M2 = grp ? mEq(R, c, 't', { unit: per[2] }) : op2 === '-' ? mPw([c, Z], R, 'p1', { unit }) : op2 === '+' ? mPw([R, c], Z, 'w', { unit }) : op2 === '/' ? mEq(c, Z, 'e', { unit }) : Number.isInteger(c) && c <= 60 ? mEq(c, R, 't', { unit }) : null;
     return M2 ? chain(M1, M2, eq, tail) : null;
   }
   function kgDemo(ctx, P, S0, kg) {

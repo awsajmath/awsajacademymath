@@ -489,7 +489,7 @@
     if (unk.length) {
       const k = unk[0], x = k === 'w' ? W : k === 'p0' ? a : b, o = k === 'p0' ? b : a, nm = k === 'w' ? (mul ? 'total' : 'whole') : mul ? 'other factor' : 'other part';
       steps.push({ say: k === 'w' ? `The ${mul ? 'factors' : 'parts'} are ${SP('o', F(a))} and ${SP('g', F(b))}. Find the ${nm}.` : `The ${mul ? 'total' : 'whole'} is ${SP('y', F(W))}. One ${mul ? 'factor' : 'part'} is ${SP(k === 'p0' ? 'g' : 'o', F(o))}. Find the ${nm}.`, run: S => { S.dm = { hot: null }; }, anim: play });
-      steps.push({ say: `${k === 'w' ? (mul ? 'Multiply' : 'Join the parts') : mul ? 'Use the inverse. Divide' : 'Use the inverse. Take the part away'}: ${k === 'w' ? `${F(a)} ${mul ? '×' : '+'} ${F(b)}` : `${F(W)} ${mul ? '÷' : '−'} ${F(o)}`} = ${SP('a', F(x))}.`, run: S => { S.rev[k] = true; S.dm = { ans: k, arrows: k === 'w' ? [['p0', 'w'], ['p1', 'w']] : [['w', k]] }; }, anim: play });
+      steps.push({ say: `${k === 'w' ? (mul ? 'Multiply' : 'Join the parts') : mul ? 'Use the inverse. Divide' : 'Use the inverse. Take the part away'}: ${k === 'w' ? `${F(a)} ${mul ? '×' : '+'} ${F(b)}` : `${F(W)} ${mul ? '÷' : '−'} ${F(o)}`} = <b>${F(x)}</b>.`, run: S => { S.rev[k] = true; S.dm = { arrows: k === 'w' ? [['p0', 'w'], ['p1', 'w']] : [['w', k]] }; }, anim: play });
       steps.push({ say: `Now write the ${k1} fact${A.length > 1 ? 's' : ''}. Then the ${k2} fact${B.length > 1 ? 's' : ''}.` + E.end(`${mul ? 'Dividing undoes multiplying' : 'Taking away undoes adding'}.`, `Same three numbers. ${mul ? 'Multiply and divide' : 'Add and take away'}.`), run: S => { on(idx)(S); S.dm = { hot: idx, fnew: idx }; }, anim: play });
     } else {
       steps.push({ say: names, run: S => { S.dm = {}; }, anim: play });
