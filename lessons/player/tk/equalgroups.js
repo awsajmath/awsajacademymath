@@ -264,7 +264,7 @@
       let G = null; try { G = ARR && R >= 1 && C >= 1 ? ARR.goal(P, R, C, R * C, { N: T0 }) : null; } catch (e) { G = null; }
       const plain = !G || (!G.pre.length && !G.post.length && !G.verdict && (G.kind === 'div' ? (G.by === 'share') === (S0.mode === 'share') : G.kind === 'frac' ? !G.left && G.by === 'r' : G.kind === 'miss' && G.by === 'r'));
       const lab = String(P.text || ''), V = !G && ARR ? ARR.vals(P) : [], Q0 = S0.mode === 'group' ? R : C, f0 = fracOf(lab);
-      const odd = !G && (/prime|factor|perimeter|average|mean\b|mode\b|%|ratio|\d : \d|fourths \(/i.test(lab) || (!f0 && ARR && ARR.known(P) && !/\d\s*÷\s*\d+ =/.test(lab)) || (!f0 && V.length && !V.some(x => near(x, Q0))));
+      const odd = /use this to find/i.test(lab) || !G && (/prime|factor|perimeter|average|mean\b|mode\b|%|ratio|\d : \d|fourths \(/i.test(lab) || (!f0 && ARR && ARR.known(P) && !/\d\s*÷\s*\d+ =/.test(lab)) || (!f0 && V.length && !V.some(x => near(x, Q0))));
       const old = plain && S0.mode !== 'show' && !S0.big && !odd && !(G && G.kind === 'frac' && !(f0 && f0.n === G.n && f0.d === G.d)) ? def.demoShare(ctx, P) : null;
       if (old) return def.moves(old, P);
       if (!G && S0.mode === 'show' && ARR && !S0.big) {
