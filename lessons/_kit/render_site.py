@@ -33,6 +33,7 @@ def render(L):
     out = os.path.join(SITE, slug(L)); img = os.path.join(out, 'img')
     import best_fixes; best_fixes.apply_lesson(L, slug(L))     # M18 item 6: ★ swaps and drops (best_fixes.json)
     import best_topup; best_topup.apply_lesson(L, slug(L))     # ★ rows topped up to 3 tools (best_topup*.json, Tim 18 Dec)
+    import best_fixes_smd; best_fixes_smd.apply_lesson(L, slug(L))   # shape, measure and data tools: set-ups that work the problem (Tim 22 Dec)
     shutil.rmtree(out, ignore_errors=True); os.makedirs(img)
     used = []
 
