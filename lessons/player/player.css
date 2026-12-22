@@ -325,6 +325,8 @@ html.aplus .ap-host>.panel .ph{container-type:inline-size}
 .fbtags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 #fbm .fbtags button{border-radius:18px;padding:7px 14px;font:15px Lexend,sans-serif;background:#fff;border:2px solid #9aaabd;color:#1d2a3a}
 #fbm .fbtags button.on{background:#1F5FA8;border-color:#1F5FA8;color:#fff}
+#fbm .fbg{flex-basis:100%;font:700 13px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:2px 0 0}#fbm .fbg-bad{color:#B3261E}#fbm .fbg-good{color:#1B5E20;margin-top:8px}
+html.aplus[data-theme="dark"] #fbm .fbg-bad{color:#ff8a80}html.aplus[data-theme="dark"] #fbm .fbg-good{color:#81c784}
 
 /* the one teacher guide at the top or the bottom (a band; the slide or sheet gets shorter, never covered) */
 #guide .gh{gap:8px}#guide #guideTitle{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

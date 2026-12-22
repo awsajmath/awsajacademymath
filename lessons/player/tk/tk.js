@@ -1301,7 +1301,8 @@
      waits in localStorage awsaj_feedback_queue, shared with player.js and sitefb.js, and goes on the next load, every
      3 minutes and when the network comes back). Keep TOOL_FB_TAGS the same as FB_TAGS.tool in player.js. */
   const TOOL_FB_TAGS = ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-    'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'];
+    'Too small or too big', 'Wrong numbers', 'Need a feature'];
+  const TOOL_FB_GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];   // = FB_GOOD in player.js (Tim 22 Dec, two groups)
   const TOOL_FB_ASK = 'What were you trying to do, and what happened?';
   const FBPILL = () => `${icon('chat')}<span class="wyfbw">Feedback</span>`;
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
@@ -1358,14 +1359,14 @@
     if (AP && AP.feedback) return AP.feedback({ type: 'tool', tool, title: ctx.def.title });
     const p = popup(`<div class="wy-fbh">${icon('chat')}<b>Feedback on this tool</b><span>${esc(ctx.def.title)}</span></div>` +
       `<div class="wy-fbq">What is it about? Pick any that fit.</div>` +
-      `<div class="wy-fbtags" role="group" aria-label="What is it about?">${TOOL_FB_TAGS.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` +
+      `<div class="wy-fbtags" role="group" aria-label="What is it about?"><div class="wy-fbg wy-fbg-bad">Something wrong?</div>${TOOL_FB_TAGS.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}<div class="wy-fbg wy-fbg-good">What works, or an idea</div>${TOOL_FB_GOOD.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` +
       `<textarea aria-label="Your note" placeholder="${esc(TOOL_FB_ASK)}"></textarea>` +
       `<div class="wy-fbctx">Sent with your note: this tool, its settings, what it shows now, the lesson and your device.</div>` +
       `<div class="wy-fbmsg" role="status"></div><div class="wy-fbrow"><button type="button" class="wy-back cx">Cancel</button><button type="button" class="wy-back send">Send to the team</button></div>`,
       anchor.getBoundingClientRect(), 'wy-fb');
     p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'Feedback on this tool');
     const msg = p.querySelector('.wy-fbmsg');
-    p.querySelector('.wy-fbtags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); msg.textContent = ''; } });
+    p.querySelector('.wy-fbtags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); msg.textContent = ''; } });
     p.querySelector('textarea').addEventListener('input', () => { msg.textContent = ''; });
     p.querySelector('textarea').focus();
     p.querySelector('.cx').onclick = () => closePops();
