@@ -125,19 +125,34 @@
   }
 
   /* ---------------- Show me */
+  // "Dana adds: 4 + 2 + 2 + 3 + 5 = 16": the sum leaves out a side, so the set-up's sides stand
+  const claim = (t, w, S) => !!w && Array.isArray(S) && w.sides.length < S.length && /true or false|\b(says|adds)\b/i.test(t);
   function plan(s, P) {
     // the words' own sides; a drawing task ("Draw a square ...") or another problem's sides: no plan
     const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null, w = I ? wordSides(P.text) : null;
     if (SM && P && P.text === '') return null;
     if (I) { const dp = drawPlan(s, I); if (dp) return dp;
-      const um = (P.text.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/) || [])[1], same = !w || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
+      const um = (P.text.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/) || [])[1], same = !w || claim(P.text, w, s.sides) || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
       if (!same) s = parse({ sides: w.sides, units: w.units }); else if (um && (!s.u || s.u === 'units')) s.u = um;
       if (!/perimeter|\d \+ \d+ \+ /.test(I.low) || /^\W*draw\b/.test(I.low)) return null;
-      const v = s.unk >= 0 ? s.sides[s.unk] : total(s); if ((I.exact || (I.how.length && !w)) && !SM.agrees(I, v)) return null;
+      const v = s.unk >= 0 ? s.sides[s.unk] : total(s); if ((I.exact || (I.how.length && !w)) && !(claim(P.text, w, s.sides) && I.how.join(' ').includes(String(v))) && !SM.agrees(I, v)) return null;
     }
+    const two = I ? twoPlan(s, I) : null; if (two) return two;
     const own = { sides: s.sides, u: s.u, pts: s.pts, kind: s.kind, unk: s.unk }, mis = I ? missing(s, P) : [], mi = mis.map(x => x.i);
     const p = plan0(s, mis); if (p) { const f = p.steps[0].run; p.steps[0].run = X => { Object.assign(X, own); X.miss = mi; f(X); }; if (mi.length) p.steps.slice(1).forEach(st => { const g = st.run; st.run = X => { X.miss = []; g(X); }; }); }
     return p;
+  }
+  // a rectangle that asks for the area and the perimeter: inside first, then around ("Its area is 32 square cm. It is 8 cm long": the width first)
+  function twoPlan(s, I) {
+    if (s.kind !== 'rect' || s.unk >= 0 || !/\barea\b/.test(I.low) || !/perimeter/.test(I.low)) return null;
+    const [a, b] = s.sides, u = U(s), sq = s.u ? ` square ${s.u}` : ' squares', T = total(s), given = new RegExp(`area (?:of|is) ${a * b}\\b`).test(I.low) || new RegExp(`\\b${a * b} square`).test(I.low);
+    const own = { sides: s.sides, u: s.u, pts: s.pts, kind: s.kind, unk: -1 }, st = o => X => { Object.assign(X, own, { fin: false, area: false, lit: null, walked: [] }, o); X.miss = []; }, mo = { mo: (q, svg) => { q.draw([...svg.querySelectorAll('[data-wk]')].slice(-2), { gap: 700 }); } };
+    const S = [given ? { say: `The area is ${B(fmt(a * b) + esc(sq))}. One side is ${B(fmt(a) + u)}. ${fmt(a * b)} ÷ ${fmt(a)} = ${fmt(b)}. The other side is ${A(fmt(b) + u)}.`, run: st({ area: true }) }
+      : { say: `Look inside: ${fmt(b)} rows of ${fmt(a)} squares. ${fmt(a)} × ${fmt(b)} = ${fmt(a * b)}. The area is ${A(fmt(a * b) + esc(sq))}.`, run: st({ area: true }) },
+    { say: `Now go around. Walk ${B(fmt(a) + u)} and ${B(fmt(b) + u)}. So far ${fmt(a)} + ${fmt(b)} = ${B(fmt(a + b) + u)}.`, run: st({ walked: [0, 1] }), ...mo },
+    { say: `Walk on: ${B(fmt(a) + u)} and ${B(fmt(b) + u)}. ${fmt(a + b)} + ${fmt(a + b)} = ${B(fmt(T) + u)}.`, run: st({ walked: [0, 1, 2, 3] }), ...mo },
+    { say: `${given ? `The other side is ${A(fmt(b) + u)}` : `The area is ${A(fmt(a * b) + esc(sq))}`}. The perimeter is ${A(fmt(T) + u)}.` + TK.EQ.end('Area is the space inside. Perimeter is the edge, all the way around.', 'Area is inside. Perimeter is around.'), run: st({ walked: [0, 1, 2, 3], fin: true }) }];
+    return { eq: d => `<span class="eq-op">${given ? 'Side' : 'Area'} =</span>${TK.EQ.a(given ? fmt(b) : fmt(a * b), d)}<span class="eq-op">Perimeter =</span>${TK.EQ.a(fmt(T), d)}`, steps: S, hint: 'Tap Area to see inside. Tap each side to go around.', hidden: true };
   }
   function plan0(s, mis) {
     const S = s.sides, n = S.length, T = total(s), u = U(s);
@@ -177,7 +192,7 @@
     // the problem's own sum wins when it lists the sides ("8 + 5 + 8 + 5 ="; some set-ups carry another problem's sides)
     init(cfg) {
       let c = cfg || {};
-      try { if (c.unknown == null) { const t0 = TK.textOf(TK.probEl()), ds = drawSides(t0); if (ds) return Object.assign(parse({ sides: ds, units: '', show: 'both' }), { tru: true }); const w = wordSides(t0), S = w && w.sides; if (S && S.length >= 3 && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
+      try { if (c.unknown == null) { const t0 = TK.textOf(TK.probEl()), ds = drawSides(t0); if (ds) return Object.assign(parse({ sides: ds, units: '', show: 'both' }), { tru: true }); const w = wordSides(t0), S = w && w.sides; if (S && S.length >= 3 && !claim(t0, w, c.sides) && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
       return parse(c);
     },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.walked = ctx.s.walked || []; ctx.s.seen = ctx.s.seen || {}; },
@@ -223,10 +238,14 @@
       const st = G.P[0]; g += `<circle cx="${st[0]}" cy="${st[1]}" r="12" fill="${GREEN}" pointer-events="none"/><text x="${st[0] - 14}" y="${st[1] - 18}" text-anchor="end" font-size="21" font-weight="700" fill="${GREEN}" pointer-events="none">start</text>`;
       if (!done && walked.length && ctx.mode !== 'try') { const e = G.E[walked[walked.length - 1]]; g += `<circle cx="${e.b[0]}" cy="${e.b[1]}" r="13" fill="${OR}" stroke="#fff" stroke-width="3" pointer-events="none"/>`; }
       if (done && s.unk < 0 && !s.area) {
-        // the total in the middle: the area centre of the shape, moved to the middle of the widest band of the shape there
-        let A2 = 0, cx = 0, cy = 0; G.P.forEach((a, i) => { const b = G.P[(i + 1) % n], c = a[0] * b[1] - b[0] * a[1]; A2 += c; cx += (a[0] + b[0]) * c; cy += (a[1] + b[1]) * c; }); cx /= 3 * A2; cy /= 3 * A2;
-        const xs = []; G.P.forEach((a, i) => { const b = G.P[(i + 1) % n]; if ((a[1] - cy) * (b[1] - cy) < 0) xs.push(a[0] + (cy - a[1]) * (b[0] - a[0]) / (b[1] - a[1])); }); xs.sort((p, q) => p - q);
-        let best = null; for (let k = 0; k + 1 < xs.length; k += 2) if (!best || xs[k + 1] - xs[k] > best[1] - best[0]) best = [xs[k], xs[k + 1]]; if (best) cx = (best[0] + best[1]) / 2;
+        // the total goes in the roomiest spot inside: the text is wide, so sideways room counts less than up and down; it keeps off the side labels
+        const xs = G.P.map(p => p[0]), ys = G.P.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), kx = 0.36, mx0 = (x0 + x1) / 2, my0 = (y0 + y1) / 2;
+        const inside = (x, y) => G.P.reduce((c, a, i) => { const b = G.P[(i + 1) % n]; return (a[1] > y) !== (b[1] > y) && x < (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]) + a[0] ? !c : c; }, false);
+        const toEdge = (x, y, a, b) => { const ax = a[0] * kx, bx = b[0] * kx, dx = bx - ax, dy = b[1] - a[1], t = Math.max(0, Math.min(1, ((x * kx - ax) * dx + (y - a[1]) * dy) / (dx * dx + dy * dy || 1))); return Math.hypot(x * kx - ax - t * dx, y - a[1] - t * dy); };
+        const labels = G.E.map(e => [e.mx + e.nx * (Math.abs(e.nx) > 0.7 ? 45 : 30), e.my + e.ny * 30]);
+        let cx = mx0, cy = my0, best = -1;
+        for (let a = 1; a < 40; a++) for (let b = 1; b < 40; b++) { const x = x0 + (x1 - x0) * a / 40, y = y0 + (y1 - y0) * b / 40; if (!inside(x, y)) continue;
+          const room = Math.min(48, ...G.P.map((p, i) => toEdge(x, y, p, G.P[(i + 1) % n])), ...labels.map(l => Math.hypot((x - l[0]) * kx, y - l[1]) - 8)) - (Math.abs(x - mx0) + Math.abs(y - my0)) / 100; if (room > best) { best = room; cx = x; cy = y; } }
         if (!s.noT) g += `<text x="${cx}" y="${cy + 12}" text-anchor="middle" font-size="34" font-weight="800" fill="${BLUE}" pointer-events="none">${fmt(total(s))}${u ? ' ' + esc(u) : ''}</text>`; }
       if (s.kind === 'poly' || Math.max(G.sx / G.sy, G.sy / G.sx) > 1.3) g += `<text x="${W - 12}" y="${H - 8}" text-anchor="end" font-size="19" fill="${GREY}" pointer-events="none">not to scale</text>`;
       // Try it: the sum so far, on the picture

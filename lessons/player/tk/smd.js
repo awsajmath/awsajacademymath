@@ -38,7 +38,7 @@
     const key = P.key != null ? P.key : (() => { try { const q = window.AwsajPlayer.currentProblem(); return q ? q.key : ''; } catch (e) { return ''; } })();
     const n = P.note || note(key);
     let at = typeof P.answer === 'string' ? P.answer : null;
-    if (at == null) { try { const el = TK.probEl && TK.probEl(), a = el && el.querySelector('.answer'); at = a ? TK.textOf(a, true) : ''; } catch (e) { at = ''; } }
+    if (at == null) { try { const el = TK.probEl && TK.probEl(), a = el && el.querySelector('.answer, .ylist .a, .wansv'); at = a ? TK.textOf(a, true) : ''; } catch (e) { at = ''; } }
     at = clean(at).replace(/^Answer\s*:?\s*/i, '');
     let text = clean(P.text);
     // the slide's furniture before the problem ("We DoMMake it ›SSee it ›WWrite it ›KKnow it Hours in a day ★ ...")

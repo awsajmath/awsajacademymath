@@ -126,8 +126,9 @@
       if (!nmA || /^(it|one|object|scale)$/.test(nmA)) return null; N = []; N[at] = nmA; if (opt) { const r = opt[1].replace(nmA, ''); if (r && r !== opt[1]) N[1 - at] = r; } if (N[1 - at] == null) { const k = (at ? L : R)[0]; if (k === nmA) return null; N[1 - at] = null; } return which(N, w, nmA, null);
 
       function which(NM, w, X, Z1, vd) {
-        const mk = i => { const z = i ? R : L; return NM[i] ? bx(NM[i], z) : one(z.slice(0, 1)); }, Ls = mk(0), Rs = mk(1), hv = NM[HL], lt = NM[1 - HL], w1 = X === NM[HL] ? HL : 1 - HL, th = n => /^\d/.test(n) ? n : `the ${n}`, pl = /s$/.test(X) && /^\d/.test(X);
-        return { kind: 'compare', eq: x => Z1 && wq ? `${EQW(`${cap(X)} is`)}${TK.EQ.a(w, x)}` : `${EQW(cap(w))}${TK.EQ.op(':')}${TK.EQ.a(X, x)}`, steps: [{ say: `The scale is empty. It is ${y('level')}.`, D: B({}) }, { say: `Put 1 thing on each side. ${hv ? `${/^\d/.test(hv) ? `The side with ${hv}` : `${cap(th(hv))} side`} goes` : 'One side goes'} ${o('down')}.`, D: B({ L: Ls, R: Rs, d, from: 0 }) },
+        const ltr = n => /^[a-d]$/.test(n || '') ? n.toUpperCase() : n; NM = NM.map(ltr); X = ltr(X); Z1 = ltr(Z1);
+        const mk = i => { const z = i ? R : L; return NM[i] ? bx(NM[i], z) : one(z.slice(0, 1)); }, Ls = mk(0), Rs = mk(1), hv = NM[HL], lt = NM[1 - HL], w1 = X === NM[HL] ? HL : 1 - HL, th = n => /^(\d|[A-D]$)/.test(n) ? n : `the ${n}`, pl = /s$/.test(X) && /^\d/.test(X);
+        return { kind: 'compare', eq: x => Z1 && wq ? `${EQW(`${cap(X)} is`)}${TK.EQ.a(w, x)}` : `${EQW(cap(w))}${TK.EQ.op(':')}${TK.EQ.a(X, x)}`, steps: [{ say: `The scale is empty. It is ${y('level')}.`, D: B({}) }, { say: `Put 1 thing on each side. ${hv ? `${/^\d/.test(hv) ? `The side with ${hv}` : `The ${hv} side`} goes` : 'One side goes'} ${o('down')}.`, D: B({ L: Ls, R: Rs, d, from: 0 }) },
           { say: `${w === 'heavier' ? 'Down means heavier.' : 'Up means lighter.'} ${cap(th(X))} ${pl ? 'are' : 'is'} ${a(w)}${Z1 ? ` than the ${Z1}` : ''}.${vd ? ` ${a(vd)}.` : ''}` + SM.end('The heavier side goes down. The lighter side goes up.', `${cap(th(X))} ${pl ? 'are' : 'is'} <b>${w}</b>.`), D: B({ L: Ls, R: Rs, d, win: w1 }) }] };
       }
     }

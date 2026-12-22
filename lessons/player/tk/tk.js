@@ -666,6 +666,10 @@
     // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
     // 9 cm by 4 cm rectangle, no Show me)
     if (pick && pick.classList.contains('sfocus')) { const el = sheetProb(pick); if (el) return el; }
+    // a line of the You Do answers page has the words only: its own slide also has the picture ("75°"), so it is read from there
+    if (pick && pick.closest('.ylist.ans')) {
+      try { const q = window.AwsajPlayer.currentProblem(), m = q && document.querySelector('#stage section .pm[data-q="' + q.key + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; } catch (e) { /* the line itself */ }
+    }
     if (pick) return pick;
     const sec = document.querySelector('#stage section.on'); if (!sec) return null;
     const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
@@ -680,6 +684,8 @@
     } catch (e) { return null; }
   }
   // text with stacked fractions written a/b (nav.js cleanText loses the slash)
+  // where a problem's answer is written: the slide's answer line, the end of a You do line, a warm-up's answer (never the problem's words)
+  const ANSQ = '.answer, .ylist .a, .wansv';
   function textOf(el, keepAns, noPic) {
     if (!el) return '';
     const c = el.cloneNode(true);
@@ -687,7 +693,8 @@
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
     c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
-    if (!keepAns) c.querySelectorAll('.answer').forEach(x => x.remove());
+    if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());
+    c.querySelectorAll('.st, .yw, .sch, svg').forEach(x => { x.before(document.createTextNode(' ')); x.after(document.createTextNode(' ')); });
     // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
     c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
     c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
@@ -701,7 +708,7 @@
   function answersOf(rec, cfg) {
     const a = [];
     if (rec && rec.answer != null) (Array.isArray(rec.answer) ? rec.answer : [rec.answer]).forEach(x => a.push(...numsIn(String(x))));
-    if (!a.length) { const el = probEl(), an = el && (el.querySelector('.answer') || (el.matches && el.matches('.answer') ? el : null)); if (an) a.push(...numsIn(textOf(an, true).replace(/^\s*Answer\s*:?/i, ''))); }
+    if (!a.length) { const el = probEl(), an = el && (el.querySelector(ANSQ) || (el.matches && el.matches('.answer') ? el : null)); if (an) a.push(...numsIn(textOf(an, true).replace(/^\s*Answer\s*:?/i, ''))); }
     void cfg; return a;
   }
   function givensOf(rec) {
