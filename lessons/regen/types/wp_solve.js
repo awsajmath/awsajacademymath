@@ -157,6 +157,7 @@ function extra(H, R) {
       ok(!/\{[^ABa-z]\}/.test(fr.text), w + ': only {A} and {B} for names');
       const sent = sentences(fr.text), q = sent[sent.length - 1];
       ok(/\?$/.test(q) && q.includes(fr.unit) && !/\{[a-z]\}/.test(q), w + ': the question names the unit and has no number');
+      ok(!/\{A\} (\w+) \{a\}[^.]*\. \{B\} \1 \{b\} more\./.test(fr.text), w + ': "B has 2 more" can mean 2 more than A: say "B has 2."');
       ok(sent.every((s) => words(s) <= STYLE.max_words), w + ': sentences of ' + STYLE.max_words + ' words or fewer');
       ok(!UK.test(fr.text + ' ' + (fr.vocab || '')) && !BANNED.test(fr.text + ' ' + (fr.vocab || '')) && !/\bTA\b/.test(fr.text), w + ': US spelling, no em dashes, no banned words');
       ok(!/\bQR\b/.test(fr.text) && !/dirham/i.test(fr.text), w + ': money in stories is riyals (QR only beside prices)');

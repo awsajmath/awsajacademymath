@@ -55,7 +55,7 @@
   // ======================================================================== check_addsub
   var AS = [
     { k: 'w5', g: ['K'] }, { k: 'w10', g: ['K', 'G1'] }, { k: 'w20', g: ['K', 'G1', 'G2'] }, { k: '2d', g: ['G1', 'G2'] },
-    { k: 'tens', g: ['G1', 'G2'] }, { k: 'place', g: ['G2', 'G3'] }, { k: '2dx', g: ['G2', 'G3'] }, { k: '3dx', g: ['G3', 'G4'] }, { k: '4dx', g: ['G3', 'G4'] }, { k: '5dx', g: ['G4'] }];
+    { k: 'tens', g: ['G1', 'G2'] }, { k: 'place', g: ['G2', 'G3'] }, { k: '2dx', g: ['G1', 'G2', 'G3'] }, { k: '3d', g: ['G2', 'G3'] }, { k: '3dx', g: ['G2', 'G3', 'G4'] }, { k: '4dx', g: ['G3', 'G4'] }, { k: '5dx', g: ['G4'] }];
   Regen.register('check_addsub', {
     label: 'True or False: an addition or subtraction sentence', grades: ['K', 'G1', 'G2', 'G3', 'G4'], defaults: {},
     tiers: function (P) { return tiersOf(AS, P); },
@@ -84,18 +84,22 @@
           a = ri(r, 101, 899); var pl = [1, 10, 100][ri(r, 0, 2)]; b = ri(r, 1, 9) * pl;
           if (add ? hasCarry(a, b) || a + b > 999 : b >= a || hasBorrow(a, b)) continue; // the place changes on its own
           if (!oneDigit(b) || a % 10 === 0) continue;
+        } else if (t.k === '3d') {          // 476 − 52: a 3-digit number, no exchange
+          a = ri(r, 121, 989); b = ri(r, 12, 689);
+          if (oneDigit(b) || a % 10 === 0 || (add ? hasCarry(a, b) || a + b > 999 : b >= a - 9 || hasBorrow(a, b))) continue;
         } else {
           D = t.k === '2dx' ? 2 : t.k === '3dx' ? 3 : t.k === '4dx' ? 4 : 5;
           a = ri(r, Math.pow(10, D - 1), Math.pow(10, D) - 1); b = ri(r, Math.pow(10, D - (D > 3 ? 2 : 1)), Math.pow(10, D) - 1);
           if (oneDigit(b) || b >= a && !add) continue;
           if (add ? !hasCarry(a, b) : !hasBorrow(a, b)) continue;
+          if (add && (P.grade === 'G1' && a + b > 100 || (P.grade === 'G2' || P.grade === 'G3') && D < 4 && a + b > 999)) continue; // inside the grade's numbers
           if (String(Math.max(a, b)).length !== D || Math.max(a, b) <= 20) continue;
         }
         var c = add ? a + b : a - b, wrong, why;
-        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + ' = counted the start number as a jump.'; }
+        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + (add === wrong < c ? ' = counted the start number as a jump.' : ' = counted one jump too many.'); }
         else if (t.k === 'tens') {
           if (r() < 0.5) { wrong = c / 10; why = fmt(wrong) + ' = left off the 0 of the tens.'; } else { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
-        } else if (t.k === '2d') { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
+        } else if (t.k === '2d' || t.k === '3d') { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
         else if (t.k === 'place') {
           var up = b < 100 ? b * 10 : b / 10; wrong = add ? a + up : a - up;
           why = fmt(wrong) + ' = changed the ' + (up >= 100 ? 'hundreds' : up >= 10 ? 'tens' : 'ones') + ', not the ' + (b >= 100 ? 'hundreds' : b >= 10 ? 'tens' : 'ones') + '.';

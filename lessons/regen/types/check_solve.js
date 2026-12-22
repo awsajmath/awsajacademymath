@@ -132,6 +132,7 @@ module.exports = {
       else if (a % 10 === 0 && b % 10 === 0 && big < 100 && (!add || a + b <= 100)) return verdict(truth, [3, 1], p, H, 'check_addsub'); // tens only
       else if (single && !(add ? carry(a, b) : borrow(a, b))) k = 4;
       else if (big < 100 && !(add ? carry(a, b) : borrow(a, b))) k = 3;
+      else if (big >= 100 && big < 1000 && !(add ? carry(a, b) : borrow(a, b))) k = 5.5; // 3-digit, no exchange
       else k = 3 + String(big).length;          // 2-digit with an exchange 5, 3-digit 6, 4-digit 7, 5-digit 8
       return verdict(truth, [k], p, H, 'check_addsub');
     },
