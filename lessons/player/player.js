@@ -2183,10 +2183,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
@@ -2741,11 +2741,16 @@
     if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
     if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
     return c; };
-  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
     if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
       const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+    // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
+    // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
+    // in the lessons; a number line stays in the row, the last of more than three tools goes
+    if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
+      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };
