@@ -3483,6 +3483,8 @@
     SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
     if (src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
+    // a two-part story whose steps draw one bar: the bar is the picture, not part 1 worked out in columns from the first step
+    if (src.from === 'write' && !src.example && model && model.kind === 'parts' && src.steps.some(x => /^Draw a .*\bbar\b/.test(x.text || ''))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp, own: true }; } }
     if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
     if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
@@ -4254,6 +4256,7 @@
   const HALF = /\s(?:a|all|an|and|are|as|at|back|between|by|can|do|does|each|equal|fit|fits|for|from|go|goes|has|have|if|in|into|is|it|long|make|makes|means|more|less|must|not|of|on|or|other|over|so|stays?|than|that|the|then|times|to|under|up|was|were|will|with)$/i;
   function calloutOf(s0) {
     const c = clean(s0.change || ''); if (c && c.length <= 28) return c;
+    if (/^(?:Read (?:it|the)|Circle \d|Draw an? [^.]*\bbar\b)/.test(s0.text || '')) return '';   // no answer yet: a lone number under the picture says nothing
     const t0 = clean(s0.text || ''), ft = /\bfrom\s+(\d+)\s+to\s+(\d+)\b/i.exec(t0);
     // "Count on in 1s from 6 to 11": the count itself, "6, 7, 8, 9, 10, 11" (Tim 11 Dec: a label that says what the step does)
     if (ft) { const a = +ft[1], b = +ft[2], d = b >= a ? 1 : -1;

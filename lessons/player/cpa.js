@@ -199,13 +199,22 @@
         const at = h.index + h[1].length, mid = n.splitText(at); mid.splitText(h[2].length); const s = document.createElement('span'); s.className = 'cpa-ring'; s.dataset.cr = '1'; mid.replaceWith(s); s.append(mid); break; }
     }
   }
+  // the Next button always inside the Steps: on a small slide a long step first lets go of its spare room, then of the done lines, then its words get smaller
+  function fitNext(box) {
+    const big = box.querySelector('.ps-big'), note = big && big.querySelector('.ps-note'), nx = [...box.querySelectorAll('.ps-next')].find(b => b.offsetWidth); if (!note || !nx) return;
+    const old = [...box.querySelectorAll('.ps-prev li')]; big.style.minHeight = ''; note.style.fontSize = ''; let n = 0;
+    (function step() {
+      if (!note.isConnected || !box.classList.contains('cpa-on') || box.classList.contains('ps-all') || n++ > 12 || nx.getBoundingClientRect().bottom <= box.getBoundingClientRect().bottom - 6) return;
+      if (!big.style.minHeight) big.style.minHeight = '0'; else if (old.length) old.shift().hidden = true; else note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .92) + 'px';
+      requestAnimationFrame(step); })();
+  }
   function paintPre(st, show) {
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
     box.classList.toggle('cpa-ownpic', !!pic); const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
-    pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || slidePic(st, true);   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
+    pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || (i && L2[i - 1].stage === x.stage ? slidePic(st, true) : '');   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
     markQ(box, x.stage === 'see' ? x.text : '');
     box.querySelector('.ps-parts').innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -222,7 +231,7 @@
     const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
-    foldBtn(st, show); stageRow(st, show, x.stage);
+    foldBtn(st, show); stageRow(st, show, x.stage); fitNext(box);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
   function paintWrite(st, show) {
@@ -242,7 +251,7 @@
     box.dataset.step = String(k + 1 + P0);
     const sy = box.querySelector('.ps-say'); if (sy) sy.hidden = true;   // the class echo is said in Know it
     if (k === M - 1 && st.view !== 'all') { const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step'; }   // Know it comes next
-    foldBtn(st, show);
+    foldBtn(st, show); fitNext(box);
   }
   /* ---------------------------------------------------------------- Know it: the class echo, then the answer sentence
      The words are the Steps pass's (lessons/steps-write/<slug>.json, kept as data.src.write: say = short chunks of at
