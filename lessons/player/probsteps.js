@@ -3496,7 +3496,7 @@
         // L5: a skip count line that does not fit goes back to the picture the problem had without it (groups, the card's own)
         const back = model.parts.some(p => p && p.wskip) ? (() => { try { return buildModel(src); } catch (e) { return null; } })() : null;
         if (back && !(back.kind === 'parts' && back.parts.some(p => p && p.vis === 'hops'))) model = back;
-        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || seeOf(it, src) }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
+        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || seeOf(it, src), own: !own }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
@@ -3549,12 +3549,12 @@
           if (keyN.length === 1 && !near(keyN[0], wp.end) && near(keyN[0], tot)) { wp.blank = 'b'; wp.ans = tot; }   // the answer is the jump ("how many more")
           const m2 = { kind: 'parts', parts: [wp] }, d2 = { src, model: m2, plan: plan(m2, src.steps), it };
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
-      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src) }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
+      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
-      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -4224,7 +4224,7 @@
     // a comparison ("So 401 < 426", "So 56 < 65, 71 > 70 and 40 = 40"): the signed sentences, never the last number alone (L5 compare pass, 18 Dec)
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
-    if (eq && eq[0].trim().length <= 28) return eq[0].trim();
+    if (eq && eq[0].trim().length <= 28) return eq[0].trim().replace(/^So\s+/, '');
     // its last number with its unit ("5 students"), never half a phrase ("1 for", "2 and", "3 are"); a long step in words only: no label
     const ns = (t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')) || []).filter(x => !HALF.test(x)); if (ns.length) return ns[ns.length - 1];
     return t.length <= 28 ? t : '';
