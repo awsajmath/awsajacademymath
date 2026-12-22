@@ -76,9 +76,9 @@
  "exit-0": {
   "goal": "We find: 8 + 5 + 2 = ?",
   "steps": [
-   "Find 2 numbers that make 10: 8 and 2.",
-   "8 + 2 = 10. Draw them as one full ten.",
-   "Add the 5 to 10.",
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
    "So 10 + 5 = 15. 8 + 5 + 2 = 15."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
@@ -195,9 +195,9 @@
  "wedo-0": {
   "goal": "We find: 7 + 6 + 3.",
   "steps": [
-   "Find 2 numbers that make 10: 7 and 3.",
-   "7 + 3 = 10. Draw them as one full ten.",
-   "Add the 6 to 10.",
+   "7 and 3 make 10. Add them first.",
+   "Start on 7 on the number track. Jump 3 to 10.",
+   "Then jump 6 more from 10.",
    "So 10 + 6 = 16. 7 + 6 + 3 = 16."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 6 to 10.",
@@ -211,14 +211,14 @@
  "youdo-0": {
   "goal": "We find: 2 + 5 + 8.",
   "steps": [
-   "Find 2 numbers that make 10: 2 and 8.",
-   "2 + 8 = 10. Draw them as one full ten.",
-   "Add the 5 to 10.",
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
    "So 10 + 5 = 15. 2 + 5 + 8 = 15."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
   "say": [
-   "2 and 8 make 10.",
+   "8 and 2 make 10.",
    "Then add 5.",
    "10 + 5 = 15."
   ],
@@ -227,9 +227,9 @@
  "youdo-1": {
   "goal": "We find: 9 + 2 + 1.",
   "steps": [
-   "Find 2 numbers that make 10: 9 and 1.",
-   "9 + 1 = 10. Draw them as one full ten.",
-   "Add the 2 to 10.",
+   "9 and 1 make 10. Add them first.",
+   "Start on 9 on the number track. Jump 1 to 10.",
+   "Then jump 2 more from 10.",
    "So 10 + 2 = 12. 9 + 2 + 1 = 12."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 2 to 10.",
@@ -243,9 +243,9 @@
  "youdo-2": {
   "goal": "We find: 6 + 4 + 7.",
   "steps": [
-   "Find 2 numbers that make 10: 6 and 4.",
-   "6 + 4 = 10. Draw them as one full ten.",
-   "Add the 7 to 10.",
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10. 6 + 4 = 10.",
+   "Then jump 7 more from 10.",
    "So 10 + 7 = 17. 6 + 4 + 7 = 17."
   ],
   "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
@@ -259,10 +259,10 @@
  "youdo-3": {
   "goal": "We find: 9 + 2 + 3.",
   "steps": [
-   "Add 9 + 2 first. Start at 9 on the number track.",
-   "Make 2 jumps of 1: 10, 11. That is 11.",
-   "Start at 11. Count on 3 more. Say each number.",
-   "So 12, 13, 14. 9 + 2 + 3 = 14."
+   "No 2 numbers make 10. Start on 9 on the number track.",
+   "Make 2 jumps of 1. 9 + 2 = 11.",
+   "Start on 11. Make 3 jumps of 1. Say each number.",
+   "So 11 + 3 = 14. 9 + 2 + 3 = 14."
   ],
   "why": "No 2 numbers make 10. We add 2 numbers first, then count on the last one.",
   "say": [

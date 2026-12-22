@@ -18070,7 +18070,9 @@
       // See it is the drawing, not the counters again: plain dots in the 2 colors and the number sentence; the part-whole model where the card asks for it
       const see = read.concat([{ text: `The parts are ${a} and ${b}. Draw ${cs(a, `${na} dot`)} and ${cs(b, `${nbw} dot`)}.`, pic: () => awDots(parts) }]);   // parts first, then draw, on every card
       if (quick) return ret(K.k, [], [{ text: `The parts are ${a} and ${b}. Count all the dots.`, pic: () => awFrames(parts, { lab: true, ask: true }) }]);
-      see.push({ text: K.circle ? 'So count all the dots. Write the whole in the top circle.' : K.first ? 'So count all the dots. Write the whole first, before the =.' : `So count all the dots. Write ${a} + ${b} and the whole.`, pic: K.circle ? () => awPW(a, b, parts[0].c, parts[1].c) : () => awDots(parts) });
+      // the top circle card: count on the dots first, then the part-whole model (its picture has no dots)
+      if (K.circle) see.push({ text: 'Count all the dots.', pic: () => awDots(parts) });
+      see.push({ text: K.circle ? 'So write the whole in the top circle.' : K.first ? 'So count all the dots. Write the whole first, before the =.' : `So count all the dots. Write ${a} + ${b} and the whole.`, pic: K.circle ? () => awPW(a, b, parts[0].c, parts[1].c) : () => awDots(parts) });
       if (/Complete|add fact/.test(t) && K.whole && !K.circle && !K.first) see[see.length - 1].text = 'So count all the dots. Write the whole after the =.';
       return ret(K.k, make, see);
     }

@@ -202,7 +202,7 @@
  "wedo-1": {
   "goal": "We find: 3 + 4.",
   "steps": [
-   "Start at 3 on the number track. Ring it.",
+   "Start on 3 on the number track. Ring it.",
    "Make 4 jumps of 1. Say each number.",
    "So you land on 7. 3 + 4 = 7."
   ],
