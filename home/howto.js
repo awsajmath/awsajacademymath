@@ -13,12 +13,12 @@
   const GROUPING = 'Analyze your class for natural groupings, and take class dynamics into account. 1 to 3 groups is generally best. Groups and pathways can be changed any time.';
   const PAGES = {
     home: { title: 'Home', sub: 'Your class at a glance',
-      steps: [['Your path', 'Six steps for each unit. Click a step to see what it is about and what to do.'],
-        ['Current groups', 'Each group shows today\u2019s lesson and its Upcoming assessment. Click a group to open its week in My Teaching.'],
+      steps: [['Your groups today', 'Each group\u2019s lesson for today. Press Lesson for its PDF, Slides, practice and help. Press the group\u2019s name for its full card and its next assessment.'],
+        ['The two panels', 'Grade level pathway: pick a grade. Intervention pathway: pick a strand.'],
         ['Making groups', GROUPING],
         ['Which pathway', 'Intervention is for students more than 2 years behind AND who cannot access the grade level curriculum. Students who are low but can access it generally stay on grade level.'],
-        ['The two panels', 'Grade level pathway: pick a grade. Intervention pathway: pick a strand.']],
-      next: 'New here? Start with step 1 of Your path. It takes 4 short steps.' },
+        ['Your path', 'Six steps for each unit. Open all groups to see which step each group is on, and what to do next.']],
+      next: 'New here? Press Start next to Set up my groups. It takes 4 short steps.' },
     grade: { title: 'The grade page', sub: 'One domain at a time',
       steps: [['The poster', 'The open domain, the school days left (Countdown) and your pacing: Standard, Priority or Essential.'],
         ['The year', 'The domains across the year. Click one to open it. Gold marks this week.'],

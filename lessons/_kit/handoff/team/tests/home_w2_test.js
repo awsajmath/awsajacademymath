@@ -24,19 +24,16 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   const b = await chromium.launch(), t0 = Date.now();
   // 1. a new teacher: the big Your path strip in place of Welcome; both panels; the footer keeps the old tiles' links
   let { ctx, p } = await open(b);
-  ok(await p.evaluate(() => document.querySelector('[data-hm2-path]') && document.querySelector('[data-hm2-path]').dataset.hm2Path === 'new' && document.querySelectorAll('.hm2-step').length === 6), 'new teacher: the big 6-step strip');
+  ok(await p.evaluate(() => /Set up my groups/.test((document.querySelector('#hm2Row[data-hm2-start]') || {}).innerText || '') && !document.querySelector('[data-hm2-path]')), 'new teacher: the glowing row says "Set up my groups"');
   ok(await p.evaluate(() => !/Welcome/.test(document.querySelector('#maClass').innerText)), 'new teacher: no Welcome block');
-  ok(await p.evaluate(() => [...document.querySelectorAll('[data-hm2-panel] .hm2-ph b')].map(x => x.textContent).join('|') === 'Grade level pathway|Intervention pathway'), 'both pathway panels');
+  ok(await p.evaluate(() => [...document.querySelectorAll('[data-hm2-panel] .hm2-ph>b')].map(x => x.textContent).join('|') === 'Grade level pathway|Intervention pathway'), 'both pathway panels');
   ok(await p.evaluate(() => document.querySelectorAll('#maTiles [data-tile]').length === 7 && document.querySelectorAll('#maStrands [data-strand]').length === 8), '7 grade cards and 8 strand cards');
   ok(await p.evaluate(() => { const ps = [...document.querySelectorAll('[data-hm2-panel]')].map(e => getComputedStyle(e).backgroundColor); return ps.length === 2 && ps[0] === ps[1] && ps[0] === 'rgb(246, 238, 220)'; }), 'both panels the same cream #F6EEDC');
   ok(await p.evaluate(() => !document.querySelector('[data-pathway]') && !/across the whole curriculum/i.test(document.body.innerText)), 'no switch inside Home, no "Across the whole curriculum" tiles');
   ok(await p.evaluate(() => ['howto', 'ccss', 'fluency', 'boost', 'assess', 'track'].every(k => document.querySelector(`[data-hm2-page=${k}]`)) && !!document.querySelector('a[data-hm2-about][href="about.html"]')), 'footer: the six page links and About this site');
   ok(await p.evaluate(() => { const s = [...document.querySelectorAll('#root > * > section, #root section')].find(x => /Pick a grade to/.test(x.innerText || '')); return !s || getComputedStyle(s).display === 'none' || s.offsetParent === null; }), 'the old poster is hidden');
-  await p.click('[data-hm2-step="4"]'); await p.waitForSelector('[data-hm2-help="4"]');
-  ok(await p.evaluate(() => { const t = document.querySelector('[data-hm2-help="4"]').innerText; return /more than 2 years behind AND cannot access/.test(t) && /1 to 3 groups/.test(t) && !/\bmust\b/i.test(t); }), 'a step opens its guidance (step 4: grouping guidance, no "must")');
-  await p.keyboard.press('Escape');
   // the set-up, step by step
-  await p.click('[data-signup-grade=G3]'); await p.fill('[data-signup-name]', 'Ms Noor'); await p.click('[data-act=setup2]');
+  await p.click('[data-act=setup2]'); await p.waitForSelector('[data-hm2-setup="1"]'); await p.fill('[data-hm2-setup] [data-hm2-f=name]', 'Ms Noor'); await p.click('[data-hm2-setup] [data-hm2-grade=G3]'); await p.click('[data-hm2-next]');
   await p.waitForSelector('[data-hm2-setup="2"]');
   ok(await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')), c = JSON.parse(localStorage.getItem('awsaj_class')); return s.name === 'Ms Noor' && s.grades.join() === 'G3' && c.grade === 'G3' && c.name === 'Ms Noor'; }), 'step 1 saves the name and grade (My Teaching store and awsaj_class)');
   await p.waitForSelector('[data-hm2-year=G3] .hm2-yb', { timeout: 15000 });
@@ -54,32 +51,37 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   const st = await p.evaluate(() => ({ s: JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')), c: JSON.parse(localStorage.getItem('awsaj_class')) }));
   ok(st.s.groups.length === 2 && st.s.groups[0].name === 'Tigers' && st.s.groups[0].path === 'grade' && st.s.groups[1].path === 'iv' && st.s.groups[1].follow === 'G3', 'the set-up writes the groups into awsaj_my_teaching_v1 ' + JSON.stringify(st.s.groups.map(g => [g.name, g.path, g.grade, g.strand, g.start, g.follow])));
   ok(st.c.grade === 'G3' && st.c.iv.strand === 'counting-place-value' && st.c.iv.rung === 'G1', 'and keeps awsaj_class in sync ' + JSON.stringify([st.c.grade, st.c.iv]));
-  ok(await p.evaluate(() => document.querySelectorAll('[data-hm2-group]').length === 2 && /Current groups/.test(document.querySelector('#maClass').innerText) && !document.querySelector('#maToday')), 'Home: Current groups replaces Today');
+  ok(await p.evaluate(() => document.querySelectorAll('[data-hm2-rc]').length === 2 && /Your groups/.test(document.querySelector('#hm2Row').innerText) && !document.querySelector('#maToday')), 'Home: the groups row shows both groups');
   noErr(p, 'new teacher'); await ctx.close();
 
   // 2. while teaching: three group areas, the slim path line, a click opens My Teaching at that group
   ({ ctx, p } = await open(b, { awsaj_my_teaching_v1: MT }));
-  await p.waitForSelector('[data-hm2-group]', { timeout: 15000 });
+  await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]', { timeout: 15000 });
   const A = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-group]')].map(e => ({ id: e.dataset.hm2Group, dots: e.querySelectorAll('.hm2-dots i').length, now: e.querySelectorAll('.hm2-dots i.now').length, step: (e.querySelector('.hm2-asn') || {}).textContent, next: /Next:/.test(e.innerText), lesson: !!e.querySelector('[data-hm2-lesson]'), pdf: !!e.querySelector('[data-sheet-lesson]'), slides: !!e.querySelector('[data-open-lesson]'), up: !!e.querySelector('[data-hm2-up]'), w: e.getBoundingClientRect().width, top: e.getBoundingClientRect().top })));
   ok(A.length === 3 && A.every(a => a.dots === 6 && a.now === 1 && a.step && a.next && a.up), 'three group areas, each with Your path (6 dots, the step in bold, Next:) and the upcoming assessment ' + JSON.stringify(A.map(a => [a.id, a.step])));
   ok(A.every(a => Math.abs(a.top - A[0].top) < 2), 'the three areas side by side');
   ok(A.filter(a => a.lesson).every(a => a.pdf && a.slides), "today's lesson with PDF and Slides");
   ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim'), 'while teaching: the slim path line');
-  await p.click('[data-act=showsteps]'); ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'open'), 'Show steps opens the strip');
+  await p.click('[data-act=showsteps]');
+  await p.click('[data-hm2-step="4"]'); await p.waitForSelector('[data-hm2-help="4"]');
+  ok(await p.evaluate(() => { const t = document.querySelector('[data-hm2-help="4"]').innerText; return /more than 2 years behind AND cannot access/.test(t) && /1 to 3 groups/.test(t) && !/\bmust\b/i.test(t); }), 'a step opens its guidance (step 4: grouping guidance, no "must")');
+  await p.keyboard.press('Escape');
+  ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'open'), 'Show steps opens the strip');
   await p.click('[data-hm2-open=f1]'); await p.waitForSelector('[data-mt-group=f1]', { timeout: 15000 }); await p.waitForTimeout(1200);
   ok(await p.evaluate(() => { const r = document.querySelector('[data-mt-group=f1]').getBoundingClientRect(); return r.top >= -5 && r.top < 300 && !!document.querySelector('[data-mt-group=f1][data-mt-open-band]'); }), '"Open the Falcons week" opens My Teaching scrolled to Falcons, open');
   noErr(p, 'teaching'); await ctx.close();
 
   // 3. a unit ends (the calendar passes the domain's last day): the strip opens again with "Check my groups"
   ({ ctx, p } = await open(b, { awsaj_my_teaching_v1: MT }, '2027-01-08'));
-  await p.waitForSelector('[data-hm2-path]', { timeout: 15000 }); await p.waitForTimeout(800);
+  ok(await p.evaluate(() => /Unit finished: check my groups/.test(document.querySelector('#hm2Row').innerText)), 'a unit ends: the row says so');
+  await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-path]', { timeout: 15000 }); await p.waitForTimeout(800);
   ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'ended' && /Check my groups/.test(document.querySelector('[data-hm2-path]').innerText)), 'a unit ends: the strip opens with step 1 "Check my groups"');
   noErr(p, 'unit ends'); await ctx.close();
 
   // 4. existing saved data: an old awsaj_class only still loads with the slim path line; re-audit 20 Dec (R08 B): the class shows as
   // "Your class (no groups yet)" under Current groups (the old Today card is gone from Home)
   ({ ctx, p } = await open(b, { awsaj_class: { grade: 'G3', pace: 'Standard', name: 'Ms Old' } }));
-  await p.waitForSelector('[data-hm2-class]', { timeout: 15000 });
+  await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-class]', { timeout: 15000 });
   ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'G3' && document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim' && document.querySelector('[data-hm2-class]').dataset.hm2Class === 'G3'), 'old awsaj_class only: the class card shows (Grade 3), with the slim path line');
   noErr(p, 'old data'); await ctx.close();
   await b.close();
