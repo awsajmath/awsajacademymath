@@ -209,5 +209,68 @@
    "Ebtisam has 20 apples."
   ],
   "answer": "5 × 4 = 20. Ebtisam has 20 apples."
+ },
+ "pre-0": {
+  "goal": "We find: 2 groups of 5 = ?",
+  "steps": [
+   "Each group has 5.",
+   "Count in 5s, 2 times: 5, 10.",
+   "So 2 groups of 5 = 10."
+  ],
+  "why": "2 groups of 5 is 5 + 5.",
+  "say": [
+   "2 groups of 5.",
+   "5, 10.",
+   "That is 10."
+  ],
+  "answer": "2 groups of 5 is 10."
+ },
+ "pre-1": {
+  "goal": "We find: 3 groups of 10 = ?",
+  "steps": [
+   "Each group has 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "So 3 groups of 10 = 30."
+  ],
+  "why": "3 groups of 10 is 3 tens.",
+  "say": [
+   "3 groups of 10.",
+   "10, 20, 30.",
+   "That is 30."
+  ],
+  "answer": "3 groups of 10 is 30."
+ },
+ "youdo-6": {
+  "goal": "We find: how many more stickers Rashid has than Amna.",
+  "steps": [
+   "Rashid has 3 times 10: 3 × 10 = 30.",
+   "Amna has 10.",
+   "How many more? 30 − 10 = 20.",
+   "So Rashid has 20 more stickers than Amna."
+  ],
+  "why": "Rashid has 3 parts and Amna has 1 part, and the 2 extra parts are 20.",
+  "say": [
+   "3 × 10 = 30.",
+   "30 − 10 = 20.",
+   "Rashid has 20 more."
+  ],
+  "answer": "Rashid has 20 more stickers than Amna."
+ },
+ "youdo-7": {
+  "goal": "We find: how many cards Amir has.",
+  "steps": [
+   "Rashid has 1 part. Amir has 2 parts. That is 3 equal parts.",
+   "3 parts make 24. 24 ÷ 3 = 8.",
+   "1 part is 8. Amir has 2 parts: 2 × 8 = 16.",
+   "Check: 8 + 16 = 24.",
+   "So Amir has 16 cards."
+  ],
+  "why": "3 equal parts make 24, and Amir has 2 of them.",
+  "say": [
+   "3 equal parts make 24.",
+   "1 part is 8.",
+   "Amir has 2 parts: 16."
+  ],
+  "answer": "Amir has 16 cards."
  }
 }

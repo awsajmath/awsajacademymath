@@ -240,5 +240,20 @@
    "Circle QR 9."
   ],
   "answer": "QR 9"
+ },
+ "warm-1": {
+  "goal": "We find: 4, 6, 8, ?",
+  "steps": [
+   "4 to 6 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
  }
 }

@@ -64,5 +64,52 @@
   ],
   "answer": "The line is 7 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the whole all of it?",
+  "steps": [
+   "A part is a piece of the tower.",
+   "The whole is every piece together.",
+   "Every piece together is all of it. Yes.",
+   "So circle True."
+  ],
+  "why": "The whole is all of it. The parts are pieces of it.",
+  "say": [
+   "A part is a piece.",
+   "The whole is all of it."
+  ],
+  "answer": "True. The whole is all of it."
+ },
+ "youdo-5": {
+  "goal": "We find: all the parts of a hand.",
+  "steps": [
+   "The hand is the whole.",
+   "Finger: on the hand. Thumb: on the hand. Nail: on the hand.",
+   "Shoe: not on the hand. It goes on a foot.",
+   "So circle finger, thumb and nail."
+  ],
+  "why": "A part belongs to the whole. A shoe is not in a hand.",
+  "say": [
+   "The hand is the whole.",
+   "A finger is a part.",
+   "A shoe is not a part."
+  ],
+  "answer": "The parts of a hand are finger, thumb and nail."
+ },
+ "youdo-7": {
+  "goal": "We find: 4 + 3 + 2 = ?",
+  "steps": [
+   "Red and blue: 4 + 3 = 7.",
+   "Now the green: 7 + 2.",
+   "Count on from 7: 8, 9.",
+   "So the whole tower has 9 cubes."
+  ],
+  "why": "The parts 4, 3 and 2 make the whole.",
+  "say": [
+   "4 + 3 = 7.",
+   "7 + 2 = 9.",
+   "The whole is 9."
+  ],
+  "answer": "There are 9 cubes in the whole tower."
  }
 }

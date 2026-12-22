@@ -197,5 +197,20 @@
    "Khawla has 8 marbles."
   ],
   "answer": "8. 12 − 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5, 6, 7, ?",
+  "steps": [
+   "5 to 6 is 1 more.",
+   "Every number goes up 1.",
+   "7 and 1 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "5, 6, 7, 8."
+  ],
+  "answer": "The missing number is 8."
  }
 }

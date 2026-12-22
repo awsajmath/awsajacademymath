@@ -347,5 +347,19 @@
    "52 − 27 = 25."
   ],
   "answer": "52 − 27 = 25."
+ },
+ "warm-1": {
+  "goal": "We find: 4 × 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "4 × 3 = 12. That is 12 tens.",
+   "So 4 × 30 = 120."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "4 groups of 30.",
+   "4 × 30 = 120."
+  ],
+  "answer": "4 × 30 = 120."
  }
 }

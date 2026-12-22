@@ -345,5 +345,34 @@
    "63 + 29 = 92."
   ],
   "answer": "63 + 29 = 92."
+ },
+ "warm-1": {
+  "goal": "We find: 20 minutes after 4:10.",
+  "steps": [
+   "Start at 4:10.",
+   "Count on 20 minutes in 5s.",
+   "The minute hand goes from the 2 to the 6.",
+   "So 20 minutes after 4:10 is 4:30."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 4:30."
+  ],
+  "answer": "20 minutes after 4:10 is 4:30."
+ },
+ "warm-2": {
+  "goal": "We find: 12 + 8 + 6 = ?",
+  "steps": [
+   "12 + 8 = 20.",
+   "Add the 6: 20 + 6.",
+   "So the total is 26."
+  ],
+  "why": "12 and 8 make 2 full tens.",
+  "say": [
+   "12 + 8 = 20.",
+   "20 + 6 = 26."
+  ],
+  "answer": "The total of 12, 8 and 6 is 26."
  }
 }

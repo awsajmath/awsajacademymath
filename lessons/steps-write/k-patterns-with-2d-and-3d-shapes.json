@@ -178,5 +178,21 @@
   ],
   "answer": "cylinder",
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the next word. up, down, up, down, ?",
+  "steps": [
+   "Read: up, down, up, down.",
+   "The part that repeats is up, down.",
+   "After down, it starts again.",
+   "So the next word is up."
+  ],
+  "why": "The pattern repeats up, down, and the last word was down.",
+  "say": [
+   "Up, down, up, down.",
+   "Up, down repeats.",
+   "Next is up."
+  ],
+  "answer": "The next word is up."
  }
 }

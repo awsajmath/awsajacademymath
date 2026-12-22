@@ -215,5 +215,37 @@
    "Then an arrow comes."
   ],
   "answer": "an arrow"
+ },
+ "exit-1": {
+  "goal": "We find: the turn that matches a quarter turn counterclockwise.",
+  "steps": [
+   "Start up. A quarter turn counterclockwise points left.",
+   "A half turn points down.",
+   "A three-quarter turn clockwise points left.",
+   "A full turn points up again.",
+   "So circle b) a three-quarter turn clockwise."
+  ],
+  "why": "Both turns end in the same place.",
+  "say": [
+   "A quarter one way",
+   "is 3 quarters the other way."
+  ],
+  "answer": "b) a three-quarter turn clockwise."
+ },
+ "youdo-5": {
+  "goal": "We find: the turn that matches a three-quarter turn clockwise.",
+  "steps": [
+   "Start up. A three-quarter turn clockwise points left.",
+   "A half turn points down.",
+   "A quarter turn counterclockwise points left.",
+   "A full turn points up again.",
+   "So circle b) a quarter turn counterclockwise."
+  ],
+  "why": "Both turns end in the same place.",
+  "say": [
+   "3 quarters one way",
+   "is a quarter the other way."
+  ],
+  "answer": "b) a quarter turn counterclockwise."
  }
 }

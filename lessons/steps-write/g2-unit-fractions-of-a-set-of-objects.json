@@ -327,5 +327,34 @@
    "4 on each plate."
   ],
   "answer": "4 on each plate."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts are in the whole.",
+  "steps": [
+   "1 fourth is 1 of the equal parts.",
+   "Fourths means the whole has 4 equal parts.",
+   "So the whole is in 4 equal parts."
+  ],
+  "why": "The bottom number in 1/4 tells how many equal parts.",
+  "say": [
+   "1 fourth is 1 part.",
+   "The whole has 4 equal parts."
+  ],
+  "answer": "The whole is in 4 equal parts."
  }
 }

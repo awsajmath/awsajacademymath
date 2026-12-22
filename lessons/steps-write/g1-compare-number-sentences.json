@@ -78,5 +78,178 @@
    "14 + 25 = 39."
   ],
   "answer": "14 + 25 = 39."
+ },
+ "warm-2": {
+  "goal": "We find: 47 + 10 = ?",
+  "steps": [
+   "Add the tens: 4 + 1 = 5 tens.",
+   "The ones stay the same: 7.",
+   "So 47 + 10 = 57."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "47 + 10 = 57."
+  ],
+  "answer": "47 + 10 = 57."
+ },
+ "pre-2": {
+  "goal": "We decide: is 40 + 5 equal to 45?",
+  "steps": [
+   "40 is 4 tens. 5 is 5 ones.",
+   "4 tens and 5 ones is 45.",
+   "45 and 45 are the same.",
+   "So circle Yes."
+  ],
+  "why": "40 + 5 and 45 have the same value.",
+  "say": [
+   "40 + 5 is 45.",
+   "Both sides are the same."
+  ],
+  "answer": "Yes. 40 + 5 = 45."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 14 − 5 the same as 14 + 5?",
+  "steps": [
+   "Subtract: 14 − 5 = 9.",
+   "Add: 14 + 5 = 19.",
+   "9 is less than 19. They are not the same.",
+   "So circle No. 14 − 5 < 14 + 5."
+  ],
+  "why": "Subtracting 5 makes less. Adding 5 makes more.",
+  "say": [
+   "14 − 5 is 9.",
+   "14 + 5 is 19.",
+   "9 is less than 19."
+  ],
+  "answer": "No. 14 − 5 < 14 + 5, because 9 < 19."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 7 + 22 and 4 + 22.",
+  "steps": [
+   "Both sides have 22.",
+   "Compare the other parts: 7 and 4.",
+   "7 is more than 4.",
+   "So 7 + 22 > 4 + 22."
+  ],
+  "why": "The 22 is the same, and 7 is more than 4.",
+  "say": [
+   "Both sides have 22.",
+   "7 is more than 4.",
+   "7 + 22 is greater."
+  ],
+  "answer": "7 + 22 > 4 + 22."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 30 + 4 and 29 + 5.",
+  "steps": [
+   "30 + 4 = 34.",
+   "29 + 1 = 30, and 4 more is 34.",
+   "34 and 34 are the same.",
+   "So 30 + 4 = 29 + 5."
+  ],
+  "why": "29 is 1 less than 30, and 5 is 1 more than 4.",
+  "say": [
+   "30 + 4 is 34.",
+   "29 + 5 is 34.",
+   "Both sides are the same."
+  ],
+  "answer": "30 + 4 = 29 + 5, because 34 = 34."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 17 the same as 12 + 6?",
+  "steps": [
+   "= means “is the same as”.",
+   "Work out the right side: 12 + 6 = 18.",
+   "17 and 18 are not the same.",
+   "So circle False."
+  ],
+  "why": "12 + 6 is 18, and 18 is not 17.",
+  "say": [
+   "12 + 6 is 18.",
+   "17 is not 18."
+  ],
+  "answer": "False. 12 + 6 = 18, and 17 is not 18."
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for 20 − 5 and 20 − 6.",
+  "steps": [
+   "Both sides start at 20.",
+   "20 − 5 = 15.",
+   "20 − 6 = 14.",
+   "15 is greater than 14.",
+   "So 20 − 5 > 20 − 6."
+  ],
+  "why": "Taking away 5 leaves more than taking away 6.",
+  "say": [
+   "Both start at 20.",
+   "Take away less.",
+   "More is left."
+  ],
+  "answer": "20 − 5 > 20 − 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 16 the same as 10 + 5?",
+  "steps": [
+   "= means “is the same as”.",
+   "Work out the right side: 10 + 5 = 15.",
+   "16 and 15 are not the same.",
+   "So circle False."
+  ],
+  "why": "10 + 5 is 15, and 15 is not 16.",
+  "say": [
+   "10 + 5 is 15.",
+   "16 is not 15."
+  ],
+  "answer": "False. 10 + 5 = 15, not 16."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 20 − 7 the same as 8 + 5?",
+  "steps": [
+   "Left side: 20 − 7 = 13.",
+   "Right side: 8 + 5 = 13.",
+   "13 and 13 are the same.",
+   "So circle True."
+  ],
+  "why": "Both sides have the value 13.",
+  "say": [
+   "20 − 7 is 13.",
+   "8 + 5 is 13.",
+   "Both sides are the same."
+  ],
+  "answer": "True. 20 − 7 = 13 and 8 + 5 = 13."
+ },
+ "youdo-8": {
+  "goal": "We find: 38 + 12 = ? and 38 − 12 = ?",
+  "steps": [
+   "38 + 10 = 48. 48 + 2 = 50.",
+   "38 − 10 = 28. 28 − 2 = 26.",
+   "50 is greater than 26.",
+   "So 38 + 12 > 38 − 12."
+  ],
+  "why": "Adding 12 makes more. Subtracting 12 makes less.",
+  "say": [
+   "38 + 12 is 50.",
+   "38 − 12 is 26.",
+   "50 is greater than 26."
+  ],
+  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12."
+ },
+ "youdo-9": {
+  "goal": "We find: who has more stickers.",
+  "steps": [
+   "Saad and Mo both start with 65.",
+   "Saad gets 17. Mo gets 16.",
+   "17 is more than 16.",
+   "So Saad has more. 65 + 17 > 65 + 16."
+  ],
+  "why": "They start the same, and Saad gets 1 more than Mo.",
+  "say": [
+   "Both start with 65.",
+   "17 is more than 16.",
+   "Saad has more."
+  ],
+  "answer": "Saad has more stickers: 65 + 17 > 65 + 16."
  }
 }

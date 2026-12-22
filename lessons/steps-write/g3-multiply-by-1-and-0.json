@@ -409,5 +409,37 @@
    "7 × 1 and 1 × 7."
   ],
   "answer": "a) 7 × 1 and c) 1 × 7."
+ },
+ "youdo-9": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "6 × 1: count the ones: 1, 2, 3, 4, 5, 6.",
+   "1 × 4: 1 group has 4 in it.",
+   "0 × 8: there are no groups. There is nothing to count.",
+   "So 6 × 1 = 6, 1 × 4 = 4 and 0 × 8 = 0."
+  ],
+  "why": "No groups means nothing in all.",
+  "say": [
+   "6 × 1 = 6.",
+   "1 × 4 = 4.",
+   "0 × 8 = 0."
+  ],
+  "answer": "6 × 1 = 6, 1 × 4 = 4, 0 × 8 = 0."
+ },
+ "youdo-11": {
+  "goal": "We decide: which is greater, 250 × 1 or 250 × 0?",
+  "steps": [
+   "× 1 keeps the number: 250 × 1 = 250.",
+   "× 0 makes 0: 250 × 0 = 0.",
+   "250 is greater than 0.",
+   "So circle a) 250 × 1."
+  ],
+  "why": "1 group of 250 is 250. 0 groups is 0.",
+  "say": [
+   "250 × 1 = 250.",
+   "250 × 0 = 0.",
+   "250 × 1 is greater."
+  ],
+  "answer": "250 × 1 is greater. Circle a)."
  }
 }

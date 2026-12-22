@@ -299,5 +299,21 @@
    "81 − 47 = 34."
   ],
   "answer": "81 − 47 = 34."
+ },
+ "youdo-2": {
+  "goal": "We decide: 5 g or 5 kg?",
+  "steps": [
+   "5 g is about 5 paper clips. That is light.",
+   "5 kg is 5 big bags of rice. That is heavy.",
+   "A pencil is light.",
+   "So circle g. A pencil is about 5 g."
+  ],
+  "why": "We use grams for light things and kilograms for heavy things.",
+  "say": [
+   "A pencil is light.",
+   "Light things: grams.",
+   "Circle g."
+  ],
+  "answer": "The unit is g: a pencil has a mass of 5 g."
  }
 }

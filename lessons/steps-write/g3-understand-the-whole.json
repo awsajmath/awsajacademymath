@@ -357,5 +357,20 @@
    "415 + 286 = 701."
   ],
   "answer": "415 + 286 = 701."
+ },
+ "pre-1": {
+  "goal": "We find: the unit fraction.",
+  "steps": [
+   "A unit fraction has 1 on top: 1 part.",
+   "1 sixth is 1 part. 4 sixths is 4 parts.",
+   "So 1 sixth is the unit fraction."
+  ],
+  "why": "1 sixth has the numerator 1.",
+  "say": [
+   "A unit fraction is 1 part.",
+   "1 sixth is 1 part.",
+   "Circle 1 sixth."
+  ],
+  "answer": "1 sixth is the unit fraction."
  }
 }

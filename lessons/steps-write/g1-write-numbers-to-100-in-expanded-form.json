@@ -292,14 +292,14 @@
   "goal": "We find: 52 in expanded form.",
   "steps": [
    "52 is 5 tens and 2 ones.",
-   "5 tens is worth 5 tens: the tens digit, then a 0.",
-   "The ones digit is worth just its own number.",
+   "Count 5 tens: 10, 20, 30, 40, 50.",
+   "2 ones is 2.",
    "So 52 = 50 + 2."
   ],
-  "why": "Expanded form shows the value of each digit: 50 and 2.",
+  "why": "Expanded form shows what each digit is worth.",
   "say": [
-   "52 is 5 tens, 2 ones.",
    "5 tens is 50.",
+   "2 ones is 2.",
    "52 = 50 + 2."
   ],
   "answer": "52 = 50 + 2."
@@ -369,5 +369,19 @@
    "Circle 90 + 3."
   ],
   "answer": "Circle b) 90 + 3."
+ },
+ "pre-1": {
+  "goal": "We find: 50 + 3 = ?",
+  "steps": [
+   "50 is 5 tens. 3 is 3 ones.",
+   "Put the tens and the ones together.",
+   "So 50 + 3 = 53."
+  ],
+  "why": "50 fills the tens. 3 fills the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "50 + 3 = 53."
+  ],
+  "answer": "50 + 3 = 53."
  }
 }

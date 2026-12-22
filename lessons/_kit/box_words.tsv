@@ -1,0 +1,545 @@
+# lesson	words of the question (or @page:data-q)	boxes before	boxes now (nothing = a plain box)
+g1-add-equal-groups	3 + 3 + 3 + 3 + 3 = 15	5|5	5|3
+g1-calculate-with-money	Who has more money? How much more	22|8	Sara|8
+g1-compare-amounts-of-money	A B	50	=
+g1-compare-amounts-of-money	A B	40	=
+g1-compare-amounts-of-money	QR 3 and 20 dh	27	<
+g1-compare-objects	Who has fewer shells	40	Omar
+g1-compare-objects	I have more beads	39	Noor
+g1-compare-objects	2 tens 5 ones	25|52	<|=
+g1-compare-number-sentences	13 + 5	13	<
+g1-count-faces	1 on each face of some cubes	6	3
+g1-count-faces	Which 2D shapes are the faces	3|5	2|3
+g1-count-in-fractions	Write the fractions	1|2|3|1	1|2|3|4
+g1-count-sides	Amal says it is a triangle	3	4
+g1-count-vertices-on-3d	A cuboid has 8 vertices	4	8
+g1-draw-2d-shapes	part of Mo	6	4
+g1-draw-2d-shapes	different hexagons	4	6
+g1-find-a-half	Share 8 candies	4|8|4	8|4|4
+g1-four-operations-with-leng	Double 7 cm	75	14
+g1-four-operations-with-leng	longer is Sara	2	8
+g1-four-operations-with-leng	How much taller is A	8	6
+g1-four-operations-with-volu	in A than in B	8	50
+g1-four-operations-with-volu	Amal pours 5	50	25
+g1-interpret-pictograms-2-5-	rugby than golf	20	10
+g1-interpret-pictograms-2-5-	chose cheese	10	20
+g1-make-the-same-amount	a different way	10	
+g1-make-the-same-amount	How can that be	10|25	|
+g1-measure-in-kilograms	@sheet:exit-0	17	6
+g1-multiplication-sentences	@extra:wedo-3	5|4|20	9|1|9
+g1-multiplication-sentences	@sheet:exit-0	5|2|10	5|4|20
+g1-write-numbers-to-100-in-w	Count the cubes. Write how many	8	48
+g1-o-clock-and-half-past	It is half past	6	2
+g1-order-objects	Write 49, 45 and 47	49|47|45	45|47|49
+g1-order-objects	Who has the fewest	41	Aisha
+g1-order-objects	Write the letters	56|19	C|B
+g1-recognise-equal-groups	Circle equal or unequal	10	3
+g1-recognise-equal-groups	Draw 3 equal groups of 2	3|5|15	3|2|6
+g1-recognise-tens-and-ones	says the number is 14	6	86
+g1-recognise-the-equivalence	Compare the 2 bars	1	2
+g1-solve-one-step-word-probl	5 red cubes and 9 blue	7	14
+g1-solve-one-step-word-probl	Lulwa has 9	14	7
+g1-solve-one-step-word-probl	7 red cars and 8 blue	14	15
+g1-solve-one-step-word-probl	18 + 9 = 27	14	9
+g1-solve-one-step-word-probl	7 cups break	7	9
+g1-solve-one-step-word-probl	Ali brings 3 more	8	14
+g1-sort-2d-shapes	Khawla sorted	3	4
+g1-subtract-two-2-digit-numb	Bilal made 45 and 13	13|32	45|32
+g1-write-numbers-to-100-in-e	Explain why 45 = 40 + 5	4|40|5	4|5|40
+g2-add-and-subtract-100s	736 − 700 = 036	0	36
+g2-add-up-to-four	Find 19 + 11 + 36	9|1|50|16|66	50|16|50|16|66
+g2-compare-capacity-and-volu	A B	400	>
+g2-compare-capacity-and-volu	half a liter 600 mL	600|500	<|500
+g2-compare-capacity-and-volu	5 L 200 mL	200	>
+g2-compare-lengths	Start with the shortest	1|5|130	1 m|1 m 5 cm|130 cm
+g2-compare-lengths	120 cm or 2 m	200|2	200|<
+g2-compare-lengths	170 cm 2 m	200	<
+g2-compare-mass	900 g 1 kg	1	<
+g2-compare-numbers-to-1000	300 + 90 + 2	2	=
+g2-compare-numbers-to-1000	Which film is longer	1	A
+g2-compare-numbers-to-1000	538 583	583	<
+g2-metres-centimetres	50 cm 1 m	100	<
+g2-complements-to-100	How much more does Noor need	62|62	62|38
+g2-divide-by-4	Circle groups of 4	16|4	4|4
+g2-draw-pictograms	chose apple than melon	8|8	21|5
+g2-hours-and-minutes-use	is 70 minutes	100	30
+g2-hundreds	How many more bags	300	3
+g2-make-decisions	67 points, then 28	67|95	+|95
+g2-make-decisions	The baker sells 26	64|38	−|38
+g2-make-decisions	18 riyals more than Nouf	56|38	−|38
+g2-make-decisions	further than Car A	45|71	+|71
+g2-make-decisions	packs 46 boxes, then 37	37|46|37|83	46|+|37|83
+g2-multiples-of-2	2 × 9 = 19	18	odd
+g2-multiplication-equal-grou	5 equal groups of 4	20	5
+g2-multiply-by-3	6 more than 5 groups of 3	18	3
+g2-number-line-to-100	27, 48 and 79	80	30
+g2-number-line-to-100	What are the missing numbers	18	2
+g2-number-line-to-100	What are the missing numbers	35	5
+g2-number-line-to-100	What are the missing numbers	50	10
+g2-number-line-to-100	It is halfway between	60|70|70|5	60|70|5|65
+g2-represent-numbers-to-100	How many groups of 100	10|10|100	10|10|1
+g2-show-measurement	7 inches than 5 inches	1	2
+g2-understand-the-whole	All 3 parts are shaded	1	3
+g2-units-of-time	25 minutes past 4	25	4:25
+g3-9-times	QR 1 + 50 dh + 25 dh	75	QR 1 and 75 dh
+g3-draw-2-d	QR 5 − QR 1 and 50 dh	3	QR 3 and 50 dh
+g3-number-line-to-1000	A QR 5 note and a 50 dh coin	50	QR 5 and 50 dh
+g3-multiply-three	2 sevenths + 3 sevenths	5	5 sevenths
+g5-numbers-to-1000000	2 fifths + 1 fifth	3	3 fifths
+g3-halves-and-quarters	Write as decimals	0|0|0	0.5|0.25|0.75
+g3-add-two-or-more	Complete the part-whole model	4	4/9
+g3-add-two-or-more	How far do they walk altogether	8	1 7/8
+g3-add-two-or-more	Is Tariq correct	9	9/10
+g3-add-two-or-more	Is Omar correct	6	6/4
+g3-build-a-line-plot	crayon to the nearest half inch	2|3|2	2 1/2|3|2 1/2
+g3-build-a-line-plot	object to the nearest quarter inch	3|2|3	3 1/4|2 3/4|3 1/2
+g3-build-a-line-plot	Find the most common length	2	2 1/2
+g3-build-a-line-plot	Measure the ribbon	2	3 1/2
+g3-build-a-line-plot	Measure the pencil	4	2 3/4
+g3-compare-amounts-of-money	Count each box	75	<
+g3-compare-amounts-of-money	A B	55	=
+g3-compare-amounts-of-money	Write the letter	30|1|99|6	B|D|A|C
+g3-compare-and-order-mixed	3 is greater than 1	1	3 > 1
+g3-compare-numbers-to-10000	Compare 2,500 and 3,400	2	3,400
+g3-compare-numbers-to-10000	7,050 or 7,005	0	7,050
+g3-convert-between-pounds	Start with the smallest	5|305|350	305|315|350
+g3-distributive-and-additive	Find the area of the L shape	7|4|29	21|8|29
+g3-distributive-and-additive	Find the area of the L shape	6|3|24	18|6|24
+g3-distributive-and-additive	Find the area of the L shape	8|3|28	16|12|28
+g3-distributive-and-additive	A room is an L shape	9|5|51	36|15|51
+g3-draw-2-d	True or False	4	sides
+g3-equivalent-fractions-on-a	equivalent to 6 2/6	2	
+g3-estimate-answers	can Rashid buy both	700|700	700|Yes
+g3-hours-minutes	90 seconds is longer	120|120	120|shorter
+g3-measure-in-kilometres	shortest to longest	900|200|2	900 m|1 km 200 m|2 km
+g3-multiply-and-divide-by-7	Who is older	28|28	28|Ali
+g3-number-lines-with-mixed	What number is the arrow pointing to	3	3 1/4
+g3-order-numbers-to-10000	Write a digit in each box	525|3,760|858	5|0|8
+g3-patterns-on-the-multiplic	Circle even or odd	42	even
+g3-round-to-the-nearest-1000	Write 7/4 as a mixed	3	1 3/4
+g3-round-to-the-nearest-whol	Write 2 numbers it could be	2|2	31.8|32.3
+g3-solve-addition-and-subtra	does it make sense	709	700
+g3-solve-addition-and-subtra	690 seats	709	440
+g3-solve-addition-and-subtra	Huda has 560	440	220
+g3-solve-addition-and-subtra	Khalid has 147 more	178	533
+g3-solve-addition-and-subtra	does it make sense	533	350
+g3-solve-addition-and-subtra	does it make sense	355	350
+g3-subtract-from-mixed	How long is the plank now	3	3 3/5
+g3-tenths-as-fractions	Write the fractions	4|6	4/10|6/10
+g3-understand-improper	If 6/6 is 1	2	1/6
+g3-use-factor-pairs	6 × 2 × 3	12|6|18|36	12|3|6|6
+g3-measure-to-the-half	you do measure to the half and quarter inch 1 measure the pencil to the nearest half inch	2	4 1/2
+g3-measure-to-the-half	nearest half inch inches 1 2 inches	2	4 1/2
+g3-measure-to-the-half	we do measure to the half and quarter inch 1 measure the pencil to the nearest half inch	2	1 1/2
+g3-measure-to-the-half	i do measure to the half and quarter inch 1 measure the pencil to the nearest half inch	2	3 1/2
+g3-measure-to-the-half	1 measure the pencil to the nearest half inch	2	5 1/2
+g4-area-of-rectangles	Find the area and the perimeter	9|9	27|24
+g4-area-of-rectangles	Find the area and the perimeter	7|7	35|24
+g4-calculate-with-timetables	Find the next bus	08|55	B|08:55
+g4-calculate-with-timetables	from 13:50 to 15:05	1|5	1|15
+g4-common-multiples	multiple of 6 and 10	3	30
+g4-compare-and-order-negativ	Compare −7 and −4	4	<
+g4-compare-and-order-negativ	Which temperature is warmer	1	<
+g4-compare-and-order-negativ	−5 −2	2	<
+g4-compare-and-order-negativ	−6 −2	2	<
+g4-compare-volume	A B	6	<
+g4-decimal-sequences	Rule: add	3.3	0.2
+g4-decimal-sequences	Rule: add	10.56	0.12
+g4-decimal-sequences	Rule: add	2.3	0.3
+g4-decimal-sequences	add	2.45	0.03
+g4-divide-with-remainders	5,431 ÷ 4	5	B
+g4-equivalent-fractions-and-	fraction = decimal =	7|10|0	7|10|0.7
+g4-equivalent-fractions-and-	mixed number = decimal	1|4|10|1	1|4|10|1.4
+g4-equivalent-fractions-and-	fraction = decimal =	3|10|0	3|10|0.3
+g4-equivalent-fractions-and-	fraction = decimal =	5|10|0	5|10|0.5
+g4-equivalent-fractions-and-	as a decimal and as a mixed	2|2|3|10|2|2|8|10	2.3|2|3|10|2.8|2|8|10
+g4-equivalent-fractions-deci	Write the shaded part as a fraction, a decimal and a percentage	16|100|0|16	16|100|0.16|16
+g4-equivalent-fractions-deci	Write 3/5 as hundredths	60|0|60	60|0.6|60
+g4-equivalent-fractions-deci	Write 3/4 as hundredths	75|0|75	75|0.75|75
+g4-equivalent-fractions-deci	Write the shaded part 3 ways	45|100|0|45	45|100|0.45|45
+g4-extend-growing-shape	Step 10 has 12	2	20
+g4-factors	18, 27 and 36 are factors	1	1, 3 and 9
+g4-find-missing-numbers	23 + 48 = 25	2	46
+g4-follow-a-given-rule	The rule is	34	subtract 4
+g4-multi-step-word-problems-	2 children share 7	3|2	3|3 1/2
+g4-multiples-of-10-100-and-1	3,500 ÷ 70	7	
+g4-multiples	first 3 multiples of 3	6|9|2|2	3|6|9|2
+g4-multiply-a-mixed-number	2 3/4 × 2	5|6|1	5|2|4
+g4-multiply-a-mixed-number	1 3/4 × 3	5|9|2	5|1|4
+g4-numbers-to-100000	Explain why 30,500	3,000	30,000
+g4-percentages-as-fractions	Write 41% as a fraction	100|41|100	41|100|=
+g4-perimeter-of-rectilinear	the same perimeter	4|6	20|20
+g4-roman-numerals-to-1000	CCXL	260	<
+g4-short-division	618 ÷ 3 = 26	1|206	|206
+g4-thousandths-on-a-place	45 thousandths	5	0.045
+g4-understand-and-use-degree	360° turn	60	full
+g4-understand-negative	counts down	1	-1
+g5-1-step-function	Write the rule	4	×
+g5-angles-in-a-triangle-miss	Find	180|180	50|70
+g5-angles-in-a-triangle-miss	Find	50|180	50|40
+g5-angles-in-a-triangle-miss	Find	40|180	40|50
+g5-angles-in-a-triangle-miss	Find	70|180	70|50
+g5-angles-in-quadrilaterals	exactly 3 right angles	4	90
+g5-area-and-perimeter	Find the area and the perimeter	6|6	24|20
+g5-area-and-perimeter	Find the area and the perimeter	7|7	30|26
+g5-area-and-perimeter	Find the area and the perimeter	4|4	36|28
+g5-area-and-perimeter	Find the area and the perimeter	9|9	42|30
+g5-area-and-perimeter	Find the area and the perimeter	5|5	39|28
+g5-calculate-with-metric	mass of 4 parcels	1|1,704|1.704	1,704|1,704|1.704
+g5-common-multiples	Sort into the Venn	4|7	28|56
+g5-compare-digit-val	35°	90	55
+g5-compare-digit-val	Compare the two 3s	10|10	30|10
+g5-convert-metric	Which is greater, 15 cm or 1 5 m	150|1.5	150|1.5 m
+g5-draw-pie-charts	36 children chose a fruit	180	10
+g5-draw-pie-charts	the fish sector is 96°	20|96	120|16
+g5-draw-pie-charts	24 children chose a color	90	15
+g5-dual-bar-charts	chose swimming	6	4
+g5-equivalent-fractions-deci	Write 9% as	0.09|0.9	9|0.09
+g5-equivalent-fractions-deci	Who scored the most	80	Ali
+g5-evaluate-expressions-with	Check	1	12
+g5-factors	Complete the factor pairs of 40	1|2|4|5|1|2|4|5	1|2|4|5|8|10|20|40
+g5-find-the-area-of-a-rectan	1/2 × 1/3	6	1/6
+g5-find-the-area-of-a-rectan	3/4 × 2/3	12	6/12
+g5-find-the-area-of-a-rectan	2/3 × 1/2	6	2/6
+g5-find-the-area-of-a-rectan	3/5 × 1/2	10	3/10
+g5-find-the-area-of-a-rectan	1 1/4 × 1/2	8	5/8
+g5-find-the-area-of-a-rectan	1/2 × 1/4	8	1/8
+g5-find-the-area-of-a-rectan	2/3 × 1/3	9	2/9
+g5-find-the-area-of-a-rectan	3/4 × 1/2	8	3/8
+g5-find-the-area-of-a-rectan	4/5 × 2/3	15	8/15
+g5-formulae	1 spider	1|8	8|8
+g5-formulae	2 squares, 4 circles	2	× 2
+g5-fraction-line-plots	longest lace and the shortest	1	1 1/2
+g5-mixed-questions-with-frac	Mona makes 1/2	8	1 1/8
+g5-mixed-questions-with-frac	Do × before +	2	2 2/3
+g5-mixed-questions-with-frac	Find the perimeter	2	4 1/2
+g5-multi-step-problems	taller is the sunflower	4	2 3/4
+g5-multi-step-problems	walk in all	4	2 1/4
+g5-multiply-decimals-by-deci	use a whole-number fact 1 2 × 0 3	36|0.3|0.36	36|36|0.36
+g5-order-fractions	4/5 85%	80	<
+g5-percentage-of-an-amount-m	halve it	2	half
+g5-primes-to-100	Is 51 divisible by 3	6	Yes
+g5-problem-solving	mean of 6, 8 and 10	3	8
+g5-rules-of-divisibility	Check 7,425	18|5|5	Yes|Yes|Yes
+g5-rules-of-divisibility	Check 702	9|9|3	Yes|Yes|Yes
+g5-solve-1-step-equations	The inverse of + 3	3|2	− 3|2
+g5-solve-1-step-equations	The inverse of − 8	8|28	+ 8|28
+g5-solve-2-step-equations	Then find the area	7|15	7|75
+g5-the-first-quadrant	Name the shape	0	right triangle
+g5-the-first-quadrant	Find the other 2 corners	9|2|9|2	9|2|9|6
+g5-translations	(1, 4) is translated	4|2	4|-2
+g5-vertically-opposite-angle	Find a and c	180|118	118|118
+g5-vertically-opposite-angle	marked a add to 140°	140|180	70|110
+g5-write-and-interpret	Is Nouf correct	3	3 × (1,250 + 375)
+g5-write-and-interpret	add 6 and 9	3	(6 + 9) ÷ 3
+g5-write-and-interpret	equally among 4 friends	4|5	(12 + 8) ÷ 4|5
+k-compare-numbers-to-20	15 13	13	>
+k-understand-10	I made 10	2	10
+g4-understand-negative	is further below 0	6	-6
+g4-understand-negative	Read the temperature	5	-5
+g4-understand-negative	because 10 is greater than 1	1	-1
+g5-solve-problems-with-coordinates	P =	3|2	-3|2
+g1-tell-time-to-the-hour	What time does the clock show	20	2:20
+g2-read-time-on-a-digi	What time does the clock show	20	4:20
+g1-compare-amounts-of-money	QR 3 and 20 dh QR 3 and 27 dh	27	<
+g1-compare-number-sentences	Compare. Use the bar models. 3 + 6 7 + 1	7	>
+g1-compare-number-sentences	Compare. Do not work it out. 14 + 7 14 + 9	14	<
+g1-compare-number-sentences	Compare. Use the bar models. 5 + 4 6 + 3	6	=
+g1-compare-number-sentences	2. Cross out 4 on the bottom row. 3. Compare. 9 − 3 9 − 4	9	>
+g1-compare-number-sentences	Is Ahmed right? Circle Yes or No. Yes No 45 − 11 45 − 24	45	>
+g1-compare-number-sentences	+ 5. Is Tamim right? Circle Yes or No. Yes No 14 − 5 14 + 5	14	<
+g1-compare-number-sentences	Compare. Use the bar models. 4 + 3 4 + 5	4	<
+g1-compare-number-sentences	7 + 22 4 + 22	4	>
+g1-compare-number-sentences	30 + 4 29 + 5	29	=
+g1-compare-number-sentences	2. Cross out 4 on the bottom row. 3. Compare. 10 − 5 9 − 4	9	=
+g1-compare-number-sentences	20 − 5 20 − 6	20	>
+g1-compare-number-sentences	65 + 17 65 + 16	17	>
+g1-compare-numbers	65 25	25	>
+g1-compare-numbers	is more than 1 one.” Circle True or False. True False 81 18	81	>
+g1-compare-numbers	Tens: 7 and 3. 7 tens is more. 73 37	73	>
+g1-compare-numbers	47 91 47 39 47 45	91|47|45	<|>|>
+g1-compare-numbers	54 52	52	>
+g1-compare-numbers	42 24	24	>
+g1-compare-numbers	36 39	39	<
+g1-compare-numbers	56 65 71 70 40 40	65|71|40	<|>|=
+g1-compare-numbers	93 39 62 69	39|62	>|<
+g1-compare-numbers	50 50 + 7 40 + 5 45 10 + 20 10 + 16	57|30|26	<|=|>
+g1-compare-objects	17 21	21	<
+g1-compare-objects	32 32	32	=
+g1-compare-objects	45 54	54	<
+g1-compare-objects	10 7	7	>
+g1-compare-objects	26 31	31	<
+g1-compare-objects	15 15	15	=
+g1-multiplication-sentences	2 × 3 3 × 2	6	=
+g2-compare-capacity-and-volume	400 mL 700 mL	700	<
+g2-compare-capacity-and-volume	200 mL 500 mL	500	<
+g2-compare-capacity-and-volume	1 L 900 mL	900	>
+g2-compare-mass	3 kg 6 kg	6	<
+g2-compare-mass	100 g 100 kg	100	<
+g2-compare-mass	750 g 50 kg	50	<
+g2-compare-mass	12 kg 750 g 12 kg 600 g	12	>
+g2-compare-mass	5 kg 2 kg	2	>
+g2-compare-mass	300 g 3 kg	3	<
+g2-compare-mass	1 kg 300 g 3 kg 300 g	3	<
+g2-compare-mass	2 kg 400 g 2 kg 900 g	2	<
+g2-compare-numbers-to-1000	153 160	160	<
+g2-compare-numbers-to-1000	757 747	747	>
+g2-compare-numbers-to-1000	614 641	641	<
+g2-days-and-hours	30 hours 1 day	24	>
+g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange	88 ÷ 4 66 ÷ 3	22	=
+g2-hours-and-minutes-use-start-and-end-times	9:00 to 9:40 2:10 to 2:45	35	>
+g2-minutes-and-seconds	1 minute and 23 seconds 81 seconds	83	>
+g2-minutes-and-seconds	89 seconds 1 minute and 34 seconds	94	<
+g2-reasoning-about-multiplication	4 × 3 3 × 4	3	=
+g2-reasoning-about-multiplication	2 × 6 7 × 2	7	<
+g2-reasoning-about-multiplication	15 ÷ 3 15 ÷ 5	15	>
+g2-reasoning-about-multiplication	3 × 5 5 × 3	5	=
+g2-reasoning-about-multiplication	5 × 6 4 × 6	4	>
+g2-reasoning-about-multiplication	18 ÷ 2 18 ÷ 3	18	>
+g2-years-months-and-days	5 weeks 1 month	35	>
+g3-compare-decimals	0 4 0 40	4	=
+g3-compare-numbers-to-10000	902 1,650	902	<
+g3-compare-numbers-to-10000	5,100 800	0	>
+g3-divide-a-number-by-1-and-itself	8 ÷ 8 9 ÷ 9	1	=
+g3-hours-minutes-and-seconds	4 minutes 250 seconds	240	<
+g4-compare-and-order-negative-numbers	−2 1 −6 −9	1|6	<|>
+g4-compare-and-order-negative-numbers	−3 2 0 −4	2|0	<|>
+g4-compare-and-order-numbers-to-100000	4,000 + 10,000 13,000	14,000	>
+g4-order-and-compare-any-decimals-with-up-to-3-decimal-places	0 2 0 13	0.13	>
+g4-percentages-as-decimals	0 2 20% 0 01 10% 0 56 51%	20|0.01|51	=|<|>
+g4-percentages-as-fractions	or = in each box. 50% 5/100 25% 50/100 40/100 40%	5|25|40	>|<|=
+g5-imperial-measures	14 pounds 96 ounces	6	>
+g5-imperial-measures	26 gallons 200 pints	208	>
+g5-imperial-measures	3 feet 40 inches	36	<
+g5-order-fractions-decimals-and-percentages	3/5 35%	60	>
+g5-order-fractions-decimals-and-percentages	0 7 65%	70	>
+k-compare-any-two-numbers	40 70 40 70	70	<
+k-compare-any-two-numbers	55 44	44	>
+k-compare-any-two-numbers	79 80 100 93	80|100	<|>
+k-compare-any-two-numbers	19 41 19 41	41	<
+k-compare-any-two-numbers	75 86 75 68	86|75	<|>
+k-compare-any-two-numbers	30 60 30 60	60	<
+k-compare-any-two-numbers	37 52	52	<
+k-compare-any-two-numbers	48 84 90 89	84|90	<|>
+k-compare-any-two-numbers	100 99 43 34	99|43	>|>
+k-compare-any-two-numbers	9 tens 2 tens 70 80	2|70	>|<
+k-compare-any-two-numbers	61 59	59	>
+k-compare-numbers-to-20	13 19	19	<
+k-compare-numbers-to-20	19 20	20	<
+k-compare-numbers-to-20	9 11	11	<
+k-compare-numbers-with-the-same-number-of-tens	68 66	66	>
+k-compare-numbers-with-the-same-number-of-tens	55 55	55	=
+k-compare-numbers-with-the-same-number-of-tens	43 47 43 47	47	<
+k-compare-numbers-with-the-same-number-of-tens	26 29 93 92	29|93	<|>
+k-compare-numbers-with-the-same-number-of-tens	32 35 32 35	35	<
+k-compare-numbers-with-the-same-number-of-tens	46 43	43	>
+k-compare-numbers-with-the-same-number-of-tens	54 58 71 71	58|71	<|=
+k-compare-numbers-with-the-same-number-of-tens	72 7 tens 5 ones	75	<
+k-compare-numbers-with-the-same-number-of-tens	85 87 99 91	87|99	<|>
+k-compare-numbers-with-the-same-number-of-tens	64 4 ones and 6 tens	64	=
+k-compare-numbers	4 7	7	<
+k-compare-numbers	5 2	2	>
+k-compare-numbers	3 3	3	=
+k-compare-numbers	6 is less than 9. 6 9	6	<
+k-compare-numbers	8 6	6	>
+k-compare-numbers	3 5	5	<
+k-compare-numbers	5 9	9	<
+k-compare-numbers	8 3	3	>
+k-compare-numbers	2 6	6	<
+k-compare-numbers	3 8 7 7	8|7	<|=
+k-compare-numbers	7 7	7	=
+k-compare-numbers	6 0	0	>
+k-compare-numbers	1 2 9 4	2|9	<|>
+k-less-than-greater-than-equal-to	4 4	4	=
+k-less-than-greater-than-equal-to	Draw towers to show 1 is less than 3. 1 3	3	<
+k-less-than-greater-than-equal-to	Write or 7 9	9	<
+k-less-than-greater-than-equal-to	Draw towers to show 4 is greater than 3. 4 3	3	>
+k-less-than-greater-than-equal-to	5 3	3	>
+k-less-than-greater-than-equal-to	6 6	6	=
+k-less-than-greater-than-equal-to	4 4 3 7	4|3	=|<
+k-less-than-greater-than-equal-to	2 4	4	<
+k-less-than-greater-than-equal-to	five 5 8 2	5|8	=|>
+k-less-than-greater-than-equal-to	0 3 9 10	3|9	<|<
+k-less-than-greater-than-equal-to	Draw a picture to show 2 is equal to 2. 2 2	2	=
+k-less-than-greater-than-equal-to	Write the sign. 5 2	2	>
+g4-compare-and-order-negative-numbers	Order from smallest to greatest (ascending).	5|1|0|3	-5|-1|0|3
+g4-compare-and-order-negative-numbers	Order from greatest to smallest (descending).	6|3|0|4|7	6|3|0|-4|-7
+g4-compare-and-order-negative-numbers	Order from smallest to greatest (ascending).	8|2|1|4	-8|-2|1|4
+g4-compare-and-order-negative-numbers	Order from smallest to greatest (ascending).	8|2|1|4	-8|-2|1|4
+g4-compare-and-order-negative-numbers	Order from smallest to greatest (ascending).	6|3|0|2	-6|-3|0|2
+g4-compare-and-order-negative-numbers	Order from greatest to smallest (descending).	5|1|3|9	5|-1|-3|-9
+g4-count-through-zero-in-1s	colder. What is the temperature now? The temperature	2	-2
+g4-count-through-zero-in-multiples	Count back in 5s from 2. 2,	3|8|13	-3|-8|-13
+g4-count-through-zero-in-multiples	numbers. Circle forwards or backwards. −22, −24, −26,	28|30|32	-28|-30|-32
+g4-count-through-zero-in-multiples	Write the next 3 numbers. 24, 18, 12,	6|0|6	6|0|-6
+g4-count-through-zero-in-multiples	Write the next 3 numbers. 24, 18, 12,	6|0|6	6|0|-6
+g4-count-through-zero-in-multiples	Write the next 3 numbers. −20, −15, −10,	5|0|5	-5|0|5
+g4-count-through-zero-in-multiples	Write the next 3 numbers. −16, −14, −12,	10|8|6	-10|-8|-6
+g4-understand-negative-numbers	Read the temperature. Count down from 0.	3	-3
+g4-understand-negative-numbers	Read the temperature.	7	-7
+g4-understand-negative-numbers	Read the temperature.	4	-4
+g4-understand-negative-numbers	Write the number at A.	3	-3
+g4-understand-negative-numbers	Read the temperature.	4	-4
+g4-understand-negative-numbers	Write the number at A.	3	-3
+g4-understand-negative-numbers	falls by 6 degrees. Find the new temperature.	2	-2
+g5-negative-numbers	3. It goes down 5 floors. Which floor is it on now?	2	-2
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of B.	4|2	-4|2
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of C.	2|3	-2|-3
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of D.	4|1	4|-1
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of F.	1|3	-1|3
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of H.	2|5	2|-5
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of F.	1|3	-1|3
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of H.	2|5	2|-5
+g5-read-and-plot-points-in-four-quadrants	Write the coordinates of M and N.	5|2|4|4	-5|-2|4|4
+g5-reflections	in the y-axis. Mark it B. Write the coordinates of B.	3|2	-3|2
+g5-reflections	the triangle in the y-axis. Write the new vertices.	1|1|4|1|3|4	-1|1|-4|1|-3|4
+g5-reflections	Reflect C in the x-axis. Write the new coordinates.	2|4	-2|-4
+g5-reflections	Reflect D in the y-axis. Write the new coordinates.	4|3	-4|3
+g5-reflections	Reflect E in the x-axis. Write the new coordinates.	2|5	2|-5
+g5-reflections	Reflect D in the y-axis. Write the new coordinates.	4|3	-4|3
+g5-reflections	Reflect E in the x-axis. Write the new coordinates.	2|5	2|-5
+g5-reflections	the triangle in the x-axis. Write the new vertices.	1|1|3|1|1|4	1|-1|3|-1|1|-4
+g5-solve-problems-with-coordinates	The 2 lines cross at D. Find D.	3|2	3|-2
+g5-solve-problems-with-coordinates	ABCD is a rectangle. Find D.	3|2	-3|-2
+g5-solve-problems-with-coordinates	a rectangle. B is (4, 3). D is (−2, −4). Find A and C.	2|3|4|4	-2|3|4|-4
+g5-solve-problems-with-coordinates	is on the line. Its x-coordinate is 3. Find the point.	3|2	3|-2
+g5-solve-problems-with-coordinates	The 2 lines cross at M. Find M.	2|1	2|-1
+g5-solve-problems-with-coordinates	ABCD is a rectangle. Find D.	4|3	-4|-3
+g5-solve-problems-with-coordinates	A is (−6, 5). B is (8, 5). C is (8, −2). Find D.	6|2	-6|-2
+g5-solve-problems-with-coordinates	The 2 lines cross at M. Find M.	2|1	2|-1
+g5-solve-problems-with-coordinates	ABCD is a rectangle. Find D.	4|3	-4|-3
+g5-solve-problems-with-coordinates	A is (−4, 6), B is (5, 6), C is (5, −3). Find D.	4|3	-4|-3
+g5-translations	right and 5 squares down. Write the new coordinates.	6|2	6|-2
+k-part-whole-model	The whole is at the bottom	7	8
+k-the-number-line-to-100	The number after 85 is	84	86
+k-the-number-line-to-100	The number after 67 is	63	68
+k-the-number-line-to-100	28 is at	28|65|92	C|A|B
+k-count-objects-from-a-larger-group	Noor needs cubes	7	4
+k-compare-any-two-numbers	Count. Write or 30 60	60	<
+k-compare-numbers-with-the-same-number-of-tens	Count. Write or 32 35	35	<
+k-number-bonds-within-10	Find 2 ways to make 4	3|1|3|1	3|1|2|2
+k-write-number-sentences	Find 2 ways to make 4	3|1|3|1	3|1|2|2
+k-add-or-subtract	eats 1 more	7|8|7	7|7|6
+g2-use-arrays	two multiplications for the array	3|4|12|3|4|12	3|4|12|4|3|12
+g2-use-arrays	14 counters	4|3	2|7
+g1-find-a-quarter	Halve 12. Then halve again	6	3
+g1-order-objects-and-numbers	has the most. has the fewest	40|32	Omar|Rami
+g1-count-edges-on-3d-shapes	number of edges	0|1|8|12	B|D|C|A
+g1-count-sides-on-2d-shapes	Order the letters	6|5|8|3	D|B|A|C
+g1-count-vertices-on-3d-shapes	Write the letters	4|6|8|10	D|C|A|B
+g1-sort-2d-shapes	Fewest sides first	3|4|5|6	B|D|C|A
+g1-sort-2d-shapes	Order by number of sides	0|3|4|5|8	E|D|B|A|C
+g1-shape-patterns-with-turns	The shape makes a turn counterclockwise	2	quarter
+g1-tell-the-time-to-5-minutes	What time is it?	4	quarter past 4
+g1-two-step-problems	My change is QR 16	16	4
+g1-recognise-a-quarter	Color 1 fourth. Write the fraction	1	4
+g1-recognise-2d-and-3d-shapes	This is a square	3	cube
+g1-hours-in-a-day	What time does the clock show	8	8:00
+g2-tell-the-time-to-the-minute	What time does the clock show	20	8:20
+g2-compare-lengths	98 cm Omar 109 cm	98|109|112	98 cm|109 cm|112 cm
+g2-compare-lengths	Start with the longest. 60 mm	8|7|60	8 cm|7 cm|60 mm
+g2-compare-capacity-and-volume	300 mL 1 L 750 mL	1|750|300	1 L|750 mL|300 mL
+g2-compare-mass	1 kg 400 g 3 kg	400|1|3	400 g|1 kg|3 kg
+g2-metres-centimetres-and-millimetres	3 m 2 cm 98 cm	2|98|3	2 cm|98 cm|3 m
+g2-use-am-and-pm	Start with the earliest	10:00|2:00|8:00	10:00 a.m.|2:00 p.m.|8:00 p.m.
+g2-use-am-and-pm	Start with the earliest	7:15|12:10|10:04	7:15 a.m.|12:10 p.m.|10:04 p.m.
+g2-draw-polygons	Write the name of the shape	5	pentagon
+g2-hundreds-tens-and-ones	Write 2 numbers Mo can make	2|2	330|321
+g2-multiples-of-5-and-10	Aisha's mistake	469	470
+g2-recognise-and-describe-2d-shapes	Write the name of the shape	4	quadrilateral
+g2-understand-the-denominators	The parts are not	1	equal
+g2-understand-the-denominators	Write the fraction shaded	1	2
+g3-convert-between-analogue-and-digital-times	a.m. or p.m.	2|7:00	2|morning
+g3-convert-mixed-numbers-to-improper	Count the parts in the wholes	10	13
+g3-divide-by-10	Wafa divides 150 by 10	10|10|15	10|15|15
+g3-draw-2-d-shapes-on-a-grid	=a rectangle	4	rectangle
+g3-draw-2-d-shapes-on-a-grid	=a square	4	square
+g3-draw-2-d-shapes-on-a-grid	=a triangle	3	triangle
+g3-draw-2-d-shapes-on-a-grid	Write the other 2	2|5|2|5	2|5|4|5
+g3-draw-2-d-shapes-on-a-grid	You spend QR 1 and 50 dh	3	QR 3 and 50 dh
+g3-draw-scaled-picture-and-bar-graphs	Class D has QR 35	3	3 1/2
+g3-equivalent-fractions-on-a-number-line	Find the fraction equal to 1 3	1	4
+g3-estimate-with-money	Is QR 12 enough	6	12
+g3-halves-and-quarters-as-decimals	Shade 1 4 of the hundred square	25	0.25
+g3-halves-and-quarters-as-decimals	as a fraction	1|25	1|4
+g3-measure-to-the-half-and-quarter-inch	=2 1 4 inches	4	2 1/4
+g3-measure-to-the-half-and-quarter-inch	=4 3 4 inches	4	4 3/4
+g3-measure-to-the-half-and-quarter-inch	=3 1 4 inches	4	3 1/4
+g3-measure-to-the-half-and-quarter-inch	=2 3 4 inches	4	2 3/4
+g3-measure-to-the-half-and-quarter-inch	=2 1 2 inches	2	2 1/2
+g3-measure-to-the-half-and-quarter-inch	=1 1 2 inches	2	1 1/2
+g3-measure-to-the-half-and-quarter-inch	=4 1 2 inches	2	4 1/2
+g3-measure-to-the-half-and-quarter-inch	=3 3 4 inches	4	3 3/4
+g3-measure-to-the-half-and-quarter-inch	=5 1 4 inches	4	5 1/4
+g3-measure-to-the-half-and-quarter-inch	=It starts at 1	2	2 1/2
+g3-measure-to-the-half-and-quarter-inch	Measure the crayon to the nearest quarter inch	4	1 3/4
+g3-patterns-on-the-multiplication-table	The ones go by 1	45	down
+g3-polygons	Write the name. It is a	6	hexagon
+g3-pounds-tens-ones-and-pence	Huda has a QR 5 note	5|75	6|95
+g3-roman-numerals	XXXXVIIII	49	XLIX
+g3-roman-numerals	XXXXVIIII	9	XLIX
+g3-subtract-from-whole-amounts	Hamad says 3	13	13/5
+g3-tenths-as-fractions	Not shaded	7|3	7/10|3/10
+g3-make-a-whole-with-tenths	How much is shaded	3|7	0.3|0.7
+g4-common-multiples	Bus A leaves school	8:30|30|10|15	8:20|8:30|8:30|8:30
+g4-compare-and-order-fractions-greater-than-1	Who has more juice	3|2	Omar|3 > 2
+g4-compare-and-order-numbers-to-1000000	The first different column	2|4	hundreds|right
+g4-equivalent-fractions-and-decimals-hundredths	=9 100	9|100|0	9|100|0.09
+g4-equivalent-fractions-and-decimals-hundredths	=27 100	27|100|0	27|100|0.27
+g4-equivalent-fractions-and-decimals-hundredths	=63 100	63|100|0	63|100|0.63
+g4-equivalent-fractions-and-decimals-hundredths	=5 100	5|100|0	5|100|0.05
+g4-convert-units-of-length	Order from shortest to longest	150|1,800|2	150 cm|1,800 mm|2 m
+g4-multi-step-word-problems-divide	5 14 ÷ 4	3	3 r 2
+g4-multi-step-word-problems-divide	6 29 ÷ 6	4	4 r 5
+g4-solve-problems-with-multiplication-and-division	7 26 ÷ 4	6	6 r 2
+g4-multiply-a-mixed-number-by-an-integer	Find the missing number	9	3
+g4-read-and-interpret-tables	The winner is	8	Rami
+g4-recognise-equivalent-fractions	common factors of 20 and 24	1	1, 2, 4
+g5-1-step-function-machines	=+ 15	15	+ 15
+g5-1-step-function-machines	Lulwa says the rule	3|3	×|3
+g5-1-step-function-machines	=× 5	5	× 5
+g5-2-step-function-machines	Same output	24	× 24
+g5-2-step-function-machines	Write one step that gives the same output	10|10|4	× 10|+ 10|× 4
+g5-add-and-subtract-decimals	Plank C is	1.12|0.56	0.975|2.655
+g5-angles-in-a-triangle	Amal says b	50	line
+g5-calculate-angles	Saad says b	180	point
+g5-find-the-area-of-a-rectangle-with-fraction	=3 8 m	8	3/8
+g5-find-the-area-of-a-rectangle-with-fraction	=2 10 m	10	2/10
+g5-find-the-area-of-a-rectangle-with-fraction	=3 4 m	4	3/4
+g5-find-the-area-of-a-rectangle-with-fraction	Find the shaded area	12	6/12
+g5-find-the-area-of-a-rectangle-with-fraction	=9 16 ft	16	9/16
+g5-find-the-area-of-a-rectangle-with-fraction	=3 10 m	10	3/10
+g5-form-equations	I multiply it by 4. I add 3	23	4m + 3
+g5-form-expressions	Majid has some frogs	2	f + 2
+g5-form-expressions	3y + 4 + 2y	5	5y + 4
+g5-form-expressions	Joud has some stickers	5	s + 5
+g5-form-expressions	4b + 1 + 2b	6	6b + 1
+g5-form-expressions	3a + 2 + a + a	5	5a + 2
+g5-fraction-line-plots	Share it equally	4	1/2
+g5-fractions-to-percentages	I multiplied by	20|60|60	60|60|20
+g5-generate-two-sequences	What is the rule	5	add 5
+g5-measure-and-classify-angles	Mo read the wrong	90|40	90|scale
+g5-metric-measures	A better estimate	100	m
+g5-multi-step-problems	How much does Noor drink in all	20	19/20
+g5-multi-step-problems	How much taller is the first plant	8	1 5/8
+g5-multi-step-problems	How much more water than milk	20	11/20
+g5-multiply-and-divide-decimals-by-powers-of-10-written	The exponent is the number of	60	zeros
+g5-multiply-and-divide-by-powers	The exponent is the number of	60	zeros
+g5-multiply-and-divide	Find A, B and C	6.5|65|650	C|B|A
+g5-multiply-fractions-by-fractions	Find the area of the rectangle	15	8/15
+g5-place-value-within-1	Jassim says	10|10	10|7
+g5-read-and-plot-points-in-four-quadrants	coordinates of T	3|4	-3|-4
+g5-solve-problems-with-coordinates	The 2 lines cross at K	3|2	-3|2
+g5-scale-drawing	A wall 3 m long	2	1 1/2
+g5-understand-percentages	Shade 36%	3	64
+g5-understand-percentages	2 parts are shaded	20	40
+g5-compare-digit-values	Find the missing angle	90	55
+g5-square-and-cube-numbers	4² = 8	16	4 × 4 = 16
+g5-write-and-interpret-numerical-expressions	add 8 and 7	2	2 × (8 + 7)
+g5-write-and-interpret-numerical-expressions	subtract 3 from 10	4	4 × (10 − 3)
+g5-write-and-interpret-numerical-expressions	add 4 and 5	3	3 × (4 + 5)
+g5-write-and-interpret-numerical-expressions	subtract 2 from 9	6	6 × (9 − 2)
+g5-write-and-interpret-numerical-expressions	add 9 and 6	5	5 × (9 + 6)
+g5-write-and-interpret-numerical-expressions	Saad has 12 stickers	4|5	(12 + 8) ÷ 4|5
+g2-recognise-and-describe-3d	Its faces are	3	squares
+g3-number-line-to-10000	Each interval is	1,500	500

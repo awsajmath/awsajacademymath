@@ -190,5 +190,71 @@
   ],
   "answer": "a circle",
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: twenty is equal to or greater than 20?",
+  "steps": [
+   "Read the word twenty. It says 20.",
+   "Twenty is 2 tens. 20 is 2 tens.",
+   "They are the same.",
+   "So twenty is equal to 20. Circle equal to."
+  ],
+  "why": "Twenty is the word for 20.",
+  "say": [
+   "Twenty is 2 tens.",
+   "20 is 2 tens.",
+   "Twenty is equal to 20."
+  ],
+  "answer": "Twenty is equal to 20."
+ },
+ "youdo-5": {
+  "goal": "We find: is 1 ten and 3 ones greater or less than 14?",
+  "steps": [
+   "1 ten and 3 ones is 13.",
+   "14 is 1 ten and 4 ones.",
+   "The tens are the same.",
+   "3 ones is less than 4 ones.",
+   "So 13 is less than 14. Circle less than."
+  ],
+  "why": "Both have 1 ten, and 3 ones is less than 4 ones.",
+  "say": [
+   "1 ten and 3 ones is 13.",
+   "13 is less than 14."
+  ],
+  "answer": "1 ten and 3 ones is less than 14."
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number. fifteen, 9, twenty, 10",
+  "steps": [
+   "Fifteen is 15: 1 ten and 5 ones.",
+   "9 has no tens. 10 has 1 ten.",
+   "Twenty is 20: 2 tens.",
+   "2 tens is the most.",
+   "So twenty is the greatest. Circle twenty."
+  ],
+  "why": "Twenty has 2 tens. The others have 1 ten or no tens.",
+  "say": [
+   "Fifteen is 15.",
+   "Twenty is 20.",
+   "Twenty is the greatest."
+  ],
+  "answer": "Twenty (20) is the greatest number."
+ },
+ "youdo-8": {
+  "goal": "We find: a number less than 17 and a number less than 13.",
+  "steps": [
+   "17 is greater than my number. Look before 17.",
+   "15 is before 17, for example.",
+   "My number is less than 13. Look before 13.",
+   "10 is before 13, for example.",
+   "So 17 is greater than 15. 10 is less than 13."
+  ],
+  "why": "Numbers that come before are less. Many numbers work.",
+  "say": [
+   "Look before 17.",
+   "17 is greater than 15.",
+   "10 is less than 13."
+  ],
+  "answer": "Any number less than 17 works, like 15. Any number less than 13 works, like 10."
  }
 }

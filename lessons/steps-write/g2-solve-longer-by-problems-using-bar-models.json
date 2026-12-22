@@ -74,5 +74,36 @@
    "17 is odd."
   ],
   "answer": "17 is odd."
+ },
+ "pre-0": {
+  "goal": "We find: 45 − 20 = ?",
+  "steps": [
+   "Take away the tens: 4 − 2 = 2 tens.",
+   "The ones stay the same: 5.",
+   "So 45 − 20 = 25."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "45 − 20 = 25."
+  ],
+  "answer": "45 − 20 = 25."
+ },
+ "warm-3": {
+  "goal": "We decide: 67 < 76 or 67 > 76?",
+  "steps": [
+   "Compare the tens first.",
+   "67 has 6 tens. 76 has 7 tens.",
+   "6 tens is less than 7 tens.",
+   "So 67 < 76."
+  ],
+  "why": "76 has more tens, and the open side looks at the bigger number.",
+  "say": [
+   "Look at the tens first.",
+   "6 tens is less than 7 tens.",
+   "67 is less than 76."
+  ],
+  "answer": "67 is less than 76: 67 < 76."
  }
 }

@@ -291,5 +291,85 @@
    "42 − 18 = 24."
   ],
   "answer": "42 − 18 = 24."
+ },
+ "warm-2": {
+  "goal": "We find: 58 + 36 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 8 + 6 = 14.",
+   "Put them together: 80 + 14 = 94.",
+   "So 58 + 36 = 94."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "58 + 36 = 94."
+  ],
+  "answer": "58 + 36 = 94."
+ },
+ "pre-2": {
+  "goal": "We decide: which column do we start with?",
+  "steps": [
+   "The ones are the smallest place.",
+   "We start there to see if we need to exchange 1 ten.",
+   "So we start with the ones."
+  ],
+  "why": "If there are not enough ones, we exchange 1 ten first.",
+  "say": [
+   "Start with the ones.",
+   "Then tens. Then hundreds."
+  ],
+  "answer": "We start with the ones."
+ },
+ "wedo-1": {
+  "goal": "We find: which subtraction needs 2 exchanges?",
+  "steps": [
+   "a) 5 − 4, 3 − 2, 4 − 1. 0 exchanges.",
+   "b) Ones: 5 − 6. Exchange 1 ten. Tens: 2 − 3. Exchange 1 hundred. 2 exchanges.",
+   "c) Ones: 5 − 6. Exchange 1 ten. Tens: 2 − 1. 1 exchange.",
+   "So circle b) 435 − 136."
+  ],
+  "why": "In b) both the ones and the tens are not enough.",
+  "say": [
+   "a) needs 0 exchanges.",
+   "b) needs 2 exchanges.",
+   "c) needs 1 exchange."
+  ],
+  "answer": "b) 435 − 136 needs 2 exchanges."
+ },
+ "youdo-5": {
+  "goal": "We find: 803 − 447 = ?",
+  "steps": [
+   "Ones: 3 − 7. Not enough, and the tens are 0.",
+   "Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
+   "Ones: 13 − 7 = 6. Tens: 9 − 4 = 5.",
+   "Hundreds: 7 − 4 = 3.",
+   "So 803 − 447 = 356. Circle b)."
+  ],
+  "why": "356 + 447 = 803.",
+  "say": [
+   "13 − 7 = 6.",
+   "9 − 4 = 5.",
+   "7 − 4 = 3.",
+   "It is 356."
+  ],
+  "answer": "803 − 447 = 356, so we circle b)."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, for each one. We check by adding.",
+  "steps": [
+   "347 + 456 = 803. True.",
+   "135 + 276 = 411, not 401. False.",
+   "401 − 276 = 125.",
+   "242 + 358 = 600. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The answer and the number we take away must make the first number.",
+  "say": [
+   "347 + 456 = 803. True.",
+   "135 + 276 = 411. False.",
+   "242 + 358 = 600. True."
+  ],
+  "answer": "True. False (401 − 276 = 125). True."
  }
 }
