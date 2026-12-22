@@ -43,8 +43,100 @@
     ok.sort((a, b) => b.fill - a.fill || b.cpx - a.cpx);
     set(ok[0].f);
   }
+  /* ---------------- Show me (22 Dec; picture and moves: AwsajArr, array.js): all the factors in order (1, 2, 3 ... until the
+     pairs meet), is it prime, the common factors of two numbers, is 6 a factor of 42, the prime in a list */
+  const spn = (k, x) => `<span class="dm-${k}">${x}</span>`, bb = x => `<b>${x}</b>`;
+  const facs = n => { const p = pairs(n); return [...new Set(p.map(x => x[0]).concat(p.map(x => x[1]).reverse()))]; };
+  const small = h => `<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:.72em">${h}</span>`;
+  function planAll(ARR, n, asPairs) {
+    const ps = pairs(n), F = facs(n), E = TK.EQ, L = [], hue = ['o', 'g'], item = (p, i, k) => ({ t: `${p[0]} × ${p[1]}`, k: k || hue[i % 2] }), D = (m, x) => Object.assign({ look: 'pairs', n, list: ps.slice(0, m).map((p, i) => item(p, i)), slots: ps.length, R: ps[m - 1][0], C: ps[m - 1][1] }, x);
+    if (n < 4 || n > 100 || ps.length < 2) return null;
+    L.push({ say: `Start with 1. 1 row of ${n}: ${spn('o', `1 × ${n}`)}.`, D: D(1), mv: [['in', 'li0'], ['rows']] });
+    const rest = ps.slice(1), per = Math.ceil(rest.length / 3); let i = 1;
+    while (i < ps.length) {
+      const g = ps.slice(i, i + per), a = ps[i - 1][0] + 1, z = g[g.length - 1][0], no = []; for (let k = a; k < z; k++) if (n % k) no.push(k);
+      i += g.length;
+      L.push({ say: `${g.length > 1 || a < z ? `Try ${Array.from({ length: Math.min(4, z - a + 1) }, (_, j) => a + j).join(', ')}${z - a > 3 ? ` … ${z}` : ''}` : `Try ${z}`}. ${g.map((p, j) => spn(hue[(i - g.length + j) % 2], `${p[0]} × ${p[1]}`)).join(' and ')}.${no.length ? `<br>${no.length > 3 ? `${no[0]} to ${no[no.length - 1]}` : no.join(', ')}: some left over.` : ''}`, D: D(i), mv: [['in', g.map((_, j) => 'li' + (i - g.length + j)).join(',')], ['rows']] });
+    }
+    const q = ps[ps.length - 1], list = asPairs ? ps.map(p => `${p[0]} × ${p[1]}`).join(', ') : F.join(', ');
+    L.push({ say: `Stop. The pairs meet in the middle (${q[0]} and ${q[1]}).<br>${asPairs ? `Factor pairs of ${n}` : `Factors of ${n}`}: ${spn('a', list)}.`.replace('class="dm-a"', 'class="dm-a" style="white-space:normal"') + E.end('Going in order means none is missed.', `${bb(n)} has ${bb(asPairs ? ps.length : F.length)} ${asPairs ? 'factor pair' : 'factor'}s.`), D: Object.assign(D(ps.length), { list: ps.map((p, j) => item(p, j, 'a')), R: q[0], C: q[1] }), mv: [['in', 'li']] });
+    return { kind: 'all', steps: ARR.steps(L), eq: d => small(`<b>${asPairs ? 'factor pairs' : 'factors'} of</b>${E.g(n)}${d ? (list.length < 15 ? E.a(list, true) : E.a(`${asPairs ? ps.length : F.length} in all`, true)) : E.a('', false)}`), hint: 'Tap a ? card to find a pair.' };
+  }
+  function planPrime(ARR, n, verdict, list) {
+    const E = TK.EQ, L = [], ps = pairs(n), prime = ps.length === 1 && n > 1; if (n > 100) return null;
+    const ask = d => list ? small(`<b>factors of</b>${E.g(n)}${E.a(`1, ${n}`, d)}`) : small(`<b>is</b>${E.g(n)}<b>prime?</b>${E.a(verdict || (prime ? 'Yes' : 'No'), d)}`), D = x => Object.assign({ look: 'pairs', n, slots: 3, list: [{ t: `1 × ${n}`, k: 'o' }], R: 1, C: n }, x);
+    if (n === 1) { L.push({ say: 'A prime number has exactly 2 factors.', D: D({}), mv: [['in', 'li0']] }, { say: `1 × 1 = 1. The only factor of 1 is ${bb(1)}.`, D: D({}), mv: [['rows']] }, { say: `1 has only 1 factor. ${spn('a', 'No')}, 1 is not prime.` + E.end('A prime number needs 2 different factors.', `${bb(1)} is not prime.`), D: D({ list: [{ t: '1 factor', k: 'a' }] }), mv: [['in', 'li0']] }); return { kind: 'prime', eq: ask, steps: ARR.steps(L) }; }
+    L.push({ say: `${list ? 'Start with 1.' : 'A prime number has only 2 factors: 1 and itself.'}<br>${spn('o', `1 × ${n}`)} always works.`, D: D({}), mv: [['in', 'li0'], ['rows']] });
+    if (prime) {
+      const t = [2, 3, 5, 7].filter(k => k * k <= n), k = t[t.length - 1] || 2; if (n === 2) { L.push({ say: 'Look for another pair. 2 rows of 1 is the same pair, turned.', D: D({ R: 2, C: 1 }), mv: [['rows']] }); }
+      else (t.length ? t : [2]).slice(0, 3).forEach(q => { const c = Math.floor(n / q); L.push({ say: `Try rows of ${q}: ${bb(n - c * q)} left over.${q === k && t.length > 0 ? ' No other pair.' : ''}`, D: D({ R: c, C: q, ex: n - c * q, exl: `${n - c * q} left over` }), mv: [['rows'], ['pop', 'ex'], ['in', 'exl']] }); });
+      L.push({ say: `The only factors are ${spn('a', 1)} and ${spn('a', n)}.<br>${n} is ${spn('a', 'prime')}.` + E.end('It has exactly 2 factors.', `${bb(n)} is prime: only 1 and ${bb(n)}.`), D: D({ list: [{ t: `1 × ${n}`, k: 'a' }] }), mv: [['in', 'li0']] });
+    } else {
+      const q = ps[1]; L.push({ say: `Look for another pair. Try rows: ${spn('g', `${q[0]} × ${q[1]}`)} works. None left over.`, D: D({ list: [{ t: `1 × ${n}`, k: 'o' }, { t: `${q[0]} × ${q[1]}`, k: 'g' }], R: q[0], C: q[1] }), mv: [['rows'], ['in', 'li1']] });
+      const F = facs(n); L.push({ say: `Factors: ${spn('a', F.join(', '))}.<br>More than 2 factors, so ${n} is ${spn('a', 'not prime')}.`.replace('class="dm-a"', 'class="dm-a" style="white-space:normal"') + E.end(`${q[0]} and ${q[1]} are factors too.`, `${bb(n)} is composite.`), D: D({ list: ps.slice(0, 5).map(p => ({ t: `${p[0]} × ${p[1]}`, k: 'a' })), slots: Math.min(5, ps.length), R: q[0], C: q[1] }), mv: [['in', 'li']] });
+    }
+    return { kind: 'prime', eq: ask, steps: ARR.steps(L) };
+  }
+  function planCommon(ARR, a, b, great) {
+    const A = facs(a), Bf = facs(b), C = A.filter(x => Bf.includes(x)), g = C[C.length - 1], E = TK.EQ; if (A.length > 9 || Bf.length > 9 || a > 100 || b > 100 || a === b) return null;
+    const row = (n, F, st) => ({ n, F: F.map(x => ({ t: String(x), k: st >= 4 && (great ? x === g : C.includes(x)) ? 'a' : st >= 3 && C.includes(x) ? 'g' : 'n' })) }), D = st => ({ look: 'two', rows: [row(a, A, st)].concat(st >= 2 ? [row(b, Bf, st)] : []) });
+    const nw = h => h.replace('class="dm-a"', 'class="dm-a" style="white-space:normal"');
+    return { kind: 'common', eq: d => small(great ? `<b>greatest in both</b>${E.g(a)}${E.g(b)}${E.a(g, d)}` : `<b>in both</b>${E.g(a)}${E.g(b)}${E.a(C.join(', '), d)}`), steps: ARR.steps([
+      { say: `List the factors of ${spn('y', a)} in order.`, D: D(1), mv: [['pop', 'f0_', { gap: 280 }]] },
+      { say: `List the factors of ${spn('y', b)} in order.`, D: D(2), mv: [['pop', 'f1_', { gap: 280 }]] },
+      { say: 'Find the numbers that are in both lists.', D: D(3), mv: C.map(x => ['in', `f0_${A.indexOf(x)}.,f1_${Bf.indexOf(x)}.`]) },
+      { say: nw(great ? `In both: ${C.join(', ')}.<br>The greatest is ${spn('a', g)}.` : `The common factors are ${spn('a', C.join(', '))}.`) + E.end(great ? `${g} goes into ${a} and into ${b}.` : 'Common means in both lists.', great ? `The greatest common factor is ${bb(g)}.` : `Common factors are in both lists.`), D: D(4), mv: [['in', C.map(x => `f0_${A.indexOf(x)}.,f1_${Bf.indexOf(x)}.`).join(',')]] }]) };
+  }
+  function planWhich(ARR, xs) {
+    const E = TK.EQ, pr = xs.filter(x => x > 1 && pairs(x).length === 1), no = xs.filter(x => !pr.includes(x)); if (pr.length !== 1 || xs.length < 2 || xs.length > 5 || xs.some(x => x > 100)) return null;
+    const p = pr[0], pt = x => x === 1 ? 'only 1 factor' : pairs(x)[1].join(' × '), D = st => ({ look: 'two', rows: xs.map(x => ({ n: x, F: st >= 2 && x !== p ? [{ t: pt(x), k: 'g' }] : st >= 3 && x === p ? [{ t: `only 1 × ${p}`, k: 'a' }] : [] })) });
+    return { kind: 'which', eq: d => small(`<b>prime number</b>${E.a(p, d)}`), steps: ARR.steps([
+      { say: 'A prime number has only 2 factors: 1 and itself.', D: D(1), mv: [['pop', 'n']] },
+      { say: `Look for another pair: ${no.map(x => `${x} = ${pt(x)}`).join(', ')}. Not prime.`, D: D(2), mv: xs.map((x, i) => ['in', `f${i}_`]) },
+      { say: `${p} has no other pair. ${spn('a', p)} is prime.` + E.end(`Its only factors are 1 and ${p}.`, `${bb(p)} is prime.`), D: D(3), mv: [['in', `f${xs.indexOf(p)}_`]] }]) };
+  }
+  // 7 × 6 = 7 × 3 × 2: r rows of c, k times (split one number into its factor pair)
+  function planSplit(ARR, a, b, r, c, k, end) {
+    const E = TK.EQ, rc = r * c, T = rc * k, n = a * b === T ? (b === c * k && a === r ? b : a) : 0; if (!n || k > 10 || k < 2 || rc < 2) return null;
+    const D = (st, x) => Object.assign({ look: 'box', xs: Array(k).fill(c), ys: [r], xl: Array(k).fill(0).map((_, j) => st === 1 || j === 0 ? { t: String(c), k: j % 2 ? 'g' : 'o' } : null), yl: [{ t: String(r), k: 'y' }], cells: [Array(k).fill(0).map((_, j) => ({ t: st >= 2 ? String(rc) : '', f: j % 2 ? 'g' : 'o', k: 't' }))] }, x);
+    return { kind: 'split', eq: d => `${E.g(a)}${E.op('×')}${E.g(b)}${E.op('=')}${E.a(T, d)}`, steps: ARR.steps([
+      { say: `Split ${bb(n)} into a factor pair: ${n === b ? `${c} × ${k}` : `${k} × ${r}`}.<br>Now there are ${bb(k)} equal parts.`, D: D(1, { cap: { t: `${a} × ${b}`, k: 'y' } }), mv: [['in', 'xl']] },
+      { say: `Work out one part: ${r} × ${c} = ${bb(rc)}.`, D: D(2), mv: [['in', 'ct']] },
+      { say: `${k} parts of ${rc}: ${rc} × ${k} = ${spn('a', T)}.` + E.end('The order you multiply in does not change the answer.', `Split into a factor pair. ${bb(`${a} × ${b} = ${T}`)}.`), D: D(2, { top: { t: String(T), k: 'a' } }), mv: [['in', 'top,tb']] }]) };
+  }
+  function splitOf(ARR, t, P) {
+    const A = String(ARR.words(P).at || '').replace(/\s+/g, ' '), u = t.replace(/[\[\]]/g, ' ').replace(/\s+/g, ' '); if (/true|false|do not work/i.test(t)) return null;
+    let m = A.match(/(?<![\d×] ?)(\d+) × (\d+) = (\d+) × (\d+) × (\d+)(?: = (\d+) × (\d+))?/) || u.match(/(?<![\d×] ?)(\d+) × (\d+) = (\d+) × (\d+) × (\d+)(?: = (\d+) × (\d+))?/);
+    if (m) { const [, a, b, x, y, z, p, q] = m.map(Number); if (a * b !== x * y * z) return null; return (p ? p === x * y : a === x) ? planSplit(ARR, a, b, x, y, z) : (!q || q === y * z) ? planSplit(ARR, a, b, y, z, x) : null; }
+    if ((m = u.match(/Find (\d+) × (\d+)\..{0,12}Split (?:the )?(\d+) into (\d+) × (\d+)/i))) { const [, a, b, n, x, y] = m.map(Number); return n === b ? planSplit(ARR, a, b, a, x, y) : planSplit(ARR, a, b, y, b, x); }
+    if ((m = u.match(/Find (\d+) × (\d+)\. Use a factor pair of (\d+)/i))) { const [, a, b, n] = m.map(Number), p = pairs(n); if (p.length < 2) return null; const q = p[p.length - 1]; return n === a ? planSplit(ARR, a, b, q[0], b, q[1]) : planSplit(ARR, a, b, a, q[1], q[0]); }
+    return null;
+  }
+  function isFactor(ARR, k, n) { const rem = n % k, q = Math.floor(n / k); return q < 1 || n > 100 ? null : ARR.plan({ kind: 'factor', a: k, b: q, R: q, C: k, T: q * k, N: n, rem, by: 'c', end: q, pre: [], post: [], verdict: rem ? 'No' : 'Yes' }, { look: 'dots' }); }
+  function demoFP(ctx, P) {
+    const ARR = window.AwsajArr; if (!ARR || !ctx.start || !P || !P.text) return null; const n = JSON.parse(ctx.start).n, w = ARR.words(P), t = w.t.replace(/(\d)\.(?=\d+ ×)/g, '$1. '), V = ARR.vals(P), giv = TK.numsIn(t.replace(/\[[^\]]*\]/g, ' ')); let m;
+    if (/factor tree|prime factors|0\.\d|half a factor/i.test(t)) return null;
+    const sp = splitOf(ARR, t, P); if (sp) return sp;
+    if ((m = t.match(/\bis (\d+) a factor of (\d+)\b/i)) && +m[2] === n && !(t.match(/true/i))) { const q = isFactor(ARR, +m[1], n); if (q) return q; }
+    if ((m = t.match(/greatest number/i)) && /none left/i.test(t)) { const v = [...new Set(giv.filter(x => x > 5))]; if (v.length === 2) return planCommon(ARR, v[0], v[1], true); }
+    if ((m = t.match(/common factors?\s*(?:of|for)?\s*(\d+)\s*(?:and|,)\s*(\d+)/i) || t.match(/factors of (\d+) and (\d+)/i))) { const F = facs(+m[1]).filter(x => +m[2] % x === 0), g = /greatest|highest/i.test(t); return V.length && !V.some(x => F.includes(x)) ? null : planCommon(ARR, +m[1], +m[2], g); }
+    for (const p of pairs(n)) for (const [a, b] of [p, [p[1], p[0]]]) { let G = null; try { G = ARR.goal(P, a, b, n, { w }); } catch (e) { /* */ } if (G && !(G.kind === 'tell' || G.kind === 'mul' && G.fromAns)) { const q = ARR.plan(G, { look: 'dots' }); if (q) return q; } }
+    if ((m = t.match(/\bis\s+(\d+)\s+(?:a\s+)?prime/i)) && +m[1] === n) return planPrime(ARR, n);
+    if ((m = t.match(/\b(\d+) (?:has no|does not have any) factors/i)) && pairs(+m[1]).length === 1) return planPrime(ARR, +m[1], 0, true);
+    if (/two factors|2 factors/i.test(t) && /find .{0,12}number/i.test(t) && V.length === 1 && V[0] === n) return null;
+    if (/(?:circle|which|find) .{0,24}prime number/i.test(t) && giv.includes(n)) return planWhich(ARR, giv);
+    if (/true|false|says|\bwhy\b|venn|product|even|odd|more factor|times/i.test(t)) return null;
+    if ((m = t.match(/(?:factors?|factor pairs?|factor bug|rainbow)\s*(?:of|for)\s*(\d+)/i) || t.match(/\b(?:ab|[a-z] × [a-z]) = (\d+)/) || (/different ways/i.test(t) ? t.match(/(\d+) \w+ stand in equal rows/) : null)) && +m[1] === n && giv.filter(x => x !== n && n % x && !/circle/i.test(t)).length === 0) {
+      const F = facs(n), pr = pairs(n).length; if (V.length && V.filter(x => F.includes(x) || x === pr || x === F.length).length < V.length * 0.6) return null;
+      if (pairs(n).length === 1) return n > 1 ? planPrime(ARR, n, 0, !/prime/i.test(t)) : null;
+      return planAll(ARR, n, /pairs?\b|\bab =|[a-z] × [a-z] =/i.test(t) && !/list the factors|find all the factors\b/i.test(t));
+    }
+    return null;
+  }
+
   const def = {
     key: 'factorpairs', title: 'Factor pairs', icon: '✖', place: 'tab', kit: 'Table', fluid: 'both', headH: 0, winId: 'p-factorpairs',
+    demo: demoFP,
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg) { const n = clamp(int(cfg.n, 12), 1, MAXN); return { n, rows: 1, rev: { n: true, r: true } }; },
     // the number and the rows are the steppers under the picture: only how many pairs is a reading (a "?" to show)
@@ -69,9 +161,10 @@
       if (r > maxR(s)) { ctx.toast('Every dot has its own row'); return false; }
       this.setRows(ctx, r);
     },
-    note(ctx) { const s = ctx.s, c = cols(s); if (!showArr(s)) return ''; return s.n % s.rows === 0 ? `<span class="w2-big">${s.rows} ${s.rows === 1 ? 'row' : 'rows'} of ${c} = ${s.n}</span>` : `<span>${s.rows} rows: not equal rows (${s.n % s.rows} left over)</span>`; },
+    note(ctx) { if (ctx.s.D && ctx.mode === 'show') return ''; const s = ctx.s, c = cols(s); if (!showArr(s)) return ''; return s.n % s.rows === 0 ? `<span class="w2-big">${s.rows} ${s.rows === 1 ? 'row' : 'rows'} of ${c} = ${s.n}</span>` : `<span>${s.rows} rows: not equal rows (${s.n % s.rows} left over)</span>`; },
     // what the model shows (tools_touch_test): the number, the rows (and their columns when equal), the pairs on show, how many pairs (when shown)
     shows(ctx) {
+      if (ctx.s.D && ctx.mode === 'show') return [String(ctx.s.n)].concat(window.AwsajArr.words1(ctx).flatMap(t => t.match(/\d+/g) || []));
       const s = ctx.s, out = [String(s.n), String(s.rows)];
       if (showArr(s) && s.n % s.rows === 0) out.push(String(s.n / s.rows));
       pairs(s.n).forEach((p, i) => { if (ctx.shown('p' + i)) out.push(`${p[0]} × ${p[1]}`, String(p[0]), String(p[1])); });
@@ -96,6 +189,7 @@
       if (s.n % s.rows === 0) { const a = Math.min(s.rows, s.n / s.rows), i = pairs(s.n).findIndex(p => p[0] === a); if (i >= 0) s.rev['p' + i] = true; }
     },
     draw(ctx) {
+      if (window.AwsajArr && window.AwsajArr.draw(ctx, 'Factor pairs')) return;
       fit(ctx);
       const { s, v } = ctx, ps = pairs(s.n), sel = ctx.sel || {}, L = lay(s), { W, H, CW, CH } = L;
       let g = '';
