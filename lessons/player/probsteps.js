@@ -1894,7 +1894,16 @@
     let s = `<svg class="ps-svg ps-pic" viewBox="${(x0 - m).toFixed(1)} ${(y0 - m).toFixed(1)} ${(W + 2 * m).toFixed(1)} ${(H + m).toFixed(1)}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="the problem's picture" font-family="Lexend, Andika, sans-serif">` + p.pic.inner;
     const pad = U * 1.6, sw = U * 0.9;
     const ring = (o, col, w, dash) => `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${w.toFixed(1)}"${dash ? ` stroke-dasharray="${(U * 2).toFixed(1)} ${(U * 1.5).toFixed(1)}"` : ''}/>`;
+    const single = (p.pic.inner.match(/<circle/g) || []).length === O0.length && !/<(rect|ellipse|path|polygon|image)/.test(p.pic.inner);
+    const tight = O0.some(o => O0.some(z => z !== o && Math.abs(z.x + z.w / 2 - o.x - o.w / 2) < (z.w + fs) / 2 && z.y > o.y + o.h / 2 && z.y < o.y + o.h + pad + fs * 1.05));
     const under = (o, txt, role) => { const y = Math.min(y0 + H0 + fs * 1.6, o.y + o.h + pad + fs * 1.05), x = o.x + o.w / 2;
+      // rows close together: a number under a counter would lie on the one below. All the numbers then go inside their own
+      // counters; on a group (a box of 3, a ten frame) the number is a small tag on its corner
+      if (tight && /^\d+$/.test(String(txt))) {
+        if (single) { const f = Math.min(fs * 1.1, o.h * .62, o.w * .42);
+          return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${(o.y + o.h / 2 + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}" font-weight="800" fill="#fff" stroke="#1A1614" stroke-width="${(f * .16).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${esc(txt)}</text>`; }
+        const f = Math.min(fs * .85, o.h * .4), w = f * (.7 + .62 * String(txt).length), cx = o.x - pad + w * .3, cy = o.y - pad + f * .3;
+        return `<rect x="${(cx - w / 2).toFixed(1)}" y="${(cy - f * .62).toFixed(1)}" width="${w.toFixed(1)}" height="${(f * 1.24).toFixed(1)}" rx="${(f * .35).toFixed(1)}" fill="#fff" stroke="${C.now}" stroke-width="${(f * .09).toFixed(1)}"/><text class="ps-cnt" x="${cx.toFixed(1)}" y="${(cy + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; }
       return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="${fs.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; };
     const show = (a, role) => {
       if (!a) return '';
