@@ -64,14 +64,15 @@
  "pre-2": {
   "goal": "We find: 0.3 × 4 = ?",
   "steps": [
-   "Use the fact: 3 × 4 = 12.",
-   "3 tenths × 4 = 12 tenths.",
-   "12 tenths is 1 one and 2 tenths.",
+   "0.3 is 3 tenths. 0.3 × 4 is 4 groups of 3 tenths.",
+   "3 × 4 = 12. That is 12 tenths.",
+   "Write 12 tenths as a decimal. Exchange 10 tenths for 1 one.",
    "So 0.3 × 4 = 1.2."
   ],
-  "why": "12 tenths is 1.2.",
+  "why": "3 tenths × 4 is 12 tenths, and 10 tenths make 1 one.",
   "say": [
-   "3 × 4 = 12.",
+   "0.3 is 3 tenths.",
+   "3 × 4 is 12 tenths.",
    "0.3 × 4 = 1.2."
   ],
   "answer": "0.3 × 4 = 1.2."
@@ -98,9 +99,9 @@
   "goal": "We find: 0.6 × 0.3.",
   "steps": [
    "0.6 is 6 tenths. 0.3 is 3 tenths.",
-   "Use the whole-number fact 6 × 3 = 18.",
+   "Use the whole-number fact: 6 × 3 = 18.",
    "Tenths × tenths make hundredths: 18 hundredths.",
-   "18 hundredths is 0.18.",
+   "Write 18 hundredths as a decimal: move the digits 2 places right.",
    "So 0.6 × 0.3 = 0.18."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -116,9 +117,9 @@
   "goal": "We find: 1.4 × 0.2.",
   "steps": [
    "1.4 is 14 tenths. 0.2 is 2 tenths.",
-   "Use the whole-number fact 14 × 2 = 28.",
+   "Use the whole-number fact: 14 × 2 = 28.",
    "Tenths × tenths make hundredths: 28 hundredths.",
-   "28 hundredths is 0.28.",
+   "Write 28 hundredths as a decimal: move the digits 2 places right.",
    "So 1.4 × 0.2 = 0.28."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -134,9 +135,9 @@
   "goal": "We find: 0.3 × 0.4.",
   "steps": [
    "0.3 is 3 tenths. 0.4 is 4 tenths.",
-   "Use the whole-number fact 3 × 4 = 12.",
+   "Use the whole-number fact: 3 × 4 = 12.",
    "Tenths × tenths make hundredths: 12 hundredths.",
-   "On the grid, 12 small squares have both colors.",
+   "Check on the grid: count the small squares with both colors. Then write the hundredths as a decimal.",
    "So 0.3 × 0.4 = 0.12."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -151,9 +152,9 @@
   "goal": "We find: 1.2 × 0.3.",
   "steps": [
    "1.2 is 12 tenths. 0.3 is 3 tenths.",
-   "Use the whole-number fact 12 × 3 = 36.",
+   "Use the whole-number fact: 12 × 3 = 36.",
    "Tenths × tenths make hundredths: 36 hundredths.",
-   "36 hundredths is 0.36.",
+   "Write 36 hundredths as a decimal: move the digits 2 places right.",
    "So 1.2 × 0.3 = 0.36."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -168,9 +169,9 @@
   "goal": "We find: 0.2 × 0.3.",
   "steps": [
    "0.2 is 2 tenths. 0.3 is 3 tenths.",
-   "Use the whole-number fact 2 × 3 = 6.",
+   "Use the whole-number fact: 2 × 3 = 6.",
    "Tenths × tenths make hundredths: 6 hundredths.",
-   "On the grid, 6 small squares have both colors.",
+   "Check on the grid: count the small squares with both colors. Then write the hundredths as a decimal.",
    "So 0.2 × 0.3 = 0.06."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -185,9 +186,9 @@
   "goal": "We find: 1.3 × 0.2.",
   "steps": [
    "1.3 is 13 tenths. 0.2 is 2 tenths.",
-   "Use the whole-number fact 13 × 2 = 26.",
+   "Use the whole-number fact: 13 × 2 = 26.",
    "Tenths × tenths make hundredths: 26 hundredths.",
-   "26 hundredths is 0.26.",
+   "Write 26 hundredths as a decimal: move the digits 2 places right.",
    "So 1.3 × 0.2 = 0.26."
   ],
   "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
@@ -196,7 +197,26 @@
    "13 × 2 = 26.",
    "1.3 × 0.2 = 0.26."
   ],
-  "answer": "13 × 2 = 26, so 1.3 × 0.2 = 0.26."
+  "answer": "13 × 2 = 26. 1.3 × 0.2 = 0.26."
+ },
+ "wedo-0": {
+  "goal": "We find: 2.4 × 0.2. We estimate first.",
+  "steps": [
+   "Estimate: 2.4 is close to 2. 2 × 0.2 = 0.4.",
+   "2.4 is 24 tenths. 0.2 is 2 tenths.",
+   "Use the whole-number fact: 24 × 2 = 48.",
+   "Tenths × tenths make hundredths: 48 hundredths.",
+   "Write 48 hundredths as a decimal: move the digits 2 places right. Is it close to the estimate?",
+   "So the estimate is 0.4, 24 × 2 = 48, and 2.4 × 0.2 = 0.48."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller. The estimate shows the answer makes sense.",
+  "say": [
+   "I estimate first: 0.4.",
+   "Tenths × tenths = hundredths.",
+   "24 × 2 = 48.",
+   "2.4 × 0.2 = 0.48."
+  ],
+  "answer": "Estimate: 2 × 0.2 = 0.4. 24 × 2 = 48. 2.4 × 0.2 = 0.48."
  },
  "warm-1": {
   "goal": "We decide: how 0.8 and 0.75 compare.",

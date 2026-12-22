@@ -91,67 +91,187 @@
   "answer": "85 is the greater number."
  },
  "youdo-0": {
-  "goal": "We find: 8 + 2 = ? and 28 + 2 = ?",
+  "goal": "We find: 8 + 2 and 28 + 2.",
   "steps": [
-   "8 + 2 = 10.",
-   "28 has 8 ones. 8 ones and 2 ones make 1 ten.",
-   "2 tens and 1 more ten make 3 tens.",
+   "8 + 2: start at 8. Jump 2 to the next ten.",
+   "28 + 2: start at 28. Jump 2 to the next ten.",
    "So 8 + 2 = 10 and 28 + 2 = 30."
   ],
-  "why": "8 + 2 makes a ten, so 28 + 2 reaches the next ten, 30.",
+  "why": "The ones are 8 and 2 each time. They fill a ten.",
   "say": [
-   "8 + 2 = 10.",
-   "28 + 2 = 30."
+   "8 and 2 make 10.",
+   "28 and 2 make 30."
   ],
   "answer": "8 + 2 = 10. 28 + 2 = 30."
  },
  "ido-0": {
-  "goal": "We find: 6 + 4 = ? and 16 + 4.",
+  "goal": "We find: 6 + 4 and 16 + 4.",
   "steps": [
-   "6 + 4: start at 6. Jump 4 to the next ten: 10.",
-   "16 + 4: start at 16. Jump 4 to the next ten: 20.",
+   "6 + 4: start at 6. Jump 4 to the next ten.",
+   "16 + 4: start at 16. Jump 4 to the next ten.",
    "So 6 + 4 = 10 and 16 + 4 = 20."
   ],
-  "why": "6 and 4 make 10, so 16 and 4 make the next ten, 20.",
+  "why": "The ones are 6 and 4 each time. They fill a ten.",
   "say": [
    "6 and 4 make 10.",
-   "16 + 4 makes the next 10.",
-   "16 + 4 = 20."
+   "16 and 4 make 20."
   ],
   "answer": "6 + 4 = 10. 16 + 4 = 20."
  },
- "youdo-4": {
-  "goal": "We find the missing numbers.",
+ "ido-1": {
+  "goal": "We find: 43 + ? = 50.",
   "steps": [
-   "47 + ? = 50: 47, 48, 49, 50. That is 3 jumps.",
-   "75 + ? = 80: 75, 76, 77, 78, 79, 80. That is 5 jumps.",
-   "18 + ? = 20: 18, 19, 20. That is 2 jumps.",
-   "91 + ? = 100: 91, 92, 93, 94, 95, 96, 97, 98, 99, 100. That is 9 jumps.",
+   "43 has 3 ones.",
+   "Start at 43. Jump to 50.",
+   "Count the ones in the jump.",
+   "So the jump is 7. 43 + 7 = 50."
+  ],
+  "why": "3 ones and 7 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "3 and 7 make 10.",
+   "43 + 7 = 50."
+  ],
+  "answer": "The bond to 10 for 3 is 7. 43 + 7 = 50."
+ },
+ "ido-2": {
+  "goal": "We find: 57 + ? = 60.",
+  "steps": [
+   "57 has 7 ones.",
+   "Start at 57. Jump to 60.",
+   "Count the ones in the jump.",
+   "So the jump is 3. 57 + 3 = 60."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "57 + 3 = 60."
+  ],
+  "answer": "57 + 3 = 60."
+ },
+ "wedo-0": {
+  "goal": "We find: 84 + ? = 90.",
+  "steps": [
+   "84 has 4 ones.",
+   "Start at 84. Jump to 90.",
+   "Count the ones in the jump.",
+   "So the jump is 6. 84 + 6 = 90."
+  ],
+  "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "84 + 6 = 90."
+  ],
+  "answer": "84 + 6 = 90."
+ },
+ "wedo-1": {
+  "goal": "We find: the next 10 after 37, and how many to add.",
+  "steps": [
+   "37 has 7 ones.",
+   "Start at 37. Jump to the next ten.",
+   "Count the ones in the jump.",
+   "So the next 10 after 37 is 40. 37 + 3 = 40."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "The next 10 is 40.",
+   "37 + 3 = 40."
+  ],
+  "answer": "The next 10 after 37 is 40. 37 + 3 = 40."
+ },
+ "wedo-3": {
+  "goal": "We find: ? + 26 = 30.",
+  "steps": [
+   "26 has 6 ones.",
+   "Start at 26. Jump to 30.",
+   "Count the ones in the jump.",
+   "So the jump is 4. 4 + 26 = 30."
+  ],
+  "why": "6 ones and 4 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "6 and 4 make 10.",
+   "4 + 26 = 30."
+  ],
+  "answer": "4 + 26 = 30."
+ },
+ "youdo-3": {
+  "goal": "We find: 32 + ? = 40.",
+  "steps": [
+   "32 has 2 ones.",
+   "Start at 32. Jump to 40.",
+   "Count the ones in the jump.",
+   "So the jump is 8. 32 + 8 = 40."
+  ],
+  "why": "2 ones and 8 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "2 and 8 make 10.",
+   "32 + 8 = 40."
+  ],
+  "answer": "32 + 8 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: 67 + ? = 70.",
+  "steps": [
+   "67 has 7 ones.",
+   "Start at 67. Jump to 70.",
+   "Count the ones in the jump.",
+   "So the jump is 3. 67 + 3 = 70."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "67 + 3 = 70."
+  ],
+  "answer": "67 + 3 = 70.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 64 + ? = 70.",
+  "steps": [
+   "64 has 4 ones.",
+   "Start at 64. Jump to 70.",
+   "Count the ones in the jump.",
+   "So the jump is 6. 64 + 6 = 70."
+  ],
+  "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "64 + 6 = 70."
+  ],
+  "answer": "64 + 6 = 70."
+ },
+ "youdo-4": {
+  "goal": "We find: the 4 missing numbers.",
+  "steps": [
+   "Start at 47. Jump to 50. Count the ones.",
+   "Start at 75. Jump to 80. Count the ones.",
+   "Start at 18. Jump to 20. Count the ones.",
+   "Start at 91. Jump to 100. Count the ones.",
    "So 47 + 3 = 50, 75 + 5 = 80, 18 + 2 = 20 and 91 + 9 = 100."
   ],
-  "why": "91 and 9 are the 2 parts of 100.",
+  "why": "The ones and the missing number make 10 each time.",
   "say": [
-   "47 + 3 = 50.",
-   "75 + 5 = 80.",
-   "18 + 2 = 20.",
-   "91 + 9 = 100."
+   "7 and 3 make 10.",
+   "5 and 5 make 10.",
+   "8 and 2 make 10.",
+   "1 and 9 make 10."
   ],
-  "answer": "47 + 3 = 50, 75 + 5 = 80, 18 + 2 = 20, 91 + 9 = 100."
+  "answer": "47 + 3 = 50. 75 + 5 = 80. 18 + 2 = 20. 91 + 9 = 100."
  },
  "exit-1": {
-  "goal": "We find: ? + 53 = 60",
+  "goal": "We find: ? + 53 = 60.",
   "steps": [
    "53 has 3 ones.",
-   "3 needs 7 to make 10.",
-   "53 and 7 more is 60.",
-   "So 7 + 53 = 60. The bond to 10 for 3 is 7."
+   "Start at 53. Jump to 60.",
+   "Count the ones in the jump.",
+   "So the bond to 10 for 3 is 7. 7 + 53 = 60."
   ],
-  "why": "7 and 3 fill a ten. 5 tens and 1 more ten is 60.",
+  "why": "3 ones and 7 ones make 1 ten. That gives the next ten.",
   "say": [
    "3 and 7 make 10.",
    "7 + 53 = 60."
   ],
-  "answer": "The missing number is 7."
+  "answer": "7 + 53 = 60. The bond to 10 for 3 is 7."
  },
  "pre-2": {
   "goal": "We find: the next 10 after 43.",
@@ -166,21 +286,6 @@
    "The next 10 is 50."
   ],
   "answer": "The next 10 after 43 is 50."
- },
- "wedo-1": {
-  "goal": "We find: the next 10 after 37.",
-  "steps": [
-   "37 has 3 tens. The next 10 is 4 tens: 40.",
-   "7 needs 3 to make 10.",
-   "So the next 10 is 40, and 37 + 3 = 40."
-  ],
-  "why": "7 and 3 fill a ten.",
-  "say": [
-   "The next 10 is 40.",
-   "7 and 3 make 10.",
-   "37 + 3 = 40."
-  ],
-  "answer": "The next 10 after 37 is 40. 37 + 3 = 40."
  },
  "youdo-2": {
   "goal": "We find: the next 10 after 27, 16, 45 and 81.",
