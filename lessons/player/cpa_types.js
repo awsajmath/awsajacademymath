@@ -20998,18 +20998,18 @@
   }
   // Make it for A ÷ dv: make it, share each place from the biggest, exchange what is left, count 1 group
   function mddShareMake(A, dv, pad, o) {
-    o = o || {}; const S = mddStages(A, dv, pad), n = S.length; let said = false, end = 0;
+    o = o || {}; const S = mddStages(A, dv, pad), n = S.length; let end = 0;
     const out = [{ text: `Make ${A}: ${mddParts(A)}. Draw ${dv} groups.`, pic: () => mddDeal(A, dv, pad, -1) }];
     S.forEach((z, i) => { const pl = mddPl(z.k, 2), nx = z.k > S[n - 1].k ? mddPl(z.k - 1, 2) : '', them = z.have === 1 ? 'it' : 'them'; let t;
       if (!z.have) { if (!z.on || i === n - 1) return; t = `There are no ${pl} to share.`; }
       else if (!z.q) t = `${z.have} ${mddPl(z.k, z.have)} will not share into ${dv}. Exchange ${them} for ${z.have * 10} ${nx}.`;
-      else { t = `Share the ${pl}: 1 to each group${said ? '' : ' at a time'}.${z.r ? ` Exchange the ${pl} left over for ${nx}.` : i < n - 1 ? ' Nothing is left over.' : ''}`; said = true; }
+      else { t = `Share the ${pl}: 1 to each group at a time.${z.r ? ` Exchange the ${pl} left over for ${nx}.` : i < n - 1 ? ' Nothing is left over.' : ''}`; }
       end = i; out.push({ text: t, pic: () => mddDeal(A, dv, pad, i) }); });
     if (!o.noCount) out.push({ text: 'Count the counters in 1 group.', pic: () => mddDeal(A, dv, pad, end) });
     return out;
   }
   // short multiplication: A (red) over × n (blue, under the last digit), a line, an empty answer box for each place.
-  // hi2: the top place of the answer. o.ring: a place in gold; o.done: places written (pale gold); o.small: places with a small exchanged digit
+  // hi2: the top place of the answer. o.ring: a place in gold (o.both: with the place on its left); o.done: places written (pale gold); o.small: places with a small exchanged digit
   // under them; o.point: the point in the answer (o.pointNow: ringed); o.ask: ? in each box
   function mddMul(A, n, hi2, o) {
     o = o || {}; const { d, lo } = mddRange(A), top = hi2, cols = []; for (let k = top; k >= lo; k--) cols.push(k);
@@ -21025,7 +21025,7 @@
     if (lo < 0) { const px = xk(0) + cw; s += `<circle cx="${px}" cy="${r1 + 42}" r="6" fill="${INK}"/>`; if (o.point) s += `<circle cx="${px}" cy="${ln + 58}" r="6" fill="${INK}"/>`;
       if (o.pointNow) s += `<circle cx="${px}" cy="${ln + 58}" r="14" fill="none" stroke="${GOLD}" stroke-width="4"/><path d="M${px} ${r1 + 54}V${ln + 40}" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="5 5"/>`; }
     const y = ln + 108;
-    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${hd - 6}" width="${cw - 6}" height="${y - hd + 6}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    if (o.ring != null) { const wide = o.both ? cw : 0; s += `<rect x="${xk(o.ring) + 3 - wide}" y="${hd - 6}" width="${cw - 6 + wide}" height="${y - hd + 6}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`; }
     return svg(W, y + 10, s);
   }
   // See it for A × n: the layout, each place from the smallest, the point (the answer's digits are never said or shown)
@@ -21036,7 +21036,7 @@
       const t = !D && !add ? 'Write 0 in this place.' : (add ? D ? 'Add the small digit. ' : 'Write the small digit here. ' : '') + (v < 10 ? add && !D ? '' : 'It is less than 10: write it.' : k === hi ? 'It is 10 or more: write both digits.' : `It is 10 or more: exchange. Write the new ${up} small.`);
       if (v >= 10 && k < hi) small.push(k + 1);
       const dn = done.slice(), sm = small.slice(); done.push(k); if (v >= 10 && k === hi) done.push(hi + 1);
-      out.push({ text: `${k === lo ? 'Start with' : 'Now'} the ${pl}: ${D} × ${n}. ${t}`.trim(), pic: () => mddMul(A, n, top, { ring: k, done: dn, small: sm }) }); }
+      out.push({ text: `${k === lo ? 'Start with' : 'Now'} the ${pl}: ${D} × ${n}. ${t}`.trim(), pic: () => mddMul(A, n, top, { ring: k, both: v >= 10 && k === hi, done: dn, small: sm }) }); }
     const dn = done.slice(), sm = small.slice();
     if (lo < 0) out.push({ text: 'Put the point in the answer, under the other point.', pic: () => mddMul(A, n, top, { done: dn, small: sm, point: true, pointNow: true }) });
     return { steps: out, last: () => mddMul(A, n, top, { small: sm, point: true, ask: true }) };
@@ -24546,7 +24546,7 @@
   function maaProt(V, R, base, dir, o) {
     const P = (t, r) => { const a = (base + dir * t) * Math.PI / 180; return [+(V[0] + r * Math.cos(a)).toFixed(1), +(V[1] - r * Math.sin(a)).toFixed(1)]; };
     const u0 = P(90, 9), LP = (t, r) => { const q = P(t, r); return [+(q[0] + u0[0] - V[0]).toFixed(1), +(q[1] + u0[1] - V[1]).toFixed(1)]; };
-    const rO = R - 29, rI = R - 59, use = dir > 0 ? rI : rO, oth = dir > 0 ? rO : rI, fs = Math.round(R / 13);
+    const rO = R - 29, rI = R - 56, use = dir > 0 ? rI : rO, oth = dir > 0 ? rO : rI, fs = Math.round(R / 13);
     const halo = z => z.replace('<text ', '<text stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" ');
     let s = ''; const d = P(0, R), e = P(180, R);
     s += `<path d="M${d.join(' ')}A${R} ${R} 0 0 ${dir > 0 ? 0 : 1} ${e.join(' ')}Z" fill="#EAF3FC" fill-opacity="0.75" stroke="${INK}" stroke-width="2.4"/>`;
@@ -24554,7 +24554,7 @@
     let n = '';
     for (let t = 0; t <= 180; t += 10) { if (o.hide != null && Math.abs(t - o.hide) < 1) continue;
       const a = LP(t, use), b = LP(t, oth);
-      n += halo(txt(a[0], a[1], t, { size: fs, w: o.on ? 800 : 600, fill: o.on ? BLUE : INK })) + halo(txt(b[0], b[1], 180 - t, { size: fs - 2, w: 500, fill: o.on ? '#7C8794' : INK })); }
+      n += halo(txt(a[0], a[1], t, { size: dir > 0 ? Math.round(rI * .0925) : fs, w: o.on ? 800 : 600, fill: o.on ? BLUE : INK })) + halo(txt(b[0], b[1], 180 - t, { size: fs - 2, w: 500, fill: o.on ? '#7C8794' : INK })); }
     const z = LP(0, use);
     if (o.zero) n += `<circle cx="${z[0]}" cy="${z[1]}" r="12.5" fill="none" stroke="#2E7D32" stroke-width="3.6"/>`;
     if (o.mid) n += `<circle cx="${V[0]}" cy="${V[1]}" r="15" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
@@ -24602,15 +24602,15 @@
   // a triangle drawn from its base (b cm) and 2 angles; st: base, p1 (protractor on the left end), l1, p2, l2 (the 2 long lines), top, done, ask
   function maaTriPic(b, a1, a2, st) {
     const C = 37, R = 196, B = b * C, X0 = R + 22, T1 = Math.tan(a1 * Math.PI / 180), T2 = Math.tan(a2 * Math.PI / 180), h = B * Math.sin(a1 * Math.PI / 180) * Math.sin(a2 * Math.PI / 180) / Math.sin((a1 + a2) * Math.PI / 180), xa = h / T1;
-    const up = Math.max(h + 34, R + 34), Y = up + 8, A = [X0, Y], D = [X0 + B, Y], TP = [X0 + xa, Y - h], ex = (p, k) => [TP[0] + (TP[0] - p[0]) * k, TP[1] + (TP[1] - p[1]) * k], k1 = 26 / Math.hypot(xa, h), k2 = 26 / Math.hypot(B - xa, h);
+    const up = Math.max(h + 34, R + 34), Y = up + 8, A = [X0, Y], D = [X0 + B, Y], TP = [X0 + xa, Y - h], ex = (p, k) => [TP[0] + (TP[0] - p[0]) * k, TP[1] + (TP[1] - p[1]) * k], k1 = 26 / Math.hypot(xa, h), k2 = 26 / Math.hypot(B - xa, h), lx = T => Math.max(46, 14 + 28 / Math.abs(T));
     let s = defs, over = '';
     if (st === 'p1') { const q = maaProt(A, R, 0, 1, { on: true, zero: true, arc: a1 - 3, mark: a1 }); s += q.under; over = q.over; }
     if (st === 'p2') { const q = maaProt(D, R, 180, -1, { on: true, zero: true, arc: a2 - 3, mark: a2 }); s += q.under; over = q.over; }
     if (st === 'base') s += maaRuler(X0, Y, b, C, b);
     if (st === 'done' || st === 'ask') s += `<polygon points="${[A, D, TP].map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="#EAF3FC" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`;
     else { s += maaLn(A, D); if (st !== 'base' && st !== 'p1') s += maaLn(A, ex(A, k1)); if (st === 'l2' || st === 'top') s += maaLn(D, ex(D, k2)); }
-    if (!/^(base|p1|p2)$/.test(st)) s += txt(+(X0 + 46).toFixed(1), Y - 15, a1 + '°', { size: 19, fill: INK });
-    if (/^(l2|top|done|ask)$/.test(st)) s += txt(+(X0 + B - 44).toFixed(1), Y - 15, a2 + '°', { size: 19, fill: INK });
+    if (!/^(base|p1|p2)$/.test(st)) s += txt(+(X0 + lx(T1)).toFixed(1), Y - 15, a1 + '°', { size: 19, fill: INK });
+    if (/^(l2|top|done|ask)$/.test(st)) s += txt(+(X0 + B - lx(T2)).toFixed(1), Y - 15, a2 + '°', { size: 19, fill: INK });
     if (st !== 'base') s += txt(X0 + B / 2, Y + 24, `${b} cm`, { size: 20, w: 700 });
     s += over + [A, D].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${RED}"/>`).join('');
     if (st === 'top') s += `<circle cx="${TP[0].toFixed(1)}" cy="${TP[1].toFixed(1)}" r="15" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;

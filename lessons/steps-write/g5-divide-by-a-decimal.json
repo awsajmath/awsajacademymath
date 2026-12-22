@@ -260,7 +260,7 @@
    "Now I divide 27 by 9.",
    "2.7 ÷ 0.9 = 3."
   ],
-  "answer": "27 ÷ 9 = 3, so 2.7 ÷ 0.9 = 3."
+  "answer": "27 ÷ 9 = 3. 2.7 ÷ 0.9 = 3."
  },
  "exit-1": {
   "goal": "We find: how many 0.2s are in 0.6.",
