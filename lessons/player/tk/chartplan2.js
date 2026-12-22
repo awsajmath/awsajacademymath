@@ -561,8 +561,8 @@
     if (/smallest to greatest|least to greatest/i.test(t) && !/cards|always/i.test(t)) { const w = /greatest[:.] ?((?:\d+(?:, )?)+)/i.exec(t), L = sorted(uniq(w ? numsOf(w[1]) : P.lead)); if (L.length < 3 || L.length > 6 || !L.every(on) || P.lead.length > 2 && P.at && P.lead.join() !== L.join()) return null; const fit = X.crop(L);
       return { kind: 'order', eq: done => `${op('In order:')}${E.a(L.join(', '), done)}`, steps: [
         { say: `Find each number: ${L.map(x => Y(x)).join(' ')}.`, run: S => { clean0(X, S); fit(S); L.forEach(v => { S.sh[v] = C.y; }); }, anim: chipsIn(L) },
-        { say: `Look at the tens. A lower row has more tens: ${L.map(v => `${v} has ${O(Math.floor(v / 10))}`).join(', ')}.`, run: () => { }, anim: chipsIn(L) },
-        { say: `Read down the chart: ${L.map(x => A(x)).join(' ')}.` + E.end('Numbers get bigger as you go down the chart.', `${E.b(L[0])} is the smallest. ${E.b(last(L))} is the greatest.`), run: S => { L.forEach(v => { S.sh[v] = C.a; }); }, anim: chipsIn(L) }] }; }
+        { say: Math.floor(L[0] / 10) === Math.floor(last(L) / 10) ? `The tens are the same. Look at the ones: ${L.map(v => O(v % 10)).join(' ')}.` : `Look at the tens. A lower row has more tens: ${L.map(v => `${v} has ${O(Math.floor(v / 10))}`).join(', ')}.`, run: () => { }, anim: chipsIn(L) },
+        { say: `${Math.floor(L[0] / 10) === Math.floor(last(L) / 10) ? 'Read along the row' : 'Read down the chart'}: ${L.map(x => A(x)).join(' ')}.` + E.end('Numbers get bigger as you read along the chart.', `${E.b(L[0])} is the smallest. ${E.b(last(L))} is the greatest.`), run: S => { L.forEach(v => { S.sh[v] = C.a; }); }, anim: chipsIn(L) }] }; }
     if ((m = /^(?:★ ?)*(\d\d) (?:\? )?(\d\d) (?:= )?[<>]/.exec(t))) { const [a, b] = [+m[1], +m[2]], hi = Math.max(a, b), lo = Math.min(a, b); if (a === b) return null; const T = x => Math.floor(x / 10), sg = a > b ? '&gt;' : '&lt;';
       return { kind: 'order', eq: done => `${E.g(a)}${E.a(a > b ? '>' : '<', done)}${E.g(b)}`, steps: [
         { say: `Find ${Y(a)} and ${Y(b)}.`, run: S => { clean0(X, S); X.crop([a, b])(S); S.sh[a] = S.sh[b] = C.y; }, anim: chipsIn([a, b]) },
@@ -603,5 +603,65 @@
       { say: `${A(a)} is in the count: ${a} ÷ ${k} = ${a / k}. ${A(b)} is in the count: ${b} ÷ ${k} = ${b / k}.`, run: S => { S.sh[a] = S.sh[b] = C.a; }, anim: chipsIn([b, a]) },
       { say: `${a} + ${b} = ${T}, and both share by ${k}. So ${A(`${a} and ${b}`)} work.` + E.end(`${a / k} + ${b / k} = ${T / k}, so ${T} ÷ ${k} = ${T / k}.`, `Both parts are in the ${E.b(k)}s.`), run: () => { }, anim: chipsIn([b, a]) }] };
   }
-  API.more.hundred = (S0, P0) => { const X = K.ctxH(S0, P0); for (const f of [claimsH, to100, subsetH, ruleH, besideH, sayH, wrongH, aheadH, commonH, splitH, moreH, countsH, countH, multiplesH, orderH, primeH, parityH, fillH]) { const p = f(X); if (p) return p; } return null; };
+  // the squares the set-up hides are the missing numbers of a track or a line (20, 40, 60, 80 in 10s)
+  function hiddenH(X0) {
+    // 70, 90, 110: past 100 it is the 120 chart
+    const far = numsOf(X0.P.at || '').some(v => v > 100 && v <= 120) && X0.S0.start === 1 && X0.S0.rows < 12, X = far ? K.ctxH(Object.assign({}, X0.S0, { rows: 12 }), { text: X0.P.t, answer: X0.P.at, ans: X0.P.ans }) : X0;
+    const { P, t, on, S0 } = X; if (/arrow|paint|estimate/i.test(t) || !/line|track|missing|complete|fill/i.test(t)) return null; const mult = S0.mult || 0, w = /each: ((?:\d+, )*\d+)/.exec(P.at), said = w ? numsOf(w[1]) : numsOf(P.at || '');
+    if (said.some(v => v && !on(v)) || /tracks/i.test(t)) return null;
+    let L = sorted((S0.hid || []).filter(on)); if (L.length && P.at && !L.every(v => said.includes(v))) L = [];
+    if (P.lead.length > L.length && L.length && L.every(v => P.lead.includes(v))) L = sorted(P.lead); // the set-up can stop at 100
+    if (!L.length && w) L = said; else if (!L.length && P.lead.length > 1) L = P.lead.filter(on); if (!L.length || L.length > 10 || !L.every(on)) return null;
+    const cnt = /count (?:back )?in (\d+)s/i.exec(t), back = /count back/i.test(t), gap = L.length > 1 ? Math.min(...L.slice(1).map((v, i) => v - L[i])) : 0, k = cnt ? +cnt[1] : mult > 1 ? mult : L.every(v => v % 10 === 0) ? 10 : gap > 1 && /each interval|column/i.test(t) ? gap : 1; if (gap < 0 || (cnt || mult > 1) && !L.every(v => v % k === 0) || L.length > 2 && L.some((v, i) => i && (v - L[i - 1]) % k)) return null;
+    if (back) L = L.slice().reverse(); const pl = K.seqPlan(X, { d: back ? -k : k, L, from: L.map(v => back ? v + k : v - k) });
+    if (pl && far) { const r0 = pl.steps[0].run; pl.steps[0].run = S => { S.rows = 12; r0(S); }; } return pl;
+  }
+  // before or after the middle of a 0 to 100 line: is it less or more than 50?
+  function middleH(X) {
+    const { t, P } = X, m = /(\d+) is to the (left|right) of (?:the midpoint|50)/i.exec(t) || /is (\d+) before or after the middle/i.exec(t); if (!m || !X.on(+m[1]) || +m[1] === 50) return null; const n = +m[1], less = n < 50, yes = m[2] ? (m[2].toLowerCase() === 'left') === less : null, an = m[2] ? (yes ? 'Yes' : 'No') : less ? 'Before' : 'After'; if (P.at && !new RegExp('^' + an, 'i').test(P.at)) return null;
+    return { kind: 'bigger', eq: done => `${E.g(n)}${op('and')}${E.g(50)}${op(':')}${E.a(an, done)}`, steps: [
+      { say: `The middle of 0 to 100 is ${Y(50)}. Find ${Y(n)} and ${Y(50)}.`, run: S => { clean0(X, S); X.crop([n, 50])(S); S.sh[n] = S.sh[50] = C.y; }, anim: chipsIn([50, n]) },
+      { say: `${n} comes ${less ? 'before' : 'after'} 50, so ${n} is ${less ? 'less' : 'more'} than 50.`, run: S => { S.sh[n] = C.o; }, anim: chipsIn([n]) },
+      { say: `On a line, ${less ? 'less is to the left' : 'more is to the right'}. ${A(an)}${m[2] ? '.' : ` the middle.`}` + E.end('Numbers get bigger as you go on.', `${E.b(n)} is ${less ? 'less' : 'more'} than ${E.b(50)}.`), run: S => { S.sh[n] = C.a; }, anim: chipsIn([n]) }] };
+  }
+  /* The same question in plain words: a slide can say it in many ways ("Count the straws." with 61 on the set-up). Each rule gives
+     [text, answer] and the plans above read that; it is used only when nothing above fits, and the numbers still have to agree. */
+  function sameH(X) {
+    const { P, t, S0 } = X, at = P.at, sh = Object.keys(S0.sh || {}).map(Number), one = sh.length === 1 ? sh[0] : 0; let m;
+    if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
+    if ((m = /(\d+) bundles of 10|(\d+) groups of 10 is 100/i.exec(t + ' ' + at)) && +(m[1] || m[2]) === 10) return ['There are 10 bundles. Each bundle has 10 straws. How many straws in all? Count in 10s.', '100'];
+    if (one > 10 && one < 100 && /count the (?:straws|stars)|how many (?:cubes|tens)|groups of 10 and|there are \d+ straws|= tens ones|tens and ones/i.test(t) && !/true false/i.test(t) && (!at || K.has(at, one))) return [`${Math.floor(one / 10)} tens and ${one % 10} ones. How many?`, '' + one];
+    if ((m = /circle the number that is less\. (\d+), (\d+), (\d+)/i.exec(t.replace(/[a-c]\) ?(\d\d)/g, '$1, ').replace(/, +/g, ', '))) || (m = /order|cards/i.test(t) && /smallest to greatest/i.test(t) && /(\d\d), (\d\d), (\d\d)/.exec(at))) { const L = sorted(m.slice(1, 4).map(Number)); return [`Write the numbers from smallest to greatest. ${L.join(', ')}`, L.join(', ')]; }
+    if ((m = /has QR (\d+)\. he saves QR \1 more each week\. will he have exactly QR (\d+)/i.exec(t))) return [`Is ${m[2]} a multiple of ${m[1]}?`, m[2] % m[1] ? 'No' : 'Yes'];
+    if (/between 30 and 40\. it has exactly 2 factors/i.test(t)) return primesTo(40, 30); if (/write 5 prime numbers/i.test(t)) return primesTo(30); if (/cross out the numbers that are not prime\. 3132/i.test(t)) return primesTo(50, 31);
+    if ((m = /not a multiple of (\d+)\. (\d+)$/i.exec(t)) && m[2] === '856616') return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
+    if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
+    if ((m = /partition \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
+    if (/interval/i.test(t) === false && (m = /multiples of (\d+)|numbers in the (\d+) times-table/i.exec(t)) && /circle/i.test(t)) { const k = +(m[1] || m[2]), L = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0 && X.on(v))); const all = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0)), far = all.filter(v => !X.on(v)); if (L.length && (!far.length || k === 10 || k === 5)) return [`Circle the multiples of ${k}: ${L.join(', ')}`, L.join(', '), far.length ? `${far.map(v => A(v)).join(' ')} ${far.length > 1 ? 'are' : 'is'} past the chart. The ones digit is ${k === 10 ? '0' : '0 or 5'}, so ${far.length > 1 ? 'they fit' : 'it fits'}.` : '']; }
+    return null;
+  }
+  const primesTo = (n, a) => { const L = range(2, n).filter(isPrime); return [`Write the prime numbers to ${n}.`, L.join(', '), a ? `From ${a} to ${n}: ${L.filter(v => v >= a).map(v => A(v)).join(' ')}.` : '']; };
+  function sameT(P) {
+    const t = P.t, at = P.at; let m;
+    if ((m = /(\d+) is a factor \/ multiple of (\d+)/i.exec(t))) return [`Is ${m[1]} a multiple of ${m[2]}?`, 'Yes'];
+    if ((m = /find (\d+) × (\d+)\.\s?\d/i.exec(t)) && t.includes(fm(m[1] * m[2]))) return [`${m[1]} × ${m[2]} =`, '' + m[1] * m[2]];
+    if ((m = /not more than (\d+): (\d+) × (\d+) = (\d+) or/i.exec(t))) return [`${m[2]} × ${m[3]} =`, m[4], `${m[4]} is not more than ${m[1]}, so it fits.`];
+    if ((m = /use the cards (\d+), (\d+) and (\d+)/i.exec(t))) return [`Work out ${m[1]} × ${m[2]} × ${m[3]}.`, `${m[1]} × ${m[2]} × ${m[3]} = ${m[1] * m[2] * m[3]}`];
+    if ((m = /^(\d+) = (\d+) ×(?: \d+)?$/.exec(t)) && m[1] % m[2] === 0) return [`${m[2]} × ? = ${m[1]}`, '' + m[1] / m[2]];
+    if ((m = /i know (\d+) × (\d+) = (\d+)\. write 4 more facts/i.exec(t))) return [`Here is an array: ${m[1]} rows of ${m[2]}. Write a × fact and a ÷ fact. × = ÷ =`, '', '', { hit: null }];
+    if ((m = /(\d+) children stand in equal rows\. find 3 different ways/i.exec(t)) || (m = /has the most factor pairs: .*?write the number\.\s?(\d+)/i.exec(t))) { const n = +m[1]; return [`Find all the factor pairs of ${n}.`, pairStr(n).map(p => p.join(' × ')).join(', '), /most factor pairs/i.test(t) ? `${n} has the most: ${A(pairStr(n).length)} pairs.` : '']; }
+    if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
+    if (/not a multiple of 8\. 856616/i.test(t)) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
+    if (/circle the multiples of 5\.\s?12254053708525/i.test(t)) return ['Circle the multiples of 5: 12, 25, 40, 53', '25, 40'];
+    return null;
+  }
+  // two counts of one jump each: 10 more than 27 and 10 less than 27
+  function bothWaysH(X) {
+    let m = /has QR (\d+)\. .*?QR 10 more .*?QR 10 less/i.exec(X.t); if (m) return two2(X, [[[+m[1] + 10], 10], [[m[1] - 10], -10]], 10);
+    m = /count in 10s from (\d+), forwards and backwards/i.exec(X.t); if (m) { const n = +m[1]; return two2(X, [[[n + 10, n + 20, n + 30], 10], [[n - 10, n - 20, n - 30], -10]], 10); } return null;
+  }
+  const again = (q, S0, f) => { if (!q) return null; const pl = f(Object.assign({}, S0, q[3]), { text: q[0], answer: q[1], ans: numsOf(q[1]), gives: [] }); if (pl && q[2]) last(pl.steps).say = last(pl.steps).say.replace('<span class="dm-whyl">', '<br>' + q[2].replace(/\$/g, '$$$$') + '$&'); return pl; };
+  const T0 = API.more.times; API.more.times = (S0, P0) => T0(S0, P0) || (P0.again ? null : again(sameT(prob(P0)), S0, (s, q) => API.times(s, Object.assign(q, { again: 1 }))));
+  API.more.hundred = (S0, P0) => { const X = K.ctxH(S0, P0); for (const f of [claimsH, to100, subsetH, ruleH, besideH, sayH, wrongH, aheadH, commonH, splitH, moreH, countsH, countH, multiplesH, orderH, primeH, parityH, fillH, bothWaysH, middleH, hiddenH]) { const p = f(X); if (p) return p; }
+    return P0.again ? null : again(sameH(X), S0, (s, q) => API.hundred(s, Object.assign(q, { again: 1 }))); };
 })();

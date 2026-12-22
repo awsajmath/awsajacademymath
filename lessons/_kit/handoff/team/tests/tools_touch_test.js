@@ -2205,6 +2205,11 @@ async function chartDemo(b) {
     ['Write the numbers from smallest to greatest. 84, 14, 48', '14, 48, 84', H(), { kind: 'order', n: 3, last: 'Read down the chart: 14 48 84.', eq: ['14, 48, 84'], blue: [14, 48, 84] }],
     ['Sort the numbers into the Venn diagram. Multiples of 2 and multiples of 9. 4, 9, 14, 18, 27, 36, 40, 45', 'both: 18, 36', H(), { kind: 'venn', n: 4, last: 'Both: 18 36. Only 2s: 4, 14, 40. Only 9s: 9, 27, 45.', eq: [], blue: [18, 36] }],
     ['Count the money. 50 dh, 25 dh, 10 dh, 5 dh. How much?', '90', H(), { kind: 'money', n: 4, last: 'One 5 dh from 85: 90. We land on 90 dh.', eq: ['90'], blue: [90] }],
+    ['Count back in 10s. Complete the track. 40200', '50, 30, 10', H({ hide: [10, 30, 50] }), { kind: 'seq', n: 4, last: '20 and 10 less is 10.', eq: [], blue: [10, 30, 50] }],
+    ['59 is to the left of the midpoint. Is this correct?', 'No', H(), { kind: 'bigger', n: 3, last: 'On a line, more is to the right. No.', eq: ['No'], blue: [59] }],
+    ['Circle the number that is less. a) 74b) 79c) 77', 'a) 74', H(), { kind: 'order', n: 3, last: 'Read along the row: 74 77 79.', eq: ['74, 77, 79'], blue: [74, 77, 79] }],
+    ['Circle the multiples of 10. How do you know? 7055300806 I know is a multiple of 10 because', '70 and 300. They end in 0.', H({ multiples: 10 }), { kind: 'multiples', n: 3, last: 'Multiples of 10: 70. 300 is past the chart. The ones digit is 0, so it fits.', eq: [], blue: [70] }],
+    ['Estimate where 45 goes on the number line.', '45', H(), null],
     ['Every multiple of 5 is a multiple of 10. True or False', 'True', H(), null],
     ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '31 is wrong.', H({ shade: [22, 25, 28], window: [21, 40] }), null],
   ].filter(c => KEYS.includes(c[2].k));
