@@ -228,7 +228,7 @@
       return drawTruth(r, P, v);
     },
     build: function (v, P) {
-      var p = P.place || 10, base = T.round.build(v, P);
+      var p = P.place || 10, base = T.round.build(v, Object.assign({}, P, { noline: 1 }));
       if (asks(P)) {
         var q = fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ';
         return askForm(P, v, Object.assign({}, base, { picture: '', focus: fmt(v.n) }), q + fmt(v.truth ? v.ans : v.wrong), base.steps, q + fmt(v.ans), v.why);

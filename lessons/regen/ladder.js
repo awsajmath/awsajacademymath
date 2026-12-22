@@ -62,7 +62,8 @@
     // a level below the lesson's own that is bigger than the grade (and the lesson problem) is not an easier level: left out
     var b = function (i) { return band(size[i].max) * 10 + size[i].dp; };
     // (def.formLadder: the type's own tier order is already easy to hard, form by form)
-    if (!R.TYPES[type].formLadder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
+    // (def.ownOrder: so are the estimate types: line by line, then how close the choices are; audit, 22 Dec)
+    if (!R.TYPES[type].formLadder && !R.TYPES[type].ownOrder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
     var r = rangeOf(P.grade), own = size[at] || { max: 0, dp: 0 };
     var ai = tiers.indexOf(at);
     tiers = tiers.filter(function (i, j) { return j >= ai || (size[i].max <= Math.max(r.max, own.max) && size[i].dp <= Math.max(r.dp, own.dp) && size[i].max <= Math.max(own.max, 10) * 10); });

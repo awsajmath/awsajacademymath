@@ -572,7 +572,9 @@
         prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)], focus: v.pic ? '' : fmt(v.n),
         story: P.story ? storyName(r) + ' makes ' + fmt(v.n) + ' with ' + (v.n <= 999 ? 'blocks' : 'counters') + '.' : '',
         steps: steps,
-        mistake: (dir === 'more' ? fmt(v.n + (k ? P.delta / 10 : 10)) : fmt(Math.max(0, v.n - (k ? P.delta / 10 : 10)))) + ' = the wrong place changed.',
+        // the wrong place changed; a 1-digit number (or 1 less than a teen) has no other place: counted the wrong way (audit, 22 Dec)
+        mistake: !k && v.n < 20 ? fmt(dir === 'more' ? v.n - 1 : v.n + 1) + ' = 1 ' + (dir === 'more' ? 'less' : 'more') + ', not 1 ' + dir + '.'
+          : fmt(dir === 'more' ? v.n + (k ? P.delta / 10 : 10) : v.n - (k ? P.delta / 10 : 10)) + ' = the wrong place changed.',
         meta: { n: v.n, m: v.m, cross: cross, pic: !!v.pic, max: Math.max(v.n, v.m) }
       };
     }
@@ -838,7 +840,7 @@
       var val = v.a + v.at * v.step, end = v.a + v.count * v.step, steps = [];
       steps.push({ text: 'Read the start and the end.', change: fmt(v.a) + ' to ' + fmt(end), say: 'The line goes from ' + fmt(v.a) + ' to ' + fmt(end) + '.' });
       steps.push({ text: 'Find what each jump is worth.', change: v.count + ' jumps of ' + fmt(v.step), say: fmt(end - v.a) + ' split into ' + v.count + ' equal jumps: each jump is ' + fmt(v.step) + '.' });
-      steps.push({ text: 'Count the jumps to the arrow.', change: v.at + ' jumps', say: 'Count the jumps with me: 1, 2, 3 ...' });
+      steps.push({ text: 'Count the jumps to the arrow.', change: v.at + (v.at === 1 ? ' jump' : ' jumps'), say: v.at === 1 ? 'Count the jump with me: 1.' : 'Count the jumps with me: 1, 2' + (v.at > 2 ? ', 3' : '') + (v.at > 3 ? ' ...' : '.') });
       steps.push({ text: 'Count on from the start.', change: fmt(v.a) + ' + ' + v.at + ' × ' + fmt(v.step) + ' = ' + fmt(val), say: 'The arrow points to ' + fmt(val) + '.' });
       return {
         prompt: 'What number is the arrow pointing to?', picture: numberLine(v.a, v.step, v.count, v.labels, v.at), ans: [fmt(val)], steps: steps,
@@ -881,11 +883,12 @@
     },
     build: function (v, P) {
       var p = P.place || 10, k = Math.round(Math.log10(p)), lo = Math.floor(v.n / p) * p, hi = lo + p, half = lo + p / 2, dd = digitAt(v.n, k - 1);
-      var steps = [
-        { text: 'Find the two multiples of ' + fmt(p) + ' at the ends.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between? Look at the two ends of the line.' },
-        { text: 'Find halfway: the red mark.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
-        { text: 'Is the arrow before or after halfway?', change: v.n < half ? 'before halfway: round down' : v.n === half ? 'at halfway: round up' : 'after halfway: round up',
-          say: v.n === half ? 'It is on halfway. Halfway or more: we round up.' : 'Which end is the arrow closer to?' },
+      // P.noline: the types that show no line (tiny_round, cb_round) do not say "the red mark" or "the arrow" (audit, 22 Dec)
+      var L = !P.noline, steps = [
+        { text: 'Find the two multiples of ' + fmt(p) + (L ? ' at the ends.' : '.'), change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between?' + (L ? ' Look at the two ends of the line.' : '') },
+        { text: L ? 'Find halfway: the red mark.' : 'Find halfway.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
+        { text: 'Is ' + (L ? 'the arrow' : fmt(v.n)) + ' before or after halfway?', change: v.n < half ? 'before halfway: round down' : v.n === half ? 'at halfway: round up' : 'after halfway: round up',
+          say: v.n === half ? 'It is on halfway. Halfway or more: we round up.' : L ? 'Which end is the arrow closer to?' : 'Which one is it closer to?' },
         { text: 'Check: look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
         { text: 'Write the rounded number.', change: fmt(v.ans), say: fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.ans) + '.' }];
       return {
@@ -1013,7 +1016,7 @@
     tiers: function (P) {
       var all = [{ back: false, upto: 5, len: 5, grades: 'PK', simple: 1 }, { from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
         { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' },
-        { back: false, teen: true, grades: 'PK G1' }];  // PK to 5 and the teens (PK, G1): match audit, 4 Dec
+        { back: false, teen: true, grades: 'PK G1' }, { back: true, upto: 100, grades: 'K PK' }];  // PK to 5 and the teens (PK, G1): match audit, 4 Dec; back from 25, 32, 30 (PK, K): audit, 22 Dec
       // only the tiers that can be made for this step and grade (an offset needs a step of 10 or more,
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
@@ -1025,6 +1028,8 @@
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
       if (t.grades && t.grades.split(' ').indexOf(P.grade) < 0) throw new Error('sequence');
+      // the times-table steps stay near the table (audit, 22 Dec: "Count in 7s" gave 357, 364 in G3): to 200
+      if (gi(P.grade) >= 3 && s > 2 && s < 20 && s !== 5 && s !== 10) cap = Math.max(s * 12, 200);
       if (t.upto) cap = P.grade === 'PK' && t.upto === 100 ? 40 : t.upto;  // K works to 10 and counts to 100; PK counts past 20, and to 5
       if (t.upto === 5 && s !== 1) throw new Error('sequence');
       if (t.teen) {  // a track that ends in the teens: 8, 9, ... 13; 10, 12, ... 20; 3, 6, ... 18
@@ -1040,7 +1045,7 @@
         var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : t.back ? 0 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
-        if (seq[len - 1] > cap) continue;
+        if (seq[len - 1] > cap || seq[0] < 0) continue;   // never below 0 (audit, 22 Dec: K "count on in 10s" on the to-10 tier gave -10)
         var crosses = Math.floor(seq[0] / unit) !== Math.floor(seq[len - 1] / unit);
         if (t.cross && !crosses) continue;
         if (!t.cross && !t.from0 && crosses && unit < cap) continue;
@@ -1057,10 +1062,10 @@
       var steps = [
         { text: 'Find the rule.', change: (v.back ? '− ' : '+ ') + fmt(s) + ' each time', say: 'Look at two numbers next to each other. What changes?' },
         { text: 'Count ' + (v.back ? 'back' : 'on') + ' in ' + fmt(s) + 's.', change: v.seq.slice(0, v.blanks[0] + 1).map(fmt).join(', '), say: 'Count ' + (v.back ? 'back' : 'on') + ' with me.' },
-        { text: 'Fill the empty boxes.', change: ans.join(', '), say: 'The missing numbers are ' + ans.join(' and ') + '.' }];
+        { text: 'Fill the empty boxes.', change: ans.join(', '), say: ans.length > 1 ? 'The missing numbers are ' + ans.join(' and ') + '.' : 'The missing number is ' + ans[0] + '.' }];
       return {
         prompt: 'Count ' + (v.back ? 'back' : 'on') + ' in ' + fmt(s) + 's. Write the missing number' + (ans.length > 1 ? 's.' : '.'),
-        picture: track(cells), ans: ans, join: ', ', steps: steps, mistake: 'Counting in 1s instead of ' + fmt(s) + 's.',
+        picture: track(cells), ans: ans, join: ', ', steps: steps, mistake: s === 1 ? 'Counting ' + (v.back ? 'on' : 'back') + ', not ' + (v.back ? 'back' : 'on') + ', or leaving out a number.' : 'Counting in 1s, not in ' + fmt(s) + 's.',
         meta: { seq: v.seq, back: v.back, max: Math.max.apply(null, v.seq) }
       };
     }
@@ -1100,6 +1105,9 @@
   function tiersFor(type, P) { return T[type].tiers(P); }
   function sameTier(type, P, list) {
     if (P.tier != null) return Math.max(0, Math.min(list.length - 1, P.tier));
+    // def.ownTier: the lesson names its level (nl_draw lv: "Draw an arrow at 550,000"), also when it is the lowest or the highest
+    var ot = T[type].ownTier ? T[type].ownTier(P, list) : -1;
+    if (ot >= 0) return ot;
     var d = T[type].defaultTier ? T[type].defaultTier(P, list) : (T[type].defaults[P.grade] != null ? T[type].defaults[P.grade] : 1);
     if (d && typeof d === 'object') {
       var want = d; d = 1;

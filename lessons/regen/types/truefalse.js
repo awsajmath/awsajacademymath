@@ -183,7 +183,7 @@
       var d = P.delta || 1, k = Math.round(Math.log10(d)), dir = P.dir || 'more', more = dir === 'more';
       var m = more ? v.n + d : v.n - d, dk = digitAt(v.n, k), cross = more ? dk === 9 : dk === 0, truth = v.c === m, steps = [];
       steps.push({ text: 'Find the ' + PLACE[k] + ' digit.', change: PLACE[k] + ': ' + dk, say: fmt(d) + ' ' + dir + ': look at the ' + PLACE[k] + '.' });
-      if (!cross) steps.push({ text: fmt(d) + ' ' + dir + ': ' + (more ? 'add' : 'take away') + ' 1 ' + K.PLACE1[k] + '.', change: dk + ' → ' + (more ? dk + 1 : dk - 1) + ' ' + PLACE[k], say: 'Only the ' + PLACE[k] + ' digit changes.' });
+      if (!cross) steps.push({ text: fmt(d) + ' ' + dir + ': ' + (more ? 'add' : 'take away') + ' 1 ' + K.PLACE1[k] + '.', change: dk + ' → ' + (more ? dk + 1 : dk - 1) + ' ' + unitWord(k, more ? dk + 1 : dk - 1), say: 'Only the ' + PLACE[k] + ' digit changes.' });
       else if (more) steps.push({ text: '10 ' + PLACE[k] + ' make 1 ' + K.PLACE1[k + 1] + '. Exchange.', change: '9 → 10 ' + PLACE[k] + ' → 0', say: 'A place holds only one digit.' });
       else steps.push({ text: 'No ' + PLACE[k] + '. Exchange 1 ' + K.PLACE1[k + 1] + ' first.', change: '0 → 10 → 9 ' + PLACE[k], say: 'There are 0 ' + PLACE[k] + ', so we exchange first.' });
       steps.push({ text: 'Read the new number.', change: fmt(m), say: fmt(d) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(m) + '.' });

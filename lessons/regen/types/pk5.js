@@ -15,6 +15,7 @@
  *                2 or 3 boxes) or 'is' (Is this a lunch set? Yes or No).                                          PK
  *   pv_cmpexpr   Write <, > or =. with sums and units: 60 + 7 [] 87 / 5 tens 1 one [] 2 tens 8 ones / 600,000 [] 599,999 (1 to
  *                3 lines; params.kinds).                                                                       G1 G2 G4
+ *   pk_pattern   Circle what comes next. (a row of pictures that repeats, a "?" box, 2 or 3 pictures below)      PK
  *   pk_drawfor   Draw it for a set: params.q 'cake' (Draw 5 candles on the cake.), 'each' (Draw 1 worm for each bird.
  *                / Draw 1 ball for each cat.), 'story' (There are 7 cars. Draw 7 counters. A ten frame to fill.)  PK K
  *
@@ -425,6 +426,79 @@
       return { prompt: 'Circle the lunch box that is a set.', frame: '', picture: pic, ans: [names[v.right]], steps: steps,
         mistake: whys.map(function (w, i) { return w ? names[i] + ': ' + w : ''; }).filter(Boolean).join('; ') + '.',
         choices: { style: 'picture', items: names, right: v.right, why: whys }, meta: { keyPicture: key, max: k } };
+    }
+  });
+
+
+  // ======================================================================== pk_pattern (audit, 22 Dec)
+  // Circle what comes next. A row of pictures that repeats, a "?" box at its end, and 2 or 3 pictures to choose from (the
+  // PK warm-ups: car, ball, car, ball, ?). Before, these warm-ups gave a number track to count on.
+  // Tiers: AB with 2 choices | AB with 3 (one is not in the pattern) | AAB or ABB | ABC. At least 1 whole repeat is on show.
+  var PT_TIERS = [{ units: ['AB'], k: 2 }, { units: ['AB'], k: 3 }, { units: ['AAB', 'ABB'], k: 3 }, { units: ['ABC'], k: 3 }];
+  var PT_OBJ = ['star', 'flower', 'apple', 'banana', 'ball', 'car', 'fish', 'duck', 'cookie', 'balloon', 'shell', 'strawberry'];
+  Regen.register('pk_pattern', {
+    label: 'Patterns: circle what comes next', grades: ['PK'], defaults: {},
+    tiers: function () { return PT_TIERS; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t) {
+      var unit = pick(r, t.units), o = shuffle(r, PT_OBJ.slice()), L = unit.length;
+      var n = L === 2 ? ri(r, 4, 5) : ri(r, 5, 6), at = function (i) { return o['ABC'.indexOf(unit[i % L])]; };
+      var seq = []; for (var i = 0; i < n; i++) seq.push(at(i));
+      var ans = at(n), inn = o.slice(0, unit.indexOf('C') >= 0 ? 3 : 2), ch = inn.slice();
+      if (t.k > ch.length) ch.push(o[3]);
+      return { seq: seq, unit: unit.split('').map(function (c) { return o['ABC'.indexOf(c)]; }), ans: ans, ch: shuffle(r, ch) };
+    },
+    build: function (v) {
+      var s = 72, W = 508, x0 = (W - (v.seq.length + 1) * s) / 2, body = '<g data-part="row">';
+      v.seq.forEach(function (o, i) { body += '<g data-item="' + o + '">' + Regen.drawObj(o, x0 + (i + 0.5) * s, 42, 64, 1) + '</g>'; });
+      body += '</g><rect x="' + (x0 + v.seq.length * s + 4) + '" y="10" width="64" height="64" rx="10" fill="#fff" stroke="' + INK + '" stroke-width="2.5" stroke-dasharray="7 5"/>' +
+        '<text x="' + (x0 + v.seq.length * s + 36) + '" y="54" text-anchor="middle" font-size="34" font-weight="700" font-family="Andika, sans-serif" fill="' + INK + '">?</text>';
+      var k = v.ch.length, cw = 110, gap = 40, c0 = (W - k * cw - (k - 1) * gap) / 2, right = v.ch.indexOf(v.ans), key = '';
+      v.ch.forEach(function (o, i) {
+        var x = c0 + i * (cw + gap);
+        body += '<rect x="' + x + '" y="100" width="' + cw + '" height="100" rx="16" fill="#fff" stroke="' + INK + '" stroke-width="2.5"/>' +
+          '<g data-choice="' + o + '">' + Regen.drawObj(o, x + cw / 2, 150, 78, 1) + '</g>';
+        if (i === right) key = '<rect data-key="1" x="' + (x - 6) + '" y="94" width="' + (cw + 12) + '" height="112" rx="20" fill="none" stroke="#d62828" stroke-width="5"/>';
+      });
+      var names = v.ch.map(function (o) { return 'the ' + o; });
+      var why = v.ch.map(function (o) { return o === v.ans ? '' : v.seq.indexOf(o) < 0 ? 'it is not in the pattern' : 'it is in the pattern, but it does not come next'; });
+      return { prompt: 'Circle what comes next.', frame: '', picture: svgWrap(W, 210, body, 'a pattern'), ans: [names[right]],
+        steps: [{ text: 'Say the pattern.', change: v.seq.join(', '), say: 'Point to each picture. Say its name.' },
+          { text: 'Find the part that repeats.', change: v.unit.join(', '), say: 'This part comes again and again: ' + v.unit.join(', ') + '.' },
+          { text: 'Circle what comes next.', change: 'circle ' + names[right], say: 'Next is ' + names[right] + '.' }],
+        mistake: names.map(function (x, i) { return why[i] ? x + ': ' + why[i] : ''; }).filter(Boolean).join('; ') + '.',
+        choices: { style: 'picture', items: names, right: right, why: why },
+        meta: { keyPicture: svgWrap(W, 210, body + key, 'a pattern'), max: v.unit.length } };
+    }
+  });
+
+
+  // ======================================================================== pk_turn (G2, audit 22 Dec)
+  // The arrow makes a quarter turn clockwise. Which way does it face now? N E S W (this warm-up gave a number line before).
+  // Tiers: a quarter turn clockwise | a half turn | a quarter turn counterclockwise | a three-quarter turn clockwise.
+  var TU_TIERS = [{ q: 1, dir: 1 }, { q: 2, dir: 1 }, { q: 1, dir: -1 }, { q: 3, dir: 1 }];
+  var NESW = ['N', 'E', 'S', 'W'], TURN = { 1: 'quarter', 2: 'half', 3: 'three-quarter' };
+  Regen.register('pk_turn', {
+    label: 'Turns: which way does the arrow face?', grades: ['G2'], defaults: {},
+    tiers: function () { return TU_TIERS.map(function (t) { return Object.assign({}, t); }); },
+    ownTier: function (P, list) { return P.q == null ? -1 : list.findIndex(function (t) { return t.q === P.q && t.dir === (P.dir || 1); }); },
+    defaultTier: function () { return 1; },
+    pick: function (r, t) { return { from: ri(r, 0, 3), q: t.q, dir: t.dir }; },
+    build: function (v) {
+      var end = (v.from + v.dir * v.q + 4) % 4, back = (v.from - v.dir * v.q + 4) % 4, way = v.dir > 0 ? 'clockwise' : 'counterclockwise';
+      var c = 130, R = 84, at = [[c, c - R - 12], [c + R + 26, c + 10], [c, c + R + 32], [c - R - 26, c + 10]], body = '<circle cx="' + c + '" cy="' + c + '" r="' + R + '" fill="#fff" stroke="' + INK + '" stroke-width="2.5"/>';
+      NESW.forEach(function (w, i) { body += '<text x="' + at[i][0] + '" y="' + at[i][1] + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika, sans-serif" fill="' + INK + '">' + w + '</text>'; });
+      var arrow = function (i, col) { return '<g data-arrow="1" transform="rotate(' + 90 * i + ' ' + c + ' ' + c + ')"><line x1="' + c + '" y1="' + c + '" x2="' + c + '" y2="' + (c - R + 30) + '" stroke="' + col + '" stroke-width="7" stroke-linecap="round"/><polygon points="' + (c - 15) + ',' + (c - R + 32) + ' ' + (c + 15) + ',' + (c - R + 32) + ' ' + c + ',' + (c - R + 6) + '" fill="' + col + '"/></g>'; };
+      var hub = '<circle cx="' + c + '" cy="' + c + '" r="7" fill="' + INK + '"/>', steps = [], path = [NESW[v.from]];
+      for (var i = 1; i <= v.q; i++) path.push(NESW[(v.from + v.dir * i + 4) % 4]);
+      steps.push({ text: 'See where the arrow starts.', change: NESW[v.from], say: 'The arrow faces ' + NESW[v.from] + '.' });
+      steps.push({ text: v.dir > 0 ? 'Clockwise: turn the way a clock turns.' : 'Counterclockwise: turn the other way from a clock.', change: v.dir > 0 ? 'N, E, S, W' : 'N, W, S, E', say: 'Show the turn with your finger.' });
+      steps.push({ text: 'A ' + TURN[v.q] + ' turn is ' + v.q + (v.q === 1 ? ' step' : ' steps') + '.', change: path.join(' → '), say: 'Each quarter turn is one step around the circle.' });
+      steps.push({ text: 'Circle ' + NESW[end] + '.', change: NESW[end], say: 'Now the arrow faces ' + NESW[end] + '.' });
+      var why = NESW.map(function (w, j) { return j === end ? '' : j === v.from ? 'the arrow did not turn' : v.q !== 2 && j === back ? 'turned the wrong way' : 'turned too far or not far enough'; });
+      return { prompt: 'The arrow makes a ' + TURN[v.q] + ' turn ' + way + '. Which way does it face now? Circle it.', frame: '', picture: svgWrap(2 * c, 2 * c, body + arrow(v.from, BLUE) + hub, 'an arrow in a circle'), ans: [NESW[end]], steps: steps,
+        mistake: NESW.map(function (w, j) { return why[j] ? w + ' = ' + why[j] : ''; }).filter(Boolean).join('; ') + '.',
+        choices: { style: 'circle', items: NESW.slice(), right: end, why: why }, meta: { max: v.q } };
     }
   });
 

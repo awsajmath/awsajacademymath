@@ -74,6 +74,28 @@ module.exports = {
       return { answer: [p.choices.items[correct[0]]], correct, score: [boxes.length, Math.max.apply(null, kinds)] };
     },
 
+    pk_pattern(p, H) {
+      // the row of pictures: the shortest part that repeats all along it gives the next picture; one choice shows it
+      const row = [...part(p.picture, 'row').matchAll(/data-item="(\w+)"/g)].map((m) => m[1]);
+      const ch = [...p.picture.matchAll(/data-choice="(\w+)"/g)].map((m) => m[1]);
+      H.ok(p.prompt === 'Circle what comes next.' && row.length >= 4 && ch.length >= 2 && new Set(ch).size === ch.length, 'pk_pattern: a row and different choices');
+      H.ok(ch.length === p.choices.items.length && ch.every((c, i) => p.choices.items[i] === 'the ' + c), 'pk_pattern: one name for each choice');
+      let u = 1;
+      while (!row.every((x, i) => i < u || x === row[i - u])) u++;
+      H.ok(u >= 2 && u <= 3 && row.length > u + 1, 'pk_pattern: a part of 2 or 3 pictures repeats');
+      const next = row[row.length - u], correct = ch.map((c, i) => (c === next ? i : -1)).filter((i) => i >= 0);
+      return { answer: ['the ' + next], correct, score: [u, new Set(row).size, ch.length] };
+    },
+
+    pk_turn(p, H) {
+      const m = /^The arrow makes a (quarter|half|three-quarter) turn (clockwise|counterclockwise)\. Which way does it face now\? Circle it\.$/.exec(p.prompt);
+      const a = [...p.picture.matchAll(/data-arrow="1" transform="rotate\((\d+) /g)].map((x) => +x[1]);
+      H.ok(!!m && a.length === 1 && a[0] % 90 === 0, 'pk_turn: the question; one arrow');
+      const deg = { quarter: 90, half: 180, 'three-quarter': 270 }[m[1]] * (m[2] === 'clockwise' ? 1 : -1);
+      const want = { 0: 'N', 90: 'E', 180: 'S', 270: 'W' }[(a[0] + deg + 360) % 360];
+      return { answer: [want], correct: p.choices.items.map((x, i) => (x === want ? i : -1)).filter((i) => i >= 0), score: [m[1] === 'quarter' && deg > 0 ? 0 : m[1] === 'half' ? 1 : deg < 0 ? 2 : 3] };
+    },
+
     pv_cmpexpr(p, H) {
       H.ok(p.prompt === 'Write <, > or =.', 'pv_cmpexpr: the question');
       const U = { one: 1, ones: 1, ten: 10, tens: 10, hundred: 100, hundreds: 100 };
@@ -139,6 +161,8 @@ module.exports = {
       { ask: 'count', form: 'circle' }, { ask: 'count', form: 'circle', q: 'all' }, { ask: 'count', form: 'circle', q: 'how' }, { ask: 'fold' }],
     pk_drawcmp: [{ q: 'more' }, { q: 'you' }, { q: 'fewer' }, { q: 'moredots' }, { q: 'same' }, { q: 'dice' }, { q: 'more', obj: 'cubes' }, { q: 'fewer', obj: 'counters' }],
     pk_lunch: [{ q: 'pick' }],
+    pk_pattern: [{}],
+    pk_turn: [{}],
     pv_cmpexpr: [{ kinds: 'sn uu', grades: 'G1' }, { kinds: 'ns sn ss', grades: 'G1' }, { kinds: 'ns', grades: 'G2' }, { kinds: 'sn' }, { kinds: 'nn sn', grades: 'G4' }, { kinds: 'nn sn', x: 1, grades: 'G4' }],
     pk_drawfor: [{ q: 'cake' }, { q: 'each', pair: 'bird' }, { q: 'each', pair: 'cat' }, { q: 'story', obj: 'cars' }, { q: 'story', obj: 'candies', lead2: 'has' }]
   }
