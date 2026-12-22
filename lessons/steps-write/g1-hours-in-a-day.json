@@ -319,14 +319,14 @@
    "12 + 12 is double 12.",
    "12 is 10 and 2.",
    "Double 10 is 20. Double 2 is 4.",
-   "20 + 4 = 24.",
+   "Add the two doubles: 20 + 4.",
    "So 12 + 12 = 24."
   ],
   "why": "We double the tens and double the ones, then add them.",
   "say": [
    "Double 10 is 20.",
    "Double 2 is 4.",
-   "12 + 12 = 24."
+   "Add the two doubles."
   ],
   "answer": "12 + 12 = 24."
  }

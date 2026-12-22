@@ -289,15 +289,16 @@
  "pre-1": {
   "goal": "We find: how many wholes are in 9/4.",
   "steps": [
-   "9 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 1 fourth is left.",
-   "So there are 2 wholes in 9/4 (9/4 = 2 1/4)."
+   "9/4 is 9 fourths. 4 fourths make 1 whole.",
+   "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 2 full bars. There are 2 wholes in 9/4."
   ],
-  "why": "4 fourths make 1 whole, so we count the full groups of 4 fourths.",
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
   "say": [
    "4 fourths make 1 whole.",
-   "8 fourths make 2 wholes.",
-   "There are 2 wholes."
+   "Count the full bars.",
+   "2 wholes."
   ],
   "answer": "2 wholes (9/4 = 2 1/4)."
  }

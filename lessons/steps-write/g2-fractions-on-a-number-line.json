@@ -63,15 +63,14 @@
  "exit-0": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals from 0 to 1: 4.",
-   "Count the gaps, not the marks.",
-   "4 equal intervals make 1 whole. Each one is 1 out of 4.",
-   "So each interval is 1/4."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "Count the gaps, not the marks. The equal gaps fill 1 whole.",
+   "So there are 4 equal intervals. Each one is 1 out of 4: each interval is 1/4."
   ],
-  "why": "The whole from 0 to 1 is split into 4 equal parts, so each part is 1 fourth.",
+  "why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth.",
   "say": [
    "I count the gaps.",
-   "4 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/4."
   ],
   "answer": "1/4",
@@ -81,14 +80,14 @@
   "goal": "We find: how many lines go inside 0 and 1.",
   "steps": [
    "Draw a line from 0 to 1 with 5 equal intervals.",
-   "Each line inside ends one part. The last part ends at 1.",
-   "Count the lines inside: 1, 2, 3, 4.",
-   "So 4 lines go inside 0 and 1."
+   "The lines at 0 and 1 are the ends, not inside.",
+   "Count the lines inside, between 0 and 1.",
+   "So 1, 2, 3, 4. 4 lines go inside 0 and 1."
   ],
-  "why": "The lines at 0 and 1 are the ends, so the lines inside are 1 less than the parts.",
+  "why": "The lines at 0 and 1 are the ends. The lines inside are 1 less than the parts.",
   "say": [
-   "5 parts need 4 lines.",
-   "Do not count the ends."
+   "Do not count the ends.",
+   "Count the lines inside."
   ],
   "answer": "4 lines",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -96,15 +95,14 @@
  "ido-0": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 4 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 4.",
-   "So each interval is 1/4."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 4 equal intervals. Each one is 1 out of 4: each interval is 1/4."
   ],
-  "why": "The whole from 0 to 1 is split into 4 equal parts, so each part is 1 fourth.",
+  "why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth.",
   "say": [
    "I count the gaps.",
-   "4 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/4."
   ],
   "answer": "1/4 (4 equal parts)",
@@ -113,15 +111,14 @@
  "ido-1": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 5 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 5.",
-   "So each interval is 1/5."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 5 equal intervals. Each one is 1 out of 5: each interval is 1/5."
   ],
-  "why": "The whole from 0 to 1 is split into 5 equal parts, so each part is 1 fifth.",
+  "why": "The whole from 0 to 1 is split into 5 equal parts. Each part is 1 fifth.",
   "say": [
    "I count the gaps.",
-   "5 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/5."
   ],
   "answer": "1/5 (5 equal parts)",
@@ -130,15 +127,14 @@
  "wedo-1": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 8 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 8.",
-   "So each interval is 1/8."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 8 equal intervals. Each one is 1 out of 8: each interval is 1/8."
   ],
-  "why": "The whole from 0 to 1 is split into 8 equal parts, so each part is 1 eighth.",
+  "why": "The whole from 0 to 1 is split into 8 equal parts. Each part is 1 eighth.",
   "say": [
    "I count the gaps.",
-   "8 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/8."
   ],
   "answer": "1/8 (8 equal parts)",
@@ -147,15 +143,14 @@
  "youdo-0": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 6 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 6.",
-   "So each interval is 1/6."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 6 equal intervals. Each one is 1 out of 6: each interval is 1/6."
   ],
-  "why": "The whole from 0 to 1 is split into 6 equal parts, so each part is 1 sixth.",
+  "why": "The whole from 0 to 1 is split into 6 equal parts. Each part is 1 sixth.",
   "say": [
    "I count the gaps.",
-   "6 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/6."
   ],
   "answer": "1/6 (6 equal parts)",
@@ -164,15 +159,14 @@
  "youdo-2": {
   "goal": "We find: the fraction for each interval.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 10 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 10.",
-   "So each interval is 1/10."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 10 equal intervals. Each one is 1 out of 10: each interval is 1/10."
   ],
-  "why": "The whole from 0 to 1 is split into 10 equal parts, so each part is 1 tenth.",
+  "why": "The whole from 0 to 1 is split into 10 equal parts. Each part is 1 tenth.",
   "say": [
    "I count the gaps.",
-   "10 equal parts.",
+   "Equal gaps fill 1 whole.",
    "Each interval is 1/10."
   ],
   "answer": "1/10",
@@ -181,14 +175,13 @@
  "wedo-0": {
   "goal": "We find: the fraction over each interval.",
   "steps": [
-   "Count the intervals from 0 to 1: 3.",
+   "Count the intervals from 0 to 1. Touch each one.",
    "The intervals are equal and make 1 whole.",
-   "Each one is 1 out of 3.",
-   "So write 1/3 over each interval."
+   "So there are 3 intervals. Each one is 1 out of 3. Write 1/3 over each interval."
   ],
-  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "why": "Every interval is the same size. Every interval gets the same fraction.",
   "say": [
-   "3 equal gaps.",
+   "Count the gaps.",
    "Same size, same fraction.",
    "Each interval is 1/3."
   ],
@@ -198,14 +191,13 @@
  "youdo-1": {
   "goal": "We find: the fraction over each interval.",
   "steps": [
-   "Count the intervals from 0 to 1: 2.",
+   "Count the intervals from 0 to 1. Touch each one.",
    "The intervals are equal and make 1 whole.",
-   "Each one is 1 out of 2.",
-   "So write 1/2 over each interval."
+   "So there are 2 intervals. Each one is 1 out of 2. Write 1/2 over each interval."
   ],
-  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "why": "Every interval is the same size. Every interval gets the same fraction.",
   "say": [
-   "2 equal gaps.",
+   "Count the gaps.",
    "Same size, same fraction.",
    "Each interval is 1/2."
   ],

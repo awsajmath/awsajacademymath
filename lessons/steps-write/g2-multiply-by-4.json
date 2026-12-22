@@ -78,17 +78,16 @@
   "answer": "The numbers are 8, 12, 16."
  },
  "pre-1": {
-  "goal": "We find: double 6 = ?",
+  "goal": "We find: double 6.",
   "steps": [
-   "Double means 2 groups of the same number.",
    "Double 6 is 6 + 6.",
-   "Count on 6 from 6: 7, 8, 9, 10, 11, 12.",
-   "So double 6 = 12."
+   "Count 6 dots. Count on 6 more: 7, 8, 9, 10, 11, 12.",
+   "So double 6 is 12."
   ],
   "why": "2 groups of 6 make 12.",
   "say": [
-   "Double is 2 groups.",
-   "6 + 6 = 12.",
+   "Double 6 is 6 + 6.",
+   "6 and 6 more.",
    "Double 6 is 12."
   ],
   "answer": "Double 6 is 12."

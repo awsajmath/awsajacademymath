@@ -108,20 +108,20 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: how many beads?",
+  "goal": "We find: how many beads.",
   "steps": [
-   "The 10 red beads are 1 ten.",
-   "Count on the white beads from 10.",
-   "Write 1 for the ten, then the ones digit.",
+   "The 10 red beads are 1 ten: say 10.",
+   "Count on the white beads: 11, 12, 13, 14, 15.",
+   "1 ten and 5 ones. Write the ten first, then the ones.",
    "So there are 15 beads."
   ],
-  "why": "10 and 5 more is 15.",
+  "why": "10 red beads and 5 more make 15.",
   "say": [
    "10 red beads: 1 ten.",
    "Count on the white beads.",
    "There are 15 beads."
   ],
-  "answer": "There are 15 beads.",
+  "answer": "15",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
@@ -193,66 +193,70 @@
  "youdo-0": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 6 more is 16."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16.",
+   "1 ten and 6 ones. Write the ten first, then the ones.",
+   "So the number is 16."
   ],
-  "why": "1 ten is 10. 6 more ones make 16.",
+  "why": "A full ten frame is 10. 10 and 6 more make 16.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 6 more is 16."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 6 ones: 16."
   ],
-  "answer": "10 and 6 more is 16.",
+  "answer": "16",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 5 more is 15."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15.",
+   "1 ten and 5 ones. Write the ten first, then the ones.",
+   "So the number is 15."
   ],
-  "why": "1 ten is 10. 5 more ones make 15.",
+  "why": "A full ten frame is 10. 10 and 5 more make 15.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 5 more is 15."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 5 ones: 15."
   ],
-  "answer": "10 and 5 more is 15.",
+  "answer": "15",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
-  "goal": "We find: the number the rod and cubes show.",
+  "goal": "We find: the number shown by the rod and the cubes.",
   "steps": [
-   "1 ten is 10.",
-   "Count on the cubes from 10.",
-   "So 1 ten is 10. 4 more ones: 14."
+   "The rod is 1 ten: say 10.",
+   "Count on the single cubes: 11, 12, 13, 14.",
+   "1 ten and 4 ones. Write the ten first, then the ones.",
+   "So the number is 14."
   ],
-  "why": "1 ten is 10. 4 more ones make 14.",
+  "why": "A ten rod and 4 cubes make 14.",
   "say": [
-   "1 ten is 10.",
-   "Then count on the ones.",
-   "1 ten and 4 ones is 14."
+   "A rod is 1 ten.",
+   "Count on the cubes.",
+   "1 ten, 4 ones: 14."
   ],
-  "answer": "1 ten and 4 ones is 14.",
+  "answer": "14",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 4 more is 14."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14.",
+   "1 ten and 4 ones. Write the ten first, then the ones.",
+   "So the number is 14."
   ],
-  "why": "1 ten is 10. 4 more ones make 14.",
+  "why": "A full ten frame is 10. 10 and 4 more make 14.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 4 more is 14."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 4 ones: 14."
   ],
-  "answer": "10 and 4 more is 14.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+  "answer": "14",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "youdo-4": {
   "goal": "We decide: which number is fifteen?",
@@ -304,17 +308,17 @@
   "answer": "15 is 10 and 5."
  },
  "youdo-7": {
-  "goal": "We find: how to draw 16 on ten frames.",
+  "goal": "We find: how to draw 16, and how many ones go with the 10.",
   "steps": [
-   "10 counters are there: the full frame.",
-   "16 is 10 and some ones.",
-   "Draw the ones in the next frame.",
-   "So draw 6 counters. 16 is 10 and 6."
+   "The first frame is full: say 10.",
+   "Count on to 16: 11, 12, 13, 14, 15, 16.",
+   "Draw 1 dot in the next frame for each number after 10.",
+   "So draw 6 counters in the next frame. 16 is 10 and 6."
   ],
   "why": "10 and 6 more is 16.",
   "say": [
-   "10 are there.",
-   "Draw the ones.",
+   "The full frame is 10.",
+   "Count on to 16.",
    "16 is 10 and 6."
   ],
   "answer": "Draw 6 counters. 16 is 10 and 6."
@@ -372,7 +376,7 @@
   "goal": "We find: double 2.",
   "steps": [
    "Double 2 is 2 + 2.",
-   "Count 2 dots, then 2 more: 4.",
+   "Count 2 dots. Count on 2 more: 3, 4.",
    "So double 2 is 4."
   ],
   "why": "Double means the same number again: 2 and 2 more.",

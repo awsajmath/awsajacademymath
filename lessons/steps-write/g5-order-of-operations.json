@@ -182,10 +182,10 @@
   "steps": [
    "× comes before +. Multiply first.",
    "9 × 13 = 117.",
-   "Then add 25: 25 + 117 = 142.",
-   "So 25 + 9 × 13 = 142."
+   "Then add 25 and 117.",
+   "So 25 + 117 = 142. 25 + 9 × 13 = 142."
   ],
-  "why": "× and ÷ come before + and −, so we multiply 9 × 13 first.",
+  "why": "× and ÷ come before + and −. We multiply 9 × 13 first.",
   "say": [
    "Multiply before you add.",
    "9 × 13 = 117.",
@@ -195,12 +195,14 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: how many apples? 6 × (5 + 1).",
+  "goal": "We find: how many apples Dhiyab has.",
   "steps": [
-   "Each bag gets 1 more apple, so each bag has 5 + 1.",
+   "Read the story two times.",
+   "Circle 6, 5 and 1.",
+   "Each bag has 5 + 1 apples. The story is 6 × (5 + 1).",
    "Work out 5 + 1 first. It is inside the ( ): 6.",
-   "Then 6 × 6 = 36.",
-   "So 6 × (5 + 1) = 36. There are 36 apples."
+   "Then multiply 6 by 6.",
+   "So 6 × 6 = 36. There are 36 apples."
   ],
   "why": "Each of the 6 bags gets 1 more apple. 6 × 5 + 1 would add only 1 apple.",
   "say": [
@@ -216,10 +218,10 @@
   "steps": [
    "− and + are on the same level. Go from left to right.",
    "Start on the left: 8 − 3 = 5.",
-   "Then 5 + 2 = 7.",
-   "So 8 − 3 + 2 = 7."
+   "Then add 5 and 2.",
+   "So 5 + 2 = 7. 8 − 3 + 2 = 7."
   ],
-  "why": "+ and − are on the same level, so we work from left to right.",
+  "why": "+ and − are on the same level. We work from left to right.",
   "say": [
    "Same level: left to right.",
    "8 − 3 = 5.",
@@ -233,8 +235,8 @@
    "The signs are × and +. There are brackets.",
    "Brackets first: step 1 is 2 + 1.",
    "Step 1: 2 + 1 = 3.",
-   "Step 2: 3 × 3 = 9.",
-   "So 3 × (2 + 1) = 9."
+   "Step 2: multiply 3 by 3.",
+   "So step 2: 3 × 3 = 9. 3 × (2 + 1) = 9."
   ],
   "why": "Brackets come first in the order, then × and ÷, then + and −.",
   "say": [
@@ -251,10 +253,10 @@
    "The signs are − and ÷. There are no brackets.",
    "÷ comes before −: step 1 is 12 ÷ 4.",
    "Step 1: 12 ÷ 4 = 3.",
-   "Step 2: 20 − 3 = 17.",
-   "So the value of 20 − 12 ÷ 4 is 17."
+   "Step 2: take 3 away from 20.",
+   "So step 2: 20 − 3 = 17. 20 − 12 ÷ 4 = 17."
   ],
-  "why": "× and ÷ come before + and −, so we divide first.",
+  "why": "× and ÷ come before + and −. We divide first.",
   "say": [
    "÷ comes before −.",
    "12 ÷ 4 = 3.",
@@ -269,10 +271,10 @@
    "The signs are − and +. There are no brackets.",
    "− and + are on the same level. Go from left to right.",
    "Step 1: 10 − 3 = 7.",
-   "Step 2: 7 + 4 = 11.",
-   "So 10 − 3 + 4 = 11."
+   "Step 2: add 7 and 4.",
+   "So step 2: 7 + 4 = 11. 10 − 3 + 4 = 11."
   ],
-  "why": "+ and − are on the same level, so we work from left to right.",
+  "why": "+ and − are on the same level. We work from left to right.",
   "say": [
    "Same level: left to right.",
    "10 − 3 = 7.",
@@ -287,10 +289,10 @@
    "The signs are + and ×. There are no brackets.",
    "× comes before +: step 1 is 3 × 5.",
    "Step 1: 3 × 5 = 15.",
-   "Step 2: 4 + 15 = 19.",
-   "So 4 + 3 × 5 = 19."
+   "Step 2: add 4 and 15.",
+   "So step 2: 4 + 15 = 19. 4 + 3 × 5 = 19."
   ],
-  "why": "× comes before +, so we do not go left to right here.",
+  "why": "× comes before +. Here we do not go left to right.",
   "say": [
    "× comes before +.",
    "3 × 5 = 15.",
@@ -305,10 +307,10 @@
    "The signs are ÷ and −. There are brackets.",
    "Brackets first: step 1 is 17 − 8.",
    "Step 1: 17 − 8 = 9.",
-   "Step 2: 45 ÷ 9 = 5.",
-   "So 45 ÷ (17 − 8) = 5."
+   "Step 2: divide 45 by 9.",
+   "So step 2: 45 ÷ 9 = 5. 45 ÷ (17 − 8) = 5."
   ],
-  "why": "Brackets come first, so the ÷ waits until 17 − 8 is one number.",
+  "why": "Brackets come first. The ÷ waits until 17 − 8 is one number.",
   "say": [
    "Brackets come first.",
    "17 − 8 = 9.",
@@ -323,10 +325,10 @@
    "The signs are + and ×. There are brackets.",
    "Brackets first: step 1 is 4 + 3.",
    "Step 1: 4 + 3 = 7.",
-   "Step 2: 7 × 5 = 35.",
-   "So (4 + 3) × 5 = 35."
+   "Step 2: multiply 7 by 5.",
+   "So step 2: 7 × 5 = 35. (4 + 3) × 5 = 35."
   ],
-  "why": "Brackets come first, so we add 4 + 3 before we multiply.",
+  "why": "Brackets come first. We add 4 + 3 before we multiply.",
   "say": [
    "Brackets come first.",
    "4 + 3 = 7.",

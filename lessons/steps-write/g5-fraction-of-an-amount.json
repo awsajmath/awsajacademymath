@@ -319,14 +319,15 @@
  "warm-2": {
   "goal": "We find: 11/4 as a mixed number.",
   "steps": [
-   "11 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 3 fourths are left.",
-   "So 11/4 = 2 3/4."
+   "11/4 is 11 fourths. 4 fourths make 1 whole.",
+   "Shade 11 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 2 full bars and 3 fourths left over. 11/4 = 2 3/4."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "2 wholes, 3 left.",
+   "Ring the wholes, count the rest.",
    "11/4 = 2 3/4."
   ],
   "answer": "11/4 = 2 3/4."

@@ -17,11 +17,11 @@
   "note": "The answer key is empty; the answer 10 is from the guide."
  },
  "exit-1": {
-  "goal": "We find: the missing number in 4 is half of ?",
+  "goal": "We find: the whole that 4 is half of.",
   "steps": [
-   "4 is 1 of 2 equal groups.",
-   "Make the other group: 4 more.",
-   "Count both groups: 4 and 4 make 8.",
+   "Both halves are 4. The whole is 4 + 4.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
    "So 4 is half of 8."
   ],
   "why": "4 and 4 make 8, so 4 is 1 of 2 equal groups of 8.",
@@ -54,19 +54,18 @@
  "wedo-0": {
   "goal": "We find: half of the 6 crayons.",
   "steps": [
-   "Count the crayons: 6.",
-   "Share 6 into 2 equal groups: 3 and 3.",
-   "Circle 1 group: 3 crayons.",
-   "Check: 3 circled, 3 not circled. Equal.",
+   "Draw 6 dots. Draw 2 circles.",
+   "Share the dots into the circles, 1 at a time.",
+   "Count the dots in 1 circle.",
    "So circle 3 crayons. Half of 6 is 3."
   ],
-  "why": "6 shared into 2 equal groups is 3 and 3, and 1 group is half.",
+  "why": "Half is 1 of 2 equal groups. Check: the 2 circles have the same number of dots.",
   "say": [
    "Half is 1 of 2 equal groups.",
-   "3 and 3 are equal.",
+   "1 at a time.",
    "Half of 6 is 3."
   ],
-  "answer": "Circle 3 crayons: half of 6 is 3."
+  "answer": "Circle 3 crayons. Half of 6 is 3."
  },
  "wedo-1": {
   "goal": "We find: half of the 4 counters.",
@@ -102,11 +101,11 @@
   "answer": "Half of 10 is 5."
  },
  "wedo-3": {
-  "goal": "We find: the missing number in 7 is half of ?",
+  "goal": "We find: the whole that 7 is half of.",
   "steps": [
-   "7 is 1 of 2 equal groups.",
-   "Make the other group: 7 more.",
-   "Count both groups: 7 and 7 make 14.",
+   "Both halves are 7. The whole is 7 + 7.",
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "Count the top frame: 7. Count on in the bottom frame: 8, 9, 10, 11, 12, 13, 14.",
    "So 7 is half of 14."
   ],
   "why": "7 and 7 make 14, so 7 is 1 of 2 equal groups of 14.",
@@ -202,11 +201,11 @@
   "answer": "Half of 16 is 8."
  },
  "youdo-5": {
-  "goal": "We find: the missing number in 5 is half of ?",
+  "goal": "We find: the whole that 5 is half of.",
   "steps": [
-   "5 is 1 of 2 equal groups.",
-   "Make the other group: 5 more.",
-   "Count both groups: 5 and 5 make 10.",
+   "Both halves are 5. The whole is 5 + 5.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
    "So 5 is half of 10."
   ],
   "why": "5 and 5 make 10, so 5 is 1 of 2 equal groups of 10.",
@@ -235,11 +234,11 @@
   "answer": "False: half of 8 is 4."
  },
  "youdo-7": {
-  "goal": "We find: the missing number in 6 is half of ?",
+  "goal": "We find: the whole that 6 is half of.",
   "steps": [
-   "6 is 1 of 2 equal groups.",
-   "Make the other group: 6 more.",
-   "Count both groups: 6 and 6 make 12.",
+   "Both halves are 6. The whole is 6 + 6.",
+   "Draw 2 ten frames, one under the other. Draw 6 dots in each.",
+   "Count the top frame: 6. Count on in the bottom frame: 7, 8, 9, 10, 11, 12.",
    "So 6 is half of 12."
   ],
   "why": "6 and 6 make 12, so 6 is 1 of 2 equal groups of 12.",
@@ -286,7 +285,7 @@
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 is 3 + 3.",
-   "Count 3 dots, then 3 more: 6.",
+   "Count 3 dots. Count on 3 more: 4, 5, 6.",
    "So double 3 is 6."
   ],
   "why": "Double means the same number again: 3 and 3 more.",
@@ -301,7 +300,7 @@
   "goal": "We find: double 5.",
   "steps": [
    "Double 5 is 5 + 5.",
-   "Count 5 dots, then 5 more: 10.",
+   "Count 5 dots. Count on 5 more: 6, 7, 8, 9, 10.",
    "So double 5 is 10."
   ],
   "why": "Double means the same number again: 5 and 5 more.",

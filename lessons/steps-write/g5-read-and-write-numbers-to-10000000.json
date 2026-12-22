@@ -116,9 +116,9 @@
  "ido-1": {
   "goal": "We find: two million, forty-six thousand, one hundred forty-three in digits.",
   "steps": [
-   "Write 2 in the millions.",
-   "Thousands part: 0, 4, 6.",
-   "Ones part: 1, 4, 3.",
+   "Two million: write 2.",
+   "Forty-six thousand needs 3 digits: 0, 4, 6.",
+   "One hundred forty-three: write 143.",
    "So the number is 2,046,143."
   ],
   "why": "Each group after a comma has 3 digits.",
@@ -133,8 +133,7 @@
   "goal": "We find: the value of the 2 in 2,046,143.",
   "steps": [
    "Write 2,046,143 in a place value chart.",
-   "The 2 is in the millions place.",
-   "2 millions is 2,000,000.",
+   "Ring the 2. It is in the millions place.",
    "So the 2 is worth 2,000,000."
   ],
   "why": "The 2 is in the millions place, so it is worth 2 millions.",
@@ -279,9 +278,9 @@
  "youdo-3": {
   "goal": "We find: four million, two hundred thousand, sixty in digits.",
   "steps": [
-   "Millions: 4.",
-   "Thousands: 200.",
-   "Ones: 060.",
+   "Four million: write 4.",
+   "Two hundred thousand: write 200.",
+   "Sixty needs 3 digits: 0, 6, 0.",
    "So the number is 4,200,060."
   ],
   "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
@@ -299,7 +298,7 @@
    "3 millions is 3,000,000. 7 hundred thousands is 700,000.",
    "4 thousands is 4,000. 2 hundreds is 200.",
    "1 ten is 10. 5 ones is 5.",
-   "A 0 digit gets no part: ten thousands.",
+   "The ten thousands digit is 0: it gets no part.",
    "So 3,704,215 = 3,000,000 + 700,000 + 4,000 + 200 + 10 + 5."
   ],
   "why": "Each digit is worth its place, so the parts add up to 3,704,215.",

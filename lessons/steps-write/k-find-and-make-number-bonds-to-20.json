@@ -15,17 +15,17 @@
   "answer": "There are 8 counters."
  },
  "warm-1": {
-  "goal": "We find: double 4 is ?",
+  "goal": "We find: double 4.",
   "steps": [
-   "Double means 2 groups the same.",
-   "Count 4 in one frame.",
-   "Count on 4 more: 5, 6, 7, 8.",
+   "Double 4 is 4 + 4.",
+   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "4 and 4 make 8.",
   "say": [
-   "Double means 2 groups the same.",
-   "4 and 4 make 8."
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
   ],
   "answer": "Double 4 is 8."
  },
@@ -206,15 +206,15 @@
  "youdo-0": {
   "goal": "We find: 12 + 8 = ?",
   "steps": [
-   "Count the red: 12.",
-   "Count the yellow: 8.",
-   "2 and 8 make 10. Both frames are full.",
-   "So 12 + 8 = 20."
+   "12 is a full ten frame and 2 more. Count the yellow: 8.",
+   "Look at the ones: 2 + 8. They make 10.",
+   "The ones fill the second ten frame. Count the full frames in tens.",
+   "So 10, 20. 12 + 8 = 20."
   ],
-  "why": "2 + 8 = 10, so 12 + 8 = 20.",
+  "why": "2 + 8 = 10. The ones make a new ten. 1 ten and 1 more ten make 20.",
   "say": [
    "2 and 8 make 10.",
-   "12 and 8 fill 2 frames.",
+   "Count the full frames.",
    "12 + 8 = 20."
   ],
   "answer": "12 + 8 = 20."

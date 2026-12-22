@@ -310,15 +310,16 @@
   "goal": "We find: 345 + 128.",
   "steps": [
    "Write 345 and 128 in columns, ones under ones.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 4 + 2 + the exchanged 1 = 7.",
-   "So hundreds: 3 + 1 = 4. 345 + 128 = 473."
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "Hundreds: 3 + 1 = 4. Write 4.",
+   "So 345 + 128 = 473."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "345 + 128 = 473."
   ],
   "answer": "345 + 128 = 473."

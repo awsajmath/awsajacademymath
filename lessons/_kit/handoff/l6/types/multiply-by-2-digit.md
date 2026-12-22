@@ -2,337 +2,536 @@
 
 56 problems in 14 lessons (by grade: G4 39, G5 17). Template: lessons/player/cpa_types.js, multiply-by-2-digit. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
 
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-multiply-by-2-digit/REPORT.md, all 6 L6 faults.
+- Estimate is its own first step: "Estimate first: 40 × 20."
+- Column: "Multiply 67 by the ones: 67 × 4. Start with the ones digit." / "Write each digit in its column on the first row." (+ " Exchange when you get 10 or more." only when an exchange happens) / "Now multiply 67 by the tens: 67 × 20. Write 0 in the ones place first." / "Then multiply 67 by 2 on the second row." / "Add the 2 rows." / "Is it close to the estimate?" / "So write the number." The last step never adds.
+- Stories: "Read the story two times." / "Circle 28 and 52." / "Draw the bar: 28 equal parts of 52." (story bar); never "The story is 52 × 28."
+- Split kind and the card's bar model: a full-width bar (342 | × 10 | × 2), "Add the 2 parts.", "So write the number."
+- Area: split step, "Draw a grid", "Multiply in each box", "Add the 4 parts", So. Grid boxes sized to fit the numbers.
+- Make it: 2-digit with rods and cubes (exchange sentence only when 10 or more); 3 and 4 digit in 6 steps with place value counters and "Make each counter 10 times bigger: move it 1 place to the left. That is 342 × 10." (chart with arrows).
+
+## Claims (21 Dec): 56 (G4 39, G5 17), unchanged
+- Not added: g4-multiply-a-2-digit-number-by-a-2-digit-number youdo-7: the numbers are only in the guide's tool, not on the slide.
+
+## Left out
+- See Claims.
+
+## Card faults (lesson data, for Tim)
+- None found.
+
+## Questions for Tim
+- None.
 
 ## g4-multiply-a-2-digit-number-by-a-2-digit-number
 - **ido-0** (full): 32 × 21
   - M: Make a rectangle 32 wide and 21 tall with base ten. Put 32 along the top and 21 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
   - S: Write 32 with 21 under it. Line up the ones.
-  - S: Multiply 32 by the ones: 32 × 1. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 32 by the tens: 32 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 32 by the ones: 32 × 1. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 32 by the tens: 32 × 20. Write 0 in the ones place first.
+  - S: Then multiply 32 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **wedo-0** (full): Estimate first: 40 × 20. Then work out 35 × 23.
   - M: Make a rectangle 35 wide and 23 tall with base ten. Put 35 along the top and 23 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Estimate first: 40 × 20. Write 35 with 23 under it. Line up the ones.
-  - S: Multiply 35 by the ones: 35 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 35 by the tens: 35 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer. Check it is close to the estimate.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Estimate first: 40 × 20.
+  - S: Write 35 with 23 under it. Line up the ones.
+  - S: Multiply 35 by the ones: 35 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 35 by the tens: 35 × 20. Write 0 in the ones place first.
+  - S: Then multiply 35 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: Is it close to the estimate?
+  - S: So write the number.
 - **youdo-3** (line): ★★ 45 × 32
   - M: Make a rectangle 45 wide and 32 tall with base ten. Put 45 along the top and 32 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
   - S: Write 45 with 32 under it. Line up the ones.
-  - S: Multiply 45 by the ones: 45 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 45 by the tens: 45 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 45 by the ones: 45 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 45 by the tens: 45 × 30. Write 0 in the ones place first.
+  - S: Then multiply 45 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-6** (line): ★★★ A school trip uses 28 buses. Each bus holds 52 students. How many students can go?
   - M: Make a rectangle 52 wide and 28 tall with base ten. Put 52 along the top and 28 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: The story is 52 × 28. Write 52 with 28 under it. Line up the ones.
-  - S: Multiply 52 by the ones: 52 × 8. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 52 by the tens: 52 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Read the story two times.
+  - S: Circle 28 and 52.
+  - S: Draw the bar: 28 equal parts of 52.
+  - S: Write 52 with 28 under it. Line up the ones.
+  - S: Multiply 52 by the ones: 52 × 8. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 52 by the tens: 52 × 20. Write 0 in the ones place first.
+  - S: Then multiply 52 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-0** (pill): Work out 23 × 14. Use the column method.
   - M: Make a rectangle 23 wide and 14 tall with base ten. Put 23 along the top and 14 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
   - S: Write 23 with 14 under it. Line up the ones.
-  - S: Multiply 23 by the ones: 23 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 23 by the tens: 23 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 23 by the ones: 23 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 23 by the tens: 23 × 10. Write 0 in the ones place first.
+  - S: Then multiply 23 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-1** (line): ★ Use the area model: 31 × 12. + + + =
   - M: Make a rectangle 31 wide and 12 tall with base ten. Put 31 along the top and 12 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 31: 30 + 1. Split 12: 10 + 2. Draw a grid: the parts of 31 on top, 10 and 2 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - S: Split 31: 30 + 1. Split 12: 10 + 2.
+  - S: Draw a grid: the parts of 31 on top, 10 and 2 at the side.
   - S: Multiply in each box: 30 × 10, 1 × 10, 30 × 2 and 1 × 2.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-2** (line): ★ 24 × 12
   - M: Make a rectangle 24 wide and 12 tall with base ten. Put 24 along the top and 12 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
   - S: Write 24 with 12 under it. Line up the ones.
-  - S: Multiply 24 by the ones: 24 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 24 by the tens: 24 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 24 by the ones: 24 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 24 by the tens: 24 × 10. Write 0 in the ones place first.
+  - S: Then multiply 24 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-4** (line): ★★ 67 × 24
   - M: Make a rectangle 67 wide and 24 tall with base ten. Put 67 along the top and 24 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
   - S: Write 67 with 24 under it. Line up the ones.
-  - S: Multiply 67 by the ones: 67 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 67 by the tens: 67 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 67 by the ones: 67 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 67 by the tens: 67 × 20. Write 0 in the ones place first.
+  - S: Then multiply 67 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model
 - **ido-1** (full): Find 26 × 15. Split both numbers.
   - M: Make a rectangle 26 wide and 15 tall with base ten. Put 26 along the top and 15 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 26: 20 + 6. Split 15: 10 + 5. Draw a grid: the parts of 26 on top, 10 and 5 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 26: 20 + 6. Split 15: 10 + 5.
+  - S: Draw a grid: the parts of 26 on top, 10 and 5 at the side.
   - S: Multiply in each box: 20 × 10, 6 × 10, 20 × 5 and 6 × 5.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **ido-2** (full): Find 14 × 21 in the area model.
   - M: Make a rectangle 14 wide and 21 tall with base ten. Put 14 along the top and 21 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 14: 10 + 4. Split 21: 20 + 1. Draw a grid: the parts of 14 on top, 20 and 1 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - S: Split 14: 10 + 4. Split 21: 20 + 1.
+  - S: Draw a grid: the parts of 14 on top, 20 and 1 at the side.
   - S: Multiply in each box: 10 × 20, 4 × 20, 10 × 1 and 4 × 1.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **wedo-0** (full): Find 42 × 32. Complete the area model. Total:
   - M: Make a rectangle 42 wide and 32 tall with base ten. Put 42 along the top and 32 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 42: 40 + 2. Split 32: 30 + 2. Draw a grid: the parts of 42 on top, 30 and 2 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 rods for 1 flat.
+  - S: Split 42: 40 + 2. Split 32: 30 + 2.
+  - S: Draw a grid: the parts of 42 on top, 30 and 2 at the side.
   - S: Multiply in each box: 40 × 30, 2 × 30, 40 × 2 and 2 × 2.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **wedo-1** (line): Find 34 × 23. Complete the area model. Total:
   - M: Make a rectangle 34 wide and 23 tall with base ten. Put 34 along the top and 23 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 34: 30 + 4. Split 23: 20 + 3. Draw a grid: the parts of 34 on top, 20 and 3 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 34: 30 + 4. Split 23: 20 + 3.
+  - S: Draw a grid: the parts of 34 on top, 20 and 3 at the side.
   - S: Multiply in each box: 30 × 20, 4 × 20, 30 × 3 and 4 × 3.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **wedo-3** (line): Multiply. 32 × 46 =
   - M: Make a rectangle 32 wide and 46 tall with base ten. Put 32 along the top and 46 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 32: 30 + 2. Split 46: 40 + 6. Draw a grid: the parts of 32 on top, 40 and 6 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 32: 30 + 2. Split 46: 40 + 6.
+  - S: Draw a grid: the parts of 32 on top, 40 and 6 at the side.
   - S: Multiply in each box: 30 × 40, 2 × 40, 30 × 6 and 2 × 6.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-0** (line): ★ Find 21 × 12. Complete the area model. Total:
   - M: Make a rectangle 21 wide and 12 tall with base ten. Put 21 along the top and 12 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 21: 20 + 1. Split 12: 10 + 2. Draw a grid: the parts of 21 on top, 10 and 2 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - S: Split 21: 20 + 1. Split 12: 10 + 2.
+  - S: Draw a grid: the parts of 21 on top, 10 and 2 at the side.
   - S: Multiply in each box: 20 × 10, 1 × 10, 20 × 2 and 1 × 2.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-1** (line): ★ Find 13 × 24. Complete the area model. Total:
   - M: Make a rectangle 13 wide and 24 tall with base ten. Put 13 along the top and 24 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 13: 10 + 3. Split 24: 20 + 4. Draw a grid: the parts of 13 on top, 20 and 4 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 13: 10 + 3. Split 24: 20 + 4.
+  - S: Draw a grid: the parts of 13 on top, 20 and 4 at the side.
   - S: Multiply in each box: 10 × 20, 3 × 20, 10 × 4 and 3 × 4.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-3** (line): ★★ 45 × 32 =
   - M: Make a rectangle 45 wide and 32 tall with base ten. Put 45 along the top and 32 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 45: 40 + 5. Split 32: 30 + 2. Draw a grid: the parts of 45 on top, 30 and 2 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 45: 40 + 5. Split 32: 30 + 2.
+  - S: Draw a grid: the parts of 45 on top, 30 and 2 at the side.
   - S: Multiply in each box: 40 × 30, 5 × 30, 40 × 2 and 5 × 2.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-4** (line): ★★ A hall has 32 rows of chairs. Each row has 26 chairs. Find how many chairs there are. chairs
   - M: Make a rectangle 26 wide and 32 tall with base ten. Put 26 along the top and 32 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: The story is 26 × 32. Split 26: 20 + 6. Split 32: 30 + 2. Draw a grid: the parts of 26 on top, 30 and 2 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Read the story two times.
+  - S: Circle 32 and 26.
+  - S: Draw the bar: 32 equal parts of 26.
+  - S: Split 26: 20 + 6. Split 32: 30 + 2.
+  - S: Draw a grid: the parts of 26 on top, 30 and 2 at the side.
   - S: Multiply in each box: 20 × 30, 6 × 30, 20 × 2 and 6 × 2.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **exit-0** (pill): Find 26 × 31. Complete the area model. Total:
   - M: Make a rectangle 26 wide and 31 tall with base ten. Put 26 along the top and 31 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 26: 20 + 6. Split 31: 30 + 1. Draw a grid: the parts of 26 on top, 30 and 1 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 rods for 1 flat.
+  - S: Split 26: 20 + 6. Split 31: 30 + 1.
+  - S: Draw a grid: the parts of 26 on top, 30 and 1 at the side.
   - S: Multiply in each box: 20 × 30, 6 × 30, 20 × 1 and 6 × 1.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 - **youdo-5** (line): ★★ 38 × 27 =
   - M: Make a rectangle 38 wide and 27 tall with base ten. Put 38 along the top and 27 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: Split 38: 30 + 8. Split 27: 20 + 7. Draw a grid: the parts of 38 on top, 20 and 7 at the side.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Split 38: 30 + 8. Split 27: 20 + 7.
+  - S: Draw a grid: the parts of 38 on top, 20 and 7 at the side.
   - S: Multiply in each box: 30 × 20, 8 × 20, 30 × 7 and 8 × 7.
-  - S: So add the 4 parts. Write the answer.
+  - S: Add the 4 parts.
+  - S: So write the number.
 
 ## g4-multiply-a-3-digit-number-by-a-2-digit-number
 - **ido-0** (full): Find 123 × 23. Use the column method.
   - M: Make 123 with place value counters.
   - M: Make 3 rows of 123. That is 123 × 3.
-  - M: Now make 2 rows of 123, then make each counter 10 times bigger: move it one place to the left. That is 123 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 123.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 123 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 123 with 23 under it. Line up the ones.
-  - S: Multiply 123 by the ones: 123 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 123 by the tens: 123 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 123 by the ones: 123 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 123 by the tens: 123 × 20. Write 0 in the ones place first.
+  - S: Then multiply 123 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **ido-1** (full): Find 326 × 32. Estimate first. Estimate: 300 × 30 =
   - M: Make 326 with place value counters.
   - M: Make 2 rows of 326. That is 326 × 2.
-  - M: Now make 3 rows of 326, then make each counter 10 times bigger: move it one place to the left. That is 326 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: Estimate first: 300 × 30. Write 326 with 32 under it. Line up the ones.
-  - S: Multiply 326 by the ones: 326 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 326 by the tens: 326 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer. Check it is close to the estimate.
+  - M: Now make 3 rows of 326.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 326 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Estimate first: 300 × 30.
+  - S: Write 326 with 32 under it. Line up the ones.
+  - S: Multiply 326 by the ones: 326 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 326 by the tens: 326 × 30. Write 0 in the ones place first.
+  - S: Then multiply 326 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: Is it close to the estimate?
+  - S: So write the number.
 - **wedo-0** (full): Find 214 × 32. Complete the column method.
   - M: Make 214 with place value counters.
   - M: Make 2 rows of 214. That is 214 × 2.
-  - M: Now make 3 rows of 214, then make each counter 10 times bigger: move it one place to the left. That is 214 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 3 rows of 214.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 214 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 214 with 32 under it. Line up the ones.
-  - S: Multiply 214 by the ones: 214 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 214 by the tens: 214 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 214 by the ones: 214 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 214 by the tens: 214 × 30. Write 0 in the ones place first.
+  - S: Then multiply 214 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-0** (line): ★ Find 112 × 23. Complete the column method.
   - M: Make 112 with place value counters.
   - M: Make 3 rows of 112. That is 112 × 3.
-  - M: Now make 2 rows of 112, then make each counter 10 times bigger: move it one place to the left. That is 112 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 112.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 112 × 20.
+  - M: Put all the counters together.
+  - M: Count what is in each place.
   - S: Write 112 with 23 under it. Line up the ones.
-  - S: Multiply 112 by the ones: 112 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 112 by the tens: 112 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 112 by the ones: 112 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 112 by the tens: 112 × 20. Write 0 in the ones place first.
+  - S: Then multiply 112 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-0** (pill): Find 231 × 13. Complete the column method.
   - M: Make 231 with place value counters.
   - M: Make 3 rows of 231. That is 231 × 3.
-  - M: Now make 1 row of 231, then make each counter 10 times bigger: move it one place to the left. That is 231 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 1 row of 231.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 231 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 231 with 13 under it. Line up the ones.
-  - S: Multiply 231 by the ones: 231 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 231 by the tens: 231 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 231 by the ones: 231 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 231 by the tens: 231 × 10. Write 0 in the ones place first.
+  - S: Then multiply 231 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-1** (line): ★ Find 243 × 12. Complete the column method.
   - M: Make 243 with place value counters.
   - M: Make 2 rows of 243. That is 243 × 2.
-  - M: Now make 1 row of 243, then make each counter 10 times bigger: move it one place to the left. That is 243 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 1 row of 243.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 243 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 243 with 12 under it. Line up the ones.
-  - S: Multiply 243 by the ones: 243 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 243 by the tens: 243 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 243 by the ones: 243 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 243 by the tens: 243 × 10. Write 0 in the ones place first.
+  - S: Then multiply 243 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-2** (line): ★ Find the answer. 321 × 13 =
   - M: Make 321 with place value counters.
   - M: Make 3 rows of 321. That is 321 × 3.
-  - M: Now make 1 row of 321, then make each counter 10 times bigger: move it one place to the left. That is 321 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 1 row of 321.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 321 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 321 with 13 under it. Line up the ones.
-  - S: Multiply 321 by the ones: 321 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 321 by the tens: 321 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 321 by the ones: 321 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 321 by the tens: 321 × 10. Write 0 in the ones place first.
+  - S: Then multiply 321 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-1** (line): Find the answer. 214 × 21 =
   - M: Make 214 with place value counters.
   - M: Make 1 row of 214. That is 214 × 1.
-  - M: Now make 2 rows of 214, then make each counter 10 times bigger: move it one place to the left. That is 214 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 214.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 214 × 20.
+  - M: Put all the counters together.
+  - M: Count what is in each place.
   - S: Write 214 with 21 under it. Line up the ones.
-  - S: Multiply 214 by the ones: 214 × 1. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 214 by the tens: 214 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 214 by the ones: 214 × 1. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 214 by the tens: 214 × 20. Write 0 in the ones place first.
+  - S: Then multiply 214 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g4-multiply-a-4-digit-number-by-a-2-digit-number
 - **ido-0** (full): Watch: 2,342 × 21. Multiply by 1, then by 20. Then add.
   - M: Make 2,342 with place value counters.
   - M: Make 1 row of 2,342. That is 2,342 × 1.
-  - M: Now make 2 rows of 2,342, then make each counter 10 times bigger: move it one place to the left. That is 2,342 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 2,342.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 2,342 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 2,342 with 21 under it. Line up the ones.
-  - S: Multiply 2,342 by the ones: 2,342 × 1. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 2,342 by the tens: 2,342 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 2,342 by the ones: 2,342 × 1. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 2,342 by the tens: 2,342 × 20. Write 0 in the ones place first.
+  - S: Then multiply 2,342 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **ido-1** (full): 2,313 × 32 =
   - M: Make 2,313 with place value counters.
   - M: Make 2 rows of 2,313. That is 2,313 × 2.
-  - M: Now make 3 rows of 2,313, then make each counter 10 times bigger: move it one place to the left. That is 2,313 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 3 rows of 2,313.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 2,313 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 2,313 with 32 under it. Line up the ones.
-  - S: Multiply 2,313 by the ones: 2,313 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 2,313 by the tens: 2,313 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 2,313 by the ones: 2,313 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 2,313 by the tens: 2,313 × 30. Write 0 in the ones place first.
+  - S: Then multiply 2,313 by 3 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **ido-2** (full): Estimate first: 6,000 × 30 = 180,000. 6,324 × 33 =
   - M: Make 6,324 with place value counters.
   - M: Make 3 rows of 6,324. That is 6,324 × 3.
-  - M: Now make 3 rows of 6,324, then make each counter 10 times bigger: move it one place to the left. That is 6,324 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: Estimate first: 6,000 × 30 = 180,000. Write 6,324 with 33 under it. Line up the ones.
-  - S: Multiply 6,324 by the ones: 6,324 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 6,324 by the tens: 6,324 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer. Check it is close to the estimate.
+  - M: Now make 3 rows of 6,324.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 6,324 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Estimate first: 6,000 × 30 = 180,000.
+  - S: Write 6,324 with 33 under it. Line up the ones.
+  - S: Multiply 6,324 by the ones: 6,324 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 6,324 by the tens: 6,324 × 30. Write 0 in the ones place first.
+  - S: Then multiply 6,324 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: Is it close to the estimate?
+  - S: So write the number.
 - **wedo-0** (full): 3,142 × 21 =
   - M: Make 3,142 with place value counters.
   - M: Make 1 row of 3,142. That is 3,142 × 1.
-  - M: Now make 2 rows of 3,142, then make each counter 10 times bigger: move it one place to the left. That is 3,142 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 3,142.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 3,142 × 20.
+  - M: Put all the counters together.
+  - M: Count what is in each place.
   - S: Write 3,142 with 21 under it. Line up the ones.
-  - S: Multiply 3,142 by the ones: 3,142 × 1. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 3,142 by the tens: 3,142 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 3,142 by the ones: 3,142 × 1. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 3,142 by the tens: 3,142 × 20. Write 0 in the ones place first.
+  - S: Then multiply 3,142 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **wedo-3** (line): 4,958 × 26 =
   - M: Make 4,958 with place value counters.
   - M: Make 6 rows of 4,958. That is 4,958 × 6.
-  - M: Now make 2 rows of 4,958, then make each counter 10 times bigger: move it one place to the left. That is 4,958 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 4,958.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 4,958 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 4,958 with 26 under it. Line up the ones.
-  - S: Multiply 4,958 by the ones: 4,958 × 6. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 4,958 by the tens: 4,958 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 4,958 by the ones: 4,958 × 6. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 4,958 by the tens: 4,958 × 20. Write 0 in the ones place first.
+  - S: Then multiply 4,958 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-0** (line): ★ 2,132 × 13 =
   - M: Make 2,132 with place value counters.
   - M: Make 3 rows of 2,132. That is 2,132 × 3.
-  - M: Now make 1 row of 2,132, then make each counter 10 times bigger: move it one place to the left. That is 2,132 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 1 row of 2,132.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 2,132 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 2,132 with 13 under it. Line up the ones.
-  - S: Multiply 2,132 by the ones: 2,132 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 2,132 by the tens: 2,132 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 2,132 by the ones: 2,132 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 2,132 by the tens: 2,132 × 10. Write 0 in the ones place first.
+  - S: Then multiply 2,132 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-1** (line): ★ 3,204 × 12 =
   - M: Make 3,204 with place value counters.
   - M: Make 2 rows of 3,204. That is 3,204 × 2.
-  - M: Now make 1 row of 3,204, then make each counter 10 times bigger: move it one place to the left. That is 3,204 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 1 row of 3,204.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 3,204 × 10.
+  - M: Put all the counters together.
+  - M: Count what is in each place.
   - S: Write 3,204 with 12 under it. Line up the ones.
-  - S: Multiply 3,204 by the ones: 3,204 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 3,204 by the tens: 3,204 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 3,204 by the ones: 3,204 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 3,204 by the tens: 3,204 × 10. Write 0 in the ones place first.
+  - S: Then multiply 3,204 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-3** (line): ★★ 3,516 × 24 =
   - M: Make 3,516 with place value counters.
   - M: Make 4 rows of 3,516. That is 3,516 × 4.
-  - M: Now make 2 rows of 3,516, then make each counter 10 times bigger: move it one place to the left. That is 3,516 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 3,516.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 3,516 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 3,516 with 24 under it. Line up the ones.
-  - S: Multiply 3,516 by the ones: 3,516 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 3,516 by the tens: 3,516 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 3,516 by the ones: 3,516 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 3,516 by the tens: 3,516 × 20. Write 0 in the ones place first.
+  - S: Then multiply 3,516 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-5** (line): ★★ A school buys 24 boxes of paper. 1 box costs QR 1,250. Find how much the school pays. QR
   - M: Make 1,250 with place value counters.
   - M: Make 4 rows of 1,250. That is 1,250 × 4.
-  - M: Now make 2 rows of 1,250, then make each counter 10 times bigger: move it one place to the left. That is 1,250 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: The story is 1,250 × 24. Write 1,250 with 24 under it. Line up the ones.
-  - S: Multiply 1,250 by the ones: 1,250 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,250 by the tens: 1,250 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - M: Now make 2 rows of 1,250.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,250 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Read the story two times.
+  - S: Circle 24 and 1,250.
+  - S: Draw the bar: 24 equal parts of 1,250.
+  - S: Write 1,250 with 24 under it. Line up the ones.
+  - S: Multiply 1,250 by the ones: 1,250 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 1,250 by the tens: 1,250 × 20. Write 0 in the ones place first.
+  - S: Then multiply 1,250 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-0** (pill): 1,234 × 21 =
   - M: Make 1,234 with place value counters.
   - M: Make 1 row of 1,234. That is 1,234 × 1.
-  - M: Now make 2 rows of 1,234, then make each counter 10 times bigger: move it one place to the left. That is 1,234 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 1,234.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,234 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 1,234 with 21 under it. Line up the ones.
-  - S: Multiply 1,234 by the ones: 1,234 × 1. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,234 by the tens: 1,234 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 1,234 by the ones: 1,234 × 1. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 1,234 by the tens: 1,234 × 20. Write 0 in the ones place first.
+  - S: Then multiply 1,234 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g4-solve-problems-with-multiplication
 - **ido-0** (full): A plane flies 1,497 miles in one flight. It makes 12 flights. How far does it fly?
   - M: Make 1,497 with place value counters.
   - M: Make 2 rows of 1,497. That is 1,497 × 2.
-  - M: Now make 1 row of 1,497, then make each counter 10 times bigger: move it one place to the left. That is 1,497 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: The story is 1,497 × 12. Write 1,497 with 12 under it. Line up the ones.
-  - S: Multiply 1,497 by the ones: 1,497 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,497 by the tens: 1,497 × 10. You multiply by tens, so write a 0 in the ones first. Then multiply by 1 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - M: Now make 1 row of 1,497.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,497 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Read the story two times.
+  - S: Circle 1,497 and 12.
+  - S: Draw the bar: 12 equal parts of 1,497.
+  - S: Write 1,497 with 12 under it. Line up the ones.
+  - S: Multiply 1,497 by the ones: 1,497 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 1,497 by the tens: 1,497 × 10. Write 0 in the ones place first.
+  - S: Then multiply 1,497 by 1 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g4-solve-problems-with-multiplication-and-division
 - **ido-0** (full): A sports team has 15 players. There are 32 teams. How many players are there altogether? 15 × 32 = Answer: players
   - M: Make a rectangle 15 wide and 32 tall with base ten. Put 15 along the top and 32 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
-  - S: The story is 15 × 32. Write 15 with 32 under it. Line up the ones.
-  - S: Multiply 15 by the ones: 15 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 15 by the tens: 15 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
+  - S: Read the story two times.
+  - S: Circle 15 and 32.
+  - S: Draw the bar: 32 equal parts of 15.
+  - S: Write 15 with 32 under it. Line up the ones.
+  - S: Multiply 15 by the ones: 15 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 15 by the tens: 15 × 30. Write 0 in the ones place first.
+  - S: Then multiply 15 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g5-add-mixed-numbers
 - **warm-3** (quick): Multiply36 × 24 =
@@ -342,19 +541,27 @@
 - **ido-2** (full): Find the value. 56 × 24 =
   - M: Make a rectangle 56 wide and 24 tall with base ten. Put 56 along the top and 24 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
   - S: Write 56 with 24 under it. Line up the ones.
-  - S: Multiply 56 by the ones: 56 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 56 by the tens: 56 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 56 by the ones: 56 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 56 by the tens: 56 × 20. Write 0 in the ones place first.
+  - S: Then multiply 56 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-1** (pill): Find the value. 47 × 23 =
   - M: Make a rectangle 47 wide and 23 tall with base ten. Put 47 along the top and 23 down the side.
   - M: Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.
-  - M: Count the flats, the rods and the cubes. Exchange 10 rods for 1 flat and 10 cubes for 1 rod. Find the total.
+  - M: Count the flats, the rods and the cubes.
+  - M: Exchange 10 cubes for 1 rod. Exchange 10 rods for 1 flat.
   - S: Write 47 with 23 under it. Line up the ones.
-  - S: Multiply 47 by the ones: 47 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 47 by the tens: 47 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 47 by the ones: 47 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 47 by the tens: 47 × 20. Write 0 in the ones place first.
+  - S: Then multiply 47 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g5-divide-by-a-decimal
 - **warm-2** (quick): Multiply46 × 23 =
@@ -372,75 +579,117 @@
 - **ido-0** (full): Find 1,207 × 36. Use the column method.
   - M: Make 1,207 with place value counters.
   - M: Make 6 rows of 1,207. That is 1,207 × 6.
-  - M: Now make 3 rows of 1,207, then make each counter 10 times bigger: move it one place to the left. That is 1,207 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 3 rows of 1,207.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,207 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 1,207 with 36 under it. Line up the ones.
-  - S: Multiply 1,207 by the ones: 1,207 × 6. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,207 by the tens: 1,207 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 1,207 by the ones: 1,207 × 6. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 1,207 by the tens: 1,207 × 30. Write 0 in the ones place first.
+  - S: Then multiply 1,207 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **ido-1** (full): Find 4,267 × 34. Estimate first. Estimate: 4,000 × 30 =
   - M: Make 4,267 with place value counters.
   - M: Make 4 rows of 4,267. That is 4,267 × 4.
-  - M: Now make 3 rows of 4,267, then make each counter 10 times bigger: move it one place to the left. That is 4,267 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: Estimate first: 4,000 × 30. Write 4,267 with 34 under it. Line up the ones.
-  - S: Multiply 4,267 by the ones: 4,267 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 4,267 by the tens: 4,267 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer. Check it is close to the estimate.
+  - M: Now make 3 rows of 4,267.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 4,267 × 30.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Estimate first: 4,000 × 30.
+  - S: Write 4,267 with 34 under it. Line up the ones.
+  - S: Multiply 4,267 by the ones: 4,267 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 4,267 by the tens: 4,267 × 30. Write 0 in the ones place first.
+  - S: Then multiply 4,267 by 3 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: Is it close to the estimate?
+  - S: So write the number.
 - **wedo-0** (full): Find 356 × 47. Complete the column method.
   - M: Make 356 with place value counters.
   - M: Make 7 rows of 356. That is 356 × 7.
-  - M: Now make 4 rows of 356, then make each counter 10 times bigger: move it one place to the left. That is 356 × 40.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 4 rows of 356.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 356 × 40.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 356 with 47 under it. Line up the ones.
-  - S: Multiply 356 by the ones: 356 × 7. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 356 by the tens: 356 × 40. You multiply by tens, so write a 0 in the ones first. Then multiply by 4 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 356 by the ones: 356 × 7. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 356 by the tens: 356 × 40. Write 0 in the ones place first.
+  - S: Then multiply 356 by 4 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **wedo-1** (line): Find 1,235 × 53. Complete the column method.
   - M: Make 1,235 with place value counters.
   - M: Make 3 rows of 1,235. That is 1,235 × 3.
-  - M: Now make 5 rows of 1,235, then make each counter 10 times bigger: move it one place to the left. That is 1,235 × 50.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 5 rows of 1,235.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,235 × 50.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 1,235 with 53 under it. Line up the ones.
-  - S: Multiply 1,235 by the ones: 1,235 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,235 by the tens: 1,235 × 50. You multiply by tens, so write a 0 in the ones first. Then multiply by 5 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 1,235 by the ones: 1,235 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 1,235 by the tens: 1,235 × 50. Write 0 in the ones place first.
+  - S: Then multiply 1,235 by 5 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-0** (line): ★ Find 4,036 × 24. Complete the column method.
   - M: Make 4,036 with place value counters.
   - M: Make 4 rows of 4,036. That is 4,036 × 4.
-  - M: Now make 2 rows of 4,036, then make each counter 10 times bigger: move it one place to the left. That is 4,036 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 4,036.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 4,036 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 4,036 with 24 under it. Line up the ones.
-  - S: Multiply 4,036 by the ones: 4,036 × 4. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 4,036 by the tens: 4,036 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 4,036 by the ones: 4,036 × 4. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 4,036 by the tens: 4,036 × 20. Write 0 in the ones place first.
+  - S: Then multiply 4,036 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-1** (line): ★ Find 2,413 × 23. Complete the column method.
   - M: Make 2,413 with place value counters.
   - M: Make 3 rows of 2,413. That is 2,413 × 3.
-  - M: Now make 2 rows of 2,413, then make each counter 10 times bigger: move it one place to the left. That is 2,413 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 2,413.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 2,413 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 2,413 with 23 under it. Line up the ones.
-  - S: Multiply 2,413 by the ones: 2,413 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 2,413 by the tens: 2,413 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 2,413 by the ones: 2,413 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 2,413 by the tens: 2,413 × 20. Write 0 in the ones place first.
+  - S: Then multiply 2,413 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **youdo-2** (line): ★ Multiply. Use the column method. 4,958 × 26 =
   - M: Make 4,958 with place value counters.
   - M: Make 6 rows of 4,958. That is 4,958 × 6.
-  - M: Now make 2 rows of 4,958, then make each counter 10 times bigger: move it one place to the left. That is 4,958 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 4,958.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 4,958 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 4,958 with 26 under it. Line up the ones.
-  - S: Multiply 4,958 by the ones: 4,958 × 6. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 4,958 by the tens: 4,958 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 4,958 by the ones: 4,958 × 6. Start with the ones digit.
+  - S: Write each digit in its column on the first row. Exchange when you get 10 or more.
+  - S: Now multiply 4,958 by the tens: 4,958 × 20. Write 0 in the ones place first.
+  - S: Then multiply 4,958 by 2 on the second row. Exchange when you get 10 or more.
+  - S: Add the 2 rows.
+  - S: So write the number.
 - **exit-0** (pill): Find 312 × 23. Complete the column method.
   - M: Make 312 with place value counters.
   - M: Make 3 rows of 312. That is 312 × 3.
-  - M: Now make 2 rows of 312, then make each counter 10 times bigger: move it one place to the left. That is 312 × 20.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
+  - M: Now make 2 rows of 312.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 312 × 20.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
   - S: Write 312 with 23 under it. Line up the ones.
-  - S: Multiply 312 by the ones: 312 × 3. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 312 by the tens: 312 × 20. You multiply by tens, so write a 0 in the ones first. Then multiply by 2 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - S: Multiply 312 by the ones: 312 × 3. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 312 by the tens: 312 × 20. Write 0 in the ones place first.
+  - S: Then multiply 312 by 2 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.
 
 ## g5-round-decimals
 - **warm-3** (quick): Multiply 2-digit by 2-digit56 × 47 =
@@ -450,17 +699,28 @@
 - **ido-0** (full): Find 342 × 12. Split 12 into 10 and 2. 342 × 10 = 342 × 2 = ___ + =
   - M: Make 342 with place value counters.
   - M: Make 2 rows of 342. That is 342 × 2.
-  - M: Now make 1 row of 342, then make each counter 10 times bigger: move it one place to the left. That is 342 × 10.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: Split 12 into 10 and 2. Draw a grid: 342 on top, 10 and 2 at the side.
-  - S: Multiply in each box: 342 × 10 and 342 × 2.
-  - S: So add the 2 parts. Write the answer.
+  - M: Now make 1 row of 342.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 342 × 10.
+  - M: Put all the counters together. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count what is in each place.
+  - S: Split 12 into 10 and 2. Draw a bar: a long part for × 10, a short part for × 2.
+  - S: Work out 342 × 10 and 342 × 2.
+  - S: Add the 2 parts.
+  - S: So write the number.
 - **exit-1** (line): A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day? boxes
   - M: Make 1,010 with place value counters.
   - M: Make 2 rows of 1,010. That is 1,010 × 2.
-  - M: Now make 3 rows of 1,010, then make each counter 10 times bigger: move it one place to the left. That is 1,010 × 30.
-  - M: Put all the counters together. Exchange 10 for 1 of the next place. Count what is in each place.
-  - S: The story is 1,010 × 32. Write 1,010 with 32 under it. Line up the ones.
-  - S: Multiply 1,010 by the ones: 1,010 × 2. Start with the ones. Exchange when you get 10 or more. Write it on the first row.
-  - S: Now multiply 1,010 by the tens: 1,010 × 30. You multiply by tens, so write a 0 in the ones first. Then multiply by 3 on the second row.
-  - S: So add the 2 rows. Write the answer.
+  - M: Now make 3 rows of 1,010.
+  - M: Make each counter 10 times bigger: move it 1 place to the left. That is 1,010 × 30.
+  - M: Put all the counters together.
+  - M: Count what is in each place.
+  - S: Read the story two times.
+  - S: Circle 1,010 and 32.
+  - S: Draw the bar: 32 equal parts of 1,010.
+  - S: Write 1,010 with 32 under it. Line up the ones.
+  - S: Multiply 1,010 by the ones: 1,010 × 2. Start with the ones digit.
+  - S: Write each digit in its column on the first row.
+  - S: Now multiply 1,010 by the tens: 1,010 × 30. Write 0 in the ones place first.
+  - S: Then multiply 1,010 by 3 on the second row.
+  - S: Add the 2 rows.
+  - S: So write the number.

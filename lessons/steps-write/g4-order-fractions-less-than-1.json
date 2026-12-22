@@ -66,7 +66,7 @@
   "goal": "We find: the order of 4/5, 1/2, 2/5 and 7/10, smallest first.",
   "steps": [
    "Draw 4 bars the same length, in 5, 2, 5 and 10 parts.",
-   "Make the denominators the same: 10. Split fifths into 2, halves into 5.",
+   "Make the denominators the same: 10.",
    "4/5 = 8/10, 1/2 = 5/10, 2/5 = 4/10.",
    "Order the tenths: 4, 5, 7, 8.",
    "So the order is 2/5, 1/2, 7/10, 4/5."

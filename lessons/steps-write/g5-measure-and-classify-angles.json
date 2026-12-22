@@ -130,18 +130,15 @@
  "warm-1": {
   "goal": "We find: the volume of the prism.",
   "steps": [
-   "The lengths are 4 cm, 3 cm and 2 cm.",
    "1 layer: 4 × 3 = 12 cubes.",
-   "There are 2 layers.",
-   "2 layers: 12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "There are 2 layers. Multiply by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 4 × 3.",
+   "1 layer, times the layers.",
    "4 × 3 = 12.",
-   "12 × 2 = 24.",
-   "The volume is 24 cm³."
+   "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³."
  },

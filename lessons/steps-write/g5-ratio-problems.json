@@ -46,16 +46,15 @@
   "goal": "We find: the oranges for 10 apples.",
   "steps": [
    "Ratio table: 1 apple, 4 oranges.",
-   "Write 10 under the apples: 10 ÷ 1 = 10 groups.",
-   "Write × 10 on the arrow.",
-   "Do the same to the oranges: 4 × 10 = 40.",
-   "So there are 40 oranges."
+   "10 apples make 10 groups. Write × 10.",
+   "Do the same to the oranges: × 10.",
+   "So there are 4 × 10 = 40 oranges."
   ],
-  "why": "Each group keeps the same ratio, so both rows are multiplied by 10.",
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
   "say": [
-   "10 ÷ 1 = 10 groups.",
-   "Do the same to both.",
-   "4 × 10 = 40."
+   "For every 1 apple, 4 oranges.",
+   "10 apples is 10 groups.",
+   "40 oranges."
   ],
   "answer": "40 oranges",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -63,17 +62,16 @@
  "exit-1": {
   "goal": "We find: the cows when there are 35 animals.",
   "steps": [
-   "Bar: 2 boxes for cows, 5 boxes for sheep.",
-   "There are 2 + 5 = 7 boxes.",
-   "7 boxes are 35: 1 box is 35 ÷ 7 = 5.",
-   "Cows are 2 boxes: 2 × 5 = 10.",
-   "So there are 10 cows."
+   "Bar model: 2 boxes for cows, 5 boxes for sheep.",
+   "There are 2 + 5 = 7 boxes. 1 box: 35 ÷ 7 = 5.",
+   "The cows are 2 boxes.",
+   "So there are 2 × 5 = 10 cows."
   ],
-  "why": "All the boxes are the same size, so we find 1 box first.",
+  "why": "All the boxes are the same size. The total shares into 7 equal boxes.",
   "say": [
-   "2 + 5 = 7 boxes.",
-   "35 ÷ 7 = 5.",
-   "Cows: 10."
+   "7 boxes make 35.",
+   "1 box is 5.",
+   "10 cows."
   ],
   "answer": "10 cows",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -82,101 +80,95 @@
   "goal": "We find: the blue beads for 8 red beads.",
   "steps": [
    "Ratio table: 2 red beads, 3 blue beads.",
-   "Write 8 under the red beads: 8 ÷ 2 = 4 groups.",
-   "Write × 4 on the arrow.",
-   "Do the same to the blue beads: 3 × 4 = 12.",
-   "So there are 12 blue beads."
+   "8 red beads: 8 ÷ 2 = 4 groups. Write × 4.",
+   "Do the same to the blue beads: × 4.",
+   "So there are 3 × 4 = 12 blue beads."
   ],
-  "why": "Each group keeps the same ratio, so both rows are multiplied by 4.",
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
   "say": [
-   "8 ÷ 2 = 4 groups.",
-   "Do the same to both.",
-   "3 × 4 = 12."
+   "For every 2 red, 3 blue.",
+   "8 red is 4 groups.",
+   "12 blue beads."
   ],
   "answer": "12 blue beads"
  },
  "ido-1": {
   "goal": "We find: the sheep for 4 cows.",
   "steps": [
-   "Ratio table: 2 cows, 7 sheep.",
-   "Write 4 under the cows: 4 ÷ 2 = 2 groups.",
-   "Write × 2 on the arrow.",
-   "Do the same to the sheep: 7 × 2 = 14.",
-   "So there are 14 sheep."
+   "Bar model: 2 boxes for the cows, 7 boxes for the sheep.",
+   "There are 4 cows. 1 box: 4 ÷ 2 = 2. Write 2 in every box.",
+   "The sheep are 7 boxes.",
+   "So there are 7 × 2 = 14 sheep."
   ],
-  "why": "Each group keeps the same ratio, so both rows are multiplied by 2.",
+  "why": "All the boxes are the same size. Find 1 box first.",
   "say": [
-   "4 ÷ 2 = 2 groups.",
-   "Do the same to both.",
-   "7 × 2 = 14."
+   "4 cows fill 2 boxes.",
+   "1 box is 2.",
+   "14 sheep."
   ],
   "answer": "14 sheep"
  },
  "ido-2": {
   "goal": "We find: the red counters when there are 24 in all.",
   "steps": [
-   "Bar: 1 box for red, 3 boxes for blue.",
-   "There are 1 + 3 = 4 boxes.",
-   "4 boxes are 24: 1 box is 24 ÷ 4 = 6.",
-   "The red counters are 1 box: 6.",
-   "So there are 6 red counters."
+   "Bar model: 1 box for red, 3 boxes for blue.",
+   "There are 1 + 3 = 4 boxes. Together they are 24.",
+   "Red is 1 box.",
+   "So there are 24 ÷ 4 = 6 red counters."
   ],
-  "why": "All the boxes are the same size, so we find 1 box first.",
+  "why": "All the boxes are the same size. The total shares into 4 equal boxes.",
   "say": [
-   "1 + 3 = 4 boxes.",
-   "24 ÷ 4 = 6.",
-   "Red: 6."
+   "4 boxes make 24.",
+   "Red is 1 box.",
+   "6 red counters."
   ],
   "answer": "6 red counters"
  },
  "wedo-2": {
   "goal": "We find: the cups of water for 6 cups of juice.",
   "steps": [
-   "Ratio table: 2 cups of juice, 5 cups of water.",
-   "Write 6 under the cups of juice: 6 ÷ 2 = 3 groups.",
-   "Write × 3 on the arrow.",
-   "Do the same to the cups of water: 5 × 3 = 15.",
-   "So there are 15 cups of water."
+   "Bar model: 2 boxes for the juice, 5 boxes for the water.",
+   "There are 6 cups of juice. 1 box: 6 ÷ 2 = 3. Write 3 in every box.",
+   "The cups of water are 5 boxes.",
+   "So there are 5 × 3 = 15 cups of water."
   ],
-  "why": "Each group keeps the same ratio, so both rows are multiplied by 3.",
+  "why": "All the boxes are the same size. Find 1 box first.",
   "say": [
-   "6 ÷ 2 = 3 groups.",
-   "Do the same to both.",
-   "5 × 3 = 15."
+   "6 cups fill 2 boxes.",
+   "1 box is 3.",
+   "15 cups of water."
   ],
   "answer": "15 cups of water"
  },
  "youdo-3": {
   "goal": "We find: the pencils for 12 pens.",
   "steps": [
-   "Ratio table: 3 pens, 5 pencils.",
-   "Write 12 under the pens: 12 ÷ 3 = 4 groups.",
-   "Write × 4 on the arrow.",
-   "Do the same to the pencils: 5 × 4 = 20.",
-   "So there are 20 pencils."
+   "Bar model: 3 boxes for the pens, 5 boxes for the pencils.",
+   "There are 12 pens. 1 box: 12 ÷ 3 = 4. Write 4 in every box.",
+   "The pencils are 5 boxes.",
+   "So there are 5 × 4 = 20 pencils."
   ],
-  "why": "Each group keeps the same ratio, so both rows are multiplied by 4.",
+  "why": "All the boxes are the same size. Find 1 box first.",
   "say": [
-   "12 ÷ 3 = 4 groups.",
-   "Do the same to both.",
-   "5 × 4 = 20."
+   "12 pens fill 3 boxes.",
+   "1 box is 4.",
+   "20 pencils."
   ],
   "answer": "20 pencils"
  },
  "youdo-5": {
   "goal": "We find: the blue counters when there are 30 in all.",
   "steps": [
-   "Bar: 2 boxes for red, 3 boxes for blue.",
-   "There are 2 + 3 = 5 boxes.",
-   "5 boxes are 30: 1 box is 30 ÷ 5 = 6.",
-   "The blue counters are 3 boxes: 3 × 6 = 18.",
-   "So there are 18 blue counters."
+   "Bar model: 2 boxes for red, 3 boxes for blue.",
+   "There are 2 + 3 = 5 boxes. 1 box: 30 ÷ 5 = 6.",
+   "The blue counters are 3 boxes.",
+   "So there are 3 × 6 = 18 blue counters."
   ],
-  "why": "All the boxes are the same size, so we find 1 box first.",
+  "why": "All the boxes are the same size. The total shares into 5 equal boxes.",
   "say": [
-   "2 + 3 = 5 boxes.",
-   "30 ÷ 5 = 6.",
-   "Blue: 18."
+   "5 boxes make 30.",
+   "1 box is 6.",
+   "18 blue counters."
   ],
   "answer": "18 blue counters"
  }

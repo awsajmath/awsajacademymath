@@ -166,14 +166,13 @@
   "goal": "We find: how many now? 6 + 2.",
   "steps": [
    "Start at 6 on the number track.",
-   "Make 2 jumps of 1: 7, 8.",
-   "You land on 8.",
-   "So 6 + 2 = 8."
+   "Make 2 jumps of 1. Say each number.",
+   "So you land on 8. 6 + 2 = 8. There are 8 now."
   ],
-  "why": "Each jump is 1 more, so 2 jumps from 6 lands on 8.",
+  "why": "Each jump is 1 more. We start at 6 and count on 2.",
   "say": [
    "Start at 6.",
-   "Count on 2: 7, 8.",
+   "Count on 2.",
    "6 + 2 = 8."
   ],
   "answer": "6 + 2 = 8. There are 8 now.",
@@ -183,14 +182,13 @@
   "goal": "We find: where we land. 5 + 3.",
   "steps": [
    "Start at 5 on the number track.",
-   "Make 3 jumps of 1: 6, 7, 8.",
-   "You land on 8.",
-   "So 5 + 3 = 8."
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 8. 5 + 3 = 8."
   ],
-  "why": "Each jump is 1 more, so 3 jumps from 5 lands on 8.",
+  "why": "Each jump is 1 more. We start at 5 and count on 3.",
   "say": [
    "Start at 5.",
-   "Count on 3: 6, 7, 8.",
+   "Count on 3.",
    "5 + 3 = 8."
   ],
   "answer": "You land on 8. 5 + 3 = 8.",
@@ -199,15 +197,16 @@
  "ido-0": {
   "goal": "We find: how many birds now.",
   "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 2.",
    "Start at 3 on the number track.",
-   "Make 2 jumps of 1: 4, 5.",
-   "You land on 5.",
-   "So 3 + 2 = 5. There are 5 birds."
+   "Make 2 jumps of 1. Say each number.",
+   "So you land on 5. 3 + 2 = 5. There are 5 birds."
   ],
-  "why": "Each jump is 1 more, so 2 jumps from 3 lands on 5.",
+  "why": "Each jump is 1 more. We start at 3 and count on 2.",
   "say": [
    "Start at 3.",
-   "Count on 2: 4, 5.",
+   "Count on 2.",
    "3 + 2 = 5."
   ],
   "answer": "3 + 2 = 5. Now there are 5 birds."
@@ -215,15 +214,16 @@
  "ido-1": {
   "goal": "We find: how many children now.",
   "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 2.",
    "Start at 4 on the number line.",
-   "Make 2 jumps of 1: 5, 6.",
-   "You land on 6.",
-   "So 4 + 2 = 6. There are 6 children."
+   "Make 2 jumps of 1. Say each number.",
+   "So you land on 6. 4 + 2 = 6. There are 6 children."
   ],
-  "why": "Each jump is 1 more, so 2 jumps from 4 lands on 6.",
+  "why": "Each jump is 1 more. We start at 4 and count on 2.",
   "say": [
    "Start at 4.",
-   "Count on 2: 5, 6.",
+   "Count on 2.",
    "4 + 2 = 6."
   ],
   "answer": "4 + 2 = 6. There are 6 children."
@@ -231,15 +231,16 @@
  "wedo-0": {
   "goal": "We find: how many children now.",
   "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 2.",
    "Start at 7 on the number track.",
-   "Make 2 jumps of 1: 8, 9.",
-   "You land on 9.",
-   "So 7 + 2 = 9. There are 9 children."
+   "Make 2 jumps of 1. Say each number.",
+   "So you land on 9. 7 + 2 = 9. There are 9 children."
   ],
-  "why": "Each jump is 1 more, so 2 jumps from 7 lands on 9.",
+  "why": "Each jump is 1 more. We start at 7 and count on 2.",
   "say": [
    "Start at 7.",
-   "Count on 2: 8, 9.",
+   "Count on 2.",
    "7 + 2 = 9."
   ],
   "answer": "7 + 2 = 9. There are 9 children."
@@ -248,14 +249,13 @@
   "goal": "We find: where we land. 7 + 3.",
   "steps": [
    "Start at 7 on the number track.",
-   "Make 3 jumps of 1: 8, 9, 10.",
-   "You land on 10.",
-   "So 7 + 3 = 10."
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 10. 7 + 3 = 10."
   ],
-  "why": "Each jump is 1 more, so 3 jumps from 7 lands on 10.",
+  "why": "Each jump is 1 more. We start at 7 and count on 3.",
   "say": [
    "Start at 7.",
-   "Count on 3: 8, 9, 10.",
+   "Count on 3.",
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10. You land on 10."
@@ -264,14 +264,13 @@
   "goal": "We find: how many counters now.",
   "steps": [
    "Start at 6 on the number track.",
-   "Make 1 jump of 1: 7.",
-   "You land on 7.",
-   "So 6 + 1 = 7. There are 7 counters."
+   "Make 1 jump of 1. Say the number.",
+   "So you land on 7. 6 + 1 = 7. There are 7 counters."
   ],
-  "why": "Each jump is 1 more, so 1 jump from 6 lands on 7.",
+  "why": "Each jump is 1 more. We start at 6 and count on 1.",
   "say": [
    "Start at 6.",
-   "Count on 1: 7.",
+   "Count on 1.",
    "6 + 1 = 7."
   ],
   "answer": "6 + 1 = 7. There are 7 counters."
@@ -280,11 +279,10 @@
   "goal": "We find: 3 + 4.",
   "steps": [
    "Start at 3 on the number track.",
-   "Make 4 jumps of 1: 4, 5, 6, 7.",
-   "You land on 7.",
-   "So 3 + 4 = 7."
+   "Make 4 jumps of 1. Say each number.",
+   "So you land on 7. 3 + 4 = 7."
   ],
-  "why": "Each jump is 1 more, so 4 jumps from 3 lands on 7.",
+  "why": "Each jump is 1 more. We start at 3 and count on 4.",
   "say": [
    "Start at 3.",
    "Count on 4.",
@@ -295,12 +293,13 @@
  "youdo-4": {
   "goal": "We find: how many coins Mo has now.",
   "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 5.",
    "Start at 4 on the number track.",
-   "Make 5 jumps of 1: 5, 6, 7, 8, 9.",
-   "You land on 9.",
-   "So 4 + 5 = 9. There are 9 coins."
+   "Make 5 jumps of 1. Say each number.",
+   "So you land on 9. 4 + 5 = 9. Mo has 9 coins now."
   ],
-  "why": "Each jump is 1 more, so 5 jumps from 4 lands on 9.",
+  "why": "Each jump is 1 more. We start at 4 and count on 5.",
   "say": [
    "Start at 4.",
    "Count on 5.",
@@ -312,14 +311,13 @@
   "goal": "We find: 6 + 3.",
   "steps": [
    "Start at 6 on the number track.",
-   "Make 3 jumps of 1: 7, 8, 9.",
-   "You land on 9.",
-   "So 6 + 3 = 9."
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 9. 6 + 3 = 9."
   ],
-  "why": "Each jump is 1 more, so 3 jumps from 6 lands on 9.",
+  "why": "Each jump is 1 more. We start at 6 and count on 3.",
   "say": [
    "Start at 6.",
-   "Count on 3: 7, 8, 9.",
+   "Count on 3.",
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9. You land on 9."

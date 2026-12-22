@@ -260,5 +260,19 @@
    "There are 7 stars."
   ],
   "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters a full ten frame has.",
+  "steps": [
+   "A ten frame has 2 rows of 5 spaces.",
+   "Count every space: 5 on top, then 6, 7, 8, 9, 10.",
+   "So a full ten frame has 10."
+  ],
+  "why": "Every space of a full ten frame has a counter: 5 and 5 make 10.",
+  "say": [
+   "2 rows of 5.",
+   "A full frame is 10."
+  ],
+  "answer": "10"
  }
 }

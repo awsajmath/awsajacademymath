@@ -79,212 +79,198 @@
   "answer": "35 is the smaller number."
  },
  "exit-0": {
-  "goal": "We find: the missing number in 20 + 9 = 25 + .",
+  "goal": "We find: the missing number in 20 + 9 = 25 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "25 is 5 more than 20.",
-   "The missing number is 5 less than 9: 4.",
-   "Check: 20 + 9 = 29. 25 + 4 = 29.",
-   "So 20 + 9 = 25 + 4."
+   "Split 9 into 5 and the rest.",
+   "So 20 + 9 = 25 + 4. Check: both sides make 29."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "25 is 5 more than 20.",
-   "So the part is 5 less.",
-   "5 less than 9 is 4."
+   "Split 9 into 5 and the rest.",
+   "The missing number is 4."
   ],
   "answer": "20 + 9 = 25 + 4. The missing number is 4.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the missing number in 53 − 9 = 50 − .",
+  "goal": "We find: the missing number in 53 − 9 = 50 − ?.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
+   "Both sides must be the same: 53 − 9 and 50 − ?.",
    "50 is 3 less than 53.",
-   "Take away 3 less than 9: 6.",
-   "Check: 53 − 9 = 44. 50 − 6 = 44.",
-   "So 53 − 9 = 50 − 6."
+   "Split 9 into 3 and the rest.",
+   "So 53 − 9 = 50 − 6. Check: both sides make 44."
   ],
-  "why": "Both numbers change by the same, so the difference stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
    "50 is 3 less than 53.",
-   "So take away 3 less.",
-   "3 less than 9 is 6."
+   "Split 9 into 3 and the rest.",
+   "The missing number is 6."
   ],
   "answer": "53 − 9 = 50 − 6. The missing number is 6.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: the missing number in 10 + 6 = 12 + .",
+  "goal": "We find: the missing number in 10 + 6 = 12 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "12 is 2 more than 10.",
-   "The missing number is 2 less than 6: 4.",
-   "Check: 10 + 6 = 16. 12 + 4 = 16.",
-   "So 10 + 6 = 12 + 4."
+   "Split 6 into 2 and the rest.",
+   "So 10 + 6 = 12 + 4. Check: both sides make 16."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "12 is 2 more than 10.",
-   "So the part is 2 less.",
-   "2 less than 6 is 4."
+   "Split 6 into 2 and the rest.",
+   "The missing number is 4."
   ],
   "answer": "10 + 6 = 12 + 4. The missing number is 4."
  },
  "ido-1": {
-  "goal": "We find: the missing number in 10 + 7 = 13 + .",
+  "goal": "We find: the missing number in 10 + 7 = 13 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "13 is 3 more than 10.",
-   "Partition 7 into 3 and 4.",
-   "The missing number is 3 less than 7: 4.",
-   "Check: 10 + 7 = 17. 13 + 4 = 17.",
-   "So 10 + 7 = 13 + 4."
+   "Split 7 into 3 and the rest.",
+   "So 10 + 7 = 13 + 4. Check: both sides make 17."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "13 is 10 and 3.",
-   "7 is 3 and 4.",
-   "10 + 7 = 13 + 4."
+   "13 is 3 more than 10.",
+   "Split 7 into 3 and the rest.",
+   "The missing number is 4."
   ],
   "answer": "10 + 7 = 13 + 4. The missing number is 4."
  },
  "wedo-0": {
-  "goal": "We find: the part-whole model for 8 and the missing number in 10 + 8 = 14 + .",
+  "goal": "We find: the part-whole model for 8 and the missing number in 10 + 8 = 14 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "14 is 4 more than 10.",
-   "Part-whole model: 8 is 4 and 4.",
-   "The missing number is 4 less than 8: 4.",
-   "Check: 10 + 8 = 18. 14 + 4 = 18.",
-   "So 8 = 4 + 4, and 10 + 8 = 14 + 4."
+   "Split 8 into 4 and the rest.",
+   "So 8 = 4 + 4, and 10 + 8 = 14 + 4. Check: both sides make 18."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "14 is 4 more than 10.",
-   "So the part is 4 less.",
-   "8 is 4 and 4."
+   "Split 8 into 4 and the rest.",
+   "The missing number is 4."
   ],
   "answer": "8 = 4 + 4. 10 + 8 = 14 + 4. The missing number is 4."
  },
  "wedo-1": {
-  "goal": "We find: the part-whole model for 6 and the missing number in 20 + 6 = 23 + .",
+  "goal": "We find: the part-whole model for 6 and the missing number in 20 + 6 = 23 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "23 is 3 more than 20.",
-   "Part-whole model: 6 is 3 and 3.",
-   "The missing number is 3 less than 6: 3.",
-   "Check: 20 + 6 = 26. 23 + 3 = 26.",
-   "So 6 = 3 + 3, and 20 + 6 = 23 + 3."
+   "Split 6 into 3 and the rest.",
+   "So 6 = 3 + 3, and 20 + 6 = 23 + 3. Check: both sides make 26."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "23 is 3 more than 20.",
-   "So the part is 3 less.",
-   "6 is 3 and 3."
+   "Split 6 into 3 and the rest.",
+   "The missing number is 3."
   ],
   "answer": "6 = 3 + 3. 20 + 6 = 23 + 3. The missing number is 3."
  },
  "wedo-2": {
-  "goal": "We find: the part-whole model for 7 and the missing number in 34 − 7 = 30 − .",
+  "goal": "We find: the part-whole model for 7 and the missing number in 34 − 7 = 30 − ?.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
+   "Both sides must be the same: 34 − 7 and 30 − ?.",
    "30 is 4 less than 34.",
-   "Part-whole model: 7 is 4 and 3.",
-   "Take away 4 less than 7: 3.",
-   "Check: 34 − 7 = 27. 30 − 3 = 27.",
-   "So 7 = 4 + 3, and 34 − 7 = 30 − 3."
+   "Split 7 into 4 and the rest.",
+   "So 7 = 4 + 3, and 34 − 7 = 30 − 3. Check: both sides make 27."
   ],
-  "why": "Both numbers change by the same, so the difference stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
    "30 is 4 less than 34.",
-   "So take away 4 less.",
-   "7 is 4 and 3."
+   "Split 7 into 4 and the rest.",
+   "The missing number is 3."
   ],
   "answer": "7 = 4 + 3. 34 − 7 = 30 − 3. The missing number is 3."
  },
  "wedo-3": {
-  "goal": "We find: the missing number in 43 + 5 = 42 + .",
+  "goal": "We find: the missing number in 43 + 5 = 42 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "42 is 1 less than 43.",
-   "The missing number is 1 more than 5: 6.",
-   "Check: 43 + 5 = 48. 42 + 6 = 48.",
-   "So 43 + 5 = 42 + 6."
+   "The missing number is 1 more than 5.",
+   "So 43 + 5 = 42 + 6. Check: both sides make 48."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "42 is 1 less than 43.",
-   "So the part is 1 more.",
-   "1 more than 5 is 6."
+   "The other number changes the same.",
+   "The missing number is 6."
   ],
   "answer": "43 + 5 = 42 + 6. The missing number is 6."
  },
  "youdo-0": {
-  "goal": "We find: the missing number in 10 + 4 = 12 + .",
+  "goal": "We find: the missing number in 10 + 4 = 12 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
    "12 is 2 more than 10.",
-   "The missing number is 2 less than 4: 2.",
-   "Check: 10 + 4 = 14. 12 + 2 = 14.",
-   "So 10 + 4 = 12 + 2."
+   "Split 4 into 2 and the rest.",
+   "So 10 + 4 = 12 + 2. Check: both sides make 14."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "12 is 2 more than 10.",
-   "So the part is 2 less.",
-   "2 less than 4 is 2."
+   "Split 4 into 2 and the rest.",
+   "The missing number is 2."
   ],
   "answer": "10 + 4 = 12 + 2. The missing number is 2."
  },
  "youdo-1": {
-  "goal": "We find: the missing number in 17 − ? = 10 + 2",
+  "goal": "We find: the missing number in 17 − ? = 10 + 2.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
-   "Work out the side we know: 10 + 2 = 12.",
-   "17 take away what leaves 12?",
-   "Count back from 17: 16, 15, 14, 13, 12. That is 5.",
-   "So 17 − 5 = 10 + 2."
+   "Both sides must be the same: 17 − ? and 10 + 2.",
+   "Work out the side with no missing number: 10 + 2.",
+   "The other side must make the same number.",
+   "What do you take away from 17 to make that number? Count back from 17.",
+   "So 17 − 5 = 10 + 2. Check: both sides make 12."
   ],
-  "why": "Both sides must make 12, so 17 take away the missing number must leave 12.",
+  "why": "Both sides must make the same number. 10 + 2 tells us the number.",
   "say": [
-   "10 + 2 = 12.",
-   "17 take away 5 is 12.",
-   "17 − 5 = 10 + 2."
+   "Work out the full side.",
+   "Make the other side the same.",
+   "The missing number is 5."
   ],
   "answer": "17 − 5 = 10 + 2. The missing number is 5."
  },
  "youdo-2": {
-  "goal": "We find: the part-whole model for 9 and the missing number in 56 − 9 = 50 − .",
+  "goal": "We find: the part-whole model for 9 and the missing number in 56 − 9 = 50 − ?.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
+   "Both sides must be the same: 56 − 9 and 50 − ?.",
    "50 is 6 less than 56.",
-   "Part-whole model: 9 is 6 and 3.",
-   "Take away 6 less than 9: 3.",
-   "Check: 56 − 9 = 47. 50 − 3 = 47.",
-   "So 9 = 6 + 3, and 56 − 9 = 50 − 3."
+   "Split 9 into 6 and the rest.",
+   "So 9 = 6 + 3, and 56 − 9 = 50 − 3. Check: both sides make 47."
   ],
-  "why": "Both numbers change by the same, so the difference stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
    "50 is 6 less than 56.",
-   "So take away 6 less.",
-   "9 is 6 and 3."
+   "Split 9 into 6 and the rest.",
+   "The missing number is 3."
   ],
   "answer": "9 = 6 + 3. 56 − 9 = 50 − 3. The missing number is 3."
  },
  "youdo-4": {
-  "goal": "We find: the cost of the banana. 28 + 43 = 41 + .",
+  "goal": "We find: the cost of the banana. 28 + 43 = 41 + ?.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
+   "Read the story two times.",
+   "Circle 28, 43 and 41.",
+   "Both sides must be the same: 28 + 43 and 41 + ?.",
    "41 is 2 less than 43.",
-   "The missing number is 2 more than 28: 30.",
-   "Check: 28 + 43 = 71. 41 + 30 = 71.",
-   "So the banana costs 30 riyals."
+   "The missing number is 2 more than 28.",
+   "So the banana costs 30 riyals. Check: both sides make 71."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
    "41 is 2 less than 43.",
-   "So the part is 2 more.",
+   "The other number changes the same.",
    "The banana costs 30 riyals."
   ],
   "answer": "28 + 43 = 41 + 30. The banana costs 30 riyals."

@@ -360,14 +360,13 @@
   "goal": "We find: how many on each plate when we share 8 onto 4.",
   "steps": [
    "Deal 8 counters onto 4 plates, 1 at a time.",
-   "Each plate has 2.",
-   "Check: 2 + 2 + 2 + 2 = 8. The groups are equal.",
-   "So 8 shared onto 4 plates is 2 on each plate."
+   "Count the counters on 1 plate.",
+   "So there are 2 on each plate."
   ],
-  "why": "Dealing 1 at a time gives every plate the same number.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "1 for each plate.",
-   "Again until none are left.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
    "2 on each plate."
   ],
   "answer": "2 on each plate."

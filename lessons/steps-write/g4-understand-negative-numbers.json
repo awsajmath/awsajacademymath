@@ -151,47 +151,48 @@
  "ido-1": {
   "goal": "We find: the missing numbers on the line.",
   "steps": [
-   "Read the numbers: −4, −2, 0, 1, 2, 3. Each mark is 1 more.",
-   "1 less than 0 is −1.",
-   "1 less than −2 is −3.",
-   "1 less than −4 is −5.",
-   "So the missing numbers are −1, −3, −5."
+   "Read the numbers you know: −4, −2, 0, 1, 2, 3.",
+   "Each mark is 1 more than the mark to its left.",
+   "Fill each box from the mark next to it: 1 more going right, 1 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0, 1, 2, 3. The missing numbers are −1, −3 and −5."
   ],
-  "why": "Left of 0 the numbers go −1, −2, −3, and each mark is 1 less going left.",
+  "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
   "say": [
-   "Left of 0",
-   "is negative.",
-   "−1, −3, −5."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1, −3 and −5."
   ],
   "answer": "−1, −3, −5"
  },
  "pre-0": {
   "goal": "We find: the next number after 3, 2, 1.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "Jump back 1 from 1.",
-   "So the next number is 0."
+   "3, 2, 1: the numbers go down 1 for each box.",
+   "Count down 1 from 1.",
+   "So 3, 2, 1, 0. The next number is 0."
   ],
-  "why": "1 less than 1 is 0.",
+  "why": "Each number is 1 less than the one before, even past 0.",
   "say": [
-   "I count back",
-   "1 each time.",
-   "1 less than 1 is 0."
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is 0."
   ],
   "answer": "0"
  },
  "wedo-1": {
   "goal": "We find: the missing numbers on a line that counts in 2s.",
   "steps": [
-   "Read the numbers: −10, −8, −4, 0, 2. Each mark is 2 more.",
-   "2 more than −8 is −6.",
-   "2 less than 0 is −2.",
-   "So the missing numbers are −6 and −2."
+   "Read the numbers you know: −10, −8, −4, 0, 2, 4, 6.",
+   "Each mark is 2 more than the mark to its left.",
+   "Fill each box from the mark next to it: 2 more going right, 2 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −10, −8, −6, −4, −2, 0, 2, 4, 6. The missing numbers are −2 and −6."
   ],
-  "why": "The line counts in 2s, so each box is 2 more than the mark to its left.",
+  "why": "Each mark is 2 more than the mark to its left, on both sides of 0.",
   "say": [
-   "The line counts in 2s.",
-   "2 less than 0 is −2.",
+   "The step is 2.",
+   "Keep the same jump past 0.",
    "−2 and −6."
   ],
   "answer": "−2, −6"
@@ -199,50 +200,69 @@
  "youdo-2": {
   "goal": "We find: the next 2 numbers after 2, 1, 0.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "1 less than 0 is −1.",
-   "1 less than −1 is −2.",
-   "So the next 2 numbers are −1, −2."
+   "Read the numbers you know in order: 2, 1, 0.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2. The next 2 numbers are −1 and −2."
   ],
-  "why": "Counting back past 0, the numbers below 0 are negative.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "1 less than 0",
-   "is −1.",
-   "Then comes −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
   "answer": "−1, −2"
  },
  "youdo-5": {
   "goal": "We find: the new temperature after 4 °C falls by 6 degrees.",
   "steps": [
-   "Start at 4 °C. Falls means go down.",
-   "Jump down 1 degree at a time. 4 jumps take you to 0.",
-   "6 is 4 and 2. Jump down 2 more: −2.",
-   "So the new temperature is −2 °C."
+   "Read the story two times.",
+   "Circle 4 and 6.",
+   "Start at 4 on the thermometer line. Falls means go down.",
+   "Jump down to 0 first: 4 jumps of 1 degree.",
+   "6 is 4 and 2. Jump down 2 more, 1 at a time, below 0.",
+   "So −1, −2. The new temperature is −2 °C."
   ],
-  "why": "4 jumps reach 0 and 2 more jumps go below 0, to −2.",
+  "why": "Down means count back. 4 jumps reach 0, then the rest go below 0.",
   "say": [
-   "I count back to 0,",
-   "then on.",
-   "2 more is −2.",
-   "It is −2 °C."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The new temperature is −2 °C."
   ],
   "answer": "−2 °C"
  },
  "youdo-6": {
   "goal": "We find: the difference between −3 °C and 4 °C.",
   "steps": [
-   "Mark −3 and 4 on the number line.",
-   "From −3 up to 0: 3 steps.",
-   "From 0 up to 4: 4 more steps.",
-   "So the difference is 3 + 4 = 7 degrees."
+   "Mark −3 and 4 on the thermometer.",
+   "Jump to 0. From −3 to 0 is 3 degrees.",
+   "From 0 to 4 is 4 degrees.",
+   "Add the 2 parts: 3 + 4.",
+   "So 3 + 4 = 7. The difference is 7 degrees."
   ],
-  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
-   "I jump to 0,",
-   "then on.",
-   "3 + 4 = 7 degrees."
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "3 + 4 = 7."
   ],
   "answer": "7 degrees"
+ },
+ "ido-2": {
+  "goal": "We decide: which temperature is colder.",
+  "steps": [
+   "Find −2 and −5 on the thermometer.",
+   "Lower on the thermometer is colder.",
+   "Point to the lower temperature.",
+   "So −5 °C is lower. Circle B: −5 °C."
+  ],
+  "why": "Lower on the thermometer means colder. Below 0, a bigger digit is colder.",
+  "say": [
+   "Lower is colder.",
+   "−5 °C is lower.",
+   "Circle B: −5 °C."
+  ],
+  "answer": "B: −5 °C"
  }
 }

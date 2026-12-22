@@ -361,8 +361,8 @@
   "goal": "We find: (5 + 3) × 2.",
   "steps": [
    "Work out 5 + 3 first. It is inside the ( ): 8.",
-   "Then 8 × 2 = 16.",
-   "So (5 + 3) × 2 = 16."
+   "Then multiply 8 by 2.",
+   "So 8 × 2 = 16. (5 + 3) × 2 = 16."
   ],
   "why": "The ( ) tell us what to do first.",
   "say": [
