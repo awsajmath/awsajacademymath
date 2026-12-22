@@ -1344,7 +1344,7 @@
       "The Intervention pathway is for students who are more than 2 years behind AND cannot access the grade level curriculum. Students who are low but can access it generally stay on grade level.",
       "This is guidance, not a rule. You can change the number of groups and their pathways at any time."],
     ["Teach each group's lessons day by day. My Teaching shows each group's week; mark lessons Taught or Skip there and the site keeps your place.",
-      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then retest. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
+      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then retake the strand assessment. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
       "When a group falls behind, My Teaching suggests ways to catch up."],
     ["Give the unit assessments and, on the domain's last school day, the domain assessment. Mark each one given in My Teaching.",
       "Then a new domain starts: the path loops back to step 2. Where are we in the year, give the next strand assessment, check your groups."]];
