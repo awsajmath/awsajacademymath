@@ -97,10 +97,10 @@
   "goal": "We find: how many children in all.",
   "steps": [
    "Find the Children column: 6, 11, 3 and 9.",
-   "Make a 10 first: 11 + 9 = 20.",
+   "Put all the parts together. Make 10s first: 11 + 9 = 20.",
    "Add the other two: 6 + 3 = 9.",
-   "Add the two totals: 20 + 9 = 29.",
-   "So there are 29 children in all."
+   "Add the two totals: 20 + 9.",
+   "So 20 + 9 = 29. There are 29 children in all."
   ],
   "why": "The total is all the parts put together, so we add every number.",
   "say": [
