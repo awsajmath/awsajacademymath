@@ -147,6 +147,8 @@ def wording(t, text, answer="", svg=""):
                 P["lead"] = _tmpl(first, ["a", "b"]) if re.search(rf"{NUM} [+−] {NUM}", first) else (first if not re.search(r"\d", first) else None)
         else:
             P["lead"] = _tmpl(first, ["a", "b"])
+            if first.startswith("Circle how many exchanges"):
+                P["lead"] = "Find {a} " + P["op"] + " {b}. How many exchanges?"  # boxes to write in, the answer first
         if not P.get("lead"):
             P.pop("lead", None)
     elif t == "addsub_doubleinv":
@@ -183,10 +185,14 @@ def wording(t, text, answer="", svg=""):
         m = re.search(r"([+−]) (9|99|999|9,999)\. (?:Round|Circle)", first)
         if m:
             P.update(op=m.group(1), k=int(m.group(2).replace(",", "")))
-    elif t == "addsub_balance" and "△" in text:
+    elif t == "addsub_balance":
         m = re.search(rf"({NUM}) ([+−]) ({NUM}) = ", text)
         if m:
-            P.update(op=m.group(2), D=max(2, len(m.group(1).replace(",", ""))))
+            P["op"] = m.group(2)  # "47 + 74 = 46 + []" stays an addition
+    elif t == "addsub_numberline" and "number line" in first:
+        m = re.search(r"(\d{3}) [+−] (\d0)\b", first)
+        if m:
+            P["unit"] = 10  # "Use the number line. Work out 560 + 90.": jumps of 10
     elif t == "addsub_estimate" and first.startswith("Circle the best estimate"):
         m = re.search(rf"({NUM}) ([+−]) ({NUM})", first)
         if m:
@@ -205,6 +211,10 @@ def wording(t, text, answer="", svg=""):
         ops = set(re.findall(r"\d ([+−]) \d", text))
         if len(ops) == 1:
             P["op"] = ops.pop()  # the lesson's own operation: "17 + 5 = 21" regenerates as an addition
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) =", text)
+        if m and 100 <= max(_n(m.group(1)), _n(m.group(3))) < 1000:  # its own exchange: 476 − 52 has none, 728 − 50 has one
+            a, b = _n(m.group(1)), _n(m.group(3))
+            P["k"] = "3dx" if _exch(a, b, m.group(2)) else "place" if len(str(b).strip("0")) == 1 else "3d"
     elif t == "addsub_tens":
         m = re.fullmatch(rf"Use base 10\. Work out {NUM} ([+−]) {NUM}\.", first)
         if m:

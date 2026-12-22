@@ -1244,6 +1244,28 @@
     var tk = [p.story, p.prompt, p.frame].join(' ').replace(/\b1 whole\b/g, ' ').match(NUM_RX) || [];
     return keyOf(tk.length ? tk : (String(p.answer).match(NUM_RX) || []));
   }
+  // The calculation of an addition or subtraction problem: "exchanges (0, 1, 2 or more) | size of its biggest number, the
+  // answer too". The same reading as coverage_strands.calc_key: the instruction's calculation, else the frame's; the
+  // biggest one. A lesson key with these two parts ("2|0|1|2" for 14 - 6) keeps the lesson's exchange and its answer's size.
+  function calcKey(p) {
+    var best = null, bandOf = function (n) { return n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : n <= 99 ? 3 : 2 + String(n).length; };
+    [p.prompt, p.frame].some(function (s) {
+      var rx = /(\d[\d,]*) ([+\u2212]) (?=(\d[\d,]*))/g, m;
+      while ((m = rx.exec(s || ''))) {
+        var a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, ''), add = m[2] === '+', c = 0, n = 0, top = add ? a + b : a;
+        if (!add && b > a) continue;
+        for (var x = a, y = b; x > 0 || y > 0; x = Math.floor(x / 10), y = Math.floor(y / 10)) { c = add ? (x % 10 + y % 10 + c >= 10 ? 1 : 0) : (x % 10 - c < y % 10 ? 1 : 0); n += c; }
+        if (!best || top > best.top) best = { top: top, ex: top > 10 ? Math.min(2, n) : 0 };
+      }
+      return !!best;
+    });
+    return best ? best.ex + '|' + bandOf(best.top) : null;
+  }
+  function calcGap(key, p) {
+    var k = key.split('|'), c = calcKey(p); if (!c) return 3;
+    c = c.split('|');
+    return (k[2] === c[0] ? 0 : k[2] === '0' || c[0] === '0' ? 2 : 1) + 1.5 * Math.abs(k[3] - c[1]) + keyGap(sizeKey(p) || key, key);
+  }
   function keyGap(a, b) { a = a.split('|'); b = b.split('|'); return Math.abs(a[0] - b[0]) + 2 * Math.abs(a[1] - b[1]); }
   // The tier for a strand lesson problem: the tier whose problems have the lesson's size key (most of 8 seeds); among
   // equals the one nearest the grade's usual tier. A wording param that is also a tier field (addsub_moreless d: 1, 10
@@ -1262,17 +1284,18 @@
     if (!cands.length) cands = list.map(function (x, i) { return i; });
     var best = null;
     cands.forEach(function (i) {
-      var hits = 0, gap = 1e9, made = 0;
+      var hits = 0, gap = 1e9, made = 0, sum = 0;
       for (var sd = 1; sd <= 8; sd++) {
         try {
-          var k = sizeKey(generate(type, Object.assign({}, P, { tier: i }), 'same', sd)); made++;
+          var gp = generate(type, Object.assign({}, P, { tier: i }), 'same', sd), k = sizeKey(gp); made++;
+          if (key.split('|').length === 4) { sum += calcGap(key, gp); continue; }
           if (k == null) continue;
           if (k === key) hits++;
           gap = Math.min(gap, keyGap(k, key));
         } catch (e) { /* this tier cannot be made for these params */ }
       }
       if (!made) return;
-      var score = [-hits, hits ? 0 : gap, Math.abs(i - def), i];
+      var score = key.split('|').length === 4 ? [sum / made, 0, Math.abs(i - def), i] : [-hits, hits ? 0 : gap, Math.abs(i - def), i];
       if (!best || score.some(function (x, j) { return x !== best.s[j]; }) && (function () { for (var j = 0; j < 4; j++) if (score[j] !== best.s[j]) return score[j] < best.s[j]; return false; })()) best = { i: i, s: score };
     });
     return (SIZE_CACHE[ck] = best ? best.i : def);
@@ -1398,7 +1421,7 @@
       // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
       if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
-      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
+      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + String(why[i]).replace(/\.$/, ''); }).filter(Boolean).join('; ') + '.' };
       if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       if (bx) {
         p.choices.boxes = true;

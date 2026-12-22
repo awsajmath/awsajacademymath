@@ -73,15 +73,17 @@
   }
   // number line with one tick per 1, labels on every 5 (longer ticks on the 10s), a dot on the start and one hop per 1
   // (gaps between hops). The drawing starts at the top of the tallest hop, so no empty band sits above it.
-  function jumpLine(lo, hi, start, n, dir, scale) {
-    var fs = fmt(hi).length <= 3 ? 32 : 26, pad = Math.max(26, fmt(hi).length * fs * 0.3 + 4), W = 480, L = pad, R = W - pad, u = (R - L) / (hi - lo), body = '';
+  // mul 10: each tick and each hop is 10 (560 + 90)
+  function jumpLine(lo, hi, start, n, dir, scale, mul) {
+    mul = mul || 1;
+    var fs = fmt(hi * mul).length <= 3 ? 32 : 26, pad = Math.max(26, fmt(hi * mul).length * fs * 0.3 + 4), W = 480, L = pad, R = W - pad, u = (R - L) / (hi - lo), body = '';
     var hopH = Math.min(84, u * 1.7), y = Math.round(hopH + 24);
     var X = function (v) { return +(L + (v - lo) * u).toFixed(2); };
     body += '<line x1="' + (L - 12) + '" y1="' + y + '" x2="' + (R + 12) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
     for (var v = lo; v <= hi; v++) {
       var big = v % 10 === 0, mid = !big && v % 5 === 0;
       body += '<line x1="' + X(v) + '" y1="' + (y - (big ? 14 : mid ? 12 : 9)) + '" x2="' + X(v) + '" y2="' + (y + (big ? 14 : mid ? 12 : 9)) + '" stroke="#222" stroke-width="' + (big ? 3 : 2) + '"/>';
-      if (big || mid) body += '<text x="' + X(v) + '" y="' + (y + 46) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + (scale ? ' data-scale="1"' : '') + '>' + fmt(v) + '</text>';
+      if (big || mid) body += '<text x="' + X(v) + '" y="' + (y + 46) + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + (scale ? ' data-scale="1"' : '') + '>' + fmt(v * mul) + '</text>';
     }
     body += '<g data-part="start"><circle cx="' + X(start) + '" cy="' + y + '" r="9" fill="' + NAVY + '"/></g>';
     var sg = dir === 'right' ? 1 : -1, gap = Math.min(4, u * 0.12);
@@ -252,10 +254,12 @@
   // ------------------------------------------------------------ 3. add or subtract on a number line (hops of 1)
   var NL_TIERS = [{ lo: 2, hi: 10, cross: false, simple: 1 }, { lo: 11, hi: 20, cross: false, simple: 1 }, { lo: 11, hi: 20, cross: true },
     { lo: 21, hi: 99, cross: false, simple: 1 }, { lo: 21, hi: 99, cross: true }, { lo: 101, hi: 999, cross: true }, { lo: 1001, hi: 9999, cross: true }];
+  // params.unit 10: hops of 10 ("Use the number line. Work out 560 + 90."), the same tiers ten times as big (from 210)
+  var NL10_TIERS = [{ lo: 21, hi: 99, cross: false, simple: 1 }, { lo: 21, hi: 99, cross: true }, { lo: 101, hi: 999, cross: true }];
   Regen.register('addsub_numberline', {
     label: 'Add or subtract on a number line', grades: ['K', 'G1', 'G2'],
     defaults: { K: 1, G1: 2, G2: 4 },
-    tiers: function () { return NL_TIERS; },
+    tiers: function (P) { return P.unit === 10 ? NL10_TIERS : NL_TIERS; },
     pick: function (r, t, P) {
       var op = P.op || '+';
       for (var tries = 0; tries < 600; tries++) {
@@ -266,20 +270,22 @@
         if (cr !== !!t.cross) continue;
         if (!t.cross && t.lo > 10 && hi % 10 === 0) continue;
         if (t.lo > 10 && hi <= 10) continue;
-        return { a: a, b: b, op: op, ctx: Math.floor(r() * 1e9) };
+        if (P.unit === 10 && lo < 10) continue;
+        return P.unit === 10 ? { a: 10 * a, b: 10 * b, op: op, ctx: Math.floor(r() * 1e9) } : { a: a, b: b, op: op, ctx: Math.floor(r() * 1e9) };
       }
       throw new Error('addsub_numberline');
     },
     build: function (v, P) {
       // the shortest line (10, 15 or 20 long, from a 5) that holds the start and the landing: bigger hops
-      var ans = calc(v.a, v.op, v.b), add = v.op === '+', m = Math.min(v.a, ans), M = Math.max(v.a, ans), lo = Math.floor(m / 5) * 5, hi = lo + 10;
+      var u = P.unit === 10 ? 10 : 1, jn = v.b / u, next = u === 10 ? 'hundred' : 'ten';
+      var ans = calc(v.a, v.op, v.b), add = v.op === '+', m = Math.min(v.a, ans) / u, M = Math.max(v.a, ans) / u, lo = Math.floor(m / 5) * 5, hi = lo + 10;
       while (hi < M) hi += 5;
       if (M <= 10) { lo = 0; hi = 10; } // within 10: the 0 to 10 line of the lessons
       var r = mulberry(v.ctx || 1), steps = [
         { text: 'Find ' + fmt(v.a) + ' on the number line.', change: 'start at ' + fmt(v.a), say: 'Put your finger on ' + fmt(v.a) + '.' },
-        { text: (add ? 'Jump forward ' : 'Jump back ') + v.b + ' times.', change: v.b + ' jumps ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one jump for each.' }];
-      var ten = add ? Math.ceil((v.a + 1) / 10) * 10 : Math.floor((v.a - 1) / 10) * 10;
-      if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First jump to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
+        { text: (add ? 'Jump forward ' : 'Jump back ') + jn + ' times.' + (u === 10 ? ' Each jump is 10.' : ''), change: jn + ' jumps ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one jump for each' + (u === 10 ? ' 10.' : '.') }];
+      var T10 = 10 * u, ten = add ? Math.ceil((v.a + 1) / T10) * T10 : Math.floor((v.a - 1) / T10) * T10;
+      if ((add ? ans > ten : ans < ten) && ten !== v.a) steps.push({ text: 'Stop at the ' + next + ' on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First jump to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
       steps.push({ text: 'Read where you land.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = ' + fmt(ans), say: 'We land on ' + fmt(ans) + '.' });
       if (P.form === 'start') {
         // the lesson's form (addsub_counton, addsub_countback): "Start at 18. Count back 5. Where do you end?", no picture
@@ -297,8 +303,8 @@
       return {
         prompt: 'Use the number line.', frame: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = []',
         story: story(r, P, ['{name} jumps on the number line.', '{name} counts ' + (add ? 'on' : 'back') + ' with jumps.']),
-        picture: jumpLine(lo, hi, v.a, v.b, add ? 'right' : 'left'), ans: [fmt(ans)], steps: steps,
-        mistake: fmt(add ? ans - 1 : ans + 1) + ' = counted the start number as a jump.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
+        picture: jumpLine(lo, hi, v.a / u, jn, add ? 'right' : 'left', false, u), ans: [fmt(ans)], steps: steps,
+        mistake: fmt(add ? ans - u : ans + u) + ' = counted the start number as a jump.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
       };
     },
     demo: [
@@ -311,9 +317,13 @@
   Regen.register('addsub_tens', {
     label: 'Add or subtract 1s, 10s or 100s', grades: ['G1', 'G2'],
     defaults: { G1: 1, G2: 2 },
+    defaultTier: function (P) { return (P.grade === 'G2' ? 2 : 1) + ((P.unit || 1) === 1 ? 2 : 0); },
     tiers: function (P) {
       // the easiest start number has a digit in the changing place and one more: 42 - 20 (10s), 434 + 200 (100s)
       var D0 = Math.max(2, Math.round(Math.log10(P.unit || 1)) + 1);
+      // 1s within 10 and within 20 (10 − 7, 14 − 6, 8 + 5) come first: those lesson problems stay that small
+      if ((P.unit || 1) === 1) return [{ top: 10, simple: 1 }, { D: 2, top: 20, cross: false, simple: 1 }, { D: 2, small: true, cross: false, simple: 1 }, { D: 2, cross: false, simple: 1 },
+        { D: 3, cross: false, simple: 1 }, { D: 2, top: 20, cross: true }, { D: 2, cross: true }, { D: 3, cross: true }];
       var L = [{ D: D0, small: true, cross: false, simple: 1 }, { D: D0, cross: false, simple: 1 }, { D: D0 + 1, cross: false, simple: 1 }];
       // subtracting across a place needs a digit to exchange from: 42 - 50 cannot, so 10s and 100s start one digit bigger
       if (P.op === '−' && P.unit >= 10) return L.concat([{ D: D0 + 1, cross: true }]);
@@ -322,7 +332,14 @@
     pick: function (r, t, P) {
       var u = P.unit || 1, op = P.op || '+', k = Math.round(Math.log10(u));
       for (var tries = 0; tries < 600; tries++) {
+        if (t.top) {
+          var w = t.top === 10 ? ri(r, 4, 10) : ri(r, 11, 20), n1 = ri(r, 2, Math.min(9, w - 1)), a1 = op === '+' ? w - n1 : w;
+          var c1 = op === '+' ? a1 % 10 + n1 >= 10 : a1 % 10 < n1;
+          if (t.cross != null && c1 !== t.cross || op === '+' && a1 < n1 || op !== '+' && a1 === 2 * n1 && a1 < 10) continue;
+          return { a: a1, b: n1, op: op, pic: t.cross === false };
+        }
         var a = K.randD(r, t.D), m = t.small ? ri(r, 1, 3) : ri(r, 2, 9), d = K.digitAt(a, k), b = m * u, ans = calc(a, op, b);
+        if (u === 1 && t.D === 2 && a < 21) continue; // within 20 has its own levels
         if (!t.small && m < 4 && !t.cross) continue;
         var cr = op === '+' ? d + m >= 10 : d < m;
         if (cr !== !!t.cross) continue;
@@ -390,6 +407,7 @@
         var a = K.randD(r, t.D), b = K.randD(r, r() < 0.3 && t.D > 2 ? t.D - 1 : t.D);
         if (op === '−' && a <= b) { var x = a; a = b; b = x; }
         if (op === '−' && a === b) continue;
+        if (op === '+' && t.D === 3 && a + b > 999 && (P.grade === 'G2' || P.grade === 'G3')) continue; // the lessons stay within 1,000
         if (op === '+' && nd(a + b) > t.D + (t.ex ? 1 : 0)) continue;
         if (op === '+' && !t.ex && nd(a + b) > t.D) continue;
         var e = exchanges(a, b, op);
@@ -402,10 +420,10 @@
     build: function (v, P) {
       var ans = calc(v.a, v.op, v.b), add = v.op === '+', e = exchanges(v.a, v.b, v.op), r = mulberry(v.ctx || 1);
       var steps = [{ text: 'Line up the digits in place value columns.', change: 'ones under ones', say: 'Start with the ones column.' }];
-      if (!e) steps.push({ text: (add ? 'Add' : 'Subtract') + ' each column. No exchange.', change: 'ones, tens, hundreds ...', say: 'Each column is less than 10. No exchange.' });
-      else if (add) steps.push({ text: '10 or more in a column? Exchange.', change: e + ' exchange' + (e > 1 ? 's' : ''), say: '10 ones make 1 ten. Write the 1 in the next column.' });
+      if (!e) steps.push({ text: (add ? 'Add' : 'Subtract') + ' each column. No exchange.', change: 'no exchange', say: add ? 'Each column is less than 10. No exchange.' : 'We can take away in each column. No exchange.' });
+      else if (add) steps.push({ text: '10 or more in a column? Exchange.', change: e + ' exchange' + (e > 1 ? 's' : ''), say: '10 in a column make 1 in the next column. Write the 1 there.' });
       else steps.push({ text: 'Not enough in a column? Exchange.', change: e + ' exchange' + (e > 1 ? 's' : ''), say: 'Take 1 from the next column. It is worth 10 here.' });
-      steps.push({ text: (add ? 'Add' : 'Subtract') + ' the next columns, right to left.', change: 'right to left', say: 'Go column by column. Remember the exchanges.' });
+      steps.push({ text: (add ? 'Add' : 'Subtract') + ' the next columns, right to left.', change: 'right to left', say: e ? 'Go column by column. Remember the exchanges.' : 'Go column by column.' });
       steps.push({ text: 'Read the answer.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + ' = ' + fmt(ans), say: 'The answer is ' + fmt(ans) + '.' });
       return {
         prompt: 'Work out ' + fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + '.',
@@ -888,7 +906,7 @@
     return svgWrap(W + 12, 2 * h + 26, body, 'two equal bars');
   }
   // a tier is all + (with the two bars) or all - (no picture): one model per tier
-  var BAL_TIERS = [{ D: 2, op: '+', simple: 1 }, { D: 2, op: MINUS, simple: 1 }, { D: 3 }, { D: 4 }, { D: 3, op: MINUS }, { D: 4, op: MINUS }];
+  var BAL_TIERS = [{ D: 2, op: '+', simple: 1 }, { D: 2, op: MINUS, simple: 1 }, { D: 3, op: '+' }, { D: 4, op: '+' }, { D: 3, op: MINUS }, { D: 4, op: MINUS }];
   Regen.register('addsub_balance', {
     label: 'Missing number: both sides equal', grades: ['G4'],
     defaults: { G4: 2 },
@@ -1294,9 +1312,9 @@
       mistake = v.shown === v.a + v.b ? 'Added the numbers.' : 'Counted one too ' + (v.shown > d ? 'many.' : 'few.'); max = hi;
     } else if (v.kind === 'bond') {
       claim = fmt(v.a) + ' and ' + fmt(v.b) + (v.N >= 100 ? ' are complements to ' + fmt(v.N) + '.' : ' are a bond to ' + v.N + '.');
-      work = 'Add the two numbers.'; rightText = fmt(v.a) + ' + ' + fmt(v.N - v.a) + ' = ' + fmt(v.N);
-      mistake = v.N === 100 && v.a + v.b === 110 ? 'The ones make 10, so the tens must make 9.' : v.N === 1000 && v.a + v.b === 1100 ? 'The tens make 10, so the hundreds must make 9.'
-        : 'The two numbers make ' + fmt(v.a + v.b) + ', not ' + fmt(v.N) + '.'; max = v.N;
+      work = 'Add the two numbers.'; rightText = fmt(v.a) + ' + ' + fmt(v.b) + ' = ' + fmt(v.a + v.b);
+      mistake = v.N === 100 && v.a + v.b === 110 && v.a % 10 ? 'The ones make 10, so the tens must make 9.' : v.N === 1000 && v.a + v.b === 1100 && v.a % 100 ? 'The tens make 10, so the hundreds must make 9.'
+        : 'The two numbers do not make ' + fmt(v.N) + '.'; max = v.N;
     }
     var truth = v.kind === 'bond' ? v.a + v.b === v.N : v.shown === Math.abs(v.a - v.b);
     var right = truth ? 0 : 1, why = ['', ''];
@@ -1968,7 +1986,7 @@
         var bb = N - a;
         if (!truth) bb = N === 10 ? bb + (r() < 0.5 && bb > 1 ? -1 : 1) : N === 1000 ? 1100 - a : N === 100 && !t.tens ? 110 - a : bb + (bb < 90 ? 10 : -10);
         if (bb < 1) continue;
-        return { text: fmt(a) + ' + ' + fmt(bb), truth: a + bb === N, fact: fmt(a) + ' + ' + fmt(bb) + ' = ' + fmt(a + bb), why: a + bb === N ? '' : (N === 100 && a + bb === 110 ? 'The ones make 10, so the tens must make 9.' : N === 1000 && a + bb === 1100 ? 'The tens make 10, so the hundreds must make 9.' : 'They make ' + fmt(a + bb) + ', not ' + fmt(N) + '.'), size: N };
+        return { text: fmt(a) + ' + ' + fmt(bb), truth: a + bb === N, fact: fmt(a) + ' + ' + fmt(bb) + ' = ' + fmt(a + bb), why: a + bb === N ? '' : (N === 100 && a + bb === 110 && a % 10 ? 'The ones make 10, so the tens must make 9.' : N === 1000 && a + bb === 1100 && a % 100 ? 'The tens make 10, so the hundreds must make 9.' : 'They make ' + fmt(a + bb) + ', not ' + fmt(N) + '.'), size: N };
       }
       if (kind === 'story') {
         var hiS = { w5: 5, w10: 10, w20: 20 }[t.k], loS = { w5: 3, w10: 6, w20: 11 }[t.k], takeS = op === MINUS;
@@ -2798,7 +2816,8 @@
       out.meta = { n: N, k: v.k, max: val };
     } else if (f === 'has') {
       var digs = String(v.n).split('').reverse(), dg = +digs[v.place];
-      out.prompt = P.pic ? 'How many ' + UNITS[v.place] + '?' : P.ask === 'write' ? 'Write how many ' + UNITS[v.place] + ' are in ' + fmt(v.n) + '.' : 'Complete.';
+      // the digit is asked for (614 also has 61 tens in all)
+      out.prompt = (P.pic ? 'How many ' + UNITS[v.place] + '?' : P.ask === 'write' ? 'Write how many ' + UNITS[v.place] + ' are in ' + fmt(v.n) + '.' : 'Complete.') + ' Look at the ' + UNITS[v.place] + ' digit.';
       out.frame = P.ask === 'write' ? '[]' : fmt(v.n) + ' has [] ' + UNITS[v.place];
       if (P.pic && v.n < 1000) out.picture = blocksGrid(v.n);
       out.ans = [String(dg)];
@@ -2985,13 +3004,13 @@
       var L = 'abcd', right = [], lead = CA_KIND[v.kind].lead(v, P);
       v.cards.forEach(function (c, i) { if (c.truth) right.push(L[i]); });
       var lines = v.cards.map(function (c, i) { return L[i] + ') ' + c.text; }), wrong = v.cards.filter(function (c) { return !c.truth; });
-      var test = { cross10: 'Look at the ones. Does it go past a 10?', cross100: 'Look at the tens. Does it go past a hundred?', noexch: 'Check each column. Is there an exchange?',
+      var test = { cross10: 'Look at the ones. Does it go past a 10?', cross100: 'Look at the tens. Does it go past a hundred?', noexch: 'Check each column. Does it need no exchange?',
         tensonly: 'Work it out. Which digits change?', 'true': 'Work out each one. Is it right?', make: 'Add each one.', eq: 'Add each one. Make 10s first.', gt: 'Work out each one. Compare.', cmp: 'Compare each one with the first one.' }[v.kind];
       return {
         prompt: lead + ' Write the letters.', frame: lines.join('\n'), picture: '', ans: right, join: ', ', leak: 'joined', line: andList(right),
         steps: [{ text: test, change: v.cards.map(function (c, i) { return L[i] + ': ' + (c.truth ? 'yes' : 'no'); }).join('; '), say: 'Check every card.' },
           { text: 'Circle the ' + right.length + ' that work.', change: right.join(', '), say: 'Write the letters: ' + right.join(', ') + '.' }],
-        mistake: wrong[0].text + ' = ' + wrong[0].why,
+        mistake: wrong[0].why.indexOf(wrong[0].text) === 0 ? wrong[0].why : wrong[0].text + ' = ' + wrong[0].why,
         meta: { kind: v.kind, right: right.length, max: Math.max.apply(null, v.cards.map(function (c) { return Math.max.apply(null, (c.text.match(/[\d,]+/g) || ['0']).map(function (x) { return +x.replace(/,/g, ''); })); })) }
       };
     }
@@ -3146,13 +3165,13 @@
       if (F2 === 'none') { frame = P.days ? '[] ' + it : unit; ans = [v.res]; }
       else if (F2 === 'labels') { frame = B + ' = []\nAltogether = []'; ans = [v.b, v.res]; }
       else { frame = B + ': ' + f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = []\nAltogether: ' + f(v.a) + ' + [] = []'; ans = [v.b, v.b, v.res]; }
-      steps = [{ text: 'Find ' + B + (P.days ? '\'s number.' : '\'s amount.'), change: f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = ' + f(v.b), say: (more ? 'More' : 'Fewer') + ' means ' + (more ? 'add.' : 'subtract.') },
+      steps = [{ text: 'Find ' + B + (P.days ? '\'s number.' : '\'s amount.'), change: f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = ' + f(v.b), say: (more ? 'More' : money ? 'Less' : 'Fewer') + ' means ' + (more ? 'add.' : 'subtract.') },
         { text: 'Add both amounts.', change: f(v.a) + ' + ' + f(v.b) + ' = ' + f(v.res), say: 'Altogether means add them.' }];
       mistake = f(v.a + v.d) === f(v.res) ? f(v.b) + ' = found one amount only.' : f(v.a + v.d) + ' = added the two numbers in the story.';
     } else if (v.kind === 'cmp1') {
       var mo = v.op === '+';
       if (v.ask === 'res') {
-        story = N + ' has ' + v.a + ' ' + it + '. ' + N2 + ' has ' + v.d + (mo ? ' more ' : ' fewer ') + it + (P.short ? '.' : ' than ' + N + '.');
+        story = N + ' has ' + v.a + ' ' + it + '. ' + N2 + ' has ' + v.d + (mo ? ' more ' : ' fewer ') + it + ' than ' + N + '.'; // always "than": "has 2 more shells" can mean 2 more of their own
         q = 'Find how many ' + it + ' ' + N2 + ' has.';
         frame = F2 === 'none' ? '[] ' + it : v.a + ' ' + sym(v.op) + ' ' + v.d + ' = []';
         steps = [{ text: mo ? 'More means add.' : 'Fewer means take away.', change: v.a + ' ' + sym(v.op) + ' ' + v.d + ' = ' + v.res, say: (mo ? 'Count on ' : 'Count back ') + v.d + ' from ' + v.a + '.' },
@@ -3281,7 +3300,7 @@
           var cond = P.cond || 'tens', n = P.n || 3, right = xonePair(r, t.D, op, function (c) { return xoneTest(cond, c); }), cards = [right];
           if (!right) continue;
           for (var k = 0; k < 40 && cards.length < n; k++) {
-            var w = xonePair(r, t.D, op, function (c) { return !xoneTest(cond, c); });
+            var w = xonePair(r, t.D, op, function (c) { return !xoneTest(cond, c) && !(cond === 'ones' && c[0] || cond === 'tens' && c[1]); }); // no other card has that exchange at all
             if (w && !cards.some(function (x) { return x.a === w.a && x.b === w.b; })) cards.push(w);
           }
           if (cards.length < n) continue;
@@ -3299,12 +3318,12 @@
         var rr = mulberry(v.ord || 1), ord = K.shuffle(rr, v.cards.map(function (c, i) { return i; }));
         items = ord.map(function (i, j) { var c = v.cards[i]; return (P.letters ? 'abcd'[j] + ') ' : '') + ex(c.a, c.b); });
         right = ord.indexOf(0);
-        why = ord.map(function (i) { if (i === 0) return ''; var c = exCols(v.cards[i].a, v.cards[i].b, v.op), n = c.filter(Boolean).length; return n === 0 ? 'No column needs an exchange.' : n + (n === 1 ? ' exchange, in the ' + colName[c.indexOf(true)] + '.' : ' exchanges.'); });
+        why = ord.map(function (i) { if (i === 0) return ''; var c = exCols(v.cards[i].a, v.cards[i].b, v.op), n = c.filter(Boolean).length; return n === 0 ? 'no exchange.' : n + (n === 1 ? ' exchange, in the ' + colName[c.indexOf(true)] + '.' : ' exchanges.'); });
         prompt = 'Which ' + S + ' ' + (v.cond === 'two' && v.op === MINUS ? 'needs 2 exchanges' : XONE_COND[v.cond]) + '? Circle ' + (P.it ? 'it.' : 'one.');
         var rc = exCols(v.cards[0].a, v.cards[0].b, v.op);
         steps = [{ text: 'Check each column, ones first.', change: 'look for ' + (v.op === '+' ? '10 or more' : 'a top digit that is too small'), say: v.op === '+' ? 'Add the digits in each column.' : 'Is the top digit big enough?' },
           { text: 'Find the one that fits.', change: items[right] + ': ' + (rc.filter(Boolean).length ? rc.map(function (x, k) { return x ? colName[k] : ''; }).filter(Boolean).join(' and ') : 'no exchange'), say: 'Circle ' + items[right] + '.' }];
-        mistake = items[(right + 1) % items.length] + ' = ' + why[(right + 1) % items.length];
+        mistake = items[(right + 1) % items.length] + ' = has ' + why[(right + 1) % items.length];
         size = Math.max.apply(null, v.cards.map(function (c) { return c.a; }));
       } else {
         var cols = exCols(v.a, v.b, v.op), n = cols.filter(Boolean).length, where = cols.map(function (x, k) { return x ? colName[k] : ''; }).filter(Boolean).join(' and ') || 'none';
@@ -3332,6 +3351,23 @@
     demo: [
       { label: 'G3, exchange in the tens', params: { grade: 'G3', form: 'which', cond: 'tens', tier: 0 }, values: { form: 'which', op: '+', cond: 'tens', cards: [{ a: 365, b: 273 }, { a: 315, b: 421 }, { a: 204, b: 152 }], ord: 2 }, src: 'Grade 3 · Add two numbers, one exchange · You Do: "Which sum needs an exchange in the tens? Circle one. 315 + 421 / 365 + 273 / 204 + 152" (exact)' },
       { label: 'G3, how many exchanges', params: { grade: 'G3', form: 'count', tier: 1 }, values: { form: 'count', op: '+', a: 294, b: 528 }, src: 'Grade 3 · Add, more than one exchange · Exit: "How many exchanges are in 294 + 528? Circle one. 0 1 2" (exact)' }]
+  });
+
+  // ------------------------------------------------------------ the key's words: "1 ten", never "1 tens"
+  var NOT_NOUN = { was: 1, has: 1, is: 1, less: 1, plus: 1, minus: 1, makes: 1, gives: 1, equals: 1, comes: 1, goes: 1, needs: 1, adds: 1 };
+  function one(s) {
+    return typeof s === 'string' ? s.replace(/(^|[^\d.,/]|[^\d][.,] ?)1 ([a-z]{2,}s)\b/g, function (m, p, w) { return NOT_NOUN[w] ? m : p + '1 ' + w.replace(/(sh|ch|x)es$/, '$1').replace(/([^aeiou])ies$/, '$1y').replace(/([^s])s$/, '$1'); }) : s;
+  }
+  Object.keys(Regen.TYPES).filter(function (t) { return /^addsub_/.test(t); }).forEach(function (t) {
+    var def = Regen.TYPES[t], b0 = def.build;
+    if (def.oneWord) return;
+    def.oneWord = true;
+    def.build = function () {
+      var out = b0.apply(this, arguments);
+      (out.steps || []).forEach(function (s) { ['text', 'change', 'say'].forEach(function (k) { s[k] = one(s[k]); }); });
+      out.mistake = one(out.mistake);
+      return out;
+    };
   });
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };

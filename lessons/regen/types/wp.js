@@ -257,11 +257,11 @@
         out.check = add('b', 'd') + ' = ' + f('a'); out.mistake = show(v.a + v.b, fr) + ' = added, not compared.'; }
       else if (uk === 'bigger') { out.eq = f('b') + ' + ' + f('d') + ' = ' + Q; out.solve = big('b', 'd') + ' = ' + f('a'); out.check = sub('a', 'd') + ' = ' + f('b'); out.op = '+';
         out.why = 'Why? Point to the longer bar.'; out.vocab = /longer/.test(q) ? 'Longer: add the difference.' : 'More: add the difference.';
-        out.mistake = v.b !== v.d ? show(Math.abs(v.b - v.d), fr) + ' = subtracted, but this one has more.' : ''; }
+        out.mistake = v.b !== v.d ? show(Math.abs(v.b - v.d), fr) + ' = subtracted, but this one is more.' : ''; }
       else { out.eq = sub('a', 'd') + ' = ' + Q; out.solve = sub('a', 'd') + ' = ' + f('b'); out.check = big('b', 'd') + ' = ' + f('a'); out.op = MINUS;
         out.why = 'Why? Point to the shorter bar.';
         out.vocab = /fewer/.test(prompt + ' ' + (fr.text || '')) ? 'Fewer: subtract the difference.' : /shorter/.test(fr.text) ? 'Shorter: subtract the difference.' : 'Less: subtract the difference.';
-        out.mistake = show(v.a + v.d, fr) + ' = added, but this one has fewer.'; }
+        out.mistake = show(v.a + v.d, fr) + ' = added, but this one is less.'; }
     } else {
       var tm = type === 'wp_timesmany', n = tm ? 'k' : 'g';
       if (uk === 'product') { out.eq = f(n) + ' ' + TIMES + ' ' + f('e') + ' = ' + Q; out.solve = out.eq.replace(Q, f('t')); out.check = f('t') + ' ' + DIV + ' ' + f(n) + ' = ' + f('e'); out.op = TIMES;
@@ -276,15 +276,23 @@
     if (fr.vocab) out.vocab = fr.vocab;
     return out;
   }
+  // the first column that needs an exchange, in its own words ("Exchange 1 hundred for 10 tens ...")
+  var UNIT = ['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million', 'ten million'];
+  function places(x, y, op) {
+    var a = digitsOf(x), b = digitsOf(y);
+    for (var i = 0; i < Math.max(a.length, b.length); i++) if (op === '+' ? (a[i] || 0) + (b[i] || 0) >= 10 : (a[i] || 0) < (b[i] || 0))
+      return op === '+' ? ' Exchange 10 ' + UNIT[i] + 's for 1 ' + UNIT[i + 1] + ' when you need to.' : ' Exchange 1 ' + UNIT[i + 1] + ' for 10 ' + UNIT[i] + 's when you need to.';
+    return '';
+  }
   // the exchange the Solve line needs (house word "exchange"; Tim, 11 Dec)
   function exchange(type, uk, v) {
     if (type === 'wp_puttogether' && uk === 'result' || type === 'wp_takeaway' && uk === 'start' || type === 'wp_compare' && uk === 'bigger') {
       var p = type === 'wp_puttogether' ? [v.a, v.b] : type === 'wp_takeaway' ? [v.b, v.r] : [v.b, v.d];
-      return carries(p[0], p[1]) ? ' Exchange 10 ones for 1 ten when you need to.' : '';
+      return places(p[0], p[1], '+');
     }
     if (type === 'wp_equalgroups' || type === 'wp_timesmany') return '';
     var q = type === 'wp_puttogether' ? [v.w, v.a] : type === 'wp_takeaway' ? (uk === 'result' ? [v.a, v.b] : [v.a, v.r]) : (uk === 'difference' ? [v.a, v.b] : [v.a, v.d]);
-    return borrows(q[0], q[1]) ? ' Exchange 1 ten for 10 ones when you need to.' : '';
+    return places(q[0], q[1], MINUS);
   }
 
   // ------------------------------------------------------------ the type
@@ -321,7 +329,7 @@
       // the two numbers on the page, in the order the story gives them
       var shown = (fr.text.match(/\{([a-z])\}/g) || []).map(function (m) { return m[1]; });
       var known = shown.map(function (k) { return show(nums[k], fr, k); });
-      var rt = routine(type, fr.unknown, nums, fr, prompt), xch = fr.dec ? '' : exchange(type, fr.unknown, nums);
+      var rt = routine(type, fr.unknown, nums, fr, prompt), xch = fr.dec || /^count on/.test(rt.solve) ? '' : exchange(type, fr.unknown, nums);
       var schema = SCHEMA[type], art = /^[AEIOU]/.test(schema) ? 'an' : 'a';
       // the bar: labels in the schema's order, "?" for the unknown
       var L = { text: [], v: [], ans: -1, keyText: ans, title: schema + ' bar model' };
