@@ -38,83 +38,26 @@
   // tens rods (for a start number past 10): n rods of 10 cubes, drawn left of the frames
   function rods(x, y, n) { let s = ''; for (let r = 0; r < n; r++) { const rx = x + r * 40; s += `<rect x="${rx}" y="${y}" width="32" height="${C * 2}" rx="3" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
     for (let k = 1; k < 10; k++) s += `<line x1="${rx}" x2="${rx + 32}" y1="${y + k * C * .2}" y2="${y + k * C * .2}" stroke="#fff" stroke-width="1.4"/>`; } return s; }
-  // a number line from lo to hi with jumps [{from, to, label, now}], marks {n: color} and the given / answer numbers
-  function line(lo, hi, jumps, marks, opts) {
-    opts = opts || {};
-    const W = 560, x0 = 30, step = (W - 60) / (hi - lo), X = n => x0 + (n - lo) * step, Y = 150;
-    let s = defs + `<line x1="${x0 - 14}" x2="${W - 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    for (let n = lo; n <= hi; n++) { s += `<line x1="${X(n)}" x2="${X(n)}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
-      const m = marks[n];
-      if (m === 'box') s += `<rect x="${X(n) - 22}" y="${Y + 16}" width="44" height="36" rx="5" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(X(n), Y + 35, n, { size: 22 });
-      else if (m) s += `<rect x="${X(n) - 20}" y="${Y + 16}" width="40" height="36" rx="5" fill="${m === RED ? '#FDECEC' : '#E8F0FB'}" stroke="${m}" stroke-width="2.6"/>` + txt(X(n), Y + 35, n, { size: 22, fill: m });
-      else if (m === undefined && opts.ans === n) s += txt(X(n), Y + 35, n, { size: 26, w: 800, fill: BLUE });
-      else s += txt(X(n), Y + 35, n, { size: 22, w: 500, fill: '#444' }); }
-    jumps.forEach(j => { const a = X(j.from), b = X(j.to), h = 34 + Math.abs(b - a) * .25, col = j.now ? GOLD : MUTE, mx = (a + b) / 2;
-      s += `<path d="M${a} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${b} ${Y - 6}" fill="none" stroke="${col}" stroke-width="${j.now ? 4 : 3}" ${j.now ? 'marker-end="url(#cpaAh)"' : ''}/>`;
-      s += `<rect x="${mx - 30}" y="${Y - 6 - h - 30}" width="60" height="30" rx="7" fill="${j.now ? '#FFE08A' : '#EEF1F5'}" stroke="${col}" stroke-width="2"/>` + txt(mx, Y - 6 - h - 15, j.label, { size: 21, fill: j.now ? '#6E4300' : '#5F6B7A' }); });
-    (opts.under || []).forEach(u => { s += txt(X(u.at), Y + 74, u.text, { size: 21, w: u.now ? 700 : 500, fill: u.now ? '#6E4300' : '#5F6B7A' }); });
-    return svg(W, 240, s);
-  }
-
   /* ---------------------------------------------------------------- make-10-to-add: add or subtract across a 10 */
   // the problem's sum: "Find 7 + 6", "Make 10 to add 8 + 5", "Find 14 − 6", "Find 13 − 7 on the number line"
   // not part of a longer expression: no other operator and number after it (8 + 5 + 2, 12 − 6 ÷ 2), no decimal (12 − 3.6)
   const SUM = /(?:^|\b(?:Find|add|Add|works out|finds)\s+)(?<![\d.]\s*[+−×÷*\/-]?\s*)(\d{1,2})(?!\.\d)\s*([+−-])\s*(\d{1,2})(?!\d)(?!\.\d)(?!\s*=)(?!\s*[+−×÷*\/-]\s*\d)/;
-  T.push({ id: 'make-10-to-add', match(t) {
+  T.push({ id: 'make-10-to-add', match(t, ctx) {
     if (/columns|base 10|exchange/i.test(t)) return null;   // the card teaches columns or exchange, not make 10
     const m = SUM.exec(t); if (!m) return null;
-    const a = +m[1], op = m[2] === '+' ? '+' : '−', b = +m[3];
-    if (op === '+') {
-      const u = a % 10, T10 = a - u + 10, n = 10 - u, r = b - n; if (!u || r <= 0 || b > 10) return null;   // must cross a ten
-      const big = a > 10, tens = Math.floor(a / 10), LX = 50, RX = big ? LX + 50 : 0, FX = big ? RX + tens * 40 + 30 : 120, H = 2 * C;
-      const AX = big ? LX : FX - 50;   // the given number's box: before the rods (it names rods + frame), else before the frame
-      // the blue to move: one under each empty cell when there is one (straight arrows), the rest after
-      const empty = Array.from({ length: n }, (_, k) => u + k), pick = [];
-      empty.forEach(e => { const c = e % 5; if (c < b && !pick.includes(c)) pick.push(c); else pick.push(-1); });
-      for (let k = 0; k < n; k++) if (pick[k] < 0) { let j = b - 1; while (pick.includes(j)) j--; pick[k] = j; }
-      const lab = (x, y, s, col) => box(x, y, s, col);
-      const both = (moved) => {   // top frame: a's ones in red (+ the moved blue); lower frame: b's blue
-        const top = frame(FX, 20, i => i < u ? { c: RED } : i < u + n && moved ? { c: BLUE } : null);
-        const bot = frame(FX, 20 + H + 70, i => moved ? (i < r ? { c: BLUE } : null) : i < b ? { c: BLUE, ring: i >= r && i < b && false } : null);
-        return { top, bot };
-      };
-      const pic1 = () => { const { top, bot } = both(false);
-        return svg(FX + 5 * C + 150, 2 * H + 110, (big ? rods(RX, 20, tens) + txt(RX + tens * 20 - 4, H + 46, `${tens} ten${tens > 1 ? 's' : ''}`, { size: 24, w: 700 }) : '') + lab(AX, 20 + H / 2, a, RED) + top + lab(FX - 50, 20 + H + 70 + H / 2, b, BLUE) + bot); };
-      const pic2 = () => { let s = defs + (big ? rods(RX, 20, tens) + txt(RX + tens * 20 - 4, H + 46, `${tens} ten${tens > 1 ? 's' : ''}`, { size: 24, w: 700 }) : '') + lab(AX, 20 + H / 2, a, RED);
-        s += frame(FX, 20, i => i < u ? { c: RED } : i < u + n ? { ghost: true } : null);
-        s += lab(FX - 50, 20 + H + 70 + H / 2, b, BLUE);
-        s += frame(FX, 20 + H + 70, i => i < b ? { c: BLUE, ring: pick.includes(i) } : null);
-        for (let k = 0; k < n; k++) { const [x1, y1] = cellC(FX, 20 + H + 70, pick[k]), [x2, y2] = cellC(FX, 20, u + k); s += arrow(x1, y1 - C * .42, x2, y2 + C * .45); }
-        s += txt(FX + 5 * C + 16, 20 + H * .75, `${n} empty`, { anchor: 'start', fill: GOLD, size: 26 }) + txt(FX + 5 * C + 16, 20 + H + 70 + C * .5, `move ${n}`, { anchor: 'start', fill: GOLD, size: 26 });
-        return svg(FX + 5 * C + 150, 2 * H + 110, s); };
-      const lo = Math.max(0, a - 2), hi = T10 + r + 2;
-      const see1 = () => line(lo, hi, [{ from: a, to: T10, label: '+' + n, now: true }], { [a]: RED, [T10]: 'box' }, { under: [{ at: (a + T10) / 2, text: `make ${T10}`, now: true }] });
-      const see2 = () => line(lo, hi, [{ from: a, to: T10, label: '+' + n }, { from: T10, to: T10 + r, label: '+' + r, now: true }], { [a]: RED, [T10]: 'box' }, { ans: T10 + r, under: [{ at: (a + T10) / 2, text: `make ${T10}` }, { at: T10 + r / 2, text: `${r} more`, now: true }] });
-      const what = big ? `Make ${a}: ${tens} ten${tens > 1 ? 's' : ''} and ${u}. Put ${b} blue.` : `Put ${a} red in one frame. Put ${b} blue in the other.`;
-      return { type: 'make-10-to-add',
-        make: [{ text: what, pic: pic1 }, { text: `Move ${n} blue into the ${n} empty cell${n === 1 ? '' : 's'}.`, pic: pic2 }],
-        see: [{ text: `Jump ${n} from ${a} to ${T10}.`, pic: see1 }, { text: `Jump ${r} more: ${T10} to ${T10 + r}.`, pic: see2 }] };
-    }
-    // subtract across a 10: take the ones to get to the ten, then the rest from the full ten
-    const u = a % 10, T10 = a - u, r = b - u; if (a < 11 || !u || r <= 0 || b > 10) return null;
-    const tens = Math.floor(a / 10), H = 2 * C, FX = 130 + (tens > 1 ? (tens - 1) * 26 : 0);
-    const lab = (x, y, s, col) => box(x, y, s, col);
-    const draw = (stage) => {   // stage 0: a counters; 1: the u ones taken; 2: r more taken from the full ten
-      let s = defs + (tens > 1 ? rods(20, 20 + H + 40, tens - 1) : '') + lab(FX - 60, 20 + H + 20, a, RED);
-      s += frame(FX, 20, i => stage >= 2 && i >= 10 - r ? { gone: true } : { c: RED });
-      s += frame(FX, 20 + H + 40, i => i < u ? (stage >= 1 ? { gone: true, old: stage >= 2 } : { c: RED }) : null);
-      if (stage === 1) s += txt(FX + 5 * C + 16, 20 + H + 40 + C * .5, `take ${u}`, { anchor: 'start', fill: GOLD, size: 26 }) + txt(FX + 5 * C + 16, 20 + C, `${T10} left`, { anchor: 'start', fill: INK, size: 26 });
-      if (stage === 2) s += txt(FX + 5 * C + 16, 20 + C * .5, `${T10 - r} left`, { anchor: 'start', fill: INK, size: 26 }) + txt(FX + 5 * C + 16, 20 + C * 1.5, `take ${r} more`, { anchor: 'start', fill: GOLD, size: 26 })
-        + txt(FX + 5 * C + 16, 20 + H + 40 + C * .5, `take ${u}`, { anchor: 'start', fill: MUTE, size: 26 }) + txt(FX + 5 * C + 16, 20 + H + 40 + C * 1.5, `${u} + ${r} =`, { anchor: 'start', fill: INK, size: 26 }) + box(FX + 5 * C + 130, 20 + H + 40 + C * 1.5, b, BLUE, 26);
-      return svg(FX + 5 * C + 190, 2 * H + 80, s); };
-    const lo = T10 - r - 2, hi = a + 2;
-    const see1 = () => line(lo, hi, [{ from: a, to: T10, label: '−' + u, now: true }], { [a]: RED, [T10]: 'box' }, { under: [{ at: (a + T10) / 2, text: `back to ${T10}`, now: true }] });
-    const see2 = () => line(lo, hi, [{ from: a, to: T10, label: '−' + u }, { from: T10, to: T10 - r, label: '−' + r, now: true }], { [a]: RED, [T10]: 'box' }, { ans: T10 - r, under: [{ at: (a + T10) / 2, text: `back to ${T10}` }, { at: T10 - r / 2, text: `back ${r} more`, now: true }] });
-    return { type: 'make-10-to-add',
-      make: [{ text: tens > 1 ? `Make ${a}: ${tens} tens and ${u}. Put 1 ten in a ten frame.` : `Make ${a}: a full ten and ${u} more.`, pic: () => draw(0) },
-        { text: `Take away the ${u}. ${T10} are left.`, pic: () => draw(1) },
-        { text: `${b} is ${u} and ${r}. Take ${r} more.`, pic: () => draw(2) }],
-      see: [{ text: `Jump back ${u} from ${a} to ${T10}.`, pic: see1 }, { text: `Jump back ${r} more: ${T10} to ${T10 - r}.`, pic: see2 }] };
+    const f = { a: +m[1], op: m[2] === '+' ? '+' : '−', b: +m[3] }, u = f.a % 10;
+    if (!u || f.b > 10) return null;   // must cross a ten
+    if (f.op === '+' ? u + f.b <= 10 : f.a < 11 || f.b <= u) return null;
+    if (ctx && ctx.mode === 'quick') return mtQuick(f, t);
+    const r = mtOne(f, mtAsk(t, f)), end = r.see.pop(), fin = r.fin; let q;
+    if ((q = /\b([A-Z][a-z]+) works out \d+ − \d+: \d+ − \d+ = \d+, (\d+ \+ \d+) = \d+\./.exec(t)) && /True or False/.test(t)) r.see.push({ text: `Compare with ${q[1]}'s work: ${q[2]}.`, pic: fin }, { text: 'So circle True or False. Write the answer.', pic: fin });
+    else if ((q = /\b([A-Z][a-z]+) partitions \d+ into (\d+ and \d+)\./.exec(t)) && /True or False/.test(t)) r.see.push({ text: `Compare with ${q[1]}'s parts: ${q[2]}.`, pic: fin }, { text: 'So circle True or False. Write the answer.', pic: fin });
+    else if ((q = /\band (\d+) \+ (\d+)\. Explain which is easier/.exec(t)) && +q[1] === 10 && f.a + f.b === 10 + +q[2]) {   // 9 + 6 and 10 + 5: one line for each, the same place and scale
+      const g = { a: 10, op: '+', b: +q[2] }, R = mtRange([f, g]), rows = k => () => mtRows([f, g], R, k);
+      r.see[1].pic = () => mtRows([f, g], R, 0, { first: true }); r.see[2].pic = rows(0); r.see[0].pic = () => mtSplit(f, { W: 660, H: 300 });
+      r.see.push({ text: `10 + ${g.b}: start at 10. Jump ${g.b}.`, pic: rows(1) }, { text: 'So write both answers. Say which is easier.', pic: rows(2) }); }
+    else r.see.push(end);
+    return { type: 'make-10-to-add', make: r.make, see: r.see };
   } });
 
 
@@ -22730,64 +22673,125 @@
      Make it: counters on ten frames (tens rods past 20): fill the frame to 10 first (moved counters ringed gold), or take the
      ones first, then the rest from a full ten (crossed out in gold). See it: a number line, jump to the ten, then the rest;
      each answer is a gold ? (a ten that is an answer too). Every sign is in the words: no story is read. */
-  // a number line lo..hi: marks {n: 'red' | 'ten' | 'ask'}; jumps [{from, to, label, now}]; an 'ask' tick shows a gold ? and no number
-  function mtLine(lo, hi, jumps, marks) {
-    const W = 560, x0 = 34, step = (W - 68) / (hi - lo), X = n => x0 + (n - lo) * step, Y = 150;
-    let s = defs + `<line x1="${x0 - 16}" x2="${W - 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    for (let n = lo; n <= hi; n++) { const m = marks[n], x = X(n);
+  /* One set of pictures for all the make-10-to-add problems (both templates). One canvas per problem, so nothing jumps
+     from step to step: the frames, rods and lines stay at one place and size, and a counter that stays keeps its cell. */
+  const mtDefs = defs + defs.replace('cpaAh', 'cpaAhg').replace(GOLD, MUTE);   // gold and gray arrowheads
+  // one number line at (x0..x1, axis Y): marks {n: 'red' | 'ten' | 'ask'}; jumps [{from, to, label, now}]; an 'ask' tick shows a gold ? and no number; hc: the highest arc
+  function mtAxis(x0, x1, Y, lo, hi, jumps, marks, hc) {
+    const step = (x1 - x0) / (hi - lo), X = n => x0 + (n - lo) * step;
+    let s = `<line x1="${x0 - 16}" x2="${x1 + 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let n = lo; n <= hi; n++) { const m = marks[n], x = X(n), w = n > 99 ? 26 : 21;
       s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
-      if (m === 'red') s += `<rect x="${x - 21}" y="${Y + 16}" width="42" height="36" rx="5" fill="#FDECEC" stroke="${RED}" stroke-width="2.6"/>` + txt(x, Y + 35, n, { size: 22, fill: RED });
-      else if (m === 'ten') s += `<rect x="${x - 21}" y="${Y + 16}" width="42" height="36" rx="5" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.6"/>` + txt(x, Y + 35, n, { size: 22, fill: '#6E4300' });
+      if (m === 'red') s += `<rect x="${x - w}" y="${Y + 16}" width="${2 * w}" height="36" rx="5" fill="#FDECEC" stroke="${RED}" stroke-width="2.6"/>` + txt(x, Y + 35, n, { size: 22, fill: RED });
+      else if (m === 'ten') s += `<rect x="${x - w}" y="${Y + 16}" width="${2 * w}" height="36" rx="5" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.6"/>` + txt(x, Y + 35, n, { size: 22, fill: '#6E4300' });
       else if (m === 'ask') s += `<rect x="${x - 21}" y="${Y + 16}" width="42" height="36" rx="5" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.4"/>` + txt(x, Y + 35, '?', { size: 26, w: 800, fill: GOLD });
       else s += txt(x, Y + 35, n, { size: 20, w: 500, fill: '#444' }); }
-    jumps.forEach(j => { const a = X(j.from), b = X(j.to), h = 30 + Math.abs(b - a) * .22, col = j.now ? GOLD : MUTE, mx = (a + b) / 2;
-      s += `<path d="M${a} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${b} ${Y - 6}" fill="none" stroke="${col}" stroke-width="${j.now ? 4 : 3}" marker-end="url(#cpaAh)"/>`;
+    jumps.forEach(j => { const a = X(j.from), b = X(j.to), h = Math.min(hc, 30 + Math.abs(b - a) * .22), col = j.now ? GOLD : MUTE, mx = (a + b) / 2;
+      s += `<path d="M${a} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${b} ${Y - 6}" fill="none" stroke="${col}" stroke-width="${j.now ? 4 : 3}" marker-end="url(#${j.now ? 'cpaAh' : 'cpaAhg'})"/>`;
       s += `<rect x="${mx - 28}" y="${Y - 6 - h - 30}" width="56" height="30" rx="7" fill="${j.now ? '#FFE08A' : '#EEF1F5'}" stroke="${col}" stroke-width="2"/>` + txt(mx, Y - 6 - h - 15, j.label, { size: 21, fill: j.now ? '#6E4300' : '#5F6B7A' }); });
-    return svg(W, 210, s);
+    return s;
   }
-  // the line for one fact: to the ten, then the rest. o.tenAsk: the ten is an answer too (a gold ?); o.restAsk: the rest is the answer (+?)
-  function mtFact(f, o) {
-    o = o || {}; const { a, op, b } = f, u = a % 10, T10 = op === '+' ? a - u + 10 : a - u, n = op === '+' ? 10 - u : u, r = b - n, end = op === '+' ? a + b : a - b;
-    const lo = Math.min(a, end) - 1, hi = Math.max(a, end) + 1, sg = op === '+' ? '+' : '−', marks = { [a]: 'red' };
-    const jumps = [];
-    if (n > 0) { jumps.push({ from: a, to: T10, label: sg + n, now: !!o.first || r <= 0 }); marks[T10] = r <= 0 || o.tenAsk ? 'ask' : 'ten'; }
-    if (r > 0 && !o.first) { jumps.push({ from: T10, to: end, label: o.restAsk ? sg + '?' : sg + r, now: true }); marks[end] = 'ask'; }
-    if (n === 0) { jumps.length = 0; jumps.push({ from: a, to: end, label: sg + b, now: true }); marks[end] = 'ask'; }
-    return mtLine(lo, hi, jumps, marks);
+  const mtLine = (lo, hi, jumps, marks) => svg(560, 210, mtDefs + mtAxis(34, 526, 150, lo, hi, jumps, marks, 100));
+  const mtEnd = f => f.op === '+' ? f.a + f.b : f.a - f.b;
+  const mtTen = f => f.op === '+' ? f.a - f.a % 10 + (f.a % 10 ? 10 : 0) : f.a - f.a % 10;
+  // one lo and hi for all the facts of a problem; when they are far apart (10 − 4, 80 − 4) each its own, all as wide as the widest
+  function mtRange(F) {
+    const L = F.map(f => Math.min(f.a, mtEnd(f)) - 1), H = F.map(f => Math.max(f.a, mtEnd(f)) + 1), lo = Math.min(...L), hi = Math.max(...H);
+    if (hi - lo <= 14) return F.map(() => [lo, hi]);
+    const sp = Math.max(...F.map((f, i) => H[i] - L[i])); return F.map((f, i) => [H[i] - sp, H[i]]);
   }
-  // counters for a + b: stage 3 a only; 0 a and b apart; 1 n blue moved to fill a's frame (ringed gold); 2 the move shown with arrows (b still whole)
-  function mtAdd(a, b, stage) {
-    const u = a % 10, t = Math.floor(a / 10), n = 10 - u, r = b - n, H = 2 * C, RX = 96, FX = t ? RX + t * 40 + 26 : RX, Y2 = 20 + H + 64;
-    let s = defs + box(50, 20 + H / 2, a, RED) + (stage === 3 || (stage === 1 && r <= 0) ? '' : box(50, Y2 + H / 2, b, BLUE));
-    if (t) s += rods(RX, 20, t) + txt(RX + t * 20 - 4, H + 40, `${t} ten${t > 1 ? 's' : ''}`, { size: 20 });
-    if (stage === 1) {
-      s += frame(FX, 20, i => i < u ? { c: RED } : { c: BLUE, ring: true });
-      if (r > 0) s += frame(FX, Y2, i => i < r ? { c: BLUE } : null);
-      s += txt(FX + 5 * C + 14, 20 + H / 2, 'full', { anchor: 'start', fill: GOLD, size: 24 });
-    } else if (stage === 2) {
-      const pick = []; for (let k = 0; k < n; k++) { const c = (u + k) % 5; pick.push(c < b && !pick.includes(c) ? c : -1); }
-      for (let k = 0; k < n; k++) if (pick[k] < 0) { let j = b - 1; while (pick.includes(j)) j--; pick[k] = j; }
-      s += frame(FX, 20, i => i < u ? { c: RED } : { ghost: true }) + frame(FX, Y2, i => i < b ? { c: BLUE, ring: pick.includes(i) } : null);
-      for (let k = 0; k < n; k++) { const [x1, y1] = cellC(FX, Y2, pick[k]), [x2, y2] = cellC(FX, 20, u + k); s += arrow(x1, y1 - C * .42, x2, y2 + C * .45); }
-      s += txt(FX + 5 * C + 14, Y2 + C * .5, `move ${n}`, { anchor: 'start', fill: GOLD, size: 24 });
-    } else if (stage === 3) return svg(FX + 5 * C + 40, 20 + H + 40, s + frame(FX, 20, i => i < u ? { c: RED } : null));   // a only
-    else s += frame(FX, 20, i => i < u ? { c: RED } : null) + frame(FX, Y2, i => i < b ? { c: BLUE } : null);
-    return svg(FX + 5 * C + 120, stage === 1 && r <= 0 ? 20 + H + 40 : Y2 + H + 16, s);
+  // the jumps and marks of one fact: to the ten, then the rest. o.first: the first jump only; o.tenAsk: the ten is an answer too (a gold ?);
+  // o.firstAsk / o.restAsk: that jump is an answer (+?); o.old: drawn gray (an earlier sum)
+  function mtSpec(f, o) {
+    o = o || {}; const { a, op, b } = f, u = a % 10, T10 = mtTen(f), n = Math.abs(T10 - a), r = b - n, end = mtEnd(f), sg = op === '+' ? '+' : '−', marks = { [a]: 'red' }, jumps = [];
+    if (n > 0) { jumps.push({ from: a, to: T10, label: sg + (o.firstAsk ? '?' : n), now: !o.old && (!!o.first || r <= 0) }); marks[T10] = (r <= 0 && !o.tenGiven) || o.tenAsk ? 'ask' : 'ten'; }
+    else { jumps.push({ from: a, to: end, label: sg + b, now: !o.old }); marks[end] = 'ask'; }
+    if (n > 0 && r > 0 && !o.first) { jumps.push({ from: T10, to: end, label: o.restAsk ? sg + '?' : sg + r, now: !o.old }); marks[end] = 'ask'; }
+    return { jumps, marks };
   }
-  // counters for a − b: a full ten frame (and tens rods, or a 2nd full frame for 20) and the ones; stage 1 the ones (or all of b) crossed out; stage 2 the rest from the full ten
-  function mtSub(a, b, stage) {
-    const u = a % 10, t = Math.floor(a / 10), r = u ? b - u : b, H = 2 * C, Y2 = 20 + H + 50, two = !u && t === 2, k = two ? 0 : t - 1, RX = 96, FX = k ? RX + k * 40 + 26 : RX;
-    let s = defs + box(50, 20 + H / 2, a, RED) + (stage && u ? box(50, Y2 + H / 2, b, BLUE) : '');
-    if (k) s += rods(RX, 20, k) + txt(RX + k * 20 - 4, H + 40, `${k} ten${k > 1 ? 's' : ''}`, { size: 20 });
-    const fromTen = u ? stage >= 2 : stage >= 1;
+  function mtFact(f, o, R) { const q = mtSpec(f, o), [lo, hi] = R || mtRange([f])[0]; return mtLine(lo, hi, q.jumps, q.marks); }
+  // a line for each fact, one under the other, on one canvas: rows 0..k are drawn, row k in gold; k = F.length: all of them, all in gold
+  function mtRows(F, R, k, o) {
+    const P = F.length > 3 ? 130 : 150; let s = mtDefs;
+    F.forEach((f, i) => { if (i > k) return; const q = mtSpec(f, Object.assign({}, o, { old: i < k && k < F.length, first: i === k && o && o.first })), Y = i * P + P - 58;
+      s += txt(8, Y, f.lab || `${f.a} ${f.op} ${f.b}`, { size: 24, w: 700, anchor: 'start', fill: i < k && k < F.length ? '#5F6B7A' : INK }) + mtAxis(136, 626, Y, R[i][0], R[i][1], q.jumps, q.marks, P - 98); });
+    return svg(660, F.length * P, s);
+  }
+  // the second number split in 2: the part to the ten and the rest; a part the card asks for is a gold ?
+  function mtSplit(f, o) {
+    o = o || {}; const n = Math.abs(mtTen(f) - f.a), r = f.b - n, W = o.W || 560, H = o.H || 210, cx = W / 2, y1 = H / 2 - 55, y2 = H / 2 + 50, R = 40;
+    let s = `<line x1="${cx}" y1="${y1}" x2="${cx - 95}" y2="${y2}" stroke="${INK}" stroke-width="3"/><line x1="${cx}" y1="${y1}" x2="${cx + 95}" y2="${y2}" stroke="${INK}" stroke-width="3"/>`;
+    const c = (x, y, v, ask, bg, col) => `<circle cx="${x}" cy="${y}" r="${R}" fill="${ask ? '#FFF8E1' : bg}" stroke="${ask ? GOLD : col}" stroke-width="${ask ? 4 : 3}"/>` + txt(x, y + 2, ask ? '?' : v, { size: 34, w: 800, fill: ask ? GOLD : col });
+    s += c(cx, y1, f.b, false, '#E8F0FB', BLUE) + c(cx - 95, y2, n, o.firstAsk, '#FFF3C4', '#8A5A00') + c(cx + 95, y2, r, o.restAsk, '#fff', INK);
+    s += txt(cx - 95 - R - 12, y2, 'to the ten', { size: 21, w: 600, fill: '#5F6B7A', anchor: 'end' }) + txt(cx + 95 + R + 12, y2, 'the rest', { size: 21, w: 600, fill: '#5F6B7A', anchor: 'start' });
+    return svg(W, H, s);
+  }
+  /* counters: the number's box at the left, tens rods (k places kept for them), then the ten frames. L: one layout for the whole problem
+     {k: tens rods to keep room for, two: a second frame is used} */
+  const mtLay = F => ({ k: Math.max(...F.map(f => { const t = Math.floor(f.a / 10); return f.op === '+' ? t : !(f.a % 10) && t === 2 ? 0 : t - 1; })), two: F.some(f => f.op === '+' ? f.a % 10 + f.b > 10 : f.a % 10 > 0 || f.a === 20) });
+  function mtBase(L, k, H2) {   // the rods beside the frame, the place of the frames and the canvas
+    const RX = 96, FX = L.k ? RX + L.k * 40 + 26 : RX, x = RX + (L.k - k) * 40, H = 2 * C, Y2 = 20 + H + 64;
+    return { FX, Y2, H, rods: k > 0 ? rods(x, 20, k) + txt(x + k * 20 - 4, H + 42, `${k} ten${k > 1 ? 's' : ''}`, { size: 20 }) : '', out: s => svg(FX + 5 * C + 120, L.two ? Y2 + H + 16 : 20 + H + 40, s) };
+  }
+  // a + b: 'a' a only; 'apart' a and b in 2 frames; 'move' arrows from the last blue counters to the empty cells; 'after' they are there and the rest stay in their cells
+  function mtAdd(f, stage, L, o) {
+    o = o || {}; const { a, b } = f, u = a % 10, n = 10 - u, r = b - n, B = mtBase(L, Math.floor(a / 10)), { FX, Y2, H } = B;
+    let s = defs + B.rods + box(50, 20 + H / 2, a, RED) + (stage === 'apart' || stage === 'move' ? box(50, Y2 + H / 2, b, BLUE) : '');
+    s += frame(FX, 20, i => i < u ? { c: RED } : stage === 'after' ? { c: BLUE, ring: true } : stage === 'move' ? { ghost: true } : null);
+    if (stage === 'after') s += txt(FX + 5 * C + 14, 20 + H / 2, 'full', { anchor: 'start', fill: GOLD, size: 24 });
+    if (stage !== 'a' && L.two && (r > 0 || stage !== 'after')) s += frame(FX, Y2, i => i < (stage === 'after' ? r : b) ? { c: BLUE, ring: stage === 'move' && i >= r } : null);
+    if (stage === 'move') {
+      const byCol = i0 => Array.from({ length: n }, (_, k) => i0 + k).sort((p, q) => p % 5 - q % 5 || p - q), from = byCol(r), to = byCol(u);   // left to left, so arrows do not cross
+      for (let k = 0; k < n; k++) { const [x1, y1] = cellC(FX, Y2, from[k]), [x2, y2] = cellC(FX, 20, to[k]), d = Math.hypot(x2 - x1, y2 - y1), q = C * .4 / d;
+        s += arrow((x1 + (x2 - x1) * q).toFixed(1), (y1 + (y2 - y1) * q).toFixed(1), (x2 - (x2 - x1) * q).toFixed(1), (y2 - (y2 - y1) * q).toFixed(1)); }
+      if (!o.firstAsk) s += txt(FX + 5 * C + 14, Y2 + C * .5, `move ${n}`, { anchor: 'start', fill: GOLD, size: 24 }); }
+    return B.out(s);
+  }
+  // a − b: a full ten frame (and tens rods, or a 2nd full frame for 20) and the ones; stage 1 the ones (or all of b) crossed out; stage 2 the rest from the full ten
+  function mtSub(f, stage, L, o) {
+    o = o || {}; const { a, b } = f, u = a % 10, t = Math.floor(a / 10), r = u ? b - u : b, two = !u && t === 2, B = mtBase(L, two ? 0 : t - 1), { FX, Y2, H } = B, fromTen = u ? stage >= 2 : stage >= 1;
+    let s = defs + B.rods + box(50, 20 + H / 2, a, RED) + (stage ? txt(50, 20 + H / 2 + 46, `− ${b}`, { size: 28, fill: BLUE }) : '');
     s += frame(FX, 20, i => fromTen && i >= 10 - r ? { gone: true } : { c: RED });
     if (u) s += frame(FX, Y2, i => i < u ? (stage >= 1 ? { gone: true, old: stage >= 2 } : { c: RED }) : null);
     else if (two) s += frame(FX, Y2, () => ({ c: RED }));
-    if (stage === 1 && u) s += txt(FX + 5 * C + 14, Y2 + C * .5, `take ${u}`, { anchor: 'start', fill: GOLD, size: 24 });
-    if (fromTen) s += txt(FX + 5 * C + 14, 20 + C * 1.5, `take ${r}`, { anchor: 'start', fill: GOLD, size: 24 });
-    if (stage >= 2 && u) s += txt(FX + 5 * C + 14, Y2 + C * .5, `take ${u}`, { anchor: 'start', fill: MUTE, size: 24 });
+    if (stage >= 1 && u && !o.firstAsk) s += txt(FX + 5 * C + 14, Y2 + C * .5, `take ${u}`, { anchor: 'start', fill: stage === 1 ? GOLD : MUTE, size: 24 });
+    if (fromTen) s += txt(FX + 5 * C + 14, 20 + C * 1.5, o.restAsk ? 'the rest' : `take ${r}`, { anchor: 'start', fill: GOLD, size: 24 });
     if (two && stage >= 1) s += txt(FX + 5 * C + 14, Y2 + C, 'stays', { anchor: 'start', fill: INK, size: 24 });
-    return svg(FX + 5 * C + 120, (u || two ? Y2 + H : 20 + H + 30) + 16, s);
+    return B.out(s);
+  }
+  // which numbers of the 2 steps the card leaves blank: the first jump (8 + _ = 10), the ten (6 + 4 = _), the rest (10 + _ =)
+  function mtAsk(t, f) {
+    const n = Math.abs(mtTen(f) - f.a), r = f.b - n, T10 = mtTen(f), op = f.op === '+' ? '\\+' : '−', o = {}; let m;
+    if (/ works out \d+ − \d+: /.test(t)) return o;   // a worked line to check: its numbers are given
+    if (/ partitions \d+ into /.test(t)) { o.firstAsk = o.restAsk = true; return o; }   // "Is Amir right?": the parts are the thing to check
+    if ((m = new RegExp(`(?:^|\\s)${f.a} ${op} (${n} )?= (${T10} )?(${T10} )?(${op} (?==))?`).exec(t))) { o.firstAsk = !m[1]; o.tenAsk = !m[3]; o.restAsk = !!m[4]; }
+    else { o.firstAsk = /bond to 10 for \d is/.test(t); o.restAsk = new RegExp(`(?:^|\\s)10 ${op} =`).test(t) || (m = new RegExp(`(?:^|\\s)${f.b} = ${n} \\+(?: (\\d+))?`).exec(t)) && +m[1] !== r || false; }
+    return o;
+  }
+  const mtTens = a => { const k = Math.floor(a / 10), u = a % 10; return `${k} ten${k > 1 ? 's' : ''}${u ? ` and ${u}` : ''}`; };
+  const mtFull = a => { const k = Math.floor(a / 10) - 1, u = a % 10; return k ? `${k} ten${k > 1 ? 's' : ''}, 1 full ten frame and ${u}` : `1 full ten frame and ${u} more`; };   // as mtSub draws it
+  const mtOnes = u => u === 1 ? '1' : `${u} ones`, mtCap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  // Make it for one fact across a ten, 3 steps (p: "9 + 7: " when the card has more than one)
+  function mtMake(f, L, o, p) {
+    o = o || {}; const u = f.a % 10, n = f.op === '+' ? 10 - u : u, r = f.b - n, st = s => p ? p + s : mtCap(s);
+    if (f.op === '+') return [{ text: st(f.a < 10 ? `put ${f.a} red counters in one frame. Put ${f.b} blue counters in the other.` : `make ${f.a}: ${mtTens(f.a)}. Put ${f.b} blue counters in the next frame.`), pic: () => mtAdd(f, 'apart', L, o) },
+      { text: o.firstAsk ? 'Move blue counters to fill the red frame.' : `Move ${n} blue counter${n === 1 ? '' : 's'} to fill the red frame.`, pic: () => mtAdd(f, 'move', L, o) },
+      { text: 'The red frame is full. Count the blue counters left.', pic: () => mtAdd(f, 'after', L, o) }];
+    return [{ text: st(`make ${f.a}: ${mtFull(f.a)}.`), pic: () => mtSub(f, 0, L, o) }, { text: o.firstAsk ? 'Take away the ones first.' : `Take away the ${mtOnes(u)}.`, pic: () => mtSub(f, 1, L, o) },
+      { text: o.firstAsk ? `Take the rest of ${f.b} from the full ten.` : o.restAsk ? `${f.b} is ${u} and the rest. Take the rest from the full ten.` : `${f.b} is ${u} and ${r}. Take ${r} more from the full ten.`, pic: () => mtSub(f, 2, L, o) }];
+  }
+  const mtSplitTx = (f, o) => { const n = Math.abs(mtTen(f) - f.a); return o && o.firstAsk ? `Split ${f.b}: ${f.op === '+' ? 'fill the ten' : 'get to the ten'}, then the rest.` : o && o.restAsk ? `${f.b} is ${n} and the rest.` : `${f.b} is ${n} and ${f.b - n}.`; };
+  // one fact on the card: Make it and See it, and fin: the last picture
+  function mtOne(f, o) {
+    const n = Math.abs(mtTen(f) - f.a), r = f.b - n, bk = f.op === '+' ? '' : ' back', ten = o.tenAsk ? (f.op === '+' ? 'the next ten' : 'the ten') : mtTen(f), fin = () => mtFact(f, o);
+    return { fin, make: mtMake(f, mtLay([f]), o), see: [{ text: mtSplitTx(f, o), pic: () => mtSplit(f, o) },
+      { text: o.firstAsk ? `Start at ${f.a}. Jump${bk} to ${ten}.` : `Start at ${f.a}. Jump${bk} ${n} to ${ten}.`, pic: () => mtFact(f, Object.assign({}, o, { first: true })) },
+      { text: o.restAsk ? `Jump${bk} the rest.` : `Jump${bk} ${r} more.`, pic: fin }, { text: o.firstAsk || o.tenAsk || o.restAsk ? 'So write the missing numbers.' : 'So write the number you land on.', pic: fin }] };
+  }
+  function mtQuick(f, t) {   // Warm-up and Check: See it only
+    const n = Math.abs(mtTen(f) - f.a), bk = f.op === '+' ? '' : ' back', pic = () => mtFact(f), see = [{ text: n ? `Jump${bk} ${n} to ${mtTen(f)}. Then jump${bk} ${f.b - n} more.` : `Start at ${f.a}. Jump${bk} ${f.b}.`, pic }];
+    if (/: circle \d/.test(t)) see.push({ text: 'So circle the number you land on.', pic });
+    return { type: 'make-10-to-add', kind: 'quick', make: [], see };
   }
   T.push({ id: 'make-10-to-add-more', match(t, ctx) {
     ctx = ctx || {};
@@ -22796,34 +22800,35 @@
     const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
     t = t.replace(/[★]/g, ' ').replace(/_{2,}/g, ' ').replace(/\s+([.,?])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/True|False|Which|\bsays?\b|Explain|\bYes\b|\bNo\b|correct|right|wrong|mistake|notice|Circle|Why|[×÷<>\/]|\d\.\d|\b(cm|m|kg|g|L|ml|dh|QR)\b/.test(t)) return null;
+    const L0 = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'); let m;
+    if (quick && (m = /^(\d0) − (\d): circle \d{2}, \d{2} or \d{2}\.$/.exec(t))) return mtQuick({ a: +m[1], op: '−', b: +m[2] }, t);   // 40 − 6: circle 34, 36 or 46.
+    if (L0 === 'g1-add-to-the-next-10' && !quick && (m = mtNext(t))) return m;
+    if (/True|False|Which|\bsays?\b|Explain|\bYes\b|\bNo\b|correct|right|wrong|mistake|notice|Circle|Why|[×÷<>\/]|\d\.\d|\b(cm|m|kg|g|L|ml|dh|QR)\b/.test(t.replace(/^Complete\. What do you notice\? /, ''))) return null;
     t = t.replace(/ is the same as 10 \+/g, ' = 10 +');
     const M = /^(?:(.*?) |(Add|Subtract))?((?:\d{1,2} [+−] \d{1,2} =(?: 10 \+)? ?)+)$/.exec(t); if (!M) return null;
     if (M[2] && !quick) return null;   // a Warm-up tag stuck to the sum (Add47 + 6 =) when the card has no .wtag
-    const head = (M[1] || '').replace(/\.$/, ''), F = [], re = /(\d{1,2}) ([+−]) (\d{1,2}) =( 10 \+)?/g; let m;
+    const head = (M[1] || '').replace(/\.$/, ''), F = [], re = /(\d{1,2}) ([+−]) (\d{1,2}) =( 10 \+)?/g;
     while ((m = re.exec(M[3]))) F.push({ a: +m[1], op: m[2], b: +m[3], ten: !!m[4] });
     if (!F.length || F.length > 3 || F.some(f => f.b < 1 || f.b > 9 || f.a < 1)) return null;
     const H = head ? head.split('. ') : [];
     const ok = list => H.every(h => list.some(p => p.test(h)));
     const cross = f => { const u = f.a % 10; return f.op === '+' ? u > 0 && u + f.b > 10 : f.a > 10 && u > 0 && f.b > u; };
-    const T10 = f => f.op === '+' ? f.a - f.a % 10 + 10 : f.a - f.a % 10;
-    const ret = (kind, make, see, qk) => quick ? { type: 'make-10-to-add', kind, make: [], see: [qk || see[0]] } : { type: 'make-10-to-add', kind, make, see };
+    const T10 = mtTen, ret = (kind, make, see) => quick ? null : { type: 'make-10-to-add', kind, make, see };
     const fx = f => `${f.a} ${f.op} ${f.b}`, both = F.length === 2 ? 'both answers' : F.length === 3 ? 'the 3 answers' : 'the answer';
-    const tensOf = a => { const k = Math.floor(a / 10), u = a % 10; return `${k} ten${k > 1 ? 's' : ''}${u ? ` and ${u}` : ''}`; };
-    const subOf = a => { const k = Math.floor(a / 10) - 1, u = a % 10; return `${k ? `${k} ten${k > 1 ? 's' : ''}, ` : ''}1 full ten frame and ${u}`; };   // as mtSub draws it
     const NL = /^Use the number line$/, TF = /^Use the ten frames$/;
+    const R = mtRange(F), L = mtLay(F), nR = F.length, WH = { W: 660, H: nR * 150 }, all = o => () => mtRows(F, R, nR, o);
+    // See it for each fact across a ten: split the second number, then the 2 jumps on that fact's own line
+    const across = o => [].concat(...F.map((f, i) => { const n = Math.abs(T10(f) - f.a), bk = f.op === '+' ? '' : ' back';
+      return [{ text: `${fx(f)}: ${mtSplitTx(f, o)}`, pic: () => mtSplit(f, Object.assign({}, o, WH)) },
+        { text: `Jump${bk} ${n} to ${T10(f)}. Then jump${bk} ${o && o.restAsk ? 'the rest' : `${f.b - n} more`}.`, pic: () => mtRows(F, R, i, o) }]; }));
 
     /* ---- same-as-10: 9 + 7 = 10 + (the rest of 7 is the answer) */
     if (F.every(f => f.ten)) {
       if (!ok([/^Complete the sentence$/, /^Complete$/, /^Make the ten first$/])) return null;
       if (F.some(f => f.op !== '+' || f.a > 9 || !cross(f))) return null;
-      const make = F.map(f => { const n = 10 - f.a;
-        return { text: `${fx(f)}: put ${f.a} red counters in one ten frame and ${f.b} blue counters in the other. Move ${n} blue to fill the red frame.`, pic: () => mtAdd(f.a, f.b, 2) }; });
-      const see = F.map(f => { const n = 10 - f.a;
-        return { text: `${fx(f)}: ${f.b} is ${n} and the rest. Jump ${n} from ${f.a} to 10. Then jump the rest.`, pic: () => mtFact(f, { restAsk: true }) }; });
-      const last = F[F.length - 1];
-      see.push({ text: F.length > 1 ? 'So write the rest after each 10 +.' : `So write the rest of ${last.b} after 10 +.`, pic: () => mtFact(last, { restAsk: true }) });
-      return ret('same-as-10', make, see);
+      const o = { restAsk: true }, make = [].concat(...F.map(f => mtMake(f, L, o, nR > 1 ? `${fx(f)}: ` : '')));
+      if (nR === 1) { const r = mtOne(F[0], o); r.see[3].text = `So write the rest of ${F[0].b} after 10 +.`; return ret('same-as-10', r.make, r.see); }
+      return ret('same-as-10', make, across(o).concat([{ text: 'So write the rest after each 10 +.', pic: all(o) }]));
     }
     if (F.some(f => f.ten)) return null;
 
@@ -22831,87 +22836,81 @@
     if (F.length === 2 && F.every(f => f.op === '−' && f.a % 10 === 0 && f.a <= 90)) {
       const [f1, f2] = F, help = f1.a === 10 && f2.a >= 20 && f1.b === f2.b, pair = f1.a === f2.a && f1.a >= 20 && f1.b !== f2.b;
       if (!help && !pair) return null;
-      const N = f2.a, b = f2.b;
+      const N = f2.a, b = f2.b, LN = mtLay([f2]);
       const pats = [NL, TF, /^Use the bond to 10$/, new RegExp(`^Use 10 − ${b} to (?:work out ${N} − ${b}|help)$`), new RegExp(`^(?:[A-Z][a-z]+ works|Work) out ${N} − ${b}$`)];
       if (!ok(pats) || (pair && H.some(h => !NL.test(h) && !TF.test(h)))) return null;
-      const mk = `Make ${N}: ${N === 20 ? '2 full ten frames' : `${N / 10 - 1} tens and 1 full ten frame`}.`;
-      if (help) {
-        const make = [{ text: mk, pic: () => mtSub(N, b, 0) }, { text: `Take ${b} from one full ten frame. That is 10 − ${b}. The other ${N === 20 ? 'ten stays' : 'tens stay'}.`, pic: () => mtSub(N, b, 1) }];
-        const see = [{ text: `10 − ${b}: start at 10. Jump back ${b}.`, pic: () => mtFact(f1) },
-          { text: `${N} − ${b}: start at ${N}. Jump back ${b}, the same jump as 10 − ${b}.`, pic: () => mtFact(f2) },
-          { text: 'So write both answers.', pic: () => mtFact(f2) }];
-        return ret('from-tens', make, see, { text: `Start at ${N}. Jump back ${b}, the same as 10 − ${b}.`, pic: () => mtFact(f2) });
-      }
-      const make = [{ text: mk, pic: () => mtSub(N, f1.b, 0) }, { text: `${fx(f1)}: take ${f1.b} from one full ten frame.`, pic: () => mtSub(N, f1.b, 1) },
-        { text: `${fx(f2)}: make ${N} again. Take ${f2.b} from one full ten frame.`, pic: () => mtSub(N, f2.b, 1) }];
-      const see = [{ text: `${fx(f1)}: start at ${N}. Jump back ${f1.b}.`, pic: () => mtFact(f1) }, { text: `${fx(f2)}: start at ${N}. Jump back ${f2.b}.`, pic: () => mtFact(f2) },
-        { text: 'So write both answers.', pic: () => mtFact(f2) }];
-      return ret('from-tens', make, see);
+      const mk = { text: `Make ${N}: ${N === 20 ? '2 full ten frames' : `${N / 10 - 1} tens and 1 full ten frame`}.`, pic: () => mtSub(f2, 0, LN) }, so = { text: 'So write both answers.', pic: all() };
+      if (help) return ret('from-tens', [mk, { text: `Take ${b} from one full ten frame. That is 10 − ${b}.`, pic: () => mtSub(f2, 1, LN) }, { text: `The other ${N === 20 ? 'ten stays' : 'tens stay'}. That is ${N} − ${b}.`, pic: () => mtSub(f2, 1, LN) }],
+        [{ text: `10 − ${b}: start at 10. Jump back ${b}.`, pic: () => mtRows(F, R, 0) }, { text: `${N} − ${b}: start at ${N}. Jump back ${b}, the same jump.`, pic: () => mtRows(F, R, 1) }, so]);
+      return ret('from-tens', [mk, { text: `${fx(f1)}: take ${f1.b} from one full ten frame.`, pic: () => mtSub(f1, 1, LN) }, { text: `${fx(f2)}: make ${N} again. Take ${f2.b} from one full ten frame.`, pic: () => mtSub(f2, 1, LN) }],
+        F.map((f, i) => ({ text: `${fx(f)}: start at ${N}. Jump back ${f.b}.`, pic: () => mtRows(F, R, i) })).concat([so]));
     }
 
     /* ---- next-10: 6 + 4 and 16 + 4 (both fill the frame) */
     if (F.length === 2 && F.every(f => f.op === '+') && F[0].a < 10 && F[0].a + F[0].b === 10 && F[1].b === F[0].b && F[1].a > 10 && F[1].a % 10 === F[0].a) {
       if (!ok([NL, TF, new RegExp(`^Draw ${F[0].b} counters in the ten frames$`)])) return null;
-      const [f1, f2] = F;
-      const make = [{ text: `${fx(f1)}: put ${f1.a} red counters in a ten frame. Put ${f1.b} blue counters to fill it.`, pic: () => mtAdd(f1.a, f1.b, 1) },
-        { text: `${fx(f2)}: make ${f2.a}: ${tensOf(f2.a)}. Put ${f2.b} blue to fill the frame again.`, pic: () => mtAdd(f2.a, f2.b, 1) }];
-      const see = [{ text: `${fx(f1)}: start at ${f1.a}. Jump ${f1.b} to the next ten.`, pic: () => mtFact(f1) },
-        { text: `${fx(f2)}: start at ${f2.a}. Jump ${f2.b} to the next ten.`, pic: () => mtFact(f2) }, { text: 'So write both answers.', pic: () => mtFact(f2) }];
-      return ret('next-10', make, see);
+      const make = [].concat(...F.map(f => [{ text: f.a < 10 ? `${fx(f)}: put ${f.a} red counters in a ten frame.` : `${fx(f)}: make ${f.a}: ${mtTens(f.a)}.`, pic: () => mtAdd(f, 'a', L) },
+        { text: `Put ${f.b} blue counters to fill the frame${f.a < 10 ? '' : ' again'}.`, pic: () => mtAdd(f, 'after', L) }]));
+      return ret('next-10', make, F.map((f, i) => ({ text: `${fx(f)}: start at ${f.a}. Jump ${f.b} to the next ten.`, pic: () => mtRows(F, R, i) })).concat([{ text: 'So write both answers.', pic: all() }]));
     }
 
     /* ---- fill-first: 58 + 5. Fill the ten first. 58 + 2 = 60 + 3 = */
     if ((m = /^(\d{2}) \+ (\d)\. Fill the ten first$/.exec(head)) && F.length === 2) {
       const f = { a: +m[1], op: '+', b: +m[2] }, [f1, f2] = F; if (!cross(f)) return null;
       const n = 10 - f.a % 10; if (f1.op !== '+' || f1.a !== f.a || f1.b !== n || f2.op !== '+' || f2.a !== T10(f) || f2.b !== f.b - n) return null;
-      const make = [{ text: `Make ${f.a}: ${tensOf(f.a)}. Put ${f.b} blue counters in the next frame.`, pic: () => mtAdd(f.a, f.b, 0) },
-        { text: `Fill the ten first: move ${n} blue. That is ${fx(f1)}. Then ${f2.b} blue are left: ${fx(f2)}.`, pic: () => mtAdd(f.a, f.b, 1) }];
-      const see = [{ text: `${fx(f1)}: start at ${f.a}. Jump ${n} to the next ten.`, pic: () => mtFact(f1) },
-        { text: `${fx(f2)}: jump ${f2.b} more.`, pic: () => mtFact(f, { tenAsk: true }) }, { text: 'So write both answers.', pic: () => mtFact(f, { tenAsk: true }) }];
-      return ret('fill-first', make, see);
+      const r = mtOne(f, { tenAsk: true });
+      r.make[1].text = `Move ${n} blue to fill the ten first. That is ${fx(f1)}.`; r.make[2].text = `Count the blue counters left. That is ${fx(f2)}.`;
+      r.see[1].text = `${fx(f1)}: start at ${f.a}. Jump ${n} to the next ten.`; r.see[2].text = `${fx(f2)}: jump ${f2.b} more.`; r.see[3].text = 'So write both answers.';
+      return ret('fill-first', r.make, r.see);
     }
 
-    /* ---- same-start: 16 + 4 = 16 + 5 = 16 + 6 = (the first lands on the ten) */
+    /* ---- same-start: 16 + 4 = 16 + 5 = 16 + 6 = (the first lands on the ten; each next one takes a little more) */
     if (F.length >= 2 && F.every(f => f.op === F[0].op && f.a === F[0].a) && F[0].a > 10) {
       if (!ok([NL])) return null;
-      const f1 = F[0], rest = F.slice(1), u = f1.a % 10, n = f1.op === '+' ? 10 - u : u, sg = f1.op === '+' ? '' : ' back';
-      if (!u || f1.b !== n || rest.some(f => !cross(f)) || new Set(F.map(f => f.b)).size !== F.length) return null;
-      const op = f1.op;
-      const make = op === '+' ? [{ text: `Make ${f1.a}: ${tensOf(f1.a)}.`, pic: () => mtAdd(f1.a, n, 3) }, { text: `${fx(f1)}: put ${n} blue to fill the frame.`, pic: () => mtAdd(f1.a, n, 1) }]
-        .concat(rest.map(f => ({ text: `${fx(f)}: fill the frame with ${n} blue. Put the other ${f.b - n} in the next frame.`, pic: () => mtAdd(f.a, f.b, 1) })))
-        : [{ text: `Make ${f1.a}: ${subOf(f1.a)}.`, pic: () => mtSub(f1.a, n, 0) }, { text: `${fx(f1)}: take away the ${n}.`, pic: () => mtSub(f1.a, n, 1) }]
-        .concat(rest.map(f => ({ text: `${fx(f)}: take away the ${n}. Then take ${f.b - n} more from the full ten.`, pic: () => mtSub(f.a, f.b, 2) })));
-      const see = [{ text: `${fx(f1)}: start at ${f1.a}. Jump${sg} ${n} to the ten.`, pic: () => mtFact(f1) }]
-        .concat(rest.map(f => ({ text: `${fx(f)}: jump${sg} ${n} to the ten. Then jump${sg} ${f.b - n} more.`, pic: () => mtFact(f, { tenAsk: true }) })));
-      see.push({ text: `So write ${both}.`, pic: () => mtFact(F[F.length - 1], { tenAsk: true }) });
-      return ret('same-start', make, see);
+      const f1 = F[0], rest = F.slice(1), u = f1.a % 10, add = f1.op === '+', n = add ? 10 - u : u, bk = add ? '' : ' back';
+      if (!u || f1.b !== n || rest.some(f => !cross(f)) || F.some((f, i) => i && f.b <= F[i - 1].b)) return null;
+      const more = rest.map((f, i) => ({ f, d: f.b - F[i].b })), o = { tenAsk: true };
+      const make = add ? [{ text: `Make ${f1.a}: ${mtTens(f1.a)}.`, pic: () => mtAdd(f1, 'a', L) }, { text: `${fx(f1)}: put ${n} blue counters to fill the frame.`, pic: () => mtAdd(f1, 'after', L) }]
+        .concat(more.map(({ f, d }) => ({ text: `${fx(f)}: put ${d} more blue counter${d === 1 ? '' : 's'} in the next frame.`, pic: () => mtAdd(f, 'after', L) })))
+        : [{ text: `Make ${f1.a}: ${mtFull(f1.a)}.`, pic: () => mtSub(f1, 0, L) }, { text: `${fx(f1)}: take away the ${mtOnes(n)}.`, pic: () => mtSub(f1, 1, L) }]
+        .concat(more.map(({ f, d }) => ({ text: `${fx(f)}: take ${d} more from the full ten.`, pic: () => mtSub(f, 2, L) })));
+      const see = [{ text: `${fx(f1)}: start at ${f1.a}. Jump${bk} ${n} to the ten.`, pic: () => mtRows(F, R, 0, o) }]
+        .concat(rest.map((f, i) => ({ text: `${fx(f)}: jump${bk} ${n} to the ten. Then jump${bk} ${f.b - n} more.`, pic: () => mtRows(F, R, i + 1, o) })));
+      return ret('same-start', make, see.concat([{ text: `So write ${both}.`, pic: all(o) }]));
     }
 
-    /* ---- mixed: 58 + 5 = 61 − 6 = (each across a ten) */
-    if (F.length === 2 && F[0].op !== F[1].op) {
-      if (!ok([NL]) || F.some(f => !cross(f) || f.a < 11)) return null;
-      const make = F.map(f => { const u = f.a % 10;
-        return f.op === '+' ? { text: `${fx(f)}: make ${f.a}: ${tensOf(f.a)}. Put ${f.b} blue counters. Move ${10 - u} blue to fill the frame.`, pic: () => mtAdd(f.a, f.b, 1) }
-          : { text: `${fx(f)}: make ${f.a}: ${subOf(f.a)}. Take away the ${u}. Then take ${f.b - u} more from a full ten.`, pic: () => mtSub(f.a, f.b, 2) }; });
-      const see = F.map(f => { const u = f.a % 10, n = f.op === '+' ? 10 - u : u, sg = f.op === '+' ? '' : ' back';
-        return { text: `${fx(f)}: start at ${f.a}. Jump${sg} ${n} to ${T10(f)}. Then jump${sg} ${f.b - n} more.`, pic: () => mtFact(f) }; });
-      see.push({ text: 'So write both answers.', pic: () => mtFact(F[1]) });
-      return ret('mixed', make, see);
+    /* ---- mixed: 58 + 5 = 61 − 6 = (each across a ten); pattern: 11 − 4 = 13 − 6 = 15 − 8 = "What do you notice?" */
+    if ((F.length === 2 && F[0].op !== F[1].op && ok([NL]) && F.every(f => f.a > 10)) || (F.length === 3 && head === 'Complete. What do you notice?' && F.every(f => f.op === '−'))) {
+      if (F.some(f => !cross(f))) return null;
+      return ret('mixed', [].concat(...F.map(f => mtMake(f, L, {}, `${fx(f)}: `))), across().concat([{ text: `So write ${both}.${/notice/.test(head) ? ' Say what you notice.' : ''}`, pic: all() }]));
     }
 
     /* ---- one: a 2-digit number and ones, across a ten */
     if (F.length === 1) {
       const f = F[0]; if (f.a < 11 || !cross(f) || !ok([/^Complete$/])) return null;
-      const u = f.a % 10, n = f.op === '+' ? 10 - u : u, r = f.b - n, T = T10(f), sg = f.op === '+' ? '' : ' back';
-      const make = f.op === '+' ? [{ text: `Make ${f.a}: ${tensOf(f.a)}. Put ${f.b} blue counters in the next frame.`, pic: () => mtAdd(f.a, f.b, 0) },
-        { text: `${f.b} is ${n} and ${r}. Move ${n} blue to fill the frame.`, pic: () => mtAdd(f.a, f.b, 1) }]
-        : [{ text: `Make ${f.a}: ${subOf(f.a)}.`, pic: () => mtSub(f.a, f.b, 0) }, { text: `${f.b} is ${u} and ${r}. Take away the ${u}.`, pic: () => mtSub(f.a, f.b, 1) },
-          { text: `Take ${r} more from the full ten.`, pic: () => mtSub(f.a, f.b, 2) }];
-      const see = [{ text: `Start at ${f.a}. Jump${sg} ${n} to ${T}.`, pic: () => mtFact(f, { first: true }) }, { text: `So jump${sg} ${r} more. Write where you land.`, pic: () => mtFact(f) }];
-      return ret('one', make, see, { text: `Jump${sg} ${n} to ${T}. Then jump${sg} ${r} more.`, pic: () => mtFact(f) });
+      if (quick) return mtQuick(f, t);
+      const r = mtOne(f, {}); return ret('one', r.make, r.see);
     }
     return null;
   } });
+  /* ---- missing jump: "43 + _ = 50", "_ + 26 = 30", "The next 10 after 37 is _. 37 + _ = _" (lesson g1-add-to-the-next-10 only):
+     fill the frame with blue counters; one jump, "+?", to the next ten. Up to 4 of them on a card. */
+  function mtNext(t) {
+    if (/\bsays?\b|Circle|Yes|No\b/.test(t)) return null;
+    const F = []; let m, tenAsk = false, bond = null;
+    const w = t.replace(/ The bond to 10 for (\d) is\.?$/, (x, d) => { bond = +d; return ''; });
+    if ((m = /^Find the next 10\. The next 10 after (\d{2}) is\.? \1 \+ =$/.exec(w))) { F.push(+m[1]); tenAsk = true; }
+    else if ((m = /^(?:Use the number line\.|Add ones to make the next 10\.|Draw ones to make the next 10\.|Find the missing number\.|Complete the additions\.)(?: Find \d{2} \+ = \d{2,3}\.| Say the bond\.)?((?: (?:\d{2} \+|\+ \d{2}) = \d{2,3})+)$/.exec(w))) {
+      for (const x of m[1].matchAll(/(?:(\d{2}) \+|\+ (\d{2})) = (\d{2,3})/g)) { const a = +(x[1] || x[2]); if (!(a % 10) || +x[3] !== a - a % 10 + 10) return null; F.push(a); } }
+    if (!F.length || F.length > 4 || bond != null && (F.length > 1 || F[0] % 10 !== bond)) return null;
+    const G = F.map(a => ({ a, op: '+', b: 10 - a % 10, lab: `from ${a}` })), L = mtLay(G), R = mtRange(G), one = G.length === 1, o = { firstAsk: true, tenAsk, tenGiven: !tenAsk };
+    const pic = i => () => one ? mtFact(G[0], o, R[0]) : mtRows(G, R, i, o);
+    const make = one ? [{ text: `Make ${F[0]}: ${mtTens(F[0])}.`, pic: () => mtAdd(G[0], 'a', L) }, { text: 'Put blue counters to fill the frame.', pic: () => mtAdd(G[0], 'after', L) }, { text: 'Count the blue counters.', pic: () => mtAdd(G[0], 'after', L) }]
+      : [].concat(...G.map(f => [{ text: `Make ${f.a}: ${mtTens(f.a)}.`, pic: () => mtAdd(f, 'a', L) }, { text: 'Fill the frame with blue counters. Count them.', pic: () => mtAdd(f, 'after', L) }]));
+    const see = one ? [{ text: `Start at ${F[0]}. Jump to ${tenAsk ? 'the next ten' : mtTen(G[0])}.`, pic: pic(0) }, { text: 'Count the ones in the jump.', pic: pic(0) }] : G.map((f, i) => ({ text: `Start at ${f.a}. Jump to ${mtTen(f)}. Count the ones.`, pic: pic(i) }));
+    see.push({ text: tenAsk ? 'So write the next ten and the missing number.' : bond != null ? 'So write the number in both blanks.' : one ? 'So write the missing number.' : `So write the ${G.length} missing numbers.`, pic: pic(G.length) });
+    return { type: 'make-10-to-add', kind: 'missing-jump', make, see };
+  }
 
   /* ---------------------------------------------------------------- divide-fractions: divide fractions and wholes, fractions as division (G5)
      Kinds: share-parts (6/7 ÷ 2, "Share the shaded parts between 3. 9/10 ÷ 3 =": the numerator shares into equal groups),
