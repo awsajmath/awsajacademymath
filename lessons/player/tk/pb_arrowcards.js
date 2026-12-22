@@ -131,10 +131,12 @@
      more and less, × and ÷ by 10, rounding, words: PV.placeRead, the same words as the place value chart and the blocks.
      One card a step comes out of the stack; the card that is the answer keeps its "?" until the last step, then it is
      outlined blue. s.hide: cards with "?"; s.lit: outlined orange; s.win: outlined blue; s.plain: no expanded form box */
-  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; return P; };
+  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; S.flat = false; return P; };
   function demo(ctx, P) {
     if (!ctx.start || !PV()) return null;
     const S0 = JSON.parse(ctx.start); let pl = plan(S0, P || {}); if (!pl && !S0.note && S0.target == null) { const K = PV().placeMore(P, numStr(S0)); pl = K && !PV().placeRead(P, numStr(S0)) ? cardPlan(K.kind === 'places' ? Object.assign({}, K, { kind: 'parts' }) : K) : null; } if (!pl) return null;
+    // no card ever comes out of the stack: the stack is the whole picture (big, in the middle), with no empty room under it
+    try { const T = JSON.parse(ctx.start), seen = pl.steps.map(x => { x.run(T); return places(T).some(p => (D(T, p) && T.out[p]) || (!D(T, p) && slotLit(T) && T.lit.includes(p))) || T.one; }); if (!seen.some(Boolean)) pl.steps.forEach(x => { const f = x.run; x.run = S => { f(S); S.flat = true; }; }); } catch (e) { /* the usual picture */ }
     return { eq: PV().fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveCards(i) })) };
   }
   function plan(S0, P) {
@@ -161,7 +163,7 @@
     const steps = K.steps.map((d, i) => {
       const was = parse(now), v = now = d.v || now, last = i === N - 1, all = K.kind;
       return { say: d.say, run: S => {
-        const w = setNum(S, v), ps = places(S).filter(p => D(S, p)), lit = (d.lit || []).filter(p => p <= S.hi && p >= -S.dp), ch = ps.filter(p => w.di[p] !== (was.di[p] || 0));
+        const w = setNum(S, v); if (d.cells) Object.keys(d.cells).forEach(p => { if (d.cells[p] > 0 && d.cells[p] < 10) S.di[p] = d.cells[p]; }); const ps = places(S).filter(p => D(S, p)), lit = (d.lit || []).filter(p => p <= S.hi && p >= -S.dp), ch = ps.filter(p => w.di[p] !== (was.di[p] || 0));
         if (all === 'join') { ps.forEach(p => { S.out[p] = !last; }); S.lit = lit; S.win = last ? ps : []; }
         else if (all === 'parts' || all === 'value') { const miss = K.steps[N - 1].blue === 'all' ? ps : K.steps[N - 1].blue || []; if (all === 'parts') { const seen = K.steps.slice(0, i + 1).flatMap(x => x.lit || []); ps.forEach(p => { S.out[p] = last || seen.includes(p); }); } else [].concat(lit, miss.length > 1 && last ? miss : []).forEach(p => { S.out[p] = true; });
           S.lit = last ? [] : lit; S.hide = last ? [] : miss.filter(p => S.out[p]); if (last) { S.win = miss; if (all === 'value') miss.forEach(p => { S.out[p] = true; }); } }
@@ -305,7 +307,7 @@
       const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
       const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(s.plain ? 1500 : W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       const ex = expanded(s), exW = clamp(ex.length * 46 * 0.6 + 80, 260, 480);
-      const lay = (W, exB) => { const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
+      const lay = (W, exB) => { if (s.flat && s.plain) return { A: { cards: [], bottom: CH + 34 }, bottom: CH + 34 + 4 }; const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
         return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + (s.plain ? 0 : 110) }; };
       const hOf = (W, exB) => lay(W, exB).bottom + (s.words ? 90 : 0) + 10;
       let W = hi, exB = false;

@@ -435,11 +435,11 @@
         if (!i || S.hi !== hi || S.lo !== lo || S.off !== off) { S.hi = hi; S.lo = lo; S.off = off; S.op = 'show'; S.bU = null; if (S0.off !== off || i === 0) { S.r = [{}, {}]; S.col = {}; } }
         S.lit = lit; S.aU = unitsOf(S, w);
         const fresh = K.kind === 'shift' && d.v && v !== was;
-        for (let e = hi; e >= lo; e--) { const n = d.cnt ? d.cnt[e] || 0 : w.d[e] || 0, c = fresh ? [] : (S.r[0][e] || []).slice(0, n); while (c.length < n) c.push(S.nid++); S.r[0][e] = c; }
+        for (let e = hi; e >= lo; e--) { const n = d.cells && d.cells[e] != null ? d.cells[e] : d.cnt ? d.cnt[e] || 0 : w.d[e] || 0, c = fresh ? [] : (S.r[0][e] || []).slice(0, n); while (c.length < n) c.push(S.nid++); S.r[0][e] = c; }
         if (d.brk != null) { S.r[0][d.brk] = (S.r[0][d.brk] || []).slice(1); const c = S.r[0][d.brk - 1] = []; while (c.length < 10) c.push(S.nid++); }
         const keep = d.add || K.kind === 'count' || K.kind === 'words' ? Object.assign({}, S.rev) : {}; S.rev = keep;
         const open = K.kind === 'ten' ? (last ? [d.brk - 1] : []) : d.hideNew ? all.filter(e => d0[e] === w.d[e]) : d.open === 'all' ? all : d.open || [];
-        open.forEach(e => { S.rev['d0_' + e] = true; });
+        open.forEach(e => { if (!(d.cells && d.cells[e] != null)) S.rev['d0_' + e] = true; });
       } };
     }) };
   }
