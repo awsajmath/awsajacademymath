@@ -222,17 +222,17 @@
   "goal": "We find: how much the plant grew from week 1 to week 4.",
   "steps": [
    "Read week 1: up, then across. It is 4 cm.",
-   "Read week 4: up, then across. It is 9 cm.",
-   "How much it grew means subtract: 9 − 4 = 5.",
-   "So the plant grew 5 cm."
+   "Read week 4: up, then across. It is 12 cm.",
+   "Find the gap between the 2 heights: 12 − 4.",
+   "So the plant grew 8 cm."
   ],
   "why": "Growth is the difference between the 2 heights.",
   "say": [
    "Growth is the difference.",
    "Week 4 take away week 1.",
-   "9 − 4 = 5 cm."
+   "12 − 4 = 8 cm."
   ],
-  "answer": "9 − 4 = 5. The plant grew 5 cm.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "12 − 4 = 8. The plant grew 8 cm.",
+  "note": "The numbers are only in the card's picture; they are read from its graph (week 1 is 4 cm, week 4 is 12 cm)."
  }
 }

@@ -21757,38 +21757,146 @@
     const m = new RegExp(`(?:^|[^a-z0-9])(${v.map(esc).join('|')})(?![a-z0-9])`).exec(ql);
     return m ? m.index : -1;
   }
+  // every step of a part gets a picture: a step with none keeps the picture of the step before it (or the next one, for a first step)
+  const gdFill = L => { L.forEach((x, i) => { if (!x.pic) { const p = L.slice(0, i).reverse().find(z => z.pic) || L.slice(i + 1).find(z => z.pic); if (p) x.pic = p.pic; } }); return L; };
+  const GD_COL = { red: ['#d62828', '#FDECEC'], blue: ['#1565C0', '#E8F0FB'], green: ['#2E7D32', '#E3F2E1'], yellow: ['#8A6500', '#FFE66B'], orange: ['#B85C00', '#FFD9AE'], pink: ['#B83280', '#FFD6E8'], purple: ['#6A1B9A', '#EBDCF5'],
+    white: ['#444', '#FFFFFF'], black: ['#222', '#B9BEC6'], brown: ['#6D4C41', '#E3D2C8'], gray: ['#5F6B7A', '#E2E6EB'], grey: ['#5F6B7A', '#E2E6EB'] };
+  const gdCol = nm => GD_COL[String(nm || '').toLowerCase().trim()] || null;
+  // counters in a block from (x, y), per in a line; pv: place value counters (tens first, then ones); r: the size
+  function tdtDots(x, y, n, o) {
+    const it = o.pv ? tdtPV(n) : Array(n).fill(-1), p = o.pv ? 25 : 19, per = o.per || 5; let s = '';
+    it.forEach((k, i) => { const cx = x + (i % per) * p + p / 2, cy = y + Math.floor(i / per) * p + p / 2; s += o.pv ? dvCtr(cx, cy, k, { r: 11 }) : `<circle cx="${cx}" cy="${cy}" r="8" fill="${o.col}" stroke="${INK}" stroke-width="1.4"/>`; });
+    return s;
+  }
+  const tdtPV = n => { const a = []; for (let k = 2; k >= 0; k--) for (let q = 0; q < Math.floor(n / 10 ** k) % 10; q++) a.push(k); return a; };
+  const TDT_CTR = ['#d62828', '#1565C0', '#2E7D32', '#E0A800', '#8E44AD', '#E67E22'];
   // the table drawn again. o.row / o.col: highlighted rows / columns (Sets of indexes); o.mask: cells shown as "?" ("r,c");
-  // o.ring: cells ringed in gold; o.strip: paper strips (Make it) in place of the colour
+  // o.ring: cells ringed in gold; o.strip: paper strips (Make it) in place of the colour; o.ctr {"r,c": n}: counters in these cells
+  // (o.pv: place value counters); o.room {"r,c": n}: the cells kept as big as if the counters were there (the same table in every step);
+  // o.slide [r, c]: an arrow along the row to that cell; o.notes {"r,c": n}: n paper notes in the cell; o.mark {"r,c": color}: a ring in a color;
+  // o.names: Set of cells whose empty box is not asked: left blank and gray (o.gray)
   function tdtTable(Tb, o) {
     o = o || {}; const row = o.row || new Set(), col = o.col || new Set(), mask = o.mask || new Set(), ring = o.ring || new Set();
-    const cw = Tb.cl.map((_, j) => Math.max(j ? 92 : 110, ...Tb.cell.map(r => r[j].s.length * 13 + 30))), RH = 52, X0 = 10, Y0 = 10;
-    const cx = j => X0 + cw.slice(0, j).reduce((a, b) => a + b, 0), W = cx(Tb.C) + X0, H = Y0 * 2 + RH * Tb.R; let s = '';
-    for (let i = 0; i < Tb.R; i++) for (let j = 0; j < Tb.C; j++) { const c = Tb.cell[i][j], x = cx(j), y = Y0 + i * RH, k = `${i},${j}`;
-      const hr = row.has(i) && !o.strip, hc = col.has(j) && !o.strip;
-      const f = !i ? '#dcebfa' : hr && hc ? '#FFE08A' : hr ? '#FFF4CC' : hc ? '#E3F2FD' : !j ? '#F3F7FC' : o.paper ? '#FFFDF5' : '#fff';
-      s += `<rect x="${x}" y="${y}" width="${cw[j]}" height="${RH}" fill="${f}" stroke="${INK}" stroke-width="2"/>`;
-      const sh = mask.has(k) ? '?' : c.s;
-      if (sh) s += txt(x + cw[j] / 2, y + RH / 2 + 1, sh, { size: 22, w: !i || !j ? 700 : 500, fill: mask.has(k) || c.k === 'unk' ? RED : INK }); }
+    const room = o.room || {}, ns = Object.entries(room), p = o.pv ? 25 : 19, one = Tb.C === 2, per = one ? 10 : 5;
+    const len = n => o.pv ? tdtPV(n).length : n, mxN = Math.max(0, ...ns.map(([, n]) => len(n)));
+    const cw = Tb.cl.map((_, j) => Math.max(j ? 92 : 110, ...Tb.cell.map(r => r[j].s.length * 13 + 30), j && ns.some(([k]) => +k.split(',')[1] === j) ? 50 + Math.min(per, mxN) * p + 12 : 0, j && o.noteW ? o.noteW : 0)), RH = Math.max(52, mxN ? Math.ceil(mxN / per) * p + 14 : 0), HH = 52, X0 = 10, Y0 = 10;
+    const cx = j => X0 + cw.slice(0, j).reduce((a, b) => a + b, 0), ry = i => i ? Y0 + HH + (i - 1) * RH : Y0, rh = i => i ? RH : HH, W = cx(Tb.C) + X0, H = Y0 * 2 + HH + RH * (Tb.R - 1); let s = defs;
+    for (let i = 0; i < Tb.R; i++) for (let j = 0; j < Tb.C; j++) { const c = Tb.cell[i][j], x = cx(j), y = ry(i), k = `${i},${j}`;
+      const hr = row.has(i) && !o.strip, hc = col.has(j) && !o.strip, off = i && j && !o.notes && !mask.has(k) && (c.k === 'blank' || (c.k === 'unk' && c.s === '?'));
+      const f = !i ? '#dcebfa' : off ? '#E7EAEE' : hr && hc ? '#FFE08A' : hr ? '#FFF4CC' : hc ? '#E3F2FD' : !j ? '#F3F7FC' : o.paper ? '#FFFDF5' : '#fff';
+      s += `<rect x="${x}" y="${y}" width="${cw[j]}" height="${rh(i)}" fill="${f}" stroke="${INK}" stroke-width="2"/>`;
+      const sh = mask.has(k) ? '?' : off ? '' : c.s, wide = room[k] != null;
+      if (sh) s += txt(wide ? x + 25 : x + cw[j] / 2, y + rh(i) / 2 + 1, sh, { size: 22, w: !i || !j ? 700 : 500, fill: mask.has(k) || c.k === 'unk' ? RED : INK }); }
     if (o.strip) {
-      row.forEach(i => { s += `<rect x="${X0 - 4}" y="${Y0 + i * RH + 6}" width="${W - 2 * X0 + 8}" height="${RH - 12}" rx="6" fill="${GOLD}" fill-opacity=".22" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 4"/>`; });
+      row.forEach(i => { s += `<rect x="${X0 - 4}" y="${ry(i) + 6}" width="${W - 2 * X0 + 8}" height="${RH - 12}" rx="6" fill="${GOLD}" fill-opacity=".22" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 4"/>`; });
       col.forEach(j => { s += `<rect x="${cx(j) + 6}" y="${Y0 - 4}" width="${cw[j] - 12}" height="${H - 2 * Y0 + 8}" rx="6" fill="${BLUE}" fill-opacity=".14" stroke="${BLUE}" stroke-width="2" stroke-dasharray="6 4"/>`; }); }
-    ring.forEach(k => { const [i, j] = k.split(',').map(Number); s += `<rect x="${cx(j) + 3}" y="${Y0 + i * RH + 3}" width="${cw[j] - 6}" height="${RH - 6}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
+    Object.entries(o.ctr || {}).forEach(([k, n], q) => { const [i, j] = k.split(',').map(Number), rows = Math.ceil(len(n) / per); s += tdtDots(cx(j) + 48, ry(i) + (RH - rows * p) / 2, n, { pv: o.pv, per, col: TDT_CTR[q % 6] }); });
+    Object.entries(o.notes || {}).forEach(([k, a]) => { const [i, j] = k.split(',').map(Number); a.forEach((v, q) => { s += tdtNote(cx(j) + 12 + q * 38, ry(i) + 9, v, 32); }); });
+    if (o.slide) { const [i, j] = o.slide; s += `<path d="M${cx(1) - 22} ${ry(i) + RH - 9}H${cx(j) + cw[j] / 2 - 24}" stroke="${GOLD}" stroke-width="5" fill="none" marker-end="url(#cpaAh)"/>`; }
+    const rg = (k, c, w) => { const [i, j] = k.split(',').map(Number); s += `<rect x="${cx(j) + 3}" y="${ry(i) + 3}" width="${cw[j] - 6}" height="${rh(i) - 6}" rx="8" fill="none" stroke="${c}" stroke-width="${w}"/>`; };
+    Object.entries(o.mark || {}).forEach(([k, c]) => rg(k, c, 4.5));
+    ring.forEach(k => rg(k, GOLD, 4));
     return svg(W, H, s);
   }
-  // rows of counters (a name left of each row; numbers up to 20), lined up from the same start
-  function tdtCtr(rows) {
-    const LW = Math.max(90, ...rows.map(r => r.lab.length * 12 + 24)), mx = Math.max(...rows.map(r => r.n)), W = LW + mx * 34 + 30; let s = '';
+  // a paper note (or card) with a number; o: {tick, ring, gray}
+  function tdtNote(x, y, v, z, o) {
+    o = o || {}; return `<rect x="${x}" y="${y}" width="${z}" height="${z}" rx="4" fill="${o.gray ? '#EEF1F5' : '#FFF3B0'}" stroke="${o.ring || INK}" stroke-width="${o.ring ? 4 : 1.8}"/>` + txt(x + z / 2, y + z / 2 + 1, v, { size: z * .5, fill: o.gray ? '#7A8593' : INK })
+      + (o.tick ? `<path d="M${x + z * .3} ${y + z + 13}l${z * .16} ${z * .16}l${z * .3} -${z * .36}" fill="none" stroke="${o.tick}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>` : ''); }
+  // a row of notes (o.at(i) -> how the note looks), then a picture under it
+  function tdtNotes(L, o, under) {
+    o = o || {}; const z = 50, W0 = L.length * 64 + 20; let s = ''; L.forEach((v, i) => { s += tdtNote(12 + i * 64, 8, v, z, o.at ? o.at(i, v) : {}); });
+    const m = under ? /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(under) : null, H0 = 88;
+    if (!m) return svg(W0, H0, s);
+    return svg(Math.max(W0, +m[1]), H0 + +m[2], s + under.replace('<svg ', `<svg x="0" y="${H0}" `));
+  }
+  // cards in piles, one pile for each number (smallest first), the number of a pile under it; o.ring: this number's pile ringed
+  function tdtPiles(L, o) {
+    o = o || {}; const vs = [...new Set(L)].sort((a, b) => a - b), mx = Math.max(...vs.map(v => L.filter(x => x === v).length)), z = 50, B = 14 + mx * 58, W = 20 + vs.length * 110; let s = '';
+    vs.forEach((v, i) => { const n = L.filter(x => x === v).length, x = 40 + i * 110; for (let q = 0; q < n; q++) s += tdtNote(x, B - (q + 1) * 58 + 4, v, z); if (o.ring === v) s += `<rect x="${x - 12}" y="${B - n * 58 - 4}" width="${z + 24}" height="${n * 58 + 8}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
+    s += `<line x1="14" x2="${W}" y1="${B + 6}" y2="${B + 6}" stroke="${INK}" stroke-width="3"/>`;
+    return svg(W + 14, B + 16, s);
+  }
+  // rows of counters (a name left of each row; numbers up to 20), lined up from the same start; o.extra: the counters with no partner ringed
+  function tdtCtr(rows, o) {
+    o = o || {}; const LW = Math.max(90, ...rows.map(r => r.lab.length * 12 + 24)), mx = Math.max(...rows.map(r => r.n)), W = LW + mx * 34 + 30; let s = '';
     rows.forEach((r, i) => { const y = 34 + i * 50; s += txt(LW - 10, y + 1, r.lab, { size: 20, anchor: 'end' });
       for (let q = 0; q < r.n; q++) s += `<circle cx="${LW + 20 + q * 34}" cy="${y}" r="14" fill="${r.col}" stroke="${INK}" stroke-width="1.6"/>`; });
+    if (o.extra) { const a = rows.reduce((p, r, i) => r.n > rows[p].n ? i : p, 0), mn = Math.min(...rows.map(r => r.n)); s += `<rect x="${LW + 2 + mn * 34}" y="${34 + a * 50 - 21}" width="${(rows[a].n - mn) * 34}" height="42" rx="14" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="8 5"/>`; }
     return svg(W, 18 + rows.length * 50, s);
   }
-  // two bars to compare: the longer on top; a dashed gap with "?" after the shorter one
+  // counters pushed together, 10 in a line, each group in its own color
+  function tdtPush(vs) {
+    const it = vs.flatMap((v, i) => Array(v).fill(TDT_CTR[i % 6])), p = 40; let s = '';
+    it.forEach((c, i) => { s += `<circle cx="${34 + (i % 10) * p}" cy="${32 + Math.floor(i / 10) * p}" r="16" fill="${c}" stroke="${INK}" stroke-width="1.6"/>`; });
+    return svg(Math.max(430, 40), 24 + Math.ceil(it.length / 10) * p, s);
+  }
+  // place value counters on a mat: hundreds, tens, ones side by side. have {h, t, o}: how many of each; o.gone {h, t, o}: this many crossed;
+  // o.tens: rings around groups of 10 ones; o.hund: rings around 10 tens; o.isNew {t / o: n}: the last n outlined in gold; o.lab: a name above; o.fix [columns' counts]: width kept
+  function tdtMat(have, o) {
+    o = o || {}; const P = 30, G = 36, ks = ['h', 't', 'o'].filter(k => (o.show || have)[k]), per = 5; let x = 16, s = '', H = 0; const top = o.lab ? 40 : 10;
+    const fix = o.fix || have, nm = { h: 'hundreds', t: 'tens', o: 'ones' }, pl = { h: 2, t: 1, o: 0 };
+    ks.forEach(k => { const n = have[k] || 0, w = Math.max(per * P, nm[k].length * 11), g = (o.gone || {})[k] || 0, nw = (o.isNew || {})[k] || 0, rows = Math.max(1, Math.ceil(Math.max(n, fix[k] || 0) / per));
+      s += txt(x + w / 2, top + 14, nm[k], { size: 18, w: 600, fill: '#5F6B7A' });
+      for (let q = 0; q < n; q++) s += dvCtr(x + (q % per) * P + P / 2, top + 44 + Math.floor(q / per) * P, pl[k], { r: 13, gone: q >= n - g, isNew: q >= n - nw });
+      if (o.tens === k) for (let z = 0; z < Math.floor(n / 10); z++) s += `<rect x="${x - 3}" y="${top + 28 + z * 2 * P}" width="${per * P + 6}" height="${2 * P + 2}" rx="12" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+      H = Math.max(H, top + 40 + rows * P); x += w + G; });
+    const W = Math.max(x, 220); if (o.lab) s += txt(16, 20, o.lab, { size: 20, anchor: 'start' });
+    return svg(W, H + 12, `<rect x="2" y="2" width="${W - 4}" height="${H + 6}" rx="10" fill="#FBF7EC" stroke="#D8CFB8" stroke-width="2"/>` + s);
+  }
+  // 2 pictures, one under the other
+  const tdtStack = (a, b) => { const z = x => /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(x), p = z(a), q = z(b); return svg(Math.max(+p[1], +q[1]), +p[2] + 12 + +q[2], a + b.replace('<svg ', `<svg x="0" y="${+p[2] + 12}" `)); };
+  const tdtHTO = n => ({ h: Math.floor(n / 100), t: Math.floor(n / 10) % 10, o: n % 10 });
+  const tdtSay = n => { const d = tdtHTO(n), w = [[d.h, 'hundred'], [d.t, 'ten'], [d.o, 'one']].filter(x => x[0]).map(([v, u]) => `${v} ${u}${v === 1 ? '' : 's'}`); return cmdList(w); };
+  // take b away from a with place value counters: the steps (texts and pictures; what is left can be counted, no number is written)
+  function tdtTake(a, b, lead, end) {
+    const A = tdtHTO(a), B = tdtHTO(b), st = [{ text: `${lead}: ${tdtSay(a)}.`, now: Object.assign({}, A) }]; let c = Object.assign({}, A);
+    if (c.o < B.o) { if (!c.t) { c = { h: c.h - 1, t: 10, o: c.o }; st.push({ text: 'There are no tens. Exchange 1 hundred for 10 tens.', now: Object.assign({}, c), isNew: { t: 10 } }); }
+      c = { h: c.h, t: c.t - 1, o: c.o + 10 }; st.push({ text: 'You need more ones. Exchange 1 ten for 10 ones.', now: Object.assign({}, c), isNew: { o: 10 } }); }
+    if (c.t < B.t) { c = { h: c.h - 1, t: c.t + 10, o: c.o }; st.push({ text: 'You need more tens. Exchange 1 hundred for 10 tens.', now: Object.assign({}, c), isNew: { t: 10 } }); }
+    st.push({ text: `Take away ${b}: ${tdtSay(b)}. ${end}`, now: Object.assign({}, c), gone: B });
+    const mx = k => Math.max(...st.map(z => z.now[k])), fix = { h: mx('h'), t: mx('t'), o: mx('o') };
+    return st.map(z => ({ text: z.text, pic: () => tdtMat(z.now, { gone: z.gone, isNew: z.isNew, fix, show: fix }) }));
+  }
+  // add numbers with place value counters: pushed together, then 10 ones exchanged for 1 ten
+  function tdtAddPV(vs, end) {
+    const all = vs.reduce((p, v) => { const d = tdtHTO(v); return { h: p.h + d.h, t: p.t + d.t, o: p.o + d.o }; }, { h: 0, t: 0, o: 0 }), ex = all.o >= 10, n = Math.floor(all.o / 10), fix = Object.assign({}, all, { t: all.t + n });
+    const st = [{ text: `Push all the counters together: tens with tens, ones with ones.${ex ? '' : ' ' + end}`, pic: () => tdtMat(all, { fix, show: fix, tens: ex ? 'o' : null }) }];
+    if (ex) st.push({ text: `10 ones make 1 ten. Exchange ${n === 1 ? '10 ones for 1 ten' : `${n * 10} ones for ${n} tens`}. ${end}`, pic: () => tdtMat({ h: all.h, t: all.t + n, o: all.o - 10 * n }, { fix, show: fix, isNew: { t: n } }) });
+    return st;
+  }
+  // two bars to compare: the longer on top; a dashed gap with "?" after the shorter one. A name that is a color gives the bar that color
   function tdtCmp(a, b, la, lb) {
-    const LW = Math.max(90, la.length * 12 + 24, lb.length * 12 + 24), L = 480, W = LW + L + 40, wa = L, wb = Math.max(40, L * b / a); let s = '';
-    s += txt(LW - 10, 46, la, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="22" width="${wa}" height="48" fill="#FDECEC" stroke="${RED}" stroke-width="2.5"/>` + txt(LW + wa / 2, 47, a, { size: 22, fill: RED });
-    s += txt(LW - 10, 110, lb, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="86" width="${wb}" height="48" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2.5"/>` + txt(LW + wb / 2, 111, b, { size: 22, fill: BLUE });
-    s += `<rect x="${LW + wb}" y="86" width="${wa - wb}" height="48" fill="#fff" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="8 6"/>` + txt(LW + wb + (wa - wb) / 2, 111, '?', { size: 24, fill: GOLD });
-    return svg(W, 150, s);
+    const LW = Math.max(90, la.length * 12 + 24, lb.length * 12 + 24), L = 520, W = LW + L + 16, wb = Math.max(40, L * b / a), c1 = gdCol(la) || GD_COL.red, c2 = gdCol(lb) || (gdCol(la) === GD_COL.blue ? GD_COL.red : GD_COL.blue), h = 78; let s = '';
+    s += txt(LW - 10, 14 + h / 2, la, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="12" width="${L}" height="${h}" fill="${c1[1]}" stroke="${c1[0]}" stroke-width="2.5"/>` + txt(LW + L / 2, 14 + h / 2, a, { size: 28, fill: c1[0] });
+    s += txt(LW - 10, 32 + h * 1.5, lb, { size: 20, anchor: 'end' }) + `<rect x="${LW}" y="${30 + h}" width="${wb}" height="${h}" fill="${c2[1]}" stroke="${c2[0]}" stroke-width="2.5"/>` + txt(LW + wb / 2, 32 + h * 1.5, b, { size: 28, fill: c2[0] });
+    s += `<rect x="${LW + wb}" y="${30 + h}" width="${L - wb}" height="${h}" fill="#fff" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="8 6"/>` + txt(LW + wb + (L - wb) / 2, 32 + h * 1.5, '?', { size: 30, fill: GOLD });
+    return svg(W, 42 + 2 * h, s);
+  }
+  // a tall part-whole bar: parts [{w, lab, dash}], the whole over a brace
+  function tdtBar(parts, top) {
+    const W = 640, x0 = 12, x1 = W - 12, tot = parts.reduce((p, q) => p + q.w, 0), h = 96; let x = x0, s = `<path d="M${x0} 66V52H${x1}V66" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, 28, top, { size: 30, fill: top === '?' ? GOLD : INK });
+    parts.forEach(p => { const w = (x1 - x0) * p.w / tot; s += `<rect x="${x}" y="76" width="${w}" height="${h}" fill="${p.dash ? '#fff' : '#E3F2E1'}" stroke="${p.dash ? GOLD : INK}" stroke-width="2.5" ${p.dash ? 'stroke-dasharray="8 6"' : ''}/>`;
+      if (p.lab) s += txt(x + w / 2, 76 + h / 2 + 2, p.lab, { size: w < 40 ? 18 : w < 90 ? 22 : 28, fill: p.dash ? GOLD : INK }); x += w; });
+    return svg(W, 76 + h + 10, s);
+  }
+  // cube towers for tens: each cube is 10 (2 names)
+  function tdtTens(rows, o) {
+    o = o || {}; const z = 38, mx = Math.max(...rows.map(r => r.n)), B = 16 + mx * z, W = 40 + rows.length * 130, mn = Math.min(...rows.map(r => r.n)); let s = '';
+    rows.forEach((r, i) => { const x = 40 + i * 110; for (let q = 0; q < r.n; q++) s += `<rect x="${x}" y="${B - (q + 1) * z}" width="58" height="${z}" fill="${o.extra && q >= mn ? '#fff' : r.col}" stroke="${o.extra && q >= mn ? GOLD : INK}" stroke-width="${o.extra && q >= mn ? 3.5 : 1.8}" ${o.extra && q >= mn ? 'stroke-dasharray="7 5"' : ''}/>` + txt(x + 29, B - (q + .5) * z + 1, 10, { size: 18, fill: o.extra && q >= mn ? '#6E4300' : '#fff' }); s += txt(x + 29, B + 24, r.lab, { size: 20 }); });
+    return svg(W, B + 44, s + `<line x1="20" x2="${W - 40}" y1="${B}" y2="${B}" stroke="${INK}" stroke-width="3"/>`);
+  }
+  // 2 small tables side by side, each with a title over it ("Grade 2", "Grade 4"): [{title, Tb}, {title, Tb}] or null
+  function tdtPair(el) {
+    const tops = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (tops.length !== 1) return null;
+    const kids = [...tops[0].children], gs = kids.filter(e => e.tagName.toLowerCase() === 'g').map(e => ({ e, x: +(/translate\(\s*([\d.]+)/.exec(e.getAttribute('transform') || '') || [0, 0])[1] })).sort((a, b) => a.x - b.x);
+    const ts = kids.filter(e => e.tagName.toLowerCase() === 'text').sort((a, b) => a.getAttribute('x') - b.getAttribute('x')); if (gs.length !== 2 || ts.length !== 2 || kids.length !== 4) return null;
+    const out = gs.map((g, i) => { const d = el.ownerDocument.createElement('div'), c = tops[0].cloneNode(false); [...g.e.children].filter(e => String(e.getAttribute('fill') || '') !== 'none').forEach(e => c.appendChild(e.cloneNode(true))); d.appendChild(c); const Tb = tdtRead(d); return Tb ? { title: ts[i].textContent.trim(), Tb } : null; });
+    return out.every(Boolean) && out[0].Tb.C === 2 && out[1].Tb.C === 2 ? out : null;
+  }
+  function tdtTwo(P, o) {   // the 2 tables drawn side by side, their titles over them; o.ring [row in table 1, row in table 2]
+    let x = 0, s = '', H = 0; P.forEach((p, i) => { const r = o.ring[i], t = tdtTable(p.Tb, { row: r ? new Set([r]) : new Set(), ring: r ? new Set([`${r},1`]) : new Set() }), m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(t); s += txt(x + +m[1] / 2, 20, p.title, { size: 22 }) + t.replace('<svg ', `<svg x="${x}" y="34" `); x += +m[1] + 24; H = Math.max(H, +m[2]); });
+    return svg(x - 24, H + 34, s);
   }
   T.push({ id: 'tables-data', match(t, ctx) {
     ctx = ctx || {};
@@ -21797,12 +21905,24 @@
     let w = cmdWords(ctx.el) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|Draw|Shade|Colou?r|Choose|Show|Yes|No)\b|\bsays?\b|\bright\b|\bwrong\b|\bbest\b|\b1\.|[a-d]\)|QR|\$|¢|\bchange\b|\bpays?\b|\bbuys?\b|\bwinner\b|\bmost popular\b|\bleast\b/.test(w)) return null;
-    const Tb = tdtRead(ctx.el); if (!Tb) return null;
+    const Tb = tdtRead(ctx.el);
+    if (!Tb) {   // 2 tables side by side: "Find how many more Grade 4 children than Grade 2 children chose Running."
+      const m2 = /^Find how many more ([A-Z][a-z]+ \d) children than ([A-Z][a-z]+ \d) children chose ([A-Z]?[a-z]+)\.(?: more children)?$/.exec(w), P2 = m2 && !quick ? tdtPair(ctx.el) : null; if (!P2) return null;
+      const ia = P2.findIndex(p => p.title === m2[1]), ib = P2.findIndex(p => p.title === m2[2]); if (ia < 0 || ib < 0 || ia === ib) return null;
+      const at2 = p => p.Tb.rl.findIndex((r, i) => i && r.toLowerCase() === m2[3].toLowerCase()), ra = at2(P2[ia]), rb = at2(P2[ib]); if (ra < 0 || rb < 0) return null;
+      const ca = P2[ia].Tb.cell[ra][1], cb = P2[ib].Tb.cell[rb][1]; if (ca.k !== 'num' || cb.k !== 'num' || ca.v <= cb.v || ca.v > 20) return null;
+      const la = m2[1], lb = m2[2], rg = (x, y) => ({ ring: [0, 1].map(i => i === ia ? x : y) }), rows = [{ lab: la, n: ca.v, col: RED }, { lab: lb, n: cb.v, col: BLUE }];
+      return { type: 'tables-data', kind: 'more', make: gdFill([{ text: `Make 2 rows of counters: ${ca.v} for ${la} and ${cb.v} for ${lb}. Line them up.`, pic: () => tdtCtr(rows) }, { text: 'Count the counters with no partner.', pic: () => tdtCtr(rows, { extra: true }) }]),
+        see: gdFill([{ text: `There are 2 tables. Find ${m2[3]} in the ${la} table: ${ca.v}.`, pic: () => tdtTwo(P2, rg(ra, 0)) }, { text: `Find ${m2[3]} in the ${lb} table: ${cb.v}.`, pic: () => tdtTwo(P2, rg(ra, rb)) },
+          { text: 'Draw 2 bars. Line them up. Find the extra part.', pic: () => tdtCmp(ca.v, cb.v, la, lb) }, { text: `Subtract: ${ca.v} − ${cb.v}.` }, { text: 'So write the number.' }]) };
+    }
     const { R, C: CN, cell, tc, tr, rl } = Tb, cl = Tb.cl.map(x => x.replace(/\s*\([^)]*\)$/, ''));   // names said without "(in)"
     const two = CN >= 3, num = (i, j) => cell[i][j].k === 'num', val = (i, j) => cell[i][j].v;
-    const ret = (kind, make, see) => quick ? { type: 'tables-data', kind, make: [], see: [see[0]] } : { type: 'tables-data', kind, make, see };
+    const ret = (kind, make, see) => quick ? { type: 'tables-data', kind, make: [], see: [see[0]] } : { type: 'tables-data', kind, make: gdFill(make), see: gdFill(see) };
     const K = (i, j) => `${i},${j}`, S1 = (...a) => new Set(a);
-    const small = a => /^(K|G[12])$/.test(G) && a.every(v => v >= 1 && v <= 20);   // counters: small numbers, K-G2
+    const small = a => /^(K|G[123])$/.test(G) && a.every(v => v >= 1 && v <= 20);   // counters: small numbers, K-G3
+    const strip = o => Object.assign({}, o, { strip: true, paper: true }), DONE = { text: 'So write the number.' }, tens = a => /^(K|G[123])$/.test(G) && a.every(v => v % 10 === 0 && v > 0 && v <= 100);
+    const roomOf = (cs, vs) => Object.fromEntries(cs.map((c, q) => [`${c[0]},${c[1]}`, vs[q]]));
     const sents = (w.match(/[^.?:]+[.?:]?/g) || []).map(s => s.trim()).filter(Boolean);
     // the answer words on the card after the question ("girls", "more children") and the a = / b = lines
     const tail = s => /^(?:[a-z]+ ?){1,2}$/.test(s) || /^[ab] =/.test(s) || /^Write the number\.$/.test(s);
@@ -21821,27 +21941,33 @@
       const sum = known.reduce((p, i) => p + val(i, 1), 0); if (sum >= N) return null;
       const span = rows.length === 2 ? `${rl[a]} and ${rl[b]}` : `${rl[a]} to ${rl[b]}`, mk = S1(K(g, 1));
       const pic = () => tdtTable(Tb, { row: new Set(rows), mask: mk, ring: mk });
-      const see = [{ text: `${span} make ${N} ${nn} in all. ${rl[g]} is the one we do not know.`, pic }];
-      if (known.length === 1) see.push({ text: `${rl[known[0]]} is ${val(known[0], 1)}. Take it away from ${N}.`, pic: () => tdBar([{ w: val(known[0], 1), lab: `${rl[known[0]]} ${val(known[0], 1)}` }, { w: N - sum, lab: `${rl[g]} ?`, dash: true }], String(N)) },
-        { text: `So subtract ${N} − ${val(known[0], 1)} and write the number of ${nn} on ${rl[g]}.` });
-      else see.push({ text: `Add the days you know: ${known.map(i => val(i, 1)).join(' + ')}.`, pic: () => tdBar(known.map(i => ({ w: val(i, 1), lab: String(val(i, 1)) })).concat([{ w: N - sum, lab: '?', dash: true }]), String(N)) },
-        { text: `So subtract that sum from ${N} and write the number of ${nn} on ${rl[g]}.` });
-      return ret('part-of-total', [{ text: `Draw the table on paper. Lay a paper strip on each row from ${rl[a]} to ${rl[b]}.`, pic: () => tdtTable(Tb, { row: new Set(rows), mask: mk, strip: true, paper: true }) },
-        { text: `Draw a bar for all ${N}. Mark the parts you know. The part left is ${rl[g]}.` }], see);
+      const vs = known.map(i => val(i, 1)), cs = known.map(i => [i, 1]), rowSet = new Set(rows), plain = () => tdtTable(Tb, { mask: mk });
+      const see = [{ text: 'Read the story two times.', pic: plain }, { text: `Circle ${N}.`, pic: plain },
+        { text: `${span} make ${N} ${nn} in all. ${rl[g]} is the one we do not know.`, pic }];
+      const bar = () => tdtBar(known.map(i => ({ w: val(i, 1), lab: known.length === 1 ? `${rl[i]} ${val(i, 1)}` : String(val(i, 1)) })).concat([{ w: N - sum, lab: known.length === 1 ? `${rl[g]} ?` : '?', dash: true }]), String(N));
+      if (known.length === 1) see.push({ text: `Draw a bar for all ${N}. Mark ${rl[known[0]]}: ${vs[0]}. The part left is ${rl[g]}.`, pic: bar }, { text: `Take the part away from the total: ${N} − ${vs[0]}.` }, DONE);
+      else see.push({ text: `Draw a bar for all ${N}. Mark the days you know. The part left is ${rl[g]}.`, pic: bar }, { text: `Add the days you know: ${vs.join(' + ')}.` }, { text: `Subtract that sum from ${N}.` }, DONE);
+      const room = roomOf(cs, vs), base = { row: rowSet, mask: mk, pv: true, room };
+      const make = [{ text: `Draw the table on paper. Lay a paper strip on each row from ${rl[a]} to ${rl[b]}.`, pic: () => tdtTable(Tb, strip(base)) }];
+      if (known.length === 1) make.push(...tdtTake(N, vs[0], `Make all ${N} with place value counters`, `What is left is ${rl[g]}. Count it.`));
+      else make.push({ text: 'Put place value counters in the rows you know.', pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, base))) }, ...tdtAddPV(vs, 'Count them: that is all the days you know.'),
+        { text: `Make ${N} with place value counters: ${tdtSay(N)}.`, pic: () => tdtMat(tdtHTO(N)) }, { text: `Take away the days you know. Exchange if you need to. What is left is ${rl[g]}. Count it.`, pic: tdtTake(N, sum, '', '').pop().pic });
+      return ret('part-of-total', make, see);
     }
     // a list of lengths to count into a table
     if (!two && (m = /^The lengths are ((?:\d+, )+\d+) (inches|cm)\.$/.exec(sents[i0] || '')) && sents[i0 + 1] === 'Complete the table.' && sents.length === i0 + 2) {
       const L = m[1].split(', ').map(Number), rows = []; for (let i = 1; i < R; i++) rows.push(i);
       if (!/^how many$/i.test(cl[1]) || rows.some(i => !/^\d+$/.test(rl[i]) || cell[i][1].k !== 'blank') || L.some(v => !rows.some(i => +rl[i] === v))) return null;
       const mk = new Set(rows.map(i => K(i, 1)));
-      return ret('list-to-table', [{ text: `Write each length on a sticky note: ${L.join(', ')}.` }, { text: 'Put each note in the row with the same number. Count the notes in each row.', pic: () => tdtTable(Tb, { col: S1(0), mask: mk, strip: true, paper: true }) }],
-        [{ text: `The lengths are ${L.join(', ')}. The table has a row for each length.`, pic: () => tdtTable(Tb, { col: S1(0), mask: mk }) },
-          { text: `Start with ${rl[1]}. Find each ${rl[1]} in the list and count. Then do the same for each row.` }, { text: 'So write how many of each length in the table.' }]);
+      const nW = Math.max(92, 24 + 38 * Math.max(...rows.map(i => L.filter(v => v === +rl[i]).length))), inRow = Object.fromEntries(rows.map(i => [K(i, 1), L.filter(v => v === +rl[i])])), done = v => rows.findIndex(i => +rl[i] === v);
+      const see = (q, tk) => () => tdtNotes(L, { at: (i, v) => { const z = done(v); return z === q ? { ring: GOLD, tick: GOLD } : z < q && tk ? { gray: true, tick: MUTE } : {}; } }, tdtTable(Tb, { row: q < 0 || q > 50 ? new Set() : S1(rows[q]), mask: mk, ring: q < 0 || q > 50 ? new Set() : S1(K(rows[q], 1)) }));
+      return ret('list-to-table', [{ text: `Write each length on a paper note: ${L.join(', ')}.`, pic: () => tdtNotes(L) }, { text: 'Put each note in the row with the same number.', pic: () => tdtTable(Tb, { notes: inRow, noteW: nW, paper: true }) }, { text: 'Count the notes in each row.', pic: () => tdtTable(Tb, { notes: inRow, noteW: nW, paper: true, ring: mk }) }],
+        [{ text: `The lengths are ${L.join(', ')}. The table has a row for each length.`, pic: see(-1) }].concat(rows.map((i, q) => ({ text: q ? `Now find each ${rl[i]}. Tick it. Count the ticks.` : `Start with ${rl[i]}. Find each ${rl[i]} in the list. Tick it. Count the ticks.`, pic: see(q, true) })), [{ text: 'So write the numbers in the table.', pic: see(99, true) }]));
     }
     // children measure: "4 children measure the same book." before a count question
     if (i0 < sents.length && /^\d+ children measure the same [a-z]+\.$/.test(sents[i0])) { pre.push(sents[i0]); i0++; }
     q = sents[i0]; if (!q) return null;
-    if (sents.slice(i0 + 1).some(s => !tail(s))) return null;
+    if (sents.slice(i0 + 1).some(s => !tail(s) && !(q === 'Complete the table.' && s === 'Use the totals.'))) return null;
     const ql = q.toLowerCase();
     const hits = labs => labs.map((l, i) => ({ i, at: i ? tdtAt(l, ql) : -1 })).filter(h => h.at >= 0).sort((a, b) => a.at - b.at).map(h => h.i);
     const rh = hits(rl).filter(i => i !== tr), ch = two ? hits(cl).filter(j => j !== tc) : [];
@@ -21850,24 +21976,27 @@
       if ((m = /^Count the ([a-z]+) (?:who write|that are) (\d+) (inch|inches|cm)(?: long)?\.$/.exec(q))) {
         const v = +m[2], rows = []; for (let i = 1; i < R; i++) { if (!num(i, 1)) return null; rows.push(i); }
         if (!rows.some(i => val(i, 1) === v) || !/length/i.test(cl[1])) return null;
-        return ret('count-equal', [{ text: `Write each length from the table on a card. Put the cards with ${v} in a pile.` }, { text: 'Count the cards in the pile.' }],
-          [{ text: `Look down the ${cl[1]} column. Find each ${v}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: `Touch each ${v} and count.` }, { text: `So write how many ${m[1]}.` }]);
+        const L = rows.map(i => val(i, 1)), hit = new Set(rows.filter(i => val(i, 1) === v).map(i => K(i, 1)));
+        return ret('count-equal', [{ text: 'Write each length from the table on a card.', pic: () => tdtNotes(L) }, { text: 'Put the cards with the same number in one pile.', pic: () => tdtPiles(L) }, { text: `Count the cards in the pile of ${v}s.`, pic: () => tdtPiles(L, { ring: v }) }],
+          [{ text: `Look down the ${cl[1]} column. Find each ${v}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: `Touch each ${v} and count.`, pic: () => tdtTable(Tb, { col: S1(1), ring: hit }) }, { text: `So write how many ${m[1]}.` }]);
       }
       if ((m = /^Find the length that most ([a-z]+) write\.$/.exec(q))) {
         const L = []; for (let i = 1; i < R; i++) { if (!num(i, 1)) return null; L.push(val(i, 1)); }
         const cnt = {}; L.forEach(v => { cnt[v] = (cnt[v] || 0) + 1; }); const mx = Math.max(...Object.values(cnt));
         if (Object.values(cnt).filter(c => c === mx).length !== 1 || mx < 2 || !/length/i.test(cl[1])) return null;
-        return ret('most-common', [{ text: 'Write each length on a card. Put the cards with the same number in one pile.' }, { text: 'Find the tallest pile.' }],
-          [{ text: `Look down the ${cl[1]} column: ${L.join(', ')}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: 'Count how many times each length is there.' }, { text: `So write the length that the most ${m[1]} write.` }]);
+        const vs = [...new Set(L)].sort((a, b) => a - b), mark = Object.fromEntries(L.map((v, i) => [K(i + 1, 1), TDT_CTR[vs.indexOf(v) % 6]]));
+        return ret('most-common', [{ text: 'Write each length from the table on a card.', pic: () => tdtNotes(L) }, { text: 'Put the cards with the same number in one pile.', pic: () => tdtPiles(L) }, { text: 'Find the tallest pile.' }],
+          [{ text: `Look down the ${cl[1]} column: ${L.join(', ')}.`, pic: () => tdtTable(Tb, { col: S1(1) }) }, { text: 'Ring the same lengths in the same color.', pic: () => tdtTable(Tb, { col: S1(1), mark }) }, { text: 'Count how many times each length is there. Find the one with the most.' }, { text: 'So write that length.' }]);
       }
       if ((m = /^Find how many ([a-z]+) saw more than (\d+) ([a-z]+)\.$/.exec(q))) {
         const n = +m[2], rows = [];
         for (let i = 1; i < R; i++) { const mm = /^(\d+)( or more)?$/.exec(rl[i]); if (!mm || !num(i, 1)) return null; if (+mm[1] > n) rows.push(i); }
         if (rows.length < 2) return null;
         const vs = rows.map(i => val(i, 1));
-        return ret('more-than', [{ text: `Draw the table on paper. Lay a paper strip on each row after ${n}.`, pic: () => tdtTable(Tb, { row: new Set(rows), strip: true, paper: true }) }, { text: 'Put counters for the numbers in those rows. Count them all.' }],
+        const room = roomOf(rows.map(i => [i, 1]), vs), bs = { row: new Set(rows), room };
+        return ret('more-than', [{ text: `Draw the table on paper. Lay a paper strip on each row after ${n}.`, pic: () => tdtTable(Tb, strip(bs)) }, { text: 'Put counters in the boxes for the numbers in those rows.', pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }, { text: 'Push them all together and count.', pic: () => tdtPush(vs) }],
           [{ text: `More than ${n} ${m[3]} means the ${cmdList(rows.map(i => `"${rl[i]}"`))} rows.`, pic: () => tdtTable(Tb, { row: new Set(rows) }) },
-            { text: `Those rows have ${cmdList(vs.map(String))} ${m[1]}.` }, { text: `So add ${vs.join(' + ')} and write how many ${m[1]}.` }]);
+            { text: `Look at the numbers in those rows: ${cmdList(vs.map(String))}.`, pic: () => tdtTable(Tb, { row: new Set(rows), ring: new Set(rows.map(i => K(i, 1))) }) }, { text: `Add them: ${vs.join(' + ')}.`, pic: () => tdtBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, DONE]);
       }
     }
     if (pre.length) return null;
@@ -21891,6 +22020,12 @@
         if (tr >= 0 && j !== tc) { const cs = []; for (let ii = 1; ii < R; ii++) cs.push([ii, j]); opts.push({ cs, tot: [tr, j], name: `${cl[j]} column`, row: false }); }
         if (tc >= 0 && i === tr) { const cs = []; for (let jj = 1; jj < CN; jj++) cs.push([i, jj]); opts.push({ cs, tot: [i, tc], name: 'Total row', row: true }); }
         if (tr >= 0 && j === tc) { const cs = []; for (let ii = 1; ii < R; ii++) cs.push([ii, j]); opts.push({ cs, tot: [tr, j], name: 'Total column', row: false }); }
+        // b under a (a letter found just before): add the 2 numbers of its column, a and the given one (the way the card does it)
+        const prev = want[want.findIndex(z => z[0] === i && z[1] === j) - 1], viaA = prev && /^[ab]$/.test(cell[i][j].s) && i === tr && j !== tc && prev[1] === j && want.length === 2 && opts.find(o => !o.row && o.cs.every(([x, y]) => (x === i && y === j) || (x === prev[0] && y === prev[1]) || num(x, y)));
+        if (viaA) { const pt = viaA.cs.filter(([x]) => x !== i).map(([x, y]) => x === prev[0] ? cell[x][y].s : val(x, y)); if (pt.length !== 2) return null;
+          pt.sort((x, y) => (typeof x === 'string') - (typeof y === 'string'));
+          const oth = []; for (let jj = 1; jj < CN; jj++) if (jj !== j && jj !== tc) oth.push([i, jj]);
+          lines.push({ i, j, nm: cell[i][j].s, o: viaA, via: pt, check: tc >= 0 && num(i, tc) && oth.length === 1 && num(...oth[0]) ? { v: val(...oth[0]), t: val(i, tc) } : null }); continue; }
         const ok = opts.find(o => o.cs.every(([a, b]) => (a === i && b === j) || num(a, b)));
         if (!ok) return null;
         const isTot = ok.tot[0] === i && ok.tot[1] === j, parts = ok.cs.filter(([a, b]) => !(a === ok.tot[0] && b === ok.tot[1]));
@@ -21902,22 +22037,23 @@
       }
       const mk = new Set(want.filter(([i, j]) => cell[i][j].k === 'blank').map(([i, j]) => K(i, j)));
       const hl = L => ({ row: L.o.row ? S1(L.i) : new Set(), col: L.o.row ? new Set() : S1(L.j), mask: mk, ring: S1(K(L.i, L.j)) });
-      const say = L => L.op === '+' ? `The total is all the parts: ${L.parts.join(' and ')}.` : `${L.T0} is the total. ${L.others.join(' and ')} ${L.others.length === 1 ? 'is' : 'are'} the part${L.others.length === 1 ? '' : 's'} we know.`;
-      const bar = L => () => L.op === '+' ? tdBar(L.parts.map(v => ({ w: v, lab: String(v) })), '?') : tdBar(L.others.map(v => ({ w: v, lab: String(v) })).concat([{ w: L.T0 - L.others.reduce((p, v) => p + v, 0), lab: '?', dash: true }]), String(L.T0));
-      const L0 = lines[0], smallL = L0.op === '+' ? small(L0.parts) : small([L0.T0]);
-      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${L0.o.name}.`, pic: () => tdtTable(Tb, Object.assign(hl(L0), { strip: true, paper: true })) },
-        L0.op === '+' ? (smallL ? { text: `Put ${L0.parts.join(' and ')} counters in the boxes of the strip. Push them together and count.`, pic: () => tdtCtr(L0.parts.map((v, q) => ({ lab: String(v), n: v, col: q % 2 ? BLUE : RED }))) } : { text: `Draw a bar model: the parts are ${L0.parts.join(' and ')}. The whole is the total.`, pic: bar(L0) })
-          : (smallL ? { text: `Count out ${L0.T0} counters for the total. Take away ${L0.others.join(' and ')}. Count the counters left.` } : { text: `Draw a bar model: the whole is ${L0.T0}. Mark the part${L0.others.length === 1 ? '' : 's'} you know. The part left is missing.`, pic: bar(L0) })];
-      if (lines.length === 1) {
-        const L = L0;
-        return ret('missing', make, [{ text: `Look at the ${L.o.name}. ${say(L)}`, pic: () => tdtTable(Tb, hl(L)) },
-          { text: L.op === '+' ? 'Add the parts to find the total.' : 'Take the parts away from the total.', pic: bar(L) },
-          { text: `So work out ${L.eq} and write ${/^[ab]$/.test(L.nm) ? L.nm : 'the missing number'}.` }]);
-      }
-      const all = { row: new Set(lines.filter(L => L.o.row).map(L => L.i)), col: new Set(lines.filter(L => !L.o.row).map(L => L.j)), mask: mk, ring: new Set(lines.map(L => K(L.i, L.j))) };
-      return ret('missing', make, [{ text: `There ${lines.length === 1 ? 'is' : 'are'} ${lines.length} boxes to find. Each one has a row or a column with a total.`, pic: () => tdtTable(Tb, all) }]
-        .concat(lines.map(L => ({ text: L.nm.length === 1 ? `${L.nm}: look at the ${L.o.name}. ${L.nm} = ${L.eq}.` : `${L.nm[0].toUpperCase() + L.nm.slice(1)}: look at the ${L.o.name}. Work out ${L.eq}.`, pic: () => tdtTable(Tb, hl(L)) })))
-        .concat([{ text: lines.every(L => /^[ab]$/.test(L.nm)) ? `So work out ${lines.map(L => L.nm).join(' and ')} and write them.` : 'So work out each one and write the missing numbers in the table.' }]));
+      const say = L => L.op === '+' ? `${cmdList(L.parts.map(String))} are the parts.` : `${L.T0} is the total. ${cmdList(L.others.map(String))} ${L.others.length === 1 ? 'is the part' : 'are the parts'} we know.`;
+      const act = L => L.op === '+' ? `Add the parts to find the total: ${L.eq}.` : `Take the ${L.others.length === 1 ? 'part' : 'parts'} away from the total: ${L.eq}.`;
+      const bar = L => () => L.op === '+' ? tdtBar(L.parts.map(v => ({ w: v, lab: String(v) })), '?') : tdtBar(L.others.map(v => ({ w: v, lab: String(v) })).concat([{ w: L.T0 - L.others.reduce((p, v) => p + v, 0), lab: '?', dash: true }]), String(L.T0));
+      const L0 = lines[0], sm = L0.op === '+' ? small(L0.parts) : small([L0.T0]), h0 = hl(L0);
+      const cs0 = L0.op === '+' ? L0.o.cs.filter(([a, b]) => !(a === L0.i && b === L0.j)) : [], room = L0.op === '+' ? roomOf(cs0, L0.parts) : {}, bs = Object.assign({}, h0, { pv: !sm, room });
+      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${L0.o.name}.`, pic: () => tdtTable(Tb, strip(bs)) }];
+      if (L0.op === '+') make.push({ text: `Put ${sm ? '' : 'place value '}counters for ${cmdList(L0.parts.map(String))} in the boxes of the strip.`, pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }, ...(sm ? [{ text: 'Push them together and count. That is the missing total.', pic: () => tdtPush(L0.parts) }] : tdtAddPV(L0.parts, 'Count them.')));
+      else if (sm) { const tk = L0.others.reduce((p, v) => p + v, 0), row = g => () => { let s = ''; for (let z = 0; z < L0.T0; z++) { const X = 34 + (z % 10) * 40, Y = 32 + Math.floor(z / 10) * 40, gone = g && z >= L0.T0 - tk; s += `<circle cx="${X}" cy="${Y}" r="16" fill="${gone ? '#fff' : RED}" stroke="${gone ? MUTE : INK}" stroke-width="1.8" ${gone ? 'stroke-dasharray="4 3"' : ''}/>` + (gone ? `<path d="M${X - 11} ${Y - 11}l22 22M${X + 11} ${Y - 11}l-22 22" stroke="#7B5E57" stroke-width="4" stroke-linecap="round"/>` : ''); } return svg(430, 24 + Math.ceil(L0.T0 / 10) * 40, s); };
+        make.push({ text: `Count out ${L0.T0} counters for the total.`, pic: row(false) }, { text: `Take away ${L0.others.join(' and ')}. Count the counters left.`, pic: row(true) }); }
+      else make.push(...tdtTake(L0.T0, L0.others.reduce((p, v) => p + v, 0), `Make the total, ${L0.T0}, with place value counters`, 'Count what is left.'));
+      if (lines.length > 1) make.push({ text: `Then find ${lines.length === 2 ? 'the other box' : 'the other boxes'}. Use ${lines.length === 2 ? 'its row or its column' : 'a row or a column each time'}.`, pic: () => tdtTable(Tb, strip({ row: new Set(lines.slice(1).filter(L => L.o.row).map(L => L.i)), col: new Set(lines.slice(1).filter(L => !L.o.row).map(L => L.j)), mask: mk, room, pv: !sm })) });
+      if (lines.length === 1) return ret('missing', make, [{ text: `Look at the ${L0.o.name}. ${say(L0)}`, pic: () => tdtTable(Tb, h0) }, { text: act(L0), pic: bar(L0) }, { text: /^[ab]$/.test(L0.nm) ? `So write ${L0.nm}.` : 'So write the number.' }]);
+      const letters = lines.every(L => /^[ab]$/.test(L.nm)), all = { mask: mk, ring: new Set(lines.map(L => K(L.i, L.j))) }, see = [{ text: `There are ${lines.length} boxes to find. Do one at a time.`, pic: () => tdtTable(Tb, all) }];
+      lines.forEach(L => { const nm = L.nm.length === 1 ? L.nm : L.nm[0].toUpperCase() + L.nm.slice(1);
+        if (L.via) { see.push({ text: `${nm}: look at the column with ${nm}. Add its 2 numbers: ${L.via.join(' + ')}.`, pic: () => tdtTable(Tb, hl(L)) }); if (L.check) see.push({ text: `Check with the Total row: ${nm} and ${L.check.v} make ${L.check.t}.`, pic: () => tdtTable(Tb, { row: S1(L.i), ring: S1(K(L.i, L.j)) }) }); }
+        else see.push({ text: `${nm}: look at the ${L.o.name}. ${act(L)}`, pic: () => tdtTable(Tb, hl(L)) }); });
+      return ret('missing', make, see.concat([{ text: letters ? `So write ${lines.map(L => L.nm).join(' and ')}.` : 'So write the numbers in the table.', pic: () => tdtTable(Tb, all) }]));
     }
     if (/\bmissing\b|\bcomplete\b|\b[ab]\b/i.test(q)) return null;
     if (!/^(?:Find|How|Count)\b|:$/.test(q)) return null;
@@ -21940,12 +22076,14 @@
       la = nameOf(shorter ? B : A); lb = nameOf(shorter ? A : B);
       const rs = new Set([A[0], B[0]]), cs = two ? new Set([A[1], B[1]]) : new Set([1]);
       const tbl = () => tdtTable(Tb, { row: A[0] === B[0] ? new Set() : rs, col: A[1] === B[1] ? new Set([A[1]]) : (two ? cs : new Set()), ring: S1(K(...A), K(...B)) });
-      const word = /how much (longer|shorter|taller)/.exec(ql), unitW = word ? `how much ${word[1]}` : 'how many more';
-      const make = small([a, b]) ? [{ text: `Make 2 rows of counters: ${a} for ${la} and ${b} for ${lb}. Line them up.`, pic: () => tdtCtr([{ lab: la, n: a, col: RED }, { lab: lb, n: b, col: BLUE }]) }, { text: 'Count the counters with no partner.' }]
-        : [{ text: `Draw 2 bars: ${a} for ${la} and ${b} for ${lb}. Start them at the same place.`, pic: () => tdtCmp(a, b, la, lb) }, { text: 'The extra part of the long bar is the difference.' }];
+      const cr = (gdCol(la) || GD_COL.red)[0], cr2 = (gdCol(lb) || (gdCol(la) === GD_COL.blue ? GD_COL.red : GD_COL.blue))[0], rw = [{ lab: la, n: a, col: cr }, { lab: lb, n: b, col: cr2 }];
+      let make;
+      if (small([a, b])) make = [{ text: `Make 2 rows of counters: ${a} for ${la} and ${b} for ${lb}. Line them up.`, pic: () => tdtCtr(rw) }, { text: 'Count the counters with no partner.', pic: () => tdtCtr(rw, { extra: true }) }];
+      else if (tens([a, b])) { const tw = [{ lab: la, n: a / 10, col: cr }, { lab: lb, n: b / 10, col: cr2 }]; make = [{ text: `Make 2 cube towers: ${a / 10} cubes for ${la} and ${b / 10} cubes for ${lb}. Each cube is 10.`, pic: () => tdtTens(tw) }, { text: 'Stand them side by side. Count the extra cubes in 10s.', pic: () => tdtTens(tw, { extra: true }) }]; }
+      else make = [{ text: `Make ${la} and ${lb} with place value counters: ${a} and ${b}.`, pic: () => tdtStack(tdtMat(tdtHTO(a), { lab: `${la} ${a}`, show: { t: 1, o: 1 } }), tdtMat(tdtHTO(b), { lab: `${lb} ${b}`, show: { t: 1, o: 1 } })) }].concat(tdtTake(a, b, 'x', `What is left is how many more ${la} has.`).slice(1).map((z, q, A) => q === A.length - 1 ? { text: `Take away the same as ${lb}, ${b}: ${tdtSay(b)}. Count what is left.`, pic: z.pic } : { text: `Look at ${la}. ${z.text}`, pic: z.pic }));
       const useTot = two && (A[1] === tc || A[0] === tr), said = useTot ? `the ${la} total is ${a} and the ${lb} total is ${b}` : `${la} is ${a} and ${lb} is ${b}`;
       return ret('more', make, [{ text: `Find ${la} and ${lb} in the table: ${said}.`, pic: tbl },
-        { text: `Compare: the extra part is what we find.`, pic: () => tdtCmp(a, b, la, lb) }, { text: `So subtract ${a} − ${b} and write ${unitW}.` }]);
+        { text: 'Draw 2 bars. Line them up. Find the extra part.', pic: () => tdtCmp(a, b, la, lb) }, { text: `Subtract: ${a} − ${b}.` }, DONE]);
     }
     // a total: a whole row or a whole column (or the Total box when the table has it)
     if (isSum) {
@@ -21959,15 +22097,15 @@
       if (line.tot && num(...line.tot)) {   // the table shows the total: read it
         const tk = K(...line.tot), o = { row: line.row ? S1(line.i) : S1(tr), col: line.row ? S1(tc) : S1(line.j), mask: S1(tk), ring: S1(tk) };
         return ret('total', [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name} and one along the Total ${line.row ? 'column' : 'row'}.`, pic: () => tdtTable(Tb, Object.assign({}, o, { strip: true, paper: true, ring: new Set() })) },
-          { text: 'The box under both strips is the total.' }],
-          [{ text: `Find the ${line.name}. The Total box at its end is all of them.`, pic: () => tdtTable(Tb, o) }, { text: `It is the same as ${vs.join(' + ')}.` }, { text: 'So read the Total box and write the number.' }]);
+          { text: 'The box under both strips is the total. Read it.', pic: () => tdtTable(Tb, Object.assign({}, o, { strip: true, paper: true })) }],
+          [{ text: `Find the ${line.name}. The Total box at its end is all of them: ${vs.join(' + ')}.`, pic: () => tdtTable(Tb, o) }, { text: 'Read the number in the Total box.' }, DONE]);
       }
       const hl = { row: line.row ? S1(line.i) : new Set(), col: line.row ? new Set() : S1(line.j), mask: mk, ring: mk };
-      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name}.`, pic: () => tdtTable(Tb, Object.assign({}, hl, { strip: true, paper: true, ring: new Set() })) },
-        small(vs) && vs.length <= 4 ? { text: `Put ${cmdList(vs.map(String))} counters in its boxes. Push them all together and count.`, pic: () => tdtCtr(line.cs.map((c, q) => ({ lab: line.row ? cl[c[1]] : rl[c[0]], n: val(...c), col: [RED, BLUE, '#2E7D32', GOLD][q % 4] }))) }
-          : { text: `Draw a bar model: the parts are ${cmdList(vs.map(String))}. The whole is the total.`, pic: () => tdBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }];
+      const sm = small(vs), room = roomOf(line.cs, vs), bs = Object.assign({}, hl, { ring: new Set(), room, pv: !sm });
+      const make = [{ text: `Draw the table on paper. Lay a paper strip along the ${line.name}.`, pic: () => tdtTable(Tb, strip(bs)) },
+        { text: `Put ${sm ? '' : 'place value '}counters for ${cmdList(vs.map(String))} in its boxes.`, pic: () => tdtTable(Tb, strip(Object.assign({ ctr: room }, bs))) }].concat(sm ? [{ text: 'Push them all together and count.', pic: () => tdtPush(vs) }] : tdtAddPV(vs, 'Count them.'));
       return ret('total', make, [{ text: `Find the ${line.name}: ${cmdList(vs.map(String))}.`, pic: () => tdtTable(Tb, hl) },
-        { text: 'The total is all the parts put together.', pic: () => tdBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, { text: `So add ${vs.join(' + ')} and write the total.` }]);
+        { text: `Put all the parts together. Add: ${vs.join(' + ')}.`, pic: () => tdtBar(vs.map(v => ({ w: v, lab: String(v) })), '?') }, DONE]);
     }
     // one cell: a row name (and a column name in a two-way table)
     if (!/^(?:Find how many|How many|Find the [a-z]+ (?:on|of|for)|How long is)\b/.test(q) && !(two && /^[A-Z][a-z]+ [a-z]+:$/.test(q))) return null;
@@ -21978,12 +22116,12 @@
     if (!num(I, J)) return null;
     const k = K(I, J), mk = S1(k);
     if (!two) return ret('read', [{ text: `Draw the table on paper. Lay a paper strip along the ${rl[I]} row.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk, strip: true, paper: true }) },
-      { text: `Slide your finger along the strip to the ${cl[1]} column. Read the box.` }],
-      [{ text: `Find ${rl[I]} in the ${cl[0] || 'first'} column. Go across to the ${cl[1]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(1), mask: mk, ring: mk }) }, { text: 'So read the number in that box and write it.' }]);
+      { text: `Slide your finger along the strip to the ${cl[1]} column. Read the box.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk, ring: mk, slide: [I, 1], strip: true, paper: true }) }],
+      [{ text: `Find ${rl[I]} in the ${cl[0] || 'first'} column. Go across to the ${cl[1]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(1), mask: mk, ring: mk }) }, { text: 'Read the number in that box.' }, DONE]);
     return ret('read', [{ text: `Draw the table on paper. Lay one paper strip along the ${rl[I]} row and one down the ${cl[J]} column.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, strip: true, paper: true }) },
-      { text: 'The box under both strips is the one to read.' }],
+      { text: 'Find the box under both strips. Read it.', pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk, strip: true, paper: true }) }],
       quick ? [{ text: `Find the ${rl[I]} row and the ${cl[J]} column. Look where they meet.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk }) }] : [{ text: `Find the ${rl[I]} row.`, pic: () => tdtTable(Tb, { row: S1(I), mask: mk }) }, { text: `Find the ${cl[J]} column. Look where the row and the column meet.`, pic: () => tdtTable(Tb, { row: S1(I), col: S1(J), mask: mk, ring: mk }) },
-        { text: 'So read the number in that box and write it.' }]);
+        { text: 'Read the number in that box.' }, DONE]);
   } });
 
   /* ---------------------------------------------------------------- bar-chart: bar charts and the mean (G2, G3, G5)
@@ -22076,17 +22214,17 @@
       if (!r.f || r.f === 'white' || r.f === '#fff' || r.f === '#ffffff') return null;
       const on0 = V ? Math.abs(r.y + r.h - base) < 1.5 : Math.abs(r.x - base) < 1.5; if (!on0) return null;
       const raw = V ? (r.h) / -pp : r.w / pp; if (!(raw > 0) || raw > top + .01) return null;
-      const q = raw / (d / 2), k = Math.round(q); if (Math.abs(q - k) > .06) return null;
-      const v = k * d / 2; if (v !== Math.round(v)) return null;
-      bars.push({ v, half: k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h }); }
+      let q = raw / (d / 2), k = Math.round(q), v = k * d / 2, qtr = false; if (Math.abs(q - k) > .06) { q = raw / (d / 4); k = Math.round(q); if (d % 4 || Math.abs(q - k) > .06) return null; v = k * d / 4; qtr = true; }   // on a line, halfway, or 1 fourth of the way
+      if (v !== Math.round(v)) return null;
+      bars.push({ v, qtr, half: !qtr && k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h }); }
     // the names along the bottom (or down the left), the unit on the side, a title at the top
     const names = others.filter(t => !t.leg && !t.rot && (V ? t.y > base + 8 && t.y < base + 60 && t.an === 'middle' : t.x < base && t.an === 'end'));
     const rest = others.filter(t => !t.leg && !names.includes(t));
     const topP = sc[sc.length - 1].p;
-    let unit = null;
+    let unit = null, title = null;
     for (const t of rest) { if (t.rot && V) { unit = t.s; continue; }
       if (!V && t.y > ns[0].y + 10 && t.an === 'middle') { unit = t.s; continue; }
-      if ((V ? t.y < topP - 4 : t.y < Math.min(...names.map(n => n.y)) - 20) && t.an === 'middle') continue;   // a title
+      if ((V ? t.y < topP - 4 : t.y < Math.min(...names.map(n => n.y)) - 20) && t.an === 'middle') { title = t.s; continue; }   // a title
       return null; }
     if (!names.length || new Set(names.map(n => n.s.toLowerCase())).size !== names.length || names.some(n => isNum(n.s))) return null;
     names.sort((a, b) => V ? a.x - b.x : a.y - b.y);
@@ -22100,84 +22238,105 @@
         if (new Set(c.bars.map(b => b.si)).size !== c.bars.length) return null;
         c.bars.sort((a, b) => a.si - b.si); }
     } else { for (const c of cats) { if (c.bars.length > 1) return null; c.bars.forEach(b => { if (Math.abs(b.c - c.p) > 3) bad = true; b.si = 0; }); } if (bad) return null; }
-    return { dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col })) : null, cats: cats.map(c => ({ lab: c.lab, bars: c.bars.map(b => ({ v: b.v, half: b.half, col: b.col, si: b.si })) })), table, unit };
+    return { dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col })) : null, cats: cats.map(c => ({ lab: c.lab, bars: c.bars.map(b => ({ v: b.v, half: b.half, qtr: b.qtr, col: b.col, si: b.si })) })), table, unit, title };
   }
   const bcBar = (C, ci, si) => C.cats[ci].bars.find(b => b.si === (si || 0));
-  // the chart drawn again. o.ring: bars ['ci:si'] ringed in gold; o.read: a gold line from the top of these bars across to the scale;
-  // o.val {key: number} in a box at the end of the bar; o.cubes: these bars drawn as cube towers (o.u each cube); o.slot: names
-  // (ci) ringed for a bar to draw; o.sRing: numbers on the scale ringed; o.only: draw only these bars; o.ghost: bars [{ci, si, v}]
-  // drawn as dashed outlines (the cube towers of Make it)
+  // a cube color for a name: a color name gives its own color ("Green" is green), else the next tower color
+  const BC_NM = { red: '#e8574f', blue: '#5fb5ee', green: '#8fd18a', yellow: '#ffd84d', orange: '#f6a04d', pink: '#f7a8cb', purple: '#c59be6', white: '#ffffff', black: '#6b7280', brown: '#b08968', gray: '#c4cad2', grey: '#c4cad2' };
+  const bcCol = (nm, i) => BC_NM[String(nm || '').toLowerCase().trim()] || BC_TOW[(i || 0) % BC_TOW.length];
+  // the chart drawn again, the same size and place in every step (C.grid: half lines (2) or quarter lines (4) in every step; C.title,
+  // C.unit and the card's table as on the card). o.ring: bars ['ci:si'] ringed in gold; o.read: a gold line from the top of these bars across
+  // to the scale; o.val {key: number} in a box at the end of the bar (drawn last, over the lines); o.cubes: these bars drawn as cube
+  // towers (o.u each cube); o.slot: names (ci) ringed for a bar to draw; o.sRing: numbers on the scale ringed; o.sTick: places between two
+  // numbers marked; o.go [{ci, si, v}]: a gold line from the scale to the place for this bar; o.stand {v, col}: a cube tower standing next
+  // to the scale; o.keyRing [si]: names in the key ringed; o.tab: rows of the table ringed
   function bcChart(C, o) {
     o = o || {}; const V = C.dir === 'v', nS = C.series ? C.series.length : 1, nC = C.cats.length;
     const ring = new Set(o.ring || []), read = new Set(o.read || []), cubes = new Set(o.cubes || []), slot = new Set(o.slot || []);
-    const bw = V ? (nS > 1 ? 40 : 66) : (nS > 1 ? 30 : 44), cw = V ? Math.max(nS > 1 ? nS * bw + 64 : 104, Math.max(...C.cats.map(c => c.lab.length)) * 11 + 22) : (nS > 1 ? nS * bw + 26 : 62);
-    const L = V ? 250 : 340, pp = L / C.top, legH = C.series ? 44 : 0;
-    const longNum = Math.max(...C.labels.map(v => fmt(v).length)), longLab = Math.max(...C.cats.map(c => c.lab.length));
-    const LW = V ? longNum * 15 + 26 : longLab * 13 + 30;
-    let x0, y0, W, H;
-    if (V) { x0 = LW + 8; y0 = legH + 34 + L; W = x0 + cw * nC + 24; H = y0 + 48; }
-    else { x0 = LW + 8; y0 = legH + 16; W = x0 + L + 46; H = y0 + cw * nC + 48; }
-    W = Math.max(W, C.series ? 40 + C.series.reduce((a, s) => a + s.name.length * 13 + 52, 0) : 0);
+    const bw = V ? (nS > 1 ? 40 : 60) : (nS > 1 ? 30 : 44), pad = V ? 62 : 48, cw = V ? Math.max(nS > 1 ? nS * bw + 50 : 94, Math.max(...C.cats.map(c => c.lab.length)) * 11 + 22) : (nS > 1 ? nS * bw + 26 : 62);
+    const L = V ? 250 : 340, pp = L / C.top, legH = (C.title ? 34 : 0) + (C.series ? 46 : 0), hi = C.cats.some(c => c.bars.some(b => b.v > C.top * .8));
+    const longNum = Math.max(...C.labels.map(v => fmt(v).length)), longLab = Math.max(...C.cats.map(c => c.lab.length)), UW = C.unit && V ? 32 : 0;
+    const LW = (V ? longNum * 15 + 26 : longLab * 13 + 30) + UW, TB = C.table ? Math.max(100, ...C.table.rows.map(r => r.lab.length * 13 + 24), C.table.head[0].length * 13 + 24) : 0, TV = C.table ? Math.max(80, C.table.head[1].length * 12 + 20) : 0, TW = C.table ? TB + TV + 30 : 0;
+    let x0, y0, W, H; const len = V ? pad + cw * nC - 14 : pad + cw * nC - 6;
+    if (V) { x0 = TW + LW + 8; y0 = legH + (hi ? 74 : 40) + L; W = x0 + len + 24; H = y0 + 48; }
+    else { x0 = TW + LW + 8; y0 = legH + 12; W = x0 + L + 70; H = y0 + len + 46 + (C.unit ? 26 : 0); }
+    W = Math.max(W, C.series ? TW + 40 + C.series.reduce((a, s) => a + s.name.length * 13 + 56, 0) : 0);
+    if (C.table) H = Math.max(H, 60 + (C.table.rows.length + 1) * 42);
     const vp = v => V ? y0 - v * pp : x0 + v * pp;   // where a number is on the value axis
-    const cc = ci => V ? x0 + cw * ci + cw / 2 : y0 + cw * ci + cw / 2;
+    const cc = ci => (V ? x0 : y0) + pad - (V ? 12 : 10) + cw * ci + cw / 2 - (V ? 8 : 0);
     const bc = (ci, si) => cc(ci) + (si - (nS - 1) / 2) * bw;
     const R = (c0, c1, v0, v1, at) => V ? `<rect x="${c0}" y="${Math.min(v0, v1)}" width="${c1 - c0}" height="${Math.abs(v1 - v0)}"${at}/>` : `<rect x="${Math.min(v0, v1)}" y="${c0}" width="${Math.abs(v1 - v0)}" height="${c1 - c0}"${at}/>`;
-    let s = defs;
-    if (C.series) { let lx = 20; C.series.forEach(se => { s += `<rect x="${lx}" y="12" width="26" height="20" fill="${se.col}" stroke="${INK}" stroke-width="1.6"/>` + txt(lx + 34, 23, se.name, { size: 20, anchor: 'start' }); lx += se.name.length * 13 + 52; }); }
+    const G1 = (p, c, w, dash) => V ? `<line x1="${x0}" x2="${x0 + len}" y1="${p}" y2="${p}" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + len}" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+    const cube = (c0, c1, a, u, col) => R(c0, c1, vp(a), vp(a + u), ` fill="${col}" stroke="${INK}" stroke-width="1.6"`);
+    let s = defs, late = '';
+    if (C.title) s += txt(x0 + (V ? len : L) / 2, 18, C.title, { size: 21 });
+    if (C.table) { const tb = C.table, tr = new Set(o.tab || []); let y = 26;
+      [[tb.head[0], tb.head[1], true]].concat(tb.rows.map(r => [r.lab, fmt(r.v), false])).forEach(([a, b, h], i) => { s += `<rect x="6" y="${y}" width="${TB}" height="42" fill="${h ? '#dcebfa' : tr.has(i - 1) ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/><rect x="${6 + TB}" y="${y}" width="${TV}" height="42" fill="${h ? '#dcebfa' : tr.has(i - 1) ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + txt(6 + TB / 2, y + 22, a, { size: 19, w: h ? 700 : 600 }) + txt(6 + TB + TV / 2, y + 22, b, { size: 19, w: h ? 700 : 600 }); y += 42; }); }
+    if (C.series) { let lx = TW + 20; const ly = C.title ? 46 : 12; C.series.forEach((se, si) => { if ((o.keyRing || []).includes(si)) s += `<rect x="${lx - 9}" y="${ly - 8}" width="${se.name.length * 12 + 52}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3.5"/>`; s += `<rect x="${lx}" y="${ly}" width="26" height="20" fill="${se.col}" stroke="${INK}" stroke-width="1.6"/>` + txt(lx + 34, ly + 11, se.name, { size: 20, anchor: 'start' }); lx += se.name.length * 13 + 56; }); }
+    if (C.unit) s += V ? `<g transform="translate(${TW + 16},${y0 - L / 2}) rotate(-90)">${txt(0, 0, C.unit, { size: 18, fill: '#444' })}</g>` : txt(x0 + L / 2, y0 + len + 54, C.unit, { size: 18, fill: '#444' });
     const vEnd = V ? y0 - L - 10 : x0 + L + 14, base = V ? y0 : x0;
-    if (o.half) C.labels.slice(1).forEach(v => { const p = vp(v - C.d / 2);
-      s += V ? `<line x1="${x0}" x2="${x0 + cw * nC + 10}" y1="${p}" y2="${p}" stroke="#d5dbe3" stroke-width="1.2" stroke-dasharray="5 5"/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + cw * nC + 6}" stroke="#d5dbe3" stroke-width="1.2" stroke-dasharray="5 5"/>`; });
+    if (C.grid) C.labels.slice(1).forEach(v => { for (let q = 1; q < C.grid; q++) s += G1(vp(v - C.d * q / C.grid), '#d5dbe3', 1.3, '5 5'); });
     C.labels.forEach(v => { const p = vp(v);
-      s += V ? `<line x1="${x0}" x2="${x0 + cw * nC + 10}" y1="${p}" y2="${p}" stroke="#c9d1da" stroke-width="1.4"/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + cw * nC + 6}" stroke="#c9d1da" stroke-width="1.4"/>`;
-      const sr = (o.sRing || []).includes(v);
-      if (sr) s += V ? `<rect x="${x0 - 12 - fmt(v).length * 14 - 8}" y="${p - 18}" width="${fmt(v).length * 14 + 16}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${p - fmt(v).length * 7 - 8}" y="${y0 + cw * nC + 10}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
-      s += V ? txt(x0 - 12, p + 1, fmt(v), { size: 21, w: 600, anchor: 'end' }) : txt(p, y0 + cw * nC + 28, fmt(v), { size: 21, w: 600 }); });
+      s += G1(p, '#c9d1da', 1.4);
+      if ((o.sRing || []).includes(v)) s += V ? `<rect x="${x0 - 12 - fmt(v).length * 14 - 8}" y="${p - 17}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${p - fmt(v).length * 7 - 8}" y="${y0 + len + 6}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      s += V ? txt(x0 - 12, p + 1, fmt(v), { size: 21, w: 600, anchor: 'end' }) : txt(p, y0 + len + 24, fmt(v), { size: 21, w: 600 }); });
+    (o.sTick || []).forEach(v => { const p = vp(v); s += V ? `<path d="M${x0 - 12} ${p}H${x0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>` : `<path d="M${p} ${y0 + len - 12}V${y0 + len + 10}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+    if (o.stand) { const u = o.u || 1; for (let q = 0; q < o.stand.v / u; q++) s += V ? cube(x0 + 6, x0 + 46, q * u, u, o.stand.col) : cube(y0 + 6, y0 + 38, q * u, u, o.stand.col); }
     C.cats.forEach((c, ci) => {
-      if (slot.has(ci)) s += V ? `<rect x="${cc(ci) - cw / 2 + 6}" y="${y0 - L}" width="${cw - 12}" height="${L + 42}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`
-        : `<rect x="${x0 - LW + 2}" y="${cc(ci) - cw / 2 + 4}" width="${LW + L + 6}" height="${cw - 8}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`;
-      const bs = o.only ? c.bars.filter(b => o.only.includes(`${ci}:${b.si}`)) : c.bars;
-      bs.forEach(b => { const k = `${ci}:${b.si}`, m = bc(ci, b.si), c0 = m - bw / 2 + 4, c1 = m + bw / 2 - 4;
-        if (cubes.has(k)) { const u = o.u || 1, n = b.v / u;
-          for (let q = 0; q < n; q++) s += R(c0 + 2, c1 - 2, vp(q * u), vp((q + 1) * u), ` fill="#FFE08A" stroke="${GOLD}" stroke-width="1.6"`);
-        } else s += R(c0, c1, base, vp(b.v), ` fill="${b.col}" stroke="${INK}" stroke-width="2"`);
+      if (slot.has(ci)) s += V ? `<rect x="${cc(ci) - cw / 2 + 5}" y="${y0 - L}" width="${cw - 10}" height="${L + 42}" rx="10" fill="#FFF8E1" fill-opacity=".75" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`
+        : `<rect x="${x0 - LW + 2}" y="${cc(ci) - cw / 2 + 4}" width="${LW + L + 6}" height="${cw - 8}" rx="10" fill="#FFF8E1" fill-opacity=".75" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`;
+      c.bars.forEach(b => { const k = `${ci}:${b.si}`, m = bc(ci, b.si), c0 = m - bw / 2 + 4, c1 = m + bw / 2 - 4;
+        if (cubes.has(k)) { const u = o.u || 1; for (let q = 0; q < b.v / u; q++) s += cube(c0, c1, q * u, u, b.col); }
+        else s += R(c0, c1, base, vp(b.v), ` fill="${b.col}" stroke="${INK}" stroke-width="2"`);
         if (read.has(k)) { const e = vp(b.v);
-          s += V ? `<path d="M${c0 - 2} ${e}H${x0 + 8}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${c0 - 8}V${y0 + cw * nC - 4}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; }
-        if (o.val && o.val[k] != null) { const vc = o.vcol && o.vcol[k] || INK;
-          if (nS > 1) s += V ? txt(m, vp(b.v) - (ring.has(k) ? 24 : 14), o.val[k], { size: 19, w: 800, fill: vc }) : txt(vp(b.v) + 24, m + 1, o.val[k], { size: 19, w: 800, fill: vc });
-          else s += V ? box(m, vp(b.v) - (ring.has(k) ? 38 : 28), o.val[k], vc, 22) : box(vp(b.v) + 40, m, o.val[k], vc, 22); } });
-      (o.ghost || []).filter(g => g.ci === ci).forEach(g => { const m = bc(ci, g.si || 0), c0 = m - bw / 2 + 6, c1 = m + bw / 2 - 6, u = o.u || 1;
-        for (let q = 0; q < g.v / u; q++) s += R(c0, c1, vp(q * u), vp((q + 1) * u), ` fill="#FFE08A" stroke="${GOLD}" stroke-width="1.6"`); });
-      s += V ? txt(cc(ci), y0 + 26, c.lab, { size: c.lab.length > 8 ? 17 : 20 }) : txt(x0 - 12, cc(ci) + 1, c.lab, { size: 20, anchor: 'end' });
-      const rk = c.bars.filter(b => ring.has(`${ci}:${b.si}`));
-      if (ring.has(`${ci}:x`) || rk.length) { const ms = rk.length ? rk.map(b => bc(ci, b.si)) : [cc(ci)], half = V ? Math.max((Math.max(...ms) - Math.min(...ms)) / 2 + bw / 2 + 2, c.lab.length * 5.6 + 8) : 0, mid = (Math.max(...ms) + Math.min(...ms)) / 2, c0 = V ? mid - half : Math.min(...ms) - bw / 2 - 2, c1 = V ? mid + half : Math.max(...ms) + bw / 2 + 2, vt = rk.length ? Math.max(...rk.map(b => b.v)) : 0;
-        s += V ? `<rect x="${c0}" y="${vp(vt) - 10}" width="${c1 - c0}" height="${y0 - vp(vt) + 50}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`
-          : `<rect x="${x0 - LW + 4}" y="${c0}" width="${vp(vt) - x0 + LW + 6}" height="${c1 - c0}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; } });
-    s += V ? `<path d="M${x0} ${vEnd}V${y0}H${x0 + cw * nC + 12}" fill="none" stroke="${INK}" stroke-width="3"/>` : `<path d="M${x0} ${y0 - 6}V${y0 + cw * nC + 4}H${vEnd}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+          late += V ? `<path d="M${c0 - 2} ${e}H${x0 + 8}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${c1 + 2}V${y0 + len - 4}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; } });
+      const lw = c.lab.length * (c.lab.length > 8 ? 10 : 12) + 14, rk = c.bars.filter(b => ring.has(`${ci}:${b.si}`));
+      if (rk.length) { if (C.series) { rk.forEach(b => { const m = bc(ci, b.si); s += R(m - bw / 2 - 1, m + bw / 2 + 1, base, vp(b.v) + (V ? -5 : 5), ` rx="6" fill="none" stroke="${GOLD}" stroke-width="4.5"`); });
+          s += V ? `<rect x="${cc(ci) - lw / 2}" y="${y0 + 9}" width="${lw}" height="33" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${x0 - 12 - lw + 6}" y="${cc(ci) - 16}" width="${lw}" height="33" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`; }
+        else { const m = cc(ci), hw = V ? Math.max(bw / 2 + 2, lw / 2) : bw / 2 + 2, vt = rk[0].v; s += V ? `<rect x="${m - hw}" y="${vp(vt) - 9}" width="${2 * hw}" height="${y0 - vp(vt) + 50}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>` : `<rect x="${x0 - LW + 4}" y="${m - hw}" width="${vp(vt) - x0 + LW + 6}" height="${2 * hw}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; } }
+      s += V ? txt(cc(ci), y0 + 26, c.lab, { size: c.lab.length > 8 ? 17 : 20 }) : txt(x0 - 12, cc(ci) + 1, c.lab, { size: 20, anchor: 'end' }); });
+    (o.go || []).forEach(g => { const e = vp(g.v), m = bc(g.ci, g.si || 0); late += V ? `<path d="M${x0 + 2} ${e}H${m}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${y0 + len}V${m}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; });
+    s += V ? `<path d="M${x0} ${vEnd}V${y0}H${x0 + len + 4}" fill="none" stroke="${INK}" stroke-width="3"/>` : `<path d="M${x0} ${y0 - 6}V${y0 + len}H${vEnd}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+    s += late;
+    // the numbers last, on a white box above (or right of) the bar: no line crosses them
+    if (o.val) C.cats.forEach((c, ci) => c.bars.forEach(b => { const v = o.val[`${ci}:${b.si}`]; if (v == null) return; const m = bc(ci, b.si), w = String(v).length * 13 + (nS > 1 ? 8 : 18), col = o.vcol && o.vcol[`${ci}:${b.si}`] || INK, x = V ? m : vp(b.v) + 14 + w / 2, y = V ? vp(b.v) - 29 : m;
+      s += `<rect x="${x - w / 2}" y="${y - 16}" width="${w}" height="32" rx="6" fill="#fff" stroke="${col}" stroke-width="2.5"/>` + txt(x, y + 1, v, { size: nS > 1 ? 18 : 21, w: 800, fill: col }); }));
+    if (o.stand || cubes.size) s += txt(W - 10, C.title && W - x0 < 420 ? 40 : 16, `1 cube = ${fmt(o.u || 1)}`, { size: 17, w: 600, fill: '#5F6B7A', anchor: 'end' });
     return svg(Math.round(W), Math.round(H), s);
   }
-  // cube towers for the mean: nums (cubes of u), o.labs under each; o.plus: + between the numbers; o.q: n dashed towers with a ? each;
-  // o.eq: towers all the same (labeled); o.ghost: index of a tower drawn dashed with a ?
+  // cube towers, the same size and place in every step: nums (cubes of u); o.all: the numbers that set the size (default nums);
+  // o.labs under each; o.cols: a color for each; o.plus: + between; o.q: these towers dashed with a ? (true: all); o.move [[from, to]]: an
+  // arrow from a tall tower to a short one; o.extra: the cubes above the shortest tower outlined; o.unit: "1 cube = 50 mL"
   function bcTowers(nums, o) {
-    o = o || {}; const u = o.u || 1, n = o.q ? o.q : nums.length, mx = o.q ? Math.max(...nums) : Math.max(...nums.map(v => v / u)), cs = Math.max(12, Math.min(30, Math.floor(260 / Math.max(mx, 1))));
-    const QH = 110, tw = Math.max(58, ...(o.labs || []).map(l => String(l).length * 12 + 4)), W = 30 + n * (tw + 24), top = 20, base = top + (o.q ? QH : Math.max(mx * cs, o.ghost != null ? QH : 0)) + 8, H = base + 52 + (u > 1 ? 30 : 0);
-    let s = '';
-    for (let i = 0; i < n; i++) { const x = 24 + i * (tw + 24);
-      if (o.q || o.ghost === i) { const hh = QH;
-        s += `<rect x="${x + 6}" y="${base - hh}" width="${tw - 12}" height="${hh}" rx="4" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>` + txt(x + tw / 2, base - hh / 2, '?', { size: 30, w: 800, fill: GOLD });
-        if (o.ghost === i) s += txt(x + tw / 2, base + 26, '?', { size: 24, fill: GOLD });
-        continue; }
-      const k = nums[i] / u, col = BC_TOW[i % BC_TOW.length];
-      for (let q = 0; q < k; q++) s += `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`;
-      s += txt(x + tw / 2, base + 26, o.labs ? o.labs[i] : fmt(nums[i]), { size: 24 });
-      if (o.plus && i < n - 1) s += txt(x + tw + 12, base + 26, '+', { size: 24, fill: GOLD }); }
-    s += `<line x1="14" x2="${W - 6}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
-    if (u > 1) s += txt(W / 2, base + 64, `1 cube = ${fmt(u)}${o.unit ? (o.unit === 'QR' ? '' : ' ' + o.unit) : ''}`, { size: 20, w: 600, fill: '#5F6B7A' });
-    return svg(Math.max(W, 200), H, s);
+    o = o || {}; const u = o.u || 1, n = nums.length, mx = Math.max(...(o.all || nums).map(v => v / u), 1), cs = Math.max(13, Math.min(30, Math.floor(270 / mx)));
+    const tw = Math.max(58, ...(o.labs || []).concat(o.labs2 || []).map(l => String(l).length * 12 + 4), ...nums.map(v => fmt(v).length * 14)), g = 26, W = Math.max(210, 24 + n * (tw + g)), top = 44, area = Math.max(mx * cs, 96), base = top + area, H = base + 48 + (u > 1 ? 28 : 0), mn = Math.min(...nums) / u;
+    const X = i => 20 + i * (tw + g); let s = defs, late = '';
+    for (let i = 0; i < n; i++) { const x = X(i), ask = o.q === true || (o.q || []).includes(i);
+      if (ask) { s += `<rect x="${x + 6}" y="${top}" width="${tw - 12}" height="${area}" rx="4" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>` + txt(x + tw / 2, top + area / 2, '?', { size: 30, w: 800, fill: GOLD }) + txt(x + tw / 2, base + 26, o.labsQ ? o.labsQ[i] : '?', { size: 22, fill: GOLD }); continue; }
+      const col = o.cols ? o.cols[i] : BC_TOW[i % BC_TOW.length];
+      for (let q = 0; q < nums[i] / u; q++) { const ex = o.extra && q >= mn; s += `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>` + (ex ? `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="#fff" fill-opacity=".55" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>` : ''); }
+      s += txt(x + tw / 2, base + 26, o.labs ? o.labs[i] : fmt(nums[i]), { size: 22 });
+      if (o.plus && i < n - 1) s += txt(x + tw + g / 2, base + 26, '+', { size: 24, fill: GOLD }); }
+    (o.move || []).forEach(([a, b]) => { const xa = X(a) + tw / 2, xb = X(b) + tw / 2, ya = base - nums[a] / u * cs - 6, yb = base - nums[b] / u * cs - 10, my = Math.min(ya, yb) - 34; late += `<path d="M${xa} ${ya}C${xa} ${my} ${xb} ${my} ${xb} ${yb}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>`; });
+    s += `<line x1="10" x2="${W - 6}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>` + late;
+    if (u > 1) s += txt(W / 2, base + 60, `1 cube = ${o.unit === 'QR' ? `QR ${fmt(u)}` : `${fmt(u)}${o.unit ? ' ' + o.unit : ''}`}`, { size: 20, w: 600, fill: '#5F6B7A' });
+    return svg(W, H, s);
   }
-  // the cube a tower uses: 1, or a step so that every number is a whole number of cubes (at most mx cubes)
-  const bcU = (vs, mx, d) => { mx = mx || 15; const top = Math.max(...vs);
+  // cubes joined in rows: rows [{lab, parts [{n, col}]}] (n cubes, 10 in a line when o.wrap); o.extra: the cubes past the shorter row outlined
+  function bcRows(rows, o) {
+    o = o || {}; const LW = rows.some(r => r.lab) ? Math.max(70, ...rows.map(r => (r.lab || '').length * 12 + 20)) : 14, tot = rows.map(r => r.parts.reduce((a, p) => a + p.n, 0)), per = o.wrap ? 10 : Math.max(...tot), z = Math.min(36, Math.floor(560 / per)), mn = Math.min(...tot); let s = '', y = 10;
+    rows.forEach((r, i) => { const it = r.parts.flatMap(p => Array(p.n).fill(p.col)); if (r.lab) s += txt(LW - 10, y + z / 2 + 1, r.lab, { size: 20, anchor: 'end' });
+      it.forEach((c, q) => { const x = LW + (q % per) * z, yy = y + Math.floor(q / per) * (z + 6); s += `<rect x="${x}" y="${yy}" width="${z}" height="${z}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>` + (o.extra && q >= mn ? `<rect x="${x}" y="${yy}" width="${z}" height="${z}" fill="#fff" fill-opacity=".55" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>` : ''); });
+      y += Math.max(1, Math.ceil(it.length / per)) * (z + 6) + 14; });
+    if (o.u > 1) { s += txt(LW, y + 8, `1 cube = ${fmt(o.u)}`, { size: 18, w: 600, fill: '#5F6B7A', anchor: 'start' }); y += 24; }
+    return svg(Math.max(180, LW + per * z + 14), y, s);
+  }
+  // the cube for a chart: the scale's step, or half of it (or a fourth of it) when a bar stops between 2 lines
+  const bcUc = (vs, d) => [d, d / 2, d / 4].find(u => u === Math.round(u) && u > 0 && vs.every(v => v % u === 0)) || 0;
+  // the cube for the mean: 1, or a step so that every number is a whole number of cubes (at most mx cubes)
+  const bcU = (vs, mx) => { mx = mx || 15; const top = Math.max(...vs);
     if (top <= mx) return 1;
-    return (d ? [d, d / 2] : []).concat([10, 5, 50, 25, 100, 250, 500, 1000, 2]).find(u => u === Math.round(u) && vs.every(v => v % u === 0) && top / u <= mx) || (top <= 20 ? 1 : 0); };
+    return [10, 5, 50, 25, 100, 250, 500, 1000, 2].find(u => vs.every(v => v % u === 0) && top / u <= mx) || (top <= 20 ? 1 : 0); };
   T.push({ id: 'bar-chart', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -22185,50 +22344,56 @@
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/^(?:The mean|Statistics|Data|Charts?|Bar charts?)(?=[A-Z])/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|which|choose|Choose|Yes|No|wrong|mistake|correct|right\?|best|key|missing|Complete|Order|order|estimate|Estimate|picture graph|pictogram|tally|line graph|pie)\b|\bsays?\b|\b1\.|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see, qk) => quick ? { type: 'bar-chart', kind, make: [], see: [qk || see[0]] } : { type: 'bar-chart', kind, make, see };
+    const ret = (kind, make, see, qk) => quick ? { type: 'bar-chart', kind, make: [], see: gdFill([].concat(qk || see[0])) } : { type: 'bar-chart', kind, make: gdFill(make), see: gdFill(see) };
+    const DONE = { text: 'So write the number.' }, read2 = L => [{ text: 'Read the story two times.' }, { text: `Circle ${cmdList(L)}.` }];
     const blanks = /=/.test(w);
     /* ---- the mean */
     const LIST = String.raw`(QR )?(\d+)((?: [a-zA-Z]+)?)`;
     const listOf = s => { const parts = s.split(/, | and /); if (parts.length < 2 || parts.length > 6) return null; let unit = null; const vs = [];
       for (const p of parts) { const m = new RegExp(`^${LIST}$`).exec(p); if (!m) return null; const u = m[1] ? 'QR' : m[3].trim() || '';
         if (unit === null) unit = u; else if (u !== unit) return null; vs.push(+m[2]); } return { vs, unit }; };
-    const meanSteps = (vs, unit, kind) => {
-      const n = vs.length, sum = vs.reduce((a, b) => a + b, 0); if (sum % n) return null;
-      const u = bcU(vs.concat([sum / n]), 15); if (!u) return null;
-      const un = unit ? (unit === 'QR' ? '' : ` ${unit}`) : '', lab = v => unit === 'QR' ? `QR ${fmt(v)}` : `${fmt(v)}${un}`;
-      const make = [{ text: u === 1 ? `Build a cube tower for each number: ${cmdList(vs.map(String))} cubes.` : `Build a cube tower for each number. Each cube is ${lab(u)}: ${cmdList(vs.map(v => String(v / u)))} cubes.`, pic: () => bcTowers(vs, { u, unit, labs: vs.map(lab) }) },
-        { text: `Move cubes from the tall towers to the short towers. Stop when all ${n} towers are the same height.` }];
-      const see = [{ text: `Add all the numbers to find the total: ${vs.map(v => fmt(v)).join(' + ')}.`, pic: () => bcTowers(vs, { u, unit, labs: vs.map(lab), plus: true }) },
-        { text: `There are ${n} numbers. Share the total equally into ${n} towers: the total ÷ ${n}.`, pic: () => bcTowers(vs, { u, q: n }) },
-        { text: `So write the mean${unit ? ` in ${unit === 'QR' ? 'QR' : unit}` : ''}.` }];
-      return ret(kind, make, see, { text: `Add ${vs.map(v => fmt(v)).join(' + ')}. Then share the total equally into ${n} parts: divide by ${n}.` });
+    const meanSteps = (vs, unit, kind, things) => {
+      const n = vs.length, sum = vs.reduce((a, b) => a + b, 0), mu = sum / n; if (sum % n) return null;
+      const u = bcU(vs.concat([mu]), 15); if (!u) return null;
+      const un = unit ? (unit === 'QR' ? '' : ` ${unit}`) : '', lab = v => unit === 'QR' ? `QR ${fmt(v)}` : `${fmt(v)}${un}`, tw = Object.assign({ u, unit, labs: vs.map(lab) });
+      // the tall towers give cubes to the short ones
+      const up = vs.map((v, i) => ({ i, d: v - mu })).filter(x => x.d > 0).sort((a, b) => b.d - a.d), dn = vs.map((v, i) => ({ i, d: mu - v })).filter(x => x.d > 0).sort((a, b) => b.d - a.d), move = [];
+      { let a = 0, b = 0; while (a < up.length && b < dn.length) { move.push([up[a].i, dn[b].i]); const t = Math.min(up[a].d, dn[b].d); up[a].d -= t; dn[b].d -= t; if (!up[a].d) a++; if (!dn[b].d) b++; } }
+      const T0 = () => bcTowers(vs, tw), sumT = vs.map(v => fmt(v)).join(' + '), W = things || 'numbers';
+      const make = [{ text: u === 1 ? `Build a cube tower for each number: ${cmdList(vs.map(String))} cubes.` : `Build a cube tower for each number. Each cube is ${lab(u)}: ${cmdList(vs.map(v => String(v / u)))} cubes.`, pic: T0 },
+        { text: 'Move cubes from the tall towers to the short towers.', pic: () => bcTowers(vs, Object.assign({ move }, tw)) },
+        { text: `Stop when all ${n} towers are the same height. Count the cubes in 1 tower.`, pic: () => bcTowers(vs, Object.assign({}, tw, { q: true, labsQ: vs.map(() => 'same') })) }];
+      const see = (things ? read2(vs.map(lab)).map(x => Object.assign(x, { pic: T0 })) : []).concat([{ text: `Add all the numbers to find the total: ${sumT}.`, pic: () => bcTowers(vs, Object.assign({ plus: true }, tw)) },
+        { text: `There are ${n} ${W}. Share the total equally into ${n} towers. Divide the total by ${n}.`, pic: () => bcTowers(vs, Object.assign({}, tw, { q: true, labs: null })) },
+        { text: `So write the mean${unit ? ` in ${unit}` : ''}.` }]);
+      return ret(kind, make, see, [{ text: `Add ${sumT}.`, pic: see[things ? 2 : 0].pic }, { text: `There are ${n} numbers. Divide the total by ${n}.`, pic: see[things ? 3 : 1].pic }]);
     };
     let m = /^(?:Level the towers\. )?(?:Find the mean of|The mean of) ([\d, and]+?)(?:\.| =)(?: (?:Total =|Mean =|÷ \d =|The mean is\.?)\s*)*$/.exec(w);
     if (m) { const L = listOf(m[1]); if (!L || L.unit) return null;
       const tm = /÷ (\d) =/.exec(w); if (tm && +tm[1] !== L.vs.length) return null;
       return meanSteps(L.vs, '', 'mean'); }
     m = /^(\d+) ([a-z]+) (?:hold|weigh|have|cost) (.+?)(?: of [a-z]+)?\. Find the mean\.$/.exec(w);
-    if (m) { const L = listOf(m[3]); if (!L || !L.unit || L.vs.length !== +m[1]) return null; return meanSteps(L.vs, L.unit, 'mean-story'); }
+    if (m) { const L = listOf(m[3]); if (!L || !L.unit || L.vs.length !== +m[1]) return null; return meanSteps(L.vs, L.unit, 'mean-story', m[2]); }
     m = /^([A-Z][a-z]+) (?:saves|scores|reads|runs|sells) (.+?) in (\d+) (days|weeks|games|months)\. Find the mean(?: each (day|week|game|month))?\.$/.exec(w);
-    if (m) { const L = listOf(m[2]); if (!L || !L.unit || L.vs.length !== +m[3] || (m[5] && m[5] + 's' !== m[4])) return null; return meanSteps(L.vs, L.unit, 'mean-story'); }
+    if (m) { const L = listOf(m[2]); if (!L || !L.unit || L.vs.length !== +m[3] || (m[5] && m[5] + 's' !== m[4])) return null; return meanSteps(L.vs, L.unit, 'mean-story', m[4]); }
     m = /^The mean of (\d+) numbers is (\d+)\. What is (?:the total of the (\d+) numbers|their total)\?(?: Total =)?$/.exec(w);
     if (m) { const n = +m[1], mu = +m[2]; if ((m[3] && +m[3] !== n) || n < 2 || n > 8) return null; const u = bcU([mu], 12); if (!u) return null;
-      return ret('mean-total', [{ text: `Build ${n} cube towers, all the same height: ${u === 1 ? `${mu} cubes` : `${mu} in cubes of ${u}`} in each.`, pic: () => bcTowers(Array(n).fill(mu), { u }) }, { text: 'Put all the cubes together and count them.' }],
-        [{ text: `The mean is ${mu}. Make the ${n} numbers level: each one is ${mu}.`, pic: () => bcTowers(Array(n).fill(mu), { u }) }, { text: `The total is the same as ${n} towers of ${mu}: ${n} lots of ${mu}.` }, { text: `So multiply ${n} × ${mu} and write the total.` }],
-        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} lots of ${mu}.` }); }
+      const T1 = () => bcTowers(Array(n).fill(mu), { u }), i10 = Array(n).fill(0).map((_, i) => ({ n: mu / u, col: BC_TOW[i % 6] }));
+      return ret('mean-total', [{ text: `Build ${n} cube towers, all the same height: ${u === 1 ? `${mu} cubes` : `${mu} in cubes of ${u}`} in each.`, pic: T1 }, { text: 'Put all the cubes together and count them.', pic: () => bcRows([{ parts: i10 }], { wrap: true, u }) }],
+        [{ text: `The mean is ${mu}. Make the ${n} numbers level: each one is ${mu}.`, pic: T1 }, { text: `The total is the same as ${n} towers of ${mu}. Multiply: ${n} × ${mu}.` }, DONE],
+        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} groups of ${mu}.`, pic: T1 }); }
     m = /^The mean of (\d+) numbers is (\d+)\. (?:Two|2) of the numbers are (\d+) and (\d+)\. Find the third number\.$/.exec(w);
     let mm = null;
     if (m) mm = { n: +m[1], mu: +m[2], known: [+m[3], +m[4]], what: 'the third number' };
     m = /^A team scored a mean of (\d+) goals in (\d+) games\. The first (\d+) games: (.+?) goals\. How many goals in game (\d+)\?$/.exec(w);
-    if (m) { const L = listOf(m[4]); if (!L || L.unit || L.vs.length !== +m[3] || +m[3] !== +m[2] - 1 || +m[5] !== +m[2]) return null; mm = { n: +m[2], mu: +m[1], known: L.vs, what: `the goals in game ${m[5]}` }; }
+    if (m) { const L = listOf(m[4]); if (!L || L.unit || L.vs.length !== +m[3] || +m[3] !== +m[2] - 1 || +m[5] !== +m[2]) return null; mm = { n: +m[2], mu: +m[1], known: L.vs, what: `the number of goals in game ${m[5]}`, game: true }; }
     if (mm) { const { n, mu, known } = mm; if (known.length !== n - 1) return null; const rest = n * mu - known.reduce((a, b) => a + b, 0); if (rest < 0) return null;
       const u = bcU(known.concat([mu, rest || mu]), 15); if (!u) return null;
-      return ret('mean-missing', [{ text: `Build ${n} cube towers of ${mu}: the mean makes them level.`, pic: () => bcTowers(Array(n).fill(mu), { u }) },
-        { text: `Take all the cubes. Make towers of ${cmdList(known.map(String))}. The cubes left over make the last tower.` }],
-        [{ text: `The mean is ${mu} for ${n} numbers: the total is ${n} × ${mu}.`, pic: () => bcTowers(Array(n).fill(mu), { u }) },
-          { text: `The numbers you know: ${cmdList(known.map(String))}. Add them: ${known.join(' + ')}.`, pic: () => bcTowers(known.concat([0]), { u, ghost: n - 1 }) },
-          { text: `So take that away from the total and write ${mm.what}.` }],
-        { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.` }); }
+      const all = known.concat([mu]), T1 = () => bcTowers(Array(n).fill(mu), { u, all }), K1 = () => bcTowers(known.concat([mu]), { u, all, q: [n - 1] }), game = !!mm.game;
+      const see = [{ text: `The mean is ${mu} for ${n} ${game ? 'games' : 'numbers'}. All ${n} ${game ? 'games' : 'numbers'} make a total of ${n} × ${mu}.`, pic: T1 },
+        { text: `Add the numbers you know: ${known.join(' + ')}.`, pic: K1 }, { text: `Take that sum away from the total. What is left is ${mm.what}.` }, { text: `So write ${mm.what}.` }];
+      return ret('mean-missing', [{ text: `Build ${n} cube towers of ${mu}: the mean makes them level.`, pic: T1 }, { text: `Take all the cubes. Make towers of ${cmdList(known.map(String))}.`, pic: K1 }, { text: 'Use the cubes left over to make the last tower. Count its cubes.' }],
+        game ? read2([String(mu), `${n} games`, ...known.map(String)]).map(x => Object.assign(x, { pic: T1 })).concat(see) : see, { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.`, pic: T1 }); }
     if (/\bmean\b|\baverage\b/.test(w)) return null;
     /* ---- the card's bar chart */
     const C = bcRead(ctx.el); if (!C) return null;
@@ -22264,24 +22429,28 @@
         for (const q of (dm[3] || '').match(/[A-Za-z]+(?=: the bar)/g) || []) if (!pick.some(l => l.toLowerCase() === q.toLowerCase())) return null;
       } else return null;
       if (!want.length || want.some(x => x.ci < 0 || !(x.v > 0) || x.v > C.top || x.v % (C.d / 2) || bcBar(C, x.ci, si))) return null;
+      if (want.some(x => (x.v / C.d) % 1) || C.cats.some(c => c.bars.some(b => b.half))) C.grid = 2;
       if (new Set(want.map(x => x.ci)).size !== want.length) return null;
       if (C.cats.some((c, i) => !c.bars.some(b => b.si === si) && !want.some(x => x.ci === i)) && !series) return null;   // every other name has its bar
-      const half = x => (x.v / C.d) % 1 !== 0, u = bcU(want.map(x => x.v), 12, C.d); if (!u) return null;
-      const L = x => C.cats[x.ci].lab, sn = series ? `${series[si].name} ` : '';
-      const ghost = want.map(x => ({ ci: x.ci, si, v: x.v }));
-      const x0v = x => `${x.v / u} cube${x.v / u === 1 ? '' : 's'}`, each = u === 1 ? '' : ` Each cube is ${fmt(u)}.`;
-      const mk = [{ text: want.length === 1 ? `Lay out a paper strip with the names. Build a tower of ${x0v(want[0])} on ${L(want[0])}.${each}` : `Lay out a paper strip with the names. Build a cube tower for each ${sn}bar: ${cmdList(want.map(x => `${x0v(x)} on ${L(x)}`))}.${each}`, pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L) }) },
-        { text: `Stand ${want.length === 1 ? 'the tower' : 'each tower'} next to the scale. The top of the tower shows where the bar stops.` }];
-      const blankS = / bar stops at/.test(w);
-      if (want.length === 1) { const x = want[0], lab = L(x);
-        const s1 = { text: `Find ${lab} along the ${C.dir === 'v' ? 'bottom' : 'side'}. ${dS}`, pic: () => bcChart(C, { slot: [x.ci], sRing: half(x) ? [] : [x.v] }) };
-        const s2 = half(x) ? { text: `${x.v} is not a number on the scale. Count in ${fmt(C.d)}s to find the 2 numbers it is between.` } : { text: `Find ${fmt(x.v)} on the scale. Go ${C.dir === 'v' ? 'across' : 'up'} from ${fmt(x.v)} to the place for the ${lab} bar.` };
-        const so = half(x) ? { text: `So draw the ${lab} bar from 0 up to halfway between those 2 numbers.` } : { text: `So draw the ${lab} bar from 0 up to ${fmt(x.v)}${blankS ? ' and write where it stops' : ''}.` };
-        return ret('draw', mk, [s1, s2, so], { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: s1.pic }); }
-      const anyHalf = want.some(half);
-      const s1 = { text: `${want.some(x => x.tab) ? 'Read the table' : 'Read the numbers'}: ${cmdList(want.map(x => `${L(x)} ${fmt(x.v)}`))}. ${dS}`, pic: () => bcChart(C, { slot: want.map(x => x.ci) }) };
-      const s2 = { text: `For each ${sn}bar, find its number on the scale.${anyHalf ? ` A number that is not on the scale is halfway between 2 numbers that are.` : ''}` };
-      return ret('draw', mk, [s1, s2, { text: `So draw each ${sn}bar from 0 up to its number${blankS ? ' and write where the bars stop' : ''}.` }], s1);
+      const half = x => (x.v / C.d) % 1 !== 0, u = bcUc(want.map(x => x.v), C.d); if (!u) return null;
+      const L = x => C.cats[x.ci].lab, sn = series ? `${series[si].name} ` : '', V = C.dir === 'v', lo = x => Math.floor(x.v / C.d) * C.d;
+      const x0v = x => `${x.v / u} cube${x.v / u === 1 ? '' : 's'}`, each = u === 1 ? '' : ` Each cube is ${fmt(u)}.`, col = x => series ? series[si].col : bcCol(L(x), x.ci), one = want.length === 1;
+      const ts = want.some(x => x.tab) ? want.map(x => C.table.rows.findIndex(r => r.lab.toLowerCase() === L(x).toLowerCase())) : [], S0 = want.map(x => x.ci), key = series ? { keyRing: [si] } : {};
+      const mk = [{ text: one ? `Build a tower of ${x0v(want[0])} for ${L(want[0])}.${each}` : `Build a cube tower for each ${sn}bar: ${cmdList(want.map(x => `${x0v(x)} for ${L(x)}`))}.${each}`, pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) },
+        { text: `Stand ${one ? 'the tower' : `the ${L(want[0])} tower`} next to the scale. The top of the tower shows where the bar stops.`, pic: () => bcChart(C, Object.assign({ stand: { v: want[0].v, col: col(want[0]) }, u, slot: [want[0].ci] }, key)) }];
+      if (!one) mk.push({ text: 'Do the same with each tower.', pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) });
+      const k0 = series ? [{ text: `Look at the key. ${sn.trim()} is ${pcColName(series[si].col)}.`, pic: () => bcChart(C, key) }] : [], blankS = / bar stops at/.test(w);
+      if (one) { const x = want[0], lab = L(x), H = half(x);
+        const s1 = { text: `Find ${lab} along the ${V ? 'bottom' : 'side'}. ${dS}`, pic: () => bcChart(C, { slot: S0 }) };
+        const see = [s1, H ? { text: `${fmt(x.v)} is not a number on the scale. It is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}.`, pic: () => bcChart(C, { slot: S0, sRing: [lo(x), lo(x) + C.d], sTick: [x.v] }) } : { text: `Find ${fmt(x.v)} on the scale.`, pic: () => bcChart(C, { slot: S0, sRing: [x.v] }) },
+          { text: `Go ${V ? 'across' : 'up'} to the place for the ${lab} bar. The ${V ? 'top' : 'end'} of the bar goes here.`, pic: () => bcChart(C, { slot: S0, sRing: H ? [lo(x), lo(x) + C.d] : [x.v], sTick: H ? [x.v] : [], go: [{ ci: x.ci, v: x.v }] }) },
+          { text: `So draw the ${lab} bar${blankS ? ' and write where it stops' : ''}.` }];
+        return ret('draw', mk, see, { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: see[1].pic }); }
+      const anyHalf = want.some(half), sR = [...new Set(want.filter(x => !half(x)).map(x => x.v))], sT = want.filter(half).map(x => x.v);
+      const s1 = { text: `${ts.length ? 'Read the table' : 'Read the numbers'}: ${cmdList(want.map(x => `${L(x)} ${fmt(x.v)}`))}. ${dS}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts }, key)) };
+      const go = () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT, go: want.map(x => ({ ci: x.ci, si, v: x.v })) }, key));
+      return ret('draw', mk, k0.concat([s1, { text: `Find each number on the scale.${anyHalf ? ` ${cmdList(want.filter(half).map(x => `${fmt(x.v)} is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}`))}.` : ''}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT }, key)) },
+        { text: `Go ${V ? 'across' : 'up'} from each number to the place for its bar. The ${V ? 'top' : 'end'} of the bar goes there.`, pic: go }, { text: `So draw each ${sn}bar${blankS ? ' and write where the bars stop' : ''}.` }]), s1);
     }
     /* ---- reading bars: one question sentence, unit words after it */
     const qi = S2.findIndex(s => /^(Find|How many|Read)\b/.test(s)); if (qi !== 0) return null;
@@ -22293,8 +22462,9 @@
     if (!C.cats) {
       if (!useTable || !/^How many [a-z]+ in all\?$/.test(q)) return null;
       const rs = C.table.rows, u = bcU(rs.map(r => r.v), 12); if (!u) return null;
-      return ret('total', [{ text: `Build a cube tower for each row of the table: ${cmdList(rs.map(r => `${r.lab} ${u === 1 ? r.v : r.v / u}`))}${u > 1 ? ` (each cube is ${u})` : ''}.`, pic: () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab) }) }, { text: 'Put all the towers together. Count all the cubes.' }],
-        [{ text: `Read the table: ${cmdList(rs.map(r => `${r.lab} ${r.v}`))}.`, pic: () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab), plus: true }) }, { text: `So add ${rs.map(r => r.v).join(' + ')} and write the total.` }]);
+      const T1 = p => () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab), plus: p });
+      return ret('total', [{ text: `Build a cube tower for each row of the table: ${cmdList(rs.map(r => `${r.lab} ${u === 1 ? r.v : r.v / u}`))}${u > 1 ? ` (each cube is ${u})` : ''}.`, pic: T1(false) }, { text: 'Put all the cubes together. Count them all.', pic: () => bcRows([{ parts: rs.map((r, i) => ({ n: r.v / u, col: BC_TOW[i % 6] })) }], { wrap: true, u }) }],
+        [{ text: `Read the table: ${cmdList(rs.map(r => `${r.lab} ${r.v}`))}.`, pic: T1(false) }, { text: `Add: ${rs.map(r => r.v).join(' + ')}.`, pic: T1(true) }, DONE]);
     }
     const hits = C.cats.map((c, i) => ({ i, p: at(q, c.lab) })).filter(h => h.p >= 0).sort((a, b) => a.p - b.p);
     const sHits = (C.series || []).map((s, i) => ({ i, p: at(q, s.name) })).filter(h => h.p >= 0).sort((a, b) => a.p - b.p);
@@ -22307,10 +22477,19 @@
     const bName = k => { const [ci, si] = k.split(':').map(Number); return C.series ? `${sName(si)} bar for ${lab(ci)}` : `${lab(ci)} bar`; };
     const bVal = k => { const [ci, si] = k.split(':').map(Number), b = bcBar(C, ci, si); return b ? b.v : 0; };
     const Cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-    const towers = ks => { const vs = ks.map(bVal).filter(v => v > 0); return vs.length ? bcU(vs, 12, C.d) : 1; };
-    const mkTow = (ks, last) => { const u = towers(ks); if (!u) return null;
-      return [{ text: `Build a cube tower as tall as ${ks.length === 1 ? 'the ' + bName(ks[0]) : ks.length === 2 ? `the ${bName(ks[0])} and one as tall as the ${bName(ks[1])}` : `each ${thing}`}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: ks, u, ring: ks }) },
-        { text: last(u) }]; };
+    const towers = ks => { const vs = ks.map(bVal).filter(v => v > 0); return vs.length ? bcUc(vs, C.d) : 1; };
+    const barOf = k => bcBar(C, ...k.split(':').map(Number)), V0 = C.dir === 'v', kLab = k => C.series ? `${sName(+k.split(':')[1])}` : lab(+k.split(':')[0]);
+    if (C.cats.some(c => c.bars.some(b => b.qtr))) C.grid = 4; else if (C.cats.some(c => c.bars.some(b => b.half))) C.grid = 2;
+    const like = k => `the ${bName(k)}`, MK = V0 ? ['Build a cube tower as tall as', 'one as tall as', 'towers', 'taller tower'] : ['Make a row of cubes as long as', 'one as long as', 'rows', 'longer row'];
+    // Make it: a tower for each bar, then o.last (its picture: the towers together)
+    const mkTow = (ks, last, pic) => { const u = towers(ks); if (!u) return null;
+      return [{ text: `${MK[0]} ${ks.length === 1 ? like(ks[0]) : ks.length === 2 ? `${like(ks[0])} and ${MK[1]} ${like(ks[1])}` : `each ${thing}`}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: ks, u, ring: ks.length > 4 ? [] : ks }) },
+        { text: last(u), pic: () => pic(u) }]; };
+    const col = k => (barOf(k) || {}).col || BC_TOW[0], cnt = (k, u) => bVal(k) / u, by10 = u => u > 1 ? ` in ${fmt(u)}s` : '';
+    // a dual chart: the key first
+    const keyStep = sis => C.series ? [{ text: `Look at the key. ${sis.map(si => { const nm = pcColName(C.series[si].col); return `${Cap(nm)} is ${sName(si)}`; }).join('. ')}.`, pic: () => bcChart(C, { keyRing: sis }) }] : [];
+    const kOf = ks => C.series ? { keyRing: [...new Set(ks.map(k => +k.split(':')[1]))] } : {};
+    const sideNote = ks => { const z = ks.find(k => (barOf(k) || {}).qtr); if (!z) return ''; return ` From ${fmt(Math.floor(bVal(z) / C.d) * C.d)} to ${fmt(Math.floor(bVal(z) / C.d) * C.d + C.d)} there are 4 small steps of ${fmt(C.d / 4)}.`; };
     const readTxt = ks => ks.map(k => `${bName(k).replace(/ bar$/, '').replace(/ bar for /, ' for ')} is ${fmt(bVal(k))}`);
     const findTxt = ks => { const cis = [...new Set(ks.map(k => +k.split(':')[0]))], sis = [...new Set(ks.map(k => +k.split(':')[1]))];
       if (!C.series) return `the ${cmdList(cis.map(lab))} bar${cis.length > 1 ? 's' : ''}`;
@@ -22334,20 +22513,22 @@
       if (isDiff ? va === vb : fewer ? va >= vb : va <= vb) return null;
       const word = isDiff ? 'the difference' : fewer ? 'how many fewer' : 'how many more', ks = A.concat(B);
       const multi = ks.length > 2;
-      const make = mkTow(ks, u => multi ? `Put the towers of each side together. Stand the 2 sides next to each other and count the extra cubes${u > 1 ? ` in ${fmt(u)}s` : ''}.` : `Stand the 2 towers next to each other. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.`); if (!make) return null;
+      const side = K => cmdList([...new Set(K.map(k => multi ? lab(+k.split(':')[0]) : kLab(k)))]);
+      const together = u => multi || !V0 ? bcRows([A, B].map(K => ({ lab: side(K), parts: K.map(k => ({ n: cnt(k, u), col: col(k) })) })), { extra: true, u }) : bcTowers(ks.map(bVal), { u, labs: ks.map(kLab), cols: ks.map(col), extra: true });
+      const make = mkTow(ks, u => multi ? `Put the towers of each side together. Put the 2 sides next to each other. Count the extra cubes${by10(u)}.` : `${V0 ? 'Stand' : 'Put'} the 2 ${MK[2]} next to each other. Count the extra cubes on the ${MK[3]}${by10(u)}.`, together); if (!make) return null;
       if (multi && !findTxt(ks)) return null;
-      const s1 = { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${dS}`, pic: () => bcChart(C, { ring: ks }) };
+      const kr = kOf(ks), s1 = { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${dS}`, pic: () => bcChart(C, Object.assign({ ring: ks }, kr)) };
       const val = {}; ks.forEach(k => { val[k] = fmt(bVal(k)); });
-      const hf = ks.some(k => bcBar(C, ...k.split(':').map(Number)).half);
       const vcol = {}; (va > vb ? A : B).forEach(k => { vcol[k] = RED; }); (va > vb ? B : A).forEach(k => { vcol[k] = BLUE; });
+      const rd = () => bcChart(C, Object.assign({ ring: ks, read: ks }, kr)), rv = () => bcChart(C, Object.assign({ ring: ks, read: ks, val, vcol }, kr)), key = keyStep([...new Set(ks.map(k => +k.split(':')[1]))]);
       let see;
-      if (blanks) see = [s1, { text: `${look(2)}.`, pic: () => bcChart(C, { ring: ks, read: ks, half: hf }) }, { text: `So write the 2 numbers, the bigger one first. Subtract and write ${word}.` }];
+      if (blanks) see = [s1, { text: `${look(2)}. Read the 2 numbers.${sideNote(ks)}`, pic: rd }, { text: 'Write the 2 numbers, the bigger one first.' }, { text: 'Subtract.' }, DONE];
       else if (!multi) { const [big, sm] = va > vb ? [va, vb] : [vb, va];
-        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: () => bcChart(C, { ring: ks, read: ks, val, vcol, half: hf }) }, { text: `So subtract ${fmt(big)} − ${fmt(sm)} and write ${word}.` }]; }
+        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.${sideNote(ks)}`, pic: rv }, { text: `Subtract: ${fmt(big)} − ${fmt(sm)}.` }, DONE]; }
       else { const sideName = K => cmdList([...new Set(K.map(k => lab(+k.split(':')[0])))]), sideTxt = K => K.length > 1 ? K.map(k => fmt(bVal(k))).join(' + ') : fmt(bVal(K[0]));
-        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: () => bcChart(C, { ring: ks, read: ks, val, vcol, half: hf }) },
-          { text: `Add the bars on each side. ${Cap(sideName(A))}: ${sideTxt(A)}. ${Cap(sideName(B))}: ${sideTxt(B)}.` }, { text: `So subtract the smaller total from the bigger one and write ${word}.` }]; }
-      return ret(multi ? 'more-total' : 'more', make, see, { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: () => bcChart(C, { ring: ks, read: ks, half: hf }) });
+        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: rv },
+          { text: `Add the bars on each side. ${Cap(sideName(A))}: ${sideTxt(A)}. ${Cap(sideName(B))}: ${sideTxt(B)}.` }, { text: 'Subtract the smaller total from the bigger total.' }, DONE]; }
+      return ret(multi ? 'more-total' : 'more', make, key.concat(see), { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: rd });
     }
     if (allW || (hits.length >= 2 && /\band\b/.test(ql))) {
       let ks;
@@ -22356,14 +22537,14 @@
       if (hits.length && hits.some(h => C.series ? false : !bcBar(C, h.i, 0))) return null;
       const all = !hits.length, vs = ks.map(bVal);
       if (!C.series && all && C.cats.length > 6) return null;
-      const make = mkTow(ks.filter(k => bVal(k)), u => `Put all the towers together. Count all the cubes${u > 1 ? ` in ${fmt(u)}s` : ''}.`); if (!make) return null;
+      const kz = ks.filter(k => bVal(k)), make = mkTow(kz, u => `Put all the cubes together. Count them all${by10(u)}.`, u => bcRows([{ parts: kz.map(k => ({ n: cnt(k, u), col: col(k) })) }], { wrap: true, u })); if (!make) return null;
       if (!all && !findTxt(ks)) return null;
-      const hf = ks.some(k => { const b = bcBar(C, ...k.split(':').map(Number)); return b && b.half; }), rg = all ? [] : ks;
-      const s1 = { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${dS}${zeroNote(ks)}`, pic: () => bcChart(C, { ring: rg }) };
-      const val = {}; ks.forEach(k => { if (bVal(k)) val[k] = fmt(bVal(k)); });
+      const rg = all ? [] : ks, kr = kOf(ks);
+      const s1 = { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${dS}${zeroNote(ks)}`, pic: () => bcChart(C, Object.assign({ ring: rg }, kr)) };
+      const val = {}; kz.forEach(k => { val[k] = fmt(bVal(k)); });
       if (blanks) return null;
-      return ret('total', make, [s1, { text: `${look(2)}: ${cmdList(readTxt(ks.filter(k => bVal(k))))}.`, pic: () => bcChart(C, { ring: rg, read: ks.filter(k => bVal(k)), val, half: hf }) },
-        { text: `So add ${vs.map(fmt).join(' + ')} and write the total.` }], { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, { ring: rg, read: ks.filter(k => bVal(k)), half: hf }) });
+      return ret('total', make, keyStep([...new Set(ks.map(k => +k.split(':')[1]))]).concat([s1, { text: `${look(2)}: ${cmdList(readTxt(kz))}.${sideNote(kz)}`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz, val }, kr)) },
+        { text: `Add: ${vs.map(fmt).join(' + ')}.` }, DONE]), { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz }, kr)) });
     }
     // one bar
     let k = null;
@@ -22381,13 +22562,14 @@
     else if (dm2) so = `So write how many ${dm2[1]}.`;
     else if ((so = /^How many (chose|like) ([A-Za-z]+)\?$/.exec(q))) so = `So write how many ${so[1]} ${so[2]}.`;
     else return null;
-    const u = bcU([b.v], 12, C.d); if (!u) return null;
-    const BN = /^Read the bar/.test(q) ? 'bar' : bName(k);
-    const s1 = { text: `Find the ${BN}. ${dS}`, pic: () => bcChart(C, { ring: [k] }) };
+    if (b.qtr) return null;
+    const u = bcUc([b.v], C.d); if (!u) return null;
+    const BN = /^Read the bar/.test(q) ? 'bar' : bName(k), kr = kOf([k]);
+    const s1 = { text: `Find the ${BN}. ${dS}`, pic: () => bcChart(C, Object.assign({ ring: [k] }, kr)) };
     const end = C.dir === 'v' ? 'top' : 'end';
-    const s2 = { text: `${look(1)}. ${b.half ? `The ${end} is halfway between 2 numbers on the scale: halfway is ${fmt(C.d / 2)} more than the number ${C.dir === 'v' ? 'below' : 'before'}.` : `The ${end} is right on a number of the scale.`}`, pic: () => bcChart(C, { ring: [k], read: [k], half: b.half }) };
-    return ret('read', [{ text: `Build a cube tower as tall as the ${BN}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: [k], u, ring: [k] }) }, { text: u === 1 ? 'Count the cubes.' : `Count the cubes in ${fmt(u)}s.` }],
-      [s1, s2, { text: so }], { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic });
+    const s2 = { text: `${look(1)}. ${b.half ? `The ${end} is halfway between 2 numbers. Halfway is ${fmt(C.d / 2)} more than the number ${C.dir === 'v' ? 'below' : 'before'}.` : `The ${end} is right on a number. Read it.`}`, pic: () => bcChart(C, Object.assign({ ring: [k], read: [k] }, kr)) };
+    return ret('read', [{ text: `${MK[0]} the ${BN}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: [k], u, ring: [k] }) }, { text: u === 1 ? 'Count the cubes.' : `Count the cubes in ${fmt(u)}s.`, pic: () => V0 ? bcTowers([b.v], { u, labs: [kLab(k)], cols: [b.col] }) : bcRows([{ lab: kLab(k), parts: [{ n: b.v / u, col: b.col }] }], { u }) }],
+      keyStep([ks0]).concat([s1, s2, { text: so }]), { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic });
   } });
 
   /* ---------------------------------------------------------------- line-graph: read line graphs (G3, G4, G5)
@@ -22403,7 +22585,6 @@
      See it: the graph drawn again with a gold reading line: up from the bottom to the line, then across to the numbers on the
      side (for "when", across from the number, then down). No step says a reading, and no picture shows a number that was read. */
   const LG_MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
-  const LG_TOW = ['#FFE08A', '#BFE0FA'];
   // the card's own line graph -> {xs [{lab, x}], d (step of the numbers), g (step of the small lines), top, series [{name, col, pts [v | null]}], xt, yt}
   function lgRead(el) {
     if (!el || !el.querySelectorAll) return null;
@@ -22489,44 +22670,62 @@
   // the value of a line at x (a whole index, or halfway between 2): null if there is no point there and no point on both sides
   const lgAt = (S, x) => { const f = Math.floor(x); if (x === f) { if (S.pts[f] != null) return S.pts[f]; } else if (S.pts[f] != null && S.pts[f + 1] != null) return (S.pts[f] + S.pts[f + 1]) / 2;
     if (x === f && S.pts[f - 1] != null && S.pts[f + 1] != null) return (S.pts[f - 1] + S.pts[f + 1]) / 2; return null; };
-  // the graph drawn again. o.ringX: x indexes ringed in gold at the bottom; o.up [{x, si}]: a gold line up from the bottom to the line
+  // a soft tone of a line's color, for its cubes
+  const lgSoft = col => { const m = /^#([0-9a-f]{6})$/i.exec(col || ''); if (!m) return '#FFE08A'; return '#' + [0, 2, 4].map(i => Math.round(parseInt(m[1].slice(i, i + 2), 16) * .42 + 255 * .58).toString(16).padStart(2, '0')).join(''); };
+  // the graph drawn again, the same size and place in every step, with the card's 2 axis titles and every number of its scale.
+  // o.ringX: x indexes ringed in gold at the bottom; o.up [{x, si}]: a gold line up from the bottom to the line
   // (o.across: then across to the numbers); o.from {v, x}: a gold line across from v on the side to the line at x (o.down: then down);
-  // o.mark: v ringed on the side; o.cubes {si, u, at [x]}: cube towers at these x (o.string: the line as a string); o.pencil: x for a pencil;
+  // o.mark [v]: numbers ringed on the side; o.tickV: a gold tick on the side; o.names [si]: line names ringed;
+  // o.cubes [{si, u, at [x]}]: cube towers in the line's color at these x (o.string: the line as a string); o.pencil: x for a pencil;
   // o.ruler: v for a ruler across the whole graph
   function lgChart(G, o) {
-    o = o || {}; const n = G.xs.length, L = 270, PW = Math.min(470, Math.max(300, n * 52)), cw = PW / Math.max(n - 1, 1);
-    const longN = Math.max(...[G.top].map(v => fmt(v).length)), x0 = longN * 15 + 30, y0 = 24 + L, W = x0 + PW + 40, H = y0 + 52;
-    const vp = v => y0 - v / G.top * L, xp = x => x0 + 16 + x * (PW - 32) / Math.max(n - 1, 1);
+    o = o || {}; const n = G.xs.length, rows = G.top / G.d, L = Math.max(270, rows * 22), PW = Math.min(480, Math.max(310, n * 54)), gap = 40;
+    const longN = Math.max(...[G.top].map(v => fmt(v).length)), nameW = Math.max(0, ...G.series.map(S => (S.name || '').length * 11 + 22)), x0 = longN * 14 + 56, y0 = 34 + L, W = x0 + PW + 16 + nameW, H = y0 + 80;
+    const vp = v => y0 - v / G.top * L, xp = x => x0 + gap + x * (PW - gap - 16) / Math.max(n - 1, 1), cw = xp(1) - xp(0);
     let s = defs;
-    if (G.top / G.g <= 40) for (let v = G.g; v <= G.top; v += G.g) if (v % G.d) s += `<line x1="${x0}" x2="${x0 + PW}" y1="${vp(v)}" y2="${vp(v)}" stroke="#dbe1e8" stroke-width="1.2"/>`;
-    const lStep = G.top / G.d > 10 ? 2 * G.d : G.d;   // crowded: a number on every other line
+    if (G.top / G.g <= 40) for (let v = G.g; v <= G.top; v += G.g) if (v % G.d) s += `<line x1="${x0}" x2="${x0 + PW}" y1="${vp(v)}" y2="${vp(v)}" stroke="#c3ccd6" stroke-width="1.3" stroke-dasharray="4 4"/>`;
     for (let v = 0; v <= G.top; v += G.d) { const p = vp(v);
-      s += `<line x1="${x0}" x2="${x0 + PW}" y1="${p}" y2="${p}" stroke="#c9d1da" stroke-width="1.5"/>`;
-      if (o.mark === v) s += `<rect x="${x0 - 14 - fmt(v).length * 13 - 8}" y="${p - 18}" width="${fmt(v).length * 13 + 16}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
-      if (v % lStep === 0 || o.mark === v) s += txt(x0 - 12, p + 1, fmt(v), { size: 20, w: 600, anchor: 'end' }); }
-    if (o.mark != null && o.mark % G.d) s += `<path d="M${x0 - 16} ${vp(o.mark)}H${x0 + 6}" stroke="${GOLD}" stroke-width="5"/>`;
+      s += `<line x1="${x0}" x2="${x0 + PW}" y1="${p}" y2="${p}" stroke="#b9c3ce" stroke-width="1.5"/>`;
+      if ((o.mark || []).includes(v)) s += `<rect x="${x0 - 12 - fmt(v).length * 12 - 6}" y="${p - 14}" width="${fmt(v).length * 12 + 13}" height="28" rx="9" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      s += txt(x0 - 11, p + 1, fmt(v), { size: 19, w: 600, anchor: 'end' }); }
+    s += `<g transform="rotate(-90 16 ${y0 - L / 2})">${txt(16, y0 - L / 2, G.yt, { size: 17, w: 600, fill: '#44505E' })}</g>` + txt(x0 + PW / 2, y0 + 64, G.xt, { size: 17, w: 600, fill: '#44505E' });
+    if (o.tickV != null) s += `<path d="M${x0 - 9} ${vp(o.tickV)}H${x0 + 9}" stroke="${GOLD}" stroke-width="5"/>`;
     G.xs.forEach((c, i) => { s += `<line x1="${xp(i)}" x2="${xp(i)}" y1="${y0 - L}" y2="${y0}" stroke="#eef1f5" stroke-width="1.2"/>`;
-      if ((o.ringX || []).includes(i)) s += `<rect x="${xp(i) - Math.max(18, c.lab.length * 7 + 8)}" y="${y0 + 8}" width="${Math.max(36, c.lab.length * 14 + 16)}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      if ((o.ringX || []).includes(i)) s += `<rect x="${xp(i) - Math.max(18, c.lab.length * 7 + 6)}" y="${y0 + 9}" width="${Math.max(36, c.lab.length * 14 + 12)}" height="32" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
       s += txt(xp(i), y0 + 26, c.lab, { size: 19, w: 600 }); });
-    if (o.ruler != null) s += `<rect x="${x0 - 4}" y="${vp(o.ruler) - 5}" width="${PW + 12}" height="10" rx="3" fill="#FFE08A" fill-opacity=".55" stroke="${GOLD}" stroke-width="2"/>`;
-    [o.cubes, o.cubes2].forEach((cb, j) => { if (!cb) return; const S = G.series[cb.si], u = cb.u, ch = u / G.top * L, tw = Math.min(30, cw * (o.cubes2 ? .4 : .5)), dx = o.cubes2 ? (j ? 1 : -1) * (tw / 2 + 1) : 0;
+    const cbs = o.cubes || [];
+    cbs.forEach((cb, j) => { const S = G.series[cb.si], u = cb.u, ch = u / G.top * L, two = cbs.length > 1, tw = Math.min(34, cw * (two ? .42 : .56)), dx = two ? (j ? 1 : -1) * (tw / 2 + 1) : 0;
       cb.at.forEach(x => { const v = S.pts[x]; if (v == null) return;
-        for (let q = 0; q < v / u; q++) s += `<rect x="${xp(x) + dx - tw / 2}" y="${vp((q + 1) * u)}" width="${tw}" height="${ch}" fill="${LG_TOW[j]}" stroke="${INK}" stroke-width="1.3"/>`; }); });
-    (o.tick != null ? [o.tick] : []).forEach(x => { s += `<path d="M${xp(x)} ${y0 - 12}V${y0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+        for (let q = 0; q < v / u; q++) { const h = Math.min(1, v / u - q) * ch; s += `<rect x="${xp(x) + dx - tw / 2}" y="${vp(q * u) - h}" width="${tw}" height="${h}" fill="${lgSoft(S.col)}" stroke="${INK}" stroke-width="1.3"/>`; } }); });
+    if (o.ruler != null) s += `<rect x="${x0 - 4}" y="${vp(o.ruler) - 5}" width="${PW + 12}" height="10" rx="3" fill="#FFE08A" fill-opacity=".55" stroke="${GOLD}" stroke-width="2"/>`;
+    if (o.tick != null) s += `<path d="M${xp(o.tick)} ${y0 - 12}V${y0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`;
     if (o.pencil != null) s += `<path d="M${xp(o.pencil)} ${y0}V${y0 - L + 6}" stroke="#7B5E57" stroke-width="5" stroke-linecap="round"/>`;
-    G.series.forEach((S, si) => { const ps = S.pts.map((v, i) => v == null ? null : [xp(i), vp(v)]).filter(Boolean);
-      const col = o.string ? '#8D6E63' : (S.col || INK);
-      s += `<polyline points="${ps.map(p => p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="${o.string ? 4 : 3.5}" stroke-linejoin="round"/>`;
+    const ends = [], late = o.dot != null ? `<circle cx="${xp(o.dot.x)}" cy="${vp(lgAt(G.series[o.dot.si], o.dot.x))}" r="9" fill="${GOLD}" stroke="#fff" stroke-width="2"/>` : '';
+    G.series.forEach((S, si) => { const ps = S.pts.map((v, i) => v == null ? null : [xp(i), vp(v)]).filter(Boolean), col = S.col || INK;
+      s += `<polyline points="${ps.map(p => p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="${o.string ? 4.5 : 3.5}" stroke-linejoin="round"/>`;
       if (!o.string) ps.forEach(p => { s += `<circle cx="${p[0]}" cy="${p[1]}" r="5.5" fill="${col}" stroke="#fff" stroke-width="1.6"/>`; });
-      if (S.name) { const lp = ps[ps.length - 1]; s += txt(lp[0] - 4, lp[1] - 14, S.name, { size: 18, anchor: 'end', fill: col }); } });
+      if (S.name) { let ly = ps[ps.length - 1][1]; if (ends.some(e => Math.abs(e - ly) < 26)) ly = ends[0] + (ly < ends[0] ? -28 : 28); ends.push(ly); const lx = x0 + PW + 14;
+        if ((o.names || []).includes(si)) s += `<rect x="${lx - 8}" y="${ly - 16}" width="${S.name.length * 11 + 16}" height="32" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+        s += txt(lx, ly + 1, S.name, { size: 18, anchor: 'start', fill: col }); } });
     const dash = `stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" fill="none"`;
     (o.up || []).forEach(r => { const v = lgAt(G.series[r.si || 0], r.x), X = xp(r.x), Y = vp(v);
       s += o.across ? `<path d="M${X} ${y0}V${Y}H${x0 + 8}" ${dash} marker-end="url(#cpaAh)"/>` : `<path d="M${X} ${y0}V${Y + 8}" ${dash} marker-end="url(#cpaAh)"/>`; });
     if (o.from) { const X = xp(o.from.x), Y = vp(o.from.v);
       s += o.down ? `<path d="M${x0} ${Y}H${X}V${y0 - 6}" ${dash} marker-end="url(#cpaAh)"/>` : `<path d="M${x0} ${Y}H${X - 8}" ${dash} marker-end="url(#cpaAh)"/>`; }
-    s += `<path d="M${x0} ${y0 - L - 12}V${y0}H${x0 + PW + 14}" fill="none" stroke="${INK}" stroke-width="3"/>`;
-    if (o.cubes && o.cubes.u > 1) s += txt(x0 + PW / 2, 14, `1 cube = ${fmt(o.cubes.u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
+    s += `<path d="M${x0} ${y0 - L - 12}V${y0}H${x0 + PW + 6}" fill="none" stroke="${INK}" stroke-width="3"/>` + late;
+    if (cbs.length && cbs[0].u > 1) s += txt(x0 + PW / 2, 12, `1 cube = ${fmt(cbs[0].u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
     return svg(Math.round(W), Math.round(H), s);
+  }
+  // the towers taken off the graph: tw [{lab, v, col}], cubes of u (a half cube on top when it is needed); 2 towers: the extra cubes outlined
+  function lgTowers(tw, u) {
+    const mx = Math.max(...tw.map(t => t.v / u)), cs = Math.max(14, Math.min(30, Math.floor(270 / mx))), bw = 46, cw = Math.max(76, ...tw.map(t => t.lab.length * 11 + 18)), W = Math.max(200, 24 + tw.length * cw), base = 14 + mx * cs, H = base + 40 + (u > 1 ? 24 : 0), mn = tw.length > 1 ? Math.min(...tw.map(t => t.v / u)) : 1e9; let s = '';
+    tw.forEach((t, i) => { const cx = 12 + cw * (i + .5), x = cx - bw / 2, N = t.v / u;
+      for (let q = 0; q < N; q++) { const h = Math.min(1, N - q) * cs; s += `<rect x="${x}" y="${base - q * cs - h}" width="${bw}" height="${h}" fill="${lgSoft(t.col)}" stroke="${INK}" stroke-width="1.6"/>`; }
+      if (N > mn) s += `<rect x="${x - 4}" y="${base - N * cs - 4}" width="${bw + 8}" height="${(N - mn) * cs + 4}" rx="5" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="8 5"/>`;
+      s += txt(cx, base + 22, t.lab, { size: 19 }); });
+    s += `<line x1="8" x2="${W - 8}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
+    if (u > 1) s += txt(W / 2, base + 50, `1 cube = ${fmt(u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
+    return svg(W, H, s);
   }
   T.push({ id: 'line-graph', match(t, ctx) {
     ctx = ctx || {};
@@ -22536,7 +22735,7 @@
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|circle|Explain|explain|Which|choose|Choose|Yes|No|wrong|mistake|right\?|best|Plot|plot|Draw|draw|Graph|Join|Complete|scale|Count|count|Order|exact)\b|\bsays?\b|(?:^|[.?:]\s+)1\.\s|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see) => ({ type: 'line-graph', kind, make: quick ? [] : make, see: quick ? [see.qk] : see.steps });
+    const ret = (kind, make, see) => ({ type: 'line-graph', kind, make: quick ? [] : gdFill(make), see: quick ? [see.qk] : gdFill(see.steps) });
     // the question: up to the first sentence that ends in . or ?, plus "Go up ..." help
     const q = w.replace(/\s*(?:−\s*=|=)\s*/g, ' ').replace(/\s+(?:about)?\s*(?:°C|cm|m|km|liters|cars|year|months)?\s*$/, '').trim();
     const ql = q.toLowerCase();
@@ -22559,25 +22758,28 @@
     const xName = (() => { const u = unitOf(G.xt).toLowerCase(); if (u === "o'clock") return 'time'; if (u) return u.replace(/s$/, ''); return G.xt.toLowerCase().replace(/\s*\(.*$/, ''); })();
     const yName = G.yt.toLowerCase().replace(/\s*\(.*$/, '').trim();
     const D = G.d, Gs = G.g;
-    // how to read a number on the side
-    const readHow = v => {
-      if (v % D === 0) return 'It is right on a line with a number. Read the number.';
-      const lo = Math.floor(v / D) * D, k = D / Gs;
-      if (v % Gs === 0) return `It is on a small line. From ${fmt(lo)} to ${fmt(lo + D)} there are ${k} small steps, so each step is ${fmt(Gs)}. Start at ${fmt(lo)} and count up in ${fmt(Gs)}s.`;
-      return k > 1 ? `It is between 2 small lines. Each small step is ${fmt(Gs)}. Start at ${fmt(lo)}, count up in ${fmt(Gs)}s, then add half a step.` : `It is halfway between ${fmt(lo)} and ${fmt(lo + D)}.`;
+    // how to read a number on the side, and the picture for it: the 2 numbers around it ringed
+    const loOf = v => Math.floor(v / D) * D, off = v => v % D !== 0, arM = v => off(v) ? [loOf(v), loOf(v) + D] : [];
+    const readHow = v => { if (!off(v)) return 'It is right on a number. Read it.';
+      const lo = loOf(v), hi = `${fmt(lo)} and ${fmt(lo + D)}`;
+      if (v % Gs === 0) return `It is between ${hi}. Each small step is ${fmt(Gs)}. Count up from ${fmt(lo)}.`;
+      return D > Gs ? `It is between ${hi}. Each small step is ${fmt(Gs)}. Count up from ${fmt(lo)}, then add half a step.` : `It is halfway between ${hi}.`;
     };
     // the cube for the towers: every number is a whole number of cubes, 24 cubes at most
-    const cubeU = vs => { const top = Math.max(...vs, 1);
-      return [D, D / 2, D / 4, D / 5, D / 10, Gs, Gs / 2, 1].find(u => u >= 1 && u === Math.round(u) && vs.every(v => v % u === 0) && top / u <= 24 && u / G.top * 270 >= 7) || 0; };
+    const cubeU = vs => { const top = Math.max(...vs, 1), U = [D, D / 2, D / 4, D / 5, D / 10, Gs, Gs / 2, 1].filter(u => u >= 1 && u === Math.round(u));
+      return U.find(u => vs.every(v => v % u === 0) && top / u <= 16) || U.find(u => u % 2 === 0 && vs.every(v => v % (u / 2) === 0) && top / u <= 12) || U.find(u => vs.every(v => v % u === 0) && top / u <= 24) || 0; };
+    const halfU = (u, vs) => vs.some(v => v % u) ? ` Half a cube is ${fmt(u / 2)}.` : '', inU = (u, vs) => `${u > 1 ? ` in ${fmt(u)}s` : ''}.${halfU(u, vs)}`;
+    // 2 lines: which line is which color
+    const twoL = G.series.length > 1, nameStep = L => twoL ? [{ text: L.map(si => `Find the ${G.series[si].name} line. It is ${pcColName(G.series[si].col)}.`).join(' '), pic: () => lgChart(G, { names: L }) }] : [];
     const towers = (si, need, all0) => { const S = G.series[si], all = S.pts.map((v, i) => i).filter(i => S.pts[i] != null && S.pts[i] > 0);
       let u = cubeU(all.map(i => S.pts[i])), at = all;
       if (all0) return u ? { si, u, at, all: true } : null;   // every tower (when: a tower only at the answer would show it)
       if (!u || Math.max(...all.map(i => S.pts[i])) / u > 12 || all.length > 8) { at = need.filter(i => S.pts[i] > 0); u = cubeU(at.map(i => S.pts[i])); }
       return u && at.length ? { si, u, at, all: at.length === all.length } : null; };
     const xLab = i => G.mon ? G.xs[i].lab : oc ? `${G.xs[i].lab} o'clock` : `${xName} ${G.xs[i].lab}`;
-    const each = u => u === 1 ? '' : ` Each cube is ${fmt(u)}.`;
-    const mk1 = (tw, ring) => ({ text: tw.all ? `Make the graph with cubes. At each ${xName}, stack cubes up to the point.${each(tw.u)} Lay a string across the tops.`
-      : `Draw the graph big on paper. Stack cubes at ${cmdList(tw.at.map(xLab))} up to the line.${each(tw.u)} Lay a string along the line.`, pic: () => lgChart(G, { cubes: tw, string: true, ringX: ring || [] }) });
+    const each = u => u === 1 ? '' : ` Each cube is ${fmt(u)}.`, hv = tw => halfU(tw.u, tw.at.map(i => G.series[tw.si].pts[i]));
+    const mk1 = (tw, ring) => ({ text: tw.all ? `Make ${twoL ? `the ${G.series[tw.si].name} line` : 'the graph'} with cubes. At each ${xName}, stack cubes up to the point.${each(tw.u)}${hv(tw)} Lay a string across the tops.`
+      : `Draw the graph big on paper. Stack cubes at ${cmdList(tw.at.map(xLab))} up to the line.${each(tw.u)}${hv(tw)} Lay a string along the line.`, pic: () => lgChart(G, { cubes: [tw], names: twoL ? [tw.si] : [], string: true, ringX: ring || [] }) });
     const isWhen = /^(?:when was it|in which (?:day|week|year|month|hour|minute) (?:was|is|did))\b/.test(ql);
     const isEst = /^(?:there is no point for [a-z]+ \d+\. )?estimate the\b/.test(ql);
     const diffM = /^(?:find )?how (?:much|many) (warmer|colder|more|higher|taller|hotter|cooler)\b.*\bthan\b/.exec(ql);
@@ -22597,10 +22799,10 @@
       for (let i = 0; i < S.pts.length; i++) { const a = S.pts[i]; if (a == null) return null; const b = S.pts[i + 1]; if (b != null && Math.min(a, b) < v && v < Math.max(a, b)) return null; }
       const x = hit[0], vph = q.slice(vm.index, vm.index + vm[0].length).replace(/^\S+ \S+(?: \S+)? (?=\d)/, '');
       const tw = towers(si, [x], true); if (!tw) return null;
-      const s1 = { text: `Find ${vph} on the side. ${v % D === 0 ? 'It is a line with a number.' : v % Gs === 0 ? `It is between ${fmt(Math.floor(v / D) * D)} and ${fmt(Math.floor(v / D) * D + D)}: count up in ${fmt(Gs)}s from ${fmt(Math.floor(v / D) * D)}.` : Gs === D ? `It is halfway between ${fmt(Math.floor(v / D) * D)} and ${fmt(Math.floor(v / D) * D + D)}.` : `It is between 2 small lines: count up in ${fmt(Gs)}s from ${fmt(Math.floor(v / D) * D)}, then add half a step.`}`, pic: () => lgChart(G, { mark: v }) };
-      const s2 = { text: `Go across from ${vph} to ${SN(si)}. Then go down to the bottom.`, pic: () => lgChart(G, { mark: v, from: { v, x }, down: true }) };
-      return ret('when', [mk1(tw), { text: `Lay a ruler across at ${vph}. Find the tower that stops right at the ruler. Look under it.`, pic: () => lgChart(G, { cubes: tw, string: true, ruler: v }) }],
-        { steps: [s1, s2, { text: `So write the ${xName}.` }], qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s2.pic } });
+      const s1 = { text: `Find ${vph} on the side.${off(v) ? ` ${readHow(v)}` : ''}`, pic: () => lgChart(G, off(v) ? { mark: arM(v), tickV: v } : { mark: [v] }) }, mk = off(v) ? { mark: arM(v), tickV: v } : { mark: [v] };
+      const s2 = { text: `Go across from ${vph} to ${SN(si)}.`, pic: () => lgChart(G, Object.assign({ from: { v, x } }, mk)) }, s3 = { text: 'Then go down to the bottom.', pic: () => lgChart(G, Object.assign({ from: { v, x }, down: true }, mk)) };
+      return ret('when', [mk1(tw), { text: `Lay a ruler across at ${vph}. Find the tower that stops right at the ruler. Look under it.`, pic: () => lgChart(G, { cubes: [tw], string: true, ruler: v }) }],
+        { steps: nameStep([si]).concat([s1, s2, s3, { text: `So write the ${xName}.` }]), qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s3.pic } });
     }
     /* ---- the difference: 2 times on one line, or 2 lines at one time */
     if (diffM || grewM) {
@@ -22625,16 +22827,16 @@
       const tA = towers(A.si, two ? [A.x] : [A.x, B.x]), tB = two ? towers(B.si, [B.x]) : tA; if (!tA || !tB) return null;
       let u = two ? cubeU([va, vb]) : tA.u; if (!u) return null;
       const tw = two ? { si: A.si, u, at: [A.x] } : tA;
-      const make = two ? [{ text: `Make 2 cube towers for ${A.ph}: one up to the ${G.series[A.si].name} point and one up to the ${G.series[B.si].name} point.${each(u)}`, pic: () => lgChart(G, { cubes: { si: A.si, u, at: [A.x] }, cubes2: { si: B.si, u, at: [B.x] }, ringX: [A.x] }) },
-        { text: `Stand the 2 towers side by side. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.` }]
-        : [mk1(tw, [A.x, B.x]), { text: `Find the towers at ${A.ph} and at ${B.ph}. Stand them side by side. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.` }];
-      const so = `So subtract: the number for ${nmOf(big)} − the number for ${nmOf(small)}. Write the answer.`;
-      const r1 = { x: A.x, si: A.si }, r2 = { x: B.x, si: B.si };
-      const s1 = two ? { text: `Find ${A.ph} at the bottom. Go up to the ${G.series[A.si].name} line, then across to the side. ${readHow(va)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1], across: true }) }
-        : { text: `Find ${A.ph} at the bottom. Go up to the line, then across to the side. ${readHow(va)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1], across: true }) };
-      const s2 = two ? { text: `Now go up to the ${G.series[B.si].name} line, then across. ${readHow(vb)}`, pic: () => lgChart(G, { ringX: [A.x], up: [r1, r2], across: true }) }
-        : { text: `Do the same for ${B.ph}. ${readHow(vb)}`, pic: () => lgChart(G, { ringX: [A.x, B.x], up: [r1, r2], across: true }) };
-      return ret('difference', make, { steps: [s1, s2, { text: so }], qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: s2.pic } });
+      const cA = G.series[A.si].col, cB = G.series[B.si].col, cap1 = z => z[0].toUpperCase() + z.slice(1), side = () => lgTowers([{ lab: nmOf(A), v: va, col: cA }, { lab: nmOf(B), v: vb, col: cB }], tw.u), hf = inU(tw.u, [va, vb]);
+      const make = two ? [{ text: `Make 2 cube towers for ${A.ph}: one up to the ${G.series[A.si].name} point and one up to the ${G.series[B.si].name} point.${each(u)}`, pic: () => lgChart(G, { cubes: [{ si: A.si, u, at: [A.x] }, { si: B.si, u, at: [B.x] }], ringX: [A.x] }) },
+        { text: 'Stand the 2 towers side by side.', pic: side }, { text: `Count the extra cubes on the taller tower${hf}`, pic: side }]
+        : [mk1(tw, [A.x, B.x]), { text: `Take the towers at ${A.ph} and at ${B.ph}. Stand them side by side.`, pic: side }, { text: `Count the extra cubes on the taller tower${hf}`, pic: side }];
+      const r1 = { x: A.x, si: A.si }, r2 = { x: B.x, si: B.si }, rA = { ringX: [A.x], up: [r1], across: true }, rB = { ringX: two ? [A.x] : [A.x, B.x], up: [r1, r2], across: true };
+      const at = (P, first, v, R) => { const L = two ? `the ${G.series[P.si].name} line` : 'the line';
+        const go = first ? `Find ${P.ph} at the bottom. Go up to ${L}, then across.` : two ? `Now go up to ${L}, then across.` : `Do the same for ${P.ph}.`;
+        return off(v) ? [{ text: go, pic: () => lgChart(G, R) }, { text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [{ text: `${go} ${readHow(v)}`, pic: () => lgChart(G, R) }]; };
+      const steps = nameStep([A.si, B.si].filter((z, i, a) => a.indexOf(z) === i)).concat(at(A, true, va, rA), at(B, false, vb, rB), [{ text: 'Write the 2 numbers, the bigger one first.', pic: () => lgChart(G, rB) }, { text: 'Subtract.' }, { text: 'So write the number.' }]);
+      return ret('difference', make, { steps, qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: () => lgChart(G, rB) } });
     }
     /* ---- one reading (or an estimate between 2 points) */
     if (refs.length !== 1) return null;
@@ -22646,10 +22848,13 @@
       const lo = r.x % 1 ? Math.floor(r.x) : r.x - 1, hi = lo + (r.x % 1 ? 1 : 2);
       const where = r.x % 1 ? `It is halfway between ${G.xs[lo].lab} and ${G.xs[hi].lab}.` : `There is no point there.`;
       const tw = towers(si, [lo, hi]); if (!tw) return null;
-      const s1 = { text: `Find ${r.ph} at the bottom. ${where}`, pic: () => lgChart(G, { ringX: r.x % 1 ? [lo, hi] : [r.x], tick: r.x % 1 ? r.x : null }) };
-      const s2 = { text: `Go up to the line, between the points. Then go across to the side.`, pic: () => lgChart(G, { up: [{ x: r.x, si }], across: true }) };
-      return ret('estimate', [mk1(tw), { text: `Stand a pencil at ${r.ph}, between the towers. Mark where the string crosses the pencil. Read the number next to the mark.`, pic: () => lgChart(G, { cubes: tw, string: true, pencil: r.x }) }],
-        { steps: [s1, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } });
+      const rx = { ringX: r.x % 1 ? [lo, hi] : [r.x], tick: r.x % 1 ? r.x : null };
+      const s1 = { text: `Find ${r.ph} at the bottom. ${where}`, pic: () => lgChart(G, rx) };
+      const s2a = { text: 'Go up to the line, between the points.', pic: () => lgChart(G, Object.assign({ up: [{ x: r.x, si }] }, rx)) };
+      const s2 = { text: 'Then go across to the side.', pic: () => lgChart(G, Object.assign({ up: [{ x: r.x, si }], across: true }, rx)) };
+      const pen = () => lgChart(G, { cubes: [tw], string: true, pencil: r.x });
+      return ret('estimate', [mk1(tw), { text: `Stand a pencil at ${r.ph}, between the towers.`, pic: pen }, { text: 'Mark where the string crosses the pencil. Go across to the side. Read the number.', pic: () => lgChart(G, { cubes: [tw], string: true, pencil: r.x, dot: { x: r.x, si } }) }],
+        { steps: [s1, s2a, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } });
     }
     if (!have) return null;
     if (!/^(?:find (?:the |how )|go up from\b)/.test(ql)) return null;
@@ -22663,9 +22868,10 @@
       const sold = /^the ([a-z]+) sold$/.exec(pre); so = sold ? `So write how many ${sold[1]} were sold.` : `So write ${pre}.`; }
     const v = S.pts[r.x], tw = towers(si, [r.x]); if (!tw) return null;
     const s1 = { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}.`, pic: () => lgChart(G, { ringX: [r.x], up: [{ x: r.x, si }] }) };
-    const s2 = { text: `Then go across to the numbers on the side. ${readHow(v)}`, pic: () => lgChart(G, { ringX: [r.x], up: [{ x: r.x, si }], across: true }) };
-    return ret('read', [mk1(tw, [r.x]), { text: `Find the tower at ${r.ph}. Count its cubes${tw.u > 1 ? ` in ${fmt(tw.u)}s` : ''}.` }],
-      { steps: [s1, s2, { text: so }], qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } });
+    const R = { ringX: [r.x], up: [{ x: r.x, si }], across: true };
+    const s2 = { text: `Go across to the numbers on the side.${off(v) ? '' : ` ${readHow(v)}`}`, pic: () => lgChart(G, R) }, s3 = off(v) ? [{ text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [];
+    return ret('read', [mk1(tw, [r.x]), { text: `Take the tower at ${r.ph}. Count its cubes${inU(tw.u, [v])}`, pic: () => lgTowers([{ lab: r.ph, v, col: S.col }], tw.u) }],
+      { steps: nameStep([si]).concat([s1, s2], s3, [{ text: so }]), qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } });
   } });
 
   /* ---------------------------------------------------------------- times-as-many: times as many, scaling, multiplicative comparison (G1-G5)
@@ -23912,46 +24118,65 @@
     return { kind: 'pie', secs, n };
   }
   // the pie drawn again. o.ring: sectors (indexes) ringed in gold; o.parts: the thin lines; o.key: the key on the right;
-  // o.labs {i: text} in the sectors (default: the card's own); o.top: the whole written above; o.dim: sectors grayed
+  // o.labs {i: text} in the sectors (default: the card's own); o.top: the whole written above;
+  // o.cuts [{a0, span}]: thin lines that cut the pie into pieces; o.hit [{a0, span}]: pieces ringed in gold
   function pcPie(P, o) {
-    o = o || {}; const R = 118, top = o.top ? 44 : 10, cx = R + 16, cy = top + R + 6, ring = new Set(o.ring || []), dim = new Set(o.dim || []);
+    o = o || {}; const R = 118, top = o.top ? 44 : 10, cx = R + 16, cy = top + R + 6, ring = new Set(o.ring || []);
     const keyW = o.key ? 30 + Math.max(...P.secs.map(s => (s.name || '').length)) * 14 + 50 : 0, W = 2 * R + 40 + keyW;
     let s = '';
     if (o.top) s += txt(cx, 22, o.top, { size: 22, w: 700 });
-    P.secs.forEach((z, i) => { s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${dim.has(i) ? '#EEF1F5' : z.col}" stroke="${INK}" stroke-width="2.5"`); });
+    P.secs.forEach((z, i) => { s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${z.col}" stroke="${INK}" stroke-width="2.5"`); });
     if (o.parts && P.n) for (let k = 0; k < P.n; k++) { const p = pcPt(cx, cy, R, k * 360 / P.n); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="1.4"/>`; }
+    (o.cuts || []).forEach(q => { const p = pcPt(cx, cy, R, q.a0); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="1.4"/>`; });
     P.secs.forEach((z, i) => { const p = pcPt(cx, cy, R, z.a0); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="3"/>`;
       const lab = o.labs && o.labs[i] != null ? o.labs[i] : z.lab;
-      if (lab) { const q = pcPt(cx, cy, R * (z.span < 40 ? .74 : .6), z.a0 + z.span / 2 + (o.parts && P.n && z.parts % 2 === 0 ? 180 / P.n : 0)); s += txt(q[0], q[1], lab, { size: z.span < 30 ? 18 : 24, w: 800, fill: lab === '?' ? GOLD : INK }); } });
+      if (lab) { const pz = (o.pos || []).filter(q => q.i === i), pm = pz.length > 1 ? pz[Math.floor((pz.length - 1) / 2)] : null;   // o.pos: the pieces, so that a label sits in 1 piece
+        const q = pcPt(cx, cy, R * (z.span < 20 ? .8 : pm ? .7 : z.span < 40 ? .72 : .6), pm ? pm.a0 + pm.span / 2 : z.a0 + z.span / 2 + (o.parts && P.n && z.parts % 2 === 0 ? 180 / P.n : 0)); s += txt(q[0], q[1], lab, { size: z.span < 20 ? 15 : pm ? 19 : z.span < 40 ? 18 : 24, w: 800, fill: lab === '?' ? GOLD : INK }); } });
     P.secs.forEach((z, i) => { if (ring.has(i)) s += pcWedge(cx, cy, R - 2, z.a0, z.span, ` fill="none" stroke="${GOLD}" stroke-width="6" stroke-linejoin="round"`); });
+    (o.hit || []).forEach(q => { s += pcWedge(cx, cy, R - 2, q.a0, q.span, ` fill="none" stroke="${GOLD}" stroke-width="6" stroke-linejoin="round"`); });
     s += `<circle cx="${cx}" cy="${cy}" r="4" fill="${INK}"/>`;
     if (o.key) { const named = P.secs.map((z, i) => ({ z, i })).filter(q => q.z.name), y0 = cy - named.length * 21;
       named.forEach((q, k) => { const y = y0 + k * 42; s += `<rect x="${2 * R + 46}" y="${y}" width="26" height="26" rx="3" fill="${q.z.col}" stroke="${ring.has(q.i) ? GOLD : INK}" stroke-width="${ring.has(q.i) ? 4 : 2}"/>` + txt(2 * R + 82, y + 14, q.z.name, { size: 21, anchor: 'start', w: ring.has(q.i) ? 800 : 600 }); }); }
     return svg(Math.round(W), Math.round(cy + R + 14), s);
   }
-  // fraction circle pieces: the pie in k equal pieces, pulled a little apart, each in its sector's color (o.col(i) to choose);
-  // o.out: pieces pulled further out; o.lab(i): text on each piece; o.top: the whole written above
+  // fraction circle pieces: the pie in k equal pieces (or o.cuts [{a0, span}]), pulled a little apart; o.col(i): a color (null: an empty place);
+  // o.out: pieces pulled further out; o.ctr(i): this number on the piece in place value counters; o.over {a0, span, lab}: a bigger piece laid on top;
+  // o.top: the whole written above
   function pcPieces(k, o) {
-    o = o || {}; const R = 112, top = o.top ? 44 : 10, cx = R + 30, cy = top + R + 24, out = new Set(o.out || []);
+    o = o || {}; const R = 146, top = o.top ? 44 : 10, cx = R + 30, cy = top + R + 24, out = new Set(o.out || []), L = o.cuts || Array(k).fill(0).map((_, i) => ({ a0: i * 360 / k, span: 360 / k })), many = L.length > 10;
     let s = o.top ? txt(cx, 22, o.top, { size: 22, w: 700 }) : '';
-    for (let i = 0; i < k; i++) { const a = i * 360 / k, m = a + 180 / k, d = out.has(i) ? 20 : k > 10 ? 2 : 5, p = pcPt(0, 0, d, m), col = o.col ? o.col(i) : '#F7F3E8';
-      s += pcWedge(cx + p[0], cy + p[1], R, a, 360 / k, ` fill="${col || '#fff'}" stroke="${col ? INK : MUTE}" stroke-width="${k > 10 ? 1.4 : 2.2}" stroke-linejoin="round"${col ? '' : ' stroke-dasharray="6 4"'}`);
-      const lb = o.lab ? o.lab(i) : ''; if (lb !== '' && lb != null) { const q = pcPt(cx + p[0], cy + p[1], R * (k > 10 ? .78 : .62), m); s += txt(q[0], q[1], lb, { size: k > 10 ? 15 : 22, w: 800, fill: lb === '?' ? GOLD : INK }); } }
+    L.forEach((z, i) => { const m = z.a0 + z.span / 2, d = out.has(i) ? 20 : many ? 2 : 5, p = pcPt(0, 0, d, m), col = o.col ? o.col(i) : '#F7F3E8', X = cx + p[0], Y = cy + p[1];
+      s += pcWedge(X, Y, R, z.a0, z.span, ` fill="${col || '#fff'}" stroke="${col ? INK : MUTE}" stroke-width="${many ? 1.4 : 2.2}" stroke-linejoin="round"${col ? '' : ' stroke-dasharray="6 4"'}`);
+      const v = o.ctr ? o.ctr(i) : 0; if (v) { const it = tdtPV(v), half = Math.min(z.span, 180) / 2; let cr = 11.5, D, rho, k0 = 0;
+        const capAt = r => Math.max(1, Math.min(4, Math.floor(((z.span >= 180 ? 2 * r : 2 * r * Math.sin(half * Math.PI / 180)) - 5) / D)));
+        for (; cr >= 7; cr -= .5) { D = cr * 2 + 1.5; let left = it.length, r = R - cr - 5, w0 = 0; while (left > 0) { w0 = r; left -= capAt(r); r -= D; } if (w0 * Math.sin(Math.min(half, 90) * Math.PI / 180) > cr + 1) break; }   // as big as fits in the piece
+        rho = R - cr - 5;
+        while (k0 < it.length && rho > 0) { const cap = capAt(rho), row = it.slice(k0, k0 + cap);
+          row.forEach((kk, j) => { const da = (j - (row.length - 1) / 2) * D / rho * 180 / Math.PI, q = pcPt(X, Y, rho, m + da); s += dvCtr(q[0], q[1], kk, { r: cr }); }); k0 += cap; rho -= D; } } });
+    if (o.over) { const z = o.over, q = pcPt(cx, cy, R * .55, z.a0 + z.span / 2); s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="#FFE08A" fill-opacity=".72" stroke="${GOLD}" stroke-width="5" stroke-linejoin="round"`) + txt(q[0], q[1], z.lab, { size: 26, w: 800 }); }
     return svg(2 * R + 60, cy + R + 28, s);
   }
   // the pie's color at an angle (for pieces)
   const pcColAt = (P, a) => { const z = P.secs.find(q => ((a - q.a0 + 360) % 360) < q.span); return z ? (pcColName(z.col) === 'white' ? '#fff' : z.col) : '#fff'; };
-  // a circle to draw on: o.n dashed parts; o.prot: a protractor on the line to the top
+  // a circle to draw on: o.n dashed parts; o.secs [{a0, span, col, lab}]: sectors drawn so far; o.prot: a protractor with its 0 on the line
+  // at this angle; o.mark: a mark at this angle
   function pcBlank(o) {
-    o = o || {}; const R = 140, cx = R + 20, cy = R + 20; let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+    o = o || {}; const R = 150, cx = R + 26, cy = R + 26; let late = '', s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+    (o.secs || []).forEach(z => { const q = pcPt(cx, cy, R * .62, z.a0 + z.span / 2 + (o.n && z.span * o.n / 360 % 2 === 0 ? 180 / o.n : 0)); s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${z.col}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"`); if (o.prot == null) late += txt(q[0], q[1], z.lab, { size: 20 }); });
     for (let k = 0; k < (o.n || 0); k++) { const p = pcPt(cx, cy, R, k * 360 / o.n); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="#9aa6b2" stroke-width="2" stroke-dasharray="7 6"/>`; }
-    if (o.prot) { const r2 = 100;
-      s += `<path d="M${cx} ${cy - r2}A${r2} ${r2} 0 0 1 ${cx} ${cy + r2}Z" fill="#FFE08A" fill-opacity=".45" stroke="${GOLD}" stroke-width="3"/>`;
-      for (let a = 10; a < 180; a += 10) { const p = pcPt(cx, cy, r2, a), q = pcPt(cx, cy, r2 - (a % 30 ? 8 : 16), a); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${GOLD}" stroke-width="2"/>`; }
-      [0, 90, 180].forEach(a => { const q = pcPt(cx, cy, r2 - 34, a + (a === 0 ? 20 : a === 180 ? -20 : 0)); s += txt(q[0], q[1], a, { size: 16, fill: '#6E4300' }); }); }
-    s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R}" stroke="${o.prot ? GOLD : INK}" stroke-width="${o.prot ? 5 : 3}"/><circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>`;
-    return svg(2 * R + 40, 2 * R + 40, s);
+    if (o.prot != null) { const r2 = 136, A0 = o.prot, a1 = pcPt(cx, cy, r2, A0), a2 = pcPt(cx, cy, r2, A0 + 180);
+      s += `<path d="M${a1[0]} ${a1[1]}A${r2} ${r2} 0 0 1 ${a2[0]} ${a2[1]}Z" fill="#FFE08A" fill-opacity=".45" stroke="${GOLD}" stroke-width="3"/>`;
+      for (let a = 10; a < 180; a += 10) { const p = pcPt(cx, cy, r2, A0 + a), q = pcPt(cx, cy, r2 - (a % 30 ? 9 : 17), A0 + a); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="#6E4300" stroke-width="2"/>`; }
+      [0, 30, 60, 90, 120, 150, 180].forEach(a => { const q = pcPt(cx, cy, r2 - 33, A0 + a + (a === 0 ? 8 : a === 180 ? -10 : 0)); s += txt(q[0], q[1], a, { size: 17, fill: '#6E4300' }); }); }
+    const ln = (a, col, w) => { const p = pcPt(cx, cy, R, a); return `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${col}" stroke-width="${w}"/>`; };
+    s += ln(0, o.prot === 0 ? GOLD : INK, o.prot === 0 ? 5 : 3); if (o.prot) s += ln(o.prot, GOLD, 5);
+    if (o.mark != null) { const p = pcPt(cx, cy, R - 24, o.mark), q = pcPt(cx, cy, R + 12, o.mark); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>` + late;
+    return svg(2 * R + 52, 2 * R + 52, s);
   }
+  // a color for each name: its own color when the names are colors, else one after the other
+  const pcCols = labs => labs.every(l => PC_NM[l.toLowerCase()]) ? labs.map(l => PC_NM[l.toLowerCase()]) : labs.map((l, i) => PC_COL[i % PC_COL.length]);
+  const PC_NM = { red: '#E57373', blue: '#7FB6E8', green: '#8FD18A', yellow: '#FFE066', orange: '#F6A04D', purple: '#C3A3E6', pink: '#F4A6CC', brown: '#B08968', white: '#FFFFFF', black: '#5F6B7A', gray: '#C5CCD4' };
   // a circle in k equal parts (no card pie): o.fill parts colored o.col; o.lab(i) text; o.ring parts ringed
   function pcEq(k, o) {
     o = o || {}; const R = 118, cx = R + 16, cy = R + 14, fill = new Set(o.fill || []), ring = new Set(o.ring || []); let s = '';
@@ -23963,11 +24188,11 @@
   }
   // counters in a ring around a circle, one per child, in groups [{lab, v}] (a color each)
   function pcRing(groups, o) {
-    o = o || {}; const N = groups.reduce((a, g) => a + g.v, 0), R = 120, cx = R + 30, cy = R + 30, cr = Math.max(5, Math.min(11, Math.PI * R / N - 1.5));
+    o = o || {}; const N = groups.reduce((a, g) => a + g.v, 0), R = 120, cx = R + 30, cy = R + 30, cr = Math.max(5, Math.min(11, Math.PI * R / N - 1.5)), GC = pcCols(groups.map(g => g.lab));
     let s = `<circle cx="${cx}" cy="${cy}" r="${R - 18}" fill="#F7F3E8" stroke="${INK}" stroke-width="2.5"/>`, k = 0;
-    groups.forEach((g, gi) => { for (let j = 0; j < g.v; j++, k++) { const p = pcPt(cx, cy, R, (k + .5) * 360 / N); s += `<circle cx="${p[0]}" cy="${p[1]}" r="${cr}" fill="${PC_COL[gi % PC_COL.length]}" stroke="${INK}" stroke-width="1.2"/>`; } });
+    groups.forEach((g, gi) => { for (let j = 0; j < g.v; j++, k++) { const p = pcPt(cx, cy, R, (k + .5) * 360 / N); s += `<circle cx="${p[0]}" cy="${p[1]}" r="${cr}" fill="${GC[gi]}" stroke="${INK}" stroke-width="1.2"/>`; } });
     const lw = Math.max(...groups.map(g => g.lab.length)) * 13 + 50, y0 = cy - groups.length * 19;
-    groups.forEach((g, gi) => { s += `<circle cx="${2 * R + 82}" cy="${y0 + gi * 38 + 12}" r="10" fill="${PC_COL[gi % PC_COL.length]}" stroke="${INK}" stroke-width="1.2"/>` + txt(2 * R + 100, y0 + gi * 38 + 13, `${g.lab} ${g.v}`, { size: 20, anchor: 'start' }); });
+    groups.forEach((g, gi) => { s += `<circle cx="${2 * R + 82}" cy="${y0 + gi * 38 + 12}" r="10" fill="${GC[gi]}" stroke="${INK}" stroke-width="1.2"/>` + txt(2 * R + 100, y0 + gi * 38 + 13, `${g.lab} ${g.v}`, { size: 20, anchor: 'start' }); });
     s += txt(cx, cy, o.mid || '360°', { size: 26, w: 800 });
     return svg(2 * R + 100 + lw, 2 * R + 60, s);
   }
@@ -23990,7 +24215,7 @@
     let w = String(t || '').replace(/★/g, ' ').replace(/^Pie charts\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s*_{2,}\s*$/, '').replace(/\s+/g, ' ').trim();
     if (/(?<!the )\bcircle\b/.test(w) || /\b(True|False|Circle|Explain|explain|Which|which|Choose|Yes|No|wrong|mistake|correct|says?|right|best|more or less|More Less|Order|order|sentence)\b|(?:^|\s)1\.\s|[a-d]\)/.test(w)) return null;
     const P = pcRead(ctx.el); if (!P) return null;
-    const ret = (kind, make, see, qk) => quick ? { type: 'pie-chart', kind, make: [], see: [qk || see[0]] } : { type: 'pie-chart', kind, make, see };
+    const ret = (kind, make, see, qk) => quick ? { type: 'pie-chart', kind, make: [], see: [qk || see[0]] } : { type: 'pie-chart', kind, make: gdFill(make), see: gdFill(see) };
     const num = s => +String(s).replace(/,/g, ''), N_ = String.raw`(\d{1,3}(?:,\d{3})+|\d+)`;
     const lc = s => s.toLowerCase();
     const pieceTx = k => k === 20 ? 'Cut a paper circle into 20 equal pieces' : `Lay out a fraction circle of ${k} ${PC_PL[k]}`;
@@ -24005,12 +24230,14 @@
       if (T0.rows.filter(r => !r.deg).length < 1) return null;
       const groups = T0.rows.map(r => ({ lab: r.lab, v: r.v }));
       const make = [{ text: `Get ${N} counters, 1 for each child. Put them in a ring around a paper circle, ${cat} by ${cat}.`, pic: () => pcRing(groups) },
-        { text: `The ${N} counters share the full turn, 360°. Each counter gets 360° ÷ ${N}. For each ${cat}, count its counters and multiply.` }];
-      const see = [{ text: `A full turn is 360°. There are ${N} children, so each child gets the same angle: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
-        { text: ex ? `Look at the ${ex.lab} row: it is done for you. Do the same for each ${cat}: its children × the angle for 1 child.` : `For each ${cat}: multiply its children by the angle for 1 child.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) },
+        { text: `The ${N} counters share the full turn, 360°. Divide to find the angle for 1 counter: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
+        { text: `For each ${cat}, count its counters. Multiply by the angle for 1 counter.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) }];
+      const see = [{ text: `A full turn is 360°. There are ${N} children. Each child gets the same angle.`, pic: () => pcRing(groups) },
+        { text: `Find the angle for 1 child: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
+        { text: ex ? `Look at the ${ex.lab} row: it is done for you. For each ${cat}, multiply its children by the angle for 1 child.` : `For each ${cat}, multiply its children by the angle for 1 child.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) },
         { text: 'Check: all the angles add to 360°.' },
         { text: `So write the degrees for each ${cat}.` }];
-      return ret('degrees', make, see, { text: `Each child gets 360° ÷ ${N}. Multiply each ${cat}'s children by that angle.`, pic: see[1].pic });
+      return ret('degrees', make, see, { text: `Each child gets 360° ÷ ${N}. Multiply each ${cat}'s children by that angle.`, pic: see[2].pic });
     }
     /* ---- drawing on the card's blank circle */
     if (P.kind === 'blank') {
@@ -24018,14 +24245,16 @@
       if (m && !P.n) {
         const it = m[1].split(/, | and /).map(x => /^([a-z]+) (\d+)°$/i.exec(x)); if (it.length < 2 || it.some(x => !x)) return null;
         const L = it.map(x => ({ lab: x[1], a: +x[2] })); if (L.reduce((s, x) => s + x.a, 0) !== 360 || L.some(x => !(x.a > 0))) return null;
-        const make = [{ text: 'Cut out a paper circle. Draw a line from the center to the top.', pic: () => pcBlank() },
-          { text: `Put the protractor on the center, along the line. Mark ${L[0].a}° and draw a line from the center. Start the next angle from the new line.` }];
-        const rest = L.slice(1, -1).map(x => `${x.a}°`);
-        const see = [{ text: `The angles add to 360°, a full turn: ${L.map(x => x.a).join(' + ')}.` },
-          { text: `Put the center of the protractor on the dot and 0 on the line to the top. Mark ${L[0].a}°. Draw a line from the center: that is the ${L[0].lab} sector.`, pic: () => pcBlank({ prot: true }) },
-          { text: `Now measure from the line you drew: ${cmdList(rest)}. The part left is ${L[L.length - 1].lab}.` },
-          { text: 'So draw each sector and label it with its name.' }];
-        return ret('draw', make, see, { text: `Put the protractor on the line to the top. Measure ${L[0].a}° for ${L[0].lab}, then measure each angle from the last line.`, pic: () => pcBlank({ prot: true }) });
+        const cs = pcCols(L.map(x => x.lab)), a1 = L[0].a, S1 = [{ a0: 0, span: a1, col: cs[0], lab: L[0].lab }], rest = L.slice(1, -1).map(x => `${x.a}°`), last = L[L.length - 1].lab;
+        const p0 = () => pcBlank(), p1 = () => pcBlank({ prot: 0 }), p2 = () => pcBlank({ prot: 0, mark: a1 }), p3 = () => pcBlank({ secs: S1 }), p4 = () => pcBlank({ secs: S1, prot: a1 });
+        const make = [{ text: 'Cut out a paper circle. Draw a line from the center to the top.', pic: p0 }, { text: 'Put the center of the protractor on the dot. Put 0 on the line.', pic: p1 },
+          { text: `Mark ${a1}°.`, pic: p2 }, { text: `Draw a line from the center to the mark. Color the ${L[0].lab} piece.`, pic: p3 }, { text: 'Turn the protractor to the new line. Measure the next angle.', pic: p4 }];
+        const see = [{ text: `The angles add to 360°, a full turn: ${L.map(x => x.a).join(' + ')}.`, pic: p0 },
+          { text: 'Put the center of the protractor on the dot. Put 0 on the line.', pic: p1 }, { text: `Mark ${a1}°.`, pic: p2 },
+          { text: `Draw the line. This is the ${L[0].lab} sector.`, pic: p3 },
+          { text: `Turn the protractor to the new line. Measure ${cmdList(rest)} the same way. The part left is ${last}.`, pic: p4 },
+          { text: 'So draw each sector and label it with its name.', pic: p3 }];
+        return ret('draw', make, see, { text: `Put 0 on the line to the top. Measure ${a1}° for ${L[0].lab}, then measure each angle from the last line.`, pic: p2 });
       }
       m = new RegExp(`^${N_} (children|people) chose an? ([a-z]+): (.+?)\\. (?:Draw the pie chart on the circle in (\\d+) parts\\. (Write each angle)|Color the pie chart\\. (Write the key))\\.$`).exec(w);
       if (m && P.n) {
@@ -24034,11 +24263,14 @@
         const L = it.map(x => ({ lab: x[1], a: +x[2], b: +x[3] })); if (L.some(x => n % x.b || x.a >= x.b)) return null;
         if (L.reduce((s, x) => s + x.a * n / x.b, 0) !== n) return null;
         const other = L.filter(x => x.b !== n), ang = !!m[6];
-        const make = [{ text: `${pieceTx(n)}. Each piece is 1/${n}.`, pic: () => pcPieces(n) },
-          { text: other.length ? `Put a ${fr(1, other[0].b)} piece on the circle. Count how many ${PC_PL[n]} it covers. Then color that many parts for each ${cat}.` : `Color the parts for each ${cat}.` }];
+        const cs = pcCols(L.map(x => x.lab)), k1 = L[0].a * n / L[0].b, first = () => pcBlank({ n, secs: [{ a0: 0, span: k1 * 360 / n, col: cs[0], lab: L[0].lab }] }), o0 = other[0];
+        const make = [{ text: `${pieceTx(n)}. Each piece is 1/${n}.`, pic: () => pcPieces(n) }];
+        if (o0) make.push({ text: `Put a ${fr(1, o0.b)} piece on the circle. Count how many ${PC_PL[n]} it covers.`, pic: () => pcPieces(n, { over: { a0: 0, span: 360 / o0.b, lab: fr(1, o0.b) } }) });
+        make.push({ text: `Color the parts for ${L[0].lab}. Do the same for each ${cat}.`, pic: () => pcPieces(n, { col: i => i < k1 ? cs[0] : '#F7F3E8' }) });
         const see = [{ text: `The circle has ${n} equal parts. Each part is 1/${n} of the circle.`, pic: () => pcBlank({ n }) }];
         if (other.length) see.push({ text: `Write each fraction in ${PC_PL[n]}: ${cmdList([...new Set(other.map(x => fr(x.a, x.b)))].map(f => `${f} = ?/${n}`))}.` });
-        if (ang) see.push({ text: `1 part is 360° ÷ ${n}. The angle of each sector is its parts × that.` });
+        see.push({ text: `Color the parts for ${L[0].lab} first. Start at the line to the top.`, pic: first });
+        if (ang) see.push({ text: `Find the angle of 1 part: 360° ÷ ${n}.` }, { text: 'For each sector, multiply its parts by the angle of 1 part.' });
         see.push({ text: ang ? `So color the parts for each ${cat} and write each angle.` : `So color the parts for each ${cat} and write the key.` });
         return ret('draw-fractions', make, see);
       }
@@ -24067,8 +24299,8 @@
     if (m) { const a = +m[1], b = +m[2], N = num(m[3]), col = secs.filter(s => pcColName(s.col) !== 'white');
       if (col.length !== 1 || named.length || !(Math.abs(col[0].span - 360 * a / b) < 1.5) || N % b) return null;
       const s1 = { text: `The circle is the whole: ${fmt(N)}. The colored part is ${a} of ${b} equal parts.`, pic: () => pcEq(b, { fill: [...Array(a).keys()], col: col[0].col, ring: [...Array(a).keys()] }) };
-      return ret('part', [{ text: `${pieceTx(b)}. Share ${fmt(N)} counters equally onto the ${b} pieces.`, pic: () => pcPieces(b, { col: i => i < a ? col[0].col : null }) }, { text: `Count the counters on ${a === 1 ? 'the colored piece' : `the ${a} colored pieces`}.` }],
-        [s1, { text: `Find 1 part: ${fmt(N)} ÷ ${b}.` }, { text: a === 1 ? 'So write 1 part.' : `So multiply 1 part by ${a} and write the answer.` }], { text: `The colored part is ${a} of ${b} equal parts. Share ${fmt(N)} into ${b} equal parts${a > 1 ? `, then take ${a}` : ''}.`, pic: s1.pic }); }
+      return ret('part', [{ text: `${pieceTx(b)}. Share ${fmt(N)} counters equally onto the ${b} pieces.`, pic: () => pcPieces(b, { col: i => i < a ? col[0].col : '#fff', ctr: () => N / b }) }, { text: `Count the counters on ${a === 1 ? 'the colored piece' : `the ${a} colored pieces`}.` }],
+        [s1, { text: `Find 1 part: ${fmt(N)} ÷ ${b}.` }, ...(a > 1 ? [{ text: `Multiply 1 part by ${a}.` }] : []), { text: 'So write the number.' }], { text: `The colored part is ${a} of ${b} equal parts. Share ${fmt(N)} into ${b} equal parts${a > 1 ? `, then take ${a}` : ''}.`, pic: s1.pic }); }
     /* ---- what fraction */
     const fq = sents.map(s => /^What fraction (?:of the circle is ([a-z]+)|of the (?:children|people) chose ([a-z]+(?: [a-z]+)?)|did NOT choose ([a-z]+(?: [a-z]+)?)|have fewer than (\d+) ([A-Za-z]+))\?$/.exec(s));
     const fi = fq.findIndex(Boolean);
@@ -24078,20 +24310,24 @@
       const simp = after.length === 1 && /^Write it in its simplest form\.$/.test(after[0]); if (after.length && !simp) return null;
       if (!P.n) return null;
       const n = P.n; let tg = [], what, how;
-      if (f[1]) { tg = secs.map((z, i) => i).filter(i => pcColName(secs[i].col) === f[1]); if (tg.length !== 1 || named.length) return null; what = `the ${f[1]} part`; how = `Find the ${f[1]} part. Count its equal parts.`; }
-      else if (f[2]) { const i = hitOf(f[2]); if (i < 0) return null; tg = [i]; what = `the ${secs[i].name} parts`; how = `Find ${secs[i].name} in the key. Find its sector and count its parts.`; }
-      else if (f[3]) { const i = hitOf(f[3]); if (i < 0) return null; tg = secs.map((z, j) => j).filter(j => j !== i); what = `the parts that are not ${secs[i].name}`; how = `Find ${secs[i].name} in the key. The children who did NOT choose it are in all the other sectors. Count their parts.`; }
+      if (f[1]) { tg = secs.map((z, i) => i).filter(i => pcColName(secs[i].col) === f[1]); if (tg.length !== 1 || named.length) return null; what = `the ${f[1]} part`; how = [`Find the ${f[1]} part. Count its equal parts.`]; }
+      else if (f[2]) { const i = hitOf(f[2]); if (i < 0) return null; tg = [i]; what = `the ${secs[i].name} parts`; how = [`Find ${secs[i].name} in the key. Find its sector and count its parts.`]; }
+      else if (f[3]) { const i = hitOf(f[3]); if (i < 0) return null; tg = secs.map((z, j) => j).filter(j => j !== i); what = `the parts that are not ${secs[i].name}`; how = [`Find ${secs[i].name} in the key. The children who did NOT choose it are in all the other sectors.`, 'Count the parts in the other sectors.']; }
       else { const k = +f[4], word = f[5]; const lv = secs.map(z => z.name ? new RegExp(`^(\\d+) ${word.replace(/s$/, '')}s?$`).exec(z.name) : null); if (lv.some(x => !x)) return null;
         tg = secs.map((z, j) => j).filter(j => +lv[j][1] < k); if (!tg.length || tg.length === secs.length) return null;
-        what = 'those parts'; how = `Fewer than ${k} ${word} means ${cmdList(tg.map(j => secs[j].name))}. Find their sectors and count their parts.`; }
+        what = 'those parts'; how = [`Fewer than ${k} ${word} means ${cmdList(tg.map(j => secs[j].name))}. Find their sectors and count their parts.`]; }
       if (tg.length > 1 && !f[3] && !f[4]) return null;
       const col = i => pcColAt(P, (i + .5) * 360 / n), inT = i => tg.some(j => { const z = secs[j]; return i >= z.p0 && i < z.p0 + z.parts; });
+      const outP = [...Array(n).keys()].filter(i => f[3] ? !inT(i) : inT(i)), noN = f[3] ? secs[secs.findIndex((z, j) => !tg.includes(j))].name : '';
       const make = [{ text: `Build the pie chart with fraction circle pieces: ${n} ${PC_PL[n]}, in the colors of the chart.`, pic: () => pcPieces(n, { col }) },
-        { text: f[3] ? `Take away the ${secs[tg.length ? secs.findIndex((z, j) => !tg.includes(j)) : 0].name} pieces. Count the pieces that are left, then count all the pieces.` : `Pull out the pieces for ${f[1] ? `the ${f[1]} part` : f[2] ? secs[tg[0]].name : cmdList(tg.map(j => secs[j].name))}. Count them, then count all the pieces.`, pic: () => pcPieces(n, { col, out: [...Array(n).keys()].filter(i => f[3] ? !inT(i) : inT(i)) }) }];
-      const see = [{ text: `The circle is cut into ${n} equal parts. Each part is 1/${n}.`, pic: () => pcPie(P, { parts: true, key: !!named.length }) },
-        { text: how, pic: () => pcPie(P, { parts: true, key: !!named.length, ring: tg }) },
-        { text: simp ? `So write ${what} over all ${n} parts, then write it in its simplest form.` : `So write the fraction: ${what} over all ${n} parts.` }];
-      return ret('fraction', make, see, { text: `Count all ${n} equal parts. ${how}`, pic: see[1].pic });
+        { text: f[3] ? `Take away the ${noN} pieces. Count the pieces that are left.` : `Pull out the pieces for ${f[1] ? `the ${f[1]} part` : f[2] ? secs[tg[0]].name : cmdList(tg.map(j => secs[j].name))}. Count them.`, pic: () => pcPieces(n, { col, out: outP }) },
+        { text: 'Count all the pieces in the circle.', pic: () => pcPieces(n, { col }) }];
+      const see = [{ text: `The circle is cut into ${n} equal parts. Each part is 1/${n}.`, pic: () => pcPie(P, { parts: true, key: !!named.length }) }];
+      how.forEach(h => see.push({ text: h, pic: () => pcPie(P, { parts: true, key: !!named.length, ring: tg }) }));
+      see.push({ text: `Write ${what} over all ${n} parts.` });
+      if (simp) see.push({ text: 'Write it in its simplest form. Divide the top and the bottom by the same number.' });
+      see.push({ text: 'So write the fraction.' });
+      return ret('fraction', make, see, { text: `Count all ${n} equal parts. ${how.join(' ')}`, pic: see[1].pic });
     }
     /* ---- the missing percent */
     m = /^Find the missing percent\. ([A-Za-z]+) = %$/.exec(w);
@@ -24100,10 +24336,11 @@
       const u = [miss, ...known.map(z => z.pct)].reduce(pcGcd, 100), k = 100 / u; if (k > 20) return null;
       const col = j => { const c = pcColAt(P, (j + .5) * 360 / k); return c === secs[i].col ? null : c; };
       const make = [{ text: `${pieceTx(k)}. Each piece is ${u}%. Cover ${cmdList(known.map(z => `${z.name} with ${z.pct / u} ${z.pct / u === 1 ? 'piece' : 'pieces'}`))}.`, pic: () => pcPieces(k, { col }) },
-        { text: `Count the pieces left over for ${secs[i].name}. Each one is ${u}%.` }];
+        { text: `Count the pieces left over for ${secs[i].name}. Each one is ${u}%.`, pic: () => pcPieces(k, { col, out: [...Array(k).keys()].filter(j => !col(j)) }) }];
       const see = [{ text: 'The whole circle is 100%.', pic: () => pcPie(P, { key: true }) },
         { text: `Add the percents you know: ${known.map(z => `${z.pct}%`).join(' + ')}.`, pic: () => pcPie(P, { key: true, ring: secs.map((z, j) => j).filter(j => j !== i) }) },
-        { text: `So take that away from 100% and write ${secs[i].name}.` }];
+        { text: 'Take that away from 100%.', pic: () => pcPie(P, { key: true, ring: [i] }) },
+        { text: `So write ${secs[i].name}.` }];
       return ret('missing-percent', make, see, { text: `The whole circle is 100%. Add ${known.map(z => `${z.pct}%`).join(' + ')}, then take it away from 100%.`, pic: see[0].pic });
     }
     /* ---- the whole, or another part, from a part */
@@ -24118,22 +24355,20 @@
       if (secs.some((q, j) => j !== i && q.lab != null)) return null;
       const n = P.n, kz = z.parts, one = kz === 1 ? null : `Find 1 part: ${v} ÷ ${kz}.`; if (v % kz) return null;
       const col = j => pcColAt(P, (j + .5) * 360 / n);
+      const isZ = q => j => j >= q.p0 && j < q.p0 + q.parts, each = v / kz, nmU = Cap(z.name), partTx = q => `${q.parts} ${q.parts === 1 ? 'part' : 'parts'}`, pvT = each >= 10 ? ', with place value counters' : '';
+      const base = o => pcPie(P, Object.assign({ parts: true, key: true }, o)), S1 = () => base({ ring: [i], labs: { [i]: String(v) } });
+      const start = [{ text: 'Read the story two times.', pic: () => base({}) }, { text: `Circle ${v} ${z.name} ${thing}.`, pic: () => base({}) }, { text: `The circle has ${n} equal parts. ${nmU} is ${partTx(z)}: ${v} ${thing}.`, pic: S1 }];
+      if (one) start.push({ text: one, pic: S1 });
+      const mk1 = { text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart.`, pic: () => pcPieces(n, { col }) }, mk2 = { text: kz === 1 ? `Put ${v} on the ${z.name} piece${pvT}.` : `Share ${v} equally onto the ${kz} ${z.name} pieces${pvT}.`, pic: () => pcPieces(n, { col, ctr: q => isZ(z)(q) ? each : 0 }) };
       if (m) {
-        const make = [{ text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart. Put ${v} counters on the ${z.name} ${kz === 1 ? 'piece' : `${kz} pieces, shared equally`}.`, pic: () => pcPieces(n, { col }) },
-          { text: 'Every piece gets the same. Put the same on all the other pieces. Count all the counters.' }];
-        const see = [{ text: `The circle has ${n} equal parts. ${z.name[0].toUpperCase() + z.name.slice(1)} is ${kz} ${kz === 1 ? 'part' : 'parts'}: ${v} ${thing}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [i], labs: { [i]: String(v) } }) }];
-        if (one) see.push({ text: one });
-        see.push({ text: `So multiply ${one ? '1 part' : v} by ${n} and write how many ${thing} there are ${mm[5]}.` });
-        return ret('whole', make, see, { text: `${z.name} is ${kz} of ${n} equal parts: ${v}. Every part is worth the same.`, pic: see[0].pic });
+        const make = [mk1, mk2, { text: 'Every piece gets the same. Put the same on all the other pieces. Count all the counters.', pic: () => pcPieces(n, { col, ctr: () => each }) }];
+        const see = start.concat([{ text: 'Every part is worth the same.', pic: () => base({ hit: Array(n).fill(0).map((_, q) => ({ a0: q * 360 / n, span: 360 / n })), labs: { [i]: String(v) } }) }, { text: one ? `Multiply 1 part by ${n}.` : `Multiply ${v} × ${n}.` }, { text: `So write how many ${thing} there are ${mm[5]}.` }]);
+        return ret('whole', make, see, { text: `${z.name} is ${kz} of ${n} equal parts: ${v}. Every part is worth the same.`, pic: S1 });
       }
       const j = hitOf(mm[4]); if (j < 0 || j === i) return null; const zj = secs[j];
-      const make = [{ text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart. Share ${v} counters equally onto the ${kz} ${z.name} pieces.`, pic: () => pcPieces(n, { col, out: [...Array(kz).keys()].map(q => q + z.p0) }) },
-        { text: `Put the same number on each ${zj.name} piece. Count the ${zj.name} counters.` }];
-      const see = [{ text: `The circle has ${n} equal parts. ${z.name[0].toUpperCase() + z.name.slice(1)} is ${kz} ${kz === 1 ? 'part' : 'parts'}: ${v} ${thing}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [i], labs: { [i]: String(v) } }) }];
-      if (one) see.push({ text: one });
-      see.push({ text: `${zj.name[0].toUpperCase() + zj.name.slice(1)} is ${zj.parts} ${zj.parts === 1 ? 'part' : 'parts'}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [j], labs: { [i]: String(v), [j]: '?' } }) });
-      see.push({ text: `So multiply ${one ? '1 part' : v} by ${zj.parts} and write how many ${zj.name} ${thing}.` });
-      return ret('part-from-part', make, see, { text: `${z.name} is ${kz} parts: ${v}. Find 1 part, then take ${zj.parts} parts for ${zj.name}.`, pic: see[0].pic });
+      const make = [mk1, mk2, { text: `Put the same on each ${zj.name} piece. Count what is on the ${zj.name} pieces.`, pic: () => pcPieces(n, { col, out: [...Array(n).keys()].filter(isZ(zj)), ctr: q => isZ(z)(q) || isZ(zj)(q) ? each : 0 }) }];
+      const see = start.concat([{ text: `Every part is worth the same. ${Cap(zj.name)} is ${partTx(zj)}.`, pic: () => base({ ring: [j], labs: { [i]: String(v), [j]: '?' } }) }, { text: `Multiply ${one ? '1 part' : v} by ${zj.parts}.` }, { text: `So write how many ${zj.name} ${thing}.` }]);
+      return ret('part-from-part', make, see, { text: `${z.name} is ${kz} parts: ${v}. Find 1 part, then take ${zj.parts} parts for ${zj.name}.`, pic: S1 });
     }
     /* ---- how many chose a sector (a fraction or a percent of the whole) */
     if (!S0.test(sents[0] || '')) return null;
@@ -24156,11 +24391,13 @@
       const n = P.n, k = tg.reduce((a, i) => a + secs[i].parts, 0); if (N % n || join === 'each' || join === 'and') return null;
       const col = j => pcColAt(P, (j + .5) * 360 / n), out = [...Array(n).keys()].filter(j => tg.some(i => j >= secs[i].p0 && j < secs[i].p0 + secs[i].parts)), top = `${fmt(N)} ${unit}`;
       const make = [{ text: `${pieceTx(n)} in the colors of the chart. The whole circle is all ${fmt(N)} ${unit}.`, pic: () => pcPieces(n, { col, top }) },
-        { text: `Share the ${fmt(N)} equally onto the ${n} pieces${N >= 100 ? ', with place value counters' : ''}. Then count what is on the ${cmdList(names)} pieces.`, pic: () => pcPieces(n, { col, out, top }) }];
+        { text: `Share the ${fmt(N)} equally onto the ${n} pieces${N / n >= 10 ? ', with place value counters' : ''}.`, pic: () => pcPieces(n, { col, top, ctr: () => N / n }) },
+        { text: `Count what is on the ${cmdList(names)} ${k === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(n, { col, out, top, ctr: () => N / n }) }];
       const see = [{ text: `The whole circle is all ${fmt(N)} ${unit}. It is cut into ${n} equal parts.`, pic: () => pcPie(P, { parts: true, key: true, top }) },
         { text: tg.length === 1 ? `Find ${names[0]} in the key. Its sector is ${k} of the ${n} parts: ${fr(k, n)} of ${fmt(N)}.` : `Find ${cmdList(names)} in the key. Together they are ${k} of the ${n} parts: ${fr(k, n)} of ${fmt(N)}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) },
-        { text: `Find 1 part first: ${fmt(N)} ÷ ${n}.` },
-        { text: k === 1 ? `So write how many ${unit} ${what}.` : `So multiply 1 part by ${k} and write how many ${unit} ${what}.` }];
+        { text: `Find 1 part: ${fmt(N)} ÷ ${n}.`, pic: () => pcPie(P, { parts: true, key: true, top, hit: [{ a0: secs[tg[0]].p0 * 360 / n, span: 360 / n }] }) }];
+      if (k > 1) see.push({ text: `Multiply 1 part by ${k}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) });
+      see.push({ text: `So write how many ${unit} ${what}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) });
       return ret('part', make, see, { text: `${cmdList(names)} is ${k} of ${n} parts. Find 1 part: ${fmt(N)} ÷ ${n}. Then take ${k} parts.`, pic: see[1].pic });
     }
     if (join === 'or') return null;
@@ -24169,47 +24406,59 @@
     // a percent (or percents) of the whole: P a pie with percents, tg the sectors asked; mode 'diff': how many more tg[0] than tg[1]
     function pcPartPct(P, N, unit, tg, what, mode) {
       const S = P.secs, ps = tg.map(i => S[i].pct); if (ps.some(p => !(p > 0))) return null;
-      const all = S.filter(z => z.name || z.pct != null).map(z => z.pct != null ? z.pct : 0), u = (S.every(z => z.pct != null) ? all : ps).reduce(pcGcd, 100), k = 100 / u; if (k > 20) return null;
-      // how to find each percent: halves and fourths, else 10% first
-      const q4 = ps.every(p => p % 25 === 0), base = q4 ? (ps.every(p => p === 50) ? 2 : 4) : 10;
-      if (N % base || (!q4 && ps.some(p => p % 10) && (N / 10) % 2)) return null;
-      if (!q4 && ps.some(p => p % 5)) return null;
-      const howP = p => q4 ? (p === 50 && base === 2 ? '50% is 1/2' : `${p}% is ${p / 25} ${p === 25 ? 'fourth' : p === 50 ? 'fourths (a half)' : 'fourths'}`)
-        : p === 10 ? '10% is 1 tenth' : p % 10 === 0 ? `${p}% is ${p / 10} lots of 10%` : p === 5 ? '5% is half of 10%' : `${p}% is ${p === 15 ? '10%' : `${(p - 5) / 10} lots of 10%`} and half of 10% more`;
-      const first = base === 2 ? `Find half: ${fmt(N)} ÷ 2.` : base === 4 ? `Find 1 fourth first: ${fmt(N)} ÷ 4.` : `Find 10% first: ${fmt(N)} ÷ 10.`;
-      const nm = tg.map(i => dn(S[i].name)), top = `${fmt(N)} ${unit}`;
-      const col = j => { const c = pcColAt(P, (j + .5) * 360 / k); return c === '#EEF1F5' ? '#fff' : c; };
-      const out = [...Array(k).keys()].filter(j => tg.some(i => { const a = (j + .5) * 360 / k; return ((a - S[i].a0 + 360) % 360) < S[i].span; }));
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${u}%. The whole circle is all ${fmt(N)} ${unit}.`, pic: () => pcPieces(k, { col, top }) },
-        { text: N % k ? `Put the pieces for ${cmdList(nm)} together. Share the ${fmt(N)} ${unit} onto all ${k} pieces, the same on each.` : `Share the ${fmt(N)} ${unit} equally onto the ${k} pieces: ${fmt(N)} ÷ ${k} on each. Then count what is on the ${cmdList(nm)} ${out.length === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(k, { col, out, top }) }];
-      const pie = o => pcPie(P, Object.assign({ key: true, top }, o));
+      // halves or fourths when every percent asked is 25, 50 or 75, else tenths (a tenth cut in half for a 5); 25% or 75% is always fourths
+      const q4 = ps.every(p => p % 25 === 0), base = q4 ? (ps.every(p => p === 50) ? 2 : 4) : 10, isQ = p => p === 25 || p === 75;
+      if (N % base || ps.some(p => p % 5) || (!q4 && ps.some(p => p % 10 && !isQ(p)) && (N / 10) % 2) || (ps.some(isQ) && N % 4)) return null;
+      const u = 100 / base, nm = tg.map(i => dn(S[i].name)), top = `${fmt(N)} ${unit}`;
+      // the pieces: each sector cut into its fourths or tenths; a sector that is not a whole number of pieces is 1 blank piece
+      const cuts = [];
+      S.forEach((z, i) => { const p = z.pct != null ? z.pct : Math.round(z.span / 3.6), un = !q4 && tg.includes(i) && isQ(p) ? 25 : u, full = Math.floor(p / un + 1e-6), left = p - full * un, asked = tg.includes(i);
+        if (left && !(un === 10 && left === 5 && !(ps.some(isQ) && !asked))) { cuts.push({ i, a0: z.a0, span: z.span, pc: 0 }); return; }
+        for (let k = 0; k < full; k++) cuts.push({ i, a0: z.a0 + k * un * 3.6, span: un * 3.6, pc: un }); if (left) cuts.push({ i, a0: z.a0 + full * un * 3.6, span: left * 3.6, pc: left }); });
+      const blank = z => S[z.i].col === '#EEF1F5' ? '#fff' : S[z.i].col, col = j => cuts[j].pc ? blank(cuts[j]) : null, out = cuts.map((z, j) => j).filter(j => tg.includes(cuts[j].i));
+      const mixed = !q4 && ps.some(isQ), hasHalf = cuts.some(z => z.pc === 5), P3 = { 2: 'half', 4: 'fourth', 10: 'tenth' }[base];
+      const lay = mixed ? `Lay out fraction circle pieces: ${cmdList(tg.map((i, j) => isQ(ps[j]) ? `${ps[j] / 25} ${ps[j] === 25 ? 'fourth' : 'fourths'} for ${nm[j]}` : `${ps[j] / 10} tenths for ${nm[j]}`))}. The whole circle is all ${fmt(N)} ${unit}.` : `${pieceTx(base)}. Each piece is ${u}%.${hasHalf ? ' Cut 1 tenth in half. Each half is 5%.' : ''}`;
+      const ctr = j => cuts[j].pc * N / 100, pv = N / base >= 10 ? ', with place value counters' : '';
+      const make = [{ text: lay, pic: () => pcPieces(0, { cuts, col, top }) },
+        { text: mixed ? `Put ${fmt(N)} ÷ 4 on a fourth. Put ${fmt(N)} ÷ 10 on each tenth.` : `Share the ${fmt(N)} ${unit} equally onto the ${base} ${PC_PL[base]}${pv}.${hasHalf ? ' A half piece gets half.' : ''}`, pic: () => pcPieces(0, { cuts, col, top, ctr }) },
+        { text: mode === 'diff' ? `Count what is on the ${nm[0]} pieces and on the ${nm[1]} ${out.filter(j => cuts[j].i === tg[1]).length === 1 ? 'piece' : 'pieces'}. Find how many more.` : `Count what is on the ${cmdList(nm)} ${out.length === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(0, { cuts, col, out, top, ctr }) }];
+      const pie = o => pcPie(P, Object.assign({ key: true, top, pos: cuts }, o)), lines = cuts.filter(z => z.pc), one = un => { const z = cuts.find(q => tg.includes(q.i) && q.pc === un) || cuts.find(q => q.pc === un); return z ? [z] : []; };
       const see = [{ text: `The whole circle is 100%: all ${fmt(N)} ${unit}.`, pic: () => pie({}) },
-        { text: `${cmdList(tg.map((i, j) => `${j ? dn(S[i].name) : Cap(S[i].name)} is ${S[i].pct}%`))}. ${[...new Set(ps)].map(howP).join('. ')}.`, pic: () => pie({ ring: tg }) },
-        { text: first }];
-      if (mode === 'diff') see.push({ text: `So find the number for ${nm[0]} and for ${nm[1]}. Subtract and write how many more chose ${nm[0]}.` });
-      else if (tg.length > 1) see.push({ text: `So find ${cmdList(nm.map((x, j) => `${ps[j]}%`))} of ${fmt(N)} and write how many chose ${cmdList(nm)}.` });
-      else see.push({ text: base === 10 && ps[0] !== 10 ? `So take ${ps[0] % 10 ? 'those parts' : `${ps[0] / 10} lots of 10%`} and write how many ${unit} ${what}.` : ps[0] === 75 ? `So take 3 fourths and write how many ${unit} ${what}.` : `So write how many ${unit} ${what}.` });
-      return ret(mode === 'diff' ? 'difference' : 'part', make, see, { text: `The whole is ${fmt(N)}. ${cmdList(tg.map(i => `${S[i].name} is ${S[i].pct}%`))}. ${first}`, pic: see[1].pic });
+        { text: `${cmdList(tg.map((i, j) => `${j ? dn(S[i].name) : Cap(S[i].name)} is ${S[i].pct}%`))}.`, pic: () => pie({ ring: tg }) }];
+      const ringOf = i => () => pie({ cuts: lines, ring: [i] }), many = tg.length > 1; let t10 = false, t4 = false;
+      const mul = (p, n, of) => `${p}% is ${n} times ${of}. Multiply by ${n}.`;
+      tg.forEach((i, j) => { const p = ps[j], pic = ringOf(i), who = many ? `${Cap(nm[j])}: ` : '';
+        if (p === 50 && q4) { see.push({ text: `${who}50% is half. ${fmt(N)} ÷ 2.`, pic }); return; }
+        if (isQ(p)) { see.push({ text: `${who}25% is 1 fourth. ${fmt(N)} ÷ 4.`, pic: p === 25 ? pic : () => pie({ cuts: lines, hit: one(25) }) }); if (p === 75) see.push({ text: mul(75, 3, '25%'), pic }); return; }
+        if (!t10) { t10 = true; see.push({ text: `${p === 10 ? who : ''}Find 10%: ${fmt(N)} ÷ 10.`, pic: () => pie({ cuts: lines, hit: one(10) }) }); }
+        else if (p === 10) see.push({ text: `${who}10% is 1 tenth.`, pic });
+        const n = Math.floor(p / 10); if (n > 1) see.push({ text: who + mul(n * 10, n, '10%'), pic });
+        if (p === 5) see.push({ text: `${who}5% is half of 10%. Divide by 2.`, pic }); else if (p % 10) see.push({ text: `${who}Add half of 10% for the last 5%.`, pic }); });
+      if (mode === 'diff') see.push({ text: 'Subtract the 2 numbers.', pic: () => pie({ ring: tg }) }, { text: `So write how many more chose ${nm[0]}.`, pic: () => pie({ ring: tg }) });
+      else see.push({ text: many ? `So write how many chose ${cmdList(nm)}.` : `So write how many ${unit} ${what}.`, pic: () => pie({ ring: tg }) });
+      return ret(mode === 'diff' ? 'difference' : 'part', make, see, { text: `The whole is ${fmt(N)}. ${cmdList(tg.map(i => `${S[i].name} is ${S[i].pct}%`))}. Find 1 ${P3} first: ${fmt(N)} ÷ ${base}.`, pic: see[1].pic });
     }
     // the whole from a part: 1 of k equal parts (p of 100%) is worth v; z: the card's sector (its color) or null
     function pcWhole(k, p, v, what, z) {
       const c = z ? z.col : PC_COL[0], nm = z ? `The ${z.name.toLowerCase()} part is ${p}:` : `A ${p} part is`;
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}. Put ${v} counters on 1 piece.`, pic: () => pcEq(k, { fill: [0], col: c, lab: i => i ? '' : v }) },
-        { text: 'Put the same on each of the other pieces. Count all the counters: that is the whole.' }];
+      const cl = i => i ? '#fff' : c, pvT = v >= 10 ? ', with place value counters' : '';
+      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}.`, pic: () => pcPieces(k, { col: cl }) }, { text: `Put ${v} on 1 piece${pvT}.`, pic: () => pcPieces(k, { col: cl, ctr: i => i ? 0 : v }) },
+        { text: 'Put the same on each of the other pieces. Count all the counters: that is the whole.', pic: () => pcPieces(k, { col: cl, ctr: () => v }) }];
       const see = [{ text: `${nm} 1 of ${k} equal parts. ${k} × ${p} = 100%, the whole.`, pic: () => pcEq(k, { fill: [0], col: c, ring: [0], lab: i => i ? '' : v }) },
         { text: `Each part is worth the same: ${v}.`, pic: () => pcEq(k, { fill: [0], col: c, lab: () => v }) },
-        { text: `So multiply ${v} × ${k} and write ${what}.` }];
+        { text: `Multiply ${v} × ${k}.` }, { text: `So write ${what}.` }];
       return ret('whole', make, see, { text: `${p} is 1 of ${k} equal parts. Each part is worth ${v}.`, pic: see[1].pic });
     }
     // another part from a part: the p% part is worth v; find the q% part (k = 100 / p equal parts)
     function pcFromPart(k, p, v, q) {
       const r = q / p, ring = [...Array(r).keys()];
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}%. Put ${v} counters on 1 piece.`, pic: () => pcEq(k, { fill: [0], lab: i => i ? '' : v }) },
-        { text: `${q}% is ${r} pieces. Put ${v} on each of the ${r} pieces and count them.` }];
+      const cl = i => i < r ? PC_COL[0] : '#fff';
+      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}%.`, pic: () => pcPieces(k, { col: () => '#fff' }) }, { text: `Put ${v} counters on 1 piece.`, pic: () => pcPieces(k, { col: i => i ? '#fff' : PC_COL[0], ctr: i => i ? 0 : v }) },
+        { text: `${q}% is ${r} pieces. Put ${v} on each of the ${r} pieces. Count them all.`, pic: () => pcPieces(k, { col: cl, ctr: i => i < r ? v : 0 }) }];
       const see = [{ text: `The ${p}% part is worth ${v}.`, pic: () => pcEq(k, { fill: [0], ring: [0], lab: i => i ? '' : v }) },
-        { text: `${q}% is ${r} lots of ${p}%: ${r} × ${p}% = ${q}%. Each of those parts is worth ${v}.`, pic: () => pcEq(k, { fill: ring, ring, lab: i => i < r ? v : '' }) },
-        { text: `So multiply ${v} × ${r} and write the number in the ${q}% part.` }];
-      return ret('part-from-part', make, see, { text: `${q}% is ${r} lots of ${p}%. Each one is worth ${v}.`, pic: see[1].pic });
+        { text: `${q}% is ${r} times ${p}%. Each of those ${r} parts is worth ${v}.`, pic: () => pcEq(k, { fill: ring, ring, lab: i => i < r ? v : '' }) },
+        { text: `Multiply ${v} × ${r}.` }, { text: `So write the number in the ${q}% part.` }];
+      return ret('part-from-part', make, see, { text: `${q}% is ${r} times ${p}%. Each one is worth ${v}.`, pic: see[1].pic });
     }
   } });
 
