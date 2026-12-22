@@ -30923,18 +30923,54 @@
    "post": "<h4>Introduce</h4><p>In this problem we find 1 interval.</p><h4>Teaching point</h4><p>4 in",
    "add": [
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 1000,
-     "step": 250,
-     "labels": "ends",
-     "marks": [
-      {
-       "at": 250,
-       "show": "?",
-       "answer": 250
-      }
-     ]
+     "k": "datatable",
+     "cols": [
+      "mL"
+     ],
+     "rows": [
+      "4 spaces",
+      "1 space"
+     ],
+     "data": [
+      [
+       "1,000"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "On the scale",
+     "work": {
+      "do": "table",
+      "head": [
+       "On the scale",
+       "mL"
+      ],
+      "rows": [
+       [
+        "4 spaces",
+        "1,000 mL"
+       ],
+       [
+        "1 space",
+        "250 mL@1"
+       ]
+      ],
+      "hl": [
+       0,
+       0,
+       1
+      ],
+      "say": [
+       "Count the spaces up to 1 L: {4 spaces}. 1 L is 1,000 mL.",
+       "The 4 spaces are equal. So share: |1,000 ÷ 4|.",
+       "1,000 ÷ 4 = 250. Each space is [250 mL]. // Equal spaces share the 1,000 mL. // Each space is *250 mL*."
+      ],
+      "eq": [
+       "1,000 mL ÷ 4 =",
+       "250 mL"
+      ]
+     }
     }
    ]
   }
