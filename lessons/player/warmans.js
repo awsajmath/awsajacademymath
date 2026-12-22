@@ -11,7 +11,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let P = null, tries = 0;
   const CSS = '.wcell.wshow .jbox .kd.ans{visibility:visible!important}.wcell .wansv{display:none}' +
-    '.wcell.wshow .wansv{display:block;width:fit-content!important;min-width:0!important;flex:none!important;max-width:60%;position:absolute;left:auto;right:12px;bottom:10px;z-index:3;background:#fff5f5;border:3px solid #C62828;color:#C62828;border-radius:12px;padding:2px 16px;font:700 34px Lexend,Andika,sans-serif;white-space:nowrap}' +
+    '.wcell.wshow .wansv{display:block;width:fit-content!important;min-width:0!important;flex:none!important;max-width:60%;position:absolute;left:auto;right:12px;bottom:10px;z-index:3;background:#fff5f5;border:3px solid #C62828;color:#C62828;border-radius:12px;padding:2px 16px;font:700 34px/1.15 Lexend,Andika,sans-serif;text-align:center}' +
     '@media print{.wcell .wansv{display:none!important}}';
   function setup() {
     const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);

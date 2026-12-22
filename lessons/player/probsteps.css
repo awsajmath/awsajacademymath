@@ -246,7 +246,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-bar{display:inline-flex;gap:.3em}
 .ps-layer.ps-new .ps-bar i{display:block;width:2.2em;height:.4em;border-radius:.2em;background:#D5DEF0}
 .ps-layer.ps-new .ps-bar i.ps-on{background:#1565C0}
-.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#7A8494;font-size:calc(var(--psf) * .66);line-height:1.35}
+.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#67717F;font-size:calc(var(--psf) * .66);line-height:1.35}
 .ps-layer.ps-new .ps-prev:empty{display:none}
 .ps-layer.ps-new .ps-prev li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ps-layer.ps-new .ps-pn{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;border-radius:50%;border:2px solid #A9B3C1;font-size:.8em;font-weight:800}
