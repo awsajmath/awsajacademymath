@@ -38,12 +38,13 @@
   }
   const qKey = (C, i) => C[i].iq ? 'i' + i : 'o' + i;
   const def = {
-    key: 'ruletable', title: 'Rule table', icon: '⇢', place: 'tab', kit: 'Table', ctrlAt: 'under', headH: 0, winId: 'p-ruletable',
+    key: 'ruletable', title: 'Rule table', icon: '⇢', place: 'tab', kit: 'Table', ctrlAt: 'under', fluid: 'both', headH: 0, winId: 'p-ruletable',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg) {
       const ins = (Array.isArray(cfg.inputs) ? cfg.inputs : W4.list(cfg.inputs)).slice(0, 10), outs = Array.isArray(cfg.outputs) ? cfg.outputs.slice(0, 10) : [];
       const s = { rule: String(cfg.rule != null ? cfg.rule : '+ 3'), ins: ins.length ? ins : [1, 2, 3, 4], outs: [], hideRule: !!cfg.hideRule, answer: cfg.answer != null ? cfg.answer : null, answers: Array.isArray(cfg.answers) ? cfg.answers : null, hid: [], rev: {} };
       s.outs = s.ins.map((_, i) => outs[i] == null || outs[i] === '' ? null : outs[i]);
+      if (!s.hideRule && window.AwsajRule && window.AwsajRule.asks()) s.hideRule = true; // "Find the rule": the machine must not say it
       if (!s.hideRule) s.rev.rule = true;
       return s;
     },
@@ -90,6 +91,7 @@
       let hit = false; cfg.outputs = cfg.outputs.map(v => { if (!hit && v != null && v !== '' && !W4.isQ(v) && A.hit(num(v))) { hit = true; return '?'; } return v; });
       return cfg;
     },
+    demo(ctx, P) { const s = JSON.parse(ctx.start || 'null'), R = window.AwsajRule; if (!s || !R || !window.AwsajSM) return null; const o = W4.isQ(s.rule) ? [] : W4.parseRule(s.rule); return R.demo(ctx, { ops: o.length ? o : null, ins: s.ins, outs: s.outs.map(v => v == null ? '?' : v), hide: s.hideRule }, P); },
     // Show steps: a column a step, left to right, the column lit: a given column checks the rule, a "?" box is worked out
     // with it (backwards for a "?" In); then the rule when it is hidden. Many columns: only the ones with a "?" box
     steps(ctx) {
@@ -111,6 +113,7 @@
     },
     summary: ctx => { const s = ctx.s, C = cells(s); return { rule: s.rule, ins: C.map(c => c.iv), outs: C.map(c => c.ov), shown: Object.keys(s.rev).filter(k => s.rev[k]).sort(), hidden: s.hid.slice(), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return window.AwsajRule.draw(ctx, ctx.s.dm);
       const { s, v } = ctx, C = cells(s), G = geo(s), sel = ctx.sel || {}, w = G.cw, rs = ctx.shown('rule'), rt = rs ? ruleTxt(s) : 'Rule: ?', M = G.MX, cy = RY + RH / 2;
       let g = W2.arrow(M - 250, cy, M - 168, cy, { w: 6, head: 20 }) + W2.arrow(M + 168, cy, M + 250, cy, { w: 6, head: 20 });
       g += `<g data-rule="1"><rect class="w4-mach${sel.rule ? ' hi' : ''}${rs ? '' : ' q'}" x="${M - 160}" y="${RY}" width="320" height="${RH}" rx="20"${s.col.rule ? ` style="fill:${s.col.rule}"` : ''}/>${W4.txt(M, cy + 2, rt, W4.fitSize(rt, 300, 46), rs ? 'w4-t' : 'w4-tq')}</g>`;

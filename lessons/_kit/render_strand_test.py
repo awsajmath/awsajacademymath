@@ -45,7 +45,7 @@ YOUNG = {'PK', 'K', 'G1', 'G2'}     # bare sums keep the lesson's answer boxes: 
 def plan_grade(s, r, drop=()):
     g = r['grade']
     R = dict(sid=s['id'], strand=s['name'], name=s['name'], grade=g, steps=r['steps'], slug=f'strand-{s["id"]}', uid=f'STRAND.{s["id"]}.{g}')
-    RR.register(R['uid'], R, 'strand', 'Strand placement test', R['slug'])
+    RR.register(R['uid'], R, 'strand', 'Strand assessment', R['slug'])
     RU.SALT = f'strand|{R["uid"]}|'
     steps = r['steps']
     crit = [st for st in steps if st.get('critical')]
@@ -214,9 +214,9 @@ def booklet(s, grades, form, key):
         g = G['grade']
         hint = 'Stop after 2 grades missed in a row.' if key else '3 questions.'
         secs.append(('sec-grade', RU.GNAME[g], hint, RT.GRADE_COLOR[g], G['forms'][form]))
-    title = f'Strand placement test: {H.escape(s["name"])}'
+    title = f'Strand assessment: {H.escape(s["name"])}'
     sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]} · Awsaj Academy'
-    foot = f'Strand placement test · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
+    foot = f'Strand assessment · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
     score = ''.join(f'<span class="sc"><b>{G["grade"]}</b> <span class="sbox"></span>/ {len(G["forms"][form])}</span>' for G in grades)
     return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, True, score + '<span class="ra">Read any question aloud.</span>')
 
@@ -249,10 +249,10 @@ def notes(s, grades, form):
             f'<li>Every question is a problem from a key (critical) step of that grade on the strand pathway, drawn the same way, with new numbers.</li></ul>')
     cols = ''.join(f'<th>{g}<br>/ 3</th>' for g in have)
     body = ''.join(f'<tr><td class="nm"></td><td></td>{"<td></td>" * (len(have) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
+    rec = (f'<div class="pg"><h1>Strand assessment: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
            f'stop after 2 grades missed in a row. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student '
            f'(first name or number)</th><th>Grade</th>{cols}<th>Working level</th><th>Grades below</th></tr>{body}</table></div>')
-    return (f'<h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
+    return (f'<h1>Strand assessment: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
             f'CCSS, source lessons, read-aloud</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 

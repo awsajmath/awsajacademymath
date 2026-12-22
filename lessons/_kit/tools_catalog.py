@@ -218,6 +218,9 @@ T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 qu
 T('clock', 'Clock', T1, 'Analog clock with draggable hands; digital tap-to-show; start and end time with the time between.',
   'telling time to hour/half/5 min/1 min, elapsed time', '1.MD.B.3, 2.MD.C.7, 3.MD.A.1', '1-3',
   'time ("3:45"), to (end time), digital, hands', {'time': '9:20', 'to': '9:45'})
+T('rounding', 'Rounding', 'tk/rounding.js', 'The number written big: the digit in the place is circled, its neighbor underlined, the rule "5 or more, up the score / 4 or less, let it rest" with the part that fits lit up, a mountain, a place value chart where every digit to the right becomes 0, and a number line check. Table: any number rounded to every place. Estimates: round each number, then + − × ÷. Animated Show me and Try it.',
+  'rounding whole numbers and decimals to any place, several numbers or places, "which numbers round to", true/false rounding, estimating a sum, difference, product or quotient', '3.NBT.A.1, 4.NBT.A.3, 5.NBT.A.4, 3.OA.D.8, 4.OA.A.3', '2-5',
+  'n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen', {'n': '6,482', 'to': 100})
 T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
   'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
   'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
@@ -373,7 +376,7 @@ P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5
   'the edges to walk round (perimeter, each side highlighted as it is added). "Split" draws a line to cut an L-shape into '
   'two rectangles (area = 4 × 3 + 2 × 5). Missing side lengths as "?" worked out from the opposite sides. Same area, '
   'different perimeter (drag to reshape).',
-  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units',
+  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units, walk (true: Walk the edge, not the geoboard)',
   {'sides': [6, 4, 2, 2, 4, 2], 'show': 'both', 'unknown': 5},
   'Tiles on a table and string around them → the shape on squares → area and perimeter calculations.',
   near='areatiles, grid')
@@ -627,7 +630,7 @@ PLACE = {
              'coins', 'money', 'pb_arrowcards' if 'pb_arrowcards' in EXISTING else 'arrowcards', 'barbuilder', 'objects', 'barchart', 'bargraph',
              'unitmeasure', 'convert', 'tally', 'datatable', 'doublenumberline', 'sorter', 'functionmachine', 'paperfold',
              'countmat', 'zoomline', 'shapes2d'],
-    'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
+    'split': ['rounding', 'base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
               'calendar', 'jug', 'scale', 'thermometer', 'symmetry', 'picturegraph'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],

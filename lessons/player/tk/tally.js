@@ -21,6 +21,50 @@
   }
   const fives = n => { const a = []; for (let k = 5; k <= n; k += 5) a.push(k); if (n % 5 || !n) a.push(n); return a.join(', '); };
   const tot = s => s.cnt.reduce((a, b) => a + b, 0);
+/*DM*/
+  /* ---------------- Show me (Tim, 22 Dec): the questions about the chart, worked by AwsajDataQ (tk/barchart.js): count a row in
+     5s then 1s, how many more, in all, the most / the least, draw the marks. Each row's marks are ringed and counted in turn. */
+  const SM = window.AwsajSM, dq = () => window.AwsajDataQ, DW = 620;
+  function planOf(s, I) {
+    const DQ = dq(); if (!DQ || !I) return null; const { a, o, y } = SM, E = TK.EQ, Q = I.low, n = s.cnt[0], one = s.cats.length === 1, id = '0_0', nums = I.ans, okN = v => nums.includes(v) || !I.exact && TK.numsIn(I.how.join(' ; ').replace(/(\d)\.(\d)/g, '$1. $2')).includes(v), hd = t => `<span class="eq-op">${TK.util.esc(t)}</span><span class="eq-op">=</span>`;
+    // one row of marks: count them, or draw them
+    if (one && n > 0 && !/true|false|is \w+ right|circle/.test(Q)) { const g5 = Math.floor(n / 5), r1 = n % 5, dr = Q.match(/draw (?:tally marks for |the tally marks for )?.*?(\d+)/);
+      if (dr && +dr[1] === n && /tally/.test(Q)) return { kind: 'draw', eq: d => `${hd('Marks for ' + n)}${E.a(n, d)}`, L: [{ say: `We need ${y(n)} marks. 1 gate is 5.`, D: { set: { [id]: 0 } } }, g5 && { say: `Draw ${o(g5 + (g5 > 1 ? ' gates' : ' gate'))}: ${DQ.five(g5 * 5)}.`, D: { set: { [id]: g5 * 5 }, runs: [id], col: { [id]: 'o' } } }, { say: `${r1 ? `Draw ${r1} more. ` : ''}That is ${a(n)}.` + SM.end(`${g5 ? `${g5} × 5 ${r1 ? `+ ${r1} ` : ''}= ${n}.` : 'Each mark is 1.'}`, `<b>${n}</b> marks in all.`), D: { set: { [id]: n }, runs: [id], col: { [id]: 'o' }, lab: { [id]: 1 } } }].filter(Boolean) };
+      if (/count|how many|tally marks/.test(Q) && okN(n)) return { kind: 'count', eq: d => `${hd(/^tally$/i.test(s.cats[0]) ? 'Total' : s.cats[0])}${E.a(n, d)}`, L: [{ say: g5 ? 'Look for the gates. 1 gate is 5 marks.' : 'Each mark is 1.', D: {} }, { say: `${g5 ? `Count the gates in 5s${r1 ? ', then the single marks in 1s' : ''}` : 'Count the marks'}: ${o(DQ.five(n))}.`, D: { runs: [id], col: { [id]: 'o' } } }, { say: `There are ${a(n)}.` + SM.end(`${g5 ? `${g5} × 5 ${r1 ? `+ ${r1} ` : ''}= ${n}.` : 'Each mark is 1.'}`, `There are <b>${n}</b>.`), D: { runs: [id], col: { [id]: 'o' }, lab: { [id]: 1 } } }] };
+      if (!/find|how many|draw|complete/.test(Q) && !(/^count the tally marks\.?$/.test(Q.trim()) && TK.numsIn(I.tp || '').includes(n))) return null; }
+    // marks to draw on an empty chart; the gate is 5; a count with no answer written on the slide
+    { const m = Q.match(/show (\d+) with tally marks/), k = m && +m[1], mk = (v, S) => ({ set: { [id]: v }, col: { [id]: 'o' }, runs: v ? [id] : [], ...S }); if (one && k > 4 && k < 30) { const g5 = Math.floor(k / 5), r1 = k % 5; return { kind: 'draw', eq: d => `${hd('Marks for ' + k)}${E.a(`${g5} gate${g5 > 1 ? 's' : ''}${r1 ? ` and ${r1}` : ''}`, d)}`, L: [{ say: `We need ${y(k)} marks. 1 gate is 5.`, D: mk(0) }, { say: `Draw ${o(g5 + (g5 > 1 ? ' gates' : ' gate'))}: ${DQ.five(g5 * 5)}.`, D: mk(g5 * 5) }, { say: `${r1 ? `Draw ${r1} more: ${Array.from({ length: r1 }, (_, i) => g5 * 5 + i + 1).join(', ')}. ` : ''}That is ${a(k)}.` + SM.end(`${g5} × 5 ${r1 ? `+ ${r1} ` : ''}= ${k}.`, `${g5} gate${g5 > 1 ? 's' : ''}${r1 ? ` and <b>${r1} more</b>` : ''}.`), D: mk(k, { lab: { [id]: 1 } }) }] }; }
+      if (one && n === 6 && /1 gate and 1 more mark is 5/.test(Q) && /^no\b/i.test(I.answer)) return { kind: 'claim', eq: d => `${E.g(5)}${E.op('+')}${E.g(1)}<span class="eq-op">=</span>${E.a(6, d)}`, L: [{ say: `1 gate is ${o('5 marks')}. Count them.`, D: mk(5) }, { say: `1 more mark: ${o(5)} + 1 = ${a(6)}.`, D: mk(6) }, { say: `It is ${a(6)}, not 5. ${I.claim ? I.claim.who + ' is not right. ' : ''}${a('No')}.` + SM.end('The gate is already 5.', '5 and 1 more is <b>6</b>.'), D: mk(6, { lab: { [id]: 1 }, foot: { t: '5 + 1 = 6', c: 'a' } }) }] };
+      if (one && n > 0 && (/^(?:.*★ ?)?count the tally marks\.?$/.test(Q.trim()) && !I.exact || /circle all the 50 dh coins/.test(Q) && okN(n))) { const co = /coins/.test(Q); return { kind: 'count', eq: d => `${hd(co ? s.cats[0] : 'Total')}${E.a(n, d)}`, L: [{ say: co ? `Make 1 mark for each ${o(s.cats[0])} coin you circle.` : 'Look for the gates. 1 gate is 5 marks.', D: co ? mk(0) : {} }, { say: `${co ? 'Count' : 'Count in 5s, then in 1s'}: ${o(DQ.five(n))}.`, D: mk(n) }, { say: `There are ${a(n)}.` + SM.end(n < 5 ? 'Each mark is 1.' : `${Math.floor(n / 5)} × 5 + ${n % 5} = ${n}.`, `There are <b>${n}</b>${co ? ' coins' : ''}.`), D: mk(n, { lab: { [id]: 1 } }) }] }; } }
+    return DQ.plan({ cats: s.cats, A: s.cnt, B: null, series: [], view: 'tally', key: 1, step: 0 }, I);
+  }
+  function drawDm(ctx, D) {
+    const DQ = dq(), { PAL, txt, box, nf } = DQ, s = ctx.s, n = s.cats.length, V = i => { const id = '0_' + i; return D.set && D.set[id] != null ? D.set[id] : s.cnt[i]; }, ft = D.foot ? 60 : 0, solo = n === 1 && /^tally$/i.test(s.cats[0]), nx = solo ? 14 : Math.min(200, Math.max(...s.cats.map(c => c.length)) * 15 + 22), rh = Math.min(n === 1 ? 170 : 100, (316 - ft) / n), mx = Math.max(6, ...s.cnt, ...s.cats.map((_, i) => V(i))), gw = m => Math.floor(m / 5) * 5.6 + m % 5, u = Math.min(n === 1 ? 34 : 24, rh * 0.32, (DW - nx - 92) / gw(mx)), H = n * rh + 10 + ft;
+    const xo = (i, k) => nx + 12 + (Math.floor((k - 1) / 5) * 5.6 + (k - 1) % 5) * u;      // the k-th mark of a row
+    let g = '';
+    s.cats.forEach((c, i) => { const id = '0_' + i, y = 4 + i * rh, hot = (D.runs || []).includes(id), v = V(i), cc = D.col && D.col[id], P = PAL[cc || 'n'], hh = rh * (hot ? 0.56 : 0.6), y1 = y + rh - 8, y0 = y1 - hh, sw = Math.max(4, u * 0.2);
+      if (cc) g += `<rect data-rowbg="${id}" x="2" y="${(y + 1).toFixed(1)}" width="${DW - 4}" height="${(rh - 2).toFixed(1)}" rx="8" fill="${P[2]}"/>`;
+      g += `<line x1="0" y1="${(y + rh).toFixed(1)}" x2="${DW}" y2="${(y + rh).toFixed(1)}" stroke="#cfd6df" stroke-width="2"/>`; if (!solo) g += txt(nx - 10, y + rh / 2, c, Math.min(26, (nx - 14) / (c.length * 0.56)), '', 'end');
+      for (let k = 1; k <= v; k++) { const x = xo(i, k), gate = k % 5 === 0, a = xo(i, k - 4), last = Math.floor(v / 5) * 5; g += gate ? `<line data-mk="${id}" data-k="${k}" x1="${(a - u * 0.35).toFixed(1)}" y1="${(y1 - hh * 0.12).toFixed(1)}" x2="${(a + u * 3.35).toFixed(1)}" y2="${(y0 + hh * 0.12).toFixed(1)}" stroke="${cc ? P[1] : '#1d2733'}" stroke-width="${sw}" stroke-linecap="round"/>` : `<line data-mk="${id}" data-k="${k}" x1="${x.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="${cc ? P[1] : '#1d2733'}" stroke-width="${sw}" stroke-linecap="round"/>`;
+        if (hot && (gate || k > last)) { const t = String(k), few = k > last && v - last > 1 && k > 9; g += txt(gate ? a + u * 1.5 : x, y0 - 12, t, few ? Math.min(22, u * 0.78) : Math.min(26, rh * 0.32), '', 'middle', `data-run="${id}"`); } }
+      if (D.lab && D.lab[id]) g += box(DW - 42, y + rh / 2, 72, Math.min(48, rh - 8), nf(v), 28, cc || 'n', `data-lab="${id}"`);
+      if (D.ring && D.ring.includes(id)) g += `<rect data-ring="${id}" x="3" y="${(y + 2).toFixed(1)}" width="${DW - 6}" height="${(rh - 4).toFixed(1)}" rx="10" fill="none" stroke="#1857b8" stroke-width="5"/>`;
+      if (D.gap && D.gap[0] === id) { const b = V(+D.gap[1].slice(2)); if (v > b && (b % 5 === 0 || Math.floor(v / 5) === Math.floor(b / 5))) { const x0 = xo(i, b + 1) - u * 0.45 - (Math.floor(b / 5) * 5 !== b && Math.floor(v / 5) * 5 > b ? 0 : 0), x2 = Math.max(xo(i, v) + (v % 5 ? u * 0.45 : -u * 0.6), x0 + u); g += `<rect data-gap="1" x="${x0.toFixed(1)}" y="${(y0 - 3).toFixed(1)}" width="${(x2 - x0).toFixed(1)}" height="${(hh + 8).toFixed(1)}" rx="8" fill="none" stroke="#1857b8" stroke-width="5"/>`; } } });
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${(H).toFixed(1)}" xmlns="${NS}" role="img" aria-label="Tally chart">${g + DQ.foot(D, DW, H)}</svg>`; size(ctx, DW, H);
+  }
+  // a step's moves: new marks are drawn one by one, a row is counted (its numbers come in one at a time), then the total
+  function moveDm(D, P0) {
+    return (q, svg) => { const P = P0 || {}, all = k => [...svg.querySelectorAll(`[data-${k}]`)], by = (k, id) => svg.querySelector(`[data-${k}="${id}"]`), pv = id => P.set && P.set[id] != null ? P.set[id] : null;
+      if (D.set && P0) Object.keys(D.set).forEach(id => { if (pv(id) !== D.set[id]) { const L = all('mk').filter(e => e.dataset.mk === id && +e.dataset.k > (pv(id) || 0)); if (L.length) q.draw(L, { gap: Math.min(300, 2600 / L.length), ms: 320 }); } }); else if (!P0) { const L = all('mk'); q.draw(L, { gap: Math.min(90, 1500 / Math.max(1, L.length)), ms: 300 }); }
+      const bg = Object.keys(D.col || {}).filter(id => !(P.col && P.col[id])).map(id => by('rowbg', id)).filter(Boolean); if (bg.length) q.fade(bg, { ms: 400 });
+      (D.runs || []).filter(id => !(P.runs || []).includes(id) || pv(id) !== null).forEach(id => { const L = all('run').filter(e => e.dataset.run === id); if (L.length) q.appear(L, { gap: Math.min(600, 3400 / L.length) }); });
+      const lb = Object.keys(D.lab || {}).filter(id => !(P.lab && P.lab[id])).map(id => by('lab', id)).filter(Boolean); if (lb.length) q.appear(lb, { gap: 250 });
+      if (D.gap && !P.gap && by('gap', 1)) q.draw(by('gap', 1), { ms: 900 });
+      const rg = (D.ring || []).filter(id => !(P.ring || []).includes(id)).map(id => by('ring', id)).filter(Boolean); if (rg.length) q.draw(rg, { ms: 800 });
+      if (D.foot && !(P.foot && P.foot.t === D.foot.t)) q.fade(by('foot', 1), { ms: 500 });
+      return q; };
+  }
+/*DM*/
   const def = {
     key: 'tally', title: 'Tally chart', icon: '𝍸', place: 'tab', kit: 'Table', headH: 0, winId: 'p-tally',
     winW: (ctx, AWd) => Math.min(AWd * 0.7, 820),
@@ -90,7 +134,9 @@
       for (let j = 0; j < rest; j++) g += `<line class="w4-mk" x1="${xx + j * sp}" y1="${y + 18}" x2="${xx + j * sp}" y2="${y + RH - 26}"${st}/>`;
       return g;
     },
+    demo(ctx, P) { if (!SM || !dq()) return null; return dq().demo(ctx, planOf(JSON.parse(ctx.start || JSON.stringify(ctx.s)), dq().info(P)), moveDm); },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, Hh = this.H(s), sel = ctx.sel || {}, I = (window.AwsajTools2 || {}).ICON || {}, { NW, AW, W } = geo(s);
       let g = `<rect class="w4-th" x="8" y="8" width="${W - 16}" height="${TOP - 14}" rx="10"/>` + W4.txt(8 + NW / 2, TOP / 2 + 1, s.head || (s.cats.length > 1 ? 'Kind' : ''), 24) +
         W4.txt(8 + NW + AW / 2, TOP / 2 + 1, s.table ? 'Number' : 'Tally', 24) + W4.txt(W - 8 - CW / 2, TOP / 2 + 1, 'Total', 24);

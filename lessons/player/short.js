@@ -68,9 +68,9 @@
       res: g => [['warm', 'Warm-up', REVMIN.B[g].warm], ['check', 'Check slides', REVMIN.B[g].check], ['ladder', 'Get ready: 2 problems from 2 grades below', REVMIN.B[g].ladder], ['home', 'Homework: the homework paper + You Do not reached', 0]] },
     C: { name: 'Mixed', line: 'Review does a bit of both: the warm-up, yesterday\'s practice and one Get ready box.',
       res: g => [['warm', 'Warm-up', REVMIN.C[g].warm], ['yday', 'Yesterday\'s practice', REVMIN.C[g].yday], ['ladder1', 'Get ready: 1 problem from 2 grades below', REVMIN.C[g].ladder1], ['home', 'Homework: the homework paper + You Do not reached', 0]] },
-    D: { name: 'Teach + Practice', line: 'Teach first, then practise today\'s lesson: You Do 2-4, Extra Practice, the exit ticket.',
+    D: { name: 'Teach + Practice', line: 'Teach first, then practice today\'s lesson: You Do 2-4, Extra Practice, the exit ticket.',
       line3: 'With 3 groups: the Review / Teach / Practice rotation. Practice is the practice sheet.',
-      note: 'Best one after the other, not as a swap: in a swap, one group would practise before it is taught.',
+      note: 'Best one after the other, not as a swap: in a swap, one group would practice before it is taught.',
       res: g => g === 3 ? [['warm', 'Warm-up', REVMIN.D[3].warm], ['yday', 'Yesterday\'s practice', REVMIN.D[3].yday], ['home', 'Homework: the homework paper + You Do not reached', 0]]
         : [['warm3', 'Warm-up (3 min, at the start)', 3], ['youdo', 'You Do 2-4', 10], ['xp', 'Extra Practice', 6], ['exit', 'Exit ticket', 4]] },
     M: { name: 'My setup', line: 'Tick which parts go in each group. Save it with a name.', res: () => [] }
@@ -183,7 +183,7 @@
       if (g === 3) out.flu = 'practice';
       if (has('xp') && S.xpPages && on('home')) out.xp = 'home';
       if (S.xpSheet && on('home')) out.xps = 'home';
-    } else {                                          // D, 2 groups: teach (with the warm-up), then practise
+    } else {                                          // D, 2 groups: teach (with the warm-up), then practice
       if (on('warm3')) out.warm = 'teach';
       rows.filter(r => r.youdo > 1).forEach(r => { out[r.id] = r.youdo <= 4 ? (on('youdo') ? 'practice' : '') : 'home'; });
       if (has('exit')) out.exit = on('exit') ? 'practice' : '';
@@ -630,7 +630,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     });
     return h + '</div>';
   }
-  // the green box: what was not reached, what goes home, what to practise
+  // the green box: what was not reached, what goes home, what to practice
   function homeHtml(pl) {
     const H = homework(pl);
     const lvl = S.lvl === 'support' ? 'Support' : 'Core';

@@ -453,10 +453,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 4",
+       "answer": "7; 8",
        "accept": [
-        "7; 4",
-        "7, 4"
+        "7; 8",
+        "7, 8"
        ],
        "paper_answer": "60 ÷ 8 = 7 r 4",
        "answer_full": "60 ÷ 8 = 7 r 4. Round up: 8 trips.",
