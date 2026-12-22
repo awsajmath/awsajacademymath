@@ -313,5 +313,379 @@
    "120° is obtuse."
   ],
   "answer": "120° is obtuse."
+ },
+ "wedo-3": {
+  "goal": "We find: how many people chose red.",
+  "steps": [
+   "10% of 300: 300 ÷ 10 = 30.",
+   "20% is 2 parts of 10%.",
+   "So 2 × 30 = 60. Circle b) 60."
+  ],
+  "why": "20% means 20 out of every 100 people, not 20 people.",
+  "say": [
+   "10% of 300 is 30.",
+   "20% is 2 parts.",
+   "60 people chose red."
+  ],
+  "answer": "60 people chose red. The answer is b) 60.",
+  "pic": {
+   "fp": "1x83jhn",
+   "make": [
+    [
+     "Take 30 counters. Each counter is 10 people. That is 300 people.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 30
+       }
+      ]
+     }
+    ],
+    [
+     "Share them into 10 equal groups. Each group is 10% of the people: 30 people.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 3,
+      "c": "g",
+      "names": "10%"
+     }
+    ],
+    [
+     "Red is 20%. Take 2 groups. Count the people.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 3,
+      "c": "g",
+      "names": [
+       "red",
+       "red",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%",
+       "10%"
+      ],
+      "ring": [
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The pie chart shows 300 people. Red is 20% of the circle.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          20,
+          "20%",
+          "r"
+         ],
+         [
+          80,
+          "",
+          "w"
+         ]
+        ],
+        "t": "300 people"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar for 300. Cut it into 10 equal parts. 10% is 300 ÷ 10 = 30.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         30,
+         "30",
+         "o"
+        ],
+        "top": "300 people",
+        "under": [
+         [
+          0,
+          0,
+          "10%"
+         ]
+        ],
+        "shade": 0
+       }
+      ]
+     }
+    ],
+    [
+     "20% is 2 parts. Color 2 parts red.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         30,
+         "30",
+         "r"
+        ],
+        "top": "300 people",
+        "under": [
+         [
+          0,
+          1,
+          "20%"
+         ]
+        ],
+        "shade": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 red parts. Circle how many chose red.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          10,
+          30,
+          "30",
+          "r"
+         ],
+         "top": "300 people",
+         "under": [
+          [
+           0,
+           1,
+           "red = ?"
+          ]
+         ],
+         "shade": 2
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 20",
+        "b) 60",
+        "c) 30",
+        "d) 150"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does 25% mean 25 people here?",
+  "steps": [
+   "25% is 1 of 4 equal parts of the total.",
+   "The total is 120 people, not 100 people.",
+   "Divide the total by 4.",
+   "So 120 ÷ 4 = 30. Circle False. 25% of 120 = 30 people."
+  ],
+  "why": "25% means 25 out of every 100. It is a part of the total.",
+  "say": [
+   "25% is a fourth of the total.",
+   "120 ÷ 4 = 30.",
+   "It is false."
+  ],
+  "answer": "False. 25% of 120 = 30 people, not 25.",
+  "pic": {
+   "fp": "1lnkrbf",
+   "make": [
+    [
+     "Make 120 people with 12 counters of 10.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 12
+       }
+      ]
+     }
+    ],
+    [
+     "Share them into 4 equal groups. Each group is 25%.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 3,
+      "c": "g",
+      "names": "25%"
+     }
+    ],
+    [
+     "Each counter is 10 people. Count 1 group in tens. Is it 25 people?",
+     {
+      "+": 1,
+      "ring": [
+       0
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The circle is 120 people. 25% is 1 of 4 equal parts.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          25,
+          "25%",
+          "o"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "t": "120 people"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar for 120. Cut it into 4 equal parts. Color 1 part: 25%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         30,
+         "",
+         "o"
+        ],
+        "top": "120 people",
+        "under": [
+         [
+          0,
+          0,
+          "25%"
+         ]
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Nasser says 25 people. Draw 25 under it. Is it as long as the colored part?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         30,
+         "",
+         "o"
+        ],
+        "top": "120 people",
+        "under": [
+         [
+          0,
+          0,
+          "25%"
+         ]
+        ],
+        "shade": 1
+       },
+       {
+        "parts": [
+         [
+          25,
+          "25",
+          "g"
+         ]
+        ],
+        "lab": null
+       }
+      ]
+     }
+    ],
+    [
+     "So find 120 ÷ 4 for 1 part. Then circle True or False.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          30,
+          "?",
+          "o"
+         ],
+         [
+          30,
+          "",
+          "w"
+         ],
+         [
+          30,
+          "",
+          "w"
+         ],
+         [
+          30,
+          "",
+          "w"
+         ]
+        ],
+        "top": "120 people",
+        "under": [
+         [
+          0,
+          0,
+          "25%"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          25,
+          "25",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

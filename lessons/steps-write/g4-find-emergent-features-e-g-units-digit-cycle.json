@@ -91,5 +91,69 @@
    "The next number is 10."
   ],
   "answer": "10"
+ },
+ "pre-1": {
+  "goal": "We find: the units digit of 274.",
+  "steps": [
+   "274 is 2 hundreds, 7 tens and 4 ones.",
+   "The units digit is the ones digit. It is the last digit.",
+   "So the units digit is 4."
+  ],
+  "why": "Units means ones. The ones place is the last place in a whole number.",
+  "say": [
+   "Units means ones.",
+   "Look at the last digit.",
+   "The units digit is 4."
+  ],
+  "answer": "The units digit of 274 is 4.",
+  "pic": {
+   "fp": "1eqt9wa",
+   "see": [
+    [
+     "Write 274 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "274"
+      ]
+     }
+    ],
+    [
+     "Units is another name for ones. Find the O column: ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "274"
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "So write the digit in the ones column.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "274"
+       ],
+       "hl": [
+        "O"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "units digit = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

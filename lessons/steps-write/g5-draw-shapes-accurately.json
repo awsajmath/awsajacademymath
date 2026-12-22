@@ -190,5 +190,1295 @@
    "The top angle is 50°."
   ],
   "answer": "The top angle is 50° (180 − 65 − 65 = 50)."
+ },
+ "ido-2": {
+  "goal": "We find: the 3rd angle of the triangle. Then we check the drawing.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "Take away the first angle: 180 − 30 = 150.",
+   "Take away the second angle.",
+   "So 150 − 80 = 70. The 3rd angle should measure about 70°."
+  ],
+  "why": "The 3 corners of a triangle fill a straight line.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "I take away 30 and 80.",
+   "I measure to check."
+  ],
+  "answer": "The 3rd angle is 70°.",
+  "pic": {
+   "fp": "17hf2v6",
+   "make": [
+    [
+     "Cut out your paper triangle. It has angles of 30° and 80°. Mark the 3 corners.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          5.445622407287714,
+          3.144031562752619
+         ]
+        ],
+        "c": "y",
+        "ang": [
+         "30°",
+         "80°",
+         "?"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put a protractor on the top corner. Read the size of the 3rd angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        70,
+        "?",
+        "p"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "Now check. Tear off the 3 corners. Put them side by side.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        30,
+        "30°",
+        "o"
+       ],
+       [
+        80,
+        "80°",
+        "g"
+       ],
+       [
+        70,
+        "?",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "They fill a straight line: 180°. If there is a gap, measure and draw again.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        30,
+        "30°",
+        "o"
+       ],
+       [
+        80,
+        "80°",
+        "g"
+       ],
+       [
+        70,
+        "?",
+        "p"
+       ]
+      ],
+      "turn": 180
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw your triangle. Write the 2 angles you know: 30° and 80°.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          5.445622407287714,
+          3.144031562752619
+         ]
+        ],
+        "c": "y",
+        "ang": [
+         "30°",
+         "80°",
+         "?"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The 3 angles make 180°. Draw a bar for 180° and mark 30°. 180 − 30 = 150 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180°",
+        "parts": [
+         [
+          30,
+          "30°",
+          "o"
+         ],
+         [
+          150,
+          "150°",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark 80° next. The last part of the bar is the 3rd angle.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180°",
+        "parts": [
+         [
+          30,
+          "30°",
+          "o"
+         ],
+         [
+          80,
+          "80°",
+          "g"
+         ],
+         [
+          70,
+          "?",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take 80 away from 150. Then measure the top angle. Is it the same number?",
+     "="
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 180 − 30 − 80.",
+  "steps": [
+   "Take away 30 first: 180 − 30 = 150.",
+   "Then take away 80.",
+   "So 150 − 80 = 70. 180 − 30 − 80 = 70."
+  ],
+  "why": "We take away one number at a time, from left to right.",
+  "say": [
+   "180 minus 30 is 150.",
+   "Then I take away 80."
+  ],
+  "answer": "180 − 30 − 80 = 70.",
+  "pic": {
+   "fp": "jd5yoj",
+   "see": [
+    [
+     "Draw a bar for 180.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180",
+        "parts": [
+         [
+          180,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 30. 180 − 30 = 150 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180",
+        "parts": [
+         [
+          30,
+          "30",
+          "o",
+          "x"
+         ],
+         [
+          150,
+          "150",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take away 80 from 150. Write how much is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180",
+        "parts": [
+         [
+          30,
+          "30",
+          "o",
+          "x"
+         ],
+         [
+          80,
+          "80",
+          "g",
+          "x"
+         ],
+         [
+          70,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: can a triangle have angles of 100° and 90°?",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "2 of the angles: 100 + 90 = 190.",
+   "190 is more than 180. There is no space for a 3rd angle.",
+   "So Khawla cannot draw this triangle. Circle False."
+  ],
+  "why": "When 2 angles make 180° or more, the sides never meet.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "100 plus 90 is 190.",
+   "190 is too much."
+  ],
+  "answer": "False: 100 + 90 = 190, and the angles in a triangle add to 180°.",
+  "pic": {
+   "fp": "rz81av",
+   "make": [
+    [
+     "Put a straw on the table for the base. Open the angle tool to 100° at the left end.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          3.132,
+          4.924
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          4.95,
+          0.55
+         ],
+         [
+          4.95,
+          0.55
+         ]
+        ],
+        "c": "o",
+        "t": "100°"
+       }
+      ],
+      "pts": [
+       [
+        4,
+        0,
+        "",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a second straw along that side. Now make 90° at the right end.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          3.132,
+          4.924
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          4.95,
+          0.55
+         ],
+         [
+          4.95,
+          0.55
+         ]
+        ],
+        "c": "o",
+        "t": "100°"
+       },
+       {
+        "p": [
+         [
+          10,
+          0
+         ],
+         [
+          10.0,
+          5.0
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          9.05,
+          0.55
+         ],
+         [
+          9.05,
+          0.55
+         ]
+        ],
+        "c": "g",
+        "t": "90°"
+       }
+      ],
+      "pts": [
+       [
+        4,
+        0,
+        "",
+        "o"
+       ],
+       [
+        10,
+        0,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make both sides longer. Do they get closer or farther apart?",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          2.611,
+          7.878
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          4.95,
+          0.55
+         ],
+         [
+          4.95,
+          0.55
+         ]
+        ],
+        "c": "o",
+        "t": "100°"
+       },
+       {
+        "p": [
+         [
+          10,
+          0
+         ],
+         [
+          10.0,
+          8.0
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          9.05,
+          0.55
+         ],
+         [
+          9.05,
+          0.55
+         ]
+        ],
+        "c": "g",
+        "t": "90°"
+       }
+      ],
+      "pts": [
+       [
+        4,
+        0,
+        "",
+        "o"
+       ],
+       [
+        10,
+        0,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The 3 angles of a triangle make 180°. Draw a bar for 180°.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 100° under it. There is space for 80° more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "Khawla",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          80,
+          "80° left",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw 90° next to 100°. 100 + 90 = 190. Look at the end of the bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "Khawla",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So decide: is there space for a 3rd angle? Circle True or False.",
+     "="
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the triangle that we can draw.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°. 2 angles must make less than 180°.",
+   "a) 90 + 95 = 185. No, it is too much.",
+   "b) 60 + 60 = 120. Yes, 60° is left.",
+   "c) 120 + 70 = 190. No, it is too much.",
+   "So circle b) angles 60° and 60°."
+  ],
+  "why": "There must be some of the 180° left for the 3rd angle.",
+  "say": [
+   "I add the 2 angles.",
+   "Is it less than 180?",
+   "I need space for angle 3."
+  ],
+  "answer": "We can draw b) angles 60° and 60°.",
+  "pic": {
+   "fp": "126rzl1",
+   "make": [
+    [
+     "Make a) with an angle tool. Put 90° at one end of a straw and 95° at the other end.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          4.0,
+          5.0
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          4.95,
+          0.55
+         ],
+         [
+          4.95,
+          0.55
+         ]
+        ],
+        "c": "o",
+        "t": "90°"
+       },
+       {
+        "p": [
+         [
+          10,
+          0
+         ],
+         [
+          10.436,
+          4.981
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          9.05,
+          0.55
+         ],
+         [
+          9.05,
+          0.55
+         ]
+        ],
+        "c": "g",
+        "t": "95°"
+       }
+      ],
+      "pts": [
+       [
+        4,
+        0,
+        "",
+        "o"
+       ],
+       [
+        10,
+        0,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make b): 60° at both ends. Do the sides lean in or out?",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          3.0,
+          5.19615242270663
+         ]
+        ],
+        "c": "y",
+        "ang": [
+         "60°",
+         "60°",
+         "?"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Make c): 120° and 70°. Make the sides longer. Will they meet?",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          4,
+          0
+         ],
+         [
+          1.5,
+          4.33
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          4.95,
+          0.55
+         ],
+         [
+          4.95,
+          0.55
+         ]
+        ],
+        "c": "o",
+        "t": "120°"
+       },
+       {
+        "p": [
+         [
+          10,
+          0
+         ],
+         [
+          8.29,
+          4.698
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          9.05,
+          0.55
+         ],
+         [
+          9.05,
+          0.55
+         ]
+        ],
+        "c": "g",
+        "t": "70°"
+       }
+      ],
+      "pts": [
+       [
+        4,
+        0,
+        "",
+        "o"
+       ],
+       [
+        10,
+        0,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The 3 angles of a triangle make 180°. Draw a) under the 180° bar: 90 + 95 = 185.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "a)",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          95,
+          "95°",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw b): 60 + 60 = 120.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "a)",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          95,
+          "95°",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "b)",
+        "parts": [
+         [
+          60,
+          "60°",
+          "o"
+         ],
+         [
+          60,
+          "60°",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw c): 120 + 70 = 190.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "a)",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          95,
+          "95°",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "b)",
+        "parts": [
+         [
+          60,
+          "60°",
+          "o"
+         ],
+         [
+          60,
+          "60°",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "c)",
+        "parts": [
+         [
+          120,
+          "120°",
+          "o"
+         ],
+         [
+          70,
+          "70°",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the pair that leaves space for a 3rd angle.",
+     "="
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Mo's drawing is not accurate.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "Mo's angles: 30 + 80 + 80 = 190. That is too much.",
+   "Take away the first angle: 180 − 30 = 150.",
+   "So 150 − 80 = 70. The 3rd angle should be 70°, not 80°. Mo drew or measured an angle wrong."
+  ],
+  "why": "The 3 angles must make 180° exactly.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "Mo's angles make 190 degrees.",
+   "That is too much."
+  ],
+  "answer": "180 − 30 − 80 = 70. The 3rd angle should be 70°, not 80°.",
+  "pic": {
+   "fp": "2nywyf",
+   "make": [
+    [
+     "Use a protractor. Draw a triangle with base angles of 30° and 80°. Cut it out.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          5.445622407287714,
+          3.144031562752619
+         ]
+        ],
+        "c": "y",
+        "ang": [
+         "30°",
+         "80°",
+         "?"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Tear off the 3 corners. Put them side by side. They fill a straight line: 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        30,
+        "30°",
+        "o"
+       ],
+       [
+        80,
+        "80°",
+        "g"
+       ],
+       [
+        70,
+        "?",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now try Mo's angles: 30°, 80° and 80°. Do they fit on the straight line?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        30,
+        "30°",
+        "o"
+       ],
+       [
+        80,
+        "80°",
+        "g"
+       ],
+       [
+        80,
+        "80°",
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 30°, 80° and 80°.",
+     {
+      "k": "story",
+      "nums": [
+       "30°",
+       "80°",
+       "3rd angle: 80°"
+      ],
+      "q": "Why is Mo's drawing not accurate?"
+     }
+    ],
+    [
+     "The 3 angles of a triangle must make 180°. Draw a bar for 180°.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Mo's 3 angles under it: 30 + 80 + 80 = 190. Look at the end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "Mo",
+        "parts": [
+         [
+          30,
+          "30°",
+          "o"
+         ],
+         [
+          80,
+          "80°",
+          "g"
+         ],
+         [
+          80,
+          "80°",
+          "r"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw the correct angles: 30°, 80° and the part that is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "180°",
+        "parts": [
+         [
+          180,
+          "3 angles",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "Mo",
+        "parts": [
+         [
+          30,
+          "30°",
+          "o"
+         ],
+         [
+          80,
+          "80°",
+          "g"
+         ],
+         [
+          80,
+          "80°",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "correct",
+        "parts": [
+         [
+          30,
+          "30°",
+          "o"
+         ],
+         [
+          80,
+          "80°",
+          "g"
+         ],
+         [
+          70,
+          "?",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find 180 − 30 − 80. Then tell why Mo's 3rd angle cannot be 80°.",
+     "="
+    ]
+   ]
+  }
  }
 }

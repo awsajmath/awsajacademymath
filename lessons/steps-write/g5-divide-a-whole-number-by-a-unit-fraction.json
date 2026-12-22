@@ -389,5 +389,292 @@
    "There are 18 bowls."
   ],
   "answer": "6 ÷ 1/3 = 18. There are 18 bowls."
+ },
+ "pre-0": {
+  "goal": "We find: how many fourths make 1 whole.",
+  "steps": [
+   "Fourths are 4 equal parts of 1 whole.",
+   "Count them: 1/4, 2/4, 3/4, 4/4.",
+   "So 1 whole = 4 fourths."
+  ],
+  "why": "1 whole cut into 4 equal parts makes 4 fourths.",
+  "say": [
+   "Cut 1 whole into 4 parts.",
+   "1 whole is 4 fourths."
+  ],
+  "answer": "1 whole = 4 fourths (quarters).",
+  "pic": {
+   "fp": "1k705o2",
+   "see": [
+    [
+     "Draw a bar for 1 whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "1 whole",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the same bar again. Cut it into fourths. Every part is 1/4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "1 whole",
+          "w"
+         ]
+        ]
+       },
+       {
+        "n": [
+         4,
+         1,
+         "1/4",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the fourths that make 1 whole. Write that number.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "1 whole",
+          "w"
+         ]
+        ]
+       },
+       {
+        "n": [
+         4,
+         1,
+         "1/4",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 5 ÷ 1/2 and 5 ÷ 1/3, and compare them.",
+  "steps": [
+   "1 whole has 2 halves. 5 wholes have 5 × 2 halves.",
+   "1 whole has 3 thirds. 5 wholes have 5 × 3 thirds.",
+   "Thirds are smaller than halves. More of them fit.",
+   "So 5 ÷ 1/2 = 10 and 5 ÷ 1/3 = 15. Circle 5 ÷ 1/3."
+  ],
+  "why": "Thirds are smaller than halves. More of them fit in 5.",
+  "say": [
+   "10 halves in 5.",
+   "15 thirds in 5.",
+   "Smaller parts, more parts."
+  ],
+  "answer": "5 ÷ 1/2 = 10 and 5 ÷ 1/3 = 15. 5 ÷ 1/3 is greater.",
+  "pic": {
+   "fp": "q1blj1",
+   "make": [
+    [
+     "Take 5 paper strips. Each strip is 1 whole.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        1,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold every strip in halves. Count the parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        2,
+        "1/2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 5 more strips. Fold every strip in thirds. Count the parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        2,
+        "1/2"
+       ],
+       [
+        15,
+        3,
+        "1/3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the parts. Which parts are smaller? Which strips have more parts?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        2,
+        "1/2"
+       ],
+       [
+        15,
+        3,
+        "1/3",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "5 ÷ 1/2 asks: how many halves are in 5 wholes? Draw 5 wholes.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        1,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 1 whole. It has 2 halves. It has 3 thirds. Which parts are smaller?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        2,
+        "1/2"
+       ],
+       [
+        3,
+        3,
+        "1/3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut all 5 wholes. One time in halves, one time in thirds.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        2,
+        "1/2"
+       ],
+       [
+        15,
+        3,
+        "1/3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count 2 halves for each whole. Count 3 thirds for each whole.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         10,
+         2,
+         "1/2"
+        ],
+        [
+         15,
+         3,
+         "1/3",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 2 = ?",
+        "5 × 3 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write both answers. Circle the one with more parts.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         10,
+         2,
+         "1/2"
+        ],
+        [
+         15,
+         3,
+         "1/3",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 ÷ 1/2 = ?",
+        "5 ÷ 1/3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

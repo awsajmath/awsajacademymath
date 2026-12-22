@@ -130,21 +130,146 @@
   "answer": "24 × 1,000 = 24,000."
  },
  "wedo-4": {
-  "goal": "We find: 10 × 10.",
+  "goal": "We decide: is × 10, then × 10 the same as × 20?",
   "steps": [
-   "Write 10 in a place value chart: 1 ten.",
-   "× 10: every digit moves 1 place to the left.",
-   "1 ten becomes 1 hundred.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 10 = 100."
+   "10 × 10 = 100. This means × 10 twice is × 100.",
+   "35 × 10 = 350. Then × 10 again moves the digits 1 more place left.",
+   "Rami's way is 35 × 20 = 700. It is not the same.",
+   "So circle False. 35 × 10 × 10 = 3,500."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "why": "× 10 twice multiplies by 100. It does not add to 20.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 10 = 100."
+   "10 times 10 is 100.",
+   "× 10 twice: 2 places left.",
+   "It is not × 20."
   ],
-  "answer": "10 × 10 = 100."
+  "answer": "False. 35 × 10 × 10 = 3,500, the same as 35 × 100.",
+  "pic": {
+   "fp": "1rx3yrv",
+   "make": [
+    [
+     "Build 35: 3 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 again: move the counters to the yellow columns. Read your number.",
+     {
+      "+": 1,
+      "hl": [
+       "Th",
+       "H"
+      ]
+     }
+    ],
+    [
+     "Now build Rami's 35 × 20 = 700. Is it the same as your number?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Rami adds 10 + 10 = 20. But × 10, then × 10 is 10 × 10 = 100.",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       20
+      ],
+      "names": [
+       "10 × 10",
+       "10 + 10"
+      ]
+     }
+    ],
+    [
+     "35 × 10: every digit moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "35",
+       "350"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 10 again: every digit moves 1 more place left. That is 2 places in all.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "35",
+       "350",
+       "????"
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "Rami's way: 35 × 2 = 70, then 70 × 10 = 700. The digits of 70 move only 1 place.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "35",
+       "70",
+       "700"
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "So compare the 2 ways. Circle True or False, then write 35 × 10 × 10.",
+     {
+      "k": "eq",
+      "rows": [
+       "35 × 20 = 700",
+       "35 × 10 × 10 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 612 × 10 and 612 × 100.",
@@ -246,7 +371,124 @@
    "Write 0 in the ones.",
    "85 × 1,000 = 85,000."
   ],
-  "answer": "1,000 times the size of 85 is 85,000."
+  "answer": "1,000 times the size of 85 is 85,000.",
+  "pic": {
+   "fp": "ksvvn2",
+   "make": [
+    [
+     "Build 85: 8 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 8,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "H": 8,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 again: the counters move 1 more place left. That is × 100.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 8,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 one more time: move the counters to the yellow columns. Read your number.",
+     {
+      "+": 1,
+      "hl": [
+       "TTh",
+       "Th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1,000 = 10 × 10 × 10. × 1,000 is × 10 three times.",
+     {
+      "k": "mach",
+      "in": "85",
+      "ops": [
+       "× 10",
+       "× 10",
+       "× 10"
+      ],
+      "out": "?"
+     }
+    ],
+    [
+     "× 10 one time: every digit moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "85",
+       "850"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 10 two times: 1 more place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "85",
+       "850",
+       "8,500"
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "So do × 10 one more time. Write the number and circle it.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "85",
+       "850",
+       "8,500",
+       "?????"
+      ],
+      "move": [
+       2,
+       3
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: 314 × 1,000.",
@@ -311,7 +553,167 @@
    "× 10 × 10 is × 100.",
    "Three ways work."
   ],
-  "answer": "× 100, × 10 × 10, × 1,000 ÷ 10."
+  "answer": "× 100, × 10 × 10, × 1,000 ÷ 10.",
+  "pic": {
+   "fp": "kepkk8",
+   "make": [
+    [
+     "Build 47, then 4,700 under it. × 100 moves each counter 2 places left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 7
+       },
+       {
+        "Th": 4,
+        "H": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Try × 10 × 10. Move 1 place left, then 1 more. Where do the counters end?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 7
+       },
+       {
+        "H": 4,
+        "T": 7
+       },
+       {
+        "Th": 4,
+        "H": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Try × 20. Double 47 to make 94, then move 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 7
+       },
+       {
+        "T": 9,
+        "O": 4
+       },
+       {
+        "H": 9,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Try × 1,000 ÷ 10. Move 3 places left, then 1 place right.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 7
+       },
+       {
+        "TTh": 4,
+        "Th": 7
+       },
+       {
+        "Th": 4,
+        "H": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 47 and 4,700. Every digit moves 2 places left. This is × 100.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "47",
+       "4,700"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Try × 10 × 10. What comes out?",
+     {
+      "k": "mach",
+      "in": "47",
+      "ops": [
+       "× 10",
+       "× 10"
+      ],
+      "out": "?",
+      "mid": [
+       "470"
+      ]
+     }
+    ],
+    [
+     "Try × 20. It is × 2, then × 10. What comes out?",
+     {
+      "k": "mach",
+      "in": "47",
+      "ops": [
+       "× 2",
+       "× 10"
+      ],
+      "out": "?",
+      "mid": [
+       "94"
+      ]
+     }
+    ],
+    [
+     "Try × 1,000 ÷ 10. What comes out?",
+     {
+      "k": "mach",
+      "in": "47",
+      "ops": [
+       "× 1,000",
+       "÷ 10"
+      ],
+      "out": "?",
+      "mid": [
+       "47,000"
+      ]
+     }
+    ],
+    [
+     "So circle every way that ends at 4,700.",
+     {
+      "k": "cards",
+      "items": [
+       "× 100",
+       "× 10 × 10",
+       "× 20",
+       "× 1,000 ÷ 10"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing numbers.",
@@ -329,37 +731,380 @@
   "answer": "520; 3,060."
  },
  "youdo-7": {
-  "goal": "We find: why the 6 moves one more place each time.",
+  "goal": "We find: why the 6 moves left in the pattern.",
   "steps": [
-   "6 × 10: the 6 moves 1 place left. 60.",
-   "6 × 100 is 6 × 10 × 10: 2 places. 600.",
-   "6 × 1,000 is 3 places. 6,000.",
-   "Each × 10 moves the 6 one more place. 0 holds each empty place.",
-   "So each time the 6 moves 1 more place left."
+   "6 × 10 = 60. The 6 ones become 6 tens.",
+   "6 × 100 = 600. This is × 10 again: 6 hundreds.",
+   "6 × 1,000 = 6,000. This is × 10 again: 6 thousands.",
+   "A 0 holds each empty place.",
+   "So each time we do × 10 again, and the 6 moves 1 more place left."
   ],
   "why": "Each extra × 10 makes the number 10 times the size.",
   "say": [
-   "Each × 10 is 1 place.",
+   "Each time, × 10 again.",
    "60, 600, 6,000.",
    "0 holds the empty places."
   ],
-  "answer": "× 10 again makes it 10 times the size: the 6 moves 1 more place, and 0 holds each empty place."
+  "answer": "Each time the 6 moves 1 more place left, because × 10 again makes it 10 times the size.",
+  "pic": {
+   "fp": "6sunjz",
+   "make": [
+    [
+     "Put 6 counters in the ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Under it, build 6 × 10. How many places did the counters move?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Under it, build 6 × 100. Count the places from the first row.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "T": 6
+       },
+       {
+        "H": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Now build 6 × 1,000. Count the places again.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "T": 6
+       },
+       {
+        "H": 6
+       },
+       {
+        "Th": 6
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Start with 6 ones. 6 × 10 = 60. Follow the arrow from the 6.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "6",
+        "6"
+       ],
+       [
+        "6 × 10",
+        "60"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "6 × 100 is 6 × 10 × 10. Follow the next arrow. The empty places get 0.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "6",
+        "6"
+       ],
+       [
+        "6 × 10",
+        "60"
+       ],
+       [
+        "6 × 100",
+        "600"
+       ]
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "6 × 1,000 is × 10 one more time. Follow the next arrow.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "6",
+        "6"
+       ],
+       [
+        "6 × 10",
+        "60"
+       ],
+       [
+        "6 × 100",
+        "600"
+       ],
+       [
+        "6 × 1,000",
+        "6,000"
+       ]
+      ],
+      "move": [
+       2,
+       3
+      ]
+     }
+    ],
+    [
+     "So look at the 6s. Write how many more places left the 6 moves each time.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "6",
+        "6"
+       ],
+       [
+        "6 × 10",
+        "60"
+       ],
+       [
+        "6 × 100",
+        "600"
+       ],
+       [
+        "6 × 1,000",
+        "6,000"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ],
+       [
+        1,
+        "T"
+       ],
+       [
+        2,
+        "H"
+       ],
+       [
+        3,
+        "Th"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how far the bus drives in 1 week and in 100 weeks.",
   "steps": [
-   "1 week: 1,200 ÷ 10. Digits move 1 place right. 120 km.",
-   "100 weeks: 120 × 100. Digits move 2 places left.",
-   "Write 0 in each empty place up to the ones: 12,000.",
-   "So 1 week: 120 km. 100 weeks: 12,000 km."
+   "10 weeks ÷ 10 is 1 week. Do the same to the km: 1,200 ÷ 10.",
+   "The digits move 1 place right.",
+   "10 weeks × 10 is 100 weeks. Do the same to the km: 1,200 × 10.",
+   "The digits move 1 place left.",
+   "So 1,200 ÷ 10 = 120 km in 1 week, and 1,200 × 10 = 12,000 km in 100 weeks."
   ],
-  "why": "Check: 120 × 10 = 1,200 km in 10 weeks.",
+  "why": "The bus drives the same each week. 10 times the weeks is 10 times the km.",
   "say": [
-   "1,200 ÷ 10 = 120.",
-   "120 × 100 = 12,000.",
-   "120 km. 12,000 km."
+   "1 week: divide by 10.",
+   "100 weeks: 10 times as far.",
+   "Km change like the weeks."
   ],
-  "answer": "1 week: 120 km. 100 weeks: 12,000 km."
+  "answer": "The bus drives 120 km in 1 week and 12,000 km in 100 weeks.",
+  "pic": {
+   "fp": "88j8sg",
+   "make": [
+    [
+     "Build 1,200 with counters. This is the km for 10 weeks.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Share between 10 weeks: ÷ 10. Move each counter 1 place right, to the yellow columns. Read 1 week.",
+     {
+      "+": 1,
+      "hl": [
+       "H",
+       "T"
+      ]
+     }
+    ],
+    [
+     "100 weeks is 10 groups of 10 weeks. Put 1,200 km in each group. Count them all.",
+     {
+      "k": "grp",
+      "n": 10,
+      "as": "txt",
+      "t": "1,200",
+      "names": "10 weeks"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1,200 km, 10 weeks, 1 week and 100 weeks.",
+     {
+      "k": "story",
+      "nums": [
+       "1,200 km",
+       "10 weeks",
+       "1 week",
+       "100 weeks"
+      ],
+      "q": "How far does the bus drive?"
+     }
+    ],
+    [
+     "Draw 1,200 km. Cut it into 10 equal weeks. 1 week is 1,200 ÷ 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,200 km",
+        "n": [
+         10,
+         120,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the weeks and the km on 2 lines. From 10 weeks back to 1 week is ÷ 10.",
+     {
+      "k": "dline",
+      "top": [
+       "weeks",
+       1,
+       10,
+       100
+      ],
+      "bot": [
+       "km",
+       "?",
+       "1,200",
+       "?"
+      ],
+      "jumps": [
+       [
+        1,
+        0,
+        "÷ 10"
+       ],
+       [
+        1,
+        0,
+        "÷ 10",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "From 10 weeks to 100 weeks is × 10. Do the same to the km.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        1,
+        2,
+        "× 10"
+       ],
+       [
+        1,
+        2,
+        "× 10",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the km for 1 week and for 100 weeks.",
+     {
+      "k": "tab",
+      "head": [
+       "weeks",
+       "km"
+      ],
+      "rows": [
+       [
+        "10",
+        "1,200"
+       ],
+       [
+        "1",
+        "?"
+       ],
+       [
+        "100",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 12 = ?",
@@ -390,5 +1135,134 @@
    "A square has 4 lines."
   ],
   "answer": "A square has 4 lines of symmetry."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens are in 300.",
+  "steps": [
+   "300 is 3 hundreds.",
+   "Each hundred is 10 tens.",
+   "So 3 × 10 = 30. There are 30 tens in 300."
+  ],
+  "why": "Every hundred holds 10 tens.",
+  "say": [
+   "300 is 3 hundreds.",
+   "A hundred is 10 tens.",
+   "Count the tens."
+  ],
+  "answer": "There are 30 tens in 300.",
+  "pic": {
+   "fp": "1t6yysi",
+   "see": [
+    [
+     "Draw 300. It is 3 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "300",
+        "n": [
+         3,
+         100,
+         "100",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each hundred into 10 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "300",
+        "n": [
+         3,
+         100,
+         "100",
+         "o"
+        ]
+       },
+       {
+        "n": [
+         30,
+         10,
+         "",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "10 tens"
+         ],
+         [
+          10,
+          19,
+          "10 tens"
+         ],
+         [
+          20,
+          29,
+          "10 tens"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count all the tens. Write how many.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "300",
+         "n": [
+          3,
+          100,
+          "100",
+          "o"
+         ]
+        },
+        {
+         "n": [
+          30,
+          10,
+          "",
+          "g"
+         ],
+         "under": [
+          [
+           0,
+           9,
+           "10 tens"
+          ],
+          [
+           10,
+           19,
+           "10 tens"
+          ],
+          [
+           20,
+           29,
+           "10 tens"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 10 tens = ? tens"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

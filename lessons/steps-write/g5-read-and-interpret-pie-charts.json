@@ -234,5 +234,115 @@
   ],
   "answer": "Yellow: 45 counters (1 part = 15)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the missing angle on a straight line.",
+  "steps": [
+   "The 2 angles add to 180°.",
+   "One angle is 130°. Take it away from 180°.",
+   "So 180 − 130 = 50. The missing angle is 50°."
+  ],
+  "why": "Angles on a straight line add to 180°, a half turn.",
+  "say": [
+   "A straight line is 180°.",
+   "Take away 130."
+  ],
+  "answer": "130° + 50° = 180°.",
+  "pic": {
+   "fp": "hozz4o",
+   "see": [
+    [
+     "2 angles make a straight line. A straight line is 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        130,
+        "130°",
+        "o"
+       ],
+       [
+        50,
+        "?",
+        "g"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Draw a bar for 180. One part is 130. The other part is missing.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         130,
+         "130°",
+         "o"
+        ],
+        [
+         50,
+         "?",
+         "g"
+        ]
+       ],
+       "turn": 180
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "180°",
+         "parts": [
+          [
+           130,
+           "130°",
+           "o"
+          ],
+          [
+           50,
+           "?",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So take 130 away from 180. Write the missing angle.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "180°",
+         "parts": [
+          [
+           130,
+           "130°",
+           "o"
+          ],
+          [
+           50,
+           "?",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "180 − 130 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

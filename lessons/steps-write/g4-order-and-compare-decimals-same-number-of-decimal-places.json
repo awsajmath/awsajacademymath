@@ -338,7 +338,189 @@
    "Stop before 1.241.",
    "Pick one."
   ],
-  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241."
+  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241.",
+  "note": "4 answers are possible with 3 decimal places. Longer decimals, such as 1.2365, are right too.",
+  "pic": {
+   "fp": "uc0ivu",
+   "make": [
+    [
+     "Put the 2 number cards on the table. Leave a gap for your number.",
+     {
+      "k": "cards",
+      "items": [
+       "1.236",
+       "?",
+       "1.241"
+      ]
+     }
+    ],
+    [
+     "Make 1.236 with counters.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 1,
+        "t": 2,
+        "h": 3,
+        "th": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1.241 under it. The top number needs more thousandths to get there.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 1,
+        "t": 2,
+        "h": 3,
+        "th": 6
+       },
+       {
+        "O": 1,
+        "t": 2,
+        "h": 4,
+        "th": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Add thousandths to the top number, 1 at a time. Read each number. Stop before 1.241.",
+     {
+      "+": 1,
+      "hl": [
+       "th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 1.236 to 1.241. Each jump is 1 thousandth: 0.001.",
+     {
+      "k": "line",
+      "lo": 1.236,
+      "hi": 1.241,
+      "step": 0.001,
+      "lab": "ends",
+      "fmt": "d3"
+     }
+    ],
+    [
+     "Start at 1.236. Count on in thousandths. Stop before 1.241.",
+     {
+      "k": "line",
+      "lo": 1.236,
+      "hi": 1.241,
+      "step": 0.001,
+      "lab": "ends",
+      "fmt": "d3",
+      "jumps": [
+       [
+        1.236,
+        1.237
+       ],
+       [
+        1.237,
+        1.238
+       ],
+       [
+        1.238,
+        1.239
+       ],
+       [
+        1.239,
+        1.24
+       ]
+      ]
+     }
+    ],
+    [
+     "You land on 4 marks. All 4 are between the 2 numbers.",
+     {
+      "k": "line",
+      "lo": 1.236,
+      "hi": 1.241,
+      "step": 0.001,
+      "lab": "ends",
+      "fmt": "d3",
+      "jumps": [
+       [
+        1.236,
+        1.237
+       ],
+       [
+        1.237,
+        1.238
+       ],
+       [
+        1.238,
+        1.239
+       ],
+       [
+        1.239,
+        1.24
+       ]
+      ],
+      "ask": [
+       1.237,
+       1.238,
+       1.239,
+       1.24
+      ]
+     }
+    ],
+    [
+     "So pick one gold box. Write its number.",
+     [
+      {
+       "k": "line",
+       "lo": 1.236,
+       "hi": 1.241,
+       "step": 0.001,
+       "lab": "ends",
+       "fmt": "d3",
+       "jumps": [
+        [
+         1.236,
+         1.237
+        ],
+        [
+         1.237,
+         1.238
+        ],
+        [
+         1.238,
+         1.239
+        ],
+        [
+         1.239,
+         1.24
+        ]
+       ],
+       "ask": [
+        1.237,
+        1.238,
+        1.239,
+        1.24
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1.236 < ? < 1.241"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the distances in order, shortest first.",

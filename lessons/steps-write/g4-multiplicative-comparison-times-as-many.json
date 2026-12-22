@@ -286,5 +286,101 @@
    "12 = 4 × 3."
   ],
   "answer": "12 = 4 × 3. 12 is 4 times as many as 3."
+ },
+ "warm-1": {
+  "goal": "We find: the time 40 minutes after 2:30.",
+  "steps": [
+   "2:30 and 30 minutes is 3:00.",
+   "40 − 30 = 10. 10 minutes are left to add.",
+   "So 10 minutes after 3:00 is 3:10."
+  ],
+  "why": "Go to the next hour first. Then add the minutes that are left.",
+  "say": [
+   "30 minutes to 3:00.",
+   "10 more minutes.",
+   "It is 3:10."
+  ],
+  "answer": "40 minutes after 2:30 is 3:10.",
+  "pic": {
+   "fp": "17u7cxb",
+   "see": [
+    [
+     "The clock shows 2:30. The next hour is 3:00.",
+     {
+      "k": "clock",
+      "times": [
+       "2:30",
+       "3:00"
+      ],
+      "names": [
+       "start",
+       "next hour"
+      ]
+     }
+    ],
+    [
+     "Jump 30 minutes to 3:00. 40 is 30 and 10. Jump 10 more minutes.",
+     {
+      "k": "open",
+      "stops": [
+       "2:30",
+       "3:00",
+       "?"
+      ],
+      "at": [
+       0,
+       30,
+       40
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "30 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the time 10 minutes after 3:00.",
+     {
+      "k": "open",
+      "stops": [
+       "2:30",
+       "3:00",
+       "?"
+      ],
+      "at": [
+       0,
+       30,
+       40
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "30 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ],
+       [
+        0,
+        2,
+        "40 min",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -442,7 +442,7 @@ async function bundlesDemo(b) {
     ['63 + 29 =', [92], { tens: 9, ones: 2 }, { n: 5, last: '63 + 29 = 92.', ans: '92', tie: true }],
     ['63 − 27 =', [36], { tens: 6, ones: 3 }, { n: 5, last: '63 − 27 = 36.', ans: '36', untie: true }],
     ['34 + 25 =', [], { tens: 3, ones: 4 }, { n: 4, last: '34 + 25 = 59.', ans: '59' }],
-    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 2, last: '43 + 10 = 53.', ans: '53' }],
+    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 3, last: '43 + 10 = 53.', ans: '53' }],
     ['2 tens 6 ones =', [26], { tens: 2, ones: 6 }, { n: 3, last: '2 tens and 6 ones is 26.', ans: '26' }],
     ['Circle the greater number. 47 74', [74], { tens: 4, ones: 7 }, { n: 3, last: '74 is greater.', ans: '&lt;' }],
     ['35 + 21 =', [99], { tens: 3, ones: 5 }, null],
@@ -487,10 +487,10 @@ async function cubeDemo(b) {
   const CASES = [
     ['Tiny says: “The balloon is heavier. It is bigger.” Circle True or False. 2 cubesA5 cubesB True False', [2], [2, 5], { n: 3, last: 'The red tower has 3 more cubes.', ans: '3', pic: 'ring3' }],
     ['Circle the taller tower.', [], [5, 8], { n: 3, last: 'So 8 is taller.', ans: '8', pic: 'ring3' }],
-    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 2, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
-    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 2, last: '6 are left.', ans: '6', pic: 'off' }],
+    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 3, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
+    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 3, last: '6 are left.', ans: '6', pic: 'off' }],
     ['Is 17 odd or even?', [], [9, 8], { n: 3, last: '8 pairs, 1 left over. 17 is odd.', ans: 'odd', pic: 'pairs' }],
-    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 2, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
+    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 3, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
     ['Find how many more like yellow than red. yellow orange red blue', [11, 5, 6], [11, 9, 5, 9], { n: 3, last: 'The blue tower has 6 more cubes.', ans: '6', pic: 'ring6' }],
     ['Tiny says 6 + 7 = 12. Circle True or False. 6 + 7 =', [13], [6, 7], { n: 3, last: '6 + 7 = 13.', ans: '13', pic: 'ten' }],
     ['The cup is the book. Circle the word. above below', [], [3], null],
@@ -510,7 +510,7 @@ async function cubeDemo(b) {
       const pic = {
         ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
         ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
-        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        drop: !!(cubes.some(c => c.s === 'new' && pics.some(D => D && D.from && D.from[c.id] === '@above')) && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
         off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
         pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
         count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
@@ -664,7 +664,7 @@ async function barBuilderDemo(b) {
     // two steps: 13 × 5 is only the first, the answer is the pots
     ['Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', [13, 5, 65, 65, 8, 8, 1, 9], { story: 'Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', target: { mode: 'equal', groups: 13, each: 5, total: '?', unit: 'crayons', answer: 65 } }, null],
     ['The whole is 8. It has 4 equal parts. Find 1 part.', [5], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, null],
-    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, null],
+    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, { n: 4, last: '= 14', ans: '14' }],   // two steps: 20, then 6 are eaten
     ['Huda carries 2 boxes: 2 kg 400 g and 1 kg 300 g. She takes out 500 g of apples. How much is left?', [], { target: { mode: 'partwhole', whole: '3 kg 700 g', parts: ['500 g', '?'], unit: 'kg' } }, null],
   ];
   for (const [text, ans, cfg, want] of CASES) {
@@ -695,7 +695,7 @@ async function barBuilderDemo(b) {
     ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
     ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
     ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`) && r.firstNoAns, `${tag}: the answer is hidden (box empty) until the last step, then ${want.ans} in blue`);
-    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    if (want.pic) ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
     ok(r.anim, `${tag}: each step after the first glides from the step before`);
   }
   // Try it on the live tool, 45 + 32: 1 pick the bar (a wrong pick: a hint), 2 drop the chips (a wrong box: the chip goes
@@ -2022,11 +2022,11 @@ async function geoboardDemo(b) {
     ['Draw a horizontal line 4 squares long', '', GB(6), { kind: 'line', n: 3, last: 'The band goes across: 1, 2, 3, 4. A horizontal line.', eq: ['horizontal'], hops: true }],
     ['Draw a vertical line.', '', GB(5), { kind: 'line', n: 3, last: 'A vertical line.', eq: ['vertical'] }],
     ['Draw 1 horizontal line and 1 vertical line.', '', GB(5), { kind: 'hv', n: 3, last: '1 horizontal line and 1 vertical line.', eq: ['1', '1'] }],
-    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, area, a set-up from another problem
+    ['Find the area.', '8 square units', R42, { kind: 'count', n: 3, last: 'The area is 8 squares.', eq: ['8'] }],
+    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, a set-up from another problem
     ['Find the perimeter.', '14 cm', R42, null],
     ['Find the perimeter of the triangle.', '12', TRI, null],
     ['Esraa says: “Only shape A is a hexagon.” Circle True or False.', 'True', HEX, null],
-    ['Find the area.', '8 square units', R42, null],
     ['4 × 5 cm = 20 cm', '', GB(6), null],
     ['What is the best name for this shape?', 'rhombus', GB(5, [[2, 0], [4, 2], [2, 4], [0, 2]]), null],
     ['Make a rectangle with a perimeter of 10 units.', '', GB(5), null],

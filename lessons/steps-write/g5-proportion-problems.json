@@ -275,5 +275,853 @@
    "QR 1: circle b)."
   ],
   "answer": "b) QR 1"
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in 4 × ? = 12.",
+  "steps": [
+   "Count in 4s until 12: 4, 8, 12.",
+   "Count how many 4s you said.",
+   "So 4 × 3 = 12. The missing number is 3."
+  ],
+  "why": "12 has 3 equal groups of 4.",
+  "say": [
+   "4, 8, 12.",
+   "4 times 3 is 12."
+  ],
+  "answer": "The missing number is 3, because 4 × 3 = 12.",
+  "pic": {
+   "fp": "375zmk",
+   "see": [
+    [
+     "Start at 0. Make 1 jump of 4. You are at 4.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "lab": 4,
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make 1 more jump of 4. You are at 8.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "lab": 4,
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ],
+       [
+        4,
+        8,
+        "4"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump until you are at 12. Count the jumps.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 12,
+       "step": 1,
+       "lab": 4,
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ],
+        [
+         8,
+         12,
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × ? = 12"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180 − 135, the angle on the line.",
+  "steps": [
+   "Angles on a straight line make 180°.",
+   "Count on from 135: + 5 makes 140, + 40 makes 180.",
+   "So 5 + 40 = 45. 180 − 135 = 45. The angle is 45°."
+  ],
+  "why": "The 2 angles fill the straight line, 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "180 − 135 = 45."
+  ],
+  "answer": "180 − 135 = 45. The angle is 45°.",
+  "pic": {
+   "fp": "5p622j",
+   "see": [
+    [
+     "A straight line is 180°. One angle is 135°. Find the other angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        135,
+        "135°"
+       ],
+       [
+        45,
+        "?"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Count on from 135 to 180. First jump 5 to 140. Then jump 40 to 180.",
+     {
+      "k": "open",
+      "stops": [
+       "135",
+       "140",
+       "180"
+      ],
+      "at": [
+       135,
+       140,
+       180
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 40"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the angle.",
+     {
+      "k": "open",
+      "stops": [
+       "135",
+       "140",
+       "180"
+      ],
+      "at": [
+       135,
+       140,
+       180
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 40"
+       ],
+       [
+        0,
+        2,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: do 2 apples cost QR 0.75?",
+  "steps": [
+   "1 apple: 1.50 ÷ 5 = 0.30.",
+   "2 apples cost 2 times as much as 1 apple.",
+   "Khadija halved the price, but 2 is not half of 5.",
+   "So 2 × 0.30 = 0.60. Circle False. 1 apple costs QR 0.30."
+  ],
+  "why": "Find the price of 1 first. Then multiply.",
+  "say": [
+   "1 apple costs QR 0.30.",
+   "2 apples cost QR 0.60.",
+   "It is false."
+  ],
+  "answer": "False. 1 apple costs QR 0.30, so 2 apples cost QR 0.60.",
+  "pic": {
+   "fp": "1vrej9r",
+   "make": [
+    [
+     "Draw 5 apples. Put QR 1.50 next to them: 15 counters of 10 dirhams.",
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 0,
+       "names": "1 apple"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 15,
+       "as": "dot",
+       "c1": "o"
+      }
+     ]
+    ],
+    [
+     "Share the counters. Each apple gets 3 counters: 30 dirhams.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 3,
+      "names": "1 apple",
+      "c": "o"
+     }
+    ],
+    [
+     "Take 2 apples. Count their dirhams. Is it 75 dirhams?",
+     {
+      "+": 1,
+      "ring": [
+       0,
+       1
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 5 apples, QR 1.50, 2 apples and QR 0.75.",
+     {
+      "k": "story",
+      "nums": [
+       "5 apples",
+       "QR 1.50",
+       "2 apples",
+       "QR 0.75"
+      ],
+      "q": "Do 2 apples cost QR 0.75?"
+     }
+    ],
+    [
+     "Draw 2 lines: apples and QR. 5 apples are over QR 1.50.",
+     {
+      "k": "dline",
+      "top": [
+       "apples",
+       "0",
+       "5"
+      ],
+      "bot": [
+       "QR",
+       "0",
+       "1.50"
+      ],
+      "at": [
+       0,
+       5
+      ]
+     }
+    ],
+    [
+     "Khadija halves the price to QR 0.75. Half of 5 apples is 2 1/2 apples, not 2.",
+     {
+      "k": "dline",
+      "top": [
+       "apples",
+       "0",
+       "2 1/2",
+       "5"
+      ],
+      "bot": [
+       "QR",
+       "0",
+       "0.75",
+       "1.50"
+      ],
+      "at": [
+       0,
+       2.5,
+       5
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "÷ 2"
+       ],
+       [
+        2,
+        1,
+        "÷ 2",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 1 apple first. Divide both by 5: 1.50 ÷ 5 = 0.30.",
+     {
+      "k": "dline",
+      "top": [
+       "apples",
+       "0",
+       "1",
+       "5"
+      ],
+      "bot": [
+       "QR",
+       "0",
+       "0.30",
+       "1.50"
+      ],
+      "at": [
+       0,
+       1,
+       5
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "÷ 5"
+       ],
+       [
+        2,
+        1,
+        "÷ 5",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So multiply both by 2 for 2 apples. Compare with QR 0.75. Circle True or False.",
+     {
+      "k": "dline",
+      "top": [
+       "apples",
+       "0",
+       "1",
+       "2",
+       "5"
+      ],
+      "bot": [
+       "QR",
+       "0",
+       "0.30",
+       "?",
+       "1.50"
+      ],
+      "at": [
+       0,
+       1,
+       2,
+       5
+      ],
+      "jumps": [
+       [
+        1,
+        2,
+        "× 2"
+       ],
+       [
+        1,
+        2,
+        "× 2",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which sentences are true.",
+  "steps": [
+   "2 kg: 2 × 6 = 12. True.",
+   "3 kg: 3 × 6 = 18, not 9. False.",
+   "10 kg: 10 × 6 = 60. True.",
+   "5 kg: 5 × 6 = 30. True.",
+   "So circle 2 kg cost QR 12, 10 kg cost QR 60 and 5 kg cost QR 30."
+  ],
+  "why": "Every kilogram costs QR 6. We multiply the kilograms by 6.",
+  "say": [
+   "1 kg costs QR 6.",
+   "Multiply by 6.",
+   "3 kg cost QR 18."
+  ],
+  "answer": "True: 2 kg cost QR 12, 10 kg cost QR 60 and 5 kg cost QR 30.",
+  "pic": {
+   "fp": "i69ety",
+   "make": [
+    [
+     "Take 1 bag of rice. Put QR 6 on it.",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 1,
+      "t": "QR 6",
+      "as": "txt",
+      "names": "1 kg"
+     }
+    ],
+    [
+     "Take 2 bags. Put QR 6 on each bag. Count the money. Look at the card.",
+     [
+      {
+       "k": "grp",
+       "n": 2,
+       "each": 1,
+       "t": "QR 6",
+       "as": "txt",
+       "names": "1 kg"
+      },
+      {
+       "k": "cards",
+       "items": [
+        "2 kg cost QR 12"
+       ]
+      }
+     ]
+    ],
+    [
+     "Take 3 bags. Count the money. Is it QR 9?",
+     [
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 1,
+       "t": "QR 6",
+       "as": "txt",
+       "names": "1 kg"
+      },
+      {
+       "k": "cards",
+       "items": [
+        "3 kg cost QR 9"
+       ]
+      }
+     ]
+    ],
+    [
+     "Take 5 bags, then 10 bags. Count in 6s. Look at the last 2 cards.",
+     [
+      {
+       "k": "grp",
+       "n": 10,
+       "each": 1,
+       "t": "QR 6",
+       "ring": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "as": "txt",
+       "names": "1 kg"
+      },
+      {
+       "k": "cards",
+       "items": [
+        "5 kg cost QR 30",
+        "10 kg cost QR 60"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Make a table. 1 kg costs QR 6. Write what each card says at the side.",
+     {
+      "k": "tab",
+      "head": [
+       "kg",
+       "QR",
+       "Card says"
+      ],
+      "rows": [
+       [
+        "1",
+        "6",
+        ""
+       ],
+       [
+        "2",
+        "",
+        "12"
+       ],
+       [
+        "3",
+        "",
+        "9"
+       ],
+       [
+        "5",
+        "",
+        "30"
+       ],
+       [
+        "10",
+        "",
+        "60"
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     }
+    ],
+    [
+     "2 kg cost 2 times as much. 2 × 6 = 12. Look at the card.",
+     {
+      "k": "tab",
+      "head": [
+       "kg",
+       "QR",
+       "Card says"
+      ],
+      "rows": [
+       [
+        "1",
+        "6",
+        ""
+       ],
+       [
+        "2",
+        "2 × 6 = 12",
+        "12"
+       ],
+       [
+        "3",
+        "",
+        "9"
+       ],
+       [
+        "5",
+        "",
+        "30"
+       ],
+       [
+        "10",
+        "",
+        "60"
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     }
+    ],
+    [
+     "3 kg cost 3 times as much. 3 × 6 = 18. Look at the card.",
+     {
+      "k": "tab",
+      "head": [
+       "kg",
+       "QR",
+       "Card says"
+      ],
+      "rows": [
+       [
+        "1",
+        "6",
+        ""
+       ],
+       [
+        "2",
+        "2 × 6 = 12",
+        "12"
+       ],
+       [
+        "3",
+        "3 × 6 = 18",
+        "9"
+       ],
+       [
+        "5",
+        "",
+        "30"
+       ],
+       [
+        "10",
+        "",
+        "60"
+       ]
+      ],
+      "hr": [
+       2
+      ]
+     }
+    ],
+    [
+     "Do the same for 5 kg and 10 kg. 5 × 6 = 30 and 10 × 6 = 60.",
+     {
+      "k": "tab",
+      "head": [
+       "kg",
+       "QR",
+       "Card says"
+      ],
+      "rows": [
+       [
+        "1",
+        "6",
+        ""
+       ],
+       [
+        "2",
+        "2 × 6 = 12",
+        "12"
+       ],
+       [
+        "3",
+        "3 × 6 = 18",
+        "9"
+       ],
+       [
+        "5",
+        "5 × 6 = 30",
+        "30"
+       ],
+       [
+        "10",
+        "10 × 6 = 60",
+        "60"
+       ]
+      ],
+      "hr": [
+       3,
+       4
+      ]
+     }
+    ],
+    [
+     "So circle every sentence that matches your table.",
+     {
+      "k": "cards",
+      "items": [
+       "2 kg cost QR 12",
+       "3 kg cost QR 9",
+       "10 kg cost QR 60",
+       "5 kg cost QR 30"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: which shop is cheaper for 1 pen.",
+  "steps": [
+   "Shop A: 6 ÷ 4 = 1.50. 1 pen costs QR 1.50.",
+   "Shop B: divide 8.40 by 6 for 1 pen.",
+   "Then compare the 2 prices for 1 pen.",
+   "So 8.40 ÷ 6 = 1.40. QR 1.40 is less than QR 1.50. Circle Shop B: 1 pen costs QR 1.40."
+  ],
+  "why": "The price for all the pens does not help. Find 1 pen in each shop.",
+  "say": [
+   "Shop A: QR 1.50 for 1 pen.",
+   "Shop B: QR 1.40 for 1 pen.",
+   "Shop B is cheaper."
+  ],
+  "answer": "Shop B is cheaper. 1 pen costs QR 1.40 there and QR 1.50 at Shop A.",
+  "pic": {
+   "fp": "luh8ig",
+   "make": [
+    [
+     "Shop A: take QR 6. Share it between 4 pens. Each pen gets QR 1 and 50 dirhams.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "t": "1 + 0.50",
+      "as": "txt",
+      "names": "1 pen"
+     }
+    ],
+    [
+     "Shop B: take QR 8 and 40 dirhams. Give QR 1 to each of the 6 pens. QR 2.40 is left.",
+     [
+      {
+       "k": "grp",
+       "n": 6,
+       "each": 1,
+       "t": "QR 1",
+       "as": "txt",
+       "names": "1 pen"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 2.40 left"
+       ]
+      }
+     ]
+    ],
+    [
+     "Share the 240 dirhams between the 6 pens. How much more does each pen get?",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 1,
+      "t": "1 + ?",
+      "as": "txt",
+      "names": "1 pen"
+     }
+    ],
+    [
+     "Put 1 pen from each shop side by side. Which price is less?",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 1,
+      "t": [
+       "1 + 0.50",
+       "1 + ?"
+      ],
+      "as": "txt",
+      "names": [
+       "Shop A",
+       "Shop B"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle the pens and the prices.",
+     {
+      "k": "story",
+      "nums": [
+       "4 pens",
+       "QR 6",
+       "6 pens",
+       "QR 8.40"
+      ],
+      "q": "Which shop is cheaper for 1 pen?"
+     }
+    ],
+    [
+     "Shop A: draw a bar for QR 6. Cut it into 4 equal parts. 1 pen is 6 ÷ 4 = 1.50.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         1.5,
+         "1.50",
+         "o"
+        ],
+        "lab": "Shop A",
+        "top": "QR 6",
+        "under": [
+         [
+          0,
+          0,
+          "1 pen"
+         ]
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Shop B: draw a bar for QR 8.40. Cut it into 6 equal parts. 1 pen is 8.40 ÷ 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         6,
+         1.4,
+         "",
+         "g"
+        ],
+        "lab": "Shop B",
+        "top": "QR 8.40",
+        "under": [
+         [
+          0,
+          0,
+          "1 pen"
+         ]
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "So write the price for 1 pen at Shop B. Compare the 2 parts. Circle the cheaper shop.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1.5,
+          "QR 1.50",
+          "o"
+         ]
+        ],
+        "lab": "Shop A"
+       },
+       {
+        "parts": [
+         [
+          1.4,
+          "?",
+          "g"
+         ]
+        ],
+        "lab": "Shop B"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

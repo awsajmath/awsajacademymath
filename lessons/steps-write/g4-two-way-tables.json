@@ -316,5 +316,200 @@
   ],
   "answer": "a = 26 − 10 = 16; b = 11 + 16 = 27.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the time 25 minutes after 9:15.",
+  "steps": [
+   "Split 25 minutes: 10 + 10 + 5.",
+   "10 minutes after 9:15 is 9:25. 10 more is 9:35.",
+   "So 5 more minutes is 9:40."
+  ],
+  "why": "Count on in small jumps. The hour stays 9 because we do not pass 60 minutes.",
+  "say": [
+   "Start at 9:15.",
+   "Jump 10, 10 and 5 minutes."
+  ],
+  "answer": "9:15 + 25 minutes is 9:40.",
+  "pic": {
+   "fp": "gcmlyu",
+   "see": [
+    [
+     "Start at 9:15. The minute hand is on the 3.",
+     {
+      "k": "clock",
+      "times": [
+       "9:15"
+      ]
+     }
+    ],
+    [
+     "25 minutes is 10 + 10 + 5. Jump 10 to 9:25. Jump 10 to 9:35.",
+     {
+      "k": "open",
+      "stops": [
+       "9:15",
+       "9:25",
+       "9:35",
+       "?"
+      ],
+      "at": [
+       0,
+       10,
+       20,
+       25
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "10 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump the last 5 minutes. Write the time.",
+     {
+      "k": "open",
+      "stops": [
+       "9:15",
+       "9:25",
+       "9:35",
+       "?"
+      ],
+      "at": [
+       0,
+       10,
+       20,
+       25
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "10 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ],
+       [
+        2,
+        3,
+        "5 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 95°.",
+  "steps": [
+   "Count on from 95: 95 + 5 = 100.",
+   "Then 100 + 80 = 180.",
+   "So 5 + 80 = 85. 180° − 95° = 85°."
+  ],
+  "why": "Count on to find the difference between 95 and 180.",
+  "say": [
+   "Count on from 95.",
+   "Stop at 100 first."
+  ],
+  "answer": "180° − 95° = 85°.",
+  "pic": {
+   "fp": "1t4235o",
+   "see": [
+    [
+     "180° is a straight line. One part is 95°. The other part is missing.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        95,
+        "95°",
+        "o"
+       ],
+       [
+        85,
+        "?",
+        "g"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Count on from 95 to 180. Jump 5 to 100. Then jump 80 to 180.",
+     {
+      "k": "open",
+      "stops": [
+       "95",
+       "100",
+       "180"
+      ],
+      "at": [
+       0,
+       12,
+       85
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 80"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the missing angle.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "95",
+        "100",
+        "180"
+       ],
+       "at": [
+        0,
+        12,
+        85
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 5"
+        ],
+        [
+         1,
+         2,
+         "+ 80"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 80 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

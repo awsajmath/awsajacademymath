@@ -296,7 +296,104 @@
    "55 hundredths more.",
    "It is 2.55."
   ],
-  "answer": "2 55/100 = 2.55."
+  "answer": "2 55/100 = 2.55.",
+  "pic": {
+   "fp": "1j6pwzh",
+   "make": [
+    [
+     "Take 2 ones counters for the 2 wholes. Put them in the ones column.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "55 hundredths is 5 tenths and 5 hundredths. Put in 5 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       }
+      ],
+      "add": {
+       "t": 5
+      }
+     }
+    ],
+    [
+     "Put in 5 hundredths. Count the counters in each column.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5,
+        "h": 5
+       }
+      ],
+      "add": {
+       "h": 5
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 2 55/100: 2 full hundred squares and 55 small squares.",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       100,
+       55
+      ],
+      "names": [
+       "1",
+       "1",
+       "55/100"
+      ]
+     }
+    ],
+    [
+     "Look at the 55 squares. 5 full columns are 5 tenths. 5 more squares are 5 hundredths.",
+     {
+      "k": "sq100",
+      "n": 55,
+      "names": [
+       "55/100"
+      ]
+     }
+    ],
+    [
+     "The wholes go before the decimal point. Tenths and hundredths go after it.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "?.??"
+      ]
+     }
+    ],
+    [
+     "So write the wholes, the point, the tenths and the hundredths.",
+     {
+      "k": "eq",
+      "rows": [
+       "2 55/100 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: how many hundredths are in 1 whole.",
@@ -344,5 +441,80 @@
    "6 × 9 = 54."
   ],
   "answer": "6 × 9 = 54."
+ },
+ "warm-2": {
+  "goal": "We decide: which is bigger, 2/5 or 4/5?",
+  "steps": [
+   "Both are fifths. The parts are the same size.",
+   "4 parts are more than 2 parts.",
+   "So circle 4/5."
+  ],
+  "why": "When the bottom numbers are the same, more parts is bigger.",
+  "say": [
+   "Same size parts.",
+   "4 parts are more than 2.",
+   "4/5 is bigger."
+  ],
+  "answer": "4/5 is bigger.",
+  "pic": {
+   "fp": "1sza6io",
+   "see": [
+    [
+     "Draw 2 bars of the same size. Cut each bar into 5 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        5,
+        "2/5"
+       ],
+       [
+        0,
+        5,
+        "4/5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade 2 parts on the first bar.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        5,
+        "2/5"
+       ],
+       [
+        0,
+        5,
+        "4/5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So shade 4 parts on the other bar. Circle the fraction with the longer shaded part.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        5,
+        "2/5"
+       ],
+       [
+        4,
+        5,
+        "4/5",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

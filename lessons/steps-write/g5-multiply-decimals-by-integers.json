@@ -213,7 +213,197 @@
    "0.6 × 7 is 4.2.",
    "1.5 × 2 is true."
   ],
-  "answer": "True, False (0.6 × 7 = 4.2), True."
+  "answer": "True, False (0.6 × 7 = 4.2), True.",
+  "pic": {
+   "fp": "1l6xemy",
+   "make": [
+    [
+     "Make 0.08 three times: 24 hundredths.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "h": 8
+       },
+       {
+        "h": 8
+       },
+       {
+        "h": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange 20 hundredths for 2 tenths. Read the number.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "t": 2,
+        "h": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.6 seven times: 42 tenths. Every 10 tenths make 1 one. Are there 42 ones?",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 6,
+      "side": "7",
+      "top": "6 tenths"
+     }
+    ],
+    [
+     "Make 1.5 two times. The 10 tenths make 1 one. How many ones in all?",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "O": 1,
+        "t": 5
+       },
+       {
+        "O": 1,
+        "t": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "3 jumps of 0.08. Each mark is 0.01. Where do we land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 0.3,
+      "step": 0.01,
+      "lab": [
+       0,
+       0.08,
+       0.16,
+       0.3
+      ],
+      "fmt": "d2",
+      "jumps": [
+       [
+        0.0,
+        0.08
+       ],
+       [
+        0.08,
+        0.16
+       ],
+       [
+        0.16,
+        0.24
+       ]
+      ],
+      "ring": [
+       0.24
+      ]
+     }
+    ],
+    [
+     "7 jumps of 0.6. 42 tenths is 4 ones and 2 tenths.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4.8,
+      "step": 0.6,
+      "jumps": [
+       [
+        0.0,
+        0.6
+       ],
+       [
+        0.6,
+        1.2
+       ],
+       [
+        1.2,
+        1.8
+       ],
+       [
+        1.8,
+        2.4
+       ],
+       [
+        2.4,
+        3.0
+       ],
+       [
+        3.0,
+        3.6
+       ],
+       [
+        3.6,
+        4.2
+       ]
+      ],
+      "ring": [
+       4.2
+      ]
+     }
+    ],
+    [
+     "2 jumps of 1.5. 30 tenths is 3 ones.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4,
+      "step": 0.5,
+      "jumps": [
+       [
+        0.0,
+        1.5
+       ],
+       [
+        1.5,
+        3.0
+       ]
+      ],
+      "ring": [
+       3
+      ]
+     }
+    ],
+    [
+     "So look at each row. Same number: True. Different number: False.",
+     {
+      "k": "tab",
+      "head": [
+       "Card says",
+       "Line shows",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "0.08 × 3 = 0.24",
+        "0.24",
+        "?"
+       ],
+       [
+        "0.6 × 7 = 42",
+        "4.2",
+        "?"
+       ],
+       [
+        "1.5 × 2 = 3",
+        "3",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: 2.09 × 6 with the column method.",
@@ -238,16 +428,156 @@
   "steps": [
    "Estimate: 5 × 4 = 20. The answer is about 20.",
    "5.2 is 52 tenths. 52 × 4 = 208.",
-   "208 tenths = 20.8.",
+   "We have 208 tenths. 10 tenths make 1 one.",
    "So 5.2 × 4 = 20.8. Circle a)."
   ],
-  "why": "20.8 is close to the estimate of 20.",
+  "why": "208 tenths is 20 ones and 8 tenths. It is close to 20.",
   "say": [
    "52 × 4 = 208.",
-   "5.2 × 4 = 20.8.",
+   "208 tenths is 20.8.",
    "I circle a."
   ],
-  "answer": "a) 20.8."
+  "answer": "a) 5.2 × 4 = 20.8.",
+  "pic": {
+   "fp": "ey0xiv",
+   "make": [
+    [
+     "Make 5.2 with counters, 4 times.",
+     {
+      "k": "pv",
+      "cols": "T O . t",
+      "cnt": [
+       {
+        "O": 5,
+        "t": 2
+       },
+       {
+        "O": 5,
+        "t": 2
+       },
+       {
+        "O": 5,
+        "t": 2
+       },
+       {
+        "O": 5,
+        "t": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Count the tenths first: 2, 4, 6, 8. It is less than 10 tenths. No exchange.",
+     {
+      "+": 1,
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Count the ones: 5, 10, 15, 20. Exchange 20 ones for 2 tens. Read the number.",
+     {
+      "+": 1,
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Estimate first. 5.2 is near 5. 4 × 5 = 20.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         5,
+         "5",
+         "n"
+        ],
+        "top": "20"
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw 4 equal parts of 5.2. The whole is a bit more than 20.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         5.2,
+         "5.2"
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut 5.2 into 5 and 0.2. 4 × 5 = 20. 4 × 2 tenths = 8 tenths.",
+     {
+      "k": "area",
+      "w": [
+       5,
+       0.6
+      ],
+      "h": [
+       4
+      ],
+      "wl": [
+       "5",
+       "0.2"
+      ],
+      "cells": [
+       [
+        "20",
+        "0.8"
+       ]
+      ]
+     }
+    ],
+    [
+     "So put 20 and 8 tenths together. Circle the number.",
+     [
+      {
+       "k": "area",
+       "w": [
+        5,
+        0.6
+       ],
+       "h": [
+        4
+       ],
+       "wl": [
+        "5",
+        "0.2"
+       ],
+       "cells": [
+        [
+         "20",
+         "0.8"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 20.8",
+        "b) 2.08",
+        "c) 208",
+        "d) 20.08"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is Amir right that 3.4 × 4 = 1,360?",
@@ -369,5 +699,343 @@
    "4.86 × 4 = 19.44."
   ],
   "answer": "4.86 × 4 = 19.44."
+ },
+ "warm-3": {
+  "goal": "We find: how many minutes are in 2 hours.",
+  "steps": [
+   "1 hour = 60 minutes.",
+   "2 hours is 2 groups of 60 minutes.",
+   "So 60 + 60 = 120. There are 120 minutes in 2 hours."
+  ],
+  "why": "Every hour has 60 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "2 hours is 120 minutes."
+  ],
+  "answer": "There are 120 minutes in 2 hours.",
+  "pic": {
+   "fp": "1v3mzcg",
+   "see": [
+    [
+     "1 hour: the minute hand goes all the way round. That is 60 minutes.",
+     {
+      "k": "clock",
+      "times": [
+       "1:00",
+       "2:00"
+      ],
+      "names": [
+       "start",
+       "1 hour later"
+      ]
+     }
+    ],
+    [
+     "Draw 2 hours. Each hour is 60 minutes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60",
+          "o"
+         ],
+         [
+          60,
+          "60",
+          "g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "1 hour"
+         ],
+         [
+          1,
+          1,
+          "1 hour"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write how many minutes.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           60,
+           "60",
+           "o"
+          ],
+          [
+           60,
+           "60",
+           "g"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           0,
+           "1 hour"
+          ],
+          [
+           1,
+           1,
+           "1 hour"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "60 + 60 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "4 jars: 3.25 × 4 = 13. The jars are 13 kg.",
+   "The bag of rice is 2.5 kg more.",
+   "Add the jars and the rice.",
+   "So 13 + 2.5 = 15.5. The total mass is 15.5 kg."
+  ],
+  "why": "The total is 4 equal jars and 1 bag of rice.",
+  "say": [
+   "4 jars are 13 kg.",
+   "Add 2.5 kg of rice.",
+   "The total is 15.5 kg."
+  ],
+  "answer": "The 4 jars are 13 kg and the total mass is 15.5 kg.",
+  "pic": {
+   "fp": "c2wun",
+   "make": [
+    [
+     "Make 3.25 with counters, 4 times. These are the 4 jars.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 2,
+        "h": 5
+       },
+       {
+        "O": 3,
+        "t": 2,
+        "h": 5
+       },
+       {
+        "O": 3,
+        "t": 2,
+        "h": 5
+       },
+       {
+        "O": 3,
+        "t": 2,
+        "h": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Put them together. 12 ones, 8 tenths and 20 hundredths.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "O": 12,
+        "t": 8,
+        "h": 20
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange 20 hundredths for 2 tenths. Now 10 tenths make 1 one. The jars are 13 kg.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "T": 1,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put 2.5 under it for the bag of rice. Count all the counters.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "T": 1,
+        "O": 3
+       },
+       {
+        "O": 2,
+        "t": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3.25 kg, 4 jars and 2.5 kg.",
+     {
+      "k": "story",
+      "nums": [
+       "3.25 kg",
+       "4 jars",
+       "2.5 kg"
+      ],
+      "q": "Find the total mass."
+     }
+    ],
+    [
+     "Draw 4 equal parts for the jars. Draw 1 more part for the rice.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3.25,
+          "3.25",
+          "o"
+         ],
+         [
+          3.25,
+          "3.25",
+          "o"
+         ],
+         [
+          3.25,
+          "3.25",
+          "o"
+         ],
+         [
+          3.25,
+          "3.25",
+          "o"
+         ],
+         [
+          2.5,
+          "2.5",
+          "g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          3,
+          "4 jars"
+         ],
+         [
+          4,
+          4,
+          "rice"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find the 4 jars. 12 + 0.8 + 0.2 = 13 kg.",
+     {
+      "k": "area",
+      "w": [
+       3,
+       0.9,
+       0.5
+      ],
+      "h": [
+       4
+      ],
+      "wl": [
+       "3",
+       "0.2",
+       "0.05"
+      ],
+      "cells": [
+       [
+        "12",
+        "0.8",
+        "0.20"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the rice to the jars. Write the total mass.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           13,
+           "13",
+           "o"
+          ],
+          [
+           2.5,
+           "2.5",
+           "g"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           0,
+           "4 jars"
+          ],
+          [
+           1,
+           1,
+           "rice"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "13 + 2.5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -34,7 +34,61 @@
    "1 and itself.",
    "29 is prime."
   ],
-  "answer": "29 is prime."
+  "answer": "29 is prime.",
+  "pic": {
+   "fp": "1y21499",
+   "see": [
+    [
+     "Try to put 21 dots and 27 dots in 3 equal rows. Are the rows full?",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "top": "21 dots"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "top": "27 dots",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "Now try 29 dots and 33 dots in 3 equal rows. Look for an empty place.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 10,
+       "on": 29,
+       "top": "29 dots"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 11,
+       "top": "33 dots",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "So circle the prime number. A prime makes only 1 long row, never equal rows.",
+     {
+      "k": "cards",
+      "items": [
+       "21",
+       "27",
+       "29",
+       "33"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -340,5 +394,442 @@
    "4,527 + 1,386 = 5,913."
   ],
   "answer": "4,527 + 1,386 = 5,913."
+ },
+ "pre-1": {
+  "goal": "We find: a factor of 12.",
+  "steps": [
+   "A factor divides 12 with nothing left over.",
+   "12 ÷ 5: 2 left over. No.",
+   "12 ÷ 7: 5 left over. No.",
+   "12 ÷ 8: 4 left over. No.",
+   "So 12 ÷ 6 = 2, nothing left over. Circle 6."
+  ],
+  "why": "6 is a factor of 12 because 2 × 6 = 12.",
+  "say": [
+   "A factor leaves nothing over.",
+   "2 × 6 = 12.",
+   "6 is a factor of 12."
+  ],
+  "answer": "6 is a factor of 12.",
+  "pic": {
+   "fp": "131t2gq",
+   "see": [
+    [
+     "A factor of 12 makes full rows with 12 dots. Try rows of 5, then rows of 6.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5,
+       "on": 12,
+       "top": "rows of 5"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 6,
+       "top": "rows of 6",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "Try rows of 7, then rows of 8.",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 7,
+       "on": 12,
+       "top": "rows of 7"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 8,
+       "on": 12,
+       "top": "rows of 8",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "So circle the number that makes full rows, with no empty places.",
+     {
+      "k": "cards",
+      "items": [
+       "5",
+       "6",
+       "7",
+       "8"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: a common factor of 6 and 9.",
+  "steps": [
+   "The factors of 6 are 1, 2, 3 and 6.",
+   "The factors of 9 are 1, 3 and 9.",
+   "A common factor is in both lists.",
+   "So 3 is in both lists. Circle 3."
+  ],
+  "why": "3 divides 6 and 9 with nothing left over.",
+  "say": [
+   "A common factor is in both.",
+   "3 divides 6.",
+   "3 divides 9."
+  ],
+  "answer": "3 is a common factor of 6 and 9.",
+  "pic": {
+   "fp": "wa78qw",
+   "see": [
+    [
+     "Put 6 dots in full rows. The factors of 6 are the numbers you see: 1, 6, 2, 3.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 6,
+       "top": "1 × 6"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 3,
+       "top": "2 × 3"
+      }
+     ]
+    ],
+    [
+     "Put 9 dots in full rows. The factors of 9 are 1, 9 and 3.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 9,
+       "top": "1 × 9",
+       "c1": "b"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 3,
+       "top": "3 × 3",
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "So look at both lists. Circle the choice (2, 3, 4 or 5) that is in both.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Number",
+        "Factors"
+       ],
+       "rows": [
+        [
+         "6",
+         "1, 2, 3, 6"
+        ],
+        [
+         "9",
+         "1, 3, 9"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the fraction in its simplest form.",
+  "steps": [
+   "6/8: 2 divides 6 and 8. Not simplest.",
+   "4/6: 2 divides 4 and 6. Not simplest.",
+   "10/12: 2 divides 10 and 12. Not simplest.",
+   "5/9: only 1 divides 5 and 9.",
+   "So circle 5/9."
+  ],
+  "why": "In simplest form, only 1 divides both the top and the bottom.",
+  "say": [
+   "Look for a common factor.",
+   "5 and 9: only 1.",
+   "5/9 is in simplest form."
+  ],
+  "answer": "5/9 is in its simplest form.",
+  "pic": {
+   "fp": "sxjchw",
+   "make": [
+    [
+     "Take the 6/8 strip. Lay fourths under it. 2 eighths fit on each fourth.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        8,
+        "6/8"
+       ],
+       [
+        3,
+        4,
+        "3/4",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take the 4/6 strip. Lay thirds under it. 2 sixths fit on each third.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        6,
+        "4/6"
+       ],
+       [
+        2,
+        3,
+        "2/3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take the 10/12 strip. Lay sixths under it. 2 twelfths fit on each sixth.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        10,
+        12,
+        "10/12"
+       ],
+       [
+        5,
+        6,
+        "5/6",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take the 5/9 strip. Lay thirds under it. Does the colored part end on a line?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        9,
+        "5/9"
+       ],
+       [
+        0,
+        3,
+        "thirds"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Simplest form: only 1 divides both the top and the bottom. List the factors for 6/8.",
+     {
+      "k": "tab",
+      "head": [
+       "Fraction",
+       "Top: factors",
+       "Bottom: factors"
+      ],
+      "rows": [
+       [
+        "6/8",
+        "1, 2, 3, 6",
+        "1, 2, 4, 8"
+       ],
+       [
+        "5/9",
+        "",
+        ""
+       ],
+       [
+        "4/6",
+        "",
+        ""
+       ],
+       [
+        "10/12",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     }
+    ],
+    [
+     "List the factors for 5/9. Look for a number that is in both lists.",
+     {
+      "k": "tab",
+      "head": [
+       "Fraction",
+       "Top: factors",
+       "Bottom: factors"
+      ],
+      "rows": [
+       [
+        "6/8",
+        "1, 2, 3, 6",
+        "1, 2, 4, 8"
+       ],
+       [
+        "5/9",
+        "1, 5",
+        "1, 3, 9"
+       ],
+       [
+        "4/6",
+        "",
+        ""
+       ],
+       [
+        "10/12",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     }
+    ],
+    [
+     "List the factors for 4/6. Look for a number that is in both lists.",
+     {
+      "k": "tab",
+      "head": [
+       "Fraction",
+       "Top: factors",
+       "Bottom: factors"
+      ],
+      "rows": [
+       [
+        "6/8",
+        "1, 2, 3, 6",
+        "1, 2, 4, 8"
+       ],
+       [
+        "5/9",
+        "1, 5",
+        "1, 3, 9"
+       ],
+       [
+        "4/6",
+        "1, 2, 4",
+        "1, 2, 3, 6"
+       ],
+       [
+        "10/12",
+        "",
+        ""
+       ]
+      ],
+      "hr": [
+       2
+      ]
+     }
+    ],
+    [
+     "List the factors for 10/12. Look for a number that is in both lists.",
+     {
+      "k": "tab",
+      "head": [
+       "Fraction",
+       "Top: factors",
+       "Bottom: factors"
+      ],
+      "rows": [
+       [
+        "6/8",
+        "1, 2, 3, 6",
+        "1, 2, 4, 8"
+       ],
+       [
+        "5/9",
+        "1, 5",
+        "1, 3, 9"
+       ],
+       [
+        "4/6",
+        "1, 2, 4",
+        "1, 2, 3, 6"
+       ],
+       [
+        "10/12",
+        "1, 2, 5, 10",
+        "1, 2, 3, 4, 6, 12"
+       ]
+      ],
+      "hr": [
+       3
+      ]
+     }
+    ],
+    [
+     "So circle the fraction where only 1 is in both lists.",
+     {
+      "k": "tab",
+      "head": [
+       "Fraction",
+       "Top: factors",
+       "Bottom: factors"
+      ],
+      "rows": [
+       [
+        "6/8",
+        "1, 2, 3, 6",
+        "1, 2, 4, 8"
+       ],
+       [
+        "5/9",
+        "1, 5",
+        "1, 3, 9"
+       ],
+       [
+        "4/6",
+        "1, 2, 4",
+        "1, 2, 3, 6"
+       ],
+       [
+        "10/12",
+        "1, 2, 5, 10",
+        "1, 2, 3, 4, 6, 12"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

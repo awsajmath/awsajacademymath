@@ -302,5 +302,167 @@
    "It is obtuse."
   ],
   "answer": "The angle is obtuse."
+ },
+ "pre-2": {
+  "goal": "We find: the next number when we count in 10s.",
+  "steps": [
+   "110, 120, 130: each number is 10 more.",
+   "Add 10 more to 130.",
+   "So 130 + 10 = 140. The next number is 140."
+  ],
+  "why": "When we count in 10s, the tens digit goes up by 1 each time.",
+  "say": [
+   "Each jump is 10 more.",
+   "130 and 10 more is 140."
+  ],
+  "answer": "The next number is 140.",
+  "pic": {
+   "fp": "1rkb0xe",
+   "see": [
+    [
+     "Put the numbers on a number line. Find 110, 120 and 130.",
+     {
+      "k": "line",
+      "lo": 100,
+      "hi": 150,
+      "step": 10,
+      "lab": [
+       100,
+       110,
+       120,
+       130
+      ],
+      "pts": [
+       [
+        110,
+        null
+       ],
+       [
+        120,
+        null
+       ],
+       [
+        130,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the jumps. Each jump is 10 more.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        110,
+        120,
+        "+10"
+       ],
+       [
+        120,
+        130,
+        "+10"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump 10 more from 130. Write the number where you land.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        110,
+        120,
+        "+10"
+       ],
+       [
+        120,
+        130,
+        "+10"
+       ],
+       [
+        130,
+        140,
+        "+10"
+       ]
+      ],
+      "ask": [
+       140
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the time 30 minutes after 4:45.",
+  "steps": [
+   "4:45 and 15 minutes is 5:00.",
+   "30 − 15 = 15. There are 15 more minutes.",
+   "So 15 minutes after 5:00 is 5:15. The time is 5:15."
+  ],
+  "why": "We stop at the hour because it is easy to count on from 5:00.",
+  "say": [
+   "Go to 5:00 first.",
+   "That is 15 minutes.",
+   "Then 15 more minutes."
+  ],
+  "answer": "The time is 5:15.",
+  "pic": {
+   "fp": "5o04z8",
+   "see": [
+    [
+     "Start at 4:45. The minute hand points to the 9.",
+     {
+      "k": "clock",
+      "times": [
+       "4:45"
+      ]
+     }
+    ],
+    [
+     "Jump to the next hour first. From 4:45 to 5:00 is 15 minutes.",
+     {
+      "k": "open",
+      "stops": [
+       "4:45",
+       "5:00",
+       ""
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+15 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump 15 more minutes, because 15 and 15 make 30. Write the time.",
+     {
+      "k": "open",
+      "stops": [
+       "4:45",
+       "5:00",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+15 min"
+       ],
+       [
+        1,
+        2,
+        "+15 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

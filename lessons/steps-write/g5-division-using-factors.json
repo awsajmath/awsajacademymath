@@ -62,21 +62,158 @@
   "answer": "8 × 7 = 56."
  },
  "exit-1": {
-  "goal": "We decide: is Tamim right to divide 4,320 by 5, then by 10, to find ÷ 15?",
+  "goal": "We decide: can Tamim divide by 5, then by 10, to find 4,320 ÷ 15?",
   "steps": [
-   "Dividing by 5, then 10 is dividing by 5 × 10.",
-   "5 × 10 = 50, not 15.",
-   "15 = 3 × 5, so divide by 3, then by 5.",
-   "4,320 ÷ 3 = 1,440. 1,440 ÷ 5 = 288.",
-   "So circle b). 4,320 ÷ 15 = 288."
+   "Dividing by 5, then by 10 is dividing by 5 × 10.",
+   "5 × 10 = 50, not 15. Tamim is not right.",
+   "15 = 3 × 5. Divide by 3, then by 5.",
+   "4,320 ÷ 3 = 1,440.",
+   "So circle b). 1,440 ÷ 5 = 288, and 4,320 ÷ 15 = 288."
   ],
-  "why": "Use a factor pair of 15: 3 × 5 = 15.",
+  "why": "Two divisions one after the other multiply. We need a factor pair of 15.",
   "say": [
-   "15 = 3 × 5.",
-   "I circle b.",
-   "4,320 ÷ 15 = 288."
+   "5 times 10 is 50, not 15.",
+   "15 is 3 times 5.",
+   "Circle b."
   ],
-  "answer": "b) 15 = 3 × 5. 4,320 ÷ 15 = 288."
+  "answer": "b) No: 15 = 3 × 5. 4,320 ÷ 15 = 288.",
+  "pic": {
+   "fp": "r0zc0",
+   "make": [
+    [
+     "Take 15 cubes. Make 3 equal rows. Each row has 5. 15 = 3 × 5.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 5,
+      "as": "cube",
+      "side": "3",
+      "top": "5"
+     }
+    ],
+    [
+     "Now test 5 and 10. Make 5 rows of 10. Count the cubes: 50.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 10,
+      "as": "cube",
+      "side": "5",
+      "top": "10"
+     }
+    ],
+    [
+     "Look at both. We need two numbers that multiply to make 15.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          5,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "t": "3 × 5"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          10,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "grid": true,
+        "t": "5 × 10"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Test Tamim. Cut a bar into 5 parts. Cut each part into 10. That is 50 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        5,
+        "4,320",
+        "o",
+        10
+       ]
+      ]
+     }
+    ],
+    [
+     "Test b). Cut the bar into 3 parts. Cut each part into 5. That is 15 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        3,
+        "4,320",
+        "o",
+        5
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at c). ÷ 15 is still one hard step. ÷ 1 changes nothing.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        15,
+        "4,320",
+        "o",
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the answer that gives 15 parts in two easy steps.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 5 + 10",
+       "b) 3 × 5",
+       "c) 15, then 1"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 3,456,789 rounded to the nearest 100,000.",
@@ -110,5 +247,1456 @@
    "A square has 4 lines."
   ],
   "answer": "A square has 4 lines of symmetry."
+ },
+ "pre-2": {
+  "goal": "We find: 840 ÷ 4.",
+  "steps": [
+   "4 = 2 × 2. ÷ 4 is ÷ 2, then ÷ 2 again.",
+   "840 ÷ 2 = 420.",
+   "So 420 ÷ 2 = 210, and 840 ÷ 4 = 210."
+  ],
+  "why": "Half of a half is one fourth.",
+  "say": [
+   "4 is 2 times 2.",
+   "Halve, then halve again.",
+   "Half of 420 is 210."
+  ],
+  "answer": "840 ÷ 4 = 210.",
+  "pic": {
+   "fp": "10hyowz",
+   "see": [
+    [
+     "Draw a bar for 840. Cut it into 2 equal parts. Each part is 420.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "840",
+        "n": [
+         2,
+         420,
+         "420",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each part into 2 again. Now the bar has 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "840",
+        "n": [
+         4,
+         210,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "420"
+         ],
+         [
+          2,
+          3,
+          "420"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much 1 of the 4 parts is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "840",
+        "n": [
+         4,
+         210,
+         [
+          "?",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          1,
+          "420"
+         ],
+         [
+          2,
+          3,
+          "420"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: can Joud divide by 10, then by 4, to find 2,100 ÷ 14?",
+  "steps": [
+   "10 × 4 = 40, not 14. Joud used 10 + 4 = 14.",
+   "We need a factor pair: 14 = 2 × 7.",
+   "2,100 ÷ 2 = 1,050.",
+   "So circle False. 1,050 ÷ 7 = 150, and 2,100 ÷ 14 = 150."
+  ],
+  "why": "Two divisions one after the other multiply. They do not add.",
+  "say": [
+   "10 times 4 is 40, not 14.",
+   "14 is 2 times 7.",
+   "Divide by 2, then by 7."
+  ],
+  "answer": "False. 14 = 2 × 7, and 2,100 ÷ 14 = 150.",
+  "pic": {
+   "fp": "1d96bui",
+   "make": [
+    [
+     "Joud divides by 10, then by 4. Make 10 columns of 4 cubes. Count: 40, not 14.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 10,
+      "as": "cube",
+      "side": "4",
+      "top": "10"
+     }
+    ],
+    [
+     "Now take 14 cubes. Make 2 equal rows. How many are in each row?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 7,
+      "as": "cube",
+      "side": "2",
+      "top": "?"
+     }
+    ],
+    [
+     "Make 2,100 with counters: 2 thousands and 1 hundred.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Share into 2 equal rows. Exchange 1 hundred for 10 tens. Each row is 1,050.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "T": 5
+       },
+       {
+        "Th": 1,
+        "T": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Test Joud. Cut 2,100 into 10 parts. Cut each part into 4. That is 40 parts, not 14.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        10,
+        "2,100",
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Now use 2 × 7. Cut 2,100 into 2 parts. Cut each part into 7. That is 14 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        2,
+        "2,100",
+        "o",
+        7
+       ]
+      ]
+     }
+    ],
+    [
+     "First find 1 of the 2 big parts: 2,100 ÷ 2 = 1,050.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,100",
+        "n": [
+         2,
+         1050,
+         "1,050",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now share 1,050 into 7 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,100",
+        "n": [
+         14,
+         150,
+         [
+          "?",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 7,
+        "under": [
+         [
+          0,
+          6,
+          "1,050"
+         ],
+         [
+          7,
+          13,
+          "1,050"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for Joud. Then write how much 1 small part is.",
+     "="
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which ways find 5,440 ÷ 32?",
+  "steps": [
+   "Multiply the divisors in each way. We need 32.",
+   "4 × 8 = 32. Yes.",
+   "16 × 16 = 256. No.",
+   "2 × 4 × 4 = 32. Yes.",
+   "30 × 2 = 60. No.",
+   "So circle 5,440 ÷ 4 ÷ 8 and 5,440 ÷ 2 ÷ 4 ÷ 4. Both give 170."
+  ],
+  "why": "Divisions one after the other multiply. They must make 32 parts.",
+  "say": [
+   "Multiply the divisors.",
+   "Do they make 32?",
+   "If yes, circle the way."
+  ],
+  "answer": "5,440 ÷ 4 ÷ 8 and 5,440 ÷ 2 ÷ 4 ÷ 4 both find 5,440 ÷ 32 = 170.",
+  "pic": {
+   "fp": "13f1iig",
+   "make": [
+    [
+     "÷ 4, then ÷ 8: make 4 rows of 8 cubes. How many cubes?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 8,
+      "as": "cube",
+      "side": "4",
+      "top": "8"
+     }
+    ],
+    [
+     "÷ 16, then ÷ 16: draw 16 rows of 16 squares. Is it 32, or many more?",
+     {
+      "k": "arr",
+      "r": 16,
+      "c": 16,
+      "side": "16",
+      "top": "16",
+      "as": "sq"
+     }
+    ],
+    [
+     "÷ 2, then ÷ 4, then ÷ 4: build 2 layers. Each layer has 4 rows of 4 cubes. Count both.",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 4,
+      "h": 2,
+      "cubes": true,
+      "labs": [
+       "4",
+       "4",
+       "2"
+      ]
+     }
+    ],
+    [
+     "÷ 30, then ÷ 2: make 2 rows of 30 cubes. How many cubes?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 30,
+      "as": "cube",
+      "side": "2",
+      "top": "30"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "÷ 4, then ÷ 8: 4 parts, each cut into 8. 4 × 8 = 32 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        4,
+        "5,440",
+        "o",
+        8
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 16, then ÷ 16 makes 16 × 16 parts. 100 + 60 + 60 + 36 = 256.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       6
+      ],
+      "h": [
+       10,
+       6
+      ],
+      "cells": [
+       [
+        "100",
+        "60"
+       ],
+       [
+        "60",
+        "36"
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 2, then ÷ 4 makes 8 parts. Cut each part into 4 again. 8 × 4 = 32 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8,
+        "5,440",
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 30, then ÷ 2: 30 parts, each cut into 2. 30 × 2 = 60 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        30,
+        "5,440",
+        "o",
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every way that cuts 5,440 into exactly 32 parts.",
+     {
+      "k": "cards",
+      "items": [
+       "÷ 4 ÷ 8",
+       "÷ 16 ÷ 16",
+       "÷ 2 ÷ 4 ÷ 4",
+       "÷ 30 ÷ 2"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 360 ÷ 40 with factors.",
+  "steps": [
+   "40 = 10 × 4. Divide by 10, then by 4.",
+   "360 ÷ 10 = 36.",
+   "So 36 ÷ 4 = 9, and 360 ÷ 40 = 9."
+  ],
+  "why": "10 parts, each cut into 4, make 40 parts.",
+  "say": [
+   "40 is 10 times 4.",
+   "Divide by 10, then by 4.",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "360 ÷ 40 = 9.",
+  "pic": {
+   "fp": "12e5gux",
+   "make": [
+    [
+     "Take 40 cubes. Make 10 rows of 4. This shows 40 = 10 × 4.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 4,
+      "as": "cube",
+      "side": "10",
+      "top": "4"
+     }
+    ],
+    [
+     "Make 360 with counters: 3 hundreds and 6 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "360 is 36 tens. Share each ten: 1 for each of 10 groups. Each group gets 36.",
+     {
+      "k": "grp",
+      "n": 10,
+      "t": "36",
+      "as": "txt"
+     }
+    ],
+    [
+     "Take one group of 36. Share it into 4 equal groups. How much is in each?",
+     {
+      "k": "grp",
+      "n": 4,
+      "t": "?",
+      "as": "txt"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 360. Cut it into 10 parts. 360 ÷ 10 = 36.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "360",
+        "n": [
+         10,
+         36,
+         "36",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every part into 4. 10 × 4 = 40 small parts. This is ÷ 40.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        10,
+        "360",
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 1 part: 36. Cut it into 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "360",
+        "n": [
+         10,
+         36,
+         "36",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 36",
+        "n": [
+         4,
+         9,
+         "",
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ],
+    [
+     "So write how much 1 small part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "360",
+        "n": [
+         10,
+         36,
+         "36",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 36",
+        "n": [
+         4,
+         9,
+         [
+          "?",
+          "",
+          "",
+          ""
+         ],
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 625 ÷ 25 with factors.",
+  "steps": [
+   "25 = 5 × 5. Divide by 5, then by 5 again.",
+   "625 ÷ 5 = 125.",
+   "So 125 ÷ 5 = 25, and 625 ÷ 25 = 25."
+  ],
+  "why": "5 parts, each cut into 5, make 25 parts.",
+  "say": [
+   "25 is 5 times 5.",
+   "Divide by 5 two times.",
+   "125 ÷ 5 = 25."
+  ],
+  "answer": "625 ÷ 25 = 25.",
+  "pic": {
+   "fp": "1qex9li",
+   "make": [
+    [
+     "Take 25 cubes. Make 5 rows of 5. This shows 25 = 5 × 5.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "cube",
+      "side": "5",
+      "top": "5"
+     }
+    ],
+    [
+     "Make 625 with counters: 6 hundreds, 2 tens, 5 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 2,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Share 625 into 5 equal groups. Exchange what is left over. Each group gets 125.",
+     {
+      "k": "grp",
+      "n": 5,
+      "t": "125",
+      "as": "txt"
+     }
+    ],
+    [
+     "Take one group of 125. Share it into 5 equal groups. How much is in each?",
+     {
+      "k": "grp",
+      "n": 5,
+      "t": "?",
+      "as": "txt"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 625. Cut it into 5 parts. 625 ÷ 5 = 125.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "625",
+        "n": [
+         5,
+         125,
+         "125",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every part into 5. 5 × 5 = 25 small parts. This is ÷ 25.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        5,
+        "625",
+        "o",
+        5
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 1 part: 125. Cut it into 5 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "625",
+        "n": [
+         5,
+         125,
+         "125",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 125",
+        "n": [
+         5,
+         25,
+         "",
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ],
+    [
+     "So write how much 1 small part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "625",
+        "n": [
+         5,
+         125,
+         "125",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 125",
+        "n": [
+         5,
+         25,
+         [
+          "?",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 1,275 ÷ 15 with factors.",
+  "steps": [
+   "15 = 5 × 3. Divide by 5, then by 3.",
+   "1,275 ÷ 5 = 255.",
+   "So 255 ÷ 3 = 85, and 1,275 ÷ 15 = 85."
+  ],
+  "why": "5 parts, each cut into 3, make 15 parts.",
+  "say": [
+   "15 is 5 times 3.",
+   "Divide by 5, then by 3.",
+   "255 ÷ 3 = 85."
+  ],
+  "answer": "1,275 ÷ 15 = 85.",
+  "pic": {
+   "fp": "nqo6f6",
+   "make": [
+    [
+     "Take 15 cubes. Make 5 rows of 3. This shows 15 = 5 × 3.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 3,
+      "as": "cube",
+      "side": "5",
+      "top": "3"
+     }
+    ],
+    [
+     "Make 1,275 with counters: 1 thousand, 2 hundreds, 7 tens, 5 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 2,
+        "T": 7,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Share 1,275 into 5 equal groups. Exchange what is left over. Each group gets 255.",
+     {
+      "k": "grp",
+      "n": 5,
+      "t": "255",
+      "as": "txt"
+     }
+    ],
+    [
+     "Take one group of 255. Share it into 3 equal groups. How much is in each?",
+     {
+      "k": "grp",
+      "n": 3,
+      "t": "?",
+      "as": "txt"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 1,275. Cut it into 5 parts. 1,275 ÷ 5 = 255.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,275",
+        "n": [
+         5,
+         255,
+         "255",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every part into 3. 5 × 3 = 15 small parts. This is ÷ 15.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        5,
+        "1,275",
+        "o",
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 1 part: 255. Cut it into 3 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,275",
+        "n": [
+         5,
+         255,
+         "255",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 255",
+        "n": [
+         3,
+         85,
+         "",
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ],
+    [
+     "So write how much 1 small part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,275",
+        "n": [
+         5,
+         255,
+         "255",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 255",
+        "n": [
+         3,
+         85,
+         [
+          "?",
+          "",
+          ""
+         ],
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which ways find 3,024 ÷ 36?",
+  "steps": [
+   "Multiply the divisors in each way. We need 36.",
+   "6 × 6 = 36. Yes.",
+   "18 × 18 = 324. No.",
+   "9 × 4 = 36. Yes.",
+   "30 × 6 = 180. No.",
+   "So circle 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4. Both give 84."
+  ],
+  "why": "Divisions one after the other multiply. They must make 36 parts.",
+  "say": [
+   "Multiply the divisors.",
+   "Do they make 36?",
+   "If yes, circle the way."
+  ],
+  "answer": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 both find 3,024 ÷ 36 = 84.",
+  "pic": {
+   "fp": "12n0qld",
+   "make": [
+    [
+     "÷ 6, then ÷ 6: make 6 rows of 6 cubes. Count them.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "cube",
+      "side": "6",
+      "top": "6"
+     }
+    ],
+    [
+     "÷ 18, then ÷ 18: draw 18 rows of 18 squares. Is it 36, or many more?",
+     {
+      "k": "arr",
+      "r": 18,
+      "c": 18,
+      "side": "18",
+      "top": "18",
+      "as": "sq"
+     }
+    ],
+    [
+     "÷ 9, then ÷ 4: make 4 rows of 9 cubes. Count them.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "as": "cube",
+      "side": "4",
+      "top": "9"
+     }
+    ],
+    [
+     "÷ 30, then ÷ 6: draw 6 rows of 30 squares. Is it 36, or many more?",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 30,
+      "side": "6",
+      "top": "30",
+      "as": "sq"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "÷ 6, then ÷ 6: 6 parts, each cut into 6. 6 × 6 = 36 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        6,
+        "3,024",
+        "o",
+        6
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 18, then ÷ 18 makes 18 × 18 parts. 100 + 80 + 80 + 64 = 324.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       8
+      ],
+      "h": [
+       10,
+       8
+      ],
+      "cells": [
+       [
+        "100",
+        "80"
+       ],
+       [
+        "80",
+        "64"
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 9, then ÷ 4: 9 parts, each cut into 4. 9 × 4 = 36 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        9,
+        "3,024",
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 30, then ÷ 6 makes 30 × 6 parts. 60 + 60 + 60 = 180.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       10,
+       10
+      ],
+      "h": [
+       6
+      ],
+      "cells": [
+       [
+        "60",
+        "60",
+        "60"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every way that cuts 3,024 into exactly 36 parts.",
+     {
+      "k": "cards",
+      "items": [
+       "÷ 6 ÷ 6",
+       "÷ 18 ÷ 18",
+       "÷ 9 ÷ 4",
+       "÷ 30 ÷ 6"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the cost of 1 laptop, then of 3 laptops.",
+  "steps": [
+   "18 = 2 × 9. Divide by 2, then by 9.",
+   "7,200 ÷ 2 = 3,600.",
+   "3,600 ÷ 9 = 400. 1 laptop costs QR 400.",
+   "So 3 × 400 = 1,200. 3 laptops cost QR 1,200."
+  ],
+  "why": "18 equal parts make QR 7,200. 1 part is 1 laptop.",
+  "say": [
+   "18 is 2 times 9.",
+   "1 laptop costs QR 400.",
+   "3 laptops: 3 times 400."
+  ],
+  "answer": "1 laptop costs QR 400. 3 laptops cost QR 1,200.",
+  "pic": {
+   "fp": "h8geta",
+   "make": [
+    [
+     "Put 72 paper squares on the table. Each one is a QR 100 note. That is QR 7,200.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 9,
+      "as": "sq"
+     }
+    ],
+    [
+     "18 = 2 × 9. First make 2 equal groups. Each group has 36 notes: QR 3,600.",
+     {
+      "+": 1,
+      "rcuts": [
+       4
+      ]
+     }
+    ],
+    [
+     "Take one group. Share it between 9 laptops, one column each. Count the notes for 1 laptop.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "hc": [
+       0
+      ],
+      "top": "9 laptops",
+      "as": "sq"
+     }
+    ],
+    [
+     "Now take the notes for 3 laptops. Count in hundreds.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "hc": [
+       0,
+       1,
+       2
+      ],
+      "top": "9 laptops",
+      "as": "sq"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 7,200, 18 laptops and 3 laptops.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 7,200",
+       "18 laptops",
+       "3 laptops"
+      ],
+      "q": "What do 1 laptop and 3 laptops cost?"
+     }
+    ],
+    [
+     "Draw a bar for all the money. Cut it into 18 equal parts, 1 for each laptop.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 7,200",
+        "n": [
+         18,
+         400,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "18 = 2 × 9. Find half first: 7,200 ÷ 2 = 3,600. Each half has 9 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 7,200",
+        "n": [
+         18,
+         400,
+         "",
+         "w"
+        ],
+        "under": [
+         [
+          0,
+          8,
+          "QR 3,600"
+         ],
+         [
+          9,
+          17,
+          "QR 3,600"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 3,600 into its 9 parts. 1 part is the cost of 1 laptop.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 7,200",
+        "n": [
+         18,
+         400,
+         [
+          "?",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          8,
+          "QR 3,600"
+         ],
+         [
+          9,
+          17,
+          "QR 3,600"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the cost of 1 laptop. Then write the cost of 3 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 7,200",
+        "n": [
+         18,
+         400,
+         "",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: who is correct, Mo or Dana? Then we find 2,560 ÷ 16.",
+  "steps": [
+   "Mo: 10 × 6 = 60. That is not 16.",
+   "Dana: 4 × 4 = 16. That is ÷ 16.",
+   "2,560 ÷ 4 = 640.",
+   "So circle Dana. 640 ÷ 4 = 160, and 2,560 ÷ 16 = 160."
+  ],
+  "why": "The two divisors must multiply to make 16. Mo used 10 + 6.",
+  "say": [
+   "10 times 6 is 60.",
+   "4 times 4 is 16.",
+   "Divide by 4 two times."
+  ],
+  "answer": "Dana is correct. 2,560 ÷ 16 = 160.",
+  "pic": {
+   "fp": "1exwih6",
+   "make": [
+    [
+     "Mo uses 10 and 6. Make 6 rows of 10 cubes. Count: 60, not 16.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 10,
+      "as": "cube",
+      "side": "6",
+      "top": "10"
+     }
+    ],
+    [
+     "Dana uses 4 and 4. Make 4 rows of 4 cubes. How many cubes?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 4,
+      "as": "cube",
+      "side": "4",
+      "top": "4"
+     }
+    ],
+    [
+     "Make 2,560 with counters: 2 thousands, 5 hundreds, 6 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5,
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Share 2,560 into 4 equal rows. Exchange thousands for hundreds. Each row is 640.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 4
+       },
+       {
+        "H": 6,
+        "T": 4
+       },
+       {
+        "H": 6,
+        "T": 4
+       },
+       {
+        "H": 6,
+        "T": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mo: cut 2,560 into 10 parts. Cut each part into 6. 10 × 6 = 60 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        10,
+        "2,560",
+        "o",
+        6
+       ]
+      ]
+     }
+    ],
+    [
+     "Dana: cut 2,560 into 4 parts. Cut each part into 4. 4 × 4 = 16 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        4,
+        "2,560",
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "We need ÷ 16. Start with 4 parts: 2,560 ÷ 4 = 640.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,560",
+        "n": [
+         4,
+         640,
+         "640",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 part: 640. Cut it into 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,560",
+        "n": [
+         4,
+         640,
+         "640",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 640",
+        "n": [
+         4,
+         160,
+         "",
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ],
+    [
+     "So circle who makes 16 parts. Then write how much 1 small part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,560",
+        "n": [
+         4,
+         640,
+         "640",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "top": "1 part: 640",
+        "n": [
+         4,
+         160,
+         [
+          "?",
+          "",
+          "",
+          ""
+         ],
+         "g"
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ]
+   ]
+  }
  }
 }

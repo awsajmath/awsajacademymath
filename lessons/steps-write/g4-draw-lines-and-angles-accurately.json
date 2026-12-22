@@ -352,5 +352,178 @@
    "The angle is acute."
   ],
   "answer": "Mark 50 on the scale that starts at the 0 on the line (the inner scale), then join the dot to the mark. The angle is acute."
+ },
+ "wedo-3": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "65 is less than 90. An angle less than 90° is acute: True.",
+   "130 is greater than 90, not less: False.",
+   "A square corner is 90°. It is a right angle: True.",
+   "So circle True, False, True."
+  ],
+  "why": "We compare every angle with a right angle, 90°.",
+  "say": [
+   "Acute is less than 90 degrees.",
+   "A right angle is 90 degrees.",
+   "130 is more than 90."
+  ],
+  "answer": "65° is acute: True. 130° is less than 90°: False. 90° is a right angle: True.",
+  "pic": {
+   "fp": "1iruvb6",
+   "make": [
+    [
+     "Take the square corner of a sheet of paper. It is a right angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "corner"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 65° with a protractor. Count from 0. Put the paper corner on it. Is it smaller?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        65,
+        "65°",
+        "g"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "Draw 130° with a protractor. Put the paper corner on it. Is it smaller or bigger?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        130,
+        "130°",
+        "p"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "Measure the paper corner with the protractor. Read the number.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "?",
+        "o"
+       ]
+      ],
+      "prot": true
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sentence 1: draw 65° next to a right angle. Acute angles are smaller than 90°.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "right angle"
+       },
+       {
+        "parts": [
+         [
+          65,
+          "65°",
+          "g"
+         ]
+        ],
+        "t": "sentence 1"
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 2: draw 130° next to a right angle. Which one is open wider?",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "right angle"
+       },
+       {
+        "parts": [
+         [
+          130,
+          "130°",
+          "p"
+         ]
+        ],
+        "t": "sentence 2"
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 3: a square corner is a right angle. Read its size on the protractor.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "o"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "So find each angle on the number line. Circle True or False for each sentence.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 180,
+      "step": 10,
+      "lab": 30,
+      "u": "°",
+      "pts": [
+       [
+        65,
+        "65°",
+        "g"
+       ],
+       [
+        130,
+        "130°",
+        "p"
+       ],
+       [
+        90,
+        "90°",
+        "o"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

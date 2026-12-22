@@ -178,5 +178,2169 @@
    "3 fourths ÷ 3 = 1 fourth."
   ],
   "answer": "3 fourths ÷ 3 = 1 fourth (1/4)."
+ },
+ "ido-1": {
+  "goal": "We find: the 2 answers, in the right order.",
+  "steps": [
+   "Line 1: brackets first. 2/3 + 2/3 = 4/3.",
+   "Then multiply by 3: 4/3 × 3 = 12/3. 3 thirds make 1 whole.",
+   "Line 2: × first. 2/3 × 3 = 6/3 = 2.",
+   "Then add 2/3 to 2.",
+   "So line 1 is 12/3 = 4. Line 2 is 2/3 + 2 = 2 2/3."
+  ],
+  "why": "The numbers are the same, but the order is different.",
+  "say": [
+   "Brackets first.",
+   "Then × before +."
+  ],
+  "answer": "(2/3 + 2/3) × 3 = 4. 2/3 + 2/3 × 3 = 2 2/3.",
+  "pic": {
+   "fp": "1cyjlq6",
+   "make": [
+    [
+     "Line 1: do the brackets first. Put 2/3 and 2/3 together: 4 thirds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          3,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "2/3 + 2/3",
+        "parts": [
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Then × 3. Make 3 groups of 4 thirds. Count the thirds. How many wholes is it?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Line 2: no brackets, × goes first. Make 3 groups of 2 thirds. That is 6 thirds: 2 wholes.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Then add. Put 1 more 2/3 with the 2 wholes. Count again.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        3
+       ],
+       [
+        2,
+        3,
+        null,
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Ring the part to do first. Brackets go first. If there are no brackets, × goes before +.",
+     {
+      "k": "eq",
+      "rows": [
+       "[(2/3 + 2/3)] × 3",
+       "2/3 + [2/3 × 3]"
+      ]
+     }
+    ],
+    [
+     "Line 1: 2/3 + 2/3 = 4/3. Then × 3: make 3 jumps of 4/3.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "jumps": [
+       [
+        0.0,
+        1.3333333333333333,
+        "+ 4/3"
+       ],
+       [
+        1.3333333333333333,
+        2.6666666666666665,
+        "+ 4/3"
+       ],
+       [
+        2.6666666666666665,
+        4.0,
+        "+ 4/3"
+       ]
+      ],
+      "ask": [
+       4
+      ]
+     }
+    ],
+    [
+     "Line 2: × first. Make 3 jumps of 2/3. They land on 2.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.6666666666666666,
+        "+ 2/3"
+       ],
+       [
+        0.6666666666666666,
+        1.3333333333333333,
+        "+ 2/3"
+       ],
+       [
+        1.3333333333333333,
+        2.0,
+        "+ 2/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Then add the other 2/3. Make 1 more jump from 2. Count the small marks after 2.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.6666666666666666,
+        "+ 2/3"
+       ],
+       [
+        0.6666666666666666,
+        1.3333333333333333,
+        "+ 2/3"
+       ],
+       [
+        1.3333333333333333,
+        2.0,
+        "+ 2/3"
+       ],
+       [
+        2.0,
+        2.6666666666666665,
+        "+ 2/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write where each line lands. The answers are different.",
+     {
+      "k": "eq",
+      "rows": [
+       "(2/3 + 2/3) × 3 = ?",
+       "2/3 + 2/3 × 3 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We decide: how 0.7 and 0.65 compare.",
+  "steps": [
+   "0.7 is 0.70.",
+   "The ones are the same: 0 and 0.",
+   "Compare the tenths: 7 tenths and 6 tenths.",
+   "So 7 tenths is more. 0.7 > 0.65."
+  ],
+  "why": "More digits does not mean a greater number. Compare tenths first.",
+  "say": [
+   "Compare the tenths first.",
+   "7 tenths is more than 6 tenths."
+  ],
+  "answer": "0.7 > 0.65.",
+  "pic": {
+   "fp": "1qodkkg",
+   "see": [
+    [
+     "Shade 0.7 and 0.65. 0.7 is 70 hundredths. 0.65 is 65 hundredths.",
+     {
+      "k": "sq100",
+      "n": [
+       70,
+       65
+      ],
+      "names": [
+       "0.7",
+       "0.65"
+      ]
+     }
+    ],
+    [
+     "Write both in a chart. Look at the biggest places first: ones, then tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.70",
+       "0.65"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "So compare 7 tenths and 6 tenths. Write >, < or =.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "t"
+       ],
+       [
+        1,
+        "t"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how much rice Omar needs.",
+  "steps": [
+   "1/2 of the recipe means 1/2 × 1 1/2.",
+   "1 1/2 = 3/2.",
+   "Multiply the tops and multiply the bottoms.",
+   "So 1/2 × 3/2 = 3/4. Omar needs 3/4 cup of rice."
+  ],
+  "why": "Half of 6 fourths is 3 fourths.",
+  "say": [
+   "1 1/2 is 3 halves.",
+   "Take half of it."
+  ],
+  "answer": "Omar needs 3/4 cup of rice.",
+  "pic": {
+   "fp": "ndatd2",
+   "make": [
+    [
+     "Take paper strips for 1 1/2 cups: 1 whole strip and 1 half. That is 3 halves.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Omar needs half. Fold every half into 2 equal parts. Now the parts are fourths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        2,
+        null,
+        "o",
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut out the 6 fourths. Share them into 2 equal groups. Count Omar's fourths.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 3,
+      "as": "txt",
+      "t": "1/4 + 1/4 + 1/4",
+      "ring": [
+       0
+      ],
+      "names": [
+       "Omar uses",
+       "not used"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1 1/2 cups and 1/2.",
+     {
+      "k": "story",
+      "nums": [
+       "1 1/2 cups",
+       "1/2"
+      ],
+      "q": "How much rice does Omar need?"
+     }
+    ],
+    [
+     "Draw a bar for 1 1/2 cups. It is 3 halves.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 1/2 cups",
+        "n": [
+         3,
+         2.0,
+         "1/2",
+         "o"
+        ],
+        "shade": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every half into 2 equal parts. Each part is 1/4 cup. Count 6 fourths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 1/2 cups",
+        "n": [
+         6,
+         1.0,
+         "1/4",
+         "o"
+        ],
+        "shade": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Omar makes half of the recipe. Shade half of the 6 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 1/2 cups",
+        "n": [
+         6,
+         1.0,
+         "1/4",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "Omar"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the shaded fourths. Write how much rice Omar needs.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 1/2 cups",
+        "n": [
+         6,
+         1.0,
+         "1/4",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: (2/3 + 2/3) ÷ 3.",
+  "steps": [
+   "Brackets first: 2/3 + 2/3 = 4/3.",
+   "Then divide by 3. Cut each third into 3: 4/3 = 12/9.",
+   "Share 12 ninths into 3 equal groups.",
+   "So 12/9 ÷ 3 = 4/9."
+  ],
+  "why": "12 ninths can be shared into 3 equal groups.",
+  "say": [
+   "Brackets first.",
+   "4 thirds is 12 ninths.",
+   "Share 12 ninths into 3."
+  ],
+  "answer": "(2/3 + 2/3) ÷ 3 = 4/9.",
+  "pic": {
+   "fp": "17soday",
+   "make": [
+    [
+     "Do the brackets first. Put 2/3 and 2/3 together: 4 thirds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          3,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "4/3",
+        "parts": [
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "We must share 4 thirds into 3 equal groups. Cut every third into 3 small parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        3,
+        null,
+        "o",
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Each small part is 1 ninth. Share the 12 ninths into 3 groups. Count 1 group.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 4,
+      "ring": [
+       0
+      ],
+      "as": "cube",
+      "c": "o",
+      "names": "1 group"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Ring the brackets. We do them first.",
+     {
+      "k": "eq",
+      "rows": [
+       "[(2/3 + 2/3)] ÷ 3"
+      ]
+     }
+    ],
+    [
+     "2/3 + 2/3 = 4/3. Draw it under 1 whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          9,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "4/3",
+        "parts": [
+         [
+          3,
+          "1/3",
+          "o"
+         ],
+         [
+          3,
+          "1/3",
+          "o"
+         ],
+         [
+          3,
+          "1/3",
+          "o"
+         ],
+         [
+          3,
+          "1/3",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now ÷ 3. Cut every third into 3 equal parts. The whole has 9 parts now: ninths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          9,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ]
+        ],
+        "lab": "4/3"
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 12 ninths into 3 equal groups. Shade 1 group.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          9,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ]
+        ],
+        "lab": "4/3",
+        "under": [
+         [
+          0,
+          3,
+          "group 1"
+         ],
+         [
+          4,
+          7,
+          "group 2"
+         ],
+         [
+          8,
+          11,
+          "group 3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the ninths in 1 group. Write the fraction.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "parts": [
+         [
+          9,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "o"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ],
+         [
+          1,
+          "1/9",
+          "w"
+         ]
+        ],
+        "lab": "4/3",
+        "under": [
+         [
+          0,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is half of a half of a half an eighth?",
+  "steps": [
+   "Half of a half: 1/2 × 1/2 = 1/4.",
+   "Half of that: 1/2 × 1/4. The whole now has 8 equal parts.",
+   "So 1/2 × 1/2 × 1/2 = 1/8. Circle True."
+  ],
+  "why": "Each half cuts the parts in 2: 2 parts, 4 parts, 8 parts.",
+  "say": [
+   "Half of a half is a fourth.",
+   "Half of a fourth is an eighth."
+  ],
+  "answer": "True: 1/2 × 1/2 × 1/2 = 1/8.",
+  "pic": {
+   "fp": "11elqua",
+   "make": [
+    [
+     "Take a paper strip. Fold it in half. Open it. Color 1 of the 2 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold it in half again. That is a half of a half. Open it. Count 4 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        null,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold it in half one more time. Open it. How many equal parts are there now?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        8,
+        null,
+        "p"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 whole. Under it, draw a half.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1,
+        "1",
+        "n"
+       ],
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Half of the half: cut it into 2 equal parts. Take 1. It is 1/4 of the whole.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1,
+        "1",
+        "n"
+       ],
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        1,
+        4,
+        "1/4",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Half of the fourth: cut it into 2 equal parts. Take 1. Count the parts in the whole.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1,
+        "1",
+        "n"
+       ],
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        1,
+        4,
+        "1/4",
+        "g"
+       ],
+       [
+        1,
+        8,
+        "?",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare that part with an eighth. Circle True or False. Explain.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how much flour Mona needs.",
+  "steps": [
+   "1/2 of the recipe means 1/2 × 2 1/4.",
+   "2 1/4 = 9/4.",
+   "1/2 × 9/4 = 9/8.",
+   "8 eighths make 1 whole, and 1 eighth is left.",
+   "So 9/8 = 1 1/8. Mona needs 1 1/8 cups of flour."
+  ],
+  "why": "Half of 2 is 1, and half of 1/4 is 1/8.",
+  "say": [
+   "Half of 2 cups is 1 cup.",
+   "Half of 1/4 cup is 1/8 cup."
+  ],
+  "answer": "Mona needs 1 1/8 cups of flour.",
+  "pic": {
+   "fp": "1eq6bjw",
+   "make": [
+    [
+     "Take strips for 2 1/4 cups. Fold every whole into 4 parts. Count 9 fourths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold every fourth into 2 equal parts. Now there are 18 eighths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        4,
+        null,
+        "o",
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Mona needs half. Share the 18 eighths into 2 equal groups: 9 eighths in each.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 9,
+      "as": "cube",
+      "c": "o",
+      "ring": [
+       0
+      ],
+      "names": [
+       "Mona uses",
+       "not used"
+      ]
+     }
+    ],
+    [
+     "Put 8 eighths together to make 1 whole. What is left?",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 8,
+      "as": "cube",
+      "c": "o",
+      "left": 1,
+      "names": [
+       "1 whole"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2 1/4 cups and 1/2.",
+     {
+      "k": "story",
+      "nums": [
+       "2 1/4 cups",
+       "1/2"
+      ],
+      "q": "How much flour does Mona need?"
+     }
+    ],
+    [
+     "Draw a bar: 2 whole cups and 1/4 cup.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2 1/4 cups",
+        "parts": [
+         [
+          8,
+          "1",
+          "w"
+         ],
+         [
+          8,
+          "1",
+          "w"
+         ],
+         [
+          2,
+          "1/4",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take half of the 2 whole cups. Shade 1 whole cup.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2 1/4 cups",
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "w"
+         ],
+         [
+          2,
+          "1/4",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take half of the 1/4 cup. Cut it into 2 equal parts. Each part is 1/8 cup.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2 1/4 cups",
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "w"
+         ],
+         [
+          1,
+          "1/8",
+          "o"
+         ],
+         [
+          1,
+          "1/8",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So put the 2 shaded parts together. Write how much flour Mona needs.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "2 1/4 cups",
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "w"
+          ],
+          [
+           1,
+           "1/8",
+           "o"
+          ],
+          [
+           1,
+           "1/8",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/2 × 2 1/4 = ? cups"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "Add the 4 sides: 4 × 3/4 = 12/4.",
+   "4 fourths make 1 m.",
+   "So 12/4 = 3. The perimeter is 3 m. Circle a)."
+  ],
+  "why": "The perimeter is the length all the way around.",
+  "say": [
+   "4 sides of 3 fourths.",
+   "12 fourths is 3 wholes."
+  ],
+  "answer": "a) The perimeter is 3 m.",
+  "pic": {
+   "fp": "vs0awo",
+   "make": [
+    [
+     "Take 4 strips of 1 m. Color 3/4 m on each. Each colored part is 1 side of the square.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        4,
+        "side 1",
+        "o"
+       ],
+       [
+        3,
+        4,
+        "side 2",
+        "g"
+       ],
+       [
+        3,
+        4,
+        "side 3",
+        "p"
+       ],
+       [
+        3,
+        4,
+        "side 4",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 4 colored parts in one long line. Each has 3 fourths. Count the fourths: 12.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 fourths make 1 m. Make groups of 4 fourths. Count the groups.",
+     {
+      "+": 1,
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "1 m"
+         ],
+         [
+          4,
+          7,
+          "1 m"
+         ],
+         [
+          8,
+          11,
+          "1 m"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the square. It has 4 equal sides. Write 3/4 m on each side.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "sides": [
+         "3/4 m",
+         "3/4 m",
+         "3/4 m",
+         "3/4 m"
+        ],
+        "right": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "ticks": [
+         1,
+         1,
+         1,
+         1
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The perimeter is all the way around: 4 sides. Draw the 4 sides in one line.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          3,
+          "3/4",
+          "o"
+         ],
+         [
+          3,
+          "3/4",
+          "g"
+         ],
+         [
+          3,
+          "3/4",
+          "p"
+         ],
+         [
+          3,
+          "3/4",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every side into fourths. 4 × 3 = 12 fourths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 fourths make 1 m. Put the fourths in groups of 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "p"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ],
+         [
+          1,
+          "1/4",
+          "y"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "1 m"
+         ],
+         [
+          4,
+          7,
+          "1 m"
+         ],
+         [
+          8,
+          11,
+          "1 m"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the meters. Circle that perimeter.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many boys wear glasses.",
+  "steps": [
+   "1/3 of 24: 24 ÷ 3 = 8.",
+   "2/3 are boys: 2 × 8 = 16 boys.",
+   "1/4 of the boys wear glasses. Share the 16 boys into 4 equal groups.",
+   "So 16 ÷ 4 = 4. 4 boys wear glasses."
+  ],
+  "why": "The 1/4 is of the boys, not of the whole class.",
+  "say": [
+   "First find the boys: 16.",
+   "Then find 1/4 of 16."
+  ],
+  "answer": "4 boys wear glasses.",
+  "pic": {
+   "fp": "1qxgu6e",
+   "make": [
+    [
+     "Take 24 counters for the children. Share them into 3 equal groups: 8 in each.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 8,
+      "names": "1/3"
+     }
+    ],
+    [
+     "2/3 are boys. Ring 2 groups. Count the boys: 16.",
+     {
+      "+": 1,
+      "names": [
+       "boys",
+       "boys",
+       "not boys"
+      ],
+      "ring": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Take only the 16 boys. Share them into 4 equal groups.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 4,
+      "c": "b",
+      "names": "1/4"
+     }
+    ],
+    [
+     "1/4 of the boys wear glasses. Ring 1 group. Count the boys in it.",
+     {
+      "+": 1,
+      "names": [
+       "glasses",
+       "",
+       "",
+       ""
+      ],
+      "ring": [
+       0
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 24, 2/3 and 1/4.",
+     {
+      "k": "story",
+      "nums": [
+       "24 children",
+       "2/3",
+       "1/4"
+      ],
+      "q": "How many boys wear glasses?"
+     }
+    ],
+    [
+     "Draw a bar of 24. Cut it into 3 equal parts: 24 ÷ 3 = 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "children",
+        "top": "24",
+        "n": [
+         3,
+         8,
+         "8",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "2/3 are boys. Shade 2 parts: 8 + 8 = 16 boys.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "children",
+        "top": "24",
+        "n": [
+         3,
+         8,
+         "8",
+         "o"
+        ],
+        "shade": 2,
+        "under": [
+         [
+          0,
+          1,
+          "16 boys"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw only the 16 boys. Cut this bar into 4 equal parts. Shade 1 part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "children",
+        "n": [
+         3,
+         8,
+         "8",
+         "o"
+        ],
+        "shade": 2,
+        "under": [
+         [
+          0,
+          1,
+          "16 boys"
+         ]
+        ]
+       },
+       {
+        "lab": "boys",
+        "n": [
+         4,
+         4,
+         "",
+         "g"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "So work out 16 ÷ 4. Write how many boys wear glasses.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "children",
+        "n": [
+         3,
+         8,
+         "8",
+         "o"
+        ],
+        "shade": 2,
+        "under": [
+         [
+          0,
+          1,
+          "16 boys"
+         ]
+        ]
+       },
+       {
+        "lab": "boys",
+        "n": [
+         4,
+         4,
+         "",
+         "g"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "No brackets, × first: 2/3 × 3 = 2. 2/3 + 2 = 2 2/3, not 4: false.",
+   "Brackets first: 4/3 × 3 = 12/3 = 4. Same: true.",
+   "Ninths are bigger parts than twelfths. 1/9 > 1/12: true.",
+   "So the answers are False, True, True."
+  ],
+  "why": "Brackets go first. If there are none, × goes before +.",
+  "say": [
+   "Brackets first.",
+   "Then × before +.",
+   "More parts means smaller parts."
+  ],
+  "answer": "2/3 + 2/3 × 3 = 4: False (it is 2 2/3). (2/3 + 2/3) × 3 = 4: True. 1/9 > 1/12: True.",
+  "pic": {
+   "fp": "5azdic",
+   "make": [
+    [
+     "Line 1 has no brackets. × goes first. Make 3 groups of 2/3: 2 wholes.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Then add 1 more 2/3. Put it with the 2 wholes. Is it 4 wholes?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        3
+       ],
+       [
+        2,
+        3,
+        null,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Line 2 has brackets. 2/3 + 2/3 is 4 thirds. Make 3 groups. Count the thirds. Is it 4 wholes?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "Line 3: put a 1/9 strip over a 1/12 strip. Which part is longer?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        9,
+        "1/9"
+       ],
+       [
+        1,
+        12,
+        "1/12",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Lines 1 and 2: ring what goes first. Brackets go first. Then × goes before +.",
+     {
+      "k": "eq",
+      "rows": [
+       "2/3 + [2/3 × 3]",
+       "[(2/3 + 2/3)] × 3"
+      ]
+     }
+    ],
+    [
+     "Line 1: 3 jumps of 2/3 land on 2. Then 1 more jump of 2/3. Look at 4.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.6666666666666666,
+        "+ 2/3"
+       ],
+       [
+        0.6666666666666666,
+        1.3333333333333333,
+        "+ 2/3"
+       ],
+       [
+        1.3333333333333333,
+        2.0,
+        "+ 2/3"
+       ],
+       [
+        2.0,
+        2.6666666666666665,
+        "+ 2/3"
+       ]
+      ],
+      "ring": [
+       4
+      ]
+     }
+    ],
+    [
+     "Line 2: 2/3 + 2/3 = 4/3. Make 3 jumps of 4/3. Look at 4.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "jumps": [
+       [
+        0.0,
+        1.3333333333333333,
+        "+ 4/3"
+       ],
+       [
+        1.3333333333333333,
+        2.6666666666666665,
+        "+ 4/3"
+       ],
+       [
+        2.6666666666666665,
+        4.0,
+        "+ 4/3"
+       ]
+      ],
+      "ring": [
+       4
+      ]
+     }
+    ],
+    [
+     "Line 3: cut one whole into 9 parts and one into 12 parts. Compare 1 part of each.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        9,
+        "1/9"
+       ],
+       [
+        1,
+        12,
+        "1/12",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each line. Use what your pictures show.",
+     {
+      "k": "tab",
+      "head": [
+       "line",
+       "look at"
+      ],
+      "rows": [
+       [
+        "2/3 + 2/3 × 3 = 4",
+        "Did it land on 4?"
+       ],
+       [
+        "(2/3 + 2/3) × 3 = 4",
+        "Did it land on 4?"
+       ],
+       [
+        "1/9 > 1/12",
+        "Is 1/9 longer?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }
