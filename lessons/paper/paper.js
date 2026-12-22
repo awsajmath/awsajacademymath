@@ -634,10 +634,36 @@
     }
     return svg.replace(/<rect\b[^>]*\bdata-q="[^"]*"[^>]*\/>/, t => t + (ans ? txt(t, ans) : ''));
   }
+  /* a drawing's labels and bars put right before it is shown (audit 6, 22 Dec):
+       - labels in one row that run into each other ("100 g200 g300 g", "+1+1+1") get smaller letters until they fit;
+       - a label past the drawing's edge ("ayer 1") widens the drawing's viewBox;
+       - a fraction bar whose last cells were moved on their own goes back to one piece. */
+  const CHW = { ' ': 0.27, ',': 0.33, '.': 0.35, m: 0.93, '1': 0.605 }, labW = (t, fs) => [...t].reduce((a, c) => a + (CHW[c] || 0.605), 0) * fs;
+  function tidySvg(h) {
+    if (!/^\s*<svg[\s>]/i.test(h || '') || !/<text|data-bar=/.test(h)) return h;
+    const doc = new DOMParser().parseFromString(h, 'image/svg+xml'), root = doc.documentElement; if (!root || root.nodeName !== 'svg') return h;
+    let ch = false; const num = (e, k) => parseFloat(e.getAttribute(k)), bars = {};
+    const big = () => Math.max(1, ...[...root.querySelectorAll('text')].map(t => num(t, 'font-size') || 0)), f0 = big();
+    root.querySelectorAll('g[transform] > rect[data-bar]').forEach(r => { const g = r.parentNode, b = r.dataset.bar, t = g.getAttribute('transform');
+      if (!/^translate\([-\d.]+,0\)$/.test(t)) return; if (bars[b] == null) bars[b] = t; else if (bars[b] !== t) { g.setAttribute('transform', bars[b]); ch = true; } });
+    [root, ...root.querySelectorAll('svg')].forEach(sv => { const rows = {};
+      [...sv.children].forEach(t => { if (t.nodeName !== 'text' || t.children.length || t.hasAttribute('transform') || t.getAttribute('text-anchor') !== 'middle') return;
+        const s = t.textContent.trim(), fs = num(t, 'font-size'), x = num(t, 'x'); if (s.length < 2 || !(fs > 0) || isNaN(x)) return;
+        const k = t.getAttribute('y') + '|' + fs; (rows[k] = rows[k] || []).push({ t, x, fs, w: labW(s, fs) }); });
+      Object.values(rows).forEach(R => { R.sort((a, b) => a.x - b.x);
+        const k = Math.min(1, ...R.slice(1).map((b, i) => { const a = R[i], half = (a.w + b.w) / 2; return b.x - a.x < half - 2 ? (b.x - a.x) / (half + 0.3 * a.fs) : 1; }));
+        if (k < 1) { ch = true; R.forEach(r => { r.fs *= Math.max(0.55, k); r.w *= Math.max(0.55, k); r.t.setAttribute('font-size', r.fs.toFixed(1)); }); }
+        const vb = (root.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number); if (sv !== root || vb.length !== 4) return;
+        const l = Math.min(...R.map(r => r.x - r.w / 2)), e = Math.max(...R.map(r => r.x + r.w / 2));
+        if (l < vb[0] - 2 || e > vb[0] + vb[2] + 2) { const x0 = Math.min(vb[0], l - 3), x1 = Math.max(vb[0] + vb[2], e + 3); ch = true;
+          root.setAttribute('viewBox', [x0, vb[1], x1 - x0, vb[3]].map(v => +v.toFixed(1)).join(' ')); root.setAttribute('width', (x1 - x0).toFixed(1)); } }); });
+    const f1 = big(); if (f1 < f0) root.setAttribute('data-labk', (f1 / f0).toFixed(2));
+    return ch ? new XMLSerializer().serializeToString(root) : h;
+  }
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
-    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
+    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: tidySvg(clocksIn(it.svg || '')), kind: it.kind || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? tidySvg(clocksIn(c)) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
       work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0, display: it.display || '',
@@ -1221,10 +1247,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
           const sv = fg.querySelector('svg'), vb = (sv && sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
           const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
-          fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0;
+          fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs * (+sv.getAttribute('data-labk') || 1) : 0;      // data-labk: labels made smaller by tidySvg, the drawing keeps its height
           // the answer is written in the picture (pp-inl): its answer boxes print at least 7 mm tall, room to write a digit
           if (c.classList.contains('pp-inl') && vb.length === 4) { const bh = Math.min(...[...fg.querySelectorAll('rect[data-q], rect[data-qp]')].map(r => +r.getAttribute('height') || 1e9));
-            if (bh < 1e9) fg.dataset.min0 = fg.dataset.min;
+            if (bh < 1e9) { fg.dataset.min0 = fg.dataset.min; const big = Math.min(52, (document.body.classList.contains('pkey') ? 6 : 7) * vb[3] / bh); if (big > 32) fg.dataset.minb = big.toFixed(1); }      // minb: the full 7 mm when the page has the room (audit 6)
             if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(32, (document.body.classList.contains('pkey') ? 6 : 7) * vb[3] / bh)).toFixed(1); } });      // 7 mm, the key 6 mm (nobody writes in it); the drawing at most 32 mm tall for it
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
@@ -1254,6 +1280,12 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         if (c.querySelector('.pp-fig[data-min0]')) c.dataset.minw0 = Math.ceil(Math.max(w0, w) + 6);     // its picture's answer boxes under 7 mm (the last step)
         w = Math.max(w, wf);
         c.dataset.minw = w ? Math.ceil(w + 6) : 0;
+        // two pictures with a ruler or scale side by side: wide enough for their numbers to print 2.5 mm tall, when the page has the room
+        const cx = c.querySelector('.pp-circle.pcx:not(.pstack):not(.p2)'), cv = cx ? [...cx.querySelectorAll('.pp-chsvg > svg')] : [];
+        const per = Math.max(0, ...cv.map(v => { const fs = [...v.querySelectorAll('text.rl, text.sl')].map(t => parseFloat(t.getAttribute('font-size')) || 0); return fs.length ? 2.5 * (+v.getAttribute('width') || 0) / Math.max(1, ...fs) : 0; }));
+        if (per > 25 && cv.length * (per + 3) + 3 < 180) c.dataset.minwb = Math.ceil(cv.length * (per + 3) + 3);
+        const fb = c.querySelector('.pp-fig[data-minb]'), sb = fb && fb.querySelector('svg');
+        if (sb) c.dataset.minwb = Math.ceil(Math.max(w, Math.min(+fb.dataset.minb * (+sb.getAttribute('width') || 1) / (+sb.getAttribute('height') || 1), 180)) + 6);
         // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
           const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1); c.dataset.pw = Math.max(+c.dataset.pw || 0, +p.dataset.ph * ar + 5); }); });
@@ -1375,6 +1407,13 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
        question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
        boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
     let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
+    // answer boxes in a tall drawing (two number lines): 7 mm when that still fits on the one page, else as before (32 mm tall)
+    const bigF = [...first.querySelectorAll('.pp-fig[data-minb]')], bigC = [...first.querySelectorAll('.pp-card[data-minwb]')];
+    if (bigF.length || bigC.length) {
+      const f0 = bigF.map(x => x.dataset.min), c0 = bigC.map(x => x.dataset.minw);
+      bigF.forEach(x => { x.dataset.min = x.dataset.minb; }); bigC.forEach(x => { x.dataset.minw = x.dataset.minwb; });
+      if (!best(first).ok) { bigF.forEach((x, i) => { x.dataset.min = f0[i]; }); bigC.forEach((x, i) => { x.dataset.minw = c0[i]; }); }
+    }
     if (!best(first).ok) {
       const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
       const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
@@ -1447,6 +1486,11 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
+    // a drawing that holds its answer boxes grows into the empty height left in its own card until the boxes are 7 mm (audit 6)
+    pagesEl.querySelectorAll('.pp-card.pp-inl').forEach(c => { const fg = c.querySelector(':scope > .pp-fig'), bs = fg ? [...fg.querySelectorAll('rect[data-q], rect[data-qp]')] : []; if (!bs.length) return;
+      const mm = Math.min(...bs.map(b => b.getBoundingClientRect().height)) / PX, h0 = fg.getBoundingClientRect().height; if (!(mm > 0) || mm >= 7) return;
+      const cs = getComputedStyle(c), kids = [...c.children], used = kids.reduce((a, k) => a + k.getBoundingClientRect().height, 0) + (parseFloat(cs.rowGap) || 0) * (kids.length - 1) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      const slack = c.clientHeight - used - 2 * PX; if (slack > 2) fg.style.setProperty('--fh', Math.min(h0 * 7 / mm, h0 + slack) + 'px'); });
     const mainP = [...all].filter(pg => !pg.matches('.pextra'));
     all.forEach(pg => { const pn = pg.querySelector('.phead .pn'), i = mainP.indexOf(pg); if (!pn) return;
       // a student paper: the number alone (the extra page is 2; its title says it is optional); an assessment: Page n of N
