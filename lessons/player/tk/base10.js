@@ -404,19 +404,19 @@
       const R = +(S0.op === '+' ? A + B : A - B).toFixed(6); if (R < 0) return null;
       let z = PV().sumIn(A, P), col = TK.defs.column && TK.defs.column.sumOf;
       if (!(z && z.op === S0.op && near(z.a, A) && near(z.b, B))) { const c = col && col({ op: S0.op, a: cfg.a, b: cfg.b }, P); z = c && c.op === S0.op && near(c.a, A) && near(c.b, B) ? { a: A, b: B, op: S0.op, miss: c.line } : null; }
-      const W = z && PV().sumWords(P, z); if (!W) return null;
+      const W = z && PV().sumWords(P, z); if (!W) { const K = PV().placeMore(P, A); return K ? placeDemo(S0, K) : null; }
       return sumDemo(S0, A, B, R, sp, paint, W);
     }
     if (B != null) {
       const L = [A, B], cn = PV().cmpNums(P.text, A), pt = PV().probWords(P);
       // the set-up has both numbers: they are in the words, and the words ask which is more
-      const c = ((cn && cn.length === 2 && cn.some(x => near(x, B))) || (/[<>]|\b(greater|greatest|compare|smaller|less|more|bigger|heavier)\b/i.test(pt) && !/\d\s*[+−×÷-]\s*\d|how (much|many)/.test(pt) && inText(A) && txt.includes(String(B)))) && PV().cmpTwo(L, P); if (!c) return null;
+      const c = ((cn && cn.length === 2 && cn.some(x => near(x, B))) || (/[<>]|\b(greater|greatest|compare|smaller|less|more|bigger|heavier)\b/i.test(pt) && !/\d\s*[+−×÷-]\s*\d|how (much|many)/.test(pt) && inText(A) && txt.includes(String(B)))) && PV().cmpTwo(L, P); if (!c) { const K = PV().placeMore(P, A); return K ? placeDemo(S0, K) : null; }
       return { eq: c.eq, steps: c.steps.map((st, i) => { const X = {}; c.steps.slice(0, i + 1).forEach(x => x.run(X)); const lit = [].concat(X.lit == null ? [] : X.lit);
         return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
     }
     const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
     // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js)
-    const z = PV().groupsFor(P, A), zp = z && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
+    const z = K && K.kind === 'mul' ? PV().shareOf(P, A) : PV().groupsFor(P, A), zp = z && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
     const one = P.ex ? null : oneDemo(S0, A, ans, txt, inText, sp, P); if (one) return one;      // a sum in the problem, but the mat shows numbers
     const Km = PV().placeMore(P, A); return Km ? placeDemo(S0, Km) : null;
   }
