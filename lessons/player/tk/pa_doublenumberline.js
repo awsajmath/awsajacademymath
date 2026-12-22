@@ -227,7 +227,8 @@
     const LN = (c) => ({ T: { from: 0, to: c.n, step: c.u || 1, label: short(c.big) }, B: { from: 0, to: R9(c.n * c.r), step: R9(c.r * (c.u || 1)), label: short(c.sm) } });
     const EQ2 = (l, r) => done => TK.EQ.g(l) + '<span class="eq-op">=</span>' + TK.EQ.a(r, done);
     // the jumps of 1 big unit up to v (the last one a part when v is not whole)
-    const hops = (v, r, sd, lab, c, u = 1) => { const J = []; for (let i = 0; i < v - 1e-9; i += u) { const b = Math.min(i + u, v); J.push({ a: i, b: R9(b), sd, lab: lab ? '+' + N(R9((b - i) * r)) : '', c: c || (sd ? GR : OR) }); } return J; };
+    const jl = x => { const w = Math.round(x), y = Math.abs(x - w) < 1e-3 ? w : R9(x), l = N(y); return /\.\d{4}/.test(l) ? '' : '+' + l; }; // 23 seconds is 0.3833... minutes: no size on that jump
+    const hops = (v, r, sd, lab, c, u = 1) => { const J = []; for (let i = 0; i < v - 1e-9; i += u) { const b = Math.min(i + u, v); J.push({ a: i, b: R9(b), sd, lab: lab ? jl((b - i) * r) : '', c: c || (sd ? GR : OR) }); } return J; };
     const one = c => `${y(qty(1, c.big))} = ${y(qty(c.r, c.sm))}.`, less = c => `${qty(1, c.sm)} is smaller than ${qty(1, c.big)}. So we need more ${nm(c.sm, 2)}.`, more = c => `${qty(1, c.big)} is bigger than ${qty(1, c.sm)}. So we need fewer ${nm(c.big, 2)}.`;
     const tell1 = c => { // one change, step by step
       const ln = LN(c), u = c.u || 1, ru = R9(c.r * u), P1 = { t: u, b: ru }, pn = isI(c.v / u) ? '' : 1, k = Math.floor(c.v / u + 1e-9) * u, up = { t: c.v, b: c.w };

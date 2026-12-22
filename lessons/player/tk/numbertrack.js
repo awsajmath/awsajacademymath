@@ -88,6 +88,8 @@
     // how many: the last number we say
     if ((/how many|count (the|and|each|them)|count\.|total/i.test(W)) && !/how many (more|fewer|less|did|were|left|jumps|groups|sides|days|times|numbers)|draw|\bgroups?\b|\blegs|half|share|each\b.*each/i.test(W) && it(first) && first >= 2 && first <= 20 && (A.length === 1 || near(first, m0)) && (/^(PK|K)$/.test(g) || m0 === first || /count the/i.test(W)) && wn.length <= 1 && !/\d+ (and|more)/.test(W) && !yn && (m0 == null || m0 === first || !wn.length && /count (the|all|each)/i.test(W))) return mk('count', [1, first], { a: 1, b: first });
     // which is greater
+    // two answer boxes with nothing between them ("Circle the smaller number. 14 11" reads as 1411)
+    { const m = /^(?:circle the|which is) (greater|bigger|smaller)(?: number)?[.?](?: circle\.)? ?(\d{2}|\d{4})$/i.exec(W.trim()), k = m && m[2].length / 2, p = m && [+m[2].slice(0, k), +m[2].slice(k)]; if (m && p[0] !== p[1] && p.every(v => v >= Math.min(S.a, S.z) && v <= Math.max(S.a, S.z)) && p.includes(+C.marker)) { const up = !/smaller/i.test(m[1]), v = up ? Math.max(...p) : Math.min(...p); return mk('big', p, { a: Math.min(...p), b: Math.max(...p), up, w: v }); } }
     if (/greater|more|bigger|most|less|smaller|fewer/i.test(W) && wn.length === 2 && wn.every(it) && wn[0] !== wn[1] && A.length === 1 && !yn && !/how many|than/i.test(W)) { const up = /greater|more|bigger|most/i.test(W), v = up ? Math.max(...wn) : Math.min(...wn); if (first === v) return mk('big', wn, { a: Math.min(...wn), b: Math.max(...wn), up, w: v }); }
     return null;
   }

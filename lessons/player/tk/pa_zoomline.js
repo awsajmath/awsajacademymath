@@ -134,6 +134,8 @@
     /* ones, tenths and hundredths */
     const n = num(C.n); if (!fin(n) || dpOf(n) > 2 || dpOf(n) < 1 || n > 99) return null; const w = Math.floor(n + 1e-9), H = Math.round((n - w) * 100), t = Math.floor(H / 10), h = H % 10, D = { n, w, t, h, s: nfmt(n) };
     const dg = /(?:the|of the|value of the|what is the) (\d) in (?:each|□)?\s*(\d+\.\d+)|digit (\d)/i.exec(W) || /value of (?:the )?(\d)\b[^\d]*(\d+\.\d+)/i.exec(W);
+    { const w1 = /the (\d) worth in (\d+\.\d+)/i.exec(W), w2 = /in (\d+\.\d+), what is the (\d) worth/i.exec(W), d = w1 ? +w1[1] : w2 ? +w2[2] : null, nn = w1 ? +w1[2] : w2 ? +w2[1] : null;   // "What is the 7 worth in 3.07?"
+      if (d && near(nn, n)) { const at = t === d && h !== d && w % 10 !== d ? 1 : h === d && t !== d && w % 10 !== d ? 2 : 0; if (at && (!/\d/.test(An) || hit(at === 1 ? d / 10 : d / 100))) return mk('digit', Object.assign({ d, at }, D)); } }
     if (dg && dg[1] != null) { const d = +dg[1]; if (!near(+dg[2], n) || !/worth|value|\?/i.test(W)) return null; const at = t === d && h !== d && w % 10 !== d ? 1 : h === d && t !== d && w % 10 !== d ? 2 : 0; if (!at || !hit(at === 1 ? d / 10 : d / 100) && !(at === 1 ? /tenth/ : /hundredth/).test(An)) return null; return mk('digit', Object.assign({ d, at }, D)); }
     if (/fourth|quarter|interval|thousandth/i.test(W) || /1,?000/.test(An)) return null; if (/true or false|circle true|agree|is \w+ right|says/i.test(W) && !hit(n)) return null; if (/QR|dh\b|\bcm\b|\bm\b|kg/.test(W) || /which decimal|another way|the \d\b.*digit|make |cards/i.test(W)) return null;
     const parts = [n, w, t, h, 1, 10, 100, H, H / 10, t / 10, h / 100, w * 10 + t, Math.floor(w / 10), w % 10]; if (!A.length || !A.every(a => parts.some(p => near(p, a)))) return null;
