@@ -180,7 +180,8 @@ const solve = {
       if (p.picture) ok(countObjects(p.picture) === a + b || readBlocks(p.picture) === a + b, 'compare circle: the picture shows the two numbers');
     } else { const m = /^([\d,]+) \[\] ([\d,]+)$/.exec(p.frame); a = num(m[1]); b = num(m[2]); }
     const sa = String(a), sb = String(b);
-    let pre = 0; if (sa.length === sb.length) while (sa[pre] === sb[pre]) pre++;
+    let pre = 0; if (sa.length === sb.length) while (a !== b && sa[pre] === sb[pre]) pre++;
+    if (a === b) pre = p.meta && p.meta.in ? 1 : 0;   // the same number twice: as hard as its level (every place to compare)
     return { correct, answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), Math.max(a, b) > 5 ? 1 : 0, sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
   },
   order(p) {
@@ -382,6 +383,7 @@ function checkProblem(p, what) {
     if (p.choices.boxes) ok(s.answer.every((a) => last.indexOf(a) >= 0), what + ': the last step gives the boxes\' answer too');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.choices.items, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
     return s;
   }
@@ -397,6 +399,7 @@ function checkProblem(p, what) {
     ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
     return s;
   }
@@ -410,6 +413,7 @@ function checkProblem(p, what) {
     ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
     return s;
   }
@@ -443,8 +447,22 @@ function checkProblem(p, what) {
   // wording
   const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
   ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+  keyWords(p, visible, what);
   ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
   return s;
+}
+
+// the key's words (audit, 22 Dec): 1 ten, never "1 tens"; the common mistake is a wrong answer, never the right one;
+// Yes / No problems never say "Choosing False"
+// (the place value types; tf_moreless, cb_*, match_* ... still say "1 tens": other groups of the audit)
+const KEYWORDS = /^(compare$|numwords$|tensones$|partition$|digitvalue$|pv_|times10$|fl_|tiny_|tf_(?:compare|place|frame)$|sort_|check_(?:compare|pvwords)$|checkall_(?:compare|pvwords)$)/;
+function keyWords(p, visible, what) {
+  if (!KEYWORDS.test(p.type)) return;
+  ok(!/(?:^|[^\d,.+×÷−]) ?1 (?:tens|ones|hundreds|thousands|digits)\b/.test(visible), what + ': 1 ten, 1 one, 1 digit (no s after 1)');
+  const m = p.key.mistake || '', wrong = /^([\d,.]+\d|\d) = /.exec(m);
+  ok(!wrong || wrong[1] !== p.answer, what + ': the common mistake is not the right answer');
+  if (p.type === 'pv_commas') ok(m.indexOf(p.answer) < 0, what + ': the common mistake is not the right answer');
+  if (p.choices && (p.choices.items || []).indexOf('Yes') >= 0) ok(!/Choosing (?:True|False)/.test(m), what + ': the mistake names Yes or No');
 }
 
 // used by audit_ladder.js: the failed checks of one problem (the solver works out its answer on its own)

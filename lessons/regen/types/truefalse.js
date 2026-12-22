@@ -61,6 +61,7 @@
     steps.push({ text: yn ? (truth ? 'So ' + name + ' is right.' : 'So ' + name + ' is not right.') : (truth ? 'So the statement is true.' : 'So the statement is false.'), change: items[right],
       say: (truth ? 'It matches. ' : 'It does not match. ') + 'Circle ' + items[right] + '.' });
     var why = ['', ''];
+    if (yn) mistake = mistake.replace(/^Choosing False/, 'Choosing No');   // the choices are Yes and No
     why[1 - right] = mistake;
     return {
       prompt: yn ? 'Is ' + name + ' right?' : 'True or False?', frame: statement, story: name ? name + ' says:' : '', picture: '',
@@ -123,7 +124,7 @@
       steps.push({ text: 'Read the sign.', change: v.sym === '>' ? '> is greater than' : '< is less than', say: 'The open side faces the greater number.' });
       var mistake;
       if (Db !== Ds) {
-        steps.push({ text: 'Count the digits.', change: Db + ' digits and ' + Ds + ' digits', say: 'More digits means a greater number.' });
+        steps.push({ text: 'Count the digits.', change: Db + ' digits and ' + Ds + (Ds === 1 ? ' digit' : ' digits'), say: 'More digits means a greater number.' });
         mistake = truth ? 'Choosing False by looking at the first digits; ' + fmt(big) + ' has more digits.' :
           'Comparing the first digits only. ' + fmt(big) + ' has more digits, so it is greater.';
       } else if (Db === 1) {
@@ -278,7 +279,7 @@
         if (truth) mistake = kind === 'zero' ? 'Choosing False: thinking the 0 is not needed.' : 'Choosing False: reading the places in the wrong order.';
         else if (kind === 'zero' && v.c === Number(s.replace(/0/g, ''))) mistake = 'The 0 is left out. A place with nothing needs a 0: ' + fmt(v.n) + '.';
         else if (kind === 'zero') mistake = 'A digit is in the wrong place. It is ' + fmt(v.n) + '.';
-        else if (String(v.c).length > D) mistake = 'Writing the tens as 10, 20 ... then the ones. It is ' + fmt(v.n) + '.';
+        else if (String(v.c).length > D) mistake = 'Writing ' + fmt(v.n - v.n % 10) + ' and then ' + (v.n % 10) + '. It is ' + fmt(v.n) + '.';
         else mistake = 'The places are swapped. It is ' + fmt(v.n) + '.';
       } else {
         var d = digitAt(v.n, v.k), val = d * P10(v.k);

@@ -554,6 +554,7 @@
   }
   // 2 addends that are not the place value parts (10 + 16, 20 + 30): G1's sums of sums
   function twoAdd(r, n) { var a = 10 * ri(r, 1, Math.max(1, Math.floor(n / 10) - 1)); return fmt(a) + ' + ' + fmt(n - a); }
+  var CEP = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
   Regen.register('pv_cmpexpr', {
     label: 'Write <, > or =: numbers, sums and units', grades: ['G1', 'G2', 'G4'], defaults: {},
     tiers: function (P) { var gr = (CE_GR[P.grade] || '').split(' '); return CE_TIERS.filter(function (t) { return gr.indexOf(t.id) >= 0; }); },
@@ -586,8 +587,15 @@
       var steps = [{ text: 'Work out the value of each side.', change: v.lines.map(function (l) { return fmt(l.a) + ' and ' + fmt(l.b); }).join('; '), say: 'Add the parts. Read the units.' },
         { text: 'Compare the values, biggest place first.', change: vals.join('; '), say: 'Which side is greater? Or are they equal?' },
         { text: 'Write the signs.', change: signs.join(', '), say: 'The open side faces the greater number.' }];
-      var mistake = v.lines.some(function (l) { return l.k === 'uu'; }) ? 'Comparing the digits you see (5 and 2), not the value of the tens and ones.' :
-        v.lines.some(function (l) { return l.k === 'nn'; }) ? 'Comparing the digits (9 > 6), not the number of digits or the biggest place.' : 'Comparing the first numbers you see, not the value of each side.';
+      // the slip on this problem's own numbers: a lower place that points the other way (52 and 47: 2 is less than 7)
+      var trap = '';
+      v.lines.forEach(function (l) {
+        var a = String(l.a), b = String(l.b), L = a.length, j = 0;
+        if (trap || l.a === l.b || L !== b.length || (l.k !== 'uu' && l.k !== 'nn')) return;
+        while (a[j] === b[j]) j++;
+        for (var i = L - 1; i > j && !trap; i--) if (a[i] !== b[i] && (a[i] > b[i]) !== (a[j] > b[j])) trap = 'Comparing the ' + CEP[L - 1 - i] + ' (' + a[i] + ' and ' + b[i] + '), not the ' + CEP[L - 1 - j] + ' (' + a[j] + ' and ' + b[j] + ').';
+      });
+      var mistake = trap || (v.lines.some(function (l) { return l.k === 'uu' || l.k === 'nn'; }) ? 'Turning the sign around: the open side faces the greater number.' : 'Comparing the first numbers you see, not the value of each side.');
       return { prompt: 'Write <, > or =.', frame: frame, picture: '', ans: signs, steps: steps, mistake: mistake, meta: { max: Math.max.apply(null, v.lines.map(function (l) { return Math.max(l.a, l.b); })) } };
     }
   });

@@ -63,7 +63,9 @@
     var b = function (i) { return band(size[i].max) * 10 + size[i].dp; };
     // (def.formLadder: the type's own tier order is already easy to hard, form by form)
     // (def.ownOrder: so are the estimate types: line by line, then how close the choices are; audit, 22 Dec)
-    if (!R.TYPES[type].formLadder && !R.TYPES[type].ownOrder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
+    // (def.ladderOrder: the type puts its tiers in order, easy to hard, and leaves out the ones that are not the lesson's kind)
+    if (R.TYPES[type].ladderOrder) tiers = R.TYPES[type].ladderOrder(P, tiers, at);
+    else if (!R.TYPES[type].formLadder && !R.TYPES[type].ownOrder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
     var r = rangeOf(P.grade), own = size[at] || { max: 0, dp: 0 };
     var ai = tiers.indexOf(at);
     // (ownOrder 'all', the fraction types: every tier stays, 1/2 of 900 ml is easier than 3/8 of QR 320)
