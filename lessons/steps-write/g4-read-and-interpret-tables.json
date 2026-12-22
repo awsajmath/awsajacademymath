@@ -242,8 +242,8 @@
    "More than 3 birds means the \"4\" and \"5 or more\" rows.",
    "More than 3 does not include 3.",
    "Those rows have 2 and 3 children.",
-   "Put the 2 rows together: 2 + 3.",
-   "So 2 + 3 = 5. 5 children saw more than 3 birds."
+   "The whole is the 2 rows put together: 2 + 3.",
+   "So 2 + 3 = 5. More than 3 birds: 5 children."
   ],
   "why": "More than 3 starts at 4, so we add the rows from 4 up.",
   "say": [
@@ -275,7 +275,7 @@
    "Find Running in the Grade 2 table: 3.",
    "Draw 2 bars. Line them up. Find the extra part.",
    "Subtract: 11 − 3.",
-   "So 11 − 3 = 8. 8 more Grade 4 children than Grade 2 children chose Running."
+   "So 11 − 3 = 8. Grade 4 has 8 more children for Running."
   ],
   "why": "We match the 3 with 3. The part left over is the extra part.",
   "say": [

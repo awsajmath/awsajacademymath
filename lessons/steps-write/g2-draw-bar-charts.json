@@ -186,8 +186,8 @@
    "Find Car along the bottom.",
    "The scale goes up in 2s.",
    "7 is not a number on the scale.",
-   "Count in 2s: 7 is between 6 and 8.",
-   "So draw the Car bar from 0 up to 7, halfway between 6 and 8."
+   "7 is between 6 and 8.",
+   "So draw the Car bar halfway between 6 and 8, from 0 up to 7."
   ],
   "why": "Halfway between 6 and 8 is 7, because 7 is 1 more than 6.",
   "say": [
@@ -202,8 +202,8 @@
    "Find Run along the bottom.",
    "The scale goes up in 2s.",
    "5 is not a number on the scale.",
-   "Count in 2s: 5 is between 4 and 6.",
-   "So draw the Run bar from 0 up to 5, halfway between 4 and 6."
+   "5 is between 4 and 6.",
+   "So draw the Run bar halfway between 4 and 6, from 0 up to 5."
   ],
   "why": "Halfway between 4 and 6 is 5, because 5 is 1 more than 4.",
   "say": [

@@ -82,7 +82,7 @@
    "1 TV is 3 of the 5 parts: 3/5 of 100.",
    "Find 1 part: 100 ÷ 5 = 20.",
    "Multiply 1 part by 3: 3 × 20.",
-   "So 3 × 20 = 60. 60 children have 1 TV."
+   "So 3 × 20 = 60. The 1 TV part is 60 children."
   ],
   "why": "1 fifth of 100 is 20, and 3 fifths is 3 times that.",
   "say": [
@@ -152,7 +152,7 @@
    "Lemon is 1 part. All the other parts are NOT lemon.",
    "Count the other parts: 8 − 1 = 7.",
    "Write that number over all 8 parts.",
-   "So 7/8 of the children did NOT choose lemon."
+   "So 7 of the 8 parts are NOT lemon: 8/8 − 1/8 = 7/8."
   ],
   "why": "NOT lemon means all the parts that are not the lemon part.",
   "say": [
@@ -167,7 +167,7 @@
   "goal": "We find: what fraction of the children chose grapes.",
   "steps": [
    "The circle is cut into 8 equal parts. Each part is 1/8.",
-   "Find grapes in the key. Count its parts.",
+   "Find grapes in the key. Grapes has 2 parts: 1 + 1 = 2.",
    "Write the grapes parts over all 8 parts.",
    "So 2/8 of the children chose grapes. 2/8 = 1/4."
   ],
@@ -185,9 +185,9 @@
   "steps": [
    "The whole circle is all 1,200 people, in 10 equal parts.",
    "2 TVs is 3 of the 10 parts: 3/10 of 1,200.",
-   "Find 1 part: 1,200 ÷ 10 = 120.",
+   "Find 1 part: 1,200 ÷ 10. That is 120.",
    "Multiply 1 part by 3: 3 × 120.",
-   "So 3 × 120 = 360. 360 people have 2 TVs."
+   "So 3 × 120 = 360. The 2 TVs part is 360 people."
   ],
   "why": "1 tenth of 1,200 is 120, and 3 tenths is 3 times that.",
   "say": [
@@ -205,7 +205,7 @@
    "1 TV is 2 parts and 2 TVs is 3 parts: 2 + 3 = 5.",
    "Write those parts over all 10 parts: 5/10.",
    "Write it in its simplest form. Divide the top and the bottom by 5.",
-   "So 5/10 = 1/2. 1/2 of the people have fewer than 3 TVs."
+   "So fewer than 3 TVs: 5/10 = 1/2."
   ],
   "why": "We add the 2 sectors, then divide the top and bottom by the same number.",
   "say": [
