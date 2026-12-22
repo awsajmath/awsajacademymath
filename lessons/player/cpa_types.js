@@ -6451,8 +6451,9 @@
   function peShape(g, o) {
     o = o || {}; const V = g.V, S = g.sides, n = V.length, W = 600;
     const xs = V.map(p => p[0]), ys = V.map(p => p[1]), bx = Math.min(...xs), by = Math.min(...ys), bw = Math.max(...xs) - bx || 1, bh = Math.max(...ys) - by || 1;
-    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M = g.ruler ? 150 : 84;
-    const sc = Math.min((W - 2 * M) / bw, (H - 2 * M) / bh), ox = (W - bw * sc) / 2, oy = (H - bh * sc) / 2, P = V.map(p => [ox + (p[0] - bx) * sc, oy + (p[1] - by) * sc]);
+    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M = g.ruler ? 100 : 84, MY = o.my || M;
+    const at = i => o.tour ? o.tour.indexOf(i) : -1, inAt = (i, z) => at(i) >= 0 ? fdpAt(at(i), z) : z;   // o.tour: the sides this step counts, in order; o.val: found sides, written in their box
+    const sc = Math.min((W - 2 * M) / bw, (H - 2 * MY) / bh), ox = (W - bw * sc) / 2, oy = (H - bh * sc) / 2, P = V.map(p => [ox + (p[0] - bx) * sc, oy + (p[1] - by) * sc]);
     let s = '';
     const obst = [];
     if (g.ruler) S.forEach((sd, i) => { if (!sd.rul) return; const a = P[i], b = P[(i + 1) % n], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L, nx = uy, ny = -ux, u = g.grid * sc, k = Math.round(L / u);
@@ -6485,14 +6486,14 @@
         const tt = ((p0[0] - mx) * ny - (p0[1] - my) * nx) / den, d = ((p0[0] - mx) * ey - (p0[1] - my) * ex) / den; if (d > 1 && tt >= 0 && tt <= 1) best = Math.min(best, d); }); return best; };
     const putLab = (i, others) => { const a = P[i], b = P[(i + 1) % n], sd = S[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = dy / L, ny = -dx / L;
       const lt = o.labs ? o.labs[i] : `${peF(sd.v)}${g.ulab ? ' ' + g.ulab : ''}`;
-      const boxL = sd.sym || sd.how === 'across' || (o.box && o.box.includes(i)), hw = boxL ? 28 : 7.8 * String(lt).length + 4, hh = boxL ? 22 : 15;
-      const ext = Math.abs(nx) * hw + Math.abs(ny) * hh, narrow = gapOut(i, nx, ny) < 4 * ext + 64 && gapOut(i, -nx, -ny) >= 2 * ext + 40;
+      const boxL = sd.sym || sd.how === 'across' || (o.box && o.box.includes(i)), hw = boxL ? (o.bw || 56) / 2 : 7.8 * String(lt).length + 4, hh = boxL ? (o.bw < 50 ? 18 : 22) : 15;
+      const ext = Math.abs(nx) * hw + Math.abs(ny) * hh, narrow = gapOut(i, nx, ny) < 4 * ext + 64 && gapOut(i, -nx, -ny) >= 2 * ext + 40, px = o.write && boxL ? 5 : 14, py = o.write && boxL ? 3 : 8;
       const base = (Math.abs(nx) * hw + Math.abs(ny) * hh) + 12; let best = null, bs = 1e9;
       const sides = narrow ? [-1, 1] : [1]; // a narrow gap (the inner sides of a U): the label goes inside the arm first
       sides.forEach((sg, si) => [0, 8, 18, 32, 50].forEach((gp, gi) => [.5, .35, .65, .25, .75, .15, .85].forEach((tt, ti) => {
         const cx = a[0] + dx * tt + sg * nx * (base + gp + (sd.marks ? 8 : 0)), cy = a[1] + dy * tt + sg * ny * (base + gp + (sd.marks ? 8 : 0));
         if (cx < 4 + hw || cx > W - 4 - hw || cy < 4 + hh || cy > H - 4 - hh || inPoly(cx, cy) !== (sg < 0)) return;
-        const hitL = others.filter(j => place[j] && Math.abs(place[j][0] - cx) < dims[j][0] + hw + 14 && Math.abs(place[j][1] - cy) < dims[j][1] + hh + 8).length + obst.filter(q => Math.abs(q[0] - cx) < q[2] + hw + 4 && Math.abs(q[1] - cy) < q[3] + hh + 4).length;
+        const hitL = others.filter(j => place[j] && Math.abs(place[j][0] - cx) < dims[j][0] + hw + px && Math.abs(place[j][1] - cy) < dims[j][1] + hh + py).length + obst.filter(q => Math.abs(q[0] - cx) < q[2] + hw + 4 && Math.abs(q[1] - cy) < q[3] + hh + 4).length;
         const hitS = P.filter((p0, j) => !clear(cx, cy, hw, hh, p0, P[(j + 1) % n], j === i ? (sd.marks ? 14 : 6) : 6)).length;
         const own = segD(cx, cy, a, b), near = P.some((p0, j) => j !== i && segD(cx, cy, p0, P[(j + 1) % n]) < own + 6);
         const sc = hitL * 100 + hitS * 30 + (near ? 12 : 0) + gi * 1.5 + ti * .5 + si * 6; if (sc < bs) { bs = sc; best = [cx, cy]; } })));
@@ -6501,17 +6502,21 @@
     for (let r = 0; r < 3; r++) S.forEach((_, i) => { if (cost[i] >= 100) putLab(i, S.map((_, j) => j).filter(j => j !== i)); });
     for (let r = 0; r < 2; r++) S.forEach((_, i) => putLab(i, S.map((_, j) => j).filter(j => j !== i)));
     P.forEach((a, i) => { const b = P[(i + 1) % n], sd = S[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = dy / L, ny = -dx / L, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
-      if (i < done) s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${GOLD}" stroke-width="8" stroke-linecap="round"/>` + `<path d="M${mx - 9} ${my - 2}l6 7l12 -13" transform="translate(${-nx * 18} ${-ny * 18})" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
+      if (at(i) >= 0) s += fdpG(at(i), Math.min(a[0], b[0]) - 3, Math.min(a[1], b[1]) - 3, Math.abs(dx) + 6, Math.abs(dy) + 6);
+      if (o.doneSet ? o.doneSet.includes(i) : i < done) s += inAt(i, `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${GOLD}" stroke-width="8" stroke-linecap="round"/>` + `<path d="M${mx - 9} ${my - 2}l6 7l12 -13" transform="translate(${-nx * 18} ${-ny * 18})" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`);
+      if (o.count) s += inAt(i, `<circle cx="${mx - nx * 18}" cy="${my - ny * 18}" r="13" fill="#FFE9A8" stroke="${GOLD}" stroke-width="2"/>` + txt(mx - nx * 18, my - ny * 18 + 1, i + 1, { size: 17, fill: '#6E4300' }));
       for (let k = 0; k < sd.marks; k++) { const ux = dx / L, uy = dy / L, q = (k - (sd.marks - 1) / 2) * 9; s += `<line x1="${mx + ux * q - nx * 12}" y1="${my + uy * q - ny * 12}" x2="${mx + ux * q + nx * 4}" y2="${my + uy * q + ny * 4}" stroke="${SEE}" stroke-width="3.5"/>`; } // the mark sits mostly inside the outline, clear of the label
+      if (o.moves === 'all') { const k = sd.v; for (let j = 1; j <= k; j++) s += inAt(i, `<circle cx="${a[0] + dx * j / k}" cy="${a[1] + dy * j / k}" r="6" fill="${GOLD}"/>`); return; }
       if (o.moves && i === 0) { const k = sd.v; for (let j = 1; j <= k; j++) { const px = a[0] + dx * j / k, py = a[1] + dy * j / k, qx = a[0] + dx * (j - .5) / k, qy = a[1] + dy * (j - .5) / k;
         s += `<circle cx="${px}" cy="${py}" r="5" fill="${GOLD}"/>` + txt(qx + nx * 22, qy + ny * 22, j, { size: 20, fill: '#6E4300' }); } return; }
       const show = o.show === 'all' || (o.show === 'given' && (sd.how === 'lab' || sd.sym)) || (o.show === 'grid' && sd.how === 'grid' && i < (o.upto || 0));
       const [lx, ly] = place[i];
       if (g.plain && g.plain.includes(i) && !(o.box && o.box.includes(i))) return;
-      if (sd.sym || sd.how === 'across' || (o.box && o.box.includes(i))) { const lab = sd.sym || sd.nm || '?'; s += `<rect x="${lx - 26}" y="${ly - 20}" width="52" height="40" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, lab, { size: 26, fill: GOLD, w: 800 }); return; }
+      if (sd.sym || sd.how === 'across' || (o.box && o.box.includes(i))) { const fv = o.val && o.val[i]; if (fv) { const w = Math.max((o.bw || 56) - 4, String(fv.t).length * 14 + 14), bh = o.bw < 50 ? 34 : 40, z = `<rect x="${lx - w / 2}" y="${ly - bh / 2}" width="${w}" height="${bh}" rx="7" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, fv.t, { size: 23, fill: fv.ans ? BLUE : INK, w: 800 }); s += o.at || fv.at ? inAt(i, z) : z; return; }
+        const lab = sd.sym || sd.nm || '?'; s += `<rect x="${lx - (o.bw || 56) / 2 + 2}" y="${ly - (o.bw < 50 ? 17 : 20)}" width="${(o.bw || 56) - 4}" height="${o.bw < 50 ? 34 : 40}" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, lab, { size: 26, fill: GOLD, w: 800 }); return; }
       if (!show || sd.v == null) return;
-      const col = sd.how === 'lab' || sd.how === 'grid' || sd.how === 'ruler' ? INK : BLUE;
-      s += txt(lx, ly, o.labs ? o.labs[i] : `${peF(sd.v)}${g.ulab ? ' ' + g.ulab : ''}`, { size: 26, fill: col }); });
+      const col = o.write || sd.how === 'lab' || sd.how === 'grid' || sd.how === 'ruler' ? INK : BLUE, tl = txt(lx, ly, o.labs ? o.labs[i] : `${peF(sd.v)}${g.ulab ? ' ' + g.ulab : ''}`, { size: 26, fill: col });
+      s += o.at && sd.how !== 'lab' ? inAt(i, tl) : tl; });
     if (o.start) s += `<circle cx="${P[0][0]}" cy="${P[0][1]}" r="11" fill="${RED}" stroke="#fff" stroke-width="2"/>` + txt(P[0][0] - 8, P[0][1] - 26, 'start', { size: 20, fill: RED, anchor: 'end' });
     if (o.counter) s += `<circle cx="${P[0][0]}" cy="${P[0][1]}" r="13" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
     return svg(W, H, s);
@@ -6522,16 +6527,16 @@
     const many = parts.length >= 6;
     parts.forEach((p, i) => { const pw = p.v * w, col = p.ask ? GOLD : STICK[i % STICK.length]; if (many) p = Object.assign({}, p, { lab: String(p.lab).replace(/\s+(?:cm|mm|m|km|in|ft|yd)$/, '') });
       s += `<rect x="${x}" y="40" width="${pw}" height="44" rx="4" fill="${p.ask ? '#FFF8E1' : col}" stroke="${p.ask ? GOLD : INK}" stroke-width="2" ${p.ask ? 'stroke-dasharray="7 5"' : ''}/>`;
-      if (pw > 30) s += txt(x + pw / 2, 63, p.lab, { size: pw > 70 ? 22 : 17, fill: p.ask ? GOLD : '#fff' }); x += pw; });
+      if (pw > 30) s += txt(x + pw / 2, 63, p.lab, { size: pw > 70 ? 22 : 17, fill: p.ask ? GOLD : '#fff' }); if (o.tour) s += fdpG(i, x, 40, pw, 44); x += pw; });
     if (o.under) { const pw = o.under.v * w; s += `<rect x="${x0}" y="100" width="${pw}" height="44" rx="4" fill="${STICK[6]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + pw / 2, 123, o.under.lab, { size: 22, fill: '#fff' }); return svg(W, 160, s); }
     s += `<path d="M${x0} 100v14H${x0 + tot * w}v-14" fill="none" stroke="${SEE}" stroke-width="3"/>`;
     if (o.total) s += `<rect x="${x0 + tot * w / 2 - 44}" y="124" width="88" height="40" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(x0 + tot * w / 2, 145, o.total, { size: 24, fill: GOLD, w: 800 });
     return svg(W, 178, s);
   }
   // a bar for the perimeter, split into the sides: parts [{v, lab, ask}]
-  function peBar(P, plab, parts) {
+  function peBar(P, plab, parts, tour) {
     const W = 600, x0 = 24, w = (W - 2 * x0) / P; let s = `<rect x="${x0}" y="20" width="${W - 2 * x0}" height="46" rx="4" fill="#FDECEC" stroke="${RED}" stroke-width="2.5"/>` + txt(W / 2, 44, plab, { size: 24, fill: RED });
-    let x = x0; parts.forEach(p => { const pw = p.v * w; s += `<rect x="${x}" y="82" width="${pw}" height="46" rx="4" fill="${p.ask ? '#FFF8E1' : '#E8F0FB'}" stroke="${p.ask ? GOLD : INK}" stroke-width="2.4"/>` + txt(x + pw / 2, 106, p.lab, { size: pw > 60 ? 22 : 17, fill: p.ask ? GOLD : BLUE }); x += pw; });
+    let x = x0; parts.forEach((p, i) => { const pw = p.v * w, ti = tour ? tour.indexOf(i) : -1; s += (ti < 0 ? '' : fdpG(ti, x, 82, pw, 46)) + `<rect x="${x}" y="82" width="${pw}" height="46" rx="4" fill="${p.ask ? '#FFF8E1' : '#E8F0FB'}" stroke="${p.ask ? GOLD : INK}" stroke-width="2.4"/>` + txt(x + pw / 2, 106, p.lab, { size: pw > 60 ? 22 : 17, fill: p.ask ? GOLD : BLUE }); x += pw; });
     return svg(W, 146, s);
   }
   // a shape from its kind when the card has no picture of it
@@ -6539,6 +6544,82 @@
     if (kind === 'rect') { const r = Math.max(.42, Math.min(1, b / a)); return [[0, 0], [300, 0], [300, 300 * r], [0, 300 * r]]; }
     if (n === 4) return [[0, 0], [200, 0], [200, 200], [0, 200]];
     return Array.from({ length: n }, (_, i) => { const t = -Math.PI / 2 - Math.PI / n + i * 2 * Math.PI / n; return [200 + 150 * Math.cos(t), 200 + 150 * Math.sin(t)]; });
+  }
+  // the Write it picture of a perimeter problem: the shape with its sides, and the same sides laid end to end under it. A side turns
+  // gold when it is added, with the running total under it; what is asked is a ? until the last step (blue)
+  function peWrite(C) {
+    const { kind, g, S, P, U } = C, lu = v => U ? `${peF(v)} ${U}` : peF(v), HI = '#FFE08A', LO = '#E8F0FB', Q = '#6E4300', n = S ? S.length : 0, near = (a, b) => Math.abs(a - b) < 1e-6;
+    const valOf = s => s.v != null ? s.v : s.val, EQ = t => [...t.replace(/,(?=\d{3})/g, '').matchAll(/(?<![\d.+]\s*\+ ?|[\d.])(\d+(?:\.\d+)?) \+ (\d+(?:\.\d+)?) = (\d+(?:\.\d+)?)/g)].map(m => [+m[1], +m[2], +m[3]]);
+    const cap = (x, y, t, ans, sz) => txt(Math.max(30, Math.min(570, x)), y, t, { size: sz || 20, fill: ans ? BLUE : Q, w: 800 });
+    /* two or more shapes: a row of strips for each one, all to the same size */
+    if (kind === 'list') return (said, now, o) => {
+      const L = C.items, per = x => 2 * (x.a + x.b), mx = Math.max(...L.map(per)), w = 390 / mx, RH = 74, all = (o && o.all) || [], k = (o && o.k) || 0, last = o && o.last, key = x => x.k.replace(/\)$/, ''), isAt = (x, t) => new RegExp(`^(?:Rectangle |Shape )?${key(x)}\\)?[ :.]`).test(t.trim()) && EQ(t.replace(/(\d+) \+ (\d+) \+ (\d+) \+ (\d+)/, '$3 + $4')).length > 0;
+      const titles = x => x.sq ? `${lu(x.a)} square` : `${peF(x.a)} by ${lu(x.b)}`, seen = x => last || all.slice(0, k + 1).some(t => isAt(x, t)) || L.indexOf(x) < C.steps(all.slice(0, k + 1)), cur = !last && C.steps(all.slice(0, k + 1)) > C.steps(all.slice(0, k)) ? C.steps(all.slice(0, k + 1)) - 1 : -1;
+      const best = C.target != null ? L.map(x => near(per(x), C.target)) : L.map(x => per(x) === mx && L.filter(z => per(z) === mx).length === 1); let s = '';
+      L.forEach((x, i) => { const y = 12 + i * RH, tour = i === cur, sn = i < C.steps(all.slice(0, k + 1)) || last; let X = 112; s += txt(56, y + 14, x.k || String(i + 1), { size: 24 }) + txt(56, y + 40, titles(x), { size: 15, w: 600 });
+        [x.a, x.b, x.a, x.b].forEach((v, j) => { const pw = v * w; s += `<rect x="${X}" y="${y}" width="${pw}" height="40" fill="${sn ? HI : LO}" stroke="${INK}" stroke-width="2"/>` + (pw > 16 ? txt(X + pw / 2, y + 21, peF(v), { size: 19 }) : ''); if (tour) s += fdpG(j, X, y, pw, 40); X += pw; });
+        const ok = best[i], t = sn ? lu(per(x)) : '?', c = txt(X + 48, y + 21, t, { size: 23, fill: last && ok ? BLUE : Q, w: 800 }); s += tour ? fdpAt(3, c) : c;
+        if (last && ok) s += `<rect x="6" y="${y - 8}" width="${X + 94 - 6}" height="60" rx="12" fill="none" stroke="${BLUE}" stroke-width="4"/>`; });
+      void seen; return svg(600, 12 + L.length * RH, s); };
+    /* the shape and a bar or a line of strips under it */
+    const isRect = g.rect, reg4 = isRect && kind === 'missReg', HS = g.ruler ? 340 : reg4 ? 290 : isRect ? 240 : (g.V || []).length > 7 && !g.grid ? 390 : 320, MY = g.ruler ? 96 : reg4 ? 72 : isRect ? 50 : 56, HL = P != null ? 118 : 84;
+    const shape = z => fdpIn(peShape(g, Object.assign({ show: 'all', write: true, h: HS, my: MY, bw: P != null ? 74 : 44 }, z)));
+    const X0 = 24, WW = 552;
+    // parts [{v, lab, on, tour}], marks [{at, t, ans, tour}] (what is said under a joint)
+    const line = (parts, marks, y) => { const tot = parts.reduce((a, p) => a + p.v, 0), w = WW / tot; let x = X0, s = '', px = -99, low = false;
+      parts.forEach(p => { const pw = p.v * w, sz = pw > 60 ? 21 : 16; s += `<rect x="${x}" y="${y}" width="${pw}" height="38" fill="${p.fill || (p.on ? HI : LO)}" stroke="${INK}" stroke-width="2"/>`; if (p.lab !== '' && pw > String(p.lab).length * sz * .55) s += txt(x + pw / 2, y + 20, p.lab, { size: sz, fill: p.ans ? BLUE : p.ask ? Q : INK }); if (p.tour != null) s += fdpG(p.tour, x, y, pw, 38); x += pw; });
+      const z9 = marks[marks.length - 1], wide = z9 && z9.end ? 576 - String(z9.t).length * 14 : 999; marks = marks.filter(m => m === z9 || X0 + m.at * w + String(m.t).length * 6 < wide || (z9.t[0] === '?' && m.tour != null && m === marks[marks.length - 2]));   // no total under the last one
+      if (z9 && z9.end && z9.t[0] === '?' && marks.length > 1 && X0 + marks[marks.length - 2].at * w + String(marks[marks.length - 2].t).length * 6 >= wide) marks = marks.slice(0, -1);
+      marks.forEach(m => { const mxx = X0 + m.at * w; low = mxx - px < 34 && !low; px = mxx; const e = m.end, c = cap(e ? Math.min(mxx, 576 - String(m.t).length * 7) : mxx, y + (low ? 74 : 55), m.t, m.ans, e ? 24 : 19); s += m.tour != null ? fdpAt(m.tour, c) : c; }); return s; };
+    const out = (z, ln) => svg(600, HS + HL, shape(z) + `<g transform="translate(0 ${HS})">${ln}</g>`);
+    const FD = /^(?:The |Both )?.*\b(?:sides? make the|sides of the U are equal|Take away to find)\b/i;
+    if (kind === 'sum' || kind === 'findSide') {
+      const tot = S.reduce((a, s) => a + valOf(s), 0), dbl = C.dbl, ac = S.map((s, i) => s.how === 'across' || s.sym ? i : -1).filter(i => i >= 0 && !(g.plain || []).includes(i));
+      let order = null; const orderOf = all => { if (order) return order; const e = all.filter(t => !/make the|^\s*(?:Ones|Tens|Add in columns)/i.test(t)).reduce((a, t) => a.concat(EQ(t)), []); let sq = [], run = null; e.forEach(([a, b, c]) => { if (run == null) { if (near(a + b, c)) { sq = [a, b]; run = c; } } else if (near(a, run) && near(a + b, c)) { sq.push(b); run = c; } });
+        const V = S.map(valOf); if (sq.length === n) for (const d of [1, -1]) for (let i0 = 0; i0 < n && !order; i0++) { const L = sq.map((_, j) => ((i0 + d * j) % n + n) % n); if (L.every((i, j) => near(V[i], sq[j]))) order = L; }
+        if (!order && sq.length === n) { const left = V.map((_, i) => i), L = sq.map(v => { const j = left.findIndex(i => near(V[i], v)); return j < 0 ? -1 : left.splice(j, 1)[0]; }); if (L.every(i => i >= 0)) order = L; }
+        return order || (order = V.map((_, i) => i)); };
+      return (said, now, o) => {
+        const all = (o && o.all) || [], k = (o && o.k) || 0, last = !!(o && o.last), O = orderOf(all), V = O.map(i => valOf(S[i])), pre = V.reduce((a, v) => a.concat(a[a.length - 1] + v), [0]);
+        // how many sides are added after the first j steps
+        const prog = j => { let d = 0; all.slice(0, j).forEach((t, i) => { if (i === all.length - 1) return; const c = /(?:jumps|each side): ([\d,. ]+)\.?$/.exec(t.trim()); if (/^\s*Count in \d/.test(t) && c) { d = c[1].split(/,\s*/).filter(z => /\d/.test(z)).length; return; } if (/make the|double it|^\s*(?:Ones)/i.test(t)) return; EQ(t).forEach(e => { const q = pre.findIndex((x, i2) => i2 > d && near(x, e[2])); if (q > 0) d = q; }); }); return Math.min(d, n); };
+        const known = j => ac.filter(i => { const nm = S[i].nm; return all.slice(0, j).some(t => new RegExp(`(?:^|[\\s.])${nm === '?' ? '\\?' : nm} = [\\d. =−+]*?\\b${peF(valOf(S[i]))}\\b(?! −)`).test(t)) || (j >= all.length && last); });
+        const val = (j, cur) => { const z = {}, K = known(j), K0 = known(j - 1); K.forEach(i => { z[i] = { t: peF(valOf(S[i])), ans: last && kind === 'findSide', at: cur && !K0.includes(i) }; }); return z; };
+        const fnd = FD.test(now) && !last || (kind === 'findSide'), vv = val(k + 1, true);
+        if (fnd) { const nm = (/(?:^|[\s.])([a-z?]) =/.exec(now) || /\+ ([a-z?]) =/.exec(now) || /find ([a-z?])/.exec(now) || [])[1], si = ac.find(i => S[i].nm === nm), s0 = si == null ? null : S[si]; if (s0) { const f = s0.uarm ? [S.indexOf(s0.uarm.o)] : s0.eq.other.concat(s0.eq.mine).map(x => S.indexOf(x)), oth = s0.uarm ? [s0.uarm.o] : s0.eq.other, mine = s0.uarm ? [] : s0.eq.mine, fin = !!vv[si] , tv = lu(valOf(s0));
+          // the known sides over the long one: the gap is the missing side
+          const ot = oth.reduce((a, x) => a + valOf(x), 0), w = WW / ot; let s = '', x = X0; oth.forEach(z => { const pw = valOf(z) * w; s += `<rect x="${x}" y="40" width="${pw}" height="36" fill="${LO}" stroke="${INK}" stroke-width="2"/>` + txt(x + pw / 2, 59, lu(valOf(z)), { size: 21 }); x += pw; }); x = X0;
+          mine.forEach(z => { const pw = valOf(z) * w; s += `<rect x="${x}" y="2" width="${pw}" height="36" fill="${HI}" stroke="${INK}" stroke-width="2"/>` + txt(x + pw / 2, 21, lu(valOf(z)), { size: 21 }); x += pw; });
+          const gp = valOf(s0) * w; s += `<rect x="${x}" y="2" width="${gp}" height="36" fill="#fff" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`; const gt = txt(x + gp / 2, 21, fin ? tv : s0.nm, { size: 21, fill: last ? BLUE : Q, w: 800 }), T = last ? null : f.concat(si); s += fin && T ? fdpAt(T.length - 1, gt) : gt;
+          return out({ val: vv, tour: T, doneSet: [] }, s); } }
+        if (kind === 'findSide') return out({ val: vv }, '');
+        if (C.left && (last || /take it from|take .* away/i.test(now))) { const a = C.left.v, r = a - tot, w = WW / Math.max(a, tot); const s = `<rect x="${X0}" y="2" width="${a * w}" height="36" fill="${LO}" stroke="${INK}" stroke-width="2"/>` + txt(X0 + a * w / 2, 21, `${lu(a)} of ${C.left.noun}`, { size: 21 }) + `<rect x="${X0}" y="42" width="${tot * w}" height="36" fill="${HI}" stroke="${INK}" stroke-width="2"/>` + txt(X0 + tot * w / 2, 61, lu(tot), { size: 21 }) + `<rect x="${X0 + tot * w}" y="42" width="${r * w}" height="36" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(X0 + tot * w + r * w / 2, 61, last ? lu(r) : '?', { size: 21, fill: last ? BLUE : Q, w: 800 }) + (last ? '' : fdpG(0, X0, 2, a * w, 36) + fdpG(1, X0, 42, tot * w, 36));
+          return out({ val: vv, doneSet: S.map((_, i) => i) }, s); }
+        const adds = C.adds(all), started = j => j > adds || last, unk = C.left ? false : true;
+        if (/how many\b|\bgo round\b/i.test(now) && !last) return out({ val: vv, tour: S.map((_, i) => i), count: true }, '');
+        if (!started(k + 1)) { const unitT = C.conv && /change mm/i.test(now); return out({ val: vv, tour: O.slice(), at: !unitT, labs: null }, ''); }
+        if (dbl) { const half = tot / 2, hn = all.slice(0, k + 1).some(t => new RegExp(`= ${peF(half)}\\b|× ${peF(half)}\\b`).test(t.replace(/,(?=\d{3})/g, ''))), dn = last || /double it/i.test(now) || all.slice(0, k).some(t => /double it/i.test(t)), new1 = !last && !dn && hn, d = dn ? n : 2;
+          return out({ val: vv, doneSet: O.slice(0, d), tour: last ? null : new1 || !hn ? O.slice(0, 2) : O.slice(2) , start: true }, line(O.map((i, j) => ({ v: V[j], lab: lu(V[j]), on: j < d && (hn || dn), tour: last ? null : new1 || !hn ? (j < 2 ? j : null) : j > 1 ? j - 2 : null })), (hn ? [{ at: half / 2 * 1, t: dn ? peF(half) : peF(half), tour: new1 ? 1 : null }] : []).concat(dn ? [{ at: half * 1.5, t: peF(half), tour: last ? null : 1 }] : []).concat(last ? [{ at: tot, t: lu(tot), ans: true, end: true }] : []), 2)); }
+        const d0 = Math.max(prog(k), 0), d1 = last ? n : prog(k + 1), T = [], tl = {}; for (let j = d0; j < d1; j++) { tl[j] = T.length; T.push(O[j]); }
+        const mult = d1 === 0 && !last, tour = mult ? O.slice() : T, marks = []; for (let j = 1; j <= d1; j++) if (j < n || !last) marks.push({ at: pre[j], t: peF(pre[j]), tour: tl[j - 1] != null ? tl[j - 1] : null });
+        if (last) marks.push({ at: tot, t: lu(tot), ans: unk, end: true, tour: tl[n - 1] != null && T.length ? tl[n - 1] : null }); else if (d1 < n) marks.push({ at: tot, t: U ? `? ${U}` : '?', end: true });
+        const sc = last && /has \d+ sides/.test(now);
+        return out({ val: vv, doneSet: O.slice(0, d1), tour, start: !mult, count: sc }, line(O.map((i, j) => ({ v: V[j], lab: peF(V[j]), on: j < d1, tour: mult ? j : tl[j] != null ? tl[j] : null })), marks, 2)); }; }
+    /* the perimeter is given: the whole line on top, the sides under it */
+    const top = tour => `<rect x="${X0}" y="2" width="${WW}" height="32" fill="#FDECEC" stroke="${RED}" stroke-width="2"/>` + txt(300, 19, lu(P), { size: 21, fill: RED }) + (tour == null ? '' : fdpG(tour, X0, 2, WW, 32)), putV = (idx, v, ans) => { const z = {}; idx.forEach(i => { z[i] = { t: v, ans }; }); return z; };
+    const ask = S.map((s, i) => s.sym || s.how === 'across' ? i : -1).filter(i => i >= 0), kn = S.map((_, i) => i).filter(i => !ask.includes(i));
+    if (kind === 'missRect') { const Lv = valOf(S[kn[0]]), Wv = valOf(S[ask[0]]), k2 = 2 * Lv, r2 = P - k2; return (said, now, o) => { const last = !!(o && o.last), sd = said.replace(/,(?=\d{3})/g, ''), a = last || new RegExp(`= ${peF(k2)}\\b`).test(sd), b = last || new RegExp(`= ${peF(r2)}\\b`).test(sd), aN = !last && new RegExp(`= ${peF(k2)}\\b`).test(now), bN = !last && !aN && new RegExp(`= ${peF(r2)}\\b`).test(now), lt = last ? lu(Wv) : '?';
+      const T = last ? null : bN ? ask : aN ? kn : kn.concat(ask);
+      return out({ val: last ? putV(ask, lt, true) : null, tour: T, doneSet: a ? kn : [] }, top() + `<g transform="translate(0 34)">` + line([Lv, Lv, Wv, Wv].map((v, j) => ({ v, lab: j < 2 ? lu(Lv) : lt, on: j < 2 && a, fill: j > 1 ? '#fff' : null, ask: j > 1, ans: j > 1 && last, tour: aN && j < 2 ? j : bN && j > 1 ? j - 2 : null })), (a ? [{ at: Lv, t: lu(k2), tour: aN ? 1 : null }] : []).concat(b ? [{ at: k2 + Wv, t: lu(r2), tour: bN ? 1 : null }] : []), 0) + '</g>'); }; }
+    if (kind === 'missReg') { const v = P / n; return (said, now, o) => { const last = !!(o && o.last), sd = said.replace(/,(?=\d{3})/g, ''), sp = /Split \d+ into (\d+) and (\d+)\. (\d+) ÷ \d+ = (\d+)/.exec(sd), c = /Count in \d+s[^:]*: ([\d, ]+)/.exec(now), more = sp && new RegExp(`${sp[2]} ÷ \\d+ = \\d+`).test(sd), q = last ? lu(v) : sp ? `${sp[4]} + ${more ? peF(v - sp[4]) : '?'}` : '?', all6 = S.map((_, i) => i); let ln = '';
+      if (c) { const L = c[1].split(/,\s*/).filter(Boolean), step = Math.min(64, WW / L.length); L.forEach((z, i) => { const x = 300 + (i - (L.length - 1) / 2) * step; ln += `<rect x="${x - step / 2 + 3}" y="46" width="${step - 6}" height="30" rx="9" fill="#FFF8E1"/>` + fdpG(i, x - step / 2 + 3, 46, step - 6, 30) + fdpAt(i, txt(x, 62, z, { size: 20, fill: Q })); }); }
+      const T = last || c ? null : all6;
+      return out({ val: last ? putV(all6, lu(v), true) : null, tour: T }, top() + `<g transform="translate(0 34)">` + line(S.map((_, j) => ({ v, lab: q.length * 9 > WW / n ? q.replace(/ /g, '') : q, ask: true, ans: last, fill: '#fff', tour: T ? j : null })), [], 0) + '</g>' + (ln ? `<g transform="translate(0 32)">${ln}</g>` : '')); }; }
+    if (kind === 'missPoly') { const V = kn.map(i => valOf(S[i])), K = V.reduce((a, x) => a + x, 0), mv = valOf(S[ask[0]]), nmq = S[ask[0]].nm || '?'; const pre = V.reduce((a, x) => a.concat(a[a.length - 1] + x), [0]);
+      return (said, now, o) => { const all = (o && o.all) || [], k = (o && o.k) || 0, last = !!(o && o.last), prog = j => { let d = 0; all.slice(0, j).forEach(t => EQ(t).forEach(e => { const q = pre.findIndex((x, i) => i > d && near(x, e[2])); if (q > 0) d = q; })); return d; }, d0 = prog(k), d1 = last ? V.length : prog(k + 1), T = []; for (let j = d0; j < d1 && !last; j++) T.push(j);
+        const none = !d1 && !last, away = !last && !T.length && !none;
+        return out({ val: last ? putV(ask, lu(mv), true) : null, tour: none ? kn.concat(ask) : away ? ask : T.map(j => kn[j]), doneSet: kn.slice(0, d1) }, top() + `<g transform="translate(0 34)">` + line(V.map((v, j) => ({ v, lab: peF(v), on: j < d1, tour: T.includes(j) ? T.indexOf(j) : null })).concat([{ v: mv, lab: last ? lu(mv) : nmq, ask: true, ans: last, fill: '#fff', tour: away ? 0 : null }]), T.map(j => ({ at: pre[j + 1], t: peF(pre[j + 1]), tour: T.indexOf(j) })).concat(last || away ? [{ at: K, t: lu(K) }] : []), 0) + '</g>'); }; }
+    return () => '';
   }
   T.push({ id: 'perimeter', match(t, ctx) {
     ctx = ctx || {}; const card = ctx.card || {};
@@ -6690,14 +6771,15 @@
       const g1 = { V, sides: V.map((p, i) => ({ a: p, b: V[(i + 1) % 4], v: i % 2 ? Math.min(f.a, f.b) : Math.max(f.a, f.b), how: i < 2 ? 'lab' : 'opp', marks: 0, ax: i % 2 ? 'v' : 'h' })), rect: true, ulab: ul };
       const who = x => x.k ? `shape ${x.k}` : 'the first shape';
       make.push({ text: `Make ${who(f)} with paper strips: ${f.sq || f.a === f.b ? `4 strips of ${wu(f.a)}` : `2 strips of ${wu(Math.max(f.a, f.b))} and 2 strips of ${wu(Math.min(f.a, f.b))}`}. Lay them end to end in one line.`, pic: () => peStrips(g1.sides.map(s => ({ v: s.v, lab: `${lu(s.v)}` })), { total: '?' }) });
-      make.push({ text: `Add the strips. Do the same for the other shape${items.length > 2 ? 's' : ''}.` });
+      make.push({ text: `Add the strips. Do the same for the other shape${items.length > 2 ? 's' : ''}.`, pic: () => peStrips([items[1].a, items[1].b, items[1].a, items[1].b].map(v => ({ v, lab: lu(v) })), { total: TQ, tour: true }) });
       see.push({ text: `Draw ${who(f)}. Label all 4 sides.`, pic: () => peShape(g1, { show: 'all' }) });
       items.forEach((x, i) => see.push({ text: `${x.k ? (/\)$/.test(x.k) ? x.k + ' ' : `Shape ${x.k}, `) : ''}${x.sq ? `square with ${wu(x.a)} sides` : `${wu(x.a)} by ${wu(x.b)}`}: ${ex[i]} = ${BX}.`,
-        pic: () => peStrips([x.a, x.b, x.a, x.b].map(v => ({ v, lab: lu(v) })), { total: TQ }) }));
+        pic: () => peStrips([x.a, x.b, x.a, x.b].map(v => ({ v, lab: lu(v) })), { total: TQ, tour: true }) }));
       const tgt = (new RegExp(`perimeter of ${RNUM}`, 'i').exec(t) || [])[1];
       see.push({ text: tgt ? `Which ones are ${wu(+tgt)}? Circle them.` : /longer|greater|bigger/i.test(t) ? 'Compare the two perimeters. Circle the longer one.' : 'Compare the perimeters.' });
       if (quick) return null;
-      return { type: 'perimeter', kind: 'list', make, see, full: true };
+      make.forEach(x => { x.pic = x.pic || make[0].pic; }); see.forEach((x, i) => { x.pic = x.pic || see[i - 1].pic; });
+      return cuMark({ type: 'perimeter', kind: 'list', make, see, full: true }, peWrite({ kind: 'list', items, U: ul, target: tgt ? +tgt : null, steps: L => L.filter(z => /\d \+ \d.*= \d/.test(z)).length }));
     }
     const S = g.sides, n = S.length, nmS = shapeName(g.shape), sv = s => s.how === 'across' || s.sym ? s.nm : peF(s.v);
     let sumTx = S.map(sv).join(' + ');
@@ -6740,13 +6822,14 @@
       else if (opp.length) tx += teachOpp ? ` Opposite sides of a rectangle are equal. Write ${peList(opp.map(s => wu(s.v)))} on the other ${opp.length === 1 ? 'side' : opp.length + ' sides'}.` : ` A rectangle has 2 long sides and 2 short sides. Write ${peList(opp.map(s => wu(s.v)))} on the other ${opp.length === 1 ? 'side' : opp.length + ' sides'}.`;
       else if (mk.length) tx += ` Sides with the same mark are equal. Write ${peList(mk.map(s => wu(s.v)))} on the other marked side${mk.length > 1 ? 's' : ''}.`;
       else tx += ` Label every side.`;
-      return { text: tx, pic: () => peShape(g, { show: 'all' }) };
+      const nw = S.map((_, i) => i).filter(i => /^(opp|mark|reg)$/.test(S[i].how));
+      return { text: tx, pic: () => peShape(g, { show: 'all', tour: nw.length ? nw : S.map((_, i) => i), at: true }) };
     };
     const addStep = (lead) => {
       const tickPic = () => peShape(g, { show: 'all', done: n, start: true });
       if (method === 'addDouble' && g.shape === 'rect') { const [a, b] = [S[0], S[1]].map(sv); return { text: `Add the length and the width: ${a} + ${b} = ☐. That is half the way around. Double it: 2 × ☐ = ${BX}.`, pic: () => peShape(g, { show: 'all', done: 2, start: true }) }; }
       if (method === 'doubleAdd' && g.shape === 'rect') { const [a, b] = [S[0], S[1]].map(sv); return { text: `Double each side: 2 × ${a} = ☐ and 2 × ${b} = ☐. Add the two answers.`, pic: tickPic }; }
-      if (method === 'times' && regV != null) return { text: `${n} sides of ${wu(regV)}: ${n} × ${peF(regV)} = ${BX}.`, pic: () => peShape(g, { show: 'all' }) };
+      if (method === 'times' && regV != null) return { text: `${n} sides of ${wu(regV)}: ${n} × ${peF(regV)} = ${BX}.`, pic: () => peShape(g, { show: 'all', tour: S.map((_, i) => i) }) };
       if (method === 'addTimes' && regV != null) return { text: `${n} sides of ${wu(regV)}: ${sumTx} = ☐, or ${n} × ${peF(regV)} = ${BX}.`, pic: tickPic };
       return { text: `${lead || 'Start at the dot.'} Tick each side as you add it: ${sumTx} = ${BX}.`, pic: tickPic };
     };
@@ -6754,14 +6837,14 @@
       const ac = acrossSteps(), asked = kind === 'findSide';
       if (g.grid && !g.ruler) {
         make.push({ text: `Put a counter on a corner of the shape. Move it along the edge, 1 square side at a time. Count each move.`, pic: () => peShape(g, { moves: true, counter: true }) });
-        make.push({ text: `Keep going until the counter is back at the start. Do not count the squares inside.` });
-        see.push({ text: `Count the square sides along each side of the shape. Write the number on the side.`, pic: () => peShape(g, { show: 'none', box: S.map((_, i) => i) }) });
+        make.push({ text: `Keep going until the counter is back at the start. Do not count the squares inside.`, pic: () => peShape(g, { moves: 'all', counter: true, tour: S.map((_, i) => i) }) });
+        see.push({ text: `Count the square sides along each side of the shape. Write the number on the side.`, pic: () => peShape(g, { show: 'none', box: S.map((_, i) => i), tour: S.map((_, i) => i) }) });
         see.push({ text: `Tick each side as you add it: ${sumTx} = ${BX}.`, pic: () => peShape(g, { show: 'all', done: n, start: true }) });
       } else if (g.ruler) {
         const oneRuler = S.filter(s => s.rul).length === 1 && S.every(s => s.v === S[0].v);
         make.push({ text: `Lay a ruler along each side, with 0 at a corner. Read the number at the other corner.` });
-        make.push({ text: `Cut a paper strip for each side, as long as the side. Lay the strips end to end in one line.`, pic: () => peStrips(S.map(s => ({ v: s.v, lab: '' })), { total: '?' }) });
-        see.push({ text: oneRuler ? `Read the ruler. All the sides are equal. Write the length on every side.` : `Read each ruler. Write the length on its side and on the side across from it.`, pic: () => peShape(g, { show: 'none', box: S.map((_, i) => i) }) });
+        make.push({ text: `Cut a paper strip for each side, as long as the side. Lay the strips end to end in one line.`, pic: () => peStrips(S.map(s => ({ v: s.v, lab: '' })), { total: '?', tour: true }) });
+        see.push({ text: oneRuler ? `Read the ruler. All the sides are equal. Write the length on every side.` : `Read each ruler. Write the length on its side and on the side across from it.`, pic: () => peShape(g, { show: 'none', box: S.map((_, i) => i), tour: S.map((_, i) => i) }) });
         see.push(addStep());
       } else {
         // Make it: a strip for each side, end to end; a missing side from the strips across from it
@@ -6781,18 +6864,18 @@
           if (ac.length) tx = tx.replace(/^Cut/, 'Now cut');
           make.push({ text: tx, pic: () => peShape(g, { show: 'all', labs: mmLabs }) });
           if (conv) make.push({ text: `Lay one ${conv.v} mm strip on a ruler. How many cm long is it?` });
-          make.push({ text: `Lay the strips end to end in one line, in order round the shape. The line is the perimeter. Add the lengths${conv ? ' in cm' : ''}.`, pic: () => peStrips(S.map(s => ({ v: s.v != null ? s.v : s.val, lab: s.v != null && s.how !== 'across' ? mmLab(s) : s.nm, ask: s.how === 'across' || !!s.sym })), { total: TQ }) });
+          make.push({ text: `Lay the strips end to end in one line, in order round the shape. The line is the perimeter. Add the lengths${conv ? ' in cm' : ''}.`, pic: () => peStrips(S.map(s => ({ v: s.v != null ? s.v : s.val, lab: s.v != null && s.how !== 'across' ? mmLab(s) : s.nm, ask: s.how === 'across' || !!s.sym })), { total: TQ, tour: true }) });
         }
         const ls = labelStep(); if (ls && !(S.every(s => s.how === 'lab' || s.how === 'across'))) see.push(ls);
-        else see.push({ text: `Draw the ${nmS} big. Label every side.`, pic: () => peShape(g, { show: 'all' }) });
-        ac.forEach(a => see.push({ text: a.text, pic: () => peShape(g, { show: 'all' }) }));
-        if (conv) see.unshift({ text: `Change ${conv.v} ${conv.from} to ${conv.to} first: 10 mm = 1 cm. ${conv.v} mm = ☐ cm.`, pic: () => peShape(g, { show: 'all', labs: mmLabs }) });
+        else see.push({ text: `Draw the ${nmS} big. Label every side.`, pic: () => peShape(g, { show: 'all', tour: S.map((_, i) => i) }) });
+        ac.forEach(a => { const f = a.s.uarm ? [a.s.uarm.o] : a.s.eq.other.concat(a.s.eq.mine); see.push({ text: a.text, pic: () => peShape(g, { show: 'all', tour: f.concat(a.s).map(x => S.indexOf(x)) }) }); });
+        if (conv) see.unshift({ text: `Change ${conv.v} ${conv.from} to ${conv.to} first: 10 mm = 1 cm. ${conv.v} mm = ☐ cm.`, pic: () => peShape(g, { show: 'all', labs: mmLabs, tour: g.sides.map((_, i) => i).filter(i => conv.all || i % 2) }) });
         if (!asked) see.push(addStep(/tick/i.test(t) ? 'Start at the dot.' : undefined));
         if (!asked && /how far|walks? all the way around/i.test(t)) see[see.length - 1] = Object.assign({}, see[see.length - 1], { text: `All the way around is the perimeter. ${see[see.length - 1].text}` });
       }
       if (left) see.push({ text: `Take the perimeter away from the ${wu(left.v)} of ${left.noun}: ${peF(left.v)} − ☐ = ${BX}.` });
       if (/circle/i.test(t) && (/[a-d]\)/.test(t) || /circle the perimeter/i.test(t))) see.push({ text: 'Find your answer in the list. Circle it.' });
-      if (/the shape has sides/i.test(t)) see.splice(see.length - 1, 0, { text: `Count the sides as you go round: 1, 2, 3 ... Write how many sides.`, pic: () => peShape(g, { show: 'all', start: true }) });
+      if (/the shape has sides/i.test(t)) see.splice(see.length - 1, 0, { text: `Count the sides as you go round: 1, 2, 3 ... Write how many sides.`, pic: () => peShape(g, { show: 'all', start: true, count: true, tour: g.sides.map((_, i) => i) }) });
     } else if (kind === 'missRect') {
       const L = S.find(s => s.v != null), Lv = L.v, side = S.find(s => s.sym), wq = /width|wide/i.test(t) ? 'width' : 'other side', nmq = side.sym === '?' ? '?' : side.sym;
       S.forEach(s => { if (s.v == null) { s.sym = nmq; s.nm = nmq; } });
@@ -6800,13 +6883,13 @@
       // the card's own way: add the 2 known sides (6 + 6) or 2 × 6; half of or ÷ 2 (Grade 2 adds and halves)
       const addL = gn === 2 || new RegExp(`\\b${peF(Lv)} \\+ ${peF(Lv)} =`).test(cardTx), halfW = gn === 2 || /\bhalf of\b/i.test(cardTx);
       const lw = Lv > Wv ? 'long' : Lv < Wv ? 'short' : 'top and bottom';
-      const bar = () => peBar(P, lu(P), [{ v: Lv, lab: lu(Lv) }, { v: Lv, lab: lu(Lv) }, { v: Wv, lab: nmq, ask: true }, { v: Wv, lab: nmq, ask: true }]);
+      const bar = tr => peBar(P, lu(P), [{ v: Lv, lab: lu(Lv) }, { v: Lv, lab: lu(Lv) }, { v: Wv, lab: nmq, ask: true }, { v: Wv, lab: nmq, ask: true }], Array.isArray(tr) ? tr : null);
       make.push({ text: `${stripLen(P)} It goes all the way around the rectangle.`, pic: () => peBar(P, lu(P), [{ v: P, lab: 'all the way around' }]) });
       make.push({ text: `Mark 2 sides of ${wu(Lv)} on the strip. What is left is the 2 other sides. Fold it in half.`, pic: bar });
       see.push({ text: `Draw the rectangle. Write ${wu(Lv)} on both ${lw} sides and ${nmq} on the 2 other sides.`, pic: () => peShape(g, { show: 'all' }) });
-      see.push({ text: addL ? `The 2 ${lw === 'top and bottom' ? `sides of ${wu(Lv)}` : lw + ' sides'}: ${peF(Lv)} + ${peF(Lv)} = ${BX}.` : `The 2 sides of ${wu(Lv)}: 2 × ${peF(Lv)} = ${BX}.`, pic: bar });
-      see.push({ text: `Take them away from the perimeter: ${peF(P)} − ☐ = ${BX}. That is the 2 other sides.` });
-      see.push({ text: halfW ? `Half of ☐ is ${BX}. That is the ${wq}.` : `Halve it to find the ${wq}: ☐ ÷ 2 = ${BX}.` });
+      see.push({ text: addL ? `The 2 ${lw === 'top and bottom' ? `sides of ${wu(Lv)}` : lw + ' sides'}: ${peF(Lv)} + ${peF(Lv)} = ${BX}.` : `The 2 sides of ${wu(Lv)}: 2 × ${peF(Lv)} = ${BX}.`, pic: () => bar([0, 1]) });
+      see.push({ text: `Take them away from the perimeter: ${peF(P)} − ☐ = ${BX}. That is the 2 other sides.`, pic: () => bar([2, 3]) });
+      see.push({ text: halfW ? `Half of ☐ is ${BX}. That is the ${wq}.` : `Halve it to find the ${wq}: ☐ ÷ 2 = ${BX}.`, pic: () => bar([2]) });
     } else if (kind === 'missReg') {
       const nn = n; S.forEach(s => { s.sym = s.sym || '?'; s.nm = s.sym; s.val = P / nn; }); if ((P / nn) % 1 && gn < 4) return null;
       make.push({ text: `${stripLen(P)} It goes all the way around the ${nmS}.`, pic: () => peBar(P, lu(P), [{ v: P, lab: 'all the way around' }]) });
@@ -6818,25 +6901,27 @@
       const miss = S.find(s => s.sym || s.how === 'across'); if (S.filter(s => s.sym || s.how === 'across').length !== 1) return null;
       const ks = S.filter(s => s !== miss), kv = ks.reduce((a, s) => a + s.v, 0), mv = P - kv; if (!(mv > 0)) return null; miss.val = mv; miss.nm = miss.nm || miss.sym || '?';
       make.push({ text: `${stripLen(P)} It goes all the way around.`, pic: () => peBar(P, lu(P), [{ v: P, lab: 'all the way around' }]) });
-      make.push({ text: `Lay strips for the sides you know along it, end to end. The part left over is the missing side.`, pic: () => peBar(P, lu(P), ks.map(s => ({ v: s.v, lab: peF(s.v) })).concat([{ v: mv, lab: miss.nm, ask: true }])) });
+      make.push({ text: `Lay strips for the sides you know along it, end to end. The part left over is the missing side.`, pic: () => peBar(P, lu(P), ks.map(s => ({ v: s.v, lab: peF(s.v) })).concat([{ v: mv, lab: miss.nm, ask: true }]), ks.map((_, i) => i)) });
       see.push({ text: `Draw the ${nmS}. Label every side. Write ${miss.nm} on the missing side.`, pic: () => peShape(g, { show: 'all' }) });
-      see.push({ text: `Add the sides you know: ${ks.map(sv).join(' + ')} = ${BX}.`, pic: () => peBar(P, lu(P), ks.map(s => ({ v: s.v, lab: peF(s.v) })).concat([{ v: mv, lab: miss.nm, ask: true }])) });
-      see.push({ text: `Take that away from the perimeter: ${peF(P)} − ☐ = ${BX}.` });
+      see.push({ text: `Add the sides you know: ${ks.map(sv).join(' + ')} = ${BX}.`, pic: () => peBar(P, lu(P), ks.map(s => ({ v: s.v, lab: peF(s.v) })).concat([{ v: mv, lab: miss.nm, ask: true }]), ks.map((_, i) => i)) });
+      see.push({ text: `Take that away from the perimeter: ${peF(P)} − ☐ = ${BX}.`, pic: () => peBar(P, lu(P), ks.map(s => ({ v: s.v, lab: peF(s.v) })).concat([{ v: mv, lab: miss.nm, ask: true }]), [ks.length]) });
     }
     if (!see.length) return null;
+    const peDone = r => { [r.make, r.see].forEach(L => L.forEach((x, i) => { if (!x.pic) x.pic = i ? L[i - 1].pic : r.see[0].pic; }));
+      return cuMark(r, peWrite({ kind, g, S, P, U: ul, conv, left, dbl: method === 'addDouble' && g.shape === 'rect' || /\bdouble\b/i.test(t) && g.shape === 'rect', adds: L => { const i = L.findIndex(z => (/\d \+ \d+(?:\.\d+)? = \d|\d × \d/.test(z) || /^\s*(?:Start at the dot|Count in \d|Add in columns)/i.test(z)) && !/make the/i.test(z)); return i < 0 ? 99 : i; } })); };
     // quick: one See it step
     if (quick) {
       const last = see[see.length - 1];
       let qk;
       if (kind === 'sum' && !g.grid) qk = method === 'addDouble' && g.shape === 'rect' ? { text: `Draw the ${nmS}. Add the length and the width: ${sv(S[0])} + ${sv(S[1])} = ☐. Double it: 2 × ☐ = ${BX}.`, pic: () => peShape(g, { show: 'all', done: 2, start: true }) }
-        : (method === 'times' && regV != null) ? { text: `${n} sides of ${wu(regV)}: ${n} × ${peF(regV)} = ${BX}.`, pic: () => peShape(g, { show: 'all' }) }
+        : (method === 'times' && regV != null) ? { text: `${n} sides of ${wu(regV)}: ${n} × ${peF(regV)} = ${BX}.`, pic: () => peShape(g, { show: 'all', tour: S.map((_, i) => i) }) }
         : { text: `Draw the ${nmS}. Label every side. Add all ${n} sides: ${sumTx} = ${BX}.`, pic: () => peShape(g, { show: 'all', done: n, start: true }) };
       else if (kind === 'sum' && g.grid && !g.ruler) qk = { text: `Count the square sides along each side. Tick each side as you add it: ${sumTx} = ${BX}.`, pic: () => peShape(g, { show: 'all', done: n, start: true }) };
       else if (kind === 'findSide') qk = see[see.length - 1];
       else qk = { text: see.slice(1).map(x => x.text).join(' '), pic: see[0].pic };
-      return { type: 'perimeter', kind, make: [], see: [qk || last], full: true };
+      return peDone({ type: 'perimeter', kind, make: [], see: [qk || last], full: true });
     }
-    return { type: 'perimeter', kind, make, see, full: true };
+    return peDone({ type: 'perimeter', kind, make, see, full: true });
   } });
 
   /* ---------------------------------------------------------------- area-rectangles: area by counting squares, of rectangles and
