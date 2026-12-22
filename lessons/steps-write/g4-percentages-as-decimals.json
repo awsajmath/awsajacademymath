@@ -918,7 +918,7 @@
      }
     ],
     [
-     "So circle every number to the right of the mark. Do not circle an equal one.",
+     "So circle every number that is greater than 50%. Do not circle an equal one.",
      {
       "k": "cards",
       "items": [

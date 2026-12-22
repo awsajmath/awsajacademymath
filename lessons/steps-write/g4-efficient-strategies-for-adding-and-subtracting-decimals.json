@@ -229,7 +229,7 @@
      }
     ],
     [
-     "So write the total. Then add the 3 jumps and write the change.",
+     "So write the total. Then count on from the total to 20. Write the change.",
      {
       "k": "eq",
       "rows": [

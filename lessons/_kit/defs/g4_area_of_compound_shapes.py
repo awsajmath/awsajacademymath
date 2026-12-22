@@ -28,7 +28,7 @@ ARR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication", "fluency"),
-    Wm(wq("Is a rectangle a regular polygon?", None, pick("yes", "no")), "no", "Is a rectangle a regular polygon?", "Shape", "last week"),
+    Wm(wq("Is every rectangle a regular polygon?", None, pick("yes", "no")), "no", "Is every rectangle a regular polygon?", "Shape", "last week"),
     Wm(wq("Circle the bigger fraction.", None, pick("2/8", "5/8")), "5/8", "Which is bigger: 2/8 or 5/8?", "Fractions", "earlier grade"),
     Wm(wq("Find the perimeter.", tri([(0, 0), (6, 0), (6, 4), (0, 4)], s=30, fs=26, labels=["6 cm", "4 cm", None, None]), "{B} cm"), "20 cm",
        "Find the perimeter of a 6 cm by 4 cm rectangle.", "Perimeter", "last term"),
@@ -288,7 +288,7 @@ L["warm4_guides"] = [
        tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
        support=_sup(["Make 8 rows of 7 counters.", "Count 5 rows: 35. Add 3 rows: 21. 56."], ["Draw an 8 by 7 array. Split it: 8 × 5 and 8 × 2."],
                     "“Split a fact into 2 facts we know.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
-    gd(intro="In this box we decide if a rectangle is a regular polygon.", steps=["Regular: all sides equal and all angles equal.", "A rectangle's angles are equal; its sides are not all equal.", "Circle no."],
+    gd(intro="In this box we decide if every rectangle is a regular polygon.", steps=["Regular: all sides equal and all angles equal.", "A rectangle's angles are equal; its sides are not all equal.", "Circle no."],
        point="A regular polygon has all sides the same length and all angles the same size. A rectangle has 2 long and 2 short sides.", ell="Frame: “It is not regular because the sides are not equal.”",
        tier2="Measure the sides of a paper rectangle.", watch="Circling yes (equal angles). Response: “Are all 4 sides the same?”",
        tools=[{"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides", "angles"]}],

@@ -67,7 +67,7 @@ L = dict(
                                                                  show=3, w=640, h=380, ylab_every=2)),
              work="", a="Points (1, 45), (2, 55), (3, 70), (4, 80), (5, 95), (6, 100), (7, 100), (8, 120), joined with a ruler."),
         dict(prompt="The data is 20, 45, 60 and 90. Circle the best scale for the vertical axis.", svg=None,
-             work=mc(["1s", "10s", "100s"]), a="b) 10s: 0 to 90 fits in 10 jumps."),
+             work=mc(["1s", "10s", "100s"]), a="b) 10s: 0 to 90 fits in 9 jumps."),
     ],
     wedo=[
         dict(wide=True, prompt="1. Graph the data. 2. Write a title on each axis.",

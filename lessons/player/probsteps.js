@@ -1865,15 +1865,25 @@
       const n = nums(raw); if (n.length === 1 && O.some(o => o.n > 1)) { r = all.filter(i => O[i].n === n[0]); if (r.length && r.length < all.length) return r; }
       return [];
     };
+    // a solid's flat drawing is not its name (a cuboid was named "rectangle", 22 Dec)
+    const SOLID = /\b(solids?|3d|3-d|cubes?|cuboids?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
+    // "Count ..." with nothing named in the picture: only real things get a number. Words, letters and headings in the
+    // picture (N, E, S, W, "Tally") never do, and sides, faces or minutes are not the objects (22 Dec): those are outlined
+    const countAll = (raw, t) => {
+      const plain = all.filter(i => !O[i].label), part = /\b(sides?|corners?|faces?|edges?|vert(?:ex|ices)|angles?|minutes?|hours?|turns?|clockwise)\b/.test(t);
+      if (!part && plain.length === all.length) return { type: 'count', objs: all };
+      const said = nums(raw).concat(nums(ans)); if (!part && plain.length > 1 && said.includes(plain.length)) return { type: 'count', objs: plain };
+      return { type: 'all', objs: plain.length ? plain : all };
+    };
     steps.forEach((s, k) => {
       const raw = (s.text || '') + ' ' + (s.change || ''), t = raw.toLowerCase(), last = k === steps.length - 1;
       let a = { type: 'none', objs: [] };
       const cp = colorParts(t);
       if (/\bcount/.test(t)) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
-        a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : { type: 'count', objs: all }; }
+        a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
-      else if (/\b(name)\b/.test(t)) a = { type: 'name', objs: all };
+      else if (/\b(name)\b/.test(t)) a = { type: SOLID ? 'all' : 'name', objs: all };
       else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
       else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
       if (a.type === 'none' && cp) a = { type: 'ring', objs: cp.objs, p: cp.p };      // "Yellow: 11."
@@ -2170,7 +2180,7 @@
     // the line over a context range (Tim, 6 Dec): 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, so the
     // numbers sit where they are in the number system; the jumps are drawn to scale inside it
     const R = nlRange(lo0, hi0, p), lo = R.lo, hi = R.hi;
-    const L0 = 36, R0 = 964, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
+    const end = v => Math.max(36, fmt(v).length * 9.5 + 4), L0 = end(lo), R0 = 1000 - end(hi), X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;   // room for a long number at each end (20,000 was cut)
     let s = svgOpen(H, 'ps-hops', 'number line');
     s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
     const ctx = [];   // the context ticks and their small labels (a problem's own number gets its big label below)
@@ -2373,7 +2383,7 @@
     let s = svgOpen(H, 'ps-pv', 'place value chart');
     for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = st.now.includes(j), done = st.done.includes(j);
       s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
-      s += T(x + cw / 2, 50, PLACE[j], ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done')); }
+      s += PLACE[j].split(' ').map((w, i, W) => T(x + cw / 2, W.length > 1 ? 38 + i * 26 : 50, w, ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done'))).join(''); }   // "ten thousands" on two lines: on one line it ran into the next heading
     // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
     const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
     if (st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
@@ -2747,7 +2757,7 @@
       for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; s += T(cx + Math.sin(a) * R * 0.66, cy - Math.cos(a) * R * 0.66 + 11, i, ` text-anchor="middle" font-size="34" font-weight="700" fill="#222"`); }
       s += hand(ma, R * 0.62, '#D32F2F', 6) + hand(ha, R * 0.4, '#1565C0', 12) + `<circle cx="${cx}" cy="${cy}" r="7" fill="#222"/>`; }
     if (st.isNow('hour')) s += tag(cx - R - 130, cy + 10, 'hour hand', 'now', 28);
-    if (st.isNow('minute')) s += tag(cx - R - 140, cy + 10, 'minute hand', 'now', 28);
+    if (st.isNow('minute')) s += tag(cx - R - 140, cy + (st.isNow('hour') ? 56 : 10), 'minute hand', 'now', 28);
     if (st.final) s += tag(cx + R + 120, cy + 14, p.h + ':' + String(p.m || 0).padStart(2, '0'), 'res', 44);
     return s + '</svg>';
   }
@@ -4224,7 +4234,7 @@
     if (!st || !st.pop) return;
     let bot = 0, top = 0;
     // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
-    ['#apbar', '#sbar', '#bar', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    ['#apbar', '#sbar', '#bar', '#lyBot', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
       const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
       if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
       else if (r.top > innerHeight / 2 && r.top < innerHeight) bot = Math.max(bot, innerHeight - r.top); });
@@ -4257,8 +4267,22 @@
     try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
     if (api.override) api.override({ get, set, redraw, save: saveInk });
   }
+  // Back and Next step always in view (22 Dec: on a laptop screen a long step pushed them past the bottom edge): first the
+  // earlier steps give way, then the step's words get smaller, a little at a time, and only on the steps that need it
+  function fitNav(st) {
+    const box = st && st.box; if (!box || !box.isConnected || !box.classList.contains('ps-new') || box.classList.contains('ps-all')) return;
+    const sc = box.querySelector('.ps-scroll'), nx = box.querySelector('.ps-stepnav .ps-next'), note = box.querySelector('.ps-big .ps-note'); if (!sc || !nx || !note) return;
+    box.classList.remove('ps-navtight', 'ps-navscroll'); note.style.fontSize = '';
+    const over = () => { const n = nx.getBoundingClientRect(); return n.height > 0 && n.bottom > Math.min(sc.getBoundingClientRect().bottom, box.getBoundingClientRect().bottom) + 1; };
+    if (!over()) return;
+    box.classList.add('ps-navtight');
+    const fs = parseFloat(getComputedStyle(note).fontSize) || 0;
+    for (let f = 0.94; fs && f > 0.57 && over(); f -= 0.06) note.style.fontSize = (fs * f).toFixed(1) + 'px';
+    if (over()) box.classList.add('ps-navscroll');   // the longest steps on the smallest screens: the step scrolls, never cut
+  }
   function sizeInk(st) {
     const cv = st && st.cv; if (!cv || !cv.isConnected) return;
+    fitNav(st); clearTimeout(st.fnT); st.fnT = setTimeout(() => fitNav(st), 160);   // again once a just-opened window has its size and its Make it line
     const sc = cv.parentElement;
     cv.style.height = '0px';
     const w = sc.clientWidth, h = Math.max(sc.scrollHeight, sc.clientHeight);
@@ -4873,8 +4897,8 @@
   };
 
   /* ---------------------------------------------------------------- start */
-  // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
-  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shared clock drawing (lessons/paper/clock.js: lessons/_kit is not on the live site), for the clock steps
+  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   // the shape library (shapes3d.js): the shape counting Steps
   if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;

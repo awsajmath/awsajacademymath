@@ -933,7 +933,7 @@
      }
     ],
     [
-     "So circle every difference with a jump shorter than 20,000.",
+     "So circle every difference that is less than 20,000.",
      {
       "k": "cards",
       "w": 2,

@@ -1246,7 +1246,7 @@
      }
     ],
     [
-     "So circle every amount that is left of the 1/2 line.",
+     "So circle every amount that is less than 1/2.",
      {
       "k": "cards",
       "items": [
