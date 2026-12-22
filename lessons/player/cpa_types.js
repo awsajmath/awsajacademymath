@@ -762,39 +762,46 @@
   // the place value chart with counters (or base ten blocks): cnt[k] items in column k; o.add {k, m}: the last m are new (gold ring);
   // o.gone {k, m}: the last m crossed out; o.ring k: a dashed ring round 10 items, with an arrow to the next column; o.gave [places]: "1 exchanged"
   // column-add's own: o.noBig: no value on the 10,000s and bigger counters; o.adds {k: m}: the last m in each of these columns are new (gold ring, "m more"); o.boxes: a dashed count box under each column
+  // the columns and the pieces a step can name ("Count the tens"): the motion kit (tk/motion.js) lights them in turn
+  const PV_W = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
+  const pvCol = (k, none) => `data-col="${PV_W[k]}"${none ? ' data-none="1"' : ''}`;
   function pvPic(cnt, o) {
     o = o || {}; const n = cnt.length, blk = !!o.blocks;
-    const cw0 = n >= 5 ? 50 : 38, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
+    const cw0 = n >= 5 ? 50 : 38, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : k === 3 ? { w: 56, h: 56, c: 2 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
     const bw = k => { const l = L(k); return l.c * l.w; }, bh = k => { const l = L(k); return Math.ceil(10 / l.c) * l.h; };
     const ncol = k => Math.max(1, Math.ceil(cnt[k] / 10)), CW = k => Math.max(112, ncol(k) * (bw(k) + 14) + 18);
     const rowsH = k => { const l = L(k), r = Math.min(Math.ceil(Math.min(cnt[k], 10) / l.c), Math.ceil(10 / l.c)); return Math.max(r, 1) * l.h; };
-    const lab = o.add || o.gone || (o.gave && o.gave.length) || o.adds, top = 46, inner = Math.max(...cnt.map((_, k) => rowsH(k))) + 22 + (lab ? 30 : 0), H = top + inner + (o.ring != null ? 40 : 8) + (o.boxes ? 64 : 0);
+    const lab = o.add || o.gone || (o.gave && o.gave.length) || o.adds, top = 46, inner = Math.max(...cnt.map((_, k) => rowsH(k))) + 22 + (lab ? 30 : 0), H = top + inner + (o.ring != null ? 40 : 8) + (o.boxes || o.digs ? 64 : 0);
     const xs = []; let x = 10; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
     let s = defs;
     for (let k = n - 1; k >= 0; k--) {
       const x0 = xs[k], w = CW(k), l = L(k);
-      s += `<rect x="${x0}" y="${top}" width="${w}" height="${inner}" fill="${o.shade === k ? '#FFF3C4' : '#fff'}" stroke="${INK}" stroke-width="2"/>` +
+      s += `<rect ${pvCol(k, !cnt[k])} x="${x0}" y="${top}" width="${w}" height="${inner}" fill="${o.shade === k ? '#FFF3C4' : '#fff'}" stroke="${INK}" stroke-width="2"/>` +
         `<rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
       const nb = ncol(k), gx = x0 + (w - (nb * bw(k) + (nb - 1) * 14)) / 2;
       for (let i = 0; i < cnt[k]; i++) {
         const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (bw(k) + 14) + (j % l.c) * l.w, cy = top + 12 + Math.floor(j / l.c) * l.h;
         const isNew = (o.add && o.add.k === k && i >= cnt[k] - o.add.m) || (o.adds && o.adds[k] && i >= cnt[k] - o.adds[k]), gone = o.gone && o.gone.k === k && i >= cnt[k] - o.gone.m;
-        const fill = gone ? '#fff' : blk ? '#7FB2E5' : PCOL[k], st = gone ? MUTE : isNew ? GOLD : INK, sw = isNew ? (o.sep && blk ? 2.6 : 4) : 1.6, dash = gone ? 'stroke-dasharray="4 3"' : '';
+        const fill = gone ? '#fff' : blk ? '#7FB2E5' : PCOL[k], st = gone ? MUTE : isNew ? GOLD : INK, sw = isNew ? (o.sep && blk ? 2.6 : 4) : 1.6, dash = gone ? 'stroke-dasharray="4 3"' : '', pc = gone ? '' : `data-n="${PV_W[k]}"`;
         if (blk) {
-          if (k === 0) s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
-          else if (k === 1) { const ins = o.sep && isNew ? 4 : 2; s += `<rect x="${cx + ins}" y="${cy + 2}" width="${l.w - 2 * ins}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          if (k === 0) s += `<rect ${pc} x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          else if (k === 1) { const ins = o.sep && isNew ? 4 : 2; s += `<rect ${pc} x="${cx + ins}" y="${cy + 2}" width="${l.w - 2 * ins}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
             for (let c = 1; c < 10; c++) s += `<line x1="${cx + ins}" x2="${cx + l.w - ins}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${gone ? MUTE : '#0D3C78'}" stroke-width="0.8"/>`; }
-          else { s += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          else if (k === 3) { const a = 40, b = 11, x1 = cx + 2, y1 = cy + 2 + b;   // a thousand cube
+            s += `<path d="M${x1} ${y1}l${b} ${-b}h${a}l${-b} ${b}zM${x1 + a} ${y1}l${b} ${-b}v${a}l${-b} ${b}z" fill="${gone ? '#fff' : '#5B95CF'}" stroke="${st}" stroke-width="${sw}" ${dash}/><rect ${pc} x="${x1}" y="${y1}" width="${a}" height="${a}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+            for (let c = 1; c < 10; c++) s += `<path d="M${x1 + c * 4} ${y1}V${y1 + a}M${x1} ${y1 + c * 4}H${x1 + a}" stroke="${gone ? MUTE : '#0D3C78'}" stroke-width="0.6"/>`; }
+          else { s += `<rect ${pc} x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
             for (let c = 1; c < 10; c++) s += `<path d="M${cx + 2 + c * 4} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * 4}H${cx + l.w - 2}" stroke="${gone ? MUTE : '#0D3C78'}" stroke-width="0.6"/>`; }
         } else {
           const r = l.w / 2 - 3, lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : lab.length <= 5 ? (n >= 5 ? 12 : 9) : 10;
-          s += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${r}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (gone || (o.noBig && k >= 4) ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' }));
+          s += `<circle ${pc} cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${r}" fill="${fill}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (gone || (o.noBig && k >= 4) ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' }));
         }
         if (gone) s += `<path d="M${cx + 4} ${cy + 4}L${cx + l.w - 4} ${cy + l.h - 4}M${cx + l.w - 4} ${cy + 4}L${cx + 4} ${cy + l.h - 4}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
       }
       if (o.add && o.add.k === k) s += txt(x0 + w / 2, top + inner - 14, `${o.add.m} more`, { size: 18, fill: '#6E4300' });
       if (o.adds && o.adds[k]) s += txt(x0 + w / 2, top + inner - 14, `${o.adds[k]} more`, { size: 18, fill: '#6E4300' });
-      if (o.boxes) s += `<rect x="${x0 + w / 2 - 30}" y="${top + inner + 10}" width="60" height="46" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      if (o.digs && o.digs[k] != null) s += txt(x0 + w / 2, top + inner + 34, String(o.digs[k]), { size: 42, w: 800, fill: o.now && o.now.includes(k) ? '#6E4300' : INK });
+      else if (o.boxes || o.digs) s += `<rect x="${x0 + w / 2 - 30}" y="${top + inner + 10}" width="60" height="46" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
       if (o.gone && o.gone.k === k) s += txt(x0 + w / 2, top + inner - 14, `take ${o.gone.m}`, { size: 18, fill: '#6E4300' });
       if (o.gave && o.gave.includes(k)) s += txt(x0 + w / 2, top + inner - 14, '1 exchanged', { size: 15, fill: '#6E4300' });
       if (o.ring === k && cnt[k] >= 10) { const bx = gx - 6, by = top + 6, rw = bw(k) + 12, rh = bh(k) + 12;
@@ -4904,7 +4911,7 @@
       if (o.heads && o.heads[k] && o.span && o.span[k]) s += txt(x + CW, Y0 - 22, o.heads[k], { size: 18, w: 600, fill: '#5F6B7A' }) + `<path d="M${x + 12} ${Y0 - 4}V${Y0 - 10}H${x + 2 * CW - 12}V${Y0 - 4}" fill="none" stroke="#5F6B7A" stroke-width="2"/>`;
       else if (o.heads && o.heads[k]) s += txt(x + CW / 2, Y0 - 20, o.heads[k], { size: 18, w: 600, fill: '#5F6B7A' });
       s += `<rect x="${x}" y="${Y0}" width="${CW}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, PV3_FULL[k], { size: 19, fill: PCOL[k] });
-      s += `<rect x="${x}" y="${Y0 + 38}" width="${CW}" height="82" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      s += `<rect ${pvCol(k)} x="${x}" y="${Y0 + 38}" width="${CW}" height="82" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       if (v === '') s += `<rect x="${x + CW / 2 - 28}" y="${Y0 + 55}" width="56" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
       else if (v != null) s += txt(x + CW / 2, Y0 + 80, v, { size: String(v).length > 2 ? 30 : 42, w: 800, fill: o.gold && o.gold[k] ? GOLD : INK }); }
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="116" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
@@ -4931,13 +4938,14 @@
   function pv3Units(n, a, o) {
     o = o || {}; let s = '';
     if (o.group) { const m = o.group, rows = Math.ceil(m / 10), r = 13, g = 30, lab = fmt(10 ** a), fs = lab.length <= 2 ? 13 : lab.length <= 3 ? 11 : 8;   // each counter labeled with its value
-      for (let i = 0; i < m; i++) { const cx = 36 + (i % 10) * g, cy = 32 + Math.floor(i / 10) * (g + 10); s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${PCOL[a]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
-      if (o.ring) for (let rr = 0; rr < Math.floor(m / 10); rr++) s += `<rect x="${16}" y="${14 + rr * (g + 10)}" width="${10 * g + 10}" height="36" rx="16" fill="none" stroke="${GOLD}" stroke-width="3.2"/>`;
+      for (let i = 0; i < m; i++) { const cx = 36 + (i % 10) * g, cy = 32 + Math.floor(i / 10) * (g + 10); s += `<circle ${o.ring && i < Math.floor(m / 10) * 10 ? '' : `data-n="${PV_W[a]}"`} cx="${cx}" cy="${cy}" r="${r}" fill="${PCOL[a]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
+      if (o.ring) for (let rr = 0; rr < Math.floor(m / 10); rr++) s += `<rect data-n="rings" x="${16}" y="${14 + rr * (g + 10)}" width="${10 * g + 10}" height="36" rx="16" fill="none" stroke="${GOLD}" stroke-width="3.2"/>`;
       return svg(10 * g + 52, 30 + rows * (g + 10), s); }
     const per = Math.min(n, 5), bw = 100, bh = 100, gp = 16, rows = Math.ceil(n / per);
     const oy = o.cap ? 30 : 0;   // room over the first square for its strip's label
     for (let i = 0; i < n; i++) { const x = 16 + (i % per) * (bw + gp), y = 16 + oy + Math.floor(i / per) * (bh + gp);
-      s += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${PBG[a]}" stroke="${INK}" stroke-width="2.4"/>`;
+      s += `<rect data-n="${PV_W[a]}" x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${PBG[a]}" stroke="${INK}" stroke-width="2.4"/>`;
+      if (n === 1) for (let j = 0; j < 10; j++) s += `<rect data-strip="1" data-n="${PV_W[a - 1]}" x="${x + j * 10}" y="${y}" width="10" height="${bh}" fill="none"/>`;   // its 10 strips, to count
       for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + bh}" stroke="${PCOL[a - 1]}" stroke-width="1.6"/>`;
       if (o.gold != null && i === o.gold) s += `<rect x="${x}" y="${y}" width="10" height="${bh}" fill="none" stroke="${GOLD}" stroke-width="3"/>`;
       if (o.cap) { const cl = fmt(10 ** a), sl = fmt(10 ** (a - 1)), cw = cl.length * 11 + 14;   // the value of each square, and of one strip on the first
@@ -5267,6 +5275,28 @@
   } });
   // one place only, a whole number of the next place: "10 tens", "30 hundreds"
   function pv3One10(c) { const ks = Object.keys(c).filter(k => c[k]); return ks.length === 1 && c[ks[0]] >= 10 && c[ks[0]] % 10 === 0; }
+  // the pieces before they are put in columns: one row for each kind, in the order given
+  function pvLoose(c, ks, blk) {
+    let y = 10, W = 0, s = '';
+    ks.filter(k => c[k]).forEach(k => { const w = !blk ? 40 : k === 0 ? 30 : k === 1 ? 20 : 46, h = !blk ? 40 : k === 0 ? 30 : k === 1 ? 104 : 46, per = 15, n = c[k];
+      for (let i = 0; i < n; i++) { const x = 12 + (i % per) * (w + 4), y1 = y + Math.floor(i / per) * (h + 4), lab = fmt(10 ** k); W = Math.max(W, x + w);
+        if (!blk) s += `<circle cx="${x + 20}" cy="${y1 + 20}" r="16" fill="${PCOL[k]}" stroke="${INK}" stroke-width="1.6"/>` + txt(x + 20, y1 + 21, lab, { size: lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : 9, fill: '#fff' });
+        else { s += `<rect x="${x + 2}" y="${y1 + 2}" width="${w - 4}" height="${h - 4}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.6"/>`;
+          if (k) for (let j = 1; j < 10; j++) s += `<path d="M${x + 2} ${y1 + 2 + j * (h - 4) / 10}H${x + w - 2}${k > 1 ? `M${x + 2 + j * (w - 4) / 10} ${y1 + 2}V${y1 + h - 2}` : ''}" stroke="#0D3C78" stroke-width="0.7" fill="none"/>`; } }
+      y += Math.ceil(n / per) * (h + 4) + 12; });
+    return svg(Math.max(W + 12, 260), y, s);
+  }
+  // the places in the order the card names them: "3 tens, 8 ones and 4 hundreds"
+  const pvOrder = (t, c) => Object.keys(c).map(Number).filter(k => c[k]).sort((a, b) => { const at = k => { const i = String(t).search(new RegExp(`\\b${PV_W[k].slice(0, -1)}`, 'i')); return i < 0 ? 999 - k : i; }; return at(a) - at(b); });
+  // Write it beside the counters: the digits the steps have named so far ("Hundreds: 3.", "Thousands part: 2, 1, 5."), under their columns
+  const pvSaid = (said, c, hi) => { const got = new Set(), t = String(said).replace(/\u00a0/g, ' ');
+    for (let k = 0; k <= hi; k++) if (new RegExp(`(?:^|[^a-z] ?)(?<!ten |hundred )(?:no )?${PV_W[k]}(?:: (?:\\d|none|write 0)|\\. Write 0)`, 'i').test(t)) got.add(k);
+    [['millions', 6], ['thousands', 3], ['ones', 0]].forEach(([g, k0]) => { if (new RegExp(`\\b${g} (?:part|group)(?:: |(?=\\d))`, 'i').test(t)) [0, 1, 2].forEach(i => got.add(k0 + i)); });
+    if (/\b(?:read|write) the digits\b|\bso (?:the|there|write|\d)/i.test(t)) for (let k = 0; k <= hi; k++) got.add(k);
+    const d = {}; [...got].forEach(k => { if (k <= hi) d[k] = c[k] || 0; }); return d; };
+  const pvNew = (said, now, c, hi) => { const all = pvSaid(said, c, hi), i = said.lastIndexOf(now), old = i > 0 ? pvSaid(said.slice(0, i), c, hi) : {}; return { digs: all, now: Object.keys(all).map(Number).filter(k => old[k] == null && !/^So\b/.test(now)) }; };
+  // a step with no picture of its own keeps the one before it (so its columns can be counted, its digits read)
+  const pvKeep = L => { L.forEach((x, i) => { if (!x.pic && i && L[i - 1].pic && !/\bdo the same\b/i.test(x.text)) x.pic = L[i - 1].pic; }); return L; };
   function pv3Steps(K, o) {
     const { quick } = o, make = [], see = []; let qk = null;
     const blkOK = v => o.tool(v) === 'blocks' && v < 1000;
@@ -5274,24 +5304,24 @@
     const chartOf = (N, extra) => { const cells = {}; for (let k = N.hi; k >= 0; k--) cells[k] = String(N.d[k] || 0); return Object.assign(cells, extra || {}); };
     const zeros = N => { const z = []; for (let k = N.hi - 1; k >= 0; k--) if (!N.d[k]) z.push(k); return z; };
     const partsOf = N => Object.keys(N.d).map(Number).filter(k => N.d[k]).sort((a, b) => b - a).map(k => fmt(N.d[k] * 10 ** k));
-    const out = (extra) => Object.assign({ type: 'place-value-3-4-digit', kind: K.k, make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: o.gn <= 3 }, extra || {});
+    const out = (extra) => Object.assign({ type: 'place-value-3-4-digit', kind: K.k, make: quick ? [] : pvKeep(make), see: quick ? [qk || see[0]] : pvKeep(see), full: o.gn <= 3 }, extra || {});
     if (K.k === 'compose' || K.k === 'fromExp') {
       const it = K.items[0], c = it.c, v = it.v, N = pv3N(String(v)), hiC = Math.max(...Object.keys(c).map(Number)), hi = Math.max(N.hi, hiC), blk = blkOK(v) && hi <= 2;
       const z = []; for (let k = N.hi - 1; k >= 0; k--) if (!c[k] && !(it.big && N.d[k])) z.push(k);
       const raw = pv3Arr(c, hi), big = Object.keys(c).map(Number).filter(k => c[k] > 9).sort((a, b) => a - b);
       const from = K.k === 'fromExp' ? (it.ps.length > 1 ? `${it.ps.map(fmt).join(' + ')}` : '') : '';
       const sayC = !blk && K.k === 'compose' && /counters?/i.test(o.t) ? pv3List(Object.keys(c).map(Number).filter(k => c[k]).sort((a, b) => b - a).map(k => `${c[k]} ${pv3Nm(k, 1)} ${c[k] === 1 ? 'counter' : 'counters'}`)) : pv3Say(c, blk);
-      make.push({ text: `${K.k === 'fromExp' ? `Make each part with ${toolW(blk)}: ` : 'Take '}${sayC}.${it.mixed ? '' : ' Put them on a place value chart.'}`, pic: () => pvPic(raw, { blocks: blk }) });
-      if (it.mixed) make.push({ text: 'Put each one in its own column, biggest on the left.' });
+      make.push({ text: `${K.k === 'fromExp' ? `Make each part with ${toolW(blk)}: ` : 'Take '}${sayC}.${it.mixed ? '' : ' Put them on a place value chart.'}`, pic: () => it.mixed ? pvLoose(c, pvOrder(o.t, c), blk) : pvPic(raw, { blocks: blk }) });
+      if (it.mixed) make.push({ text: 'Put each one in its own column, biggest on the left.', pic: () => pvPic(raw, { blocks: blk }) });
       // exchanges from the smallest column up, with the counts so far (14 ones make 1 more ten: then 22 tens)
       const run = Object.assign({}, c), exs = [];
       for (let k = 0; k <= hi; k++) { const n = run[k] || 0; if (n > 9) { const g = Math.floor(n / 10), arr = pv3Arr(run, Math.max(hi, k + 1)); exs.push({ k, n, g, arr }); run[k] = n - 10 * g; run[k + 1] = (run[k + 1] || 0) + g; } }
       exs.forEach(q => { make.push({ text: `There are ${q.n} ${pv3Nm(q.k, q.n)}. Exchange ${q.g * 10} ${pv3Nm(q.k, 2)} for ${q.g} ${pv3Nm(q.k + 1, q.g)}.`, pic: q.g === 1 && q.arr.every(x => x <= 30) ? () => pvPic(q.arr, { blocks: blk, ring: q.k }) : undefined }); });
       z.forEach(k => make.push({ text: `There are no ${pv3Nm(k, 2)}. The ${pv3Nm(k, 2)} column stays empty.` }));
-      make.push({ text: `Count each column, from the ${pv3Nm(hi, 2)}.` });
+      make.push({ text: `Count each column, from the ${pv3Nm(hi, 2)}.`, pic: exs.length && Object.values(run).every(x => x <= 30) ? () => pvPic(pv3Arr(run, hi), { blocks: blk }) : undefined });
       if (it.big) {
         see.push({ text: `Write the parts: ${from || pv3List(Object.keys(c).map(Number).sort((a, b) => b - a).map(k => fmt(c[k] * 10 ** k)))}.`, pic: () => pv3Sum([].concat(...Object.keys(c).map(Number).sort((a, b) => b - a).map((k, i) => (i ? ['+'] : []).concat(fmt(c[k] * 10 ** k)))).concat(['=', ''])) });
-        exs.forEach(q => { see.push({ text: `${q.n} ${pv3Nm(q.k, 2)} is ${q.g} ${pv3Nm(q.k + 1, q.g)} and ${q.n % 10} ${pv3Nm(q.k, q.n % 10)}. Add ${q.g === 1 ? 'the' : 'those'} ${pv3Nm(q.k + 1, q.g)} to the ${pv3Nm(q.k + 1, 2)} column.` }); });
+        exs.forEach(q => { see.push({ text: `${q.n} ${pv3Nm(q.k, 2)} is ${q.g} ${pv3Nm(q.k + 1, q.g)} and ${q.n % 10} ${pv3Nm(q.k, q.n % 10)}. Add ${q.g === 1 ? 'the' : 'those'} ${pv3Nm(q.k + 1, q.g)} to the ${pv3Nm(q.k + 1, 2)} column.`, pic: q.g === 1 && q.arr.every(x => x <= 30) ? () => pvPic(q.arr, { blocks: blk, ring: q.k }) : undefined }); });
         see.push({ text: 'Add the parts, from the biggest place.' });
         qk = { text: `Exchange ${pv3List(big.map(k => `10 ${pv3Nm(k, 2)} for 1 ${pv3Nm(k + 1, 1)}`))}. Then add the parts.`, pic: see[0].pic };
         return out();
@@ -5311,24 +5341,26 @@
       const { c, hi, r } = K, blk = !!r.blocks, z = []; for (let k = hi - 1; k >= 0; k--) if (!c[k]) z.push(k);
       const nm = blk ? pv3List([3, 2, 1, 0].filter(k => k <= hi).map(k => k === 3 ? 'thousand cubes' : PV3_BLK[k][1])) : 'place value counters';
       const ord = [3, 2, 1, 0].filter(k => k <= hi).map(k => `the ${pv3Nm(k, 2)}`);
-      const flats = blk && hi === 2 && !c[1] && !c[0], dblk = r.digits && blkOK(K.v) && hi <= 2, loose = r.loose && !blk;
+      const flats = blk && hi === 2 && !c[1] && !c[0], dblk = r.digits && blkOK(K.v) && hi <= 2, loose = r.loose && !blk, onMat = true, mix = r.loose && blk && /mixed up/i.test(o.t);
       if (flats) {   // hundred flats only: count in 100s
-        make.push({ text: 'Take hundred flats. Make the same as the card.' });
+        make.push({ text: 'Take hundred flats. Make the same as the card.', pic: () => pvPic(pv3Arr(c, hi), { blocks: true }) });
         make.push({ text: 'Count the flats in 100s.' });
         see.push({ text: 'Draw a place value chart. Count the hundred flats. Write the count in the hundreds box.', pic: () => pv3Chart(hi, { 2: '', 1: '', 0: '' }) });
-        see.push({ text: 'A column with nothing in it gets a 0. The 0 holds the place.' });
-        see.push({ text: 'Read the digits from the left.' });
+        see.push({ text: 'A column with nothing in it gets a 0. The 0 holds the place.', pic: () => pv3Chart(hi, { 2: String(c[2]), 1: '0', 0: '0' }, { gold: { 1: true, 0: true } }) });
+        see.push({ text: 'Read the digits from the left.', pic: () => pv3Chart(hi, { 2: String(c[2]), 1: '0', 0: '0' }) });
         qk = { text: 'Count the flats in 100s. Write 0 for no tens and ones.', pic: see[0].pic };
         return out();
       }
-      make.push({ text: r.digits ? `Read the chart on the card. Make the number with ${toolW(dblk)}: each digit tells how many go in its column.` : `Take ${nm}. Make the same as the card.${r.loose ? (blk ? (/mixed up/i.test(o.t) ? '' : ' Put each kind in its own column.') : ` Put each counter in its column: ${[3, 2, 1, 0].filter(k => k <= hi).map(k => fmt(10 ** k) + 's').join(', ')}.`) : ''}${r.gray ? ' The counters are all gray: the column tells what each one is worth.' : ''}` });
-      if (r.loose && blk && /mixed up/i.test(o.t)) make.push({ text: 'The pieces are mixed up. Put each kind in its own column.' });
+      make.push({ text: r.digits ? `Read the chart on the card. Make the number with ${toolW(dblk)}: each digit tells how many go in its column.` : `Take ${nm}. Make the same as the card.${r.loose ? (blk ? (/mixed up/i.test(o.t) ? '' : ' Put each kind in its own column.') : ` Put each counter in its column: ${[3, 2, 1, 0].filter(k => k <= hi).map(k => fmt(10 ** k) + 's').join(', ')}.`) : ''}${r.gray ? ' The counters are all gray: the column tells what each one is worth.' : ''}`, pic: onMat ? () => mix ? pvLoose(c, [0, 1, 2, 3], blk) : pvPic(pv3Arr(c, hi), { blocks: r.digits ? dblk : blk }) : undefined });
+      if (r.loose && blk && /mixed up/i.test(o.t)) make.push({ text: 'The pieces are mixed up. Put each kind in its own column.', pic: onMat ? () => pvPic(pv3Arr(c, hi), { blocks: blk }) : undefined });
       make.push({ text: `Count each column: ${pv3List(ord)}.` });
       const cells = {}; for (let k = hi; k >= 0; k--) cells[k] = r.digits ? String(c[k] || 0) : '';
       see.push({ text: r.digits ? 'Look at the chart. Each digit sits in its column.' : `Draw a place value chart. Count ${blk ? 'each kind of block' : loose ? 'each kind of counter' : 'the counters in each column'}. Write the count in its box.`, pic: () => pv3Chart(hi, cells) });
-      if (z.length && !r.digits) see.push({ text: 'A column with nothing in it gets a 0. The 0 holds the place.' });
-      see.push({ text: 'Read the digits from the left.' });
-      if (K.exp || K.part) see.push({ text: `Then write the value of each digit: the digit, then a 0 for each place after it.${K.sum ? ' Add the values.' : ''}`, pic: () => pv3Sum([].concat(...[3, 2, 1, 0].filter(k => k <= hi && c[k]).map((k, i) => (i ? ['+'] : []).concat(''))).concat(K.sum ? ['=', ''] : [])) });
+      const matW = r.digits ? undefined : (said, now) => pvPic(pv3Arr(c, hi), Object.assign({ blocks: blk }, pvNew(said, now, c, hi)));
+      const full = () => { const x = {}; for (let k = hi; k >= 0; k--) x[k] = String(c[k] || 0); return x; };
+      if (z.length && !r.digits) see.push({ text: 'A column with nothing in it gets a 0. The 0 holds the place.', pic: () => pv3Chart(hi, full(), { gold: Object.fromEntries(z.map(k => [k, true])) }) });
+      see.push({ text: 'Read the digits from the left.', pic: () => pv3Chart(hi, full()), write: matW, always: !!matW });
+      if (K.exp || K.part) see.push({ text: `Then write the value of each digit: the digit, then a 0 for each place after it.${K.sum ? ' Add the values.' : ''}`, write: matW, always: !!matW, pic: () => pv3Sum([].concat(...[3, 2, 1, 0].filter(k => k <= hi && c[k]).map((k, i) => (i ? ['+'] : []).concat(''))).concat(K.sum ? ['=', ''] : [])) });
       qk = { text: `Count ${blk ? 'each kind of block' : loose ? 'each kind of counter' : 'the counters in each column'}. Write the counts in order, from ${ord[0]}.${z.length ? ' A column with nothing gets a 0.' : ''}`, pic: see[0].pic };
       return out();
     }
@@ -5336,8 +5368,9 @@
       const N = K.N, blk = (K.blk || blkOK(N.v)) && N.hi <= 2, z = zeros(N);
       make.push({ text: `Make ${N.s} with ${toolW(blk)}. Each digit tells how many go in its column.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk }) });
       see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => pv3Chart(N.hi, chartOf(N)) });
-      see.push({ text: blk ? `Draw a square for each hundred, a line for each ten and a dot for each one.` : 'Draw counters in each column: the digit tells how many. Write the value on each counter.' });
-      if (z.length) see.push({ text: `The ${pv3List(z.map(k => pv3Nm(k, 2)))} digit is 0. Draw nothing in that column.` });
+      const drawW = said => /\bdraw\b/i.test(said) ? pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk, digs: pv3Cnt(N.v) }) : pv3Chart(N.hi, chartOf(N));
+      see.push({ text: blk ? `Draw a square for each hundred, a line for each ten and a dot for each one.` : 'Draw counters in each column: the digit tells how many. Write the value on each counter.', write: drawW, always: true });
+      if (z.length) see.push({ text: `The ${pv3List(z.map(k => pv3Nm(k, 2)))} digit is 0. Draw nothing in that column.`, write: drawW, always: true });
       qk = see[0];
       return out();
     }
@@ -5364,12 +5397,12 @@
         return { w, heads, span, parts, teen, empty }; };
       const W0 = wp(items[0]), all = items.map(wp), w = W0.w;
       const cells = {}; for (let k = N.hi; k >= 0; k--) cells[k] = '';
-      make.push({ text: `Say "${w}". Take ${toolW(blk)} for each part: ${pv3List(W0.parts.map(p => `"${p}"`))}.` });
-      make.push({ text: 'Put each part in its column. Count each column.' });
+      make.push({ text: `Say "${w}". Take ${toolW(blk)} for each part: ${pv3List(W0.parts.map(p => `"${p}"`))}.`, pic: () => pvLoose(pv3Cnt(N.v), [3, 2, 1, 0], blk) });
+      make.push({ text: 'Put each part in its column. Count each column.', pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk }) });
       see.push({ text: `Write each part of "${w}" over its column of a place value chart.`, pic: () => pv3Chart(N.hi, cells, { heads: W0.heads, span: W0.span }) });
       if (all.some(x => x.teen)) see.push({ text: 'A word from ten to nineteen goes over the tens and ones together.' });
-      if (all.some(x => x.empty)) see.push({ text: 'A column with no part gets a 0.' });
-      see.push({ text: all.some(x => x.teen) ? 'Write the digits for each part in the boxes. Read the digits from the left.' : 'Write the digit for each part in its box. Read the digits from the left.' });
+      if (all.some(x => x.empty)) see.push({ text: 'A column with no part gets a 0.', pic: W0.empty ? () => pv3Chart(N.hi, Object.assign({}, cells, Object.fromEntries(zeros(N).concat(N.d[0] ? [] : [0]).map(k => [k, '0']))), { heads: W0.heads, span: W0.span, gold: { 0: true, 1: true, 2: true } }) : undefined });
+      see.push({ text: all.some(x => x.teen) ? 'Write the digits for each part in the boxes. Read the digits from the left.' : 'Write the digit for each part in its box. Read the digits from the left.', pic: () => pv3Chart(N.hi, chartOf(N), { heads: W0.heads, span: W0.span }) });
       if (items.length > 1) { make.push({ text: `Do the same for ${pv3List(items.slice(1).map(x => `"${x.w.trim()}"`))}.` }); see.push({ text: `Do the same for ${pv3List(items.slice(1).map(x => `"${x.w.trim()}"`))}.` }); }
       if (K.choices) see.push({ text: 'Which number has these digits in this order? Circle it.' });
       qk = see[0];
@@ -5401,7 +5434,7 @@
       const one1 = (x, cnt) => blk && PV3_BLK[x] ? PV3_BLK[x][cnt === 1 ? 0 : 1] : `${pv3Nm(x, 1)} ${cnt === 1 ? 'counter' : 'counters'}`;
       if (!it.up && n === 1) {   // "1 hundred = tens": the steps never say "10"
         make.push({ text: `Take ${blk ? 'a' : '1'} ${one1(a, 1)}.`, pic: () => pvPic(pv3Arr({ [a]: 1 }, a), { blocks: blk }) });
-        make.push({ text: blk ? `Lay ${one1(b, 2)} on the ${one1(a, 1)} until it is covered.` : `Count up in ${fmt(10 ** b)}s to ${fmt(10 ** a)}. Put down a ${one1(b, 1)} for each count.` });
+        make.push({ text: blk ? `Lay ${one1(b, 2)} on the ${one1(a, 1)} until it is covered.` : `Count up in ${fmt(10 ** b)}s to ${fmt(10 ** a)}. Put down a ${one1(b, 1)} for each count.`, pic: () => blk ? pv3Units(1, a) : pv3Units(0, b, { group: 10 }) });
         make.push({ text: `Count the ${one1(b, 2)}.` });
         see.push({ text: `Draw 1 ${pv3Nm(a, 1)} split into ${small}.`, pic: () => pv3Units(1, a, { cap: a === 3 }) });
         see.push({ text: `Count the ${small} in 1 ${pv3Nm(a, 1)}.` });
@@ -5418,10 +5451,10 @@
         see.push({ text: `Draw 10 ${big}. Count them in ${fmt(10 ** a)}s.`, pic: () => pv3Units(0, a, { group: 10 }) });
         see.push({ text: 'Write the number you reach.' });
       } else {
-        const g = n / 10;
-        if (K.fromPic) { make.push({ text: `Take ${one1(a, 2)}. Make the same as the card. Count them.` }); make.push({ text: 'Make groups of 10.', pic: n <= 40 ? () => pv3Units(0, a, { group: n }) : undefined }); see.push({ text: `Count the ${one1(a, 2)} on the card.` }); }
-        else make.push({ text: `Take ${n} ${one1(a, n)}. Make groups of 10.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n }) : undefined });
-        make.push({ text: `Exchange each group of 10 ${big} for a ${pv3Nm(b, 1)}.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n, ring: true }) : undefined });
+        const g = n / 10, units = ring => n <= 40 ? () => pv3Units(0, a, { group: n, ring }) : undefined;
+        if (K.fromPic) { make.push({ text: `Take ${one1(a, 2)}. Make the same as the card. Count them.`, pic: units() }); make.push({ text: 'Make groups of 10.', pic: units(true) }); see.push({ text: `Count the ${one1(a, 2)} on the card.`, pic: units() }); }
+        else make.push({ text: `Take ${n} ${one1(a, n)}. Make groups of 10.`, pic: units(true) });
+        make.push({ text: `Exchange each group of 10 ${big} for a ${pv3Nm(b, 1)}.`, pic: g <= 30 ? () => pvPic(pv3Arr({ [b]: g }, b), { blocks: blk }) : undefined });
         make.push({ text: `Count the ${pv3Nm(b, 2)}.` });
         see.push({ text: `Ring each group of 10 ${big}.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n, ring: true }) : undefined });
         see.push({ text: `Count the rings. Each ring is a ${pv3Nm(b, 1)}.${it.num || K.num ? ` Then write it as a number.` : ''}` });
@@ -5441,7 +5474,7 @@
       const n = K.n, blk = o.gn <= 3;
       make.push({ text: K.fromPic ? `Take ${blk ? 'ten rods' : 'ten counters'}. Make the same as the card. Count them.` : `Take ${n} ${blk ? 'ten rods' : 'ten counters'}.`, pic: () => pvPic([0, n, 0], { blocks: blk }) });
       make.push({ text: `Make a group of 10 ${blk ? 'ten rods. Exchange it for a hundred flat' : 'tens. Exchange it for a hundred counter'}.`, pic: () => pvPic([0, n, 0], { blocks: blk, ring: 1 }) });
-      make.push({ text: `Count the ${blk ? 'hundred flats' : 'hundreds'}. Then count the ${blk ? 'ten rods' : 'tens'} that are left.` });
+      make.push({ text: `Count the ${blk ? 'hundred flats' : 'hundreds'}. Then count the ${blk ? 'ten rods' : 'tens'} that are left.`, pic: () => pvPic([0, n % 10, Math.floor(n / 10)], { blocks: blk }) });
       see.push({ text: K.fromPic ? 'Draw the tens. Ring a group of 10 tens. The ring is a group of 100.' : `Draw ${n} tens. Ring a group of 10 tens. The ring is a hundred.`, pic: () => pv3Units(0, 1, { group: n, ring: true }) });
       see.push({ text: 'Count the rings. Then count the tens that are not in a ring.' });
       qk = { text: 'Ring a group of 10 tens. Count the rings, then the tens left.', pic: see[0].pic };
@@ -5478,6 +5511,7 @@
       make.push({ text: `Make ${N.s} with ${toolW(blk)}: ${pv3Say(cnt, blk)}.`, pic: () => pvPic(pv3Arr(cnt, N.hi), { blocks: blk }) });
       see.push({ text: `${N.s} = ${ex.map(p => p == null ? '?' : fmt(p)).join(' + ')}. ${ex.filter(p => p == null).length > 1 ? 'Find the missing parts.' : 'Find the missing part.'}`, pic: () => K.pw ? pv3PW(N.s, boxes) : pv3Sum([N.s, '='].concat(...boxes.map((b, i) => (i ? ['+'] : []).concat(b)))) });
       const state = Object.assign({}, cnt);
+      const xPics = [], after = [Object.assign({}, state)], onMat = q => pv3Arr(q, N.hi).every(n => n <= 30);   // the exchanges, and what is on the mat after each
       K.steps.forEach(q => { const { c, x } = q, gp = partAt(c), rp = partAt(c - 1), g1 = pv3Nm(c, 1), w = x === 1 ? `the other ${g1}` : `the other ${x} ${pv3Nm(c, 2)}`;
         const before = Object.assign({}, state); state[c] = (state[c] || 0) - x; state[c - 1] = (state[c - 1] || 0) + 10 * x;
         const arr = pv3Arr(Object.assign({}, state, { [c]: before[c] }), N.hi);
@@ -5485,13 +5519,16 @@
         if (gp != null) { const pc = gp / 10 ** c; mt = `${fmt(gp)} is ${pc} ${pv3Nm(c, pc)}. Keep ${pc}. Exchange ${w} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `${fmt(gp)} uses ${pc} of the ${q.avail} ${pv3Nm(c, 2)}. ${x === 1 ? `1 ${g1} is left. It is 10 ${pv3Nm(c - 1, 2)}.` : `${x} ${pv3Nm(c, 2)} are left. They are ${10 * x} ${pv3Nm(c - 1, 2)}.`}`; }
         else if (rp != null) { const pc = rp / 10 ** (c - 1), have = (before[c - 1] || 0); mt = `${fmt(rp)} is ${pc} ${pv3Nm(c - 1, pc)}. There ${have === 1 ? 'is' : 'are'} only ${have}. Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `${fmt(rp)} needs ${pc} ${pv3Nm(c - 1, pc)}. ${N.s} has ${have}. Take ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} and make it ${10 * x} ${pv3Nm(c - 1, 2)}.`; }
         else { mt = `Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}. ${before[c - 1] ? `Add them to the ${before[c - 1]} ${pv3Nm(c - 1, before[c - 1])}.` : `Put them in the ${pv3Nm(c - 1, 2)} column.`}`; }
-        make.push({ text: mt, pic: arr.every(n => n <= 30) ? () => pvPic(arr, { blocks: blk, gone: { k: c, m: x }, add: { k: c - 1, m: 10 * x }, sep: true }) : undefined });
-        see.push({ text: st }); });
+        const xp = arr.every(n => n <= 30) ? () => pvPic(arr, { blocks: blk, gone: { k: c, m: x }, add: { k: c - 1, m: 10 * x }, sep: true }) : undefined;
+        xPics.push(xp); after.push(Object.assign({}, state)); make.push({ text: mt, pic: xp }); see.push({ text: st, pic: xp }); });
+      // Write it: the mat before the exchange, the exchange when the step makes it, then the mat after it
+      const all = after.every(onMat) && xPics.every(Boolean), last = after[after.length - 1], endPic = onMat(last) ? () => pvPic(pv3Arr(last, N.hi), { blocks: blk }) : undefined;
+      const write = !all ? undefined : (said, now) => { const n = Math.min(xPics.length, (said.match(/\bexchanges? /gi) || []).length); return n && /\bexchanges? /i.test(now) ? xPics[n - 1]() : pvPic(pv3Arr(after[n], N.hi), { blocks: blk }); };
       const bl = cols.filter((c, i) => ex[i] == null);
-      make.push({ text: bl.length > 1 ? `Count the ${pv3List(bl.map(c => pv3Nm(c, 2)))} now. Write their values in the boxes.` : `Count the ${pv3Nm(bl[0], 2)} now. Write their value in the box.` });
-      see.push({ text: bl.length > 1 ? `How many ${pv3List(bl.map(c => pv3Nm(c, 2)))} now? Write the value of each.` : `How many ${pv3Nm(bl[0], 2)} now? Write their value in the box.` });
+      make.push({ text: bl.length > 1 ? `Count the ${pv3List(bl.map(c => pv3Nm(c, 2)))} now. Write their values in the boxes.` : `Count the ${pv3Nm(bl[0], 2)} now. Write their value in the box.`, pic: endPic });
+      see.push({ text: bl.length > 1 ? `How many ${pv3List(bl.map(c => pv3Nm(c, 2)))} now? Write the value of each.` : `How many ${pv3Nm(bl[0], 2)} now? Write their value in the box.`, pic: endPic || see[0].pic, write });
       const q0 = K.steps[0];
-      qk = { text: `Exchange ${q0.x === 1 ? `1 ${pv3Nm(q0.c, 1)}` : `${q0.x} ${pv3Nm(q0.c, 2)}`} for ${10 * q0.x} ${pv3Nm(q0.c - 1, 2)}. Then count the ${pv3Nm(bl[0], 2)}.`, pic: see[0].pic };
+      qk = { text: `Exchange ${q0.x === 1 ? `1 ${pv3Nm(q0.c, 1)}` : `${q0.x} ${pv3Nm(q0.c, 2)}`} for ${10 * q0.x} ${pv3Nm(q0.c - 1, 2)}. Then count the ${pv3Nm(bl[0], 2)}.`, pic: xPics[0] || see[0].pic, write };
       return out();
     }
     return null;
@@ -15577,7 +15614,7 @@
     const grp = o.groups !== false, CW = Math.min(88, Math.floor(600 / cols.length)), X0 = 16, xk = k => X0 + (hi - k) * CW, W = X0 * 2 + cols.length * CW;
     const cr = Math.min(14, Math.floor((CW - 10) / 4) - 1), cg = 2 * cr + 5, mx = o.cnt ? Math.max(1, ...cols.map(k => o.cnt[k] || 0)) : 0;
     const rh = o.cnt ? Math.max(70, 14 + Math.ceil(mx / 2) * cg) : 70, ring = o.ring != null || o.ringR;
-    const yG = (ring ? 12 : 6) + (o.words || o.over ? 40 : 0), yH = yG + (grp ? (ring ? 38 : 30) : 0), yB = yH + 34, H = yB + rh + (o.under ? 76 : ring ? 14 : 8);
+    const yG = (ring ? 12 : 6) + (o.words || o.over ? 40 : 0), yH = yG + (grp ? (ring ? 38 : 30) : 0), yB = yH + 34, H = yB + rh + (o.under || o.digs ? 76 : ring ? 14 : 8);
     const GS = PVL_GR.map(([g, ks]) => [g, ks.filter(k => k <= hi)]).filter(([, ks]) => ks.length);
     let s = '';
     if (grp) GS.forEach(([g, ks]) => { const x = xk(ks[0]), w = ks.length * CW;
@@ -15585,12 +15622,13 @@
       if (o.words && o.words[g]) { const wd = o.words[g], sz = Math.max(11, Math.min(17, Math.floor(w / (wd.length * 0.56)))); s += txt(x + w / 2, yG - 18, wd, { size: sz, fill: SEE }); } });
     cols.forEach(k => { const x = xk(k), v = o.cells ? o.cells[k] : null, g = GS.find(([, ks]) => ks.includes(k))[0], gray = o.gray && o.gray.includes(k);
       s += `<rect x="${x}" y="${yH}" width="${CW}" height="34" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, yH + 18, P10_HD[k], { size: 18, fill: P10_COL[k] });
-      s += `<rect x="${x}" y="${yB}" width="${CW}" height="${rh}" fill="${gray ? '#EEF1F5' : o.shade === g ? '#FFF6D6' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      s += `<rect ${pvCol(k, o.cnt && !o.cnt[k])} x="${x}" y="${yB}" width="${CW}" height="${rh}" fill="${gray ? '#EEF1F5' : o.shade === g ? '#FFF6D6' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
       if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${yB + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
       else if (v != null) s += txt(x + CW / 2, yB + rh / 2 + 2, v, { size: 38, w: 800, fill: gray ? '#5F6B7A' : INK });
-      if (o.cnt) for (let j = 0; j < (o.cnt[k] || 0); j++) s += `<circle cx="${x + CW / 2 + (j % 2 ? 1 : -1) * (cr + 2.5)}" cy="${yB + 8 + cr + Math.floor(j / 2) * cg}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.4"/>`;
+      if (o.cnt) for (let j = 0; j < (o.cnt[k] || 0); j++) s += `<circle data-n="${PV_W[k]}" cx="${x + CW / 2 + (j % 2 ? 1 : -1) * (cr + 2.5)}" cy="${yB + 8 + cr + Math.floor(j / 2) * cg}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.4"/>`;
       if (o.over && o.over[k]) s += txt(x + CW / 2, yG - 18, o.over[k], { size: Math.max(11, Math.min(17, Math.floor((CW - 4) / (String(o.over[k]).length * 0.6)))), w: 700, fill: SEE });
-      if (o.under && o.under.includes(k)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${yB + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
+      if (o.digs && o.digs[k] != null) s += txt(x + CW / 2, yB + rh + 42, String(o.digs[k]), { size: 38, w: 800, fill: o.now && o.now.includes(k) ? '#6E4300' : INK });
+      if ((o.under && o.under.includes(k)) || (o.digs && o.digs[k] == null)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${yB + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
     if (grp) GS.slice(1).forEach(([, ks]) => { const x = xk(ks[0]); s += `<line x1="${x}" x2="${x}" y1="${yG}" y2="${yB + rh}" stroke="${INK}" stroke-width="6"/>`; });   // where a comma goes
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${yH - 8}" width="${CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
     if (o.ringR) s += `<rect x="${xk(o.ringR[0]) + 3}" y="${yH - 8}" width="${(o.ringR[0] - o.ringR[1] + 1) * CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
@@ -15704,10 +15742,12 @@
       qk = { text: `Write each count in its place in a place value chart.${miss.length ? ' ' + noP(miss) : ''} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells }) };
       see = miss.length ? [{ text: 'Write each count in its place in a place value chart.', pic: () => pvlChart(hi, { cells }) },
         { text: `${noP(miss)} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells, gray: miss }) }] : [qk];
+      const v = Object.assign({}, c); for (let k = hi; k >= 0; k--) v[k] = c[k] || 0;
+      const matL = (said, now) => pvlChart(hi, Object.assign({ cnt: v }, pvNew(said, now, v, hi)));
       if (extra) { const GR = grpOf(fmt(Object.keys(c).reduce((v, k) => v + c[k] * Math.pow(10, +k), 0)), hi);
         GR.forEach(([g], i) => see.push({ text: g === 'Ones' ? 'Then read the ones group.' : `Read the ${gl(g)} group. Say it, then say "${g === 'Millions' ? 'million' : 'thousand'}".`, pic: () => pvlChart(hi, { cells, shade: g }) }));
-        see.push({ text: 'So write the number. Then write it in words.' }); }
-      else see.push({ text: 'So read the digits from the left and write the number. Put a comma between the groups.' });
+        see.push({ text: 'So write the number. Then write it in words.', write: matL, always: true }); }
+      else see.push({ text: 'So read the digits from the left and write the number. Put a comma between the groups.', write: matL, always: true });
     } else if (kind === 'words') {
       const hi = hiOf(n), d = dig(n), GR = grpOf(n, hi), nz = Object.keys(d).map(Number).filter(k => d[k]).sort((a, b) => b - a);
       const mk = o => () => pvlChart(hi, Object.assign({ cnt: d }, o));
@@ -15729,7 +15769,7 @@
       const hi = hiOf(n), cells = {}; for (let k = hi; k >= 0; k--) cells[k] = '';
       const GR = grpOf(n, hi), wd = {}; GR.forEach(([g]) => { wd[g] = WD.parts[g] || '(no words)'; });
       make = [{ text: `Take ${mat(hi)}. Each part of the words goes in its own group: ${cmdList(GR.map(([g]) => 'the ' + gl(g)))}.`, pic: () => pvlChart(hi, { cells: {}, words: wd }) },
-        { text: `Make each part with ${tool} in its own group. Each group has hundreds, tens and ones.`, pic: null }];
+        { text: `Make each part with ${tool} in its own group. Each group has hundreds, tens and ones.`, pic: () => pvlChart(hi, { cnt: dig(n), words: wd }) }];
       qk = { text: `Write each part in its group in a place value chart. A group after a comma has 3 digits: write 0 in an empty place.`, pic: () => pvlChart(hi, { cells, words: wd }) };
       see = GR.map(([g, v], i) => { const nw = !WD.parts[g], need = i > 0 && +v < 100;
         return { text: nw ? `The ${gl(g)} part has no words. Write 0 in each place of the ${gl(g)} group.`
@@ -15789,7 +15829,8 @@
         { text: `Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) },
         { text: `So write the missing part${un.length > 1 ? 's' : ''} in the part-whole model.` }];
     }
-    if (quick) return { type: 'place-value-large', kind, make: [], see: [qk || see[0]] };
+    if (quick) { const w = see[see.length - 1] || {}; return { type: 'place-value-large', kind, make: [], see: [Object.assign({}, qk || see[0], w.always ? { write: w.write, always: true } : {})] }; }
+    pvKeep(make); pvKeep(see);
     return { type: 'place-value-large', kind, make, see };
   } });
 

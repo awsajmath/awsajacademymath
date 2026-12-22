@@ -742,9 +742,9 @@
     if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
-      const pw = src.from === 'write' && PVLEAD.test(String((src.steps[0] || {}).text || '')) ? pvWrite(src, P, A) : null; if (pw && pw.none) return { kind: 'words', ans: ansCore(A), html: '' };   // the See it picture stays beside the words; "1 hundred = □ tens": 10 strips, never one ten rod
+      const pw = src.pvType && src.from === 'write' && PVLEAD.test(String((src.steps[0] || {}).text || '')) ? pvWrite(src, P, A) : null; if (pw && pw.none) return { kind: 'words', ans: ansCore(A), html: '' };   // the See it picture stays beside the words; "1 hundred = □ tens": 10 strips, never one ten rod
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
-      if (pw && !src.pic) return pw;
+      if (pw) return pw;   // also in place of the card's own empty boxes or circles: they never filled in, and "351 = 300 + 50 + □" was drawn as 300 + 50 = 350
       const sm = sumOf(src, P, keys); if (sm) return sm;
       const amm = amountModel(src, P, A); if (amm) return amm;
       const spm = splitModel(src, P, A); if (spm) return spm;
@@ -827,7 +827,7 @@
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
     if (/tens|ones|hundreds|thousands|digit|value|partition|write the number|place/.test(allLow)) {
-      if (src.from === 'write') { const w = pvWrite(src, P, A); if (w) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
+      if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
     }
@@ -1669,7 +1669,9 @@
         if (q >= v.shown[j]) return; const o = p.ownP[oi].box, role = roleOf(j, q);
         const col = role === 'now' ? C.now : role === 'res' ? C.res : C.given;
         g += `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
-        if (role !== 'done') g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
+        // the running total under it, only where it is not printed on another piece (the total beside the chart always shows it)
+        const ly = o.y + o.h + pad, lw = fmt(runOf[j][q]).length * U * 1.3, onOther = p.ownP.some((z, zi) => zi !== oi && z.box && z.box.x < o.x + o.w / 2 + lw && z.box.x + z.box.w > o.x + o.w / 2 - lw && z.box.y < ly + U * 5 && z.box.y + z.box.h > ly);
+        if (role !== 'done' && !onOther) g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
       });
       left = `<g class="ps-b10">${g}</g>`; pvb = [x0 - m, y0 - m, W + 2 * m, H0 + 2 * m + U * 5];
     }
@@ -1690,7 +1692,7 @@
     for (const lay of ['side', 'under']) for (let ph = 200; ph <= 2400; ph += 25) {
       const pw = a * ph, W = lay === 'side' ? pw + G + 372 : Math.max(pw, 372 + G + 240), H = lay === 'side' ? Math.max(ph, 340) : ph + G + 162;
       const k = Math.min(R / W, 1 / H), chartW = 372 * k / R;
-      if (chartW < (lay === 'side' ? 0.2 : 0.28)) continue;   // the chart stays readable
+      if (chartW < (lay === 'side' ? 0.3 : 0.4)) continue;   // the chart stays readable
       if (!best || ph * k > best.sc) best = { lay, ph, pw, W, H, sc: ph * k };
     }
     if (!best) best = { lay: 'side', ph: 440, pw: a * 440, W: a * 440 + G + 372, H: 440 };
@@ -2378,7 +2380,7 @@
   // the Write it chart (22 Dec): it holds the number the written steps work on ("Write 408,056 in a place value chart."), never the
   // answer's first number (400,000), and lights the columns, values and commas each step names. {none}: a unit fact ("Split 1
   // hundred into tens") or an exchange has no digits to read, so the See it picture stays beside its words
-  const PVLEAD = /\bplace value chart\b|^Find the \d in \d|^Say \d[\d,]*\. Find the|^(?:Millions|(?:Hundred |Ten )?thousands|Hundreds|Tens): \d|^Split [\d,]+ at the comma|^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b|^Split 1 (?:hundred|thousand)\b|^Ring (?:a|each) group of 10\b|\b(?:write|goes over the hundreds:) \d/i;
+  const PVLEAD = /\bplace value chart\b|^Find the \d in \d|^Say \d[\d,]*\. Find the|^(?:Millions|(?:Hundred |Ten )?thousands|Hundreds|Tens): \d|^Split [\d,]+ at the comma|^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b|^\d[\d,]* is the (?:thousands|hundreds|tens|ones)\b|^Split 1 (?:hundred|thousand)\b|^Ring (?:a|each) group of 10\b|\b(?:write|goes over the hundreds:) \d/i;
   function pvWrite(src, P, A) {
     const tx = src.steps.map(x => String(x.text || '')), N0 = '(\\d{1,3}(?:,\\d{3})+|\\d+)', v = x => +String(x).replace(/,/g, ''); if (!tx.length) return null;
     const all = tx.join(' '), last = tx[tx.length - 1];
@@ -2388,8 +2390,9 @@
     if (!list.length && (m = new RegExp('\\bnum(?:ber|eral)s? (?:is|are) ' + N0 + '(?: and ' + N0 + ')?').exec(last))) list = [m[1], m[2]].filter(Boolean).map(v);
     if (!list.length && /^(?:Millions|(?:Ten |Hundred )?thousands|Hundreds|Tens): \d/i.test(tx[0])) list = nums(A).slice(0, 1);
     if (!list.length && /^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b/i.test(tx[0]) && (m = new RegExp('= ' + N0 + '\\.?$').exec(last)) && !/\+[^=]*$/.test(last)) list = [v(m[1])];
+    if (!list.length && (m = new RegExp('(?:^|[.:] )' + N0 + ' =').exec(P))) list = [v(m[1])];   // "5,830 = 5,000 + 800 + □": the whole number
     list = list.filter(x => Number.isInteger(x) && x >= 10 && x < 1e7); if (!list.length || list.length > 3) return null;
-    const D = String(Math.max(...list)).length, pn = nums(P), hide = !list.every(n => pn.some(x => near(x, n))) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
+    const D = String(Math.max(...list)).length, pn = nums(P), hide = (!list.every(n => pn.some(x => near(x, n))) && !new RegExp('^(?:Write|Say|Partition|Read|Split|Look at) ' + N0 + '\\b').test(tx[0])) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
     const COL = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 };
     let row = 0, groups = 0; const seen = {}, steps = tx.map((t, k) => { const now = new Set(), vals = new Set(), L = t.toLowerCase();
       const wr = /\bwrite ((?:\d, )+\d)/i.exec(t), nm = list.findIndex(n => new RegExp('(^|[^\\d,])' + fmt(n) + '(?![\\d]|,\\d)').test(t)); if (list.length > 1 && k < tx.length - 1) { const q = wr ? list.indexOf(+wr[1].replace(/\D/g, '')) : nm; if (q >= 0) row = q; }
@@ -2419,7 +2422,7 @@
     const PL = PLACE.concat('millions'), on = j => W ? W.now.includes(j) : st.now.includes(j), was = j => W ? W.shown.some(a => a.includes(j)) : st.done.includes(j);
     let s = svgOpen(H, 'ps-pv', 'place value chart');
     for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = on(j), done = was(j);
-      s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
+      s += `<rect data-col="${PL[j]}" x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
       const two = PL[j].split(' '), fz = cw < 125 ? 19 : cw < 150 ? 22 : 26, o = ` text-anchor="middle" font-size="${two[1] ? Math.min(fz, 21) : fz}"` + roleTxt(now ? 'now' : 'done');
       s += two[1] ? T(x + cw / 2, 37, two[0], o) + T(x + cw / 2, 58, two[1], o) : T(x + cw / 2, 50, PL[j], o); }
     // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
@@ -2441,7 +2444,7 @@
       for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = on(j) || was(j) || st.final || (W && !p.hide);
         const col = B10C[2 - j] ? B10C[2 - j][0] : C.given, op = lit ? 1 : 0.35;
         for (let q = 0; q < d; q++) {
-          if (j === 2) s += `<rect class="ps-b10" x="${x + 8 + (q % 3) * 14}" y="${by + Math.floor(q / 3) * 14}" width="${cw * 0.55}" height="${cw * 0.55}" fill="${col}" opacity="${op}" stroke="#222" stroke-width="2"/>`;
+          if (j === 2) s += `<rect class="ps-b10" x="${x + 8 + (q % 3) * (cw - 16) / 3}" y="${by + Math.floor(q / 3) * (cw - 16) / 3}" width="${(cw - 16) / 3 - 5}" height="${(cw - 16) / 3 - 5}" fill="${col}" opacity="${op}" stroke="#222" stroke-width="2"/>`;
           else if (j === 1) s += `<rect class="ps-b10" x="${x + 8 + q * (cw - 16) / 9.5}" y="${by}" width="${Math.max(6, (cw - 16) / 12)}" height="140" fill="${col}" opacity="${op}" stroke="#222" stroke-width="1.5"/>`;
           else if (j === 0) s += `<rect class="ps-b10" x="${x + 10 + (q % 3) * 30}" y="${by + Math.floor(q / 3) * 30}" width="24" height="24" fill="${col}" opacity="${op}" stroke="#222" stroke-width="1.5"/>`;
         } }
@@ -3504,6 +3507,10 @@
     // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
     let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
+    // place value: the chart holds the number the steps work on; an exchange keeps the See it counters (never the card's empty circles)
+    // only on a place value problem (cpa_types.js names its type): a column addition also says "Write 46 over 27" and "Exchange 10 ones"
+    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); } catch (e) { }
+    let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
@@ -3585,7 +3592,7 @@
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
-      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+      if (!window.AWSAJ_NO_PICGUARD && !pvw) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -4022,7 +4029,7 @@
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
     const vis0 = data.model.kind === 'parts' ? (data.model.parts[0] || {}).vis : data.model.vis || data.model.kind, ownPic = !/^(chips|eq|count|groups|b10|pv|column|shift)$/.test(vis0 || '');
-    if (!data.src.example && !ownPic) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+    if (!data.src.example && !ownPic && !(data.model.kind === 'pv' && data.model.steps)) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
       // (quality check, 11 Dec: the grid took the room and the column shrank)
       if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O|^O\s*(Tth|t\s*h(?![a-z]))/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
@@ -4149,7 +4156,7 @@
     if (!st || !st.pop) return;
     let bot = 0, top = 0;
     // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
-    ['#apbar', '#sbar', '#bar', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    ['#apbar', '#sbar', '#bar', '#seqbar', '#lyBot', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
       const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
       if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
       else if (r.top > innerHeight / 2 && r.top < innerHeight) bot = Math.max(bot, innerHeight - r.top); });

@@ -39,6 +39,7 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-multi .ps-part.ps-cur .ps-svg.ps-array{max-height:calc(var(--psf) * 7)}   /* the count-up part (factCheck): big enough to count */
 .ps-multi .ps-part.ps-was .ps-svg{max-height:calc(var(--psf) * 2.8)}
 .ps-svg text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.ps-svg .ps-b10pic text:not(.ps-cnt),.ps-svg text:is([fill="#fff"],[fill="#FFF"],[fill="#ffffff"],[fill="#FFFFFF"],[fill="white"]):not(.ps-cnt){stroke:none}   /* white words on a colored counter: a white outline turned them into blobs */
 .ps-svg rect+text{stroke-width:0}
 .ps-carry{font:700 calc(var(--psf) * .7)/1.1 Lexend,Andika,sans-serif;color:var(--res);border-left:.15em dashed var(--res);margin:-.4em 0 0 50%;padding:0 .4em}
 .ps-check .ps-pt{color:var(--res)}
