@@ -151,7 +151,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -189,7 +189,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 457 + 365 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -227,7 +227,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 476 − 158 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -306,11 +306,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -357,7 +359,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -395,7 +397,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 679 + 248 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -433,7 +435,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 629 − 472 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -512,11 +514,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -620,7 +624,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -658,7 +662,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -699,11 +703,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -742,10 +748,11 @@
        "prompt": "740 people are at a show. 375 are adults. Find how many are children.",
        "form_prompt": "740 people are at a show. 375 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "740 − 375 = 365",
+       "answer": "365",
        "accept": [
+        "365",
         "740 − 375 = 365"
        ],
        "paper_answer": "740 − 375 = 365 children",
@@ -876,11 +883,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -919,10 +928,11 @@
        "prompt": "960 people are at a show. 485 are adults. Find how many are children.",
        "form_prompt": "960 people are at a show. 485 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "960 − 485 = 475",
+       "answer": "475",
        "accept": [
+        "475",
         "960 − 485 = 475"
        ],
        "paper_answer": "960 − 485 = 475 children",
@@ -1027,7 +1037,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1065,7 +1075,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1106,11 +1116,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -1149,10 +1161,11 @@
        "prompt": "740 people are at a show. 375 are adults. Find how many are children.",
        "form_prompt": "740 people are at a show. 375 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "740 − 375 = 365",
+       "answer": "365",
        "accept": [
+        "365",
         "740 − 375 = 365"
        ],
        "paper_answer": "740 − 375 = 365 children",
@@ -1283,11 +1296,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -1326,10 +1341,11 @@
        "prompt": "960 people are at a show. 485 are adults. Find how many are children.",
        "form_prompt": "960 people are at a show. 485 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "960 − 485 = 475",
+       "answer": "475",
        "accept": [
+        "475",
         "960 − 485 = 475"
        ],
        "paper_answer": "960 − 485 = 475 children",
@@ -1456,14 +1472,13 @@
     "review": false,
     "ccss_label": "K.OA.A.4",
     "prompt": "The whole is 10. One part is 2. Find the other part.",
-    "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+    "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
     "form": "rephrased",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "8; 10",
+    "answer": "8",
     "accept": [
-     "8; 10",
-     "8, 10"
+     "8"
     ],
     "paper_answer": "8",
     "answer_full": "8. 2 + 8 = 10",
@@ -1549,10 +1564,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "1; and 2",
+    "answer": "1; 2",
     "accept": [
-     "1; and 2",
-     "1, and 2"
+     "1; 2",
+     "1, 2"
     ],
     "paper_answer": "1 ten and 2 ones",
     "answer_full": "1 ten and 2 ones",
@@ -1591,10 +1606,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "31; 31:",
+    "answer": "31; 31",
     "accept": [
-     "31; 31:",
-     "31, 31:"
+     "31; 31",
+     "31, 31"
     ],
     "paper_answer": "31 and 31: the same number",
     "answer_full": "31 and 31: the same number. 1 ten was exchanged for 10 ones.",
@@ -1603,7 +1618,7 @@
     "read_aloud": "Say: \"What numbers are shown? What do you notice?\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ and ___",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-part1-G1-2.png",
     "source_lesson": {
@@ -1629,7 +1644,7 @@
     "review": false,
     "ccss_label": "2.NBT.B.7",
     "prompt": "Complete the column addition.",
-    "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. 181 + 426 = ___",
     "form": "rephrased",
     "kind": "number",
     "choices": [],
@@ -1674,17 +1689,14 @@
     "review": false,
     "ccss_label": "2.NBT.B.7",
     "prompt": "Circle how many exchanges 421 − 145 needs. Then find the answer.",
-    "form_prompt": "Circle how many exchanges 421 − 145 needs. Then find the answer.",
+    "form_prompt": "How many exchanges does 421 − 145 need: 0, 1 or 2? Then find the answer. Exchanges: (a) ___ 421 − 145 = (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "0",
-     "1",
-     "2"
-    ],
-    "answer": "2 exchanges",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 276",
     "accept": [
-     "2 exchanges"
+     "2; 276",
+     "2, 276"
     ],
     "paper_answer": "2 exchanges",
     "answer_full": "2 exchanges · 276",

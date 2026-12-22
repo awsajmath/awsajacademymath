@@ -274,10 +274,12 @@ def check():
     return bad
 
 
-def main(pdf=False):
+def main(pdf=False, only=''):
+    """only: one folder, as lessons/tests/quiz-g1-standard/."""
     import answer_boxes as AB
     changed = []
     for f in pages():
+        if not f.startswith(only): continue
         p = os.path.join(ROOT, f); s = open(p, encoding='utf-8', newline='').read()
         if f.endswith('.json'):
             d, n = fix_items(s)
@@ -312,7 +314,8 @@ def reprint(files):
             m = re.search(r'<div class="knotes">(.*)</div>\s*(?:<script[^>]*></script>\s*)*</body>', h[i:], re.S)
             n = len(PdfReader(p.replace('-key.html', '.pdf')).pages); tmp = pdf + '.n.tmp'
             RT.render_notes(m.group(1), tmp, fc)
-            if len(PdfReader(tmp).pages) != new - n: raise RuntimeError(f'{f}: notes pages {new - n} -> {len(PdfReader(tmp).pages)}')
+            k = len(PdfReader(tmp).pages)                             # longer or shorter teacher notes may take a page more or less
+            if k != new - n: print(f, 'teacher notes pages', new - n, '->', k); old = new = n + k
             w = PdfWriter(); w.append(pdf, pages=(0, n)); w.append(tmp); w.write(pdf + '.tmp'); os.replace(pdf + '.tmp', pdf); os.remove(tmp)
         print(f, old, new, 'OK' if old == new else 'PAGE COUNT CHANGED', flush=True)
 

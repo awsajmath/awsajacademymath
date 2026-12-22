@@ -617,6 +617,7 @@ def run(R, check_only, fc, report):
                                  lessons=s['step'].get('lessons') or []) for k, s in enumerate(P['skills'], 1)],
                 not_used=P['notes'], dropped=P['dropped'])
     json.dump(data, open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    import fix_test_keys as TK; TK.fix_built(d)     # corrections found when every question was solved fresh (22 Dec)
     return dict(R=R, P=P, test=True, fail=nf, layout_fail=lf)
 
 

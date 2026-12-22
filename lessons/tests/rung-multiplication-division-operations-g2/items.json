@@ -287,10 +287,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 4. 5; 4; 20",
+       "answer": "5; 4; 20",
        "accept": [
-        "5 columns of 4. 5; 4; 20",
-        "5 columns of 4. 5, 4, 20"
+        "5; 4; 20",
+        "4; 5; 20",
+        "5, 4, 20",
+        "4, 5, 20"
        ],
        "paper_answer": "20",
        "answer_full": "5 columns of 4. 5 × 4 = 20",
@@ -332,10 +334,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 rows of 6. 4; 6; 24",
+       "answer": "4; 6; 24",
        "accept": [
-        "4 rows of 6. 4; 6; 24",
-        "4 rows of 6. 4, 6, 24"
+        "4; 6; 24",
+        "6; 4; 24",
+        "4, 6, 24",
+        "6, 4, 24"
        ],
        "paper_answer": "24",
        "answer_full": "4 rows of 6. 4 × 6 = 24",
@@ -453,14 +457,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 15 odd or even? 15 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7; 1; Odd",
+        "7, 1, odd",
+        "7, 1, Odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -494,14 +500,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 7 odd or even? 7 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3; 1; Odd",
+        "3, 1, odd",
+        "3, 1, Odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -633,10 +641,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 columns of 5. 6; 5; 30",
+       "answer": "6; 5; 30",
        "accept": [
-        "6 columns of 5. 6; 5; 30",
-        "6 columns of 5. 6, 5, 30"
+        "6; 5; 30",
+        "5; 6; 30",
+        "6, 5, 30",
+        "5, 6, 30"
        ],
        "paper_answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
@@ -678,10 +688,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 4; 8; and 4; 2; 8",
+       "answer": "2; 4; 8; 4; 2; 8",
        "accept": [
-        "2; 4; 8; and 4; 2; 8",
-        "2, 4, 8, and 4, 2, 8"
+        "2; 4; 8; 4; 2; 8",
+        "4; 2; 8; 2; 4; 8",
+        "2, 4, 8, 4, 2, 8",
+        "4, 2, 8, 2, 4, 8"
        ],
        "paper_answer": "2 × 4 = 8 and 4 × 2 = 8",
        "answer_full": "2 × 4 = 8 and 4 × 2 = 8",
@@ -716,19 +728,16 @@
        "review": false,
        "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
-       "form_prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
+       "form_prompt": "Is 90 a multiple of 5? (a) ___ Type Yes or No. Is 90 a multiple of 10? (b) ___ Type Yes or No. How do you know? The ones digit is (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No",
-        "Yes",
-        "No"
-       ],
-       "answer": "Yes and yes",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes; Yes; 0",
        "accept": [
-        "Yes and yes",
-        "yes and yes"
+        "Yes; Yes; 0",
+        "yes; yes; 0",
+        "Yes, Yes, 0",
+        "yes, yes, 0"
        ],
        "paper_answer": "Yes and yes",
        "answer_full": "Yes and yes. The ones digit is 0.",
@@ -804,14 +813,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Is 8 odd or even? Write the doubles fact.",
-       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is odd even 8 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is (a) ___ 8 = (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4",
+       "answer": "even; 4; 4",
        "accept": [
-        "4; 4",
-        "4, 4"
+        "even; 4; 4",
+        "Even; 4; 4",
+        "even, 4, 4",
+        "Even, 4, 4"
        ],
        "paper_answer": "Even",
        "answer_full": "Even. 8 = 4 + 4",
@@ -820,7 +831,7 @@
        "read_aloud": "Say: \"Is 8 odd or even? Write the doubles fact.\" Point to the picture. Read the answer line: \"8 is odd even 8 = blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "8 is odd even 8 = ___ + ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-7.png",
        "source_lesson": {
@@ -983,10 +994,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 2. 5; 2; 10",
+       "answer": "5; 2; 10",
        "accept": [
-        "5 columns of 2. 5; 2; 10",
-        "5 columns of 2. 5, 2, 10"
+        "5; 2; 10",
+        "2; 5; 10",
+        "5, 2, 10",
+        "2, 5, 10"
        ],
        "paper_answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
@@ -1026,11 +1039,11 @@
        "prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15.",
        "form_prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15. ___ × 3 = 15",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5 rows of 3. 5",
+       "answer": "5",
        "accept": [
-        "5 rows of 3. 5"
+        "5"
        ],
        "paper_answer": "5 rows of 3",
        "answer_full": "5 rows of 3. 5 × 3 = 15",

@@ -380,13 +380,14 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6; 1/6",
        "accept": [
-        "6 equal"
+        "6; 1/6",
+        "6, 1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -428,13 +429,14 @@
        "review": false,
        "ccss_label": "3.NF.A.2",
        "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 equal intervals",
+       "answer": "4; 1/4",
        "accept": [
-        "4 equal intervals"
+        "4; 1/4",
+        "4, 1/4"
        ],
        "paper_answer": "4 equal intervals",
        "answer_full": "4 equal intervals. Each interval is 1/4.",
@@ -587,11 +589,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -635,12 +637,13 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 1/4 = ___/8",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "number",
        "choices": [],
-       "answer": "2/8",
+       "answer": "2",
        "accept": [
+        "2",
         "2/8"
        ],
        "paper_answer": "2/8",
@@ -847,13 +850,14 @@
        "review": false,
        "ccss_label": "3.NF.A.2",
        "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8 equal intervals",
+       "answer": "8; 1/8",
        "accept": [
-        "8 equal intervals"
+        "8; 1/8",
+        "8, 1/8"
        ],
        "paper_answer": "8 equal intervals",
        "answer_full": "8 equal intervals. Each interval is 1/8.",
@@ -1108,14 +1112,15 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Each quarter splits into 2 eighths",
+       "answer": "6",
        "accept": [
-        "Each quarter splits into 2 eighths",
-        "each quarter splits into 2 eighths"
+        "6",
+        "6/8",
+        "4 6/8"
        ],
        "paper_answer": "Each quarter splits into 2 eighths",
        "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",

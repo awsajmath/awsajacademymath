@@ -145,14 +145,15 @@
         "K.OA.A.2"
        ],
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7: “First there were 4",
+       "answer": "7",
        "accept": [
-        "7: “First there were 4",
-        "7: “first there were 4"
+        "7",
+        "seven",
+        "7 in all"
        ],
        "paper_answer": "7: “First there were 4",
        "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
@@ -342,16 +343,18 @@
         "K.OA.A.2"
        ],
        "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 were taken away",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
         "3 were taken away"
        ],
        "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "answer_full": "3 were taken away",
        "points": 1,
        "help": "First 5. Now 2. Circle how many were taken away.",
        "read_aloud": "First 5. Now 2. Circle how many were taken away.",

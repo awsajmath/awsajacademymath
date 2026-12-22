@@ -31,20 +31,20 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
-  "goal": "We find: 15 − 6 = ? Circle 9, 11 or 21.",
+  "goal": "We find: 15 − 6. Then we circle 9, 11 or 21.",
   "steps": [
    "6 is 5 and 1.",
-   "15 − 5 = 10.",
-   "10 − 1 = 9.",
+   "Start at 15. Jump back 5 to 10.",
+   "Then jump back 1 more.",
    "So 15 − 6 = 9. Circle 9."
   ],
-  "why": "We took 5 to get to 10. Then 1 more. Check: 9 + 6 = 15.",
+  "why": "We get to the ten first. Then we take away the rest. Check: 9 + 6 = 15.",
   "say": [
    "6 is 5 and 1.",
-   "15 − 5 = 10.",
-   "10 − 1 = 9."
+   "Jump back 5 to 10.",
+   "15 − 6 = 9."
   ],
-  "answer": "15 − 6 = 9."
+  "answer": "15 − 6 = 9. Circle 9."
  },
  "warm-1": {
   "goal": "We find: the greatest number, 58, 85 or 80.",

@@ -394,12 +394,14 @@
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Ali 11, Noor 18",
+       "kind": "choice",
+       "choices": [
+        "Ali",
+        "Noor"
+       ],
+       "answer": "Noor",
        "accept": [
-        "Ali 11, Noor 18",
-        "ali 11, noor 18"
+        "Noor"
        ],
        "paper_answer": "Ali 11, Noor 18",
        "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
@@ -1275,12 +1277,14 @@
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Ali 11, Noor 18",
+       "kind": "choice",
+       "choices": [
+        "Ali",
+        "Noor"
+       ],
+       "answer": "Noor",
        "accept": [
-        "Ali 11, Noor 18",
-        "ali 11, noor 18"
+        "Noor"
        ],
        "paper_answer": "Ali 11, Noor 18",
        "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
@@ -2072,12 +2076,14 @@
        "prompt": "Who made the greater number? Circle the name.",
        "form_prompt": "Who made the greater number? Circle the name.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Ali 11, Noor 18",
+       "kind": "choice",
+       "choices": [
+        "Ali",
+        "Noor"
+       ],
+       "answer": "Noor",
        "accept": [
-        "Ali 11, Noor 18",
-        "ali 11, noor 18"
+        "Noor"
        ],
        "paper_answer": "Ali 11, Noor 18",
        "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
@@ -2738,18 +2744,17 @@
     "review": false,
     "ccss_label": "K.CC.A.2 · K.CC.B.4",
     "prompt": "Find the missing tower. Say: “___ comes after ___.”",
-    "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+    "form_prompt": "Find the missing tower. Say: “(a) ___ comes after (b) ___.” Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+    "answer": "13; 12",
     "accept": [
-     "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-     "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
-     "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+     "13; 12",
+     "13, 12"
     ],
-    "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-    "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+    "paper_answer": "13: “13 comes after 12.”",
+    "answer_full": "13: “13 comes after 12.”",
     "points": 1,
     "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
     "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -2781,13 +2786,13 @@
     "review": false,
     "ccss_label": "K.CC.B.4",
     "prompt": "Cross out 1 balloon.",
-    "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "left",
+    "answer": "1",
     "accept": [
-     "left"
+     "1"
     ],
     "paper_answer": "1 balloon crossed out; 2 balloons left",
     "answer_full": "1 balloon crossed out; 2 balloons left",

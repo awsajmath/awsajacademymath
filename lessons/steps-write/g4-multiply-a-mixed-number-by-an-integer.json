@@ -748,7 +748,7 @@
   ],
   "answer": "3 × 1 3/8 = 4 1/8. The answer is b).",
   "pic": {
-   "fp": "1ijg0k",
+   "fp": "1975m02",
    "make": [
     [
      "Build 1 3/8 with strips: 1 whole and 3 eighths. Build it 3 times.",
@@ -1070,8 +1070,7 @@
      }
     ]
    ]
-  },
-  "note": "Choice c) 3 9/8 has the same value as b) 4 1/8, but it is not finished: 9/8 is more than 1 whole. The card wants b)."
+  }
  },
  "youdo-5": {
   "goal": "We find: 4 × 1 2/3.",
