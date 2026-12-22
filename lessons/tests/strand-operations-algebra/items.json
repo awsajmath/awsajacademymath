@@ -549,10 +549,10 @@
        "help": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53, −, 18, 35"
        ],
        "paper_answer": "35",
        "read_aloud": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
@@ -756,9 +756,13 @@
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "subtract 4",
        "accept": [
-        "14"
+        "subtract 4",
+        "− 4",
+        "-4",
+        "- 4",
+        "take away 4"
        ],
        "paper_answer": "Subtract 4",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
@@ -1285,10 +1289,10 @@
        "help": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43, −, 18, 25"
        ],
        "paper_answer": "25",
        "read_aloud": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
@@ -1492,9 +1496,13 @@
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "subtract 4",
        "accept": [
-        "24"
+        "subtract 4",
+        "− 4",
+        "-4",
+        "- 4",
+        "take away 4"
        ],
        "paper_answer": "Subtract 4",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",

@@ -374,10 +374,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "False",
+       "answer": "rhombus",
        "accept": [
-        "False",
-        "false"
+        "rhombus"
        ],
        "paper_answer": "False",
        "answer_full": "False. It is a rhombus.",

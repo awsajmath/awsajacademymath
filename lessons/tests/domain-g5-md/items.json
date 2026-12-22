@@ -471,10 +471,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -827,9 +827,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1343,9 +1343,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 × ½ = 2",
+       "answer": "2",
        "accept": [
-        "4 × ½ = 2"
+        "2"
        ],
        "paper_answer": "4 × ½ = 2 kg",
        "answer_full": "4 × ½ = 2 kg",
@@ -1393,9 +1393,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 − 2 = 2",
+       "answer": "2",
        "accept": [
-        "4 − 2 = 2"
+        "2"
        ],
        "paper_answer": "4 − 2 = 2 more",
        "answer_full": "4 − 2 = 2 more",

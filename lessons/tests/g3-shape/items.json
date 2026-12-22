@@ -444,9 +444,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -1048,9 +1048,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -1652,9 +1652,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",

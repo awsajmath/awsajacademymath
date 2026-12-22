@@ -978,9 +978,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "1 1/5",
+        "6/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
