@@ -309,5 +309,37 @@
    "17 − 3 = 14."
   ],
   "answer": "7 − 3 = 4. 17 − 3 = 14."
+ },
+ "youdo-5": {
+  "goal": "We find: 18 − 7 = ?",
+  "steps": [
+   "18 is 1 ten and 8 ones.",
+   "Take 7 from the ones: 8 − 7 = 1.",
+   "The ten stays: 10 and 1.",
+   "So 18 − 7 = 11. Circle b)."
+  ],
+  "why": "We take ones from the ones. The ten does not change.",
+  "say": [
+   "8 − 7 = 1.",
+   "The ten stays.",
+   "18 − 7 = 11."
+  ],
+  "answer": "b) 18 − 7 = 11."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 13 − 3 = 10 true or false?",
+  "steps": [
+   "13 is 1 ten and 3 ones.",
+   "Take 3 from the ones: 3 − 3 = 0.",
+   "The ten stays: 10.",
+   "So 13 − 3 = 10. Circle True."
+  ],
+  "why": "All the ones go away. Only the ten is left.",
+  "say": [
+   "3 − 3 = 0.",
+   "The ten stays.",
+   "13 − 3 = 10. True."
+  ],
+  "answer": "True. 13 − 3 = 10."
  }
 }

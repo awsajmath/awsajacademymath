@@ -412,5 +412,37 @@
    "4 × 3 = 12."
   ],
   "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3."
+ },
+ "youdo-5": {
+  "goal": "We find: how many ice creams we can make.",
+  "steps": [
+   "Each cone can have 6 flavors.",
+   "There are 3 cones: 3 equal groups of 6.",
+   "Multiply: 3 × 6 = 18.",
+   "So we can make 18 ice creams."
+  ],
+  "why": "6 + 6 + 6 = 18.",
+  "say": [
+   "3 groups of 6.",
+   "3 × 6 = 18.",
+   "18 ice creams."
+  ],
+  "answer": "3 × 6 = 18. We can make 18 ice creams."
+ },
+ "youdo-7": {
+  "goal": "We decide: are the 2 combinations the same?",
+  "steps": [
+   "First: the filling is cheese and the bread is white.",
+   "Second: the bread is white and the filling is cheese.",
+   "The filling and the bread match. Only the order changes.",
+   "So circle same."
+  ],
+  "why": "A new order does not make a new combination.",
+  "say": [
+   "Same filling. Same bread.",
+   "Only the order changes.",
+   "It is the same combination."
+  ],
+  "answer": "They are the same combination."
  }
 }

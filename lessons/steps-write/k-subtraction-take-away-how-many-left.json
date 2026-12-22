@@ -309,5 +309,19 @@
   ],
   "answer": "4 are left.",
   "note": "The number of counters is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the take away sign.",
+  "steps": [
+   "+ means add.",
+   "= means the same as.",
+   "− means take away.",
+   "So circle −."
+  ],
+  "why": "The − sign tells us to take some away.",
+  "say": [
+   "− is take away."
+  ],
+  "answer": "The take away sign is −."
  }
 }

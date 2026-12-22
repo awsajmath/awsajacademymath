@@ -349,5 +349,19 @@
   ],
   "answer": "760 − 385 = 375 children.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: 600 − 250 = ?",
+  "steps": [
+   "250 is 200 and 50.",
+   "600 − 200 = 400.",
+   "So 400 − 50 = 350. 250 less than 600 is 350."
+  ],
+  "why": "350 + 250 = 600.",
+  "say": [
+   "600 − 200 = 400.",
+   "400 − 50 = 350."
+  ],
+  "answer": "250 less than 600 is 350."
  }
 }

@@ -212,5 +212,37 @@
    "40 − 6 = 34."
   ],
   "answer": "40 − 6 = 34. Circle 34."
+ },
+ "exit-1": {
+  "goal": "We find: 46 − 9 = ?",
+  "steps": [
+   "9 is 6 and 3.",
+   "46 − 6 = 40.",
+   "40 − 3 = 37.",
+   "So 46 − 9 = 37. Circle your method and say why."
+  ],
+  "why": "We go back to 40 first, then take the rest.",
+  "say": [
+   "46 − 6 = 40.",
+   "40 − 3 = 37.",
+   "46 − 9 = 37."
+  ],
+  "answer": "46 − 9 = 37. You can use base 10 or a number line."
+ },
+ "youdo-0": {
+  "goal": "We find: 22 − 2 = ? and 22 − 7 = ?",
+  "steps": [
+   "22 − 2 = 20.",
+   "7 is 2 and 5.",
+   "20 − 5 = 15.",
+   "So 22 − 2 = 20 and 22 − 7 = 15."
+  ],
+  "why": "We go back to 20 first, then take the rest.",
+  "say": [
+   "22 − 2 = 20.",
+   "20 − 5 = 15.",
+   "22 − 7 = 15."
+  ],
+  "answer": "22 − 2 = 20 and 22 − 7 = 15."
  }
 }

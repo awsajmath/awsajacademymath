@@ -72,5 +72,21 @@
    "A has the greater capacity."
   ],
   "answer": "A has the greater capacity."
+ },
+ "youdo-7": {
+  "goal": "We find: how many cups fill the bucket?",
+  "steps": [
+   "1 jug is 5 cups.",
+   "The bucket is 3 jugs.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "So 15 cups fill the bucket."
+  ],
+  "why": "3 groups of 5 is 15.",
+  "say": [
+   "1 jug is 5 cups.",
+   "5, 10, 15.",
+   "15 cups fill the bucket."
+  ],
+  "answer": "15 cups fill the bucket."
  }
 }

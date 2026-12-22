@@ -197,5 +197,51 @@
    "Ali has 30 riyals."
   ],
   "answer": "Ali has 30 riyals."
+ },
+ "pre-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the key that gives whole circles for 40, 25 and 50.",
+  "steps": [
+   "Key of 2: 24, 26. It misses 25.",
+   "Key of 10: 20, 30. It misses 25.",
+   "Key of 5: 8 circles make 40, 5 make 25, 10 make 50.",
+   "So circle the key of 5."
+  ],
+  "why": "40, 25 and 50 are all in the 5s count.",
+  "say": [
+   "Count in 5s.",
+   "It lands on 25, 40, 50.",
+   "Circle the key of 5."
+  ],
+  "answer": "The key of 5 gives whole circles for every row."
  }
 }

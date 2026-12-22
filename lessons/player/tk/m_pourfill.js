@@ -293,6 +293,6 @@
     coach: [HELPBTN],
     parse, ansOf,
   };
-  TK.define(def);
+  TK.define(def); if (window.AwsajTask) window.AwsajTask.hook(def);   // the set-up's own task (tk/scale.js)
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { pourfill: ['🥛 Fill with cups', c => TK.open('pourfill', c)] });
 })();

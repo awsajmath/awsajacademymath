@@ -320,5 +320,20 @@
    "180 cm are left."
   ],
   "answer": "180 cm are left."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
  }
 }

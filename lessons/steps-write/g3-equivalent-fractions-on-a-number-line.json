@@ -287,5 +287,20 @@
    "Count on 1 fourth each jump."
   ],
   "answer": "1 1/4 and 1 3/4"
+ },
+ "pre-1": {
+  "goal": "We find: what equivalent means.",
+  "steps": [
+   "1/2 and 2/4 look different.",
+   "The bars are the same length.",
+   "So equivalent means the same value."
+  ],
+  "why": "Equivalent things can look different and have the same value.",
+  "say": [
+   "They look different.",
+   "They are the same length.",
+   "Equivalent means same value."
+  ],
+  "answer": "Equivalent means the same value."
  }
 }

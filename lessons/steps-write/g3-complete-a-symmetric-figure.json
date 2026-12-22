@@ -304,5 +304,52 @@
   ],
   "answer": "The mirror image below the line: 5 more squares.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 25 minutes after 3:40.",
+  "steps": [
+   "Start at 3:40.",
+   "Count on 20 minutes to 4:00.",
+   "5 minutes are left. Count on 5 more.",
+   "So 25 minutes after 3:40 is 4:05."
+  ],
+  "why": "25 is 20 and 5. First go to the new hour.",
+  "say": [
+   "20 minutes to 4:00.",
+   "5 more minutes.",
+   "Now it is 4:05."
+  ],
+  "answer": "25 minutes after 3:40 is 4:05."
+ },
+ "pre-2": {
+  "goal": "We find: the name of a shape with 4 equal sides and 4 right angles.",
+  "steps": [
+   "A shape with 4 sides and 4 right angles is a rectangle.",
+   "When its 4 sides are all equal, it has a special name.",
+   "So the shape is a square."
+  ],
+  "why": "A square has 4 equal sides and 4 right angles.",
+  "say": [
+   "4 equal sides.",
+   "4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The shape is a square."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Ali right about the reflection?",
+  "steps": [
+   "The vertex is 2 squares from the mirror line.",
+   "A reflection is the same distance from the line, on the other side.",
+   "The reflection is 2 squares from the line, not 4.",
+   "So circle False. The reflection is 2 squares from the line."
+  ],
+  "why": "Fold on the line: the vertex and its reflection meet.",
+  "say": [
+   "Same distance, other side.",
+   "2 squares and 2 squares.",
+   "Ali is not right."
+  ],
+  "answer": "False. The reflection is 2 squares from the line."
  }
 }

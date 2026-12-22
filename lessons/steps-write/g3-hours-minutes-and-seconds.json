@@ -367,5 +367,19 @@
    "456 + 275 = 731."
   ],
   "answer": "456 + 275 = 731."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 60 = ?",
+  "steps": [
+   "60 is 6 tens.",
+   "6 × 6 = 36. That is 36 tens.",
+   "So 6 × 60 = 360."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "6 groups of 60.",
+   "6 × 60 = 360."
+  ],
+  "answer": "6 × 60 = 360."
  }
 }

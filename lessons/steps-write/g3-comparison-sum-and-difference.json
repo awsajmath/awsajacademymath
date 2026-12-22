@@ -306,5 +306,36 @@
   ],
   "answer": "13 − 8 = 5 more votes.",
   "note": "The scale on the card goes up in 4s; the guide says 2s."
+ },
+ "pre-0": {
+  "goal": "We find: how many more 9 is than 4.",
+  "steps": [
+   "How many more is the difference: 9 − 4.",
+   "Count on from 4 to 9: 5, 6, 7, 8, 9.",
+   "That is 5 counts.",
+   "So 9 is 5 more than 4."
+  ],
+  "why": "4 + 5 = 9.",
+  "say": [
+   "Compare 9 and 4.",
+   "9 − 4 = 5.",
+   "9 is 5 more than 4."
+  ],
+  "answer": "9 is 5 more than 4."
+ },
+ "warm-1": {
+  "goal": "We find: 18:00 as a p.m. time.",
+  "steps": [
+   "18:00 is after 12 noon: p.m.",
+   "Subtract 12 hours: 18 − 12 = 6.",
+   "So 18:00 is 6:00 p.m."
+  ],
+  "why": "6 hours after noon is 6:00 p.m.",
+  "say": [
+   "18 is after noon.",
+   "18 − 12 = 6.",
+   "18:00 is 6:00 p.m."
+  ],
+  "answer": "18:00 is 6:00 p.m."
  }
 }

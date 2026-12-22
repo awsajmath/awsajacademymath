@@ -246,5 +246,101 @@
    "94 − 37 = 57."
   ],
   "answer": "94 − 37 = 57."
+ },
+ "warm-3": {
+  "goal": "We find: 74 − 10 = ?",
+  "steps": [
+   "Take away the tens: 7 − 1 = 6 tens.",
+   "The ones stay the same: 4.",
+   "So 74 − 10 = 64."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "74 − 10 = 64."
+  ],
+  "answer": "74 − 10 = 64."
+ },
+ "exit-1": {
+  "goal": "We find: Joud’s mistake and 65 − 29.",
+  "steps": [
+   "5 ones are not enough to take away 9.",
+   "Exchange 1 ten: 5 tens and 15 ones.",
+   "Ones: 15 − 9 = 6.",
+   "Tens: 5 − 2 = 3.",
+   "So 65 − 29 = 36. Joud did 9 − 5, not 15 − 9."
+  ],
+  "why": "We take 9 away, so we need more ones first.",
+  "say": [
+   "Not enough ones: exchange.",
+   "15 − 9 = 6.",
+   "65 − 29 = 36."
+  ],
+  "answer": "Joud did 9 − 5. We must exchange first. 65 − 29 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 13 − 3 = ?",
+  "steps": [
+   "13 is 10 and 3.",
+   "Take away the 3 ones.",
+   "So 13 − 3 = 10."
+  ],
+  "why": "Take the 3 ones and the full ten stays.",
+  "say": [
+   "13 is 10 and 3.",
+   "13 − 3 = 10."
+  ],
+  "answer": "13 − 3 = 10."
+ },
+ "wedo-0": {
+  "goal": "We decide: do we need an exchange?",
+  "steps": [
+   "56 − 32: 6 ones take away 2 ones. There are enough.",
+   "56 − 38: 6 ones take away 8 ones. Not enough.",
+   "Not enough ones means we exchange 1 ten.",
+   "So 56 − 32 is No and 56 − 38 is Yes."
+  ],
+  "why": "Only the ones decide if we exchange.",
+  "say": [
+   "Look at the ones.",
+   "6 take away 2: enough.",
+   "6 take away 8: exchange."
+  ],
+  "answer": "56 − 32: No. 56 − 38: Yes."
+ },
+ "youdo-5": {
+  "goal": "We find: how many altogether, and how many more Mo has.",
+  "steps": [
+   "Altogether: 30 + 10 = 40 and 3 + 9 = 12.",
+   "40 + 12 = 52.",
+   "How many more: 33 − 19. Exchange: 13 − 9 = 4 ones.",
+   "2 tens − 1 ten = 1 ten.",
+   "So there are 52 altogether, and Mo has 14 more."
+  ],
+  "why": "Altogether joins the parts. More is the gap.",
+  "say": [
+   "33 + 19 = 52.",
+   "33 − 19 = 14.",
+   "Mo has 14 more."
+  ],
+  "answer": "There are 52 bricks altogether. Mo has 14 more."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 more facts with 74, 28 and 46.",
+  "steps": [
+   "The whole is 74. The parts are 28 and 46.",
+   "Put the parts together: 28 + 46 = 74.",
+   "Start with the other part: 46 + 28 = 74.",
+   "Take away the other part: 74 − 46 = 28.",
+   "So the facts are 28 + 46 = 74, 46 + 28 = 74, 74 − 46 = 28."
+  ],
+  "why": "All the facts use the same whole and parts.",
+  "say": [
+   "28 + 46 = 74.",
+   "46 + 28 = 74.",
+   "74 − 46 = 28."
+  ],
+  "answer": "28 + 46 = 74, 46 + 28 = 74 and 74 − 46 = 28."
  }
 }

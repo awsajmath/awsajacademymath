@@ -208,5 +208,50 @@
   ],
   "answer": "The pencil is 6 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 56.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "5 tens and 1 more is 6 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 56 is 66."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 56 + 10.",
+   "10 more than 56 is 66."
+  ],
+  "answer": "10 more than 56 is 66."
+ },
+ "warm-3": {
+  "goal": "We find: 63 + 29 = ?",
+  "steps": [
+   "Add the tens: 60 + 20 = 80.",
+   "Add the ones: 3 + 9 = 12.",
+   "Put them together: 80 + 12 = 92.",
+   "So 63 + 29 = 92."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "63 + 29 = 92."
+  ],
+  "answer": "63 + 29 = 92."
+ },
+ "pre-2": {
+  "goal": "We find: how many 4s are in the list.",
+  "steps": [
+   "Point to each number: 4, 6, 4, 5, 4.",
+   "Count only the 4s: 1, 2, 3.",
+   "So there are 3 fours."
+  ],
+  "why": "6 and 5 are not 4, and the other 3 numbers are.",
+  "say": [
+   "Touch each number.",
+   "Count only the 4s.",
+   "There are 3."
+  ],
+  "answer": "There are 3 fours."
  }
 }

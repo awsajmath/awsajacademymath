@@ -136,5 +136,163 @@
    "72 − 31 = 41."
   ],
   "answer": "72 − 31 = 41."
+ },
+ "ido-2": {
+  "goal": "We find: is 1 month the same as 4 weeks?",
+  "steps": [
+   "1 week has 7 days. 4 × 7 = 28.",
+   "4 weeks = 28 days.",
+   "March has 31 days.",
+   "31 is 3 more than 28.",
+   "So 4 weeks = 28 days, March has 31 days, and the answer is No."
+  ],
+  "why": "March is 3 days longer than 4 weeks.",
+  "say": [
+   "4 weeks is 28 days.",
+   "March has 31 days.",
+   "They are not the same."
+  ],
+  "answer": "No. 4 weeks is 28 days, but March has 31 days."
+ },
+ "pre-0": {
+  "goal": "We find: which day comes after Monday?",
+  "steps": [
+   "Say the days: Sunday, Monday, Tuesday.",
+   "After means the next day.",
+   "So Tuesday comes after Monday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Tuesday comes after Monday."
+  ],
+  "answer": "Tuesday comes after Monday."
+ },
+ "pre-1": {
+  "goal": "We find: which month comes before January?",
+  "steps": [
+   "January is the first month of a new year.",
+   "The month before it is the last month of the old year.",
+   "The year ends: October, November, December.",
+   "So December comes before January."
+  ],
+  "why": "The year ends with December. Then January starts a new year.",
+  "say": [
+   "October, November, December, January.",
+   "December comes before January."
+  ],
+  "answer": "December comes before January."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 weeks ? 14 days",
+  "steps": [
+   "1 week has 7 days.",
+   "2 weeks: 2 × 7 = 14 days.",
+   "14 days and 14 days are the same.",
+   "So 2 weeks = 14 days."
+  ],
+  "why": "2 weeks is 7 + 7 days, and that is 14 days.",
+  "say": [
+   "1 week is 7 days.",
+   "2 weeks is 14 days.",
+   "They are equal."
+  ],
+  "answer": "2 weeks = 14 days."
+ },
+ "wedo-3": {
+  "goal": "We find: does a leap year have 366 days?",
+  "steps": [
+   "A normal year has 365 days.",
+   "A leap year has 1 more day, February 29.",
+   "365 + 1 = 366.",
+   "So it is True. A leap year has 366 days."
+  ],
+  "why": "The extra day is February 29.",
+  "say": [
+   "A year has 365 days.",
+   "A leap year has 1 more.",
+   "365 + 1 = 366."
+  ],
+  "answer": "True. A leap year has 366 days."
+ },
+ "youdo-1": {
+  "goal": "We find: which month comes after June?",
+  "steps": [
+   "Say the months: April, May, June, July.",
+   "After June means the next month.",
+   "So July comes after June."
+  ],
+  "why": "The months always come in the same order.",
+  "say": [
+   "April, May, June, July.",
+   "July comes after June."
+  ],
+  "answer": "The month after June is July."
+ },
+ "youdo-3": {
+  "goal": "We find: which months have 30 days?",
+  "steps": [
+   "April has 30 days.",
+   "May has 31 days.",
+   "June has 30 days.",
+   "July has 31 days.",
+   "So we circle April and June."
+  ],
+  "why": "April and June stop at 30. May and July stop at 31.",
+  "say": [
+   "April has 30 days.",
+   "June has 30 days.",
+   "May and July have 31."
+  ],
+  "answer": "April and June have 30 days."
+ },
+ "youdo-5": {
+  "goal": "We find: how many days are in February in a leap year?",
+  "steps": [
+   "February has 28 days in a normal year.",
+   "A leap year has 1 more day.",
+   "28 + 1 = 29.",
+   "So February has 29 days in a leap year. Circle b."
+  ],
+  "why": "The extra day in a leap year is February 29.",
+  "say": [
+   "February has 28 days.",
+   "A leap year has 1 more.",
+   "28 + 1 = 29."
+  ],
+  "answer": "b) February has 29 days in a leap year."
+ },
+ "youdo-6": {
+  "goal": "We find: 5 weeks = ? days. Is it more or less than 30 days?",
+  "steps": [
+   "1 week has 7 days.",
+   "5 weeks: 5 × 7 = 35 days.",
+   "35 is 5 more than 30.",
+   "So 5 weeks = 35 days. It is more than 30 days."
+  ],
+  "why": "5 groups of 7 make 35, and 35 is more than 30.",
+  "say": [
+   "5 weeks is 5 × 7.",
+   "5 × 7 = 35.",
+   "35 is more than 30."
+  ],
+  "answer": "5 weeks is 35 days. It is more than 30 days."
+ },
+ "youdo-7": {
+  "goal": "We find: why is Nasser wrong?",
+  "steps": [
+   "1 week has 7 days. 4 × 7 = 28.",
+   "4 weeks = 28 days.",
+   "January has 31 days.",
+   "31 is 3 more than 28.",
+   "So 4 weeks = 28 days and January has 31 days. Nasser is wrong."
+  ],
+  "why": "January is 3 days longer than 4 weeks.",
+  "say": [
+   "4 weeks is 28 days.",
+   "January has 31 days.",
+   "January is longer than 4 weeks."
+  ],
+  "answer": "4 weeks is 28 days, but January has 31 days."
  }
 }

@@ -307,5 +307,20 @@
    "Girls total: 16 − 7 = 9."
   ],
   "answer": "Cats, Girls: 9 − 4 = 5. Dogs, Boys: 7 − 4 = 3. Girls total: 16 − 7 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 65 − 30 = ?",
+  "steps": [
+   "Take away the tens: 6 − 3 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 65 − 30 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "65 − 30 = 35."
+  ],
+  "answer": "65 − 30 = 35."
  }
 }

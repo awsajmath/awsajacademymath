@@ -158,5 +158,116 @@
    "The temperature is 60 °C."
   ],
   "answer": "60 °C"
+ },
+ "exit-1": {
+  "goal": "We find: the temperature after 17 °C gets 3 °C colder.",
+  "steps": [
+   "Colder means the number goes down.",
+   "Start at 17. Count back 3: 16, 15, 14.",
+   "So 17 − 3 = 14. It is 14 °C."
+  ],
+  "why": "Down the thermometer is colder.",
+  "say": [
+   "Colder goes down.",
+   "17 − 3 = 14.",
+   "It is 14 °C."
+  ],
+  "answer": "The new temperature is 14 °C."
+ },
+ "wedo-3": {
+  "goal": "We find: the temperature after 12 °C gets 5 °C warmer.",
+  "steps": [
+   "Warmer means the number goes up.",
+   "Start at 12. Count on 5: 13, 14, 15, 16, 17.",
+   "So 12 + 5 = 17. It is 17 °C."
+  ],
+  "why": "Up the thermometer is warmer.",
+  "say": [
+   "Warmer goes up.",
+   "12 + 5 = 17.",
+   "It is 17 °C."
+  ],
+  "answer": "The new temperature is 17 °C."
+ },
+ "youdo-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Each mark is 1 °C.",
+   "The red goes past 5.",
+   "Count on 4 marks from 5: 6, 7, 8, 9.",
+   "So it is 9 °C."
+  ],
+  "why": "The red ends 4 marks past 5.",
+  "say": [
+   "Each mark is 1.",
+   "5, 6, 7, 8, 9.",
+   "It is 9 °C."
+  ],
+  "answer": "It is 9 °C."
+ },
+ "youdo-1": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Each mark is 10 °C.",
+   "Count in 10s to the end of the red: 10, 20, 30, 40.",
+   "So it is 40 °C."
+  ],
+  "why": "The red ends at the 40 mark.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "It is 40 °C."
+  ],
+  "answer": "It is 40 °C."
+ },
+ "youdo-3": {
+  "goal": "We find: how much 1 mark is, and the temperature.",
+  "steps": [
+   "There are 5 spaces from 0 to 10.",
+   "2 + 2 + 2 + 2 + 2 = 10. 1 mark is 2 °C.",
+   "The red goes 3 marks past 10.",
+   "Count on in 2s from 10: 12, 14, 16.",
+   "So 1 mark = 2, and it is 16 °C."
+  ],
+  "why": "5 jumps of 2 make 10.",
+  "say": [
+   "1 mark is 2.",
+   "10, 12, 14, 16.",
+   "It is 16 °C."
+  ],
+  "answer": "1 mark is 2. It is 16 °C."
+ },
+ "youdo-5": {
+  "goal": "We find: the coldest temperature.",
+  "steps": [
+   "The coldest is the smallest number.",
+   "25 has 2 tens. 31 has 3 tens. 9 has no tens.",
+   "9 is the smallest.",
+   "So circle b) 9 °C."
+  ],
+  "why": "Colder is lower on the thermometer.",
+  "say": [
+   "Colder is a smaller number.",
+   "9 is the smallest.",
+   "9 °C is the coldest."
+  ],
+  "answer": "b) 9 °C is the coldest."
+ },
+ "youdo-6": {
+  "goal": "We find: how much warmer Doha is than London.",
+  "steps": [
+   "Doha is 32 °C. London is 14 °C.",
+   "From 14 to 20 is 6.",
+   "From 20 to 32 is 12.",
+   "6 + 12 = 18.",
+   "So Doha is 18 °C warmer."
+  ],
+  "why": "The gap from 14 to 32 is 18.",
+  "say": [
+   "14 to 20 is 6.",
+   "20 to 32 is 12.",
+   "32 − 14 = 18."
+  ],
+  "answer": "Doha is 18 °C warmer than London."
  }
 }

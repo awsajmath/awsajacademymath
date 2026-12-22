@@ -274,5 +274,21 @@
    "The banana costs 30 riyals."
   ],
   "answer": "28 + 43 = 41 + 30. The banana costs 30 riyals."
+ },
+ "pre-2": {
+  "goal": "We decide: is 10 + 6 equal to 12 + 4?",
+  "steps": [
+   "10 + 6 = 16.",
+   "12 + 4 = 16.",
+   "16 is the same as 16.",
+   "So circle Yes."
+  ],
+  "why": "Both sides make 16.",
+  "say": [
+   "10 + 6 = 16.",
+   "12 + 4 = 16.",
+   "Both are the same."
+  ],
+  "answer": "Yes. 10 + 6 and 12 + 4 are both 16."
  }
 }

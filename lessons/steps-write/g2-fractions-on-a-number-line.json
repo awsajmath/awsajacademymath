@@ -203,5 +203,35 @@
   ],
   "answer": "1/2 over each interval",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 64 + 29 = ?",
+  "steps": [
+   "Add the tens: 60 + 20 = 80.",
+   "Add the ones: 4 + 9 = 13.",
+   "Put them together: 80 + 13 = 93.",
+   "So 64 + 29 = 93."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "64 + 29 = 93."
+  ],
+  "answer": "64 + 29 = 93."
+ },
+ "youdo-3": {
+  "goal": "We find: how many lines make 6 equal parts.",
+  "steps": [
+   "0 and 1 are the ends. They are not inside.",
+   "Each part ends at a line, but the last part ends at 1.",
+   "The lines inside are 1 fewer than the parts.",
+   "So 6 − 1 = 5: circle 5 lines."
+  ],
+  "why": "The last part needs no new line. It ends at 1.",
+  "say": [
+   "Lines inside: 1 fewer than parts.",
+   "6 parts, 5 lines."
+  ],
+  "answer": "6 equal parts need 5 lines inside."
  }
 }

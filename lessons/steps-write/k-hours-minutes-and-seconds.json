@@ -43,5 +43,68 @@
    "It is 3 o’clock."
   ],
   "answer": "The time is 3 o’clock."
+ },
+ "ido-1": {
+  "goal": "We find: the longer time, 1 minute or 1 hour.",
+  "steps": [
+   "In 1 minute the long hand moves 1 small mark.",
+   "In 1 hour it goes all the way around.",
+   "1 hour is 60 minutes.",
+   "So 1 hour is the longer time. Circle 1 hour."
+  ],
+  "why": "1 hour is 60 minutes, and 60 is more than 1.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "1 hour is longer.",
+   "1 minute is shorter."
+  ],
+  "answer": "1 hour is longer than 1 minute."
+ },
+ "pre-0": {
+  "goal": "We find: which comes first, lunch or breakfast?",
+  "steps": [
+   "We wake up in the morning.",
+   "We eat breakfast in the morning.",
+   "We eat lunch later, in the middle of the day.",
+   "So breakfast comes first. Circle breakfast."
+  ],
+  "why": "Morning comes before the middle of the day.",
+  "say": [
+   "First we eat breakfast.",
+   "Then we eat lunch."
+  ],
+  "answer": "Breakfast comes first."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1 hour shorter than 1 minute?",
+  "steps": [
+   "In 1 minute the long hand moves 1 small mark.",
+   "In 1 hour it goes all the way around.",
+   "1 hour is 60 minutes.",
+   "So Asma's sentence is False. Circle False."
+  ],
+  "why": "1 hour is 60 minutes, and 60 is more than 1.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "1 hour is longer.",
+   "1 minute is shorter."
+  ],
+  "answer": "False. 1 hour is longer than 1 minute."
+ },
+ "youdo-3": {
+  "goal": "We find: the longer time, 1 second or 1 minute.",
+  "steps": [
+   "1 second is like 1 clap.",
+   "1 minute is 60 seconds.",
+   "60 seconds is more than 1 second.",
+   "So 1 minute is longer. Circle 1 minute."
+  ],
+  "why": "1 minute is 60 seconds.",
+  "say": [
+   "1 second is 1 clap.",
+   "1 minute is 60 seconds.",
+   "1 minute is longer."
+  ],
+  "answer": "1 minute is longer than 1 second."
  }
 }

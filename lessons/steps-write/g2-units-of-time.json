@@ -371,5 +371,21 @@
    "It is 25 minutes past 4."
   ],
   "answer": "The time is 25 minutes past 4."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer, 1 minute or 1 hour?",
+  "steps": [
+   "In 1 minute, the long hand moves 1 small mark.",
+   "In 1 hour, it goes all the way around: 60 minutes.",
+   "60 minutes is more than 1 minute.",
+   "So circle 1 hour."
+  ],
+  "why": "1 hour is 60 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 is more than 1.",
+   "1 hour is longer."
+  ],
+  "answer": "1 hour is longer than 1 minute."
  }
 }

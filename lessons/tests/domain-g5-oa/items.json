@@ -477,9 +477,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "3 × (8 + 7)",
        "accept": [
-        "3"
+        "3 × (8 + 7)",
+        "3 x (8 + 7)",
+        "(8 + 7) × 3",
+        "(8 + 7) x 3",
+        "3(8 + 7)"
        ],
        "paper_answer": "3 ×",
        "answer_full": "3 × (8 + 7)",
@@ -911,9 +915,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "3 × (7 + 4)",
        "accept": [
-        "3"
+        "3 × (7 + 4)",
+        "3 x (7 + 4)",
+        "(7 + 4) × 3",
+        "(7 + 4) x 3",
+        "3(7 + 4)"
        ],
        "paper_answer": "3 ×",
        "answer_full": "3 × (7 + 4)",

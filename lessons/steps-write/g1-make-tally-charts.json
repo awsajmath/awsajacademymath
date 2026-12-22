@@ -111,5 +111,20 @@
    "There are 18 shapes."
   ],
   "answer": "6 + 8 + 4 = 18. There are 18 shapes."
+ },
+ "pre-1": {
+  "goal": "We find: 10 + 2 = ?",
+  "steps": [
+   "2 more than 10 means 10 + 2.",
+   "Start at 10. Count on 2: 11, 12.",
+   "So 2 more than 10 is 12."
+  ],
+  "why": "1 ten and 2 ones make 12.",
+  "say": [
+   "Start at 10.",
+   "11, 12.",
+   "2 more than 10 is 12."
+  ],
+  "answer": "2 more than 10 is 12."
  }
 }

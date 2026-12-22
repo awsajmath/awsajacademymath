@@ -238,5 +238,50 @@
    "The mass is 65 g."
   ],
   "answer": "b) 65 g"
+ },
+ "pre-2": {
+  "goal": "We find: 10, 12, 14, ?",
+  "steps": [
+   "10 to 12 is 2 more.",
+   "Every number goes up 2.",
+   "14 and 2 more is 16.",
+   "So the missing number is 16."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "10, 12, 14, 16."
+  ],
+  "answer": "The missing number is 16."
+ },
+ "youdo-2": {
+  "goal": "We decide: the mass of a paper clip.",
+  "steps": [
+   "A paper clip is very light.",
+   "50 g is like an egg. Too heavy.",
+   "100 g is like a bar of chocolate. Too heavy.",
+   "So circle a) 1 g."
+  ],
+  "why": "1 g is a very small mass, and a clip is very light.",
+  "say": [
+   "A clip is very light.",
+   "1 g is very light."
+  ],
+  "answer": "A paper clip has a mass of about a) 1 g."
+ },
+ "youdo-7": {
+  "goal": "We find: why grams are better than cubes.",
+  "steps": [
+   "Some cubes are big and some are small.",
+   "The number of cubes can change.",
+   "1 gram never changes.",
+   "So cubes can be different sizes. A gram is always the same."
+  ],
+  "why": "Everyone gets the same answer with grams.",
+  "say": [
+   "Cubes can be different sizes.",
+   "A gram is always the same."
+  ],
+  "answer": "Cubes can be different sizes. A gram is always the same."
  }
 }

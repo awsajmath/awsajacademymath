@@ -276,5 +276,39 @@
    "9 + 10 = 19."
   ],
   "answer": "9 + 9 = 18. 9 + 10 = 19."
+ },
+ "wedo-3": {
+  "goal": "We find: the near double. 3 + 3, 3 + 4, 3 + 8",
+  "steps": [
+   "A near double has 2 numbers that are 1 apart.",
+   "3 and 3 are the same. It is a double.",
+   "3 and 4 are 1 apart. Yes.",
+   "3 and 8 are 5 apart. No.",
+   "So 3 + 4 is the near double. Circle it."
+  ],
+  "why": "4 is just 1 more than 3.",
+  "say": [
+   "A double has the same numbers.",
+   "A near double is 1 apart.",
+   "3 and 4 are 1 apart."
+  ],
+  "answer": "The near double is 3 + 4."
+ },
+ "youdo-4": {
+  "goal": "We find: all the near doubles. 2 + 3, 5 + 5, 6 + 7, 1 + 4",
+  "steps": [
+   "2 and 3 are 1 apart. Yes.",
+   "5 and 5 are the same. It is a double. No.",
+   "6 and 7 are 1 apart. Yes.",
+   "1 and 4 are 3 apart. No.",
+   "So circle 2 + 3 and 6 + 7."
+  ],
+  "why": "Near doubles are 2 numbers that are 1 apart.",
+  "say": [
+   "Near doubles are 1 apart.",
+   "2 and 3 are 1 apart.",
+   "6 and 7 are 1 apart."
+  ],
+  "answer": "The near doubles are 2 + 3 and 6 + 7."
  }
 }
