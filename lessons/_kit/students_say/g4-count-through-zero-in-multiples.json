@@ -1,13 +1,13 @@
 {
  "slug": "g4-count-through-zero-in-multiples",
  "scripts": {
-  "3003d6793e": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "3003d6793e": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double [28] is [56]. / 7 × 8 = [56].",
   "2a01386987": "I *exchange* 1 ten / for 10 ones. | Ones: 13 − 8 = [5]. / 653 − 248 = [405].",
-  "9e9d2c3d2b": "347 is between 340 and 350. / 7 ones is past halfway, / so I *round up*. | 347 rounds to [350].",
+  "9e9d2c3d2b": "347 is between 340 and 350. / 7 ones is past halfway, / so I [round up]. | 347 rounds to [350].",
   "b2a1cb1e74": "*Area* counts the squares inside. / 4 rows of 6. | 4 × 6 = [24]. / The area is [24] square cm.",
-  "0d5042e3d7": "I keep counting back / past 0. / After 0 comes *−1*. | 2, 1, 0, [−1].",
+  "0d5042e3d7": "I keep counting back / past 0. / After 0 comes [−1]. | 2, 1, 0, [−1].",
   "ff298583a5": "I count in *3s*. / I add 3 each time. | 0, 3, 6, [9].",
-  "23bb019489": "*Divide* undoes multiply. / 4 × 5 = 20. | 20 ÷ 4 = [5].",
+  "23bb019489": "*Divide* undoes multiply. / 4 × [5] = 20. | 20 ÷ 4 = [5].",
   "9c81ed8409": "Keep the *same jump* / through 0. / Decreasing: count back. | 4, 2, 0, / [−2], [−4]. / −4 is [4] from 0.",
   "2078e7befd": "Keep the *same jump* / of 2 through 0. | 6, 4, 2, 0, [−2], / [−4], [−6], [−8].",
   "92a6c8dc07": "I find the *step* first. / 4 equal gaps from 0 to 20. | 20 ÷ 4 = [5]. / 0, [−5], [−10].",
