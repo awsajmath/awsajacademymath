@@ -271,5 +271,54 @@
    "Then count on 3."
   ],
   "answer": "9 + 2 + 3 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: 1 + 5 + 9 and 9 + 1 + 5.",
+  "steps": [
+   "5 + 9 + 1 = 15.",
+   "1 + 5 + 9 has the same 3 numbers. The total is the same.",
+   "Check: 9 + 1 = 10, and 10 + 5 = 15.",
+   "So 1 + 5 + 9 = 15 and 9 + 1 + 5 = 15."
+  ],
+  "why": "A new order does not add or take away any.",
+  "say": [
+   "Same numbers, new order.",
+   "The total stays the same.",
+   "9 + 1 = 10. 10 + 5 = 15."
+  ],
+  "answer": "Both totals are 15."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 4 + 3 + 6 = 6 + 3 + 4 true or false?",
+  "steps": [
+   "Left side: 4 + 6 = 10, and 10 + 3 = 13.",
+   "Right side: 6 + 4 = 10, and 10 + 3 = 13.",
+   "13 and 13 are the same.",
+   "So circle True."
+  ],
+  "why": "The same numbers in a new order have the same total.",
+  "say": [
+   "Same numbers, new order.",
+   "Both sides are 13.",
+   "It is True."
+  ],
+  "answer": "True. Both sides are 13."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "5 + 5 = 10, and 10 + 8 = 18.",
+   "8 + 10 = 18. Both sides are 18. True.",
+   "3 + 7 = 10, and 10 + 4 = 14.",
+   "14 is not 15. False.",
+   "So 5 + 8 + 5 = 8 + 10 is true. 3 + 7 + 4 = 15 is false."
+  ],
+  "why": "The = sign means both sides are the same amount.",
+  "say": [
+   "Make 10 first.",
+   "18 and 18: True.",
+   "14 is not 15: False."
+  ],
+  "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14."
  }
 }

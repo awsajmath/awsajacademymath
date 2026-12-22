@@ -329,5 +329,20 @@
    "Noor has 17 stickers left."
   ],
   "answer": "26 − 9 = 17. Noor has 17 stickers left."
+ },
+ "youdo-7": {
+  "goal": "We decide: which numbers do we say in 100s?",
+  "steps": [
+   "Count: 100, 200, 300, 400, 500, 600, 700, 800, 900, 1,000.",
+   "500, 900 and 1,000 end in 00. We say them.",
+   "50, 99 and 10 are less than 100. We do not say them.",
+   "So circle 500, 900 and 1,000."
+  ],
+  "why": "When we count in 100s from 0, each number ends in 00.",
+  "say": [
+   "100s end in 00.",
+   "500, 900 and 1,000."
+  ],
+  "answer": "Mona says 500, 900 and 1,000."
  }
 }

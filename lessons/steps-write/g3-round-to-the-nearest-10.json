@@ -367,5 +367,49 @@
    "6/7 is greater than 3/7."
   ],
   "answer": "6/7 (circle 6/7)."
+ },
+ "pre-0": {
+  "goal": "We find: the ones in 73.",
+  "steps": [
+   "Write 73 in a place value chart.",
+   "Read each column: 7 tens, 3 ones.",
+   "So the ones digit in 73 is 3."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the ones column.",
+   "The ones digit in 73 is 3."
+  ],
+  "answer": "The ones digit in 73 is 3."
+ },
+ "pre-1": {
+  "goal": "We find: 73 is between 70 and which ten?",
+  "steps": [
+   "73 has 7 tens. The ten before is 70.",
+   "The next ten has 8 tens.",
+   "So 73 is between 70 and 80."
+  ],
+  "why": "73 is after 70 and before 80.",
+  "say": [
+   "7 tens is 70.",
+   "8 tens is 80.",
+   "73 is between 70 and 80."
+  ],
+  "answer": "73 is between 70 and 80."
+ },
+ "pre-2": {
+  "goal": "We find: the multiples of 10.",
+  "steps": [
+   "A multiple of 10 has 0 ones. It ends in 0.",
+   "35 ends in 5. 304 ends in 4. No.",
+   "So circle 40 and 300."
+  ],
+  "why": "40 is 4 tens and 300 is 30 tens.",
+  "say": [
+   "A multiple of 10 ends in 0.",
+   "40 ends in 0.",
+   "300 ends in 0."
+  ],
+  "answer": "40 and 300 are multiples of 10."
  }
 }

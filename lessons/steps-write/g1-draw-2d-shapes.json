@@ -353,5 +353,35 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 14, 40, 41."
+ },
+ "warm-1": {
+  "goal": "We find: 1 hour after 5 o’clock.",
+  "steps": [
+   "Start at 5 o’clock.",
+   "Move the hour hand on 1 hour.",
+   "The minutes stay the same.",
+   "So 1 hour after 5 o’clock is 6 o’clock."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 6 o’clock."
+  ],
+  "answer": "1 hour after 5 o’clock is 6 o’clock."
+ },
+ "warm-2": {
+  "goal": "We find: who is the shortest.",
+  "steps": [
+   "Ali is taller than Omar.",
+   "Omar is taller than Sara.",
+   "In order, tall to short: Ali, Omar, Sara.",
+   "So Sara is the shortest."
+  ],
+  "why": "Sara is shorter than Omar, and Omar is shorter than Ali.",
+  "say": [
+   "Ali, Omar, Sara.",
+   "Sara is the shortest."
+  ],
+  "answer": "Sara is the shortest."
  }
 }

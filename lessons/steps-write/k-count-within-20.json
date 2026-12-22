@@ -307,5 +307,21 @@
    "7 is bigger than 3."
   ],
   "answer": "7 is bigger than 3. Circle 7."
+ },
+ "pre-2": {
+  "goal": "We find: the number ten.",
+  "steps": [
+   "Ten fills a ten frame.",
+   "1 is one. 0 is zero.",
+   "Ten has a 1 and then a 0.",
+   "So ten is 10. Circle 10."
+  ],
+  "why": "10 is 1 ten and no ones.",
+  "say": [
+   "Ten has a 1 and a 0.",
+   "1 ten and no ones.",
+   "Ten is 10."
+  ],
+  "answer": "The number ten is 10."
  }
 }

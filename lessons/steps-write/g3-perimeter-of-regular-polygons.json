@@ -305,5 +305,21 @@
    "846 rounds to 850."
   ],
   "answer": "846 rounds to 850."
+ },
+ "youdo-7": {
+  "goal": "We find: both perimeters, and why Asma is wrong.",
+  "steps": [
+   "Octagon: 8 sides of 2 cm. 8 × 2 = 16 cm.",
+   "Square: 4 sides of 5 cm. 4 × 5 = 20 cm.",
+   "20 is greater than 16.",
+   "So the square has the greater perimeter. Asma is wrong."
+  ],
+  "why": "The octagon has more sides, but its sides are short.",
+  "say": [
+   "8 × 2 = 16 cm.",
+   "4 × 5 = 20 cm.",
+   "The square is greater."
+  ],
+  "answer": "The octagon is 16 cm and the square is 20 cm. The square is greater."
  }
 }

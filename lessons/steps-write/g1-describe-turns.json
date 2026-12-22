@@ -239,5 +239,39 @@
    "I circle C."
   ],
   "answer": "C: the arrow points down."
+ },
+ "youdo-3": {
+  "goal": "We find: which turn the candy did.",
+  "steps": [
+   "Before, the candy points up.",
+   "After, it points right.",
+   "It turned the way clock hands go: clockwise.",
+   "Up to right is 1 quarter of the way round.",
+   "So it did a quarter turn clockwise."
+  ],
+  "why": "4 quarter turns go all the way round. Up to right is 1 of them.",
+  "say": [
+   "It starts up.",
+   "It stops right.",
+   "A quarter turn clockwise."
+  ],
+  "answer": "It did a quarter turn clockwise."
+ },
+ "youdo-6": {
+  "goal": "We decide: did the car do a quarter turn clockwise?",
+  "steps": [
+   "Before, the car points up.",
+   "A quarter turn clockwise stops at right.",
+   "The car stops at left.",
+   "It turned the other way: counterclockwise.",
+   "So circle False. It did a quarter turn counterclockwise."
+  ],
+  "why": "Clock hands go from up to right. The car went from up to left.",
+  "say": [
+   "Clockwise goes up to right.",
+   "The car points left.",
+   "It turned counterclockwise."
+  ],
+  "answer": "False. It did a quarter turn counterclockwise."
  }
 }

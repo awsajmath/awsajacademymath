@@ -305,5 +305,21 @@
    "1,000 ÷ 4 = 250."
   ],
   "answer": "Each interval is 250 mL."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 300 mL more than 3 L?",
+  "steps": [
+   "1 L is 1,000 mL.",
+   "3 L: 1,000 + 1,000 + 1,000 = 3,000 mL.",
+   "Compare 300 and 3,000. 300 is less.",
+   "So circle False. 3 L = 3,000 mL."
+  ],
+  "why": "We compare in the same unit: 300 mL is less than 3,000 mL.",
+  "say": [
+   "1 liter is 1,000 milliliters.",
+   "3 L is 3,000 mL.",
+   "300 mL is less than 3 L."
+  ],
+  "answer": "False. 3 L = 3,000 mL."
  }
 }

@@ -283,5 +283,19 @@
    "83 − 27 = 56."
   ],
   "answer": "83 − 27 = 56."
+ },
+ "pre-0": {
+  "goal": "We decide: where the x-axis is.",
+  "steps": [
+   "The x number says how far to go across.",
+   "We go across along the bottom line.",
+   "So the x-axis is across the bottom."
+  ],
+  "why": "The y-axis goes up the side.",
+  "say": [
+   "x: go across.",
+   "The x-axis is the bottom line."
+  ],
+  "answer": "The x-axis is across the bottom."
  }
 }

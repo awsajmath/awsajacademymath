@@ -1,6 +1,6 @@
 {"slug": "g1-add-two-2-digit-numbers-across-a-10",
  "slides": [
-  {"n": 1, "say": "Today we add two 2-digit numbers and swap 10 ones for 1 ten.", "ask": "How many ones make 1 ten?", "look_for": {"right": "10 ones make 1 ten.", "mistake": "Says 1 one makes 1 ten."}},
+  {"n": 1, "say": "Today we add two 2-digit numbers and exchange 10 ones for 1 ten.", "ask": "How many ones make 1 ten?", "look_for": {"right": "10 ones make 1 ten.", "mistake": "Says 1 one makes 1 ten."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which number is 6 tens and 3 ones?", "look_for": {"right": "1: 8 · 2: 63 · 3: the square · 4: 13", "mistake": "Box 2: circles 36 or 603, mixing up the digits."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 7 + 6?", "look_for": {"right": "1: 8 · 2: 63 · 3: the square · 4: 13", "mistake": "Box 1: writes 16 for 12 − 4, adding instead."}},
   {"n": 4, "say": "Today we add two 2-digit numbers and exchange 10 ones for 1 ten.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add two 2-digit numbers.", "mistake": "Names today’s lesson, not last lesson."}},
@@ -9,7 +9,7 @@
   {"n": 7, "say": "10 ones or more means we exchange 10 ones for 1 ten.", "ask": "What is 36 + 25?", "look_for": {"right": "61. 11 ones is 1 ten and 1 one.", "mistake": "Writes 511, not exchanging 10 ones for a ten."}},
   {"n": 8, "say": "10 ones are the same as 1 ten, so we can exchange them.", "ask": "How many ones are left after the exchange?", "look_for": {"right": "1 ten and 4 ones", "mistake": "Writes 14 tens, mixing up tens and ones."}},
   {"n": 9, "say": "Add the ones, exchange, then add all the tens.", "ask": "What is 5 + 7?", "look_for": {"right": "12 ones = 1 ten 2 ones · 82", "mistake": "Writes 72, forgetting the new ten."}},
-  {"n": 10, "say": "Ask yourself if you need to swap.", "ask": "Do the ones make 10 or more?", "look_for": {"right": "12 ones = 1 ten 2 ones · 62", "mistake": "Writes 52, forgetting the new ten."}},
+  {"n": 10, "say": "Ask yourself if you need to exchange.", "ask": "Do the ones make 10 or more?", "look_for": {"right": "12 ones = 1 ten 2 ones · 62", "mistake": "Writes 52, forgetting the new ten."}},
   {"n": 11, "say": "Look at the ones to decide.", "ask": "What is 7 + 6?", "look_for": {"right": "No (6 ones) · Yes (13 ones)", "mistake": "Says Yes for 52 + 34 because the numbers are big."}},
   {"n": 12, "say": "Khadija adds the ones first.", "ask": "Is 8 + 9 more than 10?", "look_for": {"right": "8 + 9 = 17, more than 10 · 47", "mistake": "Writes 37, forgetting the new ten."}},
   {"n": 13, "say": "Add the ones first.", "ask": "What is 6 + 7?", "look_for": {"right": "63. 6 + 7 = 13 ones: 1 ten and 3 ones. 3 + 2 + 1 = 6 tens.", "mistake": "Writes 513, not moving the ten."}},

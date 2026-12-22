@@ -329,5 +329,19 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 50 + ? = 100",
+  "steps": [
+   "50 is 5 tens. 100 is 10 tens.",
+   "5 + 5 = 10. We need 5 tens.",
+   "So 50 + 50 = 100."
+  ],
+  "why": "50 and 50 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 50.",
+   "50 + 50 = 100."
+  ],
+  "answer": "50 + 50 = 100."
  }
 }

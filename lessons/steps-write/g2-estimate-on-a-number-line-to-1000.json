@@ -373,5 +373,20 @@
    "50 in each."
   ],
   "answer": "100 ÷ 2 = 50."
+ },
+ "warm-3": {
+  "goal": "We find: 150, 200, 250, ?",
+  "steps": [
+   "150 to 200 is 50 more.",
+   "Every number goes up 50.",
+   "250 and 50 more is 300.",
+   "So the missing number is 300."
+  ],
+  "why": "We count on in 50s. Every jump is the same size.",
+  "say": [
+   "Count on in 50s.",
+   "150, 200, 250, 300."
+  ],
+  "answer": "The missing number is 300."
  }
 }

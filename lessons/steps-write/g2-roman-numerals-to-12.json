@@ -251,5 +251,39 @@
   ],
   "answer": "4 = IV, 6 = VI, 11 = XI.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the Roman numeral for 9.",
+  "steps": [
+   "X is 10. I is 1.",
+   "I after X means 10 + 1 = 11. That is XI.",
+   "I before X means 10 − 1 = 9. That is IX.",
+   "So circle IX."
+  ],
+  "why": "9 is 1 less than 10, and I before X takes 1 away.",
+  "say": [
+   "X is 10.",
+   "I before X takes 1 away.",
+   "IX is 9."
+  ],
+  "answer": "The Roman numeral for 9 is IX."
+ },
+ "youdo-6": {
+  "goal": "We decide: is IIII the way to write 4?",
+  "steps": [
+   "I can repeat only 3 times: I, II, III.",
+   "IIII has 4 I’s. That breaks the rule.",
+   "4 is 1 less than 5. V is 5.",
+   "Put I before V to take 1 away: IV.",
+   "So circle False. 4 = IV."
+  ],
+  "why": "I never repeats 4 times, and 4 is 1 before 5.",
+  "say": [
+   "I repeats only 3 times.",
+   "V is 5.",
+   "I before V is 4.",
+   "4 is IV."
+  ],
+  "answer": "False. 4 is IV."
  }
 }

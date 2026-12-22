@@ -280,5 +280,53 @@
    "I circle c."
   ],
   "answer": "c) three-quarter turn"
+ },
+ "warm-2": {
+  "goal": "We find: 30 × 4 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "3 × 4 = 12. That is 12 tens.",
+   "So 30 × 4 = 120."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "3 tens times 4.",
+   "30 × 4 = 120."
+  ],
+  "answer": "30 × 4 = 120."
+ },
+ "youdo-4": {
+  "goal": "We find: the turns that go from up to down.",
+  "steps": [
+   "a) Half turn clockwise: ends down. Yes.",
+   "b) Quarter turn clockwise: ends right. No.",
+   "c) Half turn counterclockwise: ends down. Yes.",
+   "d) Full turn: ends up again. No.",
+   "So circle a) and c)."
+  ],
+  "why": "A half turn ends at the opposite side, both ways around.",
+  "say": [
+   "A half turn ends down.",
+   "A quarter turn ends right.",
+   "A full turn ends up."
+  ],
+  "answer": "a) and c) end pointing down."
+ },
+ "youdo-7": {
+  "goal": "We decide: do both turns end in the same place?",
+  "steps": [
+   "Start: up.",
+   "3 quarters clockwise: right, down, left.",
+   "1 quarter counterclockwise: left.",
+   "Both end pointing left. They are the same.",
+   "So circle True. Both turns end pointing left."
+  ],
+  "why": "3 quarters and 1 quarter make a full turn, so they meet in the same place.",
+  "say": [
+   "3 quarters clockwise: left.",
+   "1 quarter counterclockwise: left.",
+   "It is true."
+  ],
+  "answer": "True. Both turns end pointing left."
  }
 }

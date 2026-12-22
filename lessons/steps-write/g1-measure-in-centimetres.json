@@ -190,5 +190,20 @@
   ],
   "answer": "The line is 6 cubes long.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Count on in 1s: 1, 2, 3, 4.",
+   "1 more than 4 is 5.",
+   "Then comes 6.",
+   "So the missing number is 5."
+  ],
+  "why": "Each number is 1 more than the number before it.",
+  "say": [
+   "1, 2, 3, 4, 5, 6, 7.",
+   "5 comes after 4."
+  ],
+  "answer": "The missing number is 5."
  }
 }

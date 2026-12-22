@@ -345,5 +345,36 @@
    "602 − 245 = 357."
   ],
   "answer": "602 − 245 = 357."
+ },
+ "pre-1": {
+  "goal": "We find: 30 ones = □ tens.",
+  "steps": [
+   "10 ones make 1 ten.",
+   "Count in tens: 10, 20, 30.",
+   "So 30 ones = 3 tens."
+  ],
+  "why": "10, 20, 30 is 3 groups of 10.",
+  "say": [
+   "10 ones is 1 ten.",
+   "10, 20, 30.",
+   "3 tens."
+  ],
+  "answer": "30 ones = 3 tens."
+ },
+ "warm-2": {
+  "goal": "We find: 3:45 pm in 24-hour time.",
+  "steps": [
+   "pm is after 12 noon.",
+   "Hours: 12 + 3 = 15.",
+   "The minutes stay 45.",
+   "So 3:45 pm is 15:45."
+  ],
+  "why": "The 24-hour clock keeps counting after 12.",
+  "say": [
+   "pm: add 12 to the hour.",
+   "12 + 3 = 15.",
+   "15:45."
+  ],
+  "answer": "3:45 pm is 15:45."
  }
 }
