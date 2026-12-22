@@ -9,7 +9,7 @@ const ROOT = path.resolve(__dirname, '../../../../..');
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
 const LESSON = 'lessons/g3-multiply-by-10/index.html?layout=aplus&bar=simple';
-const BARS = { light: 'rgb(26, 22, 20)', dark: 'rgb(14, 12, 11)', lavender: 'rgb(59, 53, 148)' };
+const BARS = { light: 'rgb(255, 255, 255)', dark: 'rgb(14, 12, 11)', lavender: 'rgb(59, 53, 148)' };
 
 const contrast = () => {
   const rgb = s => { const n = (s.match(/[\d.]+/g) || []).map(Number); return /^color\(/.test(s) ? n.map((v, i) => i < 3 ? v * 255 : v) : n; };

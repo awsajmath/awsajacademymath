@@ -46,11 +46,11 @@
  "exit-0": {
   "goal": "We find: 207,045 in expanded form and in words.",
   "steps": [
-   "207,045 = 200,000 + 7,000 + 40 + 5.",
    "Split 207,045 at the comma: 207 and 045.",
    "207 is two hundred seven: say thousand.",
    "045 is forty-five.",
-   "So 207,045 is two hundred seven thousand, forty-five."
+   "Write what each digit that is not 0 is worth.",
+   "So 207,045 is two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5."
   ],
   "why": "Read each group of 3, then say its name.",
   "say": [
@@ -58,7 +58,7 @@
    "Read each group.",
    "Say thousand."
   ],
-  "answer": "200,000 + 7,000 + 40 + 5. two hundred seven thousand, forty-five",
+  "answer": "two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
@@ -96,11 +96,11 @@
  "ido-1": {
   "goal": "We find: 506,101 in words and the missing part of 506,101 = 500,000 + ? + 100 + 1.",
   "steps": [
-   "The 6 is in the thousands: the missing part is 6,000.",
    "Split 506,101 at the comma: 506 and 101.",
    "506 is five hundred six: say thousand.",
    "101 is one hundred one.",
-   "So 506,101 is five hundred six thousand, one hundred one."
+   "The missing part is the 6. It is in the thousands place.",
+   "So 506,101 is five hundred six thousand, one hundred one. The missing part is 6,000."
   ],
   "why": "Read each group of 3, then say its name.",
   "say": [

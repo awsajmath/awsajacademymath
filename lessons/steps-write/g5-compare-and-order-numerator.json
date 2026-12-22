@@ -84,7 +84,7 @@
    "Draw 2 bars the same length, in 9 and 5 equal parts.",
    "Shade 4 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Ninths are smaller parts than fifths. 4/5 is greater.",
+   "Ninths are smaller parts than fifths.",
    "So 4/9 < 4/5."
   ],
   "why": "Both have 4 parts, and fifths are bigger parts than ninths, so 4/5 is greater.",
@@ -101,7 +101,7 @@
    "Draw 2 bars the same length, in 3 and 7 equal parts.",
    "Shade 2 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Sevenths are smaller parts than thirds. 2/3 is greater.",
+   "Sevenths are smaller parts than thirds.",
    "So 2/3 > 2/7."
   ],
   "why": "Both have 2 parts, and thirds are bigger parts than sevenths, so 2/3 is greater.",
@@ -153,7 +153,7 @@
    "Draw 2 bars the same length, in 5 and 8 equal parts.",
    "Shade 3 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Eighths are smaller parts than fifths. 3/5 is greater.",
+   "Eighths are smaller parts than fifths.",
    "So 3/5 > 3/8."
   ],
   "why": "Both have 3 parts, and fifths are bigger parts than eighths, so 3/5 is greater.",
@@ -205,7 +205,7 @@
    "Draw 2 bars the same length, in 6 and 8 equal parts.",
    "Shade 5 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Eighths are smaller parts than sixths. 5/6 is greater.",
+   "Eighths are smaller parts than sixths.",
    "So 5/6 > 5/8."
   ],
   "why": "Both have 5 parts, and sixths are bigger parts than eighths, so 5/6 is greater.",
@@ -222,7 +222,7 @@
    "Draw 2 bars the same length, in 10 and 4 equal parts.",
    "Shade 3 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Tenths are smaller parts than fourths. 3/4 is greater.",
+   "Tenths are smaller parts than fourths.",
    "So 3/10 < 3/4."
   ],
   "why": "Both have 3 parts, and fourths are bigger parts than tenths, so 3/4 is greater.",
@@ -274,7 +274,7 @@
    "Draw 2 bars the same length, in 7 and 3 equal parts.",
    "Shade 1 part on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Sevenths are smaller parts than thirds. 1/3 is greater.",
+   "Sevenths are smaller parts than thirds.",
    "So 1/7 < 1/3."
   ],
   "why": "Both have 1 part, and thirds are bigger parts than sevenths, so 1/3 is greater.",
@@ -344,7 +344,7 @@
    "Draw 2 bars the same length, in 7 and 5 equal parts.",
    "Shade 3 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Sevenths are smaller parts than fifths. 3/5 is greater.",
+   "Sevenths are smaller parts than fifths.",
    "So 3/7 < 3/5."
   ],
   "why": "Both have 3 parts, and fifths are bigger parts than sevenths, so 3/5 is greater.",
@@ -361,7 +361,7 @@
    "Draw 2 bars the same length, in 9 and 11 equal parts.",
    "Shade 2 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Elevenths are smaller parts than ninths. 2/9 is greater.",
+   "Elevenths are smaller parts than ninths.",
    "So 2/9 > 2/11."
   ],
   "why": "Both have 2 parts, and ninths are bigger parts than elevenths, so 2/9 is greater.",
@@ -373,34 +373,32 @@
   "answer": "2/9 > 2/11 (2/9 is greater than 2/11)."
  },
  "warm-1": {
-  "goal": "We find: the output when 5 goes in.",
+  "goal": "We find: the output for input 5, × 3, then + 2.",
   "steps": [
    "Put 5 into the machine.",
-   "First box: × 3. 5 × 3 = 15.",
-   "Next box: + 2. 15 + 2 = 17.",
-   "So the output is 17."
+   "Do × 3 first. Then do + 2 to that answer.",
+   "So 5 × 3 = 15. 15 + 2 = 17. 17 comes out."
   ],
-  "why": "The machine does the boxes in order, first box first.",
+  "why": "The boxes work in order.",
   "say": [
-   "First box, then next box.",
-   "5 times 3 is 15.",
-   "15 add 2 is 17."
+   "× 3 first.",
+   "Then + 2.",
+   "17 comes out."
   ],
   "answer": "The output is 17."
  },
  "warm-2": {
-  "goal": "We find: the next term after 11.",
+  "goal": "We find: the next number after 2, 5, 8, 11.",
   "steps": [
-   "Find the jump: 2 to 5 is + 3.",
-   "Check: 5 to 8 is + 3. 8 to 11 is + 3.",
-   "Make the same jump: 11 + 3 = 14.",
-   "So the next term is 14."
+   "Look at 2 and 5. Find the jump from 2 to 5.",
+   "Make the same jump from 11.",
+   "So 11 + 3 = 14."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "Each jump is 3.",
-   "The rule is add 3.",
-   "11 + 3 = 14."
+   "Find the jump.",
+   "Make the same jump.",
+   "The next term is 14."
   ],
   "answer": "The next term is 14."
  }

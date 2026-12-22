@@ -76,207 +76,202 @@
   "answer": "45 − 9 = 36."
  },
  "exit-0": {
-  "goal": "We find: the output when 50 goes in.",
+  "goal": "We find: the output for input 50 and rule × 2.",
   "steps": [
-   "The input is 50. The machine does × 2.",
-   "50 × 2 = 100.",
-   "So the output is 100."
+   "The input is 50. It goes into the machine.",
+   "The machine does × 2.",
+   "Work out 50 × 2.",
+   "So 50 × 2 = 100. 100 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does × 2 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "50 × 2 = 100."
+   "The input is 50.",
+   "The machine does × 2.",
+   "100 comes out."
   ],
   "answer": "50 × 2 = 100. The output is 100.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the input when 45 comes out.",
+  "goal": "We find: the input for rule + 9 and output 45.",
   "steps": [
    "The output is 45. Start at the output.",
    "The machine did + 9. The opposite is − 9.",
-   "45 − 9 = 36.",
-   "Check: 36 + 9 = 45.",
-   "So the input is 36."
+   "Work out 45 − 9.",
+   "So 45 − 9 = 36. The input is 36. Check: 36 + 9 = 45."
   ],
-  "why": "− 9 undoes + 9, so it takes us back to the input.",
+  "why": "− 9 undoes + 9. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "45 − 9 = 36."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 36."
   ],
-  "answer": "45 − 9 = 36. The input is 36."
+  "answer": "The input is 36. 45 − 9 = 36."
  },
  "ido-2": {
-  "goal": "We find: the input when 46 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 46. Start at the output.",
    "The machine did − 3. The opposite is + 3.",
-   "46 + 3 = 49.",
-   "Check: 49 − 3 = 46.",
-   "So the input is 49."
+   "Work out 46 + 3.",
+   "So 46 + 3 = 49. The input is 49. Check: 49 − 3 = 46."
   ],
-  "why": "+ 3 undoes − 3, so it takes us back to the input.",
+  "why": "+ 3 undoes − 3. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "46 + 3 = 49."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 49."
   ],
-  "answer": "46 + 3 = 49. The input is 49.",
+  "answer": "The input is 49. 46 + 3 = 49.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
   "goal": "We find: the output when 27 goes in.",
   "steps": [
-   "The input is 27. The machine does + 9.",
-   "27 + 9 = 36.",
-   "So the output is 36."
+   "The input is 27. It goes into the machine.",
+   "The machine does + 9.",
+   "Work out 27 + 9.",
+   "So 27 + 9 = 36. 36 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does + 9 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "27 + 9 = 36."
+   "The input is 27.",
+   "The machine does + 9.",
+   "36 comes out."
   ],
   "answer": "27 + 9 = 36. The output is 36."
  },
  "wedo-1": {
-  "goal": "We find: the input when 32 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 32. Start at the output.",
    "The machine did + 15. The opposite is − 15.",
-   "32 − 15 = 17.",
-   "Check: 17 + 15 = 32.",
-   "So the input is 17."
+   "Work out 32 − 15.",
+   "So 32 − 15 = 17. The input is 17. Check: 17 + 15 = 32."
   ],
-  "why": "− 15 undoes + 15, so it takes us back to the input.",
+  "why": "− 15 undoes + 15. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "32 − 15 = 17."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 17."
   ],
-  "answer": "32 − 15 = 17. The input is 17.",
+  "answer": "The input is 17. 32 − 15 = 17.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
   "goal": "We find: the output when 50 goes in.",
   "steps": [
-   "The input is 50. The machine does − 7.",
-   "50 − 7 = 43.",
-   "So the output is 43."
+   "The input is 50. It goes into the machine.",
+   "The machine does − 7.",
+   "Work out 50 − 7.",
+   "So 50 − 7 = 43. 43 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does − 7 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "50 − 7 = 43."
+   "The input is 50.",
+   "The machine does − 7.",
+   "43 comes out."
   ],
   "answer": "50 − 7 = 43. The output is 43."
  },
  "youdo-3": {
-  "goal": "We find: the input when 21 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 21. Start at the output.",
    "The machine did − 2. The opposite is + 2.",
-   "21 + 2 = 23.",
-   "Check: 23 − 2 = 21.",
-   "So the input is 23."
+   "Work out 21 + 2.",
+   "So 21 + 2 = 23. The input is 23. Check: 23 − 2 = 21."
   ],
-  "why": "+ 2 undoes − 2, so it takes us back to the input.",
+  "why": "+ 2 undoes − 2. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "21 + 2 = 23."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 23."
   ],
-  "answer": "21 + 2 = 23. The input is 23.",
+  "answer": "The input is 23. 21 + 2 = 23.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: the input when 350 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 350. Start at the output.",
    "The machine did × 10. The opposite is ÷ 10.",
-   "350 ÷ 10 = 35.",
-   "Check: 35 × 10 = 350.",
-   "So the input is 35."
+   "Work out 350 ÷ 10.",
+   "So 350 ÷ 10 = 35. The input is 35. Check: 35 × 10 = 350."
   ],
-  "why": "÷ 10 undoes × 10, so it takes us back to the input.",
+  "why": "÷ 10 undoes × 10. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "350 ÷ 10 = 35."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 35."
   ],
-  "answer": "350 ÷ 10 = 35. The input is 35.",
+  "answer": "The input is 35. 350 ÷ 10 = 35.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
-  "goal": "We find: the rule for the machine.",
+  "goal": "We find: the missing function.",
   "steps": [
-   "60 goes in, 75 comes out. 75 − 60 = 15.",
-   "Try + 15: 60 + 15 = 75.",
-   "Check: 112 + 15 = 127. The rule works.",
-   "So the rule is + 15."
+   "First pair: 60 goes in, 75 comes out. 75 is more than 60.",
+   "Find how many more: count on from 60 to 75.",
+   "Check the other pairs: 112 and 127. The same rule must work for every pair.",
+   "So the rule is + 15: 60 + 15 = 75."
   ],
-  "why": "The same rule must work for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The rule is the same",
-   "for every input.",
+   "Go from In to Out.",
+   "Check every pair.",
    "The rule is + 15."
   ],
   "answer": "The rule is + 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers. 1 bicycle has 2 wheels, so the rule is × 2.",
+  "goal": "We find: the missing numbers in the bicycle table.",
   "steps": [
-   "2 bicycles: 2 × 2 = 4 wheels.",
-   "5 bicycles: 5 × 2 = 10 wheels.",
-   "18 wheels: go back with ÷ 2. 18 ÷ 2 = 9 bicycles.",
-   "16 bicycles: 16 × 2 = 32 wheels.",
-   "So the missing numbers are 4, 10, 9 and 32."
+   "Each bicycle has 2 wheels. The rule is × 2: bicycles × 2 = wheels.",
+   "Check a pair we know: 1 × 2 = 2.",
+   "Work out 2 × 2, 5 × 2 and 16 × 2.",
+   "For the missing bicycles, go back from 18 wheels: do ÷ 2.",
+   "So 2 × 2 = 4, 5 × 2 = 10, 16 × 2 = 32 and 18 ÷ 2 = 9."
   ],
-  "why": "Wheels = bicycles × 2, and ÷ 2 undoes × 2.",
+  "why": "Wheels are bicycles × 2. To go back from wheels, we do ÷ 2.",
   "say": [
-   "The rule is × 2.",
-   "Divide undoes multiply.",
-   "18 ÷ 2 = 9."
+   "Bicycles × 2 = wheels.",
+   "Go back with ÷ 2.",
+   "4, 10, 9 and 32."
   ],
   "answer": "The missing numbers are 4, 10, 9 and 32.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: the 4 missing numbers. The rule is + 10.",
+  "goal": "We find: the missing numbers in the function machine.",
   "steps": [
-   "Input 8: 8 + 10 = 18.",
-   "Output 14: go back with − 10. 14 − 10 = 4.",
-   "Input 25: 25 + 10 = 35.",
-   "Output 40: go back with − 10. 40 − 10 = 30.",
-   "So the missing numbers are 18, 4, 35 and 30."
+   "Every input goes through the same machine: + 10.",
+   "For each input, do + 10: 8 and 25.",
+   "For an output with no input, work backwards from 14 and 40: do − 10.",
+   "So 8 + 10 = 18, 25 + 10 = 35, 14 − 10 = 4 and 40 − 10 = 30."
   ],
-  "why": "Forwards we do + 10; backwards − 10 undoes it.",
+  "why": "The machine does + 10. − 10 takes an output back to its input.",
   "say": [
-   "One rule for every row.",
-   "Forwards I add 10.",
-   "Backwards I subtract 10."
+   "Inputs: do + 10.",
+   "Outputs: do − 10.",
+   "18, 4, 35 and 30."
   ],
   "answer": "The missing numbers are 18, 4, 35 and 30.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: the rule for the machine.",
+  "goal": "We find: the missing function.",
   "steps": [
-   "2 goes in, 10 comes out.",
-   "Try + 8: 2 + 8 = 10.",
-   "But 5 + 8 = 13, not 25.",
-   "Try × 5: 2 × 5 = 10.",
-   "Check: 5 × 5 = 25. 10 × 5 = 50.",
-   "So the rule is × 5."
+   "First pair: 2 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 2 times what makes 10?",
+   "Check the other pairs: 5 and 25, 10 and 50. The same rule must work for every pair.",
+   "So the rule is × 5: 2 × 5 = 10."
   ],
-  "why": "The rule must work for every pair, not just the first.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The rule must work",
-   "for every pair.",
+   "Go from In to Out.",
+   "Check every pair.",
    "The rule is × 5."
   ],
   "answer": "The rule is × 5.",

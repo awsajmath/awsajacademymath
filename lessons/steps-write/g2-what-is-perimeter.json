@@ -191,7 +191,6 @@
    "30 is 3 tens.",
    "Double 3 is 6.",
    "Double 3 tens is 6 tens.",
-   "6 tens is 60.",
    "So double 30 is 60."
   ],
   "why": "Double 3 is 6, so double 3 tens is 6 tens.",
@@ -205,10 +204,10 @@
  "warm-2": {
   "goal": "We decide: is 47 odd or even.",
   "steps": [
-   "Look at the ones digit of 47. It is 7.",
+   "Look at the ones digit of 47: 7.",
    "The tens are always in pairs.",
-   "Draw 7 dots in pairs: 3 pairs. 1 dot is left over.",
-   "So 7 is odd, and 47 is odd."
+   "Put 7 dots in pairs. 1 dot is left over.",
+   "So 47 is odd."
   ],
   "why": "The tens always make pairs, so only the ones digit tells odd or even.",
   "say": [

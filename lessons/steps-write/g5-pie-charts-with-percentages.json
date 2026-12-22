@@ -79,14 +79,12 @@
   "goal": "We find: x in x + 7 = 15.",
   "steps": [
    "Undo + 7: take 7 away from 15.",
-   "15 − 7 = 8.",
-   "Check: 8 + 7 = 15.",
    "So x = 8."
   ],
-  "why": "Subtracting undoes adding, so x is 15 − 7.",
+  "why": "Taking away undoes adding.",
   "say": [
-   "Subtract undoes add.",
-   "15 − 7 = 8.",
+   "Take it away from the total.",
+   "Work out what is left.",
    "x = 8."
   ],
   "answer": "x = 8."

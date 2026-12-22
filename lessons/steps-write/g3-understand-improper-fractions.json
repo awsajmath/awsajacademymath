@@ -3,13 +3,14 @@
   "goal": "We find: how many fourths are in 3 wholes.",
   "steps": [
    "Each whole is 4 fourths.",
-   "Count the fourths in 3 wholes: 4, 8, 12.",
-   "So there are 12 fourths in 3 wholes: 12/4."
+   "Split each of the 3 bars into 4 equal parts.",
+   "Count 4 for each whole bar.",
+   "So 4, 8, 12. There are 12 fourths in 3 wholes."
   ],
-  "why": "Each whole has 4 fourths, so we count 4 for each whole.",
+  "why": "Each whole has 4 fourths. We count 4 for each whole.",
   "say": [
    "4 fourths in 1 whole.",
-   "4, 8, 12.",
+   "Count 4 for each whole.",
    "12 fourths in 3 wholes."
   ],
   "answer": "12 fourths (12/4).",
@@ -19,15 +20,33 @@
   "goal": "We find: how many thirds are in 4 wholes.",
   "steps": [
    "Each whole is 3 thirds.",
-   "Count the thirds in 4 wholes: 3, 6, 9, 12.",
-   "So there are 12 thirds in 4 wholes: 12/3."
+   "Split each of the 4 bars into 3 equal parts.",
+   "Count 3 for each whole bar.",
+   "So 3, 6, 9, 12. There are 12 thirds in 4 wholes."
   ],
-  "why": "Each whole has 3 thirds, so we count 3 for each whole.",
+  "why": "Each whole has 3 thirds. We count 3 for each whole.",
   "say": [
    "3 thirds in 1 whole.",
-   "3, 6, 9, 12.",
+   "Count 3 for each whole.",
    "12 thirds in 4 wholes."
   ],
   "answer": "12 thirds (12/3)."
+ },
+ "warm-2": {
+  "goal": "We decide: which fraction is greater, 2/6 or 5/6.",
+  "steps": [
+   "Draw 2 bars the same length, each in 6 equal parts.",
+   "Shade 2 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 5.",
+   "So 5/6 is greater. Circle 5/6."
+  ],
+  "why": "Both are sixths, so the parts are the same size, and more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same-size parts.",
+   "More parts is more.",
+   "5/6 is greater than 2/6."
+  ],
+  "answer": "5/6 is the greater fraction.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

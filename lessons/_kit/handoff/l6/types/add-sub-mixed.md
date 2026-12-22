@@ -1,834 +1,988 @@
 # add-sub-mixed: problem list for L5 (Write it pass)
 
-107 problems in 10 lessons (by grade: G3 10, G4 68, G5 29). Template: lessons/player/cpa_types.js, add-sub-mixed. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+114 problems in 10 lessons after the Fable design check fixes of 21 Dec (by grade: G3 11, G4 72, G5 31; modes: line 64, full 32, pill 14, quick 4). Built as 107; the fix pass claimed 7 clean untyped problems. Template: lessons/player/cpa_types.js, add-sub-mixed. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
 
+## Rules
+- A mixed number plus or minus a whole number, a fraction or a mixed number; the same denominator, or (G4-G5) a common denominator up to 24; 2-number stories (add, take away, compare). Also "Find A − B. Circle the answer." (the So line ends "Circle the answer.") and "<Name> says A − B is impossible / not possible" (the task is the sum).
+- Wholes are full bars the same length as the part bar (as the cards, the kit tk/mixedfrac.js and add-sub-fractions draw them; reviewer's pick B), cut into the same parts; more than 5 bars in a number: 2 columns.
+- Colors: the fraction tools' colors (Tim, 19 Dec): the first number orange, the second green; crossed-out parts pale with a brown cross; blue only for the answer (the ring on a full bar of parts, the difference in a compare story). Steps name the colors.
+- See it, one idea per step: "Draw 1 4/5 in orange: 1 whole bar and a bar in 5 equal parts with 4 shaded." / "Draw 2 3/10 under it in green: ..." / "Split each fifth into 2 equal parts. Now all the parts are tenths." / "Put the whole bars together. Put the shaded tenths together in one bar." / "A full bar of tenths is 1 whole. Ring it." / So line. Take away: draw the first number; split it if needed; a fraction taken away that needs a split is drawn on its own bar ("Draw 2/5 on its own bar, in green. Split each fifth into 2 equal parts." then "Count the shaded tenths in the 2/5 bar. Cross out that many tenths in 3 7/10."); not enough parts: "Exchange the last whole bar for 8 eighths." (dashed brown outline); wholes are crossed out from the first, parts from the end (the kit's order); a whole bar taken away gets one big cross.
+- Stories: "Read the story two times." / "Circle 4 2/5 and 4/5." first; the operation comes from the model: take away acts the story out ("Rashid cuts off 4/5. Cross out 4 fifths."); add draws both amounts and puts them together; compare ("how much heavier / taller") lines up 2 bars the same length and finds "the part of the top bar with no partner below it" (pale blue), So "count the wholes and the twentieths in that part. That is the difference."
+- Make it: fraction strips (reviewer's pick: one shape from card to Make it to See it): whole strips and pieces, "Exchange each 1/5 piece for 2 pieces of 1/10.", "Exchange 1 whole strip for 8 pieces of 1/8."; pictures on the first step, the exchange step and the add step. Parts no kit has pieces for (sevenths, ninths, fourteenths, fifteenths, twentieths, twenty-fourths): paper strips folded into equal parts.
+- Quick: one step ("Draw 4 1/3 and 2 more whole bars. Count the whole bars. The thirds stay."; "Draw 3 whole bars, each in 8 equal parts. Exchange the last whole bar for 8 eighths. Take away 1 1/8: ...").
+- The answer, a new numerator or the number of parts left is never said; only the last step starts with So. US spelling, no em dashes, "exchange" only.
+
+## Left out
+- 3-number stories (youdo-6 in 3 lessons), the perimeter story, claims (Is ... right? / finished?), missing numbers, "Partition 4/5 to help", "Count on", g3-subtract-from-mixed-numbers exit-0 (2 sums), more than 10 wholes, compare stories past 5 wholes.
+
+## Fable design check fixes (21 Dec)
+From /tmp/review-add-sub-mixed/REPORT.md, all 14 L6 faults: tool colors; full bars for wholes; stories with Read + Circle and the operation from the model; compare stories as compare bars; the fraction taken away drawn on its own bar (16 problems); thinner crosses inset 25% (one strike under 22 px cells; one big cross on a whole bar); one idea per step; "Exchange each 1/5 piece for 2 pieces of 1/10." and strips, never circle pieces (paper strips for parts no kit has); pictures on the exchange steps; quick wording; the kit's crossing order; "Exchange the last whole bar" in See it. Claimed 7: g4-subtract-from-a-mixed-number-breaking-the-whole ido-0, g3-subtract-from-mixed-numbers ido-2, and the 5 "Circle the answer" items (youdo-2 in g4-subtract-from-a-mixed-number, g4-subtract-from-a-mixed-number-breaking-the-whole, g4-subtract-two-mixed-numbers, g5-add-mixed-numbers, g5-subtract-mixed-numbers). Full dump diff against /tmp/b2 (19,798): only add-sub-mixed steps (107) and untyped to add-sub-mixed (7) changed (with compare-fractions' own changes). The amCircles helper stays (mixed-improper uses it).
+
+## Card faults for Tim (lesson data, not changed)
+- "swap them" in the Make it of the g4 add lessons (g4-add-to-a-mixed-number youdo-6, g4-add-two-mixed-numbers ido-2, wedo-2 and their twins).
+- "carry 1 whole" in the g5-add-mixed-numbers teaching points (ido-1, exit-1, youdo-5 and twins).
+- "Then he walks" (a pronoun) in g5-add-mixed-numbers youdo-5.
+
+## Problems
 
 ## g3-subtract-from-mixed-numbers
 - **ido-0** (full): Take away wholes: 3 3/4 − 2.
-  - M: Make 3 3/4 with fraction circles: 3 whole circles and 3 fourth pieces.
-  - M: Take away 2 whole circles. Count what is left.
-  - S: Draw 3 3/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Take away 2: cross out 2 whole squares, from the end.
+  - M: Make 3 3/4 with fraction strips: 3 whole strips and 3 pieces of 1/4.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 3 3/4 in orange: 3 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Take away 2: cross out 2 whole bars.
   - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
 - **ido-1** (full): Take away a fraction: 1 9/10 − 3/10 .
-  - M: Make 1 9/10 with fraction circles: 1 whole circle and 9 tenth pieces.
-  - M: Take away 3 tenth pieces. Count what is left.
-  - S: Draw 1 9/10 as wholes and parts: a square for the whole, and a bar in 10 equal parts with 9 shaded.
-  - S: Take away 3/10: cross out 3 tenths, from the end.
+  - M: Make 1 9/10 with fraction strips: 1 whole strip and 9 pieces of 1/10.
+  - M: Take away 3 pieces of 1/10. Count what is left.
+  - S: Draw 1 9/10 in orange: 1 whole bar and a bar in 10 equal parts with 9 shaded.
+  - S: Take away 3/10: cross out 3 tenths.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer.
+- **ido-2** (full): Esraa says 1 1/4 − 3/4 is not possible. Break a whole to show it is.
+  - M: Make 1 1/4 with fraction strips: 1 whole strip and 1 piece of 1/4.
+  - M: There are not enough pieces. Exchange 1 whole strip for 4 pieces of 1/4.
+  - M: Take away 3 pieces of 1/4. Count what is left.
+  - S: Draw 1 1/4 in orange: 1 whole bar and a bar in 4 equal parts with 1 shaded.
+  - S: There are not enough shaded fourths to take away 3/4. Exchange the last whole bar for 4 fourths.
+  - S: Take away 3/4: cross out 3 fourths.
+  - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
 - **wedo-0** (full): Take away a whole: 2 2/5 − 1.
-  - M: Make 2 2/5 with fraction circles: 2 whole circles and 2 fifth pieces.
-  - M: Take away 1 whole circle. Count what is left.
-  - S: Draw 2 2/5 as wholes and parts: 2 squares for the wholes, and a bar in 5 equal parts with 2 shaded.
-  - S: Take away 1: cross out 1 whole square, from the end.
+  - M: Make 2 2/5 with fraction strips: 2 whole strips and 2 pieces of 1/5.
+  - M: Take away 1 whole strip. Count what is left.
+  - S: Draw 2 2/5 in orange: 2 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Take away 1: cross out 1 whole bar.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **wedo-1** (line): Take away a fraction: 1 5/7 − 3/7 .
-  - M: Make 1 5/7 with fraction circles: 1 whole circle and 5 seventh pieces.
-  - M: Take away 3 seventh pieces. Count what is left.
-  - S: Draw 1 5/7 as wholes and parts: a square for the whole, and a bar in 7 equal parts with 5 shaded.
-  - S: Take away 3/7: cross out 3 sevenths, from the end.
+  - M: Make 1 5/7 with strips: 1 whole strip and a paper strip folded into 7 equal parts with 5 shaded.
+  - M: Take away 3 sevenths. Count what is left.
+  - S: Draw 1 5/7 in orange: 1 whole bar and a bar in 7 equal parts with 5 shaded.
+  - S: Take away 3/7: cross out 3 sevenths.
   - S: So count the wholes and the shaded sevenths that are not crossed out. Write the answer.
 - **wedo-2** (line): Not enough parts: 2 4/8 − 7/8 .
-  - M: Make 2 4/8 with fraction circles: 2 whole circles and 4 eighth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 7 eighth pieces. Count what is left.
-  - S: Draw 2 4/8 as wholes and parts: 2 squares for the wholes, and a bar in 8 equal parts with 4 shaded.
-  - S: There are not enough shaded eighths to take away 7/8. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 7/8: cross out 7 eighths, from the end.
+  - M: Make 2 4/8 with fraction strips: 2 whole strips and 4 pieces of 1/8.
+  - M: There are not enough pieces. Exchange 1 whole strip for 8 pieces of 1/8.
+  - M: Take away 7 pieces of 1/8. Count what is left.
+  - S: Draw 2 4/8 in orange: 2 whole bars and a bar in 8 equal parts with 4 shaded.
+  - S: There are not enough shaded eighths to take away 7/8. Exchange the last whole bar for 8 eighths.
+  - S: Take away 7/8: cross out 7 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-0** (line): ★ Find 4 1/3 − 2.
-  - M: Make 4 1/3 with fraction circles: 4 whole circles and 1 third piece.
-  - M: Take away 2 whole circles. Count what is left.
-  - S: Draw 4 1/3 as wholes and parts: 4 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Take away 2: cross out 2 whole squares, from the end.
+  - M: Make 4 1/3 with fraction strips: 4 whole strips and 1 piece of 1/3.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 4 1/3 in orange: 4 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Take away 2: cross out 2 whole bars.
   - S: So count the wholes and the shaded thirds that are not crossed out. Write the answer.
 - **youdo-1** (line): ★ Find 2 5/8 − 2.
-  - M: Make 2 5/8 with fraction circles: 2 whole circles and 5 eighth pieces.
-  - M: Take away 2 whole circles. Count what is left.
-  - S: Draw 2 5/8 as wholes and parts: 2 squares for the wholes, and a bar in 8 equal parts with 5 shaded.
-  - S: Take away 2: cross out 2 whole squares, from the end.
+  - M: Make 2 5/8 with fraction strips: 2 whole strips and 5 pieces of 1/8.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 2 5/8 in orange: 2 whole bars and a bar in 8 equal parts with 5 shaded.
+  - S: Take away 2: cross out 2 whole bars.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-2** (line): ★ Find 2 7/8 − 4/8 .
-  - M: Make 2 7/8 with fraction circles: 2 whole circles and 7 eighth pieces.
-  - M: Take away 4 eighth pieces. Count what is left.
-  - S: Draw 2 7/8 as wholes and parts: 2 squares for the wholes, and a bar in 8 equal parts with 7 shaded.
-  - S: Take away 4/8: cross out 4 eighths, from the end.
+  - M: Make 2 7/8 with fraction strips: 2 whole strips and 7 pieces of 1/8.
+  - M: Take away 4 pieces of 1/8. Count what is left.
+  - S: Draw 2 7/8 in orange: 2 whole bars and a bar in 8 equal parts with 7 shaded.
+  - S: Take away 4/8: cross out 4 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-4** (line): ★★ Cross out 6/8 . Find 2 3/8 − 6/8 .
-  - M: Make 2 3/8 with fraction circles: 2 whole circles and 3 eighth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 6 eighth pieces. Count what is left.
-  - S: Draw 2 3/8 as wholes and parts: 2 squares for the wholes, and a bar in 8 equal parts with 3 shaded.
-  - S: There are not enough shaded eighths to take away 6/8. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 6/8: cross out 6 eighths, from the end.
+  - M: Make 2 3/8 with fraction strips: 2 whole strips and 3 pieces of 1/8.
+  - M: There are not enough pieces. Exchange 1 whole strip for 8 pieces of 1/8.
+  - M: Take away 6 pieces of 1/8. Count what is left.
+  - S: Draw 2 3/8 in orange: 2 whole bars and a bar in 8 equal parts with 3 shaded.
+  - S: There are not enough shaded eighths to take away 6/8. Exchange the last whole bar for 8 eighths.
+  - S: Take away 6/8: cross out 6 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-5** (line): ★★ A plank of wood is 4 2/5 m long. Rashid cuts off 4/5 m. How long is the plank now? The plank is m long.
-  - M: Make 4 2/5 with fraction circles: 4 whole circles and 2 fifth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 5 fifth pieces.
-  - M: Take away 4 fifth pieces. Count what is left.
-  - S: Take away: 4 2/5 − 4/5. Draw 4 2/5 as wholes and parts: 4 squares for the wholes, and a bar in 5 equal parts with 2 shaded.
-  - S: There are not enough shaded fifths to take away 4/5. Break 1 whole into 5 fifths: a new bar with all 5 parts shaded.
-  - S: Take away 4/5: cross out 4 fifths, from the end.
+  - M: Make 4 2/5 with fraction strips: 4 whole strips and 2 pieces of 1/5.
+  - M: There are not enough pieces. Exchange 1 whole strip for 5 pieces of 1/5.
+  - M: Take away 4 pieces of 1/5. Count what is left.
+  - S: Read the story two times.
+  - S: Circle 4 2/5 and 4/5.
+  - S: Draw 4 2/5 in orange: 4 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: There are not enough shaded fifths to take away 4/5. Exchange the last whole bar for 5 fifths.
+  - S: Rashid cuts off 4/5. Cross out 4 fifths.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer in meters.
 
 ## g4-add-to-a-mixed-number
 - **ido-0** (full): Find 2 3/5 + 5.
-  - M: Make 2 3/5 and 5 with fraction circles: whole circles for the wholes, and fifth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 3/5 is 2 wholes and 3 fifths. 5 is 5 wholes.
-  - S: Put the wholes together: 2 + 5. Keep the fifths.
+  - M: Make 2 3/5 and 5 with fraction strips: 2 whole strips and 3 pieces of 1/5, then 5 whole strips.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 3/5 in orange: 2 whole bars and a bar in 5 equal parts with 3 shaded.
+  - S: Draw 5 under it in green: 5 whole bars, each in 5 equal parts.
+  - S: Put the whole bars together. Keep the shaded fifths.
   - S: So count the wholes and the shaded fifths. Write the answer.
 - **ido-1** (full): Find 4 1/7 + 4/7 .
-  - M: Make 4 1/7 and 4/7 with fraction circles: whole circles for the wholes, and seventh pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 4 1/7 is 4 wholes and 1 seventh. 4/7 is 4 sevenths.
-  - S: Keep the 4 wholes. Put the shaded sevenths together in one bar.
+  - M: Make 4 1/7 and 4/7 with strips: 4 whole strips and a paper strip folded into 7 equal parts with 1 shaded, then a paper strip folded into 7 equal parts with 4 shaded.
+  - M: Put the whole strips together and the shaded parts together. Count the wholes and the parts.
+  - S: Draw 4 1/7 in orange: 4 whole bars and a bar in 7 equal parts with 1 shaded.
+  - S: Draw 4/7 under it in green: a bar in 7 equal parts with 4 shaded.
+  - S: Keep the 4 whole bars. Put the shaded sevenths together in one bar.
   - S: So count the wholes and the shaded sevenths. Write the answer.
 - **ido-2** (full): Find 2 1/3 + 5/9 .
-  - M: Make 2 1/3 and 5/9 with fraction circles: whole circles for the wholes, and third and ninth pieces for the parts.
-  - M: Cover each third piece with ninth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/3 is 2 wholes and 1 third. 5/9 is 5 ninths.
-  - S: The parts are not the same size. Make the denominators the same: 9. Split each third into 3 equal parts. Now all the parts are ninths.
-  - S: Keep the 2 wholes. Put the shaded ninths together in one bar.
+  - M: Make 2 1/3 and 5/9 with strips: 2 whole strips and a paper strip folded into 3 equal parts with 1 shaded, then a paper strip folded into 9 equal parts with 5 shaded.
+  - M: Fold each part of the 1/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: Put the whole strips together and the shaded parts together. Count the wholes and the parts.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Draw 5/9 under it in green: a bar in 9 equal parts with 5 shaded.
+  - S: Split each third into 3 equal parts. Now all the parts are ninths.
+  - S: Keep the 2 whole bars. Put the shaded ninths together in one bar.
   - S: So count the wholes and the shaded ninths. Write the answer.
 - **wedo-0** (full): Find 3 2/5 + 4.
-  - M: Make 3 2/5 and 4 with fraction circles: whole circles for the wholes, and fifth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 2/5 is 3 wholes and 2 fifths. 4 is 4 wholes.
-  - S: Put the wholes together: 3 + 4. Keep the fifths.
+  - M: Make 3 2/5 and 4 with fraction strips: 3 whole strips and 2 pieces of 1/5, then 4 whole strips.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 3 2/5 in orange: 3 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Draw 4 under it in green: 4 whole bars, each in 5 equal parts.
+  - S: Put the whole bars together. Keep the shaded fifths.
   - S: So count the wholes and the shaded fifths. Write the answer.
 - **wedo-1** (line): Find 1 3/8 + 4/8 .
-  - M: Make 1 3/8 and 4/8 with fraction circles: whole circles for the wholes, and eighth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 3/8 is 1 whole and 3 eighths. 4/8 is 4 eighths.
-  - S: Keep the 1 whole. Put the shaded eighths together in one bar.
+  - M: Make 1 3/8 and 4/8 with fraction strips: 1 whole strip and 3 pieces of 1/8, then 4 pieces of 1/8.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 3/8 in orange: 1 whole bar and a bar in 8 equal parts with 3 shaded.
+  - S: Draw 4/8 under it in green: a bar in 8 equal parts with 4 shaded.
+  - S: Keep the 1 whole bar. Put the shaded eighths together in one bar.
   - S: So count the wholes and the shaded eighths. Write the answer.
 - **wedo-2** (line): Find 5 3/10 + 1/5 .
-  - M: Make 5 3/10 and 1/5 with fraction circles: whole circles for the wholes, and tenth and fifth pieces for the parts.
-  - M: Cover each fifth piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 5 3/10 is 5 wholes and 3 tenths. 1/5 is 1 fifth.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each fifth into 2 equal parts. Now all the parts are tenths.
-  - S: Keep the 5 wholes. Put the shaded tenths together in one bar.
+  - M: Make 5 3/10 and 1/5 with fraction strips: 5 whole strips and 3 pieces of 1/10, then 1 piece of 1/5.
+  - M: Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 5 3/10 in orange: 5 whole bars and a bar in 10 equal parts with 3 shaded.
+  - S: Draw 1/5 under it in green: a bar in 5 equal parts with 1 shaded.
+  - S: Split each fifth into 2 equal parts. Now all the parts are tenths.
+  - S: Keep the 5 whole bars. Put the shaded tenths together in one bar.
   - S: So count the wholes and the shaded tenths. Write the answer.
 - **youdo-0** (line): ★ Find 1 1/4 + 2.
-  - M: Make 1 1/4 and 2 with fraction circles: whole circles for the wholes, and fourth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/4 is 1 whole and 1 fourth. 2 is 2 wholes.
-  - S: Put the wholes together: 1 + 2. Keep the fourths.
+  - M: Make 1 1/4 and 2 with fraction strips: 1 whole strip and 1 piece of 1/4, then 2 whole strips.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/4 in orange: 1 whole bar and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 2 under it in green: 2 whole bars, each in 4 equal parts.
+  - S: Put the whole bars together. Keep the shaded fourths.
   - S: So count the wholes and the shaded fourths. Write the answer.
 - **youdo-1** (line): ★ Find 2 2/6 + 3/6 .
-  - M: Make 2 2/6 and 3/6 with fraction circles: whole circles for the wholes, and sixth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 2/6 is 2 wholes and 2 sixths. 3/6 is 3 sixths.
-  - S: Keep the 2 wholes. Put the shaded sixths together in one bar.
+  - M: Make 2 2/6 and 3/6 with fraction strips: 2 whole strips and 2 pieces of 1/6, then 3 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 2/6 in orange: 2 whole bars and a bar in 6 equal parts with 2 shaded.
+  - S: Draw 3/6 under it in green: a bar in 6 equal parts with 3 shaded.
+  - S: Keep the 2 whole bars. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
 - **youdo-3** (line): ★★ Find 1 1/4 + 3/8 .
-  - M: Make 1 1/4 and 3/8 with fraction circles: whole circles for the wholes, and fourth and eighth pieces for the parts.
-  - M: Cover each fourth piece with eighth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/4 is 1 whole and 1 fourth. 3/8 is 3 eighths.
-  - S: The parts are not the same size. Make the denominators the same: 8. Split each fourth into 2 equal parts. Now all the parts are eighths.
-  - S: Keep the 1 whole. Put the shaded eighths together in one bar.
+  - M: Make 1 1/4 and 3/8 with fraction strips: 1 whole strip and 1 piece of 1/4, then 3 pieces of 1/8.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/4 in orange: 1 whole bar and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 3/8 under it in green: a bar in 8 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now all the parts are eighths.
+  - S: Keep the 1 whole bar. Put the shaded eighths together in one bar.
   - S: So count the wholes and the shaded eighths. Write the answer.
 - **youdo-6** (line): ★★★ Find 1 2/3 + 5/6 .
-  - M: Make 1 2/3 and 5/6 with fraction circles: whole circles for the wholes, and third and sixth pieces for the parts.
-  - M: Cover each third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 2/3 is 1 whole and 2 thirds. 5/6 is 5 sixths.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Keep the 1 whole. Put the shaded sixths together in one bar, and go on in a new bar.
-  - S: A full bar of sixths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded sixths that are left. Write the answer.
+  - M: Make 1 2/3 and 5/6 with fraction strips: 1 whole strip and 2 pieces of 1/3, then 5 pieces of 1/6.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 1 2/3 in orange: 1 whole bar and a bar in 3 equal parts with 2 shaded.
+  - S: Draw 5/6 under it in green: a bar in 6 equal parts with 5 shaded.
+  - S: Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Keep the 1 whole bar. Put the shaded sixths together in one bar, and go on in a new bar.
+  - S: A full bar of sixths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded sixths that are left. Write the answer.
 - **exit-0** (pill): Find 3 4/7 + 2/7 .
-  - M: Make 3 4/7 and 2/7 with fraction circles: whole circles for the wholes, and seventh pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 4/7 is 3 wholes and 4 sevenths. 2/7 is 2 sevenths.
-  - S: Keep the 3 wholes. Put the shaded sevenths together in one bar.
+  - M: Make 3 4/7 and 2/7 with strips: 3 whole strips and a paper strip folded into 7 equal parts with 4 shaded, then a paper strip folded into 7 equal parts with 2 shaded.
+  - M: Put the whole strips together and the shaded parts together. Count the wholes and the parts.
+  - S: Draw 3 4/7 in orange: 3 whole bars and a bar in 7 equal parts with 4 shaded.
+  - S: Draw 2/7 under it in green: a bar in 7 equal parts with 2 shaded.
+  - S: Keep the 3 whole bars. Put the shaded sevenths together in one bar.
   - S: So count the wholes and the shaded sevenths. Write the answer.
 - **exit-1** (pill): Find 2 1/3 + 4/9 .
-  - M: Make 2 1/3 and 4/9 with fraction circles: whole circles for the wholes, and third and ninth pieces for the parts.
-  - M: Cover each third piece with ninth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/3 is 2 wholes and 1 third. 4/9 is 4 ninths.
-  - S: The parts are not the same size. Make the denominators the same: 9. Split each third into 3 equal parts. Now all the parts are ninths.
-  - S: Keep the 2 wholes. Put the shaded ninths together in one bar.
+  - M: Make 2 1/3 and 4/9 with strips: 2 whole strips and a paper strip folded into 3 equal parts with 1 shaded, then a paper strip folded into 9 equal parts with 4 shaded.
+  - M: Fold each part of the 1/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: Put the whole strips together and the shaded parts together. Count the wholes and the parts.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Draw 4/9 under it in green: a bar in 9 equal parts with 4 shaded.
+  - S: Split each third into 3 equal parts. Now all the parts are ninths.
+  - S: Keep the 2 whole bars. Put the shaded ninths together in one bar.
   - S: So count the wholes and the shaded ninths. Write the answer.
 - **youdo-2** (line): ★ Find 3 1/5 + 2/5 .
-  - M: Make 3 1/5 and 2/5 with fraction circles: whole circles for the wholes, and fifth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 1/5 is 3 wholes and 1 fifth. 2/5 is 2 fifths.
-  - S: Keep the 3 wholes. Put the shaded fifths together in one bar.
+  - M: Make 3 1/5 and 2/5 with fraction strips: 3 whole strips and 1 piece of 1/5, then 2 pieces of 1/5.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 3 1/5 in orange: 3 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: Draw 2/5 under it in green: a bar in 5 equal parts with 2 shaded.
+  - S: Keep the 3 whole bars. Put the shaded fifths together in one bar.
   - S: So count the wholes and the shaded fifths. Write the answer.
 - **youdo-4** (line): ★★ Find 6 1/3 + 1/6 .
-  - M: Make 6 1/3 and 1/6 with fraction circles: whole circles for the wholes, and third and sixth pieces for the parts.
-  - M: Cover each third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 6 1/3 is 6 wholes and 1 third. 1/6 is 1 sixth.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Keep the 6 wholes. Put the shaded sixths together in one bar.
+  - M: Make 6 1/3 and 1/6 with fraction strips: 6 whole strips and 1 piece of 1/3, then 1 piece of 1/6.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 6 1/3 in orange: 6 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Draw 1/6 under it in green: a bar in 6 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Keep the 6 whole bars. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
 - **youdo-5** (line): ★★ Sara runs 2 1/2 km. Then Sara runs 1/4 km more. Find how far Sara runs.
-  - M: Make 2 1/2 and 1/4 with fraction circles: whole circles for the wholes, and half and fourth pieces for the parts.
-  - M: Cover each half piece with fourth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Add: 2 1/2 + 1/4. Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/2 is 2 wholes and 1 half. 1/4 is 1 fourth.
-  - S: The parts are not the same size. Make the denominators the same: 4. Split each half into 2 equal parts. Now all the parts are fourths.
-  - S: Keep the 2 wholes. Put the shaded fourths together in one bar.
+  - M: Make 2 1/2 and 1/4 with fraction strips: 2 whole strips and 1 piece of 1/2, then 1 piece of 1/4.
+  - M: Exchange each 1/2 piece for 2 pieces of 1/4.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Read the story two times.
+  - S: Circle 2 1/2 and 1/4.
+  - S: Draw 2 1/2 in orange and 1/4 under it in green, as whole bars and parts.
+  - S: Split each half into 2 equal parts. Now all the parts are fourths.
+  - S: Keep the 2 whole bars. Put the shaded fourths together in one bar.
   - S: So count the wholes and the shaded fourths. Write the answer in km.
 
 ## g4-add-two-mixed-numbers
 - **pre-0** (quick): 4 1/3 + 2 =
-  - S: Draw 4 1/3 and 2 as wholes and parts. Put the wholes together and the parts together.
+  - S: Draw 4 1/3 and 2 more whole bars. Count the whole bars. The thirds stay.
 - **ido-0** (full): Find 2 1/5 + 3 3/5 .
-  - M: Make 2 1/5 and 3 3/5 with fraction circles: whole circles for the wholes, and fifth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/5 is 2 wholes and 1 fifth. 3 3/5 is 3 wholes and 3 fifths.
-  - S: Put the wholes together: 2 + 3. Put the shaded fifths together in one bar.
+  - M: Make 2 1/5 and 3 3/5 with fraction strips: 2 whole strips and 1 piece of 1/5, then 3 whole strips and 3 pieces of 1/5.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 1/5 in orange: 2 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: Draw 3 3/5 under it in green: 3 whole bars and a bar in 5 equal parts with 3 shaded.
+  - S: Put the whole bars together. Put the shaded fifths together in one bar.
   - S: So count the wholes and the shaded fifths. Write the answer.
 - **ido-1** (full): Find 1 2/3 + 2 7/9 .
-  - M: Make 1 2/3 and 2 7/9 with fraction circles: whole circles for the wholes, and third and ninth pieces for the parts.
-  - M: Cover each third piece with ninth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 2/3 is 1 whole and 2 thirds. 2 7/9 is 2 wholes and 7 ninths.
-  - S: The parts are not the same size. Make the denominators the same: 9. Split each third into 3 equal parts. Now all the parts are ninths.
-  - S: Put the wholes together: 1 + 2. Put the shaded ninths together in one bar, and go on in a new bar.
-  - S: A full bar of ninths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded ninths that are left. Write the answer.
+  - M: Make 1 2/3 and 2 7/9 with strips: 1 whole strip and a paper strip folded into 3 equal parts with 2 shaded, then 2 whole strips and a paper strip folded into 9 equal parts with 7 shaded.
+  - M: Fold each part of the 2/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: Put the whole strips together and the shaded parts together. The parts fill a whole strip: count them as 1 more whole. Count the wholes and the parts.
+  - S: Draw 1 2/3 in orange: 1 whole bar and a bar in 3 equal parts with 2 shaded.
+  - S: Draw 2 7/9 under it in green: 2 whole bars and a bar in 9 equal parts with 7 shaded.
+  - S: Split each third into 3 equal parts. Now all the parts are ninths.
+  - S: Put the whole bars together. Put the shaded ninths together in one bar, and go on in a new bar.
+  - S: A full bar of ninths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded ninths that are left. Write the answer.
 - **ido-2** (full): Find 1 4/5 + 2 3/10 .
-  - M: Make 1 4/5 and 2 3/10 with fraction circles: whole circles for the wholes, and fifth and tenth pieces for the parts.
-  - M: Cover each fifth piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 4/5 is 1 whole and 4 fifths. 2 3/10 is 2 wholes and 3 tenths.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each fifth into 2 equal parts. Now all the parts are tenths.
-  - S: Put the wholes together: 1 + 2. Put the shaded tenths together in one bar, and go on in a new bar.
-  - S: A full bar of tenths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded tenths that are left. Write the answer.
+  - M: Make 1 4/5 and 2 3/10 with fraction strips: 1 whole strip and 4 pieces of 1/5, then 2 whole strips and 3 pieces of 1/10.
+  - M: Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 1 4/5 in orange: 1 whole bar and a bar in 5 equal parts with 4 shaded.
+  - S: Draw 2 3/10 under it in green: 2 whole bars and a bar in 10 equal parts with 3 shaded.
+  - S: Split each fifth into 2 equal parts. Now all the parts are tenths.
+  - S: Put the whole bars together. Put the shaded tenths together in one bar, and go on in a new bar.
+  - S: A full bar of tenths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded tenths that are left. Write the answer.
 - **wedo-0** (full): Find 1 1/4 + 2 2/4 .
-  - M: Make 1 1/4 and 2 2/4 with fraction circles: whole circles for the wholes, and fourth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/4 is 1 whole and 1 fourth. 2 2/4 is 2 wholes and 2 fourths.
-  - S: Put the wholes together: 1 + 2. Put the shaded fourths together in one bar.
+  - M: Make 1 1/4 and 2 2/4 with fraction strips: 1 whole strip and 1 piece of 1/4, then 2 whole strips and 2 pieces of 1/4.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/4 in orange: 1 whole bar and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 2 2/4 under it in green: 2 whole bars and a bar in 4 equal parts with 2 shaded.
+  - S: Put the whole bars together. Put the shaded fourths together in one bar.
   - S: So count the wholes and the shaded fourths. Write the answer.
 - **wedo-1** (line): Find 3 1/6 + 1 1/3 .
-  - M: Make 3 1/6 and 1 1/3 with fraction circles: whole circles for the wholes, and sixth and third pieces for the parts.
-  - M: Cover each third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 1/6 is 3 wholes and 1 sixth. 1 1/3 is 1 whole and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Put the wholes together: 3 + 1. Put the shaded sixths together in one bar.
+  - M: Make 3 1/6 and 1 1/3 with fraction strips: 3 whole strips and 1 piece of 1/6, then 1 whole strip and 1 piece of 1/3.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 3 1/6 in orange: 3 whole bars and a bar in 6 equal parts with 1 shaded.
+  - S: Draw 1 1/3 under it in green: 1 whole bar and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Put the whole bars together. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
 - **wedo-2** (line): Find 2 3/4 + 1 3/4 .
-  - M: Make 2 3/4 and 1 3/4 with fraction circles: whole circles for the wholes, and fourth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 3/4 is 2 wholes and 3 fourths. 1 3/4 is 1 whole and 3 fourths.
-  - S: Put the wholes together: 2 + 1. Put the shaded fourths together in one bar, and go on in a new bar.
-  - S: A full bar of fourths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded fourths that are left. Write the answer.
+  - M: Make 2 3/4 and 1 3/4 with fraction strips: 2 whole strips and 3 pieces of 1/4, then 1 whole strip and 3 pieces of 1/4.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 2 3/4 in orange: 2 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Draw 1 3/4 under it in green: 1 whole bar and a bar in 4 equal parts with 3 shaded.
+  - S: Put the whole bars together. Put the shaded fourths together in one bar, and go on in a new bar.
+  - S: A full bar of fourths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded fourths that are left. Write the answer.
 - **youdo-0** (line): ★ Find 1 1/3 + 2 1/3 .
-  - M: Make 1 1/3 and 2 1/3 with fraction circles: whole circles for the wholes, and third pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/3 is 1 whole and 1 third. 2 1/3 is 2 wholes and 1 third.
-  - S: Put the wholes together: 1 + 2. Put the shaded thirds together in one bar.
+  - M: Make 1 1/3 and 2 1/3 with fraction strips: 1 whole strip and 1 piece of 1/3, then 2 whole strips and 1 piece of 1/3.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/3 in orange: 1 whole bar and a bar in 3 equal parts with 1 shaded.
+  - S: Draw 2 1/3 under it in green: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Put the whole bars together. Put the shaded thirds together in one bar.
   - S: So count the wholes and the shaded thirds. Write the answer.
 - **youdo-3** (line): ★★ Find 2 1/4 + 1 3/8 .
-  - M: Make 2 1/4 and 1 3/8 with fraction circles: whole circles for the wholes, and fourth and eighth pieces for the parts.
-  - M: Cover each fourth piece with eighth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/4 is 2 wholes and 1 fourth. 1 3/8 is 1 whole and 3 eighths.
-  - S: The parts are not the same size. Make the denominators the same: 8. Split each fourth into 2 equal parts. Now all the parts are eighths.
-  - S: Put the wholes together: 2 + 1. Put the shaded eighths together in one bar.
+  - M: Make 2 1/4 and 1 3/8 with fraction strips: 2 whole strips and 1 piece of 1/4, then 1 whole strip and 3 pieces of 1/8.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 1/4 in orange: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 1 3/8 under it in green: 1 whole bar and a bar in 8 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now all the parts are eighths.
+  - S: Put the whole bars together. Put the shaded eighths together in one bar.
   - S: So count the wholes and the shaded eighths. Write the answer.
 - **youdo-6** (line): ★★★ Find 2 5/6 + 1 2/3 .
-  - M: Make 2 5/6 and 1 2/3 with fraction circles: whole circles for the wholes, and sixth and third pieces for the parts.
-  - M: Cover each third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 5/6 is 2 wholes and 5 sixths. 1 2/3 is 1 whole and 2 thirds.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Put the wholes together: 2 + 1. Put the shaded sixths together in one bar, and go on in a new bar.
-  - S: A full bar of sixths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded sixths that are left. Write the answer.
+  - M: Make 2 5/6 and 1 2/3 with fraction strips: 2 whole strips and 5 pieces of 1/6, then 1 whole strip and 2 pieces of 1/3.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 2 5/6 in orange: 2 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Draw 1 2/3 under it in green: 1 whole bar and a bar in 3 equal parts with 2 shaded.
+  - S: Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Put the whole bars together. Put the shaded sixths together in one bar, and go on in a new bar.
+  - S: A full bar of sixths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded sixths that are left. Write the answer.
 - **exit-0** (pill): Find 2 2/5 + 2 3/10 .
-  - M: Make 2 2/5 and 2 3/10 with fraction circles: whole circles for the wholes, and fifth and tenth pieces for the parts.
-  - M: Cover each fifth piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 2/5 is 2 wholes and 2 fifths. 2 3/10 is 2 wholes and 3 tenths.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each fifth into 2 equal parts. Now all the parts are tenths.
-  - S: Put the wholes together: 2 + 2. Put the shaded tenths together in one bar.
+  - M: Make 2 2/5 and 2 3/10 with fraction strips: 2 whole strips and 2 pieces of 1/5, then 2 whole strips and 3 pieces of 1/10.
+  - M: Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 2/5 in orange: 2 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Draw 2 3/10 under it in green: 2 whole bars and a bar in 10 equal parts with 3 shaded.
+  - S: Split each fifth into 2 equal parts. Now all the parts are tenths.
+  - S: Put the whole bars together. Put the shaded tenths together in one bar.
   - S: So count the wholes and the shaded tenths. Write the answer.
 - **exit-1** (pill): Find 3 2/3 + 2 7/12 .
-  - M: Make 3 2/3 and 2 7/12 with fraction circles: whole circles for the wholes, and third and twelfth pieces for the parts.
-  - M: Cover each third piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 2/3 is 3 wholes and 2 thirds. 2 7/12 is 2 wholes and 7 twelfths.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each third into 4 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 3 + 2. Put the shaded twelfths together in one bar, and go on in a new bar.
-  - S: A full bar of twelfths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twelfths that are left. Write the answer.
+  - M: Make 3 2/3 and 2 7/12 with fraction strips: 3 whole strips and 2 pieces of 1/3, then 2 whole strips and 7 pieces of 1/12.
+  - M: Exchange each 1/3 piece for 4 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 3 2/3 in orange: 3 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Draw 2 7/12 under it in green: 2 whole bars and a bar in 12 equal parts with 7 shaded.
+  - S: Split each third into 4 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar, and go on in a new bar.
+  - S: A full bar of twelfths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twelfths that are left. Write the answer.
 - **youdo-1** (line): ★ Find 2 2/5 + 1 1/5 .
-  - M: Make 2 2/5 and 1 1/5 with fraction circles: whole circles for the wholes, and fifth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 2/5 is 2 wholes and 2 fifths. 1 1/5 is 1 whole and 1 fifth.
-  - S: Put the wholes together: 2 + 1. Put the shaded fifths together in one bar.
+  - M: Make 2 2/5 and 1 1/5 with fraction strips: 2 whole strips and 2 pieces of 1/5, then 1 whole strip and 1 piece of 1/5.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 2/5 in orange: 2 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Draw 1 1/5 under it in green: 1 whole bar and a bar in 5 equal parts with 1 shaded.
+  - S: Put the whole bars together. Put the shaded fifths together in one bar.
   - S: So count the wholes and the shaded fifths. Write the answer.
 - **youdo-2** (line): ★ Find 3 1/8 + 1 4/8 .
-  - M: Make 3 1/8 and 1 4/8 with fraction circles: whole circles for the wholes, and eighth pieces for the parts.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 1/8 is 3 wholes and 1 eighth. 1 4/8 is 1 whole and 4 eighths.
-  - S: Put the wholes together: 3 + 1. Put the shaded eighths together in one bar.
+  - M: Make 3 1/8 and 1 4/8 with fraction strips: 3 whole strips and 1 piece of 1/8, then 1 whole strip and 4 pieces of 1/8.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 3 1/8 in orange: 3 whole bars and a bar in 8 equal parts with 1 shaded.
+  - S: Draw 1 4/8 under it in green: 1 whole bar and a bar in 8 equal parts with 4 shaded.
+  - S: Put the whole bars together. Put the shaded eighths together in one bar.
   - S: So count the wholes and the shaded eighths. Write the answer.
 - **youdo-4** (line): ★★ Find 4 1/2 + 2 3/10 .
-  - M: Make 4 1/2 and 2 3/10 with fraction circles: whole circles for the wholes, and half and tenth pieces for the parts.
-  - M: Cover each half piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 4 1/2 is 4 wholes and 1 half. 2 3/10 is 2 wholes and 3 tenths.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each half into 5 equal parts. Now all the parts are tenths.
-  - S: Put the wholes together: 4 + 2. Put the shaded tenths together in one bar.
+  - M: Make 4 1/2 and 2 3/10 with fraction strips: 4 whole strips and 1 piece of 1/2, then 2 whole strips and 3 pieces of 1/10.
+  - M: Exchange each 1/2 piece for 5 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 4 1/2 in orange: 4 whole bars and a bar in 2 equal parts with 1 shaded.
+  - S: Draw 2 3/10 under it in green: 2 whole bars and a bar in 10 equal parts with 3 shaded.
+  - S: Split each half into 5 equal parts. Now all the parts are tenths.
+  - S: Put the whole bars together. Put the shaded tenths together in one bar.
   - S: So count the wholes and the shaded tenths. Write the answer.
 - **youdo-5** (line): ★★ A red ribbon is 1 3/4 m. A blue ribbon is 2 1/8 m. Find the total length.
-  - M: Make 1 3/4 and 2 1/8 with fraction circles: whole circles for the wholes, and fourth and eighth pieces for the parts.
-  - M: Cover each fourth piece with eighth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Add: 1 3/4 + 2 1/8. Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 3/4 is 1 whole and 3 fourths. 2 1/8 is 2 wholes and 1 eighth.
-  - S: The parts are not the same size. Make the denominators the same: 8. Split each fourth into 2 equal parts. Now all the parts are eighths.
-  - S: Put the wholes together: 1 + 2. Put the shaded eighths together in one bar.
+  - M: Make 1 3/4 and 2 1/8 with fraction strips: 1 whole strip and 3 pieces of 1/4, then 2 whole strips and 1 piece of 1/8.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Read the story two times.
+  - S: Circle 1 3/4 and 2 1/8.
+  - S: Draw 1 3/4 in orange and 2 1/8 under it in green, as whole bars and parts.
+  - S: Split each fourth into 2 equal parts. Now all the parts are eighths.
+  - S: Put the whole bars together. Put the shaded eighths together in one bar.
   - S: So count the wholes and the shaded eighths. Write the answer in meters.
 
 ## g4-subtract-from-a-mixed-number
 - **ido-0** (full): Find 2 1/3 − 1/12 .
-  - M: Make 2 1/3 with fraction circles: 2 whole circles and 1 third piece.
-  - M: Cover each third piece with twelfth pieces.
-  - M: Take away 1 twelfth piece. Count what is left.
-  - S: Draw 2 1/3 as wholes and parts: 2 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Make the denominators the same: 12. Split each third into 4 equal parts. Now the bar is in twelfths.
-  - S: Take away 1/12: cross out 1 twelfth, from the end.
+  - M: Make 2 1/3 with fraction strips: 2 whole strips and 1 piece of 1/3.
+  - M: Exchange each 1/3 piece for 4 pieces of 1/12.
+  - M: Take away 1 piece of 1/12. Count what is left.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 4 equal parts. Now 2 1/3 is in twelfths.
+  - S: Take away 1/12: cross out 1 twelfth.
   - S: So count the wholes and the shaded twelfths that are not crossed out. Write the answer.
 - **ido-1** (full): Find 2 1/3 − 1.
-  - M: Make 2 1/3 with fraction circles: 2 whole circles and 1 third piece.
-  - M: Take away 1 whole circle. Count what is left.
-  - S: Draw 2 1/3 as wholes and parts: 2 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Take away 1: cross out 1 whole square, from the end.
+  - M: Make 2 1/3 with fraction strips: 2 whole strips and 1 piece of 1/3.
+  - M: Take away 1 whole strip. Count what is left.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Take away 1: cross out 1 whole bar.
   - S: So count the wholes and the shaded thirds that are not crossed out. Write the answer.
 - **ido-2** (full): Rashid finds 1 3/4 − 5/8 . Find the answer.
-  - M: Make 1 3/4 with fraction circles: 1 whole circle and 3 fourth pieces.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: Take away 5 eighth pieces. Count what is left.
-  - S: Draw 1 3/4 as wholes and parts: a square for the whole, and a bar in 4 equal parts with 3 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: Take away 5/8: cross out 5 eighths, from the end.
+  - M: Make 1 3/4 with fraction strips: 1 whole strip and 3 pieces of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Take away 5 pieces of 1/8. Count what is left.
+  - S: Draw 1 3/4 in orange: 1 whole bar and a bar in 4 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now 1 3/4 is in eighths.
+  - S: Take away 5/8: cross out 5 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **wedo-0** (full): Find 3 4/5 − 2.
-  - M: Make 3 4/5 with fraction circles: 3 whole circles and 4 fifth pieces.
-  - M: Take away 2 whole circles. Count what is left.
-  - S: Draw 3 4/5 as wholes and parts: 3 squares for the wholes, and a bar in 5 equal parts with 4 shaded.
-  - S: Take away 2: cross out 2 whole squares, from the end.
+  - M: Make 3 4/5 with fraction strips: 3 whole strips and 4 pieces of 1/5.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 3 4/5 in orange: 3 whole bars and a bar in 5 equal parts with 4 shaded.
+  - S: Take away 2: cross out 2 whole bars.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **wedo-1** (line): Find 2 4/5 − 1/5 .
-  - M: Make 2 4/5 with fraction circles: 2 whole circles and 4 fifth pieces.
-  - M: Take away 1 fifth piece. Count what is left.
-  - S: Draw 2 4/5 as wholes and parts: 2 squares for the wholes, and a bar in 5 equal parts with 4 shaded.
-  - S: Take away 1/5: cross out 1 fifth, from the end.
+  - M: Make 2 4/5 with fraction strips: 2 whole strips and 4 pieces of 1/5.
+  - M: Take away 1 piece of 1/5. Count what is left.
+  - S: Draw 2 4/5 in orange: 2 whole bars and a bar in 5 equal parts with 4 shaded.
+  - S: Take away 1/5: cross out 1 fifth.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **wedo-2** (line): Find 3 1/2 − 3/10 .
-  - M: Make 3 1/2 with fraction circles: 3 whole circles and 1 half piece.
-  - M: Cover each half piece with tenth pieces.
-  - M: Take away 3 tenth pieces. Count what is left.
-  - S: Draw 3 1/2 as wholes and parts: 3 squares for the wholes, and a bar in 2 equal parts with 1 shaded.
-  - S: Make the denominators the same: 10. Split each half into 5 equal parts. Now the bar is in tenths.
-  - S: Take away 3/10: cross out 3 tenths, from the end.
+  - M: Make 3 1/2 with fraction strips: 3 whole strips and 1 piece of 1/2.
+  - M: Exchange each 1/2 piece for 5 pieces of 1/10.
+  - M: Take away 3 pieces of 1/10. Count what is left.
+  - S: Draw 3 1/2 in orange: 3 whole bars and a bar in 2 equal parts with 1 shaded.
+  - S: Split each half into 5 equal parts. Now 3 1/2 is in tenths.
+  - S: Take away 3/10: cross out 3 tenths.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer.
 - **youdo-0** (line): ★ Find 3 2/5 − 1.
-  - M: Make 3 2/5 with fraction circles: 3 whole circles and 2 fifth pieces.
-  - M: Take away 1 whole circle. Count what is left.
-  - S: Draw 3 2/5 as wholes and parts: 3 squares for the wholes, and a bar in 5 equal parts with 2 shaded.
-  - S: Take away 1: cross out 1 whole square, from the end.
+  - M: Make 3 2/5 with fraction strips: 3 whole strips and 2 pieces of 1/5.
+  - M: Take away 1 whole strip. Count what is left.
+  - S: Draw 3 2/5 in orange: 3 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Take away 1: cross out 1 whole bar.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **youdo-3** (line): ★★ Find 3 7/10 − 2/5 .
-  - M: Make 3 7/10 with fraction circles: 3 whole circles and 7 tenth pieces.
-  - M: Take away the tenth pieces that cover 2/5. Count what is left.
-  - S: Draw 3 7/10 as wholes and parts: 3 squares for the wholes, and a bar in 10 equal parts with 7 shaded.
-  - S: Make the denominators the same: 10. In 2/5, split each fifth into 2 equal parts too.
-  - S: Take away 2/5: cross out the tenths that make 2/5, from the end.
+  - M: Make 3 7/10 with fraction strips: 3 whole strips and 7 pieces of 1/10.
+  - M: Make 2/5 under it with 2 pieces of 1/5. Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: Take away as many 1/10 pieces as the 2/5 row has. Count what is left.
+  - S: Draw 3 7/10 in orange: 3 whole bars and a bar in 10 equal parts with 7 shaded.
+  - S: Draw 2/5 on its own bar, in green. Split each fifth into 2 equal parts.
+  - S: Count the shaded tenths in the 2/5 bar. Cross out that many tenths in 3 7/10.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer.
 - **exit-0** (pill): Find 3 4/5 − 2.
-  - M: Make 3 4/5 with fraction circles: 3 whole circles and 4 fifth pieces.
-  - M: Take away 2 whole circles. Count what is left.
-  - S: Draw 3 4/5 as wholes and parts: 3 squares for the wholes, and a bar in 5 equal parts with 4 shaded.
-  - S: Take away 2: cross out 2 whole squares, from the end.
+  - M: Make 3 4/5 with fraction strips: 3 whole strips and 4 pieces of 1/5.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 3 4/5 in orange: 3 whole bars and a bar in 5 equal parts with 4 shaded.
+  - S: Take away 2: cross out 2 whole bars.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **exit-1** (pill): Find 2 2/3 − 1/6 .
-  - M: Make 2 2/3 with fraction circles: 2 whole circles and 2 third pieces.
-  - M: Cover each third piece with sixth pieces.
-  - M: Take away 1 sixth piece. Count what is left.
-  - S: Draw 2 2/3 as wholes and parts: 2 squares for the wholes, and a bar in 3 equal parts with 2 shaded.
-  - S: Make the denominators the same: 6. Split each third into 2 equal parts. Now the bar is in sixths.
-  - S: Take away 1/6: cross out 1 sixth, from the end.
+  - M: Make 2 2/3 with fraction strips: 2 whole strips and 2 pieces of 1/3.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Take away 1 piece of 1/6. Count what is left.
+  - S: Draw 2 2/3 in orange: 2 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Split each third into 2 equal parts. Now 2 2/3 is in sixths.
+  - S: Take away 1/6: cross out 1 sixth.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **youdo-1** (line): ★ Find 2 3/4 − 1/4 .
-  - M: Make 2 3/4 with fraction circles: 2 whole circles and 3 fourth pieces.
-  - M: Take away 1 fourth piece. Count what is left.
-  - S: Draw 2 3/4 as wholes and parts: 2 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Take away 1/4: cross out 1 fourth, from the end.
+  - M: Make 2 3/4 with fraction strips: 2 whole strips and 3 pieces of 1/4.
+  - M: Take away 1 piece of 1/4. Count what is left.
+  - S: Draw 2 3/4 in orange: 2 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Take away 1/4: cross out 1 fourth.
   - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
+- **youdo-2** (line): ★ Find 4 5/6 − 2. Circle the answer. 2 5/6 4 3/6 2 3/6
+  - M: Make 4 5/6 with fraction strips: 4 whole strips and 5 pieces of 1/6.
+  - M: Take away 2 whole strips. Count what is left.
+  - S: Draw 4 5/6 in orange: 4 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Take away 2: cross out 2 whole bars.
+  - S: So count the wholes and the shaded sixths that are not crossed out. Circle the answer.
 - **youdo-4** (line): ★★ Find 3 5/6 − 1/3 .
-  - M: Make 3 5/6 with fraction circles: 3 whole circles and 5 sixth pieces.
-  - M: Take away the sixth pieces that cover 1/3. Count what is left.
-  - S: Draw 3 5/6 as wholes and parts: 3 squares for the wholes, and a bar in 6 equal parts with 5 shaded.
-  - S: Make the denominators the same: 6. In 1/3, split each third into 2 equal parts too.
-  - S: Take away 1/3: cross out the sixths that make 1/3, from the end.
+  - M: Make 3 5/6 with fraction strips: 3 whole strips and 5 pieces of 1/6.
+  - M: Make 1/3 under it with 1 piece of 1/3. Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Take away as many 1/6 pieces as the 1/3 row has. Count what is left.
+  - S: Draw 3 5/6 in orange: 3 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Draw 1/3 on its own bar, in green. Split each third into 2 equal parts.
+  - S: Count the shaded sixths in the 1/3 bar. Cross out that many sixths in 3 5/6.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **youdo-5** (line): ★★ A bag has 5 3/4 kg of rice. Ali uses 1/8 kg. Find how much is left.
-  - M: Make 5 3/4 with fraction circles: 5 whole circles and 3 fourth pieces.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: Take away 1 eighth piece. Count what is left.
-  - S: Take away: 5 3/4 − 1/8. Draw 5 3/4 as wholes and parts: 5 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: Take away 1/8: cross out 1 eighth, from the end.
+  - M: Make 5 3/4 with fraction strips: 5 whole strips and 3 pieces of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Take away 1 piece of 1/8. Count what is left.
+  - S: Read the story two times.
+  - S: Circle 5 3/4 and 1/8.
+  - S: Draw 5 3/4 in orange: 5 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now 5 3/4 is in eighths.
+  - S: Ali uses 1/8. Cross out 1 eighth.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer in kg.
 
 ## g4-subtract-from-a-mixed-number-breaking-the-whole
+- **ido-0** (full): Esraa says 2 1/4 − 5/12 is impossible. Find 2 1/4 − 5/12 .
+  - M: Make 2 1/4 with fraction strips: 2 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12.
+  - M: There are not enough pieces. Exchange 1 whole strip for 12 pieces of 1/12.
+  - M: Take away 5 pieces of 1/12. Count what is left.
+  - S: Draw 2 1/4 in orange: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each fourth into 3 equal parts. Now 2 1/4 is in twelfths.
+  - S: There are not enough shaded twelfths to take away 5/12. Exchange the last whole bar for 12 twelfths.
+  - S: Take away 5/12: cross out 5 twelfths.
+  - S: So count the wholes and the shaded twelfths that are not crossed out. Write the answer.
 - **ido-1** (full): Find 2 1/5 − 7/10 .
-  - M: Make 2 1/5 with fraction circles: 2 whole circles and 1 fifth piece.
-  - M: Cover each fifth piece with tenth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 10 tenth pieces.
-  - M: Take away 7 tenth pieces. Count what is left.
-  - S: Draw 2 1/5 as wholes and parts: 2 squares for the wholes, and a bar in 5 equal parts with 1 shaded.
-  - S: Make the denominators the same: 10. Split each fifth into 2 equal parts. Now the bar is in tenths.
-  - S: There are not enough shaded tenths to take away 7/10. Break 1 whole into 10 tenths: a new bar with all 10 parts shaded.
-  - S: Take away 7/10: cross out 7 tenths, from the end.
+  - M: Make 2 1/5 with fraction strips: 2 whole strips and 1 piece of 1/5.
+  - M: Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: There are not enough pieces. Exchange 1 whole strip for 10 pieces of 1/10.
+  - M: Take away 7 pieces of 1/10. Count what is left.
+  - S: Draw 2 1/5 in orange: 2 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: Split each fifth into 2 equal parts. Now 2 1/5 is in tenths.
+  - S: There are not enough shaded tenths to take away 7/10. Exchange the last whole bar for 10 tenths.
+  - S: Take away 7/10: cross out 7 tenths.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer.
 - **ido-2** (full): Find 3 1/6 − 5/6 .
-  - M: Make 3 1/6 with fraction circles: 3 whole circles and 1 sixth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 6 sixth pieces.
-  - M: Take away 5 sixth pieces. Count what is left.
-  - S: Draw 3 1/6 as wholes and parts: 3 squares for the wholes, and a bar in 6 equal parts with 1 shaded.
-  - S: There are not enough shaded sixths to take away 5/6. Break 1 whole into 6 sixths: a new bar with all 6 parts shaded.
-  - S: Take away 5/6: cross out 5 sixths, from the end.
+  - M: Make 3 1/6 with fraction strips: 3 whole strips and 1 piece of 1/6.
+  - M: There are not enough pieces. Exchange 1 whole strip for 6 pieces of 1/6.
+  - M: Take away 5 pieces of 1/6. Count what is left.
+  - S: Draw 3 1/6 in orange: 3 whole bars and a bar in 6 equal parts with 1 shaded.
+  - S: There are not enough shaded sixths to take away 5/6. Exchange the last whole bar for 6 sixths.
+  - S: Take away 5/6: cross out 5 sixths.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **wedo-0** (full): Find 2 1/6 − 2/3 .
-  - M: Make 2 1/6 with fraction circles: 2 whole circles and 1 sixth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 6 sixth pieces.
-  - M: Take away the sixth pieces that cover 2/3. Count what is left.
-  - S: Draw 2 1/6 as wholes and parts: 2 squares for the wholes, and a bar in 6 equal parts with 1 shaded.
-  - S: Make the denominators the same: 6. In 2/3, split each third into 2 equal parts too.
-  - S: There are not enough shaded sixths to take away 2/3. Break 1 whole into 6 sixths: a new bar with all 6 parts shaded.
-  - S: Take away 2/3: cross out the sixths that make 2/3, from the end.
+  - M: Make 2 1/6 with fraction strips: 2 whole strips and 1 piece of 1/6.
+  - M: There are not enough pieces. Exchange 1 whole strip for 6 pieces of 1/6.
+  - M: Make 2/3 under it with 2 pieces of 1/3. Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Take away as many 1/6 pieces as the 2/3 row has. Count what is left.
+  - S: Draw 2 1/6 in orange: 2 whole bars and a bar in 6 equal parts with 1 shaded.
+  - S: Draw 2/3 on its own bar, in green. Split each third into 2 equal parts.
+  - S: There are not enough shaded sixths to take away 2/3. Exchange the last whole bar for 6 sixths.
+  - S: Count the shaded sixths in the 2/3 bar. Cross out that many sixths in 2 1/6.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **wedo-2** (line): Find 4 1/3 − 5/6 .
-  - M: Make 4 1/3 with fraction circles: 4 whole circles and 1 third piece.
-  - M: Cover each third piece with sixth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 6 sixth pieces.
-  - M: Take away 5 sixth pieces. Count what is left.
-  - S: Draw 4 1/3 as wholes and parts: 4 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Make the denominators the same: 6. Split each third into 2 equal parts. Now the bar is in sixths.
-  - S: There are not enough shaded sixths to take away 5/6. Break 1 whole into 6 sixths: a new bar with all 6 parts shaded.
-  - S: Take away 5/6: cross out 5 sixths, from the end.
+  - M: Make 4 1/3 with fraction strips: 4 whole strips and 1 piece of 1/3.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: There are not enough pieces. Exchange 1 whole strip for 6 pieces of 1/6.
+  - M: Take away 5 pieces of 1/6. Count what is left.
+  - S: Draw 4 1/3 in orange: 4 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Now 4 1/3 is in sixths.
+  - S: There are not enough shaded sixths to take away 5/6. Exchange the last whole bar for 6 sixths.
+  - S: Take away 5/6: cross out 5 sixths.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **youdo-0** (line): ★ Find 2 1/3 − 2/3 .
-  - M: Make 2 1/3 with fraction circles: 2 whole circles and 1 third piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 3 third pieces.
-  - M: Take away 2 third pieces. Count what is left.
-  - S: Draw 2 1/3 as wholes and parts: 2 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: There are not enough shaded thirds to take away 2/3. Break 1 whole into 3 thirds: a new bar with all 3 parts shaded.
-  - S: Take away 2/3: cross out 2 thirds, from the end.
+  - M: Make 2 1/3 with fraction strips: 2 whole strips and 1 piece of 1/3.
+  - M: There are not enough pieces. Exchange 1 whole strip for 3 pieces of 1/3.
+  - M: Take away 2 pieces of 1/3. Count what is left.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: There are not enough shaded thirds to take away 2/3. Exchange the last whole bar for 3 thirds.
+  - S: Take away 2/3: cross out 2 thirds.
   - S: So count the wholes and the shaded thirds that are not crossed out. Write the answer.
 - **youdo-3** (line): ★★ Find 5 1/10 − 8/10 .
-  - M: Make 5 1/10 with fraction circles: 5 whole circles and 1 tenth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 10 tenth pieces.
-  - M: Take away 8 tenth pieces. Count what is left.
-  - S: Draw 5 1/10 as wholes and parts: 5 squares for the wholes, and a bar in 10 equal parts with 1 shaded.
-  - S: There are not enough shaded tenths to take away 8/10. Break 1 whole into 10 tenths: a new bar with all 10 parts shaded.
-  - S: Take away 8/10: cross out 8 tenths, from the end.
+  - M: Make 5 1/10 with fraction strips: 5 whole strips and 1 piece of 1/10.
+  - M: There are not enough pieces. Exchange 1 whole strip for 10 pieces of 1/10.
+  - M: Take away 8 pieces of 1/10. Count what is left.
+  - S: Draw 5 1/10 in orange: 5 whole bars and a bar in 10 equal parts with 1 shaded.
+  - S: There are not enough shaded tenths to take away 8/10. Exchange the last whole bar for 10 tenths.
+  - S: Take away 8/10: cross out 8 tenths.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer.
 - **exit-0** (pill): Find 3 1/5 − 4/5 .
-  - M: Make 3 1/5 with fraction circles: 3 whole circles and 1 fifth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 5 fifth pieces.
-  - M: Take away 4 fifth pieces. Count what is left.
-  - S: Draw 3 1/5 as wholes and parts: 3 squares for the wholes, and a bar in 5 equal parts with 1 shaded.
-  - S: There are not enough shaded fifths to take away 4/5. Break 1 whole into 5 fifths: a new bar with all 5 parts shaded.
-  - S: Take away 4/5: cross out 4 fifths, from the end.
+  - M: Make 3 1/5 with fraction strips: 3 whole strips and 1 piece of 1/5.
+  - M: There are not enough pieces. Exchange 1 whole strip for 5 pieces of 1/5.
+  - M: Take away 4 pieces of 1/5. Count what is left.
+  - S: Draw 3 1/5 in orange: 3 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: There are not enough shaded fifths to take away 4/5. Exchange the last whole bar for 5 fifths.
+  - S: Take away 4/5: cross out 4 fifths.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **exit-1** (pill): Aisha has 3 1/4 bags of sugar. Aisha uses 7/8 of a bag. Find how much is left.
-  - M: Make 3 1/4 with fraction circles: 3 whole circles and 1 fourth piece.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 7 eighth pieces. Count what is left.
-  - S: Take away: 3 1/4 − 7/8. Draw 3 1/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: There are not enough shaded eighths to take away 7/8. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 7/8: cross out 7 eighths, from the end.
+  - M: Make 3 1/4 with fraction strips: 3 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: There are not enough pieces. Exchange 1 whole strip for 8 pieces of 1/8.
+  - M: Take away 7 pieces of 1/8. Count what is left.
+  - S: Read the story two times.
+  - S: Circle 3 1/4 and 7/8.
+  - S: Draw 3 1/4 in orange: 3 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each fourth into 2 equal parts. Now 3 1/4 is in eighths.
+  - S: There are not enough shaded eighths to take away 7/8. Exchange the last whole bar for 8 eighths.
+  - S: Aisha uses 7/8. Cross out 7 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer in bags.
 - **youdo-1** (line): ★ Find 3 1/4 − 3/4 .
-  - M: Make 3 1/4 with fraction circles: 3 whole circles and 1 fourth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 4 fourth pieces.
-  - M: Take away 3 fourth pieces. Count what is left.
-  - S: Draw 3 1/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: There are not enough shaded fourths to take away 3/4. Break 1 whole into 4 fourths: a new bar with all 4 parts shaded.
-  - S: Take away 3/4: cross out 3 fourths, from the end.
+  - M: Make 3 1/4 with fraction strips: 3 whole strips and 1 piece of 1/4.
+  - M: There are not enough pieces. Exchange 1 whole strip for 4 pieces of 1/4.
+  - M: Take away 3 pieces of 1/4. Count what is left.
+  - S: Draw 3 1/4 in orange: 3 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: There are not enough shaded fourths to take away 3/4. Exchange the last whole bar for 4 fourths.
+  - S: Take away 3/4: cross out 3 fourths.
   - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
+- **youdo-2** (line): ★ Find 4 2/5 − 3/5 . Circle the answer. 4 1/5 3 4/5 3 1/5
+  - M: Make 4 2/5 with fraction strips: 4 whole strips and 2 pieces of 1/5.
+  - M: There are not enough pieces. Exchange 1 whole strip for 5 pieces of 1/5.
+  - M: Take away 3 pieces of 1/5. Count what is left.
+  - S: Draw 4 2/5 in orange: 4 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: There are not enough shaded fifths to take away 3/5. Exchange the last whole bar for 5 fifths.
+  - S: Take away 3/5: cross out 3 fifths.
+  - S: So count the wholes and the shaded fifths that are not crossed out. Circle the answer.
 - **youdo-4** (line): ★★ A jug has 2 3/10 l of juice. Omar pours out 4/5 l. Find how much is left.
-  - M: Make 2 3/10 with fraction circles: 2 whole circles and 3 tenth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 10 tenth pieces.
-  - M: Take away the tenth pieces that cover 4/5. Count what is left.
-  - S: Take away: 2 3/10 − 4/5. Draw 2 3/10 as wholes and parts: 2 squares for the wholes, and a bar in 10 equal parts with 3 shaded.
-  - S: Make the denominators the same: 10. In 4/5, split each fifth into 2 equal parts too.
-  - S: There are not enough shaded tenths to take away 4/5. Break 1 whole into 10 tenths: a new bar with all 10 parts shaded.
-  - S: Take away 4/5: cross out the tenths that make 4/5, from the end.
+  - M: Make 2 3/10 with fraction strips: 2 whole strips and 3 pieces of 1/10.
+  - M: There are not enough pieces. Exchange 1 whole strip for 10 pieces of 1/10.
+  - M: Make 4/5 under it with 4 pieces of 1/5. Exchange each 1/5 piece for 2 pieces of 1/10.
+  - M: Take away as many 1/10 pieces as the 4/5 row has. Count what is left.
+  - S: Read the story two times.
+  - S: Circle 2 3/10 and 4/5.
+  - S: Draw 2 3/10 in orange: 2 whole bars and a bar in 10 equal parts with 3 shaded.
+  - S: Draw 4/5 on its own bar, in green. Split each fifth into 2 equal parts.
+  - S: There are not enough shaded tenths to take away 4/5. Exchange the last whole bar for 10 tenths.
+  - S: Omar pours out 4/5. Count the shaded tenths in the 4/5 bar. Cross out that many tenths in 2 3/10.
   - S: So count the wholes and the shaded tenths that are not crossed out. Write the answer in liters.
 - **youdo-5** (line): ★★ Find 6 1/3 − 5/9 .
-  - M: Make 6 1/3 with fraction circles: 6 whole circles and 1 third piece.
-  - M: Cover each third piece with ninth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 9 ninth pieces.
-  - M: Take away 5 ninth pieces. Count what is left.
-  - S: Draw 6 1/3 as wholes and parts: 6 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Make the denominators the same: 9. Split each third into 3 equal parts. Now the bar is in ninths.
-  - S: There are not enough shaded ninths to take away 5/9. Break 1 whole into 9 ninths: a new bar with all 9 parts shaded.
-  - S: Take away 5/9: cross out 5 ninths, from the end.
+  - M: Make 6 1/3 with strips: 6 whole strips and a paper strip folded into 3 equal parts with 1 shaded.
+  - M: Fold each part of the 1/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: There are not enough parts. Exchange 1 whole strip for a paper strip folded into 9 equal parts, all shaded.
+  - M: Take away 5 ninths. Count what is left.
+  - S: Draw 6 1/3 in orange: 6 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 3 equal parts. Now 6 1/3 is in ninths.
+  - S: There are not enough shaded ninths to take away 5/9. Exchange the last whole bar for 9 ninths.
+  - S: Take away 5/9: cross out 5 ninths.
   - S: So count the wholes and the shaded ninths that are not crossed out. Write the answer.
 
 ## g4-subtract-two-mixed-numbers
 - **ido-0** (full): Find 4 2/3 − 1 4/9 .
-  - M: Make 4 2/3 with fraction circles: 4 whole circles and 2 third pieces.
-  - M: Cover each third piece with ninth pieces.
-  - M: Take away 1 whole circle and 4 ninth pieces. Count what is left.
-  - S: Draw 4 2/3 as wholes and parts: 4 squares for the wholes, and a bar in 3 equal parts with 2 shaded.
-  - S: Make the denominators the same: 9. Split each third into 3 equal parts. Now the bar is in ninths.
-  - S: Take away 1 4/9: cross out 1 whole square and 4 ninths, from the end.
+  - M: Make 4 2/3 with strips: 4 whole strips and a paper strip folded into 3 equal parts with 2 shaded.
+  - M: Fold each part of the 2/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: Take away 1 whole strip and 4 ninths. Count what is left.
+  - S: Draw 4 2/3 in orange: 4 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Split each third into 3 equal parts. Now 4 2/3 is in ninths.
+  - S: Take away 1 4/9: cross out 1 whole bar and 4 ninths.
   - S: So count the wholes and the shaded ninths that are not crossed out. Write the answer.
 - **ido-1** (full): Find 5 9/14 − 3 2/7 .
-  - M: Make 5 9/14 with fraction circles: 5 whole circles and 9 fourteenth pieces.
-  - M: Take away 3 whole circles and the fourteenth pieces that cover 2/7. Count what is left.
-  - S: Draw 5 9/14 as wholes and parts: 5 squares for the wholes, and a bar in 14 equal parts with 9 shaded.
-  - S: Make the denominators the same: 14. In 2/7, split each seventh into 2 equal parts too.
-  - S: Take away 3 2/7: cross out 3 whole squares and the fourteenths that make 2/7, from the end.
+  - M: Make 5 9/14 with strips: 5 whole strips and a paper strip folded into 14 equal parts with 9 shaded.
+  - M: Shade 2/7 on another paper strip. Fold each part of the 2/7 strip into 2 equal parts. Now all the parts are fourteenths.
+  - M: Take away 3 whole strips and as many fourteenths as the 2/7 row has. Count what is left.
+  - S: Draw 5 9/14 in orange: 5 whole bars and a bar in 14 equal parts with 9 shaded.
+  - S: Draw 2/7 on its own bar, in green. Split each seventh into 2 equal parts.
+  - S: Count the shaded fourteenths in the 2/7 bar. Cross out 3 whole bars and that many fourteenths in 5 9/14.
   - S: So count the wholes and the shaded fourteenths that are not crossed out. Write the answer.
 - **ido-2** (full): Find 3 1/4 − 1 5/8 .
-  - M: Make 3 1/4 with fraction circles: 3 whole circles and 1 fourth piece.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 1 whole circle and 5 eighth pieces. Count what is left.
-  - S: Draw 3 1/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: There are not enough shaded eighths to take away 5/8. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 1 5/8: cross out 1 whole square and 5 eighths, from the end.
+  - M: Make 3 1/4 with fraction strips: 3 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: There are not enough pieces. Exchange 1 whole strip for 8 pieces of 1/8.
+  - M: Take away 1 whole strip and 5 pieces of 1/8. Count what is left.
+  - S: Draw 3 1/4 in orange: 3 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each fourth into 2 equal parts. Now 3 1/4 is in eighths.
+  - S: There are not enough shaded eighths to take away 5/8. Exchange the last whole bar for 8 eighths.
+  - S: Take away 1 5/8: cross out 1 whole bar and 5 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **wedo-0** (full): Find 4 5/6 − 2 1/6 .
-  - M: Make 4 5/6 with fraction circles: 4 whole circles and 5 sixth pieces.
-  - M: Take away 2 whole circles and 1 sixth piece. Count what is left.
-  - S: Draw 4 5/6 as wholes and parts: 4 squares for the wholes, and a bar in 6 equal parts with 5 shaded.
-  - S: Take away 2 1/6: cross out 2 whole squares and 1 sixth, from the end.
+  - M: Make 4 5/6 with fraction strips: 4 whole strips and 5 pieces of 1/6.
+  - M: Take away 2 whole strips and 1 piece of 1/6. Count what is left.
+  - S: Draw 4 5/6 in orange: 4 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Take away 2 1/6: cross out 2 whole bars and 1 sixth.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **wedo-1** (line): Find 2 1/2 − 1 1/6 .
-  - M: Make 2 1/2 with fraction circles: 2 whole circles and 1 half piece.
-  - M: Cover each half piece with sixth pieces.
-  - M: Take away 1 whole circle and 1 sixth piece. Count what is left.
-  - S: Draw 2 1/2 as wholes and parts: 2 squares for the wholes, and a bar in 2 equal parts with 1 shaded.
-  - S: Make the denominators the same: 6. Split each half into 3 equal parts. Now the bar is in sixths.
-  - S: Take away 1 1/6: cross out 1 whole square and 1 sixth, from the end.
+  - M: Make 2 1/2 with fraction strips: 2 whole strips and 1 piece of 1/2.
+  - M: Exchange each 1/2 piece for 3 pieces of 1/6.
+  - M: Take away 1 whole strip and 1 piece of 1/6. Count what is left.
+  - S: Draw 2 1/2 in orange: 2 whole bars and a bar in 2 equal parts with 1 shaded.
+  - S: Split each half into 3 equal parts. Now 2 1/2 is in sixths.
+  - S: Take away 1 1/6: cross out 1 whole bar and 1 sixth.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **wedo-3** (line): Find 3 1/3 − 1 2/3 .
-  - M: Make 3 1/3 with fraction circles: 3 whole circles and 1 third piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 3 third pieces.
-  - M: Take away 1 whole circle and 2 third pieces. Count what is left.
-  - S: Draw 3 1/3 as wholes and parts: 3 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: There are not enough shaded thirds to take away 2/3. Break 1 whole into 3 thirds: a new bar with all 3 parts shaded.
-  - S: Take away 1 2/3: cross out 1 whole square and 2 thirds, from the end.
+  - M: Make 3 1/3 with fraction strips: 3 whole strips and 1 piece of 1/3.
+  - M: There are not enough pieces. Exchange 1 whole strip for 3 pieces of 1/3.
+  - M: Take away 1 whole strip and 2 pieces of 1/3. Count what is left.
+  - S: Draw 3 1/3 in orange: 3 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: There are not enough shaded thirds to take away 2/3. Exchange the last whole bar for 3 thirds.
+  - S: Take away 1 2/3: cross out 1 whole bar and 2 thirds.
   - S: So count the wholes and the shaded thirds that are not crossed out. Write the answer.
 - **youdo-0** (line): ★ Find 5 7/8 − 2 3/8 .
-  - M: Make 5 7/8 with fraction circles: 5 whole circles and 7 eighth pieces.
-  - M: Take away 2 whole circles and 3 eighth pieces. Count what is left.
-  - S: Draw 5 7/8 as wholes and parts: 5 squares for the wholes, and a bar in 8 equal parts with 7 shaded.
-  - S: Take away 2 3/8: cross out 2 whole squares and 3 eighths, from the end.
+  - M: Make 5 7/8 with fraction strips: 5 whole strips and 7 pieces of 1/8.
+  - M: Take away 2 whole strips and 3 pieces of 1/8. Count what is left.
+  - S: Draw 5 7/8 in orange: 5 whole bars and a bar in 8 equal parts with 7 shaded.
+  - S: Take away 2 3/8: cross out 2 whole bars and 3 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-1** (line): ★ Find 4 4/5 − 1 1/5 .
-  - M: Make 4 4/5 with fraction circles: 4 whole circles and 4 fifth pieces.
-  - M: Take away 1 whole circle and 1 fifth piece. Count what is left.
-  - S: Draw 4 4/5 as wholes and parts: 4 squares for the wholes, and a bar in 5 equal parts with 4 shaded.
-  - S: Take away 1 1/5: cross out 1 whole square and 1 fifth, from the end.
+  - M: Make 4 4/5 with fraction strips: 4 whole strips and 4 pieces of 1/5.
+  - M: Take away 1 whole strip and 1 piece of 1/5. Count what is left.
+  - S: Draw 4 4/5 in orange: 4 whole bars and a bar in 5 equal parts with 4 shaded.
+  - S: Take away 1 1/5: cross out 1 whole bar and 1 fifth.
   - S: So count the wholes and the shaded fifths that are not crossed out. Write the answer.
 - **youdo-3** (line): ★★ Find 6 3/4 − 2 1/8 .
-  - M: Make 6 3/4 with fraction circles: 6 whole circles and 3 fourth pieces.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: Take away 2 whole circles and 1 eighth piece. Count what is left.
-  - S: Draw 6 3/4 as wholes and parts: 6 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: Take away 2 1/8: cross out 2 whole squares and 1 eighth, from the end.
+  - M: Make 6 3/4 with fraction strips: 6 whole strips and 3 pieces of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Take away 2 whole strips and 1 piece of 1/8. Count what is left.
+  - S: Draw 6 3/4 in orange: 6 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now 6 3/4 is in eighths.
+  - S: Take away 2 1/8: cross out 2 whole bars and 1 eighth.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **exit-0** (pill): Find 3 3/5 − 1 8/15 .
-  - M: Make 3 3/5 with fraction circles: 3 whole circles and 3 fifth pieces.
-  - M: Cover each fifth piece with fifteenth pieces.
-  - M: Take away 1 whole circle and 8 fifteenth pieces. Count what is left.
-  - S: Draw 3 3/5 as wholes and parts: 3 squares for the wholes, and a bar in 5 equal parts with 3 shaded.
-  - S: Make the denominators the same: 15. Split each fifth into 3 equal parts. Now the bar is in fifteenths.
-  - S: Take away 1 8/15: cross out 1 whole square and 8 fifteenths, from the end.
+  - M: Make 3 3/5 with strips: 3 whole strips and a paper strip folded into 5 equal parts with 3 shaded.
+  - M: Fold each part of the 3/5 strip into 3 equal parts. Now all the parts are fifteenths.
+  - M: Take away 1 whole strip and 8 fifteenths. Count what is left.
+  - S: Draw 3 3/5 in orange: 3 whole bars and a bar in 5 equal parts with 3 shaded.
+  - S: Split each fifth into 3 equal parts. Now 3 3/5 is in fifteenths.
+  - S: Take away 1 8/15: cross out 1 whole bar and 8 fifteenths.
   - S: So count the wholes and the shaded fifteenths that are not crossed out. Write the answer.
 - **exit-1** (pill): Find 3 1/4 − 2 3/4 .
-  - M: Make 3 1/4 with fraction circles: 3 whole circles and 1 fourth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 4 fourth pieces.
-  - M: Take away 2 whole circles and 3 fourth pieces. Count what is left.
-  - S: Draw 3 1/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: There are not enough shaded fourths to take away 3/4. Break 1 whole into 4 fourths: a new bar with all 4 parts shaded.
-  - S: Take away 2 3/4: cross out 2 whole squares and 3 fourths, from the end.
+  - M: Make 3 1/4 with fraction strips: 3 whole strips and 1 piece of 1/4.
+  - M: There are not enough pieces. Exchange 1 whole strip for 4 pieces of 1/4.
+  - M: Take away 2 whole strips and 3 pieces of 1/4. Count what is left.
+  - S: Draw 3 1/4 in orange: 3 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: There are not enough shaded fourths to take away 3/4. Exchange the last whole bar for 4 fourths.
+  - S: Take away 2 3/4: cross out 2 whole bars and 3 fourths.
   - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
+- **youdo-2** (line): ★ Find 3 5/6 − 1 1/6 . Circle the answer. 2 4/6 4 4/6 2 6/6
+  - M: Make 3 5/6 with fraction strips: 3 whole strips and 5 pieces of 1/6.
+  - M: Take away 1 whole strip and 1 piece of 1/6. Count what is left.
+  - S: Draw 3 5/6 in orange: 3 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Take away 1 1/6: cross out 1 whole bar and 1 sixth.
+  - S: So count the wholes and the shaded sixths that are not crossed out. Circle the answer.
 - **youdo-4** (line): ★★ Find 2 1/4 − 1 5/8 .
-  - M: Make 2 1/4 with fraction circles: 2 whole circles and 1 fourth piece.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 1 whole circle and 5 eighth pieces. Count what is left.
-  - S: Draw 2 1/4 as wholes and parts: 2 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: There are not enough shaded eighths to take away 5/8. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 1 5/8: cross out 1 whole square and 5 eighths, from the end.
+  - M: Make 2 1/4 with fraction strips: 2 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: There are not enough pieces. Exchange 1 whole strip for 8 pieces of 1/8.
+  - M: Take away 1 whole strip and 5 pieces of 1/8. Count what is left.
+  - S: Draw 2 1/4 in orange: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each fourth into 2 equal parts. Now 2 1/4 is in eighths.
+  - S: There are not enough shaded eighths to take away 5/8. Exchange the last whole bar for 8 eighths.
+  - S: Take away 1 5/8: cross out 1 whole bar and 5 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **youdo-5** (line): ★★ A bag has 4 1/3 kg of dog food. The dog eats 1 2/3 kg. Find how much is left.
-  - M: Make 4 1/3 with fraction circles: 4 whole circles and 1 third piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 3 third pieces.
-  - M: Take away 1 whole circle and 2 third pieces. Count what is left.
-  - S: Take away: 4 1/3 − 1 2/3. Draw 4 1/3 as wholes and parts: 4 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: There are not enough shaded thirds to take away 2/3. Break 1 whole into 3 thirds: a new bar with all 3 parts shaded.
-  - S: Take away 1 2/3: cross out 1 whole square and 2 thirds, from the end.
+  - M: Make 4 1/3 with fraction strips: 4 whole strips and 1 piece of 1/3.
+  - M: There are not enough pieces. Exchange 1 whole strip for 3 pieces of 1/3.
+  - M: Take away 1 whole strip and 2 pieces of 1/3. Count what is left.
+  - S: Read the story two times.
+  - S: Circle 4 1/3 and 1 2/3.
+  - S: Draw 4 1/3 in orange: 4 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: There are not enough shaded thirds to take away 2/3. Exchange the last whole bar for 3 thirds.
+  - S: The dog eats 1 2/3. Cross out 1 whole bar and 2 thirds.
   - S: So count the wholes and the shaded thirds that are not crossed out. Write the answer in kg.
 
 ## g5-add-mixed-numbers
 - **ido-0** (full): Find 2 1/3 + 1 1/2 .
-  - M: Make 2 1/3 and 1 1/2 with fraction circles: whole circles for the wholes, and third and half pieces for the parts.
-  - M: Cover each third and half piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/3 is 2 wholes and 1 third. 1 1/2 is 1 whole and 1 half.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Split each half into 3 equal parts. Now all the parts are sixths.
-  - S: Put the wholes together: 2 + 1. Put the shaded sixths together in one bar.
+  - M: Make 2 1/3 and 1 1/2 with fraction strips: 2 whole strips and 1 piece of 1/3, then 1 whole strip and 1 piece of 1/2.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6 and each 1/2 piece for 3 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 1/3 in orange: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Draw 1 1/2 under it in green: 1 whole bar and a bar in 2 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Split each half into 3 equal parts. Now all the parts are sixths.
+  - S: Put the whole bars together. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
 - **ido-1** (full): Find 1 3/4 + 3 2/5 .
-  - M: Make 1 3/4 and 3 2/5 with fraction circles: whole circles for the wholes, and fourth and fifth pieces for the parts.
-  - M: Cover each fourth and fifth piece with twentieth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 3/4 is 1 whole and 3 fourths. 3 2/5 is 3 wholes and 2 fifths.
-  - S: The parts are not the same size. Make the denominators the same: 20. Split each fourth into 5 equal parts. Split each fifth into 4 equal parts. Now all the parts are twentieths.
-  - S: Put the wholes together: 1 + 3. Put the shaded twentieths together in one bar, and go on in a new bar.
-  - S: A full bar of twentieths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twentieths that are left. Write the answer.
+  - M: Make 1 3/4 and 3 2/5 with strips: 1 whole strip and a paper strip folded into 4 equal parts with 3 shaded, then 3 whole strips and a paper strip folded into 5 equal parts with 2 shaded.
+  - M: Fold each part of the 3/4 strip into 5 equal parts. Fold each part of the 2/5 strip into 4 equal parts. Now all the parts are twentieths.
+  - M: Put the whole strips together and the shaded parts together. The parts fill a whole strip: count them as 1 more whole. Count the wholes and the parts.
+  - S: Draw 1 3/4 in orange: 1 whole bar and a bar in 4 equal parts with 3 shaded.
+  - S: Draw 3 2/5 under it in green: 3 whole bars and a bar in 5 equal parts with 2 shaded.
+  - S: Split each fourth into 5 equal parts. Split each fifth into 4 equal parts. Now all the parts are twentieths.
+  - S: Put the whole bars together. Put the shaded twentieths together in one bar, and go on in a new bar.
+  - S: A full bar of twentieths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twentieths that are left. Write the answer.
 - **ido-2** (full): Find 3 5/6 + 2 1/4 .
-  - M: Make 3 5/6 and 2 1/4 with fraction circles: whole circles for the wholes, and sixth and fourth pieces for the parts.
-  - M: Cover each sixth and fourth piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 5/6 is 3 wholes and 5 sixths. 2 1/4 is 2 wholes and 1 fourth.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each sixth into 2 equal parts. Split each fourth into 3 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 3 + 2. Put the shaded twelfths together in one bar, and go on in a new bar.
-  - S: A full bar of twelfths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twelfths that are left. Write the answer.
+  - M: Make 3 5/6 and 2 1/4 with fraction strips: 3 whole strips and 5 pieces of 1/6, then 2 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/6 piece for 2 pieces of 1/12 and each 1/4 piece for 3 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 3 5/6 in orange: 3 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Draw 2 1/4 under it in green: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each sixth into 2 equal parts. Split each fourth into 3 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar, and go on in a new bar.
+  - S: A full bar of twelfths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twelfths that are left. Write the answer.
 - **wedo-0** (full): Find 1 1/2 + 2 1/5 .
-  - M: Make 1 1/2 and 2 1/5 with fraction circles: whole circles for the wholes, and half and fifth pieces for the parts.
-  - M: Cover each half and fifth piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/2 is 1 whole and 1 half. 2 1/5 is 2 wholes and 1 fifth.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each half into 5 equal parts. Split each fifth into 2 equal parts. Now all the parts are tenths.
-  - S: Put the wholes together: 1 + 2. Put the shaded tenths together in one bar.
+  - M: Make 1 1/2 and 2 1/5 with fraction strips: 1 whole strip and 1 piece of 1/2, then 2 whole strips and 1 piece of 1/5.
+  - M: Exchange each 1/2 piece for 5 pieces of 1/10 and each 1/5 piece for 2 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/2 in orange: 1 whole bar and a bar in 2 equal parts with 1 shaded.
+  - S: Draw 2 1/5 under it in green: 2 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: Split each half into 5 equal parts. Split each fifth into 2 equal parts. Now all the parts are tenths.
+  - S: Put the whole bars together. Put the shaded tenths together in one bar.
   - S: So count the wholes and the shaded tenths. Write the answer.
 - **wedo-1** (line): Find 2 1/4 + 1 1/3 .
-  - M: Make 2 1/4 and 1 1/3 with fraction circles: whole circles for the wholes, and fourth and third pieces for the parts.
-  - M: Cover each fourth and third piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 1/4 is 2 wholes and 1 fourth. 1 1/3 is 1 whole and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 2 + 1. Put the shaded twelfths together in one bar.
+  - M: Make 2 1/4 and 1 1/3 with fraction strips: 2 whole strips and 1 piece of 1/4, then 1 whole strip and 1 piece of 1/3.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12 and each 1/3 piece for 4 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 1/4 in orange: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 1 1/3 under it in green: 1 whole bar and a bar in 3 equal parts with 1 shaded.
+  - S: Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar.
   - S: So count the wholes and the shaded twelfths. Write the answer.
 - **wedo-3** (line): Find 4 3/5 + 1 1/2 .
-  - M: Make 4 3/5 and 1 1/2 with fraction circles: whole circles for the wholes, and fifth and half pieces for the parts.
-  - M: Cover each fifth and half piece with tenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 4 3/5 is 4 wholes and 3 fifths. 1 1/2 is 1 whole and 1 half.
-  - S: The parts are not the same size. Make the denominators the same: 10. Split each fifth into 2 equal parts. Split each half into 5 equal parts. Now all the parts are tenths.
-  - S: Put the wholes together: 4 + 1. Put the shaded tenths together in one bar, and go on in a new bar.
-  - S: A full bar of tenths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded tenths that are left. Write the answer.
+  - M: Make 4 3/5 and 1 1/2 with fraction strips: 4 whole strips and 3 pieces of 1/5, then 1 whole strip and 1 piece of 1/2.
+  - M: Exchange each 1/5 piece for 2 pieces of 1/10 and each 1/2 piece for 5 pieces of 1/10.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 4 3/5 in orange: 4 whole bars and a bar in 5 equal parts with 3 shaded.
+  - S: Draw 1 1/2 under it in green: 1 whole bar and a bar in 2 equal parts with 1 shaded.
+  - S: Split each fifth into 2 equal parts. Split each half into 5 equal parts. Now all the parts are tenths.
+  - S: Put the whole bars together. Put the shaded tenths together in one bar, and go on in a new bar.
+  - S: A full bar of tenths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded tenths that are left. Write the answer.
 - **youdo-0** (line): ★ Find 1 1/4 + 2 1/3 .
-  - M: Make 1 1/4 and 2 1/3 with fraction circles: whole circles for the wholes, and fourth and third pieces for the parts.
-  - M: Cover each fourth and third piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 1/4 is 1 whole and 1 fourth. 2 1/3 is 2 wholes and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 1 + 2. Put the shaded twelfths together in one bar.
+  - M: Make 1 1/4 and 2 1/3 with fraction strips: 1 whole strip and 1 piece of 1/4, then 2 whole strips and 1 piece of 1/3.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12 and each 1/3 piece for 4 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/4 in orange: 1 whole bar and a bar in 4 equal parts with 1 shaded.
+  - S: Draw 2 1/3 under it in green: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar.
   - S: So count the wholes and the shaded twelfths. Write the answer.
 - **youdo-3** (line): ★★ Find 2 3/4 + 1 2/3 .
-  - M: Make 2 3/4 and 1 2/3 with fraction circles: whole circles for the wholes, and fourth and third pieces for the parts.
-  - M: Cover each fourth and third piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 3/4 is 2 wholes and 3 fourths. 1 2/3 is 1 whole and 2 thirds.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 2 + 1. Put the shaded twelfths together in one bar, and go on in a new bar.
-  - S: A full bar of twelfths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twelfths that are left. Write the answer.
+  - M: Make 2 3/4 and 1 2/3 with fraction strips: 2 whole strips and 3 pieces of 1/4, then 1 whole strip and 2 pieces of 1/3.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12 and each 1/3 piece for 4 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Draw 2 3/4 in orange: 2 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Draw 1 2/3 under it in green: 1 whole bar and a bar in 3 equal parts with 2 shaded.
+  - S: Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar, and go on in a new bar.
+  - S: A full bar of twelfths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twelfths that are left. Write the answer.
 - **exit-0** (pill): Find 2 2/3 + 1 1/6 .
-  - M: Make 2 2/3 and 1 1/6 with fraction circles: whole circles for the wholes, and third and sixth pieces for the parts.
-  - M: Cover each third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 2 2/3 is 2 wholes and 2 thirds. 1 1/6 is 1 whole and 1 sixth.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Put the wholes together: 2 + 1. Put the shaded sixths together in one bar.
+  - M: Make 2 2/3 and 1 1/6 with fraction strips: 2 whole strips and 2 pieces of 1/3, then 1 whole strip and 1 piece of 1/6.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 2 2/3 in orange: 2 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Draw 1 1/6 under it in green: 1 whole bar and a bar in 6 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Put the whole bars together. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
 - **exit-1** (pill): Find 7 5/8 + 1 2/3 .
-  - M: Make 7 5/8 and 1 2/3 with fraction circles: whole circles for the wholes, and eighth and third pieces for the parts.
-  - M: Cover each eighth and third piece with twenty-fourth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 7 5/8 is 7 wholes and 5 eighths. 1 2/3 is 1 whole and 2 thirds.
-  - S: The parts are not the same size. Make the denominators the same: 24. Split each eighth into 3 equal parts. Split each third into 8 equal parts. Now all the parts are twenty-fourths.
-  - S: Put the wholes together: 7 + 1. Put the shaded twenty-fourths together in one bar, and go on in a new bar.
-  - S: A full bar of twenty-fourths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twenty-fourths that are left. Write the answer.
+  - M: Make 7 5/8 and 1 2/3 with strips: 7 whole strips and a paper strip folded into 8 equal parts with 5 shaded, then 1 whole strip and a paper strip folded into 3 equal parts with 2 shaded.
+  - M: Fold each part of the 5/8 strip into 3 equal parts. Fold each part of the 2/3 strip into 8 equal parts. Now all the parts are twenty-fourths.
+  - M: Put the whole strips together and the shaded parts together. The parts fill a whole strip: count them as 1 more whole. Count the wholes and the parts.
+  - S: Draw 7 5/8 in orange: 7 whole bars and a bar in 8 equal parts with 5 shaded.
+  - S: Draw 1 2/3 under it in green: 1 whole bar and a bar in 3 equal parts with 2 shaded.
+  - S: Split each eighth into 3 equal parts. Split each third into 8 equal parts. Now all the parts are twenty-fourths.
+  - S: Put the whole bars together. Put the shaded twenty-fourths together in one bar, and go on in a new bar.
+  - S: A full bar of twenty-fourths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twenty-fourths that are left. Write the answer.
 - **youdo-1** (line): ★ Find 3 1/2 + 1 1/3 .
-  - M: Make 3 1/2 and 1 1/3 with fraction circles: whole circles for the wholes, and half and third pieces for the parts.
-  - M: Cover each half and third piece with sixth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 3 1/2 is 3 wholes and 1 half. 1 1/3 is 1 whole and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 6. Split each half into 3 equal parts. Split each third into 2 equal parts. Now all the parts are sixths.
-  - S: Put the wholes together: 3 + 1. Put the shaded sixths together in one bar.
+  - M: Make 3 1/2 and 1 1/3 with fraction strips: 3 whole strips and 1 piece of 1/2, then 1 whole strip and 1 piece of 1/3.
+  - M: Exchange each 1/2 piece for 3 pieces of 1/6 and each 1/3 piece for 2 pieces of 1/6.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 3 1/2 in orange: 3 whole bars and a bar in 2 equal parts with 1 shaded.
+  - S: Draw 1 1/3 under it in green: 1 whole bar and a bar in 3 equal parts with 1 shaded.
+  - S: Split each half into 3 equal parts. Split each third into 2 equal parts. Now all the parts are sixths.
+  - S: Put the whole bars together. Put the shaded sixths together in one bar.
   - S: So count the wholes and the shaded sixths. Write the answer.
+- **youdo-2** (line): ★ Find 1 1/2 + 2 1/4 . Circle the answer. 3 3/4 3 2/6 3 2/4
+  - M: Make 1 1/2 and 2 1/4 with fraction strips: 1 whole strip and 1 piece of 1/2, then 2 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/2 piece for 2 pieces of 1/4.
+  - M: Put the whole strips together and the pieces together. Count the wholes and the pieces.
+  - S: Draw 1 1/2 in orange: 1 whole bar and a bar in 2 equal parts with 1 shaded.
+  - S: Draw 2 1/4 under it in green: 2 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each half into 2 equal parts. Now all the parts are fourths.
+  - S: Put the whole bars together. Put the shaded fourths together in one bar.
+  - S: So count the wholes and the shaded fourths. Circle the answer.
 - **youdo-4** (line): ★★ Find 5 4/5 + 2 1/3 .
-  - M: Make 5 4/5 and 2 1/3 with fraction circles: whole circles for the wholes, and fifth and third pieces for the parts.
-  - M: Cover each fifth and third piece with fifteenth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 5 4/5 is 5 wholes and 4 fifths. 2 1/3 is 2 wholes and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 15. Split each fifth into 3 equal parts. Split each third into 5 equal parts. Now all the parts are fifteenths.
-  - S: Put the wholes together: 5 + 2. Put the shaded fifteenths together in one bar, and go on in a new bar.
-  - S: A full bar of fifteenths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded fifteenths that are left. Write the answer.
+  - M: Make 5 4/5 and 2 1/3 with strips: 5 whole strips and a paper strip folded into 5 equal parts with 4 shaded, then 2 whole strips and a paper strip folded into 3 equal parts with 1 shaded.
+  - M: Fold each part of the 4/5 strip into 3 equal parts. Fold each part of the 1/3 strip into 5 equal parts. Now all the parts are fifteenths.
+  - M: Put the whole strips together and the shaded parts together. The parts fill a whole strip: count them as 1 more whole. Count the wholes and the parts.
+  - S: Draw 5 4/5 in orange: 5 whole bars and a bar in 5 equal parts with 4 shaded.
+  - S: Draw 2 1/3 under it in green: 2 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each fifth into 3 equal parts. Split each third into 5 equal parts. Now all the parts are fifteenths.
+  - S: Put the whole bars together. Put the shaded fifteenths together in one bar, and go on in a new bar.
+  - S: A full bar of fifteenths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded fifteenths that are left. Write the answer.
 - **youdo-5** (line): ★★ Ali walks 1 3/4 km to school. Then he walks 2 1/3 km to the park. Find the total distance.
-  - M: Make 1 3/4 and 2 1/3 with fraction circles: whole circles for the wholes, and fourth and third pieces for the parts.
-  - M: Cover each fourth and third piece with twelfth pieces. Now all the pieces are the same size.
-  - M: Put the whole circles in one pile and the pieces in another pile. The pieces fill a whole circle: exchange them for 1 whole circle. Count each pile.
-  - S: Add: 1 3/4 + 2 1/3. Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. 1 3/4 is 1 whole and 3 fourths. 2 1/3 is 2 wholes and 1 third.
-  - S: The parts are not the same size. Make the denominators the same: 12. Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
-  - S: Put the wholes together: 1 + 2. Put the shaded twelfths together in one bar, and go on in a new bar.
-  - S: A full bar of twelfths is 1 whole. Count it as 1 more whole.
-  - S: So count the wholes, with the full bar as 1 more, and the shaded twelfths that are left. Write the answer in km.
+  - M: Make 1 3/4 and 2 1/3 with fraction strips: 1 whole strip and 3 pieces of 1/4, then 2 whole strips and 1 piece of 1/3.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12 and each 1/3 piece for 4 pieces of 1/12.
+  - M: Put the whole strips together and the pieces together. The pieces fill a 1 whole strip: exchange them for 1 whole strip. Count the wholes and the pieces.
+  - S: Read the story two times.
+  - S: Circle 1 3/4 and 2 1/3.
+  - S: Draw 1 3/4 in orange and 2 1/3 under it in green, as whole bars and parts.
+  - S: Split each fourth into 3 equal parts. Split each third into 4 equal parts. Now all the parts are twelfths.
+  - S: Put the whole bars together. Put the shaded twelfths together in one bar, and go on in a new bar.
+  - S: A full bar of twelfths is 1 whole. Ring it.
+  - S: So count the wholes, with the ringed bar as 1 more, and the shaded twelfths that are left. Write the answer in km.
 
 ## g5-factors
 - **warm-2** (quick): Fractions3 − 1 1/8 =
-  - S: Draw 3 as wholes and parts. Break 1 whole into 8 eighths. Take away 1 1/8: cross out 1 whole square and 1 eighth.
+  - S: Draw 3 whole bars, each in 8 equal parts. Exchange the last whole bar for 8 eighths. Take away 1 1/8: cross out 1 whole bar and 1 eighth.
 
 ## g5-multi-step-problems
 - **pre-1** (quick): 3 1/4 − 1 1/2 =
-  - S: Draw 3 1/4 as wholes and parts in fourths. Break 1 whole into 4 fourths. Take away 1 1/2: cross out 1 whole square and the fourths that make 1/2.
+  - S: Draw 3 1/4 as whole bars and parts in fourths. Exchange the last whole bar for 4 fourths. Take away 1 1/2: cross out 1 whole bar and the fourths that make 1/2.
 
 ## g5-subtract-mixed-numbers
 - **warm-1** (quick): Add mixed numbers2 2/6 + 1 3/6 =
-  - S: Draw 2 2/6 and 1 3/6 as wholes and parts. Put the wholes together and the parts together.
+  - S: Draw 2 2/6 in orange and 1 3/6 in green as whole bars and parts. Put the wholes together and the parts together.
 - **ido-0** (full): Find 5 3/4 − 1 3/8 .
-  - M: Make 5 3/4 with fraction circles: 5 whole circles and 3 fourth pieces.
-  - M: Cover each fourth piece with eighth pieces.
-  - M: Take away 1 whole circle and 3 eighth pieces. Count what is left.
-  - S: Draw 5 3/4 as wholes and parts: 5 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Make the denominators the same: 8. Split each fourth into 2 equal parts. Now the bar is in eighths.
-  - S: Take away 1 3/8: cross out 1 whole square and 3 eighths, from the end.
+  - M: Make 5 3/4 with fraction strips: 5 whole strips and 3 pieces of 1/4.
+  - M: Exchange each 1/4 piece for 2 pieces of 1/8.
+  - M: Take away 1 whole strip and 3 pieces of 1/8. Count what is left.
+  - S: Draw 5 3/4 in orange: 5 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Split each fourth into 2 equal parts. Now 5 3/4 is in eighths.
+  - S: Take away 1 3/8: cross out 1 whole bar and 3 eighths.
   - S: So count the wholes and the shaded eighths that are not crossed out. Write the answer.
 - **ido-1** (full): Find 3 1/3 − 1 1/2 .
-  - M: Make 3 1/3 with fraction circles: 3 whole circles and 1 third piece.
-  - M: Cover each third piece with sixth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 6 sixth pieces.
-  - M: Take away 1 whole circle and the sixth pieces that cover 1/2. Count what is left.
-  - S: Draw 3 1/3 as wholes and parts: 3 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Make the denominators the same: 6. Split each third into 2 equal parts. Now the bar is in sixths. In 1/2, split each half into 3 equal parts too.
-  - S: There are not enough shaded sixths to take away 1/2. Break 1 whole into 6 sixths: a new bar with all 6 parts shaded.
-  - S: Take away 1 1/2: cross out 1 whole square and the sixths that make 1/2, from the end.
+  - M: Make 3 1/3 with fraction strips: 3 whole strips and 1 piece of 1/3.
+  - M: Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: There are not enough pieces. Exchange 1 whole strip for 6 pieces of 1/6.
+  - M: Make 1/2 under it with 1 piece of 1/2. Exchange each 1/2 piece for 3 pieces of 1/6.
+  - M: Take away 1 whole strip and as many 1/6 pieces as the 1/2 row has. Count what is left.
+  - S: Draw 3 1/3 in orange: 3 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 2 equal parts. Now 3 1/3 is in sixths.
+  - S: Draw 1/2 on its own bar, in green. Split each half into 3 equal parts.
+  - S: There are not enough shaded sixths to take away 1/2. Exchange the last whole bar for 6 sixths.
+  - S: Count the shaded sixths in the 1/2 bar. Cross out 1 whole bar and that many sixths in 3 1/3.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
 - **ido-2** (full): Find 4 7/20 − 2 7/10 .
-  - M: Make 4 7/20 with fraction circles: 4 whole circles and 7 twentieth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 20 twentieth pieces.
-  - M: Take away 2 whole circles and the twentieth pieces that cover 7/10. Count what is left.
-  - S: Draw 4 7/20 as wholes and parts: 4 squares for the wholes, and a bar in 20 equal parts with 7 shaded.
-  - S: Make the denominators the same: 20. In 7/10, split each tenth into 2 equal parts too.
-  - S: There are not enough shaded twentieths to take away 7/10. Break 1 whole into 20 twentieths: a new bar with all 20 parts shaded.
-  - S: Take away 2 7/10: cross out 2 whole squares and the twentieths that make 7/10, from the end.
+  - M: Make 4 7/20 with strips: 4 whole strips and a paper strip folded into 20 equal parts with 7 shaded.
+  - M: There are not enough parts. Exchange 1 whole strip for a paper strip folded into 20 equal parts, all shaded.
+  - M: Shade 7/10 on another paper strip. Fold each part of the 7/10 strip into 2 equal parts. Now all the parts are twentieths.
+  - M: Take away 2 whole strips and as many twentieths as the 7/10 row has. Count what is left.
+  - S: Draw 4 7/20 in orange: 4 whole bars and a bar in 20 equal parts with 7 shaded.
+  - S: Draw 7/10 on its own bar, in green. Split each tenth into 2 equal parts.
+  - S: There are not enough shaded twentieths to take away 7/10. Exchange the last whole bar for 20 twentieths.
+  - S: Count the shaded twentieths in the 7/10 bar. Cross out 2 whole bars and that many twentieths in 4 7/20.
   - S: So count the wholes and the shaded twentieths that are not crossed out. Write the answer.
 - **wedo-0** (full): Find 4 5/6 − 2 1/4 .
-  - M: Make 4 5/6 with fraction circles: 4 whole circles and 5 sixth pieces.
-  - M: Cover each sixth piece with twelfth pieces.
-  - M: Take away 2 whole circles and the twelfth pieces that cover 1/4. Count what is left.
-  - S: Draw 4 5/6 as wholes and parts: 4 squares for the wholes, and a bar in 6 equal parts with 5 shaded.
-  - S: Make the denominators the same: 12. Split each sixth into 2 equal parts. Now the bar is in twelfths. In 1/4, split each fourth into 3 equal parts too.
-  - S: Take away 2 1/4: cross out 2 whole squares and the twelfths that make 1/4, from the end.
+  - M: Make 4 5/6 with fraction strips: 4 whole strips and 5 pieces of 1/6.
+  - M: Exchange each 1/6 piece for 2 pieces of 1/12.
+  - M: Make 1/4 under it with 1 piece of 1/4. Exchange each 1/4 piece for 3 pieces of 1/12.
+  - M: Take away 2 whole strips and as many 1/12 pieces as the 1/4 row has. Count what is left.
+  - S: Draw 4 5/6 in orange: 4 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Split each sixth into 2 equal parts. Now 4 5/6 is in twelfths.
+  - S: Draw 1/4 on its own bar, in green. Split each fourth into 3 equal parts.
+  - S: Count the shaded twelfths in the 1/4 bar. Cross out 2 whole bars and that many twelfths in 4 5/6.
   - S: So count the wholes and the shaded twelfths that are not crossed out. Write the answer.
 - **wedo-1** (line): Find 5 1/4 − 2 2/3 .
-  - M: Make 5 1/4 with fraction circles: 5 whole circles and 1 fourth piece.
-  - M: Cover each fourth piece with twelfth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 12 twelfth pieces.
-  - M: Take away 2 whole circles and the twelfth pieces that cover 2/3. Count what is left.
-  - S: Draw 5 1/4 as wholes and parts: 5 squares for the wholes, and a bar in 4 equal parts with 1 shaded.
-  - S: Make the denominators the same: 12. Split each fourth into 3 equal parts. Now the bar is in twelfths. In 2/3, split each third into 4 equal parts too.
-  - S: There are not enough shaded twelfths to take away 2/3. Break 1 whole into 12 twelfths: a new bar with all 12 parts shaded.
-  - S: Take away 2 2/3: cross out 2 whole squares and the twelfths that make 2/3, from the end.
+  - M: Make 5 1/4 with fraction strips: 5 whole strips and 1 piece of 1/4.
+  - M: Exchange each 1/4 piece for 3 pieces of 1/12.
+  - M: There are not enough pieces. Exchange 1 whole strip for 12 pieces of 1/12.
+  - M: Make 2/3 under it with 2 pieces of 1/3. Exchange each 1/3 piece for 4 pieces of 1/12.
+  - M: Take away 2 whole strips and as many 1/12 pieces as the 2/3 row has. Count what is left.
+  - S: Draw 5 1/4 in orange: 5 whole bars and a bar in 4 equal parts with 1 shaded.
+  - S: Split each fourth into 3 equal parts. Now 5 1/4 is in twelfths.
+  - S: Draw 2/3 on its own bar, in green. Split each third into 4 equal parts.
+  - S: There are not enough shaded twelfths to take away 2/3. Exchange the last whole bar for 12 twelfths.
+  - S: Count the shaded twelfths in the 2/3 bar. Cross out 2 whole bars and that many twelfths in 5 1/4.
   - S: So count the wholes and the shaded twelfths that are not crossed out. Write the answer.
 - **wedo-3** (line): Find 6 2/3 − 3 3/4 .
-  - M: Make 6 2/3 with fraction circles: 6 whole circles and 2 third pieces.
-  - M: Cover each third piece with twelfth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 12 twelfth pieces.
-  - M: Take away 3 whole circles and the twelfth pieces that cover 3/4. Count what is left.
-  - S: Draw 6 2/3 as wholes and parts: 6 squares for the wholes, and a bar in 3 equal parts with 2 shaded.
-  - S: Make the denominators the same: 12. Split each third into 4 equal parts. Now the bar is in twelfths. In 3/4, split each fourth into 3 equal parts too.
-  - S: There are not enough shaded twelfths to take away 3/4. Break 1 whole into 12 twelfths: a new bar with all 12 parts shaded.
-  - S: Take away 3 3/4: cross out 3 whole squares and the twelfths that make 3/4, from the end.
+  - M: Make 6 2/3 with fraction strips: 6 whole strips and 2 pieces of 1/3.
+  - M: Exchange each 1/3 piece for 4 pieces of 1/12.
+  - M: There are not enough pieces. Exchange 1 whole strip for 12 pieces of 1/12.
+  - M: Make 3/4 under it with 3 pieces of 1/4. Exchange each 1/4 piece for 3 pieces of 1/12.
+  - M: Take away 3 whole strips and as many 1/12 pieces as the 3/4 row has. Count what is left.
+  - S: Draw 6 2/3 in orange: 6 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Split each third into 4 equal parts. Now 6 2/3 is in twelfths.
+  - S: Draw 3/4 on its own bar, in green. Split each fourth into 3 equal parts.
+  - S: There are not enough shaded twelfths to take away 3/4. Exchange the last whole bar for 12 twelfths.
+  - S: Count the shaded twelfths in the 3/4 bar. Cross out 3 whole bars and that many twelfths in 6 2/3.
   - S: So count the wholes and the shaded twelfths that are not crossed out. Write the answer.
 - **youdo-0** (line): ★ Find 3 3/4 − 1 1/2 .
-  - M: Make 3 3/4 with fraction circles: 3 whole circles and 3 fourth pieces.
-  - M: Take away 1 whole circle and the fourth pieces that cover 1/2. Count what is left.
-  - S: Draw 3 3/4 as wholes and parts: 3 squares for the wholes, and a bar in 4 equal parts with 3 shaded.
-  - S: Make the denominators the same: 4. In 1/2, split each half into 2 equal parts too.
-  - S: Take away 1 1/2: cross out 1 whole square and the fourths that make 1/2, from the end.
+  - M: Make 3 3/4 with fraction strips: 3 whole strips and 3 pieces of 1/4.
+  - M: Make 1/2 under it with 1 piece of 1/2. Exchange each 1/2 piece for 2 pieces of 1/4.
+  - M: Take away 1 whole strip and as many 1/4 pieces as the 1/2 row has. Count what is left.
+  - S: Draw 3 3/4 in orange: 3 whole bars and a bar in 4 equal parts with 3 shaded.
+  - S: Draw 1/2 on its own bar, in green. Split each half into 2 equal parts.
+  - S: Count the shaded fourths in the 1/2 bar. Cross out 1 whole bar and that many fourths in 3 3/4.
   - S: So count the wholes and the shaded fourths that are not crossed out. Write the answer.
 - **youdo-3** (line): ★★ Find 4 1/3 − 1 5/9 .
-  - M: Make 4 1/3 with fraction circles: 4 whole circles and 1 third piece.
-  - M: Cover each third piece with ninth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 9 ninth pieces.
-  - M: Take away 1 whole circle and 5 ninth pieces. Count what is left.
-  - S: Draw 4 1/3 as wholes and parts: 4 squares for the wholes, and a bar in 3 equal parts with 1 shaded.
-  - S: Make the denominators the same: 9. Split each third into 3 equal parts. Now the bar is in ninths.
-  - S: There are not enough shaded ninths to take away 5/9. Break 1 whole into 9 ninths: a new bar with all 9 parts shaded.
-  - S: Take away 1 5/9: cross out 1 whole square and 5 ninths, from the end.
+  - M: Make 4 1/3 with strips: 4 whole strips and a paper strip folded into 3 equal parts with 1 shaded.
+  - M: Fold each part of the 1/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: There are not enough parts. Exchange 1 whole strip for a paper strip folded into 9 equal parts, all shaded.
+  - M: Take away 1 whole strip and 5 ninths. Count what is left.
+  - S: Draw 4 1/3 in orange: 4 whole bars and a bar in 3 equal parts with 1 shaded.
+  - S: Split each third into 3 equal parts. Now 4 1/3 is in ninths.
+  - S: There are not enough shaded ninths to take away 5/9. Exchange the last whole bar for 9 ninths.
+  - S: Take away 1 5/9: cross out 1 whole bar and 5 ninths.
   - S: So count the wholes and the shaded ninths that are not crossed out. Write the answer.
 - **exit-0** (pill): Faisal has 4 2/5 kg of potatoes and 2 3/4 kg of carrots. Find how much heavier the potatoes are.
-  - M: Make 4 2/5 with fraction circles: 4 whole circles and 2 fifth pieces.
-  - M: Cover each fifth piece with twentieth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 20 twentieth pieces.
-  - M: Take away 2 whole circles and the twentieth pieces that cover 3/4. Count what is left.
-  - S: Find the difference: 4 2/5 − 2 3/4. Draw 4 2/5 as wholes and parts: 4 squares for the wholes, and a bar in 5 equal parts with 2 shaded.
-  - S: Make the denominators the same: 20. Split each fifth into 4 equal parts. Now the bar is in twentieths. In 3/4, split each fourth into 5 equal parts too.
-  - S: There are not enough shaded twentieths to take away 3/4. Break 1 whole into 20 twentieths: a new bar with all 20 parts shaded.
-  - S: Take away 2 3/4: cross out 2 whole squares and the twentieths that make 3/4, from the end.
-  - S: So count the wholes and the shaded twentieths that are not crossed out. That is the difference. Write it in kg.
+  - M: Make 4 2/5 and 2 3/4 in 2 rows, from the same start: whole strips, then paper strips folded into 5 and 4 equal parts.
+  - M: Fold each part of the 2/5 strip into 4 equal parts. Fold each part of the 3/4 strip into 5 equal parts. Now all the parts are twentieths.
+  - M: Find the part of the top row with no partner. Count the wholes and the parts in it.
+  - S: Read the story two times.
+  - S: Circle 4 2/5 and 2 3/4.
+  - S: Draw 2 bars the same length, 5 wholes long, one under the other. Line them up at the left.
+  - S: Shade 4 2/5 in orange on the top bar and 2 3/4 in green on the bottom bar.
+  - S: The parts are not the same size. Split each fifth into 4 equal parts. Split each fourth into 5 equal parts.
+  - S: Find the part of the top bar with no partner below it.
+  - S: So count the wholes and the twentieths in that part. That is the difference. Write it in kg.
 - **exit-1** (pill): Find 5 2/3 − 1 8/9 .
-  - M: Make 5 2/3 with fraction circles: 5 whole circles and 2 third pieces.
-  - M: Cover each third piece with ninth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 9 ninth pieces.
-  - M: Take away 1 whole circle and 8 ninth pieces. Count what is left.
-  - S: Draw 5 2/3 as wholes and parts: 5 squares for the wholes, and a bar in 3 equal parts with 2 shaded.
-  - S: Make the denominators the same: 9. Split each third into 3 equal parts. Now the bar is in ninths.
-  - S: There are not enough shaded ninths to take away 8/9. Break 1 whole into 9 ninths: a new bar with all 9 parts shaded.
-  - S: Take away 1 8/9: cross out 1 whole square and 8 ninths, from the end.
+  - M: Make 5 2/3 with strips: 5 whole strips and a paper strip folded into 3 equal parts with 2 shaded.
+  - M: Fold each part of the 2/3 strip into 3 equal parts. Now all the parts are ninths.
+  - M: There are not enough parts. Exchange 1 whole strip for a paper strip folded into 9 equal parts, all shaded.
+  - M: Take away 1 whole strip and 8 ninths. Count what is left.
+  - S: Draw 5 2/3 in orange: 5 whole bars and a bar in 3 equal parts with 2 shaded.
+  - S: Split each third into 3 equal parts. Now 5 2/3 is in ninths.
+  - S: There are not enough shaded ninths to take away 8/9. Exchange the last whole bar for 9 ninths.
+  - S: Take away 1 8/9: cross out 1 whole bar and 8 ninths.
   - S: So count the wholes and the shaded ninths that are not crossed out. Write the answer.
 - **youdo-1** (line): ★ Find 4 5/6 − 1 1/3 .
-  - M: Make 4 5/6 with fraction circles: 4 whole circles and 5 sixth pieces.
-  - M: Take away 1 whole circle and the sixth pieces that cover 1/3. Count what is left.
-  - S: Draw 4 5/6 as wholes and parts: 4 squares for the wholes, and a bar in 6 equal parts with 5 shaded.
-  - S: Make the denominators the same: 6. In 1/3, split each third into 2 equal parts too.
-  - S: Take away 1 1/3: cross out 1 whole square and the sixths that make 1/3, from the end.
+  - M: Make 4 5/6 with fraction strips: 4 whole strips and 5 pieces of 1/6.
+  - M: Make 1/3 under it with 1 piece of 1/3. Exchange each 1/3 piece for 2 pieces of 1/6.
+  - M: Take away 1 whole strip and as many 1/6 pieces as the 1/3 row has. Count what is left.
+  - S: Draw 4 5/6 in orange: 4 whole bars and a bar in 6 equal parts with 5 shaded.
+  - S: Draw 1/3 on its own bar, in green. Split each third into 2 equal parts.
+  - S: Count the shaded sixths in the 1/3 bar. Cross out 1 whole bar and that many sixths in 4 5/6.
   - S: So count the wholes and the shaded sixths that are not crossed out. Write the answer.
+- **youdo-2** (line): ★ Find 5 1/2 − 2 1/4 . Circle the answer. 3 1/4 3 1/2 7 3/4
+  - M: Make 5 1/2 with fraction strips: 5 whole strips and 1 piece of 1/2.
+  - M: Exchange each 1/2 piece for 2 pieces of 1/4.
+  - M: Take away 2 whole strips and 1 piece of 1/4. Count what is left.
+  - S: Draw 5 1/2 in orange: 5 whole bars and a bar in 2 equal parts with 1 shaded.
+  - S: Split each half into 2 equal parts. Now 5 1/2 is in fourths.
+  - S: Take away 2 1/4: cross out 2 whole bars and 1 fourth.
+  - S: So count the wholes and the shaded fourths that are not crossed out. Circle the answer.
 - **youdo-4** (line): ★★ Find 6 1/5 − 1 3/4 .
-  - M: Make 6 1/5 with fraction circles: 6 whole circles and 1 fifth piece.
-  - M: Cover each fifth piece with twentieth pieces.
-  - M: There are not enough pieces. Exchange 1 whole circle for 20 twentieth pieces.
-  - M: Take away 1 whole circle and the twentieth pieces that cover 3/4. Count what is left.
-  - S: Draw 6 1/5 as wholes and parts: 6 squares for the wholes, and a bar in 5 equal parts with 1 shaded.
-  - S: Make the denominators the same: 20. Split each fifth into 4 equal parts. Now the bar is in twentieths. In 3/4, split each fourth into 5 equal parts too.
-  - S: There are not enough shaded twentieths to take away 3/4. Break 1 whole into 20 twentieths: a new bar with all 20 parts shaded.
-  - S: Take away 1 3/4: cross out 1 whole square and the twentieths that make 3/4, from the end.
+  - M: Make 6 1/5 with strips: 6 whole strips and a paper strip folded into 5 equal parts with 1 shaded.
+  - M: Fold each part of the 1/5 strip into 4 equal parts. Now all the parts are twentieths.
+  - M: There are not enough parts. Exchange 1 whole strip for a paper strip folded into 20 equal parts, all shaded.
+  - M: Shade 3/4 on another paper strip. Fold each part of the 3/4 strip into 5 equal parts. Now all the parts are twentieths.
+  - M: Take away 1 whole strip and as many twentieths as the 3/4 row has. Count what is left.
+  - S: Draw 6 1/5 in orange: 6 whole bars and a bar in 5 equal parts with 1 shaded.
+  - S: Split each fifth into 4 equal parts. Now 6 1/5 is in twentieths.
+  - S: Draw 3/4 on its own bar, in green. Split each fourth into 5 equal parts.
+  - S: There are not enough shaded twentieths to take away 3/4. Exchange the last whole bar for 20 twentieths.
+  - S: Count the shaded twentieths in the 3/4 bar. Cross out 1 whole bar and that many twentieths in 6 1/5.
   - S: So count the wholes and the shaded twentieths that are not crossed out. Write the answer.
 - **youdo-5** (line): ★★ A plant is 4 1/8 in tall. Another plant is 2 1/2 in tall. Find how much taller the first plant is.
-  - M: Make 4 1/8 with fraction circles: 4 whole circles and 1 eighth piece.
-  - M: There are not enough pieces. Exchange 1 whole circle for 8 eighth pieces.
-  - M: Take away 2 whole circles and the eighth pieces that cover 1/2. Count what is left.
-  - S: Find the difference: 4 1/8 − 2 1/2. Draw 4 1/8 as wholes and parts: 4 squares for the wholes, and a bar in 8 equal parts with 1 shaded.
-  - S: Make the denominators the same: 8. In 1/2, split each half into 4 equal parts too.
-  - S: There are not enough shaded eighths to take away 1/2. Break 1 whole into 8 eighths: a new bar with all 8 parts shaded.
-  - S: Take away 2 1/2: cross out 2 whole squares and the eighths that make 1/2, from the end.
-  - S: So count the wholes and the shaded eighths that are not crossed out. That is the difference. Write it in inches.
+  - M: Make 4 1/8 and 2 1/2 in 2 rows, from the same start: whole strips, then the pieces.
+  - M: Exchange each 1/2 piece for 4 pieces of 1/8.
+  - M: Find the part of the top row with no partner. Count the wholes and the 1/8 pieces in it.
+  - S: Read the story two times.
+  - S: Circle 4 1/8 and 2 1/2.
+  - S: Draw 2 bars the same length, 5 wholes long, one under the other. Line them up at the left.
+  - S: Shade 4 1/8 in orange on the top bar and 2 1/2 in green on the bottom bar.
+  - S: The parts are not the same size. Split each half into 4 equal parts.
+  - S: Find the part of the top bar with no partner below it.
+  - S: So count the wholes and the eighths in that part. That is the difference. Write it in inches.

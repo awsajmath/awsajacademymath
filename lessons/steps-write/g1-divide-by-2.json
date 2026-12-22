@@ -358,19 +358,17 @@
   "answer": "16 ÷ 2 = 8."
  },
  "exit-1": {
-  "goal": "We find: how many in each group? We decide: grouping or sharing.",
+  "goal": "We find: how many in each group, and if it is grouping or sharing.",
   "steps": [
-   "We know: 10 counters. 2 equal groups.",
-   "We know the groups, not how many in each. That is sharing.",
-   "Deal 1 to each group, round and round.",
-   "Stop at 10. Count 1 group: 5.",
-   "So there are 5 in each group. Circle sharing."
+   "Draw 2 circles for the 2 groups. Draw 10 dots.",
+   "Deal 1 dot into each group. Keep going until all 10 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 5 in each group. It is sharing."
   ],
-  "why": "5 × 2 = 10. We shared 10 into 2 groups, so it is sharing.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "Divide is sharing equally.",
+   "Deal 1 at a time.",
    "5 in each group.",
-   "10 ÷ 2 = 5.",
    "It is sharing."
   ],
   "answer": "There are 5 in each group. It is sharing."

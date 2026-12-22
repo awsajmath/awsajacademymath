@@ -350,20 +350,17 @@
   "answer": "4.67 rounds to 4.7."
  },
  "warm-2": {
-  "goal": "We find: y in 4y = 36",
+  "goal": "We find: y in 4y = 36.",
   "steps": [
-   "4y means 4 × y.",
    "Undo × 4: share 36 into 4 equal parts.",
-   "36 ÷ 4 = 9.",
-   "Check: 4 × 9 = 36.",
    "So y = 9."
   ],
-  "why": "Dividing undoes multiplying, so y is 36 ÷ 4.",
+  "why": "Sharing into equal groups undoes multiplying.",
   "say": [
-   "4y means 4 × y.",
-   "36 ÷ 4 = 9.",
-   "So y = 9."
+   "Share into equal groups.",
+   "1 group is the unknown.",
+   "y = 9."
   ],
-  "answer": "y = 9"
+  "answer": "y = 9."
  }
 }

@@ -222,19 +222,18 @@
  "youdo-7": {
   "goal": "We find: half of the counters, and circle it.",
   "steps": [
-   "Count all the counters: 10.",
-   "Share them into 2 equal groups, 1 at a time.",
-   "Count 1 group: 5.",
-   "Circle 5 counters. Check: 5 are left.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 10 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So circle 5 counters. Each group is half of 10."
   ],
-  "why": "5 circled and 5 left are equal groups, so each group is half of 10.",
+  "why": "Half is 1 of 2 equal parts. Check: the 5 circled and the 5 left are the same.",
   "say": [
-   "10 in 2 equal groups.",
-   "I circle 5.",
-   "5 are left."
+   "10 in 2 equal parts.",
+   "5 in 1 part.",
+   "I circle 5."
   ],
-  "answer": "Circle 5 counters, because each group of 5 is half of 10."
+  "answer": "Circle 5 counters. Each group is half of 10."
  },
  "pre-0": {
   "goal": "We find: how many apples?",
@@ -270,7 +269,7 @@
   "goal": "We find: double 4.",
   "steps": [
    "Double 4 is 4 + 4.",
-   "Count 4 dots, then 4 more: 8.",
+   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "Double means the same number again: 4 and 4 more.",

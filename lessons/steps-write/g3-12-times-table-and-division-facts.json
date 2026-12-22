@@ -31,19 +31,19 @@
   "answer": "10 more than 485 is 495."
  },
  "warm-2": {
-  "goal": "We find: 356 + 247 = ?",
+  "goal": "We find: 356 + 247.",
   "steps": [
-   "Line up the digits. Ones under ones.",
-   "Ones: 6 + 7 = 13. Write 3, exchange 1 ten.",
-   "Tens: 5 + 4 + 1 = 10. Write 0, exchange 1 hundred.",
-   "Hundreds: 3 + 2 + 1 = 6.",
+   "Write 356 and 247 in columns, ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 4 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 356 + 247 = 603."
   ],
-  "why": "We exchanged twice. Check: 603 − 247 = 356.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones make 13. Exchange 1 ten.",
-   "Tens make 10. Exchange 1 hundred.",
-   "Hundreds make 6.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "356 + 247 = 603."
   ],
   "answer": "356 + 247 = 603."
@@ -95,18 +95,19 @@
   "answer": "7 × 2 = 14."
  },
  "pre-2": {
-  "goal": "We find: double 18 = ?",
+  "goal": "We find: double 18.",
   "steps": [
-   "Double the tens: 10 + 10 = 20.",
-   "Double the ones: 8 + 8 = 16.",
-   "20 + 16 = 36.",
+   "18 is 10 and 8.",
+   "Double 10 is 20. Double 8 is 16.",
+   "Add the two doubles: 20 + 16.",
    "So double 18 = 36."
   ],
   "why": "18 + 18 = 36.",
   "say": [
+   "18 is 10 and 8.",
    "Double 10 is 20.",
    "Double 8 is 16.",
-   "20 + 16 = 36."
+   "Add the two doubles."
   ],
   "answer": "Double 18 = 36."
  },

@@ -64,17 +64,16 @@
  "exit-0": {
   "goal": "We find: how many squares are in step 4.",
   "steps": [
-   "Count the squares in each step: 2, 5, 8.",
-   "Each step adds 3 squares: 2 + 3 = 5, 5 + 3 = 8.",
-   "Add 3 to step 3: 8 + 3 = 11.",
-   "Draw step 4 with 3 more squares than step 3.",
-   "So step 4 has 11 squares."
+   "Count the squares in each step. Write the numbers: 2, 5, 8.",
+   "How many more each step? Look at the jumps: +3 each time.",
+   "Draw step 4 with 3 more squares than step 3. Add 3 to 8.",
+   "So 8 + 3 = 11. Step 4 has 11 squares."
   ],
-  "why": "Each step adds the same 3 squares, so step 4 is 3 more than step 3.",
+  "why": "Each step adds the same 3 squares. Step 4 is 3 more than step 3.",
   "say": [
    "Each step adds 3 squares.",
-   "2, 5, 8, 11.",
-   "Step 4 has 11 squares."
+   "Add 3 to step 3.",
+   "Draw 3 more squares."
   ],
   "answer": "Step 4 has 11 squares (2, 5, 8, 11).",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -85,31 +84,32 @@
    "Step 1 has 3 squares. Each step adds 2.",
    "Step 2: 3 + 2 = 5. Step 3: 5 + 2 = 7.",
    "Step 4: 7 + 2 = 9.",
-   "Step 5: 9 + 2 = 11.",
-   "So step 5 has 11 squares."
+   "Add 2 to step 4 for step 5.",
+   "So 9 + 2 = 11. Step 5 has 11 squares."
   ],
-  "why": "Each step adds 2, so we add 2 once for each new step up to step 5.",
+  "why": "Each step adds 2. We add 2 once for each new step up to step 5.",
   "say": [
    "Each step adds 2 squares.",
-   "3, 5, 7, 9, 11.",
-   "Step 5 has 11 squares."
+   "Add 2 for each step.",
+   "Count up to step 5."
   ],
   "answer": "Step 5 has 11 squares (3, 5, 7, 9, 11)."
  },
  "ido-0": {
   "goal": "We find: step 4 and how many squares it has.",
   "steps": [
-   "Count the squares in each step: 3, 5, 7.",
-   "Each step adds 2 squares: 1 on top, 1 on the right.",
-   "Add 2 to step 3: 7 + 2 = 9.",
-   "Draw step 4: keep the L shape. Add 1 up, 1 right.",
-   "So step 4 has 9 squares."
+   "Count the squares in each step. Write the numbers: 3, 5, 7.",
+   "Look at the jumps: +2 each time.",
+   "The new squares: 1 on top, 1 on the right.",
+   "Draw step 4. Keep the L shape. Add 1 on top, 1 on the right.",
+   "Add 2 to the squares in step 3.",
+   "So 7 + 2 = 9. Step 4 has 9 squares."
   ],
-  "why": "Each step adds the same 2 squares, so step 4 is 2 more than step 3.",
+  "why": "Each step adds the same 2 squares. Step 4 is 2 more than step 3.",
   "say": [
    "Each step adds 2 squares.",
    "1 on top, 1 on the right.",
-   "7 + 2 = 9."
+   "Add 2 to step 3."
   ],
   "answer": "Step 4 has 9 squares (it adds 2: one on top, one on the right).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -117,17 +117,16 @@
  "ido-1": {
   "goal": "We find: where the new squares go, and steps 4 and 5.",
   "steps": [
-   "Count the squares in each step: 2, 4, 6.",
-   "Each step adds a new column of 2 squares.",
-   "Step 4: 6 + 2 = 8.",
-   "Step 5: 8 + 2 = 10.",
-   "So the new squares are a column of 2. Step 4: 8, step 5: 10."
+   "Count the squares in each step. Write the numbers: 2, 4, 6.",
+   "How many more each step? Look at the jumps: +2 each time. Each step adds a new column of 2.",
+   "Add 2 for step 4. Add 2 again for step 5.",
+   "So step 4: 6 + 2 = 8. Step 5: 8 + 2 = 10. The new squares are a column of 2."
   ],
-  "why": "Each step adds one column of 2, so we add 2 for each new step.",
+  "why": "Each step adds one column of 2. We add 2 for each new step.",
   "say": [
    "Each step adds a column of 2.",
-   "Step 4 has 8.",
-   "Step 5 has 10."
+   "Add 2 for step 4.",
+   "Add 2 again for step 5."
   ],
   "answer": "Each step adds a column of 2. Step 4: 8, step 5: 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -135,16 +134,16 @@
  "ido-2": {
   "goal": "We find: how many squares are in step 4.",
   "steps": [
-   "Count the squares in each step: 5, 9, 13.",
-   "Each step adds 4 squares, 1 on each arm.",
-   "Add 4 to step 3: 13 + 4 = 17.",
-   "So step 4 has 17 squares."
+   "Count the squares in each step. Write the numbers: 5, 9, 13.",
+   "How many more each step? Look at the jumps: +4 each time. 1 on each arm.",
+   "Add 4 to the squares in step 3.",
+   "So 13 + 4 = 17. Step 4 has 17 squares."
   ],
-  "why": "The plus shape has 4 arms, and each step adds 1 square to each arm.",
+  "why": "The plus shape has 4 arms. Each step adds 1 square to each arm.",
   "say": [
    "Each step adds 4.",
    "1 on each arm.",
-   "13 + 4 = 17."
+   "Add 4 to step 3."
   ],
   "answer": "Step 4 has 17 squares (it adds 4 each step, one on each arm).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -153,14 +152,13 @@
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "The part that repeats is circle, triangle.",
-   "The last shape is a triangle.",
-   "After a triangle comes a circle.",
+   "The last shape is a triangle. Say the part again from the start.",
    "So the next shape is a circle."
   ],
-  "why": "Circle and triangle take turns, so a circle always follows a triangle.",
+  "why": "Circle and triangle take turns.",
   "say": [
-   "The pattern repeats:",
-   "circle, triangle.",
+   "Circle, triangle repeats.",
+   "Say the part again.",
    "The next shape is a circle."
   ],
   "answer": "circle"
@@ -168,17 +166,16 @@
  "youdo-0": {
   "goal": "We find: step 4 and how many squares it has.",
   "steps": [
-   "Count the squares in each step: 1, 3, 5.",
-   "Each step adds 2 squares.",
-   "Add 2 to step 3: 5 + 2 = 7.",
-   "Draw step 4: a row of 7 squares.",
-   "So step 4 has 7 squares."
+   "Count the squares in each step. Write the numbers: 1, 3, 5.",
+   "How many more each step? Look at the jumps: +2 each time.",
+   "Draw step 4 with 2 more squares. Add 2 to the squares in step 3.",
+   "So 5 + 2 = 7. Step 4 has 7 squares."
   ],
-  "why": "Each step adds the same 2 squares, so step 4 is 2 more than step 3.",
+  "why": "Each step adds the same 2 squares. Step 4 is 2 more than step 3.",
   "say": [
    "Each step adds 2 squares.",
-   "5 + 2 = 7.",
-   "Step 4 has 7 squares."
+   "Add 2 to step 3.",
+   "Draw 2 more squares."
   ],
   "answer": "Step 4 has 7 squares (it adds 2).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -186,16 +183,16 @@
  "youdo-5": {
   "goal": "We find: how many squares are in step 4.",
   "steps": [
-   "Count the squares in each step: 4, 7, 10.",
-   "Each step adds 3 squares: 1 on each end, 1 at the bottom.",
-   "Add 3 to step 3: 10 + 3 = 13.",
-   "So step 4 has 13 squares."
+   "Count the squares in each step. Write the numbers: 4, 7, 10.",
+   "How many more each step? Look at the jumps: +3 each time. 1 on each end, 1 at the bottom.",
+   "Add 3 to the squares in step 3.",
+   "So 10 + 3 = 13. Step 4 has 13 squares."
   ],
-  "why": "Each step adds the same 3 squares, so step 4 is 3 more than step 3.",
+  "why": "Each step adds the same 3 squares. Step 4 is 3 more than step 3.",
   "say": [
    "Each step adds 3 squares.",
-   "10 + 3 = 13.",
-   "Step 4 has 13 squares."
+   "1 on each end, 1 below.",
+   "Add 3 to step 3."
   ],
   "answer": "Step 4 has 13 squares (it adds 3).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -204,17 +201,33 @@
   "goal": "We find: how many squares are in step 5.",
   "steps": [
    "The steps are 1, 3, 6, 10.",
-   "They add 2, then 3, then 4.",
+   "Look at the jumps: +2, then +3, then +4.",
    "Each time it adds 1 more than before. Next it adds 5.",
-   "Add 5 to step 4: 10 + 5 = 15.",
-   "So step 5 has 15 squares."
+   "Add 5 to the squares in step 4.",
+   "So 10 + 5 = 15. Step 5 has 15 squares."
   ],
-  "why": "The amount added grows by 1 each time, so after adding 4 it adds 5.",
+  "why": "The amount added grows by 1 each time. After adding 4, it adds 5.",
   "say": [
-   "It adds 1 more each time:",
-   "2, 3, 4, then 5.",
-   "10 + 5 = 15."
+   "It adds 1 more each time.",
+   "It adds 2, 3, 4, then 5.",
+   "Add 5 to step 4."
   ],
   "answer": "Step 5 has 15 squares (it adds 2, 3, 4, then 5)."
+ },
+ "youdo-4": {
+  "goal": "We decide: how many squares are in step 4.",
+  "steps": [
+   "Step 1 has 4. Each step adds 3.",
+   "Add 3 for each new step: step 2 is 7, step 3 is 10.",
+   "Add 3 to step 3 for step 4.",
+   "So 10 + 3 = 13. Step 4 has 13 squares. Circle b) 13."
+  ],
+  "why": "Each step adds 3. We add 3 once for each new step.",
+  "say": [
+   "Each step adds 3.",
+   "Add 3 for each step.",
+   "Find it in the list."
+  ],
+  "answer": "b) 13 (4, 7, 10, 13)."
  }
 }

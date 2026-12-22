@@ -97,16 +97,17 @@
  "exit-0": {
   "goal": "We find: the missing numbers counting back in 4s.",
   "steps": [
-   "Read the numbers: 8, 4. Each is 4 less.",
-   "Jump back 4 from 4: 0.",
-   "Keep the same jump past 0: −4, −8, −12.",
-   "So the missing numbers are 0, −4, −8, −12."
+   "Read the numbers you know in order: 8, 4.",
+   "The numbers go down 4 for each box.",
+   "Jump back 4 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 8, 4, 0, −4, −8, −12. The missing numbers are 0, −4, −8 and −12."
   ],
-  "why": "The jump stays 4 on both sides of 0.",
+  "why": "Each box is 4 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 4 through 0.",
-   "0, −4, −8, −12."
+   "The step is 4.",
+   "Keep the same jump past 0.",
+   "0, −4, −8 and −12."
   ],
   "answer": "0, −4, −8, −12",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -114,16 +115,17 @@
  "exit-1": {
   "goal": "We find: the next 3 numbers after −20, −15, −10.",
   "steps": [
-   "Each number is 5 more than the number before.",
-   "Jump on 5 from −10: −5.",
-   "Keep the same jump: 0, then 5.",
-   "So the next 3 numbers are −5, 0, 5."
+   "Read the numbers you know in order: −20, −15, −10.",
+   "The numbers go up 5 for each box.",
+   "Jump on 5 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −20, −15, −10, −5, 0, 5. The next 3 numbers are −5, 0 and 5."
   ],
-  "why": "The numbers go up by 5 each time, so we count on in 5s through 0.",
+  "why": "Each box is 5 more than the one before, even past 0.",
   "say": [
-   "The numbers go up",
-   "by 5.",
-   "−5, 0, 5."
+   "The step is 5.",
+   "Keep the same jump past 0.",
+   "−5, 0 and 5."
   ],
   "answer": "−5, 0, 5",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -131,127 +133,134 @@
  "ido-0": {
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
-   "Read the numbers: 8, 6, 4, 2, 0. Each is 2 less.",
-   "Jump back 2 from 0: −2.",
-   "Keep the same jump: −4, −6, −8.",
-   "So the missing numbers are −2, −4, −6, −8."
+   "Read the numbers you know in order: 8, 6, 4, 2, 0.",
+   "The numbers go down 2 for each box.",
+   "Jump back 2 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 8, 6, 4, 2, 0, −2, −4, −6, −8. The missing numbers are −2, −4, −6 and −8."
   ],
-  "why": "The jump stays 2 past 0, so the negatives mirror the positives.",
+  "why": "Each box is 2 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 2 through 0.",
-   "−2, −4, −6, −8."
+   "The step is 2.",
+   "Keep the same jump past 0.",
+   "−2, −4, −6 and −8."
   ],
   "answer": "−2, −4, −6, −8"
  },
  "ido-2": {
   "goal": "We find: the next 3 numbers counting back in 5s from 2.",
   "steps": [
-   "Start at 2. Split 5 into 2 and 3.",
-   "2 back takes you to 0. 3 more: −3.",
-   "Jump back 5 from −3: −8. Then 5 more: −13.",
-   "So the numbers are −3, −8, −13."
+   "Start at 2.",
+   "The numbers go down 5 for each box.",
+   "Jump back 5 for each empty box. From 2, 2 gets you to 0, then 3 more.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, −3, −8, −13. The missing numbers are −3, −8 and −13."
   ],
-  "why": "5 is 2 and 3: 2 jumps reach 0 and 3 more land on −3.",
+  "why": "5 is 2 and 3. 2 jumps reach 0 and 3 more go past it.",
   "say": [
-   "I split 5",
-   "into 2 and 3.",
-   "−3, −8, −13."
+   "I split 5 into 2 and 3.",
+   "Keep the same jump past 0.",
+   "−3, −8 and −13."
   ],
   "answer": "−3, −8, −13"
  },
  "pre-0": {
   "goal": "We find: the next number after 2, 1, 0.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "Keep counting back past 0. 1 less than 0 is −1.",
-   "So the next number is −1."
+   "2, 1, 0: the numbers go down 1 for each box.",
+   "Keep counting down past 0.",
+   "So 2, 1, 0, −1. The next number is −1."
   ],
-  "why": "After 0 we keep counting back, so 1 less than 0 is −1.",
+  "why": "Each number is 1 less than the one before, even past 0.",
   "say": [
-   "I count back",
-   "past 0.",
-   "After 0 comes −1."
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is −1."
   ],
   "answer": "−1"
  },
  "wedo-0": {
   "goal": "We find: the missing numbers counting back in 3s.",
   "steps": [
-   "Read the numbers: 6, 3, 0. Each is 3 less.",
-   "Jump back 3 from 0: −3.",
-   "Keep the same jump: −6, −9, −12.",
-   "So the missing numbers are −3, −6, −9, −12."
+   "Read the numbers you know in order: 6, 3, 0.",
+   "The numbers go down 3 for each box.",
+   "Jump back 3 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 6, 3, 0, −3, −6, −9, −12. The missing numbers are −3, −6, −9 and −12."
   ],
-  "why": "The jump stays 3 every time, past 0 too.",
+  "why": "Each box is 3 less than the one before, even past 0.",
   "say": [
-   "Keep the jump",
-   "of 3 past 0.",
-   "−3, −6, −9, −12."
+   "The step is 3.",
+   "Keep the same jump past 0.",
+   "−3, −6, −9 and −12."
   ],
   "answer": "−3, −6, −9, −12"
  },
  "youdo-0": {
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
-   "Read the numbers: 6, 4, 2. Each is 2 less.",
-   "Jump back 2 from 2: 0. Do not skip 0.",
-   "Keep the same jump: −2, −4, −6. Then −8.",
-   "So the missing numbers are 0, −2, −4, −6."
+   "Read the numbers you know in order: 6, 4, 2, −8.",
+   "The numbers go down 2 for each box.",
+   "Jump back 2 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 6, 4, 2, 0, −2, −4, −6, −8. The missing numbers are 0, −2, −4 and −6."
   ],
-  "why": "The jump stays 2 through 0, and 0 is a stop on the count.",
+  "why": "Each box is 2 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 2 through 0.",
-   "0, −2, −4, −6."
+   "The step is 2.",
+   "Keep the same jump past 0.",
+   "0, −2, −4 and −6."
   ],
   "answer": "0, −2, −4, −6"
  },
  "youdo-1": {
   "goal": "We find: the missing numbers counting on in 4s.",
   "steps": [
-   "Read the numbers: −16, −12. Each is 4 more.",
-   "Jump on 4 from −12: −8, then −4.",
-   "Jump on 4 from −4: 0. Then 4, then 8.",
-   "So the missing numbers are −8, −4, 4."
+   "Read the numbers you know in order: −16, −12, 0, 8.",
+   "The numbers go up 4 for each box.",
+   "Jump on 4 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −16, −12, −8, −4, 0, 4, 8. The missing numbers are −8, −4 and 4."
   ],
-  "why": "Counting on in 4s, the numbers get greater by 4 each time.",
+  "why": "Each box is 4 more than the one before, even past 0.",
   "say": [
-   "Counting on,",
-   "the numbers go up by 4.",
-   "−8, −4, 4."
+   "The step is 4.",
+   "Keep the same jump past 0.",
+   "−8, −4 and 4."
   ],
   "answer": "−8, −4, 4"
  },
  "youdo-2": {
   "goal": "We find: the next 3 numbers after −16, −14, −12.",
   "steps": [
-   "Each number is 2 more than the number before.",
-   "Jump on 2 from −12: −10.",
-   "Keep the same jump: −8, −6.",
-   "So the next 3 numbers are −10, −8, −6."
+   "Read the numbers you know in order: −16, −14, −12.",
+   "The numbers go up 2 for each box.",
+   "Jump on 2 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −16, −14, −12, −10, −8, −6. The next 3 numbers are −10, −8 and −6."
   ],
-  "why": "The numbers go up by 2 each time, so we count on in 2s.",
+  "why": "Each box is 2 more than the one before, below 0 too.",
   "say": [
-   "The numbers go up",
-   "by 2.",
-   "−10, −8, −6."
+   "The step is 2.",
+   "Each box is 2 more.",
+   "−10, −8 and −6."
   ],
   "answer": "−10, −8, −6"
  },
  "youdo-3": {
   "goal": "We find: the next 3 numbers after 24, 18, 12.",
   "steps": [
-   "Each number is 6 less than the number before.",
-   "Jump back 6 from 12: 6, then 0.",
-   "Keep the same jump past 0: −6.",
-   "So the next 3 numbers are 6, 0, −6."
+   "Read the numbers you know in order: 24, 18, 12.",
+   "The numbers go down 6 for each box.",
+   "Jump back 6 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 24, 18, 12, 6, 0, −6. The next 3 numbers are 6, 0 and −6."
   ],
-  "why": "The jump stays 6 through 0, and below 0 the numbers are negative.",
+  "why": "Each box is 6 less than the one before, even past 0.",
   "say": [
    "The step is 6.",
-   "The numbers go down.",
-   "6, 0, −6."
+   "Keep the same jump past 0.",
+   "6, 0 and −6."
   ],
   "answer": "6, 0, −6"
  }

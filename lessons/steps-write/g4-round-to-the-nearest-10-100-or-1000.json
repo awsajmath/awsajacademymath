@@ -363,8 +363,7 @@
   "goal": "We find: the value of the 6 in 46,213.",
   "steps": [
    "Write 46,213 in a place value chart.",
-   "The 6 is in the thousands place.",
-   "6 thousands is 6,000.",
+   "Ring the 6. It is in the thousands place.",
    "So the 6 is worth 6,000."
   ],
   "why": "The 6 is in the thousands place, so it is worth 6 thousands.",
@@ -378,17 +377,17 @@
  "warm-3": {
   "goal": "We find: 346 + 278.",
   "steps": [
-   "Write 346 and 278 in a chart, ones under ones.",
-   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
-   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
-   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "Write 346 and 278 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 346 + 278 = 624."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "346 + 278 = 624."
   ],
   "answer": "346 + 278 = 624."

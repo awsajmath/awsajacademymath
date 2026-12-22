@@ -68,15 +68,14 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "1 to 2 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 1.2. Count on 0.1 each jump.",
-   "1.2, 1.3, 1.4, 1.5.",
-   "So the boxes are 1.3, 1.4 and 1.5."
+   "Start at 1.2. Count on 0.1 for each jump to each box. Say each number.",
+   "So 1.3, 1.4, 1.5. The boxes are 1.3, 1.4 and 1.5."
   ],
-  "why": "10 tenths make 1 whole, so each jump from 1 to 2 is 0.1.",
+  "why": "10 tenths make 1 whole. Each jump from 1 to 2 is 0.1.",
   "say": [
    "Each jump is 0.1.",
-   "I count on from 1.",
-   "1.3, 1.4, 1.5."
+   "I count on from 1.2.",
+   "Say each number."
   ],
   "answer": "The boxes are 1.3, 1.4 and 1.5.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -85,17 +84,15 @@
   "goal": "We find: what each interval is worth, and the number in the box.",
   "steps": [
    "4 to 5 has 5 equal intervals. They make 1 whole.",
-   "1 whole is 10 tenths. Share 10 tenths into 5: 2 tenths each.",
-   "Each interval is 0.2.",
-   "Start at 4. Count on 0.2: 4.2, 4.4.",
-   "So each interval is 0.2, and the box is 4.4."
+   "1 whole is 10 tenths. Share 10 tenths into 5 equal parts.",
+   "Start at 4. Count 1 interval for each jump to the box.",
+   "So 10 tenths shared into 5 is 2 tenths. Each interval is 0.2. Count 4.2, 4.4. The box is 4.4."
   ],
-  "why": "5 equal intervals share 10 tenths, so each one is 2 tenths, or 0.2.",
+  "why": "5 equal intervals share 10 tenths. Each one is 2 tenths, or 0.2.",
   "say": [
    "5 equal intervals from 4 to 5.",
    "Share 10 tenths into 5.",
-   "Each is 0.2.",
-   "4.2, 4.4."
+   "Count each jump to the box."
   ],
   "answer": "Each interval is 0.2. The box is 4.4."
  },
@@ -103,15 +100,14 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 0.2. Count on 0.1 each jump.",
-   "0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8.",
-   "So the boxes are 0.3, 0.6 and 0.8."
+   "Start at 0.2. Count on 0.1 for each jump to each box. Say each number.",
+   "So 0.3, 0.4, 0.5, 0.6, 0.7, 0.8. The boxes are 0.3, 0.6 and 0.8."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump is 1 tenth, or 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 0 to 1 is 0.1.",
   "say": [
    "10 equal jumps from 0 to 1.",
    "Each jump is 0.1.",
-   "0.3, 0.6, 0.8."
+   "Start at 0.2."
   ],
   "answer": "The boxes are 0.3, 0.6 and 0.8."
  },
@@ -119,15 +115,14 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "4 to 5 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 4.2. Count on 0.1 each jump.",
-   "4.2, 4.3, 4.4, 4.5, 4.6, 4.7.",
-   "So the boxes are 4.3 and 4.7."
+   "Start at 4.2. Count on 0.1 for each jump to each box. Say each number.",
+   "So 4.3, 4.4, 4.5, 4.6, 4.7. The boxes are 4.3 and 4.7."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump from 4 to 5 is 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 4 to 5 is 0.1.",
   "say": [
    "Each jump is 0.1.",
    "Count on from 4.2.",
-   "4.3 and 4.7."
+   "Say each number."
   ],
   "answer": "The boxes are 4.3 and 4.7."
  },
@@ -135,16 +130,15 @@
   "goal": "We find: what each interval is worth, and the number at the arrow.",
   "steps": [
    "0 to 1 has 5 equal intervals. They make 1 whole.",
-   "1 whole is 10 tenths. Share 10 tenths into 5: 2 tenths each.",
-   "Each interval is 0.2.",
-   "Start at 0. Count on 0.2 to the arrow: 0.2, 0.4, 0.6.",
-   "So each interval is 0.2, and the arrow is at 0.6."
+   "1 whole is 10 tenths. Share 10 tenths into 5 equal parts.",
+   "Start at 0. Count 1 interval for each jump to the arrow.",
+   "So 10 tenths shared into 5 is 2 tenths. Each interval is 0.2. Count 0.2, 0.4, 0.6. The arrow is at 0.6."
   ],
-  "why": "5 equal intervals share 10 tenths, so each one is 2 tenths, or 0.2.",
+  "why": "5 equal intervals share 10 tenths. Each one is 2 tenths, or 0.2.",
   "say": [
    "5 equal jumps from 0 to 1.",
-   "Each jump is 0.2.",
-   "0.2, 0.4, 0.6."
+   "Share 10 tenths into 5.",
+   "Count each jump to the arrow."
   ],
   "answer": "Each interval is 0.2. The arrow is at 0.6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -153,15 +147,14 @@
   "goal": "We find: the number at the arrow.",
   "steps": [
    "2 to 3 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 2. Count on 0.1 to the arrow.",
-   "2.1, 2.2, 2.3, 2.4.",
-   "So the arrow is at 2.4."
+   "Start at 2. Count on 0.1 for each jump to the arrow. Say each number.",
+   "So 2.1, 2.2, 2.3, 2.4. The arrow is at 2.4."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump from 2 to 3 is 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 2 to 3 is 0.1.",
   "say": [
    "Each jump is 0.1.",
    "Count on from 2.",
-   "2.1, 2.2, 2.3, 2.4."
+   "Say each number."
   ],
   "answer": "The arrow is at 2.4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -170,15 +163,15 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "Each interval is 0.1 (1 tenth). 10 tenths make 1 whole.",
-   "Start at 1.8. Count on 0.1: 1.9.",
-   "1.9 and 0.1 more is 2. Then 2.1.",
-   "So the boxes are 1.9, 2 and 2.1."
+   "Start at 1.8. Count on 0.1 for each jump. Say each number.",
+   "Keep counting on past the whole number.",
+   "So 1.9, then 2, then 2.1. The boxes are 1.9, 2 and 2.1."
   ],
-  "why": "10 tenths make 1 whole, so 1.9 and 1 more tenth is 2.",
+  "why": "10 tenths make 1 whole. 1.9 and 1 more tenth is 2.",
   "say": [
    "Each jump is 0.1.",
-   "1.8, 1.9,",
-   "then 2, then 2.1."
+   "Start at 1.8.",
+   "Keep counting past 2."
   ],
   "answer": "The boxes are 1.9, 2 and 2.1."
  },
@@ -186,15 +179,14 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 0.1. Count on 0.1 each jump.",
-   "0.2, then 0.3, 0.4, 0.5, then 0.6, 0.7, 0.8, 0.9.",
-   "So the boxes are 0.2, 0.5 and 0.9."
+   "Start at 0.1. Count on 0.1 for each jump to each box. Say each number.",
+   "So 0.2, 0.3, 0.4, 0.5, and on to 0.9. The boxes are 0.2, 0.5 and 0.9."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump is 1 tenth, or 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 0 to 1 is 0.1.",
   "say": [
    "Each jump is 0.1.",
-   "I count on from 0.",
-   "0.2, 0.5, 0.9."
+   "I count on from 0.1.",
+   "Say each number."
   ],
   "answer": "The boxes are 0.2, 0.5 and 0.9."
  },
@@ -202,15 +194,14 @@
   "goal": "We find: the number at the arrow.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Find 0.5. Count on 0.1 to the arrow.",
-   "0.6, 0.7.",
-   "So the arrow is at 0.7."
+   "Start at 0.5. Count on 0.1 for each jump to the arrow. Say each number.",
+   "So 0.6, 0.7. The arrow is at 0.7."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump is 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 0 to 1 is 0.1.",
   "say": [
    "Each jump is 0.1.",
    "Start at 0.5.",
-   "0.6, 0.7."
+   "Count to the arrow."
   ],
   "answer": "The arrow is at 0.7.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -219,15 +210,14 @@
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "6 to 7 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 6.3. Count on 0.1 each jump.",
-   "6.3, 6.4, 6.5, 6.6, 6.7, 6.8.",
-   "So the boxes are 6.4 and 6.8."
+   "Start at 6.3. Count on 0.1 for each jump to each box. Say each number.",
+   "So 6.4, 6.5, 6.6, 6.7, 6.8. The boxes are 6.4 and 6.8."
   ],
-  "why": "10 equal jumps make 1 whole, so each jump from 6 to 7 is 0.1.",
+  "why": "10 equal jumps make 1 whole. Each jump from 6 to 7 is 0.1.",
   "say": [
    "Each jump is 0.1.",
    "Count on from 6.3.",
-   "6.4 and 6.8."
+   "Say each number."
   ],
   "answer": "The boxes are 6.4 and 6.8."
  },
@@ -236,14 +226,14 @@
   "steps": [
    "2 to 3 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
    "The midpoint is halfway: 5 intervals from 2.",
-   "Start at 2. Count on: 2.1, 2.2, 2.3, 2.4, 2.5.",
-   "So the arrow is at 2.5."
+   "Start at 2. Count on 0.1 for each jump to the arrow. Say each number.",
+   "So 2.1, 2.2, 2.3, 2.4, 2.5. The arrow is at 2.5, halfway between 2 and 3."
   ],
-  "why": "Halfway splits the 10 intervals into 5 and 5, so it is 5 tenths after 2.",
+  "why": "Halfway splits the 10 intervals into 5 and 5. It is 5 tenths after 2.",
   "say": [
    "Halfway between 2 and 3.",
-   "5 tenths after 2.",
-   "It is 2.5."
+   "5 intervals from 2.",
+   "Count each jump to the arrow."
   ],
   "answer": "The arrow is at 2.5, halfway between 2 and 3."
  }

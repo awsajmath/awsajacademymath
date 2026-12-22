@@ -234,36 +234,35 @@
   "answer": "24 × 7 = 168. There are 168 eggs."
  },
  "warm-1": {
-  "goal": "We find: the missing number in 47 + 38 = 50 + .",
+  "goal": "We find: the missing number in 47 + 38 = 50 + ?.",
   "steps": [
    "50 is 3 more than 47.",
-   "The missing number is 3 less than 38: 35.",
-   "Check: 47 + 38 = 85. 50 + 35 = 85.",
-   "So 47 + 38 = 50 + 35."
+   "To keep the total the same, the missing number is 3 less than 38.",
+   "So 47 + 38 = 50 + 35. Check: both sides make 85."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "47 + 3 = 50.",
-   "38 − 3 = 35.",
-   "Both sides are 85."
+   "50 is 3 more than 47.",
+   "The other number changes the same.",
+   "The missing number is 35."
   ],
   "answer": "47 + 38 = 50 + 35. The missing number is 35."
  },
  "ido-0": {
   "goal": "We find: how many players there are altogether.",
   "steps": [
-   "The story is 15 × 32. Write 15 with 32 under it.",
-   "Ones row: 15 × 2 = 30. Exchange 1 ten.",
-   "Tens row: write 0 first. 15 × 30 = 450.",
-   "Add the 2 rows: 30 + 450 = 480.",
-   "So there are 480 players altogether."
+   "Read the story two times.",
+   "Circle 15 and 32. Draw the bar: 32 equal parts of 15.",
+   "Write 15 with 32 under it. Ones row: 15 × 2 = 30. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 15 × 30 = 450. Exchange when you get 10 or more.",
+   "Add the 2 rows: 30 + 450.",
+   "So 30 + 450 = 480. There are 480 players altogether."
   ],
-  "why": "32 teams of 15 players are equal groups, so we multiply.",
+  "why": "32 is 30 and 2. 15 × 32 is 15 × 2 plus 15 × 30.",
   "say": [
-   "32 teams of 15.",
-   "Ones row, then tens row.",
-   "Add the 2 rows.",
-   "There are 480 players."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "15 × 32 = 480. There are 480 players."
  }

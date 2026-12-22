@@ -328,5 +328,20 @@
    "5 × 7 = 35."
   ],
   "answer": "5 × 7 = 35."
+ },
+ "warm-2": {
+  "goal": "We find: the odd number.",
+  "steps": [
+   "Look at the ones digit of each number. The tens are always in pairs.",
+   "14 is even. 17 is odd. 20 is even.",
+   "So circle 17."
+  ],
+  "why": "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. The ones digit tells.",
+  "say": [
+   "Look at the ones digit.",
+   "Is it odd?",
+   "I circle 17."
+  ],
+  "answer": "17."
  }
 }
