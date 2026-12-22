@@ -270,6 +270,7 @@
   }
   ARR.scene = (D, w, h) => {
     w = Math.max(240, w || 640); h = Math.max(150, h || 300);
+    if (ARR.looks && ARR.looks[D.look]) return ARR.looks[D.look](D, w, h);      // a look from another file (grid.js: 'poly')
     if (D.look === 'box') return boxScene(D, w, h);
     if (D.look === 'plates') return plateScene(D, w, h);
     if (D.look === 'frac') return fracScene(D, w, h);
@@ -395,6 +396,7 @@
     R.forEach((r, i) => { const y = y0 + i * lh; g += chip('n' + i, x0 + lw / 2, y, String(r.n), f * 1.1, 'y'); let x = x0 + lw + 30; r.F.forEach((q, j) => { g += chip(`f${i}_${j}.`, x, y, q.t, f, q.k, { a: 'start' }); x += chipW(q.t, f, q.k) + gp; }); });
     return { svg: g, W: w, H: h };
   }
+  ARR.kit = { HUE, chip, chipW };
   // draw the step's picture in a tool's box; true when it did (the tool's own drawing is for Try it)
   ARR.draw = (ctx, label) => {
     const D = ctx.s.D; if (!D || ctx.mode !== 'show') return false;
@@ -421,6 +423,7 @@
       else if (w === 'draw') q.draw(m(k), { gap: Math.min(300, 2400 / Math.max(1, m(k).length)) });
       else if (w === 'light') q.light(k === 'dots' ? all('[data-d1]') : k === 'lit' ? all('[data-d1]').filter(e => e.getAttribute('fill') === DOT.o) : m(k), {});
       else if (w === 'grow') q.grow(m(k).filter(e => e.tagName !== 'text'), { from: o.from || 'left', gap: 350 });
+      else if (w === 'slide') { const a = m(k), b = a[0] && a[0].getBBox ? a[0].getBBox().width : 0, u = b && o.w ? b / o.w : 0; if (a.length) q.move(a, { dx: o.dx * (u || 40), dy: 0, gap: 0 }); }
       else if (w === 'wait') q.wait(k);
     });
     return q.play();
