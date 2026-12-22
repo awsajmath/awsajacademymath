@@ -237,9 +237,9 @@
   const span = (k, t) => `<span class="dm-${KC[k]}">${TK.util.esc(t)}</span>`;
   const and = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
   if (!document.getElementById('tk-css-sorter')) { const e = document.createElement('style'); e.id = 'tk-css-sorter';
-    e.textContent = '.wyt[data-tool="sorter"] .wy-dm :is(.dm-y, .dm-o, .dm-g, .dm-p, .dm-a) { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }' +
+    e.textContent = '.wyt:is([data-tool="sorter"], [data-tool="matchline"], [data-tool="cube"], [data-tool="datatable"]) .wy-dm :is(.dm-y, .dm-o, .dm-g, .dm-p, .dm-a) { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }' +
       // a narrow panel: the step's words take the full width, the buttons go in the row under them (as on the last step)
-      ['sorter', 'matchline', 'patternmaker', 'ruletable', 'functionmachine', 'sortcircles', 'actionpattern', 'ordercards'].map(k => { const q = `.wyt.narrow.dmstack[data-tool="${k}"] .wy-dm:has(.dm-card)`; return `${q} .dm-card { grid-column: 1 / -1; grid-row: 1; } ${q} .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; } ${q} .dm-play { grid-column: 2; grid-row: 2; }`; }).join(' '); document.head.appendChild(e); }
+      ['sorter', 'matchline', 'patternmaker', 'ruletable', 'functionmachine', 'sortcircles', 'actionpattern', 'ordercards', 'cube', 'datatable', 'tally', 'barchart'].map(k => { const q = `.wyt.narrow.dmstack[data-tool="${k}"] .wy-dm:has(.dm-card)`; return `${q} .dm-card { grid-column: 1 / -1; grid-row: 1; } ${q} .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; } ${q} .dm-play { grid-column: 2; grid-row: 2; }`; }).join(' '); document.head.appendChild(e); }
   let KIN = [];
   const NOUN = /^(cube|sphere|cylinder|cone|rectangular prism|pyramid|triangle|square|circle|rectangle|pentagon|hexagon|quadrilateral|polygon|coin|note|apple|car|ball|pear|dog|cat|star|leaf|cuboid|prime|square number|cube number|formula|expression|unit fraction|non-unit fraction)$/;
   function pred(g0) {

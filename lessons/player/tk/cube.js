@@ -30,6 +30,43 @@
     house: '<path d="M8 46L50 10L92 46" fill="#c0392b" S/><path d="M18 46H82V92H18Z" fill="#f3d39b" S/><path d="M42 92V66H58V92" fill="#8a5a2a" S/>', bed: '<path d="M6 30V88M94 52V88M6 62H94V78H6Z" fill="#8a5a2a" S/><path d="M14 48H36V62H14Z" fill="#fff" S/><path d="M36 50H92V62H36Z" fill="#3b7dd8" S/>',
     cuboid: '<path d="M6 40L24 22H94V60L76 78H6Z" fill="#a9d4f2" S/><path d="M6 40H76V78M76 40L94 22" fill="none" S/>',
     pencil: '<path d="M2 40H78L98 50L78 60H2Z" fill="#f5c518" S/><path d="M2 40H14V60H2Z" fill="#ec7fb0" S/>' };
+  /* pictures in a color: 'red hat', 'green crayon', 'red heart button' (c: the color, i: ink) */
+  const BTN = { round: 'M42 0A42 42 0 1 1 -42 0A42 42 0 1 1 42 0Z', square: 'M-36 -40H36Q40 -40 40 -36V36Q40 40 36 40H-36Q-40 40 -40 36V-36Q-40 -40 -36 -40Z', heart: 'M0 42C-60 2 -46 -40 -22 -38Q-6 -37 0 -20Q6 -37 22 -38C46 -40 60 2 0 42Z', star: 'M0 -46L13 -15L47 -12L21 9L30 42L0 24L-30 42L-21 9L-47 -12L-13 -15Z', flower: 'M0 -44A20 20 0 0 1 20 -24A20 20 0 0 1 40 8A20 20 0 0 1 22 36A20 20 0 0 1 -22 36A20 20 0 0 1 -40 8A20 20 0 0 1 -20 -24A20 20 0 0 1 0 -44Z' };
+  const MUG = 'M-34 -36H22L16 40H-28Z', BOT = 'M-10 -48H10V-32Q26 -24 26 -8V38Q26 48 16 48H-16Q-26 48 -26 38V-8Q-26 -24 -10 -32Z';
+  const OWNC = {
+    balloon: ['r', c => `<path d="M0 -46C26 -46 32 -22 26 -4C20 14 8 24 0 26C-8 24 -20 14 -26 -4C-32 -22 -26 -46 0 -46Z" fill="${c}" S/><path d="M0 26L-6 34H6ZM0 34Q8 40 0 48" fill="${c}" S/>`],
+    hat: ['p', c => `<path d="M0 -38L40 40H-40Z" fill="${c}" S/><path d="M-10 -14H10M-22 12H22" stroke="#fff" stroke-width="7"/><circle cy="-42" r="7" fill="#f5c518" S/>`],
+    crayon: ['b', c => `<path d="M-14 -22L-5 -46H5L14 -22Z" fill="${c}" S/><path d="M-16 -22H16V46H-16Z" fill="${c}" S/><path d="M-16 -8H16M-16 32H16" S fill="none"/>`],
+    leaf: ['g', c => `<path d="M-42 40Q-44 -34 42 -42Q40 42 -42 40Z" fill="${c}" S/><path d="M-46 46L20 -22" fill="none" S/>`],
+    plate: ['', () => `<circle r="44" fill="#fff" S/><circle r="29" fill="#eef3f8" stroke="#8a97a5" stroke-width="3"/>`],
+    mug: ['r', c => `<path d="M18 -20Q44 -24 42 0Q40 22 16 20" fill="none" stroke="${INK}" stroke-width="13"/><path d="M18 -20Q44 -24 42 0Q40 22 16 20" fill="none" stroke="${c}" stroke-width="5"/><path d="${MUG}" fill="${c}" S/>`],
+    bucket: ['', () => `<circle cx="-16" cy="-24" r="15" fill="#e5484d" S/><circle cx="16" cy="-24" r="15" fill="#e5484d" S/><circle cy="-30" r="15" fill="#e5484d" S/><path d="M-38 -18H38L28 46H-28Z" fill="#a7b1ba" S/>`],
+    letter: ['', () => `<path d="M-46 -30H46V30H-46Z" fill="#fdf3d6" S/><path d="M-46 -30L0 8L46 -30" fill="none" S/>`],
+    melon: ['', () => `<ellipse rx="46" ry="38" fill="#2f9e44" S/><path d="M-22 -32Q-34 0 -22 32M0 -38V38M22 -32Q34 0 22 32" fill="none" stroke="#14532d" stroke-width="6"/>`],
+    pen: ['b', c => `<g transform="rotate(35)"><path d="M-9 -34H9V26L0 48L-9 26Z" fill="#fff" S/><path d="M-9 -46H9V8H-9Z" fill="${c}" S/><path d="M9 -40H16V-14" fill="none" S/></g>`],
+    suitcase: ['', () => `<path d="M-14 -24V-40H14V-24" fill="none" stroke="${INK}" stroke-width="8"/><path d="M-44 -24H44V40H-44Z" fill="#c98b4a" S/><path d="M-26 -24V40M26 -24V40" S fill="none"/>`],
+    bottle: ['', () => `<path d="${BOT}" fill="#bfe3f7" S/><path d="M-10 -48H10V-36H-10Z" fill="#3b7dd8" S/><path d="M-26 2H26V22H-26Z" fill="#fff" S/>`],
+    box: ['', () => `<path d="M-44 -26L-28 -42H44V24L28 42H-44Z" fill="#f7c66b" S/><path d="M-44 -26H28V42M28 -26L44 -42" fill="none" S/>`],
+    'long box': ['', () => `<path d="M-48 -8L-38 -20H48V10L38 22H-48Z" fill="#f7c66b" S/><path d="M-48 -8H38V22M38 -8L48 -20" fill="none" S/>`],
+    'tall box': ['', () => `<path d="M-24 -38L-14 -48H24V36L14 48H-24Z" fill="#f7c66b" S/><path d="M-24 -38H14V48M14 -38L24 -48" fill="none" S/>`],
+    'child with a hat': ['', () => `<path d="M0 -50L16 -20H-16Z" fill="#9b59b6" S/><path d="M-34 48Q-34 14 0 14T34 48Z" fill="#3b7dd8" S/><circle cy="0" r="20" fill="#f2c9a0" S/><circle cx="-7" cy="0" r="3" fill="${INK}"/><circle cx="7" cy="0" r="3" fill="${INK}"/>`],
+    'child, no hat': ['', () => `<path d="M-34 48Q-34 14 0 14T34 48Z" fill="#3b7dd8" S/><circle cy="0" r="20" fill="#f2c9a0" S/><circle cx="-7" cy="0" r="3" fill="${INK}"/><circle cx="7" cy="0" r="3" fill="${INK}"/>`],
+    'ball in box': ['', () => `<circle cx="-4" cy="-10" r="22" fill="#f5c518" S/><path d="M-26 -12Q-4 0 18 -12" fill="none" S/><path d="M-42 -4H34V40H-42Z" fill="#c98b4a" S/><path d="M34 -4L46 -16V28L34 40Z" fill="#b07a45" S/>`],
+    'ball by box': ['', () => `<path d="M-48 -4L-38 -18H10L0 -4Z" fill="#e0b27c" S/><path d="M-48 -4H0V40H-48Z" fill="#c98b4a" S/><path d="M0 -4L10 -18V26L0 40Z" fill="#b07a45" S/><circle cx="30" cy="22" r="18" fill="#f5c518" S/><path d="M13 20Q30 30 47 20" fill="none" S/>`] };
+  const inC = (s, z, x) => `<g transform="scale(${z / 100})${x || ''}">${s.replace(/S\//g, ST + '/').replace(/ S /g, ` ${ST} `)}</g>`;
+  // the parts of a colored name: { c: color letter, b: the thing }, or null when it is not one of these pictures
+  function own2(k, z) {
+    let m; if ((m = k.match(/^color (\w+)$/))) { const q = Object.keys(NAME).find(v => NAME[v] === m[1]); return `<rect x="${-z / 2}" y="${-z * .4}" width="${z}" height="${z * .8}" rx="16" fill="${HEX[q]}" stroke="${INK}" stroke-width="4"/><rect x="${-z * .42}" y="${-z * .2}" width="${z * .84}" height="${z * .4}" rx="8" fill="#fff"/>${txt(m[1], fit(m[1], z * .78, z * .34))}`; }
+    if ((m = k.match(/^(cup|bottle) (\d+)%$/))) { const p = +m[2] / 100, C = m[1] === 'cup', id = 'wkl' + (CID++), t0 = C ? -36 : -30, y1 = C ? 40 : 48, yy = y1 - (y1 - t0) * p; return inC(`${C ? `<path d="M18 -20Q44 -24 42 0Q40 22 16 20" fill="none" stroke="${INK}" stroke-width="5"/>` : ''}<path d="${C ? MUG : BOT}" fill="#fff" S/><clipPath id="${id}"><path d="${C ? MUG : BOT}"/></clipPath><rect clip-path="url(#${id})" x="-50" y="${yy}" width="100" height="${y1 - yy}" fill="#7cc4ef"/><path d="${C ? MUG : BOT}" fill="none" S/>`, z); }
+    if ((m = k.match(/^(up|down) (.+)$/))) { const u = m[1] === 'up'; return `<g transform="translate(${-z * .13} 0)">${pic(m[2], z * .7)}</g><path transform="translate(${z * .38} 0) scale(${z / 100}${u ? '' : ' -1'.replace(' ', ' ')})" d="M0 34V-30M-12 -14L0 -32L12 -14" fill="none" stroke="${u ? GREEN : RED}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`.replace(/scale\(([\d.]+) -1\)/, 'scale($1 -$1)'); }
+    if ((m = k.match(/^(black|white) triangle$/))) return inC(`<path d="M0 -42L44 38H-44Z" fill="${m[1] === 'black' ? '#3a424b' : '#fff'}" S/>`, z);
+    if ((m = k.match(/^flipped (.+)$/))) return `<g transform="rotate(180)">${pic(m[1], z)}</g>`;
+    if ((m = k.match(/^turned (.+)$/))) return `<g transform="rotate(45)">${pic(m[1], z * .8)}</g>`;
+    if ((m = k.match(/^(big|small) (.+)$/))) { const r = own2(m[2], z * (m[1] === 'small' ? .55 : 1)); if (r) return r; return Object.values(NAME).includes(m[2].split(' ')[0]) && m[2].includes(' ') ? pic(m[2], z * (m[1] === 'small' ? .55 : 1)) : null; }
+    const w0 = k.split(' ')[0], q = Object.keys(NAME).find(v => NAME[v] === w0), b = q ? k.slice(w0.length + 1) : k;
+    if ((m = b.match(/^(round|square|heart|star|flower) button$/))) return inC(`<path d="${BTN[m[1]]}" fill="${HEX[q || 'b']}" S/>` + [-9, 9].map(x => `<circle cx="${x}" cy="${m[1] === 'heart' ? -6 : 0}" r="6" fill="#fff" stroke="${INK}" stroke-width="3"/>`).join(''), z);
+    const O = OWNC[b]; if (!O || b === 'leaf' && !/^[ryo]$/.test(q || '')) return null; return inC(O[1](HEX[q || O[0]] || '#fff'), z);
+  }
   const CLOTH = { stripes: 'striped', check: 'check', spots: 'spotted', stars: 'star', flowers: 'flower', plain: 'plain' };
   function clothG(d, w, h, id) {      // a piece of cloth w x h round 0,0 with a design
     const x0 = -w / 2, y0 = -h / 2, u = Math.min(w, h) / 5, C = [], P = [];
@@ -50,6 +87,7 @@
     if ((m = t.match(/^(\d) dots$/))) { const D = { 0: [], 1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, -1], [-1, 1], [1, 1]], 5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]] }[m[1]] || []; return `<circle r="${z * .48}" fill="#fffdf5" stroke="${INK}" stroke-width="4"/>${D.map(p => `<circle cx="${p[0] * z * .2}" cy="${p[1] * z * .2}" r="${z * .085}" fill="${HEX.r}"/>`).join('')}`; }
     if ((m = t.match(/^(\d) candles$/))) return `<svg x="${-z / 2}" y="${-z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN.cake.replace(/S\//g, ST + '/')}${range(+m[1], i => { const x = 50 + (i - (+m[1] - 1) / 2) * 15; return `<path d="M${x} 50V24" stroke="${[HEX.b, HEX.r, HEX.g, HEX.p, HEX.o][i]}" stroke-width="7"/><path d="M${x} 21Q${x - 6} 13 ${x} 5Q${x + 6} 13 ${x} 21Z" fill="#f28c28"/>`; }).join('')}</svg>`;
     if (/^\d+$/.test(t)) return `<rect x="${-z * .36}" y="${-z * .46}" width="${z * .72}" height="${z * .92}" rx="12" fill="#fff8dc" stroke="${INK}" stroke-width="4"/>${txt(t, z * .56)}`;
+    if ((m = own2(t.replace(/^shadow /, ''), z))) return /^shadow /.test(t) ? `<g style="filter:brightness(0) opacity(.75)">${m}</g>` : m;
     const sh = /^shadow /.test(t), k = t.replace(/^shadow /, ''), c = k.split(' ')[0], col = Object.keys(NAME).find(q => NAME[q] === c), b = col && k !== 'orange' ? k.slice(c.length + 1) : k, sz = /^(big|small) /.test(k) ? (/^small/.test(k) ? .55 : 1) : 1;
     let s;
     if (OWN[k]) s = `<svg x="${-z / 2}" y="${-z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k].replace(/S\//g, ST + '/')}</svg>`;
@@ -117,7 +155,10 @@
      solids   { solids: { A: [[2, 1], [1, 0]] }, ask, is, unit, own }   take a solid apart and count its cubes
      pairs    { nums, claim, who }   total { n, v }   groups { sets, ask }   gap { a, b, of }   times { rows, k }
      words    { nums, words, dbl }   part { whole, parts }   sort { row }   count { tower, c, ask }   ends { obj, n, up }
-     place    { row, n, claim }      facts { }     whole { tower }   mean { v } */
+     place    { row, n, claim }      facts { }     whole { tower }   mean { v }
+     parts    { row: [colors or things], u: size of the part, next, gap: the hidden one, bad, copy, fin, wh, echo, eq }   a pattern train broken where it starts again;
+              the parts go one under the other: all the same; an unfinished part shows what comes next (bad: the part that does not match)
+     ratio    { names, vals, cols, ask: 'swap' | 'claim' | 'each' }   one tower for each amount, then the numbers in the order of the words */
 (function () {
   'use strict';
   const TK = window.AwsajTK, K = window.AwsajWork; if (!TK || !K) return;
@@ -135,8 +176,8 @@
       steps.push({ say: (own ? (i ? `Do the same again: ${ands(c.map(y))}.` : `Put ${c.map(y).join(', then ')}.`) : row ? `${i ? 'Next' : 'First'}: ${ands(c.map(y))}. Put the same cube${c.length > 1 ? 's' : ''} under ${c.length > 1 ? 'them' : 'it'}.` : `${i ? 'On top' : 'At the bottom'}: ${ands(c.map(y))}.`) +
         (fin ? own ? end(`${cap(ands(words(0, u)))} come again and again. That makes a pattern.`, `My pattern is <b>${words(0, u).join(', ')}</b>.`) : `<br>${row ? 'The 2 trains' : 'The 2 towers'} are ${a('the same')}: ${a(words(0, n > 4 && u ? u : n).join(', '))}${n > 4 && u ? ' again and again' : ''}.` + end('Same colors, in the same order.', `I copy it: <b>${words(0, Math.min(3, n)).join(', ')}</b>.`) : ''), d: { n: Math.min(n, i + chunk), ok: fin } }); }
     while (steps.length > (nx ? 5 : 6)) steps.splice(2, 1);
-    if (nx) steps.push({ say: `The part that repeats is ${y(words(0, u).join(', '))}. So ${a(ands(words(n, nx)))} ${nx > 1 ? 'come' : 'comes'} next.` + end('The same part comes again and again.', `<b>${cap(words(n, nx).join(', '))}</b> comes next.`), d: { n: all, ok: 1, u: 1 } });
-    return { ans: null, eq: nx ? eqW('Next:', words(n, nx).join(', ')) : eqW(own ? 'My pattern:' : 'Copy:', words(0, own && u ? u : Math.min(n, 4)).join(', ')), steps, pic(d, X, H) {
+    if (nx) steps.push({ say: `The part that repeats is ${y(words(0, u).join(', '))}. So ${nx > 3 ? words(n, nx).map(a).join(', ') : a(ands(words(n, nx)))} ${nx > 1 ? 'come' : 'comes'} next.` + end('The same part comes again and again.', nx > 3 ? `<b>${cap(words(n, u).join(', '))}</b>, again and again.` : `<b>${cap(words(n, nx).join(', '))}</b> comes next.`), d: { n: all, ok: 1, u: 1 } });
+    return { ans: null, eq: nx ? eqW('Next:', nx > 3 ? words(n, u).join(', ') + ', again' : words(n, nx).join(', ')) : eqW(own ? 'My pattern:' : 'Copy:', words(0, own && u ? u : Math.min(n, 4)).join(', ')), steps, pic(d, X, H) {
       const out = [];
       if (row) { const q = Math.min(150, 900 / all, H * .27), x = i => 500 + (i - (all - 1) / 2) * q * 1.03, y0 = own ? H * .24 : H * .3, y1 = own ? H * .58 : H * .3 + q * 1.75;
         if (own) L(M.slice(0, u)).forEach((c, i) => out.push(cube('m' + i, mid(u, i, q * 1.5), y0, q * .9, c)));
@@ -150,6 +191,42 @@
         range(n, i => out.push(i >= d.n ? box('e' + i, xb, Y(i), q * .94, q * .94, { c: GREY, d: 1, w: 3 }) : cube('c' + i, xb, Y(i), q, M[i])));
         if (d.ok) range(n, i => out.push(line('k' + i, xa + q * .6, Y(i), xb - q * .6, Y(i), GREEN, 6))); }
       return out; } };
+  });
+
+  const blkG = (q, t, f) => `<rect x="${-q / 2}" y="${-q / 2}" width="${q}" height="${q}" rx="${q * .1}" fill="${f || '#fff8dc'}" stroke="${INK}" stroke-width="4"/>${K.pic(t, q * .8)}`;
+  add('parts', w => {
+    const R = w.row, n = R.length, u = w.u, U = R.slice(0, u), full = Math.floor(n / u), left = n % u, nx = w.next || 0, gp = w.gap, rows = Math.ceil((n + nx) / u), bad = w.bad, isC = t => t === 'white' || t === 'black' || Object.values(NAME).includes(t), sh = t => t.replace(/^(\w+) (button|cube)$/, '$1').replace(/^tri@.*/, 'triangle').replace(/@.*/, ''), J = L => L.map(sh).join(', '), F = R.concat(range(nx, i => U[(n + i) % u])), nt = J(F.slice(n)), P = (f, z) => z.length > 15 ? z.split(', ').map(f).join(', ') : f(z), un = isC(R[0]) ? 'cube' : 'block', st = [];
+    if (w.copy) st.push({ say: `Look at the train: ${P(y, J(R))}. Say it and do it.`, d: { n } }, { say: `Now copy it. Put ${P(o, J(R))} under it.`, d: { n, c: 1 } }, { say: `The 2 trains are the same: ${P(a, J(R))}.` + end('Same things, in the same order.', `I copy it: <b>${J(R)}</b>.`), d: { n, c: 1, ok: 1 } });
+    else { const row1 = gp != null ? J(R.map((t, i) => i === gp ? '?' : t)) : n > 9 ? `${J(R.slice(0, 6))} ...` : J(R);
+      st.push({ say: row1.length > 24 ? `${y('Make the pattern')} as a train. Say it: ${row1}.` : `Make the pattern as a train: ${P(y, row1)}.`, d: { n } }, { say: `${u === 1 ? 'Look' : `Find where ${o(sh(U[0]))} starts again`}. Break the train there.`, d: { n, b: 1 } });
+      if (bad != null) { st.push({ say: `Put the parts one under the other. Each part must be ${P(y, J(U))}.`, d: { n, b: 2 } }); const k = F.findIndex((t, i) => t !== U[i % u]); st.push({ say: `Part ${bad + 1} does not match. It starts with ${o(sh(R[k]))}. It must be ${a(sh(U[k % u]))}. This is ${a('the mistake')}.` + end('Every part must be the same.', `It must be <b>${sh(U[k % u])}</b>.`), d: { n, b: 2, k, ok: 1 } }); }
+      else if (gp != null) st.push({ say: 'Put the parts one under the other. Now look up and down.', d: { n, b: 2 } }, { say: `Look at the other part: after ${g(sh(U[gp - 1]))} comes ${a(sh(R[gp]))}. The missing shape is a ${a(sh(R[gp]))}.` + end('Each part is the same.', `The <b>${sh(R[gp])}</b> is missing.`), d: { n, b: 2, ok: 1 } });
+      else if (nx) st.push({ say: `Put the parts one under the other. Each full part is ${P(g, J(U))}. ${left ? 'The last part is not finished.' : 'All the parts are finished. Start a new one.'}`, d: { n, b: 2 } }, { say: w.fin ? w.fin.replace(/\[(.*?)\]/g, (m, x) => a(x)) + end(w.wh || 'Each part is the same.', w.echo || `<b>${cap(nt)}</b> comes next.`) : `${left ? `After ${sh(R[n - 1])}` : `Each part starts with ${sh(U[0])}`}: ${P(a, nt)} ${nx > 1 ? 'come' : 'comes'} next.` + end(w.wh || 'Each part is the same.', w.echo || `<b>${cap(nt)}</b> ${nx > 1 ? 'come' : 'comes'} next.`), d: { n: n + nx, b: 2, ok: 1 } });
+      else st.push({ say: `Put the parts one under the other. ${w.fin ? w.fin.replace(/\[(.*?)\]/g, (m, x) => a(x)) : `They are the same. The part that repeats is ${P(a, J(U))}.`}` + end(w.wh || 'The same part comes again and again.', w.echo || `The repeat is <b>${J(U)}</b>.`), d: { n, b: 2, ok: 1 } }); }
+    return { ans: w.ans || null, eq: d => `${W(w.eq || (w.copy ? 'Copy:' : bad != null ? 'It must be' : gp != null ? 'Missing:' : nx ? 'Next:' : 'The repeat:'))}${E.a(w.copy ? J(R) : bad != null ? sh(U[F.findIndex((t, i) => t !== U[i % u]) % u]) : gp != null ? sh(R[gp]) : nx ? nt : J(U), d)}`, steps: st, pic(d, X, H) {
+      const q0 = Math.min(150, 960 / (n + (rows - 1) * .45), H * .3), q2 = Math.min(180, (H - 40) / rows / 1.14, 800 / u), out = [], G = (t, q) => isC(t) ? cubeG0(q, t) : blkG(q, t), two = w.copy;
+      if (two) { const q = Math.min(230, 820 / n, H * .36), x = i => 500 + (i - (n - 1) / 2) * q * 1.04, ya = H * .27, yb = H * .73; range(n, i => { out.push({ id: 'c' + i, x: x(i), y: ya, g: G(R[i], q), in: 'drop' }); out.push(d.c ? { id: 'd' + i, x: x(i), y: yb, g: G(R[i], q), in: 'drop' } : box('e' + i, x(i), yb, q * .94, q * .94, { c: GREY, d: 1, w: 4 })); if (d.ok) out.push(line('k' + i, x(i), ya + q * .55, x(i), yb - q * .55, GREEN, 9)); }); return out; }
+      const S = d.b === 2, gap = d.b === 1 ? q0 * .45 : 0, tw = n * q0 + gap * (Math.ceil(n / u) - 1);
+      F.forEach((t, i) => { const r = Math.floor(i / u), c = i % u, q = S ? q2 : q0, x = S ? 500 + (c - (u - 1) / 2) * q * 1.02 : 500 - tw / 2 + (i + .5) * q + r * gap, yy = S ? H / 2 + (r - (rows - 1) / 2) * q2 * 1.14 : H * .46, on = i < d.n && (i !== gp || d.ok); if (!on) { if (S || i === gp) out.push(box('e' + i, x, yy, q * .94, q * .94, { c: GREY, d: 1, w: 4 }), T('q' + i, x, yy, '?', q * .5, GREY, { in: 'fade' })); return; }
+        out.push({ id: 'c' + i, x, y: yy, k: q / 100, g: G(t, 100 * .98), in: 'drop' }); if (d.ok && (i >= n || i === gp)) out.push(ring('r' + i, x, yy, q * 1.06, q * 1.06)); });
+      if (S && bad != null) { const yy = H / 2 + (bad - (rows - 1) / 2) * q2 * 1.14; if (d.k != null) { const x = 500 + (d.k % u - (u - 1) / 2) * q2 * 1.02; out.push(ring('b', x, yy, q2 * 1.06, q2 * 1.06, RED)); } }
+      if (S && d.ok && !nx && bad == null && gp == null) out.push(ring('u', 500, H / 2 - (rows - 1) / 2 * q2 * 1.14, u * q2 * 1.02 + 16, q2 * 1.1));
+      if (d.b === 1) range(Math.ceil(n / u), r => { const m = Math.min(u, n - r * u), x0 = 500 - tw / 2 + r * (u * q0 + gap); out.push(line('l' + r, x0 + 8, H * .46 + q0 * .72, x0 + m * q0 - 8, H * .46 + q0 * .72, r % 2 ? GREEN : '#e0701a', 9)); });
+      return out; } };
+  });
+  const cubeG0 = (q, t) => { return K.cubeG(q, t === 'white' ? '#fff' : t === 'black' ? '#3a424b' : Object.keys(NAME).find(z => NAME[z] === t)); };
+
+  add('ratio', w => {
+    const N = w.names, V = w.vals, C = w.cols, n = N.length, A = w.ask, st = [], rt = V.join(' : '), col = [o, g, y], sw = V.slice().reverse().join(' : ');
+    if (A === 'each') { const [p, q] = V, k = w.groups; st.push({ say: `There are ${y(`${k} groups`)}. Each group is the same.`, d: { g: k } }, { say: `Look at 1 group. It has ${o(`${p} ${N[0]}`)}.`, d: { g: k, one: 1 } }, { say: `Count the ${N[1]} in this group: ${count(0, q)}. For every ${p} ${N[0]} there are ${a(`${q} ${N[1]}`)}.` + end('The other group is the same.', `For every <b>${p} ${N[0]}</b>, <b>${q} ${N[1]}</b>.`), d: { g: k, one: 1, ok: 1 } });
+      return { ans: q, eq: d => `${W(`${p} ${N[0]} :`)}${E.a(`${q} ${N[1]}`, d)}`, steps: st, pic(d, X, H) { const c = Math.min(150, (H - 110) / (p + q)), out = [], hh = (p + q) * c + 50; range(k, i => { const x = 500 + (i - (k - 1) / 2) * 400, hot = d.one && !i; out.push(box('b' + i + (hot ? 'h' : ''), x, H / 2, 330, hh, { c: hot ? BLUE : '#c3ccd6', w: hot ? 8 : 4, rx: 24, f: '#fbfcfd' })); range(p + q, j => { const ly = H / 2 + hh / 2 - 25 - (j + .5) * c; out.push(cube(`c${i}_${j}`, x, ly, c * .97, j < p ? C[0] : C[1], d.one && i ? { o: .3 } : null)); if (hot && j < p) out.push(T('m' + j, x + c * .5 + 34, ly, j + 1, 54, '#b85a14')); if (hot && d.ok && j >= p) out.push(T('n' + j, x + c * .5 + 34, ly, j - p + 1, 54, BLUE)); }); }); return out; } }; }
+    N.forEach((t, i) => st.push({ say: `${i ? 'Next' : 'First'}, a tower for ${col[i](t)}. Count: ${count(0, V[i])}. ${col[i](V[i])}.`, d: { n: i + 1 } }));
+    const W0 = `The words say ${N.join(n > 2 ? ', then ' : ' to ')}. Keep that order`;
+    if (!A) st.push({ say: `${W0}: ${a(rt)}.` + end('The order of the numbers is the order of the words.', `${cap(N.join(' to '))} is <b>${rt}</b>.`), d: { n, s: 1, ok: 1 } });
+    else st.push({ say: `${cap(N[0])} first, then ${N[1]}: ${A === 'swap' ? a(rt) : y(rt)}.`, d: { n, s: 1 } }, { say: `Now ${N[1]} first. Swap the towers: ${A === 'swap' ? a(sw) : o(sw)}.` + (A === 'swap' ? end('Change the order of the words. Change the order of the numbers.', `${cap(N[1])} to ${N[0]} is <b>${sw}</b>.`) : ` The first number is now ${N[1]}. The same? ${a('False')}.` + end(`${rt} means ${V[0]} ${N[0]}. ${sw} means ${V[1]} ${N[0]}.`, `<b>${rt}</b> is not <b>${sw}</b>.`)), d: { n, s: 1, w: 1, ok: 1 } });
+    return { ans: A === 'claim' ? 'False' : V, eq: d => A === 'claim' ? `${W(`${rt} = ${sw}?`)}${E.a('False', d)}` : A === 'swap' ? `${E.a(rt, d)}${W('and')}${E.a(sw, d)}` : `${W(N.join(' : ') + ' =')}${E.a(rt, d)}`, steps: st, pic(d, X, H) { const mx = Math.max(...V), q = Math.min(120, (H - 200) / mx), yb = H - 160, gx = Math.min(330, 940 / n), out = [], x = i => 500 + ((d.w ? n - 1 - i : i) - (n - 1) / 2) * gx, big = d.ok && A !== 'claim' ? BLUE : INK;
+      out.push(line('fl', 60, yb, 940, yb, INK, 6, 0, { in: 'fade' })); N.forEach((t, i) => { if (i < d.n) range(V[i], k => out.push(cube(`c${i}_${k}`, x(i), yb - (k + .5) * q, q * .97, C[i]))); else out.push(box('e' + i, x(i), yb - q / 2, q * .94, q * .94, { c: GREY, d: 1, w: 3 })); out.push(T('n' + i, x(i), yb + 34, t, Math.min(...N.map(z => fit(z, gx - 20, 46))), INK, { in: 'fade' })); if (i < d.n) out.push(T('v' + i, x(i), yb + 108, V[i], 84, d.s ? big : INK)); });
+      if (d.s) range(n - 1, i => out.push(T('co' + i, 500 + (i + .5 - (n - 1) / 2) * gx, yb + 104, ':', 84, big))); return out; } };
   });
 
   add('clues', w => {
