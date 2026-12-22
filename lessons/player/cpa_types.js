@@ -24058,6 +24058,10 @@
     return null;
   } });
 
+  /* ==== GAPS K-G3: templates for problems no type above claims (K, G1, G2, G3). Only the K-G3 gaps job adds here. ==== */
+
+  /* ==== GAPS G4-G5: templates for problems no type above claims (G4, G5). Only the G4-G5 gaps job adds here. ==== */
+
   function words(el) {
     const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; });   // 3/8, not 38
