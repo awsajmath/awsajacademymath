@@ -512,6 +512,10 @@ def params_for(t, text, grade, answer="", pic=()):
         if k:
             P["kind"] = k
     P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
+    if t.startswith("multdiv_") or t == "check_multdiv":
+        P.update(multdiv_params.own_tier(t, text, grade))  # the lesson's own two numbers (the size key sees only the bigger one)
+        if "tier" in P:
+            P["key"] = None
     if t == "fractions_dec_shaded" and answer:
         # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
         # regen.js sizeKey reads a generated picture problem's answer; the words' "1 hundredth", "/100" are not its size

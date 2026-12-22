@@ -353,6 +353,15 @@ G6_TYPE = {
     "multdiv_three": [("g6_exponent", 1, "6.EE.A.1 Exponents"), ("g6_expression", 1, "6.EE.A.2c Evaluate an expression")],
     "multdiv_compare": [("g6_expression", 0, "6.EE.A.2c Evaluate an expression"), ("g6_expression", 1, "6.EE.A.2c Evaluate an expression")],
 }
+# Kindergarten to Grade 3 multiplication and division: the next two grades' work fills the Enrichment levels before any
+# Grade 6 level (audit, Dec 22: a Grade 2 "Double 6" went to 3,618 ÷ 18)
+UP_MULTDIV = {
+    "G2": [("multdiv_fact", {"grade": "G3", "op": "÷", "table": 4, "tier": 2}, "Times-table facts (Grade 3)"), ("multdiv_missing", {"grade": "G3", "table": 3, "tier": 2}, "Missing number (Grade 3)"),
+           ("multdiv_remainder", {"grade": "G3", "tier": 0}, "Division with remainders (Grade 3)"), ("multdiv_area", {"grade": "G3", "tier": 0}, "Area model (Grade 3)")],
+    "G3": [("multdiv_remainder", {"grade": "G4", "tier": 2}, "Division with remainders (Grade 4)"), ("multdiv_column", {"grade": "G4", "tier": 2}, "Column multiplication (Grade 4)"),
+           ("multdiv_divide", {"grade": "G4", "tier": 2}, "Short division (Grade 4)")],
+}
+UP_MULTDIV.update({"PK": UP_MULTDIV["G2"], "K": UP_MULTDIV["G2"], "G1": UP_MULTDIV["G2"]})
 FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, params, label)
     "cpv": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("sequence", {"grade": "PK", "step": 1, "tier": 0}, "Say the next number"),
             ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
@@ -471,6 +480,8 @@ def ladders(data, grades):
             ahead = walk(st, lambda k: fwd.get(k, []), "enr") if st else []
             g6 = [dict(type=a, params={"grade": "G5", "tier": b}, kind="enr", grade="G6", label="Enrichment: Grade 6, " + c, std=c.split(" ")[0])
                   for a, b, c in G6_TYPE.get(t, []) + G6[fam]]
+            if fam == "multdiv" and g in UP_MULTDIV:
+                g6 = [dict(type=a, params=dict(b), kind="enr", grade=b["grade"], label="Enrichment: " + c, std="") for a, b, c in UP_MULTDIV[g]] + g6
             rt, rp, rl = reason_for(t, P)
             req.append(dict(type=t, params=P, grade=g, pre=own + chain, fallback=fb, enr=ahead, g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)

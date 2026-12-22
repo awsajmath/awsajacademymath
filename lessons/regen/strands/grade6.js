@@ -191,7 +191,7 @@
       var g = gcd(v.a, v.b), ua = v.a / g, ub = v.b / g;
       return out({
         prompt: 'Find the missing number in the equivalent ratios.', frame: fr,
-        steps: [{ text: 'Simplify ' + v.a + ' : ' + v.b + '.', change: v.a + ' : ' + v.b + ' = ' + ua + ' : ' + ub, say: 'Find the unit ratio.' },
+        steps: [g === 1 ? { text: v.a + ' : ' + v.b + ' is already simple.', change: v.a + ' : ' + v.b, say: 'Start with this ratio.' } : { text: 'Simplify ' + v.a + ' : ' + v.b + '.', change: v.a + ' : ' + v.b + ' = ' + ua + ' : ' + ub, say: 'Find the simplest ratio.' },
           { text: 'Find the scale factor.', change: v.blank === 'c' ? v.d + ' ÷ ' + ub + ' = ' + v.d / ub : v.c + ' ÷ ' + ua + ' = ' + v.c / ua, say: 'How many times bigger?' },
           { text: 'Multiply the other number by it.', change: (v.blank === 'c' ? ua : ub) + ' × ' + (v.blank === 'c' ? v.d / ub : v.c / ua) + ' = ' + ans, say: 'The missing number is ' + ans + '.' }],
         mistake: add + ' = added the same number to both, not multiplied.'
@@ -249,8 +249,8 @@
       var x = v.b + SUP[v.e], rep = []; for (var i = 0; i < v.e; i++) rep.push(v.b);
       return out({
         prompt: 'Find ' + x + '.', frame: x + ' = []',
-        steps: [{ text: 'The exponent says how many times to multiply.', change: x + ' = ' + rep.join(' × '), say: v.b + ' times itself, ' + v.e + ' times.' },
-          { text: 'Multiply step by step.', change: rep.join(' × '), say: 'Multiply two at a time.' },
+        steps: [{ text: 'The exponent says how many times to multiply.', change: x + ' = ' + rep.join(' × '), say: 'Multiply ' + v.e + ' ' + v.b + 's.' },
+          { text: 'Multiply step by step.', change: rep.slice(1).map(function (z, i) { return fmt(Math.pow(v.b, i + 1)) + ' × ' + v.b + ' = ' + fmt(Math.pow(v.b, i + 2)); }).slice(-3).join(', '), say: 'Multiply by ' + v.b + ' each time.' },
           { text: 'Write the answer.', change: x + ' = ' + fmt(v.v), say: 'The answer is ' + fmt(v.v) + '.' }],
         mistake: fmt(v.b * v.e) + ' = multiplied ' + v.b + ' by ' + v.e + '.'
       }, num(fmt(v.v)));

@@ -1331,7 +1331,7 @@
       // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
       if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
-      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
+      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + String(why[i]).replace(/\.$/, ''); }).filter(Boolean).join('; ') + '.' };
       if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       if (bx) {
         p.choices.boxes = true;

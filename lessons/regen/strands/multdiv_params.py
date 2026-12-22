@@ -748,6 +748,28 @@ def _model5(lines, head):
     return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "name": name, "nm": nm}
 
 
+LINES_PIC = [(r"^Use the array\. ", ""), (r"^Use the tracks\. ", ""), (r"^Write the multiplications for the arrays\.", "Complete the multiplications."),
+             (r" Look at the groups of \d+\.$", ""), (r"^Use the Gattegno chart\. ", "")]
+
+
+def _links5(M, head):
+    """What the lesson's words say about its numbers: "Add 1 row of 7" is one more 7 (35, then 42); "double, then double again" is
+    always × 4; "Choose how to split 8" keeps the 8 (7 cannot be split into equal parts)."""
+    m = re.search(r"Use (\d+) ÷ (\d+) = \d+\. Add 1 row of \2\.", head)
+    if m:
+        c, b, d = (M["name"].get(_F(x)) for x in (int(m.group(1)), int(m.group(2)), int(m.group(1)) + int(m.group(2))))
+        if c and b and d:
+            M["cons"] = ";".join([x for x in M["cons"].split(";") if x and not x.endswith("=" + d)] + ["%s+%s=%s" % (b, c, d)])
+    m = re.search(r"[Dd]ouble(?: it twice|, then double again)|Choose how to split (\d+)", head)
+    k = M["name"].get(_F(int(m.group(1) or 4))) if m else None
+    if k:
+        n = m.group(1) or "4"
+        M["tpl"] = " ".join(n if t == k else t for t in M["tpl"].split(" "))
+        M["lead"] = M["lead"].replace("{%s}" % k, n)
+        M["cls"] = ",".join(x for x in M["cls"].split(",") if not x.startswith(k + ":"))
+        M["cons"] = ";".join(x for x in M["cons"].split(";") if x and k not in x)
+
+
 def _lines(text):
     head, frame = (text.split("|", 1) + [""])[:2]
     head = head.strip()
@@ -760,9 +782,13 @@ def _lines(text):
     lines, (boxes, kinds) = got
     if know and any(x == "B" for seg in lines[0] for x in seg):
         return {}
+    # words that point to a picture the type does not draw (an array, tracks, groups, a chart)
+    for rx, to in LINES_PIC:
+        head = re.sub(rx, to, head)
     M = _model5(lines, head)
     if not M:
         return {}
+    _links5(M, head)
     blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
     out = {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
     if know:
@@ -927,7 +953,7 @@ def _dbl(text):
     mm = re.match(r"^(?:Count (\d+) and \d+\. Complete: double \d+ is ___\.|Count the spots\. Double (\d+) is ___\.|1\. Find double (\d+)\. 2\. Find it on the caterpillar\.)$", head)
     if mm:
         n = int(next(g for g in mm.groups() if g))
-        lead = "Find double {n}." if head.startswith("1.") else lead_of(head, n)
+        lead = "Find double {n}." if head.startswith("1.") else lead_of(head.replace("Count the spots. ", ""), n)  # no spots are drawn
         return {"form": "is", "lead": lead, "c": band(n)}
     mm = re.match(r"^(Find|Circle) the number (?:that was )?doubled to make (\d+)\.$", head)
     if mm:
@@ -1275,8 +1301,8 @@ ROUND3["multdiv_multistep"] = _multistep
 
 def _tens(text):
     """round 6: "Multiply. Use 4 × 3 = 12. |" with the column 40 × 3 drawn: a 1-digit number of tens times a 1-digit number
-    (D 1, z 1). The words have no tens number and the answer (120, 300) is not the size: the tier fields say it."""
-    return {"D": 1, "z": 1} if re.match(r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", text) else {}
+    (tier 0: D 1, z 1). The words have no tens number and the answer (120, 300) is not the size."""
+    return {"tier": 0} if re.match(r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", text) else {}
 
 
 ROUND3["multdiv_tens"] = _tens
@@ -1590,3 +1616,131 @@ def _cmp10(text):
 
 
 ROUND3.update({"multdiv_derive": _derive, "multdiv_cmp10": _cmp10})
+
+
+# ---------------------------------------------------------------- audit (Dec 22): the lesson's own tier, from its own two numbers
+# The size key is the band of the biggest number only. It cannot tell 1,236 × 4 from 1,236 × 36, 672 ÷ 4 from 672 ÷ 16, or
+# 260 ÷ 20 from 13 × 20, so Same was often another kind of problem. For these types the tier is read here from the digits of
+# the lesson's own two numbers and its own sign. It is given as the tier (not as a tier field), so the ladder keeps all its
+# core levels. coverage_strands.params_for then uses no size key.
+_OP = re.compile(r"(?<![\d,.])(\d[\d,]*) ([×÷]) (\d[\d,]*)(?![\d.]|,\d)")
+MD_KINDS = [("f25", "G2 G3"), ("fact", "G2 G3 G4"), ("div", "G2 G3 G4 G5"), ("x10", "G3 G4 G5"), ("d10", "G4 G5"), ("m2", "G3 G4 G5"), ("d0", "G4 G5")]
+
+
+def _asked(text):
+    """(a, sign, b) of the problem the lesson asks: the one in its instruction, else the last one of its work line"""
+    head, _, work = text.partition(" | ")
+    ops = _OP.findall(head)
+    if ops and not re.match(r"\d+ × \d+ = ", head):
+        a, o, b = ops[0]
+    else:
+        ops = _OP.findall(work) or ops
+        if not ops:
+            return None
+        a, o, b = ops[-1]
+    return _num(a), o, _num(b)
+
+
+def _table(text):
+    """a times-table fact: op, table (the number the lesson counts in) and the tier of the other factor"""
+    ops = [(_num(a), o, _num(b)) for a, o, b in _OP.findall(text.partition(" | ")[2] or text)]
+    if not ops:
+        return {}
+    op = ops[0][1]
+    ops = [x for x in ops if x[1] == op]
+    if op == "÷":
+        t = max(b for a, o, b in ops)
+        k = max((a // b for a, o, b in ops if b == t), default=0)
+    else:
+        # the table is the factor its facts share (2 × 6, 5 × 6, 10 × 6), else the second one (5 × 7: count in 7s)
+        same = lambda i: len({x[i] for x in ops}) == 1
+        i = 0 if len(ops) > 1 and same(0) and not same(2) else 2
+        if not 2 <= ops[0][i] <= 12:
+            i = 2 - i
+        t = ops[0][i]
+        k = max(x[2 - i] for x in ops if x[i] == t)
+    P = {"op": op}
+    if 2 <= t <= 12:
+        P["table"] = t
+    P["tier"] = (0 if op == "÷" and "[PIC]" in text else 1) if k <= 5 else 2 if k <= 10 else 3
+    return P
+
+
+def own_tier(t, text, grade):
+    """{"tier": n} (and op, table) for the types the size key cannot place, else {}"""
+    nd = lambda x: len(str(x))
+    if t == "multdiv_fact":
+        return _table(text)
+    if t == "multdiv_double":
+        ds = [_num(x) for x in re.findall(r"[Dd]ouble (\d+)", text)] or [_num(x) for x in re.findall(r"(\d+) \+ \1", text)]
+        hs = [_num(x) // 2 for x in re.findall(r"(\d+) ÷ 2 =|Half of (\d+)|Halve (\d+)", text) for x in x if x]
+        half = bool(hs) and not ds
+        n = (hs[0] if half else ds[-1] if ds else 0)
+        if not n:
+            return {}
+        P = {"tier": 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 19 else 3}
+        return dict(P, op="half") if half else P
+    if t == "multdiv_compare":
+        ops = _OP.findall(text)
+        if ops and all(o == "÷" for a, o, b in ops):
+            return {"tier": 2}
+        if len(ops) == 2 and ops[0][0] == ops[1][2] and ops[0][2] == ops[1][0]:
+            return {"tier": 0}
+        return {}
+    if t == "multdiv_orderops":
+        e = text.partition(" | ")[2] or text
+        n = len(re.findall(r" [+−×÷] ", e))
+        if "{" in e:
+            return {"tier": 4}
+        if "[" in e:
+            return {"tier": 3}
+        if e.count("=") > 1:
+            return {}
+        return {"tier": 2 if "(" in e else 0 if n <= 2 else 1} if n else {}
+    if t == "check_multdiv":
+        m = _OP.search(text)
+        if not m:
+            return {}
+        a, o, b = _num(m.group(1)), m.group(2), _num(m.group(3))
+        big = a if o == "×" else a // b
+        k = ("x10" if o == "×" else "d10") if b in (10, 100, 1000) and big > 12 else ("m2" if max(a, b) > 12 else "fact") if o == "×" else "div" if big <= 12 else "d0"
+        L = [x for x, g in MD_KINDS if grade in g.split()]
+        return {"tier": L.index(k)} if k in L else {}
+    if t not in ("multdiv_tens", "multdiv_column", "multdiv_area", "multdiv_divide", "multdiv_remainder"):
+        return {}
+    q = _asked(text)
+    if not q:
+        return {}
+    a, o, b = q
+    if t == "multdiv_tens":
+        if o == "×" and a % 10 == 0 and (b % 10 or len(str(a).rstrip("0")) == 1 and a > b):
+            a, b = b, a  # 80 × 2, 30 × 9: the tens number is the first one
+        z = min(3, nd(b) - len(str(b).rstrip("0")))
+        x = a if o == "×" else a // b
+        if not z:
+            return {}
+        return {"op": o, "tier": z - 1 if x <= 9 else 2 + min(z, 2)}
+    if t == "multdiv_column" and o == "×":
+        if b > a:
+            a, b = b, a
+        if b < 10:
+            return {"tier": {2: 1 if any(int(c) * b >= 10 for c in str(a)) else 0, 3: 2}.get(nd(a), 3)}
+        return {"tier": {2: 4, 3: 5}.get(nd(a), 6)}
+    if t == "multdiv_area":
+        if o == "÷":
+            return {"op": "÷", "tier": (0 if a < 100 else 1) if b < 10 else 2 if a < 1000 else 3}
+        a, b = max(a, b), min(a, b)
+        return {"tier": 0 if a <= 19 and b <= 12 else 1} if b < 10 or a <= 12 else {}
+    if t == "multdiv_divide" and o == "÷":
+        if b >= 10:
+            return {"tier": 5 if a < 1000 else 6}
+        ex, r = False, 0
+        for i, c in enumerate(str(a)):
+            r = (r * 10 + int(c)) % b
+            ex = ex or bool(r and i < nd(a) - 1)
+        return {"tier": {2: 1 if ex else 0, 3: 2, 4: 3}.get(nd(a), 4)}
+    if t == "multdiv_remainder" and o == "÷":
+        if b >= 10:
+            return {"tier": 4 if a < 1000 else 5}
+        return {"tier": {2: 0 if a <= 30 and re.search(r"counters|Ring|\[PIC\]", text) else 1, 3: 2}.get(nd(a), 3)}
+    return {}

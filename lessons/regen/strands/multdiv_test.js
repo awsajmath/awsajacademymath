@@ -149,7 +149,7 @@ const raw = {
     const L = f(+m[1], m[2], +m[3]), Rv = f(+m[4], m[5], +m[6]);
     check(Number.isInteger(L) && Number.isInteger(Rv), 'multdiv_compare: whole-number answers');
     let kind = 3;
-    if (m[2] === '×' && m[5] === '×' && m[1] === m[6] && m[3] === m[4]) kind = 0;
+    if (m[2] === '×' && m[5] === '×' && Math.abs(m[1] - m[6]) <= 1 && m[3] === m[4]) kind = 0;
     else if (m[2] === '×' && m[5] === '×' && [m[1], m[3]].some((x) => x === m[4] || x === m[6])) kind = 1;
     else if (m[2] === '÷' && m[5] === '÷' && m[1] === m[4]) kind = 2;
     return { answer: [L > Rv ? '>' : L < Rv ? '<' : '='], score: [kind] };
@@ -188,6 +188,15 @@ const raw = {
     return { answer: [fmt(a * b)], score: [digits(b), digits(a), carry] };
   },
   multdiv_area(p) {
+    const dv = /^Find ([\d,]+) ÷ (\d+)\. Use the area model\.$/.exec(p.prompt);
+    if (dv) { // division: the areas make the whole, each area divides by the side, and the key's top parts make the answer
+      const n = num(dv[1]), d = +dv[2], as = texts(p.picture, 'data-area="').map(num), side = texts(p.picture, 'data-h="r"').map(num);
+      check(side.length === 1 && side[0] === d && as.reduce((x, y) => x + y, 0) === n && as.every((x) => x % d === 0), 'multdiv_area ÷: the areas make the whole and share the side');
+      check(!/data-top=/.test(p.picture), 'multdiv_area ÷: the top is empty for the student');
+      const top = texts((p.meta && p.meta.keyPicture) || '', 'data-top="').map(num);
+      check(top.length === as.length && top.every((x, i) => x * d === as[i]), 'multdiv_area ÷: the key fills the top in red');
+      return { answer: [fmt(as.reduce((x, y) => x + y / d, 0))], score: [digits(d), digits(n)] };
+    }
     const m = /^Find (\d+) × (\d+)\. Use the area model\.$/.exec(p.prompt), a = +m[1], b = +m[2];
     const cs = texts(p.picture, 'data-h="c"').map(num), rs = texts(p.picture, 'data-h="r"').map(num);
     check(cs.reduce((x, y) => x + y, 0) === a && rs.reduce((x, y) => x + y, 0) === b, 'multdiv_area: the grid splits the two numbers');
@@ -503,7 +512,7 @@ const tables = (op) => [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((t) => (op ? { t
 const PARAMS = {
   multdiv_groups: [{}], multdiv_array: [{}], multdiv_share: [{ kind: 'share' }, { kind: 'group' }], multdiv_double: [{ op: 'double' }, { op: 'half' }],
   multdiv_fact: tables('×').concat(tables('÷')), multdiv_missing: tables(), multdiv_compare: [{}], multdiv_tens: [{ op: '×' }, { op: '÷' }],
-  multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
+  multdiv_column: [{}], multdiv_area: [{}, { op: '÷' }], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
   multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }],
   multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}, { mix: 1 }, { mix: 2 }], multdiv_fourfacts: [{}],
   multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }, { h: 2, lead: 'Double, then double again: {a} × 4.' }, { h: 3, lead: 'Find {a} × {h}. Double it to find {a} × {h2}.' }, { h: 3, lead: 'Find {a} × {h2}. Use a {h}s fact.' }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],

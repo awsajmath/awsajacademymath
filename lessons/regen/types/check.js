@@ -145,7 +145,7 @@
           wrong = c * 10; why = fmt(wrong) + ' = took off one zero too few.';
         } else if (t.k === 'm2') {
           a = ri(r, 13, 999); b = ri(r, 3, 9); if (a % 10 === 0) continue;
-          c = a * b; var nc = 0, p = 1, x = a; while (x > 0) { nc += ((x % 10) * b % 10) * p; x = Math.floor(x / 10); p *= 10; }
+          c = a * b; var nc = 0, p = 1, x = a; while (x > 0) { nc += (x < 10 ? x * b : (x % 10) * b % 10) * p; x = Math.floor(x / 10); p *= 10; }
           wrong = nc; why = fmt(wrong) + ' = forgot to add the exchanged numbers.';
         } else {
           b = ri(r, 2, 9); c = ri(r, 101, 2999); op = DIV;

@@ -5,6 +5,42 @@
  "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged. Round 1 (Dec 11): the round 1 patterns are prepended as a lookahead, so the problems they take are not not-yet. Round 3 (Dec 18): the round 3 rules' patterns are prepended the same way, between (?#round3) and (?#end3), by lessons/regen/strands/multdiv_rules_build3.py (rerun keeps one copy).",
  "rules": [
   {
+   "type": "multdiv_remainder",
+   "grades": "G4 G5",
+   "note": "audit Dec 22: a division with an area model that leaves a remainder",
+   "pattern": "^Find [\\d,]+ ÷ \\d+\\. Use the area model\\. Write the remainder\\."
+  },
+  {
+   "type": "multdiv_area",
+   "grades": "G4 G5",
+   "note": "audit Dec 22: division with an area model (op ÷)",
+   "pattern": "^Find [\\d,]+ ÷ \\d+\\. Use the area model\\."
+  },
+  {
+   "type": "multdiv_divide",
+   "grades": "G3 G4",
+   "note": "audit Dec 22: a 2-digit number divided by a 1-digit number, past the times tables (90 ÷ 5): not a times-table fact",
+   "pattern": "^ ?\\| (?:80 ÷ 4|72 ÷ 3|90 ÷ 5|93 ÷ 3|84 ÷ 4) =$"
+  },
+  {
+   "type": "times10",
+   "grades": "G2",
+   "note": "audit Dec 22: 16 × 10 with ten frames is × 10, not a times-table fact",
+   "pattern": "^\\d\\d × 10\\. Use the ten frames\\."
+  },
+  {
+   "type": "check_multdiv",
+   "grades": "G4 G5",
+   "note": "audit Dec 22: is a × or ÷ by 10, 100 or 1,000 right?",
+   "pattern": "^(?:Tiny|[A-Z][a-z]+) says [\\d,]+ [×÷] (?:10|100|1,000) = [\\d,]+\\. Is \\w+ right\\? \\| Yes No"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G5",
+   "note": "audit Dec 22: a big − with exchanges is column work; only 3,001 − 2,999 is a near difference",
+   "pattern": "^Work out (?:4,214 − 2,539|640,215 − 312,108)\\. \\|"
+  },
+  {
    "type": "multdiv_count10",
    "grades": "K",
    "note": "round 7: count in 10s (circle fifty, what comes next, will Saad say 26, 3 full ten frames, enough balloons)",
