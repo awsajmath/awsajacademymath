@@ -23755,46 +23755,65 @@
     return { kind: 'pie', secs, n };
   }
   // the pie drawn again. o.ring: sectors (indexes) ringed in gold; o.parts: the thin lines; o.key: the key on the right;
-  // o.labs {i: text} in the sectors (default: the card's own); o.top: the whole written above; o.dim: sectors grayed
+  // o.labs {i: text} in the sectors (default: the card's own); o.top: the whole written above;
+  // o.cuts [{a0, span}]: thin lines that cut the pie into pieces; o.hit [{a0, span}]: pieces ringed in gold
   function pcPie(P, o) {
-    o = o || {}; const R = 118, top = o.top ? 44 : 10, cx = R + 16, cy = top + R + 6, ring = new Set(o.ring || []), dim = new Set(o.dim || []);
+    o = o || {}; const R = 118, top = o.top ? 44 : 10, cx = R + 16, cy = top + R + 6, ring = new Set(o.ring || []);
     const keyW = o.key ? 30 + Math.max(...P.secs.map(s => (s.name || '').length)) * 14 + 50 : 0, W = 2 * R + 40 + keyW;
     let s = '';
     if (o.top) s += txt(cx, 22, o.top, { size: 22, w: 700 });
-    P.secs.forEach((z, i) => { s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${dim.has(i) ? '#EEF1F5' : z.col}" stroke="${INK}" stroke-width="2.5"`); });
+    P.secs.forEach((z, i) => { s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${z.col}" stroke="${INK}" stroke-width="2.5"`); });
     if (o.parts && P.n) for (let k = 0; k < P.n; k++) { const p = pcPt(cx, cy, R, k * 360 / P.n); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="1.4"/>`; }
+    (o.cuts || []).forEach(q => { const p = pcPt(cx, cy, R, q.a0); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="1.4"/>`; });
     P.secs.forEach((z, i) => { const p = pcPt(cx, cy, R, z.a0); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${INK}" stroke-width="3"/>`;
       const lab = o.labs && o.labs[i] != null ? o.labs[i] : z.lab;
-      if (lab) { const q = pcPt(cx, cy, R * (z.span < 40 ? .74 : .6), z.a0 + z.span / 2 + (o.parts && P.n && z.parts % 2 === 0 ? 180 / P.n : 0)); s += txt(q[0], q[1], lab, { size: z.span < 30 ? 18 : 24, w: 800, fill: lab === '?' ? GOLD : INK }); } });
+      if (lab) { const pz = (o.pos || []).filter(q => q.i === i), pm = pz.length > 1 ? pz[Math.floor((pz.length - 1) / 2)] : null;   // o.pos: the pieces, so that a label sits in 1 piece
+        const q = pcPt(cx, cy, R * (z.span < 20 ? .8 : pm ? .7 : z.span < 40 ? .72 : .6), pm ? pm.a0 + pm.span / 2 : z.a0 + z.span / 2 + (o.parts && P.n && z.parts % 2 === 0 ? 180 / P.n : 0)); s += txt(q[0], q[1], lab, { size: z.span < 20 ? 15 : pm ? 19 : z.span < 40 ? 18 : 24, w: 800, fill: lab === '?' ? GOLD : INK }); } });
     P.secs.forEach((z, i) => { if (ring.has(i)) s += pcWedge(cx, cy, R - 2, z.a0, z.span, ` fill="none" stroke="${GOLD}" stroke-width="6" stroke-linejoin="round"`); });
+    (o.hit || []).forEach(q => { s += pcWedge(cx, cy, R - 2, q.a0, q.span, ` fill="none" stroke="${GOLD}" stroke-width="6" stroke-linejoin="round"`); });
     s += `<circle cx="${cx}" cy="${cy}" r="4" fill="${INK}"/>`;
     if (o.key) { const named = P.secs.map((z, i) => ({ z, i })).filter(q => q.z.name), y0 = cy - named.length * 21;
       named.forEach((q, k) => { const y = y0 + k * 42; s += `<rect x="${2 * R + 46}" y="${y}" width="26" height="26" rx="3" fill="${q.z.col}" stroke="${ring.has(q.i) ? GOLD : INK}" stroke-width="${ring.has(q.i) ? 4 : 2}"/>` + txt(2 * R + 82, y + 14, q.z.name, { size: 21, anchor: 'start', w: ring.has(q.i) ? 800 : 600 }); }); }
     return svg(Math.round(W), Math.round(cy + R + 14), s);
   }
-  // fraction circle pieces: the pie in k equal pieces, pulled a little apart, each in its sector's color (o.col(i) to choose);
-  // o.out: pieces pulled further out; o.lab(i): text on each piece; o.top: the whole written above
+  // fraction circle pieces: the pie in k equal pieces (or o.cuts [{a0, span}]), pulled a little apart; o.col(i): a color (null: an empty place);
+  // o.out: pieces pulled further out; o.ctr(i): this number on the piece in place value counters; o.over {a0, span, lab}: a bigger piece laid on top;
+  // o.top: the whole written above
   function pcPieces(k, o) {
-    o = o || {}; const R = 112, top = o.top ? 44 : 10, cx = R + 30, cy = top + R + 24, out = new Set(o.out || []);
+    o = o || {}; const R = 146, top = o.top ? 44 : 10, cx = R + 30, cy = top + R + 24, out = new Set(o.out || []), L = o.cuts || Array(k).fill(0).map((_, i) => ({ a0: i * 360 / k, span: 360 / k })), many = L.length > 10;
     let s = o.top ? txt(cx, 22, o.top, { size: 22, w: 700 }) : '';
-    for (let i = 0; i < k; i++) { const a = i * 360 / k, m = a + 180 / k, d = out.has(i) ? 20 : k > 10 ? 2 : 5, p = pcPt(0, 0, d, m), col = o.col ? o.col(i) : '#F7F3E8';
-      s += pcWedge(cx + p[0], cy + p[1], R, a, 360 / k, ` fill="${col || '#fff'}" stroke="${col ? INK : MUTE}" stroke-width="${k > 10 ? 1.4 : 2.2}" stroke-linejoin="round"${col ? '' : ' stroke-dasharray="6 4"'}`);
-      const lb = o.lab ? o.lab(i) : ''; if (lb !== '' && lb != null) { const q = pcPt(cx + p[0], cy + p[1], R * (k > 10 ? .78 : .62), m); s += txt(q[0], q[1], lb, { size: k > 10 ? 15 : 22, w: 800, fill: lb === '?' ? GOLD : INK }); } }
+    L.forEach((z, i) => { const m = z.a0 + z.span / 2, d = out.has(i) ? 20 : many ? 2 : 5, p = pcPt(0, 0, d, m), col = o.col ? o.col(i) : '#F7F3E8', X = cx + p[0], Y = cy + p[1];
+      s += pcWedge(X, Y, R, z.a0, z.span, ` fill="${col || '#fff'}" stroke="${col ? INK : MUTE}" stroke-width="${many ? 1.4 : 2.2}" stroke-linejoin="round"${col ? '' : ' stroke-dasharray="6 4"'}`);
+      const v = o.ctr ? o.ctr(i) : 0; if (v) { const it = tdtPV(v), half = Math.min(z.span, 180) / 2; let cr = 11.5, D, rho, k0 = 0;
+        const capAt = r => Math.max(1, Math.min(4, Math.floor(((z.span >= 180 ? 2 * r : 2 * r * Math.sin(half * Math.PI / 180)) - 5) / D)));
+        for (; cr >= 7; cr -= .5) { D = cr * 2 + 1.5; let left = it.length, r = R - cr - 5, w0 = 0; while (left > 0) { w0 = r; left -= capAt(r); r -= D; } if (w0 * Math.sin(Math.min(half, 90) * Math.PI / 180) > cr + 1) break; }   // as big as fits in the piece
+        rho = R - cr - 5;
+        while (k0 < it.length && rho > 0) { const cap = capAt(rho), row = it.slice(k0, k0 + cap);
+          row.forEach((kk, j) => { const da = (j - (row.length - 1) / 2) * D / rho * 180 / Math.PI, q = pcPt(X, Y, rho, m + da); s += dvCtr(q[0], q[1], kk, { r: cr }); }); k0 += cap; rho -= D; } } });
+    if (o.over) { const z = o.over, q = pcPt(cx, cy, R * .55, z.a0 + z.span / 2); s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="#FFE08A" fill-opacity=".72" stroke="${GOLD}" stroke-width="5" stroke-linejoin="round"`) + txt(q[0], q[1], z.lab, { size: 26, w: 800 }); }
     return svg(2 * R + 60, cy + R + 28, s);
   }
   // the pie's color at an angle (for pieces)
   const pcColAt = (P, a) => { const z = P.secs.find(q => ((a - q.a0 + 360) % 360) < q.span); return z ? (pcColName(z.col) === 'white' ? '#fff' : z.col) : '#fff'; };
-  // a circle to draw on: o.n dashed parts; o.prot: a protractor on the line to the top
+  // a circle to draw on: o.n dashed parts; o.secs [{a0, span, col, lab}]: sectors drawn so far; o.prot: a protractor with its 0 on the line
+  // at this angle; o.mark: a mark at this angle
   function pcBlank(o) {
-    o = o || {}; const R = 140, cx = R + 20, cy = R + 20; let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+    o = o || {}; const R = 150, cx = R + 26, cy = R + 26; let late = '', s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+    (o.secs || []).forEach(z => { const q = pcPt(cx, cy, R * .62, z.a0 + z.span / 2 + (o.n && z.span * o.n / 360 % 2 === 0 ? 180 / o.n : 0)); s += pcWedge(cx, cy, R, z.a0, z.span, ` fill="${z.col}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"`); if (o.prot == null) late += txt(q[0], q[1], z.lab, { size: 20 }); });
     for (let k = 0; k < (o.n || 0); k++) { const p = pcPt(cx, cy, R, k * 360 / o.n); s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="#9aa6b2" stroke-width="2" stroke-dasharray="7 6"/>`; }
-    if (o.prot) { const r2 = 100;
-      s += `<path d="M${cx} ${cy - r2}A${r2} ${r2} 0 0 1 ${cx} ${cy + r2}Z" fill="#FFE08A" fill-opacity=".45" stroke="${GOLD}" stroke-width="3"/>`;
-      for (let a = 10; a < 180; a += 10) { const p = pcPt(cx, cy, r2, a), q = pcPt(cx, cy, r2 - (a % 30 ? 8 : 16), a); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${GOLD}" stroke-width="2"/>`; }
-      [0, 90, 180].forEach(a => { const q = pcPt(cx, cy, r2 - 34, a + (a === 0 ? 20 : a === 180 ? -20 : 0)); s += txt(q[0], q[1], a, { size: 16, fill: '#6E4300' }); }); }
-    s += `<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R}" stroke="${o.prot ? GOLD : INK}" stroke-width="${o.prot ? 5 : 3}"/><circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>`;
-    return svg(2 * R + 40, 2 * R + 40, s);
+    if (o.prot != null) { const r2 = 136, A0 = o.prot, a1 = pcPt(cx, cy, r2, A0), a2 = pcPt(cx, cy, r2, A0 + 180);
+      s += `<path d="M${a1[0]} ${a1[1]}A${r2} ${r2} 0 0 1 ${a2[0]} ${a2[1]}Z" fill="#FFE08A" fill-opacity=".45" stroke="${GOLD}" stroke-width="3"/>`;
+      for (let a = 10; a < 180; a += 10) { const p = pcPt(cx, cy, r2, A0 + a), q = pcPt(cx, cy, r2 - (a % 30 ? 9 : 17), A0 + a); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="#6E4300" stroke-width="2"/>`; }
+      [0, 30, 60, 90, 120, 150, 180].forEach(a => { const q = pcPt(cx, cy, r2 - 33, A0 + a + (a === 0 ? 8 : a === 180 ? -10 : 0)); s += txt(q[0], q[1], a, { size: 17, fill: '#6E4300' }); }); }
+    const ln = (a, col, w) => { const p = pcPt(cx, cy, R, a); return `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${col}" stroke-width="${w}"/>`; };
+    s += ln(0, o.prot === 0 ? GOLD : INK, o.prot === 0 ? 5 : 3); if (o.prot) s += ln(o.prot, GOLD, 5);
+    if (o.mark != null) { const p = pcPt(cx, cy, R - 24, o.mark), q = pcPt(cx, cy, R + 12, o.mark); s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="5" fill="${INK}"/>` + late;
+    return svg(2 * R + 52, 2 * R + 52, s);
   }
+  // a color for each name: its own color when the names are colors, else one after the other
+  const pcCols = labs => labs.every(l => PC_NM[l.toLowerCase()]) ? labs.map(l => PC_NM[l.toLowerCase()]) : labs.map((l, i) => PC_COL[i % PC_COL.length]);
+  const PC_NM = { red: '#E57373', blue: '#7FB6E8', green: '#8FD18A', yellow: '#FFE066', orange: '#F6A04D', purple: '#C3A3E6', pink: '#F4A6CC', brown: '#B08968', white: '#FFFFFF', black: '#5F6B7A', gray: '#C5CCD4' };
   // a circle in k equal parts (no card pie): o.fill parts colored o.col; o.lab(i) text; o.ring parts ringed
   function pcEq(k, o) {
     o = o || {}; const R = 118, cx = R + 16, cy = R + 14, fill = new Set(o.fill || []), ring = new Set(o.ring || []); let s = '';
@@ -23806,11 +23825,11 @@
   }
   // counters in a ring around a circle, one per child, in groups [{lab, v}] (a color each)
   function pcRing(groups, o) {
-    o = o || {}; const N = groups.reduce((a, g) => a + g.v, 0), R = 120, cx = R + 30, cy = R + 30, cr = Math.max(5, Math.min(11, Math.PI * R / N - 1.5));
+    o = o || {}; const N = groups.reduce((a, g) => a + g.v, 0), R = 120, cx = R + 30, cy = R + 30, cr = Math.max(5, Math.min(11, Math.PI * R / N - 1.5)), GC = pcCols(groups.map(g => g.lab));
     let s = `<circle cx="${cx}" cy="${cy}" r="${R - 18}" fill="#F7F3E8" stroke="${INK}" stroke-width="2.5"/>`, k = 0;
-    groups.forEach((g, gi) => { for (let j = 0; j < g.v; j++, k++) { const p = pcPt(cx, cy, R, (k + .5) * 360 / N); s += `<circle cx="${p[0]}" cy="${p[1]}" r="${cr}" fill="${PC_COL[gi % PC_COL.length]}" stroke="${INK}" stroke-width="1.2"/>`; } });
+    groups.forEach((g, gi) => { for (let j = 0; j < g.v; j++, k++) { const p = pcPt(cx, cy, R, (k + .5) * 360 / N); s += `<circle cx="${p[0]}" cy="${p[1]}" r="${cr}" fill="${GC[gi]}" stroke="${INK}" stroke-width="1.2"/>`; } });
     const lw = Math.max(...groups.map(g => g.lab.length)) * 13 + 50, y0 = cy - groups.length * 19;
-    groups.forEach((g, gi) => { s += `<circle cx="${2 * R + 82}" cy="${y0 + gi * 38 + 12}" r="10" fill="${PC_COL[gi % PC_COL.length]}" stroke="${INK}" stroke-width="1.2"/>` + txt(2 * R + 100, y0 + gi * 38 + 13, `${g.lab} ${g.v}`, { size: 20, anchor: 'start' }); });
+    groups.forEach((g, gi) => { s += `<circle cx="${2 * R + 82}" cy="${y0 + gi * 38 + 12}" r="10" fill="${GC[gi]}" stroke="${INK}" stroke-width="1.2"/>` + txt(2 * R + 100, y0 + gi * 38 + 13, `${g.lab} ${g.v}`, { size: 20, anchor: 'start' }); });
     s += txt(cx, cy, o.mid || '360°', { size: 26, w: 800 });
     return svg(2 * R + 100 + lw, 2 * R + 60, s);
   }
@@ -23833,7 +23852,7 @@
     let w = String(t || '').replace(/★/g, ' ').replace(/^Pie charts\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s*_{2,}\s*$/, '').replace(/\s+/g, ' ').trim();
     if (/(?<!the )\bcircle\b/.test(w) || /\b(True|False|Circle|Explain|explain|Which|which|Choose|Yes|No|wrong|mistake|correct|says?|right|best|more or less|More Less|Order|order|sentence)\b|(?:^|\s)1\.\s|[a-d]\)/.test(w)) return null;
     const P = pcRead(ctx.el); if (!P) return null;
-    const ret = (kind, make, see, qk) => quick ? { type: 'pie-chart', kind, make: [], see: [qk || see[0]] } : { type: 'pie-chart', kind, make, see };
+    const ret = (kind, make, see, qk) => quick ? { type: 'pie-chart', kind, make: [], see: [qk || see[0]] } : { type: 'pie-chart', kind, make: gdFill(make), see: gdFill(see) };
     const num = s => +String(s).replace(/,/g, ''), N_ = String.raw`(\d{1,3}(?:,\d{3})+|\d+)`;
     const lc = s => s.toLowerCase();
     const pieceTx = k => k === 20 ? 'Cut a paper circle into 20 equal pieces' : `Lay out a fraction circle of ${k} ${PC_PL[k]}`;
@@ -23848,12 +23867,14 @@
       if (T0.rows.filter(r => !r.deg).length < 1) return null;
       const groups = T0.rows.map(r => ({ lab: r.lab, v: r.v }));
       const make = [{ text: `Get ${N} counters, 1 for each child. Put them in a ring around a paper circle, ${cat} by ${cat}.`, pic: () => pcRing(groups) },
-        { text: `The ${N} counters share the full turn, 360°. Each counter gets 360° ÷ ${N}. For each ${cat}, count its counters and multiply.` }];
-      const see = [{ text: `A full turn is 360°. There are ${N} children, so each child gets the same angle: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
-        { text: ex ? `Look at the ${ex.lab} row: it is done for you. Do the same for each ${cat}: its children × the angle for 1 child.` : `For each ${cat}: multiply its children by the angle for 1 child.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) },
+        { text: `The ${N} counters share the full turn, 360°. Divide to find the angle for 1 counter: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
+        { text: `For each ${cat}, count its counters. Multiply by the angle for 1 counter.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) }];
+      const see = [{ text: `A full turn is 360°. There are ${N} children. Each child gets the same angle.`, pic: () => pcRing(groups) },
+        { text: `Find the angle for 1 child: 360° ÷ ${N}.`, pic: () => pcRing(groups, { mid: `360° ÷ ${N}` }) },
+        { text: ex ? `Look at the ${ex.lab} row: it is done for you. For each ${cat}, multiply its children by the angle for 1 child.` : `For each ${cat}, multiply its children by the angle for 1 child.`, pic: () => pcTable(T0, { deg: (i, r) => r.deg || `${r.v} × ?°` }) },
         { text: 'Check: all the angles add to 360°.' },
         { text: `So write the degrees for each ${cat}.` }];
-      return ret('degrees', make, see, { text: `Each child gets 360° ÷ ${N}. Multiply each ${cat}'s children by that angle.`, pic: see[1].pic });
+      return ret('degrees', make, see, { text: `Each child gets 360° ÷ ${N}. Multiply each ${cat}'s children by that angle.`, pic: see[2].pic });
     }
     /* ---- drawing on the card's blank circle */
     if (P.kind === 'blank') {
@@ -23861,14 +23882,16 @@
       if (m && !P.n) {
         const it = m[1].split(/, | and /).map(x => /^([a-z]+) (\d+)°$/i.exec(x)); if (it.length < 2 || it.some(x => !x)) return null;
         const L = it.map(x => ({ lab: x[1], a: +x[2] })); if (L.reduce((s, x) => s + x.a, 0) !== 360 || L.some(x => !(x.a > 0))) return null;
-        const make = [{ text: 'Cut out a paper circle. Draw a line from the center to the top.', pic: () => pcBlank() },
-          { text: `Put the protractor on the center, along the line. Mark ${L[0].a}° and draw a line from the center. Start the next angle from the new line.` }];
-        const rest = L.slice(1, -1).map(x => `${x.a}°`);
-        const see = [{ text: `The angles add to 360°, a full turn: ${L.map(x => x.a).join(' + ')}.` },
-          { text: `Put the center of the protractor on the dot and 0 on the line to the top. Mark ${L[0].a}°. Draw a line from the center: that is the ${L[0].lab} sector.`, pic: () => pcBlank({ prot: true }) },
-          { text: `Now measure from the line you drew: ${cmdList(rest)}. The part left is ${L[L.length - 1].lab}.` },
-          { text: 'So draw each sector and label it with its name.' }];
-        return ret('draw', make, see, { text: `Put the protractor on the line to the top. Measure ${L[0].a}° for ${L[0].lab}, then measure each angle from the last line.`, pic: () => pcBlank({ prot: true }) });
+        const cs = pcCols(L.map(x => x.lab)), a1 = L[0].a, S1 = [{ a0: 0, span: a1, col: cs[0], lab: L[0].lab }], rest = L.slice(1, -1).map(x => `${x.a}°`), last = L[L.length - 1].lab;
+        const p0 = () => pcBlank(), p1 = () => pcBlank({ prot: 0 }), p2 = () => pcBlank({ prot: 0, mark: a1 }), p3 = () => pcBlank({ secs: S1 }), p4 = () => pcBlank({ secs: S1, prot: a1 });
+        const make = [{ text: 'Cut out a paper circle. Draw a line from the center to the top.', pic: p0 }, { text: 'Put the center of the protractor on the dot. Put 0 on the line.', pic: p1 },
+          { text: `Mark ${a1}°.`, pic: p2 }, { text: `Draw a line from the center to the mark. Color the ${L[0].lab} piece.`, pic: p3 }, { text: 'Turn the protractor to the new line. Measure the next angle.', pic: p4 }];
+        const see = [{ text: `The angles add to 360°, a full turn: ${L.map(x => x.a).join(' + ')}.`, pic: p0 },
+          { text: 'Put the center of the protractor on the dot. Put 0 on the line.', pic: p1 }, { text: `Mark ${a1}°.`, pic: p2 },
+          { text: `Draw the line. This is the ${L[0].lab} sector.`, pic: p3 },
+          { text: `Turn the protractor to the new line. Measure ${cmdList(rest)} the same way. The part left is ${last}.`, pic: p4 },
+          { text: 'So draw each sector and label it with its name.', pic: p3 }];
+        return ret('draw', make, see, { text: `Put 0 on the line to the top. Measure ${a1}° for ${L[0].lab}, then measure each angle from the last line.`, pic: p2 });
       }
       m = new RegExp(`^${N_} (children|people) chose an? ([a-z]+): (.+?)\\. (?:Draw the pie chart on the circle in (\\d+) parts\\. (Write each angle)|Color the pie chart\\. (Write the key))\\.$`).exec(w);
       if (m && P.n) {
@@ -23877,11 +23900,14 @@
         const L = it.map(x => ({ lab: x[1], a: +x[2], b: +x[3] })); if (L.some(x => n % x.b || x.a >= x.b)) return null;
         if (L.reduce((s, x) => s + x.a * n / x.b, 0) !== n) return null;
         const other = L.filter(x => x.b !== n), ang = !!m[6];
-        const make = [{ text: `${pieceTx(n)}. Each piece is 1/${n}.`, pic: () => pcPieces(n) },
-          { text: other.length ? `Put a ${fr(1, other[0].b)} piece on the circle. Count how many ${PC_PL[n]} it covers. Then color that many parts for each ${cat}.` : `Color the parts for each ${cat}.` }];
+        const cs = pcCols(L.map(x => x.lab)), k1 = L[0].a * n / L[0].b, first = () => pcBlank({ n, secs: [{ a0: 0, span: k1 * 360 / n, col: cs[0], lab: L[0].lab }] }), o0 = other[0];
+        const make = [{ text: `${pieceTx(n)}. Each piece is 1/${n}.`, pic: () => pcPieces(n) }];
+        if (o0) make.push({ text: `Put a ${fr(1, o0.b)} piece on the circle. Count how many ${PC_PL[n]} it covers.`, pic: () => pcPieces(n, { over: { a0: 0, span: 360 / o0.b, lab: fr(1, o0.b) } }) });
+        make.push({ text: `Color the parts for ${L[0].lab}. Do the same for each ${cat}.`, pic: () => pcPieces(n, { col: i => i < k1 ? cs[0] : '#F7F3E8' }) });
         const see = [{ text: `The circle has ${n} equal parts. Each part is 1/${n} of the circle.`, pic: () => pcBlank({ n }) }];
         if (other.length) see.push({ text: `Write each fraction in ${PC_PL[n]}: ${cmdList([...new Set(other.map(x => fr(x.a, x.b)))].map(f => `${f} = ?/${n}`))}.` });
-        if (ang) see.push({ text: `1 part is 360° ÷ ${n}. The angle of each sector is its parts × that.` });
+        see.push({ text: `Color the parts for ${L[0].lab} first. Start at the line to the top.`, pic: first });
+        if (ang) see.push({ text: `Find the angle of 1 part: 360° ÷ ${n}.` }, { text: 'For each sector, multiply its parts by the angle of 1 part.' });
         see.push({ text: ang ? `So color the parts for each ${cat} and write each angle.` : `So color the parts for each ${cat} and write the key.` });
         return ret('draw-fractions', make, see);
       }
@@ -23910,8 +23936,8 @@
     if (m) { const a = +m[1], b = +m[2], N = num(m[3]), col = secs.filter(s => pcColName(s.col) !== 'white');
       if (col.length !== 1 || named.length || !(Math.abs(col[0].span - 360 * a / b) < 1.5) || N % b) return null;
       const s1 = { text: `The circle is the whole: ${fmt(N)}. The colored part is ${a} of ${b} equal parts.`, pic: () => pcEq(b, { fill: [...Array(a).keys()], col: col[0].col, ring: [...Array(a).keys()] }) };
-      return ret('part', [{ text: `${pieceTx(b)}. Share ${fmt(N)} counters equally onto the ${b} pieces.`, pic: () => pcPieces(b, { col: i => i < a ? col[0].col : null }) }, { text: `Count the counters on ${a === 1 ? 'the colored piece' : `the ${a} colored pieces`}.` }],
-        [s1, { text: `Find 1 part: ${fmt(N)} ÷ ${b}.` }, { text: a === 1 ? 'So write 1 part.' : `So multiply 1 part by ${a} and write the answer.` }], { text: `The colored part is ${a} of ${b} equal parts. Share ${fmt(N)} into ${b} equal parts${a > 1 ? `, then take ${a}` : ''}.`, pic: s1.pic }); }
+      return ret('part', [{ text: `${pieceTx(b)}. Share ${fmt(N)} counters equally onto the ${b} pieces.`, pic: () => pcPieces(b, { col: i => i < a ? col[0].col : '#fff', ctr: () => N / b }) }, { text: `Count the counters on ${a === 1 ? 'the colored piece' : `the ${a} colored pieces`}.` }],
+        [s1, { text: `Find 1 part: ${fmt(N)} ÷ ${b}.` }, ...(a > 1 ? [{ text: `Multiply 1 part by ${a}.` }] : []), { text: 'So write the number.' }], { text: `The colored part is ${a} of ${b} equal parts. Share ${fmt(N)} into ${b} equal parts${a > 1 ? `, then take ${a}` : ''}.`, pic: s1.pic }); }
     /* ---- what fraction */
     const fq = sents.map(s => /^What fraction (?:of the circle is ([a-z]+)|of the (?:children|people) chose ([a-z]+(?: [a-z]+)?)|did NOT choose ([a-z]+(?: [a-z]+)?)|have fewer than (\d+) ([A-Za-z]+))\?$/.exec(s));
     const fi = fq.findIndex(Boolean);
@@ -23921,20 +23947,24 @@
       const simp = after.length === 1 && /^Write it in its simplest form\.$/.test(after[0]); if (after.length && !simp) return null;
       if (!P.n) return null;
       const n = P.n; let tg = [], what, how;
-      if (f[1]) { tg = secs.map((z, i) => i).filter(i => pcColName(secs[i].col) === f[1]); if (tg.length !== 1 || named.length) return null; what = `the ${f[1]} part`; how = `Find the ${f[1]} part. Count its equal parts.`; }
-      else if (f[2]) { const i = hitOf(f[2]); if (i < 0) return null; tg = [i]; what = `the ${secs[i].name} parts`; how = `Find ${secs[i].name} in the key. Find its sector and count its parts.`; }
-      else if (f[3]) { const i = hitOf(f[3]); if (i < 0) return null; tg = secs.map((z, j) => j).filter(j => j !== i); what = `the parts that are not ${secs[i].name}`; how = `Find ${secs[i].name} in the key. The children who did NOT choose it are in all the other sectors. Count their parts.`; }
+      if (f[1]) { tg = secs.map((z, i) => i).filter(i => pcColName(secs[i].col) === f[1]); if (tg.length !== 1 || named.length) return null; what = `the ${f[1]} part`; how = [`Find the ${f[1]} part. Count its equal parts.`]; }
+      else if (f[2]) { const i = hitOf(f[2]); if (i < 0) return null; tg = [i]; what = `the ${secs[i].name} parts`; how = [`Find ${secs[i].name} in the key. Find its sector and count its parts.`]; }
+      else if (f[3]) { const i = hitOf(f[3]); if (i < 0) return null; tg = secs.map((z, j) => j).filter(j => j !== i); what = `the parts that are not ${secs[i].name}`; how = [`Find ${secs[i].name} in the key. The children who did NOT choose it are in all the other sectors.`, 'Count the parts in the other sectors.']; }
       else { const k = +f[4], word = f[5]; const lv = secs.map(z => z.name ? new RegExp(`^(\\d+) ${word.replace(/s$/, '')}s?$`).exec(z.name) : null); if (lv.some(x => !x)) return null;
         tg = secs.map((z, j) => j).filter(j => +lv[j][1] < k); if (!tg.length || tg.length === secs.length) return null;
-        what = 'those parts'; how = `Fewer than ${k} ${word} means ${cmdList(tg.map(j => secs[j].name))}. Find their sectors and count their parts.`; }
+        what = 'those parts'; how = [`Fewer than ${k} ${word} means ${cmdList(tg.map(j => secs[j].name))}. Find their sectors and count their parts.`]; }
       if (tg.length > 1 && !f[3] && !f[4]) return null;
       const col = i => pcColAt(P, (i + .5) * 360 / n), inT = i => tg.some(j => { const z = secs[j]; return i >= z.p0 && i < z.p0 + z.parts; });
+      const outP = [...Array(n).keys()].filter(i => f[3] ? !inT(i) : inT(i)), noN = f[3] ? secs[secs.findIndex((z, j) => !tg.includes(j))].name : '';
       const make = [{ text: `Build the pie chart with fraction circle pieces: ${n} ${PC_PL[n]}, in the colors of the chart.`, pic: () => pcPieces(n, { col }) },
-        { text: f[3] ? `Take away the ${secs[tg.length ? secs.findIndex((z, j) => !tg.includes(j)) : 0].name} pieces. Count the pieces that are left, then count all the pieces.` : `Pull out the pieces for ${f[1] ? `the ${f[1]} part` : f[2] ? secs[tg[0]].name : cmdList(tg.map(j => secs[j].name))}. Count them, then count all the pieces.`, pic: () => pcPieces(n, { col, out: [...Array(n).keys()].filter(i => f[3] ? !inT(i) : inT(i)) }) }];
-      const see = [{ text: `The circle is cut into ${n} equal parts. Each part is 1/${n}.`, pic: () => pcPie(P, { parts: true, key: !!named.length }) },
-        { text: how, pic: () => pcPie(P, { parts: true, key: !!named.length, ring: tg }) },
-        { text: simp ? `So write ${what} over all ${n} parts, then write it in its simplest form.` : `So write the fraction: ${what} over all ${n} parts.` }];
-      return ret('fraction', make, see, { text: `Count all ${n} equal parts. ${how}`, pic: see[1].pic });
+        { text: f[3] ? `Take away the ${noN} pieces. Count the pieces that are left.` : `Pull out the pieces for ${f[1] ? `the ${f[1]} part` : f[2] ? secs[tg[0]].name : cmdList(tg.map(j => secs[j].name))}. Count them.`, pic: () => pcPieces(n, { col, out: outP }) },
+        { text: 'Count all the pieces in the circle.', pic: () => pcPieces(n, { col }) }];
+      const see = [{ text: `The circle is cut into ${n} equal parts. Each part is 1/${n}.`, pic: () => pcPie(P, { parts: true, key: !!named.length }) }];
+      how.forEach(h => see.push({ text: h, pic: () => pcPie(P, { parts: true, key: !!named.length, ring: tg }) }));
+      see.push({ text: `Write ${what} over all ${n} parts.` });
+      if (simp) see.push({ text: 'Write it in its simplest form. Divide the top and the bottom by the same number.' });
+      see.push({ text: 'So write the fraction.' });
+      return ret('fraction', make, see, { text: `Count all ${n} equal parts. ${how.join(' ')}`, pic: see[1].pic });
     }
     /* ---- the missing percent */
     m = /^Find the missing percent\. ([A-Za-z]+) = %$/.exec(w);
@@ -23943,10 +23973,11 @@
       const u = [miss, ...known.map(z => z.pct)].reduce(pcGcd, 100), k = 100 / u; if (k > 20) return null;
       const col = j => { const c = pcColAt(P, (j + .5) * 360 / k); return c === secs[i].col ? null : c; };
       const make = [{ text: `${pieceTx(k)}. Each piece is ${u}%. Cover ${cmdList(known.map(z => `${z.name} with ${z.pct / u} ${z.pct / u === 1 ? 'piece' : 'pieces'}`))}.`, pic: () => pcPieces(k, { col }) },
-        { text: `Count the pieces left over for ${secs[i].name}. Each one is ${u}%.` }];
+        { text: `Count the pieces left over for ${secs[i].name}. Each one is ${u}%.`, pic: () => pcPieces(k, { col, out: [...Array(k).keys()].filter(j => !col(j)) }) }];
       const see = [{ text: 'The whole circle is 100%.', pic: () => pcPie(P, { key: true }) },
         { text: `Add the percents you know: ${known.map(z => `${z.pct}%`).join(' + ')}.`, pic: () => pcPie(P, { key: true, ring: secs.map((z, j) => j).filter(j => j !== i) }) },
-        { text: `So take that away from 100% and write ${secs[i].name}.` }];
+        { text: 'Take that away from 100%.', pic: () => pcPie(P, { key: true, ring: [i] }) },
+        { text: `So write ${secs[i].name}.` }];
       return ret('missing-percent', make, see, { text: `The whole circle is 100%. Add ${known.map(z => `${z.pct}%`).join(' + ')}, then take it away from 100%.`, pic: see[0].pic });
     }
     /* ---- the whole, or another part, from a part */
@@ -23961,22 +23992,20 @@
       if (secs.some((q, j) => j !== i && q.lab != null)) return null;
       const n = P.n, kz = z.parts, one = kz === 1 ? null : `Find 1 part: ${v} ÷ ${kz}.`; if (v % kz) return null;
       const col = j => pcColAt(P, (j + .5) * 360 / n);
+      const isZ = q => j => j >= q.p0 && j < q.p0 + q.parts, each = v / kz, nmU = Cap(z.name), partTx = q => `${q.parts} ${q.parts === 1 ? 'part' : 'parts'}`, pvT = each >= 10 ? ', with place value counters' : '';
+      const base = o => pcPie(P, Object.assign({ parts: true, key: true }, o)), S1 = () => base({ ring: [i], labs: { [i]: String(v) } });
+      const start = [{ text: 'Read the story two times.', pic: () => base({}) }, { text: `Circle ${v} ${z.name} ${thing}.`, pic: () => base({}) }, { text: `The circle has ${n} equal parts. ${nmU} is ${partTx(z)}: ${v} ${thing}.`, pic: S1 }];
+      if (one) start.push({ text: one, pic: S1 });
+      const mk1 = { text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart.`, pic: () => pcPieces(n, { col }) }, mk2 = { text: kz === 1 ? `Put ${v} on the ${z.name} piece${pvT}.` : `Share ${v} equally onto the ${kz} ${z.name} pieces${pvT}.`, pic: () => pcPieces(n, { col, ctr: q => isZ(z)(q) ? each : 0 }) };
       if (m) {
-        const make = [{ text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart. Put ${v} counters on the ${z.name} ${kz === 1 ? 'piece' : `${kz} pieces, shared equally`}.`, pic: () => pcPieces(n, { col }) },
-          { text: 'Every piece gets the same. Put the same on all the other pieces. Count all the counters.' }];
-        const see = [{ text: `The circle has ${n} equal parts. ${z.name[0].toUpperCase() + z.name.slice(1)} is ${kz} ${kz === 1 ? 'part' : 'parts'}: ${v} ${thing}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [i], labs: { [i]: String(v) } }) }];
-        if (one) see.push({ text: one });
-        see.push({ text: `So multiply ${one ? '1 part' : v} by ${n} and write how many ${thing} there are ${mm[5]}.` });
-        return ret('whole', make, see, { text: `${z.name} is ${kz} of ${n} equal parts: ${v}. Every part is worth the same.`, pic: see[0].pic });
+        const make = [mk1, mk2, { text: 'Every piece gets the same. Put the same on all the other pieces. Count all the counters.', pic: () => pcPieces(n, { col, ctr: () => each }) }];
+        const see = start.concat([{ text: 'Every part is worth the same.', pic: () => base({ hit: Array(n).fill(0).map((_, q) => ({ a0: q * 360 / n, span: 360 / n })), labs: { [i]: String(v) } }) }, { text: one ? `Multiply 1 part by ${n}.` : `Multiply ${v} × ${n}.` }, { text: `So write how many ${thing} there are ${mm[5]}.` }]);
+        return ret('whole', make, see, { text: `${z.name} is ${kz} of ${n} equal parts: ${v}. Every part is worth the same.`, pic: S1 });
       }
       const j = hitOf(mm[4]); if (j < 0 || j === i) return null; const zj = secs[j];
-      const make = [{ text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart. Share ${v} counters equally onto the ${kz} ${z.name} pieces.`, pic: () => pcPieces(n, { col, out: [...Array(kz).keys()].map(q => q + z.p0) }) },
-        { text: `Put the same number on each ${zj.name} piece. Count the ${zj.name} counters.` }];
-      const see = [{ text: `The circle has ${n} equal parts. ${z.name[0].toUpperCase() + z.name.slice(1)} is ${kz} ${kz === 1 ? 'part' : 'parts'}: ${v} ${thing}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [i], labs: { [i]: String(v) } }) }];
-      if (one) see.push({ text: one });
-      see.push({ text: `${zj.name[0].toUpperCase() + zj.name.slice(1)} is ${zj.parts} ${zj.parts === 1 ? 'part' : 'parts'}.`, pic: () => pcPie(P, { parts: true, key: true, ring: [j], labs: { [i]: String(v), [j]: '?' } }) });
-      see.push({ text: `So multiply ${one ? '1 part' : v} by ${zj.parts} and write how many ${zj.name} ${thing}.` });
-      return ret('part-from-part', make, see, { text: `${z.name} is ${kz} parts: ${v}. Find 1 part, then take ${zj.parts} parts for ${zj.name}.`, pic: see[0].pic });
+      const make = [mk1, mk2, { text: `Put the same on each ${zj.name} piece. Count what is on the ${zj.name} pieces.`, pic: () => pcPieces(n, { col, out: [...Array(n).keys()].filter(isZ(zj)), ctr: q => isZ(z)(q) || isZ(zj)(q) ? each : 0 }) }];
+      const see = start.concat([{ text: `Every part is worth the same. ${Cap(zj.name)} is ${partTx(zj)}.`, pic: () => base({ ring: [j], labs: { [i]: String(v), [j]: '?' } }) }, { text: `Multiply ${one ? '1 part' : v} by ${zj.parts}.` }, { text: `So write how many ${zj.name} ${thing}.` }]);
+      return ret('part-from-part', make, see, { text: `${z.name} is ${kz} parts: ${v}. Find 1 part, then take ${zj.parts} parts for ${zj.name}.`, pic: S1 });
     }
     /* ---- how many chose a sector (a fraction or a percent of the whole) */
     if (!S0.test(sents[0] || '')) return null;
@@ -23999,11 +24028,13 @@
       const n = P.n, k = tg.reduce((a, i) => a + secs[i].parts, 0); if (N % n || join === 'each' || join === 'and') return null;
       const col = j => pcColAt(P, (j + .5) * 360 / n), out = [...Array(n).keys()].filter(j => tg.some(i => j >= secs[i].p0 && j < secs[i].p0 + secs[i].parts)), top = `${fmt(N)} ${unit}`;
       const make = [{ text: `${pieceTx(n)} in the colors of the chart. The whole circle is all ${fmt(N)} ${unit}.`, pic: () => pcPieces(n, { col, top }) },
-        { text: `Share the ${fmt(N)} equally onto the ${n} pieces${N >= 100 ? ', with place value counters' : ''}. Then count what is on the ${cmdList(names)} pieces.`, pic: () => pcPieces(n, { col, out, top }) }];
+        { text: `Share the ${fmt(N)} equally onto the ${n} pieces${N / n >= 10 ? ', with place value counters' : ''}.`, pic: () => pcPieces(n, { col, top, ctr: () => N / n }) },
+        { text: `Count what is on the ${cmdList(names)} ${k === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(n, { col, out, top, ctr: () => N / n }) }];
       const see = [{ text: `The whole circle is all ${fmt(N)} ${unit}. It is cut into ${n} equal parts.`, pic: () => pcPie(P, { parts: true, key: true, top }) },
         { text: tg.length === 1 ? `Find ${names[0]} in the key. Its sector is ${k} of the ${n} parts: ${fr(k, n)} of ${fmt(N)}.` : `Find ${cmdList(names)} in the key. Together they are ${k} of the ${n} parts: ${fr(k, n)} of ${fmt(N)}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) },
-        { text: `Find 1 part first: ${fmt(N)} ÷ ${n}.` },
-        { text: k === 1 ? `So write how many ${unit} ${what}.` : `So multiply 1 part by ${k} and write how many ${unit} ${what}.` }];
+        { text: `Find 1 part: ${fmt(N)} ÷ ${n}.`, pic: () => pcPie(P, { parts: true, key: true, top, hit: [{ a0: secs[tg[0]].p0 * 360 / n, span: 360 / n }] }) }];
+      if (k > 1) see.push({ text: `Multiply 1 part by ${k}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) });
+      see.push({ text: `So write how many ${unit} ${what}.`, pic: () => pcPie(P, { parts: true, key: true, top, ring: tg }) });
       return ret('part', make, see, { text: `${cmdList(names)} is ${k} of ${n} parts. Find 1 part: ${fmt(N)} ÷ ${n}. Then take ${k} parts.`, pic: see[1].pic });
     }
     if (join === 'or') return null;
@@ -24012,47 +24043,59 @@
     // a percent (or percents) of the whole: P a pie with percents, tg the sectors asked; mode 'diff': how many more tg[0] than tg[1]
     function pcPartPct(P, N, unit, tg, what, mode) {
       const S = P.secs, ps = tg.map(i => S[i].pct); if (ps.some(p => !(p > 0))) return null;
-      const all = S.filter(z => z.name || z.pct != null).map(z => z.pct != null ? z.pct : 0), u = (S.every(z => z.pct != null) ? all : ps).reduce(pcGcd, 100), k = 100 / u; if (k > 20) return null;
-      // how to find each percent: halves and fourths, else 10% first
-      const q4 = ps.every(p => p % 25 === 0), base = q4 ? (ps.every(p => p === 50) ? 2 : 4) : 10;
-      if (N % base || (!q4 && ps.some(p => p % 10) && (N / 10) % 2)) return null;
-      if (!q4 && ps.some(p => p % 5)) return null;
-      const howP = p => q4 ? (p === 50 && base === 2 ? '50% is 1/2' : `${p}% is ${p / 25} ${p === 25 ? 'fourth' : p === 50 ? 'fourths (a half)' : 'fourths'}`)
-        : p === 10 ? '10% is 1 tenth' : p % 10 === 0 ? `${p}% is ${p / 10} lots of 10%` : p === 5 ? '5% is half of 10%' : `${p}% is ${p === 15 ? '10%' : `${(p - 5) / 10} lots of 10%`} and half of 10% more`;
-      const first = base === 2 ? `Find half: ${fmt(N)} ÷ 2.` : base === 4 ? `Find 1 fourth first: ${fmt(N)} ÷ 4.` : `Find 10% first: ${fmt(N)} ÷ 10.`;
-      const nm = tg.map(i => dn(S[i].name)), top = `${fmt(N)} ${unit}`;
-      const col = j => { const c = pcColAt(P, (j + .5) * 360 / k); return c === '#EEF1F5' ? '#fff' : c; };
-      const out = [...Array(k).keys()].filter(j => tg.some(i => { const a = (j + .5) * 360 / k; return ((a - S[i].a0 + 360) % 360) < S[i].span; }));
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${u}%. The whole circle is all ${fmt(N)} ${unit}.`, pic: () => pcPieces(k, { col, top }) },
-        { text: N % k ? `Put the pieces for ${cmdList(nm)} together. Share the ${fmt(N)} ${unit} onto all ${k} pieces, the same on each.` : `Share the ${fmt(N)} ${unit} equally onto the ${k} pieces: ${fmt(N)} ÷ ${k} on each. Then count what is on the ${cmdList(nm)} ${out.length === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(k, { col, out, top }) }];
-      const pie = o => pcPie(P, Object.assign({ key: true, top }, o));
+      // halves or fourths when every percent asked is 25, 50 or 75, else tenths (a tenth cut in half for a 5); 25% or 75% is always fourths
+      const q4 = ps.every(p => p % 25 === 0), base = q4 ? (ps.every(p => p === 50) ? 2 : 4) : 10, isQ = p => p === 25 || p === 75;
+      if (N % base || ps.some(p => p % 5) || (!q4 && ps.some(p => p % 10 && !isQ(p)) && (N / 10) % 2) || (ps.some(isQ) && N % 4)) return null;
+      const u = 100 / base, nm = tg.map(i => dn(S[i].name)), top = `${fmt(N)} ${unit}`;
+      // the pieces: each sector cut into its fourths or tenths; a sector that is not a whole number of pieces is 1 blank piece
+      const cuts = [];
+      S.forEach((z, i) => { const p = z.pct != null ? z.pct : Math.round(z.span / 3.6), un = !q4 && tg.includes(i) && isQ(p) ? 25 : u, full = Math.floor(p / un + 1e-6), left = p - full * un, asked = tg.includes(i);
+        if (left && !(un === 10 && left === 5 && !(ps.some(isQ) && !asked))) { cuts.push({ i, a0: z.a0, span: z.span, pc: 0 }); return; }
+        for (let k = 0; k < full; k++) cuts.push({ i, a0: z.a0 + k * un * 3.6, span: un * 3.6, pc: un }); if (left) cuts.push({ i, a0: z.a0 + full * un * 3.6, span: left * 3.6, pc: left }); });
+      const blank = z => S[z.i].col === '#EEF1F5' ? '#fff' : S[z.i].col, col = j => cuts[j].pc ? blank(cuts[j]) : null, out = cuts.map((z, j) => j).filter(j => tg.includes(cuts[j].i));
+      const mixed = !q4 && ps.some(isQ), hasHalf = cuts.some(z => z.pc === 5), P3 = { 2: 'half', 4: 'fourth', 10: 'tenth' }[base];
+      const lay = mixed ? `Lay out fraction circle pieces: ${cmdList(tg.map((i, j) => isQ(ps[j]) ? `${ps[j] / 25} ${ps[j] === 25 ? 'fourth' : 'fourths'} for ${nm[j]}` : `${ps[j] / 10} tenths for ${nm[j]}`))}. The whole circle is all ${fmt(N)} ${unit}.` : `${pieceTx(base)}. Each piece is ${u}%.${hasHalf ? ' Cut 1 tenth in half. Each half is 5%.' : ''}`;
+      const ctr = j => cuts[j].pc * N / 100, pv = N / base >= 10 ? ', with place value counters' : '';
+      const make = [{ text: lay, pic: () => pcPieces(0, { cuts, col, top }) },
+        { text: mixed ? `Put ${fmt(N)} ÷ 4 on a fourth. Put ${fmt(N)} ÷ 10 on each tenth.` : `Share the ${fmt(N)} ${unit} equally onto the ${base} ${PC_PL[base]}${pv}.${hasHalf ? ' A half piece gets half.' : ''}`, pic: () => pcPieces(0, { cuts, col, top, ctr }) },
+        { text: mode === 'diff' ? `Count what is on the ${nm[0]} pieces and on the ${nm[1]} ${out.filter(j => cuts[j].i === tg[1]).length === 1 ? 'piece' : 'pieces'}. Find how many more.` : `Count what is on the ${cmdList(nm)} ${out.length === 1 ? 'piece' : 'pieces'}.`, pic: () => pcPieces(0, { cuts, col, out, top, ctr }) }];
+      const pie = o => pcPie(P, Object.assign({ key: true, top, pos: cuts }, o)), lines = cuts.filter(z => z.pc), one = un => { const z = cuts.find(q => tg.includes(q.i) && q.pc === un) || cuts.find(q => q.pc === un); return z ? [z] : []; };
       const see = [{ text: `The whole circle is 100%: all ${fmt(N)} ${unit}.`, pic: () => pie({}) },
-        { text: `${cmdList(tg.map((i, j) => `${j ? dn(S[i].name) : Cap(S[i].name)} is ${S[i].pct}%`))}. ${[...new Set(ps)].map(howP).join('. ')}.`, pic: () => pie({ ring: tg }) },
-        { text: first }];
-      if (mode === 'diff') see.push({ text: `So find the number for ${nm[0]} and for ${nm[1]}. Subtract and write how many more chose ${nm[0]}.` });
-      else if (tg.length > 1) see.push({ text: `So find ${cmdList(nm.map((x, j) => `${ps[j]}%`))} of ${fmt(N)} and write how many chose ${cmdList(nm)}.` });
-      else see.push({ text: base === 10 && ps[0] !== 10 ? `So take ${ps[0] % 10 ? 'those parts' : `${ps[0] / 10} lots of 10%`} and write how many ${unit} ${what}.` : ps[0] === 75 ? `So take 3 fourths and write how many ${unit} ${what}.` : `So write how many ${unit} ${what}.` });
-      return ret(mode === 'diff' ? 'difference' : 'part', make, see, { text: `The whole is ${fmt(N)}. ${cmdList(tg.map(i => `${S[i].name} is ${S[i].pct}%`))}. ${first}`, pic: see[1].pic });
+        { text: `${cmdList(tg.map((i, j) => `${j ? dn(S[i].name) : Cap(S[i].name)} is ${S[i].pct}%`))}.`, pic: () => pie({ ring: tg }) }];
+      const ringOf = i => () => pie({ cuts: lines, ring: [i] }), many = tg.length > 1; let t10 = false, t4 = false;
+      const mul = (p, n, of) => `${p}% is ${n} times ${of}. Multiply by ${n}.`;
+      tg.forEach((i, j) => { const p = ps[j], pic = ringOf(i), who = many ? `${Cap(nm[j])}: ` : '';
+        if (p === 50 && q4) { see.push({ text: `${who}50% is half. ${fmt(N)} ÷ 2.`, pic }); return; }
+        if (isQ(p)) { see.push({ text: `${who}25% is 1 fourth. ${fmt(N)} ÷ 4.`, pic: p === 25 ? pic : () => pie({ cuts: lines, hit: one(25) }) }); if (p === 75) see.push({ text: mul(75, 3, '25%'), pic }); return; }
+        if (!t10) { t10 = true; see.push({ text: `${p === 10 ? who : ''}Find 10%: ${fmt(N)} ÷ 10.`, pic: () => pie({ cuts: lines, hit: one(10) }) }); }
+        else if (p === 10) see.push({ text: `${who}10% is 1 tenth.`, pic });
+        const n = Math.floor(p / 10); if (n > 1) see.push({ text: who + mul(n * 10, n, '10%'), pic });
+        if (p === 5) see.push({ text: `${who}5% is half of 10%. Divide by 2.`, pic }); else if (p % 10) see.push({ text: `${who}Add half of 10% for the last 5%.`, pic }); });
+      if (mode === 'diff') see.push({ text: 'Subtract the 2 numbers.', pic: () => pie({ ring: tg }) }, { text: `So write how many more chose ${nm[0]}.`, pic: () => pie({ ring: tg }) });
+      else see.push({ text: many ? `So write how many chose ${cmdList(nm)}.` : `So write how many ${unit} ${what}.`, pic: () => pie({ ring: tg }) });
+      return ret(mode === 'diff' ? 'difference' : 'part', make, see, { text: `The whole is ${fmt(N)}. ${cmdList(tg.map(i => `${S[i].name} is ${S[i].pct}%`))}. Find 1 ${P3} first: ${fmt(N)} ÷ ${base}.`, pic: see[1].pic });
     }
     // the whole from a part: 1 of k equal parts (p of 100%) is worth v; z: the card's sector (its color) or null
     function pcWhole(k, p, v, what, z) {
       const c = z ? z.col : PC_COL[0], nm = z ? `The ${z.name.toLowerCase()} part is ${p}:` : `A ${p} part is`;
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}. Put ${v} counters on 1 piece.`, pic: () => pcEq(k, { fill: [0], col: c, lab: i => i ? '' : v }) },
-        { text: 'Put the same on each of the other pieces. Count all the counters: that is the whole.' }];
+      const cl = i => i ? '#fff' : c, pvT = v >= 10 ? ', with place value counters' : '';
+      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}.`, pic: () => pcPieces(k, { col: cl }) }, { text: `Put ${v} on 1 piece${pvT}.`, pic: () => pcPieces(k, { col: cl, ctr: i => i ? 0 : v }) },
+        { text: 'Put the same on each of the other pieces. Count all the counters: that is the whole.', pic: () => pcPieces(k, { col: cl, ctr: () => v }) }];
       const see = [{ text: `${nm} 1 of ${k} equal parts. ${k} × ${p} = 100%, the whole.`, pic: () => pcEq(k, { fill: [0], col: c, ring: [0], lab: i => i ? '' : v }) },
         { text: `Each part is worth the same: ${v}.`, pic: () => pcEq(k, { fill: [0], col: c, lab: () => v }) },
-        { text: `So multiply ${v} × ${k} and write ${what}.` }];
+        { text: `Multiply ${v} × ${k}.` }, { text: `So write ${what}.` }];
       return ret('whole', make, see, { text: `${p} is 1 of ${k} equal parts. Each part is worth ${v}.`, pic: see[1].pic });
     }
     // another part from a part: the p% part is worth v; find the q% part (k = 100 / p equal parts)
     function pcFromPart(k, p, v, q) {
       const r = q / p, ring = [...Array(r).keys()];
-      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}%. Put ${v} counters on 1 piece.`, pic: () => pcEq(k, { fill: [0], lab: i => i ? '' : v }) },
-        { text: `${q}% is ${r} pieces. Put ${v} on each of the ${r} pieces and count them.` }];
+      const cl = i => i < r ? PC_COL[0] : '#fff';
+      const make = [{ text: `${pieceTx(k)}. Each piece is ${p}%.`, pic: () => pcPieces(k, { col: () => '#fff' }) }, { text: `Put ${v} counters on 1 piece.`, pic: () => pcPieces(k, { col: i => i ? '#fff' : PC_COL[0], ctr: i => i ? 0 : v }) },
+        { text: `${q}% is ${r} pieces. Put ${v} on each of the ${r} pieces. Count them all.`, pic: () => pcPieces(k, { col: cl, ctr: i => i < r ? v : 0 }) }];
       const see = [{ text: `The ${p}% part is worth ${v}.`, pic: () => pcEq(k, { fill: [0], ring: [0], lab: i => i ? '' : v }) },
-        { text: `${q}% is ${r} lots of ${p}%: ${r} × ${p}% = ${q}%. Each of those parts is worth ${v}.`, pic: () => pcEq(k, { fill: ring, ring, lab: i => i < r ? v : '' }) },
-        { text: `So multiply ${v} × ${r} and write the number in the ${q}% part.` }];
-      return ret('part-from-part', make, see, { text: `${q}% is ${r} lots of ${p}%. Each one is worth ${v}.`, pic: see[1].pic });
+        { text: `${q}% is ${r} times ${p}%. Each of those ${r} parts is worth ${v}.`, pic: () => pcEq(k, { fill: ring, ring, lab: i => i < r ? v : '' }) },
+        { text: `Multiply ${v} × ${r}.` }, { text: `So write the number in the ${q}% part.` }];
+      return ret('part-from-part', make, see, { text: `${q}% is ${r} times ${p}%. Each one is worth ${v}.`, pic: see[1].pic });
     }
   } });
 
