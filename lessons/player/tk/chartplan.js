@@ -81,7 +81,7 @@
   // a step whose words change the room's height draws the chart again a moment later (def.fluid): the motion starts again there
   const mo = (ctx, f) => {
     let ctl = null, off = false, n = 0;
-    const go = () => { const M = window.AwsajMotion, svg = ctx.svg && ctx.svg(); if (!M || !svg) return null; const q = M.seq(svg); try { f(q, id => svg.querySelector(`[data-id="${id}"]`), s => [...svg.querySelectorAll(s)]); } catch (e) { return null; } ctl = q.play(); return svg; };
+    const go = () => { const M = window.AwsajMotion, svg = ctx.svg && ctx.svg(); if (!M || !svg) return null; const q = M.seq(svg); try { f(q, id => svg.querySelector(`[data-id="${id}"]`), s => [...svg.querySelectorAll(s)]); } catch (e) { return null; } ctl = q.play(); svg.querySelectorAll('rect.mo-x').forEach(x => { x.setAttribute('stroke', '#ffd21f'); svg.appendChild(x); }); return svg; };
     let svg = go(); if (!svg) return null;
     const look = () => { if (off || n++ > 5) return; const now = ctx.svg && ctx.svg(); if (now && now !== svg) { ctl.stop(); svg = go() || svg; } requestAnimationFrame(look); };
     requestAnimationFrame(look);
@@ -90,11 +90,13 @@
   const gapOf = (n, max) => Math.min(max || 520, MS / Math.max(1, n));
   const cellR = (get, r, c) => { const g = get(`c${r}_${c}`); return g && g.querySelector('rect'); };
   const headR = (get, r, c) => { const g = get(`h${r}_${c}`); return g && g.querySelector('rect'); };
-  // the multiplication chart: the ring reads down column c to row `to` (or across row r)
-  const readCol = (c, from, to) => ctx => mo(ctx, (q, get) => { const els = []; for (let r = from; r <= to; r++) els.push(cellR(get, r, c)); q.ring(els.filter(Boolean), { gap: gapOf(els.length), pad: 2, sw: 8 }); });
-  const readRows = (rs, to) => ctx => mo(ctx, (q, get) => { rs.forEach(r => { const els = []; for (let c = 1; c <= to; c++) els.push(cellR(get, r, c)); q.ring(els.filter(Boolean), { gap: gapOf(to * rs.length), pad: 2, sw: 8 }); }); });
-  const find = (...hs) => ctx => mo(ctx, (q, get) => { q.ring(hs.map(([r, c]) => headR(get, r, c)).filter(Boolean), { gap: 750, pad: 2, sw: 8 }); });
-  const land = (...cs) => ctx => mo(ctx, (q, get) => { const g = cs.map(([r, c]) => get(`c${r}_${c}`)).filter(Boolean); q.ring(g.map(x => x.querySelector('rect')), { gap: gapOf(g.length, 750), pad: 2, sw: 8 }); });
+  // the multiplication chart: the count reads down column c to row `to` (or across row r). A square is white until the count
+  // gets there, turns yellow, then takes its color
+  const count = (q, els) => { const ms = gapOf(els.length); els.forEach(e => { const f = getComputedStyle(e).fill; q.to([e], [{ fill: '#ffffff' }, { fill: '#ffd21f', offset: 0.25 }, { fill: '#ffd21f', offset: 0.75 }, { fill: f }], { ms }); }); };
+  const readCol = (c, from, to) => ctx => mo(ctx, (q, get) => { const els = []; for (let r = from; r <= to; r++) els.push(cellR(get, r, c)); count(q, els.filter(Boolean)); });
+  const readRows = (rs, to) => ctx => mo(ctx, (q, get) => { const els = []; rs.forEach(r => { for (let c = 1; c <= to; c++) els.push(cellR(get, r, c)); }); count(q, els.filter(Boolean)); });
+  const find = (...hs) => ctx => mo(ctx, (q, get) => { q.ring(hs.map(([r, c]) => headR(get, r, c)).filter(Boolean), { gap: 750, pad: 4, sw: 14 }); });
+  const land = (...cs) => ctx => mo(ctx, (q, get) => { const g = cs.map(([r, c]) => get(`c${r}_${c}`)).filter(Boolean); q.ring(g.map(x => x.querySelector('rect')), { gap: gapOf(g.length, 750), pad: 4, sw: 14 }); });
 
   /* ================ the multiplication chart */
   const clearT = S => { S.hit = null; S.hc = S.hr = 0; S.seg = []; S.mk = {}; S.rev = S.rev || {}; S.rev.p = false; };

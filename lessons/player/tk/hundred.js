@@ -117,6 +117,8 @@
         const chip = hid ? null : sh ? (sh === 1 ? CHIP.on : esc(sh)) : mult ? CHIP.mult : null, cx = x + Q / 2, cy = y + Q / 2, w3 = String(val).length > 2;
         g += `<g data-v="${val}"><rect class="hc-c${hid ? ' hid' : chip ? ' on' : ''}" x="${x}" y="${y}" width="${Q}" height="${Q}"${hid ? '' : ` style="fill:${colFill(val)}"`}/>` +
           (hid ? `<rect class="hc-hid" x="${x + 6}" y="${y + 6}" width="${Q - 12}" height="${Q - 12}" rx="10"/>` : '') +
+          // the plain number stays under a round mark, so a mark that has not landed yet leaves no empty square (a "?" stays empty)
+          (chip && !s.hid.includes(val) ? `<text class="hc-n" x="${cx}" y="${cy + 1}" font-size="${w3 ? 36 : 44}" text-anchor="middle" dominant-baseline="central" aria-hidden="true">${val}</text>` : '') +
           (chip ? `<g data-chip="${val}"><circle class="hc-halo" cx="${cx}" cy="${cy}" r="34"/><circle class="hc-tok" cx="${cx}" cy="${cy}" r="30" style="fill:${chip}"/>` : '') +
           `<text class="${hid ? 'hc-q' : 'hc-n' + (chip ? inkOn(chip) : '')}" x="${cx}" y="${cy + 1}" font-size="${w3 ? (chip ? 30 : 36) : chip ? 38 : 44}" text-anchor="middle" dominant-baseline="central">${hid ? '?' : val}</text>${chip ? '</g>' : ''}</g>`;
       }
