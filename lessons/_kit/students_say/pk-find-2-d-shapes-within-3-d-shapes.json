@@ -1,10 +1,10 @@
 {
  "slug": "pk-find-2-d-shapes-within-3-d-shapes",
  "scripts": {
-  "144ba10ed7": "One touch, / *one number*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "144ba10ed7": "One touch, / *one number*. | 1, 2, 3, 4, [5]. / [5] dots.",
   "be5c4ec769": "*Empty* means / nothing inside. | I circle / [the empty cup].",
-  "afc0ac42a5": "The last number / is *how many*. | 1, 2, 3 ... 10. / [10] apples.",
-  "74402fc0ce": "A *double* is the same / on each side. | 4 and 4. / [4 and 4] is the double.",
+  "afc0ac42a5": "The last number / is *how many*. | 1, 2, 3 ... [10]. / [10] apples.",
+  "74402fc0ce": "A *double* is the same / on each side. | [4] and [4]. / [4 and 4] is the double.",
   "acbf4cb2c7": "A cube has / *flat* faces. | I circle / [the cube].",
   "aad64e68af": "A *square* has / 4 sides the same. | I circle / [the square].",
   "ff498cb964": "A flat *face* / is a 2-D shape. | The print shows / [the flat face].",

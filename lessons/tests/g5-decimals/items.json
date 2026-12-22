@@ -2934,11 +2934,13 @@
     "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
     "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "415 + 228 = 643",
+    "answer": "643",
     "accept": [
-     "415 + 228 = 643"
+     "643",
+     "415 + 228 = 643",
+     "228 + 415 = 643"
     ],
     "paper_answer": "415 + 228 = 643 books",
     "answer_full": "415 + 228 = 643 books",
@@ -3021,7 +3023,7 @@
     "review": false,
     "ccss_label": "3.NBT.A.2",
     "prompt": "Complete the column addition.",
-    "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. 427 + 355 = ___",
     "form": "rephrased",
     "kind": "number",
     "choices": [],
@@ -3156,9 +3158,9 @@
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "3",
+    "answer": "3.45",
     "accept": [
-     "3"
+     "3.45"
     ],
     "paper_answer": "QR 3.45",
     "answer_full": "QR 3.45",

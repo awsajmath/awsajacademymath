@@ -982,7 +982,7 @@
      }
     ],
     [
-     "So circle True when the 2 rows match. Circle False when they do not.",
+     "So check each card. Circle True when it is correct. Circle False when it is not.",
      {
       "k": "tab",
       "head": [

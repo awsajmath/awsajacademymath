@@ -1,11 +1,11 @@
 {
  "slug": "pk-explore-even-and-odd",
  "scripts": {
-  "303123dee2": "I touch each / dot *once*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "303123dee2": "I touch each / dot *once*. | 1, 2, 3, 4, 5, [6]. / [6] dots.",
   "d05402fcdd": "A *square* has / 4 sides the same. | 1, 2, 3, 4 sides. / It is [the square].",
-  "712bd1ef68": "I touch each / star *once*. | 1, 2, 3, 4, 5, / 6, 7, 8, 9. / [9] stars.",
-  "0d1a0e7892": "4 and the *same* 4. | 4. 5, 6, 7, 8. / Double 4 is [8].",
-  "fa5e6b4109": "I touch each / car *once*. | 1, 2, 3, 4, / 5, 6, 7, 8. / [8] cars.",
+  "712bd1ef68": "I touch each / star *once*. | 1, 2, 3, 4, 5, / 6, 7, 8, [9]. / [9] stars.",
+  "0d1a0e7892": "4 and the *same* 4. | 4. 5, 6, 7, [8]. / Double 4 is [8].",
+  "fa5e6b4109": "I touch each / car *once*. | 1, 2, 3, 4, / 5, 6, 7, [8]. / [8] cars.",
   "c08401f208": "The *same*: / match them, / none left over. | [3 and 3]. / They are the same.",
   "6accf7299c": "*Even*: everyone / has a partner. | *Odd* means / [one is left over].",
   "bebd816824": "I make *pairs*. / One is left over. | 3 eyes. / 3 is [odd].",
@@ -20,7 +20,7 @@
   "2cd70689f5": "*Odd*: one is left over / with no partner. | I circle / [the car on its own]. / 9 is odd.",
   "5e5de2363e": "I make *pairs* to check. | 4 is [even]. / 5 is [odd]. / One is left over.",
   "6abfbf0398": "*Even*: everyone / has a partner. | The group / of [6] is even.",
-  "6f219dd5c9": "*Even*: everyone / has a partner. | 4 eyes: 2 pairs. / The [green] alien.",
-  "5f07ba90c5": "I draw 5. / I make *pairs*. | 2 pairs, / one left over. / 5 is [odd]."
+  "6f219dd5c9": "*Even*: everyone / has a partner. | [4] eyes: 2 pairs. / The [green] alien.",
+  "5f07ba90c5": "I draw 5. / I make *pairs*. | [2] pairs, / [one] left over. / 5 is [odd]."
  }
 }

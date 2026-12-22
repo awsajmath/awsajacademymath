@@ -7,7 +7,7 @@
   "5e41966614": "A full ten frame / is *1 ten*. | 1 ten and 3 ones / is [13].",
   "a61c7e7c9b": "Each step is / *1 more ten*. | 10, 20, 30, 40, [50].",
   "48d098defe": "A full ten frame / is *1 ten*. | 10 and 4 more / is [14].",
-  "113cd79fcf": "*3 tens* is / 3 groups of 10. | 10, 20, 30. / 3 tens = [30].",
+  "113cd79fcf": "*3 tens* is / 3 groups of 10. | 10, 20, [30]. / 3 tens = [30].",
   "ed188b6219": "A group of 10 / is *1 ten*. / Count tens, then ones. | 4 groups of 10 / and 3 more / is [43].",
   "9034b4b4ef": "Count the bundles / in *tens*, / then count on the ones. | 3 groups of 10 / and 6 more / is [36].",
   "700c92ea38": "I *circle groups* / of 10. | [2] groups of 10 / and [3] more / is [23].",
@@ -28,6 +28,6 @@
   "cea4a4a6f4": "A full row / is *1 ten*. | 6 rows and 7 more / is [67]. / I circle [b].",
   "31d9bca60b": "Count the groups / in *tens*. | [4] groups of 10 / and [5] more / is [45].",
   "6568fdd9d9": "I *circle groups* / of 10. | [2] groups of 10 / and [3] more / is [23].",
-  "fe4ee5ac16": "10 more is / *1 more group* of 10. / 9 and 1 make 10 groups. | 10 groups of 10 / is [100], not 910. / I circle [No]."
+  "fe4ee5ac16": "10 more is / *1 more group* of 10. / 9 and 1 make 10 groups. | 10 groups of 10 / is [100], [not] 910. / I circle [No]."
  }
 }

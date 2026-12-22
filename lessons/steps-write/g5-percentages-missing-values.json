@@ -1742,7 +1742,7 @@
      }
     ],
     [
-     "So circle every card that matches its colored part.",
+     "So check each card. Circle every one that is correct.",
      {
       "k": "cards",
       "items": [

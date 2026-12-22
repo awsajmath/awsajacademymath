@@ -687,7 +687,7 @@
      }
     ],
     [
-     "So circle every number whose jump passes a new thousand.",
+     "So circle every number that passes a new thousand when you add 100.",
      {
       "k": "cards",
       "items": [

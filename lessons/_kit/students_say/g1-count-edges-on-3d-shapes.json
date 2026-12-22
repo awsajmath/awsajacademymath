@@ -22,8 +22,10 @@
   "beed9dfc30": "Count the *edges*, / not the faces. | 4 + 4 = [8], not 10. / I circle [No].",
   "5ca56ed3de": "3 at the front, / 3 at the back, / 3 *long* edges. | 3 + 3 + 3 = [9]. / A triangular prism has [9] edges.",
   "6e407847a4": "*Curved* edges count too. / I count each edge once. | A [8], B [1], / C [2], D [12].",
-  "47cb4aae1b": "I count each shape, / then *compare*. | 12 is greater than 6. / The cube has more: [A].",
-  "b3749fe6ed": "I write each number, / then order / from the *least*. | [B] 0, [D] 1, / [C] 8, [A] 12.",
-  "fd3998769d": "9 is *odd*. / A triangular prism / has 9 edges. | It is [false]."
+  "47cb4aae1b": "I count each shape, / then *compare*. | [12] is greater than [6]. / The [cube] has more: [A].",
+  "b3749fe6ed": "I write each number, / then order / from the *least*. | [B 0], [D 1], / [C 8], [A 12].",
+  "fd3998769d": "9 is *odd*. / A triangular prism / has 9 edges. | It is [false].",
+  "a5936a8d37": "Count the *edges*, / not the faces. | 4 + 4 = [8], [not] 10. / I circle [No].",
+  "0619e2d8ff": "9 is [odd]. / A triangular prism / has 9 edges. | It is [false]."
  }
 }

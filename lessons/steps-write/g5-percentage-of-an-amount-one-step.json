@@ -1371,7 +1371,7 @@
      }
     ],
     [
-     "So circle every card that is as much as the 10% part.",
+     "So circle every card that is equal to 10% of 250.",
      {
       "k": "cards",
       "items": [

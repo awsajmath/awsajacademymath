@@ -173,13 +173,14 @@
   "answer": "56 + 37 = 93."
  },
  "exit-0": {
-  "goal": "We find: IX = ? and XI.",
+  "goal": "We find: IX and XI.",
   "steps": [
-   "IX: I is before X, so take away: 10 − 1 = 9.",
-   "XI: split into X and I. I is after X: 10 + 1 = 11.",
+   "IX: I is before X. Take away: 10 − 1.",
+   "XI: I is after X. Add: 10 + 1.",
+   "Work out each one.",
    "So IX = 9 and XI = 11."
   ],
-  "why": "A smaller one before a bigger one takes away; after, it adds.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
@@ -191,11 +192,12 @@
  "exit-1": {
   "goal": "We find: 4 and 6 in Roman numerals.",
   "steps": [
-   "4 is 5 − 1: I before V. 4 is IV.",
-   "6 is 5 + 1: I after V. 6 is VI.",
+   "4 is 5 − 1. To take away, write the smaller letter first.",
+   "6 is 5 + 1. To add, write the smaller letter after.",
+   "Find the letters on the key.",
    "So 4 = IV and 6 = VI."
   ],
-  "why": "I before V takes 1 away; I after V adds 1.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
@@ -204,16 +206,16 @@
   "answer": "4 = IV. 6 = VI."
  },
  "ido-1": {
-  "goal": "We find: IV = ? and VI.",
+  "goal": "We find: IV and VI.",
   "steps": [
-   "IV: the I is before the V. 5 − 1 = 4.",
-   "VI: the I is after the V. 5 + 1 = 6.",
+   "IV: I is before V. Take away: 5 − 1.",
+   "VI: I is after V. Add: 5 + 1.",
+   "Work out each one.",
    "So IV = 4 and VI = 6."
   ],
-  "why": "The place of the I changes the value: before takes away, after adds.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
-   "The place of the I",
-   "changes the value.",
+   "The place of the I matters.",
    "IV is 4. VI is 6."
   ],
   "answer": "IV = 4. VI = 6."
@@ -222,14 +224,13 @@
   "goal": "We find: VIII.",
   "steps": [
    "V is 5. Each I is 1.",
-   "The 3 I's are after the V, so add.",
-   "VIII is 5 + 1 + 1 + 1 = 8.",
+   "The I's are after V. Add: 5 + 1 + 1 + 1.",
    "So VIII = 8."
   ],
-  "why": "Smaller numerals after a bigger one add on.",
+  "why": "Smaller letters after a bigger one add.",
   "say": [
-   "After adds.",
    "V is 5.",
+   "After adds.",
    "VIII is 8."
   ],
   "answer": "VIII = 8."
@@ -237,12 +238,13 @@
  "youdo-3": {
   "goal": "We find: 4, 6 and 11 in Roman numerals.",
   "steps": [
-   "4 is 5 − 1: I before V. 4 is IV.",
-   "6 is 5 + 1: I after V. 6 is VI.",
-   "11 is 10 + 1: X and I. 11 is XI.",
+   "4 is 5 − 1. To take away, write the smaller letter first.",
+   "6 is 5 + 1. To add, write the smaller letter after.",
+   "11 is 10 + 1. To add, write the smaller letter after.",
+   "Find the letters on the key.",
    "So 4 = IV, 6 = VI and 11 = XI."
   ],
-  "why": "Before takes away and after adds, so we never write 4 I's in a row.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
@@ -251,6 +253,76 @@
   ],
   "answer": "4 = IV, 6 = VI, 11 = XI.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: the numbers for I, II, III, IV, V and VI.",
+  "steps": [
+   "I and V: use the key.",
+   "II is 1 + 1. III is 1 + 1 + 1.",
+   "IV: I is before V. Take away: 5 − 1.",
+   "VI: I is after V. Add: 5 + 1.",
+   "So I = 1, II = 2, III = 3, IV = 4, V = 5 and VI = 6."
+  ],
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "IV is 4. VI is 6."
+  ],
+  "answer": "1, 2, 3, 4, 5, 6.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers for VII, VIII, IX, X, XI and XII.",
+  "steps": [
+   "X: use the key.",
+   "VII is 5 + 1 + 1. VIII is 5 + 1 + 1 + 1.",
+   "IX: I is before X. Take away: 10 − 1.",
+   "XI is 10 + 1. XII is 10 + 1 + 1.",
+   "Work out each one.",
+   "So VII = 7, VIII = 8, IX = 9, X = 10, XI = 11 and XII = 12."
+  ],
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "IX is 9. XI is 11."
+  ],
+  "answer": "7, 8, 9, 10, 11, 12.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 2, 3 and 10 in Roman numerals.",
+  "steps": [
+   "2 is 1 + 1.",
+   "3 is 1 + 1 + 1.",
+   "10: find it on the key.",
+   "So 2 = II, 3 = III and 10 = X."
+  ],
+  "why": "Each I is 1. X is 10.",
+  "say": [
+   "2 is II.",
+   "3 is III.",
+   "10 is X."
+  ],
+  "answer": "2 = II. 3 = III. 10 = X.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers for II, V and X.",
+  "steps": [
+   "II: count the letters.",
+   "V and X: use the key.",
+   "So II = 2, V = 5 and X = 10."
+  ],
+  "why": "Each I is 1. The key gives V and X.",
+  "say": [
+   "II is 2.",
+   "V is 5.",
+   "X is 10."
+  ],
+  "answer": "II = 2. V = 5. X = 10.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
   "goal": "We find: the Roman numeral for 9.",

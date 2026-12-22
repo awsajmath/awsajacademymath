@@ -3,7 +3,7 @@
  "scripts": {
   "53d12fadc9": "The last number / tells *how many*. | There are [6] cars.",
   "af0dc81918": "A *pattern* repeats / again and again. | Triangle, circle, / triangle, circle, / [triangle].",
-  "cc423b9c85": "9 comes after 6, / so 9 is *greater*. | [9] is greater / than 6.",
+  "cc423b9c85": "[9] comes after 6, / so [9] is *greater*. | [9] is greater / than 6.",
   "7b00a8598e": "Each mark is / the *next* number. | 10, 11, 12, 13, / the arrow is on [14].",
   "5b9f00a83d": "*1 more* is / the next number. | 1 more than 12 / is [13].",
   "f2b11a472f": "A stick is *1 ten*. / A cube is 1 one. | 34 is [3] tens / and 4 ones.",
@@ -26,7 +26,7 @@
   "1505c510c8": "Take a cube / for *1 less*. / Add a cube for *1 more*. | [37], 38, [39].",
   "f3d2374afb": "I *step the other way*. | 1 more than [23] is 24. / 1 less than [28] is 27.",
   "0c352649c6": "Inside a ten, / only the *ones* change. | 1 more than 34 / is [35]. / The [ones] changed.",
-  "db08eed1c9": "3 tens is the 30s. / *1 more* has 1 one. | 1 more than 30 is 31. / Mariam's number is [30].",
+  "db08eed1c9": "3 tens is the 30s. / *1 more* has 1 one. | 1 more than [30] is [31]. / Mariam's number is [30].",
   "ac595512b7": "I *count on* / or *count back* 1. | 1 more than 36 is [37]. / 1 less than 41 is [40].",
   "edc53f0e09": "1 less goes / *back past a ten*. | 1 less than 20 / is [19]."
  }

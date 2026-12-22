@@ -670,6 +670,13 @@ def enrich_badge(L):
             f'ENRICHMENT · BEYOND CCSS</div>')
 
 
+def aval_eq(w):
+    """"= " before a warm-up answer: only for a number, or when the card itself ends with "= box" (never "= <" or "= yes")."""
+    a = str(w["a"]).strip()
+    if not re.match(r"[<>=A-Za-z]", a): return "= "
+    return "= " if re.search(r"=\s*(?:___|\{B\}|$)", str(w["slide"]).strip()) and not re.match(r"[<>=]|yes\b|no\b", a, re.I) else ""
+
+
 def build(L, youdo=None, extra=None, exits=None):
     """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
     Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
@@ -706,7 +713,7 @@ def build(L, youdo=None, extra=None, exits=None):
     acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}'
                      f'{slide_box_below(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True, strict=True)}</div>'
                      f'{warm_clock(visual(w, "avis"))}'
-                     f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
+                     f'<div class="aval">{aval_eq(w)}{esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
                    notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
     # Where we are (M15, Tim): Last lesson -> Today -> Next, right after the warm-up; the same slide where_we_are.py adds to

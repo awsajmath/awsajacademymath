@@ -676,10 +676,10 @@
         "True",
         "False"
        ],
-       "answer": "False: a parallelogram does not always have right angles",
+       "answer": "False",
        "accept": [
-        "False: a parallelogram does not always have right angles",
-        "false: a parallelogram does not always have right angles"
+        "False",
+        "false"
        ],
        "paper_answer": "False: a parallelogram does not always have right angles",
        "answer_full": "False: a parallelogram does not always have right angles.",
@@ -724,10 +724,11 @@
         "D",
         "E"
        ],
-       "answer": "A, C and E",
+       "answer": "A; C; E",
        "accept": [
-        "A, C and E",
-        "a, c and e"
+        "A",
+        "C",
+        "E"
        ],
        "paper_answer": "A, C and E",
        "answer_full": "A, C and E (square, rhombus, rectangle)",
@@ -750,7 +751,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+       "multi": true
       }
      ]
     },
