@@ -5,13 +5,14 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
+  "counters",
+  "base10_flats",
   "base10_rods",
+  "base10_units",
   "pv_chart",
   "digit_cards",
-  "counters",
-  "base10_units",
-  "cubes",
   "ten_frames",
+  "plates",
   "shapes_2d"
  ],
  "materials": [
@@ -25,33 +26,96 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 234, 432, 324 with place value counters, one row each on a H T O chart.",
+   "example": "Build 234, 432 and 324 with place value counters, one row each on a H T O chart.",
    "sources": [
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 10 more"
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 5 counters on each plate.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Exit 1",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 24)",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "84 has 0 flats. 435 has 4 flats.",
+   "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 23)"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 45 with 4 rods and 5 cubes. Add 3 rods.",
+   "example": "Build 476 and 467 with flats, rods and cubes.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 11)"
+    "Check 5",
+    "We Do (slide 11)",
+    "We Do (slide 14)",
+    "We Do (slide 15)",
+    "You Do (slide 23)",
+    "You Do (slide 26)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 476 and 467 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "We Do (slide 14)",
+    "We Do (slide 15)",
+    "You Do (slide 23)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -64,17 +128,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 476 and 467 on a H T O chart.",
+   "example": "Build 234, 432 and 324 with place value counters, one row each on a H T O chart.",
    "sources": [
-    "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "We Do (slide 14)",
-    "... 13 more"
+    "You Do (slide 16)",
+    "1 · ★",
+    "... 8 more"
    ]
   },
   {
@@ -87,57 +151,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Write each list on number cards.",
+   "example": "Place value counters, H T O charts, number cards, base 10.",
    "sources": [
-    "We Do (slide 15)",
-    "You Do (slide 24)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Count the 100 counters: 5.",
-   "sources": [
-    "Warm-up 1",
-    "Check 7"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 45 with 4 rods and 5 cubes. Add 3 rods.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 4 towers of 5 cubes.",
-   "sources": [
-    "Warm-up 2"
    ]
   },
   {
@@ -153,6 +169,21 @@
    "example": "Put 7 counters on a ten frame and 8 on another.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put out 4 plates.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {
@@ -207,5 +238,5 @@
   }
  ],
  "support_line": "Place value counters, H T O charts, number cards, base 10.",
- "problems_scanned": 35
+ "problems_scanned": 33
 }

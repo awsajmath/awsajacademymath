@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 24 counters onto 2 plates and onto 3 plates.",
+   "example": "Share 24 counters onto 2 plates.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -33,7 +33,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "... 11 more"
+    "... 7 more"
    ]
   },
   {
@@ -46,22 +46,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters or cubes to build and turn arrays.",
+   "example": "Make 8 cube sticks of 4.",
    "sources": [
-    "Support line (Student sheet note)"
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★★",
+    "3 · ★★★",
+    "You Do (slide 21)",
+    "You Do (slide 25)",
+    "... 1 more"
    ]
   },
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "6 plates per student (66 for the class with the teacher set)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 30 onto 10 and onto 6 plates.",
+   "example": "Make 5 cups with 4 counters each.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",

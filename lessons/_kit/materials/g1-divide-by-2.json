@@ -23,30 +23,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 16 counters.",
+   "example": "Share 20 counters into 2 groups. Count 1 group.",
    "sources": [
     "Warm-up 3",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "... 9 more"
+    "... 12 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Now put 18 cubes back in pairs: 9 pairs.",
+   "example": "Make 5 pairs of cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -67,7 +67,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 12.",
    "sources": [
     "We Do (slide 10)",
     "You Do (slide 20)",
@@ -84,9 +84,11 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put out 2 plates.",
+   "example": "Put out 2 plates. They are the teams.",
    "sources": [
-    "You Do (slide 18)"
+    "I Do (slide 9)",
+    "You Do (slide 18)",
+    "You Do (slide 23)"
    ]
   },
   {

@@ -5,13 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "base10_rods",
+  "base10_units",
   "cubes",
   "word_cards",
   "paper_to_fold",
   "ruler",
   "meter_stick",
   "counters",
-  "base10_units",
   "ten_frames"
  ],
  "materials": [
@@ -36,6 +36,23 @@
    ]
   },
   {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 37 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Exit 1"
+   ]
+  },
+  {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
    "amount": "20 cubes per student (220 for the class with the teacher set)",
@@ -55,7 +72,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 10 more"
+    "... 11 more"
    ]
   },
   {
@@ -131,22 +148,6 @@
    "example": "Put 6 counters on each ten frame.",
    "sources": [
     "Warm-up 1"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 37 with rods and cubes.",
-   "sources": [
-    "Warm-up 4",
-    "Check 5"
    ]
   },
   {

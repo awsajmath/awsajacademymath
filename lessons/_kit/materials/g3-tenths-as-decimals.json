@@ -6,9 +6,10 @@
  "manipulatives": [
   "counters",
   "number_line",
-  "paper_to_fold",
+  "pv_counters",
   "base10_rods",
-  "base10_units"
+  "cubes",
+  "clock"
  ],
  "materials": [
   {
@@ -24,8 +25,9 @@
    "example": "Make 7 rows of 4 counters.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 14)",
-    "You Do (slide 22)"
+    "Check 7",
+    "You Do (slide 17)",
+    "3 · ★★"
    ]
   },
   {
@@ -38,32 +40,32 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "0.1 counters, a Ones | Tenths chart, a 0 to 1 number line.",
+   "example": "Use your desk number line, 0 to 1 with 10 equal jumps.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Check 7",
+    "I Do (slide 10)",
+    "We Do (slide 14)",
+    "You Do (slide 18)",
+    "4 · ★★★",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "You Do (slide 26)",
+    "... 1 more"
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold one strip into 7 parts and one into 9. Shade 4 of each.",
+   "used_in": "warm-up or check only",
+   "example": "Build 2,346 and 1,528 with place value counters.",
    "sources": [
-    "Warm-up 3",
-    "Check 5",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "... 7 more"
+    "Warm-up 2"
    ]
   },
   {
@@ -76,24 +78,39 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count 10 cubes. Snap them into a ten rod.",
+   "example": "Take a ten rod.",
    "sources": [
     "Check 6"
    ]
   },
   {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count 10 cubes. Snap them into a ten rod.",
+   "example": "Lay cubes beside it until they match.",
    "sources": [
     "Check 6"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take a play clock. Set it to 3:00.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

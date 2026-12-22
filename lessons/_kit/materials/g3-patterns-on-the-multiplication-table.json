@@ -5,6 +5,8 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "straws",
   "mult_chart",
@@ -28,34 +30,64 @@
     "Warm-up 2",
     "Check 6",
     "I Do (slide 10)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
-    "Exit 2",
     "You Do (slide 21)",
-    "... 2 more"
+    "You Do (slide 22)"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 36 with base 10: 3 rods and 6 cubes.",
+   "sources": [
+    "You Do (slide 17)",
+    "3 · ★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers of 9 cubes: 1 tower, 2 towers, 3 towers ...",
+   "example": "Build 36 with base 10: 3 rods and 6 cubes.",
+   "sources": [
+    "You Do (slide 17)",
+    "3 · ★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a tower of 12 cubes.",
    "sources": [
     "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 17)",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {

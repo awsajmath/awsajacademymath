@@ -4,55 +4,81 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "counters",
   "base10_flats",
   "pv_chart",
-  "coins_notes",
+  "digit_cards",
   "base10_rods",
+  "paper_to_fold",
+  "coins_notes",
   "clock"
  ],
  "materials": [
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 10 rows of 6 counters: 60.",
+   "example": "Count out 12 hundreds counters.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
+    "Check 7",
+    "We Do (slide 14)",
     "You Do (slide 16)",
     "2 · ★★",
     "Exit 1",
+    "Exit 2",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Slide the 60 counters 2 columns left.",
+   "sources": [
+    "Warm-up 2",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "Exit 1",
+    "Exit 2",
     "... 1 more"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "amount": "8 flats per student (88 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 8,
+   "class_total": 88,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count 4 hundred flats: 100, 200, 300, 400.",
+   "example": "Take 8 hundred flats.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "I Do (slide 10)",
     "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 23)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -65,31 +91,29 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 1,350 on a place value chart with counters.",
+   "example": "Build 1,350 with place value counters on a place value chart.",
    "sources": [
     "Check 7",
     "I Do (slide 9)",
     "We Do (slide 12)",
-    "Exit 1",
-    "You Do (slide 20)",
+    "You Do (slide 17)",
+    "3 · ★★★",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count 6 play QR 100 notes in 100s: 600.",
+   "example": "Put a 5 digit card in the ones column: 5.",
    "sources": [
-    "Warm-up 3",
-    "We Do (slide 13)",
-    "Support line (Student sheet note)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -105,6 +129,37 @@
    "example": "Lay out 10 ten rods.",
    "sources": [
     "Check 6"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover 1 row with a strip of paper.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Place value charts (Th H T O) and counters, base ten flats, plain QR 100 notes.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
    ]
   },
   {

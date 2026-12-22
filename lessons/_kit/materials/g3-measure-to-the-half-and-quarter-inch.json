@@ -4,16 +4,52 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
+  "number_line",
   "paper_to_fold",
   "ruler",
-  "counters",
-  "plates",
-  "fraction_pieces",
   "coins_notes",
   "clock",
   "tiles"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on a tile for each blue part.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 14)",
+    "You Do (slide 17)",
+    "3 · ★",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter at 2 on a printed number line in fourths.",
+   "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 17)",
+    "3 · ★",
+    "You Do (slide 23)"
+   ]
+  },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
@@ -24,17 +60,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a 1 inch paper strip into 2 equal parts. Lay it after 3: the pencil covers 1 half.",
+   "example": "Fold a 1 inch paper strip into 2 equal parts.",
    "sources": [
     "Check 5",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 7 more"
+    "We Do (slide 13)",
+    "... 14 more"
    ]
   },
   {
@@ -47,7 +83,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a real pencil on a ruler at 0.",
+   "example": "Put its end on 0 of an inch ruler.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
@@ -56,53 +92,8 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "We Do (slide 14)",
-    "... 15 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 63 counters.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "7 plates per student (77 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 7,
-   "class_total": 77,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Share them into 7 cups.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "fraction_pieces",
-   "item": "Fraction strips or pieces",
-   "amount": "1 set per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Use 4 fraction tiles of 1 fourth.",
-   "sources": [
-    "Check 6"
+    "You Do (slide 15)",
+    "... 13 more"
    ]
   },
   {
@@ -115,7 +106,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a QR 5 note, a QR 1 note and a 50 dh coin on the table.",
+   "example": "Put a QR 5 bill, a QR 1 bill and a 50 dh coin on the table.",
    "sources": [
     "Warm-up 2"
    ]
@@ -145,9 +136,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Cover the rectangle with 3 rows of 8 square tiles.",
+   "example": "Make 3 rows of 8 square tiles.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 4",
+    "Check 6"
    ]
   }
  ],

@@ -5,13 +5,17 @@
  "class_size": 10,
  "manipulatives": [
   "straws",
+  "paper_to_fold",
   "ruler",
   "meter_stick",
   "string",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "plates",
   "coins_notes",
-  "clock"
+  "clock",
+  "objects"
  ],
  "materials": [
   {
@@ -24,10 +28,34 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Lay a straw on a ruler at 0. It ends at 9 cm and 5 small marks.",
+   "example": "Lay a paper strip from 0 to 95 mm. It is the straw.",
    "sources": [
     "I Do (slide 10)",
+    "Exit 1",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a paper strip on it like the pencil on the slide.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 11 more"
    ]
   },
   {
@@ -40,7 +68,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a pencil on a ruler at 0. Read the end: 4.",
+   "example": "Put a cm ruler on the desk.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -50,7 +78,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 13 more"
+    "... 17 more"
    ]
   },
   {
@@ -63,7 +91,7 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Compare with a meter stick: 95 cm is far longer.",
+   "example": "Hold up a meter stick: 95 cm is far longer.",
    "sources": [
     "I Do (slide 10)"
    ]
@@ -78,9 +106,39 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a real ribbon on a ruler at 0.",
+   "example": "Lay a paper strip from 0 to 3 cm and 7 mm. It is the ribbon.",
    "sources": [
     "We Do (slide 12)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 46: 4 rods and 6 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 46: 4 rods and 6 cubes.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {
@@ -93,7 +151,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 3 cubes on each of 4 plates. Count in 3s.",
+   "example": "Put 3 cubes on each plate.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3"
@@ -109,7 +167,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Put 3 cubes on each of 4 plates. Count in 3s.",
+   "example": "Put 4 plates on the desk.",
    "sources": [
     "Warm-up 3"
    ]
@@ -117,14 +175,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "25 coins and notes per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Use play coins. Count on: 25, 35, 40, 41, 42.",
+   "example": "Start with the 25 dh coin.",
    "sources": [
     "Warm-up 2"
    ]
@@ -139,7 +197,22 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:00. Move the long hand to 6: 30.",
+   "example": "Set a toy clock to 3:00.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Set a toy clock to 3:00.",
    "sources": [
     "Warm-up 4"
    ]

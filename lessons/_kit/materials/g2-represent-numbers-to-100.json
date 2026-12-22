@@ -11,7 +11,6 @@
   "straws",
   "bead_string",
   "hundred_chart",
-  "pv_chart",
   "counters",
   "ten_frames"
  ],
@@ -26,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay 10 rods on a hundred flat.",
+   "example": "Lay a hundred flat next to them.",
    "sources": [
     "You Do (slide 24)"
    ]
@@ -41,7 +40,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay 10 rods on a hundred flat.",
+   "example": "Base 10 rods and cubes, bead strings, straws in bundles of 10, a hundred square.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -74,7 +73,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 16 more"
+    "... 12 more"
    ]
   },
   {
@@ -90,14 +89,14 @@
    "example": "Line up 10 cubes.",
    "sources": [
     "Warm-up 2",
+    "Warm-up 4",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "... 12 more"
+    "We Do (slide 12)",
+    "... 15 more"
    ]
   },
   {
@@ -125,8 +124,10 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Base 10 rods and cubes, bead strings, straws in bundles of 10, a hundred square.",
+   "example": "Lay a rod for each group of 10 beads.",
    "sources": [
+    "You Do (slide 16)",
+    "2 · ★",
     "Support line (Student sheet note)"
    ]
   },
@@ -143,21 +144,6 @@
    "example": "Base 10 rods and cubes, bead strings, straws in bundles of 10, a hundred square.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put the cards 7, 0, 2 on a T | O chart.",
-   "sources": [
-    "You Do (slide 25)"
    ]
   },
   {

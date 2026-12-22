@@ -5,13 +5,14 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "straws",
   "plates",
   "word_cards",
   "shapes_2d",
+  "geoboard",
   "tiles",
   "bags_boxes",
   "cubes",
+  "straws",
   "ten_frames"
  ],
  "materials": [
@@ -31,21 +32,6 @@
     "Check 6",
     "We Do (slide 11)",
     "You Do (slide 20)"
-   ]
-  },
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Make a shape with 4 straws or sticks.",
-   "sources": [
-    "You Do (slide 25)"
    ]
   },
   {
@@ -102,16 +88,31 @@
    ]
   },
   {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Stretch a band on a geoboard.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
    "id": "tiles",
    "item": "Square tiles",
-   "amount": "6 tiles per student (66 for the class with the teacher set)",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
+   "per_amount": 12,
+   "class_total": 132,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hold 4 circle tiles.",
+   "example": "Hold a square, a triangle and a circle tile.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -152,6 +153,21 @@
    "example": "Put 5 cubes in a tower.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Show 5 bundles of ten sticks: 50.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {

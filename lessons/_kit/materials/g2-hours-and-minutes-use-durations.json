@@ -4,13 +4,49 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "clock",
   "base10_rods",
   "base10_units",
+  "clock",
   "cubes",
   "weights"
  ],
  "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count: 9 rods and 3 cubes is 93.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 56 and 37 with rods and cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 20)"
+   ]
+  },
   {
    "id": "clock",
    "item": "Geared or paper clock",
@@ -35,38 +71,6 @@
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Count: 9 rods and 3 cubes is 93.",
-   "sources": [
-    "Warm-up 3",
-    "Check 7"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 56 and 37 with rods and cubes.",
-   "sources": [
-    "Warm-up 3",
-    "Check 7"
-   ]
-  },
-  {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
    "amount": "10 cubes per student (110 for the class with the teacher set)",
@@ -78,8 +82,7 @@
    "used_in": "warm-up or check only",
    "example": "Make 9 pairs of cubes.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 4"
+    "Warm-up 1"
    ]
   },
   {
@@ -92,7 +95,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold a 1 kg bag in one hand and 900 g of cubes in the other.",
+   "example": "2 kg is two 1 kg masses: even heavier.",
    "sources": [
     "Warm-up 4"
    ]

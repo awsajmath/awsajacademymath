@@ -9,6 +9,7 @@
   "base10_flats",
   "base10_rods",
   "base10_units",
+  "cubes",
   "pv_chart",
   "straws",
   "coins_notes",
@@ -18,29 +19,6 @@
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Use place value counters (or base 10) on a place value chart.",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 6 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
    "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
@@ -48,30 +26,60 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 7 counters. Put 4 in the hundreds.",
+   "example": "Take 7 place value counters.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "2 · ★",
+    "3 · ★",
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put the other 3 counters in tens or ones.",
    "sources": [
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 23)",
-    "You Do (slide 25)",
-    "You Do (slide 26)",
-    "You Do (slide 27)",
-    "You Do (slide 28)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "2 · ★",
+    "3 · ★",
+    "... 7 more"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 2 flats and 5 rods on a chart.",
+   "example": "Build 423 with base 10: 4 flats, 2 rods and 3 cubes.",
    "sources": [
     "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "You Do (slide 24)"
    ]
   },
@@ -85,14 +93,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 flats, 21 rods, 14 cubes.",
+   "example": "Put out 4 flats, 21 rods and 14 cubes.",
    "sources": [
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 24)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 10 more"
    ]
   },
   {
@@ -105,13 +116,38 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 flats, 21 rods, 14 cubes.",
+   "example": "Build 38 and 24 with rods and cubes.",
    "sources": [
     "Warm-up 4",
-    "Check 6",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 24)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a cube for each 1 counter.",
+   "sources": [
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "2 · ★",
+    "3 · ★",
+    "Exit 1"
    ]
   },
   {
@@ -124,17 +160,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use place value counters (or base 10) on a place value chart.",
+   "example": "Put each piece in its column on a place value mat.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 5 more"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -147,7 +175,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Make it with 5 straws.",
+   "example": "Lay 5 straws to make the shape.",
    "sources": [
     "Warm-up 2"
    ]

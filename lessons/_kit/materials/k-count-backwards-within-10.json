@@ -25,7 +25,12 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
-    "We Do (slide 13)"
+    "Check 5",
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "Exit 2",
+    "You Do (slide 22)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -38,16 +43,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a train of 6 cubes.",
+   "example": "Build a tower of 6 cubes.",
    "sources": [
+    "Warm-up 3",
     "Check 6",
     "I Do (slide 8)",
     "We Do (slide 11)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "2 · ★",
-    "3 · ★",
-    "Support line (Student sheet note)"
+    "We Do (slide 14)",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 26)",
+    "... 1 more"
    ]
   },
   {
@@ -78,10 +84,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand on 6 on a floor number track.",
+   "example": "Put a counter on 6 on your desk number track.",
    "sources": [
     "Check 5",
     "I Do (slide 9)",
+    "Exit 2",
+    "You Do (slide 22)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },

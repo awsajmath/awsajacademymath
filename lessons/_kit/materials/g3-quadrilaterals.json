@@ -4,39 +4,18 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
-  "straws",
   "word_cards",
-  "paper_to_fold",
   "ruler",
   "geoboard",
   "grid_paper",
   "angle_tools",
-  "counters"
+  "pv_counters",
+  "counters",
+  "cubes",
+  "straws",
+  "number_line"
  ],
  "materials": [
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Make a square with 4 straws of 5 cm.",
-   "sources": [
-    "Warm-up 3",
-    "Check 5",
-    "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 14 more"
-   ]
-  },
   {
    "id": "word_cards",
    "item": "Word or picture cards",
@@ -53,29 +32,6 @@
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
-   "sources": [
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "1 · ★",
-    "... 4 more"
-   ]
-  },
-  {
    "id": "ruler",
    "item": "Ruler (cm)",
    "amount": "1 ruler per student (11 for the class with the teacher set)",
@@ -85,17 +41,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+   "example": "Lay a ruler on the sides: opposite sides are equal.",
    "sources": [
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 12)",
-    "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 18)",
     "1 · ★",
-    "... 6 more"
+    "2 · ★",
+    "... 4 more"
    ]
   },
   {
@@ -108,17 +64,17 @@
    "type": "real",
    "print_instead": "dot paper",
    "used_in": "lesson",
-   "example": "Make the shape on a geoboard or with straws.",
+   "example": "Make the shape on a geoboard with a band.",
    "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "1 · ★",
-    "2 · ★",
-    "... 3 more"
+    "We Do (slide 13)",
+    "... 17 more"
    ]
   },
   {
@@ -151,27 +107,87 @@
     "Check 6",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "... 8 more"
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 1,000 dh with a 1,000 place value counter.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 9 rows of 4 counters.",
+   "example": "Put a counter on 4,385 on your desk number line, 4,300 to 4,400.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 cube sticks of 4 cubes.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make a square with 4 straws of 5 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 4,385 on your desk number line, 4,300 to 4,400.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

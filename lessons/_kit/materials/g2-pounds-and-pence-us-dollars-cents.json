@@ -9,25 +9,23 @@
   "base10_units",
   "hundred_chart",
   "coins_notes",
-  "cubes"
+  "cubes",
+  "plates"
  ],
  "materials": [
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "1 flat per student (11 for the class with the teacher set)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each with play money (1 riyal = 100 one-dirham coins, or 1 hundred flat).",
+   "example": "Build 500 with 5 flats. Build 50 with 5 rods.",
    "sources": [
-    "Check 7",
-    "I Do (slide 8)",
-    "You Do (slide 16)",
-    "2 · ★"
+    "I Do (slide 8)"
    ]
   },
   {
@@ -45,20 +43,24 @@
     "Warm-up 2",
     "Warm-up 3",
     "Warm-up 4",
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 16)",
+    "2 · ★",
     "You Do (slide 24)"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 6 and 75 with cubes and rods. Which is more?",
+   "example": "10 cubes make a rod: 10 rods = 100.",
    "sources": [
     "Warm-up 3",
     "You Do (slide 24)"
@@ -89,7 +91,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each with play money (1 riyal = 100 one-dirham coins, or 1 hundred flat).",
+   "example": "Take a play 5 dh coin and a play 50 dh coin.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -99,20 +101,36 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 17 more"
+    "... 16 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 8 pairs of cubes.",
+   "example": "Put 2 cubes on each of 8 plates.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "8 plates per student (88 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 8,
+   "class_total": 88,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 2 cubes on each of 8 plates.",
    "sources": [
     "Warm-up 1"
    ]

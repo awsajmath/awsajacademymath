@@ -10,7 +10,6 @@
   "mult_chart",
   "pv_chart",
   "plates",
-  "coins_notes",
   "counters",
   "base10_flats"
  ],
@@ -25,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share the 35 rods onto 5 plates: 7 rods each, 70.",
+   "example": "Put 9 ten rods on each of 4 plates.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
@@ -58,7 +57,7 @@
     "You Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 10 more"
+    "... 9 more"
    ]
   },
   {
@@ -71,7 +70,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 plates out. Put 3 cubes on each: 18 ones.",
+   "example": "Put 3 cubes on each of 6 plates.",
    "sources": [
     "Warm-up 1",
     "Check 6",
@@ -124,7 +123,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 6 plates out. Put 3 cubes on each: 18 ones.",
+   "example": "Put 3 cubes on each of 6 plates.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -135,21 +134,6 @@
     "We Do (slide 13)",
     "You Do (slide 14)",
     "... 14 more"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "15 coins and notes per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 3 ten-dirham coins (30 dh) in each of 4 boxes: 120 dh.",
-   "sources": [
-    "You Do (slide 23)"
    ]
   },
   {

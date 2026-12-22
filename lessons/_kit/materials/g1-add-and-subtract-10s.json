@@ -9,6 +9,7 @@
   "straws",
   "number_line",
   "hundred_chart",
+  "word_cards",
   "counters",
   "cubes",
   "ten_frames"
@@ -57,7 +58,7 @@
     "We Do (slide 10)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 5 more"
+    "... 6 more"
    ]
   },
   {
@@ -106,6 +107,21 @@
    "example": "Base 10, a number line and a hundred square on the tables.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put rods on shape cards: triangle 3, circle 1, square 4.",
+   "sources": [
+    "You Do (slide 19)"
    ]
   },
   {

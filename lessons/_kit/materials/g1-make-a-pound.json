@@ -64,14 +64,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Start with a 50 dh coin.",
+   "example": "Add 10 dh coins up to 100: 60 dh.",
    "sources": [
     "Warm-up 3",
     "Check 7",

@@ -11,23 +11,21 @@
   "grid_paper",
   "mirror",
   "pv_counters",
-  "coins_notes",
   "clock"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 6 rows of 8 counters.",
+   "example": "Put 4 counters on the blue squares.",
    "sources": [
-    "Warm-up 1",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -35,7 +33,8 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 15 more"
+    "We Do (slide 14)",
+    "... 12 more"
    ]
   },
   {
@@ -48,13 +47,13 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make a square with 4 equal straws.",
+   "example": "Make a shape with 4 equal straws.",
    "sources": [
     "Check 7",
+    "I Do (slide 9)",
     "We Do (slide 12)",
     "You Do (slide 20)",
-    "You Do (slide 21)",
-    "You Do (slide 25)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -84,7 +83,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a ruler on the desk as the mirror line.",
+   "example": "Put a ruler on grid paper as the mirror line.",
    "sources": [
     "You Do (slide 24)"
    ]
@@ -99,10 +98,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold the grid paper on the diagonal line.",
+   "example": "Copy the pattern on grid paper.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -137,21 +137,6 @@
    "example": "Make 456 and 378 with place value counters.",
    "sources": [
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put out 250 dh: 2 notes of QR 1 and a 50 dh coin.",
-   "sources": [
-    "Warm-up 2"
    ]
   },
   {

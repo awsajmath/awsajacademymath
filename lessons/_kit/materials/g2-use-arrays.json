@@ -5,10 +5,10 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
   "ruler",
   "grid_paper",
   "base10_flats",
-  "base10_rods",
   "base10_units",
   "cubes",
   "ten_frames",
@@ -20,14 +20,14 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 40 counters in 4 rows of 10.",
+   "example": "Put 15 counters in 3 rows of 5.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -37,7 +37,23 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 17 more"
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 2 flats, 5 rods, 3 cubes on a chart.",
+   "sources": [
+    "Warm-up 2",
+    "Exit 1"
    ]
   },
   {
@@ -58,9 +74,9 @@
     "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
     "1 · ★",
-    "... 6 more"
+    "2 · ★",
+    "... 4 more"
    ]
   },
   {
@@ -94,21 +110,6 @@
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 2 flats, 5 rods, 3 cubes on a chart.",
-   "sources": [
-    "Warm-up 2"
-   ]
-  },
-  {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
    "amount": "5 units per student (55 for the class with the teacher set)",
@@ -126,14 +127,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 3 towers of 5 cubes.",
+   "example": "Put 5 cubes on each of 3 plates.",
    "sources": [
     "Check 6",
     "Check 7"
@@ -166,7 +167,8 @@
    "used_in": "warm-up or check only",
    "example": "Put 2 counters on each of 4 plates.",
    "sources": [
-    "Check 5"
+    "Check 5",
+    "Check 6"
    ]
   },
   {
@@ -179,7 +181,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay the coins biggest first.",
+   "example": "Lay out play coins: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.",
    "sources": [
     "Warm-up 3"
    ]

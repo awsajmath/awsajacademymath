@@ -6,36 +6,36 @@
  "manipulatives": [
   "cubes",
   "number_line",
-  "paper_to_fold",
   "coins_notes",
-  "ruler",
   "stickers",
   "counters",
   "base10_rods",
-  "base10_units"
+  "base10_units",
+  "paper_to_fold",
+  "ruler"
  ],
  "materials": [
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2 towers of 9 cubes. Count all: 18.",
+   "example": "Put the ones together: 12 cubes.",
    "sources": [
     "Warm-up 3",
+    "Warm-up 4",
     "I Do (slide 8)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 18)",
-    "1 · ★",
-    "... 6 more"
+    "... 7 more"
    ]
   },
   {
@@ -48,29 +48,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, sticky notes, a floor number line, rulers.",
+   "example": "Put a counter on 2 on a printed number line, 2 to 7.",
    "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make the line plot on the floor: a paper strip from 3 to 8.",
-   "sources": [
+    "Check 6",
+    "Check 7",
     "I Do (slide 8)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Exit 2",
-    "You Do (slide 23)"
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 13 more"
    ]
   },
   {
@@ -83,8 +71,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Write each length on a sticky note: 3, 4, 4, 5, 4.",
+   "example": "Lay out play coins: 25, 10 and 5 dh.",
    "sources": [
+    "Warm-up 1",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 14)",
@@ -92,23 +81,7 @@
     "You Do (slide 17)",
     "2 · ★",
     "3 · ★★",
-    "Exit 1",
-    "... 3 more"
-   ]
-  },
-  {
-   "id": "ruler",
-   "item": "Ruler (cm)",
-   "amount": "1 ruler per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Counters, sticky notes, a floor number line, rulers.",
-   "sources": [
-    "Support line (Student sheet note)"
+    "... 4 more"
    ]
   },
   {
@@ -144,7 +117,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a counter on 2. Jump along the marks: 3, 4, 5.",
+   "example": "Put a counter on 2 on a printed number line, 2 to 7.",
    "sources": [
     "Check 6",
     "Support line (Student sheet note)"
@@ -160,7 +133,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 63 and 29. Put the ones together: 12. Exchange 10 for 1 rod.",
+   "example": "Count 9 rods and 2 cubes: 92.",
    "sources": [
     "Warm-up 2",
     "Warm-up 4"
@@ -176,10 +149,41 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 56. Add 1 rod. Count: 66.",
+   "example": "Build 63 and 29 with rods and cubes.",
    "sources": [
     "Warm-up 2",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cut a paper strip that long.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Measure that many inches on a ruler.",
+   "sources": [
+    "Check 5",
+    "Support line (Student sheet note)"
    ]
   }
  ],

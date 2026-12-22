@@ -63,8 +63,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 counters on the top row of a ten frame.",
+   "example": "Put 4 red counters on a ten frame.",
    "sources": [
+    "Check 6",
     "I Do (slide 8)",
     "You Do (slide 21)",
     "Support line (Student sheet note)"
@@ -80,7 +81,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Hold 2 empty cups.",
+   "example": "Put 2 empty cups on the desk.",
    "sources": [
     "You Do (slide 17)",
     "4 · ★★"
@@ -111,7 +112,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put counters on each domino.",
+   "example": "Make each domino with counters: 2 and 3, 4 and 4, 1 and 5.",
    "sources": [
     "You Do (slide 15)",
     "2 · ★★"

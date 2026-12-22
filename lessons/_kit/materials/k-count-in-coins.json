@@ -24,7 +24,10 @@
    "used_in": "lesson",
    "example": "Exchange the 5 dh coin for 5 cubes.",
    "sources": [
+    "Check 6",
     "We Do (slide 10)",
+    "You Do (slide 14)",
+    "3 · ★★",
     "You Do (slide 18)",
     "You Do (slide 20)"
    ]
@@ -39,7 +42,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make 4 bundles of 10 straws.",
+   "example": "Make 3 bundles of 10 straws.",
    "sources": [
     "Check 5",
     "We Do (slide 9)",
