@@ -12,7 +12,7 @@
   {"n": 10, "say": "Hold the hat and the letter.", "ask": "Which is lighter?", "look_for": {"right": "The letter is lighter than the hat.", "mistake": "Mixes up the words heavy and light."}},
   {"n": 11, "say": "Look at the balance.", "ask": "Which side went down?", "look_for": {"right": "The bottle of water is heavier.", "mistake": "Picks the key because it is metal."}},
   {"n": 12, "say": "Look at the balloon and the suitcase.", "ask": "Which is lighter?", "look_for": {"right": "The balloon is lighter.", "mistake": "Circles the suitcase: picks the side that is down."}},
-  {"n": 13, "say": "Guess first, then hold the boxes.", "ask": "Which box is heavier?", "look_for": {"right": "The small box is heavier.", "mistake": "Keeps the guess: the big box is heavy."}},
+  {"n": 13, "say": "Guess first, then hold the boxes.", "ask": "Can we tell by looking?", "look_for": {"right": "We cannot tell by looking. Test it on a balance.", "mistake": "Keeps the guess: the big box is heavy."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which is heavier?", "look_for": {"right": "the melon (its side is down)", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Look at the balance.", "ask": "Which side is up?", "look_for": {"right": "The feather is lighter.", "mistake": "Circles the book on the low side."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which is heavier?", "look_for": {"right": "the key (its side is down)", "mistake": "Guesses without looking at the picture."}},

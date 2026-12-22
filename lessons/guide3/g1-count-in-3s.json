@@ -22,7 +22,7 @@
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What is 3 less than 90?", "look_for": {"right": "1: 72, 75 · 2: 87, 84, 81", "mistake": "Writes 89, 88, 87, counting back in 1s."}},
   {"n": 21, "say": "Add 3 each time.", "ask": "What comes after 6 in 3s?", "look_for": {"right": "9, 12, 15, 18, 21, 24", "mistake": "Writes 8, adding 2."}},
   {"n": 22, "say": "Check that the next number fits.", "ask": "What comes after 3 in 3s?", "look_for": {"right": "6, 9, 15, 18", "mistake": "Writes 5 after 3, counting in 2s."}},
-  {"n": 23, "say": "Count 3 marks for each jump.", "ask": "Do we say 12 when we count in 3s?", "look_for": {"right": "3, 6, 9, 12, 15", "mistake": "Circles 10, counting in 2s."}},
+  {"n": 23, "say": "Count 3 marks for each jump.", "ask": "Do we say 12 when we count in 3s?", "look_for": {"right": "3, 6, 9, 12, 15 (0 is right too)", "mistake": "Circles 10, counting in 2s."}},
   {"n": 24, "say": "Back means smaller.", "ask": "What is 3 less than 57?", "look_for": {"right": "54, 51, 48", "mistake": "Counts up instead of back."}},
   {"n": 25, "say": "Count on 3 fingers each time.", "ask": "What comes after 21 in 3s?", "look_for": {"right": "24, 27, 30, 33", "mistake": "Writes 23 after 21, counting in 2s."}},
   {"n": 26, "say": "Say the count and listen for the number.", "ask": "Do we say 11 when we count in 3s?", "look_for": {"right": "9: Yes · 11: No", "mistake": "Says Yes to 11 because 3, 6, 9 sounds close."}},

@@ -251,17 +251,17 @@
   "answer": "Clap 1 time takes seconds."
  },
  "youdo-4": {
-  "goal": "We decide: the times you could be asleep.",
+  "goal": "We find: the times at night.",
   "steps": [
-   "a) 2 at night: we sleep at night. Yes.",
+   "a) 2 at night: night. Yes.",
    "b) 2 in the day: it is day time. No.",
    "c) Half past 10 at night: night. Yes.",
    "d) Half past 10 in the morning: day time. No.",
    "So circle a) and c)."
   ],
-  "why": "We sleep at night, so the 2 night times are asleep times.",
+  "why": "The same time comes 2 times a day: a) and c) are the night times.",
   "say": [
-   "We sleep at night.",
+   "I look for night.",
    "2 at night.",
    "Half past 10 at night."
   ],

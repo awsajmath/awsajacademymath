@@ -33,7 +33,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'The same? Circle yes or no.{V(stack(side(plate(3, s=38, pw=200, sp=32), plate(3, s=38, pw=200, sp=32), gap=40), side(thumbs(True, 110), thumbs(False, 110), gap=60), gap=24))}',
-             a="yes", slide="Compare 3 and 3 counters. Circle yes or no."),
+             a="yes", slide="The same? Circle yes or no."),
         dict(q=f'Circle the group of 6.{V(side(F(counters(6, s=50, gap=12, per=3)), F(counters(5, s=50, gap=12, per=3)), gap=40))}',
              a="the group on the left (6 counters)", slide="Circle the group of 6."),
     ],
@@ -360,7 +360,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use cubes to show what comes next.', correct_when='Builds it: an apple', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 1, 'repeats': 2}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): yes', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'counter', 'kind_b': 'counter'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the 2 groups the same?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): yes', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'counter', 'kind_b': 'counter'}),
         dict(mode='point', prompt='Point to the group of 6.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the group on the left (6 counters)', tool={'k': 'countmat', 'n': 6, 'kind': 'counter', 'layout': 'line'}),
     ],
     "ido": [

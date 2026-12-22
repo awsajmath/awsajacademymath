@@ -121,7 +121,7 @@ L = dict(
              a="Circle hoop: the jar lid and the wheel. Triangle hoop: the sandwich and the flag.",
              notes="Put 2 hoops on the floor, a circle card by one and a triangle card by the other. Hold up a real jar lid, half a sandwich (or a picture), a toy wheel and a paper flag. "
                    "For each one: 'Round all the way, or 3 straight sides?' A child traces it and puts it in a hoop. Then point to each picture on the slide and to its hoop."),
-        dict(prompt="Which one made this print?", svg=match([one("jarlid", 90), one("triblock", 90)], [_print("triangle"), _print("circle")], gap=60),
+        dict(prompt="Match each thing to its print.", svg=match([one("jarlid", 90), one("triblock", 90)], [_print("triangle"), _print("circle")], gap=60),
              a="The jar lid made the circle. The triangle block made the triangle.",
              notes="Before the lesson, press a jar lid and a triangle block into dough. Show the prints. ASK: 'Which one made this print? How do you know?' "
                    "A child draws a line from the object to its print. Say: 'The lid is round. It made a circle.' Then children press bottle tops and blocks into their own dough."),
@@ -368,7 +368,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='What shapes can you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): Circles: the sun and the round window. Triangles: the roof and the flag.', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'triangle', 'triangle'], 'show': ['vertices']}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to The plate is a circle. The tree slice is almost a circle: its edge is bumpy.', tool={'k': 'shapes2d', 'shapes': ['circle', 'oval'], 'show': ['vertices']}),
         dict(mode='sort', prompt='Put each one in its group.', groups={'Circle hoop': ['jar lid', 'wheel'], 'Triangle hoop': ['sandwich', 'flag']}, correct_when='Moves or points each one to its group: Circle hoop: jar lid, wheel; Triangle hoop: sandwich, flag', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle']}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to The jar lid made the circle. The triangle block made the triangle.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points from the jar lid to the circle print, and from the triangle block to the triangle print', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces2d']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the things that are circles.', correct_when='Points to the wheel and the button', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle'], 'show': ['vertices']}),

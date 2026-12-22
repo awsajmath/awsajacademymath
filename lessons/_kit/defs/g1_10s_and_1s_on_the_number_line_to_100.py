@@ -91,8 +91,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number the arrow points to.", svg=nl(50, 60, 10, arrows=[(53, None)], **W), work=eq("The arrow is on {B}."), a="53"),
-        dict(wide=True, prompt="Draw an arrow to show fifty-nine.", svg=nl(55, 65, 10, room=58, draw=True, **W), work=eq("59 is between {S} and {S}."),
-             a="4 marks after 55 (1 mark before 60). 59 is between 50 and 60."),
+        dict(wide=True, prompt="Draw an arrow to show fifty-nine.", svg=nl(55, 65, 10, room=58, draw=True, **W), work=eq("59 is between the tens {S} and {S}."),
+             a="4 marks after 55 (1 mark before 60). 59 is between the tens 50 and 60."),
     ],
 )
 
