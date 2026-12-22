@@ -250,5 +250,1374 @@
    "15 × 2 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³."
+ },
+ "pre-0": {
+  "goal": "We find: the sum of the angles in a triangle.",
+  "steps": [
+   "The 3 angles fit together on a straight line.",
+   "A straight line is 2 square corners. Each one is 90°.",
+   "So 90 + 90 = 180. The angles sum to 180°."
+  ],
+  "why": "The 3 angles of any triangle make a straight line.",
+  "say": [
+   "Three angles make a straight line.",
+   "A straight line is 180 degrees."
+  ],
+  "answer": "Angles in a triangle sum to 180°.",
+  "pic": {
+   "fp": "97zkmt",
+   "see": [
+    [
+     "Draw a triangle with 1 wide angle. Color its 3 angles.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          3.5,
+          0.4
+         ],
+         [
+          8.1,
+          0.4
+         ],
+         [
+          2.276,
+          3.762
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          3.5,
+          0.4
+         ],
+         [
+          4.45,
+          0.4
+         ],
+         [
+          4.445,
+          0.501
+         ],
+         [
+          4.428,
+          0.601
+         ],
+         [
+          4.402,
+          0.699
+         ],
+         [
+          4.365,
+          0.793
+         ],
+         [
+          4.318,
+          0.883
+         ],
+         [
+          4.262,
+          0.967
+         ],
+         [
+          4.197,
+          1.045
+         ],
+         [
+          4.125,
+          1.116
+         ],
+         [
+          4.045,
+          1.178
+         ],
+         [
+          3.959,
+          1.232
+         ],
+         [
+          3.868,
+          1.276
+         ],
+         [
+          3.772,
+          1.31
+         ],
+         [
+          3.674,
+          1.334
+         ],
+         [
+          3.574,
+          1.347
+         ],
+         [
+          3.472,
+          1.35
+         ],
+         [
+          3.371,
+          1.341
+         ],
+         [
+          3.272,
+          1.322
+         ],
+         [
+          3.175,
+          1.293
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          8.1,
+          0.4
+         ],
+         [
+          7.277,
+          0.875
+         ],
+         [
+          7.222,
+          0.764
+         ],
+         [
+          7.182,
+          0.646
+         ],
+         [
+          7.158,
+          0.524
+         ],
+         [
+          7.15,
+          0.4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          2.276,
+          3.762
+         ],
+         [
+          2.601,
+          2.869
+         ],
+         [
+          2.702,
+          2.913
+         ],
+         [
+          2.798,
+          2.968
+         ],
+         [
+          2.887,
+          3.034
+         ],
+         [
+          2.967,
+          3.11
+         ],
+         [
+          3.038,
+          3.195
+         ],
+         [
+          3.099,
+          3.287
+         ]
+        ],
+        "c": "p"
+       }
+      ]
+     }
+    ],
+    [
+     "Tear off the 3 angles. Put them side by side. They make a straight line.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0.8,
+          0.9
+         ],
+         [
+          9.2,
+          0.9
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          5.0,
+          0.9
+         ],
+         [
+          7.7,
+          0.9
+         ],
+         [
+          7.685,
+          1.187
+         ],
+         [
+          7.639,
+          1.472
+         ],
+         [
+          7.563,
+          1.749
+         ],
+         [
+          7.458,
+          2.017
+         ],
+         [
+          7.325,
+          2.273
+         ],
+         [
+          7.166,
+          2.512
+         ],
+         [
+          6.982,
+          2.734
+         ],
+         [
+          6.775,
+          2.934
+         ],
+         [
+          6.549,
+          3.112
+         ],
+         [
+          6.304,
+          3.264
+         ],
+         [
+          6.045,
+          3.389
+         ],
+         [
+          5.774,
+          3.487
+         ],
+         [
+          5.495,
+          3.554
+         ],
+         [
+          5.209,
+          3.592
+         ],
+         [
+          4.921,
+          3.599
+         ],
+         [
+          4.635,
+          3.575
+         ],
+         [
+          4.352,
+          3.521
+         ],
+         [
+          4.077,
+          3.437
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          5.0,
+          0.9
+         ],
+         [
+          4.077,
+          3.437
+         ],
+         [
+          3.816,
+          3.327
+         ],
+         [
+          3.569,
+          3.19
+         ],
+         [
+          3.338,
+          3.028
+         ],
+         [
+          3.124,
+          2.842
+         ],
+         [
+          2.932,
+          2.636
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          5.0,
+          0.9
+         ],
+         [
+          2.932,
+          2.636
+         ],
+         [
+          2.744,
+          2.384
+         ],
+         [
+          2.587,
+          2.112
+         ],
+         [
+          2.463,
+          1.823
+         ],
+         [
+          2.373,
+          1.523
+         ],
+         [
+          2.318,
+          1.213
+         ],
+         [
+          2.3,
+          0.9
+         ]
+        ],
+        "c": "p"
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many degrees are in a straight line: 2 square corners, 90° and 90°.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "90°",
+         "o"
+        ],
+        [
+         90,
+         "90°",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "90 + 90 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the angle vertically opposite 40°.",
+  "steps": [
+   "The angle next to 40° is 180 − 40 = 140.",
+   "140° and the opposite angle make a straight line too.",
+   "So 180 − 140 = 40. The opposite angle is 40°."
+  ],
+  "why": "Vertically opposite angles are equal.",
+  "say": [
+   "Opposite angles are across the cross.",
+   "Opposite angles are equal."
+  ],
+  "answer": "The vertically opposite angle is 40°.",
+  "pic": {
+   "fp": "101lfyk",
+   "see": [
+    [
+     "Draw 2 lines that cross. One angle is 40°. Find the angle across from it.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        40,
+        "40°",
+        "o"
+       ],
+       [
+        140,
+        "",
+        "w"
+       ],
+       [
+        40,
+        "?",
+        "o"
+       ],
+       [
+        140,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the angle next to 40°. They make a straight line: 180 − 40 = 140.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        40,
+        "40°",
+        "o"
+       ],
+       [
+        140,
+        "140°",
+        "g"
+       ],
+       [
+        40,
+        "?",
+        "o"
+       ],
+       [
+        140,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at 140° and the ? angle. They make a straight line too. Write the ? angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        40,
+        "",
+        "w"
+       ],
+       [
+        140,
+        "140°",
+        "g"
+       ],
+       [
+        40,
+        "?",
+        "o"
+       ],
+       [
+        140,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Share 20 into 4 equal parts: 20 ÷ 4 = 5.",
+   "1/4 of 20 is 5. We want 3 of these parts.",
+   "So 3 × 5 = 15. 3/4 of 20 is 15."
+  ],
+  "why": "4 tells how many equal parts. 3 tells how many parts we take.",
+  "say": [
+   "One fourth of 20 is 5.",
+   "Take 3 of the parts."
+  ],
+  "answer": "3 fourths of 20 is 15.",
+  "pic": {
+   "fp": "1cntd2a",
+   "see": [
+    [
+     "Draw a bar of 20. Cut it into 4 equal parts, because we want fourths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 20 into the 4 parts: 20 ÷ 4 = 5 in each part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "5",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So shade 3 parts and count them all. Write how many.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "5",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the set that can be the angles of a quadrilateral.",
+  "steps": [
+   "a) 90 + 90 + 90 + 80 = 350. No.",
+   "b) 100 + 80 + 100 + 80 = 360. Yes.",
+   "c) 120 + 60 + 90 + 100 = 370. No.",
+   "d) 70 + 70 + 70 + 70 = 280. No.",
+   "So circle b) 100°, 80°, 100°, 80°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°.",
+  "say": [
+   "Add the 4 angles.",
+   "Look for exactly 360."
+  ],
+  "answer": "b) 100°, 80°, 100°, 80° can be the angles of a quadrilateral.",
+  "pic": {
+   "fp": "390x97",
+   "make": [
+    [
+     "Use a protractor. Cut out the paper angles of a). Put the points together. Do they fill a full turn?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "o"
+       ],
+       [
+        90,
+        "90°",
+        "g"
+       ],
+       [
+        90,
+        "90°",
+        "p"
+       ],
+       [
+        80,
+        "80°",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Now make the angles of b). Do they fill the full turn?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        100,
+        "100°",
+        "o"
+       ],
+       [
+        80,
+        "80°",
+        "g"
+       ],
+       [
+        100,
+        "100°",
+        "p"
+       ],
+       [
+        80,
+        "80°",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Make the angles of c). Is there space, or do they go on top of each other?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        120,
+        "120°",
+        "o"
+       ],
+       [
+        60,
+        "60°",
+        "g"
+       ],
+       [
+        90,
+        "90°",
+        "p"
+       ],
+       [
+        100,
+        "100°",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Make the angles of d). Do they fill the full turn?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        70,
+        "70°",
+        "o"
+       ],
+       [
+        70,
+        "70°",
+        "g"
+       ],
+       [
+        70,
+        "70°",
+        "p"
+       ],
+       [
+        70,
+        "70°",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The 4 angles must fill 360° exactly. Look at a). Does the bar fit?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          80,
+          "80°",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at b). Does the bar fit now?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          80,
+          "80°",
+          "g"
+         ],
+         [
+          100,
+          "100°",
+          "p"
+         ],
+         [
+          80,
+          "80°",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at c). Is it too long, too short or exact?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          120,
+          "120°",
+          "o"
+         ],
+         [
+          60,
+          "60°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          100,
+          "100°",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at d). Is it too long, too short or exact?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          70,
+          "70°",
+          "o"
+         ],
+         [
+          70,
+          "70°",
+          "g"
+         ],
+         [
+          70,
+          "70°",
+          "p"
+         ],
+         [
+          70,
+          "70°",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the set with a bar that is exactly as long as 360°.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 90°, 90°, 90°, 80°",
+       "b) 100°, 80°, 100°, 80°",
+       "c) 120°, 60°, 90°, 100°",
+       "d) 70°, 70°, 70°, 70°"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the sets that can be the angles of a quadrilateral.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Set 1: 90 + 90 + 90 + 90 = 360. Yes.",
+   "Set 2: 100 + 100 + 80 + 80 = 360. Yes.",
+   "Set 3: 120 + 120 + 60 + 90 = 390. No, it is too much.",
+   "Set 4: 150 + 30 + 150 + 30 = 360. Yes.",
+   "So circle sets 1, 2 and 4."
+  ],
+  "why": "The 4 corners of any quadrilateral fill one full turn, 360°.",
+  "say": [
+   "4 angles make 360 degrees.",
+   "I add each set.",
+   "390 is too much."
+  ],
+  "answer": "The sets are 90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30°.",
+  "pic": {
+   "fp": "1700qeo",
+   "make": [
+    [
+     "Cut out any paper quadrilateral. Mark its 4 angles a, b, c and d.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "ang": [
+         "a",
+         "b",
+         "c",
+         "d"
+        ],
+        "c": "y"
+       }
+      ]
+     }
+    ],
+    [
+     "Tear off the 4 corners. Put them around one point. They fill a full turn: 360°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        71.565,
+        "a"
+       ],
+       [
+        75.964,
+        "b"
+       ],
+       [
+        90.0,
+        "c"
+       ],
+       [
+        122.471,
+        "d"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Now make set 1 with 4 paper right angles. Put them around one point. Is there a gap?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Make set 3. Start with 120°, 120° and 60°. Look at the gap. Does a 90° corner fit in it?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        120,
+        "120°"
+       ],
+       [
+        120,
+        "120°"
+       ],
+       [
+        60,
+        "60°"
+       ]
+      ],
+      "turn": 360
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The 4 angles of a quadrilateral make 360°. Draw set 1 under the 360 bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set 1",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw set 2: 100 + 100 + 80 + 80. Does it end at the same place as 360?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set 1",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 2",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          100,
+          "100°",
+          "g"
+         ],
+         [
+          80,
+          "80°",
+          "p"
+         ],
+         [
+          80,
+          "80°",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw set 3: 120 + 120 + 60 + 90. Look at the end of the bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set 1",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 2",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          100,
+          "100°",
+          "g"
+         ],
+         [
+          80,
+          "80°",
+          "p"
+         ],
+         [
+          80,
+          "80°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 3",
+        "parts": [
+         [
+          120,
+          "120°",
+          "o"
+         ],
+         [
+          120,
+          "120°",
+          "g"
+         ],
+         [
+          60,
+          "60°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw set 4: 150 + 30 + 150 + 30. Look at the end of the bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set 1",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          90,
+          "90°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 2",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          100,
+          "100°",
+          "g"
+         ],
+         [
+          80,
+          "80°",
+          "p"
+         ],
+         [
+          80,
+          "80°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 3",
+        "parts": [
+         [
+          120,
+          "120°",
+          "o"
+         ],
+         [
+          120,
+          "120°",
+          "g"
+         ],
+         [
+          60,
+          "60°",
+          "p"
+         ],
+         [
+          90,
+          "90°",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "set 4",
+        "parts": [
+         [
+          150,
+          "150°",
+          "o"
+         ],
+         [
+          30,
+          "30°",
+          "g"
+         ],
+         [
+          150,
+          "150°",
+          "p"
+         ],
+         [
+          30,
+          "30°",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every set that is as long as the 360 bar.",
+     "="
+    ]
+   ]
+  }
  }
 }

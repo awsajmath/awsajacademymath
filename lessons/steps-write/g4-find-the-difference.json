@@ -315,5 +315,617 @@
    "Circle a) 4."
   ],
   "answer": "a) 4"
+ },
+ "warm-1": {
+  "goal": "We find: which fraction is bigger, 3/8 or 5/8.",
+  "steps": [
+   "Both fractions are eighths. The parts are the same size.",
+   "3/8 has 3 parts. 5/8 has 5 parts.",
+   "5 parts are more than 3 parts.",
+   "So 5/8 is bigger. Circle 5/8."
+  ],
+  "why": "When the parts are the same size, more parts make a bigger fraction.",
+  "say": [
+   "The parts are the same size.",
+   "5 parts are more than 3."
+  ],
+  "answer": "5/8 is bigger.",
+  "pic": {
+   "fp": "1szb0so",
+   "see": [
+    [
+     "Draw 2 bars of the same size. Cut each bar into 8 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8,
+        "3/8"
+       ],
+       [
+        0,
+        8,
+        "5/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade 3 parts for 3/8 and 5 parts for 5/8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ],
+       [
+        5,
+        8,
+        "5/8",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fraction with the longer shaded part.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ],
+       [
+        5,
+        8,
+        "5/8",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the pair with a difference of 10.",
+  "steps": [
+   "b) −4 to 0 is 4. 0 to 10 is 10. 4 + 10 = 14. No.",
+   "c) 4 to 6 is 2. No.",
+   "d) −5 to 0 is 5. 0 to 4 is 4. 5 + 4 = 9. No.",
+   "a) −4 to 0 is 4. 0 to 6 is 6. Add the 2 jumps.",
+   "So 4 + 6 = 10. Circle a) −4 and 6."
+  ],
+  "why": "The difference is how far apart the numbers are. Jump to 0, then jump on.",
+  "say": [
+   "Jump to 0 first.",
+   "Then jump on.",
+   "Add the 2 jumps."
+  ],
+  "answer": "a) −4 and 6.",
+  "pic": {
+   "fp": "1nunvt1",
+   "make": [
+    [
+     "Make a floor number line. Stand on −4. Walk to 0. Count your steps.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -4
+       ],
+       [
+        0
+       ]
+      ],
+      "jumps": [
+       [
+        -4,
+        0,
+        "4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now walk from 0 to 6. Count your steps. Add the 2 walks.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -4
+       ],
+       [
+        6
+       ]
+      ],
+      "jumps": [
+       [
+        -4,
+        0,
+        "4"
+       ],
+       [
+        0,
+        6,
+        "6"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try 4 and 6. Both are on the same side of 0. One walk is enough.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        4
+       ],
+       [
+        6
+       ]
+      ],
+      "jumps": [
+       [
+        4,
+        6,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Walk the other pairs the same way. Which pair needs 10 steps?",
+     {
+      "k": "cards",
+      "items": [
+       "−4 and 6",
+       "−4 and 10",
+       "4 and 6",
+       "−5 and 4"
+      ],
+      "w": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) −4 and 6. Jump to 0, then jump on. Add the 2 jumps.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -4
+       ],
+       [
+        6
+       ]
+      ],
+      "jumps": [
+       [
+        -4,
+        0,
+        "4"
+       ],
+       [
+        0,
+        6,
+        "6"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) −4 and 10. The jumps are 4 and 10. Add them.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -4
+       ],
+       [
+        10
+       ]
+      ],
+      "jumps": [
+       [
+        -4,
+        0,
+        "4"
+       ],
+       [
+        0,
+        10,
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) 4 and 6. Both are more than 0. The difference is only 1 small jump.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        4
+       ],
+       [
+        6
+       ]
+      ],
+      "jumps": [
+       [
+        4,
+        6,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) −5 and 4. The jumps are 5 and 4. Add them.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 12,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -5
+       ],
+       [
+        4
+       ]
+      ],
+      "jumps": [
+       [
+        -5,
+        0,
+        "5"
+       ],
+       [
+        0,
+        4,
+        "4"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the pair with jumps that make 10.",
+     {
+      "k": "tab",
+      "head": [
+       "pair",
+       "jumps"
+      ],
+      "rows": [
+       [
+        "−4 and 6",
+        "4 + 6"
+       ],
+       [
+        "−4 and 10",
+        "4 + 10"
+       ],
+       [
+        "4 and 6",
+        "2"
+       ],
+       [
+        "−5 and 4",
+        "5 + 4"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We explain: a faster way to find the difference between 54 and −47.",
+  "steps": [
+   "Jump from 54 to 0. That is 54.",
+   "Jump from 0 to −47. That is 47.",
+   "2 big jumps are faster than many jumps of 1. Add them.",
+   "So 54 + 47 = 101. The difference is 101."
+  ],
+  "why": "0 is between the numbers. The distance to 0 and the distance from 0 make the whole difference.",
+  "say": [
+   "Jump to 0.",
+   "Jump from 0.",
+   "Add the 2 jumps."
+  ],
+  "answer": "Jump to 0 and from 0: 54 + 47 = 101.",
+  "pic": {
+   "fp": "o150h3",
+   "make": [
+    [
+     "Try a small one: 3 to −2. Walk back in 1s on a floor line. Count: 5 steps.",
+     {
+      "k": "line",
+      "lo": -3,
+      "hi": 4,
+      "step": 1,
+      "pts": [
+       [
+        3
+       ],
+       [
+        -2
+       ]
+      ],
+      "jumps": [
+       [
+        3,
+        2,
+        "1"
+       ],
+       [
+        2,
+        1,
+        "1"
+       ],
+       [
+        1,
+        0,
+        "1"
+       ],
+       [
+        0,
+        -1,
+        "1"
+       ],
+       [
+        -1,
+        -2,
+        "1"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now use only 2 jumps. Jump 3 to 0. Jump 2 more to −2.",
+     {
+      "k": "line",
+      "lo": -3,
+      "hi": 4,
+      "step": 1,
+      "pts": [
+       [
+        3
+       ],
+       [
+        -2
+       ]
+      ],
+      "jumps": [
+       [
+        3,
+        0,
+        "3"
+       ],
+       [
+        0,
+        -2,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Which way is faster? Count the jumps. Do you land in the same place?",
+     [
+      {
+       "k": "line",
+       "lo": -3,
+       "hi": 4,
+       "step": 1,
+       "pts": [
+        [
+         3
+        ],
+        [
+         -2
+        ]
+       ],
+       "jumps": [
+        [
+         3,
+         2,
+         "1"
+        ],
+        [
+         2,
+         1,
+         "1"
+        ],
+        [
+         1,
+         0,
+         "1"
+        ],
+        [
+         0,
+         -1,
+         "1"
+        ],
+        [
+         -1,
+         -2,
+         "1"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": -3,
+       "hi": 4,
+       "step": 1,
+       "pts": [
+        [
+         3
+        ],
+        [
+         -2
+        ]
+       ],
+       "jumps": [
+        [
+         3,
+         0,
+         "3"
+        ],
+        [
+         0,
+         -2,
+         "2"
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Mark 54 and −47. They are on different sides of 0.",
+     {
+      "k": "line",
+      "lo": -60,
+      "hi": 60,
+      "step": 10,
+      "lab": 20,
+      "pts": [
+       [
+        54,
+        "54"
+       ],
+       [
+        -47,
+        "−47",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Counting in 1s is slow. Jump from 54 to 0. That is 54.",
+     {
+      "k": "line",
+      "lo": -60,
+      "hi": 60,
+      "step": 10,
+      "lab": 20,
+      "pts": [
+       [
+        54,
+        "54"
+       ],
+       [
+        -47,
+        "−47",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        54,
+        0,
+        "54",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 0 to −47. That is 47.",
+     {
+      "k": "line",
+      "lo": -60,
+      "hi": 60,
+      "step": 10,
+      "lab": 20,
+      "pts": [
+       [
+        54,
+        "54"
+       ],
+       [
+        -47,
+        "−47",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        54,
+        0,
+        "54",
+        "b"
+       ],
+       [
+        0,
+        -47,
+        "47",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So put the 2 jumps together. Find 54 + 47.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          47,
+          "47",
+          "o"
+         ],
+         [
+          54,
+          "54",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

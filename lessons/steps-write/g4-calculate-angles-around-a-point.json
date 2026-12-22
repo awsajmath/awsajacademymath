@@ -316,5 +316,285 @@
    "502 − 148 = 354."
   ],
   "answer": "502 − 148 = 354."
+ },
+ "youdo-5": {
+  "goal": "We find: the sets of angles that go around a point.",
+  "steps": [
+   "Angles around a point make 360°.",
+   "90 + 90 + 180 = 360. Yes.",
+   "100 + 100 + 100 = 300. No.",
+   "200 + 160 = 360. Yes.",
+   "120 + 120 + 120 = 360. Yes.",
+   "So circle 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120°."
+  ],
+  "why": "A full turn is 360°. The angles must fill it with no gap.",
+  "say": [
+   "A full turn is 360°.",
+   "Add each set.",
+   "Look for 360."
+  ],
+  "answer": "The sets 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° go around a point.",
+  "pic": {
+   "fp": "11m8xra",
+   "make": [
+    [
+     "Draw a dot. Go all the way round it once. That is a full turn: 360°.",
+     {
+      "k": "angle",
+      "turn": 360,
+      "parts": [
+       [
+        360,
+        "360°"
+       ]
+      ]
+     }
+    ],
+    [
+     "Use a protractor. Cut paper angles for the first 2 sets. Put each set round a dot. Is there a gap?",
+     {
+      "k": "angle",
+      "turn": 360,
+      "angles": [
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ],
+         [
+          90,
+          "90°"
+         ],
+         [
+          180,
+          "180°"
+         ]
+        ],
+        "t": "first set"
+       },
+       {
+        "parts": [
+         [
+          100,
+          "100°"
+         ],
+         [
+          100,
+          "100°"
+         ],
+         [
+          100,
+          "100°"
+         ]
+        ],
+        "t": "second set"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut and place the next 2 sets. Is there a gap?",
+     {
+      "k": "angle",
+      "turn": 360,
+      "angles": [
+       {
+        "parts": [
+         [
+          200,
+          "200°"
+         ],
+         [
+          160,
+          "160°"
+         ]
+        ],
+        "t": "third set"
+       },
+       {
+        "parts": [
+         [
+          120,
+          "120°"
+         ],
+         [
+          120,
+          "120°"
+         ],
+         [
+          120,
+          "120°"
+         ]
+        ],
+        "t": "last set"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "90°, 90°, 180°. Put the angles end to end. Does the bar end at 360°?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set",
+        "parts": [
+         [
+          90,
+          "90°",
+          "o"
+         ],
+         [
+          90,
+          "90°",
+          "g"
+         ],
+         [
+          180,
+          "180°",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "100°, 100°, 100°. Is there a gap at the end?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          100,
+          "100°",
+          "g"
+         ],
+         [
+          100,
+          "100°",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "200°, 160°. Does the bar end at 360°?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set",
+        "parts": [
+         [
+          200,
+          "200°",
+          "o"
+         ],
+         [
+          160,
+          "160°",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "120°, 120°, 120°. Does the bar end at 360°?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "set",
+        "parts": [
+         [
+          120,
+          "120°",
+          "o"
+         ],
+         [
+          120,
+          "120°",
+          "g"
+         ],
+         [
+          120,
+          "120°",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every set that makes exactly 360°.",
+     {
+      "k": "cards",
+      "w": 2,
+      "items": [
+       "90°, 90°, 180°",
+       "100°, 100°, 100°",
+       "200°, 160°",
+       "120°, 120°, 120°"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

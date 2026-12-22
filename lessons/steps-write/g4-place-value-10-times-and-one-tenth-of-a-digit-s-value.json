@@ -189,5 +189,243 @@
    "456 + 378 = 834."
   ],
   "answer": "456 + 378 = 834."
+ },
+ "youdo-6": {
+  "goal": "We find: the number where the 6 is worth 10 times 60.",
+  "steps": [
+   "In 4,365 the 6 is in the tens place. It is worth 60.",
+   "10 × 60 = 600. We need a 6 in the hundreds place.",
+   "In 6,203 the 6 is 6,000. In 1,960 it is 60. In 7,036 it is 6.",
+   "So circle a) 2,618. Its 6 is worth 600."
+  ],
+  "why": "Each place is worth 10 times the place on its right.",
+  "say": [
+   "The 6 in 4,365 is 60.",
+   "10 times 60 is 600.",
+   "I circle a."
+  ],
+  "answer": "a) 2,618. Its 6 is worth 600, and 600 is 10 times 60.",
+  "pic": {
+   "fp": "4nkih6",
+   "make": [
+    [
+     "Make 4,365 with counters. Look at the 6 tens. They are worth 60.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 3,
+        "T": 6,
+        "O": 5
+       }
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "10 groups of 6 tens make 60 tens. Exchange every 10 tens for 1 hundred: 6 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 6
+       },
+       {
+        "H": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Make a) 2,618 and b) 6,203. Is there a number with 6 hundreds?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 6,
+        "T": 1,
+        "O": 8
+       },
+       {
+        "Th": 6,
+        "H": 2,
+        "O": 3
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Make c) 1,960 and d) 7,036. Is there a number with 6 hundreds?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 9,
+        "T": 6
+       },
+       {
+        "Th": 7,
+        "T": 3,
+        "O": 6
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 4,365 in the chart. The 6 is in the tens place. It is worth 60.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,365"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "10 times 60 is 600. The 6 moves 1 place left, to the hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "60",
+       "600"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Write the 4 choices in the chart. Find the 6 in each one.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "a",
+        "2,618"
+       ],
+       [
+        "b",
+        "6,203"
+       ],
+       [
+        "c",
+        "1,960"
+       ],
+       [
+        "d",
+        "7,036"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ],
+       [
+        1,
+        "Th"
+       ],
+       [
+        2,
+        "T"
+       ],
+       [
+        3,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number with a 6 in the hundreds place.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "a",
+         "2,618"
+        ],
+        [
+         "b",
+         "6,203"
+        ],
+        [
+         "c",
+         "1,960"
+        ],
+        [
+         "d",
+         "7,036"
+        ]
+       ],
+       "ring": [
+        [
+         0,
+         "H"
+        ],
+        [
+         1,
+         "Th"
+        ],
+        [
+         2,
+         "T"
+        ],
+        [
+         3,
+         "O"
+        ]
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 2,618",
+        "b) 6,203",
+        "c) 1,960",
+        "d) 7,036"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

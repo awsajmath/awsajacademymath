@@ -353,5 +353,197 @@
    "95° is obtuse."
   ],
   "answer": "95° is obtuse."
+ },
+ "youdo-6": {
+  "goal": "We find: the area of square A and the width of rectangle B.",
+  "steps": [
+   "Area of A: 6 × 6 = 36 square cm.",
+   "B has the same area: 9 × ? = 36.",
+   "Divide to find the missing side.",
+   "So 36 ÷ 9 = 4. The area of A is 36 square cm. The width of B is 4 cm."
+  ],
+  "why": "Same area means the same number of squares, in different rows.",
+  "say": [
+   "A is 6 times 6.",
+   "B has the same area.",
+   "I divide by 9."
+  ],
+  "answer": "The area of A is 36 square cm. The width of B is 4 cm.",
+  "pic": {
+   "fp": "1nhalmo",
+   "make": [
+    [
+     "Make square A with tiles: 6 rows of 6.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "sq",
+      "top": "6",
+      "side": "6"
+     }
+    ],
+    [
+     "Use the same 36 tiles for B. B is 9 long. Put 9 tiles in the first row.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 9,
+      "as": "sq",
+      "top": "9"
+     }
+    ],
+    [
+     "Make more rows of 9 until all 36 tiles are used. Count the rows.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "as": "sq",
+      "top": "9",
+      "side": "?"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 6 cm, same area and 9 cm.",
+     {
+      "k": "story",
+      "nums": [
+       "6 cm",
+       "same area",
+       "9 cm"
+      ],
+      "q": "Find the area of A. Find the width of B."
+     }
+    ],
+    [
+     "Draw square A. It has 6 rows of 6 squares: 6 × 6 = 36.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "o",
+        "grid": true,
+        "sides": [
+         "6 cm",
+         "6 cm",
+         "",
+         ""
+        ],
+        "t": "A"
+       }
+      ]
+     }
+    ],
+    [
+     "B has the same area, 36 squares. B is 9 cm long. We do not know the width.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          9,
+          0
+         ],
+         [
+          9,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g",
+        "sides": [
+         "9 cm",
+         "?",
+         "",
+         ""
+        ],
+        "t": "B",
+        "in": "36 squares"
+       }
+      ]
+     }
+    ],
+    [
+     "How many rows of 9 make 36? Count in 9s: 9, 18, 27, 36.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 36,
+      "step": 3,
+      "lab": 9,
+      "jumps": [
+       [
+        0,
+        9,
+        "9"
+       ],
+       [
+        9,
+        18,
+        "9"
+       ],
+       [
+        18,
+        27,
+        "9"
+       ],
+       [
+        27,
+        36,
+        "9"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the area of A. Then count the rows of 9 to find the width of B.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 9,
+       "as": "sq",
+       "top": "9",
+       "side": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × ? = 36"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

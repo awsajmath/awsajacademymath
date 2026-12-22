@@ -62,7 +62,219 @@
    "a number times itself.",
    "Circle 16 and 25."
   ],
-  "answer": "a) 16 and c) 25 are square numbers."
+  "answer": "a) 16 and c) 25 are square numbers.",
+  "pic": {
+   "fp": "1a1viie",
+   "make": [
+    [
+     "Take 16 tiles. Try 4 rows of 4. Is the square full?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 4,
+      "as": "sq",
+      "on": 16,
+      "side": "4",
+      "top": "4"
+     }
+    ],
+    [
+     "Take 20 tiles. Try 5 rows of 5. Is the square full?",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "sq",
+      "on": 20,
+      "side": "5",
+      "top": "5"
+     }
+    ],
+    [
+     "Take 25 tiles. Try 5 rows of 5. Is the square full?",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "sq",
+      "on": 25,
+      "side": "5",
+      "top": "5"
+     }
+    ],
+    [
+     "Take 30 tiles. Try 6 rows of 6. Is the square full?",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "sq",
+      "on": 30,
+      "side": "6",
+      "top": "6"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Make a multiplication chart. Ring each number times itself. The rings are square numbers.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "1",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       [
+        "2",
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+       ],
+       [
+        "3",
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18"
+       ],
+       [
+        "4",
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24"
+       ],
+       [
+        "5",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+       ],
+       [
+        "6",
+        "6",
+        "12",
+        "18",
+        "24",
+        "30",
+        "36"
+       ]
+      ],
+      "head": [
+       "×",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "first": true,
+      "ring": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 16 and 20 on a number line. Green dots are square numbers. Is there a dot on each?",
+     {
+      "k": "line",
+      "lo": 14,
+      "hi": 37,
+      "step": 1,
+      "lab": [
+       16,
+       20,
+       25,
+       30,
+       36
+      ],
+      "pts": [
+       [
+        16,
+        "4 × 4",
+        "g"
+       ],
+       [
+        25,
+        "5 × 5",
+        "g"
+       ],
+       [
+        36,
+        "6 × 6",
+        "g"
+       ]
+      ],
+      "ring": [
+       16,
+       20
+      ]
+     }
+    ],
+    [
+     "Now look at 25 and 30. Is there a dot on each?",
+     {
+      "+": 1,
+      "ring": [
+       25,
+       30
+      ]
+     }
+    ],
+    [
+     "So circle each number that is a number times itself.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 16",
+       "b) 20",
+       "c) 25",
+       "d) 30"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Khadija right that 4² = 8?",
@@ -127,23 +339,580 @@
    "4 × 4 = 16.",
    "5 × 5 = 25."
   ],
-  "answer": "The missing square numbers are 16 and 25."
+  "answer": "The missing square numbers are 16 and 25.",
+  "pic": {
+   "fp": "jcf3lh",
+   "make": [
+    [
+     "Make squares with tiles: 1 by 1, 2 by 2 and 3 by 3. Count: 1, 4, 9.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "t": "1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "4"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "t": "9"
+       }
+      ]
+     }
+    ],
+    [
+     "Make the next square: 4 rows of 4. Count the tiles.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 4,
+      "as": "sq",
+      "side": "4",
+      "top": "4"
+     }
+    ],
+    [
+     "Make the one after that: 5 rows of 5. Count the tiles.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "sq",
+      "side": "5",
+      "top": "5"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the squares for 1, 4 and 9. Each side grows by 1.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "t": "1 × 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "2 × 2"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "t": "3 × 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the next 2 squares: 4 × 4 and 5 × 5.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "t": "1 × 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "2 × 2"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "t": "3 × 3"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "grid": true,
+        "t": "4 × 4"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          5,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "grid": true,
+        "t": "5 × 5"
+       }
+      ]
+     }
+    ],
+    [
+     "Check the pattern in a table. The last one is 6 × 6 = 36. It fits.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "times itself",
+        "1",
+        "4",
+        "9",
+        "?",
+        "?",
+        "36"
+       ]
+      ],
+      "head": [
+       "number",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ]
+     }
+    ],
+    [
+     "So count the squares in 4 × 4 and 5 × 5. Write the 2 numbers.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "grid": true,
+        "t": "4 × 4 = ?"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          5,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "grid": true,
+        "t": "5 × 5 = ?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: which is 8²?",
   "steps": [
    "8² means 8 × 8, not 8 × 2.",
-   "Count in 8s: 8, 16, 24, 32, 40, 48, 56, 64.",
-   "a) 16 is 8 × 2. c) 82 and d) 88 are just digits.",
-   "So circle b) 64."
+   "a) 16 is 8 × 2. c) 82 and d) 88 are only digits.",
+   "Count 7 jumps of 8: 8, 16, 24, 32, 40, 48, 56.",
+   "So 56 + 8 = 64. Circle b) 64."
   ],
-  "why": "8 rows of 8 make 64.",
+  "why": "Squared means a number times itself.",
   "say": [
    "Squared means times itself.",
    "8 squared is 8 × 8.",
-   "8 squared is 64."
+   "It is not 8 × 2."
   ],
-  "answer": "b) 64 is 8²."
+  "answer": "b) 64 is 8².",
+  "pic": {
+   "fp": "c019ab",
+   "make": [
+    [
+     "Take 8 tiles. Make 1 row.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "as": "sq",
+      "top": "8"
+     }
+    ],
+    [
+     "8² has the same number of rows: 8 rows of 8.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 8,
+      "as": "sq",
+      "side": "8",
+      "top": "8"
+     }
+    ],
+    [
+     "Count the rows in 8s: 8, 16, 24, 32, 40, 48, 56 ...",
+     {
+      "+": 1,
+      "hr": [
+       7
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "8² is 8 × 8. It is not 8 × 2. Draw both.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "8 × 2 = 16"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          8
+         ],
+         [
+          0,
+          8
+         ]
+        ],
+        "grid": true,
+        "t": "8 × 8"
+       }
+      ]
+     }
+    ],
+    [
+     "Count 8 jumps of 8.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 64,
+      "step": 8,
+      "ask": [
+       64
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        "8"
+       ],
+       [
+        8,
+        16,
+        "8"
+       ],
+       [
+        16,
+        24,
+        "8"
+       ],
+       [
+        24,
+        32,
+        "8"
+       ],
+       [
+        32,
+        40,
+        "8"
+       ],
+       [
+        40,
+        48,
+        "8"
+       ],
+       [
+        48,
+        56,
+        "8"
+       ],
+       [
+        56,
+        64,
+        "8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 82 and 88. 10 rows of 8 are 80. 82 and 88 are more than 10 rows. Too many.",
+     {
+      "k": "line",
+      "lo": 70,
+      "hi": 90,
+      "step": 1,
+      "lab": [
+       70,
+       80,
+       90
+      ],
+      "ring": [
+       80
+      ],
+      "pts": [
+       [
+        82,
+        "82",
+        "r"
+       ],
+       [
+        88,
+        "88",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number for 8 rows of 8.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 16",
+       "b) 64",
+       "c) 82",
+       "d) 88"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: true or false for each square number fact.",
@@ -161,7 +930,207 @@
    "10 squared is 100: false.",
    "1 squared is 1: true."
   ],
-  "answer": "True, False, True."
+  "answer": "True, False, True.",
+  "pic": {
+   "fp": "1uoyt88",
+   "make": [
+    [
+     "Make 9² with tiles: 9 rows of 9. Count in 9s. Is it 81?",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 9,
+      "as": "sq",
+      "side": "9",
+      "top": "9"
+     }
+    ],
+    [
+     "Make 10²: 10 rows of 10. The blue tiles are 20. Is the square full?",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 10,
+      "as": "sq",
+      "on": 20,
+      "side": "10",
+      "top": "10"
+     }
+    ],
+    [
+     "Make 1²: 1 row of 1. Count the tiles. Is it 1?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 1,
+      "as": "sq",
+      "side": "1",
+      "top": "1"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "9² is 9 × 9. Count 9 jumps of 9. Where do you land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 81,
+      "step": 9,
+      "jumps": [
+       [
+        0,
+        9,
+        "9"
+       ],
+       [
+        9,
+        18,
+        "9"
+       ],
+       [
+        18,
+        27,
+        "9"
+       ],
+       [
+        27,
+        36,
+        "9"
+       ],
+       [
+        36,
+        45,
+        "9"
+       ],
+       [
+        45,
+        54,
+        "9"
+       ],
+       [
+        54,
+        63,
+        "9"
+       ],
+       [
+        63,
+        72,
+        "9"
+       ],
+       [
+        72,
+        81,
+        "9"
+       ]
+      ]
+     }
+    ],
+    [
+     "10² is 10 × 10. Count 10 jumps of 10. 20 is only 2 jumps. Look where you land.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "ring": [
+       20
+      ],
+      "jumps": [
+       [
+        0,
+        10,
+        "10"
+       ],
+       [
+        10,
+        20,
+        "10"
+       ],
+       [
+        20,
+        30,
+        "10"
+       ],
+       [
+        30,
+        40,
+        "10"
+       ],
+       [
+        40,
+        50,
+        "10"
+       ],
+       [
+        50,
+        60,
+        "10"
+       ],
+       [
+        60,
+        70,
+        "10"
+       ],
+       [
+        70,
+        80,
+        "10"
+       ],
+       [
+        80,
+        90,
+        "10"
+       ],
+       [
+        90,
+        100,
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "1² is 1 × 1. It is 1 jump of 1. Where do you land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "1"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "9^2 = 81",
+        "True",
+        "False"
+       ],
+       [
+        "10^2 = 20",
+        "True",
+        "False"
+       ],
+       [
+        "1^2 = 1",
+        "True",
+        "False"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: is 30 a square number?",
@@ -182,19 +1151,135 @@
  "youdo-6": {
   "goal": "We find: how many more tiles the garden needs.",
   "steps": [
-   "The garden is 9 m by 9 m: 9² tiles.",
-   "9 × 9 = 81 tiles in all.",
-   "50 tiles are on already.",
-   "Take away: 81 − 50.",
-   "So 9² = 81 tiles, and 31 more tiles are needed."
+   "The garden is 9 m by 9 m. It needs 9² tiles.",
+   "9² = 9 × 9 = 81 tiles in all.",
+   "50 tiles are already on the garden.",
+   "So 81 − 50 = 31. 31 more tiles are needed."
   ],
-  "why": "81 tiles cover the garden. 81 − 50 = 31.",
+  "why": "The whole garden is 81 tiles. Take away the tiles that are already there.",
   "say": [
-   "A 9 by 9 square",
-   "has 9 squared tiles.",
-   "81 − 50 = 31."
+   "9 squared is 81.",
+   "50 tiles are on already.",
+   "Take away 50."
   ],
-  "answer": "9² = 81, so 31 more tiles are needed."
+  "answer": "9² = 81 and 81 − 50 = 31. 31 more tiles are needed.",
+  "pic": {
+   "fp": "188sz9v",
+   "make": [
+    [
+     "Make the garden: 9 rows of 9 tiles. Each tile is 1 square meter.",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 9,
+      "as": "sq",
+      "on": 0,
+      "side": "9 m",
+      "top": "9 m"
+     }
+    ],
+    [
+     "Color 50 tiles. They are already on the garden.",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 9,
+      "as": "sq",
+      "on": 50,
+      "side": "9 m",
+      "top": "9 m"
+     }
+    ],
+    [
+     "Count the white squares. They still need a tile.",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 9 m, 9 m and 50 tiles.",
+     {
+      "k": "story",
+      "nums": [
+       "9 m long",
+       "9 m wide",
+       "50 tiles"
+      ],
+      "q": "How many more tiles are needed?"
+     }
+    ],
+    [
+     "The garden is a square. 9² is 9 × 9 = 81. It needs 81 tiles in all.",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 9,
+      "as": "sq",
+      "on": 0,
+      "side": "9 m",
+      "top": "9 m"
+     }
+    ],
+    [
+     "Draw a bar for 81 tiles. 50 are already on the garden. Find the other part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "81 tiles",
+        "parts": [
+         [
+          50,
+          "50 on",
+          "o"
+         ],
+         [
+          31,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take 50 away from 81. Write how many more tiles are needed.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "81 tiles",
+         "parts": [
+          [
+           50,
+           "50 on",
+           "o"
+          ],
+          [
+           31,
+           "?",
+           "y",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "81 − 50 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We decide: is 25 a square number?",
@@ -231,20 +1316,189 @@
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "youdo-7": {
-  "goal": "We find: why 16 is a square number.",
+  "goal": "We explain: why 16 is a square number.",
   "steps": [
    "A square number is a number times itself.",
-   "Find the number times itself: 4 × 4 = 16.",
-   "4 rows of 4 make a square.",
-   "So 4 × 4 = 16. 16 is a square number."
+   "1 × 1 = 1, 2 × 2 = 4, 3 × 3 = 9. Not 16 yet.",
+   "Try the next number times itself.",
+   "So 4 × 4 = 16. 4 rows of 4 make a square."
   ],
-  "why": "4 rows of 4 tiles make a square of 16.",
+  "why": "The rows and the columns are the same, and all 16 tiles are used.",
   "say": [
    "A square number is",
    "a number times itself.",
-   "4 rows of 4 make a square."
+   "The rows and columns are equal."
   ],
-  "answer": "4 × 4 = 16: 4 rows of 4 make a square."
+  "answer": "16 is a square number because 4 × 4 = 16: 4 rows of 4 make a square.",
+  "pic": {
+   "fp": "14i8fie",
+   "make": [
+    [
+     "Take 16 tiles. Try 2 rows of 8. It is a rectangle. The sides are not the same.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 8,
+      "as": "sq",
+      "side": "2",
+      "top": "8"
+     }
+    ],
+    [
+     "Try 3 rows of 3. It is a square, but it uses only 9 tiles.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3,
+      "as": "sq",
+      "side": "3",
+      "top": "3"
+     }
+    ],
+    [
+     "Make the square bigger until you use all 16 tiles. How many rows? How many in each row?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 4,
+      "as": "sq",
+      "side": "?",
+      "top": "?"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "16 can make a long rectangle: 2 rows of 8.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "16 squares"
+       }
+      ]
+     }
+    ],
+    [
+     "16 can make a square too. The 2 sides are the same.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "t": "16 squares"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "grid": true,
+        "t": "16 squares"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the pattern: each number is a number times itself. Which number comes next?",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "1 × 1",
+        "1"
+       ],
+       [
+        "2 × 2",
+        "4"
+       ],
+       [
+        "3 × 3",
+        "9"
+       ],
+       [
+        "? × ?",
+        "16"
+       ]
+      ],
+      "head": [
+       "rows × columns",
+       "squares"
+      ]
+     }
+    ],
+    [
+     "So write the 2 equal numbers that make 16.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 4,
+       "as": "sq",
+       "side": "?",
+       "top": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "? × ? = 16"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: 4 quarts = ? pints.",

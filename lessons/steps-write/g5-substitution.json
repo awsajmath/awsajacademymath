@@ -248,5 +248,623 @@
    "Take 12 away from 20."
   ],
   "answer": "a) 8 (20 − 12 = 8)."
+ },
+ "pre-1": {
+  "goal": "We find: what 4x means.",
+  "steps": [
+   "4x is 4 groups of x.",
+   "4 + x is only one x and 4 more. 44 has no x.",
+   "So 4x means 4 × x. Circle b)."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "4x is 4 times x.",
+   "It is 4 groups of x."
+  ],
+  "answer": "b) 4x means 4 × x.",
+  "pic": {
+   "fp": "ne2ge3",
+   "see": [
+    [
+     "4x is a number next to a letter. It means 4 boxes of x.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         3,
+         "x"
+        ],
+        "top": "4x"
+       }
+      ]
+     }
+    ],
+    [
+     "Try x = 3. Look at 4 boxes of 3. Then look at 4 + x. Are they the same?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         3,
+         "3"
+        ],
+        "lab": "4x"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "g"
+         ],
+         [
+          3,
+          "3"
+         ]
+        ],
+        "lab": "4 + x"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the card that means 4 boxes of x.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          4,
+          3,
+          "x"
+         ],
+         "top": "4x"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "4 + x",
+        "4 × x",
+        "44"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We check: is 2a = 25 when a = 5?",
+  "steps": [
+   "2a means 2 × a.",
+   "Khadija put the digits 2 and 5 side by side. That is not 2 × 5.",
+   "So 2a = 2 × 5 = 10, not 25. Circle False."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "2a is 2 times a.",
+   "2 times 5 is 10.",
+   "It is not 25."
+  ],
+  "answer": "False. 2a means 2 × a, and 2 × 5 = 10.",
+  "pic": {
+   "fp": "1cvtqs6",
+   "make": [
+    [
+     "a = 5. Take 5 counters for a.",
+     {
+      "k": "grp",
+      "n": 1,
+      "names": "a",
+      "each": 5
+     }
+    ],
+    [
+     "2a is 2 groups of a. Make 1 more group of 5.",
+     {
+      "k": "grp",
+      "n": 2,
+      "names": "a",
+      "each": 5
+     }
+    ],
+    [
+     "Put digit cards 2 and 5 side by side. This is how Khadija made 25. Is it 2 groups of 5?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "2",
+        "5"
+       ]
+      },
+      {
+       "k": "grp",
+       "n": 2,
+       "names": "a",
+       "each": 5
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Draw 2a: 2 boxes of a.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         5,
+         "a"
+        ],
+        "top": "2a"
+       }
+      ]
+     }
+    ],
+    [
+     "a = 5. Write 5 in each box.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         5,
+         "5"
+        ],
+        "top": "2a"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Khadija's 25 under it, to the same scale. Is 2a as long as 25?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         5,
+         "5"
+        ],
+        "lab": "2a"
+       },
+       {
+        "parts": [
+         [
+          25,
+          "25",
+          "w"
+         ]
+        ],
+        "lab": "25"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write how much 2 boxes of 5 make.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         5,
+         "5"
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We check: which expressions are 16 when y = 8?",
+  "steps": [
+   "2y: 2 × 8 = 16. Yes.",
+   "y + 8: 8 + 8 = 16. Yes.",
+   "y × y: 8 × 8 = 64. No.",
+   "24 − y: 24 − 8 = 16. Yes.",
+   "So circle 2y, y + 8 and 24 − y."
+  ],
+  "why": "Write 8 for every y. Then work out each one.",
+  "say": [
+   "Write 8 for y.",
+   "2 times 8 is 16.",
+   "8 times 8 is 64."
+  ],
+  "answer": "2y, y + 8 and 24 − y have a value of 16.",
+  "pic": {
+   "fp": "165ljdy",
+   "make": [
+    [
+     "y = 8. 2y is 2 rows of 8 counters. Make it and count.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 8,
+      "top": "2y"
+     }
+    ],
+    [
+     "y + 8 is 8 counters and 8 more. Make it and count.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 16,
+      "cuts": [
+       8
+      ],
+      "top": "y + 8"
+     }
+    ],
+    [
+     "y × y is 8 rows of 8. Make it. Is it more than 2 rows?",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 8,
+      "top": "y × y"
+     }
+    ],
+    [
+     "24 − y: put out 24 counters. Take 8 away. Count what is left.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 8,
+      "xo": 8,
+      "top": "24 − y"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 8 for y. Draw 2y: two 8s. Is it as long as 16?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8"
+         ],
+         [
+          8,
+          "8"
+         ]
+        ],
+        "lab": "2y"
+       },
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "w"
+         ]
+        ],
+        "lab": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw y + 8: 8 and 8 more. Is it as long as 16?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8"
+         ],
+         [
+          8,
+          "8",
+          "g"
+         ]
+        ],
+        "lab": "y + 8"
+       },
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "w"
+         ]
+        ],
+        "lab": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw y × y: eight 8s. Is it as long as 16?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         8,
+         "8"
+        ],
+        "lab": "y × y"
+       },
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "w"
+         ]
+        ],
+        "lab": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 24 − y: a bar of 24. Cross out 8. Is the part left as long as 16?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8"
+         ],
+         [
+          8,
+          "8"
+         ],
+         [
+          8,
+          "8",
+          "w",
+          "x"
+         ]
+        ],
+        "lab": "24 − y"
+       },
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "w"
+         ]
+        ],
+        "lab": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every expression that is as long as 16.",
+     {
+      "k": "cards",
+      "items": [
+       "2y",
+       "y + 8",
+       "y × y",
+       "24 − y"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We check: is 3a + 1 = 4 when a = 4?",
+  "steps": [
+   "The problem gives a = 4. Dhiyab used a = 1.",
+   "3a means 3 × a. 3 × 4 = 12.",
+   "So 3a + 1 = 12 + 1 = 13, not 4. Circle False."
+  ],
+  "why": "Use the value the problem gives for the letter.",
+  "say": [
+   "a is 4, not 1.",
+   "3 times 4 is 12.",
+   "12 plus 1 is 13."
+  ],
+  "answer": "False. a = 4, so 3a + 1 = 13.",
+  "pic": {
+   "fp": "kkiqbt",
+   "make": [
+    [
+     "3a + 1 is 3 cups of a and 1 more counter.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "txt",
+      "t": "a",
+      "left": 1,
+      "each": 1
+     }
+    ],
+    [
+     "The problem says a = 4. Put 4 counters in each cup. Count all the counters.",
+     {
+      "k": "grp",
+      "n": 3,
+      "left": 1,
+      "each": 4
+     }
+    ],
+    [
+     "Dhiyab put only 1 counter in each cup. Does the problem say a = 1?",
+     {
+      "k": "grp",
+      "n": 3,
+      "left": 1,
+      "each": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 3a + 1: 3 boxes of a and a box of 1.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "a"
+         ],
+         [
+          4,
+          "a"
+         ],
+         [
+          4,
+          "a"
+         ],
+         [
+          1,
+          "1",
+          "g"
+         ]
+        ],
+        "top": "3a + 1"
+       }
+      ]
+     }
+    ],
+    [
+     "Read the problem: a = 4. Write 4 in each box of a.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          1,
+          "1",
+          "g"
+         ]
+        ],
+        "top": "3a + 1"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Dhiyab's bar under it. Dhiyab used a = 1. Are the bars the same length?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          1,
+          "1",
+          "g"
+         ]
+        ],
+        "lab": "a = 4"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "1"
+         ],
+         [
+          1,
+          "1"
+         ],
+         [
+          1,
+          "1"
+         ],
+         [
+          1,
+          "1",
+          "g"
+         ]
+        ],
+        "lab": "a = 1"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then add the parts of the a = 4 bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          1,
+          "1",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

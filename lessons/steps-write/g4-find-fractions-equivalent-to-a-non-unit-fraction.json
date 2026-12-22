@@ -14,7 +14,178 @@
    "4, 8, 12.",
    "Circle 12."
   ],
-  "answer": "12 is a common multiple of 3 and 4."
+  "answer": "12 is a common multiple of 3 and 4.",
+  "pic": {
+   "fp": "yxndk7",
+   "see": [
+    [
+     "Count in 3s above the line. Land on 3, 6, 9 and keep going.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        3,
+        null
+       ],
+       [
+        3,
+        6,
+        null
+       ],
+       [
+        6,
+        9,
+        null
+       ],
+       [
+        9,
+        12,
+        null
+       ],
+       [
+        12,
+        15,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "Count in 4s under the line: 4, 8 ... Look where the jumps land.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        3,
+        null
+       ],
+       [
+        3,
+        6,
+        null
+       ],
+       [
+        6,
+        9,
+        null
+       ],
+       [
+        9,
+        12,
+        null
+       ],
+       [
+        12,
+        15,
+        null
+       ],
+       [
+        0,
+        4,
+        null,
+        "b"
+       ],
+       [
+        4,
+        8,
+        null,
+        "b"
+       ],
+       [
+        8,
+        12,
+        null,
+        "b"
+       ],
+       [
+        12,
+        16,
+        null,
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number where both jumps land.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 16,
+       "step": 1,
+       "jumps": [
+        [
+         0,
+         3,
+         null
+        ],
+        [
+         3,
+         6,
+         null
+        ],
+        [
+         6,
+         9,
+         null
+        ],
+        [
+         9,
+         12,
+         null
+        ],
+        [
+         12,
+         15,
+         null
+        ],
+        [
+         0,
+         4,
+         null,
+         "b"
+        ],
+        [
+         4,
+         8,
+         null,
+         "b"
+        ],
+        [
+         8,
+         12,
+         null,
+         "b"
+        ],
+        [
+         12,
+         16,
+         null,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "8",
+        "12",
+        "16"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 3 × 8 = ?",
@@ -276,5 +447,207 @@
    "8/14, 12/21, 16/28."
   ],
   "answer": "For example 8/14, 12/21, 16/28"
+ },
+ "pre-0": {
+  "goal": "We find: the non-unit fractions.",
+  "steps": [
+   "A unit fraction has 1 on top. A non-unit fraction has more than 1.",
+   "3/5 has 3 on top. Non-unit.",
+   "1/8 has 1 on top. Unit.",
+   "5/6 has 5 on top. Non-unit.",
+   "1/3 has 1 on top. Unit.",
+   "So circle 3/5 and 5/6."
+  ],
+  "why": "A non-unit fraction takes more than 1 equal part.",
+  "say": [
+   "Look at the top number.",
+   "More than 1: non-unit.",
+   "3/5 and 5/6 are non-unit."
+  ],
+  "answer": "3/5 and 5/6 are the non-unit fractions.",
+  "pic": {
+   "fp": "1rx3cq8",
+   "see": [
+    [
+     "The top number tells how many parts are colored. Draw 3/5 and 1/8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        5,
+        "3/5"
+       ],
+       [
+        1,
+        8,
+        "1/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 5/6 and 1/3. Count the colored parts in each bar.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        5,
+        "3/5"
+       ],
+       [
+        1,
+        8,
+        "1/8"
+       ],
+       [
+        5,
+        6,
+        "5/6"
+       ],
+       [
+        1,
+        3,
+        "1/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fractions with more than 1 part colored.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many cars are needed.",
+  "steps": [
+   "1 car holds 4 children.",
+   "Find how many groups of 4 are in 28.",
+   "So 28 ÷ 4 = 7. They need 7 cars."
+  ],
+  "why": "Dividing by 4 tells how many groups of 4 there are.",
+  "say": [
+   "4 children in each car.",
+   "28 ÷ 4 = 7.",
+   "7 cars."
+  ],
+  "answer": "7 cars are needed.",
+  "pic": {
+   "fp": "10f3sfc",
+   "see": [
+    [
+     "Read the story two times. Circle 28 children and 4 children in a car.",
+     {
+      "k": "story",
+      "nums": [
+       "28 children",
+       "4 in a car"
+      ],
+      "q": "How many cars are needed?"
+     }
+    ],
+    [
+     "Fill the cars, 4 children in each. Count the children: 4, 8, 12.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 4,
+      "names": [
+       "4",
+       "8",
+       "12"
+      ]
+     }
+    ],
+    [
+     "So fill cars until all 28 children have a place. Write how many cars you used.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 4
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We compare: 4,503 and 4,530.",
+  "steps": [
+   "Thousands: 4 and 4. The same.",
+   "Hundreds: 5 and 5. The same.",
+   "Tens: 0 and 3. 0 tens is less than 3 tens.",
+   "So 4,503 < 4,530."
+  ],
+  "why": "The first place that is different tells which number is greater.",
+  "say": [
+   "Start from the left.",
+   "The tens are different.",
+   "0 tens is less than 3 tens."
+  ],
+  "answer": "4,503 < 4,530.",
+  "pic": {
+   "fp": "bdptxi",
+   "see": [
+    [
+     "Write both numbers in the chart. The thousands and the hundreds are the same.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,503",
+       "4,530"
+      ]
+     }
+    ],
+    [
+     "Go to the next place: the tens. Compare 0 tens and 3 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,503",
+       "4,530"
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "So write <, > or =. The number line helps: the greater number is farther right.",
+     [
+      {
+       "k": "line",
+       "lo": 4500,
+       "hi": 4540,
+       "step": 10,
+       "pts": [
+        [
+         4503,
+         "4,503",
+         "o"
+        ],
+        [
+         4530,
+         "4,530",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4,503 ? 4,530"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

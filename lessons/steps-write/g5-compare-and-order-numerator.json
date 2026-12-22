@@ -401,5 +401,87 @@
    "The next term is 14."
   ],
   "answer": "The next term is 14."
+ },
+ "pre-2": {
+  "goal": "We compare: 7/12 and 1/2.",
+  "steps": [
+   "Half of 12 is 6. 1/2 = 6/12.",
+   "Compare 7 parts with 6 parts. 7 is more than 6.",
+   "So 7/12 is greater than 1/2. Circle Yes."
+  ],
+  "why": "The parts are the same size, and 7 parts are more than half of 12.",
+  "say": [
+   "Half of 12 is 6.",
+   "7 is more than 6.",
+   "7 twelfths is more than half."
+  ],
+  "answer": "Yes, 7/12 is greater than 1/2.",
+  "pic": {
+   "fp": "w8sxd0",
+   "see": [
+    [
+     "Draw a bar. Cut it into 12 equal parts. Shade 7.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        7,
+        12,
+        "7/12"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 1/2 of the same bar. Cut it into twelfths too. Count: 1/2 is 6 twelfths.",
+     {
+      "+": 1,
+      "items": [
+       [
+        7,
+        12,
+        "7/12"
+       ],
+       [
+        1,
+        2,
+        "1/2",
+        "g",
+        6
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at which shading is longer. Circle Yes or No.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         12,
+         "7/12"
+        ],
+        [
+         1,
+         2,
+         "1/2",
+         "g",
+         6
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "Yes",
+        "No"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

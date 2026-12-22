@@ -74,5 +74,1469 @@
    "356,812 rounds to 357,000."
   ],
   "answer": "356,812 rounds to 357,000."
+ },
+ "pre-1": {
+  "goal": "We find: 13 × 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "13 × 4 = 52. 13 × 4 tens = 52 tens.",
+   "So 52 tens is 520. 13 × 40 = 520."
+  ],
+  "why": "40 is 10 times 4, and 520 is 10 times 52.",
+  "say": [
+   "13 times 4 is 52.",
+   "52 tens is 520."
+  ],
+  "answer": "13 × 40 = 520.",
+  "pic": {
+   "fp": "yjbcaa",
+   "see": [
+    [
+     "Draw 13 × 4: 10 × 4 = 40 and 3 × 4 = 12. That is 52.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 13,
+      "cuts": [
+       10
+      ],
+      "side": "4",
+      "top": "13"
+     }
+    ],
+    [
+     "40 is 4 tens. 13 × 4 tens is 52 tens. The digits move 1 place.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "13 × 4",
+        "52"
+       ],
+       [
+        "13 × 40",
+        "??0"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write how much 52 tens is.",
+     {
+      "k": "eq",
+      "rows": [
+       "13 × 4 tens = 52 tens = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the cards with the same answer.",
+  "steps": [
+   "a) 70 and 8 groups of 35 make 2,730. The answer is 78.",
+   "b) 80 and 7 groups of 24 make 2,088. The answer is 87.",
+   "c) 70 and 8 groups of 31 make 2,418. The answer is 78.",
+   "So circle a) and c). Both answers are 78."
+  ],
+  "why": "Different divisions can have the same answer. Work out each one, then compare.",
+  "say": [
+   "I divide each card.",
+   "I compare the answers.",
+   "Cards a and c match."
+  ],
+  "answer": "Cards a) and c) have the same answer, 78.",
+  "pic": {
+   "fp": "1h4bpia",
+   "make": [
+    [
+     "Take the 3 cards. For card a), make 2,730 with counters.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "2,730 ÷ 35",
+        "2,088 ÷ 24",
+        "2,418 ÷ 31"
+       ],
+       "now": [
+        0
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 7,
+         "T": 3
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "70 groups of 35 is 2,450. Exchange 1 hundred for 10 tens. Take 2,450 away. 280 is left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 6,
+        "T": 13
+       }
+      ],
+      "gone": {
+       "Th": 2,
+       "H": 4,
+       "T": 5
+      }
+     }
+    ],
+    [
+     "Card b): make 2,088. 80 groups of 24 is 1,920. Exchange, then take it away. 168 is left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 10,
+        "T": 8,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "Th": 1,
+       "H": 9,
+       "T": 2
+      }
+     }
+    ],
+    [
+     "Card c): make 2,418. 70 groups of 31 is 2,170. Exchange, then take it away. 248 is left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 3,
+        "T": 11,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "Th": 2,
+       "H": 1,
+       "T": 7
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Card a): cut 2,730 into groups of 35. First 70 groups, then 8 groups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "a)",
+        "top": "2,730",
+        "parts": [
+         [
+          2450,
+          "2,450",
+          "o"
+         ],
+         [
+          280,
+          "280",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "70 groups"
+         ],
+         [
+          1,
+          1,
+          "8 groups"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Card b): cut 2,088 into groups of 24. First 80 groups, then 7 groups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "b)",
+        "top": "2,088",
+        "parts": [
+         [
+          1920,
+          "1,920",
+          "o"
+         ],
+         [
+          168,
+          "168",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "80 groups"
+         ],
+         [
+          1,
+          1,
+          "7 groups"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Card c): cut 2,418 into groups of 31. First 70 groups, then 8 groups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "c)",
+        "top": "2,418",
+        "parts": [
+         [
+          2170,
+          "2,170",
+          "o"
+         ],
+         [
+          248,
+          "248",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "70 groups"
+         ],
+         [
+          1,
+          1,
+          "8 groups"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the groups for each card. Circle the cards with the same number of groups.",
+     {
+      "k": "tab",
+      "head": [
+       "Card",
+       "Groups",
+       "Answer"
+      ],
+      "rows": [
+       [
+        "a) 2,730 ÷ 35",
+        "70 + 8",
+        "?"
+       ],
+       [
+        "b) 2,088 ÷ 24",
+        "80 + 7",
+        "?"
+       ],
+       [
+        "c) 2,418 ÷ 31",
+        "70 + 8",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-11": {
+  "goal": "We find: the price of 1 shirt.",
+  "steps": [
+   "67 tens hold two 28s: 2 tens. 2 × 28 = 56.",
+   "67 − 56 = 11 tens left. Bring down the 2: 112.",
+   "28 × 4 = 112. 4 ones, 0 left.",
+   "So 672 ÷ 28 = 24. 1 shirt costs QR 24."
+  ],
+  "why": "28 equal prices make QR 672. We share the tens first, then the ones.",
+  "say": [
+   "I share 672 by 28.",
+   "2 tens and 4 ones.",
+   "1 shirt costs 24 riyals."
+  ],
+  "answer": "1 shirt costs QR 24.",
+  "pic": {
+   "fp": "i8rsyw",
+   "make": [
+    [
+     "Make QR 672 with counters: 6 hundreds, 7 tens, 2 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 7,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Pay QR 10 for each of 28 shirts: QR 280. Exchange 1 hundred for 10 tens. Take 280 away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 17,
+        "O": 2
+       }
+      ],
+      "gone": {
+       "H": 2,
+       "T": 8
+      }
+     }
+    ],
+    [
+     "Pay QR 10 more for each shirt. Take 280 away again.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 9,
+        "O": 2
+       }
+      ],
+      "gone": {
+       "H": 2,
+       "T": 8
+      }
+     }
+    ],
+    [
+     "QR 112 is left. Share it by the 28 shirts. How many more riyals for each shirt?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 1,
+        "O": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 672 and 28 shirts.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 672",
+       "28 shirts"
+      ],
+      "q": "How much is 1 shirt?"
+     }
+    ],
+    [
+     "Draw a bar for all the money. 28 equal prices make QR 672.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 672",
+        "parts": [
+         [
+          672,
+          "28 × ?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "28 × 20 = 560. Cut off 560. 112 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 672",
+        "parts": [
+         [
+          560,
+          "28 × 20 = 560",
+          "o"
+         ],
+         [
+          112,
+          "112",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "How many 28s make 112? Jump in 28s.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 112,
+      "step": 28,
+      "jumps": [
+       [
+        0,
+        28,
+        "28"
+       ],
+       [
+        28,
+        56,
+        "28"
+       ],
+       [
+        56,
+        84,
+        "28"
+       ],
+       [
+        84,
+        112,
+        "28"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Add them to 20. Write the price of 1 shirt.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 672",
+        "parts": [
+         [
+          560,
+          "28 × 20",
+          "o"
+         ],
+         [
+          112,
+          "28 × ?",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We find: how many people go on each trip.",
+  "steps": [
+   "39 hundreds hold two 17s: 2 hundreds. 39 − 34 = 5 left.",
+   "Bring down the 7: 57 tens. 3 × 17 = 51. 57 − 51 = 6 left.",
+   "Bring down the 8: 68 ones. 4 × 17 = 68. 0 left.",
+   "So 3,978 ÷ 17 = 234. 234 people go on each trip."
+  ],
+  "why": "Share the hundreds, then the tens, then the ones. What is left goes to the next place.",
+  "say": [
+   "2 hundreds, 3 tens, 4 ones.",
+   "I bring down each digit.",
+   "234 people on each trip."
+  ],
+  "answer": "234 people go on each trip.",
+  "pic": {
+   "fp": "tm4zun",
+   "make": [
+    [
+     "Show 3,978 people with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 9,
+        "T": 7,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "200 people on each of 17 trips is 3,400. Take 3,400 away.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 9,
+        "T": 7,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "Th": 3,
+       "H": 4
+      }
+     }
+    ],
+    [
+     "578 is left. 30 more people on each trip is 510. Take 510 away.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 7,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "H": 5,
+       "T": 1
+      }
+     }
+    ],
+    [
+     "68 people are left. Share them by the 17 trips. How many more on each trip?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 6,
+        "O": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3,978 people and 17 trips.",
+     {
+      "k": "story",
+      "nums": [
+       "3,978 people",
+       "17 trips"
+      ],
+      "q": "How many people go on each trip?"
+     }
+    ],
+    [
+     "Draw a bar for all the people. 17 equal trips make 3,978.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,978",
+        "parts": [
+         [
+          3978,
+          "17 × ?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "17 × 200 = 3,400. Cut off 3,400. 578 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,978",
+        "parts": [
+         [
+          3400,
+          "17 × 200 = 3,400",
+          "o"
+         ],
+         [
+          578,
+          "578",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on 578. 17 × 30 = 510. 68 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,978",
+        "parts": [
+         [
+          3400,
+          "17 × 200",
+          "o"
+         ],
+         [
+          578,
+          "578",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          510,
+          "17 × 30 = 510",
+          "g"
+         ],
+         [
+          68,
+          "68",
+          "w"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "So find how many 17s make 68. Add the 3 parts. Write the people on each trip.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,978",
+        "parts": [
+         [
+          3400,
+          "17 × 200",
+          "o"
+         ],
+         [
+          578,
+          "578",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          510,
+          "17 × 30",
+          "g"
+         ],
+         [
+          68,
+          "17 × ?",
+          "p"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We check: is 832 ÷ 16 = 52?",
+  "steps": [
+   "Check with multiplication: 16 × 52.",
+   "16 × 50 = 800.",
+   "16 × 2 = 32.",
+   "So 800 + 32 = 832. It is True: 16 × 52 = 832."
+  ],
+  "why": "Multiplication undoes division. If 16 × 52 makes 832, then 832 ÷ 16 is 52.",
+  "say": [
+   "I check with multiplication.",
+   "16 × 52 = 832.",
+   "Khawla is right."
+  ],
+  "answer": "True: 16 × 52 = 832.",
+  "pic": {
+   "fp": "1il43q2",
+   "make": [
+    [
+     "Take a paper rectangle. Call it 16 by 52. Is its size 832?",
+     {
+      "k": "area",
+      "w": [
+       52
+      ],
+      "h": [
+       16
+      ],
+      "cells": [
+       [
+        "832?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold it. 52 is 50 and 2. 16 is 10 and 6.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       2
+      ],
+      "h": [
+       10,
+       6
+      ]
+     }
+    ],
+    [
+     "Write the size of each part. Find the total. Hold it next to 832.",
+     {
+      "k": "area",
+      "w": [
+       50,
+       2
+      ],
+      "h": [
+       10,
+       6
+      ],
+      "cells": [
+       [
+        "500",
+        "20"
+       ],
+       [
+        "300",
+        "12"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw what Khawla says: 832 is 52 groups of 16.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "832",
+        "parts": [
+         [
+          832,
+          "52 groups of 16?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "50 groups of 16 is 800. Cut off 800. The thin part is 32.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "832",
+        "parts": [
+         [
+          800,
+          "50 × 16 = 800",
+          "o"
+         ],
+         [
+          32,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          32,
+          "32 left",
+          "w"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "Zoom in on the 32. Khawla has 2 more groups of 16. Do they fill it?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "832",
+        "parts": [
+         [
+          800,
+          "50 × 16 = 800",
+          "o"
+         ],
+         [
+          32,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "g"
+         ],
+         [
+          16,
+          "16",
+          "g"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "So add 800 and 32. Compare with 832. Circle True or False.",
+     {
+      "k": "eq",
+      "rows": [
+       "16 × 52 = 800 + 32 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how much each student pays.",
+  "steps": [
+   "32 hundreds ÷ 32 is 1 hundred.",
+   "6 tens cannot be shared by 32. Write 0 tens.",
+   "64 ones: 64 ÷ 32 = 2.",
+   "So 3,264 ÷ 32 = 102. Each student pays QR 102."
+  ],
+  "why": "When a place is too small to share, we write 0 there. The 0 keeps the other digits in their places.",
+  "say": [
+   "1 hundred each.",
+   "0 tens each.",
+   "2 ones each."
+  ],
+  "answer": "Each student pays QR 102.",
+  "pic": {
+   "fp": "8hz718",
+   "make": [
+    [
+     "Make QR 3,264 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 2,
+        "T": 6,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "32 students pay QR 100 each: QR 3,200. Take 3,200 away.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 2,
+        "T": 6,
+        "O": 4
+       }
+      ],
+      "gone": {
+       "Th": 3,
+       "H": 2
+      }
+     }
+    ],
+    [
+     "QR 64 is left. If each of 32 students pays QR 10, that is 320. Is there enough?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 6,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange the tens for ones: 64 ones. Give 1 to each student until all are gone.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 32,
+      "top": "32 students"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 3,264 and 32 students.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 3,264",
+       "32 students"
+      ],
+      "q": "How much does each student pay?"
+     }
+    ],
+    [
+     "Draw a bar for all the money. 32 equal shares make QR 3,264.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 3,264",
+        "parts": [
+         [
+          3264,
+          "32 × ?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "32 × 100 = 3,200. Cut off 3,200. Zoom in on the thin part: 64 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 3,264",
+        "parts": [
+         [
+          3200,
+          "32 × 100 = 3,200",
+          "o"
+         ],
+         [
+          64,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          64,
+          "64 left",
+          "g"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "64 is less than 320. No tens for each student. Write 0 in the tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "Each",
+        "10?"
+       ]
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "So find how many 32s make 64. Write it in the ones. Read the share.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "Each",
+        "10?"
+       ]
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many flags Amir can make.",
+  "steps": [
+   "Stars: 589 ÷ 19 = 31. Enough for 31 flags.",
+   "Hearts: 899 ÷ 31. 20 × 31 = 620 and 899 − 620 = 279.",
+   "279 = 9 × 31. The hearts make 20 + 9 flags.",
+   "A flag needs both. The hearts run out first.",
+   "So Amir can make 29 flags."
+  ],
+  "why": "Each flag needs stars and hearts. The part that runs out first decides.",
+  "say": [
+   "The stars make 31 flags.",
+   "The hearts run out first.",
+   "Amir can make 29 flags."
+  ],
+  "answer": "Amir can make 29 flags.",
+  "pic": {
+   "fp": "ztenb8",
+   "make": [
+    [
+     "Make 1 flag. Put down 19 stars and 31 hearts.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 19,
+       "top": "19 stars",
+       "c1": "o"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 31,
+       "top": "31 hearts"
+      }
+     ]
+    ],
+    [
+     "Make 589 stars. 30 flags use 570 stars. Take them away. 19 stars are left: 1 more flag.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 8,
+        "O": 9
+       }
+      ],
+      "gone": {
+       "H": 5,
+       "T": 7
+      }
+     }
+    ],
+    [
+     "Make 899 hearts. 20 flags use 620 hearts. Take them away. 279 hearts are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 8,
+        "T": 9,
+        "O": 9
+       }
+      ],
+      "gone": {
+       "H": 6,
+       "T": 2
+      }
+     }
+    ],
+    [
+     "1 flag uses 31 hearts. Can the 279 hearts make 10 more flags?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 7,
+        "O": 9
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 19 stars, 31 hearts, 589 stars and 899 hearts.",
+     {
+      "k": "story",
+      "nums": [
+       "19 stars",
+       "31 hearts",
+       "589 stars",
+       "899 hearts"
+      ],
+      "q": "How many flags can Amir make?"
+     }
+    ],
+    [
+     "Stars: 30 flags use 570 stars. 1 more flag uses 19. The stars make 31 flags.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "stars",
+        "top": "589",
+        "parts": [
+         [
+          570,
+          "30 flags: 570",
+          "o"
+         ],
+         [
+          19,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Hearts: 20 flags use 620 hearts. 279 hearts are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "hearts",
+        "top": "899",
+        "parts": [
+         [
+          620,
+          "20 flags: 620",
+          "o"
+         ],
+         [
+          279,
+          "279",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "31 flags need 961 hearts. Amir has 899. Which runs out first?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "need",
+        "parts": [
+         [
+          961,
+          "31 flags: 961 hearts",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "has",
+        "parts": [
+         [
+          899,
+          "899 hearts",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find how many 31s make 279. Add them to 20. Write the number of flags.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "hearts",
+        "top": "899",
+        "parts": [
+         [
+          620,
+          "20 flags: 620",
+          "o"
+         ],
+         [
+          279,
+          "? flags",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "2,852 ÷ ? = 124 means 124 × ? = 2,852.",
+   "124 × 20 = 2,480. 124 × 30 = 3,720. It is between 20 and 30.",
+   "2,852 − 2,480 = 372, and 372 = 3 × 124.",
+   "So 20 + 3 = 23. Circle b) 23."
+  ],
+  "why": "Groups × size of each group makes the whole. We can multiply to find a missing divisor.",
+  "say": [
+   "124 times what is 2,852?",
+   "It is between 20 and 30.",
+   "The missing number is 23."
+  ],
+  "answer": "The missing number is b) 23.",
+  "pic": {
+   "fp": "296zny",
+   "make": [
+    [
+     "Make 2,852 with counters. Put the 3 number cards beside it.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 8,
+         "T": 5,
+         "O": 2
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 21",
+        "b) 23",
+        "c) 32"
+       ]
+      }
+     ]
+    ],
+    [
+     "20 groups of 124 is 2,480. Exchange 1 hundred for 10 tens. Take 2,480 away.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 7,
+        "T": 15,
+        "O": 2
+       }
+      ],
+      "gone": {
+       "Th": 2,
+       "H": 4,
+       "T": 8
+      }
+     }
+    ],
+    [
+     "372 is left. How many more groups of 124 can you make?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 7,
+        "O": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw it as a bar: some groups of 124 make 2,852.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,852",
+        "parts": [
+         [
+          2852,
+          "? × 124",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 20 × 124 = 2,480 and 30 × 124 = 3,720. 2,852 is between them.",
+     {
+      "k": "line",
+      "lo": 2480,
+      "hi": 3720,
+      "step": 124,
+      "lab": "ends",
+      "pts": [
+       [
+        2852,
+        "2,852"
+       ]
+      ]
+     }
+    ],
+    [
+     "32 groups is more than 30 groups. Put card c) away. Look at 21 and 23.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 21",
+       "b) 23",
+       "c) 32"
+      ],
+      "dim": [
+       2
+      ]
+     }
+    ],
+    [
+     "Start at 20 groups: 2,480. Jump on 124 each time. Stop at 2,852.",
+     {
+      "k": "open",
+      "stops": [
+       "2,480",
+       "2,604",
+       "2,728",
+       "2,852"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 124"
+       ],
+       [
+        1,
+        2,
+        "+ 124"
+       ],
+       [
+        2,
+        3,
+        "+ 124"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps after 20 groups. Circle the card with that many groups.",
+     {
+      "k": "open",
+      "stops": [
+       "2,480",
+       "2,604",
+       "2,728",
+       "2,852"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "1 group"
+       ],
+       [
+        1,
+        2,
+        "1 group"
+       ],
+       [
+        2,
+        3,
+        "1 group"
+       ],
+       [
+        0,
+        3,
+        "20 groups and ? more",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

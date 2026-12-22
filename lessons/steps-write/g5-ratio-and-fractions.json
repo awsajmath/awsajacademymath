@@ -192,5 +192,1587 @@
    "3,605 + 2,798 = 6,403."
   ],
   "answer": "3,605 + 2,798 = 6,403."
+ },
+ "exit-1": {
+  "goal": "We decide: is 1 : 2 the same as 1/2?",
+  "steps": [
+   "1 : 2 means 1 part and 2 parts.",
+   "Count the whole: 1 + 2 = 3 parts.",
+   "The first part is 1 out of 3 parts.",
+   "So the first part is 1/3, not 1/2. Circle False, because there are 3 parts."
+  ],
+  "why": "A ratio compares part with part. A fraction compares a part with the whole.",
+  "say": [
+   "Count all the parts.",
+   "1 out of 3 is 1/3."
+  ],
+  "answer": "False, because there are 3 parts in the whole. The first part is 1/3.",
+  "pic": {
+   "fp": "1ssik78",
+   "make": [
+    [
+     "Take 1 red cube and 2 blue cubes. This is the ratio 1 : 2.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 3,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Snap them into one tower. Count all the cubes in the tower.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "whole: ?",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Build a tower that is 1/2 red. It needs 1 red cube out of 2. Is it the same?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 2,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the ratio 1 : 2. Color 1 part red and 2 parts blue.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1"
+         ],
+         [
+          1,
+          2,
+          "2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The fraction looks at the whole bar. Count all the parts: 1 + 2.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "whole: 1 + 2 parts",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1"
+         ],
+         [
+          1,
+          2,
+          "2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 1/2 on a bar of the same length. Compare the red parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1.5,
+          "",
+          "r"
+         ],
+         [
+          1.5,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write how many parts are in the whole to explain.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1 : 2",
+         "parts": [
+          [
+           1,
+           "",
+           "r"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "1/2",
+         "parts": [
+          [
+           1.5,
+           "",
+           "r"
+          ],
+          [
+           1.5,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "first part = [1/?]"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Laith right?",
+  "steps": [
+   "1 : 2 means 1 red part and 2 blue parts.",
+   "Count the whole: 1 + 2 = 3 parts.",
+   "Red is 1 out of 3 parts: 1/3.",
+   "So 1/3 is not 1/2. Circle False."
+  ],
+  "why": "The bottom number of a fraction counts all the parts, not only the other color.",
+  "say": [
+   "Count all the parts.",
+   "Red is 1 out of 3.",
+   "1/3 is not 1/2."
+  ],
+  "answer": "False. 1 : 2 has 3 parts, so the first part is 1/3.",
+  "pic": {
+   "fp": "3bwl4w",
+   "make": [
+    [
+     "Laith's ratio is 1 : 2. Put down 1 red counter and 2 blue counters.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 3,
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Fold a paper circle into 3 equal parts, one for each counter. Color 1 part.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1 : 2"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Fold another circle in half. Color 1/2. Put them side by side. Are they the same?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1 : 2"
+       ],
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Laith sees a 1 and a 2 and writes 1/2. Draw 1/2: 2 equal parts, 1 red.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1.5,
+          "",
+          "r"
+         ],
+         [
+          1.5,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw 1 : 2 on a bar of the same length: 1 red part and 2 blue parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1.5,
+          "",
+          "r"
+         ],
+         [
+          1.5,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "1 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count all the parts in the 1 : 2 bar. The 2 is only the blue parts, not the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1.5,
+          "",
+          "r"
+         ],
+         [
+          1.5,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "1 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "whole: ? parts"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So compare the red parts. Circle True or False.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1.5,
+          "",
+          "r"
+         ],
+         [
+          1.5,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "1 : 2",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "whole: ? parts"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the true sentences for 3 : 5.",
+  "steps": [
+   "Count the whole: 3 + 5 = 8 parts. c) is true.",
+   "The first part is 3 out of 8: 3/8. a) is true.",
+   "3/5 does not use the whole. b) is not true.",
+   "The second part is 5 out of 8: 5/8. d) is true.",
+   "So circle a), c) and d)."
+  ],
+  "why": "The bottom number of the fraction is all the parts together.",
+  "say": [
+   "3 and 5 make 8 parts.",
+   "The first part is 3/8.",
+   "The second part is 5/8."
+  ],
+  "answer": "a), c) and d) are true.",
+  "pic": {
+   "fp": "t8omt7",
+   "make": [
+    [
+     "Take 3 red cubes and 5 blue cubes. Red is the first part. Blue is the second part.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "as": "cube",
+      "cuts": [
+       3
+      ]
+     }
+    ],
+    [
+     "Snap them into one tower. The whole tower is the bottom number of the fraction.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "whole: ?",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count the red cubes out of the whole tower. Then count the blue cubes out of the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "whole: ?",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "red"
+         ],
+         [
+          3,
+          7,
+          "blue"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 3 : 5. Color 3 red parts and 5 blue parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3"
+         ],
+         [
+          3,
+          7,
+          "5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at c). Count all the parts in the bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3 + 5 parts",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3"
+         ],
+         [
+          3,
+          7,
+          "5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at a) and b). The first part is red. Compare it with 3/8 and 3/5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 : 5",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "a) 3/8",
+        "parts": [
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "b) 3/5",
+        "parts": [
+         [
+          1.6,
+          "",
+          "y"
+         ],
+         [
+          1.6,
+          "",
+          "y"
+         ],
+         [
+          1.6,
+          "",
+          "y"
+         ],
+         [
+          1.6,
+          "",
+          "w"
+         ],
+         [
+          1.6,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at d). The second part is blue. Slide 5/8 under the blue parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 : 5",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "d) 5/8",
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every sentence that matches the bar.",
+     {
+      "k": "cards",
+      "items": [
+       "a) first part 3/8",
+       "b) first part 3/5",
+       "c) 8 parts",
+       "d) second part 5/8"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "2 : 3 has 2 + 3 = 5 parts. The first part is 2/5. True.",
+   "1 : 1 has 1 + 1 = 2 parts. Each part is 1/2. True.",
+   "1 : 2 : 3 has 1 + 2 + 3 = 6 parts. The last part is 3/6, not 3/5. False.",
+   "So the answers are True, True, False."
+  ],
+  "why": "Add all the parts of the ratio to find the bottom number.",
+  "say": [
+   "Add all the parts.",
+   "5 parts, 2 parts, 6 parts."
+  ],
+  "answer": "True. True. False: the last part is 3/6.",
+  "pic": {
+   "fp": "1wqbu2j",
+   "make": [
+    [
+     "Build 2 : 3 with 2 red and 3 blue cubes. Count the whole tower. Is red 2/5 of it?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5,
+      "as": "cube",
+      "cuts": [
+       2
+      ]
+     }
+    ],
+    [
+     "Build 1 : 1 with 1 red and 1 blue cube. Count the whole. Is each part 1/2?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 2,
+      "as": "cube",
+      "cuts": [
+       1
+      ]
+     }
+    ],
+    [
+     "Build 1 : 2 : 3 with 3 colors. Count the whole tower. Is green 3/5 of it?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "cube",
+      "cuts": [
+       1,
+       3
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 2 : 3. Draw 2/5 under it. Compare the first part with 2/5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 : 3",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "2/5",
+        "parts": [
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 1 : 1. Draw 1/2 under it. Compare one part with 1/2.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 : 1",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "1/2",
+        "parts": [
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 1 : 2 : 3. The last part is green. Draw 3/5 under it. Compare the lengths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 : 2 : 3",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "3/5",
+        "parts": [
+         [
+          1.2,
+          "",
+          "w"
+         ],
+         [
+          1.2,
+          "",
+          "w"
+         ],
+         [
+          1.2,
+          "",
+          "y"
+         ],
+         [
+          1.2,
+          "",
+          "y"
+         ],
+         [
+          1.2,
+          "",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count all the parts in 1 : 2 : 3. They all belong to the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "whole: 1 + 2 + 3 parts",
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1"
+         ],
+         [
+          1,
+          2,
+          "2"
+         ],
+         [
+          3,
+          5,
+          "3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     {
+      "k": "eq",
+      "rows": [
+       "2 : 3    first part 2/5",
+       "1 : 1    each part 1/2",
+       "1 : 2 : 3    last part 3/5"
+      ],
+      "size": 30
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the fraction that is juice, and how much juice there is.",
+  "steps": [
+   "1 : 3 has 1 + 3 = 4 parts.",
+   "Juice is 1 of the 4 parts.",
+   "The whole drink is 400 ml. Share it into 4 equal parts.",
+   "So 1/4 of the drink is juice. 400 ÷ 4 = 100. There are 100 ml of juice."
+  ],
+  "why": "All the parts together make the whole drink.",
+  "say": [
+   "1 and 3 make 4 parts.",
+   "Juice is 1/4.",
+   "400 ÷ 4 = 100."
+  ],
+  "answer": "1/4 of the drink is juice. There are 100 ml of juice.",
+  "pic": {
+   "fp": "unwl70",
+   "make": [
+    [
+     "Put out 4 equal cups: 1 cup of juice and 3 cups of water. This is 1 : 3.",
+     {
+      "k": "cards",
+      "items": [
+       "juice",
+       "water",
+       "water",
+       "water"
+      ],
+      "now": [
+       0
+      ]
+     }
+    ],
+    [
+     "Pour all the cups into one jug. The drink is 400 ml.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 400,
+        "step": 100,
+        "lev": 400,
+        "unit": "ml",
+        "t": "drink"
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 400 ml back into 4 equal cups. How much is in the juice cup?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "? ml",
+      "names": [
+       "juice",
+       "water",
+       "water",
+       "water"
+      ],
+      "ring": [
+       0
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1 : 3 and 400 ml.",
+     {
+      "k": "story",
+      "nums": [
+       "1 : 3",
+       "400 ml"
+      ],
+      "q": "What fraction is juice? How much juice is there?"
+     }
+    ],
+    [
+     "Draw 1 part for juice and 3 equal parts for water.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "juice"
+         ],
+         [
+          1,
+          3,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count all the parts. That is the bottom number. Juice is 1 of these parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "1 + 3 parts",
+        "under": [
+         [
+          0,
+          0,
+          "juice"
+         ],
+         [
+          1,
+          3,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The whole bar is 400 ml. Share 400 into equal parts: 400 ÷ 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "?",
+          "o"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "400 ml",
+        "under": [
+         [
+          0,
+          0,
+          "juice"
+         ],
+         [
+          1,
+          3,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the fraction that is juice. Then write how many ml are in the juice part.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "?",
+           "o"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ]
+         ],
+         "top": "400 ml",
+         "under": [
+          [
+           0,
+           0,
+           "juice"
+          ],
+          [
+           1,
+           3,
+           "water"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "juice = [1/?] of the drink"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

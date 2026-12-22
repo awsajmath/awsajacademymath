@@ -269,17 +269,142 @@
  "youdo-7": {
   "goal": "We find: 3 lengths in cm for a box of 24 cm³.",
   "steps": [
-   "Length × width × height is the volume.",
-   "Find 3 numbers that multiply to 24.",
-   "Try 4 × 3 = 12. Then 12 × 2 = 24.",
-   "So 4 × 3 × 2 = 24: 4 cm, 3 cm and 2 cm."
+   "Volume is length × width × height.",
+   "Pick 2 lengths for the bottom layer: 4 × 3 = 12.",
+   "Find the height: 12 × ? = 24.",
+   "So 4 × 3 × 2 = 24. The lengths can be 4 cm, 3 cm and 2 cm."
   ],
-  "why": "4 × 3 × 2 = 24. Other answers work too, such as 6 × 2 × 2.",
+  "why": "The bottom layer times the number of layers gives all the cubes.",
   "say": [
-   "Length × width × height",
-   "is the volume."
+   "Length times width is 1 layer.",
+   "Then I multiply by the height."
   ],
-  "answer": "The box could be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24."
+  "answer": "The box can be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24.",
+  "pic": {
+   "fp": "1i1jg1v",
+   "make": [
+    [
+     "Take 24 cubes. Each cube is 1 cm³.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 12,
+      "as": "cube"
+     }
+    ],
+    [
+     "Make 1 flat layer. Here is a layer of 6 by 2: 12 cubes.",
+     {
+      "k": "box",
+      "l": 6,
+      "w": 2,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "6",
+       "2",
+       ""
+      ]
+     }
+    ],
+    [
+     "Put more layers on top until all 24 cubes are used. How high is your box?",
+     {
+      "k": "box",
+      "l": 6,
+      "w": 2,
+      "h": 2,
+      "cubes": true,
+      "labs": [
+       "6",
+       "2",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Now start with a new layer of 8 cubes. Make a different box with the 24 cubes.",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 2,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "4",
+       "2",
+       ""
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a box. It needs 3 lengths: length, width and height.",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 3,
+      "h": 2,
+      "labs": [
+       "length",
+       "width",
+       "height"
+      ]
+     }
+    ],
+    [
+     "Fill the box with cubes of 1 cm³. All 3 lengths multiply to make 24.",
+     {
+      "k": "eq",
+      "rows": [
+       "length × width × height",
+       "? × ? × ? = 24"
+      ]
+     }
+    ],
+    [
+     "Pick a bottom layer. This one is 4 by 3: 4 × 3 = 12 cubes.",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 3,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "4 cm",
+       "3 cm",
+       ""
+      ]
+     }
+    ],
+    [
+     "Add layers of 12 until there are 24 cubes. How many layers is that?",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 3,
+      "h": 2,
+      "cubes": true,
+      "labs": [
+       "4 cm",
+       "3 cm",
+       "?"
+      ]
+     }
+    ],
+    [
+     "So write your 3 lengths. Multiply them to check that they make 24.",
+     {
+      "k": "eq",
+      "rows": [
+       "? × ? × ? = 24"
+      ]
+     }
+    ]
+   ]
+  },
+  "note": "Many answers: any 3 lengths that multiply to 24, such as 6 × 2 × 2, 8 × 3 × 1 or 24 × 1 × 1."
  },
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
@@ -377,5 +502,80 @@
    "Circle −3."
   ],
   "answer": "−3"
+ },
+ "pre-0": {
+  "goal": "We compare: 8 and 12.",
+  "steps": [
+   "8 is on the left of 12 on the number line.",
+   "The number on the left is less.",
+   "So 8 is less than 12: 8 < 12."
+  ],
+  "why": "The wide side of the sign is next to the greater number.",
+  "say": [
+   "8 is less than 12.",
+   "12 is greater than 8."
+  ],
+  "answer": "8 < 12.",
+  "pic": {
+   "fp": "3762zk",
+   "see": [
+    [
+     "Draw 8 cubes in a row. Draw 12 cubes in a row under them.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8",
+        "n": [
+         8,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "12",
+        "n": [
+         12,
+         1,
+         "",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find 8 and 12 on the number line. The number on the right is greater.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 15,
+      "lab": 1,
+      "pts": [
+       [
+        8,
+        "8",
+        "o"
+       ],
+       [
+        12,
+        "12",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write < or >. The wide open side goes next to the greater number.",
+     {
+      "k": "eq",
+      "rows": [
+       "8 ? 12"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

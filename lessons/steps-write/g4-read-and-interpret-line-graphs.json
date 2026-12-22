@@ -167,5 +167,938 @@
   ],
   "answer": "100 − 85 = 15. The heart rate went up by 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers in 500s.",
+  "steps": [
+   "Each jump is 500.",
+   "Add 500 to 1,000. Then add 500 again.",
+   "So 1,000 + 500 = 1,500 and 1,500 + 500 = 2,000. Write 1,500, 2,000."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 500.",
+  "say": [
+   "Count in 500s.",
+   "Every jump is the same."
+  ],
+  "answer": "The next numbers are 1,500 and 2,000.",
+  "pic": {
+   "fp": "19zxa9i",
+   "see": [
+    [
+     "Draw the numbers on a line: 0, 500, 1,000. What is each jump?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2500,
+      "step": 500,
+      "ask": [],
+      "jumps": [
+       [
+        0,
+        500,
+        "+ 500"
+       ],
+       [
+        500,
+        1000,
+        "+ 500"
+       ]
+      ],
+      "lab": [
+       0,
+       500,
+       1000,
+       2500
+      ]
+     }
+    ],
+    [
+     "Each jump is 500. Jump 500 more, two times.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2500,
+      "step": 500,
+      "ask": [
+       1500,
+       2000
+      ],
+      "jumps": [
+       [
+        0,
+        500,
+        "+ 500"
+       ],
+       [
+        500,
+        1000,
+        "+ 500"
+       ],
+       [
+        1000,
+        1500,
+        "+ 500"
+       ],
+       [
+        1500,
+        2000,
+        "+ 500"
+       ]
+      ],
+      "lab": [
+       0,
+       500,
+       1000,
+       2500
+      ]
+     }
+    ],
+    [
+     "So add 500, and add 500 again. Write the 2 numbers.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 2500,
+       "step": 500,
+       "ask": [
+        1500,
+        2000
+       ],
+       "jumps": [
+        [
+         0,
+         500,
+         "+ 500"
+        ],
+        [
+         500,
+         1000,
+         "+ 500"
+        ],
+        [
+         1000,
+         1500,
+         "+ 500"
+        ],
+        [
+         1500,
+         2000,
+         "+ 500"
+        ]
+       ],
+       "lab": [
+        0,
+        500,
+        1000,
+        2500
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 + 500 = ?",
+        "? + 500 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 2,500 − 1,000.",
+  "steps": [
+   "2,500 is 2 thousands and 5 hundreds.",
+   "Take 1 thousand from the 2 thousands. The 5 hundreds stay.",
+   "So 2,500 − 1,000 = 1,500."
+  ],
+  "why": "Only the thousands change. The hundreds stay the same.",
+  "say": [
+   "Take away 1 thousand.",
+   "The 5 hundreds stay."
+  ],
+  "answer": "2,500 − 1,000 = 1,500.",
+  "pic": {
+   "fp": "17jcq9",
+   "see": [
+    [
+     "Draw 2,500: 2 thousands and 5 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 1,000. Cross out 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5
+       }
+      ],
+      "gone": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "So count what is left. Write the number.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 5
+        }
+       ],
+       "gone": {
+        "Th": 1
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,500 − 1,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We choose: the best scale for 20, 40, 65 and 80.",
+  "steps": [
+   "The biggest number is 80.",
+   "1s: 80 jumps. That is too many.",
+   "100s: the first jump goes past 80. That is too big.",
+   "So 10s are best. 80 ÷ 10 = 8 jumps."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 80.",
+   "1s are too many.",
+   "100s are too big."
+  ],
+  "answer": "10s is the best scale.",
+  "pic": {
+   "fp": "zd22hv",
+   "see": [
+    [
+     "Try 1s. You need 80 jumps. Try 100s. The first jump goes past 80.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80,
+       "step": 1,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": "ends"
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 100,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        100
+       ]
+      }
+     ]
+    ],
+    [
+     "Try 10s. Can you count the jumps? Can you read the points?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80,
+      "step": 10,
+      "pts": [
+       [
+        20,
+        ""
+       ],
+       [
+        40,
+        ""
+       ],
+       [
+        65,
+        ""
+       ],
+       [
+        80,
+        ""
+       ]
+      ],
+      "lab": 10
+     }
+    ],
+    [
+     "So write the scale that reaches 80 and is easy to read.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80,
+       "step": 10,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": 10
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1s",
+        "10s",
+        "100s"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the next number in the pattern.",
+  "steps": [
+   "8 to 14 is 6 more. 14 to 20 is 6 more.",
+   "The jump is 6. Add 6 to 20.",
+   "So 20 + 6 = 26. Write 26."
+  ],
+  "why": "The pattern goes up by the same jump each time.",
+  "say": [
+   "Find the jump.",
+   "Each jump is 6."
+  ],
+  "answer": "The next number is 26.",
+  "pic": {
+   "fp": "ud2u7e",
+   "see": [
+    [
+     "Draw 8, 14 and 20. Find the jumps: 14 − 8 = 6 and 20 − 14 = 6.",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 32,
+      "step": 6,
+      "ask": [],
+      "jumps": [
+       [
+        8,
+        14,
+        "+ 6"
+       ],
+       [
+        14,
+        20,
+        "+ 6"
+       ]
+      ],
+      "lab": [
+       8,
+       14,
+       20
+      ]
+     }
+    ],
+    [
+     "The jump is always 6. Jump 6 more from 20.",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 32,
+      "step": 6,
+      "ask": [
+       26
+      ],
+      "jumps": [
+       [
+        8,
+        14,
+        "+ 6"
+       ],
+       [
+        14,
+        20,
+        "+ 6"
+       ],
+       [
+        20,
+        26,
+        "+ 6"
+       ]
+      ],
+      "lab": [
+       8,
+       14,
+       20
+      ]
+     }
+    ],
+    [
+     "So add 6 to 20. Write the number.",
+     [
+      {
+       "k": "line",
+       "lo": 8,
+       "hi": 32,
+       "step": 6,
+       "ask": [
+        26
+       ],
+       "jumps": [
+        [
+         8,
+         14,
+         "+ 6"
+        ],
+        [
+         14,
+         20,
+         "+ 6"
+        ],
+        [
+         20,
+         26,
+         "+ 6"
+        ]
+       ],
+       "lab": [
+        8,
+        14,
+        20
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the total for March, April and June.",
+  "steps": [
+   "June is half of April: 3,000 ÷ 2 = 1,500.",
+   "March and April: 2,500 + 3,000 = 5,500.",
+   "Now add June.",
+   "So 5,500 + 1,500 = 7,000. The total is 7,000 cars."
+  ],
+  "why": "We must find June first. Then we can add all 3 months.",
+  "say": [
+   "June is half of April.",
+   "Find June first.",
+   "Then add 3 months."
+  ],
+  "answer": "The total is 7,000 cars.",
+  "pic": {
+   "fp": "xb8p2l",
+   "make": [
+    [
+     "Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fold April in half. Half is 3 blocks. Make June with 3 blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "half"
+         ],
+         [
+          3,
+          5,
+          "half"
+         ]
+        ]
+       },
+       {
+        "lab": "June",
+        "parts": [
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 strips end to end. Count the blocks in 500s.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "March"
+         ],
+         [
+          5,
+          10,
+          "April"
+         ],
+         [
+          11,
+          13,
+          "June"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2,500, 3,000 and half of April.",
+     {
+      "k": "story",
+      "nums": [
+       "March 2,500",
+       "April 3,000",
+       "June: half of April"
+      ],
+      "q": "What is the total for March, April and June?"
+     }
+    ],
+    [
+     "Draw a bar for March and a bar for April.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          3000,
+          "3,000",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "June is half of April: 3,000 ÷ 2 = 1,500. Draw June.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "n": [
+         2,
+         1500,
+         "1,500",
+         "g"
+        ]
+       },
+       {
+        "lab": "June",
+        "parts": [
+         [
+          1500,
+          "1,500",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ],
+         [
+          3000,
+          "3,000",
+          "g"
+         ],
+         [
+          1500,
+          "1,500",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "5,500"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add June to 5,500. Write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           2500,
+           "2,500",
+           "o"
+          ],
+          [
+           3000,
+           "3,000",
+           "g"
+          ],
+          [
+           1500,
+           "1,500",
+           "p"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "5,500"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5,500 + 1,500 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

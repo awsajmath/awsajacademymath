@@ -251,5 +251,1091 @@
    "A right angle is 90°."
   ],
   "answer": "b) 90°."
+ },
+ "pre-0": {
+  "goal": "We find: the number for XV.",
+  "steps": [
+   "X is 10. V is 5.",
+   "V is smaller and comes after X. Add the 2 values.",
+   "So 10 + 5 = 15. Circle 15."
+  ],
+  "why": "A smaller symbol after a bigger one is added.",
+  "say": [
+   "X is 10. V is 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "XV is 15.",
+  "pic": {
+   "fp": "18k6dl2",
+   "see": [
+    [
+     "Find X and V on the key. Read the number under each one.",
+     {
+      "k": "rom",
+      "key": true,
+      "s": "XV"
+     }
+    ],
+    [
+     "Write the value under each symbol. The smaller one, V, comes after X. That means add.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "X",
+        "10"
+       ],
+       [
+        "V",
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 values. Circle the total.",
+     [
+      {
+       "k": "rom",
+       "grp": [
+        [
+         "X",
+         "10"
+        ],
+        [
+         "V",
+         "5"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the number for IX.",
+  "steps": [
+   "I is 1. X is 10.",
+   "I is smaller and comes before X. Take 1 away from 10.",
+   "So 10 − 1 = 9. Circle 9."
+  ],
+  "why": "A smaller symbol before a bigger one is taken away.",
+  "say": [
+   "I comes before X.",
+   "10 − 1 = 9."
+  ],
+  "answer": "IX is 9.",
+  "pic": {
+   "fp": "19krvai",
+   "see": [
+    [
+     "Find I and X on the key. Read the number under each one.",
+     {
+      "k": "rom",
+      "key": true,
+      "s": "IX"
+     }
+    ],
+    [
+     "Write the value under each symbol. The smaller one, I, comes before X. That means take it away.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "I",
+        "1"
+       ],
+       [
+        "X",
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "So start at 10 and take away 1. Circle the number.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "lab": [
+       0,
+       5,
+       10
+      ],
+      "jumps": [
+       [
+        10,
+        9,
+        "− 1"
+       ]
+      ],
+      "ask": [
+       9
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Nouf right that IC = 99?",
+  "steps": [
+   "99 = 90 + 9.",
+   "90 is 10 before 100: XC.",
+   "9 is 1 before 10: IX.",
+   "I goes only before V and X. IC is not allowed.",
+   "So circle False. 90 = XC, 9 = IX and 99 = XCIX."
+  ],
+  "why": "Write the tens first, then the ones. I never goes before C.",
+  "say": [
+   "90 is XC.",
+   "9 is IX.",
+   "99 is XCIX, not IC."
+  ],
+  "answer": "False. 90 = XC, 9 = IX, 99 = XCIX.",
+  "pic": {
+   "fp": "b3kn6r",
+   "make": [
+    [
+     "Take 9 tens and 9 ones. This is 99.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 9,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Keep the tens and the ones apart. Each part gets its own symbols.",
+     {
+      "k": "grp",
+      "n": 2,
+      "t": [
+       "9 tens",
+       "9 ones"
+      ],
+      "as": "txt",
+      "names": [
+       "90",
+       "9"
+      ]
+     }
+    ],
+    [
+     "Lay out the symbol cards. Put I before C, as Nouf did. I can go only before V or X.",
+     {
+      "k": "rom",
+      "key": true,
+      "s": "IC"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 99 into tens and ones: 90 and 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "99",
+        "parts": [
+         [
+          90,
+          "90",
+          "o"
+         ],
+         [
+          9,
+          "9",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "90 is 10 less than 100. Think: the symbol for 10 goes before the symbol for 100.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": 50,
+       "pts": [
+        [
+         90,
+         null
+        ]
+       ],
+       "jumps": [
+        [
+         100,
+         90,
+         "− 10"
+        ]
+       ],
+       "ring": [
+        90
+       ]
+      },
+      {
+       "k": "rom",
+       "key": true
+      }
+     ]
+    ],
+    [
+     "9 is 1 less than 10. Think: the symbol for 1 goes before the symbol for 10.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 10,
+       "step": 1,
+       "lab": 5,
+       "pts": [
+        [
+         9,
+         null
+        ]
+       ],
+       "jumps": [
+        [
+         10,
+         9,
+         "− 1"
+        ]
+       ],
+       "ring": [
+        9
+       ]
+      },
+      {
+       "k": "rom",
+       "key": true
+      }
+     ]
+    ],
+    [
+     "Look at Nouf's IC. The rule: I goes only before V and X. Is IC allowed?",
+     {
+      "k": "rom",
+      "key": true,
+      "s": "IC"
+     }
+    ],
+    [
+     "So circle True or False. Write the symbols for 90, for 9, then for 99.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "90 = ?",
+        "9 = ?",
+        "99 = ?"
+       ],
+       "size": 32
+      },
+      {
+       "k": "rom",
+       "key": true
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 300 and 500 in Roman numerals.",
+  "steps": [
+   "C is 100. 300 is 3 hundreds. Write C 3 times.",
+   "500 is 5 hundreds. We do not write C 5 times.",
+   "500 has its own symbol. Find it on the key.",
+   "So 300 = CCC and 500 = D."
+  ],
+  "why": "We can write C 3 times, but not more. 500 has its own symbol.",
+  "say": [
+   "C is 100. D is 500.",
+   "300 is CCC.",
+   "500 is D."
+  ],
+  "answer": "300 = CCC; 500 = D.",
+  "pic": {
+   "fp": "1fs3eea",
+   "make": [
+    [
+     "Take 3 hundred counters. This is 300.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 symbol card on each hundred. Which symbol is worth 100?",
+     {
+      "k": "grp",
+      "n": 3,
+      "t": "100",
+      "as": "txt",
+      "names": "?"
+     }
+    ],
+    [
+     "Now take 5 hundreds. This is 500. Look for 1 card that is worth all 5 hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the key. Find the symbol for 100 and the symbol for 500.",
+     {
+      "k": "rom",
+      "key": true
+     }
+    ],
+    [
+     "300 is 3 hundreds. Write the symbol for 100 under each part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "300",
+        "n": [
+         3,
+         100,
+         "100",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ],
+         [
+          1,
+          1,
+          "?"
+         ],
+         [
+          2,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "500 is 5 hundreds. We never write a symbol 4 or 5 times. 500 has its own symbol.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "500",
+        "n": [
+         5,
+         100,
+         "100",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write 300 with 3 symbols and 500 with 1 symbol.",
+     [
+      {
+       "k": "rom",
+       "key": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "300 = ?",
+        "500 = ?"
+       ],
+       "size": 32
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 444 in Roman numerals.",
+  "steps": [
+   "444 = 400 + 40 + 4.",
+   "400 = 500 − 100: CD.",
+   "40 = 50 − 10: XL.",
+   "4 = 5 − 1: IV.",
+   "So 444 is CDXLIV. Circle b)."
+  ],
+  "why": "Write the hundreds, then the tens, then the ones.",
+  "say": [
+   "400 is CD.",
+   "40 is XL.",
+   "4 is IV."
+  ],
+  "answer": "b) CDXLIV is 444.",
+  "pic": {
+   "fp": "1fhkem3",
+   "make": [
+    [
+     "Make 444: 4 hundreds, 4 tens and 4 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 4,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 400 a new way. Put 5 hundreds, then take 1 hundred away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 4,
+        "O": 4
+       }
+      ],
+      "gone": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "Do the same for 40 and 4: 5 tens take away 1 ten, 5 ones take away 1 one.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 5,
+        "O": 5
+       }
+      ],
+      "gone": {
+       "H": 1,
+       "T": 1,
+       "O": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 444 into 3 parts: 400, 40 and 4.",
+     {
+      "k": "tab",
+      "head": [
+       "Part",
+       "Think",
+       "Symbols"
+      ],
+      "rows": [
+       [
+        "400",
+        "",
+        ""
+       ],
+       [
+        "40",
+        "",
+        ""
+       ],
+       [
+        "4",
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "400 is 100 less than 500. The symbol for 100 goes before the symbol for 500.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Part",
+        "Think",
+        "Symbols"
+       ],
+       "rows": [
+        [
+         "400",
+         "500 − 100",
+         "?"
+        ],
+        [
+         "40",
+         "",
+         ""
+        ],
+        [
+         "4",
+         "",
+         ""
+        ]
+       ],
+       "hr": [
+        0
+       ]
+      },
+      {
+       "k": "rom",
+       "key": true
+      }
+     ]
+    ],
+    [
+     "40 is 10 less than 50. 4 is 1 less than 5. Find their symbols the same way.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Part",
+        "Think",
+        "Symbols"
+       ],
+       "rows": [
+        [
+         "400",
+         "500 − 100",
+         "?"
+        ],
+        [
+         "40",
+         "50 − 10",
+         "?"
+        ],
+        [
+         "4",
+         "5 − 1",
+         "?"
+        ]
+       ],
+       "hr": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "rom",
+       "key": true
+      }
+     ]
+    ],
+    [
+     "Look at a). It has the same symbol 4 times. We never do that.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "CCCC",
+        null
+       ],
+       [
+        "XXXX",
+        null
+       ],
+       [
+        "IIII",
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "So join your 3 parts in order. Circle the one that matches.",
+     {
+      "k": "cards",
+      "items": [
+       "a) CCCCXXXXIIII",
+       "b) CDXLIV",
+       "c) DCLXVI",
+       "d) CDXIV"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We check: is each fact True or False?",
+  "steps": [
+   "CDL = 500 − 100 + 50 = 450. True.",
+   "LXX = 50 + 10 + 10 = 70. True.",
+   "MC is 1,000 and 100 more: 1,100. It is not 900. False.",
+   "So circle True, True, False."
+  ],
+  "why": "Smaller before bigger: take away. Smaller after bigger: add.",
+  "say": [
+   "Before: take away.",
+   "After: add.",
+   "MC is 1,100."
+  ],
+  "answer": "CDL = 450 is True, LXX = 70 is True, MC = 900 is False (MC = 1,100).",
+  "pic": {
+   "fp": "1woqe2n",
+   "make": [
+    [
+     "CDL: C is before D. Put 5 hundreds and take 1 away. L adds 5 tens. Count.",
+     {
+      "k": "pv",
+      "cols": "Th H T",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 5
+       }
+      ],
+      "gone": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "LXX: L is 5 tens. Each X is 1 more ten. Count the tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T",
+      "cnt": [
+       {
+        "T": 7
+       }
+      ],
+      "add": {
+       "T": 2
+      }
+     }
+    ],
+    [
+     "MC: M is 1 thousand. C comes after M, and it is smaller. Add 1 hundred.",
+     {
+      "k": "pv",
+      "cols": "Th H T",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 1
+       }
+      ],
+      "add": {
+       "H": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "CDL: C is smaller and before D. Take it away. L comes after. Add it.",
+     {
+      "k": "rom",
+      "key": true,
+      "grp": [
+       [
+        "CD",
+        "500 − 100"
+       ],
+       [
+        "L",
+        "+ 50"
+       ]
+      ]
+     }
+    ],
+    [
+     "LXX: each X is smaller than L and comes after it. Add them.",
+     {
+      "k": "rom",
+      "key": true,
+      "grp": [
+       [
+        "L",
+        "50"
+       ],
+       [
+        "X",
+        "+ 10"
+       ],
+       [
+        "X",
+        "+ 10"
+       ]
+      ]
+     }
+    ],
+    [
+     "MC: C is smaller than M and comes after it. Do we add 100 or take it away?",
+     {
+      "k": "rom",
+      "key": true,
+      "grp": [
+       [
+        "M",
+        "1,000"
+       ],
+       [
+        "C",
+        "100"
+       ]
+      ]
+     }
+    ],
+    [
+     "So work out each value. Circle True or False.",
+     {
+      "k": "cards",
+      "items": [
+       "CDL = 450",
+       "LXX = 70",
+       "MC = 900"
+      ],
+      "w": 3
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many pages are left.",
+  "steps": [
+   "CDLXV = 400 + 60 + 5 = 465.",
+   "CL = 100 + 50 = 150.",
+   "Take the read pages away from all the pages.",
+   "So 465 − 150 = 315. There are 315 pages left."
+  ],
+  "why": "All the pages take away the read pages gives the pages left.",
+  "say": [
+   "The book has 465 pages.",
+   "Noor reads 150 pages.",
+   "315 pages are left."
+  ],
+  "answer": "465 − 150 = 315. There are 315 pages left.",
+  "pic": {
+   "fp": "1lhtnvw",
+   "make": [
+    [
+     "Make CDLXV: 5 hundreds take away 1 hundred, then 6 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 6,
+        "O": 5
+       }
+      ],
+      "gone": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "The top row is all the pages. The bottom row is CL, the pages Noor reads.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 6,
+        "O": 5
+       },
+       {
+        "H": 1,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 1 hundred and 5 tens. Count the counters that are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 6,
+        "O": 5
+       }
+      ],
+      "gone": {
+       "H": 1,
+       "T": 5
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle CDLXV and CL.",
+     {
+      "k": "story",
+      "nums": [
+       "CDLXV pages",
+       "CL pages"
+      ],
+      "q": "How many pages are left?"
+     }
+    ],
+    [
+     "Read CDLXV in parts. C is before D: take it away. Add the other parts.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "CD",
+        "500 − 100"
+       ],
+       [
+        "LX",
+        "50 + 10"
+       ],
+       [
+        "V",
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Read CL in parts. L comes after C: add it.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "C",
+        "100"
+       ],
+       [
+        "L",
+        "50"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a bar for the book. Noor reads one part. The other part is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "pages",
+        "top": "CDLXV",
+        "parts": [
+         [
+          150,
+          "CL read",
+          "g"
+         ],
+         [
+          315,
+          "? left",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write both numbers. Take the read pages away from all the pages.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "pages",
+         "top": "CDLXV",
+         "parts": [
+          [
+           150,
+           "CL read",
+           "g"
+          ],
+          [
+           315,
+           "? left",
+           "o"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "CDLXV − CL = ? − ? = ?"
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We explain: why 40 is XL, not XXXX.",
+  "steps": [
+   "We never write the same symbol 4 times. XXXX is not allowed.",
+   "L is 50. X is 10.",
+   "X is smaller and comes before L. Take X away from L.",
+   "So 50 − 10 = 40 and XL = 40."
+  ],
+  "why": "A smaller symbol before a bigger one is taken away.",
+  "say": [
+   "We never write 4 X symbols.",
+   "X before L: take away 10.",
+   "50 − 10 = 40."
+  ],
+  "answer": "50 − 10 = 40, and XL = 40. We never write the same symbol 4 times.",
+  "pic": {
+   "fp": "118m3jc",
+   "make": [
+    [
+     "Put down 4 X cards. We never write the same symbol 4 times.",
+     {
+      "k": "cards",
+      "items": [
+       "X",
+       "X",
+       "X",
+       "X"
+      ]
+     }
+    ],
+    [
+     "Put 5 tens. This is 50. It has 1 symbol: L.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Take away tens until 40 is left. How much do you take away?",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 5
+       }
+      ],
+      "gone": {
+       "T": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "XXXX has the same symbol 4 times. The rule: write a symbol 3 times at most.",
+     {
+      "k": "rom",
+      "s": "XXXX",
+      "vals": true
+     }
+    ],
+    [
+     "Start at 50. Go back to 40. How big is the jump?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 10,
+      "jumps": [
+       [
+        50,
+        40,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "In XL, the smaller symbol X is before L. That means take X away from L.",
+     {
+      "k": "rom",
+      "grp": [
+       [
+        "X",
+        "10"
+       ],
+       [
+        "L",
+        "50"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the missing numbers. Then explain the rule.",
+     {
+      "k": "eq",
+      "rows": [
+       "50 − ? = 40",
+       "XL = ?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

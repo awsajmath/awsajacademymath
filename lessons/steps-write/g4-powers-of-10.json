@@ -183,24 +183,252 @@
    "Write 0 in the ones.",
    "35 × 100 = 3,500."
   ],
-  "answer": "100 times the size of 35 is 3,500."
+  "answer": "100 times the size of 35 is 3,500.",
+  "pic": {
+   "fp": "7ush89",
+   "make": [
+    [
+     "Build 35 with counters: 3 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 again: move each counter 1 more place left, to the yellow columns. Read your number.",
+     {
+      "+": 1,
+      "hl": [
+       "Th",
+       "H"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "100 times is × 10, then × 10 again.",
+     {
+      "k": "mach",
+      "in": "35",
+      "ops": [
+       "× 10",
+       "× 10"
+      ],
+      "out": "?"
+     }
+    ],
+    [
+     "× 10: every digit moves 1 place left. A 0 fills the ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "35",
+       "350"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 10 again: every digit moves 1 more place left. That is 2 places in all.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "35",
+       "350",
+       "????"
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "So write the new number. Circle it in the list.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "35",
+        "????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 350",
+        "b) 3,500",
+        "c) 35,000",
+        "d) 135"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-9": {
-  "goal": "We find: 10 × 10.",
+  "goal": "We explain: why 4 × 10 × 10 is not 4 × 20.",
   "steps": [
-   "Write 10 in a place value chart: 1 ten.",
-   "× 10: every digit moves 1 place to the left.",
-   "1 ten becomes 1 hundred.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 10 = 100."
+   "10 × 10 = 100, and 10 + 10 = 20.",
+   "4 × 10 × 10 is 4 × 100: the 4 moves 2 places left.",
+   "4 × 20 is 4 groups of 2 tens.",
+   "So 4 × 10 × 10 = 400 and 4 × 20 = 80. They are not the same."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "why": "× 10 twice is × 100, not × 20.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 10 = 100."
+   "10 times 10 is 100.",
+   "× 10 twice is × 100.",
+   "It is not × 20."
   ],
-  "answer": "10 × 10 = 100."
+  "answer": "4 × 10 × 10 = 400 and 4 × 20 = 80, because × 10 twice is × 100.",
+  "pic": {
+   "fp": "17af5mu",
+   "make": [
+    [
+     "Put 4 ones on the chart.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each one for 1 ten.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 again: exchange each ten. Move the counters to the yellow column. Read your number.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Now make 4 × 20: 4 groups of 2 tens. Count the tens. Which number is bigger?",
+     {
+      "k": "grp",
+      "n": 4,
+      "as": "txt",
+      "t": "10 + 10",
+      "names": "20"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "10 × 10 is 10 columns of 10. 20 is only 2 columns of 10.",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       20
+      ],
+      "names": [
+       "10 × 10",
+       "20"
+      ]
+     }
+    ],
+    [
+     "4 × 10 × 10 is 4 groups of 100.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4 × 10 × 10",
+        "n": [
+         4,
+         100,
+         "100",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 × 20 is 4 groups of 20. Compare the bars.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4 × 10 × 10",
+        "n": [
+         4,
+         100,
+         "100",
+         "o"
+        ]
+       },
+       {
+        "lab": "4 × 20",
+        "n": [
+         4,
+         20,
+         "20",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write both answers. Explain why the bars are not the same.",
+     {
+      "k": "eq",
+      "rows": [
+       "4 × 10 × 10 = ?",
+       "4 × 20 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the numbers 1 row up and 3 rows up.",
@@ -223,18 +451,152 @@
  "wedo-1": {
   "goal": "We find: how many tens are in 200 and in 1,000.",
   "steps": [
-   "200 is 2 hundreds. Each hundred is 10 tens.",
-   "2 × 10 = 20 tens.",
-   "1,000 is 10 hundreds: 10 × 10 = 100 tens.",
-   "So there are 20 tens in 200 and 100 tens in 1,000."
+   "Each hundred is 10 tens.",
+   "200 is 2 hundreds: 2 groups of 10 tens.",
+   "1,000 is 10 hundreds: 10 groups of 10 tens.",
+   "So 2 × 10 = 20 tens in 200, and 10 × 10 = 100 tens in 1,000."
   ],
-  "why": "Check: 20 × 10 = 200 and 100 × 10 = 1,000.",
+  "why": "Every hundred holds 10 tens.",
   "say": [
    "A hundred is 10 tens.",
-   "200 has 20 tens.",
-   "1,000 has 100 tens."
+   "Count the hundreds.",
+   "Then multiply by 10."
   ],
-  "answer": "20; 100."
+  "answer": "There are 20 tens in 200 and 100 tens in 1,000.",
+  "pic": {
+   "fp": "pzxolg",
+   "make": [
+    [
+     "Build 200: take 2 hundred flats.",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       100
+      ],
+      "names": [
+       "100",
+       "100"
+      ]
+     }
+    ],
+    [
+     "Exchange each flat for 10 ten counters. Each row is 1 hundred. Count the tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 10
+       },
+       {
+        "T": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Build 1,000 with 10 flats. Exchange each flat for 10 tens. Count the tens again.",
+     {
+      "k": "grp",
+      "n": 10,
+      "as": "txt",
+      "t": "10 tens",
+      "names": "100"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 200. It is 2 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "200",
+        "n": [
+         2,
+         100,
+         "100",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each hundred is 10 tens. Cut each 100 into 10 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "200",
+        "n": [
+         2,
+         100,
+         "100",
+         "o"
+        ]
+       },
+       {
+        "n": [
+         20,
+         10,
+         "10",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "10 tens"
+         ],
+         [
+          10,
+          19,
+          "10 tens"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw 1,000. It is 10 hundreds, and each hundred is 10 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,000",
+        "n": [
+         10,
+         100,
+         "100",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "10 groups of 10 tens"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So multiply. Write how many tens are in each number.",
+     {
+      "k": "eq",
+      "rows": [
+       "200:  2 × 10 tens = ? tens",
+       "1,000:  10 × 10 tens = ? tens"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how many times the size of 43 is 430.",
@@ -272,65 +634,716 @@
  "youdo-3": {
   "goal": "We find: how many hundreds are in 2,000 and in 5,200.",
   "steps": [
-   "Cover the tens and ones of 2,000. Read 20.",
-   "Cover the tens and ones of 5,200. Read 52.",
-   "So there are 20 hundreds in 2,000 and 52 hundreds in 5,200."
+   "1 thousand is 10 hundreds.",
+   "2,000 is 2 thousands: 2 groups of 10 hundreds.",
+   "5,200 is 5 thousands and 2 hundreds: 50 hundreds and 2 more.",
+   "So 2 × 10 = 20 hundreds in 2,000, and 50 + 2 = 52 hundreds in 5,200."
   ],
-  "why": "Check: 20 × 100 = 2,000 and 52 × 100 = 5,200.",
+  "why": "Every thousand holds 10 hundreds.",
   "say": [
-   "Cover the tens and ones.",
-   "2,000 has 20 hundreds.",
-   "5,200 has 52 hundreds."
+   "A thousand is 10 hundreds.",
+   "Count the thousands.",
+   "Add the extra hundreds."
   ],
-  "answer": "20; 52."
+  "answer": "There are 20 hundreds in 2,000 and 52 hundreds in 5,200.",
+  "pic": {
+   "fp": "1sypq9z",
+   "make": [
+    [
+     "Build 2,000 with 2 thousand counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange each thousand for 10 hundreds. Count the hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 20
+       }
+      ],
+      "add": {
+       "H": 20
+      }
+     }
+    ],
+    [
+     "Build 5,200 with 5 thousands and 2 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange each thousand for 10 hundreds. Count all the hundreds with the 2 extra.",
+     {
+      "k": "grp",
+      "n": 6,
+      "as": "txt",
+      "t": [
+       "10 H",
+       "10 H",
+       "10 H",
+       "10 H",
+       "10 H",
+       "2 H"
+      ],
+      "names": [
+       "1,000",
+       "1,000",
+       "1,000",
+       "1,000",
+       "1,000",
+       "200"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1 thousand is 10 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,000",
+        "n": [
+         10,
+         100,
+         "100",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "2,000 is 2 thousands. Each one is 10 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "2,000",
+        "n": [
+         2,
+         1000,
+         "1,000",
+         "o"
+        ]
+       },
+       {
+        "n": [
+         20,
+         100,
+         "100",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "5,200 is 5 thousands and 2 hundreds more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "5,200",
+        "parts": [
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          200,
+          "200",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "5 × 10 hundreds"
+         ],
+         [
+          5,
+          5,
+          "2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So cover T and O. Read the yellow part as one number of hundreds.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "2,000",
+        "5,200"
+       ],
+       "hl": [
+        "Th",
+        "H"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,000 = ? hundreds",
+        "5,200 = ? hundreds"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the number with a 5 worth 10 times as much.",
   "steps": [
-   "In 3,452 the 5 is in the tens: 50.",
-   "10 times as much is 500: a 5 in the hundreds.",
-   "a) 2,561 has 5 hundreds.",
+   "In 3,452 the 5 is worth 50. 10 times as much is 50 × 10 = 500.",
+   "a) 2,561: the 5 is worth 500. Yes.",
+   "b) 4,325: the 5 is worth 5. No.",
+   "c) 5,123: the 5 is worth 5,000. No.",
+   "d) 1,205: the 5 is worth 5. No.",
    "So circle a) 2,561."
   ],
-  "why": "The 5 in 2,561 is worth 500, and 500 is 10 × 50.",
+  "why": "One place to the left is worth 10 times as much.",
   "say": [
    "The 5 is worth 50.",
    "10 times is 500.",
-   "Circle 2,561."
+   "Find a 5 in the hundreds."
   ],
-  "answer": "Circle a) 2,561."
+  "answer": "a) 2,561 has a 5 worth 500, 10 times as much as 50.",
+  "pic": {
+   "fp": "uu1r8l",
+   "make": [
+    [
+     "Build 3,452. Look at the 5 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 4,
+        "T": 5,
+        "O": 2
+       }
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Take only the 5 tens. Exchange each ten for a counter worth 10 times as much.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 5
+       },
+       {
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Lay out the 4 number cards. Find a 5 in the same column as your new counters.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 2,561",
+       "b) 4,325",
+       "c) 5,123",
+       "d) 1,205"
+      ],
+      "w": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 3,452 in the chart. The 5 is in the tens. It is worth 50.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "3,452"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "10 times as much as 50 is 500. The 5 moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "50",
+       "500"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Write the 4 numbers in a chart. Ring the 5 in each one. Read its place.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "a)",
+        "2,561"
+       ],
+       [
+        "b)",
+        "4,325"
+       ],
+       [
+        "c)",
+        "5,123"
+       ],
+       [
+        "d)",
+        "1,205"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ],
+       [
+        1,
+        "O"
+       ],
+       [
+        2,
+        "Th"
+       ],
+       [
+        3,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number with a 5 worth 500.",
+     "="
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the numbers 10 times the size of 8, 15 and 120.",
   "steps": [
-   "8 × 10 = 80.",
-   "15 × 10 = 150.",
-   "120 × 10 = 1,200.",
+   "80 = 8 × 10: yes.",
+   "150 = 15 × 10: yes.",
+   "1,200 = 120 × 10: yes.",
+   "18 = 8 + 10. It is 10 more, not 10 times: no.",
    "So circle 80, 150 and 1,200."
   ],
-  "why": "× 10 moves every digit 1 place left.",
+  "why": "10 times is × 10: every digit moves 1 place left. 10 more is + 10.",
   "say": [
-   "× 10 each one.",
-   "80, 150, 1,200.",
-   "Circle them."
+   "10 times means × 10.",
+   "1 place left.",
+   "10 more is not 10 times."
   ],
-  "answer": "80, 150 and 1,200."
+  "answer": "80, 150 and 1,200 are 10 times the size of a number in the box.",
+  "pic": {
+   "fp": "hb997g",
+   "make": [
+    [
+     "Top row: build 8. Bottom row: exchange each counter for one worth 10 times as much.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 8
+       },
+       {
+        "T": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Now build 15 the same way. Each counter moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 1,
+        "O": 5
+       },
+       {
+        "H": 1,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Now build 120 the same way. Read each bottom row.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 2
+       },
+       {
+        "Th": 1,
+        "H": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Build 18 under 8. Did each counter move 1 place left?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 8
+       },
+       {
+        "T": 1,
+        "O": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "10 times the size of 8 is 10 groups of 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "10 times",
+        "n": [
+         10,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 18. It is 8 and 10 more. Is it as long as 10 groups of 8?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "10 times",
+        "n": [
+         10,
+         8,
+         "8",
+         "g"
+        ]
+       },
+       {
+        "lab": "18",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "15 × 10: every digit moves 1 place left. Which number do you get?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "15",
+       "???"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "120 × 10: every digit moves 1 place left. Which number do you get?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "120",
+       "????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So circle every number that is 10 times 8, 15 or 120.",
+     {
+      "k": "cards",
+      "items": [
+       "80",
+       "150",
+       "1,200",
+       "18"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how many pencils the school buys.",
   "steps": [
-   "30 boxes of 100: 30 × 100.",
+   "30 boxes of 100 pencils: 30 × 100.",
    "× 100: every digit moves 2 places left.",
-   "Write 0 in each empty place up to the ones: 3,000.",
-   "So the school buys 3,000 pencils."
+   "3 tens become 3 thousands. Write 0 in each empty place.",
+   "So 30 × 100 = 3,000. The school buys 3,000 pencils."
   ],
-  "why": "Check: 3,000 ÷ 100 = 30.",
+  "why": "100 times as many moves every digit 2 places left.",
   "say": [
-   "30 × 100.",
-   "2 places left.",
-   "3,000 pencils."
+   "30 groups of 100.",
+   "Move 2 places left.",
+   "3 tens become 3 thousands."
   ],
-  "answer": "The school buys 3,000 pencils."
+  "answer": "The school buys 3,000 pencils.",
+  "pic": {
+   "fp": "1elf0kz",
+   "make": [
+    [
+     "Take 1 hundred flat. It is 1 box of 100 pencils.",
+     {
+      "k": "sq100",
+      "n": 100,
+      "names": [
+       "1 box"
+      ]
+     }
+    ],
+    [
+     "Put 10 flats together: 10 boxes. 10 × 100 = 1,000 pencils.",
+     {
+      "k": "grp",
+      "n": 10,
+      "as": "txt",
+      "t": "100",
+      "names": "1 box"
+     }
+    ],
+    [
+     "Make 3 stacks of 10 boxes. That is 30 boxes. Count the thousands.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "txt",
+      "t": "1,000",
+      "names": "10 boxes"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 100 pencils and 30 boxes.",
+     {
+      "k": "story",
+      "nums": [
+       "100 pencils",
+       "30 boxes"
+      ],
+      "q": "How many pencils does the school buy?"
+     }
+    ],
+    [
+     "Draw 30 equal parts, one for each box. Each part is 100 pencils.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "30 boxes",
+        "n": [
+         30,
+         100,
+         "100",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Make groups of 10 boxes. 10 boxes have 10 × 100 = 1,000 pencils.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "30 boxes",
+        "n": [
+         30,
+         100,
+         "100",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "1,000"
+         ],
+         [
+          10,
+          19,
+          "1,000"
+         ],
+         [
+          20,
+          29,
+          "1,000"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 3 groups of 1,000. Write how many pencils.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "30 boxes",
+         "n": [
+          30,
+          100,
+          "100",
+          "o"
+         ],
+         "under": [
+          [
+           0,
+           9,
+           "1,000"
+          ],
+          [
+           10,
+           19,
+           "1,000"
+          ],
+          [
+           20,
+           29,
+           "1,000"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 1,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the perimeter of the square.",
@@ -361,5 +1374,353 @@
    "48 ÷ 6 = 8."
   ],
   "answer": "48 ÷ 6 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: how many ones make 1 ten.",
+  "steps": [
+   "Put ones next to 1 ten.",
+   "Count the ones until they are as long as the ten.",
+   "So 10 ones make 1 ten."
+  ],
+  "why": "10 ones and 1 ten are the same amount.",
+  "say": [
+   "Count the ones.",
+   "Ones and ten: same length.",
+   "Exchange them for 1 ten."
+  ],
+  "answer": "10 ones make 1 ten.",
+  "pic": {
+   "fp": "1jpnbnz",
+   "see": [
+    [
+     "Draw 1 ten. It is one long bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "ten",
+        "parts": [
+         [
+          10,
+          "1 ten",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put ones under it until they are the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "ten",
+        "parts": [
+         [
+          10,
+          "1 ten",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "ones",
+        "n": [
+         10,
+         1,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the ones. Write how many make 1 ten.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "ten",
+        "parts": [
+         [
+          10,
+          "1 ten",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "ones",
+        "n": [
+         10,
+         1,
+         "1",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 10 times the size of 6.",
+  "steps": [
+   "10 times the size means × 10.",
+   "The 6 moves 1 place left: 6 ones become 6 tens.",
+   "Write 0 in the empty ones place.",
+   "So 6 × 10 = 60."
+  ],
+  "why": "Each place is worth 10 times the place on its right.",
+  "say": [
+   "10 times means × 10.",
+   "The 6 moves 1 place left.",
+   "6 ones become 6 tens."
+  ],
+  "answer": "10 times the size of 6 is 60.",
+  "pic": {
+   "fp": "1q3e6qn",
+   "see": [
+    [
+     "10 times the size of 6 is 10 groups of 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "6",
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "10 times",
+        "n": [
+         10,
+         6,
+         "6",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "× 10 moves the 6 one place left. 6 ones become 6 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "6",
+       "6?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the number with 6 tens and no ones.",
+     {
+      "+": 1,
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing place.",
+  "steps": [
+   "From the right: O is ones and T is tens.",
+   "The next place is 10 tens, or 100.",
+   "So the missing place is hundreds: write H."
+  ],
+  "why": "Each place is 10 times the place on its right.",
+  "say": [
+   "Ones, tens.",
+   "What comes after tens?",
+   "Then thousands."
+  ],
+  "answer": "The missing place is H, hundreds.",
+  "pic": {
+   "fp": "yks8cp",
+   "see": [
+    [
+     "Read the places from the right: O is ones, T is tens. Th is thousands.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "Th",
+        "thousands"
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "T",
+        "tens"
+       ],
+       [
+        "O",
+        "ones"
+       ]
+      ]
+     }
+    ],
+    [
+     "Each place is 10 times the place on its right. 10 × 10 = 100.",
+     {
+      "k": "tab",
+      "head": [
+       "Th",
+       "?",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "1,000",
+        "100",
+        "10",
+        "1"
+       ]
+      ],
+      "top": [
+       [
+        3,
+        2,
+        "× 10"
+       ],
+       [
+        2,
+        1,
+        "× 10"
+       ],
+       [
+        1,
+        0,
+        "× 10"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the letter for the place that counts 100s.",
+     {
+      "k": "tab",
+      "head": [
+       "Th",
+       "?",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "1,000",
+        "100",
+        "10",
+        "1"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the minutes from 7:15 to 7:50.",
+  "steps": [
+   "7:15 to 7:45 is 30 minutes.",
+   "7:45 to 7:50 is 5 minutes.",
+   "So 30 + 5 = 35. It is 35 minutes."
+  ],
+  "why": "The time that passes is how far the long hand moves.",
+  "say": [
+   "Start at 7:15.",
+   "Jump 30, then jump 5.",
+   "Add the jumps."
+  ],
+  "answer": "7:15 to 7:50 is 35 minutes.",
+  "pic": {
+   "fp": "80ucwf",
+   "see": [
+    [
+     "Look at the start and the end. The long hand moves from the 3 to the 10.",
+     {
+      "k": "clock",
+      "times": [
+       "7:15",
+       "7:50"
+      ],
+      "names": [
+       "start",
+       "end"
+      ]
+     }
+    ],
+    [
+     "Draw a time line. Jump 30 minutes from 7:15 to 7:45.",
+     {
+      "k": "line",
+      "lo": 435,
+      "hi": 470,
+      "step": 5,
+      "fmt": "t",
+      "jumps": [
+       [
+        435,
+        465,
+        "30 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump on to 7:50. Add the 2 jumps and write the minutes.",
+     {
+      "k": "line",
+      "lo": 435,
+      "hi": 470,
+      "step": 5,
+      "fmt": "t",
+      "jumps": [
+       [
+        435,
+        465,
+        "30 min"
+       ],
+       [
+        465,
+        470,
+        "5 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -107,7 +107,7 @@
   "steps": [
    "5.2 is between 5 and 6.",
    "Mark halfway: 5.5. 5.2 is before halfway.",
-   "5.2 is nearer 5. Rounding down keeps the 5.",
+   "Rounding down goes to the closest whole number. It does not take 1 more away.",
    "So circle False. 5.2 rounds to 5."
   ],
   "why": "Rounding down goes to the whole number just below, 5, not to 4.",
@@ -116,7 +116,140 @@
    "It is before halfway.",
    "5.2 rounds to 5."
   ],
-  "answer": "False. 5.2 rounds to 5."
+  "answer": "False. 5.2 rounds to 5.",
+  "pic": {
+   "fp": "1p7zpmr",
+   "make": [
+    [
+     "Take paper strips cut into tenths. Color 5 whole strips and 2 tenths. This is 5.2.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        52,
+        10,
+        "5.2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay a strip from 5 to 6. Fold it in half: 5.5.",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 6,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        5.5,
+        "halfway 5.5",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a counter on 5.2. Which end is closer?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.2,
+        "5.2"
+       ],
+       [
+        5.5,
+        "halfway 5.5",
+        "y"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark 5.2 on a line. Which 2 whole numbers is it between?",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 6,
+      "step": 0.1,
+      "lab": [
+       4,
+       5,
+       6
+      ],
+      "fmt": "d0",
+      "pts": [
+       [
+        5.2,
+        "5.2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark halfway between them: 5.5. Is 5.2 before or after halfway?",
+     {
+      "+": 1,
+      "half": 5.5
+     }
+    ],
+    [
+     "Look at Saad's jump to 4. Does it stop at the closest whole number, or go past it?",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 6,
+      "step": 0.1,
+      "lab": [
+       4,
+       5,
+       6
+      ],
+      "fmt": "d0",
+      "pts": [
+       [
+        5.2,
+        "5.2"
+       ]
+      ],
+      "jumps": [
+       [
+        5.2,
+        4,
+        "Saad"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write the closest whole number.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 6,
+      "step": 0.1,
+      "lab": [
+       4,
+       5,
+       6
+      ],
+      "fmt": "d0",
+      "pts": [
+       [
+        5.2,
+        "5.2"
+       ]
+      ],
+      "half": 5.5
+     }
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 3.28 rounded to the nearest whole number.",
@@ -200,7 +333,205 @@
    "Is it 8?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 8: a) 7.5, b) 8.4."
+  "answer": "The numbers that round to 8: a) 7.5, b) 8.4.",
+  "pic": {
+   "fp": "fnuk4k",
+   "make": [
+    [
+     "Lay a paper strip from 7 to 9, cut into tenths. Put a card on 8.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 9,
+      "step": 0.1,
+      "lab": [
+       7,
+       8,
+       9
+      ],
+      "fmt": "d0",
+      "ring": [
+       8
+      ]
+     }
+    ],
+    [
+     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        7.5,
+        "fold"
+       ],
+       [
+        8.5,
+        "fold"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. Color from 7.5 to just before 8.5. These numbers round to 8.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        7.5,
+        8.45
+       ]
+      ]
+     }
+    ],
+    [
+     "Place each number card. Is it in the colored part?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 7.5",
+        "b) 8.4",
+        "c) 8.5",
+        "d) 7.49"
+       ],
+       "w": 4
+      },
+      {
+       "k": "line",
+       "lo": 7,
+       "hi": 9,
+       "step": 0.1,
+       "lab": [
+        7,
+        8,
+        9
+       ],
+       "fmt": "d0",
+       "shade": [
+        [
+         7.5,
+         8.45
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Mark halfway on each side of 8. These are a) 7.5 and c) 8.5.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 9,
+      "step": 0.1,
+      "lab": [
+       7,
+       8,
+       9
+      ],
+      "fmt": "d0",
+      "ring": [
+       8
+      ],
+      "pts": [
+       [
+        7.5,
+        "7.5"
+       ],
+       [
+        8.5,
+        "8.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. 7.5 goes up to 8. 8.5 goes up to 9. Shade from 7.5 to just before 8.5.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        7.5,
+        8.45
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark b) 8.4. Is it inside the shaded part?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        8.4,
+        "8.4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely near 7.5 for d) 7.49. Is it inside the shaded part?",
+     {
+      "k": "line",
+      "lo": 7.4,
+      "hi": 7.6,
+      "step": 0.01,
+      "lab": [
+       7.4,
+       7.5,
+       7.6
+      ],
+      "fmt": "d2",
+      "shade": [
+       [
+        7.5,
+        7.6
+       ]
+      ],
+      "pts": [
+       [
+        7.49,
+        "7.49"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number that is in the shaded part.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 7.5",
+        "b) 8.4",
+        "c) 8.5",
+        "d) 7.49"
+       ],
+       "w": 4
+      },
+      {
+       "k": "line",
+       "lo": 7,
+       "hi": 9,
+       "step": 0.1,
+       "lab": [
+        7,
+        8,
+        9
+       ],
+       "fmt": "d0",
+       "shade": [
+        [
+         7.5,
+         8.45
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: 3,086.157 rounded to the nearest whole number.",
@@ -238,17 +569,144 @@
  "youdo-6": {
   "goal": "We find: the smallest and largest numbers with 1 decimal place that round to 6.",
   "steps": [
-   "Halfway between 5 and 6 is 5.5. It rounds up to 6.",
-   "Halfway between 6 and 7 is 6.5. It rounds up to 7.",
-   "6.4 is the last one before 6.5.",
-   "So the smallest is 5.5 and the largest is 6.4."
+   "The number halfway from 5 to 6 rounds up to 6. It is the smallest.",
+   "Halfway from 6 to 7 is 6.5. It rounds up to 7. It is too big.",
+   "The largest is 1 tenth less than 6.5.",
+   "So the smallest is 5 + 0.5 = 5.5 and the largest is 6.5 − 0.1 = 6.4."
   ],
   "why": "5.5 is halfway and rounds up to 6; 6.5 rounds up to 7, so 6.4 is the largest.",
   "say": [
    "The smallest is 5.5.",
    "The largest is 6.4."
   ],
-  "answer": "The smallest is 5.5. The largest is 6.4."
+  "answer": "The smallest is 5.5. The largest is 6.4.",
+  "pic": {
+   "fp": "170o3hf",
+   "make": [
+    [
+     "Lay a paper strip from 5 to 7, cut into tenths. Put a card on 6.",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 7,
+      "step": 0.1,
+      "lab": [
+       5,
+       6,
+       7
+      ],
+      "fmt": "d0",
+      "ring": [
+       6
+      ]
+     }
+    ],
+    [
+     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.5,
+        "fold"
+       ],
+       [
+        6.5,
+        "fold"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. Color from the first fold to just before the second fold.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        5.5,
+        6.45
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "6 is between 5 and 7. Each small mark is a number with 1 decimal place.",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 7,
+      "step": 0.1,
+      "lab": [
+       5,
+       6,
+       7
+      ],
+      "fmt": "d0",
+      "ring": [
+       6
+      ]
+     }
+    ],
+    [
+     "Mark halfway from 5 to 6. Halfway rounds up, and this number rounds to 6.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.5,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark halfway from 6 to 7: 6.5. It rounds up to 7. It is too big.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.5,
+        "?"
+       ],
+       [
+        6.5,
+        "6.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade the numbers that round to 6. Stop at the last mark before 6.5.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        5.5,
+        6.45
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the first and the last mark in the shaded part.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.5,
+        "?"
+       ],
+       [
+        6.4,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Reem right that 9.5 rounds to 9?",
@@ -264,7 +722,131 @@
    "Halfway rounds up.",
    "9.5 rounds to 10."
   ],
-  "answer": "False. 9.5 rounds to 10."
+  "answer": "False. 9.5 rounds to 10.",
+  "pic": {
+   "fp": "ma87k9",
+   "make": [
+    [
+     "Take a paper strip from 9 to 10, cut into tenths.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0"
+     }
+    ],
+    [
+     "Fold it in half. The fold is at 9.5. Count the tenths on each side.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.5,
+        "halfway 9.5",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a counter on 9.5. It is on the fold. Which way does halfway round?",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.5,
+        "9.5",
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark 9.5 between 9 and 10.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.5,
+        "9.5",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the tenths to each end. The 2 jumps are the same. 9.5 is in the middle.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.5,
+        "9.5",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        9.5,
+        9,
+        "5 tenths"
+       ],
+       [
+        9.5,
+        10,
+        "5 tenths"
+       ]
+      ]
+     }
+    ],
+    [
+     "The rule for the middle: 5 tenths or more rounds up. Which end is up?",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.5,
+        "halfway 9.5",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write the whole number that 9.5 rounds to.",
+     "="
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: each number rounded to the nearest whole number.",
@@ -350,7 +932,190 @@
    "Is it 5?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 5: a) 4.5, c) 4.9, d) 5.09."
+  "answer": "The numbers that round to 5: a) 4.5, c) 4.9, d) 5.09.",
+  "pic": {
+   "fp": "1c50uml",
+   "make": [
+    [
+     "Lay a paper strip from 4 to 6, cut into tenths. Put a card on 5.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 6,
+      "step": 0.1,
+      "lab": [
+       4,
+       5,
+       6
+      ],
+      "fmt": "d0",
+      "ring": [
+       5
+      ]
+     }
+    ],
+    [
+     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        4.5,
+        "fold"
+       ],
+       [
+        5.5,
+        "fold"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. Color from 4.5 to just before 5.5. These numbers round to 5.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        4.5,
+        5.45
+       ]
+      ]
+     }
+    ],
+    [
+     "Place each number card. Is it in the colored part?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 4.5",
+        "b) 5.5",
+        "c) 4.9",
+        "d) 5.09"
+       ],
+       "w": 4
+      },
+      {
+       "k": "line",
+       "lo": 4,
+       "hi": 6,
+       "step": 0.1,
+       "lab": [
+        4,
+        5,
+        6
+       ],
+       "fmt": "d0",
+       "shade": [
+        [
+         4.5,
+         5.45
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Mark halfway on each side of 5. These are a) 4.5 and b) 5.5.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 6,
+      "step": 0.1,
+      "lab": [
+       4,
+       5,
+       6
+      ],
+      "fmt": "d0",
+      "ring": [
+       5
+      ],
+      "pts": [
+       [
+        4.5,
+        "4.5"
+       ],
+       [
+        5.5,
+        "5.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. 4.5 goes up to 5. 5.5 goes up to 6. Shade from 4.5 to just before 5.5.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        4.5,
+        5.45
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark c) 4.9. It is 1 tenth before 5. Is it inside the shaded part?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        4.9,
+        "4.9"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark d) 5.09. It is 9 hundredths after 5. Is it inside the shaded part?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5.09,
+        "5.09"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number that is in the shaded part.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 4.5",
+        "b) 5.5",
+        "c) 4.9",
+        "d) 5.09"
+       ],
+       "w": 4
+      },
+      {
+       "k": "line",
+       "lo": 4,
+       "hi": 6,
+       "step": 0.1,
+       "lab": [
+        4,
+        5,
+        6
+       ],
+       "fmt": "d0",
+       "shade": [
+        [
+         4.5,
+         5.45
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-11": {
   "goal": "We find: QR 24.50 rounded to the nearest riyal.",
@@ -373,7 +1138,7 @@
   "steps": [
    "7.48 is between 7 and 8.",
    "Mark halfway: 7.5. 7.48 is less than 7.5.",
-   "7.48 is before halfway, so it is nearer 7.",
+   "7.48 is before halfway. Do not round two times.",
    "So circle False. 7.48 rounds to 7."
   ],
   "why": "7.48 is less than 7.5, so it is closer to 7.",
@@ -382,7 +1147,137 @@
    "It is nearer 7.",
    "7.48 rounds to 7."
   ],
-  "answer": "False. 7.48 rounds to 7."
+  "answer": "False. 7.48 rounds to 7.",
+  "pic": {
+   "fp": "18m5vbs",
+   "make": [
+    [
+     "Take a paper strip from 7 to 8, cut into tenths.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 8,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0"
+     }
+    ],
+    [
+     "Fold it in half. Put a card on the fold: 7.5.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 8,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        7.5,
+        "halfway 7.5",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a counter on 7.48. It is just before the fold. Which end is closer?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 8,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        7.5,
+        null,
+        "y"
+       ],
+       [
+        7.48,
+        "7.48"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "7.48 is between 7 and 8. Mark halfway: 7.5.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 8,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        7.5,
+        "halfway 7.5",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely near 7.5. Each mark is 1 hundredth. Is 7.48 before or after 7.5?",
+     {
+      "k": "line",
+      "lo": 7.4,
+      "hi": 7.6,
+      "step": 0.01,
+      "lab": [
+       7.4,
+       7.5,
+       7.6
+      ],
+      "fmt": "d2",
+      "pts": [
+       [
+        7.48,
+        "7.48"
+       ]
+      ]
+     }
+    ],
+    [
+     "Do not round two times: 7.48 to 7.5, then 7.5 to 8. Look at 7.48 only.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 8,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        7.48,
+        "7.48"
+       ]
+      ],
+      "jumps": [
+       [
+        7.48,
+        7,
+        "0.48"
+       ],
+       [
+        7.48,
+        8,
+        "0.52"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write the whole number with the shorter jump.",
+     "="
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -415,5 +1310,225 @@
    "6,481 rounds to 6,500."
   ],
   "answer": "6,481 rounds to 6,500."
+ },
+ "pre-2": {
+  "goal": "We find: is 9.2 closer to 9 or to 10?",
+  "steps": [
+   "From 9.2 to 9 is 2 tenths.",
+   "From 9.2 to 10 is 8 tenths.",
+   "2 tenths is less than 8 tenths.",
+   "So 9.2 is closer to 9."
+  ],
+  "why": "The closer number has the smaller gap.",
+  "say": [
+   "2 tenths to 9.",
+   "8 tenths to 10.",
+   "9.2 is closer to 9."
+  ],
+  "answer": "9.2 is closer to 9.",
+  "pic": {
+   "fp": "a6zeyf",
+   "see": [
+    [
+     "Draw a line from 9 to 10. Each mark is 1 tenth. Mark 9.2.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.2,
+        "9.2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the tenths from 9.2 to each end.",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 10,
+      "step": 0.1,
+      "lab": "ends",
+      "fmt": "d0",
+      "pts": [
+       [
+        9.2,
+        null
+       ]
+      ],
+      "jumps": [
+       [
+        9.2,
+        9,
+        "2 tenths"
+       ],
+       [
+        9.2,
+        10,
+        "8 tenths"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the whole number with the shorter jump.",
+     "="
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 40 × 3.",
+  "steps": [
+   "40 is 4 tens.",
+   "4 × 3 = 12, and 4 tens × 3 = 12 tens.",
+   "So 40 × 3 = 120."
+  ],
+  "why": "The fact 4 × 3 = 12 works with tens too.",
+  "say": [
+   "4 tens × 3 is 12 tens.",
+   "12 tens is 120."
+  ],
+  "answer": "40 × 3 = 120.",
+  "pic": {
+   "fp": "3e5mqb",
+   "see": [
+    [
+     "40 is 4 tens. Draw 3 rows of 4 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Count the tens on a number line: 4 tens, 8 tens, 12 tens.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 140,
+      "step": 10,
+      "lab": [
+       0,
+       40,
+       80
+      ],
+      "jumps": [
+       [
+        0,
+        40,
+        "4 tens"
+       ],
+       [
+        40,
+        80,
+        "4 tens"
+       ],
+       [
+        80,
+        120,
+        "4 tens"
+       ]
+      ],
+      "ask": [
+       120
+      ]
+     }
+    ],
+    [
+     "So write 12 tens as a number.",
+     {
+      "k": "eq",
+      "rows": [
+       "40 × 3 = 12 tens = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We compare: 0.45 and 0.5.",
+  "steps": [
+   "0.5 is the same as 0.50, or 50 hundredths.",
+   "0.45 is 45 hundredths.",
+   "45 hundredths is less than 50 hundredths.",
+   "So 0.45 < 0.5."
+  ],
+  "why": "Compare the same unit: hundredths with hundredths.",
+  "say": [
+   "0.5 is 50 hundredths.",
+   "45 is less than 50.",
+   "0.45 is less than 0.5."
+  ],
+  "answer": "0.45 < 0.5.",
+  "pic": {
+   "fp": "1o7mwfs",
+   "see": [
+    [
+     "Shade 0.45 and 0.5 on hundred squares. 0.5 is 5 full columns, or 50 hundredths.",
+     {
+      "k": "sq100",
+      "n": [
+       45,
+       50
+      ],
+      "names": [
+       "0.45",
+       "0.5"
+      ]
+     }
+    ],
+    [
+     "Mark both numbers on a number line. Which one is further left?",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.6,
+      "step": 0.01,
+      "lab": [
+       0.4,
+       0.5,
+       0.6
+      ],
+      "fmt": "d2",
+      "pts": [
+       [
+        0.45,
+        "0.45"
+       ],
+       [
+        0.5,
+        "0.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write < or > between the numbers. The open side faces the greater number.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.45 ? 0.5"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

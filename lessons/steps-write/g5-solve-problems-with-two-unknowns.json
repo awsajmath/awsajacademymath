@@ -286,5 +286,971 @@
    "6 in each part."
   ],
   "answer": "Each part is 6."
+ },
+ "wedo-3": {
+  "goal": "We check: do a = 20 and b = 20 fit?",
+  "steps": [
+   "20 + 20 = 40, but 20 is not 6 more than 20.",
+   "Take away the 6 extra: 40 − 6 = 34.",
+   "Share 34 into 2 equal parts for b. Add 6 for a.",
+   "So b = 34 ÷ 2 = 17 and a = 17 + 6 = 23. Circle False."
+  ],
+  "why": "Both facts must fit: the total is 40 and the difference is 6.",
+  "say": [
+   "The bars are not equal.",
+   "Take away the extra 6.",
+   "Then share 34 equally."
+  ],
+  "answer": "False. b = 17 and a = 23.",
+  "pic": {
+   "fp": "gwak56",
+   "make": [
+    [
+     "Take 40 cubes. Make Khadija's 2 rows of 20. Is one row 6 longer?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 20,
+      "as": "cube",
+      "rcuts": [
+       1
+      ],
+      "top": "20 and 20"
+     }
+    ],
+    [
+     "a has 6 more. Put 6 cubes to one side. 34 cubes are left.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 10,
+      "as": "cube",
+      "xo": 6,
+      "top": "40 − 6"
+     }
+    ],
+    [
+     "Share the 34 cubes into 2 equal rows. How many are in each row?",
+     {
+      "k": "grp",
+      "n": 2,
+      "as": "txt",
+      "t": "?",
+      "names": [
+       "b",
+       "a"
+      ],
+      "each": 1
+     }
+    ],
+    [
+     "Put the 6 cubes back on a. Now a is 6 more than b.",
+     {
+      "k": "grp",
+      "n": 2,
+      "as": "txt",
+      "t": [
+       "?",
+       "? + 6"
+      ],
+      "names": [
+       "b",
+       "a"
+      ],
+      "ring": [
+       1
+      ],
+      "each": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw Khadija's bars: 20 and 20. Look for the 6 more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          20,
+          "20"
+         ]
+        ],
+        "lab": "b"
+       },
+       {
+        "parts": [
+         [
+          20,
+          "20"
+         ]
+        ],
+        "lab": "a"
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw the bars the way the problem says. a is 6 longer than b.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          17,
+          ""
+         ]
+        ],
+        "lab": "b"
+       },
+       {
+        "parts": [
+         [
+          17,
+          ""
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "lab": "a"
+       }
+      ]
+     }
+    ],
+    [
+     "Put the bars end to end. Take away the 6: 40 − 6 = 34. Two equal parts make 34.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          17,
+          ""
+         ],
+         [
+          17,
+          ""
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "top": "40",
+        "under": [
+         [
+          0,
+          1,
+          "34"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then share 34 to find b, and add 6 to find a.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          17,
+          "?"
+         ]
+        ],
+        "lab": "b"
+       },
+       {
+        "parts": [
+         [
+          17,
+          "?"
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "lab": "a"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We check: in which pairs is y double x?",
+  "steps": [
+   "x = 3: 2 × 3 = 6. y is 6. Yes.",
+   "x = 4: 2 × 4 = 8. y is 2. No.",
+   "x = 5: 2 × 5 = 10. y is 10. Yes.",
+   "x = 7: 2 × 7 = 14. y is 9. No.",
+   "So circle x = 3, y = 6 and x = 5, y = 10."
+  ],
+  "why": "Double means 2 times. Multiply x by 2 and compare with y.",
+  "say": [
+   "y is 2 times x.",
+   "Double 3 is 6.",
+   "Double 5 is 10."
+  ],
+  "answer": "x = 3, y = 6 and x = 5, y = 10 fit.",
+  "pic": {
+   "fp": "1xsosev",
+   "make": [
+    [
+     "Take 3 cubes for x and 6 cubes for y. Can you break y into 2 rows the same as x?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 3,
+       "as": "cube",
+       "side": "x"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 6,
+       "as": "cube",
+       "side": "y",
+       "cuts": [
+        3
+       ]
+      }
+     ]
+    ],
+    [
+     "Take 4 cubes for x and 2 cubes for y. Can you break y into 2 rows the same as x?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 4,
+       "as": "cube",
+       "side": "x"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 2,
+       "as": "cube",
+       "side": "y"
+      }
+     ]
+    ],
+    [
+     "Take 5 cubes for x and 10 cubes for y. Can you break y into 2 rows the same as x?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 5,
+       "as": "cube",
+       "side": "x"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 10,
+       "as": "cube",
+       "side": "y",
+       "cuts": [
+        5
+       ]
+      }
+     ]
+    ],
+    [
+     "Take 7 cubes for x and 9 cubes for y. Can you break y into 2 rows the same as x?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 7,
+       "as": "cube",
+       "side": "x"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 9,
+       "as": "cube",
+       "side": "y",
+       "cuts": [
+        7
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "x = 3, y = 6. Draw x two times. Is y the same length as double x?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3"
+         ]
+        ],
+        "lab": "x"
+       },
+       {
+        "parts": [
+         [
+          3,
+          "3"
+         ],
+         [
+          3,
+          "3"
+         ]
+        ],
+        "lab": "double x"
+       },
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "w"
+         ]
+        ],
+        "lab": "y"
+       }
+      ]
+     }
+    ],
+    [
+     "x = 4, y = 2. Draw x two times. Is y the same length as double x?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ]
+        ],
+        "lab": "x"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          4,
+          "4"
+         ]
+        ],
+        "lab": "double x"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "w"
+         ]
+        ],
+        "lab": "y"
+       }
+      ]
+     }
+    ],
+    [
+     "x = 5, y = 10. Draw x two times. Is y the same length as double x?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5"
+         ]
+        ],
+        "lab": "x"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "5"
+         ],
+         [
+          5,
+          "5"
+         ]
+        ],
+        "lab": "double x"
+       },
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "w"
+         ]
+        ],
+        "lab": "y"
+       }
+      ]
+     }
+    ],
+    [
+     "x = 7, y = 9. Draw x two times. Is y the same length as double x?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7"
+         ]
+        ],
+        "lab": "x"
+       },
+       {
+        "parts": [
+         [
+          7,
+          "7"
+         ],
+         [
+          7,
+          "7"
+         ]
+        ],
+        "lab": "double x"
+       },
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "w"
+         ]
+        ],
+        "lab": "y"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every pair where y is the same length as double x.",
+     {
+      "k": "cards",
+      "items": [
+       "x = 3, y = 6",
+       "x = 4, y = 2",
+       "x = 5, y = 10",
+       "x = 7, y = 9"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the cost of 1 ruler and 1 pen.",
+  "steps": [
+   "Row 2 has 2 more rulers. 15 − 9 = 6: 2 rulers cost QR 6.",
+   "Share QR 6 between 2 rulers. Take 1 ruler from QR 9 for the pen.",
+   "So 1 ruler is 6 ÷ 2 = 3, QR 3. 1 pen is 9 − 3 = 6, QR 6."
+  ],
+  "why": "The rows are the same but for 2 rulers. The extra money pays for them.",
+  "say": [
+   "2 more rulers cost QR 6.",
+   "1 ruler is QR 3.",
+   "1 pen is QR 6."
+  ],
+  "answer": "A ruler costs QR 3 and a pen costs QR 6.",
+  "pic": {
+   "fp": "1ct1iyq",
+   "make": [
+    [
+     "Make 2 rows with cards. Row 1: 1 pen, 1 ruler, QR 9. Row 2: 1 pen, 3 rulers, QR 15.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "pen",
+        "ruler",
+        "QR 9"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "pen",
+        "ruler",
+        "ruler",
+        "ruler",
+        "QR 15"
+       ]
+      }
+     ]
+    ],
+    [
+     "Cover the pen and 1 ruler in both rows. What is extra in row 2?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "pen",
+        "ruler",
+        "QR 9"
+       ],
+       "dim": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "pen",
+        "ruler",
+        "ruler",
+        "ruler",
+        "QR 15"
+       ],
+       "dim": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Row 2 costs 15 − 9 = 6 more. Put out QR 6.",
+     {
+      "k": "money",
+      "items": [
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1"
+      ]
+     }
+    ],
+    [
+     "The QR 6 pays for the 2 extra rulers. Share it equally. How much is each ruler?",
+     {
+      "k": "grp",
+      "n": 2,
+      "as": "txt",
+      "t": "?",
+      "names": "1 ruler",
+      "each": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 9 and QR 15.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 9",
+       "QR 15"
+      ],
+      "q": "What does 1 ruler cost? What does 1 pen cost?"
+     }
+    ],
+    [
+     "Draw a bar for each row. Both rows have 1 pen and 1 ruler.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "pen"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ]
+        ],
+        "top": "QR 9"
+       },
+       {
+        "parts": [
+         [
+          6,
+          "pen"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ]
+        ],
+        "top": "QR 15"
+       }
+      ]
+     }
+    ],
+    [
+     "Row 2 has 2 more rulers. They cost 15 − 9 = 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "pen"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ]
+        ],
+        "top": "QR 9"
+       },
+       {
+        "parts": [
+         [
+          6,
+          "pen"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ],
+         [
+          3,
+          "ruler",
+          "g"
+         ]
+        ],
+        "top": "QR 15",
+        "under": [
+         [
+          2,
+          3,
+          "QR 6"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So share QR 6 for 1 ruler. Then take 1 ruler from QR 9 to find the pen.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "?"
+         ],
+         [
+          3,
+          "?",
+          "g"
+         ]
+        ],
+        "top": "QR 9",
+        "under": [
+         [
+          0,
+          0,
+          "pen"
+         ],
+         [
+          1,
+          1,
+          "ruler"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "?",
+          "g"
+         ],
+         [
+          3,
+          "?",
+          "g"
+         ]
+        ],
+        "top": "QR 6"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the total mass of the bag and the box.",
+  "steps": [
+   "Box: 1 part. Bag: 3 parts. The bag has 2 more parts.",
+   "2 parts are 240 g. 240 ÷ 2 = 120. 1 part is 120 g.",
+   "The box is 120 g. The bag is 3 × 120 = 360 g.",
+   "So 120 + 360 = 480. The total mass is 480 g."
+  ],
+  "why": "The 2 extra parts are the 240 g difference.",
+  "say": [
+   "2 parts are 240 g.",
+   "1 part is 120 g.",
+   "There are 4 parts in all."
+  ],
+  "answer": "The total mass is 480 g.",
+  "pic": {
+   "fp": "kfysnb",
+   "make": [
+    [
+     "Put the bag and the box on the balance. The bag side goes down. It is heavier.",
+     {
+      "k": "bal",
+      "l": [
+       "bag"
+      ],
+      "r": [
+       "box"
+      ],
+      "tilt": "l"
+     }
+    ],
+    [
+     "Put 240 g next to the box. Now both sides are equal.",
+     {
+      "k": "bal",
+      "l": [
+       "bag"
+      ],
+      "r": [
+       "box",
+       "240 g"
+      ]
+     }
+    ],
+    [
+     "The bag is 3 times the box. Take off the bag. Put 3 boxes there.",
+     {
+      "k": "bal",
+      "l": [
+       "box",
+       "box",
+       "box"
+      ],
+      "r": [
+       "box",
+       "240 g"
+      ]
+     }
+    ],
+    [
+     "Take 1 box off each side. 2 boxes balance 240 g. How heavy is 1 box?",
+     {
+      "k": "bal",
+      "l": [
+       "box",
+       "box"
+      ],
+      "r": [
+       "240 g"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3 times and 240 g heavier.",
+     {
+      "k": "story",
+      "nums": [
+       "3 times",
+       "240 g heavier"
+      ],
+      "q": "What is the total mass?"
+     }
+    ],
+    [
+     "Draw 1 part for the box. Draw 3 parts the same size for the bag.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          120,
+          "",
+          "g"
+         ]
+        ],
+        "lab": "box"
+       },
+       {
+        "n": [
+         3,
+         120,
+         ""
+        ],
+        "lab": "bag"
+       }
+      ]
+     }
+    ],
+    [
+     "The bag has 2 more parts than the box. The 2 extra parts are 240 g.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          120,
+          "",
+          "g"
+         ]
+        ],
+        "lab": "box"
+       },
+       {
+        "n": [
+         3,
+         120,
+         ""
+        ],
+        "lab": "bag",
+        "under": [
+         [
+          1,
+          2,
+          "240 g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 240 into 2 parts: 240 ÷ 2 = 120. Every part is 120 g.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          120,
+          "120 g",
+          "g"
+         ]
+        ],
+        "lab": "box"
+       },
+       {
+        "n": [
+         3,
+         120,
+         "120 g"
+        ],
+        "lab": "bag",
+        "under": [
+         [
+          1,
+          2,
+          "240 g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add all 4 parts to find the total mass.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          120,
+          "120 g",
+          "g"
+         ],
+         [
+          120,
+          "120 g"
+         ],
+         [
+          120,
+          "120 g"
+         ],
+         [
+          120,
+          "120 g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "box"
+         ],
+         [
+          1,
+          3,
+          "bag"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

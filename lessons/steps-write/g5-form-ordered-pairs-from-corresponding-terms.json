@@ -75,5 +75,238 @@
    "The next number is 9."
   ],
   "answer": "The next number is 9."
+ },
+ "pre-0": {
+  "goal": "We write: the point as an ordered pair.",
+  "steps": [
+   "Across comes first: 2.",
+   "Up comes second: 6.",
+   "So the point is (2, 6)."
+  ],
+  "why": "The order tells the way: across, then up.",
+  "say": [
+   "Across first.",
+   "Then up."
+  ],
+  "answer": "The point is (2, 6).",
+  "pic": {
+   "fp": "1e0au3e",
+   "see": [
+    [
+     "Start at 0. Go across 2 on the grid.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       7
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        2,
+        0,
+        "across"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now go up 6. Put a dot there.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        0,
+        0,
+        2,
+        0,
+        "across"
+       ],
+       [
+        2,
+        0,
+        2,
+        6,
+        "up"
+       ]
+      ],
+      "pts": [
+       [
+        2,
+        6,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the point in ( ): the across number first, then the up number.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        7
+       ],
+       "y": [
+        0,
+        7
+       ],
+       "arrows": [
+        [
+         0,
+         0,
+         2,
+         0,
+         "across"
+        ],
+        [
+         2,
+         0,
+         2,
+         6,
+         "up"
+        ]
+       ],
+       "pts": [
+        [
+         2,
+         6,
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "( ? , ? )"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the y-coordinate in (4, 8).",
+  "steps": [
+   "A point is written (x, y).",
+   "The first number is x: 4. It goes across.",
+   "The second number is y. It goes up.",
+   "So the y-coordinate is 8."
+  ],
+  "why": "The second number tells how far to go up.",
+  "say": [
+   "x is first. It goes across.",
+   "y is second. It goes up."
+  ],
+  "answer": "The y-coordinate is 8.",
+  "pic": {
+   "fp": "1f21j71",
+   "see": [
+    [
+     "(4, 8) is a point on a grid. From 0, go across first. Across is x.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        4,
+        0,
+        "x"
+       ]
+      ],
+      "pts": [
+       [
+        4,
+        8,
+        "(4, 8)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Then go up to the point. Up is y.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        0,
+        0,
+        4,
+        0,
+        "x"
+       ],
+       [
+        4,
+        0,
+        4,
+        8,
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number that tells how far to go up.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        9
+       ],
+       "y": [
+        0,
+        9
+       ],
+       "arrows": [
+        [
+         0,
+         0,
+         4,
+         0,
+         "x"
+        ],
+        [
+         4,
+         0,
+         4,
+         8,
+         "y"
+        ]
+       ],
+       "pts": [
+        [
+         4,
+         8,
+         "(4, 8)"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "y = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -95,5 +95,536 @@
    "Add the numbers in front of b."
   ],
   "answer": "4b + 1 + 2b = 6b + 1."
+ },
+ "pre-1": {
+  "goal": "We find: 3 more than 10.",
+  "steps": [
+   "Start at 10.",
+   "3 more means add 3.",
+   "Go up 3 steps: 11, 12 and 1 more.",
+   "So 10 + 3 = 13. 3 more than 10 is 13."
+  ],
+  "why": "3 more than a number is the number and 3 extra.",
+  "say": [
+   "Start at 10.",
+   "Go up 3."
+  ],
+  "answer": "3 more than 10 is 13.",
+  "pic": {
+   "fp": "8kz2qu",
+   "see": [
+    [
+     "Find 10 on the number line.",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 15,
+      "step": 1,
+      "pts": [
+       [
+        10,
+        "start"
+       ]
+      ],
+      "hide": [
+       13
+      ]
+     }
+    ],
+    [
+     "3 more than 10 means go up 3. Make 3 jumps of 1.",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 15,
+      "step": 1,
+      "pts": [
+       [
+        10,
+        "start"
+       ]
+      ],
+      "ask": [
+       13
+      ],
+      "jumps": [
+       [
+        10,
+        11,
+        "1"
+       ],
+       [
+        11,
+        12,
+        "1"
+       ],
+       [
+        12,
+        13,
+        "1"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number where you land.",
+     [
+      {
+       "k": "line",
+       "lo": 6,
+       "hi": 15,
+       "step": 1,
+       "pts": [
+        [
+         10,
+         "start"
+        ]
+       ],
+       "ask": [
+        13
+       ],
+       "jumps": [
+        [
+         10,
+         11,
+         "1"
+        ],
+        [
+         11,
+         12,
+         "1"
+        ],
+        [
+         12,
+         13,
+         "1"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 4 + 4 + 4 = 3 × ?.",
+  "steps": [
+   "Count the 4s: there are 3 of them.",
+   "That is 3 equal groups. How many are in each group?",
+   "So 3 groups of 4: 4 + 4 + 4 = 3 × 4. The missing number is 4."
+  ],
+  "why": "Adding equal groups is the same as multiplying.",
+  "say": [
+   "There are 3 groups.",
+   "Each group has 4."
+  ],
+  "answer": "4 + 4 + 4 = 3 × 4. The missing number is 4.",
+  "pic": {
+   "fp": "yjdobd",
+   "see": [
+    [
+     "Draw 4 + 4 + 4. Each 4 is one row of dots.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 4
+     }
+    ],
+    [
+     "Count the rows: there are 3. All the rows are equal.",
+     {
+      "+": 1,
+      "side": "3",
+      "top": "how many?"
+     }
+    ],
+    [
+     "So count the dots in one row. Write 3 groups of what?",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 4,
+       "side": "3",
+       "top": "how many?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 4 + 4 = 3 × ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the other angle on the straight line.",
+  "steps": [
+   "A straight line is 180°.",
+   "The 2 angles fill it: 110° + ? = 180°.",
+   "Take 110 away from 180.",
+   "So 180 − 110 = 70. The other angle is 70°."
+  ],
+  "why": "The 2 parts add up to the whole half turn, 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take 110 away from 180."
+  ],
+  "answer": "The other angle is 70°.",
+  "pic": {
+   "fp": "833rng",
+   "see": [
+    [
+     "A straight line makes an angle of 180°. That is a half turn.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        180,
+        "180°",
+        "y"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Split it into 2 angles. One is 110°. The other is not known yet.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        110,
+        "110°"
+       ],
+       [
+        70,
+        "?"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "So take 110 away from 180. Write how many degrees are left.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         110,
+         "110°"
+        ],
+        [
+         70,
+         "?"
+        ]
+       ],
+       "turn": 180
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           110,
+           "110°",
+           "o"
+          ],
+          [
+           70,
+           "?",
+           "g"
+          ]
+         ],
+         "top": "180°"
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We write: each one as an expression.",
+  "steps": [
+   "4 more than n: start with n and add 4.",
+   "Double n: 2 groups of n.",
+   "n multiplied by 3: 3 groups of n.",
+   "So we write n + 4, 2n and 3n. The number goes in front of n."
+  ],
+  "why": "More than means put some on. Double and multiplied by mean equal groups.",
+  "say": [
+   "4 more: n + 4.",
+   "Double n is 2n.",
+   "The number goes in front."
+  ],
+  "answer": "n + 4; 2n; 3n.",
+  "pic": {
+   "fp": "7emqs1",
+   "make": [
+    [
+     "4 more than n: put 1 cup for n. Put 4 counters next to it.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "n"
+       ]
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 4
+      }
+     ]
+    ],
+    [
+     "Double n: put 2 cups. Each cup has the same number in it.",
+     {
+      "k": "cards",
+      "items": [
+       "n",
+       "n"
+      ]
+     }
+    ],
+    [
+     "n multiplied by 3: put 3 cups. Each cup has the same number in it.",
+     {
+      "k": "cards",
+      "items": [
+       "n",
+       "n",
+       "n"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw n. We do not know how long it is. Leave room for longer bars.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "n"
+       },
+       {
+        "parts": [
+         [
+          15,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "lab": ""
+       }
+      ]
+     }
+    ],
+    [
+     "4 more than n: draw n again, and put 4 more at the end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "n"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "w"
+         ]
+        ],
+        "lab": "4 more"
+       },
+       {
+        "parts": [
+         [
+          15,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "lab": ""
+       }
+      ]
+     }
+    ],
+    [
+     "Double n: draw 2 equal parts of n.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "n"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "w"
+         ]
+        ],
+        "lab": "4 more"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "double"
+       },
+       {
+        "parts": [
+         [
+          15,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "lab": ""
+       }
+      ]
+     }
+    ],
+    [
+     "n multiplied by 3: draw 3 equal parts of n.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "n"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "w"
+         ]
+        ],
+        "lab": "4 more"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "double"
+       },
+       {
+        "parts": [
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          5,
+          "n",
+          "o"
+         ],
+         [
+          5,
+          "n",
+          "o"
+         ]
+        ],
+        "lab": "times 3"
+       }
+      ]
+     }
+    ],
+    [
+     "So write each bar the short way, with n and a number.",
+     {
+      "k": "eq",
+      "rows": [
+       "4 more than n = ?",
+       "double n = ?",
+       "n multiplied by 3 = ?"
+      ],
+      "size": 32
+     }
+    ]
+   ]
+  }
  }
 }

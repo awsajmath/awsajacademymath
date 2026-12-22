@@ -244,5 +244,2242 @@
    "Between 2 and 3."
   ],
   "answer": "12 ÷ 5 is 12/5 = 2 and 2/5 cakes. It is between 2 and 3."
+ },
+ "pre-2": {
+  "goal": "We find: 3/4 as a decimal.",
+  "steps": [
+   "1/4 is 25 hundredths.",
+   "3/4 is 3 × 25 hundredths.",
+   "So 3 × 25 = 75. 75 hundredths is 0.75."
+  ],
+  "why": "Hundredths fill the first 2 places after the decimal point.",
+  "say": [
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 75 hundredths."
+  ],
+  "answer": "3/4 = 0.75.",
+  "pic": {
+   "fp": "17amro4",
+   "see": [
+    [
+     "1 whole is 100 hundredths. Cut it into 4 equal parts: 25 hundredths in each.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100 hundredths",
+        "n": [
+         4,
+         25,
+         "25",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "3/4 is 3 of the 4 parts. Shade 3 parts: 25, then 25, then 25 more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100 hundredths",
+        "n": [
+         4,
+         25,
+         "25",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "3/4"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the shaded hundredths. Write them as a decimal.",
+     [
+      {
+       "k": "sq100",
+       "n": 75
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3/4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 3 fourths of 12.",
+  "steps": [
+   "1 fourth of 12: 12 ÷ 4 = 3.",
+   "3 fourths is 3 of these parts.",
+   "So 3 × 3 = 9. 3 fourths of 12 is 9."
+  ],
+  "why": "Find 1 fourth first. Then take 3 of them.",
+  "say": [
+   "1 fourth of 12 is 3.",
+   "3 fourths is 3 times 3."
+  ],
+  "answer": "3 fourths of 12 = 9.",
+  "pic": {
+   "fp": "hvo5po",
+   "see": [
+    [
+     "Draw a bar for 12. Cut it into 4 equal parts, because we need fourths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "12",
+        "n": [
+         4,
+         3,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 12 into the 4 parts: 12 ÷ 4 = 3. Shade 3 parts for 3 fourths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "12",
+        "n": [
+         4,
+         3,
+         "3",
+         "o"
+        ],
+        "shade": 3
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much the 3 shaded parts make.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "12",
+        "n": [
+         4,
+         3,
+         "3",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We show: each fraction as a division.",
+  "steps": [
+   "A fraction is top number ÷ bottom number.",
+   "2/3 is 2 wholes shared into 3. 4/7 is 4 wholes shared into 7.",
+   "3 ÷ 5 is 3 wholes shared into 5. 3 goes on top.",
+   "So 2/3 = 2 ÷ 3, 4/7 = 4 ÷ 7 and 3 ÷ 5 = 3/5."
+  ],
+  "why": "The bar in a fraction means divide.",
+  "say": [
+   "The top number is shared.",
+   "The bottom number is the shares."
+  ],
+  "answer": "2/3 = 2 ÷ 3. 4/7 = 4 ÷ 7. 3 ÷ 5 = 3/5.",
+  "pic": {
+   "fp": "k4wiq2",
+   "make": [
+    [
+     "Start with 2/3. Take 2 paper strips. 3 friends share them. Fold each strip into 3 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Give each friend 1 part of each strip. Friend A gets 2 thirds of a strip.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "o"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "o"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now take 3 paper strips. 5 friends share them. Fold each strip into 5 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Give each friend 1 part of each strip. Count the fifths that friend A gets.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "g"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "g"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "g"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 2/3. Draw 2 wholes. Share them into 3 equal shares. Each share is 2/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          3,
+          "1 whole",
+          "n"
+         ],
+         [
+          3,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          2,
+          "2/3",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The top number is how many wholes. The bottom number is how many shares.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "wholes",
+         "parts": [
+          [
+           3,
+           "1 whole",
+           "n"
+          ],
+          [
+           3,
+           "1 whole",
+           "n"
+          ]
+         ]
+        },
+        {
+         "lab": "shares",
+         "parts": [
+          [
+           2,
+           "2/3",
+           "o"
+          ],
+          [
+           2,
+           "2/3",
+           "o"
+          ],
+          [
+           2,
+           "2/3",
+           "o"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2/3 = [wholes] ÷ [shares]"
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at 4/7. Draw 4 wholes. Share them into 7 equal shares. Each share is 4/7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          7,
+          "1 whole",
+          "n"
+         ],
+         [
+          7,
+          "1 whole",
+          "n"
+         ],
+         [
+          7,
+          "1 whole",
+          "n"
+         ],
+         [
+          7,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ],
+         [
+          4,
+          "4/7",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 3 ÷ 5. Draw 3 wholes. Share them into 5 equal shares.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          3,
+          "?",
+          "p"
+         ],
+         [
+          3,
+          "",
+          "w"
+         ],
+         [
+          3,
+          "",
+          "w"
+         ],
+         [
+          3,
+          "",
+          "w"
+         ],
+         [
+          3,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write wholes ÷ shares for each fraction. Write 3 ÷ 5 as a fraction.",
+     {
+      "k": "eq",
+      "rows": [
+       "2/3 = ? ÷ ?",
+       "4/7 = ? ÷ ?",
+       "3 ÷ 5 = ?/?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amna right?",
+  "steps": [
+   "In a fraction, the top number is divided by the bottom number.",
+   "3/5 is less than 1.",
+   "5 ÷ 3 is more than 1.",
+   "So they are not equal. Circle No. 3/5 = 3 ÷ 5."
+  ],
+  "why": "3/5 is 3 wholes shared into 5 equal shares.",
+  "say": [
+   "Top number ÷ bottom number.",
+   "5 ÷ 3 is more than 1."
+  ],
+  "answer": "No, Amna is not right: 3/5 = 3 ÷ 5.",
+  "pic": {
+   "fp": "1d265ob",
+   "make": [
+    [
+     "Test 3/5. Take 3 paper strips for 5 friends. Fold each strip into 5 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Give each friend 1 part of each strip. Friend A gets 3 fifths: less than 1 strip.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "o"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "o"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "o"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ],
+         [
+          1,
+          "D",
+          "w"
+         ],
+         [
+          1,
+          "E",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Test 5 ÷ 3. Take 5 strips for 3 friends. Give 1 strip to each friend. 2 strips are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "A",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "B",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "C",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "left",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "left",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the 2 strips that are left into 3 parts. Friend A gets 1 whole strip and more. Is that 3 fifths?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "A",
+          "g"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "B",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "C",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "g"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          1,
+          "A",
+          "g"
+         ],
+         [
+          1,
+          "B",
+          "w"
+         ],
+         [
+          1,
+          "C",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 3 wholes shared into 5 equal shares. Each share is 3/5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          3,
+          "3/5",
+          "o"
+         ],
+         [
+          3,
+          "3/5",
+          "o"
+         ],
+         [
+          3,
+          "3/5",
+          "o"
+         ],
+         [
+          3,
+          "3/5",
+          "o"
+         ],
+         [
+          3,
+          "3/5",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw what Amna wrote: 5 ÷ 3. That is 5 wholes shared into 3 equal shares.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          3,
+          "1 whole",
+          "n"
+         ],
+         [
+          3,
+          "1 whole",
+          "n"
+         ],
+         [
+          3,
+          "1 whole",
+          "n"
+         ],
+         [
+          3,
+          "1 whole",
+          "n"
+         ],
+         [
+          3,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          5,
+          "5/3",
+          "g"
+         ],
+         [
+          5,
+          "5/3",
+          "g"
+         ],
+         [
+          5,
+          "5/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark both on a number line. Compare each one with 1.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.06666666666666667,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        0.6,
+        "3/5",
+        "o"
+       ],
+       [
+        1.6666666666666667,
+        "5 ÷ 3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Explain which number is divided by which.",
+     {
+      "k": "eq",
+      "rows": [
+       "3/5 = ? ÷ ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We show: each fraction as a division.",
+  "steps": [
+   "Write the top number first. It is the number of wholes.",
+   "Write ÷.",
+   "Write the bottom number. It is the number of shares.",
+   "So 1/3 = 1 ÷ 3 and 5/8 = 5 ÷ 8."
+  ],
+  "why": "The bar in a fraction means divide.",
+  "say": [
+   "Top number first.",
+   "Then divide by the bottom number."
+  ],
+  "answer": "1/3 = 1 ÷ 3. 5/8 = 5 ÷ 8.",
+  "pic": {
+   "fp": "17n6qs8",
+   "make": [
+    [
+     "Start with 1/3. Take 1 paper circle. 3 friends share it. Cut it into 3 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        3
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Each friend gets 1 part. That is 1/3 of the circle.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1/3"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Now 5/8. Take 5 paper circles. 8 friends share them. Cut each circle into 8 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Each friend gets 1 part of each circle. That is 5 eighths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        8,
+        null,
+        "g"
+       ],
+       [
+        1,
+        8,
+        null,
+        "g"
+       ],
+       [
+        1,
+        8,
+        null,
+        "g"
+       ],
+       [
+        1,
+        8,
+        null,
+        "g"
+       ],
+       [
+        1,
+        8,
+        null,
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 1/3. Draw 1 whole. Share it into 3 equal shares. Each share is 1/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          3,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 5/8. Draw 5 wholes. Share them into 8 equal shares. Each share is 5/8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          8,
+          "1 whole",
+          "n"
+         ],
+         [
+          8,
+          "1 whole",
+          "n"
+         ],
+         [
+          8,
+          "1 whole",
+          "n"
+         ],
+         [
+          8,
+          "1 whole",
+          "n"
+         ],
+         [
+          8,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ],
+         [
+          5,
+          "5/8",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The top number is how many wholes. The bottom number is how many shares.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "wholes",
+         "parts": [
+          [
+           8,
+           "1 whole",
+           "n"
+          ],
+          [
+           8,
+           "1 whole",
+           "n"
+          ],
+          [
+           8,
+           "1 whole",
+           "n"
+          ],
+          [
+           8,
+           "1 whole",
+           "n"
+          ],
+          [
+           8,
+           "1 whole",
+           "n"
+          ]
+         ]
+        },
+        {
+         "lab": "shares",
+         "parts": [
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ],
+          [
+           5,
+           "5/8",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5/8 = [wholes] ÷ [shares]"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write wholes ÷ shares for each fraction.",
+     {
+      "k": "eq",
+      "rows": [
+       "1/3 = ? ÷ ?",
+       "5/8 = ? ÷ ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number that is the same as 7 ÷ 8.",
+  "steps": [
+   "7 ÷ 8 is less than 1. 8/7 and 1.14 are more than 1.",
+   "8 × 0.78 = 6.24, not 7. 0.78 is not the same.",
+   "The number we divide goes on top. The number we divide by goes at the bottom.",
+   "So 7 ÷ 8 = 7/8. Circle b)."
+  ],
+  "why": "A division is a fraction: top ÷ bottom.",
+  "say": [
+   "7 goes on top.",
+   "8 goes at the bottom."
+  ],
+  "answer": "b) 7/8 is the same as 7 ÷ 8.",
+  "pic": {
+   "fp": "hgzarf",
+   "make": [
+    [
+     "Take 7 paper circles for 8 friends. Cut each circle into 8 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        8
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Give each friend 1 part of each circle. The orange parts are for friend A.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        1,
+        8
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Count the orange parts. Put them on 1 circle. What fraction of a circle is it?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8,
+        "?"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "7 ÷ 8 means 7 wholes shared into 8 equal shares. Draw it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ],
+         [
+          8,
+          "1",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          7,
+          "?",
+          "o"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ],
+         [
+          7,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 share is less than 1 whole. Look at 8/7 and 1.14. Both are past 1.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 1,
+      "pts": [
+       [
+        1.1428571428571428,
+        "8/7 and 1.14",
+        "o"
+       ]
+      ],
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "shade": [
+       [
+        1,
+        2,
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the fractions. The top is how many wholes. The bottom is how many shares.",
+     {
+      "k": "cards",
+      "items": [
+       "8/7",
+       "7/8",
+       "0.78",
+       "1.14"
+      ],
+      "now": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Look at the decimal 0.78. 8 shares of 0.78 make 6.24. We need 7.",
+     {
+      "k": "cards",
+      "items": [
+       "8/7",
+       "7/8",
+       "0.78",
+       "1.14"
+      ],
+      "now": [
+       2
+      ]
+     }
+    ],
+    [
+     "So circle the one that shows 7 wholes shared into 8.",
+     {
+      "k": "cards",
+      "items": [
+       "8/7",
+       "7/8",
+       "0.78",
+       "1.14"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "1/2 = 1 ÷ 2 = 0.5. Same: true.",
+   "5/8 = 5 ÷ 8 = 0.625. It is less than 1, not 1.6: false.",
+   "2/5 = 2 ÷ 5 = 0.4. Same: true.",
+   "So 1/2 = 0.5 is True, 5/8 = 1.6 is False, 2/5 = 0.4 is True."
+  ],
+  "why": "A fraction is top ÷ bottom. When the top is smaller, it is less than 1.",
+  "say": [
+   "Divide the top by the bottom.",
+   "5/8 is less than 1."
+  ],
+  "answer": "1/2 = 1 ÷ 2 = 0.5: True. 5/8 = 1.6: False (it is 0.625). 2/5 = 0.4: True.",
+  "pic": {
+   "fp": "xj2vbk",
+   "make": [
+    [
+     "Fold 1 strip into 2 equal parts. Put a strip of tenths under it. Does 1/2 match 0.5?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        5,
+        10,
+        "0.5",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 5 eighths. Put 1 whole strip above it. The card says 1.6. Is 5/8 more than 1 whole?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1,
+        "1",
+        "n"
+       ],
+       [
+        5,
+        8,
+        "5/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 2 fifths. Put a strip of tenths under it. Does 2/5 match 0.4?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        5,
+        "2/5"
+       ],
+       [
+        4,
+        10,
+        "0.4",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1/2 is 1 ÷ 2. 1 whole is 10 tenths, and 10 tenths ÷ 2 = 5 tenths. Mark 1/2.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.5,
+       1,
+       1.5,
+       2
+      ],
+      "pts": [
+       [
+        0.5,
+        "1/2",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "5/8 is 5 ÷ 8. It is less than 1 whole. Mark 5/8. Now mark 1.6 from the card.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.5,
+       1,
+       1.5,
+       2
+      ],
+      "pts": [
+       [
+        0.625,
+        "5/8",
+        "o"
+       ],
+       [
+        1.6,
+        "1.6",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "2/5 is 2 ÷ 5. 2 wholes are 20 tenths, and 20 tenths ÷ 5 = 4 tenths. Mark 2/5.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.4,
+       1,
+       1.5,
+       2
+      ],
+      "pts": [
+       [
+        0.4,
+        "2/5",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True when the 2 numbers match. If not, circle False.",
+     {
+      "k": "tab",
+      "head": [
+       "fraction",
+       "number line",
+       "card"
+      ],
+      "rows": [
+       [
+        "1/2",
+        "0.5",
+        "0.5"
+       ],
+       [
+        "5/8",
+        "less than 1",
+        "1.6"
+       ],
+       [
+        "2/5",
+        "0.4",
+        "0.4"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We compare: how much pizza each friend gets.",
+  "steps": [
+   "4 friends share 3 pizzas: 3 ÷ 4 = 0.75 each.",
+   "5 friends share 4 pizzas: 4 ÷ 5 = 0.8 each.",
+   "Compare the tenths: 0.75 has 7 tenths. 0.8 has 8 tenths.",
+   "So 0.8 > 0.75. Each of the 5 friends gets more pizza."
+  ],
+  "why": "Each share is pizzas ÷ friends.",
+  "say": [
+   "3 ÷ 4 is 0.75.",
+   "4 ÷ 5 is 0.8.",
+   "0.8 is more than 0.75."
+  ],
+  "answer": "The 5 friends each get more pizza, because 0.8 > 0.75.",
+  "pic": {
+   "fp": "219fqo",
+   "make": [
+    [
+     "Take 3 paper pizzas. Cut each into 4 parts. Each of the 4 friends gets 1 part of each.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        1,
+        4
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Take 4 paper pizzas. Cut each into 5 parts. Each of the 5 friends gets 1 part of each.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        5,
+        null,
+        "g"
+       ],
+       [
+        1,
+        5,
+        null,
+        "g"
+       ],
+       [
+        1,
+        5,
+        null,
+        "g"
+       ],
+       [
+        1,
+        5,
+        null,
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Put 1 friend's parts together on 1 plate. Do it for both groups. Compare the empty parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        4,
+        "4 friends"
+       ],
+       [
+        4,
+        5,
+        "5 friends",
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 4 friends, 3 pizzas, 5 friends and 4 pizzas.",
+     {
+      "k": "story",
+      "nums": [
+       "4 friends",
+       "3 pizzas",
+       "5 friends",
+       "4 pizzas"
+      ],
+      "q": "Who gets more pizza each?"
+     }
+    ],
+    [
+     "3 pizzas shared by 4 friends: 3 ÷ 4 = 3/4. That is 0.75 of a pizza each.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          4,
+          "1 whole",
+          "n"
+         ],
+         [
+          4,
+          "1 whole",
+          "n"
+         ],
+         [
+          4,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          3,
+          "3/4",
+          "o"
+         ],
+         [
+          3,
+          "3/4",
+          "o"
+         ],
+         [
+          3,
+          "3/4",
+          "o"
+         ],
+         [
+          3,
+          "3/4",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 pizzas shared by 5 friends: 4 ÷ 5 = 4/5. That is 0.8 of a pizza each.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "wholes",
+        "parts": [
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ],
+         [
+          5,
+          "1 whole",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "shares",
+        "parts": [
+         [
+          4,
+          "4/5",
+          "g"
+         ],
+         [
+          4,
+          "4/5",
+          "g"
+         ],
+         [
+          4,
+          "4/5",
+          "g"
+         ],
+         [
+          4,
+          "4/5",
+          "g"
+         ],
+         [
+          4,
+          "4/5",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark both shares on a number line. 0.8 is the same as 0.80.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.05,
+      "lab": [
+       0,
+       0.75,
+       0.8,
+       1
+      ],
+      "pts": [
+       [
+        0.75,
+        "3/4",
+        "o"
+       ],
+       [
+        0.8,
+        "4/5",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write who has the share nearer to 1 pizza. Explain with the 2 decimals.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  }
 }

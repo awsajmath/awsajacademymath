@@ -356,5 +356,392 @@
    "45,210 − 18,635 = 26,575."
   ],
   "answer": "45,210 − 18,635 = 26,575."
+ },
+ "youdo-4": {
+  "goal": "We find: the division with a remainder of 2.",
+  "steps": [
+   "756 ÷ 4 = 189. The remainder is 0.",
+   "757 is 1 more: 189 r 1.",
+   "Each 1 more makes the remainder 1 more.",
+   "So 758 ÷ 4 = 189 r 2. Circle c)."
+  ],
+  "why": "758 is 2 more than 756, and 756 is a multiple of 4.",
+  "say": [
+   "756 has remainder 0.",
+   "1 more: remainder 1.",
+   "2 more: remainder 2."
+  ],
+  "answer": "c) 758 ÷ 4 = 189 r 2.",
+  "pic": {
+   "fp": "l7kqdl",
+   "make": [
+    [
+     "Share 756 into 4 groups: 189 in each. Nothing is left over.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "189"
+     }
+    ],
+    [
+     "Now share 757. It is 1 more. 1 counter is left over.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "189",
+      "left": 1
+     }
+    ],
+    [
+     "Put 1 more counter for 758, then 1 more for 759. Write what is left each time.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "756",
+        "0"
+       ],
+       [
+        "757",
+        "1"
+       ],
+       [
+        "758",
+        "?"
+       ],
+       [
+        "759",
+        "?"
+       ]
+      ],
+      "head": [
+       "number",
+       "left over"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "756 ÷ 4 = 189. The 4 parts are equal. The remainder is 0.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "756",
+        "n": [
+         4,
+         189,
+         "189"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 756 on a number line. Write its remainder over it: r 0.",
+     {
+      "k": "line",
+      "lo": 755,
+      "hi": 761,
+      "step": 1,
+      "lab": [
+       756,
+       757,
+       758,
+       759,
+       760
+      ],
+      "pts": [
+       [
+        756,
+        "r 0",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "757 is 1 more than 756. The remainder is 1 more too: r 1.",
+     {
+      "k": "line",
+      "lo": 755,
+      "hi": 761,
+      "step": 1,
+      "lab": [
+       756,
+       757,
+       758,
+       759,
+       760
+      ],
+      "pts": [
+       [
+        756,
+        "r 0",
+        "g"
+       ],
+       [
+        757,
+        "r 1",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "760 is the next number with remainder 0. It is 4 more than 756.",
+     {
+      "k": "line",
+      "lo": 755,
+      "hi": 761,
+      "step": 1,
+      "lab": [
+       756,
+       757,
+       758,
+       759,
+       760
+      ],
+      "pts": [
+       [
+        756,
+        "r 0",
+        "g"
+       ],
+       [
+        757,
+        "r 1",
+        "o"
+       ],
+       [
+        760,
+        "r 0",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count on from 757. Circle the division with remainder 2.",
+     [
+      {
+       "k": "line",
+       "lo": 755,
+       "hi": 761,
+       "step": 1,
+       "lab": [
+        756,
+        757,
+        758,
+        759,
+        760
+       ],
+       "pts": [
+        [
+         756,
+         "r 0",
+         "g"
+        ],
+        [
+         757,
+         "r 1",
+         "o"
+        ],
+        [
+         760,
+         "r 0",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 756 ÷ 4",
+        "b) 757 ÷ 4",
+        "c) 758 ÷ 4",
+        "d) 759 ÷ 4"
+       ],
+       "w": 2
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We explain: why 263 ÷ 3 = 86 r 5 is wrong.",
+  "steps": [
+   "Saad has 5 left over. 5 is more than 3.",
+   "1 more group of 3 fits. Add 1 to the 86 groups.",
+   "Take that group away from the 5 that are left.",
+   "So 86 + 1 = 87 and 5 − 3 = 2: 263 ÷ 3 = 87 r 2. The remainder must be less than 3."
+  ],
+  "why": "If the remainder is 3 or more, another group of 3 fits.",
+  "say": [
+   "5 is more than 3.",
+   "1 more group fits.",
+   "The remainder must be less than 3."
+  ],
+  "answer": "263 ÷ 3 = 87 r 2. The remainder must be less than 3.",
+  "pic": {
+   "fp": "mddceu",
+   "make": [
+    [
+     "Saad made 86 groups of 3 from 263 counters. Take the 5 counters that are left over.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5
+     }
+    ],
+    [
+     "Can you make 1 more group of 3? Yes. Now look at what is left over.",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 3,
+      "as": "dot",
+      "left": 2,
+      "names": [
+       "1 more group",
+       "left over"
+      ]
+     }
+    ],
+    [
+     "Try to make another group of 3 with the counters left over. There is a gap. You must stop.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 3,
+      "on": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Saad stops at 86 groups of 3. 86 × 3 = 258. From 258 to 263, 5 are left.",
+     {
+      "k": "line",
+      "lo": 257,
+      "hi": 265,
+      "step": 1,
+      "pts": [
+       [
+        258,
+        "86 × 3",
+        "g"
+       ],
+       [
+        263,
+        "263",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        258,
+        263,
+        "5 left",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "5 is more than 3. 1 more group of 3 fits. Jump 3 to 261.",
+     {
+      "k": "line",
+      "lo": 257,
+      "hi": 265,
+      "step": 1,
+      "pts": [
+       [
+        263,
+        "263",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        258,
+        261,
+        "1 more group"
+       ]
+      ]
+     }
+    ],
+    [
+     "One more jump lands on 264. That is past 263. No more groups fit.",
+     {
+      "k": "line",
+      "lo": 257,
+      "hi": 265,
+      "step": 1,
+      "pts": [
+       [
+        263,
+        "263",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        258,
+        261,
+        "3"
+       ],
+       [
+        261,
+        264,
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the groups: 86 and 1 more. Write what is left from 261 to 263.",
+     [
+      {
+       "k": "line",
+       "lo": 257,
+       "hi": 265,
+       "step": 1,
+       "pts": [
+        [
+         263,
+         "263",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         258,
+         261,
+         "1 more group"
+        ],
+        [
+         261,
+         263,
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "263 ÷ 3 = ? r ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

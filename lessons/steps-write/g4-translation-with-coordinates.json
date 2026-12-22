@@ -339,5 +339,1968 @@
    "35° is acute."
   ],
   "answer": "35° is acute."
+ },
+ "pre-1": {
+  "goal": "We decide: is a translation a slide, a flip or a turn?",
+  "steps": [
+   "A flip turns the shape over.",
+   "A turn spins the shape round.",
+   "A translation moves every corner the same way. The shape does not flip or turn.",
+   "So a translation is a slide."
+  ],
+  "why": "In a translation, every point moves the same distance the same way.",
+  "say": [
+   "Same size, same way up.",
+   "Every corner moves the same way."
+  ],
+  "answer": "A translation is a slide.",
+  "pic": {
+   "fp": "1bzj5or",
+   "see": [
+    [
+     "Here is a translation. Every corner moves 7 squares right. The shape stays the same way up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          8,
+          1
+         ],
+         [
+          10,
+          1
+         ],
+         [
+          10,
+          2
+         ],
+         [
+          9,
+          2
+         ],
+         [
+          9,
+          4
+         ],
+         [
+          8,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        3,
+        1,
+        10,
+        1
+       ],
+       [
+        1,
+        4,
+        8,
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Now compare. The green L is a flip. The purple L is a turn. Both point a new way.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "start"
+       },
+       {
+        "p": [
+         [
+          7,
+          1
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          6,
+          2
+         ],
+         [
+          5,
+          2
+         ],
+         [
+          5,
+          1
+         ]
+        ],
+        "c": "g",
+        "t": "flip"
+       },
+       {
+        "p": [
+         [
+          9,
+          3
+         ],
+         [
+          12,
+          3
+         ],
+         [
+          12,
+          2
+         ],
+         [
+          10,
+          2
+         ],
+         [
+          10,
+          1
+         ],
+         [
+          9,
+          1
+         ]
+        ],
+        "c": "p",
+        "t": "turn"
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the translation again. Did it turn over, spin round, or just move along? Write its name.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          8,
+          1
+         ],
+         [
+          10,
+          1
+         ],
+         [
+          10,
+          2
+         ],
+         [
+          9,
+          2
+         ],
+         [
+          9,
+          4
+         ],
+         [
+          8,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        3,
+        1,
+        10,
+        1
+       ],
+       [
+        1,
+        4,
+        8,
+        4
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We check: is Badr's new point right?",
+  "steps": [
+   "Right changes x. It does not change y.",
+   "x: 3 + 4 = 7. y stays 2.",
+   "Badr added 4 to y. That is 4 up, not 4 right.",
+   "So Badr's sentence is False. The new point is (7, 2)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Right changes x.",
+   "The height y stays the same."
+  ],
+  "answer": "False: the new point is (7, 2). Badr changed y.",
+  "pic": {
+   "fp": "3skabl",
+   "make": [
+    [
+     "Put a counter on (3, 2) on a floor grid. The first number is across, the second is up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide it 4 squares right. Count each square. This is the new point.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ],
+       [
+        7,
+        2,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        2,
+        6.6,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Put a purple counter on Badr's point, (3, 6). Is it in the same place?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ],
+       [
+        7,
+        2,
+        "?"
+       ],
+       [
+        3,
+        6,
+        "Badr",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        2,
+        6.6,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw (3, 2) on a grid.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw an arrow 4 squares right. Only the x-coordinate changes. The height stays the same.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        2,
+        7,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw how to get to Badr's point, (3, 6). Which way does the arrow go?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ],
+       [
+        3,
+        6,
+        "Badr (3, 6)",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        2,
+        7,
+        2
+       ],
+       [
+        3,
+        2,
+        3,
+        5.8
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "So compare the ends of the 2 arrows. Is Badr's point the new point? Circle True or False.",
+     "="
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the point where the move started.",
+  "steps": [
+   "Work backwards. Undo 5 right: go 5 left. 8 − 5 = 3.",
+   "Undo 2 up: go 2 down.",
+   "So y is 9 − 2 = 7. The point started at (3, 7)."
+  ],
+  "why": "To go back to the start, do the opposite moves.",
+  "say": [
+   "Undo right: go left.",
+   "Undo up: go down."
+  ],
+  "answer": "The point started at (3, 7).",
+  "pic": {
+   "fp": "ldiw4e",
+   "make": [
+    [
+     "Put a counter on (8, 9). This is the end of the move.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ]
+      ]
+     }
+    ],
+    [
+     "The move was 5 right. Undo it: slide the counter 5 left.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ],
+       [
+        3,
+        9,
+        "(3, 9)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        9,
+        3.3,
+        9
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.5,
+          8.5
+         ]
+        ],
+        "c": "y",
+        "t": "5 left"
+       }
+      ]
+     }
+    ],
+    [
+     "The move was 2 up. Undo it: slide the counter 2 down. This is the start.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ],
+       [
+        3,
+        9,
+        "",
+        "g"
+       ],
+       [
+        3,
+        7,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        9,
+        3.3,
+        9,
+        "5 left"
+       ],
+       [
+        3,
+        9,
+        3,
+        7.4,
+        "2 down"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "We know the end, not the start. Go backwards: do the opposite of each move.",
+     {
+      "k": "tab",
+      "head": [
+       "The move",
+       "Go back"
+      ],
+      "rows": [
+       [
+        "5 right",
+        "5 left"
+       ],
+       [
+        "2 up",
+        "2 down"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw (8, 9). Go 5 left. x is now 8 − 5 = 3.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        9,
+        3,
+        9,
+        "5 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "Then go 2 down. Now only y changes.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ],
+       [
+        3,
+        7,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        9,
+        3,
+        9,
+        "5 left"
+       ],
+       [
+        3,
+        9,
+        3,
+        7.4,
+        "2 down"
+       ]
+      ]
+     }
+    ],
+    [
+     "Check: go forward from the ? box. 5 right and 2 up must end at (8, 9).",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ],
+       [
+        3,
+        7,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        3.4,
+        7,
+        8,
+        7,
+        "5 right"
+       ],
+       [
+        8,
+        7,
+        8,
+        8.7,
+        "2 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read the point in the ? box. Write x first, then y.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "pts": [
+       [
+        8,
+        9,
+        "(8, 9)"
+       ],
+       [
+        3,
+        7,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-11": {
+  "goal": "We find: the new point after the translation.",
+  "steps": [
+   "Go 3 left: x changes. 8 − 3 = 5.",
+   "Go 4 down: y changes.",
+   "So the new y is 6 − 4 = 2. The new point is (5, 2): circle b)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Left changes x.",
+   "Down changes y."
+  ],
+  "answer": "The new point is b) (5, 2).",
+  "pic": {
+   "fp": "16c4gkh",
+   "make": [
+    [
+     "Put a counter on (8, 6) on a grid mat.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        8,
+        6,
+        "(8, 6)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide it 3 left. Count each square aloud. It stops at (5, 6).",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        8,
+        6,
+        "start"
+       ],
+       [
+        5,
+        6,
+        "(5, 6)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        6,
+        5,
+        6
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          6.5,
+          5.5
+         ]
+        ],
+        "c": "y",
+        "t": "3 left"
+       }
+      ]
+     }
+    ],
+    [
+     "Slide it 4 down. Count each square. This is the new point.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        8,
+        6,
+        "start"
+       ],
+       [
+        5,
+        2,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        6,
+        5,
+        6,
+        "3 left"
+       ],
+       [
+        5,
+        6,
+        5,
+        2.35,
+        "4 down"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 moves. Right or left changes x. Up or down changes y.",
+     {
+      "k": "tab",
+      "head": [
+       "Move",
+       "It changes"
+      ],
+      "rows": [
+       [
+        "3 left",
+        "x"
+       ],
+       [
+        "4 down",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw (8, 6). Draw an arrow 3 left. x is now 8 − 3 = 5.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        8,
+        6,
+        "(8, 6)"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        6,
+        5,
+        6,
+        "3 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "From there, draw an arrow 4 down. The new y is 6 − 4.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "pts": [
+       [
+        8,
+        6,
+        "(8, 6)"
+       ],
+       [
+        5,
+        2,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        8,
+        6,
+        5,
+        6,
+        "3 left"
+       ],
+       [
+        5,
+        6,
+        5,
+        2.35,
+        "4 down"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read the new point in the ? box. Find it in the choices and circle it.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        14
+       ],
+       "y": [
+        0,
+        7
+       ],
+       "pts": [
+        [
+         8,
+         6,
+         "(8, 6)"
+        ],
+        [
+         5,
+         2,
+         "?"
+        ]
+       ],
+       "arrows": [
+        [
+         8,
+         6,
+         5,
+         6,
+         "3 left"
+        ],
+        [
+         5,
+         6,
+         5,
+         2.35,
+         "4 down"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) (11, 2)",
+        "b) (5, 2)",
+        "c) (5, 10)",
+        "d) (2, 5)"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the new point after the translation.",
+  "steps": [
+   "Go 2 left: x changes. 4 − 2 = 2.",
+   "Go 3 up: y changes.",
+   "So the new y is 5 + 3 = 8. The new point is (2, 8): circle b)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Left changes x.",
+   "Up changes y."
+  ],
+  "answer": "The new point is b) (2, 8).",
+  "pic": {
+   "fp": "1ofrwhj",
+   "make": [
+    [
+     "Stand on (4, 5) on a floor grid: 4 across and 5 up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "pts": [
+       [
+        4,
+        5,
+        "(4, 5)"
+       ]
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        4,
+        0,
+        "4"
+       ],
+       [
+        4,
+        0,
+        4,
+        4.7,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 2 steps left. You are now on (2, 5).",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "pts": [
+       [
+        4,
+        5,
+        "(4, 5)"
+       ],
+       [
+        2,
+        5,
+        "(2, 5)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        4,
+        5,
+        2,
+        5
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 3 steps up. Which point do you stand on now?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "pts": [
+       [
+        4,
+        5,
+        "(4, 5)"
+       ],
+       [
+        2,
+        8,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        4,
+        5,
+        2,
+        5,
+        "2 left"
+       ],
+       [
+        2,
+        5,
+        2,
+        7.65,
+        "3 up"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 moves. Right or left changes x. Up or down changes y.",
+     {
+      "k": "tab",
+      "head": [
+       "Move",
+       "It changes"
+      ],
+      "rows": [
+       [
+        "2 left",
+        "x"
+       ],
+       [
+        "3 up",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw (4, 5). Draw an arrow 2 left. x is now 4 − 2 = 2.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "pts": [
+       [
+        4,
+        5,
+        "(4, 5)"
+       ]
+      ],
+      "arrows": [
+       [
+        4,
+        5,
+        2,
+        5,
+        "2 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "From there, draw an arrow 3 up. The new y is 5 + 3.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       9
+      ],
+      "pts": [
+       [
+        4,
+        5,
+        "(4, 5)"
+       ],
+       [
+        2,
+        8,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        4,
+        5,
+        2,
+        5,
+        "2 left"
+       ],
+       [
+        2,
+        5,
+        2,
+        7.65,
+        "3 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read the new point in the ? box. Find it in the choices and circle it.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        14
+       ],
+       "y": [
+        0,
+        9
+       ],
+       "pts": [
+        [
+         4,
+         5,
+         "(4, 5)"
+        ],
+        [
+         2,
+         8,
+         "?"
+        ]
+       ],
+       "arrows": [
+        [
+         4,
+         5,
+         2,
+         5,
+         "2 left"
+        ],
+        [
+         2,
+         5,
+         2,
+         7.65,
+         "3 up"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) (6, 8)",
+        "b) (2, 8)",
+        "c) (2, 2)",
+        "d) (7, 3)"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We explain: why Mona is wrong, and we find the new point.",
+  "steps": [
+   "Mona added 4 to x. That moves the point 4 right, not up.",
+   "Up changes y. x stays 6.",
+   "So the new y is 2 + 4 = 6. Up changes the y-coordinate, and the new point is (6, 6)."
+  ],
+  "why": "Up and down change y. Right and left change x.",
+  "say": [
+   "Up changes y.",
+   "x stays the same."
+  ],
+  "answer": "Up changes the y-coordinate. The new point is (6, 6).",
+  "pic": {
+   "fp": "ahpxqc",
+   "make": [
+    [
+     "Put a counter on (6, 2) on a grid mat. It is 6 across and 2 up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide it 4 squares up. Count each square. This is the new point.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ],
+       [
+        6,
+        6,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        6,
+        2,
+        6,
+        5.6,
+        "4 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a purple counter on Mona's point, (10, 2). Did Mona go up?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ],
+       [
+        6,
+        6,
+        "?"
+       ],
+       [
+        10,
+        2,
+        "Mona",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        6,
+        2,
+        6,
+        5.6,
+        "4 up"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw what Mona did: from (6, 2) to (10, 2). That arrow goes 4 right.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ],
+       [
+        10,
+        2,
+        "Mona",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        6,
+        2,
+        9.8,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          8.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw the real move, 4 up. The point gets higher. It does not go across.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ],
+       [
+        6,
+        6,
+        "?"
+       ],
+       [
+        10,
+        2,
+        "Mona",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        6,
+        2,
+        9.8,
+        2
+       ],
+       [
+        6,
+        2,
+        6,
+        5.6,
+        "4 up"
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          8.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Compare the 2 numbers. Which one changed when we went up: the first or the second?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "pts": [
+       [
+        6,
+        2,
+        "(6, 2)"
+       ],
+       [
+        6,
+        6,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        6,
+        2,
+        6,
+        5.6,
+        "4 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write which coordinate up changes. Then read and write the new point.",
+     "="
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We explain: why Ahmed is wrong, and we find the new point.",
+  "steps": [
+   "Ahmed added 5 to y. That moves the point 5 up, not right.",
+   "Right changes x. y stays 8.",
+   "So the new x is 3 + 5 = 8. Right changes the x-coordinate, and the new point is (8, 8)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Right changes x.",
+   "y stays the same."
+  ],
+  "answer": "Right changes the x-coordinate. The new point is (8, 8).",
+  "pic": {
+   "fp": "14fsg",
+   "make": [
+    [
+     "Put a counter on (3, 8) on a grid mat. It is 3 across and 8 up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide it 5 squares right. Count each square. This is the new point.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ],
+       [
+        8,
+        8,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        8,
+        7.4,
+        8
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          7.2
+         ]
+        ],
+        "c": "y",
+        "t": "5 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Put a purple counter on Ahmed's point, (3, 13). Did Ahmed go right?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ],
+       [
+        8,
+        8,
+        "?"
+       ],
+       [
+        3,
+        13,
+        "Ahmed",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        8,
+        7.4,
+        8
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          7.2
+         ]
+        ],
+        "c": "y",
+        "t": "5 right"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw what Ahmed did: from (3, 8) to (3, 13). That arrow goes 5 up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ],
+       [
+        3,
+        13,
+        "Ahmed",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        8,
+        3,
+        12.7,
+        "5 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now draw the real move, 5 right. The point goes across. Its height stays the same.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ],
+       [
+        8,
+        8,
+        "?"
+       ],
+       [
+        3,
+        13,
+        "Ahmed",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        8,
+        3,
+        12.7,
+        "5 up"
+       ],
+       [
+        3,
+        8,
+        7.4,
+        8
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          7.2
+         ]
+        ],
+        "c": "y",
+        "t": "5 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Compare the 2 numbers. Which one changed when we went right: the first or the second?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       14
+      ],
+      "step": 1,
+      "pts": [
+       [
+        3,
+        8,
+        "(3, 8)"
+       ],
+       [
+        8,
+        8,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        3,
+        8,
+        7.4,
+        8
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          5.0,
+          7.2
+         ]
+        ],
+        "c": "y",
+        "t": "5 right"
+       }
+      ]
+     }
+    ],
+    [
+     "So write which coordinate right changes. Then read and write the new point.",
+     "="
+    ]
+   ]
+  }
  }
 }

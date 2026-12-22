@@ -330,5 +330,541 @@
    "42 ÷ 6 = 7."
   ],
   "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many."
+ },
+ "youdo-3": {
+  "goal": "We find: how many times as much the jacket costs.",
+  "steps": [
+   "The shirt costs QR 8. The jacket costs QR 56.",
+   "Ask: how many 8s make 56?",
+   "Divide the big price by the small price.",
+   "So 56 ÷ 8 = 7. The jacket costs 7 times as much. Circle b)."
+  ],
+  "why": "Times as much means how many copies of the small one make the big one.",
+  "say": [
+   "How many 8s make 56?",
+   "56 ÷ 8 = 7.",
+   "7 times as much."
+  ],
+  "answer": "b) The jacket costs 7 times as much as the shirt.",
+  "pic": {
+   "fp": "1tgmrb3",
+   "make": [
+    [
+     "Build the shirt: 1 row of 8 cubes.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "as": "cube"
+     }
+    ],
+    [
+     "Build the jacket: 56 cubes. Make rows of 8 under each other.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 8,
+      "top": "jacket: 56",
+      "as": "cube"
+     }
+    ],
+    [
+     "Put the shirt row on the first jacket row. How many shirt rows make the jacket?",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 8,
+      "top": "jacket: 56",
+      "hr": [
+       0
+      ],
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 8 and QR 56.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 8",
+       "QR 56"
+      ],
+      "q": "How many times as much is the jacket?"
+     }
+    ],
+    [
+     "Draw a short bar for the shirt and a long bar for the jacket.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "shirt",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "jacket",
+        "parts": [
+         [
+          56,
+          "56",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the jacket bar into parts as long as the shirt bar: parts of 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "shirt",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "jacket",
+        "n": [
+         7,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the parts of 8. Circle the card with that many times.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "shirt",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "jacket",
+        "n": [
+         7,
+         8,
+         "8",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          6,
+          "? times 8"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We check: does Bilal have 24 times as many as Ali?",
+  "steps": [
+   "How many more? 32 − 8 = 24. This is 24 more.",
+   "How many times as many? 32 ÷ 8 = 4.",
+   "Khawla used the number for how many more.",
+   "So it is False. Bilal has 4 times as many, not 24 times."
+  ],
+  "why": "More means the extra part. Times as many means how many copies.",
+  "say": [
+   "24 is how many more.",
+   "32 ÷ 8 = 4.",
+   "Bilal has 4 times as many."
+  ],
+  "answer": "False. Bilal has 24 more, and 4 times as many.",
+  "pic": {
+   "fp": "12d00ku",
+   "make": [
+    [
+     "Build a row of 8 cubes for Ali.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "as": "cube"
+     }
+    ],
+    [
+     "Build 32 cubes for Bilal in rows of 8. How many of Ali's rows is that?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 8,
+      "top": "Bilal: 32",
+      "as": "cube"
+     }
+    ],
+    [
+     "Take away 1 row, the same as Ali. Count the other cubes. This is how many more.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 8,
+      "top": "Bilal: 32",
+      "xo": 8,
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 32 marbles, 8 and 24 times.",
+     {
+      "k": "story",
+      "nums": [
+       "32 marbles",
+       "8",
+       "24 times"
+      ],
+      "q": "Is it true: 24 times as many?"
+     }
+    ],
+    [
+     "Draw a bar for Ali: 8. Draw a bar for Bilal: 32.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Bilal",
+        "parts": [
+         [
+          32,
+          "32",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Khawla did 32 − 8 = 24. This is the extra part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Bilal",
+        "parts": [
+         [
+          8,
+          "8",
+          "w"
+         ],
+         [
+          24,
+          "24 more",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Times as many: cut the bar into copies of 8. How many copies?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Bilal",
+        "n": [
+         4,
+         8,
+         "8",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "? times 8"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look at both pictures. Is 24 \"times as many\"? Circle True or False.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Bilal",
+        "parts": [
+         [
+          8,
+          "8",
+          "w"
+         ],
+         [
+          24,
+          "24 more",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Bilal",
+        "n": [
+         4,
+         8,
+         "8",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "? times 8"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many more pounds, and how many times as heavy.",
+  "steps": [
+   "The dog weighs 48 pounds. The cat weighs 6 pounds.",
+   "How many more? Subtract 6 from 48.",
+   "How many times? Divide 48 by 6.",
+   "So 48 − 6 = 42 pounds more, and 48 ÷ 6 = 8 times as heavy."
+  ],
+  "why": "More is the extra part. Times is how many copies.",
+  "say": [
+   "More: I subtract.",
+   "Times: I divide.",
+   "42 more, 8 times as heavy."
+  ],
+  "answer": "The dog weighs 42 pounds more. It is 8 times as heavy as the cat.",
+  "pic": {
+   "fp": "1ep1v5w",
+   "make": [
+    [
+     "Build a row of 6 cubes for the cat.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "cube"
+     }
+    ],
+    [
+     "Build 48 cubes for the dog in rows of 6.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 6,
+      "top": "dog: 48",
+      "as": "cube"
+     }
+    ],
+    [
+     "Times: how many cat rows make the dog?",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 6,
+      "top": "dog: 48",
+      "hr": [
+       0
+      ],
+      "as": "cube"
+     }
+    ],
+    [
+     "More: take away 6, the same as the cat. How many cubes are left?",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 6,
+      "top": "48 − 6 = ?",
+      "xo": 6,
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 48 pounds and 6 pounds.",
+     {
+      "k": "story",
+      "nums": [
+       "48 pounds",
+       "6 pounds"
+      ],
+      "q": "How many more? How many times as heavy?"
+     }
+    ],
+    [
+     "Draw a bar for the cat: 6. Draw a bar for the dog: 48.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "cat",
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "dog",
+        "parts": [
+         [
+          48,
+          "48",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "How many more? Look at the extra part of the dog bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "cat",
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "dog",
+        "parts": [
+         [
+          6,
+          "6",
+          "w"
+         ],
+         [
+          42,
+          "? more",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "How many times? Cut the dog bar into parts of 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "cat",
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "dog",
+        "n": [
+         8,
+         6,
+         "6",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "? times 6"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write 2 answers: how many more, and how many times as heavy.",
+     {
+      "k": "eq",
+      "rows": [
+       "48 − 6 = ?",
+       "48 ÷ 6 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }
