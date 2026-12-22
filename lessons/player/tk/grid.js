@@ -520,6 +520,7 @@
     },
     demo(ctx, P) {
       if (!ctx.start) return null; const q = this.demoOld(ctx, P), t = String(P && P.text || ''), one = oneShape(), no = /cut.?out|\bpond\b|corner/i.test(t) || /^\W*(?:false|no)\b/i.test(window.AwsajArr ? window.AwsajArr.words(P).at || '' : '');
+      if (q && /perimeter/i.test(t)) { let b = null; try { b = POLY.plan(P); } catch (e) { b = null; } if (b && b.kind === 'perim') return b; }      // the bigger picture
       if (q && !no && (!shapesNow().length || one && one.s.rect && !(one.s.fl && one.s.fl.length > 1) && !/\bA \+ B|each part|split/i.test(t))) { q.steps.forEach((x, i) => { x.anim = c => this.moves(c, i); }); return q; }
       let pl = null; try { pl = POLY.plan(P); } catch (e) { pl = null; } if (pl) return pl;
       // a plain fact ("5 × 4 ="): rows of squares
