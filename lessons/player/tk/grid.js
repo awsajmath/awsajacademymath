@@ -216,6 +216,8 @@
     });
     const NM = out.filter(s => s.name).map(s => s.name); if (new Set(NM).size !== NM.length) out.forEach(s => { s.name = null; });
     if (out.some(s => s.cells && !s.blank)) for (let i = out.length - 1; i >= 0; i--) if (out[i].blank && out[i].cells.length > 11) out.splice(i, 1);
+    // the key ("this is 1 square unit") is not one of the shapes
+    if (/(\bis|=)\s*1 square/i.test(el.textContent)) { const one = s => s.cells && s.cells.length === 1; if (out.some(s => !one(s))) for (let i = out.length - 1; i >= 0; i--) if (one(out[i])) out.splice(i, 1); }
     out.forEach(S => { if (!S.v) return; const n = S.v.length; if (!S.len) S.len = S.v.map((p, i) => { const q = S.v[(i + 1) % n]; return rnd(Math.hypot(q[0] - p[0], q[1] - p[1])); }); if (!S.giv) S.giv = Array(n).fill(false); if (!S.miss) S.miss = Array(n).fill(null); S.ax = axisV(S.v); S.rect = n === 4 && S.ax; S.A = areaOf(S.v); if (S.rect) { S.C = Math.max(...S.v.map(p => p[0])) - Math.min(...S.v.map(p => p[0])); S.R = Math.max(...S.v.map(p => p[1])) - Math.min(...S.v.map(p => p[1])); } });
     return out;
   };
@@ -438,7 +440,7 @@
     /* 10 a missing side of a rectangle from its area */
     const ag = t.match(/area (?:is|of|=) (\d+)/i);
     if (ag && s.rect && near(+ag[1], A) && /missing|find the (?:side|width|length)|how (?:wide|long)/i.test(t)) {
-      const b = [s.R, s.C].find(x => V.length && V.includes(x) && (t.match(/\d+/g) || []).map(Number).includes(rnd(A / x))) ; if (!b) return null; const a = rnd(A / b), k = s.R === a ? s : Object.assign({}, s, { v: [[0, 0], [b, 0], [b, a], [0, a]] });
+      const b = [s.R, s.C].find(x => V.length && V.includes(x) && (t.replace(/\[[^\]]*\]/g, ' ').match(/\d+/g) || []).map(Number).includes(rnd(A / x))) ; if (!b) return null; const a = rnd(A / b), k = s.R === a ? s : Object.assign({}, s, { v: [[0, 0], [b, 0], [b, a], [0, a]] });
       return mk('side', d => `${E.g(a)}${E.op('×')}${E.a(b, d)}<span class="eq-op">=</span>${E.g(fm(A))}`, [{ say: `The area is ${spn('y', fm(A))} ${sq}. One side is ${spn('y', a)}.`, D: D({ v: k.v, gr: true, el: [{ t: '?', k: 'q' }, null, null, { t: String(a), k: 'y' }] }), mv: [['in', 'el']] }, { say: `${a} rows make ${fm(A)}. How many squares are in each row?<br>${a} × ? = ${fm(A)}`, D: D({ v: k.v, gr: true, rows: a, el: [{ t: '?', k: 'q' }, null, null, { t: String(a), k: 'y' }] }), mv: [['pop', 'rw', { gap: Math.min(100, 2400 / A) }]] },
         { say: `${fm(A)} ÷ ${a} = ${spn('a', b)}. The side is ${spn('a', b)}${un}.` + E.end(`Check: ${a} × ${b} = ${fm(A)}.`, 'Area divided by one side.'), D: D({ v: k.v, gr: true, rows: a, el: [{ t: fm(b) + un, k: 'a' }, null, null, { t: String(a), k: 'y' }] }), mv: [['in', 'el0.']] }]);
     }

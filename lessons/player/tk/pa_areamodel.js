@@ -220,6 +220,7 @@
     hideAnswer(cfg, A) {
       if (cfg.mode === 'divide' || cfg.mode === 'fraction') return cfg;
       const a = num(cfg.a), b = num(cfg.b); if (!(a > 0 && b > 0) || !Number.isInteger(a) || !Number.isInteger(b)) return cfg;
+      if (A.vals.includes(a * b)) return cfg;      // the area is what the problem asks for
       if (A.hit(a) && b <= 99) return { k: cfg.k, mode: 'divide', area: a * b, b, a: '?', answer: a };
       if (A.hit(b) && a <= 99) return { k: cfg.k, mode: 'divide', area: a * b, b: a, a: '?', answer: b };
       return cfg;

@@ -194,7 +194,7 @@
     // (the counters are there to count: their number is written only once the total is shown)
     shows(ctx) { const s = ctx.s; if (s.D && ctx.mode === 'show') return window.AwsajArr.words1(ctx).flatMap(t => (t.match(/\d[\d,]*/g) || []).map(x => x.replace(/,/g, ''))); if (s.big) return def.read(ctx).filter(it => ctx.shown(it.k)).map(it => it.val); const out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
     // a total that is the problem's answer (not one it gives) becomes a "?"
-    hideAnswer(cfg, A) { if (cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
+    hideAnswer(cfg, A) { if (!cfg.remainder && cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
     // a ÷ problem whose set-up misses its numbers (26 ÷ 4 loaded as 6 groups of 4): share a between b plates (TOOLS_HANDOFF job 2)
     fromSum(c, ex) {
       if (ex.op !== '/' || !Number.isInteger(ex.a) || !Number.isInteger(ex.b) || ex.b < 1 || ex.a < 1 || ex.a > 120 || ex.b > 20) return null;

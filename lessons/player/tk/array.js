@@ -69,6 +69,10 @@
   const nf = x => { const v = parseFloat(String(x).replace(/,/g, '')); return Number.isFinite(v) ? v : NaN; };
   const SGN = { '×': '*', x: '*', '*': '*', '·': '*', '÷': '/', '+': '+', '−': '-', '-': '-', '–': '-' };
   const calc = (a, op, b) => op === '*' ? a * b : op === '/' ? a / b : op === '+' ? a + b : a - b;
+  // a hidden side is only worked out when the words give the total and the other side ("40 cakes in boxes of 10")
+  ARR.asks = (S, P) => { const v = S.rev || {}; if (v.r && v.c || !v.r && !v.c || near(S.r, S.c) && /square number/i.test(ARR.words(P).t)) return true; const g = TK.numsIn(ARR.words(P).t.replace(/\[[^\]]*\]/g, ' ')); return g.some(x => near(x, S.r * S.c)) && g.some(x => near(x, v.r ? S.r : S.c)); };
+  // the PDF view shows the sheet's box: its empty boxes hold no answers; the same problem on the slide does
+  ARR.twin = el => { if (el.closest && el.closest('#stage')) return null; const k = x => { const c = x.cloneNode(true); c.querySelectorAll('.answer, .a, .num, .badge, .stars, svg, .jbox, .sbox').forEach(y => y.remove()); return c.textContent.replace(/[^a-z0-9×÷+−=/?]/gi, '').toLowerCase(); }, t = k(el); return t.length > 8 && [...document.querySelectorAll('#stage .ylist > li, #stage .wcell, #stage .acell, #stage .ccell, #stage .ecell')].find(x => { const u = k(x); return u === t || u.length > 12 && (t.startsWith(u) || u.startsWith(t)) && Math.abs(t.length - u.length) < 12; }) || null; };
   ARR.words = P => {
     let el = null; try { el = TK.probEl(); } catch (e) { /* */ }
     const flat = x => String(x || '').replace(/[‘’`]/g, "'").replace(/(\d)\s*(cm|mm|km|m|in|ft|yd)(?=\d)/g, '$1 $2 ').replace(/([a-z²³)\]])([.?!:])(?=\d|[A-Z])/g, '$1$2 ').replace(/→\s*(?=[×÷+−])/g, ' ').replace(/([×÷+−]\s*\d+)\s*→\s*(?=\?|\[|□|_)/g, '$1 = ').replace(/=\s*\?/g, '= [?]').replace(/[□▢]|_{2,}/g, ' [?] ').replace(/\s+/g, ' ').trim();
@@ -76,9 +80,10 @@
     const same = z => String(z || '').replace(/\s+/g, '').slice(0, 24);
     let own = true; try { own = !P.text || same(TK.textOf(el)) === same(P.text); } catch (e) { /* */ }
     if (!own) return { t: flat(P.text), at: '', el: null };
+    const tw = !el.querySelector('.answer, .a') && !el.querySelector('.jbox[data-an]') ? ARR.twin(el) : null; if (tw) el = tw;
     const c = el.cloneNode(true), sec = el.closest && el.closest('section'), one = sec && sec !== el && sec.querySelectorAll('.wcell, .acell, .ccell, .ecell, .ylist > li').length <= 1;
     const A = el.querySelector('.answer, .a') || (one ? sec.querySelector('.answer') : null), at = A ? flat(TK.textOf(A, true)).replace(/^\s*Answer\s*:?\s*/i, '') : '';
-    c.querySelectorAll('.bar, .wtag, .st, .answer, .a, .badge').forEach(x => x.remove());
+    c.querySelectorAll('.bar, .wtag, .st, .answer, .a, .badge, .num, .stars').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.replaceWith(document.createTextNode(' [' + (x.getAttribute('data-an') || '?') + '] ')); });
     c.querySelectorAll('.spick, .sch').forEach(x => { x.before(document.createTextNode(' | ')); x.after(document.createTextNode(' | ')); });
     return { t: flat(TK.textOf(c, false, true)), at, el };
@@ -751,7 +756,7 @@
     demo(ctx, P) {
       if (!ctx.start) return null; const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c;
       let G = null; try { G = ARR.goal(P, R, C, R * C); } catch (e) { G = null; }
-      return (G && ARR.plan(G, { look: G.kind === 'area' ? 'tiles' : 'dots', split: S0.split })) || (G || ARR.known(P) ? null : arrDemo(ctx, P));
+      return (G && ARR.plan(G, { look: G.kind === 'area' ? 'tiles' : 'dots', split: S0.split })) || (G || ARR.known(P) || !ARR.asks(S0, P) ? null : arrDemo(ctx, P));
     },
     // the array is the wrong size for its problem: the problem's own rows and columns (5 + 5 + 5 on a 2 by 10 array)
     fromProb(cfg, P) { return ARR.fitCfg(cfg, P); },
@@ -812,6 +817,7 @@
     hideAnswer(cfg, A) {
       const r = num(cfg.rows, NaN), c = num(cfg.cols, NaN);
       if (Number.isFinite(r) && Number.isFinite(c) && cfg.total == null) cfg.total = r * c;
+      if (A.hit(r * c)) return cfg;      // the total is asked: the rows and columns are what the picture shows
       if (Number.isFinite(r) && A.hit(r)) cfg.rows = '?'; else if (Number.isFinite(c) && A.hit(c)) cfg.cols = '?';
       return cfg;
     },

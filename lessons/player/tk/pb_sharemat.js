@@ -170,7 +170,7 @@
     // a total that is the problem's answer: the pile becomes a bag ("?"), dealt from and counted
     hideAnswer(cfg, A) {
       const m = String(cfg.mode || 'share').toLowerCase(), tv = cfg.total != null ? cfg.total : cfg.n;
-      if (m === 'share' && tv != null && A.hit(tv)) { const g = int(cfg.groups, 2); delete cfg.n; cfg.total = '?'; if (cfg.answer == null || A.hit(cfg.answer)) cfg.answer = Math.round(int(tv, 0) / Math.max(1, g)); }
+      if (m === 'share' && !cfg.pairs && tv != null && A.hit(tv)) { const g = int(cfg.groups, 2); delete cfg.n; cfg.total = '?'; if (cfg.answer == null || A.hit(cfg.answer)) cfg.answer = Math.round(int(tv, 0) / Math.max(1, g)); }
       return cfg;
     },
     setT(s, v) { s.it = []; s.nid = 0; s.T = v; for (let i = 0; i < v; i++) s.it.push({ id: s.nid++, loc: -1 }); s.hoops = 0; s.turn = 0; s.ans = null; s.col = {}; s.rev = {}; s.all = false; },

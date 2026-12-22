@@ -149,6 +149,12 @@
     if ((mx + nx * 10 - cx) ** 2 + (my + ny * 10 - cy) ** 2 < (mx - cx) ** 2 + (my - cy) ** 2) { nx = -nx; ny = -ny; }
     return [nx, ny];
   }
+  // two short sides meet in a notch: the second one's number goes inside the shape, so the two numbers are not on top of each other
+  function sideN(P, i, sp) {
+    const n = P.length, N = outN(P, i), a = P[i], b = P[(i + 1) % n], z = P[(i + n - 1) % n]; if (n < 5 || len(a, b) > sp * 1.3 || len(z, a) > sp * 1.3) return N;
+    const mz = outN(P, (i + n - 1) % n), at = [(z[0] + a[0]) / 2 + mz[0] * sp * 0.6, (z[1] + a[1]) / 2 + mz[1] * sp * 0.6], me = [(a[0] + b[0]) / 2 + N[0] * sp * 0.6, (a[1] + b[1]) / 2 + N[1] * sp * 0.6];
+    return len(at, me) < sp * 0.7 ? [-N[0], -N[1]] : N;
+  }
   // a corner's outward unit direction (between its 2 sides, away from the inside)
   function outC(P, i) {
     const n = P.length, q = P[i], a = P[(i + n - 1) % n], b = P[(i + 1) % n];
@@ -259,8 +265,8 @@
       (D.ra || []).forEach((i, k) => { o += grp('ra' + i, raG(P, i, C.ge, sp * 0.3), { pop: true, seq: k }); });
       (D.ticks || []).forEach(t => { o += grp('tk' + t.s, tickG(P[t.s], P[(t.s + 1) % P.length], t.k, colk(t.c), sp), { pop: true, seq: t.seq || 0 }); });
       (D.par || []).forEach(t => { o += grp('pa' + t.s, chevG(P[t.s], P[(t.s + 1) % P.length], t.k, colk(t.c), sp), { pop: true, seq: t.seq || 0 }); });
-      (D.hops || []).forEach(h => { const a = b0.pts[h.s], b = b0.pts[(h.s + 1) % b0.pts.length], L = Math.round(len(a, b)); o += hopsG('h' + h.s, P[h.s], P[(h.s + 1) % P.length], L, colk(h.c), outN(P, h.s), sp, h.seq || 0); });
-      (D.lens || []).forEach(l => { const a = P[l.s], b = P[(l.s + 1) % P.length], nr = outN(P, l.s), d = sp * 0.62 + 4, mx = (a[0] + b[0]) / 2 + nr[0] * d, my = (a[1] + b[1]) / 2 + nr[1] * d, sz = clamp(sp * 0.48, 20, 31);
+      (D.hops || []).forEach(h => { const a = b0.pts[h.s], b = b0.pts[(h.s + 1) % b0.pts.length], L = Math.round(len(a, b)); o += hopsG('h' + h.s, P[h.s], P[(h.s + 1) % P.length], L, colk(h.c), sideN(P, h.s, sp), sp, h.seq || 0); });
+      (D.lens || []).forEach(l => { const a = P[l.s], b = P[(l.s + 1) % P.length], nr = sideN(P, l.s, sp), d = sp * 0.62 + 4, mx = (a[0] + b[0]) / 2 + nr[0] * d, my = (a[1] + b[1]) / 2 + nr[1] * d, sz = clamp(sp * 0.48, 20, 31);
         o += grp('l' + l.s, chipG(mx, my, String(l.t), l.c === 'g' ? C.g : C.o, l.c === 'g' ? C.ge : C.oe, { sz, h: sz * 1.55 }), { pop: true, seq: l.seq || 0 }); });
       (D.snum || []).forEach((s, k) => { if (s >= ns) return; const a = P[s], b = P[(s + 1) % P.length]; o += grp('sn' + s, numDot((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, String(k + 1), C.ot, clamp(sp * 0.36, 14, 24)), { pop: true, seq: k }); });
       (D.cnum || []).forEach((i, k) => { const q = P[i], d = outC(P, i), r = clamp(sp * 0.37, 12, 24), oc = D.cc === 'o';
@@ -848,7 +854,7 @@
     B.bands.forEach(b => { const cn = corners(b.pts); if (cn.length < 3) return; const P = cn.map(g.P);
       const lens = !pt ? (s.ar[b.id] || (all && s.show.includes('perimeter'))) : !!(B.len && B.len[b.id]);
       const nums = !pt ? !lens && (s.lab[b.id] || all) : !!B.lab[b.id];
-      P.forEach((a, i) => { const q = P[(i + 1) % P.length], L = len(cn[i], cn[(i + 1) % cn.length]), nr = outN(P, i), mx = (a[0] + q[0]) / 2, my = (a[1] + q[1]) / 2;
+      P.forEach((a, i) => { const q = P[(i + 1) % P.length], L = len(cn[i], cn[(i + 1) % cn.length]), nr = sideN(P, i, sp), mx = (a[0] + q[0]) / 2, my = (a[1] + q[1]) / 2;
         if (lens && whole(L)) { const sz = clamp(sp * 0.48, 20, 31), d = sp * 0.62 + 4; o += `<g class="gbx-lab" pointer-events="none">${chipG(mx + nr[0] * d, my + nr[1] * d, String(Math.round(L)), i % 2 ? C.g : C.o, i % 2 ? C.ge : C.oe, { sz, h: sz * 1.55 })}</g>`; }
         else if (nums) o += `<g class="gbx-lab" pointer-events="none">${numDot(mx, my, String(i + 1), C.ot, clamp(sp * 0.36, 14, 24))}</g>`; });
       if ((!pt && (s.show.includes('angles') || all)) || (pt && B.ra)) cn.forEach((q, i) => { if (rightAt(cn, i)) o += `<g class="gbx-ra" pointer-events="none">${raG(P, i, C.ge, sp * 0.3)}</g>`; });
