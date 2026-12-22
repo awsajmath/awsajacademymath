@@ -10741,28 +10741,14 @@
      }
     },
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 10,
-     "step": 1,
-     "labels": "all",
-     "jumps": [
-      [
-       0,
-       5,
-       "+5"
-      ],
-      [
-       5,
-       7,
-       "+2"
-      ],
-      [
-       7,
-       9,
-       "+2"
-      ]
-     ]
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      2,
+      2
+     ],
+     "answer": 9
     }
    ]
   },
@@ -20890,9 +20876,62 @@
    "post": "<h4>Introduce</h4><p>In this problem we choose 9 × 10.</p><h4>Teaching point</h4><p>9 grou",
    "add": [
     {
-     "k": "bundles",
-     "tens": 9,
-     "ones": 0
+     "k": "datatable",
+     "cols": [
+      "Number"
+     ],
+     "rows": [
+      "1 ten",
+      "5 tens",
+      "9 tens"
+     ],
+     "data": [
+      [
+       "10"
+      ],
+      [
+       "50"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Tens",
+     "work": {
+      "do": "table",
+      "head": [
+       "Tens",
+       "Number"
+      ],
+      "rows": [
+       [
+        "1 ten",
+        "10"
+       ],
+       [
+        "5 tens",
+        "50"
+       ],
+       [
+        "9 tens",
+        "90@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "9 × 10 is 9 groups of 10. 1 ten is {10}.",
+       "Count in 10s. 5 tens are |50|.",
+       "60, 70, 80, 90. 9 × 10 = [90]. Circle 90. // 9 groups of 10 are 9 tens. // *9* tens are *90*."
+      ],
+      "eq": [
+       "9 × 10 =",
+       "90"
+      ]
+     }
     }
    ]
   },
@@ -21935,28 +21974,62 @@
      "answer": 700
     },
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 1000,
-     "step": 50,
-     "labels": [
-      0,
-      450,
-      700,
-      1000
+     "k": "datatable",
+     "cols": [
+      "mL"
      ],
-     "jumps": [
+     "rows": [
+      "jug A",
+      "jug B",
+      "in all"
+     ],
+     "data": [
       [
-       0,
-       450,
-       "A 450"
+       "450 mL"
       ],
       [
-       450,
-       700,
-       "+250"
+       "250 mL"
+      ],
+      [
+       "?"
       ]
-     ]
+     ],
+     "corner": "Jug",
+     "work": {
+      "do": "table",
+      "head": [
+       "Jug",
+       "mL"
+      ],
+      "rows": [
+       [
+        "jug A",
+        "450 mL"
+       ],
+       [
+        "jug B",
+        "250 mL"
+       ],
+       [
+        "in all",
+        "700 mL@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Jug A has {450 mL}.",
+       "Jug B has |250 mL|. Pour A into B, so add.",
+       "450 + 250 = 700. There are [700 mL] in all. // Pouring together means add. // The total is *700 mL*."
+      ],
+      "eq": [
+       "450 + 250 =",
+       "700 mL"
+      ]
+     }
     }
    ]
   }
@@ -23447,18 +23520,62 @@
    "post": "<h4>Introduce</h4><p>In this problem we read a jug.</p><h4>Teaching point</h4><p>Each long",
    "add": [
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 500,
-     "step": 100,
-     "labels": "all",
-     "marks": [
-      {
-       "at": 300,
-       "show": "?",
-       "answer": 300
-      }
-     ]
+     "k": "datatable",
+     "cols": [
+      "mL"
+     ],
+     "rows": [
+      "1 mark",
+      "2 marks",
+      "3 marks"
+     ],
+     "data": [
+      [
+       "100 mL"
+      ],
+      [
+       "200 mL"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Long marks",
+     "work": {
+      "do": "table",
+      "head": [
+       "Long marks",
+       "mL"
+      ],
+      "rows": [
+       [
+        "1 mark",
+        "100 mL"
+       ],
+       [
+        "2 marks",
+        "200 mL"
+       ],
+       [
+        "3 marks",
+        "300 mL@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Each long mark is {100 mL} more.",
+       "The water is at the 3rd long mark. Count in 100s: |100, 200|.",
+       "100, 200, 300. The water is at [300 mL]. // Each long mark adds 100 mL. // The jug has *300 mL*."
+      ],
+      "eq": [
+       "The jug:",
+       "300 mL"
+      ]
+     }
     }
    ]
   },
@@ -23468,18 +23585,62 @@
    "post": "<h4>Introduce</h4><p>In this problem the water is between 2 labels.</p><h4>Teaching point<",
    "add": [
     {
-     "k": "numberline",
-     "from": 200,
-     "to": 300,
-     "step": 50,
-     "labels": "ends",
-     "marks": [
-      {
-       "at": 250,
-       "show": "?",
-       "answer": 250
-      }
-     ]
+     "k": "datatable",
+     "cols": [
+      "mL"
+     ],
+     "rows": [
+      "mark under the water",
+      "half a space",
+      "the water"
+     ],
+     "data": [
+      [
+       "200 mL"
+      ],
+      [
+       "50 mL"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "On the jug",
+     "work": {
+      "do": "table",
+      "head": [
+       "On the jug",
+       "mL"
+      ],
+      "rows": [
+       [
+        "mark under the water",
+        "200 mL"
+       ],
+       [
+        "half a space",
+        "50 mL"
+       ],
+       [
+        "the water",
+        "250 mL@1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "The water is above {200 mL}.",
+       "It is halfway to 300 mL. A space is 100 mL. Half is |50 mL|.",
+       "200 + 50 = 250. The water is at [250 mL]. // Halfway from 200 to 300 is 50 more. // The jug has *250 mL*."
+      ],
+      "eq": [
+       "The jug:",
+       "250 mL"
+      ]
+     }
     }
    ]
   },
@@ -23489,18 +23650,70 @@
    "post": "<h4>Introduce</h4><p>In this problem we read a jug.</p><h4>Teaching point</h4><p>The water",
    "add": [
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 500,
-     "step": 100,
-     "labels": "all",
-     "marks": [
-      {
-       "at": 400,
-       "show": "?",
-       "answer": 400
-      }
-     ]
+     "k": "datatable",
+     "cols": [
+      "mL"
+     ],
+     "rows": [
+      "1 mark",
+      "2 marks",
+      "3 marks",
+      "4 marks"
+     ],
+     "data": [
+      [
+       "100 mL"
+      ],
+      [
+       "200 mL"
+      ],
+      [
+       "300 mL"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Long marks",
+     "work": {
+      "do": "table",
+      "head": [
+       "Long marks",
+       "mL"
+      ],
+      "rows": [
+       [
+        "1 mark",
+        "100 mL"
+       ],
+       [
+        "2 marks",
+        "200 mL"
+       ],
+       [
+        "3 marks",
+        "300 mL"
+       ],
+       [
+        "4 marks",
+        "400 mL@1"
+       ]
+      ],
+      "hl": [
+       0,
+       2,
+       3
+      ],
+      "say": [
+       "Each long mark is {100 mL} more.",
+       "The water is at the 4th long mark. Count in 100s: |100, 200, 300|.",
+       "100, 200, 300, 400. The water is at [400 mL]. // Each long mark adds 100 mL. // The jug has *400 mL*."
+      ],
+      "eq": [
+       "The jug:",
+       "400 mL"
+      ]
+     }
     }
    ]
   },
@@ -33769,23 +33982,13 @@
    "post": "<h4>Introduce</h4><p>In this problem we make our own multiplication.</p><h4>Teaching point",
    "add": [
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 60,
-     "step": 10,
-     "labels": "all",
-     "jumps": [
-      [
-       0,
-       50,
-       "+50"
-      ],
-      [
-       50,
-       60,
-       "+10"
-      ]
-     ]
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      50,
+      10
+     ],
+     "answer": 60
     },
     {
      "k": "datatable",
@@ -48356,18 +48559,70 @@
    "post": "<h4>Introduce</h4><p>In this problem we count hundreds.</p><h4>Teaching point</h4><p>4 hun",
    "add": [
     {
-     "k": "numberline",
-     "from": 0,
-     "to": 1000,
-     "step": 100,
-     "labels": "all",
-     "marks": [
-      {
-       "at": 400,
-       "show": "?",
-       "answer": 400
-      }
-     ]
+     "k": "datatable",
+     "cols": [
+      "Number"
+     ],
+     "rows": [
+      "1 hundred",
+      "2 hundreds",
+      "3 hundreds",
+      "4 hundreds"
+     ],
+     "data": [
+      [
+       "100"
+      ],
+      [
+       "200"
+      ],
+      [
+       "300"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Hundreds",
+     "work": {
+      "do": "table",
+      "head": [
+       "Hundreds",
+       "Number"
+      ],
+      "rows": [
+       [
+        "1 hundred",
+        "100"
+       ],
+       [
+        "2 hundreds",
+        "200"
+       ],
+       [
+        "3 hundreds",
+        "300"
+       ],
+       [
+        "4 hundreds",
+        "400@1"
+       ]
+      ],
+      "hl": [
+       0,
+       2,
+       3
+      ],
+      "say": [
+       "1 hundred is {100}.",
+       "Count in 100s: |100, 200, 300|.",
+       "100, 200, 300, 400. 4 hundreds are [400]. // Each hundred adds 100. // *4* hundreds are *400*."
+      ],
+      "eq": [
+       "4 hundreds =",
+       "400"
+      ]
+     }
     }
    ]
   },
