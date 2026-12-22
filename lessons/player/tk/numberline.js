@@ -317,6 +317,7 @@
     if ((p.jumps || []).some(j => /^[a-z]$/.test(j.t || ''))) return false;
     if (E && E.op && E.op[0] === '÷' && E.miss > 0 && p.rem) return false; if (E && E.rem && E.miss > 0) return false;
     if (/(longer|taller|heavier|shorter) than/i.test(W) && /\d ?cm/.test(W) && /\d ?m\b/.test(W)) return false;
+    if ((p.jumps || []).some(j => Math.min(j.a, j.b) < (parseNum(c.from) || 0) - 1e-6 || c.to != null && Math.max(j.a, j.b) > parseNum(c.to) + 1e-6)) return false; // a jump off the end of the line
     if (['part', 'read', 'total', 'land'].includes(p.kind) && !E && /which is (greater|less|smaller|bigger)|greater fraction|write (<|>)|compare\. |most common|simplify/i.test(W)) return false;
     if (p.kind !== 'read') return true;
     if (/difference|same amount|split each|equivalent|circle the improper/i.test(W)) return false;
@@ -511,7 +512,7 @@
   const sgn = o => o === '-' ? '−' : o;
   function put(S, V) {
     if (V.J) { S.jumps = V.J.map(j => ({ a: j.a, b: j.b, t: j.t == null ? '' : j.t, ans: j.ans == null ? null : j.ans })); S.shown = V.n == null ? V.J.length : V.n; }
-    S.marker = V.at == null ? null : V.at; S.col = {}; S.rev = {};
+    S.marker = V.at == null ? null : V.at; S.col = {}; S.rev = {}; S.quiet = !!V.quiet;
     (V.J || []).forEach((j, i) => { if (j.c && i < S.shown) S.col['j' + i] = j.c; });
     Object.entries(V.hi || {}).forEach(([v, c]) => { S.col['v' + key(+v)] = c; }); Object.entries(V.mc || {}).forEach(([i, c]) => { S.col['m' + i] = c; });
     (V.w || []).forEach(v => { S.rev['v' + key(v)] = true; S.marks.forEach((m, i) => { if (m.q && near(m.v, v)) S.rev['m' + i] = true; }); });
@@ -565,7 +566,7 @@
       else walk(G.length > 1 && G.length <= 3 ? `${Yy(fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0])} is ${andL(G.map(gs))}.` : E.more ? `${E.more === 'more' && !E.inv || E.inv && op === '+' ? 'More' : 'Less'} means go ${on}.`.replace(/^(More|Less) means go (on|back)\.$/, (m, a, b) => E.inv ? '' : `${a} means jump ${b}.`) : '');
       const bad = E.bad != null ? `, not ${esc(F(E.bad))}` : '', a1 = `${esc(E.s[0])} ${op} ${esc(E.s[1])}`, r = F(E.res);
       const why = T.adj ? `${E.s[1]} is ${F(Math.abs(G[1].s))} less than ${F(Math.abs(G[0].s))}, so we fix it at the end.` : cross10 || crossT || wh ? `${andL(G.map(g => fw(rnd(Math.abs(g.s) * g.i.length))))} make ${fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0]}. We stopped at ${F(ends(G[0]))} because it is easy to jump from.` : G.length > 1 ? `${andL(G.map(g => F(rnd(Math.abs(g.s) * g.i.length))))} make ${F(by)}.` : fr ? `All the parts are ${unit}, so we can count them.` : T.kind === 'add' ? 'Adding makes more, so we jump on.' : 'Subtracting makes less, so we jump back.';
-      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to the ten. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 ? `Jump ${on}: ${G.length === 3 ? 'hundreds, tens, ones' : G[0].s % 100 === 0 ? 'hundreds, then the rest' : 'tens, then ones'}.`.replace('hundreds, tens, ones', Math.abs(G[0].s) < 1000 && Math.abs(G[0].s) >= 100 ? 'hundreds, tens, ones' : 'biggest part first') : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
+      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to the ten. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 && (fr || !isI(by)) ? (isI(G[0].s) ? 'Jump the wholes. Then jump the parts.' : `Jump ${on} part by part.`) : G.length > 1 ? `Jump ${on}: ${G.length === 3 ? 'hundreds, tens, ones' : G[0].s % 100 === 0 ? 'hundreds, then the rest' : 'tens, then ones'}.`.replace('hundreds, tens, ones', Math.abs(G[0].s) < 1000 && Math.abs(G[0].s) >= 100 ? 'hundreds, tens, ones' : 'biggest part first') : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
       fin(`We land on ${Aa(r)}.` + (E.inv ? '' : E.more ? ` ${esc(E.s[1])} ${E.more} than ${esc(E.s[0])} is ${Aa(r)}.` : ` So ${a1} = ${Aa(r)}${bad}.`), why, E.more && !E.inv ? `${E.s[1]} ${E.more}: jump ${on}. ${Bb(r)}.` : E.inv ? `Go the other way. ${Bb(r)}.` : `${ec} ${a1} = ${Bb(r)}.`, V(J0.length, { hi: { [begin]: C_Y, [E.res]: C_A }, w: [E.res] }));
       if (E.more) eq = null;
       hint = `Drag from ${F(T.s0)} to jump ${on}.`;
@@ -576,7 +577,7 @@
       const fD = wordy(J0[0].t) && G.length === 1 && J0.length === 1 ? J0[0].t.replace(/^[+−-]\s*/, '') : fw(d); let lastX;
       if (ones) { add(`Jump ${back ? 'back' : 'on'} by ones. Stop at ${F(end)}.`, X(JJ.length)); lastX = X(JJ.length, { J: JJ.map((j, i) => Object.assign({}, j, { t: String(i + 1) })), lb: 1 }); }
       else if (J0.length === 1) { const q = [Object.assign({}, J0[0], { t: '?', ans: fD })]; add(`Make one jump from ${F(begin)} to ${F(end)}. How long is it?`, X(1, { J: q })); lastX = X(1, { J: q }); }
-      else { let n = 0; G.slice(0, 4).forEach((g, k) => { n = k === 3 ? J0.length : n + g.i.length; add(`${k ? 'Then j' : 'J'}ump ${back ? 'back' : 'on'} ${gt(g)} to ${F(k === 3 ? end : ends(g))}.`, X(n)); }); lastX = X(J0.length); }
+      else { let n = 0; G.slice(0, 4).forEach((g, k) => { n = k === 3 ? J0.length : n + g.i.length; add(`${k ? 'Then j' : 'J'}ump ${back ? 'back' : 'on'} ${G.length === 1 && g.i.length > 1 ? `${SP(PC[g.c], fw(Math.abs(g.s)))}, ${g.i.length} times,` : gt(g)} to ${F(k === 3 ? end : ends(g))}.`, X(n)); }); lastX = X(J0.length); }
       const how = ones ? `Count the jumps: ${Aa(F(d))}.` : J0.length > 1 ? `${sizes.map((s, i) => `<span class="dm-${PC[C_P.indexOf(J0[i].c)]}">${esc(fw(s))}</span>`).join(' + ')} = ${Aa(fw(d))}.` : `The jump is ${Aa(fD)}.`;
       const mny = /QR/.test(T.words) && /dh/.test(T.words) && d >= 100 && isI(d) ? ` ${F(d)} dh is QR ${Math.floor(d / 100)}${d % 100 ? ` and ${d % 100} dh` : ''}.` : '';
       fin(how + mny + (E ? ` So ${eqn(Aa(F(E.val)))}.` : ''), T.kind === 'gap' ? (back ? `${F(begin)} take away ${fw(d)} is ${F(end)}.` : `${F(begin)} and ${fw(d)} more is ${F(end)}.`) : back ? `From ${F(begin)} back to ${F(end)} is ${fD}.` : `The jump from ${F(begin)} to ${F(end)} is the difference.`,
@@ -597,8 +598,8 @@
         add(n > 1 ? `Make ${n} jumps${n > 2 ? `: ${L.slice(0, Math.min(5, n - 1)).join(', ')} ...` : '.'}` : `Make 1 jump of ${s}.`, V(n));
         fin(`We land on ${Aa(L[n - 1])}. So ${eqn(Aa(L[n - 1]))}${E.bad != null ? `, not ${F(E.bad)}` : ''}.`, `${pl(n, 'equal jump')} of ${s} make ${L[n - 1]}.`, `${pl(n, 'jump')} of ${s}. ${esc(E.s[0])} × ${esc(E.s[1])} = ${Bb(L[n - 1])}.`, V(n, { hi: { 0: C_Y, [T.end]: C_A }, w: [T.end] }));
       } else if (T.kind === 'share') {
-        const none = J0.map(j => Object.assign({}, j, { t: '' })); add(`Go from 0 to ${Yy(F(T.end))} in ${Yy(n)} equal jumps.`, V(0, { hi: { 0: C_Y, [T.end]: C_Y } }));
-        add('Make each jump the same size.', V(n, { J: none, hi: { 0: C_Y, [T.end]: C_Y } }));
+        const none = J0.map(j => Object.assign({}, j, { t: '' })); add(`Go from 0 to ${Yy(F(T.end))} in ${Yy(n)} equal jumps.`, V(0, { quiet: 1, hi: { 0: C_Y, [T.end]: C_Y } }));
+        add('Make each jump the same size.', V(n, { quiet: 1, J: none, hi: { 0: C_Y, [T.end]: C_Y } }));
         fin(`Each jump is ${Aa(s)}.` + (E ? ` So ${eqn(Aa(F(E.val)))}.` : ''), `Check: ${L.join(', ')}. ${n} jumps of ${s} make ${F(T.end)}.`, `${n} equal jumps make ${F(T.end)}. Each jump is ${Bb(s)}.`, V(n, { J: J0.map(j => Object.assign({}, j, { t: s, c: C_A })), hi: { 0: C_Y, [T.end]: C_Y }, lb: 1 }));
       } else {
         add(`How many jumps of ${SP('o', s)} make ${Yy(F(all))}? Start at 0.`, V(0, { hi: { 0: C_Y, [all]: C_Y } }));
@@ -651,7 +652,7 @@
       hint = `Drag from ${F(a)} to the middle.`;
     } else if (T.kind === 'space') {
       const n = T.n, d = rnd(S0.z - S0.a), st = fr ? `1/${fr}` : F(stepOf(S0)), hi = { [S0.a]: C_Y, [S0.z]: C_Y }, J = chain(S0.a, Array(n).fill(stepOf(S0)), 1).map(j => Object.assign(j, { t: '', c: C_P[0] })), N = J.map((j, i) => Object.assign({}, j, { t: String(i + 1) }));
-      add(`The line goes from ${Yy(F(S0.a))} to ${Yy(F(S0.z))}. That is ${SP('g', F(d))} in all.`, { J: [], hi }); add(`Count the spaces: ${SP('o', n)}.`, { J: N, hi });
+      add(`The line goes from ${Yy(F(S0.a))} to ${Yy(F(S0.z))}. That is ${SP('g', F(d))} in all.`, { J: [], hi, quiet: 1 }); add(`Count the spaces: ${SP('o', n)}.`, { J: N, hi, quiet: 1 });
       fin(fr ? `${n} equal parts make ${F(d)}. Each space is ${Aa(st)}.` : `${F(d)} ÷ ${n} = ${Aa(st)}. Each space is ${Aa(st)}.`, `All the spaces are equal. ${n} spaces of ${st} make ${F(d)}.`, `${n} equal spaces. Each space is ${Bb(st)}.`, { J: J.map((j, i) => Object.assign({}, j, { t: i ? '' : '+' + st, c: i ? C_P[0] : C_A })), hi }); eq = null;
       hint = 'Drag along each space and count.';
     } else if (T.kind === 'order') {
@@ -676,9 +677,9 @@
       add(`${q(T.a)} is ${Yy(F(T.a))} dh. Start there.`, V(0)); G.forEach((g, k) => { const last = g.i[g.i.length - 1]; add(`${k ? 'Then jump' : 'Jump'} ${d} ${nm(g)}${k < G.length - 1 ? ` to ${F(J0[last].b)}` : ''}.`, V(last + 1)); });
       fin(`We land on ${Aa(F(T.v))} dh. That is ${Aa(q(T.v))}.`, 'QR 1 is 100 dh, so we can work in dirhams.', `Jump ${d} the riyals. Then the dirhams. ${Bb(q(T.v))}.`, V(J0.length, { hi: { [begin]: C_Y, [end]: C_A }, w: [end] })); hint = `Drag from ${F(T.a)} to jump ${d}.`;
     } else if (T.kind === 'part') {
-      const q = T.q, JJ = J0.map((j, i) => Object.assign({}, j, i === q ? { t: '?', ans: fw(T.d) } : {})), hi = { [begin]: C_Y, [end]: C_Y }, X = n => ({ J: JJ, n, at: n ? null : begin, hi });
-      add(`The whole is ${Yy(F(rnd(Math.abs(end - begin))))}. Start at ${F(begin)}.`, X(0)); JJ.forEach((j, i) => add(i === q ? `Jump to ${F(j.b)}. How long is this part?` : `Jump ${SP(PC[C_P.indexOf(j.c)], fw(sizes[i]))} for ${i ? 'the next' : 'the first'} part.`, X(i + 1)));
-      const oth = JJ.map((j, i) => i).filter(i => i !== q).map(i => fw(sizes[i])); fin(`${F(rnd(Math.abs(end - begin)))} − ${oth.join(' − ')} = ${Aa(fw(T.d))}.`, `The parts make the whole: ${sizes.map(fw).join(' + ')} = ${F(rnd(Math.abs(end - begin)))}.`, `Whole take away part is the other part. ${Bb(fw(T.d))}.`.replace('Whole take away part is the other part', 'Take the part from the whole'), X(JJ.length)); hint = 'Drag from the end of one jump to make the next.';
+      const q = T.q, JJ = J0.map((j, i) => Object.assign({}, j, i === q ? { t: '?', ans: fw(T.d) } : {})), hi = { [begin]: C_Y, [end]: C_Y }, first = q === 0 && near(begin, 0), X = n => ({ J: JJ, n, at: n ? null : begin, hi, quiet: first && n < JJ.length + 1 });
+      add(`The whole is ${Yy(F(rnd(Math.abs(end - begin))))}. Start at ${F(begin)}.`, X(0)); JJ.forEach((j, i) => add(i === q ? first ? 'Jump for the first part. How long is it?' : `Jump to ${F(j.b)}. How long is this part?` : `Jump ${SP(PC[C_P.indexOf(j.c)], fw(sizes[i]))} for ${i ? 'the next' : 'the first'} part.`, X(i + 1)));
+      const oth = JJ.map((j, i) => i).filter(i => i !== q).map(i => fw(sizes[i])); fin(`${F(rnd(Math.abs(end - begin)))} − ${oth.join(' − ')} = ${Aa(fw(T.d))}.`, `The parts make the whole: ${sizes.map(fw).join(' + ')} = ${F(rnd(Math.abs(end - begin)))}.`, `Whole take away part is the other part. ${Bb(fw(T.d))}.`.replace('Whole take away part is the other part', 'Take the part from the whole'), Object.assign(X(JJ.length), { quiet: 0 })); hint = 'Drag from the end of one jump to make the next.';
     } else return null;
     const ess = []; rows.forEach(r => { Object.keys(r.V.hi || {}).concat(r.V.w || []).forEach(v => { if (!has(ess, +v)) ess.push(+v); }); });
     rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: r.say, run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last) }); });
@@ -814,7 +815,7 @@
         G = Gn;
       }
       // still height to spare: the jumps grow taller (up to 2 x) into it
-      if (G.arcs.length && rm.w > 60 && rm.h > 40) { const sp = G.W * rm.h / rm.w - G.H, mh = Math.max(1, ...G.arcs.map(r => r.h)); if (sp > 8) G = geom(s, G.W, Math.min(2, 1 + sp / mh)); }
+      if (G.arcs.length && rm.w > 60 && rm.h > 40) { const sp = G.W * rm.h / rm.w - G.H, mh = Math.max(1, ...G.arcs.map(r => r.h)); if (sp > 8) G = geom(s, G.W, Math.min(2, 1 + sp / mh)); else if (sp < -2) G = geom(s, G.W, Math.max(.3, 1 + (sp - 2) / mh)); }
       const X = G.X, W = G.W, sel = ctx.sel || {};
       ctx.G = G;
       let g = ''; const SH = ctx._shows = [];
@@ -831,7 +832,7 @@
       if (s.marker != null) ends.add(key(s.marker));
       // the problem's start (the first jump's start) and the ends of the jumps on show are always written (Load shows what the
       // problem gives, TOOLS_PLAN decision 4), unless the line shows no numbers
-      const base = p => !p.on ? false : s.lmode !== 'none' && (p.key === firstA || ends.has(p.key)) ? true : s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
+      const base = p => !p.on ? false : s.quiet ? s.col['v' + p.key] != null : s.lmode !== 'none' && (p.key === firstA || ends.has(p.key)) ? true : s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
         : s.lmode === 'set' ? (s.setVals || []).some(x => Math.abs(x - p.v) < 1e-6)
         : G.open ? (!s.jumps.length || p.key === firstA || ends.has(p.key) || markKeys.has(p.key)) : G.thin(p);
       const hw = G.open ? 60 : Math.max(28, G.u);
