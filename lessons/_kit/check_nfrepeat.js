@@ -11,7 +11,7 @@ const NP = window.AwsajNFPrint;
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const GRADES = arg('grades', 'PK,K,G1,G2,G3,G4,G5').split(','), VERB = process.argv.includes('--verbose');
 const DIR = path.join(__dirname, '../player/fluency');
-const keyOf = f => f.t + '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
+const keyOf = f => (f.d || f.p ? 'How many?' : f.t.replace(/ = □$/, '')) + '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
 let docs = 0, sheets = 0, bad = [], worst = {};
 for (const g of GRADES) {
   const D = JSON.parse(fs.readFileSync(path.join(DIR, g + '.json'), 'utf8'));
@@ -36,6 +36,32 @@ for (const g of GRADES) {
     }
   }
 }
+// 22 Dec audit: things the printed page must keep true (read from the HTML, not from the plan)
+let auditBad = 0;
+const FAILA = m => { auditBad++; console.log('  FAIL ' + m); };
+const strip = h => h.replace(/<[^>]+>/g, ''), n0 = s => +String(s).replace(/,/g, '');
+for (const g of GRADES) {
+  const D = JSON.parse(fs.readFileSync(path.join(DIR, g + '.json'), 'utf8'));
+  const picks = D.levels.map(l => ({ name: 'Level ' + l.l, level: l.l, grade: g, facts: l.facts })).concat(D.skills.map(s => ({ name: s.name, level: 0, grade: g, facts: s.facts })));
+  for (const p of picks) {
+    // step practice: the bar's ? is the number the student writes, and the bar never prints the answer
+    if (NP.plan('steppr', [p], {}).ok) for (const code of [11, 12, 13]) {
+      const key = NP.doc('steppr', [p], { code }).html.split('<section class="sheet key')[1] || '';
+      for (const c of key.split('<span class="nbbar">').slice(1)) {
+        const w = /class="w">([^<]*)</.exec(c)[1], pp = [.../<span class="pp">(.*?)<\/span><\/span>/.exec(c)[1].matchAll(/>([\d,?]+)/g)].map(m => m[1]), ans = n0(strip(/class="db">(.*?)<\/span>/.exec(c)[1]));
+        const q = w === '?' ? n0(pp[0]) + n0(pp[1]) : n0(w) - n0(pp.find(x => x !== '?'));
+        if ([w, ...pp].filter(x => x === '?').length !== 1 || q !== ans) FAILA(`${g} ${p.name} step practice bar ${w} | ${pp} but the answer is ${ans}`);
+      }
+    }
+    // ladder: every set climbs
+    if (NP.fitFor('ladder20', g).ok && NP.plan('ladder20', [p], {}).ok) NP.doc('ladder20', [p], { code: 11, sets: 3 }).items.forEach((it, i) => {
+      const z = it.list.map(f => Math.max(...((f.t + ' ' + f.a).match(/\d[\d,]*(\.\d+)?/g) || ['0']).map(n0)));
+      if (z.some((v, j) => j && v < z[j - 1])) FAILA(`${g} ${p.name} ladder set ${i + 1} does not climb: ${z.join(' ')}`);
+    });
+    // a week pack names the day on every type of sheet
+    if (p.level === 9) for (const t of ['hwhalf', 'eight', 'ladder20', 'across', 'fourcards']) if (NP.plan(t, [p], {}).ok && !/>Wednesday</.test(NP.doc(t, [p], { code: 11, sets: 5, week: true }).html)) FAILA(`${g} ${t} week pack without the day names`);
+  }
+}
 // grade fit
 const fit = NP.fitFor;
 const must = { PK: ['sprint', 'stacked', 'runs', 'fourwork', 'chains'], K: ['sprint', 'stacked', 'runs', 'fourwork', 'chains'], G1: ['fourwork'], G2: ['fourwork'] };
@@ -48,5 +74,5 @@ else {
 }
 console.log(`${docs} documents, ${sheets} sheets; most repeats of one fact by type: ${JSON.stringify(worst)}`);
 (VERB ? bad : bad.slice(0, 25)).forEach(b => console.log('  REPEAT ' + b.join(' · ')));
-console.log(`${bad.length} sheets print a fact more than twice; ${fitBad} grade-fit failures.`);
-process.exit(bad.length || fitBad ? 1 : 0);
+console.log(`${bad.length} sheets print a fact more than twice; ${fitBad} grade-fit failures; ${auditBad} audit failures.`);
+process.exit(bad.length || fitBad || auditBad ? 1 : 0);
