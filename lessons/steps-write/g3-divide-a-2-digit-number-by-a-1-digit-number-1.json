@@ -322,5 +322,53 @@
    "The denominator stays 5."
   ],
   "answer": "3/5"
+ },
+ "warm-0": {
+  "goal": "We find: 46 + 38 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 6 + 8 = 14.",
+   "Put them together: 70 + 14 = 84.",
+   "So 46 + 38 = 84."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 38 = 84."
+  ],
+  "answer": "46 + 38 = 84."
+ },
+ "youdo-6": {
+  "goal": "We compare: 90 ÷ 6 and 64 ÷ 4.",
+  "steps": [
+   "90 is 60 and 30. 60 ÷ 6 = 10. 30 ÷ 6 = 5. 10 + 5 = 15.",
+   "64 is 40 and 24. 40 ÷ 4 = 10. 24 ÷ 4 = 6. 10 + 6 = 16.",
+   "15 is less than 16.",
+   "So 90 ÷ 6 < 64 ÷ 4."
+  ],
+  "why": "Work out both sides, then compare 15 and 16.",
+  "say": [
+   "90 ÷ 6 = 15.",
+   "64 ÷ 4 = 16.",
+   "15 is less than 16."
+  ],
+  "answer": "90 ÷ 6 = 15 and 64 ÷ 4 = 16. 90 ÷ 6 < 64 ÷ 4."
+ },
+ "youdo-7": {
+  "goal": "We find: the easier partition, and 78 ÷ 6.",
+  "steps": [
+   "70 and 8 are not in the 6 times table.",
+   "60 and 18 are both in the 6 times table.",
+   "60 ÷ 6 = 10. 18 ÷ 6 = 3.",
+   "10 + 3 = 13.",
+   "So circle 60 and 18. 78 ÷ 6 = 13."
+  ],
+  "why": "Both parts share into 6 with nothing left. Check: 13 × 6 = 78.",
+  "say": [
+   "60 and 18 are easier.",
+   "10 + 3 = 13.",
+   "78 ÷ 6 = 13."
+  ],
+  "answer": "60 and 18 is easier. 78 ÷ 6 = 13."
  }
 }

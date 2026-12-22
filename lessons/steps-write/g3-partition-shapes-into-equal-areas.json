@@ -367,5 +367,20 @@
    "It is 6:40."
   ],
   "answer": "The time is 6:40."
+ },
+ "warm-1": {
+  "goal": "We find: 503 − 10 = ?",
+  "steps": [
+   "Take away the tens: 50 − 1 = 49 tens.",
+   "The ones stay the same: 3.",
+   "So 503 − 10 = 493."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "503 − 10 = 493."
+  ],
+  "answer": "503 − 10 = 493."
  }
 }

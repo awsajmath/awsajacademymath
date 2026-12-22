@@ -48,5 +48,206 @@
    "534 − 245 = 289."
   ],
   "answer": "534 − 245 = 289."
+ },
+ "ido-2": {
+  "goal": "We find: is Ali right that QR 1,049 is left?",
+  "steps": [
+   "Estimate: 2,400 − 1,200 = 1,200.",
+   "1,049 is less than 1,200. Check it.",
+   "Add back: 1,049 + 1,209 = 2,258.",
+   "Ali has 2,358, not 2,258. The answer is wrong.",
+   "So Ali is wrong. 2,358 − 1,209 = 1,149. QR 1,149 is left."
+  ],
+  "why": "The part left and the part Ali spends must make 2,358.",
+  "say": [
+   "About 1,200 is left.",
+   "1,049 + 1,209 = 2,258.",
+   "2,258 is not 2,358."
+  ],
+  "answer": "2,400 − 1,200 = 1,200 and 1,049 + 1,209 = 2,258. Ali is wrong. QR 1,149 is left."
+ },
+ "pre-1": {
+  "goal": "We find: what is the inverse of add?",
+  "steps": [
+   "5 + 3 = 8. Adding 3 moves us to 8.",
+   "8 − 3 = 5. Subtracting 3 takes us back to 5.",
+   "The inverse is the action that takes us back.",
+   "So the inverse of add is subtract."
+  ],
+  "why": "Subtract undoes add.",
+  "say": [
+   "5 + 3 = 8.",
+   "8 − 3 = 5.",
+   "Subtract undoes add."
+  ],
+  "answer": "The inverse of add is subtract."
+ },
+ "pre-2": {
+  "goal": "We find: is 5 + 3 equal to 3 + 5?",
+  "steps": [
+   "5 + 3 = 8.",
+   "3 + 5 = 8.",
+   "Both sides are 8.",
+   "So yes, 5 + 3 = 3 + 5."
+  ],
+  "why": "We can add 2 numbers in any order and get the same total.",
+  "say": [
+   "5 + 3 = 8.",
+   "3 + 5 = 8.",
+   "They are equal."
+  ],
+  "answer": "Yes. 5 + 3 and 3 + 5 are both 8."
+ },
+ "warm-3": {
+  "goal": "We find: which fraction is equal to 1/2?",
+  "steps": [
+   "1/2 is 1 of 2 equal parts.",
+   "Cut each half into 2. Now there are 4 equal parts.",
+   "2 of the 4 parts are shaded. That is 2/4.",
+   "So 1/2 = 2/4. Circle 2/4."
+  ],
+  "why": "2/4 covers the same length as 1/2.",
+  "say": [
+   "1 half is 2 fourths.",
+   "2/4 is equal to 1/2.",
+   "Circle 2/4."
+  ],
+  "answer": "2/4 is equal to 1/2."
+ },
+ "wedo-0": {
+  "goal": "We find: all the subtractions that check 271 + 516 = 787.",
+  "steps": [
+   "787 is the whole. 271 and 516 are the parts.",
+   "787 − 271 = 516. The other part. It checks.",
+   "787 − 516 = 271. The other part. It checks.",
+   "516 − 271 and 271 − 787 do not start with the whole.",
+   "So circle 787 − 271 and 787 − 516."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "787 is the whole.",
+   "787 − 271 = 516.",
+   "787 − 516 = 271."
+  ],
+  "answer": "787 − 271 and 787 − 516 check it."
+ },
+ "wedo-1": {
+  "goal": "We find: all the additions that check 2,364 − 1,202 = 1,162.",
+  "steps": [
+   "2,364 is the whole. 1,202 and 1,162 are the parts.",
+   "1,162 + 1,202 = 2,364. It checks.",
+   "1,202 + 1,162 = 2,364. It checks.",
+   "The other 2 add the whole again. They do not check it.",
+   "So circle 1,162 + 1,202 and 1,202 + 1,162."
+  ],
+  "why": "The 2 parts make the whole, in any order.",
+  "say": [
+   "2,364 is the whole.",
+   "Part + part = whole.",
+   "Add in any order."
+  ],
+  "answer": "1,162 + 1,202 and 1,202 + 1,162 check it."
+ },
+ "youdo-2": {
+  "goal": "We find: which subtraction checks 1,574 + 3,432 = 5,006?",
+  "steps": [
+   "5,006 is the whole. 1,574 and 3,432 are the parts.",
+   "5,006 − 3,432 = 1,574. That is the other part. It checks.",
+   "b starts with a part. c adds.",
+   "So circle a) 5,006 − 3,432."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "5,006 is the whole.",
+   "Whole take away part.",
+   "5,006 − 3,432 = 1,574."
+  ],
+  "answer": "a) 5,006 − 3,432 checks it."
+ },
+ "youdo-3": {
+  "goal": "We find: is Sara right? 1,105 + 1,306 = ?",
+  "steps": [
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 0 + 1 = 1.",
+   "Hundreds: 1 + 3 = 4. Thousands: 1 + 1 = 2.",
+   "1,105 + 1,306 = 2,411. It is Sara's start number.",
+   "So yes, Sara is right."
+  ],
+  "why": "The 2 parts make the whole, 2,411.",
+  "say": [
+   "1,105 + 1,306 = 2,411.",
+   "It matches the whole.",
+   "Sara is right."
+  ],
+  "answer": "1,105 + 1,306 = 2,411. Yes, Sara is right."
+ },
+ "youdo-4": {
+  "goal": "We find: which equations are true?",
+  "steps": [
+   "623 + 1,240 = 1,863. The first one is True.",
+   "1,866 + 617 = 2,483. The second one is True.",
+   "1,860 + 623 = 2,483, not 2,493.",
+   "So the answers are True, True, False."
+  ],
+  "why": "The last one has 1 ten too many. 6 tens + 2 tens = 8 tens.",
+  "say": [
+   "623 + 1,240 = 1,863.",
+   "1,866 + 617 = 2,483.",
+   "1,860 + 623 = 2,483."
+  ],
+  "answer": "True, True, False. 1,860 + 623 = 2,483."
+ },
+ "youdo-5": {
+  "goal": "We find: 5,203 − 1,189 = ? and check it.",
+  "steps": [
+   "Exchange: 5,203 is 5 thousands, 1 hundred, 9 tens, 13 ones.",
+   "Ones: 13 − 9 = 4. Tens: 9 − 8 = 1.",
+   "Hundreds: 1 − 1 = 0. Thousands: 5 − 1 = 4.",
+   "5,203 − 1,189 = 4,014.",
+   "Check: 4,014 + 1,189 = 5,203. It matches.",
+   "So the answer is 4,014, and 4,014 + 1,189 = 5,203."
+  ],
+  "why": "The answer and 1,189 make the start number, 5,203.",
+  "say": [
+   "5,203 − 1,189 = 4,014.",
+   "4,014 + 1,189 = 5,203.",
+   "My check matches."
+  ],
+  "answer": "5,203 − 1,189 = 4,014 and 4,014 + 1,189 = 5,203."
+ },
+ "youdo-7": {
+  "goal": "We find: 6,004 − 729 = ? and check it.",
+  "steps": [
+   "Exchange: 6,004 is 5 thousands, 9 hundreds, 9 tens, 14 ones.",
+   "Ones: 14 − 9 = 5. Tens: 9 − 2 = 7.",
+   "Hundreds: 9 − 7 = 2. Thousands: 5.",
+   "6,004 − 729 = 5,275.",
+   "Check: 5,275 + 729 = 6,004. It matches.",
+   "So the answer is 5,275, and 5,275 + 729 = 6,004."
+  ],
+  "why": "The answer and 729 make the start number, 6,004.",
+  "say": [
+   "6,004 − 729 = 5,275.",
+   "5,275 + 729 = 6,004.",
+   "My check matches."
+  ],
+  "answer": "6,004 − 729 = 5,275 and 5,275 + 729 = 6,004."
+ },
+ "youdo-6": {
+  "goal": "We find: why is 1,570 wrong in 627 + ? = 943?",
+  "steps": [
+   "943 is the whole. 627 is a part.",
+   "The missing part is 943 − 627.",
+   "Round: 900 − 600 = 300. It is about 300.",
+   "1,570 is more than the whole, 943. That cannot be a part.",
+   "So Tamim is wrong. 943 − 627 = 316."
+  ],
+  "why": "A part is never bigger than the whole. Tamim added 627 and 943.",
+  "say": [
+   "900 − 600 = 300.",
+   "It is about 300.",
+   "1,570 is far too big."
+  ],
+  "answer": "900 − 600 = 300. 1,570 is far too big. The missing number is 316."
  }
 }

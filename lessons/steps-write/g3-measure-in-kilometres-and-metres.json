@@ -323,5 +323,19 @@
    "345 + 128 = 473."
   ],
   "answer": "345 + 128 = 473."
+ },
+ "pre-2": {
+  "goal": "We decide: cm, m or km for a pencil.",
+  "steps": [
+   "A pencil is short. It fits in your hand.",
+   "m and km are much too long.",
+   "So circle cm."
+  ],
+  "why": "Centimeters are for short things.",
+  "say": [
+   "A pencil is short.",
+   "Use cm."
+  ],
+  "answer": "Use cm for a pencil."
  }
 }

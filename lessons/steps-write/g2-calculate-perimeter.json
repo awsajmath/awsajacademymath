@@ -339,5 +339,20 @@
    "100 − 30 = 70 cm."
   ],
   "answer": "100 cm − 30 cm = 70 cm."
+ },
+ "pre-2": {
+  "goal": "We decide: are opposite sides of a rectangle equal?",
+  "steps": [
+   "The top is 6 squares. The bottom is 6 squares.",
+   "The left is 4 squares. The right is 4 squares.",
+   "So opposite sides are equal."
+  ],
+  "why": "The 2 long sides match, and the 2 short sides match.",
+  "say": [
+   "Top equals bottom.",
+   "Left equals right.",
+   "Opposite sides are equal."
+  ],
+  "answer": "Opposite sides of a rectangle are equal."
  }
 }

@@ -74,5 +74,165 @@
    "65 is greater."
   ],
   "answer": "65 is the greater number."
+ },
+ "exit-1": {
+  "goal": "We decide: who has more, Sara or Ali?",
+  "steps": [
+   "Sara has 30 dirhams.",
+   "Ali has 3 riyals. 1 riyal is 100 dirhams.",
+   "QR 3 is 300 dh.",
+   "300 is more than 30.",
+   "So Ali has more. Circle Ali."
+  ],
+  "why": "A riyal is worth more than a dirham.",
+  "say": [
+   "1 riyal is 100 dirhams.",
+   "QR 3 is 300 dh.",
+   "Ali has more."
+  ],
+  "answer": "Ali has more."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 5 and QR 2.",
+   "5 is more than 2.",
+   "The dirhams are the same: 67 and 67.",
+   "So write >: QR 5 and 67 dh > QR 2 and 67 dh."
+  ],
+  "why": "More riyals and the same dirhams is more money.",
+  "say": [
+   "Look at the riyals first.",
+   "5 is more than 2.",
+   "Write the sign >."
+  ],
+  "answer": "QR 5 and 67 dh > QR 2 and 67 dh."
+ },
+ "pre-2": {
+  "goal": "We find: the riyal note.",
+  "steps": [
+   "QR means riyals. dh means dirhams.",
+   "The riyal money here is a paper note.",
+   "So circle QR 5."
+  ],
+  "why": "QR 5 is paper money. 5 dh is a coin.",
+  "say": [
+   "QR 5 is a note.",
+   "5 dh is a coin."
+  ],
+  "answer": "The riyal note is QR 5."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 10 and QR 10. They are the same.",
+   "Now the dirhams: 9 and 20.",
+   "9 is less than 20.",
+   "So write <: QR 10 and 9 dh < QR 10 and 20 dh."
+  ],
+  "why": "The riyals are the same, and the dirhams decide.",
+  "say": [
+   "The riyals are the same.",
+   "9 is less than 20.",
+   "Write the sign <."
+  ],
+  "answer": "QR 10 and 9 dh < QR 10 and 20 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 3 and QR 3. They are the same.",
+   "Now the dirhams: 20 and 27.",
+   "20 is less than 27.",
+   "So write <: QR 3 and 20 dh < QR 3 and 27 dh."
+  ],
+  "why": "The riyals are the same, and the dirhams decide.",
+  "say": [
+   "The riyals are the same.",
+   "20 is less than 27.",
+   "Write the sign <."
+  ],
+  "answer": "QR 3 and 20 dh < QR 3 and 27 dh."
+ },
+ "wedo-2": {
+  "goal": "We decide: who has more, Bilal or Amal?",
+  "steps": [
+   "Bilal has 23 dirhams. Amal has 23 riyals.",
+   "The numbers are the same, but the units are not.",
+   "1 riyal is 100 dirhams. It is worth more than 1 dirham.",
+   "So Amal has more. Circle Amal."
+  ],
+  "why": "A riyal is worth more than a dirham.",
+  "say": [
+   "Look at the units.",
+   "A riyal is worth more.",
+   "Amal has more."
+  ],
+  "answer": "Amal has more, because a riyal is worth more than a dirham."
+ },
+ "wedo-3": {
+  "goal": "We find: which amounts are more than 50 dh?",
+  "steps": [
+   "25 is less than 50. No.",
+   "60 is more than 50. Yes.",
+   "QR 1 is 100 dh. 100 is more than 50. Yes.",
+   "45 is less than 50. No.",
+   "So circle 60 dh and QR 1."
+  ],
+  "why": "QR 1 is 100 dh. Change it to dirhams first, then compare.",
+  "say": [
+   "60 is more than 50.",
+   "QR 1 is 100 dh.",
+   "Circle 60 dh and QR 1."
+  ],
+  "answer": "60 dh and QR 1 are more than 50 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 35 dh and 53 dh.",
+  "steps": [
+   "35 has 3 tens. 53 has 5 tens.",
+   "3 tens is less than 5 tens.",
+   "So write <: 35 dh < 53 dh."
+  ],
+  "why": "The unit is the same, and the tens decide.",
+  "say": [
+   "3 tens is less than 5.",
+   "35 is less than 53."
+  ],
+  "answer": "35 dh < 53 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: the greatest amount.",
+  "steps": [
+   "Riyals first: 2, 5, 2 and 5. 5 is the most.",
+   "b) and d) have QR 5.",
+   "Now dirhams: b) has 2 dh. d) has 20 dh.",
+   "20 is more than 2.",
+   "So circle d) QR 5 and 20 dh."
+  ],
+  "why": "Riyals are worth more, and we compare them first.",
+  "say": [
+   "Look at the riyals first.",
+   "Then look at the dirhams.",
+   "d) is the greatest."
+  ],
+  "answer": "d) QR 5 and 20 dh is the greatest amount."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more, and how much more?",
+  "steps": [
+   "Ali: 25 + 25 = 50, and 50 + 10 = 60. Ali has 60 dh.",
+   "Sara: 50 + 5 = 55. Sara has 55 dh.",
+   "60 is more than 55.",
+   "60 − 55 = 5.",
+   "So Ali has 5 dh more than Sara."
+  ],
+  "why": "Count on from 55 to 60: that is 5 more.",
+  "say": [
+   "Ali has 60 dh.",
+   "Sara has 55 dh.",
+   "Ali has 5 dh more."
+  ],
+  "answer": "Ali has 60 dh and Sara has 55 dh. Ali has 5 dh more."
  }
 }

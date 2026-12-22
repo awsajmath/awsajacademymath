@@ -331,5 +331,52 @@
    "83 − 34 = 49 mL."
   ],
   "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL. 49 mL is left."
+ },
+ "pre-1": {
+  "goal": "We find: 70 + 15 = ?",
+  "steps": [
+   "Add the tens: 70 + 10 = 80.",
+   "Add the ones: 0 + 5 = 5.",
+   "Put them together: 80 + 5 = 85.",
+   "So 70 + 15 = 85."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "70 + 15 = 85."
+  ],
+  "answer": "70 + 15 = 85."
+ },
+ "wedo-3": {
+  "goal": "We find: 30 ÷ 2 = ?",
+  "steps": [
+   "30 is 3 tens. Give each cup 1 ten: 10 and 10.",
+   "Share the last ten: 5 and 5.",
+   "Each cup has 10 + 5.",
+   "So each cup has 15 mL. Circle a."
+  ],
+  "why": "2 equal parts of 15 make 30: 15 + 15 = 30.",
+  "say": [
+   "Share 30 into 2 cups.",
+   "10 and 5 in each.",
+   "30 ÷ 2 = 15."
+  ],
+  "answer": "Each cup has a) 15 mL."
+ },
+ "youdo-7": {
+  "goal": "We check: is there 13 L now?",
+  "steps": [
+   "Omar uses 7 L: 12 − 7 = 5.",
+   "Rain adds 6 L: 5 + 6 = 11.",
+   "Hamad says 13 L. 11 is not 13.",
+   "So circle False. The barrel has 11 L."
+  ],
+  "why": "12 − 7 = 5 and 5 + 6 = 11, not 13.",
+  "say": [
+   "12 − 7 = 5.",
+   "5 + 6 = 11.",
+   "11 is not 13."
+  ],
+  "answer": "False. 12 − 7 = 5 L and 5 + 6 = 11 L."
  }
 }

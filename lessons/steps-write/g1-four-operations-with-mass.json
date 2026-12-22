@@ -316,5 +316,52 @@
    "5 in each group."
   ],
   "answer": "5 in each group."
+ },
+ "youdo-4": {
+  "goal": "We find: 12 + 5 = ?",
+  "steps": [
+   "The second bag is 5 kg more than 12 kg.",
+   "Start at 12. Count on 5: 13, 14, 15, 16, 17.",
+   "So the second bag is 17 kg. Circle b."
+  ],
+  "why": "5 kg heavier means 5 kg more, and 12 + 5 = 17.",
+  "say": [
+   "Heavier means more.",
+   "Start at 12. Count on 5.",
+   "12 + 5 = 17."
+  ],
+  "answer": "The second bag is b) 17 kg."
+ },
+ "youdo-6": {
+  "goal": "We find: the oranges, then the total.",
+  "steps": [
+   "The oranges are 3 kg less than 8 kg.",
+   "Step 1: 8 − 3 = 5. The oranges are 5 kg.",
+   "Step 2: Put the 2 bags together: 8 + 5.",
+   "So the total is 13 kg."
+  ],
+  "why": "The oranges are 5 kg, and 8 + 5 = 13.",
+  "say": [
+   "Lighter means less.",
+   "8 − 3 = 5.",
+   "8 + 5 = 13."
+  ],
+  "answer": "The oranges are 5 kg. The total is 13 kg."
+ },
+ "youdo-7": {
+  "goal": "We check: does 1 more 5 kg bag make it balance?",
+  "steps": [
+   "One side: 12 + 8 = 20 kg.",
+   "1 more bag makes 4 bags of 5 kg.",
+   "Count in 5s: 5, 10, 15, 20. That is 20 kg.",
+   "So both sides are 20 kg. Circle True."
+  ],
+  "why": "Both sides have the same mass, 20 kg, and the balance is level.",
+  "say": [
+   "12 + 8 = 20.",
+   "4 bags of 5 is 20.",
+   "Both sides are the same."
+  ],
+  "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg."
  }
 }

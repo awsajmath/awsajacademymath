@@ -347,5 +347,38 @@
    "40 + 60 = 100."
   ],
   "answer": "The missing number is 60."
+ },
+ "exit-1": {
+  "goal": "We find: 80 + ? = 100",
+  "steps": [
+   "8 + 2 = 10.",
+   "80 is 8 tens. 100 is 10 tens.",
+   "8 tens + 2 tens = 10 tens.",
+   "2 tens is 20.",
+   "So 80 + 20 = 100."
+  ],
+  "why": "The same bond works with tens: 8 and 2 make 10.",
+  "say": [
+   "8 + 2 = 10.",
+   "8 tens + 2 tens = 10 tens.",
+   "80 + 20 = 100."
+  ],
+  "answer": "80 + 20 = 100, because 8 tens + 2 tens = 10 tens."
+ },
+ "wedo-2": {
+  "goal": "We find Ebtisam's mistake: 30 + 7 = 100.",
+  "steps": [
+   "3 + 7 = 10 is right.",
+   "30 is 3 tens, but 7 is only 7 ones. 30 + 7 = 37.",
+   "Both numbers must be tens: 3 tens + 7 tens = 10 tens.",
+   "So 30 + 70 = 100."
+  ],
+  "why": "To make 100, both parts must be tens.",
+  "say": [
+   "30 + 7 is only 37.",
+   "Both must be tens.",
+   "30 + 70 = 100."
+  ],
+  "answer": "Ebtisam only made one number into tens. 30 + 70 = 100."
  }
 }

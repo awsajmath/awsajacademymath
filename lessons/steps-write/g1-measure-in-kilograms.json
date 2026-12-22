@@ -187,5 +187,99 @@
    "The mass is 40 kg."
   ],
   "answer": "b) 40 kg"
+ },
+ "pre-2": {
+  "goal": "We find: 12, 14, 16, ?",
+  "steps": [
+   "12 to 14 is 2 more.",
+   "Every number goes up 2.",
+   "16 and 2 more is 18.",
+   "So the missing number is 18."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "12, 14, 16, 18."
+  ],
+  "answer": "The missing number is 18."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "From 20 to 30 is 10 more.",
+   "10 more than 30 is 40.",
+   "10 more than 40 is 50. 10 more than 50 is 60.",
+   "So the missing numbers are 40 and 60."
+  ],
+  "why": "Every jump on this line is 10.",
+  "say": [
+   "Count in 10s.",
+   "20, 30, 40, 50, 60."
+  ],
+  "answer": "The missing numbers are 40 and 60."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "From 10 to 12 is 2 more.",
+   "2 more than 12 is 14.",
+   "2 more than 14 is 16. 2 more than 16 is 18.",
+   "So the missing numbers are 14 and 18."
+  ],
+  "why": "Every jump on this line is 2.",
+  "say": [
+   "Count in 2s.",
+   "10, 12, 14, 16, 18."
+  ],
+  "answer": "The missing numbers are 14 and 18."
+ },
+ "youdo-2": {
+  "goal": "We decide: which thing we measure in kilograms.",
+  "steps": [
+   "We use kilograms for heavy things.",
+   "a) A paper clip is light. We use grams.",
+   "b) A pencil is light. We use grams.",
+   "c) A child is heavy. We use kilograms.",
+   "So circle c) a child."
+  ],
+  "why": "A child is heavy, and kilograms are for heavy things.",
+  "say": [
+   "Light things: grams.",
+   "Heavy things: kilograms.",
+   "A child is heavy."
+  ],
+  "answer": "We measure c) a child in kilograms."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways to make 9 kg.",
+  "steps": [
+   "Start with 5. We need 4 more to make 9.",
+   "Way 1: 4 is 2 + 2.",
+   "Way 2: 4 is 2 + 1 + 1.",
+   "So 5 + 2 + 2 = 9 and 5 + 2 + 1 + 1 = 9."
+  ],
+  "why": "Different weights can make the same mass.",
+  "say": [
+   "5 and 4 make 9.",
+   "5 + 2 + 2 = 9.",
+   "5 + 2 + 1 + 1 = 9."
+  ],
+  "answer": "5 + 2 + 2 = 9 and 5 + 2 + 1 + 1 = 9."
+ },
+ "youdo-7": {
+  "goal": "We explain: why we use kilograms for a dog.",
+  "steps": [
+   "Lift a dog. It is very heavy.",
+   "1 gram is very light, like 1 small cube.",
+   "We need too many gram weights to balance a dog.",
+   "So a dog is very heavy. We need too many gram weights."
+  ],
+  "why": "Kilograms are bigger, and we need far fewer weights.",
+  "say": [
+   "A dog is very heavy.",
+   "Grams are too light.",
+   "We use kilograms."
+  ],
+  "answer": "A dog is very heavy. We need too many gram weights."
  }
 }

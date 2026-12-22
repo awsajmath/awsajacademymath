@@ -274,5 +274,38 @@
    "A full frame is 10."
   ],
   "answer": "10"
+ },
+ "pre-1": {
+  "goal": "We find: which number is fifty?",
+  "steps": [
+   "Say fif-TY. It is 5 tens.",
+   "15 is 1 ten and 5 ones. It is fifteen.",
+   "50 is 5 tens and no ones.",
+   "So fifty is 50. Circle 50."
+  ],
+  "why": "Fifty means 5 tens, and 5 tens is 50.",
+  "say": [
+   "Fifty is 5 tens.",
+   "Fifty is 50.",
+   "Fifteen is 15."
+  ],
+  "answer": "Fifty is 50."
+ },
+ "pre-2": {
+  "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
+  "steps": [
+   "We count in 10s.",
+   "30 is 3 tens.",
+   "1 more ten makes 4 tens.",
+   "31 is only 1 more than 30.",
+   "So the next number is 40."
+  ],
+  "why": "4 tens is 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "3 tens and 1 more ten.",
+   "4 tens is 40."
+  ],
+  "answer": "The next number is 40."
  }
 }

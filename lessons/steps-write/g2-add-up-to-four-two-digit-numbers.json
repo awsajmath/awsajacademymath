@@ -176,5 +176,53 @@
    "Noor plants 76 flowers."
   ],
   "answer": "Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers."
+ },
+ "warm-3": {
+  "goal": "We choose: cm or m for a bus.",
+  "steps": [
+   "12 cm is as long as a pencil. That is too short.",
+   "12 m is about 12 big steps. That fits a bus.",
+   "So circle m."
+  ],
+  "why": "We use meters for long things.",
+  "say": [
+   "A pencil is 12 cm.",
+   "A bus is 12 m."
+  ],
+  "answer": "A bus is 12 m long."
+ },
+ "youdo-6": {
+  "goal": "We decide: which sums are equal to 60?",
+  "steps": [
+   "25 + 15 = 40, and 40 + 20 = 60. Yes.",
+   "14 + 16 = 30, and 30 + 30 = 60. Yes.",
+   "25 + 25 = 50, and 50 + 5 = 55. No.",
+   "11 + 19 = 30, and 30 + 30 = 60. Yes.",
+   "So circle 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30."
+  ],
+  "why": "We look for ones that make 10, because they are quick to add.",
+  "say": [
+   "Look for a ten.",
+   "60 is 6 tens.",
+   "25 + 25 + 5 is only 55."
+  ],
+  "answer": "20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 are equal to 60."
+ },
+ "youdo-7": {
+  "goal": "We find: 26 + 14 + 35, and why Ray is wrong.",
+  "steps": [
+   "Tens: 20 + 10 + 30 = 60.",
+   "Ones: 6 + 4 + 5 = 15. That is 1 new ten and 5 ones.",
+   "60 + 15 = 75.",
+   "65 has only 6 tens. The new ten is missing.",
+   "So 26 + 14 + 35 = 75. Ray forgot the new ten."
+  ],
+  "why": "The ones make 15, and 15 has a ten in it.",
+  "say": [
+   "The tens make 60.",
+   "The ones make 15.",
+   "60 + 15 = 75."
+  ],
+  "answer": "No. 26 + 14 + 35 = 75. Ray forgot the ten made by the ones."
  }
 }

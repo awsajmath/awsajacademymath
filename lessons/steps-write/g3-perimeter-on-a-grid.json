@@ -264,5 +264,33 @@
    "356 + 128 = 484."
   ],
   "answer": "356 + 128 = 484."
+ },
+ "pre-2": {
+  "goal": "We decide: what perimeter means.",
+  "steps": [
+   "Trace the edge of a shape, all the way around.",
+   "The length of that edge is the perimeter.",
+   "So circle the distance around."
+  ],
+  "why": "Perimeter is the length of the edge. Area is the space inside.",
+  "say": [
+   "Trace the edge.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around."
+ },
+ "pre-1": {
+  "goal": "We find: 8 + 2 + 8 + 2 = ?",
+  "steps": [
+   "8 + 2 = 10.",
+   "8 + 2 = 10 again.",
+   "So 10 + 10 = 20."
+  ],
+  "why": "8 and 2 make 10, two times.",
+  "say": [
+   "8 + 2 = 10.",
+   "10 + 10 = 20."
+  ],
+  "answer": "8 + 2 + 8 + 2 = 20."
  }
 }

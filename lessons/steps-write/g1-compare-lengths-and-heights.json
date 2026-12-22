@@ -249,15 +249,15 @@
   "steps": [
    "Eman compares 15 and 2, but the units are not the same.",
    "1 m = 100 cm.",
-   "15 cm is less than 100 cm, so it is less than 1 m.",
-   "2 m is more than 1 m.",
+   "15 cm is less than 100 cm. The pencil is less than 1 m.",
+   "The tree is 2 m. That is more than 1 m.",
    "So circle False. 2 m is longer than 15 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",
   "say": [
-   "Look at the unit.",
-   "A meter is much longer",
-   "than a centimeter."
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "2 m is longer than 15 cm."
   ],
   "answer": "False. 2 m is longer than 15 cm."
  },
@@ -298,14 +298,15 @@
   "steps": [
    "Jaber compares 8 and 10, but the units are not the same.",
    "1 m = 100 cm. A meter is longer than a centimeter.",
-   "10 cm is less than 100 cm, so it is less than 1 m.",
+   "10 cm is less than 100 cm. It is less than 1 m.",
    "8 m is more than 1 m.",
    "So write longer, then longer: 8 m is longer than 10 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",
   "say": [
-   "A meter is much longer",
-   "than a centimeter."
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "8 m is longer than 10 cm."
   ],
   "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm."
  },
@@ -339,5 +340,19 @@
   ],
   "answer": "The pencil is 6 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We compare: 9 and 6.",
+  "steps": [
+   "Count up: 6, 7, 8, 9.",
+   "9 comes after 6.",
+   "So 9 > 6."
+  ],
+  "why": "9 is greater than 6.",
+  "say": [
+   "Which number is more?",
+   "9 is greater than 6."
+  ],
+  "answer": "9 > 6."
  }
 }

@@ -318,5 +318,19 @@
    "The 2nd tower is taller."
   ],
   "answer": "The 2nd tower is taller."
+ },
+ "warm-2": {
+  "goal": "We find: 50 + 6 = ?",
+  "steps": [
+   "50 is 5 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 50 + 6 = 56."
+  ],
+  "why": "50 fills the tens. 6 fills the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "50 + 6 = 56."
+  ],
+  "answer": "50 + 6 = 56."
  }
 }

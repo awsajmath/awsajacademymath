@@ -255,5 +255,66 @@
    "The arrow points to 60."
   ],
   "answer": "60"
+ },
+ "warm-2": {
+  "goal": "We find: 30 ÷ 5 = ?",
+  "steps": [
+   "How many 5s make 30?",
+   "Count in 5s: 5, 10, 15, 20, 25, 30. That is 6 counts.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "How many 5s make 30?",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 52 + 40 = ?",
+  "steps": [
+   "Add the tens: 5 + 4 = 9 tens.",
+   "The ones stay the same: 2.",
+   "So 52 + 40 = 92."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "52 + 40 = 92."
+  ],
+  "answer": "52 + 40 = 92."
+ },
+ "pre-1": {
+  "goal": "We find: 100, 150, 200, ?, ?",
+  "steps": [
+   "100 to 150 is 50 more.",
+   "Every number goes up 50.",
+   "200 and 50 more is 250.",
+   "250 and 50 more is 300.",
+   "So the missing numbers are 250 and 300."
+  ],
+  "why": "We count on in 50s. Every jump is the same size.",
+  "say": [
+   "Count on in 50s.",
+   "100, 150, 200, 250, 300."
+  ],
+  "answer": "The missing numbers are 250 and 300."
+ },
+ "youdo-3": {
+  "goal": "We find: the best estimate for the mass of an apple.",
+  "steps": [
+   "2 g is 2 paper clips. An apple is much heavier.",
+   "2,000 g is 2 kg. An apple is much lighter.",
+   "200 g is between them.",
+   "So circle b) 200 g."
+  ],
+  "why": "An apple is heavier than 2 clips and lighter than 2 kg.",
+  "say": [
+   "Too light: 2 g.",
+   "Too heavy: 2,000 g.",
+   "An apple is about 200 g."
+  ],
+  "answer": "The best estimate for an apple is b) 200 g."
  }
 }

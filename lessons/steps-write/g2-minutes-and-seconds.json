@@ -325,5 +325,65 @@
    "6 × 10 = 60."
   ],
   "answer": "6 × 10 = 60."
+ },
+ "warm-1": {
+  "goal": "We find: 45, 50, ?",
+  "steps": [
+   "45 to 50 is 5 more.",
+   "Every number goes up 5.",
+   "50 and 5 more is 55.",
+   "So the missing number is 55."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "45, 50, 55."
+  ],
+  "answer": "The missing number is 55."
+ },
+ "warm-2": {
+  "goal": "We find: 60 + 17 = ?",
+  "steps": [
+   "Add the tens: 60 + 10 = 70.",
+   "Add the ones: 0 + 7 = 7.",
+   "Put them together: 70 + 7 = 77.",
+   "So 60 + 17 = 77."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "60 + 17 = 77."
+  ],
+  "answer": "60 + 17 = 77."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, 40, 50, ?",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "50 and 10 more is 60.",
+   "So the missing number is 60."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40, 50, 60."
+  ],
+  "answer": "The missing number is 60."
+ },
+ "pre-2": {
+  "goal": "We find: which is shorter, 1 second or 1 minute?",
+  "steps": [
+   "1 second is about 1 clap.",
+   "1 minute is 60 seconds.",
+   "1 is less than 60.",
+   "So 1 second is shorter."
+  ],
+  "why": "1 minute is 60 seconds long.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "1 second is shorter."
+  ],
+  "answer": "1 second is shorter."
  }
 }

@@ -327,5 +327,19 @@
    "75 − 32 = 43."
   ],
   "answer": "75 − 32 = 43."
+ },
+ "pre-2": {
+  "goal": "We compare: 300 and 100.",
+  "steps": [
+   "Start with the greatest place.",
+   "Look at the hundreds: 3 and 1. 3 is more.",
+   "So 300 > 100."
+  ],
+  "why": "300 is greater than 100.",
+  "say": [
+   "Start with the greatest place.",
+   "300 is greater than 100."
+  ],
+  "answer": "300 > 100."
  }
 }

@@ -275,5 +275,84 @@
    "Add the answers."
   ],
   "answer": "963 ÷ 3 = 321. 884 ÷ 4 = 221."
+ },
+ "warm-3": {
+  "goal": "We find: 20 minutes after 3:30.",
+  "steps": [
+   "Start at 3:30.",
+   "Count on 20 minutes in 5s.",
+   "The minute hand goes from the 6 to the 10.",
+   "So 20 minutes after 3:30 is 3:50."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 3:50."
+  ],
+  "answer": "20 minutes after 3:30 is 3:50."
+ },
+ "youdo-3": {
+  "goal": "We find: 728 ÷ 7.",
+  "steps": [
+   "728 is 700 and 28.",
+   "700 ÷ 7 = 100. 28 ÷ 7 = 4.",
+   "100 + 4 = 104. There are 0 tens.",
+   "So circle b) 104."
+  ],
+  "why": "Check: 104 × 7 = 728.",
+  "say": [
+   "700 ÷ 7 = 100.",
+   "28 ÷ 7 = 4.",
+   "728 ÷ 7 = 104."
+  ],
+  "answer": "728 ÷ 7 = 104. Circle b)."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "862 ÷ 2: 400 + 30 + 1 = 431. True.",
+   "369 ÷ 3: 100 + 20 + 3 = 123. True.",
+   "408 ÷ 4: 100 + 2 = 102, not 12. False.",
+   "So True, True, False."
+  ],
+  "why": "Each hundred shared into 4 groups gives 1 hundred, and 408 ÷ 4 = 102.",
+  "say": [
+   "Divide each part.",
+   "408 ÷ 4 = 102.",
+   "True, true, false."
+  ],
+  "answer": "True, True, False (408 ÷ 4 = 102)."
+ },
+ "youdo-6": {
+  "goal": "We find: how many pencils each class has now.",
+  "steps": [
+   "365 is 350 and 15.",
+   "350 ÷ 5 = 70. 15 ÷ 5 = 3. 70 + 3 = 73.",
+   "Each class gives 20: 73 − 20 = 53.",
+   "So each class has 53 pencils now."
+  ],
+  "why": "5 × 73 = 365, and 53 + 20 = 73.",
+  "say": [
+   "365 ÷ 5 = 73.",
+   "73 − 20 = 53.",
+   "53 pencils in each class."
+  ],
+  "answer": "Each class has 53 pencils now."
+ },
+ "youdo-7": {
+  "goal": "We check: is 317 ÷ 5 = 63 r 2?",
+  "steps": [
+   "5 × 60 = 300. 5 × 3 = 15. 5 × 63 = 315.",
+   "Add the remainder: 315 + 2 = 317.",
+   "The total is 317, and 2 is less than 5.",
+   "So circle True. 5 × 63 = 315, and 315 + 2 = 317."
+  ],
+  "why": "Groups times size, plus the remainder, gives the whole back.",
+  "say": [
+   "5 × 63 = 315.",
+   "315 + 2 = 317.",
+   "Jassim is right."
+  ],
+  "answer": "True. 5 × 63 = 315 and 315 + 2 = 317."
  }
 }

@@ -336,5 +336,49 @@
    "3 tens is 30."
   ],
   "answer": "3 tens is 30."
+ },
+ "warm-1": {
+  "goal": "We find: 20, 30, ?",
+  "steps": [
+   "20 to 30 is 10 more.",
+   "Every number goes up 10.",
+   "30 and 10 more is 40.",
+   "So the missing number is 40."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "20, 30, 40."
+  ],
+  "answer": "The missing number is 40."
+ },
+ "warm-2": {
+  "goal": "We find: 6 + ? = 10",
+  "steps": [
+   "Start at 6. Count up to 10.",
+   "6, 7, 8, 9, 10. That is 4 jumps.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 are the 2 parts of 10.",
+  "say": [
+   "The missing number is 4.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, 40, ?",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "40 and 10 more is 50.",
+   "So the missing number is 50."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing number is 50."
  }
 }

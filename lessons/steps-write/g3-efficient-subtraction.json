@@ -76,5 +76,164 @@
    "700 − 348 = 352."
   ],
   "answer": "700 − 348 = 352."
+ },
+ "pre-0": {
+  "goal": "We find: 105 − ? = 100",
+  "steps": [
+   "We take away the gap between 100 and 105.",
+   "Start at 100. Count up to 105.",
+   "100, 101, 102, 103, 104, 105. That is 5 jumps.",
+   "So 105 − 5 = 100."
+  ],
+  "why": "5 is the gap from 100 up to 105.",
+  "say": [
+   "The missing number is 5.",
+   "105 − 5 = 100."
+  ],
+  "answer": "105 − 5 = 100."
+ },
+ "warm-2": {
+  "goal": "We find: 4 fourths = □ whole.",
+  "steps": [
+   "A whole cut into fourths has 4 equal parts.",
+   "4 fourths fill every part.",
+   "So 4 fourths = 1 whole."
+  ],
+  "why": "When all the parts are there, it is 1 whole.",
+  "say": [
+   "Count the fourths.",
+   "4 fourths fill the whole.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "4 fourths = 1 whole."
+ },
+ "wedo-1": {
+  "goal": "We find: 5,900 − 1,652.",
+  "steps": [
+   "Take 1 from both: 5,899 and 1,651.",
+   "Ones: 9 − 1 = 8. Tens: 9 − 5 = 4.",
+   "Hundreds: 8 − 6 = 2. Thousands: 5 − 1 = 4.",
+   "So 5,899 − 1,651 = 4,248."
+  ],
+  "why": "Both numbers are 1 less, and the gap stays the same. No exchange is needed.",
+  "say": [
+   "Take 1 from both.",
+   "The gap stays the same.",
+   "It is 4,248."
+  ],
+  "answer": "5,899 − 1,651 = 4,248."
+ },
+ "wedo-2": {
+  "goal": "We find: 7,385 − 1,999.",
+  "steps": [
+   "1,999 is 1 less than 2,000.",
+   "7,385 − 2,000 = 5,385.",
+   "We took away 1 too many. Add 1 back.",
+   "So 5,385 + 1 = 5,386."
+  ],
+  "why": "2,000 is 1 more than 1,999, and we give the extra 1 back.",
+  "say": [
+   "Take away 2,000.",
+   "Add 1 back.",
+   "It is 5,386."
+  ],
+  "answer": "7,385 − 2,000 = 5,385, then 5,385 + 1 = 5,386."
+ },
+ "youdo-2": {
+  "goal": "We find: 2,027 − 1,999.",
+  "steps": [
+   "1,999 is 1 less than 2,000.",
+   "2,027 − 2,000 = 27.",
+   "We took away 1 too many. Add 1 back.",
+   "So 27 + 1 = 28."
+  ],
+  "why": "2,000 is 1 more than 1,999, and we give the extra 1 back.",
+  "say": [
+   "Take away 2,000.",
+   "Add 1 back.",
+   "It is 28."
+  ],
+  "answer": "2,027 − 2,000 = 27, then 27 + 1 = 28."
+ },
+ "youdo-5": {
+  "goal": "We find: 5,147 − 997.",
+  "steps": [
+   "997 is 3 less than 1,000.",
+   "5,147 − 1,000 = 4,147.",
+   "We took away 3 too many. Add 3 back.",
+   "So 4,147 + 3 = 4,150. Circle 4,150."
+  ],
+  "why": "1,000 is 3 more than 997, and we give the extra 3 back.",
+  "say": [
+   "Take away 1,000.",
+   "Add 3 back.",
+   "Circle 4,150."
+  ],
+  "answer": "5,147 − 997 = 4,150."
+ },
+ "youdo-7": {
+  "goal": "We decide: why does Eman add 1?",
+  "steps": [
+   "Eman must take away 1,999.",
+   "Eman takes away 2,000. That is 1 more than 1,999.",
+   "4,562 − 2,000 = 2,562. Then 2,562 + 1 = 2,563.",
+   "So Eman adds 1 because Eman took away 1 too many."
+  ],
+  "why": "2,000 is 1 more than 1,999, and the extra 1 goes back.",
+  "say": [
+   "2,000 is 1 more.",
+   "Eman took 1 too many.",
+   "Eman adds 1 back."
+  ],
+  "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 6,800 − 4,538 = 6,799 − 4,537?",
+  "steps": [
+   "6,800 − 1 = 6,799.",
+   "4,538 − 1 = 4,537.",
+   "Both numbers are 1 less. The gap stays the same: 2,262.",
+   "So circle True."
+  ],
+  "why": "Take the same from both numbers and the difference does not change.",
+  "say": [
+   "Both are 1 less.",
+   "The gap is the same.",
+   "It is True."
+  ],
+  "answer": "True. Both numbers are 1 less, so the difference is the same."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 3,000 − 1,276?",
+  "steps": [
+   "2,999 − 1,275: both are 1 less. Yes.",
+   "3,001 − 1,277: both are 1 more. Yes.",
+   "2,999 − 1,276: only the first is 1 less. No.",
+   "3,010 − 1,286: both are 10 more. Yes.",
+   "So circle 2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286."
+  ],
+  "why": "The same change on both numbers keeps the gap at 1,724.",
+  "say": [
+   "Look at both numbers.",
+   "Same change, same gap.",
+   "Circle 3 cards."
+  ],
+  "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it."
+ },
+ "youdo-6": {
+  "goal": "We find: how many lights are not blue.",
+  "steps": [
+   "Take 3 from both: 3,002 − 3 = 2,999.",
+   "1,785 − 3 = 1,782.",
+   "2,999 − 1,782 = 1,217. No exchange.",
+   "So 1,217 lights are not blue."
+  ],
+  "why": "Both numbers are 3 less, and the gap stays the same.",
+  "say": [
+   "Take 3 from both.",
+   "2,999 − 1,782 = 1,217.",
+   "1,217 lights are not blue."
+  ],
+  "answer": "2,999 − 1,782 = 1,217 lights are not blue."
  }
 }

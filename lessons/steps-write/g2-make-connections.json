@@ -90,5 +90,162 @@
    "The missing part is 20."
   ],
   "answer": "120 = 100 + 20."
+ },
+ "youdo-4": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "500 + ? = 900: 5 + 4 = 9. We need 4 hundreds.",
+   "? − 300 = 400: 7 hundreds is 3 hundreds and 4 hundreds.",
+   "So 500 + 400 = 900 and 700 − 300 = 400."
+  ],
+  "why": "The whole is 400 and 300 together.",
+  "say": [
+   "500 + 400 = 900.",
+   "700 − 300 = 400."
+  ],
+  "answer": "500 + 400 = 900, 700 − 300 = 400."
+ },
+ "exit-1": {
+  "goal": "We find: 130 − 60 = ?",
+  "steps": [
+   "Use the fact: 13 − 6 = 7.",
+   "130 is 13 tens. 60 is 6 tens.",
+   "13 tens − 6 tens = 7 tens.",
+   "So 130 − 60 = 70."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "13 − 6 = 7.",
+   "13 tens − 6 tens = 7 tens.",
+   "130 − 60 = 70."
+  ],
+  "answer": "130 − 60 = 70, because 13 tens − 6 tens = 7 tens."
+ },
+ "youdo-2": {
+  "goal": "We find: 150 − 80 = ?",
+  "steps": [
+   "Use the fact: 15 − 8 = 7.",
+   "150 is 15 tens. 80 is 8 tens.",
+   "15 tens − 8 tens = 7 tens.",
+   "So 150 − 80 = 70."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "15 − 8 = 7.",
+   "15 tens − 8 tens = 7 tens.",
+   "150 − 80 = 70."
+  ],
+  "answer": "150 − 80 = 70, because 15 tens − 8 tens = 7 tens."
+ },
+ "ido-2": {
+  "goal": "We find: 830 − 50 = ?",
+  "steps": [
+   "Use the fact: 83 − 5 = 78.",
+   "830 is 83 tens. 50 is 5 tens.",
+   "83 tens − 5 tens = 78 tens.",
+   "So 830 − 50 = 780."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "83 − 5 = 78.",
+   "83 tens − 5 tens = 78 tens.",
+   "78 tens is 780."
+  ],
+  "answer": "830 − 50 = 780."
+ },
+ "warm-3": {
+  "goal": "We find: 150 + 50 = ?",
+  "steps": [
+   "Count in 50s: 50, 100, 150.",
+   "The next number is 50 more.",
+   "5 tens + 5 tens = 10 tens. That is 1 more hundred.",
+   "So 150 + 50 = 200."
+  ],
+  "why": "2 fifties make 1 hundred.",
+  "say": [
+   "50, 100, 150, 200.",
+   "150 + 50 = 200."
+  ],
+  "answer": "200 comes after 150."
+ },
+ "wedo-0": {
+  "goal": "We find: 70 + 20 = ? and 700 + 200 = ?",
+  "steps": [
+   "Use the fact: 7 + 2 = 9.",
+   "7 tens + 2 tens = 9 tens.",
+   "7 hundreds + 2 hundreds = 9 hundreds.",
+   "So 70 + 20 = 90 and 700 + 200 = 900."
+  ],
+  "why": "The fact is the same. Only the unit changes: ones, tens, hundreds.",
+  "say": [
+   "7 + 2 = 9.",
+   "9 tens is 90.",
+   "9 hundreds is 900."
+  ],
+  "answer": "70 + 20 = 90 and 700 + 200 = 900."
+ },
+ "youdo-0": {
+  "goal": "We find: 20 + 70 = ? and 200 + 700 = ?",
+  "steps": [
+   "Use the fact: 2 + 7 = 9.",
+   "2 tens + 7 tens = 9 tens.",
+   "2 hundreds + 7 hundreds = 9 hundreds.",
+   "So 20 + 70 = 90 and 200 + 700 = 900."
+  ],
+  "why": "The fact is the same. Only the unit changes: ones, tens, hundreds.",
+  "say": [
+   "2 + 7 = 9.",
+   "9 tens is 90.",
+   "9 hundreds is 900."
+  ],
+  "answer": "20 + 70 = 90 and 200 + 700 = 900."
+ },
+ "wedo-1": {
+  "goal": "We check 3 facts with tens and hundreds.",
+  "steps": [
+   "5 tens + 6 tens = 11 tens. That is 110, not 111.",
+   "7 tens − 3 tens = 4 tens. That is 40.",
+   "9 hundreds − 4 hundreds = 5 hundreds. That is 500.",
+   "So circle False, True, True."
+  ],
+  "why": "Tens and tens make tens, with 0 ones.",
+  "say": [
+   "11 tens is 110, not 111.",
+   "4 tens is 40.",
+   "5 hundreds is 500."
+  ],
+  "answer": "50 + 60 = 111 is false. The other 2 are true."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 tens + 5 tens = ?",
+  "steps": [
+   "8 + 5 = 13.",
+   "8 tens + 5 tens = 13 tens.",
+   "13 tens is 1 hundred and 3 tens.",
+   "So 13 tens is 130: circle b) 130."
+  ],
+  "why": "10 tens make 1 hundred, and 3 tens are left.",
+  "say": [
+   "8 + 5 = 13.",
+   "13 tens is 130."
+  ],
+  "answer": "8 tens + 5 tens = b) 130."
+ },
+ "youdo-6": {
+  "goal": "We check: is 60 + 50 = 1,100?",
+  "steps": [
+   "6 + 5 = 11.",
+   "6 tens + 5 tens = 11 tens.",
+   "11 tens is 1 hundred and 1 ten: 110.",
+   "1,100 is 11 hundreds, not 11 tens.",
+   "So circle No. 60 + 50 = 110."
+  ],
+  "why": "11 tens is 110. 11 hundreds is 1,100.",
+  "say": [
+   "6 tens + 5 tens = 11 tens.",
+   "11 tens is 110.",
+   "Asma is not right."
+  ],
+  "answer": "No. 60 + 50 = 110."
  }
 }

@@ -160,5 +160,148 @@
    "36 + 23 = 59."
   ],
   "answer": "36 + 23 = 59."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 2 = ?",
+  "steps": [
+   "8 × 2 is 8 groups of 2.",
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "So 8 × 2 = 16."
+  ],
+  "why": "8 groups of 2 make 16.",
+  "say": [
+   "8 groups of 2.",
+   "8 × 2 = 16."
+  ],
+  "answer": "8 × 2 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: 60 ÷ 3 = ?",
+  "steps": [
+   "Use the fact: 6 ÷ 3 = 2.",
+   "60 is 6 tens.",
+   "6 tens ÷ 3 = 2 tens.",
+   "So 60 ÷ 3 = 20."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "6 ÷ 3 = 2.",
+   "6 tens ÷ 3 = 2 tens.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "6 tens ÷ 3 = 2 tens. 60 ÷ 3 = 20."
+ },
+ "youdo-2": {
+  "goal": "We find: 90 ÷ 3 = ?",
+  "steps": [
+   "Use the fact: 9 ÷ 3 = 3.",
+   "90 is 9 tens.",
+   "9 tens ÷ 3 = 3 tens.",
+   "So 90 ÷ 3 = 30."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "9 ÷ 3 = 3.",
+   "9 tens ÷ 3 = 3 tens.",
+   "90 ÷ 3 = 30."
+  ],
+  "answer": "90 ÷ 3 = 30."
+ },
+ "youdo-4": {
+  "goal": "We find: 80 ÷ 4 = ?",
+  "steps": [
+   "Use the fact: 8 ÷ 4 = 2.",
+   "80 is 8 tens.",
+   "8 tens ÷ 4 = 2 tens.",
+   "So 80 ÷ 4 = 20: circle b) 20."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "8 ÷ 4 = 2.",
+   "8 tens ÷ 4 = 2 tens.",
+   "80 ÷ 4 = 20."
+  ],
+  "answer": "80 ÷ 4 = b) 20."
+ },
+ "wedo-2": {
+  "goal": "We check: is 240 ÷ 80 = 30?",
+  "steps": [
+   "24 ÷ 8 = 3.",
+   "240 is 24 tens. 80 is 8 tens.",
+   "24 tens has 3 groups of 8 tens: 80, 160, 240.",
+   "So circle False. 240 ÷ 80 = 3, not 30."
+  ],
+  "why": "Both numbers are tens, and the number of groups stays the same.",
+  "say": [
+   "24 ÷ 8 = 3.",
+   "24 tens ÷ 8 tens = 3.",
+   "240 ÷ 80 = 3."
+  ],
+  "answer": "False. 24 ÷ 8 = 3 and 240 ÷ 80 = 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 × 40 = ? and 50 × 4 = ?",
+  "steps": [
+   "Use the fact: 5 × 4 = 20.",
+   "5 × 4 tens = 20 tens.",
+   "5 tens × 4 = 20 tens.",
+   "So 5 × 40 = 200 and 50 × 4 = 200."
+  ],
+  "why": "One number is 10 times as big, and the answer is 10 times as big.",
+  "say": [
+   "5 × 4 = 20.",
+   "5 × 4 tens = 20 tens.",
+   "20 tens is 200."
+  ],
+  "answer": "5 × 40 = 200 and 50 × 4 = 200."
+ },
+ "youdo-3": {
+  "goal": "We find: ? × 4 = 80 and 60 ÷ ? = 20",
+  "steps": [
+   "80 is 8 tens. 2 × 4 = 8, and 2 tens × 4 = 8 tens.",
+   "2 tens is 20.",
+   "60 is 6 tens. 20 is 2 tens. 6 ÷ 3 = 2.",
+   "So 20 × 4 = 80 and 60 ÷ 3 = 20."
+  ],
+  "why": "We use facts we know with tens.",
+  "say": [
+   "2 tens × 4 = 8 tens.",
+   "20 × 4 = 80.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "20 × 4 = 80 and 60 ÷ 3 = 20."
+ },
+ "youdo-6": {
+  "goal": "We find: 150 ÷ 5 = ?",
+  "steps": [
+   "150 is 15 tens.",
+   "15 ÷ 5 = 3.",
+   "15 tens ÷ 5 = 3 tens.",
+   "So 150 ÷ 5 = 30: 30 pencils in 1 box."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "15 ÷ 5 = 3.",
+   "15 tens ÷ 5 = 3 tens.",
+   "30 pencils in 1 box."
+  ],
+  "answer": "15 ÷ 5 = 3 and 150 ÷ 5 = 30. There are 30 pencils in 1 box."
+ },
+ "youdo-7": {
+  "goal": "We find: 40 × 3 = ? and 40 × 30 = ?",
+  "steps": [
+   "4 × 3 = 12.",
+   "40 × 3 is 12 tens: 120.",
+   "40 × 30 is 10 times as big as 40 × 3.",
+   "Amir made both numbers 10 times as big, but gave the total for only one.",
+   "So 40 × 3 = 120 and 40 × 30 = 1,200. Amir is wrong."
+  ],
+  "why": "Two numbers 10 times as big make the total 100 times as big.",
+  "say": [
+   "40 × 3 = 120.",
+   "40 × 30 is 10 times 120.",
+   "40 × 30 = 1,200."
+  ],
+  "answer": "40 × 3 = 120. 40 × 30 = 1,200, not 120."
  }
 }

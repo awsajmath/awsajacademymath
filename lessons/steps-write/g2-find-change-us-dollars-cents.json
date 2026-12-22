@@ -271,5 +271,81 @@
    "Circle QR 1 and 40 dh."
   ],
   "answer": "QR 1 and 40 dh"
+ },
+ "warm-1": {
+  "goal": "We find: 50 + ? = 100",
+  "steps": [
+   "50 is 5 tens. 100 is 10 tens.",
+   "5 + 5 = 10. We need 5 tens.",
+   "So 50 + 50 = 100."
+  ],
+  "why": "50 and 50 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 50.",
+   "50 + 50 = 100."
+  ],
+  "answer": "50 + 50 = 100."
+ },
+ "warm-2": {
+  "goal": "We compare: 512 and 521.",
+  "steps": [
+   "The hundreds are the same: 5.",
+   "Look at the tens: 1 and 2. 2 is more.",
+   "So 512 < 521."
+  ],
+  "why": "512 is less than 521.",
+  "say": [
+   "Start with the greatest place.",
+   "512 is less than 521."
+  ],
+  "answer": "512 < 521."
+ },
+ "wedo-2": {
+  "goal": "We check: is QR 5 and 25 dh + 75 dh the same as QR 6?",
+  "steps": [
+   "Put the dirhams together: 25 + 75 = 100 dh.",
+   "100 dh = QR 1.",
+   "QR 5 + QR 1 = QR 6.",
+   "So the change is right: circle True."
+  ],
+  "why": "Cost and change together make the money paid.",
+  "say": [
+   "25 + 75 = 100 dh.",
+   "100 dh is QR 1.",
+   "QR 5 + QR 1 = QR 6."
+  ],
+  "answer": "True. QR 5 and 25 dh + 75 dh = QR 6."
+ },
+ "wedo-3": {
+  "goal": "We find: QR 5 − QR 3 and 40 dh = ?",
+  "steps": [
+   "Start at QR 3 and 40 dh.",
+   "Jump 60 dh to QR 4.",
+   "Jump QR 1 to QR 5.",
+   "So the juice costs QR 1 and 60 dh."
+  ],
+  "why": "Cost and change together make QR 5.",
+  "say": [
+   "60 dh to QR 4.",
+   "QR 1 to QR 5.",
+   "QR 1 and 60 dh."
+  ],
+  "answer": "The juice costs QR 1 and 60 dh."
+ },
+ "youdo-5": {
+  "goal": "We check: is QR 5 − QR 2 and 50 dh the same as QR 2 and 50 dh?",
+  "steps": [
+   "Start at QR 2 and 50 dh.",
+   "Jump 50 dh to QR 3.",
+   "Jump QR 2 to QR 5.",
+   "So the change is QR 2 and 50 dh: circle True."
+  ],
+  "why": "The jumps from the cost to QR 5 are the change.",
+  "say": [
+   "50 dh to QR 3.",
+   "QR 2 to QR 5.",
+   "It is true."
+  ],
+  "answer": "True. The change is QR 2 and 50 dh."
  }
 }

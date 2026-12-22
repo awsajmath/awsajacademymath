@@ -119,5 +119,116 @@
    "16 + 4 = 20."
   ],
   "answer": "6 + 4 = 10. 16 + 4 = 20."
+ },
+ "youdo-4": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "47 + ? = 50: 47, 48, 49, 50. That is 3 jumps.",
+   "75 + ? = 80: 75, 76, 77, 78, 79, 80. That is 5 jumps.",
+   "18 + ? = 20: 18, 19, 20. That is 2 jumps.",
+   "91 + ? = 100: 91, 92, 93, 94, 95, 96, 97, 98, 99, 100. That is 9 jumps.",
+   "So 47 + 3 = 50, 75 + 5 = 80, 18 + 2 = 20 and 91 + 9 = 100."
+  ],
+  "why": "91 and 9 are the 2 parts of 100.",
+  "say": [
+   "47 + 3 = 50.",
+   "75 + 5 = 80.",
+   "18 + 2 = 20.",
+   "91 + 9 = 100."
+  ],
+  "answer": "47 + 3 = 50, 75 + 5 = 80, 18 + 2 = 20, 91 + 9 = 100."
+ },
+ "exit-1": {
+  "goal": "We find: ? + 53 = 60",
+  "steps": [
+   "53 has 3 ones.",
+   "3 needs 7 to make 10.",
+   "53 and 7 more is 60.",
+   "So 7 + 53 = 60. The bond to 10 for 3 is 7."
+  ],
+  "why": "7 and 3 fill a ten. 5 tens and 1 more ten is 60.",
+  "say": [
+   "3 and 7 make 10.",
+   "7 + 53 = 60."
+  ],
+  "answer": "The missing number is 7."
+ },
+ "pre-2": {
+  "goal": "We find: the next 10 after 43.",
+  "steps": [
+   "43 has 4 tens.",
+   "1 more ten is 5 tens.",
+   "So the next 10 is 50."
+  ],
+  "why": "The next 10 has 1 more ten and 0 ones.",
+  "say": [
+   "43 has 4 tens.",
+   "The next 10 is 50."
+  ],
+  "answer": "The next 10 after 43 is 50."
+ },
+ "wedo-1": {
+  "goal": "We find: the next 10 after 37.",
+  "steps": [
+   "37 has 3 tens. The next 10 is 4 tens: 40.",
+   "7 needs 3 to make 10.",
+   "So the next 10 is 40, and 37 + 3 = 40."
+  ],
+  "why": "7 and 3 fill a ten.",
+  "say": [
+   "The next 10 is 40.",
+   "7 and 3 make 10.",
+   "37 + 3 = 40."
+  ],
+  "answer": "The next 10 after 37 is 40. 37 + 3 = 40."
+ },
+ "youdo-2": {
+  "goal": "We find: the next 10 after 27, 16, 45 and 81.",
+  "steps": [
+   "27 has 2 tens. The next 10 is 3 tens: 30.",
+   "16 has 1 ten. The next 10 is 2 tens: 20.",
+   "45 has 4 tens. The next 10 is 5 tens: 50.",
+   "81 has 8 tens. The next 10 is 9 tens: 90.",
+   "So 27 → 30, 16 → 20, 45 → 50, 81 → 90."
+  ],
+  "why": "The next 10 always has 1 more ten.",
+  "say": [
+   "Read the tens.",
+   "Go to 1 more ten.",
+   "30, 20, 50, 90."
+  ],
+  "answer": "The next 10s are 30, 20, 50 and 90."
+ },
+ "youdo-5": {
+  "goal": "We find: 64 + ? = 70",
+  "steps": [
+   "64 has 4 ones.",
+   "4 needs 6 to make 10.",
+   "64 and 6 more is 70.",
+   "So 64 + 6 = 70. Circle b)."
+  ],
+  "why": "4 and 6 fill a ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "64 + 6 = 70."
+  ],
+  "answer": "b) 64 + 6 = 70."
+ },
+ "youdo-6": {
+  "goal": "We write 3 more facts like Majid's.",
+  "steps": [
+   "Majid adds 6 to numbers with 4 ones.",
+   "The next numbers with 4 ones are 34, 44 and 54.",
+   "4 and 6 make a new ten each time.",
+   "So 34 + 6 = 40, 44 + 6 = 50 and 54 + 6 = 60."
+  ],
+  "why": "4 + 6 = 10, and each time we go to the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "34 + 6 = 40.",
+   "44 + 6 = 50.",
+   "54 + 6 = 60."
+  ],
+  "answer": "For example, 34 + 6 = 40, 44 + 6 = 50 and 54 + 6 = 60."
  }
 }

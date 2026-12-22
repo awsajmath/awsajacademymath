@@ -215,5 +215,83 @@
    "845 + 72 = 917."
   ],
   "answer": "845 + 72 = 917."
+ },
+ "warm-2": {
+  "goal": "We compare: 476 and 467.",
+  "steps": [
+   "The hundreds are the same: 4.",
+   "Look at the tens: 7 and 6. 7 is more.",
+   "So 476 > 467."
+  ],
+  "why": "476 is greater than 467.",
+  "say": [
+   "Start with the greatest place.",
+   "476 is greater than 467."
+  ],
+  "answer": "476 > 467."
+ },
+ "pre-1": {
+  "goal": "We find: 45 + 20 = ?",
+  "steps": [
+   "Add the tens: 4 + 2 = 6 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 20 = 65."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 20 = 65."
+  ],
+  "answer": "45 + 20 = 65."
+ },
+ "exit-1": {
+  "goal": "We find: 307 + 84 = ?",
+  "steps": [
+   "The 8 in 84 is 8 tens. It goes in the tens column.",
+   "Ones: 7 + 4 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 8 + 1 = 9.",
+   "Hundreds: 3.",
+   "So 307 + 84 = 391."
+  ],
+  "why": "The 8 is worth 80, so it goes under the tens.",
+  "say": [
+   "8 tens go under tens.",
+   "7 + 4 = 11. Exchange.",
+   "307 + 84 = 391."
+  ],
+  "answer": "The 8 goes in the tens column. 307 + 84 = 391."
+ },
+ "youdo-3": {
+  "goal": "We find: 436 + 85, and how many exchanges.",
+  "steps": [
+   "Ones: 6 + 5 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 3 + 8 + 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 1 = 5.",
+   "So 436 + 85 = 521, with 2 exchanges."
+  ],
+  "why": "The ones and the tens both make 10 or more.",
+  "say": [
+   "11 ones: exchange.",
+   "12 tens: exchange.",
+   "2 exchanges. 521."
+  ],
+  "answer": "436 + 85 = 521. There are 2 exchanges."
+ },
+ "youdo-4": {
+  "goal": "We find: how much the bike and the helmet cost altogether.",
+  "steps": [
+   "Ones: 9 + 8 = 17. Write 7. Exchange 10 ones for 1 ten.",
+   "Tens: 3 + 6 + 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 1 = 8.",
+   "So QR 739 + QR 68 = QR 807."
+  ],
+  "why": "The 2 prices are parts. The total cost is the whole.",
+  "say": [
+   "17 ones: exchange.",
+   "10 tens: exchange.",
+   "The total is QR 807."
+  ],
+  "answer": "They cost QR 807 altogether."
  }
 }
