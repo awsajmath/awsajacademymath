@@ -1,12 +1,12 @@
 {
  "slug": "g1-count-in-3s",
  "scripts": {
-  "2edf23208b": "9 is 5 and 4. / *Take away* makes it less. | 9 − 4 = [5].",
+  "2edf23208b": "9 is [5] and 4. / *Take away* makes it less. | 9 − 4 = [5].",
   "0979e76453": "The *tens digit* / says how many tens. | 2 tens and 7 ones / is [27], not 72.",
-  "b9c41b6bff": "A triangle has *3 sides*. / I count each side once. | I circle / [the triangle].",
-  "4a33dfef63": "Add *tens* like ones. / 3 + 4 = 7. | 3 tens + 4 tens / = [7] tens / = [70].",
+  "b9c41b6bff": "A [triangle] has *3 sides*. / I count each side once. | I circle / [the triangle].",
+  "4a33dfef63": "Add *tens* like ones. / 3 + 4 = [7]. | 3 tens + 4 tens / = [7] tens / = [70].",
   "da98db145f": "Count in *2s*: / add 2 each time. | 2, 4, 6, / [8].",
-  "badae2fa3f": "I start at 6 / and *count on* 3. | 7, 8, 9. / 6 + 3 = [9].",
+  "badae2fa3f": "I start at 6 / and *count on* 3. | 7, 8, [9]. / 6 + 3 = [9].",
   "fd3bf5c324": "*Equal groups* / have the same amount. | Each plate has / [3] counters.",
   "065298aa79": "Count in *3s*: / add 3 each time. | 3, 6, 9. / 9 + 3 = [12].",
   "0dfbec1f1c": "Each tower is *3 more*. / Count in 3s. | 3, 6, 9, 12, 15, / [18], [21].",
@@ -30,6 +30,7 @@
   "01e8baa8fd": "Each day is *3 more*. / 4 days is 4 jumps. | 12, [15], [18], [21], [24]. / Khalid has [24] stickers.",
   "15bdaa0cfc": "Some numbers are / in *both* counts. | [6], [12] and [18] / are in both.",
   "2957a451f7": "Each jump is *3*. / Count in 3s: / add 3 each time. | 0, 3, 6, / [9], [12], [15].",
-  "29cd8fcff3": "Count in *3s*: / add 3 each time. | 30, 33, 36, / [39], [42], [45]."
+  "29cd8fcff3": "Count in *3s*: / add 3 each time. | 30, 33, 36, / [39], [42], [45].",
+  "5a49a93406": "Count in *3s*: / 3, 6, 9, 12. | 9 is [said]: [Yes]. / 11 is [not said]: [No]."
  }
 }

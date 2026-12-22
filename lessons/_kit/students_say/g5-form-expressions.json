@@ -1,11 +1,11 @@
 {
  "slug": "g5-form-expressions",
  "scripts": {
-  "e2faf771fb": "12 is 10 and 2. / I *split* the 12. | 6 × 10 = 60. / 6 × 2 = 12. / 6 × 12 = [72].",
+  "e2faf771fb": "12 is 10 and 2. / I *split* the 12. | 6 × 10 = [60]. / 6 × 2 = [12]. / 6 × 12 = [72].",
   "fc803fdacf": "The tens digit is 7. / *7 rounds up* / to the next hundred. | 4,678 rounds / to [4,700].",
-  "c972eb4d5a": "1 fourth of 20 / is *5*. / 3 fourths is 3 lots of 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "c972eb4d5a": "1 fourth of 20 / is [5]. / 3 fourths is 3 lots of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
   "9741fdbb17": "A *straight angle* / is 180°. | 180 − 110 = [70]. / The angle is [70]°.",
-  "43c41f631d": "1 fourth of 20 / is *5*. / 3 fourths is 3 lots of 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "43c41f631d": "1 fourth of 20 / is [5]. / 3 fourths is 3 lots of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
   "afb4b36ef0": "A machine does / the steps *in order*. | 5 × 3 = [15]. / 15 + 2 = [17].",
   "9d1586e52e": "*More than* / means add. | 10 + 3 = [13]. / 3 more than 10 / is [13].",
   "ee65791773": "Adding equal groups / is *multiply*. | 4 + 4 + 4 / is 3 groups of [4]. / 3 × [4].",
@@ -25,6 +25,7 @@
   "3a03bb34e3": "*More than* means add. / Double means × 2. | 5 more than y / is [y + 5]. / Double y is [2y].",
   "7aa9ebb71e": "I *simplify*. / Cubes with cubes, / ones with ones. | 3a, a and a / make [5a]. / So it is [5a + 2].",
   "a846a65fb9": "*n + 3*: 1 cube, 3 ones. / 3n: 3 cubes. | n + 3 is [not] 3n. / I circle [No].",
-  "ef59b0a9b3": "*Perimeter* adds / all 4 sides. / Then I simplify. | a + b + a + b / = [2a] + [2b]."
+  "ef59b0a9b3": "*Perimeter* adds / all 4 sides. / Then I simplify. | a + b + a + b / = [2a] + [2b].",
+  "7e06f7538b": "A machine does / the steps *in order*. | 5 × 3 = [15]. / [15] + 2 = [17]."
  }
 }
