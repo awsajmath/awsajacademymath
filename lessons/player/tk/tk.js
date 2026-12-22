@@ -736,7 +736,7 @@
     let ans = answersOf(rec, cfg); const giv = givensOf(rec);
     if (!ans.length) return cfg;
     // "50 cm (3 m = 300 cm; 300 ÷ 6 = 50)": the working in brackets is not the answer, its numbers stay in the set-up
-    if (!(rec && rec.answer != null)) { const w = probWork(), out = numsIn(w.replace(/\([^()]*=[^()]*\)/g, ' ')); if (/\([^()]*=/.test(w) && out.length) ans = out; }
+    if (!(rec && rec.answer != null)) { const w = probWork(), out = numsIn(w.replace(/\([^()]*=[^()]*\)/g, ' ')); if (/\([^()]*=/.test(w) && out.length === 1) ans = out; }
     // A.hit(v): v is the problem's answer and not a number the problem gives
     const A = { vals: ans, gives: giv, hit: v => { const x = typeof v === 'number' ? v : parseNum(v); return Number.isFinite(x) && ans.some(a => near(a, x)) && !giv.some(g => near(g, x)); } };
     try { return def.hideAnswer(norm(cfg), A) || cfg; } catch (e) { return cfg; }
