@@ -100,6 +100,13 @@
       P.forEach((p, i) => { const g = geo(sh, this.cx(s, i)); p.c = cutsFor(g, W[p.w], n, p.uq); p.on = '1'.repeat(sh0) + '0'.repeat(this.nParts(s, p) - sh0); });
       return s;
     },
+    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js) on the shape on screen
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fracShape: ctx => toKit(ctx.s.sh) || 'bar',
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'partition'), t = p && p.tr && p.tr[0]; if (!t || t.d < 2 || t.d > MAXN || c0.unequal) return null;
+      return t.d === int(c0.parts, 2) ? null : Object.assign({}, c0, { parts: t.d, shade: t.n && t.n <= t.d ? t.n : 0, _c0: c0 });
+    },
     fix(ctx) { const s = ctx.s; s.P.forEach(p => { const k = this.nParts(s, p); if (typeof p.on !== 'string' || p.on.length !== k) p.on = '0'.repeat(k); }); },
     cx: (s, i) => 4 + (i + 0.5) * box(s).bw,
     way(s, p) { const W = ways(s.sh, s.n, s.cut); return W[p.w % W.length]; },
@@ -154,6 +161,7 @@
     },
     summary(ctx) { const s = ctx.s; return { shape: s.sh, n: s.n, free: s.free, pieces: s.P.map((p, i) => { const I = this.info(s, i); return { way: I.way.t + (I.way.d ? 'd' : ''), parts: I.polys.length, equal: I.eq, unequal: !!p.uq, on: p.on, areas: I.A.map(a => Math.round(a)) }; }), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
       const { s, v } = ctx, B = box(s), BY = B.by, W = s.P.length * B.bw + 8, H = B.H, sel = ctx.sel || {};
       let g = '';
       s.P.forEach((p, i) => {

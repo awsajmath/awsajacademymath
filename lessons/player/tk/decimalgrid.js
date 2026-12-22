@@ -134,6 +134,17 @@
       }
     },
     col0: () => ({}),
+    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js). The amount shown stays a "?" when it is the answer;
+    // a set-up that shows none of the problem's numbers opens with the problem's first one
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;
+      const s = def.init(c0), v = count(s) / s.n, t0 = (p.tr || [])[0], given = X.says(p), c = Object.assign({}, c0, { _c0: c0 });
+      if (count(s, 2) && t0 && t0.n && ['compare', 'claim', 'most', 'order', 'pick', 'equiv'].includes(p.kind) && [10, 100, 1000].includes(t0.d) && !/[+]/.test(p.eq(false))) return Object.assign(c, { grid: t0.d, shaded: t0.n, shaded2: 0 });
+      if (v && X.tells(p, v)) return Object.assign(c, { show: 'hidden' });
+      if (!given.some(x => X.near(x, v)) && !count(s, 2) && t0 && [10, 100, 1000].includes(t0.d) && t0.n && given.length) return Object.assign(c, { grid: t0.d, shaded: t0.n, shaded2: 0 });
+      return null;
+    },
     fix(ctx) { const s = ctx.s; if (typeof s.c !== 'string') s.c = '0'.repeat(s.n || 100); s.G = Math.max(1, Math.ceil(s.c.length / s.n)); s.tap = s.tap || 'one'; },
     remember(ctx) { LS.set(memKey(ctx.cfg), { grid: ctx.s.n, cells: ctx.s.c, cfg: JSON.stringify(ctx.cfg) }); },
     // one reading: the decimal (a "?" when the set-up hides it); the count of parts is the stepper under the picture
@@ -179,14 +190,16 @@
       return out;
     },
     note(ctx) {
+      if (ctx.s.dm) return '';   // Show me has its own words
       const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), on = ctx.shown('d'), bits = [];
       if (a && b) bits.push(`${dec(a, n)} + ${dec(b, n)} = ${on ? dec(t, n) : '?'}`);
-      else if (on && n >= 100 && t && t % (n / 10) === 0) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
+      else if (on && !ctx.dplan && n >= 100 && t && t % (n / 10) === 0) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
       if (s.rounded) bits.push('<span class="warn">Rounded: this grid cannot show that amount exactly</span>');
       return bits.join(' &nbsp; ');
     },
     summary: ctx => { const s = ctx.s; return { grid: s.n, wholes: s.G, shaded: count(s, 1), shaded2: count(s, 2), decimal: dec(count(s), s.n), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
       fitRoom(ctx); ctx._ra = ctx.s._a;
       const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n;
       let g = '';

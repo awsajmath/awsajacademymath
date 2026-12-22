@@ -157,6 +157,20 @@
       s.shp0 = FS.norm(cfg.shape);
       return s;
     },
+    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js). A wall without the problem's fractions, or with its
+    // answer shaded, opens with the problem's own strips
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionstrips'); if (!p || !p.tr || !p.tr.length) return null;
+      const s = def.init(c0), G = p.tr.filter(t => !t.q), dens = s.rows.map(r => r.d), told = s.rows.some(r => shN(r) && X.tells(p, shN(r) / r.d));
+      const has = G.every(t => s.rows.some(r => r.d === t.d && (!t.n || !shN(r) || shN(r) === t.n)));
+      if (has && !told) return null;
+      const c = Object.assign({}, c0, { _c0: c0 }), ds = G.map(t => t.d), uni = ds.filter((d, i) => ds.indexOf(d) === i);
+      if (ds.some(d => d > 100)) return null;
+      delete c.compare; delete c.pieces; delete c.line;
+      c.dens = [1].concat(uni.filter(d => d > 1)); if (has) c.dens = dens.filter((d, i) => dens.indexOf(d) === i); c.shade = {}; G.forEach(t => { if (t.n && !c.shade[t.d]) c.shade[t.d] = t.n; });
+      return c;
+    },
     fix(ctx) { const s = ctx.s; s.rows = s.rows || []; s.tray = s.tray || []; },
     // the problem's own fractions, when it compares (greater, less, order, <, >) or adds / subtracts 2 or more of them
     // (the same reading as the fraction bar's allFracs, PR 38)
@@ -294,6 +308,7 @@
     summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length, shape: shapeOf(ctx), drawn: drawnShape(ctx), view: viewOf(ctx) }; },
     fluid: 'both',                 // drawn again when its room changes (the label size and the parts' height follow the room)
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) return;
       const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s), shp = drawnShape(ctx), vw = viewOf(ctx);
       FS.head(ctx, { kinds: SHAPES, shape: shapeOf(ctx), view: canView(s) ? vw || '' : null, hide: v.host.clientHeight < 250 });
       ctx._fsDrawn = shp;

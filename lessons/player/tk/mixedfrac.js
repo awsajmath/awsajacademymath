@@ -567,7 +567,15 @@
 
   const def = {
     key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
-    demo,
+    // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, in fractionbar.js)
+    demo: (ctx, P) => demo(ctx, P) || (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X || cfg.k !== 'fractioncircles') return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractioncircles'), t = p && p.tr && p.tr[0]; if (!t || t.q || t.d > 12) return null;
+      const n = num(c0.shaded != null ? c0.shaded : c0.num), d = num(c0.den) || 4, v = n / d, g = X.says(p);
+      if (p.kind === 'name' || (d === t.d && n === t.n) || (Number.isFinite(v) && !X.tells(p, v) && g.some(x => X.near(x, v)))) return null;
+      const c = Object.assign({}, c0, { den: t.d, num: t.n || 0, _c0: c0 }); delete c.shaded; delete c.whole; return c;
+    },
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg, ctx) {
       const fc = (ctx && ctx.key === 'fractioncircles') || cfg.k === 'fractioncircles';
@@ -692,6 +700,7 @@
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
       // the pill row; in Show me in a short room (a Guide-panel tab) it waits behind the gear, so the picture keeps its room
       FS.head(ctx, { kinds: SHAPES, shape, view: view || '', hide: !!s.dm && ctx.v.host.clientHeight < 380 });
+      if (s.dm && Array.isArray(s.dm.rows) && TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) { ctx._dmSvg = null; return; }
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; setDW(rm);
       const Hof = (lo, k) => clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : k)), lo, 1100);
       if (s.dm) {

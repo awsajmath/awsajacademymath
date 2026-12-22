@@ -150,10 +150,22 @@
       return out;
     },
     joinFirst: true,
+    // Show me: the shared fraction steps (TK.FracShow, in fractionbar.js) on number lines. A set-up without the problem's
+    // lines gets them, and a mark on the answer opens as a "?"
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionlines'); if (!p || !p.tr) return null;
+      const s = def.init(c0), G = p.tr.filter(t => t.d <= 24), dens = s.dens.slice(), miss = G.map(t => t.d).filter((d, i, a) => !dens.includes(d) && a.indexOf(d) === i); let hit = false;
+      const to = Math.min(3, Math.max(s.to, ...G.map(t => t.W || 1))), marks = (Array.isArray(c0.marks) ? c0.marks : c0.marks != null ? [c0.marks] : []).map(m => { const f = fracOf(m); if (f && f[1] && !(m && typeof m === 'object') && X.tells(p, f[0] / f[1])) { hit = true; return { at: f[0] + '/' + f[1], show: '?' }; } return m; });
+      if (!miss.length && !hit && to === s.to) return null;
+      const L = miss.length ? miss.concat(dens).slice(0, Math.max(miss.length, dens.length)).slice(0, 5).sort((a, b) => a - b) : dens;
+      return Object.assign({}, c0, { dens: L, to, marks, _c0: c0 });
+    },
     fromFJ: J => J.d <= 24 ? { dens: [J.d], to: Math.max(1, Math.ceil(Math.max(J.total, J.n[0]) / J.d)), marks: [{ at: J.total + '/' + J.d, show: '?' }] } : null,
     summary: ctx => { const s = ctx.s; return { dens: s.dens.slice(), to: s.to, marks: s.marks.map(m => m.k + '/' + s.dens[m.li]), values: s.marks.map(m => Math.round(val(s, m) * 1e6) / 1e6), guide: s.guide, hidden: s.hid.slice(), labels: s.labels, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     lineY: (s, li) => TOP + li * RH,
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
       const { s, v } = ctx, sel = ctx.sel || {}, H = this.lineY(s, s.dens.length - 1) + 70, rm = ctx.room();
       Object.defineProperty(s, '_w', { value: rm.w > 40 && rm.h > 40 ? clamp(Math.round(H * rm.w / rm.h), 640, 920) : 920, writable: true, configurable: true, enumerable: false });
       const W = WOf(s), L = LOf(s), X1 = X1Of(s);
