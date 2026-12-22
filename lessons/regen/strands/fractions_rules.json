@@ -895,6 +895,11 @@
   },
   {
    "type": "fractions_dec_sequence",
+   "grades": "G3 G5",
+   "pattern": "Count (?:on|up) in (?:tenths|0\\.\\d+s)\\."
+  },
+  {
+   "type": "fractions_dec_sequence",
    "grades": "G3 G4",
    "pattern": "^(?![\\s\\S]*(?:^\\| Find the next term\\. \\[PIC\\]))(?=[\\s\\S]*?(?:^(?![\\s\\S]*(?:^\\| Find the next term\\. \\[PIC\\]))(?=[\\s\\S]*?(?:Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track))))"
   },

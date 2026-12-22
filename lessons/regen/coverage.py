@@ -22,7 +22,7 @@ NOT_YET = re.compile(r"True or False|Tiny|Ron says|Explain|why|Draw|Build|finger
                      r"Who |How many gaps|How many now|Estimate|How many ones in|tens =|each bag|balloons|stickers|How many more|altogether|in all|left\?", re.I)
 RULES = [  # first match wins
     ("times10", r"(×|÷) ?(10|100|1,000)\b|one-tenth|10 times (the size|greater)|times the size"),
-    ("round", r"\bRound [\d,]+|rounds to|nearest (10|100|1,000)"),
+    ("round", r"\bRound [\d,]+|rounds to|nearest (10|100|1,000)\b"),
     ("digitvalue", r"value of the \d|what is the \d worth"),
     ("sequence", r"Complete the number line|Fill in the number line|Fill the gaps"),
     ("numberline", r"arrow|number line|halfway"),
@@ -56,10 +56,11 @@ EXCLUDE = {
         r"Count on \d+\.|How many (cubes|crabs|pencils)|10 \+ = \d+|What number is shown|\d+ hundreds =",                             # count on n, count, place value
         r"Find .* on the number track|Circle the number \d|does not belong|in both counts|What do you see|interval|÷",                # find, reasoning, intervals
         r"What comes after ten thousands|Find the missing numbers\. \| \[PIC\]|^\| Count in (10|100)s\. \[PIC\]$|How many\? Count in", # names, parts, how many
+        r"[+−] ?= \d|\d \+ \d+ =|in tenths|\bin \d*\.\d+s",                                                                        # 40 + [] = 100; decimals (audit, 22 Dec)
     ],
     "numberline": [
         r"^(?!.*arrow).*halfway|Which arrow|Circle the arrow|Where does \d+ go|could it be|could each arrow|can the number be|closer|left or right|close to",  # halfway, estimating
-        r"Compare them|Circle the greater|smallest to greatest|Count in \d+s|missing numbers|1 more and 1 less|where do the numbers go|Is the arrow at",      # other skills
+        r"Compare them|Circle the greater|smallest to greatest|Count in \d+s|missing numbers|1 more and 1 less|where do the numbers go|Is the arrow at|quarter turn|half turn|clockwise",      # other skills
     ],
     "order": [r"Write the numerals in order|Circle all the numbers that fit|ascending order\? Circle|missing digit|Use two cards|Make 3 different|Count each group"],
     "compare": [r"make (it|each one) true|Make \d+ > ___ true|Circle the sign|\d \+ \d|\+ \d"],
@@ -68,7 +69,8 @@ EXCLUDE = {
     "tensones": [r"in words|Exchange|broken into|Break|hidden|Use the cards|\d{2} tens|\d tens and 1\d ones|\d{2} ones",
                  r"\d+ is tens|\d+ has tens|is tens and|tens and ones in \d+|How many counters\? Write the number|space is empty"],
     "times10": [r"arrow|is times the size|Circle all|Is .* the same as|\| *[×÷] \d"],
-    "round": [r"smallest and|greatest whole|What could the number be|digits that work|round to \d|rounds to [\d,]+ \(|rounds to [\d,]+ to the|Which (number )?rounds|Does \d"],
+    "round": [r"smallest and|greatest whole|What could the number be|digits that work|round to \d|rounds to [\d,]+ \(|rounds to [\d,]+ to the|Which (number )?rounds|Does \d",
+              r"Round \d+\.\d|nearest (whole number|tenth|hundredth)\b|decimal place"],  # decimals: fractions_dec_round (audit, 22 Dec)
     "numwords": [r"numeral for [\d, +]+\.|numeral for each word"],  # K word pairs to 10: two asks, below the teens tier
 }
 EXCLUDE = {t: re.compile("|".join("(?:%s)" % p for p in v), re.I) for t, v in EXCLUDE.items()}
@@ -261,6 +263,8 @@ def key_number(t, text, answer):
             m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
             if m:
                 return int(m.group(1).replace(",", ""))
+    if t == "sequence" and "Find the jump" in text:  # the first of its tracks
+        answer = re.split(r" · ", answer or "")[0]
     if t == "sequence":  # the track's own numbers, not the step ("Count back in 10s." is sized by its track, the answer)
         n = _ints(re.sub(r"\bin [\d,]+s\b", " ", text) + " " + (answer or ""))
         return max(n) if n else None
@@ -282,6 +286,11 @@ def key_number(t, text, answer):
         m = None
     if m:
         return int(m.group(1).replace(",", ""))
+    if t == "numberline":  # "Between 40 and 50. It is 47.", "350 (between 300 and 400)": the number at the arrow
+        m = re.search(r"\bIt is ([\d,]*\d)", answer or "")
+        n = [int(m.group(1).replace(",", ""))] if m else _ints(re.sub(r"\(.*?\)", " ", answer or ""))
+        if n:
+            return max(n)
     m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", answer)
     if m:  # "4 tens and 5 ones" is 45
         return 100 * int(m.group(1) or 0) + 10 * int(m.group(2)) + int(m.group(3))
@@ -299,6 +308,57 @@ def key_number(t, text, answer):
 CIRCLE_TYPES = ("count", "compare", "digitvalue")
 CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
 CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
+
+
+# "nearest 10,000", "nearest ten thousand", "Nearest hundred:" (audit, 22 Dec: "nearest 10,000" was read as nearest 10,
+# "nearest 100,000" as nearest 100 and "nearest hundred" as nearest 10). The first place asked for, longest name first.
+ROUND_PLACE = re.compile(r"nearest (1,000,000|100,000|10,000|1,000|100|10|hundred thousand|ten thousand|million|thousand|hundred|ten)(?![\w,]*\d|\w)", re.I)
+PLACE_WORDS = {"ten": 10, "hundred": 100, "thousand": 1000, "ten thousand": 10000, "hundred thousand": 100000, "million": 1000000}
+
+
+def round_place(text):
+    m = ROUND_PLACE.search(text)
+    if not m:
+        return 10
+    w = m.group(1).lower()
+    return PLACE_WORDS.get(w) or int(w.replace(",", ""))
+
+
+def _run(s):
+    """the first numbers written one after the other ("300, 200,"; "16, 17, 18,"): their step (down is negative), else None"""
+    m = re.search(r"(?<![\d.])(\d[\d,]*(?<!,)), (\d[\d,]*(?<!,))(?![\d.])", s)
+    if not m:
+        return None
+    a, b = (int(x.replace(",", "")) for x in m.groups())
+    return b - a or None
+
+
+SEQ_STEPS = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 20, 25, 50, 100, 200, 250, 500, 1000, 10000, 100000, 1000000)
+
+
+def seq_step(text, answer):
+    """(step, back) of a number track or line whose words do not say "in 10s": from the numbers on the track, a × line,
+    "multiples of 9", or the lesson's answer when all its numbers are tens, hundreds ... ("30, 40", "200 and 300")"""
+    m = re.search(r"\bup in (?:steps of )?([\d,]+)s?\b", answer) or re.search(r"\bmultiples of (\d+)", text)
+    if m:
+        return int(m.group(1).replace(",", "")), False
+    m = re.search(r"\d+ × (\d+) =", text)
+    if m:
+        return int(m.group(1)), False
+    d = _run(text)
+    if d and abs(d) in SEQ_STEPS:
+        return abs(d), d < 0
+    if re.search(r"Find the jump", text):  # the first track in the answer: "90, 80 · 330, 335, 340"
+        d = _run(answer)
+        if d and abs(d) in SEQ_STEPS:
+            return abs(d), d < 0
+    head = re.split(r"[(.]", answer)[0]
+    n = _ints(head)
+    if len(set(n)) >= 2 and "after" not in answer:
+        for p in (1000000, 100000, 10000, 1000, 100, 10):
+            if all(x % p == 0 for x in n):
+                return p, False
+    return 1, False
 
 
 def _wording_params(t, text, answer=None):
@@ -323,8 +383,7 @@ def _wording_params(t, text, answer=None):
         if m:
             P.update(delta=int(m.group(1).replace(",", "")), dir=m.group(2))
     elif t == "round":
-        m = re.search(r"nearest (10|100|1,000|10,000|100,000)\b", text)
-        P["place"] = int(m.group(1).replace(",", "")) if m else 10
+        P["place"] = round_place(text)
     elif t == "times10":  # the prompt's own words first, then its work line ("361 × 10 = 3,610. 361 × 100 =")
         prompt = text.split(" | ")[0]
         m = re.search(r"(×|÷) ?(10|100|1,000)\b", prompt)
@@ -348,9 +407,12 @@ def _wording_params(t, text, answer=None):
     elif t == "sequence":
         m = re.search(r"in ([\d,]+)s\b", text)
         w = re.search(r"\bin (twos|threes|fours|fives|tens|fifties|hundreds|thousands)\b", text, re.I)
-        P["step"] = int(m.group(1).replace(",", "")) if m else STEP_WORDS[w.group(1).lower()] if w else 1
+        P["step"] = int(m.group(1).replace(",", "")) if m else STEP_WORDS[w.group(1).lower()] if w else None
+        down = False
+        if P["step"] is None:
+            P["step"], down = seq_step(text, answer or "")
         # "Count back in tens. 150, 140, 130," counts back (not "Count on, then back" or "on and back": both ways)
-        if re.search(r"\b(?:count|counts|counting) back(?:wards)?\b|\bbackwards\b", text, re.I) and not re.search(r"\bon,? (?:then|and) back|\b(?:count|counts) on\b", text, re.I):
+        if down or re.search(r"\b(?:count|counts|counting) back(?:wards)?\b|\bbackwards\b|\bs back\b|\d+s back\b|What comes before", text, re.I) and not re.search(r"\bon,? (?:then|and) back|\b(?:count|counts) on\b", text, re.I):
             P["dir"] = "back"
     elif t == "order":
         P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
@@ -473,6 +535,75 @@ def ask_params(t, text, P):
     return P
 
 
+def est_tier(t, text, grade, answer):
+    """the tier of an estimate problem from its own line (audit, 22 Dec: the size of one number alone put "Is 17 closer to 10
+    or to 20?" on a 0 to 20 line, and every "halfway between 600 and 800" on 0 to 1,000). types/estimate.js tierList: for each
+    line size s (0: to 10, 1: to 20, 2: to 100, 3: to 1,000 ...) the lines from 0, then the lines that start later (10 to 20,
+    600 to 700). None: nothing to read, the size decides."""
+    nums = lambda x: [int(v.replace(",", "")) for v in re.findall(r"\d[\d,]*\d|\d", x)]
+
+    def at(s, start, kind):  # kind: the place in the tier list's kinds
+        if t == "est_half":  # from 0: picture; later: picture, no picture
+            return 0 if s == 0 else 1 + (s - 1) * 3 + (1 + kind if start else 0)
+        return kind if s == 0 else 3 + (s - 1) * 6 + (3 if start else 0) + kind
+
+    def line(a, b):
+        if a == 0:
+            return (0 if b <= 10 else 1 if b <= 20 else len(str(b - 1))), 0
+        return (1, 1) if (a, b) == (10, 20) else (len(str(b - a)), 1)  # 40 to 50: a 100-size line, 600 to 700 or 600 to 800: 1,000
+
+    if t == "est_half":
+        m = re.search(r"([\d,]*\d)(?: and | to |, , )([\d,]*\d)", text)
+        if m:
+            a, b = nums(m.group(1))[0], nums(m.group(2))[0]
+        else:
+            n = nums(answer)
+            if not n:
+                return None
+            h, p = n[0], 1
+            while h % (p * 10) == 0 and h > p * 10:
+                p *= 10
+            if h == 5 * p or h == 10:
+                a, b = 0, 2 * h                  # 5, 10, 50, 500: a line from 0
+            elif h // p % 10 == 5:
+                a, b = h - 5 * p, h + 5 * p      # 650: 600 to 700
+            else:
+                a, b = h - p, h + p              # 700: 600 to 800; 30: 20 to 40
+        s, start = line(a, b)
+        return at(s, start, 0)
+    if t == "est_closer":
+        m = re.search(r"Is ([\d,]+) closer to ([\d,]+) or (?:to )?([\d,]+)", text)
+        if not m:
+            return None
+        n, a, b = (nums(x)[0] for x in m.groups())
+        return at(*line(a, b), 1 if abs((n - a) / (b - a) - 0.5) <= 0.2 else 0)
+    if t == "est_which":
+        m = re.search(r"(?:shows|does) ([\d,]+)", text)
+        n = nums(m.group(1))[0]
+        k = 1 if re.search(r"\bA B C\b", text) else 0
+        if n <= 10:
+            return at(0, 0, k)
+        if grade == "K":  # K: 10 to 20, a line of 10 (20 to 30), 0 to 100 for 90 and more
+            return at(1, 1, k) if n < 20 else at(2, 1, 2 if k else 0) if n < 90 else at(2, 0, k)
+        return at(len(str(n)), 0, k)
+    if t == "est_arrow":
+        ch = re.findall(r"\b[a-d]\) ([\d,]*\d)", text)
+        if ch:  # 220,000, 250,000, 280,000: the line 200,000 to 300,000, close choices
+            v = [nums(x)[0] for x in ch]
+            same = len({str(x)[0] for x in v}) == 1 and len({len(str(x)) for x in v}) == 1
+            return at(len(str(max(v))), 1, 2) if same else at(len(str(max(v))), 0, 1)
+        m = re.search(r"[Aa]bout ([\d,]*\d)", answer) or re.search(r"close to ([\d,]*\d)", text)
+        v = nums(m.group(1)) if m else nums(answer)
+        if not v:
+            return None
+        if v[0] <= 10:
+            return at(0, 0, 1)
+        if grade == "K":
+            return at(1, 1, 1) if v[0] <= 20 else at(2, 1, 1)
+        return at(len(str(v[0])), 0, 1)
+    return None
+
+
 def params_for(t, text, grade, answer):
     """the regen params for one lesson problem: grade, the wording's parameters and n, its own number
     (tiers_for() turns n into params.tier)"""
@@ -486,6 +617,12 @@ def params_for(t, text, grade, answer):
         if P["n"] is not None and r.get("number"):
             P[r["nparam"]] = P["n"]
         P["n"] = None
+    if t == "nl_draw" and P.get("lv") == "m100" and any(x % 10 for x in _ints(text)):
+        P["lv"] = "m1s"  # "Draw arrows to show 25, 29 and 30.": a line in ones (24 to 34), not in tens (audit, 22 Dec)
+    if t.startswith("est_") and P.get("tier") is None:
+        i = est_tier(t, text, grade, answer or "")
+        if i is not None:
+            P["tier"], P["n"] = i, None
     return P
 
 

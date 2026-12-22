@@ -474,8 +474,8 @@ def params_for(t, text, grade, answer="", pic=()):
     answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
     if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
-        P.update(cpv.wording_params(t, text))
-        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
+        P.update(cpv.wording_params(t, text, answer or "") if t == "sequence" else cpv.wording_params(t, text))
+        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) and t != "sequence" else answer or "")  # the answer only when the words have no number (a track: always, "Count in 4s." gives only the step)
         if t.startswith("yn_"):
             P["key"] = None  # sized by n (Regen.tierFor), as the CPV types are
         return P
@@ -522,6 +522,12 @@ def params_for(t, text, grade, answer="", pic=()):
         P["key"] = k or P["key"]
     if t.startswith("fractions_"):
         P.update(fractions_params.wording(t, text, answer, pic, P))  # lettered choices (form, nch, key), times_whole order / kind
+    if t == "fractions_dec_sequence" and re.search(r"\bin tenths\.", text):  # one tenth at a time, the easiest level (audit, 22 Dec)
+        P["tier"] = 0
+    if t == "fractions_dec_round":  # the place the lesson rounds to is a tier field (audit, 22 Dec: "6.47 to the nearest whole number" kept)
+        m = re.search(r"whole number|(\d) decimal places?|nearest (tenth|hundredth)", text)
+        if m:
+            P["to"] = int(m.group(1)) if m.group(1) else {"tenth": 1, "hundredth": 2}.get(m.group(2), 0)
     return P
 
 

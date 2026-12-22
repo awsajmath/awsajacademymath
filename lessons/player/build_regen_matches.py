@@ -257,9 +257,14 @@ process.stdin.on('end', () => {
   const MK = {};
   const make = (type, P, code) => { const k = type + JSON.stringify(P) + code; if (!(k in MK)) { try { MK[k] = R.generate(type, P, 'same', code); } catch (e) { MK[k] = null; } } return MK[k]; };
   const big = (type, P) => Math.max(...['v1', 'v2', 'v3'].map(c => { const p = make(type, P, c); return p ? LD.measure(p).max : 0; }));
+  const deep = (type, P) => Math.max(...['v1', 'v2', 'v3'].map(c => { const p = make(type, P, c); return p ? LD.measure(p).dp : 0; }));
   const out = JSON.parse(input).map(it => {
     try {
-      const C = LD.core(it.type, it.params), at = C.tiers[C.at];
+      // the core levels, cut above the lesson's own where they climb more than one grade past the lesson (audit, 22 Dec: a
+      // Kindergarten "order 3 numbers" climbed to 10,000,000); the lesson's own level and all below it always stay
+      it.next = (it.next || []).filter(c => R.TYPES[c.type].grades.includes(c.grade));
+      const C = Object.assign({}, LD.core(it.type, it.params)), at = C.tiers[C.at], top = Math.min(6, gi(it.grade) + 1);
+      C.tiers = C.tiers.filter((t, i) => i <= C.at || ['v1', 'v2', 'v3'].every(k => { const p = make(it.type, Object.assign({}, it.params, { tier: t }), k); return !p || gi(LD.gradeFor(p)) <= top; }) || gi(it.grade) >= 5);
       const tp = t => Object.assign({}, it.params, { tier: t });
       // the lesson's own size: the biggest of its level's 3 versions (a lesson past the grade's range keeps its size)
       const same = ['v1', 'v2', 'v3'].map(k => make(it.type, tp(at), k)).filter(Boolean)
@@ -285,7 +290,9 @@ process.stdin.on('end', () => {
           sigs.add(R.signature(p)); }
         return got; };
       // Prerequisite: an earlier or the same grade, no bigger than the type's easiest level (counting before adding ...)
-      const easy = (c, p, P) => gi(c.grade) <= gi(it.grade) && big(c.type, P) <= Math.max(floorMax, 10);
+      // and no more decimal places (audit, 22 Dec: "8.5 × 10" came before whole-number place value)
+      const floorDp = deep(it.type, tp(C.tiers[0]));
+      const easy = (c, p, P) => gi(c.grade) <= gi(it.grade) && big(c.type, P) <= Math.max(floorMax, 10) && deep(c.type, P) <= floorDp;
       const pre = pick(it.pre, 2, easy);
       if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length, easy));
       if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length));
@@ -311,7 +318,14 @@ process.stdin.on('end', () => {
       const rank = t => /^(check|checkall|tiny|tf)_/.test(t) ? 2 : /_(missing|balance)$/.test(t) ? 1 : 0;
       const harder = (c, p, P) => c.type !== it.type && gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= topMax;
       enr.push(...pick(it.enr, 2, harder));
-      enr.push(...pick(it.g6, it.grade === 'G5' ? 2 : Math.max(0, 2 - enr.length)));
+      // Grade 6 is for Grades 4 and 5 (audit, 22 Dec: PK "1 more" ended at "Find 10²"). PK to Grade 3: the next lessons past
+      // this lesson's own size, then the next grades' levels in the same strand; Grade 6 only when nothing else can be made
+      if (gi(it.grade) <= gi('G3')) {
+        const own = LD.measure(same).max, onward = (c, p, P) => c.type !== it.type && gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= own;
+        if (enr.length < 2) enr.push(...pick(it.enr, 2 - enr.length, onward));
+        if (enr.length < 2) enr.push(...pick(it.next, 2 - enr.length, onward));
+        if (enr.length < 2) enr.push(...pick(it.next, 2 - enr.length, (c) => c.type !== it.type));
+      } else enr.push(...pick(it.g6, it.grade === 'G5' ? 2 : Math.max(0, 2 - enr.length)));
       if (enr.length < 2) enr.push(...pick(it.g6, 2 - enr.length));
       // easiest first: the lower grade, then the smaller numbers (Prerequisite levels climb to the lesson, Enrichment on from it)
       const ease = (x, y) => (gi(x.grade) - gi(y.grade)) || (big(x.type, x.params) - big(y.type, y.params));
@@ -363,6 +377,26 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
     "measure": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
     "stats": [("addsub_three", {"grade": "G1", "tier": 0}, "Add three numbers"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
 }
+
+NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand in the next grades (type, params, label); one of each type
+    "cpv": [("compare", {}, "Compare numbers"), ("moreless", {"delta": 1, "dir": "more"}, "1 more"), ("order", {"dir": "up"}, "Order numbers"),
+            ("moreless", {"delta": 10, "dir": "more"}, "10 more"), ("digitvalue", {}, "The value of a digit"), ("tiny_compare", {}, "Find the mistake: compare"),
+            ("tiny_partition", {}, "Find the mistake: partition")],
+    "addsub": [("addsub_missing", {}, "Find the missing number"), ("addsub_three", {}, "Add three numbers"), ("check_addsub", {}, "Is it right?"), ("addsub_balance", {}, "Make both sides equal")],
+    "multdiv": [("multdiv_missing", {}, "Find the missing number"), ("check_multdiv", {}, "Is it right?"), ("multdiv_three", {}, "Multiply three numbers"), ("multdiv_remainder", {}, "Divide with a remainder")],
+    "fractions": [("fractions_compare", {}, "Compare fractions"), ("check_fraction", {}, "Is it right?"), ("fractions_of_amount", {}, "A fraction of an amount"), ("fractions_order", {}, "Order fractions"), ("check_decimal", {}, "Is it right?")],
+    "measure": [("compare", {}, "Compare numbers"), ("order", {"dir": "up"}, "Order numbers"), ("addsub_missing", {}, "Find the missing number"), ("check_addsub", {}, "Is it right?")],
+    "stats": [("addsub_missing", {}, "Find the missing number"), ("addsub_three", {}, "Add three numbers"), ("check_addsub", {}, "Is it right?"), ("order", {"dir": "up"}, "Order numbers")],
+}
+
+
+def next_levels(fam, g):
+    """NEXT's levels for the grades after g (PK: Kindergarten and Grade 1), the nearest grade first; [] from Grade 4 up"""
+    if g not in ("PK", "K", "G1", "G2", "G3"):
+        return []
+    o = list(GNAME)
+    return [dict(type=t, params=dict(p, grade=h), kind="enr", grade=h, label="Enrichment: " + c + " (" + GNAME[h] + ")", std="")
+            for f in ([fam] if fam == "cpv" else [fam, "cpv"]) for h in o[o.index(g) + 1:o.index(g) + 3] for t, p, c in NEXT[f]]
 
 
 def family(t):
@@ -472,7 +506,7 @@ def ladders(data, grades):
             g6 = [dict(type=a, params={"grade": "G5", "tier": b}, kind="enr", grade="G6", label="Enrichment: Grade 6, " + c, std=c.split(" ")[0])
                   for a, b, c in G6_TYPE.get(t, []) + G6[fam]]
             rt, rp, rl = reason_for(t, P)
-            req.append(dict(type=t, params=P, grade=g, pre=own + chain, fallback=fb, enr=ahead, g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
+            req.append(dict(type=t, params=P, grade=g, pre=own + chain, fallback=fb, enr=ahead, next=next_levels(fam, g), g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)
     lads = json.loads(res.stdout)
     for i in sorted(wps):
@@ -557,6 +591,7 @@ def main():
             continue
         by[g]["matched"] += 1
         if l not in slots:
+            slots.clear()  # one lesson's page at a time (every page at once took 4.7 GB)
             slots[l] = page_slots(pages[l]) if l in pages else None
         el = (slots[l] or {}).get((part, n))
         if el is None:

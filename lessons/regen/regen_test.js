@@ -236,6 +236,8 @@ const solve = {
     cells.forEach((c, i) => { if (c !== '?') ok(num(c) === seq[i], 'sequence: shown cells follow the rule'); });
     const ans = seq.filter((x, i) => cells[i] === '?').map(fmt);
     const lo = Math.min(...seq), hi = Math.max(...seq);
+    ok(lo >= 0, 'sequence: no number below 0');
+    if (p.grade !== 'G5' && step > 2 && step < 10 && step !== 5) ok(hi <= 200, 'sequence: a times-table step stays near the table');
     const cap = Math.max(step * 12, { PK: 10, K: 20, G1: 120, G2: 1000, G3: 1000, G4: 100000, G5: 1000000 }[p.grade]);
     const unit = step < 10 ? (cap <= 20 ? 10 : 100) : step < 100 ? 1000 : step < 1000 ? 10000 : 100000;
     const cross = Math.floor(lo / unit) !== Math.floor(hi / unit) && unit < cap ? 1 : 0;
@@ -318,6 +320,14 @@ function checkCircle(p, s, what) {
 }
 // circle the picture (choices.style 'picture', types/pk.js as strands/compare.js): the things drawn ARE the choices; the items
 // name them for the key (the letter A, B, C by each set at K); exactly one is right; the key picture loops it
+// audit, 22 Dec: words the key must never say ("1 jumps", "1 groups of 10", "Counting in 1s instead of 1s", "the red mark" with no line)
+function checkWords(p, what) {
+  const w = [p.story, p.prompt, p.frame, p.key.mistake].concat(p.steps.map((x) => [x.text, x.change, x.say].join(' | '))).join(' | ');
+  const one = /(?:^|[^\d.,/:$])1 (ones|tens|hundreds|thousands|jumps|groups|places|zeros|steps)\b/.exec(w);
+  if (/^(order$|numberline$|num_|round|moreless$|sequence$|est_|nl_|qk_|cb_|yn_|rd_|sort_(round|count)|(tiny|tf|story)_(numberline|round|moreless)$|pk_(pattern|turn)$)/.test(p.type)) ok(!one, what + ': singular after 1 (' + (one ? one[0].trim() : '') + ')');
+  ok(!/in 1s,? (instead of|not in) 1s/.test(w), what + ': the mistake is not the right way');
+  if (!p.picture) ok(!/the red mark|the arrow (before|closer)|ends of the line/i.test(w), what + ': no words about a picture that is not there');
+}
 function checkPicture(p, s, what) {
   const c = p.choices;
   ok(c.items.length >= 2 && c.items.length <= 4 && new Set(c.items).size === c.items.length, what + ': 2 to 4 different pictures to circle');
@@ -360,6 +370,7 @@ function checkBoth(p, s, what) {
   ok(p.answerDigits.length === p.boxes.length, what + ': answerDigits matches boxes');
 }
 function checkProblem(p, what) {
+  checkWords(p, what);
   const s = solve[p.type](p);
   if (p.choices) {
     if (p.choices.boxes) checkBoth(p, s, what); else checkChoices(p, s, what);
@@ -454,8 +465,10 @@ for (const type of Object.keys(R.TYPES)) {
         // the same seed remakes the same problem and key
         if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(s), what + ': same code, same problem');
         // easier < same < harder
-        ok(lt(se.score, ss.score), what + ': easier is easier than same');
-        ok(lt(ss.score, sh.score), what + ': harder is harder than same');
+        // (a type with def.ownTier can sit on the lowest or the highest level: "Draw an arrow at 550,000" is the top for G4)
+        const own = R.TYPES[type].ownTier;
+        if (!(own && e.tier === s.tier)) ok(lt(se.score, ss.score), what + ': easier is easier than same');
+        if (!(own && h.tier === s.tier)) ok(lt(ss.score, sh.score), what + ': harder is harder than same');
       }
       // different codes give different problems
       const sigs = new Set(); for (let seed = 1; seed <= 20; seed++) sigs.add(R.signature(R.generate(type, P, 'same', seed)));
@@ -468,6 +481,12 @@ for (const type of Object.keys(R.TYPES)) {
   }
 }
 
+// audit, 22 Dec: every level of every track, not only the ones around the default (K counts in 10s went to -10 on one level)
+for (const grade of R.TYPES.sequence.grades) for (const step of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 50, 100]) for (const dir of [undefined, 'back']) {
+  const P = Object.assign({ grade, step }, dir ? { dir } : {}), n = R.tiers('sequence', P).length;
+  for (let tier = 0; tier < n; tier++) for (let seed = 1; seed <= 5; seed++) checkProblem(R.generate('sequence', Object.assign({}, P, { tier }), 'same', seed), 'sequence ' + grade + ' step ' + step + ' tier ' + tier);
+}
+
 // Easier is hidden on the easiest kind (Tim, 4 Dec): canEasier
 for (const type of Object.keys(R.TYPES)) {
   for (const grade of R.TYPES[type].grades) {
@@ -475,7 +494,7 @@ for (const type of Object.keys(R.TYPES)) {
       if (params.grades && params.grades.split(' ').indexOf(grade) < 0) continue;
       const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params); delete P.grades;
       const n = R.tiers(type, P).length;
-      ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
+      if (!(R.TYPES[type].ownTier && P.tier == null)) ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
       ok(R.canEasier(type, Object.assign({}, P, { tier: 0 })) === false, what + ': the lowest tier hides Easier');
       for (const tier of [0, 1, n - 1]) {
         const Q = Object.assign({}, P, { tier }), s = R.generate(type, Q, 'same', tier + 3), e = R.generate(type, Q, 'easier', tier + 3);
