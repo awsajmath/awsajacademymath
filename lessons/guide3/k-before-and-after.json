@@ -17,7 +17,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What happens first, next and last?", "look_for": {"right": "breakfast 2, school 3, wake up 1", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: wake up · 2: breakfast 2, school 3, wake up 1", "mistake": "3: writes 1, 2, 3 left to right, so breakfast gets 1."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What do I do before school?", "look_for": {"right": "wake up", "mistake": "Circles go to bed: mixes up before and after."}},
-  {"n": 18, "say": "Let's choose before or after.", "ask": "Is brushing teeth before or after bed?", "look_for": {"right": "before", "mistake": "Circles after: mixes up the words before and after."}},
+  {"n": 18, "say": "Think about your morning.", "ask": "Is breakfast before or after school?", "look_for": {"right": "before", "mistake": "Circles after: mixes up before and after."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "When do we eat breakfast?", "look_for": {"right": "morning", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Let's check Khawla.", "ask": "Is Khawla right?", "look_for": {"right": "False. I wake up before school.", "mistake": "Circles True: hears school first, so thinks school comes first."}},
   {"n": 21, "say": "Let's find all the things we do in the morning.", "ask": "Which things do we do in the morning?", "look_for": {"right": "A, C and D (wake up, breakfast, school)", "mistake": "Circles only A: stops after one morning thing."}},

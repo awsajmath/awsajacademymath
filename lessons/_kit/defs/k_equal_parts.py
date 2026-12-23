@@ -179,7 +179,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Real paper shapes to fold and cut; real counters on 2 paper plates.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper shapes, counters and 2 plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: one shape and one pair of plates. Drawing the line and sharing 10 (★★★) are the Harder level.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The second square has equal parts. Shows: same size.</li><li>4 and 4: yes, equal. Shows: same number.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The second square has equal parts. Shows: same size.</li></ul>
 <h4>Show call</h4><p>Cut a paper strip off the middle: “2 parts. Equal?” (No: one is bigger.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The parts are equal. They are the same size.” “The groups are not equal. 4 and 2.”</p><h4>Support</h4><p>Paper shapes and scissors, counters, 2 paper plates per pair.</p>""",

@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build the steps with square tiles or counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and grid paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw the next step and complete a table. Leave the ★★★ problems until + 2 and + 3 patterns are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li><li>3, 5, 7, 9, 11. Shows: uses a rule to predict step 5.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li></ul>
 <h4>Show call</h4><p>Faisal's step 10: “How many squares really?” (20.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Each step adds ___ squares. Step ___ has ___ squares.”</p><h4>Support</h4><p>Square tiles, grid paper and colored pencils.</p>""",

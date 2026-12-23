@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "How many boxes are needed for 500 cookies?",
+   "say": "Show me what you learned today.",
+   "ask": "How many 18s are in 83?",
    "look_for": {
     "right": "46 r 6",
-    "mistake": "Writing 27 and leaving cookies out."
+    "mistake": "Writes 47: rounds up and loses the remainder."
    }
   },
   {

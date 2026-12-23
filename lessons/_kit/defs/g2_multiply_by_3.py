@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 4 × 3 twelve or fifteen?” Then count the jumps to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a 0 to 30 number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal groups of 3, repeated addition, ___ × 3, on the array and number line. Leave the ★★★ Dana and 12 × 3 problems until the core link is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 equal groups of 3: 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12. Shows: groups, repeated addition, × 3.</li><li>Number line 0, 3, 6, 9, 12, 15, 18 and 6 × 3 = 18. Shows: counts in 3s to a × fact.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 equal groups of 3: 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12. Shows: groups, repeated addition, × 3.</li></ul>
 <h4>Show call</h4><p>Show an array of 9 rows of 3. “Write two multiplication sentences for this array.” (9 × 3 = 27 and 3 × 9 = 27.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ equal groups of 3.” “3 + 3 + 3 … = ___, so ___ × 3 = ___.” “Each jump is 3. ___ jumps is ___ × 3.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 30 number line on the tables.</p>""",

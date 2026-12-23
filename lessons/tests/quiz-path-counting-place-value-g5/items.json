@@ -39,11 +39,6 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-numbers-to-1000000",
-       "id": "G5_Numbers_to_1000000",
-       "title": "Numbers to 1,000,000"
-      },
-      {
        "slug": "g5-numbers-to-10000000",
        "id": "G5_Numbers_to_10000000",
        "title": "Numbers to 10,000,000"
@@ -52,11 +47,16 @@
        "slug": "g5-read-and-write-numbers-to-10000000",
        "id": "G5_Read_and_write_numbers_to_10000000",
        "title": "Read and write numbers to 10,000,000"
+      },
+      {
+       "slug": "g5-powers-of-10",
+       "id": "G5_Powers_of_10",
+       "title": "Powers of 10"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -81,18 +81,6 @@
         "where": "quiz-path-counting-place-value-g5 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g5 W01 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g5 W01 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
@@ -102,99 +90,6 @@
       {
        "id": "quiz-path-counting-place-value-g5-w01-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "prompt": "Write the value of the 4 in 472,692.",
-       "form_prompt": "Write the value of the 4 in 472,692.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400,000",
-       "accept": [
-        "400,000",
-        "400000"
-       ],
-       "paper_answer": "400,000",
-       "answer_full": "400,000",
-       "points": 1,
-       "help": "Write the value of the 4 in 472,692. What number is missing in box?",
-       "read_aloud": "Write the value of the 4 in 472,692. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "slug": "g5-numbers-to-1000000",
-        "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g5-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 604,821 = 600,000 + (a) ___ + (b) ___ + 20 + 1 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,000; 800",
-       "accept": [
-        "4,000; 800",
-        "4000; 800",
-        "4,000, 800"
-       ],
-       "paper_answer": "4,000 and 800",
-       "answer_full": "4,000 and 800",
-       "points": 1,
-       "help": "Complete. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "slug": "g5-numbers-to-1000000",
-        "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g5-w01-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -246,8 +141,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w01-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g5-w01-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -299,79 +194,27 @@
        "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w01-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-g5-w01-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Circle all the numbers that are greater than half a million.",
-       "form_prompt": "Circle all the numbers that are greater than half a million.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "1,500,000",
-        "499,000",
-        "50,000",
-        "550,000"
-       ],
-       "answer": "1,500,000; 550,000",
-       "accept": [
-        "1,500,000",
-        "550,000"
-       ],
-       "paper_answer": "550,000 and 1,500,000",
-       "answer_full": "550,000 and 1,500,000",
-       "points": 1,
-       "help": "Circle all the numbers that are greater than half a million. Is it 1,500,000, 499,000, 50,000 or 550,000?",
-       "read_aloud": "Circle all the numbers that are greater than half a million. Is it 1,500,000, 499,000, 50,000 or 550,000?",
-       "model_boxes": false,
-       "answer_line": "1,500,000 499,000 50,000 550,000",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "slug": "g5-read-and-write-numbers-to-10000000",
-        "week": "Week 1",
-        "problem": "You Do 7",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      },
-      {
-       "id": "quiz-path-counting-place-value-g5-w01-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "prompt": "Write 9,080,800 in words.",
-       "form_prompt": "Write 9,080,800 in words.",
+       "prompt": "Write 4,505,604 in words.",
+       "form_prompt": "Write 4,505,604 in words.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "nine million, eighty thousand, eight hundred",
+       "answer": "four million, five hundred five thousand, six hundred four",
        "accept": [
-        "nine million, eighty thousand, eight hundred"
+        "four million, five hundred five thousand, six hundred four"
        ],
-       "paper_answer": "nine million, eighty thousand, eight hundred",
-       "answer_full": "nine million, eighty thousand, eight hundred",
+       "paper_answer": "four million, five hundred five thousand, six hundred four",
+       "answer_full": "four million, five hundred five thousand, six hundred four",
        "points": 1,
-       "help": "Write 9,080,800 in words.",
-       "read_aloud": "Write 9,080,800 in words.",
+       "help": "Write 4,505,604 in words.",
+       "read_aloud": "Write 4,505,604 in words.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -384,7 +227,7 @@
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "slug": "g5-read-and-write-numbers-to-10000000",
         "week": "Week 1",
-        "problem": "You Do 8",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -394,66 +237,63 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g5/w02.pdf",
-     "key": "quiz-path-counting-place-value-g5/w02-key.pdf",
-     "html": "quiz-path-counting-place-value-g5/w02.html",
-     "key_html": "quiz-path-counting-place-value-g5/w02-key.html",
-     "pages": 2,
-     "minutes": 12,
-     "merged_weeks": [
-      3
-     ],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g5-powers-of-10",
-       "id": "G5_Powers_of_10",
-       "title": "Powers of 10"
       },
       {
-       "slug": "g5-number-line-to-10000000",
-       "id": "G5_Number_line_to_10000000",
-       "title": "Number line to 10,000,000"
-      },
-      {
-       "slug": "g5-compare-and-order-any-integers",
-       "id": "G5_Compare_and_order_any_integers",
-       "title": "Compare and order any integers"
-      },
-      {
-       "slug": "g5-round-any-integer",
-       "id": "G5_Round_any_integer",
-       "title": "Round any integer"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 1,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g5 W02",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
+       "id": "quiz-path-counting-place-value-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Which is six million, thirteen thousand, thirty? Circle.",
+       "form_prompt": "Which is six million, thirteen thousand, thirty? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6,130,030",
+        "b) 6,013,030",
+        "c) 6,013,300",
+        "d) 6,300,013"
+       ],
+       "answer": "b) 6,013,030",
+       "accept": [
+        "b) 6,013,030",
+        "b) 6013030",
+        "b",
+        "6,013,030"
+       ],
+       "paper_answer": "b) 6,013,030",
+       "answer_full": "b) 6,013,030",
+       "points": 1,
+       "help": "Which is six million, thirteen thousand, thirty? Circle. Is it a) 6,130,030, b) 6,013,030, c) 6,013,300 or d) 6,300,013?",
+       "read_aloud": "Which is six million, thirteen thousand, thirty? Circle. Is it a) 6,130,030, b) 6,013,030, c) 6,013,300 or d) 6,300,013?",
+       "model_boxes": false,
+       "answer_line": "a) 6,130,030 b) 6,013,030 c) 6,013,300 d) 6,300,013",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "slug": "g5-read-and-write-numbers-to-10000000",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
        }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
+      },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-1",
-       "n": 1,
+       "id": "quiz-path-counting-place-value-g5-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -484,7 +324,7 @@
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
         "slug": "g5-powers-of-10",
-        "week": "Week 2",
+        "week": "Week 1",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -500,8 +340,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-2",
-       "n": 2,
+       "id": "quiz-path-counting-place-value-g5-w01-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -540,7 +380,7 @@
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
         "slug": "g5-powers-of-10",
-        "week": "Week 2",
+        "week": "Week 1",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -557,10 +397,52 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g5/w02.pdf",
+     "key": "quiz-path-counting-place-value-g5/w02-key.pdf",
+     "html": "quiz-path-counting-place-value-g5/w02.html",
+     "key_html": "quiz-path-counting-place-value-g5/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-number-line-to-10000000",
+       "id": "G5_Number_line_to_10000000",
+       "title": "Number line to 10,000,000"
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-3",
-       "n": 3,
+       "slug": "g5-compare-and-order-any-integers",
+       "id": "G5_Compare_and_order_any_integers",
+       "title": "Compare and order any integers"
+      },
+      {
+       "slug": "g5-round-any-integer",
+       "id": "G5_Round_any_integer",
+       "title": "Round any integer"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 0,
+      "findings": [],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g5-w02-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -588,7 +470,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-g5/w02.html",
-        "cell": "youdo-2"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
@@ -610,8 +492,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g5-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -660,8 +542,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-g5-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -715,8 +597,8 @@
        "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-g5-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -770,8 +652,8 @@
        "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-7",
-       "n": 7,
+       "id": "quiz-path-counting-place-value-g5-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -799,7 +681,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-g5/w02.html",
-        "cell": "youdo-6"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G5_Round_any_integer",
@@ -823,8 +705,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g5-w02-8",
-       "n": 8,
+       "id": "quiz-path-counting-place-value-g5-w02-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -880,6 +762,8 @@
  "strand": "counting-place-value",
  "strand_name": "Counting and Place Value",
  "lessons_per_week": 3,
- "skipped_optional": [],
+ "skipped_optional": [
+  "g5-numbers-to-1000000"
+ ],
  "left_out": []
 }

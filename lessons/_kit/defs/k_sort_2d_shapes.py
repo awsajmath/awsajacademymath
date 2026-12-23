@@ -135,7 +135,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Sorts by color when the rule is shape:</b> “What is our rule this time? Count the sides.”</li><li><b>A rectangle in the squares group:</b> “Are all 4 sides the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and 2 paper hoops on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and say it. Leave Majid and the drawing until single-rule sorting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Triangles A, D; squares B, C, E. Shows: sorts by shape in any turn.</li><li>Squares (some turned). Shows: turning does not change a shape.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Triangles A, D; squares B, C, E. Shows: sorts by shape in any turn.</li></ul>
 <h4>Show call</h4><p>Two hoops: squares (2 squares) and triangles (a turned square and a triangle). “Sorted right? True or false? How do you know?” (False: the turned shape has 4 sides, all the same.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I sorted the shapes by ___.” “These shapes go together because ___.”</p><h4>Support</h4><p>Shape tiles, 2 hoops and label cards, a feely bag.</p>""",

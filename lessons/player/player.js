@@ -430,6 +430,28 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
+  // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
+  (function keepSums() {
+    const GAP = /[ \u2002\u2003]*(?:\u00a0[ \u00a0\u2002\u2003]+| [ \u00a0\u2002\u2003]+)/;
+    slides.forEach(s => s.querySelectorAll('.frame').forEach(f => {
+      if (!GAP.test(f.textContent)) return;
+      const runs = [[]];
+      [...f.childNodes].forEach(n => {
+        if (n.nodeType === 1 && (n.tagName === 'BR' || n.tagName === 'DIV' || n.tagName === 'P')) { runs.push([]); return; }
+        while (n.nodeType === 3) {
+          const m = n.data.includes('\n') ? null : GAP.exec(n.data); if (!m) break;
+          const gap = m.index ? n.splitText(m.index) : n, rest = gap.data.length > m[0].length ? gap.splitText(m[0].length) : null;
+          if (gap !== n) runs[runs.length - 1].push(n);
+          runs.push([]); if (!rest) return; n = rest;
+        }
+        runs[runs.length - 1].push(n);
+      });
+      const sum = r => { const x = r.map(n => n.textContent).join(''); return /[=<>]/.test(x) && x.length < 60 && !r.some(n => n.nodeType === 1 && n.querySelector('svg, img')); };
+      if (runs.filter(r => r.length).length < 2) return;
+      runs.filter(r => r.length > 1 && sum(r)).forEach(r => { const w = document.createElement('span'); w.className = 'eqkeep'; r[0].before(w); w.append(...r); });
+    }));
+  })();
   // You Do rows with a drawing: the rendered .q is a flex column (words over the drawing), so each text run and fraction
   // of the words was its own stacked line ("Find / 1/2 / + / 1/4"). Keep the words before the drawing in one line box.
   function yqWrap(root) {
@@ -853,17 +875,25 @@
     const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
+    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
+    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
+    const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
+      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
+        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    let capped = false; inn.classList.remove('filltight');
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
       const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
-      if (!tall) break; k *= 0.93; set();
+      if (!tall) break;
+      // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
+      // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
+      // drawing shrank the whole answers list to a third of its size)
+      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
+      k *= 0.93; set();
     }
-    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
-    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
-    rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
-      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
-        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    cap();
   }
 
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
@@ -1020,7 +1050,8 @@
       set(lo); const sz = fits() ? size() : 0;
       if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
     }
-    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    // key words smaller than the floor only for a much bigger picture, not for a few pixels (final audit, 23 Dec: Order decimals)
+    if (best && best.sz > s0 + (best.z < 0.75 ? 0.15 : 0.01)) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
     inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
     // the rule's layout was bigger: put it back
     inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;

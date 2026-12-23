@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts a cube twice:</b> “Bottom row first, then up.”</li><li><b>Line not corner to corner:</b> “That makes 2 rectangles. Go corner to corner.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper pieces and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave the recompose and Lulwa until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a 2D shape.</li><li>4 cubes. Shows: composes and counts a 3D shape.</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a 2D shape.</li></ul>
 <h4>Show call</h4><p>Show 2 trapezoids joined at the short sides. “Is it a hexagon? How do you know?” (No: join the long sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I joined ___ and ___. I made a ___.”</p><h4>Support</h4><p>Paper pieces, pattern blocks, cubes. EE access: sort and match pieces of the same shape first.</p>""",

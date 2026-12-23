@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>More coins = more money:</b> “Find each total first, then compare.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each question aloud. Paper coins and a 1 to 50 track on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: one kind of coin, counted to a total. Leave Fatima (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Five 10 dh coins: 50 dirhams.</li><li>Two 5 dh coins (10 dirhams) is more than four 1 dh coins (4 dirhams).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Five 10 dh coins: 50 dirhams.</li></ul>
 <h4>Show call</h4><p>Show four 5 dh coins. “Mo says 4 dirhams. True or false?” (False: 20 dirhams.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Each coin is worth ___ dirhams, so I count in ___s.” “The total is ___ dirhams.”</p><h4>Support</h4><p>Paper coins 1, 5, 10 dh, a number track, the hundred square.</p>""",

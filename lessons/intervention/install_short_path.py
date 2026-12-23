@@ -8,11 +8,14 @@ Run it after build_pathways.py. It can be run again: the result is the same.
 - A lesson on the list is on the Short path (`short`: true) of that strand and grade, in the list's order.
 - A lesson listed on another grade of the same strand moves there. A lesson of another strand is copied (it stays in its own strand too).
 - Every other lesson stays on the Full path, straight after the lesson it followed before.
+- Fractions at Grade 4 and Grade 5: every step says its `part` (fractions, then decimals).
 """
-import copy, json, os, sys
+import copy, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
+FRAC = 'fractions-decimals-percentages'         # Grade 4 and Grade 5: two walks, Fractions then Decimals and Percents
+DEC = re.compile(r'decimal|percent|tenths|hundredths|thousandths|\.NF\.C\.|\.NBT\.|\.RP\.', re.I)
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
 
@@ -59,15 +62,28 @@ def install(doc, plan, index):
             for x in old.get(g, []):
                 if x['step'] not in listed:
                     x.pop('short', None)
+                    x.pop('part', None)
                     at = next((i + 1 for i, y in enumerate(new) if y['step'] == prev), 0)
                     new.insert(at, x)
                 prev = x['step'] if any(y['step'] == x['step'] for y in new) else prev
+            if s['id'] == FRAC and g in ('G4', 'G5'):  # every step has a part, and each part is one unbroken walk
+                for x in new:
+                    x.setdefault('part', 'decimals' if DEC.search(f"{x['title']} {x.get('ccss') or ''}") else 'fractions')
+                new.sort(key=lambda x: x['part'] == 'decimals')
             for i, x in enumerate(new):
                 x.pop('level', None)
                 x['level'] = i + 1
             if new:
                 rungs.append({'grade': g, 'name': GNAME[g], 'steps': new})
         s['rungs'] = rungs
+        at = {x['step']: i for i, x in enumerate(x for r in rungs for x in r['steps'])}
+        for r in rungs:
+            for x in r['steps']:
+                if not x['lessons'] and x['step'] in index:     # the lesson was built after build_pathways.py ran
+                    x['lessons'], x['built'] = [index[x['step']]['id']], True
+                for k, way in (('builds_on', 1), ('needed_for', -1)):   # a link that points the wrong way in the new order goes
+                    if k in x:
+                        x[k] = [l for l in x[k] if l['strand'] != s['id'] or (l['step'] in at and (at[x['step']] - at[l['step']]) * way > 0)]
     return doc
 
 

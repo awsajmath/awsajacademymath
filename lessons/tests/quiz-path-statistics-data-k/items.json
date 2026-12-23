@@ -1,0 +1,243 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "K",
+ "slug": "quiz-path-statistics-data-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Statistics and data pathway · review day",
+     "paper": "quiz-path-statistics-data-k/w01.pdf",
+     "key": "quiz-path-statistics-data-k/w01-key.pdf",
+     "html": "quiz-path-statistics-data-k/w01.html",
+     "key_html": "quiz-path-statistics-data-k/w01-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+       "id": "K_Sort_count_find_total",
+       "title": "Sort into categories, count each group and find the total"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-k W01",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-k W01",
+        "rule": "count",
+        "msg": "3 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-k W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-statistics-data-k-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 3; 11",
+       "accept": [
+        "8; 3; 11",
+        "8, 3, 11"
+       ],
+       "paper_answer": "cookies 8, stars 3, total 11",
+       "answer_full": "cookies 8, stars 3, total 11",
+       "points": 1,
+       "help": "Count each group. Find the total.",
+       "read_aloud": "Count each group. Find the total.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-k/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+        "week": "Week 1",
+        "problem": "You Do 7",
+        "helper": "HT"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3",
+        "7": "8",
+        "12": "11"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-k-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 4; 10",
+       "accept": [
+        "6; 4; 10",
+        "6, 4, 10"
+       ],
+       "paper_answer": "cookies 6, stars 4, total 10",
+       "answer_full": "cookies 6, stars 4, total 10",
+       "points": 1,
+       "help": "Count each group. Find the total.",
+       "read_aloud": "Count each group. Find the total.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-k/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+        "week": "Week 1",
+        "problem": "You Do 7",
+        "helper": "HT"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "7": "6",
+        "12": "10"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-k-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Apples: (a) ___ Balls: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2; 5",
+       "accept": [
+        "3; 2; 5",
+        "3;2;5",
+        "3, 2, 5"
+       ],
+       "paper_answer": "apples 3, balls 2, total 5",
+       "answer_full": "apples 3, balls 2, total 5",
+       "points": 1,
+       "help": "Count each group. Find the total.",
+       "read_aloud": "Count each group. Find the total.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-k/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "MT"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "statistics-data",
+ "strand_name": "Statistics and Data",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

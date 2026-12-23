@@ -163,7 +163,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Mixes 2 rules:</b> “Pick 1 rule. Sort by color only.” Point to the hoop.</li><li><b>Cannot name the rule:</b> forced choice: “By color or by shape?” then chorus the stem.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real objects and 2 hoops on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and name the rule. Leave “another way”, true or false and the count until a single sort is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Stars and circles: shape. Shows: names the rule.</li><li>Apples sorted by color, another way: size. Shows: the same things sort more than one way.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Stars and circles: shape. Shows: names the rule.</li></ul>
 <h4>Show call</h4><p>Show classroom objects sorted 1 way. “How have I sorted these? Now sort them a different way.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I sorted by ___.” “These belong together because they are the same ___.” “Another way to sort is by ___.”</p><h4>Support</h4><p>Real objects (cubes, buttons, fruit, toy animals), 2 or 3 hoops or trays, rule cards with pictures.</p>""",

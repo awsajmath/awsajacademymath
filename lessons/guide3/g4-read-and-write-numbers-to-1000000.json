@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "How do we write 426,281 in words?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 735,148 in words?",
    "look_for": {
     "right": "seven hundred thirty-five thousand, one hundred forty-eight",
-    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
+    "mistake": "Leaves out the word thousand."
    }
   },
   {
    "n": 17,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "How do we write 426,281 in words?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 219,563 in words?",
    "look_for": {
     "right": "two hundred nineteen thousand, five hundred sixty-three",
-    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
+    "mistake": "Leaves out the word thousand."
    }
   },
   {

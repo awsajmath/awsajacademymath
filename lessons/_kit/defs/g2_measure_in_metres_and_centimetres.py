@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Reading the end number when the object starts at 1:</b> “Where does it start? Count the centimeters.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers and a meter stick on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up with 0, read to the nearest cm, write ___ cm. Leave the meter stick heights and the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Purple line: 9 cm. Shows: measures from 0.</li><li>Bookcase: meter stick. Shows: chooses a longer tool for a long length.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Purple line: 9 cm. Shows: measures from 0.</li></ul>
 <h4>Show call</h4><p>Show a line lined up at 2, not 0. “Is this measured correctly? What should we do?”</p>""",
     "Sheet": sheet_guide("“The ___ is ___ cm long.” “The ___ is ___ m and ___ cm tall.” “It is too long for a ruler, so I use a meter stick.”",
                          "Rulers, a meter stick or tape, and a 1 m = 100 cm strip."),

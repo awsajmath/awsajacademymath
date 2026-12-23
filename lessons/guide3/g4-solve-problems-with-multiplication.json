@@ -60,7 +60,7 @@
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How does 37 × 100 help us find 37 × 99?",
    "look_for": {
-    "right": "Take away 1 lot of 37.",
+    "right": "Take away 1 group of 37.",
     "mistake": "Takes away 1, not 37."
    }
   },
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "37 × 99 is 37 × 100, take away 1 lot of 37.",
+   "say": "37 × 99 is 37 × 100, take away 1 group of 37.",
    "ask": "What is 37 × 99?",
    "look_for": {
     "right": "3,663",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Find 23 × 100, then take away 1 lot of 23.",
+   "say": "Find 23 × 100, then take away 1 group of 23.",
    "ask": "What is 23 × 99?",
    "look_for": {
     "right": "2,277",
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
-    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 lot of 45: 4,500 − 45 = 4,455.",
+    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455.",
     "mistake": "Takes away 1: writes 4,099."
    }
   },
@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "26 × 16 is one more lot of 26.",
+   "say": "26 × 16 is one more group of 26.",
    "ask": "What is 26 × 16?",
    "look_for": {
     "right": "390 + 26 = 416",

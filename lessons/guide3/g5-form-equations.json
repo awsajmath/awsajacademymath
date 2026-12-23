@@ -43,7 +43,7 @@
    "ask": "What is x + x + x?",
    "look_for": {
     "right": "5: 2x + 3 · 6: 3 · 7: 23",
-    "mistake": "Writes x³ for 6: multiplies x 3 times instead of adding 3 lots of x."
+    "mistake": "Writes x³ for 6: multiplies x 3 times instead of adding 3 groups of x."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "3a = 21",
-    "mistake": "Writes a + 3 = 21: adds 3 instead of writing 3 lots of a."
+    "mistake": "Writes a + 3 = 21: adds 3 instead of writing 3 groups of a."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "3x = 18",
-    "mistake": "Writes x + 3 = 18: adds 3 instead of writing 3 lots of x."
+    "mistake": "Writes x + 3 = 18: adds 3 instead of writing 3 groups of x."
    }
   },
   {
@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Dana talks about x + 3 and 3 lots of x.",
+   "say": "Dana talks about x + 3 and 3 groups of x.",
    "ask": "Is Dana right?",
    "look_for": {
-    "right": "False. x + 3 is x add 3. 3 lots of x is 3x.",
+    "right": "False. x + 3 is x add 3. 3 groups of x is 3x.",
     "mistake": "Agreeing that x + 3 means 3x."
    }
   },
@@ -178,7 +178,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "5p + 3 = 18",
-    "mistake": "Writes 5 + p + 3 = 18: adds 5 instead of writing 5 lots of p."
+    "mistake": "Writes 5 + p + 3 = 18: adds 5 instead of writing 5 groups of p."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What equation does the bar model show?",
    "look_for": {
     "right": "1: 5b = 35 · 2: 4m + 3 = 23",
-    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 lots of b."
+    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 groups of b."
    }
   },
   {

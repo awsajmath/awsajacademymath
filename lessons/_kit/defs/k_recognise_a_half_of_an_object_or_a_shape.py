@@ -328,7 +328,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Only one cut is a half:</b> “Khadija cut across, Majid cut on a slant. Both make 2 equal parts.”</li><li><b>“The bigger half”:</b> “Halves are always equal. There is no bigger half.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper shapes to fold on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: 2 equal parts is a half; 2 parts that are not equal is not a half. Leave the 4 strips (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>B: picks the circle with 2 equal parts.</li><li>Yes, equal: accepts a corner to corner cut as a half.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>B: picks the circle with 2 equal parts.</li></ul>
 <h4>Show call</h4><p>Show Eman's cake. “Eman says, ‘I cut it in half.’ Do you agree?” (No. The parts are not equal.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is split into 2 equal parts.” “This is a half because the parts are equal.” “This is not a half because the parts are not equal.”</p><h4>Support</h4><p>Paper circles, squares and rectangles to fold.</p>""",

@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Accepts 21 or 29 as 30:</b> “Are all the tens full? Any left over?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and tens rods on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: group into tens, count the tens, name 20, 30, 40 and 50. Leave the picture sort (★★) and the dates and find-the-mistake problems (★★★) until counting tens is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li><li>1 more ten than 4 tens is 50.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li></ul>
 <h4>Show call</h4><p>Show 2 bundles of 10 straws and 7 loose straws next to 3 bundles. “Which shows 30? How do you know?” (3 bundles: 3 full tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones in ___.” “There are ___ tens in ___.” “10 ones is equal to 1 ten.”</p><h4>Support</h4><p>Ten frames, counters and tens rods on the tables.</p>""",
