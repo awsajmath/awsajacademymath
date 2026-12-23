@@ -1432,23 +1432,184 @@
       if (key === 'decimalgrid') return D.rows.every(r => DEC10(r.d)) ? 'grid' : 'bar';
       const k = ctx.def.fracShape ? ctx.def.fracShape(ctx) : FS.cur(ctx, c.shape, dfl(ctx)); return max > 50 && k !== 'bar' ? 'bar' : k;
     }
-    if (!document.getElementById('tk-css-fracshow')) { const st = document.createElement('style'); st.id = 'tk-css-fracshow'; st.textContent = '.wyt .wy-eqn .eq-g .fr, .wyt .wy-eqn .eq-a .fr { font-size: .62em; } .wyt .fh-svg { display: block; }'; document.head.appendChild(st); }
+    if (!document.getElementById('tk-css-fracshow')) { const st = document.createElement('style'); st.id = 'tk-css-fracshow'; st.textContent = '.wyt .wy-eqn .eq-g .fr, .wyt .wy-eqn .eq-a .fr { font-size: .62em; } .wyt .fh-svg { display: block; } .fh-halo { fill: rgba(24, 87, 184, .14); stroke: var(--dm-blue, #1857b8); stroke-width: 3; stroke-dasharray: 8 6; vector-effect: non-scaling-stroke; pointer-events: none; } .fh-halo.on { fill: none; stroke-width: 4; } /* a box inside a stacked fraction: big enough for a finger */ .wyt .tr-card .fr:has(.tr-s) { font-size: 1em; vertical-align: middle; margin: 0 .15em; } .wyt .tr-card .fr:has(.tr-s) > span { padding: 3px 4px; } .wyt .tr-card:has(.fr .tr-s) .tr-s { min-width: 48px; min-height: 40px; font-size: 1em; margin: 0; } .wyt.narrow .tr-card:has(.fr .tr-s) .tr-s { min-height: 34px; } .fh-tap { cursor: pointer; touch-action: none; }'; document.head.appendChild(st); }
     // words that name a dashed line or a place under the picture fit bars and lines; the other pictures say it their way
     const PLAIN = [[' The dashed line marks its end.', ''], ['Which ends at the line?', 'Which has the same amount shaded?'], ['Which goes past the line?', 'Which has more shaded?'], ['Which stops before the line?', 'Which has less shaded?'], ['we compare where the shading ends', 'we compare the shaded amounts'], ['Look where the shading ends.', 'Look at how much is shaded.'], ['Under it, the same size whole.', 'Next, the same size whole.'], ['The shaded amounts end at the same place', 'The shaded amounts are the same'], ['is longer', 'is bigger'], ['on bars of 1 whole', 'with wholes']];
     const fitWords = (t, rep) => (rep === 'bar' || rep === 'line' ? t : PLAIN.reduce((a, [x, y]) => a.split(x).join(y), t));
+    /* ---------------- Try it, one step at a time (Tim, 23 Dec): the student shades, crosses out or fills the parts of a
+       step with taps. One shared move for all the fraction tools. A step that only adds shading (or crosses out) to the
+       picture before it is a move: s.dm holds the picture before it, s.dm.tap what to do on it:
+         tap = { rows: [{ c0 (the parts at the start), c1 (the step's own parts), n (how many to do) }], x (cross out), fill
+                 (small parts or a number line: a tap or a drag goes "up to here"), cnt (the parts show their count) }
+       The other steps keep a box, with a question of their own where the step's words tell the answer (askOf). */
+    // a plan's kind by its first words (a plan made from another one keeps that one's steps)
+    const kd = p => { const t = String(p.st[0].say).replace(/<[^>]+>/g, ''); return /^Count all the equal parts/.test(t) ? 'name' : /^Look at .*bottom number is/.test(t) ? 'shade' : /^Count the parts: \d+\.$/.test(t.trim()) && p.st[0].D.rows.length === 1 ? 'equal' : /^Count the parts: 1 to \d/.test(String((p.st[1] || {}).say).replace(/<[^>]+>/g, '')) ? 'parts' : p.kind; };
+    // "Color 2 of the 3 parts. Write the fraction.": the student colors before counting
+    const colorOf = p => { const Q = memo && memo.p === p && memo.Q, r = p.st[0].D.rows[0]; return kd(p) === 'name' && !!r && !!Q && /^\W*(?:colou?r|shade)\b/i.test(Q.q) && nOn(r) > 0; };
+    const plainT = h => String(h).split('<span class="dm-whyl"')[0].split('<span class="dm-echo"')[0].trim();
+    const sameRows = (a, b) => !!a && a.rows.length === b.rows.length && a.rows.length > 0 && a.rows.every((r, i) => r.d === b.rows[i].d && (r.W || 1) === (b.rows[i].W || 1) && !r.uq === !b.rows[i].uq);
+    const chg = (c0, c1) => [...c1].map((x, i) => (x !== c0[i] ? i : -1)).filter(i => i >= 0);
+    // the picture with nothing worked out yet: no counts, no answer at the side
+    const bare = D => { const E = JSON.parse(JSON.stringify(D)); delete E.note; E.rows.forEach(r => { ['pt', 'val', 'under', 'end', 'ring', 'took'].forEach(k => delete r[k]); if (r.over && r.over.c === 'a') delete r.over; }); if (E.turns) E.turns.forEach(t => { t.fin = 0; }); return E; };
+    // the picture a move starts from, or null when the step is not a move
+    function moveOf(p, i) {
+      if (i === 0 && colorOf(p)) { const S = bare(p.st[0].D), r = S.rows[0], c1 = r.c; delete r.lab; r.c = 'w'.repeat(c1.length); S.L = p.st[0].D.L; S.tap = { rows: [{ c0: r.c, c1, n: nOn({ c: c1 }) }] }; return S; }
+      if (kd(p) === 'cut' && i === 1) { const S = JSON.parse(JSON.stringify(p.st[0].D)); S.tap = { cut: p.st[1].D.rows[0].d }; return S; }
+      const x = p.st[i], D = x.D, pv = i ? p.st[i - 1].D : null, t = plainT(x.say);
+      if (D.turns) { const T1 = D.turns, T0 = pv && pv.turns, k = T0 && T0.length === T1.length ? T1.findIndex((t1, j) => t1.q && !T0[j].q) : -1; if (k < 0 || i === p.st.length - 1) return null; const S = JSON.parse(JSON.stringify(D)); S.turns[k].q = 0; S.turns[k].fin = 0; S.tap = { turn: k, n: T1[k].q }; return S; }
+      if (!/^(Show|Shade|Add|Take away|Put them|Color|Fill|Cross)\b|top number is .*(shade|take)|Fill the empty|whole is full|^Count the parts: 1 to|Show 1 group|Cross out|Next, show|Color each|^Find \d[^.]*: count /i.test(t.replace(/<[^>]+>/g, '')) || !D.rows.length || D.rows.some(r => r.uq || r.d > 40) || /two level/.test(t)) return null;
+      const L = D.rows, tot = L.reduce((a, r) => a + r.d * (r.W || 1), 0); if (tot > 130) return null;
+      let base, S; const cnt = kd(p) === 'parts' || kd(p) === 'whole';
+      if (sameRows(pv, D)) { S = JSON.parse(JSON.stringify(pv)); if (cnt) S.rows.forEach(r => delete r.pt); base = kd(p) === 'parts' ? L.map(r => 'w'.repeat(r.c.length)) : pv.rows.map(r => r.c); }
+      else { S = bare(D); const hasX = L.some(r => /x/.test(r.c)), two = L.length === 1 && /^o+g+w*$/.test(L[0].c) && pv; base = L.map(r => (hasX ? r.c.replace(/x/g, 'o') : two ? r.c.replace(/g/g, 'w') : 'w'.repeat(r.c.length))); }
+      const goal = kd(p) === 'parts' ? L.map(r => 'o'.repeat(r.c.length)) : L.map(r => r.c), rows = L.map((r, j) => ({ c0: base[j], c1: goal[j], n: chg(base[j], goal[j]).length })), xs = goal.some((c, j) => chg(base[j], c).some(k => c[k] === 'x'));
+      if (!rows.some(r => r.n) || rows.some((r, j) => chg(base[j], goal[j]).some(k => (xs ? c0Bad(r, k, 'x', 'ogn') : !/[og]/.test(r.c1[k]) || !/[wn]/.test(r.c0[k])))) || (rows.length > 3 && rows.filter(r => r.n).length > 3)) return null;
+      S.rows.forEach((r, j) => { r.c = base[j]; }); S.L = D.L; if (D.line) S.line = true; S.tap = { rows, x: xs, cnt }; return S;
+    }
+    const c0Bad = (r, k, to, from) => r.c1[k] !== to || !from.includes(r.c0[k]);
+    // are the parts too small (or too many) to tap one by one?
+    function fillMode(ctx, S) {
+      const rep = repOf(ctx, S); if (rep === 'line') return true; const n = S.tap.rows.reduce((a, r) => a + r.n, 0); if (n > 12) return true;
+      let w = 700, h = 340; try { const rm = ctx.room(); w = rm.w; h = rm.h; } catch (e) { /* not drawn yet */ } const W = Math.max(...S.rows.map(r => r.W || 1)), R = S.rows.length;
+      return S.rows.some(r => (rep === 'bar' ? w * 0.78 / (r.d * (R === 1 && W > 3 ? Math.ceil(W / 2) : W)) : Math.min(h * 0.75, w * 0.85 / (W * R)) * 1.9 / r.d) < 44);
+    }
+    const NB = x => (Number.isInteger(x) ? String(x) : '');
+    function tryOf(ctx, p, i) {
+      const mv = p.st.map((x, k) => moveOf(p, k)), on = mv.map((m, k) => (m ? k : -1)).filter(k => k >= 0), M = on.slice(-2).includes(i) ? mv[i] : null, a = askOf(ctx, p, i);
+      const say = plainT(p.st[i].say), fw = (t, D) => H(fitWords(t, repOf(ctx, D || p.st[i].D)));
+      if (!M) return a === false ? false : a ? { ask: fw(a), hint: /[÷×]|same size|\|/.test(a) ? undefined : /Count/.test(a) ? 'Count again.' : 'Look at the picture.' } : null;
+      const T0 = M.tap;
+      if (T0.turn != null) return { move: true, ask: fw(say.replace(/\s*Count(?: the quarter turns)?:.*$/, '')) + ' Tap each quarter it turns through.', start: S => { S.dm = JSON.parse(JSON.stringify(M)); }, check: S => { const q = S.dm.turns[T0.turn].q; return q === T0.n ? true : !q ? 'Tap the first quarter.' : `You have ${q === 1 ? '1 quarter turn' : q + ' quarter turns'}. ${q < T0.n ? 'Keep going.' : 'That is too far.'}`; } };
+      if (T0.cut) return { move: true, ask: `Cut it into ${Bo(T0.cut)} equal parts. Tap the shape to cut it.`, start: S => { S.dm = JSON.parse(JSON.stringify(M)); }, check: S => { const d = S.dm.rows[0].d; return d === T0.cut ? true : d === 1 ? 'Tap the shape.' : `It has ${d} parts. ${d < T0.cut ? 'Tap again.' : 'That is too many. Keep tapping to start again.'}`; } };
+      const fill = fillMode(ctx, M), rep = repOf(ctx, M); T0.fill = fill;
+      let q = a || say; const mixed = p.st[i].D.rows.some(r => (r.W || 1) > 1);
+      if (mixed && !a) q = q.replace(/^((?:Show|Add|Take away) .*?): (?:cross out )?\d+ [a-z-]+?(?: more)?(,? on the same wholes?)?\.$/, (m, x, y) => x + (y ? y.replace(',', '') : '') + '.');
+      const cnt = T0.cnt, act = rep === 'line' ? (T0.x ? 'Drag the dot back.' : T0.rows.filter(z => z.n).length > 1 ? 'Drag each dot.' : 'Drag the dot.') : cnt ? 'Tap each part.' : T0.x ? (fill ? 'Tap or drag to cross out.' : 'Tap the parts to cross out.') : fill ? 'Tap or drag to shade.' : 'Tap the parts.';
+      if (kd(p) === 'parts') q = 'Count each part one time.'; if (i === 0 && colorOf(p)) q = `Color ${Bo(T0.rows[0].n)} of the ${Bo(M.rows[0].d)} parts.`;
+      if (T0.rows.length === 1 && /Put them together/.test(say)) { const g = say.match(/<span class="dm-g">.*?<\/span>/); if (g) q = `Put them together. Add ${g[0]}.`; }
+      const told = n => new RegExp('(^|[^\\d/.])' + n + '(?![\\d/.])').test(q.replace(/<[^>]+>/g, '').replace(/\d+ \d+\/\d+|\[\[.*?\]\]/g, ' ')), D1 = p.st[i].D;
+      return { move: true, ask: /\u0005/.test(q) ? fw(q.trim()).replace('\u0005', act) : fw(q.trim()) + ' ' + act,
+        start: S => { const D = JSON.parse(JSON.stringify(M)); D.tap.fill = fillMode(ctx, D); if (D.tap.cnt) counts(D); S.dm = D; },
+        check: S => { const t = S.dm.tap; for (let j = 0; j < t.rows.length; j++) { const r = t.rows[j], c = S.dm.rows[j].c, n = chg(r.c0, c).length; if (n === r.n) continue;
+          const l = D1.rows[j].lab, many = t.rows.filter(z => z.n).length > 1 && l && !/\?/.test(l) ? `Look at ${H(l)}. ` : '', d = D1.rows[j].d;
+          if (rep === 'line') return many + (!n ? 'Drag the dot along the line.' : n < r.n ? 'Go more to the right.'.replace('right', t.x ? 'left' : 'right') : 'That is too far.');
+          if (!n) return many + (t.x ? 'Tap a part to cross it out.' : 'Tap a part to shade it.');
+          if (kd(p) === 'equiv' && i) return n < r.n ? 'You need more.' : 'That is too much.';
+          if (r.n === chg(r.c0, 'z'.repeat(c.length)).length && !t.x) return 'Some parts are still empty.';
+          const you = `You ${t.x ? 'crossed out' : 'shaded'} ${mixed && n > d ? H(mx(n, d)) : pl(n, 'part')}.`; return many + you + (told(r.n) ? ` We need ${r.n}.` : n < r.n ? ' We need more.' : ' That is too many.'); } return true; } };
+    }
+    // a question of its own for a step whose words tell the answer, or name no number to work out
+    const YN = (o, a, k) => `[[${o.map(x => x + '\u200b'.repeat(k || 0)).join('|')}:${a}${'\u200b'.repeat(k || 0)}]]`;
+    function askOf(ctx, p, i) {
+      const x = p.st[i], last = i === p.st.length - 1, say = plainT(x.say), t = say.replace(/<[^>]+>/g, ''), D = x.D, r0 = D.rows[0]; let m;
+      if (x.s && x.a && x.b) {      // compare two amounts: the student picks the sign
+        const tl = say.split(/<span class="dm-a">[<>=]<\/span>/)[1] || '', tf = (tl.match(/<span class="dm-a">(true|false|yes|no|agree|disagree)<\/span>/i) || [])[1], cap = tf && cap1(tf.toLowerCase());
+        return `${p.st.length > 3 ? '' : 'Look at the shaded amounts. '}${x.a.t} ${YN(['<', '=', '>'], x.s)} ${x.b.t}.` + (cap ? /true|false/i.test(cap) ? ` Is the sentence true? ${YN(['True', 'False'], cap)}` : /yes|no/i.test(cap) ? ` Yes or no? ${YN(['Yes', 'No'], cap)}` : ` ${YN(['Agree', 'Disagree'], cap)}` : '');
+      }
+      if (kd(p) === 'name') { if (i === 0) return `Count all the equal parts: ${`[[${r0.d}]]`}.`; if (i === 1) return `Count the shaded parts: [[${nOn(r0)}]].`; if (last && (m = t.match(/(Yes, |No\. This is not )(\d+\/\d+)/))) return `${nOn(r0)} of the ${r0.d} equal parts ${nOn(r0) === 1 ? 'is' : 'are'} shaded. Is this ${m[2]}? ${YN(['Yes', 'No'], /^Y/.test(m[1]) ? 'Yes' : 'No')}`; return null; }
+      if (kd(p) === 'shade' && i === 0) return `Look at ${Bo(r0.lab)}. The bottom number is how many equal parts to cut. Cut ${(r0.W || 1) > 1 ? 'each' : 'the'} whole into [[${r0.d}]] parts.`;
+      if (kd(p) === 'equiv') {
+        if ((m = t.match(/Cut each ([a-z-]+) into (\d+): now there are (\d+) equal parts/))) return say.replace(/Cut each .*$/, '') + (i && /^Under/.test(t) ? '' : '') + `We need ${Bo(m[3])} equal parts. Cut each ${m[1]} into [[${m[2]}]].`;
+        if ((m = t.match(/Join the parts in groups of (\d+): now there are (\d+) equal parts/))) return say.replace(/Join the .*$/, '') + `We need ${Bo(m[2])} equal parts. Join the parts in groups of [[${m[1]}]].`;
+        if ((m = say.match(/^(Now .*?\. )?Shade the same amount: .*?So ([^=]*) = <span class="dm-a">(?:(\d+) )?(\d+)\/(\d+)<\/span>/))) return `${m[1] || ''}Shade the same amount. \u0005 <span style="white-space:nowrap">${m[2]} = ${m[3] ? m[3] + ' ' : ''}\u0001${m[4]}/${m[5]}\u0002</span>`;
+        return null;
+      }
+      if (kd(p) === 'of-amount') {
+        if (i === 0 && (m = say.match(/^(.*?The whole is .*?\. The bottom number is ).*cut it into/))) return `${m[1].replace('The bottom number is ', '')}Find ${p.frac || T(nOn(p.st[2].D.rows[0]), r0.d)} of it. Cut it into [[${r0.d}]] equal parts.`;
+        if (last && (m = say.match(/^(The top number is .*?: take .*?\. )(\d+ × [\d.,]+ = )?/))) { const a = String(p.ans); if (/^[\d.]+$/.test(a)) return `${m[1]}\u0005 ${m[2] || `1 part is `}[[${a}]].`; }
+        return null;
+      }
+      if (kd(p) === 'percent' && last && (m = say.match(/^Shade (.*?): (\d+ × \d+) = (\d+)\./))) return `Shade ${m[1]}. \u0005 ${m[2]} = [[${m[3]}]].`;
+      if (kd(p) === 'equal') { if (i === 0) return `Count the parts: [[${r0.d}]].`; if (i === 1) return `Are part ${O(1)} and part ${Gr(2)} the same size? ${YN(['Yes', 'No'], p.eqv ? 'Yes' : 'No')}`; return `Look at all the parts. They are ${YN(['equal', 'not equal'], p.eqv ? 'equal' : 'not equal')}.`; }
+      if (kd(p) === 'up-down' && last) return `The top numbers are ${D.rows.map(r => nOn(r)).join(', ')}. The pattern counts ${YN(['up', 'down'], p.ans)}.`;
+      const labs = D.rows.map(r => r.lab).filter(Boolean), A = [...say.matchAll(/<span class="dm-a">([^<]*)<\/span>/g)].map(z => z[1]);
+      if (kd(p) === 'order' && labs.length > 2) { const up = /smallest first/.test(p.st[p.st.length - 1].say); if (i === 1 && (m = t.match(/The (smallest|greatest) is (.*?)\.$/))) return `Which is the ${m[1]}? ${YN(labs, m[2])}`; if (last && A.length <= 6) return `Put them in order, ${up ? 'smallest' : 'greatest'} first: ${A.map(z => YN(labs, z)).join(' ')}`; return null; }
+      if (kd(p) === 'most' && last && A.length && labs.includes(A[0])) return `Which is ${/ is (the greatest|the smallest|greater|less)/.exec(t) ? / is (the greatest|the smallest|greater|less)/.exec(t.slice(t.lastIndexOf(A[0] + ' is')) || t)[1] : 'greater'}? ${YN(labs, A[0])}`;
+      if ((kd(p) === 'pick' || kd(p) === 'line-pick') && last && labs.length > 1) { const rf = labs[0], wd = (t.match(/ (?:is|are) (equal to|greater than|less than) /) || [])[1], L = labs.slice(1); if (kd(p) === 'pick' && wd && L.length <= 6) return `Is it ${wd} ${rf}? ${L.map((z, k) => `<span style="white-space:nowrap">${z}: ${YN(['Yes', 'No'], A.includes(z) ? 'Yes' : 'No', k + 1)}</span>`).join(' ')}`; }
+      if (/^(Show .*Cut |Make the parts the same size)/.test(t) && / = /.test(t)) { let n = 0; const u = {}; const q = say.replace(/<span class="dm-o">(\d+\/\d+)<\/span>/g, '$1').replace(/ = (\d+ )?(\d+)\/(\d+)/g, (z, w, a, d) => { n++; const v = u[a] ? '0'.repeat(u[a]) + a : a; u[a] = (u[a] || 0) + 1; return ` = ${w || ''}\u0001${v}/${d}\u0002`; }).replace(/(\d+ )?\d+\/\d+ = (\d+ )?\u0001[^\u0002]*\u0002\.?/g, '<span style="white-space:nowrap">$&</span>'); return n ? q : null; }
+      if (kd(p) === 'half-past' && last && (m = t.match(/The time is half past (\d+)/))) return `The hour hand is past ${Bo(m[1])}. It is half past [[${m[1]}]].`;
+      if (kd(p) === 'whole' && last && r0.d < 25) return `Count: how many ${U(r0.d, 2)} make 1 whole? [[${r0.d}]]`;
+      if (kd(p) === 'cut' && last) return `Now there are ${Bo(r0.d)} equal parts. Each part is \u00031/${r0.d}\u0004.`;
+      if (last && (m = t.match(/: this is (the [^.]*)\.$/)) && labs.length > 1 && A.length) return `Which is ${m[1]}? ${YN(labs, A[0])}`;
+      if (last && kd(p) === 'mark') return false;
+      if (i === 0 && (m = t.match(/^100 ÷ (\d+) = (\d+), so .*?of the whole is ([\d.,]+)/))) return `${m[1]}% of the whole is ${Bo(m[3])}. How many ${m[1]}% parts make 100%? [[${m[2]}]]`;
+      if ((m = say.match(/^(.*Count the full wholes: )(.*)$/))) return m[1] + m[2].replace(/<[^>]+>/g, '').replace(/^(\d+) (wholes?)/, (z, a, b) => `[[${a}]] ${b}`).replace(/Then (\d+) ([a-z-]+) left/, (z, a, b) => `Then [[0${a}]] ${b} left`);
+      if (!last && (m = say.match(/^(.*(?:Count the (?:shaded )?parts|Count the parts from 0 to the (?:first )?missing number): )(.*)$/)) && /^\D*\d+/.test(m[2].replace(/<[^>]+>/g, '')) && !/[≈×+]/.test(m[2])) return m[1] + m[2].replace(/<[^>]+>/g, '').replace(/^(\d+)( [a-z-]+)?.*$/, (z, a, b) => `[[${a}]]${b || ''}.`);
+      // "12 ÷ 4 = 3. So 12/4 = 3.": the first sentence keeps its sum, without the answer
+      if (last && /So .*=|The shaded amount is/.test(t) && / = \d+(?: with \d+ left)?\. /.test(t)) { const z = tidy(say.replace(/ = \d+(?: with \d+ left)?\. /, '. ')); if (z) return z; }
+      // the last count: the sum with its answer as boxes; the words before it say the count, so they go
+      if (last && (m = say.match(/^Count (all the [a-z-]+|what is left|the green parts|the crossed out parts|the [a-z-]+): .*?\. ((?:So )?[^.]*? = )?(.*)$/))) { const R = (m[2] || '') + m[3], k = R.indexOf('<span class="dm-a">'); if (k >= 0 && /=/.test(R)) { const z = tidy(R); if (z) return `Count ${m[1]}. ${z.replace(/^([^.]*? = [\u0001\u0003\[][^.]*\.?)/, '<span style="white-space:nowrap">$1</span>')}`; } }
+      return null;
+    }
+    // the answers in the last words as boxes: a plain fraction has both numbers as boxes, "7/5 = 1 2/5" only its top and whole
+    // numbers; true / false and yes / no are a choice. null: an answer in words
+    function tidy(R) {
+      let bad = false; const u = {}, uq = a => { const v = '0'.repeat(u[a] || 0) + a; u[a] = (u[a] || 0) + 1; return v; };
+      const out = R.replace(/<span class="dm-a">(.*?)<\/span>/g, (z, x) => {
+        const y = x.trim(); if (/^(true|false)$/i.test(y)) return YN(['true', 'false'], y.toLowerCase()); if (/^(yes|no)$/i.test(y)) return YN(['Yes', 'No'], cap1(y.toLowerCase()));
+        if (!/^[\d\s/=.,%]+$/.test(y)) { bad = true; return z; } const one = /^\d+\/\d+$/.test(y);
+        return y.replace(/(\d+)\/(\d+)|\d[\d,]*(?:\.\d+)?/g, (w, n, d) => (n ? (one ? `\u0003${uq(n)}/${uq(d)}\u0004` : `\u0001${uq(n)}/${d}\u0002`) : (u[w] = u[w] || 1, `[[${w}]]`))); });
+      return bad ? null : out;
+    }
+    // the box inside a stacked fraction: \u0001n/d\u0002 is n (the box) over d
+    const boxFr = h => h.replace(/\u0003<span class="fr"><span>(\d+)<\/span><span>(\d+)<\/span><\/span>\u0004/g, (m, n, d) => fracHTML('[[' + n + ']]', '[[' + d + ']]')).replace(/\u0001<span class="fr"><span>(\d+)<\/span><span>(\d+)<\/span><\/span>\u0002/g, (m, n, d) => fracHTML('[[' + n + ']]', d)).replace(/[\u0001-\u0005]/g, '');
+    // each shaded part shows its count
+    const counts = D => { D.rows.forEach(r => { let n = 0; r.pt = [...r.c].map(x => (x === 'w' ? '' : String(++n))); }); };
+    // a tap (or a drag) on part i of row j: that part, or up to that part
+    function tapPart(ctx, j, i, o) {
+      const D = ctx.s.dm, t = D && D.tap; if (!t) return false;
+      if (t.turn != null) { const T1 = D.turns[t.turn]; if (j !== t.turn) return false; const q = !o.drag && T1.q === i + 1 ? i : i + 1; if (q === T1.q) return false; T1.q = q; return true; }
+      if (t.cut) { if (o.drag) return false; const w = D.rows[0]; w.d = w.d >= Math.max(6, t.cut + 2) ? 1 : w.d + 1; w.c = 'w'.repeat(w.d); return true; }
+      const r = D.rows[j], R = t.rows[j]; if (!r || !R.n) return false; const ok = k => (t.x ? /[ogn]/.test(R.c0[k]) : R.c0[k] === 'w' || (/n/.test(R.c0) && R.c0[k] === 'n')), let0 = R.c1[chg(R.c0, R.c1).pop()], to = k => (t.x ? 'x' : /[og]/.test(R.c1[k]) && R.c1[k] !== R.c0[k] ? R.c1[k] : let0), was = r.c, c = [...was];
+      if (t.fill) { let e = i; if (!o.drag && !o.tick) { const now2 = chg(R.c0, was); if (now2.length && (t.x ? now2[0] : now2[now2.length - 1]) === i) e = t.x ? i + 1 : i - 1; } c.forEach((x, k) => { if (ok(k)) c[k] = (t.x ? k >= e : k <= e) ? to(k) : R.c0[k]; }); }
+      else { if (!ok(i)) return false; const on = c[i] !== R.c0[i]; if (o.drag && on === o.set) return false; c[i] = on ? R.c0[i] : to(i); }
+      r.c = c.join(''); if (t.cnt) counts(D); return r.c !== was;
+    }
+    // what to touch while the step waits: the next part has the blue dashed halo; every part takes a tap
+    function tapLayer(ctx, svg, rep) {
+      const D = ctx.s.dm, t = D.tap, mk = (n, a) => { const e = document.createElementNS(NS, n); Object.keys(a).forEach(k => e.setAttribute(k, a[k])); return e; }; if (!svg) return;
+      const halo = el => { if (!el) return; const q = el.querySelector('path'); if (!q) return; const b = q.getBBox(), k = 0.84, x = b.x + b.width / 2, y = b.y + b.height / 2, h = mk('path', { d: q.getAttribute('d'), class: t.x ? 'fh-halo on' : 'fh-halo', transform: `translate(${f1(x)} ${f1(y)}) scale(${k}) translate(${f1(-x)} ${f1(-y)})` }); el.parentNode.insertBefore(h, el.nextSibling); };
+      const btn = (e, lab, on) => { e.setAttribute('tabindex', '0'); e.setAttribute('role', 'button'); e.setAttribute('aria-pressed', String(!!on)); e.setAttribute('aria-label', lab); e.classList.add('fh-tap'); };
+      if (t.turn != null) { const q = D.turns[t.turn].q; for (let i = 0; i < 4; i++) { const e = svg.querySelector(`[data-id="p${t.turn}_${i}"]`); if (e) btn(e, 'Quarter ' + (i + 1), i < q); } return halo(svg.querySelector(`[data-id="p${t.turn}_${q}"]`)); }
+      if (t.cut) { const e = [...svg.querySelectorAll('[data-id^="p0_"]')]; e.forEach((x, k) => btn(x, 'Cut: ' + e.length + (e.length === 1 ? ' part' : ' parts'))); return halo(e[0]); }
+      t.rows.forEach((R, j) => {
+        if (!R.n) return; const r = D.rows[j], got = chg(R.c0, r.c), free = [...R.c0].map((x, k) => ((t.x ? /[ogn]/.test(x) : /n/.test(R.c0) ? x === 'n' : x === 'w') ? k : -1)).filter(k => k >= 0), left = free.filter(k => !got.includes(k)), nx = t.x ? left[left.length - 1] : left[0];
+        if (rep === 'line') {
+          const tick = k => { const e = svg.querySelector(`[data-id="c${j}_${k}"],[data-id="c${j}_${k}n"]`), m = e && e.getAttribute('d').match(/^M([\d.-]+) ([\d.-]+)V([\d.-]+)/); return m ? [+m[1], (+m[2] + +m[3]) / 2] : null; }, n = r.c.length, a = tick(0), z = tick(n); if (!a || !z) return; const st = (z[0] - a[0]) / n, hh = Math.min(110, ctx._fh.H / D.rows.length * 0.8);
+          for (let k = t.x ? 0 : free[0]; k <= n; k++) { const h = mk('rect', { x: f1(a[0] + (k - 0.5) * st), y: f1(a[1] - hh / 2), width: f1(st), height: f1(hh), fill: 'transparent', 'data-tick': k, 'data-row': j }); btn(h, 'Mark ' + k, false); svg.appendChild(h); }
+          const e = t.x ? (got.length ? got[0] : endOf(r)) : endOf(r), x = a[0] + e * st, g = mk('g', { class: 'nl-dot', 'pointer-events': 'none' }); g.innerHTML = `<circle cx="${f1(x)}" cy="${f1(a[1])}" r="26" class="halo"/><circle cx="${f1(x)}" cy="${f1(a[1])}" r="14"/>`; svg.appendChild(g); return;
+        }
+        free.forEach(k => { const e = svg.querySelector(`[data-id="p${j}_${k}"]`); if (e) btn(e, 'Part ' + (k + 1), got.includes(k)); });
+        if (nx != null) halo(svg.querySelector(`[data-id="p${j}_${nx}"]`));
+      });
+    }
+    // the move's own touch: it takes the press before the tool's own gestures
+    const WIRED = new WeakSet(), moving = ctx => !!(ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.s.dm && ctx.s.dm.tap);
+    function wire(ctx) {
+      const box = ctx.v.box; if (WIRED.has(box)) return; WIRED.add(box); let g = null; const stop = e => { e.stopImmediatePropagation(); e.preventDefault(); };
+      const at = el => { const e = el && el.closest && el.closest('[data-tick], [data-id]'); if (!e || !box.contains(e)) return null; if (e.dataset.tick != null) return { j: +e.dataset.row, i: +e.dataset.tick, tick: true }; const m = e.dataset.id.match(/^p(\d+)_(\d+)$/); return m ? { j: +m[1], i: +m[2] } : null; };
+      const go = (p, o) => { const D = ctx.s.dm, x = D.tap.x; return ctx.act(() => tapPart(ctx, p.j, p.tick ? (x ? p.i : p.i - 1) : p.i, Object.assign({ tick: p.tick }, o))); };
+      box.addEventListener('pointerdown', e => { if (!moving(ctx) || e.button) return; stop(e); const p = at(document.elementFromPoint(e.clientX, e.clientY)) || at(e.target); if (!p) return; const D = ctx.s.dm, R = D.tap.rows && D.tap.rows[p.j], was = D.rows[p.j]; g = { j: p.j, last: p.i, tick: p.tick, set: !!(R && was && was.c[p.i] === R.c0[p.i]) }; try { box.setPointerCapture(e.pointerId); } catch (x) { /* */ } go(p, {}); }, true);
+      box.addEventListener('pointermove', e => { if (!moving(ctx)) return; e.stopImmediatePropagation(); if (!g) return; let p = at(document.elementFromPoint(e.clientX, e.clientY)); if (g.tick && !(p && p.j === g.j)) { let bd = 1e9; box.querySelectorAll(`[data-tick][data-row="${g.j}"]`).forEach(t => { const q = t.getBoundingClientRect(), d = Math.abs(q.left + q.width / 2 - e.clientX); if (d < bd) { bd = d; p = { j: g.j, i: +t.dataset.tick, tick: true }; } }); } if (!p || p.j !== g.j || p.i === g.last) return; g.last = p.i; go(p, { drag: true, set: g.set }); }, true);
+      ['pointerup', 'pointercancel', 'click', 'dblclick'].forEach(k => box.addEventListener(k, e => { if (k[0] === 'p') g = null; if (moving(ctx)) stop(e); }, true));
+      box.addEventListener('keydown', e => { if (!moving(ctx) || (e.key !== 'Enter' && e.key !== ' ')) return; const p = at(document.activeElement); if (!p) return; stop(e); const q = p.tick ? `[data-tick="${p.i}"][data-row="${p.j}"]` : `[data-id="p${p.j}_${p.i}"]`; go(p, {}); const n = box.querySelector(q); if (n) n.focus({ preventScroll: true }); }, true);
+    }
     function demo(ctx) {
       const p = now(ctx.loaded, keyOf(ctx.loaded, ctx.key || ctx.def.key)); if (!p) return null;
       return { kind: p.kind, ans: p.ans, hint: HINT[p.kind] || 'Tap the parts to work it out.', eq: p.eq,
-        steps: p.st.map((x, i) => { const j = JSON.stringify(x.D), prev = i ? p.st[i - 1].D : null; return { get say() { return H(fitWords(x.say, repOf(ctx, x.D))); }, run: S => { S.dm = JSON.parse(j); }, anim: c => anim(c, prev, x.D) }; }) };
+        open: bare(p.st[0].D.rows.length && p.st[0].D.rows.some(r => r.uq) ? p.st[0].D : opening(p)),
+        steps: p.st.map((x, i) => { const j = JSON.stringify(x.D), prev = i ? p.st[i - 1].D : null; return { try: ctx.def.key === 'decimalgrid' ? undefined : () => { const t = tryOf(ctx, p, i); if (t && t.ask) t.ask = boxFr(t.ask); return t; }, get say() { return H(fitWords(x.say, repOf(ctx, x.D))); }, run: S => { S.dm = JSON.parse(j); }, anim: c => anim(c, prev, x.D) }; }) };
     }
-    const live = ctx => { const s = ctx.s; if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm; return s.dm && Array.isArray(s.dm.rows) ? s.dm : null; };
+    // Try it, before the first step is done: the problem's own picture, with nothing worked out
+    const opening = p => { const D = JSON.parse(JSON.stringify(p.st[0].D)); if (kd(p) === 'name') D.rows.forEach(r => { delete r.lab; }); if (['shade', 'of-amount'].includes(kd(p))) D.rows.forEach(r => { r.c = 'w'.repeat(r.W || 1); r.d = 1; }); return D; };
+    const live = ctx => { const s = ctx.s; if (ctx.tr && !ctx.tr.done && !ctx.tr.read && !s.dm && ctx.stp && ctx.stp.demo && !ctx.stp.i && ctx.dplan && ctx.dplan.open && ctx.def.key !== 'decimalgrid') s.dm = JSON.parse(JSON.stringify(ctx.dplan.open)); if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm; return s.dm && Array.isArray(s.dm.rows) ? s.dm : null; };
     // draws the step's picture; o.kinds: the shapes of the tool's pill row
     function draw(ctx, o) {
       const D = live(ctx); if (!D) return false; const v = ctx.v, rep = repOf(ctx, D);
-      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 380 || rep === 'line' || rep === 'grid' || !!D.turns });
+      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 380 || rep === 'line' || rep === 'grid' || !!D.turns || !!ctx.tr });
       const rm = ctx.room(), W = Math.max(320, Math.round(rm.w) - 4), HT = Math.max(150, Math.round(rm.h) - 4), z = ctx.z || 1;
       v.box.innerHTML = `<svg class="fh-svg" viewBox="0 0 ${W} ${HT}" xmlns="${NS}" role="img" aria-label="The fraction picture">${render(D, rep, W, HT, z)}</svg>`;
-      ctx._fh = { W, H: HT, z, rep }; ctx.minFs = 0; size(ctx, W, HT); return true;
+      ctx._fh = { W, H: HT, z, rep }; ctx.minFs = 0; size(ctx, W, HT); if (moving(ctx)) { wire(ctx); tapLayer(ctx, ctx.svg(), rep); } return true;
     }
     // from the picture before to this one: what changed comes in, in the order it is said
     function anim(ctx, prev, D) {
@@ -1485,7 +1646,7 @@
       if (!M.some(m => m.ask) && given.every(m => dflt.some(x => same(x, m))) && dflt.filter(x => x.tgt == null).length <= given.length && dflt.every(x => x.tgt != null || M.some(m => same(x, m)))) return null;
       return M;
     }
-    return { judge, read, plan, keyOf, near, says, tells, now, demo, draw, live, src, fit, render, H, picText, units, tokens };
+    return { judge, read, plan, keyOf, near, says, tells, now, demo, draw, live, tryOf, boxFr, src, fit, render, H, picText, units, tokens };
   })();
   TK.FracShow = SH;
 })();
