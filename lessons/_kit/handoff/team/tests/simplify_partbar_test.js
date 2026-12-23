@@ -63,7 +63,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     else ok(hw.a && /9 slides/.test(hw.t) && hw.href.includes('lessons/paper/?src=') && hw.href.includes(encodeURIComponent(`lessons/papers/${slug}/homework-core.json`)) && hw.href.includes('back=' + encodeURIComponent(`lessons/${slug}/`)), `${tag}: Homework opens its deck (${hw.t} ${hw.href})`);
     ok(!pr, `${tag}: no Practice coming pill`);
     if (mf === 'today') { const as = st.pills.find(x => /^Assessment/.test(x.t)) || { t: '' }; ok(/Today/.test(as.t) && /5 slides/.test(as.t), `${tag}: Assessment Today (${as.t})`); };
-    if (mf !== 'none') ok(await p.$('#partbar .pb-paper') !== null, `${tag}: Paper warm-up link`);
+    ok(await p.$('#partbar .pb-paper') === null, `${tag}: no paper icons on the bar (Tim, 23 Dec: they are in Print)`);
     // dots follow the slide; a part name and a dot go there
     await p.click('#partbar .pb-part:nth-child(4) .pb-name'); await p.waitForTimeout(400);       // We Do (child 1 is the label)
     const w = await p.evaluate(() => ({ cur: window.AwsajPlayer.nav.cur(), sec: window.AwsajPlayer.slides[window.AwsajPlayer.nav.cur()].dataset.sec,

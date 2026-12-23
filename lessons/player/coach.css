@@ -61,7 +61,6 @@ html.coach.coach-thin #coachRow #partbar .pb-part{flex-direction:row;align-items
 html.coach.coach-thin #coachRow #partbar .pb-name{font-size:14px}
 html.coach.coach-thin #coachRow #partbar .pb-dot{width:11px;height:11px}
 html.coach.coach-thin #coachRow #partbar .pb-dot.c{width:15px;height:15px}
-html.coach.coach-thin #coachRow #partbar .pb-paper{display:none}
 html.coach.coach-thin #coachRow #partbar .pb-lab{display:none}
 html.coach.coach-thin #coachRow #partbar .pb-track{padding-left:4px}
 html.coach.coach-thin #coachChip{height:38px;margin-right:0}
@@ -146,9 +145,6 @@ html.ly44 #coachRow #partbar .pb-badge{background:var(--ly-gold);color:var(--ly-
 html.coach.ly44 #coachRow #partbar .pb-dots{gap:4px}
 html.coach.ly44 #coachRow #partbar .pb-dot{width:12px;height:12px}
 html.coach.ly44 #coachRow #partbar .pb-dot.c{width:15px;height:15px}
-html.ly44 #coachRow #partbar .pb-paper{width:auto;height:22px;padding:0 6px;gap:3px;border:0;border-radius:5px;background:var(--ly-green);color:#fff;margin-left:4px}
-html.ly44 #coachRow #partbar .pb-paper span{display:inline;font:700 12px/1 Lexend,sans-serif}
-html.ly44 #coachRow #partbar .pb-paper .lu{width:13px;height:13px}
 html.ly44 #coachRow #partbar .pb-pills{height:36px}
 html.coach.ly44 #coachRow #partbar .pb-pill{height:36px;border:2px solid var(--ly-green);border-radius:7px;background:#fff;color:var(--ly-green)}
 html.ly44 #coachRow #partbar .pb-pill b{font:800 15px/1 var(--ly-head)}
@@ -156,8 +152,6 @@ html.ly44 #coachRow #partbar .pb-pill .pb-pt{flex-direction:row;align-items:base
 html.ly44 #coachRow #partbar .pb-pill small{color:var(--ly-ink)}
 html.ly44 #coachRow #partbar .pb-pill.pk-practice{border-color:var(--ly-purple);color:var(--ly-purple)}
 /* tighter, in steps, until the row fits (coach.js fitRow) */
-html.ly44 #coachRow #partbar.ly-t1 .pb-paper span{display:none}
-html.ly44 #coachRow #partbar.ly-t1 .pb-paper{padding:0 4px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-part{padding:0 7px;gap:5px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dot{width:10px;height:10px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dots{gap:3px}
