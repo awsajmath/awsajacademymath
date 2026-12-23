@@ -1082,6 +1082,7 @@
   function askStep(ctx, k) {
     const p = ctx.dplan, st = p && p.steps[k]; if (!st || !k || askOff() || st.noAsk) return '';
     const M = ctx._ask && ctx._ask.p === p ? ctx._ask.m : (ctx._ask = { p, m: {} }).m; if (k in M) return M[k];
+    if (p.sheetOwn) return (M[k] = st.ask || '');
     const last = k === p.steps.length - 1; let t = null; try { t = taskOf(ctx, k, true); } catch (e) { t = null; }
     if (!t || !t.slots.length || (!last && !t.eq)) {
       // "How many 6s in 12? 2.": the step's own question first

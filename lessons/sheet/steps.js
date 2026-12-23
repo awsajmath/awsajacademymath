@@ -121,9 +121,9 @@
       const more = a > b ? na : nb, few = a > b ? nb : na, ans = ask === 'more' ? more : few, hi = Math.max(a, b), lo = Math.min(a, b), d = hi - lo;
       return { line: on => `Which are <b>${ask}</b>? ${box(esc(ans), on)}`, ans,
         tools: [{ k: 'matchline', a, b }, { k: 'compare', a, b }, { k: 'cube', towers: [a, b] }],
-        steps: [{ say: `Count the ${esc(na)}. There are ${u(a)}.`, pic: picMatch(a, b, na, nb, 1) }, { say: `Count the ${esc(nb)}. There are ${u(b)}.`, pic: picMatch(a, b, na, nb, 2) },
-          { say: `Match them 1 to 1. ${u(d)} ${d === 1 ? 'has' : 'have'} no partner.`, pic: picMatch(a, b, na, nb, 3) },
-          { say: ask === 'more' ? `${u(hi)} is more than <b>${lo}</b>.` : `${u(lo)} is fewer than <b>${hi}</b>.`, eq: `${cap(esc(ans))} are ${ask}.`, pic: picMatch(a, b, na, nb, 3) }] };
+        steps: [{ ask: `Count the ${esc(na)}. How many?`, askPic: picMatch(a, b, na, nb, 0), say: `Count the ${esc(na)}. There are ${u(a)}.`, pic: picMatch(a, b, na, nb, 1) }, { ask: `Count the ${esc(nb)}. How many?`, say: `Count the ${esc(nb)}. There are ${u(b)}.`, pic: picMatch(a, b, na, nb, 2) },
+          { ask: 'Match them 1 to 1. How many have no partner?', say: `Match them 1 to 1. ${u(d)} ${d === 1 ? 'has' : 'have'} no partner.`, pic: picMatch(a, b, na, nb, 3) },
+          { ask: `Which are ${ask}?`, askEq: ' ', say: ask === 'more' ? `${u(hi)} is more than <b>${lo}</b>.` : `${u(lo)} is fewer than <b>${hi}</b>.`, eq: `${cap(esc(ans))} are ${ask}.`, pic: picMatch(a, b, na, nb, 3) }] };
     },
     add([a, b]) {
       const s = a + b, big = Math.max(a, b), sm = Math.min(a, b), line = on => `<b>${a}</b> + <b>${b}</b> = ${box(s, on)}`;
@@ -132,8 +132,8 @@
       const from = a === b ? `Show ${u(big)}.` : `Start with the bigger number, ${u(big)}.`;
       if (s <= 10) return { line, ans: s, tools, steps: [{ say: from, pic: picTen(big, sm, false) }, { say: `Add ${u(sm)} more. Count on: ${Array.from({ length: sm }, (_, i) => big + i + 1).join(', ')}.`, pic: picTen(big, sm, true) }, { say: 'How many now?', eq: `${a} + ${b} = ${u(s)}`, pic: picTen(big, sm, true) }] };
       const n = 10 - big, r = sm - n;
-      return { line, ans: s, tools, steps: [{ say: from, pic: picTen(big, sm, false) }, { say: `<b>${big}</b> needs ${u(n)} more to make 10.`, pic: picTen(big, sm, false) },
-        { say: `Break <b>${sm}</b> into ${u(n)} and ${u(r)}.`, eq: `${big} + ${n} = 10`, pic: picTen(big, sm, true) }, { say: `Now add the ${u(r)}.`, eq: `10 + ${r} = ${u(s)}`, pic: picTen(big, sm, true) }] };
+      return { line, ans: s, tools, steps: [{ say: from, pic: picTen(big, sm, false) }, { ask: `<b>${big}</b> needs how many more to make 10?`, say: `<b>${big}</b> needs ${u(n)} more to make 10.`, pic: picTen(big, sm, false) },
+        { ask: `Break <b>${sm}</b>: ${u(n)} makes the 10. How many are left?`, askEq: `${sm} = ${n} + ${u('?')}`, say: `Break <b>${sm}</b> into ${u(n)} and ${u(r)}.`, eq: `${big} + ${n} = 10`, pic: picTen(big, sm, true) }, { say: `Now add the ${u(r)}.`, eq: `10 + ${r} = ${u(s)}`, pic: picTen(big, sm, true) }] };
     },
     // break the 1-digit number to make the next ten: the sheet's own 3 lines are filled in
     apart([a, b]) {
@@ -141,7 +141,7 @@
       const L1 = k => first ? `${box(r, k > 1)} + ${box(n, k > 1)} + <b>${w}</b>` : `<b>${w}</b> + ${box(n, k > 1)} + ${box(r, k > 1)}`, L2 = k => first ? `${box(r, k > 2)} + ${box(ten, k > 2)}` : `${box(ten, k > 2)} + ${box(r, k > 2)}`;
       return { line: (on, k = 9) => `<b>${a}</b> + <b>${b}</b> <span class="l">= ${L1(k)}</span><span class="l">= ${L2(k)}</span><span class="l">= ${box(s, on)}</span>`, ans: s,
         tools: [{ k: 'numberline', from: Math.floor(w / 10) * 10, to: ten + 10, step: 1, jumps: [[w, ten, '+' + n], [ten, s, '+' + r]] }, { k: 'base10', a: w, b: sm, op: '+' }, { k: 'partwhole', whole: sm, parts: [n, '?'], answer: r }],
-        steps: [{ say: `<b>${w}</b> needs ${u(n)} more to make ${u(ten)}.`, pic: picJump(w, n, r, 1) }, { say: `Break <b>${sm}</b> into ${u(n)} and ${u(r)}.`, eq: `${sm} = ${n} + ${r}`, pic: picJump(w, n, r, 2) }, { say: 'Make the ten.', eq: `${w} + ${n} = ${u(ten)}`, pic: picJump(w, n, r, 3) }, { say: `Add the ${u(r)} left.`, eq: `${ten} + ${r} = ${u(s)}`, pic: picJump(w, n, r, 4) }] };
+        steps: [{ ask: `<b>${w}</b> needs how many more to make <b>${ten}</b>?`, askPic: picJump(w, n, r, 0), say: `<b>${w}</b> needs ${u(n)} more to make ${u(ten)}.`, pic: picJump(w, n, r, 1) }, { ask: `Break <b>${sm}</b> into ${u(n)} and what?`, askEq: `${sm} = ${n} + ${u('?')}`, say: `Break <b>${sm}</b> into ${u(n)} and ${u(r)}.`, eq: `${sm} = ${n} + ${r}`, pic: picJump(w, n, r, 2) }, { say: 'Make the ten.', eq: `${w} + ${n} = ${u(ten)}`, pic: picJump(w, n, r, 3) }, { say: `Add the ${u(r)} left.`, eq: `${ten} + ${r} = ${u(s)}`, pic: picJump(w, n, r, 4) }] };
     },
     // [a, b, unit, first part, second part]: "in all" stories
     story([a, b, unit, la, lb]) {
@@ -149,7 +149,7 @@
       return { line: on => `<b>${unit === '$' ? '$' : ''}${a}</b> + <b>${unit === '$' ? '$' : ''}${b}</b> = ${box(q(s), on)}`, ans: q(s),
         tools: [{ k: 'barmodel', mode: 'partwhole', whole: '?', parts: [a, b], answer: s }, { k: 'column', op: '+', a, b }, { k: 'base10', a, b, op: '+' }],
         steps: [{ say: `Find the 2 numbers: ${u(q(a))} and ${u(q(b))}. How many in all? Add.`, pic: picBar(a, b, la, lb, 0, unit) },
-          { say: `Add the ones.${c ? ` Trade 10 ones for ${u('1 ten')}.` : ''}`, eq: `${a % 10} + ${b % 10} = ${u(o)}`, pic: picCol(a, b, 2) },
+          { ask: 'Add the ones.', say: `Add the ones.${c ? ` 10 ones make ${u('1 ten')}.` : ''}`, eq: `${a % 10} + ${b % 10} = ${u(o)}`, pic: picCol(a, b, 2) },
           { say: `Add the tens.${c ? ' Do not forget the 1 ten you made.' : ''}`, eq: `${ta} + ${tb}${c ? ' + 1' : ''} = ${u(t + ' tens')}`, pic: picCol(a, b, 3) },
           { say: 'Write the answer with its unit.', eq: u(q(s)), pic: picBar(a, b, la, lb, s, unit) }] };
     },
@@ -173,7 +173,7 @@
       const rd = s => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s); return { w: +m[1] || 0, n: +m[2], d: +m[3], N: (+m[1] || 0) * +m[3] + +m[2] }; };
       const [A, B] = ab.map(rd), D = lcm(A.d, B.d), p = A.N * D / A.d, q = B.N * D / B.d, r = p - q, g = gcd(r, D), n = r / g, d = D / g;
       const show = f => f.w ? `<b>${f.w}</b>${fr(f.n, f.d)}` : fr(f.n, f.d), st = [];
-      if (A.w || B.w) st.push({ say: 'Change each mixed number to a fraction.', eq: [A, B].filter(f => f.w).map(f => `<span class="l">${f.w}${fr(f.n, f.d)} = ${u(fr(f.N, f.d))}</span>`).join(''), pic: picWholes(A.N, A.d, 0) });
+      if (A.w || B.w) st.push({ askPic: picWholes(A.N, A.d, 0), say: 'Change each mixed number to a fraction.', eq: [A, B].filter(f => f.w).map(f => `<span class="l">${f.w}${fr(f.n, f.d)} = ${u(fr(f.N, f.d))}</span>`).join(''), pic: picWholes(A.N, A.d, 0) });
       if (A.d !== B.d) st.push({ say: `The bottom numbers are <b>${A.d}</b> and <b>${B.d}</b>. Make both ${u(D)}.`, eq: [A, B].filter(f => f.d !== D).map(f => `<span class="l">${fr(f.N, f.d)} = ${u(fr(f.N * D / f.d, D))}</span>`).join(''), pic: picWholes(p, D, 0) });
       st.push({ say: `Take away ${u(q)} parts. The parts are the same size now.`, eq: `${fr(p, D)} − ${fr(q, D)} = ${u(fr(r, D))}`, pic: picWholes(p, D, q) });
       if (g > 1 || n >= d) st.push({ say: g > 1 ? `Simplify. Divide the top and the bottom by ${u(g)}.` : 'Write it as a mixed number.', eq: `${fr(r, D)} = ${g > 1 && n > d && d > 1 ? fr(n, d) + ' = ' : ''}${u(mx(n, d))}`, pic: picWholes(r, D, 0) });
@@ -185,7 +185,17 @@
         steps: st };
     }
   };
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { KINDS }; return; }
+  // the end of the steps: [why the answer is right, what the class echoes]
+  const ENDS = {
+    more: () => ['The ones with no partner are the extra ones.', 'Match them. Look for the extra.'],
+    add: ([a, b]) => a + b > 10 && a && b ? ['Breaking a number does not change how many there are, and 10 is easy to add to.', 'Make 10. Then add the rest.'] : ['We put the 2 groups together, so the last number tells how many.', 'Start big. Count on.'],
+    apart: () => ['Breaking a number does not change how many there are, and tens are easy to add to.', 'Make the ten. Then add the rest.'],
+    story: () => ['The 2 parts together make the whole.', 'Part and part make the whole.'],
+    like: () => ['The parts are the same size, so more parts is more.', 'Same size parts. Compare the top.'],
+    of: () => ['The bottom number cuts the whole into equal groups. The top number tells how many groups to take.', 'Divide by the bottom. Times the top.'],
+    sub: () => ['We can only take parts away when the parts are the same size.', 'Same size parts. Then subtract.']
+  };
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { KINDS, ENDS }; return; }
 
   /* ---------- on the sheet page ---------- */
   root.AwsajSheetSteps = async function (id, dataUrl, api) {
@@ -195,10 +205,15 @@
       D = e && { p: P.map(g => g.p || []), names: P.map(g => g.n), c: P.map(g => g.p && part(g.at || e.at)), at: P.map(g => g.p && part(g.f || e.f)) }; only = true; }
     else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
-    const NAME = 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
+    const NAME = 'Steps', make = x => { if (!only) return Object.assign(KINDS[D.kind](x), { end: ENDS[D.kind](x) }); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
       return { only: true, q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [], end: root.AwsajSheetOwn && root.AwsajSheetOwn.end(x[0], x.slice(1)), slide: x[0] === 'para', graph: x[0] === 'ask', draws: /^(tri|para|cells|ordinal|lines|weigh|ask)$/.test(x[0]) }; };
     const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
     let pg = -1, cur = -1, pt = 0, k = 0, M = null;
+    /* Ask, answer, why (Tim, 23 Dec), as in the tools: a step that works a number out asks for it first, the next press gives it,
+       and after the answer one more press gives Why and Class echo. ph: 'ask', '' (the step), 'why' */
+    let ph = '';
+    const askOf = i => root.AWSAJ_ASK_OFF || !M || !root.AwsajSheetOwn ? null : root.AwsajSheetOwn.ask(M.steps, i);
+    const at = i => { k = i; ph = askOf(i) ? 'ask' : ''; };
     const partsOf = (p, j) => only && Y.parts && D.p[p] && D.p[p][j] && Y.parts(D.p[p][j]) || null;
     const pane = document.createElement('div'); pane.id = 'mwSteps';
     const host = document.getElementById('guide'); if (!host) return false;
@@ -223,12 +238,12 @@
        before: asked before the tool's own Show me (a parallelogram: its tools only know the rectangle).
        Only for the problem's own set-ups, never for another tool the teacher opens. */
     root.AwsajSheetShow = (k, cfg, before) => { if (before && !(M && M.slide)) return null;
-      const o = M && M.only && M.own.length && M.tools.some(t => (t.k === k || t.k === (cfg || {}).k) && Object.keys(t).every(f => f === 'k' || JSON.stringify(t[f]) === JSON.stringify((cfg || {})[f]))) ? M : null; if (!o) return null;
+      const Q = '<b class="dm-q">?</b>', o = M && M.only && M.own.length && M.tools.some(t => (t.k === k || t.k === (cfg || {}).k) && Object.keys(t).every(f => f === 'k' || JSON.stringify(t[f]) === JSON.stringify((cfg || {})[f]))) ? M : null; if (!o) return null;
       const n = o.own.length, chip = (h, z) => `<span class="dm-own${z ? ' z' : ''}">${h}</span>`; let pic = '';
-      return { sheetOwn: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1;
-        return { say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
+      return { sheetOwn: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1, a = i ? root.AwsajSheetOwn.ask(o.own, i, Q) : null;
+        return { ask: a ? chip(a.say) + (a.eq ? ` <span class="dm-own-e">${chip(a.eq)}</span>` : '') : '', say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
     };
-    function pick(p, j, part = 0) { pg = p; cur = j; pt = part; k = 0; drop(); const P = partsOf(p, j); M = j < 0 ? null : make(P ? P[pt].x : D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}${P ? `, ${P[pt].n}` : ''}` : ''); }
+    function pick(p, j, part = 0) { pg = p; cur = j; pt = part; k = 0; ph = ''; drop(); const P = partsOf(p, j); M = j < 0 ? null : make(P ? P[pt].x : D.p[p][j]); if (M) at(0); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}${P ? `, ${P[pt].n}` : ''}` : ''); }
     // the next part of this problem, then the next problem
     const more = () => { const P = partsOf(pg, cur); return P && pt < P.length - 1 ? P[pt + 1].n : ''; }, isEnd = () => !more() && cur === (D.p[pg] || []).length - 1;
     const nextName = () => more() ? `${esc(more())} ›` : isEnd() ? 'Done' : `Problem ${esc(nm(cur + 1))} ›`;
@@ -253,13 +268,15 @@
       const list = D.p[pg] || [], nums = `<div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>` + partRow();
       if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : '<h3>No problems to open on this page</h3><p>The Tools tab works on every page.</p>'; return; }
       const tl = M.tools.map((t, i) => `<button type="button" data-t="${i}">${esc(A().toolName ? A().toolName(t.k) : t.k)}</button>`).join('');
-      if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) M.steps = M.own; }
+      if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) { M.steps = M.own; at(0); } }
       if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : '') + `<div class="go">${goTo()}</div>`; return; }
-      const n = M.steps.length, last = k === n - 1, s = M.steps[k];
-      pane.innerHTML = nums + `<div class="q">${M.line(last, k + 1)}</div><div class="pic">${s.pic || ''}</div><div class="no">Step ${k + 1} of ${n}</div>` +
-        M.steps.slice(0, k).map((x, i) => `<div class="old"><i>${i + 1}</i><span>${x.say}${x.eq ? ` <span class="e">${x.eq}</span>` : ''}</span></div>`).join('') +
-        `<div class="now" aria-live="polite"><div>${s.say}</div>${s.eq ? `<div class="e">${s.eq}</div>` : ''}</div>` +
-        `<div class="go"><button type="button" data-g="-1"${k || cur || pt ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${last && isEnd() ? ' disabled' : ''}>${last ? nextName() : 'Next step ›'}</button></div>` +
+      const n = M.steps.length, asks = ph === 'ask' ? askOf(k) : null, why = ph === 'why', last = k === n - 1 && !asks, done = last && (why || !M.end || !!root.AWSAJ_ASK_OFF), s = asks || M.steps[k];
+      // the question stands over the picture of the step before, so the picture does not give the answer
+      const pic = (asks && !k ? M.steps[0].askPic : (M.steps[asks ? k - 1 : k] || {}).pic) || '';
+      pane.innerHTML = nums + `<div class="q">${M.line(last, asks ? k : k + 1)}</div><div class="pic">${pic}</div><div class="no">${why ? 'Why it works' : `Step ${k + 1} of ${n}`}</div>` +
+        M.steps.slice(0, why ? n : k).map((x, i) => `<div class="old"><i>${i + 1}</i><span>${x.say}${x.eq ? ` <span class="e">${x.eq}</span>` : ''}</span></div>`).join('') +
+        `<div class="now${asks ? ' ask' : why ? ' why' : ''}" aria-live="polite">${why ? `<div><b class="tg">Why?</b> ${M.end[0]}</div><div class="ec"><b class="tg">Class echo</b> ${M.end[1]}</div>` : `<div>${s.say}</div>${s.eq ? `<div class="e">${s.eq}</div>` : ''}`}</div>` +
+        `<div class="go"><button type="button" data-g="-1"${k || cur || pt || why ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${done && isEnd() ? ' disabled' : ''}>${done ? nextName() : 'Next step ›'}</button></div>` +
         `<div class="tl"><b>★ Tools with these numbers</b><div>${tl}</div></div>`;
       const now = pane.querySelector('.now'); if (now.scrollIntoView && k) pane.querySelector('.go').scrollIntoView({ block: 'nearest' });
     }
@@ -268,7 +285,9 @@
       if (b.dataset.j) pick(pg, +b.dataset.j);
       else if (b.dataset.pt) pick(pg, cur, +b.dataset.pt);
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
-      else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) next(); else if (k) { k--; draw(); } else if (cur || pt) { prev(); if (!tool) { k = Math.max(0, M.steps.length - 1); draw(); } } }
+      else if (b.dataset.g) { const g = +b.dataset.g; const n = M ? M.steps.length : 0;
+        if (g > 0 && ph === 'ask') { ph = ''; draw(); } else if (g > 0 && k < n - 1) { at(k + 1); draw(); } else if (g > 0 && n && M.end && ph !== 'why' && !root.AWSAJ_ASK_OFF) { ph = 'why'; draw(); } else if (g > 0) next();
+        else if (ph === 'why') { ph = ''; draw(); } else if (k) { k--; ph = ''; draw(); } else if (cur || pt) { prev(); if (!tool && M) { k = Math.max(0, M.steps.length - 1); ph = ''; draw(); } } }
     });
     const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); };
     setInterval(tick, 250); tick();
