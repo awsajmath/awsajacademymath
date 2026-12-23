@@ -1526,6 +1526,7 @@
     if (I.v.iv) { location.href = "lessons/intervention/" + (q.x.strand || I.g.strand) + "/" + (q.x.L && q.x.L.step ? "#step-" + encodeURIComponent(q.x.L.step) : ""); return; }
     maOpenGrade(onGo, I.g.grade);
     var n = 0, iv = setInterval(function () { var a = document.querySelector('#maLessonList [data-open-lesson="' + q.x.path + '"]'), e = a && a.closest("[data-lesson-row]");
+      if (!e && n % 5 === 0 && window.__maShowLesson) window.__maShowLesson(q.x.path);   // its unit is not the open one (home/pacing.js)
       if (e) { clearInterval(iv); e.scrollIntoView({ block: "center", behavior: "instant" }); e.classList.add("sp-flash"); setTimeout(function () { e.classList.remove("sp-flash"); }, 2400); } else if (++n > 60) clearInterval(iv); }, 100);
   }
   function LessonPop(props) {

@@ -37,3 +37,8 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - Packet 1, 2, 3, 4, 5 or 10 days (`SET.pdays`): a page a day (5 = Monday to Friday), keys at the end; Single skill goes day by day.
 - `opt.fresh` (nfprint.js twinRows): later sets no longer print a fact twice side by side. The sheet code carries it, so codes
   printed before still rebuild the same sheet. Test: `nf_drillsheets_test.js`.
+
+## 23 Dec: Practice a skill, and what / why / when (Tim)
+- "Pick skills" is now **Practice a skill**: print it (four sheets, packets of 1 to 10 days, Eight-up, Ladder of 20, Number of the Day, All styles) or run it as a drill (opens at Ready).
+- Every drill and every style of paper has a round **?**: what it is, why use it, when to use it. The words are in `GUIDE` in `numfluency.js`. A new paper type needs a line there (`nf_drillsheets_test.js` checks it).
+- Sheets printed beside a drill are kept in My sheets, Recently printed.

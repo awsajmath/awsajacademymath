@@ -51,13 +51,11 @@ const TODAY = '2027-01-04';
   ok(/Grade 3 calendar/.test(await p.evaluate(() => document.querySelector('[data-pw-count]').innerText)), 'Put back: the grade calendar again');
   // steps across the top
   const S = await p.evaluate(() => ({ steps: [...document.querySelectorAll('[data-pw-step]')].map(b => b.dataset.pwStep + (b.getAttribute('aria-pressed') === 'true' ? '*' : '')),
-    shown: [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => r.dataset.grade), heads: [...document.querySelectorAll('.pw-rung.cur .pwl-hb .pwl-n')].map(n => n.textContent).join('') }));
-  ok(S.steps.includes('G1*') && S.shown.join() === 'G1' && S.heads === '345', `the group's starting grade is picked, its screen only (3 Before, 4 lessons, 5 After) ${JSON.stringify(S)}`);
+    shown: [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => r.dataset.grade), checks: [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => [/Before/.test(r.innerText), r.querySelectorAll('.pc-iv').length > 0, /After/.test(r.innerText)]).join() }));
+  ok(S.steps.includes('G1*') && S.shown.join() === 'G1' && S.checks === 'true,true,true', `the group's starting grade is picked, its lessons only (Before, lessons, After) ${JSON.stringify(S)}`);
   await p.click('[data-pw-step=G3]');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => r.dataset.grade).join() === 'G3' && localStorage.getItem('awsajPathway:step:counting-place-value') === 'G3'), 'a step shows that grade, saved on the device');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung.cur .ab3')].length >= 2), 'the step checks use the three-part button');
-  await p.click('[data-oc="1"]');
-  ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].every(r => r.offsetParent) && !document.querySelector('[data-pw-step][aria-pressed=true]')), 'Open all: every grade, one under the other');
   await p.click('.pwp-how');
   ok(await p.evaluate(() => { const h = document.querySelector('[data-pw-how-panel]'); return !h.hidden && /When to give the assessments/.test(h.innerText); }), 'How this works opens its panel');
   ok(await p.evaluate(() => !/\u2014/.test(document.querySelector('#maStrand').innerText) && !/\bmust\b/i.test(document.querySelector('#maStrand').innerText)), 'wording: no em dash, no "must"');

@@ -205,7 +205,7 @@
     // SAY: the teacher words (a sentence that is not a question), else The Essential Point, first sentence
     const sayS = D.say.flatMap(sentences).filter(s => !isQ(s));
     // no teacher words: what the note tells students; on a problem they do alone never the Point ("15 groups of 0 = 0." is the answer)
-    const sl0 = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, alone = !!sl0 && /^(You Do|Exit|Extra)/.test(sl0.dataset.sec || '') && !answersSlide(sl0);
+    const sl0 = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, alone = !!sl0 && /^(You Do|Exit|Extra|Homework)/.test(sl0.dataset.sec || '') && !answersSlide(sl0);
     L.say = sayS[0] || D.tell.filter(s => s.length < 110)[0] || D.tell.flatMap(sentences)[0] || (alone ? 'Now try this one on your own.' : sentences(D.point)[0]) || '';
     // ASK: a question in the teacher words, the Watch for Say, the slide's question
     const qs = [...D.say, ...D.watch.map(w => w.say)].flatMap(sentences).filter(isQ);

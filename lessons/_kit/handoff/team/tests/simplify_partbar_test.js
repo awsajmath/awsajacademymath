@@ -1,6 +1,6 @@
 // Lesson part bar (Tim, 4 Dec, Simplify item 6, option B; lessons/player/partbar.js): in the top bar a LESSON track
 // (Warm-up, I Do, We Do, You Do, Exit; Check folded into Warm-up, Learn into I Do), one dot per slide (done filled, current
-// ringed, "slide k of n"), pills Homework / Practice / Assessment (Today only) from lessons/papers/<slug>/parts.json
+// ringed, "slide k of n"), pill Assessment (Today only; Homework is a part) from lessons/papers/<slug>/parts.json
 // ("coming" without a deck); it replaces Contents; the slide keeps its size; nothing cut off at 1366 px.
 //   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -34,7 +34,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {
-      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
+      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
       const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.querySelector('.pb-name').textContent, dots: x.querySelectorAll('.pb-dot').length }));
       const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.querySelector('#coachRow #partbar') ? '#coachRow' : document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();   // A+: the Coach layout's row under the top bar
       const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
@@ -49,7 +49,9 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     // Practice with a dot per Extra Practice slide when the lesson has them (Tim, 15 Dec)
     const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
     const nxp = st.secs.filter(s => s.xp).length; if (nxp) want['Extra Practice'] = nxp;
-    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : ''), `${tag}: parts ${st.parts.map(x => x.n)}`);
+    // Homework is the lesson's last part (Tim, 23 Dec), a dot for each of its sections (Facts, This year, Before)
+    const nhw = new Set(st.secs.filter(s => s.sec === 'Homework').map(s => s.part)).size; if (nhw) want.Homework = nhw;
+    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : '') + ',Homework', `${tag}: parts ${st.parts.map(x => x.n)}`);
     ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
     ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar (A+: the Coach row under it), before Print ${st.r}`);
     ok(!st.over, `${tag}: no part or pill overlaps another`);
@@ -57,15 +59,13 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     // pills
     const names = st.pills.map(x => (x.t.match(/^(Homework|Practice|Assessment)/) || [])[1]);
     // no Practice deck: no grey "Practice coming" pill (Tim, 15 Dec: Extra Practice is a lesson part)
-    ok(names.join() === (mf === 'today' ? 'Homework,Assessment' : 'Homework'), `${tag}: pills ${names}`);
-    const hw = st.pills.find(x => /^Homework/.test(x.t)), pr = st.pills.find(x => /^Practice/.test(x.t));
-    if (mf === 'none') ok(!hw.a && /coming/.test(hw.t), `${tag}: Homework coming (${hw.t})`);
-    else ok(hw.a && /9 slides/.test(hw.t) && hw.href.includes('lessons/paper/?src=') && hw.href.includes(encodeURIComponent(`lessons/papers/${slug}/homework-core.json`)) && hw.href.includes('back=' + encodeURIComponent(`lessons/${slug}/`)), `${tag}: Homework opens its deck (${hw.t} ${hw.href})`);
+    ok(names.join() === (mf === 'today' ? 'Assessment' : ''), `${tag}: pills ${names}`);
+    const pr = st.pills.find(x => /^Practice/.test(x.t));
     ok(!pr, `${tag}: no Practice coming pill`);
     if (mf === 'today') { const as = st.pills.find(x => /^Assessment/.test(x.t)) || { t: '' }; ok(/Today/.test(as.t) && /5 slides/.test(as.t), `${tag}: Assessment Today (${as.t})`); };
-    if (mf !== 'none') ok(await p.$('#partbar .pb-paper') !== null, `${tag}: Paper warm-up link`);
+    ok(await p.$('#partbar .pb-paper') === null, `${tag}: no paper icons on the bar (Tim, 23 Dec: they are in Print)`);
     // dots follow the slide; a part name and a dot go there
-    await p.click('#partbar .pb-part:nth-child(4) .pb-name'); await p.waitForTimeout(400);       // We Do (child 1 is the label)
+    await p.locator('#partbar .pb-name', { hasText: /^We Do$/ }).click(); await p.waitForTimeout(400);       // by name: the label and "Yesterday's homework" come first
     const w = await p.evaluate(() => ({ cur: window.AwsajPlayer.nav.cur(), sec: window.AwsajPlayer.slides[window.AwsajPlayer.nav.cur()].dataset.sec,
       here: (document.querySelector('#partbar .pb-part.here .pb-name') || {}).textContent, badge: (document.querySelector('#partbar .pb-badge') || {}).textContent,
       ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));

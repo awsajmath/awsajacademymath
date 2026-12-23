@@ -77,18 +77,18 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-rk=pen]'); await wait(400);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen' && document.querySelector('#apPen .ap-fly').hidden), `${T}: the rail's Pen turns the pen on (its flyout stays shut)`);
     const rail = await p.evaluate(() => { const r = document.getElementById('apPen'), b = r.getBoundingClientRect(), st = document.getElementById('stage').getBoundingClientRect();
-      return { l: b.left, r: b.right, t: b.top, bt: b.bottom, stL: st.left, keys: [...r.querySelectorAll(':scope > button')].map(x => x.dataset.rk || x.dataset.pa),
+      return { l: b.left, r: b.right, t: b.top, bt: b.bottom, stL: st.left, keys: [...r.querySelectorAll(':scope > button:not(.ap-opt)')].map(x => x.dataset.rk || x.dataset.pa),
         dots: [...r.querySelectorAll(':scope > [data-rk=pen] .mini, :scope > [data-rk=color] .mini')].length, nav: r.querySelectorAll('[data-pa=up], [data-pa=down], [data-pa=page]').length,
         bottomBar: !!document.querySelector('.ap-pop#apPen, #apPen.ap-pop'),
-        out: [...r.querySelectorAll(':scope > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
+        out: [...r.querySelectorAll(':scope > button:not(.ap-opt)')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
     // ly44 (19 Dec): the rail is 72 px so every icon has its word under it (it was 48 px of icons only)
     const railW = await p.evaluate(() => { const parts = document.getElementById('coachRow'), bot = document.getElementById('lyBot');
       return { pb: parts ? parts.getBoundingClientRect().bottom : 0, bb: bot ? bot.getBoundingClientRect().top : innerHeight,
-        words: [...document.querySelectorAll('#apPen > button')].filter(x => x.offsetWidth).map(x => (getComputedStyle(x, '::after').content || '').replace(/^"|"$/g, '').replace(/^none$/, '')) }; });
+        words: [...document.querySelectorAll('#apPen > button:not(.ap-opt)')].filter(x => x.offsetWidth).map(x => (getComputedStyle(x, '::after').content || '').replace(/^"|"$/g, '').replace(/^none$/, '')) }; });
     ok(rail.l === 0 && rail.r <= 80 && rail.t >= railW.pb - 1 && rail.bt <= railW.bb + 1, `${T}: a narrow rail (80 px or less) at the left, between the lesson-parts bar and the bottom bar (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
     ok(railW.words.length >= 10 && railW.words.every(w => w.length > 1), `${T}: a word under every rail icon (${railW.words.join(',')})`);
     ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
-    ok(rail.keys.join() === 'point,pen,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
+    ok(rail.keys.join() === 'point,pen,hl,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Highlight, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
     ok(rail.dots === 2, `${T}: the Pen and the Magic pen carry their colour dot`);
     ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
     // ly44 (19 Dec, design 44a): the buttons are one slim bottom bar under the slide and the Guide (they were an icon row at
@@ -121,13 +121,13 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     ok(pf.sl.length === 2 && pf.sl.join() === mf.sl.join() && /^Size:/.test(pf.sl[0]) && /^Transparency:0:90:5/.test(pf.sl[1]), `${T}: the same two sliders, Size and Transparency, same range (${pf.sl} / ${mf.sl})`);
     ok(pf.tools.join() === 'eraser,clear' && mf.tools.join() === 'eraser,clear', `${T}: Eraser and Clear in both flyouts`);
     await p.evaluate(() => window.AwsajAplus.fly(null));
-    // tapping the Pen again opens its flyout; a tap again closes it
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
-    ok(await p.evaluate(() => !document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen .ap-fh').textContent === 'Pen'), `${T}: the Pen tapped again opens its flyout`);
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
+    // the tab beside the pen that is on opens its flyout; a tap again closes it (Tim, 23 Dec: the Pen itself turns the pen off)
+    await p.click('#apPen .ap-opt'); await wait(200);
+    ok(await p.evaluate(() => !document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen .ap-fh').textContent === 'Pen'), `${T}: the Pen's tab opens its flyout`);
+    await p.click('#apPen .ap-opt'); await wait(200);
     ok(await p.evaluate(() => document.querySelector('#apPen .ap-fly').hidden && window.AwsajPlayer.tool() === 'pen'), `${T}: again: the flyout closes, the pen stays on`);
     // the size and the transparency (input events, as a finger would), then the colour (the flyout closes), then a stroke
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
+    await p.click('#apPen .ap-opt'); await wait(200);
     await p.evaluate(() => { const set = (k, v) => { const r = document.querySelector(`#apPen [data-sl=${k}]`); r.value = v; r.dispatchEvent(new Event('input', { bubbles: true })); }; set('w', 14); set('t', 50); }); await wait(100);
     await p.click('#apPen [data-col="#FB8C00"]'); await wait(150);
     ok(await p.evaluate(() => document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen [data-rk=pen] .mini').style.background.replace(/\s/g, '') === 'rgb(251,140,0)'), `${T}: a colour picked: the flyout closes, the Pen's dot shows it`);
@@ -144,7 +144,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-pa=undo]'); await wait(150); const n1 = await inkN();
     await p.click('#apPen [data-pa=redo]'); await wait(150); const n2 = await inkN();
     ok(n1 === n0 - 1 && n2 === n0, `${T}: Undo takes the stroke back, Redo draws it again (${n0}, ${n1}, ${n2})`);
-    await p.click('#apPen [data-rk=pen]'); await wait(200); await p.click('#apPen .ap-fly [data-pa=eraser]'); await wait(200);
+    await p.click('#apPen .ap-opt'); await wait(200); await p.click('#apPen .ap-fly [data-pa=eraser]'); await wait(200);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'eraser' && document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen [data-rk=pen]').classList.contains('on')), `${T}: the flyout's Eraser turns the eraser on (the Pen stays lit)`);
     await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.70); await p.mouse.down(); await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.82, { steps: 6 }); await p.mouse.up(); await wait(200);
     const n3 = await inkN();
@@ -153,7 +153,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-rk=pen]'); await wait(200);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen'), `${T}: the Pen again: back to drawing`);
     // Clear in the flyout: at once, no pop-up; Undo brings it back
-    await p.click('#apPen [data-rk=pen]'); await wait(200); await p.click('#apPen .ap-fly [data-pa=clear]'); await wait(250);
+    await p.click('#apPen .ap-opt'); await wait(200); await p.click('#apPen .ap-fly [data-pa=clear]'); await wait(250);
     const n5 = await inkN(); await p.click('#apPen [data-pa=undo]'); await wait(200); const n6 = await inkN();
     ok(n5 === 0 && n6 === n0 && !p.dialogs, `${T}: the flyout's Clear empties the slide at once, no pop-up; Undo brings it back (${n5}, ${n6}, ${p.dialogs})`);
     // Zoom + − (about the middle) and Focus (a toggle) on the rail; the old camera column at the left is gone
