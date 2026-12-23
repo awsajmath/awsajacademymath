@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many quarter turns make a half turn?",
+   "ask": "How many quarter turns from 12 to 6?",
    "look_for": {
     "right": "180° · 270°",
-    "mistake": "Writes 50 and 75: thinks a full turn is 100."
+    "mistake": "Writes 30: gives the minutes, not the degrees."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Think about what part of a full turn 12 to 6 is.",
+   "say": "Think about what part of a full turn 3 to 9 is.",
    "ask": "How many degrees does the hand turn?",
    "look_for": {
     "right": "180°",
