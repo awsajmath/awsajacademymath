@@ -1,0 +1,35 @@
+{
+ "id": "G2_Multiply_by_4",
+ "module": "g2_multiply_by_4",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Markers come in sets of 4. The teacher has 9 sets. There are 34 children. Each child needs 1 marker. Are there enough markers?\",\n             svg=label(groups(9, 4, r=9, per_row=5, shape=\"box\", color=BLUE), \"9 sets of 4 markers\", 22),\n             work=frame(f'9 × 4 = {BOX}') + yes_no(), a=\"9 × 4 = 36. Yes, 36 is more than 34\",\n             notes=\"ASK: 'What do we need to find?' (how many markers). Double, double: 9, 18, 36. ASK: 'Is 36 more than 34?' Cold call for the stem.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;item&quot;: &quot;markers&quot;, &quot;answer&quot;: 36}]\"></div><h4>Introduce</h4><p>In this problem we check if 9 sets of 4 markers are enough for 34 children.</p><h4>Teaching point</h4><p>Use × 4 to solve a problem, then compare. We find the total first, then compare it with 34.</p><h4>How to do it</h4><ol><li>I find the total first, then compare with 34.</li><li>9 × 4 = 36.</li><li>36 is greater than 34.</li><li>I circle Yes.</li></ol><h4>Teacher words</h4><p>“What do we need to find first?”</p><h4>Students say</h4><p>“I find the total first, then compare with 34. 9 × 4 = 36. 36 is greater than 34. I circle Yes.”</p><h4>ELL access</h4><p>Students say: “I find the *total* first, / then compare with 34. | 9 × 4 = [36]. / 36 is [greater] than 34. / I circle [Yes].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 9 × 4 = 36 is given. Ask, is 36 greater than 34?</p><h4>Watch for</h4><p>Stopping at 36 and not answering yes or no. Response: “Now compare. Is 36 more or less than 34?”</p><h4>If stuck</h4><p>Forced choice: “Is 9 × 4 32 or 36?” then double, double.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 36}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 36, &quot;b&quot;: 34}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 4 straws in each of 9 cups. They are the markers.</li><li>Count the straws in 4s.</li><li>Take out 34 straws, one for each child.</li><li>Count the straws that are left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;item&quot;: &quot;markers&quot;, &quot;answer&quot;: 36}]\"></div><h5>Visual</h5><ol><li>Point to the 9 sets of 4 on the slide.</li><li>Draw 9 jumps of 4 on a number line.</li><li>Mark 34.</li><li>Compare where the jumps end with 34.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [0, 10, 20, 30, 40]}]\"></div><h5>Teacher words</h5><p>“Find the total. Then compare with 34.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;item&quot;: &quot;markers&quot;, &quot;answer&quot;: 36}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 36, &quot;step&quot;: 4, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 4, &quot;+4&quot;], [4, 8, &quot;+4&quot;], [8, 12, &quot;+4&quot;], [12, 16, &quot;+4&quot;], [16, 20, &quot;+4&quot;], [20, 24, &quot;+4&quot;], [24, 28, &quot;+4&quot;], [28, 32, &quot;+4&quot;], [32, 36, &quot;+4&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 9 \\u00d7 4 with your number cards.&quot;, &quot;choices&quot;: [35, 36, 37], &quot;answer&quot;: 36, &quot;correct_when&quot;: &quot;Shows 36 (the number cards): 9 \\u00d7 4 = 36. Yes, 36 is more than 34&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;item&quot;: &quot;markers&quot;, &quot;answer&quot;: 36}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: are 9 sets of 4 markers enough for 34 children?",
+    "steps": [
+     "Find the total first: 9 sets of 4.",
+     "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+     "9 × 4 = 36. Compare: 36 is more than 34.",
+     "So circle Yes. 9 × 4 = 36 markers is enough."
+    ],
+    "why": "36 markers is more than 34 children.",
+    "say": [
+     "9 × 4 = 36.",
+     "36 is more than 34.",
+     "I circle Yes."
+    ],
+    "answer": "9 × 4 = 36. Yes, 36 is more than 34."
+   },
+   "g3": {
+    "say": "Find how many markers in 9 sets, then compare with 34.",
+    "ask": "Are there enough markers?",
+    "right": "9 × 4 = 36. Yes, 36 is more than 34",
+    "mistake": "Stopping at 36 and not answering yes or no."
+   },
+   "materials": "36 straws, 9 cups"
+  }
+ ]
+}

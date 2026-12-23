@@ -1,0 +1,221 @@
+{
+ "id": "K_Tell_the_time_to_the_hour",
+ "module": "k_tell_the_time_to_the_hour",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(wide=True, prompt=\"Dana says: “It is 12 o’clock.” Circle True or False.\", svg=clk(7, 0), work=TF + fr(\"It is {B} o’clock.\"), a=\"False. It is 7 o’clock.\", notes=\"Dana read the long hand. The SHORT hand tells the hour: 7. It is 7 o’clock.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h4>Introduce</h4><p>In this problem Dana says it is 12 o’clock.</p><h4>Teaching point</h4><p>Dana read the long hand. The short hand tells the hour: 7. So it is 7 o’clock.</p><h4>How to do it</h4><ol><li>Short hand: 7.</li><li>Long hand: 12, o’clock.</li><li>Circle False.</li><li>Write 7.</li></ol><h4>ELL access</h4><p>Students say: “The *short hand* / tells the hour. / It points to 7. | It is [7] o’clock. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 12 o’clock or 7 o’clock? Point to the short hand first.</p><h4>Watch for</h4><p>Circling True. Response: “Which hand tells the hour?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;marker&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a teaching clock to match the slide.</li><li>Follow the short hand to its number.</li><li>Check that the long hand points to 12.</li><li>Compare the time with what Dana says.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the red minute hand. It points straight up, to 12: o'clock.</li><li>Run a finger along the blue hour hand.</li><li>Count the big marks from 12 at the top to the blue hand.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h5>Teacher words</h5><p>“Dana read the long hand. The long hand on 12 only tells o’clock. The short hand points to 7, so it is 7 o’clock.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;marker&quot;: 7}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;7:00&quot;, &quot;end&quot;: &quot;8:00&quot;, &quot;clock&quot;: true, &quot;task&quot;: {&quot;t&quot;: &quot;hours&quot;, &quot;v&quot;: &quot;7:00&quot;, &quot;claim&quot;: &quot;12:00&quot;, &quot;who&quot;: &quot;Dana&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. It is 7 o\\u2019clock.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is it 12 o’clock?",
+    "steps": [
+     "The long hand points to 12. It is o’clock.",
+     "The short hand tells the hour.",
+     "The short hand does not point to 12.",
+     "So circle False. The short hand points to 7. It is 7 o’clock."
+    ],
+    "why": "Dana read the long hand. The short hand tells the hour.",
+    "say": [
+     "Long hand on 12: o’clock.",
+     "Short hand on 7.",
+     "It is 7 o’clock."
+    ],
+    "answer": "False. It is 7 o’clock.",
+    "pic": {
+     "make": [
+      [
+       "Set a clock to 11 o’clock.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           11,
+           0,
+           {
+            "lab": "11 o’clock"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the long hand all the way around. What time is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "a": [
+             0,
+             60
+            ],
+            "lab": "?"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "It is 12 o’clock, the time Dana says. Both hands are on 12.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 o’clock"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the card clock. Is it the same as your clock?",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "clk",
+            12,
+            0,
+            {
+             "r": 70,
+             "lab": "12 o’clock"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. Dana says it is 12 o’clock.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the long red hand. Where does it point?",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M90,48 L90,91 L110,91 L110,48",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "It points to 12. This tells us it is o’clock.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M87.0,19.0 h26 v26 h-26 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "The short blue hand tells the hour. Follow it with your finger.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M104.2,112.8 L85.7,144.8 L68.3,134.8 L86.8,102.8 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the hour. Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 210
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] o’clock",
+           36
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1fmw2zz"
+    },
+    "fill": [
+     "7"
+    ]
+   },
+   "g3": {
+    "say": "Dana says it is 12 o’clock.",
+    "ask": "Is Dana right?",
+    "right": "False. It is 7 o’clock.",
+    "mistake": "Circles True: reads the long hand on 12."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

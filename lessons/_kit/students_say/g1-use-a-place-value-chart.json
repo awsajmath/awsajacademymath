@@ -27,6 +27,9 @@
   "2d64c51901": "The *tens* digit / comes first. | 8 tens and 1 one / is [81]. / I circle [b)].",
   "1f712cf2c4": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
   "a7ddce8b7d": "60 is / [6] tens and [0 ones]. | [6] in Tens, / [0] in Ones.",
-  "24bddfca49": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Saad is [correct]."
+  "24bddfca49": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Saad is [correct].",
+  "e721591618": "The *column* says tens. / So I write 8, / not 80. | Aisha is [not correct]. / The number is [84].",
+  "231150a06d": "54 is / 5 *tens* and 4 *ones*. | I draw [5] rods in Tens / and [4] cubes in Ones.",
+  "e9a86fe764": "The digit's *place* / gives its value. | 5 tens and 8 ones / is [58]."
  }
 }

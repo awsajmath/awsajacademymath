@@ -1,0 +1,306 @@
+{
+ "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+ "module": "g4_multiply_divide_multiples_of_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Find 2,800 ÷ 4.\", work=CF(\"28 ÷ 4 = {B}\", \"28 hundreds ÷ 4 = {B} hundreds\", \"2,800 ÷ 4 = {B}\"), a=\"7; 7 hundreds; 700\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2800}]\"></div><h4>Introduce</h4><p>We find 2,800 ÷ 4.</p><h4>Teaching point</h4><p>28 hundreds ÷ 4 = 7 hundreds = 700.</p><h4>How to do it</h4><ol><li>28 ÷ 4 = 7.</li><li>28 hundreds ÷ 4 = 7 hundreds.</li><li>700.</li></ol><h4>Teacher words</h4><p>“2,800 is how many hundreds?”</p><h4>ELL access</h4><p>Students say: “2,800 is *28 hundreds*. | 28 ÷ 4 = [7]. / 28 hundreds ÷ 4 = [7] hundreds. / 2,800 ÷ 4 = [700].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 28 ÷ 4 = 7. Then say 2,800 as 28 hundreds.</p><h4>Watch for</h4><p>Writing 70. Response: “28 hundreds ÷ 4 is 7 hundreds.”</p><h4>If stuck</h4><p>Reteach the prerequisite: a division fact from a times fact. 4 × 2 = 8, so 8 ÷ 4 = 2. Share counters.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 700, &quot;total&quot;: 2800}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2800}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 2,800 as 28 hundred counters.</li><li>Share them into 4 groups.</li><li>Each group: 7 hundreds = 700.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 700, &quot;total&quot;: 2800}]\"></div><h5>Visual</h5><ol><li>Draw 4 circles. Share 28 hundreds: 7 hundreds in each.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 700, &quot;total&quot;: 2800}]\"></div><h5>Teacher words</h5><p>“28 ÷ 4 = 7, so 28 hundreds ÷ 4 = 7 hundreds.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2800}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 2800, &quot;split&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2000, &quot;to&quot;: 3000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [2800]}]\"></div>",
+   "steps": {
+    "goal": "We find: 2,800 ÷ 4.",
+    "steps": [
+     "Basic fact: 28 ÷ 4 = 7.",
+     "2,800 is 28 hundreds.",
+     "28 hundreds ÷ 4 = 7 hundreds.",
+     "So the answers are 7, 7 hundreds and 700."
+    ],
+    "why": "Sharing 28 hundreds is like sharing 28 ones. Each part is 7, and it counts hundreds. Check: 4 × 700 = 2,800.",
+    "say": [
+     "28 divided by 4 is 7.",
+     "We share 28 hundreds.",
+     "7 hundreds is 700."
+    ],
+    "answer": "2,800 ÷ 4 = 700. (28 ÷ 4 = 7, 7 hundreds.)",
+    "pic": {
+     "make": [
+      [
+       "Take 28 hundred counters. That is 2,800.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 7,
+        "c1": "b"
+       }
+      ],
+      [
+       "Make 4 groups. Give 1 counter to each group. Go round again.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 1,
+        "c": "b"
+       }
+      ],
+      [
+       "Stop when all the counters are used. Count the hundreds in 1 group.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 7,
+        "c": "b",
+        "ring": [
+         0
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start with the basic fact. Cut a bar of 28 into 4 equal parts: 28 ÷ 4 = 7.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "28",
+          "n": [
+           4,
+           7,
+           "7",
+           "o"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Now the bar is 28 hundreds. Cut it into 4 equal parts again.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "28 hundreds",
+          "n": [
+           4,
+           7,
+           "",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Each part gets 7 hundreds.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "28 hundreds",
+          "n": [
+           4,
+           7,
+           "7 H",
+           "o"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So write 7 hundreds as a number. That is 2,800 ÷ 4.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "2,800",
+          "n": [
+           4,
+           7,
+           "",
+           "w"
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "fp": "tx3xvp"
+    },
+    "fill": [
+     "700"
+    ]
+   },
+   "g3": {
+    "say": "2,800 is 28 hundreds.",
+    "ask": "What is 2,800 ÷ 4?",
+    "right": "7; 7 hundreds; 700",
+    "mistake": "Writes 70: says tens, not hundreds."
+   },
+   "materials": "28 place value counters"
+  },
+  {
+   "for": "wedo-4",
+   "k": 1,
+   "item": "dict(prompt=\"Hamad says 80 × 50 = 400. Circle Yes or No.\", work=choices([\"Yes\", \"No\"]) + TT(8, 5) + CF(\"80 × 50 = {B}\"), a=\"No. 40 hundreds = 4,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4000}]\"></div><h4>Introduce</h4><p>We check what Hamad says.</p><h4>Teaching point</h4><p>8 × 5 = 40; 40 hundreds = 4,000. Hamad is not right.</p><h4>How to do it</h4><ol><li>8 × 5 = 40.</li><li>Tens × tens = hundreds.</li><li>40 hundreds = 4,000.</li><li>Circle No.</li></ol><h4>Teacher words</h4><p>“The fact ends in 0. Say the place.”</p><h4>Students say</h4><p>“Tens × tens = hundreds. 8 × 5 = 40. 40 hundreds = 4,000. Hamad is not right.”</p><h4>ELL access</h4><p>Students say: “*Tens × tens* = hundreds. | 8 × 5 = [40]. / 40 hundreds = [4,000]. / Hamad is [not right].”</p><h4>Tier 2-3 access</h4><p>Pair it: 8 × 50 = 400 and 80 × 50 = 4,000. Ask, which one is 80 × 50?</p><h4>Watch for</h4><p>Agreeing because 400 has a 4. Response: “40 hundreds. How many is that?”</p><h4>If stuck</h4><p>Reteach the prerequisite: tens × tens = hundreds. 1 ten × 1 ten is 1 hundred: show a 10 by 10 square.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4000}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 8 rows of 5 hundred counters: 40 hundreds.</li><li>Exchange 10 hundreds for 1 thousand, 4 times: 4,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Area model 80 by 50: 8 by 5 squares of 100.</li><li>40 squares of 100 is 4,000, not 400.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 80, &quot;b&quot;: 50, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“8 × 5 = 40. 40 hundreds is 4,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4000}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;hit&quot;: [8, 5]}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 80 × 50 = 400?",
+    "steps": [
+     "Basic fact: 8 × 5 = 40.",
+     "Tens × tens = hundreds: 8 tens × 5 tens = 40 hundreds.",
+     "Hamad's 400 is only 4 hundreds.",
+     "So circle No. 8 tens × 5 tens = 40 hundreds, and 80 × 50 = 4,000."
+    ],
+    "why": "400 is only 4 hundreds. 8 tens × 5 tens makes 40 hundreds.",
+    "say": [
+     "8 times 5 is 40.",
+     "Tens times tens is hundreds.",
+     "40 hundreds is 4,000."
+    ],
+    "answer": "No. 8 tens × 5 tens = 40 hundreds, and 80 × 50 = 4,000.",
+    "pic": {
+     "make": [
+      [
+       "Make 8 rows of 5 hundred counters for 8 tens × 5 tens.",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 5,
+        "c1": "b"
+       }
+      ],
+      [
+       "Count by rows: 5, 10, 15, 20, 25, 30, 35, 40. You have 40 hundreds.",
+       {
+        "+": 1,
+        "side": "8",
+        "top": "5"
+       }
+      ],
+      [
+       "Exchange every 10 hundreds for 1 thousand.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Under it, make 400, the number Hamad said. Compare the 2 rows.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4
+         },
+         {
+          "H": 4
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write both numbers in tens. 80 is 8 tens. 50 is 5 tens.",
+       {
+        "k": "tab",
+        "head": [
+         "Number",
+         "In tens"
+        ],
+        "rows": [
+         [
+          "80",
+          "8 tens"
+         ],
+         [
+          "50",
+          "5 tens"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a rectangle, 80 by 50. Cut it into squares of 10 by 10. One square is 100.",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 5,
+        "as": "sq",
+        "side": "80",
+        "top": "50",
+        "on": 0
+       }
+      ],
+      [
+       "Hamad says 400. Shade 4 squares: 100, 200, 300, 400.",
+       {
+        "+": 1,
+        "on": 4
+       }
+      ],
+      [
+       "Now shade all 8 rows of 5 squares. That is 40 squares of 100.",
+       {
+        "+": 1,
+        "on": 40
+       }
+      ],
+      [
+       "So circle Yes or No. Then write 40 hundreds as a number.",
+       [
+        {
+         "k": "pv",
+         "cols": "Th H T O",
+         "rows": [
+          "40",
+          "????"
+         ],
+         "move": [
+          0,
+          1
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 × 50 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "zpr6ul"
+    },
+    "fill": [
+     "0",
+     "0",
+     "0",
+     "4",
+     "4,000"
+    ]
+   },
+   "g3": {
+    "say": "Find 8 × 5 first, then think about the place.",
+    "ask": "Is Hamad right?",
+    "right": "No. 40 hundreds = 4,000.",
+    "mistake": "Agrees with Hamad: forgets the 0 in 40."
+   },
+   "materials": "44 place value counters"
+  }
+ ]
+}

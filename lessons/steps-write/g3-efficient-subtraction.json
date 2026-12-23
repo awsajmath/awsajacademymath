@@ -496,5 +496,41 @@
   ],
   "answer": "True. Both numbers are 1 less, so the difference stays the same.",
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["eq", "5,000 − 1 = 4,999", 36], ["eq", "3,724 − 1 = 3,723", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["t", "Is the gap the same?", "k", 28]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "same", "g"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "same", "g"]], "top": "4,999"}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 6,254 − 2,999.",
+  "steps": [
+   "2,999 is 1 less than 3,000.",
+   "6,254 − 3,000 = 3,254.",
+   "We took away 1 too many. Add 1 back.",
+   "So 3,254 + 1 = 3,255."
+  ],
+  "why": "3,000 is 1 more than 2,999, and we give the extra 1 back.",
+  "say": [
+   "Take away 3,000.",
+   "Add 1 back.",
+   "It is 3,255."
+  ],
+  "answer": "6,254 − 3,000 = 3,254, then 3,254 + 1 = 3,255.",
+  "ask": "Find 6,254 − 2,999. Subtract 3,000. Then add 1. // 6,254 − 3,000 = [3,254] // [3,254] + 1 = [3,255]",
+  "pic": {"fp": "o9vvve", "first": true, "make": [["Make 6,254 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 2, "T": 5, "O": 4}]}], ["Taking away 3,000 is easy. Take away 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 2, "T": 5, "O": 4}], "gone": {"Th": 3}}], ["3,000 is 1 more than 2,999. We took 1 too many. Put 1 back.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5, "O": 5}], "add": {"O": 1}}]], "see": [["Look at 2,999 and 3,000 on a line. How far apart are they?", {"k": "line", "lo": 2997, "hi": 3002, "step": 1, "lab": [2997, 2999, 3000, 3002], "pts": [[2999, "", "r"], [3000, "", "b"]], "jumps": [[2999, 3000, "?"]]}], ["Start at 6,254. Jump back 3,000. Where do you land?", {"k": "gk", "p": [["nl", 2000, 7000, 500, {"j": [[6254, 3254, "−3,000", 1]], "m": {"6254": "r", "3254": "?"}, "l": [2000, 7000]}], ["eq", "6,254 − 3,000 = [?]"]]}], ["We jumped back 1 too many. Look close. Jump 1 forward.", {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "?"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = [?]"]]}], ["So write both answers: after − 3,000 and after + 1.", {"k": "gk", "p": [["eq", "6,254 − 3,000 = [?]"], ["eq", "[?] + 1 = [?]"]]}]], "write": [{"k": "line", "lo": 2997, "hi": 3002, "step": 1, "lab": [2997, 2999, 3000, 3002], "pts": [[2999, "", "r"], [3000, "", "b"]], "jumps": [[2999, 3000, "+1"]]}, {"k": "gk", "p": [["nl", 2000, 7000, 500, {"j": [[6254, 3254, "−3,000", 1]], "m": {"6254": "r", "3254": "b"}, "l": [2000, 7000]}], ["eq", "6,254 − 3,000 = {b:3,254}"]]}, {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "?"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = [?]"]]}, {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "r"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = {r:3,255}"]]}]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is 7,300 − 2,646 = 7,299 − 2,645?",
+  "steps": [
+   "7,300 − 1 = 7,299.",
+   "2,646 − 1 = 2,645.",
+   "Both numbers are 1 less. The gap stays the same: 4,654.",
+   "So circle True."
+  ],
+  "why": "Take the same from both numbers and the difference does not change.",
+  "say": [
+   "Both are 1 less.",
+   "The gap is the same.",
+   "It is True."
+  ],
+  "answer": "True. Both numbers are 1 less, so the difference is the same.",
+  "ask": "True or false? Circle one. // 7,300 − 2,646 = 7,299 − 2,645 {*True|False}",
+  "pic": {"fp": "14alfoj", "first": true, "make": [["Try small numbers first. Make a row of 8 and a row of 3. How big is the gap?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "3"}]}], ["Take 1 cube from each row: 7 and 2. Is the gap still the same?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "7"}, {"parts": [[1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "2"}]}]], "see": [["Draw 7,300 and 2,646. The gap is the difference.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}]}], ["Put the 2 sides in a table. How does each number change?", {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− ?"]]}], ["Draw 7,299 and 2,645 too. Both bars lose 1. Does the gap change?", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}], ["So look at the 2 gaps. Circle True or False.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}]], "write": [{"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 0], [1, 0]]}, {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 1], [1, 1]]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}]}
  }
 }

@@ -1,0 +1,691 @@
+{
+ "id": "G1_Missing_number_problems",
+ "module": "g1_missing_number_problems",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Complete the part-whole model. Then find the missing number.\", svg=PW(8, 3),\n work=eq(\"43 − 8 = 40 − {B}\"), a=\"5\",\n notes=\"SAY: '43 is 3 more than 40. 40 has 3 fewer, so we take away 3 less: 8 − 3 = 5.' Check: 35 = 35.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 44, &quot;marks&quot;: [35, 40, 43], &quot;jumps&quot;: [[43, 35, &quot;\\u22128&quot;], [40, 35, &quot;\\u22125&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find a missing number in subtraction.</p><h4>Teaching point</h4><p>Start with 3 less, so take away 3 less.</p><h4>How to do it</h4><ol><li>43 is 3 more than 40.</li><li>Partition 8 into 3 and 5.</li><li>Take away 5 from 40.</li><li>Check: 35 = 35.</li></ol><h4>Teacher words</h4><p>“40 has 3 fewer. Take away 3 less.”</p><h4>Students say</h4><p>“40 is 3 less than 43, so take away 3 less. 8 is 3 and 5. 43 − 8 = 40 − 5. Both are 35.”</p><h4>ELL access</h4><p>Students say: “40 is 3 less / than 43, / so take away *3 less*. | 8 is 3 and [5]. / 43 − 8 = 40 − [5]. / Both are [35].”</p><h4>Tier 2-3 access</h4><p>Give the split: 8 is 3 and 5 is written. Student takes away 5 from 40, then checks 35 = 35.</p><h4>Watch for</h4><p>Writing 11. Response: “Check: 40 − 11 is 29, not 35.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [35, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 41, &quot;marks&quot;: [35, 40], &quot;jumps&quot;: [[40, 35, &quot;\\u22125&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 8 cubes. It is the 8 you take away.</li><li>Break off 3 cubes. They take 43 down to 40.</li><li>Count the cubes left in the tower.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Draw a number line.</li><li>Mark 35 and 40.</li><li>Jump back from 40 to 35.</li><li>Count the jump: that is the missing number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 41, &quot;marks&quot;: [35, 40]}]\"></div><h5>Teacher words</h5><p>“40 is 3 less than 43, so we take away 3 less than 8: 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, &quot;?&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;count2&quot;: 5}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [35, &quot;?&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;correct_when&quot;: &quot;Shows 5 (fingers or the 5 card): 5&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, &quot;?&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing part of 8 and the missing number.",
+    "steps": [
+     "Both sides must be the same: 43 − 8 and 40 − ?.",
+     "40 is 3 less than 43. So 3 of the 8 is gone.",
+     "Take 3 from 8. 5 is left. Write 5 in the model.",
+     "So 43 − 8 = 40 − 5. Both sides make 35."
+    ],
+    "why": "Both numbers change by the same. The difference stays the same.",
+    "say": [
+     "40 is 3 less than 43.",
+     "Split 8 into 3 and the rest.",
+     "The missing number is 5."
+    ],
+    "answer": "8 = 3 + 5. 43 − 8 = 40 − 5. The missing number is 5.",
+    "ask": "Complete the part-whole model. Then find the missing number. // 43 − 8 = 40 − [5]",
+    "pic": {
+     "fp": "1hmwp3n",
+     "first": true,
+     "make": [
+      [
+       "Put 8 counters down.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            8,
+            "r"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Make a part of 3. Turn the other counters blue.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            5,
+            "b"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the blue counters. Write the number in the model.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ],
+            [
+             5,
+             "b"
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           134,
+           119.2,
+           "?",
+           "o",
+           26
+          ]
+         ],
+         "crop": [
+          -2,
+          -2,
+          174,
+          160
+         ],
+         "h": 190
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the model. The whole is 8. One part is 3.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         174,
+         160
+        ]
+       }
+      ],
+      [
+       "Start at 43. Take away 3. Where do you land?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          33,
+          45,
+          1,
+          {
+           "j": [
+            [
+             43,
+             40,
+             "−3"
+            ]
+           ],
+           "l": [
+            35,
+            43
+           ],
+           "m": {
+            "40": "?"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "8 is 3 and some more. Take away the rest from 40.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          33,
+          45,
+          1,
+          {
+           "j": [
+            [
+             43,
+             40,
+             "−3"
+            ],
+            [
+             40,
+             35,
+             "−?"
+            ]
+           ],
+           "l": [
+            35,
+            40,
+            43
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the missing part. Write it in the number sentence too.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           134,
+           119.2,
+           "?",
+           "o",
+           26
+          ]
+         ],
+         "crop": [
+          -2,
+          -2,
+          174,
+          160
+         ],
+         "h": 220
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "43 − 8 = 40 − [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         174,
+         160
+        ],
+        "h": 220
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "43 − 8 = 40 − [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         33,
+         45,
+         1,
+         {
+          "j": [
+           [
+            43,
+            40,
+            "−3"
+           ]
+          ],
+          "l": [
+           35,
+           40,
+           43
+          ]
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          134,
+          119.2,
+          "5",
+          "b",
+          34
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         174,
+         160
+        ],
+        "h": 190
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            5,
+            "b"
+           ]
+          ],
+          {
+           "x": 0
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          134,
+          119.2,
+          "5",
+          "b",
+          34
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         174,
+         160
+        ],
+        "h": 230
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "43 − 8 = 40 − {b:5}",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "40 is 3 less than 43, so take away 3 less.",
+    "ask": "What is 8 − 3?",
+    "right": "5",
+    "mistake": "Writes 11, adding 3 and 8."
+   },
+   "materials": "8 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Find the missing number. Use Khadija's way.\",\n svg=say(\"Khadija\", \"62 is 2 less than 64,|so the missing number|is 2 more than 3.\", fs=20),\n work=eq(\"64 + 3 = 62 + {B}\"), a=\"5\",\n notes=\"Read Khadija's words together. ASK: 'Why 2 more?' (The other part is 2 less, so this part must be 2 more.) Check: 67 = 67.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;marks&quot;: [62, 64], &quot;jumps&quot;: [[64, 67, &quot;+3&quot;], [62, 67, &quot;+5&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we use Khadija's way.</p><h4>Teaching point</h4><p>One part is 2 less, so the other part is 2 more.</p><h4>How to do it</h4><ol><li>62 is 2 less than 64.</li><li>So the other part is 2 more than 3.</li><li>Write 5.</li><li>Check: 67 = 67.</li></ol><h4>Teacher words</h4><p>“Why 2 more?”</p><h4>Students say</h4><p>“62 is 2 less than 64, so the part is 2 more. 2 more than 3 is 5. 64 + 3 = 62 + 5.”</p><h4>ELL access</h4><p>Students say: “62 is 2 less / than 64, / so the part is *2 more*. | 2 more than 3 / is [5]. / 64 + 3 = 62 + [5].” Read Khadija's words together.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 64 + 3 = 67. Then ask, 62 and what make 67?</p><h4>Watch for</h4><p>Writing 1. Response: “The left side is 67. 62 + 1 is 63.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;marks&quot;: [67, 62], &quot;jumps&quot;: [[62, 67, &quot;+5&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 64 + 3 with rods and cubes on the left: 67.</li><li>Build 62 on the right.</li><li>Add cubes on the right until both sides show 67.</li><li>Count the cubes you added.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 64, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a bar for each side, both 67 long.</li><li>Mark 62 on the right bar.</li><li>Find the gap: that is the missing number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}]\"></div><h5>Teacher words</h5><p>“Both sides must show 67. 62 + 5 is 67.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;marks&quot;: [62, 64], &quot;jumps&quot;: [[64, 67, &quot;+3&quot;], [62, 67, &quot;+5&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;correct_when&quot;: &quot;Shows 5 (fingers or the 5 card): 5&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 67, &quot;parts&quot;: [62, &quot;?&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing number.",
+    "steps": [
+     "Both sides must be the same. The scale is level.",
+     "62 is 2 less than 64.",
+     "The missing number is 2 more than 3.",
+     "So 64 + 3 = 62 + 5. Both sides make 67."
+    ],
+    "why": "One number goes up and the other goes down by the same. The total stays the same.",
+    "say": [
+     "62 is 2 less than 64.",
+     "The other number changes the same.",
+     "The missing number is 5."
+    ],
+    "answer": "64 + 3 = 62 + 5. The missing number is 5.",
+    "ask": "Find the missing number. Use Khadija's way. // 64 + 3 = 62 + [5]",
+    "pic": {
+     "fp": "rrloii",
+     "first": true,
+     "make": [
+      [
+       "Build 64 and 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           4,
+           {
+            "lab": "64"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "lab": "3"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Move 2 ones from the 64 to the 3. Now it is 62.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           2,
+           {
+            "lab": "62"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "a": [
+             0,
+             0,
+             2
+            ],
+            "lab": "?"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "None were taken away. Count the ones that go with 62.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           2,
+           {
+            "lab": "62"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "a": [
+             0,
+             0,
+             2
+            ],
+            "lab": "?"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "eq",
+          "64 + 3 = 62 + [?]",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back.",
+       {
+        "k": "own",
+        "h": 330
+       }
+      ],
+      [
+       "Look at the scale. Both sides must be the same.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bal",
+          "64 + 3",
+          "62 + ?",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 64 and 62. How much less is 62?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          60,
+          70,
+          1,
+          {
+           "j": [
+            [
+             64,
+             62,
+             "−?"
+            ]
+           ],
+           "l": [
+            60,
+            62,
+            64,
+            70
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "The other number must go up the same. Start at 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [
+            [
+             3,
+             5,
+             "+2"
+            ]
+           ],
+           "l": [
+            0,
+            3,
+            10
+           ],
+           "m": {
+            "5": "?"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the missing number.",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "64 + 3 = 62 + [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bal",
+         "64 + 3",
+         "62 + ?",
+         0
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         60,
+         70,
+         1,
+         {
+          "j": [
+           [
+            64,
+            62,
+            "−2"
+           ]
+          ],
+          "l": [
+           60,
+           62,
+           64,
+           70
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            3,
+            5,
+            "+2"
+           ]
+          ],
+          "l": [
+           0,
+           3,
+           10
+          ],
+          "m": {
+           "5": "?"
+          }
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 200
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "64 + 3 = 62 + {b:5}",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "62 is 2 less than 64, so add 2 more.",
+    "ask": "What is 3 + 2?",
+    "right": "5",
+    "mistake": "Writes 1, taking 2 away."
+   },
+   "materials": "12 base 10 rods, 14 base 10 unit cubes"
+  }
+ ]
+}

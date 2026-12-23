@@ -426,5 +426,26 @@
     ["So circle the row with fewer counters.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 10 − 2 = 9 true?",
+  "steps": [
+   "Start at 10.",
+   "Jump back 2: 9, 8.",
+   "We land on 8, not 9.",
+   "So circle False. 10 − 2 = 8."
+  ],
+  "why": "Maryam counted the 10 as a jump. 2 jumps back from 10 land on 8.",
+  "say": [
+   "Do not count the start.",
+   "10 − 2 = 8.",
+   "Maryam is not right."
+  ],
+  "answer": "False. 10 − 2 = 8.",
+  "pic": {"fp": "1kydalk", "first": true, "make": [["Put 10 counters on a ten frame.", {"k": "gk", "p": [["tf", 10]]}], ["Take 2 away, 1 at a time.", {"k": "gk", "p": [["tf", 10, 0, {"x": 2}]]}], ["Count the counters left. Is it 9?", "="]], "see": [["Find 10 on the line. We start here.", {"k": "own", "crop": [0, -10, 384, 136]}], ["Jump back 1. Do not count the 10.", {"k": "own", "crop": [0, -10, 384, 136], "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22]]}], ["Jump back 1 more. Where do we land?", {"k": "own", "crop": [0, -10, 384, 136], "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22], ["path", "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48", "r"], ["t", 311, 14, "2", "r", 22], ["fill", 277, 86, 34, 34, "w"], ["t", 294, 103, "?", "b", 26]]}], ["So circle True or False. Then write 10 − 2.", [{"k": "own", "crop": [0, -10, 384, 136], "h": 190, "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22], ["path", "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48", "r"], ["t", 311, 14, "2", "r", 22], ["fill", 277, 86, 34, 34, "w"], ["t", 294, 103, "?", "b", 26]]}, {"k": "gk", "p": [["row", ["opt", ["True", ["False", ""]]], ["eq", "10 − 2 = [?]", 36], {"gap": 36}]]}]]], "write": [{"k": "own", "crop": [0, -10, 384, 136]}, {"k": "own", "crop": [0, -10, 384, 136], "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22], ["path", "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48", "r"], ["t", 311, 14, "2", "r", 22]]}, {"k": "own", "crop": [0, -10, 384, 136], "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22], ["path", "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48", "r"], ["t", 311, 14, "2", "r", 22], ["ring", 276, 84, 36, 38]]}, [{"k": "own", "crop": [0, -10, 384, 136], "h": 190, "marks": [["path", "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48", "r"], ["t", 345, 14, "1", "r", 22], ["path", "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48", "r"], ["t", 311, 14, "2", "r", 22], ["ring", 276, 84, 36, 38]]}, {"k": "gk", "p": [["row", ["opt", ["True", ["False", "now"]]], ["eq", "10 − 2 = [?]", 36], {"gap": 36}]]}]]},
+  "fill": [
+   "8"
+  ],
+  "ask": "Maryam says 10 − 2 = 9. True or false? {True|*False} // 10 − 2 = [8]"
  }
 }

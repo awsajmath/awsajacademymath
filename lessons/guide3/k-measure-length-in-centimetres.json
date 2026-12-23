@@ -19,7 +19,7 @@
   {"n": 17, "say": "Now try this one on your own.", "ask": "How tall is the tower?", "look_for": {"right": "7 cm", "mistake": "Guesses without looking at the picture."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 cm · 2: 3 cm · 3: 9 cm · 4: 7 cm", "mistake": "Box 1: writes 5, reads the number past the end."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "How long is the straw?", "look_for": {"right": "11 cm", "mistake": "Writes 12: reads the number past the end."}},
-  {"n": 20, "say": "Let's find how long Nasser's line could be.", "ask": "Which length could it be?", "look_for": {"right": "8 cm (8 or 9 cm are both right)", "mistake": "Circles 11: checks longer than 7 cm only."}},
+  {"n": 20, "say": "Let's find how long Maryam's line could be.", "ask": "Which length could it be?", "look_for": {"right": "9 cm", "mistake": "Circles 12: checks longer than 8 cm only."}},
   {"n": 21, "say": "Let's compare 2 ribbons.", "ask": "Which ribbon is longer?", "look_for": {"right": "B (11 cm is longer than 6 cm)", "mistake": "Circles A: guesses by look, does not read the cm."}},
   {"n": 22, "say": "Let's find the nearest cm.", "ask": "How long is the glue stick?", "look_for": {"right": "about 7 cm", "mistake": "Writes 8: rounds up when the end is nearer 7."}},
   {"n": 23, "say": "Let's check Joud.", "ask": "Is Joud's sentence true or false?", "look_for": {"right": "False. It does not start at 0. It is 9 cm long.", "mistake": "Circles True: reads the end number, not from 0."}},

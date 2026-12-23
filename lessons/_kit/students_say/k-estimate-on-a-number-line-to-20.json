@@ -27,6 +27,8 @@
   "c792a2194d": "The paint is / *after halfway*, near 20. | It could be [16], / [17], [18] or [19].",
   "7d4499ba54": "18 is [after halfway], / close to [20]. | 18 goes / [after 15, near 20].",
   "ac0d3df673": "*Halfway* depends on the ends. / The ends are 0 and 20. | Halfway is [10], / not 15.",
-  "668292356f": "The arrow is *just after* 10. | It is about [11]."
+  "668292356f": "The arrow is *just after* 10. | It is about [11].",
+  "91447549cb": "The arrow is *near 15*. / A little less than 15. | It is about [14].",
+  "7f5ee7ddea": "15 is *halfway*. / The arrow is after halfway. | It is [false]. / It is about [17]."
  }
 }

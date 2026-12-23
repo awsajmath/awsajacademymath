@@ -19,7 +19,7 @@
   {"n": 17, "say": "Count in 10s to 50.", "ask": "How many groups of 10 make 50?", "look_for": {"right": "True. 5 groups of 10 make 50.", "mistake": "Says False for 5 groups of 10."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "How many groups of 4 make 12?", "look_for": {"right": "1: 6 · 2: 3 · 3: 10 · 4: True. 5 groups of 10 make 50.", "mistake": "1: writes 2, the group size."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "How many plates are there?", "look_for": {"right": "6; 12 ÷ 2 = 6", "mistake": "Writes 2, the number on each plate."}},
-  {"n": 20, "say": "Try other group sizes too.", "ask": "Can 40 make groups of 5?", "look_for": {"right": "No. 40 also makes groups of 2, 5, 8 and 20.", "mistake": "Circles Yes: does not try other group sizes like 2 or 5."}},
+  {"n": 20, "say": "Try other group sizes too.", "ask": "Can 30 make groups of 3?", "look_for": {"right": "No. 30 also makes groups of 2, 3, 6 and 15.", "mistake": "Circles Yes: does not try other group sizes like 2 or 3."}},
   {"n": 21, "say": "Circle 3 counters at a time until none are left.", "ask": "How many groups of 3 make 18?", "look_for": {"right": "6 groups; 18 ÷ 3 = 6", "mistake": "Writes 3, the group size."}},
   {"n": 22, "say": "Find the total and the group size first.", "ask": "How many groups of 2 make 24?", "look_for": {"right": "12 pots; 24 ÷ 2 = 12", "mistake": "Writes 22, taking away 2."}},
   {"n": 23, "say": "Count in 5s and count how many 5s.", "ask": "How many 5s make 35?", "look_for": {"right": "b) 7", "mistake": "Circles 30, taking away 5."}},

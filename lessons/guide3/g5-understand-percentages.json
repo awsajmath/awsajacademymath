@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Check each way to make 75%.",
-   "ask": "What is 100% − 20%?",
+   "say": "Check each way to make 60%.",
+   "ask": "What is 100% − 30%?",
    "look_for": {
-    "right": "True. True. False (100% − 25% = 75%).",
-    "mistake": "Says true for 100% − 20%: does not see it makes 80%, not 75%."
+    "right": "True. False (100% − 40% = 60%). True.",
+    "mistake": "Says true for 100% − 30%: does not see it makes 70%, not 60%."
    }
   },
   {

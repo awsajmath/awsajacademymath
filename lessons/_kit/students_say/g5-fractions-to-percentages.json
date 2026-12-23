@@ -24,6 +24,7 @@
   "82a0ddbcb3": "4 × 25 = 100. / I multiply *top and bottom* / by 25. | 3 × 25 = [75]. / 3 fourths = [75]%.",
   "7f5a9411b2": "20% is *20 out of 100*. / I make each one / out of 100. | [1 fifth], [2 tenths] / and [20 hundredths]. / Not 2 hundredths: that is 2%.",
   "ef15f10fec": "All of it is *100%*. / I change 2 fifths / to a percent. | 2 fifths = [40]%. / [40]% + 37% = [77]%. / 100% − [77]% = [23]%.",
-  "6008149f3d": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 3 × 20 = [60]. / 3 fifths = [60]%."
+  "6008149f3d": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 3 × 20 = [60]. / 3 fifths = [60]%.",
+  "c20162906b": "I make each fraction / *out of 100*. | 9 tenths = 9%: [false]. / 1 fifth = 20%: [true]. / 3 twentieths = 15%: [true]."
  }
 }

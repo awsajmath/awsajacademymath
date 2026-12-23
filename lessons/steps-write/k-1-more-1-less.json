@@ -469,5 +469,20 @@
     ["So write the number under the arrow.", {"k": "own", "marks": [["ring", 174, 2, 32, 46]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 1 less than 30.",
+  "steps": [
+   "Start at 30.",
+   "Jump back 1.",
+   "We go back past a ten.",
+   "So 1 less than 30 is 29."
+  ],
+  "why": "29 comes just before 30.",
+  "say": [
+   "1 less goes back past a ten.",
+   "1 less than 30 is 29."
+  ],
+  "answer": "1 less than 30 is 29."
  }
 }

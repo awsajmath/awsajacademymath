@@ -1,0 +1,384 @@
+{
+ "id": "K_Count_objects_from_a_larger_group",
+ "module": "k_count_objects_from_a_larger_group",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Count the frogs. Write the number.\", svg=row(\"frog\", 8, s=62, per=4), work=fr(\"{B}\"), a=\"8\",\n notes=\"This is an assessment question. Touch each frog once. The last number is 8. Write 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;kind&quot;: &quot;frog&quot;, &quot;n&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we count frogs and write the number. This is an assessment question.</p><h4>Teaching point</h4><p>Touch each frog once; the last number is 8. We write 8.</p><h4>How to do it</h4><ol><li>Count the top row: 1, 2, 3, 4.</li><li>Go on: 5, 6, 7, 8.</li><li>Write 8.</li></ol><h4>Teacher words</h4><p>“Touch each frog. Write the last number.”</p><h4>ELL access</h4><p>Students say: “I touch each frog *once*. | There are [8] frogs. / I write [8].”</p><h4>Tier 2-3 access</h4><p>Assessment: no change to the task. Read it aloud; answer by pointing or saying.</p><h4>Watch for</h4><p>Starting again on row 2. Response: “Keep going: 5, 6, 7, 8.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the last number is how many. Count 4 cubes, then ask “How many?” and answer with the last number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;kind&quot;: &quot;frog&quot;, &quot;n&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 1 counter for each frog on the slide.</li><li>Slide each one onto a mat as you count it.</li><li>Say the last number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;counter&quot;, &quot;layout&quot;: &quot;line&quot;}]\"></div><h5>Visual</h5><ol><li>Point to each frog on the slide.</li><li>Count the frogs.</li><li>Write the last number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;frog&quot;, &quot;layout&quot;: &quot;array&quot;}]\"></div><h5>Teacher words</h5><p>“One touch, one number. The last number tells how many.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;frog&quot;, &quot;layout&quot;: &quot;scatter&quot;}, {&quot;k&quot;: &quot;objects&quot;, &quot;kind&quot;: &quot;frog&quot;, &quot;n&quot;: 8}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many frogs with your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;frog&quot;, &quot;layout&quot;: &quot;scatter&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many frogs?",
+    "steps": [
+     "Touch each frog once.",
+     "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7, 8.",
+     "The last number you say is how many.",
+     "So there are 8 frogs."
+    ],
+    "why": "One touch, one number. The last number we said was 8.",
+    "say": [
+     "Touch each frog once.",
+     "Say 1 number for each.",
+     "There are 8 frogs."
+    ],
+    "answer": "There are 8 frogs."
+   },
+   "g3": {
+    "say": "Let's count the frogs and write the number.",
+    "ask": "What is the number?",
+    "right": "8",
+    "mistake": "Starts again at 1 on row 2."
+   },
+   "materials": "8 counters, 1 mat"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"Ebtisam must circle 6 bears. Ebtisam circles 1 bear. Ebtisam says: “I am done.” Circle True or False.\",\n svg=ringed(\"bear\", 8, [6], s=70, gap=12), work=TF, a=\"False. Ebtisam circled only 1 bear. Circle a group of 6 bears.\",\n notes=\"“Circle 6” means a group of 6, not the 6th bear. Count 1 to 6 inside the ring.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem Ebtisam circles 1 bear.</p><h4>Teaching point</h4><p>Circle 6 means a group of 6 bears inside the ring, not the 6th bear.</p><h4>How to do it</h4><ol><li>Count 6 bears: 1 to 6.</li><li>A ring goes around all 6.</li><li>Ebtisam is wrong: circle False.</li></ol><h4>Teacher words</h4><p>“How many bears are inside Ebtisam's ring?”</p><h4>ELL access</h4><p>Students say: “*Circle 6* means / a group of 6. | Ebtisam is [not right]. / I ring [all 6] bears.”</p><h4>Tier 2-3 access</h4><p>Act it out: 6 children stand inside a hoop. Ask, is the group 1 or 6? Then the bears.</p><h4>Watch for</h4><p>Agreeing with Ebtisam. Response: “How many bears are inside Ebtisam's ring? 1.”</p><h4>If stuck</h4><p>Reteach the prerequisite: stop at the number. Count out 3 cubes from a pile onto a mat: 1, 2, 3, stop.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 8}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 8, &quot;marker&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 8 counters in a line. They are the bears.</li><li>Push 1 counter into a hoop. That is what Ebtisam did.</li><li>Count out 6 counters into the hoop: 1 to 6.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;teddy&quot;, &quot;layout&quot;: &quot;line&quot;, &quot;target&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Point to the bear in the red circle: 1 bear.</li><li>Count 6 bears on the slide: 1 to 6.</li><li>Move a finger around all 6 bears.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;teddy&quot;, &quot;layout&quot;: &quot;line&quot;, &quot;target&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Circle 6 means 6 inside the ring.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;teddy&quot;, &quot;layout&quot;: &quot;scatter&quot;, &quot;target&quot;: 6}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 8}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. Circle a group of 6 bears.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 8, &quot;kind&quot;: &quot;teddy&quot;, &quot;layout&quot;: &quot;scatter&quot;, &quot;target&quot;: 6}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Ebtisam done after circling 1 bear?",
+    "steps": [
+     "Circle 6 means 6 bears in one ring.",
+     "Count 6 bears: 1, 2, 3, 4, 5, 6.",
+     "Look at Ebtisam's ring. Count inside it: 1.",
+     "So 1 bear is not 6 bears. Circle False. Draw 1 ring around 6 bears."
+    ],
+    "why": "1 bear in the ring is not 6 bears.",
+    "say": [
+     "Circle 6 means 6 inside.",
+     "Count 1 to 6.",
+     "Circle False."
+    ],
+    "answer": "False. Ebtisam circled only 1 bear. Circle a group of 6 bears.",
+    "pic": {
+     "make": [
+      [
+       "Put 8 counters in a line. Each counter is 1 bear.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            8,
+            "g"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Do what Ebtisam did. Put 1 counter in a hoop.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "grp",
+           1,
+           1,
+           {
+            "k": "ring",
+            "c": [
+             "g"
+            ]
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "g"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count out 6: 1, 2, 3, 4, 5, 6. Put them in a hoop. Does it look the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "grp",
+           1,
+           6,
+           {
+            "k": "ring",
+            "c": [
+             "g"
+            ]
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "g"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to Ebtisam's red ring.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the bears inside the ring: 1.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         672,
+         158
+        ],
+        "marks": [
+         [
+          "t",
+          451,
+          119,
+          "1",
+          "r",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Circle 6 means 6 bears inside. Count 6 bears. Are they all in the ring?",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         -8,
+         672,
+         158
+        ],
+        "marks": [
+         [
+          "t",
+          41,
+          119,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          123,
+          119,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          205,
+          119,
+          "3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          287,
+          119,
+          "4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          369,
+          119,
+          "5",
+          "b",
+          28
+         ],
+         [
+          "t",
+          451,
+          119,
+          "6",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So is Ebtisam done? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        672,
+        158
+       ],
+       "marks": [
+        [
+         "t",
+         41,
+         119,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         123,
+         119,
+         "2",
+         "b",
+         28
+        ],
+        [
+         "t",
+         205,
+         119,
+         "3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         287,
+         119,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         369,
+         119,
+         "5",
+         "b",
+         28
+        ],
+        [
+         "t",
+         451,
+         119,
+         "6",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        672,
+        158
+       ],
+       "marks": [
+        [
+         "t",
+         451,
+         119,
+         "1",
+         "r",
+         28
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M33,-3 H463 Q493,-3 493,27 V67 Q493,97 463,97 H33 Q3,97 3,67 V27 Q3,-3 33,-3 Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -8,
+         -12,
+         672,
+         120
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "syn9it"
+    }
+   },
+   "g3": {
+    "say": "Ebtisam must circle 6 bears, but circles 1.",
+    "ask": "Is Ebtisam right?",
+    "right": "False. Circle a group of 6 bears.",
+    "mistake": "Circles True: thinks 1 bear is enough."
+   },
+   "materials": "8 counters, 1 hoop"
+  }
+ ]
+}

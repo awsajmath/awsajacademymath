@@ -436,5 +436,25 @@
    ]
   },
   "fill": ["9"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many shells Khalid has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 4.",
+   "Draw a Compare bar. Noor’s bar is 9. Khalid’s bar is the same and 4 more. Khalid’s bar is the ? box.",
+   "Khalid has 4 more: 9 + 4.",
+   "Start at 9. Count on 4.",
+   "So 9 + 4 = 13. Khalid has 13 shells."
+  ],
+  "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 13 − 4 = 9.",
+  "say": [
+   "The whole is missing.",
+   "9 + 4 = 13.",
+   "Khalid has 13 shells."
+  ],
+  "answer": "9 + 4 = 13 shells.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "13"]]}]}, {"k": "eq", "rows": ["9 + 4 = 13"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Khalid has.", "k", 26]}, {"k": "story", "nums": ["9", "4"], "q": "Find how many shells Khalid has."}, {"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}], {"k": "line", "lo": 8, "hi": 14, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"]], "ask": [13], "ring": [9]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}]]
  }
 }

@@ -418,5 +418,23 @@
    ]
   },
   "fill": ["6"]
+ },
+ "youdo-9": {
+  "goal": "We find: the cups of oats for 15 cups of milk.",
+  "steps": [
+   "The first column of the table: 4 cups of oats go with 3 cups of milk.",
+   "15 cups of milk in the next column: 3 × 5 = 15. The arrow is × 5.",
+   "Do the same to the other row: × 5.",
+   "So there are 4 × 5 = 20 cups of oats."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 4 oats, 3 milk.",
+   "3 to 15 is × 5.",
+   "20 cups of oats."
+  ],
+  "answer": "20 cups of oats",
+  "ask": "For every 4 cups of oats, there are 3 cups of milk. How many cups of oats go with 15 cups of milk? // [20] cups of oats",
+  "pic": {"fp": "qx4mgn", "first": true, "make": [["Take 4 blue cubes for the oats and 3 orange cubes for the milk. This is 1 group.", {"k": "gk", "p": [["row", ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], {"gap": 26}]]}], ["Make more groups. Stop when there are 15 orange cubes. How many groups are there?", {"k": "gk", "p": [["row", ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], {"gap": 26}]]}], ["Count the blue cubes. How many cups of oats are there?", [{"k": "gk", "p": [["row", ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], ["col", ["grid", 1, 7, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"]]}]], {"gap": 26}]]}, {"k": "eq", "rows": ["? cups of oats"]}]]], "see": [["Look at the first column: 4 cups of oats go with 3 cups of milk.", {"k": "own", "marks": [["ring", 528, 86, 122, 160]]}], ["Find the row for milk. It goes from 3 to 15. What do we multiply by?", [{"k": "own", "marks": [], "h": 230}, {"k": "eq", "rows": ["3 × ? = 15"]}]], ["3 × 5 = 15, so the milk is × 5. Do the same to the oats.", {"k": "own", "marks": [["fill", 656, 8, 58, 36, "w"], ["t", 684, 28, "5", "b", 32], ["fill", 656, 274, 58, 43, "w"], ["t", 684, 298, "5", "b", 32]]}], ["So multiply the 4 cups of oats by 5. Write the number.", {"k": "own", "marks": [["fill", 656, 8, 58, 36, "w"], ["t", 684, 28, "5", "b", 32], ["fill", 656, 274, 58, 43, "w"], ["t", 684, 298, "5", "b", 32]]}]], "write": [{"k": "own", "marks": [["ring", 528, 86, 122, 160]]}, {"k": "own", "marks": [["fill", 656, 274, 58, 43, "w"], ["t", 684, 298, "5", "b", 32]]}, {"k": "own", "marks": [["fill", 656, 8, 58, 36, "w"], ["t", 684, 28, "5", "b", 32], ["fill", 656, 274, 58, 43, "w"], ["t", 684, 298, "5", "b", 32]]}, {"k": "own", "marks": [["fill", 656, 8, 58, 36, "w"], ["t", 684, 28, "5", "b", 32], ["fill", 656, 274, 58, 43, "w"], ["t", 684, 298, "5", "b", 32], ["fill", 708, 92, 38, 66, "w"], ["t", 725, 125, "20", "b", 44]]}]}
  }
 }

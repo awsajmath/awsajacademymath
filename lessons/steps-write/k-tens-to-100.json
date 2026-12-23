@@ -599,5 +599,41 @@
    "10, 20, 30, 40, 50."
   ],
   "answer": "The missing number is 50."
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers and tens in the table.",
+  "steps": [
+   "Each rod is 1 ten. Count the rods in each row in 10s.",
+   "Row 1: 5 tens. Count in 10s to find the number.",
+   "Row 2: 7 tens. Count in 10s to find the number.",
+   "Row 3: 80. Count the tens to 80.",
+   "So the table shows 50, 70 and 8 tens."
+  ],
+  "why": "The tens and the number match: 5 tens is 50, 7 tens is 70, 8 tens is 80.",
+  "say": [
+   "Each rod is 1 ten.",
+   "Count in 10s.",
+   "8 tens is 80."
+  ],
+  "answer": "The missing parts are 50, 70 and 8 tens.",
+  "note": "Card text shows only 'Complete the table'; the rows (5 rods, 7 rods, 80) are taken from the guide and key.",
+  "pic": {"fp": "1tylnj", "make": [["Take 1 ten rod, then 1 more. Count in tens. How many?", {"k": "gk", "p": [["b10", 0, 2, 0], ["t", "10, ?", "b", 30]]}], ["There are 20. Now take 5 rods. Count in tens.", {"k": "gk", "p": [["b10", 0, 5, 0], ["t", "10, 20, ?", "b", 30]]}], ["Take 7 rods. Count in tens.", {"k": "gk", "p": [["b10", 0, 7, 0], ["t", "10, 20, ?", "b", 30]]}], ["Make 80. Put down rods and count in tens. Stop at 80.", {"k": "gk", "p": [["b10", 0, 3, 0], ["t", "10, 20, 30, ... 80", "b", 30]]}]], "see": [["Look at the table. Each yellow rod is 1 ten.", {"k": "own"}], ["Look at 2 rods: 10 and 10 more. How many?", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h120 v11 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]], ["10 and 10 more is 20.", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h120 v11 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]]}]], ["Row 1: 5 tens. Count 5 jumps of 10. Where do you stop?", [{"k": "own", "h": 200, "marks": [["path", "M5,43 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [50]}]], ["Row 2: 7 tens. Count 7 jumps of 10. Where do you stop?", [{"k": "own", "h": 200, "marks": [["path", "M5,95 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"]], "ask": [70]}]], ["Row 3: the number is 80. Count the tens up to 80.", [{"k": "own", "h": 200, "marks": [["path", "M5,147 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"]], "ring": [80]}]], ["So write the 3 missing numbers in the boxes.", {"k": "own", "marks": [["t", 179, 68, "?", "r", 30], ["t", 179, 120, "?", "r", 30], ["t", 281, 172, "?", "r", 30]]}]], "first": true, "write": [{"k": "own"}, [{"k": "own", "h": 200, "marks": [["path", "M5,43 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [50]}], [{"k": "own", "h": 200, "marks": [["path", "M5,95 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"]], "ask": [70]}], [{"k": "own", "h": 200, "marks": [["path", "M5,147 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"]], "ring": [80]}], {"k": "own", "marks": [["t", 179, 68, "50", "b", 30], ["t", 179, 120, "70", "b", 30], ["t", 281, 172, "8", "b", 30]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 9 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "10, 20, 30, 40, 50.",
+   "Keep going: 60, 70, 80.",
+   "So 9 tens = 90."
+  ],
+  "why": "9 tens is 1 ten less than 100: 90.",
+  "say": [
+   "Count in 10s.",
+   "9 tens.",
+   "9 tens is 90."
+  ],
+  "answer": "9 tens = 90.",
+  "pic": {"fp": "1h0o5t0", "make": [["Take 1 ten rod. How many cubes long is it?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 24, 168, 171, "w"], ["t", 184, 12, "?", "r", 17]]}], ["It is 10 cubes long. It is 1 ten.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 24, 168, 171, "w"], ["t", 184, 12, "10", "b", 17]]}], ["Put 1 more rod. Count in tens. How many now?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 45, 168, 150, "w"], ["t", 184, 12, "10", "b", 17], ["t", 184, 33, "?", "r", 17]]}], ["There are 20. Put down all 9 rods. Count in tens.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 180, "?", "r", 17]]}]], "see": [["Look at the rods.", {"k": "own", "crop": [-4, -2, 220, 196]}], ["Look at 1 rod. How many in it?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "?", "r", 17]]}], ["There are 10. 1 rod is 1 ten.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}], ["2 rods: 10 and 10 more. How many?", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["path", "M1,22.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]], ["10 and 10 more is 20.", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["path", "M1,22.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]]}]], ["Keep counting in tens. Touch each one.", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 54, "30", "b", 17], ["t", 184, 180, "?", "r", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]], ["So count all 9 tens. Write the number.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 54, "30", "b", 17], ["t", 184, 180, "?", "r", 17]]}]], "write": [{"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}, [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [90]}], [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18], ["t", 188, 117, "60", "b", 18], ["t", 188, 138, "70", "b", 18], ["t", 188, 159, "80", "b", 18], ["t", 188, 180, "?", "r", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"]], "ask": [90]}], [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18], ["t", 188, 117, "60", "b", 18], ["t", 188, 138, "70", "b", 18], ["t", 188, 159, "80", "b", 18], ["t", 188, 180, "90", "b", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"]]}]]}
  }
 }

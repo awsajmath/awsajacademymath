@@ -18,7 +18,7 @@
   {"n": 16, "say": "Double the number to find Khadija's number.", "ask": "What is double 6?", "look_for": {"right": "No. Amir halved 6. Double 6 = 12, so Khadija's number is 12", "mistake": "Halves 6 like Amir and writes 3."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is double 6?", "look_for": {"right": "1: Draw 4 more cubes (8 in all). 4 + 4 = 8 · 2: No. Majid took away 2. Half of 12 = 6 · 3: No. Amir halved 6. Double 6 = 12, so Khadija's number is 12", "mistake": "Halves 6 like Amir and writes 3."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 9 + 9?", "look_for": {"right": "9 + 9 = 18, double 9 = 18", "mistake": "Writes 11, adding 2."}},
-  {"n": 19, "say": "Use double 2 to help you double 20.", "ask": "What is 20 + 20?", "look_for": {"right": "2 + 2 = 4, so 20 + 20 = 40 (double 20 = 40)", "mistake": "Writes 22, adding 2."}},
+  {"n": 19, "say": "Use double 4 to help you double 40.", "ask": "What is 40 + 40?", "look_for": {"right": "4 + 4 = 8, so 40 + 40 = 80 (double 40 = 80)", "mistake": "Writes 44, adding 4."}},
   {"n": 20, "say": "The second number is the same as the first.", "ask": "What is 6 + 6?", "look_for": {"right": "6 + 6 = 12", "mistake": "Writes 8, adding 2."}},
   {"n": 21, "say": "Put one in each box, then go again.", "ask": "How many are in each box?", "look_for": {"right": "4 in each box. 8 ÷ 2 = 4", "mistake": "Writes 6, taking away 2."}},
   {"n": 22, "say": "Count only one box for the answer.", "ask": "What is half of 16?", "look_for": {"right": "8", "mistake": "Writes 14, taking away 2."}},

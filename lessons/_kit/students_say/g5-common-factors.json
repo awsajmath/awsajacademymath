@@ -30,6 +30,7 @@
   "387e0a1a36": "A *factor* divides / with no remainder. | 7 × [3] = 21. / So 7 is a factor: [yes].",
   "feb214f0f7": "The *greatest common factor* / is the greatest / that divides both. | Common: [1, 2, 3, 4, 6, 12]. / The greatest is [12].",
   "3abf93365a": "*Factors* come in pairs. / [1 × 24], [2 × 12], / [3 × 8], [4 × 6]. | The factors of 24 / are [1, 2, 3, 4], / [6, 8, 12] and [24].",
-  "2d640febf0": "A *common factor* / is a factor / of both numbers. | [6] is a factor of 60, / not of 20. / I circle [c]."
+  "2d640febf0": "A *common factor* / is a factor / of both numbers. | [6] is a factor of 60, / not of 20. / I circle [c].",
+  "0c5a5de1f6": "2 is a *factor* / of every even number. / 8 = 2 × 4 and 10 = 2 × 5. | 2 is always / a common factor: [yes]."
  }
 }

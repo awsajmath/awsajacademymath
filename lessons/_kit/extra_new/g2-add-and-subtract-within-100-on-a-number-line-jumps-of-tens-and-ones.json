@@ -1,0 +1,982 @@
+{
+ "id": "G2_Add_and_subtract_on_a_number_line",
+ "module": "g2_add_subtract_number_line",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Write the number sentence for these jumps.\", svg=ones_line(50, 80, jumps=hops(77, [-10, -10, -1, -1, -1]), dots=[77], draw=True, W=440, fs=24),\n work=frame(f'{BOX} − {BOX} = {BOX}'), a=\"77 − 23 = 54\",\n notes=\"ASK: 'Which way are the jumps going?' (Back, so minus.) 'How many tens? Ones?' (2 tens, 3 ones: 23.) 'Where did we land?' (54.) Cold call the sentence: 77 − 23 = 54.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;labels&quot;: [50, 60, 70, 77, 80], &quot;marks&quot;: [77], &quot;jumps&quot;: [[77, 67, &quot;\\u221210&quot;], [67, 57, &quot;\\u221210&quot;], [57, 56, &quot;\\u22121&quot;], [56, 55, &quot;\\u22121&quot;], [55, 54, &quot;\\u22121&quot;]], &quot;answer&quot;: 54}]\"></div><h4>Introduce</h4><p>In this problem we read the jumps and write the number sentence.</p><h4>Teaching point</h4><p>Read backward jumps as a subtraction sentence: 2 big jumps and 3 small jumps are 23.</p><h4>How to do it</h4><ol><li>Find the dot: 77.</li><li>The jumps go back, so it is minus.</li><li>Count: 2 big jumps, 3 small jumps: 23.</li><li>Read where it lands: 54.</li></ol><h4>Teacher words</h4><p>“Which way are the jumps going? So + or −?”</p><h4>Students say</h4><p>“The jumps go back, so I subtract. 2 tens and 3 ones is 23. 77 − 23 = 54.”</p><h4>ELL access</h4><p>Students say: “The jumps go *back*, / so I subtract. / 2 tens and 3 ones is 23. | 77 − [23] = [54].”</p><h4>Tier 2-3 access</h4><p>Fewer: count the big jumps only first (20). Then the small jumps.</p><h4>Watch for</h4><p>Writing 77 + 23. Response: “Look at the arrows: they point back.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: [50, 54, 77, 80], &quot;jumps&quot;: [[77, 67, &quot;\\u221210&quot;], [67, 57, &quot;\\u221210&quot;], [57, 56, &quot;\\u22121&quot;], [56, 55, &quot;\\u22121&quot;], [55, 54, &quot;\\u22121&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the start number with rods and cubes.</li><li>Take away 1 rod for each big jump.</li><li>Take away 1 cube for each small jump.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to where the jumps start.</li><li>Count the big jumps back.</li><li>Count the small jumps back.</li><li>Write the number sentence.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;labels&quot;: [50, 60, 70, 80]}]\"></div><h5>Teacher words</h5><p>“Big jumps are tens. Small jumps are ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;labels&quot;: [50, 60, 70, 77, 80], &quot;marks&quot;: [77], &quot;jumps&quot;: [[77, 67, &quot;\\u221210&quot;], [67, 57, &quot;\\u221210&quot;], [57, 56, &quot;\\u22121&quot;], [56, 55, &quot;\\u22121&quot;], [55, 54, &quot;\\u22121&quot;]], &quot;answer&quot;: 54}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 77, &quot;b&quot;: 23, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [54, 55, 56, 57, 67, 77], &quot;window&quot;: [51, 80]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [56, 57, 58], &quot;answer&quot;: 57, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;57 \\u2212 ___ = ....&quot;, &quot;choices&quot;: [21, 22, 23], &quot;answer&quot;: 22, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;57 \\u2212 22 = ___.&quot;, &quot;choices&quot;: [34, 35, 36], &quot;answer&quot;: 35, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says it (or holds up the number cards): 77 \\u2212 23 = 54&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;labels&quot;: [50, 60, 70, 77, 80], &quot;marks&quot;: [77], &quot;jumps&quot;: [[77, 67, &quot;\\u221210&quot;], [67, 57, &quot;\\u221210&quot;], [57, 56, &quot;\\u22121&quot;], [56, 55, &quot;\\u22121&quot;], [55, 54, &quot;\\u22121&quot;]], &quot;answer&quot;: 54}, &quot;choices&quot;: [53, 54, 55], &quot;answer&quot;: 54, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number sentence for the jumps.",
+    "steps": [
+     "Start at 77. The jumps go back. Use −.",
+     "2 jumps of 10 are 20. 3 jumps of 1 are 3.",
+     "Take away 20 + 3 = 23.",
+     "So 77 − 23 = 54."
+    ],
+    "why": "Jumps back mean subtract. The last number is where we land.",
+    "say": [
+     "Start at 77.",
+     "Jump back 23.",
+     "77 − 23 = 54."
+    ],
+    "answer": "The number sentence is 77 − 23 = 54.",
+    "pic": {
+     "make": [
+      [
+       "The dot is on 77. Build 77: 7 rods and 7 cubes.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           7,
+           7,
+           {
+            "lab": "77"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The 2 big jumps go back 10 and 10. Take away 2 rods.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           7,
+           7,
+           {
+            "x": [
+             0,
+             2,
+             0
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The 3 small jumps go back 1, 1 and 1. Take away 3 cubes. Count what is left.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           7,
+           7,
+           {
+            "x": [
+             0,
+             2,
+             0
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Find the dot. Count back from 80: 79, 78, 77. The start is 77.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          368.8,
+          156,
+          "77",
+          "o",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         440,
+         186
+        ]
+       }
+      ],
+      [
+       "The jumps go back, to the left. This is taking away.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          368.8,
+          156,
+          "77",
+          "o",
+          22
+         ],
+         [
+          "arrow",
+          330,
+          154,
+          150,
+          154,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         440,
+         186
+        ]
+       }
+      ],
+      [
+       "Count the big jumps: 10, 20. Then count the small jumps: 1, 2, 3.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           368.8,
+           156,
+           "77",
+           "o",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          440,
+          186
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 + 10 = 20",
+          "1 + 1 + 1 = 3"
+         ]
+        }
+       ]
+      ],
+      [
+       "Look where the last jump lands. Count on from 50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          368.8,
+          156,
+          "77",
+          "o",
+          22
+         ],
+         [
+          "t",
+          83.6,
+          166,
+          "?",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         440,
+         186
+        ]
+       }
+      ],
+      [
+       "So write the start, the take away sign, all the jumps together and the landing number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           368.8,
+           156,
+           "77",
+           "o",
+           22
+          ],
+          [
+           "t",
+           83.6,
+           166,
+           "?",
+           "r",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          440,
+          186
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? − ? = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1rut5x8"
+    },
+    "fill": [
+     "54",
+     "77",
+     "23",
+     "54"
+    ]
+   },
+   "g3": {
+    "say": "Look at where the jumps start and which way they go.",
+    "ask": "What number sentence do the jumps show?",
+    "right": "77 − 23 = 54",
+    "mistake": "Writes 77 + 23 = 100: misses that the jumps go back."
+   },
+   "materials": "7 base 10 rods, 7 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Lulwa has 61 riyals. Lulwa gets 30 riyals more. Draw the jumps.\", svg=half_line(60, 100, 61),\n work=frame(f'61 + 30 = {BOX} riyals'), a=\"3 jumps of 10: 71, 81, 91 · 61 + 30 = 91 riyals\",\n notes=\"ASK: 'Does Lulwa get more or less money?' (More, so add, jump forwards.) '30 is 3 tens and 0 ones.' Jump 71, 81, 91. SAY: 'Lulwa has 91 riyals.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100, &quot;labels&quot;: [60, 61, 70, 80, 90, 100], &quot;marks&quot;: [61], &quot;jumps&quot;: [[61, 71, &quot;+10&quot;], [71, 81, &quot;+10&quot;], [81, 91, &quot;+10&quot;]], &quot;answer&quot;: 91}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10, 10, 10], &quot;coins&quot;: [], &quot;price&quot;: &quot;QR 61&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find how many riyals Lulwa has now.</p><h4>Teaching point</h4><p>A money story is an addition on the line: Lulwa gets more, so we jump forwards.</p><h4>How to do it</h4><ol><li>Put together: add, jump forwards.</li><li>30 = 3 tens.</li><li>Draw 3 big jumps: 71, 81, 91.</li><li>Write 91 riyals.</li></ol><h4>Teacher words</h4><p>“Does Lulwa get more or less money? So forwards or backwards?”</p><h4>Students say</h4><p>“Lulwa gets more: I jump forwards. 30 is 3 tens. 71, 81, 91. Lulwa has 91 riyals.”</p><h4>ELL access</h4><p>Students say: “Lulwa gets more: / I jump *forwards*. / 30 is 3 tens. | [71], [81], [91]. / Lulwa has [91] riyals.”</p><h4>Tier 2-3 access</h4><p>Smaller: 61 + 10 first (71). Then 61 + 30.</p><h4>Watch for</h4><p>Drawing 30 small jumps. Response: “30 riyals is 3 tens: 3 big jumps.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100, &quot;step&quot;: 1, &quot;labels&quot;: [60, 61, 91, 100], &quot;jumps&quot;: [[61, 71, &quot;+10&quot;], [71, 81, &quot;+10&quot;], [81, 91, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10, 10, 10], &quot;coins&quot;: [], &quot;price&quot;: &quot;QR 61&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 61 riyals with play bills: 6 tens and 1 one.</li><li>Add 30 riyals in ten-riyal bills.</li><li>Count on in tens from 61.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;bills&quot;: [10, 10, 10, 10, 10, 10, 1], &quot;k&quot;: &quot;coins&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 61 on the line.</li><li>Jump 10 for each ten in 30.</li><li>Write the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 60, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [60, 61, 70, 80, 90, 100], &quot;marks&quot;: [61], &quot;to&quot;: 100}]\"></div><h5>Teacher words</h5><p>“Put together: add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100, &quot;labels&quot;: [60, 61, 70, 80, 90, 100], &quot;marks&quot;: [61], &quot;jumps&quot;: [[61, 71, &quot;+10&quot;], [71, 81, &quot;+10&quot;], [81, 91, &quot;+10&quot;]], &quot;answer&quot;: 91}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 61, &quot;b&quot;: 30, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [61, 71, 81, 91], &quot;window&quot;: [61, 100]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 61 + 30 with your number cards.&quot;, &quot;choices&quot;: [90, 91, 92], &quot;answer&quot;: 91, &quot;correct_when&quot;: &quot;Shows 91 (the number cards): 3 jumps of 10: 71, 81, 91 \\u00b7 61 + 30 = 91 riyals&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100, &quot;labels&quot;: [60, 61, 70, 80, 90, 100], &quot;marks&quot;: [61], &quot;jumps&quot;: [[61, 71, &quot;+10&quot;], [71, 81, &quot;+10&quot;], [81, 91, &quot;+10&quot;]], &quot;answer&quot;: 91}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many riyals Lulwa has now.",
+    "steps": [
+     "Lulwa has 61 riyals and gets 30 more. Add.",
+     "30 is 3 tens.",
+     "Jump on 10 from 61 to 71. Then jump on 10 two more times.",
+     "So 61 + 30 = 91. Lulwa has 91 riyals."
+    ],
+    "why": "Lulwa gets more, and we jump forward. Only the tens change.",
+    "say": [
+     "30 is 3 tens.",
+     "61, 71, 81, 91.",
+     "Lulwa has 91 riyals."
+    ],
+    "answer": "Lulwa has 91 riyals now.",
+    "pic": {
+     "make": [
+      [
+       "Put out 61 riyals: QR 50, QR 10 and QR 1.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n50",
+           "n10",
+           "n1"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Lulwa gets 30 riyals more. That is 3 notes of QR 10. Add the first QR 10.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n50",
+           "n10",
+           "n1",
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now there are 71 riyals. Add the other 2 notes of QR 10. Count all the money.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n50",
+           "n10",
+           "n1",
+           "n10"
+          ],
+          {
+           "q": 1
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 61 and 30.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "mon",
+            [
+             "n50",
+             "n10",
+             "n1"
+            ],
+            {
+             "lab": "61 riyals"
+            }
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10"
+            ],
+            {
+             "lab": "30 riyals more"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           43.3,
+           140,
+           "61",
+           "o",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          -10,
+          440,
+          170
+         ]
+        }
+       ]
+      ],
+      [
+       "Lulwa gets more. Start at 61 and jump forward.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "mon",
+            [
+             "n50",
+             "n10",
+             "n1"
+            ],
+            {
+             "lab": "61 riyals"
+            }
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10"
+            ],
+            {
+             "lab": "30 riyals more"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           43.3,
+           140,
+           "61",
+           "o",
+           22
+          ],
+          [
+           "arrow",
+           74.3,
+           140,
+           174.3,
+           140,
+           "g"
+          ]
+         ],
+         "crop": [
+          0,
+          -10,
+          440,
+          170
+         ]
+        }
+       ]
+      ],
+      [
+       "30 is 3 tens. Draw the first jump of 10. It lands on 71.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "mon",
+            [
+             "n50",
+             "n10",
+             "n1"
+            ],
+            {
+             "lab": "61 riyals"
+            }
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10"
+            ],
+            {
+             "lab": "30 riyals more"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           43.3,
+           140,
+           "61",
+           "o",
+           22
+          ],
+          [
+           "path",
+           "M43.3,68 Q89.8,12 136.3,68",
+           "g"
+          ],
+          [
+           "path",
+           "M125.3,59 L136.3,68 L138.3,55",
+           "g"
+          ],
+          [
+           "t",
+           89.8,
+           27,
+           "+10",
+           "g",
+           20
+          ],
+          [
+           "t",
+           136.3,
+           140,
+           "71",
+           "o",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          -10,
+          440,
+          170
+         ]
+        }
+       ]
+      ],
+      [
+       "So draw 2 more jumps of 10. Write how many riyals.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "mon",
+            [
+             "n50",
+             "n10",
+             "n1"
+            ],
+            {
+             "lab": "61 riyals"
+            }
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10"
+            ],
+            {
+             "lab": "30 riyals more"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M43.3,68 Q89.8,12 136.3,68",
+           "g"
+          ],
+          [
+           "path",
+           "M125.3,59 L136.3,68 L138.3,55",
+           "g"
+          ],
+          [
+           "t",
+           89.8,
+           27,
+           "+10",
+           "g",
+           20
+          ],
+          [
+           "t",
+           43.3,
+           140,
+           "61",
+           "o",
+           22
+          ],
+          [
+           "t",
+           136.3,
+           140,
+           "71",
+           "o",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          -10,
+          440,
+          170
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n50",
+            "n10",
+            "n1"
+           ],
+           {
+            "lab": "61 riyals"
+           }
+          ],
+          [
+           "mon",
+           [
+            "n10",
+            "n10",
+            "n10"
+           ],
+           {
+            "lab": "30 riyals more"
+           }
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          43.3,
+          140,
+          "61",
+          "o",
+          22
+         ],
+         [
+          "arrow",
+          74.3,
+          140,
+          174.3,
+          140,
+          "g"
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         440,
+         170
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n50",
+            "n10",
+            "n1"
+           ],
+           {
+            "lab": "61 riyals"
+           }
+          ],
+          [
+           "mon",
+           [
+            "n10",
+            "n10",
+            "n10"
+           ],
+           {
+            "lab": "30 riyals more"
+           }
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          43.3,
+          140,
+          "61",
+          "o",
+          22
+         ],
+         [
+          "path",
+          "M43.3,68 Q89.8,12 136.3,68",
+          "g"
+         ],
+         [
+          "path",
+          "M125.3,59 L136.3,68 L138.3,55",
+          "g"
+         ],
+         [
+          "t",
+          89.8,
+          27,
+          "+10",
+          "g",
+          20
+         ],
+         [
+          "t",
+          136.3,
+          140,
+          "71",
+          "o",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         440,
+         170
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n50",
+            "n10",
+            "n1"
+           ],
+           {
+            "lab": "61 riyals"
+           }
+          ],
+          [
+           "mon",
+           [
+            "n10",
+            "n10",
+            "n10"
+           ],
+           {
+            "lab": "30 riyals more"
+           }
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          43.3,
+          140,
+          "61",
+          "o",
+          22
+         ],
+         [
+          "path",
+          "M43.3,68 Q89.8,12 136.3,68",
+          "g"
+         ],
+         [
+          "path",
+          "M125.3,59 L136.3,68 L138.3,55",
+          "g"
+         ],
+         [
+          "t",
+          89.8,
+          27,
+          "+10",
+          "g",
+          20
+         ],
+         [
+          "t",
+          136.3,
+          140,
+          "71",
+          "o",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         440,
+         170
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n50",
+            "n10",
+            "n1"
+           ],
+           {
+            "lab": "61 riyals"
+           }
+          ],
+          [
+           "mon",
+           [
+            "n10",
+            "n10",
+            "n10"
+           ],
+           {
+            "lab": "30 riyals more"
+           }
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M43.3,68 Q89.8,12 136.3,68",
+          "g"
+         ],
+         [
+          "path",
+          "M125.3,59 L136.3,68 L138.3,55",
+          "g"
+         ],
+         [
+          "t",
+          89.8,
+          27,
+          "+10",
+          "g",
+          20
+         ],
+         [
+          "t",
+          43.3,
+          140,
+          "61",
+          "o",
+          22
+         ],
+         [
+          "t",
+          136.3,
+          140,
+          "71",
+          "o",
+          22
+         ],
+         [
+          "path",
+          "M136.3,68 Q182.8,12 229.3,68",
+          "g"
+         ],
+         [
+          "path",
+          "M218.3,59 L229.3,68 L231.3,55",
+          "g"
+         ],
+         [
+          "t",
+          182.8,
+          27,
+          "+10",
+          "g",
+          20
+         ],
+         [
+          "t",
+          229.3,
+          140,
+          "81",
+          "o",
+          22
+         ],
+         [
+          "path",
+          "M229.3,68 Q275.8,12 322.3,68",
+          "g"
+         ],
+         [
+          "path",
+          "M311.3,59 L322.3,68 L324.3,55",
+          "g"
+         ],
+         [
+          "t",
+          275.8,
+          27,
+          "+10",
+          "g",
+          20
+         ],
+         [
+          "t",
+          322.3,
+          140,
+          "91",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         440,
+         170
+        ]
+       }
+      ]
+     ],
+     "fp": "2avf8y"
+    }
+   },
+   "g3": {
+    "say": "Lulwa gets 3 tens, so we draw 3 jumps of 10.",
+    "ask": "How many riyals does Lulwa have now?",
+    "right": "3 jumps of 10: 71, 81, 91 · 61 + 30 = 91 riyals",
+    "mistake": "Drawing 30 small jumps."
+   },
+   "materials": "9 QR 10 notes, 1 QR 1 note"
+  }
+ ]
+}

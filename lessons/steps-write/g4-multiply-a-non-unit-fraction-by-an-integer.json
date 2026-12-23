@@ -547,5 +547,26 @@
    ]
   },
   "fill": ["9", "9", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the fraction equal to 2/5 × 4.",
+  "steps": [
+   "Draw 2/5 four times: 4 × 2 = 8 parts.",
+   "Every part is 1 fifth. The bottom number stays 5.",
+   "a) and c) are twentieths. Their parts are too small.",
+   "b) has only 3 groups of 2/5.",
+   "So 2/5 × 4 = 8/5. Circle d)."
+  ],
+  "why": "4 groups of 2 fifths is 8 fifths. The size of the parts does not change.",
+  "say": [
+   "4 times 2 is 8.",
+   "Fifths stay fifths."
+  ],
+  "answer": "d) 2/5 × 4 = 8/5.",
+  "pic": {"fp": "6fr7ae", "make": [["Take 2 fifths of a circle.", {"k": "frac", "items": [[2, 5, "2/5"]], "as": "circle"}], ["Make 4 groups of 2/5.", {"k": "frac", "items": [[2, 5, "2/5"], [2, 5, "2/5", "g"], [2, 5, "2/5", "p"], [2, 5, "2/5", "b"]], "as": "circle"}], ["Move the fifths together to fill whole circles. Count all the fifths.", {"k": "frac", "items": [[8, 5, "?"]], "as": "circle"}]], "see": [["Draw 2/5 four times in a row. Every part is 1 fifth.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "p"], [1, "1/5", "p"], [1, "1/5", "b"], [1, "1/5", "b"]], "under": [[0, 1, "2/5"], [2, 3, "2/5"], [4, 5, "2/5"], [6, 7, "2/5"]]}]}], ["Look at a) and c). They are twentieths. The parts are much smaller.", {"k": "bar", "rows": [{"lab": "2/5 × 4", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"]]}, {"lab": "a) 8/20", "parts": [[0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"], [0.25, "", "y"]]}, {"lab": "c) 2/20", "parts": [[0.25, "", "y"], [0.25, "", "y"]]}]}], ["Look at b). The parts are fifths. How many groups of 2/5 does it have?", {"k": "bar", "rows": [{"lab": "2/5 × 4", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"]]}, {"lab": "b) 6/5", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}], ["So count the fifths in 2/5 × 4. Circle the fraction that is equal.", [{"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "p"], [1, "1/5", "p"], [1, "1/5", "b"], [1, "1/5", "b"]], "top": "?"}]}, {"k": "cards", "items": ["a) 8/20", "b) 6/5", "c) 2/20", "d) 8/5"]}]]], "w": [0, 0, 1, 2, 3]},
+  "fill": [
+   "8/5"
+  ],
+  "ask": "Which is equal to 2/5 × 4? Circle it. // {a) 8/20|b) 6/5|c) 2/20|*d) 8/5}"
  }
 }

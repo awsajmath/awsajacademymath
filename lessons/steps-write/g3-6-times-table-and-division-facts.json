@@ -481,5 +481,23 @@
   ],
   "answer": "54 ÷ 6 = 9 and 54 ÷ 9 = 6.",
   "keep": [[{"k": "arr", "r": 6, "c": 9, "h": 210}, {"k": "eq", "rows": ["6 × 9 = 54"]}], [{"k": "line", "lo": 0, "hi": 54, "step": 6, "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"], [48, 54, "+6"], [0, 6, "1", "b"], [6, 12, "2", "b"], [12, 18, "3", "b"], [18, 24, "4", "b"], [24, 30, "5", "b"], [30, 36, "6", "b"], [36, 42, "7", "b"], [42, 48, "8", "b"], [48, 54, "9", "b"]], "h": 210}, {"k": "eq", "rows": ["54 ÷ 6 = 9"]}], [{"k": "line", "lo": 0, "hi": 54, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"], [36, 45, "5", "b"], [45, 54, "6", "b"]], "h": 210}, {"k": "eq", "rows": ["54 ÷ 9 = 6"]}], [{"k": "arr", "r": 6, "c": 9, "side": "6", "top": "9", "h": 210}, {"k": "eq", "rows": ["54 ÷ 6 = 9", "54 ÷ 9 = 6"]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: which numbers are multiples of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
+   "12, 30 and 42 are in the count. Multiples of 6.",
+   "27 and 51 are odd. Not multiples of 6.",
+   "26 is between 24 and 30. Not a multiple of 6.",
+   "So multiples of 6: 12, 42, 30. Not: 27, 26, 51."
+  ],
+  "why": "12, 42 and 30 are in the 6s count. 27, 26 and 51 are not.",
+  "say": [
+   "Count in 6s to 42.",
+   "12, 30 and 42 are multiples.",
+   "27, 26 and 51 are not."
+  ],
+  "answer": "The multiples of 6 are 12, 42 and 30, and 27, 26 and 51 are not.",
+  "pic": {"fp": "167il6l", "make": [["Take 12 counters. Make rows of 6. No counters are left over.", {"k": "arr", "r": 2, "c": 6}], ["Make groups of 6 with 27 counters. Then with 26 counters. Some are left over.", [{"k": "grp", "n": 4, "each": 6, "left": 3}, {"k": "grp", "n": 4, "each": 6, "left": 2}]], ["Take 51 counters. Make groups of 6. 3 are left over.", {"k": "grp", "n": 8, "each": 6, "left": 3}], ["Take 42 counters. Make rows of 6. Then take 30 counters. Are any left over?", [{"k": "arr", "r": 7, "c": 6}, {"k": "arr", "r": 5, "c": 6}]]], "see": [["Read the 6 cards. A multiple of 6 is a number in the 6s count.", {"k": "own", "crop": [-4, -4, 540, 72]}], ["Look at the 6s on the line. Find 12, 42 and 30. Are they on a mark?", [{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}]], ["Find 27 and 26. Are they on a mark or between 2 marks?", [{"k": "own", "marks": [["ring", 0, 0, 78, 60], ["ring", 168, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[26, "26", "p"], [27, "27", "p"]]}]], ["Find 51. Is it on a mark or between 2 marks?", [{"k": "own", "marks": [["ring", 336, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[51, "51", "p"]]}]], ["So write each number in the correct row of the table.", {"k": "own"}]], "write": [[{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}], [{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}], [{"k": "own", "marks": [["ring", 0, 0, 78, 60], ["ring", 336, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[27, "27", "p"], [51, "51", "p"]]}], [{"k": "own", "marks": [["ring", 168, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[26, "26", "p"]]}], {"k": "own", "marks": [["t", 263, 116, "12", "b", 34], ["t", 363, 116, "42", "b", 34], ["t", 463, 116, "30", "b", 34], ["t", 263, 186, "27", "b", 34], ["t", 363, 186, "26", "b", 34], ["t", 463, 186, "51", "b", 34]]}]}
  }
 }

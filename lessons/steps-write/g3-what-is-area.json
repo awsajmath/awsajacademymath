@@ -451,5 +451,38 @@
     ["So circle Yes or No. Use the two areas to explain.", [{"k": "own", "marks": [["t", 19, 19, "1", "n", 17], ["t", 49, 19, "2", "n", 17], ["t", 79, 19, "3", "n", 17], ["t", 109, 19, "4", "n", 17], ["t", 139, 19, "5", "n", 17], ["t", 169, 19, "6", "n", 17], ["t", 199, 19, "7", "n", 17], ["t", 273, 19, "1", "n", 17], ["t", 303, 19, "2", "n", 17], ["t", 333, 19, "3", "n", 17], ["t", 273, 49, "4", "n", 17], ["t", 303, 49, "5", "n", 17], ["t", 333, 49, "6", "n", 17], ["t", 273, 79, "7", "n", 17], ["t", 303, 79, "8", "n", 17], ["t", 333, 79, "9", "n", 17]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the shape with an area of 7 square units.",
+  "steps": [
+   "a: count the squares: 5 square units. No.",
+   "b: 2 rows of 4. Count in 4s: 4, 8 square units. No.",
+   "c: count each row: 4 + 3 = 7 square units. Yes.",
+   "d: 3 rows of 2. Count in 2s: 2, 4, 6 square units. No.",
+   "So circle c."
+  ],
+  "why": "We count the squares in each shape and check if it is 7.",
+  "say": [
+   "Count each shape.",
+   "Is it 7?",
+   "I circle c."
+  ],
+  "answer": "c has an area of 7 square units."
+ },
+ "youdo-9": {
+  "goal": "We find: each area, then <, > or =.",
+  "steps": [
+   "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12. A is 12 square units.",
+   "Shape B: 2 rows of 5. Count in 5s: 5, 10. B is 10 square units.",
+   "So 12 > 10. Write A > B."
+  ],
+  "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
+  "say": [
+   "Find each area.",
+   "Compare the 2 numbers.",
+   "A > B."
+  ],
+  "answer": "A > B (12 > 10).",
+  "ask": "Find each area. Then write <, > or =. // A = [12] square units. B = [10] square units. A [>] B"
  }
 }

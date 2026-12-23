@@ -1,0 +1,589 @@
+{
+ "id": "G2_Reasoning_about_multiplication",
+ "module": "g2_reasoning_about_multiplication",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(wide=True, prompt=\"Write a number to make it true. Draw it.\",\n             svg=roomy(compare(array(4, 6, r=10, gap=27), \"4 groups of 6\", draw_box(200, 119), \"? groups of 6\", gap=60)),\n             work=f'<p class=\"frame\">4 × 6 &gt; 6 × {BOX}</p>', a=\"0, 1, 2 or 3 (any number less than 4)\",\n             notes=\"SAY: '4 × 6 is 4 groups of 6. 6 × ___ is ___ groups of 6. It must be fewer groups.' Students draw fewer rows of 6 in the box. Collect answers: 3, 2, 1, 0. ASK: 'Can it be 4?' (No: then they are equal.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6, &quot;upTo&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we find a number that makes it true.</p><h4>Teaching point</h4><p>Reason to fill a missing number: fewer groups of 6.</p><h4>How to do it</h4><ol><li>Same factor: 6.</li><li>I need fewer than 4 groups.</li><li>4 × 6 &gt; 6 × 3.</li><li>0, 1, 2 or 3 makes it true.</li></ol><h4>Teacher words</h4><p>“4 groups of 6. How many groups of 6 is less?”</p><h4>Students say</h4><p>“Same factor: 6. I need fewer than 4 groups. 4 × 6 &gt; 6 × 3. 0, 1, 2 or 3 makes it true.”</p><h4>ELL access</h4><p>Students say: “*Same factor*: 6. / I need fewer / than 4 groups. | 4 × 6 &gt; 6 × [3]. / [0], [1], [2] or [3] / makes it true.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 3 or 5? Ask, is it fewer than 4 groups of 6?</p><h4>Watch for</h4><p>Writing 5 or more. Response: “Is 5 groups of 6 more or less than 4 groups of 6?”</p><h4>This shows</h4><p>Whether students use structure, not just facts. Skip if overloaded.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 4 cube sticks of 6.</li><li>Make another number of sticks of 6.</li><li>Compare the 2 sets.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the 4 rows of 6 on the slide.</li><li>Draw rows of 6 in the box.</li><li>Check that 4 rows of 6 is more.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“6 × ___ must be fewer groups of 6 than 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6, &quot;upTo&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters in an array to show write a number to make it true.&quot;, &quot;correct_when&quot;: &quot;Builds it: 0, 1, 2 or 3 (any number less than 4)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number to make 4 × 6 > 6 × ? true.",
+    "steps": [
+     "Same factor: 6.",
+     "4 × 6 is 4 groups of 6. We need fewer than 4 groups.",
+     "Try 3: 6 × 3 = 18. 24 is more than 18.",
+     "So 4 × 6 > 6 × 3. 0, 1, 2 or 3 makes it true."
+    ],
+    "why": "Any number less than 4 gives fewer than 4 sixes.",
+    "say": [
+     "Same factor: 6.",
+     "Fewer than 4 groups.",
+     "0, 1, 2 or 3."
+    ],
+    "answer": "0, 1, 2 or 3 (any number less than 4).",
+    "ask": "Write a number to make it true. Draw it. // 4 × 6 > 6 × [3]",
+    "pic": {
+     "fp": "jyq22h",
+     "first": true,
+     "make": [
+      [
+       "Make 4 rows of 6 counters.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 6
+       }
+      ],
+      [
+       "Make 4 rows of 6 again. The 2 sides are equal. Is one side more?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          287.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          103,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          103,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          103,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          103,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          103,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          103,
+          "b"
+         ],
+         [
+          "fill",
+          254,
+          134,
+          204,
+          40,
+          "w"
+         ],
+         [
+          "t",
+          355,
+          154,
+          "4 groups of 6",
+          "b",
+          27
+         ]
+        ]
+       }
+      ],
+      [
+       "Take rows away from the second side. Now which side is more?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          355,
+          62,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. Both sides have groups of 6.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "4 × 6 is 4 groups of 6. The sign > says this side is more.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,2 H188 V122 H4 Z",
+           "r"
+          ]
+         ],
+         "h": 250
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 × 6 > 6 × ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So draw fewer than 4 rows of 6 in the box. Write how many rows.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           355,
+           62,
+           "?",
+           "b",
+           30
+          ]
+         ],
+         "h": 250
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 × 6 > 6 × ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own"
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,2 H188 V122 H4 Z",
+          "r"
+         ]
+        ],
+        "h": 250
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "fewer than 4 groups"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          287.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          76,
+          "b"
+         ],
+         [
+          "fill",
+          254,
+          134,
+          204,
+          40,
+          "w"
+         ],
+         [
+          "t",
+          355,
+          154,
+          "3 groups of 6",
+          "b",
+          27
+         ]
+        ],
+        "h": 250
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "24 > 18"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          287.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          22,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          49,
+          "b"
+         ],
+         [
+          "dot",
+          287.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          314.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          341.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          368.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          395.5,
+          76,
+          "b"
+         ],
+         [
+          "dot",
+          422.5,
+          76,
+          "b"
+         ],
+         [
+          "fill",
+          254,
+          134,
+          204,
+          40,
+          "w"
+         ],
+         [
+          "t",
+          355,
+          154,
+          "3 groups of 6",
+          "b",
+          27
+         ]
+        ],
+        "h": 250
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 × 6 > 6 × 3"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Compare the groups of 6 on each side.",
+    "ask": "What number can go in the box?",
+    "right": "0, 1, 2 or 3 (any number less than 4)",
+    "mistake": "Writes 4: makes both sides equal, not greater."
+   },
+   "materials": "42 linking cubes"
+  }
+ ]
+}

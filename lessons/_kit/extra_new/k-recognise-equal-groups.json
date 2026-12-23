@@ -1,0 +1,803 @@
+{
+ "id": "K_Recognise_equal_groups",
+ "module": "k_recognise_equal_groups",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw 1 more counter to make the groups equal.\", svg=plates([4, 3, 4], s=40), a=\"Draw 1 on the plate with 3: 3 equal groups of 4.\", notes=\"Count: 4, 3, 4. The middle plate needs 1 more.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}]\"></div><h4>Introduce</h4><p>In this problem we make groups equal.</p><h4>Teaching point</h4><p>4, 3, 4: the middle plate needs 1 more.</p><h4>How to do it</h4><ol><li>Count each plate.</li><li>Find the plate with fewer.</li><li>Draw 1 more.</li></ol><h4>ELL access</h4><p>Students say: “*Equal* means the same / number in each group. | 4, 3, 4. / I draw [1] more. / [3] equal groups of [4].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 plates of 4 and 3 first. Ask, how many more? Then the 3 plates.</p><h4>Watch for</h4><p>Drawing on a plate with 4. Response: “Which plate has fewer?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 4, 3 and 4 counters on 3 plates.</li><li>Make a cube tower for each plate.</li><li>Find the short tower.</li><li>Add 1 cube to it.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 3, 4]}]\"></div><h5>Visual</h5><ol><li>Point to the 3 plates on the slide.</li><li>Count each plate.</li><li>Draw 1 more counter on the plate with fewer.</li></ol><h5>Teacher words</h5><p>“Add 1 to the plate with fewer. Now 3 equal groups of 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 3, 4]}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;mode&quot;: &quot;fair&quot;, &quot;start&quot;: [4, 3, 4], &quot;total&quot;: 11, &quot;groups&quot;: 3, &quot;item&quot;: &quot;counter&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put 1 more counter.&quot;, &quot;correct_when&quot;: &quot;Builds it: Draw 1 on the plate with 3: 3 equal groups of 4.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 3, 4]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: which plate needs 1 more.",
+    "steps": [
+     "Count each plate: 4, 3 and 4.",
+     "The middle plate has fewer.",
+     "Draw 1 more on the middle plate.",
+     "So 3 + 1 = 4. Now there are 3 equal groups of 4."
+    ],
+    "why": "Equal groups have the same number in each group.",
+    "say": [
+     "The middle plate has 3.",
+     "It needs 1 more.",
+     "Now each plate has 4."
+    ],
+    "answer": "Draw 1 counter on the plate with 3. Now there are 3 equal groups of 4.",
+    "pic": {
+     "fp": "182n6ej",
+     "make": [
+      [
+       "Put counters on 3 plates like this.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Line up plates 1 and 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "Plate 1",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Plate 3",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Line up plate 2. Which row is short?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "Plate 1",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Plate 2",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              3,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Plate 3",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 more counter in the empty place.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "Plate 1",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Plate 2",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              3,
+              "r"
+             ],
+             [
+              1,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Plate 3",
+            "k",
+            24
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the first plate. How many counters?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "path",
+          "M6,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "t",
+          70,
+          160,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 4 counters.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "path",
+          "M6,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "t",
+          70,
+          160,
+          "4",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count the other plates.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "path",
+          "M152,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "path",
+          "M298,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "t",
+          70,
+          160,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          216,
+          160,
+          "?",
+          "b",
+          30
+         ],
+         [
+          "t",
+          362,
+          160,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "We counted 4, 3 and 4.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "t",
+          70,
+          160,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          216,
+          160,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          362,
+          160,
+          "4",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Which plate has fewer? Point to it.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "path",
+          "M6,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "path",
+          "M152,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "path",
+          "M298,70 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0",
+          "b"
+         ],
+         [
+          "t",
+          70,
+          160,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          216,
+          160,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          362,
+          160,
+          "4",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw 1 more counter on that plate.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         432,
+         184
+        ],
+        "marks": [
+         [
+          "t",
+          70,
+          160,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          216,
+          160,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          362,
+          160,
+          "4",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        432,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         70,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         216,
+         160,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         362,
+         160,
+         "4",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        432,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         70,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         216,
+         160,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         362,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "ring",
+         147,
+         1,
+         138,
+         138
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        432,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         70,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         362,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "paint",
+         "M154,70 a62,62 0 1,0 124,0 a62,62 0 1,0 -124,0Z",
+         "w"
+        ],
+        [
+         "paint",
+         "M30.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M76.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M30.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M76.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M222.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M222.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M322.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M368.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M322.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M368.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "oval",
+         217,
+         71,
+         44,
+         44
+        ],
+        [
+         "t",
+         216,
+         160,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        432,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         70,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         362,
+         160,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "paint",
+         "M154,70 a62,62 0 1,0 124,0 a62,62 0 1,0 -124,0Z",
+         "w"
+        ],
+        [
+         "paint",
+         "M30.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M76.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M30.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M76.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M222.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M222.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M322.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M368.2,47 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M322.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M368.2,93 a16.8,16.8 0 1,0 33.6,0 a16.8,16.8 0 1,0 -33.6,0Z",
+         "r",
+         1
+        ],
+        [
+         "oval",
+         217,
+         71,
+         44,
+         44
+        ],
+        [
+         "t",
+         216,
+         160,
+         "4",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     "first": true
+    },
+    "ask": "Draw 1 more counter to make the groups equal."
+   },
+   "g3": {
+    "say": "Let's make the groups equal.",
+    "ask": "Where does the 1 more counter go?",
+    "right": "Draw 1 on the plate with 3: 3 equal groups of 4.",
+    "mistake": "Draws on a plate with 4: does not count each plate."
+   },
+   "materials": "11 counters, 12 linking cubes, 3 plates"
+  }
+ ]
+}

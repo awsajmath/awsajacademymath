@@ -558,5 +558,21 @@
     ["So can the 5 rows be equal? Circle Yes or No. Then circle why.", [{"k": "eq", "rows": ["5 rows of 2 = 10", "5 rows of 3 = 15"]}, {"k": "cards", "items": ["Yes", "No", "The rows are not equal.", "The rows are equal."], "w": 2}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: what mistake did Hamad make with 3 × 7 = 20?",
+  "steps": [
+   "An array needs equal rows.",
+   "Look at the rows: the last row has only 6.",
+   "The rows are not equal, so it is not 3 × 7.",
+   "So the mistake is: the rows are not equal. 3 × 7 = 21."
+  ],
+  "why": "3 equal rows of 7 make 21.",
+  "say": [
+   "An array needs equal rows.",
+   "The rows are not equal.",
+   "3 × 7 = 21."
+  ],
+  "answer": "The rows are not equal. 3 × 7 = 21."
  }
 }

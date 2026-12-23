@@ -624,5 +624,40 @@
   ],
   "answer": "3 tens and 7 ones is 37.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Lulwa right that 1/2 is more than 2/4?",
+  "steps": [
+   "Look at the 2 bars: same length.",
+   "1/2 is 1 big part. 2/4 is 2 small parts.",
+   "Look where the shaded parts end.",
+   "So they end at the same place: the same amount. Circle No."
+  ],
+  "why": "1 half part is bigger, but 2 fourths together cover the same amount.",
+  "say": [
+   "1 big part or 2 small parts.",
+   "1 half equals 2 fourths.",
+   "Lulwa is not right."
+  ],
+  "answer": "No. 1/2 and 2/4 are the same amount.",
+  "pic": {"fp": "1vxad30", "first": true, "make": [["Fold a paper strip into 4. Color 2 parts.", {"k": "frac", "items": [[2, 4, "2/4"]]}], ["Fold a same-size strip in half. Color 1 part.", {"k": "frac", "items": [[2, 4, "2/4"], [1, 2, "1/2"]]}], ["Look where the color ends. Is 1/2 more than 2/4?", [{"k": "frac", "items": [[2, 4, "2/4"], [1, 2, "1/2"]]}, {"k": "cards", "items": ["Yes", "No"]}]]], "see": [["Lulwa says 1/2 is more. Look at the 2 bars.", {"k": "own"}], ["Lulwa looks at 1 part in each bar. Which part is bigger?", {"k": "own", "marks": [["path", "M50 6H125V56H50Z", "r"], ["path", "M50 82H200V132H50Z", "r"]]}], ["But count the shaded parts. How many fourths are shaded?", {"k": "own", "marks": [["t", 87.5, 31, "1", "b", 26], ["t", 162.5, 31, "?", "b", 26], ["t", 125, 107, "1", "b", 26]]}], ["Follow the line down. Where does each shaded part end?", {"k": "own", "marks": [["line", 200, 2, 200, 136, "r"], ["arrow", 50, 69, 196, 69, "r"]]}], ["So is 1/2 more than 2/4? Circle Yes or No.", [{"k": "own", "marks": [["line", 200, 2, 200, 136, "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [{"k": "own"}, {"k": "own", "marks": [["t", 87.5, 31, "1", "b", 26], ["t", 162.5, 31, "2", "b", 26], ["t", 125, 107, "1", "b", 26]]}, {"k": "own", "marks": [["line", 200, 2, 200, 136, "r"], ["arrow", 50, 69, 196, 69, "r"]]}, [{"k": "own", "h": 220, "marks": [["line", 200, 2, 200, 136, "r"]]}, {"k": "eq", "rows": ["1/2 = 2/4"]}]]},
+  "ask": "Lulwa says: “1/2 is more than 2/4. The part is bigger.” // Is Lulwa right? {Yes|*No}"
+ },
+ "youdo-9": {
+  "goal": "We find: 2/4 of 24.",
+  "steps": [
+   "Share 24 into 4 equal groups: 6 in each.",
+   "2/4 means take 2 groups.",
+   "Count: 6, 12.",
+   "So 2/4 of 24 = 12."
+  ],
+  "why": "24 in 4 equal groups has 6 in each, and 2 groups is 6 + 6 = 12.",
+  "say": [
+   "24 in 4 equal groups.",
+   "Each group has 6.",
+   "2 fourths of 24",
+   "is 6 + 6 = 12."
+  ],
+  "answer": "2/4 of 24 = 12."
  }
 }

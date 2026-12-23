@@ -90,7 +90,91 @@
    "Thursday is before Friday."
   ],
   "answer": "Thursday comes before Friday.",
-  "keep": [{"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4}]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4, "now": 3}]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4, "now": 2}], ["t", "1 step back from Friday", "n", 26]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "Thursday", "Friday"], {"per": 4, "now": 2}], ["t", "Thursday comes before Friday.", "b", 30]]}]
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Tuesday",
+       "Wednesday",
+       "?",
+       "Friday"
+      ],
+      {
+       "per": 4
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Tuesday",
+       "Wednesday",
+       "?",
+       "Friday"
+      ],
+      {
+       "per": 4,
+       "now": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Tuesday",
+       "Wednesday",
+       "?",
+       "Friday"
+      ],
+      {
+       "per": 4,
+       "now": 2
+      }
+     ],
+     [
+      "t",
+      "1 step back from Friday",
+      "n",
+      26
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      {
+       "per": 4,
+       "now": 2
+      }
+     ],
+     [
+      "t",
+      "Thursday comes before Friday.",
+      "b",
+      30
+     ]
+    ]
+   }
+  ]
  },
  "warm-2": {
   "goal": "We find: the day after Monday.",
@@ -106,7 +190,91 @@
    "Tuesday is after Monday."
   ],
   "answer": "Tuesday comes after Monday.",
-  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4, "now": 2}], ["t", "1 step on from Monday", "n", 26]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday"], {"per": 4, "now": 2}], ["t", "Tuesday comes after Monday.", "b", 30]]}]
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Sunday",
+       "Monday",
+       "?",
+       "Wednesday"
+      ],
+      {
+       "per": 4
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Sunday",
+       "Monday",
+       "?",
+       "Wednesday"
+      ],
+      {
+       "per": 4,
+       "now": 1
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Sunday",
+       "Monday",
+       "?",
+       "Wednesday"
+      ],
+      {
+       "per": 4,
+       "now": 2
+      }
+     ],
+     [
+      "t",
+      "1 step on from Monday",
+      "n",
+      26
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday"
+      ],
+      {
+       "per": 4,
+       "now": 2
+      }
+     ],
+     [
+      "t",
+      "Tuesday comes after Monday.",
+      "b",
+      30
+     ]
+    ]
+   }
+  ]
  },
  "wedo-3": {
   "goal": "We decide: does a year have 10 months?",
@@ -168,7 +336,100 @@
    "May, June, July are between."
   ],
   "answer": "May, June and July are between April and August.",
-  "keep": [{"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August"], {"now": [0, 4]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August"], {"now": [1, 2, 3]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August", "September"], {"now": 5, "per": 3}]]}, {"k": "gk", "p": [["t", "April, May, June, July, August", "n", 28], ["t", "May, June and July are in the middle.", "b", 26], ["opt", ["May", "June", "July", "September"], {"per": 4}]]}]
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "April",
+       "May",
+       "June",
+       "July",
+       "August"
+      ],
+      {
+       "now": [
+        0,
+        4
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "April",
+       "May",
+       "June",
+       "July",
+       "August"
+      ],
+      {
+       "now": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "April",
+       "May",
+       "June",
+       "July",
+       "August",
+       "September"
+      ],
+      {
+       "now": 5,
+       "per": 3
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "t",
+      "April, May, June, July, August",
+      "n",
+      28
+     ],
+     [
+      "t",
+      "May, June and July are in the middle.",
+      "b",
+      26
+     ],
+     [
+      "opt",
+      [
+       "May",
+       "June",
+       "July",
+       "September"
+      ],
+      {
+       "per": 4
+      }
+     ]
+    ]
+   }
+  ]
  },
  "warm-1": {
   "goal": "We find: the number after 11.",
@@ -188,12 +449,102 @@
   "pic": {
    "fp": "1bg24kn",
    "see": [
-    ["Point to 9, 10, 11. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
-    ["Each jump is 1 more. Jump from 11.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
-    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+    [
+     "Point to 9, 10, 11. Say them.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        192,
+        60
+       ]
+      ]
+     }
+    ],
+    [
+     "Each jump is 1 more. Jump from 11.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -42,
+       264,
+       112
+      ],
+      "marks": [
+       [
+        "path",
+        "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        68.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        132.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "path",
+        "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10",
+        "g"
+       ],
+       [
+        "t",
+        196.0,
+        -26,
+        "1 more",
+        "g",
+        20
+       ],
+       [
+        "t",
+        228,
+        34,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So say the next number. Write it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        196,
+        4,
+        64,
+        60
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "box": ["12"]
+  "box": [
+   "12"
+  ]
  },
  "ido-0": {
   "goal": "We find: how many months are in a year.",
@@ -213,19 +564,483 @@
   "pic": {
    "fp": "13itq7f",
    "make": [
-    ["Take the month cards. Put January first.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["fill", 185, 1, 176, 72, "w"], ["fill", 369, 1, 176, 72, "w"], ["fill", 553, 1, 176, 72, "w"], ["fill", 1, 81, 176, 72, "w"], ["fill", 185, 81, 176, 72, "w"], ["fill", 369, 81, 176, 72, "w"], ["fill", 553, 81, 176, 72, "w"], ["fill", 1, 161, 176, 72, "w"], ["fill", 185, 161, 176, 72, "w"], ["fill", 369, 161, 176, 72, "w"], ["fill", 553, 161, 176, 72, "w"]]}],
-    ["Say the months in order. Put down each card.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["fill", 1, 161, 176, 72, "w"], ["fill", 185, 161, 176, 72, "w"], ["fill", 369, 161, 176, 72, "w"], ["fill", 553, 161, 176, 72, "w"]]}],
-    ["Touch each card one time. Count.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["t", 156, 10, "1", "r", 24], ["t", 340, 10, "2", "r", 24], ["t", 524, 10, "3", "r", 24], ["t", 708, 10, "4", "r", 24], ["t", 156, 90, "5", "r", 24], ["t", 340, 90, "6", "r", 24], ["t", 524, 90, "7", "r", 24], ["t", 708, 90, "8", "r", 24], ["t", 156, 170, "9", "r", 24], ["t", 340, 170, "10", "r", 24], ["t", 524, 170, "11", "r", 24], ["t", 718, 160, "?", "r", 24]]}]
+    [
+     "Take the month cards. Put January first.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "fill",
+        185,
+        1,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        369,
+        1,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        553,
+        1,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        1,
+        81,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        185,
+        81,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        369,
+        81,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        553,
+        81,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        1,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        185,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        369,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        553,
+        161,
+        176,
+        72,
+        "w"
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months in order. Put down each card.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "fill",
+        1,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        185,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        369,
+        161,
+        176,
+        72,
+        "w"
+       ],
+       [
+        "fill",
+        553,
+        161,
+        176,
+        72,
+        "w"
+       ]
+      ]
+     }
+    ],
+    [
+     "Touch each card one time. Count.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "t",
+        156,
+        10,
+        "1",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        10,
+        "2",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        10,
+        "3",
+        "r",
+        24
+       ],
+       [
+        "t",
+        708,
+        10,
+        "4",
+        "r",
+        24
+       ],
+       [
+        "t",
+        156,
+        90,
+        "5",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        90,
+        "6",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        90,
+        "7",
+        "r",
+        24
+       ],
+       [
+        "t",
+        708,
+        90,
+        "8",
+        "r",
+        24
+       ],
+       [
+        "t",
+        156,
+        170,
+        "9",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        170,
+        "10",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        170,
+        "11",
+        "r",
+        24
+       ],
+       [
+        "t",
+        718,
+        160,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the month cards. Point to January. It is first.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["ring", 1, 1, 176, 72]]}],
-    ["Count the top row. How many months?", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["path", "M1.0,1.0 h728.0 v72.0 h-728.0 Z", "b"], ["t", 156, 10, "1", "r", 24], ["t", 340, 10, "2", "r", 24], ["t", 524, 10, "3", "r", 24], ["t", 718, 0, "?", "r", 24]]}],
-    ["The top row has 4 months. Count on in the next row.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["path", "M1.0,81.0 h728.0 v72.0 h-728.0 Z", "b"], ["t", 708, 10, "4", "r", 24], ["t", 156, 90, "5", "r", 24], ["t", 340, 90, "6", "r", 24], ["t", 524, 90, "7", "r", 24], ["t", 718, 80, "?", "r", 24]]}],
-    ["2 rows make 8 months. Count on in the last row.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["path", "M1.0,161.0 h728.0 v72.0 h-728.0 Z", "b"], ["t", 708, 90, "8", "r", 24], ["t", 156, 170, "9", "r", 24], ["t", 340, 170, "10", "r", 24], ["t", 524, 170, "11", "r", 24], ["t", 718, 160, "?", "r", 24]]}],
-    ["So write the last number you say.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["t", 718, 160, "?", "r", 24]]}]
+    [
+     "Look at the month cards. Point to January. It is first.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        176,
+        72
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the top row. How many months?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "path",
+        "M1.0,1.0 h728.0 v72.0 h-728.0 Z",
+        "b"
+       ],
+       [
+        "t",
+        156,
+        10,
+        "1",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        10,
+        "2",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        10,
+        "3",
+        "r",
+        24
+       ],
+       [
+        "t",
+        718,
+        0,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "The top row has 4 months. Count on in the next row.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "path",
+        "M1.0,81.0 h728.0 v72.0 h-728.0 Z",
+        "b"
+       ],
+       [
+        "t",
+        708,
+        10,
+        "4",
+        "r",
+        24
+       ],
+       [
+        "t",
+        156,
+        90,
+        "5",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        90,
+        "6",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        90,
+        "7",
+        "r",
+        24
+       ],
+       [
+        "t",
+        718,
+        80,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "2 rows make 8 months. Count on in the last row.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "path",
+        "M1.0,161.0 h728.0 v72.0 h-728.0 Z",
+        "b"
+       ],
+       [
+        "t",
+        708,
+        90,
+        "8",
+        "r",
+        24
+       ],
+       [
+        "t",
+        156,
+        170,
+        "9",
+        "r",
+        24
+       ],
+       [
+        "t",
+        340,
+        170,
+        "10",
+        "r",
+        24
+       ],
+       [
+        "t",
+        524,
+        170,
+        "11",
+        "r",
+        24
+       ],
+       [
+        "t",
+        718,
+        160,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the last number you say.",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -24,
+       762,
+       262
+      ],
+      "marks": [
+       [
+        "t",
+        718,
+        160,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["12"]
+  "fill": [
+   "12"
+  ]
  },
  "ido-1": {
   "goal": "We find: the month after April.",
@@ -244,19 +1059,259 @@
   "pic": {
    "fp": "eknl3y",
    "make": [
-    ["Put the month cards in order. Leave the ? card face down.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "?"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "?"], {"per": 4, "now": 4}]]}],
-    ["Hold up May. Hold up June. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "?"], {"per": 4, "now": 4}]]}, {"k": "cards", "items": ["May", "June"]}]]
+    [
+     "Put the month cards in order. Leave the ? card face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "?"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "?"
+        ],
+        {
+         "per": 4,
+         "now": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up May. Hold up June. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "?"
+         ],
+         {
+          "per": 4,
+          "now": 4
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "May",
+        "June"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to March, then April. We find the month after April.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after April?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "?"], {"per": 4, "now": 4}]]}]],
-    ["Try May. Say: March, April, May. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "May", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try June. Say: March, April, June. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "June", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["May", "June"]]]}]]
+    [
+     "Point to March, then April. We find the month after April.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after April?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         375,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         457,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "?"
+         ],
+         {
+          "per": 4,
+          "now": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try May. Say: March, April, May. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        375,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "May",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try June. Say: March, April, June. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        375,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "June",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         375,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         457,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "May",
+          "June"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["May", "May"]
+  "fill": [
+   "May",
+   "May"
+  ]
  },
  "wedo-0": {
   "goal": "We find: the missing month.",
@@ -275,22 +1330,389 @@
   "pic": {
    "fp": "12htppt",
    "make": [
-    ["Put the month cards in order. Leave the ? card face down.", {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card.", {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}],
-    ["Hold up February. Hold up April. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}, {"k": "cards", "items": ["February", "April"]}]]
+    [
+     "Put the month cards in order. Leave the ? card face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "?",
+         "March"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "?",
+         "March"
+        ],
+        {
+         "per": 4,
+         "now": 1
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up February. Hold up April. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "?",
+          "March"
+         ],
+         {
+          "per": 4,
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "February",
+        "April"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to January. Point to the empty card. Point to March.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after January?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}]],
-    ["Try February. Say: January, February, March. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "February", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try April. Say: January, April, March. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "April", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["February", "April"]]]}]]
+    [
+     "Point to January. Point to the empty card. Point to March.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after January?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "?",
+          "March"
+         ],
+         {
+          "per": 4,
+          "now": 1
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try February. Say: January, February, March. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "February",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try April. Say: January, April, March. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "April",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the missing month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "February",
+          "April"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["February", "April"]]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "February", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}, {"k": "gk", "p": [["opt", [["February", "now"], "April"]]]}]
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "?",
+         "March"
+        ],
+        {
+         "per": 4,
+         "now": 1
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "?",
+         "March"
+        ],
+        {
+         "per": 4,
+         "now": 1
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "February",
+         "April"
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "February",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "February",
+          "now"
+         ],
+         "April"
+        ]
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -311,19 +1733,271 @@
   "pic": {
    "fp": "1fhgz5x",
    "make": [
-    ["Put the month cards in order. Leave the ? card face down.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August"], {"per": 4, "now": 5}]]}],
-    ["Hold up June. Hold up August. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August"], {"per": 4, "now": 5}]]}, {"k": "cards", "items": ["June", "August"]}]]
+    [
+     "Put the month cards in order. Leave the ? card face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July",
+         "August"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July",
+         "August"
+        ],
+        {
+         "per": 4,
+         "now": 5
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up June. Hold up August. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July",
+          "August"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "June",
+        "August"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to July, then August. We find the month before July.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after May?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August"], {"per": 4, "now": 5}]]}]],
-    ["Try June. Say: June, July, August. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "June", "b", 30], ["path", "M4.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try August. Say: August, July, August. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "August", "b", 30], ["path", "M4.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["June", "August"]]]}]]
+    [
+     "Point to July, then August. We find the month before July.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after May?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         7,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         89,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July",
+          "August"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try June. Say: June, July, August. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        7,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        89,
+        37,
+        "June",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M4.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try August. Say: August, July, August. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        7,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        89,
+        37,
+        "August",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M4.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         7,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         89,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "June",
+          "August"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["June", "June"]
+  "fill": [
+   "June",
+   "June"
+  ]
  },
  "wedo-2": {
   "goal": "We find: the day of 14 June.",
@@ -343,15 +2017,204 @@
   "pic": {
    "fp": "epp431",
    "make": [
-    ["Take a calendar page for June. Point to 14.", {"k": "own"}],
-    ["Put a counter on 14.", {"k": "own", "marks": [["path", "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 52, 133, "14", "k", 28]]}],
-    ["Slide the counter up. Stop at the day names.", {"k": "own", "marks": [["path", "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 52, 133, "14", "k", 28], ["arrow", 90, 162, 90, 64, "r"], ["path", "M4.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}]
+    [
+     "Take a calendar page for June. Point to 14.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put a counter on 14.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        52,
+        133,
+        "14",
+        "k",
+        28
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide the counter up. Stop at the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M49,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M44,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M39,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M34,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M29,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M24,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        52,
+        133,
+        "14",
+        "k",
+        28
+       ],
+       [
+        "arrow",
+        90,
+        162,
+        90,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the calendar. Find 14 June. It has a ring.", {"k": "own"}],
-    ["Put your finger on 14. Go up to the day names.", {"k": "own", "marks": [["arrow", 90, 162, 90, 64, "r"], ["path", "M4.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}],
-    ["Look at the first letters at the top. Find the same letters here.", [{"k": "own", "marks": [["arrow", 90, 162, 90, 64, "r"], ["path", "M4.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Sunday", "Monday", "Tuesday"]]]}]],
-    ["So circle the day.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Sunday", "Monday", "Tuesday"]]]}]]
+    [
+     "Look at the calendar. Find 14 June. It has a ring.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put your finger on 14. Go up to the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        90,
+        162,
+        90,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the first letters at the top. Find the same letters here.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         90,
+         162,
+         90,
+         64,
+         "r"
+        ],
+        [
+         "path",
+         "M4.0,54.0 h96.0 v114.0 h-96.0 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Sunday",
+          "Monday",
+          "Tuesday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the day.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Sunday",
+          "Monday",
+          "Tuesday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -372,19 +2235,255 @@
   "pic": {
    "fp": "1nfm21m",
    "make": [
-    ["Put the month cards in order. Leave the ? card face down.", {"k": "gk", "p": [["trk", ["January", "February", "March", "?"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "?"], {"per": 4, "now": 3}]]}],
-    ["Hold up April. Hold up January. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "February", "March", "?"], {"per": 4, "now": 3}]]}, {"k": "cards", "items": ["April", "January"]}]]
+    [
+     "Put the month cards in order. Leave the ? card face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "?"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "?"
+        ],
+        {
+         "per": 4,
+         "now": 3
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up April. Hold up January. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "?"
+         ],
+         {
+          "per": 4,
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "April",
+        "January"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to February, then March. We find the month after March.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after March?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "?"], {"per": 4, "now": 3}]]}]],
-    ["Try April. Say: February, March, April. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "April", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try January. Say: February, March, January. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "January", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["April", "January"]]]}]]
+    [
+     "Point to February, then March. We find the month after March.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after March?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         375,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         457,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "?"
+         ],
+         {
+          "per": 4,
+          "now": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try April. Say: February, March, April. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        375,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "April",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try January. Say: February, March, January. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        375,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "January",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M372.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "fill",
+         375,
+         7,
+         164,
+         60,
+         "w"
+        ],
+        [
+         "t",
+         457,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "April",
+          "January"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["April", "April"]
+  "fill": [
+   "April",
+   "April"
+  ]
  },
  "youdo-3": {
   "goal": "We find: the missing month.",
@@ -403,19 +2502,250 @@
   "pic": {
    "fp": "15cfalf",
    "make": [
-    ["Put the month cards in order. Leave the ? card face down.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July"], {"per": 4, "now": 5}]]}],
-    ["Hold up June. Hold up August. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July"], {"per": 4, "now": 5}]]}, {"k": "cards", "items": ["June", "August"]}]]
+    [
+     "Put the month cards in order. Leave the ? card face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July"
+        ],
+        {
+         "per": 4,
+         "now": 5
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up June. Hold up August. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "June",
+        "August"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to May. Point to the empty card. Point to July.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after May?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July"], {"per": 4, "now": 5}]]}]],
-    ["Try June. Say: May, June, July. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "June", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try August. Say: May, August, July. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "August", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["June", "August"]]]}]]
+    [
+     "Point to May. Point to the empty card. Point to July.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after May?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try June. Say: May, June, July. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "June",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try August. Say: May, August, July. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "August",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the missing month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "June",
+          "August"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["June"]
+  "fill": [
+   "June"
+  ]
  },
  "youdo-5": {
   "goal": "We find: how many days are in April.",
@@ -435,18 +2765,234 @@
   "pic": {
    "fp": "1cgk89f",
    "make": [
-    ["Take a calendar page for April. Put a finger on 1.", {"k": "own", "marks": [["path", "M190,94 h62 v50 h-62 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
-    ["Slide along the row. Say each number.", {"k": "own", "marks": [["path", "M190.0,94.0 h248.0 v50.0 h-248.0 Z", "b"], ["arrow", 200, 136, 430, 136, "r"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
-    ["Go to the next row. Keep going to the last number.", {"k": "own", "marks": [["path", "M4.0,294.0 h310.0 v50.0 h-310.0 Z", "b"], ["arrow", 14, 336, 305, 336, "r"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}]
+    [
+     "Take a calendar page for April. Put a finger on 1.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M190,94 h62 v50 h-62 Z",
+        "b"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide along the row. Say each number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M190.0,94.0 h248.0 v50.0 h-248.0 Z",
+        "b"
+       ],
+       [
+        "arrow",
+        200,
+        136,
+        430,
+        136,
+        "r"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Go to the next row. Keep going to the last number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,294.0 h310.0 v50.0 h-310.0 Z",
+        "b"
+       ],
+       [
+        "arrow",
+        14,
+        336,
+        305,
+        336,
+        "r"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the calendar. Read the month. Each number is a day.", {"k": "own", "marks": [["ring", 130, 8, 182, 46], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
-    ["Point to 1. It is the first day of April.", {"k": "own", "marks": [["path", "M190,94 h62 v50 h-62 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
-    ["Look at the last row. Read the numbers.", {"k": "own", "marks": [["path", "M4.0,294.0 h310.0 v50.0 h-310.0 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
-    ["So write the last number. It tells how many days.", {"k": "own", "marks": [["path", "M252,294 h62 v50 h-62 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}]
+    [
+     "Look at the calendar. Read the month. Each number is a day.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        130,
+        8,
+        182,
+        46
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Point to 1. It is the first day of April.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M190,94 h62 v50 h-62 Z",
+        "b"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the last row. Read the numbers.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,294.0 h310.0 v50.0 h-310.0 Z",
+        "b"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the last number. It tells how many days.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M252,294 h62 v50 h-62 Z",
+        "b"
+       ],
+       [
+        "fill",
+        254,
+        296,
+        58,
+        46,
+        "w"
+       ],
+       [
+        "t",
+        283,
+        319,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["30"]
+  "fill": [
+   "30"
+  ]
  },
  "youdo-7": {
   "goal": "We find: the day of 3 March.",
@@ -466,15 +3012,204 @@
   "pic": {
    "fp": "1uv7zao",
    "make": [
-    ["Take a calendar page for March. Point to 3.", {"k": "own"}],
-    ["Put a counter on 3.", {"k": "own", "marks": [["path", "M241,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M236,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M231,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M226,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M221,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M216,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 244, 133, "3", "k", 28]]}],
-    ["Slide the counter up. Stop at the day names.", {"k": "own", "marks": [["path", "M241,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M236,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M231,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M226,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M221,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M216,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 244, 133, "3", "k", 28], ["arrow", 282, 162, 282, 64, "r"], ["path", "M196.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}]
+    [
+     "Take a calendar page for March. Point to 3.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put a counter on 3.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M241,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M236,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M231,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M226,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M221,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M216,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        244,
+        133,
+        "3",
+        "k",
+        28
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide the counter up. Stop at the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M241,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M236,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M231,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M226,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M221,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M216,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        244,
+        133,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "arrow",
+        282,
+        162,
+        282,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M196.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the calendar. Find 3 March. It has a ring.", {"k": "own"}],
-    ["Put your finger on 3. Go up to the day names.", {"k": "own", "marks": [["arrow", 282, 162, 282, 64, "r"], ["path", "M196.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}],
-    ["Look at the first letters at the top. Find the same letters here.", [{"k": "own", "marks": [["arrow", 282, 162, 282, 64, "r"], ["path", "M196.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Monday", "Tuesday", "Wednesday"]]]}]],
-    ["So circle the day.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Monday", "Tuesday", "Wednesday"]]]}]]
+    [
+     "Look at the calendar. Find 3 March. It has a ring.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put your finger on 3. Go up to the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        282,
+        162,
+        282,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M196.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the first letters at the top. Find the same letters here.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         282,
+         162,
+         282,
+         64,
+         "r"
+        ],
+        [
+         "path",
+         "M196.0,54.0 h96.0 v114.0 h-96.0 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the day.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -495,22 +3230,443 @@
   "pic": {
    "fp": "15d52yk",
    "make": [
-    ["Put the month cards in order. Leave the ? cards face down.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4}]]}],
-    ["Say the months from January. Stop at the ? card after October.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}],
-    ["Hold up November. Hold up September. Which card goes there?", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}, {"k": "cards", "items": ["November", "September"]}]]
+    [
+     "Put the month cards in order. Leave the ? cards face down.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "June",
+         "July",
+         "August",
+         "?",
+         "October",
+         "?",
+         "December"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at the ? card after October.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "June",
+         "July",
+         "August",
+         "?",
+         "October",
+         "?",
+         "December"
+        ],
+        {
+         "per": 4,
+         "now": 10
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold up November. Hold up September. Which card goes there?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "?",
+          "October",
+          "?",
+          "December"
+         ],
+         {
+          "per": 4,
+          "now": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "November",
+        "September"
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Point to October. Point to the empty card. Point to December.", {"k": "own"}],
-    ["Say the months in order from January. What do you say after October?", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}]],
-    ["Try November. Say: October, November, December. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "November", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["Try September. Say: October, September, December. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "September", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
-    ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["November", "September"]]]}]]
+    [
+     "Point to October. Point to the empty card. Point to December.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Say the months in order from January. What do you say after October?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "?",
+          "October",
+          "?",
+          "December"
+         ],
+         {
+          "per": 4,
+          "now": 10
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Try November. Say: October, November, December. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "November",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try September. Say: October, September, December. Is this the order?",
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "September",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the missing month.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ],
+       "marks": [
+        [
+         "t",
+         273,
+         37,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "November",
+          "September"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["November", "September"]]]}],
-    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "November", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}, {"k": "gk", "p": [["opt", [["November", "now"], "September"]]]}]
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "June",
+         "July",
+         "August",
+         "?",
+         "October",
+         "?",
+         "December"
+        ],
+        {
+         "per": 4,
+         "now": 10
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "June",
+         "July",
+         "August",
+         "?",
+         "October",
+         "?",
+         "December"
+        ],
+        {
+         "per": 4,
+         "now": 10
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "t",
+        273,
+        37,
+        "?",
+        "b",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "November",
+         "September"
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ],
+      "marks": [
+       [
+        "fill",
+        191,
+        7,
+        164,
+        60,
+        "w"
+       ],
+       [
+        "t",
+        273,
+        37,
+        "November",
+        "b",
+        30
+       ],
+       [
+        "path",
+        "M188.0,4.0 h170.0 v66.0 h-170.0 Z",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         [
+          "November",
+          "now"
+         ],
+         "September"
+        ]
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -528,15 +3684,1274 @@
    "June comes after May."
   ],
   "answer": "June",
-  "keep": [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["April", "May", "?"], {"now": 2}], ["opt", [["June", ""], ["March", ""]]]]}, {"k": "gk", "p": [["trk", ["April", "May", "June"], {"now": 2}], ["opt", [["June", "now"], ["March", "dim"]]]]}],
-  "pic": {"fp": "3hak0h", "make": [
-    ["Put the month cards in order. Turn over 1 card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4}]]}],
-    ["Say the months from January. Stop at May.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 4}]]}],
-    ["Which card goes next, March or June? Try each one.", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 5}]]}, {"k": "cards", "items": ["March", "June"]}]]], "see": [
-    ["Point to April. Point to May. What comes after May?", {"k": "own", "marks": [["ring", 370, 2, 174, 70]], "crop": [-4, -2, 554, 80]}],
-    ["Try March. Say: April, May, March. Is this the order?", {"k": "own", "marks": [["fill", 376, 8, 162, 58, "w"], ["fill", 376, 8, 162, 58, "w"], ["t", 457, 37, "March", "b", 32]], "crop": [-4, -2, 554, 80]}],
-    ["Try June. Say: April, May, June. Is this the order?", {"k": "own", "marks": [["fill", 376, 8, 162, 58, "w"], ["fill", 376, 8, 162, 58, "w"], ["t", 457, 37, "June", "b", 32]], "crop": [-4, -2, 554, 80]}],
-    ["Check. Say the months in order. Go past May.", [{"k": "own", "crop": [-4, -2, 554, 80]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 5}]]}]],
-    ["So circle the month after May.", [{"k": "own", "crop": [-4, -2, 554, 80]}, {"k": "gk", "p": [["opt", ["March", "June"]]]}]]]}
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "January",
+       "February",
+       "March",
+       "April",
+       "May"
+      ],
+      {
+       "now": 4,
+       "per": 5
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "April",
+       "May",
+       "?"
+      ],
+      {
+       "now": 2
+      }
+     ],
+     [
+      "opt",
+      [
+       [
+        "June",
+        ""
+       ],
+       [
+        "March",
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "April",
+       "May",
+       "June"
+      ],
+      {
+       "now": 2
+      }
+     ],
+     [
+      "opt",
+      [
+       [
+        "June",
+        "now"
+       ],
+       [
+        "March",
+        "dim"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "pic": {
+   "fp": "3hak0h",
+   "make": [
+    [
+     "Put the month cards in order. Turn over 1 card.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July",
+         "August",
+         "September",
+         "October",
+         "November",
+         "December"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Say the months from January. Stop at May.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "January",
+         "February",
+         "March",
+         "April",
+         "May",
+         "?",
+         "July",
+         "August",
+         "September",
+         "October",
+         "November",
+         "December"
+        ],
+        {
+         "per": 4,
+         "now": 4
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Which card goes next, March or June? Try each one.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "March",
+        "June"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Point to April. Point to May. What comes after May?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        370,
+        2,
+        174,
+        70
+       ]
+      ],
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ]
+     }
+    ],
+    [
+     "Try March. Say: April, May, March. Is this the order?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        376,
+        8,
+        162,
+        58,
+        "w"
+       ],
+       [
+        "fill",
+        376,
+        8,
+        162,
+        58,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "March",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ]
+     }
+    ],
+    [
+     "Try June. Say: April, May, June. Is this the order?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        376,
+        8,
+        162,
+        58,
+        "w"
+       ],
+       [
+        "fill",
+        376,
+        8,
+        162,
+        58,
+        "w"
+       ],
+       [
+        "t",
+        457,
+        37,
+        "June",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       -4,
+       -2,
+       554,
+       80
+      ]
+     }
+    ],
+    [
+     "Check. Say the months in order. Go past May.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "?",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+         ],
+         {
+          "per": 4,
+          "now": 5
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the month after May.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        554,
+        80
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "March",
+          "June"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: does a year have 11 months?",
+  "steps": [
+   "Say the months from January to December.",
+   "Count them. November is 11.",
+   "December comes next. It is 12.",
+   "So circle False. A year has 12 months."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Count all the months.",
+   "11 is not enough."
+  ],
+  "answer": "False. A year has 12 months.",
+  "pic": {
+   "fp": "sddocj",
+   "first": true,
+   "make": [
+    [
+     "Put the month cards in order. Start with January.",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        " "
+       ],
+       [
+        "Feb",
+        " "
+       ],
+       [
+        "Mar",
+        " "
+       ],
+       [
+        "Apr",
+        " "
+       ],
+       [
+        "May",
+        " "
+       ],
+       [
+        "Jun",
+        " "
+       ],
+       [
+        "Jul",
+        " "
+       ],
+       [
+        "Aug",
+        " "
+       ],
+       [
+        "Sep",
+        " "
+       ],
+       [
+        "Oct",
+        " "
+       ],
+       [
+        "Nov",
+        " "
+       ],
+       [
+        "Dec",
+        " "
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the cards, 1 at a time.",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        "1"
+       ],
+       [
+        "Feb",
+        "2"
+       ],
+       [
+        "Mar",
+        "3"
+       ],
+       [
+        "Apr",
+        " "
+       ],
+       [
+        "May",
+        " "
+       ],
+       [
+        "Jun",
+        " "
+       ],
+       [
+        "Jul",
+        " "
+       ],
+       [
+        "Aug",
+        " "
+       ],
+       [
+        "Sep",
+        " "
+       ],
+       [
+        "Oct",
+        " "
+       ],
+       [
+        "Nov",
+        " "
+       ],
+       [
+        "Dec",
+        " "
+       ]
+      ]
+     }
+    ],
+    [
+     "Count to the last card. Is it Hamad's number, 11?",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        "1"
+       ],
+       [
+        "Feb",
+        "2"
+       ],
+       [
+        "Mar",
+        "3"
+       ],
+       [
+        "Apr",
+        "4"
+       ],
+       [
+        "May",
+        "5"
+       ],
+       [
+        "Jun",
+        "6"
+       ],
+       [
+        "Jul",
+        "7"
+       ],
+       [
+        "Aug",
+        "8"
+       ],
+       [
+        "Sep",
+        "9"
+       ],
+       [
+        "Oct",
+        "10"
+       ],
+       [
+        "Nov",
+        "11"
+       ],
+       [
+        "Dec",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Say the months from January to December.",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        " "
+       ],
+       [
+        "Feb",
+        " "
+       ],
+       [
+        "Mar",
+        " "
+       ],
+       [
+        "Apr",
+        " "
+       ],
+       [
+        "May",
+        " "
+       ],
+       [
+        "Jun",
+        " "
+       ],
+       [
+        "Jul",
+        " "
+       ],
+       [
+        "Aug",
+        " "
+       ],
+       [
+        "Sep",
+        " "
+       ],
+       [
+        "Oct",
+        " "
+       ],
+       [
+        "Nov",
+        " "
+       ],
+       [
+        "Dec",
+        " "
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the months. November is 11.",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        "1"
+       ],
+       [
+        "Feb",
+        "2"
+       ],
+       [
+        "Mar",
+        "3"
+       ],
+       [
+        "Apr",
+        "4"
+       ],
+       [
+        "May",
+        "5"
+       ],
+       [
+        "Jun",
+        "6"
+       ],
+       [
+        "Jul",
+        "7"
+       ],
+       [
+        "Aug",
+        "8"
+       ],
+       [
+        "Sep",
+        "9"
+       ],
+       [
+        "Oct",
+        "10"
+       ],
+       [
+        "Nov",
+        "11"
+       ],
+       [
+        "Dec",
+        " "
+       ]
+      ],
+      "now": [
+       10
+      ]
+     }
+    ],
+    [
+     "Is November the last month? Look for 1 more.",
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        "1"
+       ],
+       [
+        "Feb",
+        "2"
+       ],
+       [
+        "Mar",
+        "3"
+       ],
+       [
+        "Apr",
+        "4"
+       ],
+       [
+        "May",
+        "5"
+       ],
+       [
+        "Jun",
+        "6"
+       ],
+       [
+        "Jul",
+        "7"
+       ],
+       [
+        "Aug",
+        "8"
+       ],
+       [
+        "Sep",
+        "9"
+       ],
+       [
+        "Oct",
+        "10"
+       ],
+       [
+        "Nov",
+        "11"
+       ],
+       [
+        "Dec",
+        "?"
+       ]
+      ],
+      "now": [
+       11
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write how many months.",
+     [
+      {
+       "k": "cards",
+       "w": 6,
+       "items": [
+        [
+         "Jan",
+         "1"
+        ],
+        [
+         "Feb",
+         "2"
+        ],
+        [
+         "Mar",
+         "3"
+        ],
+        [
+         "Apr",
+         "4"
+        ],
+        [
+         "May",
+         "5"
+        ],
+        [
+         "Jun",
+         "6"
+        ],
+        [
+         "Jul",
+         "7"
+        ],
+        [
+         "Aug",
+         "8"
+        ],
+        [
+         "Sep",
+         "9"
+        ],
+        [
+         "Oct",
+         "10"
+        ],
+        [
+         "Nov",
+         "11"
+        ],
+        [
+         "Dec",
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ],
+         [
+          "eq",
+          "[?] months",
+          34
+         ],
+         {
+          "gap": 36
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    {
+     "k": "cards",
+     "w": 6,
+     "items": [
+      [
+       "Jan",
+       " "
+      ],
+      [
+       "Feb",
+       " "
+      ],
+      [
+       "Mar",
+       " "
+      ],
+      [
+       "Apr",
+       " "
+      ],
+      [
+       "May",
+       " "
+      ],
+      [
+       "Jun",
+       " "
+      ],
+      [
+       "Jul",
+       " "
+      ],
+      [
+       "Aug",
+       " "
+      ],
+      [
+       "Sep",
+       " "
+      ],
+      [
+       "Oct",
+       " "
+      ],
+      [
+       "Nov",
+       " "
+      ],
+      [
+       "Dec",
+       " "
+      ]
+     ]
+    },
+    {
+     "k": "cards",
+     "w": 6,
+     "items": [
+      [
+       "Jan",
+       "1"
+      ],
+      [
+       "Feb",
+       "2"
+      ],
+      [
+       "Mar",
+       "3"
+      ],
+      [
+       "Apr",
+       "4"
+      ],
+      [
+       "May",
+       "5"
+      ],
+      [
+       "Jun",
+       "6"
+      ],
+      [
+       "Jul",
+       "7"
+      ],
+      [
+       "Aug",
+       "8"
+      ],
+      [
+       "Sep",
+       "9"
+      ],
+      [
+       "Oct",
+       "10"
+      ],
+      [
+       "Nov",
+       "11"
+      ],
+      [
+       "Dec",
+       " "
+      ]
+     ],
+     "now": [
+      10
+     ]
+    },
+    {
+     "k": "cards",
+     "w": 6,
+     "items": [
+      [
+       "Jan",
+       "1"
+      ],
+      [
+       "Feb",
+       "2"
+      ],
+      [
+       "Mar",
+       "3"
+      ],
+      [
+       "Apr",
+       "4"
+      ],
+      [
+       "May",
+       "5"
+      ],
+      [
+       "Jun",
+       "6"
+      ],
+      [
+       "Jul",
+       "7"
+      ],
+      [
+       "Aug",
+       "8"
+      ],
+      [
+       "Sep",
+       "9"
+      ],
+      [
+       "Oct",
+       "10"
+      ],
+      [
+       "Nov",
+       "11"
+      ],
+      [
+       "Dec",
+       "12"
+      ]
+     ],
+     "now": [
+      11
+     ]
+    },
+    [
+     {
+      "k": "cards",
+      "w": 6,
+      "items": [
+       [
+        "Jan",
+        "1"
+       ],
+       [
+        "Feb",
+        "2"
+       ],
+       [
+        "Mar",
+        "3"
+       ],
+       [
+        "Apr",
+        "4"
+       ],
+       [
+        "May",
+        "5"
+       ],
+       [
+        "Jun",
+        "6"
+       ],
+       [
+        "Jul",
+        "7"
+       ],
+       [
+        "Aug",
+        "8"
+       ],
+       [
+        "Sep",
+        "9"
+       ],
+       [
+        "Oct",
+        "10"
+       ],
+       [
+        "Nov",
+        "11"
+       ],
+       [
+        "Dec",
+        "12"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "opt",
+         [
+          "True",
+          [
+           "False",
+           "now"
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "{b:12} months",
+         34
+        ],
+        {
+         "gap": 36
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "ask": "Hamad says: “A year has 11 months.” Circle True or False. // {True|*False} // [12] months"
+ },
+ "youdo-9": {
+  "goal": "We find: the day of 19 November.",
+  "steps": [
+   "Find 19 on the calendar.",
+   "Go up to the day names.",
+   "The top of the column says Thu.",
+   "So 19 November is a Thursday. Circle Thursday."
+  ],
+  "why": "The name at the top tells the day for each date under it.",
+  "say": [
+   "I find 19.",
+   "I go up.",
+   "It is a Thursday."
+  ],
+  "answer": "19 November is a Thursday.",
+  "pic": {
+   "fp": "fjfoxa",
+   "make": [
+    [
+     "Take a calendar page for November. Point to 19.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put a counter on 19.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        436,
+        133,
+        "19",
+        "k",
+        28
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide the counter up. Stop at the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+        "y"
+       ],
+       [
+        "path",
+        "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+        "y"
+       ],
+       [
+        "path",
+        "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+        "y"
+       ],
+       [
+        "path",
+        "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+        "y"
+       ],
+       [
+        "path",
+        "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+        "y"
+       ],
+       [
+        "path",
+        "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "y"
+       ],
+       [
+        "t",
+        436,
+        133,
+        "19",
+        "k",
+        28
+       ],
+       [
+        "arrow",
+        474,
+        162,
+        474,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the calendar. Find 19 November. It has a ring.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put your finger on 19. Go up to the day names.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        474,
+        162,
+        474,
+        64,
+        "r"
+       ],
+       [
+        "path",
+        "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the first letters at the top. Find the same letters here.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         474,
+         162,
+         474,
+         64,
+         "r"
+        ],
+        [
+         "path",
+         "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the day.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

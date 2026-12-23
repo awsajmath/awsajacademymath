@@ -1,0 +1,668 @@
+{
+ "id": "G3_Add_fractions_and_mixed_numbers",
+ "module": "g3_add_fractions_and_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Dana adds. Is Dana right? Explain why.\",\n             svg=side(SAYS(\"Dana\", [M(1, 2, 7), \"+\", (3, 7), \"=\", (6, 7)]), EQ(M(1, 2, 7), \"+\", (3, 7), \"=\", M(None, None, 7), fs=40)),\n             work=yes_no() + fr(\"I know because\") + lines(1),\n             a=\"No. The total is 1 and 5 sevenths. Dana added the whole number 1 to the numerator. The 1 is 1 whole, not 1 seventh.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 12, &quot;bars&quot;: 2}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 12, &quot;bars&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2, &quot;den&quot;: 7, &quot;marks&quot;: [&quot;9/7&quot;, {&quot;at&quot;: &quot;12/7&quot;, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 7], &quot;pieces&quot;: [&quot;2/7&quot;, &quot;3/7&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Dana's answer and explain why.</p><h4>Teaching point</h4><p>Explain why: Dana added the whole number to the numerator. The 1 is 1 whole, so the total is 1 and 5 sevenths.</p><h4>How to do it</h4><ol><li>The 1 is 1 whole, not 1 seventh.</li><li>2 + 3 = 5.</li><li>The total is 1 and 5 sevenths.</li><li>Dana is not right.</li></ol><h4>Students say</h4><p>“The 1 is 1 whole, not 1 seventh. The total is 1 and 5 sevenths. Dana is not right.”</p><h4>ELL access</h4><p>Students say: “The 1 is *1 whole*, / not 1 seventh. | The total is [1 and 5 sevenths]. / Dana is [not right].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 and 1 seventh + 1 seventh first. Ask, where does the 1 whole go?</p><h4>Watch for</h4><p>Agreeing with Dana. Response: “What does the 1 mean? Is it 1 seventh or 1 whole?”</p><h4>This shows</h4><p>Understands the whole number in a mixed number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 12, &quot;bars&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 1 and 2 sevenths with strips.</li><li>Add 3 seventh pieces.</li><li>Count the wholes and the sevenths.</li><li>Compare with Dana's answer.</li></ol><h5>Visual</h5><ol><li>Draw 1 full bar and a bar in 7 parts.</li><li>Shade 2 parts, then 3 more.</li><li>Count the wholes and the sevenths.</li><li>Compare with Dana's answer.</li></ol><h5>Teacher words</h5><p>“The 1 is 1 whole bar, not 1 seventh. Dana added it to the sevenths.”</p><h5>More ideas</h5><p>Ask: is 6 sevenths more or less than 1 whole?</p></details>",
+   "steps": {
+    "goal": "We decide: is Dana right?",
+    "steps": [
+     "The 1 in 1 2/7 is 1 whole. It is 7 sevenths, not 1 seventh.",
+     "Dana added the 1 to the numerators: 1 + 2 + 3 = 6.",
+     "Keep the 1 whole. Add only the sevenths: 2 + 3 = 5.",
+     "So circle No. 1 2/7 + 3/7 = 1 5/7."
+    ],
+    "why": "6/7 is less than 1 whole. We started with more than 1 whole.",
+    "say": [
+     "The 1 is 1 whole.",
+     "2 + 3 = 5 sevenths.",
+     "1 and 5 sevenths."
+    ],
+    "answer": "No. Dana added the 1 whole to the numerator. The total is 1 5/7.",
+    "pic": {
+     "fp": "ysjlyy",
+     "first": true,
+     "make": [
+      [
+       "Make 1 2/7: 1 whole strip and 2 seventh pieces.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7,
+            "1 whole",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 3 more seventh pieces.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7,
+            "1 whole",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/7",
+            "g"
+           ],
+           [
+            1,
+            "1/7",
+            "g"
+           ],
+           [
+            1,
+            "1/7",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Make Dana's answer, 6/7, on a new strip. Is it more or less than 1 whole?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7,
+            "1 whole",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Dana's answer. Dana wrote 6 as the numerator.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          255,
+          57,
+          38,
+          34
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         330,
+         170
+        ]
+       }
+      ],
+      [
+       "Draw the sum. The 1 is a full bar: 7 sevenths.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "ring",
+           20,
+           52,
+           188,
+           82
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          330,
+          170
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ],
+            [
+             1,
+             "1/7",
+             "o"
+            ]
+           ],
+           "top": "1 whole"
+          },
+          {
+           "parts": [
+            [
+             2,
+             "2/7",
+             "o"
+            ],
+            [
+             3,
+             "3/7",
+             "g"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Now draw Dana's 6/7. It is shorter than the 1 whole we started with.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "ring",
+           253,
+           56,
+           42,
+           78
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          330,
+          170
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             7,
+             "1 whole",
+             "o"
+            ]
+           ],
+           "lab": "start"
+          },
+          {
+           "parts": [
+            [
+             6,
+             "6/7",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "lab": "Dana"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "2 + 3 is not 6. What did Dana add to get 6? Look at the 1.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "ring",
+           24,
+           68,
+           32,
+           48
+          ],
+          [
+           "ring",
+           253,
+           56,
+           42,
+           34
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          330,
+          170
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? + 2 + 3 = 6"
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Say what the 1 means. Then write the correct total.",
+       {
+        "k": "own",
+        "crop": [
+         355,
+         -4,
+         443,
+         130
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 130,
+        "marks": [
+         [
+          "ring",
+          20,
+          52,
+          188,
+          82
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         330,
+         170
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ]
+          ],
+          "top": "1 whole"
+         },
+         {
+          "parts": [
+           [
+            2,
+            "2/7",
+            "o"
+           ],
+           [
+            3,
+            "3/7",
+            "g"
+           ],
+           [
+            2,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130,
+        "marks": [
+         [
+          "ring",
+          24,
+          68,
+          32,
+          48
+         ],
+         [
+          "ring",
+          253,
+          56,
+          42,
+          34
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         330,
+         170
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 + 2 + 3 = 6"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7,
+            "1 whole",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2,
+            "2/7",
+            "o"
+           ],
+           [
+            3,
+            "3/7",
+            "g"
+           ],
+           [
+            2,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2/7 + 3/7 = 5/7"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         355,
+         -4,
+         443,
+         130
+        ],
+        "marks": [
+         [
+          "t",
+          656,
+          81.5,
+          "1",
+          "b",
+          44
+         ],
+         [
+          "t",
+          742,
+          57.7,
+          "5",
+          "b",
+          32
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7,
+            "1 whole",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2,
+            "2/7",
+            "o"
+           ],
+           [
+            3,
+            "3/7",
+            "g"
+           ],
+           [
+            2,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Dana says 1 2/7 + 3/7 = 6/7. Is Dana right? Explain why. {Yes|*No}"
+   },
+   "g3": {
+    "say": "Dana says 1 and 2 sevenths + 3 sevenths = 6 sevenths.",
+    "ask": "Is the 1 a whole or a seventh?",
+    "right": "No. The total is 1 and 5 sevenths.",
+    "mistake": "Agrees with Dana: adds the whole number to the numerator."
+   },
+   "materials": "1 whole fraction strip, 5 seventh pieces"
+  }
+ ]
+}

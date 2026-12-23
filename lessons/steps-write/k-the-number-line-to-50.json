@@ -442,5 +442,19 @@
    "0, 10, 20, 30."
   ],
   "answer": "The next number is 30."
+ },
+ "youdo-8": {
+  "goal": "We find: Khalid's number.",
+  "steps": [
+   "The line starts at 40. Each mark is 1 more.",
+   "Count on from 40: 41, 42, 43, 44, 45, 46, 47, 48.",
+   "So Khalid's number is 48."
+  ],
+  "why": "8 marks after 40 is 48.",
+  "say": [
+   "Count on from 40.",
+   "Stop at the arrow."
+  ],
+  "answer": "Khalid's number is 48."
  }
 }

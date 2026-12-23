@@ -25,6 +25,8 @@
   "e6b922bb15": "Smaller: a 2 by 2 square first (4 square units). Then 4 by 4.",
   "a25b4248e5": "Prerequisite first: count by 7s five times: 7, 14, 21, 28, 35. Then say the area.",
   "179b40c752": "Smaller: area 6, one side 3 cm first (3 × 2 = 6). Then area 24.",
-  "1a9373fa13": "Give the fact: 5 × 9 = 45 is written. Add 1 more row of 9 for 6 × 9."
+  "1a9373fa13": "Give the fact: 5 × 9 = 45 is written. Add 1 more row of 9 for 6 × 9.",
+  "0dc15f78cd": "Choice of 2: 4 + 7 or 4 × 7? Count 1 row of 7 squares, then decide.",
+  "f0add55143": "Smaller: a 2 m by 8 m mat first (16 square m). Then 4 m by 8 m."
  }
 }

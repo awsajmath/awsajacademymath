@@ -669,5 +669,21 @@
   ],
   "answer": "10,735",
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "?", "g"]], "top": "15,000"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "?", "g"]], "top": "15,000"}]}, {"k": "col", "op": "−", "rows": ["15,000", "4,265"], "ans": "?"}], [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "10,735", "g"]], "top": "15,000"}]}, {"k": "gk", "p": [["eq", "15,000 − 4,265 = {b:10,735}", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: Ali's number.",
+  "steps": [
+   "Ali's number − 1,430 = 2,150. Ali's number is the whole.",
+   "To undo subtract, add the 2 parts.",
+   "So 1,430 + 2,150 = 3,580. Ali's number is 3,580."
+  ],
+  "why": "Adding undoes subtracting. Put the part back to get the whole.",
+  "say": [
+   "Ali took away 1,430.",
+   "Put it back.",
+   "Add the 2 parts."
+  ],
+  "answer": "Ali's number is 3,580.",
+  "pic": {"fp": "ygesbi", "make": [["Build 2,150 with counters. Ali has this at the end.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1, "T": 5, "O": 0}]}], ["Ali took away 1,430. Put it back under the first counters. Start with 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1, "T": 5, "O": 0}, {"Th": 1, "H": 0, "T": 0, "O": 0}]}], ["Put back 4 hundreds. The 3 tens are still missing. Put them back too. Count each column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1, "T": 5, "O": 0}, {"Th": 1, "H": 4, "T": 0, "O": 0}]}]], "see": [["Read the story two times. Point to 1,430 and 2,150 in the picture.", {"k": "own", "marks": [["path", "M50,117 A48,48 0 1 0 50.1,117", "r"], ["path", "M182,117 A48,48 0 1 0 182.1,117", "r"]]}], ["Ali's number is the whole. Ali takes away 1,430, and 2,150 is left.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1430, "1,430", "b", "x"], [2150, "2,150", "o"]], "top": "?"}]}]], ["Undo the subtraction. Put the part back. Add the 2 parts.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["1,430", "2,150"], "ans": "?"}]], ["So write Ali's number in the top circle. Check: subtract 1,430. Do you get 2,150?", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]]}, {"k": "eq", "rows": ["? − 1,430 = 2,150"]}]]], "write": [[{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1430, "1,430", "b", "x"], [2150, "2,150", "o"]], "top": "?"}]}], [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["1,430", "2,150"], "ans": "?"}], [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"], ["t", 116, 50, "3,580", "b", 35]]}, {"k": "gk", "p": [["eq", "1,430 + 2,150 = {b:3,580}", 36]]}]]}
  }
 }

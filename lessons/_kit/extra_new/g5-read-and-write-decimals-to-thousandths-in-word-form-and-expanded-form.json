@@ -1,0 +1,38 @@
+{
+ "id": "G5_Read_write_decimals_thousandths",
+ "module": "g5_read_write_decimals_thousandths",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Write the number.\", svg=pv(C4, [None, None, None, None]), work=f'<p class=\"big\">7 + 0.05 + 0.002 = {BOX}</p>', a=\"7.052 (0 in the tenths place)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;7.052&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h4>Introduce</h4><p>We write the number for 7 + 0.05 + 0.002.</p><h4>Teaching point</h4><p>The tenths place is empty: write 0.</p><h4>How to do it</h4><ol><li>Write 7.</li><li>Tenths empty: 0.</li><li>Write 5 and 2: 7.052.</li></ol><h4>ELL access</h4><p>Students say: “No tenths, / so I write *0* / to hold the place. | 7 + 0.05 + 0.002 / = [7.052].”</p><h4>Tier 2-3 access</h4><p>Partly done: 7 is in the ones. Student writes 0, 5 and 2.</p><h4>Watch for</h4><p>Writing 7.52. Response: “Where does 0.05 go?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;7.052&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use base 10 with the big cube as 1 whole: a flat is 1 tenth, a rod is 1 hundredth, a small cube is 1 thousandth.</li><li>Show 7 big cubes, 5 rods, 2 small cubes.</li><li>No flats: write 0 in the tenths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;7&quot;, &quot;b&quot;: &quot;0.05&quot;, &quot;op&quot;: &quot;+&quot;, &quot;whole&quot;: &quot;flat&quot;}]\"></div><h5>Visual</h5><ol><li>Chart O | t | h | th: 7, 0, 5, 2.</li><li>Read 7.052.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;7.052&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Teacher words</h5><p>“No tenths: 0 holds the place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;7.052&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;open&quot;: true, &quot;from&quot;: 7, &quot;to&quot;: 7.05, &quot;jumps&quot;: [[7, 7.05, &quot;+0.05&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;7&quot;, &quot;b&quot;: &quot;0.05&quot;, &quot;op&quot;: &quot;+&quot;, &quot;whole&quot;: &quot;flat&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 7 + 0.05 + 0.002 as one number.",
+    "steps": [
+     "7: write 7 in the ones column.",
+     "0.05: write 5 in the hundredths column.",
+     "0.002: write 2 in the thousandths column.",
+     "No tenths: write 0. The 0 holds the place.",
+     "Put the decimal point after the ones.",
+     "So 7 + 0.05 + 0.002 = 7.052."
+    ],
+    "why": "Each part is one digit in its column: 7 + 0.05 + 0.002 = 7.052.",
+    "say": [
+     "One digit in each column.",
+     "Point after the ones.",
+     "The number is 7.052."
+    ],
+    "answer": "7 + 0.05 + 0.002 = 7.052.",
+    "ask": "Write the number. // 7 + 0.05 + 0.002 = [7.052]"
+   },
+   "g3": {
+    "say": "There are 0 tenths.",
+    "ask": "What is 7 + 0.05 + 0.002?",
+    "right": "7.052 (0 in the tenths place)",
+    "mistake": "Writes 7.52: leaves out the 0 tenths, so the 5 moves into the tenths."
+   },
+   "materials": "7 base 10 big cubes, 5 base 10 rods, 2 base 10 unit cubes"
+  }
+ ]
+}

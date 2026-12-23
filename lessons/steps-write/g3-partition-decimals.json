@@ -430,5 +430,22 @@
    ]
   },
   "fill": ["0"]
+ },
+ "youdo-8": {
+  "goal": "We find: 7.26 split into 3 parts.",
+  "steps": [
+   "Write 7.26 in a place value chart.",
+   "The 7 is in the ones: write just the digit.",
+   "The 2 is in the tenths: write 0, the point, then the digit.",
+   "The 6 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "So 7.26 = 7 + 0.2 + 0.06."
+  ],
+  "why": "Each digit is worth that many of its column: 7.26 = 7 + 0.2 + 0.06.",
+  "say": [
+   "Find each digit's column.",
+   "Write each value.",
+   "7.26 = 7 + 0.2 + 0.06."
+  ],
+  "answer": "7.26 = 7 + 0.2 + 0.06."
  }
 }

@@ -1,0 +1,291 @@
+{
+ "id": "G3_Checking_strategies",
+ "module": "g3_checking_strategies",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Write the fact family for the bar.\", svg=bar(5794, 2740, 3054), work=FAM,\n             a=\"2,740 + 3,054 = 5,794. 3,054 + 2,740 = 5,794. 5,794 − 2,740 = 3,054. 5,794 − 3,054 = 2,740.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5794, &quot;parts&quot;: [2740, 3054]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5794, &quot;parts&quot;: [2740, 3054]}, {&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 5794, &quot;parts&quot;: [2740, 3054]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;2,740&quot;, &quot;b&quot;: &quot;3,054&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write the fact family for 5,794.</p><h4>Teaching point</h4><p>Whole 5,794, parts 2,740 and 3,054: 2 adds and 2 subtracts.</p><h4>How to do it</h4><ol><li>Part + part = whole (2 ways).</li><li>Whole − part = the other part (2 ways).</li></ol><h4>ELL access</h4><p>Students say: “Part + part = *whole*. / Whole − part = part. | 2,740 + 3,054 = [5,794]. / 5,794 − 3,054 = [2,740].” Partners: A says a fact, B points to the bar.</p><h4>Tier 2-3 access</h4><p>Partly done: the 2 add facts are written. Student writes the 2 subtract facts.</p><h4>Watch for</h4><p>Writing 3,054 − 2,740. Response: “Start every subtraction with the whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5794, &quot;parts&quot;: [2740, 3054]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use strips: 5,794 on top, 2,740 and 3,054 below.</li><li>Say the 4 facts, pointing to the strips.</li></ol><h5>Visual</h5><ol><li>Point to the green whole: 5,794.</li><li>Point to the 2 parts: 2,740 and 3,054.</li><li>Match the colors in each fact.</li></ol><h5>Teacher words</h5><p>“Whole, part, part: 2 adds and 2 subtracts.”</p><h5>More ideas</h5><p>Write the 2 adds first.</p></details>",
+   "steps": {
+    "goal": "We find: the 4 facts for the bar.",
+    "steps": [
+     "The whole is 5,794. The parts are 2,740 and 3,054.",
+     "Part + part = whole. Add the parts in 2 orders.",
+     "Whole − part = the other part. Take away each part.",
+     "So the bar gives 4 facts: 2 with + and 2 with −."
+    ],
+    "why": "One bar shows adding the parts and taking a part away.",
+    "say": [
+     "Part and part make the whole.",
+     "Whole take away part leaves part."
+    ],
+    "answer": "The bar gives 4 facts.",
+    "pic": {
+     "fp": "1atlj6h",
+     "first": true,
+     "make": [
+      [
+       "Take 1 long strip for 5,794. Take 2 short strips for 2,740 and 3,054.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Whole",
+          "parts": [
+           [
+            5794,
+            "5,794",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Parts",
+          "parts": [
+           [
+            2740,
+            "2,740",
+            "p"
+           ],
+           [
+            3054,
+            "3,054",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Turn the short strips around. Is the whole still the same length?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Whole",
+          "parts": [
+           [
+            5794,
+            "5,794",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Parts",
+          "parts": [
+           [
+            3054,
+            "3,054",
+            "o"
+           ],
+           [
+            2740,
+            "2,740",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Lift the 2,740 strip off the long strip. Which part is left? Do it with 3,054 too.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Whole",
+          "parts": [
+           [
+            5794,
+            "5,794",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Lift off",
+          "parts": [
+           [
+            2740,
+            "2,740",
+            "p"
+           ],
+           [
+            3054,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. The top is the whole. The bottom has 2 parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6 6H442V54H6Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Join the 2 parts to make 5,794. You can start with either part.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? + ? = 5,794",
+          "? + ? = 5,794"
+         ]
+        }
+       ]
+      ],
+      [
+       "Cross out one part: 2,740. The whole take away this part leaves the other part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "x",
+           8,
+           64,
+           200,
+           44
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5,794 − ? = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Now cross out 3,054. The whole take away this part leaves the other part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "x",
+           216,
+           64,
+           224,
+           44
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5,794 − ? = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write 2 addition facts and 2 subtraction facts for this bar.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "cards",
+         "items": [
+          "? + ?",
+          "? + ?",
+          "? − ?",
+          "? − ?"
+         ],
+         "w": 2
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6H442V54H6Z",
+         "r"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2,740 + 3,054 = 5,794",
+         "3,054 + 2,740 = 5,794"
+        ],
+        "size": 32
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5,794 − 2,740 = 3,054",
+         "5,794 − 3,054 = 2,740"
+        ],
+        "size": 32
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 120
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2,740 + 3,054 = 5,794",
+         "3,054 + 2,740 = 5,794",
+         "5,794 − 2,740 = 3,054",
+         "5,794 − 3,054 = 2,740"
+        ],
+        "size": 26
+       }
+      ]
+     ]
+    },
+    "ask": "Write the fact family for the bar. // [2,740] + [3,054] = [5,794] , [3,054] + [2,740] = [5,794] // [5,794] − [2,740] = [3,054] , [5,794] − [3,054] = [2,740]"
+   },
+   "g3": {
+    "say": "Let's write the fact family for 5,794.",
+    "ask": "Which number starts each subtraction?",
+    "right": "2,740 + 3,054 = 5,794. 5,794 − 3,054 = 2,740.",
+    "mistake": "Writes 3,054 − 2,740: starts from a part."
+   },
+   "materials": "3 paper strips"
+  }
+ ]
+}

@@ -25,6 +25,8 @@
   "aa0cdd8610": "I count, / then *compare*. | Cube [8], sphere [0]. / [8] is [greater] than [0]. / A cube has [more].",
   "133efe4009": "*Fewer than 5* / means 0 to 4. | Cone [1], pyramid [4]. / I circle [A] and [C].",
   "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / [0] is [less] than [8]. / A cylinder has [fewer].",
-  "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / [0] is [less] than [1]. / A sphere has [fewer]."
+  "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / [0] is [less] than [1]. / A sphere has [fewer].",
+  "4f2b07d836": "3 on the front, / 3 on the *back*. | 3 + 3 = [6]. / Aisha is [not right].",
+  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D]."
  }
 }

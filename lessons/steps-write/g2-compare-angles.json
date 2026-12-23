@@ -493,5 +493,20 @@
    ]
   },
   "fill": ["B", "D", "A", "C"]
+ },
+ "youdo-8": {
+  "goal": "We decide: the name of the angle between the hands at 11 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "The angle between the hands is smaller than a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
  }
 }

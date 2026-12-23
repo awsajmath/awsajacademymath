@@ -557,5 +557,20 @@
   ],
   "answer": "No. The width stays 2, but the height is × 2.",
   "keep": [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]]}, [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "tab", "head": ["", "A", "B"], "rows": [["width", "2", "2"], ["height", "2", "4"]], "first": true, "side": []}], [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "eq", "rows": ["width: 2 × 1 = 2", "height: 2 × 2 = 4"], "size": 32}], [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how long the real wall is.",
+  "steps": [
+   "1 square is 6 m.",
+   "The wall is 7 squares: 7 groups of 6 m.",
+   "So 7 × 6 = 42. The real wall is 42 m. Circle c)."
+  ],
+  "why": "Every square on the drawing is 6 m of the real wall.",
+  "say": [
+   "1 square is 6 meters.",
+   "7 groups of 6 is 42."
+  ],
+  "answer": "c) The real wall is 42 m long.",
+  "pic": {"fp": "3qm2r", "make": [["Take 7 cubes. Put them in a line. This is the wall.", {"k": "arr", "r": 1, "c": 7, "as": "cube"}], ["Each cube stands for 6 m. Write 6 m on a paper for each cube.", {"k": "bar", "rows": [{"n": [7, 6, "6 m", "b"]}]}], ["Touch the cubes one by one. Count in 6s to the end of the wall.", {"k": "bar", "rows": [{"n": [7, 6, ["6", "12", "18", "24", "30", "36", "?"], "b"]}]}]], "see": [["Read the story two times. Circle 6 m and 7 squares.", {"k": "story", "nums": ["1 square is 6 m", "7 squares"], "q": "How long is the real wall?"}], ["Draw squares on top and meters under. 1 square is 6 m.", {"k": "dline", "top": ["squares", 0, 1, 2, 3, 4, 5, 6, 7], "bot": ["m", 0, 6, "", "", "", "", "", "?"]}], ["Each square is 6 m more. Count on in 6s.", {"+": 1, "bot": ["m", 0, 6, 12, 18, 24, 30, 36, "?"]}], ["So find 7 groups of 6 m. Circle the letter beside that length.", {"k": "cards", "items": ["a) 13 m", "b) 7 m", "c) 42 m", "d) 1 m"]}]]}
  }
 }

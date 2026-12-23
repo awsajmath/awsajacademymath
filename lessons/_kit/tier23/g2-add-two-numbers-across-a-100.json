@@ -25,6 +25,9 @@
   "d7909e61a9": "Fewer: do the tens column only: 4 + 5 + 1 = 10. Ask, is that an exchange?",
   "5e01366de4": "Fewer: sort 2 only, 134 + 209 and 482 + 283. Add the ones, then the tens.",
   "e0fa634604": "Fewer: do step 1 only, 277 + 114. Then give 391 and do step 2.",
-  "23e166a70c": "Fewer: do the tens column only: 4 + 5 + 1 = 10. Ask, is that an exchange?"
+  "23e166a70c": "Fewer: do the tens column only: 4 + 5 + 1 = 10. Ask, is that an exchange?",
+  "dccbb95db5": "Choice of 2: show 619 and 519. Ask, did Khalid add the new hundred?",
+  "ad575ff8b9": "Give the first step: the ones digit 6 is written. Student finds the tens digit: ? + 9 = 13.",
+  "e99142ff53": "Fewer: do the ones column only: 8 + 6 = 14, exchange. Then the tens."
  }
 }

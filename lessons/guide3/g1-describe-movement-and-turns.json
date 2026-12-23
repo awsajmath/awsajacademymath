@@ -24,6 +24,6 @@
   {"n": 22, "say": "Try it with your body.", "ask": "Which way do clock hands go?", "look_for": {"right": "True", "mistake": "Says False, mixing up clockwise and counterclockwise."}},
   {"n": 23, "say": "Do each step and see where it ends.", "ask": "Which way does the token face after turning left?", "look_for": {"right": "Yes. 2 squares up, then 2 squares right. That is the house.", "mistake": "Turns the wrong way and says No."}},
   {"n": 24, "say": "Find which way it faces first.", "ask": "Which way does the token turn?", "look_for": {"right": "1 square forwards, turn right, 3 squares forwards", "mistake": "Writes turn left, mixing up left and right."}},
-  {"n": 25, "say": "Try 2 quarter turns with your body.", "ask": "What do 2 quarter turns make?", "look_for": {"right": "always", "mistake": "Says sometimes, thinking it depends on the start."}},
-  {"n": 26, "say": "Find which way it faces first.", "ask": "Which way does the token turn?", "look_for": {"right": "2 squares forwards, turn right, 3 squares forwards", "mistake": "Writes turn left, mixing up left and right."}}
+  {"n": 25, "say": "Try the 2 turns with your body.", "ask": "Which way do you face after the 2 turns?", "look_for": {"right": "never", "mistake": "Says always, thinking any 2 quarter turns make a half turn."}},
+  {"n": 26, "say": "Find which way it faces first.", "ask": "Which way does the token turn?", "look_for": {"right": "3 squares forwards, turn left, 2 squares forwards", "mistake": "Writes turn right, mixing up left and right."}}
  ]}

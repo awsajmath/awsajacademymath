@@ -1,0 +1,274 @@
+{
+ "id": "K_Fact_families_addition_facts",
+ "module": "k_fact_families_addition_facts",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Both parts are 4. Complete the facts.\", svg=svg.stack(crow(4, r=24, gap=56), crow(0, 4, r=24, gap=56), gap=12), work=pair(f\"4 + 4 = {BOX}\", f\"{BOX} = 4 + 4\"), a=\"4 + 4 = 8 and 8 = 4 + 4. Only 2 facts\",\n notes=\"ASK: 'If we switch 4 and 4, what happens?' It looks the same. SAY: 'Both parts are the same, so there are only 2 facts.' 4 + 4 = 8, 8 = 4 + 4.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [4, 4]}]\"></div><h4>Introduce</h4><p>In this problem both parts are 4.</p><h4>Teaching point</h4><p>Doubles give only 2 facts: switching 4 and 4 makes the same fact.</p><h4>How to do it</h4><ol><li>Count the red: 4. Count the yellow: 4.</li><li>Write 4 + 4 = 8.</li><li>Write 8 = 4 + 4.</li><li>Switch? It looks the same. Stop.</li></ol><h4>Teacher words</h4><p>“Switch 4 and 4. What happens?”</p><h4>Students say</h4><p>“The parts are the same. 4 + 4 = 8. 8 = 4 + 4. Only 2 facts.”</p><h4>ELL access</h4><p>Students say: “The parts are the *same*. | 4 + 4 = [8]. / [8] = 4 + 4. / Only [2] facts.”</p><h4>Tier 2-3 access</h4><p>Smaller: double 1 first. 1 + 1 = 2 and 2 = 1 + 1. Ask, can the parts change places?</p><h4>Watch for</h4><p>Writing 4 facts for 4 + 4. Response: “Switch the parts: 4 + 4 again. Both parts are the same, so there are only 2 facts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [4, 4]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4, &quot;count2&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 4 red and 4 yellow counters on a ten frame.</li><li>Switch the colors: it still looks the same.</li><li>Count all the counters.</li><li>Say the facts with 4, 4 and the whole.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4, &quot;frames&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the 4 red and 4 yellow dots on the slide.</li><li>Count them all.</li><li>Switch the parts: it is 4 and 4 again.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;layout&quot;: &quot;frame&quot;, &quot;n&quot;: 8, &quot;parts&quot;: [4, 4]}]\"></div><h5>Teacher words</h5><p>“Both parts are 4, so switching them makes the same fact. A double has only 2 facts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [4, 4]}, {&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [4, 4]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4, &quot;count2&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the number sentence.&quot;, &quot;frame&quot;: &quot;5 + 5 = 10 and 10 = 5 + ___.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 4 + 4 = 8 and 8 = 4 + 4. Only 2 facts&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [4, 4]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: both parts are 4. 4 + 4 = ? and ? = 4 + 4",
+    "steps": [
+     "Both parts are 4.",
+     "Count on 4 from 4 to find the whole.",
+     "Switch the parts: still 4 + 4. No new fact.",
+     "So 4 + 4 = 8 and 8 = 4 + 4. Only 2 facts."
+    ],
+    "why": "The parts are the same, so switching them gives the same fact.",
+    "say": [
+     "The parts are the same.",
+     "4 + 4 = 8.",
+     "8 = 4 + 4.",
+     "Only 2 facts."
+    ],
+    "answer": "4 + 4 = 8 and 8 = 4 + 4.",
+    "pic": {
+     "make": [
+      [
+       "Put 4 red and 4 yellow counters in 2 rows.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            4,
+            "y"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count on from 4. How many is the whole?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            4,
+            "y"
+           ]
+          ],
+          {
+           "lab": "?",
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn it around. Is it still 4 and 4?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "y"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 4 red. Point to 4 yellow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          220,
+          52
+         ],
+         [
+          "ring",
+          2,
+          70,
+          220,
+          52
+         ]
+        ]
+       }
+      ],
+      [
+       "The parts are 4 and 4. Find the whole.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           2,
+           220,
+           52
+          ],
+          [
+           "ring",
+           2,
+           70,
+           220,
+           52
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "?",
+           [
+            "4",
+            "4"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Switch the parts: 4 and 4 again.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           2,
+           220,
+           52
+          ],
+          [
+           "ring",
+           2,
+           70,
+           220,
+           52
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "pw",
+            "?",
+            [
+             "4",
+             "4"
+            ]
+           ],
+           [
+            "pw",
+            "?",
+            [
+             "4",
+             "4"
+            ]
+           ],
+           {
+            "gap": 40
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the whole in both facts.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "4 + 4 = [?]"
+          ],
+          [
+           "eq",
+           "[?] = 4 + 4"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1fko4yd"
+    }
+   },
+   "g3": {
+    "say": "Let's write the facts when both parts are 4.",
+    "ask": "What goes in the boxes?",
+    "right": "4 + 4 = 8 and 8 = 4 + 4. Only 2 facts",
+    "mistake": "Writes 4 facts for 4 + 4."
+   },
+   "materials": "8 counters, 1 ten frame"
+  }
+ ]
+}

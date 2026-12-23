@@ -414,5 +414,24 @@
   ],
   "answer": "No. 23 ÷ 5 = 4 r 3.",
   "keep": [{"k": "gk", "p": [["cu", [[23, "r"]], {"per": 10}]]}, {"k": "grp", "n": 4, "each": 5, "left": 3}, [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["3 is less than 5"]}], [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["23 ÷ 5 = 4 r 3"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the remainder that is not possible when we divide by 5.",
+  "steps": [
+   "A remainder must be less than 5.",
+   "a) 4 is less than 5. Possible.",
+   "b) 7 is more than 5. It makes 1 more group.",
+   "c) 2 is less than 5. Possible.",
+   "So circle b) 7."
+  ],
+  "why": "7 left makes 1 more group of 5, with 2 left.",
+  "say": [
+   "Left over: less than 5.",
+   "4 and 2 are possible.",
+   "7 is not possible."
+  ],
+  "answer": "b) 7 is not possible.",
+  "ask": "We divide by 5. Circle the remainder that is not possible. {a) 4|*b) 7|c) 2}",
+  "pic": {"fp": "13xqeko", "first": true, "make": [["Put down 4 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 5}]]}], ["Put down 7 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[7, "r"]], {}]]}], ["Put down 2 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 5}]]}]], "see": [["We make groups of 5. Leftover ones are too few for a group.", {"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}]]}], ["Look at a) 4. Is it less than 5?", {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}]]}], ["Look at b) 7. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["cu", [[7, "r"]], {}]]}], ["Look at c) 2. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}]]}], ["So circle the one that still has a group of 5 in it.", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", "c) 2"], {}]]}]], "write": [{"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}], ["eq", "remainder < 5", 36]]}, {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}], ["eq", "4 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}], ["eq", "7 > 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}], ["eq", "2 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}]]}]}
  }
 }

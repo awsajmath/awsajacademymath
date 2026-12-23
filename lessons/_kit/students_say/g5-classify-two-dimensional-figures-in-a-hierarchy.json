@@ -26,6 +26,8 @@
   "490c8a0499": "This parallelogram has / no right angles. / Its sides are *not all equal*. | It is a [quadrilateral] / and a [parallelogram].",
   "0b9a0c0588": "4 equal sides: / rhombus or square. / *No right angles*: [not a square]. | My best name / is [rhombus].",
   "58338c514f": "A rhombus needs / *4 equal sides*. / Every square has them. | All squares are rhombuses: / [true].",
-  "54e8c7f39a": "A rhombus needs / *4 equal sides*. / Every square [has them]. | All squares are rhombuses: / [true]."
+  "54e8c7f39a": "A rhombus needs / *4 equal sides*. / Every square [has them]. | All squares are rhombuses: / [true].",
+  "f6d4001cf6": "A rhombus needs / 2 pairs of parallel sides / and *4 equal sides*. | All parallelograms are rhombuses: / [false].",
+  "a63169cba5": "A *rhombus* has / 4 equal sides. | I circle / [4 equal sides]."
  }
 }

@@ -1,0 +1,973 @@
+{
+ "id": "G2_Make_decisions",
+ "module": "g2_make_decisions",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"54 + 39. Use a quick way: + 40, then − 1.\", svg=chain([54, None, None], [\"+40\", \"−1\"]),\n work=eqn(\"54 + 39 = {B}\"), a=\"54 → 94 → 93. 54 + 39 = 93\",\n notes=\"MODEL first: 39 is nearly 40. ASK: 'What is 39 close to?' (40.) Add 40: 94. We added 1 too many: take 1 away: 93.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 49, &quot;to&quot;: 99, &quot;open&quot;: true, &quot;jumps&quot;: [[54, 94, &quot;+40&quot;], [94, 93, &quot;\\u22121&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we add 39 a quick way.</p><h4>Teaching point</h4><p>Near 40: add 40, take 1 back.</p><h4>How to do it</h4><ol><li>39 is nearly 40.</li><li>54 + 40 = 94.</li><li>Take 1 back: 93.</li></ol><h4>Teacher words</h4><p>“39 is nearly 40.”</p><h4>Students say</h4><p>“39 is nearly 40. Add 40, then take 1 back. 54 + 40 = 94. 94 − 1 = 93. 54 + 39 = 93.”</p><h4>ELL access</h4><p>Students say: “39 is nearly 40. / Add 40, / then *take 1 back*. | 54 + 40 = [94]. / [94] − 1 = [93]. / 54 + 39 = [93].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 54 + 40 = 94 is written. Student takes 1 back.</p><h4>Watch for</h4><p>Adding 1 again: 95. Response: “We added 1 too many. Take it away.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 49, &quot;to&quot;: 99, &quot;open&quot;: true, &quot;jumps&quot;: [[54, 94, &quot;+40&quot;], [94, 93, &quot;\\u22121&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 54 with 5 rods and 4 cubes.</li><li>Add 4 rods.</li><li>Take 1 cube away.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;b&quot;: 40, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 54 and the 2 arrows on the slide.</li><li>Draw a number line from 54.</li><li>Jump +40.</li><li>Jump back 1.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 49, &quot;to&quot;: 99, &quot;open&quot;: true, &quot;jumps&quot;: [[54, 94, &quot;+40&quot;]]}]\"></div><h5>Teacher words</h5><p>“39 is 1 less than 40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 49, &quot;to&quot;: 99, &quot;open&quot;: true, &quot;jumps&quot;: [[54, 94, &quot;+40&quot;], [94, 93, &quot;\\u22121&quot;]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 54}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 54 + 39 with your number cards.&quot;, &quot;choices&quot;: [92, 93, 94], &quot;answer&quot;: 93, &quot;correct_when&quot;: &quot;Shows 93 (the number cards): 54 \\u2192 94 \\u2192 93. 54 + 39 = 93&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 49, &quot;to&quot;: 99, &quot;open&quot;: true, &quot;jumps&quot;: [[54, 94, &quot;+40&quot;], [94, 93, &quot;\\u22121&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 54 + 39.",
+    "steps": [
+     "39 is close to 40. Add 40: 54 + 40 = 94.",
+     "40 is 1 too many. Take 1 back.",
+     "So 94 − 1 = 93. 54 + 39 = 93."
+    ],
+    "why": "39 is 1 less than 40. We add 40 and take 1 back.",
+    "say": [
+     "Add 40 first.",
+     "Take 1 back.",
+     "54 + 39 = 93."
+    ],
+    "answer": "54 + 39 = 93. The boxes are 54, 94, 93.",
+    "pic": {
+     "fp": "uc7mmi",
+     "make": [
+      [
+       "Build 54: 5 rods and 4 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          4,
+          {
+           "lab": "54"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "We want to add 39. That is close to 40. Add 4 rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          4,
+          {
+           "a": [
+            0,
+            4,
+            0
+           ],
+           "lab": "54 + 40"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "40 is 1 more than 39. How many cubes must you take away?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           9,
+           4,
+           {
+            "lab": "54 + 40"
+           }
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             40,
+             "40",
+             "b"
+            ]
+           ]
+          },
+          {
+           "parts": [
+            [
+             39,
+             "39",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the boxes. Start at 54. Jump 40. Then go back 1.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Why? We add 39. 40 is 1 more than 39.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            40,
+            "40",
+            "b"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            39,
+            "39",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w",
+            "d"
+           ]
+          ],
+          "under": [
+           [
+            1,
+            1,
+            "1"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Jump 40 from 54. Write 94 in the first empty box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          189,
+          46,
+          "94",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So go back 1 from 94. Write the last number and the answer.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          189,
+          46,
+          "94",
+          "b",
+          28
+         ],
+         [
+          "t",
+          343,
+          46,
+          "?",
+          "r",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         189,
+         46,
+         "?",
+         "b",
+         26
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          189,
+          46,
+          "94",
+          "b",
+          28
+         ]
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            40,
+            "40",
+            "b"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            39,
+            "39",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w",
+            "d"
+           ]
+          ],
+          "under": [
+           [
+            1,
+            1,
+            "1"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         189,
+         46,
+         "94",
+         "b",
+         28
+        ],
+        [
+         "t",
+         343,
+         46,
+         "?",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    "fill": [
+     "93"
+    ],
+    "mid": {
+     "1": [
+      "94"
+     ]
+    },
+    "ask": "54 + 39. Use a quick way: + 40, then − 1. // 54 + 39 = [93]"
+   },
+   "g3": {
+    "say": "Add 40, then take away 1.",
+    "ask": "What is 54 + 39?",
+    "right": "54 → 94 → 93. 54 + 39 = 93",
+    "mistake": "Writes 95: adds 1 back instead of taking 1 away."
+   },
+   "materials": "9 base 10 rods, 4 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.\", svg=bm(\"?\", [45, 17, 29], W=360),\n work=OP() + eqn(\"45 {S} 17 {S} 29 = {B}\"), a=\"Add: 91\",\n notes=\"SAY: 'Three parts, so add.' Quick way: tens first, 40 + 10 + 20 = 70; ones 5 + 7 + 9 = 21; 70 + 21 = 91.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 91, &quot;parts&quot;: [45, 17, 29]}]\"></div><h4>Introduce</h4><p>In this problem 3 factories pack boxes.</p><h4>Teaching point</h4><p>Three parts: add.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 45, 17 and 29.</li><li>Draw a Put together bar.</li><li>Write 45 + 17 + 29 = ?</li><li>Add the ones: 5 + 7 + 9 = 21.</li><li>Add the tens: 40 + 10 + 20 = 70.</li><li>Solve: 70 + 21 = 91.</li><li>Why? Point to the whole.</li></ol><h4>Teacher words</h4><p>“Three parts make the whole.”</p><h4>Students say</h4><p>“45, 17 and 29 are parts, so I add. 5 + 7 + 9 = 21. 40 + 10 + 20 = 70. 70 + 21 = 91.”</p><h4>ELL access</h4><p>Students say: “45, 17 and 29 / are parts, / so I *add*. | 5 + 7 + 9 = [21]. / 40 + 10 + 20 = [70]. / [70] + [21] = [91].”</p><h4>Tier 2-3 access</h4><p>Fewer: 2 parts first: 45 + 17. Then add 29.</p><h4>Watch for</h4><p>Adding only two numbers. Response: “Point to every part. Did you add all three?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [45, 17, 29]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 45, 17 and 29 with rods and cubes.</li><li>Push all the rods and cubes together.</li><li>Change each group of 10 cubes for a rod.</li><li>Count the rods, then the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 45, &quot;b&quot;: 17, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 62, &quot;b&quot;: 29, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the bar: ? on top, 45, 17 and 29 below.</li><li>Add the tens: 40 + 10 + 20.</li><li>Add the ones: 5 + 7 + 9.</li><li>Add the two answers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [45, 17, 29], &quot;answer&quot;: 91}]\"></div><h5>Teacher words</h5><p>“3 parts make the whole: add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [45, 17, 29], &quot;answer&quot;: 91}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [45, 17, 29], &quot;answer&quot;: 91}}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [45, 17, 29], &quot;answer&quot;: 91}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [90, 91, 92], &quot;answer&quot;: 91, &quot;correct_when&quot;: &quot;Shows 91 (the number cards): 91&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 91, &quot;parts&quot;: [45, 17, 29]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many boxes the 3 factories pack altogether.",
+    "steps": [
+     "We know the 3 parts. Find the whole: add.",
+     "Tens: 40 + 10 + 20 = 70.",
+     "Ones: 5 + 7 + 9 = 21.",
+     "So add 70 and 21. They pack 91 boxes altogether."
+    ],
+    "why": "We know all the parts. We add to find the whole.",
+    "say": [
+     "3 parts: add.",
+     "70 and 21.",
+     "The total is 91."
+    ],
+    "answer": "Add. 45 + 17 + 29 = 91. They pack 91 boxes altogether.",
+    "pic": {
+     "fp": "quq00l",
+     "make": [
+      [
+       "Build 45, 17 and 29. Each cube is 1 box.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           5,
+           {
+            "lab": "A: 45"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           7,
+           {
+            "lab": "B: 17"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           9,
+           {
+            "lab": "C: 29"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put all the rods together. 4 + 1 + 2 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0,
+          {
+           "lab": "? rods"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "4 + 1 + 2 = 7 rods. 7 rods are 70.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0,
+          {
+           "lab": "7 rods = 70"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put all the cubes together. 5 + 7 + 9 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           7,
+           0,
+           {
+            "lab": "70"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           21,
+           {
+            "lab": "? cubes"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "5 + 7 + 9 = 21. There are 21 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           7,
+           0,
+           {
+            "lab": "70"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           21,
+           {
+            "lab": "21 cubes"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 20 cubes for 2 rods. Count the rods and the cubes.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            7,
+            0,
+            {
+             "lab": "70"
+            }
+           ],
+           [
+            "b10",
+            0,
+            0,
+            21,
+            {
+             "lab": "21 cubes"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "20 cubes = 2 rods"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 45, 17 and 29. Find them in the bar.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "45, 17 and 29 are the parts. The top is the whole. Do we put together or take away?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,4 H364 V50 H4 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "add",
+          "subtract"
+         ]
+        }
+       ]
+      ],
+      [
+       "Cut each part into tens and ones. Add the tens: 40 + 10 + 20 = ?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "parts": [
+            [
+             40,
+             "40",
+             "b"
+            ],
+            [
+             10,
+             "10",
+             "g"
+            ],
+            [
+             20,
+             "20",
+             "b"
+            ],
+            [
+             5,
+             "5",
+             "b"
+            ],
+            [
+             7,
+             "7",
+             "g"
+            ],
+            [
+             9,
+             "9",
+             "b"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             2,
+             "tens: ?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "40 + 10 + 20 = 70. The tens make 70.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "parts": [
+            [
+             40,
+             "40",
+             "b"
+            ],
+            [
+             10,
+             "10",
+             "g"
+            ],
+            [
+             20,
+             "20",
+             "b"
+            ],
+            [
+             5,
+             "5",
+             "b"
+            ],
+            [
+             7,
+             "7",
+             "g"
+            ],
+            [
+             9,
+             "9",
+             "b"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             2,
+             "tens: 70"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Add the ones: 5 + 7 + 9 = ?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "parts": [
+            [
+             40,
+             "40",
+             "b"
+            ],
+            [
+             10,
+             "10",
+             "g"
+            ],
+            [
+             20,
+             "20",
+             "b"
+            ],
+            [
+             5,
+             "5",
+             "b"
+            ],
+            [
+             7,
+             "7",
+             "g"
+            ],
+            [
+             9,
+             "9",
+             "b"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             2,
+             "tens: 70"
+            ],
+            [
+             3,
+             5,
+             "ones: ?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "5 + 7 + 9 = 21. The ones make 21.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "parts": [
+            [
+             40,
+             "40",
+             "b"
+            ],
+            [
+             10,
+             "10",
+             "g"
+            ],
+            [
+             20,
+             "20",
+             "b"
+            ],
+            [
+             5,
+             "5",
+             "b"
+            ],
+            [
+             7,
+             "7",
+             "g"
+            ],
+            [
+             9,
+             "9",
+             "b"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             2,
+             "tens: 70"
+            ],
+            [
+             3,
+             5,
+             "ones: 21"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle add or subtract. Add the tens and the ones. Write the total.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "add",
+          "subtract"
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 H364 V50 H4 Z",
+          "r"
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "add",
+         "subtract"
+        ],
+        "now": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "parts": [
+           [
+            40,
+            "40",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "g"
+           ],
+           [
+            20,
+            "20",
+            "b"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ],
+           [
+            7,
+            "7",
+            "g"
+           ],
+           [
+            9,
+            "9",
+            "b"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            2,
+            "tens: ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "parts": [
+           [
+            40,
+            "40",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "g"
+           ],
+           [
+            20,
+            "20",
+            "b"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ],
+           [
+            7,
+            "7",
+            "g"
+           ],
+           [
+            9,
+            "9",
+            "b"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            2,
+            "tens: 70"
+           ],
+           [
+            3,
+            5,
+            "ones: ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          160,
+          8,
+          48,
+          38,
+          "w"
+         ],
+         [
+          "t",
+          184,
+          27,
+          "91",
+          "b",
+          40
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "add",
+         "subtract"
+        ],
+        "now": [
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    "mid": {
+     "2": [
+      null,
+      null,
+      "70"
+     ],
+     "3": [
+      null,
+      null,
+      "21"
+     ]
+    },
+    "ask": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether. // I need to {*add|subtract}. 45 [+] 17 [+] 29 = [91]"
+   },
+   "g3": {
+    "say": "Look at what we know: the parts or the whole.",
+    "ask": "How many boxes altogether?",
+    "right": "Add: 91",
+    "mistake": "Writes 62: adds 45 + 17 and forgets the 29."
+   },
+   "materials": "9 base 10 rods, 21 base 10 unit cubes"
+  }
+ ]
+}

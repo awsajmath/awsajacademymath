@@ -1,0 +1,36 @@
+{
+ "id": "K_Count_in_coins",
+ "module": "k_count_in_coins",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"A book costs 30 dirhams. How many 10 dh coins do you need?\", svg=kcoins(10, 10, 10, 10, 10), work=kfr(\"{B} coins\"), a=\"3 (10, 20, 30)\",\n notes=\"Count in 10s and stop at 30: “10, 20, 30.” “3 coins.” ASK: “How many 5 dh coins would you need?” 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10]}]\"></div><h4>Introduce</h4><p>In this problem we pay 30 dirhams with 10 dh coins.</p><h4>Teaching point</h4><p>Count in 10s and stop at 30: 3 coins.</p><h4>How to do it</h4><ol><li>Each coin is 10 dirhams.</li><li>Count in 10s: 10, 20, 30. Stop at 30.</li><li>You need 3 coins.</li></ol><h4>Teacher words</h4><p>“Count in 10s. Stop at 30.”</p><h4>ELL access</h4><p>Students say: “I count in 10s / and *stop* at 30. | 10, 20, 30. / I need [3] coins.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 3 coins or 30 coins. Count 10, 20, 30 together first.</p><h4>Watch for</h4><p>Writing 5 (all coins). Response: “Stop when you reach 30.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put paper 10 dh coins on a book one at a time.</li><li>Count in 10s as you put each one down.</li><li>Stop when you reach 30.</li><li>Count the coins you used.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10]}]\"></div><h5>Visual</h5><ol><li>Point to the coins on the slide, 1 at a time.</li><li>Count in 10s as you point.</li><li>Stop when you reach 30.</li><li>Count the coins you pointed to.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10]}]\"></div><h5>Teacher words</h5><p>“Stop counting when you reach the price.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0, &quot;ask&quot;: [3]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 3 (10, 20, 30)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many 10 dh coins make 30 dirhams?",
+    "steps": [
+     "Each coin is 10 dh. Count in 10s.",
+     "1 coin: 10. 2 coins: 20.",
+     "3 coins: 30. Stop at 30.",
+     "So we need 3 coins."
+    ],
+    "why": "10, 20, 30: 3 coins of 10 dh make 30 dirhams.",
+    "say": [
+     "I count in 10s.",
+     "I stop at 30.",
+     "10, 20, 30.",
+     "I need 3 coins."
+    ],
+    "answer": "We need 3 coins."
+   },
+   "g3": {
+    "say": "Let's pay 30 dirhams with 10 dh coins.",
+    "ask": "How many 10 dh coins do you need?",
+    "right": "3 (10, 20, 30)",
+    "mistake": "Writes 5: counts all the coins, not up to 30."
+   },
+   "materials": "3 paper coins (10 dh)"
+  }
+ ]
+}

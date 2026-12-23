@@ -410,5 +410,42 @@
    ]
   },
   "fill": ["20"]
+ },
+ "youdo-8": {
+  "goal": "We find: how much water Rashid has left.",
+  "steps": [
+   "Draw a bar model. First put 60 mL and 18 mL together.",
+   "60 + 18 = 78 mL.",
+   "Then take away 40 mL from the total: 78 − 40.",
+   "So 38 mL is left."
+  ],
+  "why": "He adds, so we add first; he drinks, so then we take away.",
+  "say": [
+   "First add.",
+   "60 + 18 = 78 mL.",
+   "Then take away.",
+   "78 − 40 = 38 mL."
+  ],
+  "answer": "60 + 18 = 78 mL; 78 − 40 = 38 mL. 38 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]]}]}, 0, 1, {"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "78 mL"}, {"parts": [[40, "40 mL", "g", "x"], [38, "38 mL", "y"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "78 mL"}, {"parts": [[40, "40 mL", "g", "x"], [38, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["78 mL − 40 mL = ? mL"]}]
+ },
+ "youdo-9": {
+  "goal": "We find: how much juice is in each cup.",
+  "steps": [
+   "Share 50 mL of juice equally into 2 cups.",
+   "50 is 5 tens. Give each cup 2 tens.",
+   "1 ten is left. Exchange it for 10 ones. Give each cup 5 ones.",
+   "So each cup has 25 mL. Circle b) 25 mL."
+  ],
+  "why": "2 equal parts of 25 make 50: 25 + 25 = 50.",
+  "say": [
+   "Share 50 into 2 cups.",
+   "20 and 5 in each.",
+   "50 ÷ 2 = 25."
+  ],
+  "answer": "Each cup has b) 25 mL.",
+  "ask": "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it. // {a) 100 mL|*b) 25 mL|c) 48 mL}",
+  "pic": {"fp": "rn8q8x", "first": true, "make": [["Build 50 with 5 tens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}], ["Share the tens into 2 cups. 1 ten is left.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}], ["Exchange the last ten for 10 ones. Share them too.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 0, 10, {"lab": "10 ones"}], {"gap": 70}]]}]], "see": [["Draw a bar for 50 mL.", {"k": "gk", "p": [["bar", [["", [[50, "50 mL", "b"]]]]]]}], ["Cut it into 2 equal parts. Each part is 1 cup.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}], ["50 is 5 tens. How many tens for each cup? Is any left?", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["b10", 0, 5, 0]]}], ["So how much is in each cup? Circle a, b or c.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "cup 1"}], ["b10", 0, 2, 5, {"lab": "cup 2"}], {"gap": 90}]]}, {"k": "gk", "p": [["bar", [["", [[25, "25 mL", "b"], [25, "25 mL", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]}
  }
 }

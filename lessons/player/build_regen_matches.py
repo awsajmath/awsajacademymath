@@ -25,6 +25,7 @@ are on the sheet and which went to Extra Practice). It prints matched / on scree
     python3 lessons/player/build_regen_matches.py [--report OUT.json]
 """
 import argparse, glob, html, json, os, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -568,8 +569,10 @@ def ladders(data, grades):
                 nxt = [dict(type=a, params=dict(b), kind="enr", grade=b["grade"], label="Enrichment: " + c, std="") for a, b, c in UP_MULTDIV[g]] + nxt
             rt, rp, rl = reason_for(t, P)
             req.append(dict(type=t, params=P, grade=g, pre=own + prev + chain, fallback=fb, enr=ahead, next=nxt + next_levels(fam, g), g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
-    res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)
-    lads = json.loads(res.stdout)
+    def part(L):  # in parts: all problems in one text is more than node can hold (512 MB)
+        return json.loads(subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(L), capture_output=True, text=True, check=True).stdout)
+    with ThreadPoolExecutor(3) as ex:
+        lads = [x for r in ex.map(part, [req[i:i + 1500] for i in range(0, len(req), 1500)]) for x in r]
     for i in sorted(wps):
         lads.insert(i, wps[i])
     specs, sid, out = [], {}, []

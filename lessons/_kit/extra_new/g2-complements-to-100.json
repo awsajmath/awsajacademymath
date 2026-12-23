@@ -1,0 +1,393 @@
+{
+ "id": "G2_Complements_to_100",
+ "module": "g2_complements_to_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Aisha has these coins. Aisha needs 100 dirhams. How much more does Aisha need?\", multistep=True,\n svg=coins_svg([25, 25, 5, 1, 1], grade=\"Grade 2\"),\n work=eq(\"Aisha has {S} dirhams.\").replace(\"></span>\", ' data-an=\"57\"></span>') + eq(\"{S} dirhams more\").replace(\"></span>\", ' data-an=\"43\"></span>'), a=\"57 dirhams · 57 + 43 = 100 · 43 dirhams more\",\n notes=\"Count the coins: 25, 50, 55, 56, 57. 100 dirhams is 1 riyal. Count on: 57 + 3 = 60, 60 + 40 = 100: 43 dirhams. Watch for 53 (a tens slip).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 5, 1, 1], &quot;grade&quot;: &quot;G2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 100, &quot;open&quot;: true, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 100, &quot;+40&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem Aisha counts coins to 100 dirhams.</p><h4>Teaching point</h4><p>Money to 100 dirhams (1 riyal): 57 and 43 are complements to 100.</p><h4>How to do it</h4><ol><li>Count the coins: 57 dirhams.</li><li>57 to 60 is 3.</li><li>60 to 100 is 40.</li><li>3 + 40 = 43 dirhams.</li></ol><h4>Teacher words</h4><p>“100 dirhams is 1 riyal. Count on from 57.”</p><h4>Students say</h4><p>“Count on from 57 to 100. 57 + 3 = 60. 60 + 40 = 100. Aisha needs 43 dirhams.”</p><h4>ELL access</h4><p>Students say: “*Count on* / from 57 to 100. | 57 + [3] = 60. / 60 + [40] = 100. / Aisha needs [43] dirhams.”</p><h4>Tier 2-3 access</h4><p>Smaller: 50 dirhams first, how many more to 100? Then 57 dirhams.</p><h4>Watch for</h4><p>53 dirhams. Response: “From 60 to 100 is 4 tens.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 5, 1, 1]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [57, 60, 100], &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 100, &quot;+40&quot;]], &quot;open&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count Aisha's play coins, biggest first.</li><li>Add 1 dh coins up to the next ten.</li><li>Add 10 dh coins up to 100.</li><li>Count the coins you added.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 5, 1, 1], &quot;grade&quot;: &quot;G2&quot;}]\"></div><h5>Visual</h5><ol><li>Draw an open line from Aisha's total to 100.</li><li>Jump to the next ten.</li><li>Jump to 100.</li><li>Add the 2 jumps.</li></ol><h5>Teacher words</h5><p>“Count on to 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 5, 1, 1], &quot;grade&quot;: &quot;G2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 100, &quot;open&quot;: true, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 100, &quot;+40&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [57, 60, 100], &quot;window&quot;: [51, 100]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Aisha has 25 dh, 25 dh, 5 dh, 1 dh and 1 dh: point to how many dirhams she has.&quot;, &quot;choices&quot;: [47, 57, 67], &quot;answer&quot;: 57, &quot;correct_when&quot;: &quot;Points to or taps 57: 57 dirhams \\u00b7 57 + 43 = 100 \\u00b7 43 dirhams more&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 5, 1, 1], &quot;grade&quot;: &quot;G2&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many more dirhams Aisha needs to have 100.",
+    "steps": [
+     "Count the coins: 25 + 25 + 5 + 1 + 1 = 57.",
+     "57 + 3 = 60.",
+     "60 + 40 = 100.",
+     "So 3 + 40 = 43. Aisha needs 43 dirhams more."
+    ],
+    "why": "57 dirhams and the missing dirhams make 100 dirhams, which is 1 riyal.",
+    "say": [
+     "Aisha has 57 dirhams.",
+     "57 and 3 make 60.",
+     "Aisha needs 43 dirhams more."
+    ],
+    "answer": "Aisha has 57 dirhams. Aisha needs 43 dirhams more.",
+    "pic": {
+     "fp": "zq6at1",
+     "first": true,
+     "make": [
+      [
+       "Take the same coins as Aisha. Count them: 25, 50, 55, 56, 57.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c5",
+           "c1",
+           "c1"
+          ],
+          {
+           "lab": "57 dh"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add coins to get to 60 dh. Three 1s make 3 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c5",
+           "c1",
+           "c1"
+          ],
+          {
+           "lab": "57 dh"
+          }
+         ],
+         [
+          "mon",
+          [
+           "c1",
+           "c1",
+           "c1"
+          ],
+          {
+           "lab": "3 dh more"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now you have 60 dh. Add 10 dh coins until you have 100 dh. How much did you add in all?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c5",
+           "c1",
+           "c1"
+          ],
+          {
+           "lab": "57 dh"
+          }
+         ],
+         [
+          "mon",
+          [
+           "c1",
+           "c1",
+           "c1",
+           "c10"
+          ],
+          {
+           "q": 1,
+           "lab": "? dh more"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Aisha's coins. Read the number on each coin.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count on, coin by coin. Aisha has 57 dirhams.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          36,
+          84,
+          "25",
+          "b",
+          20
+         ],
+         [
+          "t",
+          110,
+          84,
+          "50",
+          "b",
+          20
+         ],
+         [
+          "t",
+          181,
+          84,
+          "55",
+          "b",
+          20
+         ],
+         [
+          "t",
+          247,
+          84,
+          "56",
+          "b",
+          20
+         ],
+         [
+          "t",
+          311,
+          84,
+          "57",
+          "b",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         342,
+         102
+        ]
+       }
+      ],
+      [
+       "Start at 57. Jump 3 to the next ten, 60.",
+       [
+        {
+         "k": "own",
+         "h": 100
+        },
+        {
+         "k": "open",
+         "stops": [
+          "57",
+          "60",
+          "100"
+         ],
+         "at": [
+          0,
+          9,
+          43
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "+3"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Jump from 60 to 100. This is 4 tens, 40 dirhams.",
+       [
+        {
+         "k": "own",
+         "h": 100
+        },
+        {
+         "k": "open",
+         "stops": [
+          "57",
+          "60",
+          "100"
+         ],
+         "at": [
+          0,
+          9,
+          43
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "+3"
+          ],
+          [
+           1,
+           2,
+           "+40"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the 2 jumps. Write how much more Aisha needs.",
+       [
+        {
+         "k": "own",
+         "h": 100
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 40 = ?",
+          "57 + ? = 100"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         36,
+         84,
+         "25",
+         "b",
+         20
+        ],
+        [
+         "t",
+         110,
+         84,
+         "50",
+         "b",
+         20
+        ],
+        [
+         "t",
+         181,
+         84,
+         "55",
+         "b",
+         20
+        ],
+        [
+         "t",
+         247,
+         84,
+         "56",
+         "b",
+         20
+        ],
+        [
+         "t",
+         311,
+         84,
+         "57",
+         "b",
+         20
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        342,
+        102
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 100
+       },
+       {
+        "k": "open",
+        "stops": [
+         "57",
+         "60",
+         "100"
+        ],
+        "at": [
+         0,
+         9,
+         43
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "+3"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 100
+       },
+       {
+        "k": "open",
+        "stops": [
+         "57",
+         "60",
+         "100"
+        ],
+        "at": [
+         0,
+         9,
+         43
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "+3"
+         ],
+         [
+          1,
+          2,
+          "+40"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 100
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "3 + 40 = 43",
+         "57 + 43 = 100"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Aisha has these coins. Aisha needs 100 dirhams. How much more does Aisha need? // Aisha has [57] dirhams.   [43] dirhams more"
+   },
+   "g3": {
+    "say": "Count the coins, then count on to 100.",
+    "ask": "How much more does Aisha need?",
+    "right": "57 dirhams · 57 + 43 = 100 · 43 dirhams more",
+    "mistake": "Writes 53: makes the tens add to 10, not 9."
+   },
+   "materials": "12 coins"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "id": "G2_Spot_the_pattern",
+ "module": "g2_spot_the_pattern",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Subtract. Use the column method.\", svg=colsum(697, 40, \"−\", heads=\"HTO\"), a=\"657\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we subtract in columns.</p><h4>Teaching point</h4><p>40 is 4 tens and 0 ones: line the 4 under the tens. 9 tens − 4 tens = 5 tens: 657.</p><h4>How to do it</h4><ol><li>Ones: 7 − 0 = 7.</li><li>Tens: 9 − 4 = 5.</li><li>Hundreds: 6.</li></ol><h4>ELL access</h4><p>Students say: “*Ones under ones*, / tens under tens. / 40 is 4 tens. | 9 tens − 4 tens / = [5] tens. / 697 − 40 = [657].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the ones, 7 − 0 = 7, are done. Student subtracts the tens.</p><h4>Watch for</h4><p>Writing 693. Response: “40 is 4 tens. Where does the 4 go?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 697, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 697 with base 10.</li><li>Take away 4 rods.</li><li>Read the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;op&quot;: &quot;-&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 697 and 40 in the columns on the slide.</li><li>Subtract the ones.</li><li>Subtract the tens.</li><li>Write the hundreds digit.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“40 is 4 tens: the 4 goes under the tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 697, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 697, &quot;b&quot;: 40, &quot;op&quot;: &quot;-&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [656, 657, 658], &quot;answer&quot;: 657, &quot;correct_when&quot;: &quot;Shows 657 (number cards, arrow cards or base ten): 657&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 697, &quot;show&quot;: &quot;hidden&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 697 − 40.",
+    "steps": [
+     "Ones: 7 − 0 = 7.",
+     "Tens: 9 − 4 = 5.",
+     "Hundreds: 6 stays the same. There is nothing to take away.",
+     "So 697 − 40 = 657."
+    ],
+    "why": "40 is 4 tens and 0 ones. Only the tens digit changes.",
+    "say": [
+     "Ones first: 7 − 0 = 7.",
+     "Tens: 9 − 4 = 5.",
+     "697 − 40 = 657."
+    ],
+    "answer": "697 − 40 = 657.",
+    "pic": {
+     "fp": "1jc0d63",
+     "make": [
+      [
+       "Build 697: 6 flats, 9 rods and 7 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          6,
+          9,
+          7,
+          {
+           "lab": "697"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "The other number is 40. How many rods make 40?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           6,
+           9,
+           7,
+           {
+            "lab": "697"
+           }
+          ],
+          [
+           "t",
+           "40 = ? rods",
+           "n",
+           28
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "40 is 4 rods. Point to 4 rods in 697.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           6,
+           9,
+           7,
+           {
+            "lab": "697"
+           }
+          ],
+          [
+           "b10",
+           0,
+           4,
+           0,
+           {
+            "lab": "40"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now you take away 4 rods. Count the hundreds, the tens and the ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          6,
+          9,
+          7,
+          {
+           "lab": "697 − 40 = ?"
+          }
+         ],
+         [
+          "t",
+          "? hundreds, ? tens, ? ones",
+          "n",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the columns. 40 is 4 tens and 0 ones. The 4 is under T.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M114,104 h124 v60 h-124 Z",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start with the ones. 7 − 0 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M178,40 h60 V232 h-60 Z",
+          "p"
+         ],
+         [
+          "t",
+          208,
+          201,
+          "?",
+          "r",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "7 − 0 = 7. Write 7 ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M178,40 h60 V232 h-60 Z",
+          "p"
+         ],
+         [
+          "t",
+          208,
+          201,
+          "7",
+          "b",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the tens. 9 tens − 4 tens = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M114,40 h60 V232 h-60 Z",
+          "p"
+         ],
+         [
+          "t",
+          208,
+          201,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          144,
+          201,
+          "?",
+          "r",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the tens. Take away nothing in the hundreds. Write the hundreds.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          208,
+          201,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          144,
+          201,
+          "?",
+          "r",
+          36
+         ],
+         [
+          "t",
+          80,
+          201,
+          "?",
+          "r",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M178,40 h60 V232 h-60 Z",
+         "p"
+        ],
+        [
+         "t",
+         208,
+         201,
+         "?",
+         "b",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M114,40 h60 V232 h-60 Z",
+         "p"
+        ],
+        [
+         "t",
+         208,
+         201,
+         "7",
+         "b",
+         36
+        ],
+        [
+         "t",
+         144,
+         201,
+         "?",
+         "b",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M50,40 h60 V232 h-60 Z",
+         "p"
+        ],
+        [
+         "t",
+         208,
+         201,
+         "7",
+         "b",
+         36
+        ],
+        [
+         "t",
+         144,
+         201,
+         "5",
+         "b",
+         36
+        ],
+        [
+         "t",
+         80,
+         201,
+         "6",
+         "b",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         208,
+         201,
+         "7",
+         "b",
+         36
+        ],
+        [
+         "t",
+         144,
+         201,
+         "5",
+         "b",
+         36
+        ],
+        [
+         "t",
+         80,
+         201,
+         "6",
+         "b",
+         36
+        ]
+       ]
+      }
+     ]
+    },
+    "mid": {
+     "1": [
+      "7"
+     ],
+     "2": [
+      "5"
+     ]
+    },
+    "ask": "Subtract. Use the column method."
+   },
+   "g3": {
+    "say": "Subtract the ones, then the tens, then the hundreds.",
+    "ask": "What is the answer?",
+    "right": "657",
+    "mistake": "Writes 693: lines up the 4 under the ones, not the tens."
+   },
+   "materials": "6 base 10 flats, 9 base 10 rods, 7 base 10 unit cubes"
+  }
+ ]
+}

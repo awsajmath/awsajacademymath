@@ -24,6 +24,8 @@
   "94d5788aab": "I check the faces / at the *back* too. | A [6], B [5], / C [6], D [5].",
   "25a28eeaaf": "A cube has *6 faces*. / Count in 6s. | 6, 12, 18. / Dawood can cover [3] cubes.",
   "2e66109cd5": "Count the face / on the *bottom* too. | 1 + 4 = [5] faces. / It is [false].",
-  "cde693c29c": "The *curved* part / is not a face. | Cone [C], cylinder [A], / sphere [B]."
+  "cde693c29c": "The *curved* part / is not a face. | Cone [C], cylinder [A], / sphere [B].",
+  "ca7d73f817": "I look at the *flat* faces / on each shape. | The cube has 6 square faces. / It is [C].",
+  "c5ebe1495c": "A face must be *flat*. / The curved side / is not a face. | A cone has [1] flat face / and [1] curved surface."
  }
 }

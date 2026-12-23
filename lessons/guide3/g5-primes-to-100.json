@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Use the divisibility rule for 3.",
-   "ask": "Is 57 prime?",
+   "ask": "Is 69 prime?",
    "look_for": {
-    "right": "5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
-    "mistake": "Saying yes because 57 is odd."
+    "right": "6 + 9 = 15, so 69 ÷ 3. 69 = 3 × 23. Not prime.",
+    "mistake": "Saying yes because 69 is odd."
    }
   },
   {

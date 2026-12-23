@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Count the full columns, then compare the 3 numbers.",
-   "ask": "Is 40/100 equal to 0.4?",
+   "ask": "Is 70/100 equal to 0.7?",
    "look_for": {
-    "right": "True. 40 hundredths fill 4 columns: 4 tenths.",
-    "mistake": "Says False: thinks 0.4 is smaller than 0.40."
+    "right": "True. 70 hundredths fill 7 columns: 7 tenths.",
+    "mistake": "Says False: thinks 0.7 is smaller than 0.70."
    }
   },
   {

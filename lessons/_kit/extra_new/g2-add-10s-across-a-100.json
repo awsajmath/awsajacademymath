@@ -1,0 +1,37 @@
+{
+ "id": "G2_Add_10s_across_a_100",
+ "module": "g2_add_10s_across_a_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad says: “When I add 4 tens, only the tens digit changes.” 1. Find 683 + 40. 2. Is Hamad always correct?\",\n work=fr(\"683 + 40 = {B}\") + choices([\"Yes\", \"No\"]), a=\"723 · No: the hundreds changed too\",\n notes=\"ASK: “8 tens plus 4 tens?” (12 tens). SAY: “10 tens make 1 hundred. 723: the hundreds changed.” Then 712 + 40 = 752: only the tens. “Hamad is sometimes correct.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 683, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 680, &quot;to&quot;: 740, &quot;step&quot;: 10, &quot;labels&quot;: [683, 703, 723], &quot;jumps&quot;: [[683, 703, &quot;+20&quot;], [703, 723, &quot;+20&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we test Hamad's idea with 683 + 40.</p><h4>Teaching point</h4><p>Adding tens sometimes crosses a hundred; then the hundreds change too.</p><h4>How to do it</h4><ol><li>8 tens plus 4 tens is 12 tens.</li><li>10 tens make 1 hundred: 7 hundreds, 2 tens.</li><li>Write 723.</li><li>The hundreds changed. Circle No.</li></ol><h4>Teacher words</h4><p>“Did only the tens change? Prove it.”</p><h4>Students say</h4><p>“8 tens + 4 tens = 12 tens. The hundreds change. 683 + 40 = 723. Hamad is not right.”</p><h4>ELL access</h4><p>Students say: “8 tens + 4 tens / = 12 tens. / The *hundreds change*. | 683 + 40 = [723]. / Hamad is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 8 + 4 = 12, so 8 tens + 4 tens = 12 tens. Then 683 + 40.</p><h4>Watch for</h4><p>Writing 623 (keeps the 6 hundreds). Response: “12 tens. Exchange 10 tens for 1 hundred.”</p><h4>This shows</h4><p>Sees that the hundreds digit can change.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 683}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 680, &quot;to&quot;: 740, &quot;step&quot;: 10, &quot;labels&quot;: [683, 703, 723], &quot;jumps&quot;: [[683, 703, &quot;+20&quot;], [703, 723, &quot;+20&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 683 with flats, rods and cubes.</li><li>Add 4 rods.</li><li>Exchange 10 rods for 1 flat.</li><li>Look at which digits changed.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 683, &quot;b&quot;: 40, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a line from 683.</li><li>Jump +20 to 703.</li><li>Jump +20.</li><li>Look at the hundreds digit.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 683, &quot;jumps&quot;: [[683, 703, &quot;+20&quot;]], &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [683, 703], &quot;step&quot;: 10, &quot;to&quot;: 743}]\"></div><h5>Teacher words</h5><p>“Did the hundreds change? Then Hamad is not always right.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;a&quot;: 683, &quot;b&quot;: 40, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 683, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 680, &quot;to&quot;: 740, &quot;step&quot;: 10, &quot;labels&quot;: [683, 703, 723], &quot;jumps&quot;: [[683, 703, &quot;+20&quot;], [703, 723, &quot;+20&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 683 + 40 with your number cards.&quot;, &quot;choices&quot;: [722, 723, 724], &quot;answer&quot;: 723, &quot;correct_when&quot;: &quot;Shows 723 (number cards, arrow cards or base ten): 723 \\u00b7 No: the hundreds changed too&quot;, &quot;tool&quot;: {&quot;a&quot;: 683, &quot;b&quot;: 40, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 683 + 40, and if Hamad is always correct.",
+    "steps": [
+     "40 is 4 tens. 8 tens + 4 tens = 12 tens.",
+     "Exchange 10 tens for 1 hundred.",
+     "Now 7 hundreds, 2 tens and 3 ones.",
+     "The hundreds changed too, so Hamad is not always correct.",
+     "So 683 + 40 = 723. Circle No."
+    ],
+    "why": "12 tens is 1 hundred and 2 tens, so the hundreds digit changes too.",
+    "say": [
+     "12 tens: I exchange 10 tens.",
+     "The hundreds change.",
+     "683 + 40 = 723."
+    ],
+    "answer": "723. No, Hamad is not always correct.",
+    "ask": "Hamad says: “When I add 4 tens, only the tens digit changes.” // 1. Find 683 + 40 = [723]   2. Is Hamad always correct? {Yes|*No}"
+   },
+   "g3": {
+    "say": "Let's add 4 tens to 683 and see which digits change.",
+    "ask": "What is 683 + 40?",
+    "right": "723 · No: the hundreds changed too",
+    "mistake": "Writing 623 and keeping 6 hundreds."
+   },
+   "materials": "7 base 10 flats, 12 base 10 rods, 3 base 10 unit cubes"
+  }
+ ]
+}

@@ -467,5 +467,25 @@
     ["So which time comes first? Circle the name.", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280]}, {"k": "gk", "p": [["opt", ["a) Saad", "b) Ali"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is it half past 11?",
+  "steps": [
+   "The long hand points to 6. It is half past.",
+   "The short hand is between 10 and 11.",
+   "It has passed 10. It is not at 11 yet.",
+   "So circle False. It is half past 10."
+  ],
+  "why": "At half past, the short hand is halfway to the next hour.",
+  "say": [
+   "Long hand on 6: half past.",
+   "The short hand passed 10.",
+   "It is half past 10."
+  ],
+  "answer": "False. It is half past 10.",
+  "pic": {"fp": "tdei64", "make": [["Make Sara’s time. Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}], ["Turn the long hand halfway around, to 6.", {"k": "gk", "p": [["row", ["clk", 11, 30, {"a": [0, 30], "lab": "half past 11"}]]]}], ["Look at the short hand. Which 2 numbers is it between?", {"k": "gk", "p": [["row", ["clk", 11, 30, {"lab": "half past 11"}]]]}], ["At half past 11, it is between 11 and 12.", {"k": "gk", "p": [["row", ["clk", 11, 30, {"lab": "between 11 and 12"}]]]}], ["Look at the card clock. Is it the same as your clock?", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["clk", 11, 30, {"r": 70, "lab": "half past 11"}]]]}]]], "see": [["Look at the clock. Sara says it is half past 11.", {"k": "own"}], ["Look at the long red hand. Where does it point?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,152 L90,109 L110,109 L110,152", "g"]]}], ["It points to 6. It is half past.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M87.0,155.0 h26 v26 h-26 Z", "g"]]}], ["Look at the short blue hand. Which 2 numbers is it between?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M86.6,100.7 L60.4,74.5 L74.5,60.4 L100.7,86.6 Z", "g"]]}], ["It is between 10 and 11.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M27.1,53.0 h28 v26 h-28 Z", "g"], ["path", "M52.0,28.1 h28 v26 h-28 Z", "g"]]}], ["The hand moves around this way. Which number has it passed?", {"k": "own", "crop": [-14, -14, 214, 248], "marks": [["path", "M27.1,53.0 h28 v26 h-28 Z", "g"], ["path", "M52.0,28.1 h28 v26 h-28 Z", "g"], ["arrow", 8.2, 47.0, 51.9, 5.6, "g"]]}], ["So write the number it has passed. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "half past [?]", 36], ["opt", ["True", "False"]]]}]]]},
+  "fill": [
+   "10"
+  ]
  }
 }

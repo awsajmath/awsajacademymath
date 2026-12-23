@@ -26,6 +26,8 @@
   "ee753c1d35": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / The arrow is on [7,140].",
   "66850e383e": "2,000 to 2,200: / each *interval* is worth 200. | 2,200, [2,400], / [2,600], [2,800], 3,000.",
   "5ca12ee7ac": "*Equal* steps / on each side of 2,400. / I choose a jump of 100. | 2,400 − 100 = [2,300]. / 2,400 + 100 = [2,500].",
-  "cc11708728": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / The arrow is on [7,140]."
+  "cc11708728": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / The arrow is on [7,140].",
+  "cd2b834aff": "Each *interval* is worth 1,000. / I jump from 0. | 4,000 is [4] jumps. / 9,000 is [9] jumps.",
+  "bccbd83d40": "The *midpoint* is halfway. / The difference is 1,000. | 1,000 ÷ 2 = [500]. / 7,000 + [500] = [7,500]."
  }
 }

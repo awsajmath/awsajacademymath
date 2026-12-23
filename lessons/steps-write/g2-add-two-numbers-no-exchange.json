@@ -480,5 +480,45 @@
   },
   "fill": ["7"],
   "mid": {"3": ["7"]}
+ },
+ "youdo-8": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 2 + 4 = 6.",
+   "Tens: 6 + 3 = 9.",
+   "Hundreds: 5 + 2 = 7.",
+   "So the missing digits are 5, 4 and 9. 562 + 234 = 796."
+  ],
+  "why": "Each column is its own small addition.",
+  "say": [
+   "Work on one column at a time.",
+   "2 and 4 make 6.",
+   "562 + 234 = 796."
+  ],
+  "answer": "The missing digits are 5, 4 and 9. 562 + 234 = 796.",
+  "pic": {"fp": "39wv4m", "make": [["Ones: take 2 cubes. Add cubes until you have 6. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 2], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 6]]]}], ["Tens: take 6 rods and 3 rods. Push them together. Count them.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0], ["t", "+", "n", 30], ["b10", 0, 3, 0], ["t", "=  ?", "n", 30]]]}], ["Hundreds: take 2 flats. Add flats until you have 7. Count what you add.", {"k": "gk", "p": [["b10", 2, 0, 0], ["t", "+  ?  =", "n", 38], ["b10", 7, 0, 0]]}]], "see": [["Look at the ones: 2 + ? = 6.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "6", "parts": [[2, "2", "o"], [4, "?", "w"]]}]}]], ["Look at the tens: 6 + 3 = ?. Add 2 parts.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6", "o"], [3, "3", "g"]]}]}]], ["Look at the hundreds: ? + 2 = 7.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "7", "parts": [[2, "2", "o"], [5, "?", "w"]]}]}]], ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}]]},
+  "fill": [
+   "5",
+   "4",
+   "9"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: the 3 missing bricks.",
+  "steps": [
+   "Left brick: 213 + 132 = 345.",
+   "Right brick: 132 + 421 = 553.",
+   "The top brick is the total of these 2 bricks.",
+   "So 345 + 553 = 898. The top brick is 898."
+  ],
+  "why": "Each brick is the total of the 2 bricks under it.",
+  "say": [
+   "Add 2 bricks.",
+   "Write the total above.",
+   "The top brick is 898."
+  ],
+  "answer": "The missing bricks are 345, 553 and 898.",
+  "pic": {"fp": "pg84wu", "first": true, "make": [["Build 213 with counters. Build 132 under it. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1, "O": 3}, {"H": 1, "T": 3, "O": 2}]}], ["Now build 132 and 421. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3, "O": 2}, {"H": 4, "T": 2, "O": 1}]}], ["Write your 2 totals in the middle bricks. Add them for the top brick.", [{"k": "own", "marks": [["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}, {"k": "eq", "rows": ["? + ? = ?"]}]]], "see": [["Look at 213 and 132. The brick above them is their total.", {"k": "own", "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}], ["Add 213 + 132 in columns: ones, tens, hundreds.", [{"k": "own", "h": 160, "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "?", "r", 32]]}, {"k": "col", "op": "+", "rows": ["213", "132"], "ans": "?", "heads": true}]], ["Look at 132 and 421. Add them for the next brick.", [{"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32]], "h": 160}, {"k": "col", "op": "+", "rows": ["132", "421"], "ans": "?", "heads": true}]], ["So add the 2 middle bricks. Write their total in the top brick.", {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}]], "write": [{"k": "own", "marks": [["path", "M4,144 H224 V214 H4 Z", "r"], ["arrow", 114, 142, 114, 126, "r"], ["t", 114, 109, "345", "b", 32]]}, {"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "345", "b", 32], ["t", 224, 109, "553", "b", 32]]}, {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "345", "b", 32], ["t", 224, 109, "553", "b", 32], ["t", 169, 39, "?", "b", 32]]}, {"k": "own", "marks": [["t", 114, 109, "345", "b", 32], ["t", 224, 109, "553", "b", 32], ["t", 169, 39, "898", "b", 32]]}]},
+  "ask": "Complete the addition pyramid. Add 2 bricks to find the brick above."
  }
 }

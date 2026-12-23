@@ -480,5 +480,59 @@
     ["So write how much each interval is. Count on to check that you land on 100.", [{"k": "own", "marks": [["path", "M40 18Q54.0 -10 68 18", "r"], ["path", "M68 18Q82.0 -10 96 18", "r"], ["path", "M96 18Q110.0 -10 124 18", "r"], ["path", "M124 18Q138.0 -10 152 18", "r"], ["path", "M152 18Q166.0 -10 180 18", "r"]], "crop": [0, -34, 220, 110], "h": 150}, {"k": "eq", "rows": ["100 ÷ 5 = ?"]}]]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: the midpoint of the number line.",
+  "steps": [
+   "From 700 to 800 is 100.",
+   "Half of 100 is 50.",
+   "So the midpoint is 700 + 50 = 750."
+  ],
+  "why": "750 is 50 more than 700 and 50 less than 800.",
+  "say": [
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "The midpoint is 750."
+  ],
+  "answer": "The midpoint is 700 + 50 = 750.",
+  "ask": "Find the midpoint. // 100 ÷ 2 = [50] , The midpoint is [750]"
+ },
+ "youdo-10": {
+  "goal": "We decide: where 150 and 950 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "150 is halfway between 100 and 200.",
+   "950 is halfway between 900 and 1,000.",
+   "So draw 150 and 950 each halfway between 2 marks."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "150 is halfway.",
+   "950 is halfway.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 150 and 950 each halfway between 2 marks.",
+  "ask": "Draw an arrow to 150 and to 950.",
+  "pic": {"fp": "1txxx35", "first": true, "make": [["Hold a counting stick. One end is 0. The other end is 1,000. It has 10 equal parts.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000]}], ["Count in 100s along the stick. Which 2 marks is 150 between?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "+100"], [100, 200, ""], [200, 300, ""]]}], ["150 is between 100 and 200. Put a counter halfway between them.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}]], "see": [["Look at the number line. It goes from 0 to 1,000.", {"k": "own"}], ["Count the intervals from 0 to 1,000. How much is each one?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "1"], [100, 200, "2"], [200, 300, "3"], [300, 400, "4"], [400, 500, "5"], [500, 600, "6"], [600, 700, "7"], [700, 800, "8"], [800, 900, "9"], [900, 1000, "10"]]}], ["Look between 100 and 200. Halfway between them is 150.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}], ["Look between 900 and 1,000. What is halfway?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 900, 1000], "shade": [[900, 1000, "y"]], "half": 950}], ["So draw one arrow to each halfway place. Write 150 and 950.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000]}]], "write": [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "1"], [100, 200, "2"], [200, 300, "3"], [300, 400, "4"], [400, 500, "5"], [500, 600, "6"], [600, 700, "7"], [700, 800, "8"], [800, 900, "9"], [900, 1000, "10"]]}, [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"]]}, {"k": "eq", "rows": ["1,000 ÷ 10 = ?"]}], {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 900, 1000], "shade": [[900, 1000, "y"]], "half": 950}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[150, "150", "b"], [950, "950", "b"]]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 500 to 1,000.",
+   "The difference is 500. 500 ÷ 10 = 50. Each interval is 50.",
+   "First arrow: 1 interval after 500 is 550.",
+   "Second arrow: 3 intervals after 550 is 700.",
+   "Third arrow: 5 intervals after 700 is 950.",
+   "So the arrows point to 550, 700 and 950."
+  ],
+  "why": "Each interval is 50, so count on to each arrow.",
+  "say": [
+   "Each interval is 50.",
+   "Count on to each arrow.",
+   "550, 700 and 950."
+  ],
+  "answer": "The arrows point to 550, 700 and 950."
  }
 }

@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Find the crayons first, then share them into pots.",
-   "ask": "How many pots does Mrs Rose need?",
+   "say": "Find the markers first, then share them into pots.",
+   "ask": "How many pots does Mrs Amal need?",
    "look_for": {
-    "right": "9 pots",
-    "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
+    "right": "8 pots",
+    "mistake": "Writes 7 pots or 7 r 1: the last marker needs a pot."
    }
   },
   {

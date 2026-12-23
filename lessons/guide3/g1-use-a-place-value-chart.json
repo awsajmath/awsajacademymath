@@ -26,8 +26,8 @@
   {"n": 24, "say": "Find the tens digit first.", "ask": "What is 8 tens and 1 one?", "look_for": {"right": "b) 81", "mistake": "Circles 18: swaps the tens and the ones."}},
   {"n": 25, "say": "Build it to check.", "ask": "What is 3 tens and 5 ones?", "look_for": {"right": "True. True. False (it is 35).", "mistake": "Says True for 53."}},
   {"n": 26, "say": "1 digit in each column.", "ask": "What goes in the Tens column?", "look_for": {"right": "6 in Tens, 0 in Ones.", "mistake": "Writes 60 in the Tens column."}},
-  {"n": 27, "say": "1 digit goes in each column.", "ask": "What digit goes in the Tens column?", "look_for": {"right": "No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75.", "mistake": "Says Yes because 7 tens is 70."}},
-  {"n": 28, "say": "Find the tens digit and the ones digit in 47.", "ask": "How many rods show 47?", "look_for": {"right": "4 rods in Tens. 7 cubes in Ones.", "mistake": "Draws 7 rods and 4 cubes."}},
-  {"n": 29, "say": "Find the digit in Tens and in Ones.", "ask": "How many tens are there?", "look_for": {"right": "3 tens and 2 ones. 32.", "mistake": "Writes 23, swapping."}},
+  {"n": 27, "say": "1 digit goes in each column.", "ask": "What digit goes in the Tens column?", "look_for": {"right": "No. Write 8 in Tens, not 80. The 8 means 8 tens. The number is 84.", "mistake": "Says Yes because 8 tens is 80."}},
+  {"n": 28, "say": "Find the tens digit and the ones digit in 54.", "ask": "How many rods show 54?", "look_for": {"right": "5 rods in Tens. 4 cubes in Ones.", "mistake": "Draws 4 rods and 5 cubes."}},
+  {"n": 29, "say": "Find the digit in Tens and in Ones.", "ask": "How many tens are there?", "look_for": {"right": "5 tens and 8 ones. 58.", "mistake": "Writes 85, mixing up tens and ones."}},
   {"n": 30, "say": "Put each digit in its column first.", "ask": "What is 6 tens and 3 ones?", "look_for": {"right": "Yes. 6 tens and 3 ones is 63. The tens digit comes first.", "mistake": "Says No because 3 came first."}}
  ]}

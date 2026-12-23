@@ -1,0 +1,760 @@
+{
+ "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+ "module": "g5_classify_two_dimensional_figures",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False. All parallelograms are rhombuses.\", svg=quads_row([\"parallelogram\", \"rhombus\"], tags=False, labels=[\"parallelogram\", \"rhombus\"]),\n             work=TF, a=\"False: a parallelogram does not always have 4 equal sides.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;, &quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h4>Introduce</h4><p>We think: are all parallelograms rhombuses?</p><h4>Teaching point</h4><p>False: a parallelogram does not always have 4 equal sides.</p><h4>How to do it</h4><ol><li>What makes a rhombus? 2 pairs of parallel sides and 4 equal sides.</li><li>Does every parallelogram have 4 equal sides? No.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “A rhombus needs / 2 pairs of parallel sides / and *4 equal sides*. | All parallelograms are rhombuses: / [false].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show a long parallelogram and a rhombus. Ask, are all 4 sides equal?</p><h4>Watch for</h4><p>True, because the last one was true. Response: “The order matters. Check the sides.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;, &quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Get a pile of paper parallelograms of different sizes.</li><li>Test each one for the rhombus property: 4 equal sides.</li><li>Every one passes? True. One fails? False. Here: False.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;, &quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Find parallelogram and rhombus on the family tree.</li><li>Is parallelogram under rhombus? Under means it has all its properties.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;, &quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“Check the property, not how it looks.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;, &quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 6, &quot;shapes&quot;: [[[1, 0], [5, 0], [4, 2], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;venn&quot;, &quot;type&quot;: &quot;carroll&quot;, &quot;rules&quot;: [&quot;2 pairs of parallel sides&quot;, &quot;4 equal sides&quot;], &quot;items&quot;: [&quot;square&quot;, &quot;rectangle&quot;, &quot;rhombus&quot;, &quot;parallelogram&quot;, &quot;trapezoid&quot;, &quot;kite&quot;]}]\" data-meta=\"{&quot;venn&quot;: {&quot;name&quot;: &quot;Venn and Carroll diagrams&quot;, &quot;why&quot;: &quot;Sort numbers or shapes into overlapping circles (Venn) or a 2 \\u00d7 2 grid (Carroll) by two rules.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: are all parallelograms rhombuses? True or False.",
+    "steps": [
+     "What makes a rhombus? 2 pairs of parallel sides and 4 equal sides.",
+     "Does every parallelogram have 4 equal sides? No.",
+     "A long parallelogram has 2 long sides and 2 short sides.",
+     "So circle False: not every parallelogram is a rhombus."
+    ],
+    "why": "A long parallelogram does not have 4 equal sides, so it is not a rhombus.",
+    "say": [
+     "A rhombus has 4 equal sides.",
+     "A long parallelogram does not."
+    ],
+    "answer": "False: a parallelogram does not always have 4 equal sides.",
+    "ask": "Circle True or False. All parallelograms are rhombuses. {True|*False}",
+    "pic": {
+     "fp": "vd20hn",
+     "first": true,
+     "make": [
+      [
+       "Take 2 long strips and 2 short strips. Make a parallelogram.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            4,
+            0
+           ],
+           [
+            5.2,
+            2.2
+           ],
+           [
+            1.2,
+            2.2
+           ]
+          ],
+          "c": "b",
+          "sides": [
+           "long",
+           "short",
+           "long",
+           "short"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 4 strips of the same length. Make a rhombus.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            1.8,
+            0
+           ],
+           [
+            3.6,
+            1.5
+           ],
+           [
+            1.8,
+            3
+           ],
+           [
+            0,
+            1.5
+           ]
+          ],
+          "c": "g",
+          "ticks": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put them side by side. Look at the first shape. Are all 4 strips the same length?",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            4,
+            0
+           ],
+           [
+            5.2,
+            2.2
+           ],
+           [
+            1.2,
+            2.2
+           ]
+          ],
+          "c": "b",
+          "t": "parallelogram"
+         },
+         {
+          "p": [
+           [
+            1.8,
+            0
+           ],
+           [
+            3.6,
+            1.5
+           ],
+           [
+            1.8,
+            3
+           ],
+           [
+            0,
+            1.5
+           ]
+          ],
+          "c": "g",
+          "t": "rhombus"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 shapes. The arrows show parallel sides. The red marks show equal sides.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         -20,
+         -12,
+         520,
+         204
+        ]
+       }
+      ],
+      [
+       "Look at the rhombus. All 4 sides have the same red mark. What does this tell you?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          300,
+          10,
+          160,
+          136
+         ]
+        ],
+        "crop": [
+         -20,
+         -12,
+         520,
+         204
+        ]
+       }
+      ],
+      [
+       "Look at the parallelogram. Do all 4 sides have the same red mark?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          8,
+          8,
+          218,
+          120
+         ]
+        ],
+        "crop": [
+         -20,
+         -12,
+         520,
+         204
+        ]
+       }
+      ],
+      [
+       "So decide: is every parallelogram a rhombus? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          -20,
+          -12,
+          520,
+          204
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         300,
+         10,
+         160,
+         136
+        ]
+       ],
+       "crop": [
+        -20,
+        -12,
+        520,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         8,
+         8,
+         218,
+         120
+        ]
+       ],
+       "crop": [
+        -20,
+        -12,
+        520,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         117,
+         8,
+         "long",
+         "r",
+         22
+        ],
+        [
+         "t",
+         117,
+         124,
+         "long",
+         "r",
+         22
+        ],
+        [
+         "t",
+         12,
+         62,
+         "short",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         62,
+         "short",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        -20,
+        -12,
+        520,
+        204
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          117,
+          8,
+          "long",
+          "r",
+          22
+         ],
+         [
+          "t",
+          117,
+          124,
+          "long",
+          "r",
+          22
+         ],
+         [
+          "t",
+          12,
+          62,
+          "short",
+          "r",
+          22
+         ],
+         [
+          "t",
+          226,
+          62,
+          "short",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         -20,
+         -12,
+         520,
+         204
+        ],
+        "h": 200
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Test every kind of parallelogram. Look at the sides.",
+    "ask": "Are all parallelograms rhombuses?",
+    "right": "False: a parallelogram does not always have 4 equal sides.",
+    "mistake": "Circles True: thinks 2 pairs of parallel sides always means 4 equal sides."
+   },
+   "materials": "5 paper parallelograms (different sizes)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Circle the property that all rhombuses have.\", svg=quad(\"rhombus\"),\n             work=choices([\"4 equal sides\", \"2 long sides and 2 short sides\", \"4 right angles\"]), a=\"4 equal sides\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h4>Introduce</h4><p>We find the property all rhombuses have.</p><h4>Teaching point</h4><p>4 equal sides.</p><h4>How to do it</h4><ol><li>Read each property.</li><li>Check the rhombus: all sides equal, no right angles.</li><li>Circle 4 equal sides.</li></ol><h4>ELL access</h4><p>Students say: “A *rhombus* has / 4 equal sides. | I circle / [4 equal sides].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 4 right angles and 4 equal sides. Measure the rhombus's sides.</p><h4>Watch for</h4><p>4 right angles. Response: “Look at the corners. Are they square corners?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make rhombuses with 4 straws of the same length joined at the ends.</li><li>Push them: the corners change, the sides stay equal.</li><li>Only “4 equal sides” is always true.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 3 different rhombuses.</li><li>Measure the sides of each one: the 4 sides are always equal.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Teacher words</h5><p>“A property for ALL must be true for every one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 7, &quot;shapes&quot;: [[[3, 0], [6, 2], [3, 4], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;sortcircles&quot;, &quot;type&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;4 right angles&quot;, &quot;4 equal sides&quot;], &quot;items&quot;: [&quot;square&quot;, &quot;rectangle&quot;, &quot;rhombus&quot;, &quot;parallelogram&quot;, &quot;trapezoid&quot;, &quot;kite&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the property that all rhombuses have.",
+    "steps": [
+     "4 equal sides: every rhombus has them. Yes.",
+     "2 long sides and 2 short sides: a rhombus never has them. No.",
+     "4 right angles: a slanted rhombus has none. No.",
+     "So circle 4 equal sides. The other 2: no."
+    ],
+    "why": "Every rhombus has 4 equal sides, but not all have right angles.",
+    "say": [
+     "All 4 sides are equal.",
+     "I circle 4 equal sides."
+    ],
+    "answer": "All rhombuses have 4 equal sides.",
+    "ask": "Circle the property that all rhombuses have. // {*4 equal sides|2 long sides and 2 short sides|4 right angles}",
+    "pic": {
+     "fp": "1x70cn3",
+     "first": true,
+     "make": [
+      [
+       "Take 4 strips of the same length. Join the ends to make a rhombus.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            2.2,
+            0
+           ],
+           [
+            4.4,
+            1.2
+           ],
+           [
+            2.2,
+            2.4
+           ],
+           [
+            0,
+            1.2
+           ]
+          ],
+          "c": "b",
+          "ticks": [
+           1,
+           1,
+           1,
+           1
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Push the corners. You can make other rhombuses. Do the strips change length?",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            2.2,
+            0
+           ],
+           [
+            4.4,
+            1.2
+           ],
+           [
+            2.2,
+            2.4
+           ],
+           [
+            0,
+            1.2
+           ]
+          ],
+          "c": "b",
+          "ticks": [
+           1,
+           1,
+           1,
+           1
+          ]
+         },
+         {
+          "p": [
+           [
+            1.77,
+            0
+           ],
+           [
+            3.54,
+            1.77
+           ],
+           [
+            1.77,
+            3.54
+           ],
+           [
+            0,
+            1.77
+           ]
+          ],
+          "c": "g",
+          "ticks": [
+           1,
+           1,
+           1,
+           1
+          ],
+          "right": [
+           0,
+           1,
+           2,
+           3
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold a paper corner. This is a right angle. Try it in the corners of the slanted rhombus. Does it fit?",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            2.2,
+            0
+           ],
+           [
+            4.4,
+            1.2
+           ],
+           [
+            2.2,
+            2.4
+           ],
+           [
+            0,
+            1.2
+           ]
+          ],
+          "c": "b",
+          "ticks": [
+           1,
+           1,
+           1,
+           1
+          ]
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "y",
+          "right": [
+           0
+          ],
+          "t": "paper corner"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the rhombus. The red marks show equal sides. How many sides have the mark?",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         -10,
+         -2,
+         200,
+         160
+        ]
+       }
+      ],
+      [
+       "Trace the 4 sides. Can you find long sides and short sides?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M90 20 L160 78 L90 136 L20 78 Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -10,
+         -2,
+         200,
+         160
+        ]
+       }
+      ],
+      [
+       "Look at the 4 corners. Is each corner a right angle?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          74,
+          8,
+          32,
+          30
+         ],
+         [
+          "ring",
+          74,
+          118,
+          32,
+          30
+         ],
+         [
+          "ring",
+          8,
+          63,
+          32,
+          30
+         ],
+         [
+          "ring",
+          140,
+          63,
+          32,
+          30
+         ]
+        ],
+        "crop": [
+         -10,
+         -2,
+         200,
+         160
+        ]
+       }
+      ],
+      [
+       "So circle the property that every rhombus has.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         -10,
+         -2,
+         200,
+         160
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -10,
+        -2,
+        200,
+        160
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M90 20 L160 78 L90 136 L20 78 Z",
+         "b"
+        ]
+       ],
+       "crop": [
+        -10,
+        -2,
+        200,
+        160
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         74,
+         8,
+         32,
+         30
+        ],
+        [
+         "ring",
+         74,
+         118,
+         32,
+         30
+        ],
+        [
+         "ring",
+         8,
+         63,
+         32,
+         30
+        ],
+        [
+         "ring",
+         140,
+         63,
+         32,
+         30
+        ]
+       ],
+       "crop": [
+        -10,
+        -2,
+        200,
+        160
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M90 20 L160 78 L90 136 L20 78 Z",
+         "b"
+        ]
+       ],
+       "crop": [
+        -10,
+        -2,
+        200,
+        160
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Check each property on the rhombus. It must be true for every rhombus.",
+    "ask": "Which property do all rhombuses have?",
+    "right": "4 equal sides",
+    "mistake": "Circles 4 right angles: thinks of a square. A slanted rhombus has no right angles."
+   },
+   "materials": "4 straws (same length)"
+  }
+ ]
+}

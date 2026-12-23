@@ -1,0 +1,957 @@
+{
+ "id": "K_Months_of_the_year",
+ "module": "k_months_of_the_year",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Hamad says: “A year has 11 months.” Circle True or False.\", svg=None, work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + fr(\"{B} months\"), a=\"False. 12 months.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;mode&quot;: &quot;year&quot;, &quot;year&quot;: 2026}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>Count the month cards: 12, not 11.</p><h4>How to do it</h4><ol><li>Count the cards.</li><li>Circle False.</li><li>Write 12.</li></ol><h4>ELL access</h4><p>Students say: “A year has *12 months*. | It is [false]. / A year has [12] months.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the 12 month cards together. Then ask, true or false, 11 months?</p><h4>Watch for</h4><p>Agreeing with Hamad. Response: “Count them.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;mode&quot;: &quot;year&quot;, &quot;year&quot;: 2026}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay the month cards in a line.</li><li>Count them together.</li><li>Compare it with Hamad's 11.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;seqcards&quot;, &quot;set&quot;: &quot;months&quot;, &quot;count&quot;: true}]\" data-meta=\"{&quot;seqcards&quot;: {&quot;name&quot;: &quot;Sequence cards (days, months, events, line-ups)&quot;, &quot;why&quot;: &quot;Cards in order (the days of the week, the 12 months, the seasons, a day&#x27;s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.&quot;, &quot;planned&quot;: true}}\"></div><h5>Visual</h5><ol><li>Say the months of the year.</li><li>Shade 1 box for each month you say.</li><li>Count the shaded boxes.</li><li>Compare it with Hamad's 11.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Count them: 12 months. A year has 12 months.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;seqcards&quot;, &quot;set&quot;: &quot;months&quot;, &quot;count&quot;: true, &quot;answer&quot;: 12}, {&quot;k&quot;: &quot;calendar&quot;, &quot;mode&quot;: &quot;year&quot;, &quot;year&quot;: 2026}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12}]\" data-meta=\"{&quot;seqcards&quot;: {&quot;name&quot;: &quot;Sequence cards (days, months, events, line-ups)&quot;, &quot;why&quot;: &quot;Cards in order (the days of the week, the 12 months, the seasons, a day&#x27;s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. 12 months.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;calendar&quot;, &quot;mode&quot;: &quot;year&quot;, &quot;year&quot;: 2026}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does a year have 11 months?",
+    "steps": [
+     "Say the months from January to December.",
+     "Count them. November is 11.",
+     "December comes next. It is 12.",
+     "So circle False. A year has 12 months."
+    ],
+    "why": "January to December is 12 months.",
+    "say": [
+     "Count all the months.",
+     "11 is not enough."
+    ],
+    "answer": "False. A year has 12 months.",
+    "pic": {
+     "fp": "sddocj",
+     "first": true,
+     "make": [
+      [
+       "Put the month cards in order. Start with January.",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          " "
+         ],
+         [
+          "Feb",
+          " "
+         ],
+         [
+          "Mar",
+          " "
+         ],
+         [
+          "Apr",
+          " "
+         ],
+         [
+          "May",
+          " "
+         ],
+         [
+          "Jun",
+          " "
+         ],
+         [
+          "Jul",
+          " "
+         ],
+         [
+          "Aug",
+          " "
+         ],
+         [
+          "Sep",
+          " "
+         ],
+         [
+          "Oct",
+          " "
+         ],
+         [
+          "Nov",
+          " "
+         ],
+         [
+          "Dec",
+          " "
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the cards, 1 at a time.",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          "1"
+         ],
+         [
+          "Feb",
+          "2"
+         ],
+         [
+          "Mar",
+          "3"
+         ],
+         [
+          "Apr",
+          " "
+         ],
+         [
+          "May",
+          " "
+         ],
+         [
+          "Jun",
+          " "
+         ],
+         [
+          "Jul",
+          " "
+         ],
+         [
+          "Aug",
+          " "
+         ],
+         [
+          "Sep",
+          " "
+         ],
+         [
+          "Oct",
+          " "
+         ],
+         [
+          "Nov",
+          " "
+         ],
+         [
+          "Dec",
+          " "
+         ]
+        ]
+       }
+      ],
+      [
+       "Count to the last card. Is it Hamad's number, 11?",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          "1"
+         ],
+         [
+          "Feb",
+          "2"
+         ],
+         [
+          "Mar",
+          "3"
+         ],
+         [
+          "Apr",
+          "4"
+         ],
+         [
+          "May",
+          "5"
+         ],
+         [
+          "Jun",
+          "6"
+         ],
+         [
+          "Jul",
+          "7"
+         ],
+         [
+          "Aug",
+          "8"
+         ],
+         [
+          "Sep",
+          "9"
+         ],
+         [
+          "Oct",
+          "10"
+         ],
+         [
+          "Nov",
+          "11"
+         ],
+         [
+          "Dec",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Say the months from January to December.",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          " "
+         ],
+         [
+          "Feb",
+          " "
+         ],
+         [
+          "Mar",
+          " "
+         ],
+         [
+          "Apr",
+          " "
+         ],
+         [
+          "May",
+          " "
+         ],
+         [
+          "Jun",
+          " "
+         ],
+         [
+          "Jul",
+          " "
+         ],
+         [
+          "Aug",
+          " "
+         ],
+         [
+          "Sep",
+          " "
+         ],
+         [
+          "Oct",
+          " "
+         ],
+         [
+          "Nov",
+          " "
+         ],
+         [
+          "Dec",
+          " "
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the months. November is 11.",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          "1"
+         ],
+         [
+          "Feb",
+          "2"
+         ],
+         [
+          "Mar",
+          "3"
+         ],
+         [
+          "Apr",
+          "4"
+         ],
+         [
+          "May",
+          "5"
+         ],
+         [
+          "Jun",
+          "6"
+         ],
+         [
+          "Jul",
+          "7"
+         ],
+         [
+          "Aug",
+          "8"
+         ],
+         [
+          "Sep",
+          "9"
+         ],
+         [
+          "Oct",
+          "10"
+         ],
+         [
+          "Nov",
+          "11"
+         ],
+         [
+          "Dec",
+          " "
+         ]
+        ],
+        "now": [
+         10
+        ]
+       }
+      ],
+      [
+       "Is November the last month? Look for 1 more.",
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          "1"
+         ],
+         [
+          "Feb",
+          "2"
+         ],
+         [
+          "Mar",
+          "3"
+         ],
+         [
+          "Apr",
+          "4"
+         ],
+         [
+          "May",
+          "5"
+         ],
+         [
+          "Jun",
+          "6"
+         ],
+         [
+          "Jul",
+          "7"
+         ],
+         [
+          "Aug",
+          "8"
+         ],
+         [
+          "Sep",
+          "9"
+         ],
+         [
+          "Oct",
+          "10"
+         ],
+         [
+          "Nov",
+          "11"
+         ],
+         [
+          "Dec",
+          "?"
+         ]
+        ],
+        "now": [
+         11
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many months.",
+       [
+        {
+         "k": "cards",
+         "w": 6,
+         "items": [
+          [
+           "Jan",
+           "1"
+          ],
+          [
+           "Feb",
+           "2"
+          ],
+          [
+           "Mar",
+           "3"
+          ],
+          [
+           "Apr",
+           "4"
+          ],
+          [
+           "May",
+           "5"
+          ],
+          [
+           "Jun",
+           "6"
+          ],
+          [
+           "Jul",
+           "7"
+          ],
+          [
+           "Aug",
+           "8"
+          ],
+          [
+           "Sep",
+           "9"
+          ],
+          [
+           "Oct",
+           "10"
+          ],
+          [
+           "Nov",
+           "11"
+          ],
+          [
+           "Dec",
+           "?"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "opt",
+            [
+             "True",
+             "False"
+            ]
+           ],
+           [
+            "eq",
+            "[?] months",
+            34
+           ],
+           {
+            "gap": 36
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "cards",
+       "w": 6,
+       "items": [
+        [
+         "Jan",
+         " "
+        ],
+        [
+         "Feb",
+         " "
+        ],
+        [
+         "Mar",
+         " "
+        ],
+        [
+         "Apr",
+         " "
+        ],
+        [
+         "May",
+         " "
+        ],
+        [
+         "Jun",
+         " "
+        ],
+        [
+         "Jul",
+         " "
+        ],
+        [
+         "Aug",
+         " "
+        ],
+        [
+         "Sep",
+         " "
+        ],
+        [
+         "Oct",
+         " "
+        ],
+        [
+         "Nov",
+         " "
+        ],
+        [
+         "Dec",
+         " "
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "w": 6,
+       "items": [
+        [
+         "Jan",
+         "1"
+        ],
+        [
+         "Feb",
+         "2"
+        ],
+        [
+         "Mar",
+         "3"
+        ],
+        [
+         "Apr",
+         "4"
+        ],
+        [
+         "May",
+         "5"
+        ],
+        [
+         "Jun",
+         "6"
+        ],
+        [
+         "Jul",
+         "7"
+        ],
+        [
+         "Aug",
+         "8"
+        ],
+        [
+         "Sep",
+         "9"
+        ],
+        [
+         "Oct",
+         "10"
+        ],
+        [
+         "Nov",
+         "11"
+        ],
+        [
+         "Dec",
+         " "
+        ]
+       ],
+       "now": [
+        10
+       ]
+      },
+      {
+       "k": "cards",
+       "w": 6,
+       "items": [
+        [
+         "Jan",
+         "1"
+        ],
+        [
+         "Feb",
+         "2"
+        ],
+        [
+         "Mar",
+         "3"
+        ],
+        [
+         "Apr",
+         "4"
+        ],
+        [
+         "May",
+         "5"
+        ],
+        [
+         "Jun",
+         "6"
+        ],
+        [
+         "Jul",
+         "7"
+        ],
+        [
+         "Aug",
+         "8"
+        ],
+        [
+         "Sep",
+         "9"
+        ],
+        [
+         "Oct",
+         "10"
+        ],
+        [
+         "Nov",
+         "11"
+        ],
+        [
+         "Dec",
+         "12"
+        ]
+       ],
+       "now": [
+        11
+       ]
+      },
+      [
+       {
+        "k": "cards",
+        "w": 6,
+        "items": [
+         [
+          "Jan",
+          "1"
+         ],
+         [
+          "Feb",
+          "2"
+         ],
+         [
+          "Mar",
+          "3"
+         ],
+         [
+          "Apr",
+          "4"
+         ],
+         [
+          "May",
+          "5"
+         ],
+         [
+          "Jun",
+          "6"
+         ],
+         [
+          "Jul",
+          "7"
+         ],
+         [
+          "Aug",
+          "8"
+         ],
+         [
+          "Sep",
+          "9"
+         ],
+         [
+          "Oct",
+          "10"
+         ],
+         [
+          "Nov",
+          "11"
+         ],
+         [
+          "Dec",
+          "12"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "opt",
+           [
+            "True",
+            [
+             "False",
+             "now"
+            ]
+           ]
+          ],
+          [
+           "eq",
+           "{b:12} months",
+           34
+          ],
+          {
+           "gap": 36
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Hamad says: “A year has 11 months.” Circle True or False. // {True|*False} // [12] months"
+   },
+   "g3": {
+    "say": "Let's check Hamad.",
+    "ask": "Is Hamad right?",
+    "right": "False. 12 months.",
+    "mistake": "Says true: does not count all 12 months."
+   },
+   "materials": "1 set of word cards (12 months)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Look at 19 November. Circle the day.\", svg=week_row(\"November\", 15, mark=19), work=choices([\"Tuesday\", \"Wednesday\", \"Thursday\"]), a=\"Thursday\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}]\"></div><h4>Introduce</h4><p>In this problem we read a calendar.</p><h4>Teaching point</h4><p>Find 19, then go up its column: Thursday.</p><h4>How to do it</h4><ol><li>Find 19.</li><li>Go up to the top.</li><li>Circle Thursday.</li></ol><h4>ELL access</h4><p>Students say: “I find 19, / then go *up*. | November 19 is a [Thursday].”</p><h4>Tier 2-3 access</h4><p>Point: student puts a finger on 19 and slides up to the top. Read the day.</p><h4>Watch for</h4><p>Circling Wednesday. Response: “Go straight up.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a real calendar page for November.</li><li>Put a counter on 19.</li><li>Slide the counter straight up to the top row.</li><li>Read the day name.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}]\"></div><h5>Visual</h5><ol><li>Put a finger on 19 on the slide.</li><li>Slide it up to the day names.</li><li>Read the day.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}]\"></div><h5>Teacher words</h5><p>“Find the date, then go up its column. 19 November is a Thursday.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Day&quot;], &quot;rows&quot;: [&quot;17&quot;, &quot;18&quot;, &quot;19&quot;], &quot;data&quot;: [[&quot;Tuesday&quot;], [&quot;Wednesday&quot;], [&quot;Thursday&quot;]], &quot;corner&quot;: &quot;November&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;November&quot;, &quot;Day&quot;], &quot;rows&quot;: [[&quot;17&quot;, &quot;Tuesday&quot;], [&quot;18&quot;, &quot;Wednesday&quot;], [&quot;19&quot;, &quot;Thursday@1&quot;]], &quot;hl&quot;: [2, 0], &quot;say&quot;: [&quot;Find {19} on the calendar.&quot;, &quot;Go up from 19 to the day. November 19 is a [Thursday]. // Each date has 1 day. // November 19 is a *Thursday*.&quot;], &quot;eq&quot;: [&quot;November 19:&quot;, &quot;Thursday&quot;]}}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;7:00&quot;, &quot;end&quot;: &quot;8:00&quot;, &quot;ticks&quot;: 5, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 15, &quot;b&quot;: 20, &quot;tick&quot;: 1, &quot;pts&quot;: [[16, &quot;16&quot;, &quot;Monday&quot;], [17, &quot;17&quot;, &quot;Tuesday&quot;], [18, &quot;18&quot;, &quot;Wed&quot;], [19, &quot;19&quot;, &quot;Thursday&quot;, &quot;g&quot;]], &quot;hops&quot;: [], &quot;steps&quot;: [{&quot;say&quot;: &quot;Each mark is 1 day. [y:17] is Tuesday, [y:18] is Wednesday.&quot;, &quot;p&quot;: 3, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;19 is 1 day after 18. The day after Wednesday is [a:Thursday].&quot;, &quot;p&quot;: 4, &quot;j&quot;: 0, &quot;on&quot;: 3, &quot;why&quot;: &quot;Each date has 1 day name.&quot;, &quot;echo&quot;: &quot;November 19 is a *Thursday*.&quot;}], &quot;ans&quot;: [&quot;thursday&quot;], &quot;h&quot;: &quot;November 19:&quot;, &quot;show&quot;: &quot;Thursday&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the day.&quot;, &quot;correct_when&quot;: &quot;Points to Thursday&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;year&quot;: 2026, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [19]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the day of 19 November.",
+    "steps": [
+     "Find 19 on the calendar.",
+     "Go up to the day names.",
+     "The top of the column says Thu.",
+     "So 19 November is a Thursday. Circle Thursday."
+    ],
+    "why": "The name at the top tells the day for each date under it.",
+    "say": [
+     "I find 19.",
+     "I go up.",
+     "It is a Thursday."
+    ],
+    "answer": "19 November is a Thursday.",
+    "pic": {
+     "fp": "fjfoxa",
+     "make": [
+      [
+       "Take a calendar page for November. Point to 19.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put a counter on 19.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+          "y"
+         ],
+         [
+          "path",
+          "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+          "y"
+         ],
+         [
+          "path",
+          "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+          "y"
+         ],
+         [
+          "path",
+          "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+          "y"
+         ],
+         [
+          "path",
+          "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+          "y"
+         ],
+         [
+          "path",
+          "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+          "y"
+         ],
+         [
+          "t",
+          436,
+          133,
+          "19",
+          "k",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide the counter up. Stop at the day names.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0",
+          "y"
+         ],
+         [
+          "path",
+          "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+          "y"
+         ],
+         [
+          "path",
+          "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0",
+          "y"
+         ],
+         [
+          "path",
+          "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0",
+          "y"
+         ],
+         [
+          "path",
+          "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0",
+          "y"
+         ],
+         [
+          "path",
+          "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+          "y"
+         ],
+         [
+          "t",
+          436,
+          133,
+          "19",
+          "k",
+          28
+         ],
+         [
+          "arrow",
+          474,
+          162,
+          474,
+          64,
+          "r"
+         ],
+         [
+          "path",
+          "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+          "b"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the calendar. Find 19 November. It has a ring.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put your finger on 19. Go up to the day names.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          474,
+          162,
+          474,
+          64,
+          "r"
+         ],
+         [
+          "path",
+          "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the first letters at the top. Find the same letters here.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "arrow",
+           474,
+           162,
+           474,
+           64,
+           "r"
+          ],
+          [
+           "path",
+           "M388.0,54.0 h96.0 v114.0 h-96.0 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the day.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's read a calendar.",
+    "ask": "What day is 19 November?",
+    "right": "Thursday",
+    "mistake": "Circles Wednesday: reads the day for 18."
+   },
+   "materials": "1 calendar page, 1 counter"
+  }
+ ]
+}

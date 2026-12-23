@@ -547,5 +547,64 @@
   ],
   "answer": "50 + 3 = 53.",
   "keep": [{"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 3]}], ["eq", "5 tens and 3 ones", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 3, {}], ["pv", ["Tens", "Ones"], [["?", "?"]], {}]]}, {"k": "gk", "p": [["nl", 48, 55, 1, {"j": [[50, 53, "+3"]], "m": {"50": "r", "53": "b"}, "l": 1}], ["eq", "50 + 3 = {b:53}", 38]]}]
+ },
+ "youdo-9": {
+  "goal": "We find: the tens, the ones and the number.",
+  "steps": [
+   "Count the rods: 7 tens.",
+   "Count the cubes: 1 one.",
+   "7 tens are worth 70.",
+   "So 7 tens and 1 one: 70 + 1 = 71."
+  ],
+  "why": "7 tens is worth 70. 1 more one makes 71.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "70 + 1 = 71."
+  ],
+  "answer": "7 tens and 1 one: 70 + 1 = 71.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "1yo8awb", "first": true, "make": [["Put down rods and cubes, the same as the picture.", {"k": "gk", "p": [["b10", 0, 7, 1, {}]]}], ["Slide the rods left. How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "? tens"}], ["t", "+", "n", 36], ["b10", 0, 0, 1, {"lab": "ones"}]]]}], ["There are 7 tens.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "7 tens"}], ["t", "+", "n", 36], ["b10", 0, 0, 1, {"lab": "ones"}]]]}], ["Count the rods in tens, then the cube. What number?", {"k": "gk", "p": [["b10", 0, 7, 1, {"lab": "?"}]]}]], "see": [["Look at the picture. See the rods and the cube.", {"k": "own", "crop": [-6, -6, 264, 220]}], ["Count the rods. How many tens?", [{"k": "own", "marks": [["path", "M0 0H208V208H0Z", "o"]], "crop": [-6, -6, 264, 220], "h": 230}, {"k": "eq", "rows": ["? tens and ? ones"]}]], ["There are 7 tens.", [{"k": "own", "marks": [["path", "M0 0H208V208H0Z", "o"]], "crop": [-6, -6, 264, 220], "h": 230}, {"k": "eq", "rows": ["7 tens and ? ones"]}]], ["Count the rods in tens. What are they worth?", [{"k": "own", "marks": [["path", "M0 0H208V208H0Z", "o"]], "crop": [-6, -6, 264, 220], "h": 230}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60", "?"], {}]]}]], ["So write the ones. Then add the tens and ones.", [{"k": "own", "marks": [["path", "M215 173H257V210H215Z", "o"]], "crop": [-6, -6, 264, 220], "h": 200}, {"k": "eq", "rows": ["7 tens and ? ones", "70 + ? = ?"]}]]], "write": [[{"k": "own", "crop": [-6, -6, 264, 220], "h": 230, "marks": [["path", "M0 0H208V208H0Z", "o"]]}, {"k": "eq", "rows": ["7 tens and ? ones"]}], [{"k": "own", "crop": [-6, -6, 264, 220], "h": 230, "marks": [["path", "M215 173H257V210H215Z", "o"]]}, {"k": "eq", "rows": ["7 tens and 1 one"]}], [{"k": "own", "crop": [-6, -6, 264, 220], "h": 230, "marks": [["path", "M0 0H208V208H0Z", "o"]]}, {"k": "eq", "rows": ["7 tens = 70"]}], [{"k": "own", "crop": [-6, -6, 264, 220], "h": 200}, {"k": "eq", "rows": ["7 tens and 1 one", "70 + 1 = 71"]}]]},
+  "ask": "How many tens? How many ones? Write the number. // [7] tens [1] ones   [70] + [1] = [71]"
+ },
+ "youdo-10": {
+  "goal": "We decide: is the missing number 59?",
+  "steps": [
+   "Read each part. 90 is 9 tens. 5 is 5 ones.",
+   "Write the tens digit first, then the ones digit.",
+   "9 tens and 5 ones is not 59. 59 has 5 tens.",
+   "So circle False. 5 + 90 = 95."
+  ],
+  "why": "The order of the parts does not matter. The tens digit still comes first.",
+  "say": [
+   "90 is 9 tens.",
+   "5 is 5 ones.",
+   "5 + 90 = 95."
+  ],
+  "answer": "False. 5 + 90 = 95.",
+  "ask": "Khalid says the missing number is 59. {True|*False} // What is the number? [95] = 5 + 90",
+  "pic": {"fp": "1cgamgk", "first": true, "make": [["Take 9 rods. This is 90.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}], ["Take 5 cubes. This is 5.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 0, 5, {"lab": "5"}]]]}], ["Push them together. What number is it?", {"k": "gk", "p": [["b10", 0, 9, 5, {}], ["eq", "5 + 90 = [?]", 36]]}]], "see": [["The parts are 90 and 5. We want the whole.", {"k": "gk", "p": [["pw", "?", ["90", "5"]]]}], ["Look at 90. It has 9 tens.", {"k": "gk", "p": [["pw", "?", ["90", "5"]], ["eq", "90 = 9 tens", 36]]}], ["Look at 5. It has 5 ones.", {"k": "gk", "p": [["pw", "?", ["90", "5"]], ["eq", "5 = 5 ones", 36]]}], ["So put the tens first, then the ones. Is it 59?", {"k": "gk", "p": [["pw", "?", ["90", "5"]], ["eq", "Khalid: 59", 36]]}]], "write": [{"k": "gk", "p": [["pw", "?", ["90", "5"]], ["eq", "9 tens and 5 ones", 32]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["9", "5"]], {}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["9", "5"], ["5", "9"]], {"names": ["5 + 90", "Khalid"], "hl": 0}]]}, {"k": "gk", "p": [["pw", "95", ["90", "5"]], ["eq", "[95] = 5 + 90", 36]]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 66 = ? + ?",
+  "steps": [
+   "66 is 6 tens and 6 ones.",
+   "Tens: write 6, then a 0.",
+   "Ones: write just the ones digit.",
+   "So 66 = 60 + 6."
+  ],
+  "why": "Expanded form shows the value of each digit: 60 and 6.",
+  "say": [
+   "66 is 6 tens, 6 ones.",
+   "6 tens is 60.",
+   "66 = 60 + 6."
+  ],
+  "answer": "66 = 60 + 6.",
+  "pic": {"fp": "uokjky", "make": [["Build 66: 6 rods and 6 cubes.", {"k": "gk", "p": [["b10", 0, 6, 6, {"lab": "66"}]]}], ["Slide the rods left. Count in tens. What are they worth?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "?"}], ["t", "+", "n", 36], ["b10", 0, 0, 6, {"lab": "ones"}]]]}], ["6 rods are worth 60. Put the card 60 under them.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["t", "+", "n", 36], ["b10", 0, 0, 6, {"lab": "ones"}]]]}], ["Count the cubes. Which card goes under them?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["t", "+", "n", 36], ["b10", 0, 0, 6, {"lab": "?"}]]]}]], "see": [["Look at the model. 66 is the whole. We find 2 parts.", {"k": "own", "marks": [["ring", 65, 0, 112, 108]], "crop": [0, -4, 242, 246]}], ["See 66 in rods and cubes. What are the rods worth?", [{"k": "own", "marks": [["t", 54, 184, "?", "o", 40]], "h": 200}, {"k": "gk", "p": [["b10", 0, 6, 6, {}]]}]], ["6 rods are worth 60. Write 60 in one part.", [{"k": "own", "marks": [["t", 54, 184, "60", "b", 36]], "h": 200}, {"k": "gk", "p": [["b10", 0, 6, 6, {}]]}]], ["Now the cubes. What are they worth?", [{"k": "own", "marks": [["t", 54, 184, "60", "b", 36], ["t", 188, 184, "?", "o", 40]], "h": 200}, {"k": "gk", "p": [["b10", 0, 6, 6, {}]]}]], ["So write the ones part. Then write the number sentence.", [{"k": "own", "marks": [["t", 54, 184, "60", "b", 36], ["t", 188, 184, "?", "o", 40]], "h": 200}, {"k": "eq", "rows": ["66 = ? + ?"]}]]]},
+  "fill": [
+   "6",
+   "60",
+   "6"
+  ]
  }
 }

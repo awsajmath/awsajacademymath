@@ -27,6 +27,9 @@
   "eef5c9ef40": "Choice of 2: show only a) 6,200,000 and c) 6,800,000. Ask, is the arrow nearer 6,000,000 or 7,000,000?",
   "49c099c666": "Give the first step: A = 2,000,000 and B = 5,500,000 are written. Student subtracts.",
   "796aa34f09": "Smaller: start 4, midpoint 6. Find the end (8). Then say it in millions.",
-  "1baaf5674e": "Prerequisite first: the midpoint of 3 and 4 is 3 and a half. Then 3,000,000 and 4,000,000."
+  "1baaf5674e": "Prerequisite first: the midpoint of 3 and 4 is 3 and a half. Then 3,000,000 and 4,000,000.",
+  "13e4b64d1f": "Prerequisite first: halfway between 8 and 9 is 8 and a half. Then 8,000,000 and 9,000,000.",
+  "804eaca006": "Give the first step: each interval is 1,500,000 is written. Student counts on 3.",
+  "36e3ffa7ec": "Prerequisite first: half of 1,000,000 = 500,000. Then add it to 5,000,000."
  }
 }

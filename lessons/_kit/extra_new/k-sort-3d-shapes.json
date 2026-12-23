@@ -1,0 +1,365 @@
+{
+ "id": "K_Sort_3D_shapes",
+ "module": "k_sort_3d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the shape in the wrong group.\", svg=hoops3([[(\"sphere\", \"orange\"), (\"sphere\", \"orange\")], [(\"cylinder\", \"purple\"), (\"cone\", \"purple\"), (\"cylinder\", \"purple\")]], [\"spheres\", \"cylinders\"], w=240, h=170, size=62), a=\"the cone in the cylinders hoop\", notes=\"Point to each shape and say its name. ASK: “Is it a cylinder?” SAY: “The cone is in the wrong group.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;sphere&quot;, &quot;cylinder&quot;, &quot;cone&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check a sort.</p><h4>Teaching point</h4><p>Check each shape against the rule.</p><h4>How to do it</h4><ol><li>Say the name of each shape in the cylinders hoop.</li><li>Find the cone.</li><li>Circle the cone.</li></ol><h4>Teacher words</h4><p>“Is every one a cylinder?”</p><h4>Students say</h4><p>“I check each shape against the rule. The cone is in the cylinders hoop.”</p><h4>ELL access</h4><p>Students say: “I check each shape / against the *rule*. | The [cone] is / in the cylinders hoop.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: a cylinder and the cone. Ask, which has a point?</p><h4>Watch for</h4><p>Circling a cylinder. Response: “Say its name. Is it a cylinder?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;sphere&quot;, &quot;cylinder&quot;, &quot;cone&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Copy the cylinders hoop with real solids.</li><li>Check each one against the label.</li><li>Take out the one that does not match.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cylinder&quot;, &quot;cylinder&quot;, &quot;cone&quot;], &quot;show&quot;: [&quot;faces&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to each shape in the cylinders circle on the slide.</li><li>Circle the one that is not a cylinder.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cylinder&quot;, &quot;cone&quot;, &quot;cylinder&quot;], &quot;show&quot;: [&quot;faces&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Teacher words</h5><p>“Every shape must match the rule. The cone is not a cylinder.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;cylinder&quot;, &quot;cylinder&quot;, &quot;cone&quot;], &quot;groups&quot;: [&quot;cylinders&quot;, &quot;not a cylinder&quot;]}, {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;sphere&quot;, &quot;cylinder&quot;, &quot;cone&quot;], &quot;show&quot;: [&quot;faces&quot;]}, {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cylinder&quot;, &quot;cone&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape in the wrong group.&quot;, &quot;correct_when&quot;: &quot;Points to the cone in the cylinders hoop&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;cylinder&quot;, &quot;cylinder&quot;, &quot;cone&quot;], &quot;groups&quot;: [&quot;cylinders&quot;, &quot;not a cylinder&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the shape in the wrong group.",
+    "steps": [
+     "The spheres hoop has only spheres. It is right.",
+     "Look in the cylinders hoop. Say each name.",
+     "One shape is not a cylinder. It has a point.",
+     "So circle the cone in the cylinders hoop."
+    ],
+    "why": "A cone is not a cylinder. It has a point.",
+    "say": [
+     "This hoop is for cylinders.",
+     "A cone is not a cylinder.",
+     "Circle the cone."
+    ],
+    "answer": "The cone is in the wrong group. It is in the cylinders hoop.",
+    "pic": {
+     "fp": "xpp7bl",
+     "make": [
+      [
+       "Make 2 hoops of real shapes like this.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ]
+       }
+      ],
+      [
+       "Pick up this one. Is it a cylinder?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "ring",
+          327,
+          56,
+          61,
+          81
+         ],
+         [
+          "t",
+          394,
+          228,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Yes. It is a cylinder. It stays.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "ring",
+          327,
+          56,
+          61,
+          81
+         ],
+         [
+          "t",
+          394,
+          228,
+          "cylinder",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Pick up the others here. Is each one a cylinder?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "ring",
+          397,
+          58,
+          67,
+          77
+         ],
+         [
+          "ring",
+          363.5,
+          129,
+          61,
+          81
+         ],
+         [
+          "t",
+          394,
+          228,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the name on each hoop.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "ring",
+          54,
+          3,
+          148,
+          54
+         ],
+         [
+          "ring",
+          305,
+          3,
+          178,
+          54
+         ]
+        ]
+       }
+      ],
+      [
+       "Look in this hoop. Is each one a sphere?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "path",
+          "M200,53 A120,85 0 1,1 56,53",
+          "y"
+         ],
+         [
+          "t",
+          128,
+          228,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Yes. Each one is a sphere.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "path",
+          "M200,53 A120,85 0 1,1 56,53",
+          "y"
+         ],
+         [
+          "t",
+          128,
+          228,
+          "yes",
+          "k",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Look in this hoop. Is each one a cylinder?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         522,
+         250
+        ],
+        "marks": [
+         [
+          "path",
+          "M466,53 A120,85 0 1,1 322,53",
+          "y"
+         ],
+         [
+          "t",
+          128,
+          228,
+          "yes",
+          "k",
+          26
+         ],
+         [
+          "t",
+          394,
+          228,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the one that is not a cylinder.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        522,
+        250
+       ],
+       "marks": [
+        [
+         "path",
+         "M200,53 A120,85 0 1,1 56,53",
+         "y"
+        ],
+        [
+         "t",
+         128,
+         228,
+         "yes",
+         "k",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        522,
+        250
+       ],
+       "marks": [
+        [
+         "path",
+         "M466,53 A120,85 0 1,1 322,53",
+         "y"
+        ],
+        [
+         "t",
+         394,
+         228,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        522,
+        250
+       ],
+       "marks": [
+        [
+         "path",
+         "M466,53 A120,85 0 1,1 322,53",
+         "y"
+        ],
+        [
+         "t",
+         394,
+         228,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        522,
+        250
+       ],
+       "marks": [
+        [
+         "ring",
+         397,
+         58,
+         67,
+         77,
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check the spheres and cylinders hoops.",
+    "ask": "Which shape is in the wrong group?",
+    "right": "the cone in the cylinders hoop",
+    "mistake": "Circles nothing: the cone is purple like the cylinders."
+   },
+   "materials": "2 cylinders, 1 cone, 1 hoop"
+  }
+ ]
+}

@@ -450,5 +450,43 @@
    ]
   },
   "note": "Many answers. All of them: 12 × 5 = 60, 15 × 2 = 30, 21 × 5 = 105, 25 × 1 = 25, 51 × 2 = 102, 52 × 1 = 52."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Khalid correct?",
+  "steps": [
+   "7 × 2 = 14.",
+   "30 × 2 = 60.",
+   "Khalid wrote 6 and 14 side by side. We must add the parts.",
+   "Exchange 10 of the 14 ones for 1 ten.",
+   "So 60 + 14 = 74. Circle No. 37 × 2 = 74."
+  ],
+  "why": "14 ones is 1 ten and 4 ones. Add the parts. Do not write them side by side.",
+  "say": [
+   "60 and 14 make 74.",
+   "37 × 2 = 74, not 614."
+  ],
+  "answer": "No. 37 × 2 = 74.",
+  "pic": {"fp": "1533ioz", "make": [["Build 37 with counters: 3 tens and 7 ones. Do it 2 times.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 7}, {"T": 3, "O": 7}]}], ["Push all the ones together. 7 × 2 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 7}, {"T": 3, "O": 7}], "hl": ["O"]}], ["7 × 2 = 14. Now push the tens together. 3 × 2 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 14}, {"T": 3}], "hl": ["T"]}], ["3 × 2 = 6. Now you have 6 tens and 14 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 14}]}], ["Exchange 10 ones for 1 ten. How many tens and ones now? Is it 614?", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 14}], "gone": {"O": 10}}]], "see": [["Read what Khalid says. We work out 37 × 2 to check.", {"k": "own"}], ["37 is 30 and 7. Ones first: 7 × 2 = ?", [{"k": "own", "h": 120}, {"k": "area", "w": [30, 7], "h": [2], "cells": [["", "?"]], "hi": [[0, 1]]}]], ["7 × 2 = 14.", [{"k": "own", "h": 120}, {"k": "area", "w": [30, 7], "h": [2], "cells": [["", "14"]], "hi": [[0, 1]]}]], ["Now the tens: 30 × 2 = ?", [{"k": "own", "h": 120}, {"k": "area", "w": [30, 7], "h": [2], "cells": [["?", "14"]], "hi": [[0, 0]]}]], ["30 × 2 = 60. The parts are 60 and 14.", [{"k": "own", "h": 120}, {"k": "area", "w": [30, 7], "h": [2], "cells": [["60", "14"]], "hi": [[0, 0]]}]], ["Look at 614. Khalid wrote 6 tens and 14 ones side by side. But 14 ones is 1 ten and 4 ones.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["tbl", [["Tens", "Ones"], ["6", "14"]], {"hl": [[1, 1]]}], ["b10", 0, 1, 4, {"lab": "14 ones = 1 ten and 4 ones"}]]}]], ["So add 60 and 14. Is it 614? Circle Yes or No. Write the right answer.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "60 + 14 = [?]", 40], ["opt", [["Yes"], ["No"]], {"per": 2}]]}]]], "first": true},
+  "fill": [
+   "74"
+  ],
+  "ask": "Khalid says 37 × 2 = 614. Is Khalid correct? {Yes|*No} // 37 × 2 = [74]"
+ },
+ "youdo-9": {
+  "goal": "We find: 10 × 5, 3 × 5 and 13 × 5.",
+  "steps": [
+   "Partition 13: 10 + 3.",
+   "10 × 5 = 50.",
+   "3 × 5 = 15.",
+   "Add the parts: 50 + 15 = 65.",
+   "So 13 × 5 = 65."
+  ],
+  "why": "13 is 10 and 3, so 5 groups of 13 are 5 groups of 10 and 5 groups of 3.",
+  "say": [
+   "Partition 13 into 10 and 3.",
+   "Multiply each part by 5.",
+   "50 + 15 = 65."
+  ],
+  "answer": "10 × 5 = 50, 3 × 5 = 15, 13 × 5 = 65."
  }
 }

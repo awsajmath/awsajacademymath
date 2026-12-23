@@ -1,0 +1,350 @@
+{
+ "id": "G3_Make_a_whole_with_hundredths",
+ "module": "g3_make_a_whole_with_hundredths",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Sara has 1 m of string (100 cm). Sara cuts 28 cm for Dana. Sara cuts 34 cm for Ali. How much string is left?\",\n             work=frame(f'{BOX} cm') + frame(f'{BOX} m'),\n             a=\"38 cm = 0.38 m (28 + 34 = 62, 100 − 62 = 38)\",\n             notes=\"SAY: '1 m is 100 cm. So 1 cm is 1 hundredth of a meter.' Add the cuts: 28 + 34 = 62. \"\n                   \"'62 and how many make 100?' (38.) '38 cm is 0.38 m.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 100, &quot;parts&quot;: [28, 34, &quot;?&quot;], &quot;answer&quot;: 38, &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 62}]\"></div><h4>Introduce</h4><p>In this problem we find how much string is left.</p><h4>Teaching point</h4><p>1 cm is 1 hundredth of 1 m, so a bond to 100 cm is a bond to 1 m.</p><h4>How to do it</h4><ol><li>1 m is 100 cm.</li><li>28 + 34 = 62 cm is cut.</li><li>100 − 62 = 38 cm left.</li><li>38 cm is 0.38 m.</li></ol><h4>Teacher words</h4><p>“How much is cut? How much is left?”</p><h4>Students say</h4><p>“1 m is 100 cm. 1 cm is 1 hundredth of 1 m. 28 + 34 = 62. 100 − 62 = 38. 38 cm is 0.38 m.”</p><h4>ELL access</h4><p>Students say: “1 m is *100 cm*. / 1 cm is 1 hundredth / of 1 m. | 28 + 34 = 62. / 100 − 62 = [38]. / [38] cm is [0.38] m.” Act it out with a meter stick.</p><h4>Tier 2-3 access</h4><p>Fewer: one cut only: 100 − 28 = 72 cm. Then write 0.72 m.</p><h4>Watch for</h4><p>Writing 62. Response: “62 cm is cut. What is left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [28, 34, &quot;?&quot;], &quot;whole&quot;: 100, &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 28, &quot;shaded2&quot;: 34, &quot;grid&quot;: 100}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut 1 m of string: 100 cm.</li><li>Cut off 28 cm.</li><li>Cut off 34 cm.</li><li>Measure what is left with a ruler.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;start&quot;: 0, &quot;end&quot;: 100, &quot;object&quot;: &quot;string&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a bar of 100 cm: 28, 34 and ?.</li><li>Add 28 and 34.</li><li>Subtract the total from 100.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [28, 34, &quot;?&quot;], &quot;whole&quot;: 100, &quot;unit&quot;: &quot;cm&quot;}]\"></div><h5>Teacher words</h5><p>“Add the parts you cut. Then find the rest of 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 100, &quot;parts&quot;: [28, 34, &quot;?&quot;], &quot;answer&quot;: 38, &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 62}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0.6, &quot;to&quot;: 0.7, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 0.62, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;0.62&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We find: how much string is left, in cm and m.",
+    "steps": [
+     "1 m is 100 cm. 1 cm is 1 hundredth of 1 m.",
+     "Sara cuts 28 cm and 34 cm: 28 + 34 = 62 cm.",
+     "Count on from 62 cm to 100 cm.",
+     "So 38 cm is left: 0.38 m."
+    ],
+    "why": "62 cm and 38 cm make 100 cm, 1 m.",
+    "say": [
+     "1 m is 100 cm.",
+     "62 and 38 make 100.",
+     "38 cm is 0.38 m."
+    ],
+    "answer": "38 cm is left: 0.38 m.",
+    "ask": "Sara has 1 m of string (100 cm). Sara cuts 28 cm for Dana. Sara cuts 34 cm for Ali. How much string is left? // [38] cm = [0.38] m",
+    "pic": {
+     "fp": "1xgnn4r",
+     "first": true,
+     "make": [
+      [
+       "Take a string of 1 m. It is 100 cm long.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "",
+            "o"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Cut off 28 cm for Dana.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            28,
+            "28 cm",
+            "o"
+           ],
+           [
+            72,
+            "",
+            "w"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Cut off 34 cm for Ali. How much string is left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            28,
+            "28 cm",
+            "o"
+           ],
+           [
+            34,
+            "34 cm",
+            "b"
+           ],
+           [
+            38,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for the string. The whole is 1 m, or 100 cm.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "",
+            "w"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Mark Dana's 28 cm and Ali's 34 cm. The rest is what is left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            28,
+            "28 cm",
+            "o"
+           ],
+           [
+            34,
+            "34 cm",
+            "b"
+           ],
+           [
+            38,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Join the 2 parts that Sara cut. How long are they together?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            28,
+            "28 cm",
+            "o"
+           ],
+           [
+            34,
+            "34 cm",
+            "b"
+           ],
+           [
+            38,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "1 m = 100 cm",
+          "under": [
+           [
+            0,
+            1,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So take that away from 100 cm. Write what is left in cm and in m.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             28,
+             "28 cm",
+             "o"
+            ],
+            [
+             34,
+             "34 cm",
+             "b"
+            ],
+            [
+             38,
+             "?",
+             "w",
+             "d"
+            ]
+           ],
+           "top": "1 m = 100 cm"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? cm = ? m"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "",
+            "w"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 cm = 1/100 m = 0.01 m"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            28,
+            "28 cm",
+            "o"
+           ],
+           [
+            34,
+            "34 cm",
+            "b"
+           ],
+           [
+            38,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "28 + 34 = 62"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            62,
+            "62 cm",
+            "p"
+           ],
+           [
+            38,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "62 + ? = 100"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            62,
+            "62 cm",
+            "p"
+           ],
+           [
+            38,
+            "38 cm",
+            "g"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "38 cm = 0.38 m"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Sara cuts 28 cm and 34 cm from 100 cm of string.",
+    "ask": "How much string is left?",
+    "right": "38 cm = 0.38 m",
+    "mistake": "Writes 62: gives the string cut, not the string left."
+   },
+   "materials": "1 piece of string (1 m), 1 meter stick"
+  }
+ ]
+}

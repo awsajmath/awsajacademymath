@@ -497,5 +497,41 @@
     ["So write the whole number that is in each group.", {"k": "eq", "rows": ["? × 3 = 9"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "Line 1: 2 groups of 3 1/3 are 6 2/3, not 6 1/3.",
+   "Line 2: 4 groups of 1 1/5 are 4 4/5.",
+   "So line 1 is False and line 2 is True."
+  ],
+  "why": "Multiply the wholes and the fraction. In line 1 the fraction was not multiplied.",
+  "say": [
+   "Multiply the wholes.",
+   "Multiply the fraction too."
+  ],
+  "answer": "Line 1: False. It is 6 2/3. Line 2: True.",
+  "pic": {"fp": "x689br", "make": [["Line 1: build 3 1/3 with strips. Build it 2 times.", {"k": "frac", "items": [[10, 3, "3 1/3"], [10, 3, "3 1/3"]]}], ["Put the whole strips together. Put the thirds together. Count both. Is it 6 1/3?", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}], ["Line 2: build 1 1/5 with strips. Build it 4 times.", {"k": "frac", "items": [[6, 5, "1 1/5"], [6, 5, "1 1/5"], [6, 5, "1 1/5"], [6, 5, "1 1/5"]]}], ["Put the whole strips together. Put the fifths together. Count both. Is it 4 4/5?", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}]], "see": [["Line 1: 3 1/3 is 3 wholes and 1/3. Draw it 2 times.", {"k": "bar", "rows": [{"lab": "3 1/3", "parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"]]}, {"lab": "3 1/3", "parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"]]}]}], ["Multiply both parts by 2. Wholes: 2 × 3. Thirds: 2 × 1/3. Compare with 6 1/3.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 5, "2 × 3"], [6, 7, "2 × 1/3"]]}]}], ["Line 2: 1 1/5 is 1 whole and 1/5. Draw it 4 times. Count the fifths: 1, 2, 3, 4.", {"k": "bar", "rows": [{"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}]}], ["Multiply both parts by 4. Wholes: 4 × 1. Fifths: 4 × 1/5. Compare with 4 4/5.", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 3, "4 × 1"], [4, 7, "4 × 1/5"]]}]}], ["So circle True or False for each line. Check the wholes and the fraction.", {"k": "tab", "head": ["line", "wholes", "fraction"], "rows": [["3 1/3 × 2", "2 × 3", "2 × 1/3"], ["card: 6 1/3", "6", "1/3"], ["1 1/5 × 4", "4 × 1", "4 × 1/5"], ["card: 4 4/5", "4", "4/5"]], "hr": [1, 3]}]], "write": [{"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 5, "2 × 3"], [6, 7, "2 × 1/3"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 3, "4 × 1"], [4, 7, "4 × 1/5"]]}]}, {"k": "tab", "head": ["line", "wholes", "fraction"], "rows": [["3 1/3 × 2", "2 × 3", "2 × 1/3"], ["card: 6 1/3", "6", "1/3"], ["1 1/5 × 4", "4 × 1", "4 × 1/5"], ["card: 4 4/5", "4", "4/5"]], "hr": [1, 3]}]},
+  "ask": "Circle True or False for each one. // 3 1/3 × 2 = 6 1/3 {True|*False} // 1 1/5 × 4 = 4 4/5 {*True|False}"
+ },
+ "youdo-9": {
+  "goal": "We find: 4 × 1 2/7.",
+  "steps": [
+   "4 groups of 1 whole make 4 wholes.",
+   "Multiply the fraction: 4 × 2/7 = 8/7.",
+   "8/7 is 7/7 and 1/7: 1 whole and 1/7.",
+   "So 4 + 1 1/7 = 5 1/7. Circle d)."
+  ],
+  "why": "7 sevenths make 1 whole. We exchange them for 1 whole.",
+  "say": [
+   "4 wholes and 8 sevenths.",
+   "7 sevenths make 1 whole."
+  ],
+  "answer": "4 × 1 2/7 = 5 1/7. The answer is d).",
+  "pic": {"fp": "1kzh5jk", "make": [["Build 1 2/7 with strips: 1 whole and 2 sevenths. Build it 4 times.", {"k": "frac", "items": [[9, 7, "1 2/7"], [9, 7, "1 2/7"], [9, 7, "1 2/7"], [9, 7, "1 2/7"]]}], ["Put the 4 wholes together. Put the sevenths together: 2 + 2 + 2 + 2 = 8 sevenths.", {"k": "frac", "items": [[28, 7, "4"], [8, 7, "8/7", "g"]]}], ["7 sevenths make 1 whole. Count all the wholes. How many sevenths are left over?", {"+": 1, "ring": [1]}]], "see": [["1 2/7 is 1 whole and 2/7. Draw it 4 times.", {"k": "bar", "rows": [{"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}]}], ["Multiply both parts by 4: 4 × 1 = 4 and 4 × 2/7 = 8/7.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 3, "4 × 1"], [4, 11, "8/7"]]}]}], ["8/7 is more than 1 whole. 7 sevenths make 1 whole, and 1 seventh is left.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 3, "4 × 1"], [4, 10, "7/7"]]}]}], ["So put the wholes and the seventh together. Circle that mixed number.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "7/7", "g"], [1, "", "g"]], "top": "?", "under": [[5, 5, "1/7"]]}]}]]},
+  "fill": [
+   "5 1/7"
+  ],
+  "ask": "What is 4 × 1 2/7? Circle it. // {a) 4 8/28|b) 4 2/7|c) 5 8/7|*d) 5 1/7}"
  }
 }

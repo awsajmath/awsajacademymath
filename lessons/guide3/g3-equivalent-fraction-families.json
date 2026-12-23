@@ -19,7 +19,7 @@
   {"n": 17, "say": "In this problem we find Mariam's mistake.", "ask": "What mistake has Mariam made?", "look_for": {"right": "Mariam split only one part. Split every third: 1/3 = 2/6", "mistake": "Agrees because 2 parts are shaded."}},
   {"n": 18, "say": "Let's check your fractions.", "ask": "What mistake did Mariam make?", "look_for": {"right": "1: 3/6 · 2: 1/2 = 2/4 = 4/8 · 3: Mariam split only one part; 1/3 = 2/6", "mistake": "Agrees with Mariam: sees 2 parts shaded."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How many ninths are shaded?", "look_for": {"right": "1: 2/3 = 6/9 · 2: 2/3 or 8/12", "mistake": "Writes 5/7 for box 2: adds 1 to the top and bottom."}},
-  {"n": 20, "say": "Ali says 2/5 is equal to 2/4.", "ask": "Are fifths and fourths the same size?", "look_for": {"right": "No, the shaded amounts are different: 2/5 is less than 2/4.", "mistake": "Says yes: both have 2 parts shaded."}},
+  {"n": 20, "say": "Yousef says 3/6 is equal to 3/4.", "ask": "Are sixths and fourths the same size?", "look_for": {"right": "No, the shaded amounts are different: 3/6 is less than 3/4.", "mistake": "Says yes: both have 3 parts shaded."}},
   {"n": 21, "say": "Shade the eighths under the shaded half.", "ask": "How many eighths make 1 half?", "look_for": {"right": "4/8", "mistake": "Writes 3/8: counts the lines, not the parts."}},
   {"n": 22, "say": "Shade the eighths under the shaded fourth.", "ask": "How many eighths make 1 fourth?", "look_for": {"right": "2/8", "mistake": "Writes 1/8: shades only 1 small part."}},
   {"n": 23, "say": "Read the family of 1/5 down the wall.", "ask": "How many fifteenths are shaded?", "look_for": {"right": "1/5 = 2/10 = 3/15", "mistake": "Writes 2/15 for the last row: copies the 2 from 2/10."}},

@@ -25,6 +25,7 @@
   "e041e6db94": "Point: point to the top of the water in each glass. Ask, which is lower?",
   "ad9e3a6cc7": "Fewer: compare A with B only, then A with C. Ask, higher or lower?",
   "79c4c0df44": "Fewer: check A < B only. Point to the 2 water lines.",
-  "b13bdd16c1": "Act it out: pour water from a tall glass into a wide glass. Ask, did it fit?"
+  "b13bdd16c1": "Act it out: pour water from a tall glass into a wide glass. Ask, did it fit?",
+  "e4548f950d": "Fewer: order A and B only. Then add C."
  }
 }

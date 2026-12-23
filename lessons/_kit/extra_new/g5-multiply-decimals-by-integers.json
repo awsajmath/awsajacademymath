@@ -1,0 +1,50 @@
+{
+ "id": "G5_Multiply_decimals_by_integers",
+ "module": "g5_multiply_decimals_by_integers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3.\",\n             work=S(\"32.6 × 3 = □\", \"3.26 × 3 = □\"), a=\"97.8 and 9.78\",\n             notes=\"ASK: “32.6 is 326 ÷ 10. So the answer is 978 ÷ 10.” 97.8. Then 3.26 is 326 ÷ 100: 9.78. Cold call: “Estimate 3.26 × 3.” About 9, so 9.78 makes sense.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;32.6&quot;, &quot;b&quot;: 3}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;3.26&quot;, &quot;b&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we use 326 × 3 to multiply decimals.</p><h4>Teaching point</h4><p>Use 326 × 3 = 978 and place value.</p><h4>Teacher words</h4><p>“32.6 is 326 ÷ 10.”</p><h4>ELL access</h4><p>Students say: “I use the *fact* / 326 × 3 = 978. / Then I place the point. | 32.6 × 3 = [97.8]. / 3.26 × 3 = [9.78].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 32.6 × 3 only. Say 978 tenths first.</p><h4>Watch for</h4><p>Writing 978 or 9.78 for 32.6 × 3. “Estimate: about 30 × 3 = 90.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;97.8&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;9.78&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>326 × 3 = 978.</li><li>32.6 is 326 tenths: 978 tenths = 97.8.</li><li>3.26 is 326 hundredths: 978 hundredths = 9.78.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;97.8&quot;}]\"></div><h5>Visual</h5><ol><li>Place value chart: 978, then 97.8, then 9.78.</li><li>Estimate: 33 × 3 = 99; 3 × 3 = 9.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;32.6&quot;, &quot;b&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Same digits. The estimate tells us the size.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;97.8&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;32.6&quot;, &quot;b&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 97, &quot;to&quot;: 98, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [97.8]}]\"></div>",
+   "steps": {
+    "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
+    "steps": [
+     "We know 326 × 3 = 978.",
+     "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
+     "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
+     "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
+    ],
+    "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
+    "say": [
+     "32.6 is 10 times smaller.",
+     "32.6 × 3 = 97.8.",
+     "3.26 is 100 times smaller.",
+     "3.26 × 3 = 9.78."
+    ],
+    "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
+    "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
+    "keep": [
+     0,
+     1,
+     2,
+     {
+      "k": "eq",
+      "rows": [
+       "326 × 3 = 978",
+       "32.6 × 3 = 97.8",
+       "3.26 × 3 = 9.78"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "32.6 is 326 ÷ 10.",
+    "ask": "What are 32.6 × 3 and 3.26 × 3?",
+    "right": "97.8 and 9.78",
+    "mistake": "Writing 978 for both."
+   },
+   "materials": ""
+  }
+ ]
+}

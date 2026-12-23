@@ -529,5 +529,42 @@
     2
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: does 62,777 round to 70,000 to the nearest 10,000?",
+  "steps": [
+   "62,777 is between 60,000 and 70,000.",
+   "Halfway is 65,000.",
+   "The thousands digit is 2. 2 is less than 5.",
+   "So 62,777 rounds to 60,000, not 70,000. Circle False."
+  ],
+  "why": "A number before halfway is nearer the lower ten thousand.",
+  "say": [
+   "Look at the thousands digit, 2.",
+   "62,777 is before halfway.",
+   "It rounds to 60,000."
+  ],
+  "answer": "False. 62,777 rounds to 60,000.",
+  "pic": {"fp": "1vnrt6b", "make": [["Build 62,777 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 2, "H": 7, "T": 7, "O": 7}]}], ["We round to the nearest 10,000. Look one place to the right of the ten thousands. How many thousands?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 2, "H": 7, "T": 7, "O": 7}], "hl": ["Th"]}], ["There are 2 thousands. Do 2 thousands reach halfway, 5 thousands?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 2, "H": 7, "T": 7, "O": 7}], "hl": ["Th"]}]], "see": [["Look at 62,777 in the chart. The blue box is the ten thousands: 6.", {"k": "own", "marks": []}], ["62,777 is between 60,000 and 70,000. What number is halfway?", [{"k": "own", "marks": [["ring", 2, 42, 196, 78]], "h": 120}, {"k": "line", "lo": 60000, "hi": 70000, "step": 1000, "lab": "ends", "half": 65000}]], ["Halfway is 65,000. Look at the thousands digit, 2. Is 62,777 before or after halfway?", [{"k": "own", "marks": [["ring", 100, 44, 96, 74]], "h": 120}, {"k": "line", "lo": 60000, "hi": 70000, "step": 1000, "lab": [60000, 70000, 65000], "pts": [], "half": 65000}]], ["Put 62,777 on the line. Is it nearer 60,000 or 70,000?", [{"k": "own", "marks": [["ring", 100, 44, 96, 74]], "h": 120}, {"k": "line", "lo": 60000, "hi": 70000, "step": 1000, "lab": [60000, 70000, 65000], "pts": [[62777, "62,777", "r"]], "half": 65000}]], ["So decide: does 62,777 round to 70,000? Circle. Write what it rounds to.", [{"k": "line", "lo": 60000, "hi": 70000, "step": 1000, "lab": [60000, 70000, 65000], "pts": [[62777, "62,777", "r"]], "half": 65000}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers that round to 60,000.",
+  "steps": [
+   "Round each number to the nearest 10,000.",
+   "65,000 rounds to 70,000. No.",
+   "54,999 rounds to 50,000. No.",
+   "62,300 rounds to 60,000. Yes.",
+   "55,000 rounds to 60,000. Yes.",
+   "So circle 62,300 and 55,000."
+  ],
+  "why": "Only the numbers whose nearer ten thousand is 60,000 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 60,000?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 60,000: 62,300, 55,000.",
+  "pic": {"fp": "3pisaj", "make": [["Put a paper line on the floor from 50,000 to 70,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 10000}], ["Put tape on the 2 halfway numbers: 55,000 and 65,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "ring": [55000, 65000], "lab": 5000}], ["Put the cards 62,300 and 65,000 on the line.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "pts": [[62300, "62,300"], [65000, "65,000"]], "lab": 5000}], ["54,999 and 55,000 are only 1 apart. Look closely: which one is before halfway?", {"k": "line", "lo": 54998, "hi": 55002, "step": 1, "half": 55000, "pts": [[54999, "", "r"], [55000, "", "b"]], "lab": 1}]], "see": [["Draw 50,000, 60,000 and 70,000. Each number goes to the nearest one.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "pts": [[60000, "60,000", "g"]], "hide": [60000], "lab": 10000}], ["54,999 is 1 before halfway. 55,000 is on halfway. Halfway rounds up.", {"k": "line", "lo": 54998, "hi": 55002, "step": 1, "half": 55000, "pts": [[54999, "", "r"], [55000, "", "b"]], "lab": 1}], ["65,000 is halfway too. It rounds up to 70,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "jumps": [[65000, 70000, "up"]], "pts": [[65000]], "lab": 5000}], ["62,300 is between 55,000 and 65,000. Which ten thousand is nearest?", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "shade": [[55000, 65000, "y"]], "pts": [[62300, "62,300"]], "lab": 5000}], ["So circle every number that rounds to 60,000.", {"k": "cards", "items": ["65,000", "54,999", "62,300", "55,000"]}]], "write": [{"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "pts": [[54999, "54,999"], [62300, "62,300"], [65000, "65,000"]]}, {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "jumps": [[65000, 70000, "up"]], "pts": [[65000]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": "ends", "half": 55000, "jumps": [[54999, 50000, "down"]], "pts": [[54999, "54,999"]]}, {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "jumps": [[62300, 60000, "down"]], "pts": [[62300, "62,300"]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": "ends", "half": 55000, "jumps": [[55000, 60000, "up"]], "pts": [[55000, "55,000"]]}, {"k": "gk", "p": [["opt", ["65,000", "54,999", ["62,300", "now"], ["55,000", "now"]]]]}]},
+  "ask": "Circle all the numbers that round to 60,000 (nearest 10,000). {65,000|54,999|*62,300|*55,000}"
  }
 }

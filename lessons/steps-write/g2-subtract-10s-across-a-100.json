@@ -455,5 +455,22 @@
    ]
   },
   "fill": ["50"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 648 − 70 = 641 right?",
+  "steps": [
+   "70 is 7 tens, not 7 ones. Yousef took 7 ones.",
+   "648 has 4 tens. Jump − 40: 608.",
+   "Split 70 into 40 and 30. Jump − 30: 578.",
+   "So circle No. 648 − 70 = 578."
+  ],
+  "why": "70 is 7 tens, so the tens and hundreds change, not the ones.",
+  "say": [
+   "70 is 7 tens.",
+   "648 − 70 = 578.",
+   "Yousef is not right."
+  ],
+  "answer": "No. 648 − 70 = 578.",
+  "ask": "Yousef says 648 − 70 = 641. Is Yousef right? {Yes|*No} // 648 − 70 = [578]"
  }
 }

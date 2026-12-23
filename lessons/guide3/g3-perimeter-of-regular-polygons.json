@@ -19,7 +19,7 @@
   {"n": 17, "say": "In this problem 2 shapes have the same perimeter.", "ask": "What is 24 ÷ 4?", "look_for": {"right": "6 cm; 8 cm", "mistake": "Uses the same answer for both."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Why is the triangle side longer than the square side?", "look_for": {"right": "1: 21 cm · 2: 40 inches · 3: 6 cm; 8 cm", "mistake": "Divides by 4 for the triangle too."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 inches · 2: 5 cm", "mistake": "Writes 180 cm for 2: multiplies 30 × 6."}},
-  {"n": 20, "say": "Jassim says 4 equal sides make a regular polygon.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
+  {"n": 20, "say": "Noor says 4 equal sides make a regular polygon.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
   {"n": 21, "say": "A square has 4 equal sides.", "ask": "What is 4 × 9?", "look_for": {"right": "36 cm", "mistake": "Writes 13 cm: adds 4 + 9."}},
   {"n": 22, "say": "A regular pentagon has 5 equal sides.", "ask": "What is 5 × 8?", "look_for": {"right": "40 cm", "mistake": "Writes 32 cm: uses 4 sides."}},
   {"n": 23, "say": "A regular hexagon has 6 sides of 5 cm.", "ask": "What is 6 × 5?", "look_for": {"right": "c) 30 cm", "mistake": "Picks b) 25 cm: uses 5 sides."}},

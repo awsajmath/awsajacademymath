@@ -581,5 +581,23 @@
    ]
   },
   "fill": ["1"]
+ },
+ "youdo-8": {
+  "goal": "We decide: Dana says the total is 6. True or False?",
+  "steps": [
+   "Dana counted the counters, not the dots.",
+   "Each counter is worth 2.",
+   "Count the 6 counters in 2s.",
+   "So 2, 4, 6, 8, 10, 12. Circle False. The total is 12."
+  ],
+  "why": "Each counter is worth 2, so we count in 2s.",
+  "say": [
+   "Each counter is worth 2.",
+   "Count in 2s.",
+   "The total is 12."
+  ],
+  "answer": "False. The total value is 12.",
+  "pic": {"fp": "1dy41tm", "make": [["Take 2 cubes for each counter.", [{"k": "own", "crop": [-10, -40, 350, 296], "h": 180}, {"k": "grp", "n": 6, "each": 2, "as": "cube"}]], ["Count in 2s: 2, 4, 6 ...", {"k": "grp", "n": 6, "each": 2, "names": ["2", "4", "6", "?", "?", "?"], "as": "cube"}], ["Count to the last 2 cubes. Is the total 6?", [{"k": "grp", "n": 6, "each": 2, "names": ["2", "4", "6", "?", "?", "?"], "as": "cube"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "see": [["Dana says the total is 6. Look at the counters.", {"k": "own", "crop": [-10, -40, 350, 296], "h": 300}], ["Dana counted the counters: 1, 2, 3, 4, 5, 6.", {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["t", 50, -18, "1", "r", 28], ["t", 164, -18, "2", "r", 28], ["t", 278, -18, "3", "r", 28], ["t", 50, 234, "4", "r", 28], ["t", 164, 234, "5", "r", 28], ["t", 278, 234, "6", "r", 28]]}], ["But look at the dots. What is 1 counter worth?", {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", 50, -18, "?", "b", 28]]}], ["It has 2 dots. It is worth 2.", {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", 50, -18, "2", "b", 28]]}], ["Count all the counters in 2s: 2, 4, 6 ...", {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["t", 50, -18, "2", "b", 28], ["t", 164, -18, "4", "b", 28], ["t", 278, -18, "6", "b", 28], ["t", 50, 234, "?", "b", 28], ["t", 164, 234, "?", "b", 28], ["t", 278, 234, "?", "b", 28]]}], ["So circle True or False. Write the total.", [{"k": "own", "h": 250, "crop": [-10, -40, 350, 296], "marks": [["t", 50, -18, "2", "b", 28], ["t", 164, -18, "4", "b", 28], ["t", 278, -18, "6", "b", 28], ["t", 50, 234, "?", "b", 28], ["t", 164, 234, "?", "b", 28], ["t", 278, 234, "?", "b", 28]]}, {"k": "gk", "p": [["row", ["opt", ["True", "False"]], ["eq", "Total = [?]", 32], {"gap": 24}]]}]]], "first": true, "write": [{"k": "own", "h": 300, "crop": [-10, -40, 350, 296], "marks": [["t", 50, -18, "1", "r", 28], ["t", 164, -18, "2", "r", 28], ["t", 278, -18, "3", "r", 28], ["t", 50, 234, "4", "r", 28], ["t", 164, 234, "5", "r", 28], ["t", 278, 234, "6", "r", 28]]}, {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", 50, -18, "2", "b", 28]]}, {"k": "own", "crop": [-10, -40, 350, 296], "h": 300, "marks": [["t", 50, -18, "2", "b", 28], ["t", 164, -18, "4", "b", 28], ["t", 278, -18, "6", "b", 28], ["t", 50, 234, "?", "b", 28], ["t", 164, 234, "?", "b", 28], ["t", 278, 234, "?", "b", 28]]}, [{"k": "own", "h": 250, "crop": [-10, -40, 350, 296], "marks": [["t", 50, -18, "2", "b", 28], ["t", 164, -18, "4", "b", 28], ["t", 278, -18, "6", "b", 28], ["t", 50, 234, "8", "b", 28], ["t", 164, 234, "10", "b", 28], ["t", 278, 234, "12", "b", 28]]}, {"k": "gk", "p": [["row", ["opt", ["True", ["False", "now"]]], ["eq", "Total = {b:12}", 32], {"gap": 24}]]}]]},
+  "ask": "Dana says: “The total is 6.” Circle True or False. {True|*False} // The total is [12]."
  }
 }

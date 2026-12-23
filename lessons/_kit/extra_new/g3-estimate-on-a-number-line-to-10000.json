@@ -1,0 +1,617 @@
+{
+ "id": "G3_Estimate_on_a_number_line_to_10000",
+ "module": "g3_estimate_number_line_to_10000",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"What is the end point of the number line?\", svg=nline(0, 7000, 2, labels=[0, 3500], **H),\n             work=f'<p class=\"frame\">3,500 + 3,500 = {BOX}</p>', a=\"7,000 (3,500 is the midpoint)\",\n             notes=\"ASK: 'Where is 3,500?' (in the middle). 'So 3,500 is the midpoint. Halfway to the end is 3,500. The end is 3,500 + 3,500.' SAY: 'Not every line ends at 10,000.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7000, &quot;step&quot;: 500, &quot;labels&quot;: [0, 3500, 7000], &quot;marks&quot;: [3500]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7000, &quot;step&quot;: 500, &quot;labels&quot;: [0, 3500], &quot;marks&quot;: [3500, {&quot;at&quot;: 7000, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 7000}]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3500, 3500], &quot;answer&quot;: 7000}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;folds&quot;: [&quot;half&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the end of the line.</p><h4>Teaching point</h4><p>The end point is not always 10,000: the midpoint 3,500 means the end is 7,000.</p><h4>How to do it</h4><ol><li>3,500 is the midpoint.</li><li>The end is 2 × 3,500.</li><li>3,500 + 3,500 = 7,000.</li></ol><h4>Teacher words</h4><p>“If 3,500 is the middle, what is the end?”</p><h4>ELL access</h4><p>Students say: “The *midpoint* / is halfway. / The end is double. | 3,500 + 3,500 = [7,000]. / The end is [7,000].”</p><h4>Tier 2-3 access</h4><p>Smaller: midpoint 35, so the end is 70. Then midpoint 3,500.</p><h4>Watch for</h4><p>Writing 10,000. Response: “Look at the labels: 3,500 is in the middle.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7000, &quot;step&quot;: 500, &quot;labels&quot;: [0, 3500, 7000], &quot;marks&quot;: [3500]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a blank desk number line.</li><li>Put a sticky note at the middle: 3,500.</li><li>Move a counter from 0 to 3,500 and on the same distance again.</li><li>Write the number at the end.</li></ol><h5>Visual</h5><ol><li>Point to 0 and the middle mark, 3,500.</li><li>Point to the end mark.</li><li>Add 3,500 and 3,500.</li></ol><h5>Teacher words</h5><p>“Double the midpoint to find the end.”</p></details>",
+   "steps": {
+    "goal": "We find: the end point of the number line.",
+    "steps": [
+     "The line starts at 0.",
+     "3,500 is the midpoint.",
+     "The end is double the midpoint.",
+     "So the end point is 3,500 + 3,500 = 7,000."
+    ],
+    "why": "The midpoint is halfway, so the end is twice as far from 0.",
+    "say": [
+     "The midpoint is halfway.",
+     "The end is double."
+    ],
+    "answer": "The end point is 3,500 + 3,500 = 7,000.",
+    "pic": {
+     "fp": "7caolp",
+     "make": [
+      [
+       "Take a paper strip from 0 to the end point. Fold it in half. The fold is at 3,500.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3500,
+            "",
+            "o"
+           ],
+           [
+            3500,
+            "",
+            "w"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "0 to 3,500"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Open the strip. The 2 parts are the same length. What is the length of the second part?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3500,
+            "3,500",
+            "o"
+           ],
+           [
+            3500,
+            "?",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Each part is 3,500. How long is the whole strip?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3500,
+            "3,500",
+            "o"
+           ],
+           [
+            3500,
+            "3,500",
+            "g"
+           ]
+          ],
+          "top": "?"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It starts at 0. 3,500 is in the middle.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          28,
+          43,
+          24,
+          28
+         ],
+         [
+          "ring",
+          156,
+          43,
+          68,
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "The first half goes from 0 to 3,500. It is 3,500 long.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40,12 Q115,-44 190,12",
+          "o"
+         ],
+         [
+          "t",
+          115,
+          -28,
+          "3,500",
+          "o",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -44,
+         380,
+         124
+        ]
+       }
+      ],
+      [
+       "The second half has the same length. It is 3,500 too.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40,12 Q115,-44 190,12",
+          "o"
+         ],
+         [
+          "t",
+          115,
+          -28,
+          "3,500",
+          "o",
+          20
+         ],
+         [
+          "path",
+          "M190,12 Q265,-44 340,12",
+          "g"
+         ],
+         [
+          "t",
+          265,
+          -28,
+          "3,500",
+          "g",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -44,
+         380,
+         124
+        ]
+       }
+      ],
+      [
+       "So add the 2 halves. Write the end point.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40,12 Q115,-44 190,12",
+          "o"
+         ],
+         [
+          "t",
+          115,
+          -28,
+          "3,500",
+          "o",
+          20
+         ],
+         [
+          "path",
+          "M190,12 Q265,-44 340,12",
+          "g"
+         ],
+         [
+          "t",
+          265,
+          -28,
+          "3,500",
+          "g",
+          20
+         ],
+         [
+          "ring",
+          312,
+          42,
+          56,
+          30
+         ],
+         [
+          "t",
+          340,
+          57,
+          "?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -44,
+         380,
+         124
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "7,000"
+    ]
+   },
+   "g3": {
+    "say": "3,500 is the midpoint of this line.",
+    "ask": "What is 3,500 + 3,500?",
+    "right": "7,000 (3,500 is the midpoint)",
+    "mistake": "Writes 10,000: thinks every line ends at 10,000."
+   },
+   "materials": "1 desk number line, 1 sticky note, 1 counter"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"Match the numbers to the arrows A, B and C.\", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1100, \"A\"), (3200, \"B\"), (9800, \"C\")], W=720),\n             work=choices([\"3,200\", \"9,800\", \"1,100\"]) + f'<p class=\"frame\">A = {SBOX} B = {SBOX} C = {SBOX}</p>', a=\"A = 1,100 · B = 3,200 · C = 9,800\",\n             notes=\"ASK: 'Which number is very close to 10,000?' (9,800: C). 'A and B are both before the midpoint. Which is smaller?' (1,100: A). Partners agree, then write.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: [0, 5000, 10000], &quot;marks&quot;: [1100, 3200, 9800]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: [0, 5000, 10000], &quot;marks&quot;: [1100, 3200, 9800]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 1100, &quot;b&quot;: 3200, &quot;towers&quot;: false}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;strip&quot;, &quot;len&quot;: 10, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;gap&quot;, &quot;pts&quot;: [[1100, 0, 5000], [3200, 0, 5000], [9800, 5000, 10000]], &quot;ask&quot;: &quot;near&quot;, &quot;nm&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], &quot;head&quot;: &quot;Arrows&quot;, &quot;res&quot;: &quot;A 1,100, B 3,200, C 9,800&quot;, &quot;echo&quot;: &quot;&lt;b&gt;1,100&lt;/b&gt; is near 0. &lt;b&gt;9,800&lt;/b&gt; is near 10,000.&quot;}}]\"></div><h4>Introduce</h4><p>In this problem we match 3 numbers to 3 arrows.</p><h4>Teaching point</h4><p>Use the midpoint and the end to match: 9,800 is nearly 10,000.</p><h4>How to do it</h4><ol><li>Find the midpoint: 5,000.</li><li>Which number is near 10,000? C.</li><li>Which is smallest? A.</li><li>Write each number.</li></ol><h4>Teacher words</h4><p>“Which number is very close to the end?”</p><h4>ELL access</h4><p>Students say: “I use the *midpoint* / and the ends. / 9,800 is nearly 10,000. | A = [1,100]. / B = [3,200]. / C = [9,800].” Read the three numbers aloud first.</p><h4>Tier 2-3 access</h4><p>Fewer: match C only: which number is nearly 10,000? Then A.</p><h4>Watch for</h4><p>Mixing up A and B. Response: “Which is smaller, 1,100 or 3,200? Smaller is further left.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: [0, 5000, 10000], &quot;marks&quot;: [1100, 3200, 9800]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take your desk number line, 0 to 10,000.</li><li>Put a sticky note at the midpoint, 5,000.</li><li>Put a counter on 1,100, 3,200 and 9,800.</li><li>Match each counter to arrow A, B or C.</li></ol><h5>Visual</h5><ol><li>Point to 0, 5,000 and 10,000 on the slide line.</li><li>Point to arrows A, B and C.</li><li>Match each number to the arrow nearest to it.</li></ol><h5>Teacher words</h5><p>“Find the midpoint first. Then the nearest mark.”</p></details>",
+   "steps": {
+    "goal": "We decide: which number each arrow shows.",
+    "steps": [
+     "The midpoint is 5,000.",
+     "9,800 is nearly 10,000: C.",
+     "1,100 is the smallest: A.",
+     "3,200 is left of the midpoint, after A: B.",
+     "So A = 1,100, B = 3,200, C = 9,800."
+    ],
+    "why": "We use the midpoint and the ends to place each number.",
+    "say": [
+     "Use the midpoint.",
+     "9,800 is nearly 10,000.",
+     "Match each arrow."
+    ],
+    "answer": "A = 1,100, B = 3,200, C = 9,800.",
+    "pic": {
+     "fp": "bguo1t",
+     "first": true,
+     "make": [
+      [
+       "Make a floor line from 0 to 10,000. Put a note on the midpoint, 5,000.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10000,
+        "step": 1000,
+        "lab": [
+         0,
+         5000,
+         10000
+        ],
+        "ring": [
+         5000
+        ]
+       }
+      ],
+      [
+       "Take the 3 number cards. Which numbers are less than 5,000? Which is more?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10000,
+         "step": 1000,
+         "lab": [
+          0,
+          5000,
+          10000
+         ],
+         "ring": [
+          5000
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ]
+        }
+       ]
+      ],
+      [
+       "Each mark is 1,000. Find the 2 marks around 3,200. Then do 1,100 and 9,800.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10000,
+         "step": 1000,
+         "lab": [
+          0,
+          1000,
+          2000,
+          3000,
+          4000,
+          9000,
+          10000
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 3 arrows. The middle of the line is 5,000.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          326,
+          93,
+          68,
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Start with 9,800. It is only 200 less than 10,000. Which arrow is close to 10,000?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           641,
+           93,
+           78,
+           28
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ],
+         "now": [
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 1,100 and 3,200. Both are less than 5,000. Which one is nearer to 0?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           22,
+           93,
+           36,
+           28
+          ],
+          [
+           "ring",
+           326,
+           93,
+           68,
+           28
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ],
+         "now": [
+          0,
+          2
+         ]
+        }
+       ]
+      ],
+      [
+       "Halfway from 0 to 5,000 is 2,500. Which number is after 2,500?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           200,
+           64,
+           200,
+           88,
+           "r"
+          ],
+          [
+           "t",
+           200,
+           106,
+           "2,500",
+           "r",
+           20
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ],
+         "now": [
+          0,
+          2
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the number for A, for B and for C.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "cards",
+         "items": [
+          "3,200",
+          "9,800",
+          "1,100"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         326,
+         93,
+         68,
+         28
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          641,
+          93,
+          78,
+          28
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "3,200",
+         "9,800",
+         "1,100"
+        ],
+        "now": [
+         1
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          22,
+          93,
+          36,
+          28
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "3,200",
+         "9,800",
+         "1,100"
+        ],
+        "now": [
+         2
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          326,
+          93,
+          68,
+          28
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "3,200",
+         "9,800",
+         "1,100"
+        ],
+        "now": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own"
+       },
+       {
+        "k": "cards",
+        "items": [
+         [
+          "1,100",
+          "A"
+         ],
+         [
+          "3,200",
+          "B"
+         ],
+         [
+          "9,800",
+          "C"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Match the numbers to the arrows A, B and C: 3,200, 9,800 and 1,100. // A = [1,100] , B = [3,200] , C = [9,800]"
+   },
+   "g3": {
+    "say": "Match each number to an arrow.",
+    "ask": "Which number is nearly 10,000?",
+    "right": "A = 1,100 · B = 3,200 · C = 9,800",
+    "mistake": "Mixes up A and B: does not see the smaller number is further left."
+   },
+   "materials": "1 desk number line, 1 sticky note, 3 counters"
+  }
+ ]
+}

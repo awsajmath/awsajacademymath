@@ -401,5 +401,22 @@
    "8 tenths."
   ],
   "answer": "6 tenths, 7 tenths, 8 tenths."
+ },
+ "youdo-8": {
+  "goal": "We decide: which are equal to 9 tenths?",
+  "steps": [
+   "9 tenths is 9 columns: 90 small squares.",
+   "90/100: 90 squares. Yes. 9/100: only 9 squares. No.",
+   "90 hundredths: 90 squares. Yes.",
+   "9/10: 9 tenths. Yes.",
+   "So circle 90/100, 90 hundredths and 9/10."
+  ],
+  "why": "90/100, 90 hundredths and 9/10 are all 9 columns.",
+  "say": [
+   "9 tenths is 9 columns.",
+   "9 columns is 90 hundredths."
+  ],
+  "answer": "90/100, 90 hundredths and 9/10 are equal to 9 tenths.",
+  "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["90/100", "now"], ["9/100", "dim"], ["90 hundredths", "now"], ["9/10", "now"]], {}]]}, {"k": "sq100", "n": [90, 90, 90], "names": ["90/100", "90 hundredths", "9/10"]}]]
  }
 }

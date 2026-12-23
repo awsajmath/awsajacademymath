@@ -24,5 +24,5 @@
   {"n": 22, "say": "Let's check Majid: count the edge of the shape.", "ask": "Is Majid right?", "look_for": {"right": "No. Count the edge: 10 cm.", "mistake": "Agrees with Majid: counts the 6 squares."}},
   {"n": 23, "say": "Make 8 cm on the edge, not 8 squares.", "ask": "What shape has a perimeter of 8 cm?", "look_for": {"right": "A 2 by 2 square: 2 + 2 + 2 + 2 = 8 cm.", "mistake": "Draws 8 squares: makes the area 8."}},
   {"n": 24, "say": "Think about tracing all the way around an open shape.", "ask": "Why does an open shape have no perimeter?", "look_for": {"right": "gap. around.", "mistake": "Says it is too small: does not see the gap in the edge."}},
-  {"n": 25, "say": "Circle every closed shape.", "ask": "Which shapes have a perimeter?", "look_for": {"right": "A and C (they are closed)", "mistake": "Circles D too: misses the gap in the shape."}}
+  {"n": 25, "say": "Circle every closed shape.", "ask": "Which shapes have a perimeter?", "look_for": {"right": "B and C (they are closed)", "mistake": "Circles D too: misses the gap in the shape."}}
  ]}

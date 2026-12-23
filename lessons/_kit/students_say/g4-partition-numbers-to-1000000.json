@@ -28,6 +28,10 @@
   "1633c7595d": "I *exchange* 1 thousand / for 10 hundreds. / The total stays the same. | 4 hundreds + 10 hundreds / = [14] hundreds. / The part is [1,400].",
   "5d8cb67b4b": "One part / for *each digit*. / The digit's place gives its value. | 0 ten thousands, 0 hundreds: / no parts. / [400,000] + [8,000] + [50] + [6].",
   "d8bb4f2584": "I match the value / of *each digit*. | 63,205 = [60,000] + [3,000] / + [200] + [5]. / I circle [a].",
-  "7fa412b4c1": "The *comma* is where / I say thousand. | [Twenty-six thousand], / [forty-five]."
+  "7fa412b4c1": "The *comma* is where / I say thousand. | [Twenty-six thousand], / [forty-five].",
+  "f5237fe6e5": "*Expanded form* adds / the value of every digit. | [200,000] + [50,000] / + [6,000] + [700] / + [10] + [8].",
+  "fd9dea57c3": "The digit's *place* / gives its value. | Lulwa is [not right]. / [80,000] + [3,000] + 500 / + [90] + 2.",
+  "0dfb74d581": "I put each value / in its *column*. | 90,000 + 4,000 + 700 / + 30 + 6 / = [94,736].",
+  "3a7d8638d8": "The *comma* is where / I say thousand. | [Four hundred twelve thousand], / [three hundred seventy-five]."
  }
 }

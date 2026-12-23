@@ -1,0 +1,349 @@
+{
+ "id": "K_Understand_20",
+ "module": "k_understand_20",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 5,
+   "item": "dict(prompt=\"How many pencils? Circle the number.\", svg=pencil_packs(2, 0, s=1.4), work=mc([\"200\", \"20\", \"2\"]), a=\"b) 20\",\n             notes=\"2 packs of 10 and 0 loose pencils. 2 tens and 0 ones: 20. Not 200, not 2.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we choose how to write 20.</p><h4>Teaching point</h4><p>2 tens and 0 ones. The 0 shows no ones: 20.</p><h4>How to do it</h4><ol><li>2 packs of 10: 2 tens.</li><li>No loose pencils: 0 ones.</li><li>Circle 20.</li></ol><h4>Teacher words</h4><p>“2 tens and 0 ones. Which number?”</p><h4>ELL access</h4><p>Students say: “2 tens / and *0 ones*. / The 0 shows no ones. | 2 tens is [20]. / I circle [b].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 2 and 20. Ask, which is 2 tens?</p><h4>Watch for</h4><p>Circling 200. Response: “2 for the tens, 0 for the ones. Stop.”</p><h4>If stuck</h4><p>Reteach the prerequisite: write 20. 2 tens and 0 ones: lay number card 20 and point to the 2 and the 0.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 20}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 1 rod of 10 on a place value mat for each pack.</li><li>Count the rods in the tens column.</li><li>Count the cubes in the ones column.</li><li>Circle the number with that many tens and ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 20, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the packs of pencils on the slide.</li><li>Count the packs: the tens.</li><li>Look for loose pencils: the ones.</li><li>Circle the number with that many tens and ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;a&quot;: 20, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Teacher words</h5><p>“The 0 shows there are no ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 20, &quot;split&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 20}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [19, 20, 21], &quot;answer&quot;: 20, &quot;correct_when&quot;: &quot;Points to or taps 20: b) 20&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which number do the packs show?",
+    "steps": [
+     "2 packs of 10: 2 tens.",
+     "There are no loose pencils: 0 ones.",
+     "Write 2 for the tens, then 0 for the ones.",
+     "So circle b) 20."
+    ],
+    "why": "2 tens and 0 ones is 20. The 0 keeps the 2 in the tens place.",
+    "say": [
+     "2 packs: 2 tens.",
+     "No loose pencils: 0 ones.",
+     "Circle 20."
+    ],
+    "answer": "Circle b) 20.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "pic": {
+     "fp": "1d0zvfu",
+     "make": [
+      [
+       "Take 1 ten rod for each pack.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in tens: 10 ... What comes next?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "10"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "?"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look for single cubes. How many ones?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0
+         ],
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "2",
+            "?"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the packs. Each pack is 1 ten.",
+       {
+        "k": "own",
+        "h": 220
+       }
+      ],
+      [
+       "Count the packs. How many tens?",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "?",
+             ""
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 2 tens. Write 2 under Tens.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "2",
+             ""
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look for loose pencils. How many ones?",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "2",
+             "?"
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the ones. Then circle the number.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "2",
+             "?"
+            ]
+           ]
+          ],
+          [
+           "opt",
+           [
+            "a) 200",
+            "b) 20",
+            "c) 2"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "2",
+            ""
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "2",
+            "0"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "2",
+            "0"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "2",
+            "0"
+           ]
+          ]
+         ],
+         [
+          "opt",
+          [
+           "a) 200",
+           [
+            "b) 20",
+            "now"
+           ],
+           "c) 2"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's choose how to write 20.",
+    "ask": "Which is the number for 2 tens?",
+    "right": "b) 20",
+    "mistake": "Circles a) 200: writes 20, then one more 0."
+   },
+   "materials": "2 base 10 rods, 1 place value chart"
+  }
+ ]
+}

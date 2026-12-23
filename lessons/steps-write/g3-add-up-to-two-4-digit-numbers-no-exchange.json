@@ -474,5 +474,25 @@
    ]
   },
   "fill": ["1", "1"]
+ },
+ "youdo-8": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Hundreds: ? + 2 = 5. Think 5 − 2.",
+   "Tens: 2 + ? = 7. Think 7 − 2.",
+   "So 5 − 2 = 3 and 7 − 2 = 5. Write 3 hundreds and 5 tens: 5,324 + 3,253 = 8,577."
+  ],
+  "why": "The total of a column take away the digit we know gives the missing digit.",
+  "say": [
+   "Look at one column.",
+   "Total take away the part.",
+   "That is the missing digit."
+  ],
+  "answer": "The missing digits are 3 (hundreds) and 5 (tens): 5,324 + 3,253 = 8,577.",
+  "pic": {"fp": "39wv4m", "make": [["Hundreds: put down 2 counters of 100. The total has 5 hundreds.", {"k": "gk", "p": [["pvc", [100], [2]], ["eq", "[?] + 2 = 5"]]}], ["Add more counters of 100 until you have 5. Count how many you add.", {"k": "gk", "p": [["row", ["col", ["t", "2 hundreds"], ["pvc", [100], [2]]], ["col", ["t", "add"], ["t", "?", "r", 60]], ["col", ["t", "5 hundreds"], ["pvc", [100], [5]]]]]}], ["Tens: put down 2 counters of 10. Add more until you have 7.", {"k": "gk", "p": [["pvc", [10], [2]], ["eq", "2 + [?] = 7"]]}]], "see": [["Look at the ones: 4 + 3 = ?", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"], ["fill", 186, 134, 40, 42, "w"], ["t", 206, 156, "?", "r", 34]]}], ["4 + 3 = 7. Look at each column the same way.", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"]]}], ["Look at the hundreds. A number and 2 make 5.", {"k": "own", "marks": [["path", "M83 33H129V179H83Z", "b"]]}], ["Draw a bar for the hundreds. The total is 5. One part is 2.", [{"k": "own", "h": 170, "marks": [["path", "M83 33H129V179H83Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Hundreds", "top": "5", "parts": [[3, "?", "y"], [2, "2", "o"]]}]}]], ["Now look at the tens. 2 and a number make 7. Draw a bar.", [{"k": "own", "marks": [["path", "M133 33H179V179H133Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Tens", "top": "7", "parts": [[2, "2", "o"], [5, "?", "y"]]}]}]], ["So find the 2 missing parts. Write one digit in each empty box.", {"k": "own", "marks": [["t", 106, 56, "?", "r", 34], ["t", 156, 106, "?", "r", 34]]}]]},
+  "fill": [
+   "3",
+   "5"
+  ]
  }
 }

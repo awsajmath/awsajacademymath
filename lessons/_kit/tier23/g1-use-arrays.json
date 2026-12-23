@@ -24,6 +24,8 @@
   "4e8a56ccec": "Choice of 2: show only a) and b). Ask, how many rows of 3?",
   "838160ac95": "Smaller: 2 + 2 is 2 rows of 2 first. Then 3 rows.",
   "8a47b7d6b9": "Fewer: find 4 × 5 in the rows only. Then turn the array for 5 × 4.",
-  "36cba1f1e9": "Fewer: do 3 × 3 = 6 only. Build 3 rows of 3 and count."
+  "36cba1f1e9": "Fewer: do 3 × 3 = 6 only. Build 3 rows of 3 and count.",
+  "41768d6f63": "Smaller: 2 + 2 is 2 rows of 2 first. Then 7 rows.",
+  "6f890bf112": "Smaller: draw 2 rows of 4 first, 2 × 4 = 8. Then 6 rows."
  }
 }

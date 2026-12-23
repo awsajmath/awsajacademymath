@@ -1,0 +1,35 @@
+{
+ "id": "K_Count_backwards_within_10",
+ "module": "k_count_backwards_within_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad counts back: 9, 8, 6, 5. Is Hamad right? Circle Yes or No.\", svg=TRK([9, 8, 6, 5]), work=__import__(\"lessons\").yes_no(),\n             a=\"No. Hamad missed 7.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 5, &quot;marker&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>After 8 comes 7, but Hamad said 6. Hamad missed 7.</p><h4>How to do it</h4><ol><li>Count back: 9, 8, 7.</li><li>After 8 comes 7.</li><li>Hamad said 6, so Hamad is not right. Circle No.</li></ol><h4>Teacher words</h4><p>“Say it back with Hamad. Is a number missing?”</p><h4>ELL access</h4><p>Students say: “Counting *back*, / I say every number. | After 8 comes [7]. / Hamad is [not right].”</p><h4>Tier 2-3 access</h4><p>Pair it: say 9, 8, 7, 6 together first. Then read Hamad's track. Ask, what is missing?</p><h4>Watch for</h4><p>Circling Yes. Response: “Count back with me.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 5, &quot;marker&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 9 cubes.</li><li>Take 1 cube off at a time.</li><li>Say the number each time.</li><li>Compare your numbers with Hamad's.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Point to 9 on the slide.</li><li>Count back 1 at a time.</li><li>Check each number with Hamad's next box.</li><li>Circle Yes or No.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 5, &quot;hide&quot;: [8, 7, 6]}]\"></div><h5>Teacher words</h5><p>“After 8 comes 7 when we count back.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 5, &quot;marker&quot;: 9}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [9]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6, 7, 8, 9]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No. Hamad missed 7.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 5, &quot;marker&quot;: 9}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Hamad right? 9, 8, 6, 5",
+    "steps": [
+     "Count back with Hamad: 9, 8.",
+     "After 8 comes 7.",
+     "Hamad said 6. Hamad missed 7.",
+     "So Hamad is not right. Circle No."
+    ],
+    "why": "Counting back, we say every number: 9, 8, 7, 6, 5.",
+    "say": [
+     "Counting back, I say every number.",
+     "After 8 comes 7.",
+     "Hamad is not right."
+    ],
+    "answer": "No. Hamad missed 7."
+   },
+   "g3": {
+    "say": "Let's check Hamad.",
+    "ask": "Is Hamad right?",
+    "right": "No. Hamad missed 7.",
+    "mistake": "Circles Yes: does not see that 7 is missing."
+   },
+   "materials": "9 linking cubes"
+  }
+ ]
+}

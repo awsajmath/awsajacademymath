@@ -25,6 +25,6 @@
   {"n": 23, "say": "Count Aisha's rods, and make a hundred if you can.", "ask": "Is Tamim right?", "look_for": {"right": "Yes. Aisha uses 10 tens for 1 hundred. Both make 222", "mistake": "Saying no because the pieces look different."}},
   {"n": 24, "say": "The missing part is tens.", "ask": "What is the missing part?", "look_for": {"right": "40", "mistake": "Writes 4: gives the digit, not 4 tens."}},
   {"n": 25, "say": "Find what each digit in 307 is worth.", "ask": "How many tens do you draw for 307?", "look_for": {"right": "3 hundreds, 0 tens, 7 ones (0 tens)", "mistake": "Draws 7 tens: thinks the 7 is in the tens place."}},
-  {"n": 26, "say": "Put the parts together: hundreds, tens, then ones.", "ask": "What is the whole?", "look_for": {"right": "275", "mistake": "Writes 200705: writes the parts side by side."}},
-  {"n": 27, "say": "Take what you can see away from 327.", "ask": "Which pieces are hidden?", "look_for": {"right": "1 hundred, 1 ten, 3 ones are hidden", "mistake": "Writes 2 hundreds hidden: copies the hundreds it can see."}}
+  {"n": 26, "say": "Put the parts together: hundreds, tens, then ones.", "ask": "What is the whole?", "look_for": {"right": "463", "mistake": "Writes 400603: writes the parts side by side."}},
+  {"n": 27, "say": "Take what you can see away from 436.", "ask": "Which pieces are hidden?", "look_for": {"right": "1 hundred, 2 tens, 2 ones are hidden", "mistake": "Writes 3 hundreds hidden: copies the hundreds it can see."}}
  ]}

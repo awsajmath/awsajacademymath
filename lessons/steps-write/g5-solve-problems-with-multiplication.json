@@ -558,5 +558,22 @@
   ],
   "answer": "53 × 100 = 5,300. 5,300 − 53 = 5,247.",
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 56, 6, 448, 50]], "h": 230}, {"k": "eq", "rows": ["53 × 100 = 5,300"], "size": 36}], [{"k": "own", "marks": [["ring", 436, 58, 68, 152]], "h": 230}, {"k": "eq", "rows": ["5,300 − 53 = ?"], "size": 36}], {"k": "line", "lo": 5240, "hi": 5300, "step": 10, "lab": [5250, 5300], "pts": [[5247, "?", "o"]], "jumps": [[5300, 5250, "− 50"], [5250, 5247, "− 3"]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "53 × 99 = 5,300 − 53 = {b:5,247}", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "48 × 5: × 5 is × 10, then halve. 480 ÷ 2 = 240. True.",
+   "72 × 99 is 72 × 100 take away 72: 7,200 − 72, not 7,200 − 99. False.",
+   "4 × 32: 32 = 2 × 16, so 4 × 2 × 16 = 8 × 16. True.",
+   "So circle True, then False, then True."
+  ],
+  "why": "99 groups of 72 is 100 groups take away 1 group of 72.",
+  "say": [
+   "48 × 5 is half of 480.",
+   "72 × 99 = 7,200 − 72."
+  ],
+  "answer": "True, False, True.",
+  "ask": "Circle True or False. // 48 × 5 = 480 ÷ 2 {*True|False}, 72 × 99 = 7,200 − 99 {True|*False} // 4 × 32 = 8 × 16 {*True|False}",
+  "pic": {"fp": "14noez4", "first": true, "make": [["Make 10 strips of 48. Color 5 strips. Is this half of the strips?", {"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "5 strips"]]}]}], ["Think of 100 groups of 72. Take 1 group away. How many groups are left?", {"k": "area", "w": [99, 1], "h": [72], "cells": [["? groups", "1 group"]], "wl": ["99", "1"]}], ["Take 4 rows of 32 squares. Cut them in half.", {"k": "arr", "r": 4, "c": 32, "as": "sq", "cuts": [16]}], ["Put one half under the other half. How many rows? How many in each row?", {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}]], "see": [["48 × 10 = 480. 48 × 5 is 5 of the 10 parts. Is this 480 ÷ 2?", {"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "48 × 5 = ?"]]}]}], ["72 × 100 = 7,200. 72 × 99 has 1 group less. Do we take away 72 or 99?", {"k": "area", "w": [99, 1], "h": [72], "cells": [["72 × 99", "72 × 1"]], "wl": ["99", "1"]}], ["4 rows of 32: cut in half. Move one half under the other.", {"k": "arr", "r": 4, "c": 32, "as": "sq", "cuts": [16]}], ["Now there are 8 rows of 16. Did the number of squares change?", {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}], ["So use the pictures. Circle True or False for each sentence.", {"k": "tab", "head": ["sentence", "True or False?"], "rows": [["48 × 5 = 480 ÷ 2", "?"], ["72 × 99 = 7,200 − 99", "?"], ["4 × 32 = 8 × 16", "?"]], "first": true}]], "write": [{"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "240"]]}]}, [{"k": "area", "w": [99, 1], "h": [72], "cells": [["72 × 99", "72 × 1"]], "wl": ["99", "1"]}, {"k": "eq", "rows": ["72 × 99 = 7,200 − 72"], "size": 32}], {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}, {"k": "tab", "head": ["sentence", "True or False?"], "rows": [["48 × 5 = 480 ÷ 2", "True"], ["72 × 99 = 7,200 − 99", "False"], ["4 × 32 = 8 × 16", "True"]], "first": true}]}
  }
 }

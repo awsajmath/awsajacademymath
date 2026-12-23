@@ -529,5 +529,45 @@
    ]
   },
   "box": ["13"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is the missing top number 14 every time?",
+  "steps": [
+   "2 4/5: 2 × 5 + 4 = 14.",
+   "4 2/3: 4 × 3 + 2 = 14.",
+   "3 2/4: 3 × 4 + 2 = 14.",
+   "So the top number is 14 every time. Circle True."
+  ],
+  "why": "Different mixed numbers can have the same top number. The parts are not the same size.",
+  "say": [
+   "Wholes times parts, then add.",
+   "I get 14 every time.",
+   "It is true."
+  ],
+  "answer": "True. 2 4/5 = 14/5, 4 2/3 = 14/3 and 3 2/4 = 14/4.",
+  "pic": {"fp": "1fl8pa0", "make": [["Make 2 4/5 with strips of fifths. Count all the colored fifths.", {"k": "frac", "items": [[14, 5, "?/5"]]}], ["Make 4 2/3 with strips of thirds. Count all the colored thirds.", {"k": "frac", "items": [[14, 3, "?/3"]]}], ["Make 3 2/4 with strips of fourths. Count all the colored fourths. Compare your 3 numbers.", {"k": "frac", "items": [[14, 4, "?/4"]]}]], "see": [["Look at the 3 empty boxes. Find each top number. Is it 14 every time?", {"k": "own", "marks": [["ring", 112, -2, 60, 46], ["ring", 313, -2, 60, 46], ["ring", 515, -2, 60, 46]], "crop": [-6, -8, 592, 96]}], ["2 4/5 is 2 wholes and 4 fifths. Each whole has 5 fifths. Add the parts.", [{"k": "own", "marks": [["ring", 2, -4, 176, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[5, "5/5", "o"], [5, "5/5", "o"], [4, "4/5", "g"]], "under": [[0, 2, "? fifths"]]}]}]], ["4 2/3 is 4 wholes and 2 thirds. Each whole has 3 thirds. Add the parts.", [{"k": "own", "marks": [["ring", 203, -4, 176, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[3, "3/3", "o"], [3, "3/3", "o"], [3, "3/3", "o"], [3, "3/3", "o"], [2, "2/3", "g"]], "under": [[0, 4, "? thirds"]]}]}]], ["3 2/4 is 3 wholes and 2 fourths. Each whole has 4 fourths. Add the parts.", [{"k": "own", "marks": [["ring", 398, -4, 184, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "4/4", "o"], [4, "4/4", "o"], [4, "4/4", "o"], [2, "2/4", "g"]], "under": [[0, 3, "? fourths"]]}]}]], ["So look at your 3 numbers. Is each one 14? Circle True or False.", [{"k": "own", "crop": [-6, -10, 592, 100], "h": 120}, {"k": "cards", "items": ["True", "False"]}]]]},
+  "box": [
+   "14",
+   "14",
+   "14"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: who is right about 2 3/4, Hamad, Yousef or neither?",
+  "steps": [
+   "1 whole is 4 fourths. Hamad has only 5 fourths. That is 1 whole and 1 fourth.",
+   "2 wholes are 2 × 4 = 8 fourths. Yousef has only the 2 wholes.",
+   "We must add 3 more fourths.",
+   "So 8 + 3 = 11. 2 3/4 = 11/4. Circle Neither."
+  ],
+  "why": "Count the fourths in the wholes. Then add the extra fourths.",
+  "say": [
+   "2 wholes are 8 fourths.",
+   "Add 3 more fourths.",
+   "2 and 3 fourths is 11 fourths."
+  ],
+  "answer": "Neither is right. 2 3/4 = 11/4.",
+  "pic": {"fp": "16rsok0", "first": true, "make": [["Make 2 3/4 with paper strips. Each strip has 4 fourths.", {"k": "frac", "items": [[11, 4, "2 3/4", "o"]]}], ["Take Hamad's 5/4. Put it under 2 3/4. Is it the same length?", {"k": "frac", "items": [[11, 4, "2 3/4", "o"], [5, 4, "5/4", "g"]]}], ["Take Yousef's 8/4. Put it under 2 3/4. Is it the same length?", {"k": "frac", "items": [[11, 4, "2 3/4", "o"], [8, 4, "8/4", "p"]]}]], "see": [["Read what Hamad and Yousef say. Look at the bars. They show 2 3/4.", {"k": "own", "marks": [["ring", 105, 197, 336, 56]], "crop": [-4, -4, 490, 272]}], ["Hamad says 5/4. Find 5 fourths in the bars. Is this all of 2 3/4?", {"k": "own", "marks": [["ring", 153, 40, 46, 82], ["ring", 109, 198, 136, 54]], "crop": [-4, -4, 490, 272]}], ["Yousef says 8/4. Find 8 fourths in the bars. Is any blue part left?", {"k": "own", "marks": [["ring", 404, 38, 48, 86], ["ring", 107, 198, 220, 54]], "crop": [-4, -4, 490, 272]}], ["So count all the blue fourths. Is Hamad right, or Yousef, or neither? Circle.", [{"k": "own", "marks": [["t", 163, 264, "4", "r", 28], ["t", 273, 264, "4", "r", 28], ["t", 368, 268, "?", "r", 28]], "crop": [60, 196, 430, 88], "h": 130}, {"k": "cards", "items": ["Hamad", "Yousef", "Neither"]}]]], "write": [{"k": "own", "marks": [["ring", 153, 40, 46, 82], ["ring", 109, 198, 136, 54]], "crop": [-4, -4, 490, 272]}, {"k": "own", "marks": [["ring", 404, 38, 48, 86], ["ring", 107, 198, 220, 54]], "crop": [-4, -4, 490, 272]}, [{"k": "own", "marks": [["t", 163, 264, "4", "r", 28], ["t", 273, 264, "4", "r", 28], ["t", 368, 268, "3", "r", 28]], "crop": [60, 196, 430, 88], "h": 130}, {"k": "eq", "rows": ["4 + 4 + 3"]}], [{"k": "own", "marks": [["t", 163, 264, "4", "r", 28], ["t", 273, 264, "4", "r", 28], ["t", 368, 268, "3", "r", 28]], "crop": [60, 196, 430, 88], "h": 130}, {"k": "eq", "rows": ["8 + 3 = 11"]}]]},
+  "ask": "Convert 2 3/4. Hamad says 5/4. Yousef says 8/4. Who is right? // {Hamad|Yousef|*Neither} 2 3/4 = [11/4]"
  }
 }

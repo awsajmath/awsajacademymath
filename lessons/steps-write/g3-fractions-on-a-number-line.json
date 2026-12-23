@@ -530,5 +530,22 @@
     ["So compare the number of intervals, not the length. Circle the letter that is different.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the letter at 3/8.",
+  "steps": [
+   "The line has 8 equal intervals. Each one is 1/8.",
+   "3/8 means 3 jumps of 1/8.",
+   "Start at 0. Jump to 1/8. Jump 2 more times.",
+   "So we stop at 3/8. The letter is B."
+  ],
+  "why": "3/8 is 3 jumps of 1/8 from 0.",
+  "say": [
+   "Each jump is 1 eighth.",
+   "3 jumps is 3 eighths.",
+   "The letter is B."
+  ],
+  "answer": "B shows 3/8.",
+  "pic": {"fp": "22fu8q", "make": [["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34Z", "n"]], "crop": [0, 0, 488, 180]}], ["Fold the strip into 8 equal parts. Each part is 1/8.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30", "n"]], "crop": [0, 0, 488, 180]}], ["Start at 0. Color 1 part, then 2 more parts. Which letter is at the end?", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["fill", 34, 142, 52.5, 30, "o"], ["path", "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30", "n"], ["t", 112.75, 157, "?", "r"], ["t", 165.25, 157, "?", "r"]], "crop": [0, 0, 488, 180]}]], "see": [["Look at the line. The letters A, B and C are at 3 marks.", {"k": "own"}], ["Each interval is 1/8. Jump 1 interval from 0. Now you are at 1/8.", {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26]], "crop": [0, -45, 488, 195]}], ["3/8 is 3 eighths. How many jumps from 0 do we need?", [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [8, 1, "1/8", "o"], "shade": 3, "under": [[0, 2, "3/8"]]}]}]], ["So make the jumps from 0. Circle the letter where you stop.", {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195]}]], "write": [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26]], "crop": [0, -45, 488, 195]}, [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [8, 1, "1/8", "o"], "shade": 3, "under": [[0, 2, "3/8"]]}]}], {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["path", "M86.5 76Q112.75 16 139 76", "o"], ["path", "M139 76Q165.25 16 191.5 76", "o"]], "crop": [0, -45, 488, 195]}, {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["path", "M86.5 76Q112.75 16 139 76", "o"], ["path", "M139 76Q165.25 16 191.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26], ["t", 112.75, 10, "1/8", "o", 26], ["t", 165.25, 10, "1/8", "o", 26], ["t", 191.5, 126, "3/8", "b", 30], ["path", "M183.5 26h16q14 0 14 14v20q0 14 -14 14h-16q-14 0 -14 -14v-20q0 -14 14 -14Z", "b"]], "crop": [0, -45, 488, 195]}]}
  }
 }

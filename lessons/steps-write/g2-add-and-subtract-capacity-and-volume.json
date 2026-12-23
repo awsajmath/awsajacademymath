@@ -422,5 +422,23 @@
   ],
   "answer": "a) and c) make 1 L.",
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["a) 600 and 400", "now"], "b) 500 and 400", ["c) 750 and 250", "now"], "d) 300 and 800"], {"per": 2}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 1 L − 800 mL = ? mL",
+  "steps": [
+   "Change 1 L to mL: 1 L = 1,000 mL.",
+   "Draw a bar. The whole is 1,000 mL. One part is 800 mL.",
+   "Think in hundreds: 10 hundreds − 8 hundreds = 2 hundreds.",
+   "So 1 L − 800 mL = 200 mL."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "I take away 800.",
+   "It is 200 mL."
+  ],
+  "answer": "1,000 mL − 800 mL = 200 mL.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["b10", 10, 0, 0, {"x": [8, 0, 0], "lab": "10 hundreds − 8 hundreds = 2 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "200 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "800"], "ans": "_???", "heads": true, "ex": {"2": "10", "3": "0"}}, {"k": "eq", "rows": ["1,000 mL − 800 mL = ? mL"]}]
  }
 }

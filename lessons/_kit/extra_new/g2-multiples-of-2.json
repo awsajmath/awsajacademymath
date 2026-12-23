@@ -1,0 +1,1029 @@
+{
+ "id": "G2_Multiples_of_2",
+ "module": "g2_multiples_of_2",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"What is the next multiple of 2 after 298? What is the multiple of 2 before 298?\", svg=ones_card(298),\n             work=frame(f'Next: {BOX}{\"&nbsp;\" * 6}Before: {BOX}'), a=\"300 · 296\",\n             notes=\"ASK: 'Count on 2 from 298.' (299, 300: 300.) 'Count back 2.' (297, 296: 296.) Cold call for the stem: 'The next multiple of 2 is 300.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[298, 300, &quot;+2&quot;], [298, 296, &quot;\\u22122&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find the multiples of 2 next to 298.</p><h4>How to do it</h4><ol><li>Count on 2: 300.</li><li>Count back 2: 296.</li></ol><h4>Teaching point</h4><p>Next and previous multiple of 2.</p><h4>Teacher words</h4><p>“What is the next multiple of 2? The one before?”</p><h4>Students say</h4><p>“I count on 2 and count back 2. 298 + 2 = 300. 298 − 2 = 296.”</p><h4>ELL access</h4><p>Students say: “I count on 2 / and *count back* 2. | 298 + 2 = [300]. / 298 − 2 = [296].”</p><h4>Tier 2-3 access</h4><p>Smaller: next and before for 18 first (20 and 16). Then 298.</p><h4>Watch for</h4><p>Writing 299 (adding 1). Response: “Is 299 a multiple of 2? Look at the ones digit.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[298, 300, &quot;+2&quot;], [298, 296, &quot;\\u22122&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 298 on a number line.</li><li>Jump 2 on for the next multiple.</li><li>Go back to 298.</li><li>Jump 2 back for the one before.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [298]}]\"></div><h5>Visual</h5><ol><li>Draw a number line around 298.</li><li>Draw a jump of 2 on from 298.</li><li>Draw a jump of 2 back from 298.</li><li>Write the numbers where the jumps land.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [298]}]\"></div><h5>Teacher words</h5><p>“The next one is 2 more. The one before is 2 less.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[298, 300, &quot;+2&quot;], [298, 296, &quot;\\u22122&quot;]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 298}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 298, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ and ....&quot;, &quot;choices&quot;: [199, 200, 201], &quot;answer&quot;: 200, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;200 and ___.&quot;, &quot;choices&quot;: [195, 196, 197], &quot;answer&quot;: 196, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says them (or holds up the number cards): 300 \\u00b7 296&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 294, &quot;to&quot;: 302, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[298, 300, &quot;+2&quot;], [298, 296, &quot;\\u22122&quot;]]}, &quot;choices&quot;: [299, 300, 301], &quot;answer&quot;: 300, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the multiples of 2 next to 298.",
+    "steps": [
+     "298 ends in 8. It is a multiple of 2.",
+     "The next one is 2 more. The one before is 2 less.",
+     "Next: 8 ones and 2 ones make a new ten.",
+     "So 298 + 2 = 300 and 298 − 2 = 296."
+    ],
+    "why": "When we count in 2s, each number is 2 more than the one before.",
+    "say": [
+     "2 more than 298 is 300.",
+     "2 less than 298 is 296."
+    ],
+    "answer": "Next: 300. Before: 296.",
+    "pic": {
+     "make": [
+      [
+       "Build 298: 2 flats, 9 rods and 8 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          9,
+          8,
+          {
+           "lab": "298"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           2,
+           9,
+           8,
+           {
+            "lab": "298"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           2,
+           {
+            "lab": "+2"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          9,
+          0,
+          {
+           "a": [
+            0,
+            1,
+            0
+           ],
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Start again with 298. Take 2 cubes away to find the one before. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          9,
+          8,
+          {
+           "x": [
+            0,
+            0,
+            2
+           ],
+           "lab": "298 − 2 = ?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the number: 298. It ends in 8. It is a multiple of 2.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          116,
+          12,
+          46,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 298 on the number line. Multiples of 2 are 2 apart.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 292,
+         "hi": 304,
+         "step": 1,
+         "lab": [
+          292,
+          294,
+          298,
+          302,
+          304
+         ],
+         "pts": [
+          [
+           298,
+           "298",
+           "b"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Next: jump 2 on. 298 + 2 = ?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 292,
+         "hi": 304,
+         "step": 1,
+         "lab": [
+          292,
+          294,
+          298,
+          302,
+          304
+         ],
+         "pts": [
+          [
+           298,
+           "298",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           298,
+           300,
+           "+2"
+          ]
+         ],
+         "ask": [
+          300
+         ]
+        }
+       ]
+      ],
+      [
+       "Before: jump 2 back. 298 − 2 = ?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 292,
+         "hi": 304,
+         "step": 1,
+         "lab": [
+          292,
+          294,
+          298,
+          302,
+          304
+         ],
+         "pts": [
+          [
+           298,
+           "298",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           298,
+           296,
+           "−2"
+          ]
+         ],
+         "ask": [
+          296
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the next multiple of 2 and the one before.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 292,
+         "hi": 304,
+         "step": 1,
+         "lab": [
+          292,
+          294,
+          298,
+          302,
+          304
+         ],
+         "pts": [
+          [
+           298,
+           "298",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           298,
+           300,
+           "+2"
+          ],
+          [
+           298,
+           296,
+           "−2"
+          ]
+         ],
+         "ask": [
+          296,
+          300
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         116,
+         12,
+         46,
+         62
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "line",
+        "lo": 292,
+        "hi": 304,
+        "step": 1,
+        "lab": [
+         292,
+         294,
+         298,
+         302,
+         304
+        ],
+        "pts": [
+         [
+          298,
+          "298",
+          "b"
+         ]
+        ],
+        "jumps": [
+         [
+          298,
+          300,
+          "+2"
+         ],
+         [
+          298,
+          296,
+          "−2"
+         ]
+        ],
+        "ask": [
+         296,
+         300
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "line",
+        "lo": 292,
+        "hi": 304,
+        "step": 1,
+        "lab": [
+         292,
+         294,
+         298,
+         302,
+         304
+        ],
+        "pts": [
+         [
+          298,
+          "298",
+          "b"
+         ]
+        ],
+        "jumps": [
+         [
+          298,
+          300,
+          "+2"
+         ]
+        ],
+        "ask": [
+         300
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "line",
+        "lo": 292,
+        "hi": 304,
+        "step": 1,
+        "lab": [
+         292,
+         294,
+         296,
+         298,
+         300,
+         302,
+         304
+        ],
+        "pts": [
+         [
+          298,
+          "298",
+          "n"
+         ],
+         [
+          296,
+          "",
+          "b"
+         ],
+         [
+          300,
+          "",
+          "b"
+         ]
+        ],
+        "jumps": [
+         [
+          298,
+          300,
+          "+2"
+         ],
+         [
+          298,
+          296,
+          "−2"
+         ]
+        ],
+        "ring": [
+         296,
+         300
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "eq",
+           "298 + 2 = {b:300}",
+           30
+          ],
+          [
+           "eq",
+           "298 − 2 = {b:296}",
+           30
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "9rnjeu"
+    }
+   },
+   "g3": {
+    "say": "Count on 2 and back 2.",
+    "ask": "What is the next multiple of 2?",
+    "right": "300 · 296",
+    "mistake": "Writing 299: adding 1."
+   },
+   "materials": "1 counter, 1 number line"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Sort the numbers: 63, 518, 34, 7, 400, 285\", svg=sort_rows([\"even\", \"odd\"], w=330, lw=90, h=62),\n             work=\"\", a=\"Even: 518, 34, 400 · Odd: 63, 7, 285\",\n             notes=\"Partner A reads the ones digit, partner B says even or odd. ASK: 'How do you know 518 is even?' (ones digit 8).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we sort even and odd numbers.</p><h4>How to do it</h4><ol><li>Read the ones digit.</li><li>0, 2, 4, 6 or 8: even.</li><li>1, 3, 5, 7 or 9: odd.</li><li>Write it in the row.</li></ol><h4>Teaching point</h4><p>Odd numbers always have 1 left over when we make pairs; the ones digit shows it.</p><h4>Teacher words</h4><p>“How do you know 518 is even?”</p><h4>Students say</h4><p>“The ones digit tells even or odd. Even: 518, 34, 400. Odd: 63, 7, 285.”</p><h4>ELL access</h4><p>Students say: “The *ones digit* / tells even or odd. | Even: [518], [34], [400]. / Odd: [63], [7], [285].”</p><h4>Tier 2-3 access</h4><p>Fewer: sort 34 and 7 only. Cover all but the ones digit.</p><h4>Watch for</h4><p>Sorting 285 as even because of the 8. Response: “Look at the ones digit only: 5.”</p><h4>If stuck</h4><p>Forced choice: “Even or odd?” for each ones digit first.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 518}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7, &quot;rows&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Write each number on a card.</li><li>Make its ones digit with cubes.</li><li>Put the cubes in pairs.</li><li>Sort the card: no cube left is even, 1 left is odd.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 7]}]\"></div><h5>Visual</h5><ol><li>Point to the even row and the odd row.</li><li>Write each number in its row.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [63, 518, 34, 7, 400, 285], &quot;groups&quot;: [&quot;even&quot;, &quot;odd&quot;], &quot;sort&quot;: &quot;even&quot;}]\"></div><h5>Teacher words</h5><p>“The ones digit tells us.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [63, 518, 34, 7, 400, 285], &quot;groups&quot;: [&quot;even&quot;, &quot;odd&quot;], &quot;sort&quot;: &quot;even&quot;}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 518}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me your answer.&quot;, &quot;frame&quot;: &quot;The ones digit is ___ so it is even.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): Even: 518, 34, 400 \\u00b7 Odd: 63, 7, 285&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [63, 518, 34, 7, 400, 285], &quot;groups&quot;: [&quot;even&quot;, &quot;odd&quot;], &quot;sort&quot;: &quot;even&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which numbers are even and which are odd?",
+    "steps": [
+     "Even numbers end in 0, 2, 4, 6 or 8.",
+     "518 ends in 8. 34 ends in 4. 400 ends in 0.",
+     "Odd numbers end in 1, 3, 5, 7 or 9.",
+     "63 ends in 3. 7 ends in 7. 285 ends in 5.",
+     "So even: 518, 34, 400. Odd: 63, 7, 285."
+    ],
+    "why": "An odd number has 1 left over when we make pairs. The ones digit shows it.",
+    "say": [
+     "Look at the ones digit.",
+     "518, 34 and 400 are even.",
+     "63, 7 and 285 are odd."
+    ],
+    "answer": "Even: 518, 34, 400. Odd: 63, 7, 285.",
+    "pic": {
+     "make": [
+      [
+       "Write each number on a card. Point to the ones digit of each card.",
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6
+       }
+      ],
+      [
+       "Take 34. The ones digit is 4. Take 4 counters. Then take 7 counters for 7.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "34:",
+            "n",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "  7:",
+            "n",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the counters in pairs. Which number has 1 left over?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "34:",
+            "n",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "  7:",
+            "n",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ],
+         [
+          "t",
+          "1 left over: ?",
+          "n",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "7 has 1 left over. It is odd. 34 has 0 left over. It is even.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "34:",
+            "n",
+            28
+           ],
+           [
+            "grp",
+            2,
+            2,
+            {
+             "k": "ring"
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "  7:",
+            "n",
+            28
+           ],
+           [
+            "grp",
+            3,
+            2,
+            {
+             "k": "ring"
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              1,
+              "r"
+             ]
+            ],
+            {}
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Do the same for the ones digits of 63, 518, 400 and 285.",
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6,
+        "dim": [
+         2,
+         3
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. It has a row for even and a row for odd.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "63",
+          "518",
+          "34",
+          "7",
+          "400",
+          "285"
+         ],
+         "w": 6
+        }
+       ]
+      ],
+      [
+       "Learn the ones digits. Even numbers make pairs. Odd numbers have 1 left over.",
+       {
+        "k": "tab",
+        "first": true,
+        "head": [
+         "",
+         "ones digit"
+        ],
+        "rows": [
+         [
+          "even",
+          "0, 2, 4, 6, 8"
+         ],
+         [
+          "odd",
+          "1, 3, 5, 7, 9"
+         ]
+        ]
+       }
+      ],
+      [
+       "Write the numbers in a chart. Look at the ones column.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ],
+      [
+       "Look at 63. The 6 is in the tens. Which digit do we check?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "63"
+         ],
+         "hl": [
+          "O"
+         ]
+        },
+        {
+         "k": "tab",
+         "first": true,
+         "head": [
+          "",
+          "ones digit"
+         ],
+         "rows": [
+          [
+           "even",
+           "0, 2, 4, 6, 8"
+          ],
+          [
+           "odd",
+           "1, 3, 5, 7, 9"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "We check the ones digit, 3. Find 3 in the list.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "63"
+         ],
+         "hl": [
+          "O"
+         ],
+         "ring": [
+          [
+           0,
+           "O"
+          ]
+         ]
+        },
+        {
+         "k": "tab",
+         "first": true,
+         "head": [
+          "",
+          "ones digit"
+         ],
+         "rows": [
+          [
+           "even",
+           "0, 2, 4, 6, 8"
+          ],
+          [
+           "odd",
+           "1, 3, 5, 7, 9"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So check each number. Write it in the even row or the odd row.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "63",
+          "518",
+          "34",
+          "7",
+          "400",
+          "285"
+         ],
+         "w": 6
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "tab",
+       "first": true,
+       "head": [
+        "",
+        "ones digit"
+       ],
+       "rows": [
+        [
+         "even",
+         "0, 2, 4, 6, 8"
+        ],
+        [
+         "odd",
+         "1, 3, 5, 7, 9"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6,
+        "now": [
+         1,
+         2,
+         4
+        ]
+       },
+       {
+        "k": "tab",
+        "first": true,
+        "head": [
+         "",
+         "ones digit"
+        ],
+        "rows": [
+         [
+          "even",
+          "0, 2, 4, 6, 8"
+         ],
+         [
+          "odd",
+          "1, 3, 5, 7, 9"
+         ]
+        ],
+        "hr": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6,
+        "now": []
+       },
+       {
+        "k": "tab",
+        "first": true,
+        "head": [
+         "",
+         "ones digit"
+        ],
+        "rows": [
+         [
+          "even",
+          "0, 2, 4, 6, 8"
+         ],
+         [
+          "odd",
+          "1, 3, 5, 7, 9"
+         ]
+        ],
+        "hr": [
+         1
+        ]
+       }
+      ],
+      [
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6,
+        "now": [
+         0,
+         3,
+         5
+        ]
+       },
+       {
+        "k": "tab",
+        "first": true,
+        "head": [
+         "",
+         "ones digit"
+        ],
+        "rows": [
+         [
+          "even",
+          "0, 2, 4, 6, 8"
+         ],
+         [
+          "odd",
+          "1, 3, 5, 7, 9"
+         ]
+        ],
+        "hr": [
+         1
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          213,
+          34,
+          "518, 34, 400",
+          "b",
+          30
+         ],
+         [
+          "t",
+          213,
+          96,
+          "63, 7, 285",
+          "b",
+          30
+         ]
+        ],
+        "h": 190
+       },
+       {
+        "k": "cards",
+        "items": [
+         "63",
+         "518",
+         "34",
+         "7",
+         "400",
+         "285"
+        ],
+        "w": 6,
+        "now": []
+       }
+      ]
+     ],
+     "fp": "1lf6n4j"
+    }
+   },
+   "g3": {
+    "say": "Look only at the ones digit.",
+    "ask": "Is 285 even or odd?",
+    "right": "Even: 518, 34, 400 · Odd: 63, 7, 285",
+    "mistake": "Sorting 285 as even because of the 8."
+   },
+   "materials": "1 set of number cards, 8 linking cubes"
+  }
+ ]
+}

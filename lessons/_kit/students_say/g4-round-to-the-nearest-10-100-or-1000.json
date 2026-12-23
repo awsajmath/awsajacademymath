@@ -27,6 +27,9 @@
   "f9e6dcfdd7": "36,482 is between / 36,000 and 37,000. / *Halfway* is 36,500. | 36,482 is [before halfway]. / About [36,000] people.",
   "b91b949a76": "37 is between 0 and 100. / *Halfway* is 50. | 37 is [before] 50. / 37 rounds to [0]. / Omar is [right].",
   "a63fc45a06": "[365] is *halfway*: / it rounds up to 370. / 375 rounds up to 380. | The least is [365]. / The greatest is [374].",
-  "40c5794737": "8,500 is *exactly halfway*. / Halfway rounds up / to the next thousand. | 8,500 rounds to [9,000]. / I circle [c]."
+  "40c5794737": "8,500 is *exactly halfway*. / Halfway rounds up / to the next thousand. | 8,500 rounds to [9,000]. / I circle [c].",
+  "4e5cd353f2": "825 up to 834 / round to *830*. / 835 rounds up to 840. | I circle [828], [825] / and [831].",
+  "90307cab73": "8,038 does not / *end in 000*. | 7,638 is past 7,500. / It rounds to [8,000]. / Khalid is [not right].",
+  "d08360b2a0": "I check the digit / *to the right*. / The rest become zeros. | Nearest 10: [326,480]. / Nearest 100: [326,500]. / Nearest 1,000: [326,000]."
  }
 }

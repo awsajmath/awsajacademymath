@@ -26,6 +26,8 @@
   "434d043bb5": "Act it out: walk 3 steps right, then walk back. Ask, which way is back?",
   "7a9198af56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8e6b574f0b": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
-  "d9ce65b49c": "Smaller: move A 1 square down first. Then 3."
+  "d9ce65b49c": "Smaller: move A 1 square down first. Then 3.",
+  "12eff0a4eb": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
+  "9049ded8fe": "Prerequisite first: is B the same size as A? Then count 1 vertex move."
  }
 }

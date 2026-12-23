@@ -430,5 +430,22 @@
     ["So circle True or False.", [{"k": "own", "crop": [-2, -4, 322, 96], "marks": [["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-6": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 means 4 and 4 more.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Then count on along the bottom row.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "4 on top, 4 below.",
+   "I count on from 4.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  }
 }

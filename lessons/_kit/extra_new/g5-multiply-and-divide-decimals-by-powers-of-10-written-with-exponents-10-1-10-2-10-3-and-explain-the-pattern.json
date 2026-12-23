@@ -1,0 +1,586 @@
+{
+ "id": "G5_Powers_of_10_with_exponents",
+ "module": "g5_powers_of_10_with_exponents",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Draw the arrows. Find 920 ÷ 10².\",\n             svg=pv_shift(\"920\", -2, op=\"÷ 10²\", show=False, arrows=False),\n             work=S(\"920 ÷ 10² = □\"), a=\"9.2\",\n             notes=\"ASK: “10² is?” 100. “Which way, and how many places?” Right, 2. Partners draw arrows from the 9 and the 2. “The gray 0 only held a place.” 9.2.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;920&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we draw the arrows for 920 ÷ 10².</p><h4>Teaching point</h4><p>÷ 10²: 2 places right: 9.2.</p><h4>How to do it</h4><ol><li>10² = 100.</li><li>÷ 100: the digits move 2 places right.</li><li>920 → 92 → 9.2.</li><li>920 ÷ 10² = 9.2.</li></ol><h4>Teacher words</h4><p>“10² is? Which way?”</p><h4>ELL access</h4><p>Students say: “10² = 100. / Digits move *2 places right*. | 920 ÷ 100 = [9.2].”</p><h4>Tier 2-3 access</h4><p>Smaller: 920 ÷ 10 = 92 first. Then ÷ 10 again.</p><h4>Watch for</h4><p>Writing 92 (1 place) or 0.92 (3 places). “Exponent 2: count 2 places.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;920&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;9.2&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 920 on a place value chart with counters (or digit cards).</li><li>÷ 10² = ÷ 100: every digit becomes 100 times smaller.</li><li>Slide each digit card 2 places right. The decimal point stays still.</li><li>Read the new number: 9.2.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;920&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Visual</h5><ol><li>Place value chart with 2 arrows right for each digit.</li><li>Write a 0 in any empty place before the decimal point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The exponent 2 tells us to multiply or divide by 10 2 times.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;920&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;920&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;by&quot;: 10, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\" data-meta=\"{&quot;pvslide&quot;: {&quot;name&quot;: &quot;Place value slider (\\u00d7 and \\u00f7 by 10, 100, 1,000)&quot;, &quot;why&quot;: &quot;Digits slide left or right across a place value chart when you multiply or divide by 10, 100 or 1,000.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: 920 ÷ 10². We draw the arrows.",
+    "steps": [
+     "10² = 100.",
+     "÷ 100: every digit moves 2 places to the right.",
+     "9 hundreds become 9 ones. 2 tens become 2 tenths.",
+     "So 920 ÷ 10² = 9.2."
+    ],
+    "why": "Each ÷ 10 moves the digits 1 place right. We divide by 10 two times.",
+    "say": [
+     "10 squared is 100.",
+     "Digits move 2 places right.",
+     "920 divided by 100 is 9.2."
+    ],
+    "answer": "920 ÷ 10² = 9.2.",
+    "pic": {
+     "fp": "rbksfd",
+     "make": [
+      [
+       "Show 920 with counters: 9 hundreds and 2 tens.",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "cnt": [
+         {
+          "H": 9,
+          "T": 2
+         }
+        ]
+       }
+      ],
+      [
+       "÷ 10: each counter moves 1 column right. What number is it now?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O . t",
+         "cnt": [
+          {
+           "H": 9,
+           "T": 2
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "920 ÷ 10 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "It is 92 now. 10² is 10 × 10, so ÷ 10 one more time. Read the number.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O . t",
+         "cnt": [
+          {
+           "T": 9,
+           "O": 2
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "92 ÷ 10 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. 920 is in the top row. The bottom row is empty.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "10² is 10 × 10. ÷ 10 two times. How many places does each digit move?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          116,
+          100,
+          46
+         ]
+        ]
+       }
+      ],
+      [
+       "Each digit moves 2 places right. Draw an arrow from the 9. Where does it land?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          120,
+          54,
+          50,
+          46
+         ],
+         [
+          "arrow",
+          147,
+          110,
+          277,
+          172,
+          "o"
+         ],
+         [
+          "t",
+          277,
+          206,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "The 9 lands in the ones. Draw an arrow from the 2. Where does it land?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          186,
+          54,
+          50,
+          46
+         ],
+         [
+          "arrow",
+          147,
+          110,
+          277,
+          172,
+          "o"
+         ],
+         [
+          "arrow",
+          213,
+          110,
+          343,
+          172,
+          "o"
+         ],
+         [
+          "t",
+          277,
+          206,
+          "9",
+          "b",
+          46
+         ],
+         [
+          "t",
+          343,
+          206,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the 2. The 0 moves off the chart: we do not need it. Read the number.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          147,
+          110,
+          277,
+          172,
+          "o"
+         ],
+         [
+          "arrow",
+          213,
+          110,
+          343,
+          172,
+          "o"
+         ],
+         [
+          "t",
+          277,
+          206,
+          "9",
+          "b",
+          46
+         ],
+         [
+          "t",
+          343,
+          206,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "2"
+    ]
+   },
+   "g3": {
+    "say": "Exponent 2: the digits move 2 places right.",
+    "ask": "What is 920 ÷ 10²?",
+    "right": "9.2",
+    "mistake": "Writing 92: moves the digits only 1 place."
+   },
+   "materials": "11 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Complete. Explain the pattern.\",\n             svg=ex_lines([\"620 ÷ 10\", P(\"1\"), \"=\", None], [\"620 ÷ 10\", P(\"2\"), \"=\", None], [\"620 ÷ 10\", P(\"3\"), \"=\", None]),\n             work=EXPL2, a=\"62, 6.2, 0.62. Each time the exponent goes up by 1, the digits move 1 more place right.\",\n             notes=\"ASK: “What stays the same?” The digits 6 and 2. “What changes?” They move 1 more place right each time. Stem: “÷ 10³ means ÷ 1,000, so the digits move 3 places to the right.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;620&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we divide 620 by 10¹, 10² and 10³ and explain.</p><h4>Teaching point</h4><p>÷ pattern: 1 more place right each time.</p><h4>How to do it</h4><ol><li>620 ÷ 10¹: 1 place right: 62.</li><li>620 ÷ 10²: 2 places right: 6.2.</li><li>620 ÷ 10³: 3 places right: 0.62.</li><li>The exponent goes up by 1, so the digits move 1 more place to the right.</li></ol><h4>Teacher words</h4><p>“What stays the same? What changes?”</p><h4>ELL access</h4><p>Students say: “Each time the exponent / goes up by 1, / digits move *1 more place right*. | [62], [6.2], / [0.62].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 620 ÷ 10¹ and 620 ÷ 10² only. Ask, which way did the digits move?</p><h4>Watch for</h4><p>Writing 0.062 for ÷ 10³. “620: the 6 and the 2 move 3 places: 0.62.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;620&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.62&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 620 on a place value chart with counters (or digit cards).</li><li>÷ 10³ = ÷ 1,000: every digit becomes 1,000 times smaller.</li><li>Slide each digit card 3 places right. The decimal point stays still.</li><li>Read the new number: 0.62.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;620&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h5>Visual</h5><ol><li>Place value chart with 3 arrows right for each digit.</li><li>Write a 0 in any empty place before the decimal point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [620]}]\"></div><h5>Teacher words</h5><p>“The exponent 3 tells us to multiply or divide by 10 3 times.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;620&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;620&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 620, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: 620 ÷ 10¹, ÷ 10² and ÷ 10³, and the pattern.",
+    "steps": [
+     "10¹ = 10. The digits move 1 place: 620 ÷ 10 = 62.",
+     "10² = 100. The digits move 2 places: 620 ÷ 100 = 6.2.",
+     "10³ = 1,000. The digits move 3 places. Write 0 in the ones: 620 ÷ 1,000 = 0.62.",
+     "So the digits move 1 more place each time. Circle right."
+    ],
+    "why": "Each time we divide by one more 10, the digits move one more place right.",
+    "say": [
+     "The exponent goes up by 1.",
+     "Digits move 1 more place right."
+    ],
+    "answer": "62, 6.2 and 0.62; right",
+    "pic": {
+     "fp": "kck70u",
+     "make": [
+      [
+       "Show 620 with counters: 6 hundreds and 2 tens.",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "cnt": [
+         {
+          "H": 6,
+          "T": 2
+         }
+        ]
+       }
+      ],
+      [
+       "÷ 10¹ is ÷ 10 one time. Every counter moves 1 column right. What number is it now?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O . t h",
+         "cnt": [
+          {
+           "H": 6,
+           "T": 2
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "620 ÷ 10^1 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Start again. ÷ 10²: how many columns do you move the counters? Read the number.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O . t h",
+         "cnt": [
+          {
+           "H": 6,
+           "T": 2
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "620 ÷ 10^2 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Start again. ÷ 10³: how many columns now? Look at the pattern.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O . t h",
+         "cnt": [
+          {
+           "H": 6,
+           "T": 2
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "620 ÷ 10^3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 3 lines. The start is 620. The small number goes 1, 2, 3.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "÷ 10¹ is ÷ 10 one time. The 6 moves 1 place. Where does it land?",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "rows": [
+         [
+          "620",
+          "620"
+         ],
+         [
+          "÷ 10^1",
+          "?_"
+         ]
+        ],
+        "ring": [
+         [
+          0,
+          "H"
+         ]
+        ]
+       }
+      ],
+      [
+       "The 6 lands in the tens. ÷ 10² is 2 places. Where does the 6 land?",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "rows": [
+         [
+          "620",
+          "620"
+         ],
+         [
+          "÷ 10^1",
+          "6?"
+         ],
+         [
+          "÷ 10^2",
+          "?._"
+         ]
+        ],
+        "ring": [
+         [
+          0,
+          "H"
+         ]
+        ]
+       }
+      ],
+      [
+       "The 6 lands in the ones. ÷ 10³ is 3 places. Where does the 6 land?",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "rows": [
+         [
+          "620",
+          "620"
+         ],
+         [
+          "÷ 10^1",
+          "6?"
+         ],
+         [
+          "÷ 10^2",
+          "6.?"
+         ],
+         [
+          "÷ 10^3",
+          "_.?"
+         ]
+        ],
+        "ring": [
+         [
+          0,
+          "H"
+         ]
+        ]
+       }
+      ],
+      [
+       "The 6 lands in the tenths. Follow the 6 from row to row. Which way does it move?",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "rows": [
+         [
+          "620",
+          "620"
+         ],
+         [
+          "÷ 10^1",
+          "6?"
+         ],
+         [
+          "÷ 10^2",
+          "6.?"
+         ],
+         [
+          "÷ 10^3",
+          "?.6?"
+         ]
+        ],
+        "ring": [
+         [
+          0,
+          "H"
+         ],
+         [
+          1,
+          "T"
+         ],
+         [
+          2,
+          "O"
+         ],
+         [
+          3,
+          "t"
+         ]
+        ]
+       }
+      ],
+      [
+       "So move the 2 like the 6. Write the 3 numbers. Circle left or right.",
+       {
+        "k": "pv",
+        "cols": "H T O . t h",
+        "rows": [
+         [
+          "620",
+          "620"
+         ],
+         [
+          "÷ 10^1",
+          "6?"
+         ],
+         [
+          "÷ 10^2",
+          "6.?"
+         ],
+         [
+          "÷ 10^3",
+          "?.6?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "620",
+         "620"
+        ],
+        [
+         "÷ 10^1",
+         "62"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "620",
+         "620"
+        ],
+        [
+         "÷ 10^1",
+         "62"
+        ],
+        [
+         "÷ 10^2",
+         "6.2"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "620",
+         "620"
+        ],
+        [
+         "÷ 10^1",
+         "62"
+        ],
+        [
+         "÷ 10^2",
+         "6.2"
+        ],
+        [
+         "÷ 10^3",
+         "0.62"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O . t h",
+       "rows": [
+        [
+         "620",
+         "620"
+        ],
+        [
+         "÷ 10^1",
+         "62"
+        ],
+        [
+         "÷ 10^2",
+         "6.2"
+        ],
+        [
+         "÷ 10^3",
+         "0.62"
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Complete. // 620 ÷ 10¹ = [62], 620 ÷ 10² = [6.2], 620 ÷ 10³ = [0.62] // The exponent goes up by 1. The digits move 1 more place: {left|*right}"
+   },
+   "g3": {
+    "say": "Look at the exponent. It tells how many places the digits move.",
+    "ask": "What are the 3 answers? What is the pattern?",
+    "right": "62, 6.2, 0.62. Each time the exponent goes up by 1, the digits move 1 more place right.",
+    "mistake": "Writing 0.062 for ÷ 10³."
+   },
+   "materials": "8 place value counters, 1 place value chart"
+  }
+ ]
+}

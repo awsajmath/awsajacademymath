@@ -1,0 +1,709 @@
+{
+ "id": "G1_Related_facts",
+ "module": "g1_related_facts",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Dana says: “If 5 + 2 = 7, then 50 + 20 = 700 because there are 2 zeros.” Is Dana right? Circle.\", work=yes_no() + eq(\"50 + 20 = {B}\"), a=\"No. 5 tens + 2 tens = 7 tens = 70.\", notes=\"ASK: 'How many tens? 5 tens and 2 tens. That is 7 tens: 70.' Build it with rods. 700 is far too big.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we check Dana. Is 50 + 20 = 700?</p><h4>Teaching point</h4><p>Count tens, do not “add zeros”.</p><h4>How to do it</h4><ol><li>5 tens + 2 tens = 7 tens.</li><li>7 tens = 70.</li><li>Circle No.</li></ol><h4>Teacher words</h4><p>“How many tens?”</p><h4>Students say</h4><p>“I count tens, not zeros. 50 + 20 = 70, not 700. Dana is not right.”</p><h4>ELL access</h4><p>Students say: “I count *tens*, / not zeros. | 50 + 20 = [70], / not 700. / Dana is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 5 + 2 = 7, so 5 tens + 2 tens = 7 tens. Then ask, is it 700?</p><h4>Watch for</h4><p>Agreeing with Dana. Response: “Is 700 the same as 7 tens?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;jumps&quot;: [[50, 70, &quot;+20&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 5 rods and 2 rods.</li><li>Count the rods in tens.</li><li>Compare your count with 700.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;b&quot;: 20, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 5 sticks and 2 sticks.</li><li>Count in tens.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}]\"></div><h5>Teacher words</h5><p>“5 tens and 2 tens make 7 tens. 7 tens is 70.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 2], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 5 tens + 2 tens = 7 tens = 70.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 2], &quot;answer&quot;: 7}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Dana right that 50 + 20 = 700?",
+    "steps": [
+     "50 is 5 tens. 20 is 2 tens.",
+     "5 tens + 2 tens = 7 tens.",
+     "Dana’s 700 is 7 hundreds. That is not 7 tens.",
+     "So circle No. 50 + 20 = 70."
+    ],
+    "why": "We count tens. 7 tens is 70, not 700.",
+    "say": [
+     "5 tens + 2 tens = 7 tens.",
+     "7 tens is 70."
+    ],
+    "answer": "No. 50 + 20 = 70.",
+    "ask": "Dana says: “If 5 + 2 = 7, then 50 + 20 = 700 because there are 2 zeros.” // Is Dana right? {Yes|*No}   50 + 20 = [70]",
+    "pic": {
+     "fp": "1u2u9xb",
+     "first": true,
+     "make": [
+      [
+       "Take 5 rods. This is 50.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "lab": "5 tens = 50"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 2 more rods. This is 20.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "5 tens = 50"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           0,
+           {
+            "lab": "2 tens = 20"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Push the rods together. Count them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "[?] tens",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start with the small fact. 5 and 2 make 7.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ],
+           [
+            2,
+            "b"
+           ]
+          ],
+          {}
+         ],
+         [
+          "eq",
+          "{r:5} + {b:2} = 7",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Now use tens. 5 tens and 2 tens make how many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "{r:5 tens} + {b:2 tens} = [?] tens",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Dana says 700. That is 7 hundreds. Is it too big?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          7,
+          0,
+          0,
+          {
+           "lab": "Dana: 700"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So count the rods in tens. Write the number. Circle Yes or No.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "{r:50} + {b:20} = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "lab": "50"
+          }
+         ],
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "lab": "20"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           2,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "{r:5 tens} + {b:2 tens} = 7 tens",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ],
+           "lab": "7 tens"
+          }
+         ],
+         [
+          "t",
+          "is not",
+          "k",
+          26
+         ],
+         [
+          "b10",
+          7,
+          0,
+          0,
+          {
+           "lab": "700"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           2,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "{r:50} + {b:20} = [70]",
+         36
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Dana says 700, so let's count the tens.",
+    "ask": "How many tens are there?",
+    "right": "No. 5 tens + 2 tens = 7 tens = 70.",
+    "mistake": "Agrees with Dana that it is 700."
+   },
+   "materials": "7 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Complete. Use the same 3 numbers.\", work=eqs(\"{B} + 5 = 14\", f\"14 {M} 5 = {{B}}\"), a=\"9 · 9\", notes=f\"SAY: 'What goes with 5 to make 14? Count on: 6, 7, 8, 9, 10, 11, 12, 13, 14. 9.' Then '14 {M} 5: the same 3 numbers, so 9.' Assessments ask it this way.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;count2&quot;: 9}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 15, &quot;jumps&quot;: [[5, 14, &quot;+9&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find the same number twice: ___ + 5 = 14 and 14 − 5 = ___.</p><h4>Teaching point</h4><p>Subtraction is an unknown addend: 14 − 5 asks “5 + what = 14?”.</p><h4>How to do it</h4><ol><li>Start at 5.</li><li>Count on from 5 to 14.</li><li>So 9 + 5 = 14.</li><li>It uses the same 3 numbers, so 14 − 5 = 9.</li></ol><h4>Teacher words</h4><p>“What goes with 5 to make 14?”</p><h4>Students say</h4><p>“Subtract undoes add. Same 3 numbers: 14, 5 and 9. 9 + 5 = 14. 14 − 5 = 9.”</p><h4>ELL access</h4><p>Students say: “*Subtract undoes add*. / Same 3 numbers: / 14, 5 and 9. | [9] + 5 = 14. / 14 − 5 = [9].” Point to the same 3 numbers in both facts.</p><h4>Tier 2-3 access</h4><p>Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 14 and 5.</p><h4>Watch for</h4><p>Writing 19 (adding 14 + 5). Response: “The whole is 14.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 15, &quot;jumps&quot;: [[5, 10, &quot;+5&quot;], [10, 14, &quot;+4&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 5 red counters on 2 ten frames.</li><li>Add yellow counters until there are 14.</li><li>Count the yellow counters.</li><li>Take away the 5 red counters. The yellow ones are left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw a number line 4 to 15.</li><li>Jump from 5 to 10, then to 14.</li><li>Add the jumps.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 15, &quot;jumps&quot;: [[5, 10, &quot;+5&quot;], [10, 14, &quot;+4&quot;]]}]\"></div><h5>Teacher words</h5><p>“9 and 5 make 14, so 14 take away 5 is 9. The same 3 numbers.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;count2&quot;: 9}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 14}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ + 7 = 13.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;13 \\u2212 7 = ___.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 9 and 9 (or holds up the cards): 9 \\u00b7 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing number in both number sentences.",
+    "steps": [
+     "5 and 5 more make 10.",
+     "10 and 4 more make 14.",
+     "Add the 2 jumps: 5 + 4 = 9.",
+     "So 9 + 5 = 14 and 14 − 5 = 9."
+    ],
+    "why": "Both use the same 3 numbers: 9, 5 and 14.",
+    "say": [
+     "The same 3 numbers.",
+     "9, 5 and 14."
+    ],
+    "answer": "9 + 5 = 14 and 14 − 5 = 9.",
+    "ask": "Complete. Use the same 3 numbers. // [9] + 5 = 14     14 − 5 = [9]",
+    "pic": {
+     "fp": "9mbggr",
+     "first": true,
+     "make": [
+      [
+       "Put down 5 red counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Add blue counters until you have 14. How many blue ones?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            9,
+            "b"
+           ]
+          ],
+          {
+           "per": 10
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now take away the 5 red ones. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ]
+          ],
+          {
+           "x": 5
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            9,
+            "b"
+           ]
+          ],
+          {
+           "per": 10
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start at 5. We want to land on 14.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          4,
+          15,
+          1,
+          {
+           "j": [],
+           "m": {
+            "5": "r",
+            "14": "b"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump to 10 first. How big is the jump?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          4,
+          15,
+          1,
+          {
+           "j": [
+            [
+             5,
+             10,
+             "+?",
+             1
+            ]
+           ],
+           "m": {
+            "5": "r",
+            "14": "b"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "That jump is 5. Now jump from 10 to 14. How big?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          4,
+          15,
+          1,
+          {
+           "j": [
+            [
+             5,
+             10,
+             "+5",
+             0
+            ],
+            [
+             10,
+             14,
+             "+?",
+             1
+            ]
+           ],
+           "m": {
+            "5": "r",
+            "14": "b"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the 2 jumps. Write the same number in both boxes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          4,
+          15,
+          1,
+          {
+           "j": [
+            [
+             5,
+             10,
+             "+5",
+             0
+            ],
+            [
+             10,
+             14,
+             "+4",
+             0
+            ]
+           ],
+           "m": {
+            "5": "r",
+            "14": "b"
+           },
+           "l": 1
+          }
+         ],
+         [
+          "eq",
+          "[?] + 5 = 14",
+          36
+         ],
+         [
+          "eq",
+          "14 − 5 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         4,
+         15,
+         1,
+         {
+          "j": [
+           [
+            5,
+            10,
+            "+5",
+            1
+           ]
+          ],
+          "m": {
+           "5": "r",
+           "14": "b"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         4,
+         15,
+         1,
+         {
+          "j": [
+           [
+            5,
+            10,
+            "+5",
+            0
+           ],
+           [
+            10,
+            14,
+            "+4",
+            1
+           ]
+          ],
+          "m": {
+           "5": "r",
+           "14": "b"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         4,
+         15,
+         1,
+         {
+          "j": [
+           [
+            5,
+            10,
+            "+5",
+            1
+           ],
+           [
+            10,
+            14,
+            "+4",
+            1
+           ]
+          ],
+          "m": {
+           "5": "r",
+           "14": "b"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "eq",
+         "5 + 4 = [9]",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         4,
+         15,
+         1,
+         {
+          "j": [
+           [
+            5,
+            10,
+            "+5",
+            0
+           ],
+           [
+            10,
+            14,
+            "+4",
+            0
+           ]
+          ],
+          "m": {
+           "5": "r",
+           "14": "b"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "eq",
+         "[9] + 5 = 14",
+         36
+        ],
+        [
+         "eq",
+         "14 − 5 = [9]",
+         36
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Use the same 3 numbers.",
+    "ask": "What goes with 5 to make 14?",
+    "right": "9 · 9",
+    "mistake": "Writes 19, adding."
+   },
+   "materials": "14 counters (5 red, 9 yellow), 2 ten frames"
+  }
+ ]
+}

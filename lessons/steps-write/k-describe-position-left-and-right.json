@@ -411,5 +411,21 @@
     ["So circle True or False.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is the star to the left of the heart?",
+  "steps": [
+   "Find the heart.",
+   "Go from the heart to the star. We go left.",
+   "So the star is to the left of the heart. Circle True."
+  ],
+  "why": "To go from the heart to the star, we move left.",
+  "say": [
+   "Start at the heart.",
+   "Go left to the star.",
+   "It is true."
+  ],
+  "answer": "True. The star is to the left of the heart.",
+  "pic": {"fp": "1maukuq", "make": [["Put the heart on the paper track.", {"k": "own", "marks": [["fill", 70, 14, 58, 46, "w"]]}], ["Put the star on the track.", {"k": "own"}], ["Put your finger on the heart. Move it to the star.", {"k": "own", "marks": [["dot", 228, 36, "k"], ["arrow", 222, 36, 176, 36, "b"]]}]], "see": [["Read the sentence. Look at the heart and the star.", {"k": "own"}], ["Start at the heart.", {"k": "own", "marks": [["path", "M196,4 h64 v64 h-64 Z", "b"]]}], ["Draw an arrow to the star.", {"k": "own", "marks": [["arrow", 202, 36, 124, 36, "b"]]}], ["Look at the words. Which word does the arrow point to?", {"k": "own", "crop": [-6, 0, 276, 108], "marks": [["arrow", 202, 36, 124, 36, "b"], ["path", "M-3,75 h84 v30 h-84 Z", "g"], ["path", "M170,75 h97 v30 h-97 Z", "g"]]}], ["So circle True or False.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

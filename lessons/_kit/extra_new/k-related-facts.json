@@ -1,0 +1,384 @@
+{
+ "id": "K_Related_facts",
+ "module": "k_related_facts",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Write 2 facts.\", svg=pwm(19, [10, 9], r=30), work=fam2(19, 10, 9), a=f\"9 + 10 = 19, 19 {M} 10 = 9\", notes=\"Partner A points to the parts, B says the add facts. Change places for the subtract facts: whole first.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9]}]\"></div><h4>Introduce</h4><p>In this problem we write an add fact and a subtract fact for 10, 9 and 19.</p><h4>Teaching point</h4><p>Same 3 numbers, 4 facts.</p><h4>How to do it</h4><ol><li>Whole: 19. Parts: 10 and 9.</li><li>Add: 9 + 10 = 19.</li><li>Subtract, whole first: 19 − 10 = 9.</li><li>Say the other 2 facts aloud.</li></ol><h4>Teacher words</h4><p>“Point to the parts. Now the whole.”</p><h4>Students say</h4><p>“Same 3 numbers, 4 facts. Subtract starts with the whole. 9 + 10 = 19. 19 − 10 = 9.”</p><h4>ELL access</h4><p>Students say: “*Same 3 numbers*, 4 facts. / Subtract starts / with the whole. | 9 + 10 = [19]. / 19 − 10 = [9].” Partners say each fact before writing.</p><h4>Tier 2-3 access</h4><p>Give the fact: 10 and 9 make 19 is written. Student writes 9 + 10, then 19 − 10.</p><h4>Watch for</h4><p>Writing 19 + 9. Response: “19 is the whole. Add the parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 9 red and 10 yellow counters on a part-whole mat.</li><li>Count all the counters.</li><li>Cover the 10 yellow counters.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9], &quot;start&quot;: &quot;whole&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the slide's model: 19, then 10 and 9.</li><li>Add: point part, part, whole for 9 + 10.</li><li>Subtract: point whole, part, part for 19 − 10.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9]}]\"></div><h5>Teacher words</h5><p>“10 and 9 make 19. The parts can change places when we add. The whole comes first when we take away.”</p><h5>More ideas</h5><p>Build the whole as a cube tower in 2 colors; snap it apart for the subtract facts.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 9, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9], &quot;start&quot;: &quot;whole&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the number sentence.&quot;, &quot;frame&quot;: &quot;8 + 10 = 18, 18 \\u2212 10 = ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 9 + 10 = 19, 19 \\u2212 10 = 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [10, 9]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 2 facts for 10, 9 and 19.",
+    "steps": [
+     "The whole is 19. The parts are 10 and 9.",
+     "9 + 10 = 19. Add the parts.",
+     "Subtract: the whole comes first.",
+     "So 19 − 10 = 9."
+    ],
+    "why": "When we take away one part, the other part is left.",
+    "say": [
+     "The whole is 19.",
+     "Add the parts: 19.",
+     "Take away 10: 9."
+    ],
+    "answer": "9 + 10 = 19. 19 − 10 = 9.",
+    "pic": {
+     "fp": "9c6pk0",
+     "make": [
+      [
+       "Put out 9 red counters and 10 yellow counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             9,
+             "r"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             10,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Count them all. How many in all?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             9,
+             "r"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             10,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "9 + 10 = [?]",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "The whole is 19. Cover the 10 yellow counters. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             9,
+             "r"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "opt",
+           [
+            "paper over the 10 yellow"
+           ]
+          ]
+         ],
+         [
+          "eq",
+          "19 − 10 = [?]",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the whole: 19. Point to the parts: 10 and 9.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "b"
+         ],
+         [
+          "path",
+          "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "r"
+         ],
+         [
+          "path",
+          "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Add the 2 parts. What is the whole?",
+       [
+        {
+         "k": "own",
+         "h": 190,
+         "marks": [
+          [
+           "path",
+           "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+           "r"
+          ],
+          [
+           "path",
+           "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+           "o"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "9 + 10 = [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Subtract. Which number comes first?",
+       [
+        {
+         "k": "own",
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] − 10 = [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The whole comes first. Take away the part 10.",
+       [
+        {
+         "k": "own",
+         "h": 190,
+         "marks": [
+          [
+           "path",
+           "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+           "b"
+          ],
+          [
+           "x",
+           17,
+           95,
+           34,
+           34
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "19 − 10 = [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the answer to both facts.",
+       [
+        {
+         "k": "own",
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "9 + 10 = [?]",
+           44
+          ],
+          [
+           "eq",
+           "19 − 10 = [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+         "b"
+        ],
+        [
+         "path",
+         "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+         "o"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "marks": [
+         [
+          "path",
+          "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "r"
+         ],
+         [
+          "path",
+          "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "o"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "9 + 10 = {b:19}",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "marks": [
+         [
+          "path",
+          "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0",
+          "b"
+         ],
+         [
+          "x",
+          17,
+          95,
+          34,
+          34
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "19 − 10 = [?]",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 190
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "9 + 10 = {b:19}",
+          44
+         ],
+         [
+          "eq",
+          "19 − 10 = {b:9}",
+          44
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Write 2 facts. // 9 + 10 = [19]  19 − 10 = [9]"
+   },
+   "g3": {
+    "say": "Let's write 2 facts.",
+    "ask": "What are the 2 facts?",
+    "right": "9 + 10 = 19, 19 − 10 = 9",
+    "mistake": "Writes 19 + 9: adds the whole as a part."
+   },
+   "materials": "19 counters, 1 part-whole mat"
+  }
+ ]
+}

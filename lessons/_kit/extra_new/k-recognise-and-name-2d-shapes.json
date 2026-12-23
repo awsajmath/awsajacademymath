@@ -1,0 +1,337 @@
+{
+ "id": "K_Recognise_and_name_2D_shapes",
+ "module": "k_recognise_and_name_2d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Circle the flat shape on the front of the box.\", svg=solid_pic(\"cuboid\", \"blue\", 140), work=choices([\"triangle\", \"rectangle\"]), a=\"rectangle\", notes=\"DO: Press the front of a real box in play dough. SAY: “The face is flat. It is a rectangle.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cuboid&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find a flat shape on a box.</p><h4>Teaching point</h4><p>A face of a 3D shape is a flat 2D shape.</p><h4>How to do it</h4><ol><li>Look at the front of the box.</li><li>It is flat. It has 4 straight sides.</li><li>Circle rectangle.</li></ol><h4>Teacher words</h4><p>“Print the front in play dough. What shape is it?”</p><h4>Students say</h4><p>“A face is flat. The front of the box has 4 sides. I see a rectangle.”</p><h4>ELL access</h4><p>Students say: “A *face* is flat. / The front of the box / has 4 sides. | I see / [a rectangle].”</p><h4>Tier 2-3 access</h4><p>Act it out: press the front of a real box in paint or trace it. Ask, what shape?</p><h4>Watch for</h4><p>Saying cuboid. Response: “The box is solid. Its flat front is a rectangle.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cuboid&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Press the front of a real box in play dough.</li><li>Look at the print: 4 straight sides and 4 corners.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cuboid&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the front of the box on the slide.</li><li>Trace around it with a finger.</li><li>Circle the name of the shape.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Teacher words</h5><p>“The flat front of the box is a rectangle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cuboid&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;face&quot;, &quot;solid&quot;: &quot;cuboid blue&quot;, &quot;want&quot;: &quot;rectangle&quot;, &quot;opts&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;as&quot;: &quot;box&quot;}}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 1, &quot;b&quot;: 2, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;find&quot;, &quot;one&quot;: &quot;cuboid&quot;, &quot;of&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;i&quot;: 1, &quot;names&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;ask&quot;: &quot;Look at the [flat front] of the box. Which shape is it?&quot;, &quot;no&quot;: [&quot;only 3 sides&quot;], &quot;yes&quot;: &quot;It has 4 sides: a rectangle&quot;, &quot;fin&quot;: &quot;Circle this one&quot;, &quot;wh&quot;: &quot;The flat front of the box is a rectangle.&quot;, &quot;echo&quot;: &quot;The box has a &lt;b&gt;rectangle&lt;/b&gt; face.&quot;, &quot;eq&quot;: &quot;The flat face:&quot;, &quot;res&quot;: &quot;rectangle&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the flat shape on the front of the box.&quot;, &quot;correct_when&quot;: &quot;Points to rectangle&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cuboid&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the flat shape on the front of the box.",
+    "steps": [
+     "Look at the front of the box.",
+     "It is flat.",
+     "Run your finger around it. 4 corners, 4 straight sides.",
+     "So the front of the box is a rectangle. Circle rectangle."
+    ],
+    "why": "The front of the box is flat. It has 4 straight sides and 4 square corners, so it is a rectangle.",
+    "say": [
+     "A face is flat.",
+     "The front of the box has 4 sides.",
+     "I see a rectangle."
+    ],
+    "answer": "The flat shape on the front of the box is a rectangle.",
+    "pic": {
+     "make": [
+      [
+       "Take a box. Touch the flat front.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         6,
+         168,
+         114
+        ],
+        "marks": [
+         [
+          "path",
+          "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Press the front into play dough. Lift the box.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          6,
+          168,
+          114
+         ],
+         "h": 190,
+         "marks": [
+          [
+           "path",
+           "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             -66,
+             -33
+            ],
+            [
+             66,
+             -33
+            ],
+            [
+             66,
+             33
+            ],
+            [
+             -66,
+             33
+            ]
+           ],
+           "c": "y",
+           "t": "print"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Touch the edge of the print. Do you feel corners?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          6,
+          168,
+          114
+         ],
+         "h": 190
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             -66,
+             -33
+            ],
+            [
+             66,
+             -33
+            ],
+            [
+             66,
+             33
+            ],
+            [
+             -66,
+             33
+            ]
+           ],
+           "c": "y",
+           "t": "print"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "4 corners. Which name fits the print?",
+       [
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             -66,
+             -33
+            ],
+            [
+             66,
+             -33
+            ],
+            [
+             66,
+             33
+            ],
+            [
+             -66,
+             33
+            ]
+           ],
+           "c": "y",
+           "t": "print"
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "triangle",
+          "rectangle"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the box. Trace the flat front.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         6,
+         168,
+         114
+        ],
+        "marks": [
+         [
+          "path",
+          "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the front. Does it have corners?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          6,
+          168,
+          114
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             -66,
+             -33
+            ],
+            [
+             66,
+             -33
+            ],
+            [
+             66,
+             33
+            ],
+            [
+             -66,
+             33
+            ]
+           ],
+           "c": "g",
+           "t": "the front"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "It has 4 corners. It has 4 straight sides.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          6,
+          168,
+          114
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             -66,
+             -33
+            ],
+            [
+             66,
+             -33
+            ],
+            [
+             66,
+             33
+            ],
+            [
+             -66,
+             33
+            ]
+           ],
+           "c": "g",
+           "t": "4 corners"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the name of the flat shape.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          6,
+          168,
+          114
+         ],
+         "h": 220,
+         "marks": [
+          [
+           "path",
+           "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "triangle",
+          "rectangle"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1964pq3"
+    }
+   },
+   "g3": {
+    "say": "Let's find a flat shape on a box.",
+    "ask": "What shape is on the front?",
+    "right": "rectangle",
+    "mistake": "Says cuboid: names the box, not the flat front."
+   },
+   "materials": "1 box, play dough"
+  }
+ ]
+}

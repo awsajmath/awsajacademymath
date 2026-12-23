@@ -1,0 +1,776 @@
+{
+ "id": "G5_Rules_of_divisibility",
+ "module": "g5_rules_of_divisibility",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Is it true or false? Circle.\", work=tf_line(\"Every number divisible by 3 is divisible by 6.\"), a=\"False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.\",\n notes=\"ASK: 'Find a number divisible by 3 that is not divisible by 6.' 9, 15, 21. 'Divisible by 6 means divisible by 3. Not the other way.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we check a sentence about numbers divisible by 3.</p><h4>Teaching point</h4><p>Divisible by 6 means divisible by 3, but not the other way: 9 is divisible by 3 and not divisible by 6.</p><h4>How to do it</h4><ol><li>Find a number divisible by 3: 9.</li><li>9 ÷ 6 = 1 r 3.</li><li>Not every one works: False.</li></ol><h4>Teacher words</h4><p>“Find a number divisible by 3 but not by 6.”</p><h4>Students say</h4><p>“1 example that breaks it shows not always. 9 is divisible by 3. 9 ÷ 6 = 1 r 3. It is false.”</p><h4>ELL access</h4><p>Students say: “*1 example* that breaks it / shows not always. | 9 is divisible by 3. / 9 ÷ 6 = 1 r 3. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: test 12 and 9 only. Ask, are both divisible by 6?</p><h4>Watch for</h4><p>Agreeing because 6 ÷ 3 works. “Test 9.”</p><h4>This shows</h4><p>Understands one-way rules.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 1, &quot;each&quot;: 6, &quot;total&quot;: 9, &quot;remainder&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 9 counters. Share into 3s: yes. Share into 6s: 3 left over.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 6, &quot;groups&quot;: 1, &quot;mode&quot;: &quot;share&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 9 dots in groups of 6: 1 group and 3 over.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 1, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“9 is divisible by 3 but not by 6: false.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}, {&quot;k&quot;: &quot;hundred&quot;, &quot;start&quot;: 1, &quot;end&quot;: 100, &quot;multiples&quot;: 6}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 1, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: is every number divisible by 3 also divisible by 6?",
+    "steps": [
+     "“Every” means all the numbers divisible by 3. One that does not fit is enough for False.",
+     "Try a number divisible by 3: 9.",
+     "9 ÷ 6 = 1 r 3. 9 is divisible by 3, but 3 are left over.",
+     "So the sentence is not right. Circle False."
+    ],
+    "why": "One number divisible by 3 that is not divisible by 6 is enough to show it is false.",
+    "say": [
+     "9 is divisible by 3.",
+     "9 ÷ 6 = 1 r 3.",
+     "It is false."
+    ],
+    "answer": "False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.",
+    "pic": {
+     "fp": "1mbdjpc",
+     "make": [
+      [
+       "Take 12 counters. Make groups of 6. 12 is divisible by 3, and nothing is left.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 6,
+        "as": "dot"
+       }
+      ],
+      [
+       "Take 9 counters. Make groups of 3. Nothing is left, so 9 is divisible by 3.",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 3,
+        "as": "dot"
+       }
+      ],
+      [
+       "Now make groups of 6 with the same 9 counters. Look at what is left over.",
+       {
+        "k": "grp",
+        "n": 1,
+        "each": 6,
+        "as": "dot",
+        "left": 3
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Shade the numbers divisible by 3 to 20.",
+       {
+        "k": "sq100",
+        "nums": true,
+        "upto": 20,
+        "shade": [
+         3,
+         6,
+         9,
+         12,
+         15,
+         18
+        ]
+       }
+      ],
+      [
+       "Ring the numbers divisible by 6.",
+       {
+        "k": "sq100",
+        "nums": true,
+        "upto": 20,
+        "shade": [
+         3,
+         6,
+         9,
+         12,
+         15,
+         18
+        ],
+        "ring": [
+         6,
+         12,
+         18
+        ]
+       }
+      ],
+      [
+       "Look at 9. It is shaded. One jump of 6, then only 3 are left.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 12,
+        "step": 1,
+        "ring": [
+         9
+        ],
+        "jumps": [
+         [
+          0,
+          6,
+          "6"
+         ],
+         [
+          6,
+          9,
+          "3 left"
+         ]
+        ]
+       }
+      ],
+      [
+       "So decide: does every shaded number have a ring? Circle True or False.",
+       {
+        "k": "sq100",
+        "nums": true,
+        "upto": 20,
+        "shade": [
+         3,
+         6,
+         9,
+         12,
+         15,
+         18
+        ],
+        "ring": [
+         6,
+         12,
+         18
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "sq100",
+       "nums": true,
+       "upto": 20,
+       "shade": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+       ],
+       "ring": [
+        6,
+        12,
+        18
+       ]
+      },
+      {
+       "k": "sq100",
+       "nums": true,
+       "upto": 20,
+       "shade": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+       ],
+       "ring": [
+        6,
+        12,
+        18
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 12,
+       "step": 1,
+       "ring": [
+        9
+       ],
+       "jumps": [
+        [
+         0,
+         6,
+         "6"
+        ],
+        [
+         6,
+         9,
+         "3 left"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 12,
+        "step": 1,
+        "ring": [
+         9
+        ],
+        "jumps": [
+         [
+          0,
+          6,
+          "6"
+         ],
+         [
+          6,
+          9,
+          "3 left"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Is it true or false? Circle. // Every number divisible by 3 is divisible by 6. {True|*False}"
+   },
+   "g3": {
+    "say": "Divide a few numbers from the 3 times table by 6 to check.",
+    "ask": "Is 9 divisible by 6?",
+    "right": "False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.",
+    "mistake": "Saying True: thinks every number divisible by 3 is divisible by 6."
+   },
+   "materials": "9 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Tick the boxes.\", svg=tick_table([48, 69], [3, 4, 12]), work=\"\", a=\"48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.\",\n notes=\"Cold call one box at a time. 'For 12, which two rules?' ÷3 and ÷4. 48: both, so ✓. 69: odd, so not ÷4, so not ÷12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we tick a table for 3, 4 and 12.</p><h4>Teaching point</h4><p>÷12 = ÷3 AND ÷4.</p><h4>How to do it</h4><ol><li>Test ÷ 3 with the digit sum.</li><li>Test ÷ 4 by halving.</li><li>÷ 12 needs both.</li></ol><h4>Teacher words</h4><p>“For 12, which two rules?”</p><h4>ELL access</h4><p>Students say: “For 12, / it must pass / *both* 3 and 4. | 48: [yes], [yes], [yes]. / 69: [yes], [no], [no].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 48 only. Fill 3 and 4 first, then 12.</p><h4>Watch for</h4><p>Using ÷2 and ÷6 for 12. “Use 3 and 4: they share no factor.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 23}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 48 counters: rows of 3 work, rows of 4 work, rows of 12 work.</li><li>Make 69: rows of 3 work; rows of 4 leave 1.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 48, &quot;rows&quot;: 12}]\"></div><h5>Visual</h5><ol><li>Arrays 3 × 16 and 4 × 12 for 48.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div><h5>Teacher words</h5><p>“12 needs ÷ 3 and ÷ 4 both.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}, {&quot;k&quot;: &quot;hundred&quot;, &quot;start&quot;: 1, &quot;end&quot;: 100, &quot;multiples&quot;: 12}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div>",
+   "steps": {
+    "goal": "We decide: which boxes get a tick for 48 and 69?",
+    "steps": [
+     "48: 4 + 8 = 12. 12 is divisible by 3. Tick ÷ 3.",
+     "69: 6 + 9 = 15. 15 is divisible by 3. Tick ÷ 3.",
+     "48 ÷ 4 = 12. Tick ÷ 4 for 48.",
+     "69 ÷ 4 = 17 r 1. 69 gets no tick for ÷ 4.",
+     "÷ 12 needs both ÷ 3 and ÷ 4.",
+     "So 48 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick: ÷ 3."
+    ],
+    "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+    "say": [
+     "Digit sum for ÷ 3.",
+     "4 equal parts for ÷ 4.",
+     "÷ 12 needs both."
+    ],
+    "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
+    "pic": {
+     "fp": "2v5g0l",
+     "make": [
+      [
+       "Take 48 counters. Make 3 equal rows. Do any counters stay?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 16,
+        "as": "dot",
+        "side": "3 rows"
+       }
+      ],
+      [
+       "Now make 4 equal rows with the 48 counters. Do any stay?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 12,
+        "as": "dot",
+        "side": "4 rows"
+       }
+      ],
+      [
+       "Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?",
+       {
+        "k": "grp",
+        "n": 12,
+        "each": 4,
+        "done": 4
+       }
+      ],
+      [
+       "Take 69 counters. Make 3 equal rows. Do any stay?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 23,
+        "as": "dot",
+        "side": "3 rows"
+       }
+      ],
+      [
+       "Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.",
+       [
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 17,
+         "as": "dot",
+         "side": "4 rows"
+        },
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 1,
+         "as": "dot"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "÷ 3: add the digits of each number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M134,54 H230 V154 H134 Z",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 + 8 = ?",
+          "6 + 9 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M134,54 H230 V154 H134 Z",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 15,
+         "step": 1,
+         "lab": 3,
+         "jumps": [
+          [
+           0,
+           3,
+           "3"
+          ],
+          [
+           3,
+           6,
+           "3"
+          ]
+         ],
+         "ring": [
+          12,
+          15
+         ]
+        }
+       ]
+      ],
+      [
+       "÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M230,54 H326 V154 H230 Z",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "48",
+           "n": [
+            4,
+            12,
+            "?"
+           ]
+          },
+          {
+           "lab": "69",
+           "n": [
+            4,
+            17.25,
+            "?"
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M230,54 H326 V154 H230 Z",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "48",
+           "n": [
+            4,
+            12,
+            "12"
+           ]
+          },
+          {
+           "lab": "69",
+           "parts": [
+            [
+             17,
+             "17"
+            ],
+            [
+             17,
+             "17"
+            ],
+            [
+             17,
+             "17"
+            ],
+            [
+             17,
+             "17"
+            ],
+            [
+             1,
+             "",
+             "r"
+            ]
+           ],
+           "under": [
+            [
+             4,
+             4,
+             "1 left over"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "÷ 12 needs ÷ 3 and ÷ 4. Look along each row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M326,54 H422 V154 H326 Z",
+          "r"
+         ],
+         [
+          "arrow",
+          150,
+          94,
+          320,
+          94,
+          "p"
+         ],
+         [
+          "arrow",
+          150,
+          144,
+          320,
+          144,
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "So put a tick in each box that works.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M134,54 H230 V154 H134 Z",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 + 8 = ?",
+         "6 + 9 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M134,54 H230 V154 H134 Z",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 15,
+        "step": 1,
+        "lab": 3,
+        "jumps": [
+         [
+          0,
+          3,
+          "3"
+         ],
+         [
+          3,
+          6,
+          "3"
+         ]
+        ],
+        "ring": [
+         12,
+         15
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M230,54 H326 V154 H230 Z",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "48",
+          "n": [
+           4,
+           12,
+           "12"
+          ]
+         },
+         {
+          "lab": "69",
+          "parts": [
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ],
+          "under": [
+           [
+            4,
+            4,
+            "1 left over"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M230,54 H326 V154 H230 Z",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "48",
+          "n": [
+           4,
+           12,
+           "12"
+          ]
+         },
+         {
+          "lab": "69",
+          "parts": [
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            17,
+            "17"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ],
+          "under": [
+           [
+            4,
+            4,
+            "1 left over"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M326,54 H422 V154 H326 Z",
+         "r"
+        ],
+        [
+         "arrow",
+         150,
+         94,
+         320,
+         94,
+         "p"
+        ],
+        [
+         "arrow",
+         150,
+         144,
+         320,
+         144,
+         "p"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M169,80 l9,10 l18,-22",
+         "b"
+        ],
+        [
+         "path",
+         "M265,80 l9,10 l18,-22",
+         "b"
+        ],
+        [
+         "path",
+         "M361,80 l9,10 l18,-22",
+         "b"
+        ],
+        [
+         "path",
+         "M169,130 l9,10 l18,-22",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
+    "ask": "Is 69 divisible by 4?",
+    "right": "48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
+    "mistake": "Ticks 69 for 12 because it divides by 3."
+   },
+   "materials": "69 counters"
+  }
+ ]
+}

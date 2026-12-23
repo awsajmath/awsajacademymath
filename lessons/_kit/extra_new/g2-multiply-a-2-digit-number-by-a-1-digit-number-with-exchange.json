@@ -1,0 +1,369 @@
+{
+ "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange",
+ "module": "g2_multiply_2digit_by_1digit_with_exchange",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Khalid says 37 × 2 = 614. Is Khalid correct?\",\n             svg=svg.speech(\"Khalid\", \"37 × 2 = 614\", 220), work=yes_no() + eq(\"37 × 2 = {B}\"), a=\"No. 14 ones must be exchanged: 60 + 14 = 74\",\n             notes=\"ASK: 'What is 7 × 2?' (14.) '30 × 2?' (60.) SAY: 'Khalid wrote 6 and 14 side by side. We add the parts: 60 + 14 = 74.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 74}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 74}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 74, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid's answer.</p><h4>Teaching point</h4><p>The parts are added, not written side by side; 14 ones is 1 ten and 4 ones.</p><h4>How to do it</h4><ol><li>7 × 2 = 14.</li><li>30 × 2 = 60.</li><li>Add: 60 + 14 = 74.</li><li>Khalid wrote 6 and 14 side by side. Circle No.</li></ol><h4>Teacher words</h4><p>“How do we join 60 and 14?”</p><h4>Students say</h4><p>“I add the parts, not side by side. 14 ones is 1 ten, 4 ones. 37 × 2 = 74, not 614. I circle No.”</p><h4>ELL access</h4><p>Students say: “I *add* the parts, / not side by side. / 14 ones is 1 ten, 4 ones. | 37 × 2 = [74], not 614. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 60 + 14 = 74. Then ask, is 37 × 2 equal to 614 or 74?</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Is 614 close to 2 groups of 37?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 37, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 74}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 74}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 2 groups of 37: 3 rods and 7 cubes in each.</li><li>Put all the cubes together.</li><li>Exchange 10 cubes for 1 rod.</li><li>Count the rods and cubes.</li></ol><h5>Visual</h5><ol><li>Draw 2 groups of 3 sticks and 7 dots.</li><li>Circle 10 dots.</li><li>Draw 1 more stick for them.</li><li>Count the sticks and dots.</li></ol><h5>Teacher words</h5><p>“14 ones does not fit in one column. Exchange.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid correct?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 14 ones must be exchanged: 60 + 14 = 74&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 74}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid correct?",
+    "steps": [
+     "7 × 2 = 14.",
+     "30 × 2 = 60.",
+     "Khalid wrote 6 and 14 side by side. We must add the parts.",
+     "Exchange 10 of the 14 ones for 1 ten.",
+     "So 60 + 14 = 74. Circle No. 37 × 2 = 74."
+    ],
+    "why": "14 ones is 1 ten and 4 ones. Add the parts. Do not write them side by side.",
+    "say": [
+     "60 and 14 make 74.",
+     "37 × 2 = 74, not 614."
+    ],
+    "answer": "No. 37 × 2 = 74.",
+    "pic": {
+     "fp": "1533ioz",
+     "make": [
+      [
+       "Build 37 with counters: 3 tens and 7 ones. Do it 2 times.",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 3,
+          "O": 7
+         },
+         {
+          "T": 3,
+          "O": 7
+         }
+        ]
+       }
+      ],
+      [
+       "Push all the ones together. 7 × 2 = ?",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 3,
+          "O": 7
+         },
+         {
+          "T": 3,
+          "O": 7
+         }
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ],
+      [
+       "7 × 2 = 14. Now push the tens together. 3 × 2 = ?",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 3,
+          "O": 14
+         },
+         {
+          "T": 3
+         }
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       "3 × 2 = 6. Now you have 6 tens and 14 ones.",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 14
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange 10 ones for 1 ten. How many tens and ones now? Is it 614?",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 14
+         }
+        ],
+        "gone": {
+         "O": 10
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Khalid says. We work out 37 × 2 to check.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "37 is 30 and 7. Ones first: 7 × 2 = ?",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          7
+         ],
+         "h": [
+          2
+         ],
+         "cells": [
+          [
+           "",
+           "?"
+          ]
+         ],
+         "hi": [
+          [
+           0,
+           1
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "7 × 2 = 14.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          7
+         ],
+         "h": [
+          2
+         ],
+         "cells": [
+          [
+           "",
+           "14"
+          ]
+         ],
+         "hi": [
+          [
+           0,
+           1
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now the tens: 30 × 2 = ?",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          7
+         ],
+         "h": [
+          2
+         ],
+         "cells": [
+          [
+           "?",
+           "14"
+          ]
+         ],
+         "hi": [
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "30 × 2 = 60. The parts are 60 and 14.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          7
+         ],
+         "h": [
+          2
+         ],
+         "cells": [
+          [
+           "60",
+           "14"
+          ]
+         ],
+         "hi": [
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 614. Khalid wrote 6 tens and 14 ones side by side. But 14 ones is 1 ten and 4 ones.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tbl",
+           [
+            [
+             "Tens",
+             "Ones"
+            ],
+            [
+             "6",
+             "14"
+            ]
+           ],
+           {
+            "hl": [
+             [
+              1,
+              1
+             ]
+            ]
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           4,
+           {
+            "lab": "14 ones = 1 ten and 4 ones"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So add 60 and 14. Is it 614? Circle Yes or No. Write the right answer.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "60 + 14 = [?]",
+           40
+          ],
+          [
+           "opt",
+           [
+            [
+             "Yes"
+            ],
+            [
+             "No"
+            ]
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true
+    },
+    "fill": [
+     "74"
+    ],
+    "ask": "Khalid says 37 × 2 = 614. Is Khalid correct? {Yes|*No} // 37 × 2 = [74]"
+   },
+   "g3": {
+    "say": "Look at how Khalid wrote the 14 ones.",
+    "ask": "Is Khalid right?",
+    "right": "No. 14 ones must be exchanged: 60 + 14 = 74",
+    "mistake": "Says yes: does not see that 614 puts 6 tens next to 14 ones."
+   },
+   "materials": "7 base 10 rods, 14 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Use the partition to work out 13 × 5.\", svg=split_tree(13, 10, 3),\n             work=eqs(\"10 × 5 = {B}\", \"3 × 5 = {B}\", \"13 × 5 = {B}\"), a=\"50 · 15 · 65\",\n             notes=\"SAY: '13 is 10 and 3.' Multiply each part by 5: 50 and 15. ASK: 'How do we join the parts?' (Add: 50 + 15 = 65.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [10, 3]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;hit&quot;: [3, 5]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [10, 3]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;hit&quot;: [3, 5]}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 13, &quot;b&quot;: 5, &quot;split&quot;: &quot;place&quot;, &quot;answer&quot;: 65}]\"></div><h4>Introduce</h4><p>In this problem we use a partition tree.</p><h4>Teaching point</h4><p>5 groups of 13 is 5 groups of 10 and 5 groups of 3, so we multiply each part, then add.</p><h4>How to do it</h4><ol><li>13 is 10 and 3.</li><li>10 × 5 = 50.</li><li>3 × 5 = 15.</li><li>50 + 15 = 65.</li></ol><h4>Teacher words</h4><p>“How do we join the parts?”</p><h4>Students say</h4><p>“13 is 10 and 3. I multiply each part, then add. 10 × 5 = 50. 3 × 5 = 15. 13 × 5 = 65.”</p><h4>ELL access</h4><p>Students say: “13 is 10 and 3. / I multiply *each part*, / then add. | 10 × 5 = [50]. / 3 × 5 = [15]. / 13 × 5 = [65].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 10 × 5 = 50 is written. Student does 3 × 5, then adds.</p><h4>Watch for</h4><p>Writing 53 (50 + 3). Response: “Multiply the 3 ones by 5 too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [10, 3]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 13, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 65}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 65}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 5 groups of 13: 1 rod and 3 cubes in each.</li><li>Put all the cubes together.</li><li>Exchange 10 cubes for 1 rod.</li><li>Count the rods and cubes.</li></ol><h5>Visual</h5><ol><li>Point to the 10 and the 3 under 13.</li><li>Multiply each part by 5.</li><li>Add the 2 products.</li></ol><h5>Teacher words</h5><p>“Split 13 into 10 and 3.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 10 \\u00d7 5 with your number cards.&quot;, &quot;choices&quot;: [40, 50, 60], &quot;answer&quot;: 50, &quot;correct_when&quot;: &quot;Shows 50 (the number cards): 50 \\u00b7 15 \\u00b7 65&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [10, 3]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 10 × 5, 3 × 5 and 13 × 5.",
+    "steps": [
+     "Partition 13: 10 + 3.",
+     "10 × 5 = 50.",
+     "3 × 5 = 15.",
+     "Add the parts: 50 + 15 = 65.",
+     "So 13 × 5 = 65."
+    ],
+    "why": "13 is 10 and 3, so 5 groups of 13 are 5 groups of 10 and 5 groups of 3.",
+    "say": [
+     "Partition 13 into 10 and 3.",
+     "Multiply each part by 5.",
+     "50 + 15 = 65."
+    ],
+    "answer": "10 × 5 = 50, 3 × 5 = 15, 13 × 5 = 65."
+   },
+   "g3": {
+    "say": "Multiply each part by 5, then add the parts.",
+    "ask": "What is 13 × 5?",
+    "right": "50 · 15 · 65",
+    "mistake": "Writes 53: does 10 × 5 = 50, then adds 3, not 3 × 5."
+   },
+   "materials": "6 base 10 rods, 15 base 10 unit cubes"
+  }
+ ]
+}

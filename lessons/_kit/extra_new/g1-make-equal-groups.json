@@ -1,0 +1,36 @@
+{
+ "id": "G1_Make_equal_groups",
+ "module": "g1_make_equal_groups",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Complete the sentence.\", svg=ring_rows([10, 10, 10, 10], s=30, gap=6), work=STEM, a=\"4 equal groups of 10\",\n notes=\"Count the rings: 4. Each ring has a full row of 10. 4 equal groups of 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 10}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 10}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we use groups of 10.</p><h4>Teaching point</h4><p>4 rings, a full row of 10 in each: 4 equal groups of 10.</p><h4>How to do it</h4><ol><li>Count the rings: 4.</li><li>Each has 10.</li><li>Say the stem.</li></ol><h4>ELL access</h4><p>Students say: “I count the *groups*, / then how many / *in each*. | There are [4] equal groups / of [10].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 groups of 10 first. Then the 4.</p><h4>Watch for</h4><p>Saying 10 groups of 4. Response: “Count the rings.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 10}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill a ten frame for each group on the slide.</li><li>Count the frames.</li><li>Count the counters in 1 frame.</li></ol><h5>Visual</h5><ol><li>Point to each red circle and count the circles.</li><li>Count the dots in 1 circle.</li></ol><h5>Teacher words</h5><p>“4 full tens: 4 equal groups of 10.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;There are ___ equal groups of ....&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;There are 3 equal groups of ___.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 4 and 10 (or holds up the cards): 4 equal groups of 10&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many groups, and how many in each.",
+    "steps": [
+     "Count the rings: 4. There are 4 groups.",
+     "Count 1 ring: 10. Each group has 10.",
+     "The first number is the groups. The second is in each.",
+     "So there are 4 equal groups of 10."
+    ],
+    "why": "We count the groups first, then how many are in 1 group.",
+    "say": [
+     "I count the groups first.",
+     "Then how many in each.",
+     "4 equal groups of 10."
+    ],
+    "answer": "There are 4 equal groups of 10.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+   },
+   "g3": {
+    "say": "Count the groups, then how many in each.",
+    "ask": "How many are in each group?",
+    "right": "4 equal groups of 10",
+    "mistake": "Writes 10 equal groups of 4, swapping."
+   },
+   "materials": "40 counters, 4 ten frames"
+  }
+ ]
+}

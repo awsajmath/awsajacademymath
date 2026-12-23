@@ -19,7 +19,7 @@
   {"n": 17, "say": "In this problem we find numbers that round to 32.", "ask": "What do you do first?", "look_for": {"right": "Any 2 of 31.5, 31.6 … 32.4 (for example 31.8 and 32.3)", "mistake": "Writes 32.5."}},
   {"n": 18, "say": "Let's check your rounding.", "ask": "Why does 4.6 round to 5?", "look_for": {"right": "1: 2 · 2: 4.6 and 5.4 · 3: any 2 from 31.5 to 32.4, for example 31.8 and 32.3", "mistake": "Leaves out 4.6: thinks only numbers starting with 5 round to 5."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Is 13.7 closer to 13 or 14?", "look_for": {"right": "1: 4; 14 · 2: 4; up", "mistake": "Writes 13 for 13.7: drops the tenths."}},
-  {"n": 20, "say": "In this problem we choose the answer.", "ask": "Which is nearer?", "look_for": {"right": "b) 22", "mistake": "Circles 21.9."}},
+  {"n": 20, "say": "In this problem we choose the answer.", "ask": "Which is nearer?", "look_for": {"right": "c) 35", "mistake": "Circles 34.9."}},
   {"n": 21, "say": "15.8 is between 15 and 16.", "ask": "Is 15.8 before or after 15.5?", "look_for": {"right": "16", "mistake": "Writes 15: drops the tenths."}},
   {"n": 22, "say": "Check the tenths digit of each number.", "ask": "Is 1.8 closer to 1 or 2?", "look_for": {"right": "2; 4", "mistake": "Writes 1 for 1.8: drops the tenths."}},
   {"n": 23, "say": "Check the tenths digit of each number.", "ask": "What comes after 99?", "look_for": {"right": "1; 100", "mistake": "Writes 0 for 0.9 and 99 for 99.8: drops the tenths."}},

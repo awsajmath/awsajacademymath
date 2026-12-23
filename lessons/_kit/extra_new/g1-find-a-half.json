@@ -1,0 +1,35 @@
+{
+ "id": "G1_Find_a_half",
+ "module": "g1_find_a_half",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Color half of the circle.\", svg=pie(2, 0, r=72, write=True), a=\"Color 1 of the 2 equal parts.\",\n             notes=\"ASK: “How many equal parts?” (2.) “Half is 1 of the 2 equal parts.” Color 1 part.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;circle&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;shape&quot;: &quot;circle&quot;}]\"></div><h4>Introduce</h4><p>In this problem we color half of a circle.</p><h4>Teaching point</h4><p>The circle has 2 equal parts; 1 part is half.</p><h4>How to do it</h4><ol><li>Count the equal parts: 2.</li><li>Half is 1 part.</li><li>Color 1 part.</li></ol><h4>ELL access</h4><p>Students say: “*Half* is 1 of / 2 equal parts. | I color [1] part.”</p><h4>Tier 2-3 access</h4><p>Point: student points to each equal part, 1, 2. Then colors 1.</p><h4>Watch for</h4><p>Coloring both parts. Response: “Half is 1 of the 2 parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;shape&quot;: &quot;circle&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper circle in half.</li><li>Check the 2 parts match.</li><li>Color half of the paper.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;parts&quot;: 2, &quot;shape&quot;: &quot;strip&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the line in the middle of the circle.</li><li>Check the 2 parts match.</li><li>Color half of the circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;parts&quot;: 2, &quot;shape&quot;: &quot;circle&quot;}]\"></div><h5>Teacher words</h5><p>“Half: 1 of 2 equal parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;shape&quot;: &quot;circle&quot;}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;circle&quot;}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use fraction circles to show half of the circle.&quot;, &quot;correct_when&quot;: &quot;Builds it: Color 1 of the 2 equal parts.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 0, &quot;shape&quot;: &quot;circle&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how to color half of the circle.",
+    "steps": [
+     "Count the equal parts of the circle: 2.",
+     "One half is 1 of the 2 equal parts.",
+     "Color 1 part.",
+     "So 1 of the 2 equal parts is colored: one half."
+    ],
+    "why": "The circle has 2 equal parts, so 1 part is one half.",
+    "say": [
+     "Half is 1 of",
+     "2 equal parts.",
+     "I color 1 part."
+    ],
+    "answer": "Color 1 of the 2 equal parts."
+   },
+   "g3": {
+    "say": "Count the equal parts, then show half.",
+    "ask": "How many parts do we color?",
+    "right": "Color 1 of the 2 equal parts.",
+    "mistake": "Colors both parts."
+   },
+   "materials": "1 paper circle"
+  }
+ ]
+}

@@ -1,0 +1,1263 @@
+{
+ "id": "K_Make_equal_groups_sharing",
+ "module": "k_make_equal_groups_sharing",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Share 14 apples between 2 plates. Draw them.\", svg=share_h(14, 2, \"apple\"), work=fr(\"Each plate has {B} apples.\"), a=\"7\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;apples&quot;}]\"></div><h4>Introduce</h4><p>In this problem we share 14 apples between 2 plates.</p><h4>Teaching point</h4><p>Deal 1 to each plate until none are left: 7 on each plate.</p><h4>How to do it</h4><ol><li>Deal 1 to each plate, cross them off.</li><li>Keep going until none are left.</li><li>Count 1 plate: 7.</li></ol><h4>ELL access</h4><p>Students say: “I give *1 to each* plate / until none are left. | 14 shared into 2 groups / is [7] in each group.”</p><h4>Tier 2-3 access</h4><p>Smaller: share 6 apples between 2 plates first: 3 each. Then 14.</p><h4>Watch for</h4><p>Losing track. Response: “Cross off each apple as you share it.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 7, &quot;total&quot;: 14, &quot;item&quot;: &quot;counters&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 2 paper plates and 14 counters in a pile. They are the apples.</li><li>Give 1 to each plate: “one for you, one for you”.</li><li>Keep going until none are left.</li><li>Count 1 of the plates.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;sharemat&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;item&quot;: &quot;apple&quot;, &quot;plate&quot;: &quot;plate&quot;, &quot;answer&quot;: 7}]\"></div><h5>Visual</h5><ol><li>Cross off 2 apples.</li><li>Draw 1 dot on each plate.</li><li>Do it again until all 14 are crossed off.</li><li>Count the dots on 1 plate.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;total&quot;: 14, &quot;answer&quot;: 7, &quot;item&quot;: &quot;apples&quot;}]\"></div><h5>Teacher words</h5><p>“14 shared into 2 equal groups is 7 in each group.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sharemat&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;item&quot;: &quot;apple&quot;, &quot;plate&quot;: &quot;plate&quot;, &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;total&quot;: 14, &quot;answer&quot;: 7, &quot;item&quot;: &quot;apples&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 7, &quot;unit&quot;: &quot;apples&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters on the plates to share 14 apples between 2 plates.&quot;, &quot;correct_when&quot;: &quot;Builds it: 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;sharemat&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 14, &quot;groups&quot;: 2, &quot;item&quot;: &quot;apple&quot;, &quot;plate&quot;: &quot;plate&quot;, &quot;answer&quot;: 7}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many apples are on each plate.",
+    "steps": [
+     "There are 14 apples and 2 plates.",
+     "Draw 1 dot on each plate. Keep going until all 14 are shared.",
+     "Count the dots on 1 plate.",
+     "So each plate has 7 apples."
+    ],
+    "why": "Sharing 1 at a time keeps the plates the same.",
+    "say": [
+     "Share 1 at a time.",
+     "Count 1 plate.",
+     "7 on each plate."
+    ],
+    "answer": "Each plate has 7 apples.",
+    "pic": {
+     "fp": "vfb1nn",
+     "first": true,
+     "make": [
+      [
+       "Count out 14 counters for the apples.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            14,
+            "r"
+           ]
+          ],
+          {
+           "per": 7
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 counter on each of 2 plates.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             12,
+             "r"
+            ]
+           ],
+           {
+            "per": 7
+           }
+          ]
+         ]
+        },
+        {
+         "k": "grp",
+         "n": 2,
+         "each": 1,
+         "as": "dot"
+        }
+       ]
+      ],
+      [
+       "Keep going, 1 at a time, until none are left.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 7,
+        "as": "dot"
+       }
+      ],
+      [
+       "Count 1 plate.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 7,
+        "as": "dot",
+        "ring": [
+         0
+        ],
+        "names": [
+         "?",
+         ""
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 14 apples and the 2 plates.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         618,
+         150
+        ]
+       }
+      ],
+      [
+       "Draw 1 dot on each plate. Cross off 2 apples.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         618,
+         150
+        ],
+        "marks": [
+         [
+          "paint",
+          "M442,54 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M556,54 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "line",
+          12,
+          48.5,
+          38,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          52,
+          48.5,
+          78,
+          22.5,
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep going until all 14 apples are crossed off.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         618,
+         150
+        ],
+        "marks": [
+         [
+          "paint",
+          "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "line",
+          12,
+          48.5,
+          38,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          52,
+          48.5,
+          78,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          92,
+          48.5,
+          118,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          132,
+          48.5,
+          158,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          172,
+          48.5,
+          198,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          212,
+          48.5,
+          238,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          252,
+          48.5,
+          278,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          12,
+          88.5,
+          38,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          52,
+          88.5,
+          78,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          92,
+          88.5,
+          118,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          132,
+          88.5,
+          158,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          172,
+          88.5,
+          198,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          212,
+          88.5,
+          238,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          252,
+          88.5,
+          278,
+          62.5,
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the dots on 1 plate.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         618,
+         150
+        ],
+        "marks": [
+         [
+          "paint",
+          "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "ring",
+          400,
+          4,
+          100,
+          100
+         ],
+         [
+          "t",
+          450,
+          130,
+          "?",
+          "b",
+          34
+         ],
+         [
+          "line",
+          12,
+          48.5,
+          38,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          52,
+          48.5,
+          78,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          92,
+          48.5,
+          118,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          132,
+          48.5,
+          158,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          172,
+          48.5,
+          198,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          212,
+          48.5,
+          238,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          252,
+          48.5,
+          278,
+          22.5,
+          "k"
+         ],
+         [
+          "line",
+          12,
+          88.5,
+          38,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          52,
+          88.5,
+          78,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          92,
+          88.5,
+          118,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          132,
+          88.5,
+          158,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          172,
+          88.5,
+          198,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          212,
+          88.5,
+          238,
+          62.5,
+          "k"
+         ],
+         [
+          "line",
+          252,
+          88.5,
+          278,
+          62.5,
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many are on each plate.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          0,
+          618,
+          150
+         ],
+         "marks": [
+          [
+           "paint",
+           "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ],
+          [
+           "paint",
+           "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+           "b",
+           1
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "Each plate has [?] apples",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        618,
+        150
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        618,
+        150
+       ],
+       "marks": [
+        [
+         "paint",
+         "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "line",
+         12,
+         48.5,
+         38,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         52,
+         48.5,
+         78,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         92,
+         48.5,
+         118,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         132,
+         48.5,
+         158,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         172,
+         48.5,
+         198,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         212,
+         48.5,
+         238,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         252,
+         48.5,
+         278,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         12,
+         88.5,
+         38,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         52,
+         88.5,
+         78,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         92,
+         88.5,
+         118,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         132,
+         88.5,
+         158,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         172,
+         88.5,
+         198,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         212,
+         88.5,
+         238,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         252,
+         88.5,
+         278,
+         62.5,
+         "k"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        618,
+        150
+       ],
+       "marks": [
+        [
+         "paint",
+         "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+         "b",
+         1
+        ],
+        [
+         "ring",
+         400,
+         4,
+         100,
+         100
+        ],
+        [
+         "line",
+         12,
+         48.5,
+         38,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         52,
+         48.5,
+         78,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         92,
+         48.5,
+         118,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         132,
+         48.5,
+         158,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         172,
+         48.5,
+         198,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         212,
+         48.5,
+         238,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         252,
+         48.5,
+         278,
+         22.5,
+         "k"
+        ],
+        [
+         "line",
+         12,
+         88.5,
+         38,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         52,
+         88.5,
+         78,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         92,
+         88.5,
+         118,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         132,
+         88.5,
+         158,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         172,
+         88.5,
+         198,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         212,
+         88.5,
+         238,
+         62.5,
+         "k"
+        ],
+        [
+         "line",
+         252,
+         88.5,
+         278,
+         62.5,
+         "k"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         618,
+         150
+        ],
+        "marks": [
+         [
+          "paint",
+          "M415,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M433,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M451,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M469,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M424,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M442,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M460,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M529,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M547,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M565,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M583,43 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M538,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M556,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M574,65 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0Z",
+          "b",
+          1
+         ],
+         [
+          "t",
+          450,
+          128,
+          "7",
+          "b",
+          34
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "Each plate has {b:7} apples",
+          34
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Share 14 apples between 2 plates. Draw them. // Each plate has [7] apples."
+   },
+   "g3": {
+    "say": "Let's share 14 apples between 2 plates.",
+    "ask": "How many apples does each plate have?",
+    "right": "7",
+    "mistake": "Puts 8 on one plate and 6 on the other."
+   },
+   "materials": "14 counters, 2 plates"
+  }
+ ]
+}

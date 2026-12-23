@@ -514,5 +514,26 @@
     ["So circle each angle that is wider than the green corner.", [{"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"], ["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the size of the angle in degrees.",
+  "steps": [
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the angle is 155°."
+  ],
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
+  "say": [
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
+   "The angle is 155°."
+  ],
+  "answer": "The angle is 155°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[155, "?"]], "t": "obtuse: more than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[155, "155°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[155, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[155, "?"]], "from": 0, "prot": true}]
  }
 }

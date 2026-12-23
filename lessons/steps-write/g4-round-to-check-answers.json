@@ -593,5 +593,22 @@
    ]
   },
   "fill": ["4:05"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which shop made the most money?",
+  "steps": [
+   "Round each amount to the nearest 1,000.",
+   "Shop A: 7,000 + 9,000 = 16,000.",
+   "Shop B: 3,000 + 15,000 = 18,000.",
+   "Shop C: 5,000 + 12,000 = 17,000.",
+   "So 18,000 is the most. Shop B made the most money."
+  ],
+  "why": "When we round, the totals are easy to add and compare.",
+  "say": [
+   "Round each amount.",
+   "Add for each shop."
+  ],
+  "answer": "Shop B (about QR 18,000)",
+  "pic": {"fp": "ru8ej1", "make": [["Shop A: QR 7,000 and about QR 9,000. Take a thousand counter for each QR 1,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 7}, {"Th": 9}]}], ["Push the thousands of Shop A together. 7 + 9 = ?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 7}, {"Th": 9}], "hl": ["Th"]}], ["7 + 9 = 16 thousands. Exchange 10 thousands for 1 ten thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 6}]}], ["Do the same for Shop B: 3 and 15 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}, {"Th": 15}]}], ["Do the same for Shop C: 5 and 12 thousands. Which shop has the most thousands?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 5}, {"Th": 12}]}]], "see": [["Look at the table. Read the morning money and the afternoon money of each shop.", {"k": "own", "marks": []}], ["Round QR 8,614. The hundreds digit is 6. Which thousand is nearer?", [{"k": "own", "marks": [["ring", 156, 98, 136, 42]], "h": 150}, {"k": "line", "lo": 8000, "hi": 9000, "step": 100, "lab": "ends", "pts": [[8614, "8,614", "r"]]}]], ["8,614 is nearer 9,000. Shop A: 7,000 + 9,000 = ?", [{"k": "own", "marks": [["ring", 152, 2, 144, 142]], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "?"]], "first": true}]], ["7,000 + 9,000 = 16,000. This is the estimate for Shop A.", [{"k": "own", "marks": [["ring", 152, 2, 144, 142]], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"]], "first": true}]], ["Look at Shop B and Shop C. Round each amount to the nearest 1,000.", [{"k": "own", "marks": [["ring", 292, 2, 144, 142], ["ring", 432, 2, 144, 142]], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "?", "?", ""], ["C", "?", "?", ""]], "first": true}]], ["3,008 is near 3,000. 14,527 is near 15,000. 5,240 is near 5,000. 12,183 is near 12,000.", [{"k": "own", "marks": [["ring", 292, 2, 144, 142], ["ring", 432, 2, 144, 142]], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", ""], ["C", "5,000", "12,000", ""]], "first": true}]], ["So find the totals of B and C. Circle the shop with the most money.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", "?"], ["C", "5,000", "12,000", "?"]], "first": true}]]], "write": [[{"k": "own", "marks": [], "h": 140}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", ""], ["B", "3,000", "15,000", ""], ["C", "5,000", "12,000", ""]], "first": true}], {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", ""], ["C", "5,000", "12,000", ""]], "first": true}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", "18,000"], ["C", "5,000", "12,000", ""]], "first": true}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", "18,000"], ["C", "5,000", "12,000", "17,000"]], "first": true}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "7,000", "9,000", "16,000"], ["B", "3,000", "15,000", "18,000"], ["C", "5,000", "12,000", "17,000"]], "first": true, "ring": [[1, 3]]}]}
  }
 }

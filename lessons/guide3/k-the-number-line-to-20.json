@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's check Faisal's start.",
-   "ask": "Is Faisal right?",
+   "say": "Let's check Yousef's start.",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "No. The start is 9.",
-    "mistake": "Circles Yes (teens start at 10)."
+    "right": "No. The start is 8.",
+    "mistake": "Circles Yes (stops 1 mark too soon)."
    }
   },
   {

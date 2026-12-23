@@ -1,0 +1,704 @@
+{
+ "id": "G5_Powers_of_10",
+ "module": "g5_powers_of_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Complete.\", work=frs(\"7 × {B} = 7,000\", \"8,400 ÷ {B} = 84\"), a=\"1,000; 100\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 7000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the missing power of 10.</p><h4>Teaching point</h4><p>7 to 7,000: 3 places left: × 1,000. 8,400 to 84: 2 places right: ÷ 100.</p><h4>How to do it</h4><ol><li>Count the places the digits moved.</li><li>1 place = 10, 2 = 100, 3 = 1,000.</li></ol><h4>Teacher words</h4><p>“How many places did the digits move?”</p><h4>ELL access</h4><p>Students say: “I count the places / the digits *moved*. | 7 × [1,000] = 7,000. / 8,400 ÷ [100] = 84.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 7 to 7,000 only. Count the places the 7 moved.</p><h4>Watch for</h4><p>Writing 10. Response: “Count the places.”</p><h4>If stuck</h4><p>Reteach the prerequisite: × 10 moves every digit 1 place left. Show 34 × 10 = 340 with digit cards on a chart.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 7000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 8400, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 7 and 7,000 on one chart: the digit moved 3 places: × 1,000.</li><li>Put 8,400 and 84: moved 2 places right: ÷ 100.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 7000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw arrows between the two numbers on a chart.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [7000]}]\"></div><h5>Teacher words</h5><p>“Count the places the digits moved.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 7000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;7000&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [7000]}]\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers.",
+    "steps": [
+     "7 × ? = 7,000: the 7 moved 3 places left. × 1,000.",
+     "8,400 ÷ ? = 84: the digits moved 2 places right. ÷ 100.",
+     "So 7 × 1,000 = 7,000 and 8,400 ÷ 100 = 84."
+    ],
+    "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+    "say": [
+     "Count the places.",
+     "3 places: 1,000.",
+     "2 places: 100."
+    ],
+    "answer": "1,000; 100.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7",
+       [
+        "× ?",
+        "7,000"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "8,400",
+       [
+        "÷ ?",
+        "84"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "7",
+        [
+         "× 1,000",
+         "7,000"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "8,400",
+        [
+         "÷ 100",
+         "84"
+        ]
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     -1,
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7",
+       [
+        "× ?",
+        "7,000"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "8,400",
+       [
+        "÷ ?",
+        "84"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "8,400",
+       [
+        "÷ ?",
+        "84"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    "makePics": [
+     -1,
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "T": 7
+       }
+      ],
+      "gone": {
+       "O": 7
+      }
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 7
+       },
+       {
+        "H": 7
+       },
+       {
+        "Th": 7
+       }
+      ],
+      "gone": {
+       "T": 7
+      }
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "T": 7
+       },
+       {
+        "H": 7
+       },
+       {
+        "Th": 7
+       }
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 8,
+        "H": 4
+       },
+       {
+        "T": 8,
+        "O": 4
+       }
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "8,400",
+       [
+        "÷ ?",
+        "84"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the places the digits move.",
+    "ask": "What times 7 makes 7,000?",
+    "right": "1,000; 100",
+    "mistake": "Writes 10: sees zeros added but does not count the 3 places the 7 moves."
+   },
+   "materials": "24 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Start with 43. Do × 1,000, then ÷ 100. Find the output.\", work=(lambda p: p[0] + ' data-an=\"43,000\"></span>' + p[1] + ' data-an=\"43,000\"></span>' + p[2] + ' data-an=\"430\"></span>' + p[3])(frs(\"43 × 1,000 = {B}\", \"{B} ÷ 100 = {B}\").split(\"></span>\")),\n a=\"43,000; 430. Overall it is × 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 43000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we use 2 steps.</p><h4>Teaching point</h4><p>43 × 1,000 = 43,000 (3 left); ÷ 100 = 430 (2 right). Overall 1 place left: × 10.</p><h4>How to do it</h4><ol><li>× 1,000: 3 places left.</li><li>÷ 100: 2 places right.</li><li>Overall: 1 place left.</li></ol><h4>Teacher words</h4><p>“× 1,000: how many places? Then ÷ 100: how many places back?”</p><h4>ELL access</h4><p>Students say: “3 places left, / then 2 places right, / is *1 place left*. | 43 × 1,000 = [43,000]. / [43,000] ÷ 100 = [430]. / Overall it is × [10].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 43 × 1,000 = 43,000 is written. Student divides by 100.</p><h4>Watch for</h4><p>Stopping after step 1. Response: “What is the next step?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the inverse. × 100 is undone by ÷ 100. Move digit cards 2 places left, then 2 places right.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 43000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 430, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 43 with digit cards.</li><li>× 1,000: move 3 places left: 43,000.</li><li>÷ 100: move 2 places right: 430.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 43000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 3 arrows left, then 2 arrows right: 1 left overall.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 430, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“3 left and 2 right is 1 left: × 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;43&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;by&quot;: 1000, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 43000, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;43000&quot;}]\" data-meta=\"{&quot;pvslide&quot;: {&quot;name&quot;: &quot;Place value slider (\\u00d7 and \\u00f7 by 10, 100, 1,000)&quot;, &quot;why&quot;: &quot;Digits slide left or right across a place value chart when you multiply or divide by 10, 100 or 1,000.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: 43 × 1,000, then that number ÷ 100.",
+    "steps": [
+     "Write 43 in a place value chart: 4 tens and 3 ones.",
+     "× 1,000: every digit moves 3 places to the left.",
+     "Write 0 in each empty place: 43 × 1,000 = 43,000.",
+     "Now ÷ 100: every digit moves 2 places to the right.",
+     "So 43 × 1,000 = 43,000, and 43,000 ÷ 100 = 430."
+    ],
+    "why": "× 1,000 moves every digit 3 places left. ÷ 100 moves every digit 2 places right.",
+    "say": [
+     "× 1,000: 3 places left.",
+     "÷ 100: 2 places right.",
+     "The output is 430."
+    ],
+    "answer": "43 × 1,000 = 43,000. 43,000 ÷ 100 = 430.",
+    "ask": "Start with 43. Do × 1,000, then ÷ 100. Find the output. // 43 × 1,000 = [43,000], [43,000] ÷ 100 = [430]",
+    "pic": {
+     "fp": "qecdxg",
+     "first": true,
+     "make": [
+      [
+       "Make 43 with counters: 4 tens and 3 ones.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "T": 4,
+          "O": 3
+         }
+        ]
+       }
+      ],
+      [
+       "× 1,000: each counter moves 3 places left. What number is it now?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "T": 4,
+          "O": 3
+         },
+         {
+          "TTh": 4,
+          "Th": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Now ÷ 100: each counter moves 2 places right. What number is it now?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 4,
+          "Th": 3
+         },
+         {
+          "H": 4,
+          "T": 3
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write 43 in a place value chart.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "start",
+          "43"
+         ]
+        ]
+       }
+      ],
+      [
+       "× 1,000: each digit moves 3 places left. Which places are empty?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "start",
+          "43"
+         ],
+         [
+          "× 1,000",
+          "43???"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Write 0 in each empty place. Read the number: 43,000.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "start",
+          "43"
+         ],
+         [
+          "× 1,000",
+          "43,000"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Now ÷ 100: each digit moves 2 places right. What is the number?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "× 1,000",
+          "43,000"
+         ],
+         [
+          "÷ 100",
+          "???"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "So write the 2 numbers. The output is the last number.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "× 1,000",
+          "43,000"
+         ],
+         [
+          "÷ 100",
+          "???"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "start",
+         "43"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "start",
+         "43"
+        ],
+        [
+         "× 1,000",
+         "43___"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "start",
+         "43"
+        ],
+        [
+         "× 1,000",
+         "43,000"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "× 1,000",
+         "43,000"
+        ],
+        [
+         "÷ 100",
+         "???"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "× 1,000",
+         "43,000"
+        ],
+        [
+         "÷ 100",
+         "430"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Do × 1,000 first, then ÷ 100.",
+    "ask": "What is the output?",
+    "right": "43,000; 430. Overall it is × 10.",
+    "mistake": "Writes 4,300: moves the digits only 1 place for ÷ 100."
+   },
+   "materials": "1 set of number cards"
+  },
+  {
+   "for": "wedo-4",
+   "k": 2,
+   "item": "dict(prompt=\"Hamad says: “× 10, then × 10 is × 20.” Circle True or False.\", work=TF + fr(\"26 × 10 × 10 = {B}\"),\n a=\"False. 26 × 10 × 10 = 2,600 = 26 × 100.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 2600, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>× 10 then × 10: 2 places left = × 100. 26 × 10 × 10 = 2,600; 26 × 20 = 520.</p><h4>How to do it</h4><ol><li>26 × 10 = 260.</li><li>260 × 10 = 2,600.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Work out 26 × 10 × 10. Then 26 × 20.”</p><h4>ELL access</h4><p>Students say: “× 10, then × 10 / is *× 100*. | 26 × 10 × 10 = [2,600]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 26 × 10 = 260 first, then × 10 again. Ask, is that 26 × 20?</p><h4>Watch for</h4><p>Circling True. Response: “Is 2,600 the same as 520?”</p><h4>If stuck</h4><p>Reteach the prerequisite: × 10 moves every digit 1 place left. Show 34 × 10 = 340 with digit cards on a chart.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 2600, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 520, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 26 with counters. × 10: 1 place left (260). × 10 again: 2,600.</li><li>Make 26 × 20 with counters: 520.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 2600, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Gattegno chart: up 1 row, up 1 more row.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 520, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“× 10 twice is × 100, not × 20.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;26&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;by&quot;: 10, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 2600, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;2600&quot;}]\" data-meta=\"{&quot;pvslide&quot;: {&quot;name&quot;: &quot;Place value slider (\\u00d7 and \\u00f7 by 10, 100, 1,000)&quot;, &quot;why&quot;: &quot;Digits slide left or right across a place value chart when you multiply or divide by 10, 100 or 1,000.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is × 10, then × 10 the same as × 20?",
+    "steps": [
+     "10 × 10 = 100. This means × 10 twice is × 100.",
+     "26 × 10 = 260. Then × 10 again moves the digits 1 more place left.",
+     "Hamad's way is 26 × 20 = 520. It is not the same.",
+     "So circle False. 26 × 10 × 10 = 2,600."
+    ],
+    "why": "× 10 twice multiplies by 100. It does not add to 20.",
+    "say": [
+     "10 times 10 is 100.",
+     "× 10 twice: 2 places left.",
+     "It is not × 20."
+    ],
+    "answer": "False. 26 × 10 × 10 = 2,600, the same as 26 × 100.",
+    "pic": {
+     "fp": "10tnnc",
+     "make": [
+      [
+       "Build 26: 2 tens and 6 ones.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "T": 2,
+          "O": 6
+         }
+        ]
+       }
+      ],
+      [
+       "× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 6
+         }
+        ]
+       }
+      ],
+      [
+       "× 10 again: move the counters to the yellow columns. Read your number.",
+       {
+        "+": 1,
+        "hl": [
+         "Th",
+         "H"
+        ]
+       }
+      ],
+      [
+       "Now build Hamad's 26 × 20 = 520. Is it the same as your number?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "H": 5,
+          "T": 2
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Hamad adds 10 + 10 = 20. But × 10, then × 10 is 10 × 10 = 100.",
+       {
+        "k": "sq100",
+        "n": [
+         100,
+         20
+        ],
+        "names": [
+         "10 × 10",
+         "10 + 10"
+        ]
+       }
+      ],
+      [
+       "26 × 10: every digit moves 1 place left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         "26",
+         "260"
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "× 10 again: every digit moves 1 more place left. That is 2 places in all.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         "26",
+         "260",
+         "????"
+        ],
+        "move": [
+         1,
+         2
+        ]
+       }
+      ],
+      [
+       "Hamad's way: 26 × 2 = 52, then 52 × 10 = 520. The digits of 52 move only 1 place.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         "26",
+         "52",
+         "520"
+        ],
+        "move": [
+         1,
+         2
+        ]
+       }
+      ],
+      [
+       "So compare the 2 ways. Circle True or False, then write 26 × 10 × 10.",
+       {
+        "k": "eq",
+        "rows": [
+         "26 × 20 = 520",
+         "26 × 10 × 10 = ?"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "sq100",
+       "n": [
+        100,
+        20
+       ],
+       "names": [
+        "10 × 10",
+        "10 + 10"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "26",
+        "260",
+        "2,600"
+       ],
+       "move": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "26",
+        "52",
+        "520"
+       ],
+       "move": [
+        1,
+        2
+       ]
+      },
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "26 × 20 = 520",
+         "26 × 10 × 10 = 2,600"
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Hamad says: “× 10, then × 10 is × 20.” Circle True or False. {True|*False} // 26 × 10 × 10 = [2,600]"
+   },
+   "g3": {
+    "say": "Work out 26 × 10 × 10 to check.",
+    "ask": "Is Hamad right?",
+    "right": "False. 26 × 10 × 10 = 2,600 = 26 × 100.",
+    "mistake": "Agrees with × 20: adds the 10s instead of multiplying them."
+   },
+   "materials": "16 place value counters"
+  }
+ ]
+}

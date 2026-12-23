@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
+   "say": "Each bar is 1 cup. Each part feeds 1 person.",
    "ask": "How many people can eat?",
    "look_for": {
-    "right": "8 people",
-    "mistake": "Guesses without looking at the picture."
+    "right": "16 people",
+    "mistake": "Writes 1: does 4 ÷ 4, not 4 ÷ 1/4."
    }
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Think: how many fourths are in 1 whole? Then in 5 wholes?",
+   "ask": "What is 5 ÷ 1/4? How do you check?",
    "look_for": {
-    "right": "10",
-    "mistake": "Guesses without looking at the picture."
+    "right": "20; 20 × 1/4 = 5",
+    "mistake": "Writes 1 1/4: does 5 ÷ 4, not 5 ÷ 1/4."
    }
   },
   {

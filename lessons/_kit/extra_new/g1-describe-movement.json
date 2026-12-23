@@ -1,0 +1,524 @@
+{
+ "id": "G1_Describe_movement",
+ "module": "g1_describe_movement",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"The counter moves to the star. Complete the moves.\", svg=G({(5, 1): \"dot\", (1, 3): \"star\"}),\n             work=frs(\"{B} squares left\", \"{B} squares down\"), a=\"4 squares left; 2 squares down\",\n             notes=\"First go left: 1, 2, 3, 4. Then go down: 1, 2. Two moves make the route.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4, &quot;start&quot;: [5, 2], &quot;goal&quot;: [1, 0], &quot;mode&quot;: &quot;arrows&quot;}]\"></div><h4>Introduce</h4><p>In this problem we make a route.</p><h4>Teaching point</h4><p>Two moves: 4 squares left, then 2 squares down.</p><h4>How to do it</h4><ol><li>Go left to the star's column: 1, 2, 3, 4.</li><li>Go down: 1, 2.</li><li>Write 4 and 2.</li></ol><h4>ELL access</h4><p>Students say: “A route can have / *2 moves*. | [4] squares left, / then [2] squares down.”</p><h4>Tier 2-3 access</h4><p>Fewer: do the left move only (4 squares). Then the down move.</p><h4>Watch for</h4><p>Counting the diagonal. Response: “Move along the squares, not across corners.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4, &quot;start&quot;: [5, 2], &quot;goal&quot;: [1, 0], &quot;mode&quot;: &quot;arrows&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on the start square of your printed grid.</li><li>Slide it left, 1 square at a time, to above the star.</li><li>Slide it down, 1 square at a time, to the star.</li><li>Count the squares in each move.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4, &quot;start&quot;: [5, 2], &quot;goal&quot;: [1, 0], &quot;mode&quot;: &quot;arrows&quot;}]\"></div><h5>Visual</h5><ol><li>Draw an arrow for each square left.</li><li>Draw an arrow for each square down.</li><li>Count each set of arrows.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Two moves make a route: 4 left, then 2 down.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4, &quot;start&quot;: [5, 2], &quot;goal&quot;: [1, 0], &quot;mode&quot;: &quot;arrows&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6, &quot;marker&quot;: 0}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Way&quot;, &quot;Squares&quot;], &quot;rows&quot;: [&quot;Move 1&quot;, &quot;Move 2&quot;], &quot;data&quot;: [[&quot;left&quot;, &quot;4&quot;], [&quot;down&quot;, &quot;2&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Move&quot;, &quot;Way&quot;, &quot;Squares&quot;], &quot;rows&quot;: [[&quot;Move 1&quot;, &quot;left@1&quot;, &quot;4@1&quot;], [&quot;Move 2&quot;, &quot;down@2&quot;, &quot;2@2&quot;]], &quot;hl&quot;: [-1, 0, 1, 1], &quot;say&quot;: [&quot;Write 1 move in each row. Look at the way, then count.&quot;, &quot;Move 1: the way is |left|. Count the squares: |4|.&quot;, &quot;Move 2: the way is ~down~. Count the squares: ~2~.&quot;, &quot;The moves are [4 squares left] and [2 squares down]. // Each move has a way and a number. // *4 left*, then *2 down*.&quot;], &quot;eq&quot;: [&quot;The moves:&quot;, &quot;4 left, 2 down&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ squares ....&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;3 squares ___.&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 4 squares left (or moves a counter): 4 squares left; 2 squares down&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4, &quot;start&quot;: [5, 2], &quot;goal&quot;: [1, 0], &quot;mode&quot;: &quot;arrows&quot;}, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the 2 moves from the counter to the star.",
+    "steps": [
+     "Put your finger on the counter. Find the star.",
+     "Move left first: 1, 2, 3, 4.",
+     "Then move down: 1, 2.",
+     "So write 4 squares left, then 2 squares down."
+    ],
+    "why": "A route can have 2 moves. We count the squares in each move.",
+    "say": [
+     "A route can have 2 moves.",
+     "4 squares left,",
+     "then 2 squares down."
+    ],
+    "answer": "4 squares left; 2 squares down.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        326,
+        70,
+        60,
+        60
+       ],
+       [
+        "ring",
+        70,
+        198,
+        60,
+        60
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       264
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        313,
+        45,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        249,
+        45,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        185,
+        45,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        121,
+        45,
+        "4",
+        "k",
+        24
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       264
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        313,
+        45,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        249,
+        45,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        185,
+        45,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        121,
+        45,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        145,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        209,
+        "2",
+        "k",
+        24
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       264
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        313,
+        45,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        249,
+        45,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        185,
+        45,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        121,
+        45,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        145,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        209,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "t",
+        196.0,
+        284,
+        "4 squares left, 2 squares down",
+        "b",
+        26
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       302
+      ]
+     }
+    ],
+    "seePics": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        326,
+        70,
+        60,
+        60
+       ],
+       [
+        "ring",
+        70,
+        198,
+        60,
+        60
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       264
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        313,
+        45,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        249,
+        45,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        185,
+        45,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        121,
+        45,
+        "?",
+        "r",
+        24
+       ],
+       [
+        "path",
+        "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        145,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        209,
+        "?",
+        "r",
+        24
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       264
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        313,
+        45,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        249,
+        45,
+        "2",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        185,
+        45,
+        "3",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1",
+        "o"
+       ],
+       [
+        "t",
+        121,
+        45,
+        "?",
+        "r",
+        24
+       ],
+       [
+        "path",
+        "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        145,
+        "1",
+        "k",
+        24
+       ],
+       [
+        "path",
+        "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8",
+        "o"
+       ],
+       [
+        "t",
+        39,
+        209,
+        "?",
+        "r",
+        24
+       ],
+       [
+        "t",
+        196.0,
+        284,
+        "? squares left, ? squares down",
+        "r",
+        26
+       ]
+      ],
+      "crop": [
+       -20,
+       0,
+       412,
+       302
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do one move at a time.",
+    "ask": "How many squares to the left?",
+    "right": "4 squares left; 2 squares down",
+    "mistake": "Counts the start square in each move."
+   },
+   "materials": "1 printed grid, 1 counter"
+  }
+ ]
+}

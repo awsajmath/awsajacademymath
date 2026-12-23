@@ -1,0 +1,477 @@
+{
+ "id": "G3_Divide_a_2digit_number_by_10",
+ "module": "g3_divide_a_2digit_number_by_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Find 83 ÷ 10. Divide each part by 10.\", svg=pwd(83, [80, 3], 10), a=\"8 + 0.3 = 8.3\",\n             notes=\"ASK: 'What is 80 ÷ 10?' (8.) 'What is 3 ÷ 10?' (0.3.) Partners put them together: 8.3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 83, &quot;parts&quot;: [80, 3]}]\"></div><h4>Introduce</h4><p>In this problem we divide 83 by 10 with a part-whole model.</p><h4>Teaching point</h4><p>83 = 80 + 3. 80 ÷ 10 = 8 and 3 ÷ 10 = 0.3: 8.3.</p><h4>How to do it</h4><ol><li>80 ÷ 10 = 8.</li><li>3 ÷ 10 = 0.3.</li><li>8 + 0.3 = 8.3.</li></ol><h4>ELL access</h4><p>Students say: “I split into / tens and ones. / I *divide each part* by 10. | 80 ÷ 10 = [8]. / 3 ÷ 10 = [0.3]. / [8] + [0.3] = [8.3].”</p><h4>Tier 2-3 access</h4><p>Give the split: 80 ÷ 10 = 8 is written. Student finds 3 ÷ 10, then adds.</p><h4>Watch for</h4><p>Writing 8.03. Response: “3 ÷ 10 is 3 tenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 83, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 83, &quot;parts&quot;: [80, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 83 with counters on a T O t chart.</li><li>Divide by 10: move each counter 1 place right.</li><li>Read the chart.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 83, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to 83 split into 80 and 3.</li><li>Divide each part by 10.</li><li>Add the 2 new parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 83, &quot;parts&quot;: [80, 3]}]\"></div><h5>Teacher words</h5><p>“Divide by 10: each digit moves 1 place right.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 83, &quot;parts&quot;: [80, 3]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 83, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;\\u00f7 10&quot;], &quot;rows&quot;: [&quot;80&quot;, &quot;3&quot;, &quot;83&quot;], &quot;data&quot;: [[&quot;8&quot;], [&quot;0.3&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Part&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Part&quot;, &quot;\\u00f7 10&quot;], &quot;rows&quot;: [[&quot;80&quot;, &quot;8&quot;], [&quot;3&quot;, &quot;0.3&quot;], [&quot;83&quot;, &quot;8.3@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;83 is 80 and 3. 80 \\u00f7 10 = {8}.&quot;, &quot;3 \\u00f7 10 = |0.3|.&quot;, &quot;8 + 0.3 = 8.3. So 83 \\u00f7 10 = [8.3]. // Divide each part. Then add the parts. // 83 \\u00f7 10 is *8.3*.&quot;], &quot;eq&quot;: [&quot;83 \\u00f7 10 =&quot;, &quot;8.3&quot;]}}]\"></div>",
+   "steps": {
+    "goal": "We find: 83 ÷ 10, one part at a time.",
+    "steps": [
+     "83 = 80 + 3.",
+     "80 ÷ 10 = 8.",
+     "3 ÷ 10 = 0.3.",
+     "So 83 ÷ 10 = 8 + 0.3 = 8.3."
+    ],
+    "why": "Check: 8.3 × 10 = 83.",
+    "say": [
+     "80 ÷ 10 = 8.",
+     "3 ÷ 10 = 0.3.",
+     "83 ÷ 10 = 8.3."
+    ],
+    "answer": "83 ÷ 10 = 8 + 0.3 = 8.3.",
+    "pic": {
+     "make": [
+      [
+       "Build 83 with counters: 8 tens and 3 ones.",
+       {
+        "k": "pv",
+        "cols": "T O . t",
+        "cnt": [
+         {
+          "T": 8,
+          "O": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Divide the tens by 10. What do 8 tens become?",
+       {
+        "k": "pv",
+        "cols": "T O . t",
+        "cnt": [
+         {
+          "T": 8,
+          "O": 3
+         },
+         {}
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       "8 tens become 8 ones. Put them in the next row.",
+       {
+        "k": "pv",
+        "cols": "T O . t",
+        "cnt": [
+         {
+          "T": 8,
+          "O": 3
+         },
+         {
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Now divide the 3 ones by 10. Which column do these counters go in?",
+       {
+        "k": "pv",
+        "cols": "T O . t",
+        "cnt": [
+         {
+          "T": 8,
+          "O": 3
+         },
+         {
+          "O": 8
+         }
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the model. Split 83 into 80 and 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          48,
+          75,
+          70,
+          70
+         ],
+         [
+          "ring",
+          168,
+          75,
+          70,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "80 is 8 tens. 8 tens ÷ 10 = ? ones",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          196,
+          "?",
+          "b",
+          30
+         ],
+         [
+          "ring",
+          48,
+          75,
+          70,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "8 tens ÷ 10 = 8 ones. Write 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          196,
+          "8",
+          "b",
+          30
+         ],
+         [
+          "ring",
+          48,
+          75,
+          70,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the 3. 3 ones ÷ 10 = ? tenths",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          196,
+          "8",
+          "b",
+          30
+         ],
+         [
+          "t",
+          203,
+          196,
+          "?",
+          "b",
+          30
+         ],
+         [
+          "ring",
+          168,
+          75,
+          70,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "3 ones ÷ 10 = 3 tenths. Write 0.3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          196,
+          "8",
+          "b",
+          30
+         ],
+         [
+          "t",
+          203,
+          196,
+          "0.3",
+          "b",
+          30
+         ],
+         [
+          "ring",
+          168,
+          75,
+          70,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "So put the two parts together. Write the total in the last box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          196,
+          "8",
+          "b",
+          30
+         ],
+         [
+          "t",
+          203,
+          196,
+          "0.3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          33,
+          261,
+          "8",
+          "b",
+          30
+         ],
+         [
+          "t",
+          125,
+          261,
+          "0.3",
+          "b",
+          30
+         ],
+         [
+          "ring",
+          187,
+          231,
+          96,
+          58
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1ltxrit"
+    },
+    "box": [
+     "8.3"
+    ]
+   },
+   "g3": {
+    "say": "In this problem we divide 83 by 10 with a part-whole model.",
+    "ask": "What is 83 ÷ 10?",
+    "right": "8 + 0.3 = 8.3",
+    "mistake": "Writes 8.03."
+   },
+   "materials": "11 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Hamad says 62 ÷ 10 = 620. Is Hamad right?\", svg=row(says(\"Hamad\", \"62 ÷ 10 = 620\", w=260), chart(62, cw=80, rh=56), gap=24),\n             work=choices([\"Yes\", \"No\"]) + fr(f'62 ÷ 10 = {BOX}'), a=\"No. Hamad moved the digits left (that is × 10). 62 ÷ 10 = 6.2\",\n             notes=\"ASK: 'Is 620 smaller than 62?' (No.) SAY: 'Dividing makes it smaller. The digits move right.' 6.2.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 62}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad: 62 ÷ 10 = 620.</p><h4>Teaching point</h4><p>Hamad moved the digits left: that makes it 10 times greater. Dividing moves them right: 6.2.</p><h4>How to do it</h4><ol><li>Is 620 smaller than 62? No.</li><li>Move the digits right.</li><li>6.2.</li><li>Circle No.</li></ol><h4>ELL access</h4><p>Students say: “Divide makes it *less*. / The digits move right, / not left. | 62 ÷ 10 = [6.2], / not 620. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 6.2 or 620? Ask, which is less than 62?</p><h4>Watch for</h4><p>Agreeing with Hamad. Response: “Divide: bigger or smaller?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 62}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 62, &quot;parts&quot;: [60, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 62 with counters on a T O t chart.</li><li>Divide by 10: move each counter 1 place right.</li><li>Read the chart.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 62}]\"></div><h5>Visual</h5><ol><li>Point to the 6 tens and the 2 ones on the chart.</li><li>Follow the arrow: each digit moves 1 place right.</li><li>Read the new number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 62}]\"></div><h5>Teacher words</h5><p>“Divide by 10: each digit moves 1 place right.”</p><h5>More ideas</h5><p>62 × 10 = 620 moves the digits left. ÷ 10 moves them right.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 62}, {&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: 62, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;by&quot;: 10}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 62, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\" data-meta=\"{&quot;pvslide&quot;: {&quot;name&quot;: &quot;Place value slider (\\u00d7 and \\u00f7 by 10, 100, 1,000)&quot;, &quot;why&quot;: &quot;Digits slide left or right across a place value chart when you multiply or divide by 10, 100 or 1,000.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is 62 ÷ 10 = 620?",
+    "steps": [
+     "620 is greater than 62. Hamad moved the digits left: that is × 10.",
+     "÷ 10: every digit moves 1 place to the right.",
+     "6 tens become 6 ones. 2 ones become 2 tenths.",
+     "So 62 ÷ 10 = 6.2. No, Hamad is not right."
+    ],
+    "why": "÷ 10 makes the number 10 times smaller. Check: 6.2 × 10 = 62.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "The number gets smaller.",
+     "62 ÷ 10 = 6.2."
+    ],
+    "answer": "No. Hamad moved the digits left. 62 ÷ 10 = 6.2.",
+    "pic": {
+     "make": [
+      [
+       "Build 62 with counters: 6 tens and 2 ones.",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Hamad moved the counters left: 6 hundreds and 2 tens. Is 620 smaller than 62?",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 2
+         },
+         {
+          "H": 6,
+          "T": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Try again. ÷ 10 makes a number smaller. Move the 6 tens right. They are 6 ones now.",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 2
+         },
+         {
+          "O": 6
+         }
+        ]
+       }
+      ],
+      [
+       "Now move the 2 ones right too. Which column do they go in?",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "cnt": [
+         {
+          "T": 6,
+          "O": 2
+         },
+         {
+          "O": 6
+         }
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Hamad says: 620. Look at the chart. 62 is 6 tens and 2 ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          12,
+          46,
+          170,
+          34
+         ],
+         [
+          "ring",
+          293,
+          152,
+          166,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar for 62. Cut it into 10 equal parts. One part is less than 62. Is 620 less than 62?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "62",
+          "n": [
+           10,
+           6.2,
+           "?"
+          ],
+          "shade": 1
+         }
+        ]
+       }
+      ],
+      [
+       "÷ 10: every digit moves 1 place right. The 6 moves from the tens to the ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          416,
+          251,
+          "6",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "So move the 2 in the same way. Write 62 ÷ 10. Circle Yes or No.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          416,
+          251,
+          "6",
+          "b",
+          32
+         ],
+         [
+          "arrow",
+          432,
+          204,
+          482,
+          232,
+          "o"
+         ],
+         [
+          "ring",
+          462,
+          229,
+          68,
+          44
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "o0ku8q"
+    },
+    "box": [
+     "2"
+    ]
+   },
+   "g3": {
+    "say": "Hamad says 62 ÷ 10 = 620.",
+    "ask": "Does dividing make the number bigger or smaller?",
+    "right": "No, Hamad moved the digits left; 62 ÷ 10 = 6.2",
+    "mistake": "Says yes: thinks dividing by 10 adds a 0."
+   },
+   "materials": "8 place value counters, 1 place value chart"
+  }
+ ]
+}

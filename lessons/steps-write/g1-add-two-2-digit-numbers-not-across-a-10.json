@@ -400,5 +400,41 @@
     [{"k": "own", "marks": [["path", "M285 -1H520V157H285Z", "b"], ["fill", 300, 22, 120, 16, "y"], ["fill", 300, 22, 120, 16, "y"], ["fill", 300, 22, 120, 16, "y"], ["path", "M300 22H420V38H300ZM312 22V38M324 22V38M336 22V38M348 22V38M360 22V38M372 22V38M384 22V38M396 22V38M408 22V38", "n"], ["fill", 300, 52, 120, 16, "y"], ["fill", 300, 52, 120, 16, "y"], ["fill", 300, 52, 120, 16, "y"], ["path", "M300 52H420V68H300ZM312 52V68M324 52V68M336 52V68M348 52V68M360 52V68M372 52V68M384 52V68M396 52V68M408 52V68", "n"], ["fill", 300, 82, 120, 16, "y"], ["fill", 300, 82, 120, 16, "y"], ["fill", 300, 82, 120, 16, "y"], ["path", "M300 82H420V98H300ZM312 82V98M324 82V98M336 82V98M348 82V98M360 82V98M372 82V98M384 82V98M396 82V98M408 82V98", "n"], ["fill", 300, 112, 120, 16, "y"], ["fill", 300, 112, 120, 16, "y"], ["fill", 300, 112, 120, 16, "y"], ["path", "M300 112H420V128H300ZM312 112V128M324 112V128M336 112V128M348 112V128M360 112V128M372 112V128M384 112V128M396 112V128M408 112V128", "n"], ["fill", 440, 22, 20, 20, "r"], ["fill", 440, 22, 20, 20, "r"], ["fill", 440, 22, 20, 20, "r"], ["path", "M440 22h20v20h-20Z", "n"], ["fill", 472, 22, 20, 20, "r"], ["fill", 472, 22, 20, 20, "r"], ["fill", 472, 22, 20, 20, "r"], ["path", "M472 22h20v20h-20Z", "n"]], "crop": [-4, -6, 532, 168]}, {"k": "gk", "p": [["eq", "34 + {b:42} = 76", 34]]}]
    ]
   }
+ },
+ "youdo-6": {
+  "goal": "We find: 13 + 45 = ? and 45 + 13 = ?",
+  "steps": [
+   "Ones: 3 + 5 = 8.",
+   "Tens: add 1 ten and 4 tens.",
+   "45 + 13 has the same 2 parts.",
+   "So 13 + 45 = 58 and 45 + 13 = 58. The order does not matter."
+  ],
+  "why": "The parts change places. The whole stays the same.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "Both totals are 58."
+  ],
+  "answer": "Both totals are 58. The order does not matter.",
+  "pic": {"fp": "b69gf4", "make": [["Build 13. Then build 45.", {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"lab": "13"}], ["b10", 0, 4, 5, {"lab": "45"}], {"gap": 60}]]}], ["Turn them around: 45 first, then 13.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}], ["Look at both ways. Are the rods and cubes the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"lab": "13"}], ["b10", 0, 4, 5, {"lab": "45"}], {"gap": 60}], ["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}]], "see": [["Point to the 2 parts: 13 and 45.", {"k": "own", "marks": [["ring", 2, 80, 64, 64], ["ring", 80, 80, 64, 64]], "crop": [-6, 0, 158, 150]}], ["Draw a bar: 13, then 45.", {"k": "bar", "rows": [{"lab": "", "parts": [[13, "13", "r"], [45, "45", "b"]], "top": "?"}]}], ["Turn it around: 45, then 13. Is the bar the same length?", {"k": "bar", "rows": [{"lab": "", "parts": [[13, "13", "r"], [45, "45", "b"]], "top": "?"}, {"lab": "", "parts": [[45, "45", "b"], [13, "13", "r"]]}]}], ["Add the ones: 3 and 5. Then add the tens: 1 and 4.", {"k": "col", "op": "+", "rows": ["13", "45"], "ans": "?", "heads": true}], ["So write both totals. Is the total the same?", {"k": "eq", "rows": ["13 + 45 = ?", "45 + 13 = ?"]}]]}
+ },
+ "youdo-7": {
+  "goal": "We find: how many marbles Yousef has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 21 and 15.",
+   "Draw a Compare bar. Sara’s bar is 21. Yousef’s bar is the same and 15 more. Both bars together are the ? box.",
+   "Step 1: Yousef has 15 more than Sara: 21 + 15 = 36.",
+   "Step 2: add Sara’s 21 and 36.",
+   "So 21 + 36 = 57. Yousef has 36 marbles. They have 57 marbles altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 21 + 15 = 36.",
+   "Step 2: 21 + 36 = 57."
+  ],
+  "answer": "Yousef has 36. Altogether 21 + 36 = 57.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = 36"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 36 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "57"}]]}, {"k": "eq", "rows": ["21 + 36 = 57"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Yousef has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["21", "15"], "q": "Find how many marbles Yousef has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["21", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?", "21 + _ = ?"]}]]
  }
 }

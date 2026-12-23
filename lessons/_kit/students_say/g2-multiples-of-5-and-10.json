@@ -28,6 +28,8 @@
   "28fbc96036": "Multiples of 5 / end in *5 or 0*. | [45] and [70].",
   "b46e2c8c3e": "Each coin is 5 dh. / 6 coins is *6 groups of 5*. | 5, 10, 15, 20, 25, [30]. / 6 × 5 = [30]. / It is [30] dirhams.",
   "7167c54bcf": "I count the *10s first*, / then count on in 5s. | 10, 20, 30, 40, / 45, 50, 55, [60]. / It is [60] dirhams.",
-  "55131df955": "The ones digit is [0]. / *0 means* a multiple of 5 / and of 10. | 90 is a multiple of 5: [yes]. / 90 is a multiple of 10: [yes]."
+  "55131df955": "The ones digit is [0]. / *0 means* a multiple of 5 / and of 10. | 90 is a multiple of 5: [yes]. / 90 is a multiple of 10: [yes].",
+  "e3787c3c25": "*All 10s* are 5s. / Not all 5s are 10s. | The first is [false]. / The second is [true].",
+  "6608d41a74": "I count the *10s first*, / then count on in 5s. | 10, 20, 30, 40, 50, / 55, 60, [65]. / It is [65] dirhams."
  }
 }

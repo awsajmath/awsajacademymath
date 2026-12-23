@@ -19,7 +19,7 @@
   {"n": 17, "say": "10 less changes only the tens digit.", "ask": "What is 10 less than 547?", "look_for": {"right": "537", "mistake": "Writes 546: takes away 1 one, not 1 ten."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is 10 less than 547?", "look_for": {"right": "1: 326 · 2: 537", "mistake": "Writes 546 for 2: takes away 1 one, not 1 ten."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 10 less than 109?", "look_for": {"right": "1: 99 · 2: 698 · ones", "mistake": "Writes 9 for 1: takes away 1 hundred, not 1 ten."}},
-  {"n": 20, "say": "There are 0 ones and 0 tens, so we exchange.", "ask": "What is 1 less than 400?", "look_for": {"right": "399", "mistake": "Writes 300: takes away 1 hundred, not 1 one."}},
+  {"n": 20, "say": "There are 0 ones and 0 tens, so we exchange.", "ask": "What is 1 less than 600?", "look_for": {"right": "599", "mistake": "Writes 500: takes away 1 hundred, not 1 one."}},
   {"n": 21, "say": "Add 1 hundred to the hundreds digit.", "ask": "What is 100 more than 362?", "look_for": {"right": "462", "mistake": "Writes 372: adds 1 ten, not 1 hundred."}},
   {"n": 22, "say": "1 more makes a new ten, and then a new hundred.", "ask": "What is 1 more than 299?", "look_for": {"right": "300", "mistake": "Writes 2910: writes 9 tens and 10 ones without exchanging."}},
   {"n": 23, "say": "There are 0 tens, so we exchange 1 hundred.", "ask": "What is 10 less than 504?", "look_for": {"right": "494", "mistake": "Writes 404: takes away 1 hundred, not 1 ten."}},

@@ -1,0 +1,1502 @@
+{
+ "id": "G3_9_times_table_and_division_facts",
+ "module": "g3_9_times_table_and_division_facts",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Treble the 3s fact. 6 × 3 = 18.\", work=fr(\"6 × 9 = 18 + 18 + 18 = {B}\"), a=\"54\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we treble the 3s.</p><h4>Teaching point</h4><p>9 is 3 × 3, so 6 × 9 is 3 groups of 6 × 3: 18 + 18 + 18 = 54.</p><h4>How to do it</h4><ol><li>6 × 3 = 18.</li><li>Treble: 54.</li></ol><h4>ELL access</h4><p>Students say: “9 is *3 × 3*. / 6 × 3 = 18. | 3 groups of 18 / is [54].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 6 × 3 = 18 is written. Student adds 18 + 18 + 18.</p><h4>Watch for</h4><p>Adding 18 twice. Response: “Treble means 3 times.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 18, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 54}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 6 groups of 3 counters: 18.</li><li>Make it 3 times: 18, 18, 18.</li><li>Count all.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 18, &quot;total&quot;: &quot;?&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 3 bars of 18.</li><li>Add: 18 + 18 + 18.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 18, &quot;total&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“9 is 3 threes. So 6 × 9 is 3 groups of 6 × 3.”</p><h5>More ideas</h5><p>Add 18 + 18 = 36 first, then 36 + 18.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 18, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 3}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}]\"></div>",
+   "steps": {
+    "goal": "We find: 6 × 9 = ? (triple 6 × 3 = 18)",
+    "steps": [
+     "6 × 3 = 18.",
+     "9 is 3 threes, so triple 18.",
+     "18 + 18 + 18 = 54.",
+     "So 6 × 9 = 54."
+    ],
+    "why": "9 is 3 × 3, so 6 × 9 is 3 groups of 18.",
+    "say": [
+     "6 × 3 = 18.",
+     "9 is 3 threes.",
+     "18 + 18 + 18 = 54.",
+     "6 × 9 = 54."
+    ],
+    "answer": "6 × 9 = 54."
+   },
+   "g3": {
+    "say": "9 is 3 times 3, so treble the 3s fact.",
+    "ask": "What is 18 + 18 + 18?",
+    "right": "54",
+    "mistake": "Writes 36: adds 18 only twice."
+   },
+   "materials": "54 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Circle all the multiples of 9.\", work=mc([\"45\", \"59\", \"63\", \"81\"]), a=\"a) 45, c) 63 and d) 81\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we find multiples of 9.</p><h4>Teaching point</h4><p>45, 63, 81 are in the 9s. 59 is not.</p><h4>How to do it</h4><ol><li>Count in 9s.</li><li>Circle.</li></ol><h4>ELL access</h4><p>Students say: “A *multiple* of 9 / is in the 9s count. | I circle [45], [63] / and [81]. / 59 is not.”</p><h4>Tier 2-3 access</h4><p>Fewer: check 45 and 59 only. Count in 9s to 63.</p><h4>Watch for</h4><p>Circling 59. Response: “54, 63: where is 59?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a stick of 9 cubes.</li><li>Jump it along a printed number track in 9s to 81.</li><li>Put a counter on each number you land on.</li><li>Circle each card number with a counter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Shade the 9s on a hundred square.</li><li>Circle each slide number that is shaded.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;}]\"></div><h5>Teacher words</h5><p>“A multiple of 9 is in the 9s count: 9, 18, 27 ... 81.”</p><h5>More ideas</h5><p>Check 59: 54 + 9 = 63. 59 is between.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 9}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 9}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 9}]\"></div>",
+   "steps": {
+    "goal": "We find: all the multiples of 9.",
+    "steps": [
+     "Count in 9s: 9, 18, 27, 36, 45.",
+     "Keep going: 54, 63, 72, 81.",
+     "45, 63 and 81 are in the count. Circle them.",
+     "59 is between 54 and 63. Not a multiple.",
+     "So we circle a) 45, c) 63 and d) 81."
+    ],
+    "why": "45, 63 and 81 are in the 9s count. 59 is not.",
+    "say": [
+     "Count in 9s to 81.",
+     "45, 63 and 81 are there.",
+     "59 is not."
+    ],
+    "answer": "We circle a) 45, c) 63 and d) 81.",
+    "ask": "Circle all the multiples of 9. {*a) 45|b) 59|*c) 63|*d) 81}",
+    "pic": {
+     "fp": "am385y",
+     "first": true,
+     "make": [
+      [
+       "Build towers of 9 cubes. Put them in a line.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "b"
+              ],
+              [
+               0,
+               5,
+               "b"
+              ],
+              [
+               0,
+               6,
+               "b"
+              ],
+              [
+               0,
+               7,
+               "b"
+              ],
+              [
+               0,
+               8,
+               "b"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "b"
+              ],
+              [
+               0,
+               5,
+               "b"
+              ],
+              [
+               0,
+               6,
+               "b"
+              ],
+              [
+               0,
+               7,
+               "b"
+              ],
+              [
+               0,
+               8,
+               "b"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ]
+          ],
+          {
+           "gap": 14
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in 9s. Say one number for each tower.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ],
+           [
+            "t",
+            "9",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "b"
+              ],
+              [
+               0,
+               5,
+               "b"
+              ],
+              [
+               0,
+               6,
+               "b"
+              ],
+              [
+               0,
+               7,
+               "b"
+              ],
+              [
+               0,
+               8,
+               "b"
+              ]
+             ]
+            }
+           ],
+           [
+            "t",
+            "18",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ],
+           [
+            "t",
+            "27",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "b"
+              ],
+              [
+               0,
+               5,
+               "b"
+              ],
+              [
+               0,
+               6,
+               "b"
+              ],
+              [
+               0,
+               7,
+               "b"
+              ],
+              [
+               0,
+               8,
+               "b"
+              ]
+             ]
+            }
+           ],
+           [
+            "t",
+            "36",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            9,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "r"
+              ],
+              [
+               0,
+               1,
+               "r"
+              ],
+              [
+               0,
+               2,
+               "r"
+              ],
+              [
+               0,
+               3,
+               "r"
+              ],
+              [
+               0,
+               4,
+               "r"
+              ],
+              [
+               0,
+               5,
+               "r"
+              ],
+              [
+               0,
+               6,
+               "r"
+              ],
+              [
+               0,
+               7,
+               "r"
+              ],
+              [
+               0,
+               8,
+               "r"
+              ]
+             ]
+            }
+           ],
+           [
+            "t",
+            "45",
+            "k",
+            26
+           ]
+          ],
+          {
+           "gap": 14
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep counting in 9s on a number line. Stop at 81.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0,
+         9,
+         18,
+         27,
+         36,
+         45,
+         54,
+         63,
+         72,
+         81
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "Take the 4 number cards. Do you say each number when you count in 9s?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 81,
+         "step": 9,
+         "lab": [
+          0,
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81
+         ],
+         "jumps": [
+          [
+           0,
+           9,
+           "+9"
+          ],
+          [
+           9,
+           18,
+           ""
+          ],
+          [
+           18,
+           27,
+           ""
+          ],
+          [
+           27,
+           36,
+           ""
+          ],
+          [
+           36,
+           45,
+           ""
+          ],
+          [
+           45,
+           54,
+           ""
+          ],
+          [
+           54,
+           63,
+           ""
+          ],
+          [
+           63,
+           72,
+           ""
+          ],
+          [
+           72,
+           81,
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "45",
+          "59",
+          "63",
+          "81"
+         ],
+         "w": 4
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Draw a number line. Jump in 9s from 0 to 81.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "Write the number at the end of each jump.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0,
+         9,
+         18,
+         27,
+         36,
+         45,
+         54,
+         63,
+         72,
+         81
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "Find each card on the line. Does a jump land on it?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 81,
+         "step": 9,
+         "lab": [
+          0,
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81
+         ],
+         "jumps": [
+          [
+           0,
+           9,
+           "+9"
+          ],
+          [
+           9,
+           18,
+           ""
+          ],
+          [
+           18,
+           27,
+           ""
+          ],
+          [
+           27,
+           36,
+           ""
+          ],
+          [
+           36,
+           45,
+           ""
+          ],
+          [
+           45,
+           54,
+           ""
+          ],
+          [
+           54,
+           63,
+           ""
+          ],
+          [
+           63,
+           72,
+           ""
+          ],
+          [
+           72,
+           81,
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "45",
+          "59",
+          "63",
+          "81"
+         ],
+         "w": 4
+        }
+       ]
+      ],
+      [
+       "So circle every number a jump lands on. It is a multiple of 9.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 81,
+         "step": 9,
+         "lab": [
+          0,
+          9,
+          18,
+          27,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81
+         ],
+         "jumps": [
+          [
+           0,
+           9,
+           "+9"
+          ],
+          [
+           9,
+           18,
+           ""
+          ],
+          [
+           18,
+           27,
+           ""
+          ],
+          [
+           27,
+           36,
+           ""
+          ],
+          [
+           36,
+           45,
+           ""
+          ],
+          [
+           45,
+           54,
+           ""
+          ],
+          [
+           54,
+           63,
+           ""
+          ],
+          [
+           63,
+           72,
+           ""
+          ],
+          [
+           72,
+           81,
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "45",
+          "59",
+          "63",
+          "81"
+         ],
+         "w": 4
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 81,
+       "step": 9,
+       "lab": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         "+9"
+        ],
+        [
+         9,
+         18,
+         ""
+        ],
+        [
+         18,
+         27,
+         ""
+        ],
+        [
+         27,
+         36,
+         ""
+        ],
+        [
+         36,
+         45,
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 81,
+       "step": 9,
+       "lab": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        54,
+        63,
+        72,
+        81
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         "+9"
+        ],
+        [
+         9,
+         18,
+         ""
+        ],
+        [
+         18,
+         27,
+         ""
+        ],
+        [
+         27,
+         36,
+         ""
+        ],
+        [
+         36,
+         45,
+         ""
+        ],
+        [
+         45,
+         54,
+         ""
+        ],
+        [
+         54,
+         63,
+         ""
+        ],
+        [
+         63,
+         72,
+         ""
+        ],
+        [
+         72,
+         81,
+         ""
+        ]
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0,
+         9,
+         18,
+         27,
+         36,
+         45,
+         54,
+         63,
+         72,
+         81
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ],
+        "ring": [
+         45,
+         63,
+         81
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "45",
+         "59",
+         "63",
+         "81"
+        ],
+        "now": [
+         0,
+         2,
+         3
+        ],
+        "w": 4
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0,
+         9,
+         18,
+         27,
+         36,
+         45,
+         54,
+         63,
+         72,
+         81
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ],
+        "pts": [
+         [
+          59,
+          "59",
+          "r"
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "45",
+         "59",
+         "63",
+         "81"
+        ],
+        "now": [
+         1
+        ],
+        "w": 4
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 81,
+        "step": 9,
+        "lab": [
+         0,
+         9,
+         18,
+         27,
+         36,
+         45,
+         54,
+         63,
+         72,
+         81
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "+9"
+         ],
+         [
+          9,
+          18,
+          ""
+         ],
+         [
+          18,
+          27,
+          ""
+         ],
+         [
+          27,
+          36,
+          ""
+         ],
+         [
+          36,
+          45,
+          ""
+         ],
+         [
+          45,
+          54,
+          ""
+         ],
+         [
+          54,
+          63,
+          ""
+         ],
+         [
+          63,
+          72,
+          ""
+         ],
+         [
+          72,
+          81,
+          ""
+         ]
+        ],
+        "ring": [
+         45,
+         63,
+         81
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "a) 45",
+         "b) 59",
+         "c) 63",
+         "d) 81"
+        ],
+        "w": 4
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count in 9s to check each number.",
+    "ask": "Is 59 in the 9s count?",
+    "right": "a) 45, c) 63 and d) 81",
+    "mistake": "Circles 59: thinks a number with a 9 in it is a multiple of 9."
+   },
+   "materials": "9 linking cubes, 9 counters, 1 number track"
+  }
+ ]
+}

@@ -26,7 +26,7 @@
   {"n": 24, "say": "Let's match 3 numbers to arrows.", "ask": "Which arrow shows each number?", "look_for": {"right": "28 at C, 65 at A, 92 at B", "mistake": "Matches 28 to A: goes by letter order, not by place."}},
   {"n": 25, "say": "Let's check Dawood.", "ask": "Is Dawood right?", "look_for": {"right": "No. 59 is more than 50, so it is to the right.", "mistake": "Says yes: mixes up left and right on the line."}},
   {"n": 26, "say": "Let's find if 39 is before or after the middle.", "ask": "Is 39 before or after the middle?", "look_for": {"right": "Before. 39 is less than 50 (left of the midpoint).", "mistake": "Circles after: thinks 39 is big, so it goes past the middle."}},
-  {"n": 27, "say": "Let's find where 94 goes.", "ask": "Where does 94 go?", "look_for": {"right": "C. 94 is very close to 100.", "mistake": "Chooses B: thinks any big number goes near the middle."}},
-  {"n": 28, "say": "Let's check Asma.", "ask": "Is Asma right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks smaller numbers go on the right."}},
-  {"n": 29, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}}
+  {"n": 27, "say": "Let's find where 46 goes.", "ask": "Where does 46 go?", "look_for": {"right": "B. 46 is very close to 50.", "mistake": "Chooses A: thinks any number less than 50 goes near 0."}},
+  {"n": 28, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks bigger numbers go on the left."}},
+  {"n": 29, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "10, 30, 60, 80", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}}
  ]}

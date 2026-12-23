@@ -1,0 +1,36 @@
+{
+ "id": "K_1_less",
+ "module": "k_1_less",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Khalid says: “1 less than 7 is 8.” Circle True or False.\", svg=TRK([6, 7, 8], ring=(7,)), work=TF,\n             a=\"False. 1 less than 7 is 6. 8 is 1 more.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>8 is 1 more than 7. 1 less than 7 is 6. False.</p><h4>How to do it</h4><ol><li>Find 7.</li><li>Step back: 6.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Find 7. Step back 1. Is it 8?”</p><h4>ELL access</h4><p>Students say: “*1 less* is / the number before. | 1 less than 7 / is [6], not 8. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 less than 7 alone. Then ask, true or false, Khalid says 8?</p><h4>Watch for</h4><p>Circling True. Response: “Is 8 more or less than 7?”</p><h4>If stuck</h4><p>Reteach the prerequisite: more and less. Build towers of 7 and 8: which is taller?</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 7, &quot;color&quot;: &quot;green&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9, &quot;marker&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 7 cubes.</li><li>Lift 1 cube off.</li><li>Count the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 7}]\"></div><h5>Visual</h5><ol><li>Point to the track 6, 7, 8 on the slide.</li><li>Point to 7.</li><li>Point back 1 box.</li><li>Say the number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 6, &quot;to&quot;: 8, &quot;marker&quot;: 7}]\"></div><h5>Teacher words</h5><p>“8 is 1 more than 7. 1 less is 6. Khalid is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [6], &quot;marker&quot;: 7}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 6]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. 1 less than 7 is 6. 8 is 1 more.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [6], &quot;marker&quot;: 7}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 1 less than 7 equal to 8?",
+    "steps": [
+     "Find 7.",
+     "Step back 1: 6.",
+     "1 less than 7 is 6, not 8.",
+     "8 is 1 more than 7.",
+     "So circle False."
+    ],
+    "why": "1 less goes back to 6. 8 is 1 more, not 1 less.",
+    "say": [
+     "1 less than 7 is 6.",
+     "8 is 1 more.",
+     "Khalid is not right."
+    ],
+    "answer": "False. 1 less than 7 is 6."
+   },
+   "g3": {
+    "say": "Let's check Khalid.",
+    "ask": "Is Khalid right?",
+    "right": "False. 1 less than 7 is 6. 8 is 1 more.",
+    "mistake": "Thinks 1 less than 7 is 8."
+   },
+   "materials": "7 linking cubes"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G4_Thousandths_on_a_place_value_chart",
+ "module": "g4_thousandths_on_a_place_value_chart",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw counters to show 0.409.\", svg=pvd([\"\", \"\", \"\", \"\"], mode=\"blank\", cw=100), work=\"\",\n             a=\"4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;digits&quot;: &quot;0.409&quot;}]\"></div><h4>Introduce</h4><p>In this problem we draw counters for 0.409.</p><h4>Teaching point</h4><p>4 tenths, 0 hundredths, 9 thousandths: the hundredths column stays empty.</p><h4>How to do it</h4><ol><li>0.409 is 0 ones, 4 tenths, 0 hundredths, 9 thousandths.</li><li>Draw 4 counters in the tenths column.</li><li>Leave the hundredths column empty.</li><li>Draw 9 counters in the thousandths column.</li></ol><h4>Teacher words</h4><p>“What goes in the hundredths?”</p><h4>ELL access</h4><p>Students say: “The digit's *place* / gives its value. | [4] tenths counters, / [0] hundredths counters, / [9] thousandths counters.”</p><h4>Tier 2-3 access</h4><p>Smaller: draw 0.4 first. Then add 9 thousandths, with no hundredths.</p><h4>Watch for</h4><p>Drawing 9 hundredths. Response: “Which column is the 9 in?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;digits&quot;: &quot;0.409&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build it with counters (1, 0.1, 0.01, 0.001): 0 ones, 4 tenths, 0 hundredths, 9 thousandths.</li><li>An empty column gets a 0. Read the number: 0.409.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;digits&quot;: &quot;0.409&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 4 dots in tenths, none in hundredths, 9 in thousandths.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: &quot;0.4&quot;, &quot;to&quot;: &quot;0.41&quot;, &quot;step&quot;: 0.001, &quot;decimals&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.409&quot;]}]\"></div><h5>Teacher words</h5><p>“4 tenths, 0 hundredths, 9 thousandths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;digits&quot;: &quot;0.409&quot;}, {&quot;k&quot;: &quot;thousandgrid&quot;, &quot;shaded&quot;: 409}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: &quot;0.4&quot;, &quot;to&quot;: &quot;0.41&quot;, &quot;step&quot;: 0.001, &quot;decimals&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.409&quot;]}]\" data-meta=\"{&quot;thousandgrid&quot;: {&quot;name&quot;: &quot;Thousandths grid (decimal 1,000)&quot;, &quot;why&quot;: &quot;A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the counters that show 0.409.",
+    "steps": [
+     "Write 0.409 in a place value chart.",
+     "Tenths digit: draw that many counters. Write 0.1 on each.",
+     "The hundredths digit is 0: no counters there.",
+     "Thousandths digit: draw that many counters. Write 0.001 on each.",
+     "So draw 4 counters of 0.1, none of 0.01 and 9 counters of 0.001."
+    ],
+    "why": "Each digit tells how many counters go in its column: 4 tenths and 9 thousandths.",
+    "say": [
+     "The digit tells how many.",
+     "Write the value on each.",
+     "4 tenths and 9 thousandths."
+    ],
+    "answer": "0.409 is 4 tenths, 0 hundredths and 9 thousandths: 4 counters of 0.1 and 9 counters of 0.001."
+   },
+   "g3": {
+    "say": "Look at which column each digit is in.",
+    "ask": "How many counters go in each column?",
+    "right": "4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001",
+    "mistake": "Draws 9 hundredths, not 9 thousandths."
+   },
+   "materials": "13 place value counters"
+  }
+ ]
+}

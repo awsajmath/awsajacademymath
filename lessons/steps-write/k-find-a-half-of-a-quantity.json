@@ -418,5 +418,38 @@
     ["So circle Yes or No. Equal means the same number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Look at the 2 rows.",
+   "Count 1 row: 7.",
+   "Count the other row: 7. The rows are equal.",
+   "So half of 14 is 7."
+  ],
+  "why": "14 makes 2 equal rows of 7, and 1 row is half.",
+  "say": [
+   "2 rows of 7.",
+   "Each row is half.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 is 7."
+ },
+ "youdo-9": {
+  "goal": "We find: the whole that 9 is half of.",
+  "steps": [
+   "Both halves are 9. The whole is 9 + 9.",
+   "Draw 2 ten frames. Draw 9 dots in each.",
+   "Say 9. Count on 9 more: 10, 11, 12, 13, 14, 15, 16, 17, 18.",
+   "So 9 is half of 18."
+  ],
+  "why": "9 and 9 make 18, so 9 is 1 of 2 equal groups of 18.",
+  "say": [
+   "9 is half.",
+   "The whole is 2 groups of 9."
+  ],
+  "answer": "9 is half of 18.",
+  "pic": {"fp": "1ki1l1g", "first": true, "make": [["Put 9 counters on a ten frame. That is 1 half.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}]]}], ["The other half is the same. Put 9 on another ten frame.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}]], "see": [["Look at the 2 rows. Each row is 1 half. Each half is 9.", {"k": "own"}], ["Draw 9 dots in 2 ten frames.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}], ["Start at 9. Count on the 9 blue dots.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["t", "9, 10, 11, ...", "k", 28]]}], ["So write the whole.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of [?]", 36]]}]], "write": [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17", "18"], {"per": 9}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of {b:18}", 36]]}]},
+  "ask": "Find the missing number. // 9 is half of [18]."
  }
 }

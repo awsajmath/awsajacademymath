@@ -1,0 +1,269 @@
+{
+ "id": "K_Heavier_and_lighter",
+ "module": "k_heavier_and_lighter",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Circle all the words for the camel.\", svg=one(\"camel\"), work=WORDS, a=\"heavy, large\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;camel&quot;], &quot;right&quot;: [&quot;leaf&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we describe a camel.</p><h4>Teaching point</h4><p>A real camel is heavy and large; there are 2 words.</p><h4>How to do it</h4><ol><li>Read each word.</li><li>Is a camel heavy? Yes.</li><li>Is it large? Yes.</li><li>Circle both.</li></ol><h4>ELL access</h4><p>Students say: “I can circle *2 words*. | A camel is [heavy] / and [large].”</p><h4>Tier 2-3 access</h4><p>Fewer: ask 1 word at a time. Is a camel heavy? Is a camel large?</p><h4>Watch for</h4><p>Circling one word only. Response: “Check every word.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;camel&quot;], &quot;right&quot;: [&quot;leaf&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 4 word cards: heavy, light, large, small.</li><li>Think of a real camel.</li><li>Pick the cards that fit a real camel.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;groups&quot;: [&quot;fits the camel&quot;, &quot;does not fit&quot;], &quot;items&quot;: [&quot;heavy&quot;, &quot;light&quot;, &quot;large&quot;, &quot;small&quot;], &quot;k&quot;: &quot;sorter&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the camel on the slide.</li><li>Think of a real camel.</li><li>Read each word.</li><li>Circle the words that fit.</li></ol><h5>Teacher words</h5><p>“A real camel is heavy and large: 2 words fit.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;heavy&quot;, &quot;light&quot;, &quot;large&quot;, &quot;small&quot;], &quot;groups&quot;: [&quot;fits&quot;, &quot;does not fit&quot;]}, {&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;camel&quot;], &quot;right&quot;: [&quot;leaf&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;heavy&quot;, &quot;a&quot;: &quot;camel&quot;, &quot;b&quot;: &quot;leaf&quot;, &quot;h&quot;: 0, &quot;ask&quot;: &quot;words&quot;, &quot;size&quot;: [&quot;large&quot;]}}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;camel&quot;, &quot;len&quot;: 10, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;leaf&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;words&quot;, &quot;i&quot;: 0, &quot;rows&quot;: [[&quot;large&quot;, &quot;small&quot;], [&quot;heavy&quot;, &quot;light&quot;]], &quot;say&quot;: [&quot;Look at the size.&quot;, &quot;Now think of the mass. Which one is hard to lift?&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to all the words for the camel.&quot;, &quot;choices&quot;: [&quot;heavy&quot;, &quot;light&quot;, &quot;large&quot;, &quot;small&quot;], &quot;answers&quot;: [&quot;heavy&quot;, &quot;large&quot;], &quot;correct_when&quot;: &quot;Points to heavy, large&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;camel&quot;], &quot;right&quot;: [&quot;leaf&quot;]}, &quot;answer&quot;: &quot;heavy&quot;, &quot;pics&quot;: {&quot;heavy&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;30\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;88\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;88\\&quot; x2=\\&quot;66\\&quot; y2=\\&quot;88\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;14\\&quot; y1=\\&quot;44\\&quot; x2=\\&quot;86\\&quot; y2=\\&quot;16\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;8\\&quot; y=\\&quot;28\\&quot; width=\\&quot;20\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;72\\&quot; y=\\&quot;0\\&quot; width=\\&quot;20\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;light&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;30\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;88\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;88\\&quot; x2=\\&quot;66\\&quot; y2=\\&quot;88\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;14\\&quot; y1=\\&quot;16\\&quot; x2=\\&quot;86\\&quot; y2=\\&quot;44\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;8\\&quot; y=\\&quot;0\\&quot; width=\\&quot;20\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;72\\&quot; y=\\&quot;28\\&quot; width=\\&quot;20\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;small&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;56\\&quot; r=\\&quot;12\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: all the words for the camel.",
+    "steps": [
+     "Think of a real camel.",
+     "Is it heavy? Yes.",
+     "Is it large? Yes.",
+     "So circle heavy and large."
+    ],
+    "why": "A real camel is heavy and large. We can circle 2 words.",
+    "say": [
+     "I can circle 2 words.",
+     "The camel is heavy and large."
+    ],
+    "answer": "The camel is heavy and large.",
+    "pic": {
+     "make": [
+      [
+       "Look at a toy camel. Think of a real camel.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Stand next to a real camel. Could you lift it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+          "k"
+         ],
+         [
+          "line",
+          188,
+          106,
+          188,
+          128,
+          "k"
+         ],
+         [
+          "line",
+          188,
+          128,
+          181,
+          146,
+          "k"
+         ],
+         [
+          "line",
+          188,
+          128,
+          195,
+          146,
+          "k"
+         ],
+         [
+          "line",
+          188,
+          112,
+          177,
+          121,
+          "k"
+         ],
+         [
+          "line",
+          188,
+          112,
+          199,
+          121,
+          "k"
+         ],
+         [
+          "t",
+          188,
+          161,
+          "you",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         22,
+         222,
+         154
+        ]
+       }
+      ],
+      [
+       "Hold up the word cards that fit.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "heavy",
+          "light",
+          "large",
+          "small"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the camel. Think of a real camel.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Think: a real camel and you on a big scale. Which side goes down?",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "bal",
+           "camel",
+           "you",
+           -1
+          ],
+          [
+           "opt",
+           [
+            "heavy",
+            "light"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at you next to a real camel. Is the camel large or small?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0",
+           "k"
+          ],
+          [
+           "line",
+           188,
+           106,
+           188,
+           128,
+           "k"
+          ],
+          [
+           "line",
+           188,
+           128,
+           181,
+           146,
+           "k"
+          ],
+          [
+           "line",
+           188,
+           128,
+           195,
+           146,
+           "k"
+          ],
+          [
+           "line",
+           188,
+           112,
+           177,
+           121,
+           "k"
+          ],
+          [
+           "line",
+           188,
+           112,
+           199,
+           121,
+           "k"
+          ],
+          [
+           "t",
+           188,
+           161,
+           "you",
+           "k",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          22,
+          222,
+          154
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "large",
+            "small"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle all the words for the camel.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "heavy",
+            "light",
+            "large",
+            "small"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "e82ygi"
+    }
+   },
+   "g3": {
+    "say": "Let's describe a camel.",
+    "ask": "Which words fit the camel?",
+    "right": "heavy, large",
+    "mistake": "Circles one word only: misses that 2 words fit."
+   },
+   "materials": "1 set of word cards"
+  }
+ ]
+}

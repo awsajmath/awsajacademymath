@@ -26,7 +26,7 @@
   {"n": 24, "say": "Each bundle is worth 10.", "ask": "How many bundles are there?", "look_for": {"right": "No. 2 tens and 5 ones = 25 straws", "mistake": "Says Yes: counts 2 bundles and 5 straws as 7 tens."}},
   {"n": 25, "say": "4 boxes is 40, so find what is left to 68.", "ask": "What is 68 − 40?", "look_for": {"right": "2 more tens and 8 more ones = 28 candles", "mistake": "Writes 64, taking away 4 not 40."}},
   {"n": 26, "say": "Count the rods in tens.", "ask": "How many rods are there?", "look_for": {"right": "86 (8 tens and 6 ones)", "mistake": "Agrees with Dawood, counting each rod as 1."}},
-  {"n": 27, "say": "Count the bundles in tens.", "ask": "How many bundles are there?", "look_for": {"right": "5 tens 2 ones · 52", "mistake": "Writes 7, counting each bundle as 1."}},
-  {"n": 28, "say": "A bundle is 10 straws, so count the bundles in 10s.", "ask": "How many bundles are there?", "look_for": {"right": "3 tens 6 ones · 36", "mistake": "Writes 9, counting each bundle as 1."}},
-  {"n": 29, "say": "Find each ten first.", "ask": "How many tens are there?", "look_for": {"right": "4 tens 8 ones · 48", "mistake": "Writes 84, swapping tens and ones."}}
+  {"n": 27, "say": "Count the bundles in tens.", "ask": "How many bundles are there?", "look_for": {"right": "5 tens 4 ones · 54", "mistake": "Writes 9, counting each bundle as 1."}},
+  {"n": 28, "say": "A bundle is 10 straws, so count the bundles in 10s.", "ask": "How many bundles are there?", "look_for": {"right": "4 tens 3 ones · 43", "mistake": "Writes 7, counting each bundle as 1."}},
+  {"n": 29, "say": "Find each ten first.", "ask": "How many tens are there?", "look_for": {"right": "6 tens 5 ones · 65", "mistake": "Writes 56, mixing up tens and ones."}}
  ]}

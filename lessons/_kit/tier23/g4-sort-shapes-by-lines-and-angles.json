@@ -25,6 +25,7 @@
   "e18ad5c67a": "Fewer: find the shapes with 1 pair of parallel sides first. Then check their corners.",
   "82a723c319": "Fewer: check only A and B first. Then C and D.",
   "8fa794f804": "Give the start: 1 side and 2 right angles are drawn. Student finishes the shape.",
-  "bc2d033449": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "bc2d033449": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "aba95e927d": "Prerequisite first: ask, can lines that meet be parallel? Then look at the triangle."
  }
 }

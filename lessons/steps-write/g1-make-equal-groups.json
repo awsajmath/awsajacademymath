@@ -588,5 +588,22 @@
    ]
   },
   "fill": ["5", "3"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the rings: 4. There are 4 groups.",
+   "Count 1 ring: 10. Each group has 10.",
+   "The first number is the groups. The second is in each.",
+   "So there are 4 equal groups of 10."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the groups first.",
+   "Then how many in each.",
+   "4 equal groups of 10."
+  ],
+  "answer": "There are 4 equal groups of 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

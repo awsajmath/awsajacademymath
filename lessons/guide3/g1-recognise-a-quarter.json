@@ -26,5 +26,5 @@
   {"n": 24, "say": "Make the 4 parts the same size.", "ask": "How many lines do you draw?", "look_for": {"right": "2 lines (or 3 lines down): 4 equal parts, 1 colored.", "mistake": "Draws 4 lines and makes 5 parts."}},
   {"n": 25, "say": "Check the size of each part.", "ask": "Are the parts the same size?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Agrees with Laith because there are 4 parts."}},
   {"n": 26, "say": "The parts must be equal.", "ask": "Are the 4 parts the same size?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Says Yes because there are 4 parts."}},
-  {"n": 27, "say": "Count the parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "A. one fourth", "mistake": "Circles one half: thinks any 1 shaded part is a half."}}
+  {"n": 27, "say": "Count the parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "C. one fourth", "mistake": "Circles one half: thinks any 1 shaded part is a half."}}
  ]}

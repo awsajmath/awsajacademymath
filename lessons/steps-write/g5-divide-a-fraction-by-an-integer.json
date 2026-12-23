@@ -439,5 +439,22 @@
    ]
   },
   "fill": ["3", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 1/3 ÷ 4.",
+  "steps": [
+   "Draw a bar of 3 equal parts. Shade 1 part: 1/3.",
+   "1 part will not share into 4 equal groups. Split every part into 4.",
+   "1 share is 1 small part of the shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 3 × 4.",
+   "So 3 × 4 = 12 small parts, and 1 third ÷ 4 = 1/12."
+  ],
+  "why": "Splitting every part into 4 makes 12 equal parts in the whole. 1 share takes 1 small part of the shaded part.",
+  "say": [
+   "I split every part into 4.",
+   "3 × 4 = 12 small parts.",
+   "1 share is 1/12."
+  ],
+  "answer": "1 third ÷ 4 = 1/12."
  }
 }

@@ -552,5 +552,54 @@
    ]
   },
   "fill": ["12", "14"]
+ },
+ "youdo-10": {
+  "goal": "We decide: does the arrow point to 5?",
+  "steps": [
+   "Each mark is 1.",
+   "The arrow is 3 marks before 10.",
+   "Count back from 10: 9, 8, 7.",
+   "So circle False. It points to 7."
+  ],
+  "why": "The arrow is 3 back from 10, so it shows 7.",
+  "say": [
+   "Each mark is 1.",
+   "3 back from 10.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It points to 7.",
+  "pic": {"fp": "1dkcn8p", "make": [["Stand on 0 on a floor number line.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}], ["Walk to 5. Say each number.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, "5"]], "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""]]}], ["Look at the card. Is the red arrow at 5?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, "5"]]}]]], "see": [["Lulwa says the arrow points to 5. Look at the line.", {"k": "own", "crop": [-4, -34, 688, 180]}], ["Start at 0. Count each mark: 1, 2, 3 ...", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28]]}], ["Keep counting. Stop at 5.", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["path", "M221.6,46 Q248.2,-2 274.8,45 m0,1 l-13,-5 M274.8,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28]]}], ["Here is 5. Is the red arrow on it?", {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28], ["t", 340.0, 110, "5", "b", 28], ["path", "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0", "b"]]}], ["So circle True or False.", [{"k": "own", "crop": [-4, -34, 688, 180], "h": 150, "marks": [["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28], ["t", 278.8, 110, "4", "b", 28], ["t", 340.0, 110, "5", "b", 28], ["path", "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0", "b"]]}, {"k": "gk", "p": [["eq", "“The arrow points to 5.”", 34], ["opt", ["True", "False"]]]}]]], "write": [{"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14", "g"], ["path", "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14", "g"], ["path", "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14", "g"], ["t", 95.2, 110, "1", "b", 28], ["t", 156.4, 110, "2", "b", 28], ["t", 217.6, 110, "3", "b", 28]]}, {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14", "g"], ["path", "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14", "g"], ["path", "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14", "g"], ["t", 462.4, 110, "?", "b", 28]]}, {"k": "own", "crop": [-4, -34, 688, 180], "marks": [["path", "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14", "g"], ["path", "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14", "g"], ["path", "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14", "g"], ["t", 584.8, 110, "9", "b", 28], ["t", 523.6, 110, "8", "b", 28], ["t", 462.4, 110, "7", "b", 34]]}, [{"k": "own", "crop": [-4, -34, 688, 180], "h": 150, "marks": [["t", 95.2, 110, "1", "b", 30], ["t", 156.4, 110, "2", "b", 30], ["t", 217.6, 110, "3", "b", 30], ["t", 278.8, 110, "4", "b", 30], ["t", 340.0, 110, "5", "b", 30], ["t", 401.2, 110, "6", "b", 30], ["t", 462.4, 110, "7", "b", 30], ["path", "M435.4,110 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"]]}, {"k": "gk", "p": [["eq", "“The arrow points to 5.”", 34], ["opt", ["True", "False"]]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: the missing numbers. 10, 11, 12, ?, 14, 15, ?, 17, 18, ?, 20",
+  "steps": [
+   "Each mark is 1 more.",
+   "12, then 13.",
+   "15, then 16.",
+   "18, then 19.",
+   "So the missing numbers are 13, 16 and 19."
+  ],
+  "why": "Counting on in 1s: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.",
+  "say": [
+   "I count on 1 for each mark.",
+   "13, 16, 19."
+  ],
+  "answer": "The missing numbers are 13, 16 and 19."
+ },
+ "youdo-12": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow: 6 jumps.",
+   "So the arrow points to 16."
+  ],
+  "why": "16 is 6 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 16."
+  ],
+  "answer": "The arrow points to 16."
  }
 }

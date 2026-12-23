@@ -431,5 +431,22 @@
    ]
   },
   "fill": ["IV", "VI"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The short hand is halfway between X (10) and XI (11). It has gone past X (10).",
+   "10 o’clock: no. The long hand is not on 12.",
+   "Half past 10: yes.",
+   "So circle half past 10."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 10."
+  ],
+  "answer": "The time is half past 10. Circle half past 10."
  }
 }

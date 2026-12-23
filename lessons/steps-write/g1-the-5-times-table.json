@@ -422,5 +422,42 @@
    "That is 25 dirhams."
   ],
   "answer": "There are 25 dirhams. 5 × 5 = 25."
+ },
+ "youdo-8": {
+  "goal": "We decide: <, > or = for 5 × 9 and 6 × 5.",
+  "steps": [
+   "5 × 9 is the same as 9 × 5.",
+   "9 × 5 is 9 groups of 5.",
+   "6 × 5 is 6 groups of 5.",
+   "9 groups is more than 6 groups.",
+   "So 5 × 9 > 6 × 5. Circle >."
+  ],
+  "why": "9 fives is more than 6 fives: 45 is more than 30.",
+  "say": [
+   "5 × 9 is 9 × 5.",
+   "9 fives or 6 fives.",
+   "More groups of 5 is more.",
+   "5 × 9 > 6 × 5."
+  ],
+  "answer": "5 × 9 > 6 × 5.",
+  "ask": "Compare. 5 × 9 ? 6 × 5 {<|*>|=}",
+  "pic": {"fp": "3siggl", "first": true, "make": [["Make 9 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}], ["Next to it, make 6 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Which has more rows of 5?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}]], "see": [["Turn 5 × 9 around. It is the same as 9 × 5.", {"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}], ["9 × 5 is 9 groups of 5. 6 × 5 is 6 groups of 5.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Every group has 5. Which side has more groups?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["So circle <, > or =.", {"k": "gk", "p": [["cmp", "9 fives", "6 fives", 36], ["opt", ["<", ">", "="], {}]]}]], "write": [{"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups: more", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups", "k", 24]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "5 × 9", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 × 5", "k", 24]], {"gap": 60}]]}, {"k": "eq", "rows": ["5 × 9 > 6 × 5"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: ? = 12 × 5 and 45 = 5 × ?",
+  "steps": [
+   "Count in 5s, 12 times: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.",
+   "Count up in 5s to 45.",
+   "That is 9 jumps, so 9 fives make 45.",
+   "So 60 = 12 × 5 and 45 = 5 × 9."
+  ],
+  "why": "12 jumps of 5 land on 60. 9 jumps of 5 land on 45.",
+  "say": [
+   "Count in 5s 12 times: 60.",
+   "60 = 12 × 5.",
+   "9 jumps of 5 make 45.",
+   "45 = 5 × 9."
+  ],
+  "answer": "60 = 12 × 5 and 45 = 5 × 9."
  }
 }

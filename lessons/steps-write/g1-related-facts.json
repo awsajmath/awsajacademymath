@@ -425,5 +425,39 @@
   ],
   "answer": "6 + 3 = 9 and 60 + 30 = 90.",
   "keep": [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["eq", "6 + 3 = ?", 38]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 3, 0]}], ["eq", "60 + 30 = ?", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 ones + 3 ones = ? ones", 32], ["eq", "6 tens + 3 tens = ? tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 + 3 = {b:9}", 36], ["eq", "60 + 30 = {b:90}", 36]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Dana right that 50 + 20 = 700?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "5 tens + 2 tens = 7 tens.",
+   "Dana’s 700 is 7 hundreds. That is not 7 tens.",
+   "So circle No. 50 + 20 = 70."
+  ],
+  "why": "We count tens. 7 tens is 70, not 700.",
+  "say": [
+   "5 tens + 2 tens = 7 tens.",
+   "7 tens is 70."
+  ],
+  "answer": "No. 50 + 20 = 70.",
+  "ask": "Dana says: “If 5 + 2 = 7, then 50 + 20 = 700 because there are 2 zeros.” // Is Dana right? {Yes|*No}   50 + 20 = [70]",
+  "pic": {"fp": "1u2u9xb", "first": true, "make": [["Take 5 rods. This is 50.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 tens = 50"}]]}], ["Take 2 more rods. This is 20.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = 50"}], ["b10", 0, 2, 0, {"lab": "2 tens = 20"}]]]}], ["Push the rods together. Count them.", {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 2, 0]}], ["eq", "[?] tens", 36]]}]], "see": [["Start with the small fact. 5 and 2 make 7.", {"k": "gk", "p": [["cu", [[5, "r"], [2, "b"]], {}], ["eq", "{r:5} + {b:2} = 7", 36]]}], ["Now use tens. 5 tens and 2 tens make how many tens?", {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 2, 0]}], ["eq", "{r:5 tens} + {b:2 tens} = [?] tens", 34]]}], ["Dana says 700. That is 7 hundreds. Is it too big?", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "Dana: 700"}]]}], ["So count the rods in tens. Write the number. Circle Yes or No.", {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 2, 0]}], ["eq", "{r:50} + {b:20} = [?]", 36]]}]], "write": [{"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 2, 0, {"lab": "20"}]]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 2, 0]}], ["eq", "{r:5 tens} + {b:2 tens} = 7 tens", 34]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"a": [0, 2, 0], "lab": "7 tens"}], ["t", "is not", "k", 26], ["b10", 7, 0, 0, {"lab": "700"}]]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 2, 0]}], ["eq", "{r:50} + {b:20} = [70]", 36]]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: the missing number in both number sentences.",
+  "steps": [
+   "5 and 5 more make 10.",
+   "10 and 4 more make 14.",
+   "Add the 2 jumps: 5 + 4 = 9.",
+   "So 9 + 5 = 14 and 14 − 5 = 9."
+  ],
+  "why": "Both use the same 3 numbers: 9, 5 and 14.",
+  "say": [
+   "The same 3 numbers.",
+   "9, 5 and 14."
+  ],
+  "answer": "9 + 5 = 14 and 14 − 5 = 9.",
+  "ask": "Complete. Use the same 3 numbers. // [9] + 5 = 14     14 − 5 = [9]",
+  "pic": {"fp": "9mbggr", "first": true, "make": [["Put down 5 red counters.", {"k": "gk", "p": [["cu", [[5, "r"]], {}]]}], ["Add blue counters until you have 14. How many blue ones?", {"k": "gk", "p": [["cu", [[5, "r"]], {}], ["cu", [[9, "b"]], {"per": 10}]]}], ["Now take away the 5 red ones. How many are left?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 5}], ["cu", [[9, "b"]], {"per": 10}]]}]], "see": [["Start at 5. We want to land on 14.", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["Jump to 10 first. How big is the jump?", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+?", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["That jump is 5. Now jump from 10 to 14. How big?", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+?", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["So add the 2 jumps. Write the same number in both boxes.", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 0]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "[?] + 5 = 14", 36], ["eq", "14 − 5 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 1], [10, 14, "+4", 1]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "5 + 4 = [9]", 36]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 0]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "[9] + 5 = 14", 36], ["eq", "14 − 5 = [9]", 36]]}]}
  }
 }

@@ -1,0 +1,66 @@
+{
+ "id": "G4_10_100_1000_10000_100000_more_or_less",
+ "module": "g4_10_100_1000_10000_100000_more_or_less",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Khalid says: “100 less than 5,038 is 5,938.” Circle True or False. Explain.\", svg=pvchart([5038], cols=C4, hot=\"H\"),\n             work=TF + fr(\"100 less than 5,038 is {B}.\"), a=\"False. 4,938\",\n             notes=\"There are 0 hundreds. Exchange 1 thousand for 10 hundreds: 4 thousands, 9 hundreds left. 4,938.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;5038&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>5,038 has 0 hundreds. We exchange 1 thousand for 10 hundreds, then take 1: 4 thousands, 9 hundreds: 4,938.</p><h4>How to do it</h4><ol><li>Hundreds: 0. Cannot take 1.</li><li>Exchange 1 thousand for 10 hundreds.</li><li>Take 1 hundred: 9.</li><li>Write 4,938. Circle False.</li></ol><h4>Teacher words</h4><p>“Is Khalid's number less? How many hundreds are there?”</p><h4>ELL access</h4><p>Students say: “0 hundreds, so / I *exchange* 1 thousand / for 10 hundreds. | 100 less than 5,038 / is [4,938]. / Khalid is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 100 less than 1,000 is 900. Then 100 less than 5,038.</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Is 5,938 less than 5,038?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 thousand is 10 hundreds. Exchange 1 thousand counter for 10 hundreds counters.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;5038&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4900, &quot;to&quot;: 5100, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 5,038: 5 thousands, 0 hundreds, 3 tens, 8 ones.</li><li>No hundreds to take. Exchange 1 thousand for 10 hundreds.</li><li>Take 1 hundred: 4 thousands, 9 hundreds. Read 4,938.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;5038&quot;}]\"></div><h5>Visual</h5><ol><li>Number line 4,900 to 5,100 in 100s.</li><li>Mark 5,038. Jump back 100: 4,938.</li><li>5,938 is more, not less.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4900, &quot;to&quot;: 5100, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Less must be smaller. Is 5,938 smaller than 5,038?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;5038&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 5038, &quot;split&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4900, &quot;to&quot;: 5100, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 100 less than 5,038 equal to 5,938?",
+    "steps": [
+     "Hundreds: 0. We cannot take 1 hundred.",
+     "Exchange 1 thousand for 10 hundreds.",
+     "Take 1 hundred: 9 hundreds are left. 4 thousands are left.",
+     "Khalid did not exchange the thousand.",
+     "So circle False. 100 less than 5,038 is 4,938."
+    ],
+    "why": "With 0 hundreds we exchange 1 thousand, so the thousands go down to 4.",
+    "say": [
+     "0 hundreds.",
+     "I exchange 1 thousand.",
+     "100 less is 4,938."
+    ],
+    "answer": "False. 100 less than 5,038 is 4,938."
+   },
+   "g3": {
+    "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
+    "ask": "What is 100 less than 5,038?",
+    "right": "False. 4,938",
+    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
+   },
+   "materials": "26 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-4",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Which number is 1,000 more than 69,300? Circle it.\", work=mc([\"69,400\", \"79,300\", \"70,300\"]), a=\"c) 70,300\",\n             notes=\"Thousands: 9 + 1 = 10. Exchange: 10 thousands = 1 ten thousand. 70,300.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 68300, &quot;to&quot;: 71300, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we choose 1,000 more.</p><h4>Teaching point</h4><p>Thousands: 9 + 1 = 10, so exchange 10 thousands for 1 ten thousand: 70,300.</p><h4>How to do it</h4><ol><li>Thousands: 9.</li><li>Add 1: 10. Exchange.</li><li>Circle c) 70,300.</li></ol><h4>Teacher words</h4><p>“Which column does 1,000 live in? 9 thousands and 1 more?”</p><h4>ELL access</h4><p>Students say: “9 thousands and 1 thousand / make 10 thousands. / I *exchange* for 1 ten thousand. | 1,000 more than 69,300 / is [70,300]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only c) 70,300 and a) 69,400. Do 9,300 + 1,000 first.</p><h4>Watch for</h4><p>Circling a). Response: “a) is 100 more.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 in a column exchange for 1 in the next. Make 10 tens counters and exchange them for 1 hundred counter.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;69300&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 68300, &quot;to&quot;: 71300, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 69,300 with counters.</li><li>Add 1 thousand: 10 thousands.</li><li>Exchange 10 thousands for 1 ten thousand. Read 70,300.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;69300&quot;}]\"></div><h5>Visual</h5><ol><li>Number line 68,300 to 71,300 in 1,000s.</li><li>Mark 69,300. Jump 1,000: 70,300.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 68300, &quot;to&quot;: 71300, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“10 thousands make 1 ten thousand.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 68300, &quot;to&quot;: 71300, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 69300, &quot;split&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;69300&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 1,000 more than 69,300. Circle it.",
+    "steps": [
+     "Thousands: 9 + 1 = 10 thousands.",
+     "Exchange 10 thousands for 1 ten thousand.",
+     "Now 7 ten thousands, 0 thousands, 3 hundreds.",
+     "Look at a) 69,400, b) 79,300, c) 70,300.",
+     "So circle c) 70,300."
+    ],
+    "why": "10 thousands make 1 ten thousand, so the ten thousands and thousands both change.",
+    "say": [
+     "10 thousands make 1 ten thousand.",
+     "I exchange.",
+     "1,000 more is 70,300."
+    ],
+    "answer": "1,000 more than 69,300 is 70,300. Circle c."
+   },
+   "g3": {
+    "say": "1,000 lives in the thousands, and 9 thousands and 1 more make 10 thousands.",
+    "ask": "Which number is 1,000 more than 69,300?",
+    "right": "c) 70,300",
+    "mistake": "Picks a) 69,400: adds 100, not 1,000."
+   },
+   "materials": "20 place value counters, 1 place value chart"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "id": "G2_Add_lengths",
+ "module": "g2_add_lengths",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False for each one.\", work=tf_rows(\"40 mm + 10 cm = 50 cm\", \"1 m 70 cm + 30 cm = 2 m\"),\n a=\"False (40 mm = 4 cm, so 14 cm). True (70 cm + 30 cm = 100 cm = 1 m).\",\n notes=\"ASK: “Are the units the same?” Row 1: no, convert: 14 cm, so False. Row 2: 70 + 30 = 100 cm = 1 m, so 2 m: True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h4>Introduce</h4><p>In this problem we check if each sentence is true.</p><h4>Teaching point</h4><p>Row 1 is false (14 cm). Row 2 is true (1 m 70 cm + 30 cm = 2 m).</p><h4>How to do it</h4><ol><li>Row 1: 40 mm = 4 cm.</li><li>4 cm + 10 cm = 14 cm, not 50 cm. False.</li><li>Row 2: 70 cm + 30 cm = 100 cm = 1 m.</li><li>1 m + 1 m = 2 m. So row 1 is false and row 2 is true.</li></ol><h4>ELL access</h4><p>Students say: “I check the *units*. / 40 mm is 4 cm. / 70 and 30 make 100. | 4 + 10 = [14] cm: [false]. / 1 m 70 cm + 30 cm / = 2 m: [true].” Teach: True = right. False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: check the second one only. Give the fact: 70 + 30 = 100.</p><h4>Watch for</h4><p>Saying row 1 is true. Response: “Are the units the same?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a 40 mm strip and a 10 cm strip end to end on a ruler.</li><li>Read the total in cm.</li><li>Lay 1 m 70 cm and 30 cm of string end to end.</li><li>Measure the total length.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;end&quot;: 4, &quot;k&quot;: &quot;ruler&quot;, &quot;length&quot;: 15, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;, &quot;start&quot;: 0, &quot;unit&quot;: &quot;cm&quot;}]\"></div><h5>Visual</h5><ol><li>Write each length in cm.</li><li>Draw a bar with 2 parts for each row.</li><li>Add the parts.</li><li>Compare with the total on the slide.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Teacher words</h5><p>“Make the units the same, then check.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 1, &quot;label&quot;: &quot;m&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 200, &quot;step&quot;: 100, &quot;label&quot;: &quot;cm&quot;}, &quot;pairs&quot;: [[1, 100], [2, 200]]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Sentence&quot;, &quot;cols&quot;: [&quot;In the same unit&quot;, &quot;Answer&quot;], &quot;rows&quot;: [&quot;40 mm + 10 cm&quot;, &quot;1 m 70 cm + 30 cm&quot;], &quot;data&quot;: [[&quot;4 cm + 10 cm = 14 cm&quot;, &quot;False&quot;], [&quot;170 cm + 30 cm = 200 cm&quot;, &quot;True&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Sentence&quot;, &quot;In the same unit&quot;, &quot;Answer&quot;], &quot;rows&quot;: [[&quot;40 mm + 10 cm&quot;, &quot;4 cm + 10 cm = 14 cm@1&quot;, &quot;False@1&quot;], [&quot;1 m 70 cm + 30 cm&quot;, &quot;170 cm + 30 cm = 200 cm@2&quot;, &quot;True@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 1], &quot;say&quot;: [&quot;First change both lengths to {the same unit}.&quot;, &quot;40 mm = 4 cm. 4 + 10 = 14. It is 14 cm, not 50 cm: |False|.&quot;, &quot;1 m 70 cm = 170 cm. 170 + 30 = ~200 cm~.&quot;, &quot;200 cm is 2 m: [True]. The answers are [False, True]. // We can only add the same units. // Change the units *first*.&quot;], &quot;eq&quot;: [&quot;Answers:&quot;, &quot;False, True&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False (40 mm = 4 cm, so 14 cm). True (70 cm + 30 cm = 100 cm = 1 m).&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: True or False for each row.",
+    "steps": [
+     "Row 1: 40 mm = 4 cm. 4 cm and 10 cm make 14 cm, not 50 cm.",
+     "Row 2: 70 cm + 30 cm = 100 cm. That is 1 m.",
+     "1 m and 1 m make 2 m. Row 2 is right.",
+     "So circle False, then True."
+    ],
+    "why": "We change to the same unit first.",
+    "say": [
+     "40 mm is 4 cm.",
+     "100 cm is 1 m."
+    ],
+    "answer": "Row 1 is False: it is 14 cm. Row 2 is True.",
+    "ask": "Circle True or False for each one. // 40 mm + 10 cm = 50 cm {True|*False} // 1 m 70 cm + 30 cm = 2 m {*True|False}",
+    "pic": {
+     "fp": "1es2fim",
+     "first": true,
+     "make": [
+      [
+       "Row 1: cut a strip 40 mm long. How many cm is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          15,
+          {
+           "o": [
+            [
+             0,
+             4,
+             "40 mm"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a 10 cm strip next to it. How long are they together?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          15,
+          {
+           "o": [
+            [
+             0,
+             4,
+             "40 mm"
+            ],
+            [
+             4,
+             14,
+             "10 cm"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Row 2: put a 70 cm strip and a 30 cm strip in a line. Do they make 1 m?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              70,
+              "70 cm",
+              "b"
+             ],
+             [
+              30,
+              "30 cm",
+              "g"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Row 1: one length is in mm, one is in cm. Change mm to cm.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              4,
+              "40 mm",
+              "r"
+             ],
+             [
+              10,
+              "10 cm",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "?"
+          }
+         ],
+         [
+          "eq",
+          "10 mm = 1 cm",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "40 mm is 4 cm. Now add 10 cm.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              4,
+              "4 cm",
+              "r"
+             ],
+             [
+              10,
+              "10 cm",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "? cm"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Row 2: look for parts that make 100 cm.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              100,
+              "1 m",
+              "r"
+             ],
+             [
+              70,
+              "70 cm",
+              "b"
+             ],
+             [
+              30,
+              "30 cm",
+              "g"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "70 cm and 30 cm make 1 m. Add the other 1 m.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              100,
+              "1 m",
+              "r"
+             ],
+             [
+              100,
+              "1 m",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So compare each total with the card. Circle True or False.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              4,
+              "4 cm",
+              "r"
+             ],
+             [
+              10,
+              "10 cm",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "? cm"
+          }
+         ],
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              100,
+              "1 m",
+              "r"
+             ],
+             [
+              70,
+              "70 cm",
+              "b"
+             ],
+             [
+              30,
+              "30 cm",
+              "g"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "? m"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             4,
+             "4 cm",
+             "r"
+            ],
+            [
+             10,
+             "10 cm",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "14 cm"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             70,
+             "70 cm",
+             "b"
+            ],
+            [
+             30,
+             "30 cm",
+             "g"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "100 cm = 1 m"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             100,
+             "1 m",
+             "r"
+            ],
+            [
+             70,
+             "70 cm",
+             "b"
+            ],
+            [
+             30,
+             "30 cm",
+             "g"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "2 m"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             4,
+             "4 cm",
+             "r"
+            ],
+            [
+             10,
+             "10 cm",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "14 cm, not 50 cm"
+         }
+        ],
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             100,
+             "1 m",
+             "r"
+            ],
+            [
+             70,
+             "70 cm",
+             "b"
+            ],
+            [
+             30,
+             "30 cm",
+             "g"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "2 m"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Change mm to cm, or cm to m, before you add.",
+    "ask": "Is 40 mm + 10 cm = 50 cm true or false?",
+    "right": "False (14 cm). True (100 cm = 1 m).",
+    "mistake": "Circles True first: adds 40 and 10 without changing units."
+   },
+   "materials": "2 paper strips (4 cm, 10 cm), 1 ruler, 2 pieces of string (1 m 70 cm, 30 cm)"
+  }
+ ]
+}

@@ -556,5 +556,42 @@
     ["So find 5 parts of 4. Write how many girls there are.", [{"k": "own", "marks": [["path", "M109.6,76 H359.6 V130 H109.6 Z", "r"], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "h": 160}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the cups of flour for 18 cups of milk.",
+  "steps": [
+   "Bar model: 3 boxes for the milk, 4 boxes for the flour.",
+   "There are 18 cups of milk. 1 box: 18 ÷ 3 = 6. Write 6 in every box.",
+   "The cups of flour are 4 boxes.",
+   "So there are 4 × 6 = 24 cups of flour."
+  ],
+  "why": "All the boxes are the same size. Find 1 box first.",
+  "say": [
+   "18 cups fill 3 boxes.",
+   "1 box is 6.",
+   "24 cups of flour."
+  ],
+  "answer": "24 cups of flour",
+  "ask": "Milk : flour = 3 : 4. There are 18 cups of milk. Find the cups of flour. // [24] cups of flour",
+  "pic": {"fp": "1hajbpg", "first": true, "make": [["Take 18 cubes for the milk. Share them into 3 equal towers.", {"k": "arr", "r": 6, "c": 3, "as": "cube", "top": "milk"}], ["Make 4 towers of the same height for the flour. How many cubes are for the flour?", {"k": "arr", "r": 6, "c": 7, "as": "cube", "cuts": [3], "top": "milk: 3 towers    flour: 4 towers"}]], "see": [["Look at the bars. Milk has 3 boxes. Flour has 4 boxes. All the boxes are the same size.", {"k": "own", "marks": []}], ["18 cups of milk fill 3 boxes. Find 1 box: 18 ÷ 3 = ?", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "?", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "?", "y"]}]}], ["18 ÷ 3 = 6. Write 6 in every box. How much is in the 4 flour boxes?", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}], ["So write the cups of flour: 4 boxes of 6.", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"]}]}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "24"]]}]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: the ratio that is the same as 3 : 4.",
+  "steps": [
+   "The same ratio has both numbers times the same number.",
+   "3 × 2 = 6. Multiply the 4 by 2 too.",
+   "12 is 3 × 4, but 4 × 4 = 16, not 13. 4 : 5 and 5 : 6 only add.",
+   "So 4 × 2 = 8. Circle d) 6 : 8."
+  ],
+  "why": "2 groups of 3 : 4 have 6 and 8. Every group is still 3 : 4.",
+  "say": [
+   "Multiply both by 2.",
+   "6 : 8 matches 3 : 4."
+  ],
+  "answer": "d) 6 : 8 is the same as 3 : 4.",
+  "pic": {"fp": "uzrtpg", "make": [["Make 1 group: 3 red counters and 4 blue counters. That is 3 : 4.", {"k": "arr", "r": 7, "c": 1, "as": "dot", "rcuts": [3]}], ["Make 1 more group the same. The ratio is still 3 red for every 4 blue.", {"k": "arr", "r": 7, "c": 2, "as": "dot", "rcuts": [3]}], ["Count all the red. Count all the blue. Find your 2 numbers on the cards.", [{"k": "arr", "r": 7, "c": 2, "as": "dot", "rcuts": [3], "side": "? : ?"}, {"k": "cards", "items": ["a) 4 : 5", "b) 5 : 6", "c) 12 : 13", "d) 6 : 8"]}]]], "see": [["Make a table. 3 red go with 4 blue.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"]], "hr": [0]}], ["Make 2 groups. Multiply the 3 and the 4 by the same number.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["6", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}], ["Look at 4 : 5. It is 1 group and 1 red, 1 blue more. The extra part is not a full group.", {"k": "grp", "n": 2, "each": 1, "t": ["3 red, 4 blue", "1 red, 1 blue"], "as": "txt", "names": ["1 group", "not a group"]}], ["Look at 12 : 13. 12 red is 4 groups of 3. 4 groups of 4 blue is 16, not 13.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["12", "16"]], "hr": [1], "side": [[0, 1, "× 4"]]}], ["So write the blue for 6 red. Circle the ratio that matches.", [{"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["6", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "cards", "items": ["a) 4 : 5", "b) 5 : 6", "c) 12 : 13", "d) 6 : 8"]}]]]},
+  "fill": [
+   "8"
+  ]
  }
 }
