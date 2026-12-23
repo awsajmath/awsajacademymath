@@ -409,7 +409,8 @@
    "Say four hundred seventy."
   ],
   "answer": "400 + 70 and four hundred seventy.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 4, 7, 0, {"lab": "470"}], ["opt", ["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"], {}]]}]
  },
  "youdo-9": {
   "goal": "We decide: is three hundred four written 3004?",

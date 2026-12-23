@@ -219,7 +219,9 @@
    "25 is less than 52.",
    "4 tens is 40 ones."
   ],
-  "answer": "25 < 52 and 40 = 40."
+  "answer": "25 < 52 and 40 = 40.",
+  "keep": [{"k": "gk", "p": [["tbl", [["", "Tens", "Ones", "Number"], ["2 tens 5 ones", "2", "5", "25"], ["5 tens 2 ones", "5", "2", "52"]], {"hl": [[1, 3], [2, 3]]}]]}, {"k": "gk", "p": [["tbl", [["", "Tens", "Ones", "Number"], ["2 tens 5 ones", "2", "5", "25"], ["5 tens 2 ones", "5", "2", "52"]], {"hl": [[1, 1], [2, 1]]}], ["eq", "25 < 52", 38]]}, 2, {"k": "gk", "p": [["eq", "4 tens = 40", 38], ["eq", "40 ones = 40", 38]]}, {"k": "gk", "p": [["cmp", "2 tens 5 ones", "5 tens 2 ones", 28], ["cmp", "4 tens", "40 ones", 28]]}],
+  "fill": ["<", "="]
  },
  "warm-3": {
   "goal": "We find: the number the arrow is on.",

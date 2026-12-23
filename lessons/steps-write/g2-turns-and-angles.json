@@ -331,7 +331,9 @@
    "A full turn faces the same way.",
    "2 quarters make a half turn."
   ],
-  "answer": "True, True, False. 2 quarter turns make a half turn."
+  "answer": "True, True, False. 2 quarter turns make a half turn.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["turn", 0, 180, "2 quarter turns: half turn"], ["turn", 0, 270, "three-quarter turn"], {"gap": 40}]]}, {"k": "gk", "p": [["tbl", [["Sentence", "True or false"], ["4 quarter turns = 1 full turn", "?"], ["full turn: same way", "?"], ["2 quarter turns = three-quarter turn", "?"]], {}]]}],
+  "fill": ["True", "True", "False"]
  },
  "pre-2": {
   "goal": "We find: how many quarters make 1 whole circle.",

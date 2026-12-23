@@ -127,7 +127,8 @@
    "Horizontal: straight across.",
    "Vertical: up and down."
   ],
-  "answer": "One line goes straight across. One line goes straight up and down."
+  "answer": "One line goes straight across. One line goes straight up and down.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 6, 5, {"p": [[[[1, 4], [4, 4]], "r"], [[[5, 1], [5, 3]], "b"]], "d": [[1, 4, "r"], [4, 4, "r"], [5, 1, "b"], [5, 3, "b"]]}], ["row", ["t", "across", "r", 26], ["t", "up and down", "b", 26], {"gap": 40}]]}]
  },
  "wedo-2": {
   "goal": "We find: how to draw a horizontal line 4 squares long.",
@@ -142,7 +143,8 @@
    "Horizontal: straight across.",
    "Count 4 squares. Stop."
   ],
-  "answer": "The line goes straight across and is 4 squares long."
+  "answer": "The line goes straight across and is 4 squares long.",
+  "keep": [1, {"k": "gk", "p": [["grid", 7, 4, {"d": [[1, 2, "r"]], "a": [[1, 2, 3, 2]]}]]}, 2, {"k": "gk", "p": [["grid", 7, 4, {"p": [[[[1, 2], [5, 2]], "b"]], "d": [[1, 2, "b"], [5, 2, "b"]]}], ["t", "straight across, 4 squares", "b", 26]]}]
  },
  "youdo-2": {
   "goal": "We find: how to draw a vertical line 3 squares long.",
@@ -157,7 +159,8 @@
    "Vertical: up and down.",
    "Count 3 squares. Stop."
   ],
-  "answer": "The line goes straight up and down and is 3 squares long."
+  "answer": "The line goes straight up and down and is 3 squares long.",
+  "keep": [1, {"k": "gk", "p": [["grid", 5, 5, {"d": [[2, 1, "r"]], "a": [[2, 1, 2, 3]]}]]}, 2, {"k": "gk", "p": [["grid", 5, 5, {"p": [[[[2, 1], [2, 4]], "b"]], "d": [[2, 1, "b"], [2, 4, "b"]]}], ["t", "up and down, 3 squares", "b", 26]]}]
  },
  "pre-2": {
   "goal": "We decide: is this line straight?",

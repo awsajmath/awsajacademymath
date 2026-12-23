@@ -577,3 +577,44 @@ html.hm2-lock{overflow:hidden}
 .hm2-row:not(.start){container-type:inline-size}
 @container (max-width:1180px){.hm2-rcs,.hm2-rcs.n1,.hm2-rcs.n2{grid-template-columns:1fr}}
 @media (min-width:1101px) and (max-height:720px){.hm2-pb #maTiles button{min-height:112px!important;padding:10px 14px!important}.hm2-pb #maTiles button>span:first-child{font-size:42px!important}.hm2-pb #maStrands button{min-height:100px!important}.hm2-pb #maStrands button>svg{display:none}}
+/* S06 A (23 Dec): each group row's next assessment, one small line under the lesson ("Next assessment: REQUIRED Domain assessment · Wed 6 Jan · Paper") */
+.hm2-rnx{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;margin-top:4px;padding-top:4px;border-top:1.5px dashed #C9BFAE;font-size:14px;line-height:1.25;color:#1A1614;white-space:nowrap;min-width:0}
+.hm2-rnx .hm2-rnxk{flex:none;font-weight:600;color:#5A524A}
+.hm2-rnx .aw-tagw{flex:none;margin-right:0}
+.hm2-rnx .hm2-rnxt{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:0 4px}
+.hm2-rl .hm2-rnx .hm2-rnxt>b{display:block;flex:0 1 auto;min-width:0;font-size:14px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;-webkit-line-clamp:unset}
+.hm2-rnx .hm2-rnxs,.hm2-rnx .hm2-rnxd{flex:none;white-space:nowrap}
+.hm2-rnxp{flex:none;display:inline-flex;align-items:center;gap:3px;min-height:28px;padding:0 8px;border:1.5px solid #1A1614;border-radius:7px;background:#fff;color:#1A1614;font-weight:700;font-size:13px;text-decoration:none}
+.hm2-rnxp:hover{background:#FBF7EF}
+.hm2-rl{container-type:inline-size}
+@container (max-width:470px){.hm2-rnxw{display:none}}
+@container (max-width:330px){.hm2-rnxp,.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:1px}.hm2-rnx .hm2-rnxt{flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
+/* S07 A: an Intervention group's strand on the strand colour: a black short-name chip + "from Grade 2" */
+.hm2-rn .hm2-rstr{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;white-space:nowrap}
+.hm2-rstr i{font-style:normal;background:#1A1614;color:#fff;border-radius:4px;padding:1px 6px 2px;font-size:12.5px;font-weight:800;letter-spacing:.02em}
+/* S04 A (23 Dec): one counter. A bracket over set-up steps 1 to 4 on Your path; steps 5 and 6 dashed, "after set-up" */
+.hm2-pbw{min-width:0}
+.hm2-pbr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:0 0 4px}
+.hm2-pbr span{position:relative;height:16px;border:2px solid #F6C96A;border-bottom:0;border-radius:6px 6px 0 0;margin:6px 10px 0;text-align:center}
+.hm2-pbr span.su{grid-column:1/5}
+.hm2-pbr span.af{grid-column:5/7;border-color:#8A7F6D;border-style:dashed}
+.hm2-pbr em{position:relative;top:-10px;display:inline-block;padding:0 8px;background:#1A1614;font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6C96A;line-height:1.2}
+.hm2-pbr span.af em{color:#BDB3A3}
+.hm2-pathbar li.after i{border-style:dashed}
+.hm2-pathbar li.after small.hm2-aft{color:#BDB3A3;font-size:12px}
+@media (max-width:700px){.hm2-pbr{display:none}}
+/* S05 A (23 Dec): "How to read the results" in 3 small steps + the teacher-judgement note */
+.hm2-read{display:flex;flex-direction:column;gap:6px}
+.hm2-readh{font-size:17px;font-weight:800}
+.hm2-read3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative}
+.hm2-read3 li{position:relative;background:#fff;border:2px solid #1A1614;border-radius:10px;padding:7px 10px 8px;display:flex;flex-direction:column;gap:3px}
+.hm2-read3 li+li::before{content:"\203A";position:absolute;left:-14px;top:50%;transform:translateY(-50%);font-weight:800;font-size:18px;color:#1A1614}
+.hm2-read3 li.stop{background:#FFF6DD;border-color:#E0A526}
+.hm2-readn{display:flex;align-items:center;gap:6px}
+.hm2-readn i{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #1A1614;font:800 12px/1 "JetBrains Mono",monospace;font-style:normal}
+.hm2-read3 li.stop .hm2-readn i{background:#F6C96A}
+.hm2-readn b{font-size:15.5px;font-weight:800;line-height:1.2}
+.hm2-read3 small{font-size:14px;line-height:1.3;color:#3A332D}
+.hm2-judge{margin:0;background:#FBF7EF;border-left:5px solid #E0A526;border-radius:6px;padding:7px 10px;font-size:14.5px;line-height:1.4;color:#3A332D}
+.hm2-guide>.hm2-judge{margin-bottom:10px}
+@media (max-width:900px){.hm2-read3{grid-template-columns:1fr}.hm2-read3 li+li::before{display:none}}

@@ -712,7 +712,8 @@
     // a picture's own labels ("6 7 8 9 10 +1 +1") run into the words ("+1" + "7 + 3 =" reads as 17 + 3)
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
-    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
+    // (nor are the steps and the work block of a Mastery Practice problem: mastery.js)
+    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     // the slide's color bar (I Do, the lesson's title) is not the problem's words
     [...c.children].forEach(x => { if (x.classList.contains('bar')) x.remove(); });
     if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());

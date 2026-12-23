@@ -1,0 +1,435 @@
+{
+ "warm-0": {
+  "goal": "We find: the number after 5, 6, 7.",
+  "steps": [
+   "Point and say: 5, 6, 7.",
+   "Step 1 more. What is next?",
+   "So the next number is 8."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "5, 6, 7, 8.",
+   "8 is next."
+  ],
+  "answer": "The next number is 8.",
+  "pic": {
+   "fp": "12gz9qr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -36, 352, 126]},
+    {"k": "own", "crop": [-6, -36, 352, 126], "marks": [["path", "M40 -2Q80.0 -44 120 -2M118.3 -9.8L120 -2L112.3 -4.1", "o"], ["path", "M128 -2Q168.0 -44 208 -2M206.3 -9.8L208 -2L200.3 -4.1", "o"], ["path", "M216 -2Q256.0 -44 296 -2M294.3 -9.8L296 -2L288.3 -4.1", "o"]]},
+    {"k": "own", "crop": [-6, -36, 352, 126], "marks": [["path", "M40 -2Q80.0 -44 120 -2M118.3 -9.8L120 -2L112.3 -4.1", "o"], ["path", "M128 -2Q168.0 -44 208 -2M206.3 -9.8L208 -2L200.3 -4.1", "o"], ["path", "M216 -2Q256.0 -44 296 -2M294.3 -9.8L296 -2L288.3 -4.1", "o"], ["fill", 274, 14, 56, 56, "w"], ["t", 302, 44, "8", "b", 84]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the shorter ribbon.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "They start together. Which one ends first?",
+   "So the blue ribbon is shorter. Circle it."
+  ],
+  "why": "The shorter ribbon ends first.",
+  "say": [
+   "They start together.",
+   "The blue one ends first."
+  ],
+  "answer": "The blue ribbon is shorter.",
+  "pic": {
+   "fp": "xgtio2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -12, 312, 110]},
+    {"k": "own", "crop": [-6, -12, 312, 110], "marks": [["line", 10, -6, 10, 92, "g"], ["oval", 274, -3, 24, 40], ["oval", 154, 49, 24, 40]]},
+    {"k": "own", "crop": [-6, -12, 312, 110], "marks": [["path", "M16 48h148a14 14 0 0 1 14 14v14a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-14a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the brick and the feather.",
+   "Look at each side. Which is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "This side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 383, 226]},
+    {"k": "own", "crop": [-10, -10, 383, 226], "marks": [["oval", 0, 146, 148, 34], ["oval", 215, 103, 148, 34]]},
+    {"k": "own", "crop": [-10, -10, 383, 226], "marks": [["path", "M11 108h126a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-126a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Point and say: star, ball, star, ball.",
+   "Star, ball comes again. What is next?",
+   "So the star is next. Circle it."
+  ],
+  "why": "The pattern goes star, ball again and again.",
+  "say": [
+   "Star, ball, star, ball.",
+   "Next is the star."
+  ],
+  "answer": "The star (B) comes next.",
+  "pic": {
+   "fp": "irpe5i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 478, 204]},
+    {"k": "own", "crop": [-10, -10, 478, 204], "marks": [["ring", 43, -2, 142, 72], ["ring", 188, -2, 142, 72]]},
+    {"k": "own", "crop": [-10, -10, 478, 204], "marks": [["ring", 43, -2, 142, 72], ["ring", 188, -2, 142, 72], ["fill", 350, 8, 56, 54, "w"], ["paint", "M378.0 9.0L384.9 27.5L404.6 28.3L389.2 40.6L394.5 59.7L378.0 48.8L361.5 59.7L366.8 40.6L351.4 28.3L371.1 27.5Z", "y", 1], ["path", "M217 89h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Look at the tops. Which is a circle?",
+   "So this shape is the cylinder. Circle it."
+  ],
+  "why": "A cylinder has a flat circle on top and one at the bottom.",
+  "say": [
+   "The top is a flat circle.",
+   "It is a cylinder."
+  ],
+  "answer": "The cylinder is on the right.",
+  "pic": {
+   "fp": "2rdbrn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 298, 178]},
+    {"k": "own", "crop": [-10, -10, 298, 178], "marks": [["oval", 45, 14, 28, 28], ["oval", 170, 9, 98, 42]]},
+    {"k": "own", "crop": [-10, -10, 298, 178], "marks": [["path", "M180 4h78a14 14 0 0 1 14 14v121a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-121a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape with square faces.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Trace each one. Which has a square?",
+   "So the cube has square faces. Circle it."
+  ],
+  "why": "A face is a flat side. All the faces of a cube are squares.",
+  "say": [
+   "I see a flat square.",
+   "It is a cube."
+  ],
+  "answer": "The cube has square faces.",
+  "pic": {
+   "fp": "1uc5gzo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 304, 134]},
+    {"k": "own", "crop": [-8, -8, 304, 134], "marks": [["oval", 12, 12, 94, 94, "g"], ["path", "M186.3 91.3L238.7 103.6L238.7 46.3L186.3 34.0Z", "g"], ["path", "M187.6 90.2L237.4 101.9L237.4 47.4L187.6 35.8Z", "g"]]},
+    {"k": "own", "crop": [-8, -8, 304, 134], "marks": [["path", "M191 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what is the same.",
+  "steps": [
+   "Look at the tin and the cylinder.",
+   "Touch the tops. What shape are they?",
+   "They are circles. Now trace the sides.",
+   "So the tin is a cylinder."
+  ],
+  "why": "Both have a curved side and flat circles.",
+  "say": [
+   "The side is curved.",
+   "The ends are circles.",
+   "The tin is a cylinder."
+  ],
+  "answer": "The tin is a cylinder. It has a curved side and circle faces.",
+  "pic": {
+   "fp": "y0hxcm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 394, 299]},
+    {"k": "own", "crop": [-10, -10, 394, 299], "marks": [["oval", 1.5, 1.6000000000000014, 126, 46], ["oval", 220.39999999999998, 14.399999999999999, 142, 52]]},
+    {"k": "own", "crop": [-10, -10, 394, 299], "marks": [["oval", 1.5, 1.6000000000000014, 126, 46], ["oval", 220.39999999999998, 14.399999999999999, 142, 52], ["path", "M4 26V212A60.5 20.6 0 0 0 125 212V26", "o"], ["path", "M223 42V196A68.4 23.3 0 0 0 359.8 196V42", "o"]]},
+    {"k": "own", "crop": [-10, -10, 394, 299], "marks": [["path", "M9 -3h111a14 14 0 0 1 14 14v214a14 14 0 0 1 -14 14h-111a14 14 0 0 1 -14 -14v-214a14 14 0 0 1 14 -14Z", "b"], ["line", 136, 130, 218, 130, "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what is the same.",
+  "steps": [
+   "Look at the box and the cube.",
+   "Trace the front. What shape is it?",
+   "It is a square. Now trace the top.",
+   "So the box is a cube."
+  ],
+  "why": "All the faces of a cube are squares.",
+  "say": [
+   "The faces are flat.",
+   "They are all squares.",
+   "The box is a cube."
+  ],
+  "answer": "The box is a cube. Its faces are all squares.",
+  "pic": {
+   "fp": "y0hxcm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 480, 281]},
+    {"k": "own", "crop": [-10, -10, 480, 281], "marks": [["path", "M14.0 163.4L102.1 184.0L102.1 87.6L14.0 67.0Z", "g"], ["path", "M16.2 161.5L99.9 181.1L99.9 89.5L16.2 69.9Z", "g"], ["path", "M265.0 177.9L376.6 204.0L376.6 81.9L265.0 55.8Z", "g"], ["path", "M267.8 175.5L373.8 200.3L373.8 84.3L267.8 59.5Z", "g"]]},
+    {"k": "own", "crop": [-10, -10, 480, 281], "marks": [["path", "M14.0 163.4L102.1 184.0L102.1 87.6L14.0 67.0Z", "g"], ["path", "M16.2 161.5L99.9 181.1L99.9 89.5L16.2 69.9Z", "g"], ["path", "M265.0 177.9L376.6 204.0L376.6 81.9L265.0 55.8Z", "g"], ["path", "M267.8 175.5L373.8 200.3L373.8 84.3L267.8 59.5Z", "g"], ["path", "M69.1 34.0L157.2 54.6L102.1 87.6L14.0 67.0Z", "g"], ["path", "M69.9 35.3L153.6 54.9L101.3 86.3L17.6 66.7Z", "g"], ["path", "M334.8 14.0L446.4 40.1L376.6 81.9L265.0 55.8Z", "g"], ["path", "M335.8 15.7L441.9 40.5L375.6 80.2L269.5 55.4Z", "g"]]},
+    {"k": "own", "crop": [-10, -10, 480, 281], "marks": [["path", "M19 25h133a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-133a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"], ["line", 168, 120, 262, 120, "b"]]}
+   ]
+  },
+  "note": "A long box, like a cereal box, has rectangle faces. It is a cuboid, not a cube."
+ },
+ "wedo-0": {
+  "goal": "We find: the cylinders and the spheres on the shelf.",
+  "steps": [
+   "Look at the things on the shelf.",
+   "Find circle tops. Those are cylinders.",
+   "Find round things. Those are spheres.",
+   "So I see 2 cylinders and 2 spheres."
+  ],
+  "why": "A cylinder has circle ends. A sphere is round all over.",
+  "say": [
+   "The tin is a cylinder.",
+   "The drum is a cylinder.",
+   "The ball is a sphere.",
+   "The orange is a sphere."
+  ],
+  "answer": "The tin and the drum are cylinders. The ball and the orange are spheres.",
+  "pic": {
+   "fp": "q4svpc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 648, 304]},
+    {"k": "own", "crop": [-4, -4, 648, 304], "marks": [["oval", 30.299999999999997, 6.399999999999999, 66, 26], ["oval", 30.5, 157, 116, 44]]},
+    {"k": "own", "crop": [-4, -4, 648, 304], "marks": [["oval", 118, 9, 119.6, 119.6], ["oval", 178, 163, 106, 106]]},
+    {"k": "own", "crop": [-4, -4, 648, 304], "marks": [["path", "M40 2h47a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-47a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "b"], ["path", "M41 154h94a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"], ["oval", 118, 9, 119.6, 119.6, "b"], ["oval", 178, 163, 106, 106, "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how we know the ball is a sphere.",
+  "steps": [
+   "Look at the ball and the sphere.",
+   "Trace round each. Any corners?",
+   "So the ball is a sphere, round all over."
+  ],
+  "why": "A sphere is round all over. It has no corners.",
+  "say": [
+   "No corners. No flat part.",
+   "It is round all over.",
+   "The ball is a sphere."
+  ],
+  "answer": "The ball is a sphere because it is round all over.",
+  "pic": {
+   "fp": "ff6ca8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 478, 281]},
+    {"k": "own", "crop": [-10, -10, 478, 281], "marks": [["oval", 1, 30, 158, 158, "g"], ["oval", 251, 11, 196, 196, "g"]]},
+    {"k": "own", "crop": [-10, -10, 478, 281], "marks": [["oval", -4, 25, 168, 168, "b"], ["line", 166, 109, 252, 109, "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how we know the party hat is a cone.",
+  "steps": [
+   "Look at the party hat and the cone.",
+   "Touch the tops. Is there a point?",
+   "Yes, a point. Is the bottom round?",
+   "So the party hat is a cone."
+  ],
+  "why": "A cone has a point and a round bottom.",
+  "say": [
+   "It has a point.",
+   "The bottom is a circle.",
+   "The hat is a cone."
+  ],
+  "answer": "The party hat is a cone. It has a point and a circle face.",
+  "pic": {
+   "fp": "jkzw3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 450, 278]},
+    {"k": "own", "crop": [-10, -10, 450, 278], "marks": [["oval", 65.2, 18, 32, 32], ["oval", 319.8, 4, 32, 32]]},
+    {"k": "own", "crop": [-10, -10, 450, 278], "marks": [["oval", 65.2, 18, 32, 32], ["oval", 319.8, 4, 32, 32], ["path", "M14 164.5A67.2 21.5 0 0 0 148.4 164.5", "o"], ["path", "M256 175.5A79.8 25.5 0 0 0 415.6 175.5", "o"]]},
+    {"k": "own", "crop": [-10, -10, 450, 278], "marks": [["path", "M18 19h126a14 14 0 0 1 14 14v148a14 14 0 0 1 -14 14h-126a14 14 0 0 1 -14 -14v-148a14 14 0 0 1 14 -14Z", "b"], ["line", 160, 110, 284, 110, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the cylinder in the castle.",
+  "steps": [
+   "Look at the castle and the cylinder.",
+   "Which part looks like the cylinder?",
+   "Not the bumps. Cross them out.",
+   "So the tall round part is the cylinder."
+  ],
+  "why": "A cylinder has a curved side. It has no bumps.",
+  "say": [
+   "The side is curved.",
+   "The bumps are different.",
+   "The tall part is a cylinder."
+  ],
+  "answer": "The tall round part of the castle is the cylinder. The bumps on top are not.",
+  "pic": {
+   "fp": "ffozo1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 382, 293]},
+    {"k": "own", "crop": [-10, -10, 382, 293], "marks": [["ring", -2, 38, 121, 23], ["ring", -2, 64, 121, 202]]},
+    {"k": "own", "crop": [-10, -10, 382, 293], "marks": [["x", 2, 40, 113, 24]]},
+    {"k": "own", "crop": [-10, -10, 382, 293], "marks": [["x", 2, 40, 113, 24], ["path", "M10 66h97a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "b"], ["line", 123, 150, 210, 150, "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the things that are spheres.",
+  "steps": [
+   "Look at the 4 things.",
+   "Cross out the things with flat parts.",
+   "So the ball and orange are spheres."
+  ],
+  "why": "A sphere is round all over. It has no flat part.",
+  "say": [
+   "It is round all over.",
+   "It is a sphere."
+  ],
+  "answer": "The ball and the orange are spheres.",
+  "pic": {
+   "fp": "1f8getb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 298, 280]},
+    {"k": "own", "crop": [-10, -10, 298, 280], "marks": [["x", 176, 2, 86, 114], ["x", 186, 146, 66, 112]]},
+    {"k": "own", "crop": [-10, -10, 298, 280], "marks": [["x", 176, 2, 86, 114], ["x", 186, 146, 66, 112], ["oval", 1, 1, 116, 116, "b"], ["oval", 9, 151, 100, 100, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the shape that goes with each thing.",
+  "steps": [
+   "Look at the drum. Which shape matches?",
+   "Join it to the cylinder. Now the hat.",
+   "Join it to the cone. Now the orange.",
+   "So the orange goes with the sphere."
+  ],
+  "why": "Match things that have the same shape.",
+  "say": [
+   "The drum is a cylinder.",
+   "The hat is a cone.",
+   "The orange is a sphere."
+  ],
+  "answer": "The drum goes with the cylinder, the hat with the cone, the orange with the sphere.",
+  "pic": {
+   "fp": "1ft0pwi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 438, 402], "marks": [["ring", 6, 1, 126, 118]]},
+    {"k": "own", "crop": [-10, -10, 438, 402], "marks": [["line", 156, 59, 262, 323, "b"], ["ring", 6, 137, 126, 106]]},
+    {"k": "own", "crop": [-10, -10, 438, 402], "marks": [["line", 156, 59, 262, 323, "b"], ["line", 156, 191, 262, 59, "b"], ["ring", 6, 272, 126, 102]]},
+    {"k": "own", "crop": [-10, -10, 438, 402], "marks": [["line", 156, 59, 262, 323, "b"], ["line", 156, 191, 262, 59, "b"], ["line", 156, 323, 262, 191, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 3 things.",
+   "Look at the tops. Which is a flat circle?",
+   "So the tin is a cylinder. Circle it."
+  ],
+  "why": "A cylinder has a curved side and flat circle ends.",
+  "say": [
+   "The top is a flat circle.",
+   "The tin is a cylinder."
+  ],
+  "answer": "The tin is the cylinder.",
+  "pic": {
+   "fp": "2rdbrn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 618, 178]},
+    {"k": "own", "crop": [-10, -10, 618, 178], "marks": [["oval", 49, 2, 60, 28], ["oval", 256, 2.6999999999999993, 86, 36], ["oval", 503, 6, 32, 28]]},
+    {"k": "own", "crop": [-10, -10, 618, 178], "marks": [["path", "M265 -2h68a14 14 0 0 1 14 14v133a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-133a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 3 things.",
+   "Look at the tops. Which is a circle?",
+   "So the drum is a cylinder. Circle it."
+  ],
+  "why": "A cylinder has a curved side and flat circle ends.",
+  "say": [
+   "The top is a circle.",
+   "The drum is a cylinder."
+  ],
+  "answer": "The drum is the cylinder.",
+  "pic": {
+   "fp": "2rdbrn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 430, 138]},
+    {"k": "own", "crop": [-10, -10, 430, 138], "marks": [["oval", 47, 4, 24, 24], ["oval", 151, 4.600000000000001, 108, 40], ["path", "M341.5 15.6L392.5 27.5L360.7 46.7L309.7 34.7Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 430, 138], "marks": [["path", "M160 0h90a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: something in our room that is a cuboid.",
+  "steps": [
+   "Look at this shape. It is a cuboid.",
+   "Find a long box in our room.",
+   "Draw the front. It is a rectangle.",
+   "So here is 1 way: a brick."
+  ],
+  "why": "A cuboid has flat faces, like a long box.",
+  "say": [
+   "It is a long box.",
+   "It has flat faces.",
+   "It is a cuboid."
+  ],
+  "answer": "A brick is a cuboid.",
+  "pic": {
+   "fp": "1gjzi7l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 396, 448], "marks": [["ring", 112, 2, 164, 110]]},
+    {"k": "own", "crop": [-4, -4, 396, 448], "marks": [["t", 194, 286, "?", "k", 44]]},
+    {"k": "own", "crop": [-4, -4, 396, 448], "marks": [["paint", "M70 240L260 276L260 386L70 350Z", "w", 1]]},
+    {"k": "own", "crop": [-4, -4, 396, 448], "marks": [["paint", "M70 240L130 196L320 232L260 276Z", "o", 1], ["paint", "M260 276L320 232L320 342L260 386Z", "r", 1], ["paint", "M70 240L260 276L260 386L70 350Z", "o", 1], ["t", 194, 414, "brick", "k", 24]]}
+   ]
+  },
+  "note": "Any long box is right: a book, a box, an eraser, a cupboard."
+ }
+}

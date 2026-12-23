@@ -333,7 +333,8 @@
    "Circle 1.62 and 1.9."
   ],
   "answer": "1.62 and 1.9 are between 1.5 and 2.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["nl", 1, 2.2, 0.1, {"j": [], "m": {"1.5": "r", "2": "r"}, "l": [1]}], ["t", "between 1.5 and 2", "k", 24]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "0", "5"], ["1", "4", "8"]], {"names": ["1.5", "1.05", "1.48"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["2", " ", " "], ["2", "1", " "]], {"names": ["2", "2.1"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "6", "2"], ["1", "9", " "]], {"names": ["1.5", "1.62", "1.9"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["nl", 1.4, 2.1, 0.1, {"j": [], "m": {"1.5": "r", "2": "r", "1.62": "b", "1.9": "b"}, "l": []}], ["opt", [["1.05", "dim"], ["1.62", "now"], ["2.1", "dim"], ["1.9", "now"], ["1.48", "dim"]], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: the names in order from fastest to slowest.",
@@ -349,7 +350,8 @@
    "Tenths, then hundredths.",
    "Amir, Omar, Huda, Sara."
   ],
-  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara."
+  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["1st", "2nd", "3rd", "4th"], ["Amir", "Omar", "Huda", "Sara"], ["12.07", "12.17", "12.70", "12.71"]], {"hl": [[1, 0], [1, 1], [1, 2], [1, 3]]}], ["row", ["t", "fastest", "k", 24], ["t", "→", "k", 34], ["t", "slowest", "k", 24], {"gap": 70}]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 0.9, 0.45, 0.3 in descending order?",
@@ -371,7 +373,7 @@
   "steps": [
    "The number must be greater than 1.25.",
    "It must be less than 1.4.",
-   "Try 1.3: 3 tenths is more than 2 and less than 4.",
+   "Look at the tenths. The number can have more than 2 tenths and less than 4 tenths.",
    "So write 1.3. Any number from 1.26 to 1.39 works."
   ],
   "why": "1.3 is greater than 1.25 and less than 1.4.",
@@ -380,7 +382,25 @@
    "Pick a number in between.",
    "Check both."
   ],
-  "answer": "Any number from 1.26 to 1.39, for example 1.3."
+  "answer": "Any number from 1.26 to 1.39, for example 1.3.",
+  "pic": {
+   "fp": "1po2ocg",
+   "first": true,
+   "see": [
+    ["Ascending means smallest first. Look at the numbers next to the box.", {"k": "gk", "p": [["opt", ["1.25", ["?", "now"], "1.4", "1.62"], {}]]}],
+    ["Your number is greater than 1.25. It is less than 1.4. Mark both on a line.", {"k": "gk", "p": [["nl", 1.2, 1.5, 0.01, {"m": {"1.25": "r", "1.4": "b"}, "l": [1.2, 1.5]}]]}],
+    ["Choose any mark between them. Read its number.", {"k": "gk", "p": [["nl", 1.2, 1.5, 0.01, {"m": {"1.25": "r", "1.4": "b"}, "l": [1.2, 1.5]}]]}],
+    ["Check it. Is it more than 1.25? Is it less than 1.4?", {"k": "gk", "p": [["eq", "{r:1.25} < [?] < {b:1.4}", 44]]}],
+    ["So write your number. Then tell how you know.", {"k": "gk", "p": [["opt", ["1.25", ["?", "now"], "1.4", "1.62"], {}]]}]
+   ],
+   "write": [
+    {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 0}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r"}, "l": [1.2, 1.5]}]]},
+    {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 2}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r"}, "l": [1.2, 1.5]}]]},
+    {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "2", "5"], ["1", "?", ""], ["1", "4", ""]], {"names": ["1.25", "?", "1.4"], "pt": 0, "hl": 1}]]},
+    {"k": "gk", "p": [["trk", ["1.25", "1.3", "1.4", "1.62"], {"now": 1}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r", "1.3": "b"}, "l": [1.2, 1.5]}], ["eq", "1.25 < {b:1.3} < 1.4", 32]]}
+   ]
+  },
+  "keep": [{"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 0}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r"}, "l": [1.2, 1.5]}]]}, {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 2}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r"}, "l": [1.2, 1.5]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "2", "5"], ["1", "?", ""], ["1", "4", ""]], {"names": ["1.25", "?", "1.4"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["trk", ["1.25", "1.3", "1.4", "1.62"], {"now": 1}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r", "1.3": "b"}, "l": [1.2, 1.5]}], ["eq", "1.25 < {b:1.3} < 1.4", 32]]}]
  },
  "warm-3": {
   "goal": "We find: 602 − 245 = .",

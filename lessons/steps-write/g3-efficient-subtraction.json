@@ -105,7 +105,8 @@
    "4 fourths fill the whole.",
    "4 fourths is 1 whole."
   ],
-  "answer": "4 fourths = 1 whole."
+  "answer": "4 fourths = 1 whole.",
+  "keep": [{"k": "gk", "p": [["fr", [[0, 4, "whole"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"], [1, 1, "1 whole", "g"]]], ["eq", "4 fourths = {b:1 whole}", 34]]}]
  },
  "wedo-1": {
   "goal": "We find: 5,900 − 1,652.",
@@ -121,7 +122,8 @@
    "The gap stays the same.",
    "It is 4,248."
   ],
-  "answer": "5,899 − 1,651 = 4,248."
+  "answer": "5,899 − 1,651 = 4,248.",
+  "keep": [{"k": "gk", "p": [["eq", "5,900 − 1 = {b:5,899}", 36], ["eq", "1,652 − 1 = {b:1,651}", 36]]}, {"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "__48", "hi": [0, 1], "heads": true}, {"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "4,248", "hi": [2, 3], "heads": true}, [{"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "4,248", "hi": [], "heads": true}, {"k": "gk", "p": [["eq", "5,899 − 1,651 = {b:4,248}", 34]]}]]
  },
  "wedo-2": {
   "goal": "We find: 7,385 − 1,999.",

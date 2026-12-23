@@ -318,16 +318,21 @@
  "warm-2": {
   "goal": "We find: 100 − 35 = ?",
   "steps": [
-   "Take away the tens: 100 − 30 = 70.",
-   "Take away the ones: 70 − 5 = 65.",
+   "Look at the ones: 0 − 5. There are not enough ones.",
+   "Exchange 1 hundred for 9 tens and 10 ones.",
+   "Take away the ones: 10 − 5 = 5.",
+   "Take away the tens: 9 − 3.",
    "So 100 − 35 = 65."
   ],
-  "why": "35 is 30 and 5. We take away both parts.",
+  "why": "1 hundred is 9 tens and 10 ones.",
   "say": [
-   "Take away the tens.",
+   "Exchange 1 hundred.",
+   "Take away the ones, then the tens.",
    "100 − 35 = 65."
   ],
-  "answer": "100 − 35 = 65."
+  "answer": "100 − 35 = 65.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "0"], ["", "3", "5"], ["", "", ""]], {"hl": 2, "names": ["100", "− 35", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "10"], ["", "3", "5"], ["", "", ""]], {"names": ["100", "− 35", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "10"], ["", "3", "5"], ["", "", "5"]], {"hl": 2, "names": ["100", "− 35", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "10"], ["", "3", "5"], ["", "?", "5"]], {"hl": 1, "names": ["100", "− 35", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "10"], ["", "3", "5"], ["", "?", "?"]], {"names": ["100", "− 35", "="]}]]}],
+  "fill": ["6", "5"]
  },
  "youdo-5": {
   "goal": "We decide: is QR 6 − QR 2 and 40 dh = QR 4 and 40 dh?",
@@ -351,10 +356,10 @@
  "youdo-7": {
   "goal": "We find: the difference between QR 5 and QR 4 and 85 dh.",
   "steps": [
-   "The amounts are close. Count on is quick.",
+   "The amounts are close. The gap is small.",
    "QR 5 is QR 4 and 100 dh.",
-   "85 dh + 15 dh = 100 dh.",
-   "So the difference is 15 dh. Circle count on."
+   "Jump from 85 dh to 100 dh. How many dirhams?",
+   "So circle count on. The difference is 15 dh."
   ],
   "why": "The gap is small, and it is quick to count on.",
   "say": [
@@ -362,7 +367,8 @@
    "Count on from 85 to 100.",
    "The difference is 15 dirhams."
   ],
-  "answer": "The difference is 15 dh. Count on, because the amounts are close."
+  "answer": "The difference is 15 dh. Count on, because the amounts are close.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["nl", 80, 105, 5, {"j": [[85, 100, "+15"]], "m": {"85": "r", "100": "b"}, "l": [80, 90, 95]}], ["eq", "85 dh + {b:15 dh} = 100 dh", 32], ["opt", ["count on", "count back"], {}]]}]
  },
  "warm-1": {
   "goal": "We find: how much money there is.",

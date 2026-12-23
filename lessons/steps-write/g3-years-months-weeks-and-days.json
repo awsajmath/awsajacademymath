@@ -77,7 +77,8 @@
    "1 week < 8 days.",
    "12 months = 1 year."
   ],
-  "answer": "1 week < 8 days. 12 months = 1 year."
+  "answer": "1 week < 8 days. 12 months = 1 year.",
+  "keep": [{"k": "gk", "p": [["cmp", "7 days", "8 days"], ["col", ["cu", [[7, "r"]]], ["cu", [[8, "b"]]]]]}, {"k": "gk", "p": [["cmp", "12 months", "12 months"], ["col", ["cu", [[12, "r"]], {"per": 12}], ["cu", [[12, "b"]], {"per": 12}]]]}, {"k": "gk", "p": [["eq", "1 week {b:<} 8 days", 38], ["t", "7 days is less than 8 days", "n", 24], ["eq", "12 months {b:=} 1 year", 38], ["t", "1 year is 12 months", "n", 24]]}]
  },
  "wedo-1": {
   "goal": "We find: the date of the third Friday in September.",
@@ -132,7 +133,8 @@
    "Months have different days.",
    "May and July have 31."
   ],
-  "answer": "May and July have 31 days."
+  "answer": "May and July have 31 days.",
+  "keep": [{"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "?", "?", "?"]], {"hl": [[1, 0]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "?", "?"]], {"hl": [[1, 1]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "30 days", "?"]], {"hl": [[1, 2]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "30 days", "31 days"]], {"hl": [[1, 3]]}]]}, {"k": "gk", "p": [["t", "30 days: April, June", "n", 28], ["t", "31 days: May, July", "b", 28], ["opt", ["April", "May", "June", "July"], {"per": 4}]]}]
  },
  "wedo-3": {
   "goal": "We find: 2 weeks and 3 days in days.",

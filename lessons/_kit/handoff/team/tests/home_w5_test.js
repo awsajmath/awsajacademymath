@@ -102,12 +102,12 @@ async function ctxWith(b, groups, setup) {
   const C = await q.evaluate(() => { const c = document.querySelector('[data-hm2-class]');
     return { head: (document.querySelector('#hm2Groups h2') || {}).textContent, name: c.querySelector('.hm2-ah b').textContent, today: !!document.getElementById('maToday'),
       step: c.querySelector('.hm2-apk .gold').textContent, todo: !!c.querySelector('.hm2-dots i.todo'), lesson: (c.querySelector('[data-hm2-lesson]') || {}).textContent || '',
-      btns: [...c.querySelectorAll('[data-hm2-today] a, [data-hm2-today] button')].map(e => e.textContent.trim()), req: c.querySelectorAll('[data-hm2-up] [data-aw-req]').length,
+      btns: [...c.querySelectorAll('[data-hm2-today] a, [data-hm2-today] button')].map(e => e.textContent.trim()), req: c.querySelectorAll('[data-hm2-up] [data-aw-req]').length, req1: (c.querySelector('[data-hm2-up] [data-aw-req]') || {}).dataset, sug: c.querySelectorAll('[data-hm2-up] [data-aw-sug] [data-aw-req="0"]').length,
       pack: !!c.querySelector('[data-hm2-pack] summary'), mk: !!c.querySelector('[data-act=makegroups]'), slot: !!document.querySelector('[data-hm2-slot]') }; });
-  ok(C.head === 'Your class today' && C.name === 'Your class (no groups yet)' && !C.today, 'R08: "Your class today" with "Your class (no groups yet)", no old Today card: ' + JSON.stringify([C.head, C.name, C.today]));
+  ok(C.head === 'Your class' && C.name === 'Your class (no groups yet)' && !C.today, 'R08 + S06: "Your class" with "Your class (no groups yet)", no old Today card: ' + JSON.stringify([C.head, C.name, C.today]));
   ok(C.step === 'Step 4 of 6' && C.todo, 'R08: the class card has Your path (step 4 of 6, step 3 to do)');
   ok(C.lesson && C.btns.some(t => /PDF/.test(t)) && C.btns.some(t => /Slides/.test(t)), 'R08: next lesson with PDF and Slides: ' + C.lesson + ' ' + C.btns.join(','));
-  ok(C.req === 1, 'R08: Upcoming assessment with its tag');
+  ok(C.req >= 1 && C.req === 1 + C.sug && C.req1 && C.req1.awReq === '1', 'R08 + S02: Upcoming assessment with its tag, the REQUIRED one on top (and at most the suggested line under it): ' + C.req + '/' + C.sug);
   ok(C.pack && C.mk && C.slot, 'R08: Print today\'s pack (folded), Make groups button and the empty slot');
   await q.click('[data-hm2-pack] summary'); await q.waitForTimeout(300);
   ok(await q.evaluate(() => !!document.querySelector('[data-hm2-pack] [data-act=printpack]')), 'R08: Print today\'s pack opens on the card');

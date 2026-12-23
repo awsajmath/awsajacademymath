@@ -237,7 +237,8 @@
    "Half a liter is 500 mL.",
    "Half a liter < 600 mL."
   ],
-  "answer": "Half a liter < 600 mL, because half a liter is 500 mL."
+  "answer": "Half a liter < 600 mL, because half a liter is 500 mL.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1, "500 mL", "r"], [1, "500 mL", "k"]]]], {"top": "1 L = 1,000 mL"}], ["t", "half a liter = 500 mL", "k", 24]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}], ["cmp", "half a liter", "600 mL"]]}]
  },
  "exit-1": {
   "goal": "We decide: which is more, half a liter or 400 mL?",
@@ -298,7 +299,8 @@
    "Same units first.",
    "1 L is 1,000 mL."
   ],
-  "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL."
+  "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"], [1000, "1,000 mL", "b"]]]], {"top": "2 L"}], ["eq", "2 L = 2,000 mL", 32]]}, {"k": "gk", "p": [["bar", [["4 L", [[1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"]]], ["400 mL", [[400, "400", "r"]]]], {}], ["eq", "4,000 mL > 400 mL", 32]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "2 L = 2,000 mL", 34], {"gap": 40}], ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "4 L < 400 mL", 34], {"gap": 40}]], ["eq", "4 L = {b:4,000} mL", 30]]}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -375,20 +377,22 @@
    "Start with the greatest place.",
    "350 is less than 400."
   ],
-  "answer": "350 < 400."
+  "answer": "350 < 400.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}]
  },
  "warm-3": {
   "goal": "We find: how many inches are in 1 foot.",
   "steps": [
    "A foot ruler is 1 foot long.",
-   "Count the inches: 1 to 12.",
-   "So 1 foot = 12 inches."
+   "Count the inches on the ruler.",
+   "So circle 12 inches. 1 foot = 12 inches."
   ],
   "why": "A foot ruler has 12 inches.",
   "say": [
    "Count the inches: 12.",
    "1 foot is 12 inches."
   ],
-  "answer": "1 foot is the same as 12 inches."
+  "answer": "1 foot is the same as 12 inches.",
+  "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 0, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "1 foot = {b:12} inches", 32], ["opt", ["10 inches", "12 inches"], {}]]}]
  }
 }

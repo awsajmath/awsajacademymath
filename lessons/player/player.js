@@ -900,6 +900,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
+    if (sec.dataset.ms === 'chart' || sec.dataset.ms === 'finish') return;   // Mastery Practice (mastery.js): its own layout
     if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
@@ -2482,7 +2483,11 @@
     // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
     let X = null;
     if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
-    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    // and Mastery Practice (mastery.js), after them
+    let MS = null;
+    if (L.masteryHtml) { try { MS = await readHtmlPages(new URL(L.masteryHtml, location.href).href); } catch (e) { MS = null; } }
+    const msPage0 = S.pages.length + (X ? X.pages.length : 0);
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : [], MS ? MS.pages.map(pg => ({ pg, R: MS, ms: true })) : []);
     const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
@@ -2492,12 +2497,15 @@
     if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
       pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
         SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (MS) MS.pages.forEach((pg, mi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = qRect(el);
+        SMAP.push({ q: el.dataset.q, p: msPage0 + mi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
     xpPage0 = X ? S.pages.length : -1;
-    all.forEach(({ pg, R, xp }, i) => {
+    all.forEach(({ pg, R, xp, ms }, i) => {
       const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
-      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      el.innerHTML = ms ? `<span class="plabel">Mastery Practice · page ${i - msPage0 + 1} of ${MS.pages.length}</span>` : xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
       const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
       f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
@@ -2507,7 +2515,7 @@
       bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
       redrawSheetPage(i);
     });
-    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    S.fr.remove(); if (X) X.fr.remove(); if (MS) MS.fr.remove(); fitHtmlPages(); updateSheetCount();
     // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
     if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }
@@ -2640,6 +2648,11 @@
   // HTML sheet: the problem map (L.sheetMap) is measured from the PDF, whose layout can differ from the web page
   // (fonts, pictures that load late). Measure each problem where it really is on the shown page, and again whenever
   // the page re-lays itself out (fonts, pictures, size), then move the frame to match.
+  // a problem's place on its page; a Mastery "Finish it" problem has its working space beside it, so both are in the frame
+  function qRect(el) {
+    const r = el.getBoundingClientRect(), n = el.nextElementSibling; if (!n || !n.matches('.ms-c.wk')) return r;
+    const w = n.getBoundingClientRect(); return { top: r.top, bottom: Math.max(r.bottom, w.bottom), left: r.left, right: w.right, height: r.height };
+  }
   function remapHtmlPage(i) {
     const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
     const page = d && d.querySelector('.page'); if (!page) return;
@@ -2650,7 +2663,7 @@
     const out = k && hr.width && hr.height;
     let moved = false;
     page.querySelectorAll('[data-q]').forEach(el => {
-      const r = el.getBoundingClientRect(); if (!r.height) return;
+      const r = qRect(el); if (!r.height) return;
       const q = el.dataset.q, v = out
         ? { t: (ir.top + r.top * k - hr.top) / hr.height, b: (ir.top + r.bottom * k - hr.top) / hr.height, l: (ir.left + r.left * k - hr.left) / hr.width, r: (ir.left + r.right * k - hr.left) / hr.width }
         : { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
@@ -2953,7 +2966,39 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    if (!guideWhole && mode !== 'sheet') introOnce();
     g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
+  }
+  /* Re-audit 23 Dec (S09, option A "Show it once per lesson"): the lesson's "For the class" line ("In this lesson we will ...",
+     L.studentIntro) came back on the title slide twice (the lesson box and This problem), on the Learn slide, and in the notes
+     of other slides. It shows on the first slide where it appears, once (the first copy, the lesson box on the title slide);
+     every other copy of the same words is left out of the Guide (a This problem block left with nothing in it goes too).
+     The whole guide and the sheet view keep everything. */
+  const normT = t => String(t || '').replace(/<[^>]+>/g, ' ').replace(/^\s*(?:students|for the class)\s*:?\s*/i, '').replace(/[^a-z0-9]+/gi, ' ').trim().toLowerCase();
+  let introAt = null;
+  function introFirst(si) {
+    if (introAt != null) return introAt;
+    const has = i => ['Title', 'Learn'].includes(secOf(i)) || normT(GI[i]).includes(si) || normT(GS[i]).includes(si) || normT((L.notes || [])[i]).includes(si);
+    introAt = slides.findIndex((_, i) => has(i));
+    return introAt;
+  }
+  function introOnce() {
+    const si = normT(L.studentIntro || L.student_intro); if (!si) return;
+    const body = $('guideBody'), keep = cur === introFirst(si);
+    const same = e => { const c = e.cloneNode(true); c.querySelectorAll('.tws-stuh, .gbh, .gsub').forEach(x => x.remove()); return normT(c.textContent) === si; };
+    const hits = [...body.querySelectorAll('.gblk.k-stu, .tws-stu, .gbl > p, .gblk > p')].filter(e => !hitIn(e) && same(e));
+    function hitIn(e) { const a = e.parentElement && e.parentElement.closest('.gblk.k-stu, .tws-stu'); return !!(a && body.contains(a) && same(a)); }
+    hits.forEach((e, k) => {
+      if (keep && k === 0) return;
+      // a lone line inside a "For the class" block: the whole block goes
+      const blk = e.closest('.gblk.k-stu') || e.closest('.gblk');
+      const gone = blk && blk !== e && blk.contains(e) && same(blk) ? blk : e;
+      const th = gone.closest('.gthis'); gone.remove();
+      // an "Introduce" heading left with nothing under it goes too
+      if (th) { th.querySelectorAll('h4').forEach(h => { if (/^\s*introduce\s*$/i.test(h.textContent) && (!h.nextElementSibling || /^H4$/.test(h.nextElementSibling.tagName))) h.remove(); });
+        const rest = th.cloneNode(true); rest.querySelectorAll('.gph').forEach(x => x.remove());
+        if (!normT(rest.textContent)) th.remove(); }
+    });
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;

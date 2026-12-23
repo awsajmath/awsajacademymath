@@ -1,0 +1,425 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger that is up. How many?",
+   "So 2 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 fingers."
+  ],
+  "answer": "There are 2 fingers up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -26, 137, 172]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 53, -5, "1", "k", 30], ["t", 83, 0, "?", "k", 30]]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 53, -5, "1", "k", 30], ["t", 83, 0, "2", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the top. It is a star.",
+   "Which one below is the same?",
+   "So the star is the same. Circle it."
+  ],
+  "why": "The same means it looks just like it.",
+  "say": [
+   "Look at the shape.",
+   "This one is the same."
+  ],
+  "answer": "The star (A) is the same.",
+  "pic": {
+   "fp": "zsw7bq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 510, 270], "marks": [["path", "M198 -3h102a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 510, 270], "marks": [["path", "M58.3 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M231.6 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M404.8 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 510, 270], "marks": [["path", "M58.3 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the set with more.",
+  "steps": [
+   "Look at the 2 sets of stars.",
+   "Count the stars on the left. How many?",
+   "There are 4. Now count the right.",
+   "So 4 is more than 1. Circle the 4."
+  ],
+  "why": "More means a bigger number.",
+  "say": [
+   "4 stars and 1 star.",
+   "4 is more than 1."
+  ],
+  "answer": "The set on the left has more. It has 4 stars.",
+  "pic": {
+   "fp": "12t0kc3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 402, 96]},
+    {"k": "own", "crop": [-8, -8, 402, 96], "marks": [["t", 40, 41, "1", "k", 26], ["t", 102, 41, "2", "k", 26], ["t", 164, 41, "3", "k", 26], ["t", 226, 41, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 402, 96], "marks": [["t", 40, 41, "1", "k", 26], ["t", 102, 41, "2", "k", 26], ["t", 164, 41, "3", "k", 26], ["t", 226, 41, "4", "k", 26], ["t", 346, 41, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 402, 96], "marks": [["t", 40, 41, "1", "k", 26], ["t", 102, 41, "2", "k", 26], ["t", 164, 41, "3", "k", 26], ["t", 226, 41, "4", "b", 34], ["t", 346, 41, "1", "k", 26], ["path", "M11 -3h244a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the one that is different.",
+  "steps": [
+   "Look at the 4 pictures.",
+   "Say each name. Which is different?",
+   "So the car is different. Circle it."
+  ],
+  "why": "3 are apples. The car is not an apple.",
+  "say": [
+   "Apple, apple, car, apple.",
+   "The car is different."
+  ],
+  "answer": "The car is the odd one out.",
+  "pic": {
+   "fp": "c9ie9x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 336, 86]},
+    {"k": "own", "crop": [-6, -8, 336, 86], "marks": [["path", "M18 -2h36a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M102 -2h36a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M181 8h46a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "y"], ["path", "M270 -2h36a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -8, 336, 86], "marks": [["path", "M181 8h46a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: if the balls are the same or different.",
+  "steps": [
+   "Look at the 2 balls.",
+   "Look at the size. Look at the color.",
+   "So the 2 balls are the same."
+  ],
+  "why": "They have the same size, color and shape.",
+  "say": [
+   "Same size. Same color.",
+   "They are the same."
+  ],
+  "answer": "The 2 balls are the same.",
+  "pic": {
+   "fp": "19lqyxm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 332, 136]},
+    {"k": "own", "crop": [-8, -4, 332, 136], "marks": [["line", 0, 14, 316, 14, "o"], ["line", 0, 114, 316, 114, "o"]]},
+    {"k": "own", "crop": [-8, -4, 332, 136], "marks": [["line", 0, 14, 316, 14, "o"], ["line", 0, 114, 316, 114, "o"], ["t", 158, 64, "same", "b", 40]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the big ball.",
+  "steps": [
+   "Look at the 2 balls.",
+   "Which ball takes up more space?",
+   "So the big ball is on the right."
+  ],
+  "why": "Big means it takes up more space.",
+  "say": [
+   "This ball is small.",
+   "This ball is big."
+  ],
+  "answer": "The big ball is on the right.",
+  "pic": {
+   "fp": "17z66ws",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 0, 290, 154]},
+    {"k": "own", "crop": [-10, 0, 290, 154], "marks": [["oval", 4, 84, 60, 60, "y"], ["oval", 139, 11, 126, 126, "y"]]},
+    {"k": "own", "crop": [-10, 0, 290, 154], "marks": [["oval", 139, 11, 126, 126, "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: which bear is small and which is big.",
+  "steps": [
+   "Look at the 2 bears.",
+   "Find the small bear.",
+   "So the other bear is big."
+  ],
+  "why": "The big bear takes up more space.",
+  "say": [
+   "This bear is small.",
+   "This bear is big."
+  ],
+  "answer": "The left bear is small. The right bear is big.",
+  "pic": {
+   "fp": "1uqc438",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 352, 192]},
+    {"k": "own", "crop": [-8, -4, 352, 192], "marks": [["path", "M23 91h42a14 14 0 0 1 14 14v61a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-61a14 14 0 0 1 14 -14Z", "y"], ["t", 44, 76, "small", "k", 30]]},
+    {"k": "own", "crop": [-8, -4, 352, 192], "marks": [["t", 44, 76, "small", "k", 30], ["path", "M196 4h102a14 14 0 0 1 14 14v150a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-150a14 14 0 0 1 14 -14Z", "b"], ["t", 150, 60, "big", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the plate for the big bear.",
+  "steps": [
+   "Look at the bears and the plates.",
+   "Find the big bear.",
+   "Now look up. Which plate is big?",
+   "So the big plate fits. Circle it."
+  ],
+  "why": "A big bear needs a big plate.",
+  "say": [
+   "Big bear, big plate.",
+   "This plate is big."
+  ],
+  "answer": "The big plate is for the big bear.",
+  "pic": {
+   "fp": "1qp1ev0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 352, 340]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"], ["oval", 32, 2, 124, 124, "y"], ["oval", 238, 60, 68, 68, "y"]]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"], ["oval", 32, 2, 124, 124, "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the cup for the small bear.",
+  "steps": [
+   "Look at the bears and the cups.",
+   "Find the small bear.",
+   "Now look up. Which cup is small?",
+   "So the small cup fits. Circle it."
+  ],
+  "why": "A small bear needs a small cup.",
+  "say": [
+   "Small bear, small cup.",
+   "This cup is small."
+  ],
+  "answer": "The small cup is for the small bear.",
+  "pic": {
+   "fp": "ffugwy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 0, 352, 326]},
+    {"k": "own", "crop": [-8, 0, 352, 326], "marks": [["path", "M23 232h42a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 0, 352, 326], "marks": [["path", "M23 232h42a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M68 11h79a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-79a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 63h31a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-31a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 0, 352, 326], "marks": [["path", "M23 232h42a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 63h31a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-31a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the spoon for the big bear.",
+  "steps": [
+   "Look at the bears and the spoons.",
+   "Find the big bear.",
+   "Now look up. Which spoon is big?",
+   "So the big spoon fits. Circle it."
+  ],
+  "why": "A big bear needs a big spoon.",
+  "say": [
+   "Big bear, big spoon.",
+   "This spoon is big."
+  ],
+  "answer": "The big spoon is for the big bear.",
+  "pic": {
+   "fp": "90032f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 352, 340]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"], ["path", "M222 -2h30a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "y"], ["path", "M59 64h10a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-10a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -6, 352, 340], "marks": [["path", "M196 156h102a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"], ["path", "M222 -2h30a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the taller tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Look at the tops. Which is higher?",
+   "So the red tower is taller. Circle it."
+  ],
+  "why": "The taller tower has the higher top.",
+  "say": [
+   "The red tower is taller.",
+   "The blue tower is shorter."
+  ],
+  "answer": "The red tower is taller. The blue tower is shorter.",
+  "pic": {
+   "fp": "1s1pm0d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-50, -46, 284, 326]},
+    {"k": "own", "crop": [-50, -46, 284, 326], "marks": [["arrow", 26, -40, 26, 0], ["arrow", 158, 92, 158, 132]]},
+    {"k": "own", "crop": [-50, -46, 284, 326], "marks": [["path", "M10 -4h32a14 14 0 0 1 14 14v252a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-252a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the longer ribbon.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "This end is lined up.",
+   "Look here. Which end sticks out?",
+   "So the red ribbon is longer. Circle it."
+  ],
+  "why": "The longer ribbon goes further.",
+  "say": [
+   "The red ribbon is longer.",
+   "The blue ribbon is shorter."
+  ],
+  "answer": "The red ribbon is longer. The blue ribbon is shorter.",
+  "pic": {
+   "fp": "7gwrty",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 440, 118]},
+    {"k": "own", "crop": [-10, -10, 440, 118], "marks": [["line", 2, -6, 2, 104, "o"]]},
+    {"k": "own", "crop": [-10, -10, 440, 118], "marks": [["line", 2, -6, 2, 104, "o"], ["arrow", 424, 17, 388, 17], ["arrow", 226, 81, 190, 81]]},
+    {"k": "own", "crop": [-10, -10, 440, 118], "marks": [["path", "M11 -3h366a14 14 0 0 1 14 14v12a14 14 0 0 1 -14 14h-366a14 14 0 0 1 -14 -14v-12a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the big ball.",
+  "steps": [
+   "Look at the 2 balls.",
+   "Which ball takes up more space?",
+   "So the big ball is here. Circle it."
+  ],
+  "why": "Big means it takes up more space.",
+  "say": [
+   "This ball is small.",
+   "This ball is big."
+  ],
+  "answer": "The big ball is on the right.",
+  "pic": {
+   "fp": "1qz3gyy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 0, 310, 162]},
+    {"k": "own", "crop": [-10, 0, 310, 162], "marks": [["oval", 5, 85, 68, 68, "y"], ["oval", 150, 12, 134, 134, "y"]]},
+    {"k": "own", "crop": [-10, 0, 310, 162], "marks": [["oval", 150, 12, 134, 134, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the small camel.",
+  "steps": [
+   "Look at the 2 camels.",
+   "Which camel takes up less space?",
+   "So the small camel is here. Circle it."
+  ],
+  "why": "Small means it takes up less space.",
+  "say": [
+   "This camel is big.",
+   "This camel is small."
+  ],
+  "answer": "The small camel is on the right.",
+  "pic": {
+   "fp": "1nw9d60",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 330, 176]},
+    {"k": "own", "crop": [-6, -2, 330, 176], "marks": [["path", "M21 11h126a14 14 0 0 1 14 14v122a14 14 0 0 1 -14 14h-126a14 14 0 0 1 -14 -14v-122a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 84h58a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -2, 330, 176], "marks": [["path", "M242 84h58a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the cup for each bear.",
+  "steps": [
+   "Look at the bears and the cups.",
+   "Find the big bear. Which cup is big?",
+   "Big bear, big cup. Draw a line.",
+   "So match the small bear and small cup."
+  ],
+  "why": "A big bear needs a big cup.",
+  "say": [
+   "Big bear, big cup.",
+   "Small bear, small cup."
+  ],
+  "answer": "The big bear goes with the big cup. The small bear goes with the small cup.",
+  "pic": {
+   "fp": "1wgr1vf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 390]},
+    {"k": "own", "crop": [-8, -8, 454, 390], "marks": [["path", "M11 -3h152a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-152a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 454, 390], "marks": [["path", "M11 -3h152a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-152a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "y"], ["line", 194, 87, 294, 287, "b"]]},
+    {"k": "own", "crop": [-8, -8, 454, 390], "marks": [["line", 194, 87, 294, 287, "b"], ["line", 194, 287, 294, 87, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the bigger apple and the smaller apple.",
+  "steps": [
+   "Look at the 2 apples.",
+   "Which is bigger? Which is smaller?",
+   "So the big apple is bigger."
+  ],
+  "why": "The bigger apple takes up more space.",
+  "say": [
+   "This apple is bigger.",
+   "This apple is smaller.",
+   "The big apple is bigger",
+   "than the small apple."
+  ],
+  "answer": "The big apple is bigger than the small apple.",
+  "pic": {
+   "fp": "lu8slb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 362, 206]},
+    {"k": "own", "crop": [-6, -6, 362, 206], "marks": [["path", "M26 2h118a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"], ["path", "M287 90h40a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 362, 206], "marks": [["path", "M26 2h118a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"], ["t", 84, 182, "bigger", "b", 36], ["t", 307, 182, "smaller", "k", 28]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the tallest tower.",
+  "steps": [
+   "Look at the 3 towers.",
+   "Look at the tops. Which is highest?",
+   "So the yellow tower is tallest. Circle it."
+  ],
+  "why": "The tallest tower has the highest top.",
+  "say": [
+   "Look at the tops.",
+   "The yellow tower is tallest."
+  ],
+  "answer": "The yellow tower in the middle is the tallest.",
+  "pic": {
+   "fp": "1uk2ut3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -46, 296, 326]},
+    {"k": "own", "crop": [-10, -46, 296, 326], "marks": [["arrow", 26, 136, 26, 176], ["arrow", 138, -40, 138, 0], ["arrow", 250, 92, 250, 132]]},
+    {"k": "own", "crop": [-10, -46, 296, 326], "marks": [["path", "M122 -4h32a14 14 0 0 1 14 14v252a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-252a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

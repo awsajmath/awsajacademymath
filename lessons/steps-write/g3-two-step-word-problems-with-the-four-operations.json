@@ -201,7 +201,7 @@
   "steps": [
    "Add the tens: 50 + 30 = 80.",
    "Add the ones: 8 + 6 = 14.",
-   "Put them together: 80 + 14 = 94.",
+   "Put them together: 80 + 14.",
    "So 58 + 36 = 94."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -209,7 +209,8 @@
    "Add the tens.",
    "58 + 36 = 94."
   ],
-  "answer": "58 + 36 = 94."
+  "answer": "58 + 36 = 94.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["3", "6"], ["8", "0"], ["", ""], ["", ""]], {"names": ["58", "+ 36", "tens", "ones", "total"], "hl": 0}], ["eq", "50 + 30 = {b:80}", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["3", "6"], ["8", "0"], ["1", "4"], ["", ""]], {"names": ["58", "+ 36", "tens", "ones", "total"], "hl": 1}], ["eq", "8 + 6 = {b:14}", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["3", "6"], ["8", "0"], ["1", "4"], ["?", "?"]], {"names": ["58", "+ 36", "tens", "ones", "total"]}], ["eq", "80 + 14 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["3", "6"], ["8", "0"], ["1", "4"], ["9", "4"]], {"names": ["58", "+ 36", "tens", "ones", "total"]}], ["eq", "58 + 36 = {b:94}", 34]]}]
  },
  "warm-2": {
   "goal": "We find: what fraction of the bar is shaded.",

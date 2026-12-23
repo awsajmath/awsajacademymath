@@ -3114,7 +3114,7 @@
     const yl = sl('You Do', s => s.querySelector('.ylist') && !s.querySelector('.ylist.ans'))[0];
     const ya = sl('You Do', s => s.querySelector('.ylist.ans'))[0];
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [], yas = ya ? [...ya.querySelectorAll('.ylist.ans > li')] : [];
-    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s)));
+    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
     yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row', ans: yas[i] ? (yas[i].querySelector('.a') || {}).textContent || '' : '', ansEl: yas[i] ? yas[i].querySelector('.a') : null, tpl: [...yl.querySelectorAll('template.ypop')][i] };
@@ -3126,16 +3126,18 @@
     const xp = Object.keys(GP).filter(k => /^Extra Practice \d+/.test(GP[k].label));
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
+    // Mastery Practice (mastery.js): each problem's slide carries its key
+    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
+  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {
     if (!el) return '';
     const c = el.cloneNode(true);
-    c.querySelectorAll('.sbox, .jbox, .kd').forEach(b => b.replaceWith(' □ '));
+    c.querySelectorAll('.sbox, .jbox, .kd, .prompt .ms-ln').forEach(b => b.replaceWith(' □ '));
     c.querySelectorAll('.sch, .spick').forEach(x => x.after(' '));   // choice chips side by side: "heavier lighter", not "heavierlighter"
     c.querySelectorAll(SKIP).forEach(x => x.remove());
     if (!raw) { c.querySelectorAll('.wansv').forEach(x => x.remove()); fracNodes(c); }   // not the answer view a cell may show ("(74 < 94)")
@@ -4243,7 +4245,8 @@
       const first = (P.slice(0, m.index).match(/□/g) || []).length, n = (m[0].match(/□/g) || []).length, sh = m[0].replace(/\s+/g, ''); const nth = seen[sh] = (seen[sh] || 0) + 1;
       if (i < first || i >= first + n || n < 1) continue;
       const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.split(/([×÷+−=])/).map(t => t === '+' ? '\\+' : t === '□' ? '(\\d[\\d,]*)' : t).join('\\s*') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
-      for (let j = steps.length - 1; j >= 0; j--) { const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
+      const est = /\bestimated?(?: \w+)?\s*:?\s*$/i.test(P.slice(0, m.index));   // "Estimate: □ + □ = □": only the sum a step calls the estimate, never the exact sum or its ones
+      for (let j = steps.length - 1; j >= 0; j--) { if (est && !/\bestimat|\babout\b|\bround/i.test(steps[j].text || '')) continue; const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
           return o.length === 1 && near({ '×': a[0] * a[1], '÷': a[0] / a[1], '+': a[0] + a[1], '−': a[0] - a[1] }[o[0]], Number(t[1])); });
         if (h.length >= nth) return h[nth - 1][1 + i - first].replace(/,$/, ''); }
       return ''; }
@@ -4796,13 +4799,17 @@
         if (Number.isInteger(v) && v >= 0 && !was(fmt(v), t.slice(0, at), true)) best = { text: t.slice(0, at) + ' = ?', res: fmt(v), more: v > 9 && v < 100 ? [String(v % 10), String(Math.floor(v / 10))] : [], at: t.length, only: true }; } }
     return best;
   }
-  const picTexts = host => [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')).map(t => t.textContent.trim());
+  // where a number stands in its drawing (0 to 1 across and down), so that a 1 that was there is told from a new 1 of the same picture
+  const textAt = (host, t) => { const v = t.closest('svg'), o = v.ownerSVGElement || v, r = o.getBoundingClientRect(), b = t.getBoundingClientRect(); return [[...host.querySelectorAll('svg')].indexOf(o), (b.x + b.width / 2 - r.x) / (r.width || 1), (b.y + b.height / 2 - r.y) / (r.height || 1)]; };
+  const picTexts = host => { const T = [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')), L = T.map(t => t.textContent.trim()); L.at_ = T.map(t => textAt(host, t)); return L; };
   // the result in the picture: a number that is new in this step's drawing shows as ?, what is written after it waits
   function askMask(host, ask, before) {
     const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
     const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w, eq) => { if (eq && !t.children.length) { const c = t.textContent, i = c.lastIndexOf('=') + 1; if (has(c.slice(i), n)) { t.textContent = c.slice(0, i) + c.slice(i).replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); return; } } const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
     { const ts = [...host.querySelectorAll('svg text')].map(t => t.textContent.trim()).filter(x => /\d/.test(x)), kept = ts.filter(x => was[x]).length; if (ask.res != null && was[ask.res] && kept * 3 <= ts.length) delete was[ask.res]; }   // another picture: 24 there and here are not the same 24
-    const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
+    const stay = new Set(), P0 = (before || []).at_ || [], used = {};   // the same number in the same place was there before
+    if (P0.length) [...host.querySelectorAll('svg text')].forEach(t => { const x = t.textContent.trim(); if (!(was[x] > 0)) return; const p = textAt(host, t), j = P0.findIndex((q, i) => !used[i] && before[i] === x && q[0] === p[0] && Math.abs(q[1] - p[1]) < .015 && Math.abs(q[2] - p[2]) < .015); if (j >= 0) { used[j] = 1; was[x]--; stay.add(t); } });
+    const fresh = [...host.querySelectorAll('svg text')].filter(t => { if (stay.has(t)) return false; const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
     if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : ask.res === '1' && mine.length > 2 ? [] : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
     const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(ask.res || '');   // a stacked fraction: 3 over 5 shows as ? over 5 (a whole number before it waits)
     if (fr && !n0) { const all = [...host.querySelectorAll('svg text')], c = t => { const b = t.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height, l: b.x, r: b.right }; }, is = (t, s) => t.textContent.trim() === s;

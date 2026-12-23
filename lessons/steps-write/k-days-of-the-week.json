@@ -98,7 +98,7 @@
    "School days are Sunday to Thursday.",
    "Sunday and Monday are school days.",
    "Friday and Saturday are not school days.",
-   "So the weekend is Friday and Saturday. Circle them."
+   "So circle Friday and Saturday. They are the weekend."
   ],
   "why": "We go to school 5 days. The other 2 days are the weekend.",
   "say": [
@@ -106,7 +106,8 @@
    "Friday is the weekend.",
    "Saturday is the weekend."
   ],
-  "answer": "The weekend days are Friday and Saturday."
+  "answer": "The weekend days are Friday and Saturday.",
+  "keep": [0, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], {"now": [0, 1, 2, 3, 4], "per": 4}], ["opt", [["Sunday", "now"], "Friday", ["Monday", "now"], "Saturday"], {"per": 4, "z": 24}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], {"now": [0, 1, 2, 3, 4], "per": 4}], ["opt", ["Sunday", ["Friday", "now"], "Monday", ["Saturday", "now"]], {"per": 4, "z": 24}]]}, {"k": "gk", "p": [["t", "School: Sunday, Monday, Tuesday, Wednesday, Thursday", "n", 22], ["t", "Weekend: Friday, Saturday", "b", 26], ["opt", ["Sunday", "Friday", "Monday", "Saturday"], {"per": 4, "z": 26}]]}]
  },
  "youdo-5": {
   "goal": "We find: all the school days.",
@@ -123,7 +124,8 @@
    "Tuesday is a school day.",
    "Thursday is a school day."
   ],
-  "answer": "The school days are Sunday, Tuesday and Thursday."
+  "answer": "The school days are Sunday, Tuesday and Thursday.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["t", "School: Sunday, Monday, Tuesday, Wednesday, Thursday", "b", 22], ["t", "Weekend: Friday, Saturday", "n", 26], ["opt", ["Sunday", "Friday", "Tuesday", "Saturday", "Thursday"], {"per": 3}]]}]
  },
  "warm-1": {
   "goal": "We find: what happens first, school or wake up.",

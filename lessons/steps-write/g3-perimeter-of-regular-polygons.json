@@ -322,7 +322,8 @@
    "4 × 5 = 20 cm.",
    "The square is greater."
   ],
-  "answer": "The octagon is 16 cm and the square is 20 cm. The square is greater."
+  "answer": "The octagon is 16 cm and the square is 20 cm. The square is greater.",
+  "keep": [{"k": "gk", "p": [["sh", "octagon", {"c": "r", "z": 130, "lab": "sides 2 cm"}], ["eq", "8 × 2 = {b:16} cm", 36]]}, {"k": "gk", "p": [["sh", "square", {"c": "b", "z": 130, "lab": "sides 5 cm"}], ["eq", "4 × 5 = {b:20} cm", 36]]}, {"k": "gk", "p": [["bar", [["Octagon", [[2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"]]], ["Square", [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {}], ["eq", "20 cm > 16 cm", 36]]}, {"k": "gk", "p": [["bar", [["Octagon", [[2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"]]], ["Square", [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {}], ["eq", "Octagon: 16 cm", 30], ["eq", "Square: {b:20 cm}, greater", 30]]}]
  },
  "pre-1": {
   "goal": "We find: how many sides the hexagon has.",

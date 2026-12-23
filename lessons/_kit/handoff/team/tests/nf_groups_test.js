@@ -25,6 +25,10 @@ const MT = grade => JSON.stringify({ v: 1, name: 'Test', grades: ['G3'], groups:
   const chips = await p.$$eval('.gch', a => a.map(x => x.innerText));
   ok(chips.length === 3 && /Tigers/.test(chips[0]) && /Falcons/.test(chips[1]) && /Whole class/.test(chips[2]), 'three chips: ' + chips.join(' | '));
   const wk = await p.evaluate(() => { const W = window.AwsajWhen, C = window.AWSAJ_CAL.weekDates, n = Object.keys(C).filter(k => C[k].start && !C[k].extra).length; const w = Math.min(n, W.wn(W.weekOf(W.today()))); return { w, n, l: Math.max(1, Math.min(18, Math.ceil(w * 18 / n))) }; });
+  // re-audit 23 Dec (S10 A): no group used before: the first group (Tigers) starts picked, the picker on its level
+  let first = await p.evaluate(() => [[...document.querySelectorAll('.gch.on')].map(x => x.dataset.grp).join(','), +document.querySelector('#lvSel').value, JSON.parse(localStorage.getItem('awsajNF:group') || 'null')]);
+  ok(first[0] === 'gT' && first[1] === wk.l && first[2] === 'gT', `first visit: Tigers picked at Level ${wk.l}; got ${first}`);
+  ok(/Suggested for Tigers, week /.test(await p.innerText('#app')), 'first visit: the Suggested for Tigers tag shows');
   await p.click('[data-grp=gT]'); await p.waitForTimeout(600);
   let v = await val();
   ok(v[0] === 'G3' && v[1] === wk.l, `Tigers: Grade 3 Level ${wk.l} (week ${wk.w} of ${wk.n}); got ${v}`);

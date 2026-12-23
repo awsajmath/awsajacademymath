@@ -336,7 +336,8 @@
    "That makes a new ten.",
    "The number is thirty."
   ],
-  "answer": "False. The number is thirty."
+  "answer": "False. The number is thirty.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 9, {"a": [0, 0, 1]}], ["eq", "29 + 1", 34]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {}], ["pv", ["Tens", "Ones"], [["3", "0"]], {}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {}], ["eq", "30 = {b:thirty}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
   "goal": "We find: how many cubes, in numerals and in words.",
@@ -438,7 +439,8 @@
    "2 tens is twenty.",
    "Circle forty and twenty."
   ],
-  "answer": "forty and twenty are spelled the right way."
+  "answer": "forty and twenty are spelled the right way.",
+  "keep": [0, 1, 2, 3, 4]
  },
  "youdo-8": {
   "goal": "We decide: is 57 written as five-seven?",

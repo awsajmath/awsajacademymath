@@ -281,7 +281,7 @@
    "We know the whole. Some went away.",
    "The ? is the part that is left.",
    "Take the gone part from the whole.",
-   "So we subtract."
+   "So circle subtract. We subtract to find how many are left."
   ],
   "why": "The ? is a part, and we take away to find it.",
   "say": [
@@ -289,7 +289,8 @@
    "The ? is a part.",
    "We subtract."
   ],
-  "answer": "We subtract to find how many are left."
+  "answer": "We subtract to find how many are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "", "e"], [3, "gone", "k"]]]], {"top": "all"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "? left", "e"], [3, "gone", "k"]]]], {"top": "all"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "? left", "e"], [3, "gone", "k"]]]], {"top": "all"}], ["eq", "Take the gone part from all.", 30]]}, {"k": "gk", "p": [["bar", [["", [[5, "left", "e"], [3, "gone", "k"]]]], {"top": "all"}], ["eq", "all {b:−} gone = left", 34], ["opt", ["add", "subtract"], {}]]}]
  },
  "youdo-1": {
   "goal": "We decide: which operation is step 1 and which is step 2?",
@@ -304,7 +305,8 @@
    "Hats go: subtract.",
    "Add, then subtract."
   ],
-  "answer": "The operations are + then −."
+  "answer": "The operations are + then −.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [20, "20", "b"]]]], {"top": "50"}], ["eq", "30 + 20 = 50", 38]]}, {"k": "gk", "p": [["bar", [["", [[35, "35", "e"], [15, "15 sold", "k"]]]], {"top": "50"}], ["eq", "50 − 15 = 35", 38]]}, {"k": "gk", "p": [["eq", "30 {b:+} 20 = 50", 38], ["eq", "50 {b:−} 15 = 35", 38], ["opt", ["+ then −", "− then +", "+ then +", "− then −"], {"per": 2}]]}]
  },
  "pre-0": {
   "goal": "We find: the whole.",

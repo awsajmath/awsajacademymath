@@ -229,7 +229,8 @@
    "40 is 4 tens.",
    "40 + 6 = 46."
   ],
-  "answer": "40 + 6 = 46."
+  "answer": "40 + 6 = 46.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 0, 6, {"lab": "6"}], {"gap": 80}]]}, 0, {"k": "gk", "p": [["nl", 38, 48, 1, {"j": [[40, 46, "+6", 0]], "m": {"40": "r", "46": "b"}, "l": [38, 48]}], ["eq", "40 + 6 = {b:46}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: how to draw a line 5 cm long.",
@@ -332,7 +333,8 @@
    "2 short sides: 3 cm.",
    "4 square corners."
   ],
-  "answer": "The rectangle is 6 cm long and 3 cm wide."
+  "answer": "The rectangle is 6 cm long and 3 cm wide.",
+  "keep": [0, 2, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [1, 4], [7, 4], [7, 1], [1, 1]], "b"]], "d": [[1, 4, "b"], [7, 4, "b"], [1, 1, "b"], [7, 1, "b"]]}], ["t", "top: 6 cm", "k", 26]]}, {"k": "gk", "p": [["rect", ["6 cm", "3 cm", "6 cm", "3 cm"], {"g": [6, 3]}]]}]
  },
  "youdo-7": {
   "goal": "We find: which line is longer, and how much longer.",
