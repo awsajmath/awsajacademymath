@@ -264,8 +264,8 @@
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
-      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is beside it
-      if (L.masteryHtml) h += `<div class="pm-ms"><a class="pm-build" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('award') || LU('printer')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a><a class="npo" href="${esc(L.masteryHtml)}&amp;key" target="_blank" rel="noopener">Mastery Practice answer key ${LU('external-link', 'lu-s')}</a></div>`;
+      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
       const mps = MP() ? MP().forLesson(L) : [];
       h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
@@ -283,6 +283,7 @@
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
     h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
