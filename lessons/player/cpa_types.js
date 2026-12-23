@@ -27582,7 +27582,7 @@
   (function () { if (ghData || !/^(K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
-  window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; } };
+  window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => ghData && el && ghData[el.awsajQ] || null, first: el => { const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
   T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
     if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
     const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures
@@ -27799,6 +27799,7 @@
   function forProblemClean(el, ctx) {
     const t = words(el);
     ctx = Object.assign({}, ctx || {}, { el });
+    try { if (window.AwsajGaps && AwsajGaps.first(el)) { const r = T.find(x => x.id === 'gaps-g4-g5').match(t, ctx); if (r) { r.make.concat(r.see).forEach(x => { x.text = nb(x.text); }); return r; } } } catch (e) { console.warn('cpa first', e); }   // its data says: my own pictures, not the type's
     for (const tp of T) { try { let r = tp.match(t, ctx); if (r) {
       if (HOLD.has(tp.id) || HOLD.has(r.type)) return null;   // held back: untyped, and no later template claims it
       if (r.type === 'count-sequence' && /number-line/.test(String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'))) { const nl = nlRead(el); if (nl && (nl.boxes.length || (nl.arrows.length && nl.boxUp.length))) { const q = T.find(x => x.id === 'number-line-position').match(t, ctx); if (q) r = q; } }   // in a number line lesson, the card's own number line with boxes: number-line-position wins
