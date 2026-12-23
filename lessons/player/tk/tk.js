@@ -603,7 +603,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      (ctx.dplan && !ctx.dplan.own && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
+      (ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
@@ -1037,7 +1037,7 @@
   const nextPart = ctx => ctx.parts && ctx.partI < ctx.parts.length - 1 ? ctx.partI + 1 : -1;
   // a step of the sheet's own steps with a picture: drawn in the tool's place (false: the tool draws itself)
   function ownPic(ctx) {
-    const h = ctx.mode === 'show' && ctx.dplan && ctx.dplan.own && ctx.stp && ctx.s.own; if (!h) return false;
+    const h = ctx.mode === 'show' && ctx.dplan && ctx.dplan.sheetOwn && ctx.stp && ctx.s.own; if (!h) return false;
     const b = ctx.v.box; b.innerHTML = h; const g = b.querySelector('svg'), w = g && g.viewBox.baseVal; if (!w || !w.width) return false;
     // a wide, low picture gets room above and below, so the words stay a good size
     const H = Math.max(w.height, w.width * 0.42), y = w.y - (H - w.height) / 2; g.setAttribute('viewBox', `${w.x} ${y} ${w.width} ${H}`);
@@ -1224,7 +1224,7 @@
   // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
   const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
   const ownTry = (def, pl) => !(pl && pl.guide) && (!!def.ownTry || OWN_TRY.includes(def.key));      // plan.guide: this plan's steps make the Try it, also in a tool with its own
-  const guided = ctx => !!(ctx.dplan && !ctx.dplan.own && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
+  const guided = ctx => !!(ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
