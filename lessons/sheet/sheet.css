@@ -1,0 +1,46 @@
+/* The practice sheet page (sheet.js): the screen before the sheet opens, and the bar over the open sheet. */
+body.mw-start{margin:0;min-height:100vh;background:#FBF7EF;color:#1A1614;font:400 18px Archivo,'Segoe UI',sans-serif;display:flex;align-items:center;justify-content:center}
+#mwStart{width:min(620px,calc(100vw - 32px));background:#fff;border:1px solid #D6CDBD;border-radius:18px;padding:28px 30px;box-sizing:border-box}
+#mwStart h1{font:italic 500 28px Fraunces,Georgia,serif;margin:0 0 8px}
+#mwStart p{margin:0 0 18px;color:#3B322A;line-height:1.45}
+#mwStart ol{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:14px}
+#mwStart li{display:flex;align-items:center;gap:14px}
+#mwStart .n{flex:none;width:40px;height:40px;border-radius:50%;background:#1F4E8C;color:#fff;font-weight:800;font-size:20px;display:inline-flex;align-items:center;justify-content:center}
+#mwStart .b{min-height:50px;border-radius:12px;padding:0 18px;font:600 17px Archivo,'Segoe UI',sans-serif;border:1px solid #D6CDBD;background:#fff;color:#1A1614;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+#mwStart .b.main{background:#1A1614;border-color:#1A1614;color:#FBF7EF}
+#mwStart .b:focus-visible,#mwBar .b:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+#mwStart .bad{background:#FFF4DC;border:1px solid #E8D2A8;color:#5A3D00;border-radius:12px;padding:10px 14px}
+#mwStart.drop{outline:3px dashed #1F4E8C;outline-offset:6px}
+
+/* the bar takes the lesson parts' row */
+body.mwsheet #partbar,body.mwsheet .pb-track,body.mwsheet .pb-pills,body.mwsheet #flFin,body.mwsheet #lyUnit{display:none!important}
+/* a sheet has no slides, Number Fluency switch, lesson resources or clock of its own */
+body.mwsheet .ly-view,body.mwsheet #flSw,body.mwsheet .res-btn,body.mwsheet #aphdr .ttl,body.mwsheet #coachChip{display:none!important}
+body.mwsheet .spage .pm,body.mwsheet .sfocus{display:none!important}
+#mwBar{position:fixed;left:0;right:0;z-index:60;background:#fff;display:flex;align-items:center;gap:12px;padding:0 14px;box-sizing:border-box;font:600 15px Archivo,'Segoe UI',sans-serif;color:#1A1614;border-bottom:2px solid #E5DED1}
+#mwBar .b{height:38px;display:inline-flex;align-items:center;gap:7px;border:2px solid #1A1614;border-radius:9px;padding:0 13px;font:700 15px Archivo,'Segoe UI',sans-serif;background:#fff;color:#1A1614;box-sizing:border-box;cursor:pointer;white-space:nowrap;text-decoration:none}
+#mwBar .b.back{box-shadow:3px 3px 0 #1A1614}
+#mwBar .b.all{border-color:#2E7D32;color:#1B5E20}
+#mwBar .lab{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.12em;line-height:1.3}
+#mwBar .t{font-weight:800;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#mwBar .sp{flex:1}
+#mwBar .pg{display:flex}#mwBar .pg .b{border-radius:0;margin-left:-2px}#mwBar .pg .b:first-child{border-radius:9px 0 0 9px;margin-left:0}#mwBar .pg .b:last-child{border-radius:0 9px 9px 0}#mwBar .pg .b:only-child{border-radius:9px}
+#mwBar .pg .on{background:#F6C96A}
+#mwList{position:fixed;right:14px;width:min(460px,calc(100vw - 28px));max-height:60vh;overflow:auto;z-index:9700;background:#fff;border:2px solid #1A1614;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:10px;box-sizing:border-box;font:600 16px Archivo,'Segoe UI',sans-serif}
+#mwList[hidden]{display:none}
+#mwList a{display:block;padding:12px;border-radius:9px;color:#1A1614;text-decoration:none}#mwList a:hover{background:#F3F1EC}#mwList a.on{background:#F6C96A}
+#mwList small{display:block;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#6B6158;margin:8px 12px 2px}
+#mwPrintMenu{position:fixed;z-index:9700;width:min(360px,calc(100vw - 16px));background:#fff;border:2px solid #1A1614;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:14px;box-sizing:border-box;font:400 15px Archivo,'Segoe UI',sans-serif;color:#1A1614}
+#mwPrintMenu[hidden]{display:none}#mwPrintMenu h2{font:800 19px Archivo,'Segoe UI',sans-serif;margin:0 0 10px}#mwPrintMenu p{margin:8px 0 0;min-height:1.3em}
+#mwPrintMenu button{display:block;width:100%;text-align:left;border:2px solid #1A1614;border-radius:10px;background:#fff;padding:11px 14px;margin:0 0 8px;font:inherit;color:inherit;cursor:pointer}#mwPrintMenu button:hover,#mwPrintMenu button:focus-visible{background:#F6C96A}
+#mwPrintMenu b{display:block;font-size:17px}
+#mwPrint{display:none}
+@page{margin:8mm}
+@media print{
+  html,body.mwsheet{background:#fff!important;height:auto!important;overflow:visible!important;margin:0!important;padding:0!important}
+  body.mwsheet>*:not(#mwPrint){display:none!important}
+  body.mwsheet>#mwPrint{display:block!important}
+  #mwPrint div{height:calc(100vh - 1px);break-after:page;break-inside:avoid;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}
+  #mwPrint div:last-child{break-after:auto}
+  #mwPrint img{max-width:100%;max-height:100%;object-fit:contain}
+}

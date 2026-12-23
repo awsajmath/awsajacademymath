@@ -1783,6 +1783,8 @@
     // room kept free at the right of the slide (Both view); sheetEntry: the sheet's place of the problem in focus
     A.ly = o => { if (o) { if ('penW' in o) PENW = o.penW; ['shift', 'deckW', 'extraR'].forEach(k => { if (k in o) LY[k] = o[k]; }); render(); layout(false); } return Object.assign({ penW: PENW, deckWNow: deckW(), leftW: leftW(), rightW: rightW() }, LY); };
     A.sheetEntry = () => sheetEntry(P.currentProblem());
+    // the sheet view's pages, for a page that has only a sheet (lessons/sheet/): go to page i (0 first), and where it is now
+    A.sheetPage = i => sheetC.page(i); A.sheetAt = () => sheetC.pageAt().pg;
     A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools;
     // panels already open (none, normally): adopt them
     $$('body > .panel').forEach(adopt);
