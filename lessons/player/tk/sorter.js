@@ -581,7 +581,7 @@
       const name = j => { const f = /^(\d+ )?(\d+)\/(\d+)$/.exec(String(s.items[j])); if (f) return null; const t = T.map(z => /^(.*?):/.exec(z)).filter(Boolean).map(z => z[1]), a = nw.indexOf(j); return t.length >= nw.length ? t[a] : null; };
       if (nw.length && open && G.length > 1 && G.length < 6 && !last) {
         const one = nw[0], same = nw.every(j => D.at[j] === D.at[one]), k = D.at[one], rest = left.filter(j => (D.fin || [])[j] === k), nm = name(one), f = c.m > 1;
-        if (!f && nw.length > 1 && same && rest.length === nw.length && left.length > nw.length && left.length < 13) return { ask: `Which ones go in “${Cap(G[k])}”? Tap them.`, cand: dc(left), ans: nw, hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear() };
+        if (!f && nw.length > 1 && same && rest.length === nw.length && left.length > nw.length && left.length < 13) return left.length > 4 && c.ctx.v.box.getBoundingClientRect().width < 560 ? { ask: 'Look at the yellow cards. Which box do they go in? Tap the box.', cand: box, ans: [k], hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear({ lit: nw.slice() }) } :  { ask: `Which ones go in “${Cap(G[k])}”? Tap them.`, cand: dc(left), ans: nw, hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear() };
         if (!f) return { ask: `Look at the yellow card${nm && nm.length < 24 && !/^\d+ /.test(nm) ? `: ${AT.esc(nm)}` : ''}. Which box does it go in? Tap the box.`, cand: box, ans: [k], hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear({ lit: [one] }) };
         const q = AT.words(c.html); if (q) return { ask: q };
         if (nw.length === 1 && nm && G.length < 5) return { ask: `${AT.esc(Cap(nm))}: which box? [[${G.map(AT.esc).join('|')}:${AT.esc(G[k])}]]`, hint: c.all[0].split(/(?<=[.?]) /).pop() };
