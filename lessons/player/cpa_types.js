@@ -12526,8 +12526,409 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (u === 'dh') push(Math.floor(b / 10) * 10);
     push(b); return st;
   }
+  /* The pictures of money-calculation (23 Dec): the words of the steps are replayed, so every step has its own picture and only
+     that step's change moves:
+     mcxMake   real play money in trays: put down, put together and count, exchange, take away (crossed out), count up to the money paid,
+               equal rows, piles, and notes and coins in a place value chart when the card says "in columns"
+     mcxDraw   See it and Write it: the bar model, the riyals and dirhams bars, the number line, the columns, or the money itself
+     A step that finds a number shows ? first (ask first, cpa.js); the answer stands in blue on the last step only */
+  const mcxN = v => +v.toFixed(1), mcxT = x => String(x || '').replace(/<[^>]*>/g, '').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim(), mcxAt = (i, s) => i == null || i < 0 ? s : fdpAt(i, s);
+  const mcxFit = (s, w, max) => Math.max(13, Math.min(max, Math.floor(w / (String(s).length * .6 + .3))));
+  const mcxPill = (x, y, t, o) => { o = o || {}; const z = o.size || 20, w = o.w || Math.max(o.min || 34, String(t).length * z * .62 + 14), h = o.h || z + 10, q = t === '?'; return `<rect x="${mcxN(x - w / 2)}" y="${mcxN(y - h / 2)}" width="${mcxN(w)}" height="${h}" rx="7" fill="${q ? '#fff' : o.fill || '#FFF3CC'}" stroke="${q ? INK : o.col || GOLD}" stroke-width="${q ? 2.6 : 1.8}"/>` + txt(mcxN(x), mcxN(y + 1), cmNb(t), { size: z, fill: q ? INK : o.ink || '#6E4300' }); };
+  // a note or a coin at (x, y), f: size; st: 'gold' (just put down), 'pale' (exchanged), 'gone' (taken away)
+  function mcxItem(it, x, y, f, st) {
+    const g = v => mcxN(v * f), gold = st === 'gold'; let s;
+    if (it.note) { const q = it.dh / 100, c = CM_NOTE[q] || '#555';
+      s = `<rect x="${mcxN(x - 46 * f)}" y="${mcxN(y - 28 * f)}" width="${g(92)}" height="${g(56)}" rx="${g(6)}" fill="#fff" stroke="${gold ? GOLD : c}" stroke-width="${g(gold ? 6 : 3)}"/><rect x="${mcxN(x - 40 * f)}" y="${mcxN(y - 22 * f)}" width="${g(80)}" height="${g(44)}" rx="${g(4)}" fill="${c}" fill-opacity=".14"/>`;
+      s += f < .55 ? txt(mcxN(x), mcxN(y + 1), q, { size: g(34), w: 800, fill: c }) : txt(mcxN(x), mcxN(y - 5 * f), q, { size: g(28), w: 800, fill: c }) + txt(mcxN(x), mcxN(y + 16 * f), q === 1 ? 'riyal' : 'riyals', { size: g(14), w: 600, fill: c }); }
+    else { const r = it.dh >= 25 ? 32 : it.dh >= 5 ? 29 : 27;
+      s = `<circle cx="${mcxN(x)}" cy="${mcxN(y)}" r="${g(r)}" fill="#eab98a" stroke="${gold ? GOLD : INK}" stroke-width="${g(gold ? 6 : 2.4)}"/><circle cx="${mcxN(x)}" cy="${mcxN(y)}" r="${g(r - 7)}" fill="#fff" fill-opacity=".4" stroke="${INK}" stroke-width="${g(1)}"/>`;
+      s += f < .55 ? txt(mcxN(x), mcxN(y + 1), it.dh, { size: g(28), w: 800 }) : txt(mcxN(x), mcxN(y - 4 * f), it.dh, { size: g(23), w: 800 }) + txt(mcxN(x), mcxN(y + 14 * f), 'dh', { size: g(12), w: 600 }); }
+    if (st === 'pale') return `<g opacity=".28">${s}</g>`;
+    if (st === 'gone') { const w = (it.note ? 38 : 24) * f, h = 24 * f; return `<g opacity=".5">${s}</g><path d="M${mcxN(x - w)} ${mcxN(y - h)}L${mcxN(x + w)} ${mcxN(y + h)}M${mcxN(x + w)} ${mcxN(y - h)}L${mcxN(x - w)} ${mcxN(y + h)}" stroke="${RED}" stroke-width="${g(6)}" stroke-linecap="round" fill="none"/>`; }
+    return s;
+  }
+  // which pieces make v (biggest first): their places, or null
+  function mcxSub(items, v, ok) {
+    const ix = items.map((x, i) => i).filter(i => !ok || ok(i)).sort((a, b) => items[b].dh - items[a].dh); let n = 0;
+    const go = (k, left, got) => { if (!left) return got; if (k >= ix.length || n++ > 60000) return null; const d = items[ix[k]].dh; if (d <= left) { const r = go(k + 1, left - d, got.concat(ix[k])); if (r) return r; } let j = k + 1; while (j < ix.length && items[ix[j]].dh === d) j++; return go(j, left, got); };
+    return go(0, v, []);
+  }
+  const mcxOf = (v, q) => Array.from({ length: Math.round(v / q) }, () => ({ dh: q, note: q >= 100 }));
+  const mcxOnes = v => [].concat(mcxOf(Math.floor(v / 100) * 100, 100), mcxOf(Math.floor(v % 100 / 10) * 10, 10), mcxOf(v % 10, 1));
+  const mcxSort = L => L.slice().sort((a, b) => b.dh - a.dh);
+  // trays of money. F: {rows: [{k, lab: [lines], items: [{dh, note, st, p: pill, at}], br: places where a new line starts, col, end}], pills}; P: the plan of the phase (one size for all its frames)
+  function mcxPlan(Fs) {
+    const lw = Fs.some(F => F.rows.some(r => (r.lab || []).length)) ? 142 : 8, keys = []; Fs.forEach(F => F.rows.forEach(r => { if (!keys.includes(r.k)) keys.push(r.k); }));
+    keys.sort(); const pl = {}; keys.forEach(k => { pl[k] = Fs.some(F => F.rows.some(r => r.k === k && r.items.some(z => z.p))); });
+    for (let f = 1.2; f > .3; f -= .05) { const per = Math.max(1, Math.floor((640 - lw - 26) / (100 * f))), ln = {}; Fs.forEach(F => F.rows.forEach(r => { ln[r.k] = Math.max(ln[r.k] || 1, mcxLines(r, per).length); }));
+      const lh = k => 66 * f + (pl[k] ? 34 : 8), H = keys.reduce((a, k) => a + Math.max(58, ln[k] * lh(k) + 14) + 12, 0); if (H <= 420 || f < .36) { let y = 6; const Y = {}, h = {}; keys.forEach(k => { Y[k] = y; h[k] = Math.max(58, ln[k] * lh(k) + 14); y += h[k] + 12; }); return { f, per, lw, lh, Y, h, H: y, W: 640 }; } }
+  }
+  function mcxLines(r, per) { const L = [[]]; r.items.forEach((z, i) => { if (L[L.length - 1].length && ((r.br || []).includes(i) || L[L.length - 1].length >= per)) L.push([]); L[L.length - 1].push(z); }); return L; }
+  function mcxTrays(F, P) {
+    let s = defs, T = '';
+    F.rows.forEach(r => { const y = P.Y[r.k], h = P.h[r.k], c = r.col || MUTE, lab = r.lab || [];
+      lab.forEach((t, i) => { s += txt(P.lw / 2 - 2, mcxN(y + h / 2 + (i - (lab.length - 1) / 2) * 25), cmNb(t), { size: mcxFit(t, P.lw - 12, i || lab.length === 1 ? 21 : 19), fill: r.ink || INK, w: i || lab.length === 1 ? 800 : 600 }); });
+      s += `<rect x="${P.lw}" y="${mcxN(y)}" width="${P.W - P.lw - 6}" height="${mcxN(h)}" rx="10" fill="${r.fill || '#FAFBFC'}" stroke="${c}" stroke-width="${r.now ? 3.6 : 2}"/>`;
+      if (r.tour != null) T += fdpG(r.tour, P.lw, y, P.W - P.lw - 6, h);
+      mcxLines(r, P.per).forEach((L, j) => L.forEach((z, i) => { const x = P.lw + 12 + (i + .5) * 100 * P.f, cy = y + 8 + 33 * P.f + j * P.lh(r.k);
+        if (z.at != null) T += fdpG(z.at, mcxN(x - 48 * P.f), mcxN(cy - 33 * P.f), mcxN(96 * P.f), mcxN(66 * P.f));
+        s += mcxItem(z, x, cy, P.f, z.st); if (z.p) { const mw = z.ms ? z.p.length * 20 * .62 + 14 : 0; s += mcxAt(z.at, mcxPill(z.ms ? Math.max(P.lw + 8 + mw / 2, x) : x, cy + 33 * P.f + 15, z.p, { size: z.ms ? 20 : Math.min(20, mcxFit(z.p, 98 * P.f - 4, 20)), h: 26 })); } })); });
+    return svg(P.W, P.H, s + T);
+  }
+  // equal rows: n rows of the same money, notes first, a column of totals after the notes and after the coins
+  function mcxRows(n, items, o) {
+    const nt = items.filter(x => x.note), cn = items.filter(x => !x.note), gap = nt.length && cn.length, ex = o.ex || 0, exl = ex ? 1 : 0, f = Math.min(1.1, 420 / (n + (o.hasEx ? 1 : 0)) / 74, (640 - 40 - 74 * ((nt.length ? 1 : 0) + (cn.length ? 1 : 0))) / (items.length * 100)), rh = 74 * f, W = 640, H = mcxN(rh * (n + (o.hasEx ? 1 : 0)) + 16);
+    let s = '', T = ''; const tot = L => L.reduce((a, b) => a + b.dh, 0), xn = 40, xc = xn + nt.length * 100 * f + (nt.length ? 74 : 0);
+    for (let r = 0; r < n; r++) { const y = 8 + (r + .5) * rh; if (o.only != null && r >= o.only) continue; s += txt(20, mcxN(y), r + 1, { size: Math.min(22, 26 * f + 4), fill: '#5F6B7A' });
+      const line = (L, x0, on, what) => { L.forEach((z, i) => { const used = what === 'c' && o.used && o.used.includes(r * L.length + i); s += mcxItem(z, x0 + (i + .5) * 100 * f, y, f, used ? 'pale' : ''); });
+        if (on) { const v = tot(L) * (r + 1), last = r === n - 1; T += fdpG(r, x0, mcxN(y - 34 * f), mcxN(L.length * 100 * f), mcxN(68 * f)); s += mcxAt(r, mcxPill(x0 + L.length * 100 * f + 36, y, last ? '?' : what === 'n' ? String(v / 100) : String(v), { size: Math.min(22, 30 * f + 4) })); } };
+      if (nt.length) line(nt, xn, o.on === 'n', 'n'); if (cn.length) line(cn, xc, o.on === 'c', 'c');
+      if (o.lay) T += fdpG(r, 36, mcxN(y - 35 * f), mcxN(items.length * 100 * f + (gap ? 74 : 0) + 6), mcxN(70 * f)); }
+    if (ex) { const y = 8 + (n + .5) * rh; for (let i = 0; i < ex; i++) s += mcxItem({ dh: 100, note: true }, xn + (i + .5) * 100 * f, y, f, 'gold'); s += txt(xn + ex * 100 * f + 14, mcxN(y), 'from the coins', { size: 20, anchor: 'start', fill: '#6E4300' }); }
+    return svg(W, H, s + T);
+  }
+  // notes and coins in a place value chart. rows: up to two amounts [{c: [h, t, o] pieces}], S: the state
+  function mcxChart(D, S) {
+    const nc = D.hd.length, W = 640, cw = Math.floor(600 / nc), f = nc === 3 ? .47 : .56, per = nc === 3 ? 4 : 5, px = cw / (per + .3), py = 58 * f + 9, sec = D.sec, y0 = 50, secH = D.lines.map(l => l * py + 12), Y = [], H0 = D.cap ? 44 : 4; let y = H0 + 42; secH.forEach(h => { Y.push(y); y += h; });
+    const foot = y, H = foot + (D.foot ? 46 : 4); let s = '', T = '', n = 0;
+    if (D.cap && S.cap) s += mcxPill(W / 2, 20, S.cap, { size: 24, h: 38, fill: '#FDECEC', col: RED, ink: RED });
+    D.hd.forEach((h, j) => { const x = 20 + j * cw, on = S.col === j; s += `<rect x="${x}" y="${H0}" width="${cw}" height="42" fill="${on ? '#FFE9AD' : '#EEF1F5'}" stroke="${INK}" stroke-width="2.4"/>` + txt(x + cw / 2, H0 + 22, cmNb(h), { size: 22 }) + `<rect x="${x}" y="${H0 + 42}" width="${cw}" height="${mcxN(foot - H0 - 42)}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      if (D.foot) s += `<rect x="${x}" y="${mcxN(foot)}" width="${cw}" height="42" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; });
+    if (S.line) s += `<path d="M20 ${mcxN(Y[1])}H${20 + nc * cw}" stroke="${MUTE}" stroke-width="2" fill="none"/>`;
+    S.cells.forEach((c, j) => c.forEach((sc, k) => sc.forEach((z, i) => { const x = 20 + j * cw + (i % per + .65) * px, cy = Y[k] + 6 + (Math.floor(i / per) + .5) * py; if (z.at != null) T += fdpG(z.at, mcxN(x - 48 * f), mcxN(cy - 30 * f), mcxN(96 * f), mcxN(60 * f)); s += mcxItem(z, x, cy, z.note ? f : f * 1.2, z.st); })));
+    if (S.tcol) S.tcol.forEach((j, i) => { T += fdpG(i, 20 + j * cw, H0, cw, mcxN(foot - H0 + (D.foot ? 42 : 0))); });
+    if (S.foot) S.foot.forEach((t, j) => { if (t) s += mcxAt(S.tcol ? S.tcol.indexOf(j) : null, txt(20 + j * cw + cw / 2, mcxN(foot + 22), cmNb(t), { size: 25, fill: t === '?' ? INK : '#6E4300', w: 800 })); });
+    return svg(W, mcxN(H), s + T);
+  }
+  // Make it: one picture for every step. X: {parts, lo, hi, n, cols: {a, b, op, k}}
+  function mcxMake(X, tx) {
+    const N = tx.length, all = tx.join(' '), L = x => mcxT(x).replace(/^(QR \d+) and (\d+ dh)$/, '$1 and|$2').split('|');
+    if (X.cols) return mcxMakeCols(X.cols, tx);
+    if (X.share) return mcxMakeShare(X.share, tx);
+    const same = tx.findIndex(x => /Do it \d+ times|^Picture \d+ rows/.test(x)), out = [], fr = [];   // fr: [phase, frame]
+    let pile = [], exNote = 0, used = [], parts = [], A = null, HI = null, LO = null, AD = null, i = 0, ph = 0, start = null;
+    if (same >= 0) { const n = X.parts.length, it = mcItems(X.parts[0].v), cn = it.filter(z => !z.note), hasEx = /Exchange/.test(all.split('Count up')[0]);
+      for (; i < N; i++) { const x = tx[i]; let o;
+        if (/^Put down/.test(x)) o = same === i ? { lay: 1 } : { only: 1, lay: 1 }; else if (/^Picture/.test(x)) o = { lay: 1 };
+        else if (/^Put the notes/.test(x)) o = { on: 'n' }; else if (/^Put the coins/.test(x)) o = { on: 'c' };
+        else if (/^(?:100 dh or more|Exchange each)/.test(x)) { const C = [].concat(...Array(n).fill(cn)), k = Math.floor(mcSum(C.map(z => z.dh)) / 100); used = mcxSub(C, k * 100) || []; exNote = k; o = { used, ex: k }; }
+        else break; o.hasEx = hasEx; out.push(() => mcxRows(n, it, o)); }
+      pile = [].concat(...Array(n).fill(it)); pile = mcxSort(pile.filter(z => z.note).concat(mcxOf(exNote * 100, 100), pile.filter(z => !z.note).filter((z, q) => !used.includes(q)))); used = []; ph = 1; }
+    const base = z => ({ dh: z.dh, note: z.note }), pill = (L2, unit) => { let t = 0; return L2.map((z, q) => { t += z.dh; return Object.assign(base(z), { at: q, p: q === L2.length - 1 ? '?' : unit === 'QR' ? String(t / 100) : String(t) }); }); };
+    const rowP = (p, k, now) => ({ k: 'a' + k, lab: L(p.lab), items: p.items.map(z => Object.assign(base(z), z.st ? { st: z.st } : {}, now ? {} : {})), now, col: now ? GOLD : null });
+    const pileRow = o => { const nt = pile.filter(z => z.note).length; return Object.assign({ k: 'a0', lab: [], items: pile.map(z => Object.assign({}, z)), br: nt && nt < pile.length ? [nt] : [] }, o); };
+    const up = o => { const R = []; if (start) R.push({ k: 'd', lab: ['start'], items: start.map(base) }); if (LO) R.push({ k: 'b', lab: LO.lab, items: LO.items.map(base) }); if (HI) R.push({ k: 'd', lab: HI.lab, items: HI.items.map(base), now: o === 'hi', col: o === 'hi' ? GOLD : BLUE, fill: '#F3F8FE' });
+      if (AD) R.push({ k: 'c', lab: ['added'], items: AD.items, br: AD.br, now: true, col: GOLD, fill: '#FFFBEF' }); return { rows: R }; };
+    const role = (x, a) => [/smaller amount/.test(x) ? 'smaller' : /money spent/.test(x) ? 'spent' : /^Play shop/.test(x) ? 'price' : 'has'].concat(L(a.lab));
+    const counting = /Count the money you added/.test(all), take = /Take away/.test(all);
+    for (; i < N; i++) { const x = tx[i], a = mcAmts(x); let m;
+      if ((m = /^Put down (\d+) notes of QR (\d+)/.exec(x))) { start = mcxOf(+m[1] * +m[2] * 100, +m[2] * 100); fr.push(['s', { rows: [{ k: 'd', lab: ['start'], items: pill(start, 'QR'), now: true, col: GOLD }] }]); }
+      else if (/^(?:Play shop\. )?Put down/.test(x) && a.length) {
+        if (counting && !X.parts) { LO = { lab: role(x, a[0]), items: mcItems(a[0].v) }; fr.push(['u', up()]); }
+        else { const p = { lab: a[0].lab, items: take && !X.parts ? mcxComp(X, a[0].v) : mcItems(a[0].v) }; parts.push(p); if (take && !X.parts) { pile = p.items; fr.push(['t', { rows: [Object.assign(pileRow(), { lab: L(a[0].lab), k: 'a0', now: true, col: GOLD })] }]); } else fr.push(['p', { rows: parts.map((q, j) => rowP(q, j, j === parts.length - 1)) }]); } }
+      else if ((m = /^Put the (notes|coins) (?:together|you)/.exec(x)) && !/you added/.test(x)) { if (!pile.length) pile = mcxSort([].concat(...parts.map(p => p.items)).map(base)); const note = m[1] === 'notes', nt = pile.filter(z => z.note), cn = pile.filter(z => !z.note);
+        const R = pileRow({ now: true, col: GOLD }); R.items = note ? pill(nt, 'QR').concat(cn.map(base)) : nt.map(base).concat(pill(cn, 'dh')); fr.push(['q', { rows: [R] }]); }
+      else if (/^(?:100 dh or more|Exchange each)/.test(x)) { const k = Math.floor(mcSum(pile.filter(z => !z.note).map(z => z.dh)) / 100), u = mcxSub(pile, k * 100, q => !pile[q].note) || []; const nt = pile.filter(z => z.note).map(base), cn = pile.map((z, q) => Object.assign(base(z), u.includes(q) ? { st: 'pale' } : {})).filter(z => !z.note);
+        fr.push(['q', { rows: [{ k: 'a0', lab: [], items: nt.concat(mcxOf(k * 100, 100).map(z => Object.assign(z, { st: 'gold' })), cn), br: [nt.length + k], now: true, col: GOLD }] }]); pile = nt.concat(mcxOf(k * 100, 100), cn.filter(z => !z.st)); }
+      else if (/^That is the (?:total cost|money spent)/.test(x)) { if (!pile.length) pile = mcxSort([].concat(...parts.map(p => p.items)).map(base)); LO = { lab: [/cost/.test(x) ? 'total cost' : 'money spent', '?'], items: pile.length > 14 ? mcItems(mcSum(pile.map(z => z.dh))) : mcxSort(pile) }; const h = a[a.length - 1]; HI = { lab: [/start/.test(x) || !/paid/.test(x) ? 'has' : 'pays'].concat(L(h.lab)), items: mcItems(h.v) }; fr.push(['v', up('hi')]); }
+      else if (/^The money (?:paid|at the start) is|^Count up to/.test(x)) { const h = a[0]; HI = { lab: [/start/.test(x) ? (start ? 'start' : 'has') : /paid/.test(x) ? 'pays' : /bigger/.test(x) ? 'bigger' : 'make'].concat(L(h.lab)), items: mcItems(h.v) }; if (start) start = null; fr.push(['u', up('hi')]); }
+      else if (/^Add /.test(x)) { const am = mcAmts(x.replace(/^.*? make /, ''))[0], to = am.v, from = AD ? AD.to : mcSum(LO.items.map(z => z.dh)), v = to - from, q = /1 dh coins/.test(x) ? 1 : /10 dh coins/.test(x) ? 10 : /QR 1 notes/.test(x) ? 100 : 0, it = (q ? mcxOf(v, q) : mcItems(v)).map((z, j, Z) => Object.assign(base(z), { st: 'gold', at: j }, j === Z.length - 1 ? { p: mcxT(am.lab), ms: 1 } : {}));
+        const old = AD ? AD.items.map(z => Object.assign(base(z))) : []; AD = { to, items: old.concat(it), br: (AD ? AD.br : []).concat([old.length]) }; fr.push([start ? 'u' : LO.lab[1] === '?' ? 'v' : 'u', up()]); }
+      else if (/^Put the coins you added/.test(x)) { const u = mcxSub(AD.items, 100, q => !AD.items[q].note) || [], nt = AD.items.filter(z => z.note).map(base), cn = AD.items.map((z, q) => Object.assign(base(z), u.includes(q) ? { st: 'pale' } : {})).filter(z => !z.note); AD = { to: AD.to, items: nt.concat([{ dh: 100, note: true, st: 'gold' }], cn), br: [nt.length + 1] }; fr.push(['u', up()]); AD = { to: AD.to, items: nt.concat([{ dh: 100, note: true }], cn.filter(z => !z.st)), br: [nt.length + 1] }; }
+      else if (/^Count the money you added/.test(x)) { const S = mcxSort(AD.items.map(base)), nt = S.filter(z => z.note).length; let t = 0; AD = { to: AD.to, items: S.map((z, q) => { t += z.dh; return Object.assign(z, { at: q, p: q === S.length - 1 ? '?' : t < 100 ? String(t) : t % 100 ? `${Math.floor(t / 100)}.${String(t % 100).padStart(2, '0')}` : String(t / 100) }); }), br: nt && nt < S.length ? [nt] : [] };
+        if (AD.items.some(z => !z.note)) { let r = 0; const nq = S.filter(z => z.note); AD.items.forEach((z, q) => { if (z.p === '?') return; r = mcSum(S.slice(0, q + 1).map(y => y.dh)); z.p = nq.length ? z.note ? String(r / 100) : String(mcSum(S.slice(nq.length, q + 1).map(y => y.dh))) : String(r); }); }
+        fr.push([LO.lab[1] === '?' ? 'v' : 'u', up()]); }
+      else if (/^Take away/.test(x)) { if (/from the money/.test(x)) pile = pile.length ? pile : mcxSort([].concat(...parts.map(p => p.items)).map(base));
+        const was = pile.map(z => z.st === 'gold' ? base(z) : z), u = mcxSub(was, a[0].v, q => !was[q].st && (/in notes/.test(x) ? was[q].note : /in coins/.test(x) ? !was[q].note : true)) || []; pile = was.map((z, q) => u.includes(q) ? Object.assign(base(z), { st: 'gone' }) : z); fr.push([X.parts ? 'q' : 't', { rows: [pileRow({ lab: X.parts ? [] : L(X.hi.lab) })] }]); }
+      else if (/Exchange a QR 1 note for 100 dh/.test(x)) { const k = pile.map((z, q) => q).filter(q => pile[q].dh === 100 && !pile[q].st).pop(); const add = mcxExch(X, pile.filter(z => !z.note)); pile = pile.map((z, q) => q === k ? Object.assign(base(z), { st: 'pale' }) : z).concat(add.map(z => Object.assign(z, { st: 'gold' }))); fr.push(['t', { rows: [pileRow({ lab: L(X.hi.lab) })] }]); }
+      else if (/^Count (?:what is left|the money that is left)/.test(x)) { const lf = pile.filter(z => z.st !== 'gone' && z.st !== 'pale'); let q = 0, t = 0; const nq = lf.filter(z => z.note).length, mix = nq && nq < lf.length; pile = pile.map(z => { if (z.st === 'gone' || z.st === 'pale') return z; q++; if (mix && q === nq + 1) t = 0; t += z.dh; return Object.assign(base(z), { at: q - 1, p: q === lf.length ? '?' : z.note ? String(t / 100) : String(t) }); }); fr.push([X.parts ? 'q' : 't', { rows: [pileRow({ lab: X.parts ? [] : L(X.hi.lab) })] }]); }
+      else fr.push(fr.length ? fr[fr.length - 1] : ['p', { rows: [] }]); }
+    const pl = {}; fr.forEach(([p, F]) => { (pl[p] = pl[p] || []).push(F); }); if (pl.s) { pl.u = pl.s.concat(pl.u); }
+    const mk = {}; fr.forEach(([p, F]) => { const q = p === 's' ? 'u' : p; out.push(() => mcxTrays(F, mk[q] = mk[q] || mcxPlan(pl[q]))); });
+    return out;
+  }
+  // play money for v that the later "Take away" can be made from
+  function mcxComp(X, v) {
+    const R = Math.floor(v / 100) * 100, D = v % 100, lo = X.lo ? X.lo.v : 0, r = Math.floor(lo / 100) * 100, d = lo % 100;
+    if (X.digits) return X.digits.slice();
+    const nt = R <= 800 ? mcxOf(R, 100) : mcItems(r).concat(mcItems(R - r)), cs = D < d || !D ? [mcItems(D)] : [mcItems(D), mcxOnes(D), mcxSort(mcItems(d).concat(mcItems(D - d)))];
+    return mcxSort(nt).concat(cs.find(c => mcxSub(c, d >= 0 && D >= d ? d : 0)) || mcItems(D));
+  }
+  function mcxExch(X, have) { const d = X.lo.v % 100, H = have.filter(z => !z.st).map(z => ({ dh: z.dh, note: false })); return [mcxOf(100, 10), mcxOf(100, 25), [50, 25, 25].map(q => ({ dh: q, note: false })), mcxSort(mcItems(d).concat(mcItems(100 - d)))].find(c => mcxSub(H.concat(c), d)); }
+  // Make it in columns: the chart, the exchange, what is taken away
+  function mcxMakeCols(c, tx) {
+    const Q = c.k === 100 ? [10000, 1000, 100] : [100, 10, 1], hu = Math.max(c.a, c.b) >= 100 || (c.op === '+' && c.a + c.b >= 100), at = hu ? 0 : 1, dg = v => [Math.floor(v / 100), Math.floor(v / 10) % 10, v % 10].slice(at), pc = (n, j) => Array.from({ length: n }, () => ({ dh: Q[j + at], note: Q[j + at] >= 100 }));
+    const hd = (c.k === 100 ? ['QR 100', 'QR 10', 'QR 1'] : ['QR 1', '10 dh', '1 dh']).slice(at), nc = hd.length, per = nc === 3 ? 4 : 5, da = dg(c.a), db = dg(c.b), names = c.k === 100 ? ['QR 100 note', 'QR 10 note', 'QR 1 note'] : ['QR 1 note', '10 dh coin', '1 dh coin'], jOf = s => names.findIndex(n => n === s) - at;
+    let cells = da.map((n, j) => [pc(n, j), []]); const plus = c.op === '+', Fs = [], cl = z => { const q = Object.assign({}, z); if (q.st === 'gold') delete q.st; delete q.at; return q; }, clean = () => { cells = cells.map(x => x.map(y => y.map(cl))); };
+    const fmtV = v => c.k === 100 ? `QR ${v}` : /QR/.test(c.la) && v >= 100 ? (v % 100 ? `QR ${Math.floor(v / 100)} and ${v % 100} dh` : `QR ${v / 100}`) : `${v} dh`;
+    let line = false, cap = '';
+    tx.forEach(x => { let m; clean(); const S = { line, cap };
+      if (/^Make .*the same way/.test(x)) { cells = cells.map((v, j) => [v[0], pc(db[j], j)]); line = S.line = true; }
+      else if (/^(?:Make|Put down)/.test(x)) { /* as it is */ }
+      else if ((m = /^Put the (.*?)s together/.exec(x))) { const j = jOf(m[1]); let u = cells[j][0].concat(cells[j][1]); S.col = j; line = S.line = false; if (u.length >= 10) { u = u.map((z, i) => i < 10 ? Object.assign(z, { st: 'pale' }) : z); if (cells[j - 1]) cells[j - 1] = [cells[j - 1][0], cells[j - 1][1].concat(pc(1, j - 1).map(z => Object.assign(z, { st: 'gold' })))]; } else u.forEach((z, i) => { z.at = i; }); cells[j] = [u, []]; }
+      else if ((m = /^Take away .*\. Start with the (.*)s\./.exec(x))) { cap = S.cap = `take away ${fmtV(c.b)}`; S.col = jOf(m[1]); S.tcol = [S.col]; }
+      else if ((m = /Exchange (?:a|the) (.*?) for ten (.*?)s\./.exec(x))) { const i = jOf(m[1]), j = jOf(m[2]); const k = cells[i][0].map((z, q) => q).filter(q => !cells[i][0][q].st).pop(); cells[i][0][k].st = 'pale'; cells[j][0] = cells[j][0].concat(pc(10, j).map(z => Object.assign(z, { st: 'gold' }))); S.col = j; }
+      else if (/^Take away \d/.test(x)) { for (const g of x.matchAll(/(\d+) (?:note|coin)s? of (QR 100|QR 10|QR 1|10 dh|1 dh)/g)) { const j = hd.indexOf(g[2]); let n = +g[1]; S.col = j; for (let q = cells[j][0].length - 1; q >= 0 && n; q--) if (!cells[j][0][q].st) { cells[j][0][q].st = 'gone'; n--; } } }
+      else if (/^Count/.test(x)) { let t = 0; S.tcol = cells.map((v, j) => j).filter(j => cells[j].flat().some(z => !z.st)); S.foot = cells.map((v, j) => { const n = v.flat().filter(z => !z.st).length; t += n * Q[j + at] / (c.k === 100 ? 100 : 1); return n ? (j === S.tcol[S.tcol.length - 1] ? '?' : fmtV(t)) : ''; }); }
+      S.cells = cells.map(v => v.map(y => y.map(z => Object.assign({}, z)))); Fs.push(S); });
+    const lines = [0, 1].map(k => Math.max(k ? 0 : 1, ...Fs.map(F => Math.max(...F.cells.map(v => Math.ceil(v[k].length / per)))))); if (!plus) lines.pop();
+    const mg = Math.max(...Fs.filter(F => !F.line).map(F => Math.max(...F.cells.map(v => Math.ceil(v[0].length / per))))); const l0 = plus ? Math.max(...da.concat(1).map(n => Math.ceil(n / per))) : lines[0]; if (plus) { lines[0] = l0; lines[1] = Math.max(lines[1], 1); while (lines[0] + lines[1] < mg) lines[1]++; }
+    const over = plus ? lines[0] : 0, D = { hd, lines, foot: true, cap: !plus };
+    // after "together" the second tray of a column only holds the new tens: they follow the pieces of the first
+    return Fs.map(F => () => { const S = Object.assign({}, F); if (plus && !F.line) S.cells = F.cells.map(v => [v[0].concat(v[1]), []]); return mcxChart(D, S); });
+  }
+  // Make it: share the money into piles
+  function mcxMakeShare(sh, tx) {
+    const n = sh.n, W = 640, tw = (W - 8) / n, V = sh.v; let stock = mcItems(V), piles = Array.from({ length: n }, () => []); const Fs = [], base = z => ({ dh: z.dh, note: z.note }); let trays = false;
+    tx.forEach(x => { stock = stock.map(base); piles = piles.map(p => p.map(base)); let m, S = {};
+      const swap = (f, q) => { const keep = stock.filter(z => !f(z)), v = mcSum(stock.filter(f).map(z => z.dh)); const nw = q === 0 ? [].concat(mcxOf(Math.floor(v / 1000) * 1000, 1000), mcxOf(v % 1000, 100)) : mcxOf(v, q); stock = mcxSort(keep.concat(nw.map(z => Object.assign(z, { st: 'gold' })))); };
+      if (/^Make \d+ piles/.test(x)) trays = S.tour = true;
+      else if (/^Exchange (?:the notes|the QR \d+ note)/.test(x)) { const q = /QR 10 notes/.test(x); if (q) { const e = V - V % 100, per = Math.floor(e / 1000 / n) * n * 1000; stock = mcxSort(stock.filter(z => !z.note).concat(mcxOf(per, 1000).concat(mcxOf(e - per, 100)).map(z => Object.assign(z, { st: 'gold' })))); } else swap(z => z.note, 100); }
+      else if (/^Exchange each QR 1 note/.test(x)) swap(z => z.note, /10 coins of 10/.test(x) ? 10 : 1);
+      else if ((m = /^Exchange the coins for (\d+) dh/.exec(x))) swap(z => !z.note, +m[1]);
+      else if ((m = /^Share the (notes|coins)/.exec(x))) { const w = m[1] === 'notes', g = stock.filter(z => z.note === w), ds = [...new Set(g.map(z => z.dh))]; let rest = stock.filter(z => z.note !== w); ds.forEach(d => { const L = g.filter(z => z.dh === d), k = Math.floor(L.length / n); piles.forEach(p => { for (let i = 0; i < k; i++) p.push({ dh: d, note: w, st: 'gold' }); }); rest = rest.concat(L.slice(k * n)); }); stock = mcxSort(rest); }
+      else if (/^Count the money in one/.test(x)) { S.count = true; }
+      Fs.push(Object.assign(S, { stock, piles, trays })); });
+    const f = Math.min(.72, (tw - 16) / 200), sf = .62, sp = Math.floor((W - 20) / (100 * sf)), sl = Math.max(...Fs.map(F => Math.ceil(F.stock.length / sp))), pl = Math.max(1, ...Fs.map(F => Math.ceil(F.piles[0].length / 2))), sh1 = sl * 66 * sf + 14, ph = pl * 66 * f + 14 + 36;
+    return Fs.map(F => () => { let s = '', T = ''; s += `<rect x="4" y="4" width="${W - 8}" height="${mcxN(sh1)}" rx="10" fill="#FAFBFC" stroke="${MUTE}" stroke-width="2"/>`;
+      F.stock.forEach((z, i) => { s += mcxItem(z, 14 + (i % sp + .5) * 100 * sf, 11 + (Math.floor(i / sp) + .5) * 66 * sf, sf, z.st); });
+      const y = sh1 + 18; if (F.trays) F.piles.forEach((p, j) => { const x = 4 + j * tw, on = F.count && !j; s += `<rect x="${mcxN(x + 3)}" y="${mcxN(y)}" width="${mcxN(tw - 6)}" height="${mcxN(ph)}" rx="10" fill="${on ? '#FFFBEF' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2.4}"/>`; if (F.tour) T += fdpG(j, mcxN(x + 3), mcxN(y), mcxN(tw - 6), mcxN(ph));
+        p.forEach((z, i) => { const px = x + 8 + (i % 2 + .5) * (tw - 16) / 2, py = y + 7 + (Math.floor(i / 2) + .5) * 66 * f; if (on) T += fdpG(i, mcxN(px - 48 * f), mcxN(py - 32 * f), mcxN(96 * f), mcxN(64 * f)); s += mcxItem(z, px, py, f, z.st); }); if (on) s += mcxAt(p.length - 1, mcxPill(x + tw / 2, y + ph - 20, '?', { size: 22 })); });
+      return svg(W, mcxN(sh1 + ph + 26), s + T); });
+  }
+  // ---- See it and Write it. Every scene gives {b: body, w, h}
+  const MCX_C = { r: ['#FDECEC', RED], b: ['#E8F0FB', BLUE], g: ['#E3F2E1', '#2E7D32'], y: ['#FFF8E1', GOLD], w: ['#fff', MUTE] };
+  // a label in a bar part: two lines when "QR 3 and 60 dh" does not fit
+  function mcxLab(x, y, w, t, fill, max) {
+    t = String(t); const two = / and /.test(t) && w < t.length * 11.5, L = two ? [t.replace(/ and .*/, ' and'), t.replace(/^.* and /, '')] : [t], z = mcxFit(L.reduce((a, b) => a.length > b.length ? a : b), w - 8, max || 25);
+    return L.map((r, i) => txt(mcxN(x), mcxN(y + 1 + (i - (L.length - 1) / 2) * (z + 3)), cmNb(r), { size: z, fill, w: 800 })).join('');
+  }
+  const mcxWs = (vs, labs, bw) => { const tot = mcSum(vs) || 1; let ws = vs.map((v, i) => Math.max(v / tot * bw, Math.min(bw / vs.length, / and /.test(labs[i] || '') ? 96 : Math.max(46, String(labs[i] || '').length * 12 + 14)))); for (let q = 0; q < 6; q++) { const k = bw / mcSum(ws), mn = vs.map((v, i) => Math.min(bw / vs.length, / and /.test(labs[i] || '') ? 92 : Math.max(46, String(labs[i] || '').length * 11.5 + 10))); ws = ws.map((w, i) => Math.max(mn[i], w * k)); } const k = bw / mcSum(ws); return ws.map(w => w * k); };
+  const mcxPart = (x, y, w, h, p, at) => { const q = p.lab === '?', c = MCX_C[q ? 'y' : p.c || 'b'], e = p.lab === ''; return mcxAt(at, `<rect x="${mcxN(x)}" y="${y}" width="${mcxN(w)}" height="${h}" rx="4" fill="${e && !p.solid ? '#fff' : c[0]}" stroke="${e && !p.solid ? MUTE : c[1]}" stroke-width="3"${e && !p.solid ? ' stroke-dasharray="7 5"' : ''}/>` + (p.lab ? mcxLab(x + w / 2, y + h / 2, w, p.lab, p.ans ? BLUE : q ? INK : c[1], q ? 32 : 26) : '')); };
+  const mcxBrace = (x, w, y, up) => { const d = up ? -1 : 1, m = x + w / 2; return `<path d="M${mcxN(x + 2)} ${y}V${y + d * 10}H${mcxN(x + w - 2)}V${y}M${mcxN(m)} ${y + d * 10}V${y + d * 17}" fill="none" stroke="${INK}" stroke-width="2.4"/>`; };
+  // the bar model. B: {W: {lab, v}, parts: [{v, lab, c}], sum: {n, lab}, run: [counts under the parts], T: the count-on strip, tour}
+  function mcxBarS(B, D) {
+    const x0 = 14, bw = 612; let s = '', T = '', y = 6, t = 0;
+    if (D.whole) { if (B.W) { s += mcxPart(x0, y, bw, 58, { lab: B.W.lab, c: 'b', ans: B.W.ans }); if (B.tour) T += fdpG(99, x0, y, bw, 58); } y += 66; }
+    const ws = mcxWs(D.vs, D.labs, bw), xs = ws.map((w, i) => x0 + mcSum(ws.slice(0, i)));
+    if (!B.parts.length) s += mcxPart(x0, y, bw, 66, { lab: '' });
+    else B.parts.forEach((p, i) => { s += mcxPart(xs[i], y, ws[i], 66, p, B.tour && i < (B.tourN || 99) ? i : null); if (B.tour && i < (B.tourN || 99)) { T += fdpG(i, mcxN(xs[i]), y, mcxN(ws[i]), 66); t++; } });
+    if (B.parts.length && B.parts.length < D.vs.length) { const x = xs[B.parts.length]; s += mcxPart(x, y, x0 + bw - x, 66, { lab: '' }); }
+    T = T.replace('data-tour="99"', `data-tour="${t}"`); y += 66;
+    if (D.under) { if (B.run) B.run.forEach((r, i) => { T += fdpG(i, mcxN(xs[i]), y - 66, mcxN(ws[i]), 66); s += mcxAt(i, mcxPill(xs[i] + ws[i] - 24, y + 24, r, { size: 22 })); });
+      if (B.sum) { const w = mcSum(ws.slice(0, B.sum.n)); s += mcxBrace(x0, w, y + 5) + (B.sum.lab === '' ? `<rect x="${mcxN(x0 + w / 2 - 30)}" y="${y + 24}" width="60" height="32" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="6 4"/>` : mcxPill(x0 + w / 2, y + 40, B.sum.lab, { size: 25, h: 36, min: 46, fill: '#fff', col: INK, ink: INK })); } y += 62; }
+    if (D.track) { y += 6; if (B.T) { const K = B.T, tot = K.a + mcSum(K.hops.map(z => z.v)), nh = K.hops.length, mn = Math.min(56, (bw - 90) / (nh || 1)), h0 = K.hops.map(z => Math.max(mn, z.v / tot * bw)), hz = mcSum(h0), hs = hz > bw - 90 ? h0.map(z => mn + (z - mn) * Math.max(0, bw - 90 - mn * nh) / (hz - mn * nh || 1)) : h0, wa = bw - mcSum(hs); let x = x0 + wa;
+      s += mcxPart(x0, y, wa, 46, { lab: K.la, c: 'r', solid: 1 }) + mcxPill(x0 + wa, y + 66, K.la0, { size: 21, min: 38 });
+      K.hops.forEach((z, i) => { const on = z.at != null; if (on) T += fdpG(z.at, mcxN(x), y, mcxN(hs[i]), 46); s += mcxPart(x, y, hs[i], 46, { lab: z.lab, c: 'y', solid: 1 }, on ? z.at : null); x += hs[i]; if (z.to) s += mcxAt(on ? z.at : null, mcxPill(Math.min(x, 612), y + 66, z.to, { size: 21, min: 34, ink: z.ans ? BLUE : null, col: z.ans ? BLUE : null, fill: z.ans ? '#E8F0FB' : null })); }); } y += 86; }
+    return { b: s + T, w: 640, h: y + 4 };
+  }
+  // riyals and dirhams, one bar each. R: {rows: [{nm, top, parts, tour, under, ans}]}
+  function mcxTwoS(R, D) {
+    const x0 = 116, bw = 508; let s = '', T = '', y = 0, t = 0;
+    R.rows.forEach((r, k) => { const ws = mcxWs(r.parts.map(p => p.v), r.parts.map(p => p.lab), bw); let x = x0; s += txt(8, y + 84, r.nm, { size: 23, anchor: 'start' });
+      if (r.top) { const w = bw; s += mcxBrace(x0, w, y + 52, true) + (r.top === '?' ? mcxPill(x0 + w / 2, y + 18, '?', { size: 24, min: 46 }) : txt(x0 + w / 2, y + 19, cmNb(r.top), { size: 28, fill: r.ans ? BLUE : INK, w: 800 })); }
+      r.parts.forEach((p, i) => { const on = r.tour && (r.tour === true || r.tour.includes(i)); s += mcxPart(x, y + 56, ws[i], 58, p, on ? t : null); if (on) T += fdpG(t++, mcxN(x), y + 56, mcxN(ws[i]), 58); if (p.under) s += mcxBrace(x, ws[i], y + 118) + txt(mcxN(x + ws[i] / 2), y + 149, cmNb(p.under), { size: 22, fill: '#2E7D32' }); x += ws[i]; });
+      y += r.parts.some(p => p.under) || D.under && k ? 166 : 126; });
+    return { b: s + T, w: 640, h: y + 2 };
+  }
+  // the number line. L: {A, B, la, lb, J: [{a, b, lab, u, cnt, back, ans}], tot, lab: {stop: label}, money}; D: {S: all the stops of the stage}
+  function mcxLineS(L, D) {
+    const W = 640, S = D.S, n = S.length - 1, x0 = 72, x1 = 566, span = S[n] - S[0] || 1, mg = Math.min(112, (x1 - x0) / n), free = (x1 - x0) - mg * n, X = {}; let x = x0, s = defs, T = '', t = 0; S.forEach((v, i) => { if (i) x += mg + free * (v - S[i - 1]) / span; X[v] = x; });
+    const xv = v => { if (X[v] != null) return X[v]; let i = 1; while (i < n && S[i] < v) i++; return X[S[i - 1]] + (X[S[i]] - X[S[i - 1]]) * (v - S[i - 1]) / (S[i] - S[i - 1]); };
+    let top = 0; if (D.money) { [[L.A, L.la, 6], [L.B, L.lb, 326]].forEach(([v, l, x2]) => { const it = mcItems(v), f = Math.min(.62, 292 / (it.length * 100)); s += `<rect x="${x2}" y="4" width="308" height="82" rx="10" fill="#FAFBFC" stroke="${MUTE}" stroke-width="2"/>` + txt(x2 + 154, 19, cmNb(l), { size: 18 }); it.forEach((z, i) => { s += mcxItem(z, x2 + 154 + (i - (it.length - 1) / 2) * 100 * f, 56, f); }); }); top = 84; }
+    const Y = top + 128, lab = (v, l, c, b) => { const two = / and /.test(l), R = two ? [l.replace(/ and .*/, ' and'), l.replace(/^.* and /, '')] : [l]; const px = mcxN(xv(v)); let o = `<path d="M${px} ${Y - 13}V${Y + 13}" stroke="${INK}" stroke-width="3.4" fill="none"/>`; if (l === '?') return o + mcxPill(px, Y + 36, '?', { size: 26, min: 50 }); return o + R.map((r, i) => txt(px, Y + 33 + i * 23, cmNb(r), { size: 22, fill: c || INK, w: b ? 800 : 700 })).join(''); };
+    s += `<path d="M${x0 - 44} ${Y}H${x1 + 54}" stroke="${INK}" stroke-width="3.4" fill="none"/>`;
+    const used = {}; if (L.la != null) used[L.A] = [L.la, L.back ? INK : RED]; if (L.lb != null) used[L.B] = [L.lb, L.back ? RED : BLUE]; Object.keys(L.lab).forEach(v => { used[v] = [L.lab[v], L.labAns && +v === L.labAns ? BLUE : INK]; });
+    Object.keys(used).forEach(v => { s += lab(+v, used[v][0], used[v][1], 1); });
+    L.J.forEach((j, q) => { const now = j.now; if (j.u) { const k = Math.round(Math.abs(j.b - j.a) / j.u), sg = j.b < j.a ? -1 : 1; let tk = ''; for (let i = 0; i < k; i++) { const a = xv(j.a + sg * i * j.u), b = xv(j.a + sg * (i + 1) * j.u), m = (a + b) / 2, h = 62; 
+          const lb = j.land && i < k - 1 ? txt(mcxN(b), Y + 26, j.land(j.a + sg * (i + 1) * j.u), { size: Math.min(20, mcxFit('100', Math.abs(b - a), 20)) }) : ''; tk += i < k - 1 ? `M${mcxN(b)} ${Y - 8}V${Y + 8}` : '';
+          s += mcxAt(null, `<path d="M${mcxN(a)} ${Y - 6}Q${mcxN(m)} ${Y - 6 - h} ${mcxN(b)} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.6" marker-end="url(#cpaAh)"/>` + mcxPill(m, Y - 6 - h / 2 - 19, i === k - 1 && j.cnt !== 'was' ? '?' : String(i + 1), { size: Math.min(21, mcxFit('10', Math.abs(b - a) - 4, 21)), min: 30 }) + lb); if (now) t++; }
+        if (tk) s += `<path d="${tk}" stroke="${INK}" stroke-width="2.4" fill="none"/>`;
+        if (j.each) s += txt((xv(j.a) + xv(j.b)) / 2, Y - 88, cmNb(j.each), { size: 21, fill: '#6E4300' }); return; }
+      const a = xv(j.a), b = xv(j.b), m = (a + b) / 2, h = Math.min(130, 70 + Math.abs(b - a) * .18);
+      s += mcxAt(null, `<path d="M${mcxN(a)} ${Y - 6}Q${mcxN(m)} ${mcxN(Y - 6 - h)} ${mcxN(b)} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="4.4" marker-end="url(#cpaAh)"/>` + (j.lab ? mcxPill(m, Y - 6 - h / 2 - 21, j.lab, j.ans ? { size: 25, h: 36, col: BLUE, ink: BLUE, fill: '#E8F0FB' } : { size: 24, h: 34, min: 46 }) : '')); if (now) t++; });
+    if (D.tot && L.tot) { const a = xv(L.J[0].a), b = xv(L.J[L.J.length - 1].b), m = (a + b) / 2, y = Y + (D.two ? 78 : 66); s += `<path d="M${mcxN(a)} ${y}V${y + 12}H${mcxN(b)}V${y}" fill="none" stroke="#2E7D32" stroke-width="3.4"/>` + (L.tot === '?' ? mcxPill(m, y + 34, '?', { size: 25, min: 50, h: 36 }) : mcxPill(m, y + 34, L.tot, { size: 26, h: 38, col: BLUE, ink: BLUE, fill: '#E8F0FB' })); }
+    return { b: s + T, w: W, h: Y + (D.tot ? D.two ? 136 : 124 : 66) };
+  }
+  // numbers in columns, whole or with a point. C: {a, b, op, dec}; Q: {ex: [which exchanges], done: {}, cur, tour, up}
+  function mcxColS(C, Q) {
+    const pl = C.dec ? 3 : Math.max(String(C.a).length, String(C.b).length, C.op === '+' ? String(C.a + C.b).length : 0), dg = v => { const z = String(v).padStart(pl, ' '); return [...z]; }, cw = 84, W = 640, dot = C.dec ? 26 : 0, x0 = (W - pl * cw - dot) / 2 + 24, X = i => x0 + i * cw + (C.dec && i > 0 ? dot : 0), M = i => X(i) + cw / 2, hd = C.dec ? ['ones', 'tenths', 'hundredths'] : ['hundreds', 'tens', 'ones'].slice(3 - pl);
+    const a = dg(C.a), b = dg(C.b), plus = C.op === '+', na = a.map(z => +z || 0), nb = b.map(z => +z || 0), top = na.slice(), chg = {}; let s = '', T = '';
+    (Q.ex || []).forEach(i => { top[i] -= 1; top[i + 1] += 10; chg[i] = chg[i + 1] = 1; });
+    const cy = []; let c = 0; const res = []; for (let i = pl - 1; i >= 0; i--) { if (plus) { const z = na[i] + nb[i] + c; res[i] = z % 10; c = z >= 10 ? 1 : 0; cy[i - 1] = c; } else res[i] = top[i] - nb[i]; }
+    const H = 296; if (Q.cur != null) s += `<rect x="${X(Q.cur)}" y="2" width="${cw}" height="${H - 6}" rx="8" fill="#FFF1C4" stroke="none"/>`;
+    hd.forEach((h, i) => { s += txt(M(i), 18, h, { size: C.dec || pl > 2 ? 16 : 18, fill: '#5F6B7A' }); });
+    a.forEach((z, i) => { if (z === ' ') return; s += txt(M(i), 104, z, { size: 46, w: 800, fill: RED }); if (chg[i]) s += `<path d="M${M(i) - 20} 122L${M(i) + 20} 84" stroke="${INK}" stroke-width="4" stroke-linecap="round" fill="none"/>` + txt(M(i), 56, top[i], { size: 32, w: 800, fill: '#6E4300' }); });
+    b.forEach((z, i) => { if (z !== ' ') s += txt(M(i), 162, z, { size: 46, w: 800, fill: BLUE }); });
+    if (plus && Q.carry) Object.keys(Q.carry).forEach(i => { s += txt(M(+i), 56, '1', { size: 32, w: 800, fill: '#6E4300' }); });
+    if (C.dec) { s += txt(X(1) - dot / 2, 104, '.', { size: 46, w: 800, fill: RED }) + txt(X(1) - dot / 2, 162, '.', { size: 46, w: 800, fill: BLUE }); if (Q.pt) s += txt(X(1) - dot / 2, 238, '.', { size: 46, w: 800 }); }
+    s += txt(x0 - 40, 162, C.op, { size: 46, w: 800 }) + `<path d="M${x0 - 66} 194H${X(pl - 1) + cw + 8}" stroke="${INK}" stroke-width="4" fill="none"/>`;
+    for (let i = 0; i < pl; i++) { const lead = !C.dec && res[i] === 0 && res.slice(0, i).every(z => !z) && i < pl - 1; if (Q.done && Q.done[i]) { if (!(lead && Q.end)) s += txt(M(i), 240, res[i], { size: 46, w: 800, fill: Q.end ? BLUE : INK }); } else { if (lead && Q.end) continue; const ask = Q.tour && Q.tour.includes(i); s += `<rect x="${X(i) + 14}" y="212" width="${cw - 28}" height="54" rx="7" fill="#fff" stroke="${ask ? INK : MUTE}" stroke-width="${ask ? 2.8 : 2.2}" stroke-dasharray="6 4"/>` + (ask ? txt(M(i), 240, '?', { size: 32 }) : ''); } }
+    if (Q.tour) Q.tour.forEach((i, k) => { T += fdpG(k, X(i), 30, cw, H - 36); });
+    return { b: s + T, w: W, h: H };
+  }
+  // lines of big words or numbers in boxes: "QR 1 = 100 dh", the choices, the total with a point
+  const mcxSay = L => ({ b: L.map((r, i) => { const w = Math.max(150, String(r.t).length * 19 + 34), y = 14 + i * 74; return fdpG(i, 320 - w / 2, y, w, 58) + mcxAt(i, `<rect x="${mcxN(320 - w / 2)}" y="${y}" width="${mcxN(w)}" height="58" rx="12" fill="${r.c === 'b' ? '#E8F0FB' : '#fff'}" stroke="${r.c === 'b' ? BLUE : INK}" stroke-width="2.8"/>` + txt(320, y + 30, cmNb(r.t), { size: 30, w: 800 })); }).join(''), w: 640, h: L.length * 74 + 20 });
+  const mcxPoint = () => { let s = ''; [[150, 110, 'riyals'], [330, 84, 'dirhams'], [420, 84, '']].forEach(([x, w, n], i) => { s += fdpG(i, x, 40, w, 92) + `<rect x="${x}" y="40" width="${w}" height="92" rx="10" fill="#fff" stroke="${INK}" stroke-width="3" stroke-dasharray="8 5"/>`; }); return { b: s + txt(92, 88, 'QR', { size: 46, w: 800 }) + txt(296, 112, '.', { size: 70, w: 800 }) + txt(205, 160, 'riyals', { size: 24 }) + txt(417, 160, 'dirhams, 2 digits', { size: 24 }), w: 640, h: 190 }; };
+  const mcxPlaces = (vs, k) => { const hu = vs.some(v => v / k >= 100); return { hd: (k === 100 ? ['QR 100', 'QR 10', 'QR 1'] : ['100 dh', '10 dh', '1 dh']).slice(hu ? 0 : 1), q: (k === 100 ? [10000, 1000, 100] : [100, 10, 1]).slice(hu ? 0 : 1) }; };
+
+  // the steps of one stage -> one svg each. X: what mcMatch knows (parts, lo, hi, cols, share, F, key, cost); wr: Write it
+  function mcxDraw(X, tx, wr) {
+    tx = tx.map(mcxT); const pts = wr && tx.some(x => /Line up the points/.test(x)), N = tx.length, F = X.F, key = X.key, out = [], EQ = /((?:QR )?[\d,.]+(?: dh)?(?: [+−×÷] (?:QR )?[\d,.]+(?: dh)?)+) = ((?:QR )?[\d,]+(?:\.\d+)?(?: dh)?)/;
+    const NL = /(?:jump|count) (?:up |back )?(?:from|QR|\d)|number line|Count on: \d|jumps? of/i, amt = x => mcAmts(x), full = s => /QR|dh/.test(s) ? s : null;
+    const colr = i => ['r', 'b', 'g', 'y'][i % 4], P = X.parts ? X.parts.map((p, i, A) => ({ v: p.v, lab: p.lab, c: A.length > 2 && A.every(z => z.v === p.v) ? 'r' : colr(i) })) : [];
+    const lastA = wr ? amt(tx[N - 1]).filter(a => a.v === key).map(a => a.lab).filter((l, i, L) => L.indexOf(l) === i) : [], AL = lastA.length ? lastA : [F(key)], alts = AL.length > 1 ? AL.slice(-2).join(' = ') : AL[0];
+    // ---- what the stage needs from its first step on, so that the picture keeps its size
+    const allJ = []; tx.forEach(x => { for (const m of x.matchAll(/(?:Jump|jump|Count up|count up|number line) from (.+?) to (.+?)(?=[.:]? |[.:]$|$)(?!and \d+ dh)/g)) { const a = amt(m[0]); if (a.length > 1) allJ.push([a[0].v, a[1].v]); } });
+    let sc = '', B = null, R = null, L = null, C = null, K = null, eq = []; const fr = [];
+    const riy = v => Math.floor(v / 100), dhs = v => v % 100;
+    const two = () => { const E = P.length ? P : [], rs = E.map(p => riy(p.v)), ds = E.map(p => X.dh ? p.v : dhs(p.v)); const row = (nm, L2, l) => ({ nm, v: L2, parts: L2.map((v, i) => ({ v, lab: l(v), c: E.length > 2 && E.every(z => z.v === E[0].v) ? 'r' : colr(i) })).filter(z => z.v) }); return { add: 1, rs: mcSum(rs), ds: mcSum(ds), rows: [row('riyals', rs, v => `QR ${v}`), row('dirhams', ds, v => `${v} dh`)].filter(r => r.parts.length) }; };
+    const twoSub = ex => { const h = X.hi.v, l = X.lo.v, rh = riy(h) - (ex ? 1 : 0), dh = dhs(h) + (ex ? 100 : 0); return { sub: 1, ex, rh, dh, rl: riy(l), dl: dhs(l) }; };
+    const subRows = (Z, a, b, ask) => [{ nm: 'riyals', top: `QR ${Z.rh}`, parts: a ? [{ v: Z.rl, lab: `QR ${Z.rl}`, c: 'r' }, { v: Math.max(Z.rh - Z.rl, .3), lab: a === 1 ? '?' : `QR ${Z.rh - Z.rl}`, c: 'y' }] : [{ v: Z.rh, lab: `QR ${Z.rh}`, c: 'b' }], tour: ask === 0 ? [0, 1] : null }, { nm: 'dirhams', top: `${Z.dh} dh`, parts: b ? [{ v: Z.dl, lab: `${Z.dl} dh`, c: 'r' }, { v: Z.dh - Z.dl, lab: b === 1 ? '?' : `${Z.dh - Z.dl} dh`, c: 'y' }].filter(z => z.v) : [{ v: Z.dh, lab: `${Z.dh} dh`, c: 'b' }], tour: ask === 1 ? [0, 1] : null }].filter((r, i) => i ? Z.dh || Z.dl : Z.rh || Z.rl);
+    const push = d => fr.push(Object.assign({ sc, eq: eq.slice() }, d));
+    const line = (a, b, la, lb) => { sc = 'line'; L = { A: a, B: b, la, lb, J: [], lab: {}, tot: null }; }, old = () => { L.J.forEach(j => { j.now = false; if (j.cnt === 'now') j.cnt = 'was'; if (j.lab === '?' && j.val) j.lab = j.val; }); if (L.tot === '?') L.tot = null; }, snapL = o => push({ L: Object.assign({}, L, { J: L.J.map(j => Object.assign({}, j)), lab: Object.assign({}, L.lab) }, o || {}) });
+    const jl = (a, b) => { const v = Math.abs(b - a); return X.unit === 'dh' && !(v === 100) || v < 100 ? `${fmt(v)} dh` : v % 100 ? F(v) : /dh/.test((L.la || '') + '') && /dh/.test(L.lb || '') && !/QR/.test((L.la || '') + (L.lb || '')) ? `${fmt(v)} dh` : `QR ${v / 100}`; };
+    const snapB = o => push({ B: Object.assign({}, B, { parts: B.parts.map(p => Object.assign({}, p)) }, o || {}) });
+    let pc = null, pos = 0, bk = null;   // the money itself: pieces, how many are counted
+    const multi = P.length > 2 && P.every(p => p.v === P[0].v), cost = X.parts ? mcSum(X.parts.map(p => p.v)) : 0, endV = X.hi ? X.hi.v : 0;
+    tx.forEach((x, k) => { const last = wr && k === N - 1, a = amt(x), e = EQ.exec(x.replace(/QR \d+ and (?=\d+ dh [+−])/g, z => z)); let m; eq = eq.filter(z => z.keep);
+      // ---- a list to choose from, words about the units
+      if (/^Read the choices|^Find your answer in the list/.test(x)) { const ch = X.choices && X.choices.length ? X.choices : a.map(z => z.lab); if (ch.length) { fr.push({ sc: 'say', S: ch.map(t => ({ t })) }); return; } }
+      if (/^Write the total with a point/.test(x)) { fr.push({ sc: 'point' }); return; }
+      if (/^Write the dirhams as riyals/.test(x)) { fr.push({ sc: 'say', S: [{ t: '100 dh = QR 1' }, { t: '? dh = QR ? and ? dh' }] }); return; }
+      if (/^Write both amounts in dirhams/.test(x)) { fr.push({ sc: 'say', S: [{ t: 'QR 1 = 100 dh' }].concat([[X.cols.la, X.cols.a], [X.cols.lb, X.cols.b]].filter(z => /QR/.test(z[0]) && z[0] !== 'QR 1').map(z => ({ t: `${z[0]} = ${z[1]} dh` }))) }); return; }
+      if (/^QR [\d.]+ is \d+ dh\.(?: QR 1 is 100 dh\.)?$/.test(x)) { fr.push({ sc: 'pay', pay: { lab: a[0].lab, v: a[0].v, both: a.length > 2 } }); return; }
+      if (X.cols && /^QR .* is \d+ dh/.test(x) && !/^QR 1 is 100 dh\. Write/.test(x)) { const S = x.split(/\. ?/).map(z => /^(QR .*) is (\d+ dh)$/.exec(z)).filter(Boolean).map(z => ({ t: `${z[1]} = ${z[2]}` })); if (!/Write them/.test(x)) { fr.push({ sc: 'say', S }); return; } }
+      if (/^Add the notes: /.test(x)) { const g = /: ((?:QR \d+(?: \+ )?)+) = /.exec(x)[1].split(' + ').map(z => ({ dh: +z.slice(3) * 100, note: true })); let q = 0; sc = ''; fr.push({ sc: 'money', M: { rows: [{ k: 'a', items: g.map((z, i) => { q += z.dh; return Object.assign(z, { p: !wr && i === g.length - 1 ? '?' : String(q / 100), at: i }); }) }] } }); return; }
+      // ---- columns
+      if (X.cols || pts) { if (!C) { C = X.cols ? { a: X.cols.a, b: X.cols.b, op: X.cols.op } : { a: X.parts[0].v, b: X.parts[1].v, op: '+', dec: 1 }; K = { ex: [], done: {}, carry: {} }; }
+        const pl = C.dec ? 3 : Math.max(String(C.a).length, String(C.b).length, C.op === '+' ? String(C.a + C.b).length : 0), iO = pl - 1, iT = pl - 2, iH = pl - 3; K.cur = null; K.tour = null; let did = false; sc = 'col';
+        if (/10 ones for 1 ten/.test(x)) { K.carry[iT] = 1; if (!/Ones:/.test(x)) { K.cur = iO; } did = true; } if (/10 tens for 1 hundred/.test(x)) { K.carry[iH] = 1; did = true; }
+        if (/1 hundred for 10 tens/.test(x)) { K.ex.push(iH); K.cur = iT; did = true; } if (/1 ten for 10 ones/.test(x)) { K.ex.push(iT); K.cur = iO; did = true; }
+        if (/Write the new 1 above/.test(x)) { K.carry[0] = 1; K.cur = 0; did = true; }
+        if (/the point straight down/.test(x)) { K.pt = 1; K.cur = null; did = true; }
+        [[/Ones:|Add the ones:/, iO], [/Tens:|Add the tens:/, iT], [/Hundreds:/, iH], [/Hundredths/, 2], [/Tenths/, 1], [/Exchange 1 ten for 10 ones: \d+ −/, iO]].forEach(([re, i]) => { const g = re.exec(x); if (!g) return; K.cur = i; did = true; const seg = x.slice(g.index).split(/(?=Tens:|Hundreds:)/).filter(z => re.test(z))[0] || ''; if (/ = \d/.test(seg)) { K.done[i] = 1; if (/Tenths/.test(seg) && /= 1\d/.test(seg)) K.done[i] = 0, eq = [{ t: '7 tenths + 5 tenths = 12 tenths' }]; } });
+        if (/Exchange 10 tenths/.test(x)) { K.done[1] = 1; K.cur = 1; }
+        if (/^(?:Add|Subtract) the ones, then/.test(x)) K.tour = Array.from({ length: pl }, (_, i) => pl - 1 - i).filter(i => !(C.op === '+' && i < pl - Math.max(String(C.a).length, String(C.b).length)) );
+        if (last) { K.end = 1; K.cur = null; K.pt = C.dec; for (let i = 0; i < pl; i++) K.done[i] = 1; }
+        if (!did && !last && !K.tour && C.dec && !/Line up/.test(x)) K.cur = null;
+        push({ C, Q: { ex: K.ex.slice(), done: Object.assign({}, K.done), carry: Object.assign({}, K.carry), cur: K.cur, tour: K.tour, end: K.end, pt: K.pt }, ans: last ? alts : '' }); return; }
+      if (X.gain && (/^Take away|spends/.test(x) || sc === 'line' && last)) { const s0 = cost, lo = X.gain; if (sc !== 'line') { line(s0 - lo, s0, null, F(s0)); L.back = 1; }
+        if (last) { old(); if (L.J.length === 1 && e && amt(e[1])[0].v < s0) L.J.push({ a: amt(e[1])[0].v, b: key, lab: `−${amt(e[1])[1].lab}`, now: 1 }); L.lab[key] = AL[0]; L.labAns = key; snapL(); return; }
+        if (e) { const p = amt(e[1]); L.J = [{ a: p[0].v, b: p[0].v - p[1].v, lab: `−${p[1].lab}`, now: 1 }]; L.lab[p[0].v - p[1].v] = amt(e[2])[0].lab; } else { L.J = [{ a: s0, b: s0 - lo, lab: `−${F(lo)}`, now: 1 }]; L.lab[s0 - lo] = '?'; } snapL(); return; }
+      // ---- the bar model: its first words
+      if (/^Draw a bar model/.test(x)) { sc = 'bar'; B = { W: null, parts: [] };
+        if ((m = /: (.+?) in (\d+) equal parts/.exec(x))) { B.W = { lab: a[0].lab }; B.parts = Array.from({ length: +m[2] }, (_, i) => ({ v: 1, lab: i ? '' : '?', c: 'r', solid: 1 })); }
+        else if (/The whole is (?:QR|\d)/.test(x)) { B.W = { lab: a[0].lab }; if (/One part is/.test(x)) B.parts = [{ v: X.lo.v, lab: X.lo.lab, c: 'r' }, { v: X.hi.v - X.lo.v, lab: '?' }]; else if (/The parts are/.test(x)) B.parts = P.concat([{ v: endV - cost, lab: '?' }]); }
+        else { B.parts = /One part is/.test(x) && !/The other part/.test(x) ? P.slice(0, 1) : P.slice(); if (/The whole is|Each part is/.test(x)) B.W = { lab: '?' }; }
+        snapB(); return; }
+      if (sc === 'bar' && !(X.sub2 && /Exchange QR 1/.test(x)) && !NL.test(x.replace(/Count on (?:QR )?\d.*/, '')) && !/riyals:|dirhams:/.test(x)) { let o = {}; B.T0 = null;
+        if (/^The (?:other part is (?:QR|\d)|whole is the total)/.test(x)) { B.parts = P.slice(); B.W = { lab: '?' }; snapB(); return; }
+        if (/^One part is|That part is taken away|^The parts are the money spent/.test(x)) { B.parts = X.lo && !X.parts ? [{ v: X.lo.v, lab: X.lo.lab, c: 'r' }, { v: X.hi.v - X.lo.v, lab: '?' }] : P.concat([{ v: endV - cost, lab: '?' }]); snapB(); return; }
+        const spent = endV > 0 && X.parts && !X.gain; // the parts are the prices and what is left
+        if (/^(?:Add the first two: .*☐)/.test(x)) { snapB({ sum: { n: 2, lab: '?' }, W: { lab: '' }, tour: 1, tourN: 2 }); return; }
+        if (/to that: .*☐/.test(x)) { snapB({ sum: { n: 2, lab: '' }, tour: 1 }); return; }
+        if (/☐/.test(x) && spent) { B.parts = P.concat([{ v: endV - cost, lab: '', solid: 0 }]); snapB({ sum: { n: P.length, lab: '?' }, tour: 1, tourN: P.length }); return; }
+        if (/☐/.test(x)) { snapB({ tour: 1 }); return; }
+        // the written sums
+        if (spent) { B.parts = P.concat([{ v: endV - cost, lab: '' }]);
+          if ((m = /Riyals: (.+? = QR \d+)\. Dirhams: (.+? = \d+ dh)/.exec(x))) { eq = [{ t: m[1] }, { t: m[2] }]; B.sum = null; snapB({ sum: { n: P.length, lab: '?' }, tour: 1, tourN: P.length }); return; }
+          if ((m = /Count in \d+s: ([\d, ]+)/.exec(x))) { snapB({ run: m[1].split(', ').map((z, i, Z) => i === Z.length - 1 ? z : z) }); return; }
+          B.sum = { n: P.length, lab: a.filter(z => z.v === cost).map(z => z.lab)[0] || F(cost) }; if (e && !/Exchange/.test(x)) eq = [{ t: `${e[1]} = ${e[2]}` }]; if (/Exchange 100/.test(x)) eq = [{ t: '100 dh = QR 1' }]; snapB(/Exchange|^The cost|spends/.test(x) ? {} : { tour: 1, tourN: P.length }); return; }
+        if (/^Add: .*all the money/.test(x)) { B.W = { lab: a.filter(z => z.v === cost)[0].lab }; snapB({ tour: 1 }); return; }
+        // count on under the bar
+        const un = z => { const q = amt(z)[0]; return q || { v: +z * (X.unit === 'dh' ? 1 : 100), lab: z }; }, short = v => X.unit === 'dh' ? String(v) : String(v / 100), LB = v => X.unit === 'dh' ? `${v} dh` : `QR ${v / 100}`;
+        if ((m = /^Add the first two: (.+?) = (QR \d+)/.exec(x))) { B.sum = { n: 2, lab: m[2] }; snapB({ tour: 1, tourN: 2 }); return; }
+        const tr = (s0, hops) => { B.T = { a: s0, la: LB(s0), la0: short(s0), hops }; };
+        if ((m = /^Start at (.+?)(?:, the bigger price)?\. Count on (.+?)\.$/.exec(x))) { const s0 = a[0].v, n = a[1].v, u = X.unit === 'dh' ? 1 : 100, st = n / u > 10 ? 10 * u : u; const H = []; for (let v = st; v <= n; v += st) H.push({ v: st, lab: short(st), to: v >= n ? '?' : short(s0 + v), at: H.length }); tr(s0, H); snapB(); return; }
+        if ((m = /^Start at (.+?)\. (\d+) is (\d+) and (\d+)/.exec(x))) { const u = X.unit === 'dh' ? 1 : 100; tr(a[0].v, [+m[3], +m[4]].map((v, i) => ({ v: v * u, lab: String(v), at: i }))); snapB(); return; }
+        if ((m = /(?:first two\. (\d+) is (\d+) and (\d+)|First add (\d+)): /.exec(x)) || e && !last) { const p = amt(e[1]), r = amt(e[2])[0], u = X.unit === 'dh' ? 1 : 100; if (!B.T || B.T.end !== p[0].v && B.T.a !== p[0].v) tr(p[0].v, []); const H = B.T.hops.map(z => Object.assign({}, z, { at: null })), i = H.findIndex(z => z.v === p[1].v && !z.to); const nw = { v: p[1].v, lab: short(p[1].v), to: short(r.v), at: 0 }; if (i >= 0) H[i] = nw; else H.push(nw); B.T = Object.assign({}, B.T, { hops: H, end: r.v }); if (m && m[4]) { const rest = X.parts[2].v - p[1].v; H.push({ v: rest, lab: short(rest) }); } if (B.sum && B.sum.n === 2 && p[0].v > B.sum.v) B.sum = B.sum; snapB(); return; }
+        if (last) { B.W = { lab: AL[0], ans: 1 }; if (B.T) { const H = B.T.hops.map(z => Object.assign({}, z, { at: null })); if (e) { const p = amt(e[1]), r = amt(e[2])[0], i = H.findIndex(z => (z.v === p[p.length - 1].v) && (!z.to || z.to === '?')); if (i >= 0) H[i] = Object.assign({}, H[i], { to: short(r.v), ans: 1, at: 0 }); else if (H.length && H[H.length - 1].to === '?') H[H.length - 1] = Object.assign({}, H[H.length - 1], { to: short(r.v), ans: 1 }); else H.push({ v: p[p.length - 1].v, lab: short(p[p.length - 1].v), to: short(r.v), ans: 1, at: 0 }); } B.T = Object.assign({}, B.T, { hops: H }); } snapB({ ans: AL.length > 1 ? alts : '' }); return; }
+        if (/^Jump|^Count|^Exchange/.test(x) === false) { snapB(); return; } }
+      // ---- riyals and dirhams, one bar each
+      if (X.sub2 && /riyals|dirhams|Exchange QR 1|^So/i.test(x)) { sc = 'two'; if (!R) R = { a: 0, b: 0, ex: false }; const needs = dhs(X.lo.v) > dhs(X.hi.v); let Z, rows; const r0 = R;
+        if (/Exchange QR 1 for 100 dh/.test(x)) { R.ex = true; Z = twoSub(true); rows = [{ nm: 'riyals', top: `QR ${Z.rh + 1}`, parts: [{ v: Z.rh, lab: `QR ${Z.rh}`, c: 'b' }, { v: 1, lab: 'QR 1', c: 'g' }], tour: [1] }, { nm: 'dirhams', top: `${Z.dh} dh`, parts: [{ v: 100, lab: '100 dh', c: 'g', under: '= QR 1' }].concat(Z.dh > 100 ? [{ v: Z.dh - 100, lab: `${Z.dh - 100} dh`, c: 'b' }] : []), tour: [0] }]; }
+        else { Z = twoSub(needs); if (/riyals/i.test(x)) { rows = subRows(Z, /☐/.test(x) ? 1 : 2, 0, 0); R.a = 2; } else if (/dirhams/i.test(x)) { rows = subRows(Z, 2, /☐/.test(x) ? 1 : 2, 1); } else rows = subRows(Z, 2, 2, null).map(r => { r.parts[1] && (r.parts[1].ans = 1); return r; }); }
+        push({ R: { rows }, ans: last ? alts : '' }); return; }
+      if (X.share && (/riyals|dirhams|left over|^So/i.test(x))) { sc = 'two'; const n = X.share.n, V = X.share.v, r = riy(V), q = Math.floor(r / n), lo = r % n, d = dhs(V) + lo * 100, dq = d / n; if (!R) R = { a: 0, b: 0 }; const ask = /☐/.test(x);
+        if (/Share the riyals/.test(x)) R.a = ask ? 1 : 2; else if (R.a === 1) R.a = 2; if (/Exchange the QR/.test(x)) R.ex = 1; if (/Share the dirhams/.test(x)) { R.ex = 1; R.b = ask ? 1 : 2; }
+        const cel = (v, st, on, l) => Array.from({ length: n }, (_, i) => ({ v, lab: st === 2 ? l(v) : st === 1 && !i ? '?' : '', c: 'r', solid: 1, ans: last && !i })), rows = [{ nm: 'riyals', top: `QR ${r}`, parts: cel(q, R.a, 1, v => `QR ${v}`).concat(lo ? [{ v: lo, lab: `QR ${lo}`, c: 'g' }] : []), tour: /Share the riyals/.test(x) ? true : /left over for/.test(x) ? [n] : null }];
+        if (R.ex || dhs(V)) rows.push({ nm: 'dirhams', top: `${d} dh`, parts: /left over for/.test(x) ? [{ v: 1, lab: `${lo * 100} dh`, c: 'g', under: `= QR ${lo}` }] : cel(dq, R.b, 1, v => `${v} dh`), tour: /Share the dirhams|left over for/.test(x) ? true : null }); push({ R: { rows }, ans: last ? alts : '' }); return; }
+      if (X.parts && !X.hi && /riyals|dirhams|Exchange|\bQR 1 and\b|^So/i.test(x) && (sc === 'bar' || sc === 'two' || /^(?:The riyals|Add the riyals|The dirhams)/.test(x)) && !(sc === 'bar' && !R && last)) {
+        if (/^Add the riyals, then/.test(x) && !wr) { fr.push({ sc: 'money', M: { rows: P.map((p, i) => ({ k: 'a' + i, lab: [p.lab].join('').replace(/ and /, ' and|').split('|'), items: mcItems(p.v).map(z => Object.assign({}, z)), tour: i })) } }); return; }
+        sc = 'two'; if (!R) { R = two(); R.t = {}; if (!R.rows.length) R = null; } const Z = R, k1 = Math.floor(Z.ds / 100), rest = Z.ds % 100, ask = /☐/.test(x);
+        if (/(?:Add|Multiply) the riyals|^The riyals/.test(x)) Z.t = { r: ask ? '?' : `QR ${Z.rs}`, on: 0 };
+        else if (/(?:Add|Multiply) the dirhams|^The dirhams/.test(x)) Z.t = { r: `QR ${Z.rs}`, d: ask ? '?' : `${Z.ds} dh`, on: 1 };
+        else if (/Exchange/.test(x)) Z.t = { r: '?', d: `${Z.ds} dh`, ex: 1 };
+        const t0 = Z.t, rows = Z.rows.map(r => ({ nm: r.nm, parts: r.parts.map(p => Object.assign({}, p)), top: r.nm === 'riyals' ? t0.r : t0.d }));
+        rows.forEach((r, i) => { if (t0.on === (r.nm === 'riyals' ? 0 : 1)) r.tour = true; });
+        if (t0.ex) { const rr = rows.find(r => r.nm === 'riyals'), dd = rows.find(r => r.nm === 'dirhams'); if (rr) rr.parts = rr.parts.concat([{ v: k1, lab: `QR ${k1}`, c: 'g' }]); if (dd) dd.parts = Array.from({ length: k1 }, (_, i) => ({ v: 100, lab: '100 dh', c: 'g', under: '= QR 1' })).concat(rest ? [{ v: rest, lab: `${rest} dh`, c: 'b' }] : []); if (!last) { if (dd) dd.tour = Array.from({ length: k1 }, (_, i) => i); } }
+        if (last) rows.forEach(r => { r.tour = null; if (r.nm === 'riyals') { r.top = `QR ${Z.rs + (t0.ex ? k1 : 0)}`; r.ans = 1; } else if (!t0.ex) { r.top = `${Z.ds} dh`; r.ans = 1; } else if (r.parts.length > k1) r.parts[k1].ans = 1; });
+        push({ R: { rows }, ans: last ? alts : '' }); return; }
+      // ---- taking away on the line: from right to left
+      if (X.back && (/Write .* at the end|Jump back|^QR \d+ is QR|^So/.test(x))) { const hv = X.hi.v, lv = X.lo.v; if (!L) { line(hv - lv, hv, null, X.hi.lab); L.back = 1; if (!/Jump/.test(x)) { snapL(); return; } }
+        old(); if (last) { L.lab[hv - lv] = AL[0]; L.labAns = hv - lv; snapL(); return; }
+        if ((m = /^Jump back (\d+) dh to (\d+) dh, then (\d+) dh more/.exec(x))) { L.J = [{ a: hv, b: +m[2], lab: `−${m[1]} dh`, now: 1 }, { a: +m[2], b: hv - lv, lab: `−${m[3]} dh`, now: 1 }]; L.lab = { [m[2]]: `${m[2]} dh`, [hv - lv]: '?' }; }
+        else if (/^QR \d+ is QR/.test(x)) { L.lab[a[0].v] = `${a[1].lab}`; if (!/ and /.test(a[1].lab)) L.lab[a[0].v] = x.replace(/^QR \d+ is /, '').replace(/\.$/, ''); L.J.forEach(j => { j.now = false; }); }
+        else { const w = amt(/Jump back (.+?)[.]/.exec(x)[1] + '')[0], from = L.J.length ? L.J[L.J.length - 1].b : hv; Object.keys(L.lab).forEach(v => { if (L.lab[v] === '?') L.lab[v] = F(+v); }); L.J.push({ a: from, b: from - w.v, lab: `−${w.lab}`, now: 1 }); L.lab[from - w.v] = from - w.v === hv - lv || /Write where/.test(x) ? '?' : F(from - w.v); }
+        snapL(); return; }
+      // ---- the number line, counting up
+      if (NL.test(x) || /Dirham jumps|Add the jumps|100 dh or more/.test(x) || sc === 'line') {
+        const u1 = z => /dh/.test(z) && !/QR/.test(z) ? 1 : 100, landF = (la, lb) => v => X.unit === 'dh' || (v % 100) ? String(v) : String(v / 100);
+        if (/^Find the total cost: \d/.test(x) && /Count up/.test(x)) { fr.push({ sc: 'bar', eq: [], B: { W: { lab: X.hi.lab }, parts: P.concat([{ v: endV - cost, lab: '?' }]), tour: 1, tourN: P.length } }); return; }
+        if (sc !== 'line') { let A, Bv, la, lb; if (/from (?:the total cost|that) to/.test(x)) { A = cost; la = F(cost); Bv = endV; lb = X.hi.lab; } else if (/^Find 1 on/.test(x)) { A = X.lo.v; la = X.lo.lab; Bv = X.hi.v; lb = X.hi.lab; } else { const q = a.filter(z => !/^QR 1 is 100/.test(x) || !(z.at < 18 && (z.v === 100))); const fA = /(?:from|Write) (.+)/.exec(x), z = amt(fA ? fA[1] : x); A = z[0].v; la = z[0].lab; Bv = X.hi ? X.hi.v : z[1].v; lb = X.hi ? X.hi.lab : z[1].lab; } line(A, Bv, la, lb);
+          if (/from (?:the total cost|that) to/.test(x)) { const st = mcStops(A, Bv, X.uu(A, Bv)); for (let i = 1; i < st.length; i++) { L.J.push({ a: st[i - 1], b: st[i], lab: st.length === 2 ? '?' : jl(st[i - 1], st[i]), now: 1 }); if (i < st.length - 1) L.lab[st[i]] = F(st[i]); } if (st.length > 2) L.tot = '?'; snapL(); return; } } else old();
+        if (/^(?:QR 1 is 100 dh|.*QR 1 is 100 dh\. Draw)/.test(x)) eq = [{ t: 'QR 1 = 100 dh' }];
+        if (/Add the jumps/.test(x) && !/^Count up from/.test(x)) { L.tot = '?'; L.J.forEach(j => { j.now = 1; }); snapL(); return; }
+        if (/^100 dh or more/.test(x)) { L.J.forEach(j => { j.now = /dh/.test(j.lab); }); L.tot = '?'; eq = [{ t: `${L.J.filter(j => /dh/.test(j.lab)).map(j => j.lab).join(' + ')} = ? dh` }]; snapL(); L.J.forEach(j => { j.now = 0; }); return; }
+        if (/^Dirham jumps/.test(x)) { L.J.forEach(j => { j.now = /dh/.test(j.lab); }); eq = [{ t: `${e[1]} = ${e[2]} = QR 1 and ${amt(e[2])[0].v - 100} dh`, keep: 1 }]; snapL(); return; }
+        if (last) { const single = L.J.length === 1 && !L.J[0].u, noJ = !L.J.length; if (noJ) L.J.push({ a: L.A, b: L.B, now: 1 }); if (single || noJ) { L.J[0].lab = AL[0]; L.J[0].ans = 1; snapL({ ans: AL.length > 1 ? alts : '' }); } else { L.tot = AL[0]; snapL(); } fr[fr.length - 1].ans = AL.length > 1 ? alts : ''; return; }
+        if (/^Count up from .*: .*(?:then|How big)|How big is the jump/.test(x)) { const st = mcStops(L.A, L.B, X.uu(L.A, L.B)); for (let i = 1; i < st.length; i++) { L.J.push({ a: st[i - 1], b: st[i], lab: st.length === 2 ? '?' : jl(st[i - 1], st[i]), now: 1 }); if (i < st.length - 1) L.lab[st[i]] = F(st[i]); } if (st.length > 2) L.tot = '?'; snapL(); return; }
+        const U = /jumps of (QR )?(\d+)|(Count on: )|(: \d+, \d+)|(jump back 1 to make)/i.exec(x);
+        if (U) { const j = /from (.+?) to (.+?)(?:[.:]|$)/.exec(x) && a.length > 1 ? [a[0].v, a[1].v] : [L.A, L.B], v = U[2] ? +U[2] * (U[1] ? 100 : 1) : U[5] ? 10 : X.unit === 'dh' || u1(L.la + L.lb) === 1 ? 1 : 100; if (U[5]) j.reverse(); const J = { a: j[0], b: j[1], u: v, cnt: 'now', now: 1, land: landF(), each: `jumps of ${v < 100 ? v + ' dh' : 'QR ' + v / 100}` }; const o = L.J.findIndex(z => z.a === j[0] && z.b === j[1]); if (o >= 0) L.J[o] = J; else L.J.push(J); snapL(); return; }
+        if ((m = /ump from (.+?) to (.+?)(?:\. |: |[.:]$)(.*)$/.exec(x)) && a.length > 1) { const v0 = a[0].v, v1 = a[1].v, w = /^(QR \d+|\d+ dh)/.exec(m[3] || ''), val = w ? w[1] : jl(v0, v1); if (v1 !== L.B) L.lab[v1] = a[1].lab; L.J.push({ a: v0, b: v1, lab: w ? val : '?', val, now: 1 }); if (/Think/.test(x)) eq = [{ t: `${L.la} + ? = ${L.lb}` }]; snapL(); return; }
+        snapL(); return; }
+      // ---- quick: tens, then ones
+      if (/^Add the (?:hundreds|tens|ones)/.test(x) || sc === 'pv') { sc = 'pv'; const kk = P.every(p => p.v % 100 === 0) && /QR/.test(P[0].lab) ? 100 : 1, pp = mcxPlaces(P.map(p => p.v), kk), nm = { hundreds: 0, tens: 1, ones: 2 }, off = 3 - pp.hd.length; if (!pc) pc = { foot: pp.hd.map(() => '') };
+        const sums = pp.q.map((q, j) => mcSum(P.map(p => Math.floor(p.v / q) % 10)) * q), nl = v => kk === 100 ? `QR ${v / 100}` : `${v} dh`; let on = null; if ((m = /^Add the (hundreds|tens|ones)(?::|$)/.exec(x))) { on = nm[m[1]] - off; pc.foot[on] = nl(sums[on]); }
+        const S = { cells: pp.q.map((q, j) => P.map((p, i) => Array.from({ length: Math.floor(p.v / q) % 10 }, (_, z) => ({ dh: q, note: q >= 100 })))), line: true, col: on, foot: pc.foot.slice() }; if (S.cells[0].length < 2) S.line = false; if (on != null) S.tcol = [on]; else if (!wr) { S.tcol = pp.hd.map((_, i) => i); S.foot = pp.hd.map(() => '?'); }
+        const per = pp.hd.length === 3 ? 4 : 5; push({ V: { hd: pp.hd, lines: P.map((_, i) => Math.max(1, ...S.cells.map(c => Math.ceil(c[i].length / per)))), foot: true }, S, ans: last ? alts : '' }); return; }
+      // ---- quick: the money itself, counted on or taken away
+      sc = 'money'; const u = X.unit === 'dh' ? 1 : 100, sh = v => X.unit === 'dh' ? String(v) : String(v / 100);
+      if (X.lo && X.hi && !X.parts) { if (!pc) pc = X.digits.slice(); const g = mcxSub(pc, X.lo.v) || [], gone = /[Tt]ake away/.test(x) || bk; if (/[Tt]ake away/.test(x)) bk = 1; let c = 0; const n = pc.length - g.length;
+        push({ M: { rows: [{ k: 'a', items: pc.map((z, i) => { const o = { dh: z.dh, note: z.note }; if (gone && g.includes(i)) return Object.assign(o, { st: 'gone' }); if (last || !gone || !wr) { c++; Object.assign(o, { p: !wr && c === n ? '?' : sh(c * z.dh), at: c - 1 }); } return o; }) }] }, ans: last ? alts : '' }); return; }
+      if (!pc) { const all = tx.join(' '); pc = []; P.forEach((p, i) => { const t10 = X.unit === 'dh' ? /in 10s/.test(all) : false, L2 = !i ? mcItems(p.v) : t10 ? mcxOf(p.v, 10) : / in 1s/.test(all) ? mcxOf(p.v, u) : wr && [5, 10, 25, 50].includes(p.v) && !new RegExp(`Count on (?:QR )?(?!${sh(p.v)}\\b)`).test(all) || !wr && [5, 10, 25, 50].includes(p.v) && p.v !== 25 || p.v === 25 && P[0].v === 25 ? [{ dh: p.v, note: false }] : mcItems(p.v).some(z => z.dh === 25) ? mcxOnes(p.v).reduce((A, z) => { A.push(z); return A; }, []) : mcItems(p.v); (X.unit === 'dh' && p.v % 10 === 5 && L2.length > 3 && i ? mcxOf(p.v - 5, 10).concat([{ dh: 5, note: false }]) : L2).forEach((z, q, Z) => pc.push({ dh: z.dh, note: z.note, part: i, end: q === Z.length - 1 })); }); pos = 0; }
+      const at0 = pos, run = j => mcSum(pc.slice(0, j + 1).map(z => z.dh)); let show = pos, hide = false;
+      if (last || !wr) show = pc.length; else { const nums = (/: ([\d, ]+?)(?: dh)?\.$/.exec(x) || /: QR (\d+)\.$/.exec(x) || [])[1]; if (/^Start at/.test(x)) show = pc.findIndex(z => z.end) + 1; if (nums) { const to = +nums.split(', ').pop() * u; show = pc.findIndex((z, j) => run(j) === to) + 1 || show; } else if (/^Count on/.test(x)) { show = pc.length; hide = true; } }
+      const fst = pc.findIndex(z => z.end); pos = show; push({ M: { rows: [{ k: 'a', items: pc.map((z, j) => { const o = { dh: z.dh, note: z.note }; if (j < show && (j >= fst)) { o.p = (hide || !wr) && j === show - 1 ? '?' : sh(run(j)); if (j >= at0) o.at = Math.max(0, j - Math.max(at0, fst)); if (last && j === pc.length - 1) o.ans = 1; } return o; }), br: pc.length > 6 ? [fst + 1] : [] }] }, ans: last ? alts : '' });
+    });
+    // ---- the sizes, the same for all the steps of a scene, then the drawings
+    const of = s => fr.filter(z => z.sc === s), D = {};
+    if (of('bar').length) { const f = of('bar'); D.whole = f.some(z => z.B.W); D.under = f.some(z => z.B.sum || z.B.run); D.track = f.some(z => z.B.T); const mx = f.reduce((q, z) => z.B.parts.length > q.B.parts.length ? z : q, f[0]).B.parts; D.vs = mx.map(p => p.v); D.labs = mx.map(p => p.lab); if (X.parts && mx.length > P.length) D.vs[mx.length - 1] = Math.max(D.vs[mx.length - 1], cost * .16); if (!D.vs.length) D.vs = [1], D.labs = ['']; }
+    if (of('two').length) D.under2 = of('two').some(z => z.R.rows.some(r => r.parts.some(p => p.under)));
+    if (of('line').length) { const f = of('line'), S = new Set(); f.forEach(z => { S.add(z.L.A); S.add(z.L.B); z.L.J.forEach(j => { S.add(j.a); S.add(j.b); }); }); D.S = [...S].sort((p, q) => p - q); D.tot = f.some(z => z.L.tot); D.money = X.quick; D.two = f.some(z => [z.L.la, z.L.lb].concat(Object.values(z.L.lab)).some(l => / and /.test(l || ''))); }
+    let MP = null, CP = null; if (of('money').length) MP = mcxPlan(of('money').map(z => z.M));
+    const hasA = wr && fr.some(z => z.ans), ne = Math.max(0, ...fr.map(z => (z.eq || []).length));
+    return fr.map(z => { let g; if (z.sc === 'bar') g = mcxBarS(z.B, D); else if (z.sc === 'two') g = mcxTwoS(z.R, { under: D.under2 }); else if (z.sc === 'line') g = mcxLineS(z.L, D); else if (z.sc === 'col') g = mcxColS(z.C, z.Q); else if (z.sc === 'say') g = mcxSay(z.S); else if (z.sc === 'point') g = mcxPoint();
+      else if (z.sc === 'pay') { const it = mcItems(z.pay.v), f = Math.min(1, 600 / (it.length * 100)); g = { b: txt(320, 28, `${z.pay.lab} = ${z.pay.v} dh`, { size: 32, w: 800 }) + it.map((q, i) => fdpG(i, mcxN(320 + (i - it.length / 2) * 100 * f), 62, mcxN(100 * f), 72) + mcxAt(i, mcxItem(q, 320 + (i - (it.length - 1) / 2) * 100 * f, 98, f))).join('') + (z.pay.both ? txt(320, 176, 'QR 1 = 100 dh', { size: 28 }) : ''), w: 640, h: z.pay.both ? 204 : 150 }; }
+      else if (z.sc === 'pv') { const q = mcxChart(z.V, z.S); g = { b: q.replace(/^<svg[^>]*>|<\/svg>$/g, ''), w: 640, h: +/height="([\d.]+)"/.exec(q)[1] }; }
+      else { const q = mcxTrays(z.M, MP); g = { b: q.replace(/^<svg[^>]*>|<\/svg>$/g, ''), w: MP.W, h: MP.H }; }
+      let y = g.h, b = g.b; const nq = (z.eq || []).length; if (ne) { (z.eq || []).forEach((q, i) => { b += txt(320, y + 20 + i * 36, cmNb(q.t), { size: mcxFit(q.t, 620, 28), w: 700 }); }); y += ne * 36 + 4; }
+      if (hasA) { if (z.ans) { const w = Math.max(130, z.ans.length * 20 + 36); b += `<rect x="${320 - w / 2}" y="${mcxN(y + 6)}" width="${w}" height="50" rx="11" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3.4"/>` + txt(320, mcxN(y + 32), cmNb(z.ans), { size: 32, w: 800, fill: BLUE }); } y += 60; }
+      return svg(640, mcxN(y + 4), b); });
+  }
+  // every step of the problem gets its picture
+  function mcxWire(r, X, t) {
+    const ch = /Circle the (?:answer|total|change)\.?(.*)$/i.exec(t); if (ch) X.choices = mcAmts(ch[1].replace(/([\dh])(?=QR|[a-e]\) ?)/g, '$1 ')).map((a, i) => (/[a-e]\)/.test(ch[1]) ? `${'abcde'[i]}) ` : '') + a.lab);
+    const mem = {}, get = (k, tx, f) => { const q = tx.join('\n'); if (!mem[k] || mem[k][0] !== q) mem[k] = [q, f()]; return mem[k][1]; };
+    const mt = r.make.map(x => mcxT(x.text)), st = r.see.map(x => mcxT(x.text)); let ok = true;
+    r.make.forEach((x, i) => { x.pic = () => { const p = get('m', mt, () => mcxMake(X, mt))[i]; return p ? p() : ''; }; });
+    r.see.forEach((x, i) => { x.pic = () => get('s', st, () => mcxDraw(X, st, false))[i] || ''; });
+    return cuMark(r, (said, now, o) => { const tx = o.all.map(mcxT); return get('w', tx, () => mcxDraw(X, tx, true))[o.k] || ''; });
+  }
   T.push({ id: 'money-calculation', match(t, ctx) {
-    const r = mcMatch(t, ctx || {}); if (r) r.make.concat(r.see).forEach(x => { x.text = x.text.replace(/\bQR (?=\d)/g, 'QR\u00a0').replace(/(\d) dh\b/g, '$1\u00a0dh'); });
+    const r = mcMatch(t, ctx || {}); if (r && r.X) { mcxWire(r, r.X, t); delete r.X; } if (r) r.make.concat(r.see).forEach(x => { x.text = x.text.replace(/\bQR (?=\d)/g, 'QR\u00a0').replace(/(\d) dh\b/g, '$1\u00a0dh'); });
     return r;
   } });
   function mcMatch(t, ctx) {
@@ -12549,6 +12950,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // the words before the answer frame and the choices
     let cut = t.length; const cm = /\bCircle the (?:answer|total|change)\b/i.exec(t); if (cm) cut = Math.min(cut, cm.index);
     // an explicit sum in the words or the answer frame: "QR 5 + QR 2 =", "50 dh − 20 dh =", "30 − 22 = dh"; the story stops where it starts
+    const X = { quick };   // what the pictures need: the amounts and their part in the story
     const N = String.raw`(?:${MC_A}|(\d{1,4})(?![\d.,]))`;
     const eqm = new RegExp(`${N}\\s*([+−-])\\s*${N}(?!\\s*[+−×÷-])`).exec(t);
     const miss = new RegExp(`(${MC_A})\\s*\\+\\s*(?:QR|dh)?\\s*=\\s*(${MC_A})`).exec(t);   // "32 dh + dh = 100 dh", "QR 4 and 65 dh + QR = QR 7"
@@ -12590,7 +12992,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const askChange = /\bchange\b/i.test(ask) || cols && A.some(isPay), askLeft = /\bleft\b|\bnow\b/i.test(S), askTotal = /total|altogether|in all|how much (?:does|do|did) [A-Z]?\w+(?: \w+)? (?:spend|pay)\b|how much do they|add the money|find the cost of|how much do \d+ [a-z]+ cost|^add\b|\bspend\?/i.test(ask);
     const askDiff = /difference|how much more|how much less|who has more|count on to find|count up to subtract|^subtract\b|subtract the money/i.test(ask);
     const share = /\bshare\b.*\bequally|\bequally\b/i.exec(S);
-    const out = (kind, make, see, qk, key) => key > 10000 ? null : ({ type: 'money-calculation', kind, key, make: quick ? [] : make, see: quick ? [qk || see[0]] : choose ? see.concat([{ text: 'Find your answer in the list. Circle it.' }]) : see });
+    const out = (kind, make, see, qk, key) => key > 10000 ? null : ({ type: 'money-calculation', kind, key, X: Object.assign(X, { F, key, unit, dh: allDh, uu: upUnit, back: !quick && /^(?:take-away|diff-back)$/.test(kind), sub2: kind === 'subtract' }), make: quick ? [] : make, see: quick ? [qk || see[0]] : choose ? see.concat([{ text: 'Find your answer in the list. Circle it.' }]) : see });
     const row = v => () => cmRow(mcItems(v));
     const tooMany = v => mcItems(v).length > 12;
 
@@ -12612,7 +13014,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const upDh = (lo, hi) => { if (upUnit(lo, hi) !== 1) return 0; const st = mcStops(lo, hi, 1); let d = 0; for (let i = 1; i < st.length; i++) if (st[i] % 100 || st[i - 1] % 100) d += st[i] - st[i - 1]; return d; };
     // ---- count up from lo to hi: the Make it and See it steps (what: the change, what is left, the difference)
     const countUp = (lo, hi, lLo, lHi, what, first, paidAs) => {
-      if (!(hi > lo)) return null;
+      if (!(hi > lo)) return null; X.lo = { v: lo, lab: lLo }; X.hi = { v: hi, lab: lHi };
       const st = mcStops(lo, hi, upUnit(lo, hi)), labs = st.map((v, i) => i === 0 ? lLo : i === st.length - 1 ? lHi : F(v));
       const make = [], see = [], dd = st.length > 2 ? upDh(lo, hi) : 0;
       make.push(first || { text: `Play shop. Put down ${lLo} in play money.`, pic: row(lo) });
@@ -12630,7 +13032,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     };
     // ---- take away by parts: riyals from riyals, dirhams from dirhams (hi and lo both have riyals; hi has dirhams)
     const takeParts = (hi, lo, lHi, lLo, startAs) => {
-      const R = Math.floor(hi / 100), D = hi % 100, r = Math.floor(lo / 100), d = lo % 100, ex = d > D;
+      const R = Math.floor(hi / 100), D = hi % 100, r = Math.floor(lo / 100), d = lo % 100, ex = d > D; X.lo = { v: lo, lab: lLo }; X.hi = { v: hi, lab: lHi };
       const pv = [].concat(Array.from({ length: R }, () => ({ dh: 100, note: true })), Array.from({ length: Math.floor(D / 10) }, () => ({ dh: 10, note: false })), Array.from({ length: D % 10 }, () => ({ dh: 1, note: false })));
       const make = [{ text: `Put down ${lHi} in play money.${startAs ? ' ' + startAs : ''}`, pic: () => { const pn = pv.slice(0, R).concat(mcItems(D)); return cmRow(pv.length <= 12 ? pv : pn.length <= 12 ? pn : mcItems(hi)); } }];   // QR 1 notes, 10 dh and 1 dh coins when they fit
       if (r) make.push({ text: `Take away QR ${r} in notes.` });
@@ -12651,6 +13053,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const labs = [lHi, '☐'], jl = [`−${lLo}`];
       const dg = [...a].reverse(), qs = u === 1 ? [{ dh: 1, note: false }, { dh: 10, note: false }, { dh: 100, note: true }] : [{ dh: 100, note: true }, { dh: 1000, note: true }, { dh: 10000, note: true }];
       const pv = [].concat(...dg.map((c, i) => Array.from({ length: +c }, () => qs[i]))).reverse();   // one piece a digit: 50 dh is five 10 dh coins
+      X.lo = { v: lo, lab: lLo }; X.hi = { v: hi, lab: lHi }; X.digits = pv.length <= 12 ? pv : mcItems(hi);
       const make = [{ text: `Put down ${lHi} in play money.`, pic: () => cmRow(pv.length <= 12 ? pv : mcItems(hi)) }, { text: what ? `Take away ${lLo}, ${what}.` : `Take away ${lLo}.` }, { text: `Count what is left.` }];
       const see = [{ text: `Draw a number line. Write ${lHi} at the end.`, pic: () => mcLine(labs, -1, true, jl) }, { text: `Jump back ${lLo}. Write where you land.`, pic: () => mcLine(labs, 0, true, jl) }];
       return { make, see, qk: { text: `Start at ${lHi}. Take away ${lLo}.`, pic: see[0].pic } };
@@ -12669,6 +13072,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // ---- add the parts: Make it and See it (parts [{v, lab}]); chained: the frame adds the first two, then the next
     const chained = new RegExp(`\\d\\s*\\+\\s*\\d+\\s*=\\s*_*\\s*\\+\\s*\\d+\\s*=`).test(t);
     const addUp = (parts, wholeLab) => {
+      X.parts = parts.map(p => ({ v: p.v, lab: p.lab }));
       const make = [], see = [], all = [].concat(...parts.map(p => mcItems(p.v))).sort((x, y) => y.dh - x.dh);
       const notes = all.filter(x => x.note), coins = all.filter(x => !x.note), cdh = mcSum(coins.map(x => x.dh)), lots = all.length > 12;
       const same = parts.every(p => p.v === parts[0].v) && parts.length > 2;
@@ -12717,7 +13121,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // ---- columns: 1 dh, 10 dh and QR 1 stand for ones, tens and hundreds
     const columns = (a, b, op, la, lb) => {
       const k = allQR ? 100 : 1; a /= k; b /= k;
-      if (a >= 1000 || b >= 1000 || (op === '−' && b >= a)) return null;
+      if (a >= 1000 || b >= 1000 || (op === '−' && b >= a)) return null; X.cols = { a, b, op, k, la, lb };
       const cnt = v => [Math.floor(v / 100), Math.floor(v / 10) % 10, v % 10], ca = cnt(a), cb = cnt(b), mix = /QR/.test(la + lb) && k === 1;
       const [H, Tn, O] = k === 100 ? ['QR 100 notes', 'QR 10 notes', 'QR 1 notes'] : ['QR 1 notes', '10 dh coins', '1 dh coins'], one = x => 'a ' + x.replace(/s$/, '');
       const big = Math.max(a, b) >= 100;
@@ -12768,7 +13172,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (share) {
       const m = new RegExp(`\\b(${W}) [a-z]+(?: [a-z]+)? share\\b`, 'i').exec(S); if (!m || A.length !== 1) return null;
       const n = cmN(m[1]), v = A[0].v; if (!(n >= 2 && n <= 10) || v % n || tooMany(v)) return null;
-      const r = Math.floor(v / 100), d = v % 100, rl = r % n;
+      const r = Math.floor(v / 100), d = v % 100, rl = r % n; X.share = { n, v };
       const nts = mcItems(r * 100), D2 = d + rl * 100, cu = D2 % (10 * n) === 0 ? 10 : 1;   // one idea a step: piles, exchange, share
       const make = [{ text: `Put down ${A[0].lab} in play money.`, pic: row(v) }, { text: `Make ${n} piles.` }];
       if (r && nts.some(x => x.dh > 100)) make.push({ text: `Exchange ${nts.length === 1 ? `the QR ${nts[0].dh / 100} note` : 'the notes'} for ${r <= 20 ? 'QR 1 notes' : 'QR 10 notes and QR 1 notes'}.` });
@@ -12818,7 +13222,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (prices.length === 1) {
         if (cols) { const c = columns(paid.v, cost, '−', paid.lab, prices[0].lab); return c ? out('columns', c.make, c.see, c.qk, paid.v - cost) : null; }
         const c = countUp(cost, paid.v, prices[0].lab, paid.lab, 'the change', null, paidAs === 'the money paid' ? 'The money paid' : 'The money at the start'); return c ? out('change', c.make, c.see, c.qk, paid.v - cost) : null; }
-      const a = addUp(prices), same = prices.every(p => p.v === prices[0].v), u = upFrom(cost, paid.v, paid.lab, 'the change');
+      X.hi = { v: paid.v, lab: paid.lab }; const a = addUp(prices), same = prices.every(p => p.v === prices[0].v), u = upFrom(cost, paid.v, paid.lab, 'the change');
       const make = a.make.concat([{ text: `That is the total cost. Count up from it to ${paid.lab}, ${paidAs}.` }], u.make);
       const see = [{ text: `Draw a bar model. The whole is ${paid.lab}, ${paidAs}. The parts are the ${same ? 'cost' : 'prices'} and the change.`, pic: () => mcBar({ whole: paid.lab, wv: paid.v, parts: prices.map(P).concat([{ v: Math.max(paid.v - cost, paid.v * .18), lab: '?' }]), same }) },
         { text: same ? `Find the total cost: ${prices.length} × ${prices[0].lab} = ${boxU(prices)}.` : `Add the prices: ${prices.map(p => p.lab).join(' + ')} = ${boxU(prices)}. That is the total cost.` },
@@ -12836,7 +13240,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const cost = mcSum(spent.map(p => p.v));
       if (gets.length) {   // "Saad has QR 15. Mom gives Saad QR 12. Then Saad buys a ball for QR 17."
         const G1 = gets[0]; if (spent.length !== 1 || cost >= H.v + G1.v) return null;
-        const a = addUp([P(H), P(G1)]);
+        const a = addUp([P(H), P(G1)]); X.gain = cost;
         const make = a.make.concat([{ text: `Take away ${spent[0].lab} from the money. Exchange a note for smaller money when you need to.` }, { text: `Count the money that is left.` }]);
         const see = [{ text: `Draw a bar model. The parts are ${H.lab} and ${G1.lab}. The whole is all the money.`, pic: () => mcBar({ whole: '?', parts: [P(H), P(G1)] }) },
           { text: `Add: ${H.lab} + ${G1.lab} = ${boxU([H, G1])}.` }, { text: `Take away ${spent[0].lab} from that total.` }];
@@ -12854,7 +13258,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (notesOf) { const n = cmN(notesOf[1]), q = `QR ${notesOf[2]}`, sum = Array(n).fill(q).join(' + ');
           if (n * +notesOf[2] * 100 === H.v && n <= 5) { c.make.unshift({ text: `Put down ${n} notes of ${q}. Count them: ${sum} = QR ☐.`, pic: row(H.v) }); c.see.unshift({ text: `Add the notes: ${sum} = QR ☐.` }); } }
         return out('left', c.make, c.see, c.qk, H.v - cost); }
-      const a = addUp(spent), u = upFrom(cost, H.v, H.lab, 'what is left'), same = spent.every(p => p.v === spent[0].v);
+      X.hi = { v: H.v, lab: H.lab }; const a = addUp(spent), u = upFrom(cost, H.v, H.lab, 'what is left'), same = spent.every(p => p.v === spent[0].v);
       const make = a.make.concat([{ text: `That is the money spent. Count up from it to ${H.lab}.` }], u.make);
       const see = [{ text: `Draw a bar model. The whole is ${H.lab}. The parts are the money spent and what is left.`, pic: () => mcBar({ whole: H.lab, wv: H.v, parts: spent.map(P).concat([{ v: Math.max(H.v - cost, H.v * .18), lab: '?' }]), same }) },
         { text: same ? `Find the money spent: ${spent.length} × ${spent[0].lab} = ${boxU(spent)}.` : `Add the money spent: ${spent.map(p => p.lab).join(' + ')} = ${boxU(spent)}.` }, { text: `Count up from that to ${H.lab}. That gap is what is left.`, pic: u.pic }];
