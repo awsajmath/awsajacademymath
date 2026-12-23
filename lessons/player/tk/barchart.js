@@ -217,7 +217,7 @@
   const DW = 620;
   function drawDm(ctx, D) {
     const s = ctx.s, r = s.mode === 'pic' ? dmPic(s, D) : dmBar(s, D);
-    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${r.H}" xmlns="${NS}" role="img" aria-label="${s.mode === 'pic' ? 'Picture graph' : 'Bar graph'}">${r.g}</svg>`; size(ctx, DW, r.H);
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${r.H}" xmlns="${NS}" role="img" aria-label="${s.mode === 'pic' ? 'Picture graph' : 'Bar graph'}">${r.g}</svg>`; ctx._cells = r.at; size(ctx, DW, r.H);
   }
   function dmBar(s, D) {
     const { PAL, txt, box, nf } = DQ, two = dual(s), n = s.cats.length, V = (k, i) => { const id = k + '_' + i; return D.set && D.set[id] != null ? D.set[id] : val(s, k, i); }, ft = D.foot ? 62 : 0, ly = two ? 34 : 0, y0 = 30 + ly, y1 = 292 - (ft ? 40 : 0) + ly, H = y1 + 38 + ft, tk = []; for (let v = 0; v <= s.max + 1e-9; v += s.step) tk.push(+v.toFixed(2));
@@ -232,7 +232,7 @@
     Object.keys(D.lab || {}).forEach(id => { const k = +id[0], i = +id.slice(2), v = V(k, i); if (!fin(v)) return; const t = nf(v), w = Math.max(38, t.length * 15 + 16), cc = D.col && D.col[id]; g += box(pos(k, i) + bw / 2, Math.max(17, Y(v) - 21), Math.min(w, two ? slot / 2 : w), 32, t, Math.min(24, two ? slot / 2 / t.length / 0.62 : 24), cc || 'n', `data-lab="${id}"`); });
     if (D.gap) { const [p, q, t] = D.gap, a = V(+p[0], +p.slice(2)), b = V(+q[0], +q.slice(2)), x = pos(+q[0], +q.slice(2)) + bw / 2, wb = Math.max(46, t.length * 17 + 20), hh = Y(b) - Y(a); g += `<line data-gapl="1" x1="${(pos(+p[0], +p.slice(2)) + bw / 2).toFixed(1)}" y1="${Y(a).toFixed(1)}" x2="${x.toFixed(1)}" y2="${Y(a).toFixed(1)}" stroke="#c8620f" stroke-width="5" stroke-dasharray="10 7"/><rect data-gap="1" x="${(x - bw / 2).toFixed(1)}" y="${Y(a).toFixed(1)}" width="${bw.toFixed(1)}" height="${hh.toFixed(1)}" fill="#e6f0ff" stroke="#1857b8" stroke-width="4" stroke-dasharray="9 6"/>` + (hh > 40 ? box(x, (Y(a) + Y(b)) / 2, wb, 36, t, 26, 'a', 'data-gapt="1"') : box(Math.min(x1 - wb / 2, x + bw / 2 + wb / 2 + 4), (Y(a) + Y(b)) / 2, wb, 36, t, 26, 'a', 'data-gapt="1"')); }
     (D.ring || []).forEach(id => { const k = +id[0], i = +id.slice(2), v = V(k, i); g += `<rect data-ring="${id}" x="${(pos(k, i) - 9).toFixed(1)}" y="${(Y(v) - 42).toFixed(1)}" width="${(bw + 18).toFixed(1)}" height="${(y1 - Y(v) + 76).toFixed(1)}" rx="12" fill="none" stroke="#1857b8" stroke-width="5"/>`; });
-    return { g: g + DQ.foot(D, DW, H), H };
+    return { g: g + DQ.foot(D, DW, H), H, at: { bar: (k, i) => two ? [pos(k, i) - 2, y0 - 8, bw + 4, y1 - y0 + 10] : [x0 + slot * i + 3, y0 - 8, slot - 6, y1 - y0 + 44], cat: i => [x0 + slot * i + 3, y0 - 8, slot - 6, y1 - y0 + 44], tick: tk, level: (k, i, v) => [pos(k, i) - 8, Y(v) - (y1 - y0) / (tk.length - 1) / 2, bw + 16, (y1 - y0) / (tk.length - 1)], two } };
   }
   const shp = (ic, x, y, r, f, c) => /square/.test(ic) ? `<rect x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" rx="4" fill="${f}" stroke="${c}" stroke-width="3"/>` : /star/.test(ic) ? `<path d="M${Array.from({ length: 10 }, (_, k) => { const q = k % 2 ? r * 0.55 : r * 1.08, z = k * Math.PI / 5; return `${(x + Math.sin(z) * q).toFixed(1)} ${(y - Math.cos(z) * q).toFixed(1)}`; }).join('L')}Z" fill="${f}" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>` : `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${c}" stroke-width="3"/>`;
   function dmPic(s, D) {
@@ -246,7 +246,7 @@
       if (D.lab && D.lab[id] && fin(v)) g += box(DW - 38, my, 66, Math.min(40, rh - 6), nf(v), 25, cc || 'n', `data-lab="${id}"`);
       if (D.ring && D.ring.includes(id)) g += `<rect data-ring="${id}" x="3" y="${(y + 2).toFixed(1)}" width="${DW - 6}" height="${(rh - 4).toFixed(1)}" rx="10" fill="none" stroke="#1857b8" stroke-width="5"/>`; });
     if (D.gap) { const [p, q, t] = D.gap, a = V(+p.slice(2)) / s.key, b = V(+q.slice(2)) / s.key, y = top + kh + +p.slice(2) * rh, X = v => nx + 3 + v * (2 * r + 6); g += `<rect data-gap="1" x="${X(b).toFixed(1)}" y="${(y + 1).toFixed(1)}" width="${(X(a) - X(b)).toFixed(1)}" height="${(rh - 2).toFixed(1)}" rx="8" fill="none" stroke="#1857b8" stroke-width="5"/>`; void t; }
-    return { g: g + DQ.foot(D, DW, H), H };
+    return { g: g + DQ.foot(D, DW, H), H, at: { bar: (k, i) => [2, top + kh + i * rh + 1, DW - 4, rh - 2], cat: i => [2, top + kh + i * rh + 1, DW - 4, rh - 2], key: [6, top, kw, 42] } };
   }
   // a step's moves: a new bar grows from 0, the line goes from the bar's top to the scale, pictures come in (or are counted) one at a time
   function moveDm(D, P0) {
@@ -498,5 +498,51 @@
     val, total,
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js), the same for the bar graph, picture graph and tally chart: find the
+     bar or the row, the tallest one, every one that fits; put the pictures or the marks in; tap how high the bar goes. */
+  const AT = window.AwsajTap;
+  DQ.tryIt = (c, view) => {
+    const { D, P, say, s, i, n, k: kind } = c, cats = s.cats, F = AT.fresh, bar = view === 'bar', pic = view === 'pic', one = bar ? 'bar' : 'row', ids = L => L.map(String), S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), last = i === n - 1, dual2 = bar && !!(s.names && s.v2 || (s.B && s.B.length) || Object.keys(Object.assign({}, D.col, D.lab)).some(z => z[0] === '1')), ic = s.icon || 'circle', key = s.key || 1, nf = DQ.nf;
+    const G = () => c.ctx._cells, cat = () => cats.map((_, j) => ({ id: '0_' + j, r: bar ? G().cat(j) : pic ? G().cat(j) : G()[j] })), bars = () => cats.flatMap((_, j) => [0, 1].map(q => ({ id: q + '_' + j, r: G().bar(q, j) }))), cand = dual2 ? bars : cat, nc = F(D.col, P.col), ring = F(D.ring, P.ring), v = id => D.set && D.set[id] != null ? D.set[id] : view === 'tally' ? s.cnt[+id.slice(2)] : DQ.valOf(s, +id[0], +id.slice(2));
+    const Cap = t => { t = String(t); return AT.esc(t.charAt(0).toUpperCase() + t.slice(1)); }, pl = (m, w) => `${m} ${w}${m === 1 ? '' : w === 'box' ? 'es' : 's'}`, low = t => String(t).toLowerCase();
+    if (/^Find the /.test(say) && nc.length === 1 && cats.length > 1 && !String(cats[+nc[0].slice(2)] || '').trim()) return false;
+    if (/^Find the /.test(say) && nc.length === 1 && cats.length > 1) return { ask: `${S[0]} Tap it.`, cand, ans: nc, hint: `Read the names ${bar ? 'under the bars' : 'at the start of the rows'}.` };
+    if (kind === 'most' && !i && cats.length > 1) { const w = (c.Ds[n - 1].ring || [])[0], m = say.match(/The (tallest|shortest|longest) (bar|row) has/), g = say.match(/Find the (greatest|smallest)/); if (w && (m || g)) return { ask: m ? `Which ${m[2]} is the ${m[1]}? Tap it.` : `Which ${one} has the ${g[1] === 'greatest' ? 'most' : 'least'}? Tap it.`, cand, ans: [w], hint: bar ? 'Look at the tops of the bars.' : 'Look at each row.' }; }
+    if (kind === 'most' && i === 1 && n === 3) { const m = say.match(/^(The (?:greatest|smallest) is) ([\d,.]+)\.$/); if (m) return { ask: `${m[1]} [[${m[2]}]].`, hint: bar ? 'Go from the top of the bar to the scale.' : 'Look at that row again.' }; }
+    const W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim());
+    { const m = say.match(/^These have ([\d,]+):/); if (m && ring.length) return { ask: `Which ones have ${m[1]}? Tap them.`, cand, ans: ring, hint: `We look for ${m[1]}.` }; }
+    if (last && ring.length && W.length && !W.some(x => /^[\d,.]+$/.test(x)) && !ring.some(z => P.col && P.col[z]) && cats.length > ring.length && W.join(' ').split(/, | and /).every(x => cats.some(z => low(z) === low(x)))) { const p = c.all[i - 1] || '', q = p.match(/(above|under) (\d[\d,.]*)/); return { ask: q ? `Which ones are ${q[1] === 'above' ? 'more' : 'less'} than ${q[2]}? Tap them.` : `${AT.blank(c.html).t} Tap it.`, cand, ans: ring, hint: q ? `${q[2]} itself does not count.` : 'Look at each one.' }; }
+    /* draw: put in the pictures or the marks; how high the bar goes */
+    const drawn = kind === 'draw' && D.set && P.set ? Object.keys(D.set).filter(z => D.set[z] !== P.set[z]) : [], draws = kind === 'draw' && c.Ds[0].set && Object.keys(c.Ds[0].set).every(z => !c.Ds[0].set[z] || c.Ds[0].set[z] === c.Ds[n - 1].set[z]);
+    if (kind === 'draw' && last && /^It is done/.test(say)) return false;
+    if (drawn.length === 1 && draws && !P.set[drawn[0]]) {
+      const z = drawn[0], j = +z.slice(2), X = D.set[z], base = JSON.parse(JSON.stringify(P)); delete base.foot; base.col = {}; base.runs = []; base.guide = []; const row = () => [bar || pic ? G().cat(j) : G()[j]][0], nm = Cap(cats[j]);
+      if (pic && Number.isInteger(X / key) && X / key < 13) { const ask = key > 1 ? `${nm} is ${nf(X)}. 1 ${ic} is ${nf(key)}. Tap the row to put in the ${ic}s.` : `${nm} is ${nf(X)}. Tap the row to put in ${pl(X, ic)}.`, go = { ask, dm: base, add: { to: X / key, max: X / key + 2, set: (E, m) => { E.set[z] = m * key; }, at: row }, hint: null }; if (key > 1) go.alt = null; return go; }
+      if (view === 'tally' && X && X < 16) return { ask: `${nm} is ${X}. Tap the row to draw ${pl(X, 'mark')}.`, dm: base, add: { to: X, max: X + 2, set: (E, m) => { E.set[z] = m; }, at: row }, alt: X % 5 ? null : `${nm} is ${X}. 1 gate is 5. We draw [[${X / 5}]] gate${X > 5 ? 's' : ''}.` };
+      if (view === 'tally' && X && X % 5 === 0) return { ask: `${nm} is ${X}. 1 gate is 5. We draw [[${X / 5}]] gates.`, hint: 'Count in 5s, 1 for each gate.' };
+    }
+    if (bar && kind === 'draw' && nc.length === 1 && Object.keys(D.set || {}).length && drawn.length === 1 && !P.set[drawn[0]]) { const z = drawn[0], j = +z.slice(2), X = D.set[z], step = s.step || 1; if (Math.abs(X / step - Math.round(X / step)) < 1e-6 && X > 0) return { ask: `${Cap(cats[j])} is ${nf(X)}. How high does the bar go? Tap the place.`, cand: () => G().tick.filter(t => t > 0).map(t => ({ id: t, r: G().level(0, j, t) })), ans: [X], hint: 'Go up from the name. Read the scale.' }; }
+    /* tally marks: the gates first, then all of them */
+    if (view === 'tally') {
+      if (kind === 'count' && /^Look for the gates/.test(say) && s.cats.length === 1) { const N = v('0_0'), g = Math.floor(N / 5), r = N % 5, ctx = c.ctx; if (g && (g > 1 || r)) return { ask: '1 gate is 5 marks. Tap every gate.', cand: () => Array.from({ length: g + (r ? 1 : 0) }, (_, q) => { const [x, y0, u, h] = ctx._mark(0, q * 5 + 1), m = q < g ? 5 : r; return { id: 'g' + q, r: [x - u * .6, y0 - 6, u * (m === 5 ? 4.3 : m - 1 + 1.2), h + 12] }; }), ans: Array.from({ length: g }, (_, q) => 'g' + q), hint: 'A gate has a line across it.' }; }
+      if (/^Count (the gates )?in 5s/.test(say) && W.length === 0) { const z = (D.runs || [])[0], N = z && v(z), g = N ? Math.floor(N / 5) : 0; const r = N % 5; if (g) return { ask: `${g > 1 ? `Count the gates in 5s. They are [[${g * 5}]] marks.` : 'The gate is 5 marks.'}${r ? ` ${r > 1 ? 'The single marks are' : 'The single mark is'} [[${r}]].` : ''}`, hint: 'Count the gates first. Then count the single marks.' }; return false; }
+    }
+    if (pic && /^Count in \d+s?:/.test(say) && !W.length) { const z = (D.runs || [])[0], N = z && v(z), w = Math.floor(N / key + 1e-9); if (N) return { ask: `Count the ${N % key ? 'whole ' : ''}${ic}s in this row. There ${w === 1 ? 'is' : 'are'} [[${w}]].`, hint: 'Touch each one as you count.' }; }
+    { const m = say.match(/^(.*?): (?:count |draw )?(?:count in ([\d,]+)s: )?[\d,]+(?:, [\d,]+)*(?: \.\.\. [\d,]+)?\. That is ([\d,]+)\.$/); if (m && !(kind === 'draw' && draws)) return { ask: `${Cap(m[1])}: ${pic ? `count in ${m[2] || nf(key)}s` : 'count in 5s, then in 1s'}. That is [[${m[3]}]].` }; }
+    const q = AT.boxes(c.html, (w, a) => a && cats.some(x => low(x) === low(w)) && cats.length > 1 ? AT.rnd([w].concat(cats.filter(x => low(x) !== low(w)).slice(0, 3))) : null); return q ? { ask: q.replace(/^\s*:\s*/, 'It is ') } : null;
+  };
+  DQ.valOf = (s, k, i) => val(s, k, i);
+  // the set-up field `work`, kind bars: find the bar, the bars that are the answer
+  function tryBars(c) {
+    const w = c.s.work, B = w.bars, i = c.i, say = w.say[i].split(' // ')[0], low = x => String(x).toLowerCase().trim(), wk = Math.max(0, i - 1), nm = B.map(b => low(b[0])), cand = B.map((b, j) => ({ id: j, q: `[data-wk^="p${j}_"], [data-wk="n${j}"]` })), A = [...say.matchAll(/\[(.*?)\]/g)].flatMap(m => m[1].split(/, | and /)), H = A.map(x => nm.indexOf(low(x))), S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), up = B.every(b => b[1].every(p => (p[2] || 0) <= wk));
+    if (B.length > 1 && new Set(nm).size === nm.length) {
+      if (i === c.n - 1 && A.length && H.every(x => x >= 0) && H.length < B.length && up && !A.every(x => /^\d+$/.test(x))) return { ask: `${AT.blank(c.html).t} Tap ${H.length > 1 ? 'the bars' : 'the bar'}.`, cand, ans: H, hint: 'Look at the tops of the bars.', dm: { wk } };
+      const f = S.map(AT.plain).find(t => /^(Find|Go to|Look at) /.test(t)), h = f ? nm.map((x, j) => AT.reN(x).test(f) ? j : -1).filter(j => j >= 0) : []; if (h.length === 1 && !A.length && up) return { ask: `${f} Tap the bar.`, cand, ans: h, hint: 'Read the names under the bars.', dm: { wk } };
+    }
+    const q = AT.boxes(c.html, (x, a) => a && nm.includes(low(x)) ? AT.rnd([x].concat(B.map(b => String(b[0])).filter(z => low(z) !== low(x)).slice(0, 3))) : null); return q ? { ask: q } : null;
+  }
+  if (AT) AT.tool(def, c => c.s.work ? c.s.work.do === 'bars' ? tryBars(c) : null : DQ.tryIt(c, c.s.mode === 'pic' ? 'pic' : 'bar'));
+/*END TRY*/
   TK.define(def);
 })();
