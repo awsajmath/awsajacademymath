@@ -187,7 +187,8 @@
    "Eman took 1 too many.",
    "Eman adds 1 back."
   ],
-  "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563."
+  "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563.",
+  "keep": [0, 0, 1, [{"k": "bar", "rows": [{"lab": "took", "parts": [[1999, "1,999", "r"], [700, "1 too many", "g"]], "top": "2,000"}, {"lab": "need", "parts": [[1999, "1,999", "b"]]}]}, {"k": "gk", "p": [["t", "the 1 part is drawn big", "m", 20], ["t", "Eman adds 1 back", "b", 30], ["eq", "2,562 + 1 = 2,563", 32]]}]]
  },
  "wedo-3": {
   "goal": "We decide: is 6,800 − 4,538 = 6,799 − 4,537?",
@@ -203,7 +204,8 @@
    "The gap is the same.",
    "It is True."
   ],
-  "answer": "True. Both numbers are 1 less, so the difference is the same."
+  "answer": "True. Both numbers are 1 less, so the difference is the same.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[6800, "6,800", "r"]]}, {"lab": "", "parts": [[4538, "4,538", "b"], [2262, "2,262", "g"]]}, {"lab": "", "parts": [[6799, "6,799", "r"]]}, {"lab": "", "parts": [[4537, "4,537", "b"], [2262, "2,262", "g"]]}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 3,000 − 1,276?",
@@ -220,7 +222,8 @@
    "Same change, same gap.",
    "Circle 3 cards."
   ],
-  "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it."
+  "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2,999 − 1,275", "now"], ["3,001 − 1,277", "now"], ["2,999 − 1,276", "dim"], ["3,010 − 1,286", "now"]], {"per": 2}], ["tbl", [["card", "first", "second"], ["2,999 − 1,275", "1 less", "1 less"], ["3,001 − 1,277", "1 more", "1 more"], ["2,999 − 1,276", "1 less", "same"], ["3,010 − 1,286", "10 more", "10 more"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: how many lights are not blue.",
@@ -236,7 +239,8 @@
    "2,999 − 1,782 = 1,217.",
    "1,217 lights are not blue."
   ],
-  "answer": "2,999 − 1,782 = 1,217 lights are not blue."
+  "answer": "2,999 − 1,782 = 1,217 lights are not blue.",
+  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1785, "1,785 blue", "b"], [1217, "1,217 not blue", "y"]]]], {"top": "3,002 lights"}], ["eq", "2,999 − 1,782 = {b:1,217}", 34]]}]
  },
  "ido-0": {
   "goal": "We find: 3,008 − 2,990.",
@@ -453,5 +457,39 @@
     ["So add the 2 jumps. Write the answer.", [{"k": "own", "marks": [["t", 250.0, 23, "+6", "g", 24], ["t", 490.0, 23, "+2", "g", 24]]}, {"k": "eq", "rows": ["1,902 − 1,894 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 2,907 − 1,999 in a quick way.",
+  "steps": [
+   "1,999 is close to 2,000. It is 1 less.",
+   "Add 1 to both numbers: 2,908 and 2,000.",
+   "The difference stays the same. Subtract 2,908 − 2,000.",
+   "So 2,908 − 2,000 = 908. 2,907 − 1,999 = 908."
+  ],
+  "why": "When both numbers go up by 1, the difference does not change.",
+  "say": [
+   "1,999 is near 2,000.",
+   "I add 1 to both numbers.",
+   "The difference is 908."
+  ],
+  "answer": "2,907 − 1,999 = 908.",
+  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}]}, {"k": "gk", "p": [["eq", "1,999 + 1 = 2,000", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "?", "d"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,907 + 1 = 2,908", 36], ["eq", "1,999 + 1 = 2,000", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "?", "d"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,908 − 2,000 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "908", "g"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "908", "g"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,908 − 2,000 = {b:908}", 36], ["eq", "2,907 − 1,999 = {b:908}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is it true or false?",
+  "steps": [
+   "5,000 − 3,724: the difference is the gap.",
+   "Take 1 from both numbers: 4,999 and 3,723.",
+   "Both numbers are 1 less. Look at the 2 gaps.",
+   "So the difference stays the same. Circle True."
+  ],
+  "why": "When both numbers go down by 1, the difference does not change.",
+  "say": [
+   "Both numbers are 1 less.",
+   "The difference stays the same.",
+   "It is true."
+  ],
+  "answer": "True. Both numbers are 1 less, so the difference stays the same.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["eq", "5,000 − 1 = 4,999", 36], ["eq", "3,724 − 1 = 3,723", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["t", "Is the gap the same?", "k", 28]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "same", "g"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "same", "g"]], "top": "4,999"}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
  }
 }

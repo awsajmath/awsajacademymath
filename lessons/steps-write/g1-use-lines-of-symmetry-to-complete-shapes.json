@@ -78,7 +78,8 @@
    "Then I join."
   ],
   "answer": "A house shape: the new roof vertex and bottom vertex are each 2 squares from the line, on the other side.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["dot", 108, 44, "r"], ["dot", 44, 108, "r"], ["dot", 44, 172, "r"], ["dot", 108, 172, "r"]]}, {"k": "own", "marks": [["dot", 44, 108, "r"], ["arrow", 44, 108, 106, 108, "r"], ["t", 60, 96, "1", "k", 25], ["t", 92, 96, "2", "k", 25]]}, {"k": "own", "marks": [["dot", 44, 108, "r"], ["dot", 44, 172, "r"], ["dot", 172, 108, "b"], ["dot", 172, 172, "b"], ["arrow", 108, 108, 166, 108, "b"], ["arrow", 108, 172, 166, 172, "b"], ["t", 124, 96, "1", "k", 25], ["t", 156, 96, "2", "k", 25]]}, {"k": "own", "marks": [["dot", 172, 108, "b"], ["dot", 172, 172, "b"], ["path", "M108 44L172 108L172 172L108 172", "b"]]}, {"k": "own", "marks": [["path", "M108 44L172 108L172 172L108 172", "b"], ["path", "M108 44L44 108L44 172L108 172", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: a line of symmetry on each shape.",
@@ -95,7 +96,8 @@
    "I draw a vertical line."
   ],
   "answer": "A vertical line down the middle of each shape.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 73, 10, 73, 86, "m"], ["line", 10, 48, 136, 48, "m"], ["line", 18, 77, 103, 18, "m"]]}, {"k": "own", "marks": [["line", 259, 10, 259, 82, "m"], ["line", 196, 45.5, 322, 45.5, "m"], ["line", 204, 73, 314, 18, "m"]]}, {"k": "own", "marks": [["line", 10, 48, 136, 48, "m"], ["x", 62, 38, 22, 20], ["t", 166, 48, "?", "k", 24]]}, {"k": "own", "marks": [["line", 73, 10, 73, 86, "r"], ["line", 259, 10, 259, 82, "r"]]}]
  },
  "ido-0": {
   "goal": "We find: the other half of the rectangle.",

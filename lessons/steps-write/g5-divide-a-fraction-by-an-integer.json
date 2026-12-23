@@ -91,7 +91,8 @@
    "6 sevenths ÷ 3 = 2 sevenths."
   ],
   "answer": "6 sevenths ÷ 3 = 2 sevenths (2/7).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[6, 7, "6/7", "b"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "w"]], "under": [[0, 1, "share 1"], [2, 3, "share 2"], [4, 5, "share 3"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "1 share"]]}]}, {"k": "gk", "p": [["eq", "6 ÷ 3 = [?] parts", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "1 share"]]}]}, {"k": "gk", "p": [["eq", "1 share = ?/7", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "2/7"]]}]}, {"k": "gk", "p": [["eq", "6/7 ÷ 3 = {b:2/7}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 1/9 ÷ 3.",
@@ -161,7 +162,8 @@
    "The parts stay sevenths.",
    "Each gets 3 sevenths."
   ],
-  "answer": "Each gets 3 sevenths (3/7)."
+  "answer": "Each gets 3 sevenths (3/7).",
+  "keep": [-1, -1, -1, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"]], "under": [[0, 2, "3/7"], [3, 5, "3/7"]]}]}, {"k": "gk", "p": [["eq", "6 ÷ 2 = 3", 34], ["eq", "1 share = {b:3/7}", 34]]}]]
  },
  "wedo-0": {
   "goal": "We find: 9/10 ÷ 3.",

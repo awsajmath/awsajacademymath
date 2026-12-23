@@ -145,8 +145,8 @@
   "goal": "We find: how many circles show 8 votes.",
   "steps": [
    "The key says 1 circle = 1 vote.",
-   "Draw 1 circle for each vote.",
-   "Count up to 8.",
+   "There are 8 votes. Draw 1 circle for each vote.",
+   "Draw and count. Stop at 8.",
    "So 8 votes need 8 circles."
   ],
   "why": "Each circle shows 1 vote, so we draw 1 circle for each vote.",
@@ -156,7 +156,8 @@
    "8 circles show 8 votes."
   ],
   "answer": "8 circles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "gk", "p": [["cu", [[1, "y"]], {"per": 11}], ["t", "1 circle = 1 vote", "k", 28]]}, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5", "6", "7", "8"]], ["t", "8 votes", "k", 26]]}, {"k": "gk", "p": [["cu", [[7, "y"]], {"per": 11}], ["t", "1, 2, 3, 4, 5, 6, 7, ...", "k", 28]]}, {"k": "gk", "p": [["cu", [[8, "y"]], {"per": 11}], ["t", "8 votes = 8 circles", "b", 28]]}]
  },
  "ido-0": {
   "goal": "We find: how many circles to draw for each sock.",
@@ -489,5 +490,21 @@
     ["So circle Yes or No. Write how many circles Saad needs.", [{"k": "own", "marks": [["t", 28, 72, "1", "b", 22], ["t", 82, 72, "2", "b", 22], ["t", 136, 72, "3", "b", 22], ["t", 190, 72, "4", "b", 22], ["t", 244, 72, "5", "b", 22], ["t", 298, 72, "6", "b", 22], ["t", 352, 72, "7", "b", 22]], "crop": [0, 0, 380, 92], "h": 110}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "Saad needs [?] circles", 34]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many circles to draw in each row.",
+  "steps": [
+   "Look at the key: 1 circle = 1 vote.",
+   "Blue has 5 votes. Draw 5 circles.",
+   "Red has 3 votes. Draw 3 circles.",
+   "So blue has 5 circles. Red has 3 circles."
+  ],
+  "why": "1 circle = 1 vote.",
+  "say": [
+   "1 circle is 1 vote.",
+   "Draw 1 circle for each vote."
+  ],
+  "answer": "blue: 5 circles, red: 3 circles",
+  "keep": [{"k": "own", "marks": [["ring", 380, 6, 172, 48]]}, {"k": "own", "marks": [["ring", 134, 131, 98, 54], ["path", "M247,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M291,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M335,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M379,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M423,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 191, 98, 54], ["path", "M247,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M291,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M335,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M379,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M423,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M247,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M291,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M335,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"]]}, {"k": "own", "marks": [["path", "M247,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M291,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M335,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M379,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M423,158 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M247,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M291,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["path", "M335,218 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z", "b"], ["t", 515, 158, "5", "b", 28], ["t", 515, 218, "3", "b", 28]]}]
  }
 }

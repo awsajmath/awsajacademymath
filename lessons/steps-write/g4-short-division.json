@@ -208,7 +208,8 @@
    "Write what is left small.",
    "236 ÷ 4 = 59."
   ],
-  "answer": "236 ÷ 4 = 59."
+  "answer": "236 ÷ 4 = 59.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "youdo-4": {
   "goal": "We find: 927 ÷ 9 = ?",

@@ -151,7 +151,8 @@
    "15 − 4.25 = 10.75."
   ],
   "answer": "15 − 4.25 = 10.75.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["1 − 0.25 = 0.75", "11 − 0.25 = ?"]}], [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["15 − 4.25 = 10.75"]}]]
  },
  "exit-1": {
   "goal": "We find: 2.99 + 1.4.",

@@ -326,7 +326,8 @@
    "There are 8 children."
   ],
   "answer": "There are 8 children.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 8, 543, 76], ["ring", 180, 92, 290, 68]]}, {"k": "own", "marks": [["ring", 176, 8, 292, 76]]}, {"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "?", "k", 32]]}, [{"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "8", "b", 32]]}, {"k": "gk", "p": [["eq", "There are {b:8} children.", 36]]}]]
  },
  "youdo-8": {
   "goal": "We find: how many children chose music.",
@@ -460,5 +461,21 @@
     ["So how many cars are in 1 part? Circle a), b) or c).", [{"k": "bar", "rows": [{"n": [3, 10, "?", "o"], "top": "30 cars"}]}, {"k": "cards", "items": ["a) 1 car", "b) 5 cars", "c) 10 cars"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is what Eman says true or false?",
+  "steps": [
+   "Read the key: 1 circle = 2 children.",
+   "Eman says 1 circle stands for 4 children. Compare 4 with the key.",
+   "So 1 circle is 2 children, not 4. Circle False."
+  ],
+  "why": "The key tells what 1 circle stands for.",
+  "say": [
+   "I read the key.",
+   "1 circle is 2 children.",
+   "It is false."
+  ],
+  "answer": "False. 1 circle stands for 2 children.",
+  "keep": [{"k": "own", "marks": [["ring", 176, 172, 280, 70]]}, [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["row", ["t", "Eman: 1 circle = 4", "r", 28], ["t", "key: 1 circle = 2", "b", 28], {"gap": 40}]]}], [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["eq", "2 is not 4", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  }
 }

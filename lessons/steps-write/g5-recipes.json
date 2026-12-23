@@ -58,7 +58,8 @@
    "100 g butter, 180 g oats."
   ],
   "answer": "100 g butter; 180 g oats",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["flapjacks", "10", ""], "rows": [["butter", "200 g", ""], ["oats", "360 g", ""]], "first": true}, {"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]]}, [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "eq", "rows": ["200 ÷ 2 = ?", "360 ÷ 2 = ?"], "size": 32}], [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "100 g"], ["oats", "360 g", "180 g"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "gk", "p": [["eq", "200 ÷ 2 = {b:100}", 32], ["eq", "360 ÷ 2 = {b:180}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: the greatest number of cookies.",

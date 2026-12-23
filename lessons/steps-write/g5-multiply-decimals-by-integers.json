@@ -47,7 +47,7 @@
  "exit-0": {
   "goal": "We find: 4.3 × 4 with the column method.",
   "steps": [
-   "Write 4.3. Write 4 under the last digit.",
+   "Write 4.3. Write 4 under it: ones under ones.",
    "Tenths: 3 × 4 = 12. Write 2. Exchange 10 tenths for 1 one.",
    "Ones: 4 × 4 = 16. Add the 1 one: 17. Write both digits.",
    "Put the point in the answer, under the other point.",
@@ -60,7 +60,8 @@
    "4.3 × 4 = 17.2."
   ],
   "answer": "4.3 × 4 = 17.2.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "", "heads": true}, [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "_2", "heads": true, "hi": [-1]}, {"k": "eq", "rows": ["3 × 4 = 12 tenths = 1 one and 2 tenths"]}], [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["4 × 4 = 16,  16 + 1 = 17"]}], {"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true}, [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true}, {"k": "gk", "p": [["eq", "4.3 × 4 = {b:17.2}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 0.5 × 3 and 0.05 × 3. We know 5 × 3 = 15.",
@@ -78,7 +79,8 @@
    "0.05 × 3 = 0.15."
   ],
   "answer": "0.5 × 3 = 1.5 and 0.05 × 3 = 0.15.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"], ["0.5 × 3", "1.5"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["10 times smaller: 1 place right"]}], [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"], ["0.05 × 3", "0.15"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["100 times smaller: 2 places right"]}], {"k": "gk", "p": [["eq", "0.5 × 3 = {b:1.5}", 36], ["eq", "0.05 × 3 = {b:0.15}", 36]]}]
  },
  "ido-0": {
   "goal": "We find: 0.6 × 4. We exchange 10 tenths for 1 one.",

@@ -492,5 +492,22 @@
     4
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the fractions that are equal to 1/2.",
+  "steps": [
+   "Find 1/2 on the top line.",
+   "Look straight down at the other lines.",
+   "1/2 is in line with 2/4, 3/6 and 4/8.",
+   "So 1/2 = 2/4 = 3/6 = 4/8."
+  ],
+  "why": "Fractions at the same place on the number lines are equal.",
+  "say": [
+   "Find 1/2.",
+   "Look straight down.",
+   "The same place means equal."
+  ],
+  "answer": "1/2 = 2/4 = 3/6 = 4/8.",
+  "keep": [{"k": "own", "marks": [["ring", 243, 36, 43, 58]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"], ["ring", 243, 133, 43, 58], ["ring", 243, 229.5, 43, 58], ["ring", 243, 325.5, 43, 58]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"], ["ring", 243, 133, 43, 58], ["ring", 243, 229.5, 43, 58], ["ring", 243, 325.5, 43, 58], ["t", 190.2, 454, "2", "b", 34], ["t", 335.7, 454, "3", "b", 34], ["t", 481.2, 454, "4", "b", 34]]}]
  }
 }

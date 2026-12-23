@@ -64,7 +64,8 @@
    "0.8 + 0.5 = 1.3."
   ],
   "answer": "0.8 + 0.2 = 1, then 1 + 0.3 = 1.3. 0.8 + 0.5 = 1.3.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.1, "ring": [0.8]}, {"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.1, "ring": [1], "jumps": [[0.8, 1, "+0.2"]]}, [{"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.1, "ask": [1.3], "jumps": [[0.8, 1, "+0.2"], [1, 1.3, "+0.3"]]}, {"k": "eq", "rows": ["1 + 0.3 = ?"]}], [{"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.1, "ring": [1.3], "jumps": [[0.8, 1, "+0.2"], [1, 1.3, "+0.3"]]}, {"k": "eq", "rows": ["0.8 + 0.5 = 1.3"]}]]
  },
  "exit-1": {
   "goal": "We find: 1.4 − 0.9, taking away down to 1 first.",
@@ -81,7 +82,8 @@
    "1.4 − 0.9 = 0.5."
   ],
   "answer": "1.4 − 0.4 = 1, then 1 − 0.5 = 0.5. 1.4 − 0.9 = 0.5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0.4, "hi": 1.5, "step": 0.1, "ring": [1.4]}, {"k": "line", "lo": 0.4, "hi": 1.5, "step": 0.1, "ring": [1], "jumps": [[1.4, 1, "−0.4"]]}, [{"k": "line", "lo": 0.4, "hi": 1.5, "step": 0.1, "ask": [0.5], "jumps": [[1.4, 1, "−0.4"], [1, 0.5, "−0.5"]]}, {"k": "eq", "rows": ["1 − 0.5 = ?"]}], [{"k": "line", "lo": 0.4, "hi": 1.5, "step": 0.1, "ring": [0.5], "jumps": [[1.4, 1, "−0.4"], [1, 0.5, "−0.5"]]}, {"k": "eq", "rows": ["1.4 − 0.9 = 0.5"]}]]
  },
  "ido-0": {
   "goal": "We find: 0.7 + 0.5, filling the first ten frame first.",

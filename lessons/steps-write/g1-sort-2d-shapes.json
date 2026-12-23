@@ -14,7 +14,8 @@
    "I circle a, triangle."
   ],
   "answer": "The word is a) triangle.",
-  "note": "Answer key is blank; answer (a, triangle) taken from the guide. The Make it and See it steps describe a square with 4 sides, which does not match the guide."
+  "note": "Answer key is blank; answer (a, triangle) taken from the guide. The Make it and See it steps describe a square with 4 sides, which does not match the guide.",
+  "keep": [{"k": "own", "marks": [["line", 18, 18, 128, 67.5, "r"], ["dot", 18, 18, "r"]], "h": 300}, {"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 300}, [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", ["a) triangle", "b) trapezoid", "c) square"], {"per": 4}]]}], [{"k": "own", "marks": [["t", 80, 34, "1", "k", 25], ["t", 94, 104, "2", "k", 25], ["t", 22, 78, "3", "k", 25]], "h": 260}, {"k": "gk", "p": [["opt", [["a) triangle", "now"], "b) trapezoid", "c) square"], {"per": 4}]]}]]
  },
  "exit-1": {
   "goal": "We decide: is Khawla right?",

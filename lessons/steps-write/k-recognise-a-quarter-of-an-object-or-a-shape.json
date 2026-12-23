@@ -28,13 +28,14 @@
    "B is split into fourths."
   ],
   "answer": "B is the shape split into fourths.",
-  "note": "Answer key is empty; answer B taken from the teacher guide."
+  "note": "Answer key is empty; answer B taken from the teacher guide.",
+  "keep": [{"k": "own", "marks": [["t", 42, 66, "1", "b", 24], ["t", 107, 66, "2", "b", 24], ["t", 42, 131, "3", "b", 24], ["t", 107, 131, "4", "b", 24], ["t", 231, 78, "1", "b", 24], ["t", 296, 78, "2", "b", 24], ["t", 231, 143, "3", "b", 24], ["t", 296, 143, "4", "b", 24]]}, {"k": "own", "marks": [["ring", 14, 38, 148, 146], ["t", 88, 204, "not equal", "r", 24]], "crop": [0, 0, 352, 220]}, {"k": "own", "marks": [["ring", 190, 38, 148, 146], ["t", 88, 204, "not equal", "r", 24], ["t", 264, 204, "equal", "g", 24]], "crop": [0, 0, 352, 220]}, {"k": "own", "marks": [["ring", 190, 4, 148, 180], ["t", 88, 204, "not equal", "r", 24], ["t", 264, 204, "4 equal parts", "b", 24]], "crop": [0, 0, 352, 220]}]
  },
  "exit-1": {
   "goal": "We find: how many equal parts are in fourths.",
   "steps": [
-   "Think: one fourth is 1 of how many equal parts?",
-   "Fold a square in half, then in half again: 4 parts.",
+   "One fourth is 1 of how many equal parts?",
+   "Fold a square in half, then in half again. Count the parts.",
    "So fourths have 4 equal parts. Circle 4."
   ],
   "why": "A whole cut into fourths has 4 equal parts, and 2 parts make halves.",
@@ -43,7 +44,8 @@
    "Fourths have 4 equal parts."
   ],
   "answer": "Fourths have 4 equal parts.",
-  "note": "Answer key is empty; answer 4 taken from the teacher guide."
+  "note": "Answer key is empty; answer 4 taken from the teacher guide.",
+  "keep": [{"k": "gk", "p": [["t", "1 fourth is 1 of ? equal parts", "k", 28], ["opt", [["2", ""], ["4", ""]]]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4]], "t": "fold in half", "c": "y"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4], [0, 2, 4, 2]], "t": "in half again", "c": "y"}]}, [{"k": "arr", "r": 2, "c": 2, "as": "sq"}, {"k": "gk", "p": [["t", "4 equal parts are fourths", "b", 28], ["opt", [["2", "dim"], ["4", "now"]]]]}]]
  },
  "ido-0": {
   "goal": "We decide: is the orange split into fourths?",

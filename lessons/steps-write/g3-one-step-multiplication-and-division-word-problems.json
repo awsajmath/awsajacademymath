@@ -566,5 +566,22 @@
     ["So keep jumping 5 cm to 30 cm. Write how many pieces.", [{"k": "own", "marks": [["ring", 114, 54, 208, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "jumps": [[0, 5, "5 cm"], [5, 10, "5 cm"], [10, 30, "? pieces"]], "lab": [0, 5, 10, 30]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many pencils there are.",
+  "steps": [
+   "There are 3 boxes. Each box has 8 pencils.",
+   "Draw a bar with 3 equal parts of 8. The total is n.",
+   "3 groups of 8 is 3 × 8. Count in 8s: 8, 16, 24.",
+   "So 3 × 8 = 24. There are 24 pencils."
+  ],
+  "why": "3 equal groups of 8 make 24.",
+  "say": [
+   "3 boxes, 8 in each box.",
+   "3 × 8 = 24.",
+   "There are 24 pencils."
+  ],
+  "answer": "3 × 8 = 24. There are 24 pencils.",
+  "keep": [{"k": "grp", "n": 3, "each": 8, "names": ["box 1", "box 2", "box 3"]}, {"k": "own", "marks": []}, [{"k": "own", "h": 160, "marks": []}, {"k": "gk", "p": [["trk", ["8", "16", "24"], {"j": "+8"}]]}], [{"k": "bar", "rows": [{"n": [3, 8, "8", "b"], "top": "24 pencils"}]}, {"k": "gk", "p": [["eq", "3 × 8 = {b:24}", 36]]}]]
  }
 }

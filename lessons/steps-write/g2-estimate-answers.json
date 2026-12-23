@@ -63,7 +63,8 @@
    "The missing number is 36.",
    "100 − 36 = 64."
   ],
-  "answer": "100 − 36 = 64."
+  "answer": "100 − 36 = 64.",
+  "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["nl", 60, 100, 5, {"j": [[64, 70, "+6", 1], [70, 100, "+30", 1]], "m": {"64": "r", "70": "k", "100": "b"}, "w": 600}], ["eq", "100 − {b:36} = 64", 36]]}]
  },
  "pre-1": {
   "goal": "We decide: is 599 closer to 500 or 600?",
@@ -162,7 +163,8 @@
    "Exactly 63 children.",
    "63 is more than 60."
   ],
-  "answer": "No. 32 + 31 = 63, and 63 is more than 60."
+  "answer": "No. 32 + 31 = 63, and 63 is more than 60.",
+  "keep": [1, {"k": "gk", "p": [["eq", "30 + 30 = 60", 40], ["t", "60 seats", "g"]]}, 3, {"k": "gk", "p": [["bar", [["children", [[32, "32", "r"], [31, "31", "b"]]], ["seats", [[60, "60", "g"]]]]], ["eq", "63 > 60", 38]]}, {"k": "gk", "p": [["bar", [["children", [[32, "32", "r"], [31, "31", "b"]]], ["seats", [[60, "60", "g"]]]], {"top": "63"}], ["eq", "32 + 31 = {b:63}", 34], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-1": {
   "goal": "We find: the closer hundred for 486, 219 and 651.",
@@ -212,7 +214,8 @@
    "Exactly 318 ml is left.",
    "318 is more than 300."
   ],
-  "answer": "Yes. 318 ml is left, and 318 is more than 300."
+  "answer": "Yes. 318 ml is left, and 318 is more than 300.",
+  "keep": [1, 2, [{"k": "bar", "rows": [{"lab": "juice", "parts": [[495, "495", "b"], [318, "?", "d"]], "top": "813"}]}, {"k": "gk", "p": [["eq", "813 − 500 = 313", 36], ["t", "500 is 5 too many", "g", 26]]}], [{"k": "bar", "rows": [{"lab": "juice", "parts": [[495, "495", "b"], [318, "?", "d"]], "top": "813"}]}, {"k": "gk", "p": [["eq", "813 − 500 = 313", 36], ["eq", "313 + 5 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "juice", "parts": [[495, "495", "b"], [318, "318", "g"]], "top": "813"}]}, {"k": "gk", "p": [["eq", "813 − 495 = {b:318}", 36], ["eq", "318 > 300", 36], ["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: does Sara have enough for the toy and the book?",
@@ -336,5 +339,22 @@
     ["So add the 2 close hundreds. Write your estimate.", [{"k": "own", "marks": [["ring", 340, 107, 52, 30], ["ring", 442, 107, 52, 30]], "h": 150}, {"k": "eq", "rows": ["200 + 300 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: an estimate for 806 − 291.",
+  "steps": [
+   "806 is between 800 and 900. It is close to 800.",
+   "291 is between 200 and 300. It is close to 300.",
+   "Subtract the close hundreds: 800 − 300.",
+   "So the estimate is 800 − 300 = 500."
+  ],
+  "why": "Hundreds are easy to subtract. The estimate is close to the exact answer.",
+  "say": [
+   "806 is close to 800.",
+   "291 is close to 300.",
+   "800 − 300 = 500."
+  ],
+  "answer": "800 − 300 = 500.",
+  "keep": [[{"k": "line", "lo": 800, "hi": 900, "step": 10, "lab": "ends", "half": 850, "pts": [[806, "806", "r"]]}, {"k": "eq", "rows": ["806 → 800"]}], [{"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": "ends", "half": 250, "pts": [[291, "291", "r"]]}, {"k": "eq", "rows": ["291 → 300"]}], {"k": "eq", "rows": ["806 − 291", "800 − 300 = ?"]}, {"k": "eq", "rows": ["806 − 291", "800 − 300 = 500"]}]
  }
 }

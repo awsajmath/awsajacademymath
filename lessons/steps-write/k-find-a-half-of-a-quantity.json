@@ -3,7 +3,7 @@
   "goal": "We find: half of 20 counters.",
   "steps": [
    "Look at the 2 equal rows.",
-   "Count 1 row: 10.",
+   "Count 1 row.",
    "1 row is half.",
    "So half of 20 is 10."
   ],
@@ -14,7 +14,8 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 is 10.",
-  "note": "The answer key is empty; the answer 10 is from the guide."
+  "note": "The answer key is empty; the answer 10 is from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: the whole that 4 is half of.",

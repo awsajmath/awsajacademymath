@@ -222,7 +222,8 @@
    "Circle each one greater than 450."
   ],
   "answer": "540 and 454.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips."
+  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["450", "405", "540", "454", "445"]}, [{"k": "pv", "cols": "H T O", "rows": ["450", "405"], "hl": ["T"]}, {"k": "eq", "rows": ["405 < 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "540"], "hl": ["H"]}, {"k": "eq", "rows": ["540 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "454"], "hl": ["O"]}, {"k": "eq", "rows": ["454 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "445"], "hl": ["T"]}, {"k": "eq", "rows": ["445 < 450"]}], [{"k": "own", "marks": [["ring", 138, 8, 78, 54], ["ring", 265, 8, 78, 54]]}, {"k": "eq", "rows": ["540 > 450", "454 > 450"]}]]
  },
  "youdo-4": {
   "goal": "We find: all the numbers less than 718.",
@@ -362,7 +363,8 @@
    "300 + 90 + 2 is 392.",
    "392 = 392."
   ],
-  "answer": "392 = 300 + 90 + 2."
+  "answer": "392 = 300 + 90 + 2.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}], ["eq", "{r:392} = {b:300 + 90 + 2}", 40]]}]
  },
  "youdo-7": {
   "goal": "We find: which film is longer.",

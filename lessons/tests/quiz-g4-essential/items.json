@@ -5834,7 +5834,7 @@
      "html": "quiz-g4-essential/w23.html",
      "key_html": "quiz-g4-essential/w23-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5853,18 +5853,17 @@
        "slug": "g4-regular-and-irregular-polygons",
        "id": "G4_Regular_and_irregular_polygons",
        "title": "Regular and irregular polygons"
+      },
+      {
+       "slug": "g4-sort-shapes-by-lines-and-angles",
+       "id": "G4_Sort_shapes_by_lines_and_angles",
+       "title": "Sort shapes by lines and angles"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 5,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W23",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W23 2",
@@ -5886,6 +5885,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W23 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W23 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -6001,48 +6006,35 @@
        "ccss": [
         "4.G.A.2"
        ],
-       "prompt": "Circle all the regular polygons.",
-       "form_prompt": "Circle all the regular polygons. Type the 2 letters. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Complete the 2 rules for a regular polygon.",
+       "form_prompt": "Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A; C",
+       "answer": "equal; equal",
        "accept": [
-        "A; C",
-        "A, C",
-        "A and C",
-        "a; c",
-        "a, c",
-        "a and c",
-        "C; A",
-        "C, A",
-        "C and A",
-        "c; a",
-        "c, a",
-        "AC"
+        "equal; equal",
+        "equal, equal"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "equal; equal",
+       "answer_full": "equal; equal",
        "points": 1,
-       "help": "Circle all the regular polygons. What numbers are missing in the number sentence?",
-       "read_aloud": "Circle all the regular polygons. What numbers are missing in the number sentence?",
+       "help": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
+       "read_aloud": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "All the sides are ___ . All the angles are ___ .",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w23.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
         "slug": "g4-regular-and-irregular-polygons",
         "week": "W23",
-        "problem": "You Do 4",
-        "helper": "row"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6055,6 +6047,55 @@
       {
        "id": "quiz-g4-essential-w23-4",
        "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
+       "read_aloud": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w23.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "slug": "g4-sort-shapes-by-lines-and-angles",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w23-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 22,
@@ -6085,7 +6126,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w23.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
@@ -6105,8 +6146,8 @@
        }
       },
       {
-       "id": "quiz-g4-essential-w23-5",
-       "n": 5,
+       "id": "quiz-g4-essential-w23-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 19,

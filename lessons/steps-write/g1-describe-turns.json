@@ -65,9 +65,9 @@
  "exit-0": {
   "goal": "We decide: which arrow shows the half turn.",
   "steps": [
-   "The arrow starts facing up. The circle has 4 quarters.",
+   "The arrow starts at A. It points up.",
    "A half turn is 2 quarter turns.",
-   "Move 2 quarters: 1, 2. Up turns to down.",
+   "Turn 2 quarters: 1, 2. Where does the arrow point now?",
    "So circle C. The arrow points down."
   ],
   "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
@@ -77,7 +77,8 @@
    "I circle C."
   ],
   "answer": "C: the arrow points down.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 12, 8, 66, 66]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "quarter turn 1"], ["turn", 90, 90, "quarter turn 2"], {"gap": 50}]]}, {"k": "gk", "p": [["turn", 0, 180, "half turn"]]}, {"k": "own", "marks": [["ring", 224, 4, 74, 116]]}]
  },
  "ido-0": {
   "goal": "We decide: is it a full, half or quarter turn.",
@@ -417,5 +418,20 @@
     ["So circle the turn that stops at 3.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["three-quarter turn counterclockwise", "quarter turn counterclockwise"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: does a full turn end where it started?",
+  "steps": [
+   "The arrow starts here, at the top. It begins to turn.",
+   "A full turn goes all the way round.",
+   "So the arrow is back where it started. Circle True."
+  ],
+  "why": "A full turn is 4 quarter turns: all the way round.",
+  "say": [
+   "All the way round.",
+   "Back to the start."
+  ],
+  "answer": "True",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["turn", 0, 90, "start: up"]]}, {"k": "gk", "p": [["turn", 0, 360, "full turn"]]}, {"k": "gk", "p": [["turn", 0, 360, "back at the start"], ["opt", [["True", "now"], "False"], {"per": 2}]]}]
  }
 }

@@ -766,8 +766,8 @@
     // a tool that reads the problem on screen by itself (Rounding): it says what it would load, or null
     if (!cfg && def.fromScreen) { try { const c = def.fromScreen(); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'screen'; } } catch (e) { } }
     if (!cfg) return null;
-    const steps = t && Array.isArray(t.steps) ? t.steps : null;
-    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
+    const own = !!cfg.job, steps = !own && t && Array.isArray(t.steps) ? t.steps : null;      // a set-up with a job keeps its own steps: they are the picture
+    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { if (x !== 'steps' || !own) delete cfg[x]; });
     cfg.k = cfg.k || key;
     return { cfg: prepare(key, cfg, rec), steps, src, rec };
   }
@@ -1065,7 +1065,7 @@
   const NUMT = /−?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?::\d\d)?/g;
   const nval = t => { t = String(t).replace(/[−–]/g, '-').replace(/,/g, '').trim(); return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? parseFloat(t) : t; };
   // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
-  const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
+  const OWN_TRY = ['sequencecards', 'symmetry', 'tangram', 'topview', 'thermometer', 'rodtrain', 'numeralwrite', 'picturegraph'];
   const ownTry = def => !!def.ownTry || OWN_TRY.includes(def.key);
   const guided = ctx => !!(ctx.dplan && !ownTry(ctx.def) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],

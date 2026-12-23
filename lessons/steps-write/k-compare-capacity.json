@@ -215,7 +215,8 @@
    "A has the greater capacity."
   ],
   "answer": "A has the greater capacity.",
-  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key."
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-5": {
   "goal": "We decide: which has the greatest capacity?",

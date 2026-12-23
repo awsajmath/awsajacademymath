@@ -239,7 +239,8 @@
    "2 + 12 = 14.",
    "2:35 p.m. is 14:35."
   ],
-  "answer": "2:35 p.m. is c) 14:35."
+  "answer": "2:35 p.m. is c) 14:35.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 6, 9, 18, 21], "j": [[2, 14, "+12", 0]], "m": {"2": "r", "14": "b"}}], ["eq", "2 + 12 = {b:14}", 36], ["opt", ["a) 02:35", "b) 12:35", ["c) 14:35", "now"], "d) 20:35"], {"per": 4}]]}]
  },
  "youdo-4": {
   "goal": "We find: 12:15 p.m. on the 24-hour clock.",
@@ -321,7 +322,8 @@
    "It is 17:50."
   ],
   "answer": "5:50 p.m. is 17:50.",
-  "note": "Exit answer key is empty; 17:50 is worked out (p.m.: add 12)."
+  "note": "Exit answer key is empty; 17:50 is worked out (p.m.: add 12).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [17.833333333333332, "5:50 p.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 5, 12, 17, 24], "pts": [[12, "noon", "g"]], "jumps": [[5, 17, "+12"]]}, {"k": "gk", "p": [["row", ["dig", "5:50"], ["t", "→", "k", 40], ["dig", "?:50"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 5, 50, {"lab": "5:50 p.m."}], ["t", "=", "k", 40], ["dig", "17:50"], {"gap": 30}]]}]
  },
  "exit-1": {
   "goal": "We find: 6:10 a.m. on the 24-hour clock.",
@@ -338,7 +340,8 @@
    "It is 06:10."
   ],
   "answer": "6:10 a.m. is 06:10.",
-  "note": "Exit answer key is empty; 06:10 is worked out (a.m.: keep the hour)."
+  "note": "Exit answer key is empty; 06:10 is worked out (a.m.: keep the hour).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [6.166666666666667, "6:10 a.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 24], "pts": [[12, "noon", "g"], [6, "6 → 06", "r"]], "jumps": []}, {"k": "gk", "p": [["row", ["dig", "6:10"], ["t", "→", "k", 40], ["dig", "?:10"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 6, 10, {"lab": "6:10 a.m."}], ["t", "=", "k", 40], ["dig", "06:10"], {"gap": 30}]]}]
  },
  "youdo-8": {
   "goal": "We find: 7:40 p.m. on the 24-hour clock.",
@@ -402,7 +405,8 @@
    "9 + 12 = 21.",
    "9:10 p.m. is 21:10."
   ],
-  "answer": "9:10 p.m. is c) 21:10."
+  "answer": "9:10 p.m. is c) 21:10.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["dig", "9:10 p.m."], ["eq", "=", 44], ["dig", "21:10"]], ["eq", "{r:9} + 12 = {b:21}", 34], ["opt", [["a) 09:10", "dim"], ["b) 19:10", "dim"], ["c) 21:10", "now"], ["d) 22:10", "dim"]]]]}]
  },
  "youdo-11": {
   "goal": "We decide: is 3:45 p.m. the same as 03:45?",

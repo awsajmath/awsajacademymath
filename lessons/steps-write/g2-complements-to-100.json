@@ -157,7 +157,8 @@
    "80 and 20 is 100.",
    "27 seats are empty."
   ],
-  "answer": "27 seats are empty: 73 + 27 = 100."
+  "answer": "27 seats are empty: 73 + 27 = 100.",
+  "keep": [2, -1, -1, -1, {"k": "gk", "p": [["nl", 70, 100, 1, {"j": [[73, 80, "+7", 1], [80, 100, "+20", 1]], "m": {"73": "r"}, "w": 600, "l": [70, 80, 90, 100]}], ["eq", "7 + 20 = {b:27} seats", 34]]}]
  },
  "ido-0": {
   "goal": "We find: the number that goes with 23 to make 100.",
@@ -536,5 +537,41 @@
     ["So write the 2 pairs. One card is left over.", [{"k": "own"}, {"k": "eq", "rows": ["37 + ? = 100", "45 + ? = 100"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the number that goes with 46 to make 100.",
+  "steps": [
+   "Draw a number line. Start at 46.",
+   "Jump to the next ten: 46 to 50 is 4.",
+   "Jump to 100: 50 to 100 is 50.",
+   "So 4 + 50 = 54. 46 + 54 = 100."
+  ],
+  "why": "Two numbers that make 100 are complements to 100. The 2 jumps together are the missing number.",
+  "say": [
+   "Start at 46.",
+   "Jump 4 to 50.",
+   "Jump 50 to 100.",
+   "46 + 54 = 100."
+  ],
+  "answer": "46 + 54 = 100.",
+  "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [], "pts": [[46, "46", "r"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"]], "pts": [[46, "46", "r"]]}, [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"], [50, 100, "+50"]], "pts": [[46, "46", "r"]]}, {"k": "eq", "rows": ["4 + 50 = ?"]}], [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"], [50, 100, "+50"]], "pts": [[46, "46", "r"]]}, {"k": "eq", "rows": ["4 + 50 = 54", "46 + 54 = 100"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: do 18 and 92 make 100?",
+  "steps": [
+   "Add 18 and 92. Ones: 8 + 2 = 10. Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 1 + 9 + 1 = 11 tens. The total is 110.",
+   "110 is not 100. It is 10 too many.",
+   "So circle No. 18 + 82 = 100."
+  ],
+  "why": "Complements to 100 make exactly 100. The ones make 1 ten, so the tens need to make only 9.",
+  "say": [
+   "The ones make 10.",
+   "The tens make 11.",
+   "110 is not 100.",
+   "18 + 82 = 100."
+  ],
+  "answer": "No. 18 + 82 = 100.",
+  "keep": [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "__0", "hi": [0], "carry": {"1": "1"}, "heads": true}, {"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [1], "carry": {"1": "1"}, "heads": true}, [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "eq", "rows": ["110 is 10 more than 100"]}], [{"k": "col", "op": "+", "rows": ["18", "82"], "ans": "100", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  }
 }

@@ -153,7 +153,8 @@
    "20 × 6 = 120 cm³."
   ],
   "answer": "5 × 4 × 6 = 120 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "box", "l": 5, "w": 4, "h": 1, "cubes": true, "t": "1 layer: 5 × 4 = 20 cubes"}], {"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"], "t": "6 layers of 20 cubes"}, [{"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"]}, {"k": "eq", "rows": ["20 × 6 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"]}, {"k": "gk", "p": [["eq", "5 × 4 × 6 = {b:120} cm³", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the volume of the classroom.",
@@ -172,7 +173,8 @@
    "72 × 7 = 504 m³."
   ],
   "answer": "The volume is 504 m³ (9 × 8 × 7 = 504).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 9, "w": 8, "h": 7, "labs": ["9 m", "8 m", "7 m"]}, {"k": "story", "nums": ["7 m tall", "8 m wide", "9 m long"], "q": "What is the volume?"}, {"k": "box", "l": 9, "w": 8, "h": 1, "cubes": true, "labs": ["9 m", "8 m"], "t": "1 layer: 9 × 8 = 72 cubes"}, {"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"], "t": "7 layers of 72 cubes"}, [{"k": "area", "w": [70, 20], "wl": ["70", "2"], "h": [7], "cells": [["490", "14"]]}, {"k": "eq", "rows": ["490 + 14 = ?"], "size": 36}], [{"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"]}, {"k": "gk", "p": [["eq", "9 × 8 × 7 = {b:504} m³", 36]]}]]
  },
  "ido-1": {
   "goal": "We find: the volume of the cuboid.",

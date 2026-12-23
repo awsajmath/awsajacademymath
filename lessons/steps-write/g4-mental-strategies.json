@@ -580,5 +580,22 @@
   ],
   "answer": "3,724 − 1,000 = 2,724. 2,724 + 1 = 2,725.",
   "keep": [{"k": "eq", "rows": ["999 = 1,000 − 1"]}, {"k": "open", "stops": ["2,724", "3,724"], "jumps": [[1, 0, "− 1,000"]], "at": [0, 10]}, [{"k": "open", "stops": ["2,724", "?", "3,724"], "jumps": [[2, 0, "− 1,000"], [0, 1, "+ 1", "b"]], "at": [0, 3, 10]}, {"k": "eq", "rows": ["2,724 + 1 = ?"]}], [{"k": "open", "stops": ["2,724", "2,725", "3,724"], "jumps": [[2, 0, "− 1,000"], [0, 1, "+ 1", "b"]], "at": [0, 3, 10]}, {"k": "eq", "rows": ["3,724 − 999 = 2,725"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: 70,000 + 30,000. We use 7 + 3 = 10.",
+  "steps": [
+   "Use the fact: 7 + 3 = 10.",
+   "Change the unit. 70,000 is 7 ten thousands. 30,000 is 3 ten thousands.",
+   "7 ten thousands and 3 ten thousands are 10 ten thousands.",
+   "So 70,000 + 30,000 = 100,000."
+  ],
+  "why": "The fact is the same. Only the unit changes: ten thousands.",
+  "say": [
+   "7 + 3 = 10.",
+   "The unit is ten thousands.",
+   "10 ten thousands is 100,000."
+  ],
+  "answer": "70,000 + 30,000 = 100,000.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[7, "7", "o"], [3, "3", "g"]], "top": "10 ones"}]}, {"k": "eq", "rows": ["7 + 3 = 10"]}], {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "10 ten thousands"}]}, [{"k": "bar", "rows": [{"parts": [[7, "70,000", "o"], [3, "30,000", "g"]], "top": "100,000"}]}, {"k": "eq", "rows": ["70,000 + 30,000 = 100,000"], "size": 34}]]
  }
 }

@@ -130,7 +130,8 @@
    "A full turn is 4 right angles."
   ],
   "answer": "A quarter turn is 1 right angle. A full turn is 4 right angles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["ang", 90, {"r": 1, "lab": "right angle"}]]}, {"k": "angle", "from": 0, "parts": [[90, "?", "y"]], "turn": 360}, {"k": "angle", "from": 0, "parts": [[90, "", "y"], [90, "", "y"], [90, "", "y"], [90, "", "y"]], "turn": 360}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"], [90, "?", "y"]], "turn": 360}, [{"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"], [90, "4", "y"]], "turn": 360}, {"k": "gk", "p": [["t", "quarter turn: 1 right angle", "b", 26], ["t", "full turn: 4 right angles", "b", 26]]}]]
  },
  "ido-1": {
   "goal": "We find: how many right angles are in a quarter turn and a full turn.",

@@ -44,7 +44,8 @@
    "4 × 5 = 5 × 4."
   ],
   "answer": "4 × 5 = 5 × 4. I know because both are 20.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", -2, 30, 168, 140], ["t", 82, 230, "20", "r", 43]], "crop": [-4, -6, 374, 250]}, {"k": "own", "marks": [["ring", 232, -3, 136, 170], ["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "eq", "rows": ["20 = 20"]}], [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 38]]}]]
  },
  "exit-1": {
   "goal": "We decide: <, > or = for 20 ÷ 4 and 20 ÷ 5.",

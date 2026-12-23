@@ -436,5 +436,39 @@
     ["So write how many squares. Count the same number on the other side. Write (?, 5).", {"k": "own", "marks": [["dot", 76.2, 63.599999999999994, "b"], ["line", 76.2, 63.599999999999994, 196.2, 63.599999999999994, "r"], ["t", 136.2, 49.599999999999994, "?", "r", 22], ["line", 196.2, 63.599999999999994, 253.2, 63.599999999999994, "g"], ["t", 277.2, 61.599999999999994, "?", "g", 24]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: where is the image?",
+  "steps": [
+   "Draw the vertical line. The vertex is 3 squares left of it.",
+   "The image is on the other side of the line: on the right.",
+   "The image is the same distance from the line. How many squares is that?",
+   "So count 3 squares right. Circle 3 squares right of the line."
+  ],
+  "why": "A reflection is the same distance from the line, on the other side.",
+  "say": [
+   "The other side: right.",
+   "The same distance: 3.",
+   "3 squares right."
+  ],
+  "answer": "3 squares right of the line",
+  "keep": [{"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "w": 1}, {"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": [[0, 1, -3, 1, "3"]]}, [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": []}, {"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "dim": [1], "w": 1}], [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"]], "arrows": [[0, 1, -3, 1, "3"], [0, 1, 3, 1, "?"]]}], [{"k": "grid", "x": [-7, 7], "y": [0, 4], "noax": true, "mirror": "x=0", "pts": [[-3, 2, "vertex", "r"], [3, 2, "image", "b"]], "arrows": [[0, 1, -3, 1, "3"], [0, 1, 3, 1, "3"]]}, {"k": "cards", "items": ["3 squares right of the line", "3 squares left of the line", "6 squares right of the line"], "now": [0], "dim": [1, 2], "w": 1}]]
+ },
+ "exit-1": {
+  "goal": "We decide: which coordinate stays the same?",
+  "steps": [
+   "Try it with a point: (2, 3). The mirror line is vertical.",
+   "The image is on the other side of the line. The point goes across, not up or down.",
+   "Compare the coordinates: (2, 3) and (6, 3). Which number is the same?",
+   "So the point stays at the same height. Circle the y-coordinate."
+  ],
+  "why": "A vertical line moves the point across. Across changes x, not y.",
+  "say": [
+   "The point goes across.",
+   "x changes.",
+   "y stays the same."
+  ],
+  "answer": "the y-coordinate",
+  "keep": [{"k": "cards", "items": ["the x-coordinate", "the y-coordinate"]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "mirror": "x=4", "pts": [[2, 3, "(2, 3)", "r"]], "arrows": []}, {"k": "grid", "x": [0, 8], "y": [0, 5], "mirror": "x=4", "pts": [[2, 3, "(2, 3)", "r"], [6, 3, "(6, 3)", "b"]], "arrows": [[2, 3, 6, 3, ""]]}, {"k": "tab", "head": ["", "x", "y"], "rows": [["point", "2", "3"], ["image", "6", "3"]], "first": true}, [{"k": "tab", "head": ["", "x", "y"], "rows": [["point", "2", "3"], ["image", "6", "3"]], "first": true, "hc": [2]}, {"k": "cards", "items": ["the x-coordinate", "the y-coordinate"], "now": [1], "dim": [0]}]]
  }
 }

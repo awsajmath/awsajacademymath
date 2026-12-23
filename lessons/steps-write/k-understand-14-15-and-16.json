@@ -278,7 +278,7 @@
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
-   "Count on the dots in the next frame: 11, 12, 13, 14.",
+   "Count on the dots in the next frame: 11, 12, 13, ...",
    "1 ten and 4 ones. Write the ten first, then the ones.",
    "So the number is 14."
   ],
@@ -289,7 +289,8 @@
    "1 ten, 4 ones: 14."
   ],
   "answer": "14",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 0, -2, 266, 116], ["t", 133, 132, "10", "b", 28]], "crop": [0, -4, 570, 150]}, {"k": "own", "marks": [["ring", 0, -2, 266, 116], ["t", 133, 132, "10", "b", 28], ["t", 332, 30, "11", "k", 24], ["t", 384, 30, "12", "k", 24], ["t", 436, 30, "13", "k", 24], ["t", 488, 30, "?", "k", 24]], "crop": [0, -4, 570, 150]}, [{"k": "own", "crop": [0, 0, 570, 112], "h": 120}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "4"]]]]}], [{"k": "own", "crop": [0, 0, 570, 112], "h": 120}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "4"]]], ["eq", "10 + 4 = {b:14}", 34]]}]]
  },
  "youdo-4": {
   "goal": "We decide: which number is fifteen?",

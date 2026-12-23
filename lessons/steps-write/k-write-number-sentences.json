@@ -65,7 +65,7 @@
   "goal": "We find: the number sentence for the parts 3 and 4.",
   "steps": [
    "The parts are 3 and 4.",
-   "Count on from 3: 4, 5, 6, 7. The whole is 7.",
+   "Start at 3. Count on 4 more.",
    "Write part + part = whole.",
    "So 3 + 4 = 7."
   ],
@@ -76,7 +76,8 @@
    "3 + 4 = 7."
   ],
   "answer": "3 + 4 = 7.",
-  "note": "Exit key is empty on the card; the answer 3 + 4 = 7 is from the teaching point."
+  "note": "Exit key is empty on the card; the answer 3 + 4 = 7 is from the teaching point.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["3", "4"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [3], "jumps": [[3, 4, "1"], [4, 5, "2"], [5, 6, "3"], [6, 7, "4"]], "lab": [0, 1, 2, 3, 4, 5, 6, 8, 9, 10], "ask": [7]}, {"k": "gk", "p": [["pw", "?", ["3", "4"]], ["t", "part + part = whole", "k", 28], ["eq", "3 + 4 = [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["3", "4"]], ["eq", "3 + 4 = {b:7}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 9 = ? + 2",

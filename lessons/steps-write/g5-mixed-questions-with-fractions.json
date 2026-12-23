@@ -147,7 +147,23 @@
    "Then double it."
   ],
   "answer": "1 1/4 + 1/2 = 1 3/4 m. The perimeter is 3 1/2 m.",
-  "pic": {"fp": "tts56q", "make": [["Cut 2 long strips and 2 short strips. Put them on the 4 sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [2.5, 0], [2.5, 1.25], [0, 1.25]], "sides": ["1 1/4 m", "1/2 m", "1 1/4 m", "1/2 m"], "c": "g"}]}], ["Look at a short strip. Fold the half into 2 equal parts. 1/2 = ?/4", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "g", 2]]}], ["1/2 = 2/4. A short strip is 2/4 m.", {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "g", 2]]}], ["Put 1 long strip and 1 short strip end to end. That is half of the way around.", {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4 m", "o"], [0.5, "2/4 m", "g"]], "top": "? m"}]}]], "see": [["Look at the rectangle. Perimeter is all the way around. How long are the other 2 sides?", {"k": "own", "marks": [["t", 440, 145, "?", "r", 30], ["t", 270, 242, "?", "r", 30]], "crop": [0, 0, 500, 262]}], ["Opposite sides are equal: 2 long sides and 2 short sides.", {"k": "own", "marks": [["line", 120, 220, 420, 220, "r"], ["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "b"], ["line", 420, 70, 420, 220, "b"], ["t", 458, 145, "short", "b", 20], ["t", 270, 242, "long", "r", 20]], "crop": [0, 0, 500, 262]}], ["Make fourths, so we can add. 1/2 = ?/4", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "g", 2], [1, 4, "1/4", "o"]]}]], ["1/2 = 2/4. Now both sides have fourths.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "g", 2], [1, 4, "1/4", "o"]]}]], ["Put 1 long side and 1 short side together. This is the first box.", [{"k": "own", "marks": [["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "r"]], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "?"}]}]], ["So add these 2 sides. Then double it to go all the way around.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"], [1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "Perimeter = ?"}]}]]]}
+  "pic": {
+   "fp": "tts56q",
+   "make": [
+    ["Cut 2 long strips and 2 short strips. Put them on the 4 sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [2.5, 0], [2.5, 1.25], [0, 1.25]], "sides": ["1 1/4 m", "1/2 m", "1 1/4 m", "1/2 m"], "c": "g"}]}],
+    ["Look at a short strip. Fold the half into 2 equal parts. 1/2 = ?/4", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "g", 2]]}],
+    ["1/2 = 2/4. A short strip is 2/4 m.", {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "g", 2]]}],
+    ["Put 1 long strip and 1 short strip end to end. That is half of the way around.", {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4 m", "o"], [0.5, "2/4 m", "g"]], "top": "? m"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Perimeter is all the way around. How long are the other 2 sides?", {"k": "own", "marks": [["t", 440, 145, "?", "r", 30], ["t", 270, 242, "?", "r", 30]], "crop": [0, 0, 500, 262]}],
+    ["Opposite sides are equal: 2 long sides and 2 short sides.", {"k": "own", "marks": [["line", 120, 220, 420, 220, "r"], ["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "b"], ["line", 420, 70, 420, 220, "b"], ["t", 458, 145, "short", "b", 20], ["t", 270, 242, "long", "r", 20]], "crop": [0, 0, 500, 262]}],
+    ["Make fourths, so we can add. 1/2 = ?/4", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "g", 2], [1, 4, "1/4", "o"]]}]],
+    ["1/2 = 2/4. Now both sides have fourths.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "g", 2], [1, 4, "1/4", "o"]]}]],
+    ["Put 1 long side and 1 short side together. This is the first box.", [{"k": "own", "marks": [["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "r"]], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "?"}]}]],
+    ["So add these 2 sides. Then double it to go all the way around.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"], [1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "Perimeter = ?"}]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: what fraction of an hour the comic is.",
@@ -505,5 +521,22 @@
   ],
   "answer": "2 2/3",
   "keep": [{"k": "eq", "rows": ["2/3 + [2/3 × 3]"]}, [{"k": "frac", "items": [[2, 3, "2/3", "r"], [2, 3, "2/3", "b"], [2, 3, "2/3", "g"]]}, {"k": "eq", "rows": ["2/3 × 3 = 6/3 = 2"]}], [{"k": "frac", "items": [[2, 3, "2/3", "r"], [6, 3, "2", "b"]]}, {"k": "eq", "rows": ["2/3 + 2 = ?"]}], [{"k": "frac", "items": [[2, 3, "2/3", "r"], [6, 3, "2", "b"]]}, {"k": "eq", "rows": ["2/3 + 2/3 × 3 = 2 2/3"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Perimeter: add all 4 sides.",
+   "Add one length and one width: 1 1/2 + 3/4. 1 1/2 = 1 2/4, and 1 2/4 + 3/4 = 2 1/4.",
+   "There are 2 lengths and 2 widths: add 2 1/4 two times.",
+   "So 2 1/4 + 2 1/4 = 4 2/4 = 4 1/2. The perimeter is 4 1/2 m."
+  ],
+  "why": "A rectangle has 2 equal lengths and 2 equal widths.",
+  "say": [
+   "Add all 4 sides.",
+   "1 length + 1 width = 2 1/4.",
+   "Double it: 4 1/2 m."
+  ],
+  "answer": "Perimeter = 4 1/2 m",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["perimeter = ? m"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1]}]}, {"k": "eq", "rows": ["1 1/2 + 3/4 = 1 2/4 + 3/4 = 2 1/4"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["2 1/4 + 2 1/4 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["eq", "perimeter = {b:4 1/2 m}", 36]]}]]
  }
 }

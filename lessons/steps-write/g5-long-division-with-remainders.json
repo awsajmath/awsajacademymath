@@ -654,5 +654,23 @@
     ["So now we have 40. Find how many 18s fit in 40. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["ring", 214, 163, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 834 ÷ 18 with long division.",
+  "steps": [
+   "Write 18 outside and 834 inside.",
+   "18 does not go into 8. Use 83: 18 × 4 = 72. Write 4 over the 3.",
+   "Subtract: 83 − 72 = 11. Bring down the 4: 114.",
+   "How many 18s in 114? 18 × 6 = 108. Write 6 over the 4.",
+   "So 114 − 108 = 6 left. 834 ÷ 18 = 46 r 6."
+  ],
+  "why": "6 is less than 18, so it is the remainder. Check: 18 × 46 + 6 = 834.",
+  "say": [
+   "Divide, multiply, subtract, bring down.",
+   "18 × 4, then 18 × 6.",
+   "46 r 6."
+  ],
+  "answer": "834 ÷ 18 = 46 r 6",
+  "keep": [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "", ""], ["18 )", "8", "3", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", ""], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""]], "first": true, "hc": [1, 2]}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", ""], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", "6"], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"], ["− 18 × 6", "1", "0", "8"]], "first": true}, [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", "6 r 6"], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"], ["− 18 × 6", "1", "0", "8"], ["left", "", "", "6"]], "first": true}, {"k": "gk", "p": [["eq", "834 ÷ 18 = {b:46 r 6}", 36]]}]]
  }
 }

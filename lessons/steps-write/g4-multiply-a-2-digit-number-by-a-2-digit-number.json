@@ -97,7 +97,8 @@
    "Add the 2 rows."
   ],
   "answer": "23 × 14 = 322.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92"], "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": "???"}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": "322"}]
  },
  "ido-0": {
   "goal": "We find: 32 × 21.",

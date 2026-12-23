@@ -84,7 +84,7 @@
    "Joud has 100 stickers. 10 fit on a page.",
    "10 on each page: make groups of 10.",
    "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
-   "Count the groups: 10.",
+   "Count the groups. Each group is 1 page.",
    "So 100 ÷ 10 = 10. Joud fills 10 pages."
   ],
   "why": "10 × 10 = 100.",
@@ -94,7 +94,8 @@
    "There are 10 pages."
   ],
   "answer": "100 ÷ 10 = 10 pages.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "story", "nums": ["100 stickers", "10 on a page"], "q": "How many pages?"}, {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": "1 page"}]]}, {"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]}]]}, [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["page", "page", "page", "page", "page", "page", "page", "page", "page", "page"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = {b:10} pages", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many jars for 40 candies, 10 in each jar.",

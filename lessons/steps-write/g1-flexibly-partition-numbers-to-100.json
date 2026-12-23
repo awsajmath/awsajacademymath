@@ -195,7 +195,8 @@
    "53 = 40 + 13."
   ],
   "answer": "53 = 50 + 3 and 53 = 40 + 13.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "note": "Exit answer key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 3, {"lab": "53 = 5 tens 3 ones"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 70}], ["eq", "53 = 50 + 3", 36]]}, {"k": "gk", "p": [["b10", 0, 5, 3, {"x": [0, 1, 0]}], ["t", "1 ten = 10 ones", "k", 26]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 0, 3, {"a": [0, 0, 10], "lab": "3 and 10"}], {"gap": 70}], ["eq", "53 = 40 + [?]", 36]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 0, 3, {"a": [0, 0, 10], "lab": "13"}], {"gap": 70}], ["eq", "53 = 50 + {b:3}", 36], ["eq", "53 = 40 + {b:13}", 36]]}]
  },
  "youdo-2": {
   "goal": "We find: 38 = 20 + ?",
@@ -264,7 +265,8 @@
    "Exchange 1 ten for 10 ones.",
    "56 = 40 + 16."
   ],
-  "answer": "False. 56 = 40 + 16."
+  "answer": "False. 56 = 40 + 16.",
+  "keep": [0, 0, 0, -1, {"k": "gk", "p": [["bar", [["", [[40, "40", "r"], [16, "16", "b"]]]], {"top": "56"}], ["eq", "56 = 40 + {b:16}", 38], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: 27 = 10 + ?",
@@ -317,7 +319,8 @@
    "Circle False."
   ],
   "answer": "False. 30 + 40 = 70, not 74.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "note": "Exit answer key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 4, 0, {"lab": "4 tens"}], {"gap": 60}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0], "lab": "7 tens"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 7, 4, {"lab": "74"}], {"gap": 60}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0], "lab": "30 + 40 = 70"}], ["opt", ["True", ["False", "now"]], {"per": 2}]]}]
  },
  "youdo-5": {
   "goal": "We decide: which cards make 52?",
@@ -350,7 +353,8 @@
    "3 tens and 5 ones.",
    "Circle 35."
   ],
-  "answer": "Circle b) 35."
+  "answer": "Circle b) 35.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 tens: 20"}]]}, 0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"a": [0, 1, 0]}], ["tbl", [["Tens", "Ones"], ["3", "5"]], {"hl": [[1, 0], [1, 1]]}]], ["eq", "20 + 15 = {b:35}", 36], ["opt", ["a) 215", ["b) 35", "now"], "c) 25"], {"per": 4}]]}]
  },
  "youdo-7": {
   "goal": "We find: 81 = ? + 21",

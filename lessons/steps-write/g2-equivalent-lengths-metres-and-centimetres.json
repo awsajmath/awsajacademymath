@@ -193,7 +193,8 @@
    "9 m = 900 cm."
   ],
   "answer": "9 m = 900 cm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "100 cm", "y"]], "top": "1 m"}]}, [{"k": "bar", "rows": [{"n": [9, 100, "100", "y"], "top": "9 m"}]}, {"k": "eq", "rows": ["9 × 100 = ?"]}], [{"k": "bar", "rows": [{"n": [9, 100, "100", "y"], "top": "9 m = 900 cm"}]}, {"k": "eq", "rows": ["9 × 100 = 900"]}]]
  },
  "exit-1": {
   "goal": "We find: 265 cm = ? m ? cm.",
@@ -209,7 +210,8 @@
    "2 m 65 cm."
   ],
   "answer": "265 cm = 2 m 65 cm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[200, "200 cm", "g"], [65, "65 cm", "y"]], "top": "265 cm"}]}, [{"k": "bar", "rows": [{"parts": [[200, "200 cm", "g"], [65, "65 cm", "y"]], "top": "265 cm"}, {"parts": [[200, "2 m", "g"], [65, "65 cm", "y"]]}]}, {"k": "eq", "rows": ["200 cm = 2 m"]}], [{"k": "bar", "rows": [{"parts": [[200, "2 m", "g"], [65, "65 cm", "y"]], "top": "265 cm"}]}, {"k": "eq", "rows": ["265 cm = 2 m 65 cm"]}]]
  },
  "youdo-2": {
   "goal": "We find: 500 cm = ? m.",

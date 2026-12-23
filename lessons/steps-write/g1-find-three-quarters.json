@@ -5,7 +5,7 @@
    "Share 8 into 4 equal groups.",
    "Each group has 2. One fourth of 8 is 2.",
    "Three fourths is 3 groups: 2 + 2 + 2.",
-   "Count: 2, 4, 6.",
+   "Count the 3 groups in 2s: 2, 4, and one more 2.",
    "So three fourths of 8 is 6."
   ],
   "why": "Each fourth of 8 is 2, and 3 groups of 2 make 6.",
@@ -15,7 +15,8 @@
    "2 + 2 + 2 = 6."
   ],
   "answer": "Three fourths of 8 is 6.",
-  "note": "The answer key is empty; the answer 6 is from the guide."
+  "note": "The answer key is empty; the answer 6 is from the guide.",
+  "keep": [{"k": "own", "crop": [0, 0, 498, 160]}, {"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30], ["t", 438, 136, "2", "k", 30]]}, [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "4", "k", 30], ["t", 312, 136, "?", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "b", 30], ["t", 186, 136, "4", "b", 30], ["t", 312, 136, "6", "b", 30]]}, {"k": "gk", "p": [["eq", "3/4 of 8 = {b:6}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: three fourths of 20.",

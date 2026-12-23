@@ -60,7 +60,8 @@
    "The change is QR 4."
   ],
   "answer": "QR 4",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "pts": []}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 10, "QR 4"]], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "eq", "rows": ["QR 10 − QR 6 = QR 4"]}]]
  },
  "exit-1": {
   "goal": "We find: the change from QR 5 for QR 1 and 30 dh.",

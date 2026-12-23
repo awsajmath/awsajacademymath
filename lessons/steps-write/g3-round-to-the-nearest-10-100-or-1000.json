@@ -251,7 +251,8 @@
    "Go to the nearer one."
   ],
   "answer": "4,996 rounds to 5,000, 2,006 rounds to 2,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 4900, "hi": 5000, "step": 10.0, "lab": [4900, 5000], "half": 4950.0, "pts": [[4996, "4,996", "r"]], "jumps": [[4996, 5000, ""]], "ring": [5000]}, {"k": "gk", "p": [["eq", "halfway: 4,950", 28]]}], [{"k": "line", "lo": 2000, "hi": 3000, "step": 100.0, "lab": [2000, 3000], "half": 2500.0, "pts": [[2006, "2,006", "r"]], "jumps": [[2006, 2000, ""]], "ring": [2000]}, {"k": "gk", "p": [["eq", "halfway: 2,500", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["4,996", "4,900 and 5,000", "5,000"], ["2,006", "2,000 and 3,000", "2,000"]], "hc": [2]}, {"k": "gk", "p": [["eq", "4,996 → {b:5,000}", 34], ["eq", "2,006 → {b:2,000}", 34]]}]]
  },
  "youdo-3": {
   "goal": "We find: 2,004 rounded to the nearest 10, 100 and 1,000.",

@@ -560,5 +560,39 @@
     ["So finish both. Think: which end goes on, and which end stops?", {"k": "own", "marks": [["line", 20, 126, 239.9, 52.7, "r"], ["line", 164, 78, 270, 113.3, "g"], ["t", 257.0, 47.0, "?", "r", 25], ["ring", 295.0, 113.0, 26, 26]], "crop": [-14, 0, 390, 194]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: which one is the ray?",
+  "steps": [
+   "Look at A. It has 2 arrows. It is a line.",
+   "Look at B. It has 2 endpoints and no arrow. It is a line segment.",
+   "Look at C. It has 1 endpoint and 1 arrow.",
+   "So circle C. A ray has 1 endpoint and 1 arrow."
+  ],
+  "why": "A ray starts at 1 endpoint and goes on in 1 direction.",
+  "say": [
+   "A line has 2 arrows.",
+   "A line segment has 2 endpoints.",
+   "A ray has 1 of each."
+  ],
+  "answer": "C",
+  "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}]
+ },
+ "exit-1": {
+  "goal": "We decide: how to draw line segment RS.",
+  "steps": [
+   "Find the 2 endpoints: R and S.",
+   "Put your ruler on R and S.",
+   "Start at R. Draw a straight line to S.",
+   "So line segment RS stops at R and at S. It has 2 endpoints and no arrows."
+  ],
+  "why": "A line segment is straight and stops at its 2 endpoints.",
+  "say": [
+   "R and S are the endpoints.",
+   "I use a ruler.",
+   "I stop at R and S."
+  ],
+  "answer": "A straight line from R to S, no arrows.",
+  "keep": [{"k": "own", "crop": [0, 0, 328, 175], "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"], ["line", 68, 126, 260, 78, "b"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["line", 68, 126, 260, 78, "b"], ["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}]
  }
 }

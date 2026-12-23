@@ -160,7 +160,8 @@
    "3,281,000 is greater than 3,218,000."
   ],
   "answer": "3,218,000 < 3,281,000.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [0, 1]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2]}, {"k": "gk", "p": [["eq", "1 ten thousand < 8 ten thousands", 30]]}], [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2], "h": 230}, {"k": "gk", "p": [["eq", "3,218,000 {b:<} 3,281,000", 38]]}]]
  },
  "youdo-4": {
   "goal": "We find: all the numbers greater than 2,500,000.",
@@ -372,10 +373,11 @@
  "exit-1": {
   "goal": "We find: the letters in order from smallest to greatest.",
   "steps": [
-   "Count the digits: 2 numbers have 6, 2 have 7.",
-   "342,110 and 432,110: hundred thousands 3 and 4.",
-   "3,402,110 and 3,420,011: ten thousands 0 and 2.",
-   "So smallest first: 342,110, 432,110, 3,402,110, 3,420,011."
+   "Count the digits in each number.",
+   "B and D have 6 digits. A and C have 7. Fewer digits is smaller, so B and D come first.",
+   "B and D: compare the hundred thousands, 3 and 4.",
+   "A and C: the millions and hundred thousands are the same. Compare the ten thousands, 0 and 2.",
+   "So the order is B, D, A, C: 342,110, 432,110, 3,402,110, 3,420,011."
   ],
   "why": "Fewer digits is smaller. Then the first different place decides.",
   "say": [
@@ -383,8 +385,9 @@
    "Then compare from the left.",
    "Smallest first."
   ],
-  "answer": "Smallest first: 342,110, 432,110, 3,402,110, 3,420,011 (write their letters in this order).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The guide gives the numbers but not their letters, which are only in the picture."
+  "answer": "B, D, A, C: 342,110, 432,110, 3,402,110, 3,420,011.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The guide gives the numbers but not their letters, which are only in the picture.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 297, 2, 276, 84], ["ring", 883, 2, 276, 84], ["t", 435, 205, "", "b", 10]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "342,110"], ["D", "432,110"]], "same": true, "hl": ["HTh"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "3,402,110"], ["C", "3,420,011"]], "same": true, "hl": ["TTh"]}, [{"k": "own", "marks": [["t", 368.4, 152, "B", "b", 44], ["t", 510.4, 152, "D", "b", 44], ["t", 652.4, 152, "A", "b", 44], ["t", 794.4, 152, "C", "b", 44]]}, {"k": "gk", "p": [["eq", "342,110 < 432,110", 32], ["eq", "3,402,110 < 3,420,011", 32]]}]]
  },
  "youdo-3": {
   "goal": "We find: the letters in order from smallest to greatest.",

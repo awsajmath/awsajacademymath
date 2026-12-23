@@ -79,7 +79,8 @@
    "14 + 1 = 15."
   ],
   "answer": "15 children had school lunch on Thursday.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 194, 30, 166, 32]]}, {"k": "own", "marks": [["ring", 194, 30, 166, 32], ["ring", 532, 68, 46, 190]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, {"k": "gk", "p": [["eq", "14 + 1 = [?]", 38]]}], [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["t", 20, 76, "15", "b", 22]]}, {"k": "gk", "p": [["eq", "14 + 1 = {b:15} children", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the difference between adults and children in April.",

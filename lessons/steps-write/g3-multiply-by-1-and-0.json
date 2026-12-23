@@ -455,7 +455,8 @@
    "11 groups of 0 is 0.",
    "11 × 0 = 0."
   ],
-  "answer": "11 × 1 = 11 and 11 × 0 = 0."
+  "answer": "11 × 1 = 11 and 11 × 0 = 0.",
+  "keep": [[{"k": "grp", "n": 11, "each": 1}, {"k": "gk", "p": [["eq", "11 × 1 = 11", 36]]}], [{"k": "grp", "n": 11, "each": 0}, {"k": "gk", "p": [["eq", "11 × 0 = 0", 36]]}], [{"k": "tab", "head": ["Groups", "In each group", "In all"], "rows": [["11", "1", "11"], ["11", "0", "0"]], "hc": [2]}, {"k": "gk", "p": [["eq", "11 × 1 = {b:11}", 36], ["eq", "11 × 0 = {b:0}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is 15 × 0 = 15 true or false?",
@@ -472,7 +473,8 @@
    "15 × 0 = 0, not 15.",
    "It is false."
   ],
-  "answer": "15 × 0 = 15 is false, because 15 × 0 = 0."
+  "answer": "15 × 0 = 15 is false, because 15 × 0 = 0.",
+  "keep": [{"k": "grp", "n": 15, "each": 0}, [{"k": "grp", "n": 15, "each": 0}, {"k": "gk", "p": [["eq", "0 in all", 36]]}], [{"k": "grp", "n": 15, "each": 0}, {"k": "gk", "p": [["eq", "15 × 0 = 0, not 15", 32]]}], [{"k": "grp", "n": 15, "each": 0}, {"k": "gk", "p": [["eq", "15 × 0 = {b:0}", 32]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "youdo-10": {
   "goal": "We decide: which calculations have a product of 7? We circle them.",

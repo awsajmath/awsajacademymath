@@ -91,7 +91,8 @@
    "1 share is 4/15."
   ],
   "answer": "4 fifths ÷ 3 = 4/15.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 5, "4/5", "b"]]}, {"k": "frac", "items": [[4, 5, "4/5", "b", 3]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 fifth"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 fifth"]]}]}, {"k": "gk", "p": [["eq", "5 × 3 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 14, "15 small parts"]]}]}, {"k": "gk", "p": [["eq", "4/5 ÷ 3 = {b:4/15}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the fraction of the pizza each child gets.",

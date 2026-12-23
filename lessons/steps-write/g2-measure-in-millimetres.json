@@ -28,7 +28,8 @@
    "1 centimeter = 10 millimeters."
   ],
   "answer": "1 centimeter = 10 millimeters.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 110, 12, 60, 30]], "crop": [19, 8, 245, 108]}, {"k": "own", "marks": [["t", 41, 68, "1", "r", 38], ["t", 63, 68, "2", "r", 38], ["t", 85, 68, "3", "r", 38], ["t", 107, 68, "4", "r", 38], ["t", 129, 68, "5", "r", 38], ["t", 151, 68, "6", "r", 38], ["t", 173, 68, "7", "r", 38], ["t", 195, 68, "8", "r", 38], ["t", 217, 68, "9", "r", 38], ["t", 239, 68, "?", "r", 38]], "crop": [19, 8, 245, 108]}, [{"k": "own", "marks": [["t", 41, 68, "1", "b", 38], ["t", 63, 68, "2", "b", 38], ["t", 85, 68, "3", "b", 38], ["t", 107, 68, "4", "b", 38], ["t", 129, 68, "5", "b", 38], ["t", 151, 68, "6", "b", 38], ["t", 173, 68, "7", "b", 38], ["t", 195, 68, "8", "b", 38], ["t", 217, 68, "9", "b", 38], ["t", 239, 68, "10", "b", 38]], "crop": [19, 8, 245, 108]}, {"k": "gk", "p": [["eq", "1 cm = {b:10} mm", 34]]}]]
  },
  "youdo-2": {
   "goal": "We decide: which is longer: 1 mm or 1 cm?",
@@ -91,7 +92,8 @@
    "It is 75 mm long."
   ],
   "answer": "The line is 75 mm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "marks": [["ring", 24, 44, 48, 32]], "crop": [0, -34, 492, 142]}, {"k": "gk", "p": [["t", "1 cm = 10 mm", "k", 30]]}], {"k": "own", "marks": [["ring", 320, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 492, 142]}, {"k": "own", "marks": [["path", "M26,18 Q180,-14 334,18", "o"], ["t", 180, -14, "7 cm = 70 mm", "k", 28]], "crop": [0, -34, 492, 142]}, {"k": "own", "marks": [["ring", 322, 73, 24, 30], ["line", 338.4, 48, 338.4, 59.6, "r"], ["line", 342.8, 48, 342.8, 59.6, "r"], ["line", 347.2, 48, 347.2, 59.6, "r"], ["line", 351.6, 48, 351.6, 59.6, "r"], ["line", 356.0, 48, 356.0, 59.6, "r"], ["t", 338.4, 66, "1", "r", 21], ["t", 342.8, 66, "2", "r", 21], ["t", 347.2, 66, "3", "r", 21], ["t", 351.6, 66, "4", "r", 21], ["t", 358.0, 75, "?", "r", 21]], "crop": [318, 30, 56, 76]}, [{"k": "own", "marks": [["path", "M26,18 Q180,-14 334,18", "o"], ["t", 180, -14, "70 mm", "k", 28], ["path", "M334,18 Q345,-6 356,18", "b"], ["t", 352, -14, "5 mm", "b", 28]], "crop": [0, -34, 492, 142]}, {"k": "gk", "p": [["eq", "70 + 5 = {b:75} mm", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the green line is in mm.",

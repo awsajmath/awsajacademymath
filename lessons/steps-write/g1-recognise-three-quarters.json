@@ -16,7 +16,8 @@
    "It is 3 over 4."
   ],
   "answer": "Color 3 of the 4 parts; the fraction is 3/4.",
-  "note": "Answer key is empty; the answer (color 3, write 3 over 4) is taken from the guide."
+  "note": "Answer key is empty; the answer (color 3, write 3 over 4) is taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, {"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "{b:3/4}", 60]]}]]
  },
  "exit-1": {
   "goal": "We find: how much is not shaded.",

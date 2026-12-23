@@ -136,7 +136,8 @@
    "The number is 3.5."
   ],
   "answer": "The number is 3.5.",
-  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 5 tenths, as the card's teaching point says)."
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 5 tenths, as the card's teaching point says).",
+  "keep": [[{"k": "own", "h": 180}, {"k": "tab", "head": ["Ones", "Tenths"], "rows": [["?", "?"]]}], [{"k": "own", "h": 180}, {"k": "tab", "head": ["Ones", "Tenths"], "rows": [["3", "5"]]}], [{"k": "own", "h": 180}, {"k": "pv", "cols": "O . t", "rows": ["3.5"]}], [{"k": "own", "h": 180}, {"k": "gk", "p": [["eq", "The number is {b:3.5}", 44]]}]]
  },
  "youdo-1": {
   "goal": "We find: the number shown.",
@@ -436,5 +437,22 @@
     ["So is Joud right? Circle Yes or No. Use the ones and tenths to explain.", [{"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["t", 79, 172, "5 ones", "r", 26], ["t", 437, 172, "3 ones", "r", 26], ["t", 229, 172, "3 tenths", "r", 26], ["t", 587, 172, "5 tenths", "r", 26]], "crop": [-6, -46, 678, 246], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is 0.10 the next number after 0.9?",
+  "steps": [
+   "Count on in tenths: 0.7, 0.8, 0.9.",
+   "0.9 is 9 tenths. Add 1 more tenth.",
+   "That makes 10 tenths. 10 tenths = 1 one.",
+   "So the next number is 1, not 0.10. Circle No."
+  ],
+  "why": "9 tenths and 1 more tenth make 10 tenths. 10 tenths is 1 one.",
+  "say": [
+   "0.9 is 9 tenths.",
+   "1 more tenth makes 10 tenths.",
+   "10 tenths is 1."
+  ],
+  "answer": "No. The next number is 1.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ask": [1]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "10 tenths = 1 whole"}]}], [{"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9, 1], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ring": [1]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
  }
 }

@@ -240,7 +240,8 @@
    "Saad has QR 7."
   ],
   "answer": "28 = 4 × 7. s = 7. Saad has QR 7.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "bar", "rows": [{"lab": "Lily", "parts": [[28, "QR 28", "o"]]}]}, {"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "s", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "?", "g"]]}]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "7", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "QR 7", "g"]]}]}, {"k": "eq", "rows": ["28 = 4 × 7", "s = 7"]}]]
  },
  "pre-2": {
   "goal": "We find: how many times as many 15 is as 5.",

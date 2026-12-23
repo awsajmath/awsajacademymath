@@ -47,11 +47,11 @@
  "exit-1": {
   "goal": "We find: 6/10 in its simplest form.",
   "steps": [
-   "Factors of 6: 1, 2, 3, 6.",
-   "Factors of 10: 1, 2, 5, 10.",
+   "List the factors of 6: 1, 2, 3, 6.",
+   "List the factors of 10: 1, 2, 5, 10.",
    "The biggest common factor is 2.",
-   "6 ÷ 2 = 3 and 10 ÷ 2 = 5.",
-   "So 6/10 in its simplest form is 3/5."
+   "Divide the top and the bottom by 2: 6 ÷ 2 and 10 ÷ 2.",
+   "So 6 ÷ 2 = 3 and 10 ÷ 2 = 5. 6/10 = 3/5."
   ],
   "why": "Dividing the numerator and the denominator by the same number keeps the same value.",
   "say": [
@@ -60,7 +60,8 @@
    "6/10 = 3/5."
   ],
   "answer": "6/10 = 3/5 in its simplest form.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "1", "2", "", "5", "", "10"]], "first": true, "ring": []}, {"k": "tab", "rows": [["6", "1", "2", "3", "", "6", ""], ["10", "1", "2", "", "5", "", "10"]], "first": true, "ring": [[0, 2], [1, 2]]}, [{"k": "own", "marks": [["t", 156.4, 33.5, "?", "o", 64], ["t", 156.4, 89.5, "?", "o", 64]], "h": 210}, {"k": "gk", "p": [["eq", "6 ÷ 2 = [?]", 38], ["eq", "10 ÷ 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 156.4, 33.5, "3", "b", 68], ["t", 156.4, 89.5, "5", "b", 68]], "h": 200}, {"k": "frac", "items": [[6, 10, "6/10", "b"], [3, 5, "3/5", "g"]]}]]
  },
  "pre-1": {
   "goal": "We find: the missing numerator in 1/3 = ?/9.",
@@ -617,5 +618,22 @@
     ["So start at 0 and count 3 small parts. Draw your arrow there.", {"k": "own", "marks": [["line", 56.25, 24, 56.25, 44, "r"], ["line", 108.75, 24, 108.75, 44, "r"], ["line", 161.25, 24, 161.25, 44, "r"], ["line", 213.75, 24, 213.75, 44, "r"], ["line", 266.25, 24, 266.25, 44, "r"], ["line", 318.75, 24, 318.75, 44, "r"], ["line", 371.25, 24, 371.25, 44, "r"], ["line", 423.75, 24, 423.75, 44, "r"], ["fill", 82.5, 22, 52.5, 24, "y"], ["t", 82.5, -8, "2/16", "r", 24], ["t", 135, -8, "4/16", "r", 24]], "crop": [0, -50, 480, 190]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 2 fractions for the same point.",
+  "steps": [
+   "Line A: count the equal parts from 0 to 1. There are 6: sixths.",
+   "Count from 0 to the point: 4 parts. Write 4 over 6.",
+   "Line B: there are 3 equal parts. The point is at 2. Write 2 over 3.",
+   "So 4/6 = 2/3. The point is at the same place on both lines."
+  ],
+  "why": "The 2 points are the same distance from 0, so the fractions are equal.",
+  "say": [
+   "Line A: 4 out of 6.",
+   "Line B: 2 out of 3.",
+   "4/6 = 2/3."
+  ],
+  "answer": "4/6 = 2/3",
+  "keep": [{"k": "own", "marks": [["path", "M70 20 q17.5 -26 35 0", "r"], ["path", "M105 20 q17.5 -26 35 0", "r"], ["path", "M140 20 q17.5 -26 35 0", "r"], ["path", "M175 20 q17.5 -26 35 0", "r"], ["path", "M210 20 q17.5 -26 35 0", "r"], ["path", "M245 20 q17.5 -26 35 0", "r"], ["t", 210, 120.5, "6", "b", 32]]}, {"k": "own", "marks": [["path", "M70 20 q17.5 -26 35 0", "r"], ["path", "M105 20 q17.5 -26 35 0", "r"], ["path", "M140 20 q17.5 -26 35 0", "r"], ["path", "M175 20 q17.5 -26 35 0", "r"], ["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32]]}, {"k": "own", "marks": [["path", "M70 180 q35.0 -26 70 0", "r"], ["path", "M140 180 q35.0 -26 70 0", "r"], ["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32], ["t", 210, 235, "2", "b", 32], ["t", 210, 280.5, "3", "b", 32]]}, [{"k": "own", "marks": [["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32], ["t", 210, 235, "2", "b", 32], ["t", 210, 280.5, "3", "b", 32]], "h": 280}, {"k": "gk", "p": [["eq", "{b:4/6} = {b:2/3}", 36]]}]]
  }
 }

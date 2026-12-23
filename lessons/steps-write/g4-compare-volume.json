@@ -83,9 +83,9 @@
  "exit-0": {
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
-   "Count the cubes in A: 5 cm³.",
-   "Count the cubes in B: 6 cm³.",
-   "5 is less than 6.",
+   "Count the cubes in A. Each cube is 1 cm³.",
+   "Count the cubes in B.",
+   "Compare: 5 cm³ and 6 cm³.",
    "So write <: A < B."
   ],
   "why": "The cubes are the same size, so more cubes is a greater volume.",
@@ -94,7 +94,8 @@
    "More cubes is a greater volume."
   ],
   "answer": "A < B: 5 cm³ < 6 cm³.",
-  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key."
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-5": {
   "goal": "We find: <, > or = for the volumes of A and B.",

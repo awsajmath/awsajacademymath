@@ -340,7 +340,8 @@
    "6, 12 and 18."
   ],
   "answer": "The first 3 common multiples of 3 and 6 are 6, 12 and 18.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"]], "first": true}, {"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true}, {"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true, "ring": [[0, 2], [0, 4], [0, 6], [1, 2], [1, 4], [1, 6]]}, [{"k": "tab", "rows": [["× 6", "", "6", "", "12", "", "18"], ["× 3", "3", "6", "9", "12", "15", "18"]], "first": true, "ring": [[0, 2], [0, 4], [0, 6], [1, 2], [1, 4], [1, 6]]}, {"k": "gk", "p": [["eq", "common multiples: {b:6, 12, 18}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is Yusuf right that the first common multiple of 8 and 10 is 80?",
@@ -357,7 +358,8 @@
    "10 × 4 = 40."
   ],
   "answer": "No. The first common multiple of 8 and 10 is 40.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}, {"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "", "", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true}, [{"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true, "ring": [[0, 4], [1, 5]]}, {"k": "gk", "p": [["eq", "40 comes before 80", 34]]}], [{"k": "tab", "head": ["", "1st", "2nd", "3rd", "4th", "5th"], "rows": [["10s", "10", "20", "30", "40", ""], ["8s", "8", "16", "24", "32", "40"]], "first": true, "ring": [[0, 4], [1, 5]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "youdo-1": {
   "goal": "We find: the lists of 3s and 9s, and ring the common multiples.",

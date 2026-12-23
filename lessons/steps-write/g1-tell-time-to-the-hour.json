@@ -249,7 +249,8 @@
    "It is 10 minutes to 8."
   ],
   "answer": "The time is 10 minutes to 8.",
-  "note": "Exit key is empty on the card; the time 7:50 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 7:50 is read from the card’s clock.",
+  "keep": [{"k": "own", "marks": [["path", "M100 8A92 92 0 0 0 100 192Z", "y"]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 0 22.1 55.0", "y"]], "h": 300}, {"k": "gk", "p": [["trk", ["5", "10"], {}]]}], {"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 0 22.1 55.0", "y"], ["ring", 45, 98, 48, 48]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 0 22.1 55.0", "y"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:10} minutes to {b:8}", 38]]}]]
  },
  "youdo-4": {
   "goal": "We find: what time the clock shows.",

@@ -75,7 +75,8 @@
    "It is a half turn."
   ],
   "answer": "b) half turn.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", -6, -6, 128, 164], ["ring", 180, -6, 128, 164]], "crop": [-12, -12, 326, 176]}, [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], {"gap": 40}]]}], {"k": "gk", "p": [["turn", 90, 180, "2 quarter turns"]]}, [{"k": "own", "marks": [], "h": 210}, {"k": "gk", "p": [["opt", ["a) quarter turn", ["b) half turn", "now"], "c) full turn"], {"per": 3}]]}]]
  },
  "exit-1": {
   "goal": "We decide: is it a quarter turn or a half turn.",

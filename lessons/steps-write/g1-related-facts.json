@@ -119,7 +119,8 @@
    "11 − 4 = 7.",
    "The same 3 numbers."
   ],
-  "answer": "7 + 4 = 11 and 11 − 4 = 7."
+  "answer": "7 + 4 = 11 and 11 − 4 = 7.",
+  "keep": [1, 2, -1, {"k": "gk", "p": [["bar", [["", [[7, "7", "b"], [4, "4", "r"]]]], {"top": "11"}], ["eq", "{b:7} + {r:4} = 11", 36], ["eq", "11 − {r:4} = {b:7}", 36]]}]
  },
  "wedo-2": {
   "goal": "We find: ? + 7 = 13 and 13 − 7 = ?",
@@ -269,7 +270,8 @@
    "60 − 20 = 40. False.",
    "80 − 30 = 50. True."
   ],
-  "answer": "True, False (60 − 20 = 40), True."
+  "answer": "True, False (60 − 20 = 40), True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["20 + 70 = 90", "True"], ["60 − 20 = 4", "False"], ["80 − 30 = 50", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "ido-0": {
   "goal": "We find: 3 + 5 and 30 + 50.",
@@ -403,5 +405,22 @@
     ["So write both missing parts.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["7 − 1 = ?", "70 − 10 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 6 + 3 and 60 + 30.",
+  "steps": [
+   "6 + 3: put 6 ones and 3 ones together.",
+   "60 + 30: put 6 tens and 3 tens together.",
+   "6 + 3 helps with 6 tens + 3 tens.",
+   "So 6 + 3 = 9 and 60 + 30 = 90."
+  ],
+  "why": "6 ones and 3 ones are 9 ones. 6 tens and 3 tens are 9 tens.",
+  "say": [
+   "6 ones and 3 ones.",
+   "6 tens and 3 tens.",
+   "9 ones. 9 tens."
+  ],
+  "answer": "6 + 3 = 9 and 60 + 30 = 90.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["eq", "6 + 3 = ?", 38]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 3, 0]}], ["eq", "60 + 30 = ?", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 ones + 3 ones = ? ones", 32], ["eq", "6 tens + 3 tens = ? tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 + 3 = {b:9}", 36], ["eq", "60 + 30 = {b:90}", 36]]}]
  }
 }

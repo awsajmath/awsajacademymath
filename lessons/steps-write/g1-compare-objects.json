@@ -520,5 +520,21 @@
     ["So draw a line for each ten in 21.", [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for A and B.",
+  "steps": [
+   "A has 5 tens 3 ones. B has 4 tens 7 ones.",
+   "Compare the tens first: 5 tens and 4 tens.",
+   "5 tens is more than 4 tens. The tens tell us.",
+   "So write >: 5 tens 3 ones > 4 tens 7 ones."
+  ],
+  "why": "More tens means the greater number.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more than 4 tens."
+  ],
+  "answer": "5 tens 3 ones > 4 tens 7 ones",
+  "keep": [{"k": "own", "crop": [-4, -6, 340, 194]}, {"k": "own", "crop": [-4, -6, 340, 194], "marks": [["ring", 0, -2, 94, 142], ["ring", 209, -2, 78, 142]]}, [{"k": "own", "crop": [-4, -6, 340, 194], "h": 230, "marks": [["ring", 0, -2, 94, 142], ["ring", 209, -2, 78, 142]]}, {"k": "gk", "p": [["cmp", "5 tens", "4 tens", 36]]}], [{"k": "own", "crop": [-4, -6, 340, 194], "h": 230}, {"k": "gk", "p": [["eq", "5 tens 3 ones {b:>} 4 tens 7 ones", 32]]}]]
  }
 }

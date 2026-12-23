@@ -96,7 +96,8 @@
    "The Ali bar reaches 6.",
    "Ali got 6 points."
   ],
-  "answer": "Ali got 6 points."
+  "answer": "Ali got 6 points.",
+  "keep": [{"k": "own", "marks": [["ring", 250, 145, 97, 171]]}, {"k": "own", "marks": [["ring", 250, 145, 97, 171], ["arrow", 256, 151.6, 98, 151.6, "r"]]}, {"k": "own", "marks": [["arrow", 256, 151.6, 98, 151.6, "r"], ["ring", 57.0, 137.0, 34, 30]]}, [{"k": "own", "marks": [["ring", 250, 145, 97, 171], ["arrow", 256, 151.6, 98, 151.6, "r"], ["ring", 57.0, 137.0, 34, 30]], "h": 320}, {"k": "eq", "rows": ["Ali: 6 points"]}]]
  },
  "exit-1": {
   "goal": "We find: how many more points Saad got than Talal.",

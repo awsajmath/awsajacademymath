@@ -113,7 +113,8 @@
    "500 − 200 = 300 g."
   ],
   "answer": "300 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"]]}]}, {"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "5 hundreds − 2 hundreds = 3 hundreds", 30]]}], [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "3 hundreds = 300", 34]]}], [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "300 g", "g"]]}]}, {"k": "gk", "p": [["eq", "500 − 200 = {b:300} g", 38]]}]]
  },
  "ido-2": {
   "goal": "We find: the mass of the juice.",

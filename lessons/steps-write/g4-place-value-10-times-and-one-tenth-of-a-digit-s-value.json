@@ -726,65 +726,30 @@
     ["The 3 moves 1 more place to the left.", [{"k": "own", "marks": [["ring", 432, 32, 108, 70]], "crop": [-2, -4, 552, 112], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["30", "3??", "3???"], "hl": ["Th"]}]],
     ["So write the 2 missing numbers in the chain.", {"k": "own", "marks": [["ring", 218, 32, 108, 70], ["ring", 432, 32, 108, 70]], "crop": [-2, -4, 552, 112]}]
    ],
-   "w": [0, 2, 4, 4, 5]
-  }
- },
- "exit-0": {
-  "goal": "We find: 900 is how many times 90, and one tenth of 500.",
-  "steps": [
-   "The 9 in 90 is in the tens. The 9 in 900 is in the hundreds.",
-   "The 9 moves one place to the left. That makes it 10 times as big.",
-   "One tenth means ÷ 10: one place to the right.",
-   "5 hundreds become 5 tens.",
-   "So 900 is 10 times 90, and 500 ÷ 10 = 50."
-  ],
-  "why": "10 × 90 = 900 and 10 × 50 = 500.",
-  "say": [
-   "One place left: 10 times.",
-   "One place right: one tenth.",
-   "500 ÷ 10 = 50."
-  ],
-  "answer": "900 is 10 times 90. 500 ÷ 10 = 50.",
-  "pic": {
-   "fp": "7q0dt6",
-   "first": true,
-   "make": [
-    ["Build 90 with counters: 9 tens. Then build 900: 9 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 9}, {"H": 9}]}],
-    ["1 ten and 1 hundred: how many tens make 1 hundred?", {"k": "bar", "rows": [{"top": "100", "parts": [[1, "10", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Now build 500: 5 hundreds. Exchange each hundred for 10 equal parts. How much is 1 part?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5}]}, {"k": "bar", "rows": [{"top": "100", "parts": [[1, "?", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
-    ["1 part is 10. Take 1 part from each of the 5 hundreds. How much is this?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5}, {"T": 5}]}]
-   ],
-   "see": [
-    ["Write 90 and 900 in the chart. Look at the place of each 9.", {"k": "pv", "cols": "H T O", "rows": ["90", "900"], "same": 1, "ring": [[0, "T"], [1, "H"]]}],
-    ["The 9 moved 1 place to the left. How many times as big is it?", [{"k": "pv", "cols": "H T O", "rows": ["90", "900"], "same": 1, "move": [0, 1]}, {"k": "eq", "rows": ["900 = ? × 90"]}]],
-    ["Now 500 ÷ 10. Cut 500 into 10 equal parts. How much is 1 part?", {"k": "bar", "rows": [{"top": "500", "parts": [[1, "?", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["The 5 moves 1 place to the right. Which number is it now?", [{"k": "pv", "cols": "H T O", "rows": ["500"], "ring": [[0, "H"]]}, {"k": "eq", "rows": ["500 ÷ 10 = ?"]}]],
-    ["So write how many times, then write one tenth of 500.", {"k": "eq", "rows": ["900 = ? × 90", "500 ÷ 10 = ?"]}]
-   ],
-   "write": [
-    {"k": "pv", "cols": "H T O", "rows": ["90", "900"], "same": 1, "ring": [[0, "T"], [1, "H"]]},
-    [{"k": "pv", "cols": "H T O", "rows": ["90", "900"], "same": 1, "move": [0, 1]}, {"k": "eq", "rows": ["900 = ? × 90"]}],
-    {"k": "bar", "rows": [{"top": "500", "parts": [[1, "?", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]},
-    {"k": "pv", "cols": "H T O", "cnt": [{"H": 5}, {"T": 5}]},
-    [{"k": "pv", "cols": "H T O", "rows": ["90", "900"], "same": 1}, {"k": "bar", "rows": [{"top": "500", "parts": [[1, "?", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]
+   "w": [
+    0,
+    2,
+    4,
+    4,
+    5
    ]
   }
  },
  "exit-0": {
-  "goal": "We find: the number with a 4 worth 1/10 of the 4 in 32,427.",
+  "goal": "We find: how the 9 in 900 compares with the 9 in 90, and one tenth of 500.",
   "steps": [
-   "The 4 in 32,427 is in the hundreds. It is worth 400.",
-   "1/10 of 400 is 40. We need a 4 in the tens.",
-   "Write the 4 choices in a chart. Look down the tens.",
-   "So circle b) 19,542. Its 4 is worth 40."
+   "Write 900 and 90 in a place value chart. Look at each 9.",
+   "The 9 in 900 is 1 place to the left of the 9 in 90. 1 place to the left is 10 times.",
+   "One tenth of 500 is 500 ÷ 10. The 5 moves 1 place to the right.",
+   "So 900 is 10 times 90, and 500 ÷ 10 = 50."
   ],
-  "why": "Each place is worth 1/10 of the place to its left.",
+  "why": "1 place to the left is 10 times. 1 place to the right is one tenth.",
   "say": [
-   "This 4 is worth 400.",
-   "1/10 of 400 is 40.",
-   "19,542 has 4 tens."
+   "900 is 10 times 90.",
+   "One tenth means ÷ 10.",
+   "500 ÷ 10 = 50."
   ],
-  "answer": "b) 19,542",
-  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["32,427"], "ring": [[0, "H"]]}, [{"k": "eq", "rows": ["1/10 of 400 = 40"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["4?"], "hl": ["T"]}], {"k": "pv", "cols": "TTh Th H T O", "rows": [["a)", "43,803"], ["b)", "19,542"], ["c)", "24,170"], ["d)", "51,409"]], "hl": ["T"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["a)", "43,803"], ["b)", "19,542"], ["c)", "24,170"], ["d)", "51,409"]], "hl": ["T"], "ring": [[1, "T"]]}]
+  "answer": "900 is 10 times 90. 500 ÷ 10 = 50.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["900", "90"], "ring": [[0, "H"], [1, "T"]]}, [{"k": "pv", "cols": "H T O", "rows": ["900", "90"], "ring": [[0, "H"], [1, "T"]], "hl": ["H", "T"]}, {"k": "eq", "rows": ["90 × 10 = 900"]}], [{"k": "pv", "cols": "H T O", "rows": ["500", "?0"], "hl": ["T"]}, {"k": "eq", "rows": ["500 ÷ 10 = ?"]}], [{"k": "pv", "cols": "H T O", "rows": ["500", "50"], "move": [0, 1]}, {"k": "eq", "rows": ["900 = 10 × 90", "500 ÷ 10 = 50"]}]]
  }
 }

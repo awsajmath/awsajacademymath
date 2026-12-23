@@ -45,9 +45,9 @@
  "exit-0": {
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
-   "Same numerator: the more parts in a whole, the smaller each part.",
-   "4/7 and 4/5: sevenths are smaller parts. 4/7 is less.",
-   "3/10 and 3/11: tenths are bigger parts. 3/10 is greater.",
+   "Look at each pair. The numerators are the same.",
+   "4/7 and 4/5: 7 parts in a whole are smaller than 5 parts in a whole.",
+   "3/10 and 3/11: 10 parts in a whole are bigger than 11 parts in a whole.",
    "So 4/7 < 4/5, and 3/10 > 3/11."
   ],
   "why": "With the same numerator, the fraction with bigger parts is greater.",
@@ -58,7 +58,8 @@
    "3/10 is greater than 3/11."
   ],
   "answer": "4/7 < 4/5 and 3/10 > 3/11.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 18, 13, 44, 42], ["ring", 164, 13, 44, 42], ["ring", 16, 142, 44, 42], ["ring", 166, 142, 44, 42]]}, {"k": "frac", "items": [[4, 7, "4/7", "b"], [4, 5, "4/5", "g"]]}, {"k": "frac", "items": [[3, 10, "3/10", "b"], [3, 11, "3/11", "g"]]}, [{"k": "frac", "items": [[4, 7, "4/7", "b"], [4, 5, "4/5", "g"]]}, {"k": "frac", "items": [[3, 10, "3/10", "b"], [3, 11, "3/11", "g"]]}, {"k": "gk", "p": [["eq", "4/7 {b:<} 4/5     3/10 {b:>} 3/11", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the order of 3/8, 3/11 and 3/5, smallest first.",
@@ -76,7 +77,8 @@
    "3/11, 3/8, 3/5."
   ],
   "answer": "Smallest first: 3/11, 3/8, 3/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[0, 8, "", "b"], [0, 11, "", "g"], [0, 5, "", "o"]]}, {"k": "frac", "items": [[3, 8, "3/8", "b"], [3, 11, "3/11", "g"], [3, 5, "3/5", "o"]]}, [{"k": "frac", "items": [[3, 8, "3/8", "b"], [3, 11, "3/11", "g"], [3, 5, "3/5", "o"]]}, {"k": "gk", "p": [["t", "more parts in a whole: smaller parts", "k", 28]]}], {"k": "frac", "items": [[3, 11, "3/11", "g"], [3, 8, "3/8", "b"], [3, 5, "3/5", "o"]]}, [{"k": "frac", "items": [[3, 11, "3/11", "g"], [3, 8, "3/8", "b"], [3, 5, "3/5", "o"]]}, {"k": "gk", "p": [["eq", "{b:3/11} < {b:3/8} < {b:3/5}", 34]]}]]
  },
  "ido-0": {
   "goal": "We decide: <, > or = to compare 4/9 and 4/5.",

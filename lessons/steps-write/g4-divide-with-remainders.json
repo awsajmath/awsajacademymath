@@ -192,7 +192,8 @@
    "8,407 ÷ 4 = 2,101 r 3."
   ],
   "answer": "8,407 ÷ 4 = 2,101 r 3.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [-1, -1, -1, -1, -1, -1]
  },
  "youdo-2": {
   "goal": "We find: 5,862 ÷ 5 = ? r ?",
@@ -492,5 +493,22 @@
     ["So circle Yes or No for Mo. Then divide 28 ones by 5. Write the last digit and the remainder.", [{"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["t", 606, 58, "?", "b", 30], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20]], "crop": [352, -4, 396, 150]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: can Saad get a remainder of 9 when he divides by 8?",
+  "steps": [
+   "The remainder is what is left after making groups of 8.",
+   "If 9 are left, one more group of 8 fits. Then 1 is left.",
+   "The remainder must be less than 8.",
+   "So circle No. 9 left means 1 more group of 8."
+  ],
+  "why": "When you divide by 8, the remainder can only be 0 to 7. With 9 left you can make one more group.",
+  "say": [
+   "The remainder is what is left.",
+   "9 is more than 8.",
+   "The remainder must be less than 8."
+  ],
+  "answer": "No. When you divide by 8, the remainder must be less than 8.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}, [{"k": "grp", "n": 2, "each": 8, "left": 9}, {"k": "gk", "p": [["eq", "÷ 8: groups of 8", 34]]}], [{"k": "grp", "n": 3, "each": 8, "left": 1}, {"k": "gk", "p": [["eq", "9 = 8 + 1: one more group", 34]]}], [{"k": "grp", "n": 3, "each": 8, "left": 1}, {"k": "gk", "p": [["eq", "remainder < 8", 34]]}], [{"k": "gk", "p": [["eq", "remainder 9?  No: 9 > 8", 34]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  }
 }

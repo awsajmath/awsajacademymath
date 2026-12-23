@@ -4,7 +4,7 @@
   "steps": [
    "Count all the counters: 16.",
    "Share them into 4 equal groups, 1 at a time.",
-   "Count 1 group: 4.",
+   "Count 1 group.",
    "So a fourth of 16 is 4."
   ],
   "why": "16 shared into 4 equal groups is 4 in each, and 1 group is a fourth.",
@@ -13,7 +13,8 @@
    "4 in each group.",
    "A fourth of 16 is 4."
   ],
-  "answer": "A fourth of 16 is 4."
+  "answer": "A fourth of 16 is 4.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: how many in all when a fourth is 5.",

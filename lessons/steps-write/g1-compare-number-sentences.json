@@ -108,7 +108,8 @@
    "40 + 5 is 45.",
    "Both sides are the same."
   ],
-  "answer": "Yes. 40 + 5 = 45."
+  "answer": "Yes. 40 + 5 = 45.",
+  "keep": [0, -1, -1, {"k": "gk", "p": [["b10", 0, 4, 5], ["eq", "{r:40 + 5} = {b:45}", 40], ["opt", [["Yes", "now"], ["No", "dim"]]]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 14 − 5 the same as 14 + 5?",
@@ -172,7 +173,8 @@
    "12 + 6 is 18.",
    "17 is not 18."
   ],
-  "answer": "False. 12 + 6 = 18, and 17 is not 18."
+  "answer": "False. 12 + 6 = 18, and 17 is not 18.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "17", "parts": [[17, "17", "r"]]}, {"lab": "12 + 6", "parts": [[18, "18", "b"]]}]}, {"k": "gk", "p": [["eq", "{r:17} = {b:12 + 6}", 38], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "youdo-5": {
   "goal": "We find: <, > or = for 20 − 5 and 20 − 6.",
@@ -189,7 +191,8 @@
    "Take away less.",
    "More is left."
   ],
-  "answer": "20 − 5 > 20 − 6."
+  "answer": "20 − 5 > 20 − 6.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["20 − 5"], {"z": 36}], ["eq", "{b:>}", 50], ["opt", ["20 − 6"], {"z": 36}], {"gap": 16}], ["eq", "{r:15} {b:>} {b:14}", 36]]}]
  },
  "youdo-6": {
   "goal": "We decide: is 16 the same as 10 + 5?",
@@ -204,7 +207,8 @@
    "10 + 5 is 15.",
    "16 is not 15."
   ],
-  "answer": "False. 10 + 5 = 15, not 16."
+  "answer": "False. 10 + 5 = 15, not 16.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["t", "16"], ["tf", 16, 0]], ["row", ["t", "15"], ["tf", 0, 15]], ["eq", "10 + 5 = {b:15}", 34], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We decide: is 20 − 7 the same as 8 + 5?",
@@ -236,7 +240,8 @@
    "38 − 12 is 26.",
    "50 is greater than 26."
   ],
-  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12."
+  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 20, 56, 1, {"j": [[38, 48, "+10", 0], [48, 50, "+2", 0], [38, 28, "−10", 0], [28, 26, "−2", 0]], "l": [20], "m": {"38": "r", "50": "b", "26": "b"}}], ["eq", "38 + 12 = {b:50}     38 − 12 = {b:26}", 32], ["eq", "{r:38 + 12}  >  {b:38 − 12}", 38]]}]
  },
  "youdo-9": {
   "goal": "We find: who has more stickers.",
@@ -458,5 +463,35 @@
     ["So is Ahmed right? Look at what is left. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "45 − 11", "parts": [[34, "?", "o"], [11, "11", "n", "x"]]}, {"lab": "45 − 24", "parts": [[21, "?", "o"], [24, "24", "n", "x"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 13 + 5 and 13 + 9.",
+  "steps": [
+   "Both sides have 13.",
+   "Compare the other parts: 5 and 9. 9 is more.",
+   "So the right side is more. 13 + 5 < 13 + 9."
+  ],
+  "why": "13 is on both sides, so look at 5 and 9.",
+  "say": [
+   "13 is the same.",
+   "5 is less than 9."
+  ],
+  "answer": "13 + 5 < 13 + 9",
+  "keep": [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "k"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "k"]]]]]]}, [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "b"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "b"]]]]]]}, {"k": "gk", "p": [["cmp", "5", "9", 36]]}], [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "b"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "b"]]]]]]}, {"k": "gk", "p": [["eq", "13 + 5 {b:<} 13 + 9", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is 20 − 7 = 8 + 5 true or false?",
+  "steps": [
+   "Work out the left side: 20 − 7 = 13.",
+   "Work out the right side: 8 + 5 = 13.",
+   "So both sides are 13. Circle True."
+  ],
+  "why": "= means both sides are the same.",
+  "say": [
+   "Work out each side.",
+   "13 and 13 are the same."
+  ],
+  "answer": "True. Both sides are 13.",
+  "keep": [{"k": "gk", "p": [["tf", 20, 0, {"x": 7}], ["eq", "20 − 7 = {r:13}", 36]]}, {"k": "gk", "p": [["tf", 8, 5], ["eq", "8 + 5 = {r:13}", 36]]}, {"k": "gk", "p": [["eq", "20 − 7 = 8 + 5", 36], ["eq", "{r:13} = {r:13}", 36], ["opt", [["True", "now"], "False"], {"per": 2}]]}]
  }
 }

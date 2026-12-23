@@ -450,5 +450,22 @@
     ["So is 12:15 p.m. later than 4:00 p.m.? Circle True or False.", [{"k": "own", "crop": [-30, 0, 600, 202], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: is breakfast at 8:00 a.m. or p.m.?",
+  "steps": [
+   "Find the clue: breakfast. We eat breakfast in the morning.",
+   "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
+   "Find 8:00 in the morning on the day line. It is before 12 noon.",
+   "So circle a.m. Breakfast is at 8:00 a.m."
+  ],
+  "why": "Breakfast is in the morning. The morning is before 12 noon, so it is a.m.",
+  "say": [
+   "Breakfast is in the morning.",
+   "Morning is a.m.",
+   "8:00 a.m."
+  ],
+  "answer": "8:00 a.m.",
+  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]]
  }
 }

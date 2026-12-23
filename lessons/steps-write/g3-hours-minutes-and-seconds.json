@@ -184,7 +184,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 4 bars of 60.",
-   "4 groups of 60: 4 × 60 = 240.",
+   "4 groups of 60: work out 4 × 60.",
    "So 4 minutes = 240 seconds."
   ],
   "why": "Each minute is 60 seconds, so 4 minutes is 4 groups of 60.",
@@ -194,7 +194,8 @@
    "It is 240 seconds."
   ],
   "answer": "4 minutes = 240 seconds.",
-  "note": "Exit answer key is empty; 240 is from the guide."
+  "note": "Exit answer key is empty; 240 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60 seconds", "b"], [180, "", "w"]], "under": [[0, 0, "1 minute"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes", "under": [[0, 3, "? seconds"]]}]}, {"k": "gk", "p": [["eq", "4 × 60 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "4 minutes", "under": [[0, 3, "240 seconds"]]}]}, {"k": "gk", "p": [["eq", "4 minutes = {b:240} seconds", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: which time is longer.",
@@ -211,7 +212,8 @@
    "360 seconds is longer."
   ],
   "answer": "360 seconds is longer.",
-  "note": "Exit answer key is empty; 360 seconds is from the guide."
+  "note": "Exit answer key is empty; 360 seconds is from the guide.",
+  "keep": [{"k": "tab", "head": ["time", "in minutes"], "rows": [["360 seconds", "?"], ["5 minutes", "5"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "360 seconds"}]}, {"k": "gk", "p": [["eq", "360 ÷ 60 = 6 minutes", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["eq", "6 > 5", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["opt", [["360 seconds", "now"], "5 minutes"], {"per": 4}]]}]]
  },
  "youdo-1": {
   "goal": "We find: 3 days in hours.",
@@ -276,7 +278,8 @@
    "2 × 60 = 120.",
    "2 hours is 120 minutes."
   ],
-  "answer": "2 hours is c) 120 minutes."
+  "answer": "2 hours is c) 120 minutes.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["2 hours", [[60, "60 min", "r"], [60, "60 min", "b"]]]], {"top": "120 minutes"}], ["opt", [["a) 20 minutes", "dim"], ["b) 100 minutes", "dim"], ["c) 120 minutes", "now"], ["d) 200 minutes", "dim"]], {"per": 2}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why Mo is wrong.",

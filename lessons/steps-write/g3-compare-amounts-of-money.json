@@ -137,7 +137,8 @@
    "40 is more than 4.",
    "Write > in the box."
   ],
-  "answer": "QR 37 and 40 dh > QR 37 and 4 dh."
+  "answer": "QR 37 and 40 dh > QR 37 and 4 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 37 and 40 dh"], {"z": 26}], ["eq", "{b:>}", 50], ["opt", ["QR 37 and 4 dh"], {"z": 26}], {"gap": 16}]]}]
  },
  "youdo-0": {
   "goal": "We find: QR 7 and 43 dh ? QR 7 and 34 dh",
@@ -153,7 +154,8 @@
    "43 is more than 34.",
    "Write > in the box."
   ],
-  "answer": "QR 7 and 43 dh > QR 7 and 34 dh."
+  "answer": "QR 7 and 43 dh > QR 7 and 34 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["pv", ["QR tens", "QR ones", "dh tens", "dh ones"], [["", "7", "4", "3"], ["", "7", "3", "4"]], {"hl": [2, 3]}], ["eq", "{r:QR 7 and 43 dh} > {b:QR 7 and 34 dh}", 30]]}]
  },
  "youdo-1": {
   "goal": "We find: QR 4 and 7 dh ? QR 4 and 70 dh",
@@ -453,5 +455,39 @@
     ["So write the 4 letters. Start with the greatest amount.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: <, > or = for the 2 amounts.",
+  "steps": [
+   "Read the 2 amounts: QR 40 and 7 dh, QR 40 and 3 dh.",
+   "Compare the riyals first: 40 and 40. They are the same.",
+   "Now compare the dirhams: 7 is more than 3.",
+   "So QR 40 and 7 dh > QR 40 and 3 dh."
+  ],
+  "why": "The riyals are the same, so the dirhams decide: 7 is more than 3.",
+  "say": [
+   "Riyals first.",
+   "The riyals are the same.",
+   "7 dh is more than 3 dh."
+  ],
+  "answer": "QR 40 and 7 dh > QR 40 and 3 dh.",
+  "keep": [{"k": "eq", "rows": ["QR 40 and 7 dh _ QR 40 and 3 dh"], "size": 30}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2]}, [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2], "h": 210}, {"k": "eq", "rows": ["QR 40 and 7 dh [>] QR 40 and 3 dh"], "size": 30}]]
+ },
+ "exit-1": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "Read each amount: A, B, C and D.",
+   "Look at the riyals first: 7, 2, 27, 20.",
+   "Put the riyals on a number line. The smallest is on the left.",
+   "So the order is B, A, D, C."
+  ],
+  "why": "All the riyals are different, so the riyals decide: 2, 7, 20, 27.",
+  "say": [
+   "Riyals first.",
+   "2, 7, 20, 27.",
+   "B, A, D, C."
+  ],
+  "answer": "B, A, D, C.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "A", "B", "C", "D"], "rows": [["QR", "7", "2", "27", "20"]], "first": true}], [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 2, 7, 20, 27], "pts": [[7, "A", "r"], [2, "B", "r"], [27, "C", "r"], [20, "D", "r"]]}], {"k": "cards", "items": [["B", "QR 2 and 70 dh"], ["A", "QR 7 and 20 dh"], ["D", "QR 20 and 7 dh"], ["C", "QR 27"]], "w": 4}]
  }
 }

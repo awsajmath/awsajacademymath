@@ -580,5 +580,22 @@
     ["So count the parts on scale B. Then circle the heaviest bag.", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "cards", "items": [["a) A", "1/4 kg"], ["b) B", "?/4 kg"], ["c) C", "2/4 kg"]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how heavy the bag is.",
+  "steps": [
+   "Count the equal parts from 0 to 1 kg. There are 4.",
+   "4 equal parts make 1 kg. Each part is 1/4 kg.",
+   "Count the parts from 0 to the needle: 1/4, 2/4, 3/4.",
+   "So the bag is 3/4 kg."
+  ],
+  "why": "The scale splits 1 kg into 4 equal parts. The needle is at the end of part 3.",
+  "say": [
+   "4 equal parts.",
+   "Each part is 1/4 kg.",
+   "Count to the needle: 3 parts."
+  ],
+  "answer": "3/4 kg.",
+  "keep": [{"k": "own", "marks": [["t", 97.6, 141.7, "1", "b", 30], ["t", 151.7, 87.6, "2", "b", 30], ["t", 228.3, 87.6, "3", "b", 30], ["t", 282.4, 141.7, "4", "b", 30]]}, {"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["t", 97.6, 141.7, "1/4", "b", 30]]}, {"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["path", "M190,180 L85.3,75.3 A148,148 0 0 1 190.0,32.0 Z", "g"], ["path", "M190,180 L190.0,32.0 A148,148 0 0 1 294.7,75.3 Z", "g"], ["t", 97.6, 141.7, "1/4", "b", 30], ["t", 151.7, 87.6, "2/4", "b", 30], ["t", 228.3, 87.6, "3/4", "b", 30], ["line", 190, 180, 274.9, 95.1, "r"]]}, [{"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["path", "M190,180 L85.3,75.3 A148,148 0 0 1 190.0,32.0 Z", "g"], ["path", "M190,180 L190.0,32.0 A148,148 0 0 1 294.7,75.3 Z", "g"], ["line", 190, 180, 274.9, 95.1, "r"]], "h": 300}, {"k": "eq", "rows": ["3/4 kg"]}]]
  }
 }

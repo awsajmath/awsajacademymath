@@ -326,7 +326,8 @@
    "238 − 7 = 231.",
    "221 is false."
   ],
-  "answer": "The first is true. The second is false: 238 − 7 = 231."
+  "answer": "The first is true. The second is false: 238 − 7 = 231.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["eq", "561 − 3 = 558", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}], ["row", ["eq", "238 − 7 = 221", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["eq", "238 − 7 = {b:231}", 32]]}]
  },
  "youdo-6": {
   "goal": "We find: how much money Omar has left.",

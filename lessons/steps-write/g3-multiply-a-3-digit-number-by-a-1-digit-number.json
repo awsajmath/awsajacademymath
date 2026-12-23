@@ -73,7 +73,8 @@
    "Add the parts."
   ],
   "answer": "214 × 4 = 856.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "ido-0": {
   "goal": "We find: 243 × 4.",
@@ -450,5 +451,22 @@
     6
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: an estimate of 198 × 3, then the exact answer.",
+  "steps": [
+   "198 is near 200. Round 198 to 200.",
+   "Estimate: 200 × 3 = 600.",
+   "Now multiply each part of 198: 100 × 3 = 300, 90 × 3 = 270, 8 × 3 = 24.",
+   "So 300 + 270 + 24 = 594. 198 × 3 = 594."
+  ],
+  "why": "198 is a little less than 200, so 594 is a little less than 600.",
+  "say": [
+   "200 × 3 = 600.",
+   "198 = 100 + 90 + 8.",
+   "198 × 3 = 594."
+  ],
+  "answer": "Estimate: 200 × 3 = 600. 198 × 3 = 594.",
+  "keep": [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "jumps": [[198, 200, ""]], "ring": [200]}, [{"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "600"}]}, {"k": "gk", "p": [["eq", "200 × 3 = 600", 36]]}], {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "gk", "p": [["eq", "300 + 270 + 24 = {b:594}", 30], ["eq", "594 is near 600", 30]]}]]
  }
 }

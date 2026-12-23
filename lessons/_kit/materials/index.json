@@ -1589,6 +1589,18 @@
     "shapes_2d"
    ]
   },
+  "g1-compare-lengths-with-a-string": {
+   "title": "Compare lengths with a string",
+   "grade": "G1",
+   "manipulatives": [
+    "paper_to_fold",
+    "string",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
+  },
   "g1-order-objects-and-numbers": {
    "title": "Order objects and numbers",
    "grade": "G1",
@@ -8060,6 +8072,18 @@
     "angle_tools",
     "counters",
     "clock"
+   ]
+  },
+  "g4-sort-shapes-by-lines-and-angles": {
+   "title": "Sort shapes by lines and angles",
+   "grade": "G4",
+   "manipulatives": [
+    "paper_to_fold",
+    "ruler",
+    "geoboard",
+    "angle_tools",
+    "counters",
+    "pv_chart"
    ]
   },
   "g4-roman-numerals-to-1000": {

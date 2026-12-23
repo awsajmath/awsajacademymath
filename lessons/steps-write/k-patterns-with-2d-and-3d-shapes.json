@@ -58,7 +58,8 @@
    "Next comes circle, then circle."
   ],
   "answer": "circle, circle",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 30, 82, "circle", "k", 20], ["t", 104, 82, "circle", "k", 20], ["t", 178, 82, "square", "k", 20], ["t", 252, 82, "circle", "k", 20], ["t", 326, 82, "circle", "k", 20], ["t", 400, 82, "square", "k", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["arrow", 436, 86, 470, 68, "r"], ["t", 384, 86, "start again", "r", 20]], "crop": [-6, -8, 598, 104]}, {"k": "own", "marks": [["ring", -2, -3, 212, 70], ["ring", 220, -3, 212, 70], ["fill", 444, 0, 142, 64, "w"], ["path", "M449,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["path", "M527,32 a27,27 0 1 0 54,0 a27,27 0 1 0 -54,0", "b"], ["t", 476, 82, "circle", "b", 20], ["t", 554, 82, "circle", "b", 20]], "crop": [-6, -8, 598, 104]}]
  },
  "ido-0": {
   "goal": "We find: the pattern and the next shape.",

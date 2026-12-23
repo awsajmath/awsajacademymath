@@ -95,7 +95,8 @@
    "Add the 2 rows."
   ],
   "answer": "Ones row: 693. Tens row: 2,310. 231 × 13 = 3,003.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693"], "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": "????"}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": "3,003"}]
  },
  "exit-1": {
   "goal": "We find: 214 × 21.",

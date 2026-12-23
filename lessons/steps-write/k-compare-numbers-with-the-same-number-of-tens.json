@@ -240,7 +240,8 @@
    "Find the first different column."
   ],
   "answer": "85 < 87 and 99 > 91.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-6": {
   "goal": "We find: the numbers that make 63 < ? true.",

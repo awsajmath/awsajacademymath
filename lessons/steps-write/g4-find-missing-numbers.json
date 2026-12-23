@@ -76,7 +76,8 @@
    "The missing number is 271."
   ],
   "answer": "536 + 275 = 540 + 271.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 + 4 = 540", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 → 540: + 4", 34], ["eq", "275 → ?: − 4", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "271"]}, {"k": "gk", "p": [["eq", "? = {b:271}", 34], ["eq", "811 = 811", 34]]}]]
  },
  "ido-1": {
   "goal": "We find: the missing number in 47 + 74 = 46 + ?.",
@@ -196,7 +197,8 @@
    "The other number changes the same.",
    "The missing number is 46."
   ],
-  "answer": "△ = 46. 23 goes up 2 and 48 goes down 2."
+  "answer": "△ = 46. 23 goes up 2 and 48 goes down 2.",
+  "keep": [0, 2, 3, {"k": "gk", "p": [["bar", [["", [[23, "23", "r"], [48, "48", "b"]]], ["", [[25, "25", "r"], [46, "46", "g"]]]], {"top": "71"}], ["eq", "23 + 48 = 25 + {b:46}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: the missing number in 3,000 − 513 = 2,999 − ?.",
@@ -213,7 +215,8 @@
    "The missing number is 512."
   ],
   "answer": "3,000 − 513 = 2,999 − 512.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "3,000 − 513 = 2,999 − [?]", 34]]}, {"k": "gk", "p": [["eq", "3,000 − 1 = 2,999", 34]]}, {"k": "gk", "p": [["eq", "3,000 → 2,999: − 1", 34], ["eq", "513 → ?: − 1", 34]]}, {"k": "gk", "p": [["eq", "3,000 − 513 = 2,999 − {b:512}", 34], ["eq", "2,487 = 2,487", 34]]}]
  },
  "ido-2": {
   "goal": "We find: the missing number in 68 − 54 = 67 − ?.",

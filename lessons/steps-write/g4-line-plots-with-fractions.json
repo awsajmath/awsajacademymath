@@ -570,5 +570,40 @@
     ["So add the top numbers. 8/8 is 1 lap. Write the total laps.", [{"k": "own", "marks": [], "crop": [0, 0, 440, 213], "h": 170}, {"k": "own", "marks": [], "crop": [460, 0, 440, 88], "h": 90}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: where each pin length goes on the line plot.",
+  "steps": [
+   "Read the table. There are 4 pin lengths.",
+   "The first pin is 1/8 inch. Draw 1 X above 1/8.",
+   "4/8 is in the table 2 times. Stack 2 Xs above 4/8.",
+   "So draw 1 X above 6/8 too. Now there are 4 Xs for 4 pins."
+  ],
+  "why": "Each X is 1 pin, so 4 pins need 4 Xs.",
+  "say": [
+   "One X for each pin.",
+   "Stack the Xs when a length comes again.",
+   "4 pins, 4 Xs."
+  ],
+  "answer": "1 X above 1/8, 2 Xs above 4/8 and 1 X above 6/8.",
+  "keep": [[{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 218, 40, 54, 82], ["ring", 288, 40, 54, 82], ["ring", 218, 125, 54, 82], ["ring", 288, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 218, 40, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40]]}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 288, 40, 54, 82], ["ring", 218, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40], ["t", 870, 104, "X", "b", 40], ["t", 870, 68, "X", "b", 40]]}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 288, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40], ["t", 870, 104, "X", "b", 40], ["t", 870, 68, "X", "b", 40], ["t", 990, 104, "X", "b", 40]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the difference between the longest and the shortest.",
+  "steps": [
+   "Look at the line plot. Each X is 1 thing.",
+   "Find the longest: the last X on the right. It is 6/8 inch.",
+   "Find the shortest: the first X on the left. It is 2/8 inch.",
+   "Subtract to find the difference: 6/8 − 2/8.",
+   "So 6/8 − 2/8 = 4/8. The difference is 4/8 inch."
+  ],
+  "why": "The parts are all eighths, so we subtract the numerators: 6 − 2 = 4.",
+  "say": [
+   "The longest is 6/8.",
+   "The shortest is 2/8.",
+   "6/8 − 2/8 = 4/8."
+  ],
+  "answer": "6/8 − 2/8 = 4/8 inch.",
+  "keep": [{"k": "own", "crop": [0, 0, 520, 213]}, {"k": "own", "crop": [0, 0, 520, 213], "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74]]}, {"k": "own", "crop": [0, 0, 520, 213], "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, [{"k": "own", "crop": [0, 0, 520, 213], "h": 170, "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, {"k": "eq", "rows": ["6/8 − 2/8 = ?"]}], [{"k": "own", "crop": [0, 0, 520, 213], "h": 170, "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, {"k": "eq", "rows": ["6/8 − 2/8 = 4/8"]}]]
  }
 }

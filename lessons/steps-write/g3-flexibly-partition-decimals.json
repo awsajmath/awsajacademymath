@@ -143,8 +143,8 @@
   "goal": "We find: the missing number in 0.91 = 0.7 + ?.",
   "steps": [
    "Shade 0.91 on a hundred square: 9 columns and 1 small square.",
-   "0.91 = 0.7 + ?: ring 0.7, the part you know (7 columns).",
-   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "0.7 is the part you know: 7 columns (orange). The rest is green.",
+   "Count the green squares: 2 columns and 1 small square.",
    "So 0.91 = 0.7 + 0.21."
   ],
   "why": "The parts together make the whole. What is not in the ring is the missing part.",
@@ -154,7 +154,8 @@
    "Count what is left."
   ],
   "answer": "0.91 = 0.7 + 0.21.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "sq100", "n": 91, "names": ["0.91"]}, [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + [?]", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "green: 10,  20,  21 hundredths", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + {b:0.21}", 36]]}]]
  },
  "youdo-2": {
   "goal": "We find: 0.74 split into 2 parts, in 2 ways.",
@@ -497,5 +498,22 @@
     ["So circle Yes or No. Then write the correct middle part in the box.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 2 ways to partition 0.62.",
+  "steps": [
+   "Shade 0.62 on a hundred square: 6 columns and 2 small squares.",
+   "One way: 6 columns and 2 small squares. That is 6 tenths and 2 hundredths.",
+   "Another way: 5 columns and the other 12 small squares. That is 5 tenths and 12 hundredths.",
+   "So 0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12."
+  ],
+  "why": "1 tenth is 10 hundredths, so the total does not change.",
+  "say": [
+   "0.62 is 62 hundredths.",
+   "1 column is 1 tenth.",
+   "0.62 = 0.5 + 0.12."
+  ],
+  "answer": "0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12 (other ways are correct too).",
+  "keep": [{"k": "sq100", "n": 62, "names": ["0.62"]}, [{"k": "sq100", "n": 60, "n2": 2}, {"k": "gk", "p": [["eq", "6 tenths + 2 hundredths", 36]]}], [{"k": "sq100", "n": 50, "n2": 12}, {"k": "gk", "p": [["eq", "5 tenths + 12 hundredths", 36]]}], [{"k": "own", "marks": [["t", 195, 33, "0.6", "b", 46], ["t", 326, 33, "0.02", "b", 46], ["t", 195, 101, "0.5", "b", 46], ["t", 326, 101, "0.12", "b", 46]]}]]
  }
 }

@@ -153,8 +153,8 @@
    "One-tenth the size means ÷ 10.",
    "Write 830 in a place value chart: 8 hundreds and 3 tens.",
    "÷ 10: every digit moves 1 place to the right.",
-   "8 hundreds become 8 tens. 3 tens become 3 ones.",
-   "So one-tenth the size of 830 is 83."
+   "8 hundreds become 8 tens. What do 3 tens become?",
+   "So 3 tens become 3 ones. One-tenth the size of 830 is 83."
   ],
   "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 83 × 10 = 830.",
   "say": [
@@ -162,7 +162,8 @@
    "The digits move.",
    "830 ÷ 10 = 83."
   ],
-  "answer": "One-tenth the size of 830 is 83."
+  "answer": "One-tenth the size of 830 is 83.",
+  "keep": [{"k": "tab", "head": ["whole", "one-tenth"], "rows": [["830", "?"]], "top": [[0, 1, "÷ 10"]]}, {"k": "pv", "cols": "H T O", "rows": ["830", ""], "same": true}, {"k": "pv", "cols": "H T O", "rows": ["830", "??"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "H T O", "rows": ["830", "8?"], "move": [0, 1], "same": true}, [{"k": "pv", "cols": "H T O", "rows": ["830", "83"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["830 ÷ 10 = 83"]}]]
  },
  "youdo-4": {
   "goal": "We find: one-tenth the size of 7,200.",
@@ -346,10 +347,10 @@
  "exit-0": {
   "goal": "We find: how many tens are in 2,000.",
   "steps": [
+   "Write 2,000 in a place value chart.",
    "2,000 is 20 hundreds. Each hundred is 10 tens.",
-   "20 × 10 = 200.",
-   "Or cover the ones: 2,000 reads 200 tens.",
-   "So there are 200 tens in 2,000."
+   "Multiply: 20 × 10. Read the digits up to the tens to check.",
+   "So 20 × 10 = 200. There are 200 tens in 2,000."
   ],
   "why": "Check: 200 × 10 = 2,000.",
   "say": [
@@ -358,7 +359,8 @@
    "200 tens."
   ],
   "answer": "There are 200 tens in 2,000.",
-  "note": "Exit answer key is empty; 200 is worked out (2,000 ÷ 10)."
+  "note": "Exit answer key is empty; 200 is worked out (2,000 ÷ 10).",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "same": true}, {"k": "tab", "head": ["hundreds", "tens"], "rows": [["1", "10"], ["20", "?"]], "top": [[0, 1, "× 10"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "hl": ["Th", "H", "T"]}, {"k": "eq", "rows": ["20 × 10 = ?"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "hl": ["Th", "H", "T"]}, {"k": "eq", "rows": ["20 × 10 = 200", "2,000 = 200 tens"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many hundreds are in 2,000 and in 5,200.",

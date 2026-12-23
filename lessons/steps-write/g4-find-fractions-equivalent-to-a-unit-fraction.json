@@ -30,7 +30,8 @@
    "1 fourth = 3 twelfths."
   ],
   "answer": "× 3 on both arrows: 1/4 = 3/12.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "1/4 = [?]/12", 34], ["eq", "4 × [?] = 12", 34]]}, {"k": "gk", "p": [["eq", "4 × 3 = 12", 34], ["eq", "1 × 3 = [?]", 34]]}, {"k": "gk", "p": [["eq", "1/4  → × 3 →  ?/12", 34], ["eq", "× 3 on both arrows", 34]]}, {"k": "gk", "p": [["eq", "1/4 = {b:3}/12", 34], ["eq", "× 3 on both arrows", 34]]}]
  },
  "ido-0": {
   "goal": "We find: 1/4 = ?/8.",

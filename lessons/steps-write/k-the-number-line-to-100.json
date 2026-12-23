@@ -224,7 +224,8 @@
    "The arrow is at 75."
   ],
   "answer": "The arrow is at 75.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own"}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "pts": [[70, "start", "r"], [75, "?"]], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "ask": [75], "jumps": [[70, 71, "1"], [71, 72, "2"], [72, 73, "3"], [73, 74, "4"], [74, 75, "5"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 71, 72, 73, 74, 75, 80], "ring": [75], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"], [73, 74, "+1"], [74, 75, "+1"]]}]
  },
  "youdo-1": {
   "goal": "We find: the missing numbers.",

@@ -217,7 +217,8 @@
    "9/10 is 90%."
   ],
   "answer": "1/4 = 0.25 = 25% and 9/10 = 0.9 = 90%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 1/2 and 7/10 as percents, and 9% as a fraction.",

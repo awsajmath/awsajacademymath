@@ -21692,6 +21692,39 @@
        "level": 3
       },
       {
+       "step": "g1-compare-lengths-with-a-string",
+       "kind": "core",
+       "title": "Compare lengths with a string",
+       "critical": false,
+       "ccss": "1.MD.A.1",
+       "unit": "G1.MD.2",
+       "unit_name": "Length and Height",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g1-order-lengths-and-heights"
+       ],
+       "chain": [
+        {
+         "grade": "K",
+         "step": "k-compare-lengths-and-heights"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-compare-height"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G1_Compare_lengths_with_a_string"
+       ],
+       "short": true,
+       "level": 4
+      },
+      {
        "step": "g1-compare-mass",
        "kind": "core",
        "title": "Compare mass",
@@ -21721,7 +21754,7 @@
        "lessons": [
         "G1_Compare_mass"
        ],
-       "level": 4
+       "level": 5
       },
       {
        "step": "g1-compare-volume-and-capacity",
@@ -21754,7 +21787,7 @@
        "lessons": [
         "G1_Compare_volume_and_capacity"
        ],
-       "level": 5
+       "level": 6
       },
       {
        "step": "k-tell-the-time-to-the-hour",
@@ -21772,7 +21805,7 @@
         "K_Tell_the_time_to_the_hour"
        ],
        "short": true,
-       "level": 6
+       "level": 7
       },
       {
        "step": "g1-o-clock-and-half-past",
@@ -21813,7 +21846,7 @@
         }
        ],
        "short": true,
-       "level": 7
+       "level": 8
       },
       {
        "step": "g1-hours-in-a-day",
@@ -21843,7 +21876,7 @@
        "lessons": [
         "G1_Hours_in_a_day"
        ],
-       "level": 8
+       "level": 9
       },
       {
        "step": "g1-temperature",
@@ -21874,7 +21907,7 @@
        "lessons": [
         "G1_Temperature"
        ],
-       "level": 9
+       "level": 10
       }
      ]
     },
@@ -29452,6 +29485,51 @@
        "level": 13
       },
       {
+       "step": "g4-sort-shapes-by-lines-and-angles",
+       "kind": "core",
+       "title": "Sort shapes by lines and angles",
+       "critical": false,
+       "ccss": "4.G.A.2",
+       "unit": "G4.G.1",
+       "unit_name": "Shape",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-regular-and-irregular-polygons"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-polygons"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-draw-polygons"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-draw-2d-shapes"
+        },
+        {
+         "grade": "K",
+         "step": "k-build-and-draw-shapes"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-replicate-and-build-scenes-and-constructions"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Sort_shapes_by_lines_and_angles"
+       ],
+       "short": true,
+       "level": 14
+      },
+      {
        "step": "g4-3d-shapes",
        "kind": "optional",
        "title": "3D shapes",
@@ -29492,7 +29570,7 @@
        "lessons": [
         "G4_3D_shapes"
        ],
-       "level": 14
+       "level": 15
       },
       {
        "step": "g3-lines-of-symmetry",
@@ -29510,7 +29588,7 @@
         "G3_Lines_of_symmetry"
        ],
        "short": true,
-       "level": 15
+       "level": 16
       },
       {
        "step": "g4-lines-of-symmetry",
@@ -29563,7 +29641,7 @@
         }
        ],
        "short": true,
-       "level": 16
+       "level": 17
       }
      ]
     },

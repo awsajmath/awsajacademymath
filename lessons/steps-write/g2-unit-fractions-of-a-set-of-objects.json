@@ -218,7 +218,8 @@
    "1 fifth of 20 is 4."
   ],
   "answer": "1/5 of 20 = 4.",
-  "note": "Exit answer key is empty; 4 is from the guide."
+  "note": "Exit answer key is empty; 4 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"n": [5, 4, "?", "o"], "shade": 0, "top": "20"}]}, [{"k": "bar", "rows": [{"n": [5, 4, "4", "o"], "shade": 1, "top": "20"}], "h": 210}, {"k": "eq", "rows": ["20 ÷ 5 = 4"]}], [{"k": "bar", "rows": [{"n": [5, 4, "4", "o"], "shade": 1, "top": "20", "under": [[0, 0, "1/5"]]}], "h": 210}, {"k": "eq", "rows": ["1/5 of 20 = 4"]}]]
  },
  "youdo-1": {
   "goal": "We find: 1 half of 16.",

@@ -490,5 +490,22 @@
     ["So write which number comes first. Then write the numbers for R, across and up.", [{"k": "own", "marks": [["arrow", 308, 308, 212, 308, "r"], ["t", 260, 284.0, "2", "r", 30], ["arrow", 212, 308, 212, 116, "r"], ["t", 188.0, 212, "4", "r", 30], ["dot", 500, 404, "g"], ["t", 500, 462, "Mo", "g", 30]], "crop": [40, 30, 560, 560], "h": 270}, {"k": "eq", "rows": ["x comes ?", "R is at ( ? , ? )"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the quadrant of the point (2, −6).",
+  "steps": [
+   "Look at the signs: x = 2 is positive, y = −6 is negative.",
+   "Start at 0. Go 2 to the right.",
+   "Then go 6 down. The point is right of 0 and below 0.",
+   "So circle d) 4th. (2, −6) is in the 4th quadrant."
+  ],
+  "why": "Right and down, signs (+, −), is the 4th quadrant.",
+  "say": [
+   "x is positive, y is negative.",
+   "Right 2, down 6.",
+   "The 4th quadrant."
+  ],
+  "answer": "d) 4th",
+  "keep": [[{"k": "eq", "rows": ["(2, −6): x = 2,  y = −6"]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [], "arrows": [[0, 0, 2, 0, "right 2"]]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [[2, -6, "(2, −6)", "r"]], "arrows": [[0, 0, 2, 0, ""], [2, 0, 2, -6, "down 6"]]}], [{"k": "cards", "items": ["1st", "2nd", "3rd", "4th"], "now": [3], "dim": [0, 1, 2]}, {"k": "gk", "p": [["eq", "(+, −) is the {b:4th} quadrant", 36]]}]]
  }
 }

@@ -113,7 +113,13 @@
    "−2 and 1."
   ],
   "answer": "−2, 1",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "pic": {
+   "fp": "iht449",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [-2, 1]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [-2, 1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]], "ring": [-2]}, [{"k": "line", "lo": -3, "hi": 1, "step": 1, "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]], "ring": [-2, 1]}, {"k": "gk", "p": [["eq", "−3, {b:−2}, −1, 0, {b:1}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the 2 missing numbers from 0 down to −3.",

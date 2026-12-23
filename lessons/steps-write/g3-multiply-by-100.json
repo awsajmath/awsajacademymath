@@ -302,7 +302,8 @@
    "Write =."
   ],
   "answer": "60 × 100 = 600 × 10.",
-  "note": "Exit answer key is empty and the sides are only in the picture; the guide gives 60 × 100 and 600 × 10."
+  "note": "Exit answer key is empty and the sides are only in the picture; the guide gives 60 × 100 and 600 × 10.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["60", "60"], ["× 100", "6,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["600", "600"], ["× 10", "6,000"]], "move": [0, 1]}, [{"k": "own", "h": 110, "marks": []}, {"k": "gk", "p": [["eq", "6,000   ?   6,000", 34]]}], [{"k": "own", "marks": [["t", 202, 48, "=", "b", 57]], "h": 140}, {"k": "gk", "p": [["eq", "6,000 = 6,000", 34]]}]]
  },
  "youdo-2": {
   "goal": "We find: how many pencils.",
@@ -370,7 +371,8 @@
    "Rashid: 1,580.",
    "Eman, by 120."
   ],
-  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120."
+  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120.",
+  "keep": [0, 1, 3, [{"k": "bar", "rows": [{"lab": "Eman", "parts": [[1700, "1,700", "r"]]}, {"lab": "Rashid", "parts": [[1580, "1,580", "b"], [120, "", "g"]], "under": [[1, 1, "120"]]}]}, {"k": "gk", "p": [["eq", "1,700 − 1,580 = {b:120}", 34], ["t", "Eman: bigger by 120", "b", 28]]}]]
  },
  "pre-0": {
   "goal": "We find: the number for 4 hundreds.",

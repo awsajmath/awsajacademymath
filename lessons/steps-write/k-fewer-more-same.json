@@ -583,5 +583,22 @@
     ["So circle all the boxes with fewer than 5.", {"k": "own"}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the box with fewer balls.",
+  "steps": [
+   "Count the balls in A: 6.",
+   "Count the balls in B: 9.",
+   "6 is fewer than 9.",
+   "So circle A. A has fewer balls."
+  ],
+  "why": "A has 6 balls and B has 9 balls. 6 is fewer than 9.",
+  "say": [
+   "A has 6.",
+   "B has 9.",
+   "A has fewer."
+  ],
+  "answer": "A",
+  "keep": [[{"k": "own", "marks": [["ring", -7, -8, 218, 254]], "h": 280, "crop": [-14, -14, 458, 268]}, {"k": "gk", "p": [["eq", "A: {b:6}", 36]]}], [{"k": "own", "marks": [["ring", 219, -8, 218, 254]], "h": 280, "crop": [-14, -14, 458, 268]}, {"k": "gk", "p": [["eq", "A: 6     B: {b:9}", 36]]}], [{"k": "own", "marks": [], "h": 280, "crop": [-14, -14, 458, 268]}, {"k": "gk", "p": [["eq", "6 < 9", 38]]}], [{"k": "own", "marks": [["ring", -7, -8, 218, 254]], "h": 280, "crop": [-14, -14, 458, 268]}, {"k": "gk", "p": [["opt", [["A", "now"], "B"], {"per": 2}]]}]]
  }
 }

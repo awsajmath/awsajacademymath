@@ -89,7 +89,8 @@
    "1 m and 26 cm."
   ],
   "answer": "54 cm + 72 cm = 126 cm. 126 cm = 1 m and 26 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["54", "72"], "ans": "__6", "hi": [0], "heads": true}, {"k": "col", "op": "+", "rows": ["54", "72"], "ans": "126", "hi": [1], "heads": true}, [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["54 cm + 72 cm = 126 cm"]}], [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]]}, {"parts": [[100, "100 cm", "g"], [26, "26 cm", "y"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["100 cm = 1 m"]}], [{"k": "bar", "rows": [{"parts": [[100, "1 m", "g"], [26, "26 cm", "y"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["126 cm = 1 m and 26 cm"]}]]
  },
  "exit-1": {
   "goal": "We find: 50 mm + 8 cm in cm.",
@@ -108,7 +109,8 @@
    "The total is 13 cm."
   ],
   "answer": "50 mm = 5 cm. 5 cm + 8 cm = 13 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "story", "nums": ["50 mm", "8 cm"], "q": "mm and cm are different units"}, {"k": "eq", "rows": ["50 mm = ? cm"]}], [{"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 5, "50 mm = 5 cm"]}], {"k": "bar", "rows": [{"parts": [[5, "5 cm", "r"], [8, "8 cm", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[5, "5 cm", "r"], [8, "8 cm", "b"]], "top": "13 cm"}]}, {"k": "eq", "rows": ["5 + 8 = 13"]}], [{"k": "bar", "rows": [{"parts": [[5, "50 mm = 5 cm", "r"], [8, "8 cm", "b"]], "top": "13 cm"}]}, {"k": "eq", "rows": ["50 mm + 8 cm = 13 cm"]}]]
  },
  "ido-0": {
   "goal": "We find: the total height of the 2 boxes.",
@@ -163,7 +165,8 @@
    "45 + 63 = 108.",
    "1 m and 8 cm."
   ],
-  "answer": "45 cm + 63 cm = 108 cm. 108 cm = 1 m and 8 cm."
+  "answer": "45 cm + 63 cm = 108 cm. 108 cm = 1 m and 8 cm.",
+  "keep": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[45, "45 cm", "g"], [63, "63 cm", "b"]], "top": "108 cm"}, {"parts": [[100, "100 cm = 1 m", "o"], [8, "8", "y"]]}]}, {"k": "gk", "p": [["eq", "108 cm = {b:1} m and {b:8} cm", 34]]}]]
  },
  "wedo-0": {
   "goal": "We find: 36 cm + 47 cm.",

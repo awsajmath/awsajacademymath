@@ -32,8 +32,8 @@
  "exit-0": {
   "goal": "We find: 20 ÷ 1 and 9 ÷ 9.",
   "steps": [
-   "20 ÷ 1: 1 group holds all 20. The number stays the same.",
-   "9 ÷ 9: there is 1 group of 9 in 9.",
+   "20 ÷ 1: put 20 in 1 group. How many are in the group?",
+   "9 ÷ 9: put 9 in groups of 9. How many groups?",
    "So 20 ÷ 1 = 20 and 9 ÷ 9 = 1."
   ],
   "why": "1 × 20 = 20 and 1 × 9 = 9.",
@@ -42,14 +42,15 @@
    "9 ÷ 9 = 1."
   ],
   "answer": "20 ÷ 1 = 20 and 9 ÷ 9 = 1.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "grp", "n": 1, "each": 20, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "20 ÷ 1 = [?]", 36]]}], [{"k": "grp", "n": 1, "each": 9, "as": "dot", "names": ["1 group of 9"]}, {"k": "gk", "p": [["eq", "9 ÷ 9 = [?]", 36]]}], {"k": "gk", "p": [["eq", "20 ÷ 1 = {b:20}", 48], ["eq", "9 ÷ 9 = {b:1}", 48]]}]
  },
  "exit-1": {
   "goal": "We decide: is 1 ÷ 5 the same as 5 ÷ 1? We explain.",
   "steps": [
    "5 ÷ 1: share 5 into 1 group. The group has 5.",
-   "1 ÷ 5: share 1 thing between 5. Nobody gets a whole one.",
-   "1 ÷ 5 is not 5.",
+   "1 ÷ 5: share 1 thing between 5. Each one gets 1/5, not a whole.",
+   "Compare the 2 answers: 5 and 1/5.",
    "So circle No. In division, order matters."
   ],
   "why": "5 ÷ 1 = 5, but 1 shared by 5 is less than 1 each.",
@@ -59,7 +60,8 @@
    "I circle No."
   ],
   "answer": "No. 5 ÷ 1 = 5, but 1 ÷ 5 is not 5. Order matters in division.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "grp", "n": 1, "each": 5, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "5 ÷ 1 = 5", 36]]}], [{"k": "frac", "items": [[1, 5, "1/5", "r"]]}, {"k": "gk", "p": [["t", "1 thing cut into 5 parts", "k", 26]]}, {"k": "eq", "rows": ["1 ÷ 5 = 1/5"], "size": 36}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["t", "5 and 1/5 are not the same", "k", 28]]}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "ido-0": {
   "goal": "We find: 6 ÷ 1 two ways.",
@@ -356,7 +358,8 @@
    "30 ÷ 1 = 30.",
    "30 ÷ 6 = 5."
   ],
-  "answer": "30 ÷ 1 ÷ 6 = 5."
+  "answer": "30 ÷ 1 ÷ 6 = 5.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 30, 1, {"l": [0, 6, 12, 18, 24, 30], "j": [[0, 6, "+6", 1], [6, 12, "+6", 1], [12, 18, "+6", 1], [18, 24, "+6", 1], [24, 30, "+6", 1]]}], ["eq", "30 ÷ 6 = [?]", 38]]}, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "30"}]}, {"k": "gk", "p": [["eq", "30 ÷ 1 = 30", 32], ["eq", "30 ÷ 6 = 5", 32], ["eq", "30 ÷ 1 ÷ 6 = {b:5}", 38]]}]]
  },
  "youdo-7": {
   "goal": "We find: Noor's mistake.",

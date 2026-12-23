@@ -80,7 +80,8 @@
    "Compare the two patterns."
   ],
   "answer": "Add 4: 0, 4, 8, 12. Add 8: 0, 8, 16, 24.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "?", "?", "?"], ["Add 8", "0", "", "", ""]], "first": true, "hr": [0], "top": [[1, 2, "+ 4"], [2, 3, "+ 4"], [3, 4, "+ 4"]]}, {"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "?", "?", "?"]], "first": true, "hr": [1], "top": [[1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"]]}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "A: 0, 4, 8, {b:12}", 36], ["eq", "B: 0, 8, 16, {b:24}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the next terms after 0 with the rule add 3.",
@@ -472,5 +473,22 @@
     ["So work out each B term. Then write the rule in the empty box: Add ?", {"k": "own", "marks": [["t", 79, 141, "Add ?", "r", 20], ["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: how many times the Add 4 term each Add 8 term is.",
+  "steps": [
+   "Look at each column of the table: the Add 4 term and the Add 8 term.",
+   "Term 2: 4 and 8. 4 × ? = 8.",
+   "4 × 2 = 8. Check the other columns: 8 × 2 = 16 and 12 × 2 = 24.",
+   "So each Add 8 term is 2 times the Add 4 term."
+  ],
+  "why": "8 is 2 times 4, so each Add 8 term is 2 times the Add 4 term.",
+  "say": [
+   "Look at each column.",
+   "4 × 2 = 8.",
+   "2 times."
+  ],
+  "answer": "Each Add 8 term is 2 times the Add 4 term.",
+  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["4 × ? = 8"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [3, 4]}, {"k": "eq", "rows": ["8 × 2 = 16", "12 × 2 = 24"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "Add 8 term = {b:2} × Add 4 term", 36]]}]]
  }
 }

@@ -546,5 +546,22 @@
     ["So write the number of X marks. Then write the length under the tallest column.", [{"k": "own"}, {"k": "eq", "rows": ["pencils: ?", "inches: ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: where the Xs go on the line plot.",
+  "steps": [
+   "Read each crayon length in the table: 2, 2 1/2, 3, 2 1/2.",
+   "Draw one X above its length for each crayon. Start with 2, 2 1/2 and 3.",
+   "2 1/2 comes again. Put one more X on top.",
+   "So draw 1 X above 2, 2 Xs above 2 1/2, and 1 X above 3."
+  ],
+  "why": "Each X is 1 crayon. 4 crayons make 4 Xs.",
+  "say": [
+   "One X for each crayon.",
+   "2 1/2 comes 2 times.",
+   "I stack the Xs."
+  ],
+  "answer": "2: 1 X. 2 1/2: 2 Xs. 3: 1 X.",
+  "keep": [{"k": "own", "crop": [117, 0, 327, 216], "h": 300}, [{"k": "own", "crop": [117, 0, 327, 216], "h": 130}, {"k": "own", "crop": [590, 0, 560, 251], "h": 250, "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44]]}], [{"k": "own", "crop": [117, 0, 327, 216], "h": 130}, {"k": "own", "crop": [590, 0, 560, 251], "h": 250, "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44], ["t", 870, 56, "X", "r", 44]]}], {"k": "own", "crop": [590, 0, 560, 251], "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44], ["t", 870, 56, "X", "r", 44]]}]
  }
 }

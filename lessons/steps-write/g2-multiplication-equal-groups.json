@@ -510,5 +510,22 @@
     ["So circle equal or not equal for A and for B. Finish the sentence: “B is not equal because ...”", [{"k": "own", "marks": [["t", 34.5, -15, "5", "b", 30], ["t", 111.5, -15, "5", "b", 30], ["t", 188.5, -15, "5", "b", 30], ["t", 297.5, -15, "4", "b", 30], ["t", 374.5, -15, "5", "b", 30], ["t", 451.5, -15, "4", "b", 30]], "crop": [-3, -32, 492, 150]}, {"k": "tab", "first": true, "head": ["", "circle one"], "rows": [["A", "equal / not equal"], ["B", "equal / not equal"]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many there are in 4 equal groups of 3.",
+  "steps": [
+   "Draw 4 circles for the groups.",
+   "Draw 3 dots in each circle.",
+   "Count in 3s: 3, 6, 9, ...",
+   "So 3, 6, 9, 12. There are 12 altogether."
+  ],
+  "why": "4 groups of 3 is 3 + 3 + 3 + 3 = 12.",
+  "say": [
+   "4 equal groups of 3.",
+   "3, 6, 9, 12.",
+   "There are 12 altogether."
+  ],
+  "answer": "There are 12 altogether.",
+  "keep": [{"k": "grp", "n": 4, "each": 3, "as": "dot", "done": 0}, {"k": "grp", "n": 4, "each": 3, "as": "dot"}, {"k": "grp", "n": 4, "each": 3, "as": "dot", "names": ["3", "6", "9", "?"]}, [{"k": "grp", "n": 4, "each": 3, "as": "dot", "names": ["3", "6", "9", "12"]}, {"k": "gk", "p": [["eq", "4 × 3 = {b:12}", 34]]}]]
  }
 }

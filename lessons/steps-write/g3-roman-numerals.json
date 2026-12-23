@@ -93,7 +93,8 @@
    "99 is XCIX."
   ],
   "answer": "64 = LXIV. 99 = XCIX.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "64 = 60 + 4", 36], ["eq", "60 = 50 + 10", 36], ["eq", "4 = 5 − 1", 36]]}, {"k": "gk", "p": [["eq", "99 = 90 + 9", 36], ["eq", "90 = 100 − 10", 36], ["eq", "9 = 10 − 1", 36]]}, {"k": "gk", "p": [["eq", "5 − 1:  I before V", 32], ["eq", "10 − 1:  I before X", 32], ["eq", "100 − 10:  X before C", 32]]}, {"k": "tab", "head": ["Number", "Tens", "Ones", "Together"], "rows": [["64", "60: LX", "4: IV", "?"], ["99", "90: XC", "9: IX", "?"]], "first": true}, [{"k": "tab", "head": ["Number", "Tens", "Ones", "Together"], "rows": [["64", "60: LX", "4: IV", "?"], ["99", "90: XC", "9: IX", "?"]], "first": true}, {"k": "gk", "p": [["eq", "LX then IV,  XC then IX", 28]]}], [{"k": "tab", "head": ["Number", "Tens", "Ones", "Together"], "rows": [["64", "60: LX", "4: IV", "LXIV"], ["99", "90: XC", "9: IX", "XCIX"]], "first": true}, {"k": "gk", "p": [["eq", "64 = {b:LXIV}", 32], ["eq", "99 = {b:XCIX}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: what number XCVII is, and how we know.",
@@ -111,7 +112,8 @@
    "XCVII is 97."
   ],
   "answer": "XC = 90. VII = 7. XCVII = 97, because X before C means 100 − 10.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "rom", "s": "XCVII", "grp": [["XC", "?"], ["VII", "?"]]}, [{"k": "rom", "s": "XC", "vals": true}, {"k": "gk", "p": [["eq", "100 − 10 = ?", 36]]}], [{"k": "rom", "s": "VII", "vals": true}, {"k": "gk", "p": [["eq", "5 + 1 + 1 = ?", 36]]}], [{"k": "rom", "s": "XCVII", "grp": [["XC", "90"], ["VII", "7"]]}, {"k": "gk", "p": [["eq", "90 + 7 = ?", 36]]}], [{"k": "rom", "s": "XCVII", "grp": [["XC", "90"], ["VII", "7"]]}, {"k": "gk", "p": [["eq", "90 + 7 = {b:97}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: what number LXXVI is.",

@@ -179,8 +179,9 @@
  "exit-0": {
   "goal": "We find: 480 ÷ 10 and 840 ÷ 10.",
   "steps": [
-   "480 ÷ 10: digits move 1 place right. 480 ÷ 10 = 48.",
-   "840 ÷ 10: digits move 1 place right. 840 ÷ 10 = 84.",
+   "Write 480 and 840 in a place value chart.",
+   "480 ÷ 10: every digit moves 1 place right.",
+   "840 ÷ 10: every digit moves 1 place right.",
    "So 480 ÷ 10 = 48 and 840 ÷ 10 = 84."
   ],
   "why": "÷ 10 moves every digit 1 place to the right, each time.",
@@ -189,7 +190,8 @@
    "Do each one.",
    "48, 84."
   ],
-  "answer": "480 ÷ 10 = 48 and 840 ÷ 10 = 84."
+  "answer": "480 ÷ 10 = 48 and 840 ÷ 10 = 84.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "480"], ["", "840"]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "480"], ["÷ 10", "48"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "480 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "840"], ["÷ 10", "84"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "840 ÷ 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "480 ÷ 10 = {b:48}", 48], ["eq", "840 ÷ 10 = {b:84}", 48]]}]
  },
  "youdo-1": {
   "goal": "We find: 50 ÷ 10.",
@@ -295,7 +297,7 @@
   "steps": [
    "? ÷ 10 = 36. Use the inverse: 36 × 10.",
    "× 10: every digit moves 1 place left.",
-   "Write 0 in the empty ones place: 360.",
+   "Write 0 in the empty ones place.",
    "So 360 ÷ 10 = 36."
   ],
   "why": "Check: 360 ÷ 10 = 36.",
@@ -305,7 +307,8 @@
    "360 ÷ 10 = 36."
   ],
   "answer": "360 ÷ 10 = 36.",
-  "note": "Exit answer key is empty; 360 is worked out (36 × 10)."
+  "note": "Exit answer key is empty; 360 is worked out (36 × 10).",
+  "keep": [[{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36], ["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "36?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:360} ÷ 10 = 36", 36]]}]]
  },
  "youdo-5": {
   "goal": "We find: the missing numbers.",
