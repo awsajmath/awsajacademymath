@@ -24,3 +24,9 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - Easier / Harder (lvStep, stepPick) also stand beside the seconds while the round runs. A level goes one step on the ladder and over to the next grade at its end; one skill goes to its neighbor in the same strand. Problems already done keep their marks.
 - Each problem and each big answer card has its own pen page (penKey). After a round the answers open one by one on the big screen (SET.reveal 'big'; SET.oneBy moves old saved settings once).
 - Test: node lessons/_kit/handoff/team/tests/nf_midround_test.js PORT
+
+## The top bar over Number Fluency (Tim, 23 Dec)
+- Resources, Print, How this works and More opened UNDER the Number Fluency screen (z-index 70 to 9700 under 9750). While it is
+  open `<html>` has the class `nf-over`, which raises them above the panel and its pens; a running round pauses.
+- In More, a lesson button (Guide, Tools, Highlight...) brings the lesson to the front first (`ANYWHERE` lists the ones that stay).
+- A new top-bar panel must be added to that CSS rule and to `TOPS`. Test: `nf_topbar_test.js`.
