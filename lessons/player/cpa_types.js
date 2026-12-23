@@ -3442,22 +3442,161 @@
     return svg(W, H, s);
   }
   // hundred flats (base ten): n squares of 10 by 10; plain: squares with 100 written in them (See it)
-  function p10Flats(n, plain) {
+  function p10Flats(n, plain, num) {   // num: the count under each square, 100, 200, 300; the last one is asked
     const sz = 100, gx = 124, W = Math.max(300, n * gx + 40); let s = '';
     for (let i = 0; i < n; i++) { const x = 20 + 12 + i * gx, y = 20;
       s += `<rect x="${x}" y="${y}" width="${sz}" height="${sz}" fill="${plain ? '#fff' : '#E8F5E9'}" stroke="${plain ? INK : '#2E7D32'}" stroke-width="2.6"/>`;
       if (plain) s += txt(x + sz / 2, y + sz / 2 + 2, '100', { size: 28, w: 800, fill: '#2E7D32' });
-      else for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + sz}" stroke="#2E7D32" stroke-width=".8"/><line x1="${x}" x2="${x + sz}" y1="${y + j * 10}" y2="${y + j * 10}" stroke="#2E7D32" stroke-width=".8"/>`; }
-    return svg(W, 140, s);
+      else for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + sz}" stroke="#2E7D32" stroke-width=".8"/><line x1="${x}" x2="${x + sz}" y1="${y + j * 10}" y2="${y + j * 10}" stroke="#2E7D32" stroke-width=".8"/>`;
+      if (num) s += fdpG(i, x, y, sz, sz + 36) + fdpAt(i, txt(x + sz / 2, y + sz + 22, i === n - 1 ? '?' : (i + 1) * 100, { size: 24, fill: i === n - 1 ? DPV_Q : INK })); }
+    return svg(W, 166, s);
   }
   // n rows of ten 0.1 counters (or bars of 10 parts); ring: a gold ring round the first column (1 of the 10 groups)
-  function p10Tenths(n, ring, bars) {
-    const c = 50, X0 = 30, Y0 = 20, W = X0 * 2 + 10 * c, H = Y0 * 2 + n * c; let s = '';
+  function p10Tenths(n, ring, bars, num) {   // num: the counters of the first group are counted, 1, 2, 3
+    const c = 50, X0 = 52, Y0 = 20, W = X0 * 2 + 10 * c, H = Y0 * 2 + n * c; let s = '';
     for (let r = 0; r < n; r++) for (let i = 0; i < 10; i++) { const x = X0 + i * c, y = Y0 + r * c;
       if (bars) s += `<rect x="${x}" y="${y + 6}" width="${c}" height="${c - 12}" fill="#FCE4EC" stroke="${INK}" stroke-width="2"/>`;
       else s += `<circle cx="${x + c / 2}" cy="${y + c / 2}" r="20" fill="${P10_COL['-1']}" stroke="${INK}" stroke-width="1.2"/>` + txt(x + c / 2, y + c / 2 + 1, '0.1', { size: 13, fill: '#fff' }); }
+    if (num) for (let i = 0; i < n; i++) s += fdpG(i, X0 + 2, Y0 + i * c + 2, c - 4, c - 4) + fdpAt(i, txt(X0 - 24, Y0 + i * c + c / 2 + 1, i + 1, { size: 24 }));
     if (ring) s += `<rect x="${X0 - 4}" y="${Y0 - 2}" width="${c + 8}" height="${n * c + 4}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
     return svg(W, H, s);
+  }
+  // ---- animated Steps (23 Dec): one place value chart with two rows, the digits move from the top row to the bottom row
+  const p10Str = d => { const ks = Object.keys(d).map(Number).filter(q => d[q]); if (!ks.length) return '0'; const h = Math.max(0, ...ks), l = Math.min(0, ...ks); let a = '', b = '';
+    for (let k = h; k >= l; k--) { if (k >= 0) a += d[k] || 0; else b += d[k] || 0; } return a.replace(/\B(?=(\d{3})+$)/g, ',') + (b ? '.' + b : ''); };
+  const p10Sh = (d, sh) => p10Dig(p10Str(Object.fromEntries(Object.keys(d).filter(q => d[q]).map(q => [+q + sh, d[q]]))));
+  const p10Nz = d => Object.keys(d).map(Number).filter(q => d[q]);
+  const p10PP = p => String(p).replace(/^1000$/, '1,000');
+  // the 0s that no digit brings: after the last digit up to the ones, or before the first one (0.08)
+  const p10Late = b => { const n = p10Nz(b), a = Math.min(...n), z = Math.max(...n); return Object.keys(b).map(Number).filter(q => !b[q] && (q < a || q > z)); };
+  // o.top, o.bot {k: digit}; o.cnt/o.cnt2: counters instead (cnt2: where they are now); o.show: places filled in the bottom row; o.sh: the arrows; o.low: the lowest place an arrow starts from; o.boxes;
+  // o.lab: "× 10"; o.new: places that come in now; o.gold: the 0s written in; o.blue: the finished row; o.topAt: the top row comes in; o.tb: gold box on these places of the top row
+  function p10Two(hi, lo, o) {
+    const n = hi - lo + 1, CW = Math.min(104, Math.floor(590 / n)), X0 = 16, RH = 70, GP = o.one ? 0 : 66, HD = 34, W = X0 * 2 + n * CW + (o.one ? 0 : 104), x = k => X0 + (hi - k) * CW, y1 = 8 + HD, y2 = y1 + RH + GP, H = (o.one ? y1 + RH : y2 + RH) + 10, fz = Math.min(42, CW * .62);
+    let s = defs, g = 0; const row = y => { for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="${y}" width="${CW}" height="${RH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`; if (lo < 0) s += `<circle cx="${x(0) + CW}" cy="${y + RH - 13}" r="5.5" fill="${INK}"/>`; };
+    for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="8" width="${CW}" height="${HD}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x(k) + CW / 2, 26, P10_HD[k], { size: 19, fill: P10_COL[k] });
+    row(y1); if (!o.one) row(y2);
+    const put = (k, y, v, c, nw, bx) => { const t = txt(x(k) + CW / 2, y + RH / 2 + 2, v, { size: fz, w: 800, fill: c }); if (!nw && !bx) return t; const i = g++; return fdpG(i, x(k) + 5, y + 5, CW - 10, RH - 10) + (nw ? fdpAt(i, t) : t); };
+    // a hidden / before a digit that stands alone: a step that asks "0.3 × 10 = ?" hides the 3 of the result, not the 3 of 0.3
+    if (o.top) for (let k = hi; k >= lo; k--) if (o.top[k] != null) s += put(k, y1, (o.top[k] && p10Nz(o.top).length === 1 ? '<tspan font-size="0">/</tspan>' : '') + o.top[k], INK, o.topAt, (o.tb || []).includes(k));
+    if (o.one) return svg(W, H, s);
+    if (o.sh && o.top) { const nz = p10Nz(o.top), mx = Math.max(...nz), mn = o.low != null ? o.low : Math.min(...nz);
+      for (let k = mx; k >= mn; k--) s += `<path d="M${x(k) + CW / 2} ${y1 + RH + 3}L${x(k + o.sh) + CW / 2} ${y2 - 4}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; }
+    if (o.bot && o.boxes) Object.keys(o.bot).map(Number).sort((a, b) => b - a).forEach(k => { if (!(o.show || []).includes(k)) s += `<rect x="${x(k) + CW / 2 - 22}" y="${y2 + 9}" width="44" height="${RH - 18}" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.4" stroke-dasharray="6 4"/>`; });
+    if (o.bot) (o.show || []).slice().sort((a, b) => b - a).forEach(k => { s += put(k, y2, o.bot[k], o.blue ? BLUE : (o.gold || []).includes(k) ? '#6E4300' : INK, (o.new || []).includes(k), (o.bb || []).includes(k)); });
+    if (o.lab) { const lx = X0 + n * CW + 10, ly = y1 + RH + GP / 2; s += o.labAt ? fdpG(g, lx - 6, ly - 20, 100, 40) + fdpAt(g, txt(lx, ly, o.lab, { size: 24, fill: '#6E4300', anchor: 'start' })) : txt(lx, ly, o.lab, { size: 24, fill: '#6E4300', anchor: 'start' }); }
+    return svg(W, H, s);
+  }
+  // counters in the same chart, one row: o.cnt where they start, o.moved: they are in their new places (o.sh); o.hops: one arc for each exchange; o.num: the arcs are numbered; o.z: a 0 in these empty places; o.each: gold boxes to count
+  function p10Cn(hi, lo, o) {
+    const c = o.cnt, nz = p10Nz(c), sh = o.sh || 0, n = hi - lo + 1, all = nz.concat(nz.map(k => k + sh)), ll = Math.max(...all.map(k => P10_V(k).length)); let cr = ll >= 7 ? 25 : ll >= 6 ? 22 : 20, CW = n <= 3 ? Math.max(108, Math.min(170, 560 / n)) : 108; const per = n >= 5 ? 2 : 3;
+    CW = Math.min(Math.max(CW, per * (2 * cr + 4) + 4), Math.floor(590 / n)); cr = Math.min(cr, Math.floor((CW - 4) / per / 2) - 2); const cg = 2 * cr + 4, X0 = 20, W = X0 * 2 + n * CW, x = k => X0 + (hi - k) * CW, rows = Math.max(...nz.map(k => Math.ceil(c[k] / per))), HD = 40, RH = Math.max(112, 16 + rows * cg), H = HD + RH + (o.sh || o.room ? 78 : 12);
+    let s = defs, g = 0; const now = o.moved ? Object.fromEntries(nz.map(k => [k + sh, c[k]])) : c;
+    for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="10" width="${CW}" height="${HD - 10}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x(k) + CW / 2, 26, P10_HD[k], { size: 18, fill: P10_COL[k] }) + `<rect x="${x(k)}" y="${HD}" width="${CW}" height="${RH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+    if (lo < 0) s += `<circle cx="${x(0) + CW}" cy="${HD + RH - 12}" r="6" fill="${INK}"/>`;
+    const pos = (k, i) => [x(k) + CW / 2 + ((i % per) - (per - 1) / 2) * cg, HD + 10 + cr + Math.floor(i / per) * cg];
+    if (o.moved) nz.forEach(k => { if (!now[k]) for (let i = 0; i < c[k]; i++) { const [a, b] = pos(k, i); s += `<circle cx="${a}" cy="${b}" r="${cr}" fill="none" stroke="#B4BCC6" stroke-width="1.6" stroke-dasharray="4 4"/>`; } });
+    else if (sh && !o.noNew) nz.map(k => k + sh).filter(k => !c[k]).forEach(k => { s += `<rect x="${x(k) + 6}" y="${HD + 6}" width="${CW - 12}" height="${RH - 12}" fill="none" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 5"/>`; });
+    for (let k = hi; k >= lo; k--) { const m = now[k] || 0, lab = P10_V(k), fs = Math.max(9, Math.min(lab.length <= 2 ? 15 : lab.length <= 3 ? 13 : 12, Math.floor((2 * cr - 3) / (.56 * lab.length)))); let t = '';
+      for (let i = 0; i < m; i++) { const [a, b] = pos(k, i); t += `<circle cx="${a}" cy="${b}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(a, b + 1, lab, { size: fs, fill: '#fff' }); }
+      if (m && o.each) { t = fdpG(g, x(k) + 4, HD + 4, CW - 8, RH - 8) + t; g++; }
+      if ((o.z || []).includes(k)) { t += fdpG(g, x(k) + CW / 2 - 28, HD + 22, 56, 60) + fdpAt(g, txt(x(k) + CW / 2, HD + 54, '0', { size: 42, w: 800, fill: '#6E4300' })); g++; }
+      s += t; }
+    if (sh) { const y = HD + RH + 5, dir = Math.sign(sh), m = Math.abs(sh), arc = (a, b, h) => `<path d="M${a} ${y}Q${(a + b) / 2} ${y + h} ${b} ${y}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`, mid = k => x(k) + CW / 2;
+      if (o.hops) { const k0 = sh > 0 ? Math.min(...nz) : Math.max(...nz); for (let i = 0; i < o.hops; i++) { const a = mid(k0 + i * dir), b = mid(k0 + (i + 1) * dir); s += arc(a + dir * -4, b + dir * 4, 34);
+          if (o.num) { s += fdpG(g, (a + b) / 2 - 17, y + 27, 34, 34) + fdpAt(g, txt((a + b) / 2, y + 45, i + 1, { size: 24, w: 800, fill: '#6E4300' })); g++; } } }
+      else if (m === 1) nz.forEach(k => { s += arc(mid(k), mid(k + sh), 30); });
+      else { const k0 = sh > 0 ? Math.min(...nz) : Math.max(...nz); s += arc(mid(k0), mid(k0 + sh), 46) + (o.ask ? '' : txt((mid(k0) + mid(k0 + sh)) / 2, y + 52, `${m} places`, { size: 18, fill: '#6E4300' })); } }
+    return svg(W, H, s);
+  }
+  // the facts of a problem. unk: what is asked (r the result, a the start, p the power); w: the fact worked out (the start is found with the inverse)
+  function p10Fact(a, op, p, r, o) {
+    const PV = { 10: 1, 100: 2, 1000: 3 }, f = Object.assign({ op }, o); let k = p ? PV[String(p).replace(/,/g, '')] : 0; f.unk = !p ? 'p' : a == null ? 'a' : 'r';
+    if (!p) { const da = p10Nz(p10Dig(a)), dr = p10Nz(p10Dig(r)); k = Math.abs(Math.max(...dr) - Math.max(...da)); p = P10_V(k); } f.p = p10PP(p); f.sh = op === '×' ? k : -k;
+    if (f.unk === 'a') { f.r = r; f.a = p10Str(p10Sh(p10Dig(r), -f.sh)); f.wa = r; f.wop = op === '×' ? '÷' : '×'; f.wsh = -f.sh; f.wr = f.a; } else { f.a = a; f.r = r != null && r !== '' ? r : p10Str(p10Sh(p10Dig(a), f.sh)); f.wa = a; f.wop = op; f.wsh = f.sh; f.wr = f.r; }
+    f.d = p10Dig(f.wa); f.b = p10Dig(f.wr); return f;
+  }
+  const p10Rg = F => { const q = F.flatMap(f => p10Nz(f.d).concat(p10Nz(f.b), Object.keys(f.b).map(Number), Object.keys(f.d).map(Number))); return [Math.max(0, ...q), Math.min(0, ...q)]; };
+  // one fact on a line; its unknown is ? until found; st: '' ?, 'ink' found, 'blue' the last step; on: the fact worked on now
+  function p10Eq(f, st, o) {
+    o = o || {}; const z = 30, T = f.sw ? [['p', f.p], ['', '×'], ['a', f.a], ['', '='], ['r', f.r]] : f.rev ? [['r', f.r], ['', '='], ['a', f.a], ['', f.op], ['p', f.p]] : [['a', f.a], ['', f.op], ['p', f.p], ['', '='], ['r', f.r]], w = T.map(t => Math.max(20, dpvTw(t[1], z)) + 14), W = w.reduce((a, b) => a + b, 0) + 24; let x = 12, s = o.on ? `<rect x="1" y="3" width="${W - 2}" height="46" rx="8" fill="#FFF8E1" stroke="none"/>` : '';
+    T.forEach((t, i) => { const u = t[0] === f.unk, c = x + w[i] / 2; if (!u) s += txt(c, 27, t[1], { size: z, fill: INK }); else if (!st) s += txt(c, 27, '?', { size: z, w: 800, fill: DPV_Q }); else s += o.now ? fdpG(0, x + 1, 6, w[i] - 2, 40) + fdpAt(0, txt(c, 27, t[1], { size: z, w: 800, fill: st === 'blue' ? BLUE : INK })) : txt(c, 27, t[1], { size: z, w: 800, fill: st === 'blue' ? BLUE : INK }); x += w[i]; });
+    return svg(W, 52, s);
+  }
+  // counters or squares in a row (at most 10 a row), with a number under each: o.num(i) the text under counter i
+  function p10Row(n, v, k, o) {
+    o = o || {}; const per = Math.min(10, n), c = o.c || 56, X = 20, r = c / 2 - 4, rh = c + (o.num || o.room ? 34 : 8) + (o.box ? 14 : 0), W = Math.max(300, X * 2 + per * c), x0 = (W - per * c) / 2; let s = '';
+    for (let i = 0; i < n; i++) { const x = x0 + (i % per) * c, y = 12 + Math.floor(i / per) * rh; if (o.box) s += `<rect x="${x + 1}" y="${y - 6}" width="${c - 2}" height="${c + 12}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3"/>`;
+      s += `<circle cx="${x + c / 2}" cy="${y + c / 2}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(x + c / 2, y + c / 2 + 1, v, { size: v.length > 3 ? 15 : 17, fill: '#fff' });
+      if (o.num) { const t = o.num(i); s += fdpG(i, x + 1, y + c, c - 2, 30) + fdpAt(i, txt(x + c / 2, y + c + 16, t, { size: 19, fill: t === '?' ? DPV_Q : INK })); } }
+    return svg(W, 18 + Math.ceil(n / per) * rh, s);
+  }
+  const p10Un = '(hundred thousand|ten thousand|million|thousandth|hundredth|tenth|thousand|hundred|ten|one)s?', p10Uk = u => +Object.keys(P10_W).find(k => P10_W[k][0] === u.toLowerCase());
+  // the written steps: the chart of the fact a step works on, filled in as the words say it, and the problem's facts under it
+  function p10Write(F) {
+    const [hi, lo] = p10Rg(F), sy = (x, t) => new RegExp(`(?:=|\\bis|[.:])\\s+${String(x).replace(/[.]/g, '\\.')}(?=\\.?$|\\.\\s)`).test(t), nm = x => new RegExp(`(?<![\\d.,])${String(x).replace(/[.]/g, '\\.')}(?![\\d]|[.,]\\d)`);
+    return (said, now, o) => {
+      const all = o.all, k = o.k, last = o.last, asking = (() => { try { return !!AwsajSteps.state().ask; } catch (e) { return false; } })(), M = all.length, S = i => all[i];
+      const f0 = F[0], eqs = st => F.map((f, i) => p10Eq(f, st(f, i), { on: F.length > 1 && !last && st.on === i, now: st.now === i }));
+      const lines = (st, on, nw) => { const h = (f, i) => st[i]; h.on = on; h.now = nw; return dpvStack(eqs(h), { gap: 2 }); };
+      if (/is 10 hundreds/.test(S(0))) return dpvStack([k === 0 ? p10Row(10, '100', 2, { num: i => i + 1 }) : p10Row(10, '100', 2, { box: true }), lines([last ? 'blue' : ''], 0, last ? 0 : -1)], { gap: 8, w: 640 });
+      if (/^How many 1,000s/.test(S(0))) return dpvStack([p10Row(+f0.r, '1,000', 3, k === 0 ? { room: true, c: 66 } : { c: 66, num: i => i + 1 }), lines([last ? 'blue' : ''], 0, last ? 0 : -1)], { gap: 8 });
+      // which fact each step is about
+      const at = []; let c = 0;
+      for (let i = 0; i < M; i++) { if (i < M - 1 || M === 1) { const t = S(i); for (let j = c; j < F.length; j++) { const f = F[j], uq = F.filter(g => g.wa === f.wa).length === 1; if (new RegExp(nm(f.wa).source + `\\s*${f.wop}\\s*${f.p}(?![\\d,])`).test(t) || (uq && j > c && nm(f.wa).test(t))) { c = j; break; } } } at[i] = c; }
+      const j = at[k], f = F[j], mine = [], st = F.map(() => ''); for (let i = 0; i < M - 1; i++) if (at[i] === j) mine.push(i);
+      const res = f.unk === 'p' ? f.p : f.wr, says = i => { const t = S(i); return f.unk === 'p' ? new RegExp(`[×÷]\\s*${f.p}(?![\\d,])`).test(t) : sy(res, t); };
+      const done = q => { const g = F[q], u = g.unk === 'p' ? g.p : g.wr; for (let i = 0; i <= Math.min(k, M - 2); i++) if (at[i] === q && !(i === k && asking) && (g.unk === 'p' ? new RegExp(`[×÷]\\s*${g.p}(?![\\d,])`).test(S(i)) : sy(u, S(i)))) return i; return -1; };
+      F.forEach((g, q) => { const dn = done(q); st[q] = last ? 'blue' : dn >= 0 ? 'ink' : ''; }); const nw = last ? (F.length === 1 ? 0 : -1) : F.findIndex((g, q) => done(q) === k);
+      const E = lines(st, j, nw), wi = mine.find(i => /\b(?:Write|Put) (?!0 )[\d.,]*\d (?:in|on) /.test(S(i))), nzT = p10Nz(f.d), nzB = p10Nz(f.b), shown = wi == null || k >= wi || last, late = p10Late(f.b), zi = mine.find(i => /Write 0/.test(S(i)));
+      const p = { top: shown ? f.d : null, topAt: k === wi || (wi == null && k === mine[0] && k > 0 && F.length > 1 && 0) };
+      if (f.unk === 'p') {   // both numbers are given: how far did the digits move?
+        const mv = mine.find(i => /mov|became|places? left|places? right/.test(S(i))), on = last || (mv != null && k >= mv && !(asking && k === mv)); Object.assign(p, { bot: f.b, show: Object.keys(f.b).map(Number), lab: `${f.op} ${st[j] ? f.p : '?'}`, labAt: nw === j, sh: on ? f.sh : 0 });
+        if (/^Find the \d/.test(S(k))) { const v = +/^Find the (\d)/.exec(S(k))[1]; p.tb = nzT.filter(q => f.d[q] === v).slice(0, 1); p.bb = p.tb.map(q => q + f.sh); } if (k === wi) p.new = p.show;
+        return dpvStack([p10Two(hi, lo, p), E], { gap: 6 });
+      }
+      const mvs = mine.filter(i => /\bmov|undone by|^Undo/i.test(S(i))), bec = i => { const out = []; for (const m of S(i).matchAll(new RegExp(`(\\d+) ${p10Un} (?:becomes?|became) (\\d+) ${p10Un}`, 'gi'))) { const u = p10Uk(m[4]); if (m[3].length > 1) nzB.forEach(q => out.push(q)); else out.push(u); } const g = new RegExp(`moves from the .* to the ${p10Un}\\.`, 'i').exec(S(i)); if (g) out.push(p10Uk(g[1])); return out; };
+      const cov = mine.flatMap(bec), bl = Math.max(-1, ...mine.filter(z => bec(z).length)), rest = nzB.filter(q => !cov.includes(q)), when = {}, full = mine.find(i => says(i) && !(i === k && asking));
+      Object.keys(f.b).map(Number).forEach(q => { let i; if (nzB.includes(q)) i = rest.includes(q) ? (bl >= 0 ? bl : mvs.length ? mvs[mvs.length - 1] : M - 1) : mine.find(z => bec(z).includes(q)); else if (late.includes(q) && zi != null) i = zi; else { i = Math.max(bl, mvs.length ? mvs[mvs.length - 1] : -1); if (i < 0) i = M - 1; } if (full != null && !(zi != null && late.includes(q) && zi > full)) i = Math.min(i, full); when[q] = i; });
+      const ansNow = asking && says(k), vis = Object.keys(f.b).map(Number).filter(q => last || (when[q] <= k && !(ansNow && when[q] === k)));
+      const lab = `${f.wop} ${f.p}`, labOn = last || mine.some(i => i <= k && new RegExp(`${f.wop}\\s*${f.p}(?![\\d,])`).test(S(i))) || (!mvs.length ? false : k >= mvs[0]);
+      const moved = last || (mvs.length && k >= mvs[0]) || vis.length > 0, trail = late.some(q => q >= 0 && q < Math.min(...nzB)) && zi != null;
+      Object.assign(p, { bot: f.b, show: vis, new: last ? [] : vis.filter(q => when[q] === k), gold: zi != null ? late : [], blue: last && F.length === 1 && f.unk === 'r', boxes: moved, sh: moved ? f.wsh : 0, low: trail ? Math.min(...nzT) : p10Move(f.d, f.wsh).from, lab: labOn ? lab : '' });
+      return dpvStack([p10Two(hi, lo, p), E], { gap: 6 });
+    };
+  }
+  // 4.8 ÷ 0.6: both numbers × 10, then count up in 6s
+  function p10Both(F, o) {
+    const [f, g] = F, n = Math.round(+f.r / +g.r), k = o.k, last = o.last, asking = (() => { try { return !!AwsajSteps.state().ask; } catch (e) { return false; } })(), jump = o.all.findIndex(t => /count up/i.test(t)), on1 = o.all.findIndex(t => /× 10 = /.test(t)), num = k > on1 || (k === on1 && !asking), J = k >= jump, W = 640; let s = defs, t = 0;
+    const cell = (x, y, v, c) => `<rect x="${x}" y="${y}" width="110" height="54" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(x + 55, y + 28, v, { size: 30, w: 800, fill: c || INK });
+    [[f, 150], [g, 380]].forEach(([q, x]) => { s += cell(x, 8, q.a) + `<path d="M${x + 55} 66L${x + 55} 106" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(x + 70, 86, '× 10', { size: 22, fill: '#6E4300', anchor: 'start' }) + (num ? (k === on1 ? fdpG(t, x + 4, 116, 102, 46) + fdpAt(t++, cell(x, 112, q.r)) : cell(x, 112, q.r)) : cell(x, 112, '?', DPV_Q)); });
+    s += txt(320, 36, '÷', { size: 32 }) + txt(320, 140, '÷', { size: 32 });
+    const y = 246, X = i => 34 + i * (W - 68) / n, B = [];
+    if (J) { s += `<line x1="${X(0)}" x2="${X(n)}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i <= n; i++) s += `<line x1="${X(i)}" x2="${X(i)}" y1="${y - 8}" y2="${y + 8}" stroke="${INK}" stroke-width="2.4"/>` + txt(X(i), y + 26, i * +g.r, { size: 21 });
+      for (let i = 0; i < n; i++) { const a = X(i), b = X(i + 1), z = `<path d="M${a} ${y - 6}Q${(a + b) / 2} ${y - 56} ${b - 2} ${y - 8}" fill="none" stroke="${GOLD}" stroke-width="3.4" marker-end="url(#cpaAh)"/>` + (i < n - 1 || last || !asking ? txt((a + b) / 2, y - 46, i + 1, { size: 18, fill: '#6E4300' }) : ''); s += k === jump ? fdpG(t, a + 2, y - 58, b - a - 4, 48) + fdpAt(t++, z) : z; } }
+    const L = [[`${f.r} ÷ ${g.r} = `, n], [`${f.a} ÷ ${g.a} = `, n]]; let e = ''; L.forEach(([a, r], i) => { const x = i ? 470 : 170, w = dpvTw(a, 28); if (num || i) e += txt(x + w / 2 - 14, 306, a.trim(), { size: 28, anchor: 'end' }) + txt(x + w / 2 + 6, 306, last ? r : '?', { size: 28, w: 800, fill: last ? BLUE : DPV_Q }); });
+    return svg(W, 332, s + e);
+  }
+  // the second fact in one or two steps. st 0: its number, 1: the counters or digits move, 2: the 0s; make: counters; z: the 0s come in a later step
+  function p10Sec(g, hi, lo, st, make, z) {
+    const e = p10Eq(g, ''), late = p10Late(g.b), Z = Object.keys(g.b).map(Number), dg = Z.filter(q => !(z && late.includes(q))), way = g.unk === 'p';
+    if (make) return dpvStack([e, p10Cn(hi, lo, Object.assign({ cnt: Object.fromEntries(p10Nz(g.d).map(q => [q, g.d[q]])), room: true }, st ? { sh: g.wsh, moved: true, ask: way, z: st === 2 ? late : [] } : {}))], { gap: 2 });
+    if (way) return dpvStack([e, p10Two(hi, lo, { top: g.d, bot: g.b, show: Z, lab: `${g.op} ?`, sh: st ? g.sh : 0 })], { gap: 4 });
+    if (!st) return dpvStack([e, p10Two(hi, lo, { top: g.d, topAt: true })], { gap: 4 });
+    const tr = z && late.some(q => q >= 0 && q < Math.min(...p10Nz(g.b)));
+    return dpvStack([e, p10Two(hi, lo, { top: g.d, bot: g.b, boxes: true, show: st === 2 ? Z : dg, new: st === 2 ? late : dg, gold: z ? late : [], sh: g.wsh, low: tr ? Math.min(...p10Nz(g.d)) : p10Move(g.d, g.wsh).from, lab: `${g.wop} ${g.p}` })], { gap: 4 });
+  }
+  // 1 place is × 10, 2 places × 100, 3 places × 1,000
+  function p10Key(op, i) {
+    let s = ''; [['1 place', '10'], ['2 places', '100'], ['3 places', '1,000']].forEach(([a, b], j) => { const x = 8 + j * 188; s += fdpG(i + j, x, 4, 180, 44) + fdpAt(i + j, `<rect x="${x + 2}" y="6" width="176" height="40" rx="8" fill="#fff" stroke="${MUTE}" stroke-width="1.8"/>` + txt(x + 90, 27, `${a}: ${op} ${b}`, { size: 19 })); });
+    return svg(580, 52, s);
+  }
+  // the highest counters are each exchanged for ten of the next place: 1 hundred, an arrow, ten 10s
+  function p10Tens(cnt, u) {
+    const n = cnt[u], v = P10_V(u), w = P10_V(u - 1), rest = cnt[u - 1] || 0, c = 50, X = 20, W = 640; let s = defs; const R = (x, y, k, t) => `<circle cx="${x}" cy="${y}" r="21" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(x, y + 1, t, { size: t.length > 3 ? 12 : 14, fill: '#fff' });
+    for (let i = 0; i < n; i++) { const y = 36 + i * 58; let t = `<path d="M${X + 56} ${y}L${X + 88} ${y}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><rect x="${X + 98}" y="${y - 26}" width="${10 * c + 8}" height="52" rx="12" fill="none" stroke="${GOLD}" stroke-width="3"/>`; for (let j = 0; j < 10; j++) t += R(X + 127 + j * c, y, u - 1, w); s += R(X + 26, y, u, v) + fdpG(i, X + 98, y - 26, 10 * c + 8, 52) + fdpAt(i, t); }
+    for (let j = 0; j < rest; j++) s += R(X + 127 + j * c, 40 + n * 58, u - 1, w);
+    return svg(W, 20 + (n + (rest ? 1 : 0)) * 58, s);
   }
   // missing numbers (the chart run backwards): "÷ 10 = 36", "× 100 = 6,500", "10 × = 580", "Find the start number. ÷ 100 = 0.594" (the start),
   // "26 × ☐ = 2,600", "332 ÷ = 0.332" (the power). undefined: not a missing number problem; null: one, but left out.
@@ -3483,37 +3622,42 @@
     const num = x => +String(x).replace(/,/g, ''), ok = new Set(facts.concat(tail ? [tail] : []).flatMap(f => [f.a, f.p, f.r].filter(Boolean).map(x => String(num(x)))).concat(['1', '10', '100', '1000']));
     if ((t.match(/\d[\d,]*(?:\.\d+)?/g) || []).some(x => !ok.has(String(num(x))))) return null;
     if (facts.some(f => f.p && f.op === '×' && f.p === '10' && !f.r.includes('.') && num(f.r) <= 120)) return null;   // × 10 = 80: a times-table fact
-    const f = facts[0], quick = ctx.mode === 'quick', out = (make, see) => ({ type: 'powers-of-10', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const FA = facts.map(g => p10Fact(g.a || null, g.op, g.p || null, g.r, { sw: g.sw, rev: g.rev })).concat(tail ? [p10Fact(tail.a, tail.op, tail.p, null, { rev: true })] : []), [RH, RL] = p10Rg(FA), WR = p10Write(FA), GF = FA[1];
+    const f = facts[0], quick = ctx.mode === 'quick', out = (make, see) => cuMark({ type: 'powers-of-10', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }, WR);
     // the second fact, as typed on the card; "Do the same" only when it is undone the same way (second design check, 18 Dec)
     const PF = x => x.replace('1000', '1,000'), fx = g => g.sw ? `${PF(g.p)} × ☐ = ${g.r}` : g.rev ? `${g.r} = ☐ ${g.op} ${PF(g.p)}` : `${g.a || '☐'} ${g.op} ${g.p ? PF(g.p) : '☐'} = ${g.r}`;
     const dirOf = g => (g.a ? g.op === '×' : g.op === '÷') ? 'left' : 'right';   // which way the digits move to find the blank
-    const more = tail ? (() => { const sh2 = tail.op === '×' ? PV[tail.p] : -PV[tail.p], out = [{ text: `Now ☐ = ${tail.a} ${tail.op} ${PF(tail.p)}.` },
-        { text: `${tail.op === '×' ? 'Multiply' : 'Divide'} ${tail.a} by ${PF(tail.p)}. Each digit moves ${PV[tail.p] === 1 ? '1 place' : `${PV[tail.p]} places`} to the ${sh2 > 0 ? 'left' : 'right'}.` }];
-        if (p10Move(p10Dig(tail.a), sh2).zero) out.push({ text: 'Write 0 in each empty box.' }); return out; })()
+    const more = tail ? (() => { const sh2 = tail.op === '×' ? PV[tail.p] : -PV[tail.p], out = [{ text: `Now ☐ = ${tail.a} ${tail.op} ${PF(tail.p)}.`, st: 0 },
+        { text: `${tail.op === '×' ? 'Multiply' : 'Divide'} ${tail.a} by ${PF(tail.p)}. Each digit moves ${PV[tail.p] === 1 ? '1 place' : `${PV[tail.p]} places`} to the ${sh2 > 0 ? 'left' : 'right'}.`, st: 1 }];
+        if (p10Move(p10Dig(tail.a), sh2).zero) out.push({ text: 'Write 0 in each empty box.', st: 2 }); return out; })()
       : facts.length > 1 ? (() => { const g = facts[1], same = !g.a === !f.a && g.op === f.op, out = [];
       const zero = !g.a && p10Move(p10Dig(g.r), g.op === '÷' ? PV[g.p] : -PV[g.p]).zero, zero1 = !f.a && p10Move(p10Dig(f.r), f.op === '÷' ? PV[f.p] : -PV[f.p]).zero;
-      if (same) { out.push({ text: `Do the same for ${fx(g)}.` }); if (zero && !zero1) out.push({ text: 'Write 0 in each empty box.' }); return out; }
-      out.push({ text: `Now ${fx(g)}.` });
-      if (!g.a) { out.push({ text: `Work backwards. ${g.op === '÷' ? 'Multiply' : 'Divide'} ${g.r} by ${PF(g.p)}.` }); if (zero) out.push({ text: 'Write 0 in each empty box.' }); }
-      else out.push({ text: `${dirOf(g) !== dirOf(f) ? 'This time the digits move' : 'The digits move'} to the ${dirOf(g)}. How many places?` });
+      if (same) { out.push({ text: `Do the same for ${fx(g)}.`, st: 1 }); if (zero && !zero1) out.push({ text: 'Write 0 in each empty box.', st: 2 }); return out; }
+      out.push({ text: `Now ${fx(g)}.`, st: 0 });
+      if (!g.a) { out.push({ text: `Work backwards. ${g.op === '÷' ? 'Multiply' : 'Divide'} ${g.r} by ${PF(g.p)}.`, st: 1 }); if (zero) out.push({ text: 'Write 0 in each empty box.', st: 2 }); }
+      else out.push({ text: `${dirOf(g) !== dirOf(f) ? 'This time the digits move' : 'The digits move'} to the ${dirOf(g)}. How many places?`, st: 1 });
       return out; })() : null;
+    // the pictures of the second fact: st 0 the number, 1 its counters or digits move, 2 the 0s are written
+    const zLast = more && more.some(x => x.st === 2), moreM = () => more.map(x => ({ text: x.text, pic: () => p10Sec(GF, RH, RL, x.st, true, zLast) })), moreS = () => more.map(x => ({ text: x.text, pic: () => p10Sec(GF, RH, RL, x.st, false, zLast) }));
     if (!f.a) {   // the start is missing: undo the operation
       const k = PV[f.p], PP = f.p.replace('1000', '1,000'), sh = f.op === '÷' ? k : -k, back = f.op === '÷' ? '×' : '÷', d = p10Dig(f.r), rg = p10Range(d, sh); if (!rg) return null;
       const [lo, hi] = rg, cnt = {}; Object.keys(d).forEach(q => { if (d[q]) cnt[q] = d[q]; }); if (Object.values(cnt).some(n => n > 9)) return null;
       const newCols = Object.keys(cnt).map(Number).map(q => q + sh).filter(q => !cnt[q]), pl = k === 1 ? '1 place' : `${k} places`, dir = sh > 0 ? 'left' : 'right';
-      const mv = p10Move(d, sh), chA = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${back} ${PP}`, from: mv.from, bx: p10Bx(d, sh) });
-      const make = [{ text: `The end number is ${f.r}. Make ${f.r} with place value counters: ${p10Parts(d)}.`, pic: () => p10Chart(hi, lo, { cnt }) },
-        { text: `Work backwards. The start was ${f.op === '÷' ? 'divided' : 'multiplied'} by ${PP}, so ${f.op === '÷' ? 'multiply' : 'divide'} by ${PP}.` },
-        { text: `Exchange each counter for one ${PP} times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
-        { text: `Each counter moves ${pl} to the ${dir}.` },
-        { text: 'Count the new counters. That is the start number.' }];
-      const see = [{ text: `Draw a place value chart. Write ${f.r}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
-        { text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA },
-        { text: 'Write the digits in their new places.' }];
-      if (mv.zero) see.push({ text: 'Write 0 in each empty box.' });
-      see.push({ text: `Check: does the start ${f.op} ${PP} make ${f.r}?` });
-      if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA }] };
-      if (more) { make.push(...more); see.push(...more); }
+      const mv = p10Move(d, sh), chA = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${back} ${PP}`, from: mv.from, bx: p10Bx(d, sh) }), FB = p10Fact(f.r, back, f.p), F1 = FA[0];
+      const mk = o => dpvStack([p10Cn(RH, RL, Object.assign({ cnt, room: true }, o)), p10Eq(F1, ''), o.w ? p10Eq(FB, '') : svg(300, 52, '')], { gap: 2, w: 420 });
+      const late = p10Late(FB.b), dg = Object.keys(FB.b).map(Number).filter(q => !(mv.zero && late.includes(q))), sw = o => dpvStack([p10Two(RH, RL, Object.assign({ top: d }, o)), p10Eq(F1, '')], { gap: 4 }), LB = { bot: FB.b, boxes: true, sh, low: mv.zero ? Math.min(...p10Nz(d)) : mv.from, lab: `${back} ${PP}` };
+      const make = [{ text: `The end number is ${f.r}. Make ${f.r} with place value counters: ${p10Parts(d)}.`, pic: () => mk({}) },
+        { text: `Work backwards. The start was ${f.op === '÷' ? 'divided' : 'multiplied'} by ${PP}, so ${f.op === '÷' ? 'multiply' : 'divide'} by ${PP}.`, pic: () => mk({ w: true }) },
+        { text: `Exchange each counter for one ${PP} times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => mk({ w: true, sh }) },
+        { text: `Each counter moves ${pl} to the ${dir}.`, pic: () => mk({ w: true, sh, moved: true }) },
+        { text: 'Count the new counters. That is the start number.', pic: () => mk({ w: true, sh, moved: true, each: true }) }];
+      const see = [{ text: `Draw a place value chart. Write ${f.r}.`, pic: () => sw({ topAt: true }) },
+        { text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: () => sw(LB) },
+        { text: 'Write the digits in their new places.', pic: () => sw(Object.assign({ show: dg, new: dg }, LB)) }];
+      if (mv.zero) see.push({ text: 'Write 0 in each empty box.', pic: () => sw(Object.assign({ show: dg.concat(late), new: late, gold: late }, LB)) });
+      see.push({ text: `Check: does the start ${f.op} ${PP} make ${f.r}?`, pic: () => sw({ top: FB.b, bot: d, show: Object.keys(d).map(Number), new: Object.keys(d).map(Number), boxes: true, sh: -sh, lab: `${f.op} ${PP}` }) });
+      if (quick) return cuMark({ type: 'powers-of-10', make: [], see: [{ text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA }] }, WR);
+      if (more) { make.push(...moreM()); see.push(...moreS()); }
       return out(make, see);
     }
     // the power is missing: how many places did each digit move?
@@ -3521,17 +3665,19 @@
     if (!ka.length || ka.length !== kr.length) return null;
     const sh = Math.max(...kr) - Math.max(...ka); if (![1, 2, 3].includes(Math.abs(sh)) || (sh > 0) !== (f.op === '×') || ka.some(q => da[q] !== dr[q + sh])) return null;
     const lo = Math.min(...ka, ...kr, 0), hi = Math.max(...ka, ...kr, 0); if (hi > 6 || lo < -3 || hi - lo > 7) return null;
-    const make = [{ text: `Make ${f.a} with place value counters: ${p10Parts(da)}.`, pic: () => p10Chart(hi, lo, { cnt: Object.fromEntries(ka.map(q => [q, da[q]])) }) },
-      { text: `Exchange each counter for one 10 times ${sh > 0 ? 'bigger' : 'smaller'}.` },
-      { text: `Is it ${f.r} yet? If not, do it again.` },
-      { text: `Count the exchanges: 1 is ${f.op} 10, 2 is ${f.op} 100, 3 is ${f.op} 1,000.` }];
+    const cn = Object.fromEntries(ka.map(q => [q, da[q]])), F1 = FA[0], mk = o => dpvStack([p10Cn(RH, RL, Object.assign({ cnt: cn, room: true }, o)), p10Eq(F1, '')], { gap: 2 });
+    const make = [{ text: `Make ${f.a} with place value counters: ${p10Parts(da)}.`, pic: () => mk({}) },
+      { text: `Exchange each counter for one 10 times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => mk({ sh: Math.sign(sh), moved: true, hops: 1 }) },
+      { text: `Is it ${f.r} yet? If not, do it again.`, pic: () => mk({ sh, moved: true, hops: Math.abs(sh), each: true }) },
+      { text: `Count the exchanges: 1 is ${f.op} 10, 2 is ${f.op} 100, 3 is ${f.op} 1,000.`, pic: () => mk({ sh, moved: true, hops: Math.abs(sh), num: true }) }];
     const look = /look at the (?:place value )?chart/i.test(t), way = /\bto the\s*(?:[.☐□_]|$)/i.test(tt.replace(/to the\s+(left|right)\b/gi, ''));   // "The digits moved __ places to the __": the way is asked too
-    const pic1 = () => p10Chart(hi, lo, { digits: da, boxes: true, digits2: dr, label: `${f.op} ?` });
+    const all2 = Object.keys(dr).map(Number), pw = o => dpvStack([p10Two(RH, RL, Object.assign({ top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?` }, o)), p10Eq(F1, '')], { gap: 4 });
+    const pic1 = () => pw({ topAt: !look, new: look ? [] : all2 }), pic2 = () => pw({ sh }), pic3 = () => dpvStack([p10Two(RH, RL, { top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?`, sh }), p10Key(f.op, 0), p10Eq(F1, '')], { gap: 4 }), pic4 = () => dpvStack([p10Two(RH, RL, { top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?`, sh }), p10Key(f.op, 0), p10Eq(F1, '')], { gap: 4 });
     const see = way ? [{ text: look ? 'Look at the place value chart.' : `Draw a place value chart. Write ${f.a}, and ${f.r} under it.`, pic: pic1 },
-        { text: 'Which way did each digit move? How many places?' }, { text: `1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.` }]
+        { text: 'Which way did each digit move? How many places?', pic: pic2 }, { text: `1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.`, pic: pic3 }]
       : [{ text: look ? `Look at the place value chart: ${f.a}, and ${f.r} under it.` : `Draw a place value chart. Write ${f.a}, and ${f.r} under it.`, pic: pic1 },
-        { text: `How many places did each digit move to the ${sh > 0 ? 'left' : 'right'}? 1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.` }];
-    if (more) { make.push(...more); see.push(...more); }
+        { text: `How many places did each digit move to the ${sh > 0 ? 'left' : 'right'}? 1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.`, pic: pic4 }];
+    if (more) { make.push(...moreM()); see.push(...moreS()); }
     return out(make, see);
   }
   T.push({ id: 'powers-of-10', match(t, ctx) {
@@ -3551,7 +3697,7 @@
     if (/missing/i.test(t0) && !inv2) return null;
     const facts = [];
     for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${N}\\s*([×÷])\\s*${P}(?![\\d,])\\s*=`, 'g'))) facts.push({ a: m[1], op: m[2], p: m[3] });
-    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${P}\\s*×\\s*${N}(?![\\d,.])\\s*=`, 'g'))) facts.push({ a: m[2], op: '×', p: m[1] });
+    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${P}\\s*×\\s*${N}(?![\\d,.])\\s*=`, 'g'))) facts.push({ a: m[2], op: '×', p: m[1], sw: true });
     if (!facts.length) { const m = new RegExp(`\\b(Multiply|Divide) ${N} by ${P}\\b`, 'i').exec(t); if (m) facts.push({ a: m[2], op: /^m/i.test(m[1]) ? '×' : '÷', p: m[3] }); }
     if (!facts.length) { let m = new RegExp(`\\b${P} times the size of ${N}(?![\\d,])`, 'i').exec(t); if (m) facts.push({ a: m[2], op: '×', p: m[1] });   // "What is 10 times the size of 274?"
       else if ((m = new RegExp(`\\bone-tenth (?:the size )?of ${N}(?![\\d,])`, 'i').exec(t))) facts.push({ a: m[1], op: '÷', p: '10' }); }   // "What is one-tenth the size of 430?"
@@ -3579,26 +3725,29 @@
     const exW = ks.filter(q => d[q]).sort((x, y) => y - x).map(q => `each ${P10_V(q)} for a ${P10_V(q + sh)}`);
     const exS = exW.length > 1 ? `${exW.slice(0, -1).join(', ')} and ${exW[exW.length - 1]}` : exW[0];
     const newCols = []; ks.filter(q => d[q]).forEach(q => { if (!cnt[q + sh]) newCols.push(q + sh); });
-    const mv = p10Move(d, sh);
+    const mv = p10Move(d, sh), FA = facts.map(g => p10Fact(g.a, g.op, g.p, null, { sw: g.sw })), F1 = FA[0], late = p10Late(F1.b), dg = Object.keys(F1.b).map(Number).filter(q => !(mv.zero && late.includes(q)));
+    if (inv2) FA.push(p10Fact(null, inv2.op, inv2.p, inv2.r));
+    const [RH, RL] = p10Rg(FA), WP = p10Write(FA), WR = /whole number/i.test(t) && FA.length === 2 && / ÷ =/.test(t) ? (a, b, o) => p10Both(FA, o) : WP, RET = r => cuMark(r, WR);
+    const mk = o => p10Cn(RH, RL, Object.assign({ cnt, room: true }, o)), LB = { bot: F1.b, boxes: true, sh, low: mv.zero && late.some(q => q >= 0 && q < Math.min(...p10Nz(F1.b))) ? Math.min(...p10Nz(d)) : mv.from, lab: `${f.op} ${PP}` }, sw = o => p10Two(RH, RL, Object.assign({ top: d }, o));
     const more = facts.length > 1 ? `Do the same for ${facts.slice(1).map(g => `${g.a} ${g.op} ${g.p.replace('1000', '1,000')}`).join(' and ')}.` : null;
     // a later fact that needs a 0 the first one did not (2.4 ÷ 100, 8 ÷ 10): its own zero step (second design check, 18 Dec)
     const zMore = facts.length > 1 && !mv.zero && facts.slice(1).some(g => p10Move(p10Dig(g.a), g.op === '×' ? KP[g.p] : -KP[g.p]).zero);
     const by1 = new RegExp(`(?<![\\d.,])${A.replace(/[.]/g, '\\.')}\\s*([×÷])\\s*1(?![\\d,.])\\s*=`).exec(t);   // "123 ÷ 1 =" before the facts
     const intA = !A.includes('.'), lead = /place value chart|on the chart/i.test(t) ? 'Look at the place value chart.' : 'Draw a place value chart.';
-    const chartArrows = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${f.op} ${PP}`, from: mv.from, bx: p10Bx(d, sh) });
-    let see = [{ text: `${lead} Write ${A}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
+    const chartArrows = () => sw(LB);
+    let see = [{ text: `${lead} Write ${A}.`, pic: () => sw({ topAt: true }) },
       { text: `${opV} by ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chartArrows },
-      { text: 'Write the digits in their new places.' }];
+      { text: 'Write the digits in their new places.', pic: () => sw(Object.assign({ show: dg, new: dg }, LB)) }];
     if (/\bchain\b/i.test(t) && k > 1) {   // "Complete the chain" (÷ 10 three times): one step per link (second design check, 18 Dec)
-      const m1 = p10Move(d, Math.sign(sh)), links = [];
-      for (let i = 1; i <= k; i++) links.push({ text: `${i === 1 ? 'First' : 'Then'} ${f.op} 10: each digit moves 1 place to the ${dir}.`, pic: i === 1 ? () => p10Chart(hi, lo, { digits: d, arrows: Math.sign(sh), boxes: true, label: `${f.op} 10`, from: m1.from, bx: p10Bx(d, Math.sign(sh)) }) : undefined });
+      const links = [], s1 = Math.sign(sh);
+      for (let i = 1; i <= k; i++) links.push({ text: `${i === 1 ? 'First' : 'Then'} ${f.op} 10: each digit moves 1 place to the ${dir}.`, pic: () => { const a = p10Sh(d, s1 * (i - 1)), b = p10Sh(d, s1 * i), q = i === k ? [] : Object.keys(b).map(Number); return p10Two(RH, RL, { top: a, bot: b, boxes: true, show: q, new: q, sh: s1, low: Math.min(...p10Nz(a)), lab: `${f.op} 10` }); } });
       see.splice(1, 1, ...links, { text: `${f.op} ${PP} is ${f.op} 10 ${k === 2 ? 'two' : 'three'} times. Each digit moves ${pl} to the ${dir}.`, pic: chartArrows }); }
-    if (mv.zero) see.push({ text: 'Write 0 in each empty box.' });
+    if (mv.zero) see.push({ text: 'Write 0 in each empty box.', pic: () => sw(Object.assign({ show: dg.concat(late), new: late, gold: late }, LB)) });
     let make = [
-      { text: `Make ${A} with place value counters: ${partS}.`, pic: () => p10Chart(hi, lo, { cnt }) },
-      { text: `${opV} by ${PP}. Exchange ${exS}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
-      { text: `Each counter moves ${pl} to the ${dir}.` },
-      { text: 'Count the new counters. What number is it?' }];
+      { text: `Make ${A} with place value counters: ${partS}.`, pic: () => mk({}) },
+      { text: `${opV} by ${PP}. Exchange ${exS}.`, pic: () => mk({ sh }) },
+      { text: `Each counter moves ${pl} to the ${dir}.`, pic: () => mk({ sh, moved: true }) },
+      { text: 'Count the new counters. What number is it?', pic: () => mk({ sh, moved: true, each: true }) }];
     const one = facts.length === 1 && intA;
     // ---- the card's own model (design check, 18 Dec)
     if (/Gattegno/i.test(t)) {   // "Use the Gattegno chart. What is 3 ÷ 10? What is 80 ÷ 100?": find the number, go down 1 row for ÷ 10
@@ -3609,42 +3758,43 @@
       gs.forEach((x, i) => { const ud = x.m > 0 ? 'up' : 'down', n = Math.abs(x.m), rw = n === 1 ? '1 row' : `${n} rows`, GP = x.g.p.replace('1000', '1,000');
         see.push({ text: `${i ? 'Now find' : 'Look at the Gattegno chart. Find'} ${x.g.a}.`, pic: () => p10Gattegno(gh, gl, { ring: [x.q, x.v], hide }) });
         see.push({ text: `${x.g.op} ${GP}: go ${ud} ${rw}, in the same column. What number is in the box?`, pic: () => p10Gattegno(gh, gl, { ring: [x.q, x.v], to: [x.q + x.m, x.v], hide }) }); });
-      if (more) make.push({ text: more });
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(1, 2) };
-      return { type: 'powers-of-10', make, see };
+      if (more) make.push({ text: more, pic: () => dpvStack(FA.slice(1).map(g => p10Sec(g, RH, RL, 1, true)), { gap: 6 }) });
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(1, 2) });
+      return RET({ type: 'powers-of-10', make, see });
     }
     if (one && f.op === '÷' && k <= 2 && nzMin >= k && (k === 1 ? /=\s*tens\b|for tens|how many tens/i : /=\s*hundreds\b|how many hundreds|exchange the thousand/i).test(t)) {   // "220 = tens": count the tens
       const up = Object.keys(cnt).map(Number).filter(q => q > k), unit = P10_W[k][1], pv = P10_V(k);
       if (up.length <= 1 && (!up.length || up[0] - 1 === k)) {
-        make = [{ text: `Make ${A} with place value counters: ${partS}.`, pic: () => p10Chart(hi, lo, { cnt }) }];
-        if (up.length) make.push({ text: /\b1 hundred\s*=\s*(?:[☐□_]\s*)?tens\b/i.test(t) ? `Exchange ${cnt[up[0]] === 1 ? 'the' : 'each'} ${P10_V(up[0])} for ${P10_V(up[0] - 1)}s. How many ${P10_V(up[0] - 1)}s make 1 ${P10_W[up[0]][0]}?` : `Exchange each ${P10_V(up[0])} for ten ${P10_V(up[0] - 1)}s.`, pic: () => p10Chart(hi, lo, { cnt, arrows: -1, only: up, newCols: cnt[up[0] - 1] ? [] : [up[0] - 1] }) });
-        make.push({ text: `Count the ${unit}. How many ${pv}s?` }, { text: `The number of ${unit} is ${A} ÷ ${PP}.` });
-        if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] };
-        return { type: 'powers-of-10', make, see };
+        make = [{ text: `Make ${A} with place value counters: ${partS}.`, pic: () => mk({}) }];
+        if (up.length) make.push({ text: /\b1 hundred\s*=\s*(?:[☐□_]\s*)?tens\b/i.test(t) ? `Exchange ${cnt[up[0]] === 1 ? 'the' : 'each'} ${P10_V(up[0])} for ${P10_V(up[0] - 1)}s. How many ${P10_V(up[0] - 1)}s make 1 ${P10_W[up[0]][0]}?` : `Exchange each ${P10_V(up[0])} for ten ${P10_V(up[0] - 1)}s.`, pic: () => p10Tens(cnt, up[0]) });
+        const nT = +F1.r.replace(/,/g, ''), eT = q => dpvStack([p10Row(nT, pv, k, { num: i => i === nT - 1 ? '?' : i + 1 }), q ? p10Eq(F1, '') : svg(300, 52, '')], { gap: 4 });
+        make.push({ text: `Count the ${unit}. How many ${pv}s?`, pic: () => eT(false) }, { text: `The number of ${unit} is ${A} ÷ ${PP}.`, pic: () => eT(true) });
+        if (quick) return RET({ type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] });
+        return RET({ type: 'powers-of-10', make, see });
       }
     }
     if (one && f.op === '×' && k === 2 && /^[1-9]$/.test(A) && /count the hundreds/i.test(t)) {   // "Count the hundreds. 4 × 100 =": hundred flats
-      make = [{ text: `Take ${A} hundred flat${A === '1' ? '' : 's'}.`, pic: () => p10Flats(+A) }, { text: 'Count them in 100s.' }, { text: `${A} hundred${A === '1' ? '' : 's'} is ${A} × 100. What number is it?` }];
-      see = [{ text: `Draw ${A} square${A === '1' ? '' : 's'}. Write 100 in each.`, pic: () => p10Flats(+A, true) }, { text: 'Count in 100s.' }];
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(0, 1) };
-      return { type: 'powers-of-10', make, see };
+      make = [{ text: `Take ${A} hundred flat${A === '1' ? '' : 's'}.`, pic: () => p10Flats(+A) }, { text: 'Count them in 100s.', pic: () => p10Flats(+A, false, true) }, { text: `${A} hundred${A === '1' ? '' : 's'} is ${A} × 100. What number is it?`, pic: () => dpvStack([p10Flats(+A, false, true), p10Eq(F1, '')]) }];
+      see = [{ text: `Draw ${A} square${A === '1' ? '' : 's'}. Write 100 in each.`, pic: () => p10Flats(+A, true) }, { text: 'Count in 100s.', pic: () => p10Flats(+A, true, true) }];
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(0, 1) });
+      return RET({ type: 'powers-of-10', make, see });
     }
     if (one && f.op === '÷' && k === 1 && /^[1-9]$/.test(A) && /each row is 1 one|1 one is 10 tenths/i.test(t)) {   // "Each row is 1 one. Find 5 ÷ 10.": rows of ten 0.1
       const n = +A, rw = n === 1 ? '1 row' : `${n} rows`;
       make = [{ text: `Make ${rw} of ten 0.1 counters. Each row is 1 one.`, pic: () => p10Tenths(n) },
         { text: 'Divide by 10: share them into 10 equal groups. Each column is 1 group.', pic: () => p10Tenths(n, true) },
-        { text: 'Count the counters in 1 group. How many tenths?' }];
+        { text: 'Count the counters in 1 group. How many tenths?', pic: () => p10Tenths(n, true, false, true) }];
       see = [{ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} of 10 equal parts. Each part is 0.1.`, pic: () => p10Tenths(n, false, true) },
         { text: `Ring 1 part of ${n === 1 ? 'the bar' : 'each bar'}. That is 1 of the 10 groups. How many tenths?`, pic: () => p10Tenths(n, true, true) }];
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(1, 2) };
-      return { type: 'powers-of-10', make, see };
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(1, 2) });
+      return RET({ type: 'powers-of-10', make, see });
     }
-    if (more) { make.push({ text: more }); see.push({ text: more }); if (zMore) { make.push({ text: 'Write 0 in each empty place up to the ones.' }); see.push({ text: 'Write 0 in each empty box.' }); } }
-    if (inv2) { const KQ = KP[inv2.p], s2 = inv2.op === '÷' ? KQ : -KQ, st = [{ text: `Now ☐ ${inv2.op} ${inv2.p.replace('1000', '1,000')} = ${inv2.r}.` }, { text: `Work backwards. ${inv2.op === '÷' ? 'Multiply' : 'Divide'} ${inv2.r} by ${inv2.p.replace('1000', '1,000')}.` }];
-      if (p10Move(p10Dig(inv2.r), s2).zero) st.push({ text: 'Write 0 in each empty box.' }); make.push(...st); see.push(...st); }
+    if (more) { const G = FA.slice(1, facts.length), sec = (st, m) => () => dpvStack(G.map(g => p10Sec(g, RH, RL, st, m, zMore)), { gap: 6 }); make.push({ text: more, pic: sec(1, true) }); see.push({ text: more, pic: sec(1, false) }); if (zMore) { make.push({ text: 'Write 0 in each empty place up to the ones.', pic: sec(2, true) }); see.push({ text: 'Write 0 in each empty box.', pic: sec(2, false) }); } }
+    if (inv2) { const KQ = KP[inv2.p], s2 = inv2.op === '÷' ? KQ : -KQ, st = [{ text: `Now ☐ ${inv2.op} ${inv2.p.replace('1000', '1,000')} = ${inv2.r}.`, st: 0 }, { text: `Work backwards. ${inv2.op === '÷' ? 'Multiply' : 'Divide'} ${inv2.r} by ${inv2.p.replace('1000', '1,000')}.`, st: 1 }], zz = p10Move(p10Dig(inv2.r), s2).zero;
+      if (zz) st.push({ text: 'Write 0 in each empty box.', st: 2 }); const GI = FA[FA.length - 1]; make.push(...st.map(x => ({ text: x.text, pic: () => p10Sec(GI, RH, RL, x.st, true, zz) }))); see.push(...st.map(x => ({ text: x.text, pic: () => p10Sec(GI, RH, RL, x.st, false, zz) }))); }
     if (by1) { const w1 = `First, ${A} ${by1[1]} 1. ${by1[1] === '×' ? 'Multiplying' : 'Dividing'} by 1 does not change a number.`; make.unshift({ text: w1 }); see.unshift({ text: w1 }); }
-    if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] };
-    return { type: 'powers-of-10', make, see };
+    if (quick) return RET({ type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] });
+    return RET({ type: 'powers-of-10', make, see });
   } });
 
 
