@@ -13,7 +13,8 @@
    "Count in 8s, 5 jumps.",
    "The area is 40 square meters."
   ],
-  "answer": "The area is 40 square meters."
+  "answer": "The area is 40 square meters.",
+  "keep": [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 8 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 8 = 40", "Area = 40 square meters"], "size": 32}]]
  },
  "exit-0": {
   "goal": "We find: the numeral for three million, twenty thousand, five hundred three.",

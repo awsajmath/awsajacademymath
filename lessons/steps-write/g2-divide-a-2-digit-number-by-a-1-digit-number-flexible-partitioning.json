@@ -353,7 +353,7 @@
    "70 and 8 are not multiples of 3.",
    "Use 60 and 18. Both are multiples of 3.",
    "60 ÷ 3 = 20 and 18 ÷ 3 = 6.",
-   "20 + 6 = 26.",
+   "Add the 2 answers: 20 + 6.",
    "So circle False. 78 ÷ 3 = 26."
   ],
   "why": "3 × 26 = 78, but 3 × 25 = 75.",
@@ -362,7 +362,8 @@
    "20 + 6 = 26.",
    "78 ÷ 3 is 26."
   ],
-  "answer": "False. 78 ÷ 3 = 26, not 25."
+  "answer": "False. 78 ÷ 3 = 26, not 25.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "{r:60} ÷ 3 = 20", 34], ["eq", "{b:18} ÷ 3 = 6", 34]]}, {"k": "gk", "p": [["eq", "20 + 6 = [?]", 34]]}, {"k": "gk", "p": [["eq", "78 ÷ 3 = [26]", 34], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-3": {
   "goal": "We find: all the good parts of 64 for ÷ 4.",

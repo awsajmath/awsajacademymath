@@ -197,9 +197,9 @@
  "youdo-6": {
   "goal": "We find: the groups of 5, then all the dates.",
   "steps": [
-   "Ali has 2 bags and Sara has 2 bags: 2 + 2 = 4.",
-   "That is 4 equal groups of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
+   "Ali has 2 bags. Sara has 2 bags. 5 dates are in each.",
+   "Put the bags together: 2 + 2.",
+   "Count in 5s. Jump 1 time for each bag.",
    "So there are 4 groups of 5 and 20 dates."
   ],
   "why": "Every bag has 5 dates, and 4 groups of 5 make 20.",
@@ -208,7 +208,8 @@
    "5, 10, 15, 20.",
    "20 dates altogether."
   ],
-  "answer": "There are 4 equal groups of 5. There are 20 dates altogether."
+  "answer": "There are 4 equal groups of 5. There are 20 dates altogether.",
+  "keep": [0, 2, 3, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["5", "10", "15", "20"], "c": ["r", "r", "b", "b"]}], ["t", "4 groups of 5 = 20 dates", "k"]]}]
  },
  "pre-0": {
   "goal": "We decide: are the groups equal?",

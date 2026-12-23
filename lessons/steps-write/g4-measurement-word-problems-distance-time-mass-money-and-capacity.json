@@ -38,7 +38,7 @@
    "Early means before school starts.",
    "Start at 7:15 a.m. Count back.",
    "Jump back 15 minutes to 7:00 a.m.",
-   "Jump back 5 more minutes to 6:55 a.m.",
+   "Jump back 5 more minutes.",
    "So Fatima comes at 6:55 a.m."
   ],
   "why": "From 6:55 a.m. to 7:15 a.m. is 20 minutes.",
@@ -48,7 +48,8 @@
    "Fatima comes at 6:55 a.m."
   ],
   "answer": "Fatima comes at 6:55 a.m.",
-  "note": "Exit answer key is empty; 6:55 a.m. is from the guide."
+  "note": "Exit answer key is empty; 6:55 a.m. is from the guide.",
+  "keep": [{"k": "open", "stops": ["Fatima comes: ?", "school: 7:15"], "jumps": []}, [{"k": "clock", "times": ["7:15"]}], {"k": "open", "stops": ["?", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"]], "at": [0, 5, 20]}, {"k": "open", "stops": ["?", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"], [1, 0, "−5 min"]], "at": [0, 5, 20]}, {"k": "open", "stops": ["6:55", "7:00", "7:15"], "jumps": [[2, 1, "−15 min"], [1, 0, "−5 min"]], "at": [0, 5, 20]}]
  },
  "pre-0": {
   "goal": "We find: 1 kg = ? g.",

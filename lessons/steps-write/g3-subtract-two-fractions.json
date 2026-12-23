@@ -149,7 +149,8 @@
    "Then count up to 20.",
    "QR 13 is left."
   ],
-  "answer": "QR 13"
+  "answer": "QR 13",
+  "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
  },
  "warm-3": {
   "goal": "We find: a factor pair of 20.",

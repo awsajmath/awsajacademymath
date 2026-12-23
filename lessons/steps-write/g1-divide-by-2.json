@@ -343,9 +343,7 @@
   "steps": [
    "We know: Joud has 10 grapes. Mo has 6 grapes.",
    "Put them all together: 10 + 6 = 16.",
-   "A pair is 2. Make groups of 2.",
-   "Count up in 2s to 16: 2, 4, 6, 8, 10, 12, 14, 16.",
-   "Count the jumps: 8.",
+   "A pair is 2. Ring 2 at a time. Count the rings.",
    "So there are 8 pairs."
   ],
   "why": "10 + 6 = 16, and 8 × 2 = 16, so 16 grapes make 8 pairs.",
@@ -354,7 +352,8 @@
    "10 + 6 = 16.",
    "16 ÷ 2 = 8 pairs."
   ],
-  "answer": "There are 8 pairs."
+  "answer": "There are 8 pairs.",
+  "keep": [0, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "10", "r"], [6, "6", "b"]], "top": "16"}]}, 3, {"k": "gk", "p": [["grp", 8, 2, {"k": "ring", "lab": ["1", "2", "3", "4", "5", "6", "7", "8"], "c": ["r", "r", "r", "r", "r", "b", "b", "b"]}]]}]
  },
  "exit-0": {
   "goal": "We find: 16 ÷ 2 = ?",

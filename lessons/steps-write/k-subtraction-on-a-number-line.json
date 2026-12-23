@@ -44,7 +44,9 @@
    "4 − 2 = 2.",
    "Saad has 2 stickers left."
   ],
-  "answer": "4 − 2 = 2. Saad has 2 stickers left."
+  "answer": "4 − 2 = 2. Saad has 2 stickers left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [2, "2", "g"]], "top": "4"}]}, {"k": "eq", "rows": ["4 − 2 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Saad has left.", "k", 26]}, {"k": "story", "nums": ["4", "2"], "q": "Find how many stickers Saad has left."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [2, "?", "o", "d"]], "top": "4"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [2, "?", "o", "d"]], "top": "4"}]}, {"k": "eq", "rows": ["4 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [2, "?", "o", "d"]], "top": "4"}]}, {"k": "eq", "rows": ["4 − 2 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 9 − 3.",

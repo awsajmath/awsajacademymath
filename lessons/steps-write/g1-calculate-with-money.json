@@ -181,7 +181,8 @@
    "2 and 1 is 3.",
    "The total is 38 dh."
   ],
-  "answer": "38 dh"
+  "answer": "38 dh",
+  "keep": [{"k": "col", "op": "+", "rows": ["25", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "38", "heads": true}]
  },
  "youdo-6": {
   "goal": "We find: 20 dh + 15 dh, then what is left of 50 dh.",
@@ -199,7 +200,8 @@
    "Count up to 50 dh.",
    "15 dh is left."
   ],
-  "answer": "35 dh spent; 15 dh left"
+  "answer": "35 dh spent; 15 dh left",
+  "keep": [{"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]], "under": [[0, 1, "35 dh"]]}]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"], [0, 2, "15 dh", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: QR 5 + QR 2 = ?",

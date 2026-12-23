@@ -110,16 +110,18 @@
  "youdo-2": {
   "goal": "We find the missing numbers.",
   "steps": [
-   "65 + ? = 100: add the jumps: 5 + 30 = 35.",
-   "17 + ? = 100: add the jumps: 3 + 80 = 83.",
+   "Start at 65. Jump 5 to 70. Then jump 30 to 100.",
+   "Start at 17. Jump 3 to 20. Then jump 80 to 100.",
+   "Add the 2 jumps for each one.",
    "So 65 + 35 = 100 and 17 + 83 = 100."
   ],
-  "why": "17 and 83 are the 2 parts of 100.",
+  "why": "The 2 jumps together are the missing part of 100.",
   "say": [
    "65 + 35 = 100.",
    "17 + 83 = 100."
   ],
-  "answer": "65 + 35 = 100, 17 + 83 = 100."
+  "answer": "65 + 35 = 100, 17 + 83 = 100.",
+  "keep": [{"k": "open", "stops": ["65", "70", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+5"], [1, 2, "+30"]]}, {"k": "open", "stops": ["17", "20", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+3"], [1, 2, "+80"]]}, {"k": "gk", "p": [["eq", "5 + 30 = [?]", 34], ["eq", "3 + 80 = [?]", 34]]}, {"k": "gk", "p": [["eq", "65 + [35] = 100", 34], ["eq", "17 + [83] = 100", 34]]}]
  },
  "wedo-1": {
   "goal": "We decide: which pairs make 100?",
@@ -137,7 +139,8 @@
    "Tens make 9.",
    "That makes 100."
   ],
-  "answer": "45 + 55 and 61 + 39 make 100. The other 2 pairs make 110."
+  "answer": "45 + 55 and 61 + 39 make 100. The other 2 pairs make 110.",
+  "keep": [{"k": "gk", "p": [["eq", "ones: 10", 34], ["eq", "tens: 9", 34], ["eq", "90 + 10 = 100", 34]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 5, 5, {"lab": "55"}], {"gap": 50}], ["eq", "tens: 9   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 4, 6, {"lab": "46"}], {"gap": 50}], ["eq", "tens: 10   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 1, {"lab": "61"}], ["b10", 0, 3, 9, {"lab": "39"}], {"gap": 50}], ["eq", "tens: 9   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 8, 5, {"lab": "85"}], {"gap": 50}], ["eq", "tens: 10   ones: 10", 30]]}, {"k": "gk", "p": [["tbl", [["Pair", "100?"], ["45 + 55", "Yes"], ["64 + 46", "No"], ["61 + 39", "Yes"], ["25 + 85", "No"]], {"hl": []}]]}]
  },
  "youdo-4": {
   "goal": "We find: 73 + ? = 100.",

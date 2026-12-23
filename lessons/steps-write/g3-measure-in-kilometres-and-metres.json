@@ -180,7 +180,9 @@
    "2,050 is more.",
    "Circle False."
   ],
-  "answer": "Circle False. 2,050 m is longer than 1,750 m."
+  "answer": "Circle False. 2,050 m is longer than 1,750 m.",
+  "keep": [{"k": "gk", "p": [["pw", "2,050 m", ["2,000 m", "50 m"]], ["t", "2 km 50 m"]]}, {"k": "gk", "p": [["pw", "1,750 m", ["1,000 m", "750 m"]], ["t", "1 km 750 m"]]}, {"k": "bar", "rows": [{"parts": [[2050, "2,050 m", "r"]]}, {"parts": [[1750, "1,750 m", "b"]]}]}, {"k": "gk", "p": [["opt", [["True", "dim"], ["False", "now"]]], ["eq", "{r:2,050} m > {b:1,750} m"]]}],
+  "seePics": [-1, -1, -1, -1, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "2 km 50 m = [?] m"], ["eq", "1 km 750 m = [?] m"]]}]
  },
  "youdo-3": {
   "goal": "We decide: >, < or = for each pair.",
@@ -289,7 +291,8 @@
    "Count on from 650.",
    "350 m more."
   ],
-  "answer": "350 m more make 1 km, because 1 km = 1,000 m."
+  "answer": "350 m more make 1 km, because 1 km = 1,000 m.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "1,000 m", "r"]], "top": "1 km"}]}, {"k": "gk", "p": [["nl", 600, 1000, 50, {"j": [[650, 700, "50", 1]], "m": {"650": "r"}, "l": [600, 700, 800, 900], "n": {"1000": "1 km"}}]]}, {"k": "gk", "p": [["nl", 600, 1000, 50, {"j": [[650, 700, "50", 0], [700, 1000, "300", 1]], "m": {"650": "r"}, "l": [600, 700, 800, 900], "n": {"1000": "1 km"}}]]}, {"k": "bar", "rows": [{"parts": [[650, "650 m", "r"], [350, "350 m", "g"]], "top": "1 km = 1,000 m"}]}]
  },
  "warm-0": {
   "goal": "We find: 6 × 9 = ?",

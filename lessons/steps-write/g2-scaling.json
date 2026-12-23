@@ -144,7 +144,7 @@
  "exit-0": {
   "goal": "We find: how many bananas Ebtisam has.",
   "steps": [
-   "Read the story two times.",
+   "Read the story two times. Find the question.",
    "Circle 5 and 6 times.",
    "Draw a bar for Rashid: 5 bananas.",
    "Draw 6 bars the same size for Ebtisam.",
@@ -158,7 +158,8 @@
    "Ebtisam has 30 bananas."
   ],
   "answer": "6 × 5 = 30. Ebtisam has 30 bananas.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["5 bananas", "6 times"], "q": "How many bananas does Ebtisam have?"}, {"k": "story", "nums": ["5 bananas", "6 times"], "q": "How many bananas does Ebtisam have?"}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[5, "5", "b"]]}, {"lab": "Ebtisam", "parts": [[30, "?", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[5, "5", "b"]]}, {"lab": "Ebtisam", "n": [6, 5, "", "r"], "under": [[0, 5, "?"]]}]}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[5, "5", "b"]]}, {"lab": "Ebtisam", "n": [6, 5, "5", "r"], "under": [[0, 5, "?"]]}]}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[5, "5", "b"]]}, {"lab": "Ebtisam", "n": [6, 5, "5", "r"], "under": [[0, 5, "30"]]}]}]
  },
  "youdo-1": {
   "goal": "We find: the length of the blue rope.",

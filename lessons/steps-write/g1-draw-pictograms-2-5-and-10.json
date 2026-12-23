@@ -190,7 +190,7 @@
   "steps": [
    "1 circle = 1 vote: 40 votes need 40 circles.",
    "1 circle = 5 votes: 40 votes need 8 circles.",
-   "20 and 35 work in 5s, too: 4 circles and 7 circles.",
+   "20 and 35 are in the 5s count, too.",
    "So circle 1 circle = 5 votes."
   ],
   "why": "8 circles are quicker to draw and count than 40.",
@@ -199,14 +199,15 @@
    "8 circles is quicker.",
    "1 circle = 5 votes."
   ],
-  "answer": "1 circle = 5 votes is better. There are fewer circles to draw."
+  "answer": "1 circle = 5 votes is better. There are fewer circles to draw.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["grp", 8, 1, {"k": "ring", "t": "5"}], ["opt", [["1 circle = 1 vote", "dim"], ["1 circle = 5 votes", "now"]]]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 1 circle = 1 vote a good key for 40 votes?",
   "steps": [
    "1 circle = 1 vote needs 40 circles. That is too many.",
    "Count in 10s to 40: 10, 20, 30, 40.",
-   "1 circle = 10 votes needs only 4 circles.",
+   "4 jumps of 10 is only 4 circles.",
    "So circle No. A better key is 1 circle = 10 votes."
   ],
   "why": "4 circles are quicker to draw and count than 40.",
@@ -215,14 +216,15 @@
    "Count in 10s to 40.",
    "4 circles is quicker."
   ],
-  "answer": "No. 40 circles is too many. 1 circle = 10 votes needs 4 circles."
+  "answer": "No. 40 circles is too many. 1 circle = 10 votes needs 4 circles.",
+  "keep": [-1, 0, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "4 circles", "k"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "1 circle = 10 votes", "k"], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: how to show 35 when 1 circle = 10.",
   "steps": [
    "Count in 10s: 10, 20, 30. That is 3 circles.",
    "30 to 35 is 5 more.",
-   "5 is half of 10. That is half a circle.",
+   "5 is half of 10.",
    "So circle 3 and a half circles."
   ],
   "why": "3 circles show 30, and half a circle shows 5.",
@@ -231,7 +233,8 @@
    "5 is half of 10.",
    "3 and a half circles."
   ],
-  "answer": "3 and a half circles show 35."
+  "answer": "3 and a half circles show 35.",
+  "keep": [-1, {"k": "line", "lo": 0, "hi": 40, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 35, "+5"]]}, 2, {"k": "frac", "as": "circle", "items": [[1, 1, "10"], [1, 1, "10"], [1, 1, "10"], [1, 2, "5"]]}]
  },
  "ido-0": {
   "goal": "We find: how many circles to draw for each sport.",

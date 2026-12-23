@@ -124,7 +124,8 @@
    "I touch each mark."
   ],
   "answer": "3/4",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "lab": [0.0, 0.25, 0.5, 0.75, 1.0], "fmt": "f4", "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"]], "ring": [0.75]}]
  },
  "wedo-0": {
   "goal": "We find: the fraction over each interval.",
@@ -218,7 +219,8 @@
    "8 intervals, 7 marks.",
    "10 intervals, 9 marks."
   ],
-  "answer": "8 equal intervals: 7 marks. 10 equal intervals: 9 marks."
+  "answer": "8 equal intervals: 7 marks. 10 equal intervals: 9 marks.",
+  "keep": [{"k": "gk", "p": [["t", "2 intervals, 1 mark"], ["nl", 0, 2, 1, {"l": [0], "n": {"2": "1", "1": "mark 1"}}]]}, {"k": "gk", "p": [["t", "8 intervals, 7 marks"], ["nl", 0, 8, 1, {"l": [0], "n": {"8": "1"}}], ["eq", "8 − 1 = {r:7}"]]}, {"k": "gk", "p": [["t", "10 intervals, 9 marks"], ["nl", 0, 10, 1, {"l": [0], "n": {"10": "1"}}], ["eq", "10 − 1 = {r:9}"]]}, {"k": "tab", "head": ["intervals", "marks between"], "rows": [["8", "7"], ["10", "9"]]}]
  },
  "pre-0": {
   "goal": "We find: how many equal parts are in the bar.",

@@ -64,7 +64,9 @@
    "47 − 16 = 31.",
    "Tamim has 31 stickers now."
   ],
-  "answer": "47 − 16 = 31. Tamim has 31 stickers."
+  "answer": "47 − 16 = 31. Tamim has 31 stickers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "31", "g"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = 31"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Tamim has now.", "k", 26]}, {"k": "story", "nums": ["47", "16"], "q": "Find how many stickers Tamim has now."}, {"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}], {"k": "col", "op": "−", "rows": ["47", "16"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 47 − 12 = .",
@@ -82,7 +84,8 @@
    "47 − 12 = 35."
   ],
   "answer": "47 − 12 = 35.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "−", "rows": ["47", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "35", "heads": true}]
  },
  "ido-0": {
   "goal": "We find: 57 − 25 = .",
@@ -99,7 +102,8 @@
    "5 − 2 = 3 tens.",
    "57 − 25 = 32."
   ],
-  "answer": "7 − 5 = 2 ones. 5 − 2 = 3 tens. 57 − 25 = 32."
+  "answer": "7 − 5 = 2 ones. 5 − 2 = 3 tens. 57 − 25 = 32.",
+  "keep": [{"k": "col", "op": "−", "rows": ["57", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "32", "heads": true}]
  },
  "wedo-0": {
   "goal": "We find: 76 − 43 = .",
@@ -116,7 +120,8 @@
    "7 − 4 = 3 tens.",
    "76 − 43 = 33."
   ],
-  "answer": "3 ones and 3 tens are left. 76 − 43 = 33."
+  "answer": "3 ones and 3 tens are left. 76 − 43 = 33.",
+  "keep": [{"k": "col", "op": "−", "rows": ["76", "43"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "33", "heads": true}]
  },
  "wedo-1": {
   "goal": "We find: the missing part, 68 − 47 = .",
@@ -169,7 +174,8 @@
    "4 − 1 = 3 tens.",
    "48 − 11 = 37."
   ],
-  "answer": "48 − 11 = 37."
+  "answer": "48 − 11 = 37.",
+  "keep": [{"k": "col", "op": "−", "rows": ["48", "11"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "37", "heads": true}]
  },
  "youdo-3": {
   "goal": "We find: the whole, 43 + 25 = .",
@@ -254,7 +260,9 @@
    "Step 1: 25 − 11 = 14.",
    "Step 2: 25 + 14 = 39."
   ],
-  "answer": "Tariq has 14. Altogether 39."
+  "answer": "Tariq has 14. Altogether 39.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = 14"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + 14 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "39"}]]}, {"k": "eq", "rows": ["25 + 14 = 39"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons Tariq has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["25", "11"], "q": "Find how many balloons Tariq has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["25", "11"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?", "25 + _ = ?"]}]]
  },
  "pre-1": {
   "goal": "We find: 48 − 7 = ?",
@@ -273,17 +281,18 @@
  "pre-2": {
   "goal": "We find: 58 − 20 = ?",
   "steps": [
-   "Take away the tens: 5 − 2 = 3 tens.",
-   "The ones stay the same: 8.",
+   "Start at 58 on the number line.",
+   "Jump back 2 tens. The ones digit stays 8.",
    "So 58 − 20 = 38."
   ],
   "why": "We only take away tens. The ones do not change.",
   "say": [
-   "Take away the tens.",
+   "Jump back 2 tens.",
    "The ones stay the same.",
    "58 − 20 = 38."
   ],
-  "answer": "58 − 20 = 38."
+  "answer": "58 − 20 = 38.",
+  "keep": [{"k": "gk", "p": [["nl", 28, 68, 10, {"m": {"58": "r"}}], ["eq", "58 − 20 = [?]", 34]]}, 0, {"k": "gk", "p": [["nl", 28, 68, 10, {"m": {"58": "r", "38": "b"}, "j": [[58, 48, "−10", 1], [48, 38, "−10", 1]]}], ["eq", "58 − 20 = [38]", 34]]}]
  },
  "warm-1": {
   "goal": "We find: the number after 69.",
@@ -297,7 +306,8 @@
    "67, 68, 69, 70.",
    "70 comes after 69."
   ],
-  "answer": "70 comes after 69."
+  "answer": "70 comes after 69.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 9, {"lab": "69"}]]}, 1, {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}]]}]
  },
  "youdo-6": {
   "goal": "We find: digits that make 4? − 2? = 23.",

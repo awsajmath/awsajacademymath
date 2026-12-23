@@ -48,19 +48,18 @@
  "ido-0": {
   "goal": "We find: 4 × 100.",
   "steps": [
-   "Write 4 in a place value chart: 4 ones.",
-   "× 100: every digit moves 2 places to the left.",
-   "4 ones become 4 hundreds.",
-   "Write 0 in each empty place up to the ones.",
+   "Draw 4 squares. Write 100 in each.",
+   "4 squares of 100 is 4 × 100.",
+   "Count in 100s, one time for each square.",
    "So 4 × 100 = 400."
   ],
-  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 400 ÷ 100 = 4.",
+  "why": "4 hundreds make 400.",
   "say": [
-   "× 100: 2 places left.",
-   "Write 0 in the ones.",
+   "4 hundreds is 4 × 100.",
    "4 × 100 = 400."
   ],
-  "answer": "4 × 100 = 400."
+  "answer": "4 × 100 = 400.",
+  "keep": [0, {"k": "eq", "rows": ["100 + 100 + 100 + 100", "4 × 100 = ?"]}, {"k": "gk", "p": [["trk", ["100", "200", "300", "?"], {"j": "+100"}]]}, {"k": "gk", "p": [["trk", ["100", "200", "300", "400"], {"j": "+100"}]]}]
  },
  "ido-1": {
   "goal": "We find: 14 × 100.",
@@ -125,7 +124,10 @@
    "Do each one.",
    "200, 800."
   ],
-  "answer": "2 × 100 = 200 and 8 × 100 = 800."
+  "answer": "2 × 100 = 200 and 8 × 100 = 800.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "200"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "8"], ["× 100", "800"]], "move": [0, 1]}, {"k": "eq", "rows": ["2 × 100 = [200]", "8 × 100 = [800]"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "?__"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "2__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "2??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "8"], ["× 100", "?__"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {"H": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {"H": 2}], "gone": {"O": 2}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 8}, {"H": 8}], "gone": {"O": 8}}]
  },
  "exit-0": {
   "goal": "We find: 27 × 100.",
@@ -142,7 +144,8 @@
    "Write 0 in the ones.",
    "27 × 100 = 2,700."
   ],
-  "answer": "27 × 100 = 2,700."
+  "answer": "27 × 100 = 2,700.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["27", ""], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "????"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "27__"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "27??"], "hl": ["T", "O"], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "2,700"], "move": [0, 1], "same": true}]
  },
  "youdo-1": {
   "goal": "We find: 32 × 100.",
@@ -174,7 +177,10 @@
    "Do each one.",
    "900, 1,200."
   ],
-  "answer": "9 × 100 = 900 and 12 × 100 = 1,200."
+  "answer": "9 × 100 = 900 and 12 × 100 = 1,200.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "900"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "12"], ["× 100", "1,200"]], "move": [0, 1]}, {"k": "eq", "rows": ["9 × 100 = [900]", "12 × 100 = [1,200]"]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "?__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "9__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "9??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "12"], ["× 100", "??__"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"H": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"H": 9}], "gone": {"O": 9}, "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 9}], "rows": ["???"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 2}, {"Th": 1, "H": 2}], "gone": {"T": 1, "O": 2}}]
  },
  "ido-2": {
   "goal": "We find: all the ways to find the total crayons.",
@@ -259,7 +265,10 @@
    "6,500 ÷ 100 = 65.",
    "3,000 ÷ 100 = 30."
   ],
-  "answer": "65 and 30."
+  "answer": "65 and 30.",
+  "keep": [{"k": "eq", "rows": ["? × 100 = 6,500", "6,500 ÷ 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "65"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "3000"], ["÷ 100", "30"]], "move": [0, 1]}, {"k": "eq", "rows": ["[65] × 100 = 6,500", "100 × [30] = 3,000"]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "6?"]], "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6?"], ["× 100", "6500"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "3000"], ["÷ 100", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {}]}, {"k": "eq", "rows": ["? × 100 = 6,500", "6,500 ÷ 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 1, "O": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 6, "O": 5}], "gone": {"Th": 6, "H": 5}, "hl": ["T", "O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 5}], "rows": ["??"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3}, {"T": 3}], "gone": {"Th": 3}}]
  },
  "youdo-6": {
   "goal": "We find: Khadija's number.",
@@ -300,7 +309,7 @@
   "steps": [
    "8 boxes of 100: 8 × 100.",
    "× 100: the 8 moves 2 places left.",
-   "Write 0 in each empty place up to the ones: 800.",
+   "The tens and the ones are empty. Write 0 in each.",
    "So there are 800 pencils."
   ],
   "why": "Check: 800 ÷ 100 = 8.",
@@ -309,7 +318,8 @@
    "2 places left.",
    "800 pencils."
   ],
-  "answer": "There are 800 pencils."
+  "answer": "There are 800 pencils.",
+  "keep": [2, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "bar", "rows": [{"n": [8, 100, "100", "r"], "top": "800"}]}]
  },
  "youdo-4": {
   "goal": "We decide: the sign in each circle.",

@@ -106,8 +106,8 @@
   "steps": [
    "Split the top bar into 5 equal parts. Shade 3.",
    "Split each part of the bottom bar into 2: 10 parts.",
-   "Count the parts up to the gold line: 6 tenths.",
-   "So 3/5 = 6/10."
+   "Count the parts on the bottom bar, up to the gold line.",
+   "So it is 6 tenths: 3/5 = 6/10."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
   "say": [
@@ -116,7 +116,8 @@
    "3 fifths = 6 tenths."
   ],
   "answer": "3/5 = 6/10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 1, {"k": "frac", "items": [[3, 5, "3/5", "b"], [6, 10, "6/10", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: 3/5 = ?/15.",
@@ -140,8 +141,8 @@
   "steps": [
    "Split the top bar into 4 equal parts. Shade 1.",
    "Split each part of the bottom bar into 3: 12 parts.",
-   "Count the parts up to the gold line: 3 twelfths.",
-   "So 1/4 = 3/12."
+   "Count the parts on the bottom bar, up to the gold line.",
+   "So it is 3 twelfths: 1/4 = 3/12."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
   "say": [
@@ -150,7 +151,8 @@
    "1 fourth = 3 twelfths."
   ],
   "answer": "1/4 = 3/12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 1, {"k": "frac", "items": [[1, 4, "1/4", "b"], [3, 12, "3/12", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: 2/4 = ?/8 = ?/12.",

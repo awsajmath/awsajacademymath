@@ -268,7 +268,9 @@
    "53,640 + 12,930 = 66,570.",
    "There are 66,570 fans in total."
   ],
-  "answer": "66,570 fans."
+  "answer": "66,570 fans.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "66,570"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = 66,570"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many fans there are in total.", "k", 26]}, {"k": "story", "nums": ["53,640", "12,930"], "q": "Find how many fans there are in total."}, {"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = ?"]}], {"k": "col", "op": "+", "rows": ["53,640", "12,930"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = ?"]}]]
  },
  "pre-1": {
   "goal": "We find: how many tens and ones are in 12 ones.",

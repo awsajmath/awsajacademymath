@@ -260,7 +260,7 @@
    "The line goes from 0 to 10,000.",
    "Half of 10,000 is 5,000.",
    "7,500 is between 5,000 and 10,000.",
-   "5,000 + 2,500 = 7,500, halfway to 10,000.",
+   "5,000 + 2,500 = 7,500. From 7,500 to 10,000 is 2,500 too.",
    "So the midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000."
   ],
   "why": "7,500 is halfway between the midpoint and the end.",
@@ -269,7 +269,8 @@
    "Half of 10,000 is 5,000."
   ],
   "answer": "The midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": "ends"}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "shade": [[5000, 10000, "y"]]}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "jumps": [[5000, 7500, "+2,500"], [7500, 10000, "+2,500"]]}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "pts": [[7500, "7,500", "r"]]}]
  },
  "youdo-1": {
   "goal": "We find: about what number the arrow points to.",

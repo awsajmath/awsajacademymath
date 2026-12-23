@@ -418,7 +418,7 @@
   "goal": "We find: how many counters?",
   "steps": [
    "Count the rows: 3. Each row has 6.",
-   "Add the rows: 6 + 6 + 6 = 18.",
+   "Add the rows: 6 + 6 = 12. Then add 6 more.",
    "3 rows of 6 is 3 × 6.",
    "So there are 18 counters. 6 + 6 + 6 = 18. 3 × 6 = 18."
   ],
@@ -428,7 +428,8 @@
    "6 + 6 + 6 = 18.",
    "3 × 6 = 18."
   ],
-  "answer": "There are 18 counters. 3 × 6 = 18."
+  "answer": "There are 18 counters. 3 × 6 = 18.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "3 rows of 6"}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "hr": [0, 1]}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2], "h": 150}, {"k": "eq", "rows": ["6 + 6 + 6 = 18", "3 × 6 = 18"], "h": 90}]]
  },
  "exit-1": {
   "goal": "We decide: true or false, for each one.",

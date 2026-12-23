@@ -103,7 +103,10 @@
    "It fits the corner.",
    "It is a right angle."
   ],
-  "answer": "The angle is a right angle."
+  "answer": "The angle is a right angle.",
+  "keep": [{"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "the same as the corner", "b", 30]], "crop": [-25.6, -6.0, 245.1, 232.0]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "right angle", "b", 30]], "crop": [-6.0, -6.0, 206.0, 232.0]}],
+  "seePics": [{"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "smaller, the same or bigger?", "r", 30]], "crop": [-57.0, -6.0, 307.9, 232.0]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "acute, right or obtuse?", "r", 30]], "crop": [-30.8, -6.0, 255.6, 232.0]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}]
  },
  "ido-1": {
   "goal": "We decide: the name of the angle.",
@@ -119,7 +122,10 @@
    "It is smaller than a right angle.",
    "It is acute."
   ],
-  "answer": "The angle is acute."
+  "answer": "The angle is acute.",
+  "keep": [{"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "smaller than the corner", "b", 30]], "crop": [-16.5, -6.0, 222.1, 201.6]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "acute", "b", 30]], "crop": [-6.0, -6.0, 201.0, 201.6]}],
+  "seePics": [{"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "smaller, the same or bigger?", "r", 30]], "crop": [-39.3, -6.0, 267.6, 201.6]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "acute, right or obtuse?", "r", 30]], "crop": [-16.5, -6.0, 222.1, 201.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}]
  },
  "ido-2": {
   "goal": "We decide: the name of the angle.",
@@ -135,7 +141,10 @@
    "It is bigger than a right angle.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "bigger than the corner", "b", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "obtuse", "b", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}],
+  "seePics": [{"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "smaller, the same or bigger?", "r", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "acute, right or obtuse?", "r", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}]
  },
  "youdo-0": {
   "goal": "We decide: the name of the angle.",

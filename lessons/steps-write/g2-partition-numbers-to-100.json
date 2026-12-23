@@ -431,25 +431,27 @@
  "youdo-6": {
   "goal": "We find: 62 = 50 + ? and 62 = ? + 32",
   "steps": [
-   "62 = 50 + ?. Count on from 50 to 60: 10.",
-   "Then 60 to 62: 2 more. 10 + 2 = 12.",
-   "62 = ? + 32. Count on from 32 to 62: 30.",
+   "62 is the whole. 50 is one part. Find the other part.",
+   "Count on from 50 to 62. Add the jumps: 10 + 2.",
+   "Now 32 is one part. Find the other part.",
+   "Count on from 32 to 62. Add the jumps: 10 + 10 + 10.",
    "So 62 = 50 + 12 and 62 = 30 + 32."
   ],
   "why": "50 + 12 = 62 and 30 + 32 = 62.",
   "say": [
-   "Whole take away part.",
-   "62 − 50 = 12.",
-   "62 − 32 = 30."
+   "Count on from the part to the whole.",
+   "50 and 12 make 62.",
+   "30 and 32 make 62."
   ],
-  "answer": "The missing numbers are 12 and 30."
+  "answer": "The missing numbers are 12 and 30.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "62 = 50 + [12]", 40], ["eq", "62 = [30] + 32", 40]]}]
  },
  "youdo-7": {
   "goal": "We decide: true or false, for each one.",
   "steps": [
-   "30 + 15 = 45. True.",
-   "20 + 15 = 35, not 45. False.",
-   "35 + 10 = 45. True.",
+   "30 and 15 is 4 tens and 5 ones. Is it 45?",
+   "20 and 15 is 3 tens and 5 ones. Is it 45?",
+   "35 and 10 is 4 tens and 5 ones. Is it 45?",
    "So 45 = 30 + 15 is true. 45 = 20 + 15 is false. 45 = 35 + 10 is true."
   ],
   "why": "20 + 15 is only 35. The other two add to 45.",
@@ -457,7 +459,8 @@
    "I add each one, then check.",
    "20 + 15 = 35, not 45."
   ],
-  "answer": "True, false, true."
+  "answer": "True, false, true.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["45 = 30 + 15", "True"], ["45 = 20 + 15", "False"], ["45 = 35 + 10", "True"]]]]}]
  },
  "youdo-8": {
   "goal": "We find: 45 = 40 + ?, 45 = 30 + ?, 45 = 20 + ?",

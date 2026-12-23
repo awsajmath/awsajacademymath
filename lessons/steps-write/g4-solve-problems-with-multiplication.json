@@ -15,7 +15,8 @@
    "Write 0 in the ones.",
    "100 × 35 = 3,500."
   ],
-  "answer": "100 × 35 = 3,500."
+  "answer": "100 × 35 = 3,500.",
+  "keep": [{"k": "eq", "rows": ["100 × 35 = 35 × 100"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "3,500"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}]
  },
  "warm-1": {
   "goal": "We decide: which numbers are multiples of 4?",

@@ -42,7 +42,8 @@
    "Count in 9s, 6 jumps.",
    "The area is 54 cm²."
   ],
-  "answer": "The area is 54 cm²."
+  "answer": "The area is 54 cm².",
+  "keep": [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 cm", "side": "6 cm"}, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 cm", "side": "6 cm"}, {"k": "eq", "rows": ["9 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 cm", "side": "6 cm"}, {"k": "eq", "rows": ["9 × 6 = 54", "Area = 54 cm²"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 72 ÷ 8 = ?",
@@ -795,5 +796,22 @@
     ["So find how many 24s make 144. Write that number in the ones place.", [{"k": "tab", "rows": [["24", "48", "72", "96", "120", "144"]]}, {"k": "own", "marks": [["t", 186, 30, "3", "b", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "2", "r", 34], ["t", 82, 134, "−", "r", 34], ["line", 108, 160, 212, 160, "n"], ["t", 134, 186, "1", "n", 34], ["t", 186, 186, "4", "n", 34], ["arrow", 256, 104, 256, 164, "b"], ["t", 238, 186, "4", "n", 34], ["t", 238, 30, "?", "r", 34]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the missing number in 6,480 ÷ ☐ = 360.",
+  "steps": [
+   "6,120 ÷ 17 = 360. This means 17 groups of 360 make 6,120.",
+   "6,480 is 360 more than 6,120.",
+   "360 more is 1 more group of 360: 17 + 1.",
+   "So 17 + 1 = 18, and 6,480 ÷ 18 = 360."
+  ],
+  "why": "1 more group of 360 is 360 more. Check: 360 × 18 = 6,480.",
+  "say": [
+   "17 groups make 6,120.",
+   "6,480 is 1 more group.",
+   "It is 18 groups."
+  ],
+  "answer": "6,480 ÷ 18 = 360.",
+  "keep": [{"k": "eq", "rows": ["17 groups of 360 = 6,120", "? groups of 360 = 6,480"], "size": 30}, {"k": "bar", "rows": [{"parts": [[6120, "6,120", "r"], [1500, "360", "b"]], "top": "6,480"}]}, [{"k": "bar", "rows": [{"parts": [[6120, "17 groups", "r"], [1500, "1 group", "b"]], "top": "6,480"}]}, {"k": "eq", "rows": ["17 + 1 = ?"]}], {"k": "eq", "rows": ["6,480 ÷ 18 = 360"]}]
  }
 }

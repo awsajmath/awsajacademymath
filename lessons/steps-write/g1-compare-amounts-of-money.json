@@ -90,7 +90,8 @@
    "QR 3 is 300 dh.",
    "Ali has more."
   ],
-  "answer": "Ali has more."
+  "answer": "Ali has more.",
+  "keep": [-1, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "Sara: 30 dh"}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1"]], ["b10", 1, 0, 0, {"lab": "QR 1 = 100 dh"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "Ali: QR 3 = 300 dh"}]]}, 3, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30 dh"}], ["b10", 3, 0, 0, {"lab": "300 dh"}], {"gap": 60}], ["opt", [["Sara", "dim"], ["Ali", "now"]]]]}]
  },
  "ido-2": {
   "goal": "We find: <, > or = for the two amounts.",
@@ -199,7 +200,8 @@
    "3 tens is less than 5.",
    "35 is less than 53."
   ],
-  "answer": "35 dh < 53 dh."
+  "answer": "35 dh < 53 dh.",
+  "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh"}], ["b10", 0, 5, 3, {"lab": "53 dh"}], {"gap": 60}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "5"], ["5", "3"]], {"hl": 0, "names": ["35 dh", "53 dh"]}], ["eq", "{r:35 dh} < {b:53 dh}"]]}]
  },
  "youdo-5": {
   "goal": "We find: the greatest amount.",
@@ -221,10 +223,10 @@
  "youdo-6": {
   "goal": "We find: who has more, and how much more?",
   "steps": [
-   "Ali: 25 + 25 = 50, and 50 + 10 = 60. Ali has 60 dh.",
-   "Sara: 50 + 5 = 55. Sara has 55 dh.",
-   "60 is more than 55.",
-   "60 − 55 = 5.",
+   "Count Ali's coins: 25, 50, 60. Ali has 60 dh.",
+   "Count Sara's coins: 50, 55. Sara has 55 dh.",
+   "60 is more than 55. Ali has more.",
+   "Count on from 55 to 60. How much more?",
    "So Ali has 5 dh more than Sara."
   ],
   "why": "Count on from 55 to 60: that is 5 more.",
@@ -233,7 +235,8 @@
    "Sara has 55 dh.",
    "Ali has 5 dh more."
   ],
-  "answer": "Ali has 60 dh and Sara has 55 dh. Ali has 5 dh more."
+  "answer": "Ali has 60 dh and Sara has 55 dh. Ali has 5 dh more.",
+  "keep": [{"k": "gk", "p": [["mon", ["c25", "c25", "c10"]], ["nl", 0, 70, 5, {"j": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"]], "l": [0, 25, 50, 60]}]]}, {"k": "gk", "p": [["mon", ["c50", "c5"]], ["nl", 0, 70, 5, {"j": [[0, 50, "+50"], [50, 55, "+5"]], "l": [0, 50, 55]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "?", "e", "d"]]}]}, {"k": "gk", "p": [["nl", 50, 62, 1, {"j": [[55, 60, "?", 1]], "m": {"55": "b", "60": "r"}, "l": [50]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "5", "g"]]}]}]
  },
  "warm-2": {
   "goal": "We find: the next 2 numbers.",

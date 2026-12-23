@@ -174,7 +174,9 @@
    "2 × 9 = 18."
   ],
   "answer": "2 × [3 + 6]; 2 × 9; 18.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "gk", "p": [["t", "2 × [3 + (10 − 4)]", "k", 34], ["t", "10 − 4 = 6", "r", 34]]}, {"k": "gk", "p": [["t", "2 × [3 + (10 − 4)]", "k", 34], ["t", "= 2 × [3 + 6]", "r", 34]]}, {"k": "gk", "p": [["t", "2 × [3 + (10 − 4)]", "k", 34], ["t", "= 2 × [3 + 6]", "k", 34], ["t", "= 2 × 9", "r", 34]]}, {"k": "gk", "p": [["t", "2 × [3 + (10 − 4)]", "k", 34], ["t", "= 2 × [3 + 6]", "k", 34], ["t", "= 2 × 9", "k", 34], ["t", "= ?", "r", 34]]}, {"k": "gk", "p": [["t", "2 × [3 + (10 − 4)]", "k", 34], ["t", "= 2 × [3 + 6]", "k", 34], ["t", "= 2 × 9", "k", 34], ["t", "= 18", "r", 34]]}],
+  "makePics": [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 4}, {"k": "gk", "p": [["grid", 9, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"]]}], ["t", "6 cubes and 3 more", "k", 30]]}, {"k": "grp", "n": 2, "each": 9, "as": "cube"}, [{"k": "grp", "n": 2, "each": 9, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "ido-1": {
   "goal": "We find: {20 − [2 × (3 + 1)]} ÷ 4.",
@@ -193,7 +195,9 @@
    "12 ÷ 4 = 3."
   ],
   "answer": "{20 − [2 × 4]} ÷ 4; {20 − 8} ÷ 4; 12 ÷ 4; 3.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "3 + 1 = 4", "r", 34]]}, {"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "= {20 − [2 × 4]} ÷ 4", "r", 34]]}, {"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "= {20 − [2 × 4]} ÷ 4", "k", 34], ["t", "= {20 − 8} ÷ 4", "r", 34]]}, {"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "= {20 − [2 × 4]} ÷ 4", "k", 34], ["t", "= {20 − 8} ÷ 4", "k", 34], ["t", "= 12 ÷ 4", "r", 34]]}, {"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "= {20 − [2 × 4]} ÷ 4", "k", 34], ["t", "= {20 − 8} ÷ 4", "k", 34], ["t", "= 12 ÷ 4", "k", 34], ["t", "= ?", "r", 34]]}, {"k": "gk", "p": [["t", "{20 − [2 × (3 + 1)]} ÷ 4", "k", 34], ["t", "= {20 − [2 × 4]} ÷ 4", "k", 34], ["t", "= {20 − 8} ÷ 4", "k", 34], ["t", "= 12 ÷ 4", "k", 34], ["t", "= 3", "r", 34]]}],
+  "makePics": [{"k": "gk", "p": [["grid", 4, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"]]}], ["t", "3 cubes and 1 cube", "k", 30]]}, {"k": "grp", "n": 2, "each": 4, "as": "cube"}, {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 8}, {"k": "grp", "n": 4, "each": 3, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 1, "each": 3, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "pre-1": {
   "goal": "We find: (3 + 4) × 2.",
@@ -226,7 +230,9 @@
    "30 − 5 = 25."
   ],
   "answer": "( ) = 10; [ ] = 30; Answer 25.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "[(6 + 4) × 3] − 5", "k", 34], ["t", "6 + 4 = 10", "r", 34]]}, {"k": "tab", "rows": [["10", "?", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(6 + 4) × 3] − 5", "k", 34], ["t", "10 × 3 = 30", "r", 34]]}, {"k": "tab", "rows": [["10", "30", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(6 + 4) × 3] − 5", "k", 34], ["t", "30 − 5 = ?", "r", 34]]}, {"k": "tab", "rows": [["10", "30", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(6 + 4) × 3] − 5", "k", 34], ["t", "30 − 5 = 25", "r", 34]]}, {"k": "tab", "rows": [["10", "30", "25"]], "head": ["( )", "[ ]", "Answer"]}]],
+  "makePics": [{"k": "gk", "p": [["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"]]}], ["t", "6 cubes and 4 cubes", "k", 30]]}, {"k": "grp", "n": 3, "each": 10, "as": "cube"}, {"k": "arr", "r": 3, "c": 10, "as": "cube", "xo": 5}, [{"k": "arr", "r": 5, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "wedo-1": {
   "goal": "We find: 40 ÷ [2 × (7 − 2)].",
@@ -244,7 +250,9 @@
    "40 ÷ 10 = 4."
   ],
   "answer": "( ) = 5; [ ] = 10; Answer 4.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "40 ÷ [2 × (7 − 2)]", "k", 34], ["t", "7 − 2 = 5", "r", 34]]}, {"k": "tab", "rows": [["5", "?", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "40 ÷ [2 × (7 − 2)]", "k", 34], ["t", "2 × 5 = 10", "r", 34]]}, {"k": "tab", "rows": [["5", "10", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "40 ÷ [2 × (7 − 2)]", "k", 34], ["t", "40 ÷ 10 = ?", "r", 34]]}, {"k": "tab", "rows": [["5", "10", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "40 ÷ [2 × (7 − 2)]", "k", 34], ["t", "40 ÷ 10 = 4", "r", 34]]}, {"k": "tab", "rows": [["5", "10", "4"]], "head": ["( )", "[ ]", "Answer"]}]],
+  "makePics": [{"k": "arr", "r": 1, "c": 7, "as": "cube", "xo": 2}, {"k": "grp", "n": 2, "each": 5, "as": "cube"}, {"k": "grp", "n": 10, "each": 4, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 1, "each": 4, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-0": {
   "goal": "We find: (5 + 3) × 2.",
@@ -297,7 +305,9 @@
    "2 × 3 = 6."
   ],
   "answer": "( ) = 9; [ ] = 3; Answer 6.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "2 × [12 − (4 + 5)]", "k", 34], ["t", "4 + 5 = 9", "r", 34]]}, {"k": "tab", "rows": [["9", "?", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "2 × [12 − (4 + 5)]", "k", 34], ["t", "12 − 9 = 3", "r", 34]]}, {"k": "tab", "rows": [["9", "3", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "2 × [12 − (4 + 5)]", "k", 34], ["t", "2 × 3 = ?", "r", 34]]}, {"k": "tab", "rows": [["9", "3", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "2 × [12 − (4 + 5)]", "k", 34], ["t", "2 × 3 = 6", "r", 34]]}, {"k": "tab", "rows": [["9", "3", "6"]], "head": ["( )", "[ ]", "Answer"]}]],
+  "makePics": [{"k": "gk", "p": [["grid", 9, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"]]}], ["t", "4 cubes and 5 cubes", "k", 30]]}, {"k": "arr", "r": 1, "c": 12, "as": "cube", "xo": 9}, {"k": "grp", "n": 2, "each": 3, "as": "cube"}, [{"k": "grp", "n": 2, "each": 3, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-3": {
   "goal": "We find: [(9 − 3) × 5] ÷ 3.",
@@ -315,7 +325,9 @@
    "30 ÷ 3 = 10."
   ],
   "answer": "( ) = 6; [ ] = 30; Answer 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "[(9 − 3) × 5] ÷ 3", "k", 34], ["t", "9 − 3 = 6", "r", 34]]}, {"k": "tab", "rows": [["6", "?", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(9 − 3) × 5] ÷ 3", "k", 34], ["t", "6 × 5 = 30", "r", 34]]}, {"k": "tab", "rows": [["6", "30", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(9 − 3) × 5] ÷ 3", "k", 34], ["t", "30 ÷ 3 = ?", "r", 34]]}, {"k": "tab", "rows": [["6", "30", "?"]], "head": ["( )", "[ ]", "Answer"]}], [{"k": "gk", "p": [["t", "[(9 − 3) × 5] ÷ 3", "k", 34], ["t", "30 ÷ 3 = 10", "r", 34]]}, {"k": "tab", "rows": [["6", "30", "10"]], "head": ["( )", "[ ]", "Answer"]}]],
+  "makePics": [{"k": "arr", "r": 1, "c": 9, "as": "cube", "xo": 3}, {"k": "grp", "n": 5, "each": 6, "as": "cube"}, {"k": "grp", "n": 3, "each": 10, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 1, "each": 10, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-4": {
   "goal": "We find: {50 − [4 × (2 + 3)]} ÷ 3.",
@@ -333,7 +345,9 @@
    "30 ÷ 3 = 10."
   ],
   "answer": "( ) = 5; [ ] = 20; { } = 30; Answer 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "{50 − [4 × (2 + 3)]} ÷ 3", "k", 34], ["t", "2 + 3 = 5", "r", 34]]}, {"k": "tab", "rows": [["5", "?", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{50 − [4 × (2 + 3)]} ÷ 3", "k", 34], ["t", "4 × 5 = 20", "r", 34]]}, {"k": "tab", "rows": [["5", "20", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{50 − [4 × (2 + 3)]} ÷ 3", "k", 34], ["t", "50 − 20 = 30", "r", 34]]}, {"k": "tab", "rows": [["5", "20", "30", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{50 − [4 × (2 + 3)]} ÷ 3", "k", 34], ["t", "30 ÷ 3 = ?", "r", 34]]}, {"k": "tab", "rows": [["5", "20", "30", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{50 − [4 × (2 + 3)]} ÷ 3", "k", 34], ["t", "30 ÷ 3 = 10", "r", 34]]}, {"k": "tab", "rows": [["5", "20", "30", "10"]], "head": ["( )", "[ ]", "{ }", "Answer"]}]],
+  "makePics": [{"k": "gk", "p": [["grid", 5, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"]]}], ["t", "2 cubes and 3 cubes", "k", 30]]}, {"k": "grp", "n": 4, "each": 5, "as": "cube"}, {"k": "arr", "r": 5, "c": 10, "as": "cube", "xo": 20}, {"k": "grp", "n": 3, "each": 10, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 1, "each": 10, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-6": {
   "goal": "We find: {[(3 + 5) × 2] − 6} × 5.",
@@ -351,7 +365,9 @@
    "10 × 5 = 50."
   ],
   "answer": "( ) = 8; [ ] = 16; { } = 10; Answer 50.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "3 + 5 = 8", "r", 34]]}, {"k": "tab", "rows": [["8", "?", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "8 × 2 = 16", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "16 − 6 = 10", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "10 × 5 = ?", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "10 × 5 = 50", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "50"]], "head": ["( )", "[ ]", "{ }", "Answer"]}]],
+  "makePics": [{"k": "gk", "p": [["grid", 8, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"]]}], ["t", "3 cubes and 5 cubes", "k", 30]]}, {"k": "grp", "n": 2, "each": 8, "as": "cube"}, {"k": "arr", "r": 2, "c": 8, "as": "cube", "xo": 6}, {"k": "grp", "n": 5, "each": 10, "as": "cube"}, [{"k": "grp", "n": 5, "each": 10, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "wedo-3": {
   "goal": "We decide: is 3 × [2 + (8 − 6)] equal to 8?",

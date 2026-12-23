@@ -245,7 +245,9 @@
    "25 has 1, 5 and 25.",
    "25 is not prime."
   ],
-  "answer": "The factors of 25 are 1, 5 and 25. No, 25 is not prime."
+  "answer": "The factors of 25 are 1, 5 and 25. No, 25 is not prime.",
+  "keep": [{"k": "tab", "rows": [["1 × 25 = 25", "yes"], ["2 × ? = 25", ""], ["3 × ? = 25", ""], ["4 × ? = 25", ""], ["5 × ? = 25", ""]], "head": ["pair", "works?"], "hr": [0]}, {"k": "tab", "rows": [["1 × 25 = 25", "yes"], ["2 × ☐ = 25", "no"], ["3 × ☐ = 25", "no"], ["4 × ☐ = 25", "no"], ["5 × 5 = 25", "yes"]], "head": ["pair", "works?"], "hr": [4]}, [{"k": "arr", "r": 5, "c": 5}, {"k": "eq", "rows": ["5 × 5 = 25"]}], [{"k": "cards", "items": ["1", "5", "25"]}, {"k": "eq", "rows": ["factors: ?"]}], [{"k": "cards", "items": ["1", "5", "25"]}, {"k": "eq", "rows": ["3 factors: 25 is not prime"]}]],
+  "makePics": [-1, {"k": "arr", "r": 1, "c": 25}, -1, [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}], [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}, {"k": "eq", "rows": ["factors: ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: Talal's prime number from the clues.",

@@ -259,7 +259,8 @@
    "44 tables are needed."
   ],
   "answer": "349 ÷ 8 = 43 r 5. 44 tables are needed.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "tab", "rows": [["answer", "", "", ""], ["349 ÷ 8", "3", "4", "9"]], "head": ["", "H", "T", "O"], "first": true}, {"k": "tab", "rows": [["answer", "", "?", ""], ["349 ÷ 8", "3", "4", "9"]], "head": ["", "H", "T", "O"], "first": true}, {"k": "tab", "rows": [["answer", "", "4", ""], ["349 ÷ 8", "3", "4", "²9"]], "head": ["", "H", "T", "O"], "first": true}, {"k": "tab", "rows": [["answer", "", "4", "3 r 5"], ["349 ÷ 8", "3", "4", "²9"]], "head": ["", "H", "T", "O"], "first": true}, [{"k": "bar", "rows": [{"parts": [[344, "43 full tables", "b"], [60, "5 guests", "y"]]}]}, {"k": "eq", "rows": ["43 + 1 = ?"]}], [{"k": "tab", "rows": [["answer", "", "4", "3 r 5"], ["349 ÷ 8", "3", "4", "²9"]], "head": ["", "H", "T", "O"], "first": true}, {"k": "eq", "rows": ["43 + 1 = 44 tables"]}]]
  },
  "warm-3": {
   "goal": "We find: the perimeter of the rectangle.",

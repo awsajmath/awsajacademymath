@@ -474,9 +474,10 @@
  "youdo-7": {
   "goal": "We decide: which number has 8 tens and 1 one?",
   "steps": [
-   "The tens digit tells the tens. It must be 8.",
-   "The ones digit tells the ones. It must be 1.",
-   "18 has 1 ten. 80 has 0 ones.",
+   "Draw 8 tens and 1 one.",
+   "18 has 1 ten and 8 ones. It does not match.",
+   "Look at 81. How many tens? How many ones?",
+   "80 has 8 tens and 0 ones. It does not match.",
    "So circle b) 81."
   ],
   "why": "81 is 8 tens and 1 one. The tens digit comes first.",
@@ -485,14 +486,15 @@
    "Ones digit 1.",
    "Circle 81."
   ],
-  "answer": "Circle b) 81."
+  "answer": "Circle b) 81.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 0, 8, 1], ["opt", ["a) 18", ["b) 81", "now"], "c) 80"]]]}]
  },
  "youdo-8": {
   "goal": "We decide: True or False for each one.",
   "steps": [
-   "In 64, the 6 is the first digit: 6 tens. True.",
-   "In 40, the 0 is in the ones place: no ones. True.",
-   "3 tens and 5 ones: tens digit 3, ones digit 5. That is 35. False.",
+   "In 64, the 6 is in the tens place: 6 tens.",
+   "In 40, the 0 is in the ones place: no ones.",
+   "3 tens and 5 ones is 35. 53 is 5 tens and 3 ones.",
    "So True, True, False. 3 tens and 5 ones is 35."
   ],
   "why": "The tens digit comes first, then the ones digit.",
@@ -501,7 +503,8 @@
    "Then the ones digit.",
    "True, True, False."
   ],
-  "answer": "True, True, False. 3 tens and 5 ones is 35."
+  "answer": "True, True, False. 3 tens and 5 ones is 35.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["In 64, the 6 is 6 tens.", "True"], ["In 40, the 0 shows no ones.", "True"], ["3 tens and 5 ones is 53.", "False"]]]]}]
  },
  "youdo-9": {
   "goal": "We decide: is 3 ones and 6 tens 63?",

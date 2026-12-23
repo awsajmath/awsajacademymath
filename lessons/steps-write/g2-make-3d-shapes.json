@@ -28,7 +28,8 @@
    "3 tens.",
    "30 dh."
   ],
-  "answer": "30 dh"
+  "answer": "30 dh",
+  "keep": [{"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "5 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "take away 2 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "5 tens − 2 tens = 3 tens"}]]}]
  },
  "exit-0": {
   "goal": "We find: how many straws and clay balls make a square-based pyramid.",

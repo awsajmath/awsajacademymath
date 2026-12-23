@@ -395,7 +395,8 @@
    "8 tens is 80.",
    "73 is between 70 and 80."
   ],
-  "answer": "73 is between 70 and 80."
+  "answer": "73 is between 70 and 80.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 70, 80, 1, {"l": [], "m": {"70": "b", "73": "r", "80": "b"}}]]}]
  },
  "pre-2": {
   "goal": "We find: the multiples of 10.",
@@ -410,6 +411,7 @@
    "40 ends in 0.",
    "300 ends in 0."
   ],
-  "answer": "40 and 300 are multiples of 10."
+  "answer": "40 and 300 are multiples of 10.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "35"], ["", "40"], ["", "300"], ["", "304"]], "hl": ["O"]}, {"k": "cards", "items": [["35", "ends in 5"], "40", "300", ["304", "ends in 4"]], "dim": [0, 3]}, {"k": "cards", "items": ["35", "40", "300", "304"], "now": [1, 2], "dim": [0, 3]}]
  }
 }

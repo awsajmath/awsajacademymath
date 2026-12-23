@@ -48,8 +48,8 @@
   "goal": "We find: the groups, how many in each, and how many altogether.",
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
-   "Count 1 plate: 4 in each group.",
-   "Count in 4s: 4, 8, 12.",
+   "Count 1 plate4 in each group.",
+   "Count in 4s: 4, 8. Then 4 more.",
    "So 3 equal groups of 4. 12 altogether."
   ],
   "why": "The groups are equal, so we can count in 4s to find all.",
@@ -59,7 +59,9 @@
    "12 altogether."
   ],
   "answer": "3 equal groups · 4 in each group · 12 altogether",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "ring": [0], "names": ["4", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", "12"]}, {"k": "eq", "rows": ["3 equal groups of 4", "12 altogether"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", " "]}, {"k": "eq", "rows": ["4, 8, ?"]}], [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", " "]}, {"k": "eq", "rows": ["3 equal groups of 4", "? altogether"], "size": 32}]]
  },
  "youdo-0": {
   "goal": "We find: how many groups, and how many in each.",
@@ -81,8 +83,8 @@
   "goal": "We find: the groups, how many in each, and how many altogether.",
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
-   "Count 1 plate: 5 in each group.",
-   "Count in 5s: 5, 10, 15.",
+   "Count 1 plate5 in each group.",
+   "Count in 5s: 5, 10. Then 5 more.",
    "So 3 equal groups of 5. 15 altogether."
   ],
   "why": "The groups are equal, so we can count in 5s to find all.",
@@ -92,7 +94,9 @@
    "15 altogether."
   ],
   "answer": "3 equal groups of 5 · 15 altogether",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "ring": [0], "names": ["5", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15"]}, {"k": "eq", "rows": ["3 equal groups of 5", "15 altogether"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["3 equal groups of 5", "? altogether"], "size": 32}]]
  },
  "youdo-5": {
   "goal": "We find: how many in 2 equal groups of 5.",

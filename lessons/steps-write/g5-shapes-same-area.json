@@ -40,7 +40,8 @@
    "Count in 3s, 2 jumps.",
    "There are 6 squares."
   ],
-  "answer": "There are 6 squares."
+  "answer": "There are 6 squares.",
+  "keep": [[{"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}, {"k": "eq", "rows": ["3 × 2 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}, {"k": "eq", "rows": ["3 × 2 = 6", "6 squares"], "size": 32}]]
  },
  "wedo-1": {
   "goal": "We find: the shapes with an area of 8 cm².",
@@ -73,7 +74,8 @@
    "Count in 4s, 3 jumps.",
    "The area is 12 cm²."
   ],
-  "answer": "The area is 12 cm²."
+  "answer": "The area is 12 cm².",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["4 × 3 = 12", "Area = 12 cm²"], "size": 32}]]
  },
  "youdo-1": {
   "goal": "We find: the area of the rectangle.",
@@ -89,7 +91,8 @@
    "Count in 6s, 2 jumps.",
    "The area is 12 cm²."
   ],
-  "answer": "The area is 12 cm²."
+  "answer": "The area is 12 cm².",
+  "keep": [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, {"k": "eq", "rows": ["6 × 2 = 12", "Area = 12 cm²"], "size": 32}]]
  },
  "youdo-3": {
   "goal": "We find: the shapes with an area of 10 cm².",
@@ -123,7 +126,8 @@
    "The area is 21 cm²."
   ],
   "answer": "The area is 21 cm².",
-  "note": "The answer key is empty. The answer (21 cm²) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (21 cm²) is worked out from the card's numbers.",
+  "keep": [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, {"k": "eq", "rows": ["7 × 3 = ?"]}], {"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]], "ask": [21]}, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, {"k": "eq", "rows": ["7 × 3 = 21"]}]]
  },
  "youdo-4": {
   "goal": "We find: the area of the shape.",

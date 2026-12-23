@@ -270,9 +270,9 @@
  "youdo-3": {
   "goal": "We find: how much money Ali has now.",
   "steps": [
-   "Ali has QR 1,342.",
-   "He gets QR 500. 500 is 5 hundreds.",
-   "Hundreds: 3 + 5 = 8.",
+   "Ali has QR 1,342. He gets QR 500 more. Put the 2 parts together.",
+   "500 is 5 hundreds. Look at the hundreds.",
+   "Add the hundreds: 3 + 5 = 8. The other digits stay the same.",
    "So 1,342 + 500 = 1,842. Ali has QR 1,842."
   ],
   "why": "Only the hundreds digit changes: 3 hundreds become 8 hundreds.",
@@ -281,15 +281,16 @@
    "1,342 + 500 = 1,842.",
    "Ali has QR 1,842."
   ],
-  "answer": "Ali has QR 1,842."
+  "answer": "Ali has QR 1,842.",
+  "keep": [2, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["?", "8", "?", "?"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "3 + 5 = [8]", 34]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["1", "8", "4", "2"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "1,342 + 500 = [1,842]", 34]]}]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in 6,951 − ? = 6,921 and 1,706 + ? = 1,766.",
   "steps": [
-   "6,951 and 6,921: only the tens change, from 5 to 2.",
-   "5 − 2 = 3, so 3 tens: 30.",
-   "1,706 and 1,766: the tens go from 0 to 6.",
-   "That is 6 tens: 60.",
+   "6,951 is the whole. 6,921 is 1 part. Find the other part.",
+   "Only the tens change. Take 2 tens from 5 tens.",
+   "1,766 is the whole. 1,706 is 1 part. Find the other part.",
+   "Only the tens change. Take 0 tens from 6 tens.",
    "So 6,951 − 30 = 6,921 and 1,706 + 60 = 1,766."
   ],
   "why": "Only the tens digit changes, so the missing numbers are tens.",
@@ -298,7 +299,8 @@
    "6,951 − 30 = 6,921.",
    "1,706 + 60 = 1,766."
   ],
-  "answer": "The missing numbers are 30 and 60."
+  "answer": "The missing numbers are 30 and 60.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["6", "9", "5", "1"], ["6", "9", "2", "1"]], {"hl": 2}], ["eq", "5 tens − 2 tens = [?] tens", 34]]}, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "7", "6", "6"], ["1", "7", "0", "6"]], {"hl": 2}], ["eq", "6 tens − 0 tens = [?] tens", 34]]}, {"k": "gk", "p": [["eq", "6,951 − [30] = 6,921", 38], ["eq", "1,706 + [60] = 1,766", 38]]}]
  },
  "youdo-6": {
   "goal": "We find: 4,958 + 50, and the places that change.",

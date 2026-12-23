@@ -598,7 +598,8 @@
    "1 more ten.",
    "Khalid has 5 tens: 50."
   ],
-  "answer": "Khalid has 5 tens: 50."
+  "answer": "Khalid has 5 tens: 50.",
+  "keep": [{"k": "gk", "p": [["col", ["b10", 0, 4, 0], ["t", "Omar", "k", 24]]]}, 2, 3, [{"k": "gk", "p": [["b10", 0, 5, 0]]}, {"k": "eq", "rows": ["Khalid: 50"]}]]
  },
  "warm-3": {
   "goal": "We find: the number the arrow is on.",

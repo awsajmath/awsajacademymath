@@ -37,7 +37,7 @@
    "Draw a number line. Start at 43.",
    "25 is 2 tens and 5 ones.",
    "Jump on 2 tens: 53, 63.",
-   "Jump on 5 ones: 64, 65, 66, 67, 68.",
+   "Jump on 5 ones from 63. Where do you land?",
    "So 43 + 25 = 68."
   ],
   "why": "We add the tens, then the ones, so each jump has one size.",
@@ -48,7 +48,8 @@
    "43 + 25 = 68."
   ],
   "answer": "43 + 25 = 68.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 50, 60, 70], "ring": [43]}, {"k": "gk", "p": [["b10", 0, 2, 5, {"lab": "25"}]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, ""], [64, 65, ""], [65, 66, ""], [66, 67, ""], [67, 68, ""]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 68], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, ""], [64, 65, ""], [65, 66, ""], [66, 67, ""], [67, 68, ""]], "ring": [68]}]
  },
  "exit-1": {
   "goal": "We find: 86 − 34 = .",
@@ -56,7 +57,7 @@
    "Draw a number line. Start at 86.",
    "34 is 3 tens and 4 ones.",
    "Jump back 3 tens: 76, 66, 56.",
-   "Jump back 4 ones: 55, 54, 53, 52.",
+   "Jump back 4 ones from 56. Where do you land?",
    "So 86 − 34 = 52."
   ],
   "why": "Minus makes the number smaller, so we jump back. Check: 52 + 34 = 86.",
@@ -67,7 +68,8 @@
    "86 − 34 = 52."
   ],
   "answer": "86 − 34 = 52.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [50, 60, 70, 80, 86, 90], "ring": [86]}, {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "34"}]]}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [56, 66, 76, 86, 90], "jumps": [[86, 76, "−10"], [76, 66, "−10"], [66, 56, "−10"]]}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [56, 66, 76, 86, 90], "jumps": [[86, 76, "−10"], [76, 66, "−10"], [66, 56, "−10"], [56, 55, ""], [55, 54, ""], [54, 53, ""], [53, 52, ""]]}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [52, 56, 66, 76, 86, 90], "jumps": [[86, 76, "−10"], [76, 66, "−10"], [66, 56, "−10"], [56, 55, ""], [55, 54, ""], [54, 53, ""], [53, 52, ""]], "ring": [52]}]
  },
  "ido-0": {
   "goal": "We find: 34 + 23 = .",

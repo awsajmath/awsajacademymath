@@ -271,7 +271,7 @@
   "steps": [
    "Count in 3s: 12, 15, 18. 16 is not there.",
    "16 is 5 groups of 3 and 1 left over.",
-   "The last digit does not tell us about 3s.",
+   "6 and 16 both end in 6. The last digit does not tell us about 3s.",
    "So circle No. 16 is not a multiple of 3."
   ],
   "why": "16 makes 5 groups of 3 and 1 left over.",
@@ -280,7 +280,9 @@
    "16 is not there.",
    "1 is left over."
   ],
-  "answer": "No. 16 is 5 groups of 3 and 1 left over."
+  "answer": "No. 16 is 5 groups of 3 and 1 left over.",
+  "keep": [{"k": "gk", "p": [["nl", 9, 21, 1, {"j": [[9, 12, "", 1], [12, 15, "", 1], [15, 18, "", 1], [18, 21, "", 1]], "l": 3, "m": {"16": "r"}}]]}, {"k": "gk", "p": [["cu", [[15, "b"], [1, "r"]], {"per": 3}], ["t", "5 groups of 3 and 1 left over"]]}, {"k": "tab", "head": ["number", "last digit", "left over in 3s"], "rows": [["6", "6", "0"], ["16", "6", "1"]], "hc": [1]}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["t", "16 is not a multiple of 3"]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["cu", [[15, "b"], [1, "r"]], {"per": 3}], ["nl", 0, 21, 1, {"j": [[0, 3, "", 0], [3, 6, "", 0], [6, 9, "", 0], [9, 12, "", 0], [12, 15, "", 0], [15, 18, "", 0], [18, 21, "", 0]], "l": 3, "m": {"16": "r"}}]]}, {"k": "gk", "p": [["eq", "Is 16 a multiple of 3?", 30], ["opt", ["Yes", "No"]]]}]
  },
  "ido-1": {
   "goal": "We find: 19 × 3.",

@@ -190,7 +190,7 @@
    "Draw a bar model. The parts are 23 cm, 17 cm and 12 cm.",
    "The ones 3 and 7 make 10. Add 23 and 17 first.",
    "23 + 17 = 40.",
-   "40 + 12 = 52.",
+   "Add: 40 + 12.",
    "So 23 cm + 17 cm + 12 cm = 52 cm."
   ],
   "why": "Adding numbers that make 10 first gives an easy tens number.",
@@ -200,7 +200,9 @@
    "40 + 12 = 52.",
    "The total is 52 cm."
   ],
-  "answer": "23 + 17 = 40. 40 + 12 = 52. The total length is 52 cm."
+  "answer": "23 + 17 = 40. 40 + 12 = 52. The total length is 52 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 + 17 = ?"]}, {"k": "bar", "rows": [{"parts": [[40, "40 cm", "o"], [12, "12 cm", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "52 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 cm + 17 cm + 12 cm = ? cm"]}]
  },
  "youdo-0": {
   "goal": "We find: 34 cm + 25 cm.",
@@ -216,7 +218,9 @@
    "Ones, then tens.",
    "The total is 59 cm."
   ],
-  "answer": "34 cm + 25 cm = 59 cm."
+  "answer": "34 cm + 25 cm = 59 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]]}]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]], "top": "59 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["34 cm + 25 cm = ? cm"]}]
  },
  "youdo-2": {
   "goal": "We find: the total length of the 2 ribbons.",
@@ -253,7 +257,9 @@
    "100 cm is 1 m.",
    "1 m and 32 cm."
   ],
-  "answer": "85 cm + 47 cm = 132 cm. 132 cm = 1 m and 32 cm."
+  "answer": "85 cm + 47 cm = 132 cm. 132 cm = 1 m and 32 cm.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[85, "85 cm", "r"], [47, "47 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["85", "47"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["85 cm + 47 cm = ? cm", "= ? m and ? cm"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["b10", 0, 8, 5, {"lab": "85"}], ["b10", 0, 4, 7, {"lab": "47"}]]]}, {"k": "gk", "p": [["b10", 0, 8, 5, {"a": [0, 4, 7]}]]}, {"k": "gk", "p": [["b10", 0, 8, 5, {"a": [0, 4, 7], "lab": "?"}]]}]
  },
  "youdo-4": {
   "goal": "We find: 40 mm in cm, then 40 mm + 5 cm.",
@@ -261,7 +267,7 @@
    "The units are different. Change 40 mm to cm first.",
    "10 mm make 1 cm, so 40 mm = 4 cm.",
    "Draw a bar model. The parts are 4 cm and 5 cm.",
-   "4 + 5 = 9.",
+   "Add: 4 + 5.",
    "So 40 mm = 4 cm, and 40 mm + 5 cm = 9 cm."
   ],
   "why": "We can only add lengths in the same unit, so we change mm to cm first.",
@@ -271,7 +277,9 @@
    "4 + 5 = 9.",
    "The total is 9 cm."
   ],
-  "answer": "40 mm = 4 cm. 4 cm + 5 cm = 9 cm."
+  "answer": "40 mm = 4 cm. 4 cm + 5 cm = 9 cm.",
+  "keep": [{"k": "cards", "items": ["40 mm", "5 cm"]}, {"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "lab": "mm", "top": "40 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "lab": "cm", "under": [[0, 3, "4 cm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]]}]}, {"k": "eq", "rows": ["4 + 5 = ?"]}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]], "top": "9 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "lab": "mm", "top": "40 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "lab": "cm", "under": [[0, 3, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 5 = ?"]}, {"k": "eq", "rows": ["4 cm + 5 cm = ? cm"]}]
  },
  "pre-2": {
   "goal": "We find: 53 + 18 = .",
@@ -325,8 +333,8 @@
   "goal": "We find: 60 cm + 50 cm.",
   "steps": [
    "60 + 50 = 110. That is 110 cm.",
-   "100 cm is 1 m. 10 cm is left.",
-   "110 cm is 1 m 10 cm, not 110 m.",
+   "100 cm is 1 m. How many more centimeters are there?",
+   "Read the units in the choices: m or cm.",
    "So circle a) 1 m 10 cm."
   ],
   "why": "110 cm is 100 cm and 10 cm.",
@@ -335,7 +343,8 @@
    "100 cm is 1 m.",
    "1 m 10 cm."
   ],
-  "answer": "The total is 1 m 10 cm. Circle a)."
+  "answer": "The total is 1 m 10 cm. Circle a).",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 cm", "r"], [50, "50 cm", "b"]]]], {"top": "110 cm"}]]}, 1, 2, {"k": "gk", "p": [["bar", [["strips", [[60, "60 cm", "r"], [50, "50 cm", "b"]]], ["1 meter", [[100, "1 m = 100 cm", "y"], [10, "10", "g"]]]]], ["opt", [["a) 1 m 10 cm", "now"], "b) 110 m", "c) 1 m 1 cm", "d) 11 cm"]]]}]
  },
  "youdo-6": {
   "goal": "We decide: is Sara right that 30 mm + 6 cm = 36 cm?",

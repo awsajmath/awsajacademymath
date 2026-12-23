@@ -59,7 +59,8 @@
    "1 dot has no pair.",
    "7 is odd."
   ],
-  "answer": "7 is odd."
+  "answer": "7 is odd.",
+  "keep": [0, {"k": "gk", "p": [["row", ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [3, "b"]], {"per": 4}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 32}]]}]
  },
  "pre-0": {
   "goal": "We find: 10 − 7 = ?",
@@ -171,8 +172,8 @@
   "goal": "We find: 300 + 100 = ?, using 3 + 1 = 4.",
   "steps": [
    "I know 3 + 1 = 4.",
-   "In tens: 30 + 10 = 40.",
-   "In hundreds: 3 hundreds + 1 hundred = 4 hundreds.",
+   "Now each one is 1 hundred: 3 hundreds and 1 hundred.",
+   "Use the fact. How many hundreds are there?",
    "So 300 + 100 = 400."
   ],
   "why": "3 + 1 = 4, so 3 hundreds + 1 hundred = 4 hundreds.",
@@ -181,7 +182,8 @@
    "Same fact, bigger unit.",
    "300 + 100 = 400."
   ],
-  "answer": "300 + 100 is 400."
+  "answer": "300 + 100 is 400.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [1, 0, 0]}], ["eq", "{r:300} + {b:100} = [400]", 34]]}]
  },
  "wedo-1": {
   "goal": "We find: 9 − 2 = ? and 90 − 20 = ?",
@@ -229,7 +231,9 @@
    "400 + 500 = 900.",
    "Khadija has 900 pencils now."
   ],
-  "answer": "Khadija has 900 pencils."
+  "answer": "Khadija has 900 pencils.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[400, "400", "r"], [500, "500", "b"]], "top": "900"}]}, {"k": "eq", "rows": ["400 + 500 = 900"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pencils Khadija has now.", "k", 26]}, {"k": "story", "nums": ["400", "500"], "q": "Find how many pencils Khadija has now."}, {"k": "bar", "rows": [{"parts": [[400, "400", "r"], [500, "500", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[400, "400", "r"], [500, "500", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["400 + 500 = ?"]}], [{"k": "gk", "p": ["b10", 4, 0, 0, {"a": [5, 0, 0]}]}, {"k": "eq", "rows": ["4 hundreds + 5 hundreds = ?"]}], [{"k": "bar", "rows": [{"parts": [[400, "400", "r"], [500, "500", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["400 + 500 = ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: the missing part when the whole is 100 and one part is 70.",
@@ -321,8 +325,8 @@
   "goal": "We find: 80 − 50 = ? and 800 − 500 = ?",
   "steps": [
    "I know 8 − 5 = 3.",
-   "8 tens − 5 tens = 3 tens. That is 30.",
-   "8 hundreds − 5 hundreds = 3 hundreds. That is 300.",
+   "8 tens − 5 tens: how many tens are left?",
+   "8 hundreds − 5 hundreds: how many hundreds are left?",
    "So 80 − 50 = 30 and 800 − 500 = 300."
   ],
   "why": "8 − 5 = 3. Only the unit changes.",
@@ -332,7 +336,8 @@
    "80 − 50 = 30.",
    "800 − 500 = 300."
   ],
-  "answer": "The answers are 30 and 300."
+  "answer": "The answers are 30 and 300.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "80 − 50 = [30]", 34], ["eq", "800 − 500 = [300]", 34]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing parts of 100 and of 90.",

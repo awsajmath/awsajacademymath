@@ -410,7 +410,8 @@
    "two is 2 ones.",
    "Circle 42."
   ],
-  "answer": "Circle b) 42."
+  "answer": "Circle b) 42.",
+  "keep": [{"k": "gk", "p": [["t", "forty", "r"], ["b10", 0, 4, 0]]}, 0, {"k": "gk", "p": [["row", ["col", ["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "2"]], {}]], ["col", ["pv", ["Tens", "Ones"], [["2", "4"]], {"hl": 0}]]]]}, {"k": "gk", "p": [["b10", 0, 4, 2], ["opt", ["a) 402", ["b) 42", "now"], "c) 24"]]]}]
  },
  "youdo-7": {
   "goal": "We decide: which words are spelled the right way?",
@@ -433,8 +434,8 @@
   "goal": "We decide: is 57 written as five-seven?",
   "steps": [
    "57 is 5 tens and 7 ones.",
-   "5 tens is not five. 5 tens is fifty.",
-   "7 ones is seven.",
+   "Find the word for 5 tens. It is not five.",
+   "Find the word for 7 ones.",
    "So circle False. 57 is fifty-seven."
   ],
   "why": "The tens word tells the tens: fifty, not five.",
@@ -443,7 +444,8 @@
    "7 ones is seven.",
    "57 is fifty-seven."
   ],
-  "answer": "False. 57 is fifty-seven."
+  "answer": "False. 57 is fifty-seven.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["t", "57 = fifty-seven", "b", 34], ["opt", ["True", ["False", "now"]]]]}]
  },
  "exit-1": {
   "goal": "We find: ninety-one as a numeral.",
@@ -487,7 +489,8 @@
    "seven, teen.",
    "17 is seventeen."
   ],
-  "answer": "17 in words is seventeen."
+  "answer": "17 in words is seventeen.",
+  "keep": [0, 1, {"k": "gk", "p": [["t", "17", "k", 40], ["opt", ["seven", "sixteen", ["seventeen", "now"], "seventy"]]]}]
  },
  "warm-3": {
   "goal": "We find: the next number when we count in tens.",

@@ -177,7 +177,8 @@
    "The perimeter is 24 cm."
   ],
   "answer": "The perimeter is 24 cm.",
-  "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers. The card's 3 cm and 2 cm labels overlap; the sides are read from the drawing: 7, 3, 3, 2, 4 and 5 cm."
+  "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers. The card's 3 cm and 2 cm labels overlap; the sides are read from the drawing: 7, 3, 3, 2, 4 and 5 cm.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "7 + 3 + 3 = 13", "b", 26]]}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "13 + 2 + 4 = 19", "b", 26]]}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7 L144.9,68.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "19 + 5 = 24", "b", 26]]}]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",

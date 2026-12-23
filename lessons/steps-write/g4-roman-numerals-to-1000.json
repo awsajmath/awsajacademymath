@@ -111,7 +111,9 @@
    "Smaller before bigger: subtract.",
    "DC is 600. CD is 400."
   ],
-  "answer": "DC = 600. CD = 400."
+  "answer": "DC = 600. CD = 400.",
+  "keep": [{"k": "rom", "key": true, "grp": [["D", "500"], ["C", "100"]]}, {"k": "tab", "rows": [["DC", "500 + 100", "?"], ["CD", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["DC", "500 + 100", "?"], ["CD", "500 − 100", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["DC", "500 + 100", "600"], ["CD", "500 − 100", "400"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["DC", "500 + 100", "?"], ["CD", "500 − 100", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["DC", "CD"], ["?", "?"]]}]
  },
  "ido-1": {
   "goal": "We find: 974 in Roman numerals.",
@@ -130,7 +132,9 @@
    "4 is IV.",
    "974 is CMLXXIV."
   ],
-  "answer": "900 = CM. 70 = LXX. 4 = IV. 974 = CMLXXIV."
+  "answer": "900 = CM. 70 = LXX. 4 = IV. 974 = CMLXXIV.",
+  "keep": [0, {"k": "tab", "rows": [["900", "1,000 − 100"], ["70", "50 + 10 + 10"], ["4", "5 − 1"]], "head": ["part", "values"]}, {"k": "tab", "rows": [["900", "1,000 − 100", "M and C", "smaller first"], ["70", "50 + 10 + 10", "L and X", "smaller after"], ["4", "5 − 1", "V and I", "smaller first"]], "head": ["part", "values", "letters", "order"]}, {"k": "tab", "rows": [["900", "1,000 − 100", "M and C", "?"], ["70", "50 + 10 + 10", "L and X", "?"], ["4", "5 − 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "900"], ["?", "70"], ["?", "4"]]}, {"k": "eq", "rows": ["974 = ?"]}], {"k": "rom", "grp": [["CM", "900"], ["LXX", "70"], ["IV", "4"]]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["900", "1,000 − 100", "M and C", "?"], ["70", "50 + 10 + 10", "L and X", "?"], ["4", "5 − 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "900"], ["?", "70"], ["?", "4"]]}, {"k": "eq", "rows": ["974 = ?"]}], {"k": "eq", "rows": ["900 = ?", "70 = ?", "4 = ?", "974 = ?"]}]
  },
  "wedo-0": {
   "goal": "We find: CCL and XC.",
@@ -146,7 +150,9 @@
    "Smaller before bigger: subtract.",
    "CCL is 250. XC is 90."
   ],
-  "answer": "CCL = 250. XC = 90."
+  "answer": "CCL = 250. XC = 90.",
+  "keep": [{"k": "rom", "grp": [["CC", "100 + 100"], ["L", "50"]]}, {"k": "tab", "rows": [["CCL", "100 + 100 + 50", "?"], ["XC", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["CCL", "100 + 100 + 50", "?"], ["XC", "100 − 10", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["CCL", "100 + 100 + 50", "250"], ["XC", "100 − 10", "90"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["CCL", "100 + 100 + 50", "?"], ["XC", "100 − 10", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["CCL", "XC"], ["?", "?"]]}]
  },
  "wedo-1": {
   "goal": "We find: 238 in Roman numerals.",
@@ -163,7 +169,9 @@
    "CC, XXX, VIII.",
    "238 is CCXXXVIII."
   ],
-  "answer": "200 = CC. 30 = XXX. 8 = VIII. 238 = CCXXXVIII."
+  "answer": "200 = CC. 30 = XXX. 8 = VIII. 238 = CCXXXVIII.",
+  "keep": [0, {"k": "tab", "rows": [["200", "100 + 100"], ["30", "10 + 10 + 10"], ["8", "5 + 1 + 1 + 1"]], "head": ["part", "values"]}, {"k": "tab", "rows": [["200", "100 + 100", "C", "?"], ["30", "10 + 10 + 10", "X", "?"], ["8", "5 + 1 + 1 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "200"], ["?", "30"], ["?", "8"]]}, {"k": "eq", "rows": ["238 = ?"]}], {"k": "rom", "grp": [["CC", "200"], ["XXX", "30"], ["VIII", "8"]]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["200", "100 + 100", "C", "?"], ["30", "10 + 10 + 10", "X", "?"], ["8", "5 + 1 + 1 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "200"], ["?", "30"], ["?", "8"]]}, {"k": "eq", "rows": ["238 = ?"]}], {"k": "eq", "rows": ["200 = ?", "30 = ?", "8 = ?", "238 = ?"]}]
  },
  "wedo-3": {
   "goal": "We find: 456 in Roman numerals.",
@@ -181,7 +189,9 @@
    "CD, L, VI.",
    "456 is CDLVI."
   ],
-  "answer": "400 = CD. 50 = L. 6 = VI. 456 = CDLVI."
+  "answer": "400 = CD. 50 = L. 6 = VI. 456 = CDLVI.",
+  "keep": [0, {"k": "tab", "rows": [["400", "500 − 100"], ["50", "50"], ["6", "5 + 1"]], "head": ["part", "values"]}, {"k": "tab", "rows": [["400", "500 − 100", "D and C", "smaller first"], ["50", "50", "L", "1 letter"], ["6", "5 + 1", "V and I", "smaller after"]], "head": ["part", "values", "letters", "order"]}, {"k": "tab", "rows": [["400", "500 − 100", "D and C", "?"], ["50", "50", "L", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "400"], ["?", "50"], ["?", "6"]]}, {"k": "eq", "rows": ["456 = ?"]}], {"k": "rom", "grp": [["CD", "400"], ["L", "50"], ["VI", "6"]]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["400", "500 − 100", "D and C", "?"], ["50", "50", "L", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "400"], ["?", "50"], ["?", "6"]]}, {"k": "eq", "rows": ["456 = ?"]}], {"k": "eq", "rows": ["400 = ?", "50 = ?", "6 = ?", "456 = ?"]}]
  },
  "youdo-0": {
   "goal": "We find: XL and LX.",
@@ -197,7 +207,9 @@
    "Smaller before bigger: subtract.",
    "XL is 40. LX is 60."
   ],
-  "answer": "XL = 40. LX = 60."
+  "answer": "XL = 40. LX = 60.",
+  "keep": [{"k": "rom", "key": true, "grp": [["X", "10"], ["L", "50"]]}, {"k": "tab", "rows": [["XL", "50 − 10", "?"], ["LX", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["XL", "50 − 10", "?"], ["LX", "50 + 10", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["XL", "50 − 10", "40"], ["LX", "50 + 10", "60"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["XL", "50 − 10", "?"], ["LX", "50 + 10", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["XL", "LX"], ["?", "?"]]}]
  },
  "youdo-2": {
   "goal": "We find: DCC and CM.",
@@ -213,7 +225,9 @@
    "Smaller before bigger: subtract.",
    "DCC is 700. CM is 900."
   ],
-  "answer": "DCC = 700. CM = 900."
+  "answer": "DCC = 700. CM = 900.",
+  "keep": [{"k": "tab", "rows": [["DCC", "500 + 100 + 100", "?"], ["CM", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["DCC", "500 + 100 + 100", "?"], ["CM", "1,000 − 100", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["DCC", "500 + 100 + 100", "?"], ["CM", "1,000 − 100", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["DCC", "500 + 100 + 100", "700"], ["CM", "1,000 − 100", "900"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["DCC", "500 + 100 + 100", "?"], ["CM", "1,000 − 100", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["DCC", "CM"], ["?", "?"]]}]
  },
  "youdo-5": {
   "goal": "We decide: CCXL <, > or = CCLX.",
@@ -230,7 +244,9 @@
    "CCLX is 260.",
    "240 is less than 260."
   ],
-  "answer": "CCXL < CCLX (240 < 260)."
+  "answer": "CCXL < CCLX (240 < 260).",
+  "keep": [0, 1, {"k": "eq", "rows": ["CCXL = 200 + 40 = ?", "CCLX = 200 + 60 = ?"]}, {"k": "eq", "rows": ["240 ? 260", "CCXL ? CCLX"]}, {"k": "eq", "rows": ["240 < 260", "CCXL < CCLX"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["CCXL = 200 + 40 = ?", "CCLX = 200 + 60 = ?"]}, {"k": "eq", "rows": ["CCXL ? CCLX"]}]
  },
  "warm-2": {
   "goal": "We find: the size of a right angle.",
@@ -278,54 +294,9 @@
   "pic": {
    "fp": "18k6dl2",
    "see": [
-    [
-     "Find X and V on the key. Read the number under each one.",
-     {
-      "k": "rom",
-      "key": true,
-      "s": "XV"
-     }
-    ],
-    [
-     "Write the value under each symbol. The smaller one, V, comes after X. That means add.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "X",
-        "10"
-       ],
-       [
-        "V",
-        "5"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 values. Circle the total.",
-     [
-      {
-       "k": "rom",
-       "grp": [
-        [
-         "X",
-         "10"
-        ],
-        [
-         "V",
-         "5"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 + 5 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Find X and V on the key. Read the number under each one.", {"k": "rom", "key": true, "s": "XV"}],
+    ["Write the value under each symbol. The smaller one, V, comes after X. That means add.", {"k": "rom", "grp": [["X", "10"], ["V", "5"]]}],
+    ["So add the 2 values. Circle the total.", [{"k": "rom", "grp": [["X", "10"], ["V", "5"]]}, {"k": "eq", "rows": ["10 + 5 = ?"]}]]
    ]
   }
  },
@@ -345,54 +316,9 @@
   "pic": {
    "fp": "19krvai",
    "see": [
-    [
-     "Find I and X on the key. Read the number under each one.",
-     {
-      "k": "rom",
-      "key": true,
-      "s": "IX"
-     }
-    ],
-    [
-     "Write the value under each symbol. The smaller one, I, comes before X. That means take it away.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "I",
-        "1"
-       ],
-       [
-        "X",
-        "10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So start at 10 and take away 1. Circle the number.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 12,
-      "step": 1,
-      "lab": [
-       0,
-       5,
-       10
-      ],
-      "jumps": [
-       [
-        10,
-        9,
-        "− 1"
-       ]
-      ],
-      "ask": [
-       9
-      ]
-     }
-    ]
+    ["Find I and X on the key. Read the number under each one.", {"k": "rom", "key": true, "s": "IX"}],
+    ["Write the value under each symbol. The smaller one, I, comes before X. That means take it away.", {"k": "rom", "grp": [["I", "1"], ["X", "10"]]}],
+    ["So start at 10 and take away 1. Circle the number.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 5, 10], "jumps": [[10, 9, "− 1"]], "ask": [9]}]
    ]
   }
  },
@@ -415,158 +341,16 @@
   "pic": {
    "fp": "b3kn6r",
    "make": [
-    [
-     "Take 9 tens and 9 ones. This is 99.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 9,
-        "O": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Keep the tens and the ones apart. Each part gets its own symbols.",
-     {
-      "k": "grp",
-      "n": 2,
-      "t": [
-       "9 tens",
-       "9 ones"
-      ],
-      "as": "txt",
-      "names": [
-       "90",
-       "9"
-      ]
-     }
-    ],
-    [
-     "Lay out the symbol cards. Put I before C, as Nouf did. I can go only before V or X.",
-     {
-      "k": "rom",
-      "key": true,
-      "s": "IC"
-     }
-    ]
+    ["Take 9 tens and 9 ones. This is 99.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 9, "O": 9}]}],
+    ["Keep the tens and the ones apart. Each part gets its own symbols.", {"k": "grp", "n": 2, "t": ["9 tens", "9 ones"], "as": "txt", "names": ["90", "9"]}],
+    ["Lay out the symbol cards. Put I before C, as Nouf did. I can go only before V or X.", {"k": "rom", "key": true, "s": "IC"}]
    ],
    "see": [
-    [
-     "Split 99 into tens and ones: 90 and 9.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "99",
-        "parts": [
-         [
-          90,
-          "90",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "90 is 10 less than 100. Think: the symbol for 10 goes before the symbol for 100.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 100,
-       "step": 10,
-       "lab": 50,
-       "pts": [
-        [
-         90,
-         null
-        ]
-       ],
-       "jumps": [
-        [
-         100,
-         90,
-         "− 10"
-        ]
-       ],
-       "ring": [
-        90
-       ]
-      },
-      {
-       "k": "rom",
-       "key": true
-      }
-     ]
-    ],
-    [
-     "9 is 1 less than 10. Think: the symbol for 1 goes before the symbol for 10.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 10,
-       "step": 1,
-       "lab": 5,
-       "pts": [
-        [
-         9,
-         null
-        ]
-       ],
-       "jumps": [
-        [
-         10,
-         9,
-         "− 1"
-        ]
-       ],
-       "ring": [
-        9
-       ]
-      },
-      {
-       "k": "rom",
-       "key": true
-      }
-     ]
-    ],
-    [
-     "Look at Nouf's IC. The rule: I goes only before V and X. Is IC allowed?",
-     {
-      "k": "rom",
-      "key": true,
-      "s": "IC"
-     }
-    ],
-    [
-     "So circle True or False. Write the symbols for 90, for 9, then for 99.",
-     [
-      {
-       "k": "eq",
-       "rows": [
-        "90 = ?",
-        "9 = ?",
-        "99 = ?"
-       ],
-       "size": 32
-      },
-      {
-       "k": "rom",
-       "key": true
-      }
-     ]
-    ]
+    ["Split 99 into tens and ones: 90 and 9.", {"k": "bar", "rows": [{"top": "99", "parts": [[90, "90", "o"], [9, "9", "g"]]}]}],
+    ["90 is 10 less than 100. Think: the symbol for 10 goes before the symbol for 100.", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 50, "pts": [[90, null]], "jumps": [[100, 90, "− 10"]], "ring": [90]}, {"k": "rom", "key": true}]],
+    ["9 is 1 less than 10. Think: the symbol for 1 goes before the symbol for 10.", [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 5, "pts": [[9, null]], "jumps": [[10, 9, "− 1"]], "ring": [9]}, {"k": "rom", "key": true}]],
+    ["Look at Nouf's IC. The rule: I goes only before V and X. Is IC allowed?", {"k": "rom", "key": true, "s": "IC"}],
+    ["So circle True or False. Write the symbols for 90, for 9, then for 99.", [{"k": "eq", "rows": ["90 = ?", "9 = ?", "99 = ?"], "size": 32}, {"k": "rom", "key": true}]]
    ]
   }
  },
@@ -589,194 +373,16 @@
   "pic": {
    "fp": "1fhkem3",
    "make": [
-    [
-     "Make 444: 4 hundreds, 4 tens and 4 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 4,
-        "T": 4,
-        "O": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Make 400 a new way. Put 5 hundreds, then take 1 hundred away.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 5,
-        "T": 4,
-        "O": 4
-       }
-      ],
-      "gone": {
-       "H": 1
-      }
-     }
-    ],
-    [
-     "Do the same for 40 and 4: 5 tens take away 1 ten, 5 ones take away 1 one.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 5,
-        "T": 5,
-        "O": 5
-       }
-      ],
-      "gone": {
-       "H": 1,
-       "T": 1,
-       "O": 1
-      }
-     }
-    ]
+    ["Make 444: 4 hundreds, 4 tens and 4 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 4, "O": 4}]}],
+    ["Make 400 a new way. Put 5 hundreds, then take 1 hundred away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 4, "O": 4}], "gone": {"H": 1}}],
+    ["Do the same for 40 and 4: 5 tens take away 1 ten, 5 ones take away 1 one.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5, "O": 5}], "gone": {"H": 1, "T": 1, "O": 1}}]
    ],
    "see": [
-    [
-     "Split 444 into 3 parts: 400, 40 and 4.",
-     {
-      "k": "tab",
-      "head": [
-       "Part",
-       "Think",
-       "Symbols"
-      ],
-      "rows": [
-       [
-        "400",
-        "",
-        ""
-       ],
-       [
-        "40",
-        "",
-        ""
-       ],
-       [
-        "4",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "400 is 100 less than 500. The symbol for 100 goes before the symbol for 500.",
-     [
-      {
-       "k": "tab",
-       "head": [
-        "Part",
-        "Think",
-        "Symbols"
-       ],
-       "rows": [
-        [
-         "400",
-         "500 − 100",
-         "?"
-        ],
-        [
-         "40",
-         "",
-         ""
-        ],
-        [
-         "4",
-         "",
-         ""
-        ]
-       ],
-       "hr": [
-        0
-       ]
-      },
-      {
-       "k": "rom",
-       "key": true
-      }
-     ]
-    ],
-    [
-     "40 is 10 less than 50. 4 is 1 less than 5. Find their symbols the same way.",
-     [
-      {
-       "k": "tab",
-       "head": [
-        "Part",
-        "Think",
-        "Symbols"
-       ],
-       "rows": [
-        [
-         "400",
-         "500 − 100",
-         "?"
-        ],
-        [
-         "40",
-         "50 − 10",
-         "?"
-        ],
-        [
-         "4",
-         "5 − 1",
-         "?"
-        ]
-       ],
-       "hr": [
-        1,
-        2
-       ]
-      },
-      {
-       "k": "rom",
-       "key": true
-      }
-     ]
-    ],
-    [
-     "Look at a). It has the same symbol 4 times. We never do that.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "CCCC",
-        null
-       ],
-       [
-        "XXXX",
-        null
-       ],
-       [
-        "IIII",
-        null
-       ]
-      ]
-     }
-    ],
-    [
-     "So join your 3 parts in order. Circle the one that matches.",
-     {
-      "k": "cards",
-      "items": [
-       "a) CCCCXXXXIIII",
-       "b) CDXLIV",
-       "c) DCLXVI",
-       "d) CDXIV"
-      ],
-      "w": 2
-     }
-    ]
+    ["Split 444 into 3 parts: 400, 40 and 4.", {"k": "tab", "head": ["Part", "Think", "Symbols"], "rows": [["400", "", ""], ["40", "", ""], ["4", "", ""]]}],
+    ["400 is 100 less than 500. The symbol for 100 goes before the symbol for 500.", [{"k": "tab", "head": ["Part", "Think", "Symbols"], "rows": [["400", "500 − 100", "?"], ["40", "", ""], ["4", "", ""]], "hr": [0]}, {"k": "rom", "key": true}]],
+    ["40 is 10 less than 50. 4 is 1 less than 5. Find their symbols the same way.", [{"k": "tab", "head": ["Part", "Think", "Symbols"], "rows": [["400", "500 − 100", "?"], ["40", "50 − 10", "?"], ["4", "5 − 1", "?"]], "hr": [1, 2]}, {"k": "rom", "key": true}]],
+    ["Look at a). It has the same symbol 4 times. We never do that.", {"k": "rom", "grp": [["CCCC", null], ["XXXX", null], ["IIII", null]]}],
+    ["So join your 3 parts in order. Circle the one that matches.", {"k": "cards", "items": ["a) CCCCXXXXIIII", "b) CDXLIV", "c) DCLXVI", "d) CDXIV"], "w": 2}]
    ]
   }
  },
@@ -798,122 +404,15 @@
   "pic": {
    "fp": "1woqe2n",
    "make": [
-    [
-     "CDL: C is before D. Put 5 hundreds and take 1 away. L adds 5 tens. Count.",
-     {
-      "k": "pv",
-      "cols": "Th H T",
-      "cnt": [
-       {
-        "H": 5,
-        "T": 5
-       }
-      ],
-      "gone": {
-       "H": 1
-      }
-     }
-    ],
-    [
-     "LXX: L is 5 tens. Each X is 1 more ten. Count the tens.",
-     {
-      "k": "pv",
-      "cols": "Th H T",
-      "cnt": [
-       {
-        "T": 7
-       }
-      ],
-      "add": {
-       "T": 2
-      }
-     }
-    ],
-    [
-     "MC: M is 1 thousand. C comes after M, and it is smaller. Add 1 hundred.",
-     {
-      "k": "pv",
-      "cols": "Th H T",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 1
-       }
-      ],
-      "add": {
-       "H": 1
-      }
-     }
-    ]
+    ["CDL: C is before D. Put 5 hundreds and take 1 away. L adds 5 tens. Count.", {"k": "pv", "cols": "Th H T", "cnt": [{"H": 5, "T": 5}], "gone": {"H": 1}}],
+    ["LXX: L is 5 tens. Each X is 1 more ten. Count the tens.", {"k": "pv", "cols": "Th H T", "cnt": [{"T": 7}], "add": {"T": 2}}],
+    ["MC: M is 1 thousand. C comes after M, and it is smaller. Add 1 hundred.", {"k": "pv", "cols": "Th H T", "cnt": [{"Th": 1, "H": 1}], "add": {"H": 1}}]
    ],
    "see": [
-    [
-     "CDL: C is smaller and before D. Take it away. L comes after. Add it.",
-     {
-      "k": "rom",
-      "key": true,
-      "grp": [
-       [
-        "CD",
-        "500 − 100"
-       ],
-       [
-        "L",
-        "+ 50"
-       ]
-      ]
-     }
-    ],
-    [
-     "LXX: each X is smaller than L and comes after it. Add them.",
-     {
-      "k": "rom",
-      "key": true,
-      "grp": [
-       [
-        "L",
-        "50"
-       ],
-       [
-        "X",
-        "+ 10"
-       ],
-       [
-        "X",
-        "+ 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "MC: C is smaller than M and comes after it. Do we add 100 or take it away?",
-     {
-      "k": "rom",
-      "key": true,
-      "grp": [
-       [
-        "M",
-        "1,000"
-       ],
-       [
-        "C",
-        "100"
-       ]
-      ]
-     }
-    ],
-    [
-     "So work out each value. Circle True or False.",
-     {
-      "k": "cards",
-      "items": [
-       "CDL = 450",
-       "LXX = 70",
-       "MC = 900"
-      ],
-      "w": 3
-     }
-    ]
+    ["CDL: C is smaller and before D. Take it away. L comes after. Add it.", {"k": "rom", "key": true, "grp": [["CD", "500 − 100"], ["L", "+ 50"]]}],
+    ["LXX: each X is smaller than L and comes after it. Add them.", {"k": "rom", "key": true, "grp": [["L", "50"], ["X", "+ 10"], ["X", "+ 10"]]}],
+    ["MC: C is smaller than M and comes after it. Do we add 100 or take it away?", {"k": "rom", "key": true, "grp": [["M", "1,000"], ["C", "100"]]}],
+    ["So work out each value. Circle True or False.", {"k": "cards", "items": ["CDL = 450", "LXX = 70", "MC = 900"], "w": 3}]
    ]
   }
  },
@@ -935,165 +434,16 @@
   "pic": {
    "fp": "1lhtnvw",
    "make": [
-    [
-     "Make CDLXV: 5 hundreds take away 1 hundred, then 6 tens and 5 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 5,
-        "T": 6,
-        "O": 5
-       }
-      ],
-      "gone": {
-       "H": 1
-      }
-     }
-    ],
-    [
-     "The top row is all the pages. The bottom row is CL, the pages Noor reads.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 4,
-        "T": 6,
-        "O": 5
-       },
-       {
-        "H": 1,
-        "T": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Take away 1 hundred and 5 tens. Count the counters that are left.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 4,
-        "T": 6,
-        "O": 5
-       }
-      ],
-      "gone": {
-       "H": 1,
-       "T": 5
-      }
-     }
-    ]
+    ["Make CDLXV: 5 hundreds take away 1 hundred, then 6 tens and 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 5}], "gone": {"H": 1}}],
+    ["The top row is all the pages. The bottom row is CL, the pages Noor reads.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 5}, {"H": 1, "T": 5}]}],
+    ["Take away 1 hundred and 5 tens. Count the counters that are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 5}], "gone": {"H": 1, "T": 5}}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle CDLXV and CL.",
-     {
-      "k": "story",
-      "nums": [
-       "CDLXV pages",
-       "CL pages"
-      ],
-      "q": "How many pages are left?"
-     }
-    ],
-    [
-     "Read CDLXV in parts. C is before D: take it away. Add the other parts.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "CD",
-        "500 − 100"
-       ],
-       [
-        "LX",
-        "50 + 10"
-       ],
-       [
-        "V",
-        "5"
-       ]
-      ]
-     }
-    ],
-    [
-     "Read CL in parts. L comes after C: add it.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "C",
-        "100"
-       ],
-       [
-        "L",
-        "50"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw a bar for the book. Noor reads one part. The other part is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "pages",
-        "top": "CDLXV",
-        "parts": [
-         [
-          150,
-          "CL read",
-          "g"
-         ],
-         [
-          315,
-          "? left",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write both numbers. Take the read pages away from all the pages.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "pages",
-         "top": "CDLXV",
-         "parts": [
-          [
-           150,
-           "CL read",
-           "g"
-          ],
-          [
-           315,
-           "? left",
-           "o"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "CDLXV − CL = ? − ? = ?"
-       ],
-       "size": 30
-      }
-     ]
-    ]
+    ["Read the story two times. Circle CDLXV and CL.", {"k": "story", "nums": ["CDLXV pages", "CL pages"], "q": "How many pages are left?"}],
+    ["Read CDLXV in parts. C is before D: take it away. Add the other parts.", {"k": "rom", "grp": [["CD", "500 − 100"], ["LX", "50 + 10"], ["V", "5"]]}],
+    ["Read CL in parts. L comes after C: add it.", {"k": "rom", "grp": [["C", "100"], ["L", "50"]]}],
+    ["Draw a bar for the book. Noor reads one part. The other part is left.", {"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}],
+    ["So write both numbers. Take the read pages away from all the pages.", [{"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}, {"k": "eq", "rows": ["CDLXV − CL = ? − ? = ?"], "size": 30}]]
    ]
   }
  },
@@ -1115,97 +465,15 @@
   "pic": {
    "fp": "118m3jc",
    "make": [
-    [
-     "Put down 4 X cards. We never write the same symbol 4 times.",
-     {
-      "k": "cards",
-      "items": [
-       "X",
-       "X",
-       "X",
-       "X"
-      ]
-     }
-    ],
-    [
-     "Put 5 tens. This is 50. It has 1 symbol: L.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Take away tens until 40 is left. How much do you take away?",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 5
-       }
-      ],
-      "gone": {
-       "T": 1
-      }
-     }
-    ]
+    ["Put down 4 X cards. We never write the same symbol 4 times.", {"k": "cards", "items": ["X", "X", "X", "X"]}],
+    ["Put 5 tens. This is 50. It has 1 symbol: L.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5}]}],
+    ["Take away tens until 40 is left. How much do you take away?", {"k": "pv", "cols": "T O", "cnt": [{"T": 5}], "gone": {"T": 1}}]
    ],
    "see": [
-    [
-     "XXXX has the same symbol 4 times. The rule: write a symbol 3 times at most.",
-     {
-      "k": "rom",
-      "s": "XXXX",
-      "vals": true
-     }
-    ],
-    [
-     "Start at 50. Go back to 40. How big is the jump?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 60,
-      "step": 10,
-      "jumps": [
-       [
-        50,
-        40,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "In XL, the smaller symbol X is before L. That means take X away from L.",
-     {
-      "k": "rom",
-      "grp": [
-       [
-        "X",
-        "10"
-       ],
-       [
-        "L",
-        "50"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the missing numbers. Then explain the rule.",
-     {
-      "k": "eq",
-      "rows": [
-       "50 − ? = 40",
-       "XL = ?"
-      ]
-     }
-    ]
+    ["XXXX has the same symbol 4 times. The rule: write a symbol 3 times at most.", {"k": "rom", "s": "XXXX", "vals": true}],
+    ["Start at 50. Go back to 40. How big is the jump?", {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[50, 40, "?"]]}],
+    ["In XL, the smaller symbol X is before L. That means take X away from L.", {"k": "rom", "grp": [["X", "10"], ["L", "50"]]}],
+    ["So write the missing numbers. Then explain the rule.", {"k": "eq", "rows": ["50 − ? = 40", "XL = ?"]}]
    ]
   }
  }

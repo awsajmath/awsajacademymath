@@ -188,7 +188,8 @@
    "Add 1: 501.",
    "It is false."
   ],
-  "answer": "False. QR 5 is 500 dh, so QR 5 and 1 dh = 501 dh."
+  "answer": "False. QR 5 is 500 dh, so QR 5 and 1 dh = 501 dh.",
+  "keep": [{"k": "gk", "p": [["bar", [["QR 5", [[1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"]]]]], ["eq", "QR 5 = 500 dh", 34]]}, {"k": "gk", "p": [["pvc", [100, 10, 1], [5, 0, 1]], ["eq", "500 + 1 = 501", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "0", "1"], ["", "5", "1"]], {"names": ["501", "51"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "0", "1"]], {}], ["eq", "QR 5 and 1 dh = 501 dh", 28], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: QR 3 and 52 dh in dirhams.",
@@ -255,8 +256,7 @@
   "steps": [
    "Crayons: QR 1 and 65 dh is 100 + 65 = 165 dh.",
    "The game is 650 dh. 650 is more than 165.",
-   "650 − 165 = 485.",
-   "485 dh is QR 4 and 85 dh.",
+   "Find the extra part: 650 − 165.",
    "So the game costs 485 dh more (QR 4 and 85 dh)."
   ],
   "why": "165 + 485 = 650.",
@@ -265,7 +265,9 @@
    "The game is 650 dh.",
    "485 dh more."
   ],
-  "answer": "The game costs more: 485 dh more (QR 4 and 85 dh)."
+  "answer": "The game costs more: 485 dh more (QR 4 and 85 dh).",
+  "keep": [{"k": "gk", "p": [["bar", [["crayons", [[100, "QR 1 = 100 dh", "b"], [65, "65 dh", "y"]]]], {"top": "165 dh"}]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "", "e"]]]]]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "?", "e"]]]]], ["eq", "650 − 165 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "485 dh", "e"]]]]], ["eq", "650 − 165 = [485]", 34], ["eq", "485 dh = QR 4 and 85 dh", 28]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "Step 1", "b"]]]]]]}, -1, -1]
  },
  "exit-0": {
   "goal": "We find: QR 2 and 24 dh in dirhams.",

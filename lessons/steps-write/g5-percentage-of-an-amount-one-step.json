@@ -279,8 +279,8 @@
  "exit-0": {
   "goal": "We find: 25% and 10% of 240.",
   "steps": [
-   "25% is 1 of 4 equal parts. Find 25%: 240 ÷ 4 = 60.",
-   "10% is 1 of 10 equal parts. Find 10%: 240 ÷ 10 = 24.",
+   "25% is 1 of 4 equal parts. Find 25%: 240 ÷ 4.",
+   "10% is 1 of 10 equal parts. Find 10%: 240 ÷ 10.",
    "So 25% of 240 = 60. 10% of 240 = 24."
   ],
   "why": "4 parts of 60 and 10 parts of 24 each make 240.",
@@ -290,7 +290,8 @@
    "60 and 24."
   ],
   "answer": "25% of 240 = 60. 10% of 240 = 24.",
-  "note": "Exit answer key is empty; 60 and 24 are worked out (the guide: ÷ 4, ÷ 10)."
+  "note": "Exit answer key is empty; 60 and 24 are worked out (the guide: ÷ 4, ÷ 10).",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "240"}]}, {"k": "eq", "rows": ["25% = 240 ÷ 4"]}], [{"k": "bar", "rows": [{"parts": [[1, "?", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "240"}]}, {"k": "eq", "rows": ["10% = 240 ÷ 10"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "r"], [60, "", "w"], [60, "", "w"], [60, "", "w"]], "top": "240"}, {"parts": [[24, "24", "b"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"], [24, "", "w"]], "top": "240"}]}, {"k": "eq", "rows": ["25% → 60", "10% → 24"], "size": 30}]]
  },
  "exit-1": {
   "goal": "We find: 20% of 380.",

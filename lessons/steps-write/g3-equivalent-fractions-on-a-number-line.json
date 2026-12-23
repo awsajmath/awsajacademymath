@@ -226,9 +226,9 @@
  "youdo-6": {
   "goal": "We find: the missing numerators in 4/3 = ?/9 and ?/3 = 15/9.",
   "steps": [
-   "Lines from 0 to 2. 1 whole = 3/3 = 9/9.",
-   "4/3: go straight across. Count the ninths from 0: 12.",
-   "15/9: go straight across. Count the thirds from 0: 5.",
+   "Draw lines from 0 to 2. 1 whole = 3/3 = 9/9.",
+   "Go straight across from 4/3. Count the ninths from 0.",
+   "Go straight across from 15/9. Count the thirds from 0.",
    "So 4/3 = 12/9 and 5/3 = 15/9."
   ],
   "why": "Fractions at the same point on lines of the same length are equivalent.",
@@ -237,15 +237,16 @@
    "is the same value.",
    "Each third is 3 ninths."
   ],
-  "answer": "4/3 = 12/9 and 5/3 = 15/9."
+  "answer": "4/3 = 12/9 and 5/3 = 15/9.",
+  "keep": [0, 1, 1, [{"k": "line", "lo": 0, "hi": 2, "step": 0.33333333, "lab": [0.0, 1.0, 2.0], "fmt": "f3", "pts": [[1.33333333, "4/3"], [1.66666667, "5/3", "b"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.11111111, "lab": [0.0, 1.0, 2.0], "fmt": "f9", "pts": [[1.33333333, "12/9"], [1.66666667, "15/9", "b"]]}]]
  },
  "youdo-7": {
   "goal": "We find: the missing numerator in 4 3/4 = 4 ?/8.",
   "steps": [
    "Split each fourth into 2 equal parts: 8 eighths in each whole.",
    "Mark 4 3/4. Go straight down.",
-   "Count the eighths after 4: 6.",
-   "So 4 3/4 = 4 6/8."
+   "Count the eighths after 4.",
+   "So there are 6 eighths after 4: 4 3/4 = 4 6/8."
   ],
   "why": "Fractions at the same point on lines of the same length are equivalent.",
   "say": [
@@ -253,7 +254,8 @@
    "is the same value.",
    "4 3/4 = 4 6/8."
   ],
-  "answer": "Each fourth splits into 2 eighths: 4 3/4 = 4 6/8."
+  "answer": "Each fourth splits into 2 eighths: 4 3/4 = 4 6/8.",
+  "keep": [0, 1, [{"k": "line", "lo": 4, "hi": 5, "step": 0.25, "lab": [4.0, 5.0], "fmt": "f4", "pts": [[4.75, "4 3/4"]]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.125, "lab": [4.0, 5.0], "fmt": "f8", "jumps": [[4.0, 4.125], [4.125, 4.25], [4.25, 4.375], [4.375, 4.5], [4.5, 4.625], [4.625, 4.75]], "pts": [[4.75, "?"]]}], [{"k": "line", "lo": 4, "hi": 5, "step": 0.25, "lab": [4.0, 5.0], "fmt": "f4", "pts": [[4.75, "4 3/4"]]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.125, "lab": [4.0, 5.0], "fmt": "f8", "jumps": [[4.0, 4.125], [4.125, 4.25], [4.25, 4.375], [4.375, 4.5], [4.5, 4.625], [4.625, 4.75]], "pts": [[4.75, "4 6/8"]]}]]
  },
  "warm-3": {
   "goal": "We find: 648 + 275.",

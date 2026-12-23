@@ -12,7 +12,8 @@
    "Count in 4s, 2 jumps.",
    "The area is 8 square units."
   ],
-  "answer": "The area is 8 square units."
+  "answer": "The area is 8 square units.",
+  "keep": [[{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = 8", "Area = 8 square units"], "size": 32}]]
  },
  "ido-0": {
   "goal": "We find: the area of the shape.",

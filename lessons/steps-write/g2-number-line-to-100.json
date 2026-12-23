@@ -229,9 +229,8 @@
   "steps": [
    "The line starts at 0. It ends at 50.",
    "Count the intervals: 5.",
-   "50 ÷ 5 = 10.",
-   "Count up in 10s: 10, 20, 30, 40.",
-   "So each interval is worth 10. It counts up in 10s."
+   "5 equal intervals share 50: 50 ÷ 5.",
+   "So 50 ÷ 5 = 10. Each interval is worth 10. It counts up in 10s."
   ],
   "why": "5 intervals share 50, so each one is 10.",
   "say": [
@@ -239,7 +238,8 @@
    "50 ÷ 5 = 10."
   ],
   "answer": "Each interval is worth 10. It counts up in 10s.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": "ends", "ring": [0, 50]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": "ends", "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": "ends", "jumps": [[0, 10, "?"], [10, 20, "?"], [20, 30, "?"], [30, 40, "?"], [40, 50, "?"]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": [0, 10, 20, 30, 40, 50], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}]
  },
  "youdo-3": {
   "goal": "We find: what each interval is worth, and the numbers the arrows point to.",

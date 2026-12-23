@@ -120,7 +120,8 @@
    "It is worth 0.07."
   ],
   "answer": "The 7 in 3.07 is worth 0.07 (7 hundredths).",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["3.07"]}, {"k": "pv", "cols": "O . t h", "rows": ["3.07"], "hl": ["h"], "ring": [[0, "h"]]}, {"k": "pv", "cols": "O . t h", "rows": ["3.07", "0.0?"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["3.07", "0.07"], "hl": ["h"]}]
  },
  "youdo-2": {
   "goal": "We find: each set of counts as a decimal.",

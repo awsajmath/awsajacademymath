@@ -420,7 +420,8 @@
    "Count in 7s, 5 jumps.",
    "The area is 35 square cm."
   ],
-  "answer": "The area is 35 square cm."
+  "answer": "The area is 35 square cm.",
+  "keep": [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = 35", "Area = 35 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 8 = ?",

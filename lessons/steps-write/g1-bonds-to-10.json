@@ -325,8 +325,8 @@
   "goal": "We find: 2 + ? = 10",
   "steps": [
    "The frame has 2 counters.",
-   "Draw counters in the empty squares.",
-   "Count them: 8.",
+   "The empty squares are the other part.",
+   "Draw 1 counter in each empty square. Count them.",
    "So 2 + 8 = 10."
   ],
   "why": "2 and 8 fill the ten frame.",
@@ -335,7 +335,8 @@
    "One part is 2.",
    "2 + 8 = 10."
   ],
-  "answer": "The other part is 8."
+  "answer": "The other part is 8.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tf", 2, 8], ["eq", "2 + [8] = 10"]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false, for each one.",

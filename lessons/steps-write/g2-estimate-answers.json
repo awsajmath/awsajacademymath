@@ -99,11 +99,11 @@
  "ido-1": {
   "goal": "We decide: is 327 sensible for 547 − 22?",
   "steps": [
-   "547 is close to 550. 22 is close to 20.",
+   "547 is between 540 and 550. It is close to 550.",
+   "22 is between 20 and 30. It is close to 20.",
    "Estimate: 550 − 20 = 530.",
-   "327 is far from 530.",
-   "The exact answer is 547 − 22 = 525. Reem took away 220, not 22.",
-   "So circle No. 327 is not sensible."
+   "Mark 327 and 530. They are far apart.",
+   "So circle No. 327 is not sensible. The exact answer is 547 − 22 = 525."
   ],
   "why": "The answer must be close to 530.",
   "say": [
@@ -111,7 +111,8 @@
    "327 is far from 530.",
    "It is not sensible."
   ],
-  "answer": "No. 550 − 20 = 530, and 327 is far from 530."
+  "answer": "No. 550 − 20 = 530, and 327 is far from 530.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "550 − 20 = 530", 34]]}, {"k": "gk", "p": [["nl", 300, 600, 50, {"m": {"327": "r", "530": "b"}, "l": [400, 600]}], ["t", "Reem 327, estimate 530"]]}, {"k": "gk", "p": [["eq", "547 − 22 = 525", 34], ["opt", ["Yes", ["No", "now"]]]]}]
  },
  "wedo-0": {
   "goal": "We find: an estimate for 604 + 38.",

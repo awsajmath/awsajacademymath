@@ -198,7 +198,8 @@
    "It could be 31.8.",
    "It could be 32.3."
   ],
-  "answer": "It could be 31.8 and 32.3 (any 2 from 31.5 to 32.4)."
+  "answer": "It could be 31.8 and 32.3 (any 2 from 31.5 to 32.4).",
+  "keep": [{"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 31.5, 32, 33], "pts": [[31.5, "", "r"]], "jumps": [[31.5, 32, "up"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 32, 32.5, 33], "pts": [[32.5, "", "r"]], "jumps": [[32.5, 33, "up"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 31.5, 32, 32.4, 33], "shade": [[31.5, 32.4, "g"]], "pts": [[31.5, "", "g"], [32.4, "", "g"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 32, 33], "shade": [[31.5, 32.4, "g"]], "pts": [[31.8, "31.8", "r"], [32.3, "32.3", "r"]]}]
  },
  "exit-0": {
   "goal": "We find: each number rounded to the nearest whole number.",
