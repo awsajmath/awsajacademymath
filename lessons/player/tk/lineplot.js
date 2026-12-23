@@ -82,6 +82,7 @@
     for (let k = 0; k <= N; k++) { const t = fr(D.a * D.den + k, D.den, rr), m = t.match(/^(?:(\d+) )?(\d+)\/(\d+)$/), hot = D.hot === k, x = X(k), y = Y1 + 34, c = hot || D.col && D.col[k] && D.cnt[k] ? '#c8620f' : ''; g += `<line x1="${x.toFixed(1)}" y1="${B - 8}" x2="${x.toFixed(1)}" y2="${B + 8}" stroke="#1d2733" stroke-width="3"/>`; if (N > 24 && m && k % 2) continue; const cc = D.col && D.col[k] === 'g' ? '#1e8a4c' : c; if (hot) g += `<rect data-hot="1" x="${(x - Math.min(G * 0.46, 34)).toFixed(1)}" y="${Y1 + 10}" width="${Math.min(G * 0.92, 68).toFixed(1)}" height="50" rx="8" fill="#ffe3c7" stroke="#c8620f" stroke-width="3"/>`;
       if (!m) g += txt(x, y, t, fs + 2, cc); else { const f2 = Math.min(22, m[1] ? G * 0.36 : G * 0.46), wx = m[1] ? f2 * 0.42 : 0; if (m[1]) g += txt(x - f2 * 0.5, y, m[1], f2 * 1.15, cc); g += txt(x + wx, y - 12, m[2], f2, cc) + txt(x + wx, y + 13, m[3], f2, cc) + `<line x1="${(x + wx - f2 * 0.42).toFixed(1)}" y1="${y}" x2="${(x + wx + f2 * 0.42).toFixed(1)}" y2="${y}" stroke="${cc || '#1d2733'}" stroke-width="2.5"/>`; } }
     if (D.title) g += txt(DW / 2, Y1 + 74, D.title, Math.min(22, (DW - 40) / (D.title.length * 0.56)));
+    ctx._cells = { num: k => N > 24 && k % 2 && D.den > 1 ? null : [X(k) - G / 2, Y1 + 8, G, 56], stack: (k, m) => { const h = Math.max(m || 0, D.cnt[k] || 0) * st + 8, w = Math.min(G * 0.96, 84); return [X(k) - w / 2, B - 10 - h, w, h + 6]; } };
     dq().put(ctx, `<svg viewBox="0 0 ${DW} ${H.toFixed(1)}" xmlns="${NS}" role="img" aria-label="Line plot">${g}${foot(D, DW, H)}</svg>`, DW, H);
   }
   // a step's moves: new X marks drop onto their number, counting numbers come in one at a time, the gap is drawn along the line
@@ -237,5 +238,20 @@
       HELPBTN],
     valTxt, modes,
   };
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the number on the line, tap the tallest stack, put the Xs in by tapping */
+  const AT = window.AwsajDataTap;
+  if (AT) AT.tool(def, c => {
+    const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), g = () => c.ctx._cells, N = Math.round((D.z - D.a) * D.den), all = Array.from({ length: N + 1 }, (_, k) => k), nc = AT.fresh(D.col, P.col), ks = all.filter(k => D.cnt[k]);
+    const nums = () => all.filter(k => g().num(k)).map(k => ({ id: k, r: g().num(k) })), stacks = () => ks.map(k => ({ id: k, r: g().stack(k) }));
+    if (/^(\d\. )?(Now )?Find .* on the line/i.test(say) || /^2\. Now find/.test(say)) { const k = D.hot != null ? D.hot : D.cut != null ? D.cut : nc.length === 1 ? +nc[0] : null; if (k != null) return { ask: `${S.slice(0, /^\d\.$/.test(AT.plain(S[0])) ? 2 : 1).join(' ')} Tap it.`, cand: nums, ans: [k], hint: 'Read the numbers under the line.' }; }
+    if (kind === 'draw' && i && i < n - 1) { const h = Object.keys(D.cnt).filter(k => !(P.cnt || {})[k]), k = h[0], X = D.cnt[k]; if (!k || c.m > 1 || X > 8) return false; const b = JSON.parse(JSON.stringify(P)); delete b.num; delete b.col; return { ask: `${S[0]} Tap above it to draw ${X === 1 ? '1 X' : X + ' Xs'}.`, dm: b, add: { to: X, max: X + 2, set: (E, m) => { E.cnt = Object.assign({}, E.cnt); if (m) E.cnt[k] = m; else delete E.cnt[k]; }, at: () => g().stack(+k, Math.max(3, X)) } }; }
+    { const m = say.match(/^(\d\. )?Count(?: (.*?))?: ([\d, .]*?)(\d+)\.(.*)$/); if (m && +m[4] && /1, 2|^$/.test(m[3])) { const w = m[2] || 'every X'; return { ask: `${m[1] || ''}Count ${w}. ${/2/.test(m[4]) || +m[4] !== 1 ? 'There are' : 'There is'} [[${m[4]}]].${S.length > 1 && m[5].trim() ? ' ' + S[S.length - 1] : ''}`, hint: 'Touch each X as you count.' }; } }
+    if (/^There (are|is) \d+( in all)?\.$/.test(say) && i && /^(\d\. )?Count/.test(c.all[i - 1])) return false;
+    if (/^The tallest stack has|^(\d\. )?Look for the tallest stack/.test(say) && Object.keys(D.col || {}).length === 1) return { ask: `${/^\d\. /.test(say) ? say.slice(0, 3) : ''}Which stack is the tallest? Tap it.`, cand: stacks, ans: Object.keys(D.col), dm: Object.assign({}, P, { col: {}, num: {} }), hint: 'Look for the most Xs.' };
+    { const m = say.match(/^(\d\. )?The (longest|tallest|heaviest|shortest|lightest|greatest|smallest)\b/); if (m && nc.length === 1 && kind !== 'most') { const up = /long|tall|heav|great/.test(m[2]); return { ask: `${m[1] || ''}Which ${/great|small/.test(m[2]) ? 'number' : 'one'} is the ${m[2]}? Tap its number.`, cand: () => ks.map(k => ({ id: k, r: g().num(k) })), ans: nc, hint: `Look at the ${up ? 'last' : 'first'} X on the line.` }; } }
+    const q = AT.boxes(c.html, (w, a) => a && /^(yes|no|true|false)$/i.test(w) ? /yes|no/i.test(w) ? ['Yes', 'No'] : ['True', 'False'] : null); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
 })();
