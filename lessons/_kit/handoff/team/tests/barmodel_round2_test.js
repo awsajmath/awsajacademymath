@@ -9,6 +9,9 @@ const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
 // [name, text, answers, cfg, expected step words (exact, tags stripped) or null (no plan), sum (P.ex)]
 const CASES = [
+  // fractions stay fractions (23 Dec): 3 × 3/7 is 9/7, never 3 × 0.429
+  ['fractions, equal groups', '3/7 × 3 =', [], { mode: 'equal', groups: 3, each: '3/7', total: '?' }, ['One part is 3/7.', 'There are 3 equal parts. Each part is 3/7.', 'The parts are equal. The whole is ? . Equal parts: multiply.', 'Count by 3/7: 3/7, 6/7, ? .', '3 × 3/7 = 9/7. The whole is 9/7. Why? 3/7 + 3/7 + 3/7 = 9/7. Class echo 3 groups of 3/7 make 9/7.'], null],
+  ['fractions, one size of part first', 'How much taller is the sunflower? A sunflower is 5 1/4 feet tall. A rose is 2 1/2 feet tall.', [], { mode: 'compare', bars: [{ label: 'sunflower', value: '5 1/4' }, { label: 'rose', value: '2 1/2' }], diff: '?' }, ['First: 2 1/2 = 2 2/4. Sunflower: 5 1/4.', 'Rose: 2 2/4. Start both bars on the same line.', 'We know both bars. The gap is ? . Take the short bar from the long bar: subtract.', '5 1/4 − 2 2/4 = 2 3/4. The gap is 2 3/4. Why? 2 2/4 + 2 3/4 = 5 1/4. Class echo 5 1/4 is 2 3/4 more than 2 2/4.'], null],
   ['compare, numbers as names', '40 − 15 =', [25], { mode: 'compare', bars: [{ label: '40', value: 40 }, { label: '15', value: 15 }], diff: '?', answer: 25 },
     ['The long bar: 40.', 'The short bar: 15. Start both bars on the same line.', 'We know both bars. The gap is ? . Take the short bar from the long bar: subtract.', 'Count up from 15 to 40 to find 40 − 15. +5 to 20, then +20 to 40.', '5 + 20 = 25. So 40 − 15 = 25. The gap is 25. Why? 15 + 25 = 40. Class echo 40 is 25 more than 15.']],
   ['compare, named bars (spec words)', 'Bar A is 6. Bar B is 10. How big is the gap?', [4], { mode: 'compare', bars: [{ label: 'Bar A', value: 6 }, { label: 'Bar B', value: 10 }], diff: '?' },
