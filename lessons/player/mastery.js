@@ -42,7 +42,7 @@
   function pages(key) {
     const N = total * 2 + 1, out = [];
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
-      (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN} · ${esc(M.std)} · Awsaj Academy</small></div>`) + `${body}<div class="ms-ft">Awsaj Academy · Mastery Practice · ${esc(M.title)} · page ${k} of ${N}</div></div>`);
+      (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN} · ${M.std ? esc(M.std) + ' · ' : ''}Awsaj Academy</small></div>`) + `${body}<div class="ms-ft">Awsaj Academy · Mastery Practice · ${esc(M.title)} · page ${k} of ${N}</div></div>`);
     M.types.forEach((t, i) => {
       page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, front: read the chart, then finish it.`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
         `<div class="ms-pg">${t.finish.map(p => cell(p, key, true) + work(p, key)).join('')}</div>`);
