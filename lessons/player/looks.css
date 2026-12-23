@@ -604,3 +604,8 @@ html #stPanel{grid-template-columns:minmax(0,1fr)}
 html #stPanel .st-sw{padding:4px 6px;gap:5px;min-width:0;font-size:15px}
 #stPanel .st-sw svg{flex:none}
 body:has(:is(#stPanel,#coachPop):not([hidden])) #awTip.below{visibility:hidden}
+/* every look: Stations "Time is up": the button is red (green at the end) again; the simple bar painted it white under white words */
+html.ly44 #coachRow #stChip:is(.up,.flash){background:#B3261E;border-color:#B3261E;color:#fff}
+html.ly44 #coachRow #stChip.done{background:#E7F3E8;border-color:#2E7D32;color:#1B5E20}
+html[data-look] #coachRow #stChip:is(.up,.flash) small{color:#fff}
+html[data-look] #coachRow #stChip.done small{color:#1B5E20}
