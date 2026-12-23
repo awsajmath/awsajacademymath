@@ -41521,7 +41521,7 @@
  "g3-11-times-table-and-division-facts": [
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": ". Then it is False.”</p><h5>More ideas</h5><p>Look only at 99 and 110 first.</p></details>",
+   "pre": ". Then it is False.”</p><h5>More ideas</h5><p>Look only at 99 and 132 first.</p></details>",
    "post": "",
    "add": [
     {
@@ -41530,16 +41530,16 @@
       "Product"
      ],
      "rows": [
-      "8 × 11",
       "9 × 11",
-      "10 × 11"
+      "10 × 11",
+      "12 × 11"
      ],
      "data": [
       [
-       "88"
+       "99"
       ],
       [
-       "99"
+       "110"
       ],
       [
        "?"
@@ -41554,16 +41554,16 @@
       ],
       "rows": [
        [
-        "8 × 11",
-        "88"
-       ],
-       [
         "9 × 11",
         "99"
        ],
        [
         "10 × 11",
-        "110@1"
+        "110"
+       ],
+       [
+        "12 × 11",
+        "132@1"
        ]
       ],
       "hl": [
@@ -41572,13 +41572,13 @@
        2
       ],
       "say": [
-       "8 × 11 = {88}. The 2 digits are the same.",
-       "9 × 11 = |99|. The 2 digits are the same.",
-       "10 × 11 = [110]. The digits are not all the same. The answer is False. // 1 example that does not fit makes it false. // *110* breaks the pattern."
+       "9 × 11 = {99}. 2 digits are the same.",
+       "10 × 11 = |110|. 2 digits are the same.",
+       "12 × 11 = [132]. No 2 digits are the same. The answer is False. // 1 example that does not fit makes it false. // *132* breaks the pattern."
       ],
       "eq": [
-       "10 × 11 =",
-       "110"
+       "12 × 11 =",
+       "132"
       ]
      }
     }
@@ -61949,7 +61949,7 @@
  "g4-draw-line-graphs": [
   {
    "q": "smd-back-22dec pre-2",
-   "pre": "ts&quot;], &quot;data&quot;: [[57, 51, 34, 20]], &quot;highlight&quot;: [[0, 1]]}]\"></div>",
+   "pre": "es&quot;], &quot;data&quot;: [[57, 51, 34, 20]], &quot;highlight&quot;: [[0, 1]]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we read a table.</p><h4>Teaching point</h4><p>Find 10",
    "add": [
     {
@@ -127075,7 +127075,7 @@
       "right": [
        "2 dots",
        "3 dots",
-       "1 dots"
+       "1 dot"
       ],
       "to": [
        1,

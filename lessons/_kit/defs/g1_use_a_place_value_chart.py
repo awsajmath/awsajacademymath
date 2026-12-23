@@ -387,7 +387,7 @@ def _read(t, o, sec, at, wedo=False):
     else:
         prob = dict(stars=1, prompt="Complete the sentences.", svg=chart(t, o), work=frs(TO, NUM), a=f"{t} tens and {o} ones. {n}.")
         note = dict(intro="In this problem we read a chart.", tell="“Count the rods first.”")
-    note.update(point=("★ " if not wedo else "") + f"{t} rods in Tens and {o} cubes in Ones: {n}.",
+    note.update(point=("★ " if not wedo else "") + f"{t} {'rod' if t == 1 else 'rods'} in Tens and {o} {'cube' if o == 1 else 'cubes'} in Ones: {n}.",
                 steps=[f"Count the rods in Tens: {t}.", f"Count the cubes in Ones: {o}.", f"Write {n}."],
                 ell=f"Frame: “There are {t} tens and {o} ones.”", tier2="Chart mat and base 10.",
                 watch=f"Writing {o}{t}. Response: “Tens first: how many rods?”", stuck=_RD, tools=[BU(t, o), PV(n)])

@@ -290,5 +290,131 @@
    "10 + 5 = 15."
   ],
   "answer": "3 + 5 + 7 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: the most popular sandwich.",
+  "steps": [
+   "1 square is 1 child.",
+   "Look at the end of each row.",
+   "The longest row shows the most children.",
+   "So cheese is the most popular. It has the longest row."
+  ],
+  "why": "The longest row has the most squares, 1 for each child.",
+  "say": [
+   "1 square is 1 child.",
+   "The longest row is the most.",
+   "Cheese is the most popular."
+  ],
+  "answer": "Cheese is the most popular sandwich.",
+  "pic": {
+   "fp": "4st5yf",
+   "make": [
+    ["Make a row of counters for cheese. 1 counter for each square.", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"lab": "cheese", "per": 11}]]]}],
+    ["Make a row for egg. Make a row for chicken.", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"lab": "cheese", "per": 11}], ["cu", [[5, "r"]], {"lab": "egg", "per": 11}], ["cu", [[3, "y"]], {"lab": "chicken", "per": 11}]]]}],
+    ["Tuna has 0 squares. It gets no counters. Find the longest row.", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"lab": "cheese", "per": 11}], ["cu", [[5, "r"]], {"lab": "egg", "per": 11}], ["cu", [[3, "y"]], {"lab": "chicken", "per": 11}], ["t", "tuna: 0 counters", "n", 24]]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 square is 1 child.", {"k": "own", "marks": [["ring", 256, 5, 250, 51]]}],
+    ["Point to the name of each sandwich.", {"k": "own", "marks": [["path", "M6 132H144V364H6Z", "r"]]}],
+    ["Slide your finger to the end of each row.", {"k": "own", "marks": [["arrow", 156, 182, 497, 182, "r"], ["arrow", 156, 242, 399, 242, "r"], ["arrow", 156, 302, 301, 302, "r"]]}],
+    ["The longest row shows the most children.", [{"k": "own", "h": 300}, {"k": "cards", "items": ["cheese", "egg", "chicken", "tuna"]}]],
+    ["So find the longest row. Circle the sandwich.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the least popular color.",
+  "steps": [
+   "1 circle is 1 child.",
+   "Look at the end of each row.",
+   "The shortest row shows the fewest children.",
+   "So green is the least popular. It has only 1 circle."
+  ],
+  "why": "Least popular means the fewest children chose it.",
+  "say": [
+   "1 circle is 1 child.",
+   "The shortest row is the least.",
+   "Green is the least popular."
+  ],
+  "answer": "Green is the least popular color.",
+  "pic": {
+   "fp": "8wd38y",
+   "make": [
+    ["Make a row of counters for yellow. 1 counter for each circle.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}]]]}],
+    ["Make a row for green, for blue and for purple.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[1, "g"]], {"lab": "green", "per": 11}], ["cu", [[2, "b"]], {"lab": "blue", "per": 11}], ["cu", [[5, "p"]], {"lab": "purple", "per": 11}]]]}],
+    ["Line them up at the start. Find the shortest row.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[1, "g"]], {"lab": "green", "per": 11}], ["cu", [[2, "b"]], {"lab": "blue", "per": 11}], ["cu", [[5, "p"]], {"lab": "purple", "per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 child.", {"k": "own", "marks": [["ring", 191, 5, 250, 51]]}],
+    ["Slide your finger to the end of each row.", {"k": "own", "marks": [["arrow", 142, 183, 432, 183, "r"], ["arrow", 142, 243, 190, 243, "r"], ["arrow", 142, 303, 238, 303, "r"], ["arrow", 142, 363, 385, 363, "r"]]}],
+    ["Least popular means the fewest children. Look for the shortest row.", [{"k": "own", "h": 300}, {"k": "cards", "items": ["yellow", "green", "blue", "purple"]}]],
+    ["So circle the color with the shortest row.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: all the colors chosen by more than 4 children.",
+  "steps": [
+   "Yellow: 6 children. 6 is more than 4. Yes.",
+   "Green: 1 child. No.",
+   "Blue: 2 children. No.",
+   "Purple: 5 children. 5 is more than 4. Yes.",
+   "So circle yellow and purple."
+  ],
+  "why": "More than 4 means 5 or more.",
+  "say": [
+   "More than 4 means 5 or more.",
+   "Yellow has 6. Purple has 5."
+  ],
+  "answer": "Yellow and purple were chosen by more than 4 children.",
+  "pic": {
+   "fp": "4y8x9z",
+   "make": [
+    ["Make a row of 4 counters. It is your measure.", {"k": "gk", "p": [["cu", [[4, "r"]], {"lab": "4", "per": 11}]]}],
+    ["Put it under the yellow row. Does the row go past it?", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[4, "r"]], {"lab": "4", "per": 11}]]]}],
+    ["Put it under the purple row. Does it go past?", {"k": "gk", "p": [["col", ["cu", [[5, "p"]], {"lab": "purple", "per": 11}], ["cu", [[4, "r"]], {"lab": "4", "per": 11}]]]}],
+    ["Now try green and blue. Which rows go past 4?", {"k": "gk", "p": [["col", ["cu", [[1, "g"]], {"lab": "green", "per": 11}], ["cu", [[2, "b"]], {"lab": "blue", "per": 11}], ["cu", [[4, "r"]], {"lab": "4", "per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 child.", {"k": "own", "marks": [["ring", 191, 5, 250, 51]]}],
+    ["Draw a line after 4 circles. Past the line is more than 4.", {"k": "own", "marks": [["line", 336.6, 128, 336.6, 368, "r"]]}],
+    ["Look at yellow. Does the row go past the line?", {"k": "own", "marks": [["line", 336.6, 128, 336.6, 368, "r"], ["path", "M6 132H444V185H6Z", "r"]]}],
+    ["Look at green. Look at blue. Do they go past?", {"k": "own", "marks": [["line", 336.6, 128, 336.6, 368, "r"], ["path", "M6 192H444V305H6Z", "r"]]}],
+    ["Look at purple. Does the row go past the line?", {"k": "own", "marks": [["line", 336.6, 128, 336.6, 368, "r"], ["path", "M6 312H444V365H6Z", "r"]]}],
+    ["So circle all the colors that go past the line.", [{"k": "own", "marks": [["line", 336.6, 128, 336.6, 368, "r"]], "h": 300}, {"k": "cards", "items": ["yellow", "green", "blue", "purple"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: did 4 more children choose yellow than green?",
+  "steps": [
+   "6 children chose yellow. 1 child chose green.",
+   "Take 1 away from 6 to find how many more.",
+   "So 6 − 1 = 5. It is 5 more, not 4. No, Tariq is not right."
+  ],
+  "why": "Match the rows. The extra circles show how many more.",
+  "say": [
+   "Yellow 6, green 1.",
+   "6 − 1 = 5.",
+   "5 more, not 4."
+  ],
+  "answer": "No. 6 − 1 = 5, and 5 is not 4.",
+  "pic": {
+   "fp": "kobmmk",
+   "make": [
+    ["Make a row for yellow. 1 counter for each circle.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}]]]}],
+    ["Make a row for green. Put it under yellow.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[1, "g"]], {"lab": "green", "per": 11}]]]}],
+    ["Match 1 yellow and 1 green. The other yellow ones are extra.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"]], {"lab": "yellow"}], ["cu", [[1, "g"]], {"lab": "green"}]], ["cu", [[5, "y"]], {"lab": "extra yellow", "per": 11}], {"gap": 70}]]}],
+    ["Count the extra yellow counters. Is it 4 more?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"]], {"lab": "yellow"}], ["cu", [[1, "g"]], {"lab": "green"}]], ["cu", [[5, "y"]], {"lab": "extra yellow", "per": 11}], {"gap": 70}], ["eq", "more yellow: [?]", 34]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 child.", {"k": "own", "marks": [["ring", 191, 5, 250, 51]]}],
+    ["Count the circles in the yellow row.", {"k": "own", "marks": [["path", "M6 132H444V185H6Z", "r"]], "crop": [0, 64, 490, 190]}],
+    ["6 children chose yellow. Now count the green row.", {"k": "own", "marks": [["path", "M6 132H444V185H6Z", "r"], ["path", "M6 192H444V245H6Z", "r"], ["t", 470, 158, "6", "r", 24]], "crop": [0, 64, 490, 190]}],
+    ["1 child chose green. Match 1 yellow and 1 green.", {"k": "own", "marks": [["path", "M6 132H444V185H6Z", "r"], ["path", "M6 192H444V245H6Z", "r"], ["t", 470, 158, "6", "r", 24], ["t", 470, 218, "1", "r", 24], ["path", "M143 135H189V241H143Z", "b"]], "crop": [0, 64, 490, 190]}],
+    ["The other yellow circles are the extra children. 6 − 1 = ?", [{"k": "own", "marks": [["path", "M193 135H434V181H193Z", "b"]], "crop": [0, 64, 490, 190], "h": 240}, {"k": "eq", "rows": ["6 − 1 = ?"]}]],
+    ["So work out 6 − 1. Is it 4? Circle Yes or No.", [{"k": "own", "crop": [0, 64, 490, 190], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

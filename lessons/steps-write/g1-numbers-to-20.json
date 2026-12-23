@@ -319,5 +319,212 @@
    "18 riyals."
   ],
   "answer": "Fatima has 18 riyals now."
+ },
+ "warm-2": {
+  "goal": "We find: the number that is 1 more than 9.",
+  "steps": [
+   "7, 8, 9: each number is 1 more.",
+   "Start at 9. Add 1 more.",
+   "So 9 + 1 = 10. Write 10."
+  ],
+  "why": "The next number is always 1 more.",
+  "say": [
+   "7, 8, 9, 10.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10.",
+  "pic": {
+   "fp": "11c8efs",
+   "see": [
+    ["Read the numbers: 7, 8, 9.", {"k": "own"}],
+    ["Jump from 7 to 8. How many more?", {"k": "own", "marks": [["path", "M45.0 1Q78.0 -35 111.0 1", "r"], ["t", 78.0, -38, "?", "r", 22]], "crop": [-4, -62, 312, 140]}],
+    ["1 more. Every jump is 1 more.", {"k": "own", "marks": [["path", "M45.0 1Q78.0 -35 111.0 1", "r"], ["t", 78.0, -38, "+1", "r", 22], ["path", "M119.0 1Q152.0 -35 185.0 1", "r"], ["t", 152.0, -38, "+1", "r", 22], ["path", "M193.0 1Q226.0 -35 259.0 1", "r"], ["t", 226.0, -38, "+1", "r", 22]], "crop": [-4, -62, 312, 140]}],
+    ["Here is 9. Put 1 more in the empty square. How many now?", [{"k": "own", "h": 80}, {"k": "gk", "p": [["tf", 9, 0, {"e": 1}], ["eq", "9 + 1 = [?]", 34]]}]],
+    ["So write the next number in the box.", {"k": "own", "marks": [["path", "M45.0 1Q78.0 -35 111.0 1", "r"], ["t", 78.0, -38, "+1", "r", 22], ["path", "M119.0 1Q152.0 -35 185.0 1", "r"], ["t", 152.0, -38, "+1", "r", 22], ["path", "M193.0 1Q226.0 -35 259.0 1", "r"], ["t", 226.0, -38, "+1", "r", 22], ["t", 263.0, 35, "?", "b", 28]], "crop": [-4, -62, 312, 140]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Each number is 1 more.",
+   "6 + 1 = 7. Write 7 after 6.",
+   "So 8 + 1 = 9. Write 7 and 9."
+  ],
+  "why": "When we count, the next number is 1 more.",
+  "say": [
+   "5, 6, 7, 8, 9, 10.",
+   "7 comes after 6.",
+   "9 comes after 8."
+  ],
+  "answer": "The missing numbers are 7 and 9.",
+  "pic": {
+   "fp": "3ahgqm",
+   "see": [
+    ["Say the numbers. Stop at each empty box.", {"k": "own"}],
+    ["Jump from 5 to 6. How many more?", {"k": "own", "marks": [["path", "M43.0 1Q74.0 -35 105.0 1", "r"], ["t", 74.0, -38, "?", "r", 22]], "crop": [-4, -62, 436, 140]}],
+    ["1 more each time. Say 5, 6. What comes next?", {"k": "own", "marks": [["path", "M43.0 1Q74.0 -35 105.0 1", "r"], ["t", 74.0, -38, "+1", "r", 22], ["path", "M113.0 1Q144.0 -35 175.0 1", "r"], ["t", 144.0, -38, "+1", "r", 22], ["t", 179.0, 35, "?", "b", 28]], "crop": [-4, -62, 436, 140]}],
+    ["Now say 8. What is 1 more than 8?", {"k": "own", "marks": [["path", "M253.0 1Q284.0 -35 315.0 1", "r"], ["t", 284.0, -38, "+1", "r", 22], ["t", 319.0, 35, "?", "b", 28]], "crop": [-4, -62, 436, 140]}],
+    ["So write the 2 missing numbers.", {"k": "own", "marks": [["path", "M43.0 1Q74.0 -35 105.0 1", "r"], ["t", 74.0, -38, "+1", "r", 22], ["path", "M113.0 1Q144.0 -35 175.0 1", "r"], ["t", 144.0, -38, "+1", "r", 22], ["path", "M183.0 1Q214.0 -35 245.0 1", "r"], ["t", 214.0, -38, "+1", "r", 22], ["path", "M253.0 1Q284.0 -35 315.0 1", "r"], ["t", 284.0, -38, "+1", "r", 22], ["path", "M323.0 1Q354.0 -35 385.0 1", "r"], ["t", 354.0, -38, "+1", "r", 22], ["t", 179.0, 35, "?", "b", 28], ["t", 319.0, 35, "?", "b", 28]], "crop": [-4, -62, 436, 140]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the 3 missing numbers on the track.",
+  "steps": [
+   "Each number is 1 more.",
+   "12 + 1 = 13.",
+   "14 + 1 = 15.",
+   "So 17 + 1 = 18. Write 13, 15 and 18."
+  ],
+  "why": "When we count, the next number is 1 more.",
+  "say": [
+   "Each number is 1 more.",
+   "11, 12, 13, 14, 15.",
+   "16, 17, 18, 19."
+  ],
+  "answer": "The missing numbers are 13, 15 and 18.",
+  "pic": {
+   "fp": "10szyas",
+   "make": [
+    ["Build 11: 10 counters and 1 more.", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 1, 0, {}]]}],
+    ["Put 1 more counter. How many now?", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 1, 1, {}]]}],
+    ["12. Put 1 more again. What number comes after 12?", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 2, 0, {}], ["eq", "12 + 1 = [?]", 34]]}],
+    ["Keep putting 1 more. Say each number. Stop at 19.", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 2, 0, {}], ["trk", ["11", "12", "?", "14", "?", "16", "17", "?", "19"], {}]]}]
+   ],
+   "see": [
+    ["Look at the number track. It goes from 11 to 19.", {"k": "own"}],
+    ["Jump from 11 to 12. How many more?", {"k": "own", "marks": [["path", "M42.0 1Q72.0 -35 102.0 1", "r"], ["t", 72.0, -38, "?", "r", 22]], "crop": [-4, -62, 628, 140]}],
+    ["1 more each time. What comes after 12?", {"k": "own", "marks": [["path", "M42.0 1Q72.0 -35 102.0 1", "r"], ["t", 72.0, -38, "+1", "r", 22], ["path", "M110.0 1Q140.0 -35 170.0 1", "r"], ["t", 140.0, -38, "+1", "r", 22], ["t", 174.0, 35, "?", "b", 28]], "crop": [-4, -62, 628, 140]}],
+    ["Say 14. What is 1 more than 14?", {"k": "own", "marks": [["path", "M246.0 1Q276.0 -35 306.0 1", "r"], ["t", 276.0, -38, "+1", "r", 22], ["t", 310.0, 35, "?", "b", 28]], "crop": [-4, -62, 628, 140]}],
+    ["Say 16, 17. What is 1 more than 17?", {"k": "own", "marks": [["path", "M382.0 1Q412.0 -35 442.0 1", "r"], ["t", 412.0, -38, "+1", "r", 22], ["path", "M450.0 1Q480.0 -35 510.0 1", "r"], ["t", 480.0, -38, "+1", "r", 22], ["t", 514.0, 35, "?", "b", 28]], "crop": [-4, -62, 628, 140]}],
+    ["So write the 3 missing numbers. Then count from 11 to 19.", {"k": "own", "marks": [["path", "M42.0 1Q72.0 -35 102.0 1", "r"], ["t", 72.0, -38, "+1", "r", 22], ["path", "M110.0 1Q140.0 -35 170.0 1", "r"], ["t", 140.0, -38, "+1", "r", 22], ["path", "M178.0 1Q208.0 -35 238.0 1", "r"], ["t", 208.0, -38, "+1", "r", 22], ["path", "M246.0 1Q276.0 -35 306.0 1", "r"], ["t", 276.0, -38, "+1", "r", 22], ["path", "M314.0 1Q344.0 -35 374.0 1", "r"], ["t", 344.0, -38, "+1", "r", 22], ["path", "M382.0 1Q412.0 -35 442.0 1", "r"], ["t", 412.0, -38, "+1", "r", 22], ["path", "M450.0 1Q480.0 -35 510.0 1", "r"], ["t", 480.0, -38, "+1", "r", 22], ["path", "M518.0 1Q548.0 -35 578.0 1", "r"], ["t", 548.0, -38, "+1", "r", 22], ["t", 174.0, 35, "?", "b", 28], ["t", 310.0, 35, "?", "b", 28], ["t", 514.0, 35, "?", "b", 28]], "crop": [-4, -62, 628, 140]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number of dots, as a numeral and a word.",
+  "steps": [
+   "Look at the left side: 3 dots.",
+   "Look at the right side: 3 dots.",
+   "So 3 + 3 = 6. Write 6 and six."
+  ],
+  "why": "6 and six are the same number.",
+  "say": [
+   "3 and 3 make 6.",
+   "The numeral is 6.",
+   "The word is six."
+  ],
+  "answer": "The numeral is 6. The word is six.",
+  "pic": {
+   "fp": "lzj7be",
+   "make": [
+    ["Take 1 counter for each dot.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"]], {}]]}]],
+    ["Put all the counters on a ten frame. Touch each one and count.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tf", 6, 0, {}]]}]],
+    ["Find the number card. Then find the word card.", {"k": "cards", "items": ["5", "6", "7", "five", "six", "seven"], "w": 3}]
+   ],
+   "see": [
+    ["Look at the dots. How many on the left side?", {"k": "own", "marks": [["path", "M12 12H66V206H12Z", "r"]]}],
+    ["3 dots on the left. How many on the right side?", {"k": "own", "marks": [["path", "M152 12H206V206H152Z", "b"], ["t", 84, 109, "3", "r", 30]]}],
+    ["3 dots on the right too. 3 + 3 = ?", [{"k": "own", "marks": [["t", 84, 109, "3", "r", 30], ["t", 134, 109, "3", "b", 30]], "h": 170}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
+    ["A numeral uses digits. A word uses letters. Look at 4.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["4", "numeral"], ["four", "word"]]}]],
+    ["So write the number of dots as a numeral and as a word.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["?", "numeral"], ["?", "word"]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the number and its word.",
+  "steps": [
+   "Top row: 10 beads.",
+   "Bottom row: 9 beads.",
+   "So 10 + 9 = 19. Circle b, nineteen."
+  ],
+  "why": "1 ten and 9 ones is nineteen.",
+  "say": [
+   "10 and 9 more is 19.",
+   "19 is nineteen.",
+   "Ninety is 9 tens."
+  ],
+  "answer": "b) nineteen. The number is 19.",
+  "pic": {
+   "fp": "lkch6x",
+   "make": [
+    ["The top row has 10 beads. Put 10 counters on a ten frame.", {"k": "gk", "p": [["tf", 10, 0, {}]]}],
+    ["The bottom row has 9 beads. Put 9 counters on a new frame.", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 9, 0, {}]]}],
+    ["Start at 10. Count on: 11, 12... How many in all?", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 9, 0, {}], ["eq", "10 + 9 = [?]", 34]]}]
+   ],
+   "see": [
+    ["Look at the 2 rows of beads. How many on the top row?", {"k": "own", "marks": [["path", "M20 20H394V58H20Z", "b"]]}],
+    ["10 beads on the top row. How many at the left on the bottom row?", {"k": "own", "marks": [["path", "M20 65H357V103H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38]], "crop": [0, -4, 480, 122]}],
+    ["9 beads. 10 + 9 = ?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "9", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "eq", "rows": ["10 + 9 = ?"]}]],
+    ["Look at ninety and nine. How many tens in each?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "9", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "ninety"}], ["b10", 0, 0, 9, {"lab": "nine"}], {"gap": 70}]]}]],
+    ["Ninety has 9 tens. Nine has no tens. How many tens do the beads show?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "9", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "ninety: 9 tens"}], ["b10", 0, 0, 9, {"lab": "nine: 0 tens"}], {"gap": 70}]]}]],
+    ["So circle the word for the beads.", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "9", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["opt", ["a) ninety", "b) nineteen", "c) nine"], {}]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it right to say ten seven?",
+  "steps": [
+   "The bundle is 10 straws.",
+   "There are 7 more straws.",
+   "Numbers after 12 have their own names, like fourteen.",
+   "So 10 + 7 = 17. We say seventeen. Circle False."
+  ],
+  "why": "1 ten and 7 ones has its own name.",
+  "say": [
+   "1 ten and 7 ones.",
+   "We say seventeen.",
+   "The number is 17."
+  ],
+  "answer": "False. 1 ten and 7 ones is seventeen: 17.",
+  "pic": {
+   "fp": "blt8ja",
+   "make": [
+    ["Count 10 straws. Put a band around them.", {"k": "own", "crop": [-4, -4, 98, 188]}],
+    ["Put 7 more straws next to the bundle.", {"k": "own"}],
+    ["Start at 10. Count on: 11, 12... How many straws in all?", [{"k": "own"}, {"k": "eq", "rows": ["10 + 7 = ?"]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the straws.", {"k": "own"}],
+    ["Look at the bundle. How many straws?", {"k": "own", "marks": [["path", "M1 1H90V179H1Z", "b"]]}],
+    ["10 straws: 1 ten. Now count the other straws.", {"k": "own", "marks": [["path", "M113 1H271V179H113Z", "b"], ["t", 45, 90, "10", "n", 30]]}],
+    ["7 straws: 7 ones. 10 + 7 = ?", [{"k": "own", "marks": [["t", 45, 90, "10", "n", 30]], "h": 170}, {"k": "eq", "rows": ["10 + 7 = ?"]}]],
+    ["Look at 14. We say fourteen, not ten four.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["14", "fourteen"], ["16", "sixteen"]]}]],
+    ["So circle True or False. Then write the number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "The number is [?]", 34]]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Jaber's number 2?",
+  "steps": [
+   "Each rod is 1 ten.",
+   "1 ten is 10 ones. 2 rods are not 2 ones.",
+   "Count the rods in 10s.",
+   "So 10 + 10 = 20. The number is 20. Circle False."
+  ],
+  "why": "A rod is 10, not 1. We count rods in 10s.",
+  "say": [
+   "Each rod is 10.",
+   "10, 20.",
+   "2 tens is 20."
+  ],
+  "answer": "False. Each rod is 1 ten. 2 tens is 20.",
+  "pic": {
+   "fp": "10z9xq8",
+   "make": [
+    ["Take 2 cubes. This is 2.", {"k": "gk", "p": [["b10", 0, 0, 2, {"lab": "2"}]]}],
+    ["Now take 2 ten rods. Is it the same as 2 cubes?", {"k": "gk", "p": [["row", ["b10", 0, 0, 2, {"lab": "2"}], ["b10", 0, 2, 0, {"lab": "2 rods"}], {"gap": 70}]]}],
+    ["Lay 10 cubes next to 1 rod. Is it the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["b10", 0, 0, 10, {"lab": "10 cubes"}], {"gap": 70}]]}],
+    ["1 rod is 10. Count the 2 rods in 10s: 10, ...", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 70}]]}]
+   ],
+   "see": [
+    ["Look at Jaber's 2 rods. Point to 1 rod.", {"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"]], "crop": [-60, -4, 242, 500]}],
+    ["Count the small squares in 1 rod. How many?", {"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"], ["t", 28, 28, "1", "n", 24], ["t", 28, 76, "2", "n", 24], ["t", 28, 124, "3", "n", 24]], "crop": [-60, -4, 242, 500]}],
+    ["10 squares: 1 rod is 10. Is 2 rods the same as 2 cubes?", [{"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod = 10"}], ["b10", 0, 2, 0, {"lab": "2 rods"}], ["b10", 0, 0, 2, {"lab": "2 cubes"}], {"gap": 70}]]}]],
+    ["Count the rods in 10s. The first is 10. What comes next?", {"k": "own", "marks": [["t", -32, 244, "10", "n", 38], ["t", 142, 244, "?", "n", 38]], "crop": [-60, -4, 242, 500]}],
+    ["So circle True or False. Then write the number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "The number is [?]", 34]]}]]
+   ]
+  }
  }
 }

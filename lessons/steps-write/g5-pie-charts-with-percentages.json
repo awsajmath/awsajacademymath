@@ -161,13 +161,13 @@
   "answer": "Total = 120"
  },
  "wedo-0": {
-  "goal": "We find: how many chose apple and banana.",
+  "goal": "We find: how many chose each fruit.",
   "steps": [
    "The whole circle is 100%: all 40 children.",
-   "Apple is 50% and banana is 25%.",
+   "Apple is 50%. Banana is 25%. Orange is 25%.",
    "Apple: 50% is half. 40 ÷ 2 = 20.",
-   "Banana: 25% is 1 fourth. 40 ÷ 4 = 10.",
-   "So 20 children chose apple and 10 chose banana."
+   "Banana and orange: 25% is 1 fourth. 40 ÷ 4 = 10.",
+   "So 20 children chose apple, 10 chose banana and 10 chose orange."
   ],
   "why": "50% is half of the circle, and 25% is 1 fourth. The children are shared the same way.",
   "say": [
@@ -176,7 +176,7 @@
    "25% is 1 fourth.",
    "1 fourth of 40 is 10."
   ],
-  "answer": "Apple 20, banana 10 (orange is also 10).",
+  "answer": "Apple 20, banana 10, orange 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
@@ -331,164 +331,15 @@
   "pic": {
    "fp": "1x83jhn",
    "make": [
-    [
-     "Take 30 counters. Each counter is 10 people. That is 300 people.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 30
-       }
-      ]
-     }
-    ],
-    [
-     "Share them into 10 equal groups. Each group is 10% of the people: 30 people.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 3,
-      "c": "g",
-      "names": "10%"
-     }
-    ],
-    [
-     "Red is 20%. Take 2 groups. Count the people.",
-     {
-      "k": "grp",
-      "n": 10,
-      "each": 3,
-      "c": "g",
-      "names": [
-       "red",
-       "red",
-       "10%",
-       "10%",
-       "10%",
-       "10%",
-       "10%",
-       "10%",
-       "10%",
-       "10%"
-      ],
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["Take 30 counters. Each counter is 10 people. That is 300 people.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 30}]}],
+    ["Share them into 10 equal groups. Each group is 10% of the people: 30 people.", {"k": "grp", "n": 10, "each": 3, "c": "g", "names": "10%"}],
+    ["Red is 20%. Take 2 groups. Count the people.", {"k": "grp", "n": 10, "each": 3, "c": "g", "names": ["red", "red", "10%", "10%", "10%", "10%", "10%", "10%", "10%", "10%"], "ring": [0, 1]}]
    ],
    "see": [
-    [
-     "The pie chart shows 300 people. Red is 20% of the circle.",
-     {
-      "k": "pie",
-      "pies": [
-       {
-        "parts": [
-         [
-          20,
-          "20%",
-          "r"
-         ],
-         [
-          80,
-          "",
-          "w"
-         ]
-        ],
-        "t": "300 people"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 300. Cut it into 10 equal parts. 10% is 300 ÷ 10 = 30.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         30,
-         "30",
-         "o"
-        ],
-        "top": "300 people",
-        "under": [
-         [
-          0,
-          0,
-          "10%"
-         ]
-        ],
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "20% is 2 parts. Color 2 parts red.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         30,
-         "30",
-         "r"
-        ],
-        "top": "300 people",
-        "under": [
-         [
-          0,
-          1,
-          "20%"
-         ]
-        ],
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So add the 2 red parts. Circle how many chose red.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "n": [
-          10,
-          30,
-          "30",
-          "r"
-         ],
-         "top": "300 people",
-         "under": [
-          [
-           0,
-           1,
-           "red = ?"
-          ]
-         ],
-         "shade": 2
-        }
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 20",
-        "b) 60",
-        "c) 30",
-        "d) 150"
-       ]
-      }
-     ]
-    ]
+    ["The pie chart shows 300 people. Red is 20% of the circle.", {"k": "pie", "pies": [{"parts": [[20, "20%", "r"], [80, "", "w"]], "t": "300 people"}]}],
+    ["Draw a bar for 300. Cut it into 10 equal parts. 10% is 300 ÷ 10 = 30.", {"k": "bar", "rows": [{"n": [10, 30, "30", "o"], "top": "300 people", "under": [[0, 0, "10%"]], "shade": 0}]}],
+    ["20% is 2 parts. Color 2 parts red.", {"k": "bar", "rows": [{"n": [10, 30, "30", "r"], "top": "300 people", "under": [[0, 1, "20%"]], "shade": 2}]}],
+    ["So add the 2 red parts. Circle how many chose red.", [{"k": "bar", "rows": [{"n": [10, 30, "30", "r"], "top": "300 people", "under": [[0, 1, "red = ?"]], "shade": 2}]}, {"k": "cards", "items": ["a) 20", "b) 60", "c) 30", "d) 150"]}]]
    ]
   }
  },
@@ -510,181 +361,105 @@
   "pic": {
    "fp": "1lnkrbf",
    "make": [
-    [
-     "Make 120 people with 12 counters of 10.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 12
-       }
-      ]
-     }
-    ],
-    [
-     "Share them into 4 equal groups. Each group is 25%.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 3,
-      "c": "g",
-      "names": "25%"
-     }
-    ],
-    [
-     "Each counter is 10 people. Count 1 group in tens. Is it 25 people?",
-     {
-      "+": 1,
-      "ring": [
-       0
-      ]
-     }
-    ]
+    ["Make 120 people with 12 counters of 10.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 12}]}],
+    ["Share them into 4 equal groups. Each group is 25%.", {"k": "grp", "n": 4, "each": 3, "c": "g", "names": "25%"}],
+    ["Each counter is 10 people. Count 1 group in tens. Is it 25 people?", {"+": 1, "ring": [0]}]
    ],
    "see": [
-    [
-     "The circle is 120 people. 25% is 1 of 4 equal parts.",
-     {
-      "k": "pie",
-      "pies": [
-       {
-        "parts": [
-         [
-          25,
-          "25%",
-          "o"
-         ],
-         [
-          25,
-          "",
-          "w"
-         ],
-         [
-          25,
-          "",
-          "w"
-         ],
-         [
-          25,
-          "",
-          "w"
-         ]
-        ],
-        "t": "120 people"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 120. Cut it into 4 equal parts. Color 1 part: 25%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         30,
-         "",
-         "o"
-        ],
-        "top": "120 people",
-        "under": [
-         [
-          0,
-          0,
-          "25%"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Nasser says 25 people. Draw 25 under it. Is it as long as the colored part?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         30,
-         "",
-         "o"
-        ],
-        "top": "120 people",
-        "under": [
-         [
-          0,
-          0,
-          "25%"
-         ]
-        ],
-        "shade": 1
-       },
-       {
-        "parts": [
-         [
-          25,
-          "25",
-          "g"
-         ]
-        ],
-        "lab": null
-       }
-      ]
-     }
-    ],
-    [
-     "So find 120 ÷ 4 for 1 part. Then circle True or False.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          30,
-          "?",
-          "o"
-         ],
-         [
-          30,
-          "",
-          "w"
-         ],
-         [
-          30,
-          "",
-          "w"
-         ],
-         [
-          30,
-          "",
-          "w"
-         ]
-        ],
-        "top": "120 people",
-        "under": [
-         [
-          0,
-          0,
-          "25%"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          25,
-          "25",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["The circle is 120 people. 25% is 1 of 4 equal parts.", {"k": "pie", "pies": [{"parts": [[25, "25%", "o"], [25, "", "w"], [25, "", "w"], [25, "", "w"]], "t": "120 people"}]}],
+    ["Draw a bar for 120. Cut it into 4 equal parts. Color 1 part: 25%.", {"k": "bar", "rows": [{"n": [4, 30, "", "o"], "top": "120 people", "under": [[0, 0, "25%"]], "shade": 1}]}],
+    ["Nasser says 25 people. Draw 25 under it. Is it as long as the colored part?", {"k": "bar", "rows": [{"n": [4, 30, "", "o"], "top": "120 people", "under": [[0, 0, "25%"]], "shade": 1}, {"parts": [[25, "25", "g"]], "lab": null}]}],
+    ["So find 120 ÷ 4 for 1 part. Then circle True or False.", {"k": "bar", "rows": [{"parts": [[30, "?", "o"], [30, "", "w"], [30, "", "w"], [30, "", "w"]], "top": "120 people", "under": [[0, 0, "25%"]]}, {"parts": [[25, "25", "g"]]}]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the percent for the whole circle.",
+  "steps": [
+   "Cut the circle into 2 equal halves.",
+   "Each half is 50%.",
+   "So 50% + 50% = 100%. The whole circle is 100%."
+  ],
+  "why": "Percent means “out of 100”. The whole is 100 out of 100.",
+  "say": [
+   "1 half is 50%.",
+   "2 halves make the whole.",
+   "The whole is 100%."
+  ],
+  "answer": "The whole circle is 100%.",
+  "pic": {
+   "fp": "1t7ff6g",
+   "see": [
+    ["Look at the whole circle. It shows all the data.", {"k": "own", "marks": []}],
+    ["Cut the circle into 2 equal parts. What percent is 1 half?", {"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "?", "r", 26]]}],
+    ["1 half is 50%. The other half is 50% too.", {"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "50%", "b", 26], ["t", 130, 90, "50%", "b", 26]]}],
+    ["So add the 2 halves. Write the percent for the whole circle.", [{"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "50%", "b", 26], ["t", 130, 90, "50%", "b", 26]], "h": 170}, {"k": "eq", "rows": ["50% + 50% = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: did the same number choose football?",
+  "steps": [
+   "Class A: 50% of 20 is 20 ÷ 2 = 10.",
+   "Class B: 50% of 40 is 40 ÷ 2 = 20.",
+   "Compare 10 and 20.",
+   "So 10 and 20 are not the same. Circle False."
+  ],
+  "why": "The percents are the same, but the totals are different.",
+  "say": [
+   "Half of 20 is 10.",
+   "Half of 40 is 20.",
+   "Same percent, different totals."
+  ],
+  "answer": "False. 50% of 20 is 10 and 50% of 40 is 20. The totals are different.",
+  "pic": {
+   "fp": "1rucd43",
+   "make": [
+    ["Class A: take 20 counters. 50% chose football. Turn half of them to blue. How many are blue?", {"k": "gk", "p": [["cu", [[10, "b"], [10, "y"]], {"per": 10}]]}],
+    ["10 are blue. Class B: take 40 counters. Turn half of them to blue. How many are blue?", {"k": "gk", "p": [["cu", [[20, "b"], [20, "y"]], {"per": 10}]]}],
+    ["20 are blue. Put the blue counters from both classes side by side. Is it the same number?", [{"k": "gk", "p": [["col", ["t", "Class A", "b"], ["cu", [[10, "b"]], {"per": 10}]]]}, {"k": "gk", "p": [["col", ["t", "Class B", "b"], ["cu", [[20, "b"]], {"per": 10}]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 pie charts. Football is blue. It is 50% in both classes.", {"k": "own", "marks": []}],
+    ["Class A has 20 children. 50% is half. 20 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M4,2 H176 V218 H4 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "n": [2, 10, "?", "b"], "shade": 1, "top": "20 children"}]}]],
+    ["20 ÷ 2 = 10. Class B has 40 children. 40 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M234,2 H406 V218 H234 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "?", "b"], "shade": 1}]}]],
+    ["40 ÷ 2 = 20. The blue parts are both 50%. Are they the same length?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "20", "b"], "shade": 1}]}]],
+    ["So compare the 2 blue parts. Circle True or False. Say why.", [{"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "20", "b"], "shade": 1}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the snacks with more than 50 children.",
+  "steps": [
+   "10% of 200: 200 ÷ 10 = 20.",
+   "A is 30%: 3 × 20 = 60. More than 50.",
+   "B is 20%: 2 × 20 = 40. Not more than 50.",
+   "C is 35%: 60 + 10 = 70. More than 50.",
+   "D is 15%: 20 + 10 = 30. Not more than 50.",
+   "So circle A and C."
+  ],
+  "why": "10% is 20 children and 5% is 10 children. We can build all the other percents from these.",
+  "say": [
+   "10% is 20 children.",
+   "5% is 10 children.",
+   "Find each snack, then compare with 50."
+  ],
+  "answer": "A (60) and C (70).",
+  "pic": {
+   "fp": "1o9vp9t",
+   "make": [
+    ["Share 200 counters into 10 equal cups. Each cup is 10%. How many counters are in 1 cup?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "?", "names": "10%"}],
+    ["1 cup has 20 counters. Snack A is 30%. Lift 3 cups. How many children is that?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%", "ring": [0, 1, 2]}],
+    ["A is 60 children. Snack B is 20%. Lift 2 cups. How many children is that?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%", "ring": [0, 1]}],
+    ["B is 40 children. C is 3 cups and a half cup. D is 1 cup and a half cup. Count each.", [{"k": "cards", "items": [["C: 35%", "20 + 20 + 20 + 10"], ["D: 15%", "20 + 10"]]}, {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%"}]]
+   ],
+   "see": [
+    ["Look at the pie chart. The key shows the 4 snacks: A, B, C and D.", {"k": "own", "marks": []}],
+    ["All 200 children are 100%. First find 10%. 200 ÷ 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"n": [10, 20, "?"], "top": "200 children", "shade": 1, "under": [[0, 0, "10%"]]}]}]],
+    ["200 ÷ 10 = 20. A is 30%: 3 × 20 = ? B is 20%: 2 × 20 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "?", "?", "", ""]], "hc": [1, 2]}]],
+    ["3 × 20 = 60 and 2 × 20 = 40. D is 15%. That is 10% + 5%: 20 + 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "", "?"]], "hc": [4]}]],
+    ["20 + 10 = 30. C is 35%. That is 30% + 5%: 60 + 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "?", "30"]], "hc": [3]}]],
+    ["So find C. Then check each number: is it more than 50? Circle those snacks.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "?", "30"]], "hc": []}]]
    ]
   }
  }

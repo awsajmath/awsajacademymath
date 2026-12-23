@@ -4,7 +4,7 @@
 tests/test_swaps.json holds
   questions  id -> the new question: its student cell, its key cell, its online item
   places     one entry per question swapped: folder, form, was (the old question by its words and picture, fix_test_keys.sig),
-             q (the new question), fit / kfit (size of the picture and of the answer line on the student page / key), week, pacings
+             q (the new question), at (only the question with this printed number, when a form asks the old one twice), fit / kfit (size of the picture and of the answer line on the student page / key), week, pacings, refit (true: this printed number n gets the new size again when it is already swapped)
 fix_test_keys.fix_dir calls swap_form for each form, after its own corrections, so a rebuilt assessment gets the same swaps.
 Safe to run again: a place whose old question is gone is left alone. Number, id, section and skill of the question stay."""
 import html as H, json, os, re
@@ -39,6 +39,8 @@ def scaled(c, fit):
         return re.sub(r' style="([^"]*)"', st, m.group(0), count=1)
     c = re.sub(r'<svg\b[^>]*>', svg, c)
     c = re.sub(r'<div class="gapb"[^>]*></div>', '', c)
+    tall = lambda m: f'<div class="vis" style="min-height:{(re.search(r"(?<![-w])height:([.0-9]+)px", m.group(1)) or [0, 0])[1]}px !important;margin-top:4px">{m.group(1)}'
+    c = re.sub(r'<div class="vis">(<svg\b[^>]*>)', tall, c)                 # never less than its picture, or the picture stands on the words
     c = c.replace('<div class="vis">', '<div class="vis" style="min-height:0 !important;margin-top:4px">')
     if t != 1:
         small = lambda m: re.sub(r'var\(--bh\)', f'(var(--bh) * {t:g})', re.sub(r'([\d.]+)mm', lambda n: f'{float(n.group(1)) * t:.2f}mm', m.group(0)))
@@ -159,9 +161,16 @@ def swap_form(g, h, its, places, slug, tg):
     from fix_test_keys import cells, sig, number
     done = []
     cg, ch = cells(g), cells(h)
+    again = {(sig(p['Q']['student']), str(p['n'])): p for p in places.values() if p.get('refit')}
     for n in range(len(cg) - 1, -1, -1):
         (a, z), (ka, kz) = cg[n], ch[n]; c = g[a:z]; p = places.get(sig(c))
-        if not p or n >= len(its): continue
+        r = again.get((sig(c), str(number(c)))) if n < len(its) else None
+        if r:                                                          # already swapped, its size corrected since
+            gr = grade(its[n].get('grade') or tg)
+            g = g[:a] + cell(c, r['Q']['student'], r['fit'], gr, r.get('gap')) + g[z:]
+            h = h[:ka] + cell(h[ka:kz], r['Q']['key'], r['kfit'], gr, r.get('kgap')) + h[kz:]
+            continue
+        if not p or n >= len(its) or str(p.get('at') or number(c)) != str(number(c)): continue
         num = number(c); old = item(its[n], p, slug); gr = grade(its[n].get('grade') or tg)
         g = g[:a] + cell(c, p['Q']['student'], p['fit'], gr, p.get('gap')) + g[z:]
         h = h[:ka] + cell(h[ka:kz], p['Q']['key'], p['kfit'], gr, p.get('kgap')) + h[kz:]

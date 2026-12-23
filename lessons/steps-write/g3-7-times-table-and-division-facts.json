@@ -161,7 +161,22 @@
    "28 + 7 = 35.",
    "42 + 7 = 49."
   ],
-  "answer": "The missing numbers are 14, 35 and 49."
+  "answer": "The missing numbers are 14, 35 and 49.",
+  "pic": {
+   "fp": "3jhm9u",
+   "make": [
+    ["Make 3 cups of 7 counters. That is 21.", {"k": "grp", "n": 3, "each": 7, "names": ["7", "?", "21"]}],
+    ["Count back: take away 1 cup of 7. Write how many are left.", {"k": "gk", "p": [["grp", 3, 7, {"x": 1}], ["eq", "21 − 7 = [?]"]]}],
+    ["Now make 4 cups: 28. Count on: get 1 more cup of 7. What will the total be?", {"k": "gk", "p": [["row", ["grp", 4, 7, {}], ["grp", 1, 7, {"t": "7", "c": ["b"]}]], ["eq", "28 + 7 = [?]"]]}]
+   ],
+   "see": [
+    ["Look at the track. We know 21, 28 and 42. From 21 to 28 is 7 more.", {"k": "own", "marks": [["ring", 95, 7, 170, 60]]}],
+    ["The first box is before 21. Jump back 7 from 21.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 14, "hi": 49, "step": 7, "ask": [14, 35, 49], "jumps": [[21, 14, "− 7"]]}]],
+    ["The next empty box is after 28. Jump on 7. Do the same from 42.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 14, "hi": 49, "step": 7, "ask": [14, 35, 49], "jumps": [[28, 35, "+ 7"], [42, 49, "+ 7"]]}]],
+    ["To add 7 to 28, add 2 to get to 30. Then add 5.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60]]}, {"k": "open", "stops": ["28", "30", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 5"]], "at": [0, 2, 7]}]],
+    ["So count back 7 or count on 7. Write the 3 numbers.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 7 × 12 = ?",

@@ -945,7 +945,7 @@ def regpoly4(grade, level, rng):
                   stuck='Draw a rhombus (equal sides) and a rectangle (equal angles). Neither is regular. Reteach: regular and irregular polygons.',
                   ell='Say "both". Tick 2 boxes: sides, angles.', tier2='Tick: sides equal? angles equal? Both ticks: regular.',
                   calc=dict(case=case),
-                  steps=[S('Sides all equal?', 'yes' if case in ('sides', 'both') else 'no'), S('Angles all equal?', 'yes' if case in ('angles', 'both') else 'no'),
+                  steps=[S('Sides all equal?', 'yes' if case in ('sides', 'both') else 'no'), S('Angles all equal?', 'yes' if case in ('angles', 'both') else 'no' if case == 'sides' else 'no need to check'),
                          S('It is', want)])
     n = rng.choice([3, 4, 5, 6, 8])
     nm = {3: 'equilateral triangle', 4: 'square', 5: 'regular pentagon', 6: 'regular hexagon', 8: 'regular octagon'}[n]

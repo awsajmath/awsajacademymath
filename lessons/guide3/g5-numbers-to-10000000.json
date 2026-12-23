@@ -204,7 +204,7 @@
    "say": "Find the 3 in the ten thousands place.",
    "ask": "Which numbers have a 3 worth 30,000?",
    "look_for": {
-    "right": "2,437,105 and 5,031,284",
+    "right": "2,437,105, 5,031,284 and 8,130,562",
     "mistake": "Circles 3,300,000: those 3s are worth 3,000,000 and 300,000."
    }
   },

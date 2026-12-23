@@ -167,7 +167,21 @@
    "3 tens is 30."
   ],
   "answer": "3 ten frames are full. 3 tens = 30.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1snuz2o",
+   "make": [
+    ["Put the counters on the table. They are hard to count.", {"k": "own", "crop": [0, 0, 404, 144]}],
+    ["Fill one ten frame. This is 1 ten.", {"k": "gk", "p": [["row", ["tf", 10, 0, {"f": 1}], ["tf", 0, 0, {"f": 1}], ["tf", 0, 0, {"f": 1}], {"gap": 24}]]}],
+    ["Fill the next frame. Then fill the next.", {"k": "gk", "p": [["row", ["tf", 10, 0, {"f": 1}], ["tf", 10, 0, {"f": 1}], ["tf", 10, 0, {"f": 1}], {"gap": 24}]]}]
+   ],
+   "see": [
+    ["Look at the counters. Then look at the ten frames.", {"k": "own"}],
+    ["Each full frame is 1 ten. It is 10.", {"k": "own", "marks": [["ring", 2, 168, 134, 56]]}],
+    ["Count the frames in 10s: 10, 20 ...", {"k": "own", "crop": [0, 130, 426, 96], "marks": [["fill", 0, 126, 426, 38, "w"], ["t", 69, 150, "10", "b", 24], ["t", 213, 150, "20", "b", 24], ["t", 357, 150, "?", "b", 24]]}],
+    ["So write how many tens. Then write the number.", [{"k": "own", "crop": [0, 160, 426, 66]}, {"k": "gk", "p": [["eq", "[?] tens = [?]", 38]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: how many straws and how many tens?",
@@ -184,7 +198,21 @@
    "50 straws is 5 tens."
   ],
   "answer": "There are 50 straws: 5 tens.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "fmtmdb",
+   "make": [
+    ["Count 10 straws. Put a band on. This is 1 ten.", {"k": "own", "crop": [-70, 0, 200, 113.6], "marks": [["fill", 64, 0, 70, 113.6, "w"]]}],
+    ["Make a bundle for each one you see.", {"k": "own"}],
+    ["Touch each bundle. Count in 10s.", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6], ["ring", 67, 1, 57, 111.6], ["ring", 133, 1, 57, 111.6], ["ring", 199, 1, 57, 111.6], ["ring", 265, 1, 57, 111.6]]}]
+   ],
+   "see": [
+    ["Point to 1 bundle. It is 10 straws.", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6]]}],
+    ["Jump 10 for each bundle. Count in 10s.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bundle"], [10, 20, "1 bundle"], [20, 30, "1 bundle"], [30, 40, "1 bundle"], [40, 50, "1 bundle"]], "ask": [50]}]],
+    ["Each bundle is 1 ten. Count the tens: 1, 2 ...", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6], ["ring", 67, 1, 57, 111.6], ["ring", 133, 1, 57, 111.6], ["ring", 199, 1, 57, 111.6], ["ring", 265, 1, 57, 111.6]]}],
+    ["So write how many straws and how many tens.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["eq", "[?] straws", 38], ["eq", "[?] tens", 38]]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We decide: which pictures show 30?",
@@ -203,7 +231,22 @@
    "Circle A and C."
   ],
   "answer": "A and C show 30. B is 21. D is 29.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "njbx4g",
+   "make": [
+    ["Fill 3 ten frames. This is 30.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 10], ["tf", 10], {"gap": 24}], ["t", "30: 3 full tens"]]}],
+    ["Make B. Count the full tens. Are there 3?", {"k": "own", "crop": [620, 46, 274, 122]}],
+    ["Build D. Look at the last frame. Is it full?", {"k": "gk", "p": [["row", ["tf", 10, 0, {"f": 1}], ["tf", 10, 0, {"f": 1}], ["tf", 9, 0, {"f": 1}], {"gap": 24}]]}]
+   ],
+   "see": [
+    ["Look at A. Count the full tens.", {"k": "own", "crop": [0, 0, 494, 176]}],
+    ["Look at B. Count the full tens.", {"k": "own", "crop": [510, 0, 494, 176]}],
+    ["Look at C. Count 10 in each box.", {"k": "own", "crop": [0, 192, 494, 176]}],
+    ["Look at D. Is the last frame full?", {"k": "own", "crop": [510, 192, 494, 176]}],
+    ["So circle each picture with 3 full tens.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the missing tens and numbers in the table.",
@@ -221,7 +264,22 @@
    "5 tens is 50."
   ],
   "answer": "The missing parts are 2 tens, 30, and 50 and 5 tens.",
-  "note": "Card text shows only 'Complete the table'; the rows (2, 3 and 5 rods) are taken from the guide and key."
+  "note": "Card text shows only 'Complete the table'; the rows (2, 3 and 5 rods) are taken from the guide and key.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Row 1: put down the rods. Count them.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}],
+    ["Row 2: put down the rods. Count in 10s.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "3 tens"}]]}],
+    ["Row 3: put down the rods. Count in 10s.", {"k": "gk", "p": [["b10", 0, 5, 0, {}]]}]
+   ],
+   "see": [
+    ["Point to 1 rod. It is 1 ten.", {"k": "own", "marks": [["ring", 9, 45, 89, 15]]}],
+    ["Row 1 shows 20. Count the rods. How many tens?", {"k": "own", "marks": [["ring", 7, 44, 184, 18], ["ring", 332, 48, 48, 40]]}],
+    ["Row 2 shows 3 tens. Count in 10s.", {"k": "own", "marks": [["ring", 7, 96, 184, 30], ["ring", 217, 100, 64, 40]]}],
+    ["Row 3: count the rods. Then count in 10s.", {"k": "own", "marks": [["ring", 7, 148, 184, 43], ["ring", 217, 152, 64, 40], ["ring", 332, 152, 48, 40]]}],
+    ["So write the 4 missing numbers.", {"k": "own", "marks": [["ring", 332, 48, 48, 40], ["ring", 217, 100, 64, 40], ["ring", 217, 152, 64, 40], ["ring", 332, 152, 48, 40]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: how many bean bags make 50 points?",
@@ -237,7 +295,21 @@
    "Count in 10s to 50.",
    "5 bean bags."
   ],
-  "answer": "Mona has 5 bean bags."
+  "answer": "Mona has 5 bean bags.",
+  "pic": {
+   "fp": "oy1zqi",
+   "make": [
+    ["Put 1 bean bag in the hoop. Say 10.", {"k": "grp", "n": 1, "each": 1, "as": "cube", "names": ["10 points"]}],
+    ["Put in 1 more. Say 20.", {"k": "grp", "n": 1, "each": 2, "as": "cube", "names": ["20 points"]}],
+    ["Put in 1 more each time. Stop at 50.", [{"k": "grp", "n": 1, "each": 3, "as": "cube", "names": ["30 points"]}, {"k": "gk", "p": [["t", "Keep going. Stop at 50 points."]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the hoop.", {"k": "own"}],
+    ["Look at the hoop. We draw 1 bag for each 10.", {"k": "own", "marks": [["fill", 44, 44, 34, 32, "r"], ["path", "M44 44 H78 V76 H44 Z", "r"], ["t", 61, 60, "10", "n", 26]]}],
+    ["Each jump is 1 bag. Keep going to 50.", [{"k": "own", "h": 150, "marks": [["fill", 44, 44, 34, 32, "r"], ["path", "M44 44 H78 V76 H44 Z", "r"], ["t", 61, 60, "10", "n", 26], ["fill", 90, 44, 34, 32, "r"], ["path", "M90 44 H124 V76 H90 Z", "r"], ["t", 107, 60, "10", "n", 26]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bag"], [10, 20, "1 bag"]]}]],
+    ["So draw all the bags. Write how many.", [{"k": "own", "marks": [["fill", 44, 44, 34, 32, "r"], ["path", "M44 44 H78 V76 H44 Z", "r"], ["t", 61, 60, "10", "n", 26], ["fill", 90, 44, 34, 32, "r"], ["path", "M90 44 H124 V76 H90 Z", "r"], ["t", 107, 60, "10", "n", 26]]}, {"k": "gk", "p": [["eq", "[?] bean bags", 38]]}]]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is 19 greater than 20?",
@@ -253,13 +325,27 @@
    "19 is 1 ten, 9 ones.",
    "20 is greater."
   ],
-  "answer": "No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater."
+  "answer": "No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.",
+  "pic": {
+   "fp": "yujp8l",
+   "make": [
+    ["Build 19. Fill the first frame, then the next.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 9], {"gap": 24}], ["t", "19"]]}],
+    ["Build 20 under it.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 9], {"gap": 24}], ["t", "19"], ["row", ["tf", 10], ["tf", 10], {"gap": 24}], ["t", "20"]]}],
+    ["Look for the empty box. Which has more full frames?", "="]
+   ],
+   "see": [
+    ["Look at 19. Ring the full tens.", {"k": "own", "marks": [["ring", 5, 49, 116, 50]]}],
+    ["Look at 20. Ring the full tens.", {"k": "own", "marks": [["ring", 5, 49, 116, 50], ["ring", 149, 49, 116, 50], ["ring", 149, 105, 116, 50]]}],
+    ["Compare the tens first. Which has more tens?", [{"k": "own", "h": 170, "marks": [["ring", 5, 49, 116, 50], ["ring", 149, 49, 116, 50], ["ring", 149, 105, 116, 50]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"], ["2", "0"]], {"hl": 0, "names": ["19", "20"]}]]}]],
+    ["So circle Yes or No. Then circle greater or less.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["t", "20 is ... than 19."], ["opt", ["greater", "less"]]]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: how many straws?",
   "steps": [
-   "Each bundle is 10 straws. Count the bundles in 10s.",
-   "Touch each bundle: 3 bundles.",
+   "1 bundle is 10 straws.",
+   "Jump 10 for each bundle: 3 jumps.",
    "There are no loose straws.",
    "So there are 3 tens and 0 ones: 30 straws."
   ],
@@ -270,14 +356,33 @@
    "3 tens is 30."
   ],
   "answer": "There are 30 straws: 3 tens and 0 ones.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "9zz77q",
+   "make": [
+    ["Count 10 straws. Put a band on. This is 1 ten.", {"k": "own", "crop": [-70, 0, 200, 113.6], "marks": [["fill", 64, 0, 70, 113.6, "w"]]}],
+    ["Make a bundle for each one you see.", {"k": "own"}],
+    ["Touch each bundle. Count in 10s.", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6], ["ring", 67, 1, 57, 111.6], ["ring", 133, 1, 57, 111.6]]}]
+   ],
+   "see": [
+    ["Point to 1 bundle. It is 10 straws.", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6]]}],
+    ["Jump 10 for each bundle. Count in 10s.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bundle"], [10, 20, "1 bundle"], [20, 30, "1 bundle"]], "ask": [30]}]],
+    ["So write how many straws.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[?] straws", 38]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: 2 full frames in ones and in tens.",
   "steps": [
-   "Each full frame has 10 counters. Count the counters in 10s.",
-   "A full frame is 1 ten. Count the frames.",
-   "Each frame is 10 ones and also 1 ten.",
+   "1 full frame has 10 ones. That is 1 ten.",
+   "Count the ones. Jump 10 for each frame.",
+   "Count the tens. Each full frame is 1 ten.",
    "So 2 full frames is 20 ones. It is also 2 tens."
   ],
   "why": "10 ones make 1 ten. 20 ones make 2 tens.",
@@ -287,7 +392,27 @@
    "20 ones is 2 tens."
   ],
   "answer": "20 ones and 2 tens.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "lihtb0",
+   "make": [
+    ["Fill 1 ten frame. Count 10 ones.", {"k": "gk", "p": [["row", ["tf", 10, 0, {"f": 1}], ["tf", 0, 0, {"f": 1}], {"gap": 24}]]}],
+    ["Fill the next frame. Count on from 10.", {"k": "gk", "p": [["row", ["tf", 10, 0, {"f": 1}], ["tf", 10, 0, {"f": 1}], {"gap": 24}]]}],
+    ["Touch each full frame. Each one is 1 ten.", "="]
+   ],
+   "see": [
+    ["Look at 1 frame. 10 ones make 1 ten.", {"k": "own", "marks": [["ring", 2, 2, 134, 56]]}],
+    ["Count the ones. Jump 10 for each frame.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": 10, "jumps": [[0, 10, "1 frame"], [10, 20, "1 frame"]], "ask": [20]}]],
+    ["Now count the tens. Point to each full frame.", {"k": "own", "marks": [["ring", 2, 2, 134, 56], ["ring", 146, 2, 134, 56]]}],
+    ["So write how many ones and how many tens.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "[?] ones", 38], ["eq", "[?] tens", 38]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: Noor's number.",
@@ -303,15 +428,30 @@
    "1 more ten.",
    "Noor has 3 tens: 30."
   ],
-  "answer": "Noor has 3 tens: 30."
+  "answer": "Noor has 3 tens: 30.",
+  "pic": {
+   "fp": "1404erq",
+   "make": [
+    ["Give Ali 2 rods.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "Ali"}]]}],
+    ["Give Noor 2 rods, the same as Ali.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "Ali"}], ["b10", 0, 2, 0, {"lab": "Noor"}], {"gap": 90}]]}],
+    ["Give Noor 1 more rod. Count the rods.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "Ali"}], ["b10", 0, 2, 0, {"a": [0, 1, 0], "lab": "Noor"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Ali's 2 tens.", {"k": "own"}],
+    ["Draw Ali's 2 tens as a bar.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[10, "10", "o"], [10, "10", "o"]]}]}]],
+    ["Draw the same for Noor. Draw 1 more ten.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[10, "10", "o"], [10, "10", "o"]]}, {"lab": "Noor", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "g"]]}]}]],
+    ["Count Noor's tens in 10s.", [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "g"]]}]}, {"k": "line", "lo": 0, "hi": 30, "step": 10, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]], "ask": [30]}]],
+    ["So write Noor's number.", {"k": "gk", "p": [["eq", "Noor: [?] tens", 38], ["eq", "Noor: [?]", 38]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Each box is 10 more. Jump +10.",
-   "10, then +10.",
-   "30, then +10.",
-   "So the track is 10, 20, 30, 40, 50."
+   "Read the track: 10, 30, 50.",
+   "Start at 10. Jump on 10.",
+   "Start at 30. Jump on 10.",
+   "So the missing numbers are 20 and 40."
   ],
   "why": "Counting in tens adds 1 ten each time.",
   "say": [
@@ -320,7 +460,27 @@
    "10, 20, 30, 40, 50."
   ],
   "answer": "The missing numbers are 20 and 40.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "ayn23f",
+   "make": [
+    ["Put down 1 rod. This is 10.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "10"}]]}],
+    ["Add 1 more rod. What is 10 more?", {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 1, 0], "lab": "?"}]]}],
+    ["Build 30. Add 1 more rod. What is 10 more?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"a": [0, 1, 0], "lab": "?"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Point to 10, 30 and 50.", {"k": "own", "marks": [["ring", 6, 6, 62, 52], ["ring", 138, 6, 62, 52], ["ring", 270, 6, 62, 52]]}],
+    ["Start at 10. Jump on 10.", {"k": "own", "crop": [0, -50, 338, 116], "marks": [["fill", 73, 7, 60, 50, "w"], ["t", 103.0, 32.0, "?", "b", 26], ["ring", 7, 6, 60, 52], ["path", "M41.0 0 Q70.0 -40 99.0 0 M88.0 -5 L99.0 0 L98.0 -12", "r"], ["t", 70.0, -34, "10 more", "r", 18]]}],
+    ["Start at 30. Jump on 10.", {"k": "own", "crop": [0, -50, 338, 116], "marks": [["fill", 205, 7, 60, 50, "w"], ["t", 235.0, 32.0, "?", "b", 26], ["ring", 139, 6, 60, 52], ["path", "M173.0 0 Q202.0 -40 231.0 0 M220.0 -5 L231.0 0 L230.0 -12", "r"], ["t", 202.0, -34, "10 more", "r", 18]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "marks": [["ring", 72, 6, 62, 52], ["ring", 204, 6, 62, 52]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: which pictures show 40?",
@@ -329,7 +489,7 @@
    "A: 4 full tens, no ones left over. Yes.",
    "B: only loose cubes. No.",
    "C: 4 full tens, no ones left over. Yes.",
-   "D: not 4 full tens. No.",
+   "D: 3 full tens and some loose straws. No.",
    "So circle A and C. B is 4. D is 39."
   ],
   "why": "40 has 4 full tens and 0 ones. B and D do not.",
@@ -339,7 +499,30 @@
    "Circle A and C."
   ],
   "answer": "A and C show 40. B is 4. D is 39.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "4nysb1",
+   "make": [
+    ["Put down 4 rods. This is 40.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Build B: 4 cubes. Is a cube a ten?", {"k": "gk", "p": [["b10", 0, 0, 4, {}]]}],
+    ["Make D. Count the tens, then the ones.", {"k": "own", "crop": [335, 240, 290, 106]}]
+   ],
+   "see": [
+    ["Look at A. Count the full tens.", {"k": "own", "crop": [0, 0, 309.3, 170]}],
+    ["Look at B. Are there any full tens?", {"k": "own", "crop": [325.3, 0, 309.3, 170]}],
+    ["Look at C. Count the full tens.", {"k": "own", "crop": [0, 186, 309.3, 170]}],
+    ["Look at D. Are any ones left over?", {"k": "own", "crop": [325.3, 186, 309.3, 170]}],
+    ["So circle each picture with 4 full tens.", {"k": "own"}]
+   ],
+   "w": [
+    4,
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how many dates?",
@@ -356,7 +539,21 @@
    "There are 50 dates."
   ],
   "answer": "There are 50 dates.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "oderbb",
+   "make": [
+    ["Put 10 counters in 1 cup.", {"k": "grp", "n": 5, "each": 10, "done": 1}],
+    ["Put 10 counters in each cup.", {"k": "grp", "n": 5, "each": 10}],
+    ["Touch each cup. Count in 10s.", {"k": "grp", "n": 5, "each": 10, "names": ["10", "20", "30", "40", "?"]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the bags.", {"k": "own"}],
+    ["Point to 1 bag. It has 10 dates.", {"k": "own", "marks": [["ring", 2, 2, 48, 61]]}],
+    ["Jump 10 for each bag. Count in 10s.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bag"], [10, 20, "1 bag"], [20, 30, "1 bag"], [30, 40, "1 bag"], [40, 50, "1 bag"]], "ask": [50]}]],
+    ["So write how many dates there are.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[?] dates", 38]]}]]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We decide: is 5 tens equal to 5?",
@@ -371,7 +568,21 @@
    "Count 5 tens in 10s.",
    "5 tens is 50."
   ],
-  "answer": "No. 5 tens is equal to 50."
+  "answer": "No. 5 tens is equal to 50.",
+  "pic": {
+   "fp": "1n2f7su",
+   "make": [
+    ["Put down 5 counters. This is 5.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}], ["t", "5"]]}],
+    ["Now fill 5 ten frames. This is 5 tens.", [{"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}], ["t", "5"]]}, {"k": "own"}]],
+    ["Look at both. Are they the same?", "="]
+   ],
+   "see": [
+    ["Look at 1 full frame. It is 1 ten.", {"k": "own", "marks": [["ring", 1, 1, 102, 44]]}],
+    ["Count the frames in 10s. Jump 10 for each.", [{"k": "own"}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 10, "jumps": [[0, 10, "1 ten"], [10, 20, "1 ten"], [20, 30, "1 ten"], [30, 40, "1 ten"], [40, 50, "1 ten"]], "ask": [50]}]],
+    ["Find 5 on the line. Do 5 tens stop there?", [{"k": "own"}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "ask": [50], "pts": [[5, "5"]]}]],
+    ["So circle Yes or No. Then write the number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "5 tens = [?]", 38]]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: Khalid's number.",
@@ -388,5 +599,51 @@
    "Khalid has 5 tens: 50."
   ],
   "answer": "Khalid has 5 tens: 50."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Start at 10.",
+   "Each mark is 1 more. Count on to the arrow.",
+   "So the arrow is on 17."
+  ],
+  "why": "Each mark on the line is 1 more.",
+  "say": [
+   "Start at 10.",
+   "Count each mark.",
+   "The arrow is on 17."
+  ],
+  "answer": "The arrow is on 17.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Find 10 at the start. Point to it.", {"k": "own", "marks": [["ring", 2, 72, 40, 32]]}],
+    ["Touch each mark. Count on to the arrow.", {"k": "own", "marks": [["dot", 64, 56, "r"], ["dot", 106, 56, "r"], ["dot", 148, 56, "r"], ["dot", 190, 56, "r"], ["dot", 232, 56, "r"], ["dot", 274, 56, "r"], ["dot", 316, 56, "r"]]}],
+    ["So write the number under the arrow.", {"k": "own", "marks": [["ring", 300, 2, 32, 46]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many full tens are in 12.",
+  "steps": [
+   "A full ten frame is 1 ten.",
+   "Check each frame. Is it full?",
+   "2 counters are not a full ten.",
+   "So 12 has 1 full ten and 2 ones."
+  ],
+  "why": "10 ones make 1 ten. 12 is 10 and 2 more.",
+  "say": [
+   "A full frame is 1 ten.",
+   "12 is 1 ten and 2 ones."
+  ],
+  "answer": "There is 1 full ten.",
+  "pic": {
+   "fp": "1tf9cm9",
+   "see": [
+    ["Look at frame 1. It is full. It has 10 counters.", {"k": "own", "marks": [["ring", 1, 1, 106, 46]]}],
+    ["Look at frame 2. Is it full?", {"k": "own", "marks": [["ring", 115, 1, 106, 46]]}],
+    ["So write how many full tens.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[?] full tens", 38]]}]]
+   ]
+  }
  }
 }

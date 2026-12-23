@@ -353,188 +353,115 @@
   "pic": {
    "fp": "1yz31t0",
    "make": [
-    [
-     "Draw an acute angle like Mo's angle. Take a sheet of paper with a square corner.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          40,
-          "",
-          "o"
-         ]
-        ],
-        "from": 140,
-        "t": "Mo's angle"
-       },
-       {
-        "parts": [
-         [
-          90,
-          "",
-          "g"
-         ]
-        ],
-        "from": 90,
-        "t": "paper corner"
-       }
-      ]
-     }
-    ],
-    [
-     "Put the paper corner on the angle. The angle opens less than the square corner.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        50,
-        "",
-        "w"
-       ],
-       [
-        40,
-        "",
-        "o"
-       ]
-      ],
-      "from": 90
-     }
-    ],
-    [
-     "Put a protractor on the angle. One line points to 140. Mo read this number.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        40,
-        "",
-        "o"
-       ]
-      ],
-      "prot": true,
-      "from": 140
-     }
-    ],
-    [
-     "Look at the other line. It is at 180, not at 0. Count the tens between the 2 lines.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw an acute angle like Mo's angle. Take a sheet of paper with a square corner.", {"k": "angle", "angles": [{"parts": [[40, "", "o"]], "from": 140, "t": "Mo's angle"}, {"parts": [[90, "", "g"]], "from": 90, "t": "paper corner"}]}],
+    ["Put the paper corner on the angle. The angle opens less than the square corner.", {"k": "angle", "parts": [[50, "", "w"], [40, "", "o"]], "from": 90}],
+    ["Put a protractor on the angle. One line points to 140. Mo read this number.", {"k": "angle", "parts": [[40, "", "o"]], "prot": true, "from": 140}],
+    ["Look at the other line. It is at 180, not at 0. Count the tens between the 2 lines.", {"+": 1}]
    ],
    "see": [
-    [
-     "Draw Mo's acute angle. Next to it draw a real angle of 140°. Do they look the same?",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          40,
-          "",
-          "o"
-         ]
-        ],
-        "from": 140,
-        "t": "Mo's angle"
-       },
-       {
-        "parts": [
-         [
-          140,
-          "",
-          "g"
-         ]
-        ],
-        "from": 40,
-        "t": "a real 140° angle"
-       }
-      ]
-     }
-    ],
-    [
-     "Put a square corner between them. An acute angle opens less than this. 140° opens more.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          40,
-          "",
-          "o"
-         ]
-        ],
-        "from": 140,
-        "t": "Mo's angle"
-       },
-       {
-        "parts": [
-         [
-          90,
-          "",
-          "n"
-         ]
-        ],
-        "from": 90,
-        "t": "square corner"
-       },
-       {
-        "parts": [
-         [
-          140,
-          "",
-          "g"
-         ]
-        ],
-        "from": 40,
-        "t": "140°"
-       }
-      ]
-     }
-    ],
-    [
-     "Look at the numbers Mo used. They start at 0 on the wrong side of the angle.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        40,
-        "",
-        "o"
-       ]
-      ],
-      "prot": true,
-      "from": 140
-     }
-    ],
-    [
-     "So write the degrees of a square corner. Then write what Mo read wrong.",
-     [
-      {
-       "k": "angle",
-       "parts": [
-        [
-         40,
-         "",
-         "o"
-        ]
-       ],
-       "prot": true,
-       "from": 140
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "An acute angle is less than ? °",
-        "Mo read the wrong ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw Mo's acute angle. Next to it draw a real angle of 140°. Do they look the same?", {"k": "angle", "angles": [{"parts": [[40, "", "o"]], "from": 140, "t": "Mo's angle"}, {"parts": [[140, "", "g"]], "from": 40, "t": "a real 140° angle"}]}],
+    ["Put a square corner between them. An acute angle opens less than this. 140° opens more.", {"k": "angle", "angles": [{"parts": [[40, "", "o"]], "from": 140, "t": "Mo's angle"}, {"parts": [[90, "", "n"]], "from": 90, "t": "square corner"}, {"parts": [[140, "", "g"]], "from": 40, "t": "140°"}]}],
+    ["Look at the numbers Mo used. They start at 0 on the wrong side of the angle.", {"k": "angle", "parts": [[40, "", "o"]], "prot": true, "from": 140}],
+    ["So write the degrees of a square corner. Then write what Mo read wrong.", [{"k": "angle", "parts": [[40, "", "o"]], "prot": true, "from": 140}, {"k": "eq", "rows": ["An acute angle is less than ? °", "Mo read the wrong ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which angles are obtuse?",
+  "steps": [
+   "A is wider than 90° and less than 180°. A is obtuse.",
+   "B is less than 90°. B is acute.",
+   "C is wider than 90° and less than 180°. C is obtuse.",
+   "D is exactly 90°. D is a right angle.",
+   "So circle A and C."
+  ],
+  "why": "An obtuse angle is wider than a right angle, but less than a straight line.",
+  "say": [
+   "Obtuse is more than 90°,",
+   "and less than 180°.",
+   "A and C are obtuse."
+  ],
+  "answer": "A and C are obtuse.",
+  "pic": {
+   "fp": "1sf97ye",
+   "make": [
+    ["Take paper with a square corner. The corner is a right angle, 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "in": "paper corner", "c": "o"}]}],
+    ["Put the paper corner on A. Is A wider than the corner?", {"k": "own", "marks": [["path", "M66.4,39.3 L66.4,101.3 L128.4,101.3 M66.4,86.3 h15 v15", "o"]]}],
+    ["Now put the corner on B. Then on C. Then on D.", {"k": "own", "marks": [["path", "M288.5,28.099999999999994 L288.5,90.1 L350.5,90.1 M288.5,75.1 h15 v15", "o"], ["path", "M97.2,204.8 L97.2,266.8 L159.2,266.8 M97.2,251.8 h15 v15", "o"], ["path", "M288.5,231 L288.5,293 L350.5,293 M288.5,278 h15 v15", "o"]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. The blue mark shows the angle.", {"k": "own", "marks": []}],
+    ["Obtuse means wider than a right angle, but not as wide as a straight line.", {"k": "angle", "angles": [{"parts": [[90, "90°", "o"]], "t": "right"}, {"parts": [[120, "", "g"]], "t": "obtuse"}, {"parts": [[180, "180°", "p"]], "t": "straight"}]}],
+    ["Look at A. The orange corner is 90°. Is A wider? Is it past straight?", {"k": "own", "marks": [["ring", 26, 4, 160, 172], ["path", "M66.4,39.3 L66.4,101.3 L128.4,101.3 M66.4,86.3 h15 v15", "o"]]}],
+    ["Look at B. Is it wider than the orange corner?", {"k": "own", "marks": [["ring", 262, 4, 140, 172], ["path", "M288.5,28.099999999999994 L288.5,90.1 L350.5,90.1 M288.5,75.1 h15 v15", "o"]]}],
+    ["Look at C. Is it wider than the corner? Is it past straight?", {"k": "own", "marks": [["ring", 4, 198, 186, 166], ["path", "M97.2,204.8 L97.2,266.8 L159.2,266.8 M97.2,251.8 h15 v15", "o"]]}],
+    ["Look at D. Is it wider than the corner, or the same?", {"k": "own", "marks": [["ring", 262, 186, 140, 175], ["path", "M288.5,231 L288.5,293 L350.5,293 M288.5,278 h15 v15", "o"]]}],
+    ["So circle every angle that is between 90° and 180°.", [{"k": "own", "marks": [["path", "M66.4,39.3 L66.4,101.3 L128.4,101.3 M66.4,86.3 h15 v15", "o"], ["path", "M288.5,28.099999999999994 L288.5,90.1 L350.5,90.1 M288.5,75.1 h15 v15", "o"], ["path", "M97.2,204.8 L97.2,266.8 L159.2,266.8 M97.2,251.8 h15 v15", "o"], ["path", "M288.5,231 L288.5,293 L350.5,293 M288.5,278 h15 v15", "o"]], "h": 250}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which angles are acute?",
+  "steps": [
+   "A is smaller than 90°. A is acute.",
+   "B is wider than 90°. B is obtuse.",
+   "C is smaller than 90°. C is acute.",
+   "The blue mark on D turns past a straight line. D is more than 180°.",
+   "So circle A and C."
+  ],
+  "why": "An acute angle is smaller than a right angle. We check with a square corner.",
+  "say": [
+   "Acute is less than 90°.",
+   "A and C are acute."
+  ],
+  "answer": "A and C are acute.",
+  "pic": {
+   "fp": "udnknd",
+   "make": [
+    ["Take paper with a square corner. The corner is a right angle, 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "in": "paper corner", "c": "o"}]}],
+    ["Put the paper corner on A. Is A smaller than the corner?", {"k": "own", "marks": [["path", "M59.5,18.5 L59.5,80.5 L121.5,80.5 M59.5,65.5 h15 v15", "o"]]}],
+    ["Now put the corner on B. Then on C. Then on D.", {"k": "own", "marks": [["path", "M308.5,33.3 L308.5,95.3 L370.5,95.3 M308.5,80.3 h15 v15", "o"], ["path", "M59.5,225.3 L59.5,287.3 L121.5,287.3 M59.5,272.3 h15 v15", "o"], ["path", "M326.2,198.6 L326.2,248.6 L376.2,248.6 M326.2,233.6 h15 v15", "o"]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. The blue mark shows the angle.", {"k": "own", "marks": []}],
+    ["Acute means smaller than a right angle.", {"k": "angle", "angles": [{"parts": [[45, "", "g"]], "t": "acute"}, {"parts": [[90, "90°", "o"]], "t": "right"}]}],
+    ["Look at A. The orange corner is 90°. Is A smaller?", {"k": "own", "marks": [["ring", 28, 6, 146, 168], ["path", "M59.5,18.5 L59.5,80.5 L121.5,80.5 M59.5,65.5 h15 v15", "o"]]}],
+    ["Look at B. Is it smaller than the orange corner?", {"k": "own", "marks": [["ring", 256, 6, 150, 168], ["path", "M308.5,33.3 L308.5,95.3 L370.5,95.3 M308.5,80.3 h15 v15", "o"]]}],
+    ["Look at C. Is it smaller than the corner?", {"k": "own", "marks": [["ring", 28, 192, 146, 166], ["path", "M59.5,225.3 L59.5,287.3 L121.5,287.3 M59.5,272.3 h15 v15", "o"]]}],
+    ["Look at D. Follow the blue mark. How far does it turn?", {"k": "own", "marks": [["ring", 238, 180, 186, 175], ["path", "M326.2,198.6 L326.2,248.6 L376.2,248.6 M326.2,233.6 h15 v15", "o"]]}],
+    ["So circle every angle that is smaller than 90°.", [{"k": "own", "marks": [["path", "M59.5,18.5 L59.5,80.5 L121.5,80.5 M59.5,65.5 h15 v15", "o"], ["path", "M308.5,33.3 L308.5,95.3 L370.5,95.3 M308.5,80.3 h15 v15", "o"], ["path", "M59.5,225.3 L59.5,287.3 L121.5,287.3 M59.5,272.3 h15 v15", "o"], ["path", "M326.2,198.6 L326.2,248.6 L376.2,248.6 M326.2,233.6 h15 v15", "o"]], "h": 250}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is this angle 140°?",
+  "steps": [
+   "The angle is smaller than a right angle. It is acute.",
+   "An acute angle is less than 90°. It cannot be 140°.",
+   "Start at 0 on the right. Follow the blue numbers to the red line.",
+   "So the angle is 40°, not 140°. Circle False."
+  ],
+  "why": "A protractor has 2 rows of numbers. Use the row that has 0 on the first side of the angle.",
+  "say": [
+   "The angle is acute.",
+   "It is less than 90°.",
+   "It is 40°, not 140°."
+  ],
+  "answer": "False. Faisal read the wrong scale. The angle is acute: 40°.",
+  "pic": {
+   "fp": "1ayynxa",
+   "make": [
+    ["Take paper with a square corner. The corner is a right angle, 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "in": "paper corner", "c": "o"}]}],
+    ["Put the corner on the angle. Is the angle smaller or wider?", {"k": "own", "marks": [["path", "M264,100 L264,268 L432,268 M264,242 h26 v26", "o"]]}],
+    ["The angle is smaller than the corner. Can it be more than 90°?", [{"k": "own", "marks": [["path", "M264,100 L264,268 L432,268 M264,242 h26 v26", "o"]], "h": 230}, {"k": "cards", "items": ["less than 90°", "more than 90°"]}]]
+   ],
+   "see": [
+    ["Look at the red angle. Faisal reads 140 on the black numbers.", {"k": "own", "marks": [["ring", 392, 122, 48, 34]]}],
+    ["Is the red angle smaller or wider than a right angle?", {"k": "own", "marks": [["path", "M264,100 L264,268 L432,268 M264,242 h26 v26", "o"]]}],
+    ["It is smaller. It is an acute angle, less than 90°.", [{"k": "own", "marks": [["path", "M264,100 L264,268 L432,268 M264,242 h26 v26", "o"]], "h": 250}, {"k": "angle", "angles": [{"parts": [[45, "", "g"]], "t": "acute"}, {"parts": [[90, "90°", "o"]], "t": "right"}]}]],
+    ["The angle starts at the right side. Which numbers have 0 there: black or blue?", {"k": "own", "marks": [["ring", 415, 253, 34, 26]]}],
+    ["The blue numbers have 0 there. Follow them up: 0, 10, 20 ...", {"k": "own", "marks": [["ring", 415, 253, 34, 26], ["path", "M397.8,261.0 A134,134 0 0 0 371.0,187.4 M372.0,203.1 L371.0,187.4 L385.3,192.2", "b"]]}],
+    ["So read the blue number at the red line. Is it 140? Circle True or False.", [{"k": "own", "marks": [["path", "M397.8,261.0 A134,134 0 0 0 371.0,187.4 M372.0,203.1 L371.0,187.4 L385.3,192.2", "b"]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
  }

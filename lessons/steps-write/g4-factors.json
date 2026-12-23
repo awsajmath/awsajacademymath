@@ -131,7 +131,21 @@
    "Multiples are in the 9s.",
    "The factors are 1, 3 and 9."
   ],
-  "answer": "No. 18, 27 and 36 are multiples of 9. The factors of 9 are 1, 3 and 9."
+  "answer": "No. 18, 27 and 36 are multiples of 9. The factors of 9 are 1, 3 and 9.",
+  "pic": {
+   "fp": "1medua6",
+   "make": [
+    ["Take 9 counters. Make 1 row of 9. None are left over.", {"k": "arr", "r": 1, "c": 9}],
+    ["Now make 3 equal rows. None are left over.", {"k": "arr", "r": 3, "c": 3}],
+    ["Try to put 1 counter in each of 18 places. 9 places stay empty.", {"k": "gk", "p": [["cu", [[9, "r"], [9, "e"]], {"per": 18}]]}]
+   ],
+   "see": [
+    ["Look at what Mo says. Read the 3 numbers.", {"k": "own", "marks": [["ring", 14, 44, 145, 34]]}],
+    ["Factors make equal rows with 9 counters, none left over. Look at the 2 ways.", [{"k": "own", "marks": [], "h": 120}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}]],
+    ["Count in 9s. Look where 18, 27 and 36 are.", [{"k": "own", "marks": [["ring", 14, 44, 145, 34]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "jumps": [[0, 9, "+ 9"], [9, 18, "+ 9"], [18, 27, "+ 9"], [27, 36, "+ 9"]], "lab": [0, 9, 18, 27, 36], "ask": [], "ring": [18, 27, 36]}]],
+    ["So decide: are Mo's numbers factors of 9? Circle Yes or No. Then write the factors.", [{"k": "own", "marks": [], "h": 120}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the factor pair of 15 shown by the array.",
@@ -186,277 +200,16 @@
   "pic": {
    "fp": "xrepqw",
    "make": [
-    [
-     "Take 35 counters. Make rows of 7. All rows are full. None are left over.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7,
-      "top": "7"
-     }
-    ],
-    [
-     "Try groups of 3. Are any left over?",
-     {
-      "k": "grp",
-      "n": 11,
-      "left": 2,
-      "each": 3
-     }
-    ],
-    [
-     "Try groups of 10. Are any left over?",
-     {
-      "k": "grp",
-      "n": 3,
-      "left": 5,
-      "each": 10
-     }
-    ],
-    [
-     "Try 1, 5, 35 and 70 the same way. Do you have enough counters for a group?",
-     {
-      "k": "cards",
-      "items": [
-       "1",
-       "3",
-       "5",
-       "7",
-       "10",
-       "35",
-       "70"
-      ],
-      "w": 7
-     }
-    ]
+    ["Take 35 counters. Make rows of 7. All rows are full. None are left over.", {"k": "arr", "r": 5, "c": 7, "top": "7"}],
+    ["Try groups of 3. Are any left over?", {"k": "grp", "n": 11, "left": 2, "each": 3}],
+    ["Try groups of 10. Are any left over?", {"k": "grp", "n": 3, "left": 5, "each": 10}],
+    ["Try 1, 5, 35 and 70 the same way. Do you have enough counters for a group?", {"k": "cards", "items": ["1", "3", "5", "7", "10", "35", "70"], "w": 7}]
    ],
    "see": [
-    [
-     "Jump to 35 in 5s over the line. Jump in 7s under the line. Both land on 35.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 35,
-      "step": 1,
-      "lab": 5,
-      "jumps": [
-       [
-        0,
-        5,
-        "5"
-       ],
-       [
-        5,
-        10,
-        "5"
-       ],
-       [
-        10,
-        15,
-        "5"
-       ],
-       [
-        15,
-        20,
-        "5"
-       ],
-       [
-        20,
-        25,
-        "5"
-       ],
-       [
-        25,
-        30,
-        "5"
-       ],
-       [
-        30,
-        35,
-        "5"
-       ],
-       [
-        0,
-        7,
-        "7",
-        "b"
-       ],
-       [
-        7,
-        14,
-        "7",
-        "b"
-       ],
-       [
-        14,
-        21,
-        "7",
-        "b"
-       ],
-       [
-        21,
-        28,
-        "7",
-        "b"
-       ],
-       [
-        28,
-        35,
-        "7",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump in 3s over the line. Jump in 10s under the line. Look at 35.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 40,
-      "step": 1,
-      "lab": 5,
-      "jumps": [
-       [
-        0,
-        3,
-        null
-       ],
-       [
-        3,
-        6,
-        null
-       ],
-       [
-        6,
-        9,
-        null
-       ],
-       [
-        9,
-        12,
-        null
-       ],
-       [
-        12,
-        15,
-        null
-       ],
-       [
-        15,
-        18,
-        null
-       ],
-       [
-        18,
-        21,
-        null
-       ],
-       [
-        21,
-        24,
-        null
-       ],
-       [
-        24,
-        27,
-        null
-       ],
-       [
-        27,
-        30,
-        null
-       ],
-       [
-        30,
-        33,
-        null
-       ],
-       [
-        33,
-        36,
-        null
-       ],
-       [
-        0,
-        10,
-        "10",
-        "b"
-       ],
-       [
-        10,
-        20,
-        "10",
-        "b"
-       ],
-       [
-        20,
-        30,
-        "10",
-        "b"
-       ],
-       [
-        30,
-        40,
-        "10",
-        "b"
-       ]
-      ],
-      "pts": [
-       [
-        35,
-        "35",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "1 jump of 35 lands on 35. Jumps of 1 land on every number. 70 is past 35.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 70,
-      "step": 5,
-      "lab": 5,
-      "jumps": [
-       [
-        0,
-        35,
-        "35"
-       ],
-       [
-        0,
-        70,
-        "70",
-        "b"
-       ]
-      ],
-      "pts": [
-       [
-        35,
-        "35",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that divides 35 with none left over.",
-     {
-      "k": "cards",
-      "items": [
-       "1",
-       "3",
-       "5",
-       "7",
-       "10",
-       "35",
-       "70"
-      ],
-      "w": 7
-     }
-    ]
+    ["Jump to 35 in 5s over the line. Jump in 7s under the line. Both land on 35.", {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 7, "7", "b"], [7, 14, "7", "b"], [14, 21, "7", "b"], [21, 28, "7", "b"], [28, 35, "7", "b"]]}],
+    ["Jump in 3s over the line. Jump in 10s under the line. Look at 35.", {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": 5, "jumps": [[0, 3, null], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null], [33, 36, null], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"], [30, 40, "10", "b"]], "pts": [[35, "35", "b"]]}],
+    ["1 jump of 35 lands on 35. Jumps of 1 land on every number. 70 is past 35.", {"k": "line", "lo": 0, "hi": 70, "step": 5, "lab": 5, "jumps": [[0, 35, "35"], [0, 70, "70", "b"]], "pts": [[35, "35", "b"]]}],
+    ["So circle every number that divides 35 with none left over.", {"k": "cards", "items": ["1", "3", "5", "7", "10", "35", "70"], "w": 7}]
    ]
   }
  },
@@ -496,91 +249,16 @@
   "pic": {
    "fp": "1hoczqf",
    "make": [
-    [
-     "The number is from 31 to 39. Take 32 counters. Make 2 equal rows. It works. 32 has more factors.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 16
-     }
-    ],
-    [
-     "Take 33 counters. Make 3 equal rows. It works. 33 has more factors.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 11
-     }
-    ],
-    [
-     "Take 35 counters. Make 5 equal rows. It works. 35 has more factors.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7
-     }
-    ],
-    [
-     "Try the other numbers. Look for a number that makes only 1 row.",
-     {
-      "k": "cards",
-      "items": [
-       "31",
-       "32",
-       "33",
-       "34",
-       "35",
-       "36",
-       "37",
-       "38",
-       "39"
-      ]
-     }
-    ]
+    ["The number is from 31 to 39. Take 32 counters. Make 2 equal rows. It works. 32 has more factors.", {"k": "arr", "r": 2, "c": 16}],
+    ["Take 33 counters. Make 3 equal rows. It works. 33 has more factors.", {"k": "arr", "r": 3, "c": 11}],
+    ["Take 35 counters. Make 5 equal rows. It works. 35 has more factors.", {"k": "arr", "r": 5, "c": 7}],
+    ["Try the other numbers. Look for a number that makes only 1 row.", {"k": "cards", "items": ["31", "32", "33", "34", "35", "36", "37", "38", "39"]}]
    ],
    "see": [
-    [
-     "Ring the numbers between 30 and 40. We want a number with only 1 and itself as factors.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 40,
-      "ring": [
-       "31-39"
-      ]
-     }
-    ],
-    [
-     "Shade the numbers in the 2s: 32, 34, 36 and 38. They have more factors.",
-     {
-      "+": 1,
-      "shade": [
-       32,
-       34,
-       36,
-       38
-      ]
-     }
-    ],
-    [
-     "Shade the numbers in the 3s and 5s too: 33, 35 and 39. They have more factors.",
-     {
-      "+": 1,
-      "shade": [
-       32,
-       34,
-       36,
-       38,
-       33,
-       35,
-       39
-      ]
-     }
-    ],
-    [
-     "So write a ringed number that is not shaded.",
-     "="
-    ]
+    ["Ring the numbers between 30 and 40. We want a number with only 1 and itself as factors.", {"k": "sq100", "nums": true, "upto": 40, "ring": ["31-39"]}],
+    ["Shade the numbers in the 2s: 32, 34, 36 and 38. They have more factors.", {"+": 1, "shade": [32, 34, 36, 38]}],
+    ["Shade the numbers in the 3s and 5s too: 33, 35 and 39. They have more factors.", {"+": 1, "shade": [32, 34, 36, 38, 33, 35, 39]}],
+    ["So write a ringed number that is not shaded.", "="]
    ]
   }
  },
@@ -656,212 +334,15 @@
   "pic": {
    "fp": "19z44d7",
    "make": [
-    [
-     "Is 3 a factor of 27? Put 27 counters in groups of 3. Are any left over?",
-     {
-      "k": "grp",
-      "n": 9,
-      "each": 3
-     }
-    ],
-    [
-     "Is 5 a factor of 32? Put 32 counters in groups of 5. Are any left over?",
-     {
-      "k": "grp",
-      "n": 6,
-      "left": 2,
-      "each": 5
-     }
-    ],
-    [
-     "Is 8 a factor of 48? Put 48 counters in groups of 8. Are any left over?",
-     {
-      "k": "grp",
-      "n": 6,
-      "each": 8
-     }
-    ]
+    ["Is 3 a factor of 27? Put 27 counters in groups of 3. Are any left over?", {"k": "grp", "n": 9, "each": 3}],
+    ["Is 5 a factor of 32? Put 32 counters in groups of 5. Are any left over?", {"k": "grp", "n": 6, "left": 2, "each": 5}],
+    ["Is 8 a factor of 48? Put 48 counters in groups of 8. Are any left over?", {"k": "grp", "n": 6, "each": 8}]
    ],
    "see": [
-    [
-     "Jump in 3s. Look at 27.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 1,
-      "lab": 3,
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ],
-       [
-        3,
-        6,
-        "3"
-       ],
-       [
-        6,
-        9,
-        "3"
-       ],
-       [
-        9,
-        12,
-        "3"
-       ],
-       [
-        12,
-        15,
-        "3"
-       ],
-       [
-        15,
-        18,
-        "3"
-       ],
-       [
-        18,
-        21,
-        "3"
-       ],
-       [
-        21,
-        24,
-        "3"
-       ],
-       [
-        24,
-        27,
-        "3"
-       ]
-      ],
-      "pts": [
-       [
-        27,
-        "27",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump in 5s. Look at 32.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 35,
-      "step": 1,
-      "lab": 5,
-      "jumps": [
-       [
-        0,
-        5,
-        "5"
-       ],
-       [
-        5,
-        10,
-        "5"
-       ],
-       [
-        10,
-        15,
-        "5"
-       ],
-       [
-        15,
-        20,
-        "5"
-       ],
-       [
-        20,
-        25,
-        "5"
-       ],
-       [
-        25,
-        30,
-        "5"
-       ],
-       [
-        30,
-        35,
-        null
-       ]
-      ],
-      "pts": [
-       [
-        32,
-        "32",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump in 8s. Look at 48.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 56,
-      "step": 2,
-      "lab": 8,
-      "jumps": [
-       [
-        0,
-        8,
-        "8"
-       ],
-       [
-        8,
-        16,
-        "8"
-       ],
-       [
-        16,
-        24,
-        "8"
-       ],
-       [
-        24,
-        32,
-        "8"
-       ],
-       [
-        32,
-        40,
-        "8"
-       ],
-       [
-        40,
-        48,
-        "8"
-       ]
-      ],
-      "pts": [
-       [
-        48,
-        "48",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So check each sentence. Circle True if it is a factor. Circle False if it is not.",
-     {
-      "k": "cards",
-      "items": [
-       "3 is a factor of 27",
-       "5 is a factor of 32",
-       "8 is a factor of 48"
-      ],
-      "w": 1
-     }
-    ]
+    ["Jump in 3s. Look at 27.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"]], "pts": [[27, "27", "b"]]}],
+    ["Jump in 5s. Look at 32.", {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, null]], "pts": [[32, "32", "b"]]}],
+    ["Jump in 8s. Look at 48.", {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"], [40, 48, "8"]], "pts": [[48, "48", "b"]]}],
+    ["So check each sentence. Circle True if it is a factor. Circle False if it is not.", {"k": "cards", "items": ["3 is a factor of 27", "5 is a factor of 32", "8 is a factor of 48"], "w": 1}]
    ]
   }
  },
@@ -884,112 +365,15 @@
   "pic": {
    "fp": "1wg4777",
    "make": [
-    [
-     "Take cubes. Make 2 rows of 3. That is 6 cubes. 2 and 3 are factors of 6.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 3,
-      "as": "cube",
-      "side": "2",
-      "top": "3"
-     }
-    ],
-    [
-     "7 must be a factor too. Make 7 groups of 6 cubes. How many cubes in all?",
-     {
-      "k": "grp",
-      "n": 7,
-      "as": "cube",
-      "each": 6
-     }
-    ],
-    [
-     "Make 7 more groups of 6. How many now? Does it still have 2 digits?",
-     {
-      "k": "grp",
-      "n": 14,
-      "as": "cube",
-      "each": 6
-     }
-    ]
+    ["Take cubes. Make 2 rows of 3. That is 6 cubes. 2 and 3 are factors of 6.", {"k": "arr", "r": 2, "c": 3, "as": "cube", "side": "2", "top": "3"}],
+    ["7 must be a factor too. Make 7 groups of 6 cubes. How many cubes in all?", {"k": "grp", "n": 7, "as": "cube", "each": 6}],
+    ["Make 7 more groups of 6. How many now? Does it still have 2 digits?", {"k": "grp", "n": 14, "as": "cube", "each": 6}]
    ],
    "see": [
-    [
-     "Draw 2 × 3 dots. That is 6 dots. 2 and 3 are factors of 6.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 3,
-      "side": "2",
-      "top": "3"
-     }
-    ],
-    [
-     "Draw 7 columns of 6 dots. The number in all has 2, 3 and 7 as factors.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 7,
-      "side": "2 × 3",
-      "top": "7"
-     }
-    ],
-    [
-     "Jump by this number again and again. The green part is the 2-digit numbers.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 130,
-      "step": 10,
-      "lab": 10,
-      "shade": [
-       [
-        10,
-        99,
-        "g"
-       ]
-      ],
-      "jumps": [
-       [
-        0,
-        42,
-        null
-       ],
-       [
-        42,
-        84,
-        null
-       ],
-       [
-        84,
-        126,
-        null
-       ]
-      ],
-      "pts": [
-       [
-        42,
-        "?",
-        "r"
-       ],
-       [
-        84,
-        "?",
-        "r"
-       ],
-       [
-        126,
-        "126",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the numbers that land in the green.",
-     "="
-    ]
+    ["Draw 2 × 3 dots. That is 6 dots. 2 and 3 are factors of 6.", {"k": "arr", "r": 2, "c": 3, "side": "2", "top": "3"}],
+    ["Draw 7 columns of 6 dots. The number in all has 2, 3 and 7 as factors.", {"k": "arr", "r": 6, "c": 7, "side": "2 × 3", "top": "7"}],
+    ["Jump by this number again and again. The green part is the 2-digit numbers.", {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 10, "shade": [[10, 99, "g"]], "jumps": [[0, 42, null], [42, 84, null], [84, 126, null]], "pts": [[42, "?", "r"], [84, "?", "r"], [126, "126", "r"]]}],
+    ["So write the numbers that land in the green.", "="]
    ]
   }
  },
@@ -1056,93 +440,9 @@
   "pic": {
    "fp": "1vyzdh8",
    "see": [
-    [
-     "A factor pair of 14 makes equal rows with 14 dots in all.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 14,
-      "top": "14"
-     }
-    ],
-    [
-     "Draw each pair as rows of squares. Count the squares in each one.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          7,
-          0
-         ],
-         [
-          7,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "t": "2 × 7"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          5,
-          0
-         ],
-         [
-          5,
-          3
-         ],
-         [
-          0,
-          3
-         ]
-        ],
-        "grid": true,
-        "t": "3 × 5"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "grid": true,
-        "t": "4 × 4"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the pair that has 14 squares.",
-     "="
-    ]
+    ["A factor pair of 14 makes equal rows with 14 dots in all.", {"k": "arr", "r": 1, "c": 14, "top": "14"}],
+    ["Draw each pair as rows of squares. Count the squares in each one.", {"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [7, 2], [0, 2]], "grid": true, "t": "2 × 7"}, {"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "grid": true, "t": "3 × 5"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4"}]}],
+    ["So circle the pair that has 14 squares.", "="]
    ]
   }
  },
@@ -1163,82 +463,32 @@
   "pic": {
    "fp": "prg3c7",
    "see": [
-    [
-     "Mark 18 on a number line. Jump in 4s. 4 jumps land on 16.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 20,
-      "step": 1,
-      "lab": 4,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ]
-      ],
-      "pts": [
-       [
-        18,
-        "18",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 1 more jump. It lands on 20. Look at 18.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        null
-       ]
-      ]
-     }
-    ],
-    [
-     "So decide: does a jump land on 18? If not, there is a remainder. Write Yes or No.",
-     "="
-    ]
+    ["Mark 18 on a number line. Jump in 4s. 4 jumps land on 16.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"]], "pts": [[18, "18", "b"]]}],
+    ["Make 1 more jump. It lands on 20. Look at 18.", {"+": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, null]]}],
+    ["So decide: does a jump land on 18? If not, there is a remainder. Write Yes or No.", "="]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the total of the 4 coins.",
+  "steps": [
+   "Start with the biggest coin: 0.50 + 0.25 = 0.75.",
+   "Add the first 0.10: 0.75 + 0.10 = 0.85.",
+   "So 0.85 + 0.10 = 0.95. The total is QR 0.95."
+  ],
+  "why": "Start with the biggest coin. Then count on.",
+  "say": [
+   "0.50 and 0.25 is 0.75.",
+   "Add 0.10 two times.",
+   "The total is QR 0.95."
+  ],
+  "answer": "The total is QR 0.95.",
+  "pic": {
+   "fp": "100qkn3",
+   "see": [
+    ["Look at the 4 coins. Read the value of each coin.", {"k": "own", "marks": []}],
+    ["Start with the biggest coin, 0.50. Then add the 0.25 coin.", [{"k": "own", "marks": [["ring", 3, -1, 70, 72], ["ring", 81, 1, 66, 68]], "crop": [-6, -8, 304, 88], "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.5, 0.75], "jumps": [[0, 0.5, "0.50"], [0.5, 0.75, "0.25"]], "ask": []}]],
+    ["So add the two 0.10 coins. Write the total.", [{"k": "own", "marks": [["ring", 154, 2, 133, 66]], "crop": [-6, -8, 304, 88], "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.5, 0.75], "jumps": [[0, 0.5, "0.50"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"], [0.85, 0.95, "0.10"]], "ask": [0.95]}]]
    ]
   }
  }

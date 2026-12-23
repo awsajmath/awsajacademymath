@@ -209,5 +209,310 @@
    "56 + 37 = 93."
   ],
   "answer": "56 + 37 = 93."
+ },
+ "warm-3": {
+  "goal": "We find: how many dirhams the 3 coins make.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "50 + 25 = 75.",
+   "Now add the last coin, 10 dh.",
+   "So 75 + 10 = 85. The total is 85 dh."
+  ],
+  "why": "We start with the biggest coin and count on.",
+  "say": [
+   "50 and 25 is 75.",
+   "75 and 10 is 85.",
+   "The total is 85 dirhams."
+  ],
+  "answer": "The total is 85 dh.",
+  "pic": {
+   "fp": "1yb6rlf",
+   "see": [
+    ["Look at the 3 coins. Read each one: 50 dh, 25 dh and 10 dh.", {"k": "own"}],
+    ["Start with the biggest coin. Then add the next coin. 50 + 25 = ?", [{"k": "own", "marks": [["path", "M2 0H146V70H2Z", "r"]], "h": 130, "crop": [-4, -4, 228, 78]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50], "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]], "ask": [75]}]],
+    ["50 + 25 = 75. The first 2 coins make 75 dh.", [{"k": "own", "marks": [["path", "M2 0H146V70H2Z", "r"]], "h": 130, "crop": [-4, -4, 228, 78]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]]}]],
+    ["So add the last coin, 10 dh, to 75 dh. Write the total.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 130, "crop": [-4, -4, 228, 78]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"], [75, 85, "10 dh"]], "ask": [85]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 24.",
+  "steps": [
+   "24 has 2 tens and 4 ones.",
+   "The 4 ones are here already.",
+   "The missing part is 2 tens.",
+   "So 2 tens = 20. 24 = 20 + 4."
+  ],
+  "why": "A 2-digit number is its tens and its ones.",
+  "say": [
+   "24 is 2 tens and 4 ones.",
+   "2 tens is 20.",
+   "20 and 4 is 24."
+  ],
+  "answer": "24 = 20 + 4.",
+  "pic": {
+   "fp": "375y0v",
+   "see": [
+    ["Look at the number sentence. 24 is the total. One part is 4.", {"k": "own", "marks": [["ring", 2, 4, 46, 50], ["ring", 212, 4, 34, 50]], "crop": [-6, -4, 262, 66]}],
+    ["Draw 24 with rods and cubes. A rod is 1 ten. A cube is 1 one.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "24"}]]}]],
+    ["The 4 ones are this part: 4. The rods are the other part. 2 tens = ?", [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}]]]}, {"k": "gk", "p": [["pw", "24", ["?", "4"]]]}]],
+    ["So write the number for 2 tens in the box.", [{"k": "own", "h": 100, "marks": [["path", "M97.2 4H167.2V54H97.2Z", "r"]], "crop": [-6, -4, 262, 66]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 tens"}]]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 20 × 3.",
+  "steps": [
+   "20 is 2 tens.",
+   "3 groups of 2 tens make 6 tens.",
+   "Now write 6 tens as a number.",
+   "So 20 × 3 = 60."
+  ],
+  "why": "We multiply the tens: 2 tens × 3 is 6 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "2 tens × 3 = 6 tens.",
+   "6 tens is 60."
+  ],
+  "answer": "20 × 3 = 60.",
+  "pic": {
+   "fp": "375xx6",
+   "see": [
+    ["Look at the number sentence. 20 × 3 means 3 groups of 20.", {"k": "own", "marks": [["ring", 2, 4, 46, 50], ["ring", 92, 4, 32, 50]], "crop": [-6, -4, 256, 66]}],
+    ["Draw 20 with rods. 20 is 2 tens.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}]],
+    ["Draw 3 groups of 2 tens. How many tens are there?", [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "? tens", "r", 28]]}]],
+    ["There are 6 tens. 2 tens × 3 = 6 tens.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "6 tens", "r", 28]]}]],
+    ["So write the number for 6 tens in the box.", [{"k": "own", "h": 100, "marks": [["path", "M170 4H240V54H170Z", "r"]], "crop": [-6, -4, 256, 66]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}]], ["t", "6 tens", "r", 28]]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 60 + 12.",
+  "steps": [
+   "12 is 10 and 2.",
+   "60 + 10 = 70.",
+   "Now add the 2 ones.",
+   "So 70 + 2 = 72. 60 + 12 = 72."
+  ],
+  "why": "We add the tens first. Then we add the ones.",
+  "say": [
+   "60 and 10 is 70.",
+   "70 and 2 is 72."
+  ],
+  "answer": "60 + 12 = 72.",
+  "pic": {
+   "fp": "yjf4c3",
+   "see": [
+    ["Look at the number sentence. We add 12 to 60. 12 is 1 ten and 2 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["pw", "12", ["10", "2"]]]}]],
+    ["Draw a number line. Start at 60. Jump the ten first. 60 + 10 = ?", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 80], "jumps": [[60, 70, "+ 10"]], "ask": [70]}]],
+    ["60 + 10 = 70. We land on 70.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"]]}]],
+    ["So jump the 2 ones from 70. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"], [70, 72, "+ 2"]], "ask": [72]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 42 × 3.",
+  "steps": [
+   "42 is 4 tens and 2 ones.",
+   "10 × 3 = 30. Make 4 jumps of 30: 30, 60, 90, 120.",
+   "2 × 3 = 6. Make 1 jump of 6.",
+   "So 120 + 6 = 126. 42 × 3 = 126."
+  ],
+  "why": "We multiply the tens and the ones by 3. Then we add.",
+  "say": [
+   "4 jumps of 30 make 120.",
+   "2 × 3 = 6.",
+   "120 and 6 is 126."
+  ],
+  "answer": "42 × 3 = 126.",
+  "pic": {
+   "fp": "f95big",
+   "make": [
+    ["Make 42: 4 ten rods and 2 ones cubes.", {"k": "gk", "p": [["b10", 0, 4, 2, {"lab": "42"}]]}],
+    ["Make it 3 times. Now there are 3 groups of 42.", {"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "42"}], ["b10", 0, 4, 2, {"lab": "42"}], ["b10", 0, 4, 2, {"lab": "42"}]]]}],
+    ["Take 1 rod from each group. 10 × 3 = ?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "10 × 3 = ?"}]]}],
+    ["10 × 3 = 30. This is 1 big jump. We need 1 for each ten in 42.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "10 × 3 = 30"}]]}],
+    ["Take the 2 cubes from each group. This is the small jump. How many cubes?", {"k": "grp", "n": 3, "each": 2, "as": "cube", "names": ["2", "2", "2"]}]
+   ],
+   "see": [
+    ["Look at the number line. There are big jumps and 1 small jump.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "crop": [0, -22, 560, 212]}],
+    ["42 is 4 tens and 2 ones. There is 1 big jump for each ten.", [{"k": "own", "marks": [["path", "M40 -6H425V134H40Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "h": 170, "crop": [0, -22, 560, 212]}, {"k": "gk", "p": [["pw", "42", ["10", "10", "10", "10", "2"]]]}]],
+    ["Read the numbers under the big jumps. Count in 30s: 30, 60, 90, 120.", {"k": "own", "marks": [["path", "M110 138H450V178H110Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "crop": [0, -22, 560, 212]}],
+    ["Now look at the small jump. It is for the 2 ones. 2 × 3 = ?", {"k": "own", "marks": [["path", "M428 -6H512V134H428Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 468.9, 14, "= ?", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["2 × 3 = 6. The small jump is 6.", {"k": "own", "marks": [["path", "M428 -6H512V134H428Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 468.9, 14, "= 6", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["So add 120 and 6. Write the number where the last jump lands.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 468.9, 14, "+ 6", "r", 24]], "crop": [0, -22, 560, 212]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 34 × 6.",
+  "steps": [
+   "34 is 3 tens and 4 ones.",
+   "10 × 6 = 60. Make 3 jumps of 60: 60, 120, 180.",
+   "4 × 6 = 24. Make 1 jump of 24.",
+   "So 180 + 24 = 204. 34 × 6 = 204."
+  ],
+  "why": "We multiply the tens and the ones by 6. Then we add.",
+  "say": [
+   "3 jumps of 60 make 180.",
+   "4 × 6 = 24.",
+   "180 and 24 is 204."
+  ],
+  "answer": "34 × 6 = 204.",
+  "pic": {
+   "fp": "1qgq40u",
+   "make": [
+    ["Make 34: 3 ten rods and 4 ones cubes.", {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "34"}]]}],
+    ["Look at 1 ten. We need it 6 times. 10 × 6 = ?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "10 × 6 = ?"}]]}],
+    ["10 × 6 = 60. This is 1 big jump.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "10 × 6 = 60"}]]}],
+    ["Do this for each ten in 34. There are 3 tens. Count: 60, 120, 180.", {"k": "gk", "p": [["col", ["row", ["b10", 0, 6, 0, {}], ["t", "60", "r", 26]], ["row", ["b10", 0, 6, 0, {}], ["t", "120", "r", 26]], ["row", ["b10", 0, 6, 0, {}], ["t", "180", "r", 26]]]]}],
+    ["Now take 4 cubes, 6 times. This is the small jump. How many cubes?", {"k": "grp", "n": 6, "each": 4, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at Class 4's number line. There are big jumps and 1 small jump.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "crop": [0, -22, 560, 212]}],
+    ["34 is 3 tens and 4 ones. There is 1 big jump for each ten.", [{"k": "own", "marks": [["path", "M40 -6H420V134H40Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "h": 170, "crop": [0, -22, 560, 212]}, {"k": "gk", "p": [["pw", "34", ["10", "10", "10", "4"]]]}]],
+    ["Read the numbers under the big jumps. Count in 60s: 60, 120, 180.", {"k": "own", "marks": [["path", "M138 138H448V178H138Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30]], "crop": [0, -22, 560, 212]}],
+    ["Now look at the small jump. It is for the 4 ones. 4 × 6 = ?", {"k": "own", "marks": [["path", "M420 -6H514V134H420Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 466, 14, "= ?", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["4 × 6 = 24. The small jump is 24.", {"k": "own", "marks": [["path", "M420 -6H514V134H420Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 466, 14, "= 24", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["So add 180 and 24. Write the number where the last jump lands.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 466, 14, "+ 24", "r", 24]], "crop": [0, -22, 560, 212]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amna's work for 34 × 7 correct?",
+  "steps": [
+   "34 has 3 tens. Amna made only 2 jumps of 70.",
+   "3 jumps of 70: 70, 140, 210.",
+   "4 × 7 = 28. Make 1 jump of 28.",
+   "So 210 + 28 = 238. Amna is not correct. Circle No."
+  ],
+  "why": "We need 1 big jump for each ten in 34.",
+  "say": [
+   "34 has 3 tens.",
+   "We need 3 jumps of 70.",
+   "210 and 28 is 238."
+  ],
+  "answer": "No. 34 has 3 tens, so there are 3 jumps of 70. 34 × 7 = 238.",
+  "pic": {
+   "fp": "dts8xm",
+   "make": [
+    ["Make 34: 3 ten rods and 4 ones cubes.", {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "34"}]]}],
+    ["Look at 1 ten. We need it 7 times. 10 × 7 = ?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "10 × 7 = ?"}]]}],
+    ["10 × 7 = 70. This is 1 big jump.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "10 × 7 = 70"}]]}],
+    ["Do this for each ten in 34. How many rows of 7 rods do we need?", {"k": "gk", "p": [["col", ["row", ["b10", 0, 7, 0, {}], ["t", "70", "r", 26]], ["row", ["b10", 0, 7, 0, {}], ["t", "140", "r", 26]]], ["t", "? rows", "r", 28]]}]
+   ],
+   "see": [
+    ["Look at Amna's number line for 34 × 7. Amna lands on 168.", {"k": "own", "marks": [["ring", 486, 140, 60, 38]], "crop": [0, 0, 570, 190]}],
+    ["34 is 3 tens and 4 ones. We need 1 big jump for each ten.", [{"k": "own", "h": 160}, {"k": "gk", "p": [["pw", "34", ["10", "10", "10", "4"]]]}]],
+    ["Count Amna's big jumps. How many jumps of 10 × 7 are there?", {"k": "own", "marks": [["path", "M40 -6H414V134H40Z", "r"], ["t", 228, 16, "?", "r", 20]], "crop": [0, -22, 560, 212]}],
+    ["Amna has 2 big jumps. Look at 34 again. Is this enough?", [{"k": "own", "marks": [["path", "M40 -6H414V134H40Z", "r"], ["t", 228, 13, "2 big jumps", "r", 18]], "h": 170, "crop": [0, -22, 560, 212]}, {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "34"}]]}]],
+    ["Draw the line again with 3 big jumps. 140 + 70 = ?", {"k": "line", "lo": 0, "hi": 240, "step": 70, "lab": [0, 70, 140], "jumps": [[0, 70, "10 × 7"], [70, 140, "10 × 7"], [140, 210, "10 × 7"]], "ask": [210]}],
+    ["140 + 70 = 210. Now the 3 tens are done.", {"k": "line", "lo": 0, "hi": 240, "step": 70, "lab": [0, 70, 140, 210], "jumps": [[0, 70, "10 × 7"], [70, 140, "10 × 7"], [140, 210, "10 × 7"]]}],
+    ["So add 4 × 7 to 210. Write the answer. Then circle Yes or No for Amna.", [{"k": "line", "lo": 0, "hi": 240, "step": 70, "lab": [0, 70, 140, 210], "jumps": [[0, 70, "10 × 7"], [70, 140, "10 × 7"], [140, 210, "10 × 7"], [210, 238, "4 × 7"]], "pts": [[238, "?"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 27 × 6 with Saad's method.",
+  "steps": [
+   "27 is 20 and 7.",
+   "20 × 6 = 120.",
+   "7 × 6 = 42.",
+   "So 120 + 42 = 162. 27 × 6 = 162."
+  ],
+  "why": "We multiply the tens and the ones. Then we add the 2 parts.",
+  "say": [
+   "27 is 20 and 7.",
+   "120 and 42.",
+   "Together 162."
+  ],
+  "answer": "27 × 6 = 120 + 42 = 162.",
+  "pic": {
+   "fp": "1a4fi9w",
+   "make": [
+    ["Make 27: 2 ten rods and 7 ones cubes.", {"k": "gk", "p": [["b10", 0, 2, 7, {"lab": "27"}]]}],
+    ["Make it 6 times. Now there are 6 groups of 27.", {"k": "gk", "p": [["row", ["b10", 0, 2, 7, {}], ["b10", 0, 2, 7, {}], ["b10", 0, 2, 7, {}]], ["row", ["b10", 0, 2, 7, {}], ["b10", 0, 2, 7, {}], ["b10", 0, 2, 7, {}]]]}],
+    ["Push the rods together. There are 6 groups of 2 tens. How many tens?", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "20 × 6 = ?"}]]}],
+    ["There are 12 tens. This is 120.", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "20 × 6 = 120"}]]}],
+    ["Now push the cubes together. There are 6 groups of 7. How many cubes?", {"k": "grp", "n": 6, "each": 7, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at 27 × 6. Saad cuts a number into tens and ones: 43 is 40 and 3.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["pw", "43", ["40", "3"]]]}]],
+    ["Do the same with 27. Draw a box. Cut 27 into 20 and 7.", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["", ""]]}]],
+    ["First the tens. 20 × 6 = ?", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["?", ""]]}]],
+    ["20 × 6 = 120. Write 120 in the tens part.", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", ""]]}]],
+    ["Now the ones. 7 × 6 = ?", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", "?"]]}]],
+    ["7 × 6 = 42. Write 42 in the ones part.", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", "42"]]}]],
+    ["So write the 2 parts in the boxes. Add them. Write the total.", [{"k": "own", "h": 170}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", "42"]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 32 × 5 on the number line.",
+  "steps": [
+   "32 is 3 tens and 2 ones.",
+   "10 × 5 = 50. Make 3 jumps of 50: 50, 100, 150.",
+   "2 × 5 = 10. Make 1 jump of 10.",
+   "So 150 + 10 = 160. 32 × 5 = 160."
+  ],
+  "why": "We multiply the tens and the ones by 5. Then we add.",
+  "say": [
+   "3 jumps of 50 make 150.",
+   "2 × 5 = 10.",
+   "150 and 10 is 160."
+  ],
+  "answer": "The numbers are 50, 100, 150, 160. 32 × 5 = 160.",
+  "pic": {
+   "fp": "h0ot8f",
+   "make": [
+    ["Make 32: 3 ten rods and 2 ones cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}],
+    ["Look at 1 ten. We need it 5 times. 10 × 5 = ?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "10 × 5 = ?"}]]}],
+    ["10 × 5 = 50. This is 1 big jump.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "10 × 5 = 50"}]]}],
+    ["Do this for each ten in 32. How many rows of 5 rods do we need?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {}], ["t", "50", "r", 26]], ["t", "? rows", "r", 28]]}],
+    ["Now take 2 cubes, 5 times. This is the small jump. How many cubes?", {"k": "grp", "n": 5, "each": 2, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at the number line. 32 is 3 tens and 2 ones: 3 big jumps and 1 small jump.", {"k": "own", "crop": [0, -22, 560, 212]}],
+    ["Look at the first big jump. 10 × 5 = ?", {"k": "own", "marks": [["path", "M40 -6H172V134H40Z", "r"], ["t", 169.6, 158, "?", "r", 28]], "crop": [0, -22, 560, 212]}],
+    ["10 × 5 = 50. The first jump lands on 50.", {"k": "own", "marks": [["path", "M40 -6H172V134H40Z", "r"], ["t", 169.6, 158, "50", "b", 28]], "crop": [0, -22, 560, 212]}],
+    ["Each big jump is 50. Count in 50s. Write the numbers in the next 2 boxes.", {"k": "own", "marks": [["path", "M172 -6H424V134H172Z", "r"], ["t", 169.6, 158, "50", "b", 28], ["t", 295.1, 158, "?", "r", 28], ["t", 420.7, 158, "?", "r", 28]], "crop": [0, -22, 560, 212]}],
+    ["Now look at the small jump. 2 × 5 = ?", {"k": "own", "marks": [["path", "M425 -6H512V134H425Z", "r"], ["t", 169.6, 158, "50", "b", 28], ["t", 468.3, 14, "= ?", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["2 × 5 = 10. The small jump is 10.", {"k": "own", "marks": [["path", "M425 -6H512V134H425Z", "r"], ["t", 169.6, 158, "50", "b", 28], ["t", 468.3, 14, "= 10", "r", 24]], "crop": [0, -22, 560, 212]}],
+    ["So add 10 to the number after the 3 big jumps. Write it in the last box.", {"k": "own", "marks": [["t", 169.6, 158, "50", "b", 28], ["t", 295.1, 158, "?", "r", 28], ["t", 420.7, 158, "?", "r", 28], ["t", 516, 158, "?", "r", 28], ["t", 468.3, 14, "+ 10", "r", 24]], "crop": [0, -22, 560, 212]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Omar's work for 35 × 4 correct?",
+  "steps": [
+   "35 is 30 and 5. The 3 is 3 tens.",
+   "30 × 4 = 120. Omar wrote 12.",
+   "5 × 4 = 20. This part is right.",
+   "So 120 + 20 = 140. Omar is not correct. Circle No."
+  ],
+  "why": "The 3 in 35 is 3 tens, so it is 30 × 4, not 3 × 4.",
+  "say": [
+   "The 3 is 3 tens.",
+   "30 × 4 = 120.",
+   "120 and 20 is 140."
+  ],
+  "answer": "No. 30 × 4 = 120 and 5 × 4 = 20, so 35 × 4 = 140.",
+  "pic": {
+   "fp": "1ef3dav",
+   "make": [
+    ["Make 35: 3 ten rods and 5 ones cubes.", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}]]}],
+    ["Make it 4 times. Now there are 4 groups of 35.", {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {}], ["b10", 0, 3, 5, {}]], ["row", ["b10", 0, 3, 5, {}], ["b10", 0, 3, 5, {}]]]}],
+    ["Push the rods together. There are 12 rods. Each rod is 10. Is this 12 or 120?", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "12 tens = ?"}]]}]
+   ],
+   "see": [
+    ["Look at Omar's work in red: 12 + 20 = 32.", {"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28]]}],
+    ["Now we check it. Draw a box. Cut 35 into 30 and 5.", [{"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28]], "h": 130}, {"k": "area", "w": [30, 5], "h": [4], "cells": [["", ""]]}]],
+    ["First the tens. The 3 in 35 is 3 tens. 30 × 4 = ?", [{"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28]], "h": 130}, {"k": "area", "w": [30, 5], "h": [4], "cells": [["?", ""]]}]],
+    ["30 × 4 = 120. Look at the first number Omar wrote.", [{"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28], ["ring", 0, 74, 80, 60]], "h": 130, "crop": [-6, 0, 341, 138]}, {"k": "area", "w": [30, 5], "h": [4], "cells": [["120", ""]]}]],
+    ["Now the ones. 5 × 4 = ?", [{"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28]], "h": 130}, {"k": "area", "w": [30, 5], "h": [4], "cells": [["120", "?"]]}]],
+    ["5 × 4 = 20. Look at the next number Omar wrote.", [{"k": "own", "marks": [["t", 40, 104, "12", "r", 28], ["t", 164.4, 104, "20", "r", 28], ["t", 288.8, 104, "32", "r", 28], ["ring", 124.4, 74, 80, 60]], "h": 130, "crop": [-6, 0, 341, 138]}, {"k": "area", "w": [30, 5], "h": [4], "cells": [["120", "20"]]}]],
+    ["So add 120 and 20. Is it 32? Circle Yes or No. Write the correct answer.", [{"k": "area", "w": [30, 5], "h": [4], "cells": [["120", "20"]]}, {"k": "cards", "items": [["32", "Omar's answer"], "Yes", "No"]}]]
+   ]
+  }
  }
 }

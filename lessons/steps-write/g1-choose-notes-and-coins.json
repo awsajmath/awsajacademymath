@@ -78,34 +78,64 @@
  "ido-0": {
   "goal": "We find: the notes that make QR 15.",
   "steps": [
-   "Start with the biggest note that fits: QR 10.",
-   "QR 15 is 5 more than QR 10.",
-   "QR 10 + QR 5 = QR 15.",
-   "So circle QR 10 and QR 5."
+   "Start with the biggest note: QR 10.",
+   "We need QR 15. Look for the note that fits.",
+   "Count on from 10: 11, 12, 13, 14, 15.",
+   "So 10 + 5 = 15. Circle QR 10 and QR 5."
   ],
-  "why": "10 + 5 = 15, so the 2 notes make QR 15.",
+  "why": "10 and 5 more make 15.",
   "say": [
    "Biggest first: QR 10.",
-   "Count on 5.",
+   "Count on to 15.",
    "QR 10 and QR 5."
   ],
-  "answer": "Circle QR 10 and QR 5."
+  "answer": "Circle QR 10 and QR 5.",
+  "pic": {
+   "fp": "198kcsp",
+   "make": [
+    ["Put out these notes. The biggest is on the left.", {"k": "gk", "p": [["mon", ["n10", "n5", "n5", "n1"]]]}],
+    ["Take the biggest note that fits: QR 10.", {"k": "gk", "p": [["mon", ["n10"]]]}],
+    ["Leave a place for 1 more note. Find one that makes QR 15.", {"k": "gk", "p": [["mon", ["n10"], {"q": 1, "lab": "We need QR 15"}], ["mon", ["n5", "n5", "n1"], {"lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["Read the value of each note.", {"k": "own"}],
+    ["Draw a number line to 15. Jump 10 for the QR 10 note.", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"]], "ring": [15]}]],
+    ["Look at the gap from 10 to 15. How big is it?", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"], [10, 15, "?"]], "ring": [15]}]],
+    ["So circle QR 10 and the note that makes QR 15.", {"k": "own"}]
+   ]
+  },
+  "note": "Any one of the two QR 5 notes is right."
  },
  "ido-1": {
   "goal": "We find: the coins that make 35 dh.",
   "steps": [
-   "Start with the biggest coin that fits: 25 dh.",
-   "Count on 10 from 25: 35.",
-   "25 + 10 = 35.",
-   "So circle 25 dh and 10 dh."
+   "Start with the biggest coin: 25 dh.",
+   "We need 35 dh. Look for the coin that fits.",
+   "25 is 2 tens and 5 ones. 35 is 3 tens and 5 ones.",
+   "So 25 + 10 = 35. Circle 25 dh and 10 dh."
   ],
-  "why": "25 + 10 = 35, so the 2 coins make 35 dh.",
+  "why": "35 is 1 ten more than 25.",
   "say": [
    "Biggest first: 25.",
-   "Count on 10.",
-   "25 and 10 make 35."
+   "1 more ten is 35.",
+   "25 dh and 10 dh."
   ],
-  "answer": "Circle 25 dh and 10 dh."
+  "answer": "Circle 25 dh and 10 dh.",
+  "pic": {
+   "fp": "1ew9osm",
+   "make": [
+    ["Put out these coins. The biggest is on the left.", {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c5", "c1"]]]}],
+    ["Take the biggest coin that fits: 25 dh.", {"k": "gk", "p": [["mon", ["c25"]]]}],
+    ["Leave a place for 1 more coin. Find one that makes 35 dh.", {"k": "gk", "p": [["mon", ["c25"], {"q": 1, "lab": "We need 35 dh"}], ["mon", ["c10", "c10", "c5", "c1"], {"lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["Read the value of each coin.", {"k": "own"}],
+    ["Draw a number line to 35. Jump 25 for the biggest coin.", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 108, 108]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": 5, "jumps": [[0, 25, "25 dh"]], "ring": [35]}]],
+    ["Look at the gap from 25 to 35. How big is it?", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 108, 108]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": 5, "jumps": [[0, 25, "25 dh"], [25, 35, "?"]], "ring": [35]}]],
+    ["So circle 25 dh and the coin that makes 35 dh.", {"k": "own"}]
+   ]
+  },
+  "note": "Any one of the two 10 dh coins is right."
  },
  "ido-2": {
   "goal": "We find: 2 ways to make 40 dh.",
@@ -142,34 +172,62 @@
  "wedo-1": {
   "goal": "We find: the notes that make QR 20.",
   "steps": [
-   "Start with a QR 10 note.",
-   "Count on 10 more: 10, 20.",
-   "QR 10 + QR 10 = QR 20.",
-   "So circle 2 QR 10 notes."
+   "Start with one QR 10 note.",
+   "We need QR 20. Look for the note that fits.",
+   "10 is 1 ten. 20 is 2 tens. We need 1 more ten.",
+   "So 10 + 10 = 20. Circle the 2 QR 10 notes."
   ],
-  "why": "10 + 10 = 20, so 2 QR 10 notes make QR 20.",
+  "why": "20 is 2 tens.",
   "say": [
    "Start at 10.",
-   "Count on 10.",
+   "1 more ten is 20.",
    "Two QR 10 notes."
   ],
-  "answer": "Circle 2 QR 10 notes."
+  "answer": "Circle the 2 QR 10 notes.",
+  "pic": {
+   "fp": "govr9w",
+   "make": [
+    ["Put out these notes. The biggest is on the left.", {"k": "gk", "p": [["mon", ["n10", "n10", "n5", "n1"]]]}],
+    ["Take the biggest note that fits: QR 10.", {"k": "gk", "p": [["mon", ["n10"]]]}],
+    ["Leave a place for 1 more note. Find one that makes QR 20.", {"k": "gk", "p": [["mon", ["n10"], {"q": 1, "lab": "We need QR 20"}], ["mon", ["n10", "n5", "n1"], {"lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["Read the value of each note.", {"k": "own"}],
+    ["Draw a number line to 20. Jump 10 for one QR 10 note.", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 10, "QR 10"]], "ring": [20]}]],
+    ["Look at the gap from 10 to 20. How big is it?", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 10, "QR 10"], [10, 20, "?"]], "ring": [20]}]],
+    ["So circle one QR 10 and the note that makes QR 20.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: do the 3 coins make 3 dh?",
   "steps": [
    "Read each value: 1 dh, 5 dh, 10 dh.",
-   "Start with the biggest: 10. Count on: 15, 16.",
-   "The coins make 16 dh, not 3 dh.",
-   "So circle False. The coins make 16 dh."
+   "Start with the biggest: 10.",
+   "Count on 5: 15. Now count on 1.",
+   "So 10 + 5 + 1 = 16. Circle False. The coins make 16 dh."
   ],
-  "why": "We add the values, not count the coins: 10 + 5 + 1 = 16.",
+  "why": "We add the values. We do not count the coins.",
   "say": [
    "Read each value.",
    "10, 15, 16.",
    "It is false."
   ],
-  "answer": "False. The coins make 16 dh."
+  "answer": "False. The coins make 16 dh.",
+  "pic": {
+   "fp": "10ufuhr",
+   "make": [
+    ["Put out the 3 coins: 10 dh, 5 dh, 1 dh.", {"k": "gk", "p": [["mon", ["c10", "c5", "c1"]]]}],
+    ["Put 10 cubes, 5 cubes and 1 cube for the coins.", {"k": "arr", "r": 1, "c": 16, "as": "cube", "cuts": [10, 15]}],
+    ["Count all the cubes. Are there 3?", {"k": "arr", "r": 1, "c": 16, "as": "cube", "top": "?", "cuts": [10, 15]}]
+   ],
+   "see": [
+    ["Read the number on each coin.", {"k": "own"}],
+    ["Rania counted 3 coins. Look at the values too.", [{"k": "own", "h": 125}, {"k": "bar", "rows": [{"lab": "3 coins", "parts": [[1, "1", "w"], [1, "1", "w"], [1, "1", "w"]]}, {"lab": "Values", "parts": [[10, "10 dh", "o"], [5, "5 dh", "g"], [1, "1", "p"]]}]}]],
+    ["Start with the biggest coin. Jump 10, then 5, then 1.", [{"k": "own", "h": 125}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 10, "10 dh"], [10, 15, "5 dh"], [15, 16, "1"]], "ask": [16]}]],
+    ["So check: is it 3 dh? Circle True or False. Write the total.", [{"k": "own", "h": 125}, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 10, "10 dh"], [10, 15, "5 dh"], [15, 16, "1"]], "m": {"3": "r", "16": "?"}, "l": [0, 3, 5, 10]}], ["opt", ["True", "False"], {}]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: all the sets that make 60 dh.",
@@ -186,23 +244,55 @@
    "C is 50."
   ],
   "answer": "Circle A and B.",
-  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 50 dh)."
+  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 50 dh).",
+  "pic": {
+   "fp": "1evs6la",
+   "make": [
+    ["Make sets A, B and C with coins.", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "A"}], ["mon", ["c25", "c25", "c10"], {"lab": "B"}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "C"}]]}],
+    ["Count set A. Say 50, then count on 10.", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "A"}]]}],
+    ["Count set B. Say 25, 50, then count on 10.", {"k": "gk", "p": [["mon", ["c25", "c25", "c10"], {"lab": "B"}]]}],
+    ["Count set C in 10s. Is it 60?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "C"}]]}]
+   ],
+   "see": [
+    ["Point to sets A, B and C. Read the value of each coin.", {"k": "own", "crop": [-8, -10, 924, 256]}],
+    ["Set A: jump 50, then 10. Does it land on 60?", [{"k": "own", "marks": [["path", "M0,84 h214 v152 h-214 Z", "o"]], "crop": [-8, -10, 924, 256]}, {"k": "line", "lo": 0, "hi": 65, "step": 5, "lab": 10, "jumps": [[0, 50, "50"], [50, 60, "10"]], "ring": [60]}]],
+    ["Set B: jump 25, 25, then 10. Does it land on 60?", [{"k": "own", "marks": [["path", "M254,84 h314 v152 h-314 Z", "o"]], "crop": [-8, -10, 924, 256]}, {"k": "line", "lo": 0, "hi": 65, "step": 5, "lab": 10, "jumps": [[0, 25, "25"], [25, 50, "25"], [50, 60, "10"]], "ring": [60]}]],
+    ["Set C: jump 10 for each coin. Does it land on 60?", [{"k": "own", "marks": [["path", "M608,-4 h296 v240 h-296 Z", "o"]], "crop": [-8, -10, 924, 256]}, {"k": "line", "lo": 0, "hi": 65, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ring": [60]}]],
+    ["So circle every set that makes 60 dh.", {"k": "own", "crop": [-8, -10, 924, 256]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the notes that make QR 6.",
   "steps": [
-   "Start with the biggest note that fits: QR 5.",
-   "Count on 1: QR 6.",
-   "QR 5 + QR 1 = QR 6.",
-   "So circle QR 5 and QR 1."
+   "QR 10 is more than QR 6. It is too much.",
+   "Start with QR 5.",
+   "We need QR 6. Count on from 5 to 6.",
+   "So 5 + 1 = 6. Circle QR 5 and QR 1."
   ],
-  "why": "5 + 1 = 6, so the 2 notes make QR 6.",
+  "why": "6 is 1 more than 5.",
   "say": [
-   "Biggest first: QR 5.",
-   "Count on 1.",
+   "QR 10 is too much.",
+   "Start with QR 5.",
    "QR 5 and QR 1."
   ],
-  "answer": "Circle QR 5 and QR 1."
+  "answer": "Circle QR 5 and QR 1.",
+  "pic": {
+   "fp": "1vsbe45",
+   "make": [
+    ["Put out these notes. The biggest is on the left.", {"k": "gk", "p": [["mon", ["n10", "n5", "n1", "n1"]]]}],
+    ["QR 10 is too much. Take it away.", {"k": "gk", "p": [["mon", ["n10", "n5", "n1", "n1"], {"x": [0]}]]}],
+    ["Take the biggest note that fits: QR 5.", {"k": "gk", "p": [["mon", ["n5"]]]}],
+    ["Leave a place for 1 more note. Find one that makes QR 6.", {"k": "gk", "p": [["mon", ["n5"], {"q": 1, "lab": "We need QR 6"}], ["mon", ["n10", "n1", "n1"], {"x": [0], "lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["Read the value of each note. Is QR 10 too much?", {"k": "own", "marks": [["ring", 168, 98, 154, 84]]}],
+    ["Draw a number line to 6. Jump 5 for the QR 5 note.", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 5, "QR 5"]], "ring": [6]}]],
+    ["Look at the gap from 5 to 6. How big is it?", [{"k": "own", "h": 150, "marks": [["ring", 1, 1, 156, 86]]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 5, "QR 5"], [5, 6, "?"]], "ring": [6]}]],
+    ["So circle QR 5 and the note that makes QR 6.", {"k": "own"}]
+   ]
+  },
+  "note": "Any one of the two QR 1 notes is right."
  },
  "youdo-3": {
   "goal": "We find: all the sets that make 75 dh.",
@@ -219,7 +309,23 @@
    "C is 70."
   ],
   "answer": "Circle A and B.",
-  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 70 dh)."
+  "note": "The coins in sets A, B and C are only in the picture; the totals are from the key (C makes 70 dh).",
+  "pic": {
+   "fp": "1evt2is",
+   "make": [
+    ["Make sets A, B and C with coins.", {"k": "gk", "p": [["mon", ["c50", "c25"], {"lab": "A"}], ["mon", ["c25", "c25", "c25"], {"lab": "B"}], ["mon", ["c50", "c10", "c10"], {"lab": "C"}]]}],
+    ["Count set A. Say 50, then count on 25.", {"k": "gk", "p": [["mon", ["c50", "c25"], {"lab": "A"}]]}],
+    ["Count set B. Say 25, 50, then count on 25.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25"], {"lab": "B"}]]}],
+    ["Count set C. Say 50, 60, then count on 10.", {"k": "gk", "p": [["mon", ["c50", "c10", "c10"], {"lab": "C"}]]}]
+   ],
+   "see": [
+    ["Point to sets A, B and C. Read the value of each coin.", {"k": "own", "crop": [-8, -8, 948, 162]}],
+    ["Set A: jump 50, then 25. Does it land on 75?", [{"k": "own", "marks": [["ring", -2, -5, 216, 154]], "crop": [-8, -8, 948, 162]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 25, 50, 60, 75], "jumps": [[0, 50, "50"], [50, 75, "25"]], "ring": [75]}]],
+    ["Set B: jump 25 for each coin. Does it land on 75?", [{"k": "own", "marks": [["ring", 258, -5, 320, 154]], "crop": [-8, -8, 948, 162]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 25, 50, 60, 75], "jumps": [[0, 25, "25"], [25, 50, "25"], [50, 75, "25"]], "ring": [75]}]],
+    ["Set C: jump 50, 10, then 10. Does it land on 75?", [{"k": "own", "marks": [["ring", 618, -5, 314, 154]], "crop": [-8, -8, 948, 162]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 25, 50, 60, 75], "jumps": [[0, 50, "50"], [50, 60, "10"], [60, 70, "10"]], "ring": [75]}]],
+    ["So circle every set that makes 75 dh.", {"k": "own", "crop": [-8, -8, 948, 162]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: 2 coins that pay 60 dh.",
@@ -241,33 +347,61 @@
   "goal": "We decide: do the 3 coins make 3 dh?",
   "steps": [
    "Read each value: 25 dh, 5 dh, 1 dh.",
-   "Start with the biggest: 25. Count on: 30, 31.",
-   "The coins make 31 dh, not 3 dh.",
-   "So circle False. The coins make 31 dh."
+   "Start with the biggest: 25.",
+   "Count on 5: 30. Now count on 1.",
+   "So 25 + 5 + 1 = 31. Circle False. The coins make 31 dh."
   ],
-  "why": "We add the values, not count the coins: 25 + 5 + 1 = 31.",
+  "why": "We add the values. We do not count the coins.",
   "say": [
    "Read each value.",
    "25, 30, 31.",
    "It is false."
   ],
-  "answer": "False. The coins make 31 dh."
+  "answer": "False. The coins make 31 dh.",
+  "pic": {
+   "fp": "ubupjt",
+   "make": [
+    ["Put out the 3 coins: 25 dh, 5 dh, 1 dh.", {"k": "gk", "p": [["mon", ["c25", "c5", "c1"]]]}],
+    ["Show each coin with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 1, {"lab": "1"}], {"gap": 50}]]}],
+    ["Count the rods in 10s. Then count the cubes. Is it 3?", {"k": "gk", "p": [["b10", 0, 2, 11, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Read the number on each coin.", {"k": "own"}],
+    ["Jassim counted 3 coins. Look at the values too.", [{"k": "own", "h": 125}, {"k": "bar", "rows": [{"lab": "3 coins", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "3"]]}, {"lab": "Values", "parts": [[25, "25 dh", "o"], [5, "5 dh", "g"], [1, "", "p"]], "under": [[2, 2, "1"]]}]}]],
+    ["Start with the biggest coin. Jump 25, then 5, then 1.", [{"k": "own", "h": 125}, {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 25, "25 dh"], [25, 30, "5 dh"], [30, 31, "1"]], "ask": [31]}]],
+    ["So check: is it 3 dh? Circle True or False. Write the total.", [{"k": "own", "h": 125}, {"k": "gk", "p": [["nl", 0, 35, 1, {"j": [[0, 25, "25 dh"], [25, 30, "5 dh"], [30, 31, "1"]], "m": {"3": "r", "31": "?"}, "l": [0, 3, 10, 15, 20, 25]}], ["opt", ["True", "False"], {}]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the note Sara still needs.",
   "steps": [
    "Sara has QR 10 and QR 5: 10 + 5 = 15.",
-   "Count on from 15 to 20: 5 more.",
-   "A QR 5 note is 5 more.",
-   "So Sara needs QR 5 more: a QR 5 note."
+   "Sara needs QR 20.",
+   "Count on from 15: 16, 17, 18, 19, 20.",
+   "So 20 − 15 = 5. Sara needs a QR 5 note."
   ],
-  "why": "15 + 5 = 20, so a QR 5 note makes QR 20.",
+  "why": "15 and 5 more make 20.",
   "say": [
    "Sara has QR 15.",
-   "15 to 20 is 5.",
+   "Count on to 20.",
    "Sara needs QR 5."
   ],
-  "answer": "Sara needs QR 5 more: a QR 5 note."
+  "answer": "Sara needs QR 5 more: a QR 5 note.",
+  "pic": {
+   "fp": "61osav",
+   "make": [
+    ["Put out Sara's notes: QR 10 and QR 5.", {"k": "gk", "p": [["mon", ["n10", "n5"]]]}],
+    ["Leave a place for 1 more note. Sara needs QR 20.", {"k": "gk", "p": [["mon", ["n10", "n5"], {"q": 1}], ["t", "Sara needs QR 20", "n", 24]]}],
+    ["Try each of these notes in the empty place. Which makes 20?", {"k": "gk", "p": [["mon", ["n10", "n5"], {"q": 1}], ["mon", ["n1", "n5", "n10"], {"lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Sara's notes.", {"k": "own"}],
+    ["Draw 2 bars: what Sara has and what Sara needs.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Has", "parts": [[10, "QR 10", "o"], [5, "QR 5", "g"]]}, {"lab": "Needs", "parts": [[20, "QR 20", "p"]]}]}]],
+    ["Look at the gap. Count on from 15 to 20.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Has", "parts": [[10, "QR 10", "o"], [5, "QR 5", "g"], [5, "?", "w", "d"]], "under": [[0, 1, "15"]]}, {"lab": "Needs", "parts": [[20, "QR 20", "p"]]}]}]],
+    ["So write how much more Sara needs.", "="]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: coins that make 15 dh.",
@@ -364,5 +498,32 @@
    "There are 8 tally marks."
   ],
   "answer": "There are 8 tally marks."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the coin.",
+  "steps": [
+   "Look at the big number on the coin.",
+   "Read the 2 digits: 2 and 5.",
+   "So the number is 25. Circle 25 dh."
+  ],
+  "why": "The number on the coin is its value.",
+  "say": [
+   "Read the number.",
+   "It is 25 dh."
+  ],
+  "answer": "The coin is 25 dh.",
+  "pic": {
+   "fp": "16f7nxm",
+   "see": [
+    ["Point to the big number on the coin.", {"k": "own", "marks": [["ring", 40, 46, 48, 36]]}],
+    ["The word dh means dirhams.", {"k": "own", "marks": [["ring", 44, 82, 40, 24]]}],
+    ["So circle the value with the same number as the coin.", [{"k": "own", "h": 165, "marks": [["ring", 40, 46, 48, 36]]}, {"k": "gk", "p": [["opt", ["25 dh", "5 dh"], {}]]}]]
+   ],
+   "w": [
+    0,
+    0,
+    2
+   ]
+  }
  }
 }

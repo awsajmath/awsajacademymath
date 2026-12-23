@@ -374,16 +374,30 @@
   "steps": [
    "2 tens is 20.",
    "13 ones is 1 ten and 3 ones.",
-   "Now there are 3 tens and 3 ones.",
-   "So circle False. 2 tens and 13 ones is 33."
+   "213 has 2 hundreds. There are no hundreds here.",
+   "So 20 + 13 = 33. It is 33, not 213. Circle False."
   ],
-  "why": "13 ones hold 1 more ten. 20 + 13 = 33, not 213.",
+  "why": "13 ones hold 1 more ten. We add the values. We do not write 2 and 13 side by side.",
   "say": [
    "2 tens is 20.",
    "13 ones is 1 ten, 3 ones.",
    "It is 33."
   ],
-  "answer": "False. 2 tens and 13 ones is 33."
+  "answer": "False. 2 tens and 13 ones is 33.",
+  "pic": {
+   "fp": "1b1rfkv",
+   "make": [
+    ["Take 2 rods and 13 cubes.", {"k": "gk", "p": [["b10", 0, 2, 13, {"lab": "2 tens and 13 ones"}]]}],
+    ["Put the 13 cubes on ten frames. Is 1 frame full?", {"k": "gk", "p": [["tf", 13, 0]]}],
+    ["Exchange the 10 cubes in the full frame for 1 rod.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["b10", 0, 1, 0, {"lab": "1 rod"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to 2 tens and 13 ones.", {"k": "own", "h": 330}],
+    ["Draw a line around 10 ones. They make 1 more ten.", {"k": "own", "marks": [["path", "M88 124H158V288H88Z", "b"]], "crop": [-4, -4, 206, 296], "h": 330}],
+    ["Look at Joud's 213. It has 2 hundreds. Do you see hundreds?", [{"k": "own", "marks": [["path", "M88 124H158V288H88Z", "b"]], "crop": [-4, -4, 206, 296], "h": 210}, {"k": "pv", "cols": "H T O", "rows": ["213"], "hl": ["H"]}]],
+    ["So circle True or False. Then write the number.", [{"k": "own", "marks": [["path", "M88 124H158V288H88Z", "b"]], "crop": [-4, -4, 206, 296], "h": 210}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "2 tens and 13 ones = [?]", 28]]}]]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: what time the clock shows.",

@@ -347,7 +347,23 @@
    "6 tens is more than 5 tens.",
    "62 is greater than 50."
   ],
-  "answer": "62 is greater than 50."
+  "answer": "62 is greater than 50.",
+  "pic": {
+   "fp": "1h9vr0r",
+   "make": [
+    ["Take the number cards 2 and 6.", {"k": "own"}],
+    ["Put 2 first. Build 26 with rods.", {"k": "gk", "p": [["b10", 0, 2, 6, {"lab": "26"}]]}],
+    ["Turn it around. Put 6 first. Build 62.", {"k": "gk", "p": [["row", ["b10", 0, 2, 6, {"lab": "26"}], ["b10", 0, 6, 2, {"lab": "62"}]]]}],
+    ["Build 50. Which number has more rods than 50?", {"k": "gk", "p": [["row", ["b10", 0, 2, 6, {"lab": "26"}], ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]
+   ],
+   "see": [
+    ["Look at the cards 2 and 6. Write the 2 numbers you can make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["26", "62"]}]],
+    ["Find 50 on the number line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"]]}]],
+    ["Put a dot on 26. Is it past 50?", [{"k": "cards", "items": ["26", "62"], "now": [0]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"]]}]],
+    ["Put a dot on 62. Is it past 50?", [{"k": "cards", "items": ["26", "62"], "now": [1]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"], [62, "62", "b"]]}]],
+    ["So write the number greater than 50.", [{"k": "cards", "items": ["26", "62"]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"], [62, "62", "b"]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: a number greater than 48 and less than 61.",

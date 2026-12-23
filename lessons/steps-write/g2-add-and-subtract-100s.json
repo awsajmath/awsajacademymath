@@ -82,7 +82,21 @@
    "412 − 300 = 112."
   ],
   "answer": "The other part is 112.",
-  "note": "Card text shows only the instruction; the whole 412 and part 300 come from the guide."
+  "note": "Card text shows only the instruction; the whole 412 and part 300 come from the guide.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 412: 4 flats, 1 rod and 2 cubes. This is the whole.", {"k": "gk", "p": [["b10", 4, 1, 2, {"lab": "412"}]]}],
+    ["One part is 300. 300 is 3 flats. Take away 1 flat first.", {"k": "gk", "p": [["b10", 4, 1, 2, {"x": [1, 0, 0]}]]}],
+    ["Take away 2 more flats. What is left is the other part.", {"k": "gk", "p": [["b10", 4, 1, 2, {"x": [1, 0, 0]}]]}]
+   ],
+   "see": [
+    ["The whole is 412. One part is 300. The other part is empty.", {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}],
+    ["Draw a bar for 412. Mark the part 300. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "412", "parts": [[300, "300", "b"], [112, "?", "w"]]}]}]],
+    ["Take away 300. It has 0 tens and 0 ones. The tens and ones stay the same.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["T", "O"]}]],
+    ["So take 3 hundreds from 4 hundreds. Write the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["H"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is 547 − 400 = 507 true?",
@@ -106,17 +120,31 @@
   "steps": [
    "Sara subtracted 200 and got 721.",
    "Go back: add 200 to 721.",
-   "7 hundreds + 2 hundreds = 9 hundreds.",
-   "Check: 921 − 200 = 721.",
-   "So Sara started with 921."
+   "The tens and ones stay: 2 tens and 1 one.",
+   "So 7 hundreds + 2 hundreds = 9 hundreds. Sara started with 921."
   ],
-  "why": "Adding undoes subtracting: 721 + 200 = 921.",
+  "why": "Adding undoes subtracting. Check: 921 − 200 = 721.",
   "say": [
    "Add undoes subtract.",
    "721 + 200 = 921.",
    "Sara started with 921."
   ],
-  "answer": "Sara started with 921."
+  "answer": "Sara started with 921.",
+  "pic": {
+   "fp": "17venyi",
+   "make": [
+    ["Build 721 with counters. This is the number Sara gets.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}]}],
+    ["Sara took away 200. Take 2 hundreds counters in your hand.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}]}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "100"}]]]}]],
+    ["Put the 2 hundreds back with 721. Count the hundreds, tens and ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}, {"H": 2}]}]
+   ],
+   "see": [
+    ["Read the story two times. The chart shows 721. This is what Sara gets.", {"k": "own"}],
+    ["Sara starts with a number, subtracts 200 and gets 721.", [{"k": "own", "h": 150}, {"k": "mach", "in": "?", "ops": ["− 200"], "out": "721"}]],
+    ["Go back from 721. The opposite of − 200 is + 200.", [{"k": "own", "h": 150}, {"k": "mach", "in": "?", "ops": ["− 200"], "out": "721", "back": ["+ 200"]}]],
+    ["Start at 721. Jump forward 200.", [{"k": "own", "h": 150}, {"k": "line", "lo": 600, "hi": 1000, "step": 50, "lab": [600, 700, 800, 900, 1000], "pts": [[721, "721", "b"]], "jumps": [[721, 921, "+200"]]}]],
+    ["So add 2 hundreds to 721. Write the start number.", [{"k": "own", "h": 150, "marks": [["ring", 6, 40, 98, 150]]}, {"k": "pv", "cols": "H T O", "rows": ["721", "200", "?21"], "hl": ["H"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many stickers Omar has.",
@@ -151,7 +179,21 @@
    "The part is 300."
   ],
   "answer": "The missing part is 300.",
-  "note": "Card text shows only the instruction; the whole 872 and part 572 come from the guide."
+  "note": "Card text shows only the instruction; the whole 872 and part 572 come from the guide.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 872: 8 flats, 7 rods and 2 cubes. This is the whole.", {"k": "gk", "p": [["b10", 8, 7, 2, {"lab": "872"}]]}],
+    ["One part is 572. Take away its 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 8, 7, 2, {"x": [0, 7, 2]}]]}],
+    ["Now take away 5 flats. What is left is the other part.", {"k": "gk", "p": [["b10", 8, 7, 2, {"x": [0, 7, 2]}]]}]
+   ],
+   "see": [
+    ["The whole is 872. One part is 572. The other part is empty.", {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}],
+    ["Draw a bar for 872. Mark the part 572. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "872", "parts": [[572, "572", "b"], [300, "?", "w"]]}]}]],
+    ["Compare the tens and ones. They match: 7 tens and 2 ones.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["T", "O"]}]],
+    ["So look at the hundreds: 8 and 5. Find how many more. Write the part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how many Tamim added.",

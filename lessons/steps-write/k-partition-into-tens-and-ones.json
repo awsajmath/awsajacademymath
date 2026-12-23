@@ -241,9 +241,9 @@
  "ido-1": {
   "goal": "We find: the whole when the parts are 1 and 30.",
   "steps": [
-   "Which part is the tens? 30 is 3 tens.",
-   "Which part is the ones? 1 one.",
-   "Write the tens digit, then the ones digit.",
+   "3 rods are 30.",
+   "The other part is 1 cube.",
+   "Start at 30. Jump on 1.",
    "So 30 and 1 make 31. 31 is the whole."
   ],
   "why": "3 tens and 1 one is 31.",
@@ -252,7 +252,29 @@
    "1 is 1 one.",
    "30 and 1 make 31."
   ],
-  "answer": "31 is the whole."
+  "answer": "31 is the whole.",
+  "pic": {
+   "fp": "okixzi",
+   "make": [
+    ["Take 3 ten rods. Count them in 10s.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
+    ["3 rods are 30. Now take 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 1], {"gap": 90}]]}],
+    ["Push them together. Start at 30 and count on.", {"k": "gk", "p": [["b10", 0, 3, 1]]}]
+   ],
+   "see": [
+    ["Point to the parts: 1 and 30. The whole is empty.", {"k": "own"}],
+    ["Count the rods in 10s. What number is it?", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "?", "r", 34]]}],
+    ["3 rods are 30. Point to 30 in the model.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "30", "b", 34], ["ring", 338.0, 124.7, 124, 124]]}],
+    ["The other part is 1 cube.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", 93, 159, 32, 32], ["t", 109, 212, "1", "b", 34], ["ring", 176.0, 124.7, 124, 124]]}],
+    ["Start at 30. Jump on 1. Where do you land?", [{"k": "own", "crop": [-8, -6, 480, 266], "h": 160, "marks": [["t", 319.2, 62, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 31, "1"]], "ask": [31]}]],
+    ["So write the whole in the top circle.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["t", 319.2, 62, "?", "r", 34]]}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Talal right about the parts of 32?",
@@ -268,7 +290,22 @@
    "3 tens is 30.",
    "The parts are 30 and 2."
   ],
-  "answer": "False. The parts are 30 and 2."
+  "answer": "False. The parts are 30 and 2.",
+  "pic": {
+   "fp": "12jl2g5",
+   "make": [
+    ["Build 32. Take 3 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 3, 2]]}],
+    ["Put the rods in one part and the cubes in the other.", [{"k": "gk", "p": [["pw", "32", ["?", "?"]]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 2], {"gap": 110}]]}]],
+    ["Count the rods in 10s: 10, 20, ... Is it only 3?", {"k": "gk", "p": [["b10", 0, 3, 0]]}]
+   ],
+   "see": [
+    ["Read what Talal says. Point to 32, then 3 and 2.", {"k": "own"}],
+    ["Put 3 and 2 together. How many?", [{"k": "own", "crop": [-4, -4, 184, 208], "h": 170, "marks": [["ring", 2, 2, 84, 84], ["ring", 2, 114, 84, 84]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 11, "lab": "?"}]]}]],
+    ["3 and 2 make 5. Is that the same as 32?", [{"k": "own", "crop": [-4, -4, 184, 208], "h": 170, "marks": [["ring", 88, 58, 84, 84]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 11, "lab": "5"}]]}]],
+    ["Look at 32. Count the rods in 10s. Then count the cubes.", [{"k": "own", "crop": [-4, -4, 184, 208], "h": 170, "marks": [["ring", 88, 58, 84, 84]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]],
+    ["So circle True or False. Then write the 2 parts.", [{"k": "gk", "p": [["pw", "32", ["?", "?"]]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the missing part.",
@@ -285,7 +322,21 @@
    "The missing part is 3."
   ],
   "answer": "The missing part is 3.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "k5xjts",
+   "make": [
+    ["Build 23 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 2, 3]]}],
+    ["One part is 20. Take the 2 rods away.", {"k": "gk", "p": [["b10", 0, 2, 3, {"x": [0, 2, 0]}]]}],
+    ["Look at the cubes. How many are left?", {"k": "gk", "p": [["b10", 0, 2, 3, {"x": [0, 2, 0]}], ["t", "left: ?", "k"]]}]
+   ],
+   "see": [
+    ["The whole is 23. One part is 20.", {"k": "own"}],
+    ["Jump from 0 to 20. This is the part we know.", [{"k": "own", "h": 150, "marks": [["ring", 1, 108, 106, 106]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 10, 20, 23], "jumps": [[0, 20, "20"]]}]],
+    ["How far is it from 20 to 23?", [{"k": "own", "h": 150, "marks": [["t", 194, 161.5, "?", "r", 34], ["ring", 141, 108, 106, 106]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 10, 20, 23], "jumps": [[0, 20, "20"], [20, 23, "?"]]}]],
+    ["So write the missing part in the empty circle.", {"k": "own", "marks": [["t", 194, 161.5, "?", "r", 34]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which are the parts of 36?",
@@ -322,9 +373,9 @@
  "exit-1": {
   "goal": "We find: the whole.",
   "steps": [
-   "Find the tens part: 3 rods, 30.",
-   "Find the ones part: 4 cubes.",
-   "Write the tens digit, then the ones digit.",
+   "Look at 30. It is 3 tens.",
+   "The other part is 4 ones.",
+   "Start at 30. Jump on 4.",
    "So 30 and 4 make 34. The whole is 34."
   ],
   "why": "3 tens and 4 ones is 34.",
@@ -334,7 +385,28 @@
    "30 and 4 make 34."
   ],
   "answer": "The whole is 34.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "bs9buu",
+   "make": [
+    ["Take 3 ten rods. Count them in 10s.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
+    ["3 rods are 30. Now take 4 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 4], {"gap": 90}]]}],
+    ["Push them together. Start at 30 and count on.", {"k": "gk", "p": [["b10", 0, 3, 4]]}]
+   ],
+   "see": [
+    ["Point to the parts: 4 and 30. The whole is empty.", {"k": "own"}],
+    ["Look at 30. How many tens is it?", [{"k": "own", "h": 150, "marks": [["ring", 141, 108, 106, 106]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
+    ["30 is 3 tens. The other part is 4 ones.", [{"k": "own", "h": 150, "marks": [["ring", 1, 108, 106, 106]]}, {"k": "gk", "p": [["b10", 0, 3, 4]]}]],
+    ["Start at 30. Jump on 4. Where do you land?", [{"k": "own", "h": 150, "marks": [["t", 124, 54, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 34, "4"]], "ask": [34]}]],
+    ["So write the whole in the top circle.", {"k": "own", "marks": [["t", 124, 54, "?", "r", 34]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
  },
  "warm-2": {
   "goal": "We decide: is it a quarter turn or a half turn.",
@@ -351,5 +423,53 @@
    "It is a quarter turn."
   ],
   "answer": "Quarter turn."
+ },
+ "warm-1": {
+  "goal": "We find: the number that comes after 19.",
+  "steps": [
+   "Read 17, 18, 19. Each number is 1 more.",
+   "19 is 1 ten and 9 ones. 1 more makes a new ten.",
+   "So the next number is 2 tens. Write 20."
+  ],
+  "why": "10 ones make a new ten, and 2 tens is 20.",
+  "say": [
+   "17, 18, 19.",
+   "1 more than 19 is 20."
+  ],
+  "answer": "The number after 19 is 20.",
+  "pic": {
+   "fp": "1qozj1y",
+   "see": [
+    ["Point and read: 17, 18, 19.", {"k": "own"}],
+    ["Each number is 1 more. What is 1 more than 19?", {"k": "own", "crop": [-2, -34, 268, 104], "marks": [["path", "M39,0 Q68.0,-24 96,-2 M88,-3 L96,-1 L95,-10", "g"], ["t", 68.0, -24, "1 more", "g", 20], ["path", "M103,0 Q132.0,-24 160,-2 M152,-3 L160,-1 L159,-10", "g"], ["t", 132.0, -24, "1 more", "g", 20], ["path", "M167,0 Q196.0,-24 224,-2 M216,-3 L224,-1 L223,-10", "g"], ["t", 196.0, -24, "1 more", "g", 20], ["t", 228, 34, "?", "r", 34]]}],
+    ["Look at 19. It is 1 ten and 9 ones.", [{"k": "own", "h": 120, "marks": [["ring", 134, 6, 60, 56]]}, {"k": "gk", "p": [["b10", 0, 1, 9]]}]],
+    ["Add 1 more cube. How many tens can you make now?", [{"k": "own", "h": 120, "marks": [["ring", 134, 6, 60, 56]]}, {"k": "gk", "p": [["b10", 0, 1, 9, {"a": [0, 0, 1]}]]}]],
+    ["So write the number that comes after 19.", {"k": "own", "marks": [["t", 228, 34, "?", "r", 34]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the other part of 10.",
+  "steps": [
+   "The whole is 10. One part is 6.",
+   "Count on from 6 to 10: 7, 8, 9, 10.",
+   "So 6 and 4 make 10. The other part is 4."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "6 and 4 make 10."
+  ],
+  "answer": "The other part is 4.",
+  "pic": {
+   "fp": "j4v3c5",
+   "see": [
+    ["The whole is 10. One part is 6.", {"k": "own"}],
+    ["Put 6 counters on the ten frame. The full frame is 10.", [{"k": "own", "h": 150, "marks": [["ring", 2, 84, 80, 80]]}, {"k": "gk", "p": [["tf", 6, 0]]}]],
+    ["Look at the empty squares. How many more make 10?", [{"k": "own", "h": 150, "marks": [["ring", 108, 84, 80, 80], ["t", 148.4, 123.7, "?", "r", 34]]}, {"k": "gk", "p": [["tf", 6, 0, {"e": 1}]]}]],
+    ["So write the other part.", {"k": "own", "marks": [["t", 148.4, 123.7, "?", "r", 34]]}]
+   ]
+  }
  }
 }

@@ -96,7 +96,22 @@
    "10 more is 3,577."
   ],
   "answer": "100 less is 3,467, 10 less is 3,557, 10 more is 3,577, and 100 more is 3,667.",
-  "note": "Card text shows only 'Complete the table'; the number 3,567 and the headings come from the key and guide."
+  "note": "Card text shows only 'Complete the table'; the number 3,567 and the headings come from the key and guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Build 3,567 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "T": 6, "O": 7}]}],
+    ["10 more: take one more 10 counter. It goes in the tens column.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "T": 6, "O": 7}], "hl": ["T"]}, {"k": "gk", "p": [["pvc", [10], [1]]]}]],
+    ["100 less: start with 3,567 again. Take away one 100 counter.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "T": 6, "O": 7}], "gone": {"H": 1}}],
+    ["Now do 10 less and 100 more. Which column changes each time?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "T": 6, "O": 7}], "hl": ["H", "T"]}]
+   ],
+   "see": [
+    ["Look at the table. The number is 3,567. Read each heading.", {"k": "own", "marks": [["ring", 262, 45, 120, 50]]}],
+    ["For 10 less and 10 more, only the tens digit changes.", [{"k": "own", "marks": [["ring", 133, 45, 122, 50], ["ring", 389, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["10 less", "3,5?7"], ["Number", "3,567"], ["10 more", "3,5?7"]], "hl": ["T"]}]],
+    ["For 100 less and 100 more, only the hundreds digit changes.", [{"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 517, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["100 less", "3,?67"], ["Number", "3,567"], ["100 more", "3,?67"]], "hl": ["H"]}]],
+    ["So write 1 number in each empty box.", {"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 133, 45, 122, 50], ["ring", 389, 45, 122, 50], ["ring", 517, 45, 122, 50]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: 3,562 is 1,000 more than what number? Is Wafa correct?",
@@ -118,36 +133,60 @@
  "youdo-0": {
   "goal": "We find: the number shown, and 100 more.",
   "steps": [
-   "Count each place on the chart.",
-   "The number is 2,436.",
-   "100 is in the hundreds. Add 1 counter there: 4 hundreds become 5.",
+   "Count the counters: 2 thousands, 4 hundreds, 3 tens and 6 ones.",
+   "100 more is 1 more counter in the hundreds.",
+   "4 hundreds become 5 hundreds. The other digits stay the same.",
    "So the number is 2,436. 100 more is 2,536."
   ],
-  "why": "100 more changes only the hundreds digit.",
+  "why": "100 more changes only the hundreds digit here.",
   "say": [
-   "100 more: the hundreds change.",
    "The number is 2,436.",
+   "The hundreds digit changes.",
    "100 more is 2,536."
   ],
   "answer": "The number is 2,436, and 100 more is 2,536.",
-  "note": "The number is shown in a picture, not the card text; 2,436 comes from the key."
+  "pic": {
+   "fp": "upfpkb",
+   "make": [
+    ["Build the number with counters: 2 thousands, 4 hundreds, 3 tens and 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4, "T": 3, "O": 6}]}],
+    ["Take one more 100 counter. It goes in the hundreds column.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4, "T": 3, "O": 6}]}, {"k": "gk", "p": [["pvc", [100], [1]]]}]]
+   ],
+   "see": [
+    ["Look at the chart. Count the counters in each column.", {"k": "own", "crop": [-3, -3, 442, 154]}],
+    ["There are 2 thousands and 4 hundreds. Count the tens and the ones too.", [{"k": "own", "marks": [["path", "M2,2 h108 v144 h-108 Z", "r"], ["path", "M110,2 h108 v144 h-108 Z", "r"]], "crop": [-3, -3, 442, 154], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["2,4??"], "hl": ["Th", "H"]}]],
+    ["100 more is 1 more counter in the hundreds. The other digits stay the same.", [{"k": "own", "marks": [["path", "M110,2 h108 v144 h-108 Z", "r"]], "crop": [-3, -3, 442, 154], "h": 170}, {"k": "gk", "p": [["pvc", [100], [1]]]}]],
+    ["So write the number on the chart. Then write the number that is 100 more.", [{"k": "own", "crop": [-3, -3, 442, 154]}, {"k": "eq", "rows": ["The number is ?", "100 more is ?"]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the number shown, and 10 less.",
   "steps": [
-   "Count each place on the chart.",
-   "The number is 3,251.",
-   "10 is in the tens. Take 1 counter away: 5 tens become 4.",
+   "Count the counters: 3 thousands, 2 hundreds, 5 tens and 1 one.",
+   "10 less is 1 counter less in the tens.",
+   "5 tens become 4 tens. The other digits stay the same.",
    "So the number is 3,251. 10 less is 3,241."
   ],
-  "why": "10 less changes only the tens digit.",
+  "why": "10 less changes only the tens digit here.",
   "say": [
-   "10 less: the tens change.",
    "The number is 3,251.",
+   "The tens digit changes.",
    "10 less is 3,241."
   ],
   "answer": "The number is 3,251, and 10 less is 3,241.",
-  "note": "The number is shown in a picture, not the card text; 3,251 comes from the key."
+  "pic": {
+   "fp": "14ths2v",
+   "make": [
+    ["Build the number with counters: 3 thousands, 2 hundreds, 5 tens and 1 one.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5, "O": 1}]}],
+    ["Take away one 10 counter. Look at the other columns. Do they change?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5, "O": 1}], "gone": {"T": 1}}]
+   ],
+   "see": [
+    ["Look at the chart. Count the counters in each column.", {"k": "own", "crop": [-3, -3, 442, 154]}],
+    ["There are 3 thousands and 2 hundreds. Count the tens and the ones too.", [{"k": "own", "marks": [["path", "M2,2 h108 v144 h-108 Z", "r"], ["path", "M110,2 h108 v144 h-108 Z", "r"]], "crop": [-3, -3, 442, 154], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["3,2??"], "hl": ["Th", "H"]}]],
+    ["10 less is 1 counter less in the tens. The other digits stay the same.", {"k": "own", "marks": [["path", "M218,2 h108 v144 h-108 Z", "r"], ["x", 276, 81, 28, 28]], "crop": [-3, -3, 442, 154]}],
+    ["So write the number on the chart. Then write the number that is 10 less.", [{"k": "own", "crop": [-3, -3, 442, 154]}, {"k": "eq", "rows": ["The number is ?", "10 less is ?"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: 1,000 more and 1,000 less than 4,523.",
@@ -257,20 +296,35 @@
  "youdo-5": {
   "goal": "We find: 100 less, 10 less, 10 more and 100 more than 2,906.",
   "steps": [
-   "100 less: 9 hundreds become 8. 2,806.",
-   "10 less: 0 tens. Exchange 1 hundred for 10 tens. Take 1 ten: 2,896.",
-   "10 more: 0 tens become 1 ten. 2,916.",
-   "100 more: 9 + 1 = 10 hundreds. Exchange for 1 thousand: 3,006.",
-   "So 2,806, 2,896, 2,916 and 3,006."
+   "100 less: 9 hundreds become 8 hundreds.",
+   "10 less: there are 0 tens. Exchange 1 hundred for 10 tens. Take 1 ten away.",
+   "10 more: 0 tens become 1 ten.",
+   "100 more: 9 + 1 = 10 hundreds. Exchange them for 1 thousand.",
+   "So the numbers are 2,806, 2,896, 2,916 and 3,006."
   ],
-  "why": "Each time the matching place changes by 1; at 0 tens and at 10 hundreds we exchange.",
+  "why": "We add or take away 1 in one place. Sometimes we exchange, and 2 digits change.",
   "say": [
-   "Only the matching place changes.",
-   "10 hundreds make 1 thousand.",
-   "2,806, 2,896, 2,916, 3,006."
+   "100 less is 2,806.",
+   "10 less is 2,896.",
+   "10 more is 2,916.",
+   "100 more is 3,006."
   ],
   "answer": "100 less is 2,806, 10 less is 2,896, 10 more is 2,916, and 100 more is 3,006.",
-  "note": "Card text shows only 'Complete the table'; the number 2,906 and the headings come from the key and guide."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Build 2,906 with place value counters. There are no tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 9, "T": 0, "O": 6}]}],
+    ["10 less: there is no ten to take. Exchange 1 hundred for 10 tens. Now take 1 ten away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 10, "O": 6}], "add": {"T": 10}, "gone": {"T": 1}}],
+    ["100 more: start with 2,906 again. Add 1 hundred. What can you exchange 10 hundreds for?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 10, "T": 0, "O": 6}], "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Look at the table. The number is 2,906. Read each heading.", {"k": "own", "marks": [["ring", 262, 45, 120, 50]]}],
+    ["100 less changes the 9 hundreds. 10 more changes the 0 tens. Change only 1 digit.", [{"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 389, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["100 less", "2,?06"], ["Number", "2,906"], ["10 more", "2,9?6"]], "hl": ["H", "T"]}]],
+    ["10 less: there are 0 tens. Exchange 1 hundred for 10 tens. 2 digits change.", [{"k": "own", "marks": [["ring", 133, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["Number", "2,906"], ["10 less", "2,??6"]], "hl": ["H", "T"]}]],
+    ["100 more: 9 hundreds and 1 hundred make 1 thousand. 2 digits change.", [{"k": "own", "marks": [["ring", 517, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["Number", "2,906"], ["100 more", "?,?06"]], "hl": ["Th", "H"]}]],
+    ["So write 1 number in each empty box.", {"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 133, 45, 122, 50], ["ring", 389, 45, 122, 50], ["ring", 517, 45, 122, 50]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: which numbers Dana could make with 1 more counter on 1,314.",
@@ -350,18 +404,27 @@
   "answer": "4 × 7 = 28."
  },
  "pre-0": {
-  "goal": "We find: the hundreds in 3,615.",
+  "goal": "We find: the hundreds digit of 3,615.",
   "steps": [
    "Write 3,615 in a place value chart.",
-   "Read each column: 3 thousands, 6 hundreds, 1 ten, 5 ones.",
-   "So 3,615 has 6 hundreds."
+   "Say the places from the right: ones, tens, hundreds.",
+   "Point to the hundreds column. Read the digit.",
+   "So the hundreds digit of 3,615 is 6."
   ],
   "why": "The place of a digit tells its value.",
   "say": [
    "Find the hundreds column.",
-   "3,615 has 6 hundreds."
+   "The hundreds digit is 6."
   ],
-  "answer": "3,615 has 6 hundreds."
+  "answer": "The hundreds digit of 3,615 is 6.",
+  "pic": {
+   "fp": "p6tbhi",
+   "see": [
+    ["Write 3,615 in a place value chart. Put 1 digit in each column.", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"]}],
+    ["Start at the right. Point and say: ones, tens. What place comes next?", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"], "hl": ["O", "T"]}],
+    ["So find the column H, for hundreds. Write its digit.", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: do ten tens make one ten or one hundred?",

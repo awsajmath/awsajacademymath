@@ -48,7 +48,7 @@
   "steps": [
    "10 mm = 1 cm.",
    "Count in 10s to 10. Count the jumps.",
-   "So 10 mm = 1 cm. That is 1 jumps of 10."
+   "So 10 mm = 1 cm. That is 1 jump of 10."
   ],
   "why": "1 groups of 10 mm make 10 mm.",
   "say": [
@@ -75,10 +75,10 @@
  "ido-0": {
   "goal": "We decide: the best unit for a crayon.",
   "steps": [
-   "Think of a real crayon.",
-   "It is a few cm long. mm gives a big number.",
-   "A meter is far too long.",
-   "So circle cm."
+   "Think of a real crayon. It is about as long as a hand.",
+   "1 mm is tiny. We need too many.",
+   "1 m is much too long.",
+   "So circle cm. A crayon is a few cm long."
   ],
   "why": "A crayon is about as long as a hand, so cm fits.",
   "say": [
@@ -86,7 +86,24 @@
    "It is a few cm.",
    "Circle cm."
   ],
-  "answer": "Circle cm."
+  "answer": "Circle cm.",
+  "pic": {
+   "fp": "13cf26d",
+   "make": [
+    ["Take a crayon and a ruler. Hold the crayon in your hand.", [{"k": "own", "h": 170}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true}]],
+    ["Lay the crayon on the ruler. The small spaces are mm. About how many mm is it?", {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "obj": [0, 8, "crayon"], "mark": [[8, "? mm"]]}],
+    ["It is about 80 mm. That is many. Now count the big spaces. How many cm is it?", {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "obj": [0, 8, "crayon"], "mark": [[8, "? cm"]]}],
+    ["It is about 8 cm. Now lay the crayon next to a meter stick. Compare them.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "crayon", "parts": [[8, "", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the crayon. Think of a real crayon in your hand.", {"k": "own"}],
+    ["Try 1 mm. It is 1 small space. Does the crayon need a few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "obj": [0, 8, "crayon"], "mark": [[0.1, "1 mm"]]}]],
+    ["It needs many mm. Try 1 cm. It is 1 big space. A few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "obj": [0, 8, "crayon"], "mark": [[1, "1 cm"]]}]],
+    ["It needs only a few cm. Try 1 m. Is the crayon longer or shorter than 1 m?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "crayon", "parts": [[8, "", "r"]]}]}]],
+    ["It is much shorter than 1 m.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "too long", "y"]]}, {"lab": "crayon", "parts": [[8, "", "r"]]}]}]],
+    ["So which unit gives a small, easy number? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: <, > or = for 1 m and 1 cm.",
@@ -121,8 +138,9 @@
  "wedo-0": {
   "goal": "We decide: the best unit for a football field.",
   "steps": [
-   "Think of a real football field.",
-   "It is much longer than a meter stick.",
+   "A real football field is very long.",
+   "1 cm is too small. 1 mm is even smaller.",
+   "1 m is 1 big step. The field is about 100 big steps.",
    "So circle m."
   ],
   "why": "A field is very long, so meters fit.",
@@ -131,7 +149,30 @@
    "Use meters.",
    "Circle m."
   ],
-  "answer": "Circle m."
+  "answer": "Circle m.",
+  "pic": {
+   "fp": "51tpnq",
+   "make": [
+    ["Go to a football field. Take a ruler.", [{"k": "own", "h": 190}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true}]],
+    ["Lay the ruler on the grass. It is only 10 cm. Look how much field is left.", [{"k": "own", "h": 140}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 10, "grass"]}]],
+    ["Now take 1 big step. It is about 1 m. How many m are 10 big steps?", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "u": " m", "jumps": [[0, 10, "?"]], "shade": []}]],
+    ["10 big steps are about 10 m. Keep walking to the end of the field.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "u": " m", "jumps": [[0, 10, "10"], [10, 20, "10"]]}]]
+   ],
+   "see": [
+    ["Look at the football field. Think of a real field. It is very long.", {"k": "own"}],
+    ["Try 1 cm. It is as wide as a finger. Does the field need a few or many?", [{"k": "own", "h": 140}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "mark": [[1, "1 cm"]]}]],
+    ["It needs too many cm. 1 mm is even smaller. We need more of them.", [{"k": "own", "h": 140}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "mark": [[0.1, "1 mm"]]}]],
+    ["Try 1 m. It is 1 big step. How many big steps is the field?", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "u": " m", "jumps": [[0, 100, "?"]]}]],
+    ["The field is about 100 big steps. We can count them.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "u": " m", "jumps": [[0, 100, "about 100 big steps"]]}]],
+    ["So which unit fits a very long field? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We decide: the best unit for an ant.",
@@ -146,7 +187,22 @@
    "Shorter than 1 cm.",
    "Circle mm."
   ],
-  "answer": "Circle mm."
+  "answer": "Circle mm.",
+  "pic": {
+   "fp": "2hlv0a",
+   "make": [
+    ["Take a small bead. It is as long as a real ant. Put it at 0 on a ruler.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "obj": [0, 0.5, "ant"], "mark": []}],
+    ["Put a finger on 1 cm. Is the ant longer or shorter than 1 cm?", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "obj": [0, 0.5, "ant"], "mark": [[1, "1 cm"]]}],
+    ["It is shorter than 1 cm. Now look at the small spaces under the ant. Count them.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "obj": [0, 0.5, ""], "mark": [[0.1, "1 mm"]]}]
+   ],
+   "see": [
+    ["Look at the ant. A real ant is much smaller than this picture.", {"k": "own"}],
+    ["Try 1 m. It is as long as a big step. Is the ant longer or shorter?", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[1000, "1 meter stick", "y"]]}, {"lab": "ant", "parts": [[5, "", "r"]]}]}]],
+    ["It is much shorter than 1 m. Try 1 cm. Is the ant longer or shorter?", [{"k": "own", "h": 140}, {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "obj": [0, 0.5, "ant"], "mark": [[1, "1 cm"]]}]],
+    ["It is shorter than 1 cm. Try 1 mm. It is 1 small space.", [{"k": "own", "h": 140}, {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "obj": [0, 0.5, ""], "mark": [[0.1, "1 mm"]]}]],
+    ["So which unit is small enough for an ant? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: which animal is longer.",
@@ -176,14 +232,30 @@
    "Use meters.",
    "Circle m."
   ],
-  "answer": "Circle m."
+  "answer": "Circle m.",
+  "pic": {
+   "fp": "1y2nirq",
+   "make": [
+    ["Go to a real door. Take a meter stick.", {"k": "own", "marks": [["line", -62, 95, -62, 51, "r"], ["t", -38, 73, "1 m", "r", 24]], "crop": [-80, -4, 240, 108]}],
+    ["Stand the meter stick on the floor next to the door. Is the door taller?", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24]], "crop": [-80, -4, 240, 108]}],
+    ["The door is taller. Put a finger at the top of the stick. Move the stick up. Count again.", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -28, 27, "?", "b", 24]], "crop": [-80, -4, 240, 108]}]
+   ],
+   "see": [
+    ["Look at the door. Think of a real door. It is taller than you.", {"k": "own"}],
+    ["Try 1 mm. It is 1 small space. Does the door need a few or many?", [{"k": "own", "h": 170}, {"k": "rule", "hi": 5, "unit": "cm", "mm": true, "mark": [[0.1, "1 mm"]]}]],
+    ["It needs too many mm. Try 1 cm. A few or many?", [{"k": "own", "h": 170}, {"k": "rule", "hi": 5, "unit": "cm", "mm": true, "mark": [[1, "1 cm"]]}]],
+    ["It needs many cm too. Try 1 m. Does the door need a few or many?", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24]], "crop": [-80, -4, 240, 108]}],
+    ["So which unit gives a small, easy number? Circle it.", [{"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24]], "crop": [-80, -4, 240, 108], "h": 260}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We decide: the best unit for an eraser.",
   "steps": [
-   "Think of a real eraser.",
-   "It is a few cm long.",
-   "So circle cm."
+   "Think of a real eraser. It fits in your hand.",
+   "1 mm is tiny. We need too many.",
+   "1 m is much too long.",
+   "So circle cm. An eraser is a few cm long."
   ],
   "why": "An eraser is a few cm long, so cm fits.",
   "say": [
@@ -191,7 +263,24 @@
    "It is a few cm.",
    "Circle cm."
   ],
-  "answer": "Circle cm."
+  "answer": "Circle cm.",
+  "pic": {
+   "fp": "6b9946",
+   "make": [
+    ["Take an eraser and a ruler. Hold the eraser in your hand.", [{"k": "own", "h": 170}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true}]],
+    ["Lay the eraser on the ruler. The small spaces are mm. About how many mm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? mm"]]}],
+    ["It is about 50 mm. That is many. Now count the big spaces. How many cm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? cm"]]}],
+    ["It is about 5 cm. Now lay the eraser next to a meter stick. Compare them.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the eraser. Think of a real eraser in your hand.", {"k": "own"}],
+    ["Try 1 mm. It is 1 small space. Does the eraser need a few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[0.1, "1 mm"]]}]],
+    ["It needs many mm. Try 1 cm. It is 1 big space. A few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[1, "1 cm"]]}]],
+    ["It needs only a few cm. Try 1 m. Is the eraser longer or shorter than 1 m?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]],
+    ["It is much shorter than 1 m.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "too long", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]],
+    ["So which unit gives a small, easy number? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: <, > or = for 1 cm and 1 mm.",
@@ -288,9 +377,10 @@
  "youdo-7": {
   "goal": "We decide: is Khawla right about a door in mm?",
   "steps": [
-   "Can mm measure a door? Yes, with many mm.",
-   "A door is about 2,000 mm. That is a very big number.",
-   "So circle No. The best unit for a door is m."
+   "A door is about 2 m tall. 1 m = 1,000 mm.",
+   "1,000 + 1,000 = 2,000. The door is about 2,000 mm.",
+   "2,000 is a very big number. 2 is a small number.",
+   "So circle No. You can use mm, but the best unit is m."
   ],
   "why": "You can use mm, but meters give a small, easy number.",
   "say": [
@@ -298,7 +388,22 @@
    "The number is very big.",
    "The best unit is m."
   ],
-  "answer": "Circle No. The best unit for a door is m."
+  "answer": "Circle No. The best unit for a door is m.",
+  "pic": {
+   "fp": "mth0a5",
+   "make": [
+    ["Go to a real door. Stand a meter stick next to it. How many meter sticks tall is it?", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24]], "crop": [-80, -4, 240, 108]}],
+    ["The door is about 2 meter sticks. Look at the small spaces on the stick. They are mm.", [{"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -28, 27, "1 m", "b", 24]], "crop": [-80, -4, 240, 108], "h": 190}, {"k": "rule", "hi": 5, "unit": "cm", "mm": true, "mark": [[0.1, "1 mm"]]}]],
+    ["1 meter stick has 1,000 mm. How many mm are 2 meter sticks?", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -42, 73, "1,000 mm", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -42, 27, "1,000 mm", "b", 24]], "crop": [-80, -4, 240, 108]}]
+   ],
+   "see": [
+    ["Look at the door. Khawla says you cannot measure it in mm.", {"k": "own"}],
+    ["The door is about 2 m tall. Each meter is 1,000 mm. 1,000 + 1,000 = ?", {"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -42, 73, "1,000 mm", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -42, 27, "1,000 mm", "b", 24]], "crop": [-80, -4, 240, 108]}],
+    ["1,000 + 1,000 = 2,000. The door is about 2,000 mm. That is a very big number.", [{"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -42, 73, "1,000 mm", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -42, 27, "1,000 mm", "b", 24]], "crop": [-80, -4, 240, 108], "h": 230}, {"k": "cards", "items": ["2,000 mm"]}]],
+    ["2 m and 2,000 mm are the same height. Which number is easier to use?", [{"k": "own", "marks": [["line", -6, 95, -6, 51, "r"], ["t", -28, 73, "1 m", "r", 24], ["line", -6, 49, -6, 5, "b"], ["t", -28, 27, "1 m", "b", 24]], "crop": [-80, -4, 240, 108], "h": 230}, {"k": "cards", "items": ["2,000 mm", "2 m"]}]],
+    ["So is Khawla right? Circle Yes or No. Then write the best unit.", [{"k": "own", "crop": [-80, -4, 240, 108], "h": 230}, {"k": "cards", "items": ["Yes", "No", "mm", "cm", "m"], "w": 5}]]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: which is longer: 1 m or 1 mm?",
@@ -343,5 +448,29 @@
    "I circle 17."
   ],
   "answer": "17."
+ },
+ "warm-1": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "Start with the biggest coins.",
+   "25 + 25 = 50.",
+   "Count on the 10 dh coin.",
+   "So 50 + 10 = 60. There are 60 dirhams."
+  ],
+  "why": "Count the biggest coins first. Then count on.",
+  "say": [
+   "25, 50, 60.",
+   "There are 60 dirhams."
+  ],
+  "answer": "There are 60 dirhams.",
+  "pic": {
+   "fp": "7skecb",
+   "see": [
+    ["Look at the coins. Read the value of each coin.", {"k": "own"}],
+    ["Start with the biggest coins. 25 + 25 = ?", {"k": "own", "marks": [["path", "M12,72 V78 H134 V72", "r"], ["t", 73, 90, "?", "r", 26]], "crop": [0, 0, 216, 104]}],
+    ["25 + 25 = 50.", {"k": "own", "marks": [["path", "M12,72 V78 H134 V72", "r"], ["t", 73, 92, "50", "r", 30]], "crop": [0, 0, 216, 104]}],
+    ["So count on the 10 dh coin. Write how many dirhams.", {"k": "own", "marks": [["path", "M12,72 V78 H134 V72", "r"], ["t", 73, 92, "50", "r", 30], ["t", 182, 90, "?", "r", 26]], "crop": [0, 0, 216, 104]}]
+   ]
+  }
  }
 }

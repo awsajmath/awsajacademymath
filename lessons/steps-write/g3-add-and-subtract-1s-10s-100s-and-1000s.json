@@ -182,17 +182,37 @@
   "steps": [
    "1,400 is 1,000 and 400.",
    "3,812 + 1,000 = 4,812.",
-   "4,812 + 400: 8 hundreds + 4 hundreds = 12 hundreds.",
-   "Exchange 10 hundreds for 1 thousand: 5,212.",
-   "So 3,812 + 1,400 = 5,212."
+   "Now add 400: 8 hundreds + 4 hundreds = 12 hundreds.",
+   "12 hundreds is 1 thousand and 2 hundreds.",
+   "So 4,812 + 400 = 5,212. 3,812 + 1,400 = 5,212."
   ],
-  "why": "Add 1 thousand, then 4 hundreds; 12 hundreds is 1 thousand and 2 hundreds.",
+  "why": "We can add 1,400 in 2 parts. 10 hundreds make 1 thousand.",
   "say": [
    "1,400 is 1,000 and 400.",
    "3,812 + 1,000 = 4,812.",
    "4,812 + 400 = 5,212."
   ],
-  "answer": "3,812 + 1,400 = 5,212."
+  "answer": "3,812 + 1,400 = 5,212.",
+  "pic": {
+   "fp": "r672ui",
+   "make": [
+    ["Make 3,812 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 1, "O": 2}]}],
+    ["Add 1,000: put 1 more thousand. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = ?"]}]],
+    ["Now we have 4,812.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = 4,812"]}]],
+    ["Add 400: put 4 more hundreds. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = ? hundreds"]}]],
+    ["Now there are 12 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = 12 hundreds"]}]],
+    ["Exchange 10 hundreds for 1 new thousand. What number will you have?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "gone": {"H": 10}}, {"k": "gk", "p": [["row", ["t", "new:"], ["pvc", [1000], [1]]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 jumps on the line: 1,000 and 400. Together they make 1,400.", {"k": "own", "marks": [["ring", 196, 6, 106, 36], ["ring", 455, 6, 84, 36]]}],
+    ["Jump 1,000. Only the thousands digit changes. 3,812 + 1,000 = ?", {"k": "own", "marks": [["t", 426, 112, "?", "g", 28]]}],
+    ["3,812 + 1,000 = 4,812. Write 4,812 on the line.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}],
+    ["Now add 400 to 4,812. First jump 200. 4,812 + 200 = ?", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "?", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["4,812 + 200 = 5,012.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["Jump 200 more. The 2 jumps of 200 make 400.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", "?"], "jumps": [[0, 1, "+ 200"], [1, 2, "+ 200"]]}]],
+    ["So write the last number on the line. Then write the total.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 3,825 + 400.",
@@ -359,5 +379,30 @@
    "3/5 is greater."
   ],
   "answer": "3/5 is greater."
+ },
+ "pre-1": {
+  "goal": "We find: the number on the chart.",
+  "steps": [
+   "There is 1 thousand: 1,000.",
+   "There are 3 hundreds: 300.",
+   "There are 4 tens: 40.",
+   "There are 0 ones. Write 0 in the ones place.",
+   "So 1,000 + 300 + 40 = 1,340."
+  ],
+  "why": "Each column has its own digit. The 0 shows that there are no ones.",
+  "say": [
+   "1 thousand, 3 hundreds.",
+   "4 tens, 0 ones.",
+   "The number is 1,340."
+  ],
+  "answer": "The number on the chart is 1,340.",
+  "pic": {
+   "fp": "1xkjoc9",
+   "see": [
+    ["Count the thousands counters. Count the hundreds counters.", {"k": "own", "marks": [["ring", 5, 37, 78, 44], ["ring", 89, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["Count the tens counters. Look at the ones column. It is empty.", {"k": "own", "marks": [["ring", 173, 37, 78, 114], ["ring", 257, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["So write 1 digit for each column. An empty column gets a 0.", [{"k": "own", "crop": [-4, -4, 348, 162]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"]}]]
+   ]
+  }
  }
 }

@@ -48,7 +48,7 @@ L = dict(
              svg=grid100(shade=range(4, 101, 4), ring=range(10, 101, 10), cell=40), a="20, 40, 60, 80 and 100",
              notes="SAY: 'Shaded means a multiple of 4. Ringed means a multiple of 10. I look for numbers that are shaded AND ringed.' Point: 20, 40, 60, 80, 100. ASK: 'Why is 30 not one?' (30 is not in the 4 times table.)"),
         dict(prompt="List the multiples of 3 and 5. Ring the common multiples.", svg=mult_rows([3, 5], count=10, blank_from=0),
-             a="3s: 3 to 30. 5s: 5 to 50. Common multiples: 15 and 30",
+             a="3s: 3 to 30. 5s: 5 to 50. In both lists: 15 and 30. (45 is a common multiple too: 3 × 15.)",
              notes="THINK ALOUD: 'Count in 3s along the top row, 5s along the bottom row.' Ring 15 and 30 in both rows. SAY: '15 is a common multiple of 3 and 5 because it is in both lists.'"),
         dict(prompt="Find the first common multiple of 8 and 12. List the greater number first.",
              svg=num_rows([("12s", [12, 24, 36, 48]), ("8s", [8, 16, 24, 32, 40, 48])], ring=(24, 48)), a="24 (the next is 48)",
@@ -71,7 +71,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the common multiples of 5 and 10.", work=choices(["5", "10", "15", "20", "25", "30"]), a="10, 20 and 30"),
-        dict(stars=1, prompt="Complete the lists. Ring the common multiples.", svg=mult_rows([3, 9], count=10, blank_from=1), a="3s: 3 to 30. 9s: 9 to 90. Common multiples: 9, 18 and 27"),
+        dict(stars=1, prompt="Complete the lists. Ring the common multiples.", svg=mult_rows([3, 9], count=10, blank_from=1), a="3s: 3 to 30. 9s: 9 to 90. In both lists: 9, 18 and 27. (The other 9s, 36 to 90, are common multiples too.)"),
         dict(stars=1, prompt="Is 36 a common multiple of 4 and 9?", work=yes_no() + f'<p class="frame">4 × {SBOX} = 36 and 9 × {SBOX} = 36</p>', a="Yes: 4 × 9 = 36 and 9 × 4 = 36"),
         dict(stars=2, prompt="Find the first three common multiples of 2 and 7.", work=LIST("2s:", 34) + LIST("7s:", 34) + f'<p class="frame">{BOX}, {BOX}, {BOX}</p>', a="14, 28, 42"),
         dict(stars=2, prompt="Shade the multiples of 6. Ring the multiples of 9. Write the common multiples.", svg=grid100(upto=60, write=True, cell=40),

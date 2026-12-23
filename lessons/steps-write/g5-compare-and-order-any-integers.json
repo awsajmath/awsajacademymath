@@ -224,7 +224,22 @@
    "73,421 has no hundred thousands.",
    "73,421 < 132,812."
   ],
-  "answer": "73,421 < 132,812: Laith is not right."
+  "answer": "73,421 < 132,812: Laith is not right.",
+  "pic": {
+   "fp": "tny445",
+   "make": [
+    ["Put 73,421 in a place value chart with number cards. Put the last digit, 1, in the ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["73,421", ""]}],
+    ["Put 132,812 in the row under it. Keep ones under ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["73,421", "132,812"]}],
+    ["Start at the left. Point to the first column, hundred thousands. Which row is empty there?", {"k": "pv", "cols": "HTh TTh Th H T O", "hl": ["HTh"], "rows": ["73,421", "132,812"]}]
+   ],
+   "see": [
+    ["Look at the chart. The top row is 73,421. The bottom row is 132,812.", {"k": "own", "marks": [], "crop": [-8, -6, 600, 242]}],
+    ["Laith compares this 7 and this 1. Are they in the same column?", {"k": "own", "marks": [["ring", 106, 84, 84, 62], ["ring", 10, 158, 84, 62]], "crop": [-8, -6, 600, 242]}],
+    ["Compare the same column. Hundred thousands: 0 and 1.", {"k": "own", "marks": [["t", 52, 115, "0", "r", 40], ["path", "M4,4 H100 V226 H4 Z", "r"]], "crop": [-8, -6, 600, 242]}],
+    ["Check on a number line. Put a dot for each number.", [{"k": "own", "marks": [["path", "M4,4 H100 V226 H4 Z", "r"]], "crop": [-8, -6, 600, 242], "h": 150}, {"k": "line", "lo": 0, "hi": 150000, "step": 10000, "lab": [0, 50000, 100000, 150000], "pts": [[73421, "73,421", "r"], [132812, "132,812", "b"]]}]],
+    ["So write <, > or = between the 2 numbers.", [{"k": "eq", "rows": ["73,421 ? 132,812"]}, {"k": "cards", "items": ["<", ">", "="]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the letters in order from greatest to smallest.",
@@ -241,7 +256,23 @@
    "C, D, A, B."
   ],
   "answer": "C, D, A, B (1,345,000, 1,287,943, 1,287,394, 987,654).",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "19x5udw",
+   "make": [
+    ["Write each number on a card. Write its letter too.", {"k": "cards", "items": [["1,287,394", "A"], ["987,654", "B"], ["1,345,000", "C"], ["1,287,943", "D"]], "w": 2}],
+    ["Put the cards in a place value chart. Keep ones under ones.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}],
+    ["Count the digits in each row. Which row is empty in the millions?", {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}],
+    ["Now compare the other 3 rows. Move right until the digits are different.", {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["HTh"], "ring": [[0, "HTh"], [2, "HTh"], [3, "HTh"]], "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}]
+   ],
+   "see": [
+    ["Look at the 4 numbers and the 4 boxes. The first box is for the greatest number.", {"k": "own", "marks": []}],
+    ["Line up the ones. Look at the millions. B has no millions: it is less than 1 million.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}]],
+    ["A, C and D have 1 million. Compare the hundred thousands: 2, 3 and 2.", [{"k": "own", "marks": [], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["HTh"], "ring": [[0, "HTh"], [2, "HTh"], [3, "HTh"]], "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}]],
+    ["A and D start the same: 1,287. Compare the hundreds: 3 and 9.", [{"k": "own", "marks": [["ring", 4, 4, 275, 80], ["ring", 883, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["H"], "ring": [[0, "H"], [3, "H"]], "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}]],
+    ["So write the letters, greatest first.", [{"k": "own", "marks": []}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "1,287,394"], ["B", "987,654"], ["C", "1,345,000"], ["D", "1,287,943"]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: a digit that makes 127,345 > 12?,345 true.",
@@ -262,124 +293,16 @@
   "pic": {
    "fp": "1p3eoy8",
    "make": [
-    [
-     "Make 127,345 with number cards. Make the other number under it. Leave a space.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "127,345",
-       "12?,345"
-      ]
-     }
-    ],
-    [
-     "Try 9 in the space. 129,345 is greater. The top number must be greater. 9 does not work.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "127,345",
-       "129,345"
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "Try 7. The numbers are the same. 7 does not work.",
-     {
-      "+": 1,
-      "rows": [
-       "127,345",
-       "127,345"
-      ]
-     }
-    ],
-    [
-     "Try smaller digit cards. Keep each card that makes the top number greater.",
-     {
-      "+": 1,
-      "rows": [
-       "127,345",
-       "12?,345"
-      ]
-     }
-    ]
+    ["Make 127,345 with number cards. Make the other number under it. Leave a space.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["127,345", "12?,345"]}],
+    ["Try 9 in the space. 129,345 is greater. The top number must be greater. 9 does not work.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["127,345", "129,345"], "hl": ["Th"]}],
+    ["Try 7. The numbers are the same. 7 does not work.", {"+": 1, "rows": ["127,345", "127,345"]}],
+    ["Try smaller digit cards. Keep each card that makes the top number greater.", {"+": 1, "rows": ["127,345", "12?,345"]}]
    ],
    "see": [
-    [
-     "Line up the numbers. Start at the left. 1 and 2 are the same.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "127,345",
-       "12?,345"
-      ],
-      "hl": [
-       "HTh",
-       "TTh"
-      ]
-     }
-    ],
-    [
-     "The thousands are next. They decide. The top number has 7 thousands.",
-     {
-      "+": 1,
-      "hl": [
-       "Th"
-      ],
-      "ring": [
-       [
-        0,
-        "Th"
-       ]
-      ]
-     }
-    ],
-    [
-     "The bottom number must be left of 127,345. It must be in the yellow part.",
-     {
-      "k": "line",
-      "lo": 120000,
-      "hi": 130000,
-      "step": 1000,
-      "lab": [
-       120000,
-       125000,
-       130000
-      ],
-      "shade": [
-       [
-        120000,
-        127345,
-        "y"
-       ]
-      ],
-      "pts": [
-       [
-        127345,
-        "127,345"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write a digit for the thousands that is less than 7.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "127,345",
-       "12?,345"
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ]
+    ["Line up the numbers. Start at the left. 1 and 2 are the same.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["127,345", "12?,345"], "hl": ["HTh", "TTh"]}],
+    ["The thousands are next. They decide. The top number has 7 thousands.", {"+": 1, "hl": ["Th"], "ring": [[0, "Th"]]}],
+    ["The bottom number must be left of 127,345. It must be in the yellow part.", {"k": "line", "lo": 120000, "hi": 130000, "step": 1000, "lab": [120000, 125000, 130000], "shade": [[120000, 127345, "y"]], "pts": [[127345, "127,345"]]}],
+    ["So write a digit for the thousands that is less than 7.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["127,345", "12?,345"], "hl": ["Th"]}]
    ]
   }
  },
@@ -398,7 +321,23 @@
    "A, C, B, D."
   ],
   "answer": "A, C, B, D (8,849 m, 8,611 m, 6,190 m, 5,895 m).",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "i6u4r6",
+   "make": [
+    ["Write each height on a card. Write its letter too.", {"k": "cards", "items": [["8,849 m", "A"], ["6,190 m", "B"], ["8,611 m", "C"], ["5,895 m", "D"]], "w": 2}],
+    ["Put the cards in a place value chart. Keep ones under ones.", {"k": "pv", "cols": "Th H T O", "rows": [["A", "8,849"], ["B", "6,190"], ["C", "8,611"], ["D", "5,895"]]}],
+    ["Point to the thousands. Find the 2 rows with the same digit.", {"k": "pv", "cols": "Th H T O", "hl": ["Th"], "rows": [["A", "8,849"], ["B", "6,190"], ["C", "8,611"], ["D", "5,895"]]}],
+    ["Move right to the hundreds for these 2 rows. Which has more hundreds?", {"k": "pv", "cols": "Th H T O", "hl": ["H"], "ring": [[0, "H"], [2, "H"]], "rows": [["A", "8,849"], ["B", "6,190"], ["C", "8,611"], ["D", "5,895"]]}]
+   ],
+   "see": [
+    ["Look at the 4 heights and the 4 boxes. The first box is for the tallest mountain.", {"k": "own", "marks": []}],
+    ["Draw the mountains. A and C look almost the same. Check them with the digits.", [{"k": "own", "marks": [["ring", 4, 4, 230, 80], ["ring", 499, 4, 230, 80]], "crop": [0, 0, 980, 88]}, {"k": "shape", "shapes": [{"p": [[0, 0], [5.2, 0], [2.6, 8.849]], "t": "A", "c": "b"}, {"p": [[0, 0], [5.2, 0], [2.6, 6.19]], "t": "B", "c": "g"}, {"p": [[0, 0], [5.2, 0], [2.6, 8.611]], "t": "C", "c": "o"}, {"p": [[0, 0], [5.2, 0], [2.6, 5.895]], "t": "D", "c": "p"}]}]],
+    ["Compare the thousands first: 8, 6, 8 and 5.", [{"k": "own", "marks": [], "crop": [0, 0, 980, 88]}, {"k": "pv", "cols": "Th H T O", "hl": ["Th"], "rows": [["A", "8,849"], ["B", "6,190"], ["C", "8,611"], ["D", "5,895"]]}]],
+    ["A and C both have 8 thousands. Compare their hundreds: 8 and 6.", [{"k": "own", "marks": [["ring", 4, 4, 230, 80], ["ring", 499, 4, 230, 80]], "crop": [0, 0, 980, 88]}, {"k": "pv", "cols": "Th H T O", "hl": ["H"], "ring": [[0, "H"], [2, "H"]], "rows": [["A", "8,849"], ["B", "6,190"], ["C", "8,611"], ["D", "5,895"]]}]],
+    ["So write the letters, tallest first.", {"k": "own", "marks": []}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is 9,999,999 < 10,000,000 true or false?",
@@ -418,121 +357,15 @@
   "pic": {
    "fp": "1h2wnjx",
    "make": [
-    [
-     "Build 9,999,999. Put 9 counters in every column.",
-     {
-      "k": "pv",
-      "cols": "TM M HTh TTh Th H T O",
-      "cnt": [
-       {
-        "M": 9,
-        "HTh": 9,
-        "TTh": 9,
-        "Th": 9,
-        "H": 9,
-        "T": 9,
-        "O": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Add 1 counter to the ones. Now there are 10 ones. Exchange them for 1 ten.",
-     {
-      "k": "pv",
-      "cols": "TM M HTh TTh Th H T O",
-      "cnt": [
-       {
-        "M": 9,
-        "HTh": 9,
-        "TTh": 9,
-        "Th": 9,
-        "H": 9,
-        "T": 9,
-        "O": 10
-       }
-      ],
-      "add": {
-       "O": 1
-      },
-      "hl": [
-       "O"
-      ]
-     }
-    ],
-    [
-     "Now there are 10 tens. Exchange again and again, up to the new column. Which number came after?",
-     {
-      "k": "pv",
-      "cols": "TM M HTh TTh Th H T O",
-      "cnt": [
-       {
-        "TM": 1
-       }
-      ],
-      "add": {
-       "TM": 1
-      },
-      "hl": [
-       "TM"
-      ]
-     }
-    ]
+    ["Build 9,999,999. Put 9 counters in every column.", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 9, "HTh": 9, "TTh": 9, "Th": 9, "H": 9, "T": 9, "O": 9}]}],
+    ["Add 1 counter to the ones. Now there are 10 ones. Exchange them for 1 ten.", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 9, "HTh": 9, "TTh": 9, "Th": 9, "H": 9, "T": 9, "O": 10}], "add": {"O": 1}, "hl": ["O"]}],
+    ["Now there are 10 tens. Exchange again and again, up to the new column. Which number came after?", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"TM": 1}], "add": {"TM": 1}, "hl": ["TM"]}]
    ],
    "see": [
-    [
-     "Line up the 2 numbers, ones under ones.",
-     {
-      "k": "pv",
-      "cols": "TM M HTh TTh Th H T O",
-      "rows": [
-       "9,999,999",
-       "10,000,000"
-      ]
-     }
-    ],
-    [
-     "Look at the first column, ten millions. Only one number has a digit there.",
-     {
-      "+": 1,
-      "hl": [
-       "TM"
-      ]
-     }
-    ],
-    [
-     "Mark both on a number line. Which number is further right?",
-     {
-      "k": "line",
-      "lo": 9999990,
-      "hi": 10000002,
-      "step": 1,
-      "lab": [
-       9999990,
-       10000000
-      ],
-      "pts": [
-       [
-        9999999,
-        "9,999,999"
-       ],
-       [
-        10000000,
-        null
-       ]
-      ]
-     }
-    ],
-    [
-     "So read the sign: < means the left number is less. Circle True or False.",
-     {
-      "k": "eq",
-      "rows": [
-       "9,999,999 is less than 10,000,000",
-       "True or False"
-      ]
-     }
-    ]
+    ["Line up the 2 numbers, ones under ones.", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "rows": ["9,999,999", "10,000,000"]}],
+    ["Look at the first column, ten millions. Only one number has a digit there.", {"+": 1, "hl": ["TM"]}],
+    ["Mark both on a number line. Which number is further right?", {"k": "line", "lo": 9999990, "hi": 10000002, "step": 1, "lab": [9999990, 10000000], "pts": [[9999999, "9,999,999"], [10000000, null]]}],
+    ["So read the sign: < means the left number is less. Circle True or False.", {"k": "eq", "rows": ["9,999,999 is less than 10,000,000", "True or False"]}]
    ]
   }
  },
@@ -568,7 +401,23 @@
    "B, D, A, C."
   ],
   "answer": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021).",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "z4t7b1",
+   "make": [
+    ["Write each number on a card. Write its letter too.", {"k": "cards", "items": [["6,503,102", "A"], ["651,300", "B"], ["6,550,021", "C"], ["690,210", "D"]], "w": 2}],
+    ["Put the cards in a place value chart. Keep ones under ones.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}],
+    ["Look at the millions. Put the rows with no millions in one pile.", {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}],
+    ["Compare the 2 rows in each pile. Move right until the digits are different.", [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "651,300"], ["D", "690,210"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["C", "6,550,021"]]}]]
+   ],
+   "see": [
+    ["Look at the 4 numbers and the 4 boxes. The first box is for the smallest number.", {"k": "own", "marks": []}],
+    ["Line up the ones. B and D have no millions. A and C have 6 millions.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
+    ["B and D: both have 6 hundred thousands. Compare the ten thousands: 5 and 9.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[1, "TTh"], [3, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
+    ["A and C: the first 2 digits are the same. Compare the ten thousands: 0 and 5.", [{"k": "own", "marks": [["ring", 4, 4, 275, 80], ["ring", 590, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[0, "TTh"], [2, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
+    ["So write the letters, smallest first.", [{"k": "own", "marks": []}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is Mona right that 45,000, 405,000, 450,000, 4,500,000 is descending?",
@@ -588,272 +437,17 @@
   "pic": {
    "fp": "1ph9jp3",
    "make": [
-    [
-     "Write Mona's 4 numbers on cards. Put them in Mona's order.",
-     {
-      "k": "tab",
-      "rows": [
-       [
-        "45,000",
-        "405,000",
-        "450,000",
-        "4,500,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "Compare cards 1 and 2. Compare hundred thousands: 0 and 4. Which card is greater?",
-     [
-      {
-       "k": "tab",
-       "rows": [
-        [
-         "45,000",
-         "405,000",
-         "450,000",
-         "4,500,000"
-        ]
-       ],
-       "ring": [
-        [
-         0,
-         0
-        ],
-        [
-         0,
-         1
-        ]
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "M HTh TTh Th H T O",
-       "rows": [
-        "45,000",
-        "405,000"
-       ],
-       "hl": [
-        "HTh"
-       ]
-      }
-     ]
-    ],
-    [
-     "Compare cards 2 and 3. The ten thousands are 0 and 5. Which card is greater?",
-     [
-      {
-       "k": "tab",
-       "rows": [
-        [
-         "45,000",
-         "405,000",
-         "450,000",
-         "4,500,000"
-        ]
-       ],
-       "ring": [
-        [
-         0,
-         1
-        ],
-        [
-         0,
-         2
-        ]
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "M HTh TTh Th H T O",
-       "rows": [
-        "405,000",
-        "450,000"
-       ],
-       "hl": [
-        "TTh"
-       ]
-      }
-     ]
-    ],
-    [
-     "Compare cards 3 and 4. Only one has millions. Do the numbers get greater or smaller?",
-     [
-      {
-       "k": "tab",
-       "rows": [
-        [
-         "45,000",
-         "405,000",
-         "450,000",
-         "4,500,000"
-        ]
-       ],
-       "ring": [
-        [
-         0,
-         2
-        ],
-        [
-         0,
-         3
-        ]
-       ]
-      },
-      {
-       "k": "pv",
-       "cols": "M HTh TTh Th H T O",
-       "rows": [
-        "450,000",
-        "4,500,000"
-       ],
-       "hl": [
-        "M"
-       ]
-      }
-     ]
-    ]
+    ["Write Mona's 4 numbers on cards. Put them in Mona's order.", {"k": "tab", "rows": [["45,000", "405,000", "450,000", "4,500,000"]]}],
+    ["Compare cards 1 and 2. Compare hundred thousands: 0 and 4. Which card is greater?", [{"k": "tab", "rows": [["45,000", "405,000", "450,000", "4,500,000"]], "ring": [[0, 0], [0, 1]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["45,000", "405,000"], "hl": ["HTh"]}]],
+    ["Compare cards 2 and 3. The ten thousands are 0 and 5. Which card is greater?", [{"k": "tab", "rows": [["45,000", "405,000", "450,000", "4,500,000"]], "ring": [[0, 1], [0, 2]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["405,000", "450,000"], "hl": ["TTh"]}]],
+    ["Compare cards 3 and 4. Only one has millions. Do the numbers get greater or smaller?", [{"k": "tab", "rows": [["45,000", "405,000", "450,000", "4,500,000"]], "ring": [[0, 2], [0, 3]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["450,000", "4,500,000"], "hl": ["M"]}]]
    ],
    "see": [
-    [
-     "Write Mona's numbers in a chart, in Mona's order. Look at the number of digits.",
-     {
-      "k": "pv",
-      "cols": "M HTh TTh Th H T O",
-      "rows": [
-       "45,000",
-       "405,000",
-       "450,000",
-       "4,500,000"
-      ]
-     }
-    ],
-    [
-     "Mark the first 3 numbers. Follow Mona's order. Which way do the jumps go?",
-     {
-      "k": "line",
-      "lo": 40000,
-      "hi": 460000,
-      "step": 20000,
-      "lab": [
-       100000,
-       200000,
-       300000,
-       400000
-      ],
-      "pts": [
-       [
-        45000,
-        "45,000"
-       ],
-       [
-        405000,
-        "405,000"
-       ],
-       [
-        450000,
-        "450,000"
-       ]
-      ],
-      "jumps": [
-       [
-        45000,
-        405000,
-        ""
-       ],
-       [
-        405000,
-        450000,
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Now a longer line for 4,500,000. Which way is this jump?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 5500000,
-      "step": 500000,
-      "lab": [
-       0,
-       5000000
-      ],
-      "pts": [
-       [
-        450000,
-        "450,000"
-       ],
-       [
-        4500000,
-        "4,500,000"
-       ]
-      ],
-      "jumps": [
-       [
-        450000,
-        4500000,
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Descending means the numbers get smaller. The jumps would go left, like this.",
-     {
-      "k": "line",
-      "lo": 40000,
-      "hi": 460000,
-      "step": 20000,
-      "lab": [
-       100000,
-       200000,
-       300000,
-       400000
-      ],
-      "pts": [
-       [
-        450000,
-        "450,000"
-       ],
-       [
-        405000,
-        "405,000"
-       ],
-       [
-        45000,
-        "45,000"
-       ]
-      ],
-      "jumps": [
-       [
-        450000,
-        405000,
-        ""
-       ],
-       [
-        405000,
-        45000,
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write if Mona's numbers go up or go down.",
-     {
-      "k": "tab",
-      "rows": [
-       [
-        "45,000",
-        "405,000",
-        "450,000",
-        "4,500,000"
-       ]
-      ]
-     }
-    ]
+    ["Write Mona's numbers in a chart, in Mona's order. Look at the number of digits.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["45,000", "405,000", "450,000", "4,500,000"]}],
+    ["Mark the first 3 numbers. Follow Mona's order. Which way do the jumps go?", {"k": "line", "lo": 40000, "hi": 460000, "step": 20000, "lab": [100000, 200000, 300000, 400000], "pts": [[45000, "45,000"], [405000, "405,000"], [450000, "450,000"]], "jumps": [[45000, 405000, ""], [405000, 450000, ""]]}],
+    ["Now a longer line for 4,500,000. Which way is this jump?", {"k": "line", "lo": 0, "hi": 5500000, "step": 500000, "lab": [0, 5000000], "pts": [[450000, "450,000"], [4500000, "4,500,000"]], "jumps": [[450000, 4500000, ""]]}],
+    ["Descending means the numbers get smaller. The jumps would go left, like this.", {"k": "line", "lo": 40000, "hi": 460000, "step": 20000, "lab": [100000, 200000, 300000, 400000], "pts": [[450000, "450,000"], [405000, "405,000"], [45000, "45,000"]], "jumps": [[450000, 405000, ""], [405000, 45000, ""]]}],
+    ["So circle True or False. Write if Mona's numbers go up or go down.", {"k": "tab", "rows": [["45,000", "405,000", "450,000", "4,500,000"]]}]
    ]
   }
  },
@@ -875,122 +469,16 @@
   "pic": {
    "fp": "74ai5m",
    "make": [
-    [
-     "Make 5,648,000 with number cards. Make the other number over it. Leave a space.",
-     {
-      "k": "pv",
-      "cols": "M HTh TTh Th H T O",
-      "rows": [
-       "5,?48,000",
-       "5,648,000"
-      ]
-     }
-    ],
-    [
-     "Try 1. 5,148,000 is less. The top number must be greater. 1 does not work.",
-     {
-      "k": "pv",
-      "cols": "M HTh TTh Th H T O",
-      "rows": [
-       "5,148,000",
-       "5,648,000"
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "Try 6. The numbers are the same. 6 does not work.",
-     {
-      "+": 1,
-      "rows": [
-       "5,648,000",
-       "5,648,000"
-      ]
-     }
-    ],
-    [
-     "Try greater digit cards. Keep every card that makes the top number greater.",
-     {
-      "+": 1,
-      "rows": [
-       "5,?48,000",
-       "5,648,000"
-      ]
-     }
-    ]
+    ["Make 5,648,000 with number cards. Make the other number over it. Leave a space.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5,?48,000", "5,648,000"]}],
+    ["Try 1. 5,148,000 is less. The top number must be greater. 1 does not work.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5,148,000", "5,648,000"], "hl": ["HTh"]}],
+    ["Try 6. The numbers are the same. 6 does not work.", {"+": 1, "rows": ["5,648,000", "5,648,000"]}],
+    ["Try greater digit cards. Keep every card that makes the top number greater.", {"+": 1, "rows": ["5,?48,000", "5,648,000"]}]
    ],
    "see": [
-    [
-     "Line up the numbers. Start at the left. The millions are the same: 5.",
-     {
-      "k": "pv",
-      "cols": "M HTh TTh Th H T O",
-      "rows": [
-       "5,?48,000",
-       "5,648,000"
-      ],
-      "hl": [
-       "M"
-      ]
-     }
-    ],
-    [
-     "The hundred thousands are next. They decide. The bottom number has 6.",
-     {
-      "+": 1,
-      "hl": [
-       "HTh"
-      ],
-      "ring": [
-       [
-        1,
-        "HTh"
-       ]
-      ]
-     }
-    ],
-    [
-     "The top number must be right of 5,648,000. It must be in the yellow part.",
-     {
-      "k": "line",
-      "lo": 4800000,
-      "hi": 6200000,
-      "step": 100000,
-      "lab": [
-       5000000,
-       6000000
-      ],
-      "shade": [
-       [
-        5648000,
-        6000000,
-        "y"
-       ]
-      ],
-      "pts": [
-       [
-        5648000,
-        "5,648,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write all the digits that are greater than 6.",
-     {
-      "k": "pv",
-      "cols": "M HTh TTh Th H T O",
-      "rows": [
-       "5,?48,000",
-       "5,648,000"
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ]
+    ["Line up the numbers. Start at the left. The millions are the same: 5.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5,?48,000", "5,648,000"], "hl": ["M"]}],
+    ["The hundred thousands are next. They decide. The bottom number has 6.", {"+": 1, "hl": ["HTh"], "ring": [[1, "HTh"]]}],
+    ["The top number must be right of 5,648,000. It must be in the yellow part.", {"k": "line", "lo": 4800000, "hi": 6200000, "step": 100000, "lab": [5000000, 6000000], "shade": [[5648000, 6000000, "y"]], "pts": [[5648000, "5,648,000"]]}],
+    ["So write all the digits that are greater than 6.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5,?48,000", "5,648,000"], "hl": ["HTh"]}]
    ]
   }
  },
@@ -1030,50 +518,9 @@
   "pic": {
    "fp": "1acqolv",
    "see": [
-    [
-     "Line up the 2 numbers. Start at the left. 4, 5 and 3 are the same.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       "45,312",
-       "45,321"
-      ],
-      "hl": [
-       "TTh",
-       "Th",
-       "H"
-      ]
-     }
-    ],
-    [
-     "Stop at the first column that is different: the tens. Compare 1 ten and 2 tens.",
-     {
-      "+": 1,
-      "hl": [
-       "T"
-      ],
-      "ring": [
-       [
-        0,
-        "T"
-       ],
-       [
-        1,
-        "T"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write < or >. The open side looks at the greater number.",
-     {
-      "k": "eq",
-      "rows": [
-       "45,312 ? 45,321"
-      ]
-     }
-    ]
+    ["Line up the 2 numbers. Start at the left. 4, 5 and 3 are the same.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["45,312", "45,321"], "hl": ["TTh", "Th", "H"]}],
+    ["Stop at the first column that is different: the tens. Compare 1 ten and 2 tens.", {"+": 1, "hl": ["T"], "ring": [[0, "T"], [1, "T"]]}],
+    ["So write < or >. The open side looks at the greater number.", {"k": "eq", "rows": ["45,312 ? 45,321"]}]
    ]
   }
  },
@@ -1095,70 +542,9 @@
   "pic": {
    "fp": "rjnpiy",
    "see": [
-    [
-     "Write 7,021,340. Name the columns from the right: ones, tens, hundreds.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "",
-       "",
-       "",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "7",
-        "0",
-        "2",
-        "1",
-        "3",
-        "4",
-        "0"
-       ]
-      ]
-     }
-    ],
-    [
-     "Keep going: thousands, ten thousands, hundred thousands. One more column is left.",
-     {
-      "k": "tab",
-      "head": [
-       "?",
-       "HTh",
-       "TTh",
-       "Th",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "7",
-        "0",
-        "2",
-        "1",
-        "3",
-        "4",
-        "0"
-       ]
-      ],
-      "ring": [
-       [
-        0,
-        0
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the name of the column after hundred thousands.",
-     {
-      "+": 1
-     }
-    ]
+    ["Write 7,021,340. Name the columns from the right: ones, tens, hundreds.", {"k": "tab", "head": ["", "", "", "", "H", "T", "O"], "rows": [["7", "0", "2", "1", "3", "4", "0"]]}],
+    ["Keep going: thousands, ten thousands, hundred thousands. One more column is left.", {"k": "tab", "head": ["?", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["7", "0", "2", "1", "3", "4", "0"]], "ring": [[0, 0]]}],
+    ["So write the name of the column after hundred thousands.", {"+": 1}]
    ]
   }
  }

@@ -110,9 +110,9 @@ const solve = {
       H.ok(p.frame === t + ' tens = []', 'cb_units tens: the box');
       return { correct: [circle(p, H, 'cb_units', H.num(m[2]) === t * 10, yn)], answer: [H.fmt(t * 10)], score: [0, t <= 5 ? 0 : t <= 9 ? 1 : 2] };
     }
-    if ((m = /^(\d+) tens and (\d+) ones is ([\d,]+)$/.exec(c))) {
-      const t = +m[1], o = +m[2];
-      H.ok(o >= 10 && p.frame === t + ' tens and ' + o + ' ones is [].', 'cb_units flex: more than 9 ones; the box');
+    if ((m = /^(1 ten|\d+ tens) and (\d+) ones is ([\d,]+)$/.exec(c))) {
+      const t = parseInt(m[1], 10), o = +m[2];
+      H.ok(o >= 10 && p.frame === m[1] + ' and ' + o + ' ones is [].', 'cb_units flex: more than 9 ones; the box');
       return { correct: [circle(p, H, 'cb_units', H.num(m[3]) === t * 10 + o, yn)], answer: [H.fmt(t * 10 + o)], score: [2, t >= 7 ? 1 : 0, o >= 13 ? 1 : 0] };
     }
     if ((m = /^([\d,]+) is ([\d,]+) (tens|ones)$/.exec(c))) {

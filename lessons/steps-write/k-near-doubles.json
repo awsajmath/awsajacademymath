@@ -310,5 +310,125 @@
    "6 and 7 are 1 apart."
   ],
   "answer": "The near doubles are 2 + 3 and 6 + 7."
+ },
+ "warm-2": {
+  "goal": "We find: the number after 89.",
+  "steps": [
+   "Say 87, 88, 89.",
+   "89 is 8 tens and 9 ones.",
+   "1 more one makes a new ten: 9 tens.",
+   "So the next number is 90."
+  ],
+  "why": "After 9 ones, 1 more makes a new ten.",
+  "say": [
+   "87, 88, 89 ...",
+   "1 more than 89.",
+   "The next number is 90."
+  ],
+  "answer": "The next number is 90.",
+  "pic": {
+   "fp": "1gzvku5",
+   "see": [
+    ["Point to 87, 88, 89. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["Look at 89. How many tens? How many ones?", [{"k": "own", "h": 110, "marks": [["ring", 128, 4, 62, 58]]}, {"k": "gk", "p": [["b10", 0, 8, 9, {}]]}]],
+    ["89 is 8 tens and 9 ones. Put 1 more one.", [{"k": "own", "crop": [0, -42, 256, 110], "h": 140, "marks": [["path", "M38,0 Q66.0,-26 93,-2 M85,-2.5 L93,-1.5 L91.5,-10", "g"], ["t", 66.0, -26, "1 more", "g", 20], ["path", "M100,0 Q128.0,-26 155,-2 M147,-2.5 L155,-1.5 L153.5,-10", "g"], ["t", 128.0, -26, "1 more", "g", 20], ["path", "M162,0 Q190.0,-26 217,-2 M209,-2.5 L217,-1.5 L215.5,-10", "g"], ["t", 190.0, -26, "1 more", "g", 20], ["t", 221, 33, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 8, 9, {"a": [0, 0, 1]}]]}]],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 6 + 7 = 12 true or false?",
+  "steps": [
+   "Double 6 is 6 + 6 = 12.",
+   "7 is 1 more than 6.",
+   "6 + 7 is double 6 and 1 more.",
+   "Count on 1 from 12.",
+   "So 6 + 7 = 13, not 12. Circle False."
+  ],
+  "why": "Joud found double 6 but did not count 1 more.",
+  "say": [
+   "Double 6 is 12.",
+   "1 more is 13.",
+   "Joud is not right."
+  ],
+  "answer": "False. 6 + 7 = 13.",
+  "pic": {
+   "fp": "5b3myz",
+   "make": [
+    ["Put 6 red counters in a row.", {"k": "own", "crop": [-6, -6, 418, 148], "marks": [["fill", -20, 54, 466, 136, "w"]]}],
+    ["Put 6 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["fill", 333.4, 58.6, 79.2, 74.8, "w"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "?", "b", 30]]}],
+    ["Double 6 is 12. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30]]}],
+    ["Now count all. Is it still 12?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to the 6 red dots and the 7 yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30]]}]],
+    ["Match red and yellow. This is double 6. 6 + 6 = ?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "?", "b", 30]]}],
+    ["6 + 6 = 12. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "1 more", "g", 26]]}],
+    ["Start at 12. Count on 1. Is it the same as Joud says?", [{"k": "own", "crop": [-10, -10, 426, 180], "h": 200, "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "?", "b", 30]]}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30], ["opt", ["True", "False"]], ["eq", "6 + 7 = [?]", 40]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is 15 double 7 and 1 more?",
+  "steps": [
+   "Double 7 is 7 + 7 = 14.",
+   "Start at 14. Count on 1.",
+   "So 14 + 1 = 15. Circle True."
+  ],
+  "why": "Double 7 is 14, and 1 more is 15.",
+  "say": [
+   "Double 7 is 14.",
+   "1 more is 15.",
+   "It is true."
+  ],
+  "answer": "True. 7 + 7 = 14 and 1 more is 15.",
+  "pic": {
+   "fp": "1gt170b",
+   "make": [
+    ["Put 7 red counters in a row.", {"k": "own", "crop": [-6, -6, 382, 132], "marks": [["fill", -20, 46, 430, 120, "w"]]}],
+    ["Put 7 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["fill", 309.4, 53.4, 64.8, 61.2, "w"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "?", "b", 30]]}],
+    ["Double 7 is 14. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30]]}],
+    ["Start at 14. Count on 1. Is it 15?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read the sentence. Point to the red dots and the yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30]]}]],
+    ["Match red and yellow. This is double 7. 7 + 7 = ?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["line", 26, 44, 26, 66, "k"], ["line", 70, 44, 70, 66, "k"], ["line", 114, 44, 114, 66, "k"], ["line", 158, 44, 158, 66, "k"], ["line", 202, 44, 202, 66, "k"], ["line", 246, 44, 246, 66, "k"], ["line", 290, 44, 290, 66, "k"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "?", "b", 30]]}],
+    ["7 + 7 = 14. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["line", 26, 44, 26, 66, "k"], ["line", 70, 44, 70, 66, "k"], ["line", 114, 44, 114, 66, "k"], ["line", 158, 44, 158, 66, "k"], ["line", 202, 44, 202, 66, "k"], ["line", 246, 44, 246, 66, "k"], ["line", 290, 44, 290, 66, "k"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "1 more", "g", 26]]}],
+    ["Start at 14. Count on 1. Do you get 15?", [{"k": "own", "crop": [-10, -10, 390, 164], "h": 200, "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "?", "b", 30]]}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30], ["opt", ["True", "False"]], ["eq", "7 + 7 = [?]", 40]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 10 double 4 and 1 more?",
+  "steps": [
+   "Double 4 is 4 + 4 = 8.",
+   "Start at 8. Count on 1.",
+   "So 8 + 1 = 9, not 10. Circle False."
+  ],
+  "why": "Double 4 is 8, and 1 more is 9, not 10.",
+  "say": [
+   "Double 4 is 8.",
+   "1 more is 9, not 10.",
+   "It is false."
+  ],
+  "answer": "False. 4 + 4 = 8 and 1 more is 9.",
+  "pic": {
+   "fp": "qeahxp",
+   "make": [
+    ["Put 4 red counters in a row.", {"k": "own", "crop": [-6, -6, 278, 140], "marks": [["fill", -20, 50, 326, 128, "w"]]}],
+    ["Put 4 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["fill", 199.4, 56.0, 72.0, 68.0, "w"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "?", "b", 30]]}],
+    ["Double 4 is 8. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30]]}],
+    ["Start at 8. Count on 1. Is it 10?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read the sentence. Point to the red dots and the yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30]]}]],
+    ["Match red and yellow. This is double 4. 4 + 4 = ?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["line", 28, 48, 28, 70, "k"], ["line", 78, 48, 78, 70, "k"], ["line", 128, 48, 128, 70, "k"], ["line", 178, 48, 178, 70, "k"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "?", "b", 30]]}],
+    ["4 + 4 = 8. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["line", 28, 48, 28, 70, "k"], ["line", 78, 48, 78, 70, "k"], ["line", 128, 48, 128, 70, "k"], ["line", 178, 48, 178, 70, "k"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "1 more", "g", 26]]}],
+    ["Start at 8. Count on 1. Do you get 10?", [{"k": "own", "crop": [-10, -10, 286, 172], "h": 200, "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "?", "b", 30]]}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30], ["opt", ["True", "False"]], ["eq", "4 + 4 = [?]", 40]]}]]
+   ]
+  }
  }
 }

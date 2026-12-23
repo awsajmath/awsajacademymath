@@ -102,35 +102,61 @@
    "Start at 5:25.",
    "Jump to 5:30: 5 minutes.",
    "Jump to 5:50: 20 minutes.",
-   "Add the jumps: 5 + 20 = 25 minutes.",
-   "So from 5:25 to 5:50 is 25 minutes."
+   "So 5 + 20 = 25. It is 25 minutes."
   ],
-  "why": "The jumps 5 minutes + 20 minutes make 25 minutes.",
+  "why": "The 2 jumps together go from the start to the finish.",
   "say": [
    "Start at 5:25.",
    "Jump to 5:30 first.",
    "It is 25 minutes."
   ],
   "answer": "From 5:25 to 5:50 is 25 minutes.",
-  "note": "Card text has no times (they are on the clocks); 5:25 and 5:50 are from the guide."
+  "pic": {
+   "fp": "1esbgo2",
+   "make": [
+    ["Set a clock to 5:25. This is the start.", {"k": "gk", "p": [["clk", 5, 25, {"r": 110, "lab": "5:25"}]]}],
+    ["Move the minute hand to 5:30. This is 5 minutes.", {"k": "gk", "p": [["clk", 5, 30, {"r": 110, "a": [25, 30], "lab": "5:30"}]]}],
+    ["Move the minute hand on to 5:50. Count again from 5:30: 5, 10, 15, 20.", {"k": "gk", "p": [["clk", 5, 50, {"r": 110, "a": [30, 50], "lab": "5:50"}]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. The start is 5:25. The finish is 5:50.", {"k": "own"}],
+    ["Draw a time line from 5:25 to 5:50. How many minutes is it?", [{"k": "own", "h": 150}, {"k": "open", "stops": ["5:25", "5:50"], "at": [0, 25], "jumps": [[0, 1, "? minutes"]]}]],
+    ["Go to the next 10 minutes first. Jump to 5:30. This is 5 minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["5:25", "5:30", "5:50"], "at": [0, 5, 25], "jumps": [[0, 1, "5"]]}]],
+    ["Jump from 5:30 to 5:50. This is 20 minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["5:25", "5:30", "5:50"], "at": [0, 5, 25], "jumps": [[0, 1, "5"], [1, 2, "20"]]}]],
+    ["So add the 2 jumps. Write how many minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["5:25", "5:30", "5:50"], "at": [0, 5, 25], "jumps": [[0, 1, "5"], [1, 2, "20"], [0, 2, "? minutes", "b"]]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the minutes from 3:50 to 4:20.",
   "steps": [
-   "Start at 3:50. Jump to the o’clock first.",
+   "Start at 3:50.",
    "Jump to 4:00: 10 minutes.",
    "Jump to 4:20: 20 minutes.",
-   "Add the jumps: 10 + 20 = 30 minutes.",
    "So 10 + 20 = 30. It is 30 minutes."
   ],
-  "why": "The jumps 10 minutes + 20 minutes make 30 minutes.",
+  "why": "The 2 jumps together go from the start to the finish.",
   "say": [
    "Start at 3:50.",
-   "Jump to the o’clock first.",
+   "Jump to 4:00 first.",
    "It is 30 minutes."
   ],
-  "answer": "10 + 20 = 30. It is 30 minutes.",
-  "note": "Card text has no times (they are on the clocks); 3:50 and 4:20 are from the guide."
+  "answer": "From 3:50 to 4:20 is 30 minutes.",
+  "pic": {
+   "fp": "olhv2a",
+   "make": [
+    ["Set a clock to 3:50. This is the start.", {"k": "gk", "p": [["clk", 3, 50, {"r": 110, "lab": "3:50"}]]}],
+    ["Move the minute hand to 4:00. Count the minutes in 5s: 5, 10.", {"k": "gk", "p": [["clk", 4, 0, {"r": 110, "a": [50, 60], "lab": "4:00"}]]}],
+    ["Move the minute hand on to 4:20. Count again from 4:00: 5, 10, 15, 20.", {"k": "gk", "p": [["clk", 4, 20, {"r": 110, "a": [0, 20], "lab": "4:20"}]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. The start is 3:50. The finish is 4:20.", {"k": "own"}],
+    ["Draw a time line from 3:50 to 4:20. How many minutes is it?", [{"k": "own", "h": 170}, {"k": "open", "stops": ["3:50", "4:20"], "at": [0, 30], "jumps": [[0, 1, "? minutes"]]}]],
+    ["Go to the o’clock first. Jump to 4:00. This is 10 minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["3:50", "4:00", "4:20"], "at": [0, 10, 30], "jumps": [[0, 1, "10"]]}]],
+    ["Jump from 4:00 to 4:20. This is 20 minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["3:50", "4:00", "4:20"], "at": [0, 10, 30], "jumps": [[0, 1, "10"], [1, 2, "20"]]}]],
+    ["So add the 2 jumps. Write how many minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["3:50", "4:00", "4:20"], "at": [0, 10, 30], "jumps": [[0, 1, "10"], [1, 2, "20"], [0, 2, "? minutes", "b"]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is it 70 minutes from 9:45 to 10:15?",
@@ -187,17 +213,30 @@
    "Start at 1:05.",
    "Jump to 1:10: 5 minutes.",
    "Jump to 1:50: 40 minutes.",
-   "Add the jumps: 5 + 40 = 45 minutes.",
-   "So from 1:05 to 1:50 is 45 minutes."
+   "So 5 + 40 = 45. It is 45 minutes."
   ],
-  "why": "The jumps 5 minutes + 40 minutes make 45 minutes.",
+  "why": "The 2 jumps together go from the start to the finish.",
   "say": [
    "Start at 1:05.",
    "Jump to 1:10 first.",
    "It is 45 minutes."
   ],
   "answer": "From 1:05 to 1:50 is 45 minutes.",
-  "note": "Card text has no times (they are on the clocks); 1:05 and 1:50 are from the guide."
+  "pic": {
+   "fp": "1esbgo2",
+   "make": [
+    ["Set a clock to 1:05. This is the start.", {"k": "gk", "p": [["clk", 1, 5, {"r": 110, "lab": "1:05"}]]}],
+    ["Move the minute hand to 1:10. This is 5 minutes.", {"k": "gk", "p": [["clk", 1, 10, {"r": 110, "a": [5, 10], "lab": "1:10"}]]}],
+    ["Move the minute hand on to 1:50. Count again from 1:10: 10, 20, 30, 40.", {"k": "gk", "p": [["clk", 1, 50, {"r": 110, "a": [10, 50], "lab": "1:50"}]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. The start is 1:05. The finish is 1:50.", {"k": "own"}],
+    ["Draw a time line from 1:05 to 1:50. How many minutes is it?", [{"k": "own", "h": 150}, {"k": "open", "stops": ["1:05", "1:50"], "at": [0, 45], "jumps": [[0, 1, "? minutes"]]}]],
+    ["Go to the next 10 minutes first. Jump to 1:10. This is 5 minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["1:05", "1:10", "1:50"], "at": [0, 5, 45], "jumps": [[0, 1, "5"]]}]],
+    ["Jump from 1:10 to 1:50. This is 40 minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["1:05", "1:10", "1:50"], "at": [0, 5, 45], "jumps": [[0, 1, "5"], [1, 2, "40"]]}]],
+    ["So add the 2 jumps. Write how many minutes.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["1:05", "1:10", "1:50"], "at": [0, 5, 45], "jumps": [[0, 1, "5"], [1, 2, "40"], [0, 2, "? minutes", "b"]]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the minutes from 7:40 to 8:15.",
@@ -287,20 +326,33 @@
  "youdo-4": {
   "goal": "We find: the minutes from 11:45 to 12:30.",
   "steps": [
-   "Start at 11:45. Jump to the o’clock first.",
+   "Start at 11:45.",
    "Jump to 12:00: 15 minutes.",
    "Jump to 12:30: 30 minutes.",
-   "Add the jumps: 15 + 30 = 45 minutes.",
-   "So from 11:45 to 12:30 is 45 minutes."
+   "So 15 + 30 = 45. It is 45 minutes."
   ],
-  "why": "The jumps 15 minutes + 30 minutes make 45 minutes.",
+  "why": "The 2 jumps together go from the start to the finish.",
   "say": [
    "Start at 11:45.",
-   "Jump to the o’clock first.",
+   "Jump to 12:00 first.",
    "It is 45 minutes."
   ],
   "answer": "From 11:45 to 12:30 is 45 minutes.",
-  "note": "Card text has no times (they are on the clocks); 11:45 and 12:30 are from the guide."
+  "pic": {
+   "fp": "1esbgo2",
+   "make": [
+    ["Set a clock to 11:45. This is the start.", {"k": "gk", "p": [["clk", 11, 45, {"r": 110, "lab": "11:45"}]]}],
+    ["Move the minute hand to 12:00. Count the minutes in 5s: 5, 10, 15.", {"k": "gk", "p": [["clk", 12, 0, {"r": 110, "a": [45, 60], "lab": "12:00"}]]}],
+    ["Move the minute hand on to 12:30. Count again from 12:00: 10, 20, 30.", {"k": "gk", "p": [["clk", 12, 30, {"r": 110, "a": [0, 30], "lab": "12:30"}]]}]
+   ],
+   "see": [
+    ["Look at the 2 clocks. The start is 11:45. The finish is 12:30.", {"k": "own"}],
+    ["Draw a time line from 11:45 to 12:30. How many minutes is it?", [{"k": "own", "h": 170}, {"k": "open", "stops": ["11:45", "12:30"], "at": [0, 45], "jumps": [[0, 1, "? minutes"]]}]],
+    ["Go to the o’clock first. Jump to 12:00. This is 15 minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["11:45", "12:00", "12:30"], "at": [0, 15, 45], "jumps": [[0, 1, "15"]]}]],
+    ["Jump from 12:00 to 12:30. This is 30 minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["11:45", "12:00", "12:30"], "at": [0, 15, 45], "jumps": [[0, 1, "15"], [1, 2, "30"]]}]],
+    ["So add the 2 jumps. Write how many minutes.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["11:45", "12:00", "12:30"], "at": [0, 15, 45], "jumps": [[0, 1, "15"], [1, 2, "30"], [0, 2, "? minutes", "b"]]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how long Omar is at the park.",

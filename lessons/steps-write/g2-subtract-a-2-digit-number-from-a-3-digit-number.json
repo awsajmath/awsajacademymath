@@ -364,5 +364,80 @@
    "357 − 29 = 328."
   ],
   "answer": "Fatima did 9 − 7 and did not exchange. 357 − 29 = 328."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Lulwa right that 526 − 31 is 216?",
+  "steps": [
+   "Lulwa put 31 under the hundreds and tens.",
+   "31 is 3 tens and 1 one. Write it under the tens and ones.",
+   "Ones: 6 − 1 = 5.",
+   "Tens: 2 is not enough. Exchange 1 hundred for 10 tens.",
+   "Tens: 12 − 3 = 9.",
+   "So Lulwa is not right. Circle No. 526 − 31 = 495."
+  ],
+  "why": "Tens go under tens. Ones go under ones.",
+  "say": [
+   "31 is 3 tens and 1 one.",
+   "Line up the ones first.",
+   "Lulwa is not right.",
+   "526 − 31 = 495."
+  ],
+  "answer": "No. 31 is in the wrong columns. 526 − 31 = 495.",
+  "pic": {
+   "fp": "2yr6bt",
+   "make": [
+    ["Build 526 on the chart: 5 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 6}]}],
+    ["Now take 31. It is 3 tens and 1 one. Take the 1 one first.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 6}], "gone": {"O": 1}}],
+    ["Next, take 3 tens. Are 2 tens enough?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 5}]}],
+    ["Not enough. Exchange 1 hundred for 10 tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 12, "O": 5}], "add": {"T": 10}}],
+    ["12 tens. Now you can take 3 tens. Will 216 be left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 12, "O": 5}]}]
+   ],
+   "see": [
+    ["Read Lulwa's work. Lulwa takes 31 from 526 and writes 216.", {"k": "own"}],
+    ["Look at the 3 in Lulwa's 31. Which column is it in?", {"k": "own", "marks": [["ring", 49, 99, 40, 42]]}],
+    ["It is in the hundreds. But 31 is 3 tens and 1 one.", [{"k": "own", "marks": [["ring", 49, 99, 40, 42]], "h": 170}, {"k": "gk", "p": [["b10", 0, 3, 1, {"lab": "31"}]]}]],
+    ["Write 31 again. Put the 3 under the tens and the 1 under the ones. Ones: 6 − 1 = ?", [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__?", "heads": true, "hi": [0]}]],
+    ["6 − 1 = 5. Lulwa wrote 6 ones.", [{"k": "own", "marks": [["ring", 157, 155, 40, 42]], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [0]}]],
+    ["Tens: 2 take away 3. Not enough. Exchange 1 hundred for 10 tens. How many tens now?", [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [1]}]],
+    ["So take 3 tens from 12 tens. Is Lulwa right? Circle Yes or No. Finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h74 v40 h-74 Z", "n"], ["t", 261, 104, "Yes", "n", 22], ["path", "M314,84 h74 v40 h-74 Z", "n"], ["t", 351, 104, "No", "n", 22]], "crop": [0, -4, 400, 215], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "??5", "heads": true, "ex": {"1": "12", "2": "4"}}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Ones: 5 is less than 6. A ten was exchanged, and there are 15 ones.",
+   "15 − 9 = 6. The bottom ones digit is 9.",
+   "Tens: put back 7 tens. 7 + 7 = 14.",
+   "Put back the exchanged ten, too. 14 + 1 = 15.",
+   "15 tens is 1 hundred and 5 tens. The top tens digit is 5.",
+   "So the digits are 5 and 9: 455 − 79 = 376."
+  ],
+  "why": "Adding back undoes the subtraction: 376 + 79 = 455.",
+  "say": [
+   "The digits are 5 and 9.",
+   "I add to check.",
+   "376 + 79 = 455."
+  ],
+  "answer": "The missing digits are 5 and 9: 455 − 79 = 376.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Look at the ones. Put down 5 counters. 6 must be left. Are 5 counters enough?", [{"k": "own", "marks": [["ring", 157, 43, 40, 42], ["ring", 157, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}]],
+    ["Not enough. Exchange 1 ten for 10 ones. How many counters now?", [{"k": "own", "marks": [["ring", 157, 43, 40, 42], ["ring", 157, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [10, "b"]], {"per": 15, "lab": "5 + 10 = ?"}]]}]],
+    ["15 counters. Take counters until 6 are left. How many did you take?", [{"k": "own", "marks": [["ring", 157, 99, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [10, "b"]], {"per": 15, "lab": "15"}]]}]],
+    ["Now the tens. 7 rods are left. Put back the 7 rods that were taken. How many rods?", [{"k": "own", "marks": [["ring", 103, 99, 40, 42], ["ring", 103, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "left"}], ["b10", 0, 7, 0, {"lab": "put back"}]]]}]],
+    ["14 rods. Put back the exchanged ten, too. How many tens were there?", [{"k": "own", "marks": [["ring", 103, 43, 40, 42]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "left"}], ["b10", 0, 7, 0, {"lab": "put back"}], ["b10", 0, 1, 0, {"lab": "+ 1 ten"}]]]}]]
+   ],
+   "see": [
+    ["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 103, 43, 40, 42], ["ring", 157, 99, 40, 42]], "crop": [0, -4, 380, 215]}],
+    ["Ones: 5 take away something leaves 6. Are 5 ones enough?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 292, 64, "5 − ? = 6", "n", 34]], "crop": [0, -4, 380, 215]}],
+    ["No. 1 ten was exchanged for 10 ones. How many ones now?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 292, 64, "5 + 10 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
+    ["15 ones. Think: 15 take away what leaves 6?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34]], "crop": [0, -4, 380, 215]}],
+    ["Tens: 7 are left. Put back the 7 that were taken: 7 + 7 = ?", {"k": "own", "marks": [["path", "M98,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34], ["t", 292, 120, "7 + 7 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
+    ["7 + 7 = 14. Put back the exchanged ten, too: 14 + 1 = ?", {"k": "own", "marks": [["path", "M98,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34], ["t", 292, 120, "14 + 1 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
+    ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 123, 63, "?", "r", 28], ["t", 177, 119, "?", "r", 28]], "h": 190}, {"k": "eq", "rows": ["376 + 7? = 4?5"]}]]
+   ]
+  }
  }
 }

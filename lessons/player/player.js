@@ -586,7 +586,7 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
-    if (a) a.hidden = true;
+    if (a) { a.hidden = true; const n = a.textContent.length; a.classList.toggle('long', n > 44 && n <= 130); a.classList.toggle('xlong', n > 130); }
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
     syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
@@ -1346,6 +1346,9 @@
     }
     c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
   }
+  // the Both view (coach.js) shows the student sheet beside the slide: a point on its side belongs to the sheet
+  const bothOn = () => document.documentElement.classList.contains('ly-both');
+  function overSheet(x, y) { const e = bothOn() && document.elementFromPoint(x, y); return !!(e && e.closest('#sheet .spage')); }
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
   // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
   function inkFillAt(clientX, clientY, col, a) {
@@ -1353,7 +1356,7 @@
     let cv, get, set, draw, save;
     // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
     if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
-    else if (mode === 'sheet') {
+    else if (mode === 'sheet' || overSheet(clientX, clientY)) {
       const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
       if (i < 0) return false;
       cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
@@ -1617,6 +1620,10 @@
     const k = cur, slide = !inkOv && !rgInk() && mode !== 'sheet' && pop < 0, wasP = slide ? (pieces[k] || []).slice() : [];
     const put = (l, pc) => { sf.set(l); if (slide) { pieces[k] = pc; renderPieces(); store('pieces', pieces); } sf.redraw(); sf.save(); };
     put([], []);
+    if (slide && bothOn()) {                 // Both: the sheet page beside the slide is cleared too
+      const i = visiblePage(), wasS = (sheetInk[i] || []).slice(), putS = l => { sheetInk[i] = l; redrawSheetPage(i); store('sheet', sheetInk); };
+      if (wasS.length) { putS([]); hpush(() => putS(wasS.slice()), () => putS([])); }
+    }
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
@@ -2638,10 +2645,10 @@
   }
   /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
      ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
-     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+     in the same order in every lesson: The Essential Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],

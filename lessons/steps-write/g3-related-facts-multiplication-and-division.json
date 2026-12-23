@@ -99,19 +99,34 @@
  "ido-1": {
   "goal": "We find: 18 tens shared into 3 equal rows.",
   "steps": [
-   "18 tens are shared into 3 equal rows.",
    "We know 18 ÷ 3 = 6.",
-   "Deal the tens onto 3 rows. Each row gets 6 tens.",
-   "6 tens = 60.",
-   "So 18 ÷ 3 = 6, 18 tens ÷ 3 = 6 tens, 180 ÷ 3 = 60."
+   "18 tens is 180.",
+   "Share the tens like the ones. Each row gets the same number of tens.",
+   "So 18 tens ÷ 3 = 6 tens. 180 ÷ 3 = 60."
   ],
-  "why": "3 × 60 = 180, so 180 shared into 3 is 60.",
+  "why": "Tens share in the same way as ones. 6 tens is 60.",
   "say": [
    "18 ÷ 3 = 6.",
    "18 tens ÷ 3 = 6 tens.",
    "180 ÷ 3 = 60."
   ],
-  "answer": "18 ÷ 3 = 6, 18 tens ÷ 3 = 6 tens, 180 ÷ 3 = 60."
+  "answer": "18 tens ÷ 3 = 6 tens. 180 ÷ 3 = 60.",
+  "pic": {
+   "fp": "1i2927g",
+   "make": [
+    ["Take 18 ten counters.", {"k": "pv", "cols": "T", "cnt": [{"T": 18}]}],
+    ["Make 3 rows. Put 1 ten in each row. Then put 1 more ten in each row.", {"k": "gk", "p": [["row", ["t", "row 1", "n", 24], ["trk", ["10", "10"], {"per": 10}]], ["row", ["t", "row 2", "n", 24], ["trk", ["10", "10"], {"per": 10}]], ["row", ["t", "row 3", "n", 24], ["trk", ["10", "10"], {"per": 10}]]]}],
+    ["Keep sharing until all 18 tens are gone. How many tens are in one row?", {"k": "gk", "p": [["row", ["t", "row 1", "n", 24], ["trk", ["10", "10", "10", "?"], {"per": 10}]], ["row", ["t", "row 2", "n", 24], ["trk", ["10", "10", "10", "?"], {"per": 10}]], ["row", ["t", "row 3", "n", 24], ["trk", ["10", "10", "10", "?"], {"per": 10}]]]}]
+   ],
+   "see": [
+    ["Look at the 3 rows. Each counter is 1 ten.", {"k": "own"}],
+    ["We know 18 ÷ 3 = 6. 18 ones in 3 rows is 6 ones in each row.", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "6"}],
+    ["Now each counter is 1 ten, not 1 one. The rows are the same.", {"k": "own", "marks": [["path", "M7 9 L355 9 L355 63 L7 63 Z", "r"], ["path", "M7 67 L355 67 L355 121 L7 121 Z", "r"], ["path", "M7 125 L355 125 L355 179 L7 179 Z", "r"]]}],
+    ["How many tens are in one row? Use the fact 18 ÷ 3 = 6.", [{"k": "own", "marks": [["path", "M7 9 L355 9 L355 63 L7 63 Z", "r"]]}, {"k": "eq", "rows": ["18 tens ÷ 3 = ? tens"]}]],
+    ["Now count this row in tens: 10, 20, 30. Go on to the end.", {"k": "own", "marks": [["path", "M7 9 L355 9 L355 63 L7 63 Z", "r"], ["t", 36, -10, "10", "r", 26], ["t", 94, -10, "20", "r", 26], ["t", 152, -10, "30", "r", 26], ["t", 210, -10, "?", "r", 20]], "crop": [0, -30, 362, 218]}],
+    ["So write how many tens. Then write the number for 180 ÷ 3.", [{"k": "own", "marks": [["path", "M7 9 L355 9 L355 63 L7 63 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["18 tens ÷ 3 = ? tens", "180 ÷ 3 = ?"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: 4 × 6 tens, 4 × 60 and 4 × 600.",

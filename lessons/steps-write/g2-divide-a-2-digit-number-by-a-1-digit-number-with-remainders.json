@@ -357,5 +357,29 @@
    "The number is 32."
   ],
   "answer": "The missing number is 32."
+ },
+ "pre-0": {
+  "goal": "We find: how many groups of 4 there are.",
+  "steps": [
+   "Each loop has 4 dots. A loop is 1 group.",
+   "Count the loops, not the dots.",
+   "There are 4 loops in the top row and 1 loop under them.",
+   "So 4 + 1 = 5. There are 5 groups of 4."
+  ],
+  "why": "We count groups. The dots tell the size of each group.",
+  "say": [
+   "Each loop is a group of 4.",
+   "1, 2, 3, 4, 5 groups.",
+   "There are 5 groups of 4."
+  ],
+  "answer": "There are 5 groups of 4.",
+  "pic": {
+   "fp": "vg4l4s",
+   "see": [
+    ["Look at 1 loop. Count the dots in it: 1, 2, 3, 4. Each loop is a group of 4.", {"k": "own", "marks": [["fill", 4, 4, 156, 48, "y"]], "crop": [-2, -30, 730, 156]}],
+    ["Count the loops, not the dots. 1 group, 2 groups.", {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26]], "crop": [-2, -30, 730, 156]}],
+    ["So keep counting the loops. Do not forget the last one. Write how many groups.", {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26], ["t", 204, 98, "?", "r", 28]], "crop": [-2, -30, 730, 156]}]
+   ]
+  }
  }
 }

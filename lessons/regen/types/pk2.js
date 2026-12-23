@@ -28,6 +28,7 @@
   var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap, fmt = K.fmt;
   var RED = '#e04a3a', BLUE = '#2f6fbd', INK = '#222', KEYC = '#d62828', NAVY = '#1F4E8C';
   var F = ' font-family="Andika, sans-serif"';
+  function thereAre(n) { return 'There ' + (n === 1 ? 'is ' : 'are ') + n; }
   function r1(x) { return Math.round(x * 10) / 10; }
   function tierOfD(list, d, key, dflt) {
     if (d == null) return dflt;
@@ -44,11 +45,12 @@
     6: [[-0.4, -0.5], [0.4, -0.5], [-0.4, 0], [0.4, 0], [-0.4, 0.5], [0.4, 0.5]],
     7: [[-0.4, -0.5], [0.4, -0.5], [-0.4, 0], [0, 0], [0.4, 0], [-0.4, 0.5], [0.4, 0.5]],
     8: [[-0.5, -0.4], [-0.17, -0.4], [0.17, -0.4], [0.5, -0.4], [-0.5, 0.4], [-0.17, 0.4], [0.17, 0.4], [0.5, 0.4]],
-    9: [[-0.45, -0.45], [0, -0.45], [0.45, -0.45], [-0.45, 0], [0, 0], [0.45, 0], [-0.45, 0.45], [0, 0.45], [0.45, 0.45]]
+    9: [[-0.45, -0.45], [0, -0.45], [0.45, -0.45], [-0.45, 0], [0, 0], [0.45, 0], [-0.45, 0.45], [0, 0.45], [0.45, 0.45]],
+    10: [[-0.6, -0.3], [-0.3, -0.3], [0, -0.3], [0.3, -0.3], [0.6, -0.3], [-0.6, 0.3], [-0.3, 0.3], [0, 0.3], [0.3, 0.3], [0.6, 0.3]]
   };
   function plate(cx, cy, R, n) {
     var b = '<circle cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + R + '" fill="#fff" stroke="#8a8a8a" stroke-width="3"/><circle cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + r1(R * 0.82) + '" fill="none" stroke="#d0d0d0" stroke-width="2"/>';
-    var pts = PLATE_PTS[n] || [], dr = n > 7 ? R * 0.12 : R * 0.14;
+    var pts = PLATE_PTS[n] || [], dr = n > 9 ? R * 0.1 : n > 7 ? R * 0.12 : R * 0.14;
     for (var i = 0; i < n; i++) b += dot(cx + pts[i][0] * R * 0.95, cy + pts[i][1] * R * 0.95, dr);
     return b;
   }
@@ -70,6 +72,7 @@
   Regen.register('pk_plates', {
     label: 'Find 2 plates that make a number', grades: ['PK'], defaults: {},
     tiers: function () { return PL_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t) {
       for (var tries = 0; tries < 400; tries++) {
@@ -161,7 +164,7 @@
           steps: [{ text: 'Find halfway: ' + fmt(ref) + '.', change: fmt(ref), say: 'The middle of the line is ' + fmt(ref) + '.' },
             { text: 'Less than halfway goes left.', change: 'less: left, greater: right', say: 'Compare each number with ' + fmt(ref) + '.' },
             { text: 'Circle left or right.', change: ansR, say: v.nums.map(function (x) { return fmt(x) + ' is to the ' + (x < ref ? 'left' : 'right') + '.'; }).join(' ') }],
-          mistake: '', choices: { style: 'rows', items: items, rows: rows }, meta: { max: v.hi } };
+          mistake: rows.map(function (q, i) { return (i + 1) + ' ' + items[1 - q.right] + ' = mixed up less and greater: ' + q.why; }).join('; ') + '.', choices: { style: 'rows', items: items, rows: rows }, meta: { max: v.hi } };
       }
       var prompt, pre, post;
       if (a === 'lr') { prompt = 'Is ' + n + ' to the left or right of ' + ref + '? Circle.'; pre = n + ' is to the'; post = 'of ' + ref + '.'; }
@@ -195,6 +198,7 @@
   Regen.register('pk_counton', {
     label: 'Count on from a number', grades: ['K', 'G1'], defaults: {},
     tiers: function (P) { return CO_TIERS[P.grade === 'G1' ? 'G1' : 'K']; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t) {
       for (var tries = 0; tries < 300; tries++) {
@@ -282,12 +286,12 @@
       for (i = 0; i < rows; i++) {
         var nn = i < g ? 10 : o, gg = '';
         for (var j = 0; j < nn; j++) gg += thing(kind, j * s + s / 2 + (j >= 5 ? 8 : 0), i * (s + 14) + s / 2 + 8, s);
-        if (key && i < g) gg += loopRect(0, i * (s + 14) + 8, 10 * s + 8, s);
+        if (key && i < g) gg += loopRect(5, i * (s + 14) + 11, 10 * s - 2, s - 6);
         body += i < g ? '<g data-row="10">' + gg + '</g>' : '<g data-part="loose">' + gg + '</g>';
       }
       W = 10 * s + 18; H = rows * (s + 14) + 8;
     } else {   // packs
-      var s2 = g > 6 ? 18 : 22, pw = 5 * s2 + 12, ph = 2 * s2 + 12, per = g > 4 ? Math.ceil(g / 2) : Math.max(g, 1);
+      var s2 = g > 6 ? 18 : 22, pw = 5 * s2 + 12, ph = 2 * s2 + 12, per = Math.min(v.cap || 9, g > 4 ? Math.ceil(g / 2) : Math.max(g, 1));
       for (i = 0; i < g; i++) body += '<g data-group="10">' + pack(kind, (i % per) * (pw + 12), Math.floor(i / per) * (ph + 12), s2) + '</g>';
       var gx = g ? per * (pw + 12) + 8 : 0, lo2 = '';
       var thin = kind === 'pencil' || kind === 'crayon';
@@ -302,6 +306,7 @@
   function bagPic(g, z, word) {
     var bw = 92, bh = 96, per = g > 10 ? Math.ceil(g / 2) : Math.min(g, 5), body = '';
     if (g > 5 && g <= 10) per = Math.ceil(g / 2);
+    if (g > 12) per = g > 18 ? 7 : 6;   // more than 6 or 7 in a row printed small
     for (var i = 0; i < g; i++) {
       var x = (i % per) * (bw + 12), y = Math.floor(i / per) * (bh + 12);
       body += '<g data-bag="1"><path d="M' + r1(x + 14) + ' ' + r1(y + 22) + ' L' + r1(x + bw - 14) + ' ' + r1(y + 22) + ' L' + r1(x + bw) + ' ' + r1(y + bh) + ' L' + r1(x) + ' ' + r1(y + bh) + ' Z" fill="#f3e2c0" stroke="#8a6a2a" stroke-width="3"/>' +
@@ -326,18 +331,33 @@
   // who has more: two named sets (K: rods and cubes; G1: packs of 10 and loose)
   function whoPic(v, P) {
     var body = '', x = 0, H = 0;
+    var parts = v.names.map(function (nm, k) {
+      var n = v.nums[k], inner = grPic({ look: v.look, g: Math.floor(n / 10), o: n % 10, kind: v.kind, cap: 4 }, P, false);
+      return { nm: nm, w: +/width="([\d.]+)"/.exec(inner)[1], h: +/height="([\d.]+)"/.exec(inner)[1], svg: inner.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '') };
+    });
+    // 2 wide sets side by side printed at about half size: they go one under the other, tens under tens
+    if (parts.reduce(function (a, p) { return a + Math.max(p.w, 130); }, 40 * (parts.length - 1)) > 720) {
+      var y = 0, wide = Math.max.apply(null, parts.map(function (p) { return p.w; }));
+      parts.forEach(function (p, k) {
+        body += '<text x="96" y="' + r1(y + p.h / 2 + 9) + '" text-anchor="end" font-size="26" font-weight="700" font-family="Andika, sans-serif" fill="' + NAVY + '">' + p.nm + '</text><g data-set="' + k + '" transform="translate(110,' + r1(y) + ')">' + p.svg + '</g>';
+        y += p.h + 26;
+      });
+      return svgWrap(r1(wide + 114), r1(y - 22), body, 'who has more');
+    }
     v.names.forEach(function (nm, k) {
       var n = v.nums[k], g = Math.floor(n / 10), o = n % 10, sub = { look: v.look, g: g, o: o, kind: v.kind };
       var inner = grPic(sub, P, false), w = +/width="([\d.]+)"/.exec(inner)[1], h = +/height="([\d.]+)"/.exec(inner)[1];
       var svgBody = inner.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
-      body += text(x + w / 2, 28, nm, 26, NAVY) + '<g data-set="' + k + '" transform="translate(' + r1(x) + ',40)">' + svgBody + '</g>';
-      x += Math.max(w, 120) + 40; H = Math.max(H, h + 40);
+      var cw = Math.max(w, 130);   // room for the name
+      body += text(x + cw / 2, 28, nm, 26, NAVY) + '<g data-set="' + k + '" transform="translate(' + r1(x + (cw - w) / 2) + ',40)">' + svgBody + '</g>';
+      x += cw + 40; H = Math.max(H, h + 40);
     });
     return svgWrap(r1(x - 40), r1(H + 4), body, 'who has more');
   }
   Regen.register('pk_groups', {
     label: 'Count groups of ten (and of 2, 3, 5, 50, 100)', grades: ['K', 'G1', 'G2'], defaults: {},
     tiers: grTiers,
+    ownTier: true,
     defaultTier: function (P, list) {
       var a = P.ask || 'all', z = +(P.size || 10);
       if (a === 'who') return P.grade === 'K' ? 1 : 2;
@@ -478,9 +498,11 @@
   Regen.register('pk_sort', {
     label: 'Sorting: circle all, odd one out, the rule', grades: ['PK', 'K'], defaults: {},
     tiers: stTiers,
+    ownTier: true,
     defaultTier: function (P, list) { return P.ask === 'count' ? tierOfD(list, P.d, 'n', 1) : 1; },
     pick: function (r, t, P) {
-      var a = P.ask || 'all', attr = P.attr || 'color', others = Object.keys(VALS).filter(function (k) { return k !== attr; });
+      // the rule to find is a new one each time (color, size, shape, holes): with the lesson's own rule the answer is always the same
+      var a = P.ask || 'all', attr = a === 'hoops' ? pick(r, Object.keys(VALS)) : P.attr || 'color', others = Object.keys(VALS).filter(function (k) { return k !== attr; });
       for (var tries = 0; tries < 400; tries++) {
         if (a === 'odd' && t.btn) {
           // 4 buttons: 3 share one attribute, the odd one does not; the others vary, so no other button stands alone
@@ -571,23 +593,23 @@
         var cnt = []; for (var i = 1; i <= v.n; i++) cnt.push(i);
         steps = [{ text: 'Find only the ' + v.col + ' ' + obj + '.', change: v.col + ' only', say: 'Touch only the ' + v.col + ' ones.' },
           { text: 'Count them.', change: cnt.join(', '), say: cnt.join(', ') + '.' },
-          { text: 'Write how many.', change: String(v.n), say: 'There are ' + v.n + ' ' + v.col + ' ' + obj + '.' }];
+          { text: 'Write how many.', change: String(v.n), say: thereAre(v.n) + ' ' + v.col + ' ' + obj + '.' }];
         return { prompt: 'Count only the ' + v.col + ' ' + obj + '.', frame: 'There are [] ' + v.col + ' ' + obj + '.', picture: svgWrap(per * (c + 10) - 10 + 8, rowsN * (c + 12) - 12 + 8, '<g transform="translate(4,4)">' + pb + '</g>', obj),
           ans: [String(v.n)], steps: steps, mistake: v.list.length + ' = counted all the ' + obj, meta: { max: v.list.length } };
       }
       if (a === 'hoops') {
-        var cell = 70, hw = 2 * cell + 30, hh = Math.ceil(v.A.length / 2) * cell + 30, hb = '';
+        var cell = 70, pad = 35, hw = 2 * cell + 2 * pad, hh = Math.ceil(v.A.length / 2) * cell + 2 * pad, hb = '';   // pad: the corner of a big square button stays inside the hoop
         [v.A, v.B].forEach(function (L, h) {
           var x0 = h * (hw + 30), g = '';
-          L.forEach(function (b, i) { g += button(b, x0 + 15 + (i % 2) * cell + cell / 2, 15 + Math.floor(i / 2) * cell + cell / 2); });
+          L.forEach(function (b, i) { g += button(b, x0 + pad + (i % 2) * cell + cell / 2, pad + Math.floor(i / 2) * cell + cell / 2); });
           hb += '<ellipse cx="' + r1(x0 + hw / 2) + '" cy="' + r1(hh / 2) + '" rx="' + r1(hw / 2) + '" ry="' + r1(hh / 2) + '" fill="none" stroke="#7a4fb0" stroke-width="4"/><g data-part="hoop' + h + '">' + g + '</g>';
         });
         var items = v.attr === 'holes' ? ['color', 'size', 'holes'] : ['color', 'size', 'shape'];
         if (items.indexOf(v.attr) < 0) items[2] = v.attr;
         var va = v.A[0][v.attr], vb = v.B[0][v.attr], say = v.attr === 'holes' ? va + ' holes and ' + vb + ' holes' : va + ' and ' + vb;
         prompt = P.q === 'how' ? 'How have the buttons been sorted? Circle.' : 'Circle the rule.';
-        steps = [{ text: 'Look at one hoop. What is the same?', change: v.attr === 'holes' ? 'all ' + va + ' holes' : 'all ' + va, say: 'In this hoop they are all ' + (v.attr === 'holes' ? 'with ' + va + ' holes' : va) + '.' },
-          { text: 'Look at the other hoop.', change: v.attr === 'holes' ? 'all ' + vb + ' holes' : 'all ' + vb, say: 'In the other hoop they are all ' + (v.attr === 'holes' ? 'with ' + vb + ' holes' : vb) + '.' },
+        steps = [{ text: 'Look at one hoop. What is the same?', change: v.attr === 'holes' ? 'all ' + va + ' holes' : 'all ' + va, say: 'In this hoop they all ' + (v.attr === 'holes' ? 'have ' + va + ' holes' : 'are ' + va) + '.' },
+          { text: 'Look at the other hoop.', change: v.attr === 'holes' ? 'all ' + vb + ' holes' : 'all ' + vb, say: 'In the other hoop they all ' + (v.attr === 'holes' ? 'have ' + vb + ' holes' : 'are ' + vb) + '.' },
           { text: 'Circle the rule.', change: 'circle ' + v.attr, say: 'They are sorted by ' + v.attr + ': ' + say + '.' }];
         return { prompt: prompt, frame: '', picture: svgWrap(2 * hw + 30 + 8, hh + 8, '<g transform="translate(4,4)">' + hb + '</g>', 'sorted buttons'), ans: [v.attr], steps: steps, mistake: '',
           choices: { style: 'circle', items: items, right: items.indexOf(v.attr), why: items.map(function (w) { return w === v.attr ? '' : 'each hoop has more than one ' + w; }) }, meta: { max: v.A.length * 2 } };
@@ -605,7 +627,7 @@
       var right = v.list.map(function (b, i) { return b[v.attr] === v.val ? i : -1; }).filter(function (i) { return i >= 0; });
       var txt = 'the ' + right.length + ' ' + attrWords(v.attr, v.val);
       prompt = v.attr === 'holes' ? 'Circle all the buttons with ' + v.val + ' holes.' : 'Circle all the ' + v.val + ' buttons.';
-      steps = [{ text: 'Look at each button.', change: v.list.length + ' buttons', say: 'Is it ' + (v.attr === 'holes' ? 'with ' + v.val + ' holes' : v.val) + '?' },
+      steps = [{ text: 'Look at each button.', change: v.list.length + ' buttons', say: (v.attr === 'holes' ? 'Does it have ' + v.val + ' holes' : 'Is it ' + v.val) + '?' },
         { text: 'Circle each one that fits.', change: right.length + ' fit', say: 'Count them: ' + right.length + '.' },
         { text: 'Check you circled them all.', change: txt, say: 'I circled ' + txt + '.' }];
       return { prompt: prompt, frame: '', picture: btnRow(v.list, null), ans: [], steps: steps, mistake: 'Circle every one that fits, not just one.',
@@ -657,6 +679,7 @@
   Regen.register('pk_drawpv', {
     label: 'Draw a number with tens and ones', grades: ['K', 'G1', 'G2', 'G3'], defaults: {},
     tiers: dpTiers,
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 200; tries++) {
@@ -672,7 +695,7 @@
     build: function (v, P) {
       var how = P.how || 'base10', n = v.n, D = n >= 100 ? 3 : 2, t = Math.floor(n / 10) % 10, o = n % 10, h = Math.floor(n / 100), txt = dpText(n, how);
       var prompt = how === 'counters' ? 'Draw counters to show ' + n + '.' : how === 'lines' ? 'Draw ' + n + ' with lines and dots.' : how === 'tens' ? 'Draw tens and ones to show ' + n + '.' : 'Draw base 10 to show ' + n + '.';
-      var pieces = how === 'lines' ? 'lines for tens, dots for ones' : how === 'counters' ? 'a counter for each' : 'rods for tens, cubes for ones';
+      var pieces = how === 'lines' ? 'lines for tens, dots for ones' : how === 'counters' ? 'a counter for each' : (D === 3 ? 'flats for hundreds, ' : '') + 'rods for tens, cubes for ones';
       var steps = [{ text: 'Find the digits of ' + n + '.', change: (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ', ' + pvW(o, 'one'), say: n + ' has ' + (D === 3 ? pvW(h, 'hundred') + ', ' : '') + pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' },
         { text: 'Draw ' + pieces + '.', change: txt, say: 'Draw each one in its column.' }];
       var keyPic = dpChart(n, D, how, true), pic = dpChart(n, D, how, false);
@@ -684,10 +707,10 @@
       }
       if (P.box) {
         steps.push({ text: 'Write the tens and the ones.', change: t + ', ' + o, say: pvW(t, 'ten') + ' and ' + pvW(o, 'one') + '.' });
-        return { prompt: prompt, frame: '[] ' + (t === 1 ? 'ten' : 'tens') + ' and [] ' + (o === 1 ? 'one' : 'ones'), picture: pic, ans: [String(t), String(o)], steps: steps, mistake: o + ' tens and ' + t + ' ones = the digits swapped', meta: { keyPicture: keyPic, max: n } };
+        return { prompt: prompt, frame: '[] ' + (t === 1 ? 'ten' : 'tens') + ' and [] ' + (o === 1 ? 'one' : 'ones'), picture: pic, ans: [String(t), String(o)], steps: steps, mistake: pvW(o, 'ten') + ' and ' + pvW(t, 'one') + ' = the digits swapped', meta: { keyPicture: keyPic, max: n } };
       }
       steps.push({ text: 'Check: count them all.', change: txt, say: 'It makes ' + n + '.' });
-      return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Draw the tens in the Tens column and the ones in the Ones column.',
+      return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Draw the ' + (D === 3 ? 'hundreds in the Hundreds column, the tens in the Tens column' : 'tens in the Tens column') + ' and the ones in the Ones column.',
         meta: { check: 'teacher', answerText: txt, keyPicture: keyPic, max: n } };
     }
   });
@@ -706,7 +729,7 @@
   function shCard(c, x, y, W, H) {
     var g = '<rect x="' + r1(x) + '" y="' + r1(y) + '" width="' + W + '" height="' + H + '" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/>', n = c.n;
     if (c.kind === 'numeral') g += text(x + W / 2, y + H / 2 + 22, String(n), 64, NAVY, ' data-numeral="1"');
-    else if (c.kind === 'plate') { if (n <= 9) g += plate(x + W / 2, y + H / 2, Math.min(W, H) / 2 - 8, n); else { for (var i = 0; i < n; i++) g += dot(x + 18 + (i % 5) * ((W - 36) / 4), y + H / 2 - 16 + Math.floor(i / 5) * 32, 10); } }
+    else if (c.kind === 'plate') { if (n <= 10) g += plate(x + W / 2, y + H / 2, Math.min(W, H) / 2 - 8, n); else { for (var i = 0; i < n; i++) g += dot(x + 18 + (i % 5) * ((W - 36) / 4), y + H / 2 - 16 + Math.floor(i / 5) * 32, 10); } }
     else if (c.kind === 'frame') {
       var fr = n > 10 ? 2 : 1, s = Math.min((W - 16) / 5, (H - 16 - (fr - 1) * 8) / (2 * fr));
       for (var f = 0; f < fr; f++) for (var j = 0; j < 10; j++) {
@@ -721,10 +744,10 @@
     return g;
   }
   function shPic(cards, P, keys) {
-    var W = 150, H = 150, gap = 18, per = cards.length > 4 ? 3 : cards.length, top = P.lt ? 36 : 0, body = '';
+    var W = 150, H = 150, gap = 18, per = cards.length > 4 ? 3 : cards.length, top = P.lt ? 42 : 0, body = '';
     cards.forEach(function (c, i) {
       var x = (i % per) * (W + gap), y = top + Math.floor(i / per) * (H + gap + top);
-      if (P.lt) body += text(x + W / 2, y - 8, 'ABCDEF'[i], 26, NAVY);
+      if (P.lt) body += text(x + W / 2, y - 14, 'ABCDEF'[i], 26, NAVY);
       body += '<g data-set="' + i + '">' + shCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
     });
     var rows = Math.ceil(cards.length / per);
@@ -733,6 +756,7 @@
   Regen.register('pk_shows', {
     label: 'Circle every card that shows the number', grades: ['PK', 'K'], defaults: {},
     tiers: shTiers,
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'n', 1); },
     pick: function (r, t, P) {
       var plates = P.look === 'plates' || P.q === 'two' || P.q === 'plates';
@@ -762,9 +786,9 @@
       var txt = P.lt ? right.map(function (i) { return 'ABCDEF'[i]; }).join(' and ') : 'the ' + right.length + ' ' + (plates ? 'plates' : 'cards') + ' that show ' + n;
       var counts = v.cards.map(function (c) { return c.n; }).join(', ');
       var steps = [{ text: 'Count each ' + (plates ? 'plate' : 'card') + '.', change: counts, say: 'Touch and count: ' + counts + '.' },
-        { text: 'Find every one with ' + n + '.', change: right.length + ' show ' + n, say: 'There are ' + right.length + ' with ' + n + '.' },
+        { text: 'Find every one with ' + n + '.', change: right.length + ' show ' + n, say: thereAre(right.length) + ' with ' + n + '.' },
         { text: 'Circle them all.', change: txt, say: 'I circle ' + txt + '.' }];
-      return { prompt: prompt, frame: '', picture: shPic(v.cards, P, null), ans: [], steps: steps, mistake: 'Count each one. ' + (n + 1) + ' is not ' + n + '.',
+      return { prompt: prompt, frame: '', picture: shPic(v.cards, P, null), ans: [], steps: steps, mistake: 'Count each one. ' + v.cards.filter(function (c) { return c.n !== n; })[0].n + ' is not ' + n + '.',
         meta: { check: 'teacher', answerText: txt, keyPicture: shPic(v.cards, P, right), max: n } };
     }
   });
@@ -777,7 +801,7 @@
     10: [[0.6, 1], [1.4, 1], [2.2, 1], [3, 1], [3.8, 1], [0.6, 3], [1.4, 3], [2.2, 3], [3, 3], [3.8, 3]] };
   function tfPic(n, key) {
     var body = '<rect x="0" y="0" width="150" height="150" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/><g data-part="given">';
-    TF_PTS[n].forEach(function (p) { body += dot(p[0] * 36, p[1] * 36 + 3, 13); });
+    TF_PTS[n].forEach(function (p) { body += dot(p[0] * 36, p[1] * 36 + 3, n > 9 ? 11 : 13); });
     body += '</g>';
     var s = 50, x0 = 190, y0 = 25, g = '';
     for (var i = 0; i < 10; i++) {
@@ -794,7 +818,7 @@
     pick: function (r, t) { return { n: ri(r, t.dlo, t.dhi) }; },
     build: function (v) {
       var n = v.n, txt = n > 5 ? n + ': 5 on top and ' + (n - 5) + ' more' : n + ' on the top row';
-      var steps = [{ text: 'Count the dots.', change: String(n), say: 'There are ' + n + '.' },
+      var steps = [{ text: 'Count the dots.', change: String(n), say: thereAre(n) + '.' },
         { text: 'Fill the top row first.', change: Math.min(n, 5) + ' on top', say: 'Put ' + Math.min(n, 5) + ' on the top row.' },
         { text: n > 5 ? 'Put the rest below.' : 'Check: count again.', change: txt, say: n > 5 ? '5 and ' + (n - 5) + ' more is ' + n + '.' : 'There are ' + n + '.' }];
       return { prompt: 'Show the dots on the ten frame.', frame: '', picture: tfPic(n, false), ans: [], steps: steps, mistake: 'Fill the top row first, then the bottom row.',
@@ -820,6 +844,7 @@
   Regen.register('pk_tower', {
     label: 'Find the missing tower', grades: ['PK'], defaults: {},
     tiers: function () { return TW_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t) {
       for (var tries = 0; tries < 100; tries++) {
@@ -852,17 +877,24 @@
     K: [{ nlo: 10, nhi: 20, tens: 1 }, { nlo: 30, nhi: 50, tens: 1 }, { nlo: 60, nhi: 90, tens: 1 }, { nlo: 60, nhi: 90, tens: 1, near: 1 }],
     G: [{ nlo: 11, nhi: 19 }, { nlo: 21, nhi: 49 }, { nlo: 51, nhi: 98 }, { nlo: 21, nhi: 98, flex: 1 }, { nlo: 21, nhi: 49, flex: 1, r3: 1 }, { nlo: 51, nhi: 98, flex: 1, r3: 1 }]
   };
-  function psCard(c, x, y, W, H) {
+  // the widest a card's rods and cubes (or counters) get at full size; when one card of a picture is too wide (8 or 9 tens and
+  // many ones), all its cards use thinner rods and smaller counters, so nothing leaves its box
+  function psWide(c, W) {
+    if (c.s === 'disks') return (c.t ? (c.t > 4 ? 3 : 2) * 39 : 0) + (c.o ? (c.o > 4 ? 3 : 2) * 39 : 0) + (c.t && c.o ? 14 : 0) > W - 16;
+    return c.t * 19 + (c.o ? (c.o > 10 ? 4 : c.o > 6 ? 3 : 2) * 21 + 12 : 0) > W - 16;
+  }
+  function psThin(cards, W) { return cards.some(function (c) { return psWide(c, W); }); }
+  function psCard(c, x, y, W, H, thin) {
     var g = '<rect x="' + r1(x) + '" y="' + r1(y) + '" width="' + W + '" height="' + H + '" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/>';
     if (c.s === 'disks') {   // place value counters: a 10 counter for each ten, a 1 counter for each one
-      var R = 17, d = 2 * R + 5, tc = c.t > 4 ? 3 : 2, oc = c.o > 4 ? 3 : 2, tw = c.t ? tc * d : 0, ow = c.o ? oc * d : 0;
+      var R = thin ? 14 : 17, d = 2 * R + 5, tc = c.t > 4 ? 3 : 2, oc = c.o > 4 ? 3 : 2, tw = c.t ? tc * d : 0, ow = c.o ? oc * d : 0;
       var dx = x + (W - tw - ow - (c.t && c.o ? 14 : 0)) / 2, ty = y + (H - Math.ceil(c.t / tc) * d) / 2, oy = y + (H - Math.ceil(c.o / oc) * d) / 2;
-      for (var a = 0; a < c.t; a++) { var ax = dx + (a % tc) * d + d / 2, ay = ty + Math.floor(a / tc) * d + d / 2; g += '<g data-pv="10"><circle cx="' + r1(ax) + '" cy="' + r1(ay) + '" r="' + R + '" fill="#f2c300" stroke="#222" stroke-width="1.5"/>' + text(ax, ay + 6, '10', 15, '#222') + '</g>'; }
+      for (var a = 0; a < c.t; a++) { var ax = dx + (a % tc) * d + d / 2, ay = ty + Math.floor(a / tc) * d + d / 2; g += '<g data-pv="10"><circle cx="' + r1(ax) + '" cy="' + r1(ay) + '" r="' + R + '" fill="#f2c300" stroke="#222" stroke-width="1.5"/>' + text(ax, ay + 5, '10', thin ? 13 : 15, '#222') + '</g>'; }
       var ox = dx + tw + (c.t ? 14 : 0);
-      for (var b = 0; b < c.o; b++) { var bx = ox + (b % oc) * d + d / 2, by = oy + Math.floor(b / oc) * d + d / 2; g += '<g data-pv="1"><circle cx="' + r1(bx) + '" cy="' + r1(by) + '" r="' + R + '" fill="#d62828" stroke="#222" stroke-width="1.5"/>' + text(bx, by + 6, '1', 16, '#fff') + '</g>'; }
+      for (var b = 0; b < c.o; b++) { var bx = ox + (b % oc) * d + d / 2, by = oy + Math.floor(b / oc) * d + d / 2; g += '<g data-pv="1"><circle cx="' + r1(bx) + '" cy="' + r1(by) + '" r="' + R + '" fill="#d62828" stroke="#222" stroke-width="1.5"/>' + text(bx, by + 5, '1', thin ? 14 : 16, '#fff') + '</g>'; }
       return g;
     }
-    var rw = 14, rh = 120, gap = 5, rodsW = c.t * (rw + gap), cs = 18, ccols = c.o > 10 ? 4 : c.o > 6 ? 3 : 2, cubesW = c.o ? ccols * (cs + 3) : 0;
+    var rw = thin ? 11 : 14, rh = 120, gap = thin ? 3 : 5, rodsW = c.t * (rw + gap), cs = 18, ccols = c.o > 10 ? 4 : c.o > 6 ? 3 : 2, cubesW = c.o ? ccols * (cs + 3) : 0;
     var x0 = x + (W - rodsW - (c.o ? cubesW + 12 : 0)) / 2, y0 = y + (H - rh) / 2;
     for (var i = 0; i < c.t; i++) g += '<rect data-pv="10" x="' + r1(x0 + i * (rw + gap)) + '" y="' + r1(y0) + '" width="' + rw + '" height="' + rh + '" fill="#f2c300" stroke="#9a7a00" stroke-width="1.5"/>';
     var cx0 = x0 + rodsW + 12, cy0 = y + (H - Math.ceil(c.o / ccols) * (cs + 3)) / 2;
@@ -870,10 +902,10 @@
     return g;
   }
   function psPic(cards, keys) {
-    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    var W = 230, H = 170, gap = 22, top = 42, body = '';
     cards.forEach(function (c, i) {
       var x = (i % 2) * (W + gap), y = top + Math.floor(i / 2) * (H + gap + top);
-      body += text(x + W / 2, y - 8, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
+      body += text(x + W / 2, y - 14, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H, psThin(cards, W)) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
     });
     var rows = Math.ceil(cards.length / 2);
     return svgWrap(2 * W + gap + 20, rows * (H + gap + top) - gap + 20, '<g transform="translate(10,10)">' + body + '</g>', 'base 10 pictures');
@@ -984,7 +1016,7 @@
           if (ns.indexOf(t.nhi) < 0) continue;   // the tier's top number is always there (each tier is a real step up)
           var kinds = P.look === 'plate' || to === 'frame' ? ['plate'] : ns.some(function (q) { return q > 10; }) ? ['frame'] : ['objs', 'plate', 'frame'];
           kinds = shuffle(r, kinds);
-          left = ns.map(function (q, i) { var kd = kinds[i % kinds.length]; if (kd === 'plate' && q > 9) kd = 'frame'; return { n: q, kind: kd, obj: obj }; });
+          left = ns.map(function (q, i) { var kd = kinds[i % kinds.length]; if (kd === 'plate' && q > 10) kd = 'frame'; return { n: q, kind: kd, obj: obj }; });
           if (to === 'less' || P.obj) left.forEach(function (c) { c.kind = 'objs'; c.obj = kindOfObj(P.obj) || obj; });
           right = ns.map(function (q) { return to === 'frame' ? { n: q, kind: 'frame' } : to === 'less' ? { n: q - 1, kind: 'objs', obj: left[0].obj } : { n: q, kind: 'numeral' }; });
         }
@@ -998,12 +1030,14 @@
     },
     build: function (v, P) {
       var to = mlTo(P), prompt = to === 'bond' ? 'Match the parts that make ' + v.tot + '.' : ML_SAY.indexOf(P.say) >= 0 ? P.say : to === 'frame' ? 'Match the plate to the ten frame.' : to === 'less' ? 'Match each group to 1 less.' : 'Match each card to its number.';
+      // past 10 the cards are ten frames: the words name what is drawn, never a plate
+      if (to === 'num' && v.left.some(function (c) { return c.kind === 'frame'; })) prompt = prompt.replace('dot plates', 'ten frames').replace('plates', 'ten frames').replace('plate', 'ten frame');
       var lines = v.left.map(function (c, i) { var rc = v.right[v.pairs[i]]; return (to === 'frame' ? 'the plate of ' + c.n : mlName(c)) + ' to ' + (to === 'frame' ? 'the ten frame of ' + rc.n : mlName(rc)); });
       var txt = lines.join('; ');
       var steps = [{ text: to === 'bond' ? 'Read each number.' : 'Count each card.', change: v.left.map(function (c) { return c.n; }).join(', '), say: to === 'bond' ? 'Find the part that makes ' + v.tot + '.' : 'Touch and count.' },
         { text: to === 'less' ? 'Find the group with 1 less.' : to === 'bond' ? 'Find its partner to make ' + v.tot + '.' : 'Find the same number.', change: lines[0], say: to === 'less' ? '1 less: count back 1.' : 'They match.' },
         { text: 'Draw a line for each one.', change: txt, say: 'Each card gets one line.' }];
-      return { prompt: prompt, frame: '', picture: mlPic(v, P, false), ans: [], steps: steps, mistake: 'Drawing a line to a number next to it, not the same number: count again.',
+      return { prompt: prompt, frame: '', picture: mlPic(v, P, false), ans: [], steps: steps, mistake: to === 'less' ? 'Drawing a line to the same number, not to 1 less.' : to === 'bond' ? 'Drawing a line to a number that does not make ' + v.tot + ': check the total.' : 'Drawing a line to a number next to it, not the same number: count again.',
         meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: mlPic(v, P, true), max: Math.max.apply(null, v.left.concat(v.right).map(function (c) { return c.n; })) } };
     }
   });
@@ -1018,10 +1052,10 @@
   // (ones). The tiers go by the biggest number: teens, 20s, 30 to 49, 50 to 69, 70 to 99. params.d: the lesson's biggest number.
   var OP_TIERS = [{ lo: 11, hi: 19 }, { lo: 20, hi: 29 }, { lo: 30, hi: 49 }, { lo: 50, hi: 69 }, { lo: 70, hi: 99 }];
   function opPic(ns) {
-    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    var W = 230, H = 170, gap = 22, top = 36, body = '', cards = ns.map(function (n) { return { t: Math.floor(n / 10), o: n % 10, s: 'rods' }; });
     ns.forEach(function (n, i) {
       var x = i * (W + gap);
-      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H) + '</g>';
+      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H, psThin(cards, W)) + '</g>';
     });
     return svgWrap(3 * W + 2 * gap + 8, top + H + 8, '<g transform="translate(4,4)">' + body + '</g>', 'base 10 groups');
   }

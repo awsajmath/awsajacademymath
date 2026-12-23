@@ -293,5 +293,166 @@
    "It is true."
   ],
   "answer": "True. The total is QR 3 and 90 dh."
+ },
+ "ido-0": {
+  "goal": "We find: how much Dana spends.",
+  "steps": [
+   "Partition each price into riyals and dirhams.",
+   "Riyals: 2 + 2 = 4.",
+   "Dirhams: add 20 and 15.",
+   "So 20 + 15 = 35. The total is QR 4 and 35 dh."
+  ],
+  "why": "Riyals go with riyals. Dirhams go with dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "It is QR 4 and 35 dh."
+  ],
+  "answer": "Dana spends QR 4 and 35 dh.",
+  "pic": {
+   "fp": "qkncng",
+   "make": [
+    ["Make QR 2 and 20 dh with notes and coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "c10", "c10"], {"lab": "QR 2 and 20 dh"}]]}],
+    ["Make QR 2 and 15 dh under it.", {"k": "gk", "p": [["mon", ["n1", "n1", "c10", "c10"], {"lab": "QR 2 and 20 dh"}], ["mon", ["n1", "n1", "c10", "c5"], {"lab": "QR 2 and 15 dh"}]]}],
+    ["Push the notes together. Count the riyals.", {"k": "gk", "p": [["row", ["mon", ["n1", "n1"]], ["t", "and", "n", 24], ["mon", ["n1", "n1"]]]]}],
+    ["Push the coins together. Count the dirhams.", {"k": "gk", "p": [["row", ["mon", ["c10", "c10"]], ["t", "and", "n", 24], ["mon", ["c10", "c5"]]]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the 2 books. Read each price.", {"k": "own"}],
+    ["Dana pays for both books. Draw a bar with the 2 prices. Find the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[220, "QR 2 and 20 dh", "o"], [215, "QR 2 and 15 dh", "g"]]}]}]],
+    ["Partition each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true}]],
+    ["Add the riyals: 2 + 2. The dirhams stay in their own column.", [{"k": "own", "h": 150, "marks": [["path", "M12,78 H129 V106 H12 Z", "r"], ["path", "M167,78 H284 V106 H167 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [1]}]],
+    ["So add the dirhams too: 20 + 15. Write the total in QR and dh.", [{"k": "own", "h": 150, "marks": [["path", "M9,108 H132 V138 H9 Z", "r"], ["path", "M164,108 H287 V138 H164 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [2]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the total at the top of the bar.",
+  "steps": [
+   "Partition each price into riyals and dirhams.",
+   "Riyals: 2 + 3 = 5.",
+   "Dirhams: add 50 and 40.",
+   "So 50 + 40 = 90. The total is QR 5 and 90 dh."
+  ],
+  "why": "The whole bar is the 2 parts together.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "It is QR 5 and 90 dh."
+  ],
+  "answer": "The total is QR 5 and 90 dh.",
+  "pic": {
+   "fp": "15dikoi",
+   "make": [
+    ["Make QR 2 and 50 dh with notes and coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "c50"], {"lab": "QR 2 and 50 dh"}]]}],
+    ["Make QR 3 and 40 dh under it.", {"k": "gk", "p": [["mon", ["n1", "n1", "c50"], {"lab": "QR 2 and 50 dh"}], ["mon", ["n1", "n1", "n1", "c10", "c10", "c10", "c10"], {"lab": "QR 3 and 40 dh"}]]}],
+    ["Push the notes together. Count the riyals.", {"k": "gk", "p": [["row", ["mon", ["n1", "n1"]], ["t", "and", "n", 24], ["mon", ["n1", "n1", "n1"]]]]}],
+    ["Push the coins together. Count the dirhams.", {"k": "gk", "p": [["row", ["mon", ["c50"]], ["t", "and", "n", 24], ["mon", ["c10", "c10", "c10", "c10"]]]]}]
+   ],
+   "see": [
+    ["Look at the bar. The 2 parts are QR 2 and 50 dh, and QR 3 and 40 dh.", {"k": "own", "marks": [["path", "M4,74 H304 V144 H4 Z", "r"]]}],
+    ["The top is the whole. It is as long as the 2 parts together. Add.", {"k": "own", "marks": [["t", 154, 39, "?", "r", 34]]}],
+    ["Partition each part. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150, "marks": [["t", 154, 39, "?", "r", 34]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}]],
+    ["So add the riyals. Then add the dirhams. Write the total at the top.", [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}, {"k": "own", "marks": [["t", 154, 39, "?", "r", 34]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the total cost.",
+  "steps": [
+   "Partition each price into riyals and dirhams.",
+   "Riyals: 3 + 2 = 5.",
+   "Dirhams: add 20 and 40.",
+   "So 20 + 40 = 60. The total is QR 5 and 60 dh."
+  ],
+  "why": "Riyals go with riyals. Dirhams go with dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "It is QR 5 and 60 dh."
+  ],
+  "answer": "The total cost is QR 5 and 60 dh.",
+  "pic": {
+   "fp": "4xawop",
+   "make": [
+    ["Make QR 3 and 20 dh with notes and coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c10"], {"lab": "QR 3 and 20 dh"}]]}],
+    ["Make QR 2 and 40 dh under it.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c10"], {"lab": "QR 3 and 20 dh"}], ["mon", ["n1", "n1", "c10", "c10", "c10", "c10"], {"lab": "QR 2 and 40 dh"}]]}],
+    ["Push the notes together. Count the riyals.", {"k": "gk", "p": [["row", ["mon", ["n1", "n1", "n1"]], ["t", "and", "n", 24], ["mon", ["n1", "n1"]]]]}],
+    ["Push the coins together. Count the dirhams.", {"k": "gk", "p": [["row", ["mon", ["c10", "c10"]], ["t", "and", "n", 24], ["mon", ["c10", "c10", "c10", "c10"]]]]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. We want the cost of both.", {"k": "own"}],
+    ["Draw a bar with the 2 prices. Find the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[320, "QR 3 and 20 dh", "o"], [240, "QR 2 and 40 dh", "g"]]}]}]],
+    ["Partition each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true}]],
+    ["So add the riyals. Then add the dirhams. Write the total cost.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true, "hr": [2]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 2 things Eman can buy with QR 6.",
+  "steps": [
+   "Ball and cap: QR 5 and 130 dh = QR 6 and 30 dh. Too much.",
+   "Cap and book: QR 2 and 50 dh + QR 1 and 35 dh.",
+   "2 + 1 = 3 and 50 + 35 = 85.",
+   "So the cap and the book cost QR 3 and 85 dh. Eman can buy them."
+  ],
+  "why": "The total must be QR 6 or less.",
+  "say": [
+   "Add the 2 prices.",
+   "Is it QR 6 or less?",
+   "Then Eman can buy them."
+  ],
+  "answer": "Eman can buy any 2 things except the ball and the cap. For example: the cap and the book.",
+  "pic": {
+   "fp": "qf6w8h",
+   "make": [
+    ["Put out Eman's money: 6 notes of QR 1.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1"], {"lab": "QR 6"}]]}],
+    ["Choose 2 things. Try the ball and the cap. Make their prices.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c50", "c10", "c10", "c10"], {"lab": "ball: QR 3 and 80 dh"}], ["mon", ["n1", "n1", "c50"], {"lab": "cap: QR 2 and 50 dh"}]]}],
+    ["Put the coins together. 100 dh is QR 1. Is the total more than QR 6?", [{"k": "gk", "p": [["row", ["mon", ["c50", "c50"]], ["t", "= QR 1", "n", 26]], ["mon", ["c10", "c10", "c10"], {"lab": "coins left"}]]}, {"k": "eq", "rows": ["QR 3 + QR 2 + QR 1 + 30 dh"], "size": 26}]],
+    ["Now choose 2 other things. Make their prices with notes and coins. Check with QR 6.", [{"k": "own"}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "c50", "c50", "c25", "c25", "c10", "c10", "c10", "c5", "c5", "c1", "c1", "c1", "c1"], {"lab": "to use"}]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Eman has QR 6. Read the 4 prices.", {"k": "own"}],
+    ["Look at the 4 prices. Try the ball and the cap first.", {"k": "own", "marks": [["path", "M3,0 H137 V163 H3 Z", "r"], ["path", "M152,0 H286 V163 H152 Z", "r"]], "crop": [-4, -6, 596, 178]}],
+    ["Add the riyals. Add the dirhams. 130 dh is QR 1 and 30 dh.", [{"k": "own", "marks": [["path", "M3,0 H137 V163 H3 Z", "r"], ["path", "M152,0 H286 V163 H152 Z", "r"]], "crop": [-4, -6, 596, 178], "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "80"], ["cap", "2", "50"], ["both", "5", "130"]], "first": true}]],
+    ["Draw a bar for QR 6. Draw the 2 prices under it. Do they fit?", [{"k": "own", "marks": [["path", "M3,0 H137 V163 H3 Z", "r"], ["path", "M152,0 H286 V163 H152 Z", "r"]], "crop": [-4, -6, 596, 178], "h": 150}, {"k": "bar", "rows": [{"lab": "Eman has", "parts": [[600, "QR 6", "y"]]}, {"lab": "ball + cap", "parts": [[380, "QR 3 and 80 dh", "o"], [250, "QR 2 and 50 dh", "g"]]}]}]],
+    ["So choose 2 things that fit in QR 6. Add their prices to check. Circle them.", [{"k": "own"}, {"k": "bar", "rows": [{"lab": "Eman has", "parts": [[600, "QR 6", "y"]]}, {"lab": "2 things", "parts": [[600, "?", "w", "d"]]}]}]]
+   ]
+  },
+  "note": "Many answers. Every pair fits QR 6 except the ball and the cap (QR 6 and 30 dh)."
+ },
+ "youdo-7": {
+  "goal": "We decide: does Mariam have enough money?",
+  "steps": [
+   "Riyals: 7 + 1 = 8.",
+   "Dirhams: 75 + 75 = 150. 150 dh = QR 1 and 50 dh.",
+   "Add the new QR 1 to the QR 8.",
+   "So the total is QR 9 and 50 dh. It is less than QR 10. Circle Yes."
+  ],
+  "why": "100 dh make QR 1. The cost must be QR 10 or less.",
+  "say": [
+   "100 dh is QR 1.",
+   "It is QR 9 and 50 dh.",
+   "It is less than QR 10."
+  ],
+  "answer": "The total is QR 9 and 50 dh. Yes, it is less than QR 10.",
+  "pic": {
+   "fp": "4yq9lu",
+   "make": [
+    ["Make the 2 prices with notes and coins.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "c50", "c25"], {"lab": "vegetable pizza: QR 7 and 75 dh"}], ["mon", ["n1", "c50", "c25"], {"lab": "potato wedges: QR 1 and 75 dh"}]]}],
+    ["Push the coins together. 50 dh + 50 dh = ?", {"k": "gk", "p": [["mon", ["c50", "c50", "c25", "c25"]], ["eq", "50 dh + 50 dh = [?]", 30]]}],
+    ["50 dh + 50 dh = 100 dh.", {"k": "gk", "p": [["mon", ["c50", "c50", "c25", "c25"]], ["eq", "50 dh + 50 dh = 100 dh", 30]]}],
+    ["Exchange 100 dh for a QR 1 note. 2 coins of 25 dh are left.", {"k": "gk", "p": [["row", ["mon", ["c50", "c50"], {"lab": "100 dh"}], ["t", "=", "n", 30], ["mon", ["n1"], {"lab": "QR 1"}]], ["mon", ["c25", "c25"], {"lab": "coins left"}]]}],
+    ["Put all the notes and coins together. Count. Put a QR 10 note beside them.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1", "n1", "c25", "c25"], {"lab": "cost"}], ["mon", ["n10"], {"lab": "Mariam has"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Mariam has QR 10. Look at the menu.", {"k": "own"}],
+    ["Find the 2 prices on the menu.", {"k": "own", "marks": [["path", "M10,52 H398 V130 H10 Z", "r"]]}],
+    ["Write the prices in a table. Add the dirhams: 75 + 75 = ?", [{"k": "own", "h": 150, "marks": [["path", "M10,52 H398 V130 H10 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["vegetable pizza", "7", "75"], ["potato wedges", "1", "75"], ["total", "", "?"]], "first": true}]],
+    ["75 + 75 = 150. 150 dh is QR 1 and 50 dh.", [{"k": "own", "h": 150, "marks": [["path", "M10,52 H398 V130 H10 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["vegetable pizza", "7", "75"], ["potato wedges", "1", "75"], ["total", "", "150"]], "first": true}]],
+    ["Draw a bar for QR 10. Draw the 2 prices under it. Which bar is longer?", [{"k": "own", "h": 130, "marks": [["path", "M10,52 H398 V130 H10 Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Mariam has", "parts": [[1000, "QR 10", "y"]]}, {"lab": "cost", "parts": [[775, "QR 7 and 75 dh", "o"], [175, "", "g"]], "under": [[1, 1, "QR 1 and 75 dh"]]}]}]],
+    ["So write the total cost. Compare it with QR 10. Circle Yes or No.", [{"k": "own", "h": 130, "marks": [["path", "M10,52 H398 V130 H10 Z", "r"], ["path", "M425,20 H515 V64 H425 Z", "n"], ["t", 470.0, 42.0, "Yes", "n", 24], ["path", "M425,78 H515 V122 H425 Z", "n"], ["t", 470.0, 100.0, "No", "n", 24]], "crop": [0, 0, 522, 142]}, {"k": "bar", "rows": [{"lab": "Mariam has", "parts": [[1000, "QR 10", "y"]]}, {"lab": "cost", "parts": [[775, "QR 7 and 75 dh", "o"], [175, "", "g"]], "under": [[1, 1, "QR 1 and 75 dh"]]}]}]]
+   ]
+  }
  }
 }

@@ -100,19 +100,33 @@
  "ido-0": {
   "goal": "We find: how much money there is.",
   "steps": [
-   "Circle coins that make 100 dh: 50, 25, 25. That is QR 1.",
-   "Count the coins left: they make 72 dh.",
-   "QR 1 and 72 dh.",
+   "Circle coins that make 100 dh: 50 + 25 + 25 = 100. That is QR 1.",
+   "Count the coins left: 50, 60, 70.",
+   "Then count on 1 and 1.",
    "So there is QR 1 and 72 dh."
   ],
-  "why": "100 dh of the coins make QR 1, and 72 dh are left.",
+  "why": "100 dh make QR 1. The coins that are left stay dirhams.",
   "say": [
-   "Circle 100 dh.",
-   "That is QR 1.",
+   "100 dh make QR 1.",
+   "Count the coins that are left.",
    "QR 1 and 72 dh."
   ],
   "answer": "There is QR 1 and 72 dh.",
-  "note": "The coins are only in the picture; the guide circles 50, 25, 25 and counts 72 dh left."
+  "pic": {
+   "fp": "ee8z24",
+   "make": [
+    ["Lay out the 8 coins.", {"k": "gk", "p": [["mon", ["c50", "c25", "c25", "c50", "c10", "c10", "c1", "c1"]]]}],
+    ["Push 50, 25 and 25 together. They make 100 dh.", {"k": "gk", "p": [["row", ["mon", ["c50", "c25", "c25"], {"lab": "100 dh"}], {"gap": 40}], ["mon", ["c50", "c10", "c10", "c1", "c1"]]]}],
+    ["Exchange the 100 dh for QR 1. Now count the coins that are left.", {"k": "gk", "p": [["mon", ["n1"], {"lab": "QR 1"}], ["mon", ["c50", "c10", "c10", "c1", "c1"], {"lab": "? dh"}]]}]
+   ],
+   "see": [
+    ["Read the value of each coin.", {"k": "own"}],
+    ["Find coins that make 100 dh. Count 50, 75, 100. Circle them. That is QR 1.", {"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22]], "crop": [0, -6, 570, 116]}],
+    ["Look at the coins that are left. Start with 50. Count on: 60, 70.", {"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22], ["t", 264, 90, "50", "o", 22], ["t", 338, 90, "60", "o", 22], ["t", 408, 90, "70", "o", 22]], "crop": [0, -6, 570, 116]}],
+    ["So count on 1 and 1. Write the riyals and the dirhams.", [{"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22], ["t", 264, 90, "50", "o", 22], ["t", 338, 90, "60", "o", 22], ["t", 408, 90, "70", "o", 22], ["t", 507, 90, "?", "r", 24]], "crop": [0, -6, 570, 116]}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  },
+  "note": "50 and 50 also make QR 1. The total is the same."
  },
  "ido-1": {
   "goal": "We find: QR 1 and 65 dh in dirhams.",
@@ -343,5 +357,29 @@
    "50 + 50 = 100."
   ],
   "answer": "50 + 50 = 100."
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 100.",
+  "steps": [
+   "The whole is 100. One part is 45.",
+   "Jump from 45 to 50. That is 5.",
+   "Jump from 50 to 100. That is 50.",
+   "So 5 + 50 = 55. The other part is 55."
+  ],
+  "why": "The two parts together make the whole: 45 + 55 = 100.",
+  "say": [
+   "The whole is 100.",
+   "One part is 45.",
+   "45 and 55 make 100."
+  ],
+  "answer": "100 is 45 and 55.",
+  "pic": {
+   "fp": "1yi1r2y",
+   "see": [
+    ["Read the circles. The whole is 100. One part is 45. The other part is empty.", {"k": "own", "marks": [["ring", 122, 123, 112, 108]], "crop": [-6, -2, 246, 236]}],
+    ["Start at 45. Jump 5 to 50. Then jump 50 to 100.", [{"k": "own", "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]],
+    ["So put the 2 jumps together. Write the other part.", [{"k": "own", "marks": [["t", 178, 177, "?", "r", 36]], "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]]
+   ]
+  }
  }
 }

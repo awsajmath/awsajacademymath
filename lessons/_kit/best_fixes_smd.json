@@ -21763,7 +21763,7 @@
      "why": "read one box of a table; the table is in the row"
     }
    ],
-   "pre": "ts&quot;], &quot;data&quot;: [[57, 51, 34, 20]], &quot;highlight&quot;: [[0, 1]]}]\"></div>",
+   "pre": "es&quot;], &quot;data&quot;: [[57, 51, 34, 20]], &quot;highlight&quot;: [[0, 1]]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we read a table.</p><h4>Teaching point</h4><p>Find 10"
   },
   {

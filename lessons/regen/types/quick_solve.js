@@ -28,8 +28,18 @@ const solve = {
       H.ok(k >= 0 && k < len(n), 'qk_digit digit: a place of the number');
       return { answer: [String(digitAt(n, k))], score: [len(n), k] };
     }
-    const rows = lines.map((l) => /^([\d,]+) has \[\] ([a-z ]+)\.$/.exec(l));
-    H.ok(rows.every(Boolean), 'qk_digit has: every line is "N has [] place."');
+    // "796 has 7 hundreds and [] tens.": every bigger place is given, so [] can only be the digit ("796 has [] tens" could be 79)
+    const rows = lines.map((l) => {
+      const f = /^In ([\d,]+) the ([a-z ]+) digit is \[\]\.$/.exec(l);
+      if (f) return f;
+      const q = /^([\d,]+) has (?:(\d [a-z ]+?(?:, \d [a-z ]+?)*) and )?\[\] ([a-z ]+)\.$/.exec(l);
+      if (!q) return null;
+      const n = num(q[1]), k = PLACES.indexOf(q[3]), up = [];
+      for (let j = len(n) - 1; j > k; j--) { const d = digitAt(n, j); up.push(d + ' ' + (d === 1 ? PLACES[j].replace(/s$/, '') : PLACES[j])); }
+      H.ok(up.join(', ') === (q[2] || ''), 'qk_digit has: the bigger places are given, right and in order: ' + l);
+      return [q[0], q[1], q[3]];
+    });
+    H.ok(rows.every(Boolean), 'qk_digit has: every line is "N has a hundreds and [] tens."');
     const got = rows.map((r) => ({ n: num(r[1]), k: PLACES.indexOf(r[2]) }));
     H.ok(got.every((g) => g.k >= 0), 'qk_digit has: a place name');
     const ans = got.map((g) => String(digitAt(g.n, g.k)));

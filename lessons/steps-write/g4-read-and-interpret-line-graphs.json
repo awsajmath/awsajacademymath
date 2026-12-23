@@ -188,125 +188,9 @@
   "pic": {
    "fp": "19zxa9i",
    "see": [
-    [
-     "Draw the numbers on a line: 0, 500, 1,000. What is each jump?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2500,
-      "step": 500,
-      "ask": [],
-      "jumps": [
-       [
-        0,
-        500,
-        "+ 500"
-       ],
-       [
-        500,
-        1000,
-        "+ 500"
-       ]
-      ],
-      "lab": [
-       0,
-       500,
-       1000,
-       2500
-      ]
-     }
-    ],
-    [
-     "Each jump is 500. Jump 500 more, two times.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2500,
-      "step": 500,
-      "ask": [
-       1500,
-       2000
-      ],
-      "jumps": [
-       [
-        0,
-        500,
-        "+ 500"
-       ],
-       [
-        500,
-        1000,
-        "+ 500"
-       ],
-       [
-        1000,
-        1500,
-        "+ 500"
-       ],
-       [
-        1500,
-        2000,
-        "+ 500"
-       ]
-      ],
-      "lab": [
-       0,
-       500,
-       1000,
-       2500
-      ]
-     }
-    ],
-    [
-     "So add 500, and add 500 again. Write the 2 numbers.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 2500,
-       "step": 500,
-       "ask": [
-        1500,
-        2000
-       ],
-       "jumps": [
-        [
-         0,
-         500,
-         "+ 500"
-        ],
-        [
-         500,
-         1000,
-         "+ 500"
-        ],
-        [
-         1000,
-         1500,
-         "+ 500"
-        ],
-        [
-         1500,
-         2000,
-         "+ 500"
-        ]
-       ],
-       "lab": [
-        0,
-        500,
-        1000,
-        2500
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1,000 + 500 = ?",
-        "? + 500 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw the numbers on a line: 0, 500, 1,000. What is each jump?", {"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"]], "lab": [0, 500, 1000, 2500]}],
+    ["Each jump is 500. Jump 500 more, two times.", {"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [1500, 2000], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"], [1000, 1500, "+ 500"], [1500, 2000, "+ 500"]], "lab": [0, 500, 1000, 2500]}],
+    ["So add 500, and add 500 again. Write the 2 numbers.", [{"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [1500, 2000], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"], [1000, 1500, "+ 500"], [1500, 2000, "+ 500"]], "lab": [0, 500, 1000, 2500]}, {"k": "eq", "rows": ["1,000 + 500 = ?", "? + 500 = ?"]}]]
    ]
   }
  },
@@ -326,59 +210,9 @@
   "pic": {
    "fp": "17jcq9",
    "see": [
-    [
-     "Draw 2,500: 2 thousands and 5 hundreds.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Take away 1,000. Cross out 1 thousand.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 5
-       }
-      ],
-      "gone": {
-       "Th": 1
-      }
-     }
-    ],
-    [
-     "So count what is left. Write the number.",
-     [
-      {
-       "k": "pv",
-       "cols": "Th H T O",
-       "cnt": [
-        {
-         "Th": 2,
-         "H": 5
-        }
-       ],
-       "gone": {
-        "Th": 1
-       }
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "2,500 − 1,000 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw 2,500: 2 thousands and 5 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}]}],
+    ["Take away 1,000. Cross out 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}], "gone": {"Th": 1}}],
+    ["So count what is left. Write the number.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}], "gone": {"Th": 1}}, {"k": "eq", "rows": ["2,500 − 1,000 = ?"]}]]
    ]
   }
  },
@@ -400,130 +234,9 @@
   "pic": {
    "fp": "zd22hv",
    "see": [
-    [
-     "Try 1s. You need 80 jumps. Try 100s. The first jump goes past 80.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 80,
-       "step": 1,
-       "pts": [
-        [
-         20,
-         ""
-        ],
-        [
-         40,
-         ""
-        ],
-        [
-         65,
-         ""
-        ],
-        [
-         80,
-         ""
-        ]
-       ],
-       "lab": "ends"
-      },
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 100,
-       "step": 100,
-       "pts": [
-        [
-         20,
-         ""
-        ],
-        [
-         40,
-         ""
-        ],
-        [
-         65,
-         ""
-        ],
-        [
-         80,
-         ""
-        ]
-       ],
-       "lab": [
-        0,
-        100
-       ]
-      }
-     ]
-    ],
-    [
-     "Try 10s. Can you count the jumps? Can you read the points?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 80,
-      "step": 10,
-      "pts": [
-       [
-        20,
-        ""
-       ],
-       [
-        40,
-        ""
-       ],
-       [
-        65,
-        ""
-       ],
-       [
-        80,
-        ""
-       ]
-      ],
-      "lab": 10
-     }
-    ],
-    [
-     "So write the scale that reaches 80 and is easy to read.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 80,
-       "step": 10,
-       "pts": [
-        [
-         20,
-         ""
-        ],
-        [
-         40,
-         ""
-        ],
-        [
-         65,
-         ""
-        ],
-        [
-         80,
-         ""
-        ]
-       ],
-       "lab": 10
-      },
-      {
-       "k": "cards",
-       "items": [
-        "1s",
-        "10s",
-        "100s"
-       ]
-      }
-     ]
-    ]
+    ["Try 1s. You need 80 jumps. Try 100s. The first jump goes past 80.", [{"k": "line", "lo": 0, "hi": 80, "step": 1, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": "ends"}, {"k": "line", "lo": 0, "hi": 100, "step": 100, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": [0, 100]}]],
+    ["Try 10s. Can you count the jumps? Can you read the points?", {"k": "line", "lo": 0, "hi": 80, "step": 10, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": 10}],
+    ["So write the scale that reaches 80 and is easy to read.", [{"k": "line", "lo": 0, "hi": 80, "step": 10, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": 10}, {"k": "cards", "items": ["1s", "10s", "100s"]}]]
    ]
   }
  },
@@ -543,109 +256,9 @@
   "pic": {
    "fp": "ud2u7e",
    "see": [
-    [
-     "Draw 8, 14 and 20. Find the jumps: 14 − 8 = 6 and 20 − 14 = 6.",
-     {
-      "k": "line",
-      "lo": 8,
-      "hi": 32,
-      "step": 6,
-      "ask": [],
-      "jumps": [
-       [
-        8,
-        14,
-        "+ 6"
-       ],
-       [
-        14,
-        20,
-        "+ 6"
-       ]
-      ],
-      "lab": [
-       8,
-       14,
-       20
-      ]
-     }
-    ],
-    [
-     "The jump is always 6. Jump 6 more from 20.",
-     {
-      "k": "line",
-      "lo": 8,
-      "hi": 32,
-      "step": 6,
-      "ask": [
-       26
-      ],
-      "jumps": [
-       [
-        8,
-        14,
-        "+ 6"
-       ],
-       [
-        14,
-        20,
-        "+ 6"
-       ],
-       [
-        20,
-        26,
-        "+ 6"
-       ]
-      ],
-      "lab": [
-       8,
-       14,
-       20
-      ]
-     }
-    ],
-    [
-     "So add 6 to 20. Write the number.",
-     [
-      {
-       "k": "line",
-       "lo": 8,
-       "hi": 32,
-       "step": 6,
-       "ask": [
-        26
-       ],
-       "jumps": [
-        [
-         8,
-         14,
-         "+ 6"
-        ],
-        [
-         14,
-         20,
-         "+ 6"
-        ],
-        [
-         20,
-         26,
-         "+ 6"
-        ]
-       ],
-       "lab": [
-        8,
-        14,
-        20
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "20 + 6 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw 8, 14 and 20. Find the jumps: 14 − 8 = 6 and 20 − 14 = 6.", {"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"]], "lab": [8, 14, 20]}],
+    ["The jump is always 6. Jump 6 more from 20.", {"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [26], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"], [20, 26, "+ 6"]], "lab": [8, 14, 20]}],
+    ["So add 6 to 20. Write the number.", [{"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [26], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"], [20, 26, "+ 6"]], "lab": [8, 14, 20]}, {"k": "eq", "rows": ["20 + 6 = ?"]}]]
    ]
   }
  },
@@ -667,441 +280,210 @@
   "pic": {
    "fp": "xb8p2l",
    "make": [
-    [
-     "Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "March",
-        "parts": [
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "April",
-        "parts": [
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold April in half. Half is 3 blocks. Make June with 3 blocks.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "March",
-        "parts": [
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "April",
-        "parts": [
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "half"
-         ],
-         [
-          3,
-          5,
-          "half"
-         ]
-        ]
-       },
-       {
-        "lab": "June",
-        "parts": [
-         [
-          500,
-          "500",
-          "p"
-         ],
-         [
-          500,
-          "500",
-          "p"
-         ],
-         [
-          500,
-          "500",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 3 strips end to end. Count the blocks in 500s.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "o"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "g"
-         ],
-         [
-          500,
-          "500",
-          "p"
-         ],
-         [
-          500,
-          "500",
-          "p"
-         ],
-         [
-          500,
-          "500",
-          "p"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          4,
-          "March"
-         ],
-         [
-          5,
-          10,
-          "April"
-         ],
-         [
-          11,
-          13,
-          "June"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]]}]}],
+    ["Fold April in half. Half is 3 blocks. Make June with 3 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]], "under": [[0, 2, "half"], [3, 5, "half"]]}, {"lab": "June", "parts": [[500, "500", "p"], [500, "500", "p"], [500, "500", "p"]]}]}],
+    ["Put the 3 strips end to end. Count the blocks in 500s.", {"k": "bar", "rows": [{"top": "?", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "p"], [500, "500", "p"], [500, "500", "p"]], "under": [[0, 4, "March"], [5, 10, "April"], [11, 13, "June"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2,500, 3,000 and half of April.",
-     {
-      "k": "story",
-      "nums": [
-       "March 2,500",
-       "April 3,000",
-       "June: half of April"
-      ],
-      "q": "What is the total for March, April and June?"
-     }
-    ],
-    [
-     "Draw a bar for March and a bar for April.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "March",
-        "parts": [
-         [
-          2500,
-          "2,500",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "April",
-        "parts": [
-         [
-          3000,
-          "3,000",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "June is half of April: 3,000 ÷ 2 = 1,500. Draw June.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "March",
-        "parts": [
-         [
-          2500,
-          "2,500",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "April",
-        "n": [
-         2,
-         1500,
-         "1,500",
-         "g"
-        ]
-       },
-       {
-        "lab": "June",
-        "parts": [
-         [
-          1500,
-          "1,500",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          2500,
-          "2,500",
-          "o"
-         ],
-         [
-          3000,
-          "3,000",
-          "g"
-         ],
-         [
-          1500,
-          "1,500",
-          "p"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "5,500"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So add June to 5,500. Write the total.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "?",
-         "parts": [
-          [
-           2500,
-           "2,500",
-           "o"
-          ],
-          [
-           3000,
-           "3,000",
-           "g"
-          ],
-          [
-           1500,
-           "1,500",
-           "p"
-          ]
-         ],
-         "under": [
-          [
-           0,
-           1,
-           "5,500"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "5,500 + 1,500 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 2,500, 3,000 and half of April.", {"k": "story", "nums": ["March 2,500", "April 3,000", "June: half of April"], "q": "What is the total for March, April and June?"}],
+    ["Draw a bar for March and a bar for April.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "parts": [[3000, "3,000", "g"]]}]}],
+    ["June is half of April: 3,000 ÷ 2 = 1,500. Draw June.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "n": [2, 1500, "1,500", "g"]}, {"lab": "June", "parts": [[1500, "1,500", "p"]]}]}],
+    ["Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.", {"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}],
+    ["So add June to 5,500. Write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}, {"k": "eq", "rows": ["5,500 + 1,500 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the sunflower 75 cm at week 4?",
+  "steps": [
+   "Find week 4. Go up to the point.",
+   "Each small space on the scale is 10 ÷ 2 = 5 cm.",
+   "Go across to the scale. Compare it with 75.",
+   "So the answer is No. At week 4 the sunflower is 70 cm, not 75 cm."
+  ],
+  "why": "The point tells the week and the height together. We go up, then across.",
+  "say": [
+   "Go up from week 4.",
+   "Go across to the scale.",
+   "It is 70 centimeters."
+  ],
+  "answer": "No. At week 4 the sunflower is 70 cm.",
+  "pic": {
+   "fp": "1y441xo",
+   "make": [
+    ["Put a long paper tape on the floor. Mark it from 0 to 90 cm, like the scale.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line"}],
+    ["Put a card for Wafa at 75 cm.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[75, "Wafa", "r"]]}],
+    ["Go up from week 4 on the graph. Put a second card at that height. Is it on Wafa's card?", [{"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["ring", 339.68, 73.09000000000003, 32, 32]], "h": 170}, {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[75, "Wafa", "r"]]}]]
+   ],
+   "see": [
+    ["Look at the sunflower graph. Find week 4. Go up to the point.", {"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["ring", 339.68, 73.09000000000003, 32, 32]]}],
+    ["The big numbers go up by 10. There are 2 small spaces in each 10. 10 ÷ 2 = ?", {"k": "own", "marks": [["ring", 40, 46.160000000000025, 56, 56.93000000000001], ["line", 99.8, 74.6, 483.6, 74.6, "o"]]}],
+    ["10 ÷ 2 = 5. Each small space is 5 cm.", {"k": "own", "marks": [["ring", 40, 46.160000000000025, 56, 56.93000000000001], ["line", 99.8, 74.6, 483.6, 74.6, "o"], ["t", 144.6, 52.9, "5 cm", "o", 22]]}],
+    ["Wafa says 75 cm. This line is at 75. Is the week 4 point on it?", {"k": "own", "marks": [["line", 99.8, 74.6, 483.6, 74.6, "o"], ["t", 138.2, 54.4, "75", "o", 24], ["ring", 339.68, 73.09000000000003, 32, 32]]}],
+    ["So go across from the week 4 point. Read the height. Circle Yes or No.", [{"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 355.7, 89.1, 99.8, 89.1, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: about how tall the sunflower is at 4 and a half weeks.",
+  "steps": [
+   "Week 4 is 70 cm. Week 5 is 80 cm.",
+   "From 70 to 80 is 80 − 70 = 10 cm.",
+   "Half of 10 cm is 10 ÷ 2 = 5 cm.",
+   "So 70 + 5 = 75. It is about 75 cm. It is an estimate because there is no point at 4 and a half weeks."
+  ],
+  "why": "Between 2 points we do not have a measurement, so we estimate.",
+  "say": [
+   "Look between week 4 and week 5.",
+   "Halfway is about 75 centimeters.",
+   "No point there, so we estimate."
+  ],
+  "answer": "About 75 cm. There is no reading at 4 and a half weeks, only at week 4 and week 5.",
+  "pic": {
+   "fp": "1ue3izf",
+   "make": [
+    ["Put your finger halfway between week 4 and week 5. Is there a point on the graph there?", {"k": "own", "marks": [["ring", 341.68, 298, 91.97000000000003, 38], ["ring", 339.68, 40.37400000000005, 95.97000000000003, 70]]}],
+    ["Take a paper strip. Mark week 4, 70 cm, at one end. Mark week 5, 80 cm, at the other.", {"k": "line", "lo": 70, "hi": 80, "step": 10, "lab": [70, 80], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}],
+    ["Fold the strip in half. Open it. Look at the fold.", {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}]
+   ],
+   "see": [
+    ["Look at the graph. Find 4 and a half. It is halfway between week 4 and week 5.", {"k": "own", "marks": [["ring", 341.68, 298, 91.97000000000003, 38], ["line", 387.7, 291.6, 387.7, 74.6, "r"]]}],
+    ["Read the heights at week 4 and week 5: ? cm and ? cm.", {"k": "own", "marks": [["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 419.7, 291.6, 419.7, 60.2, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32], ["t", 379.7, 129.6, "?", "r", 30], ["t", 441.7, 129.6, "?", "r", 30]]}],
+    ["Week 4 is 70 cm. Week 5 is 80 cm.", {"k": "own", "marks": [["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 419.7, 291.6, 419.7, 60.2, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32], ["t", 379.7, 129.6, "70", "r", 26], ["t", 443.7, 129.6, "80", "r", 26]]}],
+    ["The height at 4 and a half is about halfway between 70 and 80.", [{"k": "own", "marks": [["line", 387.7, 291.6, 387.7, 74.6, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32]], "h": 170}, {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}]],
+    ["Look between the 2 points. Nobody measured the sunflower there.", {"k": "own", "marks": [["ring", 365.68, 48.62500000000003, 43.97000000000003, 52], ["line", 387.7, 291.6, 387.7, 74.6, "r"]]}],
+    ["So write the number halfway. Say why it is an estimate.", [{"k": "own", "marks": [["line", 387.7, 291.6, 387.7, 74.6, "r"]], "h": 170}, {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which sentences are true for the graph?",
+  "steps": [
+   "a) The line goes up every week. True.",
+   "b) 60 − 35 = 25. This is the biggest growth. True.",
+   "c) At week 6 it is 85 cm, not 90 cm. False.",
+   "d) 85 − 80 = 5. True.",
+   "So circle a), b) and d)."
+  ],
+  "why": "When the line goes up more, the plant grows more.",
+  "say": [
+   "Read each point.",
+   "Look for the biggest jump.",
+   "Check each sentence."
+  ],
+  "answer": "a), b) and d) are true.",
+  "pic": {
+   "fp": "fujnik",
+   "make": [
+    ["Cut a paper strip for each week, as tall as its point.", {"k": "own", "marks": [["fill", 168.1, 198.1995, 18, 33.400499999999994, "y"], ["fill", 245.39999999999998, 153.6655, 18, 77.93449999999999, "y"], ["fill", 322.7, 97.99799999999999, 18, 133.602, "y"], ["fill", 400.0, 75.731, 18, 155.869, "y"], ["fill", 477.3, 53.46399999999997, 18, 178.13600000000002, "y"], ["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"]]}],
+    ["Stand the strips in a line. a) Is each strip taller than the one before?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm"}],
+    ["b) Look at the extra piece from strip 2 to strip 3. Are the other extra pieces smaller?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [2, 3]}],
+    ["d) Look at strips 5 and 6. Is the extra piece 5 cm?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [5, 6]}],
+    ["c) Hold a thread at 90. Does the week 6 strip touch it?", {"k": "own", "marks": [["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"], ["line", 99.8, 31.2, 573.6, 31.2, "r"]]}]
+   ],
+   "see": [
+    ["Look at the sunflower graph. Each small space on the scale is 5 cm.", {"k": "own", "marks": [["ring", 38, 195.333, 58, 50.266999999999996]]}],
+    ["Read the height at each point. Write it in the table.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "?", "?", "?", "?", "?", "?"]], "first": true}]],
+    ["Now the table shows the height for every week.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true}]],
+    ["How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "?"], [2, 3, "?"], [3, 4, "?"], [4, 5, "?"], [5, 6, "?"], [6, 7, "?"]]}]],
+    ["Now we see the growth each week. Check a), b) and d) with it.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "+ 15"], [2, 3, "+ 20"], [3, 4, "+ 25"], [4, 5, "+ 10"], [5, 6, "+ 10"], [6, 7, "+ 5"]]}]],
+    ["c) says 90 cm at week 6. Check week 6 in the table.", [{"k": "own", "marks": [["ring", 547.5999999999999, 26.330499999999972, 32, 32], ["ring", 545.5999999999999, 240, 36, 34]], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "hc": [7]}]],
+    ["So check each sentence. Circle all that are true.", {"k": "cards", "items": ["a) It grows every week.", "b) Week 2 to 3 is the biggest growth.", "c) It is 90 cm at week 6.", "d) Week 5 to 6 it grows 5 cm."], "w": 1}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the month with the fewest car sales.",
+  "steps": [
+   "Fewest means the smallest number: the lowest point.",
+   "Feb is 2,000. May is 2,000.",
+   "Look for a point lower than these.",
+   "So the lowest point is Jan: 1,000. Circle a) Jan."
+  ],
+  "why": "The lower the point, the smaller the number.",
+  "say": [
+   "Fewest is the lowest point.",
+   "The lowest point is Jan."
+  ],
+  "answer": "a) Jan has the fewest car sales: 1,000.",
+  "pic": {
+   "fp": "1yjnvdh",
+   "make": [
+    ["Use counters. 1 counter is 500 cars. How many counters for Feb, 2,000 cars?", [{"k": "own", "marks": [["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 212.04999999999998, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["cu", [[1, "b"]], {"per": 11}], ["t", "= 500 cars", "n", 26]]]}]],
+    ["Feb needs 4 counters. 500, 1,000, 1,500, 2,000.", [{"k": "own", "marks": [["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 212.04999999999998, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["May is at the same height as Feb. Put 4 counters for May too.", [{"k": "own", "marks": [["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["ring", 493.5999999999999, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["row", ["t", "May", "n", 24], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["Now put counters for Jan. Which month has the fewest?", [{"k": "own", "marks": [["ring", 132.2, 186.91400000000004, 32, 32], ["ring", 118.19999999999999, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["row", ["t", "May", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["t", "Jan  ?", "n", 24]]}]]
+   ],
+   "see": [
+    ["Look at the graph. A high point is many cars. A low point is few cars.", {"k": "own", "marks": []}],
+    ["Find Feb and May. Go across to the scale. How many cars?", {"k": "own", "marks": [["ring", 212.04999999999998, 281, 60, 32], ["ring", 493.5999999999999, 281, 60, 32], ["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["line", 148.2, 134.2, 523.6, 134.2, "r"]]}],
+    ["Feb is 2,000 cars. May is 2,000 cars.", [{"k": "own", "marks": [["ring", 212.04999999999998, 281, 60, 32], ["ring", 493.5999999999999, 281, 60, 32], ["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["line", 148.2, 134.2, 523.6, 134.2, "r"]], "h": 170}, {"k": "tab", "head": ["Month", "Cars"], "rows": [["Jan", "?"], ["Feb", "2,000"], ["May", "2,000"]], "first": true}]],
+    ["Now find Jan. Go across to the scale. Is it higher or lower than Feb and May?", [{"k": "own", "marks": [["ring", 118.19999999999999, 281, 60, 32], ["ring", 132.2, 186.91400000000004, 32, 32]], "h": 170}, {"k": "tab", "head": ["Month", "Cars"], "rows": [["Jan", "?"], ["Feb", "2,000"], ["May", "2,000"]], "first": true, "hr": [0]}]],
+    ["So circle the month with the lowest point.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["a) Jan", "b) Feb", "c) May"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many months Doha is above 25 °C.",
+  "steps": [
+   "Jan and Feb are 20 °C. Mar is 25 °C. They are not above 25.",
+   "Apr is 30 °C. May is 35 °C. Jun is 35 °C. They are above 25.",
+   "So count Apr, May and Jun: 3 months."
+  ],
+  "why": "Above 25 means more than 25. A month on 25 does not count.",
+  "say": [
+   "Draw a line at 25.",
+   "Count the red points above it.",
+   "3 months are above 25."
+  ],
+  "answer": "3 months: Apr, May and Jun.",
+  "pic": {
+   "fp": "1p6d285",
+   "make": [
+    ["Lay a paper strip across the graph. Its top edge is on 25 °C.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"]]}],
+    ["Point to each red Doha point below the strip's top edge or on it. These are not above 25.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"], ["ring", 83.8, 135.40000000000003, 32, 32], ["ring", 184.56, 135.40000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32]]}],
+    ["Put a counter on each red point above the strip. The first one is Apr. Keep going.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"], ["dot", 402.08000000000004, 91.30000000000004, "g"], ["ring", 372.08000000000004, 281, 60, 32]]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. The red line is Doha.", {"k": "own", "marks": [["ring", 516, 10, 100, 42]]}],
+    ["Find 25 on the scale. Draw a line across at 25.", {"k": "own", "marks": [["ring", 516, 10, 100, 42], ["line", 99.8, 121.4, 603.6, 121.4, "o"], ["ring", 50, 105.35000000000002, 42, 32]]}],
+    ["Look at the Mar point. Is it above 25, or on 25?", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["ring", 285.32, 105.35000000000002, 32, 32], ["ring", 271.32, 281, 60, 32]]}],
+    ["Mar is on the line. It is 25, not above 25. Do not count it.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["ring", 271.32, 281, 60, 32]]}],
+    ["Look at Apr. The point is above the line. Count it: 1.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["ring", 386.08000000000004, 75.30000000000004, 32, 32], ["ring", 372.08000000000004, 281, 60, 32], ["t", 370.1, 79.3, "1", "g", 28]]}],
+    ["So keep counting the red points above the line. Write how many months.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["t", 370.1, 79.3, "1", "g", 28]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "In March London is 10 °C and Doha is 25 °C. London is colder. False.",
+   "In June the Doha point is on 35 °C. True.",
+   "From Jan to Feb the Doha line is flat. False.",
+   "So the answers are False, True, False."
+  ],
+  "why": "A higher point is warmer. A flat line means no change.",
+  "say": [
+   "Read both points in March.",
+   "Check Doha in June.",
+   "Look for flat parts."
+  ],
+  "answer": "False. True. False.",
+  "pic": {
+   "fp": "wnlb3w",
+   "make": [
+    ["Trace the Doha line with a red pencil. Trace the London line with a blue pencil.", {"k": "own", "marks": [["path", "M99.8,151.4 L200.6,151.4 L301.3,121.4 L402.1,91.3 L502.8,61.3 L603.6,61.3", "r"], ["path", "M99.8,241.6 L200.6,241.6 L301.3,211.5 L402.1,211.5 L502.8,181.5 L603.6,181.5", "b"]]}],
+    ["Lay a paper strip up from Mar. Which city's point is higher on the strip?", {"k": "own", "marks": [["fill", 290.32, 43.22000000000003, 22, 228.38, "y"], ["ring", 271.32, 281, 60, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["ring", 285.32, 195.50000000000003, 32, 32]]}],
+    ["Lay a paper strip across from the Doha point in Jun. Read the scale.", {"k": "own", "marks": [["fill", 99.8, 54.25000000000003, 503.8, 14, "y"], ["ring", 573.6, 281, 60, 32], ["ring", 587.6, 45.25000000000003, 32, 32]]}],
+    ["Move a counter along the Doha line from Jan to Feb. Does it go up?", {"k": "own", "marks": [["dot", 99.8, 151.40000000000003, "g"], ["dot", 200.56, 151.40000000000003, "g"], ["ring", 69.8, 281, 60, 32], ["ring", 170.56, 281, 60, 32], ["arrow", 113.8, 133.4, 190.6, 133.4, "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. Red is Doha. Blue is London.", {"k": "own", "marks": [["ring", 516, 10, 100, 42], ["ring", 490, 132, 120, 42]]}],
+    ["Sentence 1 is about Mar. Read the London point and the Doha point.", {"k": "own", "marks": [["ring", 271.32, 281, 60, 32], ["ring", 285.32, 195.50000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["t", 347.3, 232.5, "?", "b", 28], ["t", 347.3, 148.4, "?", "r", 28]]}],
+    ["London is 10 °C. Doha is 25 °C. Which one is warmer?", {"k": "own", "marks": [["ring", 271.32, 281, 60, 32], ["ring", 285.32, 195.50000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["t", 347.3, 232.5, "10", "b", 28], ["t", 347.3, 148.4, "25", "r", 28]]}],
+    ["Sentence 2: go from the Doha point in Jun across to the scale. Is it 35?", {"k": "own", "marks": [["ring", 573.6, 281, 60, 32], ["ring", 587.6, 45.25000000000003, 32, 32], ["line", 603.6, 61.3, 99.8, 61.3, "r"]]}],
+    ["Sentence 3: look at Doha from Jan to Feb. Does this part go up?", {"k": "own", "marks": [["ring", 91.8, 131.40000000000003, 122.76, 40], ["ring", 69.8, 281, 60, 32], ["ring", 170.56, 281, 60, 32]]}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["London is warmer than Doha in March.", "True   False"], ["Doha is 35 °C in June.", "True   False"], ["Both lines go up every month.", "True   False"]]}]
    ]
   }
  }

@@ -363,5 +363,97 @@
    "400 − 50 = 350."
   ],
   "answer": "250 less than 600 is 350."
+ },
+ "pre-2": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The parts are 30 and 40.",
+   "The parts make the whole. Add the parts.",
+   "So 30 + 40 = 70. The whole is 70."
+  ],
+  "why": "Part and part make the whole.",
+  "say": [
+   "The parts are 30 and 40.",
+   "I add the parts.",
+   "The whole is 70."
+  ],
+  "answer": "The whole is 70.",
+  "pic": {
+   "fp": "mtfvjk",
+   "see": [
+    ["Look at the bar model. It has 2 parts: 30 and 40.", {"k": "own"}],
+    ["The ? is over both parts. Is it a part or the whole?", {"k": "own", "marks": [["ring", 83, 8, 24, 25]]}],
+    ["It is the whole. We put the 2 parts together. 30 is 3 tens. 40 is 4 tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}]],
+    ["So put the tens together. Write the whole.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: does Omar's answer make sense?",
+  "steps": [
+   "412 is about 400.",
+   "297 is about 300.",
+   "400 + 300 = 700.",
+   "The real whole must be near 700. Look at 609.",
+   "So 609 does not make sense. 412 + 297 = 709."
+  ],
+  "why": "Round first. The real answer must be near the round answer.",
+  "say": [
+   "About 400 and about 300.",
+   "That is about 700.",
+   "609 does not make sense."
+  ],
+  "answer": "About 700. 609 does not make sense. 412 + 297 = 709.",
+  "pic": {
+   "fp": "119oxw9",
+   "make": [
+    ["Make 412 with blocks. Is it nearer to 4 flats or 5 flats?", {"k": "gk", "p": [["b10", 4, 1, 2, {"lab": "412"}]]}],
+    ["It is nearer to 4 flats. 412 is about 400.", {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}],
+    ["Make 297 with blocks. Is it nearer to 2 flats or 3 flats?", {"k": "gk", "p": [["b10", 2, 9, 7, {"lab": "297"}]]}],
+    ["It is nearer to 3 flats. 297 is about 300.", {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "about 300"}]]}],
+    ["Put the 4 flats and the 3 flats together. About how much is it? Is it near 609?", [{"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "about 300"}]]}]]
+   ],
+   "see": [
+    ["Look at the bar model. The parts are 412 and 297. Omar says the whole is 609.", {"k": "own"}],
+    ["Round 412 to the nearest 100. Is it nearer to 400 or 500?", [{"k": "own", "marks": [["path", "M10 54 h186 v62 h-186 Z", "r"]], "h": 150}, {"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": [400, 450, 500], "half": 450, "pts": [[412, "412", "r"]]}]],
+    ["412 is nearer to 400. Now round 297. Is it nearer to 200 or 300?", [{"k": "own", "marks": [["path", "M196 54 h134 v62 h-134 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 250, 300], "half": 250, "pts": [[297, "297", "r"]]}]],
+    ["297 is nearer to 300. Now add the 2 round numbers. 400 + 300 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[400, "about 400", "b"], [300, "about 300", "o"]], "top": "about ?"}]}]],
+    ["So write about how much it is. Is 609 near it? Circle your answer.", [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does Huda's answer make sense?",
+  "steps": [
+   "703 is about 700.",
+   "348 is about 350.",
+   "700 − 350 = 350.",
+   "The real answer must be near 350. Look at 455.",
+   "So 455 does not make sense. 703 − 348 = 355."
+  ],
+  "why": "Round first. The real answer must be near the round answer.",
+  "say": [
+   "700 take away 350.",
+   "That is about 350.",
+   "455 does not make sense."
+  ],
+  "answer": "About 350. 455 does not make sense. 703 − 348 = 355.",
+  "pic": {
+   "fp": "1j1msz9",
+   "make": [
+    ["Make 703 with blocks. Look at the 3 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 7, 0, 3, {"lab": "703"}]]}],
+    ["3 ones is less than half a rod. 703 is about 700.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}],
+    ["Make 348 with blocks. Look at the 8 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 3, 4, 8, {"lab": "348"}]]}],
+    ["8 ones is nearly a rod. 348 is about 350.", {"k": "gk", "p": [["b10", 3, 5, 0, {"lab": "about 350"}]]}],
+    ["Take 3 flats and 5 rods away from 7 flats. About how much is left? Is it near 455?", [{"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}, {"k": "cards", "items": [["350", "take away"], ["455", "Huda says"]]}]]
+   ],
+   "see": [
+    ["Look at the bar model. The whole is 703. One part is 348. Huda says the other part is 455.", {"k": "own"}],
+    ["Round 703 to the nearest 10. Is it nearer to 700 or 710?", [{"k": "own", "marks": [["ring", 134, 6, 72, 28]], "h": 150}, {"k": "line", "lo": 700, "hi": 710, "step": 1, "lab": [700, 705, 710], "half": 705, "pts": [[703, "703", "r"]]}]],
+    ["703 is nearer to 700. Now round 348. Is it nearer to 340 or 350?", [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}]],
+    ["348 is nearer to 350. Now subtract the round numbers. 700 − 350 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}]],
+    ["So write about how much it is. Is 455 near it? Circle your answer.", [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ]
+  }
  }
 }

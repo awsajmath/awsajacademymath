@@ -777,8 +777,11 @@
     });
   }
   // the joined answer box (DESIGN_RULES 1, Option 2): one box, dashed dividers, one space per digit; keys in red
+  // one space per digit: a decimal point or a clock's colon is written with the digit before it ("0." "0" "5", "7:" "1" "5"),
+  // a minus sign with the digit after it (22 Dec: the key left these boxes empty)
+  const cells = v => String(v).replace(/,/g, '').match(/[−-]?\d[.:]?|[<>=]/g) || [];
   function digitBox(n, digits, hide) {
-    const d = digits == null ? [] : String(digits).replace(/,/g, '').split('');
+    const d = digits == null ? [] : cells(digits);
     n = Math.max(n || d.length || 1, d.length);
     let h = '<span class="pp-box">';
     for (let i = 0; i < n; i++) { const c = d[d.length - n + i] || ''; h += `<i>${hide && c ? `<span class="pp-kd">${esc(c)}</span>` : esc(c)}</i>`; }
@@ -787,14 +790,16 @@
   // a box for a word or expression answer (no digit spaces)
   const wideBox = t => `<span class="pp-box pp-wbox"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
+  // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
+  const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
     const key = o.answer != null, ri = key ? rightIx(o) : -2;
-    // "Circle 2 numbers": an answer "550,000 and 1,500,000" rings each of them
-    const both = key ? String(o.answer).split(/\s+and\s+/).map(x => x.trim().toLowerCase()) : [];
+    // "Circle 2 numbers": an answer "550,000 and 1,500,000" (or "12, 24 and 36") rings each of them
+    const both = key ? String(o.answer).split(/\s+and\s+|,\s+/).map(x => x.trim().toLowerCase()) : [];
     const right = (c, j) => key && (j === ri || (j == null && (plain(c).toLowerCase() === String(o.answer).toLowerCase() || (both.length > 1 && both.indexOf(plain(c).toLowerCase()) >= 0)))) ? ' class="pp-right"' : '';
-    const kd = key && isDigits(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
+    const kd = key && fitsBoxes(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
@@ -814,7 +819,7 @@
     else if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
-      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
+      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, cells(kdig).length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
       const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
       const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
       const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
@@ -831,7 +836,7 @@
       let bi = 0;
       const boxes = t => esc(t).replace(/_{3,}/g, () => { const i = bi++;
         const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
-        const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
+        const b = digitBox(n || (d ? cells(d).length : 1), d, true);
         return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; });
       // a sequence with a blank (M13): the run of numbers and boxes is one unbreakable piece, the box in its place
       const segs = xy ? [[o.answer_line, false]] : seqSplit(o.answer_line);
@@ -1180,7 +1185,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-card"><div class="pp-pic">${o.image ? `<img src="${esc(cutSrc(o.image))}" alt="">` : ''}</div></div>`;
-      const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
+      // the boxes already hold the whole answer in red (kdup): the line may go when the key would need a second page
+      const an = String(o.paper_answer || o.answer || '').replace(/,/g, ''), kdup = isKey && !o.answer_full && (fitsBoxes(an) || /^\d+\/\d+$/.test(an)) &&
+        (vis.match(/<span class="pp-kd">([^<]*)<\/span>/g) || []).map(plain).join('') === an.replace('/', '');
+      const kn = isKey ? `<div class="knote${kdup ? ' kdup' : ''}">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
       return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${o._qi}" class="pp-card`);
     };
     // the optional extra page (Tim, 6 Dec): the paper's last questions, on a page of their own with its own score and
@@ -1404,10 +1412,22 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
        question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
        boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
     let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
-    if (!best(first).ok) {
+    /* before the text gets smaller: a fact with its box in the sentence ("Fill in the box." 1/5 × 5/6 = [ ] /30) leaves
+       out the words "Fill in the box." (the empty box says it): the sum goes beside its number and the box under it, one
+       facts column, like the other facts. A sentence that starts with its box keeps the words */
+    const fills = [...first.querySelectorAll('.pbody > .gf > .pp-card[data-fact="2"]')].map(c => {
+      const pr = c.querySelector('.pp-pr'), al = c.querySelector('.pp-aline'), t = al && al.firstChild;
+      if (!pr || pr.textContent !== 'Fill in the box.' || !t || t.nodeType !== 3 || !t.data.trim()) return null;
+      const m = /^(.*=)\s*(\d+)\s*$/.exec(t.data) || [0, t.data.trim(), ''];      // 13 ÷ 9 = 1 [ ] /9: the 1 stays with its fraction
+      return { c, pr, t, was: t.data, lead: m[1].replace(/ ([^ ]+) =$/, '\u00a0$1\u00a0=').replace(/ (=|×|÷)$/, '\u00a0$1'), rest: m[2] ? m[2] + ' ' : '' }; }).filter(Boolean);
+    const short = on => fills.forEach(x => { x.pr.textContent = on ? x.lead : 'Fill in the box.'; x.t.data = on ? x.rest : x.was;
+      x.c.dataset.fact = on ? 1 : 2; x.c.__mc = null; });
+    let one = best(first).ok;
+    if (!one && fills.length) { short(true); one = best(first).ok; }
+    if (!one) {
       const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
       const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
-      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
         st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
         if (best(first).ok) { tk = k; break; }
       }
@@ -1417,13 +1437,23 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         first.querySelectorAll('.pp-fig[data-min0]').forEach(fg => { fg.dataset.min = fg.dataset.min0; });
         first.querySelectorAll('.pp-card[data-minw0]').forEach(c => { c.dataset.minw = c.dataset.minw0; });
         st.textContent = ''; window.__inlLow = true;
-        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
           st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
           if (best(first).ok) { tk = k; break; }
         }
       }
+      // an answer key: without the "Answer: 9" lines that repeat what the boxes say (kdup), when that keeps it on one page
+      if (!best(first).ok && first.querySelector('.kdup')) {
+        const was = st.textContent, HIDE = '.kdup{display:none}';
+        for (const k of [1, 0.97, 0.94, 0.91, 0.88, 0.85]) {
+          st.textContent = HIDE + (k < 1 ? `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}` : '');
+          if (best(first).ok) { tk = k; break; }
+        }
+        if (!best(first).ok) st.textContent = was;
+      }
       if (tk === 1 && !st.textContent) st.remove();
     }
+    if (fills.length && !best(first).ok) short(false);      // it goes onto 2 pages anyway: the words come back
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
     window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),

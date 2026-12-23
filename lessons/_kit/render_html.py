@@ -3,6 +3,7 @@ Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
+import fit_letter_boxes
 import grid_slides as GS
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -83,7 +84,7 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "justify-content:center;color:#c62828;font-weight:700}"
             # the Answer step fills the digits in red; the answer card goes when the boxes show the whole answer
             ".jbox .kd.ans{visibility:hidden}section:has(.answer:not([hidden])) .jbox .kd.ans{visibility:visible}"
-            ".answer.inbox{position:absolute!important;left:-9999px!important}")
+            ".answer.inbox{position:absolute!important;left:-9999px!important;right:auto!important}")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
@@ -301,7 +302,7 @@ def box_letters(v, letters):
         return (f'<rect x="{x0:.1f}" y="{y - fs * 0.8 - 5:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{fs * 0.3:.1f}" fill="#fff" '
                 f'stroke="#9aa3ad" stroke-width="2.5"/>' + m.group(0))
     out = re.sub(r'<text([^>]*)>\s*([A-D])\s*</text>', rep, v)
-    return out if found == set(letters) else None
+    return re.sub(r'<svg\b.*</svg>', lambda m: fit_letter_boxes.fit(m.group(0)), out, flags=re.S) if found == set(letters) else None
 
 
 # Check and warm-up slide text (slide content fixes, Tim, 4 Dec; handoff/slide-size-audit/REPORT.md "Content problems"):

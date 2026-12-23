@@ -362,5 +362,52 @@
    "A rectangle has 4 right angles."
   ],
   "answer": "4 right angles."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes are in the shape.",
+  "steps": [
+   "Blue part: 2 layers of 4 cubes. 2 × 4 = 8.",
+   "Yellow part: 1 layer of 4 cubes.",
+   "So 8 + 4 = 12. There are 12 cubes."
+  ],
+  "why": "We cut the shape into 2 boxes and add them. No cube is counted twice.",
+  "say": [
+   "Blue: 8 cubes.",
+   "Yellow: 4 cubes.",
+   "8 plus 4 is 12."
+  ],
+  "answer": "There are 12 cubes.",
+  "pic": {
+   "fp": "bgtexg",
+   "see": [
+    ["Look at the blue part. 1 layer has 4 cubes. There are 2 layers. 2 × 4 = ?", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = ?", "b", 28]]}],
+    ["2 × 4 = 8. The blue part has 8 cubes.", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = 8", "b", 28]]}],
+    ["Look at the yellow part. 1 layer has 4 cubes. There is only 1 layer.", {"k": "own", "marks": [["path", "M104,44 L164,44 L134,69.2 L74,69.2 Z", "r"]]}],
+    ["So add the blue cubes and the yellow cubes. Write how many cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["8 + 4 = ? cubes"]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the missing angle in the triangle.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "60 + 70 = 130.",
+   "So 180 − 130 = 50. The missing angle is 50°."
+  ],
+  "why": "60 + 70 + 50 = 180.",
+  "say": [
+   "The 3 angles make 180 degrees.",
+   "60 plus 70 is 130.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "The missing angle is 50°.",
+  "pic": {
+   "fp": "1176c4t",
+   "see": [
+    ["Look at the triangle. Two angles are 60° and 70°. The ? angle is missing.", {"k": "own", "marks": [["ring", 51, 118, 42, 27], ["ring", 164, 118, 48, 27]]}],
+    ["The 3 angles of a triangle add to 180°. Draw a bar for 180°. Mark 60° and 70°.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "180°", "parts": [[60, "60°", "o"], [70, "70°", "g"], [50, "?", "y"]]}]}]],
+    ["So take 60° and 70° away from 180°. Write the missing angle.", [{"k": "own", "marks": [], "h": 165}, {"k": "eq", "rows": ["180 − 60 − 70 = ?"]}]]
+   ]
+  }
  }
 }

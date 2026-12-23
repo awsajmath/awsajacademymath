@@ -33,18 +33,33 @@
   "goal": "We find: 12 + 12, the hours in 2 turns.",
   "steps": [
    "1 turn of the hour hand is 12 hours.",
-   "2 turns is 12 + 12.",
-   "Double 12: 10 + 10 = 20 and 2 + 2 = 4.",
-   "20 + 4 = 24.",
-   "So 12 + 12 = 24 hours."
+   "Add the tens: 10 + 10 = 20.",
+   "Add the ones: 2 + 2 = 4.",
+   "So 20 + 4 = 24. 2 turns is 24 hours."
   ],
-  "why": "Each turn is 12 hours, and 2 turns make 24 hours.",
+  "why": "Each turn is 12 hours, and 2 turns make 1 day.",
   "say": [
    "1 turn is 12 hours.",
    "12 + 12 = 24.",
    "2 turns is 24 hours."
   ],
-  "answer": "12 + 12 = 24 hours."
+  "answer": "12 + 12 = 24 hours.",
+  "pic": {
+   "fp": "1p7ewwf",
+   "make": [
+    ["Put the hour hand of a toy clock on 12.", {"k": "gk", "p": [["clk", 12, 0, {}]]}],
+    ["Turn the hour hand round 1 time. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9], "lab": "1 turn: ? hours"}]]}],
+    ["1 turn is 12 hours. Write it.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9], "lab": "1 turn: 12 hours"}]]}],
+    ["Turn it round again. How many hours is 2 turns?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 59.9], "lab": "12 hours"}], ["clk", 12, 0, {"a": [0, 59.9], "lab": "12 hours"}], {"gap": 50}], ["eq", "{b:12} + {b:12} = [?]", 34]]}]
+   ],
+   "see": [
+    ["Point to the 2 clocks. Each clock is 1 turn: 12 hours.", {"k": "own"}],
+    ["Show 12 hours for each clock. How many tens?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 1, 2, {"lab": "12"}], {"gap": 70}], ["t", "? tens", "b", 26]]}]],
+    ["There are 2 tens. Now the ones: 2 + 2 = ?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 1, 2, {"lab": "12"}], {"gap": 70}], ["t", "2 tens and ? ones", "b", 26]]}]],
+    ["2 + 2 = 4 ones.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 1, 2, {"lab": "12"}], {"gap": 70}], ["t", "2 tens and 4 ones", "b", 26]]}]],
+    ["So put the tens and ones together. Write the hours.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 1, 2, {"lab": "12"}], {"gap": 70}], ["t", "2 tens and 4 ones", "b", 26], ["eq", "{b:12} + {b:12} = [?]", 34]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: which 2 times this clock shows in 1 day.",
@@ -61,14 +76,31 @@
    "8 in the morning.",
    "8 at night."
   ],
-  "answer": "8 in the morning and 8 at night."
+  "answer": "8 in the morning and 8 at night.",
+  "pic": {
+   "fp": "1883z8l",
+   "make": [
+    ["Set a toy clock to 8 o’clock.", {"k": "gk", "p": [["clk", 8, 0, {}]]}],
+    ["Act out 8 in the morning. We go to school.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "☀️", "morning"], {"gap": 40}]]}],
+    ["Turn the hour hand round 1 time. Where does it stop?", {"k": "gk", "p": [["clk", 8, 0, {"a": [40, 99.9]}]]}],
+    ["It stops at 8 again. Act out 8 at night.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the clock. The hour hand points to a number. Read it.", {"k": "own"}],
+    ["It is 8 o’clock. Look at the 3 times.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"]}]],
+    ["8 in the morning. Does the clock show it?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [0]}]],
+    ["8 at night. Does the clock show it?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [1]}]],
+    ["12 noon. Does the hour hand point to 12?", [{"k": "own", "marks": [["ring", 82, 16, 36, 34]], "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [2]}]],
+    ["So circle the 2 times this clock shows.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the names for 12 at night and 12 in the day.",
   "steps": [
    "There are 2 twelves in a day.",
-   "12 at night has a name: midnight.",
-   "12 in the day has a name: noon.",
+   "12 at night is in the middle of the night. We sleep.",
+   "12 in the day is in the middle of the day. We eat lunch.",
    "So 12 at night is midnight. 12 in the day is noon."
   ],
   "why": "Midnight is 12 at night. Noon is 12 in the middle of the day.",
@@ -77,7 +109,22 @@
    "12 at night is midnight.",
    "12 in the day is noon."
   ],
-  "answer": "12 at night is midnight. 12 in the day is noon."
+  "answer": "12 at night is midnight. 12 in the day is noon.",
+  "pic": {
+   "fp": "1s8sgs8",
+   "make": [
+    ["Set a toy clock to 12 o’clock.", {"k": "gk", "p": [["clk", 12, 0, {}]]}],
+    ["Act out 12 at night. It is dark. We sleep.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}],
+    ["Act out 12 in the day. It is light. We eat lunch.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "day"], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the clock. Both hands point to 12.", {"k": "own"}],
+    ["12 comes 2 times in a day. There are 2 words.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["noon", "midnight"]}]],
+    ["Think of 12 at night. Which word is about night?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]],
+    ["Think of 12 in the day. We eat lunch. Which word?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 in the day is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]],
+    ["So write one word on each line.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is [?].", 28], ["eq", "12 in the day is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We decide: when a new day starts.",
@@ -96,20 +143,38 @@
   "answer": "A new day starts at b) midnight."
  },
  "wedo-1": {
-  "goal": "We find: the hours left in the day.",
+  "goal": "We find: how many hours are left in the day.",
   "steps": [
    "A day is 24 hours.",
-   "Add sleep and school: 10 + 7 = 17 hours.",
-   "Take 17 from 24: 24 − 17 = 7.",
-   "So 7 hours are left."
+   "Add sleep and school: 10 + 7 = 17.",
+   "Take the 17 hours away from 24.",
+   "So 24 − 17 = 7. 7 hours are left."
   ],
   "why": "17 hours are used, and 17 + 7 = 24.",
   "say": [
    "A day is 24 hours.",
    "10 + 7 = 17.",
-   "24 − 17 = 7 hours left."
+   "24 − 17 = 7.",
+   "7 hours are left."
   ],
-  "answer": "7 hours are left."
+  "answer": "7 hours are left.",
+  "pic": {
+   "fp": "141ko6w",
+   "make": [
+    ["Take 24 counters. 1 counter is 1 hour of the day.", {"k": "gk", "p": [["cu", [[24, "g"]], {"per": 12}]]}],
+    ["Move 10 counters for sleep.", {"k": "gk", "p": [["cu", [[10, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[14, "g"]], {"lab": "the rest of the day", "per": 14}]]}],
+    ["Move 7 counters for school. Count the green ones left.", {"k": "gk", "p": [["cu", [[10, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[7, "o"]], {"lab": "school", "per": 12}], ["cu", [[2, "g"]], {"lab": "left: 1, 2, ...", "per": 12}], ["eq", "counters left: [?]", 30]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to sleep. Point to school.", {"k": "own"}],
+    ["Put sleep and school together. 10 + 7 = ?", {"k": "own", "marks": [["path", "M6 72H237.3V138H6Z", "r"], ["path", "M241.3 72H396.0V138H241.3Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "? hours", "r", 24]], "crop": [0, 0, 568, 190]}],
+    ["10 + 7 = 17 hours.", {"k": "own", "marks": [["path", "M6 72H237.3V138H6Z", "r"], ["path", "M241.3 72H396.0V138H241.3Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "17 hours", "r", 24]], "crop": [0, 0, 568, 190]}],
+    ["Now count on from 17 to 24. First jump to 20.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "?"]]}]],
+    ["That is a jump of 3. Now jump from 20 to 24.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "?"]]}]],
+    ["That is a jump of 4. Put the 2 jumps together.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "4"]]}]],
+    ["So write how many hours are left.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: the unit for sleep at night.",
@@ -175,20 +240,38 @@
   "answer": "12 + 12 = 24 hours."
  },
  "youdo-6": {
-  "goal": "We find: how many hours are left.",
+  "goal": "We find: how many hours are left in the day.",
   "steps": [
    "A day is 24 hours.",
-   "Add sleep and school: 11 + 6 = 17 hours.",
-   "Take 17 from 24: 24 − 17 = 7.",
-   "So 7 hours are left."
+   "Add sleep and school: 11 + 6 = 17.",
+   "Take the 17 hours away from 24.",
+   "So 24 − 17 = 7. 7 hours are left."
   ],
   "why": "17 hours are used, and 17 + 7 = 24.",
   "say": [
    "A day is 24 hours.",
    "11 + 6 = 17.",
-   "24 − 17 = 7 hours left."
+   "24 − 17 = 7.",
+   "7 hours are left."
   ],
-  "answer": "7 hours are left."
+  "answer": "7 hours are left.",
+  "pic": {
+   "fp": "ud68d7",
+   "make": [
+    ["Take 24 counters. 1 counter is 1 hour of the day.", {"k": "gk", "p": [["cu", [[24, "g"]], {"per": 12}]]}],
+    ["Move 11 counters for sleep.", {"k": "gk", "p": [["cu", [[11, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[13, "g"]], {"lab": "the rest of the day", "per": 14}]]}],
+    ["Move 6 counters for school. Count the green ones left.", {"k": "gk", "p": [["cu", [[11, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[6, "o"]], {"lab": "school", "per": 12}], ["cu", [[2, "g"]], {"lab": "left: 1, 2, ...", "per": 12}], ["eq", "counters left: [?]", 30]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to sleep. Point to school.", {"k": "own"}],
+    ["Put sleep and school together. 11 + 6 = ?", {"k": "own", "marks": [["path", "M6 72H260.7V138H6Z", "r"], ["path", "M264.7 72H396.0V138H264.7Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "? hours", "r", 24]], "crop": [0, 0, 568, 190]}],
+    ["11 + 6 = 17 hours.", {"k": "own", "marks": [["path", "M6 72H260.7V138H6Z", "r"], ["path", "M264.7 72H396.0V138H264.7Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "17 hours", "r", 24]], "crop": [0, 0, 568, 190]}],
+    ["Now count on from 17 to 24. First jump to 20.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "?"]]}]],
+    ["That is a jump of 3. Now jump from 20 to 24.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "?"]]}]],
+    ["That is a jump of 4. Put the 2 jumps together.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "4"]]}]],
+    ["So write how many hours are left.", {"k": "own"}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how many hours are in 1 day.",
@@ -251,21 +334,38 @@
   "answer": "Clap 1 time takes seconds."
  },
  "youdo-4": {
-  "goal": "We find: the times at night.",
+  "goal": "We decide: which times are at night.",
   "steps": [
-   "a) 2 at night: night. Yes.",
-   "b) 2 in the day: it is day time. No.",
-   "c) Half past 10 at night: night. Yes.",
-   "d) Half past 10 in the morning: day time. No.",
+   "a) 2 at night: it is dark. Yes.",
+   "b) 2 in the day: it is light. No.",
+   "c) Half past 10 at night: it is dark. Yes.",
+   "d) Half past 10 in the morning: it is light. No.",
    "So circle a) and c)."
   ],
-  "why": "The same time comes 2 times a day: a) and c) are the night times.",
+  "why": "The same clock time comes 2 times: at night and in the day.",
   "say": [
-   "I look for night.",
    "2 at night.",
-   "Half past 10 at night."
+   "Half past 10 at night.",
+   "It is dark at night."
   ],
-  "answer": "A) 2 at night and c) half past 10 at night."
+  "answer": "The night times are a) 2 at night and c) half past 10 at night.",
+  "pic": {
+   "fp": "1h5s7my",
+   "make": [
+    ["Set a toy clock to 2 o’clock.", {"k": "gk", "p": [["clk", 2, 0, {}]]}],
+    ["Act out 2 at night. Then act out 2 in the day.", {"k": "gk", "p": [["row", ["clk", 2, 0, {}], ["em", "🌙", "night"], ["em", "☀️", "day"], {"gap": 30}]]}],
+    ["Set the clock to half past 10.", {"k": "gk", "p": [["clk", 10, 30, {}]]}],
+    ["Act out half past 10 at night. Then in the morning.", {"k": "gk", "p": [["row", ["clk", 10, 30, {}], ["em", "🌙", "night"], ["em", "☀️", "morning"], {"gap": 30}]]}]
+   ],
+   "see": [
+    ["Read the 2 clocks: 2 o’clock and half past 10.", {"k": "own"}],
+    ["a) 2 at night. Is it dark?", [{"k": "own", "marks": [["ring", 2, 1, 204, 200]], "h": 150}, {"k": "cards", "items": ["a) 2 at night", "b) 2 in the day", "c) half past 10 at night", "d) half past 10 in the morning"], "w": 2, "now": [0]}]],
+    ["b) 2 in the day. Is it dark?", [{"k": "own", "marks": [["ring", 2, 1, 204, 200]], "h": 150}, {"k": "cards", "items": ["a) 2 at night", "b) 2 in the day", "c) half past 10 at night", "d) half past 10 in the morning"], "w": 2, "now": [1]}]],
+    ["c) Half past 10 at night. Is it dark?", [{"k": "own", "marks": [["ring", 242, 1, 204, 200]], "h": 150}, {"k": "cards", "items": ["a) 2 at night", "b) 2 in the day", "c) half past 10 at night", "d) half past 10 in the morning"], "w": 2, "now": [2]}]],
+    ["d) Half past 10 in the morning. Is it dark?", [{"k": "own", "marks": [["ring", 242, 1, 204, 200]], "h": 150}, {"k": "cards", "items": ["a) 2 at night", "b) 2 in the day", "c) half past 10 at night", "d) half past 10 in the morning"], "w": 2, "now": [3]}]],
+    ["So circle all the times at night.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["a) 2 at night", "b) 2 in the day", "c) half past 10 at night", "d) half past 10 in the morning"], "w": 2}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: the unit for a school day.",
@@ -358,5 +458,29 @@
    "Moon up: night."
   ],
   "answer": "Yes, it is night when the moon is up. Circle moon up."
+ },
+ "warm-1": {
+  "goal": "We find: how many minutes are in 1 hour.",
+  "steps": [
+   "The minute hand goes all the way round in 1 hour.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "Count on 5 more to the top.",
+   "So 55 + 5 = 60. 1 hour is 60 minutes."
+  ],
+  "why": "The minute hand goes all the way round in 1 hour.",
+  "say": [
+   "All the way round.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour.",
+  "pic": {
+   "fp": "1mygdui",
+   "see": [
+    ["Look at the clock. The blue numbers count the minutes.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24]], "crop": [-14, -14, 312, 312]}],
+    ["In 1 hour the minute hand goes all the way round.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24], ["path", "M156 3A140 140 0 1 1 128 3", "r"]], "crop": [-14, -14, 312, 312]}],
+    ["Point to each blue number. Count in 5s: 5, 10, 15.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24], ["ring", 187, 24, 30, 28], ["ring", 231, 68, 30, 28], ["ring", 247, 128, 30, 28]], "crop": [-14, -14, 312, 312]}],
+    ["So count in 5s to the top. Write the minutes.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24], ["path", "M156 3A140 140 0 1 1 128 3", "r"]], "crop": [-14, -14, 312, 312]}]
+   ]
+  }
  }
 }

@@ -76,7 +76,7 @@ def rline(lo, hi, n=10, value=None, labels="all", end_boxes=False, half=True, ha
             b += jrect(X(v), y + 24, v, maxw=2 * (R - L) / n + 40)
         H = max(H, y + 66)
     if half and half_box:
-        b += jrect(X(mid), y + 28, mid, stroke=RED)
+        b += jrect(X(mid), y + 28, int(mid), stroke=RED)
         H = max(H, y + 70)
     if half and show_half_word:
         x = X(mid)

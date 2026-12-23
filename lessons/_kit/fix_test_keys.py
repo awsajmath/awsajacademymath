@@ -147,18 +147,43 @@ def note(c, t):
     return c[:-6] + row + c[-6:]
 
 
+SIZE = re.compile(r'width:([\d.]+)px;height:([\d.]+)px;$')
+
+
+def shrink(c, w, h, nw, nh):
+    """the builder drew the same picture (same shape) at another size this time: still never wider than the size that fits."""
+    def one(m):
+        x, y = float(m.group(1)), float(m.group(2))
+        return m.group(0) if abs(x / y - w / h) > .02 * w / h or x <= nw + .5 else f'width:{nw:.3f}px;height:{nh:.3f}px;'
+    return re.sub(r'width:([\d.]+)px;height:([\d.]+)px;', one, c)
+
+
 def student(c, pairs, strict=True):
     for old, new in pairs or []:
         if old in new and new in c: continue                           # already added
         if old in c: c = c.replace(old, new)
-        elif strict and new not in c: raise ValueError(f'not on the page: {old[:80]}')
+        elif SIZE.match(old) and SIZE.match(new): c = shrink(c, *map(float, SIZE.match(old).groups()), *map(float, SIZE.match(new).groups()))
+        elif strict and new not in c and not re.match(r'(width|height|font-size)\b', old): raise ValueError(f'not on the page: {old[:80]}')
     return c
+
+
+def same_pictures(s, k):
+    """a key picture drawn less than a quarter as wide as the student's (too small to see) takes the student's size."""
+    A, B = (list(re.finditer(r'(<svg data-wp[^>]*?)width:([\d.]+)px;height:([\d.]+)px;', x)) for x in (s, k))
+    if len(A) != len(B): return k
+    for a, b in reversed(list(zip(A, B))):
+        if float(b.group(2)) * 4 < float(a.group(2)):
+            k = k[:b.start()] + f'{b.group(1)}width:{a.group(2)}px;height:{a.group(3)}px;' + k[b.end():]
+            k = re.sub(r'<div class="gapb"[^>]*></div>', '', k)
+            k = re.sub(r'(<span class="ch[^"]*")>', r'\1 style="font-size:calc(20pt * var(--fs) * var(--k) * .8);min-width:0 !important;min-height:0 !important">', k)      # the ring makes a choice wider: they still fit side by side
+    return k
 
 
 def key_cell(c, e, done=False):
     if not done:                                                       # the page already has the new wording: its key too
         c = student(c, e.get('student'), False)
         c = student(c, e.get('student_key'), False)
+    else: c = student(c, [p for p in e.get('student') or [] if SIZE.match(p[0])], False)     # only the size, which the builder may have changed
     if 'mark' in e: c = mark(c, e['mark'])
     if e.get('fill'): c = fill(c, e['fill'])
     if e.get('pic'): c = pic(c, e['pic'])
@@ -174,7 +199,18 @@ def online(it, e):
         if k in o:
             if o[k] is None: it.pop(k, None)
             else: it[k] = o[k]
-    if e.get('prompt'): it['prompt'] = e['prompt']
+    if e.get('prompt'):
+        for k in ('help', 'read_aloud'):                                # new words: read aloud too
+            t = it.get(k)
+            if not t or e['prompt'] in t: continue
+            old = next((o for o in (it.get('prompt'), e.get('q')) if o and o in t), None)
+            it[k] = t.replace(old, e['prompt']) if old else re.sub(r'^Say: "[^"]*"', lambda m: f'Say: "{e["prompt"]}"', t)
+        it['prompt'] = e['prompt']
+    if e.get('say'): it['help'] = it['read_aloud'] = e['say']
+    if 'line' in e:                                                     # the answer line on the page changed
+        it['answer_line'] = e['line'] or None
+        for k in ('help', 'read_aloud'):
+            if it.get(k): it[k] = re.sub(r' Read the answer line: "[^"]*"\.', f' Read the answer line: "{e["line"].replace("___", "blank")}".' if e['line'] else '', it[k])
     if e.get('full'): it['answer_full'] = it['paper_answer'] = e['full']
 
 
@@ -187,11 +223,22 @@ def circle_all(it):
         it.update(answer='; '.join(right), accept=right, multi=True)
 
 
-def teacher_row(h, num, e):
+def say_blanks(it):
+    """rule 3: a blank in the question is read as "blank", not left out ("The is bigger than the")."""
+    p = str(it.get('prompt') or '')
+    if '___' not in p: return
+    rx = r'\s*'.join('(?:blank)?' if w == '___' else re.escape(w) + ('?' if re.fullmatch(r'\W', w) else '') for w in re.findall(r'___+|\w+|[^\w\s]', p.replace('_' * 4, '___')))
+    for k in ('help', 'read_aloud'):
+        t = it.get(k) or ''
+        if 'blank' in t or '___' in t: continue
+        it[k] = re.sub(rx + r'\.?', lambda m: p.replace('___', 'blank'), t, count=1)
+
+
+def teacher_row(h, num, e, say=None):
     """the question's row in the key's teacher table: its answer and what counts as right."""
     o = e.get('online') or {}
     typed = [a for a in o.get('accept') or [] if o.get('form') != 'paper']
-    if not (e.get('full') or typed): return h
+    if not (e.get('full') or typed or say): return h
     i = h.find('<div class="knotes"')
     if i < 0: return h
     for t in re.finditer(r'<table class="kt">.*?</table>', h[i:], re.S):
@@ -204,6 +251,9 @@ def teacher_row(h, num, e):
             if e.get('full'): put[hd.index('Answer')] = e['full']
             c = next((k for k, x in enumerate(hd) if x.startswith(('Counts as right', 'Accepted forms'))), None)
             if c is not None and typed: put[c] = ('all of: ' if o.get('multi') else '') + ' · '.join(typed[:4])
+            if say:
+                k = hd.index('Read aloud') if 'Read aloud' in hd else -1        # new words: the teacher reads the new ones
+                if 0 <= k < len(td) and plain(td[k].group(2)) != say: row = row[:td[k].start(2)] + H.escape(say) + row[td[k].end(2):]; td = list(re.finditer(r'(<td\b[^>]*>)(.*?)(</td>)', row, re.S))
             for k in sorted(put, reverse=True):
                 if k < len(td): m = td[k]; row = row[:m.start()] + m.group(1) + H.escape(str(put[k]), quote=False) + m.group(3) + row[m.end():]
             a = i + t.start() + r.start()
@@ -237,24 +287,31 @@ def fix_dir(d, table, write=True, log=print):
         g, h = (open(p, encoding='utf-8').read() for p in (bf, kf)); g0, h0 = g, h
         cg, ch = cells(g), cells(h)
         if len(cg) != len(ch): raise ValueError(f'{kf}: {len(ch)} questions, the student page has {len(cg)}')
+        for (a, z), (ka, kz) in list(zip(cg, ch))[::-1]: h = h[:ka] + same_pictures(g[a:z], h[ka:kz]) + h[kz:]
+        ch = cells(h)
         if len(cg) > len(its): its = p1 + its
-        for it in its: circle_all(it)
+        for it in its: circle_all(it); say_blanks(it)
         rows = []
         for n in range(len(cg) - 1, -1, -1):
             (a, z), (ka, kz) = cg[n], ch[n]; c = g[a:z]; e = table.get(sig(c))
-            if e is None: h = h[:ka] + points(h[ka:kz]) + h[kz:]; continue
+            if e is None:
+                h = h[:ka] + points(h[ka:kz]) + h[kz:]
+                if n < len(its) and '___' in str(its[n].get('prompt')): rows.append((number(c), {}, its[n].get('read_aloud')))
+                continue
             try:
                 g = g[:a] + student(c, e.get('student')) + g[z:]
                 h = h[:ka] + key_cell(h[ka:kz], e, sig(c) == e.get('sig_now')) + h[kz:]
             except ValueError as x: raise ValueError(f'{os.path.basename(d)}/{base} question {number(c)}: {x}')
             if n < len(its): online(its[n], e)
-            rows.append((number(c), e))
-        for num, e in rows: h = teacher_row(h, num, e)
+            new = 'line' in e or e.get('prompt') or n < len(its) and '___' in str(its[n].get('prompt'))
+            rows.append((number(c), e, its[n].get('read_aloud') if new and n < len(its) else None))
+        for num, e, say in rows: h = teacher_row(h, num, e, say)
         places = SW.get((os.path.basename(d), base))
         if places:                                                     # questions above the grade: another one in their place (swap_questions.py)
             tg = J.get('grade') or (re.search(r'-(pk|k|g\d)$', os.path.basename(d)) or re.search(r'^(pk|k|g\d)-', os.path.basename(d)) or ['', ''])[1]
             g, h, ids = S.swap_form(g, h, its, places, os.path.basename(d), tg)
             swapped += ids
+        h = re.sub(r'(<span class="mixw">\d+</span>)(?=\d)', r'\1&nbsp;', h)                                       # "1 5/7" on the key, not "15/7"
         if 'class="pick kc"' in h and '.pick.kc' not in h: h = h.replace('</head>', PICK_CSS + '</head>', 1)   # the ring was in the page, not drawn
         for p, t, t0 in ((bf, g, g0), (kf, h, h0)):
             if t != t0:
@@ -266,7 +323,7 @@ def fix_dir(d, table, write=True, log=print):
             m = re.match(r'\{\n( +)', s)
             open(jf, 'w', encoding='utf-8').write(json.dumps(J, ensure_ascii=False, indent=len(m.group(1)) if m else None,
                                                              separators=None if m or '": ' in s[:200] else (',', ':')) + ('\n' if s.endswith('\n') else ''))
-    if swapped and write: SWAPPED.setdefault(d, set()).update(swapped)
+    if swapped and write: SWAPPED.setdefault(os.path.abspath(d), set()).update(swapped)
     return changed
 
 

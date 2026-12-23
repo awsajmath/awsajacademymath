@@ -219,12 +219,12 @@ def count_dots(s):
 def layers(k, s=26, fs=22):
     """A cube k × k × k shown as its k layers side by side: each layer is a k × k grid of squares (data-sq)."""
     gw = k * s
-    gap = 26
-    W = 8 + k * gw + (k - 1) * gap
+    gap = max(26, 3.9 * fs - gw)                  # room for "layer 1" under each layer
+    W = 8 + k * gw + k * gap
     H = 8 + gw + fs + 14
     b = ''
     for L in range(k):
-        x0 = 4 + L * (gw + gap)
+        x0 = 4 + gap / 2 + L * (gw + gap)
         b += f'<g data-layer="{L}">'
         for i in range(k):
             for j in range(k):
@@ -242,12 +242,13 @@ def growing(first, add, steps=3, s=20, fs=22):
     """A growing pattern: step 1 is a row of `first` squares; each step adds a row of `add` squares (orange) under the
     shape before. Each step is a <g data-step="i"> of squares (data-sq), labeled Step 1, Step 2 ..."""
     wmax = max(first, add) * s
-    gap = 30
-    W = 8 + steps * wmax + (steps - 1) * gap
+    gap = max(30, 3.9 * fs - wmax)                # room for "Step 1" under each shape
+    side = max(0, 3.9 * fs - wmax) / 2
+    W = 8 + steps * wmax + (steps - 1) * gap + 2 * side
     H = 8 + steps * s + fs + 14
     b = ''
     for st in range(steps):
-        x0 = 4 + st * (wmax + gap)
+        x0 = 4 + side + st * (wmax + gap)
         b += f'<g data-step="{st + 1}">'
         rows_ = [first] + [add] * st
         for r, n in enumerate(rows_):
@@ -332,7 +333,7 @@ def times_bars(names, base, k, ask, fs=26):
     """Times as many. names = (small, big). The small bar is 1 part (base). ask='total': the big bar is k parts each
     labeled base, with '?' for the total; ask='k': the big bar is one bar labeled with its total, split by dashed lines
     into parts the size of the small bar. Parts carry data-seg; labels data-base and data-total."""
-    lw = max(len(n) for n in names) * fs * .56 + 16
+    lw = max(len(n) for n in names) * fs * .68 + 16
     u = min(64, 300 / k)
     h = 48
     W = lw + k * u + 70

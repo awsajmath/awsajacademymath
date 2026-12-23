@@ -189,79 +189,9 @@
   "pic": {
    "fp": "1rze5s8",
    "see": [
-    [
-     "Find 3 °C on the thermometer.",
-     {
-      "k": "line",
-      "lo": -5,
-      "hi": 5,
-      "step": 1,
-      "vert": true,
-      "pts": [
-       [
-        3,
-        "start",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Colder means go down. Go down 3 first. You are at 0.",
-     {
-      "k": "line",
-      "lo": -5,
-      "hi": 5,
-      "step": 1,
-      "vert": true,
-      "pts": [
-       [
-        3,
-        "start",
-        "r"
-       ]
-      ],
-      "jumps": [
-       [
-        3,
-        0,
-        "3 down"
-       ]
-      ]
-     }
-    ],
-    [
-     "So go down 2 more, because 5 is 3 and 2. Write the number you land on.",
-     {
-      "k": "line",
-      "lo": -5,
-      "hi": 5,
-      "step": 1,
-      "vert": true,
-      "pts": [
-       [
-        3,
-        "start",
-        "r"
-       ]
-      ],
-      "jumps": [
-       [
-        3,
-        0,
-        "3 down"
-       ],
-       [
-        0,
-        -2,
-        "2 down"
-       ]
-      ],
-      "ask": [
-       -2
-      ]
-     }
-    ]
+    ["Find 3 °C on the thermometer.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "vert": true, "pts": [[3, "start", "r"]]}],
+    ["Colder means go down. Go down 3 first. You are at 0.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 0, "3 down"]]}],
+    ["So go down 2 more, because 5 is 3 and 2. Write the number you land on.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 0, "3 down"], [0, -2, "2 down"]], "ask": [-2]}]
    ]
   }
  },
@@ -282,86 +212,9 @@
   "pic": {
    "fp": "ifk3aq",
    "see": [
-    [
-     "Draw the triangle. Write 70° and 50°. The third angle is missing.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          8,
-          0
-         ],
-         [
-          2.4203,
-          6.6497
-         ]
-        ],
-        "ang": [
-         "70°",
-         "50°",
-         "?"
-        ],
-        "c": "y"
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 3 corners together. They make a straight line: 180°.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        70,
-        "70°"
-       ],
-       [
-        50,
-        "50°"
-       ],
-       [
-        60,
-        "?"
-       ]
-      ],
-      "turn": 180
-     }
-    ],
-    [
-     "So add 70 and 50. Take that away from 180. Write the third angle.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          70,
-          "70°",
-          "o"
-         ],
-         [
-          50,
-          "50°",
-          "g"
-         ],
-         [
-          60,
-          "?",
-          "",
-          "d"
-         ]
-        ],
-        "top": "180°"
-       }
-      ]
-     }
-    ]
+    ["Draw the triangle. Write 70° and 50°. The third angle is missing.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [2.4203, 6.6497]], "ang": ["70°", "50°", "?"], "c": "y"}]}],
+    ["Put the 3 corners together. They make a straight line: 180°.", {"k": "angle", "parts": [[70, "70°"], [50, "50°"], [60, "?"]], "turn": 180}],
+    ["So add 70 and 50. Take that away from 180. Write the third angle.", {"k": "bar", "rows": [{"parts": [[70, "70°", "o"], [50, "50°", "g"], [60, "?", "", "d"]], "top": "180°"}]}]
    ]
   }
  },
@@ -382,89 +235,9 @@
   "pic": {
    "fp": "10danlr",
    "see": [
-    [
-     "Draw a bar for 20. Cut it into 4 equal parts. 1 fourth is 20 ÷ 4 = 5.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "5",
-         "o"
-        ],
-        "top": "20",
-        "under": [
-         [
-          0,
-          0,
-          "1/4"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "3 fourths is 3 parts. Color 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "5",
-         "o"
-        ],
-        "top": "20",
-        "under": [
-         [
-          0,
-          2,
-          "3/4"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much 3 parts of 5 are.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "n": [
-          4,
-          5,
-          "5",
-          "o"
-         ],
-         "top": "20",
-         "under": [
-          [
-           0,
-           2,
-           "3/4"
-          ]
-         ],
-         "shade": 3
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3 × 5 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw a bar for 20. Cut it into 4 equal parts. 1 fourth is 20 ÷ 4 = 5.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "top": "20", "under": [[0, 0, "1/4"]], "shade": 1}]}],
+    ["3 fourths is 3 parts. Color 3 parts.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "top": "20", "under": [[0, 2, "3/4"]], "shade": 3}]}],
+    ["So write how much 3 parts of 5 are.", [{"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "top": "20", "under": [[0, 2, "3/4"]], "shade": 3}]}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
    ]
   }
  },
@@ -486,187 +259,17 @@
   "pic": {
    "fp": "pltiad",
    "make": [
-    [
-     "Put down 1 red counter for the apple. Put 3 blue counters under it for the oranges.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 1,
-      "as": "dot",
-      "rcuts": [
-       1
-      ]
-     }
-    ],
-    [
-     "Make 1 more group the same. 2 apples go with 6 oranges.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 2,
-      "as": "dot",
-      "rcuts": [
-       1
-      ]
-     }
-    ],
-    [
-     "Make groups until you have 10 apples. Every apple has 3 oranges under it.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 10,
-      "as": "dot",
-      "rcuts": [
-       1
-      ],
-      "top": "10 apples"
-     }
-    ],
-    [
-     "Count the blue counters. Is it 13?",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 10,
-       "as": "dot",
-       "rcuts": [
-        1
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 apples, ? oranges"
-       ]
-      }
-     ]
-    ]
+    ["Put down 1 red counter for the apple. Put 3 blue counters under it for the oranges.", {"k": "arr", "r": 4, "c": 1, "as": "dot", "rcuts": [1]}],
+    ["Make 1 more group the same. 2 apples go with 6 oranges.", {"k": "arr", "r": 4, "c": 2, "as": "dot", "rcuts": [1]}],
+    ["Make groups until you have 10 apples. Every apple has 3 oranges under it.", {"k": "arr", "r": 4, "c": 10, "as": "dot", "rcuts": [1], "top": "10 apples"}],
+    ["Count the blue counters. Is it 13?", [{"k": "arr", "r": 4, "c": 10, "as": "dot", "rcuts": [1]}, {"k": "eq", "rows": ["10 apples, ? oranges"]}]]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 1 apple, 3 oranges, 10 apples and 13 oranges.",
-     {
-      "k": "story",
-      "nums": [
-       "1 apple",
-       "3 oranges",
-       "10 apples",
-       "13 oranges"
-      ],
-      "q": "Do 10 apples mean 13 oranges?"
-     }
-    ],
-    [
-     "Make a table. 1 apple goes with 3 oranges.",
-     {
-      "k": "tab",
-      "head": [
-       "apples",
-       "oranges"
-      ],
-      "rows": [
-       [
-        "1",
-        "3"
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "2 apples go with 2 groups of 3 oranges: 6. We multiply. We do not add.",
-     {
-      "k": "tab",
-      "head": [
-       "apples",
-       "oranges"
-      ],
-      "rows": [
-       [
-        "1",
-        "3"
-       ],
-       [
-        "2",
-        "6"
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "10 apples is 10 groups. Multiply the 1 by 10. Do the same to the 3.",
-     {
-      "k": "tab",
-      "head": [
-       "apples",
-       "oranges"
-      ],
-      "rows": [
-       [
-        "1",
-        "3"
-       ],
-       [
-        "10",
-        ""
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the oranges for 10 apples. Is it 13? Circle True or False.",
-     {
-      "k": "tab",
-      "head": [
-       "apples",
-       "oranges"
-      ],
-      "rows": [
-       [
-        "1",
-        "3"
-       ],
-       [
-        "10",
-        "?"
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 1 apple, 3 oranges, 10 apples and 13 oranges.", {"k": "story", "nums": ["1 apple", "3 oranges", "10 apples", "13 oranges"], "q": "Do 10 apples mean 13 oranges?"}],
+    ["Make a table. 1 apple goes with 3 oranges.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"]], "hr": [0]}],
+    ["2 apples go with 2 groups of 3 oranges: 6. We multiply. We do not add.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"], ["2", "6"]], "hr": [1], "side": [[0, 1, "× 2"]]}],
+    ["10 apples is 10 groups. Multiply the 1 by 10. Do the same to the 3.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"], ["10", ""]], "hr": [1], "side": [[0, 1, "× 10"]]}],
+    ["So write the oranges for 10 apples. Is it 13? Circle True or False.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"], ["10", "?"]], "hr": [1], "side": [[0, 1, "× 10"]]}]
    ]
   }
  },
@@ -687,193 +290,16 @@
   "pic": {
    "fp": "1vyqsad",
    "make": [
-    [
-     "Make 1 group: 2 red counters and 3 blue counters. That is 2 : 3.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 1,
-      "as": "dot",
-      "rcuts": [
-       2
-      ]
-     }
-    ],
-    [
-     "Make 1 more group the same. The ratio is still 2 red for every 3 blue.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 2,
-      "as": "dot",
-      "rcuts": [
-       2
-      ]
-     }
-    ],
-    [
-     "Count all the red. Count all the blue. Find your 2 numbers on the cards.",
-     [
-      {
-       "k": "arr",
-       "r": 5,
-       "c": 2,
-       "as": "dot",
-       "rcuts": [
-        2
-       ],
-       "side": "? : ?"
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 4 : 5",
-        "b) 4 : 6",
-        "c) 3 : 4",
-        "d) 12 : 13"
-       ]
-      }
-     ]
-    ]
+    ["Make 1 group: 2 red counters and 3 blue counters. That is 2 : 3.", {"k": "arr", "r": 5, "c": 1, "as": "dot", "rcuts": [2]}],
+    ["Make 1 more group the same. The ratio is still 2 red for every 3 blue.", {"k": "arr", "r": 5, "c": 2, "as": "dot", "rcuts": [2]}],
+    ["Count all the red. Count all the blue. Find your 2 numbers on the cards.", [{"k": "arr", "r": 5, "c": 2, "as": "dot", "rcuts": [2], "side": "? : ?"}, {"k": "cards", "items": ["a) 4 : 5", "b) 4 : 6", "c) 3 : 4", "d) 12 : 13"]}]]
    ],
    "see": [
-    [
-     "Make a table. 2 red go with 3 blue.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "Make 2 groups. Multiply the 2 and the 3 by the same number.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ],
-       [
-        "4",
-        "?"
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 3 : 4. It is 1 group and 1 red, 1 blue more. The extra part is not a full group.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 1,
-      "t": [
-       "2 red, 3 blue",
-       "1 red, 1 blue"
-      ],
-      "as": "txt",
-      "names": [
-       "1 group",
-       "not a group"
-      ]
-     }
-    ],
-    [
-     "Look at 12 : 13. 12 red is 6 groups of 2. 6 groups of 3 blue is 18, not 13.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ],
-       [
-        "12",
-        "18"
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 6"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the blue for 4 red. Circle the ratio that matches.",
-     [
-      {
-       "k": "tab",
-       "head": [
-        "red",
-        "blue"
-       ],
-       "rows": [
-        [
-         "2",
-         "3"
-        ],
-        [
-         "4",
-         "?"
-        ]
-       ],
-       "hr": [
-        1
-       ],
-       "side": [
-        [
-         0,
-         1,
-         "× 2"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 4 : 5",
-        "b) 4 : 6",
-        "c) 3 : 4",
-        "d) 12 : 13"
-       ]
-      }
-     ]
-    ]
+    ["Make a table. 2 red go with 3 blue.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"]], "hr": [0]}],
+    ["Make 2 groups. Multiply the 2 and the 3 by the same number.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}],
+    ["Look at 3 : 4. It is 1 group and 1 red, 1 blue more. The extra part is not a full group.", {"k": "grp", "n": 2, "each": 1, "t": ["2 red, 3 blue", "1 red, 1 blue"], "as": "txt", "names": ["1 group", "not a group"]}],
+    ["Look at 12 : 13. 12 red is 6 groups of 2. 6 groups of 3 blue is 18, not 13.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["12", "18"]], "hr": [1], "side": [[0, 1, "× 6"]]}],
+    ["So write the blue for 4 red. Circle the ratio that matches.", [{"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "cards", "items": ["a) 4 : 5", "b) 4 : 6", "c) 3 : 4", "d) 12 : 13"]}]]
    ]
   }
  },
@@ -896,245 +322,17 @@
   "pic": {
    "fp": "kwa6ow",
    "make": [
-    [
-     "Make 1 group: 1 red counter and 4 blue counters. That is 1 : 4.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 1,
-      "as": "dot",
-      "rcuts": [
-       1
-      ]
-     }
-    ],
-    [
-     "Make 2 groups. Count the red and the blue. Look at the card 2 : 8.",
-     [
-      {
-       "k": "arr",
-       "r": 5,
-       "c": 2,
-       "as": "dot",
-       "rcuts": [
-        1
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "2 : 8",
-        "5 : 20",
-        "3 : 7",
-        "10 : 40"
-       ],
-       "now": [
-        0
-       ]
-      }
-     ]
-    ],
-    [
-     "Make 3 groups. Count the blue. Is it 7?",
-     [
-      {
-       "k": "arr",
-       "r": 5,
-       "c": 3,
-       "as": "dot",
-       "rcuts": [
-        1
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "2 : 8",
-        "5 : 20",
-        "3 : 7",
-        "10 : 40"
-       ],
-       "now": [
-        2
-       ]
-      }
-     ]
-    ],
-    [
-     "Make 5 groups, then 10 groups. Count the red and the blue. Look at the last cards.",
-     [
-      {
-       "k": "arr",
-       "r": 5,
-       "c": 10,
-       "as": "dot",
-       "rcuts": [
-        1
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "2 : 8",
-        "5 : 20",
-        "3 : 7",
-        "10 : 40"
-       ],
-       "now": [
-        1,
-        3
-       ]
-      }
-     ]
-    ]
+    ["Make 1 group: 1 red counter and 4 blue counters. That is 1 : 4.", {"k": "arr", "r": 5, "c": 1, "as": "dot", "rcuts": [1]}],
+    ["Make 2 groups. Count the red and the blue. Look at the card 2 : 8.", [{"k": "arr", "r": 5, "c": 2, "as": "dot", "rcuts": [1]}, {"k": "cards", "items": ["2 : 8", "5 : 20", "3 : 7", "10 : 40"], "now": [0]}]],
+    ["Make 3 groups. Count the blue. Is it 7?", [{"k": "arr", "r": 5, "c": 3, "as": "dot", "rcuts": [1]}, {"k": "cards", "items": ["2 : 8", "5 : 20", "3 : 7", "10 : 40"], "now": [2]}]],
+    ["Make 5 groups, then 10 groups. Count the red and the blue. Look at the last cards.", [{"k": "arr", "r": 5, "c": 10, "as": "dot", "rcuts": [1]}, {"k": "cards", "items": ["2 : 8", "5 : 20", "3 : 7", "10 : 40"], "now": [1, 3]}]]
    ],
    "see": [
-    [
-     "In 1 : 4, the second number is 4 times the first number.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "1",
-          "r"
-         ]
-        ]
-       },
-       {
-        "n": [
-         4,
-         1,
-         "1",
-         "b"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at 2 : 8 and 5 : 20. Multiply the first number by 4. Do you get the second number?",
-     {
-      "k": "tab",
-      "head": [
-       "first",
-       "first × 4",
-       "card"
-      ],
-      "rows": [
-       [
-        "2",
-        "2 × 4 = 8",
-        "2 : 8"
-       ],
-       [
-        "5",
-        "5 × 4 = 20",
-        "5 : 20"
-       ],
-       [
-        "3",
-        "",
-        "3 : 7"
-       ],
-       [
-        "10",
-        "",
-        "10 : 40"
-       ]
-      ],
-      "hr": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Look at 3 : 7. 3 × 4 = 12. The card has 7.",
-     {
-      "k": "tab",
-      "head": [
-       "first",
-       "first × 4",
-       "card"
-      ],
-      "rows": [
-       [
-        "2",
-        "2 × 4 = 8",
-        "2 : 8"
-       ],
-       [
-        "5",
-        "5 × 4 = 20",
-        "5 : 20"
-       ],
-       [
-        "3",
-        "3 × 4 = 12",
-        "3 : 7"
-       ],
-       [
-        "10",
-        "",
-        "10 : 40"
-       ]
-      ],
-      "hr": [
-       2
-      ]
-     }
-    ],
-    [
-     "Look at 10 : 40. 10 × 4 = 40.",
-     {
-      "k": "tab",
-      "head": [
-       "first",
-       "first × 4",
-       "card"
-      ],
-      "rows": [
-       [
-        "2",
-        "2 × 4 = 8",
-        "2 : 8"
-       ],
-       [
-        "5",
-        "5 × 4 = 20",
-        "5 : 20"
-       ],
-       [
-        "3",
-        "3 × 4 = 12",
-        "3 : 7"
-       ],
-       [
-        "10",
-        "10 × 4 = 40",
-        "10 : 40"
-       ]
-      ],
-      "hr": [
-       3
-      ]
-     }
-    ],
-    [
-     "So circle every ratio with a second number that is 4 times the first.",
-     {
-      "k": "cards",
-      "items": [
-       "2 : 8",
-       "5 : 20",
-       "3 : 7",
-       "10 : 40"
-      ]
-     }
-    ]
+    ["In 1 : 4, the second number is 4 times the first number.", {"k": "bar", "rows": [{"parts": [[1, "1", "r"]]}, {"n": [4, 1, "1", "b"]}]}],
+    ["Look at 2 : 8 and 5 : 20. Multiply the first number by 4. Do you get the second number?", {"k": "tab", "head": ["first", "first × 4", "card"], "rows": [["2", "2 × 4 = 8", "2 : 8"], ["5", "5 × 4 = 20", "5 : 20"], ["3", "", "3 : 7"], ["10", "", "10 : 40"]], "hr": [0, 1]}],
+    ["Look at 3 : 7. 3 × 4 = 12. The card has 7.", {"k": "tab", "head": ["first", "first × 4", "card"], "rows": [["2", "2 × 4 = 8", "2 : 8"], ["5", "5 × 4 = 20", "5 : 20"], ["3", "3 × 4 = 12", "3 : 7"], ["10", "", "10 : 40"]], "hr": [2]}],
+    ["Look at 10 : 40. 10 × 4 = 40.", {"k": "tab", "head": ["first", "first × 4", "card"], "rows": [["2", "2 × 4 = 8", "2 : 8"], ["5", "5 × 4 = 20", "5 : 20"], ["3", "3 × 4 = 12", "3 : 7"], ["10", "10 × 4 = 40", "10 : 40"]], "hr": [3]}],
+    ["So circle every ratio with a second number that is 4 times the first.", {"k": "cards", "items": ["2 : 8", "5 : 20", "3 : 7", "10 : 40"]}]
    ]
   }
  },
@@ -1156,185 +354,193 @@
   "pic": {
    "fp": "p3smsg",
    "make": [
-    [
-     "Make 1 group: 2 red counters and 3 blue counters. That is 2 : 3.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 1,
-      "as": "dot",
-      "rcuts": [
-       2
-      ]
-     }
-    ],
-    [
-     "Make 1 more group the same. Every group has 2 red and 3 blue.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 2,
-      "as": "dot",
-      "rcuts": [
-       2
-      ]
-     }
-    ],
-    [
-     "Now do what Wafa says. Start with 2 : 3. Add 3 red and 3 blue.",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5,
-       "as": "dot",
-       "c1": "r"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 6,
-       "as": "dot",
-       "c1": "b"
-      }
-     ]
-    ],
-    [
-     "Make groups of 2 red and 3 blue. 1 red is left with no blue. Is it the same ratio?",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 1,
-      "t": [
-       "2 red, 3 blue",
-       "2 red, 3 blue",
-       "1 red, 0 blue"
-      ],
-      "as": "txt",
-      "names": [
-       "1 group",
-       "1 group",
-       "not a group"
-      ]
-     }
-    ]
+    ["Make 1 group: 2 red counters and 3 blue counters. That is 2 : 3.", {"k": "arr", "r": 5, "c": 1, "as": "dot", "rcuts": [2]}],
+    ["Make 1 more group the same. Every group has 2 red and 3 blue.", {"k": "arr", "r": 5, "c": 2, "as": "dot", "rcuts": [2]}],
+    ["Now do what Wafa says. Start with 2 : 3. Add 3 red and 3 blue.", [{"k": "arr", "r": 1, "c": 5, "as": "dot", "c1": "r"}, {"k": "arr", "r": 1, "c": 6, "as": "dot", "c1": "b"}]],
+    ["Make groups of 2 red and 3 blue. 1 red is left with no blue. Is it the same ratio?", {"k": "grp", "n": 3, "each": 1, "t": ["2 red, 3 blue", "2 red, 3 blue", "1 red, 0 blue"], "as": "txt", "names": ["1 group", "1 group", "not a group"]}]
    ],
    "see": [
-    [
-     "Make a table for 2 : 3. For every 2 red there are 3 blue.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "Make 2 groups: 4 red and 6 blue. This is the same ratio.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ],
-       [
-        "4",
-        "6"
-       ]
-      ],
-      "hr": [
-       1
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Wafa adds 3 to both: 5 red and 6 blue. But 6 blue go with 4 red, not 5.",
-     {
-      "k": "tab",
-      "head": [
-       "red",
-       "blue"
-      ],
-      "rows": [
-       [
-        "2",
-        "3"
-       ],
-       [
-        "4",
-        "6"
-       ],
-       [
-        "5",
-        "6"
-       ]
-      ],
-      "hr": [
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "So decide if 5 : 6 is the same as 2 : 3. Write what you do to both numbers.",
-     [
-      {
-       "k": "tab",
-       "head": [
-        "red",
-        "blue"
-       ],
-       "rows": [
-        [
-         "2",
-         "3"
-        ],
-        [
-         "4",
-         "6"
-        ]
-       ],
-       "hr": [
-        1
-       ],
-       "side": [
-        [
-         0,
-         1,
-         "× 2"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "To keep a ratio the same, I ? both."
-       ]
-      }
-     ]
-    ]
+    ["Make a table for 2 : 3. For every 2 red there are 3 blue.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"]], "hr": [0]}],
+    ["Make 2 groups: 4 red and 6 blue. This is the same ratio.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "6"]], "hr": [1], "side": [[0, 1, "× 2"]]}],
+    ["Wafa adds 3 to both: 5 red and 6 blue. But 6 blue go with 4 red, not 5.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "6"], ["5", "6"]], "hr": [1, 2]}],
+    ["So decide if 5 : 6 is the same as 2 : 3. Write what you do to both numbers.", [{"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "6"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "eq", "rows": ["To keep a ratio the same, I ? both."]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many blue beads for every 2 red beads.",
+  "steps": [
+   "Count the red beads. There are 2.",
+   "Count the blue beads in the same group.",
+   "So for every 2 red beads there are 3 blue beads."
+  ],
+  "why": "“For every” tells us what is in 1 group.",
+  "say": [
+   "2 red beads in the group.",
+   "3 blue beads in the group.",
+   "For every 2 red, 3 blue."
+  ],
+  "answer": "For every 2 red beads there are 3 blue beads.",
+  "pic": {
+   "fp": "179zkr6",
+   "see": [
+    ["Look at the beads. They are 1 group. How many beads are red?", {"k": "own", "marks": [["path", "M11,10 H90 V52 H11 Z", "n"]]}],
+    ["There are 2 red beads. Now look at the blue beads.", [{"k": "own", "marks": [["path", "M91,10 H211 V52 H91 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["2 red : ? blue"]}]],
+    ["So count the blue beads. Finish the sentence: For every 2 red beads, there are ? blue beads.", [{"k": "own", "marks": [["path", "M91,10 H211 V52 H91 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["2 red : ? blue"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many oranges go with 6 apples.",
+  "steps": [
+   "1 apple goes with 3 oranges.",
+   "From 1 to 6 apples: 1 × 6 = 6.",
+   "Do the same to the oranges.",
+   "So 3 × 6 = 18. There are 18 oranges."
+  ],
+  "why": "Each group is the same, so we multiply both numbers by the same number.",
+  "say": [
+   "1 apple, 3 oranges.",
+   "Multiply both by 6.",
+   "3 times 6 is 18."
+  ],
+  "answer": "There are 18 oranges.",
+  "pic": {
+   "fp": "tc5epk",
+   "make": [
+    ["Make 1 group. Put 3 cubes for the oranges next to 1 apple card.", {"k": "grp", "n": 1, "each": 3, "as": "cube", "c": "o", "names": ["1 apple"]}],
+    ["The table has 6 apples. Put out 6 apple cards. Put 3 cubes on the first 2 cards.", {"k": "grp", "n": 6, "each": 3, "as": "cube", "c": "o", "names": "1 apple", "done": 2}],
+    ["Now fill the other cards. 6 groups of 3. How many oranges will there be?", [{"k": "grp", "n": 6, "each": 3, "as": "cube", "c": "o", "names": "1 apple", "done": 2}, {"k": "eq", "rows": ["3 × 6 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the table. For every 1 apple there are 3 oranges.", {"k": "own", "marks": [["path", "M100,68 H380 V132 H100 Z", "r"]]}],
+    ["Go down from 1 apple to 6 apples. What do we multiply by? Follow the arrow.", {"k": "own", "marks": [["path", "M-14,98 H94 V170 H-14 Z", "r"]], "crop": [-20, 0, 520, 200]}],
+    ["1 × 6 = 6. We must do the same to the oranges. Draw 6 groups of 3.", [{"k": "own", "marks": [["path", "M386,98 H494 V170 H386 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "bar", "rows": [{"n": [6, 3, "3", "o"], "top": "?", "lab": "oranges"}]}]],
+    ["So work out 3 × 6. Write the number of oranges in the empty box.", [{"k": "own", "marks": [["path", "M240,132 H380 V196 H240 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "eq", "rows": ["3 × 6 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many students go with 4 teachers.",
+  "steps": [
+   "1 teacher goes with 5 students.",
+   "From 1 to 4 teachers: 1 × 4 = 4.",
+   "Do the same to the students.",
+   "So 5 × 4 = 20. There are 20 students."
+  ],
+  "why": "Each group is the same, so we multiply both numbers by the same number.",
+  "say": [
+   "1 teacher, 5 students.",
+   "Multiply both by 4.",
+   "5 times 4 is 20."
+  ],
+  "answer": "There are 20 students.",
+  "pic": {
+   "fp": "1x54dp9",
+   "make": [
+    ["Make 1 group. Put 5 cubes for the students next to 1 teacher card.", {"k": "grp", "n": 1, "each": 5, "as": "cube", "c": "g", "names": ["1 teacher"]}],
+    ["The table has 4 teachers. Put out 4 teacher cards. Put 5 cubes on the first 2 cards.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "g", "names": "1 teacher", "done": 2}],
+    ["Now fill the other cards. 4 groups of 5. How many students will there be?", [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "g", "names": "1 teacher", "done": 2}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the table. For every 1 teacher there are 5 students.", {"k": "own", "marks": [["path", "M100,68 H380 V132 H100 Z", "r"]]}],
+    ["Go down from 1 teacher to 4 teachers. What do we multiply by? Follow the arrow.", {"k": "own", "marks": [["path", "M-14,98 H94 V170 H-14 Z", "r"]], "crop": [-20, 0, 520, 200]}],
+    ["1 × 4 = 4. We must do the same to the students. Draw 4 groups of 5.", [{"k": "own", "marks": [["path", "M386,98 H494 V170 H386 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "bar", "rows": [{"n": [4, 5, "5", "g"], "top": "?", "lab": "students"}]}]],
+    ["So work out 5 × 4. Write the number of students in the empty box.", [{"k": "own", "marks": [["path", "M240,132 H380 V196 H240 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many red beads and blue beads there are.",
+  "steps": [
+   "Each group has 2 red beads and 1 blue bead. There are 4 groups.",
+   "Red: 2 × 4 = 8.",
+   "So blue is 1 × 4 = 4. There are 8 red beads and 4 blue beads."
+  ],
+  "why": "Each group is the same, so we multiply red and blue by the number of groups.",
+  "say": [
+   "There are 4 groups.",
+   "Red: 2 times 4 is 8.",
+   "Blue: 1 times 4 is 4."
+  ],
+  "answer": "There are 8 red beads and 4 blue beads.",
+  "pic": {
+   "fp": "cohc6u",
+   "make": [
+    ["Make 1 group the same as the card: 2 red counters and 1 blue counter.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "b"]], {"per": 11}]]}],
+    ["Look at the card. How many groups do you need?", [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["cu", [[2, "r"], [1, "b"]], {"per": 11}]]}]],
+    ["There are 4 groups. Put 2 red counters in each of 4 cups. How many red counters?", [{"k": "grp", "n": 4, "each": 2, "names": "2 red", "done": 2}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["Now put 1 blue counter in each of 4 cups. How many blue counters?", [{"k": "grp", "n": 4, "each": 1, "names": "1 blue", "done": 2, "c": "b"}, {"k": "eq", "rows": ["1 × 4 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the beads. Each ring is 1 group: 2 red beads and 1 blue bead. How many groups?", {"k": "own", "marks": []}],
+    ["There are 4 groups. Look at the red beads. Draw 4 groups of 2.", [{"k": "own", "marks": [["path", "M11,10 H91 V52 H11 Z", "n"], ["path", "M11,90 H91 V132 H11 Z", "n"], ["path", "M171,10 H251 V52 H171 Z", "n"], ["path", "M171,90 H251 V132 H171 Z", "n"]], "h": 170}, {"k": "bar", "rows": [{"n": [4, 2, "2", "r"], "top": "?", "lab": "red"}]}]],
+    ["Look at the blue beads. Draw 4 groups of 1.", [{"k": "own", "marks": [["path", "M91,10 H131 V52 H91 Z", "n"], ["path", "M91,90 H131 V132 H91 Z", "n"], ["path", "M251,10 H291 V52 H251 Z", "n"], ["path", "M251,90 H291 V132 H251 Z", "n"]], "h": 170}, {"k": "bar", "rows": [{"n": [4, 2, "2", "r"], "top": "?", "lab": "red"}, {"n": [4, 1, "1", "b"], "top": "?", "lab": "blue"}]}]],
+    ["So work out how many red and how many blue. Write both numbers.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["red: 2 × 4 = ?", "blue: 1 × 4 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers in the table.",
+  "steps": [
+   "Row 2: 3 × 2 = 6. Multiply the pencils by 2 too.",
+   "4 × 2 = 8.",
+   "Row 3: 4 × 5 = 20. Multiply the pens by 5 too.",
+   "So 3 × 5 = 15. The missing numbers are 8 and 15."
+  ],
+  "why": "In a ratio table we multiply both numbers by the same number.",
+  "say": [
+   "Row 2 is times 2.",
+   "Row 3 is times 5.",
+   "Do the same to both numbers."
+  ],
+  "answer": "6 pens go with 8 pencils, and 15 pens go with 20 pencils.",
+  "pic": {
+   "fp": "1qbhwaf",
+   "make": [
+    ["Make 1 pack: 3 blue counters for the pens and 4 orange counters for the pencils.", {"k": "gk", "p": [["col", ["cu", [[3, "b"]], {"per": 11}], ["cu", [[4, "o"]], {"per": 11}]]]}],
+    ["Row 2 has 6 pens. That is 2 packs. How many pencils are in 2 packs?", [{"k": "grp", "n": 2, "each": 4, "names": "1 pack", "done": 1, "c": "o"}, {"k": "eq", "rows": ["4 × 2 = ?"]}]],
+    ["Row 3 has 20 pencils. Count in fours to 20. How many packs is that?", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 20], "jumps": [[0, 4, "1 pack"], [4, 8, "1 pack"]], "ring": [20]}],
+    ["20 pencils are 5 packs. Each pack has 3 pens. How many pens?", [{"k": "grp", "n": 5, "each": 3, "names": "1 pack", "done": 2, "c": "b"}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the table. The first row says 3 pens go with 4 pencils.", {"k": "own", "marks": [["path", "M184,68 H464 V132 H184 Z", "r"]]}],
+    ["Row 2: from 3 pens to 6 pens is × 2. Do the same to the 4 pencils.", [{"k": "own", "marks": [["path", "M184,132 H464 V196 H184 Z", "r"], ["t", 394, 164, "?", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"n": [2, 4, "4", "o"], "lab": "pencils", "top": "?"}]}]],
+    ["Row 3: look at the pencils. From 4 to 20, what do we multiply by? Follow the long arrow.", {"k": "own", "marks": [["path", "M184,196 H464 V260 H184 Z", "r"], ["t", 394, 164, "?", "r", 34], ["t", 254, 228, "?", "r", 34]]}],
+    ["4 × 5 = 20. Do the same to the 3 pens.", [{"k": "own", "marks": [["path", "M184,196 H464 V260 H184 Z", "r"], ["t", 394, 164, "?", "r", 34], ["t", 254, 228, "?", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"n": [5, 3, "3", "b"], "lab": "pens", "top": "?"}]}]],
+    ["So work out both. Write the pencils in row 2 and the pens in row 3.", [{"k": "own", "marks": [["t", 394, 164, "?", "r", 34], ["t", 254, 228, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["4 × 2 = ?", "3 × 5 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many girls there are.",
+  "steps": [
+   "Girls have more parts: 5 − 3 = 2.",
+   "These 2 parts are the 8 more girls.",
+   "Find 1 part: 8 ÷ 2 = 4.",
+   "So 5 × 4 = 20. There are 20 girls."
+  ],
+  "why": "The 8 is only the difference. It fills the 2 extra parts, not all the parts.",
+  "say": [
+   "Girls have 2 more parts.",
+   "2 parts are 8.",
+   "1 part is 4.",
+   "5 parts are 20."
+  ],
+  "answer": "There are 20 girls.",
+  "pic": {
+   "fp": "nklivf",
+   "make": [
+    ["Take 3 boxes for boys and 5 boxes for girls. How many more boxes do girls have?", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["5 − 3 = ?"]}]],
+    ["Girls have 2 more boxes. These 2 boxes are the 8 more girls. Share 8 counters into 2 boxes.", [{"k": "gk", "p": [["cu", [[8, "o"]], {"per": 11}]]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "1 box"}]],
+    ["8 ÷ 2 = 4. Put 4 counters in each of the 5 girls' boxes. How many girls?", [{"k": "grp", "n": 5, "each": 4, "names": "1 box", "done": 2, "c": "o"}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bars. Boys have 3 parts. Girls have 5 parts.", {"k": "own", "marks": []}],
+    ["Girls have more parts. How many more? 5 − 3 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"]]}],
+    ["5 − 3 = 2. These 2 parts are the 8 more girls. 8 ÷ 2 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 284.6, 103, "?", "r", 30], ["t", 334.6, 103, "?", "r", 30]], "crop": [0, 0, 372, 172]}],
+    ["8 ÷ 2 = 4. All the parts are the same size. Write 4 in every part.", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "crop": [0, 0, 372, 172]}],
+    ["So find 5 parts of 4. Write how many girls there are.", [{"k": "own", "marks": [["path", "M109.6,76 H359.6 V130 H109.6 Z", "r"], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "h": 160}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
    ]
   }
  }

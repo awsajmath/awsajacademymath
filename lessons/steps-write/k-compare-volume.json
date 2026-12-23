@@ -154,15 +154,30 @@
   "steps": [
    "Find the middle of each glass.",
    "Half full is water up to the middle.",
-   "The water in B is halfway up.",
-   "So circle B. It is half full."
+   "One glass has water near the top. One has only a little.",
+   "So circle B. The water stops at the middle."
   ],
   "why": "Half full is halfway up.",
   "say": [
+   "Find the middle.",
    "Half full is halfway up.",
    "B is half full."
   ],
-  "answer": "B is half full."
+  "answer": "B is half full.",
+  "pic": {
+   "fp": "nck9gr",
+   "make": [
+    ["Cut paper as tall as the glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"]]}],
+    ["Fold it top to bottom. The fold is the middle.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"], ["line", -44, 85, -10, 85, "r"]]}],
+    ["Hold the fold next to each glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"], ["line", -44, 85, -10, 85, "r"], ["fill", 119, 10, 26, 147, "y"], ["path", "M119,10 h26 v147 h-26 Z", "k"], ["line", 115, 85, 149, 85, "r"], ["fill", 277, 10, 26, 147, "y"], ["path", "M277,10 h26 v147 h-26 Z", "k"], ["line", 273, 85, 307, 85, "r"]]}]
+   ],
+   "see": [
+    ["Point to the top. Point to the bottom.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["arrow", -44, 14, 2, 14, "b"], ["arrow", -44, 154, 2, 154, "b"]]}],
+    ["Find the middle of each glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["line", 4, 85, 11, 85, "r"], ["line", 16, 85, 23, 85, "r"], ["line", 28, 85, 35, 85, "r"], ["line", 40, 85, 47, 85, "r"], ["line", 52, 85, 59, 85, "r"], ["line", 64, 85, 71, 85, "r"], ["line", 76, 85, 83, 85, "r"], ["line", 88, 85, 95, 85, "r"], ["line", 100, 85, 107, 85, "r"], ["line", 162, 85, 169, 85, "r"], ["line", 174, 85, 181, 85, "r"], ["line", 186, 85, 193, 85, "r"], ["line", 198, 85, 205, 85, "r"], ["line", 210, 85, 217, 85, "r"], ["line", 222, 85, 229, 85, "r"], ["line", 234, 85, 241, 85, "r"], ["line", 246, 85, 253, 85, "r"], ["line", 258, 85, 265, 85, "r"], ["line", 320, 85, 327, 85, "r"], ["line", 332, 85, 339, 85, "r"], ["line", 344, 85, 351, 85, "r"], ["line", 356, 85, 363, 85, "r"], ["line", 368, 85, 375, 85, "r"], ["line", 380, 85, 387, 85, "r"], ["line", 392, 85, 399, 85, "r"], ["line", 404, 85, 411, 85, "r"], ["line", 416, 85, 423, 85, "r"]]}],
+    ["Look at the water in each glass. Where does it stop?", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["line", 10, 85, 17, 85, "r"], ["line", 22, 85, 29, 85, "r"], ["line", 34, 85, 41, 85, "r"], ["line", 46, 85, 53, 85, "r"], ["line", 58, 85, 65, 85, "r"], ["line", 70, 85, 77, 85, "r"], ["line", 82, 85, 89, 85, "r"], ["line", 94, 85, 101, 85, "r"], ["line", 168, 85, 175, 85, "r"], ["line", 180, 85, 187, 85, "r"], ["line", 192, 85, 199, 85, "r"], ["line", 204, 85, 211, 85, "r"], ["line", 216, 85, 223, 85, "r"], ["line", 228, 85, 235, 85, "r"], ["line", 240, 85, 247, 85, "r"], ["line", 252, 85, 259, 85, "r"], ["line", 326, 85, 333, 85, "r"], ["line", 338, 85, 345, 85, "r"], ["line", 350, 85, 357, 85, "r"], ["line", 362, 85, 369, 85, "r"], ["line", 374, 85, 381, 85, "r"], ["line", 386, 85, 393, 85, "r"], ["line", 398, 85, 405, 85, "r"], ["line", 410, 85, 417, 85, "r"], ["arrow", -24, 135.8, 8, 135.8, "b"], ["arrow", 134, 86.5, 166, 86.5, "b"], ["arrow", 292, 16, 324, 16, "b"]]}],
+    ["So circle the glass with water up to the middle.", {"k": "own", "crop": [-56, -4, 500, 216]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Eman right that they have the same water?",
@@ -177,7 +192,21 @@
    "Same height, but B is wider.",
    "B has more water."
   ],
-  "answer": "False. B is wider, so B has more water."
+  "answer": "False. B is wider, so B has more water.",
+  "pic": {
+   "fp": "1xytlo7",
+   "make": [
+    ["Fill a thin glass and a wide glass. Stop at the same height.", {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["line", -2, 88, 5, 88, "r"], ["line", 10, 88, 17, 88, "r"], ["line", 22, 88, 29, 88, "r"], ["line", 34, 88, 41, 88, "r"], ["line", 46, 88, 53, 88, "r"], ["line", 58, 88, 65, 88, "r"], ["line", 70, 88, 77, 88, "r"], ["line", 82, 88, 89, 88, "r"], ["line", 94, 88, 101, 88, "r"], ["line", 106, 88, 113, 88, "r"], ["line", 118, 88, 125, 88, "r"], ["line", 130, 88, 137, 88, "r"], ["line", 142, 88, 149, 88, "r"], ["line", 154, 88, 161, 88, "r"], ["line", 166, 88, 173, 88, "r"], ["line", 178, 88, 185, 88, "r"], ["line", 190, 88, 197, 88, "r"], ["line", 202, 88, 209, 88, "r"], ["line", 214, 88, 221, 88, "r"], ["line", 226, 88, 233, 88, "r"], ["line", 238, 88, 245, 88, "r"], ["line", 250, 88, 257, 88, "r"], ["line", 262, 88, 269, 88, "r"], ["line", 274, 88, 281, 88, "r"], ["line", 286, 88, 293, 88, "r"], ["line", 298, 88, 305, 88, "r"], ["line", 310, 88, 312, 88, "r"]]}],
+    ["Pour the thin glass A into cup A.", [{"k": "own", "h": 150}, {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["fill", -200, -200, 720, 620, "w"], ["fill", 42, 106.44444444444444, 86, 43.55555555555556, "b"], ["path", "M40,10 V152 H130 V10", "k"], ["t", 85, 176, "cup A", "k", 30], ["path", "M190,10 V152 H280 V10", "k"], ["t", 235, 176, "cup B", "k", 30]], "h": 230}]],
+    ["Pour the wide glass B into cup B. Compare the cups.", [{"k": "own", "h": 150}, {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["fill", -200, -200, 720, 620, "w"], ["fill", 42, 106.44444444444444, 86, 43.55555555555556, "b"], ["path", "M40,10 V152 H130 V10", "k"], ["t", 85, 176, "cup A", "k", 30], ["t", 235, 110, "?", "b", 46], ["path", "M190,10 V152 H280 V10", "k"], ["t", 235, 176, "cup B", "k", 30]], "h": 230}]]
+   ],
+   "see": [
+    ["Look at the height. It is the same.", {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["line", -2, 88, 5, 88, "r"], ["line", 10, 88, 17, 88, "r"], ["line", 22, 88, 29, 88, "r"], ["line", 34, 88, 41, 88, "r"], ["line", 46, 88, 53, 88, "r"], ["line", 58, 88, 65, 88, "r"], ["line", 70, 88, 77, 88, "r"], ["line", 82, 88, 89, 88, "r"], ["line", 94, 88, 101, 88, "r"], ["line", 106, 88, 113, 88, "r"], ["line", 118, 88, 125, 88, "r"], ["line", 130, 88, 137, 88, "r"], ["line", 142, 88, 149, 88, "r"], ["line", 154, 88, 161, 88, "r"], ["line", 166, 88, 173, 88, "r"], ["line", 178, 88, 185, 88, "r"], ["line", 190, 88, 197, 88, "r"], ["line", 202, 88, 209, 88, "r"], ["line", 214, 88, 221, 88, "r"], ["line", 226, 88, 233, 88, "r"], ["line", 238, 88, 245, 88, "r"], ["line", 250, 88, 257, 88, "r"], ["line", 262, 88, 269, 88, "r"], ["line", 274, 88, 281, 88, "r"], ["line", 286, 88, 293, 88, "r"], ["line", 298, 88, 305, 88, "r"], ["line", 310, 88, 312, 88, "r"]]}],
+    ["Look from side to side. Which glass is wide?", {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["arrow", 38, 68, 14, 68, "b"], ["arrow", 42, 68, 66, 68, "b"], ["arrow", 223, 68, 154, 68, "b"], ["arrow", 227, 68, 296, 68, "b"]]}],
+    ["Draw A's water inside B. Is there more water in B?", {"k": "own", "crop": [-10, -4, 330, 218], "marks": [["path", "M12,88 h56 v70 h-56 Z", "r"], ["path", "M152,88 h56 v70 h-56 Z", "r"], ["t", 180, 123.0, "A", "r", 46]]}],
+    ["So circle True or False.", [{"k": "own", "crop": [-10, -4, 330, 218]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: where to draw the water in glass B.",
@@ -193,22 +222,51 @@
    "so B's water is lower."
   ],
   "answer": "Draw water in glass B lower than in glass A.",
-  "note": "Answers vary: any water line lower than A's."
+  "note": "Answers vary: any water line lower than A's.",
+  "pic": {
+   "fp": "1adz855",
+   "make": [
+    ["Fill glass A. Put tape at the top of the water.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 48.4, 122, 48.4, "r"]]}],
+    ["Put tape on glass B at the same height.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 48.4, 122, 48.4, "r"], ["line", 208, 48.4, 324, 48.4, "r"]]}],
+    ["Pour water in B. Stop below the tape.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 48.4, 122, 48.4, "r"], ["line", 208, 48.4, 324, 48.4, "r"], ["t", 266, 142, "?", "b", 46]]}]
+   ],
+   "see": [
+    ["Point to the top of the water in A.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["arrow", 238, 48.4, 118, 48.4, "b"]]}],
+    ["Draw a dotted line across to B.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 48.4, 17, 48.4, "r"], ["line", 22, 48.4, 29, 48.4, "r"], ["line", 34, 48.4, 41, 48.4, "r"], ["line", 46, 48.4, 53, 48.4, "r"], ["line", 58, 48.4, 65, 48.4, "r"], ["line", 70, 48.4, 77, 48.4, "r"], ["line", 82, 48.4, 89, 48.4, "r"], ["line", 94, 48.4, 101, 48.4, "r"], ["line", 106, 48.4, 113, 48.4, "r"], ["line", 118, 48.4, 125, 48.4, "r"], ["line", 130, 48.4, 137, 48.4, "r"], ["line", 142, 48.4, 149, 48.4, "r"], ["line", 154, 48.4, 161, 48.4, "r"], ["line", 166, 48.4, 173, 48.4, "r"], ["line", 178, 48.4, 185, 48.4, "r"], ["line", 190, 48.4, 197, 48.4, "r"], ["line", 202, 48.4, 209, 48.4, "r"], ["line", 214, 48.4, 221, 48.4, "r"], ["line", 226, 48.4, 233, 48.4, "r"], ["line", 238, 48.4, 245, 48.4, "r"], ["line", 250, 48.4, 257, 48.4, "r"], ["line", 262, 48.4, 269, 48.4, "r"], ["line", 274, 48.4, 281, 48.4, "r"], ["line", 286, 48.4, 293, 48.4, "r"], ["line", 298, 48.4, 305, 48.4, "r"], ["line", 310, 48.4, 317, 48.4, "r"], ["line", 322, 48.4, 325, 48.4, "r"]]}],
+    ["B has less water. Do you go up or down?", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 48.4, 17, 48.4, "r"], ["line", 22, 48.4, 29, 48.4, "r"], ["line", 34, 48.4, 41, 48.4, "r"], ["line", 46, 48.4, 53, 48.4, "r"], ["line", 58, 48.4, 65, 48.4, "r"], ["line", 70, 48.4, 77, 48.4, "r"], ["line", 82, 48.4, 89, 48.4, "r"], ["line", 94, 48.4, 101, 48.4, "r"], ["line", 106, 48.4, 113, 48.4, "r"], ["line", 118, 48.4, 125, 48.4, "r"], ["line", 130, 48.4, 137, 48.4, "r"], ["line", 142, 48.4, 149, 48.4, "r"], ["line", 154, 48.4, 161, 48.4, "r"], ["line", 166, 48.4, 173, 48.4, "r"], ["line", 178, 48.4, 185, 48.4, "r"], ["line", 190, 48.4, 197, 48.4, "r"], ["line", 202, 48.4, 209, 48.4, "r"], ["line", 214, 48.4, 221, 48.4, "r"], ["line", 226, 48.4, 233, 48.4, "r"], ["line", 238, 48.4, 245, 48.4, "r"], ["line", 250, 48.4, 257, 48.4, "r"], ["line", 262, 48.4, 269, 48.4, "r"], ["line", 274, 48.4, 281, 48.4, "r"], ["line", 286, 48.4, 293, 48.4, "r"], ["line", 298, 48.4, 305, 48.4, "r"], ["line", 310, 48.4, 317, 48.4, "r"], ["line", 322, 48.4, 325, 48.4, "r"], ["arrow", 244, 40.4, 244, 12.399999999999999, "b"], ["arrow", 288, 56.4, 288, 92.4, "b"]]}],
+    ["So draw the water in B. Color under it.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 48.4, 17, 48.4, "r"], ["line", 22, 48.4, 29, 48.4, "r"], ["line", 34, 48.4, 41, 48.4, "r"], ["line", 46, 48.4, 53, 48.4, "r"], ["line", 58, 48.4, 65, 48.4, "r"], ["line", 70, 48.4, 77, 48.4, "r"], ["line", 82, 48.4, 89, 48.4, "r"], ["line", 94, 48.4, 101, 48.4, "r"], ["line", 106, 48.4, 113, 48.4, "r"], ["line", 118, 48.4, 125, 48.4, "r"], ["line", 130, 48.4, 137, 48.4, "r"], ["line", 142, 48.4, 149, 48.4, "r"], ["line", 154, 48.4, 161, 48.4, "r"], ["line", 166, 48.4, 173, 48.4, "r"], ["line", 178, 48.4, 185, 48.4, "r"], ["line", 190, 48.4, 197, 48.4, "r"], ["line", 202, 48.4, 209, 48.4, "r"], ["line", 214, 48.4, 221, 48.4, "r"], ["line", 226, 48.4, 233, 48.4, "r"], ["line", 238, 48.4, 245, 48.4, "r"], ["line", 250, 48.4, 257, 48.4, "r"], ["line", 262, 48.4, 269, 48.4, "r"], ["line", 274, 48.4, 281, 48.4, "r"], ["line", 286, 48.4, 293, 48.4, "r"], ["line", 298, 48.4, 305, 48.4, "r"], ["line", 310, 48.4, 317, 48.4, "r"], ["line", 322, 48.4, 325, 48.4, "r"]]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: which glass is half full?",
   "steps": [
    "Find the middle of each glass.",
    "Half full is water up to the middle.",
-   "The water in B is halfway up.",
-   "So circle B. It is half full."
+   "One glass has water near the top. One has only a little.",
+   "So circle B. The water stops at the middle."
   ],
   "why": "Half full is halfway up.",
   "say": [
+   "Find the middle.",
    "Half full is halfway up.",
    "B is half full."
   ],
-  "answer": "B is half full."
+  "answer": "B is half full.",
+  "pic": {
+   "fp": "nck9gr",
+   "make": [
+    ["Cut paper as tall as the glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"]]}],
+    ["Fold it top to bottom. The fold is the middle.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"], ["line", -44, 85, -10, 85, "r"]]}],
+    ["Hold the fold next to each glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["fill", -40, 10, 26, 147, "y"], ["path", "M-40,10 h26 v147 h-26 Z", "k"], ["line", -44, 85, -10, 85, "r"], ["fill", 119, 10, 26, 147, "y"], ["path", "M119,10 h26 v147 h-26 Z", "k"], ["line", 115, 85, 149, 85, "r"], ["fill", 277, 10, 26, 147, "y"], ["path", "M277,10 h26 v147 h-26 Z", "k"], ["line", 273, 85, 307, 85, "r"]]}]
+   ],
+   "see": [
+    ["Point to the top. Point to the bottom.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["arrow", -44, 14, 2, 14, "b"], ["arrow", -44, 154, 2, 154, "b"]]}],
+    ["Find the middle of each glass.", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["line", 4, 85, 11, 85, "r"], ["line", 16, 85, 23, 85, "r"], ["line", 28, 85, 35, 85, "r"], ["line", 40, 85, 47, 85, "r"], ["line", 52, 85, 59, 85, "r"], ["line", 64, 85, 71, 85, "r"], ["line", 76, 85, 83, 85, "r"], ["line", 88, 85, 95, 85, "r"], ["line", 100, 85, 107, 85, "r"], ["line", 162, 85, 169, 85, "r"], ["line", 174, 85, 181, 85, "r"], ["line", 186, 85, 193, 85, "r"], ["line", 198, 85, 205, 85, "r"], ["line", 210, 85, 217, 85, "r"], ["line", 222, 85, 229, 85, "r"], ["line", 234, 85, 241, 85, "r"], ["line", 246, 85, 253, 85, "r"], ["line", 258, 85, 265, 85, "r"], ["line", 320, 85, 327, 85, "r"], ["line", 332, 85, 339, 85, "r"], ["line", 344, 85, 351, 85, "r"], ["line", 356, 85, 363, 85, "r"], ["line", 368, 85, 375, 85, "r"], ["line", 380, 85, 387, 85, "r"], ["line", 392, 85, 399, 85, "r"], ["line", 404, 85, 411, 85, "r"], ["line", 416, 85, 423, 85, "r"]]}],
+    ["Look at the water in each glass. Where does it stop?", {"k": "own", "crop": [-56, -4, 500, 216], "marks": [["line", 10, 85, 17, 85, "r"], ["line", 22, 85, 29, 85, "r"], ["line", 34, 85, 41, 85, "r"], ["line", 46, 85, 53, 85, "r"], ["line", 58, 85, 65, 85, "r"], ["line", 70, 85, 77, 85, "r"], ["line", 82, 85, 89, 85, "r"], ["line", 94, 85, 101, 85, "r"], ["line", 168, 85, 175, 85, "r"], ["line", 180, 85, 187, 85, "r"], ["line", 192, 85, 199, 85, "r"], ["line", 204, 85, 211, 85, "r"], ["line", 216, 85, 223, 85, "r"], ["line", 228, 85, 235, 85, "r"], ["line", 240, 85, 247, 85, "r"], ["line", 252, 85, 259, 85, "r"], ["line", 326, 85, 333, 85, "r"], ["line", 338, 85, 345, 85, "r"], ["line", 350, 85, 357, 85, "r"], ["line", 362, 85, 369, 85, "r"], ["line", 374, 85, 381, 85, "r"], ["line", 386, 85, 393, 85, "r"], ["line", 398, 85, 405, 85, "r"], ["line", 410, 85, 417, 85, "r"], ["arrow", -24, 16, 8, 16, "b"], ["arrow", 134, 86.5, 166, 86.5, "b"], ["arrow", 292, 142.9, 324, 142.9, "b"]]}],
+    ["So circle the glass with water up to the middle.", {"k": "own", "crop": [-56, -4, 500, 216]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We decide: does A have more or less water than B?",
@@ -239,7 +297,21 @@
    "Same height, but A is wider.",
    "A has more water."
   ],
-  "answer": "False. A is wider, so A has more water."
+  "answer": "False. A is wider, so A has more water.",
+  "pic": {
+   "fp": "1mhtpym",
+   "make": [
+    ["Fill a thin glass and a wide glass. Stop at the same height.", {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["line", -2, 69.6, 5, 69.6, "r"], ["line", 10, 69.6, 17, 69.6, "r"], ["line", 22, 69.6, 29, 69.6, "r"], ["line", 34, 69.6, 41, 69.6, "r"], ["line", 46, 69.6, 53, 69.6, "r"], ["line", 58, 69.6, 65, 69.6, "r"], ["line", 70, 69.6, 77, 69.6, "r"], ["line", 82, 69.6, 89, 69.6, "r"], ["line", 94, 69.6, 101, 69.6, "r"], ["line", 106, 69.6, 113, 69.6, "r"], ["line", 118, 69.6, 125, 69.6, "r"], ["line", 130, 69.6, 137, 69.6, "r"], ["line", 142, 69.6, 149, 69.6, "r"], ["line", 154, 69.6, 161, 69.6, "r"], ["line", 166, 69.6, 173, 69.6, "r"], ["line", 178, 69.6, 185, 69.6, "r"], ["line", 190, 69.6, 197, 69.6, "r"], ["line", 202, 69.6, 209, 69.6, "r"], ["line", 214, 69.6, 221, 69.6, "r"], ["line", 226, 69.6, 233, 69.6, "r"], ["line", 238, 69.6, 245, 69.6, "r"], ["line", 250, 69.6, 257, 69.6, "r"], ["line", 262, 69.6, 269, 69.6, "r"], ["line", 274, 69.6, 281, 69.6, "r"], ["line", 286, 69.6, 293, 69.6, "r"], ["line", 298, 69.6, 305, 69.6, "r"], ["line", 310, 69.6, 312, 69.6, "r"]]}],
+    ["Pour the thin glass B into cup B.", [{"k": "own", "h": 150}, {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["fill", -200, -200, 720, 620, "w"], ["path", "M40,10 V152 H130 V10", "k"], ["t", 85, 176, "cup A", "k", 30], ["fill", 192, 101.21777777777777, 86, 48.78222222222223, "b"], ["path", "M190,10 V152 H280 V10", "k"], ["t", 235, 176, "cup B", "k", 30]], "h": 230}]],
+    ["Pour the wide glass A into cup A. Compare the cups.", [{"k": "own", "h": 150}, {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["fill", -200, -200, 720, 620, "w"], ["t", 85, 110, "?", "b", 46], ["path", "M40,10 V152 H130 V10", "k"], ["t", 85, 176, "cup A", "k", 30], ["fill", 192, 101.21777777777777, 86, 48.78222222222223, "b"], ["path", "M190,10 V152 H280 V10", "k"], ["t", 235, 176, "cup B", "k", 30]], "h": 230}]]
+   ],
+   "see": [
+    ["Look at the height. It is the same.", {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["line", -2, 69.6, 5, 69.6, "r"], ["line", 10, 69.6, 17, 69.6, "r"], ["line", 22, 69.6, 29, 69.6, "r"], ["line", 34, 69.6, 41, 69.6, "r"], ["line", 46, 69.6, 53, 69.6, "r"], ["line", 58, 69.6, 65, 69.6, "r"], ["line", 70, 69.6, 77, 69.6, "r"], ["line", 82, 69.6, 89, 69.6, "r"], ["line", 94, 69.6, 101, 69.6, "r"], ["line", 106, 69.6, 113, 69.6, "r"], ["line", 118, 69.6, 125, 69.6, "r"], ["line", 130, 69.6, 137, 69.6, "r"], ["line", 142, 69.6, 149, 69.6, "r"], ["line", 154, 69.6, 161, 69.6, "r"], ["line", 166, 69.6, 173, 69.6, "r"], ["line", 178, 69.6, 185, 69.6, "r"], ["line", 190, 69.6, 197, 69.6, "r"], ["line", 202, 69.6, 209, 69.6, "r"], ["line", 214, 69.6, 221, 69.6, "r"], ["line", 226, 69.6, 233, 69.6, "r"], ["line", 238, 69.6, 245, 69.6, "r"], ["line", 250, 69.6, 257, 69.6, "r"], ["line", 262, 69.6, 269, 69.6, "r"], ["line", 274, 69.6, 281, 69.6, "r"], ["line", 286, 69.6, 293, 69.6, "r"], ["line", 298, 69.6, 305, 69.6, "r"], ["line", 310, 69.6, 312, 69.6, "r"]]}],
+    ["Look from side to side. Which glass is wide?", {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["arrow", 268, 49.599999999999994, 244, 49.599999999999994, "b"], ["arrow", 272, 49.599999999999994, 296, 49.599999999999994, "b"], ["arrow", 83, 49.599999999999994, 14, 49.599999999999994, "b"], ["arrow", 87, 49.599999999999994, 156, 49.599999999999994, "b"]]}],
+    ["Draw B's water inside A. Is there more water in A?", {"k": "own", "crop": [-10, -4, 330, 208], "marks": [["path", "M242,69.6 h56 v78.4 h-56 Z", "r"], ["path", "M12,69.6 h56 v78.4 h-56 Z", "r"], ["t", 40, 108.8, "B", "r", 46]]}],
+    ["So circle True or False.", [{"k": "own", "crop": [-10, -4, 330, 208]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: where to draw the water in glass A.",
@@ -255,23 +327,50 @@
    "so A's water is lower."
   ],
   "answer": "Draw water in glass A lower than in glass B.",
-  "note": "Answers vary: any water line lower than B's."
+  "note": "Answers vary: any water line lower than B's.",
+  "pic": {
+   "fp": "6xkbm6",
+   "make": [
+    ["Fill glass B. Put tape at the top of the water.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 208, 64.6, 324, 64.6, "r"]]}],
+    ["Put tape on glass A at the same height.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 208, 64.6, 324, 64.6, "r"], ["line", 6, 64.6, 122, 64.6, "r"]]}],
+    ["Pour water in A. Stop below the tape.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 208, 64.6, 324, 64.6, "r"], ["line", 6, 64.6, 122, 64.6, "r"], ["t", 64, 142, "?", "b", 46]]}]
+   ],
+   "see": [
+    ["Point to the top of the water in B.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["arrow", 72, 64.6, 210, 64.6, "b"]]}],
+    ["Draw a dotted line across to A.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 64.6, 17, 64.6, "r"], ["line", 22, 64.6, 29, 64.6, "r"], ["line", 34, 64.6, 41, 64.6, "r"], ["line", 46, 64.6, 53, 64.6, "r"], ["line", 58, 64.6, 65, 64.6, "r"], ["line", 70, 64.6, 77, 64.6, "r"], ["line", 82, 64.6, 89, 64.6, "r"], ["line", 94, 64.6, 101, 64.6, "r"], ["line", 106, 64.6, 113, 64.6, "r"], ["line", 118, 64.6, 125, 64.6, "r"], ["line", 130, 64.6, 137, 64.6, "r"], ["line", 142, 64.6, 149, 64.6, "r"], ["line", 154, 64.6, 161, 64.6, "r"], ["line", 166, 64.6, 173, 64.6, "r"], ["line", 178, 64.6, 185, 64.6, "r"], ["line", 190, 64.6, 197, 64.6, "r"], ["line", 202, 64.6, 209, 64.6, "r"], ["line", 214, 64.6, 221, 64.6, "r"], ["line", 226, 64.6, 233, 64.6, "r"], ["line", 238, 64.6, 245, 64.6, "r"], ["line", 250, 64.6, 257, 64.6, "r"], ["line", 262, 64.6, 269, 64.6, "r"], ["line", 274, 64.6, 281, 64.6, "r"], ["line", 286, 64.6, 293, 64.6, "r"], ["line", 298, 64.6, 305, 64.6, "r"], ["line", 310, 64.6, 317, 64.6, "r"], ["line", 322, 64.6, 325, 64.6, "r"]]}],
+    ["A has less water. Do you go up or down?", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 64.6, 17, 64.6, "r"], ["line", 22, 64.6, 29, 64.6, "r"], ["line", 34, 64.6, 41, 64.6, "r"], ["line", 46, 64.6, 53, 64.6, "r"], ["line", 58, 64.6, 65, 64.6, "r"], ["line", 70, 64.6, 77, 64.6, "r"], ["line", 82, 64.6, 89, 64.6, "r"], ["line", 94, 64.6, 101, 64.6, "r"], ["line", 106, 64.6, 113, 64.6, "r"], ["line", 118, 64.6, 125, 64.6, "r"], ["line", 130, 64.6, 137, 64.6, "r"], ["line", 142, 64.6, 149, 64.6, "r"], ["line", 154, 64.6, 161, 64.6, "r"], ["line", 166, 64.6, 173, 64.6, "r"], ["line", 178, 64.6, 185, 64.6, "r"], ["line", 190, 64.6, 197, 64.6, "r"], ["line", 202, 64.6, 209, 64.6, "r"], ["line", 214, 64.6, 221, 64.6, "r"], ["line", 226, 64.6, 233, 64.6, "r"], ["line", 238, 64.6, 245, 64.6, "r"], ["line", 250, 64.6, 257, 64.6, "r"], ["line", 262, 64.6, 269, 64.6, "r"], ["line", 274, 64.6, 281, 64.6, "r"], ["line", 286, 64.6, 293, 64.6, "r"], ["line", 298, 64.6, 305, 64.6, "r"], ["line", 310, 64.6, 317, 64.6, "r"], ["line", 322, 64.6, 325, 64.6, "r"], ["arrow", 42, 56.599999999999994, 42, 28.599999999999994, "b"], ["arrow", 86, 72.6, 86, 108.6, "b"]]}],
+    ["So draw the water in A. Color under it.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 64.6, 17, 64.6, "r"], ["line", 22, 64.6, 29, 64.6, "r"], ["line", 34, 64.6, 41, 64.6, "r"], ["line", 46, 64.6, 53, 64.6, "r"], ["line", 58, 64.6, 65, 64.6, "r"], ["line", 70, 64.6, 77, 64.6, "r"], ["line", 82, 64.6, 89, 64.6, "r"], ["line", 94, 64.6, 101, 64.6, "r"], ["line", 106, 64.6, 113, 64.6, "r"], ["line", 118, 64.6, 125, 64.6, "r"], ["line", 130, 64.6, 137, 64.6, "r"], ["line", 142, 64.6, 149, 64.6, "r"], ["line", 154, 64.6, 161, 64.6, "r"], ["line", 166, 64.6, 173, 64.6, "r"], ["line", 178, 64.6, 185, 64.6, "r"], ["line", 190, 64.6, 197, 64.6, "r"], ["line", 202, 64.6, 209, 64.6, "r"], ["line", 214, 64.6, 221, 64.6, "r"], ["line", 226, 64.6, 233, 64.6, "r"], ["line", 238, 64.6, 245, 64.6, "r"], ["line", 250, 64.6, 257, 64.6, "r"], ["line", 262, 64.6, 269, 64.6, "r"], ["line", 274, 64.6, 281, 64.6, "r"], ["line", 286, 64.6, 293, 64.6, "r"], ["line", 298, 64.6, 305, 64.6, "r"], ["line", 310, 64.6, 317, 64.6, "r"], ["line", 322, 64.6, 325, 64.6, "r"]]}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: where to draw the water to make the glass half full.",
   "steps": [
    "Find the top and the bottom of the glass.",
    "Find the middle.",
-   "Draw a line there. Color under it.",
-   "So the glass is half full: water halfway up."
+   "Draw a line in the middle.",
+   "So color the water up to the line. The glass is half full."
   ],
   "why": "Half full is halfway up.",
   "say": [
-   "Half full is halfway up.",
-   "Draw water halfway up the glass."
+   "Find the middle.",
+   "Color up to the middle.",
+   "The glass is half full."
   ],
   "answer": "Draw water halfway up the glass.",
-  "note": "Answers vary: water drawn about halfway up is right."
+  "pic": {
+   "fp": "fwe28y",
+   "make": [
+    ["Cut paper as tall as the glass.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["fill", -34, 10, 26, 168, "y"], ["path", "M-34,10 h26 v168 h-26 Z", "k"]]}],
+    ["Fold it top to bottom. The fold is the middle.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["fill", -34, 10, 26, 168, "y"], ["path", "M-34,10 h26 v168 h-26 Z", "k"], ["line", -38, 94.0, -4, 94.0, "r"]]}],
+    ["Put tape on the glass next to the fold.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["fill", -34, 10, 26, 168, "y"], ["path", "M-34,10 h26 v168 h-26 Z", "k"], ["line", -38, 94.0, -4, 94.0, "r"], ["line", 4, 94, 124, 94, "r"]]}]
+   ],
+   "see": [
+    ["Point to the top. Point to the bottom.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["arrow", -44, 14, 2, 14, "b"], ["arrow", -44, 174, 2, 174, "b"]]}],
+    ["Draw a line in the middle.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["line", 4, 94, 11, 94, "r"], ["line", 16, 94, 23, 94, "r"], ["line", 28, 94, 35, 94, "r"], ["line", 40, 94, 47, 94, "r"], ["line", 52, 94, 59, 94, "r"], ["line", 64, 94, 71, 94, "r"], ["line", 76, 94, 83, 94, "r"], ["line", 88, 94, 95, 94, "r"], ["line", 100, 94, 107, 94, "r"], ["line", 112, 94, 119, 94, "r"], ["line", 124, 94, 126, 94, "r"]]}],
+    ["So color the water up to the line.", {"k": "own", "crop": [-60, -4, 252, 194], "marks": [["line", 4, 94, 11, 94, "r"], ["line", 16, 94, 23, 94, "r"], ["line", 28, 94, 35, 94, "r"], ["line", 40, 94, 47, 94, "r"], ["line", 52, 94, 59, 94, "r"], ["line", 64, 94, 71, 94, "r"], ["line", 76, 94, 83, 94, "r"], ["line", 88, 94, 95, 94, "r"], ["line", 100, 94, 107, 94, "r"], ["line", 112, 94, 119, 94, "r"], ["line", 124, 94, 126, 94, "r"], ["t", 64, 136, "?", "b", 46]]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: which number is bigger, 4 or 7.",
@@ -305,5 +404,101 @@
    "The difference is 3."
   ],
   "answer": "The difference is 3."
+ },
+ "warm-1": {
+  "goal": "We decide: is the glass nearly empty or nearly full?",
+  "steps": [
+   "Find the top of the water.",
+   "The water is near the top of the glass.",
+   "There is a small space at the top.",
+   "So the glass is nearly full."
+  ],
+  "why": "Nearly full means almost at the top.",
+  "say": [
+   "The water is near the top.",
+   "There is a small space.",
+   "The glass is nearly full."
+  ],
+  "answer": "The glass is nearly full.",
+  "pic": {
+   "fp": "1jiv3yz",
+   "see": [
+    ["Find the top of the water.", {"k": "own", "crop": [-70, -6, 245, 154], "marks": [["arrow", -50, 25.6, 8, 25.6, "b"]]}],
+    ["Is it near the top or near the bottom?", {"k": "own", "crop": [-70, -6, 245, 154], "marks": [["arrow", -50, 25.6, 8, 25.6, "b"], ["t", 130, 14, "top", "k", 35], ["t", 136, 132, "bottom", "k", 35]]}],
+    ["So circle the words that fit.", [{"k": "own", "crop": [-70, -6, 245, 154]}, {"k": "gk", "p": [["opt", ["nearly empty", "nearly full"]]]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many cubes balance the ball.",
+  "steps": [
+   "The scale is level. The 2 sides are the same.",
+   "Count the tall tower: 1, 2, 3, 4, 5.",
+   "There is 1 more cube.",
+   "So 5 and 1 more is 6. The ball is 6 cubes."
+  ],
+  "why": "Level means the ball is as heavy as the cubes.",
+  "say": [
+   "The scale is level.",
+   "5 and 1 more is 6.",
+   "The ball is 6 cubes."
+  ],
+  "answer": "The ball is 6 cubes.",
+  "pic": {
+   "fp": "1n6j719",
+   "see": [
+    ["Look at the scale. It is level.", {"k": "own", "marks": [["path", "M4,124 h252 v20 h-252 Z", "b"]]}],
+    ["Touch each cube. Count up the tall tower.", {"k": "own", "marks": [["t", 181.4, 117.0, "1", "w", 29], ["t", 181.4, 95.0, "2", "w", 29], ["t", 181.4, 73.0, "3", "w", 29], ["t", 181.4, 51.0, "4", "w", 29], ["t", 181.4, 29.0, "5", "w", 29]]}],
+    ["So count on the last cube. Write the number.", {"k": "own", "marks": [["t", 181.4, 117.0, "1", "w", 29], ["t", 181.4, 95.0, "2", "w", 29], ["t", 181.4, 73.0, "3", "w", 29], ["t", 181.4, 51.0, "4", "w", 29], ["t", 181.4, 29.0, "5", "w", 29], ["t", 203.4, 117, "?", "b", 33]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: is the glass empty or full?",
+  "steps": [
+   "Find the top of the water.",
+   "The water is at the top.",
+   "There is no space for more water.",
+   "So the glass is full."
+  ],
+  "why": "Full means no more water can go in.",
+  "say": [
+   "The water is at the top.",
+   "No more can go in.",
+   "The glass is full."
+  ],
+  "answer": "The glass is full.",
+  "pic": {
+   "fp": "1gte9nn",
+   "see": [
+    ["Find the top of the water.", {"k": "own", "crop": [-70, -6, 236, 140], "marks": [["arrow", -50, 16, 8, 16, "b"]]}],
+    ["Is there space for more water?", {"k": "own", "crop": [-70, -6, 236, 140], "marks": [["arrow", -50, 16, 8, 16, "b"], ["t", 120, 16, "top", "k", 37], ["t", 126, 116, "bottom", "k", 37]]}],
+    ["So circle the word that fits.", [{"k": "own", "crop": [-70, -6, 236, 140]}, {"k": "gk", "p": [["opt", ["empty", "full"]]]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: is the glass nearly empty or nearly full?",
+  "steps": [
+   "Find the top of the water.",
+   "The water is near the bottom of the glass.",
+   "Most of the glass has no water.",
+   "So the glass is nearly empty."
+  ],
+  "why": "Nearly empty means only a little water.",
+  "say": [
+   "The water is near the bottom.",
+   "There is only a little.",
+   "The glass is nearly empty."
+  ],
+  "answer": "The glass is nearly empty.",
+  "pic": {
+   "fp": "ympevc",
+   "see": [
+    ["Find the top of the water.", {"k": "own", "crop": [-70, -6, 236, 140], "marks": [["arrow", -50, 106.1, 8, 106.1, "b"]]}],
+    ["Is it near the top or near the bottom?", {"k": "own", "crop": [-70, -6, 236, 140], "marks": [["arrow", -50, 106.1, 8, 106.1, "b"], ["t", 120, 16, "top", "k", 37], ["t", 126, 116, "bottom", "k", 37]]}],
+    ["So circle the words that fit.", [{"k": "own", "crop": [-70, -6, 236, 140]}, {"k": "gk", "p": [["opt", ["nearly empty", "nearly full"]]]}]]
+   ]
+  }
  }
 }

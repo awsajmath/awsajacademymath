@@ -64,36 +64,65 @@
   "answer": "35 ÷ 10 = 3.5."
  },
  "wedo-1": {
-  "goal": "We find: 13 ÷ 10.",
+  "goal": "We decide: can we divide 13 by 10?",
   "steps": [
-   "Write 13 in a place value chart: 1 ten and 3 ones.",
-   "÷ 10: every digit moves 1 place to the right.",
+   "Reem says 13 is not a multiple of 10. This is true.",
+   "But we can divide any number by 10. The digits move 1 place right.",
    "1 ten becomes 1 one. 3 ones become 3 tenths.",
-   "So 13 ÷ 10 = 1.3."
+   "So 13 ÷ 10 = 1.3. Disagree with Reem."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 1.3 × 10 = 13.",
+  "why": "The answer does not have to be a whole number. Check: 1.3 × 10 = 13.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
+   "We can divide 13 by 10.",
+   "The digits move 1 place right.",
    "13 ÷ 10 = 1.3."
   ],
-  "answer": "13 ÷ 10 = 1.3."
+  "answer": "Disagree. 13 ÷ 10 = 1.3.",
+  "pic": {
+   "fp": "1ai6e2z",
+   "make": [
+    ["Take 13 counters. Share them into 10 cups: 1 in each cup. 3 are left over.", {"k": "grp", "n": 10, "each": 1, "left": 3}],
+    ["Reem stops here. Do not stop! Look at the 3 ones that are left.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 3}]}],
+    ["Exchange each one for 10 tenths. Now you have 30 tenths. Can 10 cups share them?", {"k": "pv", "cols": "O . t", "cnt": [{"t": 30}], "add": {"t": 30}}]
+   ],
+   "see": [
+    ["Look at the chart. 13 is 1 ten and 3 ones.", {"k": "own", "marks": [["ring", 1, 156, 180, 64]]}],
+    ["Draw a bar for 13. Cut it into 10 equal parts. The parts are equal. Nothing is left over.", {"k": "bar", "rows": [{"top": "13", "n": [10, 1.3, "?"]}]}],
+    ["÷ 10: every digit moves 1 place right. The 1 moves from the tens to the ones.", {"k": "own", "marks": [["t", 136, 258, "1", "b", 34]]}],
+    ["So move the 3 in the same way. Write 13 ÷ 10. Circle Agree or Disagree.", {"k": "own", "marks": [["t", 136, 258, "1", "b", 34], ["arrow", 152, 208, 206, 238, "o"], ["ring", 186, 235, 76, 46]]}]
+   ]
+  }
  },
  "wedo-3": {
-  "goal": "We find: 37 ÷ 10.",
+  "goal": "We decide: is 37 ÷ 10 = 370?",
   "steps": [
-   "Write 37 in a place value chart: 3 tens and 7 ones.",
+   "370 is greater than 37. Ebtisam moved the digits left: that is × 10.",
    "÷ 10: every digit moves 1 place to the right.",
    "3 tens become 3 ones. 7 ones become 7 tenths.",
-   "So 37 ÷ 10 = 3.7."
+   "So 37 ÷ 10 = 3.7. No, Ebtisam is not right."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3.7 × 10 = 37.",
+  "why": "÷ 10 makes the number 10 times smaller. Check: 3.7 × 10 = 37.",
   "say": [
    "÷ 10: 1 place right.",
-   "The digits move.",
+   "The number gets smaller.",
    "37 ÷ 10 = 3.7."
   ],
-  "answer": "37 ÷ 10 = 3.7."
+  "answer": "No. Ebtisam moved the digits left. 37 ÷ 10 = 3.7.",
+  "pic": {
+   "fp": "1fchwq3",
+   "make": [
+    ["Build 37 with counters: 3 tens and 7 ones.", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 3, "O": 7}]}],
+    ["Ebtisam moved the counters left: 3 hundreds and 7 tens. Is 370 smaller than 37?", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 3, "O": 7}, {"H": 3, "T": 7}]}],
+    ["Try again. ÷ 10 makes a number smaller. Move the 3 tens right. They are 3 ones now.", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 3, "O": 7}, {"O": 3}]}],
+    ["Now move the 7 ones right too. Which column do they go in?", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 3, "O": 7}, {"O": 3}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Read what Ebtisam says: 370. Look at the chart. 37 is 3 tens and 7 ones.", {"k": "own", "marks": [["ring", 12, 46, 170, 34], ["ring", 293, 152, 166, 62]]}],
+    ["Draw a bar for 37. Cut it into 10 equal parts. One part is less than 37. Is 370 less than 37?", {"k": "bar", "rows": [{"top": "37", "n": [10, 3.7, "?"], "shade": 1}]}],
+    ["÷ 10: every digit moves 1 place right. The 3 moves from the tens to the ones.", {"k": "own", "marks": [["t", 416, 251, "3", "b", 32]]}],
+    ["So move the 7 in the same way. Write 37 ÷ 10. Circle Yes or No.", {"k": "own", "marks": [["t", 416, 251, "3", "b", 32], ["arrow", 432, 204, 482, 232, "o"], ["ring", 462, 229, 68, 44]]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 80 ÷ 10 and 8 ÷ 10.",
@@ -196,16 +225,32 @@
    "43 = 40 + 3.",
    "40 ÷ 10 = 4.",
    "3 ÷ 10 = 0.3.",
-   "4 + 0.3 = 4.3.",
    "So 43 ÷ 10 = 4 + 0.3 = 4.3."
   ],
-  "why": "Each part is 10 times smaller, and 4 + 0.3 = 4.3.",
+  "why": "43 is 40 and 3 together. Divide both parts by 10, then add them.",
   "say": [
    "40 ÷ 10 = 4.",
    "3 ÷ 10 = 0.3.",
    "43 ÷ 10 = 4.3."
   ],
-  "answer": "40 ÷ 10 = 4 and 3 ÷ 10 = 0.3. 4 + 0.3 = 4.3."
+  "answer": "40 ÷ 10 = 4 and 3 ÷ 10 = 0.3. 4 + 0.3 = 4.3.",
+  "pic": {
+   "fp": "121ixmj",
+   "make": [
+    ["Build 43 with counters: 4 tens and 3 ones.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 3}]}],
+    ["Divide the tens by 10. What do 4 tens become?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 3}, {}], "hl": ["T"]}],
+    ["4 tens become 4 ones. Put them in the next row.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 3}, {"O": 4}]}],
+    ["Now divide the 3 ones by 10. Which column do these counters go in?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 3}, {"O": 4}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the model. Dhiyab splits 43 into 40 and 3.", {"k": "own", "marks": [["ring", 48, 75, 70, 70], ["ring", 168, 75, 70, 70]]}],
+    ["40 is 4 tens. 4 tens ÷ 10 = ? ones", {"k": "own", "marks": [["t", 83, 196, "?", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["4 tens ÷ 10 = 4 ones. Write 4.", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["Now the 3. 3 ones ÷ 10 = ? tenths", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["t", 203, 196, "?", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["3 ones ÷ 10 = 3 tenths. Write 0.3.", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["t", 33, 261, "4", "b", 30], ["t", 125, 261, "0.3", "b", 30], ["ring", 187, 231, 96, 58]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: 56 ÷ 10, one part at a time.",
@@ -221,7 +266,24 @@
    "6 ÷ 10 = 0.6.",
    "56 ÷ 10 = 5.6."
   ],
-  "answer": "56 ÷ 10 = 5 + 0.6 = 5.6."
+  "answer": "56 ÷ 10 = 5 + 0.6 = 5.6.",
+  "pic": {
+   "fp": "81j535",
+   "make": [
+    ["Build 56 with counters: 5 tens and 6 ones.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 5, "O": 6}]}],
+    ["Divide the tens by 10. What do 5 tens become?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 5, "O": 6}, {}], "hl": ["T"]}],
+    ["5 tens become 5 ones. Put them in the next row.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 5, "O": 6}, {"O": 5}]}],
+    ["Now divide the 6 ones by 10. Which column do these counters go in?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 5, "O": 6}, {"O": 5}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the model. Split 56 into 50 and 6.", {"k": "own", "marks": [["ring", 48, 75, 70, 70], ["ring", 168, 75, 70, 70]]}],
+    ["50 is 5 tens. 5 tens ÷ 10 = ? ones", {"k": "own", "marks": [["t", 83, 196, "?", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["5 tens ÷ 10 = 5 ones. Write 5.", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["Now the 6. 6 ones ÷ 10 = ? tenths", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["t", 203, 196, "?", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["6 ones ÷ 10 = 6 tenths. Write 0.6.", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["t", 203, 196, "0.6", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["t", 203, 196, "0.6", "b", 30], ["t", 33, 261, "5", "b", 30], ["t", 125, 261, "0.6", "b", 30], ["ring", 187, 231, 96, 58]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: all that equal 4.5.",
@@ -254,7 +316,24 @@
    "1 ÷ 10 = 0.1.",
    "71 ÷ 10 = 7.1."
   ],
-  "answer": "71 ÷ 10 = 7 + 0.1 = 7.1."
+  "answer": "71 ÷ 10 = 7 + 0.1 = 7.1.",
+  "pic": {
+   "fp": "ustfch",
+   "make": [
+    ["Build 71 with counters: 7 tens and 1 one.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 1}]}],
+    ["Divide the tens by 10. What do 7 tens become?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 1}, {}], "hl": ["T"]}],
+    ["7 tens become 7 ones. Put them in the next row.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 1}, {"O": 7}]}],
+    ["Now divide the 1 one by 10. Which column does this counter go in?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 1}, {"O": 7}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the model. Split 71 into 70 and 1.", {"k": "own", "marks": [["ring", 48, 75, 70, 70], ["ring", 168, 75, 70, 70]]}],
+    ["70 is 7 tens. 7 tens ÷ 10 = ? ones", {"k": "own", "marks": [["t", 83, 196, "?", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["7 tens ÷ 10 = 7 ones. Write 7.", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["ring", 48, 75, 70, 70]]}],
+    ["Now the 1. 1 one ÷ 10 = ? tenths", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["t", 203, 196, "?", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["1 one ÷ 10 = 1 tenth. Write 0.1.", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["t", 203, 196, "0.1", "b", 30], ["ring", 168, 75, 70, 70]]}],
+    ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["t", 203, 196, "0.1", "b", 30], ["t", 33, 261, "7", "b", 30], ["t", 125, 261, "0.1", "b", 30], ["ring", 187, 231, 96, 58]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the missing numbers.",
