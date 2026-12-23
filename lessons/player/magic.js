@@ -970,7 +970,7 @@
     }
     if (it && it.slide != null) {
       const a = it.pick != null ? cellAns(it.slide, it.pick) : clean(textOf(slides[it.slide] && slides[it.slide].querySelector('.answer')));
-      if (a && (m && m[1] === 'pre' || sameText(words, slideProblemText(it.slide, it.pick)))) return a;   // a check's slide words differ from the sheet's
+      if (a && (m && /^(pre|mastery)$/.test(m[1]) || sameText(words, slideProblemText(it.slide, it.pick)))) return a;   // a check's slide words differ from the sheet's
     }
     return byText(words);
   }

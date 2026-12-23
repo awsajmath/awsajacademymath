@@ -74,6 +74,7 @@ html.aplus #aphdr #apNF .bs{display:none}
 @media (max-width:1500px){html.aplus #aphdr #apNF .bl{display:none}html.aplus #aphdr #apNF .bs{display:inline}}
 @media (max-width:1240px){html.aplus #aphdr #apNF .bs{display:none}html.aplus #aphdr #apNF{min-width:56px;padding-left:10px;padding-right:10px}}
 html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:none}
+html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index:99995!important}html.nf-over #fbm{z-index:100000!important}
 #navbar .nb-nf{background:#fff;color:#1C2733;border:2px solid #1C2733;margin-right:10px;display:inline-flex;align-items:center;gap:6px}
 @media (max-width:1300px){#navbar .nb-nf .rl{display:none}}
 `;
@@ -617,7 +618,22 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return penRounds.get(r) + '/' + (G ? [G.mode, G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
-  function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
+  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, How this works, More)
+  // stands in front of the panel and its pens, and a running round waits (Tim 23 Dec)
+  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; });
+  // More > a button for the lesson itself (Guide, Tools, Highlight ...): the lesson comes to the front first, or nothing would show
+  const ANYWHERE = ['print', 'settings', 'fb', 'stimer', 'tour'];
+  const over = on => document.documentElement.classList.toggle('nf-over', on);
+  const holdRound = () => {   // wait while one is open; between two problems, as soon as the next one is up
+    if (!G || G.end || G.paused || AWAY || !topUp()) return;
+    if (G.card || G.rev || G.up) setTimeout(holdRound, 150); else togglePause();
+  };
+  document.addEventListener('click', e => {
+    if (!isOpen() || AWAY || !e.target.closest) return;
+    const m = e.target.closest('#sbMore [data-sb]'); if (m && !m.disabled && !e.target.closest('[data-pin]') && !ANYWHERE.includes(m.dataset.sb)) return away(true);
+    if (e.target.closest('#aphdr, #navbar')) setTimeout(holdRound, 0);
+  }, true);
+  function setBtns(on) { over(on); document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
   // the Lesson | Number Fluency switch (nfswitch.js, wave 3): a round sits under the lesson top bar so the switch stays in view
   const fullTop = () => (window.AwsajNFSwitch ? headerBottom() : 0) + 'px';
   function open(t) {
@@ -2175,7 +2191,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'done') return stopToPanel();
   }
   window.addEventListener('keydown', e => {
-    if (!isOpen() || AWAY) return;
+    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp())) return;
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
@@ -2239,7 +2255,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // shows it again and the round goes on. The doors view (nfswitch.js AwsajNFDoors.html) gets what it shows from doorCtx.
   let AWAY = false;
   function away(on) {
-    AWAY = !!on; const h = $('nfRoot'); if (h) h.style.display = AWAY ? 'none' : '';
+    AWAY = !!on; const h = $('nfRoot'); if (h) h.style.display = AWAY ? 'none' : ''; over(!AWAY && !!isOpen());
     if (AWAY && G && !G.end && !G.paused && !G.card) { togglePause(); G.swPaused = true; }
     else if (!AWAY && G && G.swPaused) { G.swPaused = false; if (G.paused) togglePause(); }
   }

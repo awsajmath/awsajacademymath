@@ -70,3 +70,5 @@ body.msview{margin:0;background:#fff}
 @media screen{body.msview{background:#888}body.msview .page.msp{margin:6mm auto;box-shadow:0 1px 6px rgba(0,0,0,.4)}}
 @media print{.ms-top{display:none!important}}
 @page{size:A4;margin:0}
+/* Show answer in the PDF view: at the foot of the problem, so the problem does not move (magic.js) */
+.ms-c .mg-note{position:absolute;left:4mm;right:16mm;bottom:3mm;text-align:left}
