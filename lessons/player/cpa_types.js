@@ -29660,7 +29660,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return see && K.end === 'both' ? eq.concat(['I land on', { v: r }]) : eq;
   }
   function swdDraw(K, stage, all, k, fin) {
-    const { a, b } = K, { S, now } = swdRead(all, k), make = stage === 'make', blue = fin && stage === 'write', W = 640, end = blue ? K.ans : '?'; let s = '', y = 0, T = 0, tail = '';
+    const { a, b } = K, { S, now } = swdRead(all, k), make = stage === 'make', blue = fin && stage === 'write', W = 640, end = blue ? K.ans : '?'; let s = '', y = 0, T = 0, tail = ''; if (K.crossed) S.gone = 1; // the card's own counters are crossed out already
     const story = K.st, st = !make && (story || K.k === 'part');
     if (st) { const L = story ? [[story.a[0], story.a[1], RED], [story.b[0], story.b[1], BLUE]] : [[a, 'whole', RED]].concat(S.part ? [[b, 'part', BLUE]] : []); if (K.k === 'part' && S.count) L.push([end, story ? 'do not' : 'part', BLUE]); s += swdStrip(W, L, S.ring && now.ringed); y = 74; }
     const fit = h => svg(W, h, s + tail), eqH = make ? 0 : 62, putEq = Y => { if (S.eq) tail += swdLineOf(W / 2, Y, swdEnd(K, stage === 'see', all[k]), blue); };
@@ -29735,7 +29735,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
 
     /* ---- the picture has the counters: "2 are crossed out. Write how many are left." */
     if (quick && el && el.querySelector && (m = /^(\d+) are crossed out\. Write how many are left\.$/.exec(t))) {
-      const v = el.querySelector('svg'), a = v ? v.querySelectorAll('circle').length : 0, x = v ? v.querySelectorAll('line').length : 0, b = +m[1]; if (x !== 2 * b || a <= b || a > 10) return null;
+      const v = el.querySelector('svg'), a = v ? v.querySelectorAll('circle').length : 0, x = v ? v.querySelectorAll('line').length : 0, b = +m[1]; if (x !== 2 * b || a <= b || a > 10) return null; K = { k: 'take-away', a, b, noun: '', end: 'left', crossed: true };
       return ret('take-away', [], [{ text: 'Count the counters that are not crossed out.', pic: () => swPic(swDots(a, b, { ask: true })) }]);
     }
     /* ---- take-away and count-back stories: a first, b go away */
