@@ -74,7 +74,7 @@ L = dict(
                    "SAY: 'From here, the giraffe is in front of the log.' Walk to the other side: 'Now I can see the log first. The giraffe is behind the log.' "
                    "ASK: 'Who is right?' (both) 'They look from different places.'"),
         dict(prompt="Find the bird. Explain: can Sara see it?",
-             svg=side(view([("tree", 130, 185, 180), ("bird", 210, 170, 54)], "Ali sees"), view([("bird", 120, 150, 50), ("tree", 130, 185, 180)], "Sara sees"), gap=40),
+             svg=side(view([("tree", 130, 185, 180), ("bird", 210, 170, 54)], "Ali sees"), view([("tree", 130, 185, 180)], "Sara sees"), gap=40),
              a="Ali: “The bird is next to the tree.” Sara: “I can't see the bird.” (The tree is in the way.)",
              notes="Put a toy bird on the ground next to the tree, on Ali's side. SAY (Ali): 'I can see the bird. It is next to the tree.' "
                    "Move to Sara's side: 'I can't see the bird. The tree is in the way.' Children move round and check."),

@@ -64,17 +64,17 @@
   "answer": "The ball is between the book and the can. Circle book and can."
  },
  "ido-0": {
-  "goal": "We find: the shape to the left of the square.",
+  "goal": "We find: the shape just to the left of the square.",
   "steps": [
    "Put your finger on the square.",
    "Hold up your left hand. The L is for left.",
-   "Look at the shape on that side of the square: the triangle.",
+   "Look at the shape next to the square on that side: the triangle.",
    "So circle B, the triangle."
   ],
-  "why": "Left is the side of your left hand, and the triangle is there.",
+  "why": "Left is the side of your left hand, and the triangle is next to the square there.",
   "say": [
    "Left is the L hand side.",
-   "The triangle is left of the square.",
+   "The triangle is just to the left.",
    "Circle B."
   ],
   "answer": "B, the triangle."

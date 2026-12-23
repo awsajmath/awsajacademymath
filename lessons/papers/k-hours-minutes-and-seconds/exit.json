@@ -21,10 +21,10 @@
   {
    "id": "K_Hours_minutes_and_seconds-exit-1",
    "n": 1,
-   "prompt": "Wash your hands. Circle the unit.",
+   "prompt": "Jump 1 time. Circle the unit.",
    "kind": "text",
    "answer_line": "seconds minutes hours",
-   "read_aloud": "Say: \"Wash your hands. Circle the unit.\"",
+   "read_aloud": "Say: \"Jump 1 time. Circle the unit.\"",
    "ccss": "1.MD.B.3",
    "source_lesson": {
     "title": "Hours, minutes and seconds",

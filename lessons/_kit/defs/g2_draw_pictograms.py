@@ -81,7 +81,7 @@ L = dict(
              a="apple 8, banana 4, grapes 6, melon 3 squares"),
         dict(stars=3, prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose apple than melon.", svg=FRUIT_T, wide=True,
              work=fr("1. {S} children") + fr("2. {S} more"), multistep=False, a="1. 8 + 4 + 6 + 3 = 21 children. 2. 8 − 3 = 5 more"),
-        dict(stars=3, prompt="10 people voted for red. Twice as many voted for blue. Half as many voted for green. Complete the pictogram. 1 circle = 5 people.",
+        dict(stars=3, prompt="10 people voted for red. Twice as many voted for blue. Half as many as red voted for green. Complete the pictogram. 1 circle = 5 people.",
              svg=pictogram(["red", "blue", "green"], [None, None, None], key="5 people", head=("Color", "Pictogram"), slots=5), work=True,
              a="red 10: 2 circles. blue 20: 4 circles. green 5: 1 circle."),
     ],

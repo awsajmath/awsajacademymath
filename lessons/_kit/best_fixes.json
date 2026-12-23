@@ -19631,7 +19631,7 @@
    "why": [
     "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
    ],
-   "ctx": "e}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where faces meet.”</p></details>"
+   "ctx": "e}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where surfaces meet.”</p></details>"
   },
   {
    "q": "fit-18dec g1-count-edges-on-3d-shapes#7",

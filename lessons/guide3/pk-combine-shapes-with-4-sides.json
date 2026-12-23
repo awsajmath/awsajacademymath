@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the ball under the table?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Circles the ball on the table."}},
   {"n": 4, "say": "Today we join and fold shapes to make new shapes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and name squares and rectangles.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which shape is the square?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the rectangle for the square."}},
-  {"n": 6, "say": "Let's check our answers.", "ask": "Which shape has 2 long sides?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the square for the rectangle."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Which shape has 2 long sides?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the triangle: it has 3 sides, not 4."}},
   {"n": 7, "say": "We join or fold shapes to make new shapes.", "ask": "What does fold mean?", "look_for": {"right": "Bend the paper so the edges meet.", "mistake": "Thinks fold means cut."}},
   {"n": 8, "say": "I join 2 rectangles.", "ask": "What shape do they make?", "look_for": {"right": "A square. The shapes make a square.", "mistake": "Lets the shapes overlap."}},
   {"n": 9, "say": "I fold the square.", "ask": "What shape do you see?", "look_for": {"right": "A rectangle.", "mistake": "Still calls it a square."}},

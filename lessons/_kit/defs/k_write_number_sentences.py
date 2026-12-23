@@ -321,7 +321,7 @@ L["warm4_guides"] = [
         tools=[{"k": "hundred", "window": [11, 60], "shade": [20, 30, 40]}],
         support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column: 20, 30, 40, 50."],
                      say="“20, 30, 40, 50.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
-    _gd(intro="In this box we count the tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
+    _gd(intro="In this box we count in tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
         ell="Frame: “6 tens is 60.”", tier2="Slide a finger along each rod: “10.”", watch="Writing 6. Response: “Each rod is 10. Count in 10s.”",
         tools=[{"k": "bundles", "tens": 6, "ones": 0}],
         support=dict(concrete=["Put out 6 ten rods.", "Touch each rod and say 10, 20, 30, 40, 50, 60."], visual=["Write 10 on each rod.", "Count in 10s: 60."],

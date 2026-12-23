@@ -47,10 +47,10 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Circle what you do <b>after</b> breakfast.", svg=rc(["wake", "school"]), wide=True, work=choices(["wake up", "school"]), a="school"),
-        dict(prompt="Rashid says: “This is the right order.” Circle True or False.", svg=rc(["bed", "bowl", "school"], s=150), wide=True, work=TF,
+        dict(prompt="Rashid says: “This is the right order.” Circle True or False.", svg=rc(["bed", "school", "bowl"], s=150), wide=True, work=TF,
              a="False. Breakfast, school, then bed."),
         dict(prompt="When do we go to bed? Circle the word.", svg=rc(["bed"], s=160), work=DAY, a="evening"),
-        dict(prompt="Circle the word.", svg=rc(["brush", "bed"]), wide=True,
+        dict(prompt="Circle the word.", svg=rc(["brush", "bed"], night=("brush",)), wide=True,
              work='<p class="frame">I brush my teeth ' + pick("before", "after") + ' bed.</p>', a="before"),
     ],
     youdo=[

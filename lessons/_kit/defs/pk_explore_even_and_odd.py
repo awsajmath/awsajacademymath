@@ -378,13 +378,13 @@ set_nopencil(L, {
 from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
 _PAIR = "Reteach the prerequisite: make pairs: 2 children hold hands. Then put cubes 2 by 2, side by side. Is anyone left with no partner?"
 _CNT = "Reteach the prerequisite: count to 10: touch each one once and say one number. The last number is how many."
-# a partly worked We Do 1 (the I Do 1 type): 5 spots are counted and 4 are already in pairs in the frame; children put the last one and say odd or even
-add_problem(L, "wedo", dict(prompt="Count the spots. Find: odd or even.", svg=show(alien(eyes=2, spots=5, s=220, col=BLUE), 4),
+# a partly worked We Do 1 (the I Do 1 type): 5 spots are counted and the 5 counters are in the frame (2 pairs and 1); children point to the last one and say odd or even
+add_problem(L, "wedo", dict(prompt="Count the spots. Find: odd or even.", svg=show(alien(eyes=2, spots=5, s=220, col=BLUE), 5),
                             a="5 spots. One is left over: “5 is odd.”",
-                            notes="Partly worked: the spots are counted (5) and 4 are already in the frame in pairs. Children put the last counter: it has no partner. All say: “5 is odd.”"),
+                            notes="Partly worked: the spots are counted (5) and the 5 counters are in the frame: 4 are in pairs. Children point to the last counter: it has no partner. All say: “5 is odd.”"),
             dict(intro="In this problem we finish the last step.", point="4 spots are in pairs. The last spot has no partner, so 5 is odd.",
-                 steps=["Count the spots together: 5.", "Point to the frame: 4 are in pairs.", "Children put the last counter: no partner.", "Say: “5 is odd. One is left over.”"],
-                 say="“4 are in pairs. Put the last one. Does it have a partner?”", student="“5 is odd because one is left over.”",
+                 steps=["Count the spots together: 5.", "Point to the frame: 4 are in pairs.", "Point to the last counter: no partner.", "Say: “5 is odd. One is left over.”"],
+                 say="“4 are in pairs. Look at the last one. Does it have a partner?”", student="“5 is odd because one is left over.”",
                  ell="Frame: “___ is odd because one is left over.”", tier2="Put real cubes 2 by 2 on the table.",
                  watch="Saying even because there are many. Response: “Look at the last one. Does it have a partner?”", stuck=_PAIR,
                  tools=[{"k": "tenframe", "count": 5}]),

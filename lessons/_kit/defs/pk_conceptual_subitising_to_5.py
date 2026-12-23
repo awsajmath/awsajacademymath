@@ -79,7 +79,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Look at the plate. Say: “I see ___ and ___. There are ___.”", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
-             a="“I see 1 and 4. There are 5 in all.” Moved: still 5."),
+             a="“I see 1 and 4. There are 5 in all.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Cannot see groups in one color:</b> circle each small group with a finger: “See 4 here, 1 here.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Two-color counters on the tables. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: how many in all. Leave the drawing (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, on the carpet)</h4><ul><li>Flash a plate of 1 red and 4 yellow: “What do you see?” “I see 1 and 4. 5 in all.”</li><li>Move the counters: “Is it still 5?” Yes.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, on the carpet)</h4><ul><li>Flash a plate of 1 red and 4 yellow: “What do you see?” “I see 1 and 4. 5 in all.”</li><li>If time, out loud: move the counters. “Is it still 5?” Yes.</li></ul>
 <h4>Show call</h4><p>Pairs find 2 dot plates with the same parts in a new arrangement. “How do you know they are the same?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I see ___ and ___.” “There are ___ in all.”</p><h4>Support</h4><p>Red and yellow counters to copy the picture.</p>""",
@@ -193,9 +193,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Show what you see.",
-        steps=["Flash the plate.", "Child says: “I see 1 and 4.”", "Child says: “5 in all.”", "Move the counters. Ask: “Still 5?”"],
+        steps=["Flash the plate.", "Child says: “I see 1 and 4.”", "Child says: “5 in all.”"],
         tools=[{"k": "dotcards", "n": 5, "layout": "dice", "parts": [1, 4], "flash": 2}, {"k": "partwhole", "whole": 5, "parts": [1, 4]}],
-        point="See 2 groups and combine them; moving the dots does not change the whole.", reveals="Sees 1 and 4 without counting; knows it is still 5 when moved.",
+        point="See 2 groups and put them together to say how many in all.", reveals="Sees 1 and 4 without counting and says 5 in all.",
         ell="Frame: “I see ___ and ___. There are ___ in all.”", tier2="Let the child use counters.",
         watch="Counting one by one. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -349,7 +349,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use counters to show 2 red dots and 2 blue dots.', correct_when='Builds it: 2 red and 2 blue dots; 4 in all', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice', 'parts': [2, 2]}),
     ],
     "exit": [
-        dict(mode='build', prompt='Show what you see.', correct_when='Builds it: “I see 1 and 4. There are 5 in all.” Moved: still 5.', tool={'k': 'dotcards', 'n': 5, 'layout': 'dice', 'parts': [1, 4], 'flash': 2}),
+        dict(mode='build', prompt='Show what you see.', correct_when='Builds it: “I see 1 and 4. There are 5 in all.”', tool={'k': 'dotcards', 'n': 5, 'layout': 'dice', 'parts': [1, 4], 'flash': 2}),
     ],
 })
 
