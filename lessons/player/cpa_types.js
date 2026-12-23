@@ -32498,6 +32498,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const out = []; let j = m - 1; for (let i = n - 1; i >= 0; i--) { out[i] = j; j = from[i][j]; } return out;
   }
   function ghWrite(see, w, own) {   // own: the problem's own picture for each written step (<q>.pic.write), when the written method is another one (columns)
+    if (!see.length && own) see = [{ text: '', pic: () => '' }];   // written steps only (PreK, exit tickets)
     const L = see.filter(x => x.pic), z = L[L.length - 1]; if (!z) return see;
     const D0 = own ? ghSteps(own.map(s => ['', s])).map(x => { try { return x.pic ? x.pic() : ''; } catch (e) { console.warn('cpa write', e); return ''; } }) : null;   // drawn now, while the card is clean
     z.always = 'all'; z.write = (said, now, o) => { if (D0 && D0.length === o.all.length && D0[o.k]) return D0[o.k]; if (w && w.length === o.all.length && L[w[o.k]]) return L[w[o.k]].pic();
