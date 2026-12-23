@@ -368,7 +368,7 @@
   ],
   "answer": "6 + 4 = 10. There are 10 candies.",
   "pic": {
-   "fp": "c338r4",
+   "fp": "1716qss",
    "make": [
     ["Put 6 red counters for Majid.", {"k": "gk", "p": [["tf", 6, 0]]}],
     ["Put 4 blue counters for Joud.", {"k": "gk", "p": [["tf", 6, 4]]}],

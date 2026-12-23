@@ -257,10 +257,10 @@
  "pre-0": {
   "goal": "We find: the plate that is not the same.",
   "steps": [
-   "Plate 1 has 3 sweets.",
-   "Plate 2 has 3 sweets.",
+   "Plate 1 has 3 candies.",
+   "Plate 2 has 3 candies.",
    "Look at plate 3. Is it 3 too?",
-   "So circle plate 3. It has only 2 sweets."
+   "So circle plate 3. It has only 2 candies."
   ],
   "why": "Equal groups have the same number in each group.",
   "say": [
@@ -268,12 +268,12 @@
    "3 on this plate.",
    "2 is not the same."
   ],
-  "answer": "The last plate is not the same. It has 2 sweets.",
+  "answer": "The last plate is not the same. It has 2 candies.",
   "pic": {
    "fp": "1qfdzbe",
    "see": [
-    ["Touch the sweets on plate 1. Count: 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30]]}],
-    ["Count the sweets on plate 2 and plate 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30], ["t", 221, 90, "?", "b", 30], ["t", 371, 90, "?", "b", 30]]}],
+    ["Touch the candies on plate 1. Count: 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30]]}],
+    ["Count the candies on plate 2 and plate 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30], ["t", 221, 90, "?", "b", 30], ["t", 371, 90, "?", "b", 30]]}],
     ["So circle the plate with a different number.", {"k": "own"}]
    ]
   }
@@ -361,18 +361,18 @@
   "steps": [
    "Count the plates: 1, 2, 3, 4.",
    "One plate has 3. The groups are not equal.",
-   "Add all the sweets: 2 + 3 + 2 + 2.",
-   "So there are 9 sweets, not 8. Circle False."
+   "Add all the candies: 2 + 3 + 2 + 2.",
+   "So there are 9 candies, not 8. Circle False."
   ],
   "why": "Equal groups have the same number on every plate.",
   "say": [
    "One plate has 3.",
    "The groups are not equal.",
-   "There are 9 sweets, not 8."
+   "There are 9 candies, not 8."
   ],
   "answer": "False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
   "pic": {
-   "fp": "1vtpn9c",
+   "fp": "19yvva5",
    "make": [
     ["Put 2, 3, 2, 2 counters on 4 plates.", {"k": "gk", "p": [["row", ["grp", 1, 2, {}], ["grp", 1, 3, {}], ["grp", 1, 2, {}], ["grp", 1, 2, {}]]]}],
     ["Count each plate. Is it always 2?", "="],
@@ -380,9 +380,9 @@
    ],
    "see": [
     ["Read what Jassim says two times. Look at the 4 plates.", {"k": "own"}],
-    ["Count plate 1. It has 2 sweets.", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 77, 98, "2", "b", 30]]}],
+    ["Count plate 1. It has 2 candies.", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 77, 98, "2", "b", 30]]}],
     ["Count the other plates. Is it always 2?", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 77, 98, "2", "b", 30], ["t", 239, 98, "?", "b", 30], ["t", 401, 98, "?", "b", 30], ["t", 563, 98, "?", "b", 30]]}],
-    ["Count all the sweets. Are there 8?", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 57, 98, "1", "b", 30], ["t", 97, 98, "2", "b", 30], ["t", 199, 98, "3", "b", 30], ["t", 239, 98, "4", "b", 30], ["t", 279, 98, "5", "b", 30], ["t", 381, 98, "6", "b", 30], ["t", 421, 98, "7", "b", 30], ["t", 533, 98, "8", "b", 30], ["t", 593, 98, "?", "b", 30]]}],
+    ["Count all the candies. Are there 8?", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 57, 98, "1", "b", 30], ["t", 97, 98, "2", "b", 30], ["t", 199, 98, "3", "b", 30], ["t", 239, 98, "4", "b", 30], ["t", 279, 98, "5", "b", 30], ["t", 381, 98, "6", "b", 30], ["t", 421, 98, "7", "b", 30], ["t", 533, 98, "8", "b", 30], ["t", 593, 98, "?", "b", 30]]}],
     ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
    ]
   }

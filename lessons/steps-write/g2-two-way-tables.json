@@ -322,5 +322,99 @@
    "65 − 30 = 35."
   ],
   "answer": "65 − 30 = 35."
+ },
+ "wedo-2": {
+  "goal": "We decide: did 42 people come on Saturday?",
+  "steps": [
+   "Saturday has 42 adults and 13 children.",
+   "Rashid counted only the adults.",
+   "Add the adults and the children.",
+   "So 42 + 13 = 55. 55 people came, not 42. Circle False."
+  ],
+  "why": "To find all the people on Saturday, add both numbers in the row.",
+  "say": [
+   "42 is only the adults.",
+   "42 + 13 = 55.",
+   "It is False."
+  ],
+  "answer": "False. 42 is only the adults. 42 + 13 = 55 people came.",
+  "pic": {
+   "fp": "1hu5jpf",
+   "make": [
+    ["Build the adults on Saturday: 4 rods and 2 cubes. This is 42.", {"k": "gk", "p": [["b10", 0, 4, 2, {"lab": "42 adults"}]]}],
+    ["Build the children on Saturday beside them: 1 rod and 3 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "42 adults"}], ["b10", 0, 1, 3, {"lab": "13 children"}], {"gap": 50}]]}],
+    ["All these people came on Saturday. Is the whole group 42, or more than 42?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "42 adults"}], ["b10", 0, 1, 3, {"lab": "13 children"}], {"gap": 50}]]}, {"k": "eq", "rows": ["42 + 13 = ?"]}]]
+   ],
+   "see": [
+    ["Rashid says 42 people came on Saturday. Find the Saturday row.", {"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]]}],
+    ["Find 42. Look up to the top of its column. Who are the 42?", {"k": "own", "marks": [["ring", 188, 62, 78, 42]]}],
+    ["The 42 are only the adults.", {"k": "own", "marks": [["ring", 188, 62, 78, 42], ["ring", 172, 8, 110, 42]]}],
+    ["Look at the other number in the Saturday row. 13 children came too.", {"k": "own", "marks": [["ring", 318, 62, 78, 42], ["ring", 296, 5, 122, 48]]}],
+    ["Put all the Saturday people together. 42 + 13 = ?", [{"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"top": "? people on Saturday", "parts": [[42, "42 adults", "b"], [13, "13", "o"]], "under": [[1, 1, "children"]]}]}]],
+    ["So find the total. Is it 42? Circle True or False.", [{"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many chose Swim, and how many more than Run.",
+  "steps": [
+   "8 + 7 = 15. This is Swim.",
+   "3 + 6 = 9. This is Run.",
+   "How many more? Subtract Run from Swim.",
+   "So 15 − 9 = 6. 15 children chose Swim. 6 more chose Swim than Run."
+  ],
+  "why": "First add each row. Then compare the two totals.",
+  "say": [
+   "8 + 7 = 15.",
+   "3 + 6 = 9.",
+   "15 − 9 = 6."
+  ],
+  "answer": "1. 15 children chose Swim. 2. 6 more chose Swim than Run.",
+  "pic": {
+   "fp": "rsuvk2",
+   "make": [
+    ["Make the Swim row with counters. Put 8 red for the boys and 7 blue for the girls.", {"k": "gk", "p": [["tf", 8, 7]]}],
+    ["2 blue counters fill the first ten. 8 + 7 = ? How many children chose Swim?", {"k": "gk", "p": [["tf", 8, 7]]}],
+    ["Now make the Run row. Put 3 red for the boys and 6 blue for the girls. How many?", {"k": "gk", "p": [["row", ["t", "Run", "n", 24], ["cu", [[3, "r"], [6, "b"]], {"per": 11}]]]}],
+    ["3 + 6 = 9. Line up the 2 rows, Swim on top. How many more are in the Swim row?", {"k": "gk", "p": [["col", ["cu", [[8, "r"], [7, "b"]], {"per": 16}], ["cu", [[3, "r"], [6, "b"]], {"per": 16}]]]}]
+   ],
+   "see": [
+    ["Question 1 is about Swim. Find the Swim row: 8 boys and 7 girls.", {"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]]}],
+    ["Add the 2 numbers in the Swim row. 8 + 7 = ? Write it for question 1.", [{"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "top": "?", "parts": [[8, "8", "b"], [7, "7", "b"]]}]}]],
+    ["Question 2 is about Swim and Run. Find the Run row. 3 + 6 = ?", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "?", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
+    ["3 + 6 = 9. 9 children chose Run.", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "9", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
+    ["So compare the 2 rows. Write how many more children chose Swim than Run.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "parts": [[8, "8", "b"], [7, "7", "b"]]}, {"lab": "Run", "parts": [[9, "9", "g"], [6, "? more", "w", "d"]]}]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is the Girls total 9?",
+  "steps": [
+   "Find the Girls column.",
+   "The numbers are 3 and 6.",
+   "Add down the column.",
+   "So 3 + 6 = 9. The Girls total is 9. Circle True."
+  ],
+  "why": "A column total is all the numbers in that column added together.",
+  "say": [
+   "Find the Girls column.",
+   "3 + 6 = 9.",
+   "It is True."
+  ],
+  "answer": "True. 3 + 6 = 9.",
+  "pic": {
+   "fp": "15djhsf",
+   "make": [
+    ["Lay a paper strip on the table beside the Girls column. Read down: 3, 6.", {"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]]}],
+    ["Take 3 red counters and 6 blue counters. These are the girls.", {"k": "gk", "p": [["cu", [[3, "r"], [6, "b"]], {"per": 11}]]}],
+    ["Push the counters together. Start at 3 and count on. Do you get 9?", [{"k": "gk", "p": [["cu", [[3, "r"], [6, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["3 + 6 = ?"]}]]
+   ],
+   "see": [
+    ["The sentence is about the Girls total. Find the word Girls in the table.", {"k": "own", "marks": [["ring", 284, 8, 90, 42]]}],
+    ["Go down the Girls column. The numbers are 3 and 6.", {"k": "own", "marks": [["ring", 299, 62, 60, 42], ["ring", 299, 116, 60, 42]]}],
+    ["Add down the column. Start at 3 and jump 6. Where do you land? 3 + 6 = ?", [{"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 1, 2, 3], "ask": [9], "jumps": [[0, 3, "3 red"], [3, 9, "6 blue"]]}]],
+    ["So write the sum. Is the total 9? Circle True or False.", [{"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

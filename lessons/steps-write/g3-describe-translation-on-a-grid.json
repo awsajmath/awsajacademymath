@@ -258,8 +258,8 @@
   "goal": "We find: how triangle A moves to triangle B.",
   "steps": [
    "Pick the ringed corner of triangle A. Find the same corner of triangle B.",
-   "Count the squares right until you are under that corner of B: 4.",
-   "Then count the squares up to the corner of B: 2.",
+   "Count the squares right until you are under that corner of B.",
+   "Then count the squares up to the corner of B.",
    "So triangle A moves 4 squares right and 2 squares up."
   ],
   "why": "Every corner moves the same way, so one corner shows the whole move.",
@@ -268,8 +268,24 @@
    "Count right, then up.",
    "4 right, 2 up."
   ],
-  "answer": "4 squares right and 2 squares up",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "Triangle A moves 4 squares right and 2 squares up.",
+  "pic": {
+   "fp": "gng919",
+   "make": [
+    ["Put a red counter on the ringed corner of triangle A.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["dot", 96.8, 258.4, "r"]]}],
+    ["Put a green counter on the same corner of triangle B.", {"k": "own", "marks": [["dot", 96.8, 258.4, "r"], ["dot", 272.8, 170.4, "g"]]}],
+    ["Slide the red counter right, 1 square at a time. Count: 1, 2, ...", {"k": "own", "marks": [["arrow", 96.8, 258.4, 172.8, 258.4, "r"], ["dot", 184.8, 258.4, "r"], ["dot", 272.8, 170.4, "g"], ["t", 118.8, 280, "1", "r", 26], ["t", 162.8, 280, "2", "r", 26]]}],
+    ["Stop under the green counter. Then slide up to it. Count the squares up.", {"k": "own", "marks": [["dot", 272.8, 258.4, "r"], ["dot", 272.8, 170.4, "g"], ["arrow", 272.8, 246.39999999999998, 272.8, 186.4, "r"], ["t", 298, 214.4, "?", "r", 30]]}]
+   ],
+   "see": [
+    ["Look at the 2 triangles. Triangle A slides to triangle B.", {"k": "own"}],
+    ["Look at the ringed corner of triangle A. Find the same corner of triangle B.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["ring", 253.8, 151.4, 38, 38]]}],
+    ["Draw an arrow right from the corner of A. Stop under the corner of B.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["ring", 253.8, 151.4, 38, 38], ["arrow", 96.8, 258.4, 272.8, 258.4, "r"]]}],
+    ["Count the squares along the arrow: 1, 2, ... Count squares, not lines.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["ring", 253.8, 151.4, 38, 38], ["arrow", 96.8, 258.4, 272.8, 258.4, "r"], ["t", 118.8, 280, "1", "r", 26], ["t", 162.8, 280, "2", "r", 26], ["t", 228.8, 280, "?", "r", 30]]}],
+    ["Now draw an arrow up to the corner of B. Count the squares up.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["ring", 253.8, 151.4, 38, 38], ["arrow", 96.8, 258.4, 272.8, 258.4, "r"], ["arrow", 272.8, 258.4, 272.8, 185.4, "g"], ["t", 298, 214.4, "?", "r", 30]]}],
+    ["So write how many squares right and how many squares up.", {"k": "own", "marks": [["ring", 77.8, 239.39999999999998, 38, 38], ["ring", 253.8, 151.4, 38, 38], ["arrow", 96.8, 258.4, 272.8, 258.4, "r"], ["arrow", 272.8, 258.4, 272.8, 185.4, "g"], ["t", 184.8, 280, "?", "r", 30], ["t", 298, 214.4, "?", "r", 30]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: how rectangle A moves to rectangle B.",

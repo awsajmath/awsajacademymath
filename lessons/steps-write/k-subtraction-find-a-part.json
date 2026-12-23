@@ -92,21 +92,39 @@
    "It joins both parts.",
    "The whole is 9."
   ],
-  "answer": "The whole is 9."
+  "answer": "The whole is 9.",
+  "pic": {
+   "fp": "1ttd4gu",
+   "see": [
+    ["Point to the 3 numbers: 9, 5 and 4.", {"k": "own", "crop": [-6, -4, 174, 162]}],
+    ["Follow the lines. Which circle joins to both parts?", {"k": "own", "crop": [-6, -4, 174, 162], "marks": [["line", 64.6, 67.8, 54.4, 86.4, "g"], ["line", 97.4, 67.8, 107.6, 86.4, "g"]]}],
+    ["Put the 2 parts together. That is the whole.", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "whole = ?", "per": 11}]]}]],
+    ["So circle the number that is the whole.", {"k": "own", "crop": [-6, -4, 174, 162]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: how many green cubes?",
   "steps": [
    "Find the green cubes.",
-   "Touch and count: 1, 2, 3.",
-   "So there are 3 green cubes."
+   "Touch each green cube. Count: 1, 2 ...",
+   "So the last number is 3. There are 3 green cubes."
   ],
-  "why": "We said 3 for the last green cube.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "A tower of 5 has 2 parts.",
+   "Touch and count.",
+   "The last number is 3.",
    "There are 3 green cubes."
   ],
-  "answer": "There are 3 green cubes."
+  "answer": "There are 3 green cubes.",
+  "pic": {
+   "fp": "1h3fdlh",
+   "see": [
+    ["Look at the tower. Point to the green cubes.", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["path", "M1,1 h46 v125 h-46 Z", "b"]]}],
+    ["Touch each green cube. Count: 1, 2 ...", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["t", 24, 24, "1", "w", 26], ["t", 24, 64, "2", "w", 26], ["t", 24, 104, "?", "w", 26]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["path", "M1,1 h46 v125 h-46 Z", "b"], ["t", 75, 64, "?", "b", 34]]}]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many balloons are not red.",
@@ -173,7 +191,23 @@
    "The whole comes first.",
    "I circle 5 − 2 = 3."
   ],
-  "answer": "5 − 2 = 3 is right."
+  "answer": "5 − 2 = 3 is right.",
+  "pic": {
+   "fp": "1pcnj6d",
+   "make": [
+    ["Take 2 counters. Can you take 5 away?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["t", "Take away 5?", "k", 30]]}],
+    ["No. 2 is not enough. Take 5 counters.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Take 2 away. How many are left?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 2, "lab": "? left", "per": 11}]]}],
+    ["3 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 2, "lab": "3 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the top circle. It is the whole.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24]]}],
+    ["Look at 2 and 3. They are the parts.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}],
+    ["Point to the first one. Does it start with the whole?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"], "now": [0]}]],
+    ["Point to the next one. Does it start with the whole?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"], "now": [1]}]],
+    ["So circle the one that starts with the whole.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the other part. 8 − 4.",
@@ -295,9 +329,9 @@
  "youdo-5": {
   "goal": "We find: a subtraction for the shapes.",
   "steps": [
-   "Count all the shapes: 8. That is the whole.",
-   "Count the triangles: 5. That is one part.",
-   "The squares are the other part: 3.",
+   "There are 8 shapes. That is the whole.",
+   "There are 5 triangles. That is one part.",
+   "Take the triangles away. Count the squares.",
    "So 8 − 5 = 3."
   ],
   "why": "5 triangles and 3 squares make 8 shapes. 8 − 3 = 5 is also right.",
@@ -306,14 +340,30 @@
    "Take away 1 part.",
    "8 − 5 = 3."
   ],
-  "answer": "8 − 5 = 3 (or 8 − 3 = 5)."
+  "answer": "8 − 5 = 3 (or 8 − 3 = 5).",
+  "note": "8 − 3 = 5 is also right: take the squares away.",
+  "pic": {
+   "fp": "1fl1ym1",
+   "make": [
+    ["Put 5 red counters for the triangles.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Put 3 blue counters for the squares. That is 8 in all.", {"k": "gk", "p": [["cu", [[5, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Take the red ones away. How many are left?", {"k": "gk", "p": [["cu", [[5, "e"], [3, "b"]], {"per": 11}], ["eq", "8 − 5 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Look at the shapes. There are 8 in all.", {"k": "own"}],
+    ["Count the triangles.", {"k": "own", "marks": [["path", "M2,2 H248 V54 H61 V126 H2 Z", "b"]]}],
+    ["There are 5 triangles. 5 is one part.", {"k": "own", "marks": [["t", 29, 36, "1", "w", 22], ["t", 93, 36, "2", "w", 22], ["t", 157, 36, "3", "w", 22], ["t", 221, 36, "4", "w", 22], ["t", 29, 106, "5", "w", 22]]}],
+    ["Cross out the triangles. How many shapes are left?", [{"k": "own", "h": 190, "marks": [["x", 9, 8, 40, 40], ["x", 73, 8, 40, 40], ["x", 137, 8, 40, 40], ["x", 201, 8, 40, 40], ["x", 9, 78, 40, 40]]}, {"k": "gk", "p": [["eq", "8 − 5 = [?]", 44]]}]],
+    ["So write the subtraction.", [{"k": "own", "h": 190, "marks": [["x", 9, 8, 40, 40], ["x", 73, 8, 40, 40], ["x", 137, 8, 40, 40], ["x", 201, 8, 40, 40], ["x", 9, 78, 40, 40]]}, {"k": "gk", "p": [["eq", "8 − [ ] = [ ]", 44]]}]]
+   ]
+  }
  },
  "youdo-6": {
-  "goal": "We find: 2 subtractions. The whole is 9. The parts are 6 and 3.",
+  "goal": "We find: 2 subtractions for the whole 9.",
   "steps": [
-   "The whole is 9.",
-   "Take away 6: 3 are left. 9 − 6 = 3.",
-   "Take away 3: 6 are left. 9 − 3 = 6.",
+   "The whole is 9. It goes first.",
+   "Take away the part 6. The other part is left.",
+   "Then take away the part 3. The other part is left.",
    "So 9 − 6 = 3 and 9 − 3 = 6."
   ],
   "why": "6 and 3 make 9, so taking away one part leaves the other.",
@@ -322,7 +372,21 @@
    "9 − 6 = 3.",
    "9 − 3 = 6."
   ],
-  "answer": "9 − 6 = 3 and 9 − 3 = 6."
+  "answer": "9 − 6 = 3 and 9 − 3 = 6.",
+  "pic": {
+   "fp": "1jv35if",
+   "make": [
+    ["Take 6 red and 3 blue counters. That is 9.", {"k": "gk", "p": [["cu", [[6, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Take the 6 red away. How many are left?", {"k": "gk", "p": [["cu", [[6, "e"], [3, "b"]], {"per": 11}], ["eq", "9 − 6 = [?]", 44]]}],
+    ["Put them back. Take the 3 blue away. How many are left?", {"k": "gk", "p": [["cu", [[6, "r"], [3, "e"]], {"per": 11}], ["eq", "9 − 3 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Look at the top circle. The whole is 9.", {"k": "own", "crop": [-6, -4, 174, 162], "marks": [["path", "M44,38 a37,37 0 1,0 74,0 a37,37 0 1,0 -74,0", "b"]]}],
+    ["Take away the part 6. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 14, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 6 = [?]", 44]]}]],
+    ["Now take away the part 3. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 100, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 3 = [?]", 44]]}]],
+    ["So write the 2 subtractions. Put the whole first.", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190}, {"k": "gk", "p": [["eq", "9 − [ ] = [ ]", 44], ["eq", "9 − [ ] = [ ]", 44]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: Wafa writes 2 − 5 = 3. True or False?",
@@ -338,7 +402,22 @@
    "I circle False.",
    "5 − 2 = 3."
   ],
-  "answer": "It is False. The right one is 5 − 2 = 3."
+  "answer": "It is False. The right one is 5 − 2 = 3.",
+  "pic": {
+   "fp": "1r9trx3",
+   "make": [
+    ["Take 2 counters. Can you take 5 away?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["t", "Take away 5?", "k", 30]]}],
+    ["No. 2 is not enough. Put 3 more counters.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Now take the 2 red away. 3 are left. How many at the start?", {"k": "gk", "p": [["cu", [[2, "e"], [3, "b"]], {"per": 11}], ["eq", "[?] − 2 = 3", 44]]}]
+   ],
+   "see": [
+    ["Look at the top circle. It is the whole.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24]]}],
+    ["Look at 2 and 3. They are the parts.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}],
+    ["Wafa starts with 2. Is 2 the whole or a part?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 180, "marks": [["path", "M1,136 a43,43 0 1,0 86,0 a43,43 0 1,0 -86,0", "b"], ["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "{r:2} − 5 = 3", 44]]}]],
+    ["2 is a part. The whole must go first.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 180, "marks": [["path", "M50,44 a43,43 0 1,0 86,0 a43,43 0 1,0 -86,0", "b"], ["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "{r:2} − 5 = 3", 44]]}]],
+    ["So circle True or False. Write the whole first.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 165, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "2 − 5 = 3", 38], ["eq", "[?] − 2 = 3", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the other part. 6 − 2.",

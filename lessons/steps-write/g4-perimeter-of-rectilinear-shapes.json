@@ -324,164 +324,125 @@
   "pic": {
    "fp": "11hyuaj",
    "see": [
-    [
-     "Draw one bar with all 6 numbers.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          2,
-          "2",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ],
-         [
-          4,
-          "4",
-          "g"
-         ],
-         [
-          8,
-          "8",
-          "p"
-         ],
-         [
-          6,
-          "6",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add 2 numbers at a time. 5 + 2 = 7. 3 + 4 = 7. 8 + 6 = 14.",
-     {
-      "+": 1,
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          2,
-          "2",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ],
-         [
-          4,
-          "4",
-          "g"
-         ],
-         [
-          8,
-          "8",
-          "p"
-         ],
-         [
-          6,
-          "6",
-          "p"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "7"
-         ],
-         [
-          2,
-          3,
-          "7"
-         ],
-         [
-          4,
-          5,
-          "14"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So add the parts: 7 and 7 is 14. Then add 14 more. Write the total.",
-     {
-      "+": 1,
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          5,
-          "5",
-          "o"
-         ],
-         [
-          2,
-          "2",
-          "o"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ],
-         [
-          4,
-          "4",
-          "g"
-         ],
-         [
-          8,
-          "8",
-          "p"
-         ],
-         [
-          6,
-          "6",
-          "p"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "14"
-         ],
-         [
-          4,
-          5,
-          "14"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw one bar with all 6 numbers.", {"k": "bar", "rows": [{"top": "?", "parts": [[5, "5", "o"], [2, "2", "o"], [3, "3", "g"], [4, "4", "g"], [8, "8", "p"], [6, "6", "p"]]}]}],
+    ["Add 2 numbers at a time. 5 + 2 = 7. 3 + 4 = 7. 8 + 6 = 14.", {"+": 1, "rows": [{"top": "?", "parts": [[5, "5", "o"], [2, "2", "o"], [3, "3", "g"], [4, "4", "g"], [8, "8", "p"], [6, "6", "p"]], "under": [[0, 1, "7"], [2, 3, "7"], [4, 5, "14"]]}]}],
+    ["So add the parts: 7 and 7 is 14. Then add 14 more. Write the total.", {"+": 1, "rows": [{"top": "?", "parts": [[5, "5", "o"], [2, "2", "o"], [3, "3", "g"], [4, "4", "g"], [8, "8", "p"], [6, "6", "p"]], "under": [[0, 3, "14"], [4, 5, "14"]]}]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: which angle is obtuse.",
+  "steps": [
+   "An obtuse angle opens more than a right angle.",
+   "A opens less than a right angle. No.",
+   "B is a right angle. No.",
+   "So circle C. It opens more than a right angle."
+  ],
+  "why": "Compare each angle with a right angle.",
+  "say": [
+   "B is a right angle.",
+   "A is smaller.",
+   "C is bigger."
+  ],
+  "answer": "C is the obtuse angle.",
+  "pic": {
+   "fp": "13ecszr",
+   "see": [
+    ["Look at the 3 angles. B has a small square. It is a right angle.", {"k": "own", "marks": [["ring", 238, 4, 114, 114]], "crop": [-10, -6, 400, 396]}],
+    ["Put the red right angle on A. Does A open more or less?", {"k": "own", "marks": [["path", "M47.5,8 L47.5,87.9 L127.5,87.9", "r"]], "crop": [-10, -6, 400, 396]}],
+    ["Put the red right angle on C. Does C open more or less?", {"k": "own", "marks": [["path", "M73.4,213 L73.4,292.8 L153.4,292.8", "r"]], "crop": [-10, -6, 400, 396]}],
+    ["So circle the angle that opens more than a right angle.", {"k": "own", "marks": [], "crop": [-10, -6, 400, 396]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the perimeter 18 cm?",
+  "steps": [
+   "Jassim added 4 sides: 7 + 6 + 3 + 2 = 18.",
+   "Find the bottom side: 7 − 3 = 4.",
+   "Find the other side: 6 − 2 = 4.",
+   "The shape has 6 sides. Add the 2 sides Jassim left out.",
+   "So 18 + 4 + 4 = 26. The perimeter is 26 cm. Circle False."
+  ],
+  "why": "Perimeter is all the way around. Every side counts, also a side with no number.",
+  "say": [
+   "Count the sides: 6.",
+   "2 sides have no number.",
+   "Add all 6 sides."
+  ],
+  "answer": "False. The perimeter is 26 cm.",
+  "pic": {
+   "fp": "1e1las4",
+   "make": [
+    ["Cut the shape from grid paper. 1 square is 1 cm.", {"k": "shape", "shapes": [{"p": [[0, 6], [7, 6], [7, 0], [3, 0], [3, 4], [0, 4]], "sides": ["7 cm", "6 cm", "", "", "3 cm", "2 cm"], "grid": true, "c": "y", "trace": []}]}],
+    ["Trace the 4 sides that Jassim added: 7, 6, 3 and 2.", {"k": "shape", "shapes": [{"p": [[0, 6], [7, 6], [7, 0], [3, 0], [3, 4], [0, 4]], "sides": ["7 cm", "6 cm", "", "", "3 cm", "2 cm"], "grid": true, "c": "y", "trace": [0, 1, 4, 5]}]}],
+    ["Look for sides with no red line. Count the squares along each one.", {"k": "shape", "shapes": [{"p": [[0, 6], [7, 6], [7, 0], [3, 0], [3, 4], [0, 4]], "sides": ["7 cm", "6 cm", "?", "?", "3 cm", "2 cm"], "grid": true, "c": "y", "trace": [0, 1, 4, 5]}]}],
+    ["Each one is 4 squares long: 4 cm. Did Jassim add these sides?", {"k": "shape", "shapes": [{"p": [[0, 6], [7, 6], [7, 0], [3, 0], [3, 4], [0, 4]], "sides": ["7 cm", "6 cm", "4 cm", "4 cm", "3 cm", "2 cm"], "grid": true, "c": "y", "trace": [0, 1, 4, 5]}]}]
+   ],
+   "see": [
+    ["Look at the shape. Jassim added the 4 red sides.", {"k": "own", "marks": [["line", 126.5, 60.6, 476.5, 60.6, "r"], ["line", 476.5, 60.6, 476.5, 360.6, "r"], ["line", 126.5, 160.6, 276.5, 160.6, "r"], ["line", 126.5, 60.6, 126.5, 160.6, "r"]], "crop": [0, 0, 603, 414]}],
+    ["2 sides have no number. Jassim did not add them.", {"k": "own", "marks": [["line", 126.5, 60.6, 476.5, 60.6, "r"], ["line", 476.5, 60.6, 476.5, 360.6, "r"], ["line", 126.5, 160.6, 276.5, 160.6, "r"], ["line", 126.5, 60.6, 126.5, 160.6, "r"], ["line", 276.5, 360.6, 476.5, 360.6, "b"], ["line", 276.5, 160.6, 276.5, 360.6, "b"], ["t", 376.5, 392, "?", "b", 28], ["t", 221, 268, "?", "b", 28]], "crop": [0, 0, 603, 414]}],
+    ["Find the bottom side. The top is 7. One part is 3. 7 − 3 = ?", {"k": "own", "marks": [["line", 126.5, 60.6, 476.5, 60.6, "r"], ["line", 126.5, 160.6, 276.5, 160.6, "r"], ["line", 276.5, 360.6, 476.5, 360.6, "b"], ["t", 376.5, 392, "?", "b", 28]], "crop": [0, 0, 603, 414]}],
+    ["7 − 3 = 4. The bottom side is 4 cm.", {"k": "own", "marks": [["line", 126.5, 60.6, 476.5, 60.6, "r"], ["line", 126.5, 160.6, 276.5, 160.6, "r"], ["line", 276.5, 360.6, 476.5, 360.6, "b"], ["t", 376.5, 392, "4 cm", "b", 28]], "crop": [0, 0, 603, 414]}],
+    ["Find the other side. The right side is 6. One part is 2. 6 − 2 = ?", {"k": "own", "marks": [["line", 476.5, 60.6, 476.5, 360.6, "r"], ["line", 126.5, 60.6, 126.5, 160.6, "r"], ["line", 276.5, 160.6, 276.5, 360.6, "b"], ["t", 376.5, 392, "4 cm", "b", 28], ["t", 221, 268, "?", "b", 28]], "crop": [0, 0, 603, 414]}],
+    ["6 − 2 = 4. This side is 4 cm too.", {"k": "own", "marks": [["line", 476.5, 60.6, 476.5, 360.6, "r"], ["line", 126.5, 60.6, 126.5, 160.6, "r"], ["line", 276.5, 160.6, 276.5, 360.6, "b"], ["t", 376.5, 392, "4 cm", "b", 28], ["t", 221, 268, "4 cm", "b", 28]], "crop": [0, 0, 603, 414]}],
+    ["So add all 6 sides. Is it 18 cm? Circle True or False.", [{"k": "own", "marks": [["t", 376.5, 392, "4 cm", "b", 28], ["t", 200, 268, "4 cm", "b", 28]], "crop": [0, 0, 603, 414], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: do A and B have the same perimeter?",
+  "steps": [
+   "Go round A: 4 + 1 + 2 + 3 + 6 + 4 = 20.",
+   "Go round B and compare it with A.",
+   "So B is 6 + 4 + 6 + 4 = 20. Both are 20 cm. Circle True."
+  ],
+  "why": "The 2 cut sides move out and make the rectangle. The distance around stays the same.",
+  "say": [
+   "Add all the sides of A.",
+   "Add all the sides of B.",
+   "Both are 20 cm."
+  ],
+  "answer": "True. A is 20 cm and B is 20 cm.",
+  "pic": {
+   "fp": "n4t67d",
+   "make": [
+    ["Cut rectangle B from grid paper: 6 cm by 4 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["6 cm", "4 cm", "6 cm", "4 cm"], "grid": true, "c": "y", "t": "B"}]}],
+    ["Cut one more. Cut a small piece from its corner, 2 cm by 1 cm. This is A.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [4, 3], [4, 4], [0, 4]], "sides": ["6 cm", "3 cm", "", "", "4 cm", "4 cm"], "grid": true, "c": "y", "t": "A"}]}],
+    ["Put a string round A. Put a string round B. Compare the 2 strings.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [4, 3], [4, 4], [0, 4]], "sides": ["", "", "", "", "", ""], "grid": true, "c": "y", "t": "A", "trace": [0, 1, 2, 3, 4, 5]}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "", ""], "grid": true, "c": "y", "t": "B", "trace": [0, 1, 2, 3]}]}]
+   ],
+   "see": [
+    ["Look at A and B. A has a corner cut out.", {"k": "own", "marks": [], "crop": [0, 0, 874, 344]}],
+    ["Look at the red side of A. Move it up to the top. 4 + 2 = ?", {"k": "own", "marks": [["line", 274.2, 95.2, 354.2, 95.2, "r"], ["line", 274.2, 55.2, 354.2, 55.2, "r"]], "crop": [0, 0, 874, 344]}],
+    ["4 + 2 = 6. Now the top is 6 cm. Look at the top of B.", {"k": "own", "marks": [["line", 274.2, 55.2, 354.2, 55.2, "r"], ["line", 114.2, 55.2, 274.2, 55.2, "r"], ["t", 234, 0, "6 cm in all", "r", 26]], "crop": [0, -20, 874, 364]}],
+    ["Look at the blue side of A. Move it to the right. 1 + 3 = ?", {"k": "own", "marks": [["line", 274.2, 55.2, 354.2, 55.2, "r"], ["line", 274.2, 55.2, 274.2, 95.2, "b"], ["line", 354.2, 55.2, 354.2, 95.2, "b"]], "crop": [0, 0, 874, 344]}],
+    ["1 + 3 = 4. Now the right side is 4 cm. Look at the right side of B.", {"k": "own", "marks": [["line", 274.2, 55.2, 354.2, 55.2, "r"], ["line", 354.2, 55.2, 354.2, 95.2, "b"], ["line", 354.2, 95.2, 354.2, 215.2, "b"], ["t", 441, 206, "all: 4 cm", "b", 24]], "crop": [0, 0, 874, 344]}],
+    ["So add all the sides of A. Add all the sides of B. Circle True or False.", [{"k": "own", "marks": [], "crop": [0, 0, 874, 344], "h": 170}, {"k": "eq", "rows": ["A: ? cm", "B: ? cm", "True or False"], "size": 28}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the missing part of 17.",
+  "steps": [
+   "The whole is 17. One part is 9.",
+   "Take the part you know from the whole.",
+   "So 17 − 9 = 8. 17 is 9 and 8."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "The whole is 17.",
+   "One part is 9.",
+   "The other part is 8."
+  ],
+  "answer": "17 is 9 and 8.",
+  "pic": {
+   "fp": "gl2dws",
+   "see": [
+    ["Look at the bar. The whole is 17. One part is 9.", {"k": "own", "marks": []}],
+    ["Start at 9. Jump to 10. How long is this jump?", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9, 10, 17], "jumps": [[9, 10, "?"]]}]],
+    ["9 + 1 = 10. Now jump from 10 to 17. How long is this jump?", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9, 10, 17], "jumps": [[9, 10, "1"], [10, 17, "?"]]}]],
+    ["10 + 7 = 17. This jump is 7.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9, 10, 17], "jumps": [[9, 10, "1"], [10, 17, "7"]]}]],
+    ["So put the 2 jumps together. Write the missing part.", [{"k": "own", "marks": [["ring", 226, 48, 198, 58]], "h": 130}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9, 10, 17], "jumps": [[9, 10, "1"], [10, 17, "7"]]}]]
    ]
   }
  }

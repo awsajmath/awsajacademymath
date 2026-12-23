@@ -286,7 +286,22 @@
    "The sides must meet.",
    "This shape is not closed."
   ],
-  "answer": "It is not a triangle because it is not closed."
+  "answer": "It is not a triangle because it is not closed.",
+  "pic": {
+   "fp": "1leh5ut",
+   "make": [
+    ["Make a triangle with 3 straws. All the ends touch.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}],
+    ["Look at the shape on the card. Make it with straws. Cut a piece out of the left straw.", {"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154]}],
+    ["Put a finger on the red dot. Move along the straws. Can you go all the way round?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
+   ],
+   "see": [
+    ["Look at the shape. Look at the ends of the lines.", {"k": "own"}],
+    ["Put your finger on the red dot. Trace 2 sides.", {"k": "own", "marks": [["dot", 25, 82, "r"], ["path", "M25.0 82.0 L64.0 10.0 L124.0 130.0", "r"]], "crop": [-26, -8, 170, 154]}],
+    ["Keep tracing to the end. Can you get back to the red dot?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["path", "M25.0 82.0 L64.0 10.0 L124.0 130.0 L4.0 130.0 L16.0 112.0", "r"], ["t", 2, 92, "?", "r", 18]], "crop": [-26, -8, 170, 154]}],
+    ["Now look at a real triangle. Trace it. All the sides meet.", [{"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}]],
+    ["So look at the ring. What is different? Finish the sentence.", [{"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a way to draw 2 different right triangles on the grid.",

@@ -404,7 +404,7 @@
   ],
   "answer": "Mo has 6 candies.",
   "pic": {
-   "fp": "g1anw",
+   "fp": "e1yrpb",
    "make": [
     ["Put 10 counters for the 10 candies.", {"k": "gk", "p": [["cu", [[10, "p"]], {"per": 11}]]}],
     ["Give 4 to Saad. Move them away.", {"k": "gk", "p": [["row", ["cu", [[4, "p"]], {"per": 11, "lab": "Saad: 4"}], ["cu", [[6, "p"]], {"per": 11, "lab": "Mo: ?"}], {"gap": 50}]]}],

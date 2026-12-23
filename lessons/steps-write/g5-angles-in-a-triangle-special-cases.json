@@ -169,7 +169,25 @@
    "75° + 75° = 150°.",
    "180° − 150° = 30°."
   ],
-  "answer": "a = 30°."
+  "answer": "a = 30°.",
+  "pic": {
+   "fp": "1nuqgcd",
+   "make": [
+    ["Cut out a paper triangle with 2 equal sides. One bottom corner is 75°.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 3.7320508075688776]], "ang": ["", "75°", "a"], "ticks": [0, 1, 1]}]}],
+    ["Fold it down the middle. The 2 bottom corners match.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 3.7320508075688776]], "ang": ["?", "75°", ""], "ticks": [0, 1, 1], "cut": [[1, 0, 1, 3.7320508075688776]]}]}],
+    ["Open it. Now you know both bottom corners: 75° and 75°.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 3.7320508075688776]], "ang": ["75°", "75°", "a"], "ticks": [0, 1, 1]}]}],
+    ["Tear off the 3 corners. Put them side by side. They make a straight line.", {"k": "angle", "parts": [[75, "75°", "o"], [75, "75°", "o"], [30, "a", "y"]], "turn": 180}],
+    ["A straight line is 180°. How big is the last corner?", {"+": 1, "parts": [[75, "75°", "o"], [75, "75°", "o"], [30, "?", "y"]]}]
+   ],
+   "see": [
+    ["Look at the 2 red marks. These 2 sides are equal.", {"k": "own", "marks": [["line", 451.9, 232.4, 484, 211.4, "r"], ["line", 250.9, 232.4, 218.8, 211.4, "r"]]}],
+    ["Equal sides make equal bottom angles. What is the other bottom angle?", {"k": "own", "marks": [["line", 451.9, 232.4, 484, 211.4, "r"], ["line", 250.9, 232.4, 218.8, 211.4, "r"], ["t", 197, 409, "?", "r", 46]]}],
+    ["The other bottom angle is 75° too.", {"k": "own", "marks": [["line", 451.9, 232.4, 484, 211.4, "r"], ["line", 250.9, 232.4, 218.8, 211.4, "r"], ["t", 197, 409, "75°", "r", 46]]}],
+    ["The 3 angles make 180°. Add the bottom angles: 75° + 75° = ?", [{"k": "own", "h": 170, "marks": [["t", 232, 404, "75°", "r", 24]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[75, "75°", "o"], [75, "75°", "o"], [30, "?", "y"]], "under": [[0, 1, "?"]]}]}]],
+    ["75° + 75° = 150°. The part that is left is angle a.", [{"k": "own", "h": 170, "marks": [["t", 232, 404, "75°", "r", 24]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[75, "75°", "o"], [75, "75°", "o"], [30, "?", "y"]], "under": [[0, 1, "150°"]]}]}]],
+    ["So take 150° from 180°. Write angle a.", [{"k": "own", "h": 170, "marks": [["t", 232, 404, "75°", "r", 24], ["ring", 310, 72, 82, 66]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[75, "75°", "o"], [75, "75°", "o"], [30, "?", "y"]], "under": [[0, 1, "150°"]]}]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: angle a in the isosceles triangle.",
@@ -203,7 +221,25 @@
    "180° − 20° = 160°.",
    "160° ÷ 2 = 80°."
   ],
-  "answer": "a = 80°."
+  "answer": "a = 80°.",
+  "pic": {
+   "fp": "1g02of5",
+   "make": [
+    ["Draw a 20° angle with a protractor.", {"k": "angle", "parts": [[20, "20°", "o"]], "prot": true}],
+    ["Make the 2 sides the same length. Join the ends. Cut out the triangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 5.671281819617707]], "ang": ["a", "a", ""], "ticks": [0, 1, 1], "t": "top angle 20°"}]}],
+    ["Fold it down the middle. The 2 bottom corners match.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 5.671281819617707]], "ang": ["a", "a", ""], "ticks": [0, 1, 1], "cut": [[1, 0, 1, 5.671281819617707]]}]}],
+    ["Tear off the 3 corners. Put them side by side. They make a straight line.", {"k": "angle", "parts": [[20, "20°", "o"], [80, "a", "y"], [80, "a", "y"]], "turn": 180}],
+    ["A straight line is 180°. The 2 equal corners share what is left.", {"+": 1, "parts": [[20, "20°", "o"], [80, "?", "y"], [80, "?", "y"]]}]
+   ],
+   "see": [
+    ["Look at the 2 red marks. These 2 sides are equal.", {"k": "own", "marks": [["line", 451.9, 232.4, 484, 211.4, "r"], ["line", 250.9, 232.4, 218.8, 211.4, "r"]]}],
+    ["Equal sides make equal bottom angles. Write a in the other corner too.", {"k": "own", "marks": [["line", 451.9, 232.4, 484, 211.4, "r"], ["line", 250.9, 232.4, 218.8, 211.4, "r"], ["t", 505, 409, "a", "r", 50]]}],
+    ["The 3 angles make 180°. Take away the top angle: 180° − 20° = ?", [{"k": "own", "h": 170, "marks": [["t", 490, 404, "a", "r", 26], ["ring", 301, 84, 102, 58]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[20, "20°", "o"], [160, "?", "y"]]}]}]],
+    ["180° − 20° = 160°. This is for the 2 bottom angles.", [{"k": "own", "h": 170, "marks": [["t", 490, 404, "a", "r", 26]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[20, "20°", "o"], [160, "160°", "y"]]}]}]],
+    ["The 2 bottom angles are equal. Cut 160° into 2 equal parts.", [{"k": "own", "h": 170, "marks": [["t", 490, 404, "a", "r", 26]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[20, "20°", "o"], [80, "a", "y"], [80, "a", "y"]], "under": [[1, 2, "160°"]]}]}]],
+    ["So divide 160° by 2. Write angle a.", [{"k": "own", "h": 170, "marks": [["t", 490, 404, "a", "r", 26]]}, {"k": "bar", "rows": [{"top": "180°", "parts": [[20, "20°", "o"], [80, "?", "y"], [80, "?", "y"]], "under": [[1, 2, "160°"]]}]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: angle a in the isosceles triangle.",

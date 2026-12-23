@@ -187,107 +187,9 @@
   "pic": {
    "fp": "375x7h",
    "see": [
-    [
-     "Draw 15. Make 2 equal parts of 7. That uses 14, and 1 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "7"
-         ],
-         [
-          1,
-          "1",
-          "w"
-         ],
-         [
-          7,
-          "7",
-          "g"
-         ]
-        ],
-        "top": "15"
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the last 1 into 2 halves.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "7"
-         ],
-         [
-          0.5,
-          ""
-         ],
-         [
-          0.5,
-          "",
-          "g"
-         ],
-         [
-          7,
-          "7",
-          "g"
-         ]
-        ],
-        "top": "15",
-        "under": [
-         [
-          1,
-          2,
-          "1/2 + 1/2"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So put one half with each 7. Write how much 1 part is.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "7"
-         ],
-         [
-          0.5,
-          ""
-         ]
-        ],
-        "top": "?"
-       },
-       {
-        "parts": [
-         [
-          0.5,
-          "",
-          "g"
-         ],
-         [
-          7,
-          "7",
-          "g"
-         ]
-        ],
-        "top": "?"
-       }
-      ]
-     }
-    ]
+    ["Draw 15. Make 2 equal parts of 7. That uses 14, and 1 is left.", {"k": "bar", "rows": [{"parts": [[7, "7"], [1, "1", "w"], [7, "7", "g"]], "top": "15"}]}],
+    ["Cut the last 1 into 2 halves.", {"k": "bar", "rows": [{"parts": [[7, "7"], [0.5, ""], [0.5, "", "g"], [7, "7", "g"]], "top": "15", "under": [[1, 2, "1/2 + 1/2"]]}]}],
+    ["So put one half with each 7. Write how much 1 part is.", {"k": "bar", "rows": [{"parts": [[7, "7"], [0.5, ""]], "top": "?"}, {"parts": [[0.5, "", "g"], [7, "7", "g"]], "top": "?"}]}]
    ]
   }
  },
@@ -307,75 +209,9 @@
   "pic": {
    "fp": "1k4wu3v",
    "see": [
-    [
-     "Angles on a straight line make 180°. One angle is 65°.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        65,
-        "65°",
-        "o"
-       ],
-       [
-        115,
-        "?",
-        "b"
-       ]
-      ],
-      "turn": 180
-     }
-    ],
-    [
-     "Draw 180 as a bar. Mark the 65. The rest is the other angle.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          65,
-          "65"
-         ],
-         [
-          115,
-          "?",
-          "b"
-         ]
-        ],
-        "top": "180"
-       }
-      ]
-     }
-    ],
-    [
-     "So take 65 from 180. Jump back 60 to 120. Jump back 5 more. Write where you land.",
-     {
-      "k": "open",
-      "stops": [
-       "?",
-       "120",
-       "180"
-      ],
-      "at": [
-       0,
-       13,
-       65
-      ],
-      "jumps": [
-       [
-        2,
-        1,
-        "− 60"
-       ],
-       [
-        1,
-        0,
-        "− 5"
-       ]
-      ]
-     }
-    ]
+    ["Angles on a straight line make 180°. One angle is 65°.", {"k": "angle", "parts": [[65, "65°", "o"], [115, "?", "b"]], "turn": 180}],
+    ["Draw 180 as a bar. Mark the 65. The rest is the other angle.", {"k": "bar", "rows": [{"parts": [[65, "65"], [115, "?", "b"]], "top": "180"}]}],
+    ["So take 65 from 180. Jump back 60 to 120. Jump back 5 more. Write where you land.", {"k": "open", "stops": ["?", "120", "180"], "at": [0, 13, 65], "jumps": [[2, 1, "− 60"], [1, 0, "− 5"]]}]
    ]
   }
  },
@@ -395,117 +231,15 @@
   "pic": {
    "fp": "1tcwt31",
    "make": [
-    [
-     "Take 5 cubes. Put them in a line. This is the wall.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 5,
-      "as": "cube"
-     }
-    ],
-    [
-     "Each cube stands for 4 m. Write 4 m on a paper for each cube.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         4,
-         "4 m",
-         "b"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Touch the cubes one by one. Count in 4s to the end of the wall.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         4,
-         [
-          "4",
-          "8",
-          "12",
-          "16",
-          "?"
-         ],
-         "b"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take 5 cubes. Put them in a line. This is the wall.", {"k": "arr", "r": 1, "c": 5, "as": "cube"}],
+    ["Each cube stands for 4 m. Write 4 m on a paper for each cube.", {"k": "bar", "rows": [{"n": [5, 4, "4 m", "b"]}]}],
+    ["Touch the cubes one by one. Count in 4s to the end of the wall.", {"k": "bar", "rows": [{"n": [5, 4, ["4", "8", "12", "16", "?"], "b"]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 4 m and 5 squares.",
-     {
-      "k": "story",
-      "nums": [
-       "1 square is 4 m",
-       "5 squares"
-      ],
-      "q": "How long is the real wall?"
-     }
-    ],
-    [
-     "Draw squares on top and meters under. 1 square is 4 m.",
-     {
-      "k": "dline",
-      "top": [
-       "squares",
-       0,
-       1,
-       2,
-       3,
-       4,
-       5
-      ],
-      "bot": [
-       "m",
-       0,
-       4,
-       "",
-       "",
-       "",
-       "?"
-      ]
-     }
-    ],
-    [
-     "Each square is 4 m more. Count on in 4s.",
-     {
-      "+": 1,
-      "bot": [
-       "m",
-       0,
-       4,
-       8,
-       12,
-       16,
-       "?"
-      ]
-     }
-    ],
-    [
-     "So find 5 groups of 4 m. Circle the letter beside that length.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 9 m",
-       "b) 20 m",
-       "c) 5 m",
-       "d) 1 m"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 4 m and 5 squares.", {"k": "story", "nums": ["1 square is 4 m", "5 squares"], "q": "How long is the real wall?"}],
+    ["Draw squares on top and meters under. 1 square is 4 m.", {"k": "dline", "top": ["squares", 0, 1, 2, 3, 4, 5], "bot": ["m", 0, 4, "", "", "", "?"]}],
+    ["Each square is 4 m more. Count on in 4s.", {"+": 1, "bot": ["m", 0, 4, 8, 12, 16, "?"]}],
+    ["So find 5 groups of 4 m. Circle the letter beside that length.", {"k": "cards", "items": ["a) 9 m", "b) 20 m", "c) 5 m", "d) 1 m"]}]
    ]
   }
  },
@@ -527,257 +261,265 @@
   "pic": {
    "fp": "5320di",
    "make": [
-    [
-     "Take a paper square. Its side stands for 2 m.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "2 m",
-         "",
-         "",
-         ""
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold the square in half. Each half stands for 1 m.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "2 m",
-         "",
-         "",
-         ""
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "cut": [
-         [
-          1,
-          0,
-          1,
-          2
-         ]
-        ],
-        "t": "1 m and 1 m"
-       }
-      ]
-     }
-    ],
-    [
-     "Put a strip for 3 m under 2 squares. How much of the second square does it use?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "1 square",
-          "w"
-         ],
-         [
-          2,
-          "1 square",
-          "w"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3 m"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take a paper square. Its side stands for 2 m.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "sides": ["2 m", "", "", ""]}]}],
+    ["Fold the square in half. Each half stands for 1 m.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "sides": ["2 m", "", "", ""]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "cut": [[1, 0, 1, 2]], "t": "1 m and 1 m"}]}],
+    ["Put a strip for 3 m under 2 squares. How much of the second square does it use?", {"k": "bar", "rows": [{"parts": [[2, "1 square", "w"], [2, "1 square", "w"]]}, {"parts": [[3, "3 m"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2 m and 3 m.",
-     {
-      "k": "story",
-      "nums": [
-       "1 square is 2 m",
-       "3 m wall"
-      ],
-      "q": "Can we draw a wall 3 m long?"
-     }
-    ],
-    [
-     "Draw squares on top and meters under. 1 square is 2 m. 2 squares are 4 m.",
-     {
-      "k": "dline",
-      "top": [
-       "squares",
-       0,
-       1,
-       2
-      ],
-      "bot": [
-       "m",
-       0,
-       2,
-       4
-      ],
-      "at": [
-       0,
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "Find 3 m. It is halfway between 2 m and 4 m.",
-     {
-      "k": "dline",
-      "top": [
-       "squares",
-       0,
-       1,
-       "?",
-       2
-      ],
-      "bot": [
-       "m",
-       0,
-       2,
-       3,
-       4
-      ],
-      "at": [
-       0,
-       1,
-       1.5,
-       2
-      ]
-     }
-    ],
-    [
-     "Draw the wall on squared paper. Stop in the middle of a square. This is allowed.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "2 m",
-          "w"
-         ],
-         [
-          2,
-          "2 m",
-          "w"
-         ]
-        ],
-        "lab": "squares"
-       },
-       {
-        "parts": [
-         [
-          2,
-          "2 m"
-         ],
-         [
-          1,
-          "1 m"
-         ]
-        ],
-        "lab": "wall"
-       }
-      ]
-     }
-    ],
-    [
-     "So write how many squares the wall is. Circle True or False.",
-     {
-      "k": "dline",
-      "top": [
-       "squares",
-       0,
-       1,
-       "?",
-       2
-      ],
-      "bot": [
-       "m",
-       0,
-       2,
-       3,
-       4
-      ],
-      "at": [
-       0,
-       1,
-       1.5,
-       2
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 2 m and 3 m.", {"k": "story", "nums": ["1 square is 2 m", "3 m wall"], "q": "Can we draw a wall 3 m long?"}],
+    ["Draw squares on top and meters under. 1 square is 2 m. 2 squares are 4 m.", {"k": "dline", "top": ["squares", 0, 1, 2], "bot": ["m", 0, 2, 4], "at": [0, 1, 2]}],
+    ["Find 3 m. It is halfway between 2 m and 4 m.", {"k": "dline", "top": ["squares", 0, 1, "?", 2], "bot": ["m", 0, 2, 3, 4], "at": [0, 1, 1.5, 2]}],
+    ["Draw the wall on squared paper. Stop in the middle of a square. This is allowed.", {"k": "bar", "rows": [{"parts": [[2, "2 m", "w"], [2, "2 m", "w"]], "lab": "squares"}, {"parts": [[2, "2 m"], [1, "1 m"]], "lab": "wall"}]}],
+    ["So write how many squares the wall is. Circle True or False.", {"k": "dline", "top": ["squares", 0, 1, "?", 2], "bot": ["m", 0, 2, 3, 4], "at": [0, 1, 1.5, 2]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many squares long the rectangle is.",
+  "steps": [
+   "Look at the long side.",
+   "Put a finger on the first square.",
+   "So count along the side: 1, 2, 3, 4. It is 4 squares long."
+  ],
+  "why": "The length is the number of squares along one long side, in one row.",
+  "say": [
+   "Find the long side.",
+   "Count one row.",
+   "It is 4 squares long."
+  ],
+  "answer": "The rectangle is 4 squares long.",
+  "pic": {
+   "fp": "190k0p9",
+   "see": [
+    ["Look at the blue rectangle. The red line shows its long side.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"]]}],
+    ["Start at the first square on the long side. Say 1.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["fill", 38, 38, 34, 34, "y"], ["t", 55, 55, "1", "r", 22]]}],
+    ["So count on to the end of the long side. Write how many squares.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["arrow", 76, 55, 168, 55, "r"], ["t", 55, 55, "1", "r", 22], ["t", 106, 20, "?", "r", 22]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: which shape is a scale drawing of A?",
+  "steps": [
+   "A is 3 by 2. B is 6 by 4. C is 6 by 2.",
+   "A to B, length: 3 × 2 = 6.",
+   "A to B, width: 2 × 2 = 4. The same: × 2.",
+   "A to C: 3 × 2 = 6 for the length.",
+   "A to C: 2 × 1 = 2 for the width. Not the same.",
+   "So circle B. Both sides of A are × 2."
+  ],
+  "why": "In a scale drawing every side is multiplied by the same number.",
+  "say": [
+   "Count both sides.",
+   "Both sides times 2.",
+   "C is only longer."
+  ],
+  "answer": "B is a scale drawing of A.",
+  "pic": {
+   "fp": "lqtqhq",
+   "make": [
+    ["Build A with square tiles: 2 rows of 3.", {"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}],
+    ["Build B with tiles: 4 rows of 6. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4", "cuts": [3], "rcuts": [2]}],
+    ["Build C with tiles: 2 rows of 6. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2", "cuts": [3]}]
+   ],
+   "see": [
+    ["Look at A. Count the squares along the bottom and down the side.", {"k": "own", "marks": [["t", 69.0, 98, "? ", "r", 22], ["t", 16, 56.0, "? ", "r", 22]]}],
+    ["A is 3 long and 2 wide. Now count B and C.", {"k": "own", "marks": [["t", 69.0, 98, "3", "r", 22], ["t", 16, 56.0, "2", "r", 22], ["t", 238.0, 150, "? ", "r", 22], ["t", 146, 82.0, "? ", "r", 22], ["t", 446.0, 98, "? ", "r", 22], ["t", 354, 56.0, "? ", "r", 22]]}],
+    ["B is 6 long and 4 wide. C is 6 long and 2 wide.", {"k": "own", "marks": [["t", 69.0, 98, "3", "r", 22], ["t", 16, 56.0, "2", "r", 22], ["t", 238.0, 150, "6", "r", 22], ["t", 146, 82.0, "4", "r", 22], ["t", 446.0, 98, "6", "r", 22], ["t", 354, 56.0, "2", "r", 22]]}],
+    ["Compare A and B. Find × ? for the length and for the width. Is it the same number?", [{"k": "own", "marks": [["t", 69.0, 98, "3", "r", 22], ["t", 16, 56.0, "2", "r", 22], ["t", 238.0, 150, "6", "r", 22], ["t", 146, 82.0, "4", "r", 22], ["t", 446.0, 98, "6", "r", 22], ["t", 354, 56.0, "2", "r", 22]], "h": 160}, {"k": "eq", "rows": [["3 × ? = 6", "length"], ["2 × ? = 4", "width"]]}]],
+    ["Compare A and C. Is it the same number for the length and for the width?", [{"k": "own", "marks": [["t", 69.0, 98, "3", "r", 22], ["t", 16, 56.0, "2", "r", 22], ["t", 238.0, 150, "6", "r", 22], ["t", 146, 82.0, "4", "r", 22], ["t", 446.0, 98, "6", "r", 22], ["t", 354, 56.0, "2", "r", 22]], "h": 160}, {"k": "eq", "rows": [["3 × ? = 6", "length"], ["2 × ? = 2", "width"]]}]],
+    ["So circle the shape with the same × for both sides.", {"k": "own", "marks": [["t", 69.0, 98, "3", "r", 22], ["t", 16, 56.0, "2", "r", 22], ["t", 238.0, 150, "6", "r", 22], ["t", 146, 82.0, "4", "r", 22], ["t", 446.0, 98, "6", "r", 22], ["t", 354, 56.0, "2", "r", 22]]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the real length and width of the classroom.",
+  "steps": [
+   "Count the squares: 4 long and 3 wide.",
+   "1 square stands for 5 m.",
+   "Length: 4 × 5 = 20. The length is 20 m.",
+   "So the width is 3 × 5 = 15. The classroom is 20 m long and 15 m wide."
+  ],
+  "why": "Each square on the plan stands for 5 m. We count groups of 5 m.",
+  "say": [
+   "1 square is 5 meters.",
+   "4 groups of 5 meters.",
+   "3 groups of 5 meters."
+  ],
+  "answer": "The classroom is 20 m long and 15 m wide.",
+  "pic": {
+   "fp": "wq3e61",
+   "make": [
+    ["Make the plan with square tiles: 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}],
+    ["1 tile stands for 5 m. Put the 4 tiles of the length in a line. Count in fives.", {"k": "bar", "rows": [{"lab": "length", "n": [4, 5, "5 m"], "top": "? m"}, {"lab": "width", "n": [3, 5, "", "w"]}]}],
+    ["Now do the 3 tiles of the width. Count in fives.", {"k": "bar", "rows": [{"lab": "length", "n": [4, 5, "5 m"], "top": "? m"}, {"lab": "width", "n": [3, 5, "5 m", "g"], "top": "? m"}]}]
+   ],
+   "see": [
+    ["This is a plan of a classroom. Count the squares along the length and the width.", {"k": "own", "marks": [["t", 106.0, 158.0, "?", "r", 22], ["t", 22.0, 89.0, "?", "r", 22]]}],
+    ["The classroom is 4 squares long and 3 squares wide.", {"k": "own", "marks": [["t", 106.0, 158.0, "4", "r", 22], ["t", 22.0, 89.0, "3", "r", 22]]}],
+    ["Each square is 5 m. The length is 4 groups of 5 m. 4 × 5 = ?", [{"k": "own", "marks": [["line", 38, 140, 174, 140, "r"], ["t", 106.0, 158.0, "4", "r", 22], ["t", 22.0, 89.0, "3", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [4, 5, "5 m"], "top": "? m", "lab": "length"}]}]],
+    ["The width is 3 groups of 5 m. 3 × 5 = ?", [{"k": "own", "marks": [["line", 38, 38, 38, 140, "r"], ["t", 106.0, 158.0, "4", "r", 22], ["t", 22.0, 89.0, "3", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [4, 5, "5 m"], "top": "? m", "lab": "length"}, {"n": [3, 5, "5 m", "g"], "top": "? m", "lab": "width"}]}]],
+    ["So write the real length and the real width in meters.", {"k": "own", "marks": [["t", 106.0, 158.0, "?", "r", 22], ["t", 22.0, 89.0, "?", "r", 22]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the real length of the field.",
+  "steps": [
+   "Count the squares along the length: 6.",
+   "1 square stands for 10 m.",
+   "So 6 × 10 = 60. The field is 60 m long."
+  ],
+  "why": "Each square on the plan stands for 10 m. 6 squares are 6 groups of 10 m.",
+  "say": [
+   "6 squares long.",
+   "Each square is 10 meters.",
+   "6 groups of 10 meters."
+  ],
+  "answer": "The real length is 60 m.",
+  "pic": {
+   "fp": "14vaowi",
+   "make": [
+    ["Make the plan with square tiles: 3 rows of 6.", {"k": "arr", "r": 3, "c": 6, "as": "sq"}],
+    ["1 tile stands for 10 m. Write 10 m on the first tile of the long side.", {"k": "bar", "rows": [{"parts": [[10, "10 m"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]]}]}],
+    ["Walk your finger along the tiles. Count in tens: 10 m, 20 m. Keep going.", {"k": "bar", "rows": [{"n": [6, 10, "10 m"], "top": "? m"}]}]
+   ],
+   "see": [
+    ["This is a plan of a field. Count the squares along the length.", {"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "?", "r", 22]]}],
+    ["The field is 6 squares long.", {"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "6", "r", 22]]}],
+    ["Each square is 10 m. How long are 2 squares?", [{"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "6", "r", 22]], "h": 150}, {"k": "bar", "rows": [{"n": [6, 10, "10 m"], "under": [[0, 1, "? m"]]}]}]],
+    ["2 squares are 20 m. The length is 6 groups of 10 m. 6 × 10 = ?", [{"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "6", "r", 22]], "h": 150}, {"k": "bar", "rows": [{"n": [6, 10, "10 m"], "under": [[0, 1, "20 m"]], "top": "? m"}]}]],
+    ["So write the real length in meters.", {"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "?", "r", 22]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the real length and width of the room.",
+  "steps": [
+   "Count the squares: 6 long and 4 wide.",
+   "1 square stands for 2 m.",
+   "Length: 6 × 2 = 12. The length is 12 m.",
+   "So the width is 4 × 2 = 8. The room is 12 m long and 8 m wide."
+  ],
+  "why": "Each square on the plan stands for 2 m. We count groups of 2 m.",
+  "say": [
+   "1 square is 2 meters.",
+   "6 groups of 2 meters.",
+   "4 groups of 2 meters."
+  ],
+  "answer": "The room is 12 m long and 8 m wide.",
+  "pic": {
+   "fp": "lvcgxj",
+   "make": [
+    ["Make the plan with square tiles: 4 rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}],
+    ["1 tile stands for 2 m. Put the 6 tiles of the length in a line. Count in twos.", {"k": "bar", "rows": [{"lab": "length", "n": [6, 2, "2 m"], "top": "? m"}, {"lab": "width", "n": [4, 2, "", "w"]}]}],
+    ["Now do the 4 tiles of the width. Count in twos.", {"k": "bar", "rows": [{"lab": "length", "n": [6, 2, "2 m"], "top": "? m"}, {"lab": "width", "n": [4, 2, "2 m", "g"], "top": "? m"}]}]
+   ],
+   "see": [
+    ["This is a plan of a room. Count the squares along the length and the width.", {"k": "own", "marks": [["t", 124.0, 170.0, "?", "r", 22], ["t", 16, 94.0, "?", "r", 22]]}],
+    ["The room is 6 squares long and 4 squares wide.", {"k": "own", "marks": [["t", 124.0, 170.0, "6", "r", 22], ["t", 20.0, 94.0, "4", "r", 22]]}],
+    ["Each square is 2 m. The length is 6 groups of 2 m. 6 × 2 = ?", [{"k": "own", "marks": [["line", 34, 154, 214, 154, "r"], ["t", 124.0, 170.0, "6", "r", 22], ["t", 20.0, 94.0, "4", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [6, 2, "2 m"], "top": "? m", "lab": "length"}]}]],
+    ["The width is 4 groups of 2 m. 4 × 2 = ?", [{"k": "own", "marks": [["line", 34, 34, 34, 154, "r"], ["t", 124.0, 170.0, "6", "r", 22], ["t", 20.0, 94.0, "4", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [6, 2, "2 m"], "top": "? m", "lab": "length"}, {"n": [4, 2, "2 m", "g"], "top": "? m", "lab": "width"}]}]],
+    ["So write the real length and the real width in meters.", {"k": "own", "marks": [["t", 124.0, 170.0, "?", "r", 22], ["t", 16, 94.0, "?", "r", 22]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is it true that B is not a scale drawing of A?",
+  "steps": [
+   "A is 3 by 1. B is 6 by 2 when we turn it.",
+   "Long sides: 3 × 2 = 6.",
+   "Short sides: 1 × 2 = 2.",
+   "So both sides are × 2. B is a scale drawing. Circle False."
+  ],
+  "why": "Turning a shape does not change its sides. Both sides are multiplied by the same number.",
+  "say": [
+   "Match long with long.",
+   "Both sides times 2.",
+   "Turning keeps the shape."
+  ],
+  "answer": "False. B is a scale drawing of A: both sides are × 2.",
+  "pic": {
+   "fp": "ky6rvp",
+   "make": [
+    ["Build A with square tiles: 1 row of 3.", {"k": "arr", "r": 1, "c": 3, "as": "sq", "top": "3", "side": "1"}],
+    ["Build B with tiles: 6 rows of 2.", {"k": "arr", "r": 6, "c": 2, "as": "sq", "top": "2", "side": "6"}],
+    ["Turn B on its side. No tile moves away. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2", "cuts": [3], "rcuts": [1]}]
+   ],
+   "see": [
+    ["Look at A and B. Count the squares along each side.", {"k": "own", "marks": [["t", 114.0, 114, "? ", "r", 25], ["t", 28, 70.0, "? ", "r", 25], ["t", 312.0, 334, "? ", "r", 25], ["t", 248, 180.0, "? ", "r", 25]]}],
+    ["A is 3 by 1. B is 2 by 6. Find the long side of each shape.", {"k": "own", "marks": [["t", 114.0, 114, "3", "r", 25], ["t", 28, 70.0, "1", "r", 25], ["t", 312.0, 334, "2", "r", 25], ["t", 248, 180.0, "6", "r", 25], ["line", 48, 48, 180, 48, "r"], ["line", 356, 48, 356, 312, "r"]]}],
+    ["Turn B. The long side lies flat now. Did the lengths change?", [{"k": "own", "marks": [["t", 114.0, 123, "3", "r", 25], ["t", 19, 70.0, "1", "r", 25], ["t", 312.0, 343, "2", "r", 25], ["t", 239, 180.0, "6", "r", 25]], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 1], [0, 1]], "sides": ["3", "", "", "1"], "grid": true, "t": "A"}, {"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "sides": ["6", "", "", "2"], "grid": true, "t": "B turned", "c": "g"}]}]],
+    ["Match long with long and short with short. Is it the same × ?", [{"k": "own", "marks": [["t", 114.0, 123, "3", "r", 25], ["t", 19, 70.0, "1", "r", 25], ["t", 312.0, 343, "2", "r", 25], ["t", 239, 180.0, "6", "r", 25]], "h": 190}, {"k": "eq", "rows": [["3 × ? = 6", "long sides"], ["1 × ? = 2", "short sides"]]}]],
+    ["So circle True or False for Reem's words.", [{"k": "own", "marks": [["t", 114.0, 123, "3", "r", 25], ["t", 19, 70.0, "1", "r", 25], ["t", 312.0, 343, "2", "r", 25], ["t", 239, 180.0, "6", "r", 25]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many squares make a 12 cm side for each scale.",
+  "steps": [
+   "The side is 12 cm. Squares = 12 ÷ the length of 1 square.",
+   "1 square is 3 cm: 12 ÷ 3 = 4.",
+   "1 square is 4 cm: 12 ÷ 4 = 3.",
+   "So 12 ÷ 12 = 1. The numbers are 4, 3 and 1."
+  ],
+  "why": "When 1 square stands for more cm, we need fewer squares.",
+  "say": [
+   "12 divided by 3 is 4.",
+   "12 divided by 4 is 3.",
+   "12 divided by 12 is 1."
+  ],
+  "answer": "The missing numbers are 4, 3 and 1.",
+  "pic": {
+   "fp": "1k9es6v",
+   "make": [
+    ["Make a strip of 12 cubes. It is the 12 cm side. Break it into 2s: 6 pieces.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [2, 4, 6, 8, 10], "top": "12 cm"}],
+    ["Put it together again. Now break it into 3s. How many pieces will you get?", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [3], "top": "12 cm"}],
+    ["Put it together again. Break it into 4s. How many pieces?", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [4], "top": "12 cm"}],
+    ["Put it together again. Now 1 piece has 12 cubes. How many pieces?", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [], "top": "12 cm"}]
+   ],
+   "see": [
+    ["Look at the table. The side is 12 cm. 1 square can stand for 2, 3, 4 or 12 cm.", {"k": "own", "marks": []}],
+    ["Look at the first row. 6 jumps of 2 cm make 12 cm. That is 6 squares.", [{"k": "own", "marks": [["path", "M4,74 H404 V144 H4 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 2, 12], "u": " cm", "jumps": [[0, 2, "2 cm"], [2, 4, "2 cm"], [4, 6, "2 cm"], [6, 8, "2 cm"], [8, 10, "2 cm"], [10, 12, "2 cm"]]}]],
+    ["Now 1 square is 3 cm. How many jumps of 3 cm make 12 cm?", [{"k": "own", "marks": [["path", "M4,144 H404 V214 H4 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 3, 12], "u": " cm", "jumps": [[0, 3, "3 cm"]]}]],
+    ["Now 1 square is 4 cm. How many jumps of 4 cm make 12 cm?", [{"k": "own", "marks": [["path", "M4,214 H404 V284 H4 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 12], "u": " cm", "jumps": [[0, 4, "4 cm"]]}]],
+    ["Now 1 square is 12 cm. How many jumps of 12 cm do you need?", [{"k": "own", "marks": [["path", "M4,284 H404 V354 H4 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 12], "u": " cm", "jumps": []}]],
+    ["So write the number of squares in each empty box.", {"k": "own", "marks": [["t", 304, 179, "?", "r", 40], ["t", 304, 249, "?", "r", 40], ["t", 304, 319, "?", "r", 40]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which shapes are scale drawings of A?",
+  "steps": [
+   "A is 2 by 1. B is 4 by 2: both sides × 2. Yes.",
+   "C is 6 by 3: both sides × 3. Yes.",
+   "D is 4 by 1: × 2 and × 1. No, it is only longer.",
+   "E is 2 by 1, turned: both sides × 1. Yes.",
+   "So circle B, C and E."
+  ],
+  "why": "Both sides are multiplied by the same number. Turning a shape does not change its sides.",
+  "say": [
+   "Count both sides.",
+   "The same times for both.",
+   "D is only longer."
+  ],
+  "answer": "B, C and E are scale drawings of A.",
+  "pic": {
+   "fp": "1gulh70",
+   "make": [
+    ["Build A with square tiles: 1 row of 2.", {"k": "arr", "r": 1, "c": 2, "as": "sq", "top": "2", "side": "1"}],
+    ["Build B: 2 rows of 4. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2", "cuts": [2], "rcuts": [1]}],
+    ["Build C: 3 rows of 6. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3", "cuts": [2, 4], "rcuts": [1, 2]}],
+    ["Build D: 1 row of 4. Does A fit the same number of times both ways?", {"k": "arr", "r": 1, "c": 4, "as": "sq", "top": "4", "side": "1", "cuts": [2]}],
+    ["Build E: 2 rows of 1. Now turn A. Does it look like E?", {"k": "arr", "r": 2, "c": 1, "as": "sq", "top": "1", "side": "2"}]
+   ],
+   "see": [
+    ["Look at A. Count the squares along the bottom and down the side.", {"k": "own", "marks": [["t", 56.0, 96, "? ", "r", 19], ["t", 18, 69.0, "? ", "r", 19]]}],
+    ["A is 2 by 1. Now count B, C, D and E.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "? ", "r", 19], ["t", 96, 82.0, "? ", "r", 19], ["t", 316.0, 148, "? ", "r", 19], ["t", 226, 95.0, "? ", "r", 19], ["t", 472.0, 96, "? ", "r", 19], ["t", 408, 69.0, "? ", "r", 19], ["t", 563.0, 122, "? ", "r", 19], ["t", 538, 82.0, "? ", "r", 19]]}],
+    ["B is 4 by 2. C is 6 by 3. D is 4 by 1. E is 1 by 2.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}],
+    ["Compare A with B and with C. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 2", "A to B"], ["2 × ? = 6,  1 × ? = 3", "A to C"]], "size": 26}]],
+    ["Compare A with D. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 1", "A to D"]], "size": 26}]],
+    ["E is turned. Match long with long, short with short. Is it the same × ?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 2,  1 × ? = 1", "A to E"]], "size": 26}]],
+    ["So circle all the shapes with the same × for both sides.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}]
    ]
   }
  }

@@ -100,19 +100,34 @@
  "wedo-2": {
   "goal": "We find: the missing number in 530 − ? = 470.",
   "steps": [
-   "Count the jumps back.",
-   "530 back to 500 is 30.",
-   "500 back to 470 is 30.",
-   "30 + 30 = 60.",
-   "So 530 − 60 = 470. The missing number is 60."
+   "530 − 30 = 500.",
+   "500 − 30 = 470.",
+   "The 2 jumps back are 30 and 30.",
+   "So 30 + 30 = 60. The missing number is 60: 530 − 60 = 470."
   ],
-  "why": "The jumps back from 530 to 470 are 30 and 30, which make 60.",
+  "why": "The 2 jumps back from 530 to 470 are the missing number.",
   "say": [
    "530 to 500 is 30.",
    "500 to 470 is 30.",
    "530 − 60 = 470."
   ],
-  "answer": "The missing number is 60."
+  "answer": "The missing number is 60.",
+  "pic": {
+   "fp": "1ww1hxb",
+   "make": [
+    ["Build 530: 5 flats and 3 rods.", {"k": "gk", "p": [["b10", 5, 3, 0, {"lab": "530"}]]}],
+    ["Go back to 500. How many rods do you take?", {"k": "gk", "p": [["b10", 5, 3, 0, {"lab": "530, back to 500: ? rods"}]]}],
+    ["You take 3 rods. That is 30.", {"k": "gk", "p": [["b10", 5, 3, 0, {"x": [0, 3, 0], "lab": "500 is left"}]]}],
+    ["Exchange 1 flat for 10 rods. Now you can take rods again.", {"k": "gk", "p": [["b10", 4, 10, 0, {"lab": "500"}]]}],
+    ["Take 3 more rods. 470 is left. How much did you take in all?", {"k": "gk", "p": [["b10", 4, 10, 0, {"x": [0, 3, 0], "lab": "470 is left"}]]}]
+   ],
+   "see": [
+    ["Look at the line. Start at 530. Stop at 470.", {"k": "own", "marks": [["path", "M346,97 h68 v44 h-68 Z", "r"], ["path", "M6,97 h68 v44 h-68 Z", "r"]], "crop": [0, -14, 420, 200]}],
+    ["The first jump goes from 530 to 500. Read the jump: −30.", {"k": "own", "marks": [["path", "M262,-2 h66 v38 h-66 Z", "r"]], "crop": [0, -14, 420, 200]}],
+    ["The second jump goes from 500 to 470. Read the jump: −30.", {"k": "own", "marks": [["path", "M92,-2 h66 v38 h-66 Z", "r"]], "crop": [0, -14, 420, 200]}],
+    ["So put the 2 jumps together. Write the missing number.", {"k": "own", "marks": [["path", "M40,140 L40,150 L380,150 L380,140", "r"], ["t", 210, 169, "?", "r", 30]], "crop": [0, -14, 420, 200]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is 728 − 50 = 723 right?",
@@ -146,7 +161,22 @@
    "The hundreds change."
   ],
   "answer": "The next number is 490.",
-  "note": "Card text does not show the start 520, 510, 500; it comes from the guide."
+  "note": "Card text does not show the start 520, 510, 500; it comes from the guide.",
+  "pic": {
+   "fp": "xw3y8t",
+   "make": [
+    ["Build 520. Take 1 rod. What number is it now?", {"k": "gk", "p": [["b10", 5, 2, 0, {"x": [0, 1, 0], "lab": "520, 10 less: ?"}]]}],
+    ["It is 510. Take 1 more rod. What number is it now?", {"k": "gk", "p": [["b10", 5, 1, 0, {"x": [0, 1, 0], "lab": "510, 10 less: ?"}]]}],
+    ["It is 500. There are no rods. Exchange 1 flat for 10 rods.", {"k": "gk", "p": [["b10", 4, 10, 0, {"lab": "500"}]]}],
+    ["Now you can take 1 rod. What number will be left?", {"k": "gk", "p": [["b10", 4, 10, 0, {"lab": "500, 10 less: ?"}]]}]
+   ],
+   "see": [
+    ["Read the numbers: 520, 510, 500. What comes next?", {"k": "own", "marks": [["ring", 192, 6, 56, 44]]}],
+    ["Look at 520 and 510. How much less is 510?", {"k": "own", "marks": [["path", "M34,0 Q65.0,-52 96,0", "g"], ["path", "M85.0,-9 L96,0 L98.0,-13", "g"], ["t", 65.0, -38, "?", "g", 20]], "crop": [-6, -60, 266, 130]}],
+    ["It is 10 less. From 510 to 500 is 10 less, too.", {"k": "own", "marks": [["path", "M34,0 Q65.0,-52 96,0", "g"], ["path", "M85.0,-9 L96,0 L98.0,-13", "g"], ["t", 65.0, -38, "−10", "g", 20], ["path", "M96,0 Q127.0,-52 158,0", "g"], ["path", "M147.0,-9 L158,0 L160.0,-13", "g"], ["t", 127.0, -38, "−10", "g", 20]], "crop": [-6, -60, 266, 130]}],
+    ["So jump back 10 from 500. Circle the number.", [{"k": "own", "marks": [["path", "M34,0 Q65.0,-52 96,0", "g"], ["path", "M85.0,-9 L96,0 L98.0,-13", "g"], ["t", 65.0, -38, "−10", "g", 20], ["path", "M96,0 Q127.0,-52 158,0", "g"], ["path", "M147.0,-9 L158,0 L160.0,-13", "g"], ["t", 127.0, -38, "−10", "g", 20], ["path", "M158,0 Q189.0,-52 220,0", "g"], ["path", "M209.0,-9 L220,0 L222.0,-13", "g"], ["t", 189.0, -38, "−10", "g", 20]], "crop": [-6, -60, 266, 130]}, {"k": "cards", "items": ["499", "490", "400"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 615 − 50 on the number line.",
@@ -329,5 +359,82 @@
    "It is 90 dirhams."
   ],
   "answer": "The total is 90 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count back in 10s.",
+  "steps": [
+   "90 − 10 = 80.",
+   "80 − 10 = 70.",
+   "The tens digit goes down by 1 each time.",
+   "So 70 − 10 = 60. Write 60."
+  ],
+  "why": "We take away 1 ten each time.",
+  "say": [
+   "Count back in 10s.",
+   "90, 80, 70, 60.",
+   "70 − 10 = 60."
+  ],
+  "answer": "The next number is 60.",
+  "pic": {
+   "fp": "ob6vvb",
+   "see": [
+    ["Read the numbers: 90, 80, 70. One box is empty.", {"k": "own", "marks": [["ring", 228, 6, 68, 54]]}],
+    ["Look at 90 and 80. How much less is 80?", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "?", "g", 20]], "crop": [-6, -60, 314, 130]}],
+    ["80 is 10 less than 90. Jump back 10 again, from 80 to 70.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20], ["path", "M114,0 Q151.0,-52 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -38, "−10", "g", 20]], "crop": [-6, -60, 314, 130]}],
+    ["So jump back 10 from 70. Write the number.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20], ["path", "M114,0 Q151.0,-52 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -38, "−10", "g", 20], ["path", "M188,0 Q225.0,-52 262,0", "g"], ["path", "M251.0,-9 L262,0 L264.0,-13", "g"], ["t", 225.0, -38, "−10", "g", 20], ["t", 262, 34, "?", "r", 30]], "crop": [-6, -60, 314, 130]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the next two numbers when we count back in 10s.",
+  "steps": [
+   "Each number is 10 less.",
+   "Take 1 ten from 310. Now there are 0 tens.",
+   "Open 1 hundred to make 10 tens. Take 1 ten again.",
+   "So 310 − 10 = 300 and 300 − 10 = 290."
+  ],
+  "why": "1 hundred is 10 tens. When we take 1 ten, 9 tens are left.",
+  "say": [
+   "Count back in 10s.",
+   "320, 310, 300, 290.",
+   "The hundreds digit changes."
+  ],
+  "answer": "The missing numbers are 300 and 290.",
+  "pic": {
+   "fp": "11o141k",
+   "see": [
+    ["Read the numbers: 320, 310. Two boxes are empty.", {"k": "own", "marks": [["ring", 154, 6, 68, 56], ["ring", 228, 6, 68, 56]]}],
+    ["Look at 320 and 310. How much less is 310?", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "?", "g", 20]], "crop": [-6, -60, 314, 130]}],
+    ["It is 10 less. We jump back 10 each time.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20]], "crop": [-6, -60, 314, 130]}],
+    ["When there are no tens to take, open 1 hundred. How many tens is it?", [{"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20]], "crop": [-6, -60, 314, 130], "h": 130}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 hundred"}], {"gap": 40}]]}]],
+    ["1 hundred is 10 tens. Now you can take 1 ten.", [{"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20]], "crop": [-6, -60, 314, 130], "h": 130}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 hundred"}], ["t", "=", "n", 34], ["b10", 0, 10, 0, {"lab": "10 tens"}]]]}]],
+    ["So jump back 10, two more times. Write the 2 numbers.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20], ["path", "M114,0 Q151.0,-52 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -38, "−10", "g", 20], ["path", "M188,0 Q225.0,-52 262,0", "g"], ["path", "M251.0,-9 L262,0 L264.0,-13", "g"], ["t", 225.0, -38, "−10", "g", 20], ["t", 188, 35, "?", "r", 30], ["t", 262, 35, "?", "r", 30]], "crop": [-6, -60, 314, 130]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 80.",
+  "steps": [
+   "The whole is 80. One part is 30.",
+   "80 is 8 tens. 30 is 3 tens.",
+   "Take the part away from the whole.",
+   "So 80 − 30 = 50. The other part is 50."
+  ],
+  "why": "The two parts together make the whole.",
+  "say": [
+   "The whole is 80.",
+   "One part is 30.",
+   "80 − 30 = 50."
+  ],
+  "answer": "80 is 30 and 50.",
+  "pic": {
+   "fp": "uexl0k",
+   "see": [
+    ["The whole is 80. One part is 30. The other part is empty.", {"k": "own", "marks": [["ring", 80, 80, 64, 64]]}],
+    ["Look at the whole, 80. How many tens is it?", [{"k": "own", "marks": [["ring", 41, 2, 64, 64]], "crop": [-4, -4, 154, 154], "h": 150}, {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80 = ? tens"}]]}]],
+    ["80 is 8 tens. The part 30 is 3 tens.", [{"k": "own", "marks": [["ring", 2, 80, 64, 64]], "crop": [-4, -4, 154, 154], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80 = 8 tens"}], {"gap": 10}], ["row", ["b10", 0, 3, 0, {"lab": "30 = 3 tens"}], {"gap": 10}]]}]],
+    ["So take 3 tens from 8 tens. Write the other part.", {"k": "own", "marks": [["t", 112, 112, "?", "r", 32]]}]
+   ]
+  }
  }
 }

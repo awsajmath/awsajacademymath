@@ -305,187 +305,16 @@
   "pic": {
    "fp": "gwak56",
    "make": [
-    [
-     "Take 40 cubes. Make Khadija's 2 rows of 20. Is one row 6 longer?",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 20,
-      "as": "cube",
-      "rcuts": [
-       1
-      ],
-      "top": "20 and 20"
-     }
-    ],
-    [
-     "a has 6 more. Put 6 cubes to one side. 34 cubes are left.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 10,
-      "as": "cube",
-      "xo": 6,
-      "top": "40 − 6"
-     }
-    ],
-    [
-     "Share the 34 cubes into 2 equal rows. How many are in each row?",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": "?",
-      "names": [
-       "b",
-       "a"
-      ],
-      "each": 1
-     }
-    ],
-    [
-     "Put the 6 cubes back on a. Now a is 6 more than b.",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": [
-       "?",
-       "? + 6"
-      ],
-      "names": [
-       "b",
-       "a"
-      ],
-      "ring": [
-       1
-      ],
-      "each": 1
-     }
-    ]
+    ["Take 40 cubes. Make Khadija's 2 rows of 20. Is one row 6 longer?", {"k": "arr", "r": 2, "c": 20, "as": "cube", "rcuts": [1], "top": "20 and 20"}],
+    ["a has 6 more. Put 6 cubes to one side. 34 cubes are left.", {"k": "arr", "r": 4, "c": 10, "as": "cube", "xo": 6, "top": "40 − 6"}],
+    ["Share the 34 cubes into 2 equal rows. How many are in each row?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": ["b", "a"], "each": 1}],
+    ["Put the 6 cubes back on a. Now a is 6 more than b.", {"k": "grp", "n": 2, "as": "txt", "t": ["?", "? + 6"], "names": ["b", "a"], "ring": [1], "each": 1}]
    ],
    "see": [
-    [
-     "Draw Khadija's bars: 20 and 20. Look for the 6 more.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          20,
-          "20"
-         ]
-        ],
-        "lab": "b"
-       },
-       {
-        "parts": [
-         [
-          20,
-          "20"
-         ]
-        ],
-        "lab": "a"
-       }
-      ]
-     }
-    ],
-    [
-     "Now draw the bars the way the problem says. a is 6 longer than b.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          17,
-          ""
-         ]
-        ],
-        "lab": "b"
-       },
-       {
-        "parts": [
-         [
-          17,
-          ""
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ],
-        "lab": "a"
-       }
-      ]
-     }
-    ],
-    [
-     "Put the bars end to end. Take away the 6: 40 − 6 = 34. Two equal parts make 34.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          17,
-          ""
-         ],
-         [
-          17,
-          ""
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ],
-        "top": "40",
-        "under": [
-         [
-          0,
-          1,
-          "34"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Then share 34 to find b, and add 6 to find a.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          17,
-          "?"
-         ]
-        ],
-        "lab": "b"
-       },
-       {
-        "parts": [
-         [
-          17,
-          "?"
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ],
-        "lab": "a"
-       }
-      ]
-     }
-    ]
+    ["Draw Khadija's bars: 20 and 20. Look for the 6 more.", {"k": "bar", "rows": [{"parts": [[20, "20"]], "lab": "b"}, {"parts": [[20, "20"]], "lab": "a"}]}],
+    ["Now draw the bars the way the problem says. a is 6 longer than b.", {"k": "bar", "rows": [{"parts": [[17, ""]], "lab": "b"}, {"parts": [[17, ""], [6, "6", "g"]], "lab": "a"}]}],
+    ["Put the bars end to end. Take away the 6: 40 − 6 = 34. Two equal parts make 34.", {"k": "bar", "rows": [{"parts": [[17, ""], [17, ""], [6, "6", "g"]], "top": "40", "under": [[0, 1, "34"]]}]}],
+    ["So circle True or False. Then share 34 to find b, and add 6 to find a.", {"k": "bar", "rows": [{"parts": [[17, "?"]], "lab": "b"}, {"parts": [[17, "?"], [6, "6", "g"]], "lab": "a"}]}]
    ]
   }
  },
@@ -508,266 +337,17 @@
   "pic": {
    "fp": "1xsosev",
    "make": [
-    [
-     "Take 3 cubes for x and 6 cubes for y. Can you break y into 2 rows the same as x?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 3,
-       "as": "cube",
-       "side": "x"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 6,
-       "as": "cube",
-       "side": "y",
-       "cuts": [
-        3
-       ]
-      }
-     ]
-    ],
-    [
-     "Take 4 cubes for x and 2 cubes for y. Can you break y into 2 rows the same as x?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 4,
-       "as": "cube",
-       "side": "x"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 2,
-       "as": "cube",
-       "side": "y"
-      }
-     ]
-    ],
-    [
-     "Take 5 cubes for x and 10 cubes for y. Can you break y into 2 rows the same as x?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5,
-       "as": "cube",
-       "side": "x"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 10,
-       "as": "cube",
-       "side": "y",
-       "cuts": [
-        5
-       ]
-      }
-     ]
-    ],
-    [
-     "Take 7 cubes for x and 9 cubes for y. Can you break y into 2 rows the same as x?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 7,
-       "as": "cube",
-       "side": "x"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 9,
-       "as": "cube",
-       "side": "y",
-       "cuts": [
-        7
-       ]
-      }
-     ]
-    ]
+    ["Take 3 cubes for x and 6 cubes for y. Can you break y into 2 rows the same as x?", [{"k": "arr", "r": 1, "c": 3, "as": "cube", "side": "x"}, {"k": "arr", "r": 1, "c": 6, "as": "cube", "side": "y", "cuts": [3]}]],
+    ["Take 4 cubes for x and 2 cubes for y. Can you break y into 2 rows the same as x?", [{"k": "arr", "r": 1, "c": 4, "as": "cube", "side": "x"}, {"k": "arr", "r": 1, "c": 2, "as": "cube", "side": "y"}]],
+    ["Take 5 cubes for x and 10 cubes for y. Can you break y into 2 rows the same as x?", [{"k": "arr", "r": 1, "c": 5, "as": "cube", "side": "x"}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "side": "y", "cuts": [5]}]],
+    ["Take 7 cubes for x and 9 cubes for y. Can you break y into 2 rows the same as x?", [{"k": "arr", "r": 1, "c": 7, "as": "cube", "side": "x"}, {"k": "arr", "r": 1, "c": 9, "as": "cube", "side": "y", "cuts": [7]}]]
    ],
    "see": [
-    [
-     "x = 3, y = 6. Draw x two times. Is y the same length as double x?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          3,
-          "3"
-         ]
-        ],
-        "lab": "x"
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3"
-         ],
-         [
-          3,
-          "3"
-         ]
-        ],
-        "lab": "double x"
-       },
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "w"
-         ]
-        ],
-        "lab": "y"
-       }
-      ]
-     }
-    ],
-    [
-     "x = 4, y = 2. Draw x two times. Is y the same length as double x?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ]
-        ],
-        "lab": "x"
-       },
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ]
-        ],
-        "lab": "double x"
-       },
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "w"
-         ]
-        ],
-        "lab": "y"
-       }
-      ]
-     }
-    ],
-    [
-     "x = 5, y = 10. Draw x two times. Is y the same length as double x?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "5"
-         ]
-        ],
-        "lab": "x"
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5"
-         ],
-         [
-          5,
-          "5"
-         ]
-        ],
-        "lab": "double x"
-       },
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "w"
-         ]
-        ],
-        "lab": "y"
-       }
-      ]
-     }
-    ],
-    [
-     "x = 7, y = 9. Draw x two times. Is y the same length as double x?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          7,
-          "7"
-         ]
-        ],
-        "lab": "x"
-       },
-       {
-        "parts": [
-         [
-          7,
-          "7"
-         ],
-         [
-          7,
-          "7"
-         ]
-        ],
-        "lab": "double x"
-       },
-       {
-        "parts": [
-         [
-          9,
-          "9",
-          "w"
-         ]
-        ],
-        "lab": "y"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every pair where y is double x.",
-     {
-      "k": "cards",
-      "items": [
-       "x = 3, y = 6",
-       "x = 4, y = 2",
-       "x = 5, y = 10",
-       "x = 7, y = 9"
-      ],
-      "w": 2
-     }
-    ]
+    ["x = 3, y = 6. Draw x two times. Is y the same length as double x?", {"k": "bar", "rows": [{"parts": [[3, "3"]], "lab": "x"}, {"parts": [[3, "3"], [3, "3"]], "lab": "double x"}, {"parts": [[6, "6", "w"]], "lab": "y"}]}],
+    ["x = 4, y = 2. Draw x two times. Is y the same length as double x?", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "x"}, {"parts": [[4, "4"], [4, "4"]], "lab": "double x"}, {"parts": [[2, "2", "w"]], "lab": "y"}]}],
+    ["x = 5, y = 10. Draw x two times. Is y the same length as double x?", {"k": "bar", "rows": [{"parts": [[5, "5"]], "lab": "x"}, {"parts": [[5, "5"], [5, "5"]], "lab": "double x"}, {"parts": [[10, "10", "w"]], "lab": "y"}]}],
+    ["x = 7, y = 9. Draw x two times. Is y the same length as double x?", {"k": "bar", "rows": [{"parts": [[7, "7"]], "lab": "x"}, {"parts": [[7, "7"], [7, "7"]], "lab": "double x"}, {"parts": [[9, "9", "w"]], "lab": "y"}]}],
+    ["So circle every pair where y is double x.", {"k": "cards", "items": ["x = 3, y = 6", "x = 4, y = 2", "x = 5, y = 10", "x = 7, y = 9"], "w": 2}]
    ]
   }
  },
@@ -788,246 +368,16 @@
   "pic": {
    "fp": "1ct1iyq",
    "make": [
-    [
-     "Make 2 rows with cards. Row 1: 1 pen, 1 ruler, QR 9. Row 2: 1 pen, 3 rulers, QR 15.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "pen",
-        "ruler",
-        "QR 9"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "pen",
-        "ruler",
-        "ruler",
-        "ruler",
-        "QR 15"
-       ]
-      }
-     ]
-    ],
-    [
-     "Cover the pen and 1 ruler in both rows. What is extra in row 2?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "pen",
-        "ruler",
-        "QR 9"
-       ],
-       "dim": [
-        0,
-        1
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "pen",
-        "ruler",
-        "ruler",
-        "ruler",
-        "QR 15"
-       ],
-       "dim": [
-        0,
-        1
-       ]
-      }
-     ]
-    ],
-    [
-     "Row 2 costs 15 − 9 = 6 more. Put out QR 6.",
-     {
-      "k": "money",
-      "items": [
-       "QR 1",
-       "QR 1",
-       "QR 1",
-       "QR 1",
-       "QR 1",
-       "QR 1"
-      ]
-     }
-    ],
-    [
-     "The QR 6 pays for the 2 extra rulers. Share it equally. How much is each ruler?",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": "?",
-      "names": "1 ruler",
-      "each": 1
-     }
-    ]
+    ["Make 2 rows with cards. Row 1: 1 pen, 1 ruler, QR 9. Row 2: 1 pen, 3 rulers, QR 15.", [{"k": "cards", "items": ["pen", "ruler", "QR 9"]}, {"k": "cards", "items": ["pen", "ruler", "ruler", "ruler", "QR 15"]}]],
+    ["Cover the pen and 1 ruler in both rows. What is extra in row 2?", [{"k": "cards", "items": ["pen", "ruler", "QR 9"], "dim": [0, 1]}, {"k": "cards", "items": ["pen", "ruler", "ruler", "ruler", "QR 15"], "dim": [0, 1]}]],
+    ["Row 2 costs 15 − 9 = 6 more. Put out QR 6.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
+    ["The QR 6 pays for the 2 extra rulers. Share it equally. How much is each ruler?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": "1 ruler", "each": 1}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 9 and QR 15.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 9",
-       "QR 15"
-      ],
-      "q": "What does 1 ruler cost? What does 1 pen cost?"
-     }
-    ],
-    [
-     "Draw a bar for each row. Both rows have 1 pen and 1 ruler.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "pen"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ]
-        ],
-        "top": "QR 9"
-       },
-       {
-        "parts": [
-         [
-          6,
-          "pen"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ]
-        ],
-        "top": "QR 15"
-       }
-      ]
-     }
-    ],
-    [
-     "Row 2 has 2 more rulers. They cost 15 − 9 = 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "pen"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ]
-        ],
-        "top": "QR 9"
-       },
-       {
-        "parts": [
-         [
-          6,
-          "pen"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ],
-         [
-          3,
-          "ruler",
-          "g"
-         ]
-        ],
-        "top": "QR 15",
-        "under": [
-         [
-          2,
-          3,
-          "QR 6"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So share QR 6 for 1 ruler. Then take 1 ruler from QR 9 to find the pen.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "?"
-         ],
-         [
-          3,
-          "?",
-          "g"
-         ]
-        ],
-        "top": "QR 9",
-        "under": [
-         [
-          0,
-          0,
-          "pen"
-         ],
-         [
-          1,
-          1,
-          "ruler"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          3,
-          "?",
-          "g"
-         ],
-         [
-          3,
-          "?",
-          "g"
-         ]
-        ],
-        "top": "QR 6"
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle QR 9 and QR 15.", {"k": "story", "nums": ["QR 9", "QR 15"], "q": "What does 1 ruler cost? What does 1 pen cost?"}],
+    ["Draw a bar for each row. Both rows have 1 pen and 1 ruler.", {"k": "bar", "rows": [{"parts": [[6, "pen"], [3, "ruler", "g"]], "top": "QR 9"}, {"parts": [[6, "pen"], [3, "ruler", "g"], [3, "ruler", "g"], [3, "ruler", "g"]], "top": "QR 15"}]}],
+    ["Row 2 has 2 more rulers. They cost 15 − 9 = 6.", {"k": "bar", "rows": [{"parts": [[6, "pen"], [3, "ruler", "g"]], "top": "QR 9"}, {"parts": [[6, "pen"], [3, "ruler", "g"], [3, "ruler", "g"], [3, "ruler", "g"]], "top": "QR 15", "under": [[2, 3, "QR 6"]]}]}],
+    ["So share QR 6 for 1 ruler. Then take 1 ruler from QR 9 to find the pen.", {"k": "bar", "rows": [{"parts": [[6, "?"], [3, "?", "g"]], "top": "QR 9", "under": [[0, 0, "pen"], [1, 1, "ruler"]]}, {"parts": [[3, "?", "g"], [3, "?", "g"]], "top": "QR 6"}]}]
    ]
   }
  },
@@ -1049,207 +399,105 @@
   "pic": {
    "fp": "kfysnb",
    "make": [
-    [
-     "Put the bag and the box on the balance. The bag side goes down. It is heavier.",
-     {
-      "k": "bal",
-      "l": [
-       "bag"
-      ],
-      "r": [
-       "box"
-      ],
-      "tilt": "l"
-     }
-    ],
-    [
-     "Put 240 g next to the box. Now both sides are equal.",
-     {
-      "k": "bal",
-      "l": [
-       "bag"
-      ],
-      "r": [
-       "box",
-       "240 g"
-      ]
-     }
-    ],
-    [
-     "The bag is 3 times the box. Take off the bag. Put 3 boxes there.",
-     {
-      "k": "bal",
-      "l": [
-       "box",
-       "box",
-       "box"
-      ],
-      "r": [
-       "box",
-       "240 g"
-      ]
-     }
-    ],
-    [
-     "Take 1 box off each side. 2 boxes balance 240 g. How heavy is 1 box?",
-     {
-      "k": "bal",
-      "l": [
-       "box",
-       "box"
-      ],
-      "r": [
-       "240 g"
-      ]
-     }
-    ]
+    ["Put the bag and the box on the balance. The bag side goes down. It is heavier.", {"k": "bal", "l": ["bag"], "r": ["box"], "tilt": "l"}],
+    ["Put 240 g next to the box. Now both sides are equal.", {"k": "bal", "l": ["bag"], "r": ["box", "240 g"]}],
+    ["The bag is 3 times the box. Take off the bag. Put 3 boxes there.", {"k": "bal", "l": ["box", "box", "box"], "r": ["box", "240 g"]}],
+    ["Take 1 box off each side. 2 boxes balance 240 g. How heavy is 1 box?", {"k": "bal", "l": ["box", "box"], "r": ["240 g"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3 times and 240 g heavier.",
-     {
-      "k": "story",
-      "nums": [
-       "3 times",
-       "240 g heavier"
-      ],
-      "q": "What is the total mass?"
-     }
-    ],
-    [
-     "Draw 1 part for the box. Draw 3 parts the same size for the bag.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          120,
-          "",
-          "g"
-         ]
-        ],
-        "lab": "box"
-       },
-       {
-        "n": [
-         3,
-         120,
-         ""
-        ],
-        "lab": "bag"
-       }
-      ]
-     }
-    ],
-    [
-     "The bag has 2 more parts than the box. The 2 extra parts are 240 g.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          120,
-          "",
-          "g"
-         ]
-        ],
-        "lab": "box"
-       },
-       {
-        "n": [
-         3,
-         120,
-         ""
-        ],
-        "lab": "bag",
-        "under": [
-         [
-          1,
-          2,
-          "240 g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Share 240 into 2 parts: 240 ÷ 2 = 120. Every part is 120 g.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          120,
-          "120 g",
-          "g"
-         ]
-        ],
-        "lab": "box"
-       },
-       {
-        "n": [
-         3,
-         120,
-         "120 g"
-        ],
-        "lab": "bag",
-        "under": [
-         [
-          1,
-          2,
-          "240 g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So add all 4 parts to find the total mass.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          120,
-          "120 g",
-          "g"
-         ],
-         [
-          120,
-          "120 g"
-         ],
-         [
-          120,
-          "120 g"
-         ],
-         [
-          120,
-          "120 g"
-         ]
-        ],
-        "top": "?",
-        "under": [
-         [
-          0,
-          0,
-          "box"
-         ],
-         [
-          1,
-          3,
-          "bag"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 3 times and 240 g heavier.", {"k": "story", "nums": ["3 times", "240 g heavier"], "q": "What is the total mass?"}],
+    ["Draw 1 part for the box. Draw 3 parts the same size for the bag.", {"k": "bar", "rows": [{"parts": [[120, "", "g"]], "lab": "box"}, {"n": [3, 120, ""], "lab": "bag"}]}],
+    ["The bag has 2 more parts than the box. The 2 extra parts are 240 g.", {"k": "bar", "rows": [{"parts": [[120, "", "g"]], "lab": "box"}, {"n": [3, 120, ""], "lab": "bag", "under": [[1, 2, "240 g"]]}]}],
+    ["Share 240 into 2 parts: 240 ÷ 2 = 120. Every part is 120 g.", {"k": "bar", "rows": [{"parts": [[120, "120 g", "g"]], "lab": "box"}, {"n": [3, 120, "120 g"], "lab": "bag", "under": [[1, 2, "240 g"]]}]}],
+    ["So add all 4 parts to find the total mass.", {"k": "bar", "rows": [{"parts": [[120, "120 g", "g"], [120, "120 g"], [120, "120 g"], [120, "120 g"]], "top": "?", "under": [[0, 0, "box"], [1, 3, "bag"]]}]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: which bar is longer, a or b?",
+  "steps": [
+   "The first part of a is as long as b.",
+   "The bar of a has 5 more.",
+   "So bar a is longer than bar b. Circle a."
+  ],
+  "why": "\"5 more than b\" means: the same as b, and then 5 more.",
+  "say": [
+   "a is 5 more than b.",
+   "The extra 5 is on a.",
+   "The longer bar is a."
+  ],
+  "answer": "Bar a is longer.",
+  "pic": {
+   "fp": "10n117p",
+   "see": [
+    ["Look at the 2 bars. One is a and one is b. Read: a is 5 more than b.", {"k": "own", "marks": []}],
+    ["Cover the 5 with your hand. Are the other 2 parts the same length?", {"k": "own", "marks": [["path", "M43.8,4 H193.8 V66 H43.8 Z", "r"], ["path", "M43.8,86 H193.8 V148 H43.8 Z", "r"]]}],
+    ["They are the same length. Now look at the 5. Which letter is beside this bar?", {"k": "own", "marks": [["ring", 196, 7, 95, 56]]}],
+    ["So circle the letter of the longer bar.", [{"k": "own", "marks": [["ring", 196, 7, 95, 56]], "h": 150}, {"k": "cards", "items": ["a", "b"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the cost of 1 banana and of 1 apple.",
+  "steps": [
+   "Row 2 has 2 more bananas than row 1.",
+   "9 − 5 = 4. 2 bananas cost QR 4.",
+   "1 banana is half of QR 4.",
+   "In row 1, take QR 4 from QR 5 to find the apple.",
+   "So 4 ÷ 2 = 2 and 5 − 4 = 1. A banana is QR 2 and an apple is QR 1."
+  ],
+  "why": "The same things cost the same. The extra money pays for the extra bananas.",
+  "say": [
+   "2 more bananas.",
+   "They cost QR 4 more.",
+   "Then find the apple."
+  ],
+  "answer": "1 banana costs QR 2 and 1 apple costs QR 1.",
+  "pic": {
+   "fp": "1vs346t",
+   "make": [
+    ["Lay out the 2 shopping rows with picture cards and the price of each row.", [{"k": "cards", "items": ["apple", "banana", "banana", "QR 5"], "w": 6}, {"k": "cards", "items": ["apple", "banana", "banana", "banana", "banana", "QR 9"], "w": 6}]],
+    ["Cover the cards that are the same in both rows: 1 apple and 2 bananas. Which cards are left?", [{"k": "cards", "items": ["apple", "banana", "banana", "QR 5"], "w": 6, "dim": [0, 1, 2]}, {"k": "cards", "items": ["apple", "banana", "banana", "banana", "banana", "QR 9"], "w": 6, "dim": [0, 1, 2]}]],
+    ["2 bananas are left. They cost the extra money. QR 9 − QR 5 = ?", [{"k": "cards", "items": ["banana", "banana"]}, {"k": "eq", "rows": ["9 − 5 = ?"]}]],
+    ["9 − 5 = 4. Put QR 4 with the 2 bananas. Share it. How much for 1 banana?", [{"k": "cards", "items": [["banana", "QR ?"], ["banana", "QR ?"]]}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1"]}]]
+   ],
+   "see": [
+    ["Look at the 2 rows. A is an apple. B is a banana. Row 1 costs QR 5. Row 2 costs QR 9.", {"k": "own", "marks": []}],
+    ["The green parts are the same: 1 apple and 2 bananas. What is extra in row 2?", {"k": "own", "marks": [["path", "M101,1 H355.4 V69 H101 Z", "g"], ["path", "M101,83 H355.4 V151 H101 Z", "g"]]}],
+    ["2 more bananas are extra. They cost the extra money. 9 − 5 = ?", {"k": "own", "marks": [["path", "M101,1 H355.4 V69 H101 Z", "g"], ["path", "M101,83 H355.4 V151 H101 Z", "g"], ["path", "M355.4,83 H526 V151 H355.4 Z", "r"], ["t", 440, 170, "QR ?", "r", 24]], "crop": [-4, -4, 543, 190]}],
+    ["9 − 5 = 4. The 2 extra bananas cost QR 4. 1 banana is half of it. 4 ÷ 2 = ?", {"k": "own", "marks": [["path", "M355.4,83 H526 V151 H355.4 Z", "r"], ["t", 440, 170, "QR 4", "b", 24], ["ring", 362, 92, 70, 50]], "crop": [-4, -4, 543, 190]}],
+    ["Go to row 1. Its 2 bananas also cost QR 4. The row costs QR 5. What is left for the apple?", {"k": "own", "marks": [["path", "M187.4,4 H355.4 V66 H187.4 Z", "r"], ["t", 412, 35, "QR 4", "b", 24], ["ring", 106, 7, 78, 56], ["path", "M355.4,83 H526 V151 H355.4 Z", "r"], ["t", 440, 170, "QR 4", "b", 24]], "crop": [-4, -4, 543, 190]}],
+    ["So write the cost of 1 banana. Then write the cost of 1 apple.", [{"k": "own", "marks": [["path", "M187.4,4 H355.4 V66 H187.4 Z", "r"], ["t", 412, 35, "QR 4", "b", 24], ["path", "M355.4,83 H526 V151 H355.4 Z", "r"], ["t", 440, 170, "QR 4", "b", 24]], "h": 150, "crop": [-4, -4, 543, 190]}, {"k": "eq", "rows": ["banana = 4 ÷ 2 = ?", "apple = 5 − 4 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which value of y is right?",
+  "steps": [
+   "y is 1 part and x is 3 parts.",
+   "1 + 3 = 4. 4 equal parts make 16.",
+   "y is 1 of these parts.",
+   "So 16 ÷ 4 = 4. y = 4. Circle a)."
+  ],
+  "why": "x and y are made of equal parts. Share 16 equally between all the parts.",
+  "say": [
+   "y is 1 part.",
+   "x is 3 parts.",
+   "4 equal parts make 16."
+  ],
+  "answer": "a) y = 4. Then x = 12, and 12 + 4 = 16.",
+  "pic": {
+   "fp": "1vj48i1",
+   "make": [
+    ["Take 16 cubes. They are x and y together.", {"k": "arr", "r": 2, "c": 8, "as": "cube"}],
+    ["y is 1 tower. x is 3 towers of the same size. How many towers do we need?", {"k": "cards", "items": [["tower", "y"], ["tower", "x"], ["tower", "x"], ["tower", "x"]], "w": 4}],
+    ["4 towers. Put 1 cube in each tower. Go on until no cubes are left. How many in 1 tower?", {"k": "grp", "n": 4, "each": 1, "as": "cube", "left": 12, "names": ["y", "in x", "in x", "in x"]}]
+   ],
+   "see": [
+    ["Look at the bars. y is 1 part. x is 3 parts of the same size. Together they make 16.", {"k": "own", "marks": []}],
+    ["Count all the parts. 1 + 3 = ?", {"k": "own", "marks": [["t", 103.8, 35, "part", "n", 24], ["t", 103.8, 117, "part", "n", 24], ["t", 223.8, 117, "part", "n", 24], ["t", 343.8, 117, "part", "n", 24]]}],
+    ["1 + 3 = 4. 4 equal parts make 16. What is 1 part? 16 ÷ 4 = ?", {"k": "own", "marks": [["t", 103.8, 35, "?", "r", 30], ["t", 103.8, 117, "?", "r", 30], ["t", 223.8, 117, "?", "r", 30], ["t", 343.8, 117, "?", "r", 30]]}],
+    ["So find y: y is 1 part. Circle the value of y.", [{"k": "own", "marks": [["t", 103.8, 35, "?", "r", 30], ["t", 103.8, 117, "?", "r", 30], ["t", 223.8, 117, "?", "r", 30], ["t", 343.8, 117, "?", "r", 30]], "h": 150}, {"k": "cards", "items": ["a) y = 4", "b) y = 8", "c) y = 12", "d) y = 5"], "w": 4}]]
    ]
   }
  }

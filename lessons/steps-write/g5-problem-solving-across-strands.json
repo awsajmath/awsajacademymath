@@ -298,195 +298,17 @@
   "pic": {
    "fp": "fmrgtg",
    "make": [
-    [
-     "Fill a jug to 2 liters. 2 liters = 2,000 ml.",
-     {
-      "k": "jug",
-      "jugs": [
-       {
-        "max": 2000,
-        "step": 250,
-        "lab": 500,
-        "lev": 2000,
-        "unit": "ml"
-       }
-      ]
-     }
-    ],
-    [
-     "Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.",
-     {
-      "k": "jug",
-      "jugs": [
-       {
-        "max": 2000,
-        "step": 250,
-        "lab": 500,
-        "lev": 1750,
-        "unit": "ml"
-       }
-      ]
-     }
-    ],
-    [
-     "Pour 3 more cups. 4 cups take 1,000 ml. Half of the water is left.",
-     {
-      "k": "jug",
-      "jugs": [
-       {
-        "max": 2000,
-        "step": 250,
-        "lab": 500,
-        "lev": 1000,
-        "unit": "ml"
-       }
-      ]
-     }
-    ],
-    [
-     "Keep pouring until the jug is empty. Count all the cups.",
-     {
-      "k": "jug",
-      "jugs": [
-       {
-        "max": 2000,
-        "step": 250,
-        "lab": 500,
-        "lev": 0,
-        "unit": "ml"
-       }
-      ]
-     }
-    ]
+    ["Fill a jug to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
+    ["Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "ml"}]}],
+    ["Pour 3 more cups. 4 cups take 1,000 ml. Half of the water is left.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1000, "unit": "ml"}]}],
+    ["Keep pouring until the jug is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "ml"}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2 liters and 250 ml.",
-     {
-      "k": "story",
-      "nums": [
-       "2 liters",
-       "250 ml"
-      ],
-      "q": "How many cups can be filled?"
-     }
-    ],
-    [
-     "The units are different. Change liters to milliliters: 2 liters = 2,000 ml.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2,000 ml",
-        "n": [
-         2,
-         1000,
-         "1 liter",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "1 cup is 250 ml. 4 cups make 1 liter: 4 × 250 = 1,000.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2,000 ml",
-        "parts": [
-         [
-          250,
-          "250",
-          "o"
-         ],
-         [
-          250,
-          "250",
-          "o"
-         ],
-         [
-          250,
-          "250",
-          "o"
-         ],
-         [
-          250,
-          "250",
-          "o"
-         ],
-         [
-          1000,
-          "1 liter",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "1 liter"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the other liter the same way.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2,000 ml",
-        "n": [
-         8,
-         250,
-         "250",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "1 liter"
-         ],
-         [
-          4,
-          7,
-          "1 liter"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count the cups. Write 2,000 ÷ 250.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "2,000 ml",
-         "n": [
-          8,
-          250,
-          "250",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "2,000 ÷ 250 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 2 liters and 250 ml.", {"k": "story", "nums": ["2 liters", "250 ml"], "q": "How many cups can be filled?"}],
+    ["The units are different. Change liters to milliliters: 2 liters = 2,000 ml.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [2, 1000, "1 liter", "o"]}]}],
+    ["1 cup is 250 ml. 4 cups make 1 liter: 4 × 250 = 1,000.", {"k": "bar", "rows": [{"top": "2,000 ml", "parts": [[250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [1000, "1 liter", "w"]], "under": [[0, 3, "1 liter"]]}]}],
+    ["Cut the other liter the same way.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"], "under": [[0, 3, "1 liter"], [4, 7, "1 liter"]]}]}],
+    ["So count the cups. Write 2,000 ÷ 250.", [{"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"]}]}, {"k": "eq", "rows": ["2,000 ÷ 250 = ?"]}]]
    ]
   }
  },
@@ -508,161 +330,17 @@
   "pic": {
    "fp": "bxx9jw",
    "make": [
-    [
-     "Take 30 counters. 1 counter is 1 student.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 10
-     }
-    ],
-    [
-     "Share them into 5 equal groups. Each group has 6.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 6,
-      "names": "1/5"
-     }
-    ],
-    [
-     "2 groups walk. That is 12 students.",
-     {
-      "+": 1,
-      "ring": [
-       0,
-       1
-      ],
-      "names": [
-       "walk",
-       "walk",
-       "",
-       "",
-       ""
-      ]
-     }
-    ],
-    [
-     "The other groups do not walk. Count them.",
-     {
-      "+": 1,
-      "ring": [
-       2,
-       3,
-       4
-      ],
-      "names": [
-       "walk",
-       "walk",
-       "not walk",
-       "not walk",
-       "not walk"
-      ]
-     }
-    ]
+    ["Take 30 counters. 1 counter is 1 student.", {"k": "arr", "r": 3, "c": 10}],
+    ["Share them into 5 equal groups. Each group has 6.", {"k": "grp", "n": 5, "each": 6, "names": "1/5"}],
+    ["2 groups walk. That is 12 students.", {"+": 1, "ring": [0, 1], "names": ["walk", "walk", "", "", ""]}],
+    ["The other groups do not walk. Count them.", {"+": 1, "ring": [2, 3, 4], "names": ["walk", "walk", "not walk", "not walk", "not walk"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 30 students, 2/5 and \"do not walk\".",
-     {
-      "k": "story",
-      "nums": [
-       "30 students",
-       "2/5",
-       "do not walk"
-      ],
-      "q": "How many do not walk?"
-     }
-    ],
-    [
-     "Draw a bar for 30 students. Cut it into 5 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30 students",
-        "n": [
-         5,
-         6,
-         "",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "30 ÷ 5 = 6. Write 6 in each part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30 students",
-        "n": [
-         5,
-         6,
-         "6",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "2 parts walk: 2 × 6 = 12.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30 students",
-        "n": [
-         5,
-         6,
-         "6",
-         "o"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "12 walk"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So find the parts that do not walk. Write how many students.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30 students",
-        "n": [
-         5,
-         6,
-         "6",
-         "o"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "12 walk"
-         ],
-         [
-          2,
-          4,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 30 students, 2/5 and \"do not walk\".", {"k": "story", "nums": ["30 students", "2/5", "do not walk"], "q": "How many do not walk?"}],
+    ["Draw a bar for 30 students. Cut it into 5 equal parts.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "", "w"]}]}],
+    ["30 ÷ 5 = 6. Write 6 in each part.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "w"]}]}],
+    ["2 parts walk: 2 × 6 = 12.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"]]}]}],
+    ["So find the parts that do not walk. Write how many students.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"], [2, 4, "?"]]}]}]
    ]
   }
  },
@@ -684,179 +362,15 @@
   "pic": {
    "fp": "zazju5",
    "make": [
-    [
-     "Take 30 counters. Share them into 2 equal groups. Half is 15.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 15,
-      "names": "1/2",
-      "ring": [
-       0
-      ]
-     }
-    ],
-    [
-     "Now share the 30 counters into 5 equal groups of 6. 2 groups are 2/5.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 6,
-      "names": "1/5",
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "Put the 2 amounts in rows. Which row is longer?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1/2",
-        "n": [
-         15,
-         1,
-         "",
-         "o"
-        ]
-       },
-       {
-        "lab": "2/5",
-        "n": [
-         12,
-         1,
-         "",
-         "g"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take 30 counters. Share them into 2 equal groups. Half is 15.", {"k": "grp", "n": 2, "each": 15, "names": "1/2", "ring": [0]}],
+    ["Now share the 30 counters into 5 equal groups of 6. 2 groups are 2/5.", {"k": "grp", "n": 5, "each": 6, "names": "1/5", "ring": [0, 1]}],
+    ["Put the 2 amounts in rows. Which row is longer?", {"k": "bar", "rows": [{"lab": "1/2", "n": [15, 1, "", "o"]}, {"lab": "2/5", "n": [12, 1, "", "g"]}]}]
    ],
    "see": [
-    [
-     "Draw a bar for 30. Cut it in half. Shade 1 half: 15.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1/2",
-        "n": [
-         2,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 1,
-        "top": "30"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw the same bar again. Cut it into 5 equal parts of 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1/2",
-        "n": [
-         2,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 1,
-        "top": "30"
-       },
-       {
-        "lab": "2/5",
-        "n": [
-         5,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Shade 2 parts for 2/5. 2 × 6 = 12.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1/2",
-        "n": [
-         2,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 1,
-        "top": "30"
-       },
-       {
-        "lab": "2/5",
-        "n": [
-         5,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "12"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So look at the shaded parts. Circle True or False.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1/2",
-        "n": [
-         2,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 1,
-        "top": "30"
-       },
-       {
-        "lab": "2/5",
-        "n": [
-         5,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "12"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 30. Cut it in half. Shade 1 half: 15.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}]}],
+    ["Draw the same bar again. Cut it into 5 equal parts of 6.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 0}]}],
+    ["Shade 2 parts for 2/5. 2 × 6 = 12.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 2, "under": [[0, 1, "12"]]}]}],
+    ["So look at the shaded parts. Circle True or False.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 2, "under": [[0, 1, "12"]]}]}]
    ]
   }
  },
@@ -877,158 +391,15 @@
   "pic": {
    "fp": "kggcnm",
    "make": [
-    [
-     "Lay 3 meter sticks end to end. Each one is 100 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         100,
-         "100 cm",
-         "y"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut a string as long as the 3 sticks. It is 300 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         100,
-         "100 cm",
-         "y"
-        ]
-       },
-       {
-        "parts": [
-         [
-          300,
-          "string: 300 cm",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold and cut the string into 6 equal pieces. Measure 1 piece.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         100,
-         "100 cm",
-         "y"
-        ]
-       },
-       {
-        "n": [
-         6,
-         50,
-         [
-          "?",
-          "",
-          "",
-          "",
-          "",
-          ""
-         ],
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Lay 3 meter sticks end to end. Each one is 100 cm.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}]}],
+    ["Cut a string as long as the 3 sticks. It is 300 cm.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}, {"parts": [[300, "string: 300 cm", "o"]]}]}],
+    ["Fold and cut the string into 6 equal pieces. Measure 1 piece.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}, {"n": [6, 50, ["?", "", "", "", "", ""], "o"]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3 m, 6 equal pieces and cm.",
-     {
-      "k": "story",
-      "nums": [
-       "3 m",
-       "6 equal pieces",
-       "cm"
-      ],
-      "q": "How long is each piece in cm?"
-     }
-    ],
-    [
-     "The answer must be in cm. Change the unit: 3 m = 300 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "3 m = 300 cm",
-        "n": [
-         3,
-         100,
-         "100 cm",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the rope into 6 equal pieces.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "300 cm",
-        "n": [
-         6,
-         50,
-         "",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So divide 300 into the 6 pieces. Write how long 1 piece is.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "300 cm",
-         "n": [
-          6,
-          50,
-          [
-           "?",
-           "",
-           "",
-           "",
-           "",
-           ""
-          ],
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "300 ÷ 6 = ? cm"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 3 m, 6 equal pieces and cm.", {"k": "story", "nums": ["3 m", "6 equal pieces", "cm"], "q": "How long is each piece in cm?"}],
+    ["The answer must be in cm. Change the unit: 3 m = 300 cm.", {"k": "bar", "rows": [{"top": "3 m = 300 cm", "n": [3, 100, "100 cm", "o"]}]}],
+    ["Cut the rope into 6 equal pieces.", {"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, "", "o"]}]}],
+    ["So divide 300 into the 6 pieces. Write how long 1 piece is.", [{"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, ["?", "", "", "", "", ""], "o"]}]}, {"k": "eq", "rows": ["300 ÷ 6 = ? cm"]}]]
    ]
   }
  },
@@ -1049,246 +420,18 @@
   "pic": {
    "fp": "3354q5",
    "make": [
-    [
-     "Count the days in 2 weeks on a calendar: 7 + 7 = 14 days.",
-     {
-      "k": "tab",
-      "first": true,
-      "head": [
-       "week",
-       "S",
-       "M",
-       "T",
-       "W",
-       "T",
-       "F",
-       "S"
-      ],
-      "rows": [
-       [
-        "1",
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7"
-       ],
-       [
-        "2",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 125 with counters. That is 1 day.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 1,
-        "T": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "10 days is 10 times as much. Make 1,250.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 2,
-        "T": 5
-       }
-      ]
-     }
-    ],
-    [
-     "4 more days are 4 × 125 = 500. Put 500 under it. Count all the counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 1,
-        "H": 2,
-        "T": 5
-       },
-       {
-        "H": 5
-       }
-      ]
-     }
-    ]
+    ["Count the days in 2 weeks on a calendar: 7 + 7 = 14 days.", {"k": "tab", "first": true, "head": ["week", "S", "M", "T", "W", "T", "F", "S"], "rows": [["1", "1", "2", "3", "4", "5", "6", "7"], ["2", "8", "9", "10", "11", "12", "13", "14"]]}],
+    ["Make 125 with counters. That is 1 day.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 2, "O": 5}]}],
+    ["10 days is 10 times as much. Make 1,250.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 5}]}],
+    ["4 more days are 4 × 125 = 500. Put 500 under it. Count all the counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 5}, {"H": 5}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 125 juices each day and 2 weeks.",
-     {
-      "k": "story",
-      "nums": [
-       "125 each day",
-       "2 weeks"
-      ],
-      "q": "How many juices does it sell in 2 weeks?"
-     }
-    ],
-    [
-     "Change weeks to days. 2 × 7 = 14 days.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "14 days",
-        "n": [
-         2,
-         7,
-         "7 days",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "125 for each of 14 days is 125 × 14. Split 125 and 14.",
-     {
-      "k": "area",
-      "w": [
-       100,
-       20,
-       5
-      ],
-      "h": [
-       10,
-       4
-      ],
-      "cells": [
-       [
-        "",
-        "",
-        ""
-       ],
-       [
-        "",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "10 days: 1,000 + 200 + 50 = 1,250.",
-     {
-      "+": 1,
-      "cells": [
-       [
-        "1,000",
-        "200",
-        "50"
-       ],
-       [
-        "",
-        "",
-        ""
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        0
-       ],
-       [
-        0,
-        1
-       ],
-       [
-        0,
-        2
-       ]
-      ]
-     }
-    ],
-    [
-     "4 days: 400 + 80 + 20 = 500.",
-     {
-      "+": 1,
-      "cells": [
-       [
-        "1,000",
-        "200",
-        "50"
-       ],
-       [
-        "400",
-        "80",
-        "20"
-       ]
-      ],
-      "hi": [
-       [
-        1,
-        0
-       ],
-       [
-        1,
-        1
-       ],
-       [
-        1,
-        2
-       ]
-      ]
-     }
-    ],
-    [
-     "So add 10 days and 4 days. Write how many juices.",
-     [
-      {
-       "k": "area",
-       "w": [
-        100,
-        20,
-        5
-       ],
-       "h": [
-        10,
-        4
-       ],
-       "cells": [
-        [
-         "1,000",
-         "200",
-         "50"
-        ],
-        [
-         "400",
-         "80",
-         "20"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1,250 + 500 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 125 juices each day and 2 weeks.", {"k": "story", "nums": ["125 each day", "2 weeks"], "q": "How many juices does it sell in 2 weeks?"}],
+    ["Change weeks to days. 2 × 7 = 14 days.", {"k": "bar", "rows": [{"top": "14 days", "n": [2, 7, "7 days", "o"]}]}],
+    ["125 for each of 14 days is 125 × 14. Split 125 and 14.", {"k": "area", "w": [100, 20, 5], "h": [10, 4], "cells": [["", "", ""], ["", "", ""]]}],
+    ["10 days: 1,000 + 200 + 50 = 1,250.", {"+": 1, "cells": [["1,000", "200", "50"], ["", "", ""]], "hi": [[0, 0], [0, 1], [0, 2]]}],
+    ["4 days: 400 + 80 + 20 = 500.", {"+": 1, "cells": [["1,000", "200", "50"], ["400", "80", "20"]], "hi": [[1, 0], [1, 1], [1, 2]]}],
+    ["So add 10 days and 4 days. Write how many juices.", [{"k": "area", "w": [100, 20, 5], "h": [10, 4], "cells": [["1,000", "200", "50"], ["400", "80", "20"]]}, {"k": "eq", "rows": ["1,250 + 500 = ?"]}]]
    ]
   }
  },
@@ -1309,175 +452,49 @@
   "pic": {
    "fp": "yabzjz",
    "make": [
-    [
-     "Take 24 cubes. 1 cube is 10 students. That is 240 students.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 12,
-      "as": "cube"
-     }
-    ],
-    [
-     "Share the cubes into 4 equal groups. 1 group is Grade 5: 6 tens = 60.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 6,
-      "as": "cube",
-      "names": [
-       "Grade 5",
-       "",
-       "",
-       ""
-      ],
-      "ring": [
-       0
-      ]
-     }
-    ],
-    [
-     "Take only the Grade 5 group. Share its 6 cubes into 3 equal groups.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 2,
-      "as": "cube",
-      "names": "1/3"
-     }
-    ],
-    [
-     "1 group plays football. Each cube is 10 students. Count the students.",
-     {
-      "+": 1,
-      "ring": [
-       0
-      ],
-      "names": [
-       "football",
-       "1/3",
-       "1/3"
-      ]
-     }
-    ]
+    ["Take 24 cubes. 1 cube is 10 students. That is 240 students.", {"k": "arr", "r": 2, "c": 12, "as": "cube"}],
+    ["Share the cubes into 4 equal groups. 1 group is Grade 5: 6 tens = 60.", {"k": "grp", "n": 4, "each": 6, "as": "cube", "names": ["Grade 5", "", "", ""], "ring": [0]}],
+    ["Take only the Grade 5 group. Share its 6 cubes into 3 equal groups.", {"k": "grp", "n": 3, "each": 2, "as": "cube", "names": "1/3"}],
+    ["1 group plays football. Each cube is 10 students. Count the students.", {"+": 1, "ring": [0], "names": ["football", "1/3", "1/3"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 240, 1/4 and 1/3 of Grade 5.",
-     {
-      "k": "story",
-      "nums": [
-       "240 students",
-       "1/4 in Grade 5",
-       "1/3 of Grade 5"
-      ],
-      "q": "How many play football?"
-     }
-    ],
-    [
-     "Draw a bar for 240. Cut it into 4 equal parts. 1 part is Grade 5.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "school",
-        "top": "240 students",
-        "n": [
-         4,
-         60,
-         "",
-         "o"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "240 ÷ 4 = 60. Grade 5 has 60 students.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "school",
-        "top": "240 students",
-        "n": [
-         4,
-         60,
-         "60",
-         "o"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a new bar for the 60 in Grade 5. Cut it into 3 equal parts.",
-     {
-      "k": "bar",
-      "fit": true,
-      "rows": [
-       {
-        "lab": "school",
-        "top": "240 students",
-        "n": [
-         4,
-         60,
-         "60",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "Grade 5",
-        "top": "60 students",
-        "n": [
-         3,
-         20,
-         "",
-         "g"
-        ],
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "So shade 1 part for football. Write 60 ÷ 3.",
-     {
-      "k": "bar",
-      "fit": true,
-      "rows": [
-       {
-        "lab": "school",
-        "top": "240 students",
-        "n": [
-         4,
-         60,
-         "60",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "Grade 5",
-        "top": "60 students",
-        "n": [
-         3,
-         20,
-         [
-          "?",
-          "",
-          ""
-         ],
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 240, 1/4 and 1/3 of Grade 5.", {"k": "story", "nums": ["240 students", "1/4 in Grade 5", "1/3 of Grade 5"], "q": "How many play football?"}],
+    ["Draw a bar for 240. Cut it into 4 equal parts. 1 part is Grade 5.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "", "o"], "shade": 1}]}],
+    ["240 ÷ 4 = 60. Grade 5 has 60 students.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}]}],
+    ["Draw a new bar for the 60 in Grade 5. Cut it into 3 equal parts.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, "", "g"], "shade": 0}]}],
+    ["So shade 1 part for football. Write 60 ÷ 3.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, ["?", "", ""], "g"], "shade": 1}]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the area and the perimeter of the garden.",
+  "steps": [
+   "Area is length × width: 8 × 5 = 40.",
+   "Perimeter is all 4 sides. 2 sides: 8 + 5 = 13.",
+   "The other 2 sides are 13 m too.",
+   "So 13 + 13 = 26. The area is 40 m² and the perimeter is 26 m."
+  ],
+  "why": "Area is the space inside. Perimeter is the distance around.",
+  "say": [
+   "Area is inside.",
+   "Perimeter is around.",
+   "Write the units."
+  ],
+  "answer": "Area = 40 m². Perimeter = 26 m.",
+  "pic": {
+   "fp": "1c62vfe",
+   "make": [
+    ["Put 8 square tiles in a row. Each tile is 1 m². How many rows make 5 m?", {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 8, "top": "8 m", "side": "5 m"}],
+    ["5 rows make 5 m. Put down 5 rows of 8. The tiles cover the inside: this is the area.", {"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}],
+    ["Now put string round the outside. Use 2 long pieces and 2 short pieces. This is the perimeter.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3], "grid": true}]}]
+   ],
+   "see": [
+    ["Look at the garden. It is 8 m long and 5 m wide.", {"k": "own", "marks": []}],
+    ["Area is the space inside. 1 row has 8 squares. How many rows are there?", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 8, "top": "8 m", "side": "5 m"}]],
+    ["There are 5 rows of 8 squares. Area = 8 × 5 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}]],
+    ["Perimeter is the distance around. Start with the 2 red sides. 8 + 5 = ?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1]}]}],
+    ["8 + 5 = 13. The other 2 sides are 8 m and 5 m too.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [2, 3]}]}],
+    ["So write the area in m² and the perimeter in m.", [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["Area = 8 × 5 = ? m²", "Perimeter = 13 + 13 = ? m"], "size": 32}]]
    ]
   }
  }

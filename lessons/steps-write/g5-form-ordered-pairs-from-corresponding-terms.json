@@ -512,5 +512,39 @@
     ["So join the dots with a ruler. Then write the next pair.", {"k": "own", "marks": [["dot", 37.4, 307.2, "r"], ["dot", 93.4, 251.2, "r"], ["dot", 149.4, 195.2, "r"], ["dot", 205.4, 139.2, "r"], ["dot", 261.4, 83.19999999999999, "r"], ["ring", 188, 348, 138, 50]]}]
    ]
   }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tamim's pair for Term 2 right?",
+  "steps": [
+   "Find Term 2 in the table.",
+   "x is 1. x goes first.",
+   "y is 2. y goes second.",
+   "Check Tamim's pair, (2, 1). The first number must be x.",
+   "So Tamim is wrong. Circle No. The pair is (1, 2)."
+  ],
+  "why": "The order matters. x is always first and y is always second.",
+  "say": [
+   "x first, y second.",
+   "x is 1 and y is 2.",
+   "The pair is (1, 2)."
+  ],
+  "answer": "No. The pair for Term 2 is (1, 2).",
+  "pic": {
+   "fp": "106ad84",
+   "make": [
+    ["Put your finger on Term 2. Move down to x, then to y.", {"k": "own", "marks": [["path", "M185 1 H239 V167 H185 Z", "y"], ["arrow", 231, 64, 231, 158, "g"]]}],
+    ["Tamim says (2, 1). Go 2 right and 1 up. Put a red counter there.", {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 1, "Tamim", "r"]], "arrows": [[0, 0, 2, 0, ""], [2, 0, 2, 1, ""]]}],
+    ["Now use the table. Start at 0. Move a green counter right: x is 1.", [{"k": "own", "h": 150, "marks": [["ring", 186, 58, 52, 52]]}, {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 1, "Tamim", "r"], [1, 0, "", "g"]], "arrows": [[0, 0, 1, 0, ""]]}]],
+    ["Now move the green counter up for y. Does it land on Tamim's counter?", [{"k": "own", "h": 150, "marks": [["ring", 186, 114, 52, 52]]}, {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 1, "Tamim", "r"], [1, 0, "", "g"]], "arrows": [[0, 0, 1, 0, ""], [1, 0, 1, 0.8, ""]]}]]
+   ],
+   "see": [
+    ["Look at the table. Find the column for Term 2.", {"k": "own", "marks": [["path", "M185 1 H239 V167 H185 Z", "y"]]}],
+    ["A pair has an order: x is first, y is second.", [{"k": "own", "h": 170, "marks": [["path", "M185 1 H239 V167 H185 Z", "y"]]}, {"k": "eq", "rows": ["(x, y)"]}]],
+    ["Look at the blue x row. Read x for Term 2. It goes first.", [{"k": "own", "h": 170, "marks": [["ring", 186, 58, 52, 52]]}, {"k": "eq", "rows": ["(x, y)", "([?], _)"]}]],
+    ["Look at the red y row. Read y for Term 2. It goes second.", [{"k": "own", "h": 170, "marks": [["ring", 186, 114, 52, 52]]}, {"k": "eq", "rows": ["(x, y)", "(_, [?])"]}]],
+    ["Now check Tamim's pair. Is the first number x? Is the second number y?", [{"k": "own", "h": 170, "marks": [["ring", 186, 58, 52, 52], ["ring", 186, 114, 52, 52]]}, {"k": "eq", "rows": ["(x, y)", ["(2, 1)", "Tamim"]]}]],
+    ["So circle Yes or No. Then write the pair for Term 2.", [{"k": "own", "h": 170, "marks": [["path", "M185 1 H239 V167 H185 Z", "y"]]}, {"k": "cards", "items": ["Yes", "No", "( ? , ? )"]}]]
+   ]
+  }
  }
 }

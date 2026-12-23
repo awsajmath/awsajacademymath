@@ -298,202 +298,15 @@
   "pic": {
    "fp": "1mqzrot",
    "make": [
-    [
-     "Put a pencil on the grid at x = 5. It stands up and down: a vertical mirror. Put a counter at (2, 6).",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       10
-      ],
-      "y": [
-       0,
-       8
-      ],
-      "mirror": "x=5",
-      "pts": [
-       [
-        2,
-        6,
-        "A"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count the squares from the counter to the mirror: 3.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        2,
-        6,
-        5,
-        6,
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count 3 squares past the mirror. Put a new counter there. Did you go up or down?",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        2,
-        6,
-        5,
-        6,
-        "3"
-       ],
-       [
-        5,
-        6,
-        8,
-        6,
-        "3"
-       ]
-      ],
-      "pts": [
-       [
-        2,
-        6,
-        "A"
-       ],
-       [
-        8,
-        6,
-        "image",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Put a pencil on the grid at x = 5. It stands up and down: a vertical mirror. Put a counter at (2, 6).", {"k": "grid", "x": [0, 10], "y": [0, 8], "mirror": "x=5", "pts": [[2, 6, "A"]]}],
+    ["Count the squares from the counter to the mirror: 3.", {"+": 1, "arrows": [[2, 6, 5, 6, "3"]]}],
+    ["Count 3 squares past the mirror. Put a new counter there. Did you go up or down?", {"+": 1, "arrows": [[2, 6, 5, 6, "3"], [5, 6, 8, 6, "3"]], "pts": [[2, 6, "A"], [8, 6, "image", "g"]]}]
    ],
    "see": [
-    [
-     "Draw the vertical line x = 5. Reflect A (2, 6). Its image is at (8, 6).",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       10
-      ],
-      "y": [
-       0,
-       8
-      ],
-      "mirror": "x=5",
-      "arrows": [
-       [
-        2,
-        6,
-        8,
-        6
-       ]
-      ],
-      "pts": [
-       [
-        2,
-        6,
-        "A"
-       ],
-       [
-        8,
-        6,
-        "image",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Try one more point. The image of B (4, 3) is at (6, 3). It goes straight across too.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        2,
-        6,
-        8,
-        6
-       ],
-       [
-        4,
-        3,
-        6,
-        3
-       ]
-      ],
-      "pts": [
-       [
-        2,
-        6,
-        "A"
-       ],
-       [
-        8,
-        6,
-        "image",
-        "g"
-       ],
-       [
-        4,
-        3,
-        "B"
-       ],
-       [
-        6,
-        3,
-        "image",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Write the coordinates in a table. Look down the y column for each pair.",
-     {
-      "k": "tab",
-      "head": [
-       "point",
-       "x",
-       "y"
-      ],
-      "hc": [
-       2
-      ],
-      "rows": [
-       [
-        "A",
-        "2",
-        "6"
-       ],
-       [
-        "image of A",
-        "8",
-        "6"
-       ],
-       [
-        "B",
-        "4",
-        "3"
-       ],
-       [
-        "image of B",
-        "6",
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "So check: does y stay the same each time? Circle True or False.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw the vertical line x = 5. Reflect A (2, 6). Its image is at (8, 6).", {"k": "grid", "x": [0, 10], "y": [0, 8], "mirror": "x=5", "arrows": [[2, 6, 8, 6]], "pts": [[2, 6, "A"], [8, 6, "image", "g"]]}],
+    ["Try one more point. The image of B (4, 3) is at (6, 3). It goes straight across too.", {"+": 1, "arrows": [[2, 6, 8, 6], [4, 3, 6, 3]], "pts": [[2, 6, "A"], [8, 6, "image", "g"], [4, 3, "B"], [6, 3, "image", "g"]]}],
+    ["Write the coordinates in a table. Look down the y column for each pair.", {"k": "tab", "head": ["point", "x", "y"], "hc": [2], "rows": [["A", "2", "6"], ["image of A", "8", "6"], ["B", "4", "3"], ["image of B", "6", "3"]]}],
+    ["So check: does y stay the same each time? Circle True or False.", {"+": 1}]
    ]
   }
  },
@@ -515,131 +328,112 @@
   "pic": {
    "fp": "ic8xu2",
    "make": [
-    [
-     "Draw A (2, 3) and the line x = 5 on grid paper.",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       9
-      ],
-      "y": [
-       0,
-       8
-      ],
-      "mirror": "x=5",
-      "pts": [
-       [
-        2,
-        3,
-        "A"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fold the paper on the line. Push a pin through A.",
-     {
-      "+": 1
-     }
-    ],
-    [
-     "Open the paper. The new hole is the image. Count the squares on each side of the fold.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        2,
-        3,
-        "A"
-       ],
-       [
-        8,
-        3,
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Draw A (2, 3) and the line x = 5 on grid paper.", {"k": "grid", "x": [0, 9], "y": [0, 8], "mirror": "x=5", "pts": [[2, 3, "A"]]}],
+    ["Fold the paper on the line. Push a pin through A.", {"+": 1}],
+    ["Open the paper. The new hole is the image. Count the squares on each side of the fold.", {"+": 1, "pts": [[2, 3, "A"], [8, 3, "?"]]}]
    ],
    "see": [
-    [
-     "Draw A (2, 3) and the mirror line x = 5.",
-     {
-      "k": "grid",
-      "x": [
-       0,
-       9
-      ],
-      "y": [
-       0,
-       8
-      ],
-      "mirror": "x=5",
-      "pts": [
-       [
-        2,
-        3,
-        "A"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count from A straight across to the mirror: 3 squares.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        2,
-        3,
-        5,
-        3,
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count 3 squares past the mirror. The image is there.",
-     {
-      "+": 1,
-      "arrows": [
-       [
-        2,
-        3,
-        5,
-        3,
-        "3"
-       ],
-       [
-        5,
-        3,
-        8,
-        3,
-        "3"
-       ]
-      ],
-      "pts": [
-       [
-        2,
-        3,
-        "A"
-       ],
-       [
-        8,
-        3,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "So read the image: how far across, how far up? Circle that point.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw A (2, 3) and the mirror line x = 5.", {"k": "grid", "x": [0, 9], "y": [0, 8], "mirror": "x=5", "pts": [[2, 3, "A"]]}],
+    ["Count from A straight across to the mirror: 3 squares.", {"+": 1, "arrows": [[2, 3, 5, 3, "3"]]}],
+    ["Count 3 squares past the mirror. The image is there.", {"+": 1, "arrows": [[2, 3, 5, 3, "3"], [5, 3, 8, 3, "3"]], "pts": [[2, 3, "A"], [8, 3, "?"]]}],
+    ["So read the image: how far across, how far up? Circle that point.", {"+": 1}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which picture is a reflection in the dashed line, A or B?",
+  "steps": [
+   "The blue corner (3, 5) is 2 squares from the line.",
+   "In A its image (7, 5) is 2 squares from the line.",
+   "In B its image (8, 5) is 3 squares from the line. The triangle is not flipped.",
+   "So circle A. B is a slide, not a reflection."
+  ],
+  "why": "In a reflection, each corner and its image are the same distance from the line.",
+  "say": [
+   "Count squares to the line.",
+   "Count the same on the other side.",
+   "A is flipped. B is a slide."
+  ],
+  "answer": "A is the correct reflection. B is a slide (translation), not a flip.",
+  "pic": {
+   "fp": "1a72m5z",
+   "make": [
+    ["Put tracing paper on the grid. Trace the blue triangle and the dashed line.", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [3, 5]], "c": "b"}], "pts": [], "mirror": "x=5"}],
+    ["Look at the corner (3, 5). How many squares is it from the dashed line?", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [3, 5]], "c": "b"}], "pts": [[3, 5, "(3, 5)", "b"]], "mirror": "x=5"}],
+    ["It is 2 squares from the line. Flip the paper over the line. The corner lands 2 squares on the other side.", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [3, 5]], "c": "b"}], "pts": [[3, 5, "2", "b"], [7, 5, "2", "o"]], "mirror": "x=5"}],
+    ["Do this on picture A and on picture B. Does your flipped triangle land on the orange one?", {"k": "own", "marks": []}]
+   ],
+   "see": [
+    ["The blue triangle is the start. The orange triangle is the image. Look at A and B.", {"k": "own", "marks": []}],
+    ["Find the blue corner next to the line. How many squares is it from the line?", {"k": "own", "marks": [["dot", 113.4, 51.19999999999999, "b"], ["line", 113.4, 51.19999999999999, 161.4, 51.19999999999999, "r"], ["t", 137.4, 26.19999999999999, "?", "r", 16]], "crop": [-4, -21, 335, 282], "h": 300}],
+    ["It is 2 squares from the line. In a reflection, its image is 2 squares away too.", {"k": "own", "marks": [["dot", 113.4, 51.19999999999999, "b"], ["line", 113.4, 51.19999999999999, 161.4, 51.19999999999999, "r"], ["t", 137.4, 38.19999999999999, "2", "r", 20]], "crop": [-4, -21, 335, 282], "h": 300}],
+    ["Look at picture A. Is the image of this corner 2 squares from the line?", {"k": "own", "marks": [["dot", 113.4, 51.19999999999999, "b"], ["line", 113.4, 51.19999999999999, 161.4, 51.19999999999999, "r"], ["t", 137.4, 38.19999999999999, "2", "r", 20], ["dot", 209.4, 51.19999999999999, "o"]], "crop": [-4, -21, 335, 282], "h": 300}],
+    ["Look at picture B. Is the image of this corner 2 squares from the line?", {"k": "own", "marks": [["dot", 456.6, 51.19999999999999, "b"], ["line", 456.6, 51.19999999999999, 504.6, 51.19999999999999, "r"], ["t", 480.6, 38.19999999999999, "2", "r", 20], ["dot", 576.6, 51.19999999999999, "o"]], "crop": [343, -21, 335, 282], "h": 300}],
+    ["So circle the picture where each corner and its image are the same distance from the line.", {"k": "own", "marks": [["dot", 113.4, 51.19999999999999, "b"], ["dot", 209.4, 51.19999999999999, "o"], ["dot", 456.6, 51.19999999999999, "b"], ["dot", 576.6, 51.19999999999999, "o"]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the line of reflection, x = ?.",
+  "steps": [
+   "(1, 2) and (9, 2) are a corner and its image.",
+   "From 1 to 9 there are 8 squares.",
+   "8 ÷ 2 = 4. The line is 4 squares from each corner.",
+   "So 1 + 4 = 5. The line is x = 5."
+  ],
+  "why": "The line of reflection is halfway between each corner and its image.",
+  "say": [
+   "Find a corner and its image.",
+   "The line is halfway.",
+   "The line is x = 5."
+  ],
+  "answer": "x = 5. Each corner and its image are the same distance from x = 5.",
+  "pic": {
+   "fp": "1bpw53g",
+   "make": [
+    ["Draw the 2 triangles on squared paper.", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}, {"p": [[9, 2], [7, 2], [9, 5]], "c": "o"}], "pts": []}],
+    ["Fold the paper so the blue triangle lands on the orange triangle. Which corners meet?", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}, {"p": [[9, 2], [7, 2], [9, 5]], "c": "o"}], "pts": [[1, 5, "", "r"], [9, 5, "", "r"], [3, 2, "", "g"], [7, 2, "", "g"]]}],
+    ["Open the paper. Draw a line on the fold. Where does it cross the x axis?", [{"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}, {"p": [[9, 2], [7, 2], [9, 5]], "c": "o"}], "pts": [[1, 5, "", "r"], [9, 5, "", "r"], [3, 2, "", "g"], [7, 2, "", "g"]]}, {"k": "eq", "rows": ["x = ?"]}]]
+   ],
+   "see": [
+    ["Look at the 2 triangles. The line of reflection is halfway between a corner and its image.", {"k": "own", "marks": []}],
+    ["Look at the corner (1, 2) and its image (9, 2). How many squares are between them?", {"k": "own", "marks": [["dot", 82.6, 164.8, "r"], ["dot", 338.6, 164.8, "r"], ["line", 82.6, 164.8, 338.6, 164.8, "r"], ["t", 210.6, 180.8, "?", "r", 20]]}],
+    ["There are 8 squares between them.", {"k": "own", "marks": [["dot", 82.6, 164.8, "r"], ["dot", 338.6, 164.8, "r"], ["line", 82.6, 164.8, 338.6, 164.8, "r"], ["t", 210.6, 180.8, "8 squares", "r", 20]]}],
+    ["The line is in the middle. 8 ÷ 2 = ?", {"k": "own", "marks": [["dot", 82.6, 164.8, "r"], ["dot", 338.6, 164.8, "r"], ["line", 82.6, 164.8, 338.6, 164.8, "r"], ["t", 210.6, 180.8, "8 ÷ 2 = ?", "r", 20]]}],
+    ["8 ÷ 2 = 4. The line is 4 squares from each corner.", {"k": "own", "marks": [["dot", 82.6, 164.8, "r"], ["dot", 338.6, 164.8, "r"], ["line", 82.6, 164.8, 338.6, 164.8, "r"], ["t", 210.6, 180.8, "8 ÷ 2 = 4", "r", 20]]}],
+    ["So start at (1, 2) and count 4 squares to the right. Draw the line. Write x = ?", {"k": "own", "marks": [["dot", 82.6, 164.8, "r"], ["dot", 338.6, 164.8, "r"], ["line", 82.6, 164.8, 338.6, 164.8, "r"], ["t", 210.6, 180.8, "4 squares from each", "r", 20]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how far (1, 5) is from the line, and where its image must be.",
+  "steps": [
+   "The dashed line is x = 5.",
+   "(1, 5) to the line: 5 − 1 = 4 squares.",
+   "Mo's corner (6, 5) is only 1 square from the line. Mo slid the triangle.",
+   "So count 4 squares on the other side: 5 + 4 = 9. The image must be at (9, 5)."
+  ],
+  "why": "A corner and its image are the same distance from the line, and the shape is flipped.",
+  "say": [
+   "4 squares to the line.",
+   "4 squares on the other side.",
+   "Mo's shape is not flipped."
+  ],
+  "answer": "(1, 5) is 4 squares from the line. Its image must be at (9, 5). Mo slid the triangle. It is not flipped.",
+  "pic": {
+   "fp": "118tbvb",
+   "make": [
+    ["Trace the blue triangle and the dashed line on tracing paper.", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}], "pts": [], "mirror": "x=5"}],
+    ["Slide the paper to the right. The triangle looks the same way. This is what Mo did.", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}, {"p": [[6, 2], [8, 2], [6, 5]], "c": "o"}], "pts": [], "mirror": "x=5"}],
+    ["Put it back. Now flip the paper over the dashed line. Is it the same as Mo's triangle?", {"k": "grid", "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 2], [3, 2], [1, 5]], "c": "b"}, {"p": [[6, 2], [8, 2], [6, 5]], "c": "o", "dash": true}], "pts": [[1, 5, "(1, 5)", "b"]], "mirror": "x=5"}]
+   ],
+   "see": [
+    ["The blue triangle is the start. The orange triangle is Mo's image.", {"k": "own", "marks": []}],
+    ["Mo's corner is at (6, 5). How many squares is it from the dashed line?", {"k": "own", "marks": [["dot", 226.2, 63.599999999999994, "o"], ["line", 196.2, 63.599999999999994, 226.2, 63.599999999999994, "r"], ["t", 211.2, 35.599999999999994, "?", "r", 18]]}],
+    ["Mo's corner is 1 square from the line.", {"k": "own", "marks": [["dot", 226.2, 63.599999999999994, "o"], ["line", 196.2, 63.599999999999994, 226.2, 63.599999999999994, "r"], ["t", 211.2, 49.599999999999994, "1", "r", 22]]}],
+    ["Look at the blue corner (1, 5). Count its squares to the line. Is it the same as 1?", {"k": "own", "marks": [["dot", 76.2, 63.599999999999994, "b"], ["line", 76.2, 63.599999999999994, 196.2, 63.599999999999994, "r"], ["t", 136.2, 49.599999999999994, "?", "r", 22], ["dot", 226.2, 63.599999999999994, "o"]]}],
+    ["Look at the 2 shapes. Both have the square corner on the left. A reflection turns the shape around.", {"k": "own", "marks": [["dot", 76.2, 153.6, "r"], ["dot", 226.2, 153.6, "r"]]}],
+    ["So write how many squares. Count the same number on the other side. Write (?, 5).", {"k": "own", "marks": [["dot", 76.2, 63.599999999999994, "b"], ["line", 76.2, 63.599999999999994, 196.2, 63.599999999999994, "r"], ["t", 136.2, 49.599999999999994, "?", "r", 22], ["line", 196.2, 63.599999999999994, 253.2, 63.599999999999994, "g"], ["t", 277.2, 61.599999999999994, "?", "g", 24]]}]
    ]
   }
  }

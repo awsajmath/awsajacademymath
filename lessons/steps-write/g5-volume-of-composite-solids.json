@@ -377,56 +377,44 @@
   "pic": {
    "fp": "1qof42s",
    "see": [
-    [
-     "Write both numbers in the chart. 0.9 is the same as 0.90.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.90",
-       "0.85"
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "Shade both on hundred squares. Look at the full columns: 9 tenths and 8 tenths.",
-     {
-      "k": "sq100",
-      "n": [
-       90,
-       85
-      ],
-      "names": [
-       "0.9",
-       "0.85"
-      ]
-     }
-    ],
-    [
-     "So see which one covers more. Write <, > or =.",
-     [
-      {
-       "k": "sq100",
-       "n": [
-        90,
-        85
-       ],
-       "names": [
-        "0.9",
-        "0.85"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "0.9 ? 0.85"
-       ]
-      }
-     ]
-    ]
+    ["Write both numbers in the chart. 0.9 is the same as 0.90.", {"k": "pv", "cols": "O . t h", "rows": ["0.90", "0.85"], "hl": ["t"]}],
+    ["Shade both on hundred squares. Look at the full columns: 9 tenths and 8 tenths.", {"k": "sq100", "n": [90, 85], "names": ["0.9", "0.85"]}],
+    ["So see which one covers more. Write <, > or =.", [{"k": "sq100", "n": [90, 85], "names": ["0.9", "0.85"]}, {"k": "eq", "rows": ["0.9 ? 0.85"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the volume of the whole solid.",
+  "steps": [
+   "Bottom prism: 4 × 3 × 2 = 24.",
+   "The top prism is not 5 cm tall. Its height is 5 − 2 = 3.",
+   "Top prism: 2 × 3 × 3 = 18.",
+   "So 24 + 18 = 42. The volume is 42 cm³."
+  ],
+  "why": "The 5 cm goes from the floor to the top. Take away the bottom 2 cm to find the height of the top prism.",
+  "say": [
+   "The bottom is 24.",
+   "The top is 3 cm tall.",
+   "The top is 18.",
+   "24 plus 18 is 42."
+  ],
+  "answer": "The volume of the solid is 42 cm³.",
+  "pic": {
+   "fp": "142xht6",
+   "make": [
+    ["Build the bottom prism with cubes. It is 4 long, 3 wide and 2 tall.", {"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "bottom prism"}],
+    ["Hold a ruler beside the solid. The top prism goes from 2 cm to 5 cm. How tall is it?", [{"k": "own", "crop": [0, 0, 288, 258], "h": 200}, {"k": "rule", "hi": 6, "unit": "cm", "obj": [2, 5, "top prism = ?"], "mark": [[2, "2"], [5, "5"]]}]],
+    ["Count from 2 to 5: 3 jumps. The top prism is 3 cm tall.", [{"k": "own", "crop": [0, 0, 288, 258], "h": 200}, {"k": "rule", "hi": 6, "unit": "cm", "obj": [2, 5, "3 cm"], "mark": [[2, "2"], [5, "5"]]}]],
+    ["Build the top prism: 2 long, 3 wide and 3 tall. Put it on the bottom. How many cubes altogether?", [{"k": "own", "crop": [0, 0, 288, 258], "h": 170}, {"k": "box", "l": 2, "w": 3, "h": 3, "cubes": true, "t": "top prism"}]]
+   ],
+   "see": [
+    ["Look at the solid. It has a bottom prism and a top prism. The whole solid is 5 cm tall.", {"k": "own", "crop": [0, 0, 288, 258], "marks": [["path", "M61.3,161.8H181.3L226.3,124V184L181.3,221.8H61.3Z", "g"], ["path", "M61.3,161.8V71.8L106.3,34H166.3V124L121.3,161.8Z", "o"]]}],
+    ["Look at the bottom prism. It is 4 cm by 3 cm by 2 cm. 4 × 3 × 2 = ?", {"k": "own", "crop": [0, 0, 288, 258], "marks": [["path", "M61.3,161.8H181.3L226.3,124V184L181.3,221.8H61.3Z", "g"], ["t", 121, 192, "?", "k"]]}],
+    ["4 × 3 × 2 = 24. The bottom prism is 24 cm³. Now the top: how tall is it? 5 − 2 = ?", {"k": "own", "crop": [0, 0, 288, 258], "marks": [["path", "M61.3,161.8V71.8L106.3,34H166.3V124L121.3,161.8Z", "o"], ["t", 121, 192, "24 cm³", "k", 28], ["t", 91, 116, "?", "k"]]}],
+    ["5 − 2 = 3. The top prism is 3 cm tall.", {"k": "own", "crop": [0, 0, 288, 258], "marks": [["path", "M61.3,161.8V71.8L106.3,34H166.3V124L121.3,161.8Z", "o"], ["t", 121, 192, "24 cm³", "k", 28], ["t", 91, 116, "3 cm", "k", 26]]}],
+    ["The top prism is 2 cm by 3 cm by 3 cm. 2 × 3 × 3 = ?", [{"k": "own", "crop": [0, 0, 288, 258], "h": 200, "marks": [["path", "M61.3,161.8V71.8L106.3,34H166.3V124L121.3,161.8Z", "o"]]}, {"k": "box", "l": 2, "w": 3, "h": 3, "labs": ["2 cm", "3 cm", "3 cm"], "t": "top prism = ? cm³"}]],
+    ["2 × 3 × 3 = 18. The top prism is 18 cm³.", {"k": "own", "crop": [0, 0, 288, 258], "marks": [["path", "M61.3,161.8V71.8L106.3,34H166.3V124L121.3,161.8Z", "o"], ["t", 121, 192, "24 cm³", "k", 28], ["t", 91, 116, "18 cm³", "k", 21]]}],
+    ["So add the 2 volumes. Write the total in cm³.", [{"k": "own", "crop": [0, 0, 288, 258], "h": 240, "marks": [["t", 121, 192, "24 cm³", "k", 22], ["t", 91, 116, "18 cm³", "k", 14]]}, {"k": "bar", "rows": [{"parts": [[24, "24 cm³", "g"], [18, "18 cm³", "o"]], "top": "?"}]}]]
    ]
   }
  }

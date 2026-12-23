@@ -407,7 +407,8 @@
   "goal": "We find: the hundreds digit of 3,615.",
   "steps": [
    "Write 3,615 in a place value chart.",
-   "Read each column: 3 thousands, 6 hundreds, 1 ten, 5 ones.",
+   "Say the places from the right: ones, tens, hundreds.",
+   "Point to the hundreds column. Read the digit.",
    "So the hundreds digit of 3,615 is 6."
   ],
   "why": "The place of a digit tells its value.",
@@ -415,7 +416,15 @@
    "Find the hundreds column.",
    "The hundreds digit is 6."
   ],
-  "answer": "The hundreds digit is 6."
+  "answer": "The hundreds digit of 3,615 is 6.",
+  "pic": {
+   "fp": "p6tbhi",
+   "see": [
+    ["Write 3,615 in a place value chart. Put 1 digit in each column.", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"]}],
+    ["Start at the right. Point and say: ones, tens. What place comes next?", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"], "hl": ["O", "T"]}],
+    ["So find the column H, for hundreds. Write its digit.", {"k": "pv", "cols": "Th H T O", "rows": ["3,615"]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: do ten tens make one ten or one hundred?",

@@ -303,5 +303,130 @@
    "10 × 0 = 0."
   ],
   "answer": "False. 10 × 0 = 0."
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes in 3 rods of 10.",
+  "steps": [
+   "Count the rods: 3.",
+   "Each rod is 10.",
+   "Count in 10s: 10, 20 and 10 more.",
+   "So 3 × 10 = 30. There are 30 cubes."
+  ],
+  "why": "3 rods are 3 tens.",
+  "say": [
+   "Each rod is 10.",
+   "10, 20, 30.",
+   "3 tens make 30."
+  ],
+  "answer": "There are 30 cubes.",
+  "pic": {
+   "fp": "6cdvyq",
+   "see": [
+    ["Look at 1 rod. It has 10 cubes.", {"k": "own", "marks": [["ring", 1, 1, 26, 170]], "crop": [-80, -6, 248, 184]}],
+    ["Touch each rod. How many rods?", {"k": "own", "marks": [["t", 14, 190, "1", "b", 28], ["t", 44, 190, "?", "b", 28]], "crop": [-80, -4, 248, 214]}],
+    ["There are 3 rods. That is 3 tens.", {"k": "own", "marks": [["t", 14, 190, "1", "b", 28], ["t", 44, 190, "2", "b", 28], ["t", 74, 190, "3", "b", 28]], "crop": [-80, -4, 248, 214]}],
+    ["So count in 10s. Write how many cubes.", {"k": "own", "marks": [["t", 14, 190, "10", "b", 28], ["t", 44, 190, "20", "b", 28], ["t", 74, 190, "?", "b", 28]], "crop": [-80, -4, 248, 214]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many cookies are in 6 jars of 10.",
+  "steps": [
+   "Count the jars: 6.",
+   "Each jar has 10 cookies.",
+   "Count in 10s: 10, 20, 30, 40, 50 and 10 more.",
+   "So 6 × 10 = 60. There are 60 cookies."
+  ],
+  "why": "6 groups of 10 are 6 tens.",
+  "say": [
+   "6 jars, 10 in each.",
+   "6 tens make 60.",
+   "There are 60 cookies."
+  ],
+  "answer": "6 × 10 = 60. There are 60 cookies.",
+  "pic": {
+   "fp": "bbrz14",
+   "make": [
+    ["Put out 1 rod of 10 for each jar.", {"k": "gk", "p": [["b10", 0, 6, 0, {}]]}],
+    ["Count the rods. How many rods?", "="],
+    ["There are 6 rods. That is 6 tens.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}],
+    ["Count in 10s. Touch each rod. What comes last?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "40"}], ["b10", 0, 1, 0, {"lab": "50"}], ["b10", 0, 1, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the jars. Each jar has 10 cookies.", {"k": "own", "marks": [["ring", 0, 0, 64, 80]]}],
+    ["Touch each jar. How many jars?", {"k": "own", "marks": [["t", 32, 96, "1", "b", 28], ["t", 100, 96, "2", "b", 28], ["t", 168, 96, "?", "b", 28]], "crop": [0, 0, 404, 118]}],
+    ["There are 6 jars.", {"k": "own", "marks": [["t", 32, 96, "1", "b", 28], ["t", 100, 96, "2", "b", 28], ["t", 168, 96, "3", "b", 28], ["t", 236, 96, "4", "b", 28], ["t", 304, 96, "5", "b", 28], ["t", 372, 96, "6", "b", 28]], "crop": [0, 0, 404, 118]}],
+    ["Jump 10 for the first 2 jars. Where are we?", [{"k": "own", "marks": [["ring", 2, 0, 128, 80]], "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20], "hide": [60]}]],
+    ["We are at 20. Jump 10 for each jar.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "hide": [60]}]],
+    ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"]], "ask": [60]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the fact for the bar.",
+  "steps": [
+   "Count the small boxes: 4.",
+   "Each small box is 10.",
+   "The big box is the whole: 4 tens.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 groups of 10 make the whole bar.",
+  "say": [
+   "4 boxes of 10.",
+   "4 groups of 10.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40.",
+  "pic": {
+   "fp": "jb8kq8",
+   "make": [
+    ["Put out rods of 10 for the 4 small boxes.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
+    ["Count the rods. How many tens?", "="],
+    ["There are 4 tens.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}]]}],
+    ["Count in 10s. Touch each rod. What comes last?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the bar. The small boxes make the big box.", {"k": "own"}],
+    ["Point to one small box. It is 10.", {"k": "own", "marks": [["ring", 6, 50, 52, 46]]}],
+    ["Count the small boxes. How many 10s?", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "?", "b", 28], ["t", 200, 120, "?", "b", 28]], "crop": [0, 0, 232, 136]}],
+    ["There are 4 boxes. Each box is 10.", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "3", "b", 28], ["t", 200, 120, "4", "b", 28]], "crop": [0, 0, 232, 136]}],
+    ["Point to the big box. It is the whole.", {"k": "own", "marks": [["ring", 6, 6, 220, 36]]}],
+    ["So write how many boxes, then the whole.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? × 10 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers in the 10 times-table.",
+  "steps": [
+   "Numbers in the 10 times-table end in 0.",
+   "35 ends in 5. No.",
+   "15 ends in 5 and 64 ends in 4. No.",
+   "So circle 40, 70 and 100. They end in 0."
+  ],
+  "why": "A number in the 10 times-table is all tens. It has 0 ones.",
+  "say": [
+   "Look at the ones digit.",
+   "It must be 0.",
+   "I circle 40, 70 and 100."
+  ],
+  "answer": "40, 70 and 100 are in the 10 times-table.",
+  "pic": {
+   "fp": "1y0ci9y",
+   "make": [
+    ["Put a counter on 10, 20 and 30 on a hundred square.", {"k": "sq100", "nums": true, "ring": [10, 20, 30]}],
+    ["Look at the ones digits. What are they?", {"k": "cards", "items": ["10", "20", "30"]}],
+    ["The ones digit is always 0.", {"k": "cards", "items": [["10", "1 ten, 0 ones"], ["20", "2 tens, 0 ones"], ["30", "3 tens, 0 ones"]]}],
+    ["Build 35. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}]]}],
+    ["Build 40. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}]
+   ],
+   "see": [
+    ["Read the 6 numbers.", {"k": "own"}],
+    ["Count in 10s: 10, 20, 30. What is the ones digit?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: ?"]}]],
+    ["The ones digit is 0.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: 0"]}]],
+    ["Look at the top row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 63, 68.6, 63, "r"], ["line", 177.9, 63, 195.9, 63, "r"], ["line", 305.1, 63, 323.1, 63, "r"]]}],
+    ["Look at the next row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 125, 68.6, 125, "r"], ["line", 188, 125, 206, 125, "r"], ["line", 305.1, 125, 323.1, 125, "r"]], "crop": [0, 0, 354, 134]}],
+    ["So circle each number that ends in 0.", {"k": "own"}]
+   ]
+  }
  }
 }

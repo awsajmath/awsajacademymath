@@ -29,7 +29,23 @@
    "That is 3/10."
   ],
   "answer": "There are 10 flowers. 3 are blue. The fraction is 3/10.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "62wba",
+   "make": [
+    ["Put down 1 counter for each flower. Use blue for blue. Use yellow for orange.", [{"k": "own"}, {"k": "gk", "p": [["cu", [[3, "b"], [7, "y"]], {"per": 11}]]}]],
+    ["Count all the counters. How many flowers are there?", [{"k": "own"}, {"k": "gk", "p": [["cu", [[3, "b"], [7, "y"]], {"per": 11}]]}]],
+    ["There are 10 counters. This is the whole. 1 counter is 1/10.", [{"k": "own"}, {"k": "gk", "p": [["cu", [[3, "b"], [7, "y"]], {"per": 11}]]}]],
+    ["Push the blue counters away from the others. How many are blue?", {"k": "gk", "p": [["row", ["cu", [[3, "b"]], {"per": 11}], ["cu", [[7, "y"]], {"per": 11}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the flowers. Some are blue. Some are orange.", {"k": "own"}],
+    ["Touch each flower and count. How many flowers are there?", {"k": "own", "crop": [0, -3, 658, 112]}],
+    ["There are 10 flowers. This is the whole. 1 flower is 1/10.", {"k": "own", "marks": [["t", 32, 92, "1", "k", 22], ["t", 98, 92, "2", "k", 22], ["t", 164, 92, "3", "k", 22], ["t", 230, 92, "4", "k", 22], ["t", 296, 92, "5", "k", 22], ["t", 362, 92, "6", "k", 22], ["t", 428, 92, "7", "k", 22], ["t", 494, 92, "8", "k", 22], ["t", 560, 92, "9", "k", 22], ["t", 626, 92, "10", "k", 22]], "crop": [0, -3, 658, 112]}],
+    ["Now look at the blue flowers. How many are blue?", {"k": "own", "marks": [["ring", 8, -1, 180, 78]], "crop": [0, -3, 658, 112]}],
+    ["So write the 2 numbers and the fraction. Blue flowers go on top.", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the fraction that is shaded.",
@@ -80,7 +96,25 @@
    "Then they are tenths."
   ],
   "answer": "B and C show tenths.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "lx0d1y",
+   "make": [
+    ["Fold a paper strip into 10 equal parts.", {"k": "bar", "rows": [{"n": [10, 1, "", "w"]}]}],
+    ["Cut a new strip into 10 parts. Do not make them equal.", {"k": "bar", "rows": [{"parts": [[1, "", "w"], [2, "", "w"], [0.6, "", "w"], [1.4, "", "w"], [0.5, "", "w"], [1, "", "w"], [1.5, "", "w"], [0.5, "", "w"], [1, "", "w"], [0.5, "", "w"]]}]}],
+    ["Fold a new strip into 5 equal parts.", {"k": "bar", "rows": [{"n": [5, 2, "", "w"]}]}],
+    ["Put the 3 strips together. Tenths need 10 equal parts. Which strip shows tenths?", {"k": "bar", "rows": [{"n": [10, 1, "", "w"]}, {"parts": [[1, "", "w"], [2, "", "w"], [0.6, "", "w"], [1.4, "", "w"], [0.5, "", "w"], [1, "", "w"], [1.5, "", "w"], [0.5, "", "w"], [1, "", "w"], [0.5, "", "w"]]}, {"n": [5, 2, "", "w"]}]}]
+   ],
+   "see": [
+    ["Look at the 4 pictures. Tenths need 10 parts, and the parts must be equal.", {"k": "own"}],
+    ["Look at A. Count the parts. Are they all the same size?", [{"k": "own", "marks": [["ring", 2, 2, 156, 196]], "h": 140, "crop": [-4, -4, 886, 207]}, {"k": "own", "crop": [0, 0, 158, 199], "h": 230}]],
+    ["A has 10 parts. Look at 2 of the parts. Are they equal?", [{"k": "own", "marks": [["ring", 2, 2, 156, 196]], "h": 140, "crop": [-4, -4, 886, 207]}, {"k": "own", "marks": [["t", 25, 120, "1", "k", 20], ["t", 62.5, 120, "2", "k", 20], ["t", 97.75, 63.75, "3", "k", 20], ["t", 97.75, 101.25, "4", "k", 20], ["t", 97.75, 138.75, "5", "k", 20], ["t", 97.75, 176.25, "6", "k", 20], ["t", 135.25, 63.75, "7", "k", 20], ["t", 135.25, 101.25, "8", "k", 20], ["t", 135.25, 138.75, "9", "k", 20], ["t", 135.25, 176.25, "10", "k", 20], ["ring", 3, 44, 44, 152], ["ring", 78, 44, 40, 40]], "crop": [0, 0, 158, 199], "h": 230}]],
+    ["Look at B. Count the parts. Are they all the same size?", [{"k": "own", "marks": [["ring", 176, 2, 160, 196]], "h": 140, "crop": [-4, -4, 886, 207]}, {"k": "own", "crop": [178, 1, 156, 197], "h": 230}]],
+    ["Look at C. Count the parts. Are they all the same size?", [{"k": "own", "marks": [["ring", 350, 2, 300, 196]], "h": 140, "crop": [-4, -4, 886, 207]}, {"k": "own", "crop": [354, 37, 292, 125], "h": 230}]],
+    ["Look at D. Count the parts. Are there 10?", [{"k": "own", "marks": [["ring", 662, 2, 214, 196]], "h": 140, "crop": [-4, -4, 886, 207]}, {"k": "own", "crop": [666, 38, 212, 123], "h": 230}]],
+    ["So circle the pictures with 10 equal parts.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the fraction for each ten frame.",
@@ -128,7 +162,23 @@
    "3 are left.",
    "That is 3/10."
   ],
-  "answer": "Jassim has 3/10 left."
+  "answer": "Jassim has 3/10 left.",
+  "pic": {
+   "fp": "16igi7m",
+   "make": [
+    ["Take 10 straws. This is 1 whole.", {"k": "own"}],
+    ["Give 5 straws to Mo. Cross them out.", {"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30]]}],
+    ["Give 2 straws to Majid. How many straws did Jassim give away?", {"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]]}],
+    ["5 + 2 = 7. Jassim gave away 7 straws. What part of the whole is left?", {"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]], "h": 300}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 10, 5 and 2. Look at the 10 straws.", {"k": "own"}],
+    ["Draw a bar with 10 equal parts. Each straw is 1/10 of the whole.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "top": "1 whole"}]}]],
+    ["Mo gets 5 straws. Majid gets 2 straws. 5 + 2 = ?", [{"k": "own", "marks": [["path", "M5 4H102V112H5Z", "o"], ["path", "M106 4H142V112H106Z", "g"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "under": [[0, 4, "Mo"], [5, 6, "Majid"]]}]}]],
+    ["5 + 2 = 7. Jassim gives away 7/10. Cross out 7 parts.", [{"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "g", "x"], [1, "1/10", "g", "x"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "under": [[0, 6, "7/10"]]}]}]],
+    ["So write the fraction that is left. 10 tenths is the whole.", [{"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "g", "x"], [1, "1/10", "g", "x"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[7, 9, "?"]]}]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -191,7 +241,23 @@
    "The top goes up by 1."
   ],
   "answer": "The missing numbers are 4/10, 6/10 and 7/10.",
-  "note": "The count is only in the picture; the boxes are taken from the guide and key."
+  "note": "The count is only in the picture; the boxes are taken from the guide and key.",
+  "pic": {
+   "fp": "1w9emhe",
+   "make": [
+    ["Make a floor number line in tenths. Put the cards 2/10, 3/10 and 5/10 on it.", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5]}],
+    ["Stand on 3/10. Take 1 step. 1 step is 1/10. What number is it?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}],
+    ["Stand on 5/10. Take 1 step. Then take 1 more step. What numbers are they?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]
+   ],
+   "see": [
+    ["Read the numbers. We count in tenths. 3 numbers are missing.", {"k": "own"}],
+    ["Look at 2/10 and 3/10. What changes? What stays the same?", [{"k": "own", "marks": [["ring", 5, 2, 57, 92], ["ring", 104, 2, 57, 92]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]]}]],
+    ["1 more part is colored. The top number goes up by 1. The bottom number stays 10.", [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}]],
+    ["Look at the first box. Jump 1/10 from 3/10.", [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}]],
+    ["Look at the next 2 boxes. Jump 1/10 from 5/10. Then jump 1/10 again.", [{"k": "own", "marks": [["ring", 134, 132, 34, 42], ["ring", 207, 132, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]],
+    ["So write the 3 missing fractions.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the fraction of the pencils Khadija has left.",
@@ -239,7 +305,23 @@
    "Count the jumps."
   ],
   "answer": "The arrows show 4/10 and 8/10.",
-  "note": "The arrows are only in the picture; their places are taken from the guide and key."
+  "note": "The arrows are only in the picture; their places are taken from the guide and key.",
+  "pic": {
+   "fp": "ou8uux",
+   "make": [
+    ["Make a floor number line from 0 to 1. Make 10 equal steps.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1]}],
+    ["Put a counter at each arrow.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.4, "", "r"], [0.8, "", "r"]]}]],
+    ["Start at 0. 1 step is 1/10. Count in tenths to each counter.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.4, "?", "r"], [0.8, "?", "r"]], "jumps": [[0, 0.1, "1/10"]]}]]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. There are 2 arrows with empty boxes.", {"k": "own"}],
+    ["Count the equal jumps from 0 to 1. How many are there?", {"k": "own", "marks": [["line", 30, 102, 62, 102, "r"]]}],
+    ["There are 10 equal jumps. 1 jump is 1/10.", {"k": "own", "marks": [["line", 30, 102, 62, 102, "r"], ["t", 62, 142, "1/10", "b", 24]]}],
+    ["Look at the first arrow. Count the jumps from 0: 1/10, 2/10 ...", {"k": "own", "marks": [["ring", 128, 1, 60, 92], ["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24]]}],
+    ["Look at the second arrow. Halfway is 5/10. Count on from 5/10.", {"k": "own", "marks": [["ring", 256, 1, 60, 92], ["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24], ["t", 190, 142, "5/10", "b", 24]]}],
+    ["So write a fraction in each box.", {"k": "own", "marks": [["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24], ["t", 190, 142, "5/10", "b", 24]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which pictures show 4/10?",
@@ -256,7 +338,23 @@
    "That is 4/10."
   ],
   "answer": "A and C show 4/10.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "638kmr",
+   "make": [
+    ["Fold a paper strip into 10 equal parts. Color 4 parts.", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "shade": 4}]}],
+    ["Cut a new strip into 10 parts that are not equal. Color 4 parts.", {"k": "bar", "rows": [{"parts": [[15, "", "o"], [35, "", "o"], [20, "", "o"], [30, "", "o"], [12.5, "", "w"], [32.5, "", "w"], [22.5, "", "w"], [27.5, "", "w"], [17.5, "", "w"], [37.5, "", "w"]]}]}],
+    ["Put the 2 strips together. 4/10 needs 10 equal parts. Which strip shows 4/10?", {"k": "bar", "rows": [{"n": [10, 25, "", "o"], "shade": 4}, {"parts": [[15, "", "o"], [35, "", "o"], [20, "", "o"], [30, "", "o"], [12.5, "", "w"], [32.5, "", "w"], [22.5, "", "w"], [27.5, "", "w"], [17.5, "", "w"], [37.5, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 pictures. 4/10 needs 10 equal parts, with 4 parts shaded.", {"k": "own"}],
+    ["Look at A. Count the parts. Are they equal? Count the shaded parts.", [{"k": "own", "marks": [["ring", -4, 0, 268, 120]], "h": 150, "crop": [-8, -4, 560, 296]}, {"k": "own", "crop": [-3, 0, 268, 119], "h": 210}]],
+    ["Look at B. Count the parts. Are they equal?", [{"k": "own", "marks": [["ring", 278, 0, 268, 120]], "h": 150, "crop": [-8, -4, 560, 296]}, {"k": "own", "crop": [279, 0, 268, 119], "h": 210}]],
+    ["B has 10 parts. Look at 2 of the parts. Are they the same size?", [{"k": "own", "marks": [["ring", 278, 0, 268, 120]], "h": 150, "crop": [-8, -4, 560, 296]}, {"k": "own", "marks": [["path", "M287 45H303V113H287Z"], ["path", "M358 45H388V113H358Z"]], "crop": [279, 0, 268, 119], "h": 210}]],
+    ["Look at C. Count the parts. Are they equal? Count the shaded parts.", [{"k": "own", "marks": [["ring", 208, 125, 128, 162]], "h": 150, "crop": [-8, -4, 560, 296]}, {"k": "own", "crop": [209, 127, 126, 161], "h": 210}]],
+    ["So circle every picture that shows 4/10.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the missing part in the part-whole model.",
@@ -273,7 +371,24 @@
    "7 and 3 make 10."
   ],
   "answer": "The missing part is 3/10.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Fold a paper strip into 10 equal parts. The strip is 1 whole: 10/10.", {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 2 parts orange for 2/10.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 5 parts green for 5/10. How many parts are colored? 2 + 5 = ?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["2 + 5 = 7. 7/10 is colored. How many more tenths make the whole?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "7/10"]]}]}]
+   ],
+   "see": [
+    ["Look at the part-whole model. The whole is 10/10. One part is missing.", {"k": "own"}],
+    ["Draw a bar with 10 equal parts. The whole bar is 10/10.", [{"k": "own", "marks": [["ring", 115, 2, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10"}]}]],
+    ["Color 2/10 orange and 5/10 green. 2 + 5 = ?", [{"k": "own", "marks": [["ring", 1, 112, 94, 93], ["ring", 115, 112, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10"}]}]],
+    ["2 + 5 = 7. We know 7/10 of the whole.", [{"k": "own", "marks": [["ring", 115, 2, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10", "under": [[0, 6, "7/10"]]}]}]],
+    ["Now find the part that is not colored. 7/10 and how much more make 10/10?", [{"k": "own", "marks": [["ring", 229, 112, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [3, "?", "w"]], "top": "10/10", "under": [[0, 6, "7/10"]]}]}]],
+    ["So write the missing part.", {"k": "own"}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: what comes next when we count in tenths.",
@@ -289,7 +404,22 @@
    "10 tenths is 1 whole."
   ],
   "answer": "10 tenths comes next: 10/10 = 1.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "1dwqeod",
+   "make": [
+    ["Take a strip with 10 equal parts. Color 8 parts: 8/10.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 more part. Now it is 9/10.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "", "w"]]}]}],
+    ["Color 1 more part. How many tenths are colored now? Is the strip full?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "?", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the numbers: 8/10, 9/10. What comes next?", {"k": "own"}],
+    ["Look at 8/10 and 9/10. What changes? What stays the same?", [{"k": "own", "marks": [["ring", 5, 2, 57, 92], ["ring", 104, 2, 57, 92]], "h": 170}, {"k": "frac", "items": [[8, 10], [9, 10]]}]],
+    ["The top number goes up by 1. The bottom number stays 10.", [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 170}, {"k": "frac", "items": [[8, 10], [9, 10]], "ring": [1]}]],
+    ["Look at the line in tenths. Start at 9/10. Jump 1/10 more.", [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 170}, {"k": "line", "lo": 0.4, "hi": 1, "step": 0.1, "fmt": "f10", "lab": [0.5, 0.8, 0.9], "jumps": [[0.8, 0.9, "1/10"], [0.9, 1, "1/10"]], "ask": [1]}]],
+    ["So write what comes next. Then write the whole number it makes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? = ?"]}]]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: what time the clock shows.",
@@ -321,5 +451,105 @@
    "36 + 47 = 83."
   ],
   "answer": "36 + 47 = 83."
+ },
+ "warm-3": {
+  "goal": "We find: the multiplication for the dots.",
+  "steps": [
+   "Count the rows. There are 4 rows.",
+   "Count the dots in 1 row. There are 5 dots.",
+   "Rows × dots in a row = all the dots.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 rows of 5 dots is 4 groups of 5.",
+  "say": [
+   "4 rows.",
+   "5 dots in each row.",
+   "4 groups of 5 is 20."
+  ],
+  "answer": "4 × 5 = 20. We can also write 5 × 4 = 20.",
+  "pic": {
+   "fp": "ua3n5q",
+   "see": [
+    ["Look at the dots in rows. There are 20 dots.", {"k": "own"}],
+    ["How many rows are there?", {"k": "own", "marks": [["ring", 3, 3, 170, 34]], "crop": [-26, 0, 206, 142]}],
+    ["There are 4 rows. Now count the dots in 1 row.", {"k": "own", "marks": [["ring", 3, 3, 170, 34], ["t", -10, 20, "1", "k", 24], ["t", -10, 54, "2", "k", 24], ["t", -10, 88, "3", "k", 24], ["t", -10, 122, "4", "k", 24]], "crop": [-26, 0, 206, 142]}],
+    ["So write rows × dots in 1 row = 20.", [{"k": "own", "marks": [["ring", 3, 3, 170, 34], ["t", -10, 20, "1", "k", 24], ["t", -10, 54, "2", "k", 24], ["t", -10, 88, "3", "k", 24], ["t", -10, 122, "4", "k", 24]], "h": 250, "crop": [-26, 0, 206, 142]}, {"k": "eq", "rows": ["4 × ? = 20"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 8. This is the denominator.",
+   "Count the shaded parts: 4. This is the numerator.",
+   "So 4/8 is shaded."
+  ],
+  "why": "The denominator is all the equal parts. The numerator is the shaded parts.",
+  "say": [
+   "8 equal parts in all.",
+   "4 parts are shaded."
+  ],
+  "answer": "4/8 of the bar is shaded.",
+  "pic": {
+   "fp": "bpvpnt",
+   "see": [
+    ["Look at the bar. All the parts are equal.", {"k": "own"}],
+    ["Count all the parts. How many parts are in the whole?", {"k": "own", "marks": [["ring", 0, 0, 162, 52]], "crop": [-4, -3, 170, 58]}],
+    ["There are 8 equal parts.", {"k": "own", "marks": [["t", 15.375, 26, "1", "k", 26], ["t", 34.125, 26, "2", "k", 26], ["t", 52.875, 26, "3", "k", 26], ["t", 71.625, 26, "4", "k", 26], ["t", 90.375, 26, "5", "k", 26], ["t", 109.125, 26, "6", "k", 26], ["t", 127.875, 26, "7", "k", 26], ["t", 146.625, 26, "8", "k", 26]], "crop": [-4, -3, 170, 58]}],
+    ["Now look at the blue parts. How many are shaded?", {"k": "own", "marks": [["ring", 2, 1, 83, 50]], "crop": [-4, -3, 170, 58]}],
+    ["So write the fraction. Shaded parts go on top. All the parts go at the bottom.", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the fraction that is not shaded.",
+  "steps": [
+   "Count all the equal parts: 5. This is the denominator.",
+   "3 parts are shaded. The white parts are not shaded.",
+   "Take the shaded parts away from all the parts.",
+   "So 5 − 3 = 2. 2/5 is not shaded."
+  ],
+  "why": "Not shaded means the white parts. We still count all the parts for the denominator.",
+  "say": [
+   "5 equal parts in all.",
+   "Count the white parts."
+  ],
+  "answer": "2/5 of the bar is not shaded.",
+  "pic": {
+   "fp": "875ji9",
+   "see": [
+    ["Look at the bar. All the parts are equal.", {"k": "own"}],
+    ["Count all the parts. How many parts are in the whole?", {"k": "own", "marks": [["ring", 0, 0, 162, 52]], "crop": [-4, -3, 170, 58]}],
+    ["There are 5 equal parts. 3 are shaded. Which parts are not shaded?", {"k": "own", "marks": [["t", 21.0, 26, "1", "k", 28], ["t", 51.0, 26, "2", "k", 28], ["t", 81.0, 26, "3", "k", 28], ["t", 111.0, 26, "4", "k", 28], ["t", 141.0, 26, "5", "k", 28]], "crop": [-4, -3, 170, 58]}],
+    ["The white parts are not shaded. Count them.", {"k": "own", "marks": [["ring", 95, 1, 63, 50]], "crop": [-4, -3, 170, 58]}],
+    ["So write the fraction. White parts go on top. All the parts go at the bottom.", [{"k": "own", "marks": [["ring", 95, 1, 63, 50]], "crop": [-4, -3, 170, 58]}, {"k": "eq", "rows": ["?/?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 8/8.",
+  "steps": [
+   "The whole is 8/8.",
+   "Add the parts we know: 4 + 3 = 7. That is 7/8.",
+   "Take 7/8 away from the whole, 8/8.",
+   "So 8 − 7 = 1. The missing part is 1/8."
+  ],
+  "why": "All the parts together make the whole.",
+  "say": [
+   "The whole is 8 eighths.",
+   "Add the parts we know.",
+   "Find what is missing."
+  ],
+  "answer": "The missing part is 1/8. 8/8 = 4/8 + 1/8 + 3/8.",
+  "pic": {
+   "fp": "1ha04ti",
+   "see": [
+    ["Look at the part-whole model. The whole is 8/8. One part is missing.", {"k": "own"}],
+    ["Draw a bar with 8 equal parts. Color 4 parts for 4/8.", [{"k": "own", "marks": [["ring", 2, 82, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Color 3 parts green for 3/8. How many parts are colored? 4 + 3 = ?", [{"k": "own", "marks": [["ring", 146, 82, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"]]}]}]],
+    ["4 + 3 = 7. 7/8 is colored. The whole is 8/8.", [{"k": "own", "marks": [["ring", 74, 2, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"]], "under": [[0, 6, "7/8"]]}]}]],
+    ["So write the missing part. It makes 8/8.", [{"k": "own", "marks": [["ring", 74, 82, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "?", "w"]], "top": "8/8"}]}]]
+   ]
+  }
  }
 }

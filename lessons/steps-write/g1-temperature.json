@@ -269,5 +269,214 @@
    "32 − 14 = 18."
   ],
   "answer": "Doha is 18 °C warmer than London."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number in 10, 20, 30, ?, 50.",
+  "steps": [
+   "We count in 10s.",
+   "Start at 30. Add 10.",
+   "So 30 + 10 = 40. The missing number is 40."
+  ],
+  "why": "Each number is 10 more.",
+  "say": [
+   "We count in 10s.",
+   "30 and 10 more is 40."
+  ],
+  "answer": "The missing number is 40.",
+  "pic": {
+   "fp": "1792tq0",
+   "see": [
+    ["Read the numbers. One box is empty.", {"k": "own", "marks": [["ring", 217, 7, 64, 54]]}],
+    ["Jump from 10 to 20. How big is the jump?", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -33.103125, "?", "b", 26]], "crop": [0, -50, 358, 122]}],
+    ["The jump is 10. We count in 10s.", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -28.96375, "+10", "b", 26], ["path", "M109 2Q144.0 -38 179 2", "r"], ["t", 144.0, -28.96375, "+10", "b", 26]], "crop": [0, -50, 358, 122]}],
+    ["So jump 10 from 30. Write the number.", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -28.96375, "+10", "b", 26], ["path", "M109 2Q144.0 -38 179 2", "r"], ["t", 144.0, -28.96375, "+10", "b", 26], ["path", "M179 2Q214.0 -38 249 2", "r"], ["t", 214.0, -28.96375, "+10", "b", 26], ["t", 249, 34, "?", "o", 30]], "crop": [0, -50, 358, 122]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in 0, 2, 4, ?, 8.",
+  "steps": [
+   "We count in 2s.",
+   "Start at 4. Add 2.",
+   "So 4 + 2 = 6. The missing number is 6."
+  ],
+  "why": "Each number is 2 more.",
+  "say": [
+   "We count in 2s.",
+   "4 and 2 more is 6."
+  ],
+  "answer": "The missing number is 6.",
+  "pic": {
+   "fp": "yjajq0",
+   "see": [
+    ["Read the numbers. One box is empty.", {"k": "own", "marks": [["ring", 217, 7, 64, 54]]}],
+    ["Jump from 0 to 2. How big is the jump?", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -33.103125, "?", "b", 26]], "crop": [0, -50, 358, 122]}],
+    ["The jump is 2. We count in 2s.", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -28.96375, "+2", "b", 26], ["path", "M109 2Q144.0 -38 179 2", "r"], ["t", 144.0, -28.96375, "+2", "b", 26]], "crop": [0, -50, 358, 122]}],
+    ["So jump 2 from 4. Write the number.", {"k": "own", "marks": [["path", "M39 2Q74.0 -38 109 2", "r"], ["t", 74.0, -28.96375, "+2", "b", 26], ["path", "M109 2Q144.0 -38 179 2", "r"], ["t", 144.0, -28.96375, "+2", "b", 26], ["path", "M179 2Q214.0 -38 249 2", "r"], ["t", 214.0, -28.96375, "+2", "b", 26], ["t", 249, 34, "?", "o", 30]], "crop": [0, -50, 358, 122]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: where the red line stops for 30 °C.",
+  "steps": [
+   "Start at the bulb.",
+   "Read the numbers: 0, 10, 20 and on.",
+   "So color the red line up to 30. It shows 30 °C."
+  ],
+  "why": "The end of the red line shows the temperature.",
+  "say": [
+   "Start at the bulb.",
+   "Color up to 30.",
+   "It shows 30 °C."
+  ],
+  "answer": "The red line goes up to 30 °C.",
+  "pic": {
+   "fp": "y7rqnn",
+   "make": [
+    ["Lay a paper number line on the table, 0 to 50.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}],
+    ["Jump from 0 to 10. How many small jumps?", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "jumps": [[0, 5, "?"], [5, 10, "?"]]}],
+    ["2 small jumps make 10. Each small jump is 5.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "jumps": [[0, 5, "5"], [5, 10, "5"]]}],
+    ["Start at 0 again. Jump 10. Keep going to 30.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "jumps": [[0, 10, "10"]]}]
+   ],
+   "see": [
+    ["Look at the thermometer. Read the numbers.", {"k": "own", "marks": [["path", "M70 105H424V150H70Z", "o"]]}],
+    ["Point to the round bulb. The red starts here.", {"k": "own", "marks": [["ring", 5, 26, 70, 70]]}],
+    ["Color the bulb. Color up to 0.", {"k": "own", "marks": [["fill", 23.416876048223, 36, 33.166247903553995, 5, "r"], ["fill", 17.639320225002102, 41, 44.721359549995796, 5, "r"], ["fill", 14.01923788646684, 46, 77.98076211353316, 5, "r"], ["fill", 11.715728752538098, 51, 80.2842712474619, 5, "r"], ["fill", 10.41960108450192, 56, 81.58039891549808, 5, "r"], ["fill", 10.41960108450192, 61, 81.58039891549808, 5, "r"], ["fill", 11.715728752538098, 66, 80.2842712474619, 5, "r"], ["fill", 14.01923788646684, 71, 77.98076211353316, 5, "r"], ["fill", 17.639320225002102, 76, 44.721359549995796, 5, "r"], ["fill", 23.416876048223, 81, 33.166247903553995, 5, "r"]]}],
+    ["Keep going. Color up to 10.", {"k": "own", "marks": [["fill", 23.416876048223, 36, 33.166247903553995, 5, "r"], ["fill", 17.639320225002102, 41, 44.721359549995796, 5, "r"], ["fill", 14.01923788646684, 46, 137.98076211353316, 5, "r"], ["fill", 11.715728752538098, 51, 140.2842712474619, 5, "r"], ["fill", 10.41960108450192, 56, 141.58039891549808, 5, "r"], ["fill", 10.41960108450192, 61, 141.58039891549808, 5, "r"], ["fill", 11.715728752538098, 66, 140.2842712474619, 5, "r"], ["fill", 14.01923788646684, 71, 137.98076211353316, 5, "r"], ["fill", 17.639320225002102, 76, 44.721359549995796, 5, "r"], ["fill", 23.416876048223, 81, 33.166247903553995, 5, "r"]]}],
+    ["So find 30. Color the red line up to it.", {"k": "own", "marks": [["fill", 23.416876048223, 36, 33.166247903553995, 5, "r"], ["fill", 17.639320225002102, 41, 44.721359549995796, 5, "r"], ["fill", 14.01923788646684, 46, 137.98076211353316, 5, "r"], ["fill", 11.715728752538098, 51, 140.2842712474619, 5, "r"], ["fill", 10.41960108450192, 56, 141.58039891549808, 5, "r"], ["fill", 10.41960108450192, 61, 141.58039891549808, 5, "r"], ["fill", 11.715728752538098, 66, 140.2842712474619, 5, "r"], ["fill", 14.01923788646684, 71, 137.98076211353316, 5, "r"], ["fill", 17.639320225002102, 76, 44.721359549995796, 5, "r"], ["fill", 23.416876048223, 81, 33.166247903553995, 5, "r"]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: where the red line stops for 45 °C.",
+  "steps": [
+   "Find 40 and 50 on the thermometer.",
+   "The mark between them is 5 more than 40.",
+   "So 40 + 5 = 45. Color the red line up to 45 °C."
+  ],
+  "why": "45 is halfway between 40 and 50.",
+  "say": [
+   "45 is between 40 and 50.",
+   "Each small mark is 5.",
+   "Color up to 45."
+  ],
+  "answer": "The red line goes up to the mark for 45 °C.",
+  "pic": {
+   "fp": "y7rrmh",
+   "make": [
+    ["Lay a paper number line on the table, 0 to 50.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}],
+    ["Point to 40 and 50. 45 is between them.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "ring": [40, 50]}],
+    ["Jump from 40 to 50. How big is each small jump?", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "jumps": [[40, 45, "?"], [45, 50, "?"]]}],
+    ["2 small jumps make 10. Each small jump is 5.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "jumps": [[40, 45, "5"], [45, 50, "5"]]}]
+   ],
+   "see": [
+    ["Look at the thermometer. 45 is not written.", {"k": "own", "marks": [["path", "M70 105H424V150H70Z", "o"]]}],
+    ["Find 40 and 50. 45 is between them.", {"k": "own", "marks": [["path", "M303 105H422V150H303Z", "o"]]}],
+    ["Look at the 2 small jumps. How big is each?", {"k": "own", "marks": [["path", "M332 42Q347.0 10 362 42", "r"], ["t", 347.0, 15.875, "?", "b", 26], ["path", "M362 42Q377.0 10 392 42", "r"], ["t", 377.0, 15.875, "?", "b", 26]], "crop": [236, -12, 240, 164]}],
+    ["Each small jump is 5.", {"k": "own", "marks": [["path", "M332 42Q347.0 10 362 42", "r"], ["t", 347.0, 18.65, "5", "b", 26], ["path", "M362 42Q377.0 10 392 42", "r"], ["t", 377.0, 18.65, "5", "b", 26]], "crop": [236, -12, 240, 164]}],
+    ["Color the bulb. Color up to 40.", {"k": "own", "marks": [["fill", 23.416876048223, 36, 33.166247903553995, 5, "r"], ["fill", 17.639320225002102, 41, 44.721359549995796, 5, "r"], ["fill", 14.01923788646684, 46, 317.98076211353316, 5, "r"], ["fill", 11.715728752538098, 51, 320.2842712474619, 5, "r"], ["fill", 10.41960108450192, 56, 321.5803989154981, 5, "r"], ["fill", 10.41960108450192, 61, 321.5803989154981, 5, "r"], ["fill", 11.715728752538098, 66, 320.2842712474619, 5, "r"], ["fill", 14.01923788646684, 71, 317.98076211353316, 5, "r"], ["fill", 17.639320225002102, 76, 44.721359549995796, 5, "r"], ["fill", 23.416876048223, 81, 33.166247903553995, 5, "r"], ["path", "M332 42Q347.0 10 362 42", "r"], ["t", 347.0, 11.4225, "5", "b", 26], ["path", "M362 42Q377.0 10 392 42", "r"], ["t", 377.0, 11.4225, "5", "b", 26]], "crop": [0, -12, 476, 165]}],
+    ["So color 1 small jump more than 40.", {"k": "own", "marks": [["fill", 23.416876048223, 36, 33.166247903553995, 5, "r"], ["fill", 17.639320225002102, 41, 44.721359549995796, 5, "r"], ["fill", 14.01923788646684, 46, 317.98076211353316, 5, "r"], ["fill", 11.715728752538098, 51, 320.2842712474619, 5, "r"], ["fill", 10.41960108450192, 56, 321.5803989154981, 5, "r"], ["fill", 10.41960108450192, 61, 321.5803989154981, 5, "r"], ["fill", 11.715728752538098, 66, 320.2842712474619, 5, "r"], ["fill", 14.01923788646684, 71, 317.98076211353316, 5, "r"], ["fill", 17.639320225002102, 76, 44.721359549995796, 5, "r"], ["fill", 23.416876048223, 81, 33.166247903553995, 5, "r"], ["path", "M332 42Q347.0 10 362 42", "r"], ["t", 347.0, 5.918750000000003, "?", "b", 26]], "crop": [0, -12, 476, 165]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Hamad right that it is 35 °C?",
+  "steps": [
+   "Each small mark is 2.",
+   "The red line is past 30. Count on in 2s.",
+   "32, 34, 36 and 1 more mark.",
+   "So 36 + 2 = 38. It is 38 °C, not 35 °C. Circle False."
+  ],
+  "why": "Each mark is 2, not 5. We count the marks from 30.",
+  "say": [
+   "Each mark is 2.",
+   "I count on from 30.",
+   "It is 38 °C.",
+   "Hamad is not right."
+  ],
+  "answer": "False. Each mark is 2. It is 38 °C.",
+  "pic": {
+   "fp": "1o4a8tg",
+   "make": [
+    ["Lay a paper number line on the table, 0 to 40.", {"k": "line", "lo": 0, "hi": 40, "step": 2, "lab": 10}],
+    ["Jump from 30 to 40. How big is each small jump?", {"k": "line", "lo": 30, "hi": 40, "step": 2, "lab": 10, "jumps": [[30, 32, "?"], [32, 34, "?"], [34, 36, "?"], [36, 38, "?"], [38, 40, "?"]]}],
+    ["5 small jumps make 10. Each small jump is 2.", {"k": "line", "lo": 30, "hi": 40, "step": 2, "lab": 10, "jumps": [[30, 32, "2"], [32, 34, "2"], [34, 36, "2"], [36, 38, "2"], [38, 40, "2"]]}],
+    ["Where is 35? Is there a mark for it?", {"k": "line", "lo": 30, "hi": 40, "step": 2, "lab": 10, "pts": [[35, "35", "b"]]}]
+   ],
+   "see": [
+    ["Look at the thermometer. Where does the red stop?", {"k": "own", "marks": [["ring", 434, 42, 38, 38]]}],
+    ["Look near it. How big is each small jump?", {"k": "own", "marks": [["path", "M377 44Q386.5 26 396 44", "r"], ["t", 386.5, 27.828125, "?", "b", 26], ["path", "M396 44Q405.5 26 415 44", "r"], ["t", 405.5, 27.828125, "?", "b", 26], ["path", "M415 44Q424.5 26 434 44", "r"], ["t", 424.5, 27.828125, "?", "b", 26], ["path", "M434 44Q443.5 26 453 44", "r"], ["t", 443.5, 27.828125, "?", "b", 26], ["path", "M453 44Q462.5 26 472 44", "r"], ["t", 462.5, 27.828125, "?", "b", 26]], "crop": [347, 6, 154, 140]}],
+    ["5 small jumps make 10. Each small jump is 2.", {"k": "own", "marks": [["path", "M377 44Q386.5 26 396 44", "r"], ["t", 386.5, 29.79375, "2", "b", 26], ["path", "M396 44Q405.5 26 415 44", "r"], ["t", 405.5, 29.79375, "2", "b", 26], ["path", "M415 44Q424.5 26 434 44", "r"], ["t", 424.5, 29.79375, "2", "b", 26], ["path", "M434 44Q443.5 26 453 44", "r"], ["t", 443.5, 29.79375, "2", "b", 26], ["path", "M453 44Q462.5 26 472 44", "r"], ["t", 462.5, 29.79375, "2", "b", 26]], "crop": [347, 6, 154, 140]}],
+    ["Count in 2s from 30. What comes after 32?", {"k": "own", "marks": [["path", "M377 44Q386.5 26 396 44", "r"], ["t", 396, 29.79375, "32", "b", 26], ["path", "M396 44Q405.5 26 415 44", "r"], ["t", 415, 27.828125, "?", "b", 26]], "crop": [347, 6, 154, 140]}],
+    ["After 32 comes 34. Keep counting to the red end.", {"k": "own", "marks": [["path", "M377 44Q386.5 26 396 44", "r"], ["t", 396, 29.79375, "32", "b", 26], ["path", "M396 44Q405.5 26 415 44", "r"], ["t", 415, 29.79375, "34", "b", 26], ["path", "M415 44Q424.5 26 434 44", "r"], ["t", 434, 27.828125, "?", "b", 26], ["path", "M434 44Q443.5 26 453 44", "r"], ["t", 453, 27.828125, "?", "b", 26]], "crop": [347, 6, 154, 140]}],
+    ["So circle True or False. Write the right number.", [{"k": "own", "marks": [["ring", 434, 42, 38, 38]], "h": 160}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which is warmer, A or B?",
+  "steps": [
+   "Each small mark is 2.",
+   "A: 16 + 2 = 18. A shows 18 °C.",
+   "B: 22 + 2 = 24. B shows 24 °C.",
+   "So 24 is more than 18. Circle B. B is warmer."
+  ],
+  "why": "A bigger number of degrees is warmer.",
+  "say": [
+   "A shows 18 °C.",
+   "B shows 24 °C.",
+   "B is warmer."
+  ],
+  "answer": "B is warmer. 24 °C is warmer than 18 °C.",
+  "pic": {
+   "fp": "xxpotw",
+   "make": [
+    ["Cut a red paper strip as long as the line in A.", {"k": "bar", "rows": [{"lab": "A", "parts": [[18, "", "r"]]}, {"lab": "B", "parts": [[24, "", "w", "d"]]}]}],
+    ["Cut a red strip as long as the line in B.", {"k": "bar", "rows": [{"lab": "A", "parts": [[18, "", "r"]]}, {"lab": "B", "parts": [[24, "", "r"]]}]}],
+    ["Lay each strip on a number line. Start at 0.", [{"k": "line", "lo": 0, "hi": 30, "step": 2, "lab": 10, "shade": [[0, 18, "r"]], "pts": [[18, "A", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 2, "lab": 10, "shade": [[0, 24, "r"]], "pts": [[24, "B", "r"]]}]],
+    ["More red means warmer. Which strip is longer?", "="]
+   ],
+   "see": [
+    ["Look at the 2 thermometers, A and B.", {"k": "own"}],
+    ["Look at A. How big is each small jump?", {"k": "own", "marks": [["t", 234, 14, "A", "n", 30], ["path", "M266.7 44Q279.35 16 292 44", "r"], ["t", 279.35, 18.778125, "?", "b", 26], ["path", "M292 44Q304.65 16 317.3 44", "r"], ["t", 304.65, 18.778125, "?", "b", 26], ["path", "M317.3 44Q330.0 16 342.7 44", "r"], ["t", 330.0, 18.778125, "?", "b", 26], ["path", "M342.7 44Q355.35 16 368 44", "r"], ["t", 355.35, 18.778125, "?", "b", 26], ["path", "M368 44Q380.65 16 393.3 44", "r"], ["t", 380.65, 18.778125, "?", "b", 26]], "crop": [218, -6, 266, 152]}],
+    ["5 small jumps make 10. Each small jump is 2.", {"k": "own", "marks": [["t", 234, 14, "A", "n", 30], ["path", "M266.7 44Q279.35 16 292 44", "r"], ["t", 279.35, 21.853749999999998, "2", "b", 26], ["path", "M292 44Q304.65 16 317.3 44", "r"], ["t", 304.65, 21.853749999999998, "2", "b", 26], ["path", "M317.3 44Q330.0 16 342.7 44", "r"], ["t", 330.0, 21.853749999999998, "2", "b", 26], ["path", "M342.7 44Q355.35 16 368 44", "r"], ["t", 355.35, 21.853749999999998, "2", "b", 26], ["path", "M368 44Q380.65 16 393.3 44", "r"], ["t", 380.65, 21.853749999999998, "2", "b", 26]], "crop": [218, -6, 266, 152]}],
+    ["Count in 2s from 10. What does A show?", {"k": "own", "marks": [["t", 234, 14, "A", "n", 30], ["path", "M266.7 44Q279.35 16 292 44", "r"], ["t", 292, 21.853749999999998, "12", "b", 26], ["path", "M292 44Q304.65 16 317.3 44", "r"], ["t", 317.3, 21.853749999999998, "14", "b", 26], ["path", "M317.3 44Q330.0 16 342.7 44", "r"], ["t", 342.7, 21.853749999999998, "16", "b", 26], ["path", "M342.7 44Q355.35 16 368 44", "r"], ["t", 368, 18.778125, "?", "b", 26]], "crop": [218, -6, 266, 152]}],
+    ["A shows 18 °C.", {"k": "own", "marks": [["t", 234, 14, "A", "n", 30], ["path", "M266.7 44Q279.35 16 292 44", "r"], ["t", 292, 21.853749999999998, "12", "b", 26], ["path", "M292 44Q304.65 16 317.3 44", "r"], ["t", 317.3, 21.853749999999998, "14", "b", 26], ["path", "M317.3 44Q330.0 16 342.7 44", "r"], ["t", 342.7, 21.853749999999998, "16", "b", 26], ["path", "M342.7 44Q355.35 16 368 44", "r"], ["t", 368, 21.853749999999998, "18", "b", 26]], "crop": [218, -6, 266, 152]}],
+    ["Now B. Count in 2s from 20. What does B show?", {"k": "own", "marks": [["t", 354, 193, "B", "n", 30], ["path", "M393.3 223Q406.0 195 418.7 223", "r"], ["t", 418.7, 200.85375, "22", "b", 26], ["path", "M418.7 223Q431.35 195 444 223", "r"], ["t", 444, 197.778125, "?", "b", 26]], "crop": [338, 173, 266, 152]}],
+    ["So read B. Circle the warmer one, A or B.", {"k": "own", "marks": [["t", 368, 22, "18 °C", "b", 26], ["t", 444, 200, "?", "b", 26]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Reem right that it is 19 °C?",
+  "steps": [
+   "Each small mark is 1.",
+   "The red line is 1 mark past 18.",
+   "So 18 + 1 = 19. It is 19 °C. Circle True."
+  ],
+  "why": "19 is between 18 and 20.",
+  "say": [
+   "Each small mark is 1.",
+   "18 and 1 more is 19.",
+   "Reem is right."
+  ],
+  "answer": "True. The red line is at 19 °C.",
+  "pic": {
+   "fp": "1pj9k0z",
+   "make": [
+    ["Lay a paper number line on the table, 0 to 20.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2}],
+    ["Put a finger on 18. Put a finger on 20.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "ring": [18, 20]}],
+    ["How many small jumps from 18 to 20?", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 2, "jumps": [[18, 19, "?"], [19, 20, "?"]]}],
+    ["There are 2 small jumps. Each small jump is 1.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 2, "jumps": [[18, 19, "1"], [19, 20, "1"]]}]
+   ],
+   "see": [
+    ["Look at the thermometer. Where does the red stop?", {"k": "own", "marks": [["ring", 567, 42, 38, 38]]}],
+    ["Look near it. The red is between 18 and 20.", {"k": "own", "marks": [["path", "M536 105H638V150H536Z", "o"]], "crop": [486, 6, 210, 144]}],
+    ["How big is each small jump?", {"k": "own", "marks": [["path", "M560 42Q573.0 22 586 42", "r"], ["t", 573.0, 23.140625, "?", "b", 26], ["path", "M586 42Q599.0 22 612 42", "r"], ["t", 599.0, 23.140625, "?", "b", 26]], "crop": [486, 6, 210, 144]}],
+    ["2 small jumps make 2. Each small jump is 1.", {"k": "own", "marks": [["path", "M560 42Q573.0 22 586 42", "r"], ["t", 573.0, 25.568749999999998, "1", "b", 26], ["path", "M586 42Q599.0 22 612 42", "r"], ["t", 599.0, 25.568749999999998, "1", "b", 26]], "crop": [486, 6, 210, 144]}],
+    ["Start at 18. Jump 1. What number is it?", {"k": "own", "marks": [["path", "M560 42Q573.0 22 586 42", "r"], ["t", 586, 23.140625, "?", "b", 26]], "crop": [486, 6, 210, 144]}],
+    ["So look at Reem's number, 19. Circle True or False.", [{"k": "own", "marks": [["ring", 567, 42, 38, 38]], "h": 160}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

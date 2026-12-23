@@ -357,5 +357,63 @@
    "4 is IV."
   ],
   "answer": "False. 4 is IV."
+ },
+ "warm-1": {
+  "goal": "We find: how much money the 3 coins make.",
+  "steps": [
+   "Start with the biggest coin: 50 dirhams.",
+   "Count on 25: 50 + 25 = 75.",
+   "Now count on the 10 dh coin.",
+   "So 75 + 10 = 85. There are 85 dirhams."
+  ],
+  "why": "When we start with the biggest coin, we count on less.",
+  "say": [
+   "Start with 50.",
+   "50 and 25 is 75.",
+   "75 and 10 is 85."
+  ],
+  "answer": "There are 85 dirhams.",
+  "pic": {
+   "fp": "4d0o14",
+   "see": [
+    ["Look at the 3 coins. Find the biggest one. Start with 50.", {"k": "own", "marks": [["ring", 3, 0, 70, 70]]}],
+    ["Now count on 25 more. 50 + 25 = ?", [{"k": "own", "marks": [["ring", 81, 1, 66, 68]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50], "jumps": [[0, 50, "50"], [50, 75, "25"]], "ask": [75]}]],
+    ["50 + 25 = 75. The 10 dh coin is still left.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50"], [50, 75, "25"]]}]],
+    ["So count on 10 more from 75. Write how many dirhams.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50"], [50, 75, "25"], [75, 85, "10"]], "ask": [85]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the missing Roman numerals.",
+  "steps": [
+   "Count the boxes in order. The empty boxes are 4 and 6.",
+   "V is 5. 4 is 1 less, and 6 is 1 more.",
+   "Put I before V to take 1 away. Put I after V to add 1.",
+   "So 4 is IV and 6 is VI. Write IV and VI."
+  ],
+  "why": "I before V takes 1 away. I after V adds 1.",
+  "say": [
+   "V is 5.",
+   "I before V is 4.",
+   "I after V is 6."
+  ],
+  "answer": "The missing Roman numerals are IV and VI.",
+  "pic": {
+   "fp": "1x6f42",
+   "make": [
+    ["Lay the numeral cards in a row. Leave 2 gaps.", {"k": "cards", "items": ["I", "II", "III", " ", "V", " ", "VII"], "w": 7}],
+    ["Count each place: 1, 2, 3 ... Which numbers are the 2 gaps?", {"k": "cards", "items": [["I", "1"], ["II", "2"], ["III", "3"], [" ", "?"], ["V", "5"], [" ", "?"], ["VII", "7"]], "w": 7}],
+    ["The gaps are 4 and 6. Make I and V with straws.", {"k": "cards", "items": [["I", "1"], ["V", "5"]]}],
+    ["Move the I to the left of V, then to the right. Which one makes 4? Which one makes 6?", [{"k": "cards", "items": [["I", "1"]]}, {"k": "cards", "items": [["?", "left"], ["V", "5"], ["?", "right"]]}]]
+   ],
+   "see": [
+    ["Read the numerals in order. Point to the 2 empty boxes.", {"k": "own", "marks": [["ring", 300, 0, 94, 72], ["ring", 500, 0, 94, 72]]}],
+    ["Count the boxes: 1, 2, 3 ... Which numbers are the empty boxes?", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "?", "r", 30], ["t", 547, 92, "?", "r", 30]], "crop": [0, 0, 694, 120]}],
+    ["The empty boxes are 4 and 6. V is 5.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["ring", 400, 0, 94, 72]], "crop": [0, 0, 694, 112]}],
+    ["4 is 1 less than 5. A small I before V takes 1 away.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["path", "M447,0 Q399.5,-48 352,0", "r"], ["path", "M363.0,-9 L352,0 L350.0,-13", "r"], ["t", 399.5, -38, "1 less", "r", 20], ["t", 347, 36, "?", "r", 34]], "crop": [0, -62, 694, 174]}],
+    ["6 is 1 more than 5. A small I after V adds 1.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["path", "M447,0 Q494.5,-48 542,0", "r"], ["path", "M531.0,-9 L542,0 L544.0,-13", "r"], ["t", 494.5, -38, "1 more", "r", 20], ["t", 547, 36, "?", "r", 34]], "crop": [0, -62, 694, 174]}],
+    ["So use I and V. Write the numeral for 4 and the numeral for 6.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["t", 347, 36, "?", "r", 34], ["t", 547, 36, "?", "r", 34]], "crop": [0, 0, 694, 112]}]
+   ]
+  }
  }
 }

@@ -334,5 +334,141 @@
    "4 + 3 = 7."
   ],
   "answer": "Ahmed could roll VI and I (or IV and III)."
+ },
+ "wedo-0": {
+  "goal": "We find: the value of each letter.",
+  "steps": [
+   "Start small. I is one line. V is one hand of fingers.",
+   "X is two hands of fingers.",
+   "L comes between 40 and 60 when we count in tens.",
+   "C comes between 90 and 110 when we count in tens.",
+   "So I = 1, V = 5, X = 10, L = 50 and C = 100."
+  ],
+  "why": "Each letter always has the same value.",
+  "say": [
+   "I is 1. V is 5.",
+   "X is 10. L is 50.",
+   "C is 100."
+  ],
+  "answer": "I = 1, V = 5, X = 10, L = 50 and C = 100.",
+  "pic": {
+   "fp": "jfhw9l",
+   "make": [
+    ["Make 5 letter cards. Say the name of each letter.", {"k": "cards", "items": ["I", "V", "X", "L", "C"]}],
+    ["Hold up 1 finger. It looks like I. How much is I?", [{"k": "gk", "p": [["em", "☝️", "1 finger"]]}, {"k": "cards", "items": ["I", "V", "X", "L", "C"], "now": [0]}]],
+    ["Hold up an open hand. The thumb and the little finger make a V. How many fingers?", [{"k": "gk", "p": [["em", "✋", "open hand"]]}, {"k": "cards", "items": ["I", "V", "X", "L", "C"], "now": [1]}]],
+    ["X is 2 V's: one up and one down. Hold up 2 hands. How many fingers?", [{"k": "gk", "p": [["row", ["em", "✋", "hand"], ["em", "✋", "hand"]]]}, {"k": "cards", "items": ["I", "V", "X", "L", "C"], "now": [2]}]],
+    ["L and C are bigger. Write each value on the back of its card. Test your partner.", {"k": "cards", "items": [["I", "?"], ["V", "?"], ["X", "?"], ["L", "?"], ["C", "?"]], "now": [3, 4]}]
+   ],
+   "see": [
+    ["Look at the 5 letters. Each letter has a value.", {"k": "own"}],
+    ["Find I. II is 2 and III is 3. What is I?", [{"k": "own", "marks": [["path", "M2 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["I", "II", "III"], "rows": [["?", "2", "3"]], "hc": [0]}]],
+    ["Find V. IV is 4 and VI is 6. What is V?", [{"k": "own", "marks": [["path", "M106 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["IV", "V", "VI"], "rows": [["4", "?", "6"]], "hc": [1]}]],
+    ["Find X. IX is 9 and XI is 11. What is X?", [{"k": "own", "marks": [["path", "M210 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["IX", "X", "XI"], "rows": [["9", "?", "11"]], "hc": [1]}]],
+    ["Find L. Count in tens. XL is 40 and LX is 60. What is L?", [{"k": "own", "marks": [["path", "M314 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["XL", "L", "LX"], "rows": [["40", "?", "60"]], "hc": [1]}]],
+    ["So find C. Count in tens. XC is 90 and CX is 110. Write all 5 values.", [{"k": "own", "marks": [["path", "M418 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["XC", "C", "CX"], "rows": [["90", "?", "110"]], "hc": [1]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the number that comes out of the machine.",
+  "steps": [
+   "In XLI, X comes before L. 50 − 10 = 40.",
+   "Add the I. 40 + 1 = 41.",
+   "Add 2 ones. 2 ones are II.",
+   "So 41 + 2 = 43. The new number is XLIII."
+  ],
+  "why": "Read the letters as a number, add, then write letters again.",
+  "say": [
+   "XLI is 41.",
+   "41 and 2 is 43.",
+   "43 is XLIII."
+  ],
+  "answer": "The new number is XLIII, because 41 + 2 = 43.",
+  "pic": {
+   "fp": "78jq75",
+   "make": [
+    ["Make XLI with letter cards. Which letter is the biggest?", {"k": "cards", "items": ["X", "L", "I"]}],
+    ["L is 50. X is 10 and it comes before L. Do we add 10 or take it away?", {"k": "cards", "items": [["X", "10"], ["L", "50"], ["I", "1"]], "now": [0, 1]}],
+    ["X comes before L: take it away. 50 − 10 = ?", {"k": "cards", "items": [["X", "10"], ["L", "50"], ["I", "1"]], "now": [0, 1]}],
+    ["50 − 10 = 40. The I is 1 more. XLI is 41.", [{"k": "cards", "items": ["XL", "I"]}, {"k": "cards", "items": ["40", "1"]}]],
+    ["The machine adds 2. Which cards make 2 more? Put them after XLI.", [{"k": "cards", "items": ["X", "L", "I", "?"]}, {"k": "cards", "items": [["I", "1"], ["V", "5"], ["X", "10"]]}]]
+   ],
+   "see": [
+    ["Look at the machine. XLI goes in. The machine adds 2.", {"k": "own"}],
+    ["First read XLI. X comes before L. 50 − 10 = ?", [{"k": "own", "marks": [["path", "M2 10 h130 v56 h-130 Z", "r"]], "crop": [-3, 2, 492, 72], "h": 100}, {"k": "rom", "s": "XLI", "grp": [["XL", "?"], ["I", "1"]]}]],
+    ["50 − 10 = 40. XL is 40 and I is 1. XLI is 41.", [{"k": "own", "marks": [["path", "M2 10 h130 v56 h-130 Z", "r"]], "crop": [-3, 2, 492, 72], "h": 100}, {"k": "rom", "s": "XLI", "grp": [["XL", "40"], ["I", "1"]]}]],
+    ["Now add 2. Start at 41. Jump 1 and 1 more. Where do you land?", [{"k": "own", "marks": [["path", "M186 10 h92 v56 h-92 Z", "r"]], "crop": [-3, 2, 492, 72], "h": 100}, {"k": "line", "lo": 40, "hi": 45, "step": 1, "lab": [40, 41, 45], "pts": [[41, "", "r"]], "jumps": [[41, 42, "+ 1"], [42, 43, "+ 1"]], "ask": [43]}]],
+    ["So write 41 + 2. Then make that number with letters. Keep XL for 40.", [{"k": "own", "marks": [["path", "M332 6 h150 v64 h-150 Z", "r"]], "crop": [-3, 2, 492, 72], "h": 100}, {"k": "rom", "s": "XL", "grp": [["XL", "40"]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Maha correct?",
+  "steps": [
+   "In VI, I comes after V. 5 + 1 = 6.",
+   "In IV, I comes before V. 5 − 1 = 4.",
+   "X is 10. Now add VI and IV.",
+   "So 6 + 4 = 10. VI + IV = X. Circle Yes."
+  ],
+  "why": "The place of the I tells us to add 1 or to take 1 away.",
+  "say": [
+   "VI is 6. IV is 4.",
+   "6 and 4 is 10.",
+   "X is 10. Maha is correct."
+  ],
+  "answer": "Yes. VI = 6 and IV = 4. 6 + 4 = 10, and 10 is X.",
+  "pic": {
+   "fp": "188btmy",
+   "make": [
+    ["Make VI with cards. I comes after V. Do we add 1 or take 1 away?", {"k": "cards", "items": [["V", "5"], ["I", "1"]]}],
+    ["I comes after V: add. 5 + 1 = 6. Take 6 red counters.", [{"k": "cards", "items": [["V", "5"], ["I", "1"]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}]]]}]],
+    ["Now make IV. I comes before V. How many counters do you take?", [{"k": "cards", "items": [["I", "1"], ["V", "5"]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}]]]}]],
+    ["I comes before V: take away. 5 − 1 = 4. Take 4 blue counters.", [{"k": "cards", "items": [["I", "1"], ["V", "5"]]}, {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["Put the counters together. How many are there? Is it the same as X?", [{"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}, {"k": "cards", "items": [["VI", "6"], ["IV", "4"], ["X", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the letter cards. Maha says VI + IV = X.", {"k": "own"}],
+    ["Look at VI. V is 5. I comes after V. 5 + 1 = ?", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 396, 74]}, {"k": "rom", "s": "VI", "grp": [["VI", "?"]]}]],
+    ["5 + 1 = 6. VI is 6.", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 396, 74]}, {"k": "rom", "s": "VI", "grp": [["VI", "6"]]}]],
+    ["Look at IV. V is 5. I comes before V. 5 − 1 = ?", [{"k": "own", "marks": [["path", "M168 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 396, 74]}, {"k": "rom", "s": "IV", "grp": [["IV", "?"]]}]],
+    ["5 − 1 = 4. IV is 4.", [{"k": "own", "marks": [["path", "M168 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 396, 74]}, {"k": "rom", "s": "IV", "grp": [["IV", "4"]]}]],
+    ["So add 6 and 4. What is X? Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"], ["path", "M168 0 h110 v68 h-110 Z", "r"], ["t", 55, 90, "6", "r", 26], ["t", 139, 90, "+", "r", 26], ["t", 223, 90, "4", "r", 26], ["t", 307, 90, "=", "r", 26], ["t", 363, 90, "?", "r", 20]], "h": 170, "crop": [-3, -3, 396, 112]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers that come out of the 2 machines.",
+  "steps": [
+   "Read LXI. 50 + 10 + 1 = 61.",
+   "Add 10. This is one more X.",
+   "Read LXXV. 50 + 10 + 10 + 5 = 75.",
+   "Take away 1. The V changes to IV.",
+   "So 61 + 10 = 71 and 75 − 1 = 74. Write LXXI and LXXIV."
+  ],
+  "why": "Read the letters, do the sum, then write letters again.",
+  "say": [
+   "61 and 10 is 71.",
+   "75 take away 1 is 74.",
+   "LXXI and LXXIV."
+  ],
+  "answer": "The first machine gives LXXI (71). The second machine gives LXXIV (74).",
+  "pic": {
+   "fp": "yql6sq",
+   "make": [
+    ["Make LXI with letter cards. The letters go from big to small, so add them.", {"k": "cards", "items": [["L", "50"], ["X", "10"], ["I", "1"]]}],
+    ["The first machine adds 10. Which card is 10? Where do you put it?", [{"k": "cards", "items": ["L", "X", "I"]}, {"k": "cards", "items": [["I", "1"], ["V", "5"], ["X", "10"]]}]],
+    ["Now make LXXV. The second machine takes away 1.", {"k": "cards", "items": [["L", "50"], ["X", "10"], ["X", "10"], ["V", "5"]]}],
+    ["Take 1 from the V. Which 2 cards make 1 less than 5?", [{"k": "cards", "items": ["L", "X", "X", "?", "?"]}, {"k": "cards", "items": [["I", "1"], ["V", "5"]]}]]
+   ],
+   "see": [
+    ["Look at the 2 machines. A number goes in. A new number comes out.", {"k": "own"}],
+    ["Machine 1: read LXI. 50 + 10 + 1 = ?", [{"k": "own", "crop": [-3, 2, 492, 72], "h": 100}, {"k": "rom", "s": "LXI", "grp": [["L", "50"], ["X", "10"], ["I", "1"]]}]],
+    ["LXI is 61. Now add 10. 61 + 10 = ?", [{"k": "own", "crop": [-3, 2, 492, 72], "h": 100}, {"k": "line", "lo": 60, "hi": 75, "step": 1, "lab": [61, 65, 75], "pts": [[61, "", "r"]], "jumps": [[61, 71, "+ 10"]], "ask": [71]}]],
+    ["Machine 2: read LXXV. 50 + 10 + 10 + 5 = ?", [{"k": "own", "crop": [523, 2, 492, 72], "h": 100}, {"k": "rom", "s": "LXXV", "grp": [["L", "50"], ["XX", "20"], ["V", "5"]]}]],
+    ["LXXV is 75. Now take away 1. 75 − 1 = ?", [{"k": "own", "crop": [523, 2, 492, 72], "h": 100}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 75, 80], "pts": [[75, "", "r"]], "jumps": [[75, 74, "− 1"]], "ask": [74]}]],
+    ["So make your 2 new numbers with letters. Write them in the boxes.", [{"k": "own", "h": 100}, {"k": "tab", "head": ["I", "V", "X", "L"], "rows": [["1", "5", "10", "50"]]}]]
+   ]
+  }
  }
 }

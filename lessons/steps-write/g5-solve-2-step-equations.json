@@ -182,7 +182,24 @@
    "Then share into equal parts.",
    "2y = 12, y = 6."
   ],
-  "answer": "2y = 12, y = 6."
+  "answer": "2y = 12, y = 6.",
+  "pic": {
+   "fp": "1ebsrx1",
+   "make": [
+    ["Take 2 boxes and 4 counters. The same number, y, is hidden in each box.", {"k": "own"}],
+    ["Put 2 boxes and 4 counters on a scale. 16 counters on the other side make it level.", {"k": "bal", "l": ["y", "y", "4"], "r": ["16"]}],
+    ["Take 4 counters off both sides. The scale stays level.", {"k": "bal", "l": ["y", "y"], "r": ["16 − 4"]}],
+    ["Share the counters that are left equally into the 2 boxes. How many in each?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "y"}]
+   ],
+   "see": [
+    ["Look at the 2 boxes. Each box holds y counters. There are 4 more counters.", {"k": "own"}],
+    ["2 boxes of y is 2y. With 4 more, the total is 16.", [{"k": "own", "h": 130, "marks": [["ring", 0, 3, 234, 113]]}, {"k": "eq", "rows": ["2y + 4 = 16"]}]],
+    ["Draw a bar for 16. The parts are 2 equal parts of y, and 4.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y"]]}]}]],
+    ["Take away the 4 counters. What is left for the 2 boxes? 16 − 4 = ?", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 1, "2y = ?"]]}]}]],
+    ["The 2 boxes hold the same number. Share 2y into 2 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 0, "y = ?"]]}]}]],
+    ["So write 2y first. Then divide by 2 and write y.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "eq", "rows": ["2y = ?", "y = ?"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 3b and b in 3b + 10 = 46.",
@@ -254,7 +271,24 @@
    "Then share into equal parts.",
    "3n = 15, n = 5."
   ],
-  "answer": "3n = 15, n = 5."
+  "answer": "3n = 15, n = 5.",
+  "pic": {
+   "fp": "q2ucko",
+   "make": [
+    ["Take 3 boxes and 2 counters. The same number, n, is hidden in each box.", {"k": "own"}],
+    ["Put 3 boxes and 2 counters on a scale. 17 counters on the other side make it level.", {"k": "bal", "l": ["n", "n", "n", "2"], "r": ["17"]}],
+    ["Take 2 counters off both sides. The scale stays level.", {"k": "bal", "l": ["n", "n", "n"], "r": ["17 − 2"]}],
+    ["Share the counters that are left equally into the 3 boxes. How many in each?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "?", "names": "n"}]
+   ],
+   "see": [
+    ["Look at the 3 boxes. Each box holds n counters. There are 2 more counters.", {"k": "own"}],
+    ["3 boxes of n is 3n. With 2 more, the total is 17.", [{"k": "own", "h": 130, "marks": [["ring", 0, 3, 354, 113]]}, {"k": "eq", "rows": ["3n + 2 = 17"]}]],
+    ["Draw a bar for 17. The parts are 3 equal parts of n, and 2.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y"]]}]}]],
+    ["Take away the 2 counters. What is left for the 3 boxes? 17 − 2 = ?", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 2, "3n = ?"]]}]}]],
+    ["The 3 boxes hold the same number. Share 3n into 3 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 0, "n = ?"]]}]}]],
+    ["So write 3n first. Then divide by 3 and write n.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "eq", "rows": ["3n = ?", "n = ?"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 10g and g in 10g − 2 = 46.",
@@ -324,90 +358,9 @@
   "pic": {
    "fp": "1fhf98x",
    "see": [
-    [
-     "Start at 10. Jump + 5. You land on 15.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 20,
-      "step": 5,
-      "jumps": [
-       [
-        10,
-        15,
-        "+ 5"
-       ]
-      ],
-      "pts": [
-       [
-        10
-       ]
-      ]
-     }
-    ],
-    [
-     "Now go back to 10. Draw the jump back.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 20,
-      "step": 5,
-      "jumps": [
-       [
-        10,
-        15,
-        "+ 5"
-       ],
-       [
-        15,
-        10,
-        "?",
-        "b"
-       ]
-      ],
-      "pts": [
-       [
-        10
-       ]
-      ]
-     }
-    ],
-    [
-     "So write what you do to 15 to get back to 10.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 20,
-       "step": 5,
-       "jumps": [
-        [
-         10,
-         15,
-         "+ 5"
-        ],
-        [
-         15,
-         10,
-         "?",
-         "b"
-        ]
-       ],
-       "pts": [
-        [
-         10
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 + 5 = 15",
-        "15 ? = 10"
-       ]
-      }
-     ]
-    ]
+    ["Start at 10. Jump + 5. You land on 15.", {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"]], "pts": [[10]]}],
+    ["Now go back to 10. Draw the jump back.", {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}],
+    ["So write what you do to 15 to get back to 10.", [{"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}, {"k": "eq", "rows": ["10 + 5 = 15", "15 ? = 10"]}]]
    ]
   }
  },
@@ -427,70 +380,9 @@
   "pic": {
    "fp": "9ivmp2",
    "see": [
-    [
-     "Draw one bar for 80.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          80,
-          "",
-          "w"
-         ]
-        ],
-        "top": "80"
-       }
-      ]
-     }
-    ],
-    [
-     "The bottom number of 1/4 is 4. Cut the bar into 4 equal parts. Color 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         20,
-         ""
-        ],
-        "shade": 1,
-        "top": "80"
-       }
-      ]
-     }
-    ],
-    [
-     "So share 80 into the 4 equal parts. Write how much is in 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         20,
-         [
-          "?",
-          "",
-          "",
-          ""
-         ]
-        ],
-        "shade": 1,
-        "top": "80",
-        "under": [
-         [
-          0,
-          0,
-          "1/4"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw one bar for 80.", {"k": "bar", "rows": [{"parts": [[80, "", "w"]], "top": "80"}]}],
+    ["The bottom number of 1/4 is 4. Cut the bar into 4 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ""], "shade": 1, "top": "80"}]}],
+    ["So share 80 into the 4 equal parts. Write how much is in 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ["?", "", "", ""]], "shade": 1, "top": "80", "under": [[0, 0, "1/4"]]}]}]
    ]
   }
  },
@@ -513,236 +405,17 @@
   "pic": {
    "fp": "107bsi7",
    "make": [
-    [
-     "x is 4: put 4 counters in each cup. 2x + 1: fill 2 cups. Add 1 more. Are there 9?",
-     {
-      "k": "grp",
-      "n": 2,
-      "left": 1,
-      "each": 4
-     }
-    ],
-    [
-     "3x − 2: fill 3 cups. Take 2 counters out. Count the counters. Are there 10?",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": [
-       4,
-       4,
-       2
-      ]
-     }
-    ],
-    [
-     "5x + 4: fill 5 cups. Add 4 more counters. Count. Are there 20?",
-     {
-      "k": "grp",
-      "n": 5,
-      "left": 4,
-      "each": 4
-     }
-    ],
-    [
-     "4x − 6: fill 4 cups. Take 6 counters out. Count. Are there 10?",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": [
-       4,
-       4,
-       2,
-       0
-      ]
-     }
-    ]
+    ["x is 4: put 4 counters in each cup. 2x + 1: fill 2 cups. Add 1 more. Are there 9?", {"k": "grp", "n": 2, "left": 1, "each": 4}],
+    ["3x − 2: fill 3 cups. Take 2 counters out. Count the counters. Are there 10?", {"k": "grp", "n": 3, "each": [4, 4, 2]}],
+    ["5x + 4: fill 5 cups. Add 4 more counters. Count. Are there 20?", {"k": "grp", "n": 5, "left": 4, "each": 4}],
+    ["4x − 6: fill 4 cups. Take 6 counters out. Count. Are there 10?", {"k": "grp", "n": 4, "each": [4, 4, 2, 0]}]
    ],
    "see": [
-    [
-     "Write 4 for x. Draw 2x + 1: two 4s and 1. Is it as long as 9?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          1,
-          "1",
-          "g"
-         ]
-        ],
-        "lab": "2x + 1"
-       },
-       {
-        "parts": [
-         [
-          9,
-          "9",
-          "w"
-         ]
-        ],
-        "lab": "9"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 3x − 2: three 4s, then cross out 2. Is the part left as long as 10?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          2,
-          "2"
-         ],
-         [
-          2,
-          "2",
-          "w",
-          "x"
-         ]
-        ],
-        "lab": "3x − 2"
-       },
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "w"
-         ]
-        ],
-        "lab": "10"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 5x + 4: five 4s and 4 more. Is it as long as 20?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4",
-          "g"
-         ]
-        ],
-        "lab": "5x + 4"
-       },
-       {
-        "parts": [
-         [
-          20,
-          "20",
-          "w"
-         ]
-        ],
-        "lab": "20"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 4x − 6: four 4s, then cross out 6. Is the part left as long as 10?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4,
-          "4"
-         ],
-         [
-          4,
-          "4"
-         ],
-         [
-          2,
-          "2"
-         ],
-         [
-          2,
-          "2",
-          "w",
-          "x"
-         ],
-         [
-          4,
-          "4",
-          "w",
-          "x"
-         ]
-        ],
-        "lab": "4x − 6"
-       },
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "w"
-         ]
-        ],
-        "lab": "10"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every equation that is true when x = 4.",
-     {
-      "k": "cards",
-      "items": [
-       "2x + 1 = 9",
-       "3x − 2 = 10",
-       "5x + 4 = 20",
-       "4x − 6 = 10"
-      ],
-      "w": 2
-     }
-    ]
+    ["Write 4 for x. Draw 2x + 1: two 4s and 1. Is it as long as 9?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [1, "1", "g"]], "lab": "2x + 1"}, {"parts": [[9, "9", "w"]], "lab": "9"}]}],
+    ["Draw 3x − 2: three 4s, then cross out 2. Is the part left as long as 10?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [2, "2"], [2, "2", "w", "x"]], "lab": "3x − 2"}, {"parts": [[10, "10", "w"]], "lab": "10"}]}],
+    ["Draw 5x + 4: five 4s and 4 more. Is it as long as 20?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [4, "4"], [4, "4"], [4, "4", "g"]], "lab": "5x + 4"}, {"parts": [[20, "20", "w"]], "lab": "20"}]}],
+    ["Draw 4x − 6: four 4s, then cross out 6. Is the part left as long as 10?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [2, "2"], [2, "2", "w", "x"], [4, "4", "w", "x"]], "lab": "4x − 6"}, {"parts": [[10, "10", "w"]], "lab": "10"}]}],
+    ["So circle every equation that is true when x = 4.", {"k": "cards", "items": ["2x + 1 = 9", "3x − 2 = 10", "5x + 4 = 20", "4x − 6 = 10"], "w": 2}]
    ]
   }
  },
@@ -764,163 +437,16 @@
   "pic": {
    "fp": "15yhqhp",
    "make": [
-    [
-     "Joud gets 15. Put out 15 counters.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 5,
-      "top": "15"
-     }
-    ],
-    [
-     "Undo the last thing Joud did. Joud added 3. Take 3 counters away.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 5,
-      "xo": 3,
-      "top": "15 − 3"
-     }
-    ],
-    [
-     "Undo the doubling. Share the 12 counters that are left into 2 equal cups. How many are in each cup?",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": "?",
-      "names": "n",
-      "each": 1
-     }
-    ]
+    ["Joud gets 15. Put out 15 counters.", {"k": "arr", "r": 3, "c": 5, "top": "15"}],
+    ["Undo the last thing Joud did. Joud added 3. Take 3 counters away.", {"k": "arr", "r": 3, "c": 5, "xo": 3, "top": "15 − 3"}],
+    ["Undo the doubling. Share the 12 counters that are left into 2 equal cups. How many are in each cup?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": "n", "each": 1}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle doubles, adds 3 and gets 15.",
-     {
-      "k": "story",
-      "nums": [
-       "doubles",
-       "adds 3",
-       "gets 15"
-      ],
-      "q": "What number did Joud think of?"
-     }
-    ],
-    [
-     "One box is n. Double it: 2 boxes. Then add a box of 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "n"
-         ],
-         [
-          6,
-          "n"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Joud gets 15. All the boxes together make 15. Write this as an equation.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "n"
-         ],
-         [
-          6,
-          "n"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "top": "15"
-       }
-      ]
-     }
-    ],
-    [
-     "Take the 3 away: 15 − 3 = 12. The 2 boxes of n make 12.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "n"
-         ],
-         [
-          6,
-          "n"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "top": "15",
-        "under": [
-         [
-          0,
-          1,
-          "12"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So share 12 into 2 equal boxes. Write how much n is.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           6,
-           "n"
-          ],
-          [
-           6,
-           "n"
-          ]
-         ],
-         "top": "12"
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "n = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle doubles, adds 3 and gets 15.", {"k": "story", "nums": ["doubles", "adds 3", "gets 15"], "q": "What number did Joud think of?"}],
+    ["One box is n. Double it: 2 boxes. Then add a box of 3.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]]}]}],
+    ["Joud gets 15. All the boxes together make 15. Write this as an equation.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]], "top": "15"}]}],
+    ["Take the 3 away: 15 − 3 = 12. The 2 boxes of n make 12.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]], "top": "15", "under": [[0, 1, "12"]]}]}],
+    ["So share 12 into 2 equal boxes. Write how much n is.", [{"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"]], "top": "12"}]}, {"k": "eq", "rows": ["n = ?"]}]]
    ]
   }
  },
@@ -942,195 +468,51 @@
   "pic": {
    "fp": "ao2831",
    "make": [
-    [
-     "Take 25 cubes. They are the 2 ages together.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 5,
-      "as": "cube",
-      "top": "25"
-     }
-    ],
-    [
-     "Badr is 3 years older. Put 3 cubes to one side. 22 cubes are left.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 5,
-      "as": "cube",
-      "top": "25 − 3",
-      "xo": 3
-     }
-    ],
-    [
-     "Share the 22 cubes into 2 equal towers. How many cubes are in each tower?",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": "?",
-      "names": [
-       "Ahmed",
-       "Badr"
-      ],
-      "each": 1
-     }
-    ],
-    [
-     "Put the 3 cubes back on Badr's tower. Count the cubes in each tower.",
-     {
-      "k": "grp",
-      "n": 2,
-      "as": "txt",
-      "t": [
-       "?",
-       "? + 3"
-      ],
-      "names": [
-       "Ahmed",
-       "Badr"
-      ],
-      "ring": [
-       1
-      ],
-      "each": 1
-     }
-    ]
+    ["Take 25 cubes. They are the 2 ages together.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25"}],
+    ["Badr is 3 years older. Put 3 cubes to one side. 22 cubes are left.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25 − 3", "xo": 3}],
+    ["Share the 22 cubes into 2 equal towers. How many cubes are in each tower?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": ["Ahmed", "Badr"], "each": 1}],
+    ["Put the 3 cubes back on Badr's tower. Count the cubes in each tower.", {"k": "grp", "n": 2, "as": "txt", "t": ["?", "? + 3"], "names": ["Ahmed", "Badr"], "ring": [1], "each": 1}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3 years older and 25.",
-     {
-      "k": "story",
-      "nums": [
-       "3 years older",
-       "25"
-      ],
-      "q": "How old is each?"
-     }
-    ],
-    [
-     "Draw y for Ahmed. Draw Badr's bar 3 longer.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          11,
-          "y"
-         ]
-        ],
-        "lab": "Ahmed"
-       },
-       {
-        "parts": [
-         [
-          11,
-          "y"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "lab": "Badr"
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 2 bars end to end. Together they make 25.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          11,
-          "y"
-         ],
-         [
-          11,
-          "y"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "top": "25"
-       }
-      ]
-     }
-    ],
-    [
-     "Take away the extra 3: 25 − 3 = 22. The 2 equal parts make 22.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          11,
-          "y"
-         ],
-         [
-          11,
-          "y"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "top": "25",
-        "under": [
-         [
-          0,
-          1,
-          "22"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So share 22 into 2 equal parts for Ahmed. Then add 3 for Badr.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          11,
-          "?"
-         ]
-        ],
-        "lab": "Ahmed"
-       },
-       {
-        "parts": [
-         [
-          11,
-          "?"
-         ],
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ],
-        "lab": "Badr"
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 3 years older and 25.", {"k": "story", "nums": ["3 years older", "25"], "q": "How old is each?"}],
+    ["Draw y for Ahmed. Draw Badr's bar 3 longer.", {"k": "bar", "rows": [{"parts": [[11, "y"]], "lab": "Ahmed"}, {"parts": [[11, "y"], [3, "3", "g"]], "lab": "Badr"}]}],
+    ["Put the 2 bars end to end. Together they make 25.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25"}]}],
+    ["Take away the extra 3: 25 − 3 = 22. The 2 equal parts make 22.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25", "under": [[0, 1, "22"]]}]}],
+    ["So share 22 into 2 equal parts for Ahmed. Then add 3 for Badr.", {"k": "bar", "rows": [{"parts": [[11, "?"]], "lab": "Ahmed"}, {"parts": [[11, "?"], [3, "3", "g"]], "lab": "Badr"}]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: x, and the area of the rectangle.",
+  "steps": [
+   "The 2 short sides: 5 + 5 = 10.",
+   "The 2 long sides: 40 − 10 = 30.",
+   "1 long side: 30 ÷ 2 = 15, and 2x + 1 = 15.",
+   "15 − 1 = 14. This is 2x. x is half of it.",
+   "So 14 ÷ 2 = 7 and 15 × 5 = 75. x = 7 and the area is 75 cm²."
+  ],
+  "why": "The perimeter is all 4 sides. Take away the sides we know to find the long sides.",
+  "say": [
+   "Take away the short sides.",
+   "Half of 30 is 15.",
+   "Find x, then the area."
+  ],
+  "answer": "x = 7. The area is 75 cm².",
+  "pic": {
+   "fp": "4wapff",
+   "make": [
+    ["Put a string round the rectangle. The string is 40 cm long. Each short side is 5 cm.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"], ["t", 286, 125, "string: 40 cm", "r", 28]]}],
+    ["Open the string. Cross out the 2 short sides. 40 − 5 − 5 = ?", {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [5, "5", "g", "x"], [15, "2x + 1", "o"], [5, "5", "g", "x"]], "top": "40 cm"}]}],
+    ["40 − 5 − 5 = 30. Fold the 30 cm string in half. How long is 1 half?", {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"]], "top": "30 cm"}]}],
+    ["1 half is 15 cm. It is 1 long side: x, x and 1 more. What is x?", {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The red line all around it is 40 cm. The long side is 2x + 1.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]]}],
+    ["Put the 4 sides in 1 bar. First the 2 short sides: 5 + 5 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}]],
+    ["5 + 5 = 10. The other part is the 2 long sides. 40 − 10 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "?"], [2, 3, "10"]]}]}]],
+    ["40 − 10 = 30. 1 long side is half of 30. 30 ÷ 2 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}]],
+    ["30 ÷ 2 = 15. The long side is x, x and 1. Take the 1 away. 15 − 1 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}]],
+    ["So 2x is 14. Find x. Then multiply 15 by 5 to find the area.", [{"k": "own", "marks": [["t", 286, 125, "area = ?", "r", 34]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}]]
    ]
   }
  }

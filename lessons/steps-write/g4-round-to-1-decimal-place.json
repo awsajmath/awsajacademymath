@@ -121,111 +121,15 @@
   "pic": {
    "fp": "1t7e0kp",
    "make": [
-    [
-     "Put a paper strip on the table from 34.00 to 34.10. Make 10 equal steps.",
-     {
-      "k": "line",
-      "lo": 34.0,
-      "hi": 34.1,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Put a counter on 34.04. Put a pencil halfway.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        34.04,
-        "34.04"
-       ]
-      ],
-      "half": 34.05
-     }
-    ],
-    [
-     "Count the steps from the counter to each end. Which end is nearer?",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        34.04,
-        34,
-        "4 steps",
-        "b"
-       ],
-       [
-        34.04,
-        34.1,
-        "6 steps",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["Put a paper strip on the table from 34.00 to 34.10. Make 10 equal steps.", {"k": "line", "lo": 34.0, "hi": 34.1, "step": 0.01, "lab": "ends", "fmt": "d2"}],
+    ["Put a counter on 34.04. Put a pencil halfway.", {"+": 1, "pts": [[34.04, "34.04"]], "half": 34.05}],
+    ["Count the steps from the counter to each end. Which end is nearer?", {"+": 1, "jumps": [[34.04, 34, "4 steps", "b"], [34.04, 34.1, "6 steps", "b"]]}]
    ],
    "see": [
-    [
-     "1 decimal place means: write a digit in the tenths column. Find the tenths in 34.04.",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "hl": [
-       "t"
-      ],
-      "rows": [
-       "34.04"
-      ]
-     }
-    ],
-    [
-     "34.04 is between 34.00 and 34.10. Mark halfway: 34.05.",
-     {
-      "k": "line",
-      "lo": 34.0,
-      "hi": 34.1,
-      "step": 0.01,
-      "lab": [
-       34.0,
-       34.05,
-       34.1
-      ],
-      "half": 34.05,
-      "fmt": "d2",
-      "pts": [
-       [
-        34.04,
-        "34.04"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at Luay's answer, 34. Is there a digit in the tenths column?",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "hl": [
-       "t"
-      ],
-      "rows": [
-       "34.04",
-       "34"
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Check that the rounded number shows its tenths digit.",
-     {
-      "+": 1,
-      "rows": [
-       "34.04",
-       "34"
-      ]
-     }
-    ]
+    ["1 decimal place means: write a digit in the tenths column. Find the tenths in 34.04.", {"k": "pv", "cols": "T O . t h", "hl": ["t"], "rows": ["34.04"]}],
+    ["34.04 is between 34.00 and 34.10. Mark halfway: 34.05.", {"k": "line", "lo": 34.0, "hi": 34.1, "step": 0.01, "lab": [34.0, 34.05, 34.1], "half": 34.05, "fmt": "d2", "pts": [[34.04, "34.04"]]}],
+    ["Look at Luay's answer, 34. Is there a digit in the tenths column?", {"k": "pv", "cols": "T O . t h", "hl": ["t"], "rows": ["34.04", "34"]}],
+    ["So circle True or False. Check that the rounded number shows its tenths digit.", {"+": 1, "rows": ["34.04", "34"]}]
    ]
   }
  },
@@ -316,209 +220,16 @@
   "pic": {
    "fp": "m5esne",
    "make": [
-    [
-     "Make a paper strip from 2.40 to 2.60. Each small step is 1 hundredth.",
-     {
-      "k": "line",
-      "lo": 2.4,
-      "hi": 2.6,
-      "step": 0.01,
-      "lab": [
-       2.4,
-       2.5,
-       2.6
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Put a pencil on each halfway mark: 2.45 and 2.55.",
-     {
-      "+": 1,
-      "lab": [
-       2.4,
-       2.45,
-       2.5,
-       2.55,
-       2.6
-      ],
-      "pts": [
-       [
-        2.45,
-        "halfway",
-        "o"
-       ],
-       [
-        2.55,
-        "halfway",
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put a counter on each number, a to d. Move it to the nearest tenth. From halfway, move up.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        2.45,
-        "a"
-       ],
-       [
-        2.54,
-        "b"
-       ],
-       [
-        2.56,
-        "c"
-       ],
-       [
-        2.49,
-        "d"
-       ]
-      ]
-     }
-    ]
+    ["Make a paper strip from 2.40 to 2.60. Each small step is 1 hundredth.", {"k": "line", "lo": 2.4, "hi": 2.6, "step": 0.01, "lab": [2.4, 2.5, 2.6], "fmt": "d2"}],
+    ["Put a pencil on each halfway mark: 2.45 and 2.55.", {"+": 1, "lab": [2.4, 2.45, 2.5, 2.55, 2.6], "pts": [[2.45, "halfway", "o"], [2.55, "halfway", "o"]]}],
+    ["Put a counter on each number, a to d. Move it to the nearest tenth. From halfway, move up.", {"+": 1, "pts": [[2.45, "a"], [2.54, "b"], [2.56, "c"], [2.49, "d"]]}]
    ],
    "see": [
-    [
-     "Draw a line with 3 tenths on it: 2.4, 2.5 and 2.6.",
-     {
-      "k": "line",
-      "lo": 2.4,
-      "hi": 2.6,
-      "step": 0.01,
-      "lab": [
-       2.4,
-       2.5,
-       2.6
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "2.45 is halfway from 2.4 to 2.5. 2.55 is halfway from 2.5 to 2.6. Halfway rounds up.",
-     {
-      "+": 1,
-      "lab": [
-       2.4,
-       2.45,
-       2.5,
-       2.55,
-       2.6
-      ],
-      "pts": [
-       [
-        2.45,
-        "a) 2.45"
-       ],
-       [
-        2.55,
-        "2.55"
-       ]
-      ],
-      "jumps": [
-       [
-        2.45,
-        2.5,
-        "up",
-        "b"
-       ],
-       [
-        2.55,
-        2.6,
-        "up",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 2.49 and 2.54. Count the steps to the nearest tenth.",
-     {
-      "k": "line",
-      "lo": 2.4,
-      "hi": 2.6,
-      "step": 0.01,
-      "lab": [
-       2.4,
-       2.45,
-       2.5,
-       2.55,
-       2.6
-      ],
-      "fmt": "d2",
-      "pts": [
-       [
-        2.49,
-        "d) 2.49"
-       ],
-       [
-        2.54,
-        "b) 2.54"
-       ]
-      ],
-      "jumps": [
-       [
-        2.49,
-        2.5,
-        "1",
-        "b"
-       ],
-       [
-        2.54,
-        2.5,
-        "4 steps",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 2.56. It is after halfway. Count the steps to the nearest tenth.",
-     {
-      "k": "line",
-      "lo": 2.4,
-      "hi": 2.6,
-      "step": 0.01,
-      "lab": [
-       2.4,
-       2.45,
-       2.5,
-       2.55,
-       2.6
-      ],
-      "fmt": "d2",
-      "pts": [
-       [
-        2.56,
-        "c) 2.56"
-       ]
-      ],
-      "jumps": [
-       [
-        2.56,
-        2.6,
-        "4 steps",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that rounds to 2.5.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 2.45",
-       "b) 2.54",
-       "c) 2.56",
-       "d) 2.49"
-      ],
-      "w": 4
-     }
-    ]
+    ["Draw a line with 3 tenths on it: 2.4, 2.5 and 2.6.", {"k": "line", "lo": 2.4, "hi": 2.6, "step": 0.01, "lab": [2.4, 2.5, 2.6], "fmt": "d2"}],
+    ["2.45 is halfway from 2.4 to 2.5. 2.55 is halfway from 2.5 to 2.6. Halfway rounds up.", {"+": 1, "lab": [2.4, 2.45, 2.5, 2.55, 2.6], "pts": [[2.45, "a) 2.45"], [2.55, "2.55"]], "jumps": [[2.45, 2.5, "up", "b"], [2.55, 2.6, "up", "b"]]}],
+    ["Mark 2.49 and 2.54. Count the steps to the nearest tenth.", {"k": "line", "lo": 2.4, "hi": 2.6, "step": 0.01, "lab": [2.4, 2.45, 2.5, 2.55, 2.6], "fmt": "d2", "pts": [[2.49, "d) 2.49"], [2.54, "b) 2.54"]], "jumps": [[2.49, 2.5, "1", "b"], [2.54, 2.5, "4 steps", "b"]]}],
+    ["Mark 2.56. It is after halfway. Count the steps to the nearest tenth.", {"k": "line", "lo": 2.4, "hi": 2.6, "step": 0.01, "lab": [2.4, 2.45, 2.5, 2.55, 2.6], "fmt": "d2", "pts": [[2.56, "c) 2.56"]], "jumps": [[2.56, 2.6, "4 steps", "b"]]}],
+    ["So circle every number that rounds to 2.5.", {"k": "cards", "items": ["a) 2.45", "b) 2.54", "c) 2.56", "d) 2.49"], "w": 4}]
    ]
   }
  },
@@ -572,184 +283,16 @@
   "pic": {
    "fp": "qx5utd",
    "make": [
-    [
-     "Make a paper strip from 4.20 to 4.40. Each small step is 1 hundredth. Find 4.30.",
-     {
-      "k": "line",
-      "lo": 4.2,
-      "hi": 4.4,
-      "step": 0.01,
-      "lab": [
-       4.2,
-       4.3,
-       4.4
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Fold the strip halfway between 4.20 and 4.30. Put a counter there.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        4.25,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fold halfway between 4.30 and 4.40. Put a pencil there. Is it too far?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        4.25,
-        "?"
-       ],
-       [
-        4.35,
-        "pencil",
-        "o"
-       ]
-      ]
-     }
-    ]
+    ["Make a paper strip from 4.20 to 4.40. Each small step is 1 hundredth. Find 4.30.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2"}],
+    ["Fold the strip halfway between 4.20 and 4.30. Put a counter there.", {"+": 1, "pts": [[4.25, "?"]]}],
+    ["Fold halfway between 4.30 and 4.40. Put a pencil there. Is it too far?", {"+": 1, "pts": [[4.25, "?"], [4.35, "pencil", "o"]]}]
    ],
    "see": [
-    [
-     "The number rounds to 4.3. It can be a little below 4.3 or a little above.",
-     {
-      "k": "line",
-      "lo": 4.2,
-      "hi": 4.4,
-      "step": 0.01,
-      "lab": [
-       4.2,
-       4.3,
-       4.4
-      ],
-      "fmt": "d2",
-      "ring": [
-       4.3
-      ]
-     }
-    ],
-    [
-     "Smallest: go halfway from 4.2 to 4.3, 5 steps. Halfway rounds up to 4.3.",
-     {
-      "k": "line",
-      "lo": 4.2,
-      "hi": 4.3,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2",
-      "ask": [
-       4.25
-      ],
-      "jumps": [
-       [
-        4.2,
-        4.25,
-        "5 steps"
-       ],
-       [
-        4.25,
-        4.3,
-        "rounds up"
-       ]
-      ]
-     }
-    ],
-    [
-     "Largest: halfway from 4.3 to 4.4 is 4.35. It rounds up to 4.4. That is too far.",
-     {
-      "k": "line",
-      "lo": 4.3,
-      "hi": 4.4,
-      "step": 0.01,
-      "lab": [
-       4.3,
-       4.35,
-       4.4
-      ],
-      "fmt": "d2",
-      "jumps": [
-       [
-        4.35,
-        4.4,
-        "rounds up"
-       ]
-      ],
-      "pts": [
-       [
-        4.35,
-        null,
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Go 1 hundredth back from 4.35. That number is before halfway.",
-     {
-      "k": "line",
-      "lo": 4.3,
-      "hi": 4.35,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2",
-      "ask": [
-       4.34
-      ],
-      "jumps": [
-       [
-        4.35,
-        4.34,
-        "1 back"
-       ]
-      ],
-      "pts": [
-       [
-        4.35,
-        null,
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the smallest and the largest number.",
-     {
-      "k": "line",
-      "lo": 4.2,
-      "hi": 4.4,
-      "step": 0.01,
-      "lab": [
-       4.2,
-       4.3,
-       4.4
-      ],
-      "fmt": "d2",
-      "shade": [
-       [
-        4.25,
-        4.34
-       ]
-      ],
-      "pts": [
-       [
-        4.25,
-        "?"
-       ],
-       [
-        4.34,
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["The number rounds to 4.3. It can be a little below 4.3 or a little above.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2", "ring": [4.3]}],
+    ["Smallest: go halfway from 4.2 to 4.3, 5 steps. Halfway rounds up to 4.3.", {"k": "line", "lo": 4.2, "hi": 4.3, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [4.25], "jumps": [[4.2, 4.25, "5 steps"], [4.25, 4.3, "rounds up"]]}],
+    ["Largest: halfway from 4.3 to 4.4 is 4.35. It rounds up to 4.4. That is too far.", {"k": "line", "lo": 4.3, "hi": 4.4, "step": 0.01, "lab": [4.3, 4.35, 4.4], "fmt": "d2", "jumps": [[4.35, 4.4, "rounds up"]], "pts": [[4.35, null, "o"]]}],
+    ["Go 1 hundredth back from 4.35. That number is before halfway.", {"k": "line", "lo": 4.3, "hi": 4.35, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [4.34], "jumps": [[4.35, 4.34, "1 back"]], "pts": [[4.35, null, "o"]]}],
+    ["So write the smallest and the largest number.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2", "shade": [[4.25, 4.34]], "pts": [[4.25, "?"], [4.34, "?"]]}]
    ]
   }
  },
@@ -771,131 +314,15 @@
   "pic": {
    "fp": "18k2kkc",
    "make": [
-    [
-     "Put a paper strip on the table from 9.90 to 10.00. Make 10 equal steps.",
-     {
-      "k": "line",
-      "lo": 9.9,
-      "hi": 10.0,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Put a counter on 9.96. Put a pencil halfway.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        9.96,
-        "9.96"
-       ]
-      ],
-      "half": 9.95
-     }
-    ],
-    [
-     "Count the steps from the counter to each end. Which end is nearer?",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        9.96,
-        9.9,
-        "6 steps",
-        "b"
-       ],
-       [
-        9.96,
-        10,
-        "4 steps",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["Put a paper strip on the table from 9.90 to 10.00. Make 10 equal steps.", {"k": "line", "lo": 9.9, "hi": 10.0, "step": 0.01, "lab": "ends", "fmt": "d2"}],
+    ["Put a counter on 9.96. Put a pencil halfway.", {"+": 1, "pts": [[9.96, "9.96"]], "half": 9.95}],
+    ["Count the steps from the counter to each end. Which end is nearer?", {"+": 1, "jumps": [[9.96, 9.9, "6 steps", "b"], [9.96, 10, "4 steps", "b"]]}]
    ],
    "see": [
-    [
-     "Mark 9.96 and Majid's number, 9.10. 9.10 is just after 9. It is far from 9.96.",
-     {
-      "k": "line",
-      "lo": 9,
-      "hi": 10,
-      "step": 0.1,
-      "lab": [
-       9,
-       10
-      ],
-      "fmt": "d1",
-      "pts": [
-       [
-        9.96,
-        "9.96"
-       ],
-       [
-        9.1,
-        "Majid: 9.10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count on in tenths: 9.7, 9.8, 9.9. 9 tenths and 1 more tenth make 1 whole.",
-     {
-      "k": "open",
-      "stops": [
-       "9.7",
-       "9.8",
-       "9.9",
-       "10.0"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 0.1"
-       ],
-       [
-        1,
-        2,
-        "+ 0.1"
-       ],
-       [
-        2,
-        3,
-        "+ 0.1"
-       ]
-      ]
-     }
-    ],
-    [
-     "9.96 is between 9.90 and 10.00. Mark halfway: 9.95.",
-     {
-      "k": "line",
-      "lo": 9.9,
-      "hi": 10.0,
-      "step": 0.01,
-      "lab": [
-       9.9,
-       9.95,
-       10.0
-      ],
-      "half": 9.95,
-      "fmt": "d2",
-      "pts": [
-       [
-        9.96,
-        "9.96"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write which end 9.96 is nearer to.",
-     "="
-    ]
+    ["Mark 9.96 and Majid's number, 9.10. 9.10 is just after 9. It is far from 9.96.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": [9, 10], "fmt": "d1", "pts": [[9.96, "9.96"], [9.1, "Majid: 9.10"]]}],
+    ["Count on in tenths: 9.7, 9.8, 9.9. 9 tenths and 1 more tenth make 1 whole.", {"k": "open", "stops": ["9.7", "9.8", "9.9", "10.0"], "jumps": [[0, 1, "+ 0.1"], [1, 2, "+ 0.1"], [2, 3, "+ 0.1"]]}],
+    ["9.96 is between 9.90 and 10.00. Mark halfway: 9.95.", {"k": "line", "lo": 9.9, "hi": 10.0, "step": 0.01, "lab": [9.9, 9.95, 10.0], "half": 9.95, "fmt": "d2", "pts": [[9.96, "9.96"]]}],
+    ["So circle True or False. Write which end 9.96 is nearer to.", "="]
    ]
   }
  },
@@ -1006,178 +433,15 @@
   "pic": {
    "fp": "fqpymg",
    "make": [
-    [
-     "Make a paper strip from 6.10 to 6.30. Each small step is 1 hundredth.",
-     {
-      "k": "line",
-      "lo": 6.1,
-      "hi": 6.3,
-      "step": 0.01,
-      "lab": [
-       6.1,
-       6.2,
-       6.3
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Put a pencil on each halfway mark: 6.15 and 6.25.",
-     {
-      "+": 1,
-      "lab": [
-       6.1,
-       6.15,
-       6.2,
-       6.25,
-       6.3
-      ],
-      "pts": [
-       [
-        6.15,
-        "halfway",
-        "o"
-       ],
-       [
-        6.25,
-        "halfway",
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put a counter on each number, a to d. Move it to the nearest tenth. From halfway, move up.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        6.15,
-        "a"
-       ],
-       [
-        6.24,
-        "b"
-       ],
-       [
-        6.25,
-        "c"
-       ],
-       [
-        6.19,
-        "d"
-       ]
-      ]
-     }
-    ]
+    ["Make a paper strip from 6.10 to 6.30. Each small step is 1 hundredth.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.2, 6.3], "fmt": "d2"}],
+    ["Put a pencil on each halfway mark: 6.15 and 6.25.", {"+": 1, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "pts": [[6.15, "halfway", "o"], [6.25, "halfway", "o"]]}],
+    ["Put a counter on each number, a to d. Move it to the nearest tenth. From halfway, move up.", {"+": 1, "pts": [[6.15, "a"], [6.24, "b"], [6.25, "c"], [6.19, "d"]]}]
    ],
    "see": [
-    [
-     "Draw a line with 3 tenths on it: 6.1, 6.2 and 6.3.",
-     {
-      "k": "line",
-      "lo": 6.1,
-      "hi": 6.3,
-      "step": 0.01,
-      "lab": [
-       6.1,
-       6.2,
-       6.3
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "6.15 is halfway from 6.1 to 6.2. 6.25 is halfway from 6.2 to 6.3. Halfway rounds up.",
-     {
-      "+": 1,
-      "lab": [
-       6.1,
-       6.15,
-       6.2,
-       6.25,
-       6.3
-      ],
-      "pts": [
-       [
-        6.15,
-        "a) 6.15"
-       ],
-       [
-        6.25,
-        "c) 6.25"
-       ]
-      ],
-      "jumps": [
-       [
-        6.15,
-        6.2,
-        "up",
-        "b"
-       ],
-       [
-        6.25,
-        6.3,
-        "up",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 6.19 and 6.24. Count the steps to the nearest tenth.",
-     {
-      "k": "line",
-      "lo": 6.1,
-      "hi": 6.3,
-      "step": 0.01,
-      "lab": [
-       6.1,
-       6.15,
-       6.2,
-       6.25,
-       6.3
-      ],
-      "fmt": "d2",
-      "pts": [
-       [
-        6.19,
-        "d) 6.19"
-       ],
-       [
-        6.24,
-        "b) 6.24"
-       ]
-      ],
-      "jumps": [
-       [
-        6.19,
-        6.2,
-        "1",
-        "b"
-       ],
-       [
-        6.24,
-        6.2,
-        "4 steps",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that rounds to 6.2.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 6.15",
-       "b) 6.24",
-       "c) 6.25",
-       "d) 6.19"
-      ],
-      "w": 4
-     }
-    ]
+    ["Draw a line with 3 tenths on it: 6.1, 6.2 and 6.3.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.2, 6.3], "fmt": "d2"}],
+    ["6.15 is halfway from 6.1 to 6.2. 6.25 is halfway from 6.2 to 6.3. Halfway rounds up.", {"+": 1, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "pts": [[6.15, "a) 6.15"], [6.25, "c) 6.25"]], "jumps": [[6.15, 6.2, "up", "b"], [6.25, 6.3, "up", "b"]]}],
+    ["Mark 6.19 and 6.24. Count the steps to the nearest tenth.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "fmt": "d2", "pts": [[6.19, "d) 6.19"], [6.24, "b) 6.24"]], "jumps": [[6.19, 6.2, "1", "b"], [6.24, 6.2, "4 steps", "b"]]}],
+    ["So circle every number that rounds to 6.2.", {"k": "cards", "items": ["a) 6.15", "b) 6.24", "c) 6.25", "d) 6.19"], "w": 4}]
    ]
   }
  },
@@ -1198,184 +462,16 @@
   "pic": {
    "fp": "15vsegc",
    "make": [
-    [
-     "Make a paper strip from 7.90 to 8.10. Each small step is 1 hundredth. Find 8.00.",
-     {
-      "k": "line",
-      "lo": 7.9,
-      "hi": 8.1,
-      "step": 0.01,
-      "lab": [
-       7.9,
-       8.0,
-       8.1
-      ],
-      "fmt": "d2"
-     }
-    ],
-    [
-     "Fold the strip halfway between 7.90 and 8.00. Put a counter there.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        7.95,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fold halfway between 8.00 and 8.10. Put a pencil there. Is it too far?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        7.95,
-        "?"
-       ],
-       [
-        8.05,
-        "pencil",
-        "o"
-       ]
-      ]
-     }
-    ]
+    ["Make a paper strip from 7.90 to 8.10. Each small step is 1 hundredth. Find 8.00.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2"}],
+    ["Fold the strip halfway between 7.90 and 8.00. Put a counter there.", {"+": 1, "pts": [[7.95, "?"]]}],
+    ["Fold halfway between 8.00 and 8.10. Put a pencil there. Is it too far?", {"+": 1, "pts": [[7.95, "?"], [8.05, "pencil", "o"]]}]
    ],
    "see": [
-    [
-     "The number rounds to 8.0. It can be a little below 8.0 or a little above.",
-     {
-      "k": "line",
-      "lo": 7.9,
-      "hi": 8.1,
-      "step": 0.01,
-      "lab": [
-       7.9,
-       8.0,
-       8.1
-      ],
-      "fmt": "d2",
-      "ring": [
-       8.0
-      ]
-     }
-    ],
-    [
-     "Smallest: go halfway from 7.9 to 8.0, 5 steps. Halfway rounds up to 8.0.",
-     {
-      "k": "line",
-      "lo": 7.9,
-      "hi": 8.0,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2",
-      "ask": [
-       7.95
-      ],
-      "jumps": [
-       [
-        7.9,
-        7.95,
-        "5 steps"
-       ],
-       [
-        7.95,
-        8.0,
-        "rounds up"
-       ]
-      ]
-     }
-    ],
-    [
-     "Largest: halfway from 8.0 to 8.1 is 8.05. It rounds up to 8.1. That is too far.",
-     {
-      "k": "line",
-      "lo": 8.0,
-      "hi": 8.1,
-      "step": 0.01,
-      "lab": [
-       8.0,
-       8.05,
-       8.1
-      ],
-      "fmt": "d2",
-      "jumps": [
-       [
-        8.05,
-        8.1,
-        "rounds up"
-       ]
-      ],
-      "pts": [
-       [
-        8.05,
-        null,
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Go 1 hundredth back from 8.05. That number is before halfway.",
-     {
-      "k": "line",
-      "lo": 8.0,
-      "hi": 8.05,
-      "step": 0.01,
-      "lab": "ends",
-      "fmt": "d2",
-      "ask": [
-       8.04
-      ],
-      "jumps": [
-       [
-        8.05,
-        8.04,
-        "1 back"
-       ]
-      ],
-      "pts": [
-       [
-        8.05,
-        null,
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the smallest and the largest number.",
-     {
-      "k": "line",
-      "lo": 7.9,
-      "hi": 8.1,
-      "step": 0.01,
-      "lab": [
-       7.9,
-       8.0,
-       8.1
-      ],
-      "fmt": "d2",
-      "shade": [
-       [
-        7.95,
-        8.04
-       ]
-      ],
-      "pts": [
-       [
-        7.95,
-        "?"
-       ],
-       [
-        8.04,
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["The number rounds to 8.0. It can be a little below 8.0 or a little above.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2", "ring": [8.0]}],
+    ["Smallest: go halfway from 7.9 to 8.0, 5 steps. Halfway rounds up to 8.0.", {"k": "line", "lo": 7.9, "hi": 8.0, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [7.95], "jumps": [[7.9, 7.95, "5 steps"], [7.95, 8.0, "rounds up"]]}],
+    ["Largest: halfway from 8.0 to 8.1 is 8.05. It rounds up to 8.1. That is too far.", {"k": "line", "lo": 8.0, "hi": 8.1, "step": 0.01, "lab": [8.0, 8.05, 8.1], "fmt": "d2", "jumps": [[8.05, 8.1, "rounds up"]], "pts": [[8.05, null, "o"]]}],
+    ["Go 1 hundredth back from 8.05. That number is before halfway.", {"k": "line", "lo": 8.0, "hi": 8.05, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [8.04], "jumps": [[8.05, 8.04, "1 back"]], "pts": [[8.05, null, "o"]]}],
+    ["So write the smallest and the largest number.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2", "shade": [[7.95, 8.04]], "pts": [[7.95, "?"], [8.04, "?"]]}]
    ]
   }
  },
@@ -1456,38 +552,33 @@
   "pic": {
    "fp": "9wl7sf",
    "see": [
-    [
-     "Write 12.30 and 12.3 in the chart. Look at the hundredths column.",
-     {
-      "k": "pv",
-      "cols": "T O . t h",
-      "hl": [
-       "h"
-      ],
-      "rows": [
-       "12.30",
-       "12.3"
-      ]
-     }
-    ],
-    [
-     "Shade 30 hundredths. Then shade 3 tenths, 3 full columns.",
-     {
-      "k": "sq100",
-      "n": [
-       30,
-       30
-      ],
-      "names": [
-       "30 hundredths",
-       "3 tenths"
-      ]
-     }
-    ],
-    [
-     "So look at the two shaded parts. Are they the same size? Circle Yes or No.",
-     "="
-    ]
+    ["Write 12.30 and 12.3 in the chart. Look at the hundredths column.", {"k": "pv", "cols": "T O . t h", "hl": ["h"], "rows": ["12.30", "12.3"]}],
+    ["Shade 30 hundredths. Then shade 3 tenths, 3 full columns.", {"k": "sq100", "n": [30, 30], "names": ["30 hundredths", "3 tenths"]}],
+    ["So look at the two shaded parts. Are they the same size? Circle Yes or No.", "="]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "From 4.10 to 4.20 there are 10 equal jumps. 1 jump is 0.01.",
+   "The arrow is 5 jumps after 4.10.",
+   "So 4.10 + 0.05 = 4.15. The number is 4.15."
+  ],
+  "why": "10 hundredths make 1 tenth, so each small jump is 1 hundredth.",
+  "say": [
+   "Each jump is 1 hundredth.",
+   "Count 5 jumps from 4.10.",
+   "The arrow is at 4.15."
+  ],
+  "answer": "The number at the arrow is 4.15.",
+  "pic": {
+   "fp": "ajx2pc",
+   "see": [
+    ["Look at the number line. It starts at 4.10 and ends at 4.20.", {"k": "own", "marks": [], "crop": [0, 0, 560, 160]}],
+    ["The space is cut into 10 equal jumps. How much is 1 jump?", {"k": "own", "marks": [["path", "M46.0,46 Q69.4,22 92.8,46", "r"], ["t", 69.4, 16, "?", "r", 16]], "crop": [0, 0, 560, 160]}],
+    ["1 jump is 1 hundredth, 0.01. The first mark is 4.11.", {"k": "own", "marks": [["path", "M46.0,46 Q69.4,22 92.8,46", "r"], ["t", 69.4, 14, "0.01", "r", 16], ["line", 92.8, 82, 92.8, 130, "b"], ["t", 92.8, 145, "4.11", "b", 20]], "crop": [0, 0, 560, 160]}],
+    ["So count on from 4.11 to the arrow. Write the number.", {"k": "own", "marks": [["line", 92.8, 82, 92.8, 130, "b"], ["t", 92.8, 145, "4.11", "b", 20], ["line", 139.6, 82, 139.6, 130, "b"], ["t", 139.6, 145, "4.12", "b", 20], ["t", 280, 103, "?", "r", 18]], "crop": [0, 0, 560, 160]}]
    ]
   }
  }

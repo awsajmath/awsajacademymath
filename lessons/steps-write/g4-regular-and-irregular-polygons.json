@@ -46,7 +46,23 @@
    "and all angles equal.",
    "A is regular. B is irregular."
   ],
-  "answer": "A is regular and B is irregular."
+  "answer": "A is regular and B is irregular.",
+  "pic": {
+   "fp": "1s3si8q",
+   "make": [
+    ["Cut a strip as long as the top side of A. Put it on the other 3 sides. Does it fit?", {"k": "own", "marks": [["line", 14, 10, 124, 10, "r"], ["path", "M124,10 V120 H14 V10", "g"]]}],
+    ["It fits all 4 sides of A. The sides are equal.", {"k": "own", "marks": [["path", "M14,10 L124,10 L124,120 L14,120 Z", "r"]]}],
+    ["Put a paper corner in each angle of A and B. The angles are all right angles.", {"k": "own", "marks": [["path", "M14,120 L50,120 L50,84 L14,84 Z", "g"], ["path", "M184,119.7 L220,119.7 L220,83.7 L184,83.7 Z", "g"]]}],
+    ["Cut a strip as long as the short side of B. Put it on the long side. Does it fit?", {"k": "own", "marks": [["line", 319, 47.7, 319, 119.7, "r"], ["line", 184, 119.7, 319, 119.7, "g"]]}]
+   ],
+   "see": [
+    ["Look at A and B. A regular shape has equal sides and equal angles.", {"k": "own", "marks": []}],
+    ["Look at A. Are all the sides equal? Are all the angles equal?", [{"k": "own", "marks": [["path", "M14,10 L124,10 L124,120 L14,120 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "?", "?", ""]], "first": true}]],
+    ["A has the same mark on 4 sides. It has 4 right angles.", [{"k": "own", "marks": [["path", "M14,10 L124,10 L124,120 L14,120 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""]], "first": true}]],
+    ["Look at B. The angles are right angles. Are 6 cm and 3 cm equal?", [{"k": "own", "marks": [["path", "M184,47.7 L319,47.7 L319,119.7 L184,119.7 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""], ["B", "?", "yes", ""]], "first": true}]],
+    ["So circle the word for each shape. A regular shape needs yes and yes.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "circle"], "rows": [["A", "yes", "yes", "regular or irregular"], ["B", "?", "yes", "regular or irregular"]], "first": true}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: is this rhombus regular or irregular?",
@@ -78,7 +94,23 @@
    "Every angle is 108°.",
    "It is regular."
   ],
-  "answer": "It is regular because all sides are equal and all angles are 108°."
+  "answer": "It is regular because all sides are equal and all angles are 108°.",
+  "pic": {
+   "fp": "10cmed1",
+   "make": [
+    ["Cut a strip as long as the bottom side. Put it on the next side. Does it fit?", {"k": "own", "marks": [["line", 44.7, 174.8, 150.5, 174.8, "r"], ["line", 150.5, 174.8, 183.2, 74.2, "g"]], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["Do it on every side. The strip fits all the sides.", {"k": "own", "marks": [["path", "M44.7,174.8 L150.5,174.8 L183.2,74.2 L97.6,12 L12,74.2 Z", "r"]], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["Put a protractor on 1 angle. Read it.", {"k": "angle", "parts": [[108, "?", "y"]], "prot": true}],
+    ["It is 108°. Check another angle. Is it the same?", {"k": "angle", "angles": [{"parts": [[108, "108°", "y"]], "t": "angle 1"}, {"parts": [[108, "?", "y"]], "t": "angle 2"}]}]
+   ],
+   "see": [
+    ["Look at the pentagon. A regular shape has equal sides and equal angles.", {"k": "own", "marks": [], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["Look at the small marks. The same mark means the same length. How many sides have it?", {"k": "own", "marks": [["path", "M44.7,174.8 L150.5,174.8 L183.2,74.2 L97.6,12 L12,74.2 Z", "r"]], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["5 sides have the same mark.", {"k": "own", "marks": [["t", 97.6, 158, "1", "r", 20], ["t", 155, 117, "2", "r", 20], ["t", 129, 60, "3", "r", 20], ["t", 66, 60, "4", "r", 20], ["t", 40, 117, "5", "r", 20]], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["Now look at the angles. The question says each angle is 108°.", {"k": "own", "marks": [["t", 66, 158, "108°", "b", 17], ["t", 129, 158, "108°", "b", 17], ["t", 152, 86, "108°", "b", 17], ["t", 97.6, 41, "108°", "b", 15], ["t", 43, 86, "108°", "b", 17]], "crop": [-22, -4, 240, 196], "h": 260}],
+    ["So check: equal sides? equal angles? Circle the word. Write why.", [{"k": "own", "marks": [["t", 66, 158, "108°", "b", 17], ["t", 129, 158, "108°", "b", 17], ["t", 152, 86, "108°", "b", 17], ["t", 97.6, 41, "108°", "b", 15], ["t", 43, 86, "108°", "b", 17]], "crop": [-22, -4, 240, 196], "h": 170}, {"k": "cards", "items": ["regular", "irregular"]}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We decide: is a circle a polygon?",
@@ -128,7 +160,24 @@
    "Acute: A, C, D. Parallel: A, D."
   ],
   "answer": "Acute angles: A, C and D; parallel lines: A and D.",
-  "note": "Card does not name the shapes, so steps check A to D by letter. Guide says 'the pentagon's angles are 108°', which only explains a non-acute shape (presumably B); please check B is the pentagon."
+  "note": "Card does not name the shapes, so steps check A to D by letter. Guide says 'the pentagon's angles are 108°', which only explains a non-acute shape (presumably B); please check B is the pentagon.",
+  "pic": {
+   "fp": "mtlqs1",
+   "make": [
+    ["Put a paper corner on the bottom left angle of A. Is the angle smaller than the corner?", {"k": "own", "marks": [["path", "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z", "g"]], "crop": [-4, -14, 658, 192]}],
+    ["Yes, it is smaller. An angle smaller than a paper corner is acute.", {"k": "own", "marks": [["path", "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z", "g"], ["path", "M29.2,92.8 L14.0,123.2 L48.0,123.2", "r"]], "crop": [-4, -14, 658, 192]}],
+    ["Do the same with B. Is this angle smaller or bigger than the paper corner?", {"k": "own", "marks": [["path", "M217.8,120.5 L257.8,120.5 L257.8,80.5 L217.8,80.5 Z", "g"]], "crop": [-4, -14, 658, 192]}],
+    ["Put 2 rulers on the top and bottom sides of A. Can the rulers meet?", {"k": "own", "marks": [["line", 8, 56, 146, 56, "r"], ["line", 8, 123.2, 146, 123.2, "r"]], "crop": [-4, -14, 658, 192]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. First look for acute angles. Then look for parallel lines.", {"k": "own", "marks": []}],
+    ["Draw a paper corner on 1 angle of A and 1 angle of C. Are the angles smaller?", {"k": "own", "marks": [["path", "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z", "g"], ["path", "M366,122.9 L406,122.9 L406,82.9 L366,82.9 Z", "g"]], "crop": [-4, -14, 658, 192]}],
+    ["Yes. A and C have acute angles. Now test an angle of B and D.", {"k": "own", "marks": [["path", "M217.8,120.5 L257.8,120.5 L257.8,80.5 L217.8,80.5 Z", "g"], ["path", "M510,122.8 L550,122.8 L550,82.8 L510,82.8 Z", "g"]], "crop": [-4, -14, 658, 192]}],
+    ["Parallel lines never meet. Make the top and bottom lines of A longer. Do they meet?", {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"]], "crop": [-4, -14, 658, 192]}],
+    ["They never meet. Now make 2 sides of C longer. Do they meet?", {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"], ["line", 366, 122.9, 422.5, 25, "r"], ["line", 456, 122.9, 399.5, 25, "r"]], "crop": [-4, -14, 658, 192]}],
+    ["So test every shape. Write the letters for acute angles and for parallel lines.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["", "A", "B", "C", "D"], "rows": [["acute angle", "yes", "?", "yes", "?"], ["parallel lines", "yes", "?", "?", "?"]], "first": true}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: which shapes are regular and which are irregular.",
@@ -145,7 +194,24 @@
    "and all angles equal.",
    "Regular: A, C. Irregular: B, D."
   ],
-  "answer": "Regular: A and C; irregular: B and D."
+  "answer": "Regular: A and C; irregular: B and D.",
+  "pic": {
+   "fp": "boa7dq",
+   "make": [
+    ["Put a strip on one side of A. Try it on the other sides. Does it fit?", {"k": "own", "marks": [["line", 43.5, 112.3, 98.5, 112.3, "r"], ["line", 98.5, 112.3, 126, 64.6, "g"]]}],
+    ["It fits all the sides of A.", {"k": "own", "marks": [["path", "M43.5,112.3 L98.5,112.3 L126,64.6 L98.5,17 L43.5,17 L16,64.6 Z", "r"]]}],
+    ["Put a paper corner (purple) on 2 angles of B. Are the 2 angles the same size?", {"k": "own", "marks": [["path", "M245.0,19.4 L272.0,12.0 L276.9,39.6", "g"], ["path", "M276.4,36.8 L281.3,64.4 L274.4,91.5", "r"], ["path", "M272.0,12.0 L275.5,31.7 L255.8,35.2 L252.3,15.5 Z", "p"], ["path", "M281.3,64.4 L276.4,83.8 L257.0,78.9 L261.9,59.5 Z", "p"]]}],
+    ["Put a strip as long as the short side of D on the long side. Does it fit?", {"k": "own", "marks": [["line", 595, 53, 595, 113.8, "r"], ["line", 481, 113.8, 595, 113.8, "g"]]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. A regular shape has equal sides and equal angles.", {"k": "own", "marks": []}],
+    ["Look at A. Do all the sides have the same mark? Do the angles look the same?", [{"k": "own", "marks": [["path", "M43.5,112.3 L98.5,112.3 L126,64.6 L98.5,17 L43.5,17 L16,64.6 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "?", "?", ""]], "first": true}]],
+    ["A has the same mark on 6 sides. The 6 angles are the same.", [{"k": "own", "marks": [["path", "M43.5,112.3 L98.5,112.3 L126,64.6 L98.5,17 L43.5,17 L16,64.6 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""]], "first": true}]],
+    ["Look at B. There are no marks. Compare the green angle and the red angle.", [{"k": "own", "marks": [["path", "M245.0,19.4 L272.0,12.0 L276.9,39.6", "g"], ["path", "M276.4,36.8 L281.3,64.4 L274.4,91.5", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""], ["B", "?", "?", ""]], "first": true}]],
+    ["Look at C and D. Which one has the same mark on every side?", [{"k": "own", "marks": [["path", "M337,113.9 L427,113.9 L382,36 Z", "r"], ["path", "M481,53 L595,53 L595,113.8 L481,113.8 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["C", "?", "yes", ""], ["D", "?", "yes", ""]], "first": true}]],
+    ["So sort the shapes. Equal sides and equal angles: regular. Write the letters.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["regular", "irregular"], "rows": [["?", "?"]], "first": false}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is a triangle always regular? True or False.",
@@ -239,7 +305,23 @@
    "The square and the octagon.",
    "I circle A and C."
   ],
-  "answer": "A and C are the regular polygons."
+  "answer": "A and C are the regular polygons.",
+  "pic": {
+   "fp": "1t01gu4",
+   "make": [
+    ["Put a strip on every side of B. It fits: the marks are the same.", {"k": "own", "marks": [["path", "M154,52 L234,52 L274,121.3 L194,121.3 Z", "r"]]}],
+    ["Put a paper corner (purple) on 2 angles of B. Are the 2 angles the same size?", {"k": "own", "marks": [["path", "M182.0,52.0 L154.0,52.0 L168.0,76.3", "g"], ["path", "M206.0,52.0 L234.0,52.0 L248.0,76.3", "r"], ["path", "M154.0,52.0 L174.0,52.0 L174.0,72.0 L154.0,72.0 Z", "p"], ["path", "M234.0,52.0 L214.0,52.0 L214.0,72.0 L234.0,72.0 Z", "p"]]}],
+    ["Put the paper corner on 2 angles of D. Are the 2 angles the same size?", {"k": "own", "marks": [["path", "M502.1,76.3 L487.0,52.7 L512.6,41.4", "g"], ["path", "M549.6,113.0 L522.1,107.6 L507.0,84.0", "r"], ["path", "M487.0,52.7 L497.8,69.6 L514.6,58.8 L503.9,41.9 Z", "p"], ["path", "M522.1,107.6 L541.7,111.5 L545.6,91.8 L526.0,88.0 Z", "p"]]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. A regular shape has equal sides and equal angles.", {"k": "own", "marks": []}],
+    ["Look at A. Are the sides equal? Are the angles equal?", [{"k": "own", "marks": [["path", "M14,31 L104,31 L104,121 L14,121 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "?", "?", ""]], "first": true}]],
+    ["A has 4 equal sides and 4 right angles.", [{"k": "own", "marks": [["path", "M14,31 L104,31 L104,121 L14,121 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""]], "first": true}]],
+    ["B has the same mark on 4 sides. Compare the green angle and the red angle.", [{"k": "own", "marks": [["path", "M182.0,52.0 L154.0,52.0 L168.0,76.3", "g"], ["path", "M206.0,52.0 L234.0,52.0 L248.0,76.3", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""], ["B", "yes", "?", ""]], "first": true}]],
+    ["Look at C. Count the marks. Look at the angles. Then look at D. Does D have marks?", [{"k": "own", "marks": [["path", "M401.8,119.2 L357.4,119.2 L326,87.8 L326,43.4 L357.4,12 L401.8,12 L433.2,43.4 L433.2,87.8 Z", "r"], ["path", "M502.1,76.3 L487.0,52.7 L512.6,41.4", "g"], ["path", "M549.6,113.0 L522.1,107.6 L507.0,84.0", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["C", "?", "?", ""], ["D", "?", "?", ""]], "first": true}]],
+    ["So circle all the shapes with equal sides and equal angles.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", "?"], ["B", "yes", "?", "?"], ["C", "?", "?", "?"], ["D", "?", "?", "?"]], "first": true}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
@@ -372,120 +454,9 @@
   "pic": {
    "fp": "rucr34",
    "see": [
-    [
-     "Start at 3:00. The minute hand moves from 12 to 1. That is 5 minutes.",
-     {
-      "k": "clock",
-      "times": [
-       "3:05"
-      ],
-      "shade": [
-       0,
-       5
-      ]
-     }
-    ],
-    [
-     "Count in 5s round the clock: 5, 10, 15, 20, 25, 30. At the 6 it is only half way.",
-     {
-      "k": "clock",
-      "times": [
-       "3:30"
-      ],
-      "shade": [
-       0,
-       30
-      ]
-     }
-    ],
-    [
-     "So keep counting in 5s, all the way back to 12. Write how many minutes.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 60,
-      "step": 5,
-      "lab": [
-       0,
-       5,
-       10,
-       15,
-       20,
-       25,
-       30,
-       35,
-       40,
-       45,
-       50,
-       55
-      ],
-      "jumps": [
-       [
-        0,
-        5,
-        ""
-       ],
-       [
-        5,
-        10,
-        ""
-       ],
-       [
-        10,
-        15,
-        ""
-       ],
-       [
-        15,
-        20,
-        ""
-       ],
-       [
-        20,
-        25,
-        ""
-       ],
-       [
-        25,
-        30,
-        ""
-       ],
-       [
-        30,
-        35,
-        ""
-       ],
-       [
-        35,
-        40,
-        ""
-       ],
-       [
-        40,
-        45,
-        ""
-       ],
-       [
-        45,
-        50,
-        ""
-       ],
-       [
-        50,
-        55,
-        ""
-       ],
-       [
-        55,
-        60,
-        ""
-       ]
-      ],
-      "ask": [
-       60
-      ]
-     }
-    ]
+    ["Start at 3:00. The minute hand moves from 12 to 1. That is 5 minutes.", {"k": "clock", "times": ["3:05"], "shade": [0, 5]}],
+    ["Count in 5s round the clock: 5, 10, 15, 20, 25, 30. At the 6 it is only half way.", {"k": "clock", "times": ["3:30"], "shade": [0, 30]}],
+    ["So keep counting in 5s, all the way back to 12. Write how many minutes.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55], "jumps": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""], [50, 55, ""], [55, 60, ""]], "ask": [60]}]
    ]
   }
  },
@@ -506,56 +477,9 @@
   "pic": {
    "fp": "qw71zr",
    "see": [
-    [
-     "Draw a bar. Color 1/2 of it. See where the color stops.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 3 more bars the same length. Color 2/4, 2/3 and 3/4.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        2,
-        4,
-        "2/4",
-        "g"
-       ],
-       [
-        2,
-        3,
-        "2/3",
-        "g"
-       ],
-       [
-        3,
-        4,
-        "3/4",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the fraction that stops at the same place as 1/2.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw a bar. Color 1/2 of it. See where the color stops.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Draw 3 more bars the same length. Color 2/4, 2/3 and 3/4.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4", "g"], [2, 3, "2/3", "g"], [3, 4, "3/4", "g"]]}],
+    ["So circle the fraction that stops at the same place as 1/2.", {"+": 1}]
    ]
   }
  }

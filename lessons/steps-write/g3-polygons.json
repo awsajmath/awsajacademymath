@@ -37,19 +37,38 @@
  "ido-0": {
   "goal": "We find: all the polygons.",
   "steps": [
-   "A polygon is closed and has only straight sides.",
-   "Test A, D and F: closed, all sides straight. Yes.",
-   "Test B, C and E: a curve or a gap. No.",
-   "So circle A, D and F. Do not circle B, C or E."
+   "A: closed, all sides straight. Yes.",
+   "B: a curve. No.",
+   "C: a gap. No.",
+   "D: closed, all sides straight. Yes.",
+   "E: one side is a curve. No. F: closed, all sides straight. Yes.",
+   "So circle A, D and F."
   ],
-  "why": "A, D and F are closed with only straight sides; the others have a curve or a gap.",
+  "why": "A, D and F are closed with only straight sides. The others have a curve or a gap.",
   "say": [
    "A polygon is closed",
    "with straight sides.",
    "I circle A, D and F."
   ],
   "answer": "The polygons are A, D and F.",
-  "note": "The guide names only the polygons (triangle, hexagon, uneven pentagon) and the circle, not what B, C and E are, so the steps test them together."
+  "pic": {
+   "fp": "si6ivw",
+   "make": [
+    ["Take shape card A. Run your finger all the way round. Is there a gap? Is there a curve?", {"k": "own", "marks": [["path", "M95.0 29.5 L151.0 120.5 L39.0 120.5 Z", "g"]], "crop": [0, -10, 190, 206]}],
+    ["Take card B. Run your finger round it. Is there a gap? Is there a curve?", {"k": "own", "crop": [190, -10, 190, 206]}],
+    ["Take card C. Run your finger from one end. Can you go all the way round?", {"k": "own", "marks": [["path", "M426.0 50.5 L426.0 117.0 L524.0 117.0 L489.0 33.0", "g"], ["t", 470, 48, "?", "r", 22]], "crop": [380, -10, 190, 206]}],
+    ["Test D, E and F too. Put each card in one of 2 piles.", [{"k": "own", "crop": [570, -10, 570, 206]}, {"k": "cards", "items": ["polygon", "not a polygon"]}]]
+   ],
+   "see": [
+    ["Look at the 6 shapes. A polygon is closed. It has only straight sides.", {"k": "own", "crop": [0, -10, 1140, 206]}],
+    ["Look at B. Does it have straight sides?", {"k": "own", "marks": [["path", "M196 -4 L374 -4 L374 192 L196 192 Z", "g"]], "crop": [0, -10, 1140, 206]}],
+    ["B is one curved line. It has no straight sides.", {"k": "own", "marks": [["path", "M285 29.5 A45.5 45.5 0 1 1 284.9 29.5", "r"], ["t", 285, 75, "curve", "r", 26]], "crop": [190, -10, 190, 206]}],
+    ["Look at C. Is it closed?", {"k": "own", "marks": [["path", "M386 -4 L564 -4 L564 192 L386 192 Z", "g"]], "crop": [0, -10, 1140, 206]}],
+    ["C is not closed. There is a gap.", {"k": "own", "marks": [["line", 426, 48, 489, 31, "r"], ["t", 470, 66, "gap", "r", 26]], "crop": [380, -10, 190, 206]}],
+    ["Now you test A, D, E and F. Look for a curve or a gap.", {"k": "own", "marks": [["path", "M6 -4 L184 -4 L184 192 L6 192 Z", "g"], ["path", "M576 -4 L1134 -4 L1134 192 L576 192 Z", "g"]], "crop": [0, -10, 1140, 206]}],
+    ["So circle each shape that is closed and has only straight sides.", {"k": "own", "crop": [0, -10, 1140, 206]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: is this shape regular?",
@@ -102,53 +121,97 @@
   "goal": "We find: how many sides, and the name of the shape.",
   "steps": [
    "Put a finger on one side. Mark it.",
-   "Count each side once: 1, 2, 3, 4, 5, 6, 7, 8.",
-   "8 straight sides: an octagon.",
-   "So it has 8 sides. It is an octagon."
+   "Touch each side one time. Stop at the start.",
+   "So count 1, 2, 3, 4, 5, 6, 7, 8. It has 8 sides. It is an octagon."
   ],
-  "why": "It has 8 straight sides, so it is an octagon.",
+  "why": "The number of straight sides tells the name.",
   "say": [
    "I count the sides.",
-   "8 sides:",
-   "it is an octagon."
+   "It has 8 sides.",
+   "It is an octagon."
   ],
-  "answer": "It has 8 sides, so it is an octagon."
+  "answer": "It has 8 sides, so it is an octagon.",
+  "pic": {
+   "fp": "5yfvbj",
+   "make": [
+    ["Take the shape card. Put a counter on one side.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"]], "crop": [-22, -2, 210, 170]}],
+    ["Go round. Put one counter on each side. Do not miss a side.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["dot", 128.4, 36.95, "r"], ["dot", 147.3, 82.7, "r"], ["dot", 128.4, 128.4, "r"]], "crop": [-22, -2, 210, 170]}],
+    ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["dot", 128.4, 36.95, "r"], ["dot", 147.3, 82.7, "r"], ["dot", 128.4, 128.4, "r"], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 82.7, "?", "r", 24]], "crop": [-22, -2, 210, 170]}]
+   ],
+   "see": [
+    ["Look at the shape. Each small line marks one side.", {"k": "own", "crop": [-22, -2, 210, 170]}],
+    ["Start at the top. Number the sides.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["t", 120.3, 82.7, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
+    ["Go round. Number each side one time.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["dot", 147.3, 82.7, "r"], ["t", 120.3, 82.7, "3", "r", 26], ["dot", 128.4, 128.4, "r"], ["t", 109.3, 109.3, "4", "r", 26], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 120.3, "5", "r", 26], ["t", 56.0, 109.3, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
+    ["Look at the names. The number of sides tells the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]], "hc": [0]}]],
+    ["So write how many sides. Find this number in the table. Write the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]]}]]
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We decide: is Wafa right that the shape is regular? Circle True or False.",
+  "goal": "We decide: is Wafa right that the shape is regular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
-   "Test the sides: all 12 are equal. Yes.",
-   "Test the angles: some point in, some point out. No.",
-   "Wafa is not right.",
-   "So circle False."
+   "Test the sides: all 12 are equal.",
+   "Test the angles: some corners point in and some point out. They are not equal.",
+   "So the shape is not regular. Circle False."
   ],
-  "why": "The sides are equal but the angles are not, so the shape is not regular.",
+  "why": "Equal sides are not enough. The angles must be equal too.",
   "say": [
    "Regular needs 2 tests:",
    "sides and angles.",
-   "The angles are not equal.",
-   "Wafa is not right."
+   "The angles are not equal."
   ],
   "answer": "False: the sides are equal, but the angles are not, so it is not regular.",
-  "note": "The guide's class echo says \"It is [False]\"; the say lines use \"Wafa is not right.\""
+  "pic": {
+   "fp": "2juim1",
+   "make": [
+    ["Take 12 straws of the same length. Make the plus shape.", {"k": "own", "marks": [["path", "M58.0 18.0 L98.0 18.0 L98.0 58.0 L138.0 58.0 L138.0 98.0 L98.0 98.0 L98.0 138.0 L58.0 138.0 L58.0 98.0 L18.0 98.0 L18.0 58.0 L58.0 58.0 Z", "g"]], "crop": [-20, -4, 196, 164]}],
+    ["Fold a paper corner. Put it inside a corner at the top. Does it fit?", {"k": "own", "marks": [["path", "M58 18 L78 18 L78 38 L58 38 Z", "g"], ["t", 78, 72, "?", "r", 22]], "crop": [-20, -4, 196, 164]}],
+    ["Now try a corner in the middle. Does the paper corner fill the angle inside?", {"k": "own", "marks": [["path", "M58 58 L78 58 L78 78 L58 78 Z", "g"], ["ring", 48, 48, 20, 20], ["t", 98, 78, "?", "r", 22]], "crop": [-20, -4, 196, 164]}]
+   ],
+   "see": [
+    ["Look at the shape. The small lines mean that the 12 sides are equal.", {"k": "own", "crop": [-20, -4, 196, 164]}],
+    ["Regular needs equal angles too. Compare a red corner and a green corner.", {"k": "own", "marks": [["dot", 98, 18, "r"], ["dot", 98, 58, "g"]], "crop": [-20, -4, 196, 164]}],
+    ["The red corner points out. The green corner points in.", {"k": "own", "marks": [["dot", 98, 18, "r"], ["dot", 98, 58, "g"], ["t", 118, 18, "out", "r", 26], ["t", 80, 70, "in", "g", 26]], "crop": [-20, -4, 196, 164]}],
+    ["Look at all the corners. Are all the angles equal?", {"k": "own", "marks": [["dot", 58, 18, "r"], ["dot", 98, 18, "r"], ["dot", 138, 58, "r"], ["dot", 138, 98, "r"], ["dot", 98, 138, "r"], ["dot", 58, 138, "r"], ["dot", 18, 98, "r"], ["dot", 18, 58, "r"], ["dot", 98, 58, "g"], ["dot", 98, 98, "g"], ["dot", 58, 98, "g"], ["dot", 58, 58, "g"]], "crop": [-20, -4, 196, 164]}],
+    ["So decide: is it regular? Circle True or False.", [{"k": "own", "marks": [["dot", 58, 18, "r"], ["dot", 98, 18, "r"], ["dot", 138, 58, "r"], ["dot", 138, 98, "r"], ["dot", 98, 138, "r"], ["dot", 58, 138, "r"], ["dot", 18, 98, "r"], ["dot", 18, 58, "r"], ["dot", 98, 58, "g"], ["dot", 98, 98, "g"], ["dot", 58, 98, "g"], ["dot", 58, 58, "g"]], "crop": [-20, -4, 196, 164], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: all the regular polygons.",
   "steps": [
-   "Regular means equal sides and equal angles.",
-   "Test A, C and E: sides equal, angles equal. Yes.",
-   "Test B, D and F: sides or angles not all equal. No.",
+   "A: sides equal, angles equal. Yes.",
+   "B: the sides are not all equal. No.",
+   "C: sides equal, angles equal. Yes. D: the angles are not all equal. No.",
+   "E: sides equal, angles equal. Yes. F: the sides are not all equal. No.",
    "So circle A, C and E."
   ],
-  "why": "The square, the equal triangle and the regular hexagon pass both tests; the others fail one.",
+  "why": "The square, the equal triangle and the regular hexagon pass both tests. The others fail one.",
   "say": [
    "Regular means equal sides",
    "and equal angles.",
    "I circle A, C and E."
   ],
   "answer": "The regular polygons are A, C and E.",
-  "note": "The guide says the rectangle, rhombus and uneven pentagon fail but does not give their letters, so the steps test B, D and F together."
+  "pic": {
+   "fp": "1t01gu4",
+   "make": [
+    ["Take shape card A. Lay a paper strip on one side. Cut it to this length.", {"k": "own", "marks": [["line", 53, 126, 137, 126, "g"], ["t", 95, 144, "paper strip", "g", 26]], "crop": [0, -10, 190, 206]}],
+    ["Turn the strip. Try it on every side of A. Does it always fit?", {"k": "own", "marks": [["line", 146, 33, 146, 117, "g"], ["t", 168, 75, "?", "r", 22]], "crop": [0, -10, 190, 206]}],
+    ["Now card B. Cut a strip for a short side. Does it fit a long side?", {"k": "own", "marks": [["line", 360.5, 40, 360.5, 110, "g"], ["line", 218.5, 123, 288.5, 123, "g"], ["t", 322, 128, "?", "r", 22]], "crop": [190, -10, 190, 206]}],
+    ["Test the sides and corners of each card. Put each card in one of 2 piles.", [{"k": "own", "crop": [0, -10, 1140, 206]}, {"k": "cards", "items": ["regular", "not regular"]}]]
+   ],
+   "see": [
+    ["Look at the 6 shapes. Regular means: all sides equal and all angles equal.", {"k": "own", "crop": [0, -10, 1140, 206]}],
+    ["Look at B. The corners are all square. Are all the sides equal?", {"k": "own", "marks": [["path", "M196 -4 L374 -4 L374 192 L196 192 Z", "g"]], "crop": [0, -10, 1140, 206]}],
+    ["B has 2 long sides and 2 short sides.", {"k": "own", "marks": [["line", 218.5, 40, 351.5, 40, "r"], ["line", 351.5, 110, 218.5, 110, "r"], ["line", 351.5, 40, 351.5, 110, "g"], ["line", 218.5, 110, 218.5, 40, "g"], ["t", 285, 24, "long", "r", 26], ["t", 285, 126, "long", "r", 26], ["t", 245, 75, "short", "g", 26], ["t", 325, 75, "short", "g", 26]], "crop": [190, -10, 190, 206]}],
+    ["Look at D. Are all the angles equal?", {"k": "own", "marks": [["path", "M637.4 54.6 A16 16 0 0 0 660.0 40.0", "p"], ["path", "M628.5 110.0 A16 16 0 0 0 619.1 95.4", "p"], ["t", 665, 75, "?", "r", 22]], "crop": [560, 12, 210, 176]}],
+    ["D has 2 big angles and 2 small angles.", {"k": "own", "marks": [["path", "M637.4 54.6 A16 16 0 0 0 660.0 40.0", "p"], ["path", "M701.5 40.0 A16 16 0 0 0 710.9 54.6", "p"], ["path", "M692.6 95.4 A16 16 0 0 0 670.0 110.0", "p"], ["path", "M628.5 110.0 A16 16 0 0 0 619.1 95.4", "p"], ["t", 638, 24, "big", "p", 26], ["t", 738, 34, "small", "p", 26], ["t", 590, 116, "small", "p", 26], ["t", 694, 122, "big", "p", 26]], "crop": [560, 12, 210, 176]}],
+    ["Now you test A, C, E and F. Check the sides, then the angles.", {"k": "own", "marks": [["path", "M6 -4 L184 -4 L184 192 L6 192 Z", "g"], ["path", "M386 -4 L564 -4 L564 192 L386 192 Z", "g"], ["path", "M766 -4 L1134 -4 L1134 192 L766 192 Z", "g"]], "crop": [0, -10, 1140, 206]}],
+    ["So circle each shape with all sides equal and all angles equal.", {"k": "own", "crop": [0, -10, 1140, 206]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the perimeter of the regular hexagon.",
@@ -170,51 +233,90 @@
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a finger on one side. Mark it.",
-   "Count each side once: 1, 2, 3, 4, 5.",
-   "5 straight sides: a pentagon.",
-   "So it is a pentagon."
+   "Touch each side one time. Stop at the start.",
+   "So count 1, 2, 3, 4, 5. A shape with 5 straight sides is a pentagon."
   ],
-  "why": "It has 5 straight sides, so it is a pentagon.",
+  "why": "The number of straight sides tells the name.",
   "say": [
    "I count the sides.",
-   "5 sides:",
-   "it is a pentagon."
+   "It has 5 sides.",
+   "It is a pentagon."
   ],
-  "answer": "It is a pentagon."
+  "answer": "It is a pentagon.",
+  "pic": {
+   "fp": "1eqaylv",
+   "make": [
+    ["Take the shape card. Put a counter on one side.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"]], "crop": [-14, 0, 216, 186]}],
+    ["Go round. Put one counter on each side.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["dot", 155.64999999999998, 118.0, "r"], ["dot", 94.1, 162.7, "r"]], "crop": [-14, 0, 216, 186]}],
+    ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["dot", 155.64999999999998, 118.0, "r"], ["dot", 94.1, 162.7, "r"], ["t", 94, 100, "?", "r", 26]], "crop": [-14, 0, 216, 186]}]
+   ],
+   "see": [
+    ["Look at the shape. Each small line marks one side.", {"k": "own", "crop": [-14, 0, 216, 186]}],
+    ["Start at the top. Number each side one time.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["t", 114.5, 69.9, "1", "r", 26], ["dot", 155.64999999999998, 118.0, "r"], ["t", 127.1, 108.7, "2", "r", 26], ["dot", 94.1, 162.7, "r"], ["t", 94.1, 132.7, "3", "r", 26], ["t", 61.1, 108.7, "?", "r", 20]], "crop": [-14, 0, 216, 186]}],
+    ["The number of sides tells the name. Look at the table.", [{"k": "own", "crop": [-14, 0, 216, 186], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}]],
+    ["So count all the sides. Find the number in the table. Write the name.", [{"k": "own", "crop": [-14, 0, 216, 186], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We decide: is this shape a polygon?",
   "steps": [
    "A polygon is closed and has only straight sides.",
-   "Run a finger along each side.",
-   "One side is curved.",
-   "So circle No."
+   "The shape is closed. 2 sides are straight.",
+   "The left side is curved.",
+   "So it is not a polygon. Circle No."
   ],
-  "why": "It has a curved side, and a polygon has only straight sides.",
+  "why": "A polygon has only straight sides. One curve is enough to say no.",
   "say": [
    "A polygon has",
    "only straight sides.",
-   "It has a curved side.",
-   "I circle No."
+   "This shape has a curved side."
   ],
-  "answer": "No, it is not a polygon because it has a curved side."
+  "answer": "No, it is not a polygon because it has a curved side.",
+  "pic": {
+   "fp": "1i3rayw",
+   "make": [
+    ["Lay a ruler on the bottom side. The side touches the ruler all the way.", {"k": "own", "marks": [["path", "M8 137 L170 137 L170 154 L8 154 Z", "g"], ["t", 89, 146, "ruler", "g", 26]], "crop": [-24, -4, 244, 168]}],
+    ["Turn the ruler. Lay it on the right side. Does it touch all the way?", {"k": "own", "marks": [["line", 92, 10, 168, 132, "g"], ["t", 145, 58, "ruler", "g", 26]], "crop": [-24, -4, 244, 168]}],
+    ["Now lay the ruler on the left side. Does it touch all the way?", {"k": "own", "marks": [["line", 89, 14, 14, 134, "g"], ["t", 64, 84, "ruler", "g", 26], ["t", 20, 40, "?", "r", 22]], "crop": [-24, -4, 244, 168]}]
+   ],
+   "see": [
+    ["Look at the shape. A polygon is closed and has only straight sides.", {"k": "own", "crop": [-24, -4, 244, 168]}],
+    ["Is it closed? Go all the way round with your finger.", {"k": "own", "marks": [["path", "M14 134 L164 134 L89 14 Q-21 59 14 134 Z", "g"]], "crop": [-24, -4, 244, 168]}],
+    ["There is no gap. It is closed. Now look at each side.", {"k": "own", "marks": [["line", 14, 134, 164, 134, "g"], ["line", 164, 134, 89, 14, "g"], ["t", 89, 116, "straight", "g", 26], ["t", 166, 62, "straight", "g", 26], ["t", 10, 44, "?", "r", 22]], "crop": [-24, -4, 244, 168]}],
+    ["So look at the red side. Is it straight? Circle Yes or No.", [{"k": "own", "marks": [["path", "M89 14 Q-21 59 14 134", "r"]], "crop": [-24, -4, 244, 168], "h": 180}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a finger on one side. Mark it.",
-   "Tick each side once: 1, 2, 3, 4, 5, 6.",
-   "6 straight sides: a hexagon.",
-   "So it is a hexagon, even though it looks like an L."
+   "Turn at each corner. Count each side one time.",
+   "So count 1, 2, 3, 4, 5, 6. A shape with 6 straight sides is a hexagon."
   ],
-  "why": "It has 6 straight sides, so it is a hexagon, whatever it looks like.",
+  "why": "It has 6 straight sides. It is a hexagon, even if it looks like an L.",
   "say": [
    "I count the sides,",
    "not the look.",
-   "6 straight sides:",
-   "it is a hexagon."
+   "6 straight sides: a hexagon."
   ],
-  "answer": "It is a hexagon."
+  "answer": "It is a hexagon.",
+  "pic": {
+   "fp": "1eqaylv",
+   "make": [
+    ["Make this L shape on a geoboard with a rubber band.", {"k": "own", "marks": [["dot", 18, 18, "g"], ["dot", 82, 18, "g"], ["dot", 82, 82, "g"], ["dot", 154, 82, "g"], ["dot", 154, 138, "g"], ["dot", 18, 138, "g"], ["path", "M18.0 18.0 L82.0 18.0 L82.0 82.0 L154.0 82.0 L154.0 138.0 L18.0 138.0 Z", "g"]], "crop": [0, 0, 172, 156]}],
+    ["Put a counter on one side. Go round. One counter on each side.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["dot", 82.0, 50.0, "r"], ["dot", 118.0, 82.0, "r"]], "crop": [0, 0, 172, 156]}],
+    ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["dot", 82.0, 50.0, "r"], ["dot", 118.0, 82.0, "r"], ["dot", 154.0, 110.0, "r"], ["t", 60, 106, "?", "r", 22]], "crop": [0, 0, 172, 156]}]
+   ],
+   "see": [
+    ["Look at the shape. It looks like an L. All its sides are straight.", {"k": "own", "crop": [0, 0, 172, 156]}],
+    ["Start at the top. Number each side. Turn at every corner.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["t", 50, 34, "1", "r", 26], ["dot", 82.0, 50.0, "r"], ["t", 66, 50, "2", "r", 26], ["t", 118, 98, "?", "r", 16]], "crop": [0, 0, 172, 156]}],
+    ["Go on. The short sides count too.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["t", 50, 34, "1", "r", 26], ["dot", 82.0, 50.0, "r"], ["t", 66, 50, "2", "r", 26], ["dot", 118.0, 82.0, "r"], ["t", 118, 98, "3", "r", 26], ["dot", 154.0, 110.0, "r"], ["t", 138, 110, "4", "r", 26], ["t", 86, 122, "?", "r", 16]], "crop": [0, 0, 172, 156]}],
+    ["The number of sides tells the name. Look at the table.", [{"k": "own", "crop": [0, 0, 172, 156], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}]],
+    ["So count all the sides. Find the number in the table. Write the name.", [{"k": "own", "crop": [0, 0, 172, 156], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: the name of a polygon with 8 sides.",
@@ -268,21 +370,35 @@
   "answer": "I drew 2 different quadrilaterals, for example a square and a kite."
  },
  "youdo-6": {
-  "goal": "We find: a way to draw 2 shapes that are not quadrilaterals.",
+  "goal": "We find: 2 shapes that are not quadrilaterals.",
   "steps": [
-   "A quadrilateral has 4 sides. Our shapes must not.",
-   "Use a ruler. Join 3 dots: a triangle.",
-   "Join 5 dots: a pentagon.",
-   "Check: count the sides. 3 and 5, not 4.",
-   "So I drew a triangle and a pentagon."
+   "A quadrilateral has 4 sides. Our shapes must not have 4 sides.",
+   "Use a ruler. Join 3 dots: a triangle. It has 3 sides.",
+   "Join 5 dots: a pentagon. It has 5 sides.",
+   "So a triangle and a pentagon are 2 shapes that are not quadrilaterals."
   ],
-  "why": "A triangle has 3 sides and a pentagon has 5, so neither has 4 sides.",
+  "why": "A triangle has 3 sides and a pentagon has 5. They do not have 4 sides.",
   "say": [
-   "Not a quadrilateral:",
-   "not 4 sides.",
-   "A triangle and a pentagon."
+   "A quadrilateral has 4 sides.",
+   "My shapes do not."
   ],
-  "answer": "I drew 2 shapes that are not quadrilaterals, for example a triangle and a pentagon."
+  "answer": "I drew 2 shapes that are not quadrilaterals, for example a triangle and a pentagon.",
+  "note": "Many answers are possible. Accept any 2 closed shapes with straight sides that do not have 4 sides.",
+  "pic": {
+   "fp": "vhnz11",
+   "make": [
+    ["Take a geoboard. Make a shape with 4 sides. This is a quadrilateral.", {"k": "own", "marks": [["path", "M60.0 60.0 L186.0 60.0 L186.0 144.0 L60.0 144.0 Z", "p"], ["dot", 60, 60, "p"], ["dot", 186, 60, "p"], ["dot", 186, 144, "p"], ["dot", 60, 144, "p"], ["t", 123.0, 81.0, "4 sides", "p", 26]], "crop": [-6, -6, 384, 216]}],
+    ["Pull the band off one pin. How many sides does it have now?", {"k": "own", "marks": [["path", "M60.0 60.0 L186.0 144.0 L60.0 144.0 Z", "p"], ["dot", 60, 60, "p"], ["dot", 186, 144, "p"], ["dot", 60, 144, "p"], ["x", 177, 51, 18, 18], ["t", 102, 120.9, "?", "p", 20]], "crop": [-6, -6, 384, 216]}],
+    ["Now use more pins. Make a shape with more than 4 sides. Count them.", {"k": "own", "marks": [["path", "M60.0 144.0 L60.0 60.0 L102.0 18.0 L144.0 60.0", "g"], ["dot", 60, 144, "g"], ["dot", 60, 60, "g"], ["dot", 102, 18, "g"], ["dot", 144, 60, "g"], ["t", 173.4, 110.4, "?", "r", 20]], "crop": [-6, -6, 384, 216]}]
+   ],
+   "see": [
+    ["Look at the dots. We join dots with straight lines.", {"k": "own", "crop": [-6, -6, 384, 216]}],
+    ["A quadrilateral has 4 sides. Our 2 shapes must not have 4 sides.", {"k": "own", "marks": [["path", "M144.0 60.0 L270.0 60.0 L270.0 144.0 L144.0 144.0 Z", "p"], ["dot", 144, 60, "p"], ["dot", 270, 60, "p"], ["dot", 270, 144, "p"], ["dot", 144, 144, "p"], ["t", 207.0, 39.0, "4 sides", "p", 26], ["x", 136, 52, 142, 100]], "crop": [-6, -6, 384, 216]}],
+    ["Shape 1: choose a number of sides, but not 4. Start at one dot.", {"k": "own", "marks": [["path", "M60.0 144.0 L60.0 60.0", "r"], ["dot", 60, 144, "r"], ["dot", 60, 60, "r"], ["t", 102, 102, "?", "r", 20]], "crop": [-6, -6, 384, 216]}],
+    ["Shape 2: choose a different number of sides, but not 4.", {"k": "own", "marks": [["path", "M60.0 144.0 L60.0 60.0", "r"], ["dot", 60, 144, "r"], ["dot", 60, 60, "r"], ["t", 102, 102, "?", "r", 20], ["path", "M228.0 144.0 L186.0 102.0 L228.0 60.0", "g"], ["dot", 228, 144, "g"], ["dot", 186, 102, "g"], ["dot", 228, 60, "g"], ["t", 270, 102, "?", "r", 20]], "crop": [-6, -6, 384, 216]}],
+    ["So close your 2 shapes. Count the sides to check: not 4.", {"k": "own", "marks": [["path", "M60.0 144.0 L60.0 60.0", "r"], ["dot", 60, 144, "r"], ["dot", 60, 60, "r"], ["t", 102, 102, "?", "r", 20], ["path", "M228.0 144.0 L186.0 102.0 L228.0 60.0", "g"], ["dot", 228, 144, "g"], ["dot", 186, 102, "g"], ["dot", 228, 60, "g"], ["t", 270, 102, "?", "r", 20]], "crop": [-6, -6, 384, 216]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the perimeter of the octagon.",
