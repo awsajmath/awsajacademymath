@@ -786,6 +786,13 @@ html[data-tk-theme="dark"] #p-order .wy-psvg svg text[fill="#8a93a0"] { fill: #9
 .wyt.wy-side > .wy-top { padding-left: 8px; padding-right: 8px; }
 .wyt.wy-side > .wy-top .wy-sg { padding: 2px; gap: 1px; } .wyt.wy-side > .wy-top .wy-cv { min-width: 52px; padding: 0 2px; }
 .wyt.wy-side > .wy-top .wy-seg button { padding: 0 9px; }
+/* Dark, Try it: the "Not yet" hint was pale words on a cream card, for the same reason */
+html[data-tk-theme="dark"] .tr-card.bad { background: #3a2a14; }
+html[data-tk-theme="dark"] .tr-card.bad .tr-msg b { color: #f29a45; }
+html[data-tk-theme="dark"] .tr-of { color: #b8c4d2; }
+html[data-tk-theme="dark"] .tr-ok { color: #4cc38a; }
+html[data-tk-theme="dark"] .wyt :is(.tr-s, .eq-box.wr) { color: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .tr-s.bad { color: #f29a45; }
 /* a tool open on the problem: its round "bigger" handle sat on the word More */
 .panel.wyp:not([data-docked="1"]) .wy-bar { padding-right: 48px; }
 
