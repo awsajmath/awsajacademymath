@@ -192,7 +192,7 @@
   "steps": [
    "1 whole is 3 thirds.",
    "5 wholes: 5 × 3 = 15 thirds.",
-   "Add 2 more thirds: 15 + 2 = 17 thirds.",
+   "Add 2 more thirds: 15 + 2.",
    "So 5 2/3 = 17/3. Circle 17/3."
   ],
   "why": "15 thirds make 5 wholes, and 2 thirds more is 17 thirds.",
@@ -201,15 +201,15 @@
    "15 + 2 = 17.",
    "5 2/3 is 17 thirds."
   ],
-  "answer": "5 2/3 = 17/3."
+  "answer": "5 2/3 = 17/3.",
+  "keep": [0, {"k": "gk", "p": [["fr", [[15, 3]]], ["eq", "5 × 3 = [15]", 34]]}, 2, {"k": "gk", "p": [["fr", [[15, 3]], {"g": [2]}], ["eq", "15 + 2 = [17]", 34], ["opt", ["7/3", "10/3", ["17/3", "now"], "15/3"]]]}]
  },
  "youdo-7": {
   "goal": "We find: an improper fraction between 3 5/7 and 5 2/7.",
   "steps": [
    "3 5/7: 3 × 7 = 21. 21 + 5 = 26. It is 26/7.",
    "5 2/7: 5 × 7 = 35. 35 + 2 = 37. It is 37/7.",
-   "Choose a numerator more than 26 and less than 37.",
-   "30 is more than 26 and less than 37.",
+   "Mark 26 sevenths and 37 sevenths on a line. Choose any mark between them.",
    "So 30/7 works. Any numerator from 27 to 36 works."
   ],
   "why": "26/7 < 30/7 and 30/7 < 37/7.",
@@ -218,7 +218,8 @@
    "26 sevenths and 37 sevenths.",
    "30 sevenths is between."
   ],
-  "answer": "3 5/7 = 26/7 and 5 2/7 = 37/7. 30/7 is between them. Any from 27/7 to 36/7 works."
+  "answer": "3 5/7 = 26/7 and 5 2/7 = 37/7. 30/7 is between them. Any from 27/7 to 36/7 works.",
+  "keep": [{"k": "gk", "p": [["fr", [[21, 7]], {"g": [5]}], ["eq", "3 × 7 + 5 = [26]", 34]]}, {"k": "gk", "p": [["fr", [[35, 7]], {"g": [2]}], ["eq", "5 × 7 + 2 = [37]", 34]]}, {"k": "gk", "p": [["nl", 21, 42, 1, {"m": {"26": "r", "37": "b"}, "l": [21, 42]}], ["t", "sevenths", "k", 24]]}, {"k": "gk", "p": [["nl", 21, 42, 1, {"m": {"26": "r", "37": "b", "30": "g"}, "l": [21, 42]}], ["t", "sevenths", "k", 24], ["eq", "26/7 < [30/7] < 37/7", 34]]}]
  },
  "pre-0": {
   "goal": "We find: how many fifths make 1 whole.",

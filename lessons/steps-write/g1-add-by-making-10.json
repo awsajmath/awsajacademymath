@@ -329,7 +329,9 @@
    "Step 2: 14 + 2 = 16.",
    "There are 16 cars now."
   ],
-  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars."
+  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = 14"]}], [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["14 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "16"}]}, {"k": "eq", "rows": ["14 + 2 = 16"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are now.", "k", 26]}, {"k": "story", "nums": ["9", "5", "2"], "q": "Find how many cars there are now."}, {"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[14, "Step 1", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["_ + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?", "_ + 2 = ?"]}]]
  },
  "youdo-7": {
   "goal": "We find: 9 + 6 and 10 + 5, and which is easier.",

@@ -117,7 +117,7 @@
    "Draw a bar model. The parts are 40 g and 20 g.",
    "The whole is the total.",
    "Think in tens: 4 tens and 2 tens.",
-   "4 + 2 = 6. 6 tens is 60.",
+   "Add the tens: 4 tens + 2 tens = 6 tens.",
    "So 40 g + 20 g = 60 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -126,7 +126,10 @@
    "40 + 20 = 60.",
    "The total is 60 g."
   ],
-  "answer": "40 g + 20 g = 60 g. The total mass is 60 g."
+  "answer": "40 g + 20 g = 60 g. The total mass is 60 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens and 2 tens"}]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens + 2 tens = 6 tens"}]]}, {"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]], "top": "60 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens and 2 tens"}]]}, {"k": "eq", "rows": ["40 g + 20 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 4, 1, {"k": "box", "t": "10 g"}], ["t", "40 g", "r", 28]], ["row", ["grp", 2, 1, {"k": "box", "t": "10 g"}], ["t", "20 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "40 g and 20 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 60, "t": "?"}]
  },
  "ido-1": {
   "goal": "We find: how much heavier the car is than the eraser.",
@@ -150,8 +153,8 @@
   "goal": "We find: the next number and the total mass.",
   "steps": [
    "Draw a bar with 4 equal parts. Each part is 5 kg.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "Or find 4 × 5 = 20.",
+   "Count in 5s: 5, 10, 15. Then 5 more.",
+   "Or find 4 × 5.",
    "So the next number is 20, and the total is 20 kg."
   ],
   "why": "The bags are equal, so 4 groups of 5 kg make 4 × 5.",
@@ -161,7 +164,9 @@
    "5, 10, 15, 20.",
    "The total is 20 kg."
   ],
-  "answer": "5, 10, 15, 20. Total: 20 kg."
+  "answer": "5, 10, 15, 20. Total: 20 kg.",
+  "keep": [0, 1, {"k": "eq", "rows": ["4 × 5 = ?"]}, {"k": "open", "stops": ["0", "5", "10", "15", "20"], "jumps": [[0, 1, "5"], [1, 2, "5"], [2, 3, "5"], [3, 4, "5"], [0, 4, "20 kg", "b"]]}],
+  "seePics": [{"k": "bar", "rows": [{"n": [4, 5, "5 kg", "b"], "top": "?"}]}, {"k": "open", "stops": ["0", "5", "10", "15", "?"], "jumps": [[0, 1, "5"], [1, 2, "5"], [2, 3, "5"], [3, 4, "5"]]}, {"k": "eq", "rows": ["4 × 5 kg = ? kg"]}]
  },
  "wedo-0": {
   "goal": "We find: the total mass of the spoon and the cup.",
@@ -169,7 +174,7 @@
    "Draw a bar model. The parts are 30 g and 50 g.",
    "The whole is the total.",
    "Think in tens: 3 tens and 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
+   "Add the tens: 3 tens + 5 tens = 8 tens.",
    "So 30 g + 50 g = 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -178,15 +183,17 @@
    "30 + 50 = 80.",
    "The total is 80 g."
   ],
-  "answer": "30 g + 50 g = 80 g. The total mass is 80 g."
+  "answer": "30 g + 50 g = 80 g. The total mass is 80 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens + 5 tens = 8 tens"}]]}, {"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]], "top": "80 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "eq", "rows": ["30 g + 50 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 3, 1, {"k": "box", "t": "10 g"}], ["t", "30 g", "r", 28]], ["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "30 g and 50 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 80, "t": "?"}]
  },
  "wedo-1": {
   "goal": "We find: how much lighter the spoon is than the cup.",
   "steps": [
    "Draw 2 bars from the same start: 50 g and 30 g.",
    "The extra part of the longer bar is the difference.",
-   "Think in tens: 5 − 3 = 2.",
-   "2 tens is 20.",
+   "Think in tens: 5 tens − 3 tens = 2 tens.",
    "So 50 g − 30 g = 20 g."
   ],
   "why": "The difference is the extra part, so we take the smaller from the bigger.",
@@ -196,7 +203,10 @@
    "50 − 30 = 20.",
    "It is 20 g lighter."
   ],
-  "answer": "50 g − 30 g = 20 g. The spoon is 20 g lighter."
+  "answer": "50 g − 30 g = 20 g. The spoon is 20 g lighter.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"]], "lab": "spoon"}]}, 0, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0], "lab": "5 tens − 3 tens = 2 tens"}]]}, {"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"], [20, "20 g", "y"]], "lab": "spoon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"], [20, "?", "y", "d"]], "lab": "spoon"}]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0], "lab": "5 tens − 3 tens"}]]}, {"k": "eq", "rows": ["50 g − 30 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "r", 28]], ["row", ["grp", 3, 1, {"k": "box", "t": "10 g"}], ["t", "30 g", "b", 28]]]}, {"k": "gk", "p": [["bal", "50 g", "30 g", -1]]}, {"k": "gk", "p": [["bal", "50 g", "30 g + ?", 0]]}]
  },
  "wedo-3": {
   "goal": "We find: how many grams of dates are left.",
@@ -215,7 +225,9 @@
    "64 − 23 = 41.",
    "41 g are left."
   ],
-  "answer": "64 g − 23 g = 41 g. 41 g of dates are left."
+  "answer": "64 g − 23 g = 41 g. 41 g of dates are left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "", "y", "d"]], "top": "64 g"}]}, 0, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "?1", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "?1", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "41 g", "y"]], "top": "64 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "?", "y", "d"]], "top": "64 g"}]}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["64 g − 23 g = ? g"]}]
  },
  "youdo-0": {
   "goal": "We find: the total mass.",
@@ -223,7 +235,7 @@
    "Draw a bar model. The parts are 10 g and 70 g.",
    "The whole is the total.",
    "Think in tens: 1 ten and 7 tens.",
-   "1 + 7 = 8. 8 tens is 80.",
+   "Add the tens: 1 ten + 7 tens = 8 tens.",
    "So 10 g + 70 g = 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -232,15 +244,17 @@
    "10 + 70 = 80.",
    "The total is 80 g."
   ],
-  "answer": "10 g + 70 g = 80 g. The total mass is 80 g."
+  "answer": "10 g + 70 g = 80 g. The total mass is 80 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten and 7 tens"}]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten + 7 tens = 8 tens"}]]}, {"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]], "top": "80 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten and 7 tens"}]]}, {"k": "eq", "rows": ["10 g + 70 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "10 g"}], ["t", "10 g", "r", 28]], ["row", ["grp", 7, 1, {"k": "box", "t": "10 g"}], ["t", "70 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "10 g and 70 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 80, "t": "?"}]
  },
  "youdo-1": {
   "goal": "We find: how much heavier the car is than the spoon.",
   "steps": [
    "Draw 2 bars from the same start: 50 g and 20 g.",
    "The extra part of the longer bar is the difference.",
-   "Think in tens: 5 − 2 = 3.",
-   "3 tens is 30.",
+   "Think in tens: 5 tens − 2 tens = 3 tens.",
    "So 50 g − 20 g = 30 g."
   ],
   "why": "The difference is the extra part, so we take the smaller from the bigger.",
@@ -250,7 +264,10 @@
    "50 − 20 = 30.",
    "It is 30 g heavier."
   ],
-  "answer": "50 g − 20 g = 30 g. The car is 30 g heavier."
+  "answer": "50 g − 20 g = 30 g. The car is 30 g heavier.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"]], "lab": "spoon"}]}, 0, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 2, 0], "lab": "5 tens − 2 tens = 3 tens"}]]}, {"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"], [30, "30 g", "y"]], "lab": "spoon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"], [30, "?", "y", "d"]], "lab": "spoon"}]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 2, 0], "lab": "5 tens − 2 tens"}]]}, {"k": "eq", "rows": ["50 g − 20 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "r", 28]], ["row", ["grp", 2, 1, {"k": "box", "t": "10 g"}], ["t", "20 g", "b", 28]]]}, {"k": "gk", "p": [["bal", "50 g", "20 g", -1]]}, {"k": "gk", "p": [["bal", "50 g", "20 g + ?", 0]]}]
  },
  "youdo-2": {
   "goal": "We find: the total mass of the bags.",
@@ -284,7 +301,10 @@
    "45 + 32 = 77.",
    "The total is 77 kg."
   ],
-  "answer": "45 kg + 32 kg = 77 kg. The total mass is 77 kg."
+  "answer": "45 kg + 32 kg = 77 kg. The total mass is 77 kg.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]]}]}, 0, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]], "top": "77 kg"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["45 kg + 32 kg = ? kg"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 3, 2, {"lab": "32"}]]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2]}]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2], "lab": "?"}]]}]
  },
  "pre-2": {
   "goal": "We find: 24 + 12 = .",

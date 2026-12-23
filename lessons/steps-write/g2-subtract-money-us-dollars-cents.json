@@ -306,10 +306,10 @@
  "youdo-5": {
   "goal": "We decide: is QR 6 − QR 2 and 40 dh = QR 4 and 40 dh?",
   "steps": [
-   "Exchange QR 1 for 100 dh: QR 6 is QR 5 and 100 dh.",
+   "Exchange QR 1 for 100 dh. QR 6 is QR 5 and 100 dh.",
    "Riyals: 5 − 2 = 3.",
    "Dirhams: 100 − 40 = 60.",
-   "QR 3 and 60 dh is left, not QR 4 and 40 dh.",
+   "Look at what is left and at the card. Are they the same?",
    "So circle False. The answer is QR 3 and 60 dh."
   ],
   "why": "We must take the 40 dh away too, and it comes from 1 riyal.",
@@ -319,7 +319,8 @@
    "100 − 40 = 60 dirhams.",
    "It is false."
   ],
-  "answer": "False. QR 6 − QR 2 and 40 dh = QR 3 and 60 dh."
+  "answer": "False. QR 6 − QR 2 and 40 dh = QR 3 and 60 dh.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["riyals", [[3, "3", "y"], [2, "take 2", "k"]]]], {"top": "QR 5"}], ["eq", "5 − 2 = [3]", 34]]}, {"k": "gk", "p": [["bar", [["dirhams", [[60, "60", "y"], [40, "take 40", "k"]]]], {"top": "100 dh"}], ["eq", "100 − 40 = [60]", 34]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["left", "3", "60"], ["card", "4", "40"]]]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["left", "3", "60"], ["card", "4", "40"]]], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: the difference between QR 5 and QR 4 and 85 dh.",

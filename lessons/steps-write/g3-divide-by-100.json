@@ -366,8 +366,8 @@
  "pre-2": {
   "goal": "We find: how many hundreds make 800.",
   "steps": [
-   "Count in 100s: 100, 200, 300, 400, 500, 600, 700, 800.",
-   "That is 8 counts.",
+   "Draw 800 with hundred blocks.",
+   "Count the blocks in 100s: 100, 200, 300, 400, 500, 600, 700, 800.",
    "So 800 = 8 hundreds."
   ],
   "why": "8 × 100 = 800.",
@@ -375,7 +375,8 @@
    "Count in 100s.",
    "800 is 8 hundreds."
   ],
-  "answer": "800 = 8 hundreds."
+  "answer": "800 = 8 hundreds.",
+  "keep": [0, {"k": "gk", "p": [["b10", 8, 0, 0], ["trk", ["100", "200", "300", "400", "500", "600", "700", "800"]]]}, {"k": "gk", "p": [["b10", 8, 0, 0], ["eq", "800 = [8] hundreds", 34]]}]
  },
  "warm-2": {
   "goal": "We find: a factor pair of 12.",

@@ -191,7 +191,7 @@
   "goal": "We find: 4 more than 12.",
   "steps": [
    "Start at 12.",
-   "Count on 4: 13, 14, 15, 16.",
+   "Count on 4 jumps of 1.",
    "So 12 + 4 = 16."
   ],
   "why": "4 more than 12 is 4 jumps on.",
@@ -200,7 +200,8 @@
    "13, 14, 15, 16.",
    "12 + 4 = 16."
   ],
-  "answer": "4 more than 12 is 16."
+  "answer": "4 more than 12 is 16.",
+  "keep": [{"k": "gk", "p": [["nl", 10, 20, 1, {"l": [10, 20], "m": {"12": "r"}}]]}, 0, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": [10, 20], "j": [[12, 13, "+1", 0], [13, 14, "+1", 0], [14, 15, "+1", 0], [15, 16, "+1", 0]], "m": {"12": "r", "16": "b"}}], ["eq", "12 + 4 = {b:16}"]]}]
  },
  "warm-1": {
   "goal": "We find: how many dots are in 3 groups of 6.",

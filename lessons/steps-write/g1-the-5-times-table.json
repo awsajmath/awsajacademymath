@@ -365,7 +365,9 @@
    "Count up to 50 dh.",
    "The change is 30 dh."
   ],
-  "answer": "30 dh"
+  "answer": "30 dh",
+  "keep": [0, {"k": "open", "stops": ["0", "5", "10", "15", "?"], "jumps": [[0, 1, "5 dh"], [1, 2, "5 dh"], [2, 3, "5 dh"], [3, 4, "5 dh"]]}, {"k": "bar", "rows": [{"parts": [[20, "20 dh", "r"], [30, "?", "y", "d"]], "top": "50 dh"}]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"]]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [0, 3, "30 dh", "b"]]}],
+  "makePics": [-1, -1, {"k": "open", "stops": ["20 dh", "50 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "20 dh → 50 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-7": {
   "goal": "We decide: is Asma right that 5 × 7 = 30?",

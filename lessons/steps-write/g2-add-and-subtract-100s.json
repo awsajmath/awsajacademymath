@@ -198,19 +198,19 @@
  "youdo-6": {
   "goal": "We find: how many Tamim added.",
   "steps": [
-   "Eman: 731 − 300. 7 hundreds − 3 hundreds = 4 hundreds.",
-   "Eman finishes at 431.",
-   "Tamim finishes at 431 too. 231 + ? = 431.",
-   "The hundreds go from 2 to 4. That is 2 hundreds.",
+   "Eman starts at 731. Jump back 3 hundreds.",
+   "Eman lands on 431. Tamim must land on 431 too.",
+   "Tamim starts at 231. Jump on in hundreds to 431. Count the jumps.",
    "So 231 + 200 = 431. Tamim added 200."
   ],
-  "why": "Only the hundreds changed, from 2 to 4, so Tamim added 200.",
+  "why": "2 jumps of 100 go from 231 to 431.",
   "say": [
    "731 − 300 = 431.",
    "231 + 200 = 431.",
    "Tamim added 200."
   ],
-  "answer": "Tamim added 200."
+  "answer": "Tamim added 200.",
+  "keep": [2, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[731, 631, "", 0], [631, 531, "", 0], [531, 431, "", 0]], "l": []}], ["eq", "731 − 300 = [431]", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [?] = 431", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [200] = 431", 34]]}]
  },
  "exit-0": {
   "goal": "We find: 462 + 300 and 845 − 800.",
@@ -264,19 +264,19 @@
  "youdo-4": {
   "goal": "We find: the missing numbers in 148 + ? = 648 and 397 − ? = 197.",
   "steps": [
-   "148 to 648: the tens and ones stay. Hundreds go from 1 to 6.",
-   "6 − 1 = 5, so we add 500.",
-   "397 to 197: hundreds go from 3 to 1.",
-   "3 − 1 = 2, so we take away 200.",
+   "Start at 148. Jump on in hundreds to 648. Count the jumps.",
+   "Start at 197. Jump on in hundreds to 397. Count the jumps.",
+   "How much is 5 jumps of 100? How much is 2 jumps of 100?",
    "So 148 + 500 = 648 and 397 − 200 = 197."
   ],
-  "why": "Only the hundreds digit changes each time, so the missing numbers are hundreds.",
+  "why": "Only the hundreds change: 5 jumps of 100 and 2 jumps of 100.",
   "say": [
    "Only the hundreds change.",
    "148 + 500 = 648.",
    "397 − 200 = 197."
   ],
-  "answer": "The missing numbers are 500 and 200."
+  "answer": "The missing numbers are 500 and 200.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "5 jumps of 100 = [?]", 34], ["eq", "2 jumps of 100 = [?]", 34]]}, {"k": "gk", "p": [["eq", "148 + [500] = 648", 34], ["eq", "397 − [200] = 197", 34]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 736 − 700 = 036 correct?",

@@ -286,7 +286,9 @@
    "The circle is on the right.",
    "It is not on the left."
   ],
-  "answer": "False. The circle is to the right of the square."
+  "answer": "False. The circle is to the right of the square.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["sh", "square", {"z": 110, "c": "b"}], ["t", "start here", "b"]], ["sh", "circle", {"z": 110, "c": "y"}]]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "you point right"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["col", ["t", "←", "b", 50], ["t", "Tamim: left"]], ["col", ["t", "→", "r", 50], ["t", "you: right"]]]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["opt", ["True", ["False", "now"]]]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "start at the square, point to the circle"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["t", "Tamim: left"], ["t", "←", "b", 50]]]}, -1]
  },
  "youdo-6": {
   "goal": "We find: the color of each box.",

@@ -3,7 +3,7 @@
   "goal": "We find: the hours in 1 day.",
   "steps": [
    "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours: 12 + 12 = 24.",
+   "Each time round is 12 hours. Add 12 + 12.",
    "So 1 day = 24 hours."
   ],
   "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
@@ -12,7 +12,8 @@
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
-  "answer": "1 day = 24 hours."
+  "answer": "1 day = 24 hours.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
  },
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
@@ -34,7 +35,7 @@
   "steps": [
    "Start at 3:00.",
    "Count on in 5s to 3:30: 05, 10, 15, 20, 25, 30.",
-   "That is 6 jumps of 5: 30 minutes.",
+   "Count the jumps: 6 jumps of 5.",
    "So from 3:00 to 3:30 is 30 minutes."
   ],
   "why": "From 3:00 to 3:30 the long hand moves 30 minutes.",
@@ -43,14 +44,15 @@
    "Count on in 5s.",
    "It is 30 minutes."
   ],
-  "answer": "From 3:00 to 3:30 is 30 minutes."
+  "answer": "From 3:00 to 3:30 is 30 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 180, 210, 5, {"j": [], "m": {"180": "r", "210": "k"}, "n": {"180": "3:00", "185": "05", "190": "10", "195": "15", "200": "20", "205": "25", "210": "3:30"}}]]}, {"k": "gk", "p": [["nl", 180, 210, 5, {"j": [[180, 185, "", 1], [185, 190, "", 1], [190, 195, "", 1], [195, 200, "", 1], [200, 205, "", 1], [205, 210, "", 1]], "m": {"180": "r", "210": "k"}, "n": {"180": "3:00", "185": "05", "190": "10", "195": "15", "200": "20", "205": "25", "210": "3:30"}}]]}, {"k": "gk", "p": [["nl", 180, 210, 5, {"j": [[180, 185, "1", 1], [185, 190, "2", 1], [190, 195, "3", 1], [195, 200, "4", 1], [200, 205, "5", 1], [205, 210, "6", 1]], "m": {"180": "r", "210": "k"}, "n": {"180": "3:00", "185": "05", "190": "10", "195": "15", "200": "20", "205": "25", "210": "3:30"}}]]}, {"k": "gk", "p": [["nl", 180, 210, 30, {"j": [[180, 210, "30 min", 1]], "m": {"180": "r", "210": "k"}, "n": {"180": "3:00", "210": "3:30"}}]]}]
  },
  "ido-0": {
   "goal": "We find: the minutes from 2:10 to 2:40.",
   "steps": [
    "Start at 2:10.",
    "Count on in 5s to 2:40: 15, 20, 25, 30, 35, 40.",
-   "That is 6 jumps of 5: 30 minutes.",
+   "Count the jumps: 6 jumps of 5.",
    "So from 2:10 to 2:40 is 30 minutes."
   ],
   "why": "From 2:10 to 2:40 the long hand moves 30 minutes.",
@@ -59,7 +61,8 @@
    "Count on in 5s.",
    "It is 30 minutes."
   ],
-  "answer": "From 2:10 to 2:40 is 30 minutes."
+  "answer": "From 2:10 to 2:40 is 30 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 130, 160, 5, {"j": [], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 5, {"j": [[130, 135, "", 1], [135, 140, "", 1], [140, 145, "", 1], [145, 150, "", 1], [150, 155, "", 1], [155, 160, "", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 5, {"j": [[130, 135, "1", 1], [135, 140, "2", 1], [140, 145, "3", 1], [145, 150, "4", 1], [150, 155, "5", 1], [155, 160, "6", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 30, {"j": [[130, 160, "30 min", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "160": "2:40"}}]]}]
  },
  "ido-1": {
   "goal": "We find: the minutes from 3:35 to 4:12.",
@@ -67,7 +70,7 @@
    "Start at 3:35. Jump to the o’clock first.",
    "Jump to 4:00: 25 minutes.",
    "Jump to 4:12: 12 minutes.",
-   "Add the jumps: 25 + 12 = 37 minutes.",
+   "Add the jumps: 25 + 12.",
    "So 25 + 12 = 37. From 3:35 to 4:12 is 37 minutes."
   ],
   "why": "The jumps 25 minutes + 12 minutes make 37 minutes.",
@@ -76,25 +79,26 @@
    "Jump to the o’clock first.",
    "It is 37 minutes."
   ],
-  "answer": "25 + 12 = 37. From 3:35 to 4:12 is 37 minutes."
+  "answer": "25 + 12 = 37. From 3:35 to 4:12 is 37 minutes.",
+  "keep": [{"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"], [0, 2, "37 min", "b"]]}]
  },
  "ido-2": {
   "goal": "We find: the hours and minutes from 1:20 to 2:45.",
   "steps": [
-   "Start at 1:20. Jump to the o’clock first.",
-   "Jump to 2:00: 40 minutes.",
-   "Jump to 2:45: 45 minutes.",
-   "Add: 40 + 45 = 85 minutes.",
-   "85 minutes is 60 + 25: 1 hour and 25 minutes.",
+   "Start at 1:20. Jump the hours first.",
+   "Jump 1 hour to 2:20.",
+   "Jump 25 minutes to 2:45.",
+   "Add the jumps: 1 hour + 25 minutes.",
    "So from 1:20 to 2:45 is 1 hour and 25 minutes."
   ],
-  "why": "The jumps 40 minutes + 45 minutes make 1 hour and 25 minutes.",
+  "why": "The jumps 1 hour + 25 minutes make 1 hour and 25 minutes.",
   "say": [
    "Start at 1:20.",
-   "Jump to the o’clock first.",
+   "Jump the hours first.",
    "It is 1 hour and 25 minutes."
   ],
-  "answer": "From 1:20 to 2:45 is 1 hour and 25 minutes."
+  "answer": "From 1:20 to 2:45 is 1 hour and 25 minutes.",
+  "keep": [{"k": "open", "stops": ["1:20", "2:20", "2:45"], "at": [0.0, 70.6, 100.0]}, {"k": "open", "stops": ["1:20", "2:20", "2:45"], "at": [0.0, 70.6, 100.0], "jumps": [[0, 1, "1 h"]]}, {"k": "open", "stops": ["1:20", "2:20", "2:45"], "at": [0.0, 70.6, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "25 min"]]}, {"k": "open", "stops": ["1:20", "2:20", "2:45"], "at": [0.0, 70.6, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "25 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["1:20", "2:20", "2:45"], "at": [0.0, 70.6, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "25 min"], [0, 2, "1 h 25 min", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: the minutes from 5:25 to 5:50.",
@@ -178,9 +182,9 @@
  "wedo-3": {
   "goal": "We decide: <, > or = for the 2 durations.",
   "steps": [
-   "9:00 to 9:40: count on 40 minutes.",
+   "9:00 to 9:40: count on in 5s, 8 jumps: 40 minutes.",
    "2:10 to 2:45: count on in 5s, 7 jumps: 35 minutes.",
-   "Compare 40 and 35. 40 is greater.",
+   "Compare 40 and 35. Which bar is longer?",
    "So 9:00 to 9:40 > 2:10 to 2:45."
   ],
   "why": "40 minutes is longer than 35 minutes.",
@@ -189,14 +193,15 @@
    "40 minutes and 35 minutes.",
    "40 > 35."
   ],
-  "answer": "9:00 to 9:40 > 2:10 to 2:45 (40 minutes > 35 minutes)."
+  "answer": "9:00 to 9:40 > 2:10 to 2:45 (40 minutes > 35 minutes).",
+  "keep": [{"k": "gk", "p": [["nl", 0, 60, 5, {"m": {"10": "", "50": ""}, "j": [[10, 15, "5", 1], [15, 20, "5", 1], [20, 25, "5", 1], [25, 30, "5", 1], [30, 35, "5", 1], [35, 40, "5", 1], [40, 45, "5", 1], [45, 50, "5", 1]], "l": [10, 50], "n": {"10": "9:00", "50": "9:40"}}], ["eq", "8 jumps of 5 = 40 minutes", 34]]}, {"k": "gk", "p": [["nl", 0, 60, 5, {"m": {"10": "", "45": ""}, "j": [[10, 15, "5", 1], [15, 20, "5", 1], [20, 25, "5", 1], [25, 30, "5", 1], [30, 35, "5", 1], [35, 40, "5", 1], [40, 45, "5", 1]], "l": [10, 45], "n": {"10": "2:10", "45": "2:45"}}], ["eq", "7 jumps of 5 = 35 minutes", 34]]}, {"k": "gk", "p": [["bar", [["9:00 to 9:40", [[40, "40 minutes", "r"]]], ["2:10 to 2:45", [[35, "35 minutes", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["9:00 to 9:40", [[40, "40 minutes", "r"]]], ["2:10 to 2:45", [[35, "35 minutes", "b"]]]]], ["eq", "{r:9:00 to 9:40} [>] {b:2:10 to 2:45}", 28]]}]
  },
  "youdo-0": {
   "goal": "We find: the minutes from 6:00 to 6:30.",
   "steps": [
    "Start at 6:00.",
    "Count on in 5s to 6:30: 05, 10, 15, 20, 25, 30.",
-   "That is 6 jumps of 5: 30 minutes.",
+   "Count the jumps: 6 jumps of 5.",
    "So from 6:00 to 6:30 is 30 minutes."
   ],
   "why": "From 6:00 to 6:30 the long hand moves 30 minutes.",
@@ -205,7 +210,8 @@
    "Count on in 5s.",
    "It is 30 minutes."
   ],
-  "answer": "From 6:00 to 6:30 is 30 minutes."
+  "answer": "From 6:00 to 6:30 is 30 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 360, 390, 5, {"j": [], "m": {"360": "r", "390": "k"}, "n": {"360": "6:00", "365": "05", "370": "10", "375": "15", "380": "20", "385": "25", "390": "6:30"}}]]}, {"k": "gk", "p": [["nl", 360, 390, 5, {"j": [[360, 365, "", 1], [365, 370, "", 1], [370, 375, "", 1], [375, 380, "", 1], [380, 385, "", 1], [385, 390, "", 1]], "m": {"360": "r", "390": "k"}, "n": {"360": "6:00", "365": "05", "370": "10", "375": "15", "380": "20", "385": "25", "390": "6:30"}}]]}, {"k": "gk", "p": [["nl", 360, 390, 5, {"j": [[360, 365, "1", 1], [365, 370, "2", 1], [370, 375, "3", 1], [375, 380, "4", 1], [380, 385, "5", 1], [385, 390, "6", 1]], "m": {"360": "r", "390": "k"}, "n": {"360": "6:00", "365": "05", "370": "10", "375": "15", "380": "20", "385": "25", "390": "6:30"}}]]}, {"k": "gk", "p": [["nl", 360, 390, 30, {"j": [[360, 390, "30 min", 1]], "m": {"360": "r", "390": "k"}, "n": {"360": "6:00", "390": "6:30"}}]]}]
  },
  "youdo-1": {
   "goal": "We find: the minutes from 1:05 to 1:50.",
@@ -244,7 +250,7 @@
    "Start at 7:40. Jump to the o’clock first.",
    "Jump to 8:00: 20 minutes.",
    "Jump to 8:15: 15 minutes.",
-   "Add the jumps: 20 + 15 = 35 minutes.",
+   "Add the jumps: 20 + 15.",
    "So from 7:40 to 8:15 is 35 minutes."
   ],
   "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
@@ -253,7 +259,8 @@
    "Jump to the o’clock first.",
    "It is 35 minutes."
   ],
-  "answer": "From 7:40 to 8:15 is 35 minutes."
+  "answer": "From 7:40 to 8:15 is 35 minutes.",
+  "keep": [{"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]]}]
  },
  "youdo-6": {
   "goal": "We find: how long each film is, and the longer film.",
@@ -311,9 +318,9 @@
  "youdo-2": {
   "goal": "We decide: the duration from 7:00 to 8:00.",
   "steps": [
-   "Start at 7:00. The long hand goes all the way round to 8:00.",
-   "Once round is 1 hour.",
-   "a) 1 minute and b) 30 minutes are too short. d) 100 minutes: no.",
+   "Start at 7:00. The minute hand goes all the way round to 8:00.",
+   "Once round is 60 minutes.",
+   "1 minute and 30 minutes are too short. 100 minutes is too long.",
    "So circle c) 1 hour."
   ],
   "why": "One o’clock to the next o’clock is 60 minutes: 1 hour.",
@@ -321,7 +328,8 @@
    "One o’clock to the next",
    "is 1 hour."
   ],
-  "answer": "From 7:00 to 8:00 is c) 1 hour."
+  "answer": "From 7:00 to 8:00 is c) 1 hour.",
+  "keep": [-1, 1, {"k": "gk", "p": [["clk", 8, 0, {"a": [0, 60], "r": 80}], ["t", "once round: 60 minutes"]]}, 2, {"k": "gk", "p": [["clk", 8, 0, {"r": 70, "lab": "8:00"}], ["opt", ["a) 1 minute", "b) 30 minutes", ["c) 1 hour", "now"], "d) 100 minutes"], {"per": 2}]]}]
  },
  "youdo-4": {
   "goal": "We find: the minutes from 11:45 to 12:30.",
@@ -357,20 +365,20 @@
  "youdo-5": {
   "goal": "We find: how long Omar is at the park.",
   "steps": [
-   "Start at 2:50. Jump to the o’clock first.",
-   "Jump to 3:00: 10 minutes.",
-   "Jump to 4:00: 1 hour.",
-   "Jump to 4:35: 35 minutes.",
-   "Add the minutes: 10 + 35 = 45. Then add 1 hour.",
+   "Start at 2:50. Jump the hours first.",
+   "Jump 1 hour to 3:50.",
+   "Jump 45 minutes to 4:35.",
+   "Add the jumps: 1 hour + 45 minutes.",
    "So Omar is at the park for 1 hour and 45 minutes."
   ],
-  "why": "The jumps 10 minutes + 1 hour + 35 minutes make 1 hour and 45 minutes.",
+  "why": "The jumps 1 hour + 45 minutes make 1 hour and 45 minutes.",
   "say": [
    "Start at 2:50.",
-   "Jump to the o’clock first.",
+   "Jump the hours first.",
    "It is 1 hour and 45 minutes."
   ],
-  "answer": "Omar is at the park for 1 hour and 45 minutes."
+  "answer": "Omar is at the park for 1 hour and 45 minutes.",
+  "keep": [{"k": "open", "stops": ["2:50", "3:50", "4:35"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["2:50", "3:50", "4:35"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "1 h"]]}, {"k": "open", "stops": ["2:50", "3:50", "4:35"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "45 min"]]}, {"k": "open", "stops": ["2:50", "3:50", "4:35"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "45 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["2:50", "3:50", "4:35"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "1 h"], [1, 2, "45 min"], [0, 2, "1 h 45 min", "b"]]}]
  },
  "youdo-7": {
   "goal": "We decide: is it 60 minutes from 4:50 to 5:10?",

@@ -407,6 +407,7 @@
    "2 thousands is 2,000.",
    "3 thousands is 3,000."
   ],
-  "answer": "2,478 is between 2,000 and 3,000."
+  "answer": "2,478 is between 2,000 and 3,000.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 2000, 3000, 100, {"l": [], "m": {"2000": "b", "2478": "r", "3000": "b"}}]]}]
  }
 }

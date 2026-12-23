@@ -349,7 +349,7 @@
   "goal": "We find: how many days are in 2 weeks.",
   "steps": [
    "1 week has 7 days.",
-   "2 weeks: 7 + 7 = 14.",
+   "Draw 2 weeks. Add the days: 7 + 7.",
    "So 2 weeks have 14 days."
   ],
   "why": "2 × 7 = 14.",
@@ -358,7 +358,8 @@
    "7 + 7 = 14.",
    "2 weeks is 14 days."
   ],
-  "answer": "There are 14 days in 2 weeks."
+  "answer": "There are 14 days in 2 weeks.",
+  "keep": [0, 1, {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}], ["eq", "7 + 7 = [14]", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: why we write a.m. or p.m.",

@@ -146,14 +146,15 @@
    "Mo gets 5,000.",
    "Khadija's estimate is closer."
   ],
-  "answer": "Khadija's estimate, 5,900, is closer."
+  "answer": "Khadija's estimate, 5,900, is closer.",
+  "keep": [{"k": "gk", "p": [["eq", "{r:3,456} is about {b:3,500}", 32], ["eq", "{r:2,389} is about {b:2,400}", 32], ["eq", "3,500 + 2,400 = {b:5,900}"]]}, {"k": "gk", "p": [["eq", "{r:3,456} is about {b:3,000}", 32], ["eq", "{r:2,389} is about {b:2,000}", 32], ["eq", "3,000 + 2,000 = {b:5,000}"]]}, {"k": "line", "lo": 5800, "hi": 5950, "step": 5, "lab": [5845, 5900], "pts": [[5845, "exact", "g"], [5900, "Khadija", "r"]], "jumps": [[5845, 5900, "55"]]}, {"k": "line", "lo": 4800, "hi": 6000, "step": 100, "lab": [5000], "pts": [[5845, "5,845", "g"], [5000, "Mo", "b"]], "jumps": [[5845, 5000, "845"]]}, {"k": "tab", "head": ["", "estimate", "how far away"], "rows": [["Khadija", "5,900", "55"], ["Mo", "5,000", "845"]], "hr": [0], "first": true}]
  },
  "wedo-3": {
   "goal": "We decide: is Ali right that 4,527 + 1,386 = 3,141?",
   "steps": [
    "4,527 rounds to 4,500. 1,386 rounds to 1,400.",
-   "4,500 + 1,400 = 5,900.",
-   "3,141 is far from 5,900.",
+   "Add the rounded numbers: 4,500 + 1,400.",
+   "We add, so the total is more than 4,527. Ali's 3,141 is less.",
    "So 4,500 + 1,400 = 5,900. Circle No: Ali is not right."
   ],
   "why": "The answer must be about 5,900, and 3,141 is much smaller. Ali subtracted. The exact answer is 5,913.",
@@ -162,7 +163,8 @@
    "3,141 is far from it.",
    "Ali is not right."
   ],
-  "answer": "4,500 + 1,400 = 5,900. No, Ali is not right."
+  "answer": "4,500 + 1,400 = 5,900. No, Ali is not right.",
+  "keep": [{"k": "gk", "p": [["nl", 4500, 4600, 10, {"m": {"4527": "r"}, "l": [4500, 4600], "j": [[4527, 4500, "", 1]]}], ["nl", 1300, 1400, 10, {"m": {"1386": "r"}, "l": [1300, 1400], "j": [[1386, 1400, "", 1]]}]]}, 1, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["eq", "4,500 + 1,400 = {r:5,900}"]]}]
  },
  "youdo-0": {
   "goal": "We find: an estimate of 682 + 219.",
@@ -316,8 +318,8 @@
   "goal": "We decide: why is Saad wrong about 2,568 + 1,745?",
   "steps": [
    "2,568 rounds to 2,600. 1,745 rounds to 1,700.",
-   "2,600 + 1,700 = 4,300.",
-   "3,213 is far from 4,300.",
+   "Add the rounded numbers: 2,600 + 1,700.",
+   "Compare. Saad's 3,213 is too small.",
    "So 2,568 + 1,745 is about 4,300. Saad is wrong."
   ],
   "why": "The answer must be near 4,300, and 3,213 is much smaller. The exact answer is 4,313.",
@@ -326,7 +328,8 @@
    "3,213 is far from it.",
    "Saad is wrong."
   ],
-  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong."
+  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong.",
+  "keep": [{"k": "gk", "p": [["nl", 2500, 2600, 10, {"m": {"2568": "r"}, "l": [2500, 2600], "j": [[2568, 2600, "", 1]]}], ["nl", 1700, 1800, 10, {"m": {"1745": "r"}, "l": [1700, 1800], "j": [[1745, 1700, "", 1]]}]]}, {"k": "bar", "rows": [{"parts": [[2600, "2,600", "r"], [1700, "1,700", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "add", "parts": [[2600, "2,600", "r"], [1700, "1,700", "b"]]}, {"lab": "Saad says", "parts": [[3213, "3,213", "p"]]}]}, {"k": "gk", "p": [["eq", "2,568 + 1,745"], ["eq", "is about {r:4,300}"], ["t", "Saad says 3,213. It is too small."]]}]
  },
  "warm-0": {
   "goal": "We find: 4 × 8 = ?",

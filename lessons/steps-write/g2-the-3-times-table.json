@@ -424,11 +424,9 @@
  "youdo-4": {
   "goal": "We find: ? ÷ 3 = 5, 3 × ? = 24, ? × 3 = 0",
   "steps": [
-   "? ÷ 3 = 5 means 5 groups of 3: 3, 6, 9, 12, 15.",
-   "The whole is 15.",
-   "Count in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
-   "That is 8 jumps.",
-   "0 groups of 3 is 0.",
+   "? ÷ 3 = 5 means 5 groups of 3 make the whole. Find 5 × 3.",
+   "Count in 3s to 24. Count the jumps.",
+   "3 groups have 0 in all. How many are in each group?",
    "So 15 ÷ 3 = 5, 3 × 8 = 24, 0 × 3 = 0."
   ],
   "why": "5 × 3 = 15, 8 × 3 = 24, and 0 groups of 3 is 0.",
@@ -437,7 +435,8 @@
    "3 × 8 = 24.",
    "0 groups of 3 is 0."
   ],
-  "answer": "15 ÷ 3 = 5, 3 × 8 = 24, and 0 × 3 = 0."
+  "answer": "15 ÷ 3 = 5, 3 × 8 = 24, and 0 × 3 = 0.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "[15] ÷ 3 = 5", 36], ["eq", "3 × [8] = 24", 36], ["eq", "[0] × 3 = 0", 36]]}]
  },
  "youdo-5": {
   "goal": "We find: the missing value of the bar.",

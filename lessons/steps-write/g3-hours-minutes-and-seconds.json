@@ -92,7 +92,8 @@
    "3 hours is 180 minutes.",
    "200 minutes is longer."
   ],
-  "answer": "200 minutes is longer."
+  "answer": "200 minutes is longer.",
+  "keep": [0, {"k": "bar", "rows": [{"lab": "3 hours", "parts": [[60, "60 min", "b"], [60, "60 min", "b"], [60, "60 min", "b"]], "top": "180 minutes"}]}, {"k": "bar", "rows": [{"lab": "200 min", "parts": [[200, "200 min", "r"]]}, {"lab": "3 hours", "parts": [[180, "180 min", "b"]]}]}, {"k": "cards", "items": ["200 minutes", "3 hours"], "now": [0], "dim": [1]}]
  },
  "wedo-2": {
   "goal": "We find: the time 52 minutes after 11:49.",

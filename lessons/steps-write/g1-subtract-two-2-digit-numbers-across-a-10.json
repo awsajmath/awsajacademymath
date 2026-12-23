@@ -93,7 +93,8 @@
    "56 − 29 = 27.",
    "27 counters are orange."
   ],
-  "answer": "56 − 29 = 27. 27 counters are orange."
+  "answer": "56 − 29 = 27. 27 counters are orange.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many counters are orange.", "k", 26]}, {"k": "story", "nums": ["56", "29"], "q": "Find how many counters are orange."}, {"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, [{"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, {"k": "eq", "rows": ["56 − 29 = ?"]}], {"k": "col", "op": "−", "rows": ["56", "29"], "ans": "?", "heads": true, "ex": {"1": "4", "0": "16"}}, [{"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, {"k": "eq", "rows": ["56 − 29 = ?"]}]]
  },
  "ido-0": {
   "goal": "We find: 34 − 5.",

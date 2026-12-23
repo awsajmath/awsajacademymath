@@ -92,7 +92,9 @@
    "Count up to QR 10.",
    "The change is QR 4."
   ],
-  "answer": "QR 4"
+  "answer": "QR 4",
+  "keep": [{"k": "open", "stops": ["QR 6", "QR 10"], "jumps": []}, {"k": "line", "lo": 6, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"]]}, {"k": "line", "lo": 6, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"], [6, 10, "QR 4", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 6", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {}], ["t", "QR 6 → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "ido-1": {
   "goal": "We find: the change from QR 5 for QR 2 and 60 dh.",
@@ -108,7 +110,10 @@
    "Then notes to QR 5.",
    "QR 2 and 40 dh."
   ],
-  "answer": "QR 2 and 40 dh"
+  "answer": "QR 2 and 40 dh",
+  "keep": [{"k": "open", "stops": ["QR 2 and 60 dh", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 2 and 60 dh", "QR 3", "QR 5"], "jumps": [[0, 1, "40 dh"]]}, {"k": "open", "stops": ["QR 2 and 60 dh", "QR 3", "QR 5"], "jumps": [[0, 1, "40 dh"], [1, 2, "QR 2"]]}, {"k": "open", "stops": ["QR 2 and 60 dh", "QR 3", "QR 5"], "jumps": [[0, 1, "40 dh"], [1, 2, "QR 2"], [0, 2, "QR 2 and 40 dh", "b"]]}],
+  "seePics": [-1, -1, -1, {"k": "open", "stops": ["QR 2 and 60 dh", "QR 3", "QR 5"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 2 and 60 dh", "QR 5"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25", "c10", "c5"], {}], ["t", "QR 2 and 60 dh → QR 3", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c5", "n1", "n1"], {}], ["t", "QR 2 and 60 dh → QR 5", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c5", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "pre-1": {
   "goal": "We find: QR 10 − QR 4 = ?",
@@ -123,7 +128,8 @@
    "Count up to QR 10.",
    "QR 6."
   ],
-  "answer": "QR 6"
+  "answer": "QR 6",
+  "keep": [{"k": "open", "stops": ["QR 4", "QR 10"], "jumps": []}, {"k": "line", "lo": 4, "hi": 10, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "1"], [6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"]]}, {"k": "line", "lo": 4, "hi": 10, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "1"], [6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"], [4, 10, "QR 6", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: QR 10 − QR 2 = ?",
@@ -154,7 +160,10 @@
    "Then notes to QR 10.",
    "QR 1 and 50 dh."
   ],
-  "answer": "QR 1 and 50 dh"
+  "answer": "QR 1 and 50 dh",
+  "keep": [{"k": "open", "stops": ["QR 8 and 50 dh", "QR 10"], "jumps": []}, {"k": "open", "stops": ["QR 8 and 50 dh", "QR 9", "QR 10"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 8 and 50 dh", "QR 9", "QR 10"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 1"]]}, {"k": "open", "stops": ["QR 8 and 50 dh", "QR 9", "QR 10"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 1"], [0, 2, "QR 1 and 50 dh", "b"]]}],
+  "seePics": [-1, -1, -1, {"k": "open", "stops": ["QR 8 and 50 dh", "QR 9", "QR 10"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 8 and 50 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50"], {}], ["t", "QR 8 and 50 dh → QR 9", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n1"], {}], ["t", "QR 8 and 50 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-0": {
   "goal": "We find: QR 10 − QR 4 = ?",
@@ -330,7 +339,8 @@
    "QR 1 to QR 5.",
    "QR 1 and 60 dh."
   ],
-  "answer": "The juice costs QR 1 and 60 dh."
+  "answer": "The juice costs QR 1 and 60 dh.",
+  "keep": [{"k": "gk", "p": [["nl", 300, 500, 20, {"m": {"340": "r"}, "j": [], "l": [300, 400, 500], "n": {"300": "QR 3", "400": "QR 4", "500": "QR 5", "340": "40 dh"}}]]}, {"k": "gk", "p": [["nl", 300, 500, 20, {"m": {"340": "r"}, "j": [[340, 400, "60 dh", 1]], "l": [300, 400, 500], "n": {"300": "QR 3", "400": "QR 4", "500": "QR 5", "340": "40 dh"}}]]}, {"k": "gk", "p": [["nl", 300, 500, 20, {"m": {"340": "r"}, "j": [[340, 400, "60 dh", 0], [400, 500, "QR 1", 1]], "l": [300, 400, 500], "n": {"300": "QR 3", "400": "QR 4", "500": "QR 5", "340": "40 dh"}}]]}, {"k": "gk", "p": [["bar", [["", [[340, "change QR 3 and 40 dh", "b"], [160, "juice", "y"]]]], {"top": "QR 5"}], ["eq", "juice = [QR 1 and 60 dh]", 28]]}]
  },
  "youdo-5": {
   "goal": "We decide: is QR 5 − QR 2 and 50 dh the same as QR 2 and 50 dh?",
@@ -346,7 +356,8 @@
    "QR 2 to QR 5.",
    "It is true."
   ],
-  "answer": "True. The change is QR 2 and 50 dh."
+  "answer": "True. The change is QR 2 and 50 dh.",
+  "keep": [-1, {"k": "gk", "p": [["nl", 200, 500, 50, {"m": {"250": "r"}, "j": [], "l": [200, 300, 400, 500], "n": {"200": "QR 2", "300": "QR 3", "400": "QR 4", "500": "QR 5", "250": "50 dh"}}]]}, {"k": "gk", "p": [["nl", 200, 500, 50, {"m": {"250": "r"}, "j": [[250, 300, "50 dh", 1]], "l": [200, 300, 400, 500], "n": {"200": "QR 2", "300": "QR 3", "400": "QR 4", "500": "QR 5", "250": "50 dh"}}]]}, {"k": "gk", "p": [["nl", 200, 500, 50, {"m": {"250": "r"}, "j": [[250, 300, "50 dh", 0], [300, 500, "QR 2", 1]], "l": [200, 300, 400, 500], "n": {"200": "QR 2", "300": "QR 3", "400": "QR 4", "500": "QR 5", "250": "50 dh"}}]]}, {"k": "gk", "p": [["eq", "50 dh + QR 2 = [QR 2 and 50 dh]", 26], ["opt", [["True", "now"], "False"]]]}]
  },
  "youdo-6": {
   "goal": "We find: which breakfast Ms Noor buys.",

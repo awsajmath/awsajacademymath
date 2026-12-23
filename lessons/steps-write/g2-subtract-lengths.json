@@ -294,7 +294,7 @@
   "goal": "We find: the difference between 2 and 6.",
   "steps": [
    "The difference is the gap from 2 to 6.",
-   "Start at 2. Count on: 3, 4, 5, 6. That is 4 jumps.",
+   "Start at 2. Count the jumps to 6.",
    "So the difference is 4."
   ],
   "why": "6 is 4 more than 2: 6 − 2 = 4.",
@@ -303,16 +303,17 @@
    "Count on to 6.",
    "4 jumps. The difference is 4."
   ],
-  "answer": "The difference between 2 and 6 is 4."
+  "answer": "The difference between 2 and 6 is 4.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["6", [[6, "6", "b"]]], ["2", [[2, "2", "r"], [4, "4", "y"]]]], {}], ["eq", "6 − 2 = [4]", 34]]}]
  },
  "wedo-3": {
   "goal": "We decide: is each row true or false?",
   "steps": [
-   "Row 1: 20 mm = 2 cm. 6 cm − 2 cm = 4 cm.",
-   "4 cm is not 4 mm. Row 1 is false.",
-   "Row 2: 1 m = 100 cm. 100 − 30 = 70.",
-   "70 cm is left. Row 2 is true.",
-   "So circle False, then True."
+   "Row 1: change 20 mm to cm. 20 mm = 2 cm.",
+   "6 cm − 2 cm = 4 cm. Look at the unit on the card.",
+   "Row 2: 1 m = 100 cm. Take away 30 cm.",
+   "100 cm − 30 cm = 70 cm. Look at the card.",
+   "So circle False, then True. Row 1 is 4 cm, not 4 mm."
   ],
   "why": "We change to the same unit first, and we check the unit in the answer.",
   "say": [
@@ -321,7 +322,8 @@
    "1 m is 100 cm.",
    "100 − 30 = 70."
   ],
-  "answer": "Row 1 is false (it is 4 cm). Row 2 is true."
+  "answer": "Row 1 is false (it is 4 cm). Row 2 is true.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[4, "4 cm", "y"], [2, "cut 2 cm", "k"]]]], {"top": "6 cm"}], ["eq", "6 cm − 2 cm = [4] cm", 34], ["t", "The card says 4 mm.", "k", 24]]}, 2, {"k": "gk", "p": [["bar", [["", [[70, "70 cm", "y"], [30, "cut 30 cm", "k"]]]], {"top": "1 m = 100 cm"}], ["eq", "100 cm − 30 cm = [70] cm", 34], ["t", "The card says 70 cm.", "k", 24]]}, {"k": "gk", "p": [["tbl", [["6 cm − 20 mm = 4 mm", "False"], ["1 m − 30 cm = 70 cm", "True"]]]]}]
  },
  "youdo-5": {
   "goal": "We find: how long the ribbon is now.",

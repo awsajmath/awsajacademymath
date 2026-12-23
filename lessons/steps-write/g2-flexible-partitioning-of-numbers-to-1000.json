@@ -381,8 +381,8 @@
   "goal": "We find: 2 new ways to partition 352.",
   "steps": [
    "Start: 352 = 300 + 50 + 2.",
-   "Exchange 1 hundred for 10 tens: 200 + 150 + 2.",
-   "Or exchange 1 ten for 10 ones: 300 + 40 + 12.",
+   "Exchange 1 hundred for 10 tens. How much is each part?",
+   "Start again. Exchange 1 ten for 10 ones. How much is each part?",
    "So 352 = 200 + 150 + 2 and 352 = 300 + 40 + 12."
   ],
   "why": "An exchange moves value to a smaller place; the whole stays 352.",
@@ -391,7 +391,8 @@
    "Or exchange 1 ten.",
    "Both still make 352."
   ],
-  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12"
+  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "352 = 200 + 150 + 2", 34], ["eq", "352 = 300 + 40 + 12", 34]]}]
  },
  "warm-3": {
   "goal": "We find: 75 − 40 = ?",

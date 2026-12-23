@@ -279,8 +279,8 @@
  "pre-2": {
   "goal": "We find: the order of 15, 9 and 12, smallest first.",
   "steps": [
-   "9 has no tens. It is the smallest.",
-   "12 and 15 both have 1 ten. 2 ones is less than 5 ones.",
+   "Draw a bar for each number. The shortest bar is the smallest number.",
+   "Find the numbers on a number line. Read from left to right.",
    "So the order is 9, 12, 15."
   ],
   "why": "9 < 12 and 12 < 15.",
@@ -288,7 +288,8 @@
    "Start with the smallest.",
    "9, 12, 15."
   ],
-  "answer": "The order is 9, 12, 15."
+  "answer": "The order is 9, 12, 15.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["9", [[9, "9", "b"]]], ["12", [[12, "12", "g"]]], ["15", [[15, "15", "r"]]]], {}]]}]
  },
  "wedo-3": {
   "goal": "We decide: is Rashid right that the longer shape has the greater area?",

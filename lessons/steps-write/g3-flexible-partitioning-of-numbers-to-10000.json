@@ -293,14 +293,15 @@
    "Same value is True.",
    "True, False, True."
   ],
-  "answer": "True. False (32 tens = 320). True."
+  "answer": "True. False (32 tens = 320). True.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "10 hundreds", "r"], [10, "10 hundreds", "r"]]]], {"top": "2,000"}], ["eq", "20 hundreds = 2,000"]]}, {"k": "gk", "p": [["bar", [["", [[10, "10 tens", "r"], [10, "10 tens", "r"], [10, "10 tens", "r"], [2, "2", "b"]]]], {"top": "320"}], ["eq", "32 tens = 320"]]}, {"k": "gk", "p": [["bar", [["", [[6000, "6,000", "r"], [1500, "1,500", "b"]]]], {"top": "7,500"}], ["eq", "7,500 = 6,000 + 1,500"]]}, {"k": "tab", "head": ["number sentence", "True or False"], "rows": [["20 hundreds = 2,000", "True"], ["32 tens = 32", "False"], ["7,500 = 6,000 + 1,500", "True"]]}]
  },
  "youdo-6": {
   "goal": "We find: 2 new ways to partition 3,472.",
   "steps": [
    "Start: 3,472 = 3,000 + 400 + 70 + 2.",
-   "Join 70 and 2: 3,000 + 400 + 72.",
-   "Exchange 1 thousand for 10 hundreds: 2,000 + 1,400 + 72.",
+   "Way 1: join 70 and 2 to make 72.",
+   "Way 2: exchange 1 thousand for 10 hundreds. Now there are 14 hundreds.",
    "So 3,472 = 3,000 + 400 + 72 and 3,472 = 2,000 + 1,400 + 72."
   ],
   "why": "Joining parts or exchanging keeps the whole at 3,472.",
@@ -309,13 +310,14 @@
    "Or exchange 1 thousand.",
    "Both still make 3,472."
   ],
-  "answer": "For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72"
+  "answer": "For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72",
+  "keep": [0, {"k": "gk", "p": [["pw", "3,472", ["3,000", "400", "72"]], ["t", "70 and 2 join: 72"]]}, 2, {"k": "eq", "rows": ["3,472 = 3,000 + 400 + 72", "3,472 = 2,000 + 1,400 + 72"]}]
  },
  "youdo-7": {
   "goal": "We decide: is 5,000 + 1,400 + 20 + 9 = 51,429?",
   "steps": [
    "5,000 + 1,400 = 6,400.",
-   "6,400 + 20 + 9 = 6,429.",
+   "Add the 20 and the 9 to 6,400.",
    "1,400 is 1 thousand and 4 hundreds, not 14 thousands.",
    "So the total is 6,429: Esraa is not right."
   ],
@@ -325,7 +327,8 @@
    "Add: 6,429.",
    "Esraa is not right."
   ],
-  "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."
+  "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[5000, "5,000", "r"], [1000, "1,000", "b"], [400, "400", "b"]], "top": "6,400"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6,400"], ["+ 20", "20"], ["+ 9", "9"], ["total", "????"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["1,400", "1,400"]], "hl": ["Th", "H"]}, {"k": "gk", "p": [["eq", "5,000 + 1,400 + 20 + 9", 32], ["eq", "= {r:6,429}"], ["t", "not 51,429"]]}]
  },
  "warm-3": {
   "goal": "We find: 602 − 245 = .",
@@ -359,7 +362,8 @@
    "10, 20, 30.",
    "3 tens."
   ],
-  "answer": "30 ones = 3 tens."
+  "answer": "30 ones = 3 tens.",
+  "keep": [{"k": "gk", "p": [["cu", [[10, "r"]]], ["eq", "10 ones = {r:1} ten"]]}, 1, {"k": "gk", "p": [["b10", 0, 3, 0], ["eq", "30 ones = {r:3} tens"]]}]
  },
  "warm-2": {
   "goal": "We find: 3:45 pm in 24-hour time.",

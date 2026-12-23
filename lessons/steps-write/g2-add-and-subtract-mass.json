@@ -120,7 +120,7 @@
    "Draw a bar model. The whole is 500 g.",
    "One part is the glass: 200 g.",
    "The other part is the juice.",
-   "Think in hundreds: 5 − 2 = 3.",
+   "Think in hundreds: 5 hundreds − 2 hundreds = 3 hundreds.",
    "So the juice is 500 g − 200 g = 300 g."
   ],
   "why": "The whole take away one part leaves the other part.",
@@ -129,7 +129,10 @@
    "5 − 2 = 3.",
    "The juice is 300 g."
   ],
-  "answer": "300 g."
+  "answer": "300 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[500, "", "y", "d"]], "top": "500 g"}]}, {"k": "bar", "rows": [{"parts": [[200, "200 g", "b"], [300, "", "y", "d"]], "top": "500 g"}]}, 0, {"k": "gk", "p": [["b10", 5, 0, 0, {"x": [2, 0, 0], "lab": "5 hundreds − 2 hundreds = 3 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[200, "200 g", "b"], [300, "300 g", "y"]], "top": "500 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[200, "200 g", "b"], [300, "?", "y", "d"]], "top": "500 g"}]}, {"k": "gk", "p": [["b10", 5, 0, 0, {"x": [2, 0, 0], "lab": "5 hundreds − 2 hundreds"}]]}, {"k": "eq", "rows": ["500 g − 200 g = ? g"]}],
+  "makePics": [{"k": "dial", "max": 1000, "step": 50, "lab": 100, "unit": "g", "val": 500, "t": "500 g"}, {"k": "dial", "max": 1000, "step": 50, "lab": 100, "unit": "g", "val": 300, "t": "200 g off"}, {"k": "dial", "max": 1000, "step": 50, "lab": 100, "unit": "g", "val": 300, "t": "?"}]
  },
  "wedo-1": {
   "goal": "We find: 2 kg 900 g − 1 kg 300 g = ? kg ? g",
@@ -146,7 +149,9 @@
    "kg from kg.",
    "2 − 1 = 1 kg."
   ],
-  "answer": "1 kg 600 g."
+  "answer": "1 kg 600 g.",
+  "keep": [0, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "2", "900"], ["−", "1", "300"], ["Difference", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "2", "900"], ["−", "1", "300"], ["Difference", "?", "600"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "2", "900"], ["−", "1", "300"], ["Difference", "1", "600"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "kg", "g"], "rows": [["", "2", "900"], ["−", "1", "300"], ["Difference", "", ""]], "first": true}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "2", "900"], ["−", "1", "300"], ["Difference", "?", "?"]], "first": true}, {"k": "eq", "rows": ["2 kg 900 g", "− 1 kg 300 g", "= ? kg ? g"]}]
  },
  "youdo-0": {
   "goal": "We find: 300 g + 500 g = ? g",
@@ -162,7 +167,9 @@
    "3 + 5 = 8.",
    "300 + 500 = 800 g."
   ],
-  "answer": "300 g + 500 g = 800 g."
+  "answer": "300 g + 500 g = 800 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[300, "300 g", "r"], [500, "500 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [5, 0, 0], "lab": "3 hundreds + 5 hundreds = 8 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[300, "300 g", "r"], [500, "500 g", "b"]], "top": "800 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[300, "300 g", "r"], [500, "500 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [5, 0, 0], "lab": "3 hundreds and 5 hundreds"}]]}, {"k": "eq", "rows": ["300 g + 500 g = ? g"]}]
  },
  "youdo-2": {
   "goal": "We find: 164 g − 96 g = ? g",
@@ -198,7 +205,10 @@
    "kg with kg.",
    "1 + 5 = 6 kg."
   ],
-  "answer": "6 kg 550 g."
+  "answer": "6 kg 550 g.",
+  "keep": [0, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "1", "250"], ["+", "5", "300"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "1", "250"], ["+", "5", "300"], ["Total", "?", "550"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "1", "250"], ["+", "5", "300"], ["Total", "6", "550"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "kg", "g"], "rows": [["", "1", "250"], ["+", "5", "300"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "1", "250"], ["+", "5", "300"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["1 kg 250 g", "+ 5 kg 300 g", "= ? kg ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "1 kg"}], ["grp", 1, 1, {"k": "box", "t": "250 g"}]], ["row", ["grp", 5, 1, {"k": "box", "t": "1 kg"}], ["grp", 1, 1, {"k": "box", "t": "300 g"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 kg"}], ["row", ["grp", 1, 1, {"k": "box", "t": "250 g"}], ["grp", 1, 1, {"k": "box", "t": "300 g"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 kg"}], ["row", ["grp", 1, 1, {"k": "box", "t": "250 g"}], ["grp", 1, 1, {"k": "box", "t": "300 g"}]], ["t", "? kg ? g", "r", 36]]}]
  },
  "youdo-4": {
   "goal": "We find: 15 kg 960 g − 11 kg 260 g = ? kg ? g",
@@ -215,14 +225,16 @@
    "kg from kg.",
    "15 − 11 = 4 kg."
   ],
-  "answer": "4 kg 700 g."
+  "answer": "4 kg 700 g.",
+  "keep": [0, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "15", "960"], ["−", "11", "260"], ["Left", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "15", "960"], ["−", "11", "260"], ["Left", "?", "700"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "15", "960"], ["−", "11", "260"], ["Left", "4", "700"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "kg", "g"], "rows": [["", "15", "960"], ["−", "11", "260"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["", "15", "960"], ["−", "11", "260"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["15 kg 960 g", "− 11 kg 260 g", "= ? kg ? g"]}]
  },
  "pre-1": {
   "goal": "We find: the difference between 400 and 700.",
   "steps": [
-   "Start at 400.",
-   "Count on in 100s: 500, 600, 700.",
-   "That is 3 jumps of 100.",
+   "Mark 400 and 700.",
+   "Count on in 100s from 400: 500, 600, 700.",
+   "That is 3 jumps of 100. How much is that?",
    "So the difference is 300."
   ],
   "why": "The difference is the gap between 2 numbers.",
@@ -231,14 +243,16 @@
    "3 jumps of 100.",
    "The difference is 300."
   ],
-  "answer": "The difference is 300."
+  "answer": "The difference is 300.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 300, 800, 100, {"m": {"400": "r", "700": "b"}, "l": [300, 800], "j": [[400, 500, "+100", 1], [500, 600, "+100", 1], [600, 700, "+100", 1]]}], ["eq", "3 jumps of 100 = [?]", 34]]}, {"k": "gk", "p": [["nl", 300, 800, 100, {"m": {"400": "r", "700": "b"}, "l": [300, 800], "j": [[400, 500, "+100", 1], [500, 600, "+100", 1], [600, 700, "+100", 1]]}], ["eq", "700 − 400 = [300]", 34]]}]
  },
  "wedo-2": {
   "goal": "We decide: who is correct, Tamim or Reem?",
   "steps": [
    "Kilograms: 1 + 4 = 5.",
-   "Grams: 700 + 300 = 1,000. Tamim's 5 kg 1,000 g is correct.",
-   "1,000 g = 1 kg, and 5 kg + 1 kg = 6 kg. Reem is correct.",
+   "Grams: 700 + 300 = 1,000. This is Tamim’s total: 5 kg 1,000 g.",
+   "1,000 g has the same mass as 1 kg.",
+   "Reem’s total: 5 kg + 1 kg = 6 kg.",
    "So both are correct: 5 kg 1,000 g = 6 kg."
   ],
   "why": "1,000 g and 1 kg are the same mass.",
@@ -247,13 +261,14 @@
    "5 kg + 1 kg = 6 kg.",
    "Both are correct."
   ],
-  "answer": "Both, because 1,000 g = 1 kg."
+  "answer": "Both, because 1,000 g = 1 kg.",
+  "keep": [{"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "?"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "1,000"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, 2, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["eq", "5 kg + 1 kg = 6 kg", 34]]}, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["opt", ["Tamim", "Reem", ["both", "now"]]]]}]
  },
  "youdo-5": {
   "goal": "We find: the total mass of the flour and the sugar.",
   "steps": [
-   "Kilograms: 3 + 1 = 4.",
-   "Grams: 200 + 600 = 800.",
+   "Add the kilograms: 3 + 1.",
+   "That is 4 kg. Add the grams: 200 + 600.",
    "So the total is 4 kg 800 g. Circle it."
   ],
   "why": "We add kg to kg and g to g.",
@@ -262,7 +277,8 @@
    "200 g + 600 g = 800 g.",
    "4 kg 800 g."
   ],
-  "answer": "The total mass is 4 kg 800 g."
+  "answer": "The total mass is 4 kg 800 g.",
+  "keep": [-1, 2, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "?"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "800"]], {"hl": [[3, 1], [3, 2]]}], ["opt", ["2 kg 400 g", "4 kg 200 g", ["4 kg 800 g", "now"], "5 kg 800 g"], {"per": 2}]]}]
  },
  "youdo-6": {
   "goal": "We find: what mass Huda carries now.",

@@ -139,8 +139,8 @@
   "steps": [
    "A cylinder has 2 circle faces. It does not fit.",
    "A pyramid has triangle faces. It does not fit.",
-   "A cube has 6 square faces, 12 edges and 8 vertices.",
-   "So circle a) cube."
+   "Check the last shape. Look at its square faces, its edges and its vertices.",
+   "So circle a) cube. It has 6 square faces, 12 edges and 8 vertices."
   ],
   "why": "Only the cube has all square faces.",
   "say": [
@@ -148,7 +148,9 @@
    "12 edges, 8 vertices.",
    "It is a cube."
   ],
-  "answer": "The shape is a) cube."
+  "answer": "The shape is a) cube.",
+  "keep": [-1, {"k": "gk", "p": [["row", ["sol", "cylinder", "c) cylinder"], ["sh", "circle", {"z": 80}], ["sh", "circle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "b) pyramid"], ["sh", "triangle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "a) cube"], ["sh", "square", {"z": 80}]], ["opt", ["6 faces", "12 edges", "8 vertices"]]]}, {"k": "gk", "p": [["sol", "cube", "a) cube"], ["opt", [["a) cube", "now"], "b) pyramid", "c) cylinder"]]]}],
+  "seePics": [{"k": "gk", "p": [["opt", [["all faces are squares", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["6 faces", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["12 edges and 8 vertices", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", ["all faces are squares", "6 faces", "12 edges, 8 vertices"], {"per": 2}], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, -1]
  },
  "warm-1": {
   "goal": "We find: the next number after 12.",

@@ -254,8 +254,9 @@
  "youdo-7": {
   "goal": "We find: two pairs that add to 65.",
   "steps": [
-   "Pick a multiple of 10: 60. 65 − 60 = 5. 5 ends in 5.",
-   "Pick a different one: 50. 65 − 50 = 15. 15 ends in 5.",
+   "Pick a multiple of 10: 60. Find the other part: 65 − 60.",
+   "Pick a different multiple of 10: 50. Find the other part: 65 − 50.",
+   "Look at the ones. 65 has 5 ones. 60 and 50 have 0 ones. Each other part ends in 5.",
    "So 5 + 60 = 65 and 15 + 50 = 65."
   ],
   "why": "A number ending in 5 and a number ending in 0 add to a number ending in 5.",
@@ -263,7 +264,8 @@
    "65 − 60 = 5.",
    "65 − 50 = 15."
   ],
-  "answer": "Example: 5 + 60 = 65 and 15 + 50 = 65. 25 + 40, 35 + 30, 45 + 20 and 55 + 10 are right too."
+  "answer": "Example: 5 + 60 = 65 and 15 + 50 = 65. 25 + 40, 35 + 30, 45 + 20 and 55 + 10 are right too.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60", "r"], [5, "?", "e"]]]], {"top": "65"}], ["eq", "65 − 60 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[50, "50", "r"], [15, "?", "e"]]]], {"top": "65"}], ["eq", "65 − 50 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "5"], ["6", "0"], ["5", "0"]], {"names": ["total", "first", "next"], "hl": 1}]]}, {"k": "gk", "p": [["eq", "[5] + [60] = 65", 40], ["eq", "[15] + [50] = 65", 40]]}]
  },
  "ido-2": {
   "goal": "We decide: which numbers are multiples of 10?",

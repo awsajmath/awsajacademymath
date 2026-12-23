@@ -294,10 +294,10 @@
  "youdo-3": {
   "goal": "We find: 728 ÷ 7.",
   "steps": [
-   "728 is 700 and 28.",
-   "700 ÷ 7 = 100. 28 ÷ 7 = 4.",
-   "100 + 4 = 104. There are 0 tens.",
-   "So circle b) 104."
+   "Split 728 into 700 and 28.",
+   "Divide each part by 7: 700 ÷ 7 = 100 and 28 ÷ 7 = 4.",
+   "Add the 2 answers: 100 + 4. Are there any tens?",
+   "So circle b) 104. It has 1 hundred, 0 tens and 4 ones."
   ],
   "why": "Check: 104 × 7 = 728.",
   "say": [
@@ -305,7 +305,8 @@
    "28 ÷ 7 = 4.",
    "728 ÷ 7 = 104."
   ],
-  "answer": "728 ÷ 7 = 104. Circle b)."
+  "answer": "728 ÷ 7 = 104. Circle b).",
+  "keep": [0, {"k": "gk", "p": [["pw", "728", ["700", "28"]], ["eq", "700 ÷ 7 = [100]", 34], ["eq", "28 ÷ 7 = [4]", 34]]}, {"k": "gk", "p": [["b10", 1, 0, 4], ["eq", "100 + 4 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "4"]], {}], ["opt", ["a) 14", ["b) 104", "now"], "c) 114", "d) 1,004"]]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false for each one.",

@@ -340,7 +340,8 @@
    "1 more counter changes 1 place.",
    "2,314, 1,324 and 1,315."
   ],
-  "answer": "Dana could make 2,314, 1,324 and 1,315."
+  "answer": "Dana could make 2,314, 1,324 and 1,315.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 1,000", "2,314"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 100", "1,414"]], "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 10", "1,324"], ["+ 1", "1,315"]], "ring": [[1, "T"], [2, "O"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["card", "1,404"], ["card", "1,415"]], "ring": [[1, "H"], [1, "T"], [2, "H"], [2, "O"]]}, {"k": "cards", "items": ["2,314", "1,404", "1,324", "1,315", "1,415"], "now": [0, 2, 3], "dim": [1, 4]}]
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",

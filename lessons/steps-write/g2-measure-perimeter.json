@@ -214,7 +214,8 @@
    "3 is odd.",
    "63 is odd."
   ],
-  "answer": "63 is odd."
+  "answer": "63 is odd.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "3"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26], ["t", "63", "k", 34], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 32}]]}]
  },
  "warm-2": {
   "goal": "We find: 5, 10, 15, ?",

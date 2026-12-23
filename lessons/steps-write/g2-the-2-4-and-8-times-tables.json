@@ -263,10 +263,8 @@
  "youdo-4": {
   "goal": "We find: ? × 8 = 40 and 8 × ? = 64",
   "steps": [
-   "Count in 8s to 40: 8, 16, 24, 32, 40.",
-   "That is 5 jumps.",
-   "Keep counting in 8s to 64: 48, 56, 64.",
-   "That is 8 jumps.",
+   "Count in 8s to 40: 8, 16, 24, 32, 40. Count the jumps.",
+   "Count in 8s to 64. Count the jumps.",
    "So 5 × 8 = 40 and 8 × 8 = 64."
   ],
   "why": "5 jumps of 8 land on 40, and 8 jumps of 8 land on 64.",
@@ -275,7 +273,8 @@
    "5 jumps to 40.",
    "8 jumps to 64."
   ],
-  "answer": "5 × 8 = 40 and 8 × 8 = 64."
+  "answer": "5 × 8 = 40 and 8 × 8 = 64.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "[5] × 8 = 40", 40], ["eq", "8 × [8] = 64", 40]]}]
  },
  "youdo-5": {
   "goal": "We decide: true or false: 3 × 8 = 24, 7 × 4 = 24, 10 × 8 = 80.",

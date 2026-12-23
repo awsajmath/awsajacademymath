@@ -340,9 +340,10 @@
  "youdo-6": {
   "goal": "We find: a digit for 0.34 < 0.3? and a digit for 2.42 > 2.4?.",
   "steps": [
-   "0.34 < 0.3?: ones and tenths are the same.",
-   "The hundredths must be more than 4: 5, 6, 7, 8 or 9.",
-   "2.42 > 2.4?: the hundredths must be less than 2: 0 or 1.",
+   "0.34 < 0.3?. Ones and tenths are the same. Look at the hundredths.",
+   "Find 0.34. The numbers to the right are greater. The digit must be more than 4.",
+   "2.42 > 2.4?. Ones and tenths are the same again. Look at the hundredths.",
+   "Find 2.42. The numbers to the left are less. The digit must be less than 2.",
    "So 5, 6, 7, 8 or 9 in the first, and 0 or 1 in the second."
   ],
   "why": "Ones and tenths are the same, so the hundredths decide each one.",
@@ -351,7 +352,8 @@
    "The hundredths decide.",
    "Write a digit that works."
   ],
-  "answer": "First: 5, 6, 7, 8 or 9. Second: 0 or 1."
+  "answer": "First: 5, 6, 7, 8 or 9. Second: 0 or 1.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "0.34 < 0.3[?]", 34], ["opt", ["5", "6", "7", "8", "9"]], ["eq", "2.42 > 2.4[?]", 34], ["opt", ["0", "1"]]]}]
  },
  "youdo-7": {
   "goal": "We find: a number between 3.04 and 3.19.",

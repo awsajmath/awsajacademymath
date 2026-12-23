@@ -372,7 +372,8 @@
    "1,500 − 950 = 550.",
    "550 ÷ 2 = 275."
   ],
-  "answer": "Each gets QR 2 and 75 dh."
+  "answer": "Each gets QR 2 and 75 dh.",
+  "keep": [{"k": "bar", "rows": [{"n": [2, 475, "475 dh", "r"], "top": "950 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "?", "y", "d"]], "top": "QR 15 = 1,500 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "550 dh", "g"]], "top": "1,500 dh"}]}, {"k": "bar", "rows": [{"n": [2, 275, "275 dh", "g"], "top": "550 dh"}]}, {"k": "gk", "p": [["eq", "275 dh = 200 dh + 75 dh", 32], ["eq", "{r:QR 2 and 75 dh}"]]}]
  },
  "ido-0": {
   "goal": "We find: how much the book costs.",

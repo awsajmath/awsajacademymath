@@ -297,7 +297,8 @@
    "Hundredths are tiny.",
    "0.03 is 3 hundredths."
   ],
-  "answer": "No. 3 hundreds = 300, and 3 hundredths is 0.03."
+  "answer": "No. 3 hundreds = 300, and 3 hundredths is 0.03.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "300"]], "hl": ["H"]}, 1, {"k": "line", "lo": 0, "hi": 400, "step": 100, "lab": [100, 200, 300, 400], "pts": [[0, "0.03", "g"], [300, "300", "r"]]}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["eq", "3 hundreds = {r:300}"], ["eq", "3 hundredths = {b:0.03}"]]}]
  },
  "youdo-5": {
   "goal": "We find: 0.4 = ? hundredths.",

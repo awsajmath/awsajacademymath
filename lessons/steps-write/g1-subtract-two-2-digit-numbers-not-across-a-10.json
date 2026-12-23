@@ -64,7 +64,9 @@
    "47 − 16 = 31.",
    "Tamim has 31 stickers now."
   ],
-  "answer": "47 − 16 = 31. Tamim has 31 stickers."
+  "answer": "47 − 16 = 31. Tamim has 31 stickers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "31", "g"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = 31"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Tamim has now.", "k", 26]}, {"k": "story", "nums": ["47", "16"], "q": "Find how many stickers Tamim has now."}, {"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}], {"k": "col", "op": "−", "rows": ["47", "16"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 47 − 12 = .",
@@ -258,7 +260,9 @@
    "Step 1: 25 − 11 = 14.",
    "Step 2: 25 + 14 = 39."
   ],
-  "answer": "Tariq has 14. Altogether 39."
+  "answer": "Tariq has 14. Altogether 39.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = 14"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + 14 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "39"}]]}, {"k": "eq", "rows": ["25 + 14 = 39"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons Tariq has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["25", "11"], "q": "Find how many balloons Tariq has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["25", "11"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?", "25 + _ = ?"]}]]
  },
  "pre-1": {
   "goal": "We find: 48 − 7 = ?",

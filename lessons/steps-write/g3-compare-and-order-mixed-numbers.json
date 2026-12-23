@@ -234,9 +234,9 @@
   "goal": "We decide: is Dana right or is Amir right?",
   "steps": [
    "3 2/5 has 3 wholes. 1 4/5 has 1 whole.",
-   "Compare the wholes first: 3 > 1.",
+   "Compare the wholes first: 3 and 1.",
    "Dana looked only at the fractions, not at the wholes.",
-   "So Amir is right: 3 2/5 is greater."
+   "So Amir is right: 3 2/5 is greater. 3 wholes is more than 1 whole."
   ],
   "why": "1 4/5 is less than 2, and 3 2/5 is more than 3.",
   "say": [
@@ -244,7 +244,9 @@
    "3 is greater than 1.",
    "Amir is right."
   ],
-  "answer": "Amir is right, because 3 wholes is more than 1 whole."
+  "answer": "Amir is right, because 3 wholes is more than 1 whole.",
+  "keep": [-1, 2, 3, 1, {"k": "gk", "p": [["fr", [[17, 5, "3 2/5"], [9, 5, "1 4/5", "g"]]], ["opt", ["Dana", ["Amir", "now"]]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["fr", [[17, 5, "3 2/5"], [9, 5, "1 4/5", "g"]]], ["cmp", "3 wholes", "1 whole"]]}, {"k": "gk", "p": [["fr", [[17, 5, "3 2/5"], [9, 5, "1 4/5", "g"]]], ["opt", ["Dana", "Amir"]]]}]
  },
  "pre-2": {
   "goal": "We find: the mixed number for the bars.",

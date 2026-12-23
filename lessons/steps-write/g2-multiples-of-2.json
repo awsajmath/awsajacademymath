@@ -225,10 +225,11 @@
  "youdo-6": {
   "goal": "We decide: do two odd numbers add to a multiple of 2?",
   "steps": [
-   "3 + 5 = 8. 8 is a multiple of 2.",
-   "7 + 9 = 16. 16 is a multiple of 2.",
-   "Each odd number has 1 left over. The 2 left over make a pair.",
-   "So circle Yes. Rashid is correct."
+   "3 and 5 are odd. Each one has 1 dot left over.",
+   "Put them together. The 2 left over make a pair.",
+   "7 and 9 are odd. Each one has 1 dot left over.",
+   "Put them together. The 2 left over make a pair.",
+   "So 3 + 5 = 8 and 7 + 9 = 16. Both are even. Circle Yes. Rashid is correct."
   ],
   "why": "Odd and odd leaves 1 and 1. Together they make 1 more pair.",
   "say": [
@@ -236,7 +237,8 @@
    "7 + 9 = 16. 16 is even.",
    "Rashid is correct."
   ],
-  "answer": "8 and 16. Yes, Rashid is correct: both answers are even."
+  "answer": "8 and 16. Yes, Rashid is correct: both answers are even.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "3 + 5 = [8]", 34], ["eq", "7 + 9 = [16]", 34], ["opt", [["Yes", "now"], "No"]]]}]
  },
  "pre-2": {
   "goal": "We find: how many groups of 2.",

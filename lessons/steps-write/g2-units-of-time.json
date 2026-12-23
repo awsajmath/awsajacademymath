@@ -293,9 +293,8 @@
   "goal": "We find: who wins, and how many seconds faster.",
   "steps": [
    "Change Joud’s time to seconds: 60 + 10 = 70.",
-   "Omar takes 92 seconds. Joud takes 70 seconds.",
-   "The shortest time wins.",
-   "Find the difference: 92 − 70 = 22.",
+   "Omar takes 92 seconds. Joud takes 70 seconds. The shorter time wins.",
+   "The ? is the gap. Find the difference: 92 − 70.",
    "So Joud wins. Joud is 22 seconds faster."
   ],
   "why": "Joud takes 70 seconds, less than 92, and 92 − 70 = 22.",
@@ -304,7 +303,8 @@
    "Joud is 70 seconds.",
    "Joud wins by 22 seconds."
   ],
-  "answer": "Joud wins. Joud is 22 seconds faster."
+  "answer": "Joud wins. Joud is 22 seconds faster.",
+  "keep": [{"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[60, "60", "b"], [10, "10", "b"]]]], {}], ["eq", "60 + 10 = [70]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "?", "e"]]]], {}], ["eq", "92 − 70 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "22", "y"]]]], {}], ["eq", "92 − 70 = [22]", 34]]}]
  },
  "exit-0": {
   "goal": "We decide: the unit for 5 star jumps.",
@@ -442,10 +442,10 @@
  "youdo-7": {
   "goal": "We decide: is 3 days longer than 70 hours?",
   "steps": [
-   "Change to the same unit: hours.",
-   "1 day is 24 hours: 24 + 24 + 24 = 72.",
-   "Compare 72 and 70. 72 is greater.",
-   "So circle True. 3 days is 72 hours."
+   "Change days to hours. 1 day is 24 hours.",
+   "3 days are 24 + 24 + 24 = 72 hours.",
+   "Compare 72 hours and 70 hours. Which is more?",
+   "So circle True. 3 days is 72 hours. 72 is more than 70."
   ],
   "why": "3 days is 72 hours, and 72 > 70.",
   "say": [
@@ -453,7 +453,8 @@
    "24 + 24 + 24 = 72.",
    "72 is greater than 70."
   ],
-  "answer": "True. 3 days = 72 hours, and 72 > 70."
+  "answer": "True. 3 days = 72 hours, and 72 > 70.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 6, 12], ["eq", "24 + 24 + 24 = [72]", 34]]}, {"k": "gk", "p": [["cmp", "72 hours", "70 hours"]]}, {"k": "gk", "p": [["eq", "72 > 70", 44], ["opt", [["True", "now"], "False"]]]}]
  },
  "exit-1": {
   "goal": "We find: the order, shortest first.",

@@ -300,7 +300,7 @@
   "steps": [
    "8 boxes of 100: 8 × 100.",
    "× 100: the 8 moves 2 places left.",
-   "Write 0 in each empty place up to the ones: 800.",
+   "The tens and the ones are empty. Write 0 in each.",
    "So there are 800 pencils."
   ],
   "why": "Check: 800 ÷ 100 = 8.",
@@ -309,7 +309,8 @@
    "2 places left.",
    "800 pencils."
   ],
-  "answer": "There are 800 pencils."
+  "answer": "There are 800 pencils.",
+  "keep": [2, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "bar", "rows": [{"n": [8, 100, "100", "r"], "top": "800"}]}]
  },
  "youdo-4": {
   "goal": "We decide: the sign in each circle.",

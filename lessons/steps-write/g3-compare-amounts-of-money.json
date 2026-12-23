@@ -94,9 +94,9 @@
  "ido-0": {
   "goal": "We find: what is the 3 worth in each amount?",
   "steps": [
-   "QR 3 and 24 dh: 3 is in the ones of riyals. QR 3.",
-   "QR 13 and 52 dh: 3 is in the ones of riyals. QR 3.",
-   "QR 5 and 35 dh: 3 is in the tens of dirhams. 30 dh.",
+   "QR 3 and 24 dh: the 3 is in the ones of riyals.",
+   "QR 13 and 52 dh: the 3 is in the ones of riyals.",
+   "QR 5 and 35 dh: the 3 is in the tens of dirhams.",
    "So the 3 is worth QR 3, QR 3 and 30 dh."
   ],
   "why": "The place of a digit tells what it is worth.",
@@ -104,7 +104,8 @@
    "3 ones of riyals is QR 3.",
    "3 tens of dirhams is 30 dh."
   ],
-  "answer": "The 3 is worth QR 3, QR 3 and 30 dh."
+  "answer": "The 3 is worth QR 3, QR 3 and 30 dh.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["amount", "the 3 is worth"], ["QR 3 and 24 dh", "QR 3"], ["QR 13 and 52 dh", "QR 3"], ["QR 5 and 35 dh", "30 dh"]]]]}]
  },
  "pre-1": {
   "goal": "We find: what is the 2 worth in QR 3 and 24 dh?",
@@ -189,11 +190,11 @@
  "wedo-3": {
   "goal": "We find: which class saves more?",
   "steps": [
-   "3A has 24 riyals. 3B has 27 riyals.",
-   "The tens are the same: 2 and 2.",
-   "The ones: 7 is more than 4. 27 > 24.",
-   "We do not need the dirhams.",
-   "So Class 3B saves more."
+   "3A saves QR 24 and 17 dh. 3B saves QR 27 and 41 dh.",
+   "The tens of riyals are the same: 2 and 2.",
+   "Look at the ones of riyals: 4 and 7. 7 is more than 4.",
+   "One class has more riyals. We do not need the dirhams.",
+   "So Class 3B saves more. 27 > 24."
   ],
   "why": "3B has 3 more riyals. 17 dh and 41 dh are both less than 1 riyal.",
   "say": [
@@ -201,7 +202,8 @@
    "3B has more riyals.",
    "3B saves more."
   ],
-  "answer": "Class 3B saves more."
+  "answer": "Class 3B saves more.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "{b:27} > {r:24}", 44], ["opt", ["3A", ["3B", "now"]]]]}]
  },
  "youdo-3": {
   "goal": "We find: the greatest amount.",

@@ -57,7 +57,8 @@
    "368 + 456 = 824.",
    "There are 824 birds altogether."
   ],
-  "answer": "368 + 456 = 824 birds."
+  "answer": "368 + 456 = 824 birds.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds there are altogether.", "k", 26]}, {"k": "story", "nums": ["368", "456"], "q": "Find how many birds there are altogether."}, {"k": "bar", "rows": [{"parts": [[368, "368", "r"], [456, "456", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[368, "368", "r"], [456, "456", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["368 + 456 = ?"]}], {"k": "col", "op": "+", "rows": ["368", "456"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[368, "368", "r"], [456, "456", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["368 + 456 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many books the library has now.",
@@ -75,7 +76,9 @@
    "Step 2: 631 + 268 = 899.",
    "The library has 899 books now."
   ],
-  "answer": "285 + 346 = 631. 631 + 268 = 899 books."
+  "answer": "285 + 346 = 631. 631 + 268 = 899 books.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[631, "631", "y"], [268, "268", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["285 + 346 = 631"]}], [{"k": "bar", "rows": [{"parts": [[631, "631", "y"], [268, "268", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["631 + 268 = ?"]}], [{"k": "bar", "rows": [{"parts": [[285, "285", "r"], [346, "346", "b"], [268, "268", "g"]], "top": "899"}]}, {"k": "eq", "rows": ["631 + 268 = 899"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the library has now.", "k", 26]}, {"k": "story", "nums": ["285", "346", "268"], "q": "Find how many books the library has now."}, {"k": "bar", "rows": [{"parts": [[285, "285", "r"], [346, "346", "b"], [268, "268", "g"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["285", "346"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[285, "285", "r"], [346, "346", "b"], [268, "268", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["285 + 346 = ?"]}], [{"k": "bar", "rows": [{"parts": [[631, "Step 1", "y"], [268, "268", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["_ + 268 = ?"]}], [{"k": "bar", "rows": [{"parts": [[285, "285", "r"], [346, "346", "b"], [268, "268", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["285 + 346 = ?", "_ + 268 = ?"]}]]
  },
  "warm-3": {
   "goal": "We find: 151 + 426 = .",

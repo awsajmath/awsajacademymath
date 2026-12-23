@@ -3,7 +3,7 @@
   "goal": "We find: the hours in 1 day.",
   "steps": [
    "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours: 12 + 12 = 24.",
+   "Each time round is 12 hours. Add 12 + 12.",
    "So 1 day = 24 hours."
   ],
   "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
@@ -12,14 +12,15 @@
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
-  "answer": "1 day = 24 hours."
+  "answer": "1 day = 24 hours.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
  },
  "pre-0": {
   "goal": "We find: the minutes from 4:45 to 5:00.",
   "steps": [
    "Start at 4:45.",
    "Count on in 5s to 5:00: 50, 55, 5:00.",
-   "That is 3 jumps of 5: 15 minutes.",
+   "Count the jumps: 3 jumps of 5.",
    "So from 4:45 to 5:00 is 15 minutes."
   ],
   "why": "From 4:45 to 5:00 the long hand moves 15 minutes.",
@@ -28,13 +29,14 @@
    "Count on in 5s.",
    "It is 15 minutes."
   ],
-  "answer": "From 4:45 to 5:00 is 15 minutes."
+  "answer": "From 4:45 to 5:00 is 15 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 285, 300, 5, {"j": [], "m": {"285": "r", "300": "k"}, "n": {"285": "4:45", "290": "50", "295": "55", "300": "5:00"}}]]}, {"k": "gk", "p": [["nl", 285, 300, 5, {"j": [[285, 290, "", 1], [290, 295, "", 1], [295, 300, "", 1]], "m": {"285": "r", "300": "k"}, "n": {"285": "4:45", "290": "50", "295": "55", "300": "5:00"}}]]}, {"k": "gk", "p": [["nl", 285, 300, 5, {"j": [[285, 290, "1", 1], [290, 295, "2", 1], [295, 300, "3", 1]], "m": {"285": "r", "300": "k"}, "n": {"285": "4:45", "290": "50", "295": "55", "300": "5:00"}}]]}, {"k": "gk", "p": [["nl", 285, 300, 15, {"j": [[285, 300, "15 min", 1]], "m": {"285": "r", "300": "k"}, "n": {"285": "4:45", "300": "5:00"}}]]}]
  },
  "ido-0": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 4:10 p.m.",
-   "Jump on 25 minutes to 4:35 p.m.",
+   "Jump on 25 minutes. Where do you land?",
    "So the end time is 4:35 p.m."
   ],
   "why": "From 4:10 p.m. to 4:35 p.m. is 25 minutes.",
@@ -43,7 +45,8 @@
    "Count on 25 minutes.",
    "It ends at 4:35 p.m."
   ],
-  "answer": "The end time is 4:35 p.m."
+  "answer": "The end time is 4:35 p.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 970, 995, 25, {"j": [[970, 995, "+25 min", 1]], "m": {"970": "r", "995": "b"}, "n": {"970": "4:10", "995": "4:35"}}]]}]
  },
  "ido-1": {
   "goal": "We find: the end time.",
@@ -51,7 +54,7 @@
    "Start at 6:45 p.m.",
    "Jump on 1 hour to 7:45 p.m.",
    "Jump on 15 minutes to 8:00 p.m.",
-   "Jump on 8 more minutes to 8:08 p.m.",
+   "Jump on 8 more minutes. Where do you land?",
    "So the film ends at 8:08 p.m."
   ],
   "why": "From 6:45 p.m. to 8:08 p.m. is 1 hour and 23 minutes.",
@@ -60,14 +63,15 @@
    "Jump the hours first.",
    "It ends at 8:08 p.m."
   ],
-  "answer": "The film ends at 8:08 p.m."
+  "answer": "The film ends at 8:08 p.m.",
+  "keep": [{"k": "open", "stops": ["6:45", "", "", "?"], "at": [0.0, 60.1, 80.0, 100.0]}, {"k": "open", "stops": ["6:45", "7:45", "", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "8:08"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}]
  },
  "ido-2": {
   "goal": "We find: the start time.",
   "steps": [
    "Start at 8:45 p.m. Count back.",
    "Jump back 1 hour to 7:45 p.m.",
-   "Jump back 30 minutes to 7:15 p.m.",
+   "Jump back 30 minutes. Where do you land?",
    "So it starts at 7:15 p.m."
   ],
   "why": "From 7:15 p.m. to 8:45 p.m. is 1 hour and 30 minutes.",
@@ -76,13 +80,14 @@
    "Jump the hours first.",
    "It starts at 7:15 p.m."
   ],
-  "answer": "It starts at 7:15 p.m."
+  "answer": "It starts at 7:15 p.m.",
+  "keep": [{"k": "open", "stops": ["?", "", "8:45"], "at": [0.0, 33.3, 100.0]}, {"k": "open", "stops": ["?", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"]]}, {"k": "open", "stops": ["?", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−30 min"]]}, {"k": "open", "stops": ["7:15", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−30 min"]]}]
  },
  "wedo-0": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 4:10 p.m.",
-   "Jump on 45 minutes to 4:55 p.m.",
+   "Jump on 45 minutes. Where do you land?",
    "So football ends at 4:55 p.m."
   ],
   "why": "From 4:10 p.m. to 4:55 p.m. is 45 minutes.",
@@ -91,14 +96,15 @@
    "Count on 45 minutes.",
    "It ends at 4:55 p.m."
   ],
-  "answer": "Football ends at 4:55 p.m."
+  "answer": "Football ends at 4:55 p.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 970, 1015, 45, {"j": [[970, 1015, "+45 min", 1]], "m": {"970": "r", "1015": "b"}, "n": {"970": "4:10", "1015": "4:55"}}]]}]
  },
  "wedo-1": {
   "goal": "We find: the time 52 minutes after 11:49.",
   "steps": [
    "Start at 11:49.",
    "Jump on 11 minutes to 12:00.",
-   "Jump on 41 more minutes to 12:41.",
+   "Jump on 41 more minutes. Where do you land?",
    "So the time is 12:41. Draw the hands at 12:41."
   ],
   "why": "From 11:49 to 12:41 is 52 minutes.",
@@ -107,7 +113,8 @@
    "Jump to the o’clock first.",
    "It ends at 12:41."
   ],
-  "answer": "The time is 12:41."
+  "answer": "The time is 12:41.",
+  "keep": [{"k": "open", "stops": ["11:49", "", "?"], "at": [0.0, 23.3, 100.0]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"]]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"], [1, 2, "+41 min"]]}, {"k": "gk", "p": [["clk", 12, 41, {"lab": "12:41", "r": 100}]]}]
  },
  "wedo-2": {
   "goal": "We find: 75 minutes in hours and minutes.",
@@ -131,7 +138,7 @@
    "A clock has no 5:75. An hour has 60 minutes.",
    "75 minutes is 60 + 15: 1 hour and 15 minutes.",
    "Start at 5:00 p.m. Jump on 1 hour to 6:00.",
-   "Jump on 15 minutes to 6:15.",
+   "Jump on 15 minutes. Where do you land?",
    "So circle False. It ends at 6:15 p.m."
   ],
   "why": "After 60 minutes a new hour starts, so 75 minutes after 5:00 is 6:15.",
@@ -140,13 +147,14 @@
    "75 minutes is 1 hour and 15.",
    "It ends at 6:15 p.m."
   ],
-  "answer": "False. It ends at 6:15 p.m."
+  "answer": "False. It ends at 6:15 p.m.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [15, "15", "y"]]]], {"top": "75 minutes"}]]}, {"k": "open", "stops": ["5:00", "6:00", ""], "at": [0, 60, 75], "jumps": [[0, 1, "1 hour"]]}, {"k": "open", "stops": ["5:00", "6:00", "?"], "at": [0, 60, 75], "jumps": [[0, 1, "1 hour"], [1, 2, "15 min"]]}, {"k": "gk", "p": [["clk", 6, 15, {"lab": "6:15", "r": 80}], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 9:15 a.m.",
-   "Jump on 30 minutes to 9:45 a.m.",
+   "Jump on 30 minutes. Where do you land?",
    "So class ends at 9:45 a.m."
   ],
   "why": "From 9:15 a.m. to 9:45 a.m. is 30 minutes.",
@@ -155,14 +163,15 @@
    "Count on 30 minutes.",
    "It ends at 9:45 a.m."
   ],
-  "answer": "Class ends at 9:45 a.m."
+  "answer": "Class ends at 9:45 a.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 555, 585, 30, {"j": [[555, 585, "+30 min", 1]], "m": {"555": "r", "585": "b"}, "n": {"555": "9:15", "585": "9:45"}}]]}]
  },
  "youdo-3": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 1:30 p.m.",
    "Jump on 30 minutes to 2:00 p.m.",
-   "Jump on 15 more minutes to 2:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So science ends at 2:15 p.m."
   ],
   "why": "From 1:30 p.m. to 2:15 p.m. is 45 minutes.",
@@ -171,14 +180,15 @@
    "Jump to the o’clock first.",
    "It ends at 2:15 p.m."
   ],
-  "answer": "Science ends at 2:15 p.m."
+  "answer": "Science ends at 2:15 p.m.",
+  "keep": [{"k": "open", "stops": ["1:30", "", "?"], "at": [0.0, 66.7, 100.0]}, {"k": "open", "stops": ["1:30", "2:00", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"]]}, {"k": "open", "stops": ["1:30", "2:00", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["1:30", "2:00", "2:15"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"], [1, 2, "+15 min"]]}]
  },
  "youdo-6": {
   "goal": "We find: the time Ali starts to drive.",
   "steps": [
    "Start at 7:10 a.m. Count back.",
    "Jump back 1 hour to 6:10 a.m.",
-   "Jump back 10 minutes to 6:00 a.m.",
+   "Jump back 10 minutes. Where do you land?",
    "So Ali starts at 6:00 a.m."
   ],
   "why": "From 6:00 a.m. to 7:10 a.m. is 1 hour and 10 minutes.",
@@ -187,7 +197,8 @@
    "Jump the hours first.",
    "It starts at 6:00 a.m."
   ],
-  "answer": "Ali starts at 6:00 a.m."
+  "answer": "Ali starts at 6:00 a.m.",
+  "keep": [{"k": "open", "stops": ["?", "", "7:10"], "at": [0.0, 21.900000000000006, 100.0]}, {"k": "open", "stops": ["?", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"]]}, {"k": "open", "stops": ["?", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−10 min"]]}, {"k": "open", "stops": ["6:00", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−10 min"]]}]
  },
  "exit-0": {
   "goal": "We find: the end time.",
@@ -227,7 +238,7 @@
   "goal": "We find: the time 20 minutes after 3:10.",
   "steps": [
    "Start at 3:10.",
-   "Jump on 20 minutes to 3:30.",
+   "Jump on 20 minutes. Where do you land?",
    "So the end time is 3:30. The long hand is on the 6."
   ],
   "why": "From 3:10 to 3:30 is 20 minutes.",
@@ -236,7 +247,8 @@
    "Count on 20 minutes.",
    "It ends at 3:30."
   ],
-  "answer": "The end time is 3:30."
+  "answer": "The end time is 3:30.",
+  "keep": [0, 1, {"k": "gk", "p": [["clk", 3, 30, {"lab": "3:30", "r": 100}]]}]
  },
  "youdo-2": {
   "goal": "We decide: the end time of lunch.",
@@ -259,7 +271,7 @@
   "steps": [
    "Start at 10:50.",
    "Jump on 10 minutes to 11:00.",
-   "Jump on 25 more minutes to 11:25.",
+   "Jump on 25 more minutes. Where do you land?",
    "So the time is 11:25. Draw the hands at 11:25."
   ],
   "why": "From 10:50 to 11:25 is 35 minutes.",
@@ -268,13 +280,14 @@
    "Jump to the o’clock first.",
    "It ends at 11:25."
   ],
-  "answer": "The time is 11:25."
+  "answer": "The time is 11:25.",
+  "keep": [{"k": "open", "stops": ["10:50", "", "?"], "at": [0.0, 28.6, 100.0]}, {"k": "open", "stops": ["10:50", "11:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["10:50", "11:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+25 min"]]}, {"k": "gk", "p": [["clk", 11, 25, {"lab": "11:25", "r": 100}]]}]
  },
  "youdo-5": {
   "goal": "We find: the start time.",
   "steps": [
    "Start at 10:50 a.m. Count back.",
-   "Jump back 30 minutes to 10:20 a.m.",
+   "Jump back 30 minutes. Where do you land?",
    "So math starts at 10:20 a.m."
   ],
   "why": "From 10:20 a.m. to 10:50 a.m. is 30 minutes.",
@@ -283,14 +296,15 @@
    "Count back 30 minutes.",
    "It starts at 10:20 a.m."
   ],
-  "answer": "Math starts at 10:20 a.m."
+  "answer": "Math starts at 10:20 a.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 620, 650, 30, {"j": [[650, 620, "−30 min", 1]], "m": {"650": "r", "620": "b"}, "n": {"650": "10:50", "620": "10:20"}}]]}]
  },
  "youdo-7": {
   "goal": "We decide: does the show end at 4:30?",
   "steps": [
    "90 minutes is 60 + 30: 1 hour and 30 minutes.",
    "Start at 3:00 p.m. Jump on 1 hour to 4:00.",
-   "Jump on 30 minutes to 4:30.",
+   "Jump on 30 minutes. Where do you land?",
    "So circle Yes. 90 minutes after 3:00 is 4:30."
   ],
   "why": "60 + 30 = 90, so 90 minutes after 3:00 is 4:30.",
@@ -299,7 +313,9 @@
    "3:00 + 1 hour is 4:00.",
    "Omar is right."
   ],
-  "answer": "Yes. 90 minutes after 3:00 is 4:30."
+  "answer": "Yes. 90 minutes after 3:00 is 4:30.",
+  "keep": [-1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [30, "30", "y"]]]], {"top": "90 minutes"}]]}, {"k": "open", "stops": ["3:00", "4:00", ""], "at": [0, 60, 90], "jumps": [[0, 1, "1 hour"]]}, {"k": "open", "stops": ["3:00", "4:00", "?"], "at": [0, 60, 90], "jumps": [[0, 1, "1 hour"], [1, 2, "30 min"]]}, {"k": "gk", "p": [["clk", 4, 30, {"lab": "4:30", "r": 80}], ["opt", [["Yes", "now"], "No"]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["clk", 4, 30, {"r": 80, "lab": "Omar: 4:30"}]]}, -1]
  },
  "warm-3": {
   "goal": "We decide: which is heavier: 900 g or 2 kg?",

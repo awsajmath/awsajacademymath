@@ -264,7 +264,8 @@
    "7 is 4 and 3.",
    "46 + 7 = 53."
   ],
-  "answer": "46 + 7 = 53."
+  "answer": "46 + 7 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 6, 0, {"e": 1}]], ["eq", "{r:46} + [4] = 50", 38]]}, {"k": "gk", "p": [["pw", "7", ["4", "3"]]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 1]], "m": {"46": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 0], [50, 53, "+3", 1]], "m": {"46": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 0], [50, 53, "+3", 1]], "m": {"46": "r", "50": "k", "53": "b"}}], ["eq", "{r:46} + {b:7} = [53]", 40]]}]
  },
  "exit-1": {
   "goal": "We decide: is 85 mm the same as 8 cm and 5 mm?",
@@ -286,9 +287,9 @@
   "goal": "We find: how to draw a line 5 cm and 6 mm long.",
   "steps": [
    "Put a dot at 0.",
-   "Count 5 cm. Then count 6 small spaces: 6 mm.",
-   "Put a dot there and join the dots.",
-   "5 cm is 50 mm. 50 + 6 = 56 mm.",
+   "Count 5 cm from 0.",
+   "Count 6 small spaces more: 6 mm. Put a dot there and join the dots.",
+   "5 cm is 50 mm. Add the 6 mm: 50 + 6.",
    "So the line is 5 cm and 6 mm long. That is 56 mm."
   ],
   "why": "We start at 0, because length is the space from 0 to the end.",
@@ -297,15 +298,17 @@
    "Count 5 cm.",
    "Count 6 mm more."
   ],
-  "answer": "The line is 5 cm and 6 mm long: 56 mm."
+  "answer": "The line is 5 cm and 6 mm long: 56 mm.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [[0, 5, "5 cm"], [5, 5.6, "6 mm"]]}], ["eq", "50 + 6 = [?] mm", 34]]}, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [0, 5.6, "56 mm"]}], ["eq", "5 cm and 6 mm = [56] mm", 34]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [0, 5.6, "?"]}]]}, -1]
  },
  "youdo-4": {
   "goal": "We find: how to draw a line 5 cm and 7 mm long.",
   "steps": [
    "Put a dot at 0.",
-   "Count 5 cm. Then count 7 small spaces: 7 mm.",
-   "Put a dot there and join the dots.",
-   "5 cm is 50 mm. 50 + 7 = 57 mm.",
+   "Count 5 cm from 0.",
+   "Count 7 small spaces more: 7 mm. Put a dot there and join the dots.",
+   "5 cm is 50 mm. Add the 7 mm: 50 + 7.",
    "So the line is 5 cm and 7 mm long. That is 57 mm."
   ],
   "why": "We start at 0, because length is the space from 0 to the end.",
@@ -314,7 +317,9 @@
    "Count 5 cm.",
    "Count 7 mm more."
   ],
-  "answer": "The line is 5 cm and 7 mm long: 57 mm."
+  "answer": "The line is 5 cm and 7 mm long: 57 mm.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [[0, 5, "5 cm"], [5, 5.7, "7 mm"]]}], ["eq", "50 + 7 = [?] mm", 34]]}, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [0, 5.7, "57 mm"]}], ["eq", "5 cm and 7 mm = [57] mm", 34]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["ruler", 7, {"mm": 1, "o": [0, 5.7, "?"]}]]}, -1]
  },
  "wedo-3": {
   "goal": "We find: 4 cm and 5 mm = ? mm",

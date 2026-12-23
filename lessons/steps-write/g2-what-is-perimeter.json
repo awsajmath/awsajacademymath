@@ -235,8 +235,8 @@
   "goal": "We find: why does an open shape have no perimeter?",
   "steps": [
    "Perimeter is the length all around a shape.",
-   "An open shape has a gap. The line stops there.",
-   "You cannot get back to the start on the line.",
+   "Trace the open shape. The line stops.",
+   "Look between the 2 dots. There is no line there. You cannot get back to the start.",
    "So an open shape has a gap. You cannot go all the way around."
   ],
   "why": "To have a perimeter, the edge must go all the way around.",
@@ -245,7 +245,9 @@
    "I cannot go all around.",
    "It has no perimeter."
   ],
-  "answer": "An open shape has a gap. You cannot go all the way around."
+  "answer": "An open shape has a gap. You cannot go all the way around.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}], ["t", "gap", "k", 24]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}]]}, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]]}], ["eq", "An open shape has a [?]", 30]]}]
  },
  "pre-1": {
   "goal": "We find: how many sides does a rectangle have?",

@@ -98,7 +98,9 @@
    "Step 2: 18 + 27 = 45.",
    "They have 45 marbles altogether."
   ],
-  "answer": "Both steps add (+, +). 18 + 9 = 27. 18 + 27 = 45 marbles altogether."
+  "answer": "Both steps add (+, +). 18 + 9 = 27. 18 + 27 = 45 marbles altogether.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = 27"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 27 = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "45"}]]}, {"k": "eq", "rows": ["18 + 27 = 45"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Tariq and Khadija have altogether.", "k", 26]}, {"k": "story", "nums": ["18", "9"], "q": "Find how many marbles Tariq and Khadija have altogether."}, {"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["18", "9"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = ?", "18 + _ = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many apples are left.",
@@ -116,7 +118,10 @@
    "Step 2: 27 − 12 = 15.",
    "15 apples are left."
   ],
-  "answer": "Subtract, subtract. 27. 15."
+  "answer": "Subtract, subtract. 27. 15.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["45 − 18 = 27"]}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["27 − 12 = ?"]}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "15", "g"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["27 − 12 = 15"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples are left.", "k", 26]}, {"k": "story", "nums": ["45", "18", "12"], "q": "Find how many apples are left."}, {"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, [{"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, {"k": "eq", "rows": ["45 _ 18"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ _ 12"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["45", "18"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, {"k": "eq", "rows": ["45 _ 18 = ?", "_ _ 12 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 4, 5, {}]]}, {"k": "gk", "p": [["b10", 0, 3, 15, {"x": [0, 2, 10]}]]}, [{"k": "gk", "p": [["b10", 0, 3, 15, {"x": [0, 2, 10]}]]}, {"k": "eq", "rows": ["45 − 18 − 12 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many beads are left.",
@@ -134,7 +139,9 @@
    "Step 2: 58 − 20 = 38.",
    "38 beads are left."
   ],
-  "answer": "+, −. 58. 38."
+  "answer": "+, −. 58. 38.",
+  "keep": [1, 2, [{"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "58"}]}, {"k": "eq", "rows": ["32 + 26 = 58"]}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "58"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "58"}]}, {"k": "eq", "rows": ["58 − 20 = ?"]}], [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "38", "y"]], "top": "58"}]}, {"k": "eq", "rows": ["58 − 20 = 38"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads are left.", "k", 26]}, {"k": "story", "nums": ["32", "26", "20"], "q": "Find how many beads are left."}, {"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["32 _ 26"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["32", "26"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["32 _ 26 = ?", "_ _ 20 = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: how many cards Bilal and Saad have altogether.",
@@ -152,7 +159,9 @@
    "Step 2: 24 + 37 = 61.",
    "They have 61 cards altogether."
   ],
-  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61."
+  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = 37"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 37 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "61"}]]}, {"k": "eq", "rows": ["24 + 37 = 61"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cards Bilal and Saad have altogether.", "k", 26]}, {"k": "story", "nums": ["24", "13"], "q": "Find how many cards Bilal and Saad have altogether."}, {"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["24", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?", "24 + _ = ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: how many shells Joud has now.",
@@ -170,7 +179,9 @@
    "Step 2: 53 − 20 = 33.",
    "Joud has 33 shells."
   ],
-  "answer": "+, −. 36 + 17 = 53. 53 − 20 = 33."
+  "answer": "+, −. 36 + 17 = 53. 53 − 20 = 33.",
+  "keep": [1, 2, [{"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "53"}]}, {"k": "eq", "rows": ["36 + 17 = 53"]}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "53"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "53"}]}, {"k": "eq", "rows": ["53 − 20 = ?"]}], [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "33", "y"]], "top": "53"}]}, {"k": "eq", "rows": ["53 − 20 = 33"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Joud has now.", "k", 26]}, {"k": "story", "nums": ["36", "17", "20"], "q": "Find how many shells Joud has now."}, {"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["36 _ 17"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["36", "17"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["36 _ 17 = ?", "_ _ 20 = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: how many seats are empty.",
@@ -188,7 +199,9 @@
    "Step 2: 90 − 65 = 25.",
    "25 seats are empty."
   ],
-  "answer": "+, −. 38 + 27 = 65. 90 − 65 = 25."
+  "answer": "+, −. 38 + 27 = 65. 90 − 65 = 25.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 + 27 = 65"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = ?"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "25", "g"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = 25"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["90", "38", "27"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[65, "Step 1", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["38", "27"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27 = ?", "90 _ _ = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: how many books are on the shelf now.",
@@ -225,7 +238,9 @@
    "Step 2: 34 + 49 = 83.",
    "They have 83 beads."
   ],
-  "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83."
+  "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 15 = 49"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 49 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "83"}]]}, {"k": "eq", "rows": ["34 + 49 = 83"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads Sara and Amy have altogether.", "k", 26]}, {"k": "story", "nums": ["34", "15"], "q": "Find how many beads Sara and Amy have altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["34", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15 = ?", "34 _ _ = ?"]}]]
  },
  "warm-1": {
   "goal": "We find: 10 more than 46.",

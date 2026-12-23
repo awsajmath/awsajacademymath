@@ -109,16 +109,17 @@
   "steps": [
    "A factor leaves none over.",
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21.",
-   "3 rows of 6 is 18. 2 are left over.",
+   "6 rows of 3 is 18. 2 are left over.",
    "So circle False. 3 is not a factor of 20."
   ],
   "why": "20 ÷ 3 = 6 r 2. A factor leaves no remainder.",
   "say": [
    "A factor leaves none over.",
-   "3 rows of 6 is 18.",
+   "6 rows of 3 is 18.",
    "2 are left over."
   ],
-  "answer": "False. 3 rows of 6 is 18, and 2 are left over."
+  "answer": "False. 3 rows of 6 is 18, and 2 are left over.",
+  "keep": [-1, 0, {"k": "gk", "p": [["nl", 0, 21, 1, {"j": [[0, 3, "", 1], [3, 6, "", 1], [6, 9, "", 1], [9, 12, "", 1], [12, 15, "", 1], [15, 18, "", 1], [18, 21, "", 1]], "l": 3, "m": {"20": "r"}}]]}, {"k": "gk", "p": [["cu", [[18, "b"], [2, "r"]], {"per": 3}], ["t", "6 rows of 3 is 18. 2 left over.", "r"]]}, {"k": "gk", "p": [["opt", [["True", "dim"], ["False", "now"]]], ["eq", "20 = 6 × 3 + {r:2}"], ["t", "2 left over: 3 is not a factor of 20"]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 2 and a half a factor of 5?",
@@ -173,18 +174,19 @@
  "youdo-2": {
   "goal": "We find: the missing number in 3 × ☐ = 18.",
   "steps": [
-   "3 groups of what make 18?",
+   "How many 3s make 18?",
    "Count in 3s: 3, 6, 9, 12, 15, 18.",
    "Count the jumps.",
    "So 3 × 6 = 18."
   ],
   "why": "6 jumps of 3 land on 18. Check: 18 ÷ 3 = 6.",
   "say": [
-   "3 groups of what make 18?",
+   "How many 3s make 18?",
    "3, 6, 9, 12, 15, 18.",
    "3 × 6 = 18."
   ],
-  "answer": "The missing number is 6."
+  "answer": "The missing number is 6.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 18, 1, {"l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, 0, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "?", 1]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 0], [3, 6, "2", 0], [6, 9, "3", 0], [9, 12, "4", 0], [12, 15, "5", 0], [15, 18, "6", 0]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × {r:6} = 18"]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers in ☐ ÷ 7 = 10 and ☐ ÷ 9 = 5.",

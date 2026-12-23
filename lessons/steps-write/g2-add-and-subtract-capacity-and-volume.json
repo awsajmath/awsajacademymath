@@ -135,7 +135,7 @@
   "steps": [
    "Draw a bar. The parts are 300 mL and 600 mL.",
    "Think in hundreds: 3 hundreds and 6 hundreds.",
-   "3 + 6 = 9. 9 hundreds is 900.",
+   "Add the hundreds: 3 hundreds + 6 hundreds = 9 hundreds.",
    "So 300 mL + 600 mL = 900 mL."
   ],
   "why": "Both amounts are in mL, so we can add them.",
@@ -144,7 +144,9 @@
    "3 + 6 = 9.",
    "The total is 900 mL."
   ],
-  "answer": "300 mL + 600 mL = 900 mL."
+  "answer": "300 mL + 600 mL = 900 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[300, "300 mL", "r"], [600, "600 mL", "b"]]}]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [6, 0, 0], "lab": "3 hundreds and 6 hundreds"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [6, 0, 0], "lab": "3 hundreds + 6 hundreds = 9 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "r"], [600, "600 mL", "b"]], "top": "900 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[300, "300 mL", "r"], [600, "600 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [6, 0, 0], "lab": "3 hundreds and 6 hundreds"}]]}, {"k": "eq", "rows": ["300 mL + 600 mL = ? mL"]}]
  },
  "ido-1": {
   "goal": "We find: 3 L 500 mL + 2 L 400 mL = .",
@@ -160,15 +162,18 @@
    "mL with mL.",
    "The total is 5 L 900 mL."
   ],
-  "answer": "3 L + 2 L = 5 L. 500 mL + 400 mL = 900 mL. Total: 5 L 900 mL."
+  "answer": "3 L + 2 L = 5 L. 500 mL + 400 mL = 900 mL. Total: 5 L 900 mL.",
+  "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "?", "900"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "5", "900"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["3 L 500 mL", "+ 2 L 400 mL", "= ? L ? mL"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 3, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]], ["row", ["grp", 2, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "500 mL"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "500 mL"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]], ["t", "? L ? mL", "r", 36]]}]
  },
  "ido-2": {
   "goal": "We find: how much water is left.",
   "steps": [
    "Change 1 L to mL: 1 L = 1,000 mL.",
    "Draw a bar. The whole is 1,000 mL. One part is 310 mL.",
-   "Take away: 1,000 − 310 = 690.",
-   "Check: 310 + 690 = 1,000.",
+   "1,000 is 9 hundreds and 10 tens.",
+   "Tens: 10 − 1 = 9. Hundreds: 9 − 3 = 6.",
    "So 690 mL is left."
   ],
   "why": "We make the units the same before we subtract.",
@@ -177,7 +182,10 @@
    "I take away 310.",
    "690 mL is left."
   ],
-  "answer": "1,000 − 310 = 690 mL."
+  "answer": "1,000 − 310 = 690 mL.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[310, "310 mL", "b"], [690, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "310"], "ans": "_???", "heads": true, "ex": {"1": "10", "2": "9", "3": "0"}}, {"k": "col", "op": "−", "rows": ["1000", "310"], "ans": "_??0", "heads": true, "hi": [1, 2], "ex": {"1": "10", "2": "9", "3": "0"}}, {"k": "bar", "rows": [{"parts": [[310, "310 mL", "b"], [690, "690 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[310, "310 mL", "b"], [690, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "310"], "ans": "_???", "heads": true, "ex": {"1": "10", "2": "9", "3": "0"}}, {"k": "eq", "rows": ["1,000 mL − 310 mL = ? mL"]}],
+  "makePics": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "1 L"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 690, "unit": "mL", "t": "310 mL out"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 690, "unit": "mL", "t": "?"}]}]
  },
  "wedo-0": {
   "goal": "We find: 450 mL + 250 mL = ? mL",
@@ -194,7 +202,9 @@
    "5 tens and 5 tens is 100.",
    "The total is 700 mL."
   ],
-  "answer": "450 mL + 250 mL = 700 mL."
+  "answer": "450 mL + 250 mL = 700 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[450, "450 mL", "r"], [250, "250 mL", "b"]]}]}, {"k": "col", "op": "+", "rows": ["450", "250"], "ans": "??0", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["450", "250"], "ans": "?00", "heads": true, "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["450", "250"], "ans": "?00", "heads": true, "hi": [2], "carry": {"2": "1"}}, {"k": "bar", "rows": [{"parts": [[450, "450 mL", "r"], [250, "250 mL", "b"]], "top": "700 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[450, "450 mL", "r"], [250, "250 mL", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["450", "250"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["450 mL + 250 mL = ? mL"]}]
  },
  "wedo-1": {
   "goal": "We find: 2 L 300 mL + 4 L 200 mL = .",
@@ -210,14 +220,17 @@
    "mL with mL.",
    "The total is 6 L 500 mL."
   ],
-  "answer": "2 L + 4 L = 6 L. 300 mL + 200 mL = 500 mL. Total: 6 L 500 mL."
+  "answer": "2 L + 4 L = 6 L. 300 mL + 200 mL = 500 mL. Total: 6 L 500 mL.",
+  "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "?", "500"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "6", "500"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["2 L 300 mL", "+ 4 L 200 mL", "= ? L ? mL"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 2, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "300 mL"}]], ["row", ["grp", 4, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "300 mL"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "300 mL"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]], ["t", "? L ? mL", "r", 36]]}]
  },
  "wedo-3": {
   "goal": "We find: 1 L − 400 mL = ? mL",
   "steps": [
    "Change 1 L to mL: 1 L = 1,000 mL.",
    "Draw a bar. The whole is 1,000 mL. One part is 400 mL.",
-   "Think 10 − 4 = 6. So 1,000 − 400 = 600.",
+   "Think in hundreds: 10 hundreds − 4 hundreds = 6 hundreds.",
    "So 1 L − 400 mL = 600 mL."
   ],
   "why": "We make the units the same before we subtract.",
@@ -226,14 +239,16 @@
    "I take away 400.",
    "It is 600 mL."
   ],
-  "answer": "1,000 mL − 400 mL = 600 mL."
+  "answer": "1,000 mL − 400 mL = 600 mL.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["b10", 10, 0, 0, {"x": [4, 0, 0], "lab": "10 hundreds − 4 hundreds = 6 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "600 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "400"], "ans": "_???", "heads": true, "ex": {"2": "10", "3": "0"}}, {"k": "eq", "rows": ["1,000 mL − 400 mL = ? mL"]}]
  },
  "youdo-0": {
   "goal": "We find: 200 mL + 500 mL = ? mL",
   "steps": [
    "Draw a bar. The parts are 200 mL and 500 mL.",
    "Think in hundreds: 2 hundreds and 5 hundreds.",
-   "2 + 5 = 7. 7 hundreds is 700.",
+   "Add the hundreds: 2 hundreds + 5 hundreds = 7 hundreds.",
    "So 200 mL + 500 mL = 700 mL."
   ],
   "why": "Both are in mL, so we just add.",
@@ -242,7 +257,9 @@
    "2 + 5 = 7.",
    "It is 700 mL."
   ],
-  "answer": "200 mL + 500 mL = 700 mL."
+  "answer": "200 mL + 500 mL = 700 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [500, "500 mL", "b"]]}]}, {"k": "gk", "p": [["b10", 2, 0, 0, {"a": [5, 0, 0], "lab": "2 hundreds and 5 hundreds"}]]}, {"k": "gk", "p": [["b10", 2, 0, 0, {"a": [5, 0, 0], "lab": "2 hundreds + 5 hundreds = 7 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [500, "500 mL", "b"]], "top": "700 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [500, "500 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 2, 0, 0, {"a": [5, 0, 0], "lab": "2 hundreds and 5 hundreds"}]]}, {"k": "eq", "rows": ["200 mL + 500 mL = ? mL"]}]
  },
  "youdo-1": {
   "goal": "We find: 450 mL − 150 mL = ? mL",
@@ -259,7 +276,9 @@
    "Ones, tens, then hundreds.",
    "It is 300 mL."
   ],
-  "answer": "450 mL − 150 mL = 300 mL."
+  "answer": "450 mL − 150 mL = 300 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "??0", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [2]}, {"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "300 mL", "y"]], "top": "450 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "?", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["450 mL − 150 mL = ? mL"]}]
  },
  "youdo-2": {
   "goal": "We find: 1 L 200 mL + 3 L 500 mL = .",
@@ -275,7 +294,10 @@
    "mL with mL.",
    "It is 4 L 700 mL."
   ],
-  "answer": "1 L + 3 L = 4 L. 200 mL + 500 mL = 700 mL. Total: 4 L 700 mL."
+  "answer": "1 L + 3 L = 4 L. 200 mL + 500 mL = 700 mL. Total: 4 L 700 mL.",
+  "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "?", "700"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "4", "700"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["1 L 200 mL", "+ 3 L 500 mL", "= ? L ? mL"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]], ["row", ["grp", 3, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]], ["t", "? L ? mL", "r", 36]]}]
  },
  "youdo-3": {
   "goal": "We find: 3 L 600 mL − 2 L 400 mL = .",
@@ -291,7 +313,9 @@
    "Liters from liters.",
    "It is 1 L 200 mL."
   ],
-  "answer": "3 L − 2 L = 1 L. 600 mL − 400 mL = 200 mL. It is 1 L 200 mL."
+  "answer": "3 L − 2 L = 1 L. 600 mL − 400 mL = 200 mL. It is 1 L 200 mL.",
+  "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "?", "200"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "1", "200"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["3 L 600 mL", "− 2 L 400 mL", "= ? L ? mL"]}]
  },
  "youdo-5": {
   "goal": "We find: how much water is left in the tank.",
@@ -309,14 +333,16 @@
    "Liters from liters.",
    "3 L 500 mL is left."
   ],
-  "answer": "5 L − 2 L = 3 L. 800 mL − 300 mL = 500 mL. 3 L 500 mL is left."
+  "answer": "5 L − 2 L = 3 L. 800 mL − 300 mL = 500 mL. 3 L 500 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2300, "2 L 300 mL", "b", "x"], [3500, "?", "y", "d"]], "top": "5 L 800 mL"}]}, 0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "500"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "3", "500"]], "first": true}],
+  "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["5 L 800 mL", "− 2 L 300 mL", "= ? L ? mL"]}]
  },
  "youdo-6": {
   "goal": "We find: how much more is in jug M.",
   "steps": [
    "Draw 2 bars from the same start: 700 mL and 300 mL.",
    "The extra part of the longer bar is the difference.",
-   "Think in hundreds: 7 − 3 = 4. That is 400.",
+   "Think in hundreds: 7 hundreds − 3 hundreds = 4 hundreds.",
    "So jug M has 400 mL more."
   ],
   "why": "The gap between the bars is how much more.",
@@ -325,7 +351,9 @@
    "7 − 3 = 4.",
    "Jug M has 400 mL more."
   ],
-  "answer": "700 mL − 300 mL = 400 mL more."
+  "answer": "700 mL − 300 mL = 400 mL more.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"]], "lab": "Jug N"}]}, 0, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds = 4 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"], [400, "400 mL", "y"]], "lab": "Jug N"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"], [400, "?", "y", "d"]], "lab": "Jug N"}]}, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds"}]]}, {"k": "eq", "rows": ["700 mL − 300 mL = ? mL"]}]
  },
  "pre-1": {
   "goal": "We find: how many milliliters are in 1 liter.",

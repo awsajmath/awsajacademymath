@@ -49,19 +49,20 @@
  "ido-1": {
   "goal": "We find: the end time of the film.",
   "steps": [
-   "70 minutes is 60 + 10: 1 hour and 10 minutes.",
+   "70 minutes is 50 and 20.",
    "Start at 4:10.",
-   "Jump on 1 hour to 5:10.",
-   "Jump on 10 minutes to 5:20.",
+   "Jump on 50 minutes to 5:00.",
+   "Jump on 20 minutes. Where do you land?",
    "So the film ends at 5:20. Draw the hands at 5:20."
   ],
-  "why": "From 4:10 to 5:20 is 1 hour and 10 minutes.",
+  "why": "From 4:10 to 5:20 is 70 minutes.",
   "say": [
    "Start at 4:10.",
-   "Jump the hours first.",
+   "Jump to the o’clock first.",
    "It ends at 5:20."
   ],
-  "answer": "The film ends at 5:20."
+  "answer": "The film ends at 5:20.",
+  "keep": [{"k": "gk", "p": [["pw", "70", ["50", "20"]]]}, {"k": "open", "stops": ["4:10", "", "?"], "at": [0.0, 71.4, 100.0]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"]]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"], [1, 2, "+20 min"]]}, {"k": "gk", "p": [["clk", 5, 20, {"lab": "5:20", "r": 100}]]}]
  },
  "ido-2": {
   "goal": "We find: the order of the times, shortest first.",
@@ -104,7 +105,7 @@
   "goal": "We find: the end time.",
   "steps": [
    "Start at 12:25 p.m.",
-   "Jump on 25 minutes to 12:50 p.m.",
+   "Jump on 25 minutes. Where do you land?",
    "So the lesson ends at 12:50 p.m."
   ],
   "why": "From 12:25 p.m. to 12:50 p.m. is 25 minutes.",
@@ -113,7 +114,8 @@
    "Count on 25 minutes.",
    "It ends at 12:50 p.m."
   ],
-  "answer": "The lesson ends at 12:50 p.m."
+  "answer": "The lesson ends at 12:50 p.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 745, 770, 25, {"j": [[745, 770, "+25 min", 1]], "m": {"745": "r", "770": "b"}, "n": {"745": "12:25", "770": "12:50"}}]]}]
  },
  "wedo-1": {
   "goal": "We find: how long the PE lesson lasts.",
@@ -251,10 +253,10 @@
  "youdo-6": {
   "goal": "We find: how long Amna’s homework lasts.",
   "steps": [
-   "90 minutes is 60 + 30: 1 hour and 30 minutes.",
-   "Film: start at 3:30. Jump 1 hour to 4:30.",
+   "90 minutes is 60 minutes and 30 minutes.",
+   "The film starts at 3:30. Jump 60 minutes to 4:30.",
    "Jump 30 minutes to 5:00. The film ends.",
-   "Homework: 5:00 to 6:00 is 1 hour, 60 minutes.",
+   "Homework starts at 5:00. Jump to 6:00. How many minutes is that?",
    "So her homework lasts 60 minutes."
   ],
   "why": "The film ends at 5:00, and 5:00 to 6:00 is one hour.",
@@ -263,7 +265,8 @@
    "The film ends at 5:00.",
    "Homework is 60 minutes."
   ],
-  "answer": "Her homework lasts 60 minutes."
+  "answer": "Her homework lasts 60 minutes.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 minutes", "r"], [30, "30 minutes", "b"]]]], {"top": "film: 90 minutes"}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 1]], "m": {"210": "r"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 0], [270, 300, "+30", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "?", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "60 minutes", 1]], "m": {"300": "b", "360": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}]
  },
  "exit-0": {
   "goal": "We find: the end time.",
@@ -350,19 +353,20 @@
  "youdo-7": {
   "goal": "We find: how much Ali pays for the bike.",
   "steps": [
-   "10:30 a.m. to 1:30 p.m. is 3 hours.",
-   "The first hour costs QR 12.",
-   "2 more hours is 4 half hours: 4 × 5 = 20 riyals.",
-   "12 + 20 = 32.",
+   "Jump half hours from 10:30 a.m. to 1:30 p.m. That is 6 half hours.",
+   "The first 2 half hours are the first hour. It costs QR 12.",
+   "4 half hours are left. Each one costs QR 5: 4 × 5 = 20.",
+   "Add the 2 parts: 12 + 20.",
    "So Ali pays QR 32."
   ],
   "why": "QR 12 for the first hour and QR 5 for each of the 4 extra half hours: 12 + 20 = 32.",
   "say": [
-   "3 hours of bike.",
-   "First hour is 12 riyals.",
+   "6 half hours of bike.",
+   "The first hour is 12 riyals.",
    "4 half hours is 20 riyals."
   ],
-  "answer": "Ali pays QR 32."
+  "answer": "Ali pays QR 32.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["", [[12, "first hour: 12", "r"], [5, "?", "e"], [5, "?", "e"], [5, "?", "e"], [5, "?", "e"]]]], {"top": "QR ?"}]]}, {"k": "gk", "p": [["bar", [["", [[12, "first hour: 12", "r"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {"top": "QR ?"}], ["eq", "4 × 5 = [20]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [20, "20", "b"]]]], {"top": "QR ?"}], ["eq", "12 + 20 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [20, "20", "b"]]]], {"top": "QR 32"}], ["eq", "12 + 20 = [32]", 34]]}]
  },
  "warm-3": {
   "goal": "We find: half of 30.",

@@ -242,9 +242,9 @@
  "youdo-4": {
   "goal": "We decide: is 07:00 the same as 7:00 p.m.?",
   "steps": [
-   "Find 07 on the day line. It is before 12 noon.",
+   "Find 07:00 on the day line. It is before 12 noon.",
    "Before 12 noon is a.m.",
-   "07:00 is 7:00 a.m., not p.m.",
+   "Joud says 7:00 p.m. That is 7 hours after noon. It is a different place.",
    "So circle False. 07:00 is 7:00 a.m."
   ],
   "why": "07 is less than 12, so it is in the morning: a.m.",
@@ -253,7 +253,8 @@
    "So it is a.m.",
    "Joud is not right."
   ],
-  "answer": "False. 07:00 is 7:00 a.m."
+  "answer": "False. 07:00 is 7:00 a.m.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["clk", 7, 0], ["dig", "07:00"], ["t", "= 7:00 a.m.", "k", 30]], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-5": {
   "goal": "We find: where the hands go for 14:25.",

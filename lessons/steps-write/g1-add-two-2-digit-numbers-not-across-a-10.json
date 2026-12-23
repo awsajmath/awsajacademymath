@@ -93,7 +93,9 @@
    "46 + 23 = 69.",
    "Omar and Ali have 69 pencils altogether."
   ],
-  "answer": "46 + 23 = 69 pencils."
+  "answer": "46 + 23 = 69 pencils.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "69"}]}, {"k": "eq", "rows": ["46 + 23 = 69"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pencils Omar and Ali have altogether.", "k", 26]}, {"k": "story", "nums": ["46", "23"], "q": "Find how many pencils Omar and Ali have altogether."}, {"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}], {"k": "col", "op": "+", "rows": ["46", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 43 + 25 = .",
@@ -201,7 +203,9 @@
    "Step 1: 12 + 13 = 25.",
    "Step 2: 12 + 25 = 37."
   ],
-  "answer": "Khalid has 25. Altogether 12 + 25 = 37."
+  "answer": "Khalid has 25. Altogether 12 + 25 = 37.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = 25"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "37"}]]}, {"k": "eq", "rows": ["12 + 25 = 37"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["12", "13"], "q": "Find how many marbles Khalid has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["12", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?", "12 + _ = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many stickers Noor has, then how many altogether.",
@@ -218,7 +222,9 @@
    "Step 1: 11 + 14 = 25.",
    "Step 2: 11 + 25 = 36."
   ],
-  "answer": "Noor has 25. Altogether 36."
+  "answer": "Noor has 25. Altogether 36.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = 25"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "36"}]]}, {"k": "eq", "rows": ["11 + 25 = 36"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Noor has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["11", "14"], "q": "Find how many stickers Noor has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["11", "14"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = ?", "11 + _ = ?"]}]]
  },
  "pre-2": {
   "goal": "We find: 42 + 30 = ?",

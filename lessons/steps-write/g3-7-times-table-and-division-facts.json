@@ -199,10 +199,8 @@
  "wedo-2": {
   "goal": "We find: 11 × ? = 33 and 18 ÷ ? = 9.",
   "steps": [
-   "11 × ? = 33. Count in 11s: 11, 22, 33.",
-   "That is 3 jumps.",
-   "18 ÷ ? = 9. Think: 9 × ? = 18.",
-   "9 × 2 = 18.",
+   "11 × ? = 33. Count in 11s: 11, 22, 33. Count the jumps.",
+   "18 ÷ ? = 9. Think: 9 × ? = 18. Count in 9s to 18. Count the jumps.",
    "So 11 × 3 = 33 and 18 ÷ 2 = 9."
   ],
   "why": "11 × 3 = 33, and 18 shared into 2 groups is 9.",
@@ -212,7 +210,8 @@
    "9 × 2 = 18.",
    "18 ÷ 2 = 9."
   ],
-  "answer": "11 × 3 = 33 and 18 ÷ 2 = 9."
+  "answer": "11 × 3 = 33 and 18 ÷ 2 = 9.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "11 × [3] = 33", 40], ["eq", "18 ÷ [2] = 9", 40]]}]
  },
  "wedo-3": {
   "goal": "We find: all the multiples of 7.",

@@ -2,10 +2,10 @@
  "pre-0": {
   "goal": "We find: 8 + 5 + 8 + 5 = ?",
   "steps": [
-   "Add in pairs. Start with 8 + 5.",
+   "Look for pairs. There are 2 pairs of 8 + 5.",
    "8 needs 2 to make 10. 5 is 2 and 3.",
    "10 + 3 = 13. One pair makes 13.",
-   "The other 8 + 5 is 13 too.",
+   "The other pair is 13 too. Add the 2 pairs: 13 + 13.",
    "So 8 + 5 + 8 + 5 = 13 + 13 = 26."
   ],
   "why": "Each pair 8 + 5 makes 13, and 13 + 13 = 26.",
@@ -14,7 +14,8 @@
    "8 + 5 = 13.",
    "13 + 13 = 26."
   ],
-  "answer": "8 + 5 + 8 + 5 = 26."
+  "answer": "8 + 5 + 8 + 5 = 26.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "8 + 5", "e"]]]], {"top": "?"}], ["eq", "10 + 3 = [13]", 34]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "13", "g"]]]], {"top": "?"}], ["eq", "13 + 13 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "13", "g"]]]], {"top": "26"}], ["eq", "13 + 13 = [26]", 34]]}]
  },
  "pre-2": {
   "goal": "We find: the missing side.",

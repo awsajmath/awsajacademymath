@@ -249,8 +249,7 @@
   "steps": [
    "Draw a bar model. First put 70 mL and 15 mL together.",
    "70 + 15 = 85 mL.",
-   "Then take away 50 mL from the total.",
-   "85 − 50 = 35 mL.",
+   "Then take away 50 mL from the total: 85 − 50.",
    "So 35 mL is left."
   ],
   "why": "He adds, so we add first; he drinks, so then we take away.",
@@ -260,7 +259,9 @@
    "Then take away.",
    "85 − 50 = 35 mL."
   ],
-  "answer": "70 + 15 = 85 mL; 85 − 50 = 35 mL. 35 mL is left."
+  "answer": "70 + 15 = 85 mL; 85 − 50 = 35 mL. 35 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[70, "70 mL", "r"], [15, "15 mL", "b"]]}]}, 0, 1, {"k": "bar", "rows": [{"parts": [[70, "70 mL", "r"], [15, "15 mL", "b"]], "top": "85 mL"}, {"parts": [[50, "50 mL", "g", "x"], [35, "35 mL", "y"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[70, "70 mL", "r"], [15, "15 mL", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[70, "70 mL", "r"], [15, "15 mL", "b"]], "top": "85 mL"}, {"parts": [[50, "50 mL", "g", "x"], [35, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["85 mL − 50 mL = ? mL"]}]
  },
  "youdo-0": {
   "goal": "We find: 30 mL + 50 mL = ? mL",
@@ -268,7 +269,7 @@
    "Draw a bar model. The parts are 30 mL and 50 mL.",
    "The whole is the total.",
    "Think in tens: 3 tens and 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
+   "Add the tens: 3 tens + 5 tens = 8 tens.",
    "So 30 mL + 50 mL = 80 mL."
   ],
   "why": "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.",
@@ -277,7 +278,9 @@
    "3 + 5 = 8.",
    "30 + 50 = 80 mL."
   ],
-  "answer": "30 mL + 50 mL = 80 mL."
+  "answer": "30 mL + 50 mL = 80 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 mL", "r"], [50, "50 mL", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens + 5 tens = 8 tens"}]]}, {"k": "bar", "rows": [{"parts": [[30, "30 mL", "r"], [50, "50 mL", "b"]], "top": "80 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[30, "30 mL", "r"], [50, "50 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "eq", "rows": ["30 mL + 50 mL = ? mL"]}]
  },
  "youdo-1": {
   "goal": "We find: 70 mL − 20 mL = ? mL",
