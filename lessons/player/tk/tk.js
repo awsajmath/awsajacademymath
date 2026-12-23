@@ -369,7 +369,7 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * 0.85 && (ctx.z || 1) <= 1 && !low) w = wMin;
+    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
@@ -583,11 +583,12 @@
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short4'); if (one()) return;
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
     bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
+    bar.classList.add('wy-short3c'); if (one()) return; bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
     bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
@@ -1044,6 +1045,7 @@
     const H = Math.max(w.height, w.width * 0.42), y = w.y - (H - w.height) / 2; g.setAttribute('viewBox', `${w.x} ${y} ${w.width} ${H}`);
     g.classList.add('dm-ownp'); ctx.W = w.width; ctx.H = H; fit(ctx); return true;
   }
+  const one1 = t => typeof t === 'string' && /1(?:<\/[a-z]+>)? (?:equal )?(?:groups|rows|columns|plates|parts)\b/.test(t) ? t.replace(/\bare ((?:<[^>]+>)?1(?:<\/[a-z]+>)?) (equal )?(group|row|column|plate|part)s\b/g, 'is $1 $3').replace(/(?<![\d.,/×+−÷=-] ?)(?<![\d.,/]|of the )(1(?:<\/[a-z]+>)?) (equal )?(group|row|column|plate|part)s\b/g, '$1 $3') : t;
   function replan(ctx, keep) {
     stopAnim(ctx); if (ctx.tr) { ctx.tr = null; ctx.stp = null; }
     let p = null;
@@ -1054,6 +1056,8 @@
     // an MW4K sheet's problem that this tool has no Show me for: the sheet's own steps (lessons/sheet/steps.js)
     if (!(p && Array.isArray(p.steps) && p.steps.length)) p = own();
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
+    // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
+    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
     if (ctx.dplan && ctx.part && ctx.part.fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
