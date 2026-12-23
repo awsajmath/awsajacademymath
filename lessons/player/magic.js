@@ -958,6 +958,7 @@
   const sameText = (a, b) => { a = key20(a); b = key20(b); if (!a || !b) return true; const n = Math.min(a.length, b.length, 16); return a.slice(0, n) === b.slice(0, n); };
   function sheetAns(prob) {
     const q = prob.getAttribute('data-q') || '', m = q.match(/^([a-z]+)-(\d+)$/), toc = (window.AwsajNav && window.AwsajNav.toc) || [];
+    if (m && m[1] === 'hw') return String(((L.guideProblems || {})[q] || {}).pans || '');   // Homework (homework.js): the paper's own answer
     const words = prompt(prob);
     if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return String(L.warm4[+m[2]].a || '');
     let it = null;
@@ -1505,6 +1506,7 @@
     let n = 0;
     S.probs.forEach(p => {
       const a = probAns(S, p); if (!a) return;
+      if (S.kind === 'sheet' && /^hw-/.test(p.dataset.q || '') && window.AwsajHomework) { window.AwsajHomework.reveal(p, a); n++; return; }
       const R = solve(p, a, S.kind === 'sheet');
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
       slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
@@ -1524,6 +1526,7 @@
     return n;
   }
   function hideIn(root) {
+    if (window.AwsajHomework) window.AwsajHomework.hide(root);
     root.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); });
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
     root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));

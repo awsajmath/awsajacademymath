@@ -106,6 +106,7 @@
     const xp = Object.keys(GP).filter(k => /^Extra Practice \d+/.test(GP[k].label));
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
+    secs.forEach(s => { if (s.dataset.sec === 'Homework' && s.dataset.q) at[s.dataset.q] = { el: s, kind: 'slide' }; });   // homework.js
     return at;
   }
 
@@ -533,7 +534,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   const XB = { sel: null, lv: {}, lay: 'sections', left: true, key: false, n: 0 };
   function xbTypes() {
     const seen = new Map();
-    R.list.forEach(m => { const pr = Object.assign({}, m.params); delete pr.tier;
+    R.list.forEach(m => { if (m.part === 'hw') return; const pr = Object.assign({}, m.params); delete pr.tier;
       const k = m.type + '|' + JSON.stringify(pr); if (!seen.has(k)) seen.set(k, { k, type: m.type, params: m.params, part: m.part }); });
     return [...seen.values()];
   }
@@ -626,7 +627,15 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     const d = await (await fetch(DIR + 'regen_matches.json')).json();
     const ms = ((d && d.lessons) || {})[L.id] || [];
     SPECS = (d && d.specs) || [];
-    return ms.map(([part, n, type, params, hide, lad]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, lad: lad || null, q: QK[part] + '-' + n }));
+    // the homework's questions (homework.js): from the paper's matches, by the question's item id
+    let hw = [];
+    if (window.AwsajHomework && window.AwsajHomework.file) try {
+      const [slug, name] = window.AwsajHomework.file.split('/'), r = await fetch(DIR + 'paper_matches/' + slug + '.json');
+      const mine = r.ok ? (((await r.json()) || {}).papers || {})[name] || {} : {};
+      hw = Object.keys(GP).filter(q => /^hw-/.test(q) && GP[q].pid && mine[GP[q].pid]).map(q => { const [type, params, hide] = mine[GP[q].pid];
+        return { part: 'hw', n: +q.split('-')[1], type, params, hide: hide || '', tier: params.tier, q }; });
+    } catch (e) { }
+    return ms.map(([part, n, type, params, hide, lad]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, lad: lad || null, q: QK[part] + '-' + n })).concat(hw);
   }
   let tries = 0;
   (function wait() {

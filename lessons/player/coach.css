@@ -169,6 +169,11 @@ html.coach.ly44 #coachRow #partbar.ly-t4 .pb-part{padding:0 5px}
 html.ly44 #coachRow #partbar.ly-t5 .pb-badge{display:none}
 html.coach.ly44 #coachRow #partbar.ly-t5 .pb-dot{width:9px;height:9px}
 html.coach.ly44 #coachRow #partbar.ly-t5 .pb-dots{gap:2px}
+/* eight parts with Mastery Practice and Homework on a small screen: "Extra Practice" reads "Extra" */
+html.ly44 #coachRow #partbar.ly-t6 .pb-nx{display:none}
+html.coach.ly44 #coachRow #partbar.ly-t6 .pb-part{padding:0 4px;gap:4px}
+html.coach.ly44 #coachRow #partbar.ly-t6 .pb-name{font-size:13px}
+html.coach.ly44 #coachRow #partbar.ly-t6 .pb-dot{width:8px;height:8px}
 /* the lesson clock, the Stations timer and the fold button at the right end */
 html.ly44 #coachRow #stChip{height:38px;margin:0;border:2px solid var(--ly-ink);background:#fff}
 html.ly44 #coachRow #stChip.off{width:40px}
