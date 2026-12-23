@@ -1263,21 +1263,21 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line. 31 + 20 = (a) ___ 17 + 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "30; 45",
+       "answer": "51; 67",
        "accept": [
-        "30; 45",
-        "30, 45"
+        "51; 67",
+        "51, 67"
        ],
-       "paper_answer": "90 − 60 = 30",
-       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Subtract. Write the answer under the line.",
-       "read_aloud": "Subtract. Write the answer under the line.",
+       "help": "Add. Write the answer under the line.",
+       "read_aloud": "Add. Write the answer under the line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1293,11 +1293,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "Week 4",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "cols"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1313,23 +1313,23 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Use base 10. Add and subtract the tens.",
-       "form_prompt": "Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now.",
+       "form_prompt": "Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "44; 37",
+       "answer": "70; 70",
        "accept": [
-        "44; 37",
-        "44, 37"
+        "70; 70",
+        "70, 70"
        ],
-       "paper_answer": "37",
-       "answer_full": "44 · 37",
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
        "points": 1,
-       "help": "Use base 10. Add and subtract the tens. What is 24 plus 20? What is 57 minus 20?",
-       "read_aloud": "Use base 10. Add and subtract the tens. What is 24 plus 20? What is 57 minus 20?",
+       "help": "Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now.",
+       "read_aloud": "Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now.",
        "model_boxes": false,
-       "answer_line": "24 + 20 = ___ 57 − 20 = ___",
+       "answer_line": "40 + 30 = ___ Khadija has ___ marbles.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1343,11 +1343,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "to_chart"
+        "problem": "You Do 2",
+        "helper": "packs"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1549,26 +1549,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.NBT.C.4",
         "1.OA.A.1"
        ],
-       "prompt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?",
-       "form_prompt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? 34 (a) ___ 17 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "form_prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "−; 17",
+       "answer": "15",
        "accept": [
-        "−; 17",
-        "−, 17"
+        "15"
        ],
-       "paper_answer": "34 − 17 = 17 green",
-       "answer_full": "34 − 17 = 17 green",
+       "paper_answer": "whole ?, parts 6 and 9",
+       "answer_full": "whole ?, parts 6 and 9 · 6 + 9 = 15 cars",
        "points": 1,
-       "help": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? What numbers are missing in the number sentence?",
-       "read_aloud": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? What numbers are missing in the number sentence?",
+       "help": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "read_aloud": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
        "model_boxes": false,
-       "answer_line": "34 ___ 17 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1577,17 +1575,20 @@
         "cell": "youdo-6"
        },
        "source_lesson": {
-        "id": "G1_Mixed_addition_and_subtraction",
-        "title": "Mixed addition and subtraction",
-        "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "slug": "g1-mixed-addition-and-subtraction",
-        "week": "Week 4",
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+        "week": "Week 2",
         "problem": "You Do 6",
-        "helper": "bar"
+        "helper": "bm"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "6",
+        "8": "9"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1600,25 +1601,25 @@
        "review_of": null,
        "ccss": [
         "1.NBT.C.4",
-        "1.OA.A.1"
+        "1.OA.C.6"
        ],
        "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39; 41",
+       "answer": "20; 21; 22",
        "accept": [
-        "39; 41",
-        "39, 41"
+        "20; 21; 22",
+        "20, 21, 22"
        ],
-       "paper_answer": "41",
-       "answer_full": "39 · 41",
+       "paper_answer": "22",
+       "answer_full": "20 · 21 · 22",
        "points": 1,
-       "help": "Use the number line. What numbers are missing in the number sentence?",
-       "read_aloud": "Use the number line. What numbers are missing in the number sentence?",
+       "help": "Use the number line. What is 16 plus 4? What is 16 plus 5?",
+       "read_aloud": "Use the number line. What is 16 plus 4? What is 16 plus 5?",
        "model_boxes": false,
-       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
+       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1627,16 +1628,16 @@
         "cell": "youdo-7"
        },
        "source_lesson": {
-        "id": "G1_Mixed_addition_and_subtraction",
-        "title": "Mixed addition and subtraction",
-        "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "slug": "g1-mixed-addition-and-subtraction",
-        "week": "Week 4",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
+        "slug": "g1-add-across-a-10",
+        "week": "Week 3",
         "problem": "You Do 1",
-        "helper": "Name"
+        "helper": "bridge_line"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

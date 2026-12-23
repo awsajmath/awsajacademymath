@@ -1406,23 +1406,22 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the counters in 2s.",
-       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 8; 10; 12; 14",
+       "answer": "40",
        "accept": [
-        "6; 8; 10; 12; 14",
-        "6, 8, 10, 12, 14"
+        "40"
        ],
-       "paper_answer": "6, 8, 10, 12, 14",
-       "answer_full": "6, 8, 10, 12, 14",
+       "paper_answer": "40",
+       "answer_full": "40",
        "points": 1,
-       "help": "Count the counters in 2s.",
-       "read_aloud": "Count the counters in 2s.",
-       "model_boxes": false,
-       "answer_line": null,
+       "help": "Write the number the arrow points to.",
+       "read_aloud": "Write the number the arrow points to.",
+       "model_boxes": true,
+       "answer_line": "The arrow is pointing to ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1431,17 +1430,19 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "groups"
+        "id": "G1_10s_on_the_number_line_to_100",
+        "title": "10s on the number line to 100",
+        "url": "/lessons/g1-10s-on-the-number-line-to-100/",
+        "slug": "g1-10s-on-the-number-line-to-100",
+        "week": "Week 3",
+        "problem": "You Do 7",
+        "helper": "NL"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "50": "40"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1455,21 +1456,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count back.",
+       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 35; 45",
+       "answer": "118; 117; 116",
        "accept": [
-        "30; 35; 45",
-        "30, 35, 45"
+        "118; 117; 116",
+        "118, 117, 116"
        ],
-       "paper_answer": "30, 35, 45",
-       "answer_full": "30, 35, 45",
+       "paper_answer": "118, 117, 116",
+       "answer_full": "118, 117, 116",
        "points": 1,
-       "help": "Count in 5s. Fill in the missing numbers.",
-       "read_aloud": "Count in 5s. Fill in the missing numbers.",
+       "help": "Count back.",
+       "read_aloud": "Count back.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1480,16 +1481,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
         "week": "Week 4",
         "problem": "You Do 5",
-        "helper": ""
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
