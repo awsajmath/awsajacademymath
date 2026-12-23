@@ -599,3 +599,8 @@ html[data-look=dark] #stPanel .st-note{color:var(--lk-mute)}
 /* End of lesson card, every look: the Feedback button stretched over the top, under Close; now beside Close on the black head */
 html.ly44 .fl-end .fe-in>.pfb2{position:absolute;top:12px;right:120px;z-index:1;height:38px;min-height:38px;margin:0;color:#fff}
 html.ly44 .fl-end .fe-k{padding-right:240px}
+/* every look: Stations "Set up" is one column as wide as its panel (it ran past the right edge), and the hover tip leaves the pop-up it opened */
+html #stPanel{grid-template-columns:minmax(0,1fr)}
+html #stPanel .st-sw{padding:4px 6px;gap:5px;min-width:0;font-size:15px}
+#stPanel .st-sw svg{flex:none}
+body:has(:is(#stPanel,#coachPop):not([hidden])) #awTip.below{visibility:hidden}

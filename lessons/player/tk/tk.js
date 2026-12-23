@@ -345,7 +345,7 @@
     // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
-    ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    ctx.root.classList.toggle('slim', rw > 0 && rw < 760); ctx.root.classList.toggle('tight', rw > 0 && rw < 400);
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
     ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && ctx.mode === 'show' && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
     eqFit(ctx);

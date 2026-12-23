@@ -784,3 +784,18 @@ html[data-tk-theme="dark"] #p-order .wy-psvg svg text[fill="#8a93a0"] { fill: #9
 .wyt.wy-side > .wy-top { padding-left: 8px; padding-right: 8px; }
 .wyt.wy-side > .wy-top .wy-sg { padding: 2px; gap: 1px; } .wyt.wy-side > .wy-top .wy-cv { min-width: 52px; padding: 0 2px; }
 .wyt.wy-side > .wy-top .wy-seg button { padding: 0 9px; }
+/* a small window (1100 wide): the Show me card is 120 px beside its buttons, one word a line and over the picture. It takes the full
+   row, the buttons go in the row under it, and the picture keeps a height it can be read at (the tool scrolls) */
+@media (max-width: 1200px) {
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; padding: 8px 10px; gap: 10px; }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-t { font-size: calc(18px * var(--z, 1)); }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) :is(.dm-play, .dm-opt) { grid-column: 2; grid-row: 2; padding: 4px 8px; font-size: 15px; }
+  .wyt.tight.dmstack.wy-dmon .wy-main { overflow-y: auto; }
+  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-host { flex: 0 0 auto; min-height: 190px; }
+  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-dm { flex: none; position: sticky; bottom: -12px; background: var(--win); padding: 6px 4px 8px; }
+  .wyt.tight.dmstack.wy-dmon .wy-mrow { column-gap: 6px; padding-left: 8px; padding-right: 8px; }
+  .wyt.tight.dmstack.wy-dmon .wy-mode button { padding-left: 11px; padding-right: 11px; }
+}
+/* a tool open on the problem: its round "bigger" handle sat on the word More */
+.panel.wyp:not([data-docked="1"]) .wy-bar { padding-right: 48px; }
