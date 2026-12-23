@@ -447,6 +447,25 @@
     return null;
   }
 
+  // Try it by hand (tk/shapes2d.js): touch the places of each kind of shape
+  function handOf(p, X) {
+    const s = JSON.parse(X.ctx.start || 'null'); if (!s) return; const st = p.steps, L = st[st.length - 1], at = (c, k, a) => { const e = X.els(c.v.box, `[data-p="${k}"]`)[0], r = e && X.boxOf(e); return r && Object.assign(r, a); };
+    // find each kind of shape: touch them all
+    if (s.m === 'describe') {
+      const ks = {}; s.parts.forEach((z, k) => (ks[z.n] = ks[z.n] || []).push(k)); let n = 0;
+      st.forEach((q, i) => { const S = { lit: [], seen: [], ref: [], tick: {}, placed: {}, parts: s.parts }, m = X.text(q.say).match(/[Ff]ind each (\w+)\b/), I = m && ks[m[1]]; void S; if (!I || n > 1 || I.length === s.parts.length) return; n++; q.try = X.move({ t: 'pick', ask: `Find ${I.length > 1 ? 'each' : 'the'} ${m[1]}. Tap ${I.length > 1 ? 'them all' : 'it'}.`, hint: `Look at the sides and corners. Find ${I.length > 1 ? 'every' : 'the'} ${m[1]}.`, places: c => s.parts.map((_, k) => at(c, k, { ok: I.includes(k), l: 'A shape' })).filter(Boolean) }); });
+      if (s.q && s.q.count && st.length === 3 && !n) L.try = undefined;
+      // where is it: tap the shape that is there
+      const S = {}; try { st.forEach(q => { Object.assign(S, { lit: [], seen: [], ref: [], tick: {}, placed: {} }); q.run(S); }); } catch (e) { return; }
+      const Q = S.q || s.q; if (s.grid && Q && Q.kind === 'shape' && Q.q && !Q.pre) L.try = X.move({ t: 'pick', one: true, ask: `${esc(Q.q)} Tap it.`, hint: 'Find the other shape first. Then look again.', places: c => s.parts.map((_, k) => at(c, k, { ok: k === Q.ans, l: 'A shape' })).filter(Boolean) });
+      return;
+    }
+    if (s.m !== 'copy' && s.m !== 'outline') return; const q = s.m === 'copy' ? 'data-ghost' : 'data-p', done = []; let n = 0;
+    p.steps.forEach((st, i) => { const S = { lit: [], placed: {}, tick: {}, m: s.m, parts: s.parts }; try { st.run(S); } catch (e) { return; } const ids = Object.keys(s.m === 'copy' ? S.placed : S.tick).map(Number); if (!ids.length) return; const free = s.parts.map((_, k) => k).filter(k => !done.includes(k)); ids.forEach(k => done.push(k)); if (n > 1 || free.length === ids.length && ids.length < 2) return; n++;
+      const m = X.text(st.say).match(/^(?:First|Next|Then) ((?:put|color) .*?)( in (?:its|their) places?)?\./), nm = s.parts[ids[0]].n, all = free.length === ids.length;
+      st.try = X.move({ t: all ? 'each' : 'pick', round: all ? 1 : 0, ask: `${m ? m[1].replace(/^./, c => c.toUpperCase()) + (m[2] || '') : 'Find the ' + nm + (ids.length > 1 ? 's' : '')}. Tap ${ids.length > 1 ? 'the places' : 'the place'}.`, hint: 'Look at the shape of each place.', places: c => free.map(k => { const e = X.els(c.v.box, `[${q}="${k}"]`)[0], r = e && X.boxOf(e); return r && Object.assign(r, { ok: ids.includes(k), l: 'A place' }); }).filter(Boolean) }); });
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { shapepicture: ['🏠 Shape picture', c => TK.open('shapepicture', c)] });
 })();

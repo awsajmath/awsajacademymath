@@ -482,6 +482,49 @@
     cmp,
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the row or the column to find, the cell that says the
+     answer, every cell that fits; words are choices from the table's own words; numbers keep the box. */
+  const AT = window.AwsajDataTap, uniq = L => [...new Set(L)], rowQ = r => `[data-hr="${r}"], [data-cl^="${r}_"]`, colQ = c => `[data-hc="${c}"], [data-cl$="_${c}"]`;
+  function tryDq(c) {
+    const { D, P, say, html, s } = c, G = grid(s, null), { rows, cols, v } = G, F = AT.fresh, S = AT.sents(html.replace(/<span class="dm-whyl[\s\S]*$/, '')), first = S[0], rC = rows.map((_, r) => ({ id: r, q: rowQ(r) })), cC = cols.map((_, k) => ({ id: k, q: colQ(k) })), hr = F(D.hr, P.hr), hc = F(D.hc, P.hc), ring = F(D.ring, P.ring), noR = rows.every(x => !String(x).trim()), t = AT.plain(first);
+    if (c.k === 'compare' && hc.length === 1 && cols.length === 2) return { ask: c.i ? `The ${esc(cols[0])} are the same. Which column do we compare next? Tap it.` : 'Which column do we compare first? Tap it.', cand: cC, ans: hc, hint: c.i ? 'Look at the other column.' : 'Start with the bigger unit.' };
+    const find = /^(Find|Go (down|along|across|up)|Look (at|along|down)|Use)\b/.test(t) && !/\bper\b/.test(t);
+    if (find && hr.length === 1 && rows.length > 1 && !noR && !hc.length && t.toLowerCase().includes(String(rows[hr[0]]).toLowerCase())) return { ask: `${first} Tap the row.`, cand: rC, ans: hr, hint: 'Read the name at the start of each row.' };
+    if (find && hc.length === 1 && cols.length > 1 && !hr.length && t.toLowerCase().includes(String(cols[hc[0]]).toLowerCase())) return { ask: `${first} Tap the column.`, cand: cC, ans: hc, hint: 'Read the name at the top of each column.' };
+    if (find && c.i === 0 && ring.length === 1 && !hr.length) { const [r, k] = ring[0].split('_'), w = String(v[r][k]); if (t.includes(w)) return { ask: `${first} Tap it.`, cand: v.flatMap((X, a) => X.map((x, b) => ({ id: a + '_' + b, q: `[data-cl="${a}_${b}"]` }))), ans: v.flatMap((X, a) => X.map((x, b) => String(x) === w && (t.indexOf(String(rows[r])) < 0 || a === +r) ? a + '_' + b : null)).filter(Boolean), any: true, hint: `Look for ${esc(w)}.` }; }
+    { const m = say.match(/^These have ([\d,.]+):/); if (m && ring.length) return { ask: `Which ones have ${m[1]}? Tap every ${m[1]}.`, cand: v.flatMap((X, r) => X.map((x, k) => ({ id: r + '_' + k, q: `[data-cl="${r}_${k}"]` }))), ans: ring, hint: `We look for ${m[1]}.` }; }
+    // the answer is a name in the table
+    const W = [...AT.el(html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), low = x => String(x).toLowerCase(), words = W.length && W.every(w => /[a-z]/i.test(w) && !/^[\d,.:]+ ?[a-z]*$/i.test(w));
+    if (words && c.i === c.n - 1) {
+      const L = uniq(W.flatMap(w => low(w).split(/, | and /))), iR = L.map(w => rows.findIndex(x => low(x) === w)), iC = L.map(w => cols.findIndex(x => low(x) === w)), B = AT.blank(html), given = P.hr && Object.keys(P.hr).length === 1 || P.ring && P.ring.length;
+      const letters = L.every(w => /^[a-f]$/.test(w)) && !rows.some(x => /^[a-f]$/i.test(x)) ? L.map(w => 'abcdef'.indexOf(w)) : null, RR = iR.every(x => x >= 0) ? iR : letters && letters.every(x => x < rows.length) ? letters : null;
+      if (RR && rows.length > 1 && !(given && L.length === 1)) return { ask: `${B.t} Tap ${L.length > 1 ? 'the rows' : 'the row'}.`, cand: rC, ans: RR, hint: L.length > 1 ? 'Read the number in each row.' : 'Read the numbers again.', alt: null };
+      if (iC.every(x => x >= 0) && cols.length > 1 && !given) return { ask: `${B.t} Tap ${L.length > 1 ? 'the columns' : 'the column'}.`, cand: cC, ans: iC, hint: 'Read the names at the top.' };
+    }
+    const pool = w => { const l = low(w), R = rows.map(low).includes(l) ? rows : cols.map(low).includes(l) ? cols : null; let L = R; if (!L) for (let k = 0; k < cols.length && !L; k++) { const X = v.map(x => x[k]).filter(x => typeof x === 'string' && /[a-z]/i.test(x)); if (X.map(low).includes(l)) L = X; } if (!L) return null; L = uniq(L.map(String)).filter(x => low(x) !== l && x.trim() && !/^total$/i.test(x)).slice(0, 3); return L.length ? AT.rnd([w].concat(L)) : null; };
+    const q = AT.boxes(html, (w, a) => a ? pool(w) : null); return q ? { ask: q } : null;
+  }
+  // the set-up field `work`, kind table: the row to find, the cell that says the answer; words that come in at this step are choices from their column
+  function tryWork(c) {
+    const w = c.s.work, i = c.i, say = w.say[i].split(' // ')[0], at = x => { const m = String(x).match(/^(.*)@(\d+)$/); return m ? [m[1], +m[2]] : [String(x), 0]; }, low = x => String(x).toLowerCase().trim(), CELL = w.rows.map(r => r.map(at)), F = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), hl = k => w.hl ? [].concat(w.hl[k]).filter(x => x >= 0) : [], pic = t => /^(pics?|tally|circles|cubes|bar) /.test(t);
+    const wk = Math.max(0, i - 1), dress = svg => { if (!i) svg.querySelectorAll('[data-wk^="c"][data-wk$="o"] rect').forEach(e => e.setAttribute('fill', '#fff')); }, row = r => ({ id: r, q: CELL[r].map((_, k) => `[data-wk="c${r}_${k}"], [data-wk="c${r}_${k}o"]`).join(', ') }), cl = (r, k) => ({ id: r + '_' + k, q: `[data-wk="c${r}_${k}"], [data-wk="c${r}_${k}o"]` }), mk = o => Object.assign({ dm: { wk }, dress }, o), seen = CELL.map(r => r.map(([, s]) => s <= wk && (i > 0 || s === 0)));
+    // find this row
+    { const h = hl(i), t = AT.plain(F[0]), nm = h.length === 1 && low(CELL[h[0]][0][0]); if (h.length === 1 && CELL.length > 1 && !(i && hl(i - 1).join() === h.join()) && /^(Find|Look for|Go to|Look at|Start with|Read)\b/.test(t) && nm && !pic(nm) && AT.reN(nm).test(t) && CELL.filter(r => low(r[0][0]) === nm).length === 1) return mk({ ask: `${F[0]} Tap the row.`, cand: CELL.map((_, r) => row(r)), ans: h, hint: 'Read the first word in each row.' }); }
+    const A = [...say.matchAll(/\[(.*?)\]/g)].map(m => m[1]), wordy = A.length && A.every(x => /[a-z]/i.test(x) && !/^[\d,.\s:]+[a-z°²³%]*$/i.test(x)), list = A.length > 1 ? A : A.flatMap(x => x.split(/, | and /)), last = i === c.n - 1;
+    // the answer is there to see: tap it in the table
+    if (last && list.length && (wordy || /circle \[/i.test(say) && !/\[.*?\].*circle/i.test(say))) {
+      for (let k = 0; k < w.head.length; k++) { const X = CELL.map((r, j) => seen[j][k] ? low(r[k][0]) : null), H = list.map(x => X.indexOf(low(x))); if (X.filter(Boolean).length < 2 || H.some(x => x < 0) || new Set(H).size !== H.length || H.some(j => X.filter(x => x === X[j]).length > 1)) continue; if (H.length === X.length) continue;
+        const B = AT.blank(c.html); return mk({ ask: `${B.t} Tap ${H.length > 1 ? 'them' : 'it'} in the table.`, cand: CELL.map((_, r) => row(r)).filter((_, r) => X[r]), ans: H, hint: 'Read each row again.' }); }
+    }
+    // a word that comes in now: pick it from the words of its column
+    const pool = (x, a) => { const l = low(x); if (/^[\d,.\s:=+×÷−–/]+$/.test(l) || /^[−\d,.]+ ?[a-z°²³%/]{1,4}$/.test(l) || l.length > 26) return null; for (let k = 0; k < w.head.length; k++) { const X = CELL.map(r => r[k][0]).filter(t => t.trim() && !pic(t)); if (!X.some(t => low(t) === l)) continue; if (!a && !CELL.some(r => low(r[k][0]) === l && r[k][1] === i && i > 0)) continue; let L = uniq(X.filter(t => low(t) !== l && t.length < 27 && !/[|\]:]/.test(t))); if (/\d/.test(l)) L = L.filter(t => /\d/.test(t)); if (L.length) return AT.rnd([x].concat(L.slice(0, 3))); } return null; };
+    const q = AT.boxes(c.html, pool); if (q) return { ask: q };
+    if (wordy) { const yn = [['yes', 'no'], ['true', 'false'], ['same', 'different'], ['more', 'less'], ['longer', 'shorter'], ['greater', 'smaller'], ['heavier', 'lighter'], ['odd', 'even'], ['taller', 'shorter'], ['fewer', 'more'], ['above', 'below'], ['right', 'wrong'], ['correct', 'not correct'], ['equal', 'not equal'], ['minutes', 'seconds', 'hours'], ['parallel', 'perpendicular'], ['acute', 'right', 'obtuse'], ['cm', 'm', 'km'], ['g', 'kg'], ['ml', 'l']], y2 = AT.boxes(c.html, x => { const L = yn.find(z => z.includes(low(x))); return L ? L.map(z => z === low(x) ? x : /^[A-Z]/.test(x) ? z[0].toUpperCase() + z.slice(1) : z) : null; }); if (y2) return { ask: y2 }; }
+    return null;
+  }
+  if (AT) AT.tool(def, c => c.s.work ? c.s.work.do === 'table' ? tryWork(c) : null : c.D.hr || c.D.hc || c.D.q || c.D.c ? tryDq(c) : null);
+/*END TRY*/
   TK.define(def);
 })();
 

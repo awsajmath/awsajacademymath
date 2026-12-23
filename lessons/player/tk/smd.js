@@ -90,5 +90,6 @@
   st.textContent = '.wyt .sm-eq { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }';
   document.head.appendChild(st);
   const span = c => x => `<span class="${c}">${esc(x)}</span>`;
-  window.AwsajSM = { info, agrees, demo, lower, clean, strip, end: (why, echo) => EQ.end(why, echo), y: span('dm-y'), o: span('dm-o'), g: span('dm-g'), a: span('dm-a'), g_: EQ.g, box: EQ.a, op: EQ.op, RM };
+  window.AwsajSM = { info, agrees, demo, lower, clean, strip, end: (why, echo) => EQ.end(why, String(echo || '').replace(/ \/ (?=\D)/g, ' ')),   // no chunk marks on the card
+    y: span('dm-y'), o: span('dm-o'), g: span('dm-g'), a: span('dm-a'), g_: EQ.g, box: EQ.a, op: EQ.op, RM };
 })();

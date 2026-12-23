@@ -108,6 +108,7 @@
     (D.ar || []).forEach((r, i) => { const x1 = X(r.a[0]), y1 = Y(r.a[1]), x2 = X(r.b[0]), y2 = Y(r.b[1]), d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d, c = col(r.c); if (!(d > 1)) return; const e = r.b[0] === 'L' ? 6 : 11, ex = x2 - ux * e, ey = y2 - uy * e; g += `<path data-ar="${i}" d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="${c}" stroke-width="6" ${r.dash ? 'stroke-dasharray="8 8"' : ''} stroke-linecap="round" fill="none"/>`; if (!r.dash && d > 24) g += `<path data-hd="${i}" d="M${(ex - ux * 11 - uy * 9).toFixed(1)} ${(ey - uy * 11 + ux * 9).toFixed(1)}L${ex.toFixed(1)} ${ey.toFixed(1)}L${(ex - ux * 11 + uy * 9).toFixed(1)} ${(ey - uy * 11 - ux * 9).toFixed(1)}" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`; });
     const used = []; (D.pts || []).forEach((q, i) => { const x = X(q.p[0]), yy = Y(q.p[1]), t = [q.n, q.t && isG ? pt(q.p) : ''].filter(Boolean).join(' '), w = t.length * 10.5, rt = x + 14 + w < (isG ? R + 60 : 616), hit = used.some(z => Math.abs(z[0] - x) < w + 20 && Math.abs(z[1] - (yy - 18)) < 20); used.push([x, yy - 18]); g += `<g data-pt2="${q.p}"><circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="8" fill="${col(q.c)}" stroke="#fff" stroke-width="2"/>${t ? txt(rt ? x + 11 : x - 11, hit ? yy + 18 : yy - 16, t, 19, q.c === 'y' ? '#1d2733' : col(q.c), rt ? 'start' : 'end', 'stroke="#fff" stroke-width="5" paint-order="stroke"') : ''}</g>`; void i; });
     if (isG && D.notes) { const n = D.notes.length, cx = (R + 40 + DW) / 2, h = Math.min(48, 260 / n - 8), w = DW - R - 52; D.notes.forEach((z, i) => { g += box(cx, 150 + (i - (n - 1) / 2) * (h + 8), w, h, z.t, Math.min(26, (w - 16) / (z.t.length * 0.58), h * 0.62), z.c, `data-nt="${i}"`); }); }
+    { const at = (p, r) => [X(p[0]) - r, Y(p[1]) - r, 2 * r, 2 * r]; ctx._cells = { at, x: G.xt.filter((q, j) => !(j % sx)).map(([v]) => ({ id: v, r: [X(v) - 26, B0 - 16, 52, 42] })), y: G.yt.filter((v, j) => !(j % sy)).map(v => ({ id: v, r: [X0 - 52, Y(v) - 13, 48, 26] })) }; }
     const H = isG ? DH : 316; ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${H}" xmlns="${NS}" role="img" aria-label="Graph">${g}${foot(D, DW, H)}</svg>`; size(ctx, DW, H);
   }
   const moveDm = (D, P) => (q, svg) => { const all = k => [...svg.querySelectorAll(`[data-${k}]`)], was = P || {}, js = JSON.stringify, lit = (e, X) => { const k = e.dataset.lit, a0 = k[0] === 'x' ? 'lx' : 'ly', v = k.slice(1); return !(X[a0] && X[a0][v] === D[a0][v]); };
@@ -242,6 +243,25 @@
     coach: [HELPBTN],
     axis,
   };
+  if (window.AwsajJobs) window.AwsajJobs.wrap(def);   // the set-up field job: 'grid' (a line graph worked step by step; its fields: tk/gridmap.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the place on the axis, tap the point, plot a point on the crossing */
+  const AT = window.AwsajDataTap;
+  // the crossings, when the picture is big enough to touch them
+  const CROSS = (c, p, z) => { const G = geoD(c.D.AX, c.s.pts), xs = G.xt.map(q => q[0]), ys = G.yt, w = (G.X(xs[1]) - G.X(xs[0])) / 2, h = (G.Y(ys[0]) - G.Y(ys[1])) / 2; if (!ys.includes(p[1]) || !xs.includes(p[0]) || Math.min(w, h) * 2 * z < 28) return null; return xs.flatMap(x => ys.map(y => ({ id: x + ',' + y, r: [G.X(x) - w, G.Y(y) - h, 2 * w, 2 * h] }))); };
+  if (AT) AT.tool(def, c => {
+    if (c.s.job) return AT.job ? AT.job(c) : null;
+    const { D, P, say, i, n } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), g = () => c.ctx._cells, nx = AT.fresh(D.lx, P.lx), ny = AT.fresh(D.ly, P.ly), key = p => p.join(','), sv = c.ctx.v.box.querySelector('svg'), sm = sv && sv.getScreenCTM(), z = Math.min((c.ctx.v.box.getBoundingClientRect().width || 640) / 640, sm && sm.a || 9), np = (D.pts || []).filter(q => !(P.pts || []).some(z => key(z.p) === key(q.p)));
+    // the points can be tapped when each one has a clear place of its own (30 px to the next one)
+    const g0 = L => { const G = geoD(c.D.AX, c.s.pts), C = L.map(p => [G.X(p[0]), G.Y(p[1])]); return C.every((a, j) => C.every((b, k) => k <= j || Math.max(Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])) * z >= 30)); };
+    const find = AT.plain(S.find(t => /^(Now )?Find /.test(AT.plain(t))) || '');
+    if (find && /at the bottom|on the scale|\bday|\byear|\bhour|month/.test(find) && nx.length + ny.length === 1) { const x = nx.length === 1; const G = geoD(c.D.AX, c.s.pts); if (x || /scale/.test(find) && z > .75 && Math.abs(G.Y(G.yt[0]) - G.Y(G.yt[1])) * z >= 30) return { ask: `${find} Tap it.`, cand: () => g()[x ? 'x' : 'y'], ans: [x ? nx[0] : ny[0]], ok: null, hint: x ? 'Read the names along the bottom.' : 'Read the numbers up the side.' }; }
+    if (/^Go (up|across) to the (line|point)\.?/.test(say) && np.length <= 1 && (D.line || []).length > 1) { const last = (D.ar || []).slice(-1)[0], t = np.length ? np[0].p : last && last.b, hit = t && D.line.find(p => key(p) === key(t)); if (hit && g0(D.line)) return { ask: `${S[0]} Tap the point.`, cand: () => D.line.map(p => ({ id: key(p), r: g().at(p, 24) })), ans: [key(hit)], hint: /up/.test(say) ? 'Go straight up from the bottom.' : 'Go straight across from the side.' }; }
+    if (np.length === 1 && /\bacross\b.*\bup\b|^Hour \d/i.test(say) && !/\bis \(/.test(say) && !/It is \d/.test(say)) { const p = np[0].p, cross = CROSS(c, p, z); if (c.m > 1 || !cross) return /=/.test(say) ? null : false; const w = say.match(/^Hour \d+: .* = (\d+)/); return { ask: `${w ? AT.boxes(c.html.replace(/dm-[og]\b/g, 'dm-a'), null) && say.replace(/=.*$/, '= ?') || S[0] : S.join(' ')} Tap the place.`, cand: () => cross, ans: [key(p)], quiet: true, hint: `Go across first. Then go up.` }; }
+    const names = c.s.names || null; void names; void n; void i;
+    const q = AT.boxes(c.html, (w, a) => { if (!a) return null; if (/^(yes|no)$/i.test(w)) return ['Yes', 'No']; if (/^(true|false)$/i.test(w)) return ['True', 'False']; if (/^(stopped|rested)$/i.test(w)) return [w, 'went faster', 'went back']; return null; }) || AT.words(c.html); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { linegraph: ['📈 Plot and join', c => TK.open('linegraph', c)] });
 })();

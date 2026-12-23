@@ -271,6 +271,21 @@
     const t = m[1]; ctx._ai = s.C.findIndex((_, i) => esc(lab(s, i)) === t); return ctx._ai;
   };
 
+  /* Try it: pour 1 cup at a time until it is full, tap the one that holds more or has more water, tap them in order. The
+     pictures are the states of the steps, run one after the other from the start */
+  const KEEP = ['C', 'lit', 'tops', 'line', 'win', 'arrow', 're', 'even'];
+  function drawSt(ctx, D) { const cm = ctx.s.cm; KEEP.forEach(k => { delete ctx.s[k]; }); Object.assign(ctx.s, JSON.parse(JSON.stringify(D))); ctx.s.cm = null; ctx._tp = 1; try { def.draw(ctx); } finally { ctx._tp = 0; ctx.s.cm = cm; } }
+  function tryOf(s0, pl, Y) {
+    const S = JSON.parse(JSON.stringify(s0)), snap = () => { const o = {}; KEEP.forEach(k => { if (S[k] !== undefined) o[k] = JSON.parse(JSON.stringify(S[k])); }); return o; }, Z = pl.steps.map(x => { x.run(S); return snap(); }), bare = h => h.replace(/<[^>]+>/g, ''), nmW = z => z.toLowerCase().replace(/^the /, '').trim(); let filled = 0;
+    return pl.steps.map((x, i) => { const B = Z[i], A = i ? Z[i - 1] : JSON.parse(JSON.stringify({ C: s0.C })), h = window.AwsajCount.ends(x.say), say = bare(h), U = s0.scoop;
+      if (s0.mode === 'scoops' && B.C.length === A.C.length) { const k = B.C.findIndex((c, q) => c.n > (A.C[q].n || 0)), c = B.C[k]; if (k >= 0 && c.n === c.holds && c.n > 1 && c.n <= 12 && /Count|Keep|Fill/.test(say)) { if (filled++) return { ask: `${say.split(/\. /)[0].replace(/\.$/, '')}. Count the ${pl2(U)}. How many? [[${c.n}]]` };
+        return Y.step({ ask: `${B.C.length > 1 ? say.split(/\. /)[0].replace(/\.$/, '') + ' to the top' : `Keep ${s0.liquid ? 'pouring' : 'going'}. Stop when ${/^[A-D]$/.test(c.t || c.name) ? '' : 'the '}${c.t || c.name} is full`}. Tap + for each ${U}.`, want: c.n, from: A.C[k].n || 0, max: c.n, low: 'It is not full yet.', plusL: `1 more ${U}`, minusL: `Take 1 ${U} back`, D: v => { const o = JSON.parse(JSON.stringify(B)); o.C[k].n = v; return o; } }); } }
+      if (B.re && !A.re && A.C.length > 2 && s0.mode === 'pour') { const W = B.C.map(c => A.C.findIndex(q => q.name === c.name && q.t === c.t && q.lv === c.lv)); if (W.every(q => q >= 0) && new Set(W).size === W.length) return Y.pick({ ask: `Tap them in order. ${/highest/.test(say) ? 'The most' : 'The least'} water goes first.`, at: '[data-c]', key: 'c', seq: 1, want: W, D: { ...A, lit: [] }, hint: 'Look at the top of the water.' }); }
+      const an = [...h.matchAll(/<span class="dm-a">([^<]*)<\/span>/g)].map(m => nmW(m[1])), W = (B.win && B.win.length ? B.win : B.C.map((c, k) => an.some(a => a && (a === nmW(c.name || '') || a === nmW(c.t || '') || a === 'abcd'[k])) ? k : -1).filter(k => k >= 0));
+      if (i && W.length && W.length < B.C.length && !(A.win || []).length && !B.re && !/claim|draw/.test(pl.kind || '') && !/[<>=]/.test(say)) { const q = Y.which(x.say, W.length); if (q) return Y.pick({ ask: q, at: '[data-c]', key: 'c', want: W, D: { ...A, lit: [], arrow: null }, hint: s0.mode === 'scoops' ? `Look at how many ${pl2(U)} go in.` : A.arrow ? 'Was there still room?' : 'Look at the top of the water.' }); }
+      return undefined; });
+  }
+  const pl2 = u => pl(u, 2);
   const def = {
     key: 'pour', title: 'Pour and compare', icon: '🫗', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-pour', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
@@ -294,10 +309,12 @@
     demo(ctx, Pb) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null; if (!SM || !SM.demo || !Pb || !(Pb.text || Pb.answer || Pb.note)) return plan(s0);
       let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } if (!p) return null; if (!p.kind) p.kind = s0.mode !== 'scoops' ? 'pour to compare' : s0.C.length > 1 && /holds (?:the )?(?:more|most|less|least)|>B holds/i.test(p.eq(false)) ? 'holds more' : 'count the cups'; const L = s0.C.map(c => c.t || null);
-      return SM.demo(ctx, Object.assign(noThe(p), { steps: p.steps.map(x => ({ say: x.say, run: S => { S.C.forEach((c, i) => { if (L[i] && S.C.length === L.length && !c.t) c.t = L[i]; }); x.run && x.run(S); }, mo: moMove })) }));
+      p = noThe(p); p.steps = p.steps.filter(Boolean); const pl = SM.demo(ctx, Object.assign(p, { steps: p.steps.map(x => ({ say: x.say, run: S => { S.C.forEach((c, i) => { if (L[i] && S.C.length === L.length && !c.t) c.t = L[i]; }); x.run && x.run(S); }, mo: moMove })) })), Y = window.AwsajTry;
+      if (!pl || !Y) return pl; let T = []; try { T = tryOf(s0, pl, Y); } catch (e) { console.warn('try', e); } return Y.on(ctx, pl, { kind: p.kind, steps: pl.steps.map(x => ({ say: x.say })) }, T, { names: s0.C.map(c => c.name) });
     },
     draw(ctx) {
-      const s = ctx.s, L = layout(s), W = L.W, show = ctx.mode === 'show', prev = ctx._lv, now = [];
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawSt)) return;      // Try it: the student's turn
+      const s = ctx.s, L = layout(s), W = L.W, show = ctx.mode === 'show' || ctx._tp, prev = ctx._lv, now = [];
       const ai = s.all ? ansIdx(ctx) : -1, wordAns = s.all && s.mode === 'pour' && s.C.length === 1;
       const top = Math.min(...L.items.map(it => it.base - it.h * (it.deco === 'neck' ? 1.4 : it.deco === 'bail' ? 1.32 : 1.08))) - 20;
       const Y0 = Math.max(0, Math.min(200, top - (s.arrow || ctx._arrow ? 70 : 0))), Y1 = BASE + 56, H = Y1 - Y0;
