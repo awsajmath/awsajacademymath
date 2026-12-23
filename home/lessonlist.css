@@ -381,8 +381,8 @@
 /* a support lesson's row in a pop-up (Tim 16 Dec): the support chip opens the lesson's own row, not its slides */
 .ll-sup .ll-sc{cursor:pointer;font-family:inherit;padding:0}
 .ll-sup .ll-sc.on{outline:3px solid #1A1614;outline-offset:1px}
-.pwl-pop.ll-suppop{width:min(640px,calc(100vw - 16px));border-top-color:#6A4C93}
-.pwl-pop.ll-suppop.wide{width:min(1100px,calc(100vw - 16px));max-height:min(86vh,900px)}
+.pwl-pop.ll-suppop{width:min(640px,calc(100% - 16px));border-top-color:#6A4C93}
+.pwl-pop.ll-suppop.wide{width:min(1100px,calc(100% - 16px));max-height:min(86vh,900px)}
 .ll-suppop .ll-sprow{display:block;padding:0;border:0;background:none;margin:2px 0 6px}
 .ll-suppop .ll-sprow .ll-lb{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
 .ll-suppop .ll-mrp{margin:8px 0 0}
@@ -526,6 +526,9 @@
 .gp-back{min-height:48px;padding:0 14px;border:2px solid #1A1614;border-radius:12px;background:#F6C96A;color:#1A1614;font:700 16px Archivo,system-ui,sans-serif;cursor:pointer}
 .gp-cd{background:#1A1614;color:#FBF7EF;padding:18px 32px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .gp-cdh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* a narrow countdown (big text size): the dates go one under the other, as on a phone, so the words do not run together */
+.gp-cd{container-type:inline-size}
+@container (max-width:470px){.gp-steps:has(>li:nth-child(5)){grid-auto-flow:row}.gp-steps:has(>li:nth-child(5))::before{display:none}.gp-steps:has(>li:nth-child(5)) li{padding-left:26px}.gp-steps:has(>li:nth-child(5)) i{position:absolute;left:0;top:1px}}
 .gp-cdh .mono{font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#CFC6B8}
 .gp-cdh .gp-pl{margin-left:auto}
 .gp-pace{display:inline-flex;border:2px solid #4A423B;border-radius:10px;overflow:hidden}
@@ -642,7 +645,7 @@
 .gp-yu.done{opacity:.6}
 .gp-yu.done,.gp-yu.later{flex:0 1 auto;min-width:34px}
 .gp-yu.done span,.gp-yu.later span{display:block;white-space:nowrap;text-overflow:ellipsis}
-.gp-yu.now{flex:1 1 0;min-width:min(100%,110px)}
+.gp-yu.now{flex:1 1 0;min-width:min(100%,130px)}
 .gp-yu.now span{overflow-wrap:normal;-webkit-line-clamp:3}
 .gp-yu.now{outline:2px solid #F6C96A;outline-offset:-5px}
 .gp-yu.tight{flex:1 1 0;justify-content:center;padding:3px 5px;font-weight:800}

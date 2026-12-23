@@ -135,7 +135,7 @@
 .hm-todayas .hm-k{margin:4px 0 0;color:#B3261E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-todayas .hm-k{color:#F28B82}}
 .hm-todayas ul{list-style:none;margin:0;padding:0}
-.hm-parts{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9995;width:min(820px,96vw);max-height:92vh;overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 20px 60px rgba(20,16,12,.35);padding-bottom:10px}
+.hm-parts{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9995;width:min(820px,96%);max-height:92%;overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 20px 60px rgba(20,16,12,.35);padding-bottom:10px}
 .hm-pt{display:flex;flex-direction:column;flex:1;min-width:0}
 .hm-pt b{font-size:22px}
 .hm-pt small{font-size:15px;color:var(--ink-2)}
@@ -311,7 +311,7 @@
 .hm2-fine{font-size:15px;color:var(--ink-2);margin:6px 0 0}
 /* Your path: the joined dots */
 .hm2-dots{display:inline-flex;align-items:center;flex:none}
-.hm2-dots i{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2.5px solid #1A1614;background:#fff;font:700 12px/1 "JetBrains Mono",monospace;font-style:normal;color:#8A7F6D;border-color:#C9BFAE;margin-left:12px}
+.hm2-dots i{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2.5px solid #1A1614;background:#fff;font:700 12px/1 "JetBrains Mono",monospace;font-style:normal;color:#6B6158;border-color:#C9BFAE;margin-left:12px}
 .hm2-dots i:first-child{margin-left:0}
 .hm2-dots i:not(:first-child)::before{content:"";position:absolute;right:100%;top:50%;width:14px;height:2.5px;margin-top:-1.25px;background:#C9BFAE}
 .hm2-dots i.done{background:#1A1614;border-color:#1A1614;color:#fff}
@@ -365,6 +365,7 @@
 .hm2-apb small{font-size:14.5px;color:var(--ink-2)}
 .hm2-asec{padding:9px 12px;border-bottom:2px solid #E5DCCB;display:flex;flex-direction:column;gap:6px}
 .hm2-asec small{font-size:15px;color:var(--ink-2)}
+.hm2 .ab3-p small,.hm2-cb .ab3-p small,.hm2-asec .ab3-p small{font-size:10px;color:inherit}   /* PRINT / SHOW / CHECK stay white on their dark buttons */
 .hm2-ak{margin:0;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
 .hm2-at{font-size:18px;line-height:1.25}
 .hm2-abtns{display:flex;gap:8px;flex-wrap:wrap}
@@ -394,7 +395,7 @@
 .hm2-foot nav button{font:inherit;font-size:15.5px;font-weight:600;background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;padding:0 8px}
 .hm2-about{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2.5px solid #2E7D32;border-radius:999px;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;margin-left:6px}
 /* a step's guidance panel */
-.hm2-help{position:fixed;z-index:9995;left:50%;top:12vh;transform:translateX(-50%);width:min(620px,94vw);max-height:76vh;overflow:auto;background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;box-shadow:8px 8px 0 #1A1614}
+.hm2-help{position:fixed;z-index:9995;left:50%;top:12%;transform:translateX(-50%);width:min(620px,94%);max-height:76%;overflow:auto;background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;box-shadow:8px 8px 0 #1A1614}
 .hm2-helph{display:flex;align-items:center;gap:12px;background:#1A1614;color:#fff;padding:10px 14px}
 .hm2-helph i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 16px/1 "JetBrains Mono",monospace;font-style:normal;flex:none}
 .hm2-helph b{font-size:20px;flex:1}
@@ -479,7 +480,7 @@ html.hm2-lock{overflow:hidden}
 .hm2-exg.s2 i{border:3px solid #B3261E;box-shadow:0 0 0 2px #fff,0 0 0 4px #B3261E}
 .hm2-exg.s2 small{color:#B3261E}
 .hm2-exg.s0 i{opacity:.35}
-.hm2-exg.s0 small{color:#8A7F6D;font-weight:500}
+.hm2-exg.s0 small{color:#6B6158;font-weight:500}
 .hm2-exr{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end}
 .hm2-exr b{font-family:"Archivo",sans-serif;font-size:30px;font-weight:800}
 .hm2-acts{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -547,18 +548,18 @@ html.hm2-lock{overflow:hidden}
 .hm2-rcs.n1{grid-template-columns:repeat(2,minmax(0,1fr))}.hm2-rcs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hm2-rc{display:flex;align-items:center;background:#fff;border:2.5px solid #1A1614;border-radius:12px;overflow:hidden;min-height:62px}
 .hm2-rn{align-self:stretch;flex:0 0 auto;max-width:42%;min-width:96px;display:flex;flex-direction:column;justify-content:center;gap:1px;font:inherit;text-align:left;color:#1A1614;background:var(--pc,#7A9AC2);border:0;border-right:2.5px solid #1A1614;padding:6px 12px;cursor:pointer}
-.hm2-rn b{font-size:19px;font-weight:800;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.hm2-rn b{font-size:19px;font-weight:800;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:break-word;max-width:100%}
 .hm2-rn:hover b{text-decoration:underline;text-underline-offset:3px}
 .hm2-rn small{font-size:13.5px;font-weight:700}
 .hm2-rl{flex:1;min-width:0;padding:6px 10px}
 .hm2-rl b{font-size:16.5px;font-weight:700;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.hm2-rl small{display:block;font-size:14px;font-weight:600;color:#6B1D12;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hm2-rl small{display:block;font-size:14px;font-weight:600;color:#6B1D12;line-height:1.25}
 .hm2-rc>.hm2-black{flex:none;min-height:46px;margin-right:9px;padding:0 15px;font-size:16.5px}
 .hm2-radd{font:inherit;color:#1A1614;border-style:dashed;flex-direction:column;justify-content:center;cursor:pointer;padding:6px 14px}
 .hm2-radd b{font-size:18px;font-weight:800}.hm2-radd small{font-size:14.5px}
 .hm2-back{margin:0 0 10px;min-height:44px}
 .hm2-pathw{margin-top:18px}
-.pwl-pop.hm2-lpop{width:min(1060px,calc(100vw - 16px))}
+.pwl-pop.hm2-lpop{width:min(1060px,calc(100% - 16px))}
 .hm2-lpop .ll-ls{border:0;padding:0}
 .hm2-lpop .ll-ls .t>b{display:none}   /* the title is in the pop-up's heading */
 /* the panel headings hold the rule and the links, so the tiles stay on the first screen */
@@ -572,4 +573,7 @@ html.hm2-lock{overflow:hidden}
 .hm2-pb #maStrands button{min-height:128px!important;padding:10px 14px!important;gap:4px!important}
 @media (min-width:1101px){.hm2-ph{flex-wrap:nowrap}.hm2-ph>b{white-space:nowrap}}
 @media (max-width:1100px){.hm2-rcs,.hm2-rcs.n1,.hm2-rcs.n2{grid-template-columns:1fr}}
+/* the same at a big text size (A+): the page is zoomed, so the window's width does not tell */
+.hm2-row:not(.start){container-type:inline-size}
+@container (max-width:1180px){.hm2-rcs,.hm2-rcs.n1,.hm2-rcs.n2{grid-template-columns:1fr}}
 @media (min-width:1101px) and (max-height:720px){.hm2-pb #maTiles button{min-height:112px!important;padding:10px 14px!important}.hm2-pb #maTiles button>span:first-child{font-size:42px!important}.hm2-pb #maStrands button{min-height:100px!important}.hm2-pb #maStrands button>svg{display:none}}

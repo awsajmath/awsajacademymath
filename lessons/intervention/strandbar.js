@@ -92,7 +92,9 @@
     // More
     const mb = bar.querySelector('[data-nav=school]'), menu = bar.querySelector('.sb-menu');
     const close = () => { menu.hidden = true; mb.setAttribute('aria-expanded', 'false'); };
-    mb.addEventListener('click', () => { const o2 = menu.hidden; menu.hidden = !o2; mb.setAttribute('aria-expanded', String(o2)); });
+    mb.addEventListener('click', () => { const o2 = menu.hidden; menu.hidden = !o2; mb.setAttribute('aria-expanded', String(o2));
+      // it moves left when it would run off the right edge (the page is zoomed, so divide)
+      if (o2) { menu.style.left = '0px'; const r = menu.getBoundingClientRect(), over = r.right + 8 - window.innerWidth; if (over > 0) menu.style.left = -over / (r.width / menu.offsetWidth || 1) + 'px'; } });
     document.addEventListener('pointerdown', e => { if (!menu.hidden && !bar.querySelector('.sb-more').contains(e.target)) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { close(); mb.focus(); } });
     // A- / A+ : the site's text size (index.html TextSize: localStorage awsaj_textzoom, the page zoomed)
