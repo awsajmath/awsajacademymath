@@ -710,7 +710,7 @@
         const hid = this.hidden(ctx, k), t = hid ? '?' : txt(s, val), c = s.col[k] || s.col[k.replace(/\d+$/, '') + '*'];
         // Show me's colors: a tint with its own edge; the answer's number blue
         const ans = !hid && s.dmA && (s.dmA === k || (s.dmA === 'e' && /^e\d+$/.test(k)));
-        return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}${DMS[c] ? ';stroke:' + DMS[c] : ''}"` : ''}/>` +
+        return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
           (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz * kz)), hid ? 'qtxt' : ans ? 'atxt' : 'bm-lab')) + '</g>';
       };
       const grip = (k, r) => `<rect class="bm-end" data-end="${k}" x="${r[0] + r[2] - 16}" y="${r[1] - 6}" width="32" height="${r[3] + 12}" rx="8"/><line class="bm-grip" x1="${r[0] + r[2] - 4}" x2="${r[0] + r[2] - 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/><line class="bm-grip" x1="${r[0] + r[2] + 4}" x2="${r[0] + r[2] + 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/>`;
@@ -725,7 +725,7 @@
         if (L.R.d) {
           const r = L.R.d, d = L.it.find(x => x.k === 'd'), hid = this.hidden(ctx, 'd'), t = hid ? '?' : txt(s, d.v), lg = L.extra.long;
           g += `<line class="bm-dash" x1="${lg[0] + lg[2]}" x2="${lg[0] + lg[2]}" y1="16" y2="${L.H - 12}"/>`;
-          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d ? ` style="fill:${s.col.d};fill-opacity:.5${DMS[s.col.d] ? ';stroke:' + DMS[s.col.d] : ''}"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : ctx.mode === 'show' && !d.q ? 'bm-lab' : 'atxt') + '</g>';
+          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : ctx.mode === 'show' && !d.q ? 'bm-lab' : 'atxt') + '</g>';
         }
       } else {
         const t = L.it.find(x => x.k === 't'), gi = L.it.find(x => x.k === 'g'), e = L.it.find(x => x.k === 'e');

@@ -571,6 +571,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (window.AwsajLooks) window.AwsajLooks.shadow(sr, host);      // the look (looks.js): Light / Dark / Soft lavender
     { let k = 0; const tw = () => { const T = window.AwsajTipsApi; if (T && T.watch) T.watch(sr); else if (++k < 40) setTimeout(tw, 500); }; tw(); }   // the black hover tips (tips.js) inside the panel too
     root = sr.querySelector('.nf');
+    { const go = () => window.AwsajNFPens.mount({ sr, root, key: penKey });      // the pens beside a round (nfpens.js)
+      if (window.AwsajNFPens) go(); else { const sc = document.createElement('script'); sc.src = DIR + 'nfpens.js'; sc.onload = go; document.body.appendChild(sc); } }
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
     root.addEventListener('keydown', e => { const cl = e.target.classList; if (!cl) return;
@@ -588,6 +590,13 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
         if (c) return loadCode(c).then(ps => { picks = ps; render(); });   // a full code sets the sheet up again
         const m4 = /^(?:ND-?)?(\d{4})$/i.exec(v); if (m4) { pcode = Math.min(9989, +m4[1]); render(); } } });
     return root;
+  }
+  // the name of the screen a round shows now, for its pens: each problem, set, chain step and answer page has its own ink
+  let penRound = 0; const penRounds = new WeakMap();
+  function penKey() {
+    const r = G || M; if (!r) return '';
+    if (!penRounds.has(r)) penRounds.set(r, ++penRound);
+    return penRounds.get(r) + '/' + (G ? [G.mode, G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.');
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
   function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
@@ -1440,7 +1449,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     Promise.all(picks.map(p => loadV(p.g))).then(() => SET.round === 'chain' ? NPload(go) : go());
   }
   function boardGo() {   // a new set or chain: 3 beeps (when on), then its first step
-    const C = G.chains && G.chains[G.c];
+    const C = G.chains && G.chains[G.c]; cancelAnimationFrame(G.raf);     // the clock of the set before it stops
     Object.assign(G, { list: G.mode === 'four' ? G.sets[G.set] : [], k: 0, rev: false, last: null, left: null, up: false, paused: false, dur: 0, onEnd: null });
     G.shown = (G.mode === 'four' ? G.list : C ? C.steps : []).map(() => false);
     if (SET.beeps3 && (G.mode === 'four' || C)) countIn(); else G.draw();
