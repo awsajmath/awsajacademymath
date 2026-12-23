@@ -56,6 +56,7 @@
     if (!t.P) { const m = svg.getScreenCTM(); if (!m || !m.a || !svg.getBoundingClientRect().width) return; const P = t.places(ctx, t); ctx.def._tapPaint(ctx); if (!P || !P.length) return; t.P = P; t.vb = (ctx.v.box.querySelector('svg') || svg).getAttribute('viewBox'); return paint(ctx); }
     const m = svg.getScreenCTM(), z = m && m.a ? 52 / m.a : 60, g = document.createElementNS(NS, 'g'); g.setAttribute('data-tt', '1'); t.z = z; let h = '';
     t.P.forEach((p, i) => {
+      if (p.d && Math.min(p.w, p.h) < z * 0.92 && Math.max(p.w, p.h) > z) p.near = 1;      // a thin part: the nearest one to the finger counts
       const k = t.on.indexOf(i), w = Math.max(z, p.w), hh = Math.max(z, p.h), cx = p.x + p.w / 2, cy = p.y + p.h / 2, r = t.round ? Math.min(w, hh) / 2 : Math.min(18, w / 3, hh / 3), W = t.round ? Math.min(w, hh) : w, H = t.round ? W : hh; let s = '';
       const rect = a => p.d ? `<path d="${p.d}" ${a}/>` : `<rect x="${f1(cx - W / 2)}" y="${f1(cy - H / 2)}" width="${f1(W)}" height="${f1(H)}" rx="${f1(r)}" ${a}/>`, dash = `stroke="${BL}" stroke-width="${f1(z * 0.07)}" stroke-dasharray="${f1(z * 0.17)} ${f1(z * 0.12)}"`;
       if (k < 0 || t.t === 'turn') s = rect(`fill="rgba(24,87,184,.1)" ${dash}`);
