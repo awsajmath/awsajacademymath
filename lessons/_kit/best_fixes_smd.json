@@ -27857,7 +27857,7 @@
      "new": {
       "k": "sorter",
       "items": [
-       "wash hands"
+       "jump 1 time"
       ],
       "answers": [
        0
@@ -27868,10 +27868,10 @@
        "hours"
       ]
      },
-     "why": "wash hands is not on a card"
+     "why": "jump 1 time is not on a card"
     }
    ],
-   "pre": "eacher words</h5><p>“Washing hands is very short. We measure it in seconds.”</p></details>",
+   "pre": "eacher words</h5><p>“Jump is very short. We measure it in seconds.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {

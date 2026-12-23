@@ -352,8 +352,8 @@
   "steps": [
    "There are 10 intervals from 55 to 65. Each interval is 1.",
    "Count on in 1s from 55 to 59: 4 intervals.",
-   "59 has 5 tens. It is between 50 and 60.",
-   "So draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
+   "59 has 5 tens. It is between the tens 50 and 60.",
+   "So draw the arrow on the 4th mark after 55. 59 is between the tens 50 and 60."
   ],
   "why": "Each interval is 1, so 59 is 4 intervals after 55.",
   "say": [
@@ -361,7 +361,7 @@
    "Count on from 55.",
    "Draw the arrow."
   ],
-  "answer": "Draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
+  "answer": "Draw the arrow on the 4th mark after 55. 59 is between the tens 50 and 60."
  },
  "warm-3": {
   "goal": "We find: 1 ten and 7 ones = ?",

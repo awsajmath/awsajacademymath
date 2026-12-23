@@ -9,7 +9,7 @@ import svg
 from lessons import BOX, choices
 from defs._yb04 import finish, N, guide, warm_guide, gd, W, fr, big, vis
 from defs._yb15 import track, poly
-from defs._g1_shapes import (pic, pics, paper, RED, INK, SQUARE, PENT, HEX, RECT, HOUSE, RIGHT_TRI, ISO, DIAMOND, TRAP, PARA, KITE)
+from defs._g1_shapes import (pic, pics, paper, RED, INK, SQUARE, PENT, HEX, RECT, HOUSE, ISO, DIAMOND, TRAP, PARA, KITE)
 
 TF = choices(["True", "False"])
 GT = lambda: {"k": "grid", "cols": 6, "rows": 6}
@@ -34,7 +34,8 @@ def mirror(pts):
 
 
 DRAW_LINE = lambda *shapes: svg.side_by_side(*[pic(s, 110, c, write=False) for s, c in shapes], gap=40).replace('<svg ', '<svg data-write="1" ', 1)
-SYM5 = lambda: pics([(RIGHT_TRI, "pink"), (RECT, "yellow"), (HOUSE, "green"), (PARA, "blue"), (HEX, "purple")], size=100, per=5, box="side")
+LONG_TRI = [(0, 0), (0, 2), (1.2, 2)]      # legs that are not equal: no line of symmetry (two equal legs would have one)
+SYM5 = lambda: pics([(LONG_TRI, "pink"), (RECT, "yellow"), (HOUSE, "green"), (PARA, "blue"), (HEX, "purple")], size=100, per=5, box="side")
 
 L = dict(
     id="G1_Use_lines_of_symmetry_to_complete_shapes", warm_h=30, check_h=46,
@@ -91,7 +92,7 @@ L = dict(
         dict(stars=1, prompt="Complete the shape.", svg=half([(3, 1), (2, 1), (1, 5), (3, 5)], fill="green"), work="", a="a trapezoid: vertices 1 and 2 squares right"),
         dict(stars=2, wide=True, prompt="Draw a line of symmetry on each shape.", svg=DRAW_LINE((RECT, "blue"), (HEX, "green"), (KITE, "orange"), (ISO, "purple")), work="",
              a="a vertical line down the middle of each shape"),
-        dict(stars=2, wide=True, prompt="Circle the shapes that have a line of symmetry.", svg=pics([(SQUARE, "blue"), (PARA, "green"), (PENT, "yellow"), (RIGHT_TRI, "pink"), ("circle", "orange")], size=100, per=5, box="side"),
+        dict(stars=2, wide=True, prompt="Circle the shapes that have a line of symmetry.", svg=pics([(SQUARE, "blue"), (PARA, "green"), (PENT, "yellow"), (LONG_TRI, "pink"), ("circle", "orange")], size=100, per=5, box="side"),
              work="", a="A, C and E (square, pentagon, circle)"),
         dict(stars=2, prompt="Complete the shape.", svg=half([(1, 1), (3, 1), (3, 5), (1, 5), (1, 4), (2, 4), (2, 2), (1, 2)], fill="purple"), work="",
              a="the mirror on the right: an I shape"),

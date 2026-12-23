@@ -63,7 +63,7 @@ L = dict(
              a="the sphere rolls (curved surface); the cube stays or slides (flat faces)",
              notes="Set up a ramp. A child lets go of a sphere, then a cube, then a cylinder lying down. ASK: 'Which ones rolled? What is the same about them?' "
                    "Put them in 2 piles: 'rolls' and 'does not roll'."),
-        dict(prompt="Explain: can the sphere stack?", svg=tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130), sh("sphere", "red", 100)]),
+        dict(prompt="Explain: can the sphere stack?", svg=side(tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130)]), sh("sphere", "red", 100), gap=40, valign="bottom"),
              a="No. The sphere rolls off: it has a curved surface.",
              notes="Build the tower: cuboid, cube, then try a sphere on top. ASK: 'What happens?' (it rolls off) "
                    "SAY: 'The sphere rolls. It is not good for stacking.' Try a cube on top instead: it stays."),

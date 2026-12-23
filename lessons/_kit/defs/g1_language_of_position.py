@@ -46,7 +46,7 @@ L = dict(
         stem="The ___ is to the left of / to the right of / above / below / between the ___.",
     ),
     ido=[
-        dict(prompt="Circle the shape to the left of the square.", svg=row(["circle", "triangle", "square", "star"], s=80, labels=["A", "B", "C", "D"]),
+        dict(prompt="Circle the shape just to the left of the square.", svg=row(["circle", "triangle", "square", "star"], s=80, labels=["A", "B", "C", "D"]),
              work=choices(["A", "B", "C", "D"]), a="B (the triangle)",
              notes="Palms down: the left hand makes an L. The triangle is next to the square on that side."),
         dict(prompt="Circle the word.", svg=stack_v(["triangle", "square", "circle"], s=76),
@@ -137,7 +137,7 @@ attach(L, {
           "Stand 3 students in a row.", "Use 3 cubes.", "Circling an end. Response: “Is something on both sides?”", tools=[POS()]),
     ],
     "ido": [
-        N("In this problem we find left of the square.", "Left is the side of the L-hand; the triangle is next to the square on that side.",
+        N("In this problem we find the shape just to the left of the square.", "Left is the side of the L-hand; the triangle is next to the square on that side.",
           ["Find the square.", "Hold up the L-hand.", "Look left: the triangle.", "Circle B."], "Frame: “The triangle is to the left of the square.”",
           "Put real shapes in a row.", "Circling D (right). Response: “Which hand makes the L?”", say="“How do you know which way is left?”", tools=[S2("circle", "triangle", "square", "star")]),
         N("In this problem the shapes are one on top of another.", "Higher up is above; lower down is below.", ["Find the square.", "The triangle is higher.", "Circle above."],
@@ -304,7 +304,7 @@ _sb(L, {
         [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Which one is in the middle?", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "ball"], [1, 0, "car"], [2, 0, "cat"]], "char": "none"}],
     ],
     "ido": [
-        [{"k": "gridmap", "cols": 4, "rows": 1, "items": [[0, 0, "circle"], [1, 0, "triangle"], [2, 0, "square"], [3, 0, "star"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Circle the shape to the left of the square.", "hide": True}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square", "star"]}],
+        [{"k": "gridmap", "cols": 4, "rows": 1, "items": [[0, 0, "circle"], [1, 0, "triangle"], [2, 0, "square"], [3, 0, "star"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Circle the shape just to the left of the square.", "hide": True}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square", "star"]}],
         [{"k": "position", "obj": "cup"}, {"k": "placescene", "scene": "table", "ask": "Circle the word.", "hide": True}, {"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "triangle"], [0, 0, "square"]], "char": "none"}],
         [{"k": "position", "obj": "car"}, {"k": "placescene", "scene": "table", "ask": "Circle 2 words.", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "cup"], [1, 0, "car"], [2, 0, "bucket"]], "char": "none"}],
     ],
@@ -384,7 +384,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the middle one.', at=2, correct_when='Points to B (the car)', tool={'k': 'position', 'obj': 'ball'}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the shape to the left of the square.', at=2, correct_when='Points to B (the triangle)', tool={'k': 'gridmap', 'cols': 4, 'rows': 1, 'items': [[0, 0, 'circle'], [1, 0, 'triangle'], [2, 0, 'square'], [3, 0, 'star']], 'char': 'none'}),
+        dict(mode='point', prompt='Point to the shape just to the left of the square.', at=2, correct_when='Points to B (the triangle)', tool={'k': 'gridmap', 'cols': 4, 'rows': 1, 'items': [[0, 0, 'circle'], [1, 0, 'triangle'], [2, 0, 'square'], [3, 0, 'star']], 'char': 'none'}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['above', 'below'], answer='above', correct_when='Shows above: above', tool={'k': 'position', 'obj': 'cup'}),
         dict(mode='point', prompt='Point to 2 words.', correct_when='Points to cup and bucket', tool={'k': 'position', 'obj': 'car'}),
     ],

@@ -75,7 +75,7 @@ L = dict(
         stem="I know ___ is equivalent to ___ because the same amount is shaded.",
     ),
     ido=[
-        dict(prompt="Compare 1/2 and 2/4. Is the same amount shaded?", svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (None, 4))), a="1/2 = 2/4",
+        dict(prompt="Compare 1/2 and 2/4. Is the same amount shaded?", svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (None, 4))), a="Yes. 1/2 = 2/4",
              notes="SAY: 'Two bars. The same length.' Run a finger down from the end of the top shading. 'The shading ends in the same place. 1/2 is equivalent to 2/4.'"),
         dict(prompt="How many eighths are equivalent to 1/2?", svg=pic(B([R(2, 1), R(8, 4, fill=C2)], unit=250), E((1, 2), "=", (None, 8))), a="1/2 = 4/8",
              notes="SAY: 'Top bar: 1/2. Bottom bar: eighths.' Count the shaded eighths: 1, 2, 3, 4. 'Same amount, so 1/2 is equivalent to 4/8.'"),

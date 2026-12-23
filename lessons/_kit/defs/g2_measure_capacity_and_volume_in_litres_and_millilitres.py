@@ -22,7 +22,7 @@ def J(v, n=10, maxv=1000, labels=None, **k):
 
 WARM4 = [
     calc("3 × 10 =", "30", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(9, 50, r=96), "{B} p.m."), "9:50", "What time does the clock show? It is night.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(9, 20, r=96), "{B} p.m."), "9:20", "What time does the clock show? It is night.", "Time", "last week"),
     dict(q='<p class="big">64 + 29</p>', a="93", slide="64 + 29 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1 kg = {B} g"), "1,000", "1 kg = ___ g", "Mass", "last month"),
@@ -226,9 +226,9 @@ close_gaps(L, {
     dict(intro="In this box we find 3 × 10.", steps=["3 groups of 10.", "Count in 10s: 10, 20, 30."], point="3 tens is 30.",
          ell="Frame: “3 × 10 = ___.”", tier2="Use 3 rods.", watch="Writing 13. Response: “3 groups of 10. Count in 10s.”", tools=[BUN(30)],
          support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
-    dict(intro="In this box we read the time.", steps=["The short hand is nearly at 10: still 9.", "The long hand is on 10: 50 minutes.", "Write 9:50."], point="The short hand has not reached 10 yet, so the hour is 9.",
-         ell="Frame: “It is ___ at night.”", tier2="Count in 5s round a clock.", watch="Writing 10:50. Response: “Has the short hand reached 10?”", tools=[CLK("9:50")],
-         support=S(["Set a clock to 9:00. Move the long hand to 10, counting in 5s: 50."], ["Draw the clock. Write the 5s by the numbers."], "“Long hand on 10: 50 minutes.”", [CLK("9:50")])),
+    dict(intro="In this box we read the time.", steps=["The short hand is past 9: the hour is 9.", "The long hand is on 4: 20 minutes.", "Write 9:20."], point="The short hand has not reached 10 yet, so the hour is 9.",
+         ell="Frame: “It is ___ at night.”", tier2="Count in 5s round a clock.", watch="Writing 9:04. Response: “Count in 5s to the long hand: 5, 10, 15, 20.”", tools=[CLK("9:20")],
+         support=S(["Set a clock to 9:00. Move the long hand to 4, counting in 5s: 20."], ["Draw the clock. Write the 5s by the numbers."], "“Long hand on 4: 20 minutes.”", [CLK("9:20")])),
     dict(intro="In this box we add 64 + 29.", steps=["Ones: 4 + 9 = 13. Exchange.", "Tens: 6 + 2 + 1 = 9.", "Write 93."], point="13 ones is 1 ten and 3 ones.",
          ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
          support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
@@ -247,7 +247,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 3 × 10 with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
-        dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:45', '9:50', '9:55'], answer='9:50', correct_when='Points to or taps 9:50: 9:50', tool={'k': 'clock', 'time': '9:50'}),
+        dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:15', '9:20', '9:25'], answer='9:20', correct_when='Points to or taps 9:20: 9:20', tool={'k': 'clock', 'time': '9:20'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 64 + 29 with your number cards.', choices=[92, 93, 94], answer=93, correct_when='Shows 93 (the number cards): 93'),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[900, 1000, 1100], answer=1000, correct_when='Shows 1000 (number cards, arrow cards or base ten): 1,000', tool={'k': 'convert', 'pair': 'kg-g', 'rows': [1]}),
     ],

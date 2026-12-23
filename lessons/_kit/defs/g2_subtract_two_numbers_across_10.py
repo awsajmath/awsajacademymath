@@ -49,7 +49,7 @@ L = dict(
              a="Exchange: 4 tens 11 ones · 11 − 5 = 6 · 4 − 2 = 2 · 4 − 3 = 1 · 451 − 325 = 126",
              notes="SAY: 'Ones first. Can I take 5 ones from 1 one? No. Not enough.' DO: swap 1 ten counter for 10 ones. 'Now 4 tens and 11 ones. It is still 451.' Cross out 5, write 4 above, a small 1 by the ones. 11 − 5 = 6. 4 − 2 = 2. 4 − 3 = 1. 126. ASK: 'Why did I not do 5 − 1?'"),
         dict(prompt="Which one needs an exchange? Look at the ones.", wide=True,
-             svg=side(cm("234", "123", M), cm("234", "125", M), gap=90), work=frame("Needs an exchange: " + pick("234 − 123", "234 − 125")) + eq("234 − 125 = {B}"),
+             svg=side(cm("234", "123", M), cm("234", "125", M), gap=90), work=frame('Needs an exchange: <span class="pick">234 − 123</span> <span class="pick">234 − 125</span>') + eq("234 − 125 = {B}"),
              a="234 − 125 (4 ones, take 5: not enough) · 14 − 5 = 9 · 2 − 2 = 0 · 2 − 1 = 1 · 109 (234 − 123 = 111, no exchange)",
              notes="SAY: '4 − 3: enough ones. No exchange.' '4 − 5: not enough. Exchange 1 ten for 10 ones.' 14 − 5 = 9. 'Tens: 2 − 2 = 0. Write the 0.' 1 hundred. 109. ASK: 'What changed?' (only the ones digit)."),
     ],

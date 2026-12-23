@@ -872,7 +872,7 @@
 "ones": 0
 }
 ],
-"note": "<h4>Introduce</h4><p>In this problem we judge Fatima's key.</p><h4>Teaching point</h4><p>★★ 40 circles is too many; key 10 needs only 4.</p><h4>How to do it</h4><ol><li>Circle No.</li><li>Count in 10s to 40: 4.</li><li>Write 10.</li></ol><h4>Tell students</h4><p>“A good key makes few symbols.”</p><h"
+"note": "<h4>Introduce</h4><p>In this problem we judge Fatima's key.</p><h4>Teaching point</h4><p>★★ 40 circles is too many; key 10 needs only 4. Key 5 is good too: 8 circles.</p><h4>How to do it</h4><ol><li>Circle No.</li><li>Count in 10s to 40: 4.</li><li>Write 10.</li></ol><h4>Tell students</h4><p>“A good"
 }
 ],
 "g1-four-operations-with-mass": [
@@ -1055,6 +1055,109 @@
 ],
 "pre": "v><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the right word card.&"
+},
+{
+"from": [
+{
+"k": "gridmap",
+"cols": 4,
+"rows": 1,
+"items": [
+[
+0,
+0,
+"circle"
+],
+[
+1,
+0,
+"triangle"
+],
+[
+2,
+0,
+"square"
+],
+[
+3,
+0,
+"star"
+]
+],
+"char": "none"
+},
+{
+"k": "placescene",
+"scene": "table",
+"ask": "Circle the shape just to the left of the square.",
+"hide": true
+},
+{
+"k": "shapes2d",
+"shapes": [
+"circle",
+"triangle",
+"square",
+"star"
+]
+}
+],
+"to": [
+{
+"k": "gridmap",
+"cols": 4,
+"rows": 1,
+"items": [
+[
+0,
+0,
+"circle"
+],
+[
+1,
+0,
+"triangle"
+],
+[
+2,
+0,
+"square"
+],
+[
+3,
+0,
+"star"
+]
+],
+"char": "none"
+},
+{
+"k": "shapes2d",
+"shapes": [
+"circle",
+"triangle",
+"square",
+"star"
+]
+},
+{
+"k": "position",
+"job": "row",
+"items": [
+"circle",
+"triangle",
+"square",
+"star"
+],
+"ask": "left",
+"of": "square",
+"next": true,
+"letters": true,
+"boxes": true
+}
+],
+"pre": "ht are from our hands. The triangle is to the left of the square.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape just to the left of the square.&quot;, &quot;"
 },
 {
 "from": [
@@ -3920,6 +4023,108 @@
 }
 ],
 "g2-measure-capacity-and-volume-in-litres-and-millilitres": [
+{
+"from": null,
+"to": [
+{
+"k": "clock",
+"time": "9:20"
+},
+{
+"k": "countingstick",
+"step": 5,
+"ask": [
+4
+],
+"answer": 20
+},
+{
+"k": "timeline",
+"start": "9:00",
+"end": "10:00",
+"ticks": 5,
+"jumps": [
+"9:20"
+],
+"task": {
+"t": "line",
+"a": 0,
+"b": 60,
+"tick": 5,
+"pts": [
+[
+0,
+"9 o'clock",
+""
+],
+[
+60,
+"10 o'clock",
+""
+],
+[
+20,
+"9:20",
+"",
+"g"
+]
+],
+"hops": [
+[
+0,
+5,
+"5",
+"o"
+],
+[
+5,
+10,
+"10",
+"o"
+],
+[
+10,
+15,
+"15",
+"o"
+],
+[
+15,
+20,
+"20",
+"o"
+]
+],
+"steps": [
+{
+"say": "This line is 1 hour. It goes from [y:9 o'clock] to [y:10 o'clock]. Each mark is 5 minutes.",
+"p": 2,
+"j": 0
+},
+{
+"say": "The long hand is on [g:4]. Count in 5s: [o:5, 10, 15, 20].",
+"p": 2,
+"j": 4
+},
+{
+"say": "The hour is still 9. It is [a:9:20].",
+"p": 3,
+"j": 4,
+"on": 2,
+"why": "The short hand is past 9. The long hand tells the minutes.",
+"echo": "*20* minutes *past* 9."
+}
+],
+"ans": [
+"9:20"
+],
+"h": "The time:",
+"show": "9:20"
+}
+}
+],
+"note": "<h4>Introduce</h4><p>In this box we read the time.</p><h4>Teaching point</h4><p>The short hand has not reached 10 yet, so the hour is 9.</p><h4>How to do it</h4><ol><li>The short hand is past 9: the hour is 9.</li><li>The long hand is on 4: 20 minutes.</li><li>Write 9:20.</li></ol><h4>ELL access</h4"
+},
 {
 "from": null,
 "to": [
@@ -16518,6 +16723,65 @@ null
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that shows a quarter.&quot;, &quot;at&quot;: "
 }
 ],
+"k-hours-minutes-and-seconds": [
+{
+"from": [
+{
+"k": "sorter",
+"items": [
+"jump 1 time"
+],
+"answers": [
+0
+],
+"groups": [
+"seconds",
+"minutes",
+"hours"
+]
+},
+{
+"k": "timer",
+"label": "Timer",
+"minutes": 1
+}
+],
+"to": [
+{
+"k": "sorter",
+"items": [
+"jump 1 time"
+],
+"answers": [
+0
+],
+"groups": [
+"seconds",
+"minutes",
+"hours"
+]
+},
+{
+"k": "timer",
+"label": "Timer",
+"minutes": 1
+},
+{
+"k": "clock",
+"time": "8:00",
+"to": "9:00",
+"task": {
+"t": "unit",
+"u": "seconds",
+"what": "Jump 1 time",
+"why": "A jump takes about 1 second."
+}
+}
+],
+"pre": "acher words</h5><p>“Jump is very short. We measure it in seconds.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the seconds card, the"
+}
+],
 "k-measure-mass": [
 {
 "from": [
@@ -17706,6 +17970,97 @@ null
 ],
 "pre": "s</h5><p>“Rashid started with 3. The whole, 7, goes first. False.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it tru"
+}
+],
+"pk-3-d-shapes-in-the-environment": [
+{
+"from": [
+{
+"k": "shapehunt",
+"mode": "3d",
+"shapes": [
+"cylinder"
+],
+"objects": [
+"castle tower",
+"tin"
+],
+"overlay": true,
+"ask": "cylinder"
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces"
+],
+"task": {
+"t": "almost",
+"a": "castle",
+"b": "cylinder purple",
+"same": "curved all round",
+"diff": "the top",
+"sw": "curved",
+"d1": "bumpy",
+"d2": "flat",
+"why": "The bumps on top stop it being a cylinder."
+}
+}
+],
+"to": [
+{
+"k": "shapehunt",
+"mode": "3d",
+"shapes": [
+"cylinder"
+],
+"objects": [
+"castle tower",
+"tin"
+],
+"overlay": true,
+"ask": "cylinder"
+},
+{
+"k": "sorter",
+"items": [
+"tin",
+"castle tower"
+],
+"groups": [
+"cylinder",
+"almost a cylinder"
+],
+"answers": [
+"cylinder",
+"almost a cylinder"
+]
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces"
+],
+"task": {
+"t": "almost",
+"a": "castle",
+"b": "cylinder purple",
+"same": "curved all round",
+"diff": "the top",
+"sw": "curved",
+"d1": "bumpy",
+"d2": "flat",
+"why": "The bumps on top stop it being a cylinder."
+}
+}
+],
+"pre": "rds</h5><p>“It is almost a cylinder. The bumps make it different.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the cylinder in the castle.&quot;, &quot;correct_when&q"
 }
 ],
 "pk-compare-capacity": [
@@ -20255,7 +20610,241 @@ null
 }
 ],
 "pre": "eacher words</h5><p>“Just under the bananas are the strawberries.”</p></details>",
-"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fruit under th"
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fruit just und"
+}
+],
+"pk-give-instructions-to-build": [
+{
+"from": [
+{
+"k": "topview",
+"items": [
+[
+0,
+1,
+"fence"
+],
+[
+1,
+1,
+"hay"
+],
+[
+3,
+2,
+"tree"
+],
+[
+3,
+1,
+"cow"
+],
+[
+0,
+1,
+"sheep"
+],
+[
+1,
+1,
+"hen"
+],
+[
+2,
+0,
+"dog"
+]
+],
+"cols": 4,
+"rows": 3,
+"view": "side",
+"copy": true,
+"words": true
+},
+{
+"k": "placescene",
+"scene": "park",
+"items": [
+[
+"cow",
+"next to",
+"tree"
+]
+],
+"ask": "next to",
+"hide": true
+},
+{
+"k": "gridmap",
+"job": "same",
+"cols": 4,
+"rows": 3,
+"map": [
+[
+0.5,
+2,
+"tree"
+],
+[
+0.5,
+0.8,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+],
+"models": [
+[
+[
+0.5,
+2,
+"tree"
+],
+[
+1.6,
+1.4,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+]
+],
+"ask": "fix",
+"check": [
+"tree",
+"hay",
+"cow"
+],
+"two": [
+"what we said",
+"the farm"
+],
+"say1": "This is what we said. Look at the farm. Compare them.",
+"words": "*Different*. The cow is next to the hay, not under the tree. Move the cow."
+}
+],
+"to": [
+{
+"k": "topview",
+"items": [
+[
+0,
+1,
+"fence"
+],
+[
+1,
+1,
+"hay"
+],
+[
+3,
+2,
+"tree"
+],
+[
+3,
+1,
+"cow"
+],
+[
+0,
+1,
+"sheep"
+],
+[
+1,
+1,
+"hen"
+],
+[
+2,
+0,
+"dog"
+]
+],
+"cols": 4,
+"rows": 3,
+"view": "side",
+"copy": true,
+"words": true
+},
+{
+"k": "placescene",
+"scene": "park",
+"items": [
+[
+"cow",
+"next to",
+"hay"
+]
+],
+"ask": "next to",
+"hide": true
+},
+{
+"k": "gridmap",
+"job": "same",
+"cols": 4,
+"rows": 3,
+"map": [
+[
+0.5,
+2,
+"tree"
+],
+[
+0.5,
+0.8,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+],
+"models": [
+[
+[
+0.5,
+2,
+"tree"
+],
+[
+1.6,
+1.4,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+]
+],
+"ask": "fix",
+"check": [
+"tree",
+"hay",
+"cow"
+],
+"two": [
+"what we said",
+"the farm"
+],
+"say1": "This is what we said. Look at the farm. Compare them.",
+"words": "*Different*. The cow is next to the hay, not under the tree. Move the cow."
+}
+],
+"pre": "ords</h5><p>“Under and next to are different. Say the right word.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;samediff&quot;, &quot;prompt&quot;: &quot;Show the same card or "
 }
 ],
 "pk-manipulate-shapes": [
@@ -20496,6 +21085,149 @@ null
 ],
 "pre": "</h5><p>“The space has 3 sides. The triangle fits when I turn it.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to show your answer.&quot;, &quot;correct_when&quot;: &quo"
+}
+],
+"pk-sharing": [
+{
+"from": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"items": [
+{
+"name": "orange",
+"len": 5,
+"color": "orange"
+},
+{
+"name": "purple",
+"len": 2,
+"color": "purple"
+},
+{
+"name": "blue",
+"len": 6,
+"color": "blue"
+}
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+2,
+6
+]
+}
+],
+"to": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"items": [
+{
+"name": "orange",
+"len": 5,
+"color": "orange"
+},
+{
+"name": "purple",
+"len": 2,
+"color": "purple"
+},
+{
+"name": "blue",
+"len": 6,
+"color": "blue"
+}
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+2,
+6
+]
+},
+{
+"k": "barchart",
+"cats": [
+"orange",
+"purple",
+"blue"
+],
+"vals": [
+5,
+2,
+6
+],
+"step": 1,
+"max": 7,
+"work": {
+"do": "bars",
+"bars": [
+[
+"orange",
+[
+[
+5,
+"o",
+0,
+"5"
+]
+]
+],
+[
+"purple",
+[
+[
+2,
+"p",
+0,
+"2"
+]
+]
+],
+[
+"blue",
+[
+[
+6,
+"b",
+0,
+"6"
+]
+]
+]
+],
+"max": 7,
+"say": [
+"All 3 stand on the same line. We look for the {shortest}.",
+"Look at the tops. Draw a line at the |lowest top|.",
+"The lowest top is purple. [The purple tower] is the shortest. // Shortest means the lowest top. // The purple tower is the *shortest*."
+],
+"eq": [
+"The shortest:",
+"the purple tower"
+],
+"noaxis": true,
+"lines": [
+[
+2,
+"",
+1
+]
+],
+"ring": [
+1,
+2
+]
+}
+}
+],
+"pre": "p>“Bottoms together. This one stops first, so it is the shortest.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shortest tower.&quot;, &quot;choices&quot;: [&quot;"
 }
 ],
 "pk-visualise-from-different-positions": [

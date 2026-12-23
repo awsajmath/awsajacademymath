@@ -225,9 +225,10 @@ def cupline(n, full=True, s=0.9):
 NIGHT = {"bed", "pjs"}
 
 
-def rcards(kinds, s=170, gap=22, labels=None, fs=28, nums=False):
-    """routine picture cards in a row (day sky or night sky), a letter or word under each (labels), or none."""
-    items = [act(k, night=k in NIGHT, s=s) for k in kinds]
+def rcards(kinds, s=170, gap=22, labels=None, fs=28, nums=False, night=()):
+    """routine picture cards in a row (day sky or night sky), a letter or word under each (labels), or none.
+    night: other cards that also get the night sky."""
+    items = [act(k, night=k in NIGHT or k in night, s=s) for k in kinds]
     w, h = s, s * 0.85
     lab = labels if labels is not None else ([chr(65 + i) for i in range(len(kinds))] if not nums else None)
     b, x = "", 4
