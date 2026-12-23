@@ -3,7 +3,7 @@
   "goal": "We find: 1 line that splits the square into 2 equal parts.",
   "steps": [
    "Find the middle of the square.",
-   "Draw 1 line through the middle: down, across, or corner to corner.",
+   "Draw 1 line down through the middle.",
    "Fold on the line. Check: the 2 parts match.",
    "So 1 line through the middle makes 2 equal parts."
   ],
@@ -14,7 +14,8 @@
    "Down, across, or corner to corner."
   ],
   "answer": "One line down the middle, across the middle, or corner to corner splits the square into 2 equal parts.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "own", "h": 260, "marks": [["dot", 39, 39, "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[5, 0, 5, 10]], "t": "down"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 5, 10, 5]], "t": "across"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 2]], "t": "corner to corner"}]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["line", 39, 4, 39, 74, "b"], ["arrow", 22, 39, 56, 39]]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["fill", 39, 4, 35, 70, "g"], ["line", 39, 4, 39, 74, "b"], ["t", 21.5, 39, "equal", "k", 28], ["t", 56.5, 39, "equal", "k", 28]]}]
  },
  "exit-1": {
   "goal": "We decide: are the parts equal or unequal?",
@@ -29,7 +30,8 @@
    "I circle unequal."
   ],
   "answer": "The parts are unequal.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 24, 34, "1", "k", 28], ["t", 104, 34, "2", "k", 28], ["t", 204, 34, "3", "k", 28]]}, {"k": "own", "marks": [["arrow", 24, 34, 43, 34, "b"], ["arrow", 24, 34, 5, 34, "b"], ["arrow", 104, 34, 163, 34, "b"], ["arrow", 104, 34, 45, 34, "b"], ["arrow", 204, 34, 243, 34, "b"], ["arrow", 204, 34, 165, 34, "b"], ["t", 24, 16, "small", "k", 22], ["t", 104, 16, "big", "k", 28], ["t", 204, 16, "medium", "k", 28]]}, [{"k": "own", "marks": [["t", 24, 34, "small", "k", 22], ["t", 104, 34, "big", "k", 28], ["t", 204, 34, "medium", "k", 28]]}, {"k": "gk", "p": [["opt", ["equal", ["unequal", "now"]], {"per": 2}]]}]]
  },
  "ido-0": {
   "goal": "We find: how many groups, and how many candies in each group.",

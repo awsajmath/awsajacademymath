@@ -78,7 +78,8 @@
    "2/5, 1/2, 7/10, 4/5."
   ],
   "answer": "Ascending order: 2/5, 1/2, 7/10, 4/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 5, "4/5"], [1, 2, "1/2"], [2, 5, "2/5"], [7, 10, "7/10"]]}, {"k": "frac", "items": [[4, 5, "4/5", "b", 2], [1, 2, "1/2", "b", 5], [2, 5, "2/5", "b", 2], [7, 10, "7/10"]]}, {"k": "frac", "items": [[8, 10, "4/5 = 8/10"], [5, 10, "1/2 = 5/10"], [4, 10, "2/5 = 4/10"], [7, 10, "7/10"]]}, {"k": "frac", "items": [[4, 10, "4/10"], [5, 10, "5/10"], [7, 10, "7/10"], [8, 10, "8/10"]]}, [{"k": "frac", "items": [[4, 10, "2/5"], [5, 10, "1/2"], [7, 10, "7/10"], [8, 10, "4/5"]], "h": 200}, {"k": "eq", "rows": ["2/5 < 1/2 < 7/10 < 4/5"]}]]
  },
  "exit-1": {
   "goal": "We find: the order of 1/4, 2/6, 10/12 and 5/24, greatest first.",

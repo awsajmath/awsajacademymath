@@ -136,7 +136,8 @@
    "One side is 4 cm."
   ],
   "answer": "One side is 4 cm.",
-  "note": "The answer key is empty. The answer (4 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (4 cm) is worked out from the card's numbers.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "sides": ["?", "?", "?", "?"], "c": "b"}]}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "c": "y"}]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "sides": ["4 cm", "4 cm", "4 cm", "4 cm"], "c": "b"}]}, {"k": "gk", "p": [["eq", "{b:4} + {b:4} + {b:4} + {b:4} = 16", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",

@@ -30,7 +30,8 @@
    "Each mark is 1 more.",
    "30, 31, 32, 33, 34, 35."
   ],
-  "answer": "The missing numbers are 32, 33 and 34."
+  "answer": "The missing numbers are 32, 33 and 34.",
+  "keep": [{"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": [30, 31, 35], "ask": [32, 33, 34], "jumps": [[30, 31, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": [30, 31, 32, 35], "ask": [33, 34], "jumps": [[31, 32, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "jumps": [[31, 32, "+1"], [32, 33, "+1"], [33, 34, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "jumps": [[34, 35, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "ring": [32, 33, 34]}]
  },
  "warm-1": {
   "goal": "We find: the triangle.",

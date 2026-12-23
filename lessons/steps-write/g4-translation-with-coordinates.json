@@ -42,7 +42,8 @@
    "Left and down subtract."
   ],
   "answer": "(7, 7)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [0, 9], "y": [0, 8], "pts": [[5, 3, "(5, 3)", "o"]], "arrows": [[0, 0, 5, 0, ""], [5, 0, 5, 3, ""]]}, [{"k": "grid", "x": [0, 9], "y": [0, 8], "pts": [[5, 3, "(5, 3)", "o"]], "arrows": [[5, 3, 7, 3, ""]], "h": 210}, {"k": "eq", "rows": ["2 right: 5 + 2 = 7"]}], [{"k": "grid", "x": [0, 9], "y": [0, 8], "pts": [[5, 3, "(5, 3)", "o"], [7, 7, "?", "b"]], "arrows": [[5, 3, 7, 3, ""], [7, 3, 7, 7, "4 up"]], "h": 210}, {"k": "eq", "rows": ["4 up: 3 + 4 = 7"]}], {"k": "grid", "x": [0, 9], "y": [0, 8], "pts": [[5, 3, "(5, 3)", "o"], [7, 7, "(7, 7)", "b"]], "arrows": [[5, 3, 7, 3, ""], [7, 3, 7, 7, "4 up"]]}]
  },
  "exit-1": {
   "goal": "We find: the new coordinates after 3 left and 5 down.",
@@ -58,7 +59,8 @@
    "Left and down subtract."
   ],
   "answer": "(5, 1)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"]], "arrows": [[0, 0, 8, 0, ""], [8, 0, 8, 6, ""]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"]], "arrows": [[8, 6, 5, 6, "3 left"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"], [5, 1, "?", "b"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 1, "5 down"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "pts": [[8, 6, "(8, 6)", "o"], [5, 1, "(5, 1)", "b"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 1, "5 down"]]}]
  },
  "ido-0": {
   "goal": "We find: the new coordinates after 4 squares right.",

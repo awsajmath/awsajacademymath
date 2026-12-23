@@ -255,7 +255,8 @@
    "8 − 2 = 6."
   ],
   "answer": "8 − 2 = 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}], ["eq", "8 − 2 = [?]", 38]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}], ["eq", "8 − 2 = {b:6}", 38]]}]
  },
  "youdo-1": {
   "goal": "We find: 5 − 4.",

@@ -140,9 +140,9 @@
    "Change 1 L to mL: 1 L is 1,000 mL.",
    "Draw a bar model. The whole is 1,000 mL.",
    "Put in 3 equal parts of 200 mL.",
-   "3 × 200 = 600.",
-   "Take that away: 1,000 − 600 = 400.",
-   "So 400 mL of juice is left."
+   "Find the 3 cups: 3 × 200 = 600.",
+   "Take that away: 1,000 − 600.",
+   "So 1,000 − 600 = 400. 400 mL of juice is left."
   ],
   "why": "The 3 equal cups are taken from the whole, so we find the cups, then the part left.",
   "say": [
@@ -152,7 +152,8 @@
    "400 mL is left."
   ],
   "answer": "3 × 200 = 600 mL. 1,000 − 600 = 400 mL. 400 mL of juice is left.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "story", "nums": ["1 L", "3 cups", "200 mL"], "q": "How much juice is left?"}, {"k": "eq", "rows": ["1 L = 1,000 mL"]}], {"k": "bar", "rows": [{"parts": [[1000, "", "o"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[200, "200", "b"], [200, "200", "b"], [200, "200", "b"], [400, "?", "o"]], "top": "1,000 mL"}]}, [{"k": "bar", "rows": [{"parts": [[200, "200", "b"], [200, "200", "b"], [200, "200", "b"], [400, "?", "o"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["3 × 200 = 600"]}], [{"k": "bar", "rows": [{"parts": [[600, "600", "b"], [400, "?", "o"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 − 600 = ?"]}], [{"k": "bar", "rows": [{"parts": [[600, "600", "b"], [400, "400 mL", "o"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 − 600 = 400"]}]]
  },
  "ido-0": {
   "goal": "We find: how far Omar walks in total.",

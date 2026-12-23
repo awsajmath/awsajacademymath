@@ -77,7 +77,8 @@
    "4 + 5 = 9."
   ],
   "answer": "4 + 5 = 9. The difference is 9.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = [?]", 34]]}], [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = {b:9}", 34], ["eq", "difference = {b:9}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the difference between −11 and −7.",

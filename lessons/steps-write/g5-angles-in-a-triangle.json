@@ -47,7 +47,8 @@
    "180° − 95° = 85°."
   ],
   "answer": "x = 85° because angles in a triangle add to 180°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 95, 215, 110, 66], ["ring", 322, 215, 110, 66], ["ring", 190, 100, 68, 62]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[58, "58°", "b"], [37, "37°", "g"], [85, "x", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["58° + 37° = 95°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[95, "95°", "b"], [85, "x", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 95° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 222, 196, "85°", "b", 42]]}, {"k": "bar", "rows": [{"parts": [[95, "95°", "b"], [85, "85°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 95° = 85°"]}]]
  },
  "exit-1": {
   "goal": "We find: angle p in the triangle.",

@@ -78,9 +78,11 @@
  "exit-0": {
   "goal": "We find: two million, eighty-three thousand, twelve in digits, and half a million.",
   "steps": [
-   "Millions: 2. Thousands: 083.",
-   "Ones: 012. That is 2,083,012.",
-   "So half a million is half of 1,000,000: 500,000."
+   "Two million: write 2 in the millions.",
+   "Eighty-three thousand: write 083 in the 3 thousands places.",
+   "Twelve: write 012 in the last 3 places.",
+   "Half a million is half of 1,000,000.",
+   "So the number is 2,083,012, and half a million is 500,000."
   ],
   "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
   "say": [
@@ -89,7 +91,8 @@
    "Half a million: 500,000."
   ],
   "answer": "Digits: 2,083,012. Half a million: 500,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,???,???"], "hl": ["M"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,???"], "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": ["H", "T", "O"]}, {"k": "bar", "rows": [{"n": [2, 500000, "?", "b"], "top": "1,000,000"}]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": [], "h": 150}, {"k": "bar", "rows": [{"n": [2, 500000, "500,000", "b"], "top": "1,000,000"}], "h": 180}]]
  },
  "exit-1": {
   "goal": "We find: 4,505,604 in words.",
@@ -107,7 +110,8 @@
    "Say million, thousand."
   ],
   "answer": "four million, five hundred five thousand, six hundred four",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", ""], ["505", ""], ["604", ""]]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", ""], ["604", ""]], "hr": [0]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", ""]], "hr": [1]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", "six hundred four"]], "hr": [2]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", "six hundred four"]]}]]
  },
  "ido-0": {
   "goal": "We find: 1,250,341 in words.",

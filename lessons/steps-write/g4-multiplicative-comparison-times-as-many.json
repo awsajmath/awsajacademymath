@@ -47,9 +47,10 @@
  "exit-0": {
   "goal": "We find: two sentences for 30 = 6 × 5.",
   "steps": [
-   "6 × 5 is 6 copies of 5. 30 is 6 times as many as 5.",
-   "6 × 5 is also 5 copies of 6.",
-   "So: 6 times as many as 5, and 5 times as many as 6."
+   "Look at 30 = 6 × 5. Draw 6 rows of 5.",
+   "6 × 5 is 6 copies of 5. Compare 30 and 5.",
+   "6 × 5 is also 5 copies of 6. Compare 30 and 6.",
+   "So 30 is 6 times as many as 5, and 30 is 5 times as many as 6."
   ],
   "why": "6 × 5 = 30 and 5 × 6 = 30.",
   "say": [
@@ -57,7 +58,8 @@
    "30 is 5 times 6."
   ],
   "answer": "30 is 6 times as many as 5. 30 is 5 times as many as 6.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "arr", "r": 6, "c": 5, "as": "dot", "top": "5", "side": "6"}, {"k": "bar", "rows": [{"lab": "5", "parts": [[5, "5", "o"]]}, {"lab": "30", "n": [6, 5, "5", "o"]}]}, {"k": "bar", "rows": [{"lab": "6", "parts": [[6, "6", "g"]]}, {"lab": "30", "n": [5, 6, "6", "g"]}]}, [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"]}, {"n": [5, 6, "6", "g"]}]}, {"k": "eq", "rows": ["30 = [6] × 5", "30 = [5] × 6"]}]]
  },
  "ido-1": {
   "goal": "We find: two ways to say 35 = 5 × 7.",

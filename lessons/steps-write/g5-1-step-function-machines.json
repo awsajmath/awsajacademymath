@@ -90,7 +90,8 @@
    "100 comes out."
   ],
   "answer": "50 × 2 = 100. The output is 100.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "mach", "in": "50", "ops": ["?"], "out": "?"}, {"k": "mach", "in": "50", "ops": ["× 2"], "out": "?"}, [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "?", "h": 210}, {"k": "bar", "rows": [{"parts": [[50, "50", "b"], [50, "50", "b"]], "top": "?"}]}], [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "100", "h": 210}, {"k": "eq", "rows": ["50 × 2 = 100"]}]]
  },
  "exit-1": {
   "goal": "We find: the input for rule + 9 and output 45.",

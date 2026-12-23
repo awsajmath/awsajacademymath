@@ -94,7 +94,8 @@
    "24 + 8 = 32 cm³."
   ],
   "answer": "A = 24 cm³, B = 8 cm³. Total = 32 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M61.3,41.2 h90 v120 h-90 Z", "g"], ["path", "M151.3,101.2 h60 v60 h-60 Z", "g"]]}, [{"k": "own", "marks": [["path", "M61.3,41.2 h90 v120 h-90 Z", "g"], ["t", 446.6, 30.6, "24", "b", 30]]}, {"k": "eq", "rows": ["A: 3 × 2 × 4 = 24"], "size": 36}], [{"k": "own", "marks": [["path", "M151.3,101.2 h60 v60 h-60 Z", "g"], ["t", 446.6, 30.6, "24", "b", 30], ["t", 446.6, 96.6, "8", "b", 30]]}, {"k": "eq", "rows": ["B: 2 × 2 × 2 = 8"], "size": 36}], [{"k": "own", "marks": [["t", 446.6, 30.6, "24", "b", 30], ["t", 446.6, 96.6, "8", "b", 30], ["t", 446.6, 162.6, "?", "b", 30]]}, {"k": "eq", "rows": ["24 + 8 = ?"], "size": 36}], [{"k": "own", "marks": [["t", 446.6, 30.6, "24", "b", 30], ["t", 446.6, 96.6, "8", "b", 30], ["t", 446.6, 162.6, "32", "b", 30]]}, {"k": "gk", "p": [["eq", "24 + 8 = {b:32} cm³", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the volume of the solid.",
@@ -112,7 +113,8 @@
    "30 + 18 = 48 cm³."
   ],
   "answer": "A = 30 cm³, B = 18 cm³. Total = 48 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["t", 136, 162, "A", "r", 32], ["t", 106, 102, "B", "r", 32], ["path", "M61.3,131.8 h150 v60 h-150 Z", "g"], ["path", "M61.3,71.8 h90 v60 h-90 Z", "g"]]}, [{"k": "own", "marks": [["t", 136, 162, "A", "r", 32], ["t", 106, 102, "B", "r", 32], ["path", "M61.3,131.8 h150 v60 h-150 Z", "g"], ["t", 461.6, 45.9, "30", "b", 30]]}, {"k": "eq", "rows": ["A: 5 × 3 × 2 = 30"], "size": 36}], [{"k": "own", "marks": [["t", 136, 162, "A", "r", 32], ["t", 106, 102, "B", "r", 32], ["path", "M61.3,71.8 h90 v60 h-90 Z", "g"], ["t", 461.6, 45.9, "30", "b", 30], ["t", 461.6, 111.9, "18", "b", 30]]}, {"k": "eq", "rows": ["B: 3 × 3 × 2 = 18"], "size": 36}], [{"k": "own", "marks": [["t", 136, 162, "A", "r", 32], ["t", 106, 102, "B", "r", 32], ["t", 461.6, 45.9, "30", "b", 30], ["t", 461.6, 111.9, "18", "b", 30], ["t", 461.6, 177.9, "?", "b", 30]]}, {"k": "eq", "rows": ["30 + 18 = ?"], "size": 36}], [{"k": "own", "marks": [["t", 136, 162, "A", "r", 32], ["t", 106, 102, "B", "r", 32], ["t", 461.6, 45.9, "30", "b", 30], ["t", 461.6, 111.9, "18", "b", 30], ["t", 461.6, 177.9, "48", "b", 30]]}, {"k": "gk", "p": [["eq", "30 + 18 = {b:48} cm³", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the cubes in A, the cubes in B, and the total.",

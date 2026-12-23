@@ -123,7 +123,8 @@
    "The mass is 44 g."
   ],
   "answer": "44 g",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36], ["ring", 126.0, 238.0, 36, 36]]}, [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36], ["ring", 126.0, 238.0, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2", 0], [42, 44, "+2", 0], [44, 46, "+2", 0], [46, 48, "+2", 0], [48, 50, "+2", 0]], "m": {}, "l": [40, 50]}]]}], [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2"], [42, 44, "+2"]], "m": {"40": "r", "44": "?"}, "l": [40, 50]}]]}], [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2", 0], [42, 44, "+2", 0]], "m": {"40": "r", "42": "y", "44": "b"}, "l": [40, 50]}]]}]]
  },
  "ido-1": {
   "goal": "We find: the mass on the scale.",

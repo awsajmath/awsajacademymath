@@ -93,7 +93,8 @@
    "3b = 15, b = 5."
   ],
   "answer": "3b = 15, b = 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bal", "l": ["b", "b", "b", "4"], "r": ["19"]}, {"k": "bal", "l": ["b", "b", "b"], "r": ["19", "− 4"]}, {"k": "bar", "rows": [{"parts": [[5, "b", "o"], [5, "b", "o"], [5, "b", "o"], [4, "4", "b"]], "top": "19"}]}, [{"k": "bar", "rows": [{"parts": [[5, "b", "o"], [5, "b", "o"], [5, "b", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "3b = ?"]]}]}, {"k": "eq", "rows": ["19 − 4 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[5, "?", "o"], [5, "?", "o"], [5, "?", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "3b = 15"]]}]}, {"k": "eq", "rows": ["15 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "15"]]}]}, {"k": "gk", "p": [["eq", "3b = 19 − 4 = {b:15}", 36], ["eq", "b = 15 ÷ 3 = {b:5}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 4b and b in 26 = 4b + 2.",

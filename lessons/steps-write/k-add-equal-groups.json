@@ -65,7 +65,7 @@
   "steps": [
    "There are 3 plates. Each plate has 2.",
    "Write one 2 for each plate: 2 + 2 + 2.",
-   "Count in 2s: 2, 4, 6.",
+   "Count in 2s, 1 number for each plate.",
    "So 2 + 2 + 2 = 6."
   ],
   "why": "Each 2 is one plate, so counting in 2s adds all the plates.",
@@ -75,7 +75,8 @@
    "Count in 2s: 2, 4, 6."
   ],
   "answer": "2 + 2 + 2 = 6",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "r", 32], ["t", 179, 90, "4", "r", 32], ["t", 301, 90, "?", "r", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "4", "b", 32], ["t", 301, 90, "6", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = {b:6}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: how many fingers on 4 hands.",

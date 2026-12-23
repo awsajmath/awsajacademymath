@@ -187,7 +187,8 @@
    "IX is 9. XI is 11."
   ],
   "answer": "IX = 9. XI = 11.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "rom", "s": "IX", "vals": true}, {"k": "eq", "rows": ["10 − 1"]}], [{"k": "rom", "s": "XI", "vals": true}, {"k": "eq", "rows": ["10 + 1"]}], {"k": "eq", "rows": ["IX = 10 − 1 = ?", "XI = 10 + 1 = ?"]}, [{"k": "eq", "rows": ["10 − 1 = 9", "10 + 1 = 11"]}, {"k": "gk", "p": [["eq", "IX = {b:9}     XI = {b:11}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: 4 and 6 in Roman numerals.",

@@ -237,7 +237,8 @@
    "Go to the nearer one."
   ],
   "answer": "2,904 rounds to 2,900 (nearest 10), 2,900 (nearest 100) and 3,000 (nearest 1,000).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 2900, "hi": 2910, "step": 1.0, "lab": [2900, 2910], "half": 2905.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 2900, ""]], "ring": [2900]}, {"k": "gk", "p": [["eq", "halfway: 2,905", 28]]}], [{"k": "line", "lo": 2900, "hi": 3000, "step": 10.0, "lab": [2900, 3000], "half": 2950.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 2900, ""]], "ring": [2900]}, {"k": "gk", "p": [["eq", "halfway: 2,950", 28]]}], [{"k": "line", "lo": 2000, "hi": 3000, "step": 100.0, "lab": [2000, 3000], "half": 2500.0, "pts": [[2904, "2,904", "r"]], "jumps": [[2904, 3000, ""]], "ring": [3000]}, {"k": "gk", "p": [["eq", "halfway: 2,500", 28]]}], [{"k": "tab", "head": ["2,904", "Between", "Rounds to"], "rows": [["nearest 10", "2,900 and 2,910", "2,900"], ["nearest 100", "2,900 and 3,000", "2,900"], ["nearest 1,000", "2,000 and 3,000", "3,000"]], "hc": [2], "first": true}]]
  },
  "youdo-1": {
   "goal": "We find: 9,200 rounded to the nearest 1,000.",

@@ -376,7 +376,7 @@
    "We know: 20 birds. Groups of 5.",
    "Groups of 5, so we ring 5 at a time.",
    "Count in 5s to 20: 5, 10, 15, 20.",
-   "Count the groups: 4.",
+   "Count the groups.",
    "So there are 4 groups. 20 ÷ 5 = 4."
   ],
   "why": "4 × 5 = 20, so 20 birds make 4 groups of 5.",
@@ -386,7 +386,8 @@
    "That is 4 groups.",
    "20 ÷ 5 = 4."
   ],
-  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+  "answer": "There are 4 groups. 20 ÷ 5 = 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[20, "r"]]], ["t", "20 birds", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["cu", [[15, "r"]], {"per": 5}], {"gap": 40}]]}, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["5", "10", "15", "20"]}]]}, [{"k": "gk", "p": [["grp", 4, 5, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["1", "2", "3", "4"]}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = {b:4}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: how many pencils each child gets.",
@@ -394,7 +395,7 @@
    "We know: 40 pencils. 5 children share them.",
    "Shared, so we deal onto 5 children.",
    "Deal 1 pencil to each child, round and round.",
-   "Stop at 40. Count 1 child: 8.",
+   "Stop when all 40 are used. Count the pencils of 1 child.",
    "So each child gets 8 pencils. 40 ÷ 5 = 8."
   ],
   "why": "8 × 5 = 40, so 40 shared into 5 is 8.",
@@ -404,6 +405,7 @@
    "Each child gets 8.",
    "40 ÷ 5 = 8."
   ],
-  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8."
+  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8.",
+  "keep": [{"k": "story", "nums": ["40 pencils", "5 children"], "q": "How many pencils does each child get?"}, {"k": "gk", "p": [["grp", 5, 0, {"k": "box", "lab": ["1", "2", "3", "4", "5"]}], ["t", "5 children", "k", 26]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "lab": ["1", "2", "3", "4", "5"]}], ["t", "5 used, 35 left", "k", 26]]}, [{"k": "gk", "p": [["grp", 5, 8, {"k": "box", "lab": ["?", "", "", "", ""]}]]}, {"k": "gk", "p": [["eq", "40 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 5, 8, {"k": "box", "lab": ["8", "8", "8", "8", "8"]}]]}, {"k": "gk", "p": [["eq", "40 ÷ 5 = {b:8}", 36]]}]]
  }
 }

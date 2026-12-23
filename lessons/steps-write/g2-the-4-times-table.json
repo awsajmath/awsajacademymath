@@ -511,5 +511,22 @@
    "8 × 4 = 32."
   ],
   "answer": "8 × 2 = 16 and 8 × 4 = 32."
+ },
+ "exit-0": {
+  "goal": "We find: one × fact and one ÷ fact for 4 rows of 7.",
+  "steps": [
+   "Count the rows: 4. Count in each row: 7.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "28 shared into 4 rows is 7 in each row.",
+   "So 4 × 7 = 28 and 28 ÷ 4 = 7."
+  ],
+  "why": "28 counters make 4 rows of 7.",
+  "say": [
+   "4 rows of 7.",
+   "4 × 7 = 28.",
+   "28 ÷ 4 = 7."
+  ],
+  "answer": "4 × 7 = 28 and 28 ÷ 4 = 7.",
+  "keep": [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "top": "7 in each row", "side": "4"}, {"k": "line", "lo": 0, "hi": 28, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]]}, [{"k": "grp", "n": 4, "each": 7, "names": ["row 1", "row 2", "row 3", "row 4"], "h": 210}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}], [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "h": 210}, {"k": "eq", "rows": ["4 × 7 = 28", "28 ÷ 4 = 7"]}]]
  }
 }

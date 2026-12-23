@@ -77,7 +77,8 @@
    "683 is DCLXXXIII."
   ],
   "answer": "683 = DCLXXXIII.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["hundreds", "tens", "ones"], "rows": [["600", "80", "3"]]}, {"k": "tab", "head": ["600", "80", "3"], "rows": [["500 + 100", "50 + 10 + 10 + 10", "1 + 1 + 1"]]}, {"k": "rom", "grp": [["DC", "600"], ["LXXX", "80"], ["III", "3"]], "key": true}, [{"k": "tab", "head": ["600", "80", "3"], "rows": [["DC", "LXXX", "III"]]}, {"k": "eq", "rows": ["683 = ?"]}], [{"k": "eq", "rows": ["683 = DCLXXXIII"]}, {"k": "rom", "grp": [["DC", "600"], ["LXXX", "80"], ["III", "3"]]}]]
  },
  "exit-1": {
   "goal": "We find: DCX and CDX.",
@@ -95,7 +96,8 @@
    "DCX is 610. CDX is 410."
   ],
   "answer": "DCX = 610. CDX = 410.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["t", "DCX", "k", 26]]}, {"k": "rom", "grp": [["DC", "500 + 100"], ["X", "10"]], "key": true}], [{"k": "gk", "p": [["t", "CDX", "k", 26]]}, {"k": "rom", "grp": [["CD", "?"], ["X", "10"]], "key": true}], [{"k": "gk", "p": [["t", "CDX", "k", 26]]}, {"k": "rom", "grp": [["CD", "500 − 100"], ["X", "10"]], "key": true}], {"k": "tab", "head": ["numeral", "parts", "number"], "rows": [["DCX", "600 + 10", "?"], ["CDX", "400 + 10", "?"]]}, {"k": "tab", "head": ["numeral", "parts", "number"], "rows": [["DCX", "600 + 10", "610"], ["CDX", "400 + 10", "410"]], "hc": [2]}]
  },
  "ido-0": {
   "goal": "We find: DC and CD.",

@@ -232,7 +232,8 @@
    "The area is 72 square feet."
   ],
   "answer": "The area is 72 square feet.",
-  "note": "The answer key is empty. The answer (72 square feet) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (72 square feet) is worked out from the card's numbers.",
+  "keep": [{"k": "arr", "r": 9, "c": 8, "as": "sq", "top": "8 feet", "side": "9 feet"}, [{"k": "arr", "r": 9, "c": 8, "as": "sq", "rcuts": [1, 2, 3, 4, 5, 6, 7, 8], "h": 210}, {"k": "eq", "rows": ["9 × 8 = ?"]}], {"k": "line", "lo": 0, "hi": 72, "step": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"], [48, 56, "+8"], [56, 64, "+8"], [64, 72, "+8"]], "ask": [72]}, [{"k": "arr", "r": 9, "c": 8, "as": "sq", "top": "8 feet", "side": "9 feet", "h": 230}, {"k": "eq", "rows": ["9 × 8 = 72 square feet"]}]]
  },
  "youdo-2": {
   "goal": "We find: the area of the square.",

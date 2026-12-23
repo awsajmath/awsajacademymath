@@ -183,7 +183,8 @@
    "Add 65: 365 dh."
   ],
   "answer": "QR 3 and 65 dh = 365 dh.",
-  "note": "Exit answer key is empty; 365 dh is worked out (QR 3 = 300 dh, + 65)."
+  "note": "Exit answer key is empty; 365 dh is worked out (QR 3 = 300 dh, + 65).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [65, "65 dh", "g"]], "under": [[0, 2, "3 × 100 = 300 dh"]]}]}, [{"k": "bar", "rows": [{"parts": [[300, "300 dh", "b"], [65, "65 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["300 + 65 = 365"]}], [{"k": "bar", "rows": [{"parts": [[300, "300 dh", "b"], [65, "65 dh", "g"]], "top": "365 dh"}], "h": 210}, {"k": "eq", "rows": ["QR 3 and 65 dh = 365 dh"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: 458 dh in riyals and dirhams.",
@@ -199,7 +200,8 @@
    "QR 4 and 58 dh."
   ],
   "answer": "458 dh = QR 4 and 58 dh.",
-  "note": "Exit answer key is empty; QR 4 and 58 dh is worked out."
+  "note": "Exit answer key is empty; QR 4 and 58 dh is worked out.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[400, "400 dh", "b"], [58, "58 dh", "g"]], "top": "458 dh"}]}, {"k": "bar", "rows": [{"parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [58, "58 dh", "g"]], "top": "458 dh", "under": [[0, 3, "400 dh = QR 4"]]}]}, [{"k": "bar", "rows": [{"parts": [[100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [58, "58 dh", "g"]], "top": "458 dh"}], "h": 210}, {"k": "eq", "rows": ["458 dh = QR 4 and 58 dh"], "size": 32}]]
  },
  "youdo-1": {
   "goal": "We find: QR 5 and 40 dh in dirhams.",

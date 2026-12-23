@@ -282,7 +282,8 @@
    "A has more water than B."
   ],
   "answer": "A has more water than B.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 3, 6, 118, 170]]}, {"k": "own", "marks": [["ring", 180, 6, 118, 170]]}, {"k": "own", "marks": [["arrow", 152, 150, 152, 36, "b"], ["line", 12, 34.6, 290, 34.6, "b"], ["line", 128, 152.4, 290, 152.4, "r"]]}, [{"k": "own", "marks": [["ring", 3, 2, 118, 218]], "h": 290}, {"k": "gk", "p": [["opt", [["more", "now"], "less"], {"per": 2}]]}]]
  },
  "youdo-6": {
   "goal": "We decide: is Tariq right that they have the same water?",

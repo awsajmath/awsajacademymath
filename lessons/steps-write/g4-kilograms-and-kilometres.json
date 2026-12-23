@@ -151,7 +151,8 @@
    "5 kg = 5,000 g."
   ],
   "answer": "5 kg = 5,000 g.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 3,000 m = ? km.",
@@ -168,7 +169,8 @@
    "3,000 m = 3 km."
   ],
   "answer": "3,000 m = 3 km.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-2": {
   "goal": "We find: 15 km = ? m.",

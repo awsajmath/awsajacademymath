@@ -15,7 +15,8 @@
    "I circle c."
   ],
   "answer": "It is a scalene triangle.",
-  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide."
+  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}]}, {"k": "bar", "rows": [{"lab": "7 cm", "parts": [[7, "7", "o"]]}, {"lab": "4 cm", "parts": [[4, "4", "g"]]}, {"lab": "5 cm", "parts": [[5, "5", "b"]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}], "h": 200}, {"k": "cards", "items": [["a) equilateral", "3 equal sides"], ["b) isosceles", "2 equal sides"], ["c) scalene", "no equal sides"]], "w": 3}], [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}], "h": 200}, {"k": "cards", "items": [["a) equilateral", "3 equal sides"], ["b) isosceles", "2 equal sides"], ["c) scalene", "no equal sides"]], "w": 3, "now": [2]}]]
  },
  "exit-1": {
   "goal": "We decide: is a shape with 3 sides and one curved side a triangle?",
@@ -32,7 +33,13 @@
    "It is false."
   ],
   "answer": "False: it is not a triangle, because one side is curved.",
-  "note": "The answer key is empty. The answer (False) is taken from the guide."
+  "note": "The answer key is empty. The answer (False) is taken from the guide.",
+  "pic": {
+   "fp": "1te2z9z",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "one curved side", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}, {"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  },
  "ido-0": {
   "goal": "We find: the triangle, and say why the others are not triangles.",

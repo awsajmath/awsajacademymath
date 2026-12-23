@@ -597,5 +597,38 @@
    ]
   },
   "note": "Other right answers: x + x + 6 = 30, 30 = 2x + 6, 30 − 2x = 6."
+ },
+ "exit-0": {
+  "goal": "We find: the equation for the bar model.",
+  "steps": [
+   "Count the b parts: b + b + b + b + b. That is 5 × b.",
+   "The whole bar is 35. The 5 parts make the whole.",
+   "So the equation is 5b = 35."
+  ],
+  "why": "5 equal parts of b are as long as 35.",
+  "say": [
+   "5 parts of b is 5b.",
+   "The whole is 35.",
+   "5b = 35."
+  ],
+  "answer": "5b = 35",
+  "keep": [{"k": "own", "marks": [["ring", 2, 97, 488, 97]]}, [{"k": "own", "marks": [["ring", 2, 1, 488, 97]]}, {"k": "gk", "p": [["eq", "[?] = 35", 38]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:5b} = 35", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the equation for the number story.",
+  "steps": [
+   "Start with m. Multiply by 4, then add 3.",
+   "m × 4 is 4m. Write 4m.",
+   "Then add 3: 4m + 3. The answer in the story is 23.",
+   "So the equation is 4m + 3 = 23."
+  ],
+  "why": "We write each step of the story in order: × 4, then + 3.",
+  "say": [
+   "m times 4 is 4m.",
+   "Add 3.",
+   "4m + 3 = 23."
+  ],
+  "answer": "4m + 3 = 23",
+  "keep": [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["4m"]}, [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "4m + 3 = [?]", 38]]}], [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "{b:4m + 3 = 23}", 38]]}]]
  }
 }

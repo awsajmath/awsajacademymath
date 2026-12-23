@@ -483,5 +483,37 @@
     ["So write the volume (the water now) and the capacity (the full jug).", [{"k": "own", "marks": [["ring", 166, 200.6, 212, 30], ["ring", 166, 35, 212, 30]], "crop": [-56, 0, 510, 474], "h": 260}, {"k": "eq", "rows": ["Volume: ? mL", "Capacity: ? mL"], "size": 28}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: about how much the glass holds.",
+  "steps": [
+   "The carton fills half of the glass: half is 500 mL.",
+   "2 halves make the whole glass: 500 + 500.",
+   "So the glass holds about 1,000 mL."
+  ],
+  "why": "2 halves make a whole, so double 500.",
+  "say": [
+   "Half is 500 mL.",
+   "Double it.",
+   "About 1,000 mL."
+  ],
+  "answer": "About 1,000 mL",
+  "keep": [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "", "w", "d"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "500 + 500 = {b:1,000}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: about how much the bottle holds.",
+  "steps": [
+   "A quarter of the bottle is 150 mL.",
+   "4 quarters make the whole bottle: 4 × 150.",
+   "So the bottle holds about 600 mL."
+  ],
+  "why": "4 quarters make 1 whole, so we multiply 150 by 4.",
+  "say": [
+   "A quarter is 150 mL.",
+   "4 quarters make 1 whole.",
+   "About 600 mL."
+  ],
+  "answer": "About 600 mL",
+  "keep": [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [450, "", "w", "d"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "4 × 150 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"]], "top": "600 mL"}]}, {"k": "gk", "p": [["eq", "4 × 150 = {b:600}", 34]]}]]
  }
 }

@@ -407,5 +407,22 @@
     ["So write the part that stays in each fact.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["70 − 40 = ?", "70 − 30 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 60 + 40 and 600 + 400.",
+  "steps": [
+   "We know 6 + 4 = 10.",
+   "60 is 6 tens and 40 is 4 tens. 6 tens + 4 tens = 10 tens.",
+   "600 is 6 hundreds and 400 is 4 hundreds. 6 hundreds + 4 hundreds = 10 hundreds.",
+   "So 10 tens is 100: 60 + 40 = 100. 10 hundreds is 1,000: 600 + 400 = 1,000."
+  ],
+  "why": "The fact 6 + 4 = 10 works for ones, tens and hundreds.",
+  "say": [
+   "6 + 4 = 10.",
+   "6 tens + 4 tens = 10 tens.",
+   "6 hundreds + 4 hundreds = 10 hundreds."
+  ],
+  "answer": "60 + 40 = 100. 600 + 400 = 1,000.",
+  "keep": [[{"k": "gk", "p": [["tf", 6, 4]]}, {"k": "eq", "rows": ["6 + 4 = 10"]}], [{"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}, {"k": "eq", "rows": ["6 tens + 4 tens = 10 tens"]}], [{"k": "gk", "p": [["b10", 6, 0, 0]]}, {"k": "gk", "p": [["b10", 4, 0, 0]]}, {"k": "gk", "p": [["t", "600 and 400", "k", 30]]}, {"k": "eq", "rows": ["6 hundreds + 4 hundreds = 10 hundreds"], "size": 26}], [{"k": "gk", "p": [["t", "10 tens = 100     10 hundreds = 1,000", "k", 26]]}, {"k": "gk", "p": [["eq", "60 + 40 = {b:100}", 36]]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]]
  }
 }

@@ -594,5 +594,22 @@
     ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M35,156.5 h68 v60 h-68 Z", "b"], ["path", "M185,156.5 h68 v60 h-68 Z", "b"], ["path", "M335,156.5 h68 v60 h-68 Z", "b"]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: what I do before school.",
+  "steps": [
+   "Look at the 2 pictures: wake up and go to bed.",
+   "Think: what do I do before school?",
+   "The sun comes up in the morning. School comes after that.",
+   "So circle wake up. I wake up before school."
+  ],
+  "why": "I wake up in the morning, then I go to school. I go to bed at night, after school.",
+  "say": [
+   "First I wake up.",
+   "Then I go to school.",
+   "I wake up before school."
+  ],
+  "answer": "wake up",
+  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -4, -4, 142, 164]], "h": 220, "crop": [-8, -8, 310, 174]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {}]]}]]
  }
 }

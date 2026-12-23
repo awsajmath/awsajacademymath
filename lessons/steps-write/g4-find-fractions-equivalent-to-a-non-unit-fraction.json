@@ -67,7 +67,8 @@
    "3/4 = 6/8, 4/9 = 20/45."
   ],
   "answer": "3/4 = 6/8 and 4/9 = 20/45",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "4 × 2 = 8,  3 × 2 = 6", 34], ["eq", "3/4 = 6/8", 34]]}, {"k": "gk", "p": [["eq", "3/4 = 6/8", 34], ["eq", "4 × 5 = 20,  9 × 5 = 45", 34], ["eq", "4/9 = 20/45", 34]]}, {"k": "gk", "p": [["eq", "3/4 = {b:6/8}", 34], ["eq", "4/9 = {b:20/45}", 34]]}]
  },
  "ido-0": {
   "goal": "We find: a fraction equal to 2/4, splitting each fourth into 2.",

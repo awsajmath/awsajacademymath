@@ -142,7 +142,8 @@
    "3 bead strings are 3/4 inch long."
   ],
   "answer": "3 bead strings are 3/4 inch long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 144, 132, 32, 46]]}, {"k": "own", "marks": [["ring", 144, 132, 32, 46], ["ring", 144, 44, 32, 80]]}, [{"k": "own", "marks": [["ring", 144, 44, 32, 80], ["t", 160, 30, "3", "b", 22]], "h": 230}, {"k": "gk", "p": [["eq", "{b:3} bead strings", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: how many days there are.",

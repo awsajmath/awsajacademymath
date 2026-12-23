@@ -417,5 +417,20 @@
     ["So is the pear to the right of the ball? Circle.", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: is the apple to the right of the banana?",
+  "steps": [
+   "Find the apple and the banana.",
+   "The apple is on the left. The banana is on the right.",
+   "So circle False. The apple is to the left of the banana."
+  ],
+  "why": "The apple is on the left side.",
+  "say": [
+   "The apple is to the left",
+   "of the banana."
+  ],
+  "answer": "False. The apple is to the left of the banana.",
+  "keep": [{"k": "own", "crop": [0, -34, 248, 188], "marks": [["ring", 4, 8, 104, 142], ["ring", 130, 8, 112, 142]]}, {"k": "own", "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 36], ["t", 186, -16, "right", "b", 36]]}, [{"k": "own", "h": 280, "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 34], ["t", 186, -16, "right", "b", 34]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  }
 }

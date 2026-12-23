@@ -17,7 +17,8 @@
    "and 2 short sides."
   ],
   "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2.",
-  "note": "Answer key is empty; entry follows the guide and You Do 4 (any rectangle with 2 long and 2 short sides)."
+  "note": "Answer key is empty; entry follows the guide and You Do 4 (any rectangle with 2 long and 2 short sides).",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["t", 156, 46, "4 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["t", 290, 110, "2 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"], ["t", 156, 134, "4 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"], ["path", "M64,78 h14 v-14", "g"], ["path", "M248,78 h-14 v-14", "g"], ["path", "M64,142 h14 v14", "g"], ["path", "M248,142 h-14 v14", "g"]]}, {"k": "own", "marks": [["fill", 64, 64, 184, 92, "b"], ["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"]]}]
  },
  "exit-1": {
   "goal": "We find: the name of the shape.",

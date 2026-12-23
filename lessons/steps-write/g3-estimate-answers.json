@@ -223,7 +223,7 @@
   "steps": [
    "607 is between 600 and 700. It rounds to 600.",
    "395 is between 300 and 400. It rounds to 400.",
-   "600 + 400 = 1,000.",
+   "Add: 600 + 400.",
    "So 607 + 395 is about 1,000."
   ],
   "why": "607 rounds to 600 and 395 rounds to 400. 600 + 400 = 1,000.",
@@ -233,7 +233,8 @@
    "The estimate is 1,000."
   ],
   "answer": "607 + 395 is about 1,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 600, "hi": 700, "step": 10, "lab": "ends", "half": 650.0, "pts": [[607, "607", "r"]], "ring": [600]}, {"k": "gk", "p": [["eq", "607 is about 600", 36]]}], [{"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": "ends", "half": 350.0, "pts": [[395, "395", "r"]], "ring": [400]}, {"k": "gk", "p": [["eq", "395 is about 400", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "600 + 400 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "1,000"}]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is the estimate sensible for 1,002?",

@@ -307,7 +307,13 @@
    "That is 70 dh."
   ],
   "answer": "25 dh, 25 dh, 10 dh and 10 dh make 70 dh.",
-  "note": "Exit answer key is empty; any other set that makes 70 dh is right (for example 25 + 25 + 10 + 10)."
+  "note": "Exit answer key is empty; any other set that makes 70 dh is right (for example 25 + 25 + 10 + 10).",
+  "keep": [{"k": "gk", "p": [["mon", ["c50", "c10", "c10"], {}], ["eq", "50 + 10 + 10 = 70 dh", 34]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c10"], {}], ["eq", "25 + 25 + 10 + 10 = ?", 34]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c10"], {}], ["trk", ["25", "50", "60", "70"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c10"], {}], ["eq", "50 + 10 + 10 = 70 dh", 30], ["mon", ["c25", "c25", "c10", "c10"], {}], ["eq", "25 + 25 + 10 + 10 = {b:70} dh", 30]]}],
+  "pic": {
+   "fp": "1h68724",
+   "first": true,
+   "see": []
+  }
  },
  "youdo-1": {
   "goal": "We find: the set worth 20 dh.",

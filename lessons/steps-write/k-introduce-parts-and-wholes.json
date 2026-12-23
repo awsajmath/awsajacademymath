@@ -562,5 +562,22 @@
     ["So circle Yes or No. Write the parts and the whole.", [{"k": "own", "h": 250, "marks": [["t", 62.5, 173.5, "?", "b", 36], ["t", 267.5, 173.5, "?", "b", 36], ["t", 217.5, 269.5, "?", "b", 36]]}, {"k": "gk", "p": [["t", "Can 0 be a part?", "k", 26], ["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the 2 parts and the whole.",
+  "steps": [
+   "Count the birds in the sky: 2. 2 is a part.",
+   "Count the birds in the tree: 4. 4 is a part.",
+   "The whole is all the birds. Start at 4. Count on 2.",
+   "So the parts are 2 and 4. The whole is 6."
+  ],
+  "why": "2 birds in the sky and 4 birds in the tree make 6 birds.",
+  "say": [
+   "2 is a part.",
+   "4 is a part.",
+   "The whole is 6."
+  ],
+  "answer": "The parts are 2 and 4. The whole is 6.",
+  "keep": [{"k": "own", "marks": [["ring", 18, 1, 282, 56], ["t", 56.5, 181, "2", "b", 40]]}, {"k": "own", "marks": [["ring", 18, 62, 282, 58], ["t", 56.5, 181, "2", "b", 40], ["t", 261.5, 181, "4", "b", 40]]}, {"k": "own", "marks": [["ring", 18, 1, 282, 56], ["ring", 18, 62, 282, 58], ["t", 56.5, 181, "2", "b", 40], ["t", 261.5, 181, "4", "b", 40], ["t", 211.5, 277, "?", "o", 40]]}, {"k": "own", "marks": [["t", 56.5, 181, "2", "b", 40], ["t", 261.5, 181, "4", "b", 40], ["t", 211.5, 277, "6", "b", 48]]}]
  }
 }

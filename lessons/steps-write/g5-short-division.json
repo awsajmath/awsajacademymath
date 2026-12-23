@@ -230,8 +230,8 @@
    "Thousands: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
    "Hundreds: 22 ÷ 4 = 5 r 2. Write 5 above. Exchange: 2 small before the next digit.",
    "Tens: 25 ÷ 4 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
-   "Ones: 12 ÷ 4 = 3. Write 3 above.",
-   "So 6,252 ÷ 4 = 1,563."
+   "Ones: now it is 12. Work out 12 ÷ 4.",
+   "So 12 ÷ 4 = 3, and 6,252 ÷ 4 = 1,563."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
@@ -240,7 +240,8 @@
    "6,252 ÷ 4 = 1,563."
   ],
   "answer": "6,252 ÷ 4 = 1,563.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "", "", "", ""], ["4 )", "6", "2", "5", "2"]], "first": true}, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "1", "", "", ""], ["4 )", "6", "²2", "5", "2"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "1", "5", "", ""], ["4 )", "6", "²2", "²5", "2"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "1", "5", "6", ""], ["4 )", "6", "²2", "²5", "¹2"]], "first": true, "hc": [3]}, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "1", "5", "6", "?"], ["4 )", "6", "²2", "²5", "¹2"]], "first": true, "hc": [4]}, [{"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["answer", "1", "5", "6", "3"], ["4 )", "6", "²2", "²5", "¹2"]], "first": true}, {"k": "gk", "p": [["eq", "6,252 ÷ 4 = {b:1,563}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: how many tables are needed for 349 guests.",

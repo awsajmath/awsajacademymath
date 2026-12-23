@@ -151,7 +151,8 @@
    "15 − 4.25 = 10.75."
   ],
   "answer": "15 − 4.25 = 10.75.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 2.99 + 1.4.",

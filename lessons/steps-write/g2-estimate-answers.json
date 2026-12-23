@@ -339,5 +339,22 @@
     ["So add the 2 close hundreds. Write your estimate.", [{"k": "own", "marks": [["ring", 340, 107, 52, 30], ["ring", 442, 107, 52, 30]], "h": 150}, {"k": "eq", "rows": ["200 + 300 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: an estimate for 806 − 291.",
+  "steps": [
+   "806 is between 800 and 900. It is close to 800.",
+   "291 is between 200 and 300. It is close to 300.",
+   "Subtract the close hundreds: 800 − 300.",
+   "So the estimate is 800 − 300 = 500."
+  ],
+  "why": "Hundreds are easy to subtract. The estimate is close to the exact answer.",
+  "say": [
+   "806 is close to 800.",
+   "291 is close to 300.",
+   "800 − 300 = 500."
+  ],
+  "answer": "800 − 300 = 500.",
+  "keep": [[{"k": "line", "lo": 800, "hi": 900, "step": 10, "lab": "ends", "half": 850, "pts": [[806, "806", "r"]]}, {"k": "eq", "rows": ["806 → 800"]}], [{"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": "ends", "half": 250, "pts": [[291, "291", "r"]]}, {"k": "eq", "rows": ["291 → 300"]}], {"k": "eq", "rows": ["806 − 291", "800 − 300 = ?"]}, {"k": "eq", "rows": ["806 − 291", "800 − 300 = 500"]}]
  }
 }

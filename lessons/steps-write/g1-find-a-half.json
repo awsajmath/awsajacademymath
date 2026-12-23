@@ -4,8 +4,7 @@
   "steps": [
    "Count out 16 counters.",
    "Share them into 2 equal groups, 1 at a time.",
-   "Count 1 group: 8.",
-   "Check: 8 and 8 make 16.",
+   "All 16 are shared. The groups are equal. Count 1 group.",
    "So half of 16 is 8."
   ],
   "why": "16 shared into 2 equal groups gives 8 in each group.",
@@ -15,7 +14,8 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 is 8.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 2, 1, {"k": "ring", "lab": ["1", "1"]}], ["cu", [[14, "r"]], {"lab": "14 left to share"}]]}, {"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["?", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["8", "8"]}]]}, {"k": "gk", "p": [["eq", "1/2 of 16 = {b:8}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: the number when half of it is 6.",

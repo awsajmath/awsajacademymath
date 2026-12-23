@@ -74,7 +74,8 @@
    "100 ÷ 5 = 20."
   ],
   "answer": "Each interval is 20.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 28, 114, 36, 44], ["ring", 392, 114, 68, 44], ["t", 84.0, 50, "1", "o", 30], ["t", 160.0, 50, "2", "o", 30], ["t", 236.0, 50, "3", "o", 30], ["t", 312.0, 50, "4", "o", 30], ["t", 388.0, 50, "5", "o", 30]]}, {"k": "line", "lo": 0, "hi": 100, "step": 20, "lab": "ends", "jumps": [[0, 20, "?"], [20, 40, "?"], [40, 60, "?"], [60, 80, "?"], [80, 100, "?"]]}, [{"k": "line", "lo": 0, "hi": 100, "step": 20, "jumps": [[0, 20, "20"], [20, 40, "20"], [40, 60, "20"], [60, 80, "20"], [80, 100, "20"]], "h": 210}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}]]
  },
  "ido-2": {
   "goal": "We find: what each interval is worth.",

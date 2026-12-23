@@ -79,10 +79,10 @@
  "exit-1": {
   "goal": "We find: 82.4 ÷ 4. We know 8.24 ÷ 4 = 2.06.",
   "steps": [
-   "82.4 is 10 times 8.24.",
-   "Every digit moves 1 place to the left.",
-   "The answer is 10 times 2.06: 20.6.",
-   "So 82.4 ÷ 4 = 20.6."
+   "We know 8.24 ÷ 4 = 2.06. We want 82.4 ÷ 4.",
+   "82.4 is 10 times 8.24. Every digit moves 1 place to the left.",
+   "The answer is 10 times bigger too. Work out 2.06 × 10.",
+   "So 2.06 × 10 = 20.6. 82.4 ÷ 4 = 20.6."
   ],
   "why": "10 times bigger number, 10 times bigger answer. Check: 20.6 × 4 = 82.4.",
   "say": [
@@ -90,7 +90,8 @@
    "82.4 ÷ 4 = 20.6."
   ],
   "answer": "82.4 ÷ 4 = 20.6, because 82.4 is 10 times 8.24.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "8.24 ÷ 4 = 2.06", 46], ["eq", "82.4 ÷ 4 = [?]", 46]]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", "8.24"], ["× 10", "82.4"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "??.?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2.06 × 10 = [?]", 38]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "20.6"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "82.4 ÷ 4 = {b:20.6}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 2.4 ÷ 2 and 0.24 ÷ 2. We know 24 ÷ 2 = 12.",
@@ -267,8 +268,8 @@
    "Ones: 7 ÷ 3 = 2 r 1. Exchange the 1 one left for 10 tenths.",
    "Tenths: 10 + 3 = 13. 13 ÷ 3 = 4 r 1.",
    "Exchange the 1 tenth left for 10 hundredths: 10 + 2 = 12 hundredths.",
-   "Hundredths: 12 ÷ 3 = 4.",
-   "So 7.32 ÷ 3 = 2.44."
+   "Hundredths: work out 12 ÷ 3.",
+   "So 12 ÷ 3 = 4 hundredths. 7.32 ÷ 3 = 2.44."
   ],
   "why": "We share each place in turn, and what is left becomes 10 of the next place.",
   "say": [
@@ -277,7 +278,8 @@
    "7.32 ÷ 3 = 2.44."
   ],
   "answer": "7.32 ÷ 3 = 2.44.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 102, 10, 42, 88]]}, {"k": "own", "marks": [["t", 77, 31, "2", "b", 76], ["t", 153, 68, "1", "r", 46]]}, {"k": "own", "marks": [["t", 77, 31, "2", "b", 76], ["t", 153, 68, "1", "r", 46], ["t", 169, 31, "4", "b", 76]]}, {"k": "own", "marks": [["t", 77, 31, "2", "b", 76], ["t", 153, 68, "1", "r", 46], ["t", 169, 31, "4", "b", 76], ["t", 199, 68, "1", "r", 46]]}, {"k": "own", "marks": [["t", 77, 31, "2", "b", 76], ["t", 153, 68, "1", "r", 46], ["t", 169, 31, "4", "b", 76], ["t", 199, 68, "1", "r", 46], ["t", 215, 31, "?", "o", 76]]}, {"k": "own", "marks": [["t", 77, 31, "2", "b", 76], ["t", 153, 68, "1", "r", 46], ["t", 169, 31, "4", "b", 76], ["t", 199, 68, "1", "r", 46], ["t", 215, 31, "4", "b", 76]]}]
  },
  "ido-1": {
   "goal": "We find: how long each piece is.",

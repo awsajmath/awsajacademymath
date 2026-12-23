@@ -260,7 +260,8 @@
    "300 + 20 + 5."
   ],
   "answer": "325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["325"]}, [{"k": "gk", "p": [["b10", 3, 2, 5]]}, {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"]]}], {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"], ["300", "20", "5"]], "hr": [1]}, [{"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"], ["300", "20", "5"]]}, {"k": "gk", "p": [["eq", "325 = {b:300} + {b:20} + {b:5}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: 359 in expanded form and in words.",

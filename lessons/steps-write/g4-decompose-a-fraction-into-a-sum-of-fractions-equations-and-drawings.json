@@ -48,9 +48,9 @@
   "goal": "We find: 2 different sums that make 4/6.",
   "steps": [
    "Draw a bar in 6 equal parts. Shade 4 parts.",
-   "Color them in 2 colors: 1 part and 3 parts.",
-   "Color them a different way: 2 parts and 2 parts.",
-   "So 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 2/6."
+   "Color the 4 parts in 2 colors: 1 part and 3 parts.",
+   "Draw the bar again. Color the 4 parts in 3 colors: 2 parts, 1 part and 1 part.",
+   "So 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 1/6 + 1/6."
   ],
   "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
   "say": [
@@ -58,8 +58,9 @@
    "The denominator stays 6.",
    "More than 1 way is right."
   ],
-  "answer": "For example 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 2/6 (other sums of sixths that make 4/6 are also right)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "For example 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 1/6 + 1/6 (other sums of sixths that make 4/6 are also right)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = 1/6 + 3/6", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "r"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = 1/6 + 3/6", 34], ["eq", "4/6 = 2/6 + 1/6 + 1/6", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "r"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = {b:1/6} + {b:3/6}", 34], ["eq", "4/6 = {b:2/6} + {b:1/6} + {b:1/6}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: 2 different sums that make 3/8.",

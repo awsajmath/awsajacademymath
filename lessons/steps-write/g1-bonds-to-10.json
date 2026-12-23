@@ -437,7 +437,8 @@
    "3 and 7 make 10.",
    "6 and 4 make 10."
   ],
-  "answer": "The missing numbers are 7 and 6."
+  "answer": "The missing numbers are 7 and 6.",
+  "keep": [{"k": "gk", "p": [["tf", 3, 7], ["eq", "3 + {b:7} = 10", 36]]}, {"k": "gk", "p": [["tf", 6, 4], ["eq", "10 = {b:6} + 4", 36]]}, {"k": "gk", "p": [["row", ["col", ["tf", 3, 7], ["eq", "3 + {b:7} = 10", 36]], ["col", ["tf", 6, 4], ["eq", "10 = {b:6} + 4", 36]], {"gap": 40}]]}]
  },
  "exit-1": {
   "goal": "We find: 2 + 8 = ? and 10 − 6 = ?",

@@ -140,7 +140,8 @@
    "6 faces, 12 edges, 8 vertices."
   ],
   "answer": "6 faces, 12 edges, 8 vertices.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "o"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "o"], ["t", 119, 47, "top", "k", 23], ["t", 119, 127, "bottom", "k", 23]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["2 + 4", "faces"]]}], [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "r"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "g"], ["line", 62.1, 14, 62.1, 94, "o"], ["line", 224, 46.2, 224, 126.2, "o"], ["line", 175.9, 80.1, 175.9, 160.1, "o"], ["line", 14, 47.9, 14, 127.9, "o"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4 + 4", "edges"]]}], [{"k": "own", "marks": [["dot", 62.1, 14, "r"], ["dot", 224, 46.2, "r"], ["dot", 175.9, 80.1, "r"], ["dot", 14, 47.9, "r"], ["dot", 62.1, 94, "g"], ["dot", 224, 126.2, "g"], ["dot", 175.9, 160.1, "g"], ["dot", 14, 127.9, "g"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4", "vertices"]]}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "?"], ["edges", "4 + 4 + 4", "?"], ["vertices", "4 + 4", "?"]], "first": true}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "6"], ["edges", "4 + 4 + 4", "12"], ["vertices", "4 + 4", "8"]], "first": true}]]
  },
  "youdo-7": {
   "goal": "We find: the shape that fits every clue.",

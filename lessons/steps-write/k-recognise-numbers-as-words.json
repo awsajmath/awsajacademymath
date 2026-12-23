@@ -607,5 +607,21 @@
     5
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the numerals for eight and three.",
+  "steps": [
+   "Read each word: eight, three.",
+   "Draw dots for each word. Say the numbers as you draw.",
+   "So eight is 8 and three is 3. Write 8 and 3."
+  ],
+  "why": "A word and a numeral can show the same number.",
+  "say": [
+   "I read the word.",
+   "I count the dots.",
+   "Eight is 8. Three is 3."
+  ],
+  "answer": "eight 8, three 3",
+  "keep": [{"k": "gk", "p": [["tbl", [["eight", "?"], ["three", "?"]]]]}, {"k": "gk", "p": [["row", ["t", "eight", "k", 28], ["cu", [[8, "r"]], {"per": 11}], {"gap": 16}], ["row", ["t", "three", "k", 28], ["cu", [[3, "b"]], {"per": 11}], {"gap": 16}]]}, {"k": "gk", "p": [["tbl", [["eight", "8"], ["three", "3"]]]]}]
  }
 }

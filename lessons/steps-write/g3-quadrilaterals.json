@@ -15,7 +15,8 @@
    "I circle A and C."
   ],
   "answer": "I circle A and C.",
-  "note": "The answer key is empty. The answer (A and C) is taken from the guide, which does not say what the other shapes are, so the steps test them together."
+  "note": "The answer key is empty. The answer (A and C) is taken from the guide, which does not say what the other shapes are, so the steps test them together.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We decide: the name of a shape with 4 equal sides and no right angles.",
@@ -32,7 +33,13 @@
    "I circle b, rhombus."
   ],
   "answer": "The shape is a rhombus.",
-  "note": "The answer key is empty. The answer (b, rhombus) is taken from the guide."
+  "note": "The answer key is empty. The answer (b, rhombus) is taken from the guide.",
+  "pic": {
+   "fp": "16o4x61",
+   "first": true,
+   "see": []
+  },
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", "c) rectangle"], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], ["b) rhombus", "now"], ["c) rectangle", "dim"]], {"per": 4}]]}]]
  },
  "ido-0": {
   "goal": "We decide: is each shape a quadrilateral?",

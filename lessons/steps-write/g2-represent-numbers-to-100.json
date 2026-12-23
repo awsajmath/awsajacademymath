@@ -516,5 +516,22 @@
     ["So write how many tens. Then write how many groups of 100.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? tens = ? group of 100"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how to draw 52 with lines and dots.",
+  "steps": [
+   "52 has 5 tens and 2 ones.",
+   "Draw 1 line for each ten: 5 lines.",
+   "Draw 1 dot for each one: 2 dots.",
+   "So 52 is 5 tens and 2 ones. Write 5 and 2."
+  ],
+  "why": "Each line is 10 and each dot is 1. 50 + 2 = 52.",
+  "say": [
+   "5 lines for 5 tens.",
+   "2 dots for 2 ones.",
+   "52 is 5 tens and 2 ones."
+  ],
+  "answer": "5 lines and 2 dots. 5 tens and 2 ones.",
+  "keep": [{"k": "pv", "cols": "T O", "rows": [["", "52"]]}, {"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"]]}, {"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"], ["dot", 330, 95, "r"], ["dot", 375, 95, "r"]]}, [{"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"], ["dot", 330, 95, "r"], ["dot", 375, 95, "r"]]}, {"k": "gk", "p": [["eq", "52 = {b:5} tens and {r:2} ones", 34]]}]]
  }
 }

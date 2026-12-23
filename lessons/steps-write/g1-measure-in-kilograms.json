@@ -45,7 +45,8 @@
    "The mass is 6 kg."
   ],
   "answer": "6 kg",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 140, 154, 118, 60]]}, {"k": "own", "marks": [["ring", 198.2, 168.1, 40, 40]]}, [{"k": "own", "marks": [["ring", 198.2, 168.1, 40, 40]], "h": 280}, {"k": "gk", "p": [["eq", "{b:6} kg", 38]]}]]
  },
  "ido-1": {
   "goal": "We find: the mass on the scale.",

@@ -494,5 +494,39 @@
     ["So circle True or False for each sentence.", {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["London is warmer than Doha in March.", "True   False"], ["Doha is 35 °C in June.", "True   False"], ["Both lines go up every month.", "True   False"]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how much the heart rate falls.",
+  "steps": [
+   "Read the 2 heart rates: 100 at minute 8 and 95 at minute 9.",
+   "Mark 100 and 95 on a number line. 95 is less, so the heart rate falls.",
+   "Subtract to find how much it falls: 100 − 95.",
+   "So 100 − 95 = 5. The heart rate falls by 5."
+  ],
+  "why": "The difference between the 2 numbers tells how much it falls.",
+  "say": [
+   "100 at minute 8.",
+   "95 at minute 9.",
+   "100 − 95 = 5."
+  ],
+  "answer": "100 − 95 = 5.",
+  "keep": [{"k": "tab", "head": ["minute", "heart rate"], "rows": [["8", "100"], ["9", "95"]]}, {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]]}, [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "?"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "− 5"]]}, {"k": "eq", "rows": ["100 − 95 = 5"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: can we read the exact heart rate at 2 and a half minutes?",
+  "steps": [
+   "Look at the heart rate graph. There is a point at each full minute.",
+   "Find the points at 2 minutes and at 3 minutes.",
+   "2 and a half minutes is between them. There is no point there.",
+   "So circle No. There is no point at 2 and a half minutes. We can only estimate."
+  ],
+  "why": "The line between 2 points only shows about how it changed.",
+  "say": [
+   "There is a point at each minute.",
+   "No point at 2 and a half.",
+   "We can only estimate."
+  ],
+  "answer": "No. There is no point there, so we can only estimate.",
+  "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3]}, [{"k": "line", "lo": 2, "hi": 3, "step": 0.5, "lab": [2, 3], "pts": [[2, "point", "b"], [3, "point", "b"]], "ask": [2.5]}], [{"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3], "h": 230}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
  }
 }

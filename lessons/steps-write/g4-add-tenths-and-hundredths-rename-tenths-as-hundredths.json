@@ -714,5 +714,39 @@
     5
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 5/10 + 9/100.",
+  "steps": [
+   "The square has 100 small squares. Shade 5/10: 5 full columns.",
+   "1 tenth is 10 hundredths, so 5/10 = 50/100.",
+   "Shade 9/100 more in green. Add the numerators: 50 + 9. The denominator stays 100.",
+   "So 5/10 + 9/100 = 59/100."
+  ],
+  "why": "Rename the tenths as hundredths. Then the parts are the same size and we can add.",
+  "say": [
+   "5 tenths is 50 hundredths.",
+   "50 + 9 = 59.",
+   "59 hundredths."
+  ],
+  "answer": "5/10 + 9/100 = 59/100",
+  "keep": [[{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10"]}], [{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10 = 50/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["50/100 + 9/100 = ?/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["5/10 + 9/100 = 59/100"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 2/100 + 6/10.",
+  "steps": [
+   "The square has 100 small squares. Shade 6/10: 6 full columns.",
+   "1 tenth is 10 hundredths, so 6/10 = 60/100.",
+   "Shade 2/100 more in green. Add the numerators: 2 + 60. The denominator stays 100.",
+   "So 2/100 + 6/10 = 62/100."
+  ],
+  "why": "Rename the tenths as hundredths. Then the parts are the same size and we can add.",
+  "say": [
+   "6 tenths is 60 hundredths.",
+   "2 + 60 = 62.",
+   "62 hundredths."
+  ],
+  "answer": "2/100 + 6/10 = 62/100",
+  "keep": [[{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10"]}], [{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10 = 60/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 60/100 = ?/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 6/10 = 62/100"]}]]
  }
 }

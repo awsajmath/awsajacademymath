@@ -490,5 +490,21 @@
     ["So write the ones digit. Circle Yes or No. Say how you know.", [{"k": "own", "h": 140}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the next multiple of 2 after 30, and the one before 30.",
+  "steps": [
+   "Start at 30. Multiples of 2 go up in 2s.",
+   "Next: count on 2 from 30.",
+   "Before: count back 2 from 30.",
+   "So the next multiple is 32. The one before is 28."
+  ],
+  "why": "Multiples of 2 are 2 apart. 30 + 2 = 32 and 30 − 2 = 28.",
+  "say": [
+   "Count on 2: 32.",
+   "Count back 2: 28."
+  ],
+  "answer": "Next: 32. Before: 28.",
+  "keep": [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "ask": [32], "jumps": [[30, 32, "+2"]], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30, 32], "ask": [28], "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "pts": [[30, "start", "r"]]}, [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": 2, "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "ring": [28, 32]}, {"k": "gk", "p": [["eq", "Next: {b:32}   Before: {b:28}", 34]]}]]
  }
 }

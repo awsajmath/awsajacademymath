@@ -594,5 +594,37 @@
     ["So take 5,850 away from 9,000. Write the missing part in the empty box.", [{"k": "own", "marks": [["path", "M129.1,64 H276.8 V120 H129.1 Z", "r"]]}, {"k": "eq", "rows": ["9,000 − 5,850 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: a subtraction that checks 1,346 + 2,518 = 3,864.",
+  "steps": [
+   "The whole is 3,864. The parts are 1,346 and 2,518.",
+   "Take one part away from the whole: 3,864 − 1,346.",
+   "So 3,864 − 1,346 = 2,518. It gives the other part."
+  ],
+  "why": "Subtraction undoes addition: whole − part = the other part.",
+  "say": [
+   "The whole is 3,864.",
+   "Take away a part.",
+   "3,864 − 1,346 = 2,518."
+  ],
+  "answer": "3,864 − 1,346 = 2,518",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1346, "1,346", "b"], [2518, "2,518", "g"]], "top": "3,864"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1346, "1,346", "b", "x"], [2518, "?", "g"]], "top": "3,864"}]}, {"k": "gk", "p": [["eq", "3,864 − 1,346 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1346, "1,346", "b", "x"], [2518, "2,518", "g"]], "top": "3,864"}]}, {"k": "gk", "p": [["eq", "3,864 − 1,346 = {b:2,518}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 15,000. One part is 4,265.",
+   "Missing part = whole − part: 15,000 − 4,265.",
+   "So the missing part is 10,735."
+  ],
+  "why": "Whole − part = the other part. Check: 4,265 + 10,735 = 15,000.",
+  "say": [
+   "The whole is 15,000.",
+   "Take away the part.",
+   "The missing part is 10,735."
+  ],
+  "answer": "10,735",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "?", "g"]], "top": "15,000"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "?", "g"]], "top": "15,000"}]}, {"k": "col", "op": "−", "rows": ["15,000", "4,265"], "ans": "?"}], [{"k": "bar", "rows": [{"lab": "", "parts": [[4265, "4,265", "b"], [10735, "10,735", "g"]], "top": "15,000"}]}, {"k": "gk", "p": [["eq", "15,000 − 4,265 = {b:10,735}", 34]]}]]
  }
 }

@@ -4,8 +4,7 @@
   "steps": [
    "Count out 16 counters.",
    "Share them onto 4 plates, 1 at a time.",
-   "Count 1 plate: 4.",
-   "Check: 4, 8, 12, 16.",
+   "All 16 are shared. The groups are equal. Count 1 plate.",
    "So a fourth (quarter) of 16 is 4."
   ],
   "why": "16 shared into 4 equal groups gives 4 in each, and 1 group is a fourth.",
@@ -15,7 +14,8 @@
    "A fourth of 16 is 4."
   ],
   "answer": "A fourth of 16 is 4.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "lab": ["1", "1", "1", "1"]}], ["cu", [[12, "r"]], {"lab": "12 left to share"}]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["?", "?", "?", "?"]}]]}, [{"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["4", "4", "4", "4"]}]]}, {"k": "gk", "p": [["eq", "1/4 of 16 = {b:4}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: the number when a fourth of it is 3.",

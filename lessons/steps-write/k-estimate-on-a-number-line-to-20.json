@@ -297,7 +297,8 @@
    "Just before halfway."
   ],
   "answer": "Arrow A shows 14.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["ring", 312, 134, 56, 38]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["arrow", 338, 122, 281, 122, "r"], ["t", 294, 150, "−1", "r", 24]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30]], "crop": [0, 0, 680, 176]}, [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30], ["ring", 252, 14, 54, 86]], "crop": [0, 0, 680, 176]}, {"k": "gk", "p": [["opt", [["A", "now"], "B"], {"per": 2}]]}]]
  },
  "youdo-1": {
   "goal": "We decide: is 12 closer to 10 or 20?",

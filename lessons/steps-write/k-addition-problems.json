@@ -79,7 +79,8 @@
    "They have 8 stickers in total."
   ],
   "answer": "5 + 3 = 8 stickers.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": []}, {"k": "story", "nums": ["5 stickers", "3 stickers"], "q": "How many in total?"}, [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "y"], [3, "3", "r"]], "top": "?"}]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "y"], [3, "3", "r"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "5 + 3 = [?]", 38]]}], [{"k": "own", "marks": [], "h": 130}, {"k": "gk", "p": [["nl", 0, 10, 1, {"m": {"5": "r", "8": "?"}, "j": [[5, 6, "+1", 1], [6, 7, "+1", 1], [7, 8, "+1", 1]]}]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "y"], [3, "3", "r"]], "top": "8"}]}, {"k": "gk", "p": [["eq", "5 + 3 = {b:8}", 38], ["t", "8 stickers in total", "b", 30]]}]]
  },
  "exit-1": {
   "goal": "We find: how many children are on the bus now.",

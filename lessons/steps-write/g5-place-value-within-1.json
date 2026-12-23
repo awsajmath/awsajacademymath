@@ -227,7 +227,8 @@
    "The number is 0.463."
   ],
   "answer": "The number is 0.463.",
-  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (4 tenths, 6 hundredths, 3 thousandths, as the card's teaching point says)."
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (4 tenths, 6 hundredths, 3 thousandths, as the card's teaching point says).",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths"], "rows": [["?", "4", "6", "3"]], "hc": [1, 2, 3]}], [{"k": "own", "h": 150}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths"], "rows": [["0", "4", "6", "3"]], "hc": [0]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "0 . 4 6 3", 44]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "the number is {b:0.463}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 0.573 split by place value.",

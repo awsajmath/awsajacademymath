@@ -75,23 +75,24 @@
    "The total is QR 9."
   ],
   "answer": "QR 9",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [[{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "?"}]]}], {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "?"}], ["nl", 4, 10, 1, {"j": [[5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]], "m": {"5": "b", "9": "?"}, "l": [4, 5, 6, 7, 8, 10]}]]}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "QR 9"}], ["eq", "QR 4 + QR 5 = {b:QR 9}", 36]]}]
  },
  "exit-1": {
   "goal": "We find: 30 dh − 22 dh = ?",
   "steps": [
-   "Draw a number line from 22 dh to 30 dh.",
-   "Jump from 22 dh to 30 dh. Count on: 23, 24, 25, 26, 27, 28, 29, 30.",
-   "So the jump is 8 dh. 30 − 22 = 8. Omar has 8 dh more."
+   "Find 30 on the number line.",
+   "Jump back 20 to 10.",
+   "So jump back 2 more to 8. 30 − 22 = 8. Omar has 8 dh more."
   ],
-  "why": "The difference is the gap from the smaller amount up to the bigger one.",
+  "why": "22 is 20 and 2. Jump back 20, then 2.",
   "say": [
-   "Start at 22 dh.",
-   "Count up to 30 dh.",
-   "Omar has 8 dh more."
+   "Jump back 20.",
+   "Jump back 2 more."
   ],
   "answer": "8 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 10, 20, 30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[30, 10, "−20"]], "ring": [10]}, [{"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 8, 10, 20, 30], "jumps": [[30, 10, "−20"], [10, 8, "−2"]], "ring": [8]}, {"k": "gk", "p": [["eq", "30 dh − 22 dh = {b:8 dh}", 36]]}]]
  },
  "pre-1": {
   "goal": "We find: how much money QR 5 and QR 2 make.",

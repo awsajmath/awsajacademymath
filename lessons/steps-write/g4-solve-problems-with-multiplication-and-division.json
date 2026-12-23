@@ -482,5 +482,23 @@
     ["So write why Amir is wrong. Write how many cards each person gets.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "?", "o"], [15, "?", "g"], [15, "?", "g"], [15, "?", "g"]], "under": [[0, 0, "Amir"], [1, 1, "friend 1"], [2, 2, "friend 2"], [3, 3, "friend 3"]]}]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the number of tables and the empty seats on the last table.",
+  "steps": [
+   "259 people sit at tables of 8. Find 259 ÷ 8.",
+   "32 × 8 = 256. 259 − 256 = 3. There are 32 full tables and 3 people left.",
+   "The 3 people left need 1 more table.",
+   "The last table has 8 seats and 3 people. Find the empty seats: 8 − 3.",
+   "So 259 ÷ 8 = 32 r 3. 33 tables are needed. 5 seats are empty."
+  ],
+  "why": "The 3 people left need a table too, so we add 1 table.",
+  "say": [
+   "259 ÷ 8 = 32 r 3.",
+   "3 people need 1 more table.",
+   "33 tables. 5 empty seats."
+  ],
+  "answer": "259 ÷ 8 = 32 r 3. Tables: 33. Empty seats: 5.",
+  "keep": [{"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}, {"k": "eq", "rows": ["32 × 8 = 256", "259 − 256 = 3", "259 ÷ 8 = 32 r 3"]}, [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 3 people", "32 tables + 1 table = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 8 seats, 3 people", "8 − 3 = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["259 ÷ 8 = 32 r 3", "32 + 1 = 33 tables", "8 − 3 = 5 empty seats"]}]]
  }
 }

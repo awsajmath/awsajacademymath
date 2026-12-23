@@ -339,7 +339,8 @@
    "Go to the nearer one."
   ],
   "answer": "6.4 rounds to 6, 6.85 rounds to 7.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [-1, -1, {"k": "tab", "rows": [["6.4", "6"], ["6.85", "7"]], "head": ["number", "rounds to"], "hc": [1]}]
  },
  "exit-1": {
   "goal": "We find: 5.38 rounded to the nearest whole number.",
@@ -357,7 +358,8 @@
    "5.38 rounds to 5."
   ],
   "answer": "5.38 rounds to 5. It is less than 5.5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 6], "pts": [[5.38, "5.38", "o"]]}, {"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5}, [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "h": 210}, {"k": "eq", "rows": ["5.38 < 5.5"]}], {"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "jumps": [[5.38, 5, ""]]}, [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "jumps": [[5.38, 5, ""]], "ring": [5], "h": 210}, {"k": "eq", "rows": ["5.38 rounds to 5", "5.38 < 5.5"]}]]
  },
  "youdo-8": {
   "goal": "We find: 6.3 rounded to the nearest whole number.",

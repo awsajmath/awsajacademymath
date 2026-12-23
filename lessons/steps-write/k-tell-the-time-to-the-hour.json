@@ -180,7 +180,8 @@
    "It is 2 o’clock."
   ],
   "answer": "The time is 2 o’clock.",
-  "note": "Exit key is empty on the card; the time 2:00 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 2:00 is read from the card’s clock.",
+  "keep": [{"k": "own", "marks": [["ring", 84, 18, 32, 32]], "crop": [0, 0, 200, 200]}, {"k": "own", "marks": [["ring", 141, 51, 32, 32]], "crop": [0, 0, 200, 200]}, [{"k": "own", "crop": [0, 0, 200, 200], "h": 210}, {"k": "gk", "p": [["t", "2 o’clock", "b", 34]]}]]
  },
  "youdo-2": {
   "goal": "We decide: which time the clock shows.",

@@ -191,7 +191,8 @@
    "7 thousands is 7,000."
   ],
   "answer": "The 7 is worth 7,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = ?"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = 7,000"]}]]
  },
  "youdo-4": {
   "goal": "We find: the value of the 6 in 6,215.",

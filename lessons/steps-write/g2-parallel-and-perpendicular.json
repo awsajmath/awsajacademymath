@@ -16,7 +16,8 @@
    "B is perpendicular."
   ],
   "answer": "A is parallel, and B is perpendicular.",
-  "note": "Answer key is empty; entry follows the guide (A parallel, B perpendicular)."
+  "note": "Answer key is empty; entry follows the guide (A parallel, B perpendicular).",
+  "keep": [{"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40], ["path", "M319,75 L355.372,54 L376.372,90.372 L340,111.372 Z", "b"]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["line", 47, 100.5, 87.3, 132.1, "o"], ["line", 107.3, 23.5, 147.6, 55, "o"], ["t", 95, 222, "parallel", "k", 40], ["path", "M319,75 L355.372,54 L376.372,90.372 L340,111.372 Z", "b"], ["t", 319, 222, "perpendicular", "k", 40]], "crop": [4, 2, 408, 240]}, {"k": "own", "marks": [["t", 95, 222, "parallel", "b", 40], ["t", 319, 222, "perpendicular", "b", 40]], "crop": [4, 2, 408, 240]}]
  },
  "exit-1": {
   "goal": "We find: 2 parallel lines and 2 perpendicular lines.",

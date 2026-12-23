@@ -44,7 +44,8 @@
    "4 + 2 = 6."
   ],
   "answer": "The net of a cube has 6 squares.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grid", 4, 3, {"f": []}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "eq", "rows": ["4 + 2 = ?"]}], [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "gk", "p": [["eq", "4 + 2 = {b:6} squares", 36]]}]]
  },
  "pre-0": {
   "goal": "We find: how many faces a cube has.",
@@ -596,5 +597,21 @@
     ["So circle the shape that uses all 5 faces.", [{"k": "own", "marks": [], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: the 3D shape with 4 rectangles and 2 squares.",
+  "steps": [
+   "Count the faces: 4 + 2 = 6 faces.",
+   "A cube has 6 squares. A triangular prism has triangles. Neither fits.",
+   "So circle cuboid. 4 rectangles and 2 squares fold into a cuboid."
+  ],
+  "why": "A cuboid has 6 faces. They can be 4 rectangles and 2 squares.",
+  "say": [
+   "6 faces.",
+   "Not all squares, no triangles.",
+   "A cuboid."
+  ],
+  "answer": "b) cuboid",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "eq", "rows": ["4 + 2 = 6 faces"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "dim": [0, 2]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "now": [1]}]]
  }
 }

@@ -136,7 +136,8 @@
    "higher water is more volume."
   ],
   "answer": "A < B.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M14,10 L14,114 L174,114 L174,10", "g"], ["path", "M234,10 L234,114 L394,114 L394,10", "g"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "own", "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"], ["t", 96, 60, "less", "b", 30], ["t", 316, 75, "more", "b", 30]]}, [{"k": "own", "h": 220, "marks": [["line", 16, 84.6, 172, 84.6, "r"], ["line", 236, 35.6, 392, 35.6, "r"]]}, {"k": "gk", "p": [["eq", "A {b:<} B", 44]]}]]
  },
  "youdo-1": {
   "goal": "We decide: which glass has more juice?",

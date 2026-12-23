@@ -137,7 +137,8 @@
    "4 squares."
   ],
   "answer": "4 squares",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"]]}, [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"], ["?", "8"]]}, {"k": "eq", "rows": ["2 × ? = 8"], "size": 36}], [{"k": "tab", "head": ["squares", "cm"], "rows": [["1", "2"], ["4", "8"]], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "c": "b", "sides": ["4 squares = 8 cm", "", "", ""]}], "h": 210}]]
  },
  "youdo-0": {
   "goal": "We find: the squares for a 10 cm line.",
@@ -527,5 +528,22 @@
     ["So circle all the shapes with the same × for both sides.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is B a scale drawing of A?",
+  "steps": [
+   "Count the squares. A is 2 wide and 2 tall. B is 2 wide and 4 tall.",
+   "Put the widths and heights in a table.",
+   "The width is × 1, but the height is × 2. Only the height changed.",
+   "So circle No. A scale drawing changes every side in the same way."
+  ],
+  "why": "In a scale drawing every side changes by the same number of times. Here only the height changed.",
+  "say": [
+   "Count the sides of A and B.",
+   "Only the height changed.",
+   "No."
+  ],
+  "answer": "No. The width stays 2, but the height is × 2.",
+  "keep": [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]]}, [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "tab", "head": ["", "A", "B"], "rows": [["width", "2", "2"], ["height", "2", "4"]], "first": true, "side": []}], [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "eq", "rows": ["width: 2 × 1 = 2", "height: 2 × 2 = 4"], "size": 32}], [{"k": "own", "marks": [["t", 92, 156, "2", "r", 30], ["t", 30, 92, "2", "r", 30], ["t", 268, 246, "2", "r", 30], ["t", 336, 136, "4", "r", 30]], "h": 300}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  }
 }

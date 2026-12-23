@@ -484,5 +484,22 @@
     ["So choose 2 pairs. Draw the 2 rectangles. Count the squares in each one.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: 2 different rectangles with an area of 12 cm².",
+  "steps": [
+   "Area = length × width. Find 2 numbers that multiply to make 12.",
+   "Use factor pairs of 12: 4 × 3 and 6 × 2.",
+   "Draw the first one: 4 squares long and 3 squares wide. It has 12 squares.",
+   "So draw 4 cm by 3 cm and 6 cm by 2 cm. Both have an area of 12 cm²."
+  ],
+  "why": "4 × 3 and 6 × 2 both make 12 squares.",
+  "say": [
+   "Factor pairs of 12.",
+   "4 by 3 and 6 by 2.",
+   "12 squares in each."
+  ],
+  "answer": "For example: 4 cm by 3 cm and 6 cm by 2 cm.",
+  "keep": [[{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["? × ? = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}]}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}, {"p": [[7, 1], [13, 1], [13, 3], [7, 3]], "c": "g", "t": "6 by 2"}]}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}]]
  }
 }

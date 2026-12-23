@@ -105,7 +105,8 @@
    "3 cm and 5 mm."
   ],
   "answer": "The straw is 3 cm and 5 mm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "marks": [["ring", 44, 50, 64, 34]], "crop": [-3, -26, 382, 146]}, {"k": "gk", "p": [["t", "1 cm = 10 mm", "k", 30]]}], {"k": "own", "marks": [["ring", 33, 84, 26, 32], ["dot", 46, 23, "r"]], "crop": [-3, -26, 382, 146]}, {"k": "own", "marks": [["ring", 213, 84, 26, 32], ["line", 226, 54, 226, 83, "r"]], "crop": [-3, -26, 382, 146]}, {"k": "own", "marks": [["ring", 215, 84, 22, 32], ["line", 232, 54, 232, 67, "r"], ["line", 238, 54, 238, 67, "r"], ["line", 244, 54, 244, 67, "r"], ["line", 250, 54, 250, 67, "r"], ["line", 256, 54, 256, 67, "r"], ["t", 232, 75, "1", "r", 25], ["t", 238, 75, "2", "r", 25], ["t", 244, 75, "3", "r", 25], ["t", 250, 75, "4", "r", 25], ["t", 258, 84, "?", "r", 25]], "crop": [206, 30, 72, 82]}, [{"k": "own", "marks": [["path", "M46,10 Q136,-22 226,10", "b"], ["path", "M226,10 Q241,-14 256,10", "b"], ["t", 136, -14, "3 cm", "b", 33], ["t", 248, -14, "5 mm", "b", 33]], "crop": [-3, -30, 382, 150]}, {"k": "gk", "p": [["eq", "{b:3 cm and 5 mm}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the eraser is.",

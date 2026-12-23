@@ -30,7 +30,8 @@
    "It is a square."
   ],
   "answer": "It has 4 sides. It is a square.",
-  "note": "Answer key is empty; used the guide's 'This shows 4 sides, square'."
+  "note": "Answer key is empty; used the guide's 'This shows 4 sides, square'.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["t", 122, 38, "1", "r", 20]]}, {"k": "own", "marks": [["line", 78, 18, 138, 78, "r"], ["line", 138, 78, 78, 138, "r"], ["line", 78, 138, 18, 78, "r"], ["line", 18, 78, 78, 18, "r"], ["t", 122, 38, "1", "r", 20], ["t", 122, 120, "2", "r", 20], ["t", 34, 120, "3", "r", 20], ["t", 34, 38, "4", "r", 20]]}, {"k": "own", "marks": [["line", 102, 54, 114, 42, "b"], ["line", 102, 102, 114, 114, "b"], ["line", 42, 114, 54, 102, "b"], ["line", 42, 42, 54, 54, "b"], ["t", 78, 78, "same", "b", 20]]}, [{"k": "own", "marks": [["t", 122, 38, "1", "r", 20], ["t", 122, 120, "2", "r", 20], ["t", 34, 120, "3", "r", 20], ["t", 34, 38, "4", "r", 20]], "h": 190}, {"k": "gk", "p": [["eq", "{b:4} sides", 32], ["opt", [["square", "now"], ["triangle", "dim"]]]]}]]
  },
  "exit-1": {
   "goal": "We find: which shapes are triangles.",

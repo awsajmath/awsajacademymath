@@ -253,7 +253,8 @@
    "Half a liter is more."
   ],
   "answer": "Half a liter is more, because half a liter is 500 mL.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L = 1,000 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}]}, [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "pv", "cols": "H T O", "rows": [["half a liter", "500"], ["400 mL", "400"]], "hl": ["H"]}], [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "gk", "p": [["opt", [["half a liter", "now"], "400 mL"], {"per": 4}]]}, {"k": "eq", "rows": ["half a liter = 500 mL"]}]]
  },
  "youdo-2": {
   "goal": "We find: the capacity of the jug.",

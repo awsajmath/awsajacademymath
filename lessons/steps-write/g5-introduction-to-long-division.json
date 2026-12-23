@@ -813,5 +813,23 @@
   ],
   "answer": "6,480 ÷ 18 = 360.",
   "keep": [{"k": "eq", "rows": ["17 groups of 360 = 6,120", "? groups of 360 = 6,480"], "size": 30}, {"k": "bar", "rows": [{"parts": [[6120, "6,120", "r"], [1500, "360", "b"]], "top": "6,480"}]}, [{"k": "bar", "rows": [{"parts": [[6120, "17 groups", "r"], [1500, "1 group", "b"]], "top": "6,480"}]}, {"k": "eq", "rows": ["17 + 1 = ?"]}], {"k": "eq", "rows": ["6,480 ÷ 18 = 360"]}]
+ },
+ "exit-0": {
+  "goal": "We find: 714 ÷ 42 with long division.",
+  "steps": [
+   "Write 42 outside and 714 inside.",
+   "42 does not go into 7. Use 71: 42 × 1 = 42. Write 1 over the 1.",
+   "Subtract: 71 − 42 = 29. Bring down the 4: 294.",
+   "How many 42s in 294? 42 × 7 = 294. Write 7 over the 4.",
+   "So 294 − 294 = 0. 714 ÷ 42 = 17."
+  ],
+  "why": "We divide, multiply, subtract and bring down, one place at a time. Check: 42 × 17 = 714.",
+  "say": [
+   "Divide, multiply, subtract, bring down.",
+   "42 × 1, then 42 × 7.",
+   "714 ÷ 42 = 17."
+  ],
+  "answer": "714 ÷ 42 = 17",
+  "keep": [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "", ""], ["42 )", "7", "1", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "1", ""], ["42 )", "7", "1", "4"], ["− 42 × 1", "4", "2", ""]], "first": true, "hc": [1, 2]}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "1", ""], ["42 )", "7", "1", "4"], ["− 42 × 1", "4", "2", ""], ["", "2", "9", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "1", "7"], ["42 )", "7", "1", "4"], ["− 42 × 1", "4", "2", ""], ["", "2", "9", "4"], ["− 42 × 7", "2", "9", "4"]], "first": true}, [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "1", "7"], ["42 )", "7", "1", "4"], ["− 42 × 1", "4", "2", ""], ["", "2", "9", "4"], ["− 42 × 7", "2", "9", "4"], ["", "", "", "0"]], "first": true}, {"k": "gk", "p": [["eq", "714 ÷ 42 = {b:17}", 36]]}]]
  }
 }

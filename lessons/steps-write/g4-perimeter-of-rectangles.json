@@ -153,7 +153,7 @@
   "steps": [
    "The square has 4 equal sides. They make 36 cm.",
    "Share 36 into 4 equal parts: 36 ÷ 4. Think: 4 × ? = 36.",
-   "Count in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36. Count the jumps.",
    "So 36 ÷ 4 = 9. 1 side is 9 cm."
   ],
   "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
@@ -163,7 +163,8 @@
    "1 side is 9 cm."
   ],
   "answer": "1 side is 9 cm.",
-  "note": "The answer key is empty. The answer (9 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (9 cm) is worked out from the card's numbers.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 9], [0, 9]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["t", "perimeter 36 cm", "k", 26]]}], [{"k": "bar", "rows": [{"n": [4, 9, "?", "o"], "top": "36 cm"}]}, {"k": "eq", "rows": ["4 × ? = 36"]}], {"k": "line", "lo": 0, "hi": 36, "step": 4, "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"], [28, 32, "8"], [32, 36, "?"]]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 9], [0, 9]], "sides": ["9 cm", "9 cm", "9 cm", "9 cm"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["36 ÷ 4 = 9"]}]]
  },
  "youdo-2": {
   "goal": "We find: the perimeter of the rectangle.",

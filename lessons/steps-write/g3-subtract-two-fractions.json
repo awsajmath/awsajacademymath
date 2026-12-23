@@ -30,7 +30,8 @@
    "6 sixths make 1 whole."
   ],
   "answer": "11/6 − 5/6 = 6/6 = 1",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["11/6 − 5/6 = ?/6"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "6/6 = 1 whole"}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["11/6 − 5/6 = 6/6 = 1"]}]]
  },
  "exit-1": {
   "goal": "We find: what is left, in ninths.",
@@ -47,7 +48,8 @@
    "The denominator stays 9."
   ],
   "answer": "7/9 − 5/9 = 2/9 (2 ninths)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7/9 − 5/9 = ?/9"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7/9 − 5/9 = 2/9"]}]]
  },
  "ido-0": {
   "goal": "We find: what is left, in eighths.",

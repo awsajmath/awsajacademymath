@@ -581,5 +581,21 @@
     ["So circle Yes or No.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Is the mass of the ball 4 cubes?", "k", 30], ["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes are as heavy as the can.",
+  "steps": [
+   "The scale is level. The can and the cubes are equally heavy.",
+   "Count the cubes. Touch each one once.",
+   "So there are 7 cubes. The can is as heavy as 7 cubes."
+  ],
+  "why": "When the scale is level, both sides are equally heavy.",
+  "say": [
+   "The scale is level.",
+   "I count the cubes.",
+   "7 cubes."
+  ],
+  "answer": "There are 7 cubes.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["t", 287.2, 148.4, "1", "w", 20], ["t", 314.4, 148.4, "2", "w", 20], ["t", 341.6, 148.4, "3", "w", 20], ["t", 287.2, 121.2, "4", "w", 20], ["t", 314.4, 121.2, "5", "w", 20], ["t", 341.6, 121.2, "6", "w", 20], ["t", 287.2, 94, "?", "w", 20]], "crop": [245, 72, 135, 108]}, [{"k": "own", "marks": [["t", 287.2, 148.4, "1", "w", 20], ["t", 314.4, 148.4, "2", "w", 20], ["t", 341.6, 148.4, "3", "w", 20], ["t", 287.2, 121.2, "4", "w", 20], ["t", 314.4, 121.2, "5", "w", 20], ["t", 341.6, 121.2, "6", "w", 20], ["t", 287.2, 94, "7", "w", 20]], "crop": [245, 72, 135, 108], "h": 200}, {"k": "gk", "p": [["eq", "can = {b:7} cubes", 38]]}]]
  }
 }

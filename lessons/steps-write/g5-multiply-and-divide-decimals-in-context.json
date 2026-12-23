@@ -225,7 +225,8 @@
    "One rod is 0.12 m."
   ],
   "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["7 rods", "0.84 m"], "q": "How long is one rod?"}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "0.84 m"}]}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "", ".", "", ""], ["7 )", "0", ".", "8", "4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", ""], ["7 )", "0", ".", "8", "¹4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", "2"], ["7 )", "0", ".", "8", "¹4"]], "first": true}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"]], "top": "0.84 m"}]}, {"k": "gk", "p": [["eq", "0.84 ÷ 7 = {b:0.12}", 36], ["eq", "one rod = {b:0.12 m}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 5 × QR 1.09 = ?",
@@ -242,7 +243,8 @@
    "QR 5.45."
   ],
   "answer": "QR 5.45",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "45"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "QR 5.45"}]}, {"k": "gk", "p": [["eq", "5 × QR 1.09 = {b:QR 5.45}", 36]]}]]
  },
  "youdo-2": {
   "goal": "We find: how much Hamad saved each week.",

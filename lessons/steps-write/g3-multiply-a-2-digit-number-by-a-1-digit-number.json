@@ -92,7 +92,8 @@
    "Add the parts: 204."
   ],
   "answer": "34 × 6 = 204.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 71 × 3 = .",

@@ -15,7 +15,8 @@
    "4/9 is equal to 4/9."
   ],
   "answer": "6/8 > 3/8 and 4/9 = 4/9.",
-  "note": "Answer key is empty; the answer comes from the guide (6/8 > 3/8, 4/9 = 4/9). The card text does not show the fractions."
+  "note": "Answer key is empty; the answer comes from the guide (6/8 > 3/8, 4/9 = 4/9). The card text does not show the fractions.",
+  "keep": [{"k": "own", "marks": [["ring", 14, 12, 47, 42], ["ring", 165, 12, 47, 42], ["ring", 14, 150, 47, 42], ["ring", 165, 150, 47, 42]]}, [{"k": "frac", "items": [[6, 8, "6/8", "r"], [3, 8, "3/8", "b"]]}, {"k": "eq", "rows": ["6/8 > 3/8"]}], [{"k": "frac", "items": [[4, 9, "4/9", "r"], [4, 9, "4/9", "b"]]}, {"k": "eq", "rows": ["4/9 = 4/9"]}], {"k": "own", "marks": [["t", 113, 61, ">", "b", 44], ["t", 113, 199, "=", "b", 44]]}]
  },
  "exit-1": {
   "goal": "We find: which is greater, 3/5 or 3/7, and why.",

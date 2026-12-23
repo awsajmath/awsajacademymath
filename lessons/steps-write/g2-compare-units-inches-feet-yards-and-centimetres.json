@@ -478,5 +478,22 @@
     ["So count the foot rulers under the ribbon. Write the length in feet.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["12 inches = ? foot"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the length of the brush in inches and in centimeters.",
+  "steps": [
+   "Look at the start of the brush. It lines up with 0 on each ruler.",
+   "Look at the end of the brush. Read the inches ruler: 5 inches.",
+   "Read the centimeter ruler: about 13 cm.",
+   "So the brush is 5 inches long. That is about 13 cm."
+  ],
+  "why": "The brush has 1 length. Inches are longer than centimeters, so we need fewer inches.",
+  "say": [
+   "Start at 0.",
+   "Read the end of the brush.",
+   "5 inches is about 13 cm."
+  ],
+  "answer": "5 inches and about 13 cm.",
+  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]]
  }
 }

@@ -246,7 +246,8 @@
    "Take away 3 each time.",
    "90, 87, 84, 81."
   ],
-  "answer": "The numbers are 87, 84 and 81."
+  "answer": "The numbers are 87, 84 and 81.",
+  "keep": [{"k": "line", "lo": 78, "hi": 93, "step": 3, "lab": [90], "pts": [[90, "start", "r"]]}, {"k": "line", "lo": 78, "hi": 93, "step": 3, "lab": [90, 87], "jumps": [[90, 87, "−3"]], "ask": [84]}, {"k": "line", "lo": 78, "hi": 93, "step": 3, "lab": [90, 87, 84], "jumps": [[90, 87, "−3"], [87, 84, "−3"]], "ask": [81]}, {"k": "line", "lo": 78, "hi": 93, "step": 3, "lab": [90, 87, 84, 81], "jumps": [[90, 87, "−3"], [87, 84, "−3"], [84, 81, "−3"]]}, [{"k": "line", "lo": 78, "hi": 93, "step": 3, "lab": [90, 87, 84, 81], "jumps": [[90, 87, "−3"], [87, 84, "−3"], [84, 81, "−3"]], "ring": [87, 84, 81]}, {"k": "gk", "p": [["trk", ["90", "87", "84", "81"], {"j": "−3", "now": [1, 2, 3]}]]}]]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers. Count in 3s: 0, 3, ?, ?, 12, ?, ?, 21",
