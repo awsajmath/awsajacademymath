@@ -651,7 +651,11 @@
     let say = q('.g3-say');
     // on the exit ticket the teacher words hold the answer: they are for after the tickets are in
     const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, exit = !!sl && sl.dataset.sec === 'Exit' && !answersSlide(sl);
-    [[exit ? 'After the exit ticket' : 'Teacher words', C.say, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
+    // a support card often repeats the note's own teacher words: the same line shows once (23 Dec)
+    const said = new Set([txt(say && say.querySelector(':scope > p')).replace(/\s+/g, ' ').trim()].filter(Boolean)), once = C.say.filter(it => {
+      const t = it.els.filter(e => e.tagName !== 'H5').map(txt).join(' ').replace(/\s+/g, ' ').replace(/^[^\w“"]*(?:tell students:\s*)?/i, '').trim(); if (!t) return true;   // (without the 💬 or "Tell students:")
+      if (said.has(t)) return false; said.add(t); return true; });
+    [[exit ? 'After the exit ticket' : 'Teacher words', once, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
       if (!items.length) return;
       if (!say) { say = document.createElement('div'); say.className = 'g3l g3-say'; say.innerHTML = '<span class="g3k">Say</span>'; idea.isConnected ? idea.after(say) : q('.g3th').after(say); }
       const d = sub(n, 'g3t-' + k); if (fill(k, d.lastChild, items, best)) say.appendChild(d); });
