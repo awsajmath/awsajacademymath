@@ -1011,8 +1011,10 @@
     const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
     e.style.removeProperty('--eqs'); const r = ctx.root.classList;
     if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
-    e.style.justifyContent = 'flex-start'; const w = e.scrollWidth, c = e.clientWidth; e.style.justifyContent = '';
-    if (w > c) e.style.setProperty('--eqs', Math.max(0.55, c / w * 0.94).toFixed(3));
+    e.style.justifyContent = 'flex-start';
+    // the boxes' own edges do not get smaller, so it may take a second and third try
+    for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > 0.55; i++) { z = Math.max(0.55, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); }
+    e.style.justifyContent = '';
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
      own tool?"): def.swap(ctx) -> { k, label, title, ic, cfg } or null. One small button in the switch row; it opens that
