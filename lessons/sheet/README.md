@@ -18,3 +18,7 @@
 - Tools made for these sheets (`lessons/player/tk/`): `uscoins.js` (US coins and bills), `quadgrid.js` (4-quadrant grid: slide, flip, turn), `piegraph.js` (pie graph). Check every set-up with `node lessons/_kit/mw4k_newtools_test.js [port]`.
 - The picked problem's words and answer go to the tools through `window.AwsajSheetProblem` (read by `probEl` in `tk/tk.js`), so a tool's Show me works the problem step by step. They are never shown on the page.
 - Only numbers, places and our own words are kept: never a sheet's text or pictures.
+
+## Steps on every other sheet (23 Dec)
+- The first tab, **Steps**, shows each problem one step at a time. `steps.js` puts in the Show me of the first of the problem's tools that has one (`AwsajTK.embed` in `tk/tk.js`). When no tool can show the problem, or a tool shows only a part of it (`FIRST` in `ownsteps.js`), the steps of `ownsteps.js` are used, made from the same numbers.
+- Checks: `node lessons/_kit/mw4k_ownsteps_test.js` (every problem, the answer is the one of `types.js`) and, in the browser, `node lessons/_kit/mw4k_showsteps_test.js [port] [0/4]` (samples of every kind have steps).
