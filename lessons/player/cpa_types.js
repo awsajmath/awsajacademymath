@@ -11799,7 +11799,7 @@
   function coDraw(G, o) {
     o = o || {}; const [x0, x1] = G.xr, [y0, y1] = G.yr, cols = x1 - x0, rows = y1 - y0;
     if (cols < 1 || rows < 1 || cols > 22 || rows > 22) return '';
-    const s = Math.max(20, Math.min(44, Math.floor(Math.min(460 / cols, 380 / rows)))), L = G.lab ? 46 : 16, T = 28, W = L + cols * s + 40, H = T + rows * s + (G.lab ? 42 : 16);
+    const s = o.s || Math.max(20, Math.min(44, Math.floor(Math.min(460 / cols, 380 / rows)))), L = o.L || (G.lab ? 46 : 16), T = o.T || 28, W = o.W || L + cols * s + 40, H = o.H || T + rows * s + (G.lab ? 42 : 16);
     const px = x => L + (x - x0) * s, py = y => T + (y1 - y) * s;
     let b = '', labs = '';
     for (let x = x0; x <= x1; x++) b += `<line x1="${px(x)}" y1="${T}" x2="${px(x)}" y2="${py(y0)}" stroke="#C9D3DE" stroke-width="1.4"/>`;
@@ -11809,28 +11809,29 @@
     if (G.lab) { const ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, quad = x0 < 0 || y0 < 0;
       b += `<line x1="${L}" y1="${py(ay)}" x2="${px(x1) + 18}" y2="${py(ay)}" stroke="${BLUE}" stroke-width="3.2"/><path d="M${px(x1) + 26} ${py(ay)}l-11 -6v12z" fill="${BLUE}"/>` + txt(px(x1) + 34, py(ay) - 14, 'x', { size: 20, fill: BLUE });
       b += `<line x1="${px(ax)}" y1="${py(y0)}" x2="${px(ax)}" y2="${T - 14}" stroke="${RED}" stroke-width="3.2"/><path d="M${px(ax)} ${T - 22}l-6 11h12z" fill="${RED}"/>` + txt(px(ax) + 16, T - 16, 'y', { size: 20, fill: RED });
-      const fs = s < 28 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
+      const fs = s < 33 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
       const c0 = (o.counters || []).some(p => p[0] === 0 && p[1] === 0);   // a counter on 0: the 0 moves down and left, clear of it
       for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0), py(ay) + (x === 0 && c0 ? 24 : 18), coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
       for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8, py(y) + 1, coF(y), { size: fs, fill: RED, anchor: 'end' }));
-      if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : 16), '0', { size: fs - 2 })); }
+      if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : s < 33 ? 13 : 16), '0', { size: fs - 2 })); }
     if (o.mirror) b += o.mirror.dir === 'v' ? `<line x1="${px(o.mirror.at)}" y1="${T - 6}" x2="${px(o.mirror.at)}" y2="${py(y0) + 6}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`
       : `<line x1="${L - 6}" y1="${py(o.mirror.at)}" x2="${px(x1) + 6}" y2="${py(o.mirror.at)}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`;
     (o.shapes || []).forEach(S => { b += `<polygon points="${S.v.map(p => `${px(p[0])},${py(p[1])}`).join(' ')}" fill="${S.fill || '#9ECBE8'}" fill-opacity=".8" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>`;
       if (S.n) { const cx = S.v.reduce((t, p) => t + p[0], 0) / S.v.length, cy = S.v.reduce((t, p) => t + p[1], 0) / S.v.length; b += txt(px(cx), py(cy) + 1, S.n, { size: 20 }); }
       if (o.dots) S.v.forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="5.5" fill="${INK}"/>`; }); });
+    b += o.under || '';
     (o.arrows || []).forEach(A => { const ax = px(A.a[0]), ay = py(A.a[1]); let bx = px(A.b[0]), by = py(A.b[1]); const d = Math.hypot(bx - ax, by - ay); if (d < 1) return;
       const ux = (bx - ax) / d, uy = (by - ay) / d;
       if ((o.pts || []).some(p => p.x === A.b[0] && p.y === A.b[1])) { bx -= ux * 10; by -= uy * 10; }   // stop short of a point
       const ex = bx - ux * 12, ey = by - uy * 12;
       b += `<line x1="${ax}" y1="${ay}" x2="${ex}" y2="${ey}" stroke="${A.c}" stroke-width="5" stroke-linecap="round"/><path d="M${bx} ${by}L${ex - uy * 9} ${ey + ux * 9}L${ex + uy * 9} ${ey - ux * 9}z" fill="${A.c}"/>`; });
     (o.counters || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="${Math.min(15, s * .36)}" fill="${RED}" stroke="#7A1010" stroke-width="2"/>`; });
-    b += labs;
+    b += (o.over || '') + labs;
     (o.pts || []).forEach(p => { b += coMk(px(p.x), py(p.y), p.mk, p.c);
       const lx = p.x < 0 ? -10 : 10, ly = p.y < 0 ? 26 : -11;   // left of the y-axis and below the x-axis the label sits outward, clear of the axis numbers
       if (p.n) b += `<text x="${px(p.x) + lx}" y="${py(p.y) + ly}"${p.x < 0 ? ' text-anchor="end"' : ''} font-family="Lexend,Andika,sans-serif" font-size="20" font-weight="700" fill="${p.c || CO_DOT}" stroke="#fff" stroke-width="4" paint-order="stroke">${p.n}</text>`; });
     (o.ring || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="14" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
-    return svg(W, H, b);
+    return svg(W, H, b + (o.top || ''));
   }
   // a marker as the card draws it: a dot, a cross, or a small triangle, square, hexagon or star in its own color
   function coMk(x, y, mk, c) {
@@ -11858,6 +11859,237 @@
     const r = neg ? Math.max(4, ...xs.map(Math.abs), ...ys.map(Math.abs)) + 1 : 0, G = neg ? { lab: true, xr: [-r, r], yr: [-r, r] } : { lab: true, xr: [0, Math.max(6, ...xs) + 1], yr: [0, Math.max(6, ...ys) + 1] };
     return G.xr[1] - G.xr[0] > 16 || G.yr[1] - G.yr[0] > 16 ? null : G; };
   const coIn = (G, p) => p[0] >= G.xr[0] && p[0] <= G.xr[1] && p[1] >= G.yr[0] && p[1] <= G.yr[1];
+  /* One picture for every step of a coordinates problem (23 Dec): the same grid at the same place and the coordinates beside it. A step's act draws only
+     what its words do: the way across (gold) and up or down (green) with every square counted, a point marked, a coordinate written. coSay turns the
+     words of a written step into the same acts. Counters, moved shapes and flipped shapes slide while tk/motion.js plays (svg:has(.mo-x)).
+     C: G, kind, P, start, B, m, shape, mir, img, rows, caps */
+  const CO_CSS = '<style>@keyframes coSlide{from{transform:translate(var(--x),var(--y))}to{transform:translate(0px,0px)}}@keyframes coFlip{from{transform:var(--f)}to{transform:none}}svg:has(.mo-x) .coGo{animation:coSlide var(--d) linear var(--s) both}svg:has(.mo-x) .coFl{animation:coFlip var(--d) ease-in-out var(--s) both}</style>';
+  const CO_MK = `<defs>${[['coAx', GOLD], ['coAy', CO_GREEN]].map(([id, c]) => `<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('')}</defs>`;
+  function coScene(C, run, k) {
+    const G = C.G, [x0, x1] = G.xr, [y0, y1] = G.yr, st = { arrows: [], counts: [], cross: [], dots: [], rings: [], ghosts: [], poly: null, line: null, track: null, counters: [], eqs: [], rows: C.rows.map(r => Object.assign({}, r)), vd: false, p: null }; let T = [], cur = false;
+    const S = { st, C,
+      tour: (...b) => cur ? T.push(b) - 1 : null,
+      at: (x, y) => S.tour(['L', x, y]),
+      clear: () => { st.arrows = []; st.counts = []; st.track = null; },
+      // the axis numbers passed one by one (the count of the way across from 0)
+      axis: (ax, v) => { for (let i = 1; i <= Math.abs(v); i++) S.tour([ax === 'x' ? 'AX' : 'AY', i * Math.sign(v)]); },
+      has: (a, b) => st.arrows.some(z => z.a.join() === a.join() && z.b.join() === b.join()),
+      arrow: (a, b, o) => { o = o || {}; const h = a[1] === b[1], n = Math.abs(h ? b[0] - a[0] : b[1] - a[1]); if (!n) return; if (!S.has(a, b)) st.arrows.push({ a, b, h }); if (o.axis) S.axis('x', b[0]); else if (o.n) S.count(a, b, o.ask); },
+      // 1, 2, 3 ... beside the squares of an arrow
+      count: (a, b, ask) => { const h = a[1] === b[1], d = Math.sign(h ? b[0] - a[0] : b[1] - a[1]), n = Math.abs(h ? b[0] - a[0] : b[1] - a[1]); if (!cur) return;
+        for (let i = 1; i <= n; i++) { const c = h ? [a[0] + d * (i - .5), a[1]] : [a[0], a[1] + d * (i - .5)]; st.counts.push({ c, h, a, t: ask && i === n ? '?' : String(i), at: S.tour(['C', { c, h, a }]) }); } },
+      cross: (p, o) => { const e = st.cross.find(z => z.x === p.x && z.y === p.y), at = S.at(p.x, p.y); if (e) { if (o && o.n) { e.n = o.n; e.blue = !!o.blue; e.at2 = at; } return; } st.cross.push(Object.assign({ x: p.x, y: p.y, at }, o)); },
+      ring: (x, y) => { if (!st.rings.some(r => r.x === x && r.y === y)) st.rings.push({ x, y, at: S.at(x, y) }); else S.at(x, y); },
+      nw: (x, y, o) => { const e = st.dots.find(z => z.x === x && z.y === y); if (e) { Object.assign(e, o); S.at(x, y); return; } st.dots.push(Object.assign({ x, y, at: S.at(x, y) }, o)); },
+      row: (i, ax, o) => { const r = st.rows[i]; if (!r) return; (ax === 'x' || ax === 'y' ? [ax] : ['x', 'y']).forEach(z => { if (!r['f' + z]) { r['f' + z] = true; r['a' + z] = S.tour(['R', i, z]); } }); if (o && o.blue) r.blue = true; },
+      done: i => { const r = st.rows[i]; if (!r) return; r.fx = r.fy = r.blue = r.f = true; r.ax = r.ay = null; r.ab = S.tour(['R', i]); },
+      say: (i, t) => { const r = st.rows[i]; if (!r || r.f) return; r.f = true; r.t = t; r.ab = S.tour(['R', i]); },
+      vert: go => { if (C.shape && (go || !st.vd)) st.vd = C.shape.A.v.map(p => go ? S.at(...p) : null); },
+      eq: t => { if (!st.eqs.some(z => z.t === t)) { st.eqs.push({ t, at: null }); st.eqs[st.eqs.length - 1].at = S.tour(['E', st.eqs.length - 1]); } } };
+    for (let i = 0; i <= k; i++) { cur = i === k; st.counts = []; st.counters.forEach(c => { c.from = null; }); run(S, i, cur); }
+    // ---- draw
+    const cols = x1 - x0, rowsN = y1 - y0, s = Math.max(20, Math.min(56, Math.floor(Math.min(470 / cols, 400 / rowsN)))), L = G.lab ? 46 : 24, TT = 34, PW = st.rows.length || C.eqs ? (C.wide || 206) : 0, W0 = L + cols * s + 44, H = TT + rowsN * s + (G.lab ? 44 : 20), W = W0 + PW;
+    const px = x => L + (x - x0) * s, py = y => TT + (y1 - y) * s, f1 = v => (+v).toFixed(1), at = (i, q) => i == null || i < 0 ? q : fdpAt(i, q), ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, reg = {};
+    const dl = .55, gap = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000 : 0;
+    const go = (g, dx, dy, up, d) => { const a = Math.abs(dx) / (Math.abs(dx) + Math.abs(dy) || 1), w = (x, y, st, du, q) => `<g class="coGo" style="--x:${x * s}px;--y:${-y * s}px;--s:${st.toFixed(2)}s;--d:${Math.max(.01, du).toFixed(2)}s">${q}</g>`; return w(dx, 0, dl + (up ? d * (1 - a) : 0), d * a, w(0, dy, dl + (up ? 0 : d * a), d * (1 - a), g)); };
+    let u = CO_MK + CO_CSS, o = '';
+    if (st.track) u += st.track.row != null ? `<line x1="${L}" y1="${py(st.track.row)}" x2="${px(x1)}" y2="${py(st.track.row)}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 6" opacity=".75"/>` : `<line x1="${px(st.track.col)}" y1="${TT}" x2="${px(st.track.col)}" y2="${py(y0)}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 6" opacity=".75"/>`;
+    st.arrows.forEach(z => { const d = Math.sign(z.h ? z.b[0] - z.a[0] : z.b[1] - z.a[1]), e = st.cross.concat(st.dots, C.pts).some(p => p.x === z.b[0] && p.y === z.b[1]) ? 10 : 1, X = px(z.b[0]) - (z.h ? d * e : 0), Y = py(z.b[1]) + (z.h ? 0 : d * e);
+      o += `<line x1="${px(z.a[0])}" y1="${py(z.a[1])}" x2="${X}" y2="${Y}" stroke="${z.h ? GOLD : CO_GREEN}" stroke-width="5.5" marker-end="url(#${z.h ? 'coAx' : 'coAy'})"/>`; });
+    if (st.line) o += `<path d="M${st.line.map(p => `${px(p[0])} ${py(p[1])}`).join('L')}" fill="none" stroke="${BLUE}" stroke-width="4"/>`;
+    const moved = st.poly; if (moved) { const g = `<polygon points="${moved.v.map(p => `${px(p[0])},${py(p[1])}`).join(' ')}" fill="#CFE2FA" fill-opacity=".85" stroke="${BLUE}" stroke-width="4" stroke-linejoin="round"/>`, n = Math.max(1, T.length), D = (n * gap - .1).toFixed(2);
+      o += moved.flip ? `<g class="coFl" style="transform-origin:${moved.flip.dir === 'v' ? `${px(moved.flip.at)}px 0px;--f:scaleX(-1)` : `0px ${py(moved.flip.at)}px;--f:scaleY(-1)`};--s:${dl}s;--d:${D}s">${g}</g>` : go(g, -moved.d[0], -moved.d[1], moved.upFirst, +D); }
+    const halo = q => q.replace('<text ', '<text stroke="#fff" stroke-width="5" paint-order="stroke" ');
+    let top = '';
+    st.rings.forEach(r => { top += at(r.at, `<ellipse cx="${px(r.x)}" cy="${py(r.y)}" rx="15" ry="15" fill="none" stroke="${GOLD}" stroke-width="4"/>`); });
+    st.cross.forEach(p => { const X = px(p.x), Y = py(p.y), c = p.blue ? BLUE : INK; top += at(p.at, `<path d="M${X - 9} ${Y - 9}l18 18M${X + 9} ${Y - 9}l-18 18" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-dasharray="60" fill="none"/>`); if (p.n) top += at(p.at2 != null ? p.at2 : p.at, halo(txt(X + (p.x < 0 || C.lx ? -20 : 20), Y - 16, p.n, { size: 24, fill: c }))); });
+    st.dots.forEach(p => { const X = px(p.x), Y = py(p.y); top += at(p.at, `<ellipse cx="${X}" cy="${Y}" rx="${p.blue ? 9 : 8}" ry="${p.blue ? 9 : 8}" fill="${p.blue ? BLUE : '#fff'}" stroke="${BLUE}" stroke-width="3.5"/>` + (p.n ? halo(txt(X + (p.x < 0 ? -20 : 20), Y - 17, p.n, { size: 22, fill: BLUE })) : '')); });
+    // the counts of an arrow go on the side of it that has no letter and no axis number
+    const cz = s < 33 ? 17 : 20, ob = C.pts.map(p => [px(p.x), py(p.y), 8, 8]), mv = C.kind === 'move' ? 4 : 0, cat = (c, q) => [px(c.c[0]) + (c.h ? 0 : (17 + mv) * q), py(c.c[1]) - (c.h ? (16 + mv) * q : 0)], sd = {};
+    C.pts.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -17 : 17), py(p.y) + (p.y < 0 ? 19 : -18), 9, 12]); }); st.cross.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -20 : 20), py(p.y) - 16, 10, 13]); });
+    C.shapes.forEach(z => { if (z.n) ob.push([px(z.v.reduce((t, p) => t + p[0], 0) / z.v.length), py(z.v.reduce((t, p) => t + p[1], 0) / z.v.length), 9, 10]); });
+    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x), py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y), 8, s / 2]); }
+    const ck = c => c.a.join() + c.h; st.counts.forEach(c => { if (sd[ck(c)]) return; const g = st.counts.filter(z => ck(z) === ck(c));
+      const bad = q => g.reduce((t, z) => { const [X, Y] = cat(z, q); return t + ob.filter(o => Math.abs(o[0] - X) < o[2] + 6 && Math.abs(o[1] - Y) < o[3] + cz * .4).length + (X > px(x1) + 30 || X < 8 || Y < 10 ? 2 : 0); }, 0); sd[ck(c)] = bad(1) <= bad(-1) ? 1 : -1; g.forEach(z => ob.push([...cat(z, sd[ck(c)]), 6, 9])); });
+    if (st.vd && C.shape) C.shape.A.v.forEach((p, i) => { top += at(st.vd[i], `<ellipse cx="${px(p[0])}" cy="${py(p[1])}" rx="7" ry="7" fill="${INK}"/>`); });
+    st.ghosts.forEach(p => { top += `<ellipse cx="${px(p.x)}" cy="${py(p.y)}" rx="10" ry="10" fill="none" stroke="#5F6B7A" stroke-width="3" stroke-dasharray="4 3"/>` + halo(txt(px(p.x) + (p.x > x1 - 2 ? -40 : 40), py(p.y) - 18, p.t, { size: 19, fill: '#5F6B7A' })); });
+    st.counts.forEach(c => { const [X, Y] = cat(c, sd[ck(c)]); top += at(c.at, halo(txt(X, Y + 1, C.kind === 'move' && +c.t > 0 && +c.t < 21 ? String.fromCharCode(0x245F + +c.t) : c.t, { size: C.kind === 'move' ? cz + 3 : cz, fill: c.h ? '#8A5A00' : CO_GREEN }))); });
+    st.counters.forEach(c => { const r = Math.min(16, s * .36), g = `<ellipse cx="${px(c.x)}" cy="${py(c.y)}" rx="${f1(r)}" ry="${f1(r)}" fill="${RED}" stroke="#7A1010" stroke-width="2"/>`, n = Math.max(1, T.length);
+      if (!c.from) { top += g; return; } const dx = c.from[0] - c.x, dy = c.from[1] - c.y; top += go(g, dx, dy, c.up, n * gap - .1); });
+    // the panel: coordinates, moves, sums
+    if (PW) { const X0 = W0 + 6, nw = Math.max(0, ...st.rows.map(r => (r.nm || '').length)), nx = nw ? Math.min(96, nw * 13 + 16) : 0, q = []; const M = X0 + (PW - 12) / 2;
+      st.rows.forEach((r, i) => { if (r.cap) q.push([32, y => txt(M, y + 16, r.cap, { size: 20, w: 600, fill: '#5F6B7A' })]);
+        q.push([C.rows.length > 4 ? 46 : 54, y => { const c = r.blue ? BLUE : INK, bh = 42; let z = '';
+          if (r.txt) { reg['R' + i] = [X0, y, PW - 12, bh]; const t = r.f ? r.t : r.txt, sz = Math.min(26, (PW - 26) / (t.length * .58)); z = `<rect x="${X0}" y="${y}" width="${PW - 12}" height="${bh}" rx="8" fill="#fff" stroke="${r.blue ? BLUE : '#8893A0'}" stroke-width="${r.blue ? 4 : 2}"/>` + txt(M, y + 22, t, { size: f1(sz), fill: c }); return r.blue || r.f ? at(r.ab, z) : z; }
+          const x = X0 + nx, w = PW - 12 - nx, a = x + w * .3, b = x + w * .72; reg['R' + i] = [X0, y - 2, PW - 12, bh + 4]; reg['R' + i + 'x'] = [a - w * .2, y + 2, w * .4, bh - 4]; reg['R' + i + 'y'] = [b - w * .2, y + 2, w * .4, bh - 4];
+          const cell = (cx, v, f, tt) => f ? at(tt, txt(f1(cx), y + 22, v, { size: 28, fill: c })) : `<rect x="${f1(cx - 19)}" y="${y + 4}" width="38" height="34" rx="5" fill="#fff" stroke="#8893A0" stroke-width="2.4"/>` + txt(f1(cx), y + 22, '?', { size: 22, fill: '#5F6B7A' });
+          z = (r.nm ? txt(X0 + nx / 2 - 4, y + 22, r.nm, { size: Math.min(25, 84 / (r.nm.length * .58)), fill: c }) : '') + txt(f1(x + 5), y + 21, '(', { size: 32, fill: c }) + txt(f1(x + w * .51), y + 26, ',', { size: 28, fill: c }) + txt(f1(x + w - 5), y + 21, ')', { size: 32, fill: c }) + cell(a, coF(r.x), r.fx, r.ax) + cell(b, coF(r.y), r.fy, r.ay);
+          if (r.blue) z = `<rect x="${X0 - 2}" y="${y - 2}" width="${PW - 8}" height="${bh + 4}" rx="8" fill="#fff" stroke="${BLUE}" stroke-width="3.5"/>` + z;
+          return r.blue ? at(r.ab, z) : z; }]); });
+      st.eqs.forEach((e, i) => q.push([38, y => { reg['E' + i] = [X0, y, PW - 12, 34]; return at(e.at, txt(M, y + 18, e.t, { size: f1(Math.min(25, (PW - 14) / (e.t.length * .57))) })); }]));
+      const hh = q.reduce((a, r) => a + r[0], 0), need = C.ph ? Math.max(C.ph, hh) : hh; let y = Math.max(2, (H - need) / 2); q.forEach(r => { top += r[1](Math.round(y)); y += r[0]; }); }
+    T.forEach((bs, i) => bs.forEach(b => { let z = null; const t = b[0];
+      if (t === 'L') z = [px(b[1]) - 17, py(b[2]) - 17, 34, 34]; else if (t === 'AX') z = [px(b[1]) - 14, py(ay) + 5, 28, 26]; else if (t === 'AY') z = [px(ax) - 34, py(b[1]) - 13, 28, 26];
+      else if (t === 'C') { const [X, Y] = cat(b[1], sd[ck(b[1])]); z = [X - 12, Y - 13, 24, 26]; } else if (t === 'R') z = reg['R' + b[1] + (b[2] || '')]; else if (t === 'E') z = reg['E' + b[1]];
+      else if (t === 'B') z = [Math.min(px(b[1]), px(b[3])) - 14, Math.min(py(b[2]), py(b[4])) - 14, Math.abs(px(b[3]) - px(b[1])) + 28, Math.abs(py(b[4]) - py(b[2])) + 28];
+      if (z) top += fdpG(i, ...z.map(v => +f1(v))); }));
+    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top });
+  }
+  // two number lines for a move with big numbers: x, then y (no grid holds them)
+  function coBig(C, run, k) {
+    let cur = false; const sh = [{}, {}], T = []; let fin = null; const S = { big: true, C, line: i => { if (!sh[i].on) { sh[i].on = true; } }, ans: i => { sh[i].on = true; sh[i].v = true; }, st: {}, fin: () => { fin = true; }, tour: b => cur ? T.push(b) - 1 : null };
+    for (let i = 0; i <= k; i++) { cur = i === k; run(S, i, cur); }
+    const W = 620; let b = defs; const reg = [];
+    [['x', C.start.x, C.d[0], GOLD], ['y', C.start.y, C.d[1], CO_GREEN]].forEach(([l, v, d, c], i) => { const y = 96 + i * 150, e = v + d, lo = Math.min(v, e), hi = Math.max(v, e), pd = Math.max(1, Math.round((hi - lo) / 5)), X = n => 70 + (n - lo + pd) / (hi - lo + 2 * pd) * 510, a = X(v), z = X(e); reg[i] = [z - 34, y + 14, 68, 42]; reg[i + 2] = [a - 34, y + 14, 68, 42];
+      b += txt(26, y, l, { size: 30, fill: c }) + `<line x1="54" y1="${y}" x2="600" y2="${y}" stroke="${INK}" stroke-width="3"/><line x1="${a}" y1="${y - 10}" x2="${a}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/>` + txt(a, y + 34, coF(v), { size: 28 });
+      if (d && sh[i].on) { b += `<path d="M${a} ${y - 6}Q${(a + z) / 2} ${y - 90} ${z} ${y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((a + z) / 2, y - 66, `${d > 0 ? '+' : '−'}${Math.abs(d)}`, { size: 26 });
+        b += `<line x1="${z}" y1="${y - 10}" x2="${z}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/>` + (sh[i].v ? txt(z, y + 34, coF(e), { size: 28, fill: fin ? BLUE : INK }) : `<rect x="${z - 22}" y="${y + 16}" width="44" height="36" rx="5" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(z, y + 35, '?', { size: 24 })); } });
+    if (fin) b += `<rect x="200" y="308" width="220" height="56" rx="10" fill="#fff" stroke="${BLUE}" stroke-width="4"/>` + txt(310, 337, coP(C.start.x + C.d[0], C.start.y + C.d[1]), { size: 32, fill: BLUE });
+    T.forEach((q, i) => { b += fdpG(i, ...reg[q]); });
+    return svg(W, 372, b);
+  }
+  // the act of a written step, from its words
+  function coSay(S, C, x, fin) {
+    x = x.replace(/\u00a0/g, ' ').replace(/^(?:Subtract|Answer|Add)[:.]?\s*(?=[A-Z(−\d])/, ''); const st = S.st, has = v => new RegExp(`(?<![\\d−])${coF(v)}(?!\\d)`).test(x), pr = [...x.matchAll(/\((−?\d+), (−?\d+)\)/g)].map(z => [coNum(z[1]), coNum(z[2])]), O = [0, 0];
+    const K = C.kind;
+    if (fin) st.rings = [];
+    if (S.big) { const e = /(\d+) ([+−]) (\d+) = (\d+)/.exec(x); if (fin) { S.ans(0); S.ans(1); S.fin(); S.tour(0); S.tour(1); } else if (e) S.ans(/x-coord|left|right/i.test(x) ? 0 : 1); else { S.tour(2); S.tour(3); } return; }
+    const goX = p => S.arrow(O, [p.x, 0], { axis: true }), goY = p => S.arrow([p.x, 0], [p.x, p.y], { n: true });
+    if (K === 'read') {
+      const P = C.P, R = p => P.indexOf(p);
+      if (fin) { S.clear(); P.forEach((p, i) => { S.at(p.x, p.y); S.done(i); }); return; }
+      if (/each time/i.test(x)) { S.at(0, 0); S.tour(['B', 0, 0, C.G.xr[1], 0]); S.tour(['B', 0, 0, 0, C.G.yr[1]]); if (/middle of the shape/.test(x)) P.forEach(p => S.at(p.x, p.y)); return; }
+      let q = /have the same ([xy])|same ([xy])/i.exec(x);
+      if (q) { S.clear(); for (const z of x.matchAll(/([A-Z]) and ([A-Z]) have the same ([xy])/g)) { const a = P.find(p => p.n === z[1]), b = P.find(p => p.n === z[2]); if (a && b) S.tour(['B', a.x, a.y, b.x, b.y]); } return; }
+      if (/^0 is a number/.test(x)) { S.tour(['R', 0, st.p && st.p.x === 0 ? 'x' : 'y']); return; }
+      let fresh = false; x.split(/(?<=\.)\s+(?=[A-Z][a-z]*: )/).forEach(g => { const nums = [...g.matchAll(/(?<![\d−])−?\d+/g)].map(z => coNum(z[0])), hs = v => new RegExp(`(?<![\\d−])${coF(v)}(?!\\d)`).test(g);
+        let p = P.find(z => z.n && new RegExp(`(?:^|\\s)${z.n}(?=[:.,\\s]|$)`).test(g) && !(z.n === 'A' && /^A (?!is)[a-z]/.test(g))) || P.find(z => z.k && z.k !== 'vertex' && new RegExp(`\\b${z.k}\\b`, 'i').test(g)) || (P.length === 1 ? P[0] : null);
+        if (!p) p = P.find(z => nums.slice(-2).join() === [Math.abs(z.x), Math.abs(z.y)].join()) || st.p || P[0];
+        if (st.p !== p) { if (!fresh) { S.clear(); st.rings = []; } fresh = true; st.p = p; if (p.k) S.ring(p.x, p.y); }
+        if (/^Start at 0\.$/.test(g)) { S.at(0, 0); return; }
+        const neg = /^[A-Z]: start/.test(g), X = /across|\bleft\b|(?<!top )\bright\b(?! (?:under|above))|x-coordinate|x is/i.test(g) && !/^Then go (?:up|down)/.test(g), Y = /\b(?:up|down)\b|y-coordinate/i.test(g);
+        if (X) { if (p.x && !S.has(O, [p.x, 0])) goX(p); else if (p.x) S.tour(['AX', p.x]); else S.at(0, 0); if (hs(p.x) || !p.x || neg) S.row(R(p), 'x'); }
+        if (Y) { if (p.x && !S.has(O, [p.x, 0]) && !X) S.arrow(O, [p.x, 0]); if (p.y && !S.has([p.x, 0], [p.x, p.y])) goY(p); if (hs(p.y) || !p.y || neg) S.row(R(p), 'y'); } });
+      return; }
+    if (K === 'plot') {
+      const P = C.P, own = (a, b) => P.find(p => p.x === a && p.y === b);
+      if (/^Join/.test(x)) { S.clear(); P.forEach(p => S.cross(p)); st.line = P.map(p => [p.x, p.y]); return; }
+      if (fin) { S.clear(); const l = /mark ([A-Z]) (?:with|on)/.exec(x), jn = !!st.line; P.forEach(p => S.cross(p, jn && !p.n ? { blue: true } : { n: p.n || (l && P.length === 1 ? l[1] : ''), blue: true })); const nx = /Next is \((−?\d+), (−?\d+)\)/.exec(x); if (nx) { const e = [coNum(nx[1]), coNum(nx[2])]; if (coIn(C.G, e)) S.nw(e[0], e[1], { blue: true, n: '' }); } P.forEach((p, i) => S.tour(['R', i])); return; }
+      if (/^Do the same/.test(x)) { S.clear(); pr.forEach(a => { const p = own(...a); if (p) S.cross(p); }); return; }
+      let fresh = false; const ix = [...x.matchAll(/(?:[A-Z] )?\(−?\d+, −?\d+\):/g)].map(z => z.index), sg = ix.length ? ix.map((a, i) => x.slice(a, ix[i + 1])) : [x];
+      sg.forEach(g => { const c = /\((−?\d+), (−?\d+)\)/.exec(g), p = (c && own(coNum(c[1]), coNum(c[2]))) || st.p || P[0]; if (st.p !== p) { if (!fresh) S.clear(); fresh = true; st.p = p; S.tour(['R', P.indexOf(p)]); } const b = c ? g.slice(g.indexOf(')') + 1) : g;
+        if (/\d+ (?:across|left|right)\b/.test(b) && p.x && !S.has(O, [p.x, 0])) goX(p); else if (!p.x && /x-coordinate is 0|x is 0|0 across/.test(b)) S.at(0, 0); else if (!p.y && /y-coordinate is 0|0 up/.test(b)) S.at(p.x, 0);
+        if (p.y && /\d+ (?:up|down)\b/.test(b) && !S.has([p.x, 0], [p.x, p.y])) goY(p);
+        if (/Mark a cross/.test(b)) S.cross(p); });
+      return; }
+    const a = C.start ? [C.start.x, C.start.y] : null, clean = x.replace(/There is no move[^.]*\.?|Any squares[^?]*\? No\.?/gi, '');
+    if (K === 'move' || K === 'mark') {
+      const d = C.d, mid = C.upFirst ? [a[0], a[1] + d[1]] : [a[0] + d[0], a[1]], e = [a[0] + d[0], a[1] + d[1]], NR = st.rows.length - 1;
+      if (fin) { st.counts = []; S.nw(e[0], e[1], { blue: true }); S.done(NR); return; }
+      if (/^(?:Find|Start)/.test(x)) { S.at(...a); if (NR > 0) S.row(0); }
+      const eq = /(−?\d+) ([+−]) (−?\d+) = (−?\d+)/.exec(x), hz = /\b(?:right|left)\b/i.test(clean) && !/does not change/.test(clean.replace(/[^.]*changes[^.]*\./, '')) || /x-coordinate:/.test(clean), vt = /\b(?:up|down)\b/i.test(clean.replace(/\d+ up\b(?=\.)/, '')) || /y-coordinate:/.test(clean);
+      const act = /change|count|= /i.test(x) && !/does not change/.test(x), H = () => { if (d[0] && !S.has(C.upFirst ? mid : a, C.upFirst ? e : mid)) S.arrow(C.upFirst ? mid : a, C.upFirst ? e : mid, { n: true }); }, V = () => { if (d[1] && !S.has(C.upFirst ? a : mid, C.upFirst ? mid : e)) S.arrow(C.upFirst ? a : mid, C.upFirst ? mid : e, { n: true }); };
+      if (act && !/^Find/.test(x)) { if (/^Count the jumps/.test(x)) S.count(a, d[0] ? mid : e); else { if (hz && d[0]) H(); if (vt && d[1]) V(); if (!hz && !vt && eq) { if (d[0]) H(); else V(); } } }
+      if (eq) { const X = hz && d[0] ? true : vt && d[1] ? false : !!d[0]; S.eq(`${X ? 'x' : 'y'}: ${eq[0]}`); S.row(NR, X ? 'x' : 'y'); }
+      const q = /\b([xy])(?:-coordinate)? stays (−?\d+)/.exec(x), q2 = /The (−?\d+) stays the same/.exec(x);
+      if (q) { S.eq(`${q[1]} stays ${q[2]}`); S.row(NR, q[1]); } else if (q2) { const X = !d[0]; S.eq(`${X ? 'x' : 'y'} stays ${q2[1]}`); S.row(NR, X ? 'x' : 'y'); }
+      return; }
+    if (K === 'describe') {
+      const b = [C.B.x, C.B.y], c = [b[0], a[1]], dx = b[0] - a[0], dy = b[1] - a[1], w1 = v => `${Math.abs(v)} square${Math.abs(v) === 1 ? '' : 's'}`, hi = 0, vi = dx ? 1 : 0;
+      if (fin) { st.counts = []; if (dx) { S.arrow(a, c); S.say(hi, `${w1(dx)} ${dx > 0 ? 'right' : 'left'}`); } if (dy) { S.arrow(dx ? c : a, b); S.say(vi, `${w1(dy)} ${dy > 0 ? 'up' : 'down'}`); } st.rows.forEach((r, i) => { r.blue = true; r.ab = S.tour(['R', i]); }); return; }
+      if (/^Pick/.test(x)) { S.ring(...a); S.ring(...b); return; }
+      if (/Any squares right or left|^Start at [A-Z]\. Do not count/.test(x)) { S.at(...a); if (!/until/.test(x)) return; }
+      if (pr.length === 2) { S.at(...a); S.at(...b); return; }
+      let hz = dx && /\b(?:right|left)\b(?! (?:under|above))/.test(clean), vt = dy && /\b(?:up|down)\b/.test(clean); if (!hz && !vt && /jump|until|reach/i.test(x)) { if (st.last === 'v' || !dx) vt = true; else hz = true; }
+      if (hz && vt && /^Then/.test(x)) hz = false;
+      const one = (f, t, v, i, w) => { const seen = S.has(f, t); if (!seen) S.arrow(f, t); if (has(Math.abs(v))) { S.count(f, t); S.say(i, `${w1(v)} ${w}`); } else if (!seen) S.at(...t); };
+      if (/^Start at/.test(x)) S.at(...a);
+      if (hz) { st.last = 'h'; one(a, c, dx, hi, dx > 0 ? 'right' : 'left'); }
+      if (vt) { st.last = 'v'; one(dx ? c : a, b, dy, vi, dy > 0 ? 'up' : 'down'); }
+      return; }
+    const V = C.shape ? C.shape.A.v : [], N = C.nv || [];
+    const rowsFin = () => { if (st.rows.length) st.rows.forEach((r, i) => S.done(i)); };
+    if (K === 'shape' || K === 'shape-co') {
+      const d = C.d, lo = C.lo, up = C.upFirst, m1 = p => up ? [p[0], p[1] + d[1]] : [p[0] + d[0], p[1]], e = p => [p[0] + d[0], p[1] + d[1]];
+      if (fin) { st.counts = []; st.arrows = []; S.vert(); st.poly = { v: N, d, upFirst: up }; V.forEach((p, i) => S.at(...N[i])); rowsFin(); return; }
+      if (/^Put a dot|^Each vertex/.test(x)) { S.vert(true); return; }
+      const part = (p, h, n) => { const f = h === !up ? p : m1(p), t = h === !up ? m1(p) : e(p); if (f.join() !== t.join()) S.arrow(f, t, { n }); };
+      if (/^Move one/.test(x)) { S.ring(...lo); part(lo, !up, true); part(lo, up, true); S.nw(...e(lo)); return; }
+      if (/^Do the same/.test(x)) { V.forEach(p => { part(p, !up); part(p, up); S.nw(...e(p)); }); return; }
+      const z = /each ([xy])-coordinate/i.exec(x); if (!z) return; const X = z[1] === 'x';
+      if (/stays the same/.test(x)) { S.eq(`each ${z[1]} stays the same`); return; }
+      V.forEach(p => part(p, X, p === lo)); 
+      const L = [...x.matchAll(/(−?\d+ [+−] \d+)(?=\.|$)/g)].map(q => q[1]); const n2 = L.slice(0, 2).join('').length > 12 ? 1 : 2; for (let i = 0; i < L.length; i += n2) S.eq(`${z[1]}: ${L.slice(i, i + n2).join(',  ')}`);
+      return; }
+    const M = C.mir, foot = p => M.dir === 'v' ? [M.at, p[1]] : [p[0], M.at], im = p => M.dir === 'v' ? [2 * M.at - p[0], p[1]] : [p[0], 2 * M.at - p[1]];
+    if (K === 'reflect') {
+      const e = im(a), NR = st.rows.length - 1;
+      if (fin) { st.counts = []; S.nw(e[0], e[1], { blue: true, n: C.tail || '' }); S.done(NR); return; }
+      if (/^Count the squares from/.test(x)) { S.at(...a); if (pr.length) S.row(0); S.arrow(a, foot(a), { n: true }); return; }
+      if (/^Count \d/.test(x)) { S.arrow(foot(a), e, { n: true }); return; }
+      const q = /\b([xy]) stays (−?\d+)/.exec(x); if (q) { S.eq(`${q[1]} stays ${q[2]}`); S.row(NR, q[1]); if (/changes sign/.test(x)) S.eq(`${q[1] === 'x' ? 'y' : 'x'} changes sign`); }
+      return; }
+    if (K === 'reflect-shape') {
+      S.vert();
+      if (fin) { st.counts = []; st.arrows = []; st.poly = { v: N, flip: M }; N.forEach(p => S.at(...p)); rowsFin(); return; }
+      if (/on the line/.test(x)) { V.filter(p => foot(p).join() === p.join()).forEach(p => S.nw(...p)); return; }
+      if (/^Each new vertex/.test(x)) { st.arrows = []; V.forEach(p => { const e = im(p); S.tour(['B', p[0], p[1], e[0], e[1]]); }); return; }
+      S.clear(); pr.forEach((p, i) => { S.at(...p); S.arrow(p, foot(p), { n: !i }); S.arrow(foot(p), im(p), { n: !i }); }); pr.forEach(p => S.nw(...im(p))); }
+  }
+  // the act of a Make it or See it step: what the words do, and no coordinate that the child writes (the last count is a ? then)
+  function coLook(S, C, stage, i, x) {
+    const st = S.st, K = C.kind, mk = stage === 'make', O = [0, 0], a = C.start && [C.start.x, C.start.y], fr = p => ({ x: p[0], y: p[1] });
+    const rows = () => { if (st.rows.length) st.rows.forEach((r, j) => { if (!r.f && !(r.fx && r.fy)) S.tour(['R', j]); }); };
+    if (S.big) { if (mk) { if (!i) { S.tour(2); S.tour(3); } else { S.line(0); S.line(1); } } else if (!i) { S.tour(2); S.tour(3); } else if (i === C.n - 1) { S.line(0); S.line(1); S.tour(0); S.tour(1); } else { if (/x-coordinate/.test(x)) S.line(0); if (/y-coordinate/.test(x)) S.line(1); } return; }
+    if (K === 'read' || K === 'plot') {
+      const ask = K === 'read', P = C.P, f = P.find(p => p.x && p.y), f0 = f || P[0], X = (p, n) => S.arrow(O, [p.x, 0], { axis: n }), Y = (p, n) => S.arrow([p.x, 0], [p.x, p.y], { n, ask });
+      if (mk) { if (!i) { X(f0, true); Y(f0, true); st.counters = [{ x: f0.x, y: f0.y, from: O }]; return; } X(f0); Y(f0); if (f0.x) S.tour(['B', 0, 0, f0.x, 0]); if (f0.y) S.tour(['B', f0.x, 0, f0.x, f0.y]);
+        const g = /not the same point as \((−?\d+), (−?\d+)\)/.exec(x); if (g) { const e = [coNum(g[1]), coNum(g[2])]; if (coIn(C.G, e)) st.ghosts.push({ x: e[0], y: e[1], t: coP(...e) }); } return; }
+      const on = p => { S.clear(); st.p = p; if (K === 'plot') S.tour(['R', P.indexOf(p)]); if (p.x) X(p, true); if (p.y) Y(p, true); };
+      if (/is on the y-axis|the x-coordinate is 0\./.test(x)) { on(P.find(p => !p.x)); return; }
+      if (/is on the x-axis|The y-coordinate is 0\./.test(x)) { on(P.find(p => !p.y)); return; }
+      if (/[Ss]tart at 0/.test(x)) { if (f0.k) S.ring(f0.x, f0.y); if (C.quick) on(f0); else { if (K === 'plot') S.tour(['R', P.indexOf(f0)]); X(f0, true); } st.p = f0; return; }
+      if (/^(?:Then|From there)/.test(x)) { if (/dashed/.test(x)) st.track = { col: f0.x }; Y(f0, true); if (/Do the same/.test(x)) P.filter(p => p !== f0 && p.x && p.y).forEach(p => K === 'plot' ? S.tour(['R', P.indexOf(p)]) : S.at(p.x, p.y)); return; }
+      if (/^Mark/.test(x)) { if (st.p) S.cross(st.p, { n: st.p.n }); P.forEach((p, j) => { if (p !== st.p) S.tour(['R', j]); }); return; }
+      rows(); return; }
+    const d = C.d, up = C.upFirst, hv = (p, one) => { const q = up ? [p[0], p[1] + d[1]] : [p[0] + d[0], p[1]], e = [p[0] + d[0], p[1] + d[1]]; return [[p, q], [q, e]].filter(z => z[0].join() !== z[1].join()); };
+    if (K === 'move' || K === 'mark') {
+      const L = hv(a), e = [a[0] + d[0], a[1] + d[1]];
+      if (mk) { L.forEach(z => S.arrow(z[0], z[1], { n: true })); st.counters = [{ x: e[0], y: e[1], from: i ? null : a, up }]; if (i) S.at(...e); return; }
+      if (K === 'mark') { if (/^Start/.test(x)) { S.ring(...a); st.track = d[0] && !up ? { row: a[1] } : { col: a[0] }; S.arrow(L[0][0], L[0][1], { n: true }); } else if (/^From there/.test(x)) S.arrow(L[1][0], L[1][1], { n: true }); else S.at(...e); return; }
+      if (/^(?:Find|Start)/.test(x)) { S.ring(...a); if (!C.quick) return; }
+      if (/^There is no move right/.test(x)) { S.eq('x stays the same'); return; } if (/^There is no move up/.test(x)) { S.eq('y stays the same'); return; }
+      [['x', d[0]], ['y', d[1]]].forEach(([c, v]) => { if (v && new RegExp(`${c}-coordinate`).test(x) && !/^Find/.test(x)) { const h = c === 'x', z = L.find(q => (q[0][1] === q[1][1]) === h); S.arrow(z[0], z[1], { n: true }); const m = new RegExp(`${c}-coordinate: (−?\\d+ [+−] \\d+)`).exec(x); S.eq(m ? `${c}: ${m[1]} = ?` : `${c}: ${v > 0 ? 'add' : 'take away'} ${Math.abs(v)}`); } });
+      if (/^(?:Write|Mark)/.test(x)) { if (/^Mark/.test(x)) S.at(...e); rows(); }
+      return; }
+    if (K === 'describe') {
+      const b = [C.B.x, C.B.y], c = [b[0], a[1]], hs = c.join() !== a.join(), vs = c.join() !== b.join(), H = n => { if (hs) S.arrow(a, c, { n, ask: true }); }, V = n => { if (vs) S.arrow(c, b, { n, ask: true }); };
+      if (mk) { H(true); V(true); st.counters = [{ x: b[0], y: b[1], from: i ? null : a }]; if (i) rows(); return; }
+      if (/^Pick/.test(x)) { S.ring(...a); S.ring(...b); return; }
+      if (/^Write/.test(x)) { rows(); return; }
+      if (/does not change/.test(x)) { S.at(...a); return; }
+      if (/^(?:Then|Up)/.test(x) || !hs) { if (!hs) S.ring(...a); V(true); } else { S.ring(...a); H(true); }
+      return; }
+    const v = C.shape ? C.shape.A.v : [], lo = C.lo;
+    if (K === 'shape' || K === 'shape-co') {
+      const e = p => [p[0] + d[0], p[1] + d[1]];
+      if (mk) { if (i) hv(lo).forEach(z => S.arrow(z[0], z[1], { n: true })); st.counters = v.map(p => i ? { x: e(p)[0], y: e(p)[1], from: p, up } : fr(p)); if (!i) v.forEach(p => S.at(...p)); return; }
+      if (/^(?:Put a dot|The vertices)/.test(x)) { S.vert(true); return; }
+      S.vert();
+      if (/^Move one/.test(x)) { const tr = hv(lo); S.ring(...lo); st.track = !up && d[0] ? { row: lo[1] } : { col: lo[0] }; tr.forEach(z => S.arrow(z[0], z[1], { n: true })); S.nw(...e(lo)); return; }
+      if (/^Do the same/.test(x)) { v.forEach(p => { if (p !== lo) S.at(...p); hv(p).forEach(z => S.arrow(z[0], z[1])); }); return; }
+      if (/^Join/.test(x)) { v.forEach((p, j) => { const q = e(p), r = e(v[(j + 1) % v.length]); S.tour(['B', q[0], q[1], r[0], r[1]]); }); return; }
+      const z = /each ([xy])-coordinate/.exec(x); if (z) { if (/stays the same/.test(x)) S.eq(`each ${z[1]} stays the same`); else { const h = z[1] === 'x', q = h ? d[0] : d[1]; v.forEach(p => { const g = hv(p).find(w => (w[0][1] === w[1][1]) === h); S.arrow(g[0], g[1], { n: p === lo }); }); S.eq(`each ${z[1]}: ${q > 0 ? 'add' : 'take away'} ${Math.abs(q)}`); } return; }
+      rows(); return; }
+    const M = C.mir, foot = p => M.dir === 'v' ? [M.at, p[1]] : [p[0], M.at], im = p => M.dir === 'v' ? [2 * M.at - p[0], p[1]] : [p[0], 2 * M.at - p[1]], pts = K === 'reflect' ? [a] : v, p0 = K === 'reflect' ? a : C.p0, A = (p, n) => { S.arrow(p, foot(p), { n }); S.arrow(foot(p), im(p), { n }); };
+    if (K === 'reflect-shape') S.vert();
+    if (mk) { st.counters = pts.map(fr); if (!i) { const y = C.G; pts.forEach(p => S.at(...p)); S.tour(M.dir === 'v' ? ['B', M.at, y.yr[0], M.at, y.yr[1]] : ['B', y.xr[0], M.at, y.xr[1], M.at]); } else { pts.forEach(p => A(p, p === p0)); pts.forEach(p => { const e = im(p); if (e.join() !== p.join()) st.counters.push(fr(e)); }); } return; }
+    if (/^Count the squares from/.test(x)) { if (K !== 'reflect') S.ring(...p0); S.arrow(p0, foot(p0), { n: true }); return; }
+    if (/^Count the same/.test(x)) { S.arrow(foot(p0), im(p0), { n: true }); if (K !== 'reflect') S.nw(...im(p0)); return; }
+    if (/^Do the same/.test(x)) { v.forEach(p => { if (p !== p0) S.at(...p); A(p); }); return; }
+    if (/^Join/.test(x)) { v.forEach((p, j) => { const q = im(p), r = im(v[(j + 1) % v.length]); S.tour(['B', q[0], q[1], r[0], r[1]]); }); return; }
+    if (K === 'reflect') S.at(...im(a)); rows();
+  }
   const CO_SH = { triangle: 3, rectangle: 4, square: 4 };
   T.push({ id: 'coordinates', match(t, ctx) {
     ctx = ctx || {};
@@ -12088,8 +12320,22 @@
       qk = see[0];
     } else return null;
     if (see.some(s => /undefined|NaN/.test(s.text) || /^So\b/.test(s.text)) || make.some(s => /undefined|NaN/.test(s.text))) return null;
-    if (quick) return { type: 'coordinates', kind, make: [], see: [qk || see[0]] };
-    return { type: 'coordinates', kind, make, see };
+    const mk = quick ? [] : make, sl = quick ? [qk || see[0]] : see, big = !G && given && kind === 'move';
+    if (G || big) {   // every step draws the same grid from its own words (coScene, coBig)
+      const h = m && Array.isArray(m[0]) && m.find(z => D[z[1]]), d = h ? [m.reduce((s, z) => s + D[z[1]][0] * z[0], 0), m.reduce((s, z) => s + D[z[1]][1] * z[0], 0)] : [0, 0], A = shape && shape.A.v, two = kind === 'describe', XY = (p, nm, on, cap) => ({ x: p[0], y: p[1], nm, fx: on, fy: on, cap });
+      const flip = p => mir.dir === 'v' ? [2 * mir.at - p[0], p[1]] : [p[0], 2 * mir.at - p[1]], nv = !A || two ? [] : mir ? A.map(flip) : A.map(p => [p[0] + d[0], p[1] + d[1]]), off = p => mir.dir === 'v' ? Math.abs(p[0] - mir.at) : Math.abs(p[1] - mir.at);
+      const C = { kind, G, P, start, B, d, shape, mir: mir || null, tail, nv, quick, n: sl.length, upFirst: !!(h && D[m[0][1]][1] && m[1]), eqs: kind === 'move' || kind === 'mark' && given || kind === 'shape' && !!G.lab || kind === 'shape-co' || kind === 'reflect',
+        lo: A && A.slice().sort((p, q) => p[1] - q[1] || p[0] - q[0])[0], p0: A && mir && A.filter(off).sort((p, q) => off(p) - off(q))[0],
+        pts: kind === 'plot' || vshape ? [] : given && start ? [start, two ? B : null].filter(Boolean).map(p => ({ x: p.x, y: p.y, n: p.n || '', mk: p.mk })) : ptsAll, shapes: vshape ? [vshape] : A ? (two ? [shape.A, Object.assign({ fill: '#F6C38B' }, shape.B)] : [shape.A]) : [] };
+      C.lx = tail === 'join' && P.length > 1 && P[1].y > P[0].y;   // letters on the left of a line that goes up
+      C.rows = kind === 'read' ? P.map(p => XY([p.x, p.y], p.n || '', false, p.k && p.k !== 'vertex' ? cap(p.k) : '')) : kind === 'plot' ? P.map(p => XY([p.x, p.y], p.n, true))
+        : kind === 'move' || kind === 'mark' && given ? [XY([start.x, start.y], start.n || '', given, 'Start'), XY([start.x + d[0], start.y + d[1]], '', false, 'New point')] : kind === 'reflect' ? [XY([start.x, start.y], start.n, false, 'Point'), XY(flip([start.x, start.y]), tail, false, 'Image')]
+        : two ? [start.x !== B.x, start.y !== B.y].filter(Boolean).map(() => ({ txt: '? squares' })) : A && tail === 'write' ? nv.map((p, i) => XY(p, '', false, i ? '' : 'New vertices')) : [];
+      const draw = big ? coBig : coScene, look = (st, X) => (S, i) => coLook(S, C, st, i, X[i].text);
+      mk.forEach((x, i) => { x.pic = () => draw(C, look('make', mk), i); });
+      sl.forEach((x, i) => { x.pic = () => draw(C, look('see', sl), i); x.always = 'all'; x.write = (said, now, o) => draw(C, (S, j) => coSay(S, C, String(o.all[j]), j === o.k && !!o.last), o.k); });
+    }
+    return { type: 'coordinates', kind, make: mk, see: sl };
   } });
 
   /* ---------------------------------------------------------------- add-sub-fractions: add and subtract fractions (G2-G5)
