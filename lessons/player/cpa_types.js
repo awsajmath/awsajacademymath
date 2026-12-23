@@ -228,7 +228,7 @@
     return `<rect x="${x + 8}" y="${base - 150}" width="30" height="150" rx="3" fill="${col}" stroke="${st}" stroke-width="2" ${dash}/>`;
   }
   function towersPic(step, k, start, o) {   // start (a box) then k towers of step, each with its running total
-    o = o || {}; const big = step >= 10, cw = 24, ch = 24, tw = big ? 52 : 46, gap = 18, sx = start ? 130 : 30;
+    o = o || {}; const big = step >= 10, cw = 24, ch = 24, tw = big ? 52 : 46, gap = 18, sx = start ? (start >= 1000 ? 170 : 130) : 30;
     const uh = step === 10 ? 160 : step === 100 ? 46 : step === 1000 ? 48 : 150;
     const H = big ? uh + 150 : Math.min(12, step) * ch + 120, W = sx + k * (tw + gap) + 50, base = H - 60; let s = '';
     if (start) s += box(72, H - 90, fmt(start), RED, 24) + txt(72, H - 50, 'start', { size: 18, w: 500, fill: '#5F6B7A' });
@@ -236,7 +236,7 @@
     for (let t = 0; t < k; t++) { const x = sx + t * (tw + gap), gone = o.back && t >= k - (o.gone || 0), col = gone ? '#fff' : t === k - 1 && o.now ? '#F2B705' : BLUE;
       if (big) s += unitPic(step, x, base, col, gone);
       else for (let c = 0; c < step; c++) s += `<rect x="${x + 11}" y="${H - 84 - c * ch}" width="${cw}" height="${ch}" fill="${col}" stroke="${gone ? MUTE : INK}" stroke-width="1.6" ${gone ? 'stroke-dasharray="4 3"' : ''}/>`;
-      const v = o.vals ? o.vals[t] : null; if (v != null) s += txt(x + 23, H - 34, fmt(v), { size: v >= 1000 ? 18 : 22, w: 700, fill: gone ? MUTE : INK });
+      const v = o.vals ? o.vals[t] : null; if (v != null) s += txt(x + 23, H - 34, typeof v === 'string' ? v : fmt(v), { size: String(v).length > 3 ? 18 : 24, w: 700, fill: v === '?' ? GOLD : gone ? '#5F6B7A' : INK });
       if (gone) { const top = big ? base - uh : H - 84 - (step - 1) * ch, bot = big ? base : H - 60;
         s += `<path d="M${x + 4} ${top}L${x + 44} ${bot}M${x + 44} ${top}L${x + 4} ${bot}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; } }
     if (o.dots) s += txt(W - 26, H - 60, '...', { size: 30 });
@@ -259,13 +259,188 @@
       if (v === at) s += `<circle cx="${x + bw / 2}" cy="54" r="20" fill="${RED}" stroke="${INK}" stroke-width="2"/><path d="M${x + bw / 2} 76L${x + bw / 2} 88" stroke="${INK}" stroke-width="3"/>`; }
     return svg(W, 180, s);
   }
-  function stairPic(seq, shown) {   // one cube tower per number (counting in 1s within 10): taller or shorter by 1 cube each time
+  function stairPic(seq, shown, lab) {   // one cube tower per number (counting in 1s within 10): taller or shorter by 1 cube each time
     const n = seq.length, ch = 24, tw = 46, gap = 16, top = Math.max(...seq), H = top * ch + 90, W = 30 + n * (tw + gap) + 20; let s = '';
     seq.forEach((v, t) => { const x = 30 + t * (tw + gap), on = t < shown;
       for (let c = 0; c < v; c++) s += `<rect x="${x + 11}" y="${H - 84 - c * ch}" width="24" height="${ch}" fill="${on ? BLUE : '#fff'}" stroke="${on ? INK : MUTE}" stroke-width="1.6" ${on ? '' : 'stroke-dasharray="4 3"'}/>`;
-      s += txt(x + 23, H - 34, fmt(v), { size: 22, w: 700, fill: on ? INK : BLUE }); });
+      const q = lab && lab(t); s += txt(x + 23, H - 34, q || fmt(v), { size: 24, w: 700, fill: q ? GOLD : on ? INK : BLUE }); });
     return svg(W, H, s);
   }
+  /* the problem's own track, read from the card: every row of boxes (or labels under a line) with a box to fill or a number in each place */
+  function csqRead(el, step, back) {
+    if (!el || !el.querySelectorAll) return [];
+    const out = [], A = (e, k) => parseFloat(e.getAttribute(k)) || 0, num = s => /^\d{1,3}(,\d{3})+$|^\d+$/.test(s) ? +s.replace(/,/g, '') : null;
+    const put = (p, line) => { if (p.length < 3 || p.length > 13 || !p.some(q => q != null)) return;
+      let k = p.map((q, i) => i).filter(i => p[i] != null); let d = k.length > 1 ? (p[k[1]] - p[k[0]]) / (k[1] - k[0]) : (back ? -1 : 1) * (step || 1);
+      if (line && back && k.length === 1 && k[0] === p.length - 1) { p.reverse(); k[0] = 0; d = -(step || 1); p.rev = 1; }
+      if (!d || d % 1) return; const v = p.map((q, i) => p[k[0]] + d * (i - k[0])); if (v.some((x, i) => x < 0 || (p[i] != null && p[i] !== x))) return;
+      out.push({ v, given: Array.from(p, q => q != null), d, line, rev: p.rev }); };
+    [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm'))).forEach(S => {
+      const own = e => e.closest('svg') === S, T0 = [...S.querySelectorAll('text')].filter(own).map(e => ({ x: A(e, 'x'), y: A(e, 'y'), n: num(e.textContent.trim()) })).filter(q => q.n != null); if (!T0.length) return;
+      const R = [...S.querySelectorAll('rect')].filter(own).map(e => ({ x: A(e, 'x') + A(e, 'width') / 2, y: A(e, 'y') + A(e, 'height') / 2, w: A(e, 'width'), h: A(e, 'height') })).filter(r => r.w > 14 && r.h > 14 && r.w < 260);
+      const it = R.map(r => { const q = T0.find(z => !z.u && Math.abs(z.x - r.x) < r.w / 2 && Math.abs(z.y - r.y) < r.h * .6); if (q) q.u = 1; return { x: r.x, y: r.y, n: q ? q.n : null, r: 1 }; }).concat(T0.filter(z => !z.u).map(z => ({ x: z.x, y: z.y, n: z.n })));
+      const line = it.some(q => !q.r), rows = []; it.sort((a, b) => a.y - b.y).forEach(q => { const w = rows.find(r => Math.abs(r[0].y - q.y) < 32); w ? w.push(q) : rows.push([q]); });
+      rows.forEach(r => { r.sort((a, b) => a.x - b.x); const g = r.slice(1).map((q, i) => q.x - r[i].x), m = Math.max(...g); if (g.length < 2 || m < 12 || Math.min(...g) < m * .85) return; put(r.map(q => q.n), line); }); });
+    if (!out.length) { const g = el.querySelectorAll('.seqglue'); if (g.length === 1) { const c = g[0].cloneNode(true); c.querySelectorAll('.jbox').forEach(j => { j.textContent = '_'; });
+      const p = c.textContent.replace(/(\d),(\d{3})\b/g, '$1$2').split(',').map(z => z.trim()).filter(Boolean); if (p.every(z => /^(\d+|_)$/.test(z))) put(p.map(z => z === '_' ? null : +z), false); } }
+    return out;
+  }
+  /* rows of boxes: q.t = what each box shows, q.blue = boxes in blue, q.arc = boxes a jump lands on (q.from: where it starts), q.cnt = the jumps counted,
+     q.mk = the box with the counter, q.ring / q.no = ringed or crossed, q.lab = the row's name, q.rule = its rule; o.pick = answer cards, o.foot = a line below */
+  function csqRows(rows, o) {
+    o = o || {}; const dg = Math.max(2, ...rows.map(q => Math.max(...q.t.map(z => String(z == null ? '' : z).length)))), long = Math.max(...rows.map(q => q.t.length)) > 11, bw = long ? Math.max(46, dg * 15 + 14) : Math.max(62, dg * 17 + 22), lw = rows.some(q => q.lab) ? Math.max(...rows.map(q => String(q.lab || '').length)) * 15 + 26 : 0, n = Math.max(...rows.map(q => q.t.length + (q.off || 0)));
+    const pk = o.pick || [], cw = c => Math.max(64, String(c.s).length * 18 + 26), pw = pk.reduce((a, c) => a + cw(c) + 18, 0), side = rows.some(q => q.pick) ? 3 * 82 + 40 : 0, W = Math.max(lw + n * bw + 60 + side, pw + 60, 360);
+    let s = defs, y = 0, cs = '';   // the answer cards come first in the drawing: when a step asks, the ? goes in the track, not on a card
+    const card = (c, x, yy) => { const w = cw(c), col = c.ring ? (c.blue ? BLUE : GOLD) : MUTE; return `<rect x="${x}" y="${yy}" width="${w}" height="54" rx="12" fill="#fff" stroke="${MUTE}" stroke-width="2.4"/>` + txt(x + w / 2, yy + 28, c.s, { size: 27, w: 700, fill: c.blue ? BLUE : INK }) +
+      (c.ring ? `<ellipse cx="${x + w / 2}" cy="${yy + 27}" rx="${w / 2 + 7}" ry="34" fill="none" stroke="${col}" stroke-width="4.5"/>` : '') + (c.no ? `<path d="M${x + 8} ${yy + 46}L${x + w - 8} ${yy + 8}" stroke="#8A94A3" stroke-width="4" stroke-linecap="round"/>` : ''); };
+    rows.forEach(q => { const up = q.arc || q.mk != null || q.room, Y = y + (up ? 84 : 14), X = (W - side - lw - (q.t.length + (q.off || 0)) * bw) / 2 + lw + (q.off || 0) * bw, L = rows.length > 1 || lw ? 24 + lw : X;
+      const x0 = i => L + (q.off || 0) * bw * (L === X ? 0 : 1) + (q.rev ? q.t.length - 1 - i : i) * bw, xl = Math.min(x0(0), x0(q.t.length - 1));
+      if (q.lab) s += txt(20, Y + 31, q.lab, { size: 24, w: 700, anchor: 'start', fill: '#5F6B7A' });
+      q.t.forEach((z, i) => { const x = x0(i), b = (q.blue || []).includes(i);
+        s += `<rect x="${x}" y="${Y}" width="${bw}" height="60" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+        if (z != null && z !== '') { const tt = txt(x + bw / 2, Y + 32, z, { size: z === '?' ? 32 : long ? 25 : 28, w: b || z === '?' ? 800 : 700, fill: z === '?' ? GOLD : b ? BLUE : INK }), a = (q.tour || []).indexOf(i); s += a >= 0 && q.fresh && q.fresh.includes(i) ? fdpAt(a, tt) : tt; }
+        if ((q.ring || []).includes(i)) s += `<ellipse cx="${x + bw / 2}" cy="${Y + 30}" rx="${bw / 2 + 1}" ry="36" fill="none" stroke="${b ? BLUE : GOLD}" stroke-width="4.5"/>`;
+        if ((q.no || []).includes(i)) s += `<path d="M${x + 10} ${Y + 50}L${x + bw - 10} ${Y + 10}" stroke="#8A94A3" stroke-width="4" stroke-linecap="round"/>`; });
+      (q.tour || []).forEach((i, a) => { s += fdpG(a, x0(i), Y, bw, 60); });
+      (q.arc || []).forEach((j, c) => { const f = q.from ? q.from[c] : j - 1, a = x0(f) + bw / 2, b = x0(j) + bw / 2, e = b > a ? -5 : 5, h = Math.min(56, 44 + 5 * Math.abs(j - f));
+        s += `<path d="M${a} ${Y - 4}Q${(a + b) / 2} ${Y - h - 12} ${b + e} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; if (q.cnt) s += txt((a + b) / 2, Y - 54, c + 1, { size: 22, fill: '#6E4300' }); else if (q.sg) s += txt((a + b) / 2, Y - 54, q.sg, { size: 19, fill: '#6E4300' }); });
+      if (q.mk != null) { const x = x0(q.mk) + bw / 2; s += `<circle cx="${x}" cy="${Y + 60 + 20}" r="13" fill="${RED}" stroke="${INK}" stroke-width="2"/>`; }
+      if (q.pick) { let x = xl + q.t.length * bw + 46; q.pick.forEach(c => { cs += card(c, x, Y + 3); x += cw(c) + 18; }); }
+      y = Y + 60 + (q.mk != null || q.low ? 42 : 12);
+      if (q.rule || q.rr) { if (q.rule) s += txt(xl + (q.t.length * bw) / 2, y + 16, q.rule, { size: 24, w: 700, fill: '#6E4300' }); y += 36; }
+      y += rows.length > 1 ? 12 : 0; });
+    if (pk.length) { let x = (W - pw + 18) / 2; y += 14; pk.forEach(c => { cs += card(c, x, y + 8); x += cw(c) + 18; }); y += 76; }
+    if (o.foot || o.fr) { if (o.foot) s += txt(W / 2, y + 28, o.foot, { size: 32, w: 800, fill: o.fc || BLUE }); y += 56; }
+    return svg(W, y + 8, cs + s);
+  }
+  /* equal groups, each with its total under it (beside it for rows): q.kind, q.n groups of q.per; q.t = totals shown, q.tour = groups to go round */
+  function csqGroups(q) {
+    const k = q.kind, per = q.per, n = q.n, t = q.t || [], tour = q.tour || [], fresh = q.fresh || []; let s = '', W, H; const lab = (i, x, y) => { if (t[i] == null || t[i] === '') return ''; const b = q.blue && q.blue(i), z = txt(x, y, t[i], { size: t[i] === '?' ? 32 : 28, w: 800, fill: t[i] === '?' ? GOLD : b ? BLUE : '#6E4300' }), a = tour.indexOf(i); return a >= 0 && fresh.includes(i) ? fdpAt(a, z) : z; };
+    const slot = (x, y) => `<rect x="${x - 36}" y="${y - 23}" width="72" height="44" rx="8" fill="#fff" stroke="${MUTE}" stroke-width="2"/>`;
+    if (k === 'rows') { const c = Math.min(46, 460 / per), rh = c + 12; W = per * c + 190; H = n * rh + 24;
+      for (let i = 0; i < n; i++) { const y = 14 + i * rh; for (let j = 0; j < per; j++) s += `<circle cx="${30 + c * (j + .5)}" cy="${y + c / 2}" r="${c * .4}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; const lx = per * c + 100, ly = y + c / 2 + 1; s += slot(lx, ly) + lab(i, lx, ly); if (tour.includes(i)) s += fdpG(tour.indexOf(i), 24, y - 3, per * c + 12, c + 6); }
+      return svg(W, H, s); }
+    if (k === 'frame') { const c = 74; W = 5 * c + 60; H = 2 * c + 90; for (let i = 0; i < 5; i++) { const x = 30 + i * c; for (let j = 0; j < 2; j++) { s += `<rect x="${x}" y="${14 + j * c}" width="${c}" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; if (i < q.on) s += `<circle cx="${x + c / 2}" cy="${14 + (j + .5) * c}" r="27" fill="${RED}" stroke="${INK}" stroke-width="2"/>`; } if (tour.includes(i)) s += fdpG(tour.indexOf(i), x, 14, c, 2 * c); s += lab(i, x + c / 2, 2 * c + 44); } return svg(W, H, s); }
+    if (k === 'stair') { const top = per * n, c = Math.min(22, 330 / top), w = 84; W = n * w + 40; H = top * c + 80; const B = top * c + 14;
+      for (let i = 0; i < n; i++) { const x = 20 + i * w, h = (i + 1) * per; if (i < q.on) { for (let j = 0; j < h; j++) s += `<rect x="${x + w / 2 - c * .75}" y="${B - (j + 1) * c}" width="${c * 1.5}" height="${c}" fill="${j >= h - per && i ? '#F2B705' : BLUE}" stroke="${INK}" stroke-width="1.2"/>`; } s += slot(x + w / 2, B + 34) + lab(i, x + w / 2, B + 34); if (tour.includes(i)) s += fdpG(tour.indexOf(i), x + 14, i < q.on ? B - h * c - 3 : B + 6, w - 28, i < q.on ? h * c + 6 : 54); }
+      return svg(W, H, s); }
+    const cols = k === 'rod' || k === 'straw' ? (n > 7 ? 5 : n) : n > 8 ? 5 : n > 5 ? Math.ceil(n / 2) : n, sz = { plate: [112, 104], ring: [124, 116], coin: [92, 92], fifty: [104, 88], flat: [108, 104], rod: [86, 196], straw: [92, 136] }[k], [gw, gh] = sz, cw = gw + 14; W = cols * cw + 30; H = Math.ceil(n / cols) * (gh + 76) + 10;
+    const P = { 1: [[0, 0]], 2: [[-.45, 0], [.45, 0]], 3: [[0, -.45], [-.48, .4], [.48, .4]], 4: [[-.45, -.45], [.45, -.45], [-.45, .45], [.45, .45]], 5: [[-.55, -.5], [.55, -.5], [0, 0], [-.55, .5], [.55, .5]] }[per] || Array.from({ length: per }, (_, i) => [((i % 5) - 2) * .32, (Math.floor(i / 5) - (Math.ceil(per / 5) - 1) / 2) * .4]);
+    for (let i = 0; i < n; i++) { const x = 22 + (i % cols) * cw, y = 10 + Math.floor(i / cols) * (gh + 76), cx = x + gw / 2, cy = y + gh / 2;
+      if (k === 'plate' || k === 'ring') { s += `<ellipse cx="${cx}" cy="${cy}" rx="${gw / 2}" ry="${gh / 2}" fill="#fff" stroke="${k === 'ring' ? BLUE : INK}" stroke-width="2.6"/>`; P.forEach(p => { const a = cx + p[0] * gw * .42, b = cy + p[1] * gh * .46; s += q.star ? `<path d="M${Array.from({ length: 10 }, (_, m) => { const r = m % 2 ? 6 : 14, g = Math.PI * (m / 5 - .5); return `${(a + r * Math.cos(g)).toFixed(1)} ${(b + r * Math.sin(g)).toFixed(1)}`; }).join('L')}Z" fill="#F2B705" stroke="${INK}" stroke-width="1.6"/>` : `<circle cx="${a}" cy="${b}" r="12" fill="${RED}" stroke="${INK}" stroke-width="1.8"/>`; }); }
+      else if (k === 'coin') s += `<circle cx="${cx}" cy="${cy}" r="42" fill="#FBE7A8" stroke="${INK}" stroke-width="2.6"/>` + txt(cx, cy + 2, per, { size: 32, w: 800 });
+      else if (k === 'fifty') s += `<rect x="${x}" y="${y + 12}" width="${gw}" height="${gh - 12}" rx="6" fill="#F3DDBB" stroke="${INK}" stroke-width="2.4"/><rect x="${x - 3}" y="${y}" width="${gw + 6}" height="20" rx="4" fill="#E3BF8C" stroke="${INK}" stroke-width="2.4"/>` + txt(cx, y + 54, per, { size: 30, w: 800 });
+      else if (k === 'flat') { s += `<rect x="${x + 4}" y="${y + 2}" width="100" height="100" fill="${BLUE}" stroke="${INK}" stroke-width="2.4"/>`; for (let c = 1; c < 10; c++) s += `<path d="M${x + 4 + c * 10} ${y + 2}V${y + 102}M${x + 4} ${y + 2 + c * 10}H${x + 104}" stroke="#0D3C78" stroke-width="1"/>`; }
+      else if (k === 'rod') for (let c = 0; c < 10; c++) s += `<rect x="${cx - 13}" y="${y + c * 19.4}" width="26" height="19.4" fill="${BLUE}" stroke="${INK}" stroke-width="1.5"/>`;
+      else { for (let c = 0; c < 10; c++) s += `<rect x="${cx - 35 + c * 7}" y="${y}" width="7" height="${gh - 6}" fill="${c % 2 ? '#F6C667' : '#F2B705'}" stroke="${INK}" stroke-width="1"/>`; s += `<rect x="${cx - 38}" y="${y + 56}" width="76" height="14" rx="4" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }
+      s += slot(cx, y + gh + 36) + lab(i, cx, y + gh + 36); if (tour.includes(i)) s += fdpG(tour.indexOf(i), x - 5, y - 6, gw + 10, gh + 12); }
+    return svg(W, H, s);
+  }
+  /* numbers sorted by where they are: before the start, in the count, after the end; a card joins its part when the words get to it */
+  function csqZones(z, cards, hot) {
+    const w = 250, n = z.length, W = n * w + 40; let s = `<path d="M20 118H${W - 14}" stroke="${INK}" stroke-width="4"/><path d="M${W - 28} 109L${W - 12} 118L${W - 28} 127" fill="none" stroke="${INK}" stroke-width="4"/>`;
+    z.forEach((q, i) => { const x = 20 + i * w; if (q.yes) s += `<rect x="${x + 2}" y="66" width="${w - 4}" height="52" fill="#E8F0FB"/>`; s += txt(x + w / 2, 32, q.name, { size: 24, w: 700, fill: q.yes ? INK : '#5F6B7A' });
+      if (i) s += `<path d="M${x} 62V132" stroke="${INK}" stroke-width="4"/>`; if (i) s += txt(x, 154, z[i].at, { size: 28, w: 800 }); 
+      const L = cards.filter(c => c.z === i); L.forEach((c, j) => { const cx = x + w / 2 + ((j % 2) - (Math.min(L.length, 2) - 1) / 2) * 104, cy = 208 + Math.floor(j / 2) * 78; s += `<rect x="${cx - 36}" y="${cy - 27}" width="72" height="54" rx="12" fill="#fff" stroke="${MUTE}" stroke-width="2.4"/>` + txt(cx, cy + 1, c.s, { size: 27, w: 700, fill: c.blue ? BLUE : INK }) + (q.yes && c.ring ? `<ellipse cx="${cx}" cy="${cy}" rx="44" ry="33" fill="none" stroke="${c.blue ? BLUE : GOLD}" stroke-width="4.5"/>` : ''); }); });
+    return svg(W, 330, s + (hot != null ? fdpG(0, hot ? 20 + w : 20 + w - 30, hot ? 64 : 60, hot ? w - 4 : 60, hot ? 56 : 112) : ''));
+  }
+  /* the written steps of a count: the numbers the step says go in one after another, ? where the answer goes; null = a plain "a + step, what comes next?" count, drawn by the player's own number line */
+  function csqWrite(C) {
+    const flat = z => String(z || '').replace(/\u00a0/g, ' ').replace(/^\s*Answer\s*/, '').trim();
+    const said = z => NUMS(String(z).replace(/(\d) ?[−-] ?[\d,]*\d/g, '$1 ').replace(/[+−-] ?[\d,]*\d/g, ' ').replace(/\bin [\d,]*\ds\b|\b\d[\d,]* (?:more|less|times|jumps?|box(?:es)?|fingers?|counters?|apples|stars|rows?|rings?|hundreds|tens|pencils|answer|straws|bundles?|plates?|towers?|new)\b|\bjumps? of \d+|\bCount on \d+(?=:)|\bJump \d+\b(?! *,)|\b\d+s track|\b(?:track|step back|under) \d+\b/gi, ' '));
+    const t = C.t, seq = (a, d, n) => Array.from({ length: n }, (_, i) => a + d * i);
+    return (all0, now, o) => {
+      o = o || {}; const all = (o.all || []).map(flat), k = o.k || 0, last = !!o.last, A = all.join(' '), S = all.slice(0, k + 1), sd = S.join(' '); now = flat(now);
+      if (/What comes (?:next|before)\?.*= ?\?/.test(A)) return null;
+      const isR = z => /^Read (?:the choices|it)/.test(z), nums = z => isR(z) ? [] : said(z), cum = S.reduce((a, z) => a.concat(nums(z)), []), old = S.slice(0, -1).reduce((a, z) => a.concat(nums(z)), []), cur = nums(now), has = re => re.test(sd);
+      const isLast = last, W1 = all[all.length - 1] || '';
+      /* ---- equal groups */
+      const g = /Each (plate|rod|row|ring|counter|box|bundle|tower) (?:has|is|is worth)\b/i.exec(all[0]), hun = /^Count the (hundreds|tens)\./.test(all[0]);
+      const frame = /in the frame\. Say 2/.test(all[0]), arr = /^Count the rows: \d/.test(all[0]), box50 = /pencils/.test(A) && /There are \d+ boxes/.test(A);
+      if (g || hun || frame || arr || box50) {
+        const per = C.step || 10, stair = g && /tower/i.test(g[1]); let tot = said(A).filter(x => x % per === 0 && x > 0); const mx = Math.max(...tot), n = Math.round(mx / per);
+        if (n >= 2 && n <= 10) {
+          const kind = stair ? 'stair' : frame ? 'frame' : arr || (g && /row/i.test(g[1])) ? 'rows' : hun ? (/hundreds/.test(all[0]) ? 'flat' : /5 tens/.test(t) || /bundle|rod/i.test(A) ? 'rod' : 'coin') : box50 ? 'fifty' : g && { plate: 'plate', rod: 'rod', ring: 'ring', counter: 'coin', box: 'fifty', bundle: 'straw' }[g[1].toLowerCase()];
+          const eh = /Each \w+ (?:has|is|is worth) [\d,]+/, ga = S.slice(0, -1).reduce((a, z) => a.concat(nums(z.replace(eh, ''))), []), gc = nums(now.replace(eh, '')), one = !/missing|next numbers|we write/i.test(W1), ix = x => Math.round(x / per) - 1, ok = a => a.filter(x => x >= per && x <= mx && x % per === 0).map(ix), on = stair ? (/Keep counting/i.test(t) || /Count on \d/.test(A) ? Math.max(/Count on \d/.test(A) ? n - 1 : 5, 1 + Math.max(-1, ...ok(ga.concat(gc)))) : n) : n;
+          const sh = new Set(ok(ga.concat(gc)).filter(i => !(k === 0 && !/^Count the/.test(now)) || frame)); if (last) for (let i = 0; i < n; i++) sh.add(i);
+          if (stair && /Count on \d/.test(now)) sh.add(n - 1);
+          let tr = last ? [] : ok(gc), had = new Set(ok(ga)); if (k === 0 && !hun && !frame) tr = []; const nw = [...new Set(tr)].filter(i => !had.has(i)); let tour = nw;
+          if (!nw.length && !last) tour = /\bEach\b/.test(now) && !/There are|1 number each/.test(now) ? [0] : seq(0, 1, n);
+          const steady = seq(0, 1, n).map(i => sh.has(i) ? fmt((i + 1) * per) : i === n - 1 && !last ? '?' : ''), gaps = NUMS(W1);
+          return csqGroups({ kind, star: /star/i.test(t), per, n, on: frame ? Math.max(0, ...ok(ga.concat(gc)).map(i => i + 1)) : on, t: steady, tour, fresh: nw, blue: i => last && (one ? i === n - 1 : gaps.includes((i + 1) * per)) }); }
+      }
+      /* ---- a list someone says, checked against the real count */
+      const Q = /(?:: |from \d+: )[“"]?((?:\d+, )+\d+)[.,”"]*/.exec(t), who = /\b([A-Z][a-z]+) (?:counts?|says?|said)\b/.exec(t);
+      if (Q && who && /right|True or False|mistake/.test(t)) {
+        const L = NUMS(Q[1]), d = (L[1] - L[0]) || 1; let bad = L.findIndex((x, i) => i && x !== L[0] + d * i);
+        if (bad > 0) { const v = seq(L[0], d, bad + 1), wr = new RegExp(`\\b${who[1]} (?:said|says) ${L[bad]}\\b`), seen = wr.test(sd), turn = /turns around/.test(now);
+          const rows = [{ lab: who[1], t: L.map(fmt), ring: seen ? (has(/turns around/) ? L.map((_, i) => i).filter(i => i >= bad) : [bad]) : [], tour: turn ? L.map((_, i) => i).filter(i => i >= bad) : [] }];
+          const q = csqFill({ v, given: v.map(() => false), d }, { cum, old, cur, last }); if (/comes \d|is \d+\.$|more than|less than/.test(now) && q.arc.indexOf(bad) < 0 && q.t[bad] !== '?') q.arc.push(bad); q.lab = 'Count'; q.blue = last ? [bad] : []; q.tour = turn || seen || last ? [] : /comes \d/.test(now) ? [bad] : /1 less each/.test(now) ? [] : q.tour; q.rr = 1; if (has(/1 less each/)) q.rule = '1 less each time';
+          return csqRows(rows.concat(q), { fr: /Circle/.test(W1), foot: last && /Circle (True|False)/.test(W1) ? /Circle (True|False)/.exec(W1)[1] : '' }); }
+      }
+      /* ---- which numbers are said: cards sorted along the line */
+      const pickN = C.pick || [];
+      if (/starts at \d+/.test(A) && pickN.length > 2 && !/Count back from/.test(all[0]) || /^Find 13 on the line/.test(all[1] || '')) {
+        const a = +(/starts at (\d+)|after (\d+)/.exec(A + t).slice(1).find(Boolean)), e = (/stops at (\d+)/.exec(A) || [])[1], zs = e ? [{ name: `before ${a}` }, { name: `${a} to ${e}`, at: a, yes: 1 }, { name: `after ${e}`, at: +e }] : [{ name: `before ${a}` }, { name: `after ${a}`, at: a, yes: !/Find 13/.test(A) || has(/means to the right/) }];
+        const ord = [...new Set(cum.filter(x => pickN.includes(x) && x !== a && (!isR(all[0]) || k > 0)))], cards = ord.map(x => ({ s: fmt(x), z: x < a ? 0 : e && x > +e ? 2 : 1, ring: !/Find 13/.test(A) || last, blue: last && NUMS(W1).includes(x) }));
+        const left = pickN.filter(x => !ord.includes(x)); if (last) cards.forEach(c => { c.ring = c.blue; });
+        const zz = csqZones(zs, cards, /^Find 13/.test(now) ? 0 : /means to the right/.test(now) ? 1 : null), m = /viewBox="0 0 (\d+) (\d+)"/.exec(zz), W = +m[1], pw = pickN.length * 78; let s = zz.replace(/^<svg[^>]*>|<\/svg>$/g, '').replace(/^/, '<g transform="translate(0 74)">') + '</g>';
+        const cw0 = (W - pw) / 2; pickN.forEach((x, i) => { if (left.includes(x)) s += `<rect x="${cw0 + i * 78}" y="8" width="72" height="54" rx="12" fill="#fff" stroke="${MUTE}" stroke-width="2.4"/>` + txt(cw0 + i * 78 + 36, 36, fmt(x), { size: 27 }); });
+        return svg(W, +m[2] + 74, s);
+      }
+      if (/Mariam/.test(t) && /Yousef/.test(t)) { const row = (nm, a, b, on, y) => { const x = v => 190 + (b > a ? v - a : a - v) * 40; let s = txt(20, y, nm, { size: 26, anchor: 'start' }) + `<path d="M170 ${y}H${x(b) + 20}" stroke="${INK}" stroke-width="4"/>`; seq(Math.min(a, b), 1, 16).forEach(v => { s += `<path d="M${x(v)} ${y - 9}V${y + 9}" stroke="${INK}" stroke-width="2"/>`; }); [a, 29, b].forEach(v => { s += `<path d="M${x(v)} ${y - 14}V${y + 14}" stroke="${INK}" stroke-width="4"/>` + txt(x(v), y + 36, v, { size: 28, w: 800, fill: v === 29 && on && last ? BLUE : INK }); });
+          if (on) s += `<path d="M${x(a)} ${y - 18}Q${(x(a) + x(b)) / 2} ${y - 70} ${x(b)} ${y - 18}" fill="none" stroke="${GOLD}" stroke-width="3.4" marker-end="url(#cpaAh)"/>` + `<ellipse cx="${x(29)}" cy="${y + 36}" rx="28" ry="22" fill="none" stroke="${last ? BLUE : GOLD}" stroke-width="4"/>`; s += txt(x(b) + 78, y, on ? 'Yes' : '?', { size: 32, w: 800, fill: on ? (last ? BLUE : INK) : GOLD }); if (/between/.test(now)) s += fdpG(y > 200 ? 1 : 0, x(29) - 30, y - 18, 60, 76); return s; };
+        return svg(930, 350, defs + row('Mariam', 21, 36, has(/Mariam passes/), 92) + row('Yousef', 36, 21, has(/Yousef passes/), 262)); }
+      /* ---- two lists: the numbers in both */
+      if (/in both counts/.test(A)) { const r = (a, n) => { const v = seq(a, a, n), both = has(/in both lists/), on = v.every(x => cum.includes(x)) && has(new RegExp(`Count in ${a}s`)), nw = on && new RegExp(`Count in ${a}s`).test(now); return { lab: `${a}s`, t: v.map(x => on ? fmt(x) : ''), tour: nw ? v.map((_, i) => i) : [], fresh: nw ? v.map((_, i) => i) : [], ring: both ? v.map((x, i) => x % 6 ? -1 : i).filter(i => i >= 0) : [], blue: last ? v.map((x, i) => x % 6 ? -1 : i).filter(i => i >= 0) : [] }; }; return csqRows([r(2, 10), r(3, 6)], {}); }
+      if (/Under 5 is 50/.test(A)) { const v5 = seq(5, 5, 6), v50 = seq(50, 50, 6), giv = [50, 100, 200, 300], un = has(/Under 5 is 50/), al = has(/along the row/), nr = /Read the 5s/.test(now);
+        return csqRows([{ lab: '5s', t: v5.map(fmt), tour: nr ? seq(0, 1, 6) : un && !al ? [0, 1] : [] }, { lab: '50s', room: 1, t: v50.map(x => giv.includes(x) || al ? fmt(x) : '?'), arc: al ? seq(1, 1, 5) : [], sg: '+50', blue: last ? [2, 4] : [], ring: un && !al ? [0, 1] : [] }], {}); }
+      if (/2 column/.test(t)) { const v = [2, 4, 6, 8], c = 70; let s = defs + txt(65, 34, '×', { size: 28 }) + txt(165, 34, 2, { size: 30, w: 800 }); v.forEach((x, i) => { const y = 60 + i * c, on = i < 2 || cum.includes(x); s += `<rect x="30" y="${y}" width="70" height="${c}" fill="#EEF2F7" stroke="${INK}" stroke-width="2.4"/>` + txt(65, y + 37, i + 1, { size: 28 }) + `<rect x="100" y="${y}" width="130" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + (on ? txt(165, y + 37, x, { size: 32, w: 800, fill: last && i > 1 ? BLUE : INK }) : txt(165, y + 37, '?', { size: 32, fill: GOLD, w: 800 }));
+          if (i && (i === 1 ? has(/adds 2/) : cum.includes(x))) s += `<path d="M234 ${y - 34}Q290 ${y} 236 ${y + 36}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(294, y + 2, '+2', { size: 24, fill: '#6E4300' }); if (k === 0 && i < 2) s += fdpG(i, 100, y, 130, c); }); return svg(340, 350, s); }
+      if (/from 11 to 19/.test(t)) { const v = seq(11, 1, 9), rd = /Read the cards/.test(now), nx = /next card is 19/.test(now), gap = has(/18 is not there/); return csqRows([{ t: v.map(x => x === 18 ? (last ? '18' : gap ? '?' : '') : fmt(x)), tour: rd ? seq(0, 1, 7) : nx ? [8] : k === 0 ? [0, 8] : gap && !last ? [6, 7, 8] : [], blue: [7], ring: last ? [7] : [] }], {}); }
+      /* ---- 1 counter more; a finger for each number */
+      if (/Add 1 counter/.test(t)) { const a = NUMS(all[0])[0], two = has(/Add 1 counter/); let s = ''; for (let i = 0; i < 5; i++) { const x = 20 + i * 90; s += `<rect x="${x}" y="14" width="90" height="90" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; if (i < a) s += `<circle cx="${x + 45}" cy="59" r="32" fill="${RED}" stroke="${INK}" stroke-width="2"/>`; else if (two) s += `<circle cx="${x + 45}" cy="59" r="32" fill="#F2B705" stroke="${INK}" stroke-width="2"/>`; } return svg(490, 160, s + txt(20 + a * 90 - 45, 134, a, { size: 32, w: 800 }) + txt(20 + a * 90 + 45, 134, two ? a + 1 : '?', { size: 32, w: 800, fill: last ? BLUE : two ? INK : GOLD })); }
+      if (/fingers/.test(A)) { const a = C.start, m = +/(\d+) fingers/.exec(A)[1], f = has(/fingers/), v = has(/for each finger/), nv = /for each finger/.test(now); let s = `<rect x="16" y="70" width="84" height="84" rx="10" fill="#fff" stroke="${INK}" stroke-width="3"/>` + txt(58, 114, a, { size: 40, w: 800 }) + txt(58, 180, 'start', { size: 20, w: 500, fill: '#5F6B7A' });
+        for (let i = 0; i < m; i++) { const x = 140 + i * 96; if (f) s += `<rect x="${x}" y="24" width="46" height="130" rx="23" fill="#F3C9A5" stroke="${INK}" stroke-width="2.6"/>` + txt(x + 23, 60, i + 1, { size: 24, w: 600, fill: '#6E4300' }); const l = i === m - 1; if (v) { const z = txt(x + 23, 182, a + i + 1, { size: 34, w: 800, fill: last && l ? BLUE : INK }); s += nv ? fdpAt(i, z) : z; } else if (l) s += txt(x + 23, 182, '?', { size: 34, w: 800, fill: GOLD }); if (nv) s += fdpG(i, x - 6, 18, 58, 142); } return svg(150 + m * 96, 210, s); }
+      /* ---- the number before or after */
+      const BA = C.ba && C.ba.length ? C.ba : null;
+      if (BA && !(C.rows.length && C.rows[0].given.filter(z => !z).length > 1) && !/Count in \d+s/.test(all[0])) {
+        const rows = BA.map((x, r) => { const to = x.b ? x.n - 1 : x.n + 1, rw = BA.length === 1 && C.rows.length && C.rows[0].v.includes(x.n) && C.rows[0].v.includes(to) ? C.rows[0].v : null, v = rw || csqNear(x), i = v.indexOf(to), h = v.indexOf(x.n);
+          const mine = z => { const m = [...z.matchAll(/\b(before|after) (\d+)\b/gi)].map(m => ({ b: /^b/i.test(m[1]), n: +m[2] })); return BA.length === 1 || m.some(q => q.b === x.b && q.n === x.n) || nums(z).includes(to); };
+          const skip = z => isR(z) || (new RegExp(`${to} is \\w+ (?:before|after)`).test(z)), ms = S.filter(mine), done = last || ms.some(z => !skip(z) && nums(z).includes(to)), jmp = last || ms.some(z => /jump|step back|just behind|new ten|= \d|\bnext\b|, then|land|just before/i.test(z)), mk = last || ms.some(z => nums(z).includes(x.n)), nowN = cur.map(z => v.indexOf(z)).filter(z => z >= 0);
+          const pk = BA.length > 1 && C.picks && C.picks[r] ? C.picks[r].map(c => ({ s: fmt(c), ring: last && c === to, blue: last && c === to, no: last ? false : S.some(z => /not next|is before|is after/.test(z) && nums(z).includes(c) && c !== to && c !== x.n) })) : null;
+          return { t: v.map(z => z === to ? (done ? fmt(z) : '?') : fmt(z)), blue: last ? [i] : [], ring: last && !pickN.length ? [i] : [], arc: jmp ? [i] : [], from: [h], sg: x.b ? '−1' : '+1', mk: mk ? h : null, low: 1, room: 1, pick: pk, tour: last ? [] : BA.length === 1 && /^(Count|Read)\b/i.test(now) && !isR(now) && nowN.length > 1 ? nowN : /means|is 1 (?:more|less)\b/i.test(now) && !/jump/i.test(now) ? [i] : BA.length === 1 && (/^We say/.test(now) || /= \d/.test(now) && old.includes(to)) ? [i] : [], fresh: [], lab: BA.length > 1 ? (x.b ? 'Before ' : 'After ') + x.n : '' }; });
+        const tf = /True or False/.test(t), sig = BA.length === 1 && pickN.length ? pickN.filter(c => c !== BA[0].n).map(c => { const to = BA[0].b ? BA[0].n - 1 : BA[0].n + 1; return { s: fmt(c), ring: last && c === to, blue: last && c === to, no: !last && c !== to && S.some(z => !isR(z) && new RegExp(`\\b${c} (?:comes|is)`).test(z)) }; }) : null;
+        const w = tf && (/comes (\d+)\.”|is (\d+)\.”/.exec(t) || []).slice(1).find(Boolean); const more = w && has(new RegExp(`\\b${w} is 10 more`));
+        return csqRows(rows, { pick: sig || (w && !/before 1 is 0/i.test(t) ? [{ s: `${who ? who[1] : ''}: ${w}`, no: !!more }] : null), fr: tf, foot: last && tf ? (/Circle (True|False)|it is (False|True)/.exec(W1) || []).slice(1).find(Boolean) : '' });
+      }
+      /* ---- start at a, count on n: the jumps are counted, the landing number is the answer */
+      const LJ = /Start at (\d+)\. Count on (\d+)\./.exec(t);
+      if (LJ) { const a = +LJ[1], m = +LJ[2], big = a >= 20, v = big ? seq(a, 1, m + 1) : seq(0, 1, 11), h = v.indexOf(a), e = h + m, j = has(/\bjumps?\b/i), land = seq(h + 1, 1, m), nowN = cur.map(z => v.indexOf(z)).filter(z => land.includes(z));
+        return csqRows([{ t: v.map((z, i) => !big || i <= h || last || cum.includes(z) && !(isR(now)) ? fmt(z) : i === e ? '?' : ''), mk: has(/finger on|Start at/i) || k > 0 ? h : null, low: 1, room: 1, arc: j ? land : [], cnt: 1, tour: !last && nowN.length > 1 ? nowN : [], fresh: big ? nowN : [], blue: last ? [e] : [], ring: last ? [e] : [] }], { pick: pickN.length && big ? pickN.map(c => ({ s: fmt(c), ring: last && c === a + m, blue: last && c === a + m })) : null }); }
+      if (/Circle the numbers you say/.test(t)) { const v = seq(0, 1, 17), hit = v.filter(z => z && z % C.step === 0 && cum.includes(z) && (k > 0)); return csqRows([{ t: v.map(fmt), mk: 0, low: 1, room: 1, arc: hit, from: hit.map(z => z - C.step), sg: `+${C.step}`, ring: hit, blue: last ? hit : [] }], {}); }
+      if (/2 jumps of 1/.test(A)) { const a = NUMS(all[0])[0], j = has(/jumps of 1/); return csqRows([{ t: [a, a + 1, a + 2].map((z, i) => !i || last || (j && i < 2) ? fmt(z) : i === 2 ? '?' : ''), mk: 0, low: 1, room: 1, arc: j ? [1, 2] : [], sg: '+1', blue: last ? [2] : [] }], {}); }
+      /* ---- tracks: the card's own, else the numbers the steps say */
+      let R = C.rows.filter(r => r.given.some(z => !z));
+      if (!R.length) { const L = all.map(z => isR(z) ? '' : z).join(' . '), run = runsOf(L.replace(/ \. (?=\d)/g, ', '), C.step)[0] || runsOf(L, C.step)[0]; let v = run ? run.v.slice() : null; { const mx = said(A).filter(x => v && x > v[v.length - 1]); if (!v) { const a = said(A).filter(x => x % C.step === 0), z = Math.max(...a); if (a.length > 1 && z / C.step <= 12) v = seq(C.step, C.step, z / C.step); } else mx.sort((p, q) => p - q).forEach(x => { if (run.d > 0 && x === v[v.length - 1] + run.d && !pickN.includes(x)) v.push(x); }); if (v) R = [{ v, given: v.map(() => false), d: v[1] - v[0] }]; } }
+      if (!R.length) return last || k ? csqRows([{ t: (C.seq || [1, 2, 3]).map(fmt) }], {}) : csqRows([{ t: (C.seq || [1, 2, 3]).map(fmt) }], {});
+      const two = R.length > 1, rows = R.slice(0, 2).map((r, j) => { const part = z => !two || nums(z).filter(x => r.v.includes(x)).length > 0 && (/Track 1|Count on|5s track|start at 40/i.test(z) ? j === 0 : /Track 2|Count back|10s track|start at 50/i.test(z) ? j === 1 : true);
+        // two tracks: a step belongs to the track named last
+        let cur0 = 0; const of = all.map(z => { if (/Track 2|10s track|Count back/.test(z)) cur0 = 1; else if (/Track 1|5s track/.test(z)) cur0 = 0; return cur0; }), mine = z => !two || of[z] === j, pickS = (a, b) => { const q = []; for (let i = a; i < b; i++) if (mine(i) && !(two && i === all.length - 1)) q.push(...nums(all[i])); return q; };
+        const q = csqFill(r, { cum: pickS(0, k + 1), old: pickS(0, k), cur: mine(k) && !(two && last) ? cur : [], last, now, W1: NUMS(W1), T1: NUMS(C.t.replace(/\bto \d+/, '')), pick: pickN.length > 0 }); const ru = all.slice(0, k + 1).filter((z, i) => mine(i)).join(' '), rs = (r.d > 0 ? '+' : '−') + fmt(Math.abs(r.d));
+        if (/each time|Each (?:jump|box) is|is \d+ (?:more|less)\b|adds/i.test(ru)) q.rule = `${rs} each time`; q.rr = /each time|Each (?:jump|box) is|is \d+ (?:more|less)\b/i.test(A); if (two) q.lab = /5s/.test(A) && /10s/.test(A) ? `${Math.abs(r.d)}s` : `Track ${j + 1}`; if (r.w) q.lab = r.w; return q; });
+      return csqRows(rows, { pick: pickN.length ? pickN.map(c => { const okk = NUMS(W1.replace(/^.*?answer is/, '')).includes(c); return { s: fmt(c), ring: last && okk, blue: last && okk, no: !last && S.some(z => /do(?:es)? not say/.test(z) && said(z.replace(/^.*do(?:es)? not say/, '')).includes(c)) }; }) : null });
+    };
+  }
+  const csqNear = x => { const z = Math.max(0, x.n - 2); return Array.from({ length: x.b ? Math.min(4, x.n + 2) : x.n < 2 ? x.n + 2 : 4 }, (_, i) => z + i); };
+  function csqFill(r, o) {   // one track at one written step: the numbers said so far in their boxes, a jump to each, ? for the last one to find
+    const v = r.v, at = x => v.indexOf(x), on = v.map((x, i) => r.given[i] || o.last || o.cum.includes(x)), gaps = v.map((x, i) => i).filter(i => !r.given[i]), open = gaps.filter(i => !on[i]), W1 = o.W1 || [], T1 = o.T1 || [], bl = gaps.filter(i => W1.includes(v[i]) && !T1.includes(v[i]));
+    const nw = [...new Set(o.cur.map(at))].filter(i => i >= 0 && !o.old.includes(v[i])), h = [...new Set(o.cum.map(at))].filter(i => i > 0 && on[i - 1]), first = o.cum.map(at).find(i => i >= 0), mk = first == null ? null : first > 0 && !r.given[first] ? first - 1 : first;
+    return { t: v.map((x, i) => on[i] ? fmt(x) : i === open[open.length - 1] ? '?' : ''), rev: r.rev, arc: h.filter(i => i !== mk && i > mk || i < mk).sort((a, b) => a - b), room: 1, low: 1, sg: v.length > 11 || String(Math.abs(r.d)).length > 3 ? '' : (r.d > 0 ? '+' : '−') + fmt(Math.abs(r.d)),
+      mk, blue: !o.last || o.pick ? [] : bl.length ? bl : gaps, tour: o.last ? [] : nw.length ? nw : o.cur.length ? [...new Set(o.cur.map(at))].filter(i => i >= 0) : /^Count in \d+s/.test(o.now || '') ? v.map((x, i) => i).filter(i => r.given.slice(0, i + 1).every(Boolean)) : [], fresh: nw.filter(i => !r.given[i]) };
+  }
+  const csqTrk = (v, given, st, rev) => csqRows([{ rev, t: v.map((x, i) => given[i] ? fmt(x) : '?'), room: 1, arc: st ? v.map((_, i) => i).slice(1) : [], sg: st || '' }], {});
+  const csqTrk2 = (vs, gs, n, sgn) => csqRows(vs.map((v, j) => ({ lab: `Track ${j + 1}`, t: v.map((x, i) => gs[j][i] ? fmt(x) : '?'), room: 1, arc: j < n ? v.map((_, i) => i).slice(1) : [], sg: sgn(v[1] - v[0]) })), {});
   const UNIT = s => s === 10 ? ['tens rods', 'rod'] : s === 100 ? ['hundreds flats', 'flat'] : s === 1000 ? ['thousands cubes', 'big cube'] : s >= 10 ? [`bundles of ${s}`, 'bundle'] : [`towers of ${s} cubes`, 'tower'];
   T.push({ id: 'count-sequence', match(t, ctx) {
     ctx = ctx || {}; const card = ctx.card || {}, tp = card.tp || '';
@@ -280,25 +455,33 @@
     const stepOf = s => { const m = /\bin ([\d,]+)s\b/i.exec(s); return m ? +m[1].replace(/,/g, '') : 0; };
     const towersTaught = /\btowers?\b|\bcubes?\b/i.test(tp + ' ' + (card.make || []).join(' '));
     // "Before 31: After 47:", "the number before 44 and the number after 32", "What comes after 8?": 1 box back or 1 box on
-    const BA = []; for (const m of t.matchAll(/\b(before|after)\s+(\d{1,3})\b(?!\s*,\s*\d)/gi)) { const it = { b: /^b/i.test(m[1]), n: +m[2] }; if (!BA.some(x => x.b === it.b && x.n === it.n)) BA.push(it); }
+    const BA = [], P = {}, done = r => cuMark(r, csqWrite(P)); for (const m of t.matchAll(/\b(before|after)\s+(\d{1,3})\b(?!\s*,\s*\d)/gi)) { const it = { b: /^b/i.test(m[1]), n: +m[2] }; if (!BA.some(x => x.b === it.b && x.n === it.n)) BA.push(it); }
+    const cps = [...((ctx.el && ctx.el.querySelectorAll && ctx.el.querySelectorAll('.sch, .spick')) || [])].map(e => e.textContent.trim().replace(/^[a-z]\) ?/, '')).filter(z => /^[\d,]+$/.test(z)).map(z => +z.replace(/,/g, '')), orN = /: (\d+) or (\d+)\?/.exec(t);
+    Object.assign(P, { t, ba: BA, rows: [], pick: cps.length ? cps : orN ? [+orN[1], +orN[2]] : [], picks: BA.length === 2 && cps.length === 6 ? [cps.slice(0, 3), cps.slice(3)] : null, step: stepOf(t) || stepOf(tp) || 1 });
     const baSkip = /\b(is|are) (after|before) \d|\b(\d+|two|three|four) numbers (before|after)\b|(?:^|\s)1\.\s.*\s2\.\s/i.test(t);   // "Rami's number is after 13" (any bigger number), "the 2 numbers before 20", a track to fill first
     if (BA.length && !baSkip && !stepOf(t) && !runsOf(t, 0).length && BA.every(x => !x.b || x.n >= 1) && !(/\bback(wards?)?\b/i.test(t) && BA.some(x => !x.b))) {   // "counting back, after 40 comes": not 1 box on
       const a = BA[0], to = a.b ? a.n - 1 : a.n + 1, nm = x => `${x.b ? 'before' : 'after'} ${fmt(x.n)}`, cap = x => x[0].toUpperCase() + x.slice(1), rest = BA.slice(1).map(nm);
+      P.rows = csqRead(ctx.el, 1, false); P.ba = BA; const one1 = (x, mv) => { const g = x.b ? x.n - 1 : x.n + 1, cr = BA.length === 1 && P.rows[0] && P.rows[0].v.includes(x.n) && P.rows[0].v.includes(g) ? P.rows[0].v : null, v = cr || csqNear(x); return { t: v.map(z => z === g ? '?' : fmt(z)), mk: v.indexOf(mv ? g : x.n), low: 1, room: 1, arc: mv ? [v.indexOf(g)] : [], from: [v.indexOf(x.n)], sg: x.b ? '−1' : '+1', lab: BA.length > 1 ? cap(nm(x)) : '' }; };
       const lo = Math.max(0, a.n - 3), hi = Math.max(lo + 6, a.n + 3), tw = towersTaught && BA.every(x => x.n <= 10 && (!x.b || x.n >= 2));
-      const mk = tw ? [{ text: `Make a tower of ${a.n} cube${a.n === 1 ? '' : 's'}.`, pic: () => stairPic([a.n], 1) }, { text: a.b ? `${cap(nm(a))}: take 1 cube off.` : `${cap(nm(a))}: add 1 cube.` }]
-        : [{ text: `Put a counter on ${fmt(a.n)} on a number track.`, pic: () => counterTrack(lo, hi, a.n) }, { text: `${cap(nm(a))}: move it ${a.b ? 'back' : 'on'} 1 box.` }];
-      if (rest.length) mk.push({ text: `Do ${rest.join(' and ')} the same way.` });
+      const mk = tw ? [{ text: `Make a tower of ${a.n} cube${a.n === 1 ? '' : 's'}.`, pic: () => stairPic([a.n], 1) }, { text: a.b ? `${cap(nm(a))}: take 1 cube off.` : `${cap(nm(a))}: add 1 cube.`, pic: () => stairPic([a.n, to], 2, i => i === 1 ? '?' : null) }]
+        : [{ text: `Put a counter on ${fmt(a.n)} on a number track.`, pic: () => csqRows([one1(a, false)]) }, { text: `${cap(nm(a))}: move it ${a.b ? 'back' : 'on'} 1 box.`, pic: () => csqRows([one1(a, true)]) }];
+      if (rest.length) mk.push({ text: `Do ${rest.join(' and ')} the same way.`, pic: () => csqRows(BA.map(x => one1(x, true))) });
       const v = []; for (let x = Math.max(0, a.n - 2); x <= Math.max(0, a.n - 2) + 4; x++) v.push(x);
-      const sv = [{ text: `Look at the number track. ${cap(nm(a))} is 1 box ${a.b ? 'back' : 'on'}.`, pic: () => trackPic(v, v.map(x => x !== to)) }];
-      if (rest.length) sv.push({ text: `Do ${rest.join(' and ')} the same way. Before is 1 box back. After is 1 box on.` });
-      if (ctx.mode === 'quick') return { type: 'count-sequence', make: [], see: sv.slice(-1) };
-      return { type: 'count-sequence', make: mk, see: sv };
+      const sv = [{ text: `Look at the number track. ${cap(nm(a))} is 1 box ${a.b ? 'back' : 'on'}.`, pic: () => csqRows([one1(a, true)]) }];
+      if (rest.length) sv.push({ text: `Do ${rest.join(' and ')} the same way. Before is 1 box back. After is 1 box on.`, pic: () => csqRows(BA.map(x => one1(x, true))) });
+      if (ctx.mode === 'quick') return done({ type: 'count-sequence', make: [], see: sv.slice(-1) });
+      return done({ type: 'count-sequence', make: mk, see: sv });
     }
     let step = stepOf(t) || stepOf(tp);
-    const both2 = /forwards? and backwards?|\bon,? (then|and) back|on\. then count back/i.test(t);
+    const both2 = /forwards? and backwards?|\bon,? (then|and) back|on\. then count back|counts? forwards? .*counts? backwards?/i.test(t);
     const back = !both2 && /\bback|backwards?|before\b|\bdown\b/i.test(t) && !(/before/i.test(t) && /after/i.test(t));
     let runs = runsOf(t, step); let fromT = runs.length > 0; if (!runs.length) runs = runsOf([tp].concat(card.make || [], card.see || []).join(' . '), step).filter(r => r.v.length >= 3);
     if (!step) step = runs.length ? Math.abs(runs[0].d) : /count(s|ing)? (on|up|forwards?|backwards?|back|from)|after|before/i.test(t) ? 1 : 0;
+    if (!step && /all the numbers from 11 to 19/.test(t)) {   // number cards 11 to 19 with 18 missing: the cards of the problem, the gap opens where the count stops
+      const v = Array.from({ length: 9 }, (_, i) => 11 + i), cd = (on, gap, tour) => csqRows([{ t: v.map((x, i) => x === 18 ? (gap ? '?' : '') : i < on ? String(x) : ''), tour }]);
+      const mk = [{ text: 'Lay number cards 11 to 19 in order, like the slide.', pic: () => cd(9, false, []) }, { text: 'Count along and touch each card.', pic: () => cd(9, false, [0, 1, 2, 3, 4, 5, 6]) }, { text: 'Find where a card is missing.', pic: () => cd(9, true, [7]) }];
+      return done({ type: 'count-sequence', make: mk, see: [{ text: 'Point to each card on the slide and say it.', pic: () => cd(9, false, [0, 1, 2, 3, 4, 5, 6]) }, { text: 'Stop at the gap.', pic: () => cd(9, true, [7]) }] });
+    }
     if (!step || step > 1000) return null;
     runs = runs.filter(r => Math.abs(r.d) === step);
     // a guide line run that counts up in a step from a multiple of it (150, 200 ... 350) counts from the first step: 50, 100 ... 350
@@ -321,9 +504,14 @@
       const d = end0 > start0 ? step : -step, v = []; for (let x = start0; d > 0 ? x <= end0 : x >= end0; x += d) v.push(x);
       seqs = [v]; fromT = true; onlyFirst = true;
     } else if (start0 != null && !fromT && seqs.length && !seqs[0].includes(start0)) seqs = [];
-    const givenOf = v => { const g = onlyFirst ? v.map((x, i) => !i) : v.map(x => shownN.includes(x)); if (!g.some(Boolean)) g[0] = true; if (fromT && g.every(Boolean)) g[g.length - 1] = false; return g; };
+    const W3 = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7 }, w3 = /\bfrom (three|two|four|five|six|seven)\b/.exec(t);
+    const crows = /column|table/i.test(t) ? [] : csqRead(ctx.el, stepOf(t) || 0, back).concat(w3 ? [{ v: [0, 1, 2, 3].map(i => W3[w3[1]] + i), given: [true, false, false, false], d: 1, w: w3[1] }] : []), mix = /in (\d+)s and in (\d+)s/.test(t), rows0 = crows.filter(r => r.given.some(z => !z) && (!stepOf(t) || Math.abs(r.d) === stepOf(t))); P.rows = mix ? crows : crows.filter(r => !stepOf(t) || Math.abs(r.d) === stepOf(t)); P.start = start0;
+    const own = rows0.length && rows0.length <= 2 && rows0.every(r => Math.abs(r.d) === Math.abs(rows0[0].d)) ? rows0 : null, OG = new Map(), RV = new Map();
+    if (own) { step = Math.abs(own[0].d); seqs = own.map(r => { OG.set(r.v, r.given); RV.set(r.v, r.rev); return r.v; }); fromT = true; onlyFirst = false; }
+    P.step = step; P.seq = seqs[0];
+    const givenOf = v => { if (OG.has(v)) return OG.get(v).slice(); const g = onlyFirst ? v.map((x, i) => !i) : v.map(x => shownN.includes(x)); if (!g.some(Boolean)) g[0] = true; if (fromT && g.every(Boolean)) g[g.length - 1] = false; return g; };
     const make = [], see = [], [units, one] = UNIT(step);
-    const seq = seqs[0] || null, sgn = d => (d < 0 ? '−' : '+') + fmt(step), word = back ? 'back' : 'on';
+    const seq = seqs[0] || null, sg0 = seq ? givenOf(seq) : [], LB = x => { const i = seq ? seq.indexOf(x) : -1; return i < 0 ? (fromT && seq ? fmt(x) : x <= 2 * step ? fmt(x) : '?') : (fromT ? sg0[i] : i < 2) ? fmt(x) : '?'; }, sgn = d => (d < 0 ? '−' : '+') + fmt(step), word = back ? 'back' : 'on';
     const jump = d => K ? `Jump ${d < 0 ? 'back' : 'on'} ${fmt(step)} each time.` : `Jump ${sgn(d)} each time.`;
     const say = v => (v.length > 6 ? v.slice(0, 3).map(fmt).join(', ') + ' ... ' + fmt(v[v.length - 1]) : v.map(fmt).join(', ')) + '.';
     // Make it says only the numbers the problem gives (the first ones, up to the first gap), never a missing number
@@ -333,25 +521,25 @@
       const g0 = givenOf(seq); let known = 0; while (known < seq.length && g0[known]) known++; known = Math.max(1, known);
       const more = seq[1] > seq[0] ? 'more' : 'less', kn = seq.slice(0, known).map(fmt);
       make.push({ text: known === 1 ? `Make a tower of ${kn[0]} cube${seq[0] === 1 ? '' : 's'}.` : `Make towers of ${kn.join(', ')} cubes.`, pic: () => stairPic(seq.slice(0, known), known) },
-        { text: `Make the next towers, 1 cube ${more} each. ${sayG(seq)}`, pic: () => stairPic(seq, known) });
+        { text: `Make the next towers, 1 cube ${more} each. ${sayG(seq)}`, pic: () => stairPic(seq, seq.length, i => g0[i] ? null : '?') });
     } else if (step === 1) {
-      const gv = seq ? givenOf(seq) : null, gap = gv ? gv.indexOf(false) : -1, a = seq ? (fromT && gap > 0 ? seq[gap - 1] : seq[0]) : start0, z = seq ? seq[seq.length - 1] : null;
-      if (a != null && z != null) { const lo = Math.min(a, z), hi = Math.max(a, z);
-        make.push({ text: `Put a counter on ${fmt(a)} on a number track.`, pic: () => counterTrack(lo, hi, a) },
-          { text: `Move it ${seq[1] < seq[0] ? 'back' : 'on'} 1 box at a time. ${sayG(seq.slice(seq.indexOf(a)))}`, pic: () => counterTrack(lo, hi, z, { path: seq }) }); }
-      else if (a != null) make.push({ text: `Put a counter on ${fmt(a)} on a number track. Move it ${word} 1 box at a time.`, pic: () => counterTrack(Math.max(0, a - 3), a + 3, a) });
+      const gv = seq ? givenOf(seq) : null, gap = gv ? gv.indexOf(false) : -1, a = seq ? (fromT && gap > 0 ? seq[gap - 1] : gap === 0 && gv.some(Boolean) && own ? seq[gv.indexOf(true)] : seq[0]) : start0, tk = (mk, mv) => csqRows([{ t: seq.map((x, i) => (fromT ? gv[i] : i < 2) ? fmt(x) : '?'), mk, low: 1, room: 1, rev: RV.get(seq), sg: sgn(seq[1] - seq[0]), arc: mv ? seq.map((_, i) => i).filter(i => i > seq.indexOf(a)) : [] }]), z = seq ? seq[seq.length - 1] : null;
+      if (a != null && z != null) { 
+        make.push({ text: `Put a counter on ${fmt(a)} on a number track.`, pic: () => tk(seq.indexOf(a), false) },
+          { text: `Move it ${seq[1] < seq[0] ? 'back' : 'on'} 1 box at a time. ${sayG(seq.slice(seq.indexOf(a)))}`, pic: () => tk(seq.length - 1, true) }); }
+      else if (a != null) make.push({ text: `Put a counter on ${fmt(a)} on a number track. Move it ${word} 1 box at a time.`, pic: () => { const dn = back ? -1 : 1, v = Array.from({ length: 5 }, (_, i) => a + dn * i).filter(x => x >= 0); return csqRows([{ t: v.map(fmt), mk: 0, low: 1, room: 1, arc: v.map((_, i) => i).slice(1), sg: sgn(dn) }]); } });
       else make.push({ text: `Put a counter on the start number. Move it ${word} 1 box at a time.`, pic: () => counterTrack(1, 6, 1) });
     } else if (seq) {
-      const up = seq[1] > seq[0], lo = up ? seq[0] : seq[seq.length - 1], k = Math.min(seq.length, 8);
+      const up = seq[1] > seq[0], z0 = up && seq[0] === 0 ? 1 : 0, lo = up ? seq[z0] : seq[seq.length - 1], k = Math.min(seq.length - z0, 8);
       // towers: up from lo (forward) or down from the start (back); a start box holds what is under the first tower
       // counting back from a small number of units (6,000 = 6 big cubes): make it all from units, no start box
       const whole = !up && seq[0] % step === 0 && seq[0] / step <= 10, kk = whole ? seq[0] / step : k;
       const top = up ? lo + step * (kk - 1) : seq[0], base = top - step * kk, sb = base > 0 ? base : 0, vals = Array.from({ length: kk }, (_, i) => sb + step * (i + 1));
       if (base < 0) return null;
       if (up) make.push({ text: sb ? `Start at ${fmt(sb)}. Use ${k} ${units}.` : `Use ${k} ${units}.`, pic: () => towersPic(step, k, sb, {}) },
-        { text: `Add 1 ${one} at a time. ${sayG(seq)}`, pic: () => towersPic(step, k, sb, { vals, now: true, dots: seq.length > k }) });
-      else make.push({ text: `Make ${fmt(seq[0])}${sb ? `: start at ${fmt(sb)}, then ${kk} ${one}s of ${fmt(step)}` : ` with ${kk} ${one}${kk > 1 ? 's' : ''} of ${fmt(step)}`}.`, pic: () => towersPic(step, kk, sb, { vals }) },
-        { text: `Take away 1 ${one} at a time. ${sayG(seq)}`, pic: () => towersPic(step, kk, sb, { vals, back: true, gone: Math.min(whole && seq[seq.length - 1] === 0 ? kk : kk - 1, whole ? seq.length - 1 : 2) }) });
+        { text: `Add 1 ${one} at a time. ${sayG(seq)}`, pic: () => towersPic(step, k, sb, { vals: vals.map(LB), now: true, dots: seq.length > k }) });
+      else make.push({ text: !sg0[0] ? `Use ${kk} ${one}s of ${fmt(step)}.` : `Make ${fmt(seq[0])}${sb ? `: start at ${fmt(sb)}, then ${kk} ${one}s of ${fmt(step)}` : ` with ${kk} ${one}${kk > 1 ? 's' : ''} of ${fmt(step)}`}.`, pic: () => towersPic(step, kk, sb, { vals: vals.map(x => x === seq[0] && sg0[0] ? fmt(x) : LB(x)) }) },
+        { text: `Take away 1 ${one} at a time. ${sayG(seq)}`, pic: () => towersPic(step, kk, sb, { vals: vals.map(LB), back: true, gone: Math.min(whole && seq[seq.length - 1] === 0 ? kk : kk - 1, whole ? seq.length - 1 : 2) }) });
     } else {
       const vals = [step, 2 * step, 3 * step];
       if (back) make.push({ text: `Make a number with ${units}.`, pic: () => towersPic(step, 3, 0, { vals }) },
@@ -360,22 +548,22 @@
         { text: `Add 1 ${one} at a time. Count in ${fmt(step)}s.`, pic: () => towersPic(step, 3, 0, { vals, now: true, dots: true }) });
     }
     const backToo = both2 && seqs.length === 1;   // "Count on. Then count back." with no back run to read: count back in its own steps
-    if (both2) make.push({ text: step === 1 ? (make.length && /tower/.test(make[0].text) ? 'Then make each tower 1 cube less. Say each number.' : 'Then move it back 1 box at a time. Say each number.') : `Then take away 1 ${one} at a time. Say each number.` });
+    if (both2) make.push({ text: step === 1 ? (make.length && /tower/.test(make[0].text) ? 'Then make each tower 1 cube less. Say each number.' : 'Then move it back 1 box at a time. Say each number.') : `Then take away 1 ${one} at a time. Say each number.`, ...(!seqs[1] && step === 1 && start0 != null && end0 != null ? { pic: () => csqRows([{ t: [0, 1, 2, 3, 4].map(i => fmt(end0 - i)), mk: 0, low: 1, room: 1, sg: sgn(-1), arc: [1, 2, 3, 4] }]) } : {}), ...(seqs[1] ? { pic: () => { const g = givenOf(seqs[1]), h = Math.max(0, g.findIndex(z => !z) - 1); return csqRows([{ t: seqs[1].map((x, i) => g[i] ? fmt(x) : '?'), mk: seqs[1].length - 1, low: 1, room: 1, sg: sgn(-1), arc: seqs[1].map((_, i) => i).filter(i => i > h) }]); } } : {}) });
     if (seqs.length) {
       seqs.forEach((v, j) => { const given = givenOf(v), nGap = given.filter(x => !x).length;
         const fillW = K ? 'Write the missing numbers.' : nGap === 1 ? 'Fill the gap.' : 'Fill the gaps.', trackT = /track|number line/i.test(t);
         const lead = seqs.length > 1 ? (j ? 'Then count back. ' : 'Count on first. ') : '';
-        if (!fromT) { if (!j) see.push({ text: `${K || trackT ? 'Look at the' : 'Draw a'} number track. ${jump(v[1] - v[0])} Say the numbers.`, pic: () => trackPic(v, v.map(() => true), { step: sgn(v[1] - v[0]) }) });
+        if (!fromT) { if (!j) see.push({ text: `${K || trackT ? 'Look at the' : 'Draw a'} number track. ${jump(v[1] - v[0])} Say the numbers.`, pic: () => csqTrk(v, v.map((_, i) => i < 2), sgn(v[1] - v[0])) });
           else see.push({ text: `Then count back. ${jump(v[1] - v[0])} Say the numbers.` }); return; }
-        if (!j && !onlyFirst) see.push({ text: K ? `Look at the number track. Say the numbers.` : trackT ? `Look at the number track. Find the numbers you know.` : `Draw a number track. Write the numbers you know.`, pic: () => trackPic(v, given) });
-        see.push({ text: onlyFirst ? `Start at ${fmt(v[0])}. ${jump(v[1] - v[0])} Say ${say(v)}` : `${lead}${jump(v[1] - v[0])} ${fillW}`, pic: () => trackPic(v, given, { fill: true, step: sgn(v[1] - v[0]) }) }); });
+        if (!j && !onlyFirst) see.push({ text: K ? `Look at the number track. Say the numbers.` : trackT ? `Look at the number track. Find the numbers you know.` : `Draw a number track. Write the numbers you know.`, pic: () => seqs.length > 1 ? csqTrk2(seqs, seqs.map(givenOf), 0, sgn) : csqTrk(v, given, '', RV.get(v)) });
+        see.push({ text: onlyFirst ? `Start at ${fmt(v[0])}. ${jump(v[1] - v[0])} Say ${say(v)}` : `${lead}${jump(v[1] - v[0])} ${fillW}`, pic: () => seqs.length > 1 ? csqTrk2(seqs, seqs.map(givenOf), j + 1, sgn) : csqTrk(v, given, sgn(v[1] - v[0]), RV.get(v)) }); });
     } else {
-      const v = back ? [5 * step, 4 * step, 3 * step] : [step, 2 * step, 3 * step];
-      see.push({ text: `Count ${word} in ${fmt(step)}s on a number track. ${jump(back ? -1 : 1)}`, pic: () => trackPic(v, v.map(() => true), { step: sgn(back ? -1 : 1), more: true }) });
+      const v = start0 != null && !back && start0 > 0 ? [start0, start0 + step, start0 + 2 * step] : back && start0 != null && start0 >= 2 * step ? [start0, start0 - step, start0 - 2 * step] : back ? [5 * step, 4 * step, 3 * step] : [step, 2 * step, 3 * step];
+      see.push({ text: `Count ${word} in ${fmt(step)}s on a number track. ${jump(back ? -1 : 1)}`, pic: () => /\b(after|before) \d/.test(t) ? csqTrk(v.slice(0, 2), [true, false], sgn(back ? -1 : 1)) : trackPic(v, v.map(() => true), { step: sgn(back ? -1 : 1), more: true }) });
     }
     if (backToo) see.push({ text: `Then count back. ${jump(-1)} ${K ? 'Write the missing numbers.' : 'Fill the gaps.'}` });
-    if (ctx.mode === 'quick') return { type: 'count-sequence', make: [], see: see.slice(-1) };
-    return { type: 'count-sequence', make, see };
+    if (ctx.mode === 'quick') return done({ type: 'count-sequence', make: [], see: see.slice(-1) });
+    return done({ type: 'count-sequence', make, see });
   } });
 
   /* ---------------------------------------------------------------- shapes-2d: name, sort and describe 2D shapes (sides, vertices, right angles, parallel, perpendicular)
