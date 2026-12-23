@@ -342,7 +342,8 @@
    "Circle 94 mm."
   ],
   "answer": "8 cm = 80 mm. Circle 94 mm. It is longer.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [[{"k": "bar", "rows": [{"n": [8, 10, "10", "b"], "lab": "8 cm"}]}, {"k": "gk", "p": [["eq", "8 cm = {b:80} mm", 34]]}], {"k": "bar", "rows": [{"parts": [[94, "94 mm", "y"]], "lab": ""}, {"parts": [[80, "80 mm", "b"]], "lab": "8 cm"}]}, [{"k": "bar", "rows": [{"parts": [[94, "94 mm", "y"]], "lab": ""}, {"parts": [[80, "80 mm", "b"]], "lab": "8 cm"}]}, {"k": "gk", "p": [["opt", [["94 mm", "now"], ["8 cm = 80 mm", "dim"]]]]}]]
  },
  "youdo-4": {
   "goal": "We find: the lengths in order, shortest first.",

@@ -16,7 +16,8 @@
    "are the same amount."
   ],
   "answer": "1/2 and 2/4 are the same amount.",
-  "note": "Answer key is empty; the answer (same amount) is taken from the guide."
+  "note": "Answer key is empty; the answer (same amount) is taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 145, 35, "1", "k", 25], ["t", 335, 35, "2", "k", 25]]}, {"k": "own", "marks": [["fill", 50, 6, 190, 58, "r"]]}, {"k": "own", "marks": [["fill", 50, 6, 190, 58, "r"], ["t", 97.5, 119, "1", "k", 25], ["t", 192.5, 119, "2", "k", 25], ["t", 287.5, 119, "3", "k", 25], ["t", 382.5, 119, "4", "k", 25]]}, {"k": "own", "marks": [["fill", 50, 6, 190, 58, "r"], ["fill", 50, 90, 95, 58, "b"], ["fill", 145, 90, 95, 58, "b"]]}, {"k": "own", "marks": [["fill", 50, 6, 190, 58, "r"], ["fill", 50, 90, 95, 58, "b"], ["fill", 145, 90, 95, 58, "b"], ["line", 240, 0, 240, 154, "g"]]}, [{"k": "own", "marks": [["fill", 50, 6, 190, 58, "r"], ["fill", 50, 90, 95, 58, "b"], ["fill", 145, 90, 95, 58, "b"], ["line", 240, 0, 240, 154, "g"]]}, {"k": "gk", "p": [["opt", [["same amount", "now"], "not the same"], {"per": 4}]]}]]
  },
  "exit-1": {
   "goal": "We find: 1/2 of 20 and 2/4 of 20.",

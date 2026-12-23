@@ -396,7 +396,8 @@
    "2 is prime."
   ],
   "answer": "Yes. 2 has factors 1 and 2, so 2 is prime.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["1 × 2 = 2"]}], [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["factors of 2: 1 and 2"]}], [{"k": "cards", "items": ["Yes", "No"], "now": [0]}, {"k": "gk", "p": [["eq", "2 has 2 factors: 2 is {b:prime}", 36]]}]]
  },
  "youdo-2": {
   "goal": "We find: the factors of 13. We decide: is 13 prime?",

@@ -560,5 +560,22 @@
     ["So circle all the rows with full cups.", {"k": "own", "crop": [0, -4, 1074, 122], "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"], ["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"], ["line", 749, 16, 825, 16, "r"], ["line", 859, 16, 935, 16, "r"], ["line", 969, 16, 1045, 16, "r"]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many cups fill 2 glasses.",
+  "steps": [
+   "1 glass is the same as 2 cups.",
+   "Draw 1 more glass. It needs 2 more cups.",
+   "Add the cups: 2 + 2.",
+   "So 2 + 2 = 4. 4 cups fill 2 glasses."
+  ],
+  "why": "Each glass needs 2 cups. 2 and 2 more make 4.",
+  "say": [
+   "2 cups for 1 glass.",
+   "2 more for the next.",
+   "4 cups fill 2 glasses."
+  ],
+  "answer": "4 cups",
+  "keep": [[{"k": "own", "marks": [], "h": 200}, {"k": "gk", "p": [["eq", "1 glass: 2 cups", 34]]}], [{"k": "own", "marks": [], "h": 180}, {"k": "own", "marks": [], "h": 180}], [{"k": "own", "marks": [], "h": 150}, {"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["eq", "2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [], "h": 150}, {"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["eq", "2 + 2 = {b:4} cups", 38]]}]]
  }
 }

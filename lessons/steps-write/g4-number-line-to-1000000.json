@@ -214,7 +214,8 @@
   "steps": [
    "The line starts at 0. It ends at 80,000.",
    "Count the intervals: 4.",
-   "So each interval is worth 80,000 ÷ 4 = 20,000."
+   "4 equal intervals share 80,000. Divide: 80,000 ÷ 4.",
+   "So 80,000 ÷ 4 = 20,000. Each interval is worth 20,000."
   ],
   "why": "4 intervals of 20,000 make 80,000.",
   "say": [
@@ -223,7 +224,8 @@
    "Each interval is 20,000."
   ],
   "answer": "Each interval is worth 80,000 ÷ 4 = 20,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 42, 112, 38, 38], ["ring", 582, 112, 114, 38]]}, {"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "1", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "2", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "3", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "4", "b", 24]]}, [{"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "?", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "?", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "?", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "?", "b", 24]]}, {"k": "bar", "rows": [{"n": [4, 20000, "?", "o"], "top": "80,000"}]}], [{"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "20,000", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "20,000", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "20,000", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "20,000", "b", 24]]}, {"k": "eq", "rows": ["80,000 ÷ 4 = 20,000"]}]]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",

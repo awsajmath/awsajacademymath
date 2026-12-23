@@ -189,7 +189,8 @@
    "It is 4 m long."
   ],
   "answer": "The rope is 4 m long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M18 66V150", "r"]]}, {"k": "own", "marks": [["t", 60, 133, "1", "k", 32], ["t", 144, 133, "2", "k", 32], ["t", 228, 133, "3", "k", 32], ["t", 312, 133, "?", "k", 32]]}, [{"k": "own", "marks": [["t", 60, 133, "1", "k", 32], ["t", 144, 133, "2", "k", 32], ["t", 228, 133, "3", "k", 32], ["t", 312, 133, "4", "k", 32]]}, {"k": "gk", "p": [["eq", "{b:4} m", 38]]}]]
  },
  "pre-1": {
   "goal": "We find: where we start measuring.",
@@ -407,5 +408,22 @@
     ["So circle Yes or No. Then circle the right length.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["opt", ["18 cm", "18 m"], {}]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: cm or m for the classroom door.",
+  "steps": [
+   "A door is big. It is taller than you.",
+   "1 cm is small, like the width of a finger. It is for small things.",
+   "1 m is long, like a meter stick. It is for big things.",
+   "So circle m."
+  ],
+  "why": "A door is big, so we use the big unit, meters.",
+  "say": [
+   "A door is big.",
+   "cm is for small things.",
+   "I circle m."
+  ],
+  "answer": "m",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "1 cm"], "u": "cm"}]]}, {"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "? m", "b", 26]]}, [{"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "m", "b", 30]], "h": 280}, {"k": "gk", "p": [["opt", ["cm", ["m", "now"]], {"per": 4}]]}]]
  }
 }

@@ -50,7 +50,7 @@
   "goal": "We find: the fraction for each interval.",
   "steps": [
    "Draw a line from 0 to 1 with 7 equal intervals.",
-   "The 7 intervals are equal. Together they make 1 whole.",
+   "Count the intervals: 7. Together they make 1 whole.",
    "So each one is 1 out of 7. Each interval is 1/7."
   ],
   "why": "The whole from 0 to 1 is split into 7 equal parts. Each part is 1 seventh.",
@@ -60,7 +60,8 @@
    "Each interval is 1/7."
   ],
   "answer": "1/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": []}, {"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0.0, 0.14285714285714285, "1"], [0.14285714285714285, 0.2857142857142857, "2"], [0.2857142857142857, 0.42857142857142855, "3"], [0.42857142857142855, 0.5714285714285714, "4"], [0.5714285714285714, 0.7142857142857143, "5"], [0.7142857142857143, 0.8571428571428571, "6"], [0.8571428571428571, 1.0, "7"]]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0, 0.14285714285714285, "1/7"]]}, {"k": "gk", "p": [["eq", "1 ÷ 7 = {b:1/7}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many equal intervals, and the fraction for each.",

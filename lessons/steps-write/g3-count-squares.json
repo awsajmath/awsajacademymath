@@ -134,7 +134,8 @@
    "The area is 11 squares."
   ],
   "answer": "The area is 11 squares.",
-  "note": "The answer key is empty. The answer (11 squares) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (11 squares) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]]}, [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40], ["ring", 4, 4, 176, 132]], "h": 260}, {"k": "gk", "p": [["eq", "3 + 4 = 7", 36], ["eq", "7 + 3 = 10", 36]]}], [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]], "h": 260}, {"k": "gk", "p": [["eq", "10 + 1 = {b:11} squares", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the area of the rectangle.",
@@ -150,7 +151,8 @@
    "The area is 12 squares."
   ],
   "answer": "The area is 12 squares.",
-  "note": "The answer key is empty. The answer (12 squares) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (12 squares) is worked out from the card's numbers.",
+  "keep": [[{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 0}, {"k": "gk", "p": [["t", "3 rows of 4", "k", 30]]}], [{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 8}, {"k": "gk", "p": [["eq", "4,  8,  [?]", 36]]}], [{"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 12}, {"k": "gk", "p": [["eq", "4,  8,  {b:12}", 36], ["eq", "area = {b:12} squares", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: the area of the shape.",

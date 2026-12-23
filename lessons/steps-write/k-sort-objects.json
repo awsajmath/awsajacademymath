@@ -663,5 +663,21 @@
     ["So draw every shape in its box.", {"k": "own", "marks": [["path", "M36,142.3 L54,173.8 L18,173.8 Z", "b"], ["path", "M36,146.44 L50.4,171.64 L21.6,171.64 Z", "b"], ["path", "M36,150.58 L46.8,169.48 L25.200000000000003,169.48 Z", "b"], ["path", "M36,154.72 L43.2,167.32 L28.8,167.32 Z", "b"], ["path", "M36,158.86 L39.6,165.16 L32.4,165.16 Z", "b"]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the rule for the sort.",
+  "steps": [
+   "Is the rule color? Each group has 3 colors. No.",
+   "Is the rule shape? One group has stars. One group has circles.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "In each group, all the shapes are the same.",
+  "say": [
+   "Each group has 3 colors.",
+   "Stars here, circles here.",
+   "The rule is shape."
+  ],
+  "answer": "shape",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 224, 144], ["ring", 248, 4, 224, 144], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["ring", 247, 174, 188, 138], ["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24]]}]
  }
 }

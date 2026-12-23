@@ -466,5 +466,22 @@
     ["So check the ones digit of each number. Write it in the right box.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["35", "60", "82", "100", "45", "17"], "w": 6}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: is 90 a multiple of 5? Is it a multiple of 10?",
+  "steps": [
+   "Look at the ones digit of 90. It is 0.",
+   "Multiples of 10 end in 0: 50, 60, 70, 80, 90.",
+   "Multiples of 5 end in 0 or 5: 70, 75, 80, 85, 90.",
+   "So 90 is a multiple of 5 and of 10. The ones digit is 0."
+  ],
+  "why": "90 ends in 0. Numbers that end in 0 are in the 5s and in the 10s.",
+  "say": [
+   "90 ends in 0.",
+   "It is a multiple of 10.",
+   "It is a multiple of 5."
+  ],
+  "answer": "Yes, 90 is a multiple of 5 and of 10. The ones digit is 0.",
+  "keep": [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "line", "lo": 50, "hi": 100, "step": 10, "lab": 10, "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"]], "ring": [90]}, {"k": "line", "lo": 70, "hi": 95, "step": 5, "lab": 5, "jumps": [[70, 75, "+5"], [75, 80, "+5"], [80, 85, "+5"], [85, 90, "+5"]], "ring": [90]}, [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "gk", "p": [["row", ["t", "Multiple of 5?", "k", 26], ["opt", [["Yes", "now"], "No"]]], ["row", ["t", "Multiple of 10?", "k", 26], ["opt", [["Yes", "now"], "No"]]]]}]]
  }
 }

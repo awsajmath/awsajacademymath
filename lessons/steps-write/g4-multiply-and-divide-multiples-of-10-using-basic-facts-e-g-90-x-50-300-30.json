@@ -671,5 +671,22 @@
     ["So jump 2 more tens. Write 3 × 20.", [{"k": "own", "marks": [["ring", 330, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 40, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"], [40, 60, "2 tens"]], "ask": [60]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 70 × 60.",
+  "steps": [
+   "Say the fact: 7 × 6 = 42.",
+   "70 is 7 tens. 60 is 6 tens. Each small square is now 1 ten × 1 ten.",
+   "1 ten × 1 ten = 1 hundred. Each square is 1 hundred: 42 hundreds.",
+   "So 42 hundreds = 4,200. 70 × 60 = 4,200."
+  ],
+  "why": "Tens times tens make hundreds.",
+  "say": [
+   "7 × 6 = 42.",
+   "Tens × tens = hundreds.",
+   "42 hundreds is 4,200."
+  ],
+  "answer": "70 × 60 = 4,200.",
+  "keep": [[{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6", "side": "7"}, {"k": "eq", "rows": ["7 × 6 = 42"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["70 × 60 = ?"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["7 tens × 6 tens = 42 hundreds"], "size": 30}], [{"k": "pv", "cols": "Th H T O", "rows": ["4200"]}, {"k": "eq", "rows": ["70 × 60 = 4,200"]}]]
  }
 }

@@ -64,7 +64,8 @@
    "y = 6."
   ],
   "answer": "y = 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bal", "l": ["y", "5"], "r": ["11"]}, {"k": "bal", "l": ["y"], "r": ["11", "− 5"]}, {"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, [{"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "eq", "rows": ["11 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "gk", "p": [["eq", "y = 11 − 5 = {b:6}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: x in 3x = 21.",
@@ -82,7 +83,8 @@
    "x = 7."
   ],
   "answer": "x = 7.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bal", "l": ["x", "x", "x"], "r": ["21"]}, {"k": "bal", "l": ["x", "x", "x"], "r": ["?", "?", "?"]}, {"k": "bar", "rows": [{"n": [3, 7, "x", "o"], "top": "21"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "x", "o"], "top": "21"}]}, {"k": "eq", "rows": ["21 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "gk", "p": [["eq", "x = 21 ÷ 3 = {b:7}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: x in x + 3 = 8.",

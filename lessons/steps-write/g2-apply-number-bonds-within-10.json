@@ -482,7 +482,8 @@
    "Same fact, bigger unit.",
    "700 + 200 = 900."
   ],
-  "answer": "700 + 200 is 900."
+  "answer": "700 + 200 is 900.",
+  "keep": [{"k": "gk", "p": [["cu", [[7, "r"], [2, "b"]], {"per": 11}], ["eq", "{r:7} + {b:2} = 9", 40]]}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0], ["b10", 0, 2, 0]], ["eq", "{r:7 tens} + {b:2 tens} = 9 tens", 36]]}, {"k": "gk", "p": [["row", ["b10", 7, 0, 0], ["b10", 2, 0, 0]], ["eq", "{r:7 hundreds} + {b:2 hundreds} = 9 hundreds", 32]]}, {"k": "gk", "p": [["row", ["b10", 7, 0, 0], ["b10", 2, 0, 0]], ["eq", "700 + 200 = {b:900}", 42]]}]
  },
  "exit-1": {
   "goal": "We decide: is Ahmed right that 30 + 5 = 80?",

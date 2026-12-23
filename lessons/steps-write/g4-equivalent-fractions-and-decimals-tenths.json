@@ -185,7 +185,8 @@
    "3/10 is 0.3."
   ],
   "answer": "3/10 = 0.3.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 2 7/10 as a decimal.",
@@ -202,7 +203,13 @@
    "It is 2.7."
   ],
   "answer": "2 7/10 = 2.7.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "pic": {
+   "fp": "1rhgicr",
+   "first": true,
+   "see": []
+  },
+  "keep": [[{"k": "frac", "items": [[10, 10], [10, 10], [7, 10]]}, {"k": "pv", "cols": "O . t", "rows": ["2"], "same": true, "hl": ["O"]}], [{"k": "frac", "items": [[10, 10], [10, 10], [7, 10]]}, {"k": "pv", "cols": "O . t", "rows": ["2.7"], "same": true, "hl": ["t"]}], [{"k": "frac", "items": [[10, 10], [10, 10], [7, 10]]}, {"k": "pv", "cols": "O . t", "rows": ["2.7"], "same": true}], [{"k": "frac", "items": [[10, 10], [10, 10], [7, 10]]}, {"k": "gk", "p": [["eq", "2 7/10 = {b:2.7}", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: 3/10 and 9/10 as decimals.",

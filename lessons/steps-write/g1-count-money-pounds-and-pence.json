@@ -329,7 +329,8 @@
    "It is QR 7 and 36 dh."
   ],
   "answer": "The total is QR 7 and 36 dh.",
-  "note": "Exit answer key is empty; the guide says riyals QR 7, dirhams 36."
+  "note": "Exit answer key is empty; the guide says riyals QR 7, dirhams 36.",
+  "keep": [{"k": "own", "crop": [0, -4, 821, 180], "marks": [["ring", 0.0, 11, 158, 88], ["ring", 284.0, 11, 158, 88], ["ring", 450.0, 11, 158, 88], ["t", 79, 140, "QR 5", "k", 28], ["t", 363, 140, "QR 6", "k", 28], ["t", 529, 140, "QR 7", "k", 28]]}, {"k": "own", "crop": [0, -4, 821, 180], "marks": [["ring", 169.0, 1, 104, 108], ["ring", 616.0, 1, 104, 108], ["ring", 722.0, 1, 104, 108], ["t", 221, 140, "25", "k", 28], ["t", 668, 140, "35", "k", 28], ["t", 774, 140, "36", "k", 28]]}, [{"k": "own", "crop": [0, -4, 821, 180], "marks": [["t", 79, 140, "QR 5", "k", 28], ["t", 363, 140, "QR 6", "k", 28], ["t", 529, 140, "QR 7", "k", 28], ["t", 221, 140, "25", "k", 28], ["t", 668, 140, "35", "k", 28], ["t", 774, 140, "36", "k", 28]]}, {"k": "gk", "p": [["eq", "{b:QR 7} and {b:36 dh}", 36]]}]]
  },
  "youdo-5": {
   "goal": "We find: the missing note.",

@@ -524,5 +524,20 @@
     ["So circle the greater part.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["4", "20", "16"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: which number is the whole.",
+  "steps": [
+   "Look at the 2 small circles at the bottom. 4 and 3 are the parts.",
+   "The parts come together at the top. That makes the whole.",
+   "So the whole is 7. 4 + 3 = 7."
+  ],
+  "why": "The whole is all the parts together.",
+  "say": [
+   "The parts are 4 and 3.",
+   "The whole is 7."
+  ],
+  "answer": "The whole is 7.",
+  "keep": [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28]]}, {"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["arrow", 22, 62, 38, 32], ["arrow", 108, 62, 92, 32], ["t", 118, 18, "whole", "b", 28]]}, [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["t", 118, 18, "whole", "b", 28]]}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7}", 36]]}]]
  }
 }

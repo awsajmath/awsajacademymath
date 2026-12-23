@@ -15,7 +15,8 @@
    "1/10 is less than 1/8."
   ],
   "answer": "1/7 > 1/8 and 1/10 < 1/8.",
-  "note": "Answer key is empty; the answer comes from the guide (1/7 > 1/8, 1/10 < 1/8). The card text does not show the fractions."
+  "note": "Answer key is empty; the answer comes from the guide (1/7 > 1/8, 1/10 < 1/8). The card text does not show the fractions.",
+  "keep": [{"k": "frac", "items": [[1, 7, "1/7", "r"], [1, 8, "1/8", "b"], [1, 10, "1/10", "g"]]}, [{"k": "frac", "items": [[1, 7, "1/7", "r"], [1, 8, "1/8", "b"]]}, {"k": "eq", "rows": ["1/7 > 1/8"]}], [{"k": "frac", "items": [[1, 10, "1/10", "r"], [1, 8, "1/8", "b"]]}, {"k": "eq", "rows": ["1/10 < 1/8"]}], {"k": "own", "marks": [["t", 113, 61, ">", "b", 44], ["t", 117, 199, "<", "b", 44]]}]
  },
  "exit-1": {
   "goal": "We find: the order of the fractions from smallest to greatest.",

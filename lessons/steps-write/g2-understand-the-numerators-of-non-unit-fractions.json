@@ -13,7 +13,8 @@
    "It is 5/7."
   ],
   "answer": "5/7 (5 sevenths) is shaded.",
-  "note": "Answer key is empty; the answer comes from the guide (5 sevenths)."
+  "note": "Answer key is empty; the answer comes from the guide (5 sevenths).",
+  "keep": [[{"k": "own", "h": 170}, {"k": "tab", "head": ["fraction", ""], "rows": [["numerator", "?"], ["denominator", "7"]], "first": true}], [{"k": "own", "h": 170}, {"k": "tab", "head": ["fraction", ""], "rows": [["numerator", "5"], ["denominator", "7"]], "first": true}], [{"k": "own", "h": 190}, {"k": "eq", "rows": ["5/7 is shaded"], "size": 40}]]
  },
  "exit-1": {
   "goal": "We find: how many groups of 1/6 make 5/6.",
@@ -29,7 +30,8 @@
    "5/6 is 5 groups of 1/6."
   ],
   "answer": "5/6 is 5 groups of 1/6.",
-  "note": "Answer key is empty; the answer comes from the guide (5 groups)."
+  "note": "Answer key is empty; the answer comes from the guide (5 groups).",
+  "keep": [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}]}, [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}], "h": 210}, {"k": "eq", "rows": ["5/6 → numerator 5"]}], [{"k": "bar", "rows": [{"n": [6, 1, ["1", "2", "3", "4", "5", ""], "b"], "shade": 5}], "h": 210}, {"k": "eq", "rows": ["5/6 is ? groups of 1/6"]}], [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5, "under": [[0, 4, "5 groups of 1/6"]]}], "h": 210}, {"k": "eq", "rows": ["5/6 is 5 groups of 1/6"]}]]
  },
  "ido-0": {
   "goal": "We find: the fraction of the circle that is shaded.",

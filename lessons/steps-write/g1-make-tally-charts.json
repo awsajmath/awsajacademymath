@@ -2427,5 +2427,22 @@
     ["So find 5 + 1. Is Saad right? Circle Yes or No.", [{"k": "own", "marks": [["t", 37, 102, "5", "b", 24], ["t", 112, 102, "+ 1 = ?", "r", 24]], "crop": [-20, -4, 220, 124]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how to draw tally marks for 14.",
+  "steps": [
+   "1 gate is 5 marks: 4 marks and 1 across.",
+   "Count in 5s: 5, 10. Draw 2 gates.",
+   "Count on from 10 to 14. Draw 1 mark for each number.",
+   "So 2 gates and 4 single marks show 14."
+  ],
+  "why": "A gate is a group of 5. 5, 10, then 11, 12, 13, 14.",
+  "say": [
+   "A gate is 5.",
+   "5, 10.",
+   "11, 12, 13, 14."
+  ],
+  "answer": "2 gates and 4 single marks show 14.",
+  "keep": [[{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"]]}, {"k": "gk", "p": [["eq", "1 gate = 5", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"]]}, {"k": "gk", "p": [["eq", "5, 10", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"], ["path", "M250 28V92", "k"], ["path", "M263 28V92", "k"], ["path", "M276 28V92", "k"], ["path", "M289 28V92", "k"]]}, {"k": "gk", "p": [["eq", "5, 10, 11, 12, 13, ?", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"], ["path", "M250 28V92", "k"], ["path", "M263 28V92", "k"], ["path", "M276 28V92", "k"], ["path", "M289 28V92", "k"]]}, {"k": "gk", "p": [["eq", "5 + 5 + 4 = {b:14}", 38]]}]]
  }
 }

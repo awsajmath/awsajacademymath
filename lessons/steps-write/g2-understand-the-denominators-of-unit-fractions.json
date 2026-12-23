@@ -15,7 +15,80 @@
    "4 equal parts."
   ],
   "answer": "The circle is split into 4 equal parts (fourths).",
-  "note": "Answer key is empty; the answer comes from the guide (2 lines through the middle make 4 equal parts)."
+  "note": "Answer key is empty; the answer comes from the guide (2 lines through the middle make 4 equal parts).",
+  "pic": {
+   "fp": "14fl6ja",
+   "first": true,
+   "make": [
+    ["Fold a paper circle in half, then in half again.", {"k": "frac", "items": [[0, 2]], "as": "circle"}],
+    ["Open it. Count 4 equal parts.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
+   ],
+   "see": [
+    ["Draw a circle.", {"k": "frac", "items": [[0, 1]], "as": "circle"}],
+    ["Split it into 4 equal parts with 2 lines through the middle.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "write": [
+    {
+     "k": "frac",
+     "items": [
+      [
+       0,
+       1
+      ]
+     ],
+     "as": "circle"
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       0,
+       2
+      ]
+     ],
+     "as": "circle"
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       0,
+       4
+      ]
+     ],
+     "as": "circle"
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       4,
+       4,
+       "4 equal parts"
+      ]
+     ],
+     "as": "circle"
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       4,
+       4,
+       "fourths"
+      ]
+     ],
+     "as": "circle"
+    }
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: the denominator and the fraction that is shaded.",

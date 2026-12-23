@@ -209,7 +209,8 @@
    "1 less than 20 is 19."
   ],
   "answer": "1 more than 17 is 18, and 1 less than 20 is 19.",
-  "note": "Exit answer key is empty; 18 and 19 are worked out."
+  "note": "Exit answer key is empty; 18 and 19 are worked out.",
+  "keep": [-1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: how many cars Rami has now.",

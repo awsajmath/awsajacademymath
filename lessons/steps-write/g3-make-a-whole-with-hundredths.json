@@ -207,7 +207,8 @@
    "0.34 and 0.66 make 1."
   ],
   "answer": "0.34 + 0.66 = 1, and 34/100 + 66/100 = 1.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 34, "names": ["0.34"]}, {"k": "sq100", "n": 34, "names": ["100 squares"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[34, "34", "r"]], "jumps": [[34, 40, "+6"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, [{"k": "sq100", "n": 34, "n2": 66}, {"k": "eq", "rows": ["0.34 + 0.66 = 1", "34/100 + 66/100 = 1"], "size": 30}]]
  },
  "youdo-2": {
   "goal": "We find: 40/100 + ?/100 = 1.",

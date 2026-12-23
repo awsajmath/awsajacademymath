@@ -61,7 +61,8 @@
    "(1, −1), (3, −1), (1, −4)."
   ],
   "answer": "(1, −1) (3, −1) (1, −4)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]]}, [{"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:(1, −1)}   {b:(3, −1)}   {b:(1, −4)}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the coordinates of B.",

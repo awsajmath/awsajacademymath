@@ -147,7 +147,8 @@
    "Write 0 in the ones.",
    "45 ÷ 100 = 0.45."
   ],
-  "answer": "45 ÷ 100 = 0.45."
+  "answer": "45 ÷ 100 = 0.45.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = {b:0.45}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 64 ÷ 100.",
@@ -217,7 +218,8 @@
    "50 ÷ 100 = 0.5."
   ],
   "answer": "50 ÷ 100 = 0.5.",
-  "note": "Exit answer key is empty; 50 is worked out (0.5 × 100)."
+  "note": "Exit answer key is empty; 50 is worked out (0.5 × 100).",
+  "keep": [[{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36], ["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:50} ÷ 100 = 0.5", 36]]}]]
  },
  "youdo-3": {
   "goal": "We find: 86 ÷ 100, and circle it.",

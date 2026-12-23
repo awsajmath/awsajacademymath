@@ -100,9 +100,9 @@
   "goal": "We find: 70,300 in parts by place.",
   "steps": [
    "Write 70,300 in a place value chart.",
-   "7 ten thousands is 70,000. 3 hundreds is 300.",
-   "The thousands, tens and ones digits are 0: they get no part.",
-   "So 70,300 = 70,000 + 300."
+   "Find the digits that are not 0: 7 ten thousands and 3 hundreds.",
+   "The thousands, tens and ones digits are 0: they get no part. There are 2 parts.",
+   "So 7 ten thousands is 70,000 and 3 hundreds is 300. 70,300 = 70,000 + 300."
   ],
   "why": "Each digit is worth its place, so the parts add up to 70,300.",
   "say": [
@@ -111,7 +111,8 @@
    "70,300 = 70,000 + 300."
   ],
   "answer": "70,300 = 70,000 + 300.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["70,300"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["70,300"], "ring": [[0, "TTh"], [0, "H"]]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["70,300"], "hl": ["Th", "T", "O"]}, {"k": "eq", "rows": ["70,300 = ? + ?"]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["70,300"], "ring": [[0, "TTh"], [0, "H"]]}, {"k": "eq", "rows": ["70,300 = 70,000 + 300"]}]]
  },
  "ido-0": {
   "goal": "We find: the number shown and its name in words.",

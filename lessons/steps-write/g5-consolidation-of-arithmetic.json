@@ -295,7 +295,8 @@
    "15 ÷ 3 = 5."
   ],
   "answer": "(6 + 9) ÷ 3 = 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["cu", [[6, "r"], [9, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["[(6 + 9)] ÷ 3"], "size": 36}], [{"k": "gk", "p": [["cu", [[15, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "15 ÷ 3 = [?]", 38]]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot"}, {"k": "gk", "p": [["eq", "15 ÷ 3 = {b:5}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: (8 + 4) × 3.",
@@ -360,7 +361,8 @@
    "Add the 2 rows."
   ],
   "answer": "47 × 23 = 1,081.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["47", "23"], "ans": ""}, {"k": "col", "op": "×", "rows": ["47", "23"], "more": ["141"], "ans": ""}, {"k": "col", "op": "×", "rows": ["47", "23"], "more": ["141", "940"], "ans": ""}, {"k": "col", "op": "×", "rows": ["47", "23"], "more": ["141", "940"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["47", "23"], "more": ["141", "940"], "ans": "1,081"}]
  },
  "ido-2": {
   "goal": "We find: 56 × 24.",

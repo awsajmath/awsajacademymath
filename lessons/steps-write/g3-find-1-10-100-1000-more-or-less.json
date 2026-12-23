@@ -278,11 +278,11 @@
  "exit-1": {
   "goal": "We find: Rashid's number.",
   "steps": [
-   "1,000 more than Rashid's number is 3,942.",
-   "Then Rashid's number is 1,000 less than 3,942.",
+   "Rashid's number + 1,000 is 3,942.",
+   "So Rashid's number is 1,000 less than 3,942. Subtract 1,000.",
    "Take 1 thousand away: 3 thousands become 2 thousands.",
-   "Check: 1,000 more than 2,942 is 3,942.",
-   "So Rashid's number is 2,942."
+   "The hundreds, tens and ones stay the same.",
+   "So Rashid's number is 2,942. Check: 2,942 + 1,000 = 3,942."
   ],
   "why": "1,000 less undoes 1,000 more: 3,942 − 1,000 = 2,942.",
   "say": [
@@ -291,7 +291,8 @@
    "Rashid's number is 2,942."
   ],
   "answer": "Rashid's number is 2,942.",
-  "note": "Exit answer key is empty; 2,942 is from the guide."
+  "note": "Exit answer key is empty; 2,942 is from the guide.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["number", "????"], ["+ 1,000", "3,942"]], "same": true}, {"k": "col", "op": "−", "rows": ["3,942", "1,000"], "ans": "?", "heads": true}, {"k": "col", "op": "−", "rows": ["3,942", "1,000"], "ans": "2___", "heads": true, "hi": [3]}, {"k": "col", "op": "−", "rows": ["3,942", "1,000"], "ans": "2942", "heads": true, "hi": [0, 1, 2]}, [{"k": "col", "op": "−", "rows": ["3,942", "1,000"], "ans": "2942", "heads": true}, {"k": "gk", "p": [["eq", "2,942 + 1,000 = 3,942", 36]]}]]
  },
  "youdo-5": {
   "goal": "We find: 100 less, 10 less, 10 more and 100 more than 2,906.",

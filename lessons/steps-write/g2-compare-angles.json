@@ -203,7 +203,8 @@
    "It is acute."
   ],
   "answer": "The angle is acute.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card.",
+  "keep": [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"]]}, {"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]], "h": 300}, {"k": "gk", "p": [["opt", [["acute", "now"], "obtuse"], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: the name of the angle between the hands at 4 o'clock.",

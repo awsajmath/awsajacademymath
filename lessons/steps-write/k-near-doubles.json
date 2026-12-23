@@ -95,7 +95,7 @@
    "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
    "7 + 7 = 14. That is double 7.",
    "7 + 8 is double 7 and 1 more. Draw 1 more dot.",
-   "14 and 1 more is 15.",
+   "Start at 14. Count on 1 more.",
    "So 7 + 7 = 14 and 7 + 8 = 15."
   ],
   "why": "7 + 8 has just 1 more than double 7, so it is 1 more than 14.",
@@ -105,7 +105,8 @@
    "7 + 8 = 15."
   ],
   "answer": "7 + 7 = 14. 7 + 8 = 15.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 0]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 0], ["eq", "7 + 7 = {b:14}", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "7 + 8 = 7 + 7 + 1", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "14 + 1 = [?]", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "7 + 7 = {b:14}", 34], ["eq", "7 + 8 = {b:15}", 34]]}]
  },
  "ido-0": {
   "goal": "We find: 3 + 3 and 3 + 4.",

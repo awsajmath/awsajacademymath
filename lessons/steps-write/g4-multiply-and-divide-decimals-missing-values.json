@@ -98,8 +98,8 @@
   "steps": [
    "Write 7.7 in a place value chart, and 770 under it.",
    "How many places did each digit move? 2 places to the left.",
-   "2 places is × 100.",
-   "So 7.7 × 100 = 770."
+   "1 place to the left is × 10. What is 2 places?",
+   "So 2 places is × 100. 7.7 × 100 = 770."
   ],
   "why": "Check: 7.7 × 100 moves every digit 2 places left: 770.",
   "say": [
@@ -108,16 +108,16 @@
    "7.7 × 100 = 770."
   ],
   "answer": "7.7 × 100 = 770.",
-  "note": "Exit answer key is empty; 100 is worked out (the digits move 2 places left)."
+  "note": "Exit answer key is empty; 100 is worked out (the digits move 2 places left).",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true}, {"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true, "move": [0, 1]}, {"k": "tab", "head": ["Places moved left", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× ?"], ["3 places", "× 1,000"]], "hr": [1]}, [{"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["7.7 × 100 = 770"]}]]
  },
  "exit-1": {
   "goal": "We find: the start number in ? ÷ 10 = 0.95.",
   "steps": [
-   "Write 0.95 in a place value chart.",
+   "Write 0.95 in a place value chart. It is the number after ÷ 10.",
    "Undo ÷ 10 with × 10: each digit moves 1 place left.",
-   "9 tenths become 9 ones. The start number is 9.5.",
-   "Check: 9.5 ÷ 10 = 0.95.",
-   "So 9.5 ÷ 10 = 0.95."
+   "9 tenths become 9 ones. What do 5 hundredths become?",
+   "So 5 hundredths become 5 tenths. The start number is 9.5. Check: 9.5 ÷ 10 = 0.95."
   ],
   "why": "0.95 × 10 = 9.5, and 9.5 ÷ 10 takes it back.",
   "say": [
@@ -126,7 +126,8 @@
    "The start is 9.5."
   ],
   "answer": "9.5 ÷ 10 = 0.95.",
-  "note": "Exit answer key is empty; 9.5 is worked out (0.95 × 10)."
+  "note": "Exit answer key is empty; 9.5 is worked out (0.95 × 10).",
+  "keep": [[{"k": "eq", "rows": ["? ÷ 10 = 0.95"]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", ""], ["÷ 10", "0.95"]], "same": true}], {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "?.?"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "9.?"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "9.5"], ["÷ 10", "0.95"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["9.5 ÷ 10 = 0.95"]}]]
  },
  "youdo-2": {
   "goal": "We find: the missing number in 72 ÷ ? = 7.2.",

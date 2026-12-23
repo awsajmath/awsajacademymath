@@ -641,5 +641,22 @@
     ["So add. Write x first, then y.", [{"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]], "h": 230}, {"k": "eq", "rows": ["x = 2 + 4 = ?", "y = 2 + 4 = ?"], "size": 30}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the 4th vertex of the rectangle.",
+  "steps": [
+   "(1, 2) and (6, 2) are the bottom side. They have the same y.",
+   "(6, 5) is above (6, 2). They have the same x.",
+   "The 4th vertex is above (1, 2): the same x. It is as high as (6, 5): the same y.",
+   "So x is 1 and y is 5. The 4th vertex is (1, 5)."
+  ],
+  "why": "Sides of this rectangle go straight across and straight up, so x or y stays the same.",
+  "say": [
+   "Same side across: same y.",
+   "Same side up: same x.",
+   "The 4th vertex is (1, 5)."
+  ],
+  "answer": "(1, 5)",
+  "keep": [{"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 86.8, 242.39999999999998, "r"], ["dot", 256.8, 242.39999999999998, "r"], ["line", 86.8, 242.39999999999998, 256.8, 242.39999999999998, "r"]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 256.8, 242.39999999999998, "r"], ["dot", 256.8, 140.39999999999998, "r"], ["line", 256.8, 242.39999999999998, 256.8, 140.39999999999998, "r"]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["line", 86.8, 242.39999999999998, 86.8, 140.39999999999998, "g"], ["line", 256.8, 140.39999999999998, 86.8, 140.39999999999998, "g"], ["dot", 86.8, 242.39999999999998, "r"], ["dot", 256.8, 140.39999999999998, "r"], ["t", 104.8, 120.39999999999998, "?", "g", 32]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 86.8, 140.39999999999998, "b"], ["t", 98.8, 122.39999999999998, "(1, 5)", "b", 27]]}]
  }
 }

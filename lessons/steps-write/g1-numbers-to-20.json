@@ -138,7 +138,8 @@
    "10 + 1 = 11."
   ],
   "answer": "10 + 1 = 11.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
+  "keep": [[{"k": "own", "marks": [["ring", 2, 2, 404, 164]], "h": 270}, {"k": "gk", "p": [["eq", "10 + ? = ?", 38]]}], [{"k": "own", "marks": [["ring", 4, 178, 80, 80]], "h": 270}, {"k": "gk", "p": [["eq", "10 + 1 = ?", 38]]}], [{"k": "own", "h": 200}, {"k": "gk", "p": [["nl", 8, 13, 1, {"j": [[10, 11, "+1"]], "m": {"10": "r", "11": "?"}, "l": [8, 9, 10, 12, 13]}]]}], [{"k": "own", "h": 270}, {"k": "gk", "p": [["eq", "10 + 1 = {b:11}", 38]]}]]
  },
  "wedo-1": {
   "goal": "We find: 10 + ? = ?",

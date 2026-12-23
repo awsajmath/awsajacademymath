@@ -218,7 +218,8 @@
    "It is true."
   ],
   "answer": "True. Both are 40.",
-  "note": "Exit answer key and guide are empty; True is worked out (both are 40)."
+  "note": "Exit answer key and guide are empty; True is worked out (both are 40).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "60 ÷ 3 = 20", 34], ["eq", "2 × 20 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "120 ÷ 3 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "40 = 40", 34]]}], [{"k": "gk", "p": [["eq", "2/3 of 60 = 1/3 of 120", 34]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 2}]]}]]
  },
  "youdo-1": {
   "goal": "We find: 2/3 of 18.",

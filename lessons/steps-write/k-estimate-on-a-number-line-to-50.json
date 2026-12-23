@@ -254,7 +254,8 @@
    "More goes right."
   ],
   "answer": "38 goes right of 35.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 272, 42, 56, 36]], "crop": [0, -62, 600, 146]}, [{"k": "own", "marks": [["ring", 272, 42, 56, 36]], "crop": [0, -62, 600, 146]}, {"k": "gk", "p": [["eq", "38 > 35", 38]]}], {"k": "own", "marks": [["fill", 302, 6, 262, 32, "y"], ["arrow", 310, -14, 556, -14, "b"], ["t", 433, -40, "more", "b", 28]], "crop": [0, -62, 600, 146]}, [{"k": "own", "marks": [["fill", 302, 6, 262, 32, "y"], ["dot", 459.6, 22, "b"], ["t", 459.6, -18, "38", "b", 34]], "crop": [0, -62, 600, 146]}, {"k": "gk", "p": [["opt", ["left of 35", ["right of 35", "now"]], {"per": 2}]]}]]
  },
  "youdo-1": {
   "goal": "We decide: where 23 goes.",

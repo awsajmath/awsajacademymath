@@ -14,7 +14,8 @@
    "12 fourths in 3 wholes."
   ],
   "answer": "12 fourths (12/4).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 4, "1 whole", "b"]]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "12"}]}, {"k": "eq", "rows": ["3 wholes = 12/4"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many thirds are in 4 wholes.",
@@ -644,5 +645,22 @@
     ["So circle the 2 cards that are between 1 and 3.", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"], [3.3333333333333335, "20/6", "o"], [2.8333333333333335, "17/6", "o"]], "shade": [[1, 3, "g"]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the improper fractions.",
+  "steps": [
+   "Read each fraction. Look at the numerator and the denominator.",
+   "3 is less than 5, and 2 is less than 9. These are less than 1 whole.",
+   "5 is the same as 5, and 7 is more than 4. These are 1 whole or more.",
+   "So circle 5/5 and 7/4."
+  ],
+  "why": "In an improper fraction the numerator is the same as or greater than the denominator.",
+  "say": [
+   "3/5 and 2/9 are less than 1.",
+   "5/5 is 1 whole.",
+   "7/4 is more than 1 whole."
+  ],
+  "answer": "5/5 and 7/4",
+  "keep": [{"k": "own"}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [2, 9, "2/9", "o"]]}, {"k": "frac", "items": [[5, 5, "5/5", "g"], [7, 4, "7/4", "g"]]}, {"k": "own", "marks": [["ring", 98, 1, 85, 110], ["ring", 195, 1, 85, 110]]}]
  }
 }

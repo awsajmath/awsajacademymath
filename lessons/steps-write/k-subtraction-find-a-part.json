@@ -438,7 +438,8 @@
    "6 − 2 = 4."
   ],
   "answer": "The other part is 4. 6 − 2 = 4.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["pw", "6", ["2", "?"]], ["cu", [[6, "r"]], {"per": 11}]]}, {"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["eq", "6 − 2 = [?]", 38]]}], [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["pw", "6", ["2", "4"]], ["eq", "6 − 2 = {b:4}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the subtraction. The whole is 5. One part is 3.",

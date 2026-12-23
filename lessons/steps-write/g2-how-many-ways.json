@@ -91,7 +91,8 @@
    "3 × 2 = 6 combinations."
   ],
   "answer": "3 × 2 = 6 combinations",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "", ""], ["hat 2", "", ""], ["hat 3", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "✓", "✓"], ["hat 2", "", ""], ["hat 3", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"]], "first": true}, [{"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"]], "first": true}, {"k": "eq", "rows": ["3 × 2 = 6"]}]]
  },
  "ido-1": {
   "goal": "We find: how many ways.",
@@ -391,5 +392,22 @@
     ["So write 1 scarf in each empty box. Then count all the rows.", {"k": "own", "marks": [["ring", 1, 181, 286, 132], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is Ali correct? Then we find how many ways.",
+  "steps": [
+   "Draw a table: 5 fruits down the side, 3 drinks across the top.",
+   "Each fruit goes with 3 drinks. Each row has 3 ways.",
+   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "So circle No: 5 × 3 = 15 ways, not 8."
+  ],
+  "why": "Every fruit goes with every drink, so we multiply. Adding only counts the fruits and the drinks.",
+  "say": [
+   "Each fruit goes with 3 drinks.",
+   "5 rows of 3.",
+   "5 × 3 = 15."
+  ],
+  "answer": "No. 5 × 3 = 15.",
+  "keep": [{"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3"], "rows": [["fruit 1", "", "", ""], ["fruit 2", "", "", ""], ["fruit 3", "", "", ""], ["fruit 4", "", "", ""], ["fruit 5", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3"], "rows": [["fruit 1", "✓", "✓", "✓"], ["fruit 2", "", "", ""], ["fruit 3", "", "", ""], ["fruit 4", "", "", ""], ["fruit 5", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3", "Count"], "rows": [["fruit 1", "✓", "✓", "✓", "3"], ["fruit 2", "✓", "✓", "✓", "6"], ["fruit 3", "✓", "✓", "✓", "9"], ["fruit 4", "✓", "✓", "✓", "12"], ["fruit 5", "✓", "✓", "✓", "15"]], "first": true}, [{"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3", "Count"], "rows": [["fruit 1", "✓", "✓", "✓", "3"], ["fruit 2", "✓", "✓", "✓", "6"], ["fruit 3", "✓", "✓", "✓", "9"], ["fruit 4", "✓", "✓", "✓", "12"], ["fruit 5", "✓", "✓", "✓", "15"]], "first": true}, {"k": "eq", "rows": ["5 × 3 = 15"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  }
 }

@@ -463,5 +463,35 @@
     ["So is Ahmed right? Look at what is left. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "45 − 11", "parts": [[34, "?", "o"], [11, "11", "n", "x"]]}, {"lab": "45 − 24", "parts": [[21, "?", "o"], [24, "24", "n", "x"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 13 + 5 and 13 + 9.",
+  "steps": [
+   "Both sides have 13.",
+   "Compare the other parts: 5 and 9. 9 is more.",
+   "So the right side is more. 13 + 5 < 13 + 9."
+  ],
+  "why": "13 is on both sides, so look at 5 and 9.",
+  "say": [
+   "13 is the same.",
+   "5 is less than 9."
+  ],
+  "answer": "13 + 5 < 13 + 9",
+  "keep": [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "k"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "k"]]]]]]}, [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "b"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "b"]]]]]]}, {"k": "gk", "p": [["cmp", "5", "9", 36]]}], [{"k": "gk", "p": [["bar", [["13 + 5", [[13, "13", "r"], [5, "5", "b"]]], ["13 + 9", [[13, "13", "r"], [9, "9", "b"]]]]]]}, {"k": "gk", "p": [["eq", "13 + 5 {b:<} 13 + 9", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is 20 − 7 = 8 + 5 true or false?",
+  "steps": [
+   "Work out the left side: 20 − 7 = 13.",
+   "Work out the right side: 8 + 5 = 13.",
+   "So both sides are 13. Circle True."
+  ],
+  "why": "= means both sides are the same.",
+  "say": [
+   "Work out each side.",
+   "13 and 13 are the same."
+  ],
+  "answer": "True. Both sides are 13.",
+  "keep": [{"k": "gk", "p": [["tf", 20, 0, {"x": 7}], ["eq", "20 − 7 = {r:13}", 36]]}, {"k": "gk", "p": [["tf", 8, 5], ["eq", "8 + 5 = {r:13}", 36]]}, {"k": "gk", "p": [["eq", "20 − 7 = 8 + 5", 36], ["eq", "{r:13} = {r:13}", 36], ["opt", [["True", "now"], "False"], {"per": 2}]]}]
  }
 }

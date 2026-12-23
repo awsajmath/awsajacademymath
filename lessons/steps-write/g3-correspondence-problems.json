@@ -75,7 +75,8 @@
    "Aisha has more."
   ],
   "answer": "Aisha has more: 15 combinations. Khadija has 12.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "arr", "r": 3, "c": 5, "top": "Aisha: 5 clips", "side": "3", "h": 170}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "arr", "r": 2, "c": 6, "top": "Khadija: 6 clips", "side": "2", "h": 140}, {"k": "eq", "rows": ["2 × 6 = 12"]}], {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, {"k": "eq", "rows": ["15 [>] 12", ["Aisha: 15", "has more"]]}]]
  },
  "ido-0": {
   "goal": "We find: all the combinations of 1 shirt and 1 cap.",
@@ -329,7 +330,8 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20. There are 20 sandwiches.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5"], "rows": [["bread 1", "", "", "", "", ""], ["bread 2", "", "", "", "", ""], ["bread 3", "", "", "", "", ""], ["bread 4", "", "", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way"], ["bread 2", "", "", "", "", ""], ["bread 3", "", "", "", "", ""], ["bread 4", "", "", "", "", ""]], "first": true, "hr": [0]}, {"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5", "count"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way", "5"], ["bread 2", "1 way", "1 way", "1 way", "1 way", "1 way", "10"], ["bread 3", "1 way", "1 way", "1 way", "1 way", "1 way", "15"], ["bread 4", "1 way", "1 way", "1 way", "1 way", "1 way", "20"]], "first": true}, [{"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5", "count"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way", "5"], ["bread 2", "1 way", "1 way", "1 way", "1 way", "1 way", "10"], ["bread 3", "1 way", "1 way", "1 way", "1 way", "1 way", "15"], ["bread 4", "1 way", "1 way", "1 way", "1 way", "1 way", "20"]], "first": true, "ring": [[3, 6]], "h": 230}, {"k": "eq", "rows": ["4 × 5 = 20"]}]]
  },
  "wedo-3": {
   "goal": "We find: how many outfits.",

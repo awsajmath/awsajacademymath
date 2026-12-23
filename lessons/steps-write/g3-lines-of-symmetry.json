@@ -492,5 +492,24 @@
     ["So circle the letter of each shape with more than 1 line that works.", {"k": "own"}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: which shapes have a line of symmetry.",
+  "steps": [
+   "Fold each shape in your head. The 2 halves must match.",
+   "Fold A down the middle. The halves match.",
+   "Fold B. The halves do not match. No fold works.",
+   "Fold C from top to bottom. The halves match.",
+   "Fold D. The halves do not match. No fold works.",
+   "So circle A and C."
+  ],
+  "why": "On a line of symmetry, the 2 halves match exactly.",
+  "say": [
+   "I fold the shape in my head.",
+   "The 2 halves match.",
+   "A and C have a line of symmetry."
+  ],
+  "answer": "A and C.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["line", 102, 46, 102, 158, "r"], ["ring", 14, 20, 176, 248]]}, {"k": "gk", "p": [["t", "A: the 2 halves match", "k", 30]]}], [{"k": "own", "marks": [["line", 301, 24, 301, 172, "r"], ["ring", 240, 20, 170, 248]]}, {"k": "gk", "p": [["t", "B: no match", "k", 30]]}], [{"k": "own", "marks": [["line", 542, 18, 542, 186, "r"], ["ring", 470, 10, 144, 258]]}, {"k": "gk", "p": [["t", "C: the 2 halves match", "k", 30]]}], [{"k": "own", "marks": [["line", 762, 46, 762, 158, "r"], ["ring", 676, 20, 176, 248]]}, {"k": "gk", "p": [["t", "D: no match", "k", 30]]}], [{"k": "own", "marks": [["line", 102, 46, 102, 158, "r"], ["line", 542, 18, 542, 186, "r"], ["ring", 14, 20, 176, 248], ["ring", 470, 10, 144, 258]]}, {"k": "gk", "p": [["t", "A and C", "b", 30]]}]]
  }
 }

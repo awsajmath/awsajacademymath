@@ -84,7 +84,8 @@
    "The bucket holds the most."
   ],
   "answer": "B, the bucket, can hold the most water.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [-1, -1, -1]
  },
  "ido-1": {
   "goal": "We decide: which word fits the glass?",

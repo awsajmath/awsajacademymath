@@ -545,5 +545,21 @@
     ["So is Dhiyab right? Circle True or False.", [{"k": "own", "crop": [0, 0, 211, 150], "h": 230, "marks": [["t", 47, 136, "5", "b", 28], ["t", 155.6, 136, "5", "b", 28]]}, {"k": "gk", "p": [["t", "Dhiyab: “2 equal groups of 5.”", "k", 26], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count each plate.",
+   "The plates have 5, 4 and 5. Are they all the same?",
+   "So the groups are not equal. Circle No."
+  ],
+  "why": "Equal groups have the same number in each group. 4 is not 5.",
+  "say": [
+   "I count each plate.",
+   "5, 4 and 5.",
+   "The groups are not equal."
+  ],
+  "answer": "No",
+  "keep": [{"k": "own", "marks": [["t", 87, 190, "?", "b", 30], ["t", 267, 190, "?", "b", 30], ["t", 447, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}, {"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30], ["ring", 182, 2, 170, 170]], "crop": [0, 0, 534, 210]}, [{"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30]], "crop": [0, 0, 534, 210], "h": 180}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]]]}]]
  }
 }

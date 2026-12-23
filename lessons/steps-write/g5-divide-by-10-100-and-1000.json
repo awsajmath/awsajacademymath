@@ -168,8 +168,9 @@
  "exit-0": {
   "goal": "We find: 506 ÷ 100 and 2.4 ÷ 100.",
   "steps": [
-   "506 ÷ 100: digits move 2 places right. 506 ÷ 100 = 5.06.",
-   "2.4 ÷ 100: digits move 2 places right. 2.4 ÷ 100 = 0.024.",
+   "Write 506 and 2.4 in place value charts.",
+   "506 ÷ 100: every digit moves 2 places right.",
+   "2.4 ÷ 100: every digit moves 2 places right. Write 0 in the empty places.",
    "So 506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024."
   ],
   "why": "÷ 100 moves every digit 2 places to the right, each time.",
@@ -178,24 +179,26 @@
    "Do each one.",
    "5.06, 0.024."
   ],
-  "answer": "506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024."
+  "answer": "506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024.",
+  "keep": [[{"k": "pv", "cols": "H T O . t h", "rows": [["", "506"]], "same": true}, {"k": "pv", "cols": "O . t h th", "rows": [["", "2.4"]], "same": true}], [{"k": "pv", "cols": "H T O . t h", "rows": [["start", "506"], ["÷ 100", "5.06"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "506 ÷ 100 = [?]", 38]]}], [{"k": "pv", "cols": "O . t h th", "rows": [["start", "2.4"], ["÷ 100", "0.024"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2.4 ÷ 100 = [?]", 38]]}], {"k": "gk", "p": [["eq", "506 ÷ 100 = {b:5.06}", 46], ["eq", "2.4 ÷ 100 = {b:0.024}", 46]]}]
  },
  "exit-1": {
-  "goal": "We find: 63 ÷ 100.",
+  "goal": "We decide: is Joud correct?",
   "steps": [
    "Write 63 in a place value chart: 6 tens and 3 ones.",
    "÷ 100: every digit moves 2 places to the right.",
    "6 tens become 6 tenths. 3 ones become 3 hundredths.",
-   "Write 0 in the ones.",
-   "So 63 ÷ 100 = 0.63."
+   "Joud wrote 63.00. The digits did not move, so it is still 63.",
+   "So circle No. 63 ÷ 100 = 0.63, not 63.00."
   ],
   "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.63 × 100 = 63.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
+   "63.00 is still 63.",
    "63 ÷ 100 = 0.63."
   ],
-  "answer": "63 ÷ 100 = 0.63."
+  "answer": "No. 63 ÷ 100 = 0.63. 63.00 is still 63.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["start", "63"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "63"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "63 ÷ 100 = [?]", 38]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "63"], ["÷ 100", ".63"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "63 ÷ 100 = [?]", 38]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["Joud", "63.00"], ["start", "63"]], "same": true}, {"k": "gk", "p": [["t", "63.00 is still 63", "k", 28]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "63"], ["÷ 100", "0.63"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "63 ÷ 100 = {b:0.63}", 38]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]
  },
  "youdo-2": {
   "goal": "We find: 35 ÷ 100.",

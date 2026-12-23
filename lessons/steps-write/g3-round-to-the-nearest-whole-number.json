@@ -215,7 +215,8 @@
    "Go to the nearer one."
   ],
   "answer": "4.2 rounds to 4, 13.7 rounds to 14.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "half": 4.5, "pts": [[4.2, "4.2", "r"]], "jumps": [[4.2, 4, ""]], "ring": [4]}, {"k": "gk", "p": [["eq", "halfway: 4.5", 28]]}], [{"k": "line", "lo": 13, "hi": 14, "step": 0.1, "lab": [13, 14], "half": 13.5, "pts": [[13.7, "13.7", "r"]], "jumps": [[13.7, 14, ""]], "ring": [14]}, {"k": "gk", "p": [["eq", "halfway: 13.5", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["4.2", "4 and 5", "4"], ["13.7", "13 and 14", "14"]], "hc": [2]}, {"k": "gk", "p": [["eq", "4.2 → {b:4}", 34], ["eq", "13.7 → {b:14}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: 3.5 rounded to the nearest whole number.",
@@ -232,7 +233,8 @@
    "3.5 rounds to 4."
   ],
   "answer": "3.5 rounds to 4. It is halfway, so it rounds up.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "line", "half": 3.5, "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "line", "half": 3.5, "pts": [[3.5, "3.5", "r"]], "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, [{"k": "line", "half": 3.5, "pts": [[3.5, "3.5", "r"]], "jumps": [[3.5, 4, "up"]], "ring": [4], "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "gk", "p": [["eq", "3.5 → {b:4}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 15.8 rounded to the nearest whole number.",

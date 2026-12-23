@@ -75,7 +75,8 @@
    "180° − 65° = 115°."
   ],
   "answer": "a = 115°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["path", "M390 210A160 160 0 0 0 70 210", "o"]], "h": 210}, {"k": "eq", "rows": ["straight line = 180°"]}], [{"k": "own", "h": 210}, {"k": "eq", "rows": ["180° − 65° = ?"]}], [{"k": "own", "h": 210}, {"k": "eq", "rows": ["180° − 65° = 115°"]}, {"k": "gk", "p": [["eq", "{b:a = 115°}", 40]]}]]
  },
  "exit-1": {
   "goal": "We find: angle a on the straight line.",
@@ -94,7 +95,8 @@
    "180° − 132° = 48°."
   ],
   "answer": "a = 48°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 224, 176, 40, 40], ["t", 285, 172, "90°", "o", 32]]}, {"k": "own", "marks": [["t", 285, 172, "90°", "k", 32]]}, [{"k": "own", "marks": [["path", "M390 210A160 160 0 0 0 70 210", "o"]], "h": 210}, {"k": "eq", "rows": ["straight line = 180°"]}], [{"k": "own", "marks": [["t", 285, 172, "90°", "k", 32]], "h": 210}, {"k": "eq", "rows": ["90° + 42° = 132°"]}], [{"k": "own", "marks": [["t", 285, 172, "90°", "k", 32]], "h": 210}, {"k": "eq", "rows": ["180° − 132° = ?"]}], [{"k": "own", "marks": [["t", 285, 172, "90°", "k", 32]], "h": 210}, {"k": "eq", "rows": ["180° − 132° = 48°"]}, {"k": "gk", "p": [["eq", "{b:a = 48°}", 40]]}]]
  },
  "ido-0": {
   "goal": "We find: angle a on the straight line.",

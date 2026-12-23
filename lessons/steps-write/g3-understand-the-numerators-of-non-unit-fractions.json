@@ -12,7 +12,8 @@
    "The numerator counts shaded parts.",
    "It is 5 sevenths."
   ],
-  "answer": "5/7 is shaded."
+  "answer": "5/7 is shaded.",
+  "keep": [-1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: how many groups of 1/6 make 5/6.",
@@ -28,7 +29,8 @@
    "5 sixths is 5 groups",
    "of 1 sixth."
   ],
-  "answer": "5/6 is 5 groups of 1/6."
+  "answer": "5/6 is 5 groups of 1/6.",
+  "keep": [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 0}]}, {"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}]}, [{"k": "bar", "rows": [{"n": [6, 1, ["1", "2", "3", "4", "5", ""], "b"], "shade": 5}]}, {"k": "eq", "rows": ["5/6 = ? groups of 1/6"]}], [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5, "under": [[0, 4, "5 groups of 1/6"]]}]}, {"k": "eq", "rows": ["5/6 is 5 groups of 1/6"]}]]
  },
  "ido-0": {
   "goal": "We find: the fraction of the circle that is shaded.",

@@ -113,7 +113,8 @@
    "The input is 445."
   ],
   "answer": "The input is 445. 495 − 50 = 445.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 332, 34, 118, 100]]}, {"k": "mach", "in": "?", "ops": ["+ 50"], "out": "495", "back": ["− 50"]}, [{"k": "mach", "in": "?", "ops": ["+ 50"], "out": "495", "back": ["− 50"]}, {"k": "eq", "rows": ["495 − 50 = ?"]}], [{"k": "mach", "in": "445", "ops": ["+ 50"], "out": "495", "back": ["− 50"]}, {"k": "gk", "p": [["eq", "495 − 50 = {b:445}", 30]]}, {"k": "gk", "p": [["eq", "445 + 50 = 495", 30]]}]]
  },
  "ido-2": {
   "goal": "We find: what comes out when 231 goes in.",
@@ -469,5 +470,23 @@
     ["So write the tens. Add nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "5", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: which digit changed.",
+  "steps": [
+   "Write 452 above 482. Compare each digit.",
+   "Ones: 2 and 2. The same.",
+   "Tens: 5 and 8. Not the same.",
+   "Hundreds: 4 and 4. The same.",
+   "So the tens digit changed. Circle tens."
+  ],
+  "why": "30 is 3 tens, so only the tens digit changes: 5 tens + 3 tens = 8 tens.",
+  "say": [
+   "The ones are the same.",
+   "The hundreds are the same.",
+   "The tens digit changed."
+  ],
+  "answer": "The tens digit changed. Circle tens.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["452", "482"], "hl": []}, {"k": "pv", "cols": "H T O", "rows": ["452", "482"], "hl": ["O"]}, {"k": "pv", "cols": "H T O", "rows": ["452", "482"], "hl": ["T"]}, {"k": "pv", "cols": "H T O", "rows": ["452", "482"], "hl": ["H"]}, [{"k": "pv", "cols": "H T O", "rows": ["452", "482"], "hl": ["T"]}, {"k": "gk", "p": [["opt", ["hundreds", ["tens", "now"], "ones"], {"per": 3}]]}]]
  }
 }

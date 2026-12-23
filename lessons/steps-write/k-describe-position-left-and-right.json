@@ -75,7 +75,8 @@
    "Circle left."
   ],
   "answer": "left",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 71, 7, 58, 58]]}, {"k": "own", "marks": [["ring", 1, 76, 78, 28], ["ring", 171, 76, 92, 28]]}, {"k": "own", "marks": [["ring", 7, 7, 58, 58], ["arrow", 82, 36, 58, 36, "r"]]}, [{"k": "own", "marks": [["ring", 7, 7, 58, 58], ["ring", 1, 76, 78, 28]], "h": 230}, {"k": "gk", "p": [["opt", [["left", "now"], "right"], {"per": 2}]]}]]
  },
  "ido-0": {
   "goal": "We decide: is the triangle to the left or right of the circle.",

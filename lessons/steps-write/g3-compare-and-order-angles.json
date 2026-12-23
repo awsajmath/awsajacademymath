@@ -556,5 +556,38 @@
     ["So decide: does A turn more than B? Circle True or False.", [{"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the order from the smallest angle to the greatest.",
+  "steps": [
+   "Look at the turn between the 2 lines of each angle.",
+   "A is a right angle: a square corner.",
+   "B turns more than a right angle. C turns less than a right angle.",
+   "So the order is C, A, B."
+  ],
+  "why": "C is less than a right angle, A is a right angle, and B is more than a right angle.",
+  "say": [
+   "A is a right angle.",
+   "C is smaller than A.",
+   "B is greater than A."
+  ],
+  "answer": "C, A, B.",
+  "keep": [{"k": "own", "crop": [0, -46, 687, 232]}, {"k": "own", "crop": [0, -46, 687, 232], "marks": [["ring", 70, 48, 74, 74], ["t", 106.5, -24, "right angle", "b", 24]]}, {"k": "own", "crop": [0, -46, 687, 232], "marks": [["t", 106.5, -24, "right angle", "b", 24], ["t", 343.5, -24, "wider", "b", 24], ["t", 580.5, -24, "narrower", "b", 24]]}, [{"k": "own", "crop": [0, -46, 687, 232], "h": 230, "marks": [["t", 106.5, -24, "2nd", "b", 24], ["t", 343.5, -24, "3rd", "b", 24], ["t", 580.5, -24, "1st", "b", 24]]}, {"k": "eq", "rows": ["C, A, B"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: true or false.",
+  "steps": [
+   "Draw 2 angles. One has long lines. One has short lines.",
+   "The size of an angle is the turn, not the length of the lines. Compare the 2 turns.",
+   "So circle False. The angle with short lines is greater here."
+  ],
+  "why": "An angle is a turn. Longer lines do not make the turn greater.",
+  "say": [
+   "An angle is a turn.",
+   "The lines can be long or short.",
+   "False."
+  ],
+  "answer": "False. The size of an angle is the turn, not the length of its lines.",
+  "keep": [-1, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "small turn"}], ["ang", 90, {"len": 90, "lab": "greater turn"}], {"gap": 50}]]}, [{"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  }
 }

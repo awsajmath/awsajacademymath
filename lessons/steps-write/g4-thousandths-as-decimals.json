@@ -194,9 +194,8 @@
    "6/10 is 6 tenths: write 6 in the tenths column.",
    "2/100 is 2 hundredths: write 2 in the hundredths column.",
    "5/1000 is 5 thousandths: write 5 in the thousandths column.",
-   "No whole ones: write 0 in the ones.",
-   "Put the decimal point after the ones.",
-   "So 6/10 + 2/100 + 5/1000 = 0.625."
+   "Look at the ones column. There are no whole ones.",
+   "So write 0 in the ones: 6/10 + 2/100 + 5/1000 = 0.625."
   ],
   "why": "Each part is one digit in its column: 6/10 + 2/100 + 5/1000 = 0.625.",
   "say": [
@@ -205,7 +204,8 @@
    "The number is 0.625."
   ],
   "answer": "6/10 + 2/100 + 5/1000 = 0.625.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [[{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.6??"], "hl": ["t"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.62?"], "hl": ["h"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["th"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.625"], "hl": ["O"], "h": 210}, {"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = 0.625"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: the number with 2 ones, 4 tenths and 2 thousandths.",
@@ -213,9 +213,8 @@
    "2 ones: write 2 in the ones column.",
    "4 tenths: write 4 in the tenths column.",
    "No hundredths: write 0. The 0 holds the place.",
-   "2 thousandths: write 2 in the thousandths column.",
-   "Put the decimal point after the ones.",
-   "So the number is 2.402."
+   "Look at the thousandths column. There are 2 thousandths.",
+   "So write 2 in the thousandths column. The number is 2.402."
   ],
   "why": "The 0 keeps the 2 in the thousandths place.",
   "say": [
@@ -224,7 +223,8 @@
    "The number is 2.402."
   ],
   "answer": "The number is 2.402.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["2.???"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.4??"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.40?"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.40?"], "hl": ["th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["2.402"], "hl": ["th"], "h": 210}, {"k": "eq", "rows": ["2.402"]}]]
  },
  "youdo-4": {
   "goal": "We find: each sum as a decimal.",

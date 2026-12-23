@@ -1877,6 +1877,22 @@
    "confidence": "high"
   },
   {
+   "slug": "g1-compare-lengths-with-a-string",
+   "grade": "G1",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "g1-order-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
    "slug": "g1-four-operations-with-lengths-and-heights",
    "grade": "G1",
    "skills": [

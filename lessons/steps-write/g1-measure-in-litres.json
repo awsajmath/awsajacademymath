@@ -45,7 +45,8 @@
    "The volume is 4 L."
   ],
   "answer": "4 L",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"]]}, {"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"], ["ring", 78, 194, 66, 42]]}, [{"k": "own", "marks": [["line", 146, 214.4, 299, 214.4, "r"], ["ring", 78, 194, 66, 42]], "h": 280}, {"k": "gk", "p": [["eq", "{b:4} L", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of water.",
@@ -451,5 +452,27 @@
     ["So circle True or False. Count up to the water.", [{"k": "own", "marks": [["t", 205, 159.6, "?", "b", 30]], "h": 200, "crop": [48, 10, 314, 320]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: liters or milliliters for a bath.",
+  "steps": [
+   "A bath is big. It holds a lot of water.",
+   "Milliliters measure a little water, like a spoon.",
+   "Liters measure a lot of water, like a big bottle.",
+   "So circle liters."
+  ],
+  "why": "Liters are for a lot of water. Milliliters are for a little.",
+  "say": [
+   "A bath is big.",
+   "It holds a lot of water.",
+   "I circle liters."
+  ],
+  "answer": "liters",
+  "pic": {
+   "fp": "12opbna",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "gk", "p": [["em", "🛁", "bath: a lot of water", 110]]}, {"k": "gk", "p": [["em", "🥄", "a little water: milliliters", 110]]}, {"k": "gk", "p": [["em", "🛁", "a lot of water: ?", 110], ["opt", ["liters", "milliliters"], {"per": 4}]]}, {"k": "gk", "p": [["em", "🛁", "a lot of water: liters", 110], ["opt", [["liters", "now"], "milliliters"], {"per": 4}]]}]
  }
 }

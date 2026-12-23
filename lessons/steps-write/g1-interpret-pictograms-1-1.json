@@ -417,5 +417,21 @@
     ["So work out 6 − 1. Is it 4? Circle Yes or No.", [{"k": "own", "crop": [0, 64, 490, 190], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the lunch that the most teachers had.",
+  "steps": [
+   "Look at the key: 1 triangle = 1 teacher.",
+   "Count the triangles in each row: 3, 6 and 2.",
+   "Find the greatest number. 6 is the greatest.",
+   "So rice has the most: 6 teachers. Circle rice."
+  ],
+  "why": "1 triangle = 1 teacher. The longest row has the most.",
+  "say": [
+   "Count each row.",
+   "The longest row is the most."
+  ],
+  "answer": "rice",
+  "keep": [{"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 232, 4, 214, 50]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 134, 190, 312, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, [{"k": "own", "h": 290, "crop": [0, 0, 530, 329], "marks": [["ring", 4, 190, 126, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "gk", "p": [["opt", ["fish", ["rice", "now"], "salad"], {"per": 3}]]}]]
  }
 }

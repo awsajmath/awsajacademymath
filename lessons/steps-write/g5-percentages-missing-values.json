@@ -279,7 +279,8 @@
    "The whole is 180."
   ],
   "answer": "The number is 180.",
-  "note": "Exit answer key is empty; 180 is worked out (45 × 4)."
+  "note": "Exit answer key is empty; 180 is worked out (45 × 4).",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: the number when 15% of it is 90.",
@@ -295,7 +296,8 @@
    "100% is 600."
   ],
   "answer": "1% = 6. 100% = 600.",
-  "note": "Exit answer key is empty; 6 and 600 are worked out (the guide: ÷ 15, × 100)."
+  "note": "Exit answer key is empty; 6 and 600 are worked out (the guide: ÷ 15, × 100).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "", "w", "d"]], "top": "100% = ?"}]}, {"k": "eq", "rows": ["90 ÷ 15 = 6", "1% = 6"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "85%", "w"]], "top": "100% = ?"}]}, {"k": "eq", "rows": ["100 × 6 = 600"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "85%", "w"]], "top": "100% = 600"}]}, {"k": "gk", "p": [["eq", "1% = {b:6}", 36], ["eq", "100% = {b:600}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: the number when 50% of it is 342.",

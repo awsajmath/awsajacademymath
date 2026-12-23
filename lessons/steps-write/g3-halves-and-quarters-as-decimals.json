@@ -249,8 +249,8 @@
  "exit-0": {
   "goal": "We find: 1/2, 1/4 and 3/4 as decimals.",
   "steps": [
-   "Use a hundred square: 100 small squares.",
-   "1/2 is 50 squares. 1/4 is 25 squares.",
+   "1/2 is half of the 100 squares: 50 squares.",
+   "1/4: split 100 squares into 4 equal parts. Each part is 25 squares.",
    "3/4 is 3 groups of 25 squares.",
    "So 1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75."
   ],
@@ -261,14 +261,15 @@
    "3/4 is 0.75."
   ],
   "answer": "1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 small squares"]}, {"k": "sq100", "n": [50, 25], "names": ["1/2", "1/4"]}, [{"k": "sq100", "n": 75, "names": ["3/4"]}, {"k": "gk", "p": [["eq", "25 + 25 + 25 = 75", 36]]}], {"k": "sq100", "n": [50, 25, 75], "names": ["1/2 = 0.5", "1/4 = 0.25", "3/4 = 0.75"]}]
  },
  "exit-1": {
   "goal": "We find: 0.25 as a fraction.",
   "steps": [
-   "0.25 is 2 tenths and 5 hundredths: 25 hundredths.",
-   "Split 100 squares into 4 equal parts: 25 squares each.",
-   "25 squares is 1 of the 4 parts.",
+   "Shade 0.25 on a hundred square: 2 columns and 5 small squares.",
+   "Count the shaded squares: 10, 20, then 5 more. That is 25 squares.",
+   "4 equal parts of 25 make 100 squares. 25 squares is 1 of the 4 parts.",
    "So 0.25 = 25/100 = 1/4."
   ],
   "why": "25 hundredths is 1 of 4 equal parts of 100.",
@@ -277,7 +278,8 @@
    "25 hundredths is 1/4."
   ],
   "answer": "0.25 = 25/100 = 1/4.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [[{"k": "sq100", "n": 25}, {"k": "gk", "p": [["eq", "25 hundredths", 36]]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "w"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "o"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "eq", "rows": ["0.25 = 25/100 = 1/4"], "size": 36}]]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 1/2?",

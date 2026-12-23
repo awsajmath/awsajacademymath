@@ -110,7 +110,8 @@
    "Now there are 2."
   ],
   "answer": "Now there are 2.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "story", "nums": ["6 cookies", "cross out 4"], "q": "How many are left?"}, [{"k": "own", "h": 70}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}]]}], [{"k": "own", "h": 70}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11, "x": 4}]]}], [{"k": "own", "h": 70}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11, "x": 4}], ["eq", "6 − 4 = [?]", 38]]}], [{"k": "own", "h": 70}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11, "x": 4}], ["eq", "6 − 4 = {b:2}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: how many there are now.",

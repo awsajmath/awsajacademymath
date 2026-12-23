@@ -174,7 +174,8 @@
    "52,000 mm = 52 m."
   ],
   "answer": "52,000 mm = 52 m.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "ido-0": {
   "goal": "We find: the length of the pencil.",

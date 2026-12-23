@@ -197,7 +197,8 @@
    "Draw quarter past 12."
   ],
   "answer": "The long hand points to 3. The short hand is between 12 and 1.",
-  "note": "Exit key is empty on the card; the time 12:15 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 12:15 is read from the card’s clock.",
+  "keep": [{"k": "own", "marks": [["path", "M124.0 13.0A91 91 0 0 1 215.0 104.0", "y"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["ring", 110, 14, 64, 40], ["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}]
  },
  "youdo-2": {
   "goal": "We decide: which time the clock shows.",

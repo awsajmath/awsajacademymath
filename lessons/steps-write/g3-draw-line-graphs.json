@@ -430,5 +430,23 @@
     ["So mark hour 3 and hour 4 in the same way. Then join them.", {"k": "own", "marks": [["ring", 4, 218, 170, 48], ["ring", 4, 270, 170, 48], ["line", 424.825, 209.44000000000003, 538.15, 159.20000000000002, "g"], ["x", 415.825, 200.44000000000003, 18, 18], ["x", 529.15, 150.20000000000002, 18, 18]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: the best scale for the data.",
+  "steps": [
+   "Find the greatest number: 60. The scale must go up to 60.",
+   "Try 1s: 60 is 60 steps. That is too many steps.",
+   "Try 100s: all the data is inside 1 step. It is hard to read.",
+   "Try 10s: 60 is only 6 steps. Each number is on a mark.",
+   "So circle b) 10s."
+  ],
+  "why": "10, 30, 50 and 60 are all in the 10s count.",
+  "say": [
+   "The greatest number is 60.",
+   "Every number is on a mark.",
+   "The best scale is 10s."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 1s", "b) 10s", "c) 100s"], {"per": 4}]]}, {"k": "cards", "items": ["10", "30", "50", "60"], "now": [3]}, [{"k": "line", "lo": 0, "hi": 60, "step": 1, "lab": 10}, {"k": "gk", "p": [["t", "1s: 60 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 100, "step": 100, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "100s: less than 1 step", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "10s: 6 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 10s", "now"], "c) 100s"], {"per": 4}]]}]]
  }
 }

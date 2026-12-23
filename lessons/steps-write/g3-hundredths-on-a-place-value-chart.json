@@ -287,8 +287,8 @@
  "exit-0": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 3. Tenths: 0. Hundredths: 8.",
+   "Count the counters in each column.",
+   "Ones: 3. Tenths: 0. Hundredths: 8. Write each count in its box.",
    "No tenths: write 0. The 0 holds the place.",
    "Put the decimal point after the ones.",
    "So the number is 3.08."
@@ -301,7 +301,8 @@
    "The number is 3.08."
   ],
   "answer": "The number is 3.08.",
-  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 0 tenths, 8 hundredths, as the card's teaching point says)."
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 0 tenths, 8 hundredths, as the card's teaching point says).",
+  "keep": [{"k": "own", "marks": [["ring", 6, 46, 116, 116], ["ring", 126, 46, 116, 116], ["ring", 246, 46, 116, 116]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {}]]}], [{"k": "own", "marks": [["ring", 126, 46, 116, 116]], "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {"hl": 1}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {"pt": 0}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "3 ones and 8 hundredths = {b:3.08}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 7 tenths and 4 hundredths as hundredths.",
@@ -318,7 +319,8 @@
    "It is 74 hundredths."
   ],
   "answer": "7 tenths and 4 hundredths = 74 hundredths.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "sq100", "n": 74}, [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "10, 20, 30, 40, 50, 60, 70", 34]]}], [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "70,  71,  72,  73,  [?]", 36]]}], [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "70 + 4 = {b:74} hundredths", 36]]}]]
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

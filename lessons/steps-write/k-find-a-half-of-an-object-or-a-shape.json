@@ -15,7 +15,8 @@
    "I draw a line through the middle."
   ],
   "answer": "Draw 1 line through the middle of the rectangle.",
-  "note": "Answer key is empty; the answer (1 line through the middle) is taken from the guide."
+  "note": "Answer key is empty; the answer (1 line through the middle) is taken from the guide.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We decide: is the shape split in half, and are the parts equal?",

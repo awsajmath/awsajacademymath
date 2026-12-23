@@ -158,7 +158,8 @@
    "6 quarts = 12 pints."
   ],
   "answer": "6 quarts = 12 pints.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1]
  },
  "ido-1": {
   "goal": "We find: the missing numbers in the table.",
@@ -293,7 +294,8 @@
    "8 quarts, 12 quarts."
   ],
   "answer": "2 gallons = 8 quarts and 3 gallons = 12 quarts.",
-  "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12."
+  "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12.",
+  "keep": [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", ""], ["3", ""]], "ring": [[0, 1]]}, [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "?"], ["3", ""]], "side": [[0, 1, "+ 4"]]}, {"k": "gk", "p": [["eq", "2 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "?"]], "side": [[1, 2, "+ 4"]]}, {"k": "gk", "p": [["eq", "3 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "12"]], "ring": [[1, 1], [2, 1]]}, {"k": "gk", "p": [["eq", "{b:8} quarts, {b:12} quarts", 34]]}]]
  },
  "youdo-5": {
   "goal": "We decide: which amount is greater.",

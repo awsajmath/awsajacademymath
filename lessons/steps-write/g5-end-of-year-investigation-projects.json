@@ -120,7 +120,8 @@
    "6 × 5 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 3, "w": 2, "h": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "story", "nums": ["3 cm long", "2 cm wide", "5 cm tall"], "q": "Find the volume."}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 1}, {"k": "gk", "p": [["eq", "3 × 2 = 6", 38]]}], {"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "t": "5 layers of 6 cubes"}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5}, {"k": "gk", "p": [["eq", "6 × 5 = [?]", 38]]}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "gk", "p": [["eq", "6 × 5 = {b:30} cm³", 38]]}]]
  },
  "warm-2": {
   "goal": "We find: the volume of the cuboid.",
@@ -590,5 +591,22 @@
     ["So count the jumps of 1/4 inch. Circle a, b or c.", [{"k": "own", "marks": [["fill", 0, 20, 540, 16, "w"], ["line", 160, 112, 160, 48, "g"], ["line", 490, 82, 490, 48, "r"], ["arrow", 160, 48, 484, 48], ["t", 380, 50, "?", "r", 26]], "h": 190, "crop": [0, 28, 540, 192]}, {"k": "cards", "items": ["a) 1/4 inch", "b) 3/4 inch", "c) 1 1/4 inches"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the fraction that chose red.",
+  "steps": [
+   "5 of the 20 students chose red. That is 5/20.",
+   "Put the 20 students in groups of 5: 20 ÷ 5 = 4 equal groups.",
+   "1 of the 4 groups chose red. Write it as a fraction.",
+   "So 5/20 = 1/4. 1/4 of the students chose red."
+  ],
+  "why": "5 goes into 20 four times, so 5 is one fourth of 20.",
+  "say": [
+   "5 out of 20 is 5/20.",
+   "20 ÷ 5 = 4.",
+   "1/4 chose red."
+  ],
+  "answer": "1/4 (5/20 = 1/4)",
+  "keep": [[{"k": "gk", "p": [["cu", [[5, "r"], [15, "b"]], {"per": 10}]]}, {"k": "gk", "p": [["t", "5 red out of 20 students", "k", 28]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = 4 groups", 32]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = 1/?", 38]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = {b:1/4}", 38]]}]]
  }
 }

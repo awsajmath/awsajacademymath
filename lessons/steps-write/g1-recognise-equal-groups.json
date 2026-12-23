@@ -550,5 +550,22 @@
     ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 59.4, 139.7, "3", "n", 44], ["t", 188.6, 139.7, "?", "n", 44]], "crop": [-3.9, -2.6, 250.6, 159.2], "h": 220}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many altogether in 3 equal groups of 2.",
+  "steps": [
+   "Draw 3 circles. These are the 3 groups.",
+   "Draw 2 dots in each circle.",
+   "Count in 2s: 2, 4, then 2 more.",
+   "So 3 equal groups of 2 make 6 altogether."
+  ],
+  "why": "2 + 2 + 2 = 6.",
+  "say": [
+   "3 groups.",
+   "2 in each group.",
+   "2, 4, 6."
+  ],
+  "answer": "3 equal groups of 2. 6 altogether.",
+  "keep": [{"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "t": " ", "lab": ["1", "2", "3"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "?"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "6"]}], ["eq", "{b:3} equal groups of {b:2}", 34], ["eq", "{b:6} altogether", 34]]}]
  }
 }

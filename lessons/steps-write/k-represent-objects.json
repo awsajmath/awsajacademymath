@@ -457,7 +457,8 @@
    "That is 7 counters."
   ],
   "answer": "Draw 7 counters: 5 on top, 2 below.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 0]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 2]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 5, 2], ["eq", "5 + 2 = [?]", 38]]}], [{"k": "own", "crop": [0, 0, 422, 62], "h": 70}, {"k": "gk", "p": [["tf", 7, 0], ["eq", "5 + 2 = {b:7}", 38]]}]]
  },
  "youdo-7": {
   "goal": "We decide: does the ten frame show 7?",

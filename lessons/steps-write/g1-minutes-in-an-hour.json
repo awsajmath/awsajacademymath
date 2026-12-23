@@ -343,7 +343,8 @@
    "It is 15 minutes."
   ],
   "answer": "1 hour is 60 minutes. A quarter of an hour is 15 minutes.",
-  "note": "Exit answer key is empty; 60 and 15 are from the guide."
+  "note": "Exit answer key is empty; 60 and 15 are from the guide.",
+  "keep": [{"k": "gk", "p": [["clk", 1, 0, {"a": [0, 60], "lab": "1 hour: once round", "r": 92}], ["trk", ["5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60"], {"per": 12}]]}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour: to the 3", "r": 92}], ["trk", ["5", "10", "15"], {}]]}, {"k": "gk", "p": [["row", ["clk", 1, 0, {"a": [0, 60], "lab": "1 hour", "r": 92}], ["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour", "r": 92}]], ["eq", "1 hour = {b:60} minutes", 32], ["eq", "quarter of an hour = {b:15} minutes", 32]]}]
  },
  "exit-1": {
   "goal": "We find: 1 hour and 15 minutes in minutes.",

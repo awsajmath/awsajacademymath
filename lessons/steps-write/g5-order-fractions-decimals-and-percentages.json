@@ -552,5 +552,36 @@
     ["So find the 3 numbers on the line. Write the cards in order, greatest first.", [{"k": "own", "marks": [["t", 63, 103, "75", "b", 30], ["t", 199, 103, "80", "b", 30], ["t", 335, 103, "72", "b", 30]], "crop": [-6, -6, 410, 132], "h": 150}, {"k": "line", "lo": 70, "hi": 82, "step": 1}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: <, > or = for 4/5 and 85%.",
+  "steps": [
+   "Change 4/5 to a percentage: 4/5 = 80/100 = 80%. Multiply the top and bottom by 20.",
+   "So compare 80% and 85%: 80% < 85%. 4/5 < 85%."
+  ],
+  "why": "Both are now out of 100, so we can compare them.",
+  "say": [
+   "4/5 = 80%.",
+   "80% < 85%."
+  ],
+  "answer": "4/5 < 85%",
+  "keep": [[{"k": "eq", "rows": ["4/5 ○ 85%"]}, {"k": "sq100", "n": [80, 85], "names": ["4/5 = ?%", "85%"]}], [{"k": "sq100", "n": [80, 85], "names": ["4/5 = 80%", "85%"]}, {"k": "gk", "p": [["eq", "4/5 {b:<} 85%", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the 4 amounts in order from smallest to greatest.",
+  "steps": [
+   "Look at the 4 amounts: 21%, 0.9, 7/10 and 13/100.",
+   "Change each to hundredths: 21% = 21/100, 0.9 = 90/100, 7/10 = 70/100, 13/100 = 13/100.",
+   "Order the hundredths: 13, 21, 70, 90.",
+   "So the order is 13/100, 21%, 7/10, 0.9."
+  ],
+  "why": "When all are hundredths, we compare the numbers of hundredths.",
+  "say": [
+   "Change all to hundredths.",
+   "13, 21, 70, 90.",
+   "13/100, 21%, 7/10, 0.9."
+  ],
+  "answer": "13/100, 21%, 7/10, 0.9",
+  "keep": [{"k": "cards", "items": ["21%", "0.9", "7/10", "13/100"]}, {"k": "cards", "items": [["21%", "21/100"], ["0.9", "90/100"], ["7/10", "70/100"], ["13/100", "13/100"]]}, {"k": "cards", "items": [["13/100", "13"], ["21%", "21"], ["7/10", "70"], ["0.9", "90"]]}, [{"k": "cards", "items": ["13/100", "21%", "7/10", "0.9"]}, {"k": "gk", "p": [["eq", "{b:13/100, 21%, 7/10, 0.9}", 32]]}]]
  }
 }

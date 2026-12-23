@@ -60,7 +60,8 @@
    "6.3 × 100 = 630."
   ],
   "answer": "6.3 × 10² = 630.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "eq", "rows": ["10² = 10 × 10 = 100"]}, {"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", ""]], "same": true}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "???"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["2 places to the left"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "630"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["6 ones → 6 hundreds", "3 tenths → 3 tens"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "630"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "6.3 × 10² = {b:630}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 6 × 10¹, 6 × 10² and 6 × 10³. We find the pattern.",
@@ -613,5 +614,22 @@
     ["So write the 3 numbers. Then order them from smallest to greatest.", [{"k": "pv", "cols": "Th H T O . t h", "rows": [["A", "6??"], ["B", "6?"], ["C", "6.?"]]}, {"k": "eq", "rows": ["Order: ? , ? , ?"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: 45 ÷ 10³, and how the digits move.",
+  "steps": [
+   "10³ = 10 × 10 × 10 = 1,000.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "4 tens become 4 hundredths. 5 ones become 5 thousandths. Write 0 in the ones and the tenths.",
+   "So 45 ÷ 10³ = 0.045. The digits moved 3 places to the right."
+  ],
+  "why": "Dividing by 1,000 makes the number 1,000 times smaller. The point stays still. The digits move.",
+  "say": [
+   "10³ = 1,000.",
+   "3 places to the right.",
+   "45 ÷ 10³ = 0.045."
+  ],
+  "answer": "45 ÷ 10³ = 0.045. The digits moved 3 places to the right.",
+  "keep": [[{"k": "eq", "rows": ["10³ = 10 × 10 × 10 = 1,000"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", ""]], "same": true}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "?.???"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["3 places to the right"]}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "0.045"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["4 tens → 4 hundredths", "5 ones → 5 thousandths"]}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "0.045"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 10³ = {b:0.045}", 36], ["eq", "{b:3} places to the right", 36]]}]]
  }
 }

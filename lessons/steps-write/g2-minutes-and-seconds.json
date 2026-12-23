@@ -266,8 +266,8 @@
    "1 minute is 60 seconds.",
    "Draw 2 bars of 60.",
    "Add: 60 + 60 = 120.",
-   "Add the 17 seconds: 120 + 17 = 137.",
-   "So 2 minutes and 17 seconds = 137 seconds."
+   "Add the 17 seconds: 120 + 17.",
+   "So 120 + 17 = 137. 2 minutes and 17 seconds = 137 seconds."
   ],
   "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60. Then 17 more.",
   "say": [
@@ -277,7 +277,8 @@
    "It is 137 seconds."
   ],
   "answer": "2 minutes and 17 seconds = 137 seconds.",
-  "note": "Exit answer key is empty; 137 is from the guide."
+  "note": "Exit answer key is empty; 137 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}, {"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"]], "lab": "2 minutes"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"]], "lab": "2 minutes", "top": "120"}]}, {"k": "eq", "rows": ["60 + 60 = 120"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [17, "17", "y"]], "under": [[0, 1, "120"]], "top": "?"}]}, {"k": "eq", "rows": ["120 + 17 = ?"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [17, "17", "y"]], "under": [[0, 1, "120"]], "top": "137 seconds"}]}, {"k": "gk", "p": [["eq", "120 + 17 = {b:137}", 34]]}]]
  },
  "exit-1": {
   "goal": "We decide: is 327 seconds 3 minutes and 27 seconds?",
@@ -294,7 +295,8 @@
    "5 minutes and 27 seconds."
   ],
   "answer": "No. 327 seconds = 5 minutes and 27 seconds.",
-  "note": "Exit answer key is empty; the answer is from the guide."
+  "note": "Exit answer key is empty; the answer is from the guide.",
+  "keep": [[{"k": "story", "nums": ["327 seconds", "3 minutes and 27 seconds"], "q": "Are they the same?"}, {"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}], {"k": "line", "lo": 0, "hi": 300, "step": 60, "lab": 60, "jumps": [[0, 60, "1 min"], [60, 120, "2 min"], [120, 180, "3 min"], [180, 240, "4 min"], [240, 300, "5 min"]]}, [{"k": "line", "lo": 0, "hi": 360, "step": 60, "lab": [0, 60, 120, 180, 240, 300], "jumps": [[0, 300, "5 minutes"], [300, 327, "27"]], "pts": [[327, "327", "r"]]}, {"k": "eq", "rows": ["327 − 300 = 27"]}], [{"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "gk", "p": [["eq", "327 seconds = {b:5} minutes and {b:27} seconds", 30]]}]]
  },
  "youdo-1": {
   "goal": "We find: the time on the stopwatch.",

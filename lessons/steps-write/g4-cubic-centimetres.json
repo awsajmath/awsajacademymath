@@ -64,7 +64,8 @@
    "The volume is 10 cm³."
   ],
   "answer": "The volume is 10 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}], [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "next: 4"}], [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "next: 4"}, {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "top: 2"}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 + 2 = [?]", 34]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 + 2 = {b:10}", 34], ["eq", "volume = {b:10} cm³", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the shape in cubes.",
@@ -483,5 +484,21 @@
    ]
   },
   "note": "Many answers are possible: any solid made from 8 cubes. Some cubes can be hidden behind others."
+ },
+ "exit-1": {
+  "goal": "We find: a solid made of 11 unit cubes.",
+  "steps": [
+   "Make a bottom row of 6 cubes.",
+   "Put 5 more cubes on top of it. Count all the cubes.",
+   "So 6 + 5 = 11 cubes: the volume is 11 cubic units."
+  ],
+  "why": "Volume is the number of unit cubes. Any solid with 11 cubes is right.",
+  "say": [
+   "Count every cube.",
+   "6 + 5 = 11.",
+   "The volume is 11 cubes."
+  ],
+  "answer": "For example a row of 6 cubes with 5 cubes on top (any solid of 11 cubes is right).",
+  "keep": [[{"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["t", "bottom row: 6 cubes", "k", 28]]}], [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["eq", "6 + 5 = [?]", 34]]}], [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["eq", "6 + 5 = {b:11} cubes", 34]]}]]
  }
 }

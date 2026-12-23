@@ -389,7 +389,8 @@
    "4 coins each.",
    "32 ÷ 8 = 4."
   ],
-  "answer": "Each person gets 4 coins."
+  "answer": "Each person gets 4 coins.",
+  "keep": [[{"k": "gk", "p": [["cu", [[32, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 0}], [{"k": "gk", "p": [["cu", [[24, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 1}], {"k": "grp", "n": 8, "each": 4}, {"k": "grp", "n": 8, "each": 4, "ring": [0]}, [{"k": "grp", "n": 8, "each": 4, "ring": [0]}, {"k": "eq", "rows": ["32 ÷ 8 = 4"]}]]
  },
  "exit-1": {
   "goal": "We find: 5 × 8 = 40. Use it to find 40 ÷ 8 and explain.",
@@ -406,6 +407,7 @@
    "40 ÷ 8 = 5.",
    "5 groups of 8 make 40."
   ],
-  "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40."
+  "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40.",
+  "keep": [{"k": "eq", "rows": ["5 × 8 = 40"]}, [{"k": "grp", "n": 5, "each": 8}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"]]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}], [{"k": "grp", "n": 5, "each": 8, "names": ["1", "2", "3", "4", "5"]}, {"k": "eq", "rows": ["40 ÷ 8 = 5"]}]]
  }
 }

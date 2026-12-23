@@ -526,5 +526,20 @@
    ]
   },
   "note": "The order can change: Line 1 can be vertical and Line 2 horizontal."
+ },
+ "exit-0": {
+  "goal": "We decide: horizontal or vertical for each line.",
+  "steps": [
+   "Draw a line across the page. It goes from side to side.",
+   "Draw a line down the page. It goes from top to bottom.",
+   "So the line across is horizontal. The line down is vertical."
+  ],
+  "why": "Horizontal lines go across, like the horizon. Vertical lines go up and down.",
+  "say": [
+   "Across is horizontal.",
+   "Down is vertical."
+  ],
+  "answer": "Across: horizontal. Down: vertical.",
+  "keep": [{"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 2.5, 7, 2.5]]}], ["t", "across", "n", 28]]}, {"k": "gk", "p": [["grid", 8, 5, {"a": [[4, 0.5, 4, 4.5]]}], ["t", "down", "n", 28]]}, {"k": "gk", "p": [["row", ["col", ["grid", 6, 4, {"a": [[0.5, 2, 5.5, 2]]}], ["t", "across: horizontal", "b", 26]], ["col", ["grid", 6, 4, {"a": [[3, 0.5, 3, 3.5]]}], ["t", "down: vertical", "b", 26]]]]}]
  }
 }

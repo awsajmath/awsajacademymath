@@ -565,5 +565,22 @@
     ["So add the 4 round prices. Write the total.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[3000, "", "o"], [20000, "20,000", "g"], [25000, "25,000", "b"], [45000, "45,000", "p"]], "under": [[0, 0, "3,000"]]}]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 57 + 35 in our head.",
+  "steps": [
+   "Split 35 into 30 and 5.",
+   "Add the tens first: 57 + 30 = 87.",
+   "Add the ones: 87 + 5 = 92.",
+   "So 57 + 35 = 92. I added the tens, then the ones."
+  ],
+  "why": "Adding 30 and then 5 is the same as adding 35.",
+  "say": [
+   "35 is 30 and 5.",
+   "57 + 30 = 87.",
+   "87 + 5 = 92."
+  ],
+  "answer": "57 + 35 = 92. I added the tens, then the ones.",
+  "keep": [[{"k": "eq", "rows": ["35 = 30 + 5"]}, {"k": "open", "stops": ["57", "?", "?"], "jumps": []}], {"k": "open", "stops": ["57", "87", "?"], "jumps": [[0, 1, "+ 30"]]}, {"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, [{"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, {"k": "gk", "p": [["eq", "57 + 35 = {b:92}", 36]]}]]
  }
 }

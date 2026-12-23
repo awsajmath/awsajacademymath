@@ -162,7 +162,8 @@
    "The bucket is heavier than the ball."
   ],
   "answer": "The bucket is heavier than the ball.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "ido-2": {
   "goal": "We decide: are the two sides the same or not the same?",

@@ -453,5 +453,22 @@
     ["So match the first number to its axis. Circle the word.", [{"k": "own", "marks": [["path", "M20,4 h60 v60 h-60 Z", "o"]], "crop": [-6, -6, 194, 82], "h": 130}, {"k": "cards", "items": ["x-coordinate", "y-coordinate"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the point at (2, 4).",
+  "steps": [
+   "(2, 4): the first number is across, the second is up. Start at 0.",
+   "Go 2 across.",
+   "Go 4 up. Read the letter.",
+   "So the point at (2, 4) is B."
+  ],
+  "why": "We go across first, then up. A is at (4, 2), not (2, 4).",
+  "say": [
+   "Across first, then up.",
+   "2 across, 4 up.",
+   "The point is B."
+  ],
+  "answer": "The point at (2, 4) is B.",
+  "keep": [{"k": "own", "marks": [["dot", 46.2, 213.6, "y"], ["ring", 33.2, 200.6, 26, 26]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"]], "crop": [20, -8, 262, 262]}, [{"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"], ["ring", 92.2, 65.6, 44, 42]], "h": 310, "crop": [20, -8, 262, 262]}, {"k": "gk", "p": [["eq", "(2, 4) is point {b:B}", 36]]}]]
  }
 }

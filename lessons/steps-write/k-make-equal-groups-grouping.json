@@ -95,7 +95,8 @@
    "3 groups of 5."
   ],
   "answer": "There are 3 groups of 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [], "crop": [0, 0, 380, 194]}, {"k": "own", "marks": [["ring", 4, 4, 314, 58], ["ring", 4, 68, 314, 58], ["ring", 4, 132, 314, 58]], "crop": [0, 0, 380, 194]}, {"k": "own", "marks": [["ring", 4, 4, 314, 58], ["ring", 4, 68, 314, 58], ["ring", 4, 132, 314, 58], ["t", 348, 33, "1", "b", 36], ["t", 348, 97, "2", "b", 36], ["t", 348, 161, "?", "b", 36]], "crop": [0, 0, 380, 194]}, [{"k": "own", "marks": [["ring", 4, 4, 314, 58], ["ring", 4, 68, 314, 58], ["ring", 4, 132, 314, 58], ["t", 348, 33, "1", "b", 36], ["t", 348, 97, "2", "b", 36], ["t", 348, 161, "3", "b", 36]], "h": 300, "crop": [0, 0, 380, 194]}, {"k": "gk", "p": [["eq", "{b:3} groups of 5", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: how many groups of 10 in 30.",

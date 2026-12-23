@@ -247,7 +247,8 @@
    "24 out of 100 is 24%."
   ],
   "answer": "24% is shaded.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: the percent shaded when 3 of 10 parts are shaded.",
@@ -263,7 +264,8 @@
    "3 parts are 30%."
   ],
   "answer": "30% is shaded.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: the percent that is shaded.",

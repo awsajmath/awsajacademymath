@@ -47,7 +47,8 @@
    "There is 8 L."
   ],
   "answer": "There is 8 L in all.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": ["2", "4", "6", "8"]}]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"]]}, {"k": "gk", "p": [["eq", "4 × 2 = [?]", 36]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "+2 L"], [2, 4, "+2 L"], [4, 6, "+2 L"], [6, 8, "+2 L"]], "ring": [8]}, {"k": "gk", "p": [["eq", "4 × 2 L = {b:8 L}", 36]]}]]
  },
  "ido-2": {
   "goal": "We find: the total volume of 3 bottles of 2 L.",

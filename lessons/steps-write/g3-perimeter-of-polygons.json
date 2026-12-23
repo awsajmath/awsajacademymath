@@ -169,7 +169,8 @@
    "The width is 5 cm."
   ],
   "answer": "The width is 5 cm.",
-  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers.",
+  "keep": [-1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the regular pentagon.",
