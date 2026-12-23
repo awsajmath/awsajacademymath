@@ -336,5 +336,96 @@
    "The difference is 15 dirhams."
   ],
   "answer": "The difference is 15 dh. Count on, because the amounts are close."
+ },
+ "warm-1": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "The note is QR 2.",
+   "The coins are 50 dh and 10 dh.",
+   "So 50 + 10 = 60. It is QR 2 and 60 dh."
+  ],
+  "why": "Notes are riyals. These coins are dirhams. Count each one alone.",
+  "say": [
+   "The note is 2 riyals.",
+   "50 and 10 more is 60.",
+   "QR 2 and 60 dirhams."
+  ],
+  "answer": "There is QR 2 and 60 dh.",
+  "pic": {
+   "fp": "o5ippm",
+   "see": [
+    ["Look at the money. Find the note. Find the coins.", {"k": "own"}],
+    ["Read the value of the note. It says QR 2.", {"k": "own", "marks": [["path", "M2,4 h100 v62 h-100 Z", "o"]], "crop": [-4, -4, 262, 78]}],
+    ["Now the coins: 50 dh and 10 dh. Start at 50. Count on 10.", {"k": "own", "marks": [["path", "M107,0 h143 v70 h-143 Z", "o"], ["t", 160, 92, "50 + 10 = ? dh", "n", 28]], "crop": [-4, -4, 262, 116]}],
+    ["So write the riyals first. Then write the dirhams.", {"k": "own", "marks": [["t", 52, 90, "QR ?", "n", 28], ["t", 178, 90, "? dh", "n", 28]], "crop": [-4, -4, 262, 110]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part of QR 8 and 86 dh.",
+  "steps": [
+   "Start at QR 7 and 96 dh.",
+   "Jump 4 dh to QR 8.",
+   "Jump 86 dh to QR 8 and 86 dh.",
+   "So 4 + 86 = 90. The missing part is 90 dh."
+  ],
+  "why": "Counting on from the part to the whole gives the other part.",
+  "say": [
+   "4 dirhams to 8 riyals.",
+   "86 dirhams more.",
+   "4 + 86 = 90."
+  ],
+  "answer": "The missing part is 90 dh.",
+  "pic": {
+   "fp": "154ml67",
+   "make": [
+    ["Make the whole: QR 8 and 86 dh.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1", "c50", "c25", "c10", "c1"], {"lab": "QR 8 and 86 dh"}]]}],
+    ["Take away the riyals first: QR 7. How much is left?", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1", "c50", "c25", "c10", "c1"], {"x": [0, 1, 2], "lab": "? is left"}]]}],
+    ["QR 1 and 86 dh are left. Now take 96 dh. Are 86 dh enough?", {"k": "gk", "p": [["mon", ["n1", "c50", "c25", "c10", "c1"], {"lab": "QR 1 and 86 dh"}]]}],
+    ["Not enough. Exchange QR 1 for 2 coins of 50 dh. How many dirhams now?", {"k": "gk", "p": [["mon", ["c50", "c50", "c50", "c25", "c10", "c1"], {"lab": "100 dh + 86 dh = ? dh"}]]}],
+    ["It is 186 dh. Now take 96 dh. How much will be left?", {"k": "gk", "p": [["mon", ["c50", "c50", "c50", "c25", "c10", "c1"], {"lab": "186 dh − 96 dh = ?"}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is QR 8 and 86 dh. One part is missing.", {"k": "own", "marks": [["ring", 240, 72, 88, 50]]}],
+    ["Count on from the part, QR 7 and 96 dh. How much is it to QR 8?", [{"k": "own", "marks": [["path", "M4,66 h231 v62 h-231 Z", "o"]], "h": 130}, {"k": "open", "stops": ["QR 7 and 96 dh", "QR 8", "QR 8 and 86 dh"], "jumps": [[0, 1, "?"]]}]],
+    ["It is 4 dh, because 96 + 4 = 100. 100 dh make QR 1.", [{"k": "own", "marks": [["path", "M4,66 h231 v62 h-231 Z", "o"]], "h": 130}, {"k": "open", "stops": ["QR 7 and 96 dh", "QR 8", "QR 8 and 86 dh"], "jumps": [[0, 1, "4 dh"]]}]],
+    ["Now jump from QR 8 to the whole. How much is this jump?", [{"k": "own", "marks": [["path", "M4,4 h330 v62 h-330 Z", "o"]], "h": 130}, {"k": "open", "stops": ["QR 7 and 96 dh", "QR 8", "QR 8 and 86 dh"], "jumps": [[0, 1, "4 dh"], [1, 2, "?"]]}]],
+    ["It is 86 dh. The 2 jumps make the missing part.", [{"k": "own", "marks": [["ring", 240, 72, 88, 50]], "h": 130}, {"k": "open", "stops": ["QR 7 and 96 dh", "QR 8", "QR 8 and 86 dh"], "jumps": [[0, 1, "4 dh"], [1, 2, "86 dh"]]}]],
+    ["So add the 2 jumps. Write the missing part in dh.", [{"k": "own", "marks": [["ring", 240, 72, 88, 50]], "h": 130}, {"k": "open", "stops": ["QR 7 and 96 dh", "QR 8", "QR 8 and 86 dh"], "jumps": [[0, 1, "4 dh"], [1, 2, "86 dh"]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how much money Sara has left.",
+  "steps": [
+   "Sara has QR 5 and 75 dh.",
+   "Riyals: 5 − 2 = 3.",
+   "Dirhams: take 50 dh from 75 dh.",
+   "So 75 − 50 = 25. QR 3 and 25 dh is left."
+  ],
+  "why": "Take riyals from riyals. Take dirhams from dirhams.",
+  "say": [
+   "5 riyals take away 2 riyals.",
+   "75 dirhams take away 50 dirhams.",
+   "3 riyals and 25 dirhams."
+  ],
+  "answer": "Sara has QR 3 and 25 dh left.",
+  "pic": {
+   "fp": "m02d8v",
+   "make": [
+    ["Put out Sara's money: 5 notes of QR 1, 50 dh and 25 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "c50", "c25"]]]}],
+    ["Sara puts QR 2 in the money box. How many riyals are left?", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "c50", "c25"], {"x": [0, 1]}]]}],
+    ["QR 3 are left. Now Sara puts 50 dh in the box. How many dirhams will be left?", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c50", "c25"], {"lab": "QR 3, and 75 dh − 50 dh = ?"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the notes and the coins.", {"k": "own", "crop": [-6, -4, 692, 78]}],
+    ["Count the notes. Then count the coins. How much money is it?", {"k": "own", "marks": [["path", "M2,4 h524 v62 h-524 Z", "o"], ["path", "M532,0 h146 v70 h-146 Z", "o"], ["t", 264, 88, "QR ?", "n", 30], ["t", 605, 88, "? dh", "n", 30]], "crop": [-6, -4, 692, 110]}],
+    ["Sara has QR 5 and 75 dh. Draw a bar for it.", [{"k": "own", "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"parts": [[575, "QR 5 and 75 dh", "b"]]}]}]],
+    ["QR 2 and 50 dh go in the money box. Cut off this part.", [{"k": "own", "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: ?", "y"]]}]}]],
+    ["Now the riyals. 5 − 2 = ?", [{"k": "own", "marks": [["path", "M2,4 h524 v62 h-524 Z", "o"]], "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: QR ?", "y"]]}]}]],
+    ["5 − 2 = 3. QR 3 are left. Next, the dirhams.", [{"k": "own", "marks": [["path", "M532,0 h146 v70 h-146 Z", "o"]], "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: QR 3 and ? dh", "y"]]}]}]],
+    ["So take 50 dh from 75 dh. Write how much is left.", [{"k": "own", "marks": [["path", "M532,0 h146 v70 h-146 Z", "o"]], "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: QR 3 and ? dh", "y"]]}]}]]
+   ]
+  }
  }
 }

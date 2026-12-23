@@ -101,200 +101,17 @@
   "pic": {
    "fp": "18j6pm1",
    "make": [
-    [
-     "Lay a paper strip from 640 to 660. Put a card on 650.",
-     {
-      "k": "line",
-      "lo": 640,
-      "hi": 660,
-      "step": 1,
-      "lab": [
-       640,
-       650,
-       660
-      ],
-      "ring": [
-       650
-      ]
-     }
-    ],
-    [
-     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        645,
-        "fold"
-       ],
-       [
-        655,
-        "fold"
-       ]
-      ]
-     }
-    ],
-    [
-     "Halfway rounds up. Color from 645 to just before 655. These numbers round to 650.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        645,
-        654.4
-       ]
-      ]
-     }
-    ],
-    [
-     "Place each number card. Is it in the colored part?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "653",
-        "655",
-        "645",
-        "545",
-        "648",
-        "641"
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 640,
-       "hi": 660,
-       "step": 1,
-       "lab": [
-        640,
-        650,
-        660
-       ],
-       "shade": [
-        [
-         645,
-         654.4
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Lay a paper strip from 640 to 660. Put a card on 650.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650]}],
+    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[645, "fold"], [655, "fold"]]}],
+    ["Halfway rounds up. Color from 645 to just before 655. These numbers round to 650.", {"+": 1, "shade": [[645, 654.4]]}],
+    ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]
    ],
    "see": [
-    [
-     "Mark halfway on each side of 650. Halfway rounds up.",
-     {
-      "k": "line",
-      "lo": 640,
-      "hi": 660,
-      "step": 1,
-      "lab": [
-       640,
-       650,
-       660
-      ],
-      "ring": [
-       650
-      ],
-      "pts": [
-       [
-        645,
-        "645"
-       ],
-       [
-        655,
-        "655"
-       ]
-      ]
-     }
-    ],
-    [
-     "645 rounds up to 650. Shade from 645 to just before 655, because 655 rounds up to 660.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        645,
-        654.4
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 641, 648 and 653. Which ones are inside the shaded part?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        641,
-        "641"
-       ],
-       [
-        648,
-        "648"
-       ],
-       [
-        653,
-        "653"
-       ]
-      ]
-     }
-    ],
-    [
-     "545 has only 5 hundreds. Is it near 650?",
-     {
-      "k": "line",
-      "lo": 500,
-      "hi": 700,
-      "step": 10,
-      "lab": 50,
-      "shade": [
-       [
-        645,
-        654.4
-       ]
-      ],
-      "pts": [
-       [
-        545,
-        "545"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that is in the shaded part.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "653",
-        "655",
-        "645",
-        "545",
-        "648",
-        "641"
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 640,
-       "hi": 660,
-       "step": 1,
-       "lab": [
-        640,
-        650,
-        660
-       ],
-       "shade": [
-        [
-         645,
-         654.4
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Mark halfway on each side of 650. Halfway rounds up.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650], "pts": [[645, "645"], [655, "655"]]}],
+    ["645 rounds up to 650. Shade from 645 to just before 655, because 655 rounds up to 660.", {"+": 1, "shade": [[645, 654.4]]}],
+    ["Mark 641, 648 and 653. Which ones are inside the shaded part?", {"+": 1, "pts": [[641, "641"], [648, "648"], [653, "653"]]}],
+    ["545 has only 5 hundreds. Is it near 650?", {"k": "line", "lo": 500, "hi": 700, "step": 10, "lab": 50, "shade": [[645, 654.4]], "pts": [[545, "545"]]}],
+    ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]
    ]
   }
  },
@@ -316,123 +133,15 @@
   "pic": {
    "fp": "18ovhk2",
    "make": [
-    [
-     "Make 4,725 with counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 4,
-        "H": 7,
-        "T": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Lay a paper strip from 4,000 to 5,000. Fold it in half: 4,500.",
-     {
-      "k": "line",
-      "lo": 4000,
-      "hi": 5000,
-      "step": 100,
-      "lab": [
-       4000,
-       4500,
-       5000
-      ],
-      "half": 4500
-     }
-    ],
-    [
-     "Put a counter on 4,725. Which end is closer?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        4725,
-        "4,725"
-       ]
-      ]
-     }
-    ]
+    ["Make 4,725 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 2, "O": 5}]}],
+    ["Lay a paper strip from 4,000 to 5,000. Fold it in half: 4,500.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": [4000, 4500, 5000], "half": 4500}],
+    ["Put a counter on 4,725. Which end is closer?", {"+": 1, "pts": [[4725, "4,725"]]}]
    ],
    "see": [
-    [
-     "4,725 is between two thousands. Mark it on a line.",
-     {
-      "k": "line",
-      "lo": 4000,
-      "hi": 5100,
-      "step": 100,
-      "lab": [
-       4000,
-       4500,
-       5000
-      ],
-      "pts": [
-       [
-        4725,
-        "4,725"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark halfway: 4,500. Is 4,725 before or after halfway?",
-     {
-      "+": 1,
-      "half": 4500
-     }
-    ],
-    [
-     "Mark Fatima's 5,025. Multiples of 1,000 end in 000. Is 5,025 a multiple of 1,000?",
-     {
-      "k": "line",
-      "lo": 4000,
-      "hi": 5100,
-      "step": 100,
-      "lab": [
-       4000,
-       4500,
-       5000
-      ],
-      "pts": [
-       [
-        4725,
-        "4,725"
-       ],
-       [
-        5025,
-        "5,025",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write the closer thousand.",
-     {
-      "k": "line",
-      "lo": 4000,
-      "hi": 5100,
-      "step": 100,
-      "lab": [
-       4000,
-       4500,
-       5000
-      ],
-      "half": 4500,
-      "pts": [
-       [
-        4725,
-        "4,725"
-       ]
-      ]
-     }
-    ]
+    ["4,725 is between two thousands. Mark it on a line.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"]]}],
+    ["Mark halfway: 4,500. Is 4,725 before or after halfway?", {"+": 1, "half": 4500}],
+    ["Mark Fatima's 5,025. Multiples of 1,000 end in 000. Is 5,025 a multiple of 1,000?", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"], [5025, "5,025", "p"]]}],
+    ["So circle True or False. Write the closer thousand.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "half": 4500, "pts": [[4725, "4,725"]]}]
    ]
   }
  },
@@ -537,212 +246,17 @@
   "pic": {
    "fp": "p39b9e",
    "make": [
-    [
-     "Lay a paper strip from 5,300 to 5,500. Put a card on 5,400.",
-     {
-      "k": "line",
-      "lo": 5300,
-      "hi": 5500,
-      "step": 10,
-      "lab": [
-       5300,
-       5400,
-       5500
-      ],
-      "ring": [
-       5400
-      ]
-     }
-    ],
-    [
-     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        5350,
-        "fold"
-       ],
-       [
-        5450,
-        "fold"
-       ]
-      ]
-     }
-    ],
-    [
-     "Halfway rounds up. Color from 5,350 to just before 5,450. These numbers round to 5,400.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        5350,
-        5446
-       ]
-      ]
-     }
-    ],
-    [
-     "Place each number card. Is it in the colored part?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "5,430",
-        "5,450",
-        "5,380",
-        "5,340",
-        "5,425",
-        "5,325"
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 5300,
-       "hi": 5500,
-       "step": 10,
-       "lab": [
-        5300,
-        5400,
-        5500
-       ],
-       "shade": [
-        [
-         5350,
-         5446
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Lay a paper strip from 5,300 to 5,500. Put a card on 5,400.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400]}],
+    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[5350, "fold"], [5450, "fold"]]}],
+    ["Halfway rounds up. Color from 5,350 to just before 5,450. These numbers round to 5,400.", {"+": 1, "shade": [[5350, 5446]]}],
+    ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]
    ],
    "see": [
-    [
-     "Mark halfway on each side of 5,400. Halfway rounds up.",
-     {
-      "k": "line",
-      "lo": 5300,
-      "hi": 5500,
-      "step": 10,
-      "lab": [
-       5300,
-       5400,
-       5500
-      ],
-      "ring": [
-       5400
-      ],
-      "pts": [
-       [
-        5350,
-        "5,350"
-       ],
-       [
-        5450,
-        "5,450"
-       ]
-      ]
-     }
-    ],
-    [
-     "5,350 rounds up to 5,400. Shade from there to just before 5,450. 5,450 rounds up to 5,500.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        5350,
-        5446
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark 5,325, 5,340 and 5,380. Which ones are inside the shaded part?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        5325,
-        "5,325"
-       ],
-       [
-        5340,
-        "5,340"
-       ],
-       [
-        5380,
-        "5,380"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look closely near the end of the shading. Mark 5,425, 5,430 and 5,450. Which ones are inside?",
-     {
-      "k": "line",
-      "lo": 5420,
-      "hi": 5455,
-      "step": 5,
-      "lab": [
-       5420,
-       5440,
-       5455
-      ],
-      "pts": [
-       [
-        5425,
-        "5,425"
-       ],
-       [
-        5430,
-        "5,430"
-       ],
-       [
-        5450,
-        "5,450"
-       ]
-      ],
-      "shade": [
-       [
-        5420,
-        5449
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that is in the shaded part.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "5,430",
-        "5,450",
-        "5,380",
-        "5,340",
-        "5,425",
-        "5,325"
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 5300,
-       "hi": 5500,
-       "step": 10,
-       "lab": [
-        5300,
-        5400,
-        5500
-       ],
-       "shade": [
-        [
-         5350,
-         5446
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Mark halfway on each side of 5,400. Halfway rounds up.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400], "pts": [[5350, "5,350"], [5450, "5,450"]]}],
+    ["5,350 rounds up to 5,400. Shade from there to just before 5,450. 5,450 rounds up to 5,500.", {"+": 1, "shade": [[5350, 5446]]}],
+    ["Mark 5,325, 5,340 and 5,380. Which ones are inside the shaded part?", {"+": 1, "pts": [[5325, "5,325"], [5340, "5,340"], [5380, "5,380"]]}],
+    ["Look closely near the end of the shading. Mark 5,425, 5,430 and 5,450. Which ones are inside?", {"k": "line", "lo": 5420, "hi": 5455, "step": 5, "lab": [5420, 5440, 5455], "pts": [[5425, "5,425"], [5430, "5,430"], [5450, "5,450"]], "shade": [[5420, 5449]]}],
+    ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]
    ]
   }
  },
@@ -797,128 +311,15 @@
   "pic": {
    "fp": "1rkggxe",
    "make": [
-    [
-     "Make 37 with counters: 3 tens and 7 ones. There are no hundreds.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 3,
-        "O": 7
-       }
-      ]
-     }
-    ],
-    [
-     "Lay a paper strip from 0 to 100. Fold it in half: 50.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100,
-      "step": 10,
-      "lab": [
-       0,
-       50,
-       100
-      ],
-      "half": 50
-     }
-    ],
-    [
-     "Put a counter on 37. Which end is closer?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        37,
-        "37"
-       ]
-      ]
-     }
-    ]
+    ["Make 37 with counters: 3 tens and 7 ones. There are no hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 7}]}],
+    ["Lay a paper strip from 0 to 100. Fold it in half: 50.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50}],
+    ["Put a counter on 37. Which end is closer?", {"+": 1, "pts": [[37, "37"]]}]
    ],
    "see": [
-    [
-     "37 is less than 100. It is between 0 and 100. Both are multiples of 100.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100,
-      "step": 10,
-      "lab": [
-       0,
-       50,
-       100
-      ],
-      "pts": [
-       [
-        37,
-        "37"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark halfway: 50. Is 37 before or after halfway?",
-     {
-      "+": 1,
-      "half": 50
-     }
-    ],
-    [
-     "Measure the jump to each end. It is 37 to 0 and 63 to 100.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100,
-      "step": 10,
-      "lab": [
-       0,
-       50,
-       100
-      ],
-      "pts": [
-       [
-        37,
-        null
-       ]
-      ],
-      "jumps": [
-       [
-        37,
-        0,
-        "37"
-       ],
-       [
-        37,
-        100,
-        "63"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write the closer hundred.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100,
-      "step": 10,
-      "lab": [
-       0,
-       50,
-       100
-      ],
-      "half": 50,
-      "pts": [
-       [
-        37,
-        "37"
-       ]
-      ]
-     }
-    ]
+    ["37 is less than 100. It is between 0 and 100. Both are multiples of 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, "37"]]}],
+    ["Mark halfway: 50. Is 37 before or after halfway?", {"+": 1, "half": 50}],
+    ["Measure the jump to each end. It is 37 to 0 and 63 to 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, null]], "jumps": [[37, 0, "37"], [37, 100, "63"]]}],
+    ["So circle True or False. Write the closer hundred.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50, "pts": [[37, "37"]]}]
    ]
   }
  },
@@ -939,126 +340,16 @@
   "pic": {
    "fp": "lipix3",
    "make": [
-    [
-     "Lay a paper strip from 360 to 380. Put a card on 370.",
-     {
-      "k": "line",
-      "lo": 360,
-      "hi": 380,
-      "step": 1,
-      "lab": [
-       360,
-       370,
-       380
-      ],
-      "ring": [
-       370
-      ]
-     }
-    ],
-    [
-     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        365,
-        "fold"
-       ],
-       [
-        375,
-        "fold"
-       ]
-      ]
-     }
-    ],
-    [
-     "Halfway rounds up. Color from the first fold to just before the second fold.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        365,
-        374.4
-       ]
-      ]
-     }
-    ]
+    ["Lay a paper strip from 360 to 380. Put a card on 370.", {"k": "line", "lo": 360, "hi": 380, "step": 1, "lab": [360, 370, 380], "ring": [370]}],
+    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[365, "fold"], [375, "fold"]]}],
+    ["Halfway rounds up. Color from the first fold to just before the second fold.", {"+": 1, "shade": [[365, 374.4]]}]
    ],
    "see": [
-    [
-     "370 is between 360 and 380. Each small mark is 1.",
-     {
-      "k": "line",
-      "lo": 360,
-      "hi": 380,
-      "step": 1,
-      "lab": [
-       360,
-       370,
-       380
-      ],
-      "ring": [
-       370
-      ]
-     }
-    ],
-    [
-     "Mark halfway from 360 to 370. Halfway rounds up, and this number rounds to 370.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        365,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark halfway from 370 to 380: 375. It rounds up to 380. It is too big.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        365,
-        "?"
-       ],
-       [
-        375,
-        "375"
-       ]
-      ]
-     }
-    ],
-    [
-     "Shade the numbers that round to 370. Stop at the last whole number before 375.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        365,
-        374.4
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the first and the last whole number in the shaded part.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        365,
-        "?"
-       ],
-       [
-        374,
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["370 is between 360 and 380. Each small mark is 1.", {"k": "line", "lo": 360, "hi": 380, "step": 1, "lab": [360, 370, 380], "ring": [370]}],
+    ["Mark halfway from 360 to 370. Halfway rounds up, and this number rounds to 370.", {"+": 1, "pts": [[365, "?"]]}],
+    ["Mark halfway from 370 to 380: 375. It rounds up to 380. It is too big.", {"+": 1, "pts": [[365, "?"], [375, "375"]]}],
+    ["Shade the numbers that round to 370. Stop at the last whole number before 375.", {"+": 1, "shade": [[365, 374.4]]}],
+    ["So write the first and the last whole number in the shaded part.", {"+": 1, "pts": [[365, "?"], [374, "?"]]}]
    ]
   }
  },
@@ -1192,110 +483,39 @@
   "pic": {
    "fp": "c230j6",
    "see": [
-    [
-     "Mark 600 and 700 on a number line.",
-     {
-      "k": "line",
-      "lo": 500,
-      "hi": 900,
-      "step": 100,
-      "lab": [
-       500,
-       600,
-       700,
-       900
-      ],
-      "pts": [
-       [
-        600,
-        null
-       ],
-       [
-        700,
-        null
-       ]
-      ]
-     }
-    ],
-    [
-     "From 600 to 700 is 1 jump of 100. Make 1 more jump.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        600,
-        700,
-        "+ 100"
-       ],
-       [
-        700,
-        800,
-        "+ 100"
-       ]
-      ],
-      "ask": [
-       800
-      ]
-     }
-    ],
-    [
-     "So write the number where the second jump lands.",
-     "="
-    ]
+    ["Mark 600 and 700 on a number line.", {"k": "line", "lo": 500, "hi": 900, "step": 100, "lab": [500, 600, 700, 900], "pts": [[600, null], [700, null]]}],
+    ["From 600 to 700 is 1 jump of 100. Make 1 more jump.", {"+": 1, "jumps": [[600, 700, "+ 100"], [700, 800, "+ 100"]], "ask": [800]}],
+    ["So write the number where the second jump lands.", "="]
    ]
   }
  },
  "pre-2": {
   "goal": "We find: the number halfway between 700 and 800.",
   "steps": [
-   "From 700 to 800 is 100.",
-   "Half of 100 is 50.",
+   "From 700 to 800 is 100. That is 10 tens.",
+   "Halfway is 5 tens from each end.",
+   "5 tens = 50.",
    "So 700 + 50 = 750. Halfway is 750."
   ],
   "why": "Halfway is the same distance from both ends.",
   "say": [
-   "Half of 100 is 50.",
+   "Halfway is 5 tens from each end.",
+   "5 tens is 50.",
    "700 + 50 = 750."
   ],
   "answer": "Halfway between 700 and 800 is 750.",
   "pic": {
    "fp": "1fcevmo",
    "see": [
-    [
-     "Draw a line from 700 to 800. Each small mark is 10.",
-     {
-      "k": "line",
-      "lo": 700,
-      "hi": 800,
-      "step": 10,
-      "lab": "ends"
-     }
-    ],
-    [
-     "Halfway is the same distance from both ends. Count 5 marks in from each end.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        700,
-        750,
-        "5 tens"
-       ],
-       [
-        800,
-        750,
-        "5 tens"
-       ]
-      ],
-      "ask": [
-       750
-      ]
-     }
-    ],
-    [
-     "So write 700 and 5 more tens.",
-     "="
-    ]
+    ["Draw a line from 700 to 800. Each small mark is 10.", {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": "ends"}],
+    ["Halfway is the same distance from both ends. Count 5 marks in from each end.", {"+": 1, "jumps": [[700, 750, "5 tens"], [800, 750, "5 tens"]], "ask": [750]}],
+    ["So write 700 and 5 more tens.", "="]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  }

@@ -351,5 +351,35 @@
    "6 × 2 = 12 ways."
   ],
   "answer": "There are 12 ways."
+ },
+ "youdo-2": {
+  "goal": "We find: all the ways to wear 1 hat and 1 scarf.",
+  "steps": [
+   "Red hat: green, yellow, purple. That is 3 ways.",
+   "The blue hat goes with the same 3 scarves.",
+   "Write them in the same order. That is 3 more ways.",
+   "So write blue + green, blue + yellow, blue + purple. 3 + 3 = 6. There are 6 ways."
+  ],
+  "why": "Each hat goes with every scarf. 2 groups of 3 ways.",
+  "say": [
+   "Each hat goes with 3 scarves.",
+   "3 and 3 more.",
+   "There are 6 ways."
+  ],
+  "answer": "Blue + green, blue + yellow, blue + purple. There are 6 ways.",
+  "pic": {
+   "fp": "1sglkfj",
+   "make": [
+    ["Make 2 hat cards and 3 scarf cards.", [{"k": "cards", "items": ["red hat", "blue hat"]}, {"k": "cards", "items": ["green scarf", "yellow scarf", "purple scarf"]}]],
+    ["Take the red hat. Put it with each scarf. Count the ways: 1, 2, 3.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "", "", ""]], "first": true}],
+    ["Now take the blue hat. Put it with each scarf too. Go on counting the ways.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "?", "?", "?"]], "first": true}]
+   ],
+   "see": [
+    ["Look at the red rows. The red hat goes with each scarf one time.", {"k": "own", "marks": [["ring", 1, 49, 286, 130]]}],
+    ["Look at the blue rows. The blue hat is there. The scarves are missing.", {"k": "own", "marks": [["ring", 1, 181, 286, 132]]}],
+    ["Use the same 3 scarves in the same order for the blue hat.", {"k": "own", "marks": [["ring", 146, 50, 136, 128], ["path", "M286,114 H308 V246 H292", "r"], ["arrow", 308, 246, 288, 246, "r"], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]], "crop": [0, 0, 316, 316]}],
+    ["So write 1 scarf in each empty box. Then count all the rows.", {"k": "own", "marks": [["ring", 1, 181, 286, 132], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]]}]
+   ]
+  }
  }
 }

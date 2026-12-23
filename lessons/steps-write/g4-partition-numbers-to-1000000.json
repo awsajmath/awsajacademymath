@@ -221,7 +221,24 @@
    "Aisha mixed them up.",
    "Circle False."
   ],
-  "answer": "False. 40,000 + 5,000 + 600 + 20 + 7"
+  "answer": "False. 40,000 + 5,000 + 600 + 20 + 7",
+  "pic": {
+   "fp": "1nbrxv7",
+   "make": [
+    ["Build 45,627 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 5, "H": 6, "T": 2, "O": 7}]}],
+    ["Now build Aisha's parts under it. Start with 50,000 and 7,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 5, "H": 6, "T": 2, "O": 7}, {"TTh": 5, "Th": 7}]}],
+    ["Add Aisha's 600, 40 and 2.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 5, "H": 6, "T": 2, "O": 7}, {"TTh": 5, "Th": 7, "H": 6, "T": 4, "O": 2}]}],
+    ["Look down each column. Are the 2 rows the same?", "="]
+   ],
+   "see": [
+    ["Look at 45,627. Read the column over each digit.", {"k": "own", "marks": [], "crop": [0, 0, 488, 204]}],
+    ["Look at the 4. What is it worth?", {"k": "own", "marks": [["ring", 8, 82, 88, 66], ["t", 52, 180, "?", "b", 30]], "crop": [0, 0, 488, 204]}],
+    ["The 4 is worth 40,000. Look for it in Aisha's parts.", [{"k": "own", "marks": [["ring", 8, 82, 88, 66], ["t", 52, 180, "40,000", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["40 + 50,000 + 600 + 2 + 7,000"], "size": 30}]],
+    ["Now look at the 2. What is it worth?", [{"k": "own", "marks": [["ring", 296, 82, 88, 66], ["t", 52, 180, "40,000", "b", 26], ["t", 340, 180, "?", "b", 30]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["40 + 50,000 + 600 + 2 + 7,000"], "size": 30}]],
+    ["The 2 is worth 20. Look for it in Aisha's parts.", [{"k": "own", "marks": [["ring", 296, 82, 88, 66], ["t", 52, 180, "40,000", "b", 26], ["t", 340, 180, "20", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["40 + 50,000 + 600 + 2 + 7,000"], "size": 30}]],
+    ["So check the other digits the same way. Then circle True or False.", [{"k": "own", "marks": [["t", 52, 180, "40,000", "b", 26], ["t", 340, 180, "20", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["40 + 50,000 + 600 + 2 + 7,000", "True or False"], "size": 28}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 74,182 in parts by place.",
@@ -307,20 +324,32 @@
   "answer": "The 4 in 45,627 is worth 40,000."
  },
  "youdo-5": {
-  "goal": "We find: the missing part of 674,000 = 500,000 + ? + 4,000",
+  "goal": "We find: the missing part of 674,000 = 500,000 + ? + 4,000.",
   "steps": [
    "Add the parts you know: 500,000 + 4,000 = 504,000.",
-   "Find what is left: 674,000 − 504,000 = 170,000.",
-   "So the missing part is 170,000."
+   "The whole is 674,000. Take away 504,000.",
+   "So 674,000 − 504,000 = 170,000. The missing part is 170,000."
   ],
-  "why": "1 hundred thousand went into the ten thousands: 17 ten thousands.",
+  "why": "The 3 parts together make the whole.",
   "say": [
    "Add the parts you know.",
-   "Find what is left.",
-   "170,000."
+   "Take them from the whole."
   ],
-  "answer": "170,000",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The missing part is 170,000.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 674,000 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6, "TTh": 7, "Th": 4}]}],
+    ["One part is 4,000. Take away 4 thousand counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6, "TTh": 7, "Th": 4}], "gone": {"Th": 4}}],
+    ["The other part is 500,000. Take away 5 hundred thousand counters too. What is left?", [{"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6, "TTh": 7, "Th": 4}], "gone": {"Th": 4}}, {"k": "eq", "rows": ["674,000 − 4,000 − 500,000 = ?"], "size": 28}]]
+   ],
+   "see": [
+    ["Look at the model. The whole is 674,000. One part is missing.", {"k": "own", "marks": [["ring", 188, 124, 178, 72]]}],
+    ["Look at the 2 parts you know. 500,000 + 4,000 = ?", [{"k": "own", "marks": [["ring", 0, 124, 178, 72], ["ring", 376, 124, 178, 72]], "h": 170, "crop": [-6, -2, 566, 206]}, {"k": "bar", "rows": [{"top": "674,000", "parts": [[500, "500,000", "o"], [4, "", "g"], [170, "", "w", "d"]], "under": [[0, 1, "?"]]}]}]],
+    ["500,000 + 4,000 = 504,000. This much of the whole is known.", [{"k": "own", "marks": [["ring", 0, 124, 178, 72], ["ring", 376, 124, 178, 72]], "h": 170, "crop": [-6, -2, 566, 206]}, {"k": "bar", "rows": [{"top": "674,000", "parts": [[500, "500,000", "o"], [4, "", "g"], [170, "", "w", "d"]], "under": [[0, 1, "504,000"]]}]}]],
+    ["So take 504,000 from 674,000. Write the missing part.", [{"k": "own", "marks": [["ring", 188, 124, 178, 72]], "h": 170}, {"k": "bar", "rows": [{"top": "674,000", "parts": [[500, "500,000", "o"], [4, "", "g"], [170, "?", "w", "d"]], "under": [[0, 1, "504,000"]]}]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing part of 35,462.",
@@ -340,270 +369,17 @@
   "pic": {
    "fp": "cwet8m",
    "make": [
-    [
-     "Build 35,462 with counters.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 3,
-        "Th": 5,
-        "H": 4,
-        "T": 6,
-        "O": 2
-       }
-      ]
-     }
-    ],
-    [
-     "The card has 4,000, not 5,000. Take 1 thousand counter off the chart.",
-     {
-      "+": 1,
-      "gone": {
-       "Th": 1
-      }
-     }
-    ],
-    [
-     "Exchange it: put 10 hundred counters in the H column.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 3,
-        "Th": 4,
-        "H": 14,
-        "T": 6,
-        "O": 2
-       }
-      ],
-      "add": {
-       "H": 10
-      }
-     }
-    ],
-    [
-     "Count all the hundreds. How much are they worth?",
-     {
-      "+": 1,
-      "add": {},
-      "hl": [
-       "H"
-      ]
-     }
-    ]
+    ["Build 35,462 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 5, "H": 4, "T": 6, "O": 2}]}],
+    ["The card has 4,000, not 5,000. Take 1 thousand counter off the chart.", {"+": 1, "gone": {"Th": 1}}],
+    ["Exchange it: put 10 hundred counters in the H column.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 4, "H": 14, "T": 6, "O": 2}], "add": {"H": 10}}],
+    ["Count all the hundreds. How much are they worth?", {"+": 1, "add": {}, "hl": ["H"]}]
    ],
    "see": [
-    [
-     "Write each digit's value for 35,462.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "TTh",
-       "Th",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "35,462",
-        "30,000",
-        "5,000",
-        "400",
-        "60",
-        "2"
-       ]
-      ],
-      "first": true
-     }
-    ],
-    [
-     "Write the card's parts under it. The Th part is 4,000, not 5,000.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "TTh",
-       "Th",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "35,462",
-        "30,000",
-        "5,000",
-        "400",
-        "60",
-        "2"
-       ],
-       [
-        "card",
-        "30,000",
-        "4,000",
-        "?",
-        "60",
-        "2"
-       ]
-      ],
-      "first": true,
-      "hc": [
-       2,
-       3
-      ]
-     }
-    ],
-    [
-     "Draw the Th and H parts. Both bars must be the same length.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "35,462",
-        "parts": [
-         [
-          5000,
-          "5,000",
-          "o"
-         ],
-         [
-          400,
-          "400",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "card",
-        "parts": [
-         [
-          4000,
-          "4,000",
-          "o"
-         ],
-         [
-          1400,
-          "?",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "5,000 is 4,000 and 1,000 more. The 1,000 goes with the 400.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "35,462",
-        "parts": [
-         [
-          5000,
-          "5,000",
-          "o"
-         ],
-         [
-          400,
-          "400",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "card",
-        "parts": [
-         [
-          4000,
-          "4,000",
-          "o"
-         ],
-         [
-          1000,
-          "1,000",
-          "o"
-         ],
-         [
-          400,
-          "400",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          2,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So add the 1,000 and the 400. Write the missing part.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "35,462",
-         "parts": [
-          [
-           5000,
-           "5,000",
-           "o"
-          ],
-          [
-           400,
-           "400",
-           "g"
-          ]
-         ]
-        },
-        {
-         "lab": "card",
-         "parts": [
-          [
-           4000,
-           "4,000",
-           "o"
-          ],
-          [
-           1000,
-           "1,000",
-           "o"
-          ],
-          [
-           400,
-           "400",
-           "g"
-          ]
-         ],
-         "under": [
-          [
-           1,
-           2,
-           "?"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1,000 + 400 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Write each digit's value for 35,462.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"]], "first": true}],
+    ["Write the card's parts under it. The Th part is 4,000, not 5,000.", {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["35,462", "30,000", "5,000", "400", "60", "2"], ["card", "30,000", "4,000", "?", "60", "2"]], "first": true, "hc": [2, 3]}],
+    ["Draw the Th and H parts. Both bars must be the same length.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1400, "?", "y"]]}]}],
+    ["5,000 is 4,000 and 1,000 more. The 1,000 goes with the 400.", {"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}],
+    ["So add the 1,000 and the 400. Write the missing part.", [{"k": "bar", "rows": [{"lab": "35,462", "parts": [[5000, "5,000", "o"], [400, "400", "g"]]}, {"lab": "card", "parts": [[4000, "4,000", "o"], [1000, "1,000", "o"], [400, "400", "g"]], "under": [[1, 2, "?"]]}]}, {"k": "eq", "rows": ["1,000 + 400 = ?"]}]]
    ]
   }
  },
@@ -642,159 +418,17 @@
   "pic": {
    "fp": "wlrvou",
    "make": [
-    [
-     "Build 63,205 with counters. The T column is empty.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 6,
-        "Th": 3,
-        "H": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Under it, build choice a): 60,000 + 3,000 + 200 + 5. Compare the rows.",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "TTh": 6,
-        "Th": 3,
-        "H": 2,
-        "O": 5
-       },
-       {
-        "TTh": 6,
-        "Th": 3,
-        "H": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Now build choice b): 60,000 + 300 + 20 + 5. Compare the rows.",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "TTh": 6,
-        "Th": 3,
-        "H": 2,
-        "O": 5
-       },
-       {
-        "TTh": 6,
-        "H": 3,
-        "T": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Now build choice c): 6,000 + 3,000 + 200 + 5. Compare the rows.",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "TTh": 6,
-        "Th": 3,
-        "H": 2,
-        "O": 5
-       },
-       {
-        "Th": 9,
-        "H": 2,
-        "O": 5
-       }
-      ]
-     }
-    ]
+    ["Build 63,205 with counters. The T column is empty.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}]}],
+    ["Under it, build choice a): 60,000 + 3,000 + 200 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"TTh": 6, "Th": 3, "H": 2, "O": 5}]}],
+    ["Now build choice b): 60,000 + 300 + 20 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"TTh": 6, "H": 3, "T": 2, "O": 5}]}],
+    ["Now build choice c): 6,000 + 3,000 + 200 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"Th": 9, "H": 2, "O": 5}]}]
    ],
    "see": [
-    [
-     "Write 63,205 in the chart. Read the value of each digit.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       [
-        "number",
-        "63,205"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add choice a): 60,000 + 3,000 + 200 + 5. Write it under the number.",
-     {
-      "+": 1,
-      "rows": [
-       [
-        "number",
-        "63,205"
-       ],
-       [
-        "a)",
-        "63,205"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add choice b): 60,000 + 300 + 20 + 5. It has no thousands.",
-     {
-      "+": 1,
-      "rows": [
-       [
-        "number",
-        "63,205"
-       ],
-       [
-        "a)",
-        "63,205"
-       ],
-       [
-        "b)",
-        "60,325"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add choice c): 6,000 + 3,000 + 200 + 5. It has no ten thousands.",
-     {
-      "+": 1,
-      "rows": [
-       [
-        "number",
-        "63,205"
-       ],
-       [
-        "a)",
-        "63,205"
-       ],
-       [
-        "b)",
-        "60,325"
-       ],
-       [
-        "c)",
-        "9,205"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the choice with the same digits in the same places.",
-     "="
-    ]
+    ["Write 63,205 in the chart. Read the value of each digit.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "63,205"]]}],
+    ["Add choice a): 60,000 + 3,000 + 200 + 5. Write it under the number.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"]]}],
+    ["Add choice b): 60,000 + 300 + 20 + 5. It has no thousands.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"], ["b)", "60,325"]]}],
+    ["Add choice c): 6,000 + 3,000 + 200 + 5. It has no ten thousands.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"], ["b)", "60,325"], ["c)", "9,205"]]}],
+    ["So circle the choice with the same digits in the same places.", "="]
    ]
   }
  },
@@ -831,63 +465,9 @@
   "pic": {
    "fp": "17i8arh",
    "see": [
-    [
-     "Write 256,301 in the chart.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "256,301"
-       ]
-      ]
-     }
-    ],
-    [
-     "Write 1,000 under it. The 1 is in the thousands. Shade that column.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "256,301"
-       ],
-       [
-        "+",
-        "1,000"
-       ]
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "So put 1 more thousand. The other digits stay. Write the new number.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "256,301"
-       ],
-       [
-        "+",
-        "1,000"
-       ],
-       [
-        "=",
-        "25?,301"
-       ]
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ]
+    ["Write 256,301 in the chart.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["", "256,301"]]}],
+    ["Write 1,000 under it. The 1 is in the thousands. Shade that column.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["", "256,301"], ["+", "1,000"]], "hl": ["Th"]}],
+    ["So put 1 more thousand. The other digits stay. Write the new number.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["", "256,301"], ["+", "1,000"], ["=", "25?,301"]], "hl": ["Th"]}]
    ]
   }
  },
@@ -909,68 +489,9 @@
   "pic": {
    "fp": "uhbpki",
    "see": [
-    [
-     "Draw a line. Put a dot on 520. 300 is 3 hundreds.",
-     {
-      "k": "line",
-      "lo": 120,
-      "hi": 620,
-      "step": 100,
-      "hide": [
-       220
-      ],
-      "pts": [
-       [
-        520,
-        null
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump back 100, two times: 420, 320.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        520,
-        420,
-        "− 100"
-       ],
-       [
-        420,
-        320,
-        "− 100"
-       ]
-      ]
-     }
-    ],
-    [
-     "So jump back 100 one more time. Write the number where you land.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        520,
-        420,
-        "− 100"
-       ],
-       [
-        420,
-        320,
-        "− 100"
-       ],
-       [
-        320,
-        220,
-        "− 100"
-       ]
-      ],
-      "ask": [
-       220
-      ]
-     }
-    ]
+    ["Draw a line. Put a dot on 520. 300 is 3 hundreds.", {"k": "line", "lo": 120, "hi": 620, "step": 100, "hide": [220], "pts": [[520, null]]}],
+    ["Jump back 100, two times: 420, 320.", {"+": 1, "jumps": [[520, 420, "− 100"], [420, 320, "− 100"]]}],
+    ["So jump back 100 one more time. Write the number where you land.", {"+": 1, "jumps": [[520, 420, "− 100"], [420, 320, "− 100"], [320, 220, "− 100"]], "ask": [220]}]
    ]
   }
  },
@@ -992,46 +513,9 @@
   "pic": {
    "fp": "1vbxv0c",
    "see": [
-    [
-     "Draw 64,309 in the chart. The number is under the counters.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 6,
-        "Th": 4,
-        "H": 3,
-        "O": 9
-       }
-      ],
-      "rows": [
-       "64,309"
-      ]
-     }
-    ],
-    [
-     "10,000 is 1 ten thousand. Cross out 1 counter in TTh. The other columns stay the same.",
-     {
-      "+": 1,
-      "gone": {
-       "TTh": 1
-      },
-      "hl": [
-       "TTh"
-      ]
-     }
-    ],
-    [
-     "So count the ten thousands that are left. Write the new number.",
-     {
-      "+": 1,
-      "rows": [
-       "64,309",
-       "?4,309"
-      ]
-     }
-    ]
+    ["Draw 64,309 in the chart. The number is under the counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 4, "H": 3, "O": 9}], "rows": ["64,309"]}],
+    ["10,000 is 1 ten thousand. Cross out 1 counter in TTh. The other columns stay the same.", {"+": 1, "gone": {"TTh": 1}, "hl": ["TTh"]}],
+    ["So count the ten thousands that are left. Write the new number.", {"+": 1, "rows": ["64,309", "?4,309"]}]
    ]
   }
  }

@@ -299,47 +299,158 @@
   "pic": {
    "fp": "kuuku",
    "see": [
-    [
-     "Write 0.35 in the chart. The last digit, 5, is in the hundredths.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.35"
-      ],
-      "hl": [
-       "h"
-      ]
-     }
-    ],
-    [
-     "Shade 0.35 of a hundred square: 3 full columns and 5 more squares.",
-     {
-      "k": "sq100",
-      "n": 35,
-      "names": [
-       "0.35"
-      ]
-     }
-    ],
-    [
-     "So count the shaded squares out of 100. Write the fraction.",
-     [
-      {
-       "k": "sq100",
-       "n": 35,
-       "names": [
-        "0.35"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "0.35 = ?/?"
-       ]
-      }
-     ]
-    ]
+    ["Write 0.35 in the chart. The last digit, 5, is in the hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.35"], "hl": ["h"]}],
+    ["Shade 0.35 of a hundred square: 3 full columns and 5 more squares.", {"k": "sq100", "n": 35, "names": ["0.35"]}],
+    ["So count the shaded squares out of 100. Write the fraction.", [{"k": "sq100", "n": 35, "names": ["0.35"]}, {"k": "eq", "rows": ["0.35 = ?/?"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the way the arrow points.",
+  "steps": [
+   "Find the arrow head.",
+   "It shows which way the arrow points.",
+   "So the arrow points left. Circle left."
+  ],
+  "why": "The arrow head shows the direction.",
+  "say": [
+   "Look at the arrow head.",
+   "It points left."
+  ],
+  "answer": "The arrow points left.",
+  "pic": {
+   "fp": "lzy2wo",
+   "see": [
+    ["Look at the red arrow. Find the arrow head, the point.", {"k": "own", "marks": [["ring", 44, 74, 36, 40]], "crop": [-50, -4, 368, 196]}],
+    ["The arrow starts at the red dot. Move your finger from the dot to the arrow head.", {"k": "own", "marks": [["dot", 214, 94, "r"], ["ring", 44, 74, 36, 40]], "crop": [-50, -4, 368, 196]}],
+    ["Look at the words at the 2 sides. Which side does the arrow head point to?", {"k": "own", "marks": [["dot", 214, 94, "r"], ["t", -20, 94, "left", "b", 22], ["t", 288, 94, "right", "b", 22]], "crop": [-50, -4, 368, 196]}],
+    ["So circle the word for this way.", [{"k": "own", "marks": [["dot", 214, 94, "r"]], "crop": [-50, -4, 368, 196], "h": 230}, {"k": "cards", "items": ["left", "right", "up", "down"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: did Dana translate A 3 squares right?",
+  "steps": [
+   "The left vertices moved 3 squares right.",
+   "The right vertices moved 4 squares right.",
+   "B is bigger than A. The shape changed.",
+   "So circle No. Every vertex must move 3 squares."
+  ],
+  "why": "In a translation every vertex moves the same way, and the size stays the same.",
+  "say": [
+   "Count each vertex move.",
+   "B is bigger than A.",
+   "Every vertex must move 3 squares."
+  ],
+  "answer": "No. B is bigger than A: the vertices moved different amounts. Every vertex must move 3 squares.",
+  "pic": {
+   "fp": "zlw90t",
+   "make": [
+    ["Trace shape A on paper. Cut it out.", {"k": "own", "marks": [["path", "M54,54 h80 v80 h-80 Z", "r"]]}],
+    ["Slide the paper 3 squares right. Do not turn it.", {"k": "own", "marks": [["path", "M174,54 h80 v80 h-80 Z", "r"], ["arrow", 54, 34, 172, 34, "r"], ["t", 114, 14, "3 squares", "r", 22]], "crop": [0, -12, 468, 320]}],
+    ["Does your paper cover all of B? Look at the right side.", {"k": "own", "marks": [["path", "M174,54 h80 v80 h-80 Z", "r"], ["t", 274, 94, "?", "r", 30]]}]
+   ],
+   "see": [
+    ["Look at A and B. Dana says A moved 3 squares right.", {"k": "own", "marks": []}],
+    ["Start at the top left vertex of A. Count the squares to the same vertex of B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 34, 172, 34, "r"], ["t", 114, 18, "?", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["It moved 3 squares. Now count for the top right vertex.", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 18, "?", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["It moved 4 squares. Did the 2 vertices move the same number of squares?", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 14, "4", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["So circle Yes or No. Write how many squares every vertex must move for Dana to be right.", [{"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 14, "4", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the shapes that are translations of A.",
+  "steps": [
+   "B: the 1 square is on top at the left. The same as A. Yes.",
+   "C: the 1 square is under the 2 squares. C is flipped. No.",
+   "D: the 1 square is on top at the left. The same as A. Yes.",
+   "So circle B and D."
+  ],
+  "why": "A translation only slides. The shape is the same size and the same way up.",
+  "say": [
+   "Slide, do not flip.",
+   "B and D fit.",
+   "C is flipped."
+  ],
+  "answer": "B and D are translations of A. C is flipped.",
+  "pic": {
+   "fp": "16iuihv",
+   "make": [
+    ["Trace shape A on thin paper.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26]]}],
+    ["Slide the paper onto B. Do not turn it or flip it. Does it fit?", {"k": "own", "marks": [["path", "M194,122 L230,122 L230,158 L266,158 L266,194 L194,194 Z", "r"], ["arrow", 126, 104, 186, 150, "r"], ["t", 230, 158, "B", "n", 26]]}],
+    ["Slide the paper onto C. Does it fit?", {"k": "own", "marks": [["path", "M338,50 L374,50 L374,86 L410,86 L410,122 L338,122 Z", "r"], ["arrow", 126, 68, 328, 68, "r"], ["t", 374, 86, "C", "n", 26]]}],
+    ["Slide the paper onto D. Does it fit?", {"k": "own", "marks": [["path", "M482,122 L518,122 L518,158 L554,158 L554,194 L482,194 Z", "r"], ["arrow", 126, 104, 474, 150, "r"], ["t", 518, 158, "D", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at A. It has 2 squares at the bottom and 1 red square on top, at the left.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["t", 86, 86, "A", "n", 26]]}],
+    ["Look at B. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M194,122 L230,122 L230,158 L266,158 L266,194 L194,194 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 194, 122, 36, 36, "r"], ["t", 230, 158, "B", "n", 26]]}],
+    ["Look at C. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M338,50 L410,50 L410,86 L374,86 L374,122 L338,122 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 338, 86, 36, 36, "r"], ["t", 374, 86, "C", "n", 26]]}],
+    ["Look at D. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M482,122 L518,122 L518,158 L554,158 L554,194 L482,194 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 482, 122, 36, 36, "r"], ["t", 518, 158, "D", "n", 26]]}],
+    ["So circle every shape that A can slide onto without a turn or a flip.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: one translation that does the same as the 2 moves.",
+  "steps": [
+   "Right and left: 4 right, then 2 left.",
+   "4 − 2 = 2. That is 2 right.",
+   "Up and down: 1 up, then 3 down.",
+   "So 3 − 1 = 2. A moves 2 squares right and 2 squares down."
+  ],
+  "why": "Right and left undo each other. Up and down undo each other.",
+  "say": [
+   "4 right and 2 left.",
+   "1 up and 3 down.",
+   "It is 2 right and 2 down."
+  ],
+  "answer": "A moves 2 squares right and 2 squares down.",
+  "pic": {
+   "fp": "19gsbwp",
+   "make": [
+    ["Put a counter on the top left vertex of A.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
+    ["Move it 4 squares right and 1 square up.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 58, "r"], ["dot", 254, 54, "r"]]}],
+    ["Now move it 2 squares left and 3 squares down.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 254, 54, "r"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["dot", 174, 174, "r"]]}],
+    ["Compare the start and the end. Is the end right or left of the start? Up or down?", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 174, 174, "r"], ["t", 74, 78, "start", "r", 22], ["t", 200, 194, "end", "r", 22]]}]
+   ],
+   "see": [
+    ["Look at A. We follow one vertex, the red dot.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
+    ["First move: 4 squares right and 1 square up. Draw it.", {"k": "own", "marks": [["path", "M254,54 h80 v80 h-80 Z", "p"], ["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 62, "r"], ["dot", 254, 54, "r"]]}],
+    ["Second move: 2 squares left and 3 squares down. Draw it.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M254,54 h80 v80 h-80 Z", "p"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"]]}],
+    ["Look at the first shape and the last shape only. Find the same vertex on both.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"]]}],
+    ["So count from A to the end shape: how many squares right or left, and how many up or down?", [{"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"], ["line", 94, 94, 174, 94, "r"], ["line", 174, 94, 174, 174, "r"], ["t", 134, 78, "?", "r", 26], ["t", 196, 134, "?", "r", 26]], "h": 290}, {"k": "cards", "items": ["left or right?", "up or down?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the translation from B back to A.",
+  "steps": [
+   "From A to B is 3 right and 2 down.",
+   "The way back has the same number of squares.",
+   "The opposite of right is left. The opposite of down is up.",
+   "So B moves 3 squares left and 2 squares up."
+  ],
+  "why": "To go back, move the same number of squares the opposite way.",
+  "say": [
+   "The same number of squares.",
+   "The opposite way.",
+   "3 left and 2 up."
+  ],
+  "answer": "B moves 3 squares left and 2 squares up. It is the same number of squares, the opposite way.",
+  "pic": {
+   "fp": "92ktff",
+   "make": [
+    ["Put a counter on the top left vertex of A. Move it 3 right and 2 down, to B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["arrow", 54, 54, 170, 54, "r"], ["arrow", 174, 54, 174, 130, "r"]]}],
+    ["Now the counter is on B. This is the new start.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["t", 212, 120, "start", "r", 22]]}],
+    ["Slide the counter back to the same vertex of A. Count the squares each way.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["ring", 40, 40, 28, 28], ["t", 212, 120, "start", "r", 22], ["t", 82, 36, "end", "r", 22]]}]
+   ],
+   "see": [
+    ["Look at A and B. A moved 3 squares right and 2 squares down.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["arrow", 54, 54, 170, 54, "r"], ["arrow", 174, 54, 174, 130, "r"]]}],
+    ["Now we go back. Start at B. Find the same vertex on A.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["dot", 54, 54, "r"], ["t", 212, 120, "start", "r", 22], ["t", 82, 36, "end", "r", 22]]}],
+    ["First go across, back to A. Which way is it, and how many squares?", {"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["t", 114, 152, "?", "r", 26]]}],
+    ["Then go to the vertex. Is it up or down, and how many squares?", {"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]]}],
+    ["So write the 2 numbers. Circle left or right, and up or down.", [{"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]], "h": 270}, {"k": "cards", "items": ["left", "right", "up", "down"]}]]
    ]
   }
  }

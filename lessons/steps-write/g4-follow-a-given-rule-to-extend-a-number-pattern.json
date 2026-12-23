@@ -409,271 +409,134 @@
   "pic": {
    "fp": "qi5iqn",
    "make": [
-    [
-     "Put down 4 rows of 5 cubes, one row at a time. Count all. Do you say 5, 10, 15, 20?",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 5,
-      "as": "cube",
-      "rcuts": [
-       1,
-       2,
-       3
-      ]
-     }
-    ],
-    [
-     "Put the cards 30, 27, 23, 21 on a floor line. Stand on 30. Jump back 3 each time. Do you land on each card?",
-     {
-      "k": "line",
-      "lo": 20,
-      "hi": 31,
-      "step": 1,
-      "lab": [
-       21,
-       23,
-       27,
-       30
-      ],
-      "pts": [
-       [
-        30,
-        ""
-       ],
-       [
-        27,
-        ""
-       ],
-       [
-        23,
-        ""
-       ],
-       [
-        21,
-        ""
-       ]
-      ],
-      "jumps": [
-       [
-        30,
-        27,
-        "− 3"
-       ],
-       [
-        27,
-        24,
-        "− 3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 2 cubes. Double them, then double again, and again. Do you make 4, 8, 16?",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": [
-       2,
-       4,
-       8,
-       16
-      ],
-      "as": "cube",
-      "names": [
-       "2",
-       "4",
-       "8",
-       "16"
-      ]
-     }
-    ]
+    ["Put down 4 rows of 5 cubes, one row at a time. Count all. Do you say 5, 10, 15, 20?", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
+    ["Put the cards 30, 27, 23, 21 on a floor line. Stand on 30. Jump back 3 each time. Do you land on each card?", {"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": [21, 23, 27, 30], "pts": [[30, ""], [27, ""], [23, ""], [21, ""]], "jumps": [[30, 27, "− 3"], [27, 24, "− 3"]]}],
+    ["Make 2 cubes. Double them, then double again, and again. Do you make 4, 8, 16?", {"k": "grp", "n": 4, "each": [2, 4, 8, 16], "as": "cube", "names": ["2", "4", "8", "16"]}]
    ],
    "see": [
-    [
-     "Rule 1 is Add 5. Draw the jumps between the numbers. Is every jump + 5?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 1,
-      "lab": [
-       5,
-       10,
-       15,
-       20,
-       25,
-       30
-      ],
-      "pts": [
-       [
-        5,
-        ""
-       ],
-       [
-        10,
-        ""
-       ],
-       [
-        15,
-        ""
-       ],
-       [
-        20,
-        ""
-       ]
-      ],
-      "jumps": [
-       [
-        5,
-        10,
-        "+ 5"
-       ],
-       [
-        10,
-        15,
-        "+ 5"
-       ],
-       [
-        15,
-        20,
-        "+ 5"
-       ]
-      ]
-     }
-    ],
-    [
-     "Rule 2 is Subtract 3. Start at 30 and draw the jumps back. Is every jump − 3?",
-     {
-      "k": "line",
-      "lo": 20,
-      "hi": 31,
-      "step": 1,
-      "lab": 1,
-      "pts": [
-       [
-        30,
-        ""
-       ],
-       [
-        27,
-        ""
-       ],
-       [
-        23,
-        ""
-       ],
-       [
-        21,
-        ""
-       ]
-      ],
-      "jumps": [
-       [
-        30,
-        27,
-        "− 3"
-       ],
-       [
-        27,
-        23,
-        "− 4"
-       ],
-       [
-        23,
-        21,
-        "− 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Rule 3 is Multiply by 2. Is each bar 2 of the bar above it?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "o"
-         ]
-        ],
-        "lab": "2"
-       },
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "o"
-         ],
-         [
-          2,
-          "2",
-          "o"
-         ]
-        ],
-        "lab": "4"
-       },
-       {
-        "parts": [
-         [
-          4,
-          "4",
-          "o"
-         ],
-         [
-          4,
-          "4",
-          "o"
-         ]
-        ],
-        "lab": "8"
-       },
-       {
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ],
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ],
-        "lab": "16"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True when every number follows the rule. One wrong number makes it False.",
-     {
-      "k": "tab",
-      "head": [
-       "Rule",
-       "Pattern"
-      ],
-      "rows": [
-       [
-        "Add 5",
-        "5, 10, 15, 20"
-       ],
-       [
-        "Subtract 3",
-        "30, 27, 23, 21"
-       ],
-       [
-        "Multiply by 2",
-        "2, 4, 8, 16"
-       ]
-      ]
-     }
-    ]
+    ["Rule 1 is Add 5. Draw the jumps between the numbers. Is every jump + 5?", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [5, 10, 15, 20, 25, 30], "pts": [[5, ""], [10, ""], [15, ""], [20, ""]], "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}],
+    ["Rule 2 is Subtract 3. Start at 30 and draw the jumps back. Is every jump − 3?", {"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": 1, "pts": [[30, ""], [27, ""], [23, ""], [21, ""]], "jumps": [[30, 27, "− 3"], [27, 23, "− 4"], [23, 21, "− 2"]]}],
+    ["Rule 3 is Multiply by 2. Is each bar 2 of the bar above it?", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "2"}, {"parts": [[2, "2", "o"], [2, "2", "o"]], "lab": "4"}, {"parts": [[4, "4", "o"], [4, "4", "o"]], "lab": "8"}, {"parts": [[8, "8", "o"], [8, "8", "o"]], "lab": "16"}]}],
+    ["So circle True when every number follows the rule. One wrong number makes it False.", {"k": "tab", "head": ["Rule", "Pattern"], "rows": [["Add 5", "5, 10, 15, 20"], ["Subtract 3", "30, 27, 23, 21"], ["Multiply by 2", "2, 4, 8, 16"]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the wrong jump and the correct 4th number.",
+  "steps": [
+   "5 + 5 = 10. This jump is right.",
+   "10 + 5 = 15. This jump is right.",
+   "15 + 6 = 21. This jump is + 6, not + 5.",
+   "So circle 15 to 21. The 4th number should be 15 + 5 = 20."
+  ],
+  "why": "Every jump must follow the rule.",
+  "say": [
+   "Check every jump.",
+   "15 to 21 is add 6.",
+   "15 and 5 is 20."
+  ],
+  "answer": "The jump from 15 to 21 is + 6. The 4th number should be 20.",
+  "pic": {
+   "fp": "1enlzow",
+   "make": [
+    ["Make 5, then 10 with counters in rows of 5. Each time you add 1 row.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 5}]], ["col", ["t", "10", "b", 22], ["cu", [[10, "r"]], {"per": 5}]]]]}],
+    ["Add 1 row again: 15. The rule is still add 5.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 5}]], ["col", ["t", "10", "b", 22], ["cu", [[10, "r"]], {"per": 5}]], ["col", ["t", "15", "b", 22], ["cu", [[15, "r"]], {"per": 5}]]]]}],
+    ["Now make Wafa's 21. Look at the rows. Did Wafa add 1 row of 5?", {"k": "gk", "p": [["row", ["col", ["t", "15", "b", 22], ["cu", [[15, "r"]], {"per": 5}]], ["col", ["t", "21", "b", 22], ["cu", [[20, "r"], [1, "b"]], {"per": 5}]]]]}]
+   ],
+   "see": [
+    ["Look at Wafa's numbers: 5, 10, 15, 21. The rule is add 5.", {"k": "own", "marks": []}],
+    ["Check jump 1: 5 + 5 = 10. Check jump 2: 10 + 5 = 15.", [{"k": "own", "marks": [["ring", 40, 0, 172, 54]], "crop": [-4, -8, 346, 134], "h": 140}, {"k": "line", "lo": 5, "hi": 22, "step": 1, "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"]], "lab": [5, 10, 15], "ask": []}]],
+    ["Check jump 3 from 15 to 21. Count the marks. How big is this jump?", [{"k": "own", "marks": [["ring", 212, 0, 86, 54]], "crop": [-4, -8, 346, 134], "h": 140}, {"k": "line", "lo": 5, "hi": 22, "step": 1, "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 21, "?"]], "lab": [5, 10, 15, 21], "ask": []}]],
+    ["So circle the jump that is not + 5. Then write what the 4th number should be.", [{"k": "cards", "items": ["5 to 10", "10 to 15", "15 to 21"], "w": 3}, {"k": "eq", "rows": ["15 + 5 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the 4th number in the pattern.",
+  "steps": [
+   "The 1st number is 40. The 2nd is 38.",
+   "The 3rd number is 38 − 2 = 36.",
+   "So the 4th number is 36 − 2 = 34. Circle a) 34."
+  ],
+  "why": "Do the rule one time for each new number.",
+  "say": [
+   "40, 38, 36.",
+   "Subtract 2 again.",
+   "The 4th number is 34."
+  ],
+  "answer": "a) 34. The pattern is 40, 38, 36, 34.",
+  "pic": {
+   "fp": "1ul3sd4",
+   "make": [
+    ["Put a counter on 40. Go back 2. Land on 38.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r"}, "a": [[40, 38]]}]]}],
+    ["Go back 2 again. 38 − 2 = ?", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "?"}, "a": [[38, 36]]}]]}],
+    ["38 − 2 = 36. Put a counter on 36. This is the 3rd number.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "r"}, "a": [[38, 36]]}]]}],
+    ["Go back 2 one more time. Read the number under the counter.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "r", "34": "?"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 40 and 38. Each jump is − 2. 2 boxes are empty.", {"k": "own", "marks": [["ring", 173, 49, 78, 70], ["ring", 259, 49, 78, 70]], "crop": [-4, 0, 346, 124]}],
+    ["Name the boxes: 1st, 2nd, 3rd, 4th. We need the number in the 4th box.", {"k": "own", "marks": [["ring", 259, 49, 78, 70], ["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20]], "crop": [-4, 0, 346, 156]}],
+    ["Subtract 2 from 38 to find the 3rd number. 38 − 2 = ?", [{"k": "own", "marks": [["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "?", "b", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "line", "lo": 33, "hi": 41, "step": 1, "jumps": [[40, 38, "− 2"], [38, 36, "− 2"]], "lab": [38, 40], "ask": [36]}]],
+    ["38 − 2 = 36. Write 36 in the 3rd box.", [{"k": "own", "marks": [["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "36", "b", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "line", "lo": 33, "hi": 41, "step": 1, "jumps": [[40, 38, "− 2"], [38, 36, "− 2"]], "lab": [36, 38, 40], "ask": []}]],
+    ["So subtract 2 one more time. Circle the 4th number.", [{"k": "own", "marks": [["ring", 259, 49, 78, 70], ["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "36", "b", 34], ["t", 298, 84, "?", "r", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "cards", "items": ["a) 34", "b) 32", "c) 36", "d) 30"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: will 30 be in the pattern?",
+  "steps": [
+   "Go on: 11 + 4 = 15, 19, 23, 27.",
+   "27 + 4 = 31.",
+   "30 is between 27 and 31.",
+   "So the answer is No. The pattern jumps from 27 to 31."
+  ],
+  "why": "Each number is 4 more. The jump goes over 30.",
+  "say": [
+   "7, 11, 15, 19, 23, 27, 31.",
+   "30 is not there."
+  ],
+  "answer": "No. The pattern is 7, 11, 15, 19, 23, 27, 31. It jumps from 27 to 31.",
+  "pic": {
+   "fp": "a1jal3",
+   "make": [
+    ["Put a counter on 7. Jump + 4. Land on 11.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r"}, "a": []}]]}],
+    ["Jump + 4 four more times: 15, 19, 23, 27. Put a counter on each number.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r", "15": "r", "19": "r", "23": "r", "27": "r"}, "a": []}]]}],
+    ["Find 30, the yellow number. Jump + 4 from 27. Do you land on 30?", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r", "15": "r", "19": "r", "23": "r", "27": "r", "30": "y"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 7 and 11. Each jump is + 4. 4 boxes are empty.", {"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124]}],
+    ["Jump + 4 from 11 four times. Write each number in a box.", [{"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 7, "hi": 29, "step": 1, "jumps": [[7, 11, "+ 4"], [11, 15, "+ 4"], [15, 19, "+ 4"], [19, 23, "+ 4"], [23, 27, "+ 4"]], "lab": [7, 11], "ask": [15, 19, 23, 27]}]],
+    ["The last box is 27. Jump + 4 again. Look at 30 on the line. Do you land on it?", [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 23, "hi": 33, "step": 1, "jumps": [[23, 27, "+ 4"], [27, 31, "+ 4"]], "lab": [23, 27, 30], "ask": [], "ring": [30]}]],
+    ["So decide: will 30 be in the pattern? Circle Yes or No. Say why.", [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We decide: will Omar have exactly QR 40?",
+  "steps": [
+   "Go on: 12 + 6 = 18, 24, 30, 36.",
+   "The next week: 36 + 6 = 42.",
+   "40 is between 36 and 42.",
+   "So the answer is No. The money jumps from QR 36 to QR 42."
+  ],
+  "why": "The money goes up by QR 6 each week. The jump goes over 40.",
+  "say": [
+   "6, 12, 18, 24, 30, 36, 42.",
+   "40 is not there."
+  ],
+  "answer": "No. The money goes QR 6, 12, 18, 24, 30, 36, 42. It jumps from QR 36 to QR 42.",
+  "pic": {
+   "fp": "1ttk9t",
+   "make": [
+    ["Put down QR 6: one QR 5 note and one QR 1 note.", {"k": "money", "items": ["QR 5", "QR 1"]}],
+    ["Add QR 6 for week 1. Now there is QR 12.", {"k": "money", "items": ["QR 5", "QR 1", "QR 5", "QR 1"]}],
+    ["Add QR 6 each week for 4 more weeks. Now there is QR 36. Add QR 6 again. Is it QR 40?", {"k": "money", "items": ["QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1"]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to QR 6 and QR 12. Each jump is one week.", {"k": "own", "marks": [["ring", 1, 49, 68, 70], ["ring", 77, 49, 68, 70]], "crop": [-4, 0, 458, 124]}],
+    ["Jump + 6 from 12 four times. Write each number in a box.", [{"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 0, "hi": 38, "step": 2, "jumps": [[6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [24, 30, "+ 6"], [30, 36, "+ 6"]], "lab": [0, 6, 12], "ask": [18, 24, 30, 36]}]],
+    ["The last box is QR 36. Add QR 6 again. Look at 40 on the line. Do you land on it?", [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40], "ask": [], "ring": [40]}]],
+    ["So decide: will Omar have exactly QR 40? Circle Yes or No. Say why.", [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
  }

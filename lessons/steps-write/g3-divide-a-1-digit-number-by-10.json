@@ -206,17 +206,32 @@
   "steps": [
    "Write 3 in the ones.",
    "÷ 10: the digit moves 1 place to the right.",
-   "3 ones become 3 tenths.",
-   "Write 0 in the ones. Read 0.3.",
-   "So 3 ones divided by 10 is equal to 3 tenths."
+   "The place to the right of the ones is the tenths.",
+   "Write 0 in the ones.",
+   "So the 3 is now in the tenths. 3 ones divided by 10 is equal to 3 tenths."
   ],
-  "why": "The 3 moves 1 place right, so it is 10 times smaller: 0.3. Check: 0.3 × 10 = 3.",
+  "why": "The digit moves 1 place right, and the number is 10 times smaller: 0.3.",
   "say": [
    "÷ 10: 1 place right.",
-   "3 ones become 3 tenths.",
-   "3 ÷ 10 = 0.3."
+   "From ones to tenths.",
+   "3 ÷ 10 = 3 tenths."
   ],
-  "answer": "3 ones divided by 10 is equal to 3 tenths."
+  "answer": "3 ones divided by 10 is equal to 3 tenths.",
+  "pic": {
+   "fp": "1bn213i",
+   "make": [
+    ["Take 3 paper strips. Each strip is 1 one.", {"k": "frac", "items": [[3, 1, "3 ones"]]}],
+    ["Exchange each one for 10 tenths. Now there are 30 tenths.", {"k": "frac", "items": [[30, 10, "30 tenths"]]}],
+    ["Share the 30 tenths into 10 equal groups. How many tenths are in each group?", [{"k": "frac", "items": [[30, 10, "30 tenths"]]}, {"k": "grp", "n": 10, "as": "txt", "each": 1, "t": "?"}]]
+   ],
+   "see": [
+    ["Look at the chart. The digit 3 is in the ones.", {"k": "own", "marks": [["ring", 0, 0, 104, 50]]}],
+    ["Follow the arrow. ÷ 10 moves the digit 1 place right.", {"k": "own", "marks": [["ring", 38, 91, 122, 72]]}],
+    ["Look at the next column. Tth means tenths. The digit goes there.", {"k": "own", "marks": [["ring", 98, -1, 100, 52], ["ring", 104, 241, 88, 58]], "crop": [-4, -6, 318, 350]}],
+    ["The ones are empty now. Write 0 in the ones.", {"k": "own", "marks": [["t", 52, 272, "0", "r", 34]]}],
+    ["So write the digit in the tenths box. How many tenths is it?", {"k": "own", "marks": [["t", 52, 272, "0", "r", 34], ["t", 148, 272, "?", "r", 34]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: who is correct, Dana, Ahmed, both or neither.",
@@ -233,7 +248,21 @@
    "Both are correct."
   ],
   "answer": "Circle c) both.",
-  "note": "Dana's and Ahmed's words are only in the picture; the guide tries 4 ÷ 10 both ways."
+  "note": "Dana's and Ahmed's words are only in the picture; the guide tries 4 ÷ 10 both ways.",
+  "pic": {
+   "fp": "r7ryqv",
+   "make": [
+    ["Try 4 ÷ 10. Take 4 strips. Cut each strip into 10 tenths: 40 tenths.", {"k": "frac", "items": [[40, 10]]}],
+    ["Dana's way: share the 40 tenths into 10 equal groups. Each group gets 4 tenths.", {"k": "grp", "n": 10, "as": "txt", "each": 1, "t": "4/10"}],
+    ["Ahmed's way: put the digit 4 in the ones. Move it 1 place right.", {"k": "pv", "cols": "O . t", "rows": ["4", "0.4"], "move": [0, 1]}]
+   ],
+   "see": [
+    ["Read what Dana and Ahmed say. We test both ways with 4 ÷ 10.", {"k": "own"}],
+    ["Dana's way: split 4 into 10 equal parts. 1 part is 4 tenths.", [{"k": "own", "crop": [0, 0, 528, 150], "h": 140}, {"k": "bar", "rows": [{"top": "4", "n": [10, 0.4, "4/10"], "shade": 1}]}]],
+    ["Ahmed's way: move the digit 4 one place right. It is in the tenths now.", [{"k": "own", "crop": [0, 156, 528, 154], "h": 140}, {"k": "pv", "cols": "O . t", "rows": ["4", "0.4"], "move": [0, 1]}]],
+    ["So compare 4/10 and 0.4. Who is correct? Circle.", [{"k": "cards", "items": [["4/10", "Dana"], ["0.4", "Ahmed"]]}, {"k": "cards", "items": ["a) Dana", "b) Ahmed", "c) both", "d) neither"], "w": 2}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: <, > or = for 2 ÷ 10 and 10 ÷ 2.",

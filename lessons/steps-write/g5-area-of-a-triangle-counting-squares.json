@@ -123,130 +123,9 @@
   "pic": {
    "fp": "woit4d",
    "see": [
-    [
-     "Here are 2 half squares. Each one is half of a square.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o",
-        "t": "half"
-       },
-       {
-        "p": [
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o",
-        "t": "half"
-       }
-      ]
-     }
-    ],
-    [
-     "Push them together on the long sides.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o",
-        "cut": [
-         [
-          1,
-          3
-         ]
-        ],
-        "t": "half + half"
-       }
-      ]
-     }
-    ],
-    [
-     "So write how many whole squares the 2 halves fill.",
-     [
-      {
-       "k": "shape",
-       "shapes": [
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "o",
-         "cut": [
-          [
-           1,
-           3
-          ]
-         ],
-         "t": "half + half"
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "2 half squares = ? whole square"
-       ]
-      }
-     ]
-    ]
+    ["Here are 2 half squares. Each one is half of a square.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "o", "t": "half"}, {"p": [[1, 0], [1, 1], [0, 1]], "c": "o", "t": "half"}]}],
+    ["Push them together on the long sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "o", "cut": [[1, 3]], "t": "half + half"}]}],
+    ["So write how many whole squares the 2 halves fill.", [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "o", "cut": [[1, 3]], "t": "half + half"}]}, {"k": "eq", "rows": ["2 half squares = ? whole square"]}]]
    ]
   }
  },
@@ -268,1006 +147,461 @@
   "pic": {
    "fp": "1k1vzj7",
    "make": [
-    [
-     "Take 3 paper squares and 4 paper half squares. Each side is 1 cm.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Join 2 halves on the long sides. They make 1 square.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "b"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "g",
-        "cut": [
-         [
-          1,
-          3
-         ]
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          0,
-          1
-         ]
-        ],
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Join the last 2 halves. Now count all the squares. Each one is 1 square cm.",
-     [
-      {
-       "k": "shape",
-       "shapes": [
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "b"
-        },
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "b"
-        },
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "b"
-        },
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "g",
-         "cut": [
-          [
-           1,
-           3
-          ]
-         ]
-        },
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ],
-          [
-           0,
-           1
-          ]
-         ],
-         "c": "g",
-         "cut": [
-          [
-           1,
-           3
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? square cm"
-       ]
-      }
-     ]
-    ]
+    ["Take 3 paper squares and 4 paper half squares. Each side is 1 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}]}],
+    ["Join 2 halves on the long sides. They make 1 square.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g", "cut": [[1, 3]]}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}, {"p": [[0, 0], [1, 0], [0, 1]], "c": "o"}]}],
+    ["Join the last 2 halves. Now count all the squares. Each one is 1 square cm.", [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g", "cut": [[1, 3]]}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g", "cut": [[1, 3]]}]}, {"k": "eq", "rows": ["? square cm"]}]]
    ],
    "see": [
-    [
-     "Draw a shape on squared paper with 3 full squares and 4 half squares.",
-     {
-      "k": "grid",
-      "x": [
-       -1,
-       6
-      ],
-      "y": [
-       0,
-       2
-      ],
-      "noax": true,
-      "polys": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          4,
-          0
-         ],
-         [
-          5,
-          0
-         ],
-         [
-          4,
-          1
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          2,
-          1
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          3,
-          1
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          1,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          1
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": ""
-       },
-       {
-        "p": [
-         [
-          2,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          2,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": ""
-       },
-       {
-        "p": [
-         [
-          3,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": ""
-       }
-      ]
-     }
-    ],
-    [
-     "Count the full squares first: 1, 2, 3.",
-     {
-      "+": 1,
-      "polys": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "w"
-       },
-       {
-        "p": [
-         [
-          4,
-          0
-         ],
-         [
-          5,
-          0
-         ],
-         [
-          4,
-          1
-         ]
-        ],
-        "c": "w"
-       },
-       {
-        "p": [
-         [
-          2,
-          1
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "w"
-       },
-       {
-        "p": [
-         [
-          3,
-          1
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "w"
-       },
-       {
-        "p": [
-         [
-          1,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          1
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "1"
-       },
-       {
-        "p": [
-         [
-          2,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          2,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "2"
-       },
-       {
-        "p": [
-         [
-          3,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "3"
-       }
-      ]
-     }
-    ],
-    [
-     "Join the half squares in pairs. 2 green halves make 1 square. 2 purple halves make 1 square.",
-     {
-      "+": 1,
-      "polys": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          1,
-          0
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "g"
-       },
-       {
-        "p": [
-         [
-          4,
-          0
-         ],
-         [
-          5,
-          0
-         ],
-         [
-          4,
-          1
-         ]
-        ],
-        "c": "g"
-       },
-       {
-        "p": [
-         [
-          2,
-          1
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "p"
-       },
-       {
-        "p": [
-         [
-          3,
-          1
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          2
-         ]
-        ],
-        "c": "p"
-       },
-       {
-        "p": [
-         [
-          1,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          1
-         ],
-         [
-          1,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "1"
-       },
-       {
-        "p": [
-         [
-          2,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          1
-         ],
-         [
-          2,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "2"
-       },
-       {
-        "p": [
-         [
-          3,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          1
-         ],
-         [
-          3,
-          1
-         ]
-        ],
-        "c": "b",
-        "t": "3"
-       }
-      ]
-     }
-    ],
-    [
-     "So add the full squares and the squares made from halves. Write the area.",
-     [
-      {
-       "k": "grid",
-       "x": [
-        -1,
-        6
-       ],
-       "y": [
-        0,
-        2
-       ],
-       "noax": true,
-       "polys": [
-        {
-         "p": [
-          [
-           0,
-           0
-          ],
-          [
-           1,
-           0
-          ],
-          [
-           1,
-           1
-          ]
-         ],
-         "c": "g"
-        },
-        {
-         "p": [
-          [
-           4,
-           0
-          ],
-          [
-           5,
-           0
-          ],
-          [
-           4,
-           1
-          ]
-         ],
-         "c": "g"
-        },
-        {
-         "p": [
-          [
-           2,
-           1
-          ],
-          [
-           3,
-           1
-          ],
-          [
-           3,
-           2
-          ]
-         ],
-         "c": "p"
-        },
-        {
-         "p": [
-          [
-           3,
-           1
-          ],
-          [
-           4,
-           1
-          ],
-          [
-           3,
-           2
-          ]
-         ],
-         "c": "p"
-        },
-        {
-         "p": [
-          [
-           1,
-           0
-          ],
-          [
-           2,
-           0
-          ],
-          [
-           2,
-           1
-          ],
-          [
-           1,
-           1
-          ]
-         ],
-         "c": "b",
-         "t": "1"
-        },
-        {
-         "p": [
-          [
-           2,
-           0
-          ],
-          [
-           3,
-           0
-          ],
-          [
-           3,
-           1
-          ],
-          [
-           2,
-           1
-          ]
-         ],
-         "c": "b",
-         "t": "2"
-        },
-        {
-         "p": [
-          [
-           3,
-           0
-          ],
-          [
-           4,
-           0
-          ],
-          [
-           4,
-           1
-          ],
-          [
-           3,
-           1
-          ]
-         ],
-         "c": "b",
-         "t": "3"
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3 + 2 = ? square cm"
-       ]
-      }
-     ]
-    ]
+    ["Draw a shape on squared paper with 3 full squares and 4 half squares.", {"k": "grid", "x": [-1, 6], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [1, 1]], "c": "o"}, {"p": [[4, 0], [5, 0], [4, 1]], "c": "o"}, {"p": [[2, 1], [3, 1], [3, 2]], "c": "o"}, {"p": [[3, 1], [4, 1], [3, 2]], "c": "o"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "b", "t": ""}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "b", "t": ""}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "b", "t": ""}]}],
+    ["Count the full squares first: 1, 2, 3.", {"+": 1, "polys": [{"p": [[0, 0], [1, 0], [1, 1]], "c": "w"}, {"p": [[4, 0], [5, 0], [4, 1]], "c": "w"}, {"p": [[2, 1], [3, 1], [3, 2]], "c": "w"}, {"p": [[3, 1], [4, 1], [3, 2]], "c": "w"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "b", "t": "1"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "b", "t": "2"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "b", "t": "3"}]}],
+    ["Join the half squares in pairs. 2 green halves make 1 square. 2 purple halves make 1 square.", {"+": 1, "polys": [{"p": [[0, 0], [1, 0], [1, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [4, 1]], "c": "g"}, {"p": [[2, 1], [3, 1], [3, 2]], "c": "p"}, {"p": [[3, 1], [4, 1], [3, 2]], "c": "p"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "b", "t": "1"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "b", "t": "2"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "b", "t": "3"}]}],
+    ["So add the full squares and the squares made from halves. Write the area.", [{"k": "grid", "x": [-1, 6], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [1, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [4, 1]], "c": "g"}, {"p": [[2, 1], [3, 1], [3, 2]], "c": "p"}, {"p": [[3, 1], [4, 1], [3, 2]], "c": "p"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "b", "t": "1"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "b", "t": "2"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "b", "t": "3"}]}, {"k": "eq", "rows": ["3 + 2 = ? square cm"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 3 + 2 + 1 = 6.",
+   "4 squares are half squares.",
+   "2 halves make 1 square. 4 ÷ 2 = 2.",
+   "So 6 + 2 = 8. The area is 8 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 4 by 4 rectangle.",
+  "say": [
+   "6 full squares.",
+   "4 half squares make 2.",
+   "6 plus 2 is 8."
+  ],
+  "answer": "There are 6 full and 4 half squares. The area is 8 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 3 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6.3, 0.3], [6.3, 1.3], [5.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3.0, 0.0], [4, 0], [3.0, 1.0]], "c": "p"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "g"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6, 0], [6, 1], [5, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 3. Do the other rows.", {"k": "own", "marks": [["path", "M42,180 L186,180 L42,36 Z", "r"], ["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M150,180 L186,180 L150,144 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M150,180 L186,180 L150,144 Z", "p"], ["path", "M150,144 L114,108 L114,144 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M150,180 L186,180 L150,144 Z", "p"], ["path", "M150,144 L114,108 L114,144 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 4 + 2 = 6.",
+   "6 squares are half squares.",
+   "2 halves make 1 square. 6 ÷ 2 = 3.",
+   "So 6 + 3 = 9. The area is 9 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 6 by 3 rectangle.",
+  "say": [
+   "6 full squares.",
+   "6 half squares make 3.",
+   "6 plus 3 is 9."
+  ],
+  "answer": "There are 6 full and 6 half squares. The area is 9 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 4 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8.3, 0.3], [8.3, 1.3], [7.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[0, 0], [1.0, 0.0], [1.0, 1.0]], "c": "p"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8, 0], [8, 1], [7, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 4. Do the other rows.", {"k": "own", "marks": [["path", "M42,144 L258,144 L150,36 Z", "r"], ["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"], ["path", "M222,144 L258,144 L222,108 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"], ["path", "M222,144 L258,144 L222,108 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 5 + 4 + 3 + 2 + 1 = 15.",
+   "6 squares are half squares.",
+   "2 halves make 1 square. 6 ÷ 2 = 3.",
+   "So 15 + 3 = 18. The area is 18 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 6 by 6 rectangle.",
+  "say": [
+   "15 full squares.",
+   "6 half squares make 3.",
+   "15 plus 3 is 18."
+  ],
+  "answer": "There are 15 full and 6 half squares. The area is 18 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 5 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 6]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 6]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8.3, 0.3], [8.3, 1.3], [7.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 6]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[0, 0], [1.0, 0.0], [1.0, 1.0]], "c": "p"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 6]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8, 0], [8, 1], [7, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 5. Do the other rows.", {"k": "own", "marks": [["path", "M42,252 L258,252 L258,36 Z", "r"], ["dot", 96.0, 234.0, "b"], ["dot", 132.0, 234.0, "b"], ["dot", 168.0, 234.0, "b"], ["dot", 204.0, 234.0, "b"], ["dot", 240.0, 234.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 96.0, 234.0, "b"], ["dot", 132.0, 234.0, "b"], ["dot", 168.0, 234.0, "b"], ["dot", 204.0, 234.0, "b"], ["dot", 240.0, 234.0, "b"], ["path", "M42,252 L78,252 L78,216 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 96.0, 234.0, "b"], ["dot", 132.0, 234.0, "b"], ["dot", 168.0, 234.0, "b"], ["dot", 204.0, 234.0, "b"], ["dot", 240.0, 234.0, "b"], ["path", "M42,252 L78,252 L78,216 Z", "p"], ["path", "M114,216 L114,180 L78,216 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 96.0, 234.0, "b"], ["dot", 132.0, 234.0, "b"], ["dot", 168.0, 234.0, "b"], ["dot", 204.0, 234.0, "b"], ["dot", 240.0, 234.0, "b"], ["path", "M42,252 L78,252 L78,216 Z", "p"], ["path", "M114,216 L114,180 L78,216 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "1 square is all inside the triangle.",
+   "2 squares are half squares.",
+   "2 halves make 1 square. 2 ÷ 2 = 1.",
+   "So 1 + 1 = 2. The area is 2 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 2 by 2 rectangle.",
+  "say": [
+   "1 full square.",
+   "2 half squares make 1.",
+   "1 plus 1 is 2."
+  ],
+  "answer": "There is 1 full square and 2 half squares. The area is 2 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Find a square that is all inside the triangle. Cover it.", {"k": "grid", "x": [0, 5.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 2], [2, 2], [0, 0]], "c": "b"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 5.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 2], [2, 2], [0, 0]], "c": "b"}, {"p": [[3, 0], [4, 0], [3, 1]], "c": "p"}, {"p": [[4.3, 0.3], [4.3, 1.3], [3.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 5.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 2], [2, 2], [0, 0]], "c": "b"}, {"p": [[1.0, 1.0], [0, 0], [0.0, 1.0]], "c": "p"}, {"p": [[3, 0], [4, 0], [3, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 5.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 2], [2, 2], [0, 0]], "c": "b"}, {"p": [[3, 0], [4, 0], [3, 1]], "c": "p"}, {"p": [[4, 0], [4, 1], [3, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Look for full squares. A full square is all inside the triangle. Put a dot in each one.", {"k": "own", "marks": [["path", "M78,72 L150,72 L78,144 Z", "r"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["path", "M114,108 L78,144 L78,108 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["path", "M114,108 L78,144 L78,108 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["path", "M114,108 L78,144 L78,108 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 3 + 2 + 1 = 6.",
+   "4 squares are half squares.",
+   "2 halves make 1 square. 4 ÷ 2 = 2.",
+   "So 6 + 2 = 8. The area is 8 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 4 by 4 rectangle.",
+  "say": [
+   "6 full squares.",
+   "4 half squares make 2.",
+   "6 plus 2 is 8."
+  ],
+  "answer": "There are 6 full and 4 half squares. The area is 8 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 3 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 4], [4, 4], [4, 0]], "c": "b"}, {"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "g"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 4], [4, 4], [4, 0]], "c": "b"}, {"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "g"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6.3, 0.3], [6.3, 1.3], [5.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 4], [4, 4], [4, 0]], "c": "b"}, {"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "g"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g"}, {"p": [[4.0, 1.0], [4, 0], [3.0, 1.0]], "c": "p"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 7.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 4], [4, 4], [4, 0]], "c": "b"}, {"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "g"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6, 0], [6, 1], [5, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 3. Do the other rows.", {"k": "own", "marks": [["path", "M42,36 L186,36 L186,180 Z", "r"], ["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["path", "M186,144 L186,180 L150,144 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["path", "M186,144 L186,180 L150,144 Z", "p"], ["path", "M150,108 L150,144 L114,108 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["path", "M186,144 L186,180 L150,144 Z", "p"], ["path", "M150,108 L150,144 L114,108 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 5 + 4 + 3 + 2 + 1 = 15.",
+   "6 squares are half squares.",
+   "2 halves make 1 square. 6 ÷ 2 = 3.",
+   "So 15 + 3 = 18. The area is 18 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 6 by 6 rectangle.",
+  "say": [
+   "15 full squares.",
+   "6 half squares make 3.",
+   "15 plus 3 is 18."
+  ],
+  "answer": "There are 15 full and 6 half squares. The area is 18 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 5 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 6], [6, 6], [0, 0]], "c": "b"}, {"p": [[0, 5], [1, 5], [1, 6], [0, 6]], "c": "g"}, {"p": [[1, 5], [2, 5], [2, 6], [1, 6]], "c": "g"}, {"p": [[2, 5], [3, 5], [3, 6], [2, 6]], "c": "g"}, {"p": [[3, 5], [4, 5], [4, 6], [3, 6]], "c": "g"}, {"p": [[4, 5], [5, 5], [5, 6], [4, 6]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 6], [6, 6], [0, 0]], "c": "b"}, {"p": [[0, 5], [1, 5], [1, 6], [0, 6]], "c": "g"}, {"p": [[1, 5], [2, 5], [2, 6], [1, 6]], "c": "g"}, {"p": [[2, 5], [3, 5], [3, 6], [2, 6]], "c": "g"}, {"p": [[3, 5], [4, 5], [4, 6], [3, 6]], "c": "g"}, {"p": [[4, 5], [5, 5], [5, 6], [4, 6]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8.3, 0.3], [8.3, 1.3], [7.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 6], [6, 6], [0, 0]], "c": "b"}, {"p": [[0, 5], [1, 5], [1, 6], [0, 6]], "c": "g"}, {"p": [[1, 5], [2, 5], [2, 6], [1, 6]], "c": "g"}, {"p": [[2, 5], [3, 5], [3, 6], [2, 6]], "c": "g"}, {"p": [[3, 5], [4, 5], [4, 6], [3, 6]], "c": "g"}, {"p": [[4, 5], [5, 5], [5, 6], [4, 6]], "c": "g"}, {"p": [[1.0, 1.0], [0, 0], [0.0, 1.0]], "c": "p"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 9.0], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 6], [6, 6], [0, 0]], "c": "b"}, {"p": [[0, 5], [1, 5], [1, 6], [0, 6]], "c": "g"}, {"p": [[1, 5], [2, 5], [2, 6], [1, 6]], "c": "g"}, {"p": [[2, 5], [3, 5], [3, 6], [2, 6]], "c": "g"}, {"p": [[3, 5], [4, 5], [4, 6], [3, 6]], "c": "g"}, {"p": [[4, 5], [5, 5], [5, 6], [4, 6]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8, 0], [8, 1], [7, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 5. Do the other rows.", {"k": "own", "marks": [["path", "M42,36 L258,36 L42,252 Z", "r"], ["dot", 60.0, 54.0, "b"], ["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["dot", 204.0, 54.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 60.0, 54.0, "b"], ["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["dot", 204.0, 54.0, "b"], ["path", "M78,216 L42,252 L42,216 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 60.0, 54.0, "b"], ["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["dot", 204.0, 54.0, "b"], ["path", "M78,216 L42,252 L42,216 Z", "p"], ["path", "M114,180 L78,216 L78,180 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 60.0, 54.0, "b"], ["dot", 96.0, 54.0, "b"], ["dot", 132.0, 54.0, "b"], ["dot", 168.0, 54.0, "b"], ["dot", 204.0, 54.0, "b"], ["path", "M78,216 L42,252 L42,216 Z", "p"], ["path", "M114,180 L78,216 L78,180 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "2 squares are all inside the triangle.",
+   "4 squares are half squares.",
+   "2 halves make 1 square. 4 ÷ 2 = 2.",
+   "So 2 + 2 = 4. The area is 4 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 4 by 2 rectangle.",
+  "say": [
+   "2 full squares.",
+   "4 half squares make 2.",
+   "2 plus 2 is 4."
+  ],
+  "answer": "There are 2 full and 4 half squares. The area is 4 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover each full square. A full square is all inside the triangle.", {"k": "grid", "x": [0, 7.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [2, 2]], "c": "b"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 7.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [2, 2]], "c": "b"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6.3, 0.3], [6.3, 1.3], [5.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 7.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [2, 2]], "c": "b"}, {"p": [[0, 0], [1.0, 0.0], [1.0, 1.0]], "c": "p"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 7.0], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [2, 2]], "c": "b"}, {"p": [[5, 0], [6, 0], [5, 1]], "c": "p"}, {"p": [[6, 0], [6, 1], [5, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Look for full squares. A full square is all inside the triangle. Put a dot in each one.", {"k": "own", "marks": [["path", "M42,108 L186,108 L114,36 Z", "r"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["path", "M42,108 L78,108 L78,72 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["path", "M42,108 L78,108 L78,72 Z", "p"], ["path", "M150,108 L186,108 L150,72 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["path", "M42,108 L78,108 L78,72 Z", "p"], ["path", "M150,108 L186,108 L150,72 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 6 + 4 + 2 = 12.",
+   "8 squares are half squares.",
+   "2 halves make 1 square. 8 ÷ 2 = 4.",
+   "So 12 + 4 = 16. The area is 16 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of an 8 by 4 rectangle.",
+  "say": [
+   "12 full squares.",
+   "8 half squares make 4.",
+   "12 plus 4 is 16."
+  ],
+  "answer": "There are 12 full and 8 half squares. The area is 16 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 6 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 11.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [4, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [10, 1], [9, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 11.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [4, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [9, 1]], "c": "p"}, {"p": [[10.3, 0.3], [10.3, 1.3], [9.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 11.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [4, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[0, 0], [1.0, 0.0], [1.0, 1.0]], "c": "p"}, {"p": [[9, 0], [10, 0], [9, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 11.0], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [4, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [9, 1]], "c": "p"}, {"p": [[10, 0], [10, 1], [9, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 6. Do the other rows.", {"k": "own", "marks": [["path", "M42,180 L330,180 L186,36 Z", "r"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["dot", 168.0, 162.0, "b"], ["dot", 204.0, 162.0, "b"], ["dot", 240.0, 162.0, "b"], ["dot", 276.0, 162.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["dot", 168.0, 162.0, "b"], ["dot", 204.0, 162.0, "b"], ["dot", 240.0, 162.0, "b"], ["dot", 276.0, 162.0, "b"], ["path", "M42,180 L78,180 L78,144 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["dot", 168.0, 162.0, "b"], ["dot", 204.0, 162.0, "b"], ["dot", 240.0, 162.0, "b"], ["dot", 276.0, 162.0, "b"], ["path", "M42,180 L78,180 L78,144 Z", "p"], ["path", "M294,180 L330,180 L294,144 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["dot", 168.0, 162.0, "b"], ["dot", 204.0, 162.0, "b"], ["dot", 240.0, 162.0, "b"], ["dot", 276.0, 162.0, "b"], ["path", "M42,180 L78,180 L78,144 Z", "p"], ["path", "M294,180 L330,180 L294,144 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the full squares, the half squares and the area.",
+  "steps": [
+   "Count the full squares in each row: 4 + 2 = 6.",
+   "6 squares are half squares.",
+   "2 halves make 1 square. 6 ÷ 2 = 3.",
+   "So 6 + 3 = 9. The area is 9 square cm."
+  ],
+  "why": "2 half squares cover the same space as 1 full square. Check: the triangle is half of a 6 by 3 rectangle.",
+  "say": [
+   "6 full squares.",
+   "6 half squares make 3.",
+   "6 plus 3 is 9."
+  ],
+  "answer": "There are 6 full and 6 half squares. The area is 9 square cm.",
+  "pic": {
+   "fp": "1xkxiwi",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the row with 4 full squares. Then cover the other full squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}]}],
+    ["Cut a paper square from corner to corner. It makes 2 half squares.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8.3, 0.3], [8.3, 1.3], [7.3, 1.3]], "c": "p"}]}],
+    ["Put a half square on each half square in the triangle. The first one is done.", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[0, 0], [1.0, 0.0], [1.0, 1.0]], "c": "p"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}]}],
+    ["Take the half squares off. Put 2 together. They make 1 full square. How many pairs?", {"k": "grid", "x": [0, 9.0], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [7, 1]], "c": "p"}, {"p": [[8, 0], [8, 1], [7, 1]], "c": "p"}], "arrows": []}]
+   ],
+   "see": [
+    ["Put a dot in each full square. This row has 4. Do the other rows.", {"k": "own", "marks": [["path", "M42,144 L258,144 L150,36 Z", "r"], ["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"]]}],
+    ["Find the squares cut from corner to corner. These are half squares. Trace each one.", {"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"]]}],
+    ["2 half squares make 1 full square. Join the half squares in pairs.", [{"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"], ["path", "M222,144 L258,144 L222,108 Z", "p"]]}, {"k": "grid", "x": [0, 8], "y": [0, 1], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [0, 1]], "c": "p"}, {"p": [[3, 0], [3, 1], [2, 1]], "c": "p"}, {"p": [[6, 0], [7, 0], [6, 1]], "c": "p"}, {"p": [[7, 0], [7, 1], [6, 1]], "c": "p"}], "arrows": [[3.5, 0.5, 5.5, 0.5]]}]],
+    ["So add the full squares and the pairs of half squares. Write the area.", [{"k": "own", "marks": [["dot", 96.0, 126.0, "b"], ["dot", 132.0, 126.0, "b"], ["dot", 168.0, 126.0, "b"], ["dot", 204.0, 126.0, "b"], ["path", "M42,144 L78,144 L78,108 Z", "p"], ["path", "M222,144 L258,144 L222,108 Z", "p"]]}, {"k": "eq", "rows": ["full squares + pairs = ? square cm"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: about how many square cm are in the triangle.",
+  "steps": [
+   "Count the full squares: 3 + 2 = 5.",
+   "5 squares are more than half inside. Count each one as 1.",
+   "5 squares are less than half inside. Leave them out.",
+   "So 5 + 5 = 10. The area is about 10 square cm."
+  ],
+  "why": "The big parts are a little less than 1 square. The small parts we leave out balance them.",
+  "say": [
+   "5 full squares.",
+   "5 are more than half inside.",
+   "5 plus 5 is 10."
+  ],
+  "answer": "The area is about 10 square cm.",
+  "pic": {
+   "fp": "a3cpnt",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the 3 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "g"}]}],
+    ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "y"}]}],
+    ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[0, 1], [1, 1], [1, 2], [0, 2]], "c": "r", "dash": true}]}]
+   ],
+   "see": [
+    ["Put a dot in each full square. The bottom row has 3. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}],
+    ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"]]}],
+    ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
+    ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
+    ["So count the full squares and the squares more than half inside. Write the total.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]
+   ]
+  },
+  "note": "Accept 9 to 11 square cm."
+ },
+ "youdo-7": {
+  "goal": "We find: about how many square cm are in the triangle.",
+  "steps": [
+   "Count the full squares: 4 + 3 + 1 = 8.",
+   "7 squares are more than half inside. Count each one as 1.",
+   "7 squares are less than half inside. Leave them out.",
+   "Many cut squares are not exactly half. We cannot count them exactly.",
+   "So 8 + 7 = 15. The area is about 15 square cm. It is an estimate because some parts are not halves."
+  ],
+  "why": "An estimate is close to the area. We count big parts as 1 and leave small parts out.",
+  "say": [
+   "8 full squares.",
+   "7 are more than half inside.",
+   "8 plus 7 is about 15."
+  ],
+  "answer": "The area is about 15 square cm. It is an estimate because some squares are cut into parts that are not halves.",
+  "pic": {
+   "fp": "1smib10",
+   "make": [
+    ["Cut 1 cm paper squares. Cover the 4 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 8.2], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [4, 5]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[7.0, 0], [8.0, 0], [8.0, 1], [7.0, 1]], "c": "g"}]}],
+    ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 8.2], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [4, 5]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "y"}, {"p": [[7.0, 0], [8.0, 0], [8.0, 1], [7.0, 1]], "c": "y"}]}],
+    ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 8.2], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [4, 5]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "y"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "r", "dash": true}]}]
+   ],
+   "see": [
+    ["Put a dot in each full square. The bottom row has 4. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 198.0, "b"], ["dot", 96.0, 198.0, "b"], ["dot", 132.0, 198.0, "b"], ["dot", 168.0, 198.0, "b"]]}],
+    ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 198.0, "b"], ["dot", 96.0, 198.0, "b"], ["dot", 132.0, 198.0, "b"], ["dot", 168.0, 198.0, "b"], ["path", "M42,180 L78,180 L78,144 L42,144 Z", "g"]]}],
+    ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 198.0, "b"], ["dot", 96.0, 198.0, "b"], ["dot", 132.0, 198.0, "b"], ["dot", 168.0, 198.0, "b"], ["path", "M42,180 L78,180 L78,144 L42,144 Z", "g"], ["x", 193, 151, 22, 22]]}],
+    ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 198.0, "b"], ["dot", 96.0, 198.0, "b"], ["dot", 132.0, 198.0, "b"], ["dot", 168.0, 198.0, "b"], ["path", "M42,180 L78,180 L78,144 L42,144 Z", "g"], ["x", 193, 151, 22, 22]]}],
+    ["So count the full squares and the squares more than half inside. Then say why it is an estimate.", [{"k": "own", "marks": [["dot", 60.0, 198.0, "b"], ["dot", 96.0, 198.0, "b"], ["dot", 132.0, 198.0, "b"], ["dot", 168.0, 198.0, "b"], ["path", "M42,180 L78,180 L78,144 L42,144 Z", "g"], ["x", 193, 151, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]
+   ]
+  },
+  "note": "Accept an answer near 15, such as 14 to 16 square cm."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Eman right?",
+  "steps": [
+   "Draw a rectangle around the triangle. It is 6 by 5.",
+   "6 × 5 = 30. The rectangle is 30 square cm.",
+   "The triangle is half of the rectangle.",
+   "So 30 ÷ 2 = 15. Yes, Eman is right."
+  ],
+  "why": "The 2 side pieces fill the triangle. The triangle and the side pieces have the same area.",
+  "say": [
+   "6 times 5 is 30.",
+   "Half of 30 is 15.",
+   "Yes, Eman is right."
+  ],
+  "answer": "Yes. The triangle is half of a 6 by 5 rectangle, and half of 30 is 15 square cm.",
+  "pic": {
+   "fp": "b6l96c",
+   "make": [
+    ["Cut a paper rectangle, 6 cm by 5 cm. Draw the triangle in it.", {"k": "grid", "x": [0, 6], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 5], [0, 5]], "c": "w"}, {"p": [[0, 0], [6, 0], [3, 5]], "c": "b"}], "arrows": [[0, 0, 6, 0, "6 cm"], [0, 0, 0, 5, "5 cm"]]}],
+    ["Cut on the 2 slanted lines. Now you have the triangle and 2 side pieces.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 5]], "c": "b"}, {"p": [[7, 0], [7, 5], [10, 5]], "c": "o"}, {"p": [[13.5, 0], [13.5, 5], [10.5, 5]], "c": "g"}]}],
+    ["Turn the side pieces around. Put them on the triangle. Do they cover all of it?", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [3, 5]], "c": "b"}, {"p": [[8, 0], [11, 0], [11, 5]], "c": "o"}, {"p": [[11, 0], [14, 0], [11, 5]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Draw a rectangle around the triangle. It is 6 squares long and 5 squares high.", {"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"], ["t", 150, 234.0, "6", "r"], ["t", 24.0, 126.0, "5", "r"]]}],
+    ["Find the area of the rectangle: 6 × 5 = ?", [{"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"], ["t", 150, 234.0, "6", "r"], ["t", 24.0, 126.0, "5", "r"]]}, {"k": "eq", "rows": ["6 × 5 = ?"]}]],
+    ["6 × 5 = 30. The rectangle is 30 square cm.", [{"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"], ["t", 150, 234.0, "6", "r"], ["t", 24.0, 126.0, "5", "r"]]}, {"k": "eq", "rows": ["6 × 5 = 30"]}]],
+    ["Draw a line down the middle. Each slanted side cuts a small rectangle in half.", {"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"], ["line", 150, 216, 150, 36, "b"]]}],
+    ["The triangle is half of the big rectangle. Think: what is half of 30?", [{"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"], ["line", 150, 216, 150, 36, "b"]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 30 square cm", "n": [2, 15, "?", "b"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
+    ["So compare half of 30 with 15, Eman's number. Circle Yes or No. Write why.", [{"k": "own", "marks": [["path", "M42,216 L258,216 L258,36 L42,36 Z", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a triangle with an area of 8 square cm.",
+  "steps": [
+   "The triangle is half of a rectangle.",
+   "The rectangle must be 8 + 8 = 16 square cm.",
+   "4 × 4 = 16. Draw a 4 by 4 square.",
+   "So draw a line from corner to corner. 16 ÷ 2 = 8. Each triangle is 8 square cm."
+  ],
+  "why": "A line from corner to corner cuts a rectangle into 2 equal triangles.",
+  "say": [
+   "2 times 8 is 16.",
+   "4 times 4 is 16.",
+   "Half of 16 is 8."
+  ],
+  "answer": "For example: a triangle with a square corner and 2 sides of 4 cm.",
+  "pic": {
+   "fp": "7foy9e",
+   "make": [
+    ["Practice first. Cut a rectangle from 1 cm grid paper, 3 by 2. 3 × 2 = ?", [{"k": "grid", "x": [0, 3], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "c": "w"}]}, {"k": "eq", "rows": ["3 × 2 = ?"]}]],
+    ["3 × 2 = 6 squares. Cut from corner to corner. What is half of 6?", [{"k": "grid", "x": [0, 3], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [0, 2]], "c": "o"}, {"p": [[3, 0], [3, 2], [0, 2]], "c": "b"}]}, {"k": "eq", "rows": ["half of 6 = ?"]}]],
+    ["Half of 6 is 3. Each triangle is 3 square cm.", [{"k": "grid", "x": [0, 3], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [0, 2]], "c": "o"}, {"p": [[3, 0], [3, 2], [0, 2]], "c": "b"}]}, {"k": "eq", "rows": ["half of 6 = 3"]}]],
+    ["Now we need 8 tiles for each of the 2 triangles. 8 + 8 = ?", {"k": "arr", "r": 1, "c": 16, "cuts": [8], "as": "cube", "top": "? tiles"}],
+    ["8 + 8 = 16. The rectangle needs 16 tiles.", {"k": "arr", "r": 1, "c": 16, "cuts": [8], "as": "cube", "top": "16 tiles"}],
+    ["Take the 16 tiles. Start a rectangle.", [{"k": "arr", "r": 2, "c": 2, "as": "cube"}, {"k": "arr", "r": 1, "c": 12, "as": "cube", "top": "12 tiles left"}]],
+    ["Use all 16 tiles. How long and how high is your rectangle? Draw it and cut it in half.", [{"k": "arr", "r": 2, "c": 3, "as": "cube", "top": "?", "side": "?"}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "top": "10 tiles left"}]]
+   ],
+   "see": [
+    ["You will draw on this grid. A triangle is half of its rectangle. 8 + 8 = ?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "w"]], "top": "?", "under": [[0, 0, "triangle"]]}]}]],
+    ["8 + 8 = 16. The rectangle must be 16 square cm.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "w"]], "top": "rectangle: 16 square cm", "under": [[0, 0, "triangle"]]}]}]],
+    ["Find 2 numbers that multiply to make 16. These are the sides of a rectangle.", {"k": "eq", "rows": ["1 × 16 = 16", "2 × ? = 16", "4 × ? = 16"]}],
+    ["Learn to draw with a small rectangle, 3 by 2. It has 6 squares. Use a light line.", {"k": "own", "marks": [["path", "M42,216 L150,216 L150,144 L42,144 Z", "b"], ["t", 96.0, 234.0, "3", "r"], ["t", 24.0, 180, "2", "r"]]}],
+    ["Draw a line from corner to corner. The triangle is half of 6. How many square cm?", [{"k": "own", "marks": [["path", "M42,216 L150,216 L150,144 L42,144 Z", "b"], ["t", 96.0, 234.0, "3", "r"], ["t", 24.0, 180, "2", "r"], ["path", "M42,216 L150,216 L42,144 Z", "r"]]}, {"k": "eq", "rows": ["half of 6 = ?"]}]],
+    ["Half of 6 is 3. This triangle is 3 square cm, not 8.", [{"k": "own", "marks": [["path", "M42,216 L150,216 L150,144 L42,144 Z", "b"], ["t", 96.0, 234.0, "3", "r"], ["t", 24.0, 180, "2", "r"], ["path", "M42,216 L150,216 L42,144 Z", "r"]]}, {"k": "eq", "rows": ["half of 6 = 3"]}]],
+    ["So draw your own rectangle of 16 squares. Then draw the line from corner to corner.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["? × ? = 16"]}]]
+   ]
+  },
+  "note": "Many answers. Base × height must be 16, such as 4 and 4, or 8 and 2. The triangle does not need a square corner."
+ },
+ "youdo-5": {
+  "goal": "We find: all the triangles with an area of 8 square cm.",
+  "steps": [
+   "A is half of 4 by 4. 16 ÷ 2 = 8. Yes.",
+   "B is half of 8 by 4. 32 ÷ 2 = 16. No.",
+   "C is half of 4 by 4. 16 ÷ 2 = 8. Yes.",
+   "So circle A and C."
+  ],
+  "why": "Triangles can point different ways and still have the same area.",
+  "say": [
+   "A is 8 square centimeters.",
+   "B is 16 square centimeters.",
+   "C is 8 square centimeters."
+  ],
+  "answer": "A and C have an area of 8 square cm. B is 16 square cm.",
+  "pic": {
+   "fp": "w8oxuw",
+   "make": [
+    ["Cut a square from 1 cm grid paper, 4 by 4. Cut it from corner to corner.", {"k": "grid", "x": [0, 10], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "p"}, {"p": [[5, 0.7], [5, 4.7], [1, 4.7]], "c": "p"}]}],
+    ["Each piece is half of the square. How many square cm is half of 4 × 4?", [{"k": "grid", "x": [0, 10], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [0, 4]], "c": "p"}]}, {"k": "eq", "rows": ["4 × 4 ÷ 2 = ?"]}]],
+    ["Put a piece on A. Turn a piece around and put it on C. Do they fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 4]], "t": "A", "c": "o"}, {"p": [[0, 4], [4, 0], [4, 4]], "t": "C", "c": "b"}, {"p": [[0, 0], [4, 0], [0, 4]], "t": "piece", "c": "p"}, {"p": [[0, 0], [4, 0], [0, 4]], "t": "piece", "c": "p"}]}],
+    ["Now try to cover B. How many pieces do you need?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [4, 4]], "t": "B", "c": "g"}, {"p": [[0, 0], [4, 0], [0, 4]], "t": "piece", "c": "p"}, {"p": [[0, 0], [4, 0], [4, 4]], "t": "piece", "c": "p"}]}]
+   ],
+   "see": [
+    ["Look at A. Draw a rectangle around it: 4 by 4. A is half of it.", {"k": "own", "marks": [["path", "M10,150 L154,150 L154,6 L10,6 Z", "r"]], "crop": [-4, -4, 816, 240]}],
+    ["Look at B. Draw a rectangle around it: 8 by 4. B is half of it.", {"k": "own", "marks": [["path", "M242,150 L530,150 L530,6 L242,6 Z", "r"]], "crop": [-4, -4, 816, 240]}],
+    ["Look at C. Draw a rectangle around it: 4 by 4. C is half of it.", {"k": "own", "marks": [["path", "M618,150 L762,150 L762,6 L618,6 Z", "r"]], "crop": [-4, -4, 816, 240]}],
+    ["Find each area. Multiply the 2 sides of the rectangle. Then halve.", [{"k": "own", "marks": [["path", "M10,150 L154,150 L154,6 L10,6 Z", "r"], ["path", "M242,150 L530,150 L530,6 L242,6 Z", "r"], ["path", "M618,150 L762,150 L762,6 L618,6 Z", "r"]], "crop": [-4, -4, 816, 240]}, {"k": "eq", "rows": ["A: 4 × 4 ÷ 2 = ?", "B: 8 × 4 ÷ 2 = ?", "C: 4 × 4 ÷ 2 = ?"]}]],
+    ["So look for every area of 8 square cm. Circle those triangles.", [{"k": "own", "marks": [], "crop": [-4, -4, 816, 240]}, {"k": "cards", "items": [["A", "? square cm"], ["B", "? square cm"], ["C", "? square cm"]]}]]
    ]
   }
  }

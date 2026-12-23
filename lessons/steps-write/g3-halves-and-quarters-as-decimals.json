@@ -85,7 +85,23 @@
    "50 and 25 is 75.",
    "3/4 is 0.75."
   ],
-  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75."
+  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75.",
+  "pic": {
+   "fp": "vjtbu2",
+   "make": [
+    ["Take a hundred square. Color 1 half. This is 50 small squares: 50/100.", {"k": "sq100", "n": [50], "names": ["1 half"]}],
+    ["Color 1 fourth more. This is 25 small squares: 25/100.", {"k": "sq100", "n": [50], "names": ["1 half + 1 fourth"], "n2": 25}],
+    ["Now 3 fourths have color. How many small squares have color?", {"k": "sq100", "n": [50], "names": ["? hundredths"], "n2": 25}]
+   ],
+   "see": [
+    ["Look at the hundred square. Blue is 1 half: 50/100. Yellow is 1 fourth: 25/100.", {"k": "own", "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Look at the full columns first. How many full columns have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 89, "?", "r", 30]], "crop": [-4, -4, 270, 186]}],
+    ["7 full columns have color. Each column has 10 squares. 7 × 10 = ?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "? squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["7 × 10 = 70. The full columns have 70 squares.", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "70 squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Now look at the last yellow column. It is not full. How many squares have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "70 squares", "r", 22], ["path", "M123 4H140V89H123Z", "g"], ["t", 222, 116, "? squares", "g", 22]], "crop": [-4, -4, 270, 186]}],
+    ["So add 70 and 5. Write the hundredths. Then write the decimal for 3/4.", {"k": "own", "marks": [["t", 222, 40, "70 + 5", "r", 22], ["t", 222, 92, "?/100", "r", 26], ["t", 222, 146, "3/4 = ?", "r", 26]], "crop": [-4, -4, 270, 186]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the decimal at each arrow, A, B and C.",
@@ -102,7 +118,25 @@
    "Then 0.75."
   ],
   "answer": "A = 0.25, B = 0.5 and C = 0.75.",
-  "note": "The arrows are only in the picture; their places are taken from the guide and key."
+  "note": "The arrows are only in the picture; their places are taken from the guide and key.",
+  "pic": {
+   "fp": "1vqlulr",
+   "make": [
+    ["Take a paper strip. It is 1 whole. It goes from 0 to 1.", {"k": "bar", "rows": [{"parts": [[1, "1 whole", "y"]]}]}],
+    ["Fold it in half. Open it. Write B on the fold.", {"k": "bar", "rows": [{"n": [2, 1, "1/2", "y"], "under": [[0, 0, "from 0 to B"]]}]}],
+    ["Fold it in half two times. Now there are 4 equal parts. Each part is 1/4.", {"k": "bar", "rows": [{"n": [2, 2, "1/2", "y"]}, {"n": [4, 1, "1/4", "y"]}]}],
+    ["Put the strip under the number line. The folds are at A, B and C.", {"k": "own", "marks": [["path", "M34 150H177V208H34Z", "o"], ["path", "M177 150H320V208H177Z", "o"], ["path", "M320 150H463V208H320Z", "o"], ["path", "M463 150H606V208H463Z", "o"], ["t", 105.5, 179, "1/4", "n", 22], ["t", 248.5, 179, "1/4", "n", 22], ["t", 391.5, 179, "1/4", "n", 22], ["t", 534.5, 179, "1/4", "n", 22]], "crop": [0, 0, 640, 216]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 0 to 1. Look at arrows A, B and C.", {"k": "own", "crop": [0, 0, 640, 190]}],
+    ["Count the jumps from 0 to 1. How many equal parts are there?", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["path", "M320.0 93Q348.6 128 377.2 93", "o"], ["path", "M377.2 93Q405.8 128 434.4 93", "o"], ["path", "M434.4 93Q463.0 128 491.6 93", "o"], ["path", "M491.6 93Q520.2 128 548.8 93", "o"], ["path", "M548.8 93Q577.4 128 606.0 93", "o"]], "crop": [0, 0, 640, 190]}],
+    ["There are 10 equal parts. Each part is 1 tenth: 0.1.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["t", 91.2, 134, "0.1", "o", 26]], "crop": [0, 0, 640, 190]}],
+    ["Look at B. It is halfway from 0 to 1. Count the tenths to B.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["t", 320.0, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}],
+    ["Look at A. It is halfway from 0.2 to 0.3. This is halfway from 20 to 30 hundredths.", {"k": "own", "marks": [["t", 124.4, 130, "0.20", "b", 24], ["t", 229.6, 130, "0.30", "b", 24], ["t", 177, 164, "?", "r", 32], ["line", 177, 86, 177, 144, "r"]], "crop": [0, 0, 640, 190]}],
+    ["Look at C. It is halfway from 0.7 to 0.8. This is halfway from 70 to 80 hundredths.", {"k": "own", "marks": [["t", 410.4, 130, "0.70", "b", 24], ["t", 515.6, 130, "0.80", "b", 24], ["t", 463, 164, "?", "r", 32], ["line", 463, 86, 463, 146, "r"]], "crop": [0, 0, 640, 190]}],
+    ["So write the decimals for A, B and C.", {"k": "own", "marks": [["t", 177, 134, "?", "r", 32], ["t", 320, 134, "?", "r", 32], ["t", 463, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We decide: is Jaber right that 1/4 = 0.4?",

@@ -387,5 +387,36 @@
    "QR 2 and 35 dh."
   ],
   "answer": "The missing amount is QR 2 and 35 dh."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing part of QR 8 and 50 dh.",
+  "steps": [
+   "The whole is QR 8 and 50 dh. One part is QR 5 and 20 dh.",
+   "Take the riyals from the riyals: 8 − 5.",
+   "Take the dirhams from the dirhams: 50 − 20.",
+   "So 8 − 5 = 3 and 50 − 20 = 30. The missing part is QR 3 and 30 dh."
+  ],
+  "why": "The whole take away one part gives the other part.",
+  "say": [
+   "Whole take away part.",
+   "Riyals from riyals.",
+   "Dirhams from dirhams."
+  ],
+  "answer": "The missing part is QR 3 and 30 dh.",
+  "pic": {
+   "fp": "rk0kt0",
+   "make": [
+    ["Make QR 8 and 50 dh with play money. Use 5 coins of 10 dh.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": []}]]}],
+    ["The part we know is QR 5 and 20 dh. Take away 20 dh first.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4]}]]}],
+    ["Now take away QR 5. Which note is it? Count the money that is left.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4]}]]}]
+   ],
+   "see": [
+    ["Look at the top bar. The whole is QR 8 and 50 dh.", {"k": "own", "marks": [["path", "M6 6H482V60H6Z", "r"]]}],
+    ["One part is QR 5 and 20 dh. The other part is missing.", {"k": "own", "marks": [["path", "M342 64H482V118H342Z", "r"]]}],
+    ["Look at the riyals. The whole is 8. One part is 5.", [{"k": "own", "h": 120, "marks": [["path", "M6 6H482V60H6Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Riyals", "top": "8", "parts": [[5, "5", "g"], [3, "?", "y"]]}]}]],
+    ["Look at the dirhams. The whole is 50. One part is 20.", [{"k": "own", "h": 120, "marks": [["path", "M6 6H482V60H6Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Dirhams", "top": "50", "parts": [[20, "20", "g"], [30, "?", "y"]]}]}]],
+    ["So find 8 − 5 riyals and 50 − 20 dirhams. Write the missing part.", [{"k": "own"}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  }
  }
 }

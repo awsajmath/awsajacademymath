@@ -233,7 +233,22 @@
    "I jump forward 1.",
    "Jaber's number is 7."
   ],
-  "answer": "Jaber's number is 7."
+  "answer": "Jaber's number is 7.",
+  "pic": {
+   "fp": "1akobn4",
+   "make": [
+    ["Put 6 counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["6 is 1 less. Put 1 more for Jaber's number.", {"k": "gk", "p": [["tf", 6, 1]]}],
+    ["Check: take 1 away. Is it 6?", {"k": "gk", "p": [["tf", 6, 1, {"x": 1}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the number line.", {"k": "own", "crop": [0, 40, 384, 92]}],
+    ["Point to 6. It is 1 less than Jaber's number.", {"k": "own", "crop": [0, 40, 384, 92]}],
+    ["Jump forward 1.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M230 54 Q243.0 14 256 54 M245 49 L256 54 L255 42", "r"], ["t", 243.0, 20, "1 more", "r", 18]]}],
+    ["Check: jump back 1. You land on 6.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M256 54 Q243.0 14 230 54 M241 49 L230 54 L231 42", "r"], ["t", 243.0, 20, "1 less", "r", 18]]}],
+    ["So write Jaber's number in the box.", {"k": "gk", "p": [["eq", "[?] − 1 = 6", 48]]}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: how many candies Bilal has.",
@@ -313,5 +328,77 @@
    "9 is the biggest."
   ],
   "answer": "9 is the biggest. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 39.",
+  "steps": [
+   "Say 37, 38, 39.",
+   "39 is 3 tens and 9 ones.",
+   "1 more one makes a new ten. Now there are 4 tens.",
+   "So the next number is 40."
+  ],
+  "why": "10 ones make 1 new ten.",
+  "say": [
+   "37, 38, 39 ...",
+   "1 more makes a new ten.",
+   "The next number is 40."
+  ],
+  "answer": "The next number is 40.",
+  "pic": {
+   "fp": "1304evc",
+   "see": [
+    ["Point to 37, 38, 39. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["39 is 3 tens and 9 ones. Add 1 more.", {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1], "lab": "?"}]]}],
+    ["So say the number after 39. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count backwards.",
+  "steps": [
+   "Say 8, 7, 6.",
+   "Each number is 1 less.",
+   "The next number is 1 less than 6.",
+   "So the next number is 5."
+  ],
+  "why": "Counting backwards means 1 less each time.",
+  "say": [
+   "8, 7, 6 ...",
+   "1 less than 6.",
+   "The next number is 5."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "j0e166",
+   "see": [
+    ["Point to 8, 7, 6. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["Start at 8. Jump back 1 each time.", {"k": "own", "crop": [0, -50, 256, 116], "marks": [["fill", 196.0, 8.0, 50, 50, "w"], ["t", 221, 33, "?", "b", 26], ["path", "M39 0 Q66.0 -40 93 0 M82 -5 L93 0 L92 -12", "r"], ["t", 66.0, -34, "1 less", "r", 16], ["path", "M101 0 Q128.0 -40 155 0 M144 -5 L155 0 L154 -12", "r"], ["t", 128.0, -34, "1 less", "r", 16], ["path", "M163 0 Q190.0 -40 217 0 M206 -5 L217 0 L216 -12", "r"], ["t", 190.0, -34, "1 less", "r", 16]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the row with fewer counters.",
+  "steps": [
+   "Match each red counter with a blue counter.",
+   "2 red counters have no partner.",
+   "The red row has more counters.",
+   "So circle the blue row. It has fewer: 3."
+  ],
+  "why": "Fewer means not as many.",
+  "say": [
+   "Match 1 to 1.",
+   "The red row has 5.",
+   "The blue row has fewer: 3."
+  ],
+  "answer": "The bottom row has fewer counters. It has 3.",
+  "pic": {
+   "fp": "hnjhgk",
+   "see": [
+    ["Match 1 red counter with 1 blue counter.", {"k": "own", "marks": [["line", 22, 40, 22, 52, "g"], ["line", 62, 40, 62, 52, "g"], ["line", 102, 40, 102, 52, "g"]]}],
+    ["Look at the red counters with no partner.", {"k": "own", "marks": [["line", 22, 40, 22, 52, "g"], ["line", 62, 40, 62, 52, "g"], ["line", 102, 40, 102, 52, "g"], ["ring", 123, 3, 78, 38]]}],
+    ["So circle the row with fewer counters.", {"k": "own"}]
+   ]
+  }
  }
 }

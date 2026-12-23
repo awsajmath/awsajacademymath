@@ -117,7 +117,21 @@
    "3 + 3 + 3 = 9.",
    "Ebtisam is not right."
   ],
-  "answer": "Ebtisam is not right: three fourths of 12 is 9, not 3."
+  "answer": "Ebtisam is not right: three fourths of 12 is 9, not 3.",
+  "pic": {
+   "fp": "qysdqk",
+   "make": [
+    ["Take 12 counters and 4 cups.", {"k": "grp", "n": 4, "each": 0, "left": 12}],
+    ["Share the counters: 1 in each cup, again and again.", {"k": "grp", "n": 4, "each": 2, "left": 4}],
+    ["All 12 are shared. Take 3 cups. Count them.", {"k": "grp", "n": 4, "each": 3, "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Read what Ebtisam says. Look at the 12 counters.", {"k": "own"}],
+    ["The 4 plates are equal. 1 plate is one fourth. Count it.", {"k": "own", "marks": [["ring", 3, 3, 110, 110]]}],
+    ["Three fourths is 3 plates. Count the counters on 3 plates.", {"k": "own", "marks": [["path", "M3 3H357V113H3Z", "b"]]}],
+    ["So is it 3? Circle Yes or No.", [{"k": "own", "marks": [["path", "M3 3H357V113H3Z", "b"]], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the number in each part and three fourths of 20.",
@@ -252,25 +266,52 @@
    "One half of 12 is 6.",
    "9 is greater."
   ],
-  "answer": "Three fourths of 12 is greater, because 9 is greater than 6."
+  "answer": "Three fourths of 12 is greater, because 9 is greater than 6.",
+  "pic": {
+   "fp": "gaame7",
+   "make": [
+    ["Share 12 counters into 4 cups. Take 3 cups: three fourths.", {"k": "grp", "n": 4, "each": 3, "ring": [0, 1, 2]}],
+    ["Share 12 counters into 2 cups. Take 1 cup: one half.", {"k": "grp", "n": 2, "each": 6, "ring": [0]}],
+    ["Put the counters you took in 2 rows. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11, "lab": "three fourths"}], ["cu", [[6, "r"]], {"per": 11, "lab": "one half"}]]]}]
+   ],
+   "see": [
+    ["The whole bar is 12. It has 4 equal parts of 3.", {"k": "own", "crop": [0, -18, 352, 136]}],
+    ["Three fourths is 3 of the 4 parts. Draw a line under them.", {"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24]], "crop": [0, -18, 352, 222]}],
+    ["One half is 2 of the 4 parts. Draw a line under them.", {"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24], ["line", 8, 176, 174, 176, "g"], ["t", 216, 176, "1/2", "g", 24]], "crop": [0, -18, 352, 222]}],
+    ["So circle the one that is greater.", [{"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24], ["line", 8, 176, 174, 176, "g"], ["t", 216, 176, "1/2", "g", 24]], "crop": [0, -18, 352, 222], "h": 240}, {"k": "cards", "items": ["3/4 of 12", "1/2 of 12"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: three fourths of 40, and explain how.",
   "steps": [
    "One fourth of 40 is 10.",
-   "Three fourths is 3 groups of 10.",
-   "Add: 10 + 10 + 10 = 30.",
-   "Or take one fourth from the whole: 40 − 10 = 30.",
-   "So three fourths of 40 is 30."
+   "Three fourths is 3 parts of 10.",
+   "Add the 3 parts.",
+   "So 10 + 10 + 10 = 30. Three fourths of 40 is 30."
   ],
-  "why": "Each fourth of 40 is 10, and 3 groups of 10 make 30.",
+  "why": "Each fourth of 40 is 10. We can also take 1 fourth away: 40 − 10 = 30.",
   "say": [
    "One fourth of 40 is 10.",
-   "Three fourths is 3 groups.",
-   "10 + 10 + 10 = 30.",
-   "Or 40 − 10 = 30."
+   "Three fourths is 3 parts.",
+   "10 + 10 + 10 = 30."
   ],
-  "answer": "Three fourths of 40 is 30, because 10 + 10 + 10 = 30 (or 40 − 10 = 30)."
+  "answer": "Three fourths of 40 is 30, because 10 + 10 + 10 = 30 (or 40 − 10 = 30).",
+  "pic": {
+   "fp": "x9k018",
+   "make": [
+    ["Take 4 rods. Each rod is 10. This is 40.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Put 1 rod in each fourth.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], {"gap": 50}]]}],
+    ["Push 3 rods together. This is three fourths. Count them in tens.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], {"gap": 70}]]}]
+   ],
+   "see": [
+    ["The whole bar is 40. One fourth is 10.", {"k": "own", "marks": [["ring", 9, 52, 89, 56]], "crop": [0, -18, 392, 140]}],
+    ["All 4 parts are equal. Write 10 in each part.", {"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30]], "crop": [0, -18, 392, 140]}],
+    ["Three fourths is 3 parts. Draw a line around them.", {"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140]}],
+    ["Jump 10 for each of the 3 parts.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "lab": [0, 40], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]], "ask": [30]}]],
+    ["So write three fourths of 40. Say how you know.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "eq", "rows": ["10 + 10 + 10 = ?", "3/4 of 40 = ?"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: how many dates Sara eats, and how many are left.",
@@ -366,5 +407,28 @@
    "45 + 10 = 55."
   ],
   "answer": "45 + 10 = 55."
+ },
+ "pre-2": {
+  "goal": "We decide: are the 4 groups equal?",
+  "steps": [
+   "Count each plate: 3, 3, 2, 4.",
+   "The numbers are not all the same.",
+   "So no, the groups are not equal."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 3, 2 and 4.",
+   "They are not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "No, the 4 groups are not equal.",
+  "pic": {
+   "fp": "10syzr",
+   "see": [
+    ["Look at the 4 plates. Count each plate.", {"k": "own"}],
+    ["Write the number under each plate.", {"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154]}],
+    ["So are all 4 numbers the same? Circle.", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

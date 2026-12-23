@@ -49,7 +49,26 @@
    "3 and 6.",
    "3 pairs, 6 factors."
   ],
-  "answer": "18 has 3 factor pairs and 6 factors."
+  "answer": "18 has 3 factor pairs and 6 factors.",
+  "pic": {
+   "fp": "6jnkym",
+   "make": [
+    ["Take 18 counters. Put them in 1 row of 18.", {"k": "arr", "r": 1, "c": 18, "as": "dot"}],
+    ["Make 2 equal rows with the 18 counters. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "?"}],
+    ["There are 9 in each row. 2 and 9 are factors of 18.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "9"}],
+    ["Now make 3 equal rows. How many are in each row?", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "?"}],
+    ["There are 6 in each row. 3 and 6 are factors of 18.", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "6"}],
+    ["Try 4 equal groups. How many counters are left over?", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}],
+    ["2 counters are left over. 4 is not a factor of 18.", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}]
+   ],
+   "see": [
+    ["Look at the biggest arc. It joins 1 and 18. 1 × 18 = ?", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = ?"]}]],
+    ["1 × 18 = 18. 1 and 18 are a factor pair.", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = 18"]}]],
+    ["The next arc joins 2 and 9. 2 rows of 9 make 18.", [{"k": "own", "marks": [["ring", 81, 137, 38, 36], ["ring", 273, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "side": "2", "top": "9"}]],
+    ["The smallest arc joins 3 and 6. 3 rows of 6 make 18.", [{"k": "own", "marks": [["ring", 145, 137, 38, 36], ["ring", 209, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 3, "c": 6, "as": "sq", "side": "3", "top": "6"}]],
+    ["So count the arcs. This is the number of factor pairs. Then count the numbers under the arcs.", [{"k": "own"}, {"k": "eq", "rows": ["Factor pairs: ?", "Factors: ?"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the factor pairs of 10.",

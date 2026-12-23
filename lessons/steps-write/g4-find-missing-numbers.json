@@ -320,77 +320,9 @@
   "pic": {
    "fp": "196d7kc",
    "see": [
-    [
-     "Draw the fact as a bar. The parts are 80 and 40. The whole is 120.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          80,
-          "80",
-          "o"
-         ],
-         [
-          40,
-          "40",
-          "g"
-         ]
-        ],
-        "top": "120"
-       }
-      ]
-     }
-    ],
-    [
-     "Take the part 80 away from 120. Cross it out.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          80,
-          "80",
-          "o",
-          "x"
-         ],
-         [
-          40,
-          "",
-          "g"
-         ]
-        ],
-        "top": "120"
-       }
-      ]
-     }
-    ],
-    [
-     "So write the part that is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          80,
-          "80",
-          "o",
-          "x"
-         ],
-         [
-          40,
-          "?",
-          "g"
-         ]
-        ],
-        "top": "120"
-       }
-      ]
-     }
-    ]
+    ["Draw the fact as a bar. The parts are 80 and 40. The whole is 120.", {"k": "bar", "rows": [{"parts": [[80, "80", "o"], [40, "40", "g"]], "top": "120"}]}],
+    ["Take the part 80 away from 120. Cross it out.", {"k": "bar", "rows": [{"parts": [[80, "80", "o", "x"], [40, "", "g"]], "top": "120"}]}],
+    ["So write the part that is left.", {"k": "bar", "rows": [{"parts": [[80, "80", "o", "x"], [40, "?", "g"]], "top": "120"}]}]
    ]
   }
  },
@@ -413,173 +345,102 @@
   "pic": {
    "fp": "1skuqcl",
    "make": [
-    [
-     "Try small numbers first. Put 8 cubes. Take away 3. Count what is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         1,
-         "",
-         "b"
-        ],
-        "gone": 3,
-        "lab": "8 − 3"
-       }
-      ]
-     }
-    ],
-    [
-     "Now start with 1 less: 7 cubes. Take away 1 more: 4. Compare what is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         1,
-         "",
-         "b"
-        ],
-        "gone": 3,
-        "lab": "8 − 3"
-       },
-       {
-        "n": [
-         7,
-         1,
-         "",
-         "b"
-        ],
-        "gone": 4,
-        "lab": "7 − 4"
-       }
-      ]
-     }
-    ],
-    [
-     "Now start with 1 more: 9 cubes. Take away 1 more: 4. Compare with 8 − 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         1,
-         "",
-         "b"
-        ],
-        "gone": 3,
-        "lab": "8 − 3"
-       },
-       {
-        "n": [
-         9,
-         1,
-         "",
-         "b"
-        ],
-        "gone": 4,
-        "lab": "9 − 4"
-       }
-      ]
-     }
-    ]
+    ["Try small numbers first. Put 8 cubes. Take away 3. Count what is left.", {"k": "bar", "rows": [{"n": [8, 1, "", "b"], "gone": 3, "lab": "8 − 3"}]}],
+    ["Now start with 1 less: 7 cubes. Take away 1 more: 4. Compare what is left.", {"k": "bar", "rows": [{"n": [8, 1, "", "b"], "gone": 3, "lab": "8 − 3"}, {"n": [7, 1, "", "b"], "gone": 4, "lab": "7 − 4"}]}],
+    ["Now start with 1 more: 9 cubes. Take away 1 more: 4. Compare with 8 − 3.", {"k": "bar", "rows": [{"n": [8, 1, "", "b"], "gone": 3, "lab": "8 − 3"}, {"n": [9, 1, "", "b"], "gone": 4, "lab": "9 − 4"}]}]
    ],
    "see": [
-    [
-     "Compare the 2 sides. What happens to each number?",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "start",
-       "take away"
-      ],
-      "rows": [
-       [
-        "left side",
-        "5,238",
-        "199"
-       ],
-       [
-        "right side",
-        "5,237",
-        "200"
-       ],
-       [
-        "change",
-        "1 less",
-        "1 more"
-       ]
-      ],
-      "first": true,
-      "hr": [
-       2
-      ]
-     }
-    ],
-    [
-     "Mark what is left on the left side: 5,238 − 199 = 5,039.",
-     {
-      "k": "line",
-      "lo": 5035,
-      "hi": 5041,
-      "step": 1,
-      "pts": [
-       [
-        5039,
-        "left side"
-       ]
-      ]
-     }
-    ],
-    [
-     "The right side starts with 1 less. Jump back 1.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        5039,
-        5038,
-        "1 less",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "The right side also takes away 1 more. Jump back 1 again.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        5039,
-        5038,
-        "1 less",
-        "b"
-       ],
-       [
-        5038,
-        5037,
-        "1 more",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So look: do both sides land on the same number? Circle True or False.",
-     {
-      "+": 1,
-      "ring": [
-       5037,
-       5039
-      ]
-     }
-    ]
+    ["Compare the 2 sides. What happens to each number?", {"k": "tab", "head": ["", "start", "take away"], "rows": [["left side", "5,238", "199"], ["right side", "5,237", "200"], ["change", "1 less", "1 more"]], "first": true, "hr": [2]}],
+    ["Mark what is left on the left side: 5,238 − 199 = 5,039.", {"k": "line", "lo": 5035, "hi": 5041, "step": 1, "pts": [[5039, "left side"]]}],
+    ["The right side starts with 1 less. Jump back 1.", {"+": 1, "jumps": [[5039, 5038, "1 less", "b"]]}],
+    ["The right side also takes away 1 more. Jump back 1 again.", {"+": 1, "jumps": [[5039, 5038, "1 less", "b"], [5038, 5037, "1 more", "b"]]}],
+    ["So look: do both sides land on the same number? Circle True or False.", {"+": 1, "ring": [5037, 5039]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the other part.",
+  "steps": [
+   "The whole is 50. One part is 30.",
+   "Take the part away from the whole.",
+   "So 50 − 30 = 20. The other part is 20."
+  ],
+  "why": "Whole − part = the other part.",
+  "say": [
+   "The whole is 50.",
+   "One part is 30.",
+   "The other part is 20."
+  ],
+  "answer": "The other part is 20.",
+  "pic": {
+   "fp": "b4lrf0",
+   "see": [
+    ["Look at the bar. The whole is 50. One part is 30. The other part is missing.", {"k": "own", "marks": []}],
+    ["Start at 30. Jump in tens to 50. How long are the jumps together?", [{"k": "own", "marks": [["ring", 155, 43, 156, 50]], "crop": [-6, -4, 328, 106], "h": 130}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[30, 40, "+ 10"], [40, 50, "+ 10"]], "lab": [0, 30, 50], "ask": []}]],
+    ["So take the part away from the whole. Write the other part.", [{"k": "own", "marks": [], "crop": [-6, -4, 328, 106], "h": 130}, {"k": "eq", "rows": ["50 − 30 = ?"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the 3 missing numbers.",
+  "steps": [
+   "The whole is 5,587. The parts are 2,431 and 3,156.",
+   "Box 1 is the other part: 3,156 + 2,431 = 5,587.",
+   "Box 2 is the other part: 5,587 − 3,156 = 2,431.",
+   "Box 3 is the part we take away.",
+   "So the boxes are 3,156, then 2,431, then 2,431."
+  ],
+  "why": "Part + part = whole. Whole − part = the other part.",
+  "say": [
+   "Find the whole.",
+   "Find the part we know.",
+   "The box is the other part."
+  ],
+  "answer": "The missing numbers are 3,156, 2,431 and 2,431.",
+  "pic": {
+   "fp": "1oqjmr6",
+   "make": [
+    ["Take a long paper strip. It is the whole, 5,587.", {"k": "bar", "rows": [{"parts": [[5587, "5,587", "y"]]}]}],
+    ["Cut it into 2 parts: 2,431 and 3,156. Together they are as long as the whole.", {"k": "bar", "rows": [{"parts": [[5587, "5,587", "y"]]}, {"parts": [[2431, "2,431", "o"], [3156, "3,156", "g"]]}]}],
+    ["Cover one part. Whole − the part you see = the covered part.", {"k": "bar", "rows": [{"parts": [[5587, "5,587", "y"]]}, {"parts": [[2431, "2,431", "o"], [3156, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 5,587. The 2 parts are 2,431 and 3,156.", {"k": "own", "marks": []}],
+    ["Box 1: one part is 2,431. The whole is 5,587. The box is the other part.", [{"k": "own", "marks": [["fill", 231, 49, 214, 42, "w"], ["t", 338, 70, "?", "r", 34], ["ring", 5, 43, 226, 54]], "crop": [-6, -6, 468, 114], "h": 130}, {"k": "eq", "rows": ["? + 2,431 = 5,587"], "size": 34}]],
+    ["Box 2: take the part 3,156 away from the whole. The box is the other part.", [{"k": "own", "marks": [["fill", 11, 49, 214, 42, "w"], ["t", 118, 70, "?", "r", 34], ["ring", 225, 43, 226, 54]], "crop": [-6, -6, 468, 114], "h": 130}, {"k": "eq", "rows": ["5,587 − 3,156 = ?"], "size": 34}]],
+    ["Box 3: what do we take away so that 3,156 is left? Look at the bar.", [{"k": "own", "marks": [["fill", 11, 49, 214, 42, "w"], ["t", 118, 70, "?", "r", 34], ["ring", 225, 43, 226, 54]], "crop": [-6, -6, 468, 114], "h": 130}, {"k": "eq", "rows": ["5,587 − ? = 3,156"], "size": 34}]],
+    ["So find each box on the bar. Copy the number.", [{"k": "own", "marks": [], "crop": [-6, -6, 468, 114], "h": 130}, {"k": "eq", "rows": ["? + 2,431 = 5,587", "5,587 − 3,156 = ?", "5,587 − ? = 3,156"], "size": 30}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Nasser right that 47 + 74 = 46 + 73?",
+  "steps": [
+   "47 + 74 = 121, but 46 + 73 = 119. Not the same.",
+   "Nasser took 1 from both numbers. The total is 2 less.",
+   "47 to 46 is 1 less. The other number must be 1 more.",
+   "So the answer is No. 74 + 1 = 75, and 47 + 74 = 46 + 75."
+  ],
+  "why": "To keep the total, take 1 from one number and give it to the other.",
+  "say": [
+   "1 less here.",
+   "1 more there.",
+   "The total stays the same."
+  ],
+  "answer": "No. 46 + 73 = 119, not 121. 47 + 74 = 46 + 75.",
+  "pic": {
+   "fp": "z9ecyn",
+   "make": [
+    ["Build 47 and 74 with ten rods and ones.", {"k": "gk", "p": [["row", ["t", "47", "b", 24], ["b10", 0, 4, 7]], ["row", ["t", "74", "b", 24], ["b10", 0, 7, 4]]]}],
+    ["Take 1 cube from each number, like Nasser. 2 cubes are gone. Is the total the same?", {"k": "gk", "p": [["row", ["t", "47", "b", 24], ["b10", 0, 4, 7, {"x": [0, 0, 1]}]], ["row", ["t", "74", "b", 24], ["b10", 0, 7, 4, {"x": [0, 0, 1]}]]]}],
+    ["Put the 2 cubes back. Now move 1 cube from 47 to 74. No cube is gone.", {"k": "gk", "p": [["row", ["t", "47", "b", 24], ["b10", 0, 4, 7, {"x": [0, 0, 1]}]], ["row", ["t", "74", "b", 24], ["b10", 0, 7, 4, {"a": [0, 0, 1]}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Nasser says 47 + 74 = 46 + 73.", {"k": "own", "marks": []}],
+    ["Look between the bars. Nasser took 1 from both numbers.", {"k": "own", "marks": [["ring", 62, 66, 68, 32], ["ring", 282, 66, 68, 32]]}],
+    ["Look at the ends of the bars. The bottom bar is shorter.", {"k": "own", "marks": [["fill", 444, 98, 6, 62, "y"], ["line", 450, 2, 450, 162, "r"]], "crop": [0, 0, 470, 164]}],
+    ["Draw 2 bars with the same length. 46 is 1 less than 47. The other part must be longer.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [74, "74", "g"]]}, {"parts": [[46, "46", "o"], [75, "?", "w", "d"]]}]}],
+    ["So is Nasser right? Circle Yes or No. Write the number that keeps the total.", [{"k": "bar", "rows": [{"parts": [[47, "47", "o"], [74, "74", "g"]]}, {"parts": [[46, "46", "o"], [75, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
  }

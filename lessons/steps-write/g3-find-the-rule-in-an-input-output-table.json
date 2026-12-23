@@ -445,5 +445,68 @@
    "8 + 4 = 12."
   ],
   "answer": "8 + 4 = 12."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the rule add 2?",
+  "steps": [
+   "Test the first pair: 2 + 2 = 4. It fits.",
+   "Test the second pair: 3 + 2 = 5. The table says 6. It does not fit.",
+   "Try multiply by 2: 2 × 2 = 4, 3 × 2 = 6, 4 × 2 = 8. Every pair fits.",
+   "So Dawood is not right. Circle No. The rule is multiply by 2."
+  ],
+  "why": "A rule must work for every pair in the table.",
+  "say": [
+   "3 + 2 = 5, not 6.",
+   "Add 2 does not fit every pair.",
+   "The rule is multiply by 2."
+  ],
+  "answer": "No, Dawood is not right. 3 + 2 = 5, not 6. The rule is multiply by 2.",
+  "pic": {
+   "fp": "195u9u0",
+   "make": [
+    ["Look at In 2. Take 2 counters. Add 2 more. Do you have the Out number, 4?", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 11}]]}]],
+    ["Look at In 3. Take 3 counters. Add 2 more. Do you have the Out number, 6?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 11}]]}]],
+    ["Now try groups. Take 6 counters. Make groups of 3. The red group is done. How many groups?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Look at the table. Dawood says the rule is add 2. Every pair must fit the rule.", {"k": "own", "marks": [["ring", 92, 7, 86, 154], ["ring", 182, 7, 86, 154], ["ring", 272, 7, 86, 154]]}],
+    ["Test In 2. Start at 2 and jump 2. We land on the Out number, 4.", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[2, 4, "+ 2"]], "pts": [[4, "Out", "g"]]}]],
+    ["Test In 3. Start at 3 and jump 2. Do we land on the Out number, 6?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[3, 5, "+ 2"]], "pts": [[6, "Out", "g"]]}]],
+    ["Test In 4. Start at 4 and jump 2. Do we land on the Out number, 8?", [{"k": "own", "marks": [["ring", 272, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[4, 6, "+ 2"]], "pts": [[8, "Out", "g"]]}]],
+    ["So decide: does add 2 fit every pair? Circle Yes or No. Then finish 3 + 2 = ?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No", "3 + 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is the rule add 6?",
+  "steps": [
+   "Test the first pair: 2 + 6 = 8. It fits.",
+   "Test the second pair: 4 + 6 = 10. The table says 16. It does not fit.",
+   "Look for groups: 2 × 4 = 8, 4 × 4 = 16, 5 × 4 = 20. Every pair fits.",
+   "So Amal is not right. Circle No. The rule is multiply by 4."
+  ],
+  "why": "A rule must work for every pair in the table.",
+  "say": [
+   "4 + 6 = 10, not 16.",
+   "Add 6 does not fit every pair.",
+   "The rule is multiply by 4."
+  ],
+  "answer": "No, Amal is not right. 4 + 6 = 10, not 16. The rule is multiply by 4.",
+  "pic": {
+   "fp": "1rwkhqh",
+   "make": [
+    ["Look at In 2. Take 2 counters. Add 6 more. Do you have the Out number, 8?", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[2, "r"], [6, "b"]], {"per": 11}]]}]],
+    ["Look at In 4. Take 4 counters. Add 6 more. Do you have the Out number, 16?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"], [6, "b"]], {"per": 11}]]}]],
+    ["Now try groups. Take 16 counters. Make groups of 4. The red group is done. How many groups?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"], [12, "b"]], {"per": 8}]]}]],
+    ["Try In 5. Take 20 counters. Make groups of 5. Is it the same number of groups?", [{"k": "own", "marks": [["ring", 272, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[5, "r"], [15, "b"]], {"per": 10}]]}]]
+   ],
+   "see": [
+    ["Look at the table. Amal says the rule is add 6. Every pair must fit the rule.", {"k": "own", "marks": [["ring", 92, 7, 86, 154], ["ring", 182, 7, 86, 154], ["ring", 272, 7, 86, 154]]}],
+    ["Test In 2. Start at 2 and jump 6. We land on the Out number, 8.", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[2, 8, "+ 6"]], "pts": [[8, "Out", "g"]]}]],
+    ["Test In 4. Start at 4 and jump 6. Do we land on the Out number, 16?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[4, 10, "+ 6"]], "pts": [[16, "Out", "g"]]}]],
+    ["Now look for groups. How many 4s make 16? Do the same for 2 and 8, and 5 and 20.", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "bar", "rows": [{"lab": "In", "parts": [[4, "4", "o"]]}, {"lab": "Out", "parts": [[4, "4", "o"], [12, "?", "w", "d"]], "top": "16"}]}]],
+    ["So circle Yes or No. Finish 4 + 6 = ? and write a rule that fits every pair.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Yes", "No", "4 + 6 = ?"]}]]
+   ]
+  }
  }
 }

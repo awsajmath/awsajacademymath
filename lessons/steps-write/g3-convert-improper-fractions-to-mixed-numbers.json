@@ -61,5 +61,545 @@
    "19 cakes are left."
   ],
   "answer": "19 cakes are left."
+ },
+ "pre-0": {
+  "goal": "We find: the mixed number.",
+  "steps": [
+   "A mixed number has a whole number and a fraction.",
+   "a) 11/4 is only a fraction.",
+   "c) 7 is only a whole number.",
+   "So circle b) 2 3/4. It has a whole number, 2, and a fraction, 3/4."
+  ],
+  "why": "\"Mixed\" means 2 kinds together: a whole number and a fraction.",
+  "say": [
+   "A whole number and a fraction.",
+   "2 and 3 fourths."
+  ],
+  "answer": "b) 2 3/4 is the mixed number.",
+  "pic": {
+   "fp": "1c9xz8n",
+   "see": [
+    ["Look at a), b) and c). One of them is a mixed number.", {"k": "own"}],
+    ["Look at this mixed number: 1 1/2. It has a whole number, 1, and a fraction, 1/2.", [{"k": "own", "h": 170}, {"k": "frac", "items": [[3, 2, "1 1/2"]], "as": "circle"}]],
+    ["So find the choice with a whole number and a fraction. Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 23 ÷ 5 with a remainder.",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20. That is 4 groups of 5.",
+   "The next 5 is 25. That is past 23.",
+   "Take away: 23 − 20 = 3. That is left over.",
+   "So 23 ÷ 5 = 4 r 3."
+  ],
+  "why": "The remainder is what is left when we cannot make 1 more group of 5.",
+  "say": [
+   "4 groups of 5 is 20.",
+   "3 are left over.",
+   "23 ÷ 5 is 4 remainder 3."
+  ],
+  "answer": "23 ÷ 5 = 4 r 3.",
+  "pic": {
+   "fp": "yjc43a",
+   "see": [
+    ["Look at 23 ÷ 5. Think: how many groups of 5 are in 23?", [{"k": "own", "crop": [0, 0, 262, 118], "h": 130}, {"k": "gk", "p": [["cu", [[23, "b"]], {"per": 12}]]}]],
+    ["Jump in 5s from 0. Do not go past 23.", [{"k": "own", "crop": [0, 0, 262, 118], "h": 130}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 23], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [23]}]],
+    ["So write the number of jumps. After r, write how many are left over.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many fifths make 1 whole.",
+  "steps": [
+   "The whole bar is cut into equal parts. Each part is 1 fifth.",
+   "Count all the parts in the bar.",
+   "So 5 fifths make 1 whole: 5/5 = 1."
+  ],
+  "why": "The denominator tells how many equal parts make 1 whole.",
+  "say": [
+   "Each part is 1 fifth.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "5 fifths make 1 whole.",
+  "pic": {
+   "fp": "1drhfmg",
+   "see": [
+    ["Look at the bar. It is 1 whole. It is cut into equal parts.", {"k": "own"}],
+    ["Each part is 1 fifth. Count the parts.", {"k": "own", "marks": [["t", 36, 28, "1/5", "n", 22], ["t", 96, 28, "1/5", "n", 22], ["t", 156, 28, "?", "n", 22], ["t", 216, 28, "?", "n", 22], ["t", 276, 28, "?", "n", 22]]}],
+    ["So write how many fifths make 1 whole. Write it over the 5.", {"k": "own", "marks": [["ring", 68, 78, 70, 52]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many wholes and thirds are in 10/3.",
+  "steps": [
+   "3 thirds make 1 whole.",
+   "Count the groups of 3: 3, 6, 9. That is 3 groups.",
+   "10 − 9 = 1. 1 third is left.",
+   "So there are 3 groups and 1 third remaining: 10/3 = 3 1/3."
+  ],
+  "why": "Each group of 3 thirds is 1 whole. The thirds left are the fraction part.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "3 groups and 1 third.",
+   "3 and 1 third."
+  ],
+  "answer": "There are 3 groups of 3 thirds and 1 third remaining: 10/3 = 3 1/3.",
+  "pic": {
+   "fp": "t86vm8",
+   "make": [
+    ["Take 10 pieces. Each piece is 1 third.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [10, 1, "1/3", "o"]}]}],
+    ["Put 3 pieces together. 3 thirds make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "Left", "n": [7, 1, "1/3", "g"]}]}],
+    ["Make 1 more whole. Look at the pieces left. Can you make another whole?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "Left", "n": [4, 1, "1/3", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter is 1 third. There are 10 thirds.", {"k": "own", "marks": [["ring", 10, 10, 68, 68]]}],
+    ["Look at 1 group. 3 thirds make 1 whole.", [{"k": "own", "marks": [["ring", 0, 0, 224, 88]], "crop": [-6, -6, 466, 194], "h": 150}, {"k": "frac", "items": [[3, 3, "3/3 = 1"]]}]],
+    ["Each group is a jump of 1 whole. Jump again for the next group.", [{"k": "own", "crop": [-2, -2, 458, 186], "h": 150}, {"k": "line", "lo": 0, "hi": 4, "step": 0.3333333333333333, "lab": 1, "jumps": [[0, 1, "3/3"], [1, 2, "3/3"]]}]],
+    ["Look at the last counter. It is not in a group. It is 1 third.", {"k": "own", "marks": [["ring", 238, 102, 72, 72]], "crop": [-2, -2, 458, 186]}],
+    ["So write the number of groups. Then write the number of thirds left.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 15/4 as a mixed number.",
+  "steps": [
+   "4 fourths make 1 whole bar.",
+   "Count the full bars: 4, 8, 12 fourths. That is 3 wholes.",
+   "15 − 12 = 3. 3 fourths are left.",
+   "So 15/4 = 3 3/4."
+  ],
+  "why": "Each full bar is 1 whole. The parts in the last bar are the fraction.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "3 full bars.",
+   "3 and 3 fourths."
+  ],
+  "answer": "15/4 = 3 3/4.",
+  "pic": {
+   "fp": "99lr5t",
+   "make": [
+    ["Take 15 pieces. Each piece is 1 fourth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [15, 1, "", "o"]}]}],
+    ["Put 4 pieces together. 4 fourths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [11, 1, "1/4", "g"]}]}],
+    ["Make 1 more whole. Go on until you cannot make a whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [7, 1, "1/4", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the bars. Each bar is 1 whole. It is cut into 4 fourths.", {"k": "own", "marks": [["ring", 2, 2, 328, 48]], "crop": [-6, -6, 720, 220]}],
+    ["Count the fourths in the full bars: 4 fourths, 8 fourths. What comes next?", {"k": "own", "marks": [["t", 360, 26, "4/4", "r", 22], ["t", 360, 78, "8/4", "r", 22], ["t", 360, 130, "?", "r", 20]], "crop": [-6, -6, 390, 166]}],
+    ["Look at the last bar. It is not full. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 158, 328, 48]], "crop": [-6, -6, 720, 220]}],
+    ["So write the number of full bars. Then write how many fourths are in the last bar.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 17/5 as a mixed number.",
+  "steps": [
+   "17 ÷ 5: count in 5s: 5, 10, 15. That is 3 groups.",
+   "17 − 15 = 2. The remainder is 2.",
+   "3 groups are 3 wholes. The remainder is 2 fifths.",
+   "So 17 ÷ 5 = 3 r 2, and 17/5 = 3 2/5."
+  ],
+  "why": "Dividing by 5 makes groups of 5 fifths. Each group is 1 whole.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "17 ÷ 5 is 3 remainder 2.",
+   "3 and 2 fifths."
+  ],
+  "answer": "17 ÷ 5 = 3 r 2, so 17/5 = 3 2/5.",
+  "pic": {
+   "fp": "1kx7f0f",
+   "make": [
+    ["Take 17 pieces. Each piece is 1 fifth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [17, 1, "", "o"]}]}],
+    ["Put 5 pieces together. 5 fifths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Left", "n": [12, 1, "1/5", "g"]}]}],
+    ["Make 1 more whole. Go on. How many wholes? How many pieces are left?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Left", "n": [7, 1, "1/5", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the bars. There are 17 fifths. Each full bar is 5 fifths.", {"k": "own", "marks": [["ring", 2, 17, 308, 52]], "crop": [-6, -4, 892, 262]}],
+    ["17 ÷ 5 asks: how many groups of 5 are in 17? Each group is 1 full bar.", [{"k": "own", "crop": [-6, 8, 324, 238], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 17], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [17]}]],
+    ["The remainder is what is left. It is the blue parts on the last bar.", {"k": "own", "marks": [["ring", 2, 185, 308, 52]], "crop": [-6, -4, 892, 262]}],
+    ["The number of groups is the whole number. The remainder is the top of the fraction.", {"k": "own", "marks": [["arrow", 674, 93, 650, 160, "r"], ["arrow", 824, 93, 748, 144, "r"]], "crop": [-6, -4, 892, 262]}],
+    ["So divide 17 by 5. Then write the mixed number.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many wholes and fifths are in 12/5.",
+  "steps": [
+   "5 fifths make 1 whole.",
+   "2 groups of 5 fifths is 10 fifths.",
+   "12 − 10 = 2. 2 fifths are left.",
+   "So there are 2 groups and 2 fifths remaining: 12/5 = 2 2/5."
+  ],
+  "why": "Each group of 5 fifths is 1 whole. The fifths left are the fraction part.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "2 groups and 2 fifths.",
+   "2 and 2 fifths."
+  ],
+  "answer": "There are 2 groups of 5 fifths and 2 fifths remaining: 12/5 = 2 2/5.",
+  "pic": {
+   "fp": "o1wh9i",
+   "make": [
+    ["Take 12 pieces. Each piece is 1 fifth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [12, 1, "1/5", "o"]}]}],
+    ["Put 5 pieces together. 5 fifths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Left", "n": [7, 1, "1/5", "g"]}]}],
+    ["Look at the 7 pieces left. Can you make another whole? Try it.", {"k": "bar", "rows": [{"lab": "Left", "n": [7, 1, "1/5", "g"]}, {"lab": "1 whole", "n": [5, 1, "1/5", "o"]}]}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter is 1 fifth. There are 12 fifths.", {"k": "own", "marks": [["ring", 10, 10, 64, 64]]}],
+    ["Look at 1 group. 5 fifths make 1 whole.", [{"k": "own", "marks": [["ring", 0, 0, 340, 84]], "crop": [-6, -6, 352, 276], "h": 170}, {"k": "frac", "items": [[5, 5, "5/5 = 1"]]}]],
+    ["Count the fifths in the groups. 1 group is 5 fifths.", [{"k": "own", "crop": [-6, -6, 352, 276], "h": 170}, {"k": "tab", "head": ["Groups", "1", "2"], "rows": [["Fifths", "5", "?"]], "first": true}]],
+    ["Look at the last row. These counters do not make a group of 5.", {"k": "own", "marks": [["ring", 8, 188, 132, 68]], "crop": [-6, -6, 352, 276]}],
+    ["So write the number of groups. Then write the number of fifths left.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 13/6 as a mixed number.",
+  "steps": [
+   "6 sixths fill 1 bar.",
+   "2 full bars are 12 sixths.",
+   "13 − 12 = 1. 1 sixth is left.",
+   "So 13/6 = 2 1/6."
+  ],
+  "why": "Each full bar is 1 whole. The part in the last bar is the fraction.",
+  "say": [
+   "6 sixths make 1 whole.",
+   "2 full bars and 1 sixth.",
+   "2 and 1 sixth."
+  ],
+  "answer": "13/6 = 2 1/6.",
+  "pic": {
+   "fp": "99lr5t",
+   "make": [
+    ["Take 13 pieces. Each piece is 1 sixth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [13, 1, "1/6", "o"]}]}],
+    ["Put 6 pieces together. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "Left", "n": [7, 1, "1/6", "g"]}]}],
+    ["Look at the 7 pieces left. Is that enough for 1 more whole? Try it.", {"k": "bar", "rows": [{"lab": "Left", "n": [7, 1, "1/6", "g"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}]}]
+   ],
+   "see": [
+    ["Look at the bars. Each bar is 1 whole. It is cut into 6 sixths.", {"k": "own", "marks": [["ring", 2, 2, 338, 48]], "crop": [-6, -6, 732, 168]}],
+    ["Count the sixths in the full bars. The first bar is 6 sixths.", {"k": "own", "marks": [["t", 370, 26, "6/6", "r", 22], ["t", 370, 78, "?", "r", 20]], "crop": [-6, -6, 401, 168]}],
+    ["Look at the last bar. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 106, 338, 48]], "crop": [-6, -6, 732, 168]}],
+    ["So write the number of full bars. Then write how many sixths are in the last bar.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 10/4 as a mixed number.",
+  "steps": [
+   "4 fourths is 1. 8 fourths is 2.",
+   "The point 10/4 is past 2.",
+   "10 − 8 = 2. That is 2 more fourths.",
+   "So 10/4 = 2 2/4."
+  ],
+  "why": "Every 4 fourths is 1 whole on the number line. The spaces after the whole number are the fraction.",
+  "say": [
+   "8 fourths is 2.",
+   "2 more fourths.",
+   "2 and 2 fourths."
+  ],
+  "answer": "10/4 = 2 2/4.",
+  "pic": {
+   "fp": "1hkhuhq",
+   "make": [
+    ["Make a floor number line from 0 to 3. Put 4 equal steps in each whole.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "jumps": []}],
+    ["Walk 4 steps. Each step is 1 fourth. 4 fourths take you to 1.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"]]}],
+    ["Walk 4 more steps to 2. That is 8 fourths. Walk on to 10 fourths.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1.0, 1.25, "1/4"], [1.25, 1.5, "1/4"], [1.5, 1.75, "1/4"], [1.75, 2.0, "1/4"]], "pts": [[2.5, "10/4", "r"]]}]
+   ],
+   "see": [
+    ["Look at the number line. Find 10/4. Each small space is 1 fourth.", {"k": "own", "marks": [["ring", 538, 50, 62, 72]], "crop": [-4, -4, 1100, 157]}],
+    ["Jump from 0 to 1. This is 4 fourths.", {"k": "own", "marks": [["path", "M36 6 Q142.65 -60 249.3 6", "r"], ["t", 142, -56, "4/4", "r", 26]], "crop": [0, -92, 712, 236]}],
+    ["Jump from 1 to 2. Now we are at 8 fourths.", {"k": "own", "marks": [["path", "M36 6 Q142.65 -60 249.3 6", "r"], ["t", 142, -56, "4/4", "r", 26], ["path", "M249.3 6 Q356.0 -60 462.7 6", "r"], ["t", 356, -56, "4/4", "r", 26]], "crop": [0, -92, 712, 236]}],
+    ["Go on from 2 to 10/4. Count the small spaces after 2.", {"k": "own", "marks": [["ring", 458, 2, 120, 48]], "crop": [0, -92, 712, 236]}],
+    ["So write the whole number before the point. Then write the fourths after it.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 7/3 as a mixed number.",
+  "steps": [
+   "3 thirds make 1 whole.",
+   "Circle groups of 3: 3, 6. That is 2 groups.",
+   "7 − 6 = 1. 1 third is left.",
+   "So 7/3 = 2 1/3."
+  ],
+  "why": "Each group of 3 thirds is 1 whole. The counter left is the fraction part.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "2 groups and 1 third.",
+   "2 and 1 third."
+  ],
+  "answer": "7/3 = 2 1/3.",
+  "pic": {
+   "fp": "1fwx690",
+   "make": [
+    ["Take 7 pieces. Each piece is 1 third of a circle.", {"k": "frac", "items": [[1, 3], [1, 3], [1, 3], [1, 3], [1, 3], [1, 3], [1, 3]], "as": "circle"}],
+    ["Put 3 pieces together. 3 thirds make 1 whole circle.", {"k": "frac", "items": [[3, 3], [1, 3], [1, 3], [1, 3], [1, 3]], "as": "circle"}],
+    ["Look at the 4 pieces left. Can you make another whole? Try it.", {"k": "frac", "items": [[1, 3], [1, 3], [1, 3], [1, 3]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter is 1 third. There are 7 thirds.", {"k": "own"}],
+    ["Circle 3 counters. 3 thirds make 1 whole.", [{"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"]], "crop": [-6, -4, 560, 96]}, {"k": "frac", "items": [[3, 3, "3/3 = 1"]]}]],
+    ["Count 3 more counters. Can you circle another group?", {"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"]], "crop": [-6, -4, 560, 96]}],
+    ["So count your groups. Then count the thirds left. Write the mixed number.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is each one a finished mixed number for the fraction?",
+  "steps": [
+   "7 ÷ 5 = 1 r 2. 7/5 = 1 2/5. It is finished: True.",
+   "1 5/4 is the same amount as 9/4, but 5/4 is more than 1 whole. It is not finished: False.",
+   "10 ÷ 3 = 3 r 1. 10/3 = 3 1/3. It is finished: True.",
+   "So circle True, False, True. The finished mixed number for 9/4 is 2 1/4."
+  ],
+  "why": "In a finished mixed number, the fraction part is less than 1 whole.",
+  "say": [
+   "Make all the wholes first.",
+   "5 fourths is more than 1 whole.",
+   "9 fourths is 2 and 1 fourth."
+  ],
+  "answer": "True, False, True. 1 5/4 is the same amount as 9/4, but the finished mixed number is 2 1/4.",
+  "pic": {
+   "fp": "9696vf",
+   "make": [
+    ["Make 7/5 with pieces. Put 5 fifths together to make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Left", "n": [2, 1, "1/5", "g"]}]}],
+    ["Make 9/4. Put 4 fourths together. Look at the 5 left. Is there 1 more whole?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [5, 1, "1/4", "g"]}]}],
+    ["Make 10/3. Make wholes with 3 thirds. Go on until you cannot.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "Left", "n": [4, 1, "1/3", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the 3 sentences. True here means: same amount, and the fraction part is less than 1 whole.", {"k": "own"}],
+    ["Look at 7/5. Count the full bars. Count the parts left. Compare with 1 2/5.", [{"k": "own", "marks": [["ring", 0, 2, 246, 106]], "crop": [-6, -6, 604, 342], "h": 170}, {"k": "frac", "items": [[7, 5, "7/5"]]}]],
+    ["Look at 9/4. It is the same amount as 1 5/4. Can the 5/4 make 1 more whole?", [{"k": "own", "marks": [["ring", 0, 112, 246, 106]], "crop": [-6, -6, 604, 342], "h": 170}, {"k": "frac", "items": [[9, 4, "9/4"]]}]],
+    ["Look at 10/3. Count the full bars. Count the parts left. Compare with 3 1/3.", [{"k": "own", "marks": [["ring", 0, 222, 246, 106]], "crop": [-6, -6, 604, 342], "h": 170}, {"k": "frac", "items": [[10, 3, "10/3"]]}]],
+    ["So circle True or False for each sentence.", {"k": "own"}]
+   ]
+  },
+  "note": "1 5/4 has the same value as 9/4. The card marks it False because it is not a finished mixed number: 5/4 is more than 1 whole."
+ },
+ "youdo-6": {
+  "goal": "We find: how many whole cakes Omar has, and what is left.",
+  "steps": [
+   "4 fourths make 1 whole cake.",
+   "18 ÷ 4: count in 4s: 4, 8, 12, 16. That is 4 cakes.",
+   "18 − 16 = 2. 2 fourths are left.",
+   "So 18 ÷ 4 = 4 r 2. Omar has 4 whole cakes and 2/4 of a cake."
+  ],
+  "why": "Every 4 parts make 1 whole cake. The parts left are a fraction of a cake.",
+  "say": [
+   "4 fourths make 1 cake.",
+   "4 whole cakes.",
+   "2 fourths are left."
+  ],
+  "answer": "Omar has 4 whole cakes and 2/4 of a cake.",
+  "pic": {
+   "fp": "1v58va7",
+   "make": [
+    ["Cut 1 paper cake into 4 equal parts. Each part is 1 fourth.", {"k": "frac", "items": [[4, 4, "1 cake"]], "as": "circle"}],
+    ["Omar has 18 parts. Put 4 parts together to make 1 whole cake.", [{"k": "frac", "items": [[4, 4, "1 cake"]], "as": "circle"}, {"k": "bar", "rows": [{"top": "14 parts left", "n": [14, 1, "", "g"]}]}]],
+    ["Make 1 more cake. Go on until you cannot make a whole cake.", [{"k": "frac", "items": [[4, 4, "1 cake"], [4, 4, "1 cake"]], "as": "circle"}, {"k": "bar", "rows": [{"top": "10 parts left", "n": [10, 1, "", "g"]}]}]]
+   ],
+   "see": [
+    ["Look at the card. Omar has 18/4. That is 18 parts of cake. Each part is 1 fourth.", {"k": "own", "marks": [["ring", 149, 0, 58, 86]], "crop": [-6, -6, 226, 272]}],
+    ["Draw 1 cake. 4 fourths make 1 whole cake.", [{"k": "own", "crop": [-6, -6, 226, 100], "h": 120}, {"k": "frac", "items": [[4, 4, "4/4 = 1 cake"]], "as": "circle"}]],
+    ["Jump in 4s to 18. Each jump is 1 whole cake. How many jumps fit?", [{"k": "own", "crop": [-6, -6, 226, 100], "h": 120}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 18], "jumps": [[0, 4, "1 cake"], [4, 8, "1 cake"]], "ring": [18]}]],
+    ["So write the number of whole cakes. Then write how many fourths are left.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 11/3 as a mixed number.",
+  "steps": [
+   "3 thirds make 1 whole bar.",
+   "Count the full bars: 3, 6, 9 thirds. That is 3 wholes.",
+   "11 − 9 = 2. 2 thirds are left.",
+   "So 11/3 = 3 2/3."
+  ],
+  "why": "Each full bar is 1 whole. The parts in the last bar are the fraction.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "3 full bars and 2 thirds.",
+   "3 and 2 thirds."
+  ],
+  "answer": "11/3 = 3 2/3.",
+  "pic": {
+   "fp": "99lr5t",
+   "make": [
+    ["Take 11 pieces. Each piece is 1 third.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [11, 1, "1/3", "o"]}]}],
+    ["Put 3 pieces together. 3 thirds make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "Left", "n": [8, 1, "1/3", "g"]}]}],
+    ["Make 1 more whole. Go on until you cannot make a whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "1 whole", "n": [3, 1, "1/3", "o"]}, {"lab": "Left", "n": [5, 1, "1/3", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the bars. Each bar is 1 whole. It is cut into 3 thirds.", {"k": "own", "marks": [["ring", 2, 2, 328, 44]], "crop": [-6, -6, 345, 340]}],
+    ["Count the thirds in the full bars: 3 thirds, 6 thirds. What comes next?", {"k": "own", "marks": [["t", 360, 24, "3/3", "r", 22], ["t", 360, 72, "6/3", "r", 22], ["t", 360, 120, "?", "r", 20]], "crop": [-6, -6, 400, 200]}],
+    ["Look at the last bar. It is not full. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 146, 328, 44]], "crop": [-6, -6, 400, 200]}],
+    ["So write the number of full bars. Then write how many thirds are in the last bar.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 23/6 as a mixed number.",
+  "steps": [
+   "23 ÷ 6: count in 6s: 6, 12, 18. That is 3 groups.",
+   "23 − 18 = 5. The remainder is 5.",
+   "3 groups are 3 wholes. The remainder is 5 sixths.",
+   "So 23 ÷ 6 = 3 r 5, and 23/6 = 3 5/6."
+  ],
+  "why": "Dividing by 6 makes groups of 6 sixths. Each group is 1 whole.",
+  "say": [
+   "6 sixths make 1 whole.",
+   "23 ÷ 6 is 3 remainder 5.",
+   "3 and 5 sixths."
+  ],
+  "answer": "23 ÷ 6 = 3 r 5, so 23/6 = 3 5/6.",
+  "pic": {
+   "fp": "1kx7f0f",
+   "make": [
+    ["Take 23 pieces. Each piece is 1 sixth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [23, 1, "", "o"]}]}],
+    ["Put 6 pieces together. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "Left", "n": [17, 1, "", "g"]}]}],
+    ["Make 1 more whole. Go on. How many wholes? How many pieces are left?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "Left", "n": [11, 1, "1/6", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. We divide first. Then we write the mixed number.", {"k": "own"}],
+    ["23 ÷ 6 asks: how many groups of 6 are in 23? Jump in 6s.", [{"k": "own", "crop": [0, 0, 519, 118], "h": 120}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 23], "jumps": [[0, 6, "6"], [6, 12, "6"]], "ring": [23]}]],
+    ["Each group of 6 sixths is 1 whole bar. Draw the bars in the same way.", [{"k": "own", "crop": [90, 132, 340, 122], "h": 120}, {"k": "frac", "items": [[6, 6, "6/6 = 1"], [6, 6, "6/6 = 1"]]}]],
+    ["The number of groups is the whole number. The remainder is the top of the fraction.", {"k": "own", "marks": [["arrow", 312, 93, 288, 160, "r"], ["arrow", 462, 93, 386, 144, "r"]]}],
+    ["So divide 23 by 6. Then write the mixed number.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the finished mixed number for 19/8.",
+  "steps": [
+   "19 ÷ 8: count in 8s: 8, 16. That is 2 wholes.",
+   "19 − 16 = 3. 3 eighths are left.",
+   "The parts stay eighths. d) has nineteenths, not eighths.",
+   "c) is the same amount, but it is not finished: 11/8 is more than 1 whole.",
+   "So 19/8 = 2 3/8. Circle a)."
+  ],
+  "why": "The denominator tells the size of the parts. It does not change.",
+  "say": [
+   "8 eighths make 1 whole.",
+   "19 ÷ 8 is 2 remainder 3.",
+   "2 and 3 eighths."
+  ],
+  "answer": "a) 19/8 = 2 3/8.",
+  "pic": {
+   "fp": "t4dc0f",
+   "make": [
+    ["Take 19 pieces. Each piece is 1 eighth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [19, 1, "", "o"]}]}],
+    ["Put 8 pieces together. 8 eighths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [8, 1, "1/8", "o"]}, {"lab": "Left", "n": [11, 1, "1/8", "g"]}]}],
+    ["Look at the 11 pieces left. Can you make 1 more whole? Try it.", {"k": "bar", "rows": [{"lab": "Left", "n": [11, 1, "1/8", "g"]}, {"lab": "1 whole", "n": [8, 1, "1/8", "o"]}]}]
+   ],
+   "see": [
+    ["Look at 19/8. Then read the 4 choices.", {"k": "own"}],
+    ["The pieces are eighths. Look for a choice that does not have eighths.", {"k": "own", "marks": [["ring", 226, 254, 176, 92]], "crop": [-4, -4, 412, 360]}],
+    ["Look at c). It is the same amount as 19/8. Can the 11/8 make 1 more whole?", [{"k": "own", "marks": [["ring", 2, 254, 180, 92]], "crop": [-4, 132, 412, 224], "h": 130}, {"k": "frac", "items": [[11, 8, "11/8"]]}]],
+    ["Divide to check a) and b). Jump in 8s to 19. How many jumps fit?", [{"k": "own", "crop": [-4, 132, 412, 112], "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 19], "jumps": [[0, 8, "8"]], "ring": [19]}]],
+    ["So make all the wholes. Count the eighths left. Circle the answer.", {"k": "own"}]
+   ]
+  },
+  "note": "c) 1 11/8 has the same value as 19/8, but it is not a finished mixed number: 11/8 is more than 1 whole."
+ },
+ "youdo-7": {
+  "goal": "We find: the fractions that are equal to a whole number.",
+  "steps": [
+   "a) 12 ÷ 4 = 3. No remainder.",
+   "b) 13 ÷ 4 = 3 r 1. 1 fourth is left.",
+   "c) 15 ÷ 5 = 3. No remainder.",
+   "d) 20 ÷ 6 = 3 r 2. 2 sixths are left.",
+   "So circle a) and c). 12/4 = 3 and 15/5 = 3."
+  ],
+  "why": "When there is no remainder, all the parts make full wholes.",
+  "say": [
+   "Divide the top by the bottom.",
+   "No remainder: a whole number.",
+   "Circle a) and c)."
+  ],
+  "answer": "a) 12/4 = 3 and c) 15/5 = 3 are equal to a whole number.",
+  "pic": {
+   "fp": "17ftrmj",
+   "make": [
+    ["Make 12/4 with pieces. 4 fourths make 1 whole. Make more wholes.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [8, 1, "1/4", "g"]}]}],
+    ["Make 13/4 in the same way. Are pieces left at the end?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [9, 1, "1/4", "g"]}]}],
+    ["Make 15/5. Put 5 pieces together. Make 20/6. Put 6 pieces together. Go on. Are pieces left?", {"k": "bar", "rows": [{"lab": "15/5", "parts": [[6, "", "o"], [6, "", "o"], [6, "", "o"], [6, "", "o"], [6, "", "o"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"], [6, "", "g"]]}, {"lab": "20/6", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"], [5, "", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 fractions. We look for full wholes with no parts left.", {"k": "own"}],
+    ["Look at a) 12/4. Are all the bars full?", [{"k": "own", "marks": [["ring", 2, 0, 132, 100]], "crop": [-6, -6, 328, 228], "h": 170}, {"k": "frac", "items": [[12, 4, "12/4"]]}]],
+    ["Look at b) 13/4. Are all the bars full?", [{"k": "own", "marks": [["ring", 182, 0, 132, 100]], "crop": [-6, -6, 328, 228], "h": 170}, {"k": "frac", "items": [[13, 4, "13/4"]]}]],
+    ["Look at c) 15/5 and d) 20/6. Are all the bars full?", [{"k": "own", "marks": [["ring", 2, 108, 132, 100], ["ring", 182, 108, 132, 100]], "crop": [-6, -6, 328, 228], "h": 150}, {"k": "frac", "items": [[15, 5, "15/5"], [20, 6, "20/6"]]}]],
+    ["So circle each fraction with only full bars.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: did Amir finish the mixed number for 32/6?",
+  "steps": [
+   "6 sixths make 1 whole.",
+   "4 8/6 has the same total, but 8 sixths is more than 1 whole. Amir can make 1 more whole.",
+   "Divide: 32 ÷ 6 = 5 r 2.",
+   "So circle No. 32/6 = 5 2/6."
+  ],
+  "why": "In a finished mixed number, the fraction part is less than 1 whole.",
+  "say": [
+   "8 sixths is more than 1 whole.",
+   "Make 1 more whole.",
+   "5 and 2 sixths."
+  ],
+  "answer": "No. 8 sixths is more than 1 whole, so Amir can make 1 more whole. 32 ÷ 6 = 5 r 2, so 32/6 = 5 2/6.",
+  "pic": {
+   "fp": "1ikdyj1",
+   "make": [
+    ["Amir has 32 sixths. Make 1 whole with 6 sixths.", {"k": "frac", "items": [[6, 6, "1 whole"]], "as": "circle"}],
+    ["Amir made 4 wholes. 8 sixths are left.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "Left", "n": [8, 1, "1/6", "g"]}]}],
+    ["Put 1 whole under the 8 sixths. Can Amir make 1 more whole?", {"k": "bar", "rows": [{"lab": "Left", "n": [8, 1, "1/6", "g"]}, {"lab": "1 whole", "n": [6, 1, "1/6", "o"]}]}]
+   ],
+   "see": [
+    ["Look at Amir's answer: 4 8/6. Look at the fraction part.", {"k": "own", "marks": [["ring", 208, 48, 46, 86]]}],
+    ["Draw 1 whole. It is 6 sixths. Draw 8 sixths under it. Which is longer?", [{"k": "own", "marks": [["ring", 208, 48, 46, 86]], "crop": [25, -4, 260, 172], "h": 150}, {"k": "bar", "rows": [{"lab": "1 whole", "n": [6, 1, "1/6", "o"]}, {"lab": "Amir", "n": [8, 1, "1/6", "g"]}]}]],
+    ["Check with division. Jump in 6s to 32. How many jumps fit?", [{"k": "own", "crop": [25, -4, 260, 172], "h": 150}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 6, 12, 32], "jumps": [[0, 6, "6"], [6, 12, "6"]], "ring": [32]}]],
+    ["So circle Yes or No for Amir. Write why. Then write the mixed number.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "note": "4 8/6 has the same value as 32/6. It is not finished, because the fraction part is more than 1 whole."
+ },
+ "youdo-3": {
+  "goal": "We decide: did Khadija finish the mixed number for 22/5?",
+  "steps": [
+   "5 fifths make 1 whole.",
+   "3 7/5 has the same total, but 7 fifths is more than 1 whole. Khadija can make 1 more whole.",
+   "Divide: 22 ÷ 5 = 4 r 2.",
+   "So circle No. 22/5 = 4 2/5."
+  ],
+  "why": "In a finished mixed number, the fraction part is less than 1 whole.",
+  "say": [
+   "7 fifths is more than 1 whole.",
+   "Make 1 more whole.",
+   "4 and 2 fifths."
+  ],
+  "answer": "No. 7 fifths is more than 1 whole, so Khadija can make 1 more whole. 22 ÷ 5 = 4 r 2, so 22/5 = 4 2/5.",
+  "pic": {
+   "fp": "mdlr6y",
+   "make": [
+    ["Khadija has 22 fifths. Make 1 whole with 5 fifths.", {"k": "frac", "items": [[5, 5, "1 whole"]], "as": "circle"}],
+    ["Khadija made 3 wholes. 7 fifths are left.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Left", "n": [7, 1, "1/5", "g"]}]}],
+    ["Put 1 whole under the 7 fifths. Can Khadija make 1 more whole?", {"k": "bar", "rows": [{"lab": "Left", "n": [7, 1, "1/5", "g"]}, {"lab": "1 whole", "n": [5, 1, "1/5", "o"]}]}]
+   ],
+   "see": [
+    ["Look at Khadija's answer: 3 7/5. Look at the fraction part.", {"k": "own", "marks": [["ring", 208, 48, 46, 86]]}],
+    ["Draw 1 whole. It is 5 fifths. Draw 7 fifths under it. Which is longer?", [{"k": "own", "marks": [["ring", 208, 48, 46, 86]], "crop": [25, -4, 260, 172], "h": 150}, {"k": "bar", "rows": [{"lab": "1 whole", "n": [5, 1, "1/5", "o"]}, {"lab": "Khadija", "n": [7, 1, "1/5", "g"]}]}]],
+    ["Check with division. Jump in 5s to 22. How many jumps fit?", [{"k": "own", "crop": [25, -4, 260, 172], "h": 150}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 22], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [22]}]],
+    ["So circle Yes or No for Khadija. Write why. Then write the mixed number.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "note": "3 7/5 has the same value as 22/5. It is not finished, because the fraction part is more than 1 whole."
  }
 }

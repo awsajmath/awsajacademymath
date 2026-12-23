@@ -328,5 +328,106 @@
    "Reem is not right."
   ],
   "answer": "No. It works with an exchange: 46 + 27 = 73."
+ },
+ "wedo-2": {
+  "goal": "We find: 28 + 19, and how Khadija knows.",
+  "steps": [
+   "Ones: 8 + 9 = 17. This is more than 10.",
+   "10 ones make 1 new ten. 7 ones are left.",
+   "Tens: 2 + 1 + 1 new ten = 4 tens.",
+   "So Khadija needs an exchange. 28 + 19 = 47."
+  ],
+  "why": "17 ones is more than 10, so Khadija needs an exchange.",
+  "say": [
+   "8 + 9 = 17.",
+   "17 is more than 10.",
+   "I need an exchange.",
+   "28 + 19 = 47."
+  ],
+  "answer": "8 + 9 = 17, more than 10, so we exchange. 28 + 19 = 47.",
+  "pic": {
+   "fp": "1arj439",
+   "make": [
+    ["Build 28 and 19 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 8, {"lab": "28"}], ["b10", 0, 1, 9, {"lab": "19"}], {"gap": 60}]]}],
+    ["Put the 8 cubes and 9 cubes on ten frames. Is 1 frame full?", {"k": "gk", "p": [["tf", 8, 9]]}],
+    ["Exchange the 10 cubes in the full frame for 1 rod.", {"k": "gk", "p": [["row", ["tf", 8, 2], ["b10", 0, 1, 0, {"lab": "1 rod"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Point to the ones: 8 ones and 9 ones.", {"k": "own", "marks": [["ring", 214, 31, 152, 64], ["ring", 214, 99, 152, 64]]}],
+    ["Draw a line around 10 ones. Are some ones left?", {"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"]]}],
+    ["10 ones make 1 new ten. Draw it with the tens.", {"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"], ["fill", 41, 128, 160, 16, "g"], ["t", 121, 152, "1 new ten", "n", 24]]}],
+    ["So write 8 + 9. Is it more than 10? Then write the total.", [{"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"], ["fill", 41, 128, 160, 16, "g"]], "h": 165}, {"k": "eq", "rows": ["8 + 9 = ?", "28 + 19 = ?"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 36 + 27 = ?",
+  "steps": [
+   "Ones: 6 + 7 = 13.",
+   "13 is 1 ten and 3 ones. Write 3.",
+   "Tens: add 3, 2 and the new ten.",
+   "So 3 + 2 + 1 = 6 tens. 36 + 27 = 63."
+  ],
+  "why": "13 ones make 1 new ten and 3 ones. We add the new ten with the tens.",
+  "say": [
+   "Ones first: 13.",
+   "1 new ten and 3 ones.",
+   "36 + 27 = 63."
+  ],
+  "answer": "36 + 27 = 63.",
+  "pic": {
+   "fp": "1udkb4u",
+   "make": [
+    ["Build 36 and 27 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 2, 7, {"lab": "27"}], {"gap": 60}]]}],
+    ["Put the 6 cubes and 7 cubes on ten frames. Is 1 frame full?", {"k": "gk", "p": [["tf", 6, 7]]}],
+    ["Exchange the 10 cubes in the full frame for 1 rod.", {"k": "gk", "p": [["row", ["tf", 6, 4], ["b10", 0, 1, 0, {"lab": "1 rod"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the ones first. 6 + 7 = ?", {"k": "own", "marks": [["ring", 107, 40, 56, 120]]}],
+    ["6 + 7 = 13. That is 1 ten and 3 ones. Write 3.", {"k": "own", "marks": [["ring", 107, 40, 56, 120], ["t", 135, 197, "3", "b", 42]]}],
+    ["Write the new ten with the tens.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32]]}],
+    ["Now look at the tens: 3 tens, 2 tens and 1 new ten.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 40, 56, 120]]}],
+    ["So add the tens. Write the tens digit under the line.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 167, 56, 60]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 28 + 6 = ? and 34 + 50 = ?",
+  "steps": [
+   "28 + 6, ones: 8 + 6 = 14. Write 4 and 1 new ten.",
+   "34 + 50, ones: 4 + 0 = 4. There is no new ten.",
+   "Add the tens in each sum. Add the new ten too.",
+   "So 28 + 6 = 34 and 34 + 50 = 84."
+  ],
+  "why": "8 and 6 make a new ten. 4 and 0 do not.",
+  "say": [
+   "Ones first, then tens.",
+   "28 + 6 = 34.",
+   "34 + 50 = 84."
+  ],
+  "answer": "28 + 6 = 34 and 34 + 50 = 84.",
+  "pic": {
+   "fp": "1udkb4u",
+   "make": [
+    ["Build 28 and 6. Look at the cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 8, {"lab": "28"}], ["b10", 0, 0, 6, {"lab": "6"}], {"gap": 60}]]}],
+    ["Put the 8 cubes and 6 cubes on ten frames. Is 1 frame full?", {"k": "gk", "p": [["tf", 8, 6]]}],
+    ["Exchange the 10 cubes in the full frame for 1 rod.", {"k": "gk", "p": [["row", ["tf", 8, 2], ["b10", 0, 1, 0, {"lab": "1 rod"}], {"gap": 60}]]}],
+    ["Build 34 and 50. Are there 10 cubes to exchange?", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "34"}], ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["28 + 6. Look at the ones first. 8 + 6 = ?", {"k": "own", "marks": [["ring", 107, 40, 56, 120]]}],
+    ["8 + 6 = 14. Write 4 ones and 1 new ten.", {"k": "own", "marks": [["ring", 107, 40, 56, 120], ["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32]]}],
+    ["34 + 50. Look at the ones. 4 + 0 = ?", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 331, 40, 56, 120]]}],
+    ["4 + 0 = 4. Write 4.", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 331, 40, 56, 120], ["t", 359, 197, "4", "b", 42]]}],
+    ["Look at the tens. Find the new ten.", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["t", 359, 197, "4", "b", 42], ["ring", 49, 40, 56, 120], ["ring", 273, 40, 56, 120]]}],
+    ["So add the tens. Write the tens digits under the lines.", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["t", 359, 197, "4", "b", 42], ["ring", 49, 167, 56, 60], ["ring", 273, 167, 56, 60]]}]
+   ]
+  }
  }
 }

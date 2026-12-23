@@ -90,7 +90,25 @@
    "The arrow is at 0.3."
   ],
   "answer": "The arrow points to 0.3.",
-  "note": "The arrow is only in the picture; its place is taken from the guide and key."
+  "note": "The arrow is only in the picture; its place is taken from the guide and key.",
+  "pic": {
+   "fp": "u1rc3m",
+   "make": [
+    ["Make a floor number line from 0 to 1. Make 10 equal steps.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1]}],
+    ["Put a counter where the arrow points.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.3, "", "r"]]}]],
+    ["Start at 0. Take 1 step. It is 1 tenth: 0.1.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.3, "", "r"]], "jumps": [[0, 0.1, "0.1"]]}]],
+    ["Take more steps to the counter. Count in tenths. Where are you?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.3, "?", "r"]], "jumps": [[0, 0.1, "0.1"]]}]]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Find the arrow.", {"k": "own"}],
+    ["How many equal steps are there from 0 to 1?", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"]]}],
+    ["There are 10 equal steps. 1 step is how much?", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 430, 22, "10 equal steps", "k", 24]]}],
+    ["1 step is 1 tenth: 0.1.", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 96, 92, "0.1", "b", 24]]}],
+    ["Take 1 more step. What is the next mark?", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 96, 92, "0.1", "b", 24], ["t", 160, 94, "?", "k", 22]]}],
+    ["The next mark is 0.2.", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 96, 92, "0.1", "b", 24], ["t", 152, 92, "0.2", "b", 24]]}],
+    ["So count on to the arrow. Write the number.", {"k": "own", "marks": [["t", 96, 92, "0.1", "b", 24], ["t", 152, 92, "0.2", "b", 24], ["t", 216, 94, "?", "k", 22]]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the number as a decimal.",
@@ -151,7 +169,24 @@
    "Halfway is 0.5.",
    "Count on or back in tenths."
   ],
-  "answer": "The arrows go at the 7th mark (0.7) and the 2nd mark (0.2) after 0."
+  "answer": "The arrows go at the 7th mark (0.7) and the 2nd mark (0.2) after 0.",
+  "pic": {
+   "fp": "z4jl42",
+   "make": [
+    ["Make a floor number line from 0 to 1. Make 10 equal steps. Halfway is 0.5.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1]}],
+    ["Find 0.7. Stand on 0.5. Step on 0.1. Keep stepping to 0.7. Put a counter there.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1], "jumps": [[0.5, 0.6, "0.1"]]}],
+    ["Now find 0.2. Stand on 0. Step on 0.1. Keep stepping to 0.2. Put a counter there.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1], "jumps": [[0, 0.1, "0.1"]]}]
+   ],
+   "see": [
+    ["Look at the line. Read the 3 numbers: 0, 0.5 and 1.", {"k": "own"}],
+    ["There are 10 equal steps from 0 to 1. How much is 1 step?", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"]]}],
+    ["1 step is 0.1. We count in tenths.", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 96, 102, "0.1", "b", 25]]}],
+    ["Find 0.7. Start at 0.5. Which number is 1 step after 0.5?", {"k": "own", "marks": [["path", "M320 54 Q348.0 14 376 54", "o"], ["t", 96, 102, "0.1", "b", 25], ["t", 390, 106, "?", "k", 22]]}],
+    ["0.6 is 1 step after 0.5. Then comes 0.7.", {"k": "own", "marks": [["path", "M320 54 Q348.0 14 376 54", "o"], ["t", 96, 102, "0.1", "b", 25], ["t", 376, 102, "0.6", "b", 25]]}],
+    ["Find 0.2. Start at 0. 0.1 is 1 step. Then comes 0.2.", {"k": "own", "marks": [["path", "M40 54 Q68.0 14 96 54", "o"], ["t", 96, 102, "0.1", "b", 25], ["t", 376, 102, "0.6", "b", 25]]}],
+    ["So draw 2 arrows on the line. Write 0.7 and 0.2 on them.", {"k": "own", "marks": [["t", 96, 102, "0.1", "b", 25], ["t", 376, 102, "0.6", "b", 25]]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the shaded part as a decimal.",
@@ -183,7 +218,24 @@
    "They are the same."
   ],
   "answer": "2/10 = 0.2 and 0.9 = 9/10.",
-  "note": "The card text shows only \"Complete.\"; the boxes are in the picture. The pairs are taken from the guide and key."
+  "note": "The card text shows only \"Complete.\"; the boxes are in the picture. The pairs are taken from the guide and key.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Take a strip with 10 equal parts. Color 2 parts. This is 2/10.", {"k": "bar", "rows": [{"n": [10, 1, "1/10"], "shade": 2}]}],
+    ["1 part is 1/10. As a decimal, 1/10 is 0.1. Take a 0.1 counter for each colored part.", [{"k": "bar", "rows": [{"n": [10, 1, "1/10"], "shade": 2}]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 2}]}]],
+    ["Look at 0.9. Put 9 counters in the tenths column.", [{"k": "eq", "rows": ["0.9 = ?"]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}]],
+    ["Color 1 part of a new strip for each counter. How many tenths do you color?", [{"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}, {"k": "bar", "rows": [{"n": [10, 1, "1/10"], "shade": 1}]}]]
+   ],
+   "see": [
+    ["Look at 2/10. Read it: 2 tenths.", {"k": "own"}],
+    ["Draw a bar with 10 equal parts. Color 2 parts. Each part is 1/10, or 0.1.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Write 2 tenths in the chart. Which column does the 2 go in?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "O . t", "rows": ["0.?"]}]],
+    ["Now look at 0.9. Look at the digit in the tenths column. How many tenths?", [{"k": "eq", "rows": ["0.9 = ?"]}, {"k": "pv", "cols": "O . t", "rows": ["0.9"], "hl": ["t"]}]],
+    ["Each tenth is 1 part of the bar. The bar has 10 equal parts.", [{"k": "pv", "cols": "O . t", "rows": ["0.9"], "hl": ["t"]}, {"k": "bar", "rows": [{"parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "", "w"]]}]}]],
+    ["So write 2/10 as a decimal. Write 0.9 as a fraction.", {"k": "eq", "rows": ["2/10 = ?", "0.9 = ?"]}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the number as a decimal and in words.",
@@ -246,7 +298,23 @@
    "Count in tenths."
   ],
   "answer": "The arrow points to 0.6.",
-  "note": "The arrow is only in the picture; its place is taken from the guide and key."
+  "note": "The arrow is only in the picture; its place is taken from the guide and key.",
+  "pic": {
+   "fp": "u1rc3m",
+   "make": [
+    ["Make a floor number line from 0 to 1. Make 10 equal steps.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1]}],
+    ["Put a counter where the arrow points.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.6, "", "r"]]}]],
+    ["Start at 0. Take steps of 0.1. Count in tenths to the counter. Where are you?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "pts": [[0.6, "?", "r"]], "jumps": [[0, 0.1, "0.1"], [0.1, 0.2, "0.2"]]}]]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Find the arrow.", {"k": "own"}],
+    ["There are 10 equal steps. How much is 1 step?", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"]], "crop": [0, 0, 640, 134]}],
+    ["1 step is 1 tenth: 0.1.", {"k": "own", "marks": [["line", 40, 56, 96, 56, "r"], ["t", 96, 92, "0.1", "b", 24]]}],
+    ["Look at the long mark in the middle. It is 5 steps from 0. What number is it?", {"k": "own", "marks": [["t", 96, 92, "0.1", "b", 24], ["ring", 305, 34, 30, 44]]}],
+    ["5 steps of 0.1 is 0.5. This is halfway.", {"k": "own", "marks": [["t", 96, 92, "0.1", "b", 24], ["t", 320, 92, "0.5", "b", 24], ["ring", 305, 34, 30, 44]]}],
+    ["So count on from 0.5 to the arrow. Write the number.", {"k": "own", "marks": [["t", 96, 92, "0.1", "b", 24], ["t", 320, 92, "0.5", "b", 24], ["t", 380, 94, "?", "k", 24]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: which is 3 tenths?",
@@ -365,5 +433,30 @@
    "2,346 + 1,528 = 3,874."
   ],
   "answer": "2,346 + 1,528 = 3,874."
+ },
+ "pre-2": {
+  "goal": "We find: the fraction for 1 interval.",
+  "steps": [
+   "From 0 to 1 is 1 whole.",
+   "The whole has 10 equal intervals. That gives the denominator.",
+   "We look at 1 interval. That gives the numerator.",
+   "So each interval is 1/10."
+  ],
+  "why": "10 equal parts make the whole, and each one is 1 tenth.",
+  "say": [
+   "10 equal intervals.",
+   "Each one is 1 tenth."
+  ],
+  "answer": "Each interval is 1/10.",
+  "pic": {
+   "fp": "wwex9b",
+   "see": [
+    ["Look at the line. From 0 to 1 is 1 whole.", {"k": "own"}],
+    ["Count the intervals. An interval is the space between 2 marks. How many?", {"k": "own", "marks": [["line", 40, 56, 82, 56, "r"]]}],
+    ["There are 10 equal intervals.", {"k": "own", "marks": [["line", 40, 56, 82, 56, "r"], ["t", 61, 22, "1", "k", 21], ["t", 103, 22, "2", "k", 21], ["t", 145, 22, "3", "k", 21], ["t", 187, 22, "4", "k", 21], ["t", 229, 22, "5", "k", 21], ["t", 271, 22, "6", "k", 21], ["t", 313, 22, "7", "k", 21], ["t", 355, 22, "8", "k", 21], ["t", 397, 22, "9", "k", 21], ["t", 439, 22, "10", "k", 21]]}],
+    ["Look at the red interval. It is 1 of the equal parts.", {"k": "own", "marks": [["line", 40, 56, 82, 56, "r"], ["t", 61, 22, "1", "k", 21], ["t", 86, 106, "?", "k", 22]], "crop": [0, 0, 500, 132]}],
+    ["So write a fraction for 1 interval. The bottom number is all the equal parts.", {"k": "own", "marks": [["line", 40, 56, 82, 56, "r"], ["t", 61, 22, "1", "k", 21], ["t", 103, 22, "2", "k", 21], ["t", 145, 22, "3", "k", 21], ["t", 187, 22, "4", "k", 21], ["t", 229, 22, "5", "k", 21], ["t", 271, 22, "6", "k", 21], ["t", 313, 22, "7", "k", 21], ["t", 355, 22, "8", "k", 21], ["t", 397, 22, "9", "k", 21], ["t", 439, 22, "10", "k", 21], ["t", 86, 106, "?", "k", 22]]}]
+   ]
+  }
  }
 }

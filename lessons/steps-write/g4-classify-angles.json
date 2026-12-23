@@ -234,214 +234,244 @@
   "pic": {
    "fp": "43nlqk",
    "make": [
-    [
-     "Take the corner of a sheet of paper. It is a right angle: 90°.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "90°"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make the same angle with 2 straws. Open the straws a little more: 3° more.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          90,
-          "90°"
-         ]
-        ],
-        "t": "paper corner"
-       },
-       {
-        "parts": [
-         [
-          93,
-          "?",
-          "g"
-         ]
-        ],
-        "t": "3° more"
-       }
-      ]
-     }
-    ],
-    [
-     "Close the straws by 3°. You are back at the right angle, as Reem says.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "90°"
-       ]
-      ]
-     }
-    ],
-    [
-     "Open them again. Put the paper corner inside. Do the straws open less or more than the corner?",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "corner"
-       ],
-       [
-        3,
-        "",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["Take the corner of a sheet of paper. It is a right angle: 90°.", {"k": "angle", "parts": [[90, "90°"]]}],
+    ["Make the same angle with 2 straws. Open the straws a little more: 3° more.", {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "paper corner"}, {"parts": [[93, "?", "g"]], "t": "3° more"}]}],
+    ["Close the straws by 3°. You are back at the right angle, as Reem says.", {"k": "angle", "parts": [[90, "90°"]]}],
+    ["Open them again. Put the paper corner inside. Do the straws open less or more than the corner?", {"k": "angle", "parts": [[90, "corner"], [3, "", "g"]]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3° smaller and right angle.",
-     {
-      "k": "story",
-      "nums": [
-       "3° smaller",
-       "right angle"
-      ],
-      "q": "Is the angle acute or obtuse? Explain why."
-     }
-    ],
-    [
-     "A right angle is 90°. Mark it on a number line.",
-     {
-      "k": "line",
-      "lo": 80,
-      "hi": 100,
-      "lab": 5,
-      "u": "°",
-      "pts": [
-       [
-        90,
-        "right angle",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "The angle goes down 3° to get to 90°. Its size is 3 more than 90.",
-     {
-      "k": "line",
-      "lo": 80,
-      "hi": 100,
-      "lab": 5,
-      "u": "°",
-      "pts": [
-       [
-        90,
-        "right angle",
-        "b"
-       ],
-       [
-        93,
-        "?",
-        "r"
-       ]
-      ],
-      "jumps": [
-       [
-        93,
-        90,
-        "3 smaller",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Acute angles are on the left of 90°. Obtuse angles are on the right, up to 180°.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 180,
-      "step": 10,
-      "lab": 30,
-      "u": "°",
-      "shade": [
-       [
-        0,
-        90,
-        "y"
-       ],
-       [
-        90,
-        180,
-        "g"
-       ]
-      ],
-      "pts": [
-       [
-        45,
-        "acute",
-        "o"
-       ],
-       [
-        135,
-        "obtuse",
-        "g"
-       ],
-       [
-        90,
-        "right",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So find Reem's angle: 3 more than 90. Is it on the left or on the right of 90°?",
-     {
-      "k": "line",
-      "lo": 80,
-      "hi": 100,
-      "lab": 5,
-      "u": "°",
-      "shade": [
-       [
-        80,
-        90,
-        "y"
-       ],
-       [
-        90,
-        100,
-        "g"
-       ]
-      ],
-      "pts": [
-       [
-        84,
-        "acute",
-        "o"
-       ],
-       [
-        97,
-        "obtuse",
-        "g"
-       ],
-       [
-        90,
-        "right",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 3° smaller and right angle.", {"k": "story", "nums": ["3° smaller", "right angle"], "q": "Is the angle acute or obtuse? Explain why."}],
+    ["A right angle is 90°. Mark it on a number line.", {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"]]}],
+    ["The angle goes down 3° to get to 90°. Its size is 3 more than 90.", {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"], [93, "?", "r"]], "jumps": [[93, 90, "3 smaller", "b"]]}],
+    ["Acute angles are on the left of 90°. Obtuse angles are on the right, up to 180°.", {"k": "line", "lo": 0, "hi": 180, "step": 10, "lab": 30, "u": "°", "shade": [[0, 90, "y"], [90, 180, "g"]], "pts": [[45, "acute", "o"], [135, "obtuse", "g"], [90, "right", "b"]]}],
+    ["So find Reem's angle: 3 more than 90. Is it on the left or on the right of 90°?", {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "shade": [[80, 90, "y"], [90, 100, "g"]], "pts": [[84, "acute", "o"], [97, "obtuse", "g"], [90, "right", "b"]]}]
    ]
   }
+ },
+ "wedo-0": {
+  "goal": "We decide: is it true that x is acute and y is obtuse?",
+  "steps": [
+   "Acute is less than 90°. Obtuse is more than 90° and less than 180°.",
+   "Angle x is bigger than a square corner.",
+   "Angle y is bigger than a square corner. It opens the same as x.",
+   "So both angles are obtuse, 130°. Bilal is wrong. Circle False."
+  ],
+  "why": "The length of the lines does not change the angle. The opening does.",
+  "say": [
+   "Look at the opening.",
+   "Both are bigger than 90 degrees.",
+   "Both angles are obtuse."
+  ],
+  "answer": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
+  "pic": {
+   "fp": "1hjp6uq",
+   "make": [
+    ["Put tracing paper on angle x. Trace the 2 lines.", {"k": "own", "marks": [["path", "M177.5,82.1 L107.5,82.1 L62.5,28.5", "r"]], "crop": [-6, -6, 560, 176]}],
+    ["Move the tracing paper. Turn it and put it on angle y.", {"k": "own", "marks": [["path", "M460.1,58.0 L399.5,93 L333.7,69.1", "r"]], "crop": [-6, -6, 560, 176]}],
+    ["Look at the red lines on y. Do they open the same as y?", {"k": "own", "marks": [["path", "M460.1,58.0 L399.5,93 L333.7,69.1", "r"], ["ring", 345, 20, 110, 96]], "crop": [-6, -6, 560, 176]}],
+    ["Now put a paper corner on x and on y. Is each angle smaller or bigger than the corner?", {"k": "own", "marks": [["path", "M107.5,82.1 L157.5,82.1 L157.5,32.1 L107.5,32.1 Z", "g"], ["path", "M399.5,93 L442.8,68.0 L417.8,24.7 L374.5,49.7 Z", "g"]], "crop": [-6, -6, 560, 176]}]
+   ],
+   "see": [
+    ["Look at angle x. Its lines are short.", {"k": "own", "marks": [["path", "M177.5,82.1 L107.5,82.1 L62.5,28.5", "r"]], "crop": [-6, -6, 560, 176]}],
+    ["Look at angle y. Its lines are long. The size of an angle is how much it opens.", {"k": "own", "marks": [["path", "M529.4,18.0 L399.5,93 L258.5,41.7", "r"]], "crop": [-6, -6, 560, 176]}],
+    ["Draw a square corner on each angle. An acute angle fits inside the corner.", {"k": "own", "marks": [["path", "M107.5,82.1 L157.5,82.1 L157.5,32.1 L107.5,32.1 Z", "g"], ["path", "M399.5,93 L442.8,68.0 L417.8,24.7 L374.5,49.7 Z", "g"]], "crop": [-6, -6, 560, 176]}],
+    ["So decide: is x acute and y obtuse? Circle True or False.", [{"k": "own", "marks": [["path", "M107.5,82.1 L157.5,82.1 L157.5,32.1 L107.5,32.1 Z", "g"], ["path", "M399.5,93 L442.8,68.0 L417.8,24.7 L374.5,49.7 Z", "g"]], "crop": [-6, -6, 560, 176]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is each angle acute, right, obtuse or reflex?",
+  "steps": [
+   "A is bigger than 90° and less than 180°: obtuse.",
+   "B has a small square, 90°: right.",
+   "C is smaller than 90°: acute.",
+   "D is more than a straight line, 180°: reflex.",
+   "So A is obtuse, B is right, C is acute and D is reflex."
+  ],
+  "why": "We compare each angle with a square corner and with a straight line.",
+  "say": [
+   "Less than 90: acute.",
+   "90 degrees: right.",
+   "From 90 to 180: obtuse.",
+   "More than 180: reflex."
+  ],
+  "answer": "A is obtuse, B is right, C is acute, D is reflex.",
+  "pic": {
+   "fp": "18p298y",
+   "make": [
+    ["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
+    ["Put the paper corner on A and on B. Which one is the same as the corner?", {"k": "own", "marks": [["path", "M115.2,95 L164.4,86.3 L155.8,37.1 L106.5,45.8 Z", "g"], ["path", "M357,129.9 L400.3,104.9 L375.3,61.6 L332.0,86.6 Z", "g"]], "crop": [-23, -6, 517, 208]}],
+    ["Put it on C and on D. Which one is smaller than the corner?", {"k": "own", "marks": [["path", "M85,348 L110.0,304.7 L66.7,279.7 L41.7,323.0 Z", "g"], ["path", "M411,303.3 L364.0,320.4 L381.1,367.4 L428.1,350.3 Z", "g"]], "crop": [-23, 205, 517, 212]}],
+    ["Put a ruler on 1 line of A and of D. Which angle opens more than a straight line?", {"k": "own", "marks": [["path", "M115.2,95 L6.9,114.1", "g"], ["path", "M411,303.3 L514.4,265.7", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. The red marks show which side to measure.", {"k": "own", "marks": []}],
+    ["Read the 4 names. Each name is for a size of angle.", {"k": "tab", "head": ["acute", "right", "obtuse", "reflex"], "rows": [["less than 90°", "90°", "90° to 180°", "more than 180°"]]}],
+    ["Draw a square corner on each angle. Is the angle smaller, the same or bigger?", {"k": "own", "marks": [["path", "M115.2,95 L164.4,86.3 L155.8,37.1 L106.5,45.8 Z", "g"], ["path", "M357,129.9 L400.3,104.9 L375.3,61.6 L332.0,86.6 Z", "g"], ["path", "M85,348 L110.0,304.7 L66.7,279.7 L41.7,323.0 Z", "g"], ["path", "M411,303.3 L364.0,320.4 L381.1,367.4 L428.1,350.3 Z", "g"]]}],
+    ["Look at the big angles, A and D. Draw a straight line (180°). Does the angle open more?", {"k": "own", "marks": [["path", "M115.2,95 L6.9,114.1", "g"], ["path", "M411,303.3 L514.4,265.7", "g"]]}],
+    ["So write one name for each angle.", [{"k": "own", "marks": []}, {"k": "tab", "head": ["acute", "right", "obtuse", "reflex"], "rows": [["less than 90°", "90°", "90° to 180°", "more than 180°"]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: all the acute angles.",
+  "steps": [
+   "An acute angle is less than 90°.",
+   "A is smaller than a square corner. Yes.",
+   "B is bigger. No.",
+   "C is smaller. Yes. D is bigger. No.",
+   "So the acute angles are A and C."
+  ],
+  "why": "Acute angles are smaller than a square corner.",
+  "say": [
+   "Use a paper corner.",
+   "Smaller than the corner is acute.",
+   "A and C are acute."
+  ],
+  "answer": "A and C are the acute angles.",
+  "pic": {
+   "fp": "udnknd",
+   "make": [
+    ["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
+    ["Put the paper corner on A and on B. Which angle fits inside the corner?", {"k": "own", "marks": [["path", "M53.5,138 L100.5,120.9 L83.4,73.9 L36.4,91.0 Z", "g"], ["path", "M325.5,134.3 L374.7,125.6 L366.0,76.4 L316.8,85.1 Z", "g"]], "crop": [0, -6, 481, 208]}],
+    ["Put the paper corner on C and on D. Which angle fits inside the corner?", {"k": "own", "marks": [["path", "M58,333.9 L101.3,308.9 L76.3,265.6 L33.0,290.6 Z", "g"], ["path", "M361,286 L411.0,286.0 L411.0,236.0 L361.0,236.0 Z", "g"]], "crop": [0, 205, 481, 212]}]
+   ],
+   "see": [
+    ["Look at the 4 angles: A, B, C and D. The marks show how much each one opens.", {"k": "own"}],
+    ["An acute angle is smaller than a square corner, less than 90°.", {"k": "angle", "angles": [{"parts": [[45, "", "o"]], "t": "acute"}, {"parts": [[90, "90°", "y"]], "t": "square corner"}]}],
+    ["Draw a square corner on A and B. Look at the second line: is it inside the corner?", {"k": "own", "marks": [["path", "M53.5,138 L100.5,120.9 L83.4,73.9 L36.4,91.0 Z", "g"], ["path", "M325.5,134.3 L374.7,125.6 L366.0,76.4 L316.8,85.1 Z", "g"]], "crop": [0, -6, 481, 208]}],
+    ["Do the same with C and D. Is the second line inside the corner?", {"k": "own", "marks": [["path", "M58,333.9 L101.3,308.9 L76.3,265.6 L33.0,290.6 Z", "g"], ["path", "M361,286 L411.0,286.0 L411.0,236.0 L361.0,236.0 Z", "g"]], "crop": [0, 205, 481, 212]}],
+    ["So circle every angle that is smaller than its square corner.", {"k": "own", "marks": [["path", "M53.5,138 L100.5,120.9 L83.4,73.9 L36.4,91.0 Z", "g"], ["path", "M325.5,134.3 L374.7,125.6 L366.0,76.4 L316.8,85.1 Z", "g"], ["path", "M58,333.9 L101.3,308.9 L76.3,265.6 L33.0,290.6 Z", "g"], ["path", "M361,286 L411.0,286.0 L411.0,236.0 L361.0,236.0 Z", "g"]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the obtuse angle.",
+  "steps": [
+   "An obtuse angle is more than 90° and less than 180°.",
+   "A is smaller than a square corner. No.",
+   "C is more than a straight line. No.",
+   "B is bigger than a square corner. It is less than a straight line.",
+   "So the obtuse angle is B."
+  ],
+  "why": "Obtuse angles are between 90° and 180°.",
+  "say": [
+   "Bigger than a square corner.",
+   "Smaller than a straight line.",
+   "B is obtuse."
+  ],
+  "answer": "B is the obtuse angle.",
+  "pic": {
+   "fp": "19m2g5a",
+   "make": [
+    ["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
+    ["Put the paper corner on A, B and C. Which angles open more than the corner?", {"k": "own", "marks": [["path", "M62.5,149.5 L110.8,136.6 L97.9,88.3 L49.6,101.2 Z", "g"], ["path", "M374.3,115.2 L423.5,106.5 L414.9,57.3 L365.6,66.0 Z", "g"], ["path", "M86.5,302 L129.8,277.0 L104.8,233.7 L61.5,258.7 Z", "g"]]}],
+    ["Put a ruler on 1 line of B and of C. Which angle opens more than a straight line?", {"k": "own", "marks": [["path", "M374.3,115.2 L266.0,134.3", "g"], ["path", "M86.5,302 L-8.8,357.0", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 3 angles: A, B and C. The marks show how much each one opens.", {"k": "own"}],
+    ["An obtuse angle is bigger than a square corner and smaller than a straight line.", {"k": "angle", "angles": [{"parts": [[90, "90°", "y"]], "t": "square corner"}, {"parts": [[120, "", "o"]], "t": "obtuse"}, {"parts": [[180, "180°", "y"]], "t": "straight line"}]}],
+    ["Draw a square corner on each angle. Find the angles that are bigger.", {"k": "own", "marks": [["path", "M62.5,149.5 L110.8,136.6 L97.9,88.3 L49.6,101.2 Z", "g"], ["path", "M374.3,115.2 L423.5,106.5 L414.9,57.3 L365.6,66.0 Z", "g"], ["path", "M86.5,302 L129.8,277.0 L104.8,233.7 L61.5,258.7 Z", "g"]]}],
+    ["Now draw a straight line from B and from C. Does the angle stop before the line?", {"k": "own", "marks": [["path", "M374.3,115.2 L266.0,134.3", "g"], ["path", "M86.5,302 L-8.8,357.0", "g"]]}],
+    ["So circle the angle between a square corner and a straight line.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw an acute, a right and an obtuse angle.",
+  "steps": [
+   "Right angle: follow 2 grid lines. It is 90°.",
+   "Acute angle: smaller than the right angle, for example 45°.",
+   "Obtuse angle: bigger than the right angle, less than a straight line.",
+   "So we have 45° (acute), 90° (right) and 135° (obtuse). Label them."
+  ],
+  "why": "The right angle helps us. Acute is smaller. Obtuse is bigger.",
+  "say": [
+   "Acute is less than 90 degrees.",
+   "Right is 90 degrees.",
+   "Obtuse is more than 90 degrees."
+  ],
+  "answer": "For example: 45° (acute), 90° (right) and 135° (obtuse), each with its label.",
+  "pic": {
+   "fp": "be7iz7",
+   "make": [
+    ["Put 2 straws on a paper corner. The straws make a right angle.", {"k": "angle", "parts": [[90, "right", "y"]]}],
+    ["Close the straws a little. Now the angle is smaller than the corner.", {"k": "angle", "angles": [{"parts": [[90, "right", "y"]], "t": "paper corner"}, {"parts": [[45, "?", "o"]], "t": "closed"}]}],
+    ["Open the straws more than the corner. Stop before they make a straight line.", {"k": "angle", "angles": [{"parts": [[90, "right", "y"]], "t": "paper corner"}, {"parts": [[135, "?", "g"]], "t": "open"}]}]
+   ],
+   "see": [
+    ["Start with the right angle. Follow 2 grid lines that meet.", {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"]]}],
+    ["Draw an acute angle. The green square is a square corner. Keep the red line inside it.", {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M186,150 h72 v-72 h-72 Z", "g"], ["path", "M258,78 L186,150 L258,150", "r"]]}],
+    ["Start the obtuse angle: draw 1 line. The second line must go past the green corner.", {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M366,150 h72 v-72 h-72 Z", "g"], ["path", "M366,150 L438,150", "r"]]}],
+    ["So draw the last line. Write the name under each angle.", [{"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M366,150 L438,150", "r"]]}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
+   ]
+  },
+  "note": "Many answers are possible. Any acute angle is less than 90°. Any obtuse angle is between 90° and 180°."
+ },
+ "youdo-4": {
+  "goal": "We decide: what is the name of each angle in the shape?",
+  "steps": [
+   "A has a small square, 90°: right.",
+   "B is bigger than a square corner: obtuse.",
+   "C is smaller than a square corner: acute.",
+   "D has a small square, 90°: right.",
+   "So A is right, B is obtuse, C is acute and D is right."
+  ],
+  "why": "We compare each corner of the shape with a square corner.",
+  "say": [
+   "The small square means right.",
+   "Bigger than the corner: obtuse.",
+   "Smaller than the corner: acute."
+  ],
+  "answer": "A is right, B is obtuse, C is acute, D is right.",
+  "pic": {
+   "fp": "uz6m91",
+   "make": [
+    ["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
+    ["Put the paper corner inside A. Then put it inside D. Does it fit?", {"k": "own", "marks": [["path", "M42,42 L86.0,42.0 L86.0,86.0 L42.0,86.0 Z", "g"], ["path", "M42,192 L86.0,192.0 L86.0,148.0 L42.0,148.0 Z", "g"]]}],
+    ["Put it inside B. Does the shape open more than the paper?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}],
+    ["Put it inside C. Does the shape open more or less than the paper?", {"k": "own", "marks": [["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}]
+   ],
+   "see": [
+    ["Look at A and D. Each has a small square mark. What does this mark mean?", {"k": "own", "marks": [["ring", 36, 36, 32, 32], ["ring", 36, 166, 32, 32]]}],
+    ["Look at B. Draw a square corner in it. Is angle B smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}],
+    ["Look at C. Draw a square corner in it. Is angle C smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"], ["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}],
+    ["So choose a name for each angle: A, B, C and D.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with 2 acute angles and a shape with 2 obtuse angles.",
+  "steps": [
+   "Acute is less than 90°. Obtuse is more than 90° and less than 180°.",
+   "Shape 1: draw a triangle with a right angle and 2 equal sides.",
+   "Its other 2 angles are 45° and 45°. They are acute.",
+   "Shape 2: draw 6 sides with wide corners.",
+   "So a triangle has 2 acute angles, and a hexagon has at least 2 obtuse angles."
+  ],
+  "why": "Every triangle has at least 2 acute angles. A hexagon can have only wide corners.",
+  "say": [
+   "Check with a square corner.",
+   "The triangle has 2 acute angles.",
+   "The hexagon has wide corners."
+  ],
+  "answer": "For example: 1. a triangle with angles 45°, 45° and 90°. 2. a hexagon with all its angles obtuse.",
+  "pic": {
+   "fp": "8fj47t",
+   "make": [
+    ["Make a triangle with 3 straws. Two straws have the same length.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [0, 3]], "c": "o"}]}],
+    ["Put a paper corner in each corner. Find 2 corners that are smaller than the paper.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [0, 3]], "c": "o", "ang": ["?", "?", "?"]}]}, {"k": "angle", "angles": [{"parts": [[90, "", "y"]], "t": "paper corner"}]}]],
+    ["Make a shape with wide corners. You can use 6 straws.", {"k": "shape", "shapes": [{"p": [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], "c": "g"}]}],
+    ["Put the paper corner in 2 of its corners. Are they bigger than the paper?", [{"k": "shape", "shapes": [{"p": [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], "c": "g", "ang": ["?", "?", "", "", "", ""]}]}, {"k": "angle", "angles": [{"parts": [[90, "", "y"]], "t": "paper corner"}]}]]
+   ],
+   "see": [
+    ["Look at the grid. Draw 2 shapes here. Use the 3 angles below to check their corners.", [{"k": "own"}, {"k": "angle", "angles": [{"parts": [[45, "", "o"]], "t": "acute"}, {"parts": [[90, "90°", "y"]], "t": "square corner"}, {"parts": [[135, "", "g"]], "t": "obtuse"}]}]],
+    ["Draw a triangle on the grid. Start with 2 grid lines. Close it with a slanted line.", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"]]}],
+    ["Check 2 corners with a square corner. Is the triangle corner smaller?", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M150,150 h-36 v-36 h36 Z", "g"], ["path", "M42,42 h36 v36 h-36 Z", "g"]]}],
+    ["Start shape 2. Draw 1 flat line. Open the next 2 lines past the square corners.", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M258,150 h36 v-36 h-36 Z", "g"], ["path", "M330,150 h-36 v-36 h36 Z", "g"], ["path", "M222,78 L258,150 L330,150 L366,78", "r"]]}],
+    ["So draw more lines to close shape 2. Mark the acute and the obtuse angles.", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M222,78 L258,150 L330,150 L366,78", "r"]]}]
+   ]
+  },
+  "note": "Many answers are possible. Any triangle is right for 1. A parallelogram is also right for 2."
  }
 }

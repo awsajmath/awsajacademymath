@@ -261,5 +261,234 @@
    "Turned? Still a right angle."
   ],
   "answer": "True, True, False. A turned right angle is still a right angle."
+ },
+ "ido-0": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put the corner of the checker on the dot.",
+   "Line up 1 side of the checker with 1 line.",
+   "Look at the other line. There is no space.",
+   "So the checker fits. It is a right angle. Circle Yes."
+  ],
+  "why": "A right angle is a quarter turn. It stays a right angle when we turn it.",
+  "say": [
+   "Put the corner on the dot.",
+   "Line up 1 side.",
+   "Check the other side."
+  ],
+  "answer": "Yes, it is a right angle. The checker fits.",
+  "pic": {
+   "fp": "1qrpv3b",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the corner of the checker on the dot. Now turn the checker to line up 1 side.", {"k": "own", "marks": [["path", "M99.0,153.9 L158.4,145.5 A60,60 0 0 0 90.6,94.5 Z", "g"]], "crop": [-17, 0, 288, 190], "h": 260}]
+   ],
+   "see": [
+    ["Look at the angle. 2 lines meet at the dot.", {"k": "own"}],
+    ["Put the corner of the checker on the dot.", {"k": "own", "marks": [["path", "M99.0,153.9 L158.4,145.5 A60,60 0 0 0 90.6,94.5 Z", "g"]], "crop": [-17, 0, 288, 190], "h": 270}],
+    ["Turn the checker. Line up 1 side with the red line.", {"k": "own", "marks": [["path", "M99.0,153.9 L151.0,123.9 A60,60 0 0 0 69.0,101.9 Z", "g"], ["line", 99, 153.9, 185.6, 103.9, "r"]], "crop": [-17, 0, 288, 190], "h": 270}],
+    ["Now look at the other line. Is there a space between the checker and the line?", {"k": "own", "marks": [["path", "M99.0,153.9 L151.0,123.9 A60,60 0 0 0 69.0,101.9 Z", "g"]], "crop": [-17, 0, 288, 190], "h": 270}],
+    ["So look at the other side. Does the checker fit? Circle Yes or No.", [{"k": "own", "marks": [["path", "M99.0,153.9 L151.0,123.9 A60,60 0 0 0 69.0,101.9 Z", "g"]], "crop": [-17, 0, 288, 190], "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put the corner of the checker on the dot.",
+   "Line up 1 side of the checker with 1 line.",
+   "Look at the other line. There is no space.",
+   "So the checker fits. It is a right angle. Circle Yes."
+  ],
+  "why": "A right angle is a quarter turn. It stays a right angle when we turn it.",
+  "say": [
+   "Put the corner on the dot.",
+   "Line up 1 side.",
+   "Check the other side."
+  ],
+  "answer": "Yes, it is a right angle. The checker fits.",
+  "pic": {
+   "fp": "ogll0i",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the corner of the checker on the dot. Now turn the checker to line up 1 side.", {"k": "own", "marks": [["path", "M24.0,164.0 L79.6,186.5 A60,60 0 0 0 46.5,108.4 Z", "g"]], "crop": [-40, 0, 248, 204], "h": 260}]
+   ],
+   "see": [
+    ["Look at the angle. 2 lines meet at the dot.", {"k": "own"}],
+    ["Put the corner of the checker on the dot.", {"k": "own", "marks": [["path", "M24.0,164.0 L79.6,186.5 A60,60 0 0 0 46.5,108.4 Z", "g"]], "crop": [-40, 0, 248, 204], "h": 270}],
+    ["Turn the checker. Line up 1 side with the red line.", {"k": "own", "marks": [["path", "M24.0,164.0 L84.0,164.0 A60,60 0 0 0 24.0,104.0 Z", "g"], ["line", 24, 164, 124.0, 164.0, "r"]], "crop": [-40, 0, 248, 204], "h": 270}],
+    ["Now look at the other line. Is there a space between the checker and the line?", {"k": "own", "marks": [["path", "M24.0,164.0 L84.0,164.0 A60,60 0 0 0 24.0,104.0 Z", "g"]], "crop": [-40, 0, 248, 204], "h": 270}],
+    ["So look at the other side. Does the checker fit? Circle Yes or No.", [{"k": "own", "marks": [["path", "M24.0,164.0 L84.0,164.0 A60,60 0 0 0 24.0,104.0 Z", "g"]], "crop": [-40, 0, 248, 204], "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is this a right angle, and how do we know?",
+  "steps": [
+   "Put the corner of the checker on the dot.",
+   "Line up 1 side of the checker with 1 line.",
+   "Look at the other line. There is no space.",
+   "So circle Yes. The checker fits. It is a quarter turn."
+  ],
+  "why": "A right angle is a quarter turn. It stays a right angle when we turn it.",
+  "say": [
+   "Put the corner on the dot.",
+   "Line up 1 side.",
+   "Check the other side."
+  ],
+  "answer": "Yes, it is a right angle. The checker fits. It is a quarter turn.",
+  "pic": {
+   "fp": "1mo7t2l",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the corner of the checker on the dot. Now turn the checker to line up 1 side.", {"k": "own", "marks": [["path", "M136.6,136.6 L183.9,99.7 A60,60 0 0 0 99.7,89.3 Z", "g"]], "crop": [-22, 0, 270, 172], "h": 260}]
+   ],
+   "see": [
+    ["Look at the angle. 2 lines meet at the dot.", {"k": "own"}],
+    ["Put the corner of the checker on the dot.", {"k": "own", "marks": [["path", "M136.6,136.6 L183.9,99.7 A60,60 0 0 0 99.7,89.3 Z", "g"]], "crop": [-22, 0, 270, 172], "h": 270}],
+    ["Turn the checker. Line up 1 side with the red line.", {"k": "own", "marks": [["path", "M136.6,136.6 L166.6,84.6 A60,60 0 0 0 84.6,106.6 Z", "g"], ["line", 136.6, 136.6, 186.6, 50.0, "r"]], "crop": [-22, 0, 270, 172], "h": 270}],
+    ["Now look at the other line. Is there a space between the checker and the line?", {"k": "own", "marks": [["path", "M136.6,136.6 L166.6,84.6 A60,60 0 0 0 84.6,106.6 Z", "g"]], "crop": [-22, 0, 270, 172], "h": 270}],
+    ["So look at the other side. Does the checker fit? Circle Yes or No. Tell how you know.", [{"k": "own", "marks": [["path", "M136.6,136.6 L166.6,84.6 A60,60 0 0 0 84.6,106.6 Z", "g"]], "crop": [-22, 0, 270, 172], "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put the corner of the checker on the dot.",
+   "Line up 1 side of the checker with 1 line.",
+   "Look at the other line. It is inside the checker.",
+   "So the checker does not fit. The angle is smaller than a right angle. Circle No."
+  ],
+  "why": "A right angle fits the checker exactly. This angle is a smaller turn.",
+  "say": [
+   "Put the corner on the dot.",
+   "Line up 1 side.",
+   "Check the other side."
+  ],
+  "answer": "No, it is not a right angle. It is smaller than a right angle.",
+  "pic": {
+   "fp": "ogll0i",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the corner of the checker on the dot. Now turn the checker to line up 1 side.", {"k": "own", "marks": [["path", "M24.0,145.2 L82.7,157.7 A60,60 0 0 0 36.5,86.5 Z", "g"]], "crop": [-24, 0, 226, 182], "h": 260}]
+   ],
+   "see": [
+    ["Look at the angle. 2 lines meet at the dot.", {"k": "own"}],
+    ["Put the corner of the checker on the dot.", {"k": "own", "marks": [["path", "M24.0,145.2 L82.7,157.7 A60,60 0 0 0 36.5,86.5 Z", "g"]], "crop": [-24, 0, 226, 182], "h": 270}],
+    ["Turn the checker. Line up 1 side with the red line.", {"k": "own", "marks": [["path", "M24.0,145.2 L83.1,134.8 A60,60 0 0 0 13.6,86.1 Z", "g"], ["line", 24, 145.2, 122.5, 127.8, "r"]], "crop": [-24, 0, 226, 182], "h": 270}],
+    ["Now look at the other line. Is there a space between the checker and the line?", {"k": "own", "marks": [["path", "M24.0,145.2 L83.1,134.8 A60,60 0 0 0 13.6,86.1 Z", "g"]], "crop": [-24, 0, 226, 182], "h": 270}],
+    ["So look at the other side. Does the checker fit? Circle Yes or No.", [{"k": "own", "marks": [["path", "M24.0,145.2 L83.1,134.8 A60,60 0 0 0 13.6,86.1 Z", "g"]], "crop": [-24, 0, 226, 182], "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: Eman says this is not a right angle because it is turned. Is Eman right?",
+  "steps": [
+   "Put the corner of the checker on the dot.",
+   "Turn the checker. Line up 1 side with 1 line.",
+   "The other side fits too. It is a right angle.",
+   "So Eman is not right. Circle No. It is still a quarter turn. The checker fits."
+  ],
+  "why": "When we turn an angle, the space between the 2 lines does not change.",
+  "say": [
+   "Turn the checker too.",
+   "The checker fits.",
+   "It is still a quarter turn."
+  ],
+  "answer": "No, Eman is not right. It is still a quarter turn, and the checker fits.",
+  "pic": {
+   "fp": "1ia89kl",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the corner of the checker on the dot. Now turn the checker to line up 1 side.", {"k": "own", "marks": [["path", "M123.0,123.0 L178.2,99.6 A60,60 0 0 0 99.6,67.8 Z", "g"]], "crop": [-20, 0, 286, 160], "h": 260}]
+   ],
+   "see": [
+    ["Look at the angle. Eman says: it is turned. It is not a right angle.", {"k": "own"}],
+    ["Put the corner of the checker on the dot.", {"k": "own", "marks": [["path", "M123.0,123.0 L178.2,99.6 A60,60 0 0 0 99.6,67.8 Z", "g"]], "crop": [-20, 0, 286, 160], "h": 270}],
+    ["Turn the checker. Line up 1 side with the red line.", {"k": "own", "marks": [["path", "M123.0,123.0 L165.4,80.6 A60,60 0 0 0 80.6,80.6 Z", "g"], ["line", 123, 123, 193.7, 52.3, "r"]], "crop": [-20, 0, 286, 160], "h": 270}],
+    ["Now look at the other line. Is there a space between the checker and the line?", {"k": "own", "marks": [["path", "M123.0,123.0 L165.4,80.6 A60,60 0 0 0 80.6,80.6 Z", "g"]], "crop": [-20, 0, 286, 160], "h": 270}],
+    ["Turn the page a little. Do the 2 lines open more, or stay the same?", {"k": "angle", "angles": [{"parts": [[89.9, ""]], "from": 45, "t": "the angle on the card"}, {"parts": [[89.9, ""]], "from": 0, "t": "turn the page"}]}],
+    ["So is Eman right? Circle Yes or No. Tell why.", [{"k": "own", "marks": [["path", "M123.0,123.0 L165.4,80.6 A60,60 0 0 0 80.6,80.6 Z", "g"]], "crop": [-20, 0, 286, 160], "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: all the right angles.",
+  "steps": [
+   "The checker fits A.",
+   "B is smaller than the checker. It is not a right angle.",
+   "C is turned. The checker fits C.",
+   "D is bigger than the checker. It is not a right angle.",
+   "So circle A and C."
+  ],
+  "why": "A right angle is a quarter turn. It stays a right angle when we turn it.",
+  "say": [
+   "A and C fit.",
+   "B is smaller.",
+   "D is bigger."
+  ],
+  "answer": "A and C are right angles.",
+  "pic": {
+   "fp": "w1l1ml",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the checker on each angle: corner on the dot, 1 side on a line.", {"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"]], "crop": [-20, 0, 868, 204]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. Which ones look like the corner of a paper?", {"k": "own"}],
+    ["Put the checker on A. Line up 1 side. Does the other side fit?", {"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"]], "crop": [-20, 0, 868, 204]}],
+    ["Now put the checker on B. Is there a space, or does it fit?", {"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"], ["path", "M212.0,130.7 L259.3,122.4 A48,48 0 0 0 203.7,83.4 Z", "g"]], "crop": [-20, 0, 868, 204]}],
+    ["Now C. It is turned, and you turn the checker too. Does it fit?", {"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"], ["path", "M212.0,130.7 L259.3,122.4 A48,48 0 0 0 203.7,83.4 Z", "g"], ["path", "M476.1,117.9 L510.0,84.0 A48,48 0 0 0 442.2,84.0 Z", "g"]], "crop": [-20, 0, 868, 204]}],
+    ["Now D. Line up 1 side. Look at the other line.", {"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"], ["path", "M212.0,130.7 L259.3,122.4 A48,48 0 0 0 203.7,83.4 Z", "g"], ["path", "M476.1,117.9 L510.0,84.0 A48,48 0 0 0 442.2,84.0 Z", "g"], ["path", "M695.0,124.0 L743.0,124.0 A48,48 0 0 0 695.0,76.0 Z", "g"]], "crop": [-20, 0, 868, 204]}],
+    ["So circle every angle that fits the checker exactly.", [{"k": "own", "marks": [["path", "M24.0,134.0 L72.0,134.0 A48,48 0 0 0 24.0,86.0 Z", "g"], ["path", "M212.0,130.7 L259.3,122.4 A48,48 0 0 0 203.7,83.4 Z", "g"], ["path", "M476.1,117.9 L510.0,84.0 A48,48 0 0 0 442.2,84.0 Z", "g"], ["path", "M695.0,124.0 L743.0,124.0 A48,48 0 0 0 695.0,76.0 Z", "g"]], "crop": [-20, 0, 868, 204], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: all the right angles.",
+  "steps": [
+   "The checker fits A.",
+   "B is bigger than the checker. It is not a right angle.",
+   "C is turned. The checker fits C.",
+   "D is smaller than the checker. It is not a right angle.",
+   "So circle A and C."
+  ],
+  "why": "A right angle is a quarter turn. It stays a right angle when we turn it.",
+  "say": [
+   "A and C fit.",
+   "B is bigger.",
+   "D is smaller."
+  ],
+  "answer": "A and C are right angles.",
+  "pic": {
+   "fp": "w1l1ml",
+   "make": [
+    ["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 2, ""]], "as": "circle"}],
+    ["Fold it in half again. Now it has 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Your folded paper is 1 of the 4 parts. Its corner is a right angle. This is your checker.", {"k": "frac", "items": [[1, 4, "checker"]], "as": "circle"}],
+    ["Put the checker on each angle: corner on the dot, 1 side on a line.", {"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"]], "crop": [-20, -20, 862, 224]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. Which ones look like the corner of a paper?", {"k": "own"}],
+    ["Put the checker on A. Line up 1 side. Does the other side fit?", {"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"]], "crop": [-20, -20, 862, 224]}],
+    ["Now put the checker on B. Is there a space, or does it fit?", {"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"], ["path", "M282.7,121.2 L330.7,121.2 A48,48 0 0 0 282.7,73.2 Z", "g"]], "crop": [-20, -20, 862, 224]}],
+    ["Now C. It is turned, and you turn the checker too. Does it fit?", {"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"], ["path", "M282.7,121.2 L330.7,121.2 A48,48 0 0 0 282.7,73.2 Z", "g"], ["path", "M574.1,27.3 L529.0,43.7 A48,48 0 0 0 590.5,72.4 Z", "g"]], "crop": [-20, -20, 862, 224]}],
+    ["Now D. Line up 1 side. Look at the other line.", {"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"], ["path", "M282.7,121.2 L330.7,121.2 A48,48 0 0 0 282.7,73.2 Z", "g"], ["path", "M574.1,27.3 L529.0,43.7 A48,48 0 0 0 590.5,72.4 Z", "g"], ["path", "M689.7,124.0 L734.8,107.6 A48,48 0 0 0 673.3,78.9 Z", "g"]], "crop": [-20, -20, 862, 224]}],
+    ["So circle every angle that fits the checker exactly.", [{"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"], ["path", "M282.7,121.2 L330.7,121.2 A48,48 0 0 0 282.7,73.2 Z", "g"], ["path", "M574.1,27.3 L529.0,43.7 A48,48 0 0 0 590.5,72.4 Z", "g"], ["path", "M689.7,124.0 L734.8,107.6 A48,48 0 0 0 673.3,78.9 Z", "g"]], "crop": [-20, -20, 862, 224], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
  }
 }

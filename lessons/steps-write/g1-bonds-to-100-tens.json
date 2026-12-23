@@ -91,68 +91,115 @@
  "pre-2": {
   "goal": "We find: the missing numbers in 60, 70, 80, ?, ?",
   "steps": [
-   "Each number is 10 more.",
-   "80 and 10 more is 90.",
-   "90 and 10 more is 100.",
-   "So 60, 70, 80, 90, 100."
+   "Count in 10s. Each number is 10 more.",
+   "Start at 80. Add 1 ten. Then add 1 more ten.",
+   "So 80, 90, 100. The missing numbers are 90 and 100."
   ],
   "why": "We count in 10s. After 80 come 90 and 100.",
   "say": [
    "I count in 10s.",
    "60, 70, 80, 90, 100."
   ],
-  "answer": "The missing numbers are 90 and 100."
+  "answer": "The missing numbers are 90 and 100.",
+  "pic": {
+   "fp": "123xss4",
+   "see": [
+    ["Read the numbers: 60, 70, 80.", {"k": "own", "marks": [["ring", 4, 4, 144, 46]], "crop": [0, -44, 248, 100]}],
+    ["Look at the jumps. Each number is 10 more.", {"k": "own", "marks": [["path", "M28 0Q52.0 -28 76 0", "r"], ["t", 52.0, -31, "+10", "r", 28], ["path", "M76 0Q100.0 -28 124 0", "r"], ["t", 100.0, -31, "+10", "r", 28]], "crop": [0, -44, 248, 100]}],
+    ["So jump 10 more, and 10 more. Write the 2 numbers.", {"k": "own", "marks": [["path", "M28 0Q52.0 -28 76 0", "r"], ["t", 52.0, -31, "+10", "r", 28], ["path", "M76 0Q100.0 -28 124 0", "r"], ["t", 100.0, -31, "+10", "r", 28], ["path", "M124 0Q148.0 -28 172 0", "r"], ["t", 148.0, -31, "+10", "r", 28], ["path", "M172 0Q196.0 -28 220 0", "r"], ["t", 196.0, -31, "+10", "r", 28]], "crop": [0, -44, 248, 100]}]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: the bonds we see, 3 + 7 and 30 + 70.",
   "steps": [
-   "Count the sticks: 3 and 7.",
-   "3 + 7 = 10.",
-   "Each stick is 1 ten. 3 tens and 7 tens.",
-   "3 tens + 7 tens = 10 tens = 100.",
+   "Count the rods: 3 and 7.",
+   "Each rod is 1 ten. We see 3 tens and 7 tens.",
    "So 3 + 7 = 10 and 30 + 70 = 100."
   ],
   "why": "3 + 7 = 10, so 3 tens + 7 tens = 10 tens, which is 100.",
   "say": [
    "3 tens and 7 tens.",
    "That is 10 tens.",
-   "10 tens is 100.",
    "30 + 70 = 100."
   ],
-  "answer": "The bonds are 3 + 7 = 10 and 30 + 70 = 100."
+  "answer": "The bonds are 3 + 7 = 10 and 30 + 70 = 100.",
+  "pic": {
+   "fp": "15uip5y",
+   "make": [
+    ["Take 3 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "3 rods"}]]}],
+    ["Take 7 more rods. Put them next to the 3 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 rods"}], ["b10", 0, 7, 0, {"lab": "7 rods"}], {"gap": 50}]]}],
+    ["Count all the rods. Then count them in 10s: 10, 20...", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 rods"}], ["b10", 0, 7, 0, {"lab": "7 rods"}], {"gap": 50}], ["eq", "3 rods + 7 rods = [?] rods", 30]]}]
+   ],
+   "see": [
+    ["Count the yellow rods: 3.", {"k": "own", "marks": [["path", "M0 0H148V62H0Z", "b"]], "crop": [-6, -6, 410, 149]}],
+    ["Count the green rods: 7.", {"k": "own", "marks": [["path", "M184 0H332V138H184Z", "b"]], "crop": [-6, -6, 410, 149]}],
+    ["Each rod is 1 ten. 3 tens is 30. 7 tens is 70.", {"k": "own", "marks": [["t", 74, 79, "30", "r", 28], ["t", 362, 68.5, "70", "g", 28]], "crop": [-6, -6, 410, 149]}],
+    ["Start at 30. Jump 70 more. Where do you stop?", [{"k": "own", "marks": [["t", 74, 79, "30", "r", 28], ["t", 362, 68.5, "70", "g", 28]], "crop": [-6, -6, 410, 149], "h": 165}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[30, "", "r"]], "jumps": [[30, 100, "+70"]], "ask": [100]}]],
+    ["So write the 2 bonds.", [{"k": "own", "marks": [["t", 74, 79, "30", "r", 28], ["t", 362, 68.5, "70", "g", 28]], "crop": [-6, -6, 410, 149], "h": 165}, {"k": "eq", "rows": ["3 + 7 = ?", "30 + 70 = ?"]}]]
+   ]
+  }
  },
  "ido-1": {
-  "goal": "We find: the bonds we see, 1 + 9 and 10 + 90.",
+  "goal": "We find: the bonds we see, 1 + 9 and 10 + ?.",
   "steps": [
-   "Count the sticks: 1 and 9.",
-   "1 + 9 = 10.",
-   "1 ten and 9 tens make 10 tens.",
+   "Count the rods: 1 and 9.",
+   "Each rod is 1 ten. We see 1 ten and 9 tens.",
    "So 1 + 9 = 10 and 10 + 90 = 100."
   ],
   "why": "1 + 9 = 10, so 1 ten + 9 tens = 10 tens, which is 100.",
   "say": [
    "1 ten and 9 tens.",
-   "They make 10 tens.",
+   "That is 10 tens.",
    "10 + 90 = 100."
   ],
-  "answer": "The bonds are 1 + 9 = 10 and 10 + 90 = 100."
+  "answer": "The bonds are 1 + 9 = 10 and 10 + 90 = 100.",
+  "pic": {
+   "fp": "1oyhfu0",
+   "make": [
+    ["Take 1 rod. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}]]}],
+    ["Take 9 more rods. Put them next to the first rod.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["b10", 0, 9, 0, {"lab": "9 rods"}], {"gap": 50}]]}],
+    ["Count all the rods. Then count them in 10s: 10, 20...", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["b10", 0, 9, 0, {"lab": "9 rods"}], {"gap": 50}], ["eq", "1 rod + 9 rods = [?] rods", 30]]}]
+   ],
+   "see": [
+    ["Count the yellow rod: 1.", {"k": "own", "marks": [["path", "M0 0H148V24H0Z", "b"]], "crop": [-6, -6, 410, 187]}],
+    ["Count the green rods: 9.", {"k": "own", "marks": [["path", "M184 0H332V176H184Z", "b"]], "crop": [-6, -6, 410, 187]}],
+    ["Each rod is 1 ten. 1 ten is 10. Count the green rods in 10s.", {"k": "own", "marks": [["t", 74, 41, "10", "r", 28], ["t", 362, 87.5, "?", "g", 28]], "crop": [-6, -6, 410, 187]}],
+    ["Start at 10. Jump to 100. How big is the jump?", [{"k": "own", "marks": [["t", 74, 41, "10", "r", 28], ["t", 382, 87.5, "?", "g", 28]], "crop": [-6, -6, 434, 187], "h": 165}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[10, "", "r"]], "jumps": [[10, 100, "?"]]}]],
+    ["So write the 2 bonds.", [{"k": "own", "marks": [["t", 74, 41, "10", "r", 28], ["t", 382, 87.5, "?", "g", 28]], "crop": [-6, -6, 434, 187], "h": 165}, {"k": "eq", "rows": ["1 + 9 = ?", "10 + ? = 100"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: how many more make 100, 70 + ? = 100.",
   "steps": [
    "Count the red rows: 7 tens. That is 70.",
-   "Count the white rows: 3 tens. That is 30.",
-   "7 + 3 = 10, so 7 tens + 3 tens = 10 tens.",
-   "So 70 + 30 = 100."
+   "Count the white rows: 3 tens.",
+   "7 tens and 3 tens make 10 tens.",
+   "So 3 tens is 30. 70 + 30 = 100."
   ],
   "why": "7 + 3 = 10, so 70 + 30 = 100.",
   "say": [
    "7 tens and 3 tens.",
    "That is 10 tens.",
-   "7 + 3 = 10.",
    "70 + 30 = 100."
   ],
-  "answer": "30 more make 100."
+  "answer": "30 more make 100.",
+  "pic": {
+   "fp": "ya9aji",
+   "make": [
+    ["Take 7 rods. This is 70.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}]]}],
+    ["Add 1 rod. Say 80.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "80", "a": [0, 1, 0]}]]}],
+    ["Keep adding rods. Stop at 10 rods. How many rods do you add?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "80", "a": [0, 1, 0]}], ["eq", "70 + [?] = 100", 32]]}]
+   ],
+   "see": [
+    ["Count the red rows. Each row is 10.", {"k": "own", "marks": [["path", "M8 7H370V182H8Z", "b"]]}],
+    ["Look at the white rows. Count them in 10s.", {"k": "own", "marks": [["path", "M8 182H370V257H8Z", "b"]]}],
+    ["Think of the bond to 10: 7 and how many make 10?", [{"k": "own", "marks": [["path", "M8 182H370V257H8Z", "b"]], "h": 170}, {"k": "gk", "p": [["row", ["pw", "10", ["7", "?"]], ["pw", "100", ["70", "?"]], {"gap": 70}]]}]],
+    ["Start at 70. Jump to 100. How big is the jump?", [{"k": "own", "marks": [["path", "M8 182H370V257H8Z", "b"]], "h": 170}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[70, "", "r"]], "jumps": [[70, 100, "?"]]}]],
+    ["So write how many more make 100.", [{"k": "own", "marks": [["path", "M8 182H370V257H8Z", "b"]], "h": 170}, {"k": "eq", "rows": ["70 + ? = 100"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the white part when the yellow is 50.",
@@ -169,23 +216,52 @@
    "5 + 5 = 10.",
    "50 + 50 = 100."
   ],
-  "answer": "The white is 50."
+  "answer": "The white is 50.",
+  "pic": {
+   "fp": "uq3l5u",
+   "make": [
+    ["Take 5 rods. This is 50.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}],
+    ["Add 1 rod. Say 60.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "60", "a": [0, 1, 0]}]]}],
+    ["Keep adding rods. Stop at 10 rods. How many rods do you add?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "60", "a": [0, 1, 0]}], ["eq", "50 + [?] = 100", 32]]}]
+   ],
+   "see": [
+    ["Look at the yellow rows: 5 rows of 10. This is 50.", {"k": "own", "marks": [["path", "M4 4H264V134H4Z", "b"]]}],
+    ["Look at the white rows. Count them in 10s.", {"k": "own", "marks": [["path", "M4 134H264V264H4Z", "b"]]}],
+    ["Think of the bond to 10: 5 and how many make 10?", [{"k": "own", "marks": [["path", "M4 134H264V264H4Z", "b"]], "h": 170}, {"k": "gk", "p": [["row", ["pw", "10", ["5", "?"]], ["pw", "100", ["50", "?"]], {"gap": 70}]]}]],
+    ["Start at 50. Jump to 100. How big is the jump?", [{"k": "own", "marks": [["path", "M4 134H264V264H4Z", "b"]], "h": 170}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[50, "", "r"]], "jumps": [[50, 100, "?"]]}]],
+    ["So write how many more make 100.", [{"k": "own", "marks": [["path", "M4 134H264V264H4Z", "b"]], "h": 170}, {"k": "eq", "rows": ["50 + ? = 100"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: how many more make 100, 90 + ? = 100.",
   "steps": [
    "90 is 9 tens. 100 is 10 tens.",
-   "9 + 1 = 10. So 9 tens needs 1 ten.",
-   "1 ten is 10.",
-   "So 90 + 10 = 100."
+   "9 + 1 = 10. 9 tens need 1 more ten.",
+   "So 1 ten is 10. 90 + 10 = 100."
   ],
   "why": "9 + 1 = 10, so 90 + 10 = 100.",
   "say": [
-   "9 tens needs 1 ten.",
+   "9 tens need 1 more ten.",
    "9 + 1 = 10.",
    "90 + 10 = 100."
   ],
-  "answer": "10 more make 100."
+  "answer": "10 more make 100.",
+  "pic": {
+   "fp": "ybo4o0",
+   "make": [
+    ["Take 9 rods. This is 90.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}],
+    ["Make 100 with 10 rods. Put them next to 90.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 10, 0, {"lab": "100"}], {"gap": 50}]]}],
+    ["How many more rods does 90 need? Each rod is 10.", "="]
+   ],
+   "see": [
+    ["Count the red rows. 9 rows of 10 is 90.", {"k": "own", "marks": [["path", "M8 7H370V232H8Z", "b"]]}],
+    ["Look at the white row. How many beads?", {"k": "own", "marks": [["path", "M8 232H370V257H8Z", "b"]]}],
+    ["Think of the bond to 10: 9 and how many make 10?", [{"k": "own", "marks": [["path", "M8 232H370V257H8Z", "b"]], "h": 170}, {"k": "gk", "p": [["row", ["pw", "10", ["9", "?"]], ["pw", "100", ["90", "?"]], {"gap": 70}]]}]],
+    ["Start at 90. Jump to 100. How big is the jump?", [{"k": "own", "marks": [["path", "M8 232H370V257H8Z", "b"]], "h": 170}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[90, "", "r"]], "jumps": [[90, 100, "?"]]}]],
+    ["So write how many more make 100.", [{"k": "own", "marks": [["path", "M8 232H370V257H8Z", "b"]], "h": 170}, {"k": "eq", "rows": ["90 + ? = 100"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: which is NOT a bond to 100.",
@@ -224,18 +300,31 @@
   "goal": "We find: the bonds we see, 2 + 8 and 20 + 80.",
   "steps": [
    "Count the rods: 2 and 8.",
-   "2 + 8 = 10.",
-   "In tens: 2 tens + 8 tens = 10 tens.",
+   "Each rod is 1 ten. We see 2 tens and 8 tens.",
    "So 2 + 8 = 10 and 20 + 80 = 100."
   ],
-  "why": "2 + 8 = 10, so 20 + 80 = 100.",
+  "why": "2 + 8 = 10, so 2 tens + 8 tens = 10 tens, which is 100.",
   "say": [
    "2 tens and 8 tens.",
    "That is 10 tens.",
-   "2 + 8 = 10.",
    "20 + 80 = 100."
   ],
-  "answer": "2 + 8 is 10 and 20 + 80 is 100."
+  "answer": "The bonds are 2 + 8 = 10 and 20 + 80 = 100.",
+  "pic": {
+   "fp": "157wjgm",
+   "make": [
+    ["Take 2 rods. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 rods"}]]}],
+    ["Take 8 more rods. Put them next to the 2 rods.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "2 rods"}], ["b10", 0, 8, 0, {"lab": "8 rods"}], {"gap": 50}]]}],
+    ["Count all the rods. Then count them in 10s: 10, 20...", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "2 rods"}], ["b10", 0, 8, 0, {"lab": "8 rods"}], {"gap": 50}], ["eq", "2 rods + 8 rods = [?] rods", 30]]}]
+   ],
+   "see": [
+    ["Count the yellow rods: 2.", {"k": "own", "marks": [["path", "M0 0H148V43H0Z", "b"]], "crop": [-6, -6, 410, 168]}],
+    ["Count the green rods: 8.", {"k": "own", "marks": [["path", "M184 0H332V157H184Z", "b"]], "crop": [-6, -6, 410, 168]}],
+    ["Each rod is 1 ten. 2 tens is 20. 8 tens is 80.", {"k": "own", "marks": [["t", 74, 60, "20", "r", 28], ["t", 362, 78.0, "80", "g", 28]], "crop": [-6, -6, 410, 168]}],
+    ["Start at 20. Jump 80 more. Where do you stop?", [{"k": "own", "marks": [["t", 74, 60, "20", "r", 28], ["t", 362, 78.0, "80", "g", 28]], "crop": [-6, -6, 410, 168], "h": 165}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[20, "", "r"]], "jumps": [[20, 100, "+80"]], "ask": [100]}]],
+    ["So write the 2 bonds.", [{"k": "own", "marks": [["t", 74, 60, "20", "r", 28], ["t", 362, 78.0, "80", "g", 28]], "crop": [-6, -6, 410, 168], "h": 165}, {"k": "eq", "rows": ["2 + 8 = ?", "20 + 80 = ?"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: 5 + ? = 10 and 50 + ? = 100",

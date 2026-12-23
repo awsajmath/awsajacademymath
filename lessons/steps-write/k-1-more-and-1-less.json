@@ -165,7 +165,21 @@
    "I go back 1.",
    "Noor's number is 13."
   ],
-  "answer": "Noor's number is 13."
+  "answer": "Noor's number is 13.",
+  "pic": {
+   "fp": "nnjqdh",
+   "make": [
+    ["Put a counter on 14 on a floor line.", {"k": "line", "lo": 10, "hi": 17, "step": 1, "ask": [13], "pts": [[14]], "lab": 1}],
+    ["14 is 1 more than Noor's number. Step back 1.", {"k": "line", "lo": 10, "hi": 17, "step": 1, "ask": [13], "pts": [[14]], "jumps": [[14, 13, "back 1"]], "lab": 1}],
+    ["Check: step on 1. Do you land on 14?", {"k": "line", "lo": 10, "hi": 17, "step": 1, "ask": [13], "pts": [[14]], "jumps": [[13, 14, "1 more"]], "lab": 1}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 14.", {"k": "own"}],
+    ["Noor's number and 1 more make 14.", {"k": "bar", "rows": [{"lab": "Noor", "parts": [[13, "?", "w"]]}, {"lab": "1 more", "parts": [[13, "", "w"], [1, "1", "g"]], "top": "14"}]}],
+    ["Find 14 on the track. Our number is just before.", {"k": "own", "crop": [0, -50, 646, 118], "marks": [["fill", 181, 7, 52, 52, "w"], ["t", 207.0, 33.0, "?", "b", 26], ["path", "M261.0 0 Q236.0 -40 211.0 0 M222.0 -5 L211.0 0 L212.0 -12", "r"], ["t", 236.0, -34, "back 1", "r", 22]]}],
+    ["So write Noor's number.", {"k": "gk", "p": [["eq", "1 more than [?] is 14", 38]]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many children now.",
@@ -275,11 +289,10 @@
  "youdo-8": {
   "goal": "We find: Yousef's number.",
   "steps": [
-   "1 less than the number is 15.",
-   "Then the number is 1 more than 15.",
-   "Step right 1 from 15.",
-   "Check: 1 less than 16 is 15.",
-   "So Yousef's number is 16."
+   "1 less than Yousef's number is 15.",
+   "The number is 1 more than 15.",
+   "Step on 1 from 15.",
+   "So 1 less than 16 is 15. Yousef's number is 16."
   ],
   "why": "1 less than 16 is 15.",
   "say": [
@@ -287,7 +300,21 @@
    "I go on 1.",
    "Yousef's number is 16."
   ],
-  "answer": "Yousef's number is 16."
+  "answer": "Yousef's number is 16.",
+  "pic": {
+   "fp": "wpt1jv",
+   "make": [
+    ["Put a counter on 15 on a floor line.", {"k": "line", "lo": 12, "hi": 19, "step": 1, "ask": [16], "pts": [[15]], "lab": 1}],
+    ["15 is 1 less than Yousef's number. Step on 1.", {"k": "line", "lo": 12, "hi": 19, "step": 1, "ask": [16], "pts": [[15]], "jumps": [[15, 16, "on 1"]], "lab": 1}],
+    ["Check: step back 1. Do you land on 15?", {"k": "line", "lo": 12, "hi": 19, "step": 1, "ask": [16], "pts": [[15]], "jumps": [[16, 15, "1 less"]], "lab": 1}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 15.", {"k": "own"}],
+    ["15 is 1 less. Yousef's number is 1 more than 15.", {"k": "bar", "rows": [{"lab": "Yousef", "parts": [[15, "15", "w"], [1, "1", "g"]], "top": "?"}, {"lab": "1 less", "parts": [[15, "15", "w"]]}]}],
+    ["Find 15 on the track. Our number is just after.", {"k": "own", "crop": [0, -50, 646, 118], "marks": [["fill", 355, 7, 52, 52, "w"], ["t", 381.0, 33.0, "?", "b", 26], ["path", "M327.0 0 Q352.0 -40 377.0 0 M366.0 -5 L377.0 0 L376.0 -12", "r"], ["t", 352.0, -34, "on 1", "r", 22]]}],
+    ["So write Yousef's number.", {"k": "gk", "p": [["eq", "1 less than [?] is 15", 38]]}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: the missing numbers.",
@@ -308,7 +335,7 @@
   "steps": [
    "Pick a number, like 12.",
    "1 less than 12 is 11.",
-   "1 more than 10 is 11.",
+   "11 is 1 more than the other number. Go back 1 from 11.",
    "So 1 less than 12 is 1 more than 10."
   ],
   "why": "Both sides make 11. Any 2 numbers 2 apart work.",
@@ -316,7 +343,22 @@
    "1 less than 12 is 11.",
    "1 more than 10 is 11."
   ],
-  "answer": "1 less than 12 is 1 more than 10. (Any 2 numbers 2 apart work.)"
+  "answer": "1 less than 12 is 1 more than 10. (Any 2 numbers 2 apart work.)",
+  "pic": {
+   "fp": "qtt593",
+   "make": [
+    ["Put a counter on 12.", {"k": "line", "lo": 8, "hi": 16, "step": 1, "pts": [[12]], "lab": 1}],
+    ["Step back 1. You land on 11.", {"k": "line", "lo": 8, "hi": 16, "step": 1, "pts": [[12]], "jumps": [[12, 11, "1 less"]], "lab": 1}],
+    ["Which number is 1 step before 11?", {"k": "line", "lo": 8, "hi": 16, "step": 1, "ask": [10], "pts": [[12]], "jumps": [[12, 11, "1 less"], [10, 11, "1 more"]], "lab": 1}]
+   ],
+   "see": [
+    ["Pick a number on the track, like 15.", {"k": "own", "marks": [["ring", 276, 6, 50, 50]]}],
+    ["1 less than 15 is 14.", {"k": "own", "crop": [0, -50, 602, 114], "marks": [["ring", 276, 6, 50, 50], ["path", "M297 0 Q274.0 -40 251 0 M262 -5 L251 0 L252 -12", "r"], ["t", 274.0, -34, "1 less", "r", 20]]}],
+    ["14 is 1 more than which number? Look for the ?.", {"k": "own", "crop": [0, -50, 602, 114], "marks": [["fill", 169.0, 8.0, 48, 46, "w"], ["t", 193, 31, "?", "b", 26], ["ring", 276, 6, 50, 50], ["path", "M297 0 Q274.0 -40 251 0 M262 -5 L251 0 L252 -12", "r"], ["t", 300, -34, "1 less", "r", 20], ["path", "M197 0 Q220.0 -40 243 0 M232 -5 L243 0 L242 -12", "g"], ["t", 194, -34, "1 more", "g", 20]]}],
+    ["So write your 2 numbers.", {"k": "gk", "p": [["eq", "1 less than [?] is 1 more than [?]", 32]]}]
+   ]
+  },
+  "note": "Many answers. The first number is 2 more than the second: 12 and 10, 15 and 13."
  },
  "youdo-7": {
   "goal": "We find: 1 less and 1 more than 15.",

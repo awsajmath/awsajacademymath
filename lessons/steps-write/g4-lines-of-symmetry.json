@@ -291,79 +291,198 @@
   "pic": {
    "fp": "1a997pf",
    "see": [
-    [
-     "Draw a hexagon. A side is 1 straight line. Start with this side: 1.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "reg": 6,
-        "sides": [
-         "1",
-         "",
-         "",
-         "",
-         "",
-         ""
-        ],
-        "trace": [
-         0
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Go round. Touch each side one time and count: 1, 2, 3 ...",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "reg": 6,
-        "sides": [
-         "1",
-         "2",
-         "3",
-         "",
-         "",
-         ""
-        ],
-        "trace": [
-         0,
-         1,
-         2
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count to the last side. Write how many sides there are.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "reg": 6,
-        "sides": [
-         "1",
-         "2",
-         "3",
-         "4",
-         "5",
-         " ?"
-        ],
-        "trace": [
-         0,
-         1,
-         2,
-         3,
-         4,
-         5
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a hexagon. A side is 1 straight line. Start with this side: 1.", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "", "", "", "", ""], "trace": [0]}]}],
+    ["Go round. Touch each side one time and count: 1, 2, 3 ...", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "", "", ""], "trace": [0, 1, 2]}]}],
+    ["So count to the last side. Write how many sides there are.", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "4", "5", " ?"], "trace": [0, 1, 2, 3, 4, 5]}]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the vertical line.",
+  "steps": [
+   "Vertical means straight up and down.",
+   "Line A goes flat across. Line C slants.",
+   "So line B goes straight up and down. Circle B."
+  ],
+  "why": "A vertical line goes straight up and down, like a flagpole.",
+  "say": [
+   "Vertical is up and down.",
+   "A is flat. C slants.",
+   "B is vertical."
+  ],
+  "answer": "Line B is vertical.",
+  "pic": {
+   "fp": "1ivfx8w",
+   "see": [
+    ["Look at the 3 lines. Point to A, B and C.", {"k": "own", "marks": []}],
+    ["Vertical means straight up and down, like a flagpole.", [{"k": "own", "marks": [], "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [0.35, 0], [0.35, 4], [3, 5], [0.35, 6], [0, 6]], "t": "flagpole: vertical", "c": "g"}]}]],
+    ["Stand a pencil straight up beside each line. Which line goes the same way?", {"k": "own", "marks": [["line", 90, 20, 90, 160, "r"], ["line", 240, 20, 240, 160, "r"], ["line", 440, 20, 440, 160, "r"]]}],
+    ["So circle the letter of the line that goes straight up and down.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes that have a line of symmetry.",
+  "steps": [
+   "A: the halves do not match on any fold. No.",
+   "B: fold down the middle. The halves match. Yes.",
+   "C: fold across the middle. The halves match. Yes.",
+   "D: the corners stick out on every fold. No.",
+   "E: fold down the middle. The halves match. Yes.",
+   "So circle B, C and E."
+  ],
+  "why": "A shape has a line of symmetry when one half folds exactly onto the other half.",
+  "say": [
+   "I fold the shape.",
+   "The halves match: symmetry.",
+   "The halves do not match: no."
+  ],
+  "answer": "Shapes B, C and E have a line of symmetry.",
+  "pic": {
+   "fp": "ggpv9a",
+   "make": [
+    ["Take paper copies of shapes A, B, C, D and E.", {"k": "own", "marks": []}],
+    ["Fold each shape on the blue line. Look at the 2 halves. Do they match?", {"k": "own", "marks": [["line", 290.8, 36, 290.8, 138, "b"], ["line", 416, 86.8, 566, 86.8, "b"], ["line", 690.8, 36, 690.8, 138, "b"], ["line", 890.8, 18, 890.8, 156, "b"], ["line", 41, 158, 114.34603174603174, 84.95396825396824, "b"]]}],
+    ["Try other folds too. Put each shape on the card that fits.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": [["halves match", "a line of symmetry"], ["halves do not match", "no line of symmetry"]], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the 5 shapes. A line of symmetry cuts a shape into 2 matching halves.", {"k": "own", "marks": []}],
+    ["Fold A on the blue line. The red line is the folded part. Does it match the other part?", [{"k": "own", "marks": [["path", "M4,4 L180,4 L180,172 L4,172 Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 41, 158, 114.34603174603174, 84.95396825396824, "b"], ["path", "M171.4,145.7 L53.6,145.7 L100.3,99.0 Z", "r"]], "crop": [-16, 0, 216, 170], "h": 260}]],
+    ["Fold B on the blue line. Does the red part match the other part?", [{"k": "own", "marks": [["path", "M204,4 L380,4 L380,172 L204,172 Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 290.8, 36, 290.8, 138, "b"], ["path", "M352.8,49.6 L290.8,49.6 L290.8,124.0 L352.8,124.0 Z", "r"]], "crop": [184, 0, 216, 170], "h": 260}]],
+    ["Fold C on the blue line. Does the red part match the other part?", [{"k": "own", "marks": [["path", "M404,4 L580,4 L580,172 L404,172 Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 416, 86.8, 566, 86.8, "b"], ["path", "M428.8,86.8 L428.8,105.4 L503.2,105.4 L503.2,133.3 L552.8,86.8 Z", "r"]], "crop": [384, 0, 216, 170], "h": 260}]],
+    ["Fold D on the blue line. Does the red part match the other part?", [{"k": "own", "marks": [["path", "M604,4 L780,4 L780,172 L604,172 Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 690.8, 36, 690.8, 138, "b"], ["path", "M724.9,49.6 L690.8,49.6 L690.8,124.0 L752.8,124.0 Z", "r"]], "crop": [584, 0, 216, 170], "h": 260}]],
+    ["Fold E on the blue line. Does the red part match the other part?", [{"k": "own", "marks": [["path", "M804,4 L980,4 L980,172 L804,172 Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 890.8, 18, 890.8, 156, "b"], ["path", "M890.8,29.5 L914.5,29.5 L948.1,63.1 L948.1,110.5 L914.5,144.1 L890.8,144.1 Z", "r"]], "crop": [784, 0, 216, 170], "h": 260}]],
+    ["So circle each shape where the 2 halves match.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["A", "B", "C", "D", "E"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with 4 sides and exactly 1 line of symmetry.",
+  "steps": [
+   "Draw a line straight down. This is the line of symmetry.",
+   "Draw 2 sides on the left. Make them different lengths.",
+   "Mark the matching corner on the right, 2 squares from the line.",
+   "So draw 2 matching sides on the right. The shape is a kite: 4 sides and 1 line of symmetry."
+  ],
+  "why": "The right side is the mirror of the left side, so the shape folds on the line. The top sides and the bottom sides have different lengths, so no other fold works.",
+  "say": [
+   "I draw the line first.",
+   "I draw 2 sides on the left.",
+   "I mirror them on the right."
+  ],
+  "answer": "For example: a kite with its 1 line of symmetry drawn.",
+  "pic": {
+   "fp": "1x11wyk",
+   "make": [
+    ["Take a paper square. Fold it in half. The dashed line is the fold.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "cut": [[3, 0, 3, 6]], "t": "open"}, {"p": [[0, 0], [3, 0], [3, 6], [0, 6]], "trace": [1], "t": "folded (fold in red)"}]}],
+    ["Keep it folded. Draw 2 slanted lines that start and end on the fold.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 6], [0, 6]], "trace": [1], "cut": [[3, 5.5, 0.8, 4.2], [0.8, 4.2, 3, 0.5]], "t": "folded (fold in red)"}]}],
+    ["Cut on the 2 lines. This piece is half of your shape. What will you see when you open it?", {"k": "shape", "shapes": [{"p": [[3, 0.5], [3, 5.5], [0.8, 4.2]], "trace": [0], "t": "half of the shape"}]}]
+   ],
+   "see": [
+    ["Look at the grid. We will draw one half first, then the matching half.", {"k": "own", "marks": []}],
+    ["Draw a line straight down on the grid. This is the line of symmetry.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"]]}],
+    ["Draw 2 slanted sides on the left. They start and end on the line.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"]]}],
+    ["Look at the left corner. How many squares is it from the line?", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["arrow", 86, 86, 162, 86, "g"], ["t", 126, 110, "?", "g", 24]]}],
+    ["It is 2 squares from the line. The matching corner is 2 squares away on the right.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["arrow", 86, 86, 162, 86, "g"], ["t", 126, 110, "2", "g", 24], ["arrow", 166, 86, 242, 86, "g"], ["t", 206, 110, "2", "g", 24], ["dot", 246, 86, "r"]]}],
+    ["So join the new corner to the 2 ends of the line. Count the sides.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["dot", 246, 86, "r"], ["t", 276, 86, "?", "r", 30]]}]
+   ]
+  },
+  "note": "Many answers are possible: a kite or a trapezoid with 2 equal slanted sides."
+ },
+ "youdo-4": {
+  "goal": "We find: how many lines of symmetry the pentagon has.",
+  "steps": [
+   "A line goes from a corner to the middle of the opposite side.",
+   "The 2 halves match. It is a line of symmetry.",
+   "Each corner gives 1 line.",
+   "So 5 corners give 5 lines. Circle d) 5."
+  ],
+  "why": "All the sides and corners are the same, so every corner gives a fold that matches.",
+  "say": [
+   "Start at a corner.",
+   "Go to the opposite side.",
+   "5 corners give 5 lines."
+  ],
+  "answer": "The pentagon has 5 lines of symmetry: d).",
+  "pic": {
+   "fp": "kzstuq",
+   "make": [
+    ["Cut out a paper pentagon like this one. All 5 sides are the same length.", {"k": "own", "marks": []}],
+    ["Fold it from the top corner to the middle of the opposite side. Do the halves match?", {"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["path", "M133,38 L223.4,103.6 L188.8,209.9 L133,209.9 Z", "r"]]}],
+    ["They match. Open it. Fold from the next corner to the middle of its opposite side.", {"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]]}],
+    ["Fold from each other corner too. Draw a line on each fold that matches. Count your lines.", [{"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]], "h": 230}, {"k": "eq", "rows": ["lines of symmetry = ?"]}]]
+   ],
+   "see": [
+    ["Look at the pentagon. Point to each corner.", {"k": "own", "marks": [["dot", 133, 38, "r"], ["dot", 223.4, 103.6, "r"], ["dot", 188.8, 209.9, "r"], ["dot", 77.2, 209.9, "r"], ["dot", 42.6, 103.6, "r"]]}],
+    ["Start at the top corner. Draw a line to the middle of the opposite side. Do the 2 halves match?", {"k": "own", "marks": [["dot", 133, 38, "r"], ["line", 133.0, 28.0, 133.0, 219.9, "b"]]}],
+    ["The 2 halves match. This is 1 line of symmetry.", {"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["path", "M133,38 L223.4,103.6 L188.8,209.9 L133,209.9 Z", "r"]]}],
+    ["Go to the next corner. Draw a line to the middle of its opposite side.", {"k": "own", "marks": [["dot", 223.4, 103.6, "r"], ["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]]}],
+    ["So each corner gives 1 line. Count the corners. Circle a), b), c) or d).", [{"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]], "h": 230}, {"k": "cards", "items": ["a) 1", "b) 2", "c) 4", "d) 5"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the shapes with more than 1 line of symmetry.",
+  "steps": [
+   "Kite A folds only left on right. 1 line. No.",
+   "Square B has 4 lines: up and down, across and 2 corner to corner. Yes.",
+   "Arrow C folds only top on bottom. 1 line. No.",
+   "Hexagon D has 6 lines. Yes.",
+   "So circle B and D."
+  ],
+  "why": "Each fold that matches is 1 line of symmetry. Some shapes have many.",
+  "say": [
+   "The kite and arrow have 1 line.",
+   "The square has 4 lines.",
+   "The hexagon has 6 lines."
+  ],
+  "answer": "B (the square) and D (the hexagon) have more than 1 line of symmetry.",
+  "pic": {
+   "fp": "40e1q8",
+   "make": [
+    ["Take paper copies of the kite A, the square B, the arrow C and the hexagon D.", {"k": "own", "marks": []}],
+    ["Fold each shape on the up and down line. Do the halves match?", {"k": "own", "marks": [["line", 96.4, 14, 96.4, 172, "b"], ["line", 307.4, 14, 307.4, 172, "b"], ["line", 518.4, 14, 518.4, 172, "b"], ["line", 729.4, 14, 729.4, 172, "b"]]}],
+    ["Open them. Fold each shape on the line across. Do the halves match now?", {"k": "own", "marks": [["line", 18.400000000000006, 92.4, 174.4, 92.4, "b"], ["line", 229.39999999999998, 92.4, 385.4, 92.4, "b"], ["line", 440.4, 92.4, 596.4, 92.4, "b"], ["line", 651.4, 92.4, 807.4, 92.4, "b"]]}],
+    ["Put each shape on a card. Did it match 1 time, or more than 1 time?", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["only 1 line", "more than 1 line"], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the 4 shapes. We fold each one 2 ways: left on right, then top on bottom.", {"k": "own", "marks": []}],
+    ["Kite A: the red line is the folded part. Does it match on both folds?", [{"k": "own", "marks": [["line", 96.4, 10, 96.4, 176, "b"], ["path", "M96.4,26.4 L136.0,69.3 L96.4,158.4 Z", "r"]], "crop": [-6, 4, 200, 180], "h": 190}, {"k": "own", "marks": [["line", 18.400000000000006, 92.4, 174.4, 92.4, "b"], ["path", "M67.1,92.4 L56.8,115.5 L96.4,158.4 L136.0,115.5 L125.7,92.4 Z", "r"]], "crop": [-6, 4, 200, 180], "h": 190}]],
+    ["Square B: does the red part match on both folds?", [{"k": "own", "marks": [["line", 307.4, 10, 307.4, 176, "b"], ["path", "M307.4,26.4 L373.4,26.4 L373.4,158.4 L307.4,158.4 Z", "r"]], "crop": [205, 4, 200, 180], "h": 190}, {"k": "own", "marks": [["line", 229.39999999999998, 92.4, 385.4, 92.4, "b"], ["path", "M241.4,92.4 L241.4,158.4 L373.4,158.4 L373.4,92.4 Z", "r"]], "crop": [205, 4, 200, 180], "h": 190}]],
+    ["Arrow C: does the red part match on both folds?", [{"k": "own", "marks": [["line", 518.4, 10, 518.4, 176, "b"], ["path", "M518.4,72.6 L584.4,72.6 L584.4,112.2 L518.4,112.2 Z", "r"]], "crop": [416, 4, 200, 180], "h": 190}, {"k": "own", "marks": [["line", 440.4, 92.4, 596.4, 92.4, "b"], ["path", "M452.4,92.4 L452.4,112.2 L531.6,112.2 L531.6,141.9 L584.4,92.4 Z", "r"]], "crop": [416, 4, 200, 180], "h": 190}]],
+    ["Hexagon D: does the red part match on both folds?", [{"k": "own", "marks": [["line", 729.4, 10, 729.4, 176, "b"], ["path", "M729.4,38.1 L762.4,38.1 L795.4,92.4 L762.4,146.7 L729.4,146.7 Z", "r"]], "crop": [627, 4, 200, 180], "h": 190}, {"k": "own", "marks": [["line", 651.4, 92.4, 807.4, 92.4, "b"], ["path", "M663.4,92.4 L696.4,146.7 L762.4,146.7 L795.4,92.4 Z", "r"]], "crop": [627, 4, 200, 180], "h": 190}]],
+    ["So circle every shape that matches on more than 1 fold.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Talal is wrong.",
+  "steps": [
+   "The 2 parts are equal in size. This is true.",
+   "Fold on the line. The corners do not touch.",
+   "One part does not cover the other part.",
+   "So the 2 parts do not match. Write match."
+  ],
+  "why": "Equal parts are not enough. On a line of symmetry, one half must fold exactly onto the other half.",
+  "say": [
+   "The parts are equal.",
+   "I fold on the line.",
+   "The 2 parts do not match."
+  ],
+  "answer": "When I fold, the 2 parts do not match. It is not a line of symmetry.",
+  "pic": {
+   "fp": "107n2rd",
+   "make": [
+    ["Cut out this paper parallelogram. Draw Talal's line on it.", {"k": "own", "marks": []}],
+    ["Fold it on the line. The red line shows the folded part.", {"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"]]}],
+    ["Put a finger on each corner. Do the corners of the 2 parts touch?", {"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"], ["dot", 195, 80, "r"], ["dot", 240, 80, "b"], ["dot", 240, 200, "r"], ["dot", 195, 200, "b"]]}]
+   ],
+   "see": [
+    ["Read what Talal says. Point to the line.", {"k": "own", "marks": []}],
+    ["Look at the 2 parts. They are equal in size. Talal is right about this.", {"k": "own", "marks": [["path", "M85,80 L140,80 L140,200 L40,200 Z", "o"], ["path", "M140,80 L240,80 L195,200 L140,200 Z", "g"]]}],
+    ["Now fold the left part over the line. It lands on the red line.", {"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"]]}],
+    ["Look at the top corner and the bottom corner. Does the red part cover the right part?", {"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"], ["ring", 182, 62, 72, 36], ["ring", 182, 182, 72, 36]]}],
+    ["So finish the sentence. Tell what the 2 parts do not do.", [{"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"]], "h": 230}, {"k": "eq", "rows": ["The 2 parts do not ?"], "size": 30}]]
    ]
   }
  }

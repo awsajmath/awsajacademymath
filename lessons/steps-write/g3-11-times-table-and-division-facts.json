@@ -196,11 +196,11 @@
  "wedo-3": {
   "goal": "We decide: is it true that the 11s always have 2 digits the same?",
   "steps": [
-   "99, 110 and 121 each have 2 digits the same.",
-   "Try the next one: 12 × 11 = 132.",
-   "The digits are 1, 3 and 2. No 2 digits are the same.",
-   "One number that breaks the rule makes it false.",
-   "So Fatima is wrong. Circle False."
+   "99 and 110 each have 2 digits the same.",
+   "12 × 11 = 132, so 132 is in the 11s.",
+   "Look at the digits of 132: 1, 3 and 2.",
+   "\"Always\" means every number. Check if 132 fits.",
+   "So 132 does not fit. Fatima is wrong. Circle False."
   ],
   "why": "132 is in the 11s, but its 3 digits are all different.",
   "say": [
@@ -208,7 +208,33 @@
    "1, 3 and 2 are all different.",
    "Fatima is wrong."
   ],
-  "answer": "Fatima is wrong, so we circle False."
+  "answer": "Fatima is wrong, so we circle False.",
+  "pic": {
+   "fp": "1rlhzpq",
+   "make": [
+    ["Make a floor number line in 11s. Stand on 88. Look: 8 and 8.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "pts": [[88, "start", "r"]]}],
+    ["Jump 11 to 99. Then jump 11 to 110.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"]]}],
+    ["Jump 11 two more times. What are the next 2 numbers?", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"], [110, 121, "+ 11"], [121, 132, "+ 11"]], "ask": [121, 132]}],
+    ["You land on 121, then 132.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110, 121, 132], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"], [110, 121, "+ 11"], [121, 132, "+ 11"]]}],
+    ["Make 121 and 132 with digit cards. Look for 2 cards the same.", [{"k": "cards", "items": ["1", "2", "1"]}, {"k": "cards", "items": ["1", "3", "2"]}]]
+   ],
+   "see": [
+    ["Look at the 3 numbers. Fatima says the 11s always have 2 digits the same.", {"k": "own"}],
+    ["Look at 99 and 110. Are 2 digits the same in each number?", {"k": "own", "marks": [["ring", 9, 9, 100, 56], ["ring", 119, 9, 100, 56]]}],
+    ["Yes. 99 has 9 and 9. 110 has 1 and 1.", {"k": "own", "marks": [["line", 43, 61, 57, 61, "r"], ["line", 61, 61, 75, 61, "r"], ["line", 148, 61, 161, 61, "r"], ["line", 163, 61, 176, 61, "r"]]}],
+    ["Now look at 132. Is it in the 11s? Count 12 jumps of 11.", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "line", "lo": 0, "hi": 132, "step": 11, "lab": [0, 55, 110], "jumps": [[0, 11, ""], [11, 22, ""], [22, 33, ""], [33, 44, ""], [44, 55, ""], [55, 66, ""], [66, 77, ""], [77, 88, ""], [88, 99, ""], [99, 110, ""], [110, 121, ""], [121, 132, ""]], "ask": [132]}]],
+    ["12 × 11 = 132. Yes, 132 is in the 11s.", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "line", "lo": 0, "hi": 132, "step": 11, "lab": [0, 55, 110, 132], "jumps": [[0, 11, ""], [11, 22, ""], [22, 33, ""], [33, 44, ""], [44, 55, ""], [55, 66, ""], [66, 77, ""], [77, 88, ""], [88, 99, ""], [99, 110, ""], [110, 121, ""], [121, 132, ""]]}]],
+    ["Look at the digits of 132. Are 2 digits the same?", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "cards", "items": ["1", "3", "2"]}]],
+    ["So does every number fit the word \"always\"? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    6
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 11 × 3 = ? (use 10 and 1)",
@@ -259,7 +285,22 @@
    "33 + 11 = 44.",
    "55 + 11 = 66."
   ],
-  "answer": "The missing numbers are 22, 44 and 66."
+  "answer": "The missing numbers are 22, 44 and 66.",
+  "pic": {
+   "fp": "1nv1nz1",
+   "make": [
+    ["Put 11 cubes in a cup: 10 cubes and 1 more.", {"k": "grp", "n": 1, "each": 11, "as": "cube", "names": ["11"]}],
+    ["Put more cups of 11 in a line. Count on 11 for each cup.", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "11", "names": ["11", "?", "33", "?", "55", "?"]}],
+    ["Try it with counters. Make 33. Get 1 ten and 1 one to add. What will the total be?", {"k": "gk", "p": [["row", ["col", ["t", "33"], ["pvc", [10, 1], [3, 3]]], ["col", ["t", "add 11"], ["pvc", [10, 1], [1, 1]]]]]}]
+   ],
+   "see": [
+    ["Look at the track. We know 11, 33 and 55. 3 boxes are empty.", {"k": "own", "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
+    ["Draw a number line. Start at 0. Each jump is 11.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[0, 11, "+ 11"]]}]],
+    ["Jump on from 11. Then jump on from 33 and 55.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[11, 22, "+ 11"], [33, 44, "+ 11"], [55, 66, "+ 11"]]}]],
+    ["To add 11, add 10, then add 1.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "21", "?"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 1"]], "at": [0, 10, 11]}]],
+    ["So add 11 to the number before each empty box. Write the 3 numbers.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 11 × ? = 77 and ? ÷ 11 = 4.",

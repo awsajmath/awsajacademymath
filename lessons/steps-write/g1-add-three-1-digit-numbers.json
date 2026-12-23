@@ -320,5 +320,123 @@
    "14 is not 15: False."
   ],
   "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14."
+ },
+ "pre-2": {
+  "goal": "We decide: which 2 numbers make 10?",
+  "steps": [
+   "Try 4 and 5. 4 + 5 = 9. It is not 10.",
+   "Try 5 and 6. 5 + 6 = 11. It is not 10.",
+   "Try 4 and 6.",
+   "So 4 + 6 = 10. Circle 4 and 6."
+  ],
+  "why": "4 on a ten frame leaves 6 empty squares.",
+  "say": [
+   "4 needs 6 to make 10.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10.",
+  "pic": {
+   "fp": "1cbk4zn",
+   "see": [
+    ["Take the 4. Draw 4 dots on a ten frame.", [{"k": "own", "marks": [["ring", 3, 3, 72, 72]], "h": 150}, {"k": "gk", "p": [["tf", 4, 0]]}]],
+    ["Try 5 more. Is the frame full?", [{"k": "own", "marks": [["ring", 3, 3, 72, 72], ["ring", 91, 3, 72, 72]], "h": 150}, {"k": "gk", "p": [["tf", 4, 5]]}]],
+    ["So find the number that fills the frame. Circle 2 numbers.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 4, 0, {"e": 1}]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the total of 5, 9 and 1.",
+  "steps": [
+   "Look for 2 numbers that make 10: 9 and 1.",
+   "9 + 1 = 10.",
+   "Now add the 5 to the 10.",
+   "So 10 + 5 = 15. 5 + 9 + 1 = 15."
+  ],
+  "why": "We can add in any order. Making 10 first is easy.",
+  "say": [
+   "9 and 1 make 10.",
+   "10 + 5 = 15.",
+   "The total is 15."
+  ],
+  "answer": "9 + 1 = 10, 10 + 5 = 15, and 5 + 9 + 1 = 15.",
+  "pic": {
+   "fp": "gi1tnu",
+   "make": [
+    ["Make 3 groups: 5, 9 and 1.", {"k": "gk", "p": [["col", ["cu", [[5, "r"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}], ["cu", [[1, "y"]], {"per": 11}]]]}],
+    ["Move the 1 next to the 9. The row is full.", {"k": "gk", "p": [["col", ["cu", [[5, "r"]], {"per": 10}], ["cu", [[9, "b"], [1, "y"]], {"per": 10}]]]}],
+    ["Put the 5 under the full row. Count on from 10.", {"k": "gk", "p": [["col", ["cu", [[9, "b"], [1, "y"]], {"per": 10}], ["cu", [[5, "r"]], {"per": 10}]]]}]
+   ],
+   "see": [
+    ["Count each group: 5, 9 and 1.", {"k": "own", "marks": [["ring", 0, 0, 192, 41], ["ring", 224, 0, 192, 78], ["ring", 448, 0, 40, 41]], "crop": [-6, -6, 500, 92]}],
+    ["Which 2 groups make 10? Loop 9 and 1.", {"k": "own", "marks": [["ring", 224, 0, 263, 78]], "crop": [-6, -6, 500, 92]}],
+    ["Draw 9 and 1 in one row. It is full.", [{"k": "own", "marks": [["ring", 224, 0, 263, 78]], "crop": [-6, -6, 500, 92], "h": 120}, {"k": "gk", "p": [["cu", [[9, "b"], [1, "y"]], {"per": 10}]]}]],
+    ["Jump 5 more on a number line from 10.", [{"k": "own", "marks": [["ring", 0, 0, 192, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 9, "9"], [9, 10, "1"], [10, 15, "5"]], "lab": [0, 9, 10], "ask": [15]}]],
+    ["So write the 3 answers.", [{"k": "own", "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "eq", "rows": ["9 + 1 = ?", "10 + 5 = ?", "5 + 9 + 1 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the total of 4, 8 and 2.",
+  "steps": [
+   "Count the groups: 4, 8 and 2.",
+   "8 and 2 make 10.",
+   "Now add the 4 to the 10.",
+   "So 10 + 4 = 14. 4 + 8 + 2 = 14."
+  ],
+  "why": "We can add in any order. Making 10 first is easy.",
+  "say": [
+   "8 and 2 make 10.",
+   "10 + 4 = 14.",
+   "The total is 14."
+  ],
+  "answer": "4 + 8 + 2 = 14.",
+  "pic": {
+   "fp": "bqakp7",
+   "make": [
+    ["Make 3 groups: 4, 8 and 2.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[8, "b"]], {"per": 11}], ["cu", [[2, "y"]], {"per": 11}]]]}],
+    ["Move the 2 next to the 8. The row is full.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 10}], ["cu", [[8, "b"], [2, "y"]], {"per": 10}]]]}],
+    ["Put the 4 under the full row. Count on from 10.", {"k": "gk", "p": [["col", ["cu", [[8, "b"], [2, "y"]], {"per": 10}], ["cu", [[4, "r"]], {"per": 10}]]]}]
+   ],
+   "see": [
+    ["Count each group: 4, 8 and 2.", {"k": "own", "marks": [["ring", 0, 0, 154, 41], ["ring", 186, 0, 192, 78], ["ring", 410, 0, 78, 41]], "crop": [-6, -6, 500, 92]}],
+    ["Which 2 groups make 10? Loop 8 and 2.", {"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92]}],
+    ["Draw 8 and 2 in one row. It is full.", [{"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92], "h": 120}, {"k": "gk", "p": [["cu", [[8, "b"], [2, "y"]], {"per": 10}]]}]],
+    ["Jump 4 more on a number line from 10.", [{"k": "own", "marks": [["ring", 0, 0, 154, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "ask": [14]}]],
+    ["So write the 3 numbers. Then write the total.", [{"k": "own", "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 cards that make 15.",
+  "steps": [
+   "Look for 2 cards that make 10: 9 and 1.",
+   "15 is 10 and some more.",
+   "Try 4: 10 + 4 = 14. It is too small.",
+   "So use 5: 10 + 5 = 15. 9 + 1 + 5 = 15."
+  ],
+  "why": "Make 10 first. Then find what makes 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "10 and 5 make 15.",
+   "9 + 1 + 5 = 15."
+  ],
+  "answer": "9 + 1 + 5 = 15.",
+  "pic": {
+   "fp": "6y36jb",
+   "make": [
+    ["Put out the 4 cards: 9, 1, 5 and 4.", {"k": "cards", "items": ["9", "1", "5", "4"]}],
+    ["Take 9 counters and 1 counter. They fill a row of 10.", {"k": "gk", "p": [["cu", [[9, "r"], [1, "b"]], {"per": 10}]]}],
+    ["We need 15. Put empty rings from 10 to 15.", {"k": "gk", "p": [["col", ["cu", [[9, "r"], [1, "b"]], {"per": 10}], ["cu", [[5, "e"]], {"per": 10}]]]}],
+    ["Count the empty rings. Find the card with that number.", [{"k": "cards", "items": ["5", "4"]}, {"k": "gk", "p": [["col", ["cu", [[9, "r"], [1, "b"]], {"per": 10}], ["cu", [[5, "e"]], {"per": 10}]]]}]]
+   ],
+   "see": [
+    ["Read the 4 cards. Look for 2 cards that make 10.", {"k": "own"}],
+    ["9 and 1 make 10. Loop them.", {"k": "own", "marks": [["ring", 1, 1, 164, 76]]}],
+    ["Draw a bar for 15. Draw 9 and 1 under it.", [{"k": "own", "marks": [["ring", 1, 1, 164, 76]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "?", "w", "d"]]}]}]],
+    ["Try the 4. Is the bar long enough?", [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 266, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [4, "4", "p"]]}]}]],
+    ["So find the card that fits. Write the number sentence.", [{"k": "own", "marks": [["ring", 178, 2, 74, 74], ["ring", 266, 2, 74, 74]], "h": 150}, {"k": "eq", "rows": ["9 + 1 + ? = 15"]}]]
+   ]
+  },
+  "note": "The 3 numbers can be in any order. 9, 1 and 5 are the only 3 cards that make 15."
  }
 }

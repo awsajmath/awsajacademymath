@@ -375,5 +375,35 @@
    "p.m. is after noon."
   ],
   "answer": "7:00 happens 2 times a day. 7:00 a.m. is in the morning."
+ },
+ "wedo-1": {
+  "goal": "We decide: does the clock show 5:03?",
+  "steps": [
+   "The short hand is just past 5. The hour is 5.",
+   "The long hand is on 3. Count in 5s: 5, 10, 15.",
+   "The 3 means 15 minutes, not 3 minutes.",
+   "So circle False. The clock shows 5:15."
+  ],
+  "why": "The long hand shows minutes. Each number on the clock is 5 minutes.",
+  "say": [
+   "The long hand is on 3.",
+   "Count in 5s: 5, 10, 15.",
+   "The time is 5:15."
+  ],
+  "answer": "False. The minute hand on 3 is 15 minutes past, so the time is 5:15.",
+  "pic": {
+   "fp": "1dtgsu9",
+   "make": [
+    ["Set a clock to 5:00. The long hand is on 12.", {"k": "gk", "p": [["clk", 5, 0]]}],
+    ["Move the long hand to the 1. This is 5 minutes, not 1 minute.", {"k": "gk", "p": [["clk", 5, 5, {"a": [0, 5]}]]}],
+    ["Move the long hand to the 2. Count in 5s: 5, 10. Now go on to the 3.", {"k": "gk", "p": [["clk", 5, 10, {"a": [0, 10]}]]}]
+   ],
+   "see": [
+    ["Look at the clock. The short hand is just past 5. The long hand is on 3.", {"k": "own"}],
+    ["Count in 5s from 12 to the long hand.", {"k": "own", "marks": [["t", 155.0, 4.7, "5", "r", 20], ["t", 195.3, 45.0, "10", "r", 20], ["t", 210.0, 100.0, "?", "r", 20]], "crop": [-26, -26, 252, 252]}],
+    ["Look at a clock for 5:03. The long hand is only 3 small marks past 12.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["clk", 5, 3, {"lab": "5:03"}]]}]],
+    ["So does Amal's clock show 5:03? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

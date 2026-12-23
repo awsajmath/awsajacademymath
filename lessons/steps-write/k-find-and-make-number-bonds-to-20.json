@@ -109,19 +109,33 @@
  "ido-0": {
   "goal": "We find: 6 + 4 = ? and 16 + 4 = ?",
   "steps": [
-   "Look at 1 frame: 6 red and 4 yellow.",
-   "6 + 4 fills the frame: 10.",
-   "Add a full ten to the 6: 16.",
-   "16 + 4 fills 2 frames: 20.",
+   "6 red and 4 yellow fill 1 frame.",
+   "Add a full ten to the 6: 16 red.",
+   "16 red and 4 yellow fill 2 frames.",
    "So 6 + 4 = 10 and 16 + 4 = 20."
   ],
-  "why": "6 + 4 = 10. One more ten makes 20.",
+  "why": "1 full frame is 10. One more ten makes 20.",
   "say": [
    "6 + 4 fills 1 frame.",
    "I add a ten to 6.",
-   "So 16 + 4 = 20."
+   "16 + 4 fills 2 frames."
   ],
-  "answer": "6 + 4 = 10 and 16 + 4 = 20."
+  "answer": "6 + 4 = 10 and 16 + 4 = 20.",
+  "pic": {
+   "fp": "13wn0xa",
+   "make": [
+    ["Take 1 ten frame. Put in 6 red counters.", {"k": "own", "crop": [0, 106, 238, 100], "marks": [["fill", 54, 160, 38, 38, "w"], ["fill", 100, 160, 38, 38, "w"], ["fill", 146, 160, 38, 38, "w"], ["fill", 192, 160, 38, 38, "w"]]}],
+    ["Fill the empty boxes with 4 yellow counters.", {"k": "own", "crop": [0, 106, 238, 100]}],
+    ["Put a full red frame on top. Now 16 are red.", {"k": "own"}],
+    ["Look at the 4 yellow. Are both frames full?", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M51,157 h186 v48 h-186 Z", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 frames. Find red and yellow.", {"k": "own"}],
+    ["Look at 1 frame: 6 red and 4 yellow. Is it full?", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M1,107 h236 v98 h-236 Z", "g"]]}],
+    ["Now look at both. 1 ten and 6 is 16 red.", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M1,1 h236 v204 h-236 Z", "g"]]}],
+    ["So 4 yellow fill the frames. Write the 2 totals.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["6 + 4 = ?", "16 + 4 = ?"], "size": 32}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 13 and ? make 20",
@@ -174,18 +188,32 @@
  "wedo-2": {
   "goal": "We decide: Rania says 14 + 16 = 20. True or false?",
   "steps": [
-   "Build 14 on the frames.",
+   "Build 14 on 2 ten frames.",
    "Count the empty boxes: 6.",
-   "14 + 6 = 20. 16 is too many.",
-   "So it is false. 14 + 6 = 20."
+   "16 is more than 6. 16 is too many.",
+   "So circle False. 14 + 6 = 20."
   ],
-  "why": "Only 6 more fills the frames. 14 + 16 is 30.",
+  "why": "Only 6 more fills the 2 frames. 14 + 16 is 30.",
   "say": [
-   "Only 1 part gets the ten.",
-   "14 + 6 = 20.",
-   "It is false."
+   "6 boxes are empty.",
+   "16 is too many.",
+   "14 + 6 = 20."
   ],
-  "answer": "It is false. 14 + 6 = 20."
+  "answer": "False. 14 + 6 = 20.",
+  "pic": {
+   "fp": "wvw9zj",
+   "make": [
+    ["Put 14 red counters on 2 ten frames.", {"k": "own"}],
+    ["Take 16 blue counters.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[16, "b"]], {"per": 11}]]}]],
+    ["Put blue in the empty boxes. Will all 16 fit?", [{"k": "gk", "p": [["tf", 14, 2]]}, {"k": "gk", "p": [["cu", [[14, "b"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at the 14 red.", {"k": "own"}],
+    ["Count the empty boxes.", {"k": "own", "marks": [["t", 512, 30, "1", "b", 26], ["t", 304, 82, "2", "b", 26], ["t", 356, 82, "3", "b", 26], ["t", 408, 82, "4", "b", 26], ["t", 460, 82, "5", "b", 26], ["t", 512, 82, "6", "b", 26]]}],
+    ["Rania adds 16. Look: do 16 fit in the empty boxes?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[16, "b"]], {"per": 11}]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 18 + 2 = 20, so 17 and ? make 20",
@@ -265,22 +293,35 @@
   "answer": "5 + 5 = 10 and 5 + 15 = 20."
  },
  "youdo-4": {
-  "goal": "We find: ? and 4 make 20",
+  "goal": "We find: the part that goes with 4 to make 20.",
   "steps": [
-   "The whole is 20.",
-   "One part is 4.",
+   "The whole is 20. One part is 4.",
    "Think: 6 + 4 = 10.",
-   "Add a ten to the 6: 16.",
+   "20 is 1 ten more than 10. Add a ten to the 6.",
    "So 16 and 4 make 20."
   ],
-  "why": "6 + 4 = 10, so 16 + 4 = 20.",
+  "why": "6 + 4 = 10. One more ten makes 20.",
   "say": [
    "20 is the whole.",
    "4 is a part.",
    "6 + 4 = 10.",
-   "So 16 + 4 = 20."
+   "16 + 4 = 20."
   ],
-  "answer": "The missing part is 16."
+  "answer": "16 and 4 make 20.",
+  "pic": {
+   "fp": "1xdxjgp",
+   "make": [
+    ["Fill 1 ten frame: 6 red and 4 blue.", {"k": "gk", "p": [["tf", 6, 4]]}],
+    ["That is 10. We need 20. Take 1 more frame.", {"k": "gk", "p": [["tf", 0, 0], ["tf", 6, 4]]}],
+    ["Fill it with red. Now how many are red?", {"k": "gk", "p": [["tf", 2, 0], ["tf", 6, 4]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 20. A part is 4.", {"k": "own"}],
+    ["First think of 10: 6 and 4 make 10.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 6, 4]]}]],
+    ["We need 20. Put 1 more red ten in the empty frame.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 0, 0], ["tf", 6, 4]]}]],
+    ["So write the missing part in the bar.", {"k": "own", "marks": [["t", 112, 124, "?", "r", 40]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which makes 20? Circle 1.",

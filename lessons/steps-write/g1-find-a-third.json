@@ -127,7 +127,21 @@
    "A third of 12 is 4.",
    "I circle False."
   ],
-  "answer": "False: a third of 12 is 4, not 6."
+  "answer": "False: a third of 12 is 4, not 6.",
+  "pic": {
+   "fp": "1jpd93s",
+   "make": [
+    ["Take 12 counters and 3 plates.", {"k": "grp", "n": 3, "each": 0, "left": 12}],
+    ["Put 1 counter on each plate. Do it again.", {"k": "grp", "n": 3, "each": 2, "left": 6}],
+    ["Go on until all 12 are shared. Count 1 plate.", {"k": "grp", "n": 3, "each": 4}]
+   ],
+   "see": [
+    ["Count the 12 counters. Is a third of 12 the same as 6?", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["1/3 of 12 = 6"]}]],
+    ["Cut the 12 counters into 3 equal groups.", {"k": "own", "marks": [["line", 80, 4, 80, 84, "b"], ["line", 152, 4, 152, 84, "b"]]}],
+    ["Point to 1 group. This is a third. Count it.", {"k": "own", "marks": [["line", 80, 4, 80, 84, "b"], ["line", 152, 4, 152, 84, "b"], ["path", "M8 7H77V81H8Z", "o"]]}],
+    ["So is it 6? Circle True or False.", [{"k": "own", "marks": [["line", 80, 4, 80, 84, "b"], ["line", 152, 4, 152, 84, "b"], ["path", "M8 7H77V81H8Z", "o"]], "h": 160}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the number when a third of it is 4.",
@@ -224,58 +238,116 @@
    "A third of 18 is 6.",
    "A third of 21 is 7."
   ],
-  "answer": "A third of 9 is 3, a third of 18 is 6, and a third of 21 is 7."
+  "answer": "A third of 9 is 3, a third of 18 is 6, and a third of 21 is 7.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Share 9 counters onto 3 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 3, "each": 1, "left": 6}],
+    ["Share 18 counters. Finish it. Count 1 plate.", {"k": "grp", "n": 3, "each": 3, "left": 9}],
+    ["Share 21 counters. Finish it. Count 1 plate.", {"k": "grp", "n": 3, "each": 4, "left": 9}]
+   ],
+   "see": [
+    ["Read the amounts: 9, 18, 21. Find a third of each.", {"k": "own", "marks": [["ring", 4, 56, 146, 152]]}],
+    ["Cut 9 into 3 equal parts. Which number 3 times makes 9?", [{"k": "own", "marks": [["ring", 4, 56, 296, 48]], "h": 190}, {"k": "bar", "rows": [{"lab": "", "parts": [[3.0, "?", "o"], [3.0, "?", "o"], [3.0, "?", "o"]], "top": "9"}]}]],
+    ["Cut 18 into 3 equal parts. Which number 3 times makes 18?", [{"k": "own", "marks": [["ring", 4, 108, 296, 48]], "h": 190}, {"k": "bar", "rows": [{"lab": "", "parts": [[6.0, "?", "o"], [6.0, "?", "o"], [6.0, "?", "o"]], "top": "18"}]}]],
+    ["Cut 21 into 3 equal parts. Which number 3 times makes 21?", [{"k": "own", "marks": [["ring", 4, 160, 296, 48]], "h": 190}, {"k": "bar", "rows": [{"lab": "", "parts": [[7.0, "?", "o"], [7.0, "?", "o"], [7.0, "?", "o"]], "top": "21"}]}]],
+    ["So write the 3 missing numbers in the table.", {"k": "own", "marks": [["t", 227, 80, "?", "b", 30], ["t", 227, 132, "?", "b", 30], ["t", 227, 184, "?", "b", 30]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: a third of 21.",
   "steps": [
+   "A third is 1 of 3 equal parts.",
    "Try a) 3: 3, 6, 9. Not 21.",
-   "Try b) 7: 7, 14, 21. Yes.",
    "Try c) 10: 10, 20, 30. Not 21.",
-   "So circle b) 7. Not a) 3 or c) 10."
+   "So try b) 7: 7, 14, 21. Yes. Circle b) 7."
   ],
   "why": "3 equal parts of 7 make 21: 7, 14, 21.",
   "say": [
    "3 equal parts make 21.",
    "7, 14, 21.",
-   "A third of 21 is 7.",
-   "I circle b."
+   "A third of 21 is 7."
   ],
-  "answer": "A third of 21 is 7, so circle b."
+  "answer": "A third of 21 is 7, so circle b.",
+  "pic": {
+   "fp": "19oew9j",
+   "make": [
+    ["Take 21 counters and 3 plates.", {"k": "grp", "n": 3, "each": 0, "left": 21}],
+    ["Put 1 counter on each plate. Do it again and again.", {"k": "grp", "n": 3, "each": 3, "left": 12}],
+    ["Go on until all 21 are shared. Count 1 plate.", {"k": "grp", "n": 3, "each": 5, "left": 6}]
+   ],
+   "see": [
+    ["The bar is 21. Count the equal parts.", {"k": "own", "crop": [0, -18, 312, 136]}],
+    ["Try a) 3 in each part: 3, 6, 9. Is it 21?", {"k": "own", "marks": [["t", 56, 80, "3", "b", 32], ["t", 156, 80, "3", "b", 32], ["t", 256, 80, "3", "b", 32], ["t", 106, 130, "3", "r", 26], ["t", 206, 130, "6", "r", 26], ["t", 300, 130, "9", "r", 26]], "crop": [0, -18, 312, 164]}],
+    ["Try b) 7 in each part: 7, 14 ... Is it 21?", {"k": "own", "marks": [["t", 56, 80, "7", "b", 32], ["t", 156, 80, "7", "b", 32], ["t", 256, 80, "7", "b", 32], ["t", 106, 130, "7", "r", 26], ["t", 206, 130, "14", "r", 26], ["t", 300, 130, "?", "r", 26]], "crop": [0, -18, 312, 164]}],
+    ["Try c) 10 in each part: 10, 20 ... Is it 21?", {"k": "own", "marks": [["t", 56, 80, "10", "b", 32], ["t", 156, 80, "10", "b", 32], ["t", 256, 80, "10", "b", 32], ["t", 106, 130, "10", "r", 26], ["t", 206, 130, "20", "r", 26], ["t", 300, 130, "?", "r", 26]], "crop": [0, -18, 312, 164]}],
+    ["So circle the number that makes 21.", [{"k": "own", "crop": [0, -18, 312, 136], "h": 170}, {"k": "gk", "p": [["opt", ["a) 3", "b) 7", "c) 10"], {}]]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: why Saad is wrong that a third of 12 is 3.",
   "steps": [
-   "Count Saad's groups: 4 groups of 3.",
+   "Count Saad's groups. Saad made 4 groups of 3.",
    "A third needs 3 equal groups.",
-   "Share 12 into 3 equal groups: 4 in each.",
-   "Saad is not right: Saad made 4 groups, not 3.",
-   "So Saad made 4 groups. A third needs 3. 1/3 of 12 = 4."
+   "Share 12 into 3 equal groups. Count 1 group.",
+   "So 1/3 of 12 = 4. Saad made 4 groups, not 3 groups."
   ],
-  "why": "A third of 12 needs 3 equal groups of 4, but Saad made 4 groups of 3.",
+  "why": "A third needs 3 equal groups, but Saad made 4 groups.",
   "say": [
    "A third needs 3 equal groups.",
    "Saad made 4 groups.",
    "A third of 12 is 4."
   ],
-  "answer": "Saad made 4 groups, but a third needs 3 groups, so a third of 12 is 4."
+  "answer": "Saad made 4 groups, but a third needs 3 groups, so a third of 12 is 4.",
+  "pic": {
+   "fp": "10klml9",
+   "make": [
+    ["Take 12 counters. Put 3 on each plate, like Saad.", {"k": "grp", "n": 4, "each": 3}],
+    ["Now use only 3 plates. Move the counters from plate 4.", {"k": "grp", "n": 3, "each": 3, "left": 3}],
+    ["Share the last 3 counters. Count 1 plate.", {"k": "grp", "n": 3, "each": 3, "left": 3}]
+   ],
+   "see": [
+    ["Look at Saad's plates. There are 3 counters on 1 plate.", {"k": "own", "marks": [["ring", 3, 3, 102, 102]]}],
+    ["Count Saad's groups.", {"k": "own", "marks": [["t", 54, 126, "1", "r", 26], ["t", 168, 126, "2", "r", 26], ["t", 282, 126, "?", "b", 26], ["t", 396, 126, "?", "b", 26]], "crop": [0, 0, 450, 146]}],
+    ["This bar is cut into thirds. Count the equal parts.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[1, 3, "1/3"]]}]],
+    ["Now cut 12 into thirds. How many are in 1 part?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "?", "o"], [4, "", "w"], [4, "", "w"]], "top": "12"}]}]],
+    ["So write the 3 missing numbers.", [{"k": "own", "h": 120}, {"k": "eq", "rows": ["Saad made ? groups.", "A third needs ? groups.", "1/3 of 12 = ?"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: how many of the 18 balls are not red.",
   "steps": [
    "Step 1: find a third of 18. Share into 3 equal groups.",
-   "A third of 18 is 6 (6, 12, 18). 6 balls are red.",
-   "Step 2: take away the red balls: 18 − 6 = 12.",
-   "So 12 balls are not red."
+   "A third of 18 is 6. 6 balls are red.",
+   "Step 2: take the red balls away from 18.",
+   "So 18 − 6 = 12. 12 balls are not red."
   ],
-  "why": "A third of 18 is 6 red balls, and 18 − 6 = 12 are not red.",
+  "why": "The red balls are 1 third. The other 2 thirds are not red.",
   "say": [
    "First find a third.",
    "Then take away.",
    "18 − 6 = 12.",
    "12 balls are not red."
   ],
-  "answer": "12 balls are not red."
+  "answer": "12 balls are not red.",
+  "pic": {
+   "fp": "l2zpfe",
+   "make": [
+    ["Take 18 counters and 3 plates.", {"k": "grp", "n": 3, "each": 0, "left": 18}],
+    ["Share the counters. Finish it. Count 1 plate.", {"k": "grp", "n": 3, "each": 5, "left": 3}],
+    ["1 plate is red. How many are on the other 2 plates?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "6", "names": ["red", "not red", "not red"], "ring": [1, 2]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the 18 balls.", {"k": "own"}],
+    ["Cut the 18 balls into 3 equal groups. Each group is a third.", {"k": "own", "marks": [["line", 122, 6, 122, 86, "b"], ["line", 236, 6, 236, 86, "b"]]}],
+    ["1 group is red. The other 2 groups are not red.", {"k": "own", "marks": [["fill", 121, 8, 113, 80, "w"], ["fill", 236, 8, 114, 80, "w"], ["path", "M129 10H232V84H129Z", "n"], ["path", "M240 10H348V84H240Z", "n"], ["t", 180, 47, "not red", "n", 26], ["t", 294, 47, "not red", "n", 26], ["path", "M8 8H122V86H8Z", "r"]]}],
+    ["Count the red group: 6. Draw a bar. Each part is 6.", [{"k": "own", "marks": [["fill", 121, 8, 113, 80, "w"], ["fill", 236, 8, 114, 80, "w"], ["path", "M129 10H232V84H129Z", "n"], ["path", "M240 10H348V84H240Z", "n"], ["t", 180, 47, "not red", "n", 26], ["t", 294, 47, "not red", "n", 26], ["path", "M8 8H122V86H8Z", "r"]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[6, "6 red", "r"], [6, "6", "w"], [6, "6", "w"]], "top": "18", "under": [[1, 2, "? not red"]]}]}]],
+    ["So write how many balls are not red.", [{"k": "own", "marks": [["fill", 121, 8, 113, 80, "w"], ["fill", 236, 8, 114, 80, "w"], ["path", "M129 10H232V84H129Z", "n"], ["path", "M240 10H348V84H240Z", "n"], ["t", 180, 47, "not red", "n", 26], ["t", 294, 47, "not red", "n", 26], ["path", "M8 8H122V86H8Z", "r"]], "h": 130}, {"k": "eq", "rows": ["18 − 6 = ?"]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 + 7 = ?",

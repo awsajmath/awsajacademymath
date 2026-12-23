@@ -92,233 +92,17 @@
   "pic": {
    "fp": "1ic13pe",
    "make": [
-    [
-     "Build 0.744: 7 tenths, 4 hundredths, 4 thousandths.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 7,
-        "h": 4,
-        "th": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Add thousandths until there are 10. That is 6 more. Exchange them for 1 hundredth.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 7,
-        "h": 4,
-        "th": 10
-       }
-      ],
-      "add": {
-       "th": 6
-      }
-     }
-    ],
-    [
-     "Now there are 5 hundredths. Add 5 more to make 10. Exchange them for 1 tenth.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 7,
-        "h": 10
-       }
-      ],
-      "add": {
-       "h": 5
-      }
-     }
-    ],
-    [
-     "Now there are 8 tenths. Add 2 more to make 1 whole. Count all the counters you added.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 10
-       }
-      ],
-      "add": {
-       "t": 2
-      }
-     }
-    ]
+    ["Build 0.744: 7 tenths, 4 hundredths, 4 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 4, "th": 4}]}],
+    ["Add thousandths until there are 10. That is 6 more. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 4, "th": 10}], "add": {"th": 6}}],
+    ["Now there are 5 hundredths. Add 5 more to make 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 10}], "add": {"h": 5}}],
+    ["Now there are 8 tenths. Add 2 more to make 1 whole. Count all the counters you added.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 10}], "add": {"t": 2}}]
    ],
    "see": [
-    [
-     "Draw a line from 744 to 1,000. Under it write the same numbers as decimals.",
-     {
-      "k": "dline",
-      "top": [
-       "whole",
-       "744",
-       "750",
-       "800",
-       "1,000"
-      ],
-      "bot": [
-       "decimal",
-       "0.744",
-       "0.75",
-       "0.8",
-       "1"
-      ],
-      "jumps": []
-     }
-    ],
-    [
-     "Jump 6 to get to 750.",
-     {
-      "k": "dline",
-      "top": [
-       "whole",
-       "744",
-       "750",
-       "800",
-       "1,000"
-      ],
-      "bot": [
-       "decimal",
-       "0.744",
-       "0.75",
-       "0.8",
-       "1"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "6"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 50 to get to 800.",
-     {
-      "k": "dline",
-      "top": [
-       "whole",
-       "744",
-       "750",
-       "800",
-       "1,000"
-      ],
-      "bot": [
-       "decimal",
-       "0.744",
-       "0.75",
-       "0.8",
-       "1"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "6"
-       ],
-       [
-        1,
-        2,
-        "50"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 200 to get to 1,000. On the bottom line this is 1.",
-     {
-      "k": "dline",
-      "top": [
-       "whole",
-       "744",
-       "750",
-       "800",
-       "1,000"
-      ],
-      "bot": [
-       "decimal",
-       "0.744",
-       "0.75",
-       "0.8",
-       "1"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "6"
-       ],
-       [
-        1,
-        2,
-        "50"
-       ],
-       [
-        2,
-        3,
-        "200"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 3 jumps. Write the whole number. Then write the decimal.",
-     [
-      {
-       "k": "dline",
-       "top": [
-        "whole",
-        "744",
-        "750",
-        "800",
-        "1,000"
-       ],
-       "bot": [
-        "decimal",
-        "0.744",
-        "0.75",
-        "0.8",
-        "1"
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "6"
-        ],
-        [
-         1,
-         2,
-         "50"
-        ],
-        [
-         2,
-         3,
-         "200"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "744 + ? = 1,000",
-        "0.744 + ? = 1"
-       ]
-      }
-     ]
-    ]
+    ["Draw a line from 744 to 1,000. Under it write the same numbers as decimals.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": []}],
+    ["Jump 6 to get to 750.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"]]}],
+    ["Jump 50 to get to 800.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"]]}],
+    ["Jump 200 to get to 1,000. On the bottom line this is 1.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "200"]]}],
+    ["So add the 3 jumps. Write the whole number. Then write the decimal.", [{"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "200"]]}, {"k": "eq", "rows": ["744 + ? = 1,000", "0.744 + ? = 1"]}]]
    ]
   }
  },
@@ -416,175 +200,17 @@
   "pic": {
    "fp": "1igbtes",
    "make": [
-    [
-     "Shade 12 squares for 0.12. Then shade 88 squares for 0.88. Is the square full?",
-     {
-      "k": "sq100",
-      "n": 12,
-      "n2": 88,
-      "names": [
-       "0.12 and 0.88"
-      ]
-     }
-    ],
-    [
-     "Shade 30 squares for 0.3. Count the empty squares. Is there room for 80?",
-     {
-      "k": "sq100",
-      "n": 30,
-      "names": [
-       "0.3"
-      ]
-     }
-    ],
-    [
-     "Shade 21 squares, then 79 squares. Is the square full?",
-     {
-      "k": "sq100",
-      "n": 21,
-      "n2": 79,
-      "names": [
-       "0.21 and 0.79"
-      ]
-     }
-    ],
-    [
-     "Shade 45 squares. Count the empty squares. Is there room for 65?",
-     {
-      "k": "sq100",
-      "n": 45,
-      "names": [
-       "0.45"
-      ]
-     }
-    ]
+    ["Shade 12 squares for 0.12. Then shade 88 squares for 0.88. Is the square full?", {"k": "sq100", "n": 12, "n2": 88, "names": ["0.12 and 0.88"]}],
+    ["Shade 30 squares for 0.3. Count the empty squares. Is there room for 80?", {"k": "sq100", "n": 30, "names": ["0.3"]}],
+    ["Shade 21 squares, then 79 squares. Is the square full?", {"k": "sq100", "n": 21, "n2": 79, "names": ["0.21 and 0.79"]}],
+    ["Shade 45 squares. Count the empty squares. Is there room for 65?", {"k": "sq100", "n": 45, "names": ["0.45"]}]
    ],
    "see": [
-    [
-     "0.12 + 0.88: make 2 jumps from 0. Do you land on 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.1,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.12,
-        "0.12"
-       ],
-       [
-        0.12,
-        1.0,
-        "0.88"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "0.3 + 0.8: 3 tenths and 8 tenths. Do you land on 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.1,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.3,
-        "0.3"
-       ],
-       [
-        0.3,
-        1.1,
-        "0.8"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "0.21 + 0.79: 21 hundredths and 79 hundredths.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.1,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.21,
-        "0.21"
-       ],
-       [
-        0.21,
-        1.0,
-        "0.79"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "0.45 + 0.65: 45 hundredths and 65 hundredths.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.1,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.45,
-        "0.45"
-       ],
-       [
-        0.45,
-        1.1,
-        "0.65"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "So circle every pair that makes 1.",
-     {
-      "k": "cards",
-      "items": [
-       "0.12 + 0.88",
-       "0.3 + 0.8",
-       "0.21 + 0.79",
-       "0.45 + 0.65"
-      ],
-      "w": 2
-     }
-    ]
+    ["0.12 + 0.88: make 2 jumps from 0. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.12, "0.12"], [0.12, 1.0, "0.88"]], "ring": [1]}],
+    ["0.3 + 0.8: 3 tenths and 8 tenths. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.3, "0.3"], [0.3, 1.1, "0.8"]], "ring": [1]}],
+    ["0.21 + 0.79: 21 hundredths and 79 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.21, "0.21"], [0.21, 1.0, "0.79"]], "ring": [1]}],
+    ["0.45 + 0.65: 45 hundredths and 65 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.45, "0.45"], [0.45, 1.1, "0.65"]], "ring": [1]}],
+    ["So circle every pair that makes 1.", {"k": "cards", "items": ["0.12 + 0.88", "0.3 + 0.8", "0.21 + 0.79", "0.45 + 0.65"], "w": 2}]
    ]
   }
  },
@@ -605,225 +231,17 @@
   "pic": {
    "fp": "6ysv8l",
    "make": [
-    [
-     "Build the 3 pieces: 0.4, 0.04 and 0.004.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4
-       },
-       {
-        "h": 4
-       },
-       {
-        "th": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Put them together. Add thousandths until there are 10. Exchange them for 1 hundredth.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4,
-        "h": 4,
-        "th": 10
-       }
-      ],
-      "add": {
-       "th": 6
-      }
-     }
-    ],
-    [
-     "Now there are 5 hundredths. Add more until there are 10. Exchange them for 1 tenth.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4,
-        "h": 10
-       }
-      ],
-      "add": {
-       "h": 5
-      }
-     }
-    ],
-    [
-     "Now there are 5 tenths. Add more until you have 1 whole. The counters you added are piece D.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 10
-       }
-      ],
-      "add": {
-       "t": 5
-      }
-     }
-    ]
+    ["Build the 3 pieces: 0.4, 0.04 and 0.004.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"h": 4}, {"th": 4}]}],
+    ["Put them together. Add thousandths until there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 4, "th": 10}], "add": {"th": 6}}],
+    ["Now there are 5 hundredths. Add more until there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 10}], "add": {"h": 5}}],
+    ["Now there are 5 tenths. Add more until you have 1 whole. The counters you added are piece D.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 10}], "add": {"t": 5}}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 1 m, 0.4 m, 0.04 m and 0.004 m.",
-     {
-      "k": "story",
-      "nums": [
-       "1 m",
-       "A 0.4 m",
-       "B 0.04 m",
-       "C 0.004 m"
-      ],
-      "q": "Find the length of piece D."
-     }
-    ],
-    [
-     "Draw the ribbon. A is orange, B is green, C is very small. The rest is D.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m",
-        "parts": [
-         [
-          0.4,
-          "A 0.4",
-          "o"
-         ],
-         [
-          0.04,
-          "",
-          "g"
-         ],
-         [
-          0.004,
-          "",
-          "p"
-         ],
-         [
-          0.556,
-          "D",
-          "w"
-         ]
-        ],
-        "under": []
-       }
-      ]
-     }
-    ],
-    [
-     "Write A, B and C in the chart. Each digit is in its own place. Put them together.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "rows": [
-       [
-        "A",
-        "0.4"
-       ],
-       [
-        "B",
-        "0.04"
-       ],
-       [
-        "C",
-        "0.004"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count on from A + B + C to 1,000 thousandths. Jump to 450, 500, then 1,000.",
-     {
-      "k": "open",
-      "stops": [
-       "A + B + C",
-       "450",
-       "500",
-       "1,000"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "6"
-       ],
-       [
-        1,
-        2,
-        "50"
-       ],
-       [
-        2,
-        3,
-        "500"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write A + B + C. Then add the jumps to find D.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "1 m",
-         "parts": [
-          [
-           0.4,
-           "A 0.4",
-           "o"
-          ],
-          [
-           0.04,
-           "",
-           "g"
-          ],
-          [
-           0.004,
-           "",
-           "p"
-          ],
-          [
-           0.556,
-           "D",
-           "w"
-          ]
-         ],
-         "under": [
-          [
-           0,
-           2,
-           "?"
-          ],
-          [
-           3,
-           3,
-           "?"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "A + B + C = ?",
-        "D = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 1 m, 0.4 m, 0.04 m and 0.004 m.", {"k": "story", "nums": ["1 m", "A 0.4 m", "B 0.04 m", "C 0.004 m"], "q": "Find the length of piece D."}],
+    ["Draw the ribbon. A is orange, B is green, C is very small. The rest is D.", {"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": []}]}],
+    ["Write A, B and C in the chart. Each digit is in its own place. Put them together.", {"k": "pv", "cols": "O . t h th", "rows": [["A", "0.4"], ["B", "0.04"], ["C", "0.004"]]}],
+    ["Count on from A + B + C to 1,000 thousandths. Jump to 450, 500, then 1,000.", {"k": "open", "stops": ["A + B + C", "450", "500", "1,000"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "500"]]}],
+    ["So write A + B + C. Then add the jumps to find D.", [{"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": [[0, 2, "?"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["A + B + C = ?", "D = ?"]}]]
    ]
   }
  },
@@ -906,167 +324,61 @@
   "pic": {
    "fp": "8p2ybd",
    "make": [
-    [
-     "A hundred square is 1. Shade 1 square. That is 0.01. How many squares are empty?",
-     {
-      "k": "sq100",
-      "n": 1,
-      "names": [
-       "0.01"
-      ]
-     }
-    ],
-    [
-     "Build 0.999: 9 tenths, 9 hundredths, 9 thousandths.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 9,
-        "h": 9,
-        "th": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Add thousandths until there are 10. Exchange 10 each time. You get 1 whole.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 9,
-        "h": 9,
-        "th": 10
-       }
-      ],
-      "add": {
-       "th": 1
-      }
-     }
-    ]
+    ["A hundred square is 1. Shade 1 square. That is 0.01. How many squares are empty?", {"k": "sq100", "n": 1, "names": ["0.01"]}],
+    ["Build 0.999: 9 tenths, 9 hundredths, 9 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 9, "h": 9, "th": 9}]}],
+    ["Add thousandths until there are 10. Exchange 10 each time. You get 1 whole.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 9, "h": 9, "th": 10}], "add": {"th": 1}}]
    ],
    "see": [
-    [
-     "Draw 1 whole as 100 hundredths. 0.01 is a very small part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 = 100 hundredths",
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          99,
-          "?",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Count on in hundredths from 1. Jump 9 to 10, then 90 to 100.",
-     {
-      "k": "open",
-      "stops": [
-       "1",
-       "10",
-       "100"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "9"
-       ],
-       [
-        1,
-        2,
-        "90"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now 0.999. Look at the line from 0.995 to 1. Each jump to the next mark is 1 thousandth.",
-     {
-      "k": "line",
-      "lo": 0.995,
-      "hi": 1,
-      "step": 0.001,
-      "lab": [
-       0.995,
-       1
-      ],
-      "pts": [
-       [
-        0.999,
-        "0.999"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump from 0.999 to 1. How many marks do you go?",
-     {
-      "k": "line",
-      "lo": 0.995,
-      "hi": 1,
-      "step": 0.001,
-      "lab": [
-       0.995,
-       1
-      ],
-      "pts": [
-       [
-        0.999,
-        "0.999"
-       ]
-      ],
-      "jumps": [
-       [
-        0.999,
-        1,
-        "?"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the 2 missing decimals.",
-     {
-      "k": "eq",
-      "rows": [
-       "1 = 0.01 + ?",
-       "1 = 0.999 + ?"
-      ]
-     }
-    ]
+    ["Draw 1 whole as 100 hundredths. 0.01 is a very small part.", {"k": "bar", "rows": [{"top": "1 = 100 hundredths", "parts": [[1, "", "o"], [99, "?", "w"]]}]}],
+    ["Count on in hundredths from 1. Jump 9 to 10, then 90 to 100.", {"k": "open", "stops": ["1", "10", "100"], "jumps": [[0, 1, "9"], [1, 2, "90"]]}],
+    ["Now 0.999. Look at the line from 0.995 to 1. Each jump to the next mark is 1 thousandth.", {"k": "line", "lo": 0.995, "hi": 1, "step": 0.001, "lab": [0.995, 1], "pts": [[0.999, "0.999"]]}],
+    ["Jump from 0.999 to 1. How many marks do you go?", {"k": "line", "lo": 0.995, "hi": 1, "step": 0.001, "lab": [0.995, 1], "pts": [[0.999, "0.999"]], "jumps": [[0.999, 1, "?"]]}],
+    ["So write the 2 missing decimals.", {"k": "eq", "rows": ["1 = 0.01 + ?", "1 = 0.999 + ?"]}]
    ]
   }
  },
  "youdo-5": {
   "goal": "We find: 0.236 + ? = 1 in the bar model.",
   "steps": [
-   "0.236 is 236 thousandths. 1 whole is 1,000 thousandths.",
-   "Count on from 236 to 240, then to 300.",
-   "Then count on in 100s from 300 to 1,000.",
-   "So 0.236 + 0.764 = 1."
+   "The whole is 1. One part is 0.236.",
+   "Jump to the next hundredth: 0.236 + 0.004 = 0.24.",
+   "Jump to the next tenth: 0.24 + 0.06 = 0.3.",
+   "Jump to 1: 1 − 0.3 = 0.7.",
+   "So 0.004 + 0.06 + 0.7 = 0.764, and 0.236 + 0.764 = 1."
   ],
-  "why": "236 + 764 = 1,000, so 0.236 + 0.764 = 1.",
+  "why": "The 3 jumps from 0.236 to 1 make the missing part.",
   "say": [
-   "The whole is 1,000 thousandths.",
-   "236 and 764 make 1,000."
+   "I jump from 0.236 to 1.",
+   "I add the 3 jumps.",
+   "0.236 and 0.764 make 1."
   ],
-  "answer": "0.236 + 0.764 = 1."
+  "answer": "0.236 + 0.764 = 1.",
+  "pic": {
+   "fp": "1pix2qc",
+   "make": [
+    ["Build 0.236 with counters: 2 tenths, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 6}]}],
+    ["Add 4 thousandths. How many thousandths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "add": {"th": 4}}],
+    ["Now there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "gone": {"th": 10}}],
+    ["Put the new hundredth in. Add 6 hundredths. How many hundredths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "add": {"h": 6}}],
+    ["Now there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "gone": {"h": 10}}],
+    ["Now there are 3 tenths. Add tenths until you have 10. Look at all you added.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3}]}, {"k": "tab", "head": ["", "tenths", "hundredths", "thousandths"], "rows": [["we added", "?", "6", "4"]], "first": true}]]
+   ],
+   "see": [
+    ["The top bar is 1. The bottom bar is 0.236 and a missing part.", {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}],
+    ["Start at 0.236. Jump to the next hundredth, 0.24. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "?"]]}]],
+    ["The jump is 0.004.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}]],
+    ["Now jump to the next tenth, 0.3. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "?"]]}]],
+    ["The jump is 0.06.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}]],
+    ["So find the jump from 0.3 to 1. Add the 3 jumps. Write the missing part.", [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "?"]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5,
+    5
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: QR 1 − QR 0.65 = ?",
@@ -1130,47 +442,9 @@
   "pic": {
    "fp": "376259",
    "see": [
-    [
-     "Draw a ten frame. It has room for 10 dots.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 5,
-      "on": 0,
-      "as": "dot",
-      "top": "10"
-     }
-    ],
-    [
-     "Color 7 dots.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 5,
-      "on": 7,
-      "as": "dot",
-      "top": "10"
-     }
-    ],
-    [
-     "So count the empty spaces. Write how many more make 10.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 7,
-       "as": "dot",
-       "top": "10"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "7 + ? = 10"
-       ]
-      }
-     ]
-    ]
+    ["Draw a ten frame. It has room for 10 dots.", {"k": "arr", "r": 2, "c": 5, "on": 0, "as": "dot", "top": "10"}],
+    ["Color 7 dots.", {"k": "arr", "r": 2, "c": 5, "on": 7, "as": "dot", "top": "10"}],
+    ["So count the empty spaces. Write how many more make 10.", [{"k": "arr", "r": 2, "c": 5, "on": 7, "as": "dot", "top": "10"}, {"k": "eq", "rows": ["7 + ? = 10"]}]]
    ]
   }
  },
@@ -1190,69 +464,9 @@
   "pic": {
    "fp": "3896zy",
    "see": [
-    [
-     "Mark 21 on a number line. We go to 100.",
-     {
-      "k": "line",
-      "lo": 20,
-      "hi": 100,
-      "step": 10,
-      "pts": [
-       [
-        21,
-        "21"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 9 to get to 30.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        21,
-        30,
-        "9"
-       ]
-      ]
-     }
-    ],
-    [
-     "So jump from 30 to 100. Add the 2 jumps and write the total.",
-     [
-      {
-       "k": "line",
-       "lo": 20,
-       "hi": 100,
-       "step": 10,
-       "pts": [
-        [
-         21,
-         "21"
-        ]
-       ],
-       "jumps": [
-        [
-         21,
-         30,
-         "9"
-        ],
-        [
-         30,
-         100,
-         "70"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "21 + ? = 100"
-       ]
-      }
-     ]
-    ]
+    ["Mark 21 on a number line. We go to 100.", {"k": "line", "lo": 20, "hi": 100, "step": 10, "pts": [[21, "21"]]}],
+    ["Jump 9 to get to 30.", {"+": 1, "jumps": [[21, 30, "9"]]}],
+    ["So jump from 30 to 100. Add the 2 jumps and write the total.", [{"k": "line", "lo": 20, "hi": 100, "step": 10, "pts": [[21, "21"]], "jumps": [[21, 30, "9"], [30, 100, "70"]]}, {"k": "eq", "rows": ["21 + ? = 100"]}]]
    ]
   }
  }

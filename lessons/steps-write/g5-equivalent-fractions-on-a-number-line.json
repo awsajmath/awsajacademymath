@@ -109,5 +109,513 @@
    "The next numbers are 9 and 12."
   ],
   "answer": "9, 12"
+ },
+ "ido-1": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 6 equal parts from 0 to 1. Each part is 1/6.",
+   "The point on line A is 2 parts from 0. It is 2/6.",
+   "Line B has 3 equal parts from 0 to 1. Count the parts from 0 to the point: 1.",
+   "So the point is 2/6 on line A and 1/3 on line B. 2/6 = 1/3."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in sixths.",
+   "Line B is in thirds.",
+   "Same point, two names."
+  ],
+  "answer": "2/6 = 1/3.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 6 equal parts.", {"k": "own", "marks": [["line", 105.0, -20, 105.0, 6, "k"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["line", 245.0, -20, 245.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 35.0, 26, "o"], ["fill", 105.0, -20, 35.0, 26, "o"], ["line", 105.0, -20, 105.0, 6, "k"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["line", 245.0, -20, 245.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 3 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 35.0, 26, "o"], ["fill", 105.0, -20, 35.0, 26, "o"], ["line", 105.0, -20, 105.0, 6, "k"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["line", 245.0, -20, 245.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 35.0, 26, "o"], ["fill", 105.0, -20, 35.0, 26, "o"], ["line", 105.0, -20, 105.0, 6, "k"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["line", 245.0, -20, 245.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 123.0, 17, 34, 34], ["ring", 123.0, 177, 34, 34]], "crop": [0, -14, 310, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 6. Write 6 in the bottom box.", {"k": "own", "marks": [["t", 87.5, 6, "1", "b", 20], ["t", 122.5, 6, "2", "b", 20], ["t", 157.5, 6, "3", "b", 20], ["t", 192.5, 6, "4", "b", 20], ["t", 227.5, 6, "5", "b", 20], ["t", 262.5, 6, "6", "b", 20], ["t", 140.0, 121, "6", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 32.0, 20, "o"], ["fill", 106.5, 24, 32.0, 20, "o"], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "6", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line B: do the same. There are 3 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 32.0, 20, "o"], ["fill", 106.5, 24, 32.0, 20, "o"], ["fill", 71.5, 184, 67.0, 20, "g"], ["t", 105.0, 166, "1", "b", 20], ["t", 175.0, 166, "2", "b", 20], ["t", 245.0, 166, "3", "b", 20], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "6", "b", 28], ["t", 140.0, 235, "?", "b", 28], ["t", 140.0, 281, "3", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 32.0, 20, "o"], ["fill", 106.5, 24, 32.0, 20, "o"], ["fill", 71.5, 184, 67.0, 20, "g"], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "6", "b", 28], ["t", 140.0, 235, "?", "b", 28], ["t", 140.0, 281, "3", "b", 28]], "crop": [0, -14, 310, 330]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 3 equal parts from 0 to 1. Each part is 1/3.",
+   "The point on line A is 1 part from 0. It is 1/3.",
+   "Line B has 9 equal parts from 0 to 1. Count the parts from 0 to the point: 3.",
+   "So the point is 1/3 on line A and 3/9 on line B. 1/3 = 3/9."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in thirds.",
+   "Line B is in ninths.",
+   "Same point, two names."
+  ],
+  "answer": "1/3 = 3/9.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 3 equal parts.", {"k": "own", "marks": [["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 9 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 93.33, 146, 93.33, 172, "k"], ["line", 116.67, 146, 116.67, 172, "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 163.33, 146, 163.33, 172, "k"], ["line", 186.67, 146, 186.67, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["line", 233.33, 146, 233.33, 172, "k"], ["line", 256.67, 146, 256.67, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["fill", 70.0, 146, 23.33, 26, "g"], ["line", 93.33, 146, 93.33, 172, "k"], ["line", 116.67, 146, 116.67, 172, "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 163.33, 146, 163.33, 172, "k"], ["line", 186.67, 146, 186.67, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["line", 233.33, 146, 233.33, 172, "k"], ["line", 256.67, 146, 256.67, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 123.0, 17, 34, 34], ["ring", 123.0, 177, 34, 34]], "crop": [0, -14, 310, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 3. Write 3 in the bottom box.", {"k": "own", "marks": [["t", 105.0, 6, "1", "b", 20], ["t", 175.0, 6, "2", "b", 20], ["t", 245.0, 6, "3", "b", 20], ["t", 140.0, 121, "3", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "3", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line B: do the same. There are 9 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["fill", 71.5, 184, 20.333333333333332, 20, "g"], ["fill", 94.83333333333333, 184, 20.333333333333332, 20, "g"], ["fill", 118.16666666666666, 184, 20.333333333333332, 20, "g"], ["t", 81.66666666666667, 166, "1", "b", 20], ["t", 105.0, 166, "2", "b", 20], ["t", 128.33333333333331, 166, "3", "b", 20], ["t", 151.66666666666666, 166, "4", "b", 20], ["t", 175.0, 166, "5", "b", 20], ["t", 198.33333333333331, 166, "6", "b", 20], ["t", 221.66666666666666, 166, "7", "b", 20], ["t", 245.0, 166, "8", "b", 20], ["t", 268.3333333333333, 166, "9", "b", 20], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "3", "b", 28], ["t", 140.0, 235, "?", "b", 28], ["t", 140.0, 281, "9", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["fill", 71.5, 184, 20.333333333333332, 20, "g"], ["fill", 94.83333333333333, 184, 20.333333333333332, 20, "g"], ["fill", 118.16666666666666, 184, 20.333333333333332, 20, "g"], ["t", 140.0, 75, "?", "b", 28], ["t", 140.0, 121, "3", "b", 28], ["t", 140.0, 235, "?", "b", 28], ["t", 140.0, 281, "9", "b", 28]], "crop": [0, -14, 310, 330]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 4 equal parts from 0 to 1. Each part is 1/4.",
+   "The point on line A is 3 parts from 0. It is 3/4.",
+   "Line B has 8 equal parts from 0 to 1. Count the parts from 0 to the point: 6.",
+   "So the point is 3/4 on line A and 6/8 on line B. 3/4 = 6/8."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in fourths.",
+   "Line B is in eighths.",
+   "Same point, two names."
+  ],
+  "answer": "3/4 = 6/8.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 4 equal parts.", {"k": "own", "marks": [["line", 122.5, -20, 122.5, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 227.5, -20, 227.5, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 52.5, 26, "o"], ["fill", 122.5, -20, 52.5, 26, "o"], ["fill", 175.0, -20, 52.5, 26, "o"], ["line", 122.5, -20, 122.5, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 227.5, -20, 227.5, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 8 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 52.5, 26, "o"], ["fill", 122.5, -20, 52.5, 26, "o"], ["fill", 175.0, -20, 52.5, 26, "o"], ["line", 122.5, -20, 122.5, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 227.5, -20, 227.5, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 96.25, 146, 96.25, 172, "k"], ["line", 122.5, 146, 122.5, 172, "k"], ["line", 148.75, 146, 148.75, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 201.25, 146, 201.25, 172, "k"], ["line", 227.5, 146, 227.5, 172, "k"], ["line", 253.75, 146, 253.75, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 52.5, 26, "o"], ["fill", 122.5, -20, 52.5, 26, "o"], ["fill", 175.0, -20, 52.5, 26, "o"], ["line", 122.5, -20, 122.5, 6, "k"], ["line", 175.0, -20, 175.0, 6, "k"], ["line", 227.5, -20, 227.5, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["fill", 70.0, 146, 26.25, 26, "g"], ["line", 96.25, 146, 96.25, 172, "k"], ["line", 122.5, 146, 122.5, 172, "k"], ["line", 148.75, 146, 148.75, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 201.25, 146, 201.25, 172, "k"], ["line", 227.5, 146, 227.5, 172, "k"], ["line", 253.75, 146, 253.75, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 210.5, 17, 34, 34], ["ring", 210.5, 177, 34, 34]], "crop": [0, -14, 310, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 4. Write 4 in the bottom box.", {"k": "own", "marks": [["t", 96.25, 6, "1", "b", 20], ["t", 148.75, 6, "2", "b", 20], ["t", 201.25, 6, "3", "b", 20], ["t", 253.75, 6, "4", "b", 20], ["t", 227.5, 121, "4", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 49.5, 20, "o"], ["fill", 124.0, 24, 49.5, 20, "o"], ["fill", 176.5, 24, 49.5, 20, "o"], ["t", 227.5, 75, "?", "b", 28], ["t", 227.5, 121, "4", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line B: do the same. There are 8 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 49.5, 20, "o"], ["fill", 124.0, 24, 49.5, 20, "o"], ["fill", 176.5, 24, 49.5, 20, "o"], ["fill", 71.5, 184, 23.25, 20, "g"], ["fill", 97.75, 184, 23.25, 20, "g"], ["fill", 124.0, 184, 23.25, 20, "g"], ["fill", 150.25, 184, 23.25, 20, "g"], ["fill", 176.5, 184, 23.25, 20, "g"], ["fill", 202.75, 184, 23.25, 20, "g"], ["t", 83.125, 166, "1", "b", 20], ["t", 109.375, 166, "2", "b", 20], ["t", 135.625, 166, "3", "b", 20], ["t", 161.875, 166, "4", "b", 20], ["t", 188.125, 166, "5", "b", 20], ["t", 214.375, 166, "6", "b", 20], ["t", 240.625, 166, "7", "b", 20], ["t", 266.875, 166, "8", "b", 20], ["t", 227.5, 75, "?", "b", 28], ["t", 227.5, 121, "4", "b", 28], ["t", 227.5, 235, "?", "b", 28], ["t", 227.5, 281, "8", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 49.5, 20, "o"], ["fill", 124.0, 24, 49.5, 20, "o"], ["fill", 176.5, 24, 49.5, 20, "o"], ["fill", 71.5, 184, 23.25, 20, "g"], ["fill", 97.75, 184, 23.25, 20, "g"], ["fill", 124.0, 184, 23.25, 20, "g"], ["fill", 150.25, 184, 23.25, 20, "g"], ["fill", 176.5, 184, 23.25, 20, "g"], ["fill", 202.75, 184, 23.25, 20, "g"], ["t", 227.5, 75, "?", "b", 28], ["t", 227.5, 121, "4", "b", 28], ["t", 227.5, 235, "?", "b", 28], ["t", 227.5, 281, "8", "b", 28]], "crop": [0, -14, 310, 330]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 5 equal parts from 0 to 1. Each part is 1/5.",
+   "The point on line A is 2 parts from 0. It is 2/5.",
+   "Line B has 10 equal parts from 0 to 1. Count the parts from 0 to the point: 4.",
+   "So the point is 2/5 on line A and 4/10 on line B. 2/5 = 4/10."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in fifths.",
+   "Line B is in tenths.",
+   "Same point, two names."
+  ],
+  "answer": "2/5 = 4/10.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 5 equal parts.", {"k": "own", "marks": [["line", 112.0, -20, 112.0, 6, "k"], ["line", 154.0, -20, 154.0, 6, "k"], ["line", 196.0, -20, 196.0, 6, "k"], ["line", 238.0, -20, 238.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 42.0, 26, "o"], ["fill", 112.0, -20, 42.0, 26, "o"], ["line", 112.0, -20, 112.0, 6, "k"], ["line", 154.0, -20, 154.0, 6, "k"], ["line", 196.0, -20, 196.0, 6, "k"], ["line", 238.0, -20, 238.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 10 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 42.0, 26, "o"], ["fill", 112.0, -20, 42.0, 26, "o"], ["line", 112.0, -20, 112.0, 6, "k"], ["line", 154.0, -20, 154.0, 6, "k"], ["line", 196.0, -20, 196.0, 6, "k"], ["line", 238.0, -20, 238.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 91.0, 146, 91.0, 172, "k"], ["line", 112.0, 146, 112.0, 172, "k"], ["line", 133.0, 146, 133.0, 172, "k"], ["line", 154.0, 146, 154.0, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 196.0, 146, 196.0, 172, "k"], ["line", 217.0, 146, 217.0, 172, "k"], ["line", 238.0, 146, 238.0, 172, "k"], ["line", 259.0, 146, 259.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 42.0, 26, "o"], ["fill", 112.0, -20, 42.0, 26, "o"], ["line", 112.0, -20, 112.0, 6, "k"], ["line", 154.0, -20, 154.0, 6, "k"], ["line", 196.0, -20, 196.0, 6, "k"], ["line", 238.0, -20, 238.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["fill", 70.0, 146, 21.0, 26, "g"], ["line", 91.0, 146, 91.0, 172, "k"], ["line", 112.0, 146, 112.0, 172, "k"], ["line", 133.0, 146, 133.0, 172, "k"], ["line", 154.0, 146, 154.0, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 196.0, 146, 196.0, 172, "k"], ["line", 217.0, 146, 217.0, 172, "k"], ["line", 238.0, 146, 238.0, 172, "k"], ["line", 259.0, 146, 259.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 137.0, 17, 34, 34], ["ring", 137.0, 177, 34, 34]], "crop": [0, -14, 310, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 5. Write 5 in the bottom box.", {"k": "own", "marks": [["t", 91.0, 6, "1", "b", 20], ["t", 133.0, 6, "2", "b", 20], ["t", 175.0, 6, "3", "b", 20], ["t", 217.0, 6, "4", "b", 20], ["t", 259.0, 6, "5", "b", 20], ["t", 154.0, 121, "5", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 39.0, 20, "o"], ["fill", 113.5, 24, 39.0, 20, "o"], ["t", 154.0, 75, "?", "b", 28], ["t", 154.0, 121, "5", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line B: do the same. There are 10 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 39.0, 20, "o"], ["fill", 113.5, 24, 39.0, 20, "o"], ["fill", 71.5, 184, 18.0, 20, "g"], ["fill", 92.5, 184, 18.0, 20, "g"], ["fill", 113.5, 184, 18.0, 20, "g"], ["fill", 134.5, 184, 18.0, 20, "g"], ["t", 80.5, 166, "1", "b", 20], ["t", 101.5, 166, "2", "b", 20], ["t", 122.5, 166, "3", "b", 20], ["t", 143.5, 166, "4", "b", 20], ["t", 164.5, 166, "5", "b", 20], ["t", 185.5, 166, "6", "b", 20], ["t", 206.5, 166, "7", "b", 20], ["t", 227.5, 166, "8", "b", 20], ["t", 248.5, 166, "9", "b", 20], ["t", 269.5, 166, "10", "b", 20], ["t", 154.0, 75, "?", "b", 28], ["t", 154.0, 121, "5", "b", 28], ["t", 154.0, 235, "?", "b", 28], ["t", 154.0, 281, "10", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 39.0, 20, "o"], ["fill", 113.5, 24, 39.0, 20, "o"], ["fill", 71.5, 184, 18.0, 20, "g"], ["fill", 92.5, 184, 18.0, 20, "g"], ["fill", 113.5, 184, 18.0, 20, "g"], ["fill", 134.5, 184, 18.0, 20, "g"], ["t", 154.0, 75, "?", "b", 28], ["t", 154.0, 121, "5", "b", 28], ["t", 154.0, 235, "?", "b", 28], ["t", 154.0, 281, "10", "b", 28]], "crop": [0, -14, 310, 330]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 4 equal parts from 0 to 1. Each part is 1/4.",
+   "The point on line A is 2 parts from 0. It is 2/4.",
+   "Line B has 2 equal parts from 0 to 1. Count the parts from 0 to the point: 1.",
+   "So the point is 2/4 on line A and 1/2 on line B. 2/4 = 1/2."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in fourths.",
+   "Line B is in halves.",
+   "Same point, two names."
+  ],
+  "answer": "2/4 = 1/2.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 4 equal parts.", {"k": "own", "marks": [["line", 130.0, -20, 130.0, 6, "k"], ["line", 190.0, -20, 190.0, 6, "k"], ["line", 250.0, -20, 250.0, 6, "k"], ["path", "M70,-20 H310 V6 H70 Z", "k"]], "crop": [0, -28, 340, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 60.0, 26, "o"], ["fill", 130.0, -20, 60.0, 26, "o"], ["line", 130.0, -20, 130.0, 6, "k"], ["line", 190.0, -20, 190.0, 6, "k"], ["line", 250.0, -20, 250.0, 6, "k"], ["path", "M70,-20 H310 V6 H70 Z", "k"]], "crop": [0, -28, 340, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 2 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 60.0, 26, "o"], ["fill", 130.0, -20, 60.0, 26, "o"], ["line", 130.0, -20, 130.0, 6, "k"], ["line", 190.0, -20, 190.0, 6, "k"], ["line", 250.0, -20, 250.0, 6, "k"], ["path", "M70,-20 H310 V6 H70 Z", "k"], ["line", 190.0, 146, 190.0, 172, "k"], ["path", "M70,146 H310 V172 H70 Z", "k"]], "crop": [0, -28, 340, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 60.0, 26, "o"], ["fill", 130.0, -20, 60.0, 26, "o"], ["line", 130.0, -20, 130.0, 6, "k"], ["line", 190.0, -20, 190.0, 6, "k"], ["line", 250.0, -20, 250.0, 6, "k"], ["path", "M70,-20 H310 V6 H70 Z", "k"], ["line", 190.0, 146, 190.0, 172, "k"], ["path", "M70,146 H310 V172 H70 Z", "k"]], "crop": [0, -28, 340, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 173.0, 17, 34, 34], ["ring", 173.0, 177, 34, 34]], "crop": [0, -14, 340, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 4. Write 4 in the bottom box.", {"k": "own", "marks": [["t", 100.0, 6, "1", "b", 20], ["t", 160.0, 6, "2", "b", 20], ["t", 220.0, 6, "3", "b", 20], ["t", 280.0, 6, "4", "b", 20], ["t", 190.0, 121, "4", "b", 28]], "crop": [0, -14, 340, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 57.0, 20, "o"], ["fill", 131.5, 24, 57.0, 20, "o"], ["t", 190.0, 75, "?", "b", 28], ["t", 190.0, 121, "4", "b", 28]], "crop": [0, -14, 340, 330]}],
+    ["Line B: do the same. There are 2 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 57.0, 20, "o"], ["fill", 131.5, 24, 57.0, 20, "o"], ["fill", 71.5, 184, 117.0, 20, "g"], ["t", 130.0, 166, "1", "b", 20], ["t", 250.0, 166, "2", "b", 20], ["t", 190.0, 75, "?", "b", 28], ["t", 190.0, 121, "4", "b", 28], ["t", 190.0, 235, "?", "b", 28], ["t", 190.0, 281, "2", "b", 28]], "crop": [0, -14, 340, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 57.0, 20, "o"], ["fill", 131.5, 24, 57.0, 20, "o"], ["fill", 71.5, 184, 117.0, 20, "g"], ["t", 190.0, 75, "?", "b", 28], ["t", 190.0, 121, "4", "b", 28], ["t", 190.0, 235, "?", "b", 28], ["t", 190.0, 281, "2", "b", 28]], "crop": [0, -14, 340, 330]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: two fractions for the same point.",
+  "steps": [
+   "Line A has 3 equal parts from 0 to 1. Each part is 1/3.",
+   "The point on line A is 2 parts from 0. It is 2/3.",
+   "Line B has 6 equal parts from 0 to 1. Count the parts from 0 to the point: 4.",
+   "So the point is 2/3 on line A and 4/6 on line B. 2/3 = 4/6."
+  ],
+  "why": "The points are the same distance from 0. Two fractions can name the same point.",
+  "say": [
+   "Line A is in thirds.",
+   "Line B is in sixths.",
+   "Same point, two names."
+  ],
+  "answer": "2/3 = 4/6.",
+  "pic": {
+   "fp": "11to6b0",
+   "make": [
+    ["Cut a paper strip as long as line A, from 0 to 1. Fold it into 3 equal parts.", {"k": "own", "marks": [["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["fill", 140.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"]], "crop": [0, -28, 310, 186]}],
+    ["Cut a strip as long as line B. It is the same length. Fold it into 6 equal parts.", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["fill", 140.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["line", 105.0, 146, 105.0, 172, "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["line", 245.0, 146, 245.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}],
+    ["Color strip B from 0 to the point. Strip A and strip B stop at the same place. How many parts?", {"k": "own", "marks": [["fill", 70.0, -20, 70.0, 26, "o"], ["fill", 140.0, -20, 70.0, 26, "o"], ["line", 140.0, -20, 140.0, 6, "k"], ["line", 210.0, -20, 210.0, 6, "k"], ["path", "M70,-20 H280 V6 H70 Z", "k"], ["fill", 70.0, 146, 35.0, 26, "g"], ["line", 105.0, 146, 105.0, 172, "k"], ["line", 140.0, 146, 140.0, 172, "k"], ["line", 175.0, 146, 175.0, 172, "k"], ["line", 210.0, 146, 210.0, 172, "k"], ["line", 245.0, 146, 245.0, 172, "k"], ["path", "M70,146 H280 V172 H70 Z", "k"]], "crop": [0, -28, 310, 344]}]
+   ],
+   "see": [
+    ["Look at line A and line B. They have the same length. The 2 points are at the same place.", {"k": "own", "marks": [["ring", 193.0, 17, 34, 34], ["ring", 193.0, 177, 34, 34]], "crop": [0, -14, 310, 330]}],
+    ["Line A: count the equal parts from 0 to 1. There are 3. Write 3 in the bottom box.", {"k": "own", "marks": [["t", 105.0, 6, "1", "b", 20], ["t", 175.0, 6, "2", "b", 20], ["t", 245.0, 6, "3", "b", 20], ["t", 210.0, 121, "3", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line A: color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["fill", 141.5, 24, 67.0, 20, "o"], ["t", 210.0, 75, "?", "b", 28], ["t", 210.0, 121, "3", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["Line B: do the same. There are 6 equal parts from 0 to 1. Color to the point.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["fill", 141.5, 24, 67.0, 20, "o"], ["fill", 71.5, 184, 32.0, 20, "g"], ["fill", 106.5, 184, 32.0, 20, "g"], ["fill", 141.5, 184, 32.0, 20, "g"], ["fill", 176.5, 184, 32.0, 20, "g"], ["t", 87.5, 166, "1", "b", 20], ["t", 122.5, 166, "2", "b", 20], ["t", 157.5, 166, "3", "b", 20], ["t", 192.5, 166, "4", "b", 20], ["t", 227.5, 166, "5", "b", 20], ["t", 262.5, 166, "6", "b", 20], ["t", 210.0, 75, "?", "b", 28], ["t", 210.0, 121, "3", "b", 28], ["t", 210.0, 235, "?", "b", 28], ["t", 210.0, 281, "6", "b", 28]], "crop": [0, -14, 310, 330]}],
+    ["So count the colored parts on each line. Write the 2 fractions.", {"k": "own", "marks": [["fill", 71.5, 24, 67.0, 20, "o"], ["fill", 141.5, 24, 67.0, 20, "o"], ["fill", 71.5, 184, 32.0, 20, "g"], ["fill", 106.5, 184, 32.0, 20, "g"], ["fill", 141.5, 184, 32.0, 20, "g"], ["fill", 176.5, 184, 32.0, 20, "g"], ["t", 210.0, 75, "?", "b", 28], ["t", 210.0, 121, "3", "b", 28], ["t", 210.0, 235, "?", "b", 28], ["t", 210.0, 281, "6", "b", 28]], "crop": [0, -14, 310, 330]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the number of equal parts from 0 to 1.",
+  "steps": [
+   "Find 0 and 1 on the line.",
+   "Start at 0. Count each space, not each mark: 1, 2, 3, ...",
+   "Stop at 1.",
+   "So there are 6 equal parts from 0 to 1."
+  ],
+  "why": "The spaces are the equal parts. The marks only show where a part starts or ends.",
+  "say": [
+   "Count the spaces.",
+   "Start at 0. Stop at 1.",
+   "There are 6 equal parts."
+  ],
+  "answer": "There are 6 equal parts from 0 to 1.",
+  "pic": {
+   "fp": "1ugm6h",
+   "see": [
+    ["Look at the line. Find 0 and 1.", {"k": "own", "marks": [["ring", 13, 60, 34, 38], ["ring", 223, 60, 34, 38]]}],
+    ["Start at 0. Color each space as you count: 1, 2, ... Go on to 1.", {"k": "own", "marks": [["fill", 31.5, 24, 32.0, 20, "o"], ["fill", 66.5, 24, 32.0, 20, "o"], ["t", 47.5, 6, "1", "b", 20], ["t", 82.5, 6, "2", "b", 20], ["t", 117.5, 6, "?", "b", 20]], "crop": [0, -14, 270, 160]}],
+    ["So count all the spaces from 0 to 1. Do not count the marks.", {"k": "own", "marks": [["fill", 31.5, 24, 32, 20, "o"], ["fill", 66.5, 24, 32, 20, "g"], ["fill", 101.5, 24, 32, 20, "o"], ["fill", 136.5, 24, 32, 20, "g"], ["fill", 171.5, 24, 32, 20, "o"], ["fill", 206.5, 24, 32, 20, "g"]], "crop": [0, -14, 270, 160]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the fraction at the point.",
+  "steps": [
+   "There are 6 equal parts from 0 to 1. Each part is 1/6.",
+   "Count the parts from 0 to the point: 1, 2, 3, 4.",
+   "So the point is 4/6."
+  ],
+  "why": "The bottom number tells the equal parts in 1. The top number tells the parts from 0 to the point.",
+  "say": [
+   "Six equal parts.",
+   "Four parts from 0.",
+   "The point is 4 sixths."
+  ],
+  "answer": "The point is 4/6.",
+  "pic": {
+   "fp": "dl7fug",
+   "make": [
+    ["Cut a paper strip as long as the line, from 0 to 1. Fold it into 6 equal parts.", {"k": "own", "marks": [["line", 65.0, -20, 65.0, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Count the 6 equal parts. What fraction is 1 part?", {"k": "own", "marks": [["line", 65.0, -20, 65.0, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"], ["t", 47.5, -7, "1", "b", 18], ["t", 82.5, -7, "2", "b", 18], ["t", 117.5, -7, "3", "b", 18], ["t", 152.5, -7, "4", "b", 18], ["t", 187.5, -7, "5", "b", 18], ["t", 222.5, -7, "6", "b", 18], ["t", 47.5, -44, "?", "b", 24]], "crop": [0, -66, 270, 224]}],
+    ["1 part is 1/6. Color it. Go on to the point. How many parts?", {"k": "own", "marks": [["fill", 30.0, -20, 35.0, 26, "o"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"], ["t", 47.5, -44, "1/6", "b", 24]], "crop": [0, -66, 270, 224]}]
+   ],
+   "see": [
+    ["Look at the point on the line. We want its fraction.", {"k": "own", "marks": [["ring", 155, 19, 30, 30]], "crop": [0, -14, 270, 170]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 47.5, 6, "1", "b", 20], ["t", 82.5, 6, "2", "b", 20], ["t", 117.5, 6, "3", "b", 20], ["t", 222.5, 6, "?", "b", 20], ["t", 170, 121, "?", "b", 40]], "crop": [0, -14, 270, 170]}],
+    ["There are 6. Write 6 at the bottom.", {"k": "own", "marks": [["t", 47.5, 6, "1", "b", 20], ["t", 82.5, 6, "2", "b", 20], ["t", 117.5, 6, "3", "b", 20], ["t", 152.5, 6, "4", "b", 20], ["t", 187.5, 6, "5", "b", 20], ["t", 222.5, 6, "6", "b", 20], ["t", 170, 121, "6", "b", 40]], "crop": [0, -14, 270, 170]}],
+    ["Color each part from 0 to the point. Each part is 1/6.", {"k": "own", "marks": [["fill", 31.5, 24, 32.0, 20, "o"], ["fill", 66.5, 24, 32.0, 20, "o"], ["fill", 101.5, 24, 32.0, 20, "o"], ["fill", 136.5, 24, 32.0, 20, "o"], ["t", 170, 75, "?", "b", 34], ["t", 170, 121, "6", "b", 40]], "crop": [0, -14, 270, 170]}],
+    ["So count the colored parts. Write the number on top.", {"k": "own", "marks": [["fill", 31.5, 24, 32.0, 20, "o"], ["fill", 66.5, 24, 32.0, 20, "o"], ["fill", 101.5, 24, 32.0, 20, "o"], ["fill", 136.5, 24, 32.0, 20, "o"], ["t", 170, 75, "?", "b", 34], ["t", 170, 121, "6", "b", 40], ["ring", 146, 54, 48, 42]], "crop": [0, -14, 270, 170]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction at the point, in its simplest form.",
+  "steps": [
+   "There are 12 equal parts from 0 to 1. The point is 9 parts from 0. It is 9/12.",
+   "9 and 12 can both be divided by 3.",
+   "Divide the top and the bottom by the same number.",
+   "So 9 ÷ 3 = 3 and 12 ÷ 3 = 4. 9/12 = 3/4."
+  ],
+  "why": "3 small parts make 1 bigger part. The point does not move, only its name changes.",
+  "say": [
+   "9 parts out of 12.",
+   "Divide both by 3.",
+   "Same point, simpler name."
+  ],
+  "answer": "9/12 = 3/4.",
+  "pic": {
+   "fp": "w1scyr",
+   "make": [
+    ["Cut a paper strip as long as the line, from 0 to 1. Fold it into 12 equal parts.", {"k": "own", "marks": [["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 30.0, -20, 17.5, 26, "o"], ["fill", 47.5, -20, 17.5, 26, "o"], ["fill", 65.0, -20, 17.5, 26, "o"], ["fill", 82.5, -20, 17.5, 26, "o"], ["fill", 100.0, -20, 17.5, 26, "o"], ["fill", 117.5, -20, 17.5, 26, "o"], ["fill", 135.0, -20, 17.5, 26, "o"], ["fill", 152.5, -20, 17.5, 26, "o"], ["fill", 170.0, -20, 17.5, 26, "o"], ["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Fold a strip of the same length into 4 equal parts. How many fourths are as long as the color?", {"k": "own", "marks": [["fill", 30.0, -20, 17.5, 26, "o"], ["fill", 47.5, -20, 17.5, 26, "o"], ["fill", 65.0, -20, 17.5, 26, "o"], ["fill", 82.5, -20, 17.5, 26, "o"], ["fill", 100.0, -20, 17.5, 26, "o"], ["fill", 117.5, -20, 17.5, 26, "o"], ["fill", 135.0, -20, 17.5, 26, "o"], ["fill", 152.5, -20, 17.5, 26, "o"], ["fill", 170.0, -20, 17.5, 26, "o"], ["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["line", 170.0, -20, 170.0, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"], ["line", 82.5, -52, 82.5, -26, "k"], ["line", 135.0, -52, 135.0, -26, "k"], ["line", 187.5, -52, 187.5, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"]], "crop": [0, -60, 270, 218]}]
+   ],
+   "see": [
+    ["Look at the point on the line. We write its fraction. Then we make it simple.", {"k": "own", "marks": [["ring", 173.5, 20, 28, 28]], "crop": [0, -14, 270, 280]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 38.75, 6, "1", "b", 17], ["t", 56.25, 6, "2", "b", 17], ["t", 73.75, 6, "3", "b", 17], ["t", 231.25, 6, "?", "b", 17], ["t", 187.5, 121, "?", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 12. Write 12 at the bottom.", {"k": "own", "marks": [["t", 38.75, 6, "1", "b", 17], ["t", 56.25, 6, "2", "b", 17], ["t", 73.75, 6, "3", "b", 17], ["t", 91.25, 6, "4", "b", 17], ["t", 108.75, 6, "5", "b", 17], ["t", 126.25, 6, "6", "b", 17], ["t", 143.75, 6, "7", "b", 17], ["t", 161.25, 6, "8", "b", 17], ["t", 178.75, 6, "9", "b", 17], ["t", 196.25, 6, "10", "b", 17], ["t", 213.75, 6, "11", "b", 17], ["t", 231.25, 6, "12", "b", 17], ["t", 187.5, 121, "12", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "o"], ["t", 187.5, 75, "?", "b", 26], ["t", 187.5, 121, "12", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Now put the parts in groups of 3. How many groups from 0 to 1?", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "g"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "g"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 187.5, 75, "?", "b", 26], ["t", 187.5, 121, "12", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 4 equal groups. Each group is 1 fourth.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "g"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "g"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 187.5, 75, "?", "b", 26], ["t", 187.5, 121, "12", "b", 26], ["t", 56.25, 4, "1", "g", 20], ["t", 108.75, 4, "2", "g", 20], ["t", 161.25, 4, "3", "g", 20], ["t", 213.75, 4, "4", "g", 20]], "crop": [0, -14, 270, 280]}],
+    ["So write the first fraction. Then count the fourths with color for the simple fraction.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "g"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "g"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 187.5, 75, "?", "b", 26], ["t", 187.5, 121, "12", "b", 26], ["t", 153.9, 189, "?", "r", 26], ["t", 153.9, 237, "?", "r", 26]], "crop": [0, -14, 270, 280]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction at the point, in its simplest form.",
+  "steps": [
+   "There are 8 equal parts from 0 to 1. The point is 2 parts from 0. It is 2/8.",
+   "2 and 8 can both be divided by 2.",
+   "Divide the top and the bottom by the same number.",
+   "So 2 ÷ 2 = 1 and 8 ÷ 2 = 4. 2/8 = 1/4."
+  ],
+  "why": "2 small parts make 1 bigger part. The point does not move, only its name changes.",
+  "say": [
+   "2 parts out of 8.",
+   "Divide both by 2.",
+   "Same point, simpler name."
+  ],
+  "answer": "2/8 = 1/4.",
+  "pic": {
+   "fp": "w1scyr",
+   "make": [
+    ["Cut a paper strip as long as the line, from 0 to 1. Fold it into 8 equal parts.", {"k": "own", "marks": [["line", 56.25, -20, 56.25, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 108.75, -20, 108.75, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 161.25, -20, 161.25, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 213.75, -20, 213.75, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 30.0, -20, 26.25, 26, "o"], ["fill", 56.25, -20, 26.25, 26, "o"], ["line", 56.25, -20, 56.25, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 108.75, -20, 108.75, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 161.25, -20, 161.25, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 213.75, -20, 213.75, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Fold a strip of the same length into 4 equal parts. How many fourths are as long as the color?", {"k": "own", "marks": [["fill", 30.0, -20, 26.25, 26, "o"], ["fill", 56.25, -20, 26.25, 26, "o"], ["line", 56.25, -20, 56.25, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 108.75, -20, 108.75, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 161.25, -20, 161.25, 6, "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 213.75, -20, 213.75, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"], ["line", 82.5, -52, 82.5, -26, "k"], ["line", 135.0, -52, 135.0, -26, "k"], ["line", 187.5, -52, 187.5, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"]], "crop": [0, -60, 270, 218]}]
+   ],
+   "see": [
+    ["Look at the point on the line. We write its fraction. Then we make it simple.", {"k": "own", "marks": [["ring", 68.5, 20, 28, 28]], "crop": [0, -14, 270, 280]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 43.125, 6, "1", "b", 20], ["t", 69.375, 6, "2", "b", 20], ["t", 95.625, 6, "3", "b", 20], ["t", 226.875, 6, "?", "b", 20], ["t", 82.5, 121, "?", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 8. Write 8 at the bottom.", {"k": "own", "marks": [["t", 43.125, 6, "1", "b", 20], ["t", 69.375, 6, "2", "b", 20], ["t", 95.625, 6, "3", "b", 20], ["t", 121.875, 6, "4", "b", 20], ["t", 148.125, 6, "5", "b", 20], ["t", 174.375, 6, "6", "b", 20], ["t", 200.625, 6, "7", "b", 20], ["t", 226.875, 6, "8", "b", 20], ["t", 82.5, 121, "8", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 31.5, 24, 23.25, 20, "o"], ["fill", 57.75, 24, 23.25, 20, "o"], ["t", 82.5, 75, "?", "b", 26], ["t", 82.5, 121, "8", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Now put the parts in groups of 2. How many groups from 0 to 1?", {"k": "own", "marks": [["fill", 31.5, 24, 23.25, 20, "o"], ["fill", 57.75, 24, 23.25, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "k"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "k"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 82.5, 75, "?", "b", 26], ["t", 82.5, 121, "8", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 4 equal groups. Each group is 1 fourth.", {"k": "own", "marks": [["fill", 31.5, 24, 23.25, 20, "o"], ["fill", 57.75, 24, 23.25, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "k"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "k"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 82.5, 75, "?", "b", 26], ["t", 82.5, 121, "8", "b", 26], ["t", 56.25, 4, "1", "g", 20], ["t", 108.75, 4, "2", "g", 20], ["t", 161.25, 4, "3", "g", 20], ["t", 213.75, 4, "4", "g", 20]], "crop": [0, -14, 270, 280]}],
+    ["So write the first fraction. Then count the fourths with color for the simple fraction.", {"k": "own", "marks": [["fill", 31.5, 24, 23.25, 20, "o"], ["fill", 57.75, 24, 23.25, 20, "o"], ["path", "M32.0,19 H80.5 V49 H32.0 Z", "g"], ["path", "M84.5,19 H133.0 V49 H84.5 Z", "k"], ["path", "M137.0,19 H185.5 V49 H137.0 Z", "k"], ["path", "M189.5,19 H238.0 V49 H189.5 Z", "k"], ["t", 82.5, 75, "?", "b", 26], ["t", 82.5, 121, "8", "b", 26], ["t", 153.9, 189, "?", "r", 26], ["t", 153.9, 237, "?", "r", 26]], "crop": [0, -14, 270, 280]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the fraction at the point, in its simplest form.",
+  "steps": [
+   "There are 10 equal parts from 0 to 1. The point is 8 parts from 0. It is 8/10.",
+   "8 and 10 can both be divided by 2.",
+   "Divide the top and the bottom by the same number.",
+   "So 8 ÷ 2 = 4 and 10 ÷ 2 = 5. 8/10 = 4/5."
+  ],
+  "why": "2 small parts make 1 bigger part. The point does not move, only its name changes.",
+  "say": [
+   "8 parts out of 10.",
+   "Divide both by 2.",
+   "Same point, simpler name."
+  ],
+  "answer": "8/10 = 4/5.",
+  "pic": {
+   "fp": "w1scyr",
+   "make": [
+    ["Cut a paper strip as long as the line, from 0 to 1. Fold it into 10 equal parts.", {"k": "own", "marks": [["line", 51.0, -20, 51.0, 6, "k"], ["line", 72.0, -20, 72.0, 6, "k"], ["line", 93.0, -20, 93.0, 6, "k"], ["line", 114.0, -20, 114.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 156.0, -20, 156.0, 6, "k"], ["line", 177.0, -20, 177.0, 6, "k"], ["line", 198.0, -20, 198.0, 6, "k"], ["line", 219.0, -20, 219.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Color the strip from 0 to the point. How many parts have color?", {"k": "own", "marks": [["fill", 30.0, -20, 21.0, 26, "o"], ["fill", 51.0, -20, 21.0, 26, "o"], ["fill", 72.0, -20, 21.0, 26, "o"], ["fill", 93.0, -20, 21.0, 26, "o"], ["fill", 114.0, -20, 21.0, 26, "o"], ["fill", 135.0, -20, 21.0, 26, "o"], ["fill", 156.0, -20, 21.0, 26, "o"], ["fill", 177.0, -20, 21.0, 26, "o"], ["line", 51.0, -20, 51.0, 6, "k"], ["line", 72.0, -20, 72.0, 6, "k"], ["line", 93.0, -20, 93.0, 6, "k"], ["line", 114.0, -20, 114.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 156.0, -20, 156.0, 6, "k"], ["line", 177.0, -20, 177.0, 6, "k"], ["line", 198.0, -20, 198.0, 6, "k"], ["line", 219.0, -20, 219.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -28, 270, 186]}],
+    ["Fold a strip of the same length into 5 equal parts. How many fifths are as long as the color?", {"k": "own", "marks": [["fill", 30.0, -20, 21.0, 26, "o"], ["fill", 51.0, -20, 21.0, 26, "o"], ["fill", 72.0, -20, 21.0, 26, "o"], ["fill", 93.0, -20, 21.0, 26, "o"], ["fill", 114.0, -20, 21.0, 26, "o"], ["fill", 135.0, -20, 21.0, 26, "o"], ["fill", 156.0, -20, 21.0, 26, "o"], ["fill", 177.0, -20, 21.0, 26, "o"], ["line", 51.0, -20, 51.0, 6, "k"], ["line", 72.0, -20, 72.0, 6, "k"], ["line", 93.0, -20, 93.0, 6, "k"], ["line", 114.0, -20, 114.0, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 156.0, -20, 156.0, 6, "k"], ["line", 177.0, -20, 177.0, 6, "k"], ["line", 198.0, -20, 198.0, 6, "k"], ["line", 219.0, -20, 219.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"], ["line", 72.0, -52, 72.0, -26, "k"], ["line", 114.0, -52, 114.0, -26, "k"], ["line", 156.0, -52, 156.0, -26, "k"], ["line", 198.0, -52, 198.0, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"]], "crop": [0, -60, 270, 218]}]
+   ],
+   "see": [
+    ["Look at the point on the line. We write its fraction. Then we make it simple.", {"k": "own", "marks": [["ring", 184.0, 20, 28, 28]], "crop": [0, -14, 270, 280]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 40.5, 6, "1", "b", 17], ["t", 61.5, 6, "2", "b", 17], ["t", 82.5, 6, "3", "b", 17], ["t", 229.5, 6, "?", "b", 17], ["t", 198.0, 121, "?", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 10. Write 10 at the bottom.", {"k": "own", "marks": [["t", 40.5, 6, "1", "b", 17], ["t", 61.5, 6, "2", "b", 17], ["t", 82.5, 6, "3", "b", 17], ["t", 103.5, 6, "4", "b", 17], ["t", 124.5, 6, "5", "b", 17], ["t", 145.5, 6, "6", "b", 17], ["t", 166.5, 6, "7", "b", 17], ["t", 187.5, 6, "8", "b", 17], ["t", 208.5, 6, "9", "b", 17], ["t", 229.5, 6, "10", "b", 17], ["t", 198.0, 121, "10", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Color the parts from 0 to the point. Count them for the top number.", {"k": "own", "marks": [["fill", 31.5, 24, 18.0, 20, "o"], ["fill", 52.5, 24, 18.0, 20, "o"], ["fill", 73.5, 24, 18.0, 20, "o"], ["fill", 94.5, 24, 18.0, 20, "o"], ["fill", 115.5, 24, 18.0, 20, "o"], ["fill", 136.5, 24, 18.0, 20, "o"], ["fill", 157.5, 24, 18.0, 20, "o"], ["fill", 178.5, 24, 18.0, 20, "o"], ["t", 198.0, 75, "?", "b", 26], ["t", 198.0, 121, "10", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["Now put the parts in groups of 2. How many groups from 0 to 1?", {"k": "own", "marks": [["fill", 31.5, 24, 18.0, 20, "o"], ["fill", 52.5, 24, 18.0, 20, "o"], ["fill", 73.5, 24, 18.0, 20, "o"], ["fill", 94.5, 24, 18.0, 20, "o"], ["fill", 115.5, 24, 18.0, 20, "o"], ["fill", 136.5, 24, 18.0, 20, "o"], ["fill", 157.5, 24, 18.0, 20, "o"], ["fill", 178.5, 24, 18.0, 20, "o"], ["path", "M32.0,19 H70.0 V49 H32.0 Z", "g"], ["path", "M74.0,19 H112.0 V49 H74.0 Z", "g"], ["path", "M116.0,19 H154.0 V49 H116.0 Z", "g"], ["path", "M158.0,19 H196.0 V49 H158.0 Z", "g"], ["path", "M200.0,19 H238.0 V49 H200.0 Z", "k"], ["t", 198.0, 75, "?", "b", 26], ["t", 198.0, 121, "10", "b", 26]], "crop": [0, -14, 270, 280]}],
+    ["There are 5 equal groups. Each group is 1 fifth.", {"k": "own", "marks": [["fill", 31.5, 24, 18.0, 20, "o"], ["fill", 52.5, 24, 18.0, 20, "o"], ["fill", 73.5, 24, 18.0, 20, "o"], ["fill", 94.5, 24, 18.0, 20, "o"], ["fill", 115.5, 24, 18.0, 20, "o"], ["fill", 136.5, 24, 18.0, 20, "o"], ["fill", 157.5, 24, 18.0, 20, "o"], ["fill", 178.5, 24, 18.0, 20, "o"], ["path", "M32.0,19 H70.0 V49 H32.0 Z", "g"], ["path", "M74.0,19 H112.0 V49 H74.0 Z", "g"], ["path", "M116.0,19 H154.0 V49 H116.0 Z", "g"], ["path", "M158.0,19 H196.0 V49 H158.0 Z", "g"], ["path", "M200.0,19 H238.0 V49 H200.0 Z", "k"], ["t", 198.0, 75, "?", "b", 26], ["t", 198.0, 121, "10", "b", 26], ["t", 51.0, 4, "1", "g", 20], ["t", 93.0, 4, "2", "g", 20], ["t", 135.0, 4, "3", "g", 20], ["t", 177.0, 4, "4", "g", 20], ["t", 219.0, 4, "5", "g", 20]], "crop": [0, -14, 270, 280]}],
+    ["So write the first fraction. Then count the fifths with color for the simple fraction.", {"k": "own", "marks": [["fill", 31.5, 24, 18.0, 20, "o"], ["fill", 52.5, 24, 18.0, 20, "o"], ["fill", 73.5, 24, 18.0, 20, "o"], ["fill", 94.5, 24, 18.0, 20, "o"], ["fill", 115.5, 24, 18.0, 20, "o"], ["fill", 136.5, 24, 18.0, 20, "o"], ["fill", 157.5, 24, 18.0, 20, "o"], ["fill", 178.5, 24, 18.0, 20, "o"], ["path", "M32.0,19 H70.0 V49 H32.0 Z", "g"], ["path", "M74.0,19 H112.0 V49 H74.0 Z", "g"], ["path", "M116.0,19 H154.0 V49 H116.0 Z", "g"], ["path", "M158.0,19 H196.0 V49 H158.0 Z", "g"], ["path", "M200.0,19 H238.0 V49 H200.0 Z", "k"], ["t", 198.0, 75, "?", "b", 26], ["t", 198.0, 121, "10", "b", 26], ["t", 153.9, 189, "?", "r", 26], ["t", 153.9, 237, "?", "r", 26]], "crop": [0, -14, 270, 280]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the point as a mixed number in its simplest form.",
+  "steps": [
+   "Each part is 1/8. The point is 12 parts from 0. It is 12/8.",
+   "8/8 = 1. There are 4 eighths more: 12/8 = 1 4/8.",
+   "4 and 8 can both be divided by 4.",
+   "So 4/8 = 1/2. The point is 12/8 = 1 4/8 = 1 1/2."
+  ],
+  "why": "8 eighths make 1 whole. The other eighths are the fraction part.",
+  "say": [
+   "12 eighths is past 1.",
+   "8 eighths make 1.",
+   "4 eighths is 1 half."
+  ],
+  "answer": "12/8 = 1 4/8 = 1 1/2.",
+  "pic": {
+   "fp": "881sxe",
+   "make": [
+    ["Cut 2 paper strips: one from 0 to 1, one from 1 to 2. Fold each into 8 equal parts.", {"k": "own", "marks": [["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["path", "M30,-20 H170 V6 H30 Z", "k"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["line", 240.0, -20, 240.0, 6, "k"], ["line", 257.5, -20, 257.5, 6, "k"], ["line", 275.0, -20, 275.0, 6, "k"], ["line", 292.5, -20, 292.5, 6, "k"], ["path", "M170,-20 H310 V6 H170 Z", "k"]], "crop": [0, -28, 340, 186]}],
+    ["Color from 0 to the point. The first strip is full. Go on with the second strip.", {"k": "own", "marks": [["fill", 30.0, -20, 17.5, 26, "o"], ["fill", 47.5, -20, 17.5, 26, "o"], ["fill", 65.0, -20, 17.5, 26, "o"], ["fill", 82.5, -20, 17.5, 26, "o"], ["fill", 100.0, -20, 17.5, 26, "o"], ["fill", 117.5, -20, 17.5, 26, "o"], ["fill", 135.0, -20, 17.5, 26, "o"], ["fill", 152.5, -20, 17.5, 26, "o"], ["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["path", "M30,-20 H170 V6 H30 Z", "k"], ["fill", 170.0, -20, 17.5, 26, "g"], ["fill", 187.5, -20, 17.5, 26, "g"], ["fill", 205.0, -20, 17.5, 26, "g"], ["fill", 222.5, -20, 17.5, 26, "g"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["line", 240.0, -20, 240.0, 6, "k"], ["line", 257.5, -20, 257.5, 6, "k"], ["line", 275.0, -20, 275.0, 6, "k"], ["line", 292.5, -20, 292.5, 6, "k"], ["path", "M170,-20 H310 V6 H170 Z", "k"]], "crop": [0, -28, 340, 186]}],
+    ["Fold a new strip into 2 equal parts. Put it above the second strip. How many halves are as long as the green?", {"k": "own", "marks": [["fill", 30.0, -20, 17.5, 26, "o"], ["fill", 47.5, -20, 17.5, 26, "o"], ["fill", 65.0, -20, 17.5, 26, "o"], ["fill", 82.5, -20, 17.5, 26, "o"], ["fill", 100.0, -20, 17.5, 26, "o"], ["fill", 117.5, -20, 17.5, 26, "o"], ["fill", 135.0, -20, 17.5, 26, "o"], ["fill", 152.5, -20, 17.5, 26, "o"], ["line", 47.5, -20, 47.5, 6, "k"], ["line", 65.0, -20, 65.0, 6, "k"], ["line", 82.5, -20, 82.5, 6, "k"], ["line", 100.0, -20, 100.0, 6, "k"], ["line", 117.5, -20, 117.5, 6, "k"], ["line", 135.0, -20, 135.0, 6, "k"], ["line", 152.5, -20, 152.5, 6, "k"], ["path", "M30,-20 H170 V6 H30 Z", "k"], ["fill", 170.0, -20, 17.5, 26, "g"], ["fill", 187.5, -20, 17.5, 26, "g"], ["fill", 205.0, -20, 17.5, 26, "g"], ["fill", 222.5, -20, 17.5, 26, "g"], ["line", 187.5, -20, 187.5, 6, "k"], ["line", 205.0, -20, 205.0, 6, "k"], ["line", 222.5, -20, 222.5, 6, "k"], ["line", 240.0, -20, 240.0, 6, "k"], ["line", 257.5, -20, 257.5, 6, "k"], ["line", 275.0, -20, 275.0, 6, "k"], ["line", 292.5, -20, 292.5, 6, "k"], ["path", "M170,-20 H310 V6 H170 Z", "k"], ["line", 240.0, -52, 240.0, -26, "k"], ["path", "M170,-52 H310 V-26 H170 Z", "k"]], "crop": [0, -60, 340, 218]}]
+   ],
+   "see": [
+    ["Look at the point. It is past 1. The number is 1 and a part more.", {"k": "own", "marks": [["ring", 226, 20, 28, 28]], "crop": [0, -14, 340, 280]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 38.75, 6, "1", "b", 20], ["t", 56.25, 6, "2", "b", 20], ["t", 73.75, 6, "3", "b", 20], ["t", 161.25, 6, "?", "b", 20], ["t", 240, 121, "?", "b", 28]], "crop": [0, -14, 340, 280]}],
+    ["There are 8. Each part is 1/8.", {"k": "own", "marks": [["t", 38.75, 6, "1", "b", 20], ["t", 56.25, 6, "2", "b", 20], ["t", 73.75, 6, "3", "b", 20], ["t", 91.25, 6, "4", "b", 20], ["t", 108.75, 6, "5", "b", 20], ["t", 126.25, 6, "6", "b", 20], ["t", 143.75, 6, "7", "b", 20], ["t", 161.25, 6, "8", "b", 20], ["t", 240, 121, "8", "b", 28]], "crop": [0, -14, 340, 280]}],
+    ["Color the parts from 0 to the point. 8 orange parts make 1. The green parts are more than 1.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "g"], ["fill", 189.0, 24, 14.5, 20, "g"], ["fill", 206.5, 24, 14.5, 20, "g"], ["fill", 224.0, 24, 14.5, 20, "g"], ["t", 240, 75, "?", "b", 28], ["t", 240, 121, "8", "b", 28]], "crop": [0, -14, 340, 280]}],
+    ["Look from 1 to 2. Put the 8 parts in 2 groups of 4. Each group is 1 half.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "g"], ["fill", 189.0, 24, 14.5, 20, "g"], ["fill", 206.5, 24, 14.5, 20, "g"], ["fill", 224.0, 24, 14.5, 20, "g"], ["path", "M172,19 H238 V49 H172 Z", "g"], ["path", "M242,19 H308 V49 H242 Z", "k"], ["t", 240, 75, "?", "b", 28], ["t", 240, 121, "8", "b", 28]], "crop": [0, -14, 340, 280]}],
+    ["So write the fraction. Then write 1 whole and the part more as a simple fraction.", {"k": "own", "marks": [["fill", 31.5, 24, 14.5, 20, "o"], ["fill", 49.0, 24, 14.5, 20, "o"], ["fill", 66.5, 24, 14.5, 20, "o"], ["fill", 84.0, 24, 14.5, 20, "o"], ["fill", 101.5, 24, 14.5, 20, "o"], ["fill", 119.0, 24, 14.5, 20, "o"], ["fill", 136.5, 24, 14.5, 20, "o"], ["fill", 154.0, 24, 14.5, 20, "o"], ["fill", 171.5, 24, 14.5, 20, "g"], ["fill", 189.0, 24, 14.5, 20, "g"], ["fill", 206.5, 24, 14.5, 20, "g"], ["fill", 224.0, 24, 14.5, 20, "g"], ["path", "M172,19 H238 V49 H172 Z", "g"], ["path", "M242,19 H308 V49 H242 Z", "k"], ["t", 240, 75, "?", "b", 28], ["t", 240, 121, "8", "b", 28], ["t", 159.5, 213, "?", "r", 28], ["t", 217.2, 189, "?", "r", 28], ["t", 217.2, 237, "?", "r", 28]], "crop": [0, -14, 340, 280]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction at the end of each jump of 3/5.",
+  "steps": [
+   "Jump 1 ends at 3/5.",
+   "Jump 2: 3/5 + 3/5 = 6/5. 5/5 = 1, and 1/5 is left: 6/5 = 1 1/5.",
+   "Jump 3: add 3/5 again. 5/5 make 1. Count the fifths after 1.",
+   "So 6/5 + 3/5 = 9/5 = 1 4/5. The fractions are 3/5, 6/5 = 1 1/5 and 9/5 = 1 4/5."
+  ],
+  "why": "The parts stay the same size. Only the number of parts goes up by 3.",
+  "say": [
+   "3 fifths, 6 fifths, 9 fifths.",
+   "5 fifths make 1.",
+   "Past 1, write a mixed number."
+  ],
+  "answer": "The fractions are 3/5, 6/5 = 1 1/5 and 9/5 = 1 4/5.",
+  "pic": {
+   "fp": "1wtplrb",
+   "make": [
+    ["Take fifth pieces. 5 of them make 1 whole. Put down 3 pieces: 3/5.", {"k": "frac", "items": [[3, 5, "3/5"]]}],
+    ["Put down 3 more pieces. Fill the first whole. Then start the next whole.", {"k": "frac", "items": [[6, 5]]}],
+    ["Take 3 more pieces. Put them in the empty places. How many pieces are there now?", {"k": "bar", "rows": [{"lab": "so far", "parts": [[1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "1/5"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "1 whole"], [5, 9, "1 whole"]]}, {"lab": "3 more", "parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 jumps. Each jump is 3/5. The first jump starts at 0.", {"k": "own", "marks": [], "crop": [0, 10, 338, 206]}],
+    ["Count the equal parts from 0 to 1.", {"k": "own", "marks": [["t", 42.0, 174, "1", "b", 20], ["t", 70.0, 174, "2", "b", 20], ["t", 98.0, 174, "3", "b", 20], ["t", 70, 82.25, "?", "b", 28], ["t", 154, 82.25, "?", "b", 28], ["t", 238, 82.25, "?", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["There are 5. Write 5 at the bottom of each fraction.", {"k": "own", "marks": [["t", 42.0, 174, "1", "b", 20], ["t", 70.0, 174, "2", "b", 20], ["t", 98.0, 174, "3", "b", 20], ["t", 126.0, 174, "4", "b", 20], ["t", 154.0, 174, "5", "b", 20], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["The first jump is 3 parts. The second jump is 3 more. Count on from 3.", {"k": "own", "marks": [["fill", 29.5, 140, 25.0, 16, "b"], ["fill", 57.5, 140, 25.0, 16, "b"], ["fill", 85.5, 140, 25.0, 16, "b"], ["fill", 113.5, 140, 25.0, 16, "o"], ["fill", 141.5, 140, 25.0, 16, "o"], ["fill", 169.5, 140, 25.0, 16, "o"], ["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["Now do the third jump. Count the parts after 1. They tell the mixed number.", {"k": "own", "marks": [["fill", 29.5, 140, 25.0, 16, "b"], ["fill", 57.5, 140, 25.0, 16, "b"], ["fill", 85.5, 140, 25.0, 16, "b"], ["fill", 113.5, 140, 25.0, 16, "o"], ["fill", 141.5, 140, 25.0, 16, "o"], ["fill", 169.5, 140, 25.0, 16, "o"], ["fill", 197.5, 140, 25.0, 16, "g"], ["fill", 225.5, 140, 25.0, 16, "g"], ["fill", 253.5, 140, 25.0, 16, "g"], ["t", 182.0, 174, "1", "g", 20], ["t", 266.0, 174, "?", "r", 20], ["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 40.75, "?", "r", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["So write the fraction at the end of each jump. Past 1, write a mixed number or whole number too.", {"k": "own", "marks": [["t", 70, 40.75, "?", "r", 28], ["t", 70, 82.25, "5", "b", 28], ["t", 154, 40.75, "?", "r", 28], ["t", 154, 82.25, "5", "b", 28], ["t", 238, 40.75, "?", "r", 28], ["t", 238, 82.25, "5", "b", 28]], "crop": [0, 10, 338, 206]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the fraction at the end of each jump of 2/3.",
+  "steps": [
+   "Jump 1 ends at 2/3.",
+   "Jump 2: 2/3 + 2/3 = 4/3. 3/3 = 1, and 1/3 is left: 4/3 = 1 1/3.",
+   "Jump 3: add 2/3 again. 3/3 make 1. Count how many wholes are full.",
+   "So 4/3 + 2/3 = 6/3 = 2. The fractions are 2/3, 4/3 = 1 1/3 and 6/3 = 2."
+  ],
+  "why": "The parts stay the same size. Only the number of parts goes up by 2.",
+  "say": [
+   "2 thirds, 4 thirds, 6 thirds.",
+   "3 thirds make 1.",
+   "6 thirds make 2."
+  ],
+  "answer": "The fractions are 2/3, 4/3 = 1 1/3 and 6/3 = 2.",
+  "pic": {
+   "fp": "j0cqn6",
+   "make": [
+    ["Take third pieces. 3 of them make 1 whole. Put down 2 pieces: 2/3.", {"k": "frac", "items": [[2, 3, "2/3"]]}],
+    ["Put down 2 more pieces. Fill the first whole. Then start the next whole.", {"k": "frac", "items": [[4, 3]]}],
+    ["Take 2 more pieces. Put them in the empty places. How many pieces are there now?", {"k": "bar", "rows": [{"lab": "so far", "parts": [[1, "1/3"], [1, "1/3"], [1, "1/3"], [1, "1/3"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 2, "1 whole"], [3, 5, "1 whole"]]}, {"lab": "2 more", "parts": [[1, "1/3", "g"], [1, "1/3", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 jumps. Each jump is 2/3. The first jump starts at 0.", {"k": "own", "marks": [], "crop": [0, 10, 338, 206]}],
+    ["Count the equal parts from 0 to 1. There are 3. Write 3 at the bottom of each fraction.", {"k": "own", "marks": [["t", 51.33333333333333, 174, "1", "b", 20], ["t", 97.99999999999999, 174, "2", "b", 20], ["t", 144.66666666666666, 174, "3", "b", 20], ["t", 74.7, 88.25, "3", "b", 28], ["t", 168, 88.25, "3", "b", 28], ["t", 261.3, 88.25, "3", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["The first jump is 2 parts. The second jump is 2 more. Count on from 2.", {"k": "own", "marks": [["fill", 29.5, 140, 43.666666666666664, 16, "b"], ["fill", 76.16666666666666, 140, 43.666666666666664, 16, "b"], ["fill", 122.83333333333333, 140, 43.666666666666664, 16, "o"], ["fill", 169.5, 140, 43.666666666666664, 16, "o"], ["t", 74.7, 46.75, "?", "r", 28], ["t", 74.7, 88.25, "3", "b", 28], ["t", 168, 46.75, "?", "r", 28], ["t", 168, 88.25, "3", "b", 28], ["t", 261.3, 88.25, "3", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["Now do the third jump. Count the parts after 1. They tell the mixed number.", {"k": "own", "marks": [["fill", 29.5, 140, 43.666666666666664, 16, "b"], ["fill", 76.16666666666666, 140, 43.666666666666664, 16, "b"], ["fill", 122.83333333333333, 140, 43.666666666666664, 16, "o"], ["fill", 169.5, 140, 43.666666666666664, 16, "o"], ["fill", 216.16666666666666, 140, 43.666666666666664, 16, "g"], ["fill", 262.83333333333337, 140, 43.666666666666664, 16, "g"], ["t", 191.33333333333334, 174, "1", "g", 20], ["t", 238, 174, "?", "r", 20], ["t", 74.7, 46.75, "?", "r", 28], ["t", 74.7, 88.25, "3", "b", 28], ["t", 168, 46.75, "?", "r", 28], ["t", 168, 88.25, "3", "b", 28], ["t", 261.3, 46.75, "?", "r", 28], ["t", 261.3, 88.25, "3", "b", 28]], "crop": [0, 10, 338, 206]}],
+    ["So write the fraction at the end of each jump. Past 1, write a mixed number or whole number too.", {"k": "own", "marks": [["t", 74.7, 46.75, "?", "r", 28], ["t", 74.7, 88.25, "3", "b", 28], ["t", 168, 46.75, "?", "r", 28], ["t", 168, 88.25, "3", "b", 28], ["t", 261.3, 46.75, "?", "r", 28], ["t", 261.3, 88.25, "3", "b", 28]], "crop": [0, 10, 338, 206]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the point 3/6?",
+  "steps": [
+   "Count the spaces from 0 to 1. There are 5 equal parts, not 6.",
+   "Amal counted the 6 marks.",
+   "Each part is 1/5. The point is 3 parts from 0.",
+   "So the point is 3/5, not 3/6. Amal is not right. Circle No."
+  ],
+  "why": "The bottom number tells the equal parts from 0 to 1. Count spaces, not marks.",
+  "say": [
+   "Count spaces, not marks.",
+   "There are 5 equal parts.",
+   "The point is 3 fifths."
+  ],
+  "answer": "No. The point is 3/5, not 3/6.",
+  "pic": {
+   "fp": "bbvvvy",
+   "make": [
+    ["Cut a paper strip as long as the line. Amal says 3/6: fold 6 equal parts. Color 3.", {"k": "own", "marks": [["fill", 30.0, -52, 35.0, 26, "o"], ["fill", 65.0, -52, 35.0, 26, "o"], ["fill", 100.0, -52, 35.0, 26, "o"], ["line", 65.0, -52, 65.0, -26, "k"], ["line", 100.0, -52, 100.0, -26, "k"], ["line", 135.0, -52, 135.0, -26, "k"], ["line", 170.0, -52, 170.0, -26, "k"], ["line", 205.0, -52, 205.0, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"]], "crop": [0, -60, 270, 218]}],
+    ["Take a new strip. Make a fold at every mark on the line. Count the parts: 5.", {"k": "own", "marks": [["fill", 30.0, -52, 35.0, 26, "o"], ["fill", 65.0, -52, 35.0, 26, "o"], ["fill", 100.0, -52, 35.0, 26, "o"], ["line", 65.0, -52, 65.0, -26, "k"], ["line", 100.0, -52, 100.0, -26, "k"], ["line", 135.0, -52, 135.0, -26, "k"], ["line", 170.0, -52, 170.0, -26, "k"], ["line", 205.0, -52, 205.0, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"], ["line", 72.0, -20, 72.0, 6, "k"], ["line", 114.0, -20, 114.0, 6, "k"], ["line", 156.0, -20, 156.0, 6, "k"], ["line", 198.0, -20, 198.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -60, 270, 218]}],
+    ["Color the new strip to the point. Does Amal's strip end at the point too?", {"k": "own", "marks": [["fill", 30.0, -52, 35.0, 26, "o"], ["fill", 65.0, -52, 35.0, 26, "o"], ["fill", 100.0, -52, 35.0, 26, "o"], ["line", 65.0, -52, 65.0, -26, "k"], ["line", 100.0, -52, 100.0, -26, "k"], ["line", 135.0, -52, 135.0, -26, "k"], ["line", 170.0, -52, 170.0, -26, "k"], ["line", 205.0, -52, 205.0, -26, "k"], ["path", "M30,-52 H240 V-26 H30 Z", "k"], ["fill", 30.0, -20, 42.0, 26, "g"], ["fill", 72.0, -20, 42.0, 26, "g"], ["fill", 114.0, -20, 42.0, 26, "g"], ["line", 72.0, -20, 72.0, 6, "k"], ["line", 114.0, -20, 114.0, 6, "k"], ["line", 156.0, -20, 156.0, 6, "k"], ["line", 198.0, -20, 198.0, 6, "k"], ["path", "M30,-20 H240 V6 H30 Z", "k"]], "crop": [0, -60, 270, 218]}]
+   ],
+   "see": [
+    ["Look at the line. Amal says the point is 3/6. Then there must be 6 equal parts.", {"k": "own", "marks": [["ring", 134, 58, 44, 72]]}],
+    ["Count the marks: 6 marks. Amal counted the marks. The first mark is 0.", {"k": "own", "marks": [["t", 30, 6, "1", "r", 24], ["t", 72, 6, "2", "r", 24], ["t", 114, 6, "3", "r", 24], ["t", 156, 6, "4", "r", 24], ["t", 198, 6, "5", "r", 24], ["t", 240, 6, "6", "r", 24]], "crop": [0, -14, 270, 170]}],
+    ["Count the spaces from 0 to 1, not the marks. The spaces are the equal parts.", {"k": "own", "marks": [["t", 51.0, 6, "1", "b", 24], ["t", 93.0, 6, "2", "b", 24], ["t", 135.0, 6, "3", "b", 24], ["t", 177.0, 6, "4", "b", 24], ["t", 219.0, 6, "5", "b", 24]], "crop": [0, -14, 270, 170]}],
+    ["Color the spaces from 0 to the point. Count them.", {"k": "own", "marks": [["fill", 31.5, 24, 39.0, 20, "o"], ["fill", 73.5, 24, 39.0, 20, "o"], ["fill", 115.5, 24, 39.0, 20, "o"], ["t", 51.0, 6, "1", "b", 24], ["t", 93.0, 6, "2", "b", 24], ["t", 135.0, 6, "3", "b", 24], ["t", 177.0, 6, "4", "b", 24], ["t", 219.0, 6, "5", "b", 24]], "crop": [0, -14, 270, 170]}],
+    ["So check both numbers in 3/6. Circle Yes or No.", [{"k": "own", "marks": [["fill", 31.5, 24, 39.0, 20, "o"], ["fill", 73.5, 24, 39.0, 20, "o"], ["fill", 115.5, 24, 39.0, 20, "o"]], "h": 190, "crop": [0, -14, 270, 170]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the place of 3/16 on a line in eighths.",
+  "steps": [
+   "Cut each eighth into 2 equal parts. Now each part is 1/16.",
+   "1/8 = 2/16 and 2/8 = 4/16.",
+   "3/16 is more than 2/16 and less than 4/16.",
+   "So 3/16 is halfway between 1/8 and 2/8. Draw the arrow there."
+  ],
+  "why": "1 eighth is the same as 2 sixteenths. An odd number of sixteenths falls between two eighths.",
+  "say": [
+   "1 eighth is 2 sixteenths.",
+   "2 eighths is 4 sixteenths.",
+   "3 sixteenths is halfway."
+  ],
+  "answer": "The arrow goes halfway between 1/8 and 2/8.",
+  "pic": {
+   "fp": "1h4doea",
+   "make": [
+    ["Fold a paper strip into 8 equal parts. Each part is 1/8.", {"k": "frac", "items": [[0, 8]]}],
+    ["Fold every part in half. Now there are 16 equal parts. Each part is 1/16.", {"k": "frac", "items": [[0, 8, null, "o", 2]]}],
+    ["Color 1 small part. It is 1/16. Go on to 3/16. Do you stop on an eighth line?", {"k": "frac", "items": [[1, 16], [0, 8, null, "g"]]}]
+   ],
+   "see": [
+    ["Look at the line. It has 8 equal parts. Where is 3/16? There is no mark for it.", {"k": "own", "marks": []}],
+    ["Cut every part into 2 equal parts. Now there are 16 parts from 0 to 1.", {"k": "own", "marks": [["line", 56.25, 24, 56.25, 44, "r"], ["line", 108.75, 24, 108.75, 44, "r"], ["line", 161.25, 24, 161.25, 44, "r"], ["line", 213.75, 24, 213.75, 44, "r"], ["line", 266.25, 24, 266.25, 44, "r"], ["line", 318.75, 24, 318.75, 44, "r"], ["line", 371.25, 24, 371.25, 44, "r"], ["line", 423.75, 24, 423.75, 44, "r"]], "crop": [0, -50, 480, 190]}],
+    ["1/8 is 2 small parts, 2/16. 2/8 is 4 small parts, 4/16.", {"k": "own", "marks": [["line", 56.25, 24, 56.25, 44, "r"], ["line", 108.75, 24, 108.75, 44, "r"], ["line", 161.25, 24, 161.25, 44, "r"], ["line", 213.75, 24, 213.75, 44, "r"], ["line", 266.25, 24, 266.25, 44, "r"], ["line", 318.75, 24, 318.75, 44, "r"], ["line", 371.25, 24, 371.25, 44, "r"], ["line", 423.75, 24, 423.75, 44, "r"], ["t", 82.5, -8, "2/16", "r", 24], ["t", 135, -8, "4/16", "r", 24]], "crop": [0, -50, 480, 190]}],
+    ["3 is between 2 and 4. Look for 3/16 between 1/8 and 2/8.", {"k": "own", "marks": [["line", 56.25, 24, 56.25, 44, "r"], ["line", 108.75, 24, 108.75, 44, "r"], ["line", 161.25, 24, 161.25, 44, "r"], ["line", 213.75, 24, 213.75, 44, "r"], ["line", 266.25, 24, 266.25, 44, "r"], ["line", 318.75, 24, 318.75, 44, "r"], ["line", 371.25, 24, 371.25, 44, "r"], ["line", 423.75, 24, 423.75, 44, "r"], ["fill", 82.5, 22, 52.5, 24, "y"], ["t", 82.5, -8, "2/16", "r", 24], ["t", 135, -8, "4/16", "r", 24]], "crop": [0, -50, 480, 190]}],
+    ["So start at 0 and count 3 small parts. Draw your arrow there.", {"k": "own", "marks": [["line", 56.25, 24, 56.25, 44, "r"], ["line", 108.75, 24, 108.75, 44, "r"], ["line", 161.25, 24, 161.25, 44, "r"], ["line", 213.75, 24, 213.75, 44, "r"], ["line", 266.25, 24, 266.25, 44, "r"], ["line", 318.75, 24, 318.75, 44, "r"], ["line", 371.25, 24, 371.25, 44, "r"], ["line", 423.75, 24, 423.75, 44, "r"], ["fill", 82.5, 22, 52.5, 24, "y"], ["t", 82.5, -8, "2/16", "r", 24], ["t", 135, -8, "4/16", "r", 24]], "crop": [0, -50, 480, 190]}]
+   ]
+  }
  }
 }
