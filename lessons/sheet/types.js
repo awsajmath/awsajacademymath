@@ -1,6 +1,6 @@
 /* The kinds of problem on MW4K sheets: what the Tools show for a problem's own numbers.
    T.<type>(...numbers) -> { q: the problem in plain text (never its answer; '' when the numbers are the answer), ans, tools: [up to 3 set-ups, best first] }.
-   The numbers are in home/mw4k_p1/<0 to 31>.json (read from page 1 of each sheet; made from lessons/_kit/mw4k_p1.jsonl by
+   The numbers are in home/mw4k_p1/<0 to 31>.json (read from every page of each sheet; made from lessons/_kit/mw4k_p1.jsonl by
    lessons/_kit/build_mw4k_p1.js). Used by steps.js on the sheet page, and by the build in Node.
    Fractions are strings: "3/4", "2 1/3", "5". A number that students must find is "?". */
 (function (root) {
