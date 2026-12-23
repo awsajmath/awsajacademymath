@@ -600,7 +600,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      (ctx.dplan && !ownTry(ctx.def) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
+      (ctx.dplan && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
@@ -1164,8 +1164,8 @@
   const nval = t => { t = String(t).replace(/[−–]/g, '-').replace(/,/g, '').trim(); return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? parseFloat(t) : t; };
   // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
   const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
-  const ownTry = def => !!def.ownTry || OWN_TRY.includes(def.key);
-  const guided = ctx => !!(ctx.dplan && !ownTry(ctx.def) && !ctx.free && !LS.get(K_PREF + 'free', 0));
+  const ownTry = (def, pl) => !(pl && pl.guide) && (!!def.ownTry || OWN_TRY.includes(def.key));      // plan.guide: this plan's steps make the Try it, also in a tool with its own
+  const guided = ctx => !!(ctx.dplan && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it

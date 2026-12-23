@@ -112,13 +112,13 @@
     Q => { const m = Q.K.match(/^(True|False)\. (\d+) in all/), c = Q.W.match(/That is (\d+)/); if (!m) return null; const a = +m[2]; return [show(a, c ? `It is ${b(a)}${+c[1] === a ? '' : `, not ${c[1]}`}. ${b(m[1] + '.')}` : '')]; },
     // a number and where it goes on a line
     Q => {
-      if (Q.k !== 'numberline') return null; const A = +Q.c.from, Z = +Q.c.to, K = nums(Q.K), step = (z, a) => { const g = z - a, p = Math.pow(10, Math.floor(Math.log10(g) + 1e-9)); return g / p === 1 ? p / 10 : p; }, mk = (v, m, a, z, fin) => ({ x: txt(v), t: `Where does ${txt(v)} go?`, n: [a, z], v: [v], a: txt(v), lead: 'Look at the line.', fin, set: [{ from: a, to: z, step: step(z, a), labels: 'ends', place: { v, m } }] });
+      if (Q.k !== 'numberline' || /\d [+−×÷] \d/.test(Q.W)) return null; const A = +Q.c.from, Z = +Q.c.to, K = nums(Q.K), step = (z, a) => { const g = z - a, p = Math.pow(10, Math.floor(Math.log10(g) + 1e-9)); return g / p === 1 ? p / 10 : p; }, mk = (v, m, a, z, fin) => ({ x: txt(v), t: `Where does ${txt(v)} go?`, n: [a, z], v: [v], a: txt(v), lead: 'Look at the line.', fin, set: [{ from: a, to: z, step: step(z, a), labels: 'ends', place: { v, m } }] });
       const C = all(Q.W, '(?:Is )?(?<![\\d,.])(\\d[\\d,]*)(?: is)? closer to(?: (\\d[\\d,]*)(?: or (?:to )?| ?/ ?)(\\d[\\d,]*))?'), L = [];
-      if (C.length) { C.forEach(m => { const v = num(m[1]); let a = m[2] ? num(m[2]) : NaN, z = m[3] ? num(m[3]) : NaN; if (!(z > a)) { a = Math.floor(v / 10) * 10; z = a + 10; if (!K.includes(v - a < 5 ? a : z)) return; } L.push(mk(v, 'near', a, z)); }); return L; }
+      if (C.length) { C.forEach(m => { const v = num(m[1]); let a = m[2] ? num(m[2]) : NaN, z = m[3] ? num(m[3]) : NaN; if (!(z > a)) { a = Math.floor(v / 10) * 10; z = a + 10; if (!K.includes(v - a < 5 ? a : z)) return; } if (!L.some(o => o.x === txt(v))) L.push(mk(v, 'near', a, z)); }); return L; }
       if (!(Z > A)) return null; const inn = v => v >= A && v <= Z;
       if (/left of|to the left|right of/i.test(Q.W)) { all(Q.W, '(?:does|Is|^|\\. |right )\\s*(\\d[\\d,]*) (?:go\\b|is to the left|to the left)').forEach(m => { if (inn(num(m[1]))) L.push(mk(num(m[1]), 'side', A, Z)); }); if (L.length) return L; }
       const w = Q.W.match(/(?:which arrow shows|arrow to estimate|estimate where|arrows? for) ([\d, and]+)/i); if (w) { const V = nums(w[1]).filter(inn); return V.map(v => mk(v, 'put', A, Z)); }
-      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|estimate/i.test(Q.W) && !/True|Yes|same number/.test(Q.W)) { const V = uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
+      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|estimate/i.test(Q.W) && !/True|Yes|same number/.test(Q.W)) { const ab = Q.K.match(/\bAbout ([\d,]*\d)/), V = ab ? [num(ab[1])] : uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
       return null;
     },
     // numbers below zero: order, the coldest, the greater one
@@ -139,7 +139,7 @@
     // "Write <, > or =. 3/5 _ 2/3" with no key, "Is 5/4 greater than 1"
     Q => { if (Q.K || !/<, > or =/.test(Q.W)) return null; const F = all(Q.W, '(\\d+/\\d+)\\s+(\\d+/\\d+)\\s*$'); return F.length ? F.map(m => ({ x: m[1] + ' ' + m[2], t: `Compare ${m[1]} and ${m[2]}.`, n: [num(m[1]), num(m[2])], v: [], a: `${m[1]} ${num(m[1]) < num(m[2]) ? '<' : num(m[1]) > num(m[2]) ? '>' : '='} ${m[2]}`, lead: '' })) : null; },
     // the young ones: how many are in each picture ("Match each picture to its number. 11 13")
-    Q => { if (!/^(pk|k)$/.test(Q.g) || !CNT.includes(Q.k) || !/match|sort|same|how many|count|show|which|circle|say|find|color/i.test(Q.W) || /fourth|equal groups|half|pattern/i.test(Q.W)) return null;
+    Q => { if (!/^(pk|k)$/.test(Q.g) || !CNT.includes(Q.k) || !/match|sort|same|how many|count|show|which|circle|say|find|color/i.test(Q.W) || /fourth|equal groups|half|pattern|domino|row with|is not|compare|which pictures|leave \d/i.test(Q.W)) return null;
       const W = uniq(nums(Q.W)).filter(v => v <= 20 && Number.isInteger(v)), K = uniq(nums(Q.K)).filter(v => v <= 20 && Number.isInteger(v)); let V = W.filter(v => !K.length || K.includes(v)); if (!V.length) V = K.length === 1 ? K : []; if (!V.length || V.length > 4) return null; return V.map(v => show(v, V.length > 1 ? `Match it to ${b(v)}.` : '')); },
     // the key's own sums, when their numbers are the problem's (or come from the sum before): "8 × 0 = 0", "10 − 3 = 7 pieces"
     Q => { if (/missing digit/i.test(Q.W)) return null; const L = all(Q.K, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')\\s*=\\s*(' + N + ')(?![\\d/]|\\s*[+−×÷])').filter(m => same(val(m[1]), num(m[2]))).map(m => m[1]); if (!L.length) return null;
