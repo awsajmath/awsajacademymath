@@ -2527,34 +2527,180 @@
         else if (k === 0 && i > 0 && i !== o.restart) s += `<path d="M${x - 66} ${by}L${x - 41} ${by}" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - 58, by - 18, '+' + (it.note ? it.dh / 100 : it.dh), { size: 15, fill: '#6E4300' }); } });   // a wrapped row: the count goes on
     return svg(W, 40 + rows * rh, s);
   }
-  // a number line from 0 to top in jumps of st (units u: 'dh' or 'QR'); only the first jump drawn; tick labels empty but 0 and top
-  function cmJumps(top, st, u) {
-    const n = Math.round(top / st), W = 600, x0 = 50, X = i => x0 + i * (W - 2 * x0) / n, Y = 130, lb = v => u === 'QR' ? `QR\u00a0${v}` : `${v}\u00a0dh`;
-    let s = defs + `<line x1="${x0 - 20}" x2="${W - x0 + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    [0, 1, n].forEach(i => { s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${i === 0 || i === n ? 3.5 : 2.2}"/>`; });   // only 0, the first jump and the end: the jumps are not counted off the line
-    s += txt(X(0), Y + 38, '0', { size: 20 }) + txt(X(n), Y + 38, lb(top), { size: 20 });   // 0, not "QR 0"
-    const a = X(0), b = X(1), mx = (a + b) / 2;
-    s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 70} ${b} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 56, '+' + st, { size: 20, fill: '#6E4300' });
-    return svg(W, 200, s);
+  /* ---- counting money, one scene for every stage: the pieces keep their places, the running total grows under them ----
+     A piece is one circle filled with a pattern that draws the coin or note, so the motion kit moves and counts whole coins. */
+  function cmxDefs(items) {
+    const seen = {}; return defs + '<defs>' + items.filter(it => it && it.dh && !seen[it.dh + (it.note ? 'n' : '')] && (seen[it.dh + (it.note ? 'n' : '')] = 1)).map(it => {
+      const q = it.dh / 100, c = CM_NOTE[q] || '#555', l = it.note ? `QR\u00a0${q}` : String(it.dh), silver = it.dh >= 25;
+      return `<pattern id="cmx${it.note ? 'n' : 'c'}${it.dh}" width="1" height="1" viewBox="0 0 64 64">` + (it.note
+        ? `<rect x="4" y="17" width="56" height="30" rx="3.5" fill="#fff" stroke="${c}" stroke-width="2.2"/><rect x="7" y="20" width="50" height="24" rx="2" fill="${c}" fill-opacity=".16"/>` + txt(32, 32.8, l, { size: l.length > 5 ? 13 : l.length > 4 ? 15.5 : 17, w: 800, fill: c })
+        : `<circle cx="32" cy="32" r="${it.dh >= 25 ? 25 : it.dh >= 5 ? 23 : 21.5}" fill="${silver ? '#D3D9E0' : '#EAB98A'}" stroke="${INK}" stroke-width="2"/><circle cx="32" cy="32" r="${it.dh >= 25 ? 20.5 : it.dh >= 5 ? 18.5 : 17}" fill="#fff" fill-opacity=".45" stroke="${INK}" stroke-width=".9"/>` + txt(32, 28.5, l, { size: 18, w: 800 }) + txt(32, 42.5, 'dh', { size: 10, w: 600 })) + '</pattern>'; }).join('') + '</defs>'; }
+  const cmxPiece = (it, x, y, r, o) => it.blank ? `<circle cx="${x}" cy="${y}" r="${(r || 32) - 7}" fill="none" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 5"/>` + txt(x, y + 1, '?', { size: 24, fill: '#6E4300' })
+    : `<circle cx="${x}" cy="${y}" r="${r || 32}" fill="url(#cmx${it.note ? 'n' : 'c'}${it.dh})"${o && o.gone ? ' opacity=".22"' : ''}/>`;
+  // groups: [{items: [piece | null (a kept place)], tot: [label under each], lead: text before it, tail: text after it, line: on its own line, gone: how many are exchanged}]
+  // o.tour: [[group, item] or [[g, i], [g, i]] ...] counted in turn, a new total comes with its piece; o.mix: not sorted yet; o.fact, o.foot, o.ans: the lines under it; o.room: rows kept free for them
+  function cmxScene(groups, o) {
+    o = o || {}; const cw = 76, rh = 104, ld = g => g.lead ? String(g.lead).length * 13 + 12 : 0, tl = g => g.tail ? String(g.tail).length * 14 + 12 : 0, room = o.room == null ? 1 : o.room, fh = 46;
+    const place = per => { const at = [], own = groups.some(g => g.line); let x = 0, y = 0, W = 0; groups.forEach((g, gi) => { const w = ld(g) + g.items.length * cw + tl(g);
+        if (!g.items.length && !g.lead && !g.tail) { at.push({ lx: 0, ly: 0, p: [] }); return; } if (gi && !groups[gi - 1].items.length && !groups[gi - 1].tail) x = 0; else if (gi && (g.line || x + 26 + w > per * cw + 60)) { x = 0; y++; } else if (gi) x += 26;
+        const x0 = x + ld(g), n = g.items.length, k = g.cols || Math.max(1, Math.ceil(n / Math.max(1, Math.ceil(n * cw / (per * cw + 60))))); at.push({ lx: x, ly: y, p: g.items.map((_, i) => [x0 + (i % k) * cw + cw / 2, y + Math.floor(i / k)]) });
+        const rows = Math.max(1, Math.ceil(n / k)); y += rows - 1; x = x0 + (rows > 1 ? (n % k || k) : n) * cw; at[gi].tx = x + 8; at[gi].ty = y; x += tl(g); W = Math.max(W, x, x0 + Math.min(n, k) * cw + (rows > 1 ? 0 : tl(g))); if (own && rows > 1) x = W; });
+      return { at, W, H: (y + 1) * rh }; };
+    const text = [o.fact, o.foot, o.ans].concat(o.wide || []).filter(Boolean), tw = Math.max(0, ...text.map(s => String(s).length * 14 + 34)); let L = null, best = 0;
+    for (let per = 3; per <= 9; per++) { const q = place(per), W = Math.max(q.W, tw) + 24, s = Math.min(750 / W, 370 / (q.H + room * fh + 12)); if (s > best + .01) { best = s; L = Object.assign(q, { FW: W }); } }
+    const W = Math.max(L.FW, 250), dx = (W - L.W) / 2, Y = r => 42 + r * rh; let s = cmxDefs([].concat(...groups.map(g => g.items), o.defs || []));
+    const pos = (g, i) => { const q = L.at[g].p[i]; return [dx + q[0], Y(q[1])]; }, tour = (o.tour || []).map(q => Array.isArray(q[0]) ? q : [q]), when = (g, i) => tour.findIndex(q => q.some(z => z[0] === g && z[1] === i));
+    let all = []; groups.forEach((g, gi) => g.items.forEach((it, i) => { if (it) all.push([it, gi, i]); }));
+    let slot = all.map(a => [a[1], a[2]]); if (o.mix) { const n = slot.length, st = [2, 3, 5, 7].find(v => n % v) || 1, sh = slot.map((_, i) => slot[(i * st + 1) % n]); slot = n > 1 ? sh : slot; }
+    groups.forEach((g, gi) => { const q = L.at[gi]; if (g.lead) s += txt(dx + q.lx, Y(q.ly) + 1, g.lead, { size: 22, anchor: 'start' }); if (g.tail) s += txt(dx + q.tx, Y(q.ty) + 1, g.tail, { size: 23, anchor: 'start' }); });
+    all.forEach(([it, g, i], j) => { const p = pos(...slot[j]); s += cmxPiece(it, p[0] + (o.mix ? [5, -6, 7, -4][j % 4] : 0), p[1] + (o.mix ? [7, -6, -2, 9, -8][j % 5] : 0), 32, { gone: groups[g].gone > i }); });
+    if (o.box) o.box.forEach(b => { const a = b.map(z => pos(...z)), x1 = Math.min(...a.map(z => z[0])) - 36, x2 = Math.max(...a.map(z => z[0])) + 36, y1 = Math.min(...a.map(z => z[1])) - 34, y2 = Math.max(...a.map(z => z[1])) + 34; s += `<rect x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}" rx="12" fill="none" stroke="${GOLD}" stroke-width="3"/>`; });
+    groups.forEach((g, gi) => g.items.forEach((it, i) => { const l = g.tot && g.tot[i]; if (l == null || l === '') return; const p = pos(gi, i), w = when(gi, i), q = l === '?', fs = l.length > 6 ? 14 : l.length > 5 ? 16 : 18;
+      const b = q ? `<rect x="${p[0] - 33}" y="${p[1] + 34}" width="66" height="27" rx="5" fill="#fff" stroke="${GOLD}" stroke-width="2" stroke-dasharray="5 4"/>` + txt(p[0], p[1] + 48.5, '?', { size: 18, fill: '#6E4300' }) : `<rect x="${p[0] - 33}" y="${p[1] + 34}" width="66" height="27" rx="5" fill="${g.soft ? '#fff' : '#FFF8E1'}" stroke="${g.soft ? 'none' : MUTE}" stroke-width="1.6"/>` + txt(p[0], p[1] + 48.5, l, { size: fs, fill: g.soft ? '#6E4300' : INK });
+      s += w >= 0 && g.tour !== false ? fdpAt(w, b) : b; }));
+    tour.forEach((q, k) => q.forEach(z => { const p = pos(...z); s += fdpG(k, p[0] - 32, p[1] - 30, 64, 60); }));
+    let y = L.H + 14; const line = (l, col, ans) => { const w = String(l).length * 13.4 + 30; s += `<rect x="${(W - w) / 2}" y="${y - 6}" width="${w}" height="38" rx="7" fill="${ans ? '#E8F0FB' : '#fff'}" stroke="${ans ? BLUE : MUTE}" stroke-width="${ans ? 3 : 1.8}"/>` + txt(W / 2, y + 14, l, { size: 21, fill: col, w: ans ? 800 : 700 }); y += fh; };
+    if (o.fact) line(o.fact, '#6E4300'); else if (o.keep) y += fh;
+    if (o.ans) [].concat(o.ans).forEach(a => line(a, BLUE, true)); else if (o.foot) line(o.foot, INK);
+    return svg(W, L.H + room * fh + 12, s);
   }
-  // an empty bar for an amount, with the coins (or notes) to choose from above it
-  function cmBar(total, kinds) {
-    const per = Math.min(kinds.length, 6), rows = Math.ceil(kinds.length / per), W = Math.max(520, per * 104 + 60), by = 30 + rows * 84; let s = '';   // at most 6 a row
-    kinds.forEach((it, i) => { s += cmItem(it, 30 + 52 + (i % per) * 104, 50 + Math.floor(i / per) * 84); });
-    s += `<rect x="30" y="${by}" width="${W - 60}" height="60" rx="6" fill="#fff" stroke="${INK}" stroke-width="3" stroke-dasharray="9 6"/>` + txt(W / 2, by + 30, total, { size: 26, w: 800 });
-    return svg(W, by + 80, s);
-  }
-  // a hundreds, tens and ones chart for dirhams: cols [H, T, O] each a digit, '' (empty box) or null (blank); o.qr: the hundreds are riyals (gold, "QR 1 each")
-  function cmChart(cols, o) {
-    o = o || {}; const cw = 120, x0 = 40, W = x0 * 2 + cw * 3, hd = ['hundreds', 'tens', 'ones']; let s = '';
-    hd.forEach((h, i) => { const x = x0 + i * cw, gold = o.qr && i === 0;
-      s += `<rect x="${x}" y="20" width="${cw}" height="44" fill="${gold ? '#FFE08A' : '#EEF1F5'}" stroke="${INK}" stroke-width="2.4"/>` + txt(x + cw / 2, 43, h, { size: 19, fill: gold ? '#6E4300' : INK });
-      s += `<rect x="${x}" y="64" width="${cw}" height="84" fill="${gold ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>`;
-      const c = cols[i]; if (c === '') s += `<rect x="${x + 34}" y="82" width="52" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
-      else if (c != null) s += txt(x + cw / 2, 107, c, { size: 40, w: 800, fill: i === 0 ? RED : BLUE }); });
-    if (o.qr) s += txt(x0 + cw / 2, 172, 'QR 1 each', { size: 18, fill: '#6E4300' }) + txt(x0 + cw * 2, 172, 'dirhams', { size: 18, fill: BLUE });
-    return svg(W, o.qr ? 190 : 165, s);
-  }
+  // running totals of a group, as labels
+  const cmxRun = (items, u) => { let z = 0; return items.map(it => { z += it.dh; return z; }); };
+  const cmxL = (v, note) => note ? `QR\u00a0${v / 100}` : `${v}\u00a0dh`;
+  // totals under the first n of a group; q: the last one asks ("?")
+  const cmxTot = (items, n, q) => { const note = !!(items[0] && items[0].note); return cmxRun(items).map((v, i) => i >= n ? null : q && n === items.length && n > 1 && i === n - 1 ? '?' : cmxL(v, note)); };
+  const cmxNums = s => [...String(s).replace(/\d+s\b/g, ' ').matchAll(/\d+(?:,\d{3})*(?:\.\d+)?/g)].map(m => +m[0].replace(/,/g, ''));
+  // Write it for counting money: which pieces the words have counted so far
+  function cmxCount(groups, steps, upTo) {
+    const run = groups.map(g => cmxRun(g.items).map(v => g.items[0].note ? v / 100 : v)), st = groups.map(() => 0); let was = st.slice(), pairs = false, q = null;
+    for (let k = 0; k <= upTo; k++) { const t = String(steps[k] || '').replace(/\u00a0/g, ' '); was = st.slice(); q = null; if (/2 coins/.test(t) && /make|at a time/.test(t)) pairs = true;
+      if (/^So\b/.test(t)) { continue; }
+      const w = t.split(/(?<=[.:?]) (?=[A-Z])/).filter(z => !/^(Each|There|QR 1 is|That is|Exchange|Write|What|Say|Touch each coin[.]|Jump \+\d+ for|\d+ dh is|Mo has|The dirhams|QR \d+ and|The coins make)/.test(z)).join(' ');
+      let g = st.findIndex((n, i) => n < groups[i].items.length); if (g < 0) continue;
+      if (/\bcoins?\b/i.test(w) && !/\bnotes?\b/i.test(w) && groups[g].items[0].note && groups[g + 1] && st[g]) { st[g] = groups[g].items.length; g++; }
+      for (const n of cmxNums(w.replace(/= \?.*$/, ''))) { if (g >= groups.length) break; const i = run[g].findIndex((v, j) => j >= st[g] && v === n); if (i < 0) continue; if (i === st[g] || pairs || /\bmake\b|: QR \d+\.$/.test(w)) { st[g] = i + 1; if (st[g] === groups[g].items.length) g++; } }
+      if (/= \?/.test(t)) q = g; }
+    return { st, was, pairs, q }; }
+  function cmxWrite(M) {   // M: {notes, coins, two, dec}
+    const { notes, coins } = M, cdh = coins.reduce((a, x) => a + x.dh, 0), qr = notes.reduce((a, x) => a + x.dh, 0) / 100, over = cdh >= 100, ex = cmxRun(coins).indexOf(100) + 1;
+    return (said, now, o) => {
+      const all = o.all.map(s => s.replace(/\u00a0/g, ' ')), T = all.join(' '), L = all[all.length - 1]; now = now.replace(/\u00a0/g, ' '); const k = o.k, last = o.last;
+      const extra = /(\d) coins: start with (\d+) dh\. .*?: (\d+) dh and (\d+) dh/.exec(T), groups = [];   // "3 coins: start with 50 dh. 30 dh more: 25 dh and 5 dh."
+      if (notes.length) groups.push({ items: notes }); if (coins.length) groups.push({ items: coins }); if (extra) groups.push({ items: extra.slice(2).map(v => ({ dh: +v })), line: true });
+      const swap = !notes.length && /Count the tens\. 10\./.test(T) && coins.some(x => x.dh !== 10) && !extra;   // 25, 25, 25 and 10 dh counted as 8 tens and 5 ones: the same money in 10 dh and 1 dh coins
+      if (swap) groups.splice(0, 1, { items: coins, line: true }, { items: Array.from({ length: Math.floor(cdh / 10) }, () => ({ dh: 10 })).concat(Array.from({ length: cdh % 10 }, () => ({ dh: 1 }))), line: true, lead: '=', cols: Math.floor(cdh / 10) });
+      const c = swap ? (z => ({ st: [0, z.st[0]], was: [0, z.was[0]], pairs: false, q: null }))(cmxCount(groups.slice(1), all, k)) : cmxCount(groups, all, k), G = groups.map((g, i) => { const n = swap && !i ? 0 : last ? g.items.length : c.st[i], tot = cmxTot(g.items, n); if (c.pairs && !last) tot.forEach((v, j) => { if (j % 2 === 0 && j < g.items.length - 1) tot[j] = null; }); if (c.q === i && n < g.items.length) tot[n] = '?'; return Object.assign({}, g, { tot }); });
+      let tour = []; groups.forEach((g, i) => { for (let j = c.was[i]; j < c.st[i]; j++) { if (c.pairs && j % 2 === 0 && j + 1 < c.st[i]) { tour.push([[i, j], [i, j + 1]]); j++; } else tour.push([i, j]); } });
+      const every = i => groups[i].items.map((_, j) => [i, j]), kg = groups.findIndex(g => !g.items[0].note);
+      if (!last && !tour.length) { if (c.q != null && c.q >= 0) tour = [[c.q, c.st[c.q]]]; else if (/^Each|^Say|\bJump \+\d+ for/.test(now)) tour = every(0); else if (/1 coin is left/.test(now)) tour = [[0, c.st[0]]]; else if (/^The coins make|keep them apart/.test(now) && kg >= 0) tour = [every(kg)]; else if (/^Mo has/.test(now)) tour = [every(0)]; }
+      if (last) tour = [];
+      if (extra) { const from = all.findIndex(s => /coins: start with/.test(s)); if (k < from) G[2 - (notes.length ? 0 : 1)].items = extra.slice(2).map(() => null); }
+      const j0 = all.findIndex(s => /\bJump \+\d+ for/.test(s)); if (j0 >= 0 && k === j0) G[0].tot = G[0].items.map(x => `+${x.dh}`);
+      const exAt = all.findIndex(s => /Exchange 100 dh|100 dh is QR 1/.test(s)), exch = over && ex > 0 && exAt >= 0 && k >= exAt;
+      if (over && ex > 0 && exAt >= 0) { const gi = groups.findIndex(g => !g.items[0].note), it = { dh: 100, note: true };   // the exchanged coins go pale, 1 more note comes
+        if (exch) G[gi].gone = ex; if (notes.length) { G[0].items = notes.concat([exch ? it : null]); if (last) G[0].tot = G[0].tot.concat([cmxL((qr + 1) * 100, true)]); } else G.push({ items: [exch ? it : null], lead: exch ? '+' : '\u00a0' }); }
+      const QR = `QR ${qr + Math.floor(cdh / 100)}`, r = cdh % 100, A = (qr + Math.floor(cdh / 100)) ? QR + (r ? ` and ${r} dh` : '') : `${cdh} dh`, B = `${qr * 100 + cdh} dh`, two = /, or /.test(L), dec = /QR (\d+\.\d\d)/.exec(L);
+      const ans = dec ? `QR ${dec[1]}` : two ? (notes.length ? `${A} = ${B}` : `${B} = ${A}`) : !notes.length && !/QR|riyal/.test(L) ? B : A;
+      let fact = ''; const needF = exAt >= 0 && (two || over) || dec;
+      if (dec) { const w = all.findIndex(s => /Write QR|^QR \d+ and \d+ dh\./.test(s)); if (w >= 0 && k >= w) fact = A; } else if (exAt >= 0 && k >= exAt) fact = over && r && !two && /: QR 1 and/.test(all[exAt]) ? `${cdh} dh = QR 1 and ${r} dh` : `QR 1 = 100 dh`;
+      const pt = dec && !last && /after the point/.test(now) ? (/\d\.\d/.test(now) ? `Total: QR ${dec[1]}` : `Total: QR ${dec[1].split('.')[0]}.?`) : '';
+      return cmxScene(G, { tour, fact, keep: needF, foot: pt || 'Total: ?', ans: last ? `Total: ${ans}` : null, wide: [`Total: ${ans}`, needF ? `${cdh} dh = QR 1 and ${r} dh` : ''], room: needF ? 2 : 1 });
+    }; }
+  // the same scene for Make it and See it: st = 'mix' | 'row' | {notes: count, coins: count, ex, foot, fact}
+  function cmxShow(M, s) {
+    const { notes, coins } = M, cdh = coins.reduce((a, x) => a + x.dh, 0), over = cdh >= 100 && notes.length, ex = cmxRun(coins).indexOf(100) + 1, G = [], tour = []; s = s || {};
+    if (notes.length) { G.push({ items: over && ex ? notes.concat([s.ex ? { dh: 100, note: true } : null]) : notes, tot: s.n ? cmxTot(notes, notes.length, s.n !== 'all') : null }); if (s.tour === 'n') notes.forEach((_, i) => tour.push([0, i])); }
+    if (coins.length) { const g = G.length; G.push({ items: coins, tot: s.c ? cmxTot(coins, coins.length, true) : null, gone: s.ex ? ex : 0 }); if (s.tour === 'c') coins.forEach((_, i) => tour.push([g, i])); if (s.tour === 'g') tour.push(coins.map((_, i) => [g, i])); }
+    return cmxScene(G, { mix: s.mix, tour, fact: s.fact, keep: !!s.keep, foot: s.foot, room: s.keep ? 2 : 1, wide: M.wide }); }
+
+  // how many small ones make the big one: a number line of jumps under the big one. s: {hops, coins: how many jumps carry their coin, ans, ask}
+  function cmxLine(top, small, n, u, s) {
+    const W = 640, x0 = 46, X = i => x0 + i * (W - 2 * x0) / n, Y = 214, gp = (W - 2 * x0) / n, val = i => i * (small.note ? small.dh / 100 : small.dh), st = val(1), r = Math.min(30, gp * .46), it = top.it, word = small.note ? 'note' : 'coin'; let b = cmxDefs([small].concat(it ? [it] : []));
+    const a = s.ans ? `${n} ${word}${n === 1 ? '' : 's'}` : `? ${word}s`, w0 = it ? 78 : top.lab.length * 15 + 20, w1 = a.length * 15 + 26, xs = (W - w0 - 40 - w1) / 2;
+    b += it ? cmxPiece(it, xs + 38, 38, 38) : txt(xs + w0 / 2, 40, top.lab, { size: 26, w: 800 }); b += txt(xs + w0 + 20, 40, '=', { size: 28 }) + `<rect x="${xs + w0 + 40}" y="18" width="${w1}" height="44" rx="7" fill="${s.ans ? '#E8F0FB' : '#fff'}" stroke="${s.ans ? BLUE : GOLD}" stroke-width="${s.ans ? 3 : 2.2}"${s.ans ? '' : ' stroke-dasharray="6 5"'}/>` + txt(xs + w0 + 40 + w1 / 2, 41, a, { size: 23, w: 800, fill: s.ans ? BLUE : '#6E4300' });
+    b += `<line x1="${x0 - 22}" x2="${W - x0 + 22}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let i = 0; i <= n; i++) { b += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>`; if (i === 0 || i === n || i <= s.hops) b += txt(X(i), Y + 30, i === n ? cmxL(n * small.dh, small.note) : String(val(i)), { size: gp < 46 ? 15 : 19 }); }
+    for (let i = 0; i < s.hops; i++) { const p = X(i), q = X(i + 1), h = Math.min(56, gp * .75); b += `<path d="M${p + 1} ${Y - 10}Q${(p + q) / 2} ${Y - 10 - 2 * h} ${q - 1} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.4" marker-end="url(#cpaAh)"/>`; if (!(i < s.coins)) b += txt((p + q) / 2, Y - 24 - h, `+${st}`, { size: 18, fill: '#6E4300' }); }
+    for (let i = 0; i < Math.min(s.coins || 0, s.hops); i++) b += cmxPiece(small, (X(i) + X(i + 1)) / 2, Y - 12 - Math.min(56, gp * .75) - r * .95, r);
+    return svg(W, 262, b); }
+  function cmxManyWrite(top, small, n, u) {
+    const st = small.note ? small.dh / 100 : small.dh;
+    return (said, now, o) => { let p = 0; const all = o.all.map(s => s.replace(/\u00a0/g, ' ')); let was = 0;
+      for (let k = 0; k <= o.k; k++) { was = p; if (/^Each/.test(all[k])) continue; cmxNums(all[k]).forEach(v => { if (p < n && v === st * (p + 1)) p++; }); }
+      const jumps = /That is \d+ jumps/.test(said.replace(/\u00a0/g, ' ')); return cmxLine(top, small, n, u, { hops: o.last ? n : p, coins: o.last || jumps ? n : /^\d+ coin/.test(all[o.k]) ? p : 0, ans: o.last }); }; }
+
+  // make an amount: the pieces to choose from at the top, the ways under them. pool: [pieces], own: the card's own coins (a used one leaves the row)
+  function cmxWays(pool, own, tot, ways, o) {
+    o = o || {}; const left = pool.slice(), G = [];
+    if (own) [].concat(...ways.map(w => w.items)).forEach(it => { if (it.blank) return; const i = left.findIndex(x => x && x.dh === it.dh && !!x.note === !!it.note); if (i >= 0) left[i] = null; });
+    G.push({ items: left }); ways.forEach((w, i) => G.push({ items: w.items.length ? w.items : [null], tot: w.tot, lead: ways.length > 1 ? `Way ${i + 1}:` : '', tail: w.tail == null ? `= ${tot}` : w.tail, line: true }));
+    return cmxScene(G, o); }
+  function cmxMakeWrite(pool, own, total, tot, t) {
+    return (said, now, o) => {
+      const all = o.all.map(s => s.replace(/\u00a0/g, ' ').replace(/\s*\(.*?\)/g, '')), T = all.join(' '), L = all[all.length - 1]; now = all[o.k]; const last = o.last;
+      const piece = (v, q) => ({ dh: q ? v * 100 : v, note: !!q }), read = s => [].concat(...[...s.matchAll(/(?:(\d+) coins of (\d+) dh)|(QR )?(\d+)(?: dh)?/g)].map(m => m[1] ? Array.from({ length: +m[1] }, () => piece(+m[2])) : [piece(+m[4], m[3])]));
+      let W = [...T.matchAll(/Way \d(?: is|:) ((?:(?:QR )?\d+ \+ )+(?:QR )?\d+|QR \d+(?=\. Way))/g)].map(m => read(m[1])); if (!W.length) W = [read(L.replace(/^.*?(?:circle|draw)(?: the)? /, ''))];
+      const sum = w => w.reduce((a, x) => a + x.dh, 0); if (W.some(w => sum(w) !== total)) return cmxWays(pool, own, tot, [{ items: [{ blank: true }] }], { foot: `Total: ${tot}` });
+      const st = W.map(() => 0); let was = st, wy = 0, fact = '';
+      for (let k = 0; k <= o.k; k++) { const s = all[k], w1 = /Way (\d)/.exec(s); was = st.slice(); if (w1) wy = Math.min(W.length, +w1[1]) - 1; const w = W[wy], run = cmxRun(w).map((v, i) => w[0].note && w[i].note ? v / 100 : v); fact = '';
+        const eq = /\d+ [−-] \d+ = \d+/.exec(s); if (eq) { fact = eq[0] + ' dh'; continue; }
+        if (/ is \d+ dh\.$| is QR \d+ and \d+ dh\.$/.test(s) && !st[wy]) { fact = s.replace(/ is (?=\S+(?: and \d+)?(?: dh)?|QR)/, ' = ').replace(/\.$/, ''); continue; }
+        if (/^So\b/.test(s) || /^Notes for/.test(s)) { if (/^Notes/.test(s)) st[wy] = w.filter(x => x.note).length; continue; } if (/^Coins for/.test(s)) { st[wy] = w.length; continue; }
+        const sm = /((?:\d+ \+ )+\d+) = (\d+)/.exec(s); if (sm) { st[wy] = w.length; fact = sm[0] + ' dh'; continue; }
+        const nm = /^(Two|Three) (\d+) dh coins make/.exec(s); if (nm) { st[wy] = Math.min(w.length, st[wy] + cmN(nm[1])); continue; }
+        const p0 = st[wy]; cmxNums(s).forEach(v => { if (st[wy] < w.length && v === run[st[wy]]) st[wy]++; });
+        const ad = /(?:: a|: another|^A|add an?|add another) (QR )?(\d+)(?: dh)?/.exec(s); if (ad && st[wy] < w.length && w[st[wy]].dh === +ad[2] * (ad[1] ? 100 : 1) && (st[wy] === p0 || !new RegExp(`\\b${run[st[wy] - 1]} is`).test(s))) st[wy]++; }
+      if (last) st.forEach((_, i) => { st[i] = W[i].length; });
+      const lab = w => { const nt = w.filter(x => x.note).length; let z = 0, y = 0; return w.map(x => x.note ? (z += x.dh, cmxL(z, true)) : (y += x.dh, cmxL(y, false))); }, chk = /^Check|Count on:/.test(now), tour = [];
+      const ways = W.map((w, i) => ({ items: w.slice(0, st[i]).concat(st[i] < w.length ? [{ blank: true }] : []), tot: lab(w).slice(0, st[i]) })); W.forEach((w, i) => { if (i !== wy || last) return; for (let j = chk ? 0 : was[i]; j < st[i]; j++) tour.push([i + 1, j]); });
+      if (/more|left/.test(now) && fact && st[wy] < W[wy].length) tour.push([wy + 1, st[wy]]);
+      const eqs = W.map(w => w.every(x => !x.note) ? w.map(x => x.dh).join(' + ') + ` = ${total} dh` : w.every(x => x.note) ? (w.length > 1 ? w.map(x => x.dh / 100).join(' + ') + ' = ' : '') + (w.length > 1 ? total / 100 + ' riyals' : tot) : w.map(cmLab).join(' + ')), nf = Math.max(1, last ? W.length : 1, W.length);
+      return cmxWays(own ? pool : [], own, tot, ways, { tour, fact, room: nf, ans: last ? eqs : null, wide: eqs }); }; }
+  // a bar for the amount: the first piece fills its part, the rest is "?"
+  function cmxBar(pool, total, tot, first) {
+    const W = 560, pw = Math.min(76, (W - 20) / pool.length), r = pw / 2 - 4; let s = cmxDefs(pool.concat([first])); const x0 = (W - pool.length * pw) / 2; pool.forEach((it, i) => { s += cmxPiece(it, x0 + i * pw + pw / 2, 42, r); });
+    const w = Math.max(90, Math.min(W - 40 - 70, (W - 40) * first.dh / total)), full = first.dh === total, bw = full ? W - 40 : w;
+    s += `<path d="M22 124V112H${W - 22}V124" fill="none" stroke="${INK}" stroke-width="2.4"/><rect x="${W / 2 - tot.length * 7 - 12}" y="94" width="${tot.length * 14 + 24}" height="30" fill="#fff"/>` + txt(W / 2, 110, tot, { size: 24, w: 800 });
+    s += `<rect x="20" y="130" width="${bw}" height="74" rx="4" fill="#FFF3D6" stroke="${INK}" stroke-width="2.6"/>` + cmxPiece(first, 20 + bw / 2, 167, 32); if (!full) s += `<rect x="${20 + w}" y="130" width="${W - 40 - w}" height="74" rx="4" fill="#fff" stroke="${INK}" stroke-width="2.6" stroke-dasharray="9 6"/>` + txt(20 + w + (W - 40 - w) / 2, 168, '?', { size: 32, fill: '#6E4300' });
+    return svg(W, 216, s); }
+
+  // a place value chart under the money: d = [H, T, O] ('' empty box); o.tour: boxes round the columns
+  function cmxChart(x, y, d, o) { o = o || {}; const cw = 104, hd = ['hundreds', 'tens', 'ones']; let s = ''; hd.forEach((h, i) => { const X = x + i * cw, g = o.qr && i === 0; s += `<rect x="${X}" y="${y}" width="${cw}" height="32" fill="${g ? '#FFE08A' : '#EEF1F5'}" stroke="${INK}" stroke-width="2"/>` + txt(X + cw / 2, y + 17, h, { size: 17, fill: g ? '#6E4300' : INK }) + `<rect x="${X}" y="${y + 32}" width="${cw}" height="56" fill="${g ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      const v = d[i]; if (v === '' || v === '?') s += `<rect x="${X + 33}" y="${y + 39}" width="38" height="42" rx="5" fill="#fff" stroke="${v ? GOLD : MUTE}" stroke-width="2" stroke-dasharray="5 4"/>` + (v ? txt(X + cw / 2, y + 61, '?', { size: 26, fill: '#6E4300' }) : ''); else s += txt(X + cw / 2, y + 62, v, { size: 34, w: 800 }); if (o.tour) s += fdpG(i, X + 6, y + 4, cw - 12, 80); });
+    if (o.qr) s += txt(x + cw / 2, y + 106, 'QR\u00a01 each', { size: 17, fill: '#6E4300' }) + txt(x + cw * 2, y + 106, 'dirhams', { size: 17, fill: '#6E4300' }); return s; }
+  const cmxCoins = b => { const c = []; [50, 25, 10, 5, 1].forEach(v => { while (b >= v) { c.push({ dh: v, note: false }); b -= v; } }); return c; };
+  // riyals to dirhams: the notes and coins, a chart or a sum under them. s: {hund: notes counted in 100s, tour, d: chart digits, eq, ans}
+  function cmxToDh(a, b, s) {
+    const items = Array.from({ length: a }, () => ({ dh: 100, note: true })).concat(cmxCoins(b)), n = items.length, per = n > 7 ? Math.ceil(n / 2) : n, cw = 72, rows = Math.ceil(n / per), chart = s.d ? 1 : 0, eq = s.room !== 0;
+    const W = Math.max(per * cw + 20, chart ? 340 : 0, 330, s.room === 0 ? 0 : `QR ${a}${b ? ` and ${b} dh` : ''} = ${a * 100 + b} dh`.length * 13.6 + 46), x0 = (W - per * cw) / 2, rh = 100; let b0 = cmxDefs(items), y = 0, k = 0;
+    items.forEach((it, i) => { const x = x0 + (i % per) * cw + cw / 2, yy = 40 + Math.floor(i / per) * rh; b0 += cmxPiece(it, x, yy, 32); const l = i < a ? (s.hund ? (s.askH && i === a - 1 ? '?' : `${(i + 1) * 100}\u00a0dh`) : '') : i === n - 1 && s.rest ? `${b}\u00a0dh` : s.on && i >= a ? (i === n - 1 ? '?' : `${a * 100 + cmxRun(items.slice(a))[i - a]}\u00a0dh`) : '';
+      const on = (s.tour === 'h' && i < a) || (s.tour === 'c' && i >= a), z = l ? `<rect x="${x - 34}" y="${yy + 32}" width="68" height="27" rx="5" fill="#FFF8E1" stroke="${l === '?' ? GOLD : MUTE}" stroke-width="1.6"${l === '?' ? ' stroke-dasharray="5 4"' : ''}/>` + txt(x, yy + 46.5, l, { size: 16, fill: l === '?' ? '#6E4300' : INK }) : ''; b0 += on && l ? fdpAt(k, z) : z; if (on) b0 += fdpG(s.whole ? 0 : k++, x - 32, yy - 30, 64, 60); });
+    y = rows * rh + 6; if (chart) { b0 += cmxChart((W - 312) / 2, y, s.d, { tour: s.tour === 'chart' }); y += 98; }
+    if (eq) { const l = s.ans || s.eq, w = l ? l.length * 13.6 + 30 : 0; if (l) b0 += `<rect x="${(W - w) / 2}" y="${y}" width="${w}" height="38" rx="7" fill="${s.ans ? '#E8F0FB' : '#fff'}" stroke="${s.ans ? BLUE : MUTE}" stroke-width="${s.ans ? 3 : 1.8}"/>` + txt(W / 2, y + 20, l, { size: 21, fill: s.ans ? BLUE : INK, w: s.ans ? 800 : 700 }); y += 44; }
+    return svg(W, y + 4, b0); }
+  function cmxToDhWrite(a, b) {
+    return (said, now, o) => { const all = o.all.map(s => s.replace(/\u00a0/g, ' ')), T = all.join(' '), done = all.slice(0, o.k + 1).join(' '), last = o.last; now = all[o.k]; const N = a * 100 + b, chart = /hundreds|tens/.test(T);
+      const hund = /100/.test(done), first = hund && !/100/.test(all.slice(0, o.k).join(' ')), many = /100s:|×|so QR|jump/i.test(now), d = chart ? [last || /Write \d in the hundreds/.test(done) ? a : '', last || /\d dh is \d tens|in the tens and ones/.test(done) ? Math.floor(b / 10) : '', last || /\d dh is \d tens|in the tens and ones/.test(done) ? b % 10 : ''] : null;
+      const only1 = first && !many && a > 1, eqm = [...done.matchAll(/\d+ (?:×|\+) \d+ = \d+/g)].pop(), mul = /×/.test(now) || /100s:/.test(now) || first && many;
+      return cmxToDh(a, only1 ? b : b, { hund: hund && !only1, tour: last ? '' : mul ? 'h' : /tens and ones|\d dh is|\+/.test(now) && b ? 'c' : first ? 'h' : '', whole: !mul && b > 0 && !first, rest: b > 0, d, eq: only1 ? 'QR 1 = 100 dh' : eqm ? eqm[0] : b ? `${a * 100} + ${b} = ?`.replace(/^/, hund ? '' : '').replace(/^.*$/, z => hund ? z : `QR ${a} and ${b} dh = ? dh`) : `QR ${a} = ? dh`, ans: last ? `QR ${a}${b ? ` and ${b} dh` : ''} = ${N} dh` : '' }); }; }
+  // dirhams to riyals: loose coins, piles of 100 dh, then a note for each pile. s: 0 loose, 1 piles, 2 notes, 3 counted
+  function cmxPiles(N, s) {
+    const h = Math.floor(N / 100), rest = cmxCoins(N % 100), r = 24, W = 560, all = Array.from({ length: h * 2 }, () => ({ dh: 50 })).concat(rest); let b = cmxDefs(all.concat([{ dh: 100, note: true }])), y;
+    const per = 5, rows = Math.ceil(h / per), pw = 108, xp = i => (W - Math.min(h, per) * pw) / 2 + (i % per) * pw + pw / 2, yp = i => 34 + Math.floor(i / per) * 68, yr = 34 + rows * 68;
+    if (s === 0) { const p = Math.ceil(all.length / Math.ceil(all.length / 10)); all.forEach((it, i) => { b += cmxPiece(it, (W - p * 54) / 2 + 27 + (i % p) * 54 + [3, -3, 2][i % 3], 34 + Math.floor(i / p) * 60 + [4, -4, 0, 5][i % 4], r); }); }
+    else { for (let i = 0; i < h; i++) { b += `<rect x="${xp(i) - 51}" y="${yp(i) - 29}" width="102" height="58" rx="10" fill="${s > 1 ? '#F3ECFA' : '#FFF8E1'}" stroke="${s > 1 ? CM_NOTE[1] : GOLD}" stroke-width="2.4"/>`; b += s === 1 ? cmxPiece(all[2 * i], xp(i) - 24, yp(i), r) + cmxPiece(all[2 * i + 1], xp(i) + 24, yp(i), r) : cmxPiece({ dh: 100, note: true }, xp(i), yp(i), 30); if (s === 3) b += fdpG(i, xp(i) - 46, yp(i) - 24, 92, 48); }
+      rest.forEach((it, i) => { b += cmxPiece(it, (W - rest.length * 54) / 2 + 27 + i * 54, yr, r); if (s === 3) b += fdpG(h, (W - rest.length * 54) / 2 + i * 54, yr - 26, 54, 52); }); }
+    y = yr + 40; const f = ['', '1 pile = 100 dh', '100 dh = QR 1', 'QR ? and ? dh'][s]; if (f) b += txt(W / 2, y + 14, f, { size: 22, fill: '#6E4300' });
+    return svg(W, y + 34, b); }
+  // dirhams to riyals, split in 2 parts. s: 0 the whole, 1 split, 2 the riyals under the hundreds, 3 the answer
+  function cmxSplit(N, s, ask) {
+    const h = Math.floor(N / 100), r = N % 100, W = 600, w = r ? 390 : W - 40, H = 54, bx = (x, y, ww, l, f, c, q) => `<rect x="${x}" y="${y}" width="${ww}" height="${H}" rx="4" fill="${f}" stroke="${c || INK}" stroke-width="2.4"/>` + txt(x + ww / 2, y + H / 2 + 1, l, { size: 25, w: 800, fill: q ? BLUE : INK }); let b = cmxDefs([{ dh: 100, note: true }].concat(cmxCoins(r)));
+    b += bx(20, 10, W - 40, `${N}\u00a0dh`, '#fff'); if (s < 1) b += `<rect x="20" y="${10 + H}" width="${W - 40}" height="${H}" rx="4" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="9 6"/>` + txt(W / 2, 10 + H * 1.5, ask || '? + ?', { size: 25, fill: '#6E4300' });
+    else { b += bx(20, 10 + H, w, `${h * 100}\u00a0dh`, '#F3ECFA'); if (r) b += bx(20 + w, 10 + H, W - 40 - w, `${r}\u00a0dh`, '#FFF3D6'); }
+    const y = 10 + 2 * H + 34; if (s > 1) { const gp = Math.min(62, (w - 10) / h), c = cmxCoins(r), gc = Math.min(50, (W - 40 - w) / Math.max(1, c.length)); for (let i = 0; i < h; i++) b += cmxPiece({ dh: 100, note: true }, 20 + w / 2 + (i - (h - 1) / 2) * gp, y, Math.min(32, gp / 2 + 5)); c.forEach((it, i) => { b += cmxPiece(it, 20 + w + (W - 40 - w) / 2 + (i - (c.length - 1) / 2) * gc, y, Math.min(24, gc / 2 + 3)); });
+      b += txt(20 + w / 2, y + 48, s === 2 && ask ? 'QR\u00a0?' : `QR\u00a0${h}`, { size: 25, w: 800 }) + (r ? txt(20 + w + (W - 40 - w) / 2, y + 48, `${r}\u00a0dh`, { size: 25, w: 800 }) : ''); }
+    const l = s === 3 ? `${N} dh = QR ${h}${r ? ` and ${r} dh` : ''}` : `${N} dh = QR ?${r ? ' and ? dh' : ''}`, lw = l.length * 13.6 + 30, yl = y + 72; b += `<rect x="${(W - lw) / 2}" y="${yl}" width="${lw}" height="40" rx="7" fill="${s === 3 ? '#E8F0FB' : '#fff'}" stroke="${s === 3 ? BLUE : MUTE}" stroke-width="${s === 3 ? 3 : 1.8}"/>` + txt(W / 2, yl + 21, l, { size: 22, w: 800, fill: s === 3 ? BLUE : INK });
+    return svg(W, yl + 48, b); }
   T.push({ id: 'count-money', match(t, ctx) {
     const r = cmMatch(t, ctx); if (r) r.make.concat(r.see).forEach(x => { x.text = x.text.replace(/\bQR (?=\d)/g, 'QR\u00a0'); });   // "QR 1" never splits
     return r;
@@ -2569,38 +2715,39 @@
     {
       const out = (make, see) => ({ type: 'count-money', make: ctx.mode === 'quick' ? [] : make, see: ctx.mode === 'quick' ? see.slice(0, 1) : see });
       if (/^How many (?:dirhams|dh) make (?:QR ?1|1 riyal)\??(?:\s*QR ?1 = dh)?\s*$|^QR ?1 = (?:dh)?$/i.test(t)) {
-        const items = [{ dh: 100, note: true }, { sign: '=' }, { dh: 50, note: false }, { dh: 50, note: false }];
-        return out([{ text: 'Put a QR 1 note next to 2 coins of 50 dh. They are worth the same.', pic: () => cmRow(items) }],
-          [{ text: 'QR 1 is worth the same as 2 coins of 50 dh. Count the coins: 50 and 50 more.', pic: () => cmRow(items) }]); }
+        const cs = [{ dh: 50, note: false }, { dh: 50, note: false }], pic = (tot, o) => cmxScene([{ items: [{ dh: 100, note: true }] }, { items: cs, lead: '=', tot }], Object.assign({ foot: 'QR 1 = ? dh', wide: ['QR 1 = 100 dh'] }, o)), at2 = [[1, 0], [1, 1]];
+        return cuMark(out([{ text: 'Put a QR 1 note next to 2 coins of 50 dh. They are worth the same.', pic: () => pic(null) }],
+          [{ text: 'QR 1 is worth the same as 2 coins of 50 dh. Count the coins: 50 and 50 more.', pic: () => pic(['50\u00a0dh', '?'], { tour: at2 }) }]),
+          (said, now, o) => { const c = cmxCount([{ items: cs }], o.all, o.k), n = o.last ? 2 : c.st[0]; return pic(cmxTot(cs, n), { tour: o.last ? [] : at2.slice(c.was[0], n), ans: o.last ? 'QR 1 = 100 dh' : null }); }); }
       const qd = /^QR ?(\d) and (\d{1,2}) ?dh = (?:dh)?$/i.test(t);   // "QR 5 and 8 dh = dh" (a Warm-up or Check box)
       if (/\bConvert\b/i.test(t) || qd) {
         const nums = (t.match(/\d+/g) || []).map(Number);
         let m;
         if ((/to dirhams/i.test(t) || qd) && (m = /QR ?(\d+)(?: and (\d+) ?dh)?/.exec(t))) {   // riyals (and dirhams) to dirhams
           const a = +m[1], b = +(m[2] || 0); if (a < 1 || a > 9 || b > 99 || nums.some(v => v !== a && v !== b)) return null;
-          const coins = []; let r = b; [50, 25, 10, 5, 1].forEach(c => { while (r >= c) { coins.push({ dh: c, note: false }); r -= c; } });
-          const items = Array.from({ length: a }, () => ({ dh: 100, note: true })).concat(coins), qs = b ? `QR ${a} and ${b} dh` : `QR ${a}`;
-          const make = [{ text: `Take ${a === 1 ? 'a QR 1 note' : `${a} QR 1 notes`}${b ? ` and ${b} dh in coins` : ''}: ${qs}.`, pic: () => cmRow(items) },
-            { text: `Each QR 1 note is 100 dh. Touch the notes and count in 100s.` }];
-          if (b) make.push({ text: `Then count on the coins in dirhams.` });
+          const qs = b ? `QR ${a} and ${b} dh` : `QR ${a}`;
+          const X = (d, x) => () => cmxToDh(a, b, Object.assign({ d }, x)), h = Math.floor(b / 10), u = b % 10;
+          const make = [{ text: `Take ${a === 1 ? 'a QR 1 note' : `${a} QR 1 notes`}${b ? ` and ${b} dh in coins` : ''}: ${qs}.`, pic: X(null, { room: 0 }) },
+            { text: `Each QR 1 note is 100 dh. Touch the notes and count in 100s.`, pic: X(null, { room: 0, hund: true, tour: 'h', askH: !b }) }];
+          if (b) make.push({ text: `Then count on the coins in dirhams.`, pic: X(null, { room: 0, hund: true, on: true, tour: 'c' }) });
           // one idea a step; fewer than 10 dh: say the 0 tens (second design check, 18 Dec)
-          const see = [{ text: `Draw a chart: hundreds, tens and ones.`, pic: () => cmChart(['', '', '']) },
-            { text: a === 1 ? `QR 1 is 100 dh. That is 1 hundred.` : `QR 1 is 100 dh, so QR ${a} is ${a} hundreds.` },
-            { text: `Write ${a} in the hundreds.`, pic: () => cmChart([a, '', '']) },
-            { text: !b ? `There are no dirhams. What goes in the tens and the ones?` : b < 10 ? `${b} dh is 0 tens and ${b} ones. Write them in the chart.` : `Write the ${b} dh in the tens and ones.` },
-            { text: `Read the number of dirhams.` }];
-          if (ctx.mode === 'quick') return { type: 'count-money', make: [], see: [{ text: a === 1 ? `QR 1 is 100 dh. That is 1 hundred. Write 1 in the hundreds.` : `QR 1 is 100 dh, so QR ${a} is ${a} hundreds. Write ${a} in the hundreds.`, pic: () => cmChart([a, '', '']) },
-            { text: b < 10 ? `${b} dh is 0 tens and ${b} ones. Read the number of dirhams.` : `Write the ${b} dh in the tens and ones. Read the number of dirhams.` }] };
-          return out(make, see); }
+          const see = [{ text: `Draw a chart: hundreds, tens and ones.`, pic: X(['', '', ''], { room: 0 }) },
+            { text: a === 1 ? `QR 1 is 100 dh. That is 1 hundred.` : `QR 1 is 100 dh, so QR ${a} is ${a} hundreds.`, pic: X(['', '', ''], { room: 0, hund: true, tour: 'h' }) },
+            { text: `Write ${a} in the hundreds.`, pic: X([a, '', ''], { room: 0, hund: true }) },
+            { text: !b ? `There are no dirhams. What goes in the tens and the ones?` : b < 10 ? `${b} dh is 0 tens and ${b} ones. Write them in the chart.` : `Write the ${b} dh in the tens and ones.`, pic: X(b ? [a, h, u] : [a, '?', '?'], { room: 0, hund: true, rest: true, tour: b ? 'c' : '', whole: true }) },
+            { text: `Read the number of dirhams.`, pic: X(b ? [a, h, u] : [a, '?', '?'], { room: 0, hund: true, rest: true, tour: 'chart' }) }];
+          if (ctx.mode === 'quick') return cuMark({ type: 'count-money', make: [], see: [{ text: a === 1 ? `QR 1 is 100 dh. That is 1 hundred. Write 1 in the hundreds.` : `QR 1 is 100 dh, so QR ${a} is ${a} hundreds. Write ${a} in the hundreds.`, pic: X([a, '', ''], { room: 0, hund: true, tour: 'h' }) },
+            { text: b < 10 ? `${b} dh is 0 tens and ${b} ones. Read the number of dirhams.` : `Write the ${b} dh in the tens and ones. Read the number of dirhams.`, pic: X([a, h, u], { room: 0, hund: true, rest: true, tour: 'c', whole: true }) }] }, cmxToDhWrite(a, b));
+          return cuMark(out(make, see), cmxToDhWrite(a, b)); }
         if (/to riyals/i.test(t) && (m = /\b(\d{3,4}) ?dh\b/.exec(t))) {   // dirhams to riyals and dirhams
           const N = +m[1]; if (N < 100 || N > 999 || nums.some(v => v !== N)) return null;
           const ds = String(N).split('').map(Number);
-          const make = [{ text: `Count out ${N} dh in play coins.` }, { text: `Make piles of 100 dh.` }, { text: `Exchange each pile of 100 dh for a QR 1 note.`, pic: () => cmRow([{ dh: 50, note: false }, { dh: 50, note: false }, { sign: '→' }, { dh: 100, note: true }]) },
-            { text: `Count the notes. Count the dirhams left over.` }];
-          const see = [{ text: `Draw a chart for ${N}: hundreds, tens and ones.`, pic: () => cmChart(ds) },
-            { text: `100 dh is QR 1, so each hundred is 1 riyal. How many riyals? How many dirhams are left?`, pic: () => cmChart(ds, { qr: true }) }];
-          if (/= ?dh \+ ?dh/i.test(t)) see.splice(1, 0, { text: `Split ${N} dh. Write the hundreds, then the rest.` });   // "387 dh = __ dh + __ dh = QR __ and __ dh"
-          return out(make, see); }
+          const make = [{ text: `Count out ${N} dh in play coins.`, pic: () => cmxPiles(N, 0) }, { text: `Make piles of 100 dh.`, pic: () => cmxPiles(N, 1) }, { text: `Exchange each pile of 100 dh for a QR 1 note.`, pic: () => cmxPiles(N, 2) },
+            { text: `Count the notes. Count the dirhams left over.`, pic: () => cmxPiles(N, 3) }];
+          const see = [{ text: `Draw a chart for ${N}: hundreds, tens and ones.`, pic: () => svg(352, 124, cmxChart(20, 8, ds)) },
+            { text: `100 dh is QR 1, so each hundred is 1 riyal. How many riyals? How many dirhams are left?`, pic: () => svg(352, 124, cmxDefs([]) + cmxChart(20, 8, ds, { qr: true }) + fdpG(0, 26, 12, 92, 80) + fdpG(1, 130, 12, 196, 80)) }];
+          if (/= ?dh \+ ?dh/i.test(t)) see.splice(1, 0, { text: `Split ${N} dh. Write the hundreds, then the rest.`, pic: () => cmxSplit(N, 0, '? dh + ? dh') });   // "387 dh = __ dh + __ dh = QR __ and __ dh"
+          return cuMark(out(make, see), (said, now, o) => cmxSplit(N, o.last ? 3 : / is QR/.test(said) ? 2 : /Split/.test(said) ? 1 : 0)); }
         return null;
       }
     }
@@ -2622,13 +2769,13 @@
       if (!top || top <= small.dh || top % small.dh || top / small.dh > 20) return null;
       const n = top / small.dh, u = small.note ? 'QR' : 'dh', st = small.note ? small.dh / 100 : small.dh, tp = small.note ? top / 100 : top;
       const topW = topIt ? (topIt.note ? `a QR ${topIt.dh / 100} note` : `a ${topIt.dh} dh coin`) : `${top} dirhams`, topS = small.note ? `QR ${tp}` : `${tp} dh`;
-      const part = Array.from({ length: Math.min(2, n - 1) }, () => small);
+      const alls = Array.from({ length: n }, () => small), tq0 = { it: topIt, lab: topS }, many = (k, from) => cmxScene([topIt ? { items: [topIt] } : { items: [], tail: topS }, { items: alls.map((x, i) => i < k ? x : null), line: true, tot: cmxTot(alls, k) }], { room: 0, tour: k ? alls.slice(from || 0, k).map((_, i) => [1, i + (from || 0)]) : [], defs: alls });
       const make = [
-        { text: topIt ? `Put ${topW} at the top.` : tq ? `QR ${tq[1]} is ${top} dh. Write ${top} dh at the top.` : `${topS} is the cost. Write ${topS} at the top.`, pic: () => topIt ? cmRow([topIt]) : svg(300, 90, box(150, 45, topS, INK, 28)) },
-        { text: `Under it, put ${small.note ? `QR ${st} notes` : `${st} dh coins`} one at a time. Count in ${st}s.`, pic: () => cmRow(part.concat([]), {}) },
-        { text: `Stop when you get to ${topS}. How many ${small.note ? 'notes' : 'coins'}?` }];
-      const see = [{ text: `Draw a number line from 0 to ${topS}. Draw jumps of ${st}. How many jumps make ${topS}?`, pic: () => cmJumps(tp, st, u) }];
-      return { type: 'count-money', make: quick ? [] : make, see };
+        { text: topIt ? `Put ${topW} at the top.` : tq ? `QR ${tq[1]} is ${top} dh. Write ${top} dh at the top.` : `${topS} is the cost. Write ${topS} at the top.`, pic: () => many(0) },
+        { text: `Under it, put ${small.note ? `QR ${st} notes` : `${st} dh coins`} one at a time. Count in ${st}s.`, pic: () => many(Math.min(2, n - 1)) },
+        { text: `Stop when you get to ${topS}. How many ${small.note ? 'notes' : 'coins'}?`, pic: () => many(n, Math.min(2, n - 1)) }];
+      const see = [{ text: `Draw a number line from 0 to ${topS}. Draw jumps of ${st}. How many jumps make ${topS}?`, pic: () => cmxLine(tq0, small, n, u, { hops: n }) }];
+      return cuMark({ type: 'count-money', make: quick ? [] : make, see }, cmxManyWrite(tq0, small, n, u));
     }
 
     // make: "Circle coins that make 35 dh", "Find 2 ways to make 40 dh", "Make QR 15 in 2 ways", "Draw coins to make QR 1. Use 3 coins.", "Show 70 dh a different way"
@@ -2649,19 +2796,21 @@
       const own = pic.length >= 2;
       if (own) kinds = pic;
       const coinsOnly = useC && !useN, one = useN && !useC ? 'note' : coinsOnly ? 'coin' : 'one';
+      const big = kinds.find(x => x.dh <= total && x.dh < total || x.dh === total && !own) || kinds[0], nxt = kinds.slice(own ? kinds.indexOf(big) + 1 : 0).find(x => x.dh <= total - big.dh), tail0 = `= ${tot}`, uL = x => cmxL(x.dh, x.note), full = big.dh === total;
+      const put = (k, o) => () => cmxWays(kinds, own, tot, [{ items: (k > 0 ? [big] : []).concat(k > 1 && nxt && !full ? [nxt] : []).concat(k > 0 && (full || (k > 1 && nxt && big.dh + nxt.dh === total)) ? [] : [{ blank: true }]), tot: k > 0 ? [uL(big)] : null }], Object.assign({ room: 0 }, o)), blankAt = [1, 1];
       const make = [
-        own ? { text: `Look at the coins on the card. Take the same play coins.`, pic: () => cmRow(kinds) } : { text: `Take play ${nm}: ${kinds.map(cmLab).join(', ')}.`, pic: () => cmRow(kinds) },
-        { text: coinsOnly && total > 50 ? `Start with the biggest coin. Put it down.` : `Start with the biggest ${one} that is not more than ${tot}. Put it down.` },
-        { text: `How much more do you need to make ${tot}?` }, { text: `Add the next ${one} that fits.` }, { text: `Stop at ${tot}.` }];
-      if (/^QR ?\d+\.\d\d$/i.test(am) && total % 100) make.unshift({ text: `${am.replace(/ ?(?=\d)/, ' ')} is ${tot}.` });   // "QR 6.46 is QR 6 and 46 dh."
+        own ? { text: `Look at the coins on the card. Take the same play coins.`, pic: put(0) } : { text: `Take play ${nm}: ${kinds.map(cmLab).join(', ')}.`, pic: put(0) },
+        { text: coinsOnly && total > 50 ? `Start with the biggest coin. Put it down.` : `Start with the biggest ${one} that is not more than ${tot}. Put it down.`, pic: put(1) },
+        { text: `How much more do you need to make ${tot}?`, pic: put(1, full ? { tour: [[1, 0]] } : { tour: [blankAt] }) }, { text: `Add the next ${one} that fits.`, pic: put(2) }, { text: `Stop at ${tot}.`, pic: put(2, { tour: full ? [[1, 0]] : nxt ? [[[1, 0], [1, 1]]] : [] }) }];
+      if (/^QR ?\d+\.\d\d$/i.test(am) && total % 100) make.unshift({ text: `${am.replace(/ ?(?=\d)/, ' ')} is ${tot}.`, pic: () => cmxScene([{ items: kinds }], { foot: `${am.replace(/ ?(?=\d)/, ' ')} = ${tot}` }) });   // "QR 6.46 is QR 6 and 46 dh."
       if (uc) {   // "Use 3 coins": the biggest first gives too few, so exchange one coin for two smaller ones
         const want = cmN(uc[1]); let r = total, got = 0; const vals = kinds.map(x => x.dh).filter((v, i, a) => a.indexOf(v) === i);
         if (own) { kinds.forEach(x => { if (x.dh <= r) { r -= x.dh; got++; } }); } else vals.forEach(v => { while (r >= v) { r -= v; got++; } });
-        if (!own && got < want) make.push({ text: `Count your ${uc[2]}. Too few? Exchange one coin for two smaller coins that make the same.` });
-        else make.push({ text: `Count your ${uc[2]}. Use ${want} ${uc[2]} in all.` }); }
-      const see = [{ text: `Draw a bar for ${tot}. Fill it with ${nm}, the biggest first. Count on to check.`, pic: () => cmBar(tot, kinds) }];
-      if (two) see.push({ text: `Now find another way. Use smaller ${useN && !useC ? 'notes' : 'coins'} this time.` });
-      return { type: 'count-money', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see };
+        if (!own && got < want) make.push({ text: `Count your ${uc[2]}. Too few? Exchange one coin for two smaller coins that make the same.`, pic: () => cmxScene([{ items: [{ dh: 10, note: false }] }, { items: [{ dh: 5, note: false }, { dh: 5, note: false }], lead: '=' }], { foot: '10 dh = 5 dh + 5 dh' }) });
+        else make.push({ text: `Count your ${uc[2]}. Use ${want} ${uc[2]} in all.`, pic: put(2, { tour: nxt ? [[1, 0], [1, 1]] : [[1, 0]] }) }); }
+      const see = [{ text: `Draw a bar for ${tot}. Fill it with ${nm}, the biggest first. Count on to check.`, pic: () => cmxBar(kinds, total, tot, big) }];
+      if (two) see.push({ text: `Now find another way. Use smaller ${useN && !useC ? 'notes' : 'coins'} this time.`, pic: () => cmxBar(kinds, total, tot, kinds.find(x => x.dh < big.dh && total % x.dh === 0) || big) });
+      return cuMark({ type: 'count-money', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }, cmxMakeWrite(kinds, own, total, tot, t));
     }
 
     // total: how much money
@@ -2675,28 +2824,27 @@
     // "a QR 10 note, a QR 5 note and four 25 dh coins"
     const grp = []; sorted.forEach(it => { const g = grp[grp.length - 1]; if (g && g.it.dh === it.dh && g.it.note === it.note) g.n++; else grp.push({ it, n: 1 }); });
     const list = grp.map(g => cmWord(g.it, g.n)), listS = list.length > 1 ? `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}` : list[0];
-    const inOrder = items.every((x, i) => x.dh === sorted[i].dh && x.note === sorted[i].note);
-    const make = [];
-    make.push({ text: `Take the play money: ${listS}.`, pic: () => cmRow(inOrder && !same ? items.slice().reverse() : items, { mixed: !same }) });   // play money comes mixed up
-    if (!same) make.push({ text: `Put them in a row, the biggest first.`, pic: () => cmRow(sorted) });
+    const make = [], M = { notes, coins }, S = s => () => cmxShow(M, s), over = cdh >= 100 && mixed, ways2 = /2 ways/i.test(t), decL = mixed && /write the amount/i.test(t) && /decimal/i.test(String((window.LESSON || {}).id || '')), kp = ways2 || decL || over;
+    const both = notes.length ? 'QR ? and ? dh' : '? dh';
+    make.push({ text: `Take the play money: ${listS}.`, pic: S({ mix: !same }) });   // play money comes mixed up
+    if (!same) make.push({ text: mixed ? `Put the notes in a row, then the coins. The biggest first.` : `Put them in a row, the biggest first.`, pic: S({}) });
     if (same) { const st = sorted[0].note ? sorted[0].dh / 100 : sorted[0].dh;
-      make.push({ text: st === 1 ? `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in 1s.` : `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in ${st}s.`, pic: () => cmRow(sorted, { ring: i => i === 0 }) }); }
+      make.push({ text: st === 1 ? `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in 1s.` : `Touch each ${sorted[0].note ? 'note' : 'coin'}. Count in ${st}s.`, pic: S(sorted[0].note ? { n: true, tour: 'n' } : { c: true, tour: 'c' }) }); }
     else if (mixed) {
-      make.push({ text: `Count the notes first. Touch each note. Count on from QR ${notes[0].dh / 100}.`, pic: () => cmRow(sorted, { ring: i => i < notes.length }) });
-      make.push({ text: `Then count the coins in dirhams. Count on from ${coins[0].dh} dh.`, pic: () => cmRow(sorted, { ring: i => i >= notes.length }) });
-      if (cdh >= 100) make.push({ text: `Do the coins make 100 dh? Exchange 100 dh for a QR 1 note.` });
-    } else make.push({ text: `Touch each one. Count on from ${cmLab(sorted[0])}.`, pic: () => cmRow(sorted, { ring: i => i === 0 }) });
+      make.push({ text: `Count the notes first. Touch each note. Count on from QR ${notes[0].dh / 100}.`, pic: S({ n: true, tour: 'n' }) });
+      make.push({ text: `Then count the coins in dirhams. Count on from ${coins[0].dh} dh.`, pic: S({ n: true, c: true, tour: 'c' }) });
+      if (cdh >= 100) make.push({ text: `Do the coins make 100 dh? Exchange 100 dh for a QR 1 note.`, pic: S({ n: true, c: true, ex: true }) });
+    } else make.push({ text: `Touch each one. Count on from ${cmLab(sorted[0])}.`, pic: S(notes.length ? { n: true, tour: 'n' } : { c: true, tour: 'c' }) });
     const see = [];
-    if (mixed) see.push({ text: `Draw the notes, then the coins. Biggest first.`, pic: () => cmRow(sorted) },
-      { text: `Write the total so far under each note.`, pic: () => cmRow(sorted, { boxes: true, first: `QR ${notes[0].dh / 100}`, restart: notes.length, first2: `${coins[0].dh} dh` }) },
-      { text: `Count the coins on their own.` });
+    if (mixed) see.push({ text: `Draw the notes, then the coins. Biggest first.`, pic: S({ keep: kp }) },
+      { text: `Write the total so far under each note.`, pic: S({ keep: kp, n: true, tour: 'n' }) },
+      { text: `Count the coins on their own.`, pic: S({ keep: kp, n: true, c: true, tour: 'c' }) });
     else see.push({ text: same ? `Draw the ${sorted[0].note ? 'notes' : 'coins'}. Count in ${sorted[0].note ? sorted[0].dh / 100 : sorted[0].dh}s. Write the total so far under each.` : `Draw the money, the biggest first. Write the total so far under each.`,
-      pic: () => cmRow(sorted, { boxes: true, first: cmLab(sorted[0]) }) });
-    if (mixed) see.push({ text: cdh === 100 ? `100 dh is QR 1. Add it to the riyals.` : cdh > 100 ? `Write the riyals and the dirhams. 100 dh is QR 1.` : `Write the riyals and the dirhams.` });
-    if (/2 ways/i.test(t)) see.push({ text: notes.length ? `Then write it all in dirhams. QR 1 is 100 dh.` : `Then write it in riyals and dirhams. 100 dh is QR 1.` });
-    if (mixed && /write the amount/i.test(t) && /decimal/i.test(String((window.LESSON || {}).id || ''))) see.push({ text: `Then write it with a point: the riyals, a point, then the dirhams in 2 digits.` });   // "Write money using decimals": QR 3.45
-    if (quick) return { type: 'count-money', make: [], see: mixed ? see.slice(1, 2) : see.slice(0, 1) };
-    return { type: 'count-money', make: K || true ? make : [], see };
+      pic: S(notes.length ? { keep: kp, n: true, tour: 'n' } : { keep: kp, c: true, tour: 'c' }) });
+    if (mixed) see.push({ text: cdh === 100 ? `100 dh is QR 1. Add it to the riyals.` : cdh > 100 ? `Write the riyals and the dirhams. 100 dh is QR 1.` : `Write the riyals and the dirhams.`, pic: S({ keep: kp, n: true, c: true, ex: over, fact: over ? 'QR 1 = 100 dh' : '', foot: `Total: ${cdh === 100 ? 'QR ?' : both}` }) });
+    if (/2 ways/i.test(t)) see.push({ text: notes.length ? `Then write it all in dirhams. QR 1 is 100 dh.` : `Then write it in riyals and dirhams. 100 dh is QR 1.`, pic: S({ keep: kp, n: true, c: true, fact: 'QR 1 = 100 dh', foot: `Total: ${notes.length ? 'QR ? and ? dh = ? dh' : '? dh = QR ? and ? dh'}` }) });
+    if (mixed && /write the amount/i.test(t) && /decimal/i.test(String((window.LESSON || {}).id || ''))) see.push({ text: `Then write it with a point: the riyals, a point, then the dirhams in 2 digits.`, pic: S({ keep: kp, n: true, c: true, fact: 'QR ? and ? dh', foot: 'Total: QR ?.??' }) });   // "Write money using decimals": QR 3.45
+    return cuMark(quick ? { type: 'count-money', make: [], see: mixed ? see.slice(1, 2) : see.slice(0, 1) } : { type: 'count-money', make, see }, cmxWrite(M));
   }
 
   /* ---------------------------------------------------------------- powers-of-10: multiply and divide by 10, 100, 1,000 (G1-G5)
