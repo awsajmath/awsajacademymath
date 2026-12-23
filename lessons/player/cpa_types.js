@@ -2736,98 +2736,269 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (s[s.length - 1] !== b) s.push(b);
     return s;
   }
-  // a time line through the stops (minutes); o.known: [i] stops shown, others an empty box; o.lab(i) the jump label or '' (empty box); o.z
-  function tdLine(stops, o) {
-    o = o || {}; const n = stops.length - 1, W = 640, x0 = 70, x1 = W - 70, tot = stops[n] - stops[0], seg = [];
-    for (let i = 0; i < n; i++) seg.push(stops[i + 1] - stops[i]);
-    const minW = 120, free = (x1 - x0) - minW * n, X = [x0]; seg.forEach((d, i) => X.push(X[i] + minW + Math.max(0, free) * d / (tot || 1)));
-    const Y = 150; let s = defs + `<line x1="${x0 - 40}" x2="${x1 + 40}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    stops.forEach((v, i) => { s += `<line x1="${X[i]}" x2="${X[i]}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>`;
-      const lab = tdF(v, o.z), w = lab.length * 15 + 22, show = !o.hide || !o.hide.includes(i);
-      if (!show) s += `<rect x="${X[i] - w / 2}" y="${Y + 18}" width="${w}" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
-      else if (i === o.red) s += box(X[i], Y + 40, lab, RED, 22);
-      else s += txt(X[i], Y + 38, lab, { size: 22, w: i === 0 || i === n ? 800 : 600, fill: i === 0 || i === n ? INK : '#5F6B7A' }); });
-    if (!o.noJ) seg.forEach((d, i) => { const back = o.back, a = back ? X[i + 1] : X[i], b = back ? X[i] : X[i + 1], mx = (a + b) / 2, h = 34 + Math.min(40, Math.abs(b - a) * .15), L = o.lab ? o.lab(i, d) : '';
-      s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 8 - h * 2} ${b} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
-      const lw = L ? L.length * 12 + 20 : 56; s += `<rect x="${mx - lw / 2}" y="${Y - 8 - h - 30}" width="${lw}" height="30" rx="7" fill="${L ? '#FFE08A' : '#fff'}" stroke="${GOLD}" stroke-width="2"/>` + (L ? txt(mx, Y - 8 - h - 15, L, { size: 19, fill: '#6E4300' }) : ''); });
-    return o.noJ ? svgV(W, 110, 120, s) : svg(W, 240, s);   // no jumps: the empty top is cropped
+  /* The pictures of time-durations (23 Dec), one drawing for all the steps of a problem, so that only the step's own change moves:
+     tdxWatch  the geared clock: the long hand turns the minutes of the step, the counts stand at the rim, the times so far beside it
+     tdxLine   the time line with a real clock under every stop; the end not known yet is an empty clock and a ?
+     tdxDay    the day line with a 12-hour row and a 24-hour row, the given clock and the new time above it
+     tdxRound  a clock for the facts (1 hour, 1 minute, half an hour, 1 day): the hand goes round and the counts come in
+     tdxBars   equal bars for big units to small ones, tdxCut a bar cut into equal parts for small units to big ones */
+  const TDX_CSS = '<style>@keyframes tdxTurn{from{transform:rotate(var(--a))}to{transform:rotate(0deg)}}svg:has(.mo-x) .tdxGo{animation:tdxTurn var(--d) linear var(--s) both}</style>';
+  const tdxP = (cx, cy, mn, r) => [cx + r * Math.sin(mn / 30 * Math.PI), cy - r * Math.cos(mn / 30 * Math.PI)], tdxN = v => +v.toFixed(1);
+  const tdxAt = (i, s) => i == null || i < 0 ? s : fdpAt(i, s);
+  const tdxB = s => `<tspan fill="${BLUE}">${s}</tspan>`;
+  const tdxLen = s => String(s).replace(/<[^>]*>/g, '').length;
+  // a hand from the middle; tr {a: degrees it still has to turn, s, d: seconds}
+  function tdxHand(cx, cy, mn, len, w, col, tr) {
+    const a = mn / 30 * Math.PI, X = (r, u) => `${tdxN(cx + r * Math.sin(a) + u * Math.cos(a))} ${tdxN(cy - r * Math.cos(a) + u * Math.sin(a))}`, e = `<path d="M${X(0, -w / 2)}L${X(len, -w / 2)}A${w / 2} ${w / 2} 0 0 1 ${X(len, w / 2)}L${X(0, w / 2)}Z" fill="${col}"/>`;
+    return tr ? `<g class="tdxGo" style="transform-origin:${cx}px ${cy}px;--a:${tr.a}deg;--s:${tr.s}s;--d:${tr.d}s">${e}</g>` : e;
   }
-  // a clock face at h:m; o.arc [from, to] minutes of the long hand (gold, along the rim); o.shade [from, to]; o.noHands; o.turn (a small arrow by the long hand)
-  function tdClock(h, m, o) {
-    o = o || {}; const cx = 170, cy = 160, R = 120, P = (mn, r) => [cx + r * Math.sin(mn / 60 * 2 * Math.PI), cy - r * Math.cos(mn / 60 * 2 * Math.PI)];
-    let s = defs;
-    if (o.shade) { const [a, b] = o.shade, [ax, ay] = P(a, R), [bx, by] = P(b, R); s += `<path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 ${b - a > 30 ? 1 : 0} 1 ${bx} ${by}Z" fill="#FFE08A" opacity=".8"/>`; }
-    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${o.shade ? 'none' : '#fff'}" stroke="${INK}" stroke-width="5"/>`;
-    for (let i = 0; i < 60; i++) { const [ax, ay] = P(i, R - 3), [bx, by] = P(i, R - (i % 5 ? 10 : 18)); s += `<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="${INK}" stroke-width="${i % 5 ? 1.5 : 3}"/>`; }
-    for (let k = 1; k <= 12; k++) { const [x, y] = P(k * 5, R - 32); s += txt(x, y + 1, k, { size: 24 }); }
-    if (o.arc) { const [a, b] = o.arc; if (b - a >= 60) s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
-      const a2 = a % 60, b2 = a2 + ((b - a) % 60 || (b > a ? 0 : 0)); if ((b - a) % 60) { const [ax, ay] = P(a2, R + 14), [bx, by] = P(b2, R + 14); s += `<path d="M${ax} ${ay}A${R + 14} ${R + 14} 0 ${b2 - a2 > 30 ? 1 : 0} 1 ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; } }
-    if (o.turn) { const [ax, ay] = P(m + 2, R + 14), [bx, by] = P(m + 7, R + 14); s += `<path d="M${ax} ${ay}A${R + 14} ${R + 14} 0 0 ${o.turn < 0 ? 0 : 1} ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
-      if (o.turn < 0) s = s.replace(/<path d="M([\d.]+) ([\d.]+)A([\d.]+) ([\d.]+) 0 0 0 ([\d.]+) ([\d.]+)"/, (q, a1, a2, r1, r2, b1, b2) => `<path d="M${b1} ${b2}A${r1} ${r2} 0 0 0 ${a1} ${a2}"`); }
-    if (o.hourOnly) { const [hx, hy] = P(0, R * .42); s += `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="10" stroke-linecap="round"/>`;
-      s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="none" stroke="${GOLD}" stroke-width="5"/><circle cx="${cx}" cy="${cy}" r="${R + 26}" fill="none" stroke="${GOLD}" stroke-width="5" stroke-dasharray="14 8"/>`; }
-    else if (!o.noHands) { const [hx, hy] = P(((h % 12) + m / 60) * 5, R * .5), [mx, my] = P(m, R * .64);
-      s += `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="10" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${mx}" y2="${my}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`; }
-    if (o.sec) { const [sx, sy] = P(0, R * .85); s += `<line x1="${cx}" y1="${cy}" x2="${sx}" y2="${sy}" stroke="${RED}" stroke-width="3"/>`; }
-    s += `<circle cx="${cx}" cy="${cy}" r="8" fill="${INK}"/>`;
-    if (o.cap) s += txt(cx, 312, o.cap, { size: 22, fill: '#6E4300' });
-    return qfBig(svg(340, o.cap ? 330 : 310, s));
+  // a clock face; v: minutes after midnight (null: no hands)
+  function tdxFace(cx, cy, R, v, o) {
+    o = o || {}; let s = `<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="#fff" stroke="none"/>`;
+    if (o.shade) { const [a, b] = o.shade, [ax, ay] = tdxP(cx, cy, a, R), [bx, by] = tdxP(cx, cy, b, R); s += `<path d="M${cx} ${cy}L${tdxN(ax)} ${tdxN(ay)}A${R} ${R} 0 ${b - a > 30 ? 1 : 0} 1 ${tdxN(bx)} ${tdxN(by)}Z" fill="#FFE9AD"/>`; }
+    s += `<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="none" stroke="${o.col || INK}" stroke-width="${R > 100 ? 5 : 3.4}"/>`;
+    const tick = (i, w, l, c) => { const [ax, ay] = tdxP(cx, cy, i, R - 2), [bx, by] = tdxP(cx, cy, i, R - 2 - l), a = i / 30 * Math.PI, ux = Math.cos(a) * w / 2, uy = Math.sin(a) * w / 2; return `<path d="M${tdxN(ax - ux)} ${tdxN(ay - uy)}L${tdxN(ax + ux)} ${tdxN(ay + uy)}L${tdxN(bx + ux)} ${tdxN(by + uy)}L${tdxN(bx - ux)} ${tdxN(by - uy)}Z" fill="${c}"/>`; };
+    for (let i = 0; i < 60; i++) if (R > 100 || i % 5 === 0) s += tick(i, i % 5 ? 1.8 : R > 100 ? 3.6 : 2.4, i % 5 ? 9 : R > 100 ? 15 : 6, INK);
+    (o.ones || []).forEach(([i, a]) => { s += tdxAt(a, tick(i, 6, 20, GOLD)); });
+    for (let q = 1; q <= 12; q++) { const [x, y] = tdxP(cx, cy, q * 5, R > 100 ? R - 38 : R * .76); s += txt(tdxN(x), tdxN(y + 1), q, { size: R > 100 ? 28 : Math.round(R * .235) }); }
+    if (v != null) { const m = v % 60, H = (v / 12) % 60, L = R > 100 ? [96, 7, 58, 14] : [R * .58, 4, R * .38, 7], d = Math.abs(H - m), a = o.only === 'h' ? '' : tdxHand(cx, cy, m, L[0], L[1], RED, o.tL), b = o.only === 'm' ? '' : tdxHand(cx, cy, H, L[2], L[3], BLUE, o.tH); s += Math.min(d, 60 - d) < 3 ? a + b : b + a; }
+    if (o.sec) s += tdxHand(cx, cy, 0, R - 26, 4, RED, o.tS);
+    return s + `<ellipse cx="${cx}" cy="${cy}" rx="${R > 100 ? 9 : 5}" ry="${R > 100 ? 9 : 5}" fill="${INK}"/>`;
   }
-  // a bar model: parts [{v, lab, dash}], the total over a brace (lab or '?')
-  function tdBar(parts, top) {
-    const W = 640, x0 = 20, x1 = W - 20, tot = parts.reduce((p, q) => p + q.w, 0); let x = x0, s = '';
-    s += `<path d="M${x0} 70V56H${x1}V70" fill="none" stroke="${INK}" stroke-width="2.5"/>` + txt(W / 2, 34, top, { size: 24, fill: top === '?' ? INK : INK });
-    parts.forEach(p => { const w = (x1 - x0) * p.w / tot; s += `<rect x="${x}" y="80" width="${w}" height="64" fill="${p.dash ? '#fff' : '#E3F2E1'}" stroke="${INK}" stroke-width="2.5" ${p.dash ? 'stroke-dasharray="8 6"' : ''}/>`;
-      if (p.lab) s += txt(x + w / 2, 113, p.lab, { size: w < 60 ? 15 : w < 90 ? 18 : 22 }); x += w; });
-    return svg(W, 160, s);
+  const tdxPill = (x, y, t, o) => { o = o || {}; const w = o.w || tdxLen(t) * (o.size || 19) * .62 + 18, h = o.h || 30; return `<rect x="${tdxN(x - w / 2)}" y="${tdxN(y - h / 2)}" width="${tdxN(w)}" height="${h}" rx="7" fill="${o.fill || '#FFF3CC'}" stroke="${o.col || GOLD}" stroke-width="${o.sw || 2}"/>` + txt(tdxN(x), tdxN(y + 1), t, { size: o.size || 19, fill: o.ink || '#6E4300' }); };
+  const tdxRim = (cx, cy, mn, r, t, at) => { const [x, y] = tdxP(cx, cy, mn, r), q = /\?/.test(t); return tdxAt(at, tdxPill(x, y, t, q ? { w: 42, h: 32, size: 20, fill: '#fff', col: INK, sw: 2.6, ink: INK } : { w: Math.max(38, tdxLen(t) * 12 + 14), h: 28, size: 20, sw: 1.6 })); };
+  // times, one under the other, with what is added between them: [{t, col}, {p: '+11 min'}, {t: '?'}]
+  function tdxLadder(x, H, L) {
+    const hs = L.map(z => z.p ? 34 : 50), tot = hs.reduce((a, b) => a + b, 0) + (L.length - 1) * 8; let y = (H - tot) / 2, s = '';
+    L.forEach((z, i) => { const h = hs[i], my = y + h / 2, w = Math.max(120, tdxLen(z.t || '') * 21 + 24); s += tdxAt(z.at, z.p ? tdxPill(x, my, z.p, { size: 21, h: 34 }) : `<rect x="${x - w / 2}" y="${tdxN(y)}" width="${w}" height="${h}" rx="8" fill="#fff" stroke="${z.now ? GOLD : z.t === '?' ? INK : MUTE}" stroke-width="${z.now ? 4 : 2.6}"/>` + txt(x, tdxN(my + 1), z.t, { size: 32 })); y += h + 8; });
+    return s;
   }
-  // cups of 6 ten rods (60 in each), n cups, the label under each; o.rods / o.cubes more beside them (1 hour and 20 minutes)
-  function tdCups(n, lab, o) {
-    o = o || {}; const k = Math.min(n, 6), g = 118, xr = 20 + k * g, W = Math.max(260, xr + (o.rods || 0) * 22 + (o.cubes ? 40 : 0) + 20); let s = '';
-    for (let i = 0; i < k; i++) { const x = 20 + i * g; s += `<path d="M${x} 20H${x + 100}L${x + 88} 150H${x + 12}Z" fill="#FFF8E1" stroke="#B08900" stroke-width="3"/>`;
-      for (let r = 0; r < 6; r++) { const rx = x + 17 + r * 11; s += `<rect x="${rx}" y="40" width="9" height="90" rx="2" fill="${RED}" stroke="${INK}" stroke-width="1.2"/>`; }
-      s += txt(x + 50, 172, lab, { size: 22 }); }
-    for (let r = 0; r < (o.rods || 0); r++) { const rx = xr + 6 + r * 22; s += `<rect x="${rx}" y="40" width="16" height="110" rx="2" fill="${BLUE}" stroke="${INK}" stroke-width="1.4"/>`;
-      for (let q = 1; q < 10; q++) s += `<line x1="${rx}" x2="${rx + 16}" y1="${40 + q * 11}" y2="${40 + q * 11}" stroke="#fff" stroke-width="1.2"/>`; }
-    for (let c = 0; c < (o.cubes || 0); c++) s += `<rect x="${xr + 10 + (o.rods || 0) * 22}" y="${139 - c * 12}" width="11" height="11" fill="${BLUE}" stroke="${INK}" stroke-width="1.2"/>`;
-    if (o.rods || o.cubes) s += txt(xr + ((o.rods || 0) * 22 + (o.cubes ? 24 : 0)) / 2 + 6, 172, o.extraLab, { size: 22, fill: BLUE });
-    return svg(W * 1.5, 285, `<g transform="scale(1.5)">${s}</g>`);   // drawn big: the rods must be easy to count
+  /* the geared clock: C {v: [minutes], legs: [signed minutes], dur (the times are known, the minutes are asked)}, i: legs turned */
+  function tdxWatch(C, i) {
+    const cx = 200, cy = 200, R = 150, LR = R + 32, W = 620, H = 400, v = C.v[i], T = [], ones = []; let lab = '', arc = '', tL = null, tH = null;
+    const rb = (mn, r) => { const [x, y] = tdxP(cx, cy, mn, r || LR); return [x - 22, y - 16, 44, 32]; };
+    if (i) { const d = C.legs[i - 1], sg = d < 0 ? -1 : 1, D = Math.abs(d), m0 = ((C.v[i - 1] % 60) + 60) % 60, r = R + 10;
+      if (D >= 60) { const n = D / 60, h0 = C.v[i - 1] / 12; if (n === 1) for (let q = 1; q < 4; q++) T.push(rb(m0 + sg * q * 15, R - 38));
+        for (let q = 1; q <= n; q++) { const mn = h0 + sg * q * 5; T.push(rb(mn)); lab += tdxRim(cx, cy, mn, LR, C.dur && q === n ? '? h' : `${q} h`, T.length - 1); } }
+      else { const S = []; for (let c = 1; c <= D; c++) { const p = ((m0 + sg * c) % 60 + 60) % 60; if (p % 5 === 0 || c === D) S.push([p, c]); }
+        S.forEach(([p, c], j) => { const end = c === D, near = end && j && c - S[j - 1][1] < 4, rr = near ? LR + 0 : LR, pp = near ? p + sg * (4 - (c - S[j - 1][1])) * .7 : p; T.push(rb(pp, rr)); lab += tdxRim(cx, cy, pp, rr, end && C.dur ? '?' : String(c), T.length - 1);
+          const from = j ? S[j - 1][1] : 0; if (c - from < 5) for (let q = from + 1; q <= c; q++) ones.push([((m0 + sg * q) % 60 + 60) % 60, T.length - 1]); }); }
+      const G = Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000, dur = tdxN(G * T.length); tL = { a: -d * 6, s: .55, d: dur }; tH = { a: -d / 2, s: .55, d: dur }; }
+    const L = [{ t: tdF(C.v[0], false), now: !i }];
+    for (let q = 1; q <= i; q++) { const d = Math.abs(C.legs[q - 1]), u = d >= 60 ? 'h' : 'min', end = q === C.v.length - 1; L.push({ p: C.dur ? `${q === i ? '?' : d >= 60 ? d / 60 : d} ${u}` : `${C.legs[q - 1] < 0 ? '−' : '+'}${tdJ(d)}` }); L.push({ t: end && !C.dur ? '?' : tdF(C.v[q], false), now: q === i }); }
+    if (C.dur) L.forEach((z, j) => { if (z.p && !(j === 2 * i - 1)) z.p = z.p; });
+    return svg(W, H, defs + TDX_CSS + T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + tdxFace(cx, cy, R, ((v % 1440) + 1440) % 1440, { ones, tL, tH }) + arc + lab + tdxLadder(510, H, L));
   }
-  // towers of 24 cubes (2 ten rods and 4 cubes: red 10, blue 10, gold 4), the label under each
-  function tdTowers(n, o) {
-    o = o || {}; const k = Math.min(n, 12), g = 52, W = Math.max(260, 30 + k * g + ((o.rods || 0) * 22) + (o.cubes ? 30 : 0)), c = 9; let s = '';
-    for (let i = 0; i < k; i++) { const x = 24 + i * g; for (let q = 0; q < 24; q++) s += `<rect x="${x}" y="${238 - (q + 1) * c}" width="26" height="${c}" fill="${q < 10 ? RED : q < 20 ? BLUE : GOLD}" stroke="${INK}" stroke-width="1"/>`;
-      s += txt(x + 13, 258, '24', { size: 18 }); }
-    return k > 6 ? svg(W, 274, s) : svg(W * 1.5, 411, `<g transform="scale(1.5)">${s}</g>`);
+  /* the time line. C {S: the stops from left to right, back, z, dur, five}, V {lab: {stop: text}, ask: {stop: 1}, ans: {stop: text}, j: {jump: label}, rows: [svg text], T, ticks, hops} */
+  function tdxLine(C, V) {
+    const n = C.S.length, W = 640, R = n === 2 ? 76 : n === 3 ? 66 : n === 4 ? 56 : 47, x0 = R + 6, x1 = W - R - 6, gap = 2 * R + 10, tot = C.S[n - 1] - C.S[0], free = x1 - x0 - gap * (n - 1), X = [x0];
+    for (let i = 1; i < n; i++) X.push(X[i - 1] + gap + Math.max(0, free) * (C.S[i] - C.S[i - 1]) / tot);
+    const Y = C.five ? 78 : 118, LY = Y + 34, cy = Y + 60 + R, xv = v => x0 + (x1 - x0) * (v - C.S[0]) / tot, T = V.T || []; let s = defs;
+    s += `<path d="M${x0 - 34} ${Y}H${x1 + 34}" stroke="${INK}" stroke-width="3" fill="none"/>`;
+    C.S.forEach((v, i) => { const st = V.lab[i] != null ? 'lab' : V.ans && V.ans[i] ? 'ans' : V.ask && V.ask[i] ? 'ask' : ''; if (!st && !(V.tick)) return;
+      s += `<path d="M${tdxN(X[i])} ${Y - 12}V${Y + 12}" stroke="${INK}" stroke-width="3" fill="none"/>`; if (!st) return;
+      const at = V.at && V.at[i]; const t = st === 'ask' ? '?' : V.lab[i] != null ? V.lab[i] : V.ans[i], w = Math.max(56, tdxLen(t) * 13.5 + 16);
+      const face = tdxFace(tdxN(X[i]), cy, R, st === 'ask' ? null : ((v % 1440) + 1440) % 1440, { col: st === 'ans' ? BLUE : INK });
+      const l = i === C.start || st !== 'lab' ? `<rect x="${tdxN(X[i] - w / 2)}" y="${LY - 18}" width="${tdxN(w)}" height="36" rx="6" fill="${st === 'ans' ? '#E8F0FB' : st === 'ask' ? '#fff' : '#FDECEC'}" stroke="${st === 'ans' ? BLUE : st === 'ask' ? INK : RED}" stroke-width="2.6"/>` : '';
+      s += tdxAt(at, l + txt(tdxN(X[i]), LY + 1, t, { size: 24, fill: st === 'ans' ? BLUE : l && st === 'lab' ? RED : INK })) + face; });
+    if (C.five && (V.hops || 0)) { const q = C.five, k = Math.round(tot / q); for (let i = 1; i <= k; i++) { const a = xv(C.S[0] + (i - 1) * q), b = xv(C.S[0] + i * q), h = Math.min(30, (b - a) * .42), last = i === k; if (!last) s += `<path d="M${tdxN(b)} ${Y - 8}V${Y + 8}" stroke="${INK}" stroke-width="2.4" fill="none"/>` + txt(tdxN(b), Y + 26, String((C.S[0] + i * q) % 60).padStart(2, '0'), { size: k > 9 ? 17 : 20, fill: '#6E4300' });
+        s += `<path d="M${tdxN(a)} ${Y - 5}Q${tdxN((a + b) / 2)} ${tdxN(Y - 5 - h * 2)} ${tdxN(b)} ${Y - 5}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`;
+        if (V.cnt) { if (V.cnt === 'now') T.push([a - 2, Y - 14 - h, b - a + 4, h + 18]); s += tdxAt(V.cnt === 'now' ? T.length - 1 : null, txt(tdxN((a + b) / 2), tdxN(Y - 20 - h), i, { size: 20, fill: '#6E4300' })); } } }
+    Object.keys(V.j || {}).forEach(i => { i = +i; const a = C.back ? X[i + 1] : X[i], b = C.back ? X[i] : X[i + 1], mx = (a + b) / 2, h = Math.min(C.five ? 26 : 74, 34 + Math.abs(b - a) * .15), L = V.j[i];
+      s += `<path d="M${tdxN(a)} ${Y - 8}Q${tdxN(mx)} ${tdxN(Y - 8 - h * 2)} ${tdxN(b)} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + tdxPill(mx, Y - 8 - h - 12, L, { size: 21, h: 32, fill: /\?/.test(L) ? '#fff' : '#FFE08A' }); });
+    // the numbers under the line: between the two clocks, or under three and more
+    const rows = V.rows || [], mid = n === 2, y0 = mid ? cy - (rows.length - 1) * 23 : cy + R + 32, wid = mid ? x1 - x0 - 2 * R - 20 : W - 20;
+    rows.forEach((r, i) => { const z = Math.min(mid ? 30 : 32, wid / (.6 * tdxLen(r.t))), y = y0 + i * 46; if (r.box) { const w = Math.min(wid + 10, tdxLen(r.t) * z * .6 + 26); s += `<rect x="${tdxN(320 - w / 2)}" y="${tdxN(y - 21)}" width="${tdxN(w)}" height="42" rx="8" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>`; } s += txt(320, tdxN(y + 1), r.t, { size: tdxN(z), fill: r.box ? BLUE : INK }); });
+    const H = Math.max(cy + R + 8, mid ? 0 : cy + R + 14 + (C.rows || 0) * 46), top = C.five ? 0 : 8;
+    return svgV(W, top, H - top, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
   }
-  // a row of k empty boxes (7 days in a week, 12 months in a year), unnumbered
-  function tdRow(k, cap) {
-    const w = k > 7 ? 46 : 70, W = 40 + k * (w + 6); let s = '';
-    for (let i = 0; i < k; i++) s += `<rect x="${20 + i * (w + 6)}" y="20" width="${w}" height="${w}" rx="6" fill="${i % 2 ? '#E8F0FB' : '#FFF8E1'}" stroke="${INK}" stroke-width="2.4"/>`;
-    if (cap) s += txt(W / 2, w + 46, cap, { size: 22, fill: '#6E4300' });
-    return qfBig(svg(W, w + (cap ? 66 : 40), s));
+  // the time line of a written step
+  const TDX_T = '(\\d{1,2}:\\d\\d(?: [ap]\\.m\\.?)?)';
+  function tdxLineW(C0) {   // C0: {A, B, sg, z, dur, S, from: which stop is the start}
+    const eqRe = /((?:\d+(?: (?:hours?|minutes?))?(?: and \d+ minutes?)?)(?: [+−×] \d+(?: (?:hours?|minutes?))?(?: and \d+ minutes?)?)+)(?: = ([^.:]+))?/;
+    const scene = (all, k, C, dry) => { const N = all.length, V = { lab: {}, ask: {}, ans: {}, j: {}, rows: [], T: [] }, L = C.path, ix = q => C.S.indexOf(L[q]), last = k === N - 1; let p = 0;
+      const show = q => { V.lab[ix(q)] = tdF(L[q], C.z); delete V.ask[ix(q)]; };
+      if (C.dur) { show(0); show(L.length - 1); } else { if (!/^\d+ minutes is|^1\. /.test(all[0]) || k) show(0); V.ask[ix(L.length - 1)] = 1; }
+      let sum = null;
+      for (let i = 0; i <= k; i++) { const x = String(all[i] || '').replace(/\u00a0/g, ' '), cur = i === k; let m;
+        if (C.five) { if (/^Count on (?:in 5s|1 minute)/.test(x)) V.hops = 1; if (/^Count the jumps/.test(x)) { V.cnt = cur ? 'now' : 'was'; V.rows.push({ t: x.replace(/^Count the jumps:\s*/, '').replace(/\.$/, '') }); } }
+        else for (const g of x.matchAll(C.re)) { p++; if (p >= L.length) break; const a = Math.min(ix(p - 1), ix(p)), d = Math.abs(L[p] - L[p - 1]); V.j[a] = C.dur ? tdJ(d) : (C.sg < 0 ? '−' : '+') + tdJ(d); const w = tdF(L[p], C.z).replace(/^0/, ''); if (p < L.length - 1 || C.dur || new RegExp(`\\b0?${w}\\b`).test(x)) show(p); }
+        if ((m = /^(\d+) minutes is (\d+) and (\d+)/.exec(x))) V.rows.push({ t: `${m[1]} = ${m[2]} + ${m[3]}` });
+        else if (!(cur && last) && (m = eqRe.exec(x))) { sum = { l: m[1], r: m[2] || '', i: V.rows.length }; { const t = `${m[1]} = ${m[2] || '?'}`; V.rows.push({ t: t.length > 34 ? t.replace(/ and /g, ' ').replace(/hours?/g, 'h').replace(/minutes?/g, 'min') : t }); } }
+        else if ((m = /^Is (\d+:\d\d) before or after/.exec(x))) V.rows.push({ t: `${m[1]}: a.m. or p.m.?` });
+        else if (/the hour is 00/.test(x)) V.rows.push({ t: 'midnight = 00' });
+        if (cur && last) { const tm = [...x.matchAll(new RegExp(TDX_T, 'g'))].map(z => z[1].replace(/([ap])\.m\.?$/, '$1.m.'));
+          const val = sum && !sum.r ? (/^[\d +−]+$/.test(sum.l) ? sum.l.split(/ (?=[+−])/).reduce((a, z) => a + +z.replace(/\s/g, '').replace('−', '-'), 0) : tdxLong(C.tot)) : '';
+          if (C.dur) { if (sum && !sum.r) V.rows[sum.i] = { t: `${sum.l} = ${tdxB(val)}` }; V.rows.push({ t: tdxLong(C.tot), box: 1 }); }
+          else if (C.conv) { if (val !== '') V.rows[sum.i] = { t: `${sum.l} = ${val}` }; V.rows = V.rows.filter(r => !/\?/.test(r.t)); V.rows.push({ t: `${tdF(L[L.length - 1], C.z)}${C.ap ? ' ' + C.ap : ''} = ${tm.pop() || ''}`, box: 1 }); }
+          else { const e = ix(L.length - 1); delete V.lab[e]; delete V.ask[e]; V.ans[e] = tm.pop() || tdF(L[L.length - 1], C.z); } } }
+      return dry ? V.rows.length : tdxLine(C, V); };
+    const make = all => { const w = all.join(' '), re = /Jump (?:on |back )?(?:(\d+) (?:more )?(hour|minute)s?\b|to \d{1,2}:\d\d: (\d+) (hour|minute)s?)/g, path = [C0.A]; let v = C0.A;
+      for (const m of w.matchAll(re)) { v += (C0.sg || 1) * (+(m[1] || m[3])) * ((m[2] || m[4]) === 'hour' ? 60 : 1); path.push(v); }
+      const five = /Count on in 5s/.test(w) ? 5 : /Count on 1 minute at a time/.test(w) ? 1 : 0; if (five) { path.length = 1; path.push(C0.B); } else if (path.length < 2 || path[path.length - 1] !== C0.B) return null;
+      const S = path.slice().sort((a, b) => a - b), C = { path, S, re, five, sg: C0.sg || 1, back: C0.sg < 0, z: C0.z, dur: C0.dur, tot: Math.abs(C0.B - C0.A), start: S.indexOf(C0.A) };
+      const end = all[all.length - 1]; C.conv = !C0.dur && (/12-hour|24-hour/.test(C0.t || '')); C.ap = C.conv && !C0.z && !/12-hour/.test(C0.t || '') ? ((C0.B % 1440 + 1440) % 1440 >= 720 ? 'p.m.' : 'a.m.') : ''; void end;
+      C.rows = Math.max(...all.map((x, i) => scene(all, i, C, true))); return C; };
+    const memo = {}; return (said, now, o) => { const key = o.all.join('|'), C = key in memo ? memo[key] : (memo[key] = make(o.all)); return C ? scene(o.all, o.k, C) : ''; };
   }
-  // the day line strip 0 to 24 (noon at 12), the a.m. half and the p.m. half; o.at, o.jump (+12 or −12), the end an empty box;
-  // o.halves: "12 hours" over each half and the 24 end an empty box (1 day = hours). a.m. and p.m. sit in the bands above the line.
-  function tdDay(o) {
-    const W = 640, x0 = 40, x1 = W - 40, X = v => x0 + v / 24 * (x1 - x0), Y = 190, end = o.at != null && o.jump ? o.at + o.jump : null; let s = defs;
-    s += `<rect x="${x0}" y="${Y - 62}" width="${(x1 - x0) / 2}" height="88" fill="#FFF8E1"/><rect x="${X(12)}" y="${Y - 62}" width="${(x1 - x0) / 2}" height="88" fill="#E8F0FB"/>`;
-    const lx = [o.at, end].some(v => v != null && Math.abs(v - 6) < 3) ? [X(1.6), X(13.6)] : [X(6), X(18)];
-    if (!o.halves) s += txt(lx[0], Y - 40, 'a.m.', { size: 22, fill: '#8A6D00' }) + txt(o.at != null && Math.abs(o.at - 18) < 3 || end != null && Math.abs(end - 18) < 3 ? X(13.6) : lx[1], Y - 40, 'p.m.', { size: 22, fill: BLUE });
-    else { s += txt(X(6), Y - 40, '12 hours (a.m.)', { size: 20, fill: '#8A6D00' }) + txt(X(18), Y - 40, '12 hours (p.m.)', { size: 20, fill: BLUE }); }
-    s += `<line x1="${x0}" x2="${x1}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    for (let v = 0; v <= 24; v++) { const big = v % 6 === 0; s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - (big ? 14 : 8)}" y2="${Y + (big ? 14 : 8)}" stroke="${INK}" stroke-width="${big ? 3 : 1.8}"/>`;
-      const near = [o.at, end].some(q => q != null && Math.abs(q - v) < 2.5);
-      if (big && !near && !(o.halves && v === 24)) s += txt(X(v), Y + 34, v === 12 ? '12 noon' : v, { size: 17, w: 600, fill: '#5F6B7A' }); }
-    if (o.halves) s += `<rect x="${X(24) - 26}" y="${Y + 18}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
-    if (o.at != null) { s += box(X(o.at), Y + 36, o.atLab || o.at, RED, 20);
-      if (o.jump) { const a = X(o.at), bb = X(end), mx = (a + bb) / 2; s += `<path d="M${a} ${Y - 10}Q${mx} ${Y - 170} ${bb} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
-        s += `<rect x="${mx - 34}" y="${Y - 126}" width="68" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 111, (o.jump > 0 ? '+' : '−') + '12 h', { size: 19, fill: '#6E4300' });
-        s += `<rect x="${bb - 26}" y="${Y + 18}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; } }
-    if (o.cap) s += txt(W / 2, Y + 84, o.cap, { size: 22, fill: '#6E4300' });
-    const y0 = o.jump ? 40 : Y - 76, y1 = Y + (o.cap ? 104 : 64) + 20;
-    return svgV(W, y0, y1 - y0, s);
+  const tdxLong = d => { const h = Math.floor(d / 60), m = d % 60; return [h ? tdUn(h, 'h') : '', m ? tdUn(m, 'min') : ''].filter(Boolean).join(' '); };
+  /* the day line: C {h, m, to24, ap}, V {at (the given hour), res (hour box), mm, half, jump: '?' | hour, tiny, name: '?' | text, clock} */
+  function tdxDay(C, V) {
+    const W = 660, x0 = 122, x1 = W - 40, X = v => tdxN(x0 + v / 24 * (x1 - x0)), Y = 268, T = V.T || [], mm = String(C.m).padStart(2, '0'); let s = defs;
+    const cx = 84, cy = 84, R = 76, v = C.h * 60 + C.m, ans = V.last;
+    s += tdxFace(cx, cy, R, C.to24 || ans ? v : null, { col: !C.to24 && ans ? BLUE : INK });
+    const given = C.to24 ? `${C.h % 12 || 12}:${mm} ${C.h >= 12 ? 'p.m.' : 'a.m.'}` : `${String(C.h).padStart(2, '0')}:${mm}`;
+    const gx = C.to24 ? 262 : 226; s += txt(gx, 84, given, { size: C.to24 ? 32 : 40 }) + `<path d="M${C.to24 ? 356 : 292} 84H${C.to24 ? 392 : 330}" stroke="${INK}" stroke-width="4" fill="none"/><path d="M${C.to24 ? 390 : 328} 74L${C.to24 ? 408 : 346} 84L${C.to24 ? 390 : 328} 94Z" fill="${INK}"/>`;
+    const bx = C.to24 ? 432 : 366, col = ans ? BLUE : INK, cell = (x, t, w) => `<rect x="${x}" y="50" width="${w}" height="68" rx="9" fill="${ans ? '#E8F0FB' : '#fff'}" stroke="${col}" stroke-width="3"/>` + (t ? txt(x + w / 2, 85, t, { size: 42, fill: ans ? BLUE : INK }) : '');
+    s += (V.pad && !V.res ? `<rect x="${bx}" y="50" width="86" height="68" rx="9" fill="#fff" stroke="${INK}" stroke-width="3"/><rect x="${bx + 9}" y="60" width="32" height="48" rx="5" fill="none" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 5"/>` + txt(bx + 60, 85, V.pad, { size: 42 }) : cell(bx, V.res, 86)) + txt(bx + 99, 82, ':', { size: 42, fill: col }) + cell(bx + 112, V.mm, 86);
+    if (!C.to24) s += V.half ? txt(bx + 240, 86, V.half, { size: 30, fill: col }) : '';
+    // the day
+    s += `<rect x="${x0}" y="${Y - 40}" width="${(x1 - x0) / 2}" height="40" fill="#FFF3CC"/><rect x="${X(12)}" y="${Y - 40}" width="${(x1 - x0) / 2}" height="40" fill="#DCE9FA"/>`;
+    s += txt(X(C.h > 1.5 && Math.abs(C.h % 12 - 6) > 2 || V.jump == null ? 6 : 3), Y - 19, 'a.m.', { size: 20, fill: '#8A6D00' }) + txt(X(18), Y - 19, 'p.m.', { size: 20, fill: BLUE });
+    s += `<path d="M${x0} ${Y}H${x1}" stroke="${INK}" stroke-width="3" fill="none"/>`;
+    for (let q = 0; q <= 24; q++) { const b = q % 6 === 0; s += `<path d="M${X(q)} ${Y - (b ? 12 : 7)}V${Y + (b ? 12 : 7)}" stroke="${INK}" stroke-width="${b ? 3 : 1.8}" fill="none"/>`; }
+    const lo = C.h % 12, dest = V.jump != null ? (C.to24 ? C.h : lo) : null, src = V.jump != null ? (C.to24 ? lo : C.h) : null, hide = (q, row) => [row === 'a' ? (V.name || C.h === q ? C.h : null) : null, row === 'b' ? C.h : null, row === 'b' ? dest : null, row === 'b' ? src : null].some(z => z != null && Math.abs(z - q) < 2.7);
+    [0, 6, 12, 18, 24].forEach(q => { if (!hide(q, 'a')) s += txt(X(q), Y + 32, q === 12 ? 'noon' : q % 24 ? 6 : 'midnight', { size: 16, w: 600, fill: '#5F6B7A' }); if (!hide(q, 'b')) s += txt(X(q), Y + 70, q, { size: 18, w: 600, fill: '#5F6B7A' }); });
+    s += txt(2, Y + 32, '12-hour', { size: 16, w: 600, fill: '#5F6B7A', anchor: 'start' }) + txt(2, Y + 70, '24-hour', { size: 16, w: 600, fill: '#5F6B7A', anchor: 'start' });
+    const mark = (q, y, t, c) => { const w = Math.max(40, tdxLen(t) * 12 + 14); return `<rect x="${tdxN(X(q) - w / 2)}" y="${y - 16}" width="${w}" height="32" rx="6" fill="${c === RED ? '#FDECEC' : c === BLUE ? '#E8F0FB' : '#fff'}" stroke="${c}" stroke-width="2.6"/>` + txt(X(q), y + 1, t, { size: 21, fill: c }); };
+    if (V.at) { s += mark(C.h, C.to24 ? Y + 32 : Y + 70, C.to24 ? `${C.h % 12 || 12} ${C.h >= 12 ? 'p.m.' : 'a.m.'}` : String(C.h).padStart(2, '0'), RED); if (V.at === 'now') T.push([X(C.h) - 18, Y - 16, 36, 32]); }
+    if (V.name) s += mark(C.h, C.to24 ? Y + 70 : Y + 32, V.name, ans ? BLUE : INK);
+    if (V.jump != null) { const a = X(src), b = X(dest), sg = C.to24 ? 1 : -1; if (C.to24) s += mark(src, Y + 70, String(src), INK); if (!(C.to24 && V.name)) s += mark(dest, Y + 70, String(V.jump), ans ? BLUE : INK);
+      if (V.tiny) for (let q = 1; q <= 12; q++) { const p = X(src + sg * (q - 1)), r = X(src + sg * q); s += `<path d="M${p} ${Y - 42}Q${tdxN((p + r) / 2)} ${Y - 74} ${r} ${Y - 42}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(tdxN((p + r) / 2), Y - 74, q, { size: 15, fill: '#6E4300' }); }
+      else s += `<path d="M${a} ${Y - 42}Q${tdxN((a + b) / 2)} ${Y - 122} ${b} ${Y - 42}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + tdxPill((a + b) / 2, Y - 84, (sg > 0 ? '+' : '−') + '12 h', { size: 20, fill: '#FFE08A' }); }
+    if (V.eq) s += txt(430, 150, V.eq, { size: 28 });
+    return svg(W, Y + 94, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
   }
+  const tdxDayW = C => (said, now, o) => { const V = { T: [], last: o.last }, h2 = String(C.h).padStart(2, '0'), h12 = String(C.h % 12 || 12);
+    o.all.slice(0, o.k + 1).forEach((x, i) => { x = String(x).replace(/\u00a0/g, ' '); let m; const cur = i === o.k;
+      if (/^Find/.test(x)) { V.at = cur ? 'now' : 1; if (/after 12 noon/.test(x)) V.half = 'p.m.'; else if (/before 12 noon|midnight/.test(x)) V.half = 'a.m.'; }
+      if ((m = /(\d+) ([+−]) 12 = (\d+)/.exec(x))) { V.jump = m[3]; V.eq = m[0]; V.res = m[3]; }
+      else if (/Count on 12 hours|Jump back 12/.test(x)) { V.jump = '?'; }
+      else if ((m = /Use 2 digits: (\d\d)|midnight is (\d+) a\.m\.|Midnight is (00)|12 noon is (12) on|The hour stays (\d+)/i.exec(x))) { const q = m.slice(1).find(Boolean); V.res = q; V.name = C.to24 ? q : `${q} ${V.half || ''}`.trim(); }
+      if ((m = /The minutes stay (\d\d)/.exec(x))) V.mm = m[1]; });
+    if (o.last) { V.res = C.to24 ? h2 : h12; V.mm = String(C.m).padStart(2, '0'); V.half = C.h >= 12 ? 'p.m.' : 'a.m.'; if (C.to24) V.name = h2; else V.name = `${h12} ${V.half}`; }
+    return tdxDay(C, V); };
+  // a cubes and 12 more, in rows of 10
+  function tdxCubes(a) { let s = ''; const z = 50; for (let i = 0; i < a + 12; i++) s += `<rect x="${20 + (i % 10) * z}" y="${14 + Math.floor(i / 10) * z}" width="42" height="42" rx="4" fill="${i < a ? BLUE : RED}" stroke="${INK}" stroke-width="1.6"/>`;
+    const y = 14 + Math.ceil((a + 12) / 10) * z + 34; return svg(538, y + 34, s + txt(269, y, `${a} + 12 = ?`, { size: 38 })); }
+  /* a clock for a fact. K {n: 60 minutes or seconds, 30, 15, 45; key: 'h' | 's' | 'd'; big: '1 hour', small: 'minutes'}, V {turn, count: 'ask' | 'say', keep, shade, hands, last} */
+  function tdxRound(K, V) {
+    const cx = 200, cy = 200, R = 150, LR = R + 32, T = [], W = 640; let s = '', lab = '', tr = null;
+    const rb = (mn, r) => { const [x, y] = tdxP(cx, cy, mn, r || LR); return [x - 22, y - 16, 44, 32]; };
+    if (K.key === 'd') { const st = V.turn; if (st) [15, 30, 45, 60, 75, 90, 105, 120].forEach(q => T.push(rb(q, R - 38))); const G = .6; tr = st ? { a: -720, s: .55, d: G * 8 } : null; const y = V.eq ? [120, 184] : [150, 230];
+      s += tdxFace(cx, cy, R, 0, { only: 'h', tH: tr });
+      ['a.m.', 'p.m.'].forEach((h, i) => { s += tdxAt(st ? i * 4 + 3 : null, `<rect x="408" y="${y[i] - 27}" width="224" height="54" rx="9" fill="${i ? '#DCE9FA' : '#FFF3CC'}" stroke="${i ? BLUE : GOLD}" stroke-width="2.6"/>` + txt(520, y[i] + 1, V.hrs ? `${h}: 12 hours` : `${i ? '2nd' : '1st'} time: ${h}`, { size: 25 })); });
+      if (V.eq) s += txt(520, 256, V.eq, { size: 34 }); if (V.last) s += `<rect x="424" y="292" width="192" height="56" rx="9" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(520, 321, '24 hours', { size: 32, fill: BLUE });
+      return svg(W, 400, defs + TDX_CSS + T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s); }
+    const n = K.n / 5;
+    if (V.count || V.keep) for (let i = 1; i <= n; i++) { if (V.count) T.push(rb(i * 5)); lab += tdxRim(cx, cy, i * 5, LR, i === n && V.count === 'ask' ? '?' : i * 5, V.count ? i - 1 : null); }
+    else if (V.turn) [15, 30, 45, 60].filter(q => q <= K.n).forEach(q => T.push(rb(q, R - 38)));
+    else if (V.shade === 'now') { T.push(rb(60, R - 38), rb(K.n, R - 38)); }
+    const G = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000 : 0, go = V.turn ? { a: -K.n * 6, s: .55, d: tdxN(G * T.length) } : null, end = V.set ? 0 : K.n;
+    s += tdxFace(cx, cy, R, K.key === 's' || V.shade ? null : 720 + end, { shade: V.shade ? [0, K.n] : null, tL: go, tH: go ? { a: -K.n / 2, s: go.s, d: go.d } : null, sec: K.key === 's', tS: go });
+    s += lab + txt(520, 150, K.big + (K.big.length > 16 ? '' : ' ='), { size: Math.min(32, 226 / (.56 * (K.big.length + 2))) }) + (V.last ? `<rect x="412" y="184" width="216" height="62" rx="9" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(520, 216, `${K.n} ${K.small}`, { size: 32, fill: BLUE }) : `<rect x="424" y="188" width="62" height="54" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(455, 216, '?', { size: 32 }) + txt(498, 216, K.small, { size: 28, anchor: 'start' }));
+    return svg(W, 400, defs + TDX_CSS + T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  const tdxRoundW = K => (said, now, o) => { const x = now.replace(/\u00a0/g, ' ');
+    if (K.key === 'd') { const add = /12 \+ 12/.test(said); return tdxRound(K, { turn: /hour hand goes round/.test(x), hrs: add || o.last, eq: add ? `12 + 12 = ${o.last ? tdxB(24) : /12 \+ 12 = 24/.test(said) ? 24 : '?'}` : '', last: o.last }); }
+    const cnt = /Count/.test(said), sh = K.n < 60; return tdxRound(K, { turn: !sh && /goes round once/.test(x), shade: sh ? /Shade/.test(x) ? 'now' : 1 : null, count: /Count/.test(x) && !o.last ? 'say' : '', keep: cnt && o.last, last: o.last }); };
+  /* 7 days or 12 months: a box for each, named; V {count: 'now' | 1, one, last} */
+  const TDX_D = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], TDX_M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function tdxBoxes(k, V) {
+    const cols = k === 7 ? 7 : 6, w = k === 7 ? 88 : 100, h = 92, T = []; let s = '';
+    (k === 7 ? TDX_D : TDX_M).forEach((d, i) => { const x = 8 + (i % cols) * w, y = 8 + Math.floor(i / cols) * (h + 8), now = V.count === 'now' && !(V.from && i < V.from) || V.tour || V.one === 'now' && !i, shown = V.count || V.one && !i; if (now) T.push([x + 3, y + 3, w - 14, h - 6]); const at = now ? T.length - 1 : null;
+      s += `<rect x="${x}" y="${y}" width="${w - 8}" height="${h}" rx="7" fill="${i % 2 ? '#E8F0FB' : '#FFF8E1'}" stroke="${INK}" stroke-width="2.4"/>` + txt(x + w / 2 - 4, y + 28, d, { size: 27 }); if (shown) s += tdxAt(at, txt(x + w / 2 - 4, y + 66, V.ask && i === k - 1 ? '?' : i + 1, { size: 32, fill: '#6E4300' })); });
+    const W = 8 + cols * w, y = 8 + k / cols * (h + 8) + 34, u = k === 7 ? '1 week =' : '1 year =', q = k === 7 ? 'days' : 'months';
+    s += V.last ? txt(W / 2 - 90, y, u, { size: 34 }) + `<rect x="${W / 2 - 8}" y="${y - 28}" width="${k === 7 ? 136 : 190}" height="56" rx="9" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(W / 2 - 8 + (k === 7 ? 68 : 95), y + 1, `${k} ${q}`, { size: 34, fill: BLUE }) : txt(W / 2 - 90, y, u, { size: 34 }) + `<rect x="${W / 2 - 8}" y="${y - 26}" width="56" height="52" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(W / 2 + 20, y + 1, '?', { size: 32 }) + txt(W / 2 + 60, y, q, { size: 34, anchor: 'start' });
+    return svg(W, y + 40, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  const tdxBoxesW = k => (said, now, o) => { const one = o.all.findIndex(x => /Touch the first/.test(x)); return tdxBoxes(k, { tour: /^Say the/.test(now), one: o.k === one ? 'now' : one >= 0 && o.k > one, count: /count/i.test(now) && !/Touch the first/.test(now) ? 'now' : o.last ? 1 : '', from: one >= 0 ? 1 : 0, last: o.last }); };
+  // a month page: full weeks ringed; tot: the running totals beside the rows, the last one asked
+  function tdxCal(n, tot) {
+    const plain = n > 4, R = plain ? n : 5, w = 62, h = plain ? Math.min(48, 260 / n) : 48, x0 = 10, off = 4, T = []; let s = `<rect x="${x0}" y="8" width="${7 * w}" height="40" fill="#1565C0"/>`; TDX_D.forEach((d, i) => { s += txt(x0 + i * w + w / 2, 29, d, { size: 21, fill: '#fff' }); });
+    for (let r = 0; r < R; r++) for (let c = 0; c < 7; c++) { const d = r * 7 + c - off + 1, on = plain || r >= 1 && r <= n; s += `<rect x="${x0 + c * w}" y="${48 + r * h}" width="${w}" height="${h}" fill="${on ? '#FFF3CC' : '#fff'}" stroke="${MUTE}" stroke-width="1.6"/>` + (!plain && d > 0 && d < 32 ? txt(x0 + c * w + w / 2, 48 + r * h + h / 2 + 1, d, { size: 21, w: 600, fill: '#5F6B7A' }) : ''); }
+    for (let i = 1; i <= n; i++) { const y = 48 + (plain ? i - 1 : i) * h; T.push([x0, y + 2, 7 * w, h - 4]); s += tdxAt(tot ? i - 1 : null, tdxPill(x0 + 7 * w + 60, y + h / 2, tot ? (i === n ? '?' : String(i * 7)) : '7 days', { size: tot ? 26 : 22, h: Math.min(38, h - 4), w: tot ? 66 : 100, fill: tot && i === n ? '#fff' : '#FFF3CC' })); }
+    return svg(x0 + 7 * w + 126, 48 + R * h + 12, T.map((b, j) => fdpG(j, ...b)).join('') + s);
+  }
+  /* n equal sets for the hands: 60 (a cup of 6 ten rods), 24 (a tower: 2 ten rods and 4 cubes), 12 (counters); extra beside them; tot: running totals under them */
+  function tdxSets(n, f, extra, tot) {
+    const g = f === 60 ? 118 : f === 24 ? 92 : 178, hh = f === 12 ? 132 : 150, T = []; let s = '', x = 14;
+    const rod = (rx, y, h, c) => { let q = `<rect x="${tdxN(rx)}" y="${y}" width="13" height="${h}" rx="2" fill="${c}" stroke="${INK}" stroke-width="1.2"/>`; q += `<path d="${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `M${tdxN(rx)} ${tdxN(y + i * h / 10)}h13`).join('')}" stroke="#fff" stroke-width="1" fill="none" stroke-dasharray="99"/>`; return q; };
+    const cube = (cx, y, c) => `<rect x="${tdxN(cx)}" y="${tdxN(y)}" width="9.6" height="10" fill="${c}" stroke="${INK}" stroke-width="1.1"/>`;
+    for (let i = 0; i < n; i++) { let q = '';
+      if (f === 60) { q = `<path d="M${x} 14H${x + 106}L${x + 96} 146H${x + 10}Z" fill="#FFF8E1" stroke="#B08900" stroke-width="3"/>`; for (let r = 0; r < 6; r++) q += rod(x + 14 + r * 13.4, 34, 102, RED); }
+      else if (f === 24) { q = rod(x + 10, 34, 104, RED) + rod(x + 30, 34, 104, RED); for (let c = 0; c < 4; c++) q += cube(x + 52, 127.6 - c * 10.6, BLUE); }
+      else for (let c = 0; c < 12; c++) q += `<circle cx="${x + 20 + (c % 4) * 38}" cy="${28 + Math.floor(c / 4) * 40}" r="15" fill="${i % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.5"/>`;
+      T.push([x - 2, 8, g - 12, hh - 6]); s += q; s += tot ? tdxAt(i, tdxPill(x + g / 2 - 8, hh + 22, !extra && i === n - 1 ? '?' : String((i + 1) * f), { size: 24, h: 36, w: 72, fill: !extra && i === n - 1 ? '#fff' : '#FFF3CC' })) : txt(x + g / 2 - 8, hh + 22, f, { size: 25 }); x += g; }
+    if (extra) { const r = Math.floor(extra / 10), c = extra % 10, x9 = x + 14; let q = ''; for (let i = 0; i < r; i++) q += rod(x9 + i * 19, 34, 102, BLUE); for (let i = 0; i < c; i++) q += cube(x9 + r * 19 + 4 + (i > 4 ? 12 : 0), 126 - (i % 5) * 10.6, BLUE); const w = Math.max(74, r * 19 + (c ? 20 : 0)); T.push([x9 - 8, 8, w + 14, hh - 6]); s += q + (tot ? tdxAt(n, tdxPill(x9 + w / 2, hh + 22, '?', { size: 24, h: 36, w: 72, fill: '#fff' })) + txt(x9 + w / 2, 18, `+${extra}`, { size: 22, fill: BLUE }) : txt(x9 + w / 2, hh + 22, extra, { size: 25, fill: BLUE })); x = x9 + w + 10; }
+    return qfBig(svg(Math.max(260, x), hh + 48, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s));
+  }
+  /* equal bars: C {n, f, extra, big: name, small: name, rows}, V {bars, ex, tot: {i: text}, ask (the total), rows: [text], T} */
+  function tdxBars(C, V) {
+    const W = 600, x0 = 12, x1 = W - 12, tot = C.n * C.f + (C.extra || 0), e = C.extra ? Math.max(70, (x1 - x0) * C.extra / tot) : 0, pw = (x1 - x0 - e) / C.n, T = V.T || []; let s = '';
+    const X = i => x0 + i * pw, nm = i => pw > 118 ? `1 ${C.big[0]}` : pw > 60 ? `1 ${C.big[0]}`.replace('minute', 'min').replace('hour', 'h') : i + 1;
+    for (let i = 0; i < V.bars; i++) { s += txt(tdxN(X(i) + pw / 2), 22, nm(i), { size: 24, w: 600, fill: '#5F6B7A' }) + `<rect x="${tdxN(X(i))}" y="42" width="${tdxN(pw)}" height="84" fill="#E3F2E1" stroke="${INK}" stroke-width="2.8"/>` + txt(tdxN(X(i) + pw / 2), 85, C.f, { size: pw < 60 ? 22 : 34 }); }
+    if (C.extra && V.ex) s += `<rect x="${tdxN(x1 - e)}" y="42" width="${tdxN(e)}" height="84" fill="#FFF3CC" stroke="${INK}" stroke-width="2.8"/>` + txt(tdxN(x1 - e / 2), 85, C.extra, { size: 34 });
+    Object.keys(V.tot || {}).forEach(i => { i = +i; const x = i < C.n ? X(i) + pw / 2 : x1 - e / 2, at = V.now ? T.push(i < C.n ? [X(i) + 4, 46, pw - 8, 76] : [x1 - e + 4, 46, e - 8, 76]) - 1 : null; s += tdxAt(at, tdxPill(x, 152, V.tot[i], { size: 24, h: 36, w: Math.max(52, tdxLen(V.tot[i]) * 16 + 16), fill: V.tot[i] === '?' ? '#fff' : '#FFF3CC' })); });
+    const y0 = 142 + (C.tots ? 40 : 0) + 22; V.rows.forEach((r, i) => { const y = y0 + i * 47, z = Math.min(36, 560 / (.58 * tdxLen(r.t))); if (r.box) { const w = tdxLen(r.t) * z * .58 + 30; s += `<rect x="${tdxN(W / 2 - w / 2)}" y="${y - 21}" width="${tdxN(w)}" height="43" rx="8" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>`; } s += txt(W / 2, y + 1, r.t, { size: tdxN(z), fill: r.box ? BLUE : INK }); });
+    return svg(W, y0 + Math.max(0, (C.rows || 0) - 1) * 47 + 30, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  const TDX_EQ = /(\d+(?: [+−×÷] \d+)+)(?: = (\d+))?/g, tdxVal = l => { const z = l.split(' '); let v = +z[0]; for (let i = 1; i < z.length; i += 2) { const b = +z[i + 1]; v = z[i] === '+' ? v + b : z[i] === '−' ? v - b : z[i] === '×' ? v * b : v / b; } return v; };
+  function tdxBarsW(C) { const scene = (all, k, D, dry) => { const V = { bars: 0, rows: [], tot: {}, T: [] }, last = k === all.length - 1; let open = null;
+      for (let i = 0; i <= k; i++) { const x = String(all[i]).replace(/\u00a0/g, ' '), cur = i === k; let m;
+        if (/^1 \w+ is \d+/.test(x)) V.bars = Math.max(V.bars, 1);
+        if ((m = /^(\d+) \w+ is (\d+) \w+\.$/.exec(x)) && +m[1] > 1 && !(last && cur)) { V.bars = Math.max(V.bars, +m[1]); V.tot = {}; V.tot[+m[1] - 1] = m[2]; V.now = cur; }
+        if (/Draw \d+ bars?/.test(x)) { V.bars = C.n; if (/part of/.test(x)) V.ex = 1; }
+        if ((m = /(?:Count in \d+s|for each \w+): ((?:\d+(?:, )?)+)(.*)/.exec(x))) { V.bars = C.n; V.now = cur; m[1].split(', ').filter(Boolean).forEach((v, j) => { V.tot[j] = v; }); if (/more/.test(m[2])) { V.tot[C.n - 1] = '?'; open = 'tot'; } }
+        if (!(last && cur)) { for (const q of x.matchAll(TDX_EQ)) { if (+q[1].split(' ')[0] !== undefined) { V.rows.push({ t: `${q[1]} = ${q[2] || '?'}`, l: q[1], r: q[2] }); } }
+          if ((m = /Think of (.+?)\.$/.exec(x))) V.rows.push({ t: m[1] }); if (/more for|^Add the \d+/.test(x)) { V.ex = 1; V.bars = C.n; } }
+        else { V.bars = C.n; V.ex = 1; V.rows = V.rows.map(r => r.l && !r.r ? { t: `${r.l} = ${tdxVal(r.l)}` } : r); if (open) V.tot[C.n - 1] = String(C.n * C.f); V.rows.push({ t: `${C.n} ${C.n > 1 ? C.big[1] : C.big[0]}${C.extra ? ` ${C.extra} ${C.small[1]}` : ''} = ${C.n * C.f + (C.extra || 0)} ${C.small[1]}`, box: 1 }); } }
+      if (dry) return [V.rows.length, Object.keys(V.tot).length]; return tdxBars(D, V); };
+    return (said, now, o) => { const q = o.all.map((x, i) => scene(o.all, i, C, true)); return scene(o.all, o.k, Object.assign({}, C, { rows: Math.max(...q.map(z => z[0])), tots: Math.max(...q.map(z => z[1])) })); }; }
+  /* a bar of n cut into parts of f: C {n, f, big, small, rows, tots}, V {cut: how many parts are cut, cnt: {i: text}, left: text, rows, T} */
+  function tdxCut(C, V) {
+    const W = 600, x0 = 12, x1 = W - 12, g = Math.floor(C.n / C.f), left = C.n % C.f, e = left ? Math.max(56, (x1 - x0) * left / C.n) : 0, pw = (x1 - x0 - e) / g, T = V.T || [], X = i => x0 + i * pw; let s = '';
+    s += V.bar === false ? '' : `<path d="M${x0} 50V36H${x1}V50" fill="none" stroke="${INK}" stroke-width="2.6"/>` + txt(W / 2, 17, `${C.n} ${C.small[1]}`, { size: 26 }) + `<rect x="${x0}" y="58" width="${x1 - x0}" height="80" fill="#fff" stroke="${INK}" stroke-width="2.8"${V.cut >= g ? '' : ' stroke-dasharray="9 7"'}/>`;
+    for (let i = 0; i < V.cut; i++) { const p = `<rect x="${tdxN(X(i))}" y="58" width="${tdxN(pw)}" height="80" fill="#E3F2E1" stroke="${INK}" stroke-width="2.8"/>` + txt(tdxN(X(i) + pw / 2), 99, C.f, { size: pw < 60 ? 24 : 32 }); s += p; }
+    if (V.left) s += txt(tdxN(x1 - e / 2), 99, V.left, { size: 32, fill: '#6E4300' });
+    Object.keys(V.cnt || {}).forEach(i => { i = +i; const at = V.now ? T.push([X(i) + 4, 62, pw - 8, 72]) - 1 : null; s += tdxAt(at, tdxPill(X(i) + pw / 2, 162, V.cnt[i], { size: 24, h: 34, w: Math.min(pw - 4, Math.max(44, tdxLen(V.cnt[i]) * 15 + 16)), fill: V.cnt[i] === '?' ? '#fff' : '#FFF3CC' })); });
+    const y0 = 152 + (C.tots ? 36 : 0) + 24; V.rows.forEach((r, i) => { const y = y0 + i * 47, z = Math.min(36, 560 / (.58 * tdxLen(r.t))); if (r.box) { const w = tdxLen(r.t) * z * .58 + 30; s += `<rect x="${tdxN(W / 2 - w / 2)}" y="${y - 21}" width="${tdxN(w)}" height="43" rx="8" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>`; } s += txt(W / 2, y + 1, r.t, { size: tdxN(z), fill: r.box ? BLUE : INK }); });
+    return svg(W, y0 + Math.max(0, (C.rows || 0) - 1) * 47 + 30, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  function tdxCutW(C) { const g = Math.floor(C.n / C.f), left = C.n % C.f, scene = (all, k, D, dry) => { const V = { cut: 0, cnt: {}, rows: [], T: [] }, last = k === all.length - 1;
+      for (let i = 0; i <= k; i++) { const x = String(all[i]).replace(/\u00a0/g, ' '), cur = i === k; let m;
+        if ((m = /^(1 \w+) is (\d+ \w+)/.exec(x)) || (m = /^(\d+ \w+) is (1 \w+)/.exec(x))) V.rows.push({ t: `${m[1]} = ${m[2]}` });
+        if (/Cut off/.test(x)) V.cut = g;
+        if ((m = /Count in \d+s: ((?:\d+(?:, )?)+)/.exec(x))) { V.cut = g; V.now = cur; m[1].split(', ').filter(Boolean).forEach((v, j) => { V.cnt[j] = v; }); if ((m = /That is (\d+ \w+)/.exec(x))) V.rows.push({ t: `${D.f} fits ${m[1].replace(/^(\d+) .*/, '$1')} times` }); }
+        if (last && cur) { V.cut = g; if (left) V.left = String(left); V.rows = V.rows.map(r => r.l && !r.r ? { t: `${r.l} = ${tdxVal(r.l)}` } : r); V.rows.push({ t: `${C.n} ${C.small[1]} = ${tdUn(g, C.to)}${left ? ` ${tdUn(left, C.from)}` : ''}`, box: 1 }); }
+        else for (const q of x.matchAll(TDX_EQ)) { V.rows.push({ t: `${q[1]} = ${q[2] || '?'}`, l: q[1], r: q[2] }); if (/left/.test(x) && q[2]) V.left = q[2]; } }
+      if (dry) return [V.rows.length, Object.keys(V.cnt).length]; return tdxCut(D, V); };
+    return (said, now, o) => { const q = o.all.map((x, i) => scene(o.all, i, C, true)); return scene(o.all, o.k, Object.assign({}, C, { rows: Math.max(...q.map(z => z[0])), tots: Math.max(...q.map(z => z[1])) })); }; }
+  // n cubes or ten rods in strips of f, one under the other; count: each strip counted, the last number asked
+  function tdxStrips(n, f, big, count) {
+    const g = Math.floor(n / f), left = n % f, T = [], rodsOn = n >= 100 && n % 10 === 0 && f % 10 === 0; let s = '', W = 620, H;
+    if (rodsOn) { const c = Math.min(g, g === 4 ? 2 : 3), w = 6 * 24 + 26, rows = Math.ceil(g / c), h = 150; W = Math.max(320, c * w + 14);
+      for (let i = 0; i < g; i++) { const x = 14 + (i % c) * w, y = 10 + Math.floor(i / c) * h; for (let r = 0; r < 6; r++) s += `<rect x="${x + 8 + r * 23}" y="${y + 8}" width="17" height="96" rx="2" fill="${RED}" stroke="${INK}" stroke-width="1.3"/><path d="${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(z => `M${x + 8 + r * 23} ${tdxN(y + 8 + z * 9.6)}h17`).join('')}" stroke="#fff" stroke-width="1" fill="none" stroke-dasharray="99"/>`;
+        s += `<rect x="${x}" y="${y}" width="${6 * 23 + 12}" height="112" rx="9" fill="none" stroke="#B08900" stroke-width="3"/>`; T.push([x + 2, y + 2, 6 * 23 + 8, 108]); s += count ? tdxAt(i, tdxPill(x + 75, y + 128, i === g - 1 ? '?' : String(i + 1), { size: 23, h: 32, w: 46, fill: i === g - 1 ? '#fff' : '#FFF3CC' })) : txt(x + 75, y + 128, 60, { size: 23 }); }
+      H = 10 + rows * h + 6; }
+    else { const z = f === 7 ? 40 : f === 60 ? 8.6 : 21, h = f === 7 ? Math.min(40, 330 / (g + (left ? 1 : 0))) : f === 60 ? 60 : 44, zz = f === 7 ? h : z; W = f === 7 ? Math.round(7 * zz + 150) : Math.round(f * zz + 96);
+      for (let r = 0; r < g + (left ? 1 : 0); r++) { const c = r < g ? f : left, y = 8 + r * (h + 10); for (let i = 0; i < c; i++) s += `<rect x="${tdxN(10 + i * zz)}" y="${tdxN(y)}" width="${tdxN(zz - (f === 60 ? 0 : 2))}" height="${tdxN(h - 1)}" fill="${r < g ? (Math.floor(i / 10) % 2 && f > 7 ? '#F2A65A' : '#E8842A') : BLUE}" stroke="${INK}" stroke-width="${f === 60 ? .8 : 1.4}"/>`;
+        T.push([10, y + 1, c * zz - 2, h - 2]); const xl = 10 + (f === 7 ? 7 : f) * zz + (f === 7 ? 56 : 40), q = r < g ? r === g - 1 : true; s += count ? tdxAt(r, tdxPill(r < g ? xl : 10 + c * zz + 40, y + h / 2, q ? '?' : String(r + 1), { size: 24, h: 34, w: 48, fill: q ? '#fff' : '#FFF3CC' })) : r < g ? '' : ''; }
+      H = 8 + (g + (left ? 1 : 0)) * (h + 10) + 4; }
+    return svg(W, tdxN(H), T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  // the day in two halves of 12 hours: V {mid, am: 'now' | 1, pm, eq, last}: the hours are jumped and counted 1 to 12 in each half
+  function tdxHalves(V) {
+    const W = 640, x0 = 26, x1 = W - 26, X = v => tdxN(x0 + v / 24 * (x1 - x0)), Y = 170, T = []; let s = defs;
+    ['a.m.', 'p.m.'].forEach((h, i) => { s += `<rect x="${X(i * 12)}" y="${Y - 50}" width="${(x1 - x0) / 2}" height="50" fill="${i ? '#DCE9FA' : '#FFF3CC'}"/>` + txt(X(6 + i * 12), Y - 24, V.lab ? `${h}: 12 hours` : h, { size: 26, fill: i ? BLUE : '#8A6D00' }); });
+    s += `<path d="M${x0} ${Y}H${x1}" stroke="${INK}" stroke-width="3" fill="none"/>`; for (let q = 0; q <= 24; q++) { const b = q % 12 === 0; s += `<path d="M${X(q)} ${Y - (b ? 14 : 8)}V${Y + (b ? 14 : 8)}" stroke="${INK}" stroke-width="${b ? 3.4 : 2}" fill="none"/>`; }
+    [[0, 'midnight', 'start'], [12, '12 noon', 'middle'], [24, 'midnight', 'end']].forEach(([q, t, a]) => { s += txt(q ? q > 12 ? x1 + 20 : X(q) : x0 - 20, Y + 38, t, { size: 23, anchor: a }); });
+    if (V.mid) T.push([x0 - 22, Y + 20, 112, 36]);
+    [V.am, V.pm].forEach((v, k) => { if (!v) return; for (let q = 1; q <= 12; q++) { const p = +X(k * 12 + q - 1), r = +X(k * 12 + q); s += `<path d="M${p} ${Y - 54}Q${tdxN((p + r) / 2)} ${Y - 90} ${r} ${Y - 54}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(tdxN((p + r) / 2), Y - 92, q, { size: q > 9 ? 15 : 18, fill: '#6E4300' }); } });
+    if (V.eq) s += txt(V.last ? 200 : W / 2, Y + 100, V.eq, { size: 38 }); if (V.last) s += `<rect x="380" y="${Y + 70}" width="196" height="58" rx="9" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(478, Y + 100, '24 hours', { size: 34, fill: BLUE });
+    return svgV(W, 56, Y + 140 - 56, T.map((b, j) => fdpG(j, ...b.map(tdxN))).join('') + s);
+  }
+  const tdxHalvesW = (said, now, o) => { const eq = /12 \+ 12/.test(said); return tdxHalves({ mid: /midnight on the day/.test(now), am: /a\.m\. hours/.test(said), pm: /p\.m\. hours/.test(said), eq: eq ? `12 + 12 = ${/12 \+ 12 = 24/.test(said) || o.last ? (o.last ? tdxB(24) : 24) : '?'}` : '', last: o.last }); };
   // change units of time: n big units (and extra small ones) to small units, or n small units to big units (and the rest)
   function tdConv(n, from, to, extra, mixed) {
     if (!from || !to || from === to) return null;
@@ -2835,63 +3006,62 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (up) {   // big unit to small: n groups of f (and the extra)
       if (mixed || n > 12) return null;
       const f = up, cup = f === 60 ? `Make ${n} ${n === 1 ? 'cup' : 'cups'} with 6 ten rods in ${n === 1 ? 'it' : 'each'} (60 in ${n === 1 ? 'it' : 'each cup'}).` : f === 24 ? `Make ${n} ${n === 1 ? 'tower' : 'towers'} of 24 cubes (2 ten rods and 4 cubes${n === 1 ? '' : ' in each'}).` : f === 7 ? `Use a calendar. Each row is 1 week: 7 days. Count ${n} ${n === 1 ? 'row' : 'rows'}.` : `Make ${n} ${n === 1 ? 'group' : 'groups'} of 12 counters: 12 months in each.`;
-      const key = `${from}>${to}`;
+      const key = `${from}>${to}`, nmU = TD_NAME[to][1];
       if (n === 1 && !extra) {   // a fact: 1 hour = 60 minutes
-        if (key === 'min>s' || key === 'h>min') { const ck = () => tdClock(12, 0, { arc: [0, 60], noHands: key === 'min>s', sec: key === 'min>s' });
-          return { make: [{ text: key === 'min>s' ? 'Watch the second hand of a clock go round once.' : 'Set a clock to 12 o’clock. Turn the long hand round once.', pic: ck }],
-            see: [{ text: key === 'min>s' ? 'The second hand goes round once in 1 minute. Count in 5s round the clock.' : 'The long hand goes round once in 1 hour. Count in 5s round the clock.', pic: ck }] }; }
-        if (key === 'd>h') return { make: [{ text: 'Set a clock to 12 o’clock. Turn the hour hand round 2 times.', pic: () => tdClock(12, 0, { hourOnly: true }) }],
-          see: [{ text: 'Draw the day line: the a.m. half and the p.m. half. Each half is 12 hours. Think 12 + 12.', pic: () => tdDay({ halves: true, cap: '12 + 12' }) }] };
-        if (f === 7) return { make: [{ text: 'Use a calendar. Point to one row: 1 week. Count the days.', pic: () => tdRow(7) }], see: [{ text: 'Draw 1 box for each day: Sunday, Monday ... Saturday. Count the boxes.', pic: () => tdRow(7) }] };
-        if (f === 12) return { make: [{ text: 'Use a calendar. Turn the pages from January to December. Count the months.', pic: () => tdRow(12) }], see: [{ text: 'Draw 1 box for each month: January, February ... December. Count the boxes.', pic: () => tdRow(12) }] };
+        if (key === 'min>s' || key === 'h>min') { const K = { n: 60, key: key === 'min>s' ? 's' : 'h', big: `1 ${TD_NAME[from][0]}`, small: nmU };
+          return { make: [{ text: key === 'min>s' ? 'Watch the second hand of a clock go round once.' : 'Set a clock to 12 o’clock. Turn the long hand round once.', pic: () => tdxRound(K, { turn: 1 }) }],
+            see: [{ text: key === 'min>s' ? 'The second hand goes round once in 1 minute. Count in 5s round the clock.' : 'The long hand goes round once in 1 hour. Count in 5s round the clock.', pic: () => tdxRound(K, { turn: 1, count: 'ask' }) }], write: tdxRoundW(K) }; }
+        if (key === 'd>h') return { make: [{ text: 'Set a clock to 12 o’clock. Turn the hour hand round 2 times.', pic: () => tdxRound({ key: 'd' }, { turn: 1 }) }],
+          see: [{ text: 'Draw the day line: the a.m. half and the p.m. half. Each half is 12 hours. Think 12 + 12.', pic: () => tdxHalves({ lab: 1, am: 1, pm: 1, eq: '12 + 12 = ?' }) }], write: (said, now, o) => (/day line/.test(o.all.join(' ')) ? tdxHalvesW : tdxRoundW({ key: 'd' }))(said, now, o) };
+        if (f === 7) return { make: [{ text: 'Use a calendar. Point to one row: 1 week. Count the days.', pic: () => tdxBoxes(7, { count: 'now', ask: 1 }) }], see: [{ text: 'Draw 1 box for each day: Sunday, Monday ... Saturday. Count the boxes.', pic: () => tdxBoxes(7, { count: 'now', ask: 1 }) }], write: tdxBoxesW(7) };
+        if (f === 12) return { make: [{ text: 'Use a calendar. Turn the pages from January to December. Count the months.', pic: () => tdxBoxes(12, { count: 'now', ask: 1 }) }], see: [{ text: 'Draw 1 box for each month: January, February ... December. Count the boxes.', pic: () => tdxBoxes(12, { count: 'now', ask: 1 }) }], write: tdxBoxesW(12) };
       }
-      const parts = []; for (let i = 0; i < n; i++) parts.push({ w: f, lab: `${f}` }); if (extra) parts.push({ w: extra, lab: `${extra}` });
       const rodT = v => v % 10 ? (v > 10 ? `${Math.floor(v / 10)} ten ${v >= 20 ? 'rods' : 'rod'} and ${v % 10} ${v % 10 === 1 ? 'cube' : 'cubes'}` : `${v} cubes`) : `${v / 10} ten ${v === 10 ? 'rod' : 'rods'}`;
-      const nm = TD_NAME[to][1], xo = { rods: Math.floor(extra / 10), cubes: extra % 10, extraLab: `${extra}` };
-      const pic = f === 60 && n <= 6 ? () => tdCups(n, '60', extra ? xo : {}) : f === 24 && !extra ? () => tdTowers(n) : null;
+      const nm = nmU, bars = { n, f, extra, big: TD_NAME[from], small: TD_NAME[to] };
+      const sets = tot => () => f === 7 ? (!extra ? tdxCal(n, tot) : '') : tdxSets(n, f, extra, tot);
       const mk = [{ text: cup + (extra ? ` Put ${rodT(extra)} (${extra}) next to ${n === 1 ? 'it' : 'them'}.` : '') }, { text: n === 1 && extra ? `Start at ${f}. Count on ${extra}.` : `Count in ${f}s${extra ? `, then add ${extra}` : ''}.` }];
-      if (pic) mk[0].pic = pic;
-      const see = [{ text: `1 ${TD_NAME[from][0]} is ${f} ${nm}. Draw ${n} ${n === 1 ? 'bar' : 'bars'} of ${f}${extra ? ` and a part of ${extra}` : ''}.`, pic: () => tdBar(parts, `? ${nm}`) },
-        { text: `Find the total: ${n === 1 ? f : `${n} groups of ${f}`}${extra ? ` and ${extra} more` : ''}.` }];
-      return { make: mk, see };
+      if (f !== 7 || !extra) { mk[0].pic = sets(false); mk[1].pic = sets(true); }
+      const see = [{ text: `1 ${TD_NAME[from][0]} is ${f} ${nm}. Draw ${n} ${n === 1 ? 'bar' : 'bars'} of ${f}${extra ? ` and a part of ${extra}` : ''}.`, pic: () => tdxBars(Object.assign({ rows: 1, tots: 1 }, bars), { bars: n, ex: 1, rows: [] }) },
+        { text: `Find the total: ${n === 1 ? f : `${n} groups of ${f}`}${extra ? ` and ${extra} more` : ''}.`, pic: () => { const tot = {}; for (let i = 0; i < n; i++) tot[i] = !extra && i === n - 1 ? '?' : String((i + 1) * f); if (extra) tot[n] = '?'; return tdxBars(Object.assign({ rows: 1, tots: 1 }, bars), { bars: n, ex: 1, tot, now: 1, rows: [{ t: `${n > 1 ? `${n} × ${f}` : f}${extra ? ` + ${extra}` : ''} = ?` }] }); } }];
+      return { make: mk, see, write: tdxBarsW(bars) };
     }
     if (down) {   // small unit to big: how many groups of f (and what is left)
       const f = down; if (n <= f || n > f * 60) return null;
       const left = n % f; if (left && !mixed) return null;
       const big = TD_NAME[to], small = TD_NAME[from];
-      const parts = [{ w: f, lab: `${f}` }, { w: n - f, lab: '', dash: true }];
+      const cut = { n, f, big, small, from, to, tots: 1, rows: 1 }, gN = Math.floor(n / f);
       const counters = n >= 100 && n % 10 === 0 && f % 10 === 0 ? `Take ${n / 10} ten rods (${n}). Make groups of ${f / 10} rods (${f}): each group is 1 ${big[0]}.` : `Count out ${n} cubes (${small[1]}). Make strips of ${f}: each strip is 1 ${big[0]}.`;
-      const gw = /strips/.test(counters) ? 'strips' : 'groups', mk = [{ text: counters }, { text: left ? `Count the ${gw}. Count the ${small[1]} left over.` : `Count the ${gw}.` }];
-      const see = [{ text: `Draw a bar of ${n}. 1 ${big[0]} is ${f} ${small[1]}: cut off ${f}.`, pic: () => tdBar(parts, `${n} ${small[1]}`) },
-        { text: left ? `How many ${f}s fit in ${n}? How many ${small[1]} are left?` : `How many ${f}s make ${n}? That is the number of ${big[1]}.` }];
-      return { make: mk, see };
+      const gw = /strips/.test(counters) ? 'strips' : 'groups', mk = [{ text: counters, pic: () => tdxStrips(n, f, big, false) }, { pic: () => tdxStrips(n, f, big, true), text: left ? `Count the ${gw}. Count the ${small[1]} left over.` : `Count the ${gw}.` }];
+      const see = [{ text: `Draw a bar of ${n}. 1 ${big[0]} is ${f} ${small[1]}: cut off ${f}.`, pic: () => tdxCut(cut, { cut: 1, rows: [] }) },
+        { pic: () => { const cnt = {}; for (let i = 0; i < gN; i++) cnt[i] = i === gN - 1 ? '?' : String(i + 1); return tdxCut(cut, { cut: gN, cnt, now: 1, left: left ? '?' : '', rows: [] }); }, text: left ? `How many ${f}s fit in ${n}? How many ${small[1]} are left?` : `How many ${f}s make ${n}? That is the number of ${big[1]}.` }];
+      return { make: mk, see, write: tdxCutW(cut) };
     }
     return null;
   }
   T.push({ id: 'time-durations', match(t, ctx) {
     ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), lowG = /^(K|G?[123])$/.test(G);
     if (/true or false|\bcircle\b|explain|<, >|\bcompare\b|\border\b|\bsays?\b|\bright\?|\bcorrect\?|which (is|one|train|bus)|timetable|\bnext bus\b|from the [A-Z][a-z]+ to|\bfastest|\bfaster\b|\blonger\b|\bshorter\b|\bwho\b|\bcosts?\b|QR|\$/i.test(t)) return null;
-    const tm = tdTimes(t), D = tdDur(t), out = (make, see) => ({ type: 'time-durations', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const tm = tdTimes(t), D = tdDur(t), out = (make, see, w) => { const r = { type: 'time-durations', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }; return w ? cuMark(r, w) : r; };
     // ---- the 24-hour clock: "Write 18:10 as a 12-hour time", "Write 8:45 p.m. on the 24-hour clock", "3:15 p.m. on the 24-hour clock?", "15:40 = p.m."
     if (tm.length === 1 && !D) {
       const x = tm[0], mm = String(x.m).padStart(2, '0');
       if (/12-hour time|=\s*(a\.m\.|p\.m\.)\s*$|\bp\.m\.\s*$/i.test(t) && x.z && !x.ap) {   // 24 to 12
         const pm = x.h >= 12, big = x.h >= 13;
-        const hs = x.raw.split(':')[0], see = [{ text: x.h === 0 ? `Find 00 on the day line. It is midnight, the start of the day.` : `Find ${hs} on the day line. Is it before or after 12 noon?`, pic: () => tdDay({ at: x.h, atLab: hs }) }];
-        if (big) see.push({ text: `${x.h} is 13 or more. Jump back 12 hours. The minutes stay ${mm}.`, pic: () => tdDay({ at: x.h, atLab: x.h, jump: -12 }) });
-        else see.push({ text: x.h === 0 ? `Midnight is 12 on a 12-hour clock. What are the minutes?` : `${hs} is less than 13. The hour stays. The minutes stay ${mm}.` });
-        const make = [{ text: `Put a finger on ${hs} on the day line strip.`, pic: () => tdDay({ at: x.h, atLab: hs }) }];
-        if (big) make.push({ text: `Count back 12 hours. Where do you land?` });
-        return out(make, see.filter(y => y));
+        const hs = x.raw.split(':')[0], D24 = { h: x.h, m: x.m, to24: false }, h12 = String(x.h % 12 || 12), see = [{ text: x.h === 0 ? `Find 00 on the day line. It is midnight, the start of the day.` : `Find ${hs} on the day line. Is it before or after 12 noon?`, pic: () => tdxDay(D24, { T: [], at: 'now' }) }];
+        if (big) see.push({ text: `${x.h} is 13 or more. Jump back 12 hours. The minutes stay ${mm}.`, pic: () => tdxDay(D24, { T: [], at: 1, jump: '?', mm }) });
+        else see.push({ text: x.h === 0 ? `Midnight is 12 on a 12-hour clock. What are the minutes?` : `${hs} is less than 13. The hour stays. The minutes stay ${mm}.`, pic: () => x.h === 0 ? tdxDay(D24, { T: [], at: 1, res: '12', half: 'a.m.' }) : tdxDay(D24, { T: [], at: 1, mm, res: h12 }) });
+        const make = [{ text: `Put a finger on ${hs} on the day line strip.`, pic: () => tdxDay(D24, { T: [], at: 'now' }) }];
+        if (big) make.push({ text: `Count back 12 hours. Where do you land?`, pic: () => tdxDay(D24, { T: [], at: 1, jump: '?', tiny: 1 }) });
+        return out(make, see, tdxDayW(D24));
       }
       if (/24-hour clock/i.test(t) && x.ap) {   // 12 to 24
-        const pm = x.ap === 'p', h = x.h % 12;
-        const see = [{ text: `Find ${x.h}:${mm} ${pm ? 'p.m.' : 'a.m.'} on the day line. It is ${pm ? 'after 12 noon' : x.h === 12 ? 'just after midnight: the hour is 00' : 'before 12 noon'}.`, pic: () => tdDay({ at: pm ? 12 + h : h, atLab: pm ? `${x.h} p.m.` : `${x.h} a.m.` }) }];
-        if (pm && x.h !== 12) see.push({ text: `It is p.m. Count on 12 hours from ${x.h}. The minutes stay ${mm}.`, pic: () => tdDay({ at: h, atLab: `${x.h}`, jump: 12 }) });
-        else see.push({ text: pm ? `12 noon is 12 on the 24-hour clock. The minutes stay ${mm}.` : x.h === 12 ? `Write 00 for the hour. The minutes stay ${mm}. Use 2 digits for the hour.` : `It is a.m. The hour stays ${x.h}. Use 2 digits for the hour.` });
-        const make = [{ text: `Put a finger on ${x.h} ${pm ? 'p.m.' : 'a.m.'} on the day line strip.`, pic: () => tdDay({ at: pm ? 12 + h : h, atLab: `${x.h} ${pm ? 'p.m.' : 'a.m.'}` }) }];
-        if (pm && x.h !== 12) make.push({ text: `Add 12 cubes to ${x.h} cubes. Count them.` });
-        return out(make, see);
+        const pm = x.ap === 'p', h = x.h % 12, D24 = { h: pm ? 12 + h : h, m: x.m, to24: true };
+        const see = [{ text: `Find ${x.h}:${mm} ${pm ? 'p.m.' : 'a.m.'} on the day line. It is ${pm ? 'after 12 noon' : x.h === 12 ? 'just after midnight: the hour is 00' : 'before 12 noon'}.`, pic: () => tdxDay(D24, { T: [], at: 'now' }) }];
+        if (pm && x.h !== 12) see.push({ text: `It is p.m. Count on 12 hours from ${x.h}. The minutes stay ${mm}.`, pic: () => tdxDay(D24, { T: [], at: 1, jump: '?', mm }) });
+        else see.push({ text: pm ? `12 noon is 12 on the 24-hour clock. The minutes stay ${mm}.` : x.h === 12 ? `Write 00 for the hour. The minutes stay ${mm}. Use 2 digits for the hour.` : `It is a.m. The hour stays ${x.h}. Use 2 digits for the hour.`, pic: () => pm || x.h === 12 ? tdxDay(D24, { T: [], at: 1, mm, res: pm ? '12' : '00' }) : tdxDay(D24, { T: [], at: 1, pad: x.h > 9 ? '' : String(x.h), res: x.h > 9 ? String(x.h) : '' }) });
+        const make = [{ text: `Put a finger on ${x.h} ${pm ? 'p.m.' : 'a.m.'} on the day line strip.`, pic: () => tdxDay(D24, { T: [], at: 'now' }) }];
+        if (pm && x.h !== 12) make.push({ text: `Add 12 cubes to ${x.h} cubes. Count them.`, pic: () => tdxCubes(x.h) });
+        return out(make, see, tdxDayW(D24));
       }
     }
     const z = tm.some(x => x.z);
@@ -2899,13 +3069,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (tm.length === 2 && !D && /how long|duration|\bis\s*(h(our)?|minutes?|min)\b|minutes from|\bminutes\.?\s*$|\blasts\b/i.test(t) && !/later|end time|start time/i.test(t)) {
       let [A, B] = tm; let a = A.t, b = B.t; if (!A.ap && !B.ap && !z && b <= a) b += 720; if (b <= a) b += 1440; if (b - a > 12 * 60) return null;
       const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), hrsFirst = b - a >= 60 && (/hours-and-minutes/.test(lid) || /hours? first/i.test(((ctx.card || {}).tp) || ''));
-      const st = hrsFirst ? (() => { const q = [a], hh = Math.floor((b - a) / 60); if (hh) q.push(a + hh * 60); if (q[q.length - 1] !== b) q.push(b); return q; })() : tdStops(a, b), lab = st.map(v => tdF(v, z)), mid = lab.slice(1, -1);
-      const make = [{ text: `Set a geared clock to ${tdSet(a, z)}.`, pic: () => tdClock(Math.floor(a / 60), a % 60) }];
-      for (let i = 1; i < st.length; i++) make.push({ text: `${i === 1 ? 'Turn' : 'Keep turning'} the long hand to ${tdF(st[i], false)}. Count the ${st[i] - st[i - 1] >= 60 ? 'hours' : 'minutes'}.`, pic: () => tdClock(Math.floor(st[i] / 60), st[i] % 60, { arc: [st[i - 1] % 60, st[i - 1] % 60 + st[i] - st[i - 1]] }) });
-      const see = [{ text: `Draw a time line: ${lab.join(', ')}.`, pic: () => tdLine(st, { z, red: 0, noJ: true }) },
-        { text: st.length > 2 ? `How long is each jump? Write it on the jump. Then add the jumps.` : `How long is the jump? Count on from ${lab[0]} to ${lab[1]}.`, pic: () => tdLine(st, { z, red: 0 }) }];
-      if (quick) return out([], [{ text: `Draw a time line: ${lab.join(', ')}. How long is each jump?`, pic: () => tdLine(st, { z, red: 0 }) }]);
-      return out(make, see);
+      const st = hrsFirst ? (() => { const q = [a], hh = Math.floor((b - a) / 60); if (hh) q.push(a + hh * 60); if (q[q.length - 1] !== b) q.push(b); return q; })() : tdStops(a, b), lab = st.map(v => tdF(v, z)), K = { v: st, legs: st.slice(1).map((v, i) => v - st[i]), dur: true }, L0 = { S: st, path: st, z, dur: true, start: 0, back: false, rows: 0 }, all = Object.fromEntries(st.map((v, i) => [i, tdF(v, z)])), qj = Object.fromEntries(st.slice(1).map((v, i) => [i, v - st[i] >= 60 && (v - st[i]) % 60 === 0 ? '? h' : '? min'])), W1 = tdxLineW({ A: a, B: b, sg: 1, z, dur: true });
+      const make = [{ text: `Set a geared clock to ${tdSet(a, z)}.`, pic: () => tdxWatch(K, 0) }];
+      for (let i = 1; i < st.length; i++) make.push({ text: `${i === 1 ? 'Turn' : 'Keep turning'} the long hand to ${tdF(st[i], false)}. Count the ${st[i] - st[i - 1] >= 60 ? 'hours' : 'minutes'}.`, pic: () => tdxWatch(K, i) });
+      const see = [{ text: `Draw a time line: ${lab.join(', ')}.`, pic: () => tdxLine(L0, { lab: all, j: {} }) },
+        { text: st.length > 2 ? `How long is each jump? Write it on the jump. Then add the jumps.` : `How long is the jump? Count on from ${lab[0]} to ${lab[1]}.`, pic: () => tdxLine(L0, { lab: all, j: qj }) }];
+      if (quick) return out([], [{ text: `Draw a time line: ${lab.join(', ')}. How long is each jump?`, pic: () => tdxLine(L0, { lab: all, j: qj }) }], W1);
+      return out(make, see, W1);
     }
     // ---- end time (A and a duration) or start time (the end and a duration)
     if (tm.length === 1 && D && D.v > 0 && D.v < 12 * 60) {
@@ -2917,19 +3087,21 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       let mleft = D.m;
       if (mleft) { const toO = sg > 0 ? (60 - v % 60) % 60 : v % 60; if (toO && toO < mleft) { v += sg * toO; st.push(v); mleft -= toO; } v += sg * mleft; st.push(v); }
       const lab = st.map(q => tdF(q, z)), jl = [], legs = []; for (let i = 1; i < st.length; i++) { const d = Math.abs(st[i] - st[i - 1]); legs.push(d); jl.push((sg > 0 ? '+' : '−') + tdJ(d)); }
-      const make = [{ text: `Set a geared clock to ${tdSet(a, z)}.`, pic: () => tdClock(Math.floor(a / 60), a % 60, { turn: sg }) }];
+      const K = { v: st, legs: st.slice(1).map((v, i) => v - st[i]) }, W2 = tdxLineW({ A: a, B: st[st.length - 1], sg, z, t });
+      const make = [{ text: `Set a geared clock to ${tdSet(a, z)}.`, pic: () => tdxWatch(K, 0) }];
       legs.forEach((d, i) => { const w = d >= 60 ? tdUn(d / 60, 'h') : `${d} ${i ? 'more ' : ''}minutes`, last = i === legs.length - 1;
         const q = st[i + 1], step = { text: `${i ? 'Then turn it' : 'Turn the long hand'} ${isStart ? 'back' : 'on'} ${w}.${last ? ' Read the clock.' : ''}` };
-        if (!last && !isStart) step.pic = () => tdClock(Math.floor(q / 60), q % 60, { arc: [st[i] % 60, st[i] % 60 + d] });   // a stop on the way (never the end)
+        step.pic = () => tdxWatch(K, i + 1); void q;
         make.push(step); });
       // the line drawn left to right: for a start time, the end is on the right and the start (the answer) on the left
-      const order = isStart ? st.slice().reverse() : st, hide = isStart ? [0] : [st.length - 1], red = isStart ? st.length - 1 : 0;
+      const order = isStart ? st.slice().reverse() : st, hid = isStart ? 0 : st.length - 1, L0 = { S: order, z, back: isStart, start: isStart ? st.length - 1 : 0, rows: /12-hour time|24-hour clock/i.test(t) ? 1 : 0 }, shown = Object.fromEntries(order.map((v, i) => [i, tdF(v, z)]).filter(q => q[0] !== hid));
       const L = i => jl[isStart ? st.length - 2 - i : i];
-      const see = [{ text: `Draw a time line. Mark ${lab[0]}${st.length > 2 && st.slice(1, -1).some(q => q % 60 === 0) ? ' and the o’clock' : ''}.`, pic: () => tdLine(order, { z, red, hide, noJ: true }) },
-        { text: `${jl.length > 1 ? `Draw the jumps ${isStart ? 'back' : 'on'} from ${lab[0]}: ${jl.join(', ')}` : `Draw a jump of ${jl[0]} from ${lab[0]}`}. Where do you land?`, pic: () => tdLine(order, { z, red, hide, lab: L, back: isStart }) }];
-      if (/12-hour time/i.test(t)) see.push({ text: 'Then write that time as a 12-hour time.' }); else if (/24-hour clock/i.test(t)) see.push({ text: 'Then write that time on the 24-hour clock.' });
-      if (quick) return out([], [see[1]]);
-      return out(make, see);
+      const see = [{ text: `Draw a time line. Mark ${lab[0]}${st.length > 2 && st.slice(1, -1).some(q => q % 60 === 0) ? ' and the o’clock' : ''}.`, pic: () => tdxLine(L0, { lab: shown, ask: { [hid]: 1 }, j: {} }) },
+        { text: `${jl.length > 1 ? `Draw the jumps ${isStart ? 'back' : 'on'} from ${lab[0]}: ${jl.join(', ')}` : `Draw a jump of ${jl[0]} from ${lab[0]}`}. Where do you land?`, pic: () => tdxLine(L0, { lab: shown, ask: { [hid]: 1 }, j: Object.fromEntries(jl.map((q, i) => [i, L(i)])) }) }];
+      const cv = w => () => tdxLine(L0, { lab: shown, ask: { [hid]: 1 }, j: Object.fromEntries(jl.map((q, i) => [i, L(i)])), rows: [{ t: `${w}: ?` }] });
+      if (/12-hour time/i.test(t)) see.push({ text: 'Then write that time as a 12-hour time.', pic: cv('12-hour time') }); else if (/24-hour clock/i.test(t)) see.push({ text: 'Then write that time on the 24-hour clock.', pic: cv('24-hour clock') });
+      if (quick) return out([], [see[1]], W2);
+      return out(make, see, W2);
     }
     // ---- units of time
     if (tm.length) return null;
@@ -2937,10 +3109,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     let m, from, to, n, extra = 0, mixed = false;
     // half an hour, a quarter of an hour, three quarters of an hour (in minutes)
     if ((m = /minutes (?:are )?in (half an hour|a quarter of an hour|three[- ]quarters of an hour)/i.exec(t)) || (m = /^(?:Time)?(half an hour|a quarter of an hour|three[- ]quarters of an hour) = minutes\.?$/i.exec(t))) {
-      const f = /three/i.test(m[1]) ? 45 : /quarter/i.test(m[1]) ? 15 : 30, nm = m[1].toLowerCase();   // "a quarter of an hour", "half an hour"
-      const make = [{ text: `Set a clock to 12 o’clock.`, pic: () => tdClock(12, 0) }, { text: `Turn the long hand ${f === 30 ? 'half way round' : f === 15 ? 'a quarter of the way round' : 'three quarters of the way round'}. Count in 5s as it moves.`, pic: () => tdClock(12, 0, { shade: [0, f], noHands: true }) }];
-      const see = [{ text: `Draw a clock. Shade ${nm}. Count the 5s in the shaded part.`, pic: () => tdClock(12, 0, { shade: [0, f], noHands: true }) }];
-      return out(make, see);
+      const f = /three/i.test(m[1]) ? 45 : /quarter/i.test(m[1]) ? 15 : 30, nm = m[1].toLowerCase(), K = { n: f, key: 'h', big: nm.replace('three quarters', '3 quarters'), small: 'minutes' };
+      const make = [{ text: `Set a clock to 12 o’clock.`, pic: () => tdxRound(K, { set: 1 }) }, { text: `Turn the long hand ${f === 30 ? 'half way round' : f === 15 ? 'a quarter of the way round' : 'three quarters of the way round'}. Count in 5s as it moves.`, pic: () => tdxRound(K, { turn: 1, count: 'ask' }) }];
+      const see = [{ text: `Draw a clock. Shade ${nm}. Count the 5s in the shaded part.`, pic: () => tdxRound(K, { shade: 1, count: 'ask' }) }];
+      return out(make, see, tdxRoundW(K));
     }
     // two facts in one problem: "Complete. 1 day = hours 1 week = days", "6 weeks = days 60 months = years": both, one after the other
     const segs = [...t.matchAll(new RegExp(`\\b${N} ${U} = ${U}\\b`, 'gi'))];
@@ -2961,7 +3133,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     else return null;
     if ((t.match(/\d+/g) || []).length > 3) return null;
     const r = tdConv(n, from, to, extra, mixed);
-    return r ? out(r.make, r.see) : null;
+    return r ? out(r.make, r.see, r.write) : null;
   } });
   /* ---------------------------------------------------------------- fraction-of-set: a fraction or percent of an amount, and the whole from a part (K-G5)
      Kinds: part ("Find 3/4 of 12", "A fourth of 16 is", "1/2 of 84", "25% of 80", "24 dates ... eats 3/8 of the dates")
