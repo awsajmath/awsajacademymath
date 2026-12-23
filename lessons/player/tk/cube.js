@@ -653,7 +653,7 @@
     if (!moves) svg.querySelectorAll('.dm-it').forEach((el, i) => { const op = +(el.getAttribute('opacity') || 1); go(el, [{ opacity: op }, { opacity: op * 0.25, offset: 0.4 }, { opacity: op }], { delay: Math.min(i, 24) * 60, duration: 420 }); });
     return mq.play();
   }
-  const frameSteps = list => { const T = tries(list), Y = window.AwsajTry; if (Y && Y.words) { const q = { steps: list }, V = ((window.AwsajTK.probInfo && window.AwsajTK.probInfo().text) || '').toLowerCase().match(/strawberry|mint|lemon|vanilla|chocolate|cat|dog|fish|bird/g), names = V ? [...new Set(V)] : null; list.forEach((x, i) => { if (T[i] || !/dm-a">[A-Za-z]/.test(x.say)) return; try { const w = Y.words(q, i, { names }); if (w && !/<span class="dm-a">/.test(w.ask)) T[i] = w; } catch (e) { /* the automatic boxes */ } }); } return list.map((x, i) => {
+  const frameSteps = list => { const T = tries(list), Y = window.AwsajTry; if (Y && Y.words) { const q = { steps: list }, V = Y.ptx().toLowerCase().match(/strawberry|mint|lemon|vanilla|chocolate|cat|dog|fish|bird/g), names = V ? [...new Set(V)] : null; list.forEach((x, i) => { if (T[i] || !/dm-a">[A-Za-z]/.test(x.say)) return; try { const w = Y.words(q, i, { names }); if (w && !/<span class="dm-a">/.test(w.ask)) T[i] = w; } catch (e) { /* the automatic boxes */ } }); } return list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null, t = T[i];
     return { say: x.say, run: S => { S.dm = JSON.parse(j); delete S.cm; }, anim: prev ? ctx => t && t.hand && ctx.tr && ctx.tr.done ? null : morph(ctx, prev, x.D) : null, try: t };
   }); };
