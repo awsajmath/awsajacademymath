@@ -622,6 +622,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       return Object.keys(GP).filter(q => GP[q].pid && mine[GP[q].pid]).map(q => { const [type, params, hide] = mine[GP[q].pid];
         return { part: 'q', n: +q.split('-')[1], type, params, hide: hide || '', tier: params.tier, q }; });
     }
+    if (L.mwSheet) return [];   // an MW4K sheet has no lesson problems to match
     const d = await (await fetch(DIR + 'regen_matches.json')).json();
     const ms = ((d && d.lessons) || {})[L.id] || [];
     SPECS = (d && d.specs) || [];
