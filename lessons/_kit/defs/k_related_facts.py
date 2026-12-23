@@ -292,7 +292,7 @@ _SUP = {
                    tools=[T((10, 4)), {"k": "numberline", "from": 10, "to": 20, "labels": "all", "jumps": [[14, 17, "+3"]]}]),
               dict(_fam(10, 6, 4), say="“6 and 4 make 10. Take away the 4 yellow: 6 are left.”"),
               dict(_fam(17, 10, 7), say="“10 and 7 make 17. Take away the 7: the 10 is left.”"),
-              _fam(19, 4, 15, "bar"),
+              _fam(17, 10, 7, "bar"),
               dict(_fam(13, 9, 4), concrete=["Put 9 counters out.", "Try to take 13 away: you cannot.", "Start with the whole, 13. Take away 4: 9 left."],
                    say="“The whole comes first: 13 − 4 = 9. Saad is not right.”")],
     "exit": [dict(_fam(8, 6, 2), visual=["Draw the part-whole model: 8, then 6 and 2.", "Check each fact: same numbers, whole first when we take away.", "6 − 8 starts with a part: False."],

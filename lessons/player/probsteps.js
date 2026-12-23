@@ -3562,7 +3562,7 @@
     // a problem with its own checked pictures (type gaps-g4-g5, words + pictures in steps-write) shows its own written steps, word for
     // word: no general model and no steps scripted from one (a cube's faces became "Find 3 on the number line")
     let gp = false;
-    try { if (src.from === 'write' && src.write && src.write.pic && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
+    try { if (src.from === 'write' && src.write && (src.write.pic || src.write.keep) && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
     try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
     let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
@@ -5007,11 +5007,11 @@
     if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.kn) st.kn = false;                                // Know it (cpa.js) done: all the steps
-    else if (st.k >= M - 1 && st.pre && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
+    else if (st.k >= M - 1 && st.pre && !st.pre.hold && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
     if (st.k < M - 1) show(st, st.k + 1, true); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
   function back() { const st = S.open; if (!st) return state();
-    if (st.view === 'all') { st.view = 'step'; if (st.pre && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
+    if (st.view === 'all') { st.view = 'step'; if (st.pre && !st.pre.hold && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
     if (st.kn) { st.kn = false; show(st, st.data.plan.M - 1); return state(); }
     if (st.pi >= 0) { if (st.pi > 0) { st.pi--; showPre(st); } return state(); }   // Make it, See it (cpa.js)
     if (st.k === 0 && st.pre && st.pre.lines.length) { st.pi = st.pre.lines.length - 1; showPre(st); return state(); }
@@ -5269,8 +5269,10 @@
       const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, false, pl), paper: ownPaper(q) };
       S.byQ[q] = it; S.list.push(it);
     });
-    const finish = () => {
-      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
+    const finish = async () => {
+      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && w.pic && (w.steps || []).length); }
+      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
       pruneLater();

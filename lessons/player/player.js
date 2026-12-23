@@ -2645,10 +2645,10 @@
   }
   /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
      ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
-     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+     in the same order in every lesson: The Essential Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],

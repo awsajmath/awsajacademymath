@@ -57,7 +57,7 @@ L = dict(
     wedo=[
         dict(prompt="What is the mass of the rice?", svg=dscale("rice", 800, **D1000), work=fr("{B} g"), a="800 g"),
         dict(prompt="What is the mass of the book?", svg=dscale("book", 170, **D500), work=fr("{B} g"), a="170 g"),
-        dict(prompt="The apples have a mass of 650&nbsp;g. Draw an arrow on the scale.", svg=W(dscale("apple", None, **D1000)),
+        dict(prompt="The apples have a mass of 650&nbsp;g. Draw an arrow on the scale.", svg=W(dscale("apples", None, **D1000)),
              a="An arrow halfway between 600 g and 700 g"),
         dict(prompt="The scales balance. What is the mass of the apple?", svg=wbal(["apple"], ["100 g", "50 g", "50 g", "50 g"]),
              work=fr("{B} g"), a="250 g (100 + 50 + 50 + 50)"),
