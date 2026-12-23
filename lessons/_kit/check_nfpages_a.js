@@ -33,7 +33,7 @@ function right(f) {   // true, false, or null when this check cannot read the fa
   if ((m = /^(?:Half of|½ of) (\S+)$/.exec(t))) return near(N(m[1]) / 2, N(a));
   if ((m = /^(\S+) more than (\S+)$/.exec(t))) return near(N(m[2]) + N(m[1]), N(a));
   if ((m = /^(\S+) less than (\S+)$/.exec(t))) return near(N(m[2]) - N(m[1]), N(a));
-  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u) * u, N(a)); }
+  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u + 1e-6) * u, N(a)); }
   if ((m = /^From (\d+):(\d+) to (\d+):(\d+) is □ minutes$/.exec(t))) return (+m[3] * 60 + +m[4]) - (+m[1] * 60 + +m[2]) === N(a);
   if ((m = /^Pay QR ([\d,.]+) for QR ([\d,.]+?)\.? Change: QR □$/.exec(t))) return near(N(m[1]) - N(m[2]), N(a));
   if ((m = /^(A quarter of an hour|Half an hour|Half a day|[\d.,]+ \w+) = □ (\w+)$/.exec(t))) {

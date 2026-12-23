@@ -98,14 +98,14 @@
      "crayon": [-9, -78.8, 9, -5.4],
      "clip": [-15, -74.5, 10, -12],
      "balloon": [-27, -86.4, 27, 0]}};
-  // the heavy-to-light lists (rank 0 is the heaviest). 'gift' (an empty box) is only drawn as Harder A's big light thing
+  // the heavy-to-light lists (rank 0 is the heaviest). 'gift' (a box: full or empty?) is not used in a problem
   var LIST = {
     k: ['car', 'melon', 'bucket', 'book', 'can', 'apple', 'crayon', 'clip', 'balloon'],
     pk: ['suitcase', 'melon', 'bucket', 'brick', 'stone', 'book', 'apple', 'teddy', 'key', 'gift', 'letter', 'leaf', 'feather', 'balloon']
   };
   var EASY = { k: 5, pk: 7 }, NEAR = { k: [3, 4], pk: [3, 5] };
   // Harder A: a big light thing beside a small heavy thing
-  var TRAP = { k: { big: ['balloon'], small: ['can', 'apple', 'book'] }, pk: { big: ['balloon', 'gift'], small: ['stone', 'brick'] } };
+  var TRAP = { k: { big: ['balloon'], small: ['can', 'apple', 'book'] }, pk: { big: ['balloon'], small: ['stone', 'brick'] } };
   var NAME = { k: { bucket: 'bucket of water' }, pk: { bucket: 'bucket of apples', gift: 'big box' } };
   function rank(L, kind) { return LIST[L].indexOf(kind); }
   function nameOf(L, kind) { return 'the ' + (NAME[L][kind] || kind); }
@@ -214,16 +214,18 @@
     var P = pool(L), out = [];
     for (var i = 0; i < P.length; i++) for (var j = i + 1; j < P.length; j++) {
       var g = rank(L, P[j]) - rank(L, P[i]);
-      if (lv === 0 ? g >= EASY[L] : g >= NEAR[L][0] && g <= NEAR[L][1]) out.push([P[i], P[j]]);
+      if (!close([P[i], P[j]]) && (lv === 0 ? g >= EASY[L] : g >= NEAR[L][0] && g <= NEAR[L][1])) out.push([P[i], P[j]]);
     }
     return pick(r, out);      // [heavier, lighter]
   }
   // 3 things: the one asked for is 3 places or more from the next one, the other two 2 places or more apart
+  // a stone and a teddy can weigh the same in real life: never in one problem
+  function close(a) { return a.indexOf('stone') >= 0 && a.indexOf('teddy') >= 0; }
   function threeOf(r, L, light) {
     var P = pool(L), out = [];
     for (var i = 0; i < P.length; i++) for (var j = i + 1; j < P.length; j++) for (var k = j + 1; k < P.length; k++) {
       var a = rank(L, P[i]), b = rank(L, P[j]), c = rank(L, P[k]);
-      if (light ? c - b >= 3 && b - a >= 2 : b - a >= 3 && c - b >= 2) out.push([P[i], P[j], P[k]]);
+      if (light ? c - b >= 3 && b - a >= 2 : b - a >= 3 && c - b >= 2) if (!close([P[i], P[j], P[k]])) out.push([P[i], P[j], P[k]]);
     }
     return pick(r, out);
   }
