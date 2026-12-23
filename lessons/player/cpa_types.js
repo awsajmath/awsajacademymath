@@ -22941,6 +22941,141 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (Math.abs(t1.x - hT.x) > 3 || Math.abs(o1.x - hO.x) > 3 || Math.abs(o2.x - hO.x) > 3 || Math.abs(t1.y - o1.y) > 2 || !(o2.y > o1.y + 20) || Math.abs(op.y - o2.y) > 2 || !(op.x < hT.x)) return null;
     return { a: +t1.s * 10 + +o1.s, c: +o2.s, op: op.s };
   }
+  /* teen-numbers, step by step: Make it, See it and Write it are drawn from their own words, on one canvas a stage: ten frames, a bead string,
+     a rod and cubes or the Tens / Ones chart. tnwRead: what the words have said up to step k; tnwDraw: the picture of it */
+  const tnwC = z => String(z || '').replace(/<[^>]*>/g, '').replace(/\u00a0/g, ' ').replace(/^Answer(?=[A-Z\d])/, '').replace(/\s+/g, ' ').trim(), tnwR = v => +v.toFixed(1), tnwHas = (s, v) => new RegExp(`(?<!\\d)${v}(?!\\d)`).test(s);
+  const tnwW = s => [...String(s)].reduce((a, c) => a + (/[ilI1.,:' ]/.test(c) ? .36 : /[mwMW]/.test(c) ? .9 : .61), 0);
+  const tnwPill = (x, y, s, o) => { o = o || {}; const fs = o.size || 23, w = Math.max(o.min || 44, tnwW(s) * fs + 18), h = o.h || 34; return `<rect x="${tnwR(x - w / 2)}" y="${tnwR(y - h / 2)}" width="${tnwR(w)}" height="${h}" rx="8" fill="${o.fill || '#FFF3C4'}" stroke="${o.col || GOLD}" stroke-width="2.8"/>` + txt(tnwR(x), tnwR(y + 1), s, { size: fs, w: 800, fill: o.ink || '#6E4300' }); };
+  const tnwN = (x, y, v, blue, fs) => tnwPill(x, y, blue ? v : '?', blue ? { size: fs, min: 48, h: 40, fill: '#E8F0FB', col: BLUE, ink: BLUE } : { size: fs, min: 48, h: 40, fill: '#FFF8E1' });
+  // a sentence with {v} boxes, in the middle of the canvas
+  function tnwEq(W, y, P, blue) {
+    const g = 9, wd = fs => P.map(p => p.v != null ? Math.max(48, tnwW(p.v) * fs + 18) : p.pick ? tnwW(p.pick) * fs + 34 : tnwW(p) * fs), tot = w => w.reduce((a, b) => a + b, 0) + g * (P.length - 1) + (P[0].pick && P.length > 2 ? 14 : 0); let fs = 27; while (fs > 20 && tot(wd(fs)) > W - 12) fs--; const w = wd(fs); let x = (W - tot(w)) / 2, s = '';
+    P.forEach((p, i) => { if (i && P[i - 1].pick && !p.pick) x += 14; const cx = x + w[i] / 2, on = p.pick && blue && p.on; s += p.v != null ? tnwN(cx, y, p.v, blue, fs) : p.pick ? `<rect x="${tnwR(x)}" y="${y - 20}" width="${tnwR(w[i])}" height="40" rx="20" fill="${on ? '#E8F0FB' : '#fff'}" stroke="${on ? BLUE : INK}" stroke-width="${on ? 4.5 : 2}"/>` + txt(tnwR(cx), y + 1, p.pick, { size: fs - 1, w: 800, fill: on ? BLUE : INK }) : txt(tnwR(cx), y + 1, p, { size: fs, w: 800 }); x += w[i] + g; }); return s;
+  }
+  // the last line of the card, its blanks as boxes
+  function tnwEnd(K, A) {
+    const O = K.O, N = 10 + O, v = x => ({ v: x }), yn = y => [{ pick: 'yes', on: y }, { pick: 'no', on: !y }];
+    if (K.k === 'full') return yn(K.n === 10).concat(K.tail === 'count' ? ['There are', v(K.n)] : K.tail === 'more' ? [v(10 - K.n), 'more makes 10'] : []);
+    if (K.k === 'make10') return [`${K.a} and ${K.b} make`, v(10)];
+    if (K.k === 'ten') return K.src === 'rod' ? ['There are', v(10), 'ones in 1 ten'] : K.src === 'card' ? ['There are', v(10)] : K.pick ? [{ pick: '5' }, { pick: '10', on: 1 }] : [v(10), 'counters fill a ten frame'];
+    if (K.k === 'draw') return K.ones ? [K.is10 ? `${K.N} is 10 and` : `${K.N} is 1 ten and`, v(K.N - 10)].concat(K.is10 ? [] : [K.N === 11 ? 'one' : 'ones']) : ['10 and', v(K.N - 10), `make ${K.N}`];
+    if (K.k === 'twenty') return { num: ['The number is', v(20)], beads: ['There are', v(20), 'beads'], tens: ['There are', v(2), 'tens'], ones: ['20 is', v(20), 'ones'], both: ['20 is', v(2), 'tens.', '20 is', v(20), 'ones.'], more: ['19 and 1 more is', v(20)], draw: ['10 and', v(10), 'make 20'] }[K.ask];
+    if (K.k === 'column') return [`${K.a} ${K.op} ${K.c} =`, v(K.op === '+' ? K.a + K.c : K.a - K.c)];
+    return { sum: [`10 + ${O} =`, v(N)], sent: ['10 +', v(O), '=', v(N)], name: [`${K.name}'s number is`, v(N)], num: /dots\.$/.test(A) ? ['There are', v(N), 'dots'] : ['The number is', v(N)], numc: ['The number is', v(N)], make: [`10 and ${O} make`, v(N)], beads: ['1 ten and', v(O), O === 1 ? 'one.' : 'ones.', 'There are', v(N)], beadsN: ['There are', v(N), 'beads'], cubes: [v(O), O === 1 ? 'single cube' : 'single cubes'] }[K.ask];
+  }
+  // d1, d2: things in the first and second place; chips {place: number}; a, d: labels over and under; ring: empty spaces; box: outlined parts; tour: what is touched
+  function tnwRead(K, stage, A, k) {
+    const wr = stage === 'write', big = K.k === 'teen' || K.k === 'draw' || K.k === 'twenty', O = K.k === 'draw' ? K.N - 10 : K.k === 'twenty' ? 10 : K.O, S = { chips: {}, hide: {}, a: {}, d: {}, tick: 0 };
+    const think = /^Think of/.test(A[0]);
+    if (wr) { S.d1 = 10; S.d2 = big ? K.k === 'draw' || K.ask === 'draw' ? 0 : K.ask === 'more' ? 9 : think ? 0 : O : 0; if (K.ask === 'name') S.d1 = S.d2 = 0; }
+    if (stage === 'see' && A.length === 1) { S.d1 = 10; S.d2 = O; S.dots = 1; S.fill = K.src !== 'frame'; }
+    if (K.k === 'full' && wr) S.dots = 1; if (K.k === 'make10' && wr) S.n = 10; if (K.k === 'ten' && wr) S.fill = K.src !== 'frame';
+    A.slice(0, k + 1).forEach((x, i) => { const on = i === k, last = i === A.length - 1; S.tour = null; S.box = null; S.note = ''; let m;
+      const list = (/(?::|^|,) ?((?:\d+, )+\d+)\.?/.exec(x) || [])[1], top = wr && list ? Math.max(...list.split(', ').map(Number)) : 0;
+      const cnt = (from, n, v0, known) => { for (let q = 0; q < n; q++) { const v = v0 + q; if (top && v > top) break; S.chips[from + q] = v; S.hide[from + q] = !(q < n - 1 || known || wr && tnwHas(x, v) && !/needs 1/.test(x)); } };
+      if (/^So\b/.test(x)) { S.end = 1; if (K.k === 'draw' || K.ask === 'draw') { S.d2 = O; S.in = 0; if (K.ask === 'draw' || K.k === 'draw') { S.hide = {}; S.chips = Object.fromEntries(Array.from({ length: O }, (_, q) => [10 + q, (K.ask === 'draw' ? 1 : 11) + q])); } } return; }
+      if (K.k === 'full') {
+        if (/^(Take a ten|Draw a ten)/.test(x)) S.dots = 1; if (/^There are 10/.test(x)) S.tour = 'all'; if (/^(Put a finger|Touch each)/.test(x)) { S.tour = 'all'; S.ring = !wr; }
+        if (/^Tick/.test(x)) { S.tick = 1; S.tour = 'all'; S.ring = 1; } if (/^Count(?: the ticked dots| the dots|:)/.test(x)) cnt(0, K.n, 1);
+        if (/no empty spaces/.test(x)) S.note = 'no empty spaces'; if (m = /^(\d) spaces? ha(?:s|ve) no dot/.exec(x)) { S.ring = 1; S.note = `${m[1]} empty`; } if (/^Look for a space/.test(x)) S.ring = 1;
+        if (/^Count the empty/.test(x)) { S.ring = 1; S.in = 1; cnt(K.n, 10 - K.n, 1); } if (/^The top row is full/.test(x)) { S.chips[4] = 5; S.box = ['r0']; } if (/^Count on along/.test(x)) { cnt(5, 5, 6); }
+      } else if (K.k === 'make10') {
+        if (/^Put \d red/.test(x)) S.n = K.a; if (/^(Fill the empty|Draw a ten)/.test(x)) S.n = 10; if (/^Count the red/.test(x)) { if (!wr) { S.tick = 1; cnt(0, 10, 1); } else cnt(0, K.a, 1, 1); } if (/^Count on the yellow/.test(x)) cnt(K.a, K.b, K.a + 1); if (/^There are no empty/.test(x)) S.note = 'no empty spaces';
+      } else if (K.k === 'ten') {
+        if (/^(Take a ten|Snap|Draw the rod)/.test(x)) S.fill = 1; if (/^Draw a ten/.test(x)) S.fill = K.src === 'card'; if (/^Draw a dot/.test(x)) S.fill = S.tick = 1; if (/^Tick/.test(x)) S.tick = 1;
+        if (/^(Tick|Touch|Draw a dot|Keep going|Count the top|Count on the bottom)|Touch each|^Count every/.test(x)) { cnt(0, 10, 1); if (/bottom row/.test(x) || /top row/.test(x)) S.box = [/top/.test(x) ? 'r0' : 'r1']; } if (/no empty spaces/.test(x)) S.note = 'no empty spaces'; if (/2 rows of 5/.test(x) && wr) { S.box = ['r0', 'r1']; S.note = '2 rows of 5'; } if (/^Count the tens/.test(x)) { S.d[0] = '1 ten: 10'; S.ten = 1; S.box = ['f0']; if (K.src === 'frame') S.fill = 1; }
+      } else if (K.k === 'column') {
+        if (/^Make \d+: take/.test(x)) { S.d1 = 10; S.d2 = K.a - 10; } if (/^Put \d/.test(x)) S.d2 = K.c; if (/^Take away/.test(x)) S.cut = K.c; if (/^Say 10/.test(x)) { S.d[0] = '10'; cnt(10, K.c, 11); } if (/^What is left/.test(x)) { S.gone = 1; S.d[0] = '?'; S.box = ['f0']; }
+        if (/is 1 ten and/.test(x)) S.look = 1; if (/ones/.test(x) && /^Start/.test(x)) { S.look = 1; S.hi = 1; S.s1 = 1; } if (/^Now the tens/.test(x)) { S.hi = 0; S.s2 = 1; }
+      } else {
+        if (/^Read it/.test(x)) { S.story = 1; return; } if (/^Circle/.test(x)) { S.story = 2; return; } if (/^Look at the 2/.test(x)) S.box = ['f0', 'f1'];
+        if (m = /^Count out (\d+)/.exec(x)) { S.loose = K.N; } if (/^Put 10 of them/.test(x)) { S.d1 = 10; S.loose = 0; S.rest = O; } if (/^Put the counters that are left/.test(x)) { S.rest = 0; S.d2 = O; }
+        if (/^(Fill (?:1|one) ten frame|The first frame on the card)/.test(x)) S.d1 = 10; if (/^Take a bead|^Take 1 ten rod|^Draw the (?:beads|rod)/.test(x)) S.d1 = 10; if (/^Take 1 ten rod|^Draw the beads|then 10 white|^Think of/.test(x)) S.d2 = O; if (think && wr && i === 0) S.d2 = 0; if (/^(Put \d+ counters? in the next|Slide \d+ white|Fill (?:a|the) second)/.test(x)) S.d2 = O;
+        if (/^Draw 2 ten frames/.test(x)) { S.d1 = 10; S.d2 = K.ask === 'more' ? 9 : O; } if (/^Put 19/.test(x)) { S.d1 = 10; S.d2 = 9; } if (/1 space is empty|^Find the 1 empty/.test(x)) S.ring = 1; if (/^(Find the 1 empty|Draw 1 more dot|Put 1 more dot)/.test(x)) { S.d2 = 10; S.ring = 0; S.box = ['c19']; }
+        if (/^Cover the rod/.test(x)) S.cover = 1; if (/^Find 10 on/.test(x)) S.line = 1; if (/jumps? of 1/.test(x)) S.line = 2;
+        if (/^Both (?:ten )?frames are full|^Both frames/.test(x)) S.box = ['f0', 'f1'];
+        // the ten
+        if (K.k !== 'twenty') { if (/[Ss]ay 10|1 ten: 10|frame: 10|full: 10|^The 10 red beads|^The full frame is 10|^The rod is 1 ten|^Count the tens/.test(x)) { S.d[0] = /^(?:The 10 red beads are 1 ten\.|The rod is 1 ten\.)$/.test(x) ? '1 ten' : '10'; S.box = /^The first frame on/.test(x) ? null : ['f0']; } }
+        else { if (/^The first frame|^Say 10 for the (?:red|first)|: say 10|^Each dot is 1 one\. Say 10/.test(x)) { S.d = { 0: '10' }; if (K.ask !== 'draw') S.a = {}; S.box = ['f0']; } if (/^Each full frame is 1 ten|full frame is 1 ten\. Count/.test(x)) { S.d = /10 under|: 10/.test(x) ? { 0: '10', 1: '10' } : { 0: '1 ten', 1: '1 ten' }; } if (/^The 10 red beads are 1 ten/.test(x)) S.d = { 0: '1 ten' }; if (/10 white beads are 1 more/.test(x)) S.d[1] = '1 ten'; if (/^20 is 2 tens/.test(x)) { S.d = { 0: '1 ten', 1: '1 ten' }; S.box = ['f0', 'f1']; }
+          if (/count the tens|^Touch each frame/i.test(x) && !/^Count the tens/.test(x)) { S.a = { 0: '1 ten', 1: tnwHas(x, '2 tens') ? '2 tens' : '? tens' }; } if (/Count in tens/i.test(x)) S.a = { 0: '10', 1: K.ask === 'draw' || wr && tnwHas(x, 20) ? '20' : '?' }; if (/^Count the tens\. 10/.test(x)) S.a = { 0: '10' }; if (/^20\. 2 tens/.test(x)) S.a = { 0: '10', 1: '20' }; if (/^Each dot is 1 one\.$/.test(x)) { S.note = 'each dot: 1 one'; S.box = ['c0']; } }
+        // the ones
+        if (m = /^Count the dots in the next frame: (\d) ones?/.exec(x)) S.d[1] = `${m[1]} ${m[1] === '1' ? 'one' : 'ones'}`;
+          if (/count on|^Count the (?:single|white)|not in the rod\.? ?(?:and count)?\.?$|^Draw 1 dot in the next|^Keep counting|^1\d\.|^Count every/i.test(x) && !/^Cover/.test(x)) {
+          if (/^Count every/.test(x)) cnt(0, 20, 1); else if (K.k === 'draw') { if (!/^Draw 1/.test(x)) cnt(10, O, 11, 1); if (/Draw 1 dot/.test(x)) S.d2 = O; }
+          else if (/^(?:Count on the ones\. 1\d|1\d\.|Keep)/.test(x)) { const mx = Math.max(...(x.match(/1\d/g) || [11]).map(Number)); for (let q = 11; q <= mx; q++) S.chips[q - 1] = q; if (m = /(\d) ones?\.$/.exec(x)) S.d[1] = m[1] + (m[1] === '1' ? ' one' : ' ones'); }
+          else if (/^Count the (?:single|white)|not in the rod/.test(x)) { if (/not in the rod/.test(x) && !/[Tt]ouch|^The rod is 1 ten\. Count/.test(x)) { S.d1 = 10; S.d2 = O; } cnt(10, O, K.ask === 'numc' ? 11 : 1); }
+          else { cnt(10, O, 11); if (/tick/i.test(x)) S.tick = 2; if (think) S.d2 = O; } }
+        if (m = /^1 ten and (\d) ones?\./.exec(x)) S.d = { 0: '1 ten', 1: `${m[1]} ${m[1] === '1' ? 'one' : 'ones'}` }; if (/^Write 1 for the ten/.test(x)) { S.d[0] = '1 ten'; S.d[1] = '? ones'; }
+        if (/^Count the empty/.test(x)) { S.in = 1; cnt(10, 10, 1, wr); } if (/^Draw 1 counter in each/.test(x)) { S.d2 = 10; S.in = 0; }
+        if (/ten rod\. Draw a dot/.test(x)) { S.d1 = 10; S.d2 = O; S.chips = {}; }
+      } });
+    return S;
+  }
+  // a tick as a filled shape: it can wait in a data-at group and is not drawn a second time as a line
+  const tnwTick = (x, y, z) => `<path d="${[[-11, 1], [-7, -3], [-3, 2], [9, -14], [13, -10], [-3, 9]].map((p, i) => (i ? 'L' : 'M') + tnwR(x + (p[0] - 1) * z) + ' ' + tnwR(y + (p[1] + 2) * z)).join('')}z" fill="${INK}" stroke="#fff" stroke-width="${tnwR(1.6 * z)}" stroke-linejoin="round" paint-order="stroke"/>`;
+  const tnwCube = (x, y, c, col) => `<rect x="${tnwR(x)}" y="${tnwR(y)}" width="${c}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="2"/>`;
+  function tnwDraw(K, stage, A, k) {
+    const last = k === A.length - 1, blue = last && stage === 'write', St = A.map((_, i) => tnwRead(K, stage, A, i)), S = St[k], P = St[k - 1] || { chips: {} }, some = f => St.some(f), O = K.O; let s = defs, t = 0; if (blue && S.d[1] === '? ones') S.d[1] = O === 1 ? '1 one' : `${O} ones`;
+    const E = tnwEnd(K, A[A.length - 1]), nk = z => Object.keys(z || {}).length, cubes = K.cubes && !/2 ten frames/.test(A[0]);
+    const end = (W, y) => S.end ? tnwEq(W, y, E, blue) : S.note ? tnwPill(W / 2, y, S.note, { size: 25, h: 40 }) : '';
+    // numbers at the things, each new one with its touch
+    const chips = (at, size, box, tk) => Object.keys(S.chips).map(Number).sort((a, b) => a - b).map(q => { const [x, y, bx] = at(q), v = S.hide[q] && !blue ? '?' : S.chips[q], p = tnwPill(x, y, v, { size, min: box || 36, h: 34 }) + (tk && S.tick && (S.tick === 1 || q > 9) ? tk(q) : ''), nw = P.chips[q] == null || P.in !== S.in; return nw ? fdpG(t, ...bx) + fdpAt(t++, p) : p; }).join('');
+    const ringOf = (x, y, w, h) => `<rect x="${tnwR(x)}" y="${tnwR(y)}" width="${tnwR(w)}" height="${tnwR(h)}" rx="9" fill="transparent" stroke="${GOLD}" stroke-width="5"/>`;
+    if (K.k === 'column' && stage !== 'make') {
+      const W = 470, x0 = 74, cw = 92, hd = 42, rh = 70, y0 = 6, cx = q => x0 + cw * (q + .5), ry = r => y0 + hd + rh * (r + .5), add = K.op === '+', oa = K.a % 10, o1 = add ? oa + K.c : oa - K.c, wr = stage === 'write';
+      [['Tens', BLUE], ['Ones', RED]].forEach(([h, col], q) => { const hi = S.hi === q && !S.end; s += `<rect x="${x0 + q * cw}" y="${y0}" width="${cw}" height="${hd}" fill="#F4F6F9" stroke="${INK}" stroke-width="2"/>` + txt(cx(q), y0 + 22, h, { size: 23, fill: col }) + `<path d="M${x0 + q * cw} ${y0 + hd}h${cw}v${3 * rh}h${-cw}z" fill="${hi ? '#FFF8E1' : '#fff'}" stroke="${hi ? GOLD : INK}" stroke-width="${hi ? 4.5 : 2}"/>`; });
+      s += txt(cx(0), ry(0), '1', { size: 42, fill: BLUE }) + txt(cx(1), ry(0), oa, { size: 42, fill: RED }) + txt(cx(1), ry(1), K.c, { size: 42, fill: RED }) + txt(x0 - 34, ry(1), K.op, { size: 42 }) + `<path d="M${x0 - 58} ${y0 + hd + 2 * rh}H${x0 + 2 * cw + 6}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+      const dig = (q, v, show) => blue || show ? tnwPill(cx(q), ry(2), v, { size: 34, min: 52, h: 52, fill: blue ? '#E8F0FB' : '#FFF3C4', col: blue ? BLUE : GOLD, ink: blue ? BLUE : '#6E4300' }) : tnwPill(cx(q), ry(2), '?', { size: 30, min: 52, h: 52, fill: '#FFF8E1' });
+      if (S.s1 && (!wr || S.s2) || S.end) s += dig(1, o1, wr && S.s2); if (S.s2 || S.end) s += dig(0, 1, wr && S.s2);
+      const X = x0 + 2 * cw + 22; if (S.s1) s += txt(X, ry(0) + 36, `${oa} ${add ? '+' : '−'} ${K.c} = ${wr ? o1 : '?'}`, { size: 28, w: 800, anchor: 'start', fill: '#6E4300' }); if (S.s2) s += txt(X, ry(2), wr ? '1 ten' : `1 ten ${add ? '+' : '−'} 0`, { size: 28, w: 800, anchor: 'start', fill: '#6E4300' });
+      if (S.end) s += tnwEq(W, y0 + hd + 3 * rh + 34, E, blue); return svg(W, y0 + hd + 3 * rh + 60, s);
+    }
+    if (cubes || K.k === 'column') {
+      // a ten rod standing up, single cubes next to it
+      const c = 25, W = 470, rx = 118, ry = 10, sx = 214, sp = 52, gone = S.gone, at = q => [sx + (q % 5) * sp, 92 + Math.floor(q / 5) * 100], n = S.d2 || 0;
+      if (S.d1) for (let i = 0; i < 10; i++) s += tnwCube(rx, ry + i * c, c, '#F2C300'); if (S.box && !S.cover) s += ringOf(rx - 8, ry - 7, c + 16, 10 * c + 14); if (S.cover) s += `<path d="M${rx - 9} ${ry - 6}h${c + 18}v${10 * c + 12}h${-c - 18}z" fill="#C9D3DE" stroke="${INK}" stroke-width="2"/>`;
+      if (S.d[0]) s += tnwPill(44, ry + 5 * c, S.d[0], { size: 24, min: 54, h: 40, fill: S.d[0] === '?' ? '#FFF8E1' : '' });
+      for (let i = 0; i < n; i++) { const [x, y] = at(i); s += gone ? `<path d="M${x} ${y}h${c}v${c}h${-c}z" fill="#fff" stroke="#9AA4B2" stroke-width="2" stroke-dasharray="4 4"/>` : tnwCube(x, y, c, RED); if (S.cut && !gone) s += `<path d="M${x - 5} ${y - 5}l${c + 10} ${c + 10}M${x + c + 5} ${y - 5}l${-c - 10} ${c + 10}" stroke="${GOLD}" stroke-width="5" fill="none"/>`; }
+      if (S.cut) s += txt(sx, 40, gone ? `took ${K.c} away` : `take ${K.c}`, { size: 26, w: 800, anchor: 'start', fill: '#6E4300' });
+      s += chips(q => { const [x, y] = at(q - 10); return [x + c / 2, y - 24, [x - 3, y - 3, c + 6, c + 6]]; }, 22, 40); s += end(W, 10 * c + 46); return svg(W, 10 * c + (some(z => z.end || z.note) ? 74 : 24), s);
+    }
+    if (K.beads) return tnwBeads(K, S, some, s, end, chips, 10 + O); if (K.k === 'twenty' && K.ask === 'beads') return tnwBeads(K, S, some, s, end, chips, 20);
+    if (K.k === 'ten' && K.src === 'rod') {
+      const c = 58, W = 600, y = some(z => nk(z.chips)) ? 46 : 14; if (S.fill) for (let i = 0; i < 10; i++) s += tnwCube(10 + i * c, y, c, '#F2C300');
+      s += chips(q => [10 + (q + .5) * c, y - 24, [10 + q * c, y, c, c]], 23, 44, q => tnwTick(10 + (q + .5) * c, y + c / 2, 1.3)); if (S.ten) s += `<path d="M12 ${y + c + 8}V${y + c + 20}H588V${y + c + 8}" fill="none" stroke="${GOLD}" stroke-width="4"/>` + tnwPill(300, y + c + 42, S.d[0], { size: 25, h: 40 });
+      const yE = y + c + (some(z => z.ten) ? 98 : 40); return svg(W, yE + 30, s + end(W, yE)); }
+    /* ten frames */
+    const two = K.k === 'teen' || K.k === 'draw' || K.k === 'twenty', c = two ? 58 : 84, r = c * .38, g = 20, W = two ? 632 : 440, fx = f => (two ? 16 : 10) + f * (5 * c + g), cook = K.noun ? 62 : 0, story = some(z => z.story) ? 62 : 0, rowA = 0;
+    const hc = (z, f, low) => !z.in && Object.keys(z.chips).some(q => Math.floor(q / 10) === f && (q % 10 > 4) === low), hi = (z, f) => (hc(z, f, false) ? 46 : 0) + (z.a[f] ? 50 : 0), lo = (z, f) => (hc(z, f, true) ? 46 : 0) + (z.d[f] ? 50 : 0), up = Math.max(...St.map(z => Math.max(hi(z, 0), hi(z, 1)))), dn = Math.max(...St.map(z => Math.max(lo(z, 0), lo(z, 1)))), y = 8 + cook + story + rowA + up, yb = y + 2 * c + dn, rowD = 0, line = some(z => z.line) ? 116 : 0, loose = some(z => z.loose || z.rest) ? 66 : 0, yE = yb + rowD + line + loose + 34, H = (some(z => z.end || z.note) ? yE + 28 : yb + rowD + line + loose + 10), cell = q => { const f = Math.floor(q / 10), i = q % 10; return [fx(f) + (i % 5) * c, y + Math.floor(i / 5) * c]; };
+    if (story && S.story) [['1 full ten frame', 158], [`${O} more counter${O === 1 ? '' : 's'}`, 474]].forEach(([z, x], i) => { const w = tnwW(z) * 26 + 34; if (S.story === 2 && !S.d1) s += fdpG(t, x - w / 2, 8, w, 46) + fdpAt(t++, `<ellipse cx="${x}" cy="31" rx="${tnwR(w / 2)}" ry="25" fill="transparent" stroke="${GOLD}" stroke-width="4.5"/>`); s += txt(x, 32, z, { size: 26, w: 800 }); });
+    if (cook && (S.dots || stage === 'write')) for (let i = 0; i < 10; i++) { const x = 32 + i * 42, q = 32; s += `<ellipse cx="${x}" cy="${q}" rx="17" ry="17" fill="#C68A45" stroke="${INK}" stroke-width="2"/>` + `<path d="M${x - 7} ${q - 5}h.1M${x + 5} ${q - 7}h.1M${x - 2} ${q + 3}h.1M${x + 7} ${q + 6}h.1M${x - 8} ${q + 7}h.1" stroke="#4A2A0A" stroke-width="5" stroke-linecap="round" fill="none"/>`; }
+    if (S.loose) { const n = S.loose, sp = 58; for (let i = 0; i < n; i++) { const x = 55 + (i % 10) * sp, yy = 74 + Math.floor(i / 10) * 100; s += `<circle cx="${x}" cy="${yy}" r="${tnwR(r)}" fill="${RED}" stroke="${INK}" stroke-width="2"/>` + fdpG(i, x - 26, yy - 26, 52, 52) + fdpAt(i, tnwPill(x, yy - 42, i + 1, { size: 22, min: 36, h: 32 })); } return svg(W, H, s); }
+    const frames = !(K.k === 'teen' && K.ask === 'name' && !S.d1);
+    if (frames) for (let f = 0; f < (two ? 2 : 1); f++) { const X = fx(f); s += `<path d="M${X} ${y}h${5 * c}v${2 * c}h${-5 * c}z" fill="#fff" stroke="${INK}" stroke-width="3.4"/><path d="M${X} ${y + c}h${5 * c}${[1, 2, 3, 4].map(q => `M${X + q * c} ${y}v${2 * c}`).join('')}" fill="none" stroke="${INK}" stroke-width="2.4"/>`; }
+    const col = q => K.k === 'full' ? (S.dots ? K.cells[q] : null) : K.k === 'make10' ? (q < S.n ? q < K.a ? RED : TN_YEL : null) : K.k === 'ten' ? (S.fill ? RED : null) : q < 10 ? (q < (S.d1 || 0) ? RED : null) : q - 10 < (S.d2 || 0) ? (K.k === 'draw' ? RED : K.ask === 'more' && q === 19 ? '#2E9E4F' : TN_YEL) : null;
+    for (let q = 0; q < (two ? 20 : 10); q++) { const [x, yy] = cell(q), C0 = col(q); if (C0) { s += `<circle cx="${tnwR(x + c / 2)}" cy="${tnwR(yy + c / 2)}" r="${tnwR(r)}" fill="${C0}" stroke="${INK}" stroke-width="2"/>`;  } else if (S.ring && (!two || q > 9)) s += `<rect x="${x + 5}" y="${yy + 5}" width="${c - 10}" height="${c - 10}" rx="8" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4.5"/>`; }
+    if (S.rest) for (let i = 0; i < S.rest; i++) s += `<circle cx="${55 + i * 58}" cy="${yb + rowD + 38}" r="${tnwR(r)}" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
+    (S.box || []).forEach(b => { const n = +b.slice(1), z = b[0] === 'f' ? [fx(n) - 5, y - 5, 5 * c + 10, 2 * c + 10] : b[0] === 'r' ? [fx(0) - 5, y + n * c + (n ? 5 : -5), 5 * c + 10, c] : (([x, yy]) => [x + 1, yy + 1, c - 2, c - 2])(cell(n)); s += ringOf(...z); if (S.box.length > 1) s += fdpG(t++, ...z); });
+    const TK = q => { const [x, yy] = cell(q); return tnwTick(x + c / 2, yy + c / 2, c / 48); };
+    if (S.tour === 'all' && !nk(S.chips)) for (let q = 0; q < 10; q++) { const [x, yy] = cell(q); s += fdpG(t, x + 3, yy + 3, c - 6, c - 6); if (S.tick && col(q)) s += fdpAt(t, TK(q)); t++; }
+    else if (S.tick === 1) for (let q = 0; q < 10; q++) if (col(q) && (S.in || S.chips[q] == null)) s += TK(q);
+    s += chips(q => { const [x, yy] = cell(q), i = q % 10; return [x + c / 2, S.in ? yy + c / 2 : i < 5 ? y - 26 : y + 2 * c + 26, [x + 3, yy + 3, c - 6, c - 6]]; }, two ? 22 : 25, two ? 40 : 46, S.in ? null : TK);
+    [0, 1].forEach(f => { const x = fx(f) + 2.5 * c; if (S.a[f]) { const p = tnwPill(x, y - (hc(S, f, false) ? 46 : 0) - 29, S.a[f], { size: 25, min: 56, h: 40, fill: /\?/.test(S.a[f]) ? '#FFF8E1' : '' }); s += nk(P.a) ? p : fdpG(t, fx(f) - 3, y - 3, 5 * c + 6, 2 * c + 6) + fdpAt(t++, p); } if (S.d[f]) s += tnwPill(x, y + 2 * c + (hc(S, f, true) ? 46 : 0) + 31, S.d[f], { size: 24, min: 56, h: 38 }); });
+    if (S.line) { const Y = yb + rowD + 72, px = v => 40 + (v - 9) * 50; s += `<path d="M22 ${Y}H608" stroke="${INK}" stroke-width="3.4" fill="none"/><path d="${Array.from({ length: 12 }, (_, i) => `M${px(9 + i)} ${Y - 9}v18`).join('')}" stroke="${INK}" stroke-width="2.6" fill="none"/>`;
+      for (let v = 9; v <= 20; v++) { const jp = S.line === 2 && v > 10 && v <= 10 + O; if (v === 10) s += tnwPill(px(v), Y + 30, 10, { size: 23, min: 42, fill: '#FDECEC', col: RED, ink: RED }); else if (jp) { const L = v === 10 + O; s += tnwPill(px(v), Y + 30, L && !blue ? '?' : v, { size: 23, min: 42, fill: L ? blue ? '#E8F0FB' : '#FFF8E1' : '', col: L && blue ? BLUE : GOLD, ink: L && blue ? BLUE : '#6E4300' }); s += `<path d="M${px(v - 1)} ${Y - 12}Q${px(v) - 25} ${Y - 62} ${px(v)} ${Y - 12}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; } else s += txt(px(v), Y + 31, v, { size: 22, w: 500, fill: '#444' }); } }
+    return svg(W, H, s + end(W, yE));
+  }
+  function tnwBeads(K, S, some, s, end, chips, n) {
+    const W = 632, sp = Math.min(48, (W - 34) / (n + .4)), r = tnwR(sp * .43), nk = z => Object.keys(z || {}).length, tw = n === 20, top = 58, y = top + r + 8, x0 = (W - sp * (n + .4)) / 2, px = i => tnwR(x0 + sp * (i + .5) + (i > 9 ? sp * .4 : 0)), st = sp < 41, shown = i => i < 10 ? S.d1 : i - 10 < (S.d2 || 0), hasC = some(z => nk(z.chips)), hasD = some(z => z.d[1] && !tw);
+    s += `<path d="M4 ${y}H${W - 4}" fill="none" stroke="#555" stroke-width="3.4"/>`; for (let i = 0; i < n; i++) if (shown(i)) s += `<circle cx="${px(i)}" cy="${y}" r="${r}" fill="${i < 10 ? RED : '#fff'}" stroke="${INK}" stroke-width="2.2"/>`;
+    const br = (a, b, v) => `<path d="M${tnwR(px(a) - r)} ${y - r - 6}V${y - r - 18}H${tnwR(px(b) + r)}V${y - r - 6}" fill="none" stroke="${GOLD}" stroke-width="4"/>` + tnwPill((px(a) + px(b)) / 2, 24, v, { size: 25, h: 40, min: 54, fill: v === '?' ? '#FFF8E1' : '' });
+    const L = [S.a[0] || S.d[0], tw ? S.a[1] || S.d[1] : null]; if (L[0]) s += br(0, 9, L[0]); if (L[1]) s += br(10, 19, L[1]);
+    s += chips(q => [px(q), y + r + 24 + (st && q % 2 ? 36 : 0), [px(q) - r - 3, y - r - 3, 2 * r + 6, 2 * r + 6]], st ? 21 : 22, st ? 34 : 38, q => tnwTick(px(q), y, r / 15)); const y2 = y + r + (hasC ? st ? 82 : 46 : 6); if (S.d[1] && !tw) s += tnwPill(Math.min(W - 52, (px(10) + px(n - 1)) / 2), y2 + 22, S.d[1], { size: 24, h: 38, min: 90 }); const yE = y2 + (hasD ? 72 : 32); return svg(W, some(z => z.end || z.note) ? yE + 28 : yE - 16, s + end(W, yE));
+  }
+  function tnwWire(r, K) {
+    const M = r.make.map(x => tnwC(x.text)), A = r.see.map(x => tnwC(x.text)); r.make.forEach((x, i) => { x.pic = () => tnwDraw(K, 'make', M, i); }); r.see.forEach((x, i) => { if (!/^(?:Read it|Circle)/.test(A[i])) x.pic = () => tnwDraw(K, 'see', A, i); });
+    return cuMark(r, (said, now, o) => tnwDraw(K, 'write', o.all.map((z, i) => { const c = tnwC(z); return i === o.all.length - 1 && !/^So\b/.test(c) ? 'So ' + c : c; }), o.k));
+  }
   T.push({ id: 'teen-numbers', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase();
@@ -22993,7 +23128,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const r = tnBeadRead(el, true); if (!r) return null;
       K = r.O === 10 ? { k: 'twenty', ask: 'beads' } : { k: 'teen', O: r.O, ask: 'beadsN', beads: true };
     }
-    else if (/^A full ten frame has how many\? 5 or 10\?$/.test(t) && quick) K = { k: 'ten', src: 'frame' };
+    else if (/^A full ten frame has how many\? 5 or 10\?$/.test(t) && quick) K = { k: 'ten', src: 'frame', pick: 1 };
     // twenty: 2 full ten frames
     else if (/^(How many tens\? tens|Complete the sentences\. 20 is tens\. 20 is ones\.|Complete the sentences\. 20 is 2 tens\. 20 is ones\.|19 and 1 more\. Write the number\.|Draw 10 more counters\. Make 20\.)$/.test(t)) {
       const r = co(); if (!r || r.frames.length !== 2 || r.loose || cnt(r.frames[0]) !== 10) return null;
@@ -23006,7 +23141,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // draw: the card shows 1 full frame and 1 empty frame
     else if ((m = /^Draw counters to show (1\d)\. \1 (?:has 1 ten and ones|is 10 and) ?\.$/.exec(t)) || (m = /^Draw (1\d)\. Fill the first ten frame\. Draw the ones in the next frame\.$/.exec(t))) {
       const r = co(); if (!r || r.frames.length !== 2 || cnt(r.frames[0]) !== 10 || cnt(r.frames[1]) !== 0) return null;
-      K = { k: 'draw', N: +m[1], ones: /has 1 ten and ones|is 10 and/.test(t) };
+      K = { k: 'draw', N: +m[1], ones: /has 1 ten and ones|is 10 and/.test(t), is10: /is 10 and/.test(t) };
     }
     else if ((m = /^(Add|Subtract)\. Write the answer in the column\.$/.exec(t))) {
       const r = tnColRead(el); if (!r || (m[1] === 'Add') !== (r.op === '+')) return null;
@@ -23105,8 +23240,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         else see.push({ text: onesT }, { text: 'So write how many ones.' });
       }
     }
-    if (quick) { if (!qk) return null; return { type: 'teen-numbers', kind: K.k, make: [], see: [qk] }; }
-    return { type: 'teen-numbers', kind: K.k, make, see };
+    if (quick) { if (!qk) return null; return tnwWire({ type: 'teen-numbers', kind: K.k, make: [], see: [qk] }, K); }
+    return tnwWire({ type: 'teen-numbers', kind: K.k, make, see }, K);
   } });
 
   /* ---------------------------------------------------------------- add-sub-decimals: add and subtract decimals (G3-G5)
