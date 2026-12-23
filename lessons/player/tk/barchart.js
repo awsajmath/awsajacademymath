@@ -499,9 +499,9 @@
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js), the same for the bar graph, picture graph and tally chart: find the
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js), the same for the bar graph, picture graph and tally chart: find the
      bar or the row, the tallest one, every one that fits; put the pictures or the marks in; tap how high the bar goes. */
-  const AT = window.AwsajTap;
+  const AT = window.AwsajDataTap;
   DQ.tryIt = (c, view) => {
     const { D, P, say, s, i, n, k: kind } = c, cats = s.cats, F = AT.fresh, bar = view === 'bar', pic = view === 'pic', one = bar ? 'bar' : 'row', ids = L => L.map(String), S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), last = i === n - 1, dual2 = bar && !!(s.names && s.v2 || (s.B && s.B.length) || Object.keys(Object.assign({}, D.col, D.lab)).some(z => z[0] === '1')), ic = s.icon || 'circle', key = s.key || 1, nf = DQ.nf;
     const G = () => c.ctx._cells, cat = () => cats.map((_, j) => ({ id: '0_' + j, r: bar ? G().cat(j) : pic ? G().cat(j) : G()[j] })), bars = () => cats.flatMap((_, j) => [0, 1].map(q => ({ id: q + '_' + j, r: G().bar(q, j) }))), cand = dual2 ? bars : cat, nc = F(D.col, P.col), ring = F(D.ring, P.ring), v = id => D.set && D.set[id] != null ? D.set[id] : view === 'tally' ? s.cnt[+id.slice(2)] : DQ.valOf(s, +id[0], +id.slice(2));

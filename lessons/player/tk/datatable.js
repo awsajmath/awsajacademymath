@@ -483,9 +483,9 @@
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the row or the column to find, the cell that says the
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the row or the column to find, the cell that says the
      answer, every cell that fits; words are choices from the table's own words; numbers keep the box. */
-  const AT = window.AwsajTap, uniq = L => [...new Set(L)], rowQ = r => `[data-hr="${r}"], [data-cl^="${r}_"]`, colQ = c => `[data-hc="${c}"], [data-cl$="_${c}"]`;
+  const AT = window.AwsajDataTap, uniq = L => [...new Set(L)], rowQ = r => `[data-hr="${r}"], [data-cl^="${r}_"]`, colQ = c => `[data-hc="${c}"], [data-cl$="_${c}"]`;
   function tryDq(c) {
     const { D, P, say, html, s } = c, G = grid(s, null), { rows, cols, v } = G, F = AT.fresh, S = AT.sents(html.replace(/<span class="dm-whyl[\s\S]*$/, '')), first = S[0], rC = rows.map((_, r) => ({ id: r, q: rowQ(r) })), cC = cols.map((_, k) => ({ id: k, q: colQ(k) })), hr = F(D.hr, P.hr), hc = F(D.hc, P.hc), ring = F(D.ring, P.ring), noR = rows.every(x => !String(x).trim()), t = AT.plain(first);
     if (c.k === 'compare' && hc.length === 1 && cols.length === 2) return { ask: c.i ? `The ${esc(cols[0])} are the same. Which column do we compare next? Tap it.` : 'Which column do we compare first? Tap it.', cand: cC, ans: hc, hint: c.i ? 'Look at the other column.' : 'Start with the bigger unit.' };

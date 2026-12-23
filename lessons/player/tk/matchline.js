@@ -471,8 +471,8 @@
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the one that goes further, make the pairs by tapping, tap the row with more */
-  const AT = window.AwsajTap;
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the one that goes further, make the pairs by tapping, tap the row with more */
+  const AT = window.AwsajDataTap;
   const TRY = c => {
     const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), last = i === n - 1, low = x => String(x).toLowerCase().trim(), V = AT.prob().replace(/\s+/g, ' ');
     if (c.s.work) { const w = c.s.work;

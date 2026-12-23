@@ -741,9 +741,9 @@
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the thing on the map, tap the square where it stops, tap the
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the thing on the map, tap the square where it stops, tap the
      crossing of a point; the way, the turn and the kind of line are choices. */
-  const AT = window.AwsajTap;
+  const AT = window.AwsajDataTap;
   if (AT) AT.tool(def, c => {
     if (c.s.job) return AT.job(c);
     const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), low = x => String(x).toLowerCase(), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), g = () => c.ctx._cells, last = i === n - 1, DIR = ['up', 'right', 'down', 'left'];

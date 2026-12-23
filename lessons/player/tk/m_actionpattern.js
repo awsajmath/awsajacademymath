@@ -232,7 +232,7 @@
   }
 
 /*TRY*/
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => c.D.row && window.AwsajPattern && window.AwsajPattern.tryIt ? window.AwsajPattern.tryIt(c) : null);   // Try it, one step at a time: tk/patternmaker.js
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => c.D.row && window.AwsajPattern && window.AwsajPattern.tryIt ? window.AwsajPattern.tryIt(c) : null);   // Try it, one step at a time: tk/patternmaker.js
 /*END TRY*/
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { actionpattern: ['👏 Action pattern', c => TK.open('actionpattern', c)] });

@@ -184,7 +184,7 @@
     cells,
   };
 /*TRY*/
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => window.AwsajRule && window.AwsajRule.tryIt ? window.AwsajRule.tryIt(c) : null);   // Try it, one step at a time: tk/functionmachine.js
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => window.AwsajRule && window.AwsajRule.tryIt ? window.AwsajRule.tryIt(c) : null);   // Try it, one step at a time: tk/functionmachine.js
 /*END TRY*/
   TK.define(def);
 })();

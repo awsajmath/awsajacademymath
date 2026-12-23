@@ -389,9 +389,9 @@
   };
   if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the ones that go in a circle. Dragging cards stays for a problem with no steps. */
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => {
-    const AT = window.AwsajTap, { D, P, say, i, n } = c, A = D.at, B = P.at || [], m = /^(?:Now )?[Ff]ind ([^:]*): (.*)\.$/.exec(say);
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the ones that go in a circle. Dragging cards stays for a problem with no steps. */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n } = c, A = D.at, B = P.at || [], m = /^(?:Now )?[Ff]ind ([^:]*): (.*)\.$/.exec(say);
     const H = w => c.all[0].split(/(?<=\.) /).find(z => z.toLowerCase().startsWith(w.toLowerCase())) || 'Find the ones that do not fit.';
     if (A && m) {
       const nw = A.map((_, j) => j).filter(j => A[j] >= 0 && !(B[j] >= 0)), left = A.map((_, j) => j).filter(j => !(B[j] >= 0)), w = AT.esc(m[1]);

@@ -6,10 +6,10 @@
    hide it). Under the picture: the picked row's marks − / + (hold to go faster); the Total (a ? to show) when there are 2
    or more rows. Behind the gear: Tally marks | Numbers, Hide every count / Show every count, Take away every mark. Show
    steps: count each hidden row in 5s, then add the rows for the total. */
-/* AwsajTap (23 Dec): Try it, one step at a time, for the data and position tools: tally, line plot, rule table, function machine,
+/* AwsajDataTap (23 Dec): Try it, one step at a time, for the data and position tools: tally, line plot, rule table, function machine,
    sorter, bar and picture graph, table, pattern maker, grid map, order cards, action pattern, line graph, match and compare.
    The step's picture is drawn as in Show me; the student taps on it. This file is loaded before those tools.
-     AwsajTap.tool(def, gen, { max })   gen(c) gives a step's own task, or null for the automatic box. c: { i, n, k (kind), say (words, no Why), html,
+     AwsajDataTap.tool(def, gen, { max })   gen(c) gives a step's own task, or null for the automatic box. c: { i, n, k (kind), say (words, no Why), html,
                                D (the step's picture), P (the picture before it; the first step: D with nothing lit), D1 (the next one), s (the set-up), ctx, all }
        a tap task              { ask, cand: [{ id, q (css) | r: [x, y, w, h] }] or svg => [..], ans: [ids], any (one of them is enough), ok (picks) => true | false,
                                  hint, dm (the picture to tap on), quiet (one dashed place around all of them) }
@@ -17,11 +17,11 @@
        a box or a choice       { ask: '... [[30]] ... [[more|less:more]]' }
        dm with a box in the first step: the picture to look at (else the tool's own first picture)
        at most 2 of the steps get a move: the others keep the box.
-     AwsajTap.boxes(html, w => [choices] | null)   the step's words with its answers as boxes, words as choices; null when the automatic box is as good.
+     AwsajDataTap.boxes(html, w => [choices] | null)   the step's words with its answers as boxes, words as choices; null when the automatic box is as good.
        What says the answer again after the box is left out. */
 (function () {
   'use strict';
-  const TK = window.AwsajTK, SM = window.AwsajSM; if (!TK || window.AwsajTap) return;
+  const TK = window.AwsajTK, SM = window.AwsajSM; if (!TK || window.AwsajDataTap) return;
   const { esc } = TK.util, BLUE = '#1857b8', f1 = v => (+v).toFixed(1), rnd = L => L.map((x, i) => [(i * 7 + String(x).length * 3 + 2) % 11, x]).sort((p, z) => p[0] - z[0]).map(x => x[1]);
   const el = h => { const e = document.createElement('div'); e.innerHTML = h; e.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme').forEach(x => x.remove()); return e; }, plain = h => el(h).textContent.replace(/\s+/g, ' ').trim();
   const NUM = /−?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?::\d\d)?/g, reN = x => new RegExp('(^|[^\\d.,:/])' + String(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d/]|[.,:]\\d)', 'i');
@@ -130,7 +130,7 @@
   }
   const blankDir = h => h;
 /*END JOB*/
-  window.AwsajTap = { tool, boxes, words, pair, who, letters, job, count, prob, plain, bare, fresh, blank, chip, sents, rnd, esc, el, reN };
+  window.AwsajDataTap = { tool, boxes, words, pair, who, letters, job, count, prob, plain, bare, fresh, blank, chip, sents, rnd, esc, el, reN };
   void SM;
 })();
 
@@ -329,7 +329,7 @@
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
   // Try it, one step at a time: the same tasks as the bar and picture graph (AwsajDataQ.tryIt, tk/barchart.js)
-  window.AwsajTap.tool(def, c => c.s.work || !dq() || !dq().tryIt ? null : dq().tryIt(c, 'tally'));
+  window.AwsajDataTap.tool(def, c => c.s.work || !dq() || !dq().tryIt ? null : dq().tryIt(c, 'tally'));
 /*END TRY*/
   TK.define(def);
 })();

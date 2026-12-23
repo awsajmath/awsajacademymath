@@ -290,10 +290,10 @@
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js), the same for the action pattern (tk/m_actionpattern.js): tap the part
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js), the same for the action pattern (tk/m_actionpattern.js): tap the part
      that repeats, tap where it starts again, tap what comes next, put the copy in by tapping, tap the one that does not fit */
-  if (window.AwsajTap) window.AwsajPattern.tryIt = c => {
-    const AT = window.AwsajTap, { D, P, say, i, n, k: kind } = c, R = D.row || [], L = D.L || 2, m = R.length, N = [...Array(m).keys()], cand = L0 => L0.map(j => ({ id: j, q: `[data-pi="${j}"]` })), last = i === n - 1, uniq = [...new Set(R.concat((D.q || []).filter(Boolean)))], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), done = c.m > 0;
+  if (window.AwsajDataTap) window.AwsajPattern.tryIt = c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n, k: kind } = c, R = D.row || [], L = D.L || 2, m = R.length, N = [...Array(m).keys()], cand = L0 => L0.map(j => ({ id: j, q: `[data-pi="${j}"]` })), last = i === n - 1, uniq = [...new Set(R.concat((D.q || []).filter(Boolean)))], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), done = c.m > 0;
     const G = () => c.ctx._cells, run = (a, b, r) => { const p = [G().XY(a, r), G().XY(b, r)], z = G().z; return p[0][1] === p[1][1] ? [p[0][0] - z / 2, p[0][1] - z / 2, p[1][0] - p[0][0] + z, z] : [p[0][0] - z / 2, p[0][1] - z / 2, z, z]; };
     if (/^(Find the part that repeats|Draw a loop around each part)/.test(say) && L < 6 && m >= 2 * L) { const ask = 'Which part repeats? Tap each thing in it, 1 time.'; return { ask, cand: cand(N), ans: N.slice(0, L), ok: pk => { const a = pk.map(Number).sort((x, y) => x - y); if (a.length !== L) return false; if (a.some((x, j) => j && x !== a[j - 1] + 1)) return false; return a[0] % L === 0; }, hint: pk => { const a = pk.map(Number).sort((x, y) => x - y); return a.some((x, j) => j && x !== a[j - 1] + 1) ? 'Tap things next to each other.' : a[0] % L ? 'Start with the first one.' : a.length < L ? 'The part is longer. Tap more.' : 'You have more than 1 part. Tap a thing again to take it off.'; }, dm: Object.assign({}, P, { lit: [] }) }; }
     if (/^It starts with .*starts again\.$/.test(say) && (D.lit || []).length > 1) return { ask: `${S[0]} Where does it all start again? Tap it.`, cand: cand(N.slice(1)), ans: N.filter(j => j && j % L === 0), any: true, hint: 'Say the pattern. Listen for the first part to come again.' };
@@ -311,7 +311,7 @@
     if (/^Keep going/.test(say)) return null;
     const q = AT.words(c.html, (w, a) => { if (!a) return null; const t = w.replace(/^(the|an?) /i, ''), p = w.slice(0, w.length - t.length), O = uniq.filter(Boolean); return O.includes(t) && O.length > 1 ? AT.rnd(O).slice(0, 4).map(z => p + z) : null; }); return q ? { ask: q } : null;
   };
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => window.AwsajPattern.tryIt(c));
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => window.AwsajPattern.tryIt(c));
 /*END TRY*/
   TK.define(def);
 })();

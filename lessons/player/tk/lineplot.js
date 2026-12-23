@@ -239,8 +239,8 @@
     valTxt, modes,
   };
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the number on the line, tap the tallest stack, put the Xs in by tapping */
-  const AT = window.AwsajTap;
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the number on the line, tap the tallest stack, put the Xs in by tapping */
+  const AT = window.AwsajDataTap;
   if (AT) AT.tool(def, c => {
     const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), g = () => c.ctx._cells, N = Math.round((D.z - D.a) * D.den), all = Array.from({ length: N + 1 }, (_, k) => k), nc = AT.fresh(D.col, P.col), ks = all.filter(k => D.cnt[k]);
     const nums = () => all.filter(k => g().num(k)).map(k => ({ id: k, r: g().num(k) })), stacks = () => ks.map(k => ({ id: k, r: g().stack(k) }));

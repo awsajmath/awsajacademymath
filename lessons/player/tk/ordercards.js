@@ -530,9 +530,9 @@
   }
 
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the card that comes first, tap the cards of a group, tap the day */
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => {
-    const AT = window.AwsajTap, { D, P, say, i, n } = c, C = D.cards || [], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), last = i === n - 1, low = x => String(x).toLowerCase().trim(), cand = L => L.map(j => ({ id: j, q: `[data-k="${j}"]` })), Q = AT.prob().replace(/\s+/g, ' '), all = C.map((_, j) => j), clear = o => Object.assign({}, P, { hi: [], now: [], hop: null, ans: [] }, o || {});
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the card that comes first, tap the cards of a group, tap the day */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n } = c, C = D.cards || [], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), last = i === n - 1, low = x => String(x).toLowerCase().trim(), cand = L => L.map(j => ({ id: j, q: `[data-k="${j}"]` })), Q = AT.prob().replace(/\s+/g, ' '), all = C.map((_, j) => j), clear = o => Object.assign({}, P, { hi: [], now: [], hop: null, ans: [] }, o || {});
     if (D.k === 'o') {
       const nw = (D.at || []).map((a, j) => a >= 0 && !((P.at || [])[j] >= 0) ? j : -1).filter(j => j >= 0), left = all.filter(j => !((P.at || [])[j] >= 0));
       if (!i) return false;

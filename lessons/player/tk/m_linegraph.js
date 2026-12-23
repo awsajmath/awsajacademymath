@@ -245,8 +245,8 @@
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);   // the set-up field job: 'grid' (a line graph worked step by step; its fields: tk/gridmap.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the place on the axis, tap the point, plot a point on the crossing */
-  const AT = window.AwsajTap;
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the place on the axis, tap the point, plot a point on the crossing */
+  const AT = window.AwsajDataTap;
   // the crossings, when the picture is big enough to touch them
   const CROSS = (c, p, z) => { const G = geoD(c.D.AX, c.s.pts), xs = G.xt.map(q => q[0]), ys = G.yt, w = (G.X(xs[1]) - G.X(xs[0])) / 2, h = (G.Y(ys[0]) - G.Y(ys[1])) / 2; if (!ys.includes(p[1]) || !xs.includes(p[0]) || Math.min(w, h) * 2 * z < 28) return null; return xs.flatMap(x => ys.map(y => ({ id: x + ',' + y, r: [G.X(x) - w, G.Y(y) - h, 2 * w, 2 * h] }))); };
   if (AT) AT.tool(def, c => {

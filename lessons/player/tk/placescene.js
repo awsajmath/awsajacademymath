@@ -340,11 +340,11 @@
   };
 
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the one that is in the box, tap the next place on the road; the place word is a choice.
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the one that is in the box, tap the next place on the road; the place word is a choice.
      Dragging the thing about stays for a scene with no steps. */
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => {
-    if (c.s.work) { const q = window.AwsajTap.words(c.html); return q ? { ask: q } : null; }
-    const AT = window.AwsajTap, { say, i, n, s } = c, last = i === n - 1, low = x => String(x).toLowerCase().trim();
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    if (c.s.work) { const q = window.AwsajDataTap.words(c.html); return q ? { ask: q } : null; }
+    const AT = window.AwsajDataTap, { say, i, n, s } = c, last = i === n - 1, low = x => String(x).toLowerCase().trim();
     if (s.m === 'path') {
       const P = s.places.map(the), cand = P.map((_, k) => ({ id: k, q: `[data-pl="${k}"]` })), m = /^(The first place we pass is|The place before it is|The next place is|The (?:road|path) ends at|First walk to|Next walk to|Then walk to) (.*)\.$/.exec(say); if (!m) return null;
       const k = P.findIndex(p => low(p) === low(m[2])); if (k < 0) return null; const ways = /walk to$/.test(m[1]);

@@ -568,11 +568,11 @@
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
 /*TRY*/
-  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js): tap the box a card goes in, tap the cards of a box, tap the heavier one.
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the box a card goes in, tap the cards of a box, tap the heavier one.
      The free sorting stays for a problem with no steps. */
-  if (window.AwsajTap) window.AwsajTap.tool(def, c => {
-    if (c.s.work) { const q = window.AwsajTap.words(c.html); return q ? { ask: q } : null; }
-    const AT = window.AwsajTap, { D, P, say, i, n, k: kind, s } = c; if (!D.at) return null;
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    if (c.s.work) { const q = window.AwsajDataTap.words(c.html); return q ? { ask: q } : null; }
+    const AT = window.AwsajDataTap, { D, P, say, i, n, k: kind, s } = c; if (!D.at) return null;
     const S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), last = i === n - 1, G = (D.G || s.groups.map(gName)).map(String), M = s.items.length, all = [...Array(M).keys()], low = x => String(x).toLowerCase().trim(), Cap = t => t.charAt(0).toUpperCase() + t.slice(1), dc = L => L.map(j => ({ id: j, q: `[data-dc="${j}"]` })), box = G.map((_, k) => ({ id: k, q: `[data-dbox="${k}"]` })), clear = o => Object.assign({}, P, { lit: [], ring: [], res: null }, o || {}), ringN = (D.ring || []).filter(j => !(P.ring || []).includes(j)), nw = all.filter(j => D.at[j] >= 0 && !((P.at || [])[j] >= 0)), left = all.filter(j => !((P.at || [])[j] >= 0)), open = !D.hid && !D.seen;
     if (D.scale) {
       const h = /^(The .*? side goes (?:down|up)\. It is) (heavier|lighter)\.$/.exec(say); if (h) return { ask: `${h[1]} [[heavier|lighter:${h[2]}]].`, hint: 'Down is heavier. Up is lighter.' };
