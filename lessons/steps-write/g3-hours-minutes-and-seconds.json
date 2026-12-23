@@ -295,7 +295,8 @@
    "90 is less than 120.",
    "Mo is not right."
   ],
-  "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes."
+  "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"top": "120 seconds"}]]}, {"k": "gk", "p": [["bar", [["90 s", [[90, "90 s", "r"]]], ["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"under": "120 seconds"}], ["eq", "90 < 120", 36]]}, {"k": "gk", "p": [["bar", [["90 s", [[90, "90 s", "r"]]], ["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"under": "120 seconds"}], ["eq", "2 minutes = {b:120} seconds", 30], ["eq", "90 seconds is {b:shorter} than 2 minutes.", 28]]}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",

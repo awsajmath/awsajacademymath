@@ -1,0 +1,426 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch 1. Say 1 number.",
+   "The last number is 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 138, 138]},
+    {"k": "own", "crop": [0, 0, 138, 138], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 40], ["t", 105.4, 32.6, "2", "k", 40], ["t", 69, 69, "3", "k", 40], ["t", 32.6, 105.4, "4", "k", 40], ["t", 105.4, 105.4, "?", "k", 40]]},
+    {"k": "own", "crop": [0, 0, 138, 138], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 40], ["t", 105.4, 32.6, "2", "k", 40], ["t", 69, 69, "3", "k", 40], ["t", 32.6, 105.4, "4", "k", 40], ["t", 105.4, 105.4, "5", "b", 48]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the feather and the brick.",
+   "Look at both sides. Which is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The brick side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 20, 371, 188]},
+    {"k": "own", "crop": [-4, 20, 371, 188], "marks": [["ring", 0, 26, 142, 108], ["ring", 214, 108, 148, 68]]},
+    {"k": "own", "crop": [-4, 20, 371, 188], "marks": [["path", "M246 110h85a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-85a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. Count. How many?",
+   "So there are 7 apples. Circle 7."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch 1. Say 1 number.",
+   "The last number is 7.",
+   "7 apples."
+  ],
+  "answer": "There are 7 apples.",
+  "pic": {
+   "fp": "1133v8b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 582, 192]},
+    {"k": "own", "crop": [0, 0, 582, 192], "marks": [["t", 39, 86, "1", "k", 22], ["t", 123, 86, "2", "k", 22], ["t", 207, 86, "3", "k", 22], ["t", 291, 86, "4", "k", 22], ["t", 375, 86, "5", "k", 22], ["t", 459, 86, "6", "k", 22], ["t", 543, 86, "?", "k", 22]]},
+    {"k": "own", "crop": [0, 0, 582, 192], "marks": [["t", 39, 86, "1", "k", 22], ["t", 123, 86, "2", "k", 22], ["t", 207, 86, "3", "k", 22], ["t", 291, 86, "4", "k", 22], ["t", 375, 86, "5", "k", 22], ["t", 459, 86, "6", "k", 22], ["t", 543, 86, "7", "b", 30], ["path", "M266 97h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the dots on each side.",
+   "Which has the same on both sides?",
+   "So 3 and 3 is the double. Circle it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 on this side.",
+   "3 on that side.",
+   "3 and 3 is a double."
+  ],
+  "answer": "The double is 3 and 3, in the middle.",
+  "pic": {
+   "fp": "1ezp2wj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 36, 416, 122]},
+    {"k": "own", "crop": [-6, 36, 416, 122], "marks": [["t", 33, 133, "3", "k", 26], ["t", 91, 133, "4", "k", 26], ["t", 173, 133, "3", "k", 26], ["t", 231, 133, "3", "k", 26], ["t", 313, 133, "2", "k", 26], ["t", 371, 133, "5", "k", 26]]},
+    {"k": "own", "crop": [-6, 36, 416, 122], "marks": [["t", 33, 133, "3", "k", 26], ["t", 91, 133, "4", "k", 26], ["t", 173, 133, "3", "k", 26], ["t", 231, 133, "3", "k", 26], ["t", 313, 133, "2", "k", 26], ["t", 371, 133, "5", "k", 26], ["path", "M151 45h102a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the short pencil.",
+  "steps": [
+   "Look at the 2 pencils.",
+   "Go from end to end. Which stops first?",
+   "So the red pencil is short. Circle it."
+  ],
+  "why": "A short pencil does not go far from end to end.",
+  "say": [
+   "Blue goes a long way.",
+   "Red stops first.",
+   "The red pencil is short."
+  ],
+  "answer": "The red pencil is short.",
+  "pic": {
+   "fp": "ctz1z0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 6, 370, 132]},
+    {"k": "own", "crop": [-8, 6, 370, 132], "marks": [["arrow", 6, 66, 346, 66], ["arrow", 6, 128, 168, 128]]},
+    {"k": "own", "crop": [-8, 6, 370, 132], "marks": [["path", "M12 81h148a14 14 0 0 1 14 14v16a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-16a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the top of the tower.",
+  "steps": [
+   "Touch the bottom of the tower.",
+   "Go up, up, up. Where do you stop?",
+   "So this is the top. Circle it."
+  ],
+  "why": "The top is the highest part.",
+  "say": [
+   "Start at the bottom.",
+   "Go up to the top."
+  ],
+  "answer": "The top cube is the top of the tower.",
+  "pic": {
+   "fp": "13m1vt4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-50, 18, 166, 234], "marks": [["ring", 6, 197, 52, 47]]},
+    {"k": "own", "crop": [-50, 18, 166, 234], "marks": [["arrow", 76, 232, 76, 40]]},
+    {"k": "own", "crop": [-50, 18, 166, 234], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v27a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-27a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the tall flower.",
+  "steps": [
+   "Look at the 2 flowers.",
+   "Go up. Which one reaches high?",
+   "So the yellow flower is tall."
+  ],
+  "why": "A tall thing reaches up high.",
+  "say": [
+   "Start on the ground.",
+   "Yellow reaches up high.",
+   "The yellow flower is tall."
+  ],
+  "answer": "The yellow flower is tall.",
+  "pic": {
+   "fp": "15f5op7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 20, 274, 284]},
+    {"k": "own", "crop": [-10, 20, 274, 284], "marks": [["arrow", 92, 290, 92, 34], ["arrow", 170, 290, 170, 184]]},
+    {"k": "own", "crop": [-10, 20, 274, 284], "marks": [["path", "M29 28h36a14 14 0 0 1 14 14v242a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-242a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the short tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Go up. Which one stops first?",
+   "So the purple tower is short."
+  ],
+  "why": "A short thing does not reach up high.",
+  "say": [
+   "Orange reaches up high.",
+   "Purple stops first.",
+   "The purple tower is short."
+  ],
+  "answer": "The purple tower is short.",
+  "pic": {
+   "fp": "wbpfuu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 22, 218, 268]},
+    {"k": "own", "crop": [-10, 22, 218, 268], "marks": [["arrow", 74, 278, 74, 36], ["arrow", 122, 278, 122, 196]]},
+    {"k": "own", "crop": [-10, 22, 218, 268], "marks": [["path", "M151 188h26a14 14 0 0 1 14 14v69a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-69a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the tall tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Go up. Which one reaches high?",
+   "So the yellow tower is tall."
+  ],
+  "why": "A tall thing reaches up high.",
+  "say": [
+   "Green stops first.",
+   "Yellow reaches up high.",
+   "The yellow tower is tall."
+  ],
+  "answer": "The yellow tower is tall.",
+  "pic": {
+   "fp": "tihkek",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 22, 218, 308]},
+    {"k": "own", "crop": [-10, 22, 218, 308], "marks": [["arrow", 74, 318, 74, 196], ["arrow", 122, 318, 122, 36]]},
+    {"k": "own", "crop": [-10, 22, 218, 308], "marks": [["path", "M151 28h26a14 14 0 0 1 14 14v269a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-269a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the taller tower.",
+  "steps": [
+   "Ali has blue. Mariam has red.",
+   "Go up. Which one reaches higher?",
+   "So Ali's tower is taller."
+  ],
+  "why": "The taller tower reaches higher.",
+  "say": [
+   "Ali's tower is blue.",
+   "Mariam's tower is red.",
+   "Ali's tower is taller."
+  ],
+  "answer": "Ali's tower is taller than Mariam's tower.",
+  "pic": {
+   "fp": "1yyg7a6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 22, 350, 268]},
+    {"k": "own", "crop": [-4, 22, 350, 268], "marks": [["arrow", 105, 278, 105, 36], ["arrow", 238, 278, 238, 156]]},
+    {"k": "own", "crop": [-4, 22, 350, 268], "marks": [["path", "M125 28h26a14 14 0 0 1 14 14v229a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-229a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: if one tower is taller.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Put a book on top. Is it flat?",
+   "So the towers are the same height."
+  ],
+  "why": "The tops are in line, so no tower reaches higher.",
+  "say": [
+   "The book is flat.",
+   "The tops are in line.",
+   "They are the same height."
+  ],
+  "answer": "Both towers are the same height.",
+  "pic": {
+   "fp": "1y6iwvn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 4, 218, 204]},
+    {"k": "own", "crop": [-10, 4, 218, 204], "marks": [["paint", "M0 20h196v13.5h-196Z", "y", 1]]},
+    {"k": "own", "crop": [-10, 4, 218, 204], "marks": [["paint", "M0 20h196v13.5h-196Z", "y", 1], ["arrow", 74, 198, 74, 38, "b"], ["arrow", 122, 198, 122, 38, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a tower that is taller than mine.",
+  "steps": [
+   "Look. My tower has 3 cubes.",
+   "Put cubes next to it. Go higher.",
+   "So here is 1 way. It is taller."
+  ],
+  "why": "A taller tower goes up past the top of mine.",
+  "say": [
+   "Start on the table.",
+   "Go past my top.",
+   "This tower is taller."
+  ],
+  "answer": "A tower of 5 cubes is taller than a tower of 3.",
+  "pic": {
+   "fp": "5n3zbe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["t", 32, 234, "1", "k", 26], ["t", 32, 194, "2", "k", 26], ["t", 32, 154, "3", "k", 26]]},
+    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["line", 8, 128, 206, 128, "o"], ["paint", "M151 128h16v6h-16Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["arrow", 192, 248, 192, 64]]},
+    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["paint", "M151 48h16v6h-16Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["paint", "M139 94h40v40h-40Z", "b", 1], ["paint", "M139 54h40v40h-40Z", "b", 1]]}
+   ]
+  },
+  "note": "Any tower of 4 or more cubes is right."
+ },
+ "youdo-0": {
+  "goal": "We find: the tall tree.",
+  "steps": [
+   "Look at the 2 trees.",
+   "Go up. Which one reaches high?",
+   "So the big tree is tall. Circle it."
+  ],
+  "why": "A tall thing reaches up high.",
+  "say": [
+   "Start on the ground.",
+   "This tree reaches up high.",
+   "It is tall."
+  ],
+  "answer": "The big tree on the left is tall.",
+  "pic": {
+   "fp": "10ddq8r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 18, 398, 274]},
+    {"k": "own", "crop": [-6, 18, 398, 274], "marks": [["arrow", 208, 280, 208, 34], ["arrow", 276, 280, 276, 174]]},
+    {"k": "own", "crop": [-6, 18, 398, 274], "marks": [["path", "M26 26h158a14 14 0 0 1 14 14v234a14 14 0 0 1 -14 14h-158a14 14 0 0 1 -14 -14v-234a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 towers that are the same height.",
+  "steps": [
+   "Look at the 3 towers.",
+   "Look across the tops. Which 2 match?",
+   "So red and yellow match. Circle them."
+  ],
+  "why": "The same height means the tops are in line.",
+  "say": [
+   "Red and yellow are in line.",
+   "Blue is too short."
+  ],
+  "answer": "The red tower and the yellow tower are the same height.",
+  "pic": {
+   "fp": "2lrlxi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 20, 306, 228]},
+    {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["line", 0, 32, 288, 32, "o"]]},
+    {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"], ["path", "M243 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the tall tower and the short tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Go up. Which one reaches high?",
+   "So green is tall. Yellow is short."
+  ],
+  "why": "Tall reaches up high. Short does not.",
+  "say": [
+   "Green reaches up high.",
+   "Yellow stops first.",
+   "Green is tall. Yellow is short."
+  ],
+  "answer": "The green tower is tall. The yellow tower is short.",
+  "pic": {
+   "fp": "jresfr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 20, 238, 254]},
+    {"k": "own", "crop": [-10, 20, 238, 254], "marks": [["arrow", 80, 238, 80, 36], ["arrow", 140, 238, 140, 196]]},
+    {"k": "own", "crop": [-10, 20, 238, 254], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"], ["path", "M171 188h26a14 14 0 0 1 14 14v29a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-29a14 14 0 0 1 14 -14Z", "b"], ["t", 32, 260, "tall", "b", 28], ["t", 184, 260, "short", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the short bottle.",
+  "steps": [
+   "Look at the 2 bottles.",
+   "Go up. Which one stops first?",
+   "So the blue bottle is short. Circle it."
+  ],
+  "why": "A short thing does not reach up high.",
+  "say": [
+   "Green reaches up high.",
+   "Blue stops first.",
+   "The blue bottle is short."
+  ],
+  "answer": "The blue bottle on the left is short.",
+  "pic": {
+   "fp": "3yyygb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 18, 224, 256]},
+    {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["arrow", 76, 260, 76, 146], ["arrow", 138, 260, 138, 28]]},
+    {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["path", "M22 140h24a14 14 0 0 1 14 14v101a14 14 0 0 1 -14 14h-24a14 14 0 0 1 -14 -14v-101a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a taller tower.",
+  "steps": [
+   "Look at the top of this tower.",
+   "Start on the ground. Draw higher.",
+   "So here is 1 way. It is taller."
+  ],
+  "why": "A taller tower goes up past the top of this one.",
+  "say": [
+   "Start on the ground.",
+   "Go past the top.",
+   "My tower is taller."
+  ],
+  "answer": "The tower that is drawn is taller than the purple tower.",
+  "pic": {
+   "fp": "305oix",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["line", 8, 168, 206, 168, "o"]]},
+    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["line", 8, 168, 206, 168, "o"], ["paint", "M151 168h16v6h-16Z", "b", 1], ["paint", "M139 254h40v40h-40Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["arrow", 192, 288, 192, 104]]},
+    {"k": "own", "crop": [-10, 24, 236, 276], "marks": [["paint", "M151 88h16v6h-16Z", "b", 1], ["paint", "M139 254h40v40h-40Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["paint", "M139 94h40v40h-40Z", "b", 1]]}
+   ]
+  },
+  "note": "Any tower that starts on the ground and reaches higher than the purple tower is right."
+ }
+}

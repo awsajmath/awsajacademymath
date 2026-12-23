@@ -1,18 +1,397 @@
 {
  "warm-1": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is on the right. Circle it."
+   "Trace each shape. Which has 4 sides?",
+   "So the square has 4 sides. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 straight sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "1, 2, 3, 4 sides.",
+   "All the same.",
+   "It is a square."
   ],
-  "answer": "I circle the square on the right."
+  "answer": "The square is on the right. It has 4 sides.",
+  "pic": {
+   "fp": "1k1pd5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 538, 130]},
+    {"k": "own", "crop": [-8, -8, 538, 130], "marks": [["oval", 68.5, 18, 78, 78, "g"], ["path", "M294.9 22L254.9 92.5L334.9 92.5Z", "g"], ["path", "M440.9 25h64v64h-64Z", "g"]]},
+    {"k": "own", "crop": [-8, -8, 538, 130], "marks": [["path", "M440.9 25h64v64h-64Z", "g"], ["t", 473, 37, "1", "k", 22], ["t", 493, 57, "2", "k", 22], ["t", 473, 77, "3", "k", 22], ["t", 453, 57, "4", "k", 22], ["path", "M434 4h78a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each one. Count. How many?",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "1ceni1n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 105.4, "3", "k", 32], ["t", 105.4, 105.4, "?", "k", 32]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 105.4, "3", "k", 32], ["t", 105.4, 105.4, "4", "b", 40]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the cat in the box.",
+  "steps": [
+   "Look at the 2 cats.",
+   "Look at each box. Which cat is inside?",
+   "So this cat is in the box. Circle it."
+  ],
+  "why": "In means inside. The box is all around the cat.",
+  "say": [
+   "In means inside.",
+   "The cat is in the box."
+  ],
+  "answer": "The cat on the right is in the box.",
+  "pic": {
+   "fp": "1xmhhyi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 432, 182]},
+    {"k": "own", "crop": [-8, -8, 432, 182], "marks": [["path", "M28 80h74a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"], ["path", "M282 64h74a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 432, 182], "marks": [["path", "M231 -3h174a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the full bottle.",
+  "steps": [
+   "Look at the 2 bottles.",
+   "Look at the top. Which has water there?",
+   "So this bottle is full. Circle it."
+  ],
+  "why": "Full means the water is up to the top.",
+  "say": [
+   "The water is at the top.",
+   "This bottle is full."
+  ],
+  "answer": "The bottle on the left is full.",
+  "pic": {
+   "fp": "9fk5o0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 298, 156]},
+    {"k": "own", "crop": [-8, -8, 298, 156], "marks": [["oval", 10, 31, 92, 28], ["oval", 176, 31, 92, 28]]},
+    {"k": "own", "crop": [-8, -8, 298, 156], "marks": [["path", "M25 -4h62a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the night sky.",
+  "steps": [
+   "Look at the 2 skies.",
+   "Point to the sun and moon. Which is night?",
+   "So the dark sky is night. Circle it."
+  ],
+  "why": "At night it is dark and we see the moon.",
+  "say": [
+   "The sun is for day.",
+   "The moon is for night."
+  ],
+  "answer": "The dark sky with the moon is the night sky.",
+  "pic": {
+   "fp": "np7g6q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 529, 162]},
+    {"k": "own", "crop": [-8, -8, 529, 162], "marks": [["oval", 100.69999999999999, 25, 96, 96], ["oval", 384, 33, 82, 80]]},
+    {"k": "own", "crop": [-8, -8, 529, 162], "marks": [["path", "M348 -3h155a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-155a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the child who is awake.",
+  "steps": [
+   "Look at the 2 children.",
+   "Look at the eyes. Which are open?",
+   "So this child is awake. Circle the picture."
+  ],
+  "why": "Awake means not sleeping. The eyes are open.",
+  "say": [
+   "The eyes are open.",
+   "This child is awake."
+  ],
+  "answer": "The child sitting up is awake.",
+  "pic": {
+   "fp": "1vfp8i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 572, 186]},
+    {"k": "own", "crop": [-8, -8, 572, 186], "marks": [["oval", 104.5, 56.3, 42, 42], ["oval", 441.6, 28, 46, 46]]},
+    {"k": "own", "crop": [-8, -8, 572, 186], "marks": [["path", "M371 -3h174a14 14 0 0 1 14 14v148a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-148a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what I do in the morning.",
+  "steps": [
+   "Look at the picture.",
+   "Point to the sun. It is morning.",
+   "Point to the child. Asleep or awake?",
+   "So in the morning, I wake up."
+  ],
+  "why": "Morning is the start of the day. The sun comes up.",
+  "say": [
+   "The sun is up.",
+   "In the morning, I wake up."
+  ],
+  "answer": "In the morning, I wake up.",
+  "pic": {
+   "fp": "8eytb2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 268, 229]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 185.4, 6.799999999999997, 66, 66]]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 185.4, 6.799999999999997, 66, 66], ["path", "M88 64h64a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 185.4, 6.799999999999997, 66, 66], ["path", "M88 64h64a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what I do at night.",
+  "steps": [
+   "Look at the picture.",
+   "Point to the moon. It is night.",
+   "Point to the child. Asleep or awake?",
+   "So at night, I go to sleep."
+  ],
+  "why": "We sleep at night, when it is dark.",
+  "say": [
+   "I see the moon.",
+   "At night, I go to sleep."
+  ],
+  "answer": "At night, I go to sleep.",
+  "pic": {
+   "fp": "fmivoo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 268, 229]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62]]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62], ["path", "M62 97h110a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62], ["path", "M62 97h110a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what is day and what is night.",
+  "steps": [
+   "Look at the 6 cards.",
+   "Touch the school. Day or night?",
+   "School is day. Now do the other cards.",
+   "So 3 cards are day. 3 are night."
+  ],
+  "why": "Day is light and night is dark.",
+  "say": [
+   "School, breakfast, play: day.",
+   "Pajamas, sleep, story: night."
+  ],
+  "answer": "Day: school, breakfast, playing. Night: pajamas, sleeping, a bedtime story.",
+  "pic": {
+   "fp": "1x1vqp9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.8, -8.8, 791.8, 358.8]},
+    {"k": "own", "crop": [-7.8, -8.8, 791.8, 358.8], "marks": [["path", "M13 -2h94a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-7.8, -8.8, 791.8, 358.8], "marks": [["fill", -5.5, -4, 125, 120, "w"], ["paint", "M153.2 268.5L211.2 268.5L211.2 304.5L153.2 304.5Z", "o"], ["paint", "M149.5 268.5L182.2 251.1L214.9 268.5Z", "r", 1], ["paint", "M176.4 284.7L188.0 284.7L188.0 304.5L176.4 304.5Z", "o"], ["paint", "M159.0 275.0L168.3 275.0L168.3 283.6L159.0 283.6Z", "n"], ["paint", "M196.1 275.0L205.4 275.0L205.4 283.6L196.1 283.6Z", "n"], ["path", "M182.2 251.1L182.2 240.6", "k"], ["paint", "M182.2 240.6L191.5 240.6L191.5 246.4L182.2 246.4Z", "r", 1]]},
+    {"k": "own", "crop": [-7.8, -8.8, 791.8, 358.8], "marks": [["fill", -5.5, -4, 125, 120, "w"], ["fill", 131.5, -4, 125, 120, "w"], ["fill", 263.5, -4, 125, 106, "w"], ["fill", 395.5, -4, 125, 106, "w"], ["fill", 527.5, -4, 125, 106, "w"], ["fill", 659.5, -4, 125, 106, "w"], ["paint", "M153.2 268.5L211.2 268.5L211.2 304.5L153.2 304.5Z", "o"], ["paint", "M149.5 268.5L182.2 251.1L214.9 268.5Z", "r", 1], ["paint", "M176.4 284.7L188.0 284.7L188.0 304.5L176.4 304.5Z", "o"], ["paint", "M159.0 275.0L168.3 275.0L168.3 283.6L159.0 283.6Z", "n"], ["paint", "M196.1 275.0L205.4 275.0L205.4 283.6L196.1 283.6Z", "n"], ["path", "M182.2 251.1L182.2 240.6", "k"], ["paint", "M182.2 240.6L191.5 240.6L191.5 246.4L182.2 246.4Z", "r", 1], ["paint", "M434.8 249.7L469.6 249.7L480.1 262.4L473.1 269.4L467.3 263.6L467.3 276.9L437.1 276.9L437.1 263.6L431.3 269.4L424.3 262.4Z", "b"], ["paint", "M437.1 278.7L467.3 278.7L468.4 303.1L454.5 303.1L452.2 285.6L449.9 303.1L436.0 303.1Z", "b"], ["paint", "M226.2 271.1L284.2 271.1Q284.2 297.2 255.2 297.2Q226.2 297.2 226.2 271.1Z", "o", 1], ["paint", "M233.7 269.4a4.1 4.1 0 1 0 8.1 0a4.1 4.1 0 1 0 -8.1 0Z", "y"], ["paint", "M244.2 269.4a4.1 4.1 0 1 0 8.1 0a4.1 4.1 0 1 0 -8.1 0Z", "y"], ["paint", "M254.6 269.4a4.1 4.1 0 1 0 8.1 0a4.1 4.1 0 1 0 -8.1 0Z", "y"], ["paint", "M265.1 269.4a4.1 4.1 0 1 0 8.1 0a4.1 4.1 0 1 0 -8.1 0Z", "y"], ["paint", "M270.9 248.0L274.7 249.4L266.8 271.2L262.9 269.8Z", "n"], ["paint", "M496.2 250.8L502.0 250.8L502.0 287.1L496.2 287.1Z", "o"], ["paint", "M548.4 261.0L554.2 261.0L554.2 287.1L548.4 287.1Z", "o"], ["paint", "M499.1 269.7L551.3 269.7L551.3 281.3L499.1 281.3Z", "y"], ["paint", "M504.3 266.8a5.8 5.8 0 1 0 11.6 0a5.8 5.8 0 1 0 -11.6 0Z", "o"], ["paint", "M513.6 264.5L549.6 264.5L549.6 273.2L513.6 273.2Z", "b"], ["paint", "M304.4 291.4L307.9 274.9Q316.6 271.4 325.3 274.9L328.8 291.4Z", "b", 1], ["paint", "M308.8 266.2a7.8 7.8 0 1 0 15.7 0a7.8 7.8 0 1 0 -15.7 0Z", "y"], ["paint", "M338.2 282.7a7.4 7.4 0 1 0 14.9 0a7.4 7.4 0 1 0 -14.9 0Z", "y", 1], ["paint", "M598.2 257.8Q583.7 252.0 569.2 256.6L569.2 291.4Q583.7 286.8 598.2 292.6Z", "w"], ["paint", "M598.2 257.8Q612.7 252.0 627.2 256.6L627.2 291.4Q612.7 286.8 598.2 292.6Z", "w"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: what is first and what is then.",
+  "steps": [
+   "Look at the 2 cards.",
+   "Wake up. Go to school. Which is first?",
+   "So first I wake up, then school."
+  ],
+  "why": "We wake up before we go to school.",
+  "say": [
+   "First I wake up.",
+   "Then I go to school."
+  ],
+  "answer": "First I wake up, then I go to school.",
+  "pic": {
+   "fp": "eoe0xd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 474, 200], "marks": [["fill", 40, 146, 90, 46, "w"], ["fill", 330, 146, 90, 46, "w"], ["fill", 190, 70, 82, 50, "w"]]},
+    {"k": "own", "crop": [-8, -8, 474, 200], "marks": [["fill", 40, 146, 90, 46, "w"], ["fill", 330, 146, 90, 46, "w"], ["fill", 190, 70, 82, 50, "w"], ["t", 85, 166, "?", "k", 30], ["t", 373, 166, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 474, 200], "marks": [["fill", 40, 146, 90, 46, "w"], ["fill", 330, 146, 90, 46, "w"], ["t", 85, 166, "first", "b", 42], ["t", 373, 166, "then", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many sleeps until the party.",
+  "steps": [
+   "Look. 1 cube is 1 sleep.",
+   "Touch each cube. Count. How many sleeps?",
+   "So there are 3 sleeps until the party."
+  ],
+  "why": "Each sleep is 1 night. Take away 1 cube each morning.",
+  "say": [
+   "1, 2, 3.",
+   "3 sleeps until the party."
+  ],
+  "answer": "There are 3 sleeps until the party.",
+  "pic": {
+   "fp": "1dk6t3d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["fill", 300, 92, 120, 40, "w"]]},
+    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["fill", 300, 92, 120, 40, "w"], ["t", 361, 109, "?", "k", 30], ["t", 41, 64, "1", "k", 38], ["t", 127, 64, "2", "k", 38], ["t", 213, 64, "?", "k", 38]]},
+    {"k": "own", "crop": [-8, -8, 434, 144], "marks": [["t", 41, 64, "1", "k", 38], ["t", 127, 64, "2", "k", 38], ["t", 213, 64, "3", "b", 46]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: what we do at night.",
+  "steps": [
+   "Look: a school and pajamas.",
+   "Touch each one. Which is for night?",
+   "So pajamas are for night. Circle them."
+  ],
+  "why": "We put on pajamas at night to go to bed.",
+  "say": [
+   "School is for day.",
+   "Pajamas are for night."
+  ],
+  "answer": "We put on pajamas at night.",
+  "pic": {
+   "fp": "kifjk8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 532, 169]},
+    {"k": "own", "crop": [-8, -8, 532, 169], "marks": [["path", "M73 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"], ["path", "M351 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 532, 169], "marks": [["path", "M351 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what we do in the day.",
+  "steps": [
+   "Look: a bed and breakfast.",
+   "Touch each one. Which is for day?",
+   "So breakfast is for day. Circle it."
+  ],
+  "why": "Breakfast is the first meal in the morning.",
+  "say": [
+   "Sleep is for night.",
+   "Breakfast is for day."
+  ],
+  "answer": "We eat breakfast in the day.",
+  "pic": {
+   "fp": "bkf88y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 532, 169]},
+    {"k": "own", "crop": [-8, -8, 532, 169], "marks": [["path", "M73 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"], ["path", "M351 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 532, 169], "marks": [["path", "M351 -3h154a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: what is day and what is night.",
+  "steps": [
+   "Look at the bed. Day or night?",
+   "Bed is night. Draw a line.",
+   "Look at the school. Day or night?",
+   "So school is day. Draw a line."
+  ],
+  "why": "We sleep when it is dark. We go to school when it is light.",
+  "say": [
+   "The bed goes to the moon.",
+   "The school goes to the sun."
+  ],
+  "answer": "The bed goes with night. The school goes with day.",
+  "pic": {
+   "fp": "b0obce",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 352, 254], "marks": [["path", "M12 -2h102a14 14 0 0 1 14 14v87a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-87a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 352, 254], "marks": [["line", 146, 55.5, 218, 182.5, "b"]]},
+    {"k": "own", "crop": [-8, -8, 352, 254], "marks": [["line", 146, 55.5, 218, 182.5, "b"], ["path", "M12 125h102a14 14 0 0 1 14 14v87a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-87a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 352, 254], "marks": [["line", 146, 55.5, 218, 182.5, "b"], ["line", 146, 182.5, 218, 55.5, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: what we do at night.",
+  "steps": [
+   "Look at the 4 pictures.",
+   "Touch each one. Day or night?",
+   "So pajamas and sleep are night. Circle them."
+  ],
+  "why": "Night is dark. We put on pajamas and sleep.",
+  "say": [
+   "Pajamas and sleep: night.",
+   "School and breakfast: day."
+  ],
+  "answer": "We put on pajamas and sleep at night.",
+  "pic": {
+   "fp": "kifjk8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 994, 161]},
+    {"k": "own", "crop": [-8, -8, 994, 161], "marks": [["path", "M71.0 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M321.4 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M571.8 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"], ["path", "M822.2 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 994, 161], "marks": [["path", "M71.0 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "b"], ["path", "M571.8 -3h145a14 14 0 0 1 14 14v123a14 14 0 0 1 -14 14h-145a14 14 0 0 1 -14 -14v-123a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: something you do at night.",
+  "steps": [
+   "Look at the moon. It is night.",
+   "What do you do at night?",
+   "So here is 1 way. I sleep."
+  ],
+  "why": "Night is when it is dark.",
+  "say": [
+   "It is night.",
+   "At night, I sleep."
+  ],
+  "answer": "At night, I sleep.",
+  "pic": {
+   "fp": "1yh7j2u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 336, 302], "marks": [["path", "M129 -2h70a14 14 0 0 1 14 14v49a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-49a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 336, 302], "marks": [["t", 164, 190, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 336, 302], "marks": [["paint", "M46.7 131.1L70.1 131.1L70.1 277.3L46.7 277.3Z", "o"], ["paint", "M257.3 172.0L280.7 172.0L280.7 277.3L257.3 277.3Z", "o"], ["paint", "M58.4 207.1L269.0 207.1L269.0 253.9L58.4 253.9Z", "y"], ["paint", "M79.5 195.4a23.4 23.4 0 1 0 46.8 0a23.4 23.4 0 1 0 -46.8 0Z", "o"], ["path", "M86.5 193.1q7.0 5.9 14.0 0.0M107.5 193.1q7.0 5.9 14.0 0.0", "k"], ["paint", "M116.9 186.1L262.0 186.1L262.0 221.1L116.9 221.1Z", "b"]]}
+   ]
+  },
+  "note": "Any night picture is right: sleeping, putting on pajamas, a bedtime story."
  }
 }

@@ -337,7 +337,8 @@
    "2 × 9 = 18.",
    "9 × 2 = 18."
   ],
-  "answer": "2 × 9 = 18 and 9 × 2 = 18."
+  "answer": "2 × 9 = 18 and 9 × 2 = 18.",
+  "keep": [0, {"k": "gk", "p": [["arr", 2, 9, {"s": 1}], ["eq", "9 + 9 = 18", 38]]}, 2, {"k": "gk", "p": [["arr", 2, 9, {"v": 1}], ["trk", ["2", "4", "6", "8", "10", "12", "14", "16", "18"], {"j": "+2"}]]}, {"k": "gk", "p": [["arr", 2, 9, {}], ["eq", "{b:2} × {b:9} = {b:18}", 38], ["eq", "{b:9} × {b:2} = {b:18}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: which matches the array?",
@@ -401,8 +402,8 @@
    "We know: 3 rows of 4 cakes. Saad eats 2.",
    "First find all the cakes: 3 × 4.",
    "Count in 4s, 3 times: 4, 8, 12.",
-   "Saad eats 2. Take away: 12 − 2 = 10.",
-   "So 10 cakes are left."
+   "Saad eats 2. Take away: 12 − 2.",
+   "So 10 cakes are left. 12 − 2 = 10."
   ],
   "why": "3 rows of 4 is 12 cakes, and 12 − 2 = 10.",
   "say": [
@@ -411,7 +412,8 @@
    "12 − 2 = 10.",
    "10 cakes are left."
   ],
-  "answer": "10 cakes are left."
+  "answer": "10 cakes are left.",
+  "keep": [0, 2, {"k": "gk", "p": [["arr", 3, 4, {"lab": 1}], ["eq", "3 × 4 = 12", 38]]}, {"k": "gk", "p": [["arr", 3, 4, {"x": 2}], ["eq", "12 − 2 = [?]", 38]]}, {"k": "gk", "p": [["arr", 3, 4, {"x": 2}], ["eq", "12 − 2 = {b:10}", 38]]}]
  },
  "youdo-7": {
   "goal": "We decide: can you see 5 × 4 and 4 × 5 in this array?",

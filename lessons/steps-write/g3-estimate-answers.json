@@ -217,7 +217,8 @@
    "Then add or subtract.",
    "Circle a, b and d."
   ],
-  "answer": "a), b) and d) have an answer of about 600."
+  "answer": "a), b) and d) have an answer of about 600.",
+  "keep": [{"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], "b) 806 − 198", "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "300 + 300 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", ["b) 806 − 198", "now"], "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "800 − 200 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", ["c) 452 + 251", "now"], "d) 950 − 412"], {"per": 2}], ["eq", "500 + 300 = {b:800}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", "c) 452 + 251", ["d) 950 − 412", "now"]], {"per": 2}], ["eq", "1,000 − 400 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], ["b) 806 − 198", "now"], ["c) 452 + 251", "dim"], ["d) 950 − 412", "now"]], {"per": 2}], ["tbl", [["a)", "b)", "c)", "d)"], ["600", "600", "800", "600"]], {"hl": [[1, 0], [1, 1], [1, 3]]}]]}]
  },
  "exit-0": {
   "goal": "We find: an estimate of 607 + 395.",
@@ -253,7 +254,7 @@
   ],
   "answer": "Yes. 1,002 is close to 1,000.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
-  "keep": [-1, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]]}, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], ["No", "dim"]]]]}]
+  "keep": [-1, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]]}, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, [{"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}]]
  },
  "youdo-1": {
   "goal": "We find: 682 rounded to the nearest 100.",
@@ -309,7 +310,7 @@
   "steps": [
    "615 + 287: 600 + 300 = 900. True.",
    "3,812 − 1,490: 4,000 − 1,000 = 3,000, not 1,000. False.",
-   "So circle True, then False."
+   "So the first line is True and the second line is False."
   ],
   "why": "615 + 287 is about 900, but 3,812 − 1,490 is about 3,000 (or 2,300 to the nearest 100), not 1,000.",
   "say": [
@@ -317,7 +318,8 @@
    "The first is True.",
    "The second is False."
   ],
-  "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000."
+  "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000.",
+  "keep": [{"k": "gk", "p": [["eq", "615 + 287", 36], ["eq", "600 + 300 = {b:900}", 36], ["t", "about 900", "k", 24]]}, {"k": "gk", "p": [["eq", "3,812 − 1,490", 36], ["eq", "4,000 − 1,000 = {b:3,000}", 36], ["t", "not about 1,000", "k", 24]]}, {"k": "gk", "p": [["tbl", [["", "True or False?"], ["615 + 287 is about 900", "True"], ["3,812 − 1,490 is about 1,000", "False"]], {"hl": [[1, 1], [2, 1]]}], ["row", ["t", "600 + 300 = 900", "k", 24], ["t", "4,000 − 1,000 = 3,000", "k", 24], {"gap": 40}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why is Saad wrong about 2,568 + 1,745?",
@@ -413,6 +415,7 @@
    "3 is more than 2.",
    "3 fourths is bigger."
   ],
-  "answer": "3 fourths is bigger."
+  "answer": "3 fourths is bigger.",
+  "keep": [0, 1, {"k": "gk", "p": [["fr", [[3, 4, "3 fourths"], [2, 4, "2 fourths", "g"]]], ["opt", ["3 fourths", "2 fourths"], {}]]}]
  }
 }

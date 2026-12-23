@@ -101,7 +101,7 @@
    "An obtuse angle is greater than a right angle.",
    "An acute angle is less than a right angle.",
    "The right angle is always in the middle.",
-   "So yes, every obtuse angle is greater than every acute angle."
+   "So circle Yes. Obtuse is greater than a right angle. Acute is less."
   ],
   "why": "Acute is always below a right angle. Obtuse is always above it.",
   "say": [
@@ -109,7 +109,8 @@
    "Acute is less.",
    "The right angle is between them."
   ],
-  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle."
+  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}, 1, 2, 3, {"k": "gk", "p": [["row", ["ang", 45, {"r": 1, "lab": "acute: less"}], ["ang", 90, {"r": 1, "lab": "right angle"}], ["ang", 130, {"r": 1, "lab": "obtuse: greater"}], {"gap": 40}], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-2": {
   "goal": "We find: the angle that is a quarter turn.",

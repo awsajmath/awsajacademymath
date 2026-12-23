@@ -394,7 +394,8 @@
     ["So write the 2 areas. Then circle True or False.", [{"k": "own", "marks": [["t", 61, 74, "?", "r", 30], ["t", 264, 108, "?", "r", 30]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   },
-  "fill": ["12", "12"]
+  "fill": ["12", "12"],
+  "mid": {"3": ["12"]}
  },
  "wedo-2": {
   "goal": "We find: a rectangle with an area of 6 cm².",

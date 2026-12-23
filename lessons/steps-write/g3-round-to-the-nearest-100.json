@@ -368,7 +368,8 @@
    "Find the tens column.",
    "The tens digit in 384 is 8."
   ],
-  "answer": "The tens digit in 384 is 8."
+  "answer": "The tens digit in 384 is 8.",
+  "keep": [0, {"k": "gk", "p": [["tbl", [["Hundreds", "Tens", "Ones"], ["3", "8", "4"], ["3 hundreds", "8 tens", "4 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "8", "4"]], {"hl": 1}], ["eq", "tens digit: {b:8}", 36]]}]
  },
  "pre-0": {
   "goal": "We find: 270 is between 200 and which hundred?",
@@ -404,7 +405,7 @@
   "goal": "We find: 14 − 9 = ?",
   "steps": [
    "Juice is 14. Water is 9. Find the gap.",
-   "Count on from 9: 10, 11, 12, 13, 14. That is 5.",
+   "Count on from 9: 10, 11, 12, 13, 14. How many jumps?",
    "So 14 − 9 = 5. 5 more chose juice."
   ],
   "why": "9 + 5 = 14, so the gap is 5.",
@@ -413,6 +414,7 @@
    "Count on 5 to 14.",
    "5 more chose juice."
   ],
-  "answer": "5 more chose juice."
+  "answer": "5 more chose juice.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["juice", [[14, "14", "r"]]], ["water", [[9, "9", "b"], [5, "5 more", "g"]]]], {}], ["nl", 0, 20, 1, {"m": {"9": "b", "14": "r"}, "j": [[9, 14, "+5"]], "l": [0, 5, 20]}], ["eq", "14 − 9 = {b:5}", 38]]}]
  }
 }

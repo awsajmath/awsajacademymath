@@ -238,7 +238,8 @@
    "8, 16, 24, 32.",
    "Circle 32 and 64."
   ],
-  "answer": "32 and 64 divide by 8 exactly."
+  "answer": "32 and 64 divide by 8 exactly.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 48, 72, 8, {"j": [], "m": {"64": "r"}, "l": [48, 56, 72]}], ["eq", "8 × 8 = 64", 38]]}, 3, {"k": "gk", "p": [["eq", "4 × 8 = {b:32}", 38], ["eq", "8 × 8 = {b:64}", 38], ["opt", ["23", "28", "32", "64", "65"], {}]]}]
  },
  "youdo-0": {
   "goal": "We find: how many groups of 8?",

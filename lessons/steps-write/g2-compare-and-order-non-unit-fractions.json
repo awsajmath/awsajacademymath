@@ -23,7 +23,7 @@
   "steps": [
    "Same numerator (top number): 3 parts each.",
    "Fifths are bigger parts than sevenths.",
-   "3 bigger parts make more. 3/5 is greater.",
+   "Look at the 3 parts. 3 bigger parts make more.",
    "So write: 3/5 is greater because fifths are bigger parts than sevenths."
   ],
   "why": "Both have 3 parts, and fifths are bigger parts than sevenths, so 3/5 is greater.",
@@ -32,7 +32,8 @@
    "Fifths are bigger parts than sevenths.",
    "3/5 is greater than 3/7."
   ],
-  "answer": "3/5 is greater because fifths are bigger parts than sevenths."
+  "answer": "3/5 is greater because fifths are bigger parts than sevenths.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["fr", [[3, 5, "3/5"], [3, 7, "3/7", "g"]]], ["eq", "3/5 {b:>} 3/7", 34], ["t", "Fifths are bigger parts than sevenths.", "k", 24]]}]
  },
  "ido-0": {
   "goal": "We decide: < or > to compare 4/7 and 2/7.",
@@ -280,7 +281,8 @@
    "More parts is greater.",
    "5/8 and 7/8 are greater than 3/8."
   ],
-  "answer": "5/8 and 7/8 are greater than 3/8."
+  "answer": "5/8 and 7/8 are greater than 3/8.",
+  "keep": [{"k": "gk", "p": [["fr", [[3, 8, "3/8"]]]]}, 0, 1, 2, 3, {"k": "gk", "p": [["opt", [["5/8", "now"], ["1/8", "dim"], ["7/8", "now"], ["2/8", "dim"]], {"z": 30}], ["fr", [[3, 8, "3/8"], [5, 8, "5/8", "g"], [7, 8, "7/8", "g"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: the order of the fractions from smallest to greatest.",

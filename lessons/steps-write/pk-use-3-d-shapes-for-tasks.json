@@ -1,0 +1,436 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger that is up. Count.",
+   "So 3 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 fingers are up."
+  ],
+  "answer": "There are 3 fingers up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 129.0, 164.0]},
+    {"k": "own", "marks": [["t", 32, 40, "1", "k", 34], ["t", 53, 32, "2", "k", 34], ["t", 76, 42, "?", "k", 34]], "crop": [-10, -10, 129.0, 164.0]},
+    {"k": "own", "marks": [["t", 32, 40, "1", "k", 34], ["t", 53, 32, "2", "k", 34], ["t", 76, 42, "3", "b", 42]], "crop": [-10, -10, 129.0, 164.0]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find the sun. Find the moon.",
+   "So the moon picture is night. Circle it."
+  ],
+  "why": "At night the sky is dark. We see the moon.",
+  "say": [
+   "The sun is in the day.",
+   "The moon is at night."
+  ],
+  "answer": "The picture on the right, with the moon, is night.",
+  "pic": {
+   "fp": "1kd466d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 362.0, 150.0]},
+    {"k": "own", "marks": [["oval", 72, 20, 59, 59], ["oval", 250, 18, 64, 64]], "crop": [-10, -10, 362.0, 150.0]},
+    {"k": "own", "marks": [["path", "M198 -2h132a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-132a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 362.0, 150.0]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the group with more fish.",
+  "steps": [
+   "Look at the 2 groups of fish.",
+   "Put the fish in 2 rows. Match 1 to 1.",
+   "Find the fish with no partner.",
+   "So the group of 9 has more. Circle it."
+  ],
+  "why": "The group with fish left over has more.",
+  "say": [
+   "Match the fish 1 to 1.",
+   "3 fish are left over.",
+   "9 is more than 6."
+  ],
+  "answer": "The group of 9 fish has more.",
+  "pic": {
+   "fp": "qw1sum",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 422.0, 206.0]},
+    [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 3000, 624, 170], "marks": [["paint", "M26 3029L38 3040L26 3051Z", "o", 1], ["paint", "M39 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M90 3029L102 3040L90 3051Z", "o", 1], ["paint", "M103 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M154 3029L166 3040L154 3051Z", "o", 1], ["paint", "M167 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M218 3029L230 3040L218 3051Z", "o", 1], ["paint", "M231 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M282 3029L294 3040L282 3051Z", "o", 1], ["paint", "M295 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M346 3029L358 3040L346 3051Z", "o", 1], ["paint", "M359 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M26 3119L38 3130L26 3141Z", "o", 1], ["paint", "M39 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M90 3119L102 3130L90 3141Z", "o", 1], ["paint", "M103 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M154 3119L166 3130L154 3141Z", "o", 1], ["paint", "M167 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M218 3119L230 3130L218 3141Z", "o", 1], ["paint", "M231 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M282 3119L294 3130L282 3141Z", "o", 1], ["paint", "M295 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M346 3119L358 3130L346 3141Z", "o", 1], ["paint", "M359 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M410 3119L422 3130L410 3141Z", "o", 1], ["paint", "M423 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M474 3119L486 3130L474 3141Z", "o", 1], ["paint", "M487 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M538 3119L550 3130L538 3141Z", "o", 1], ["paint", "M551 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["line", 51, 3055, 51, 3113, "k"], ["line", 115, 3055, 115, 3113, "k"], ["line", 179, 3055, 179, 3113, "k"], ["line", 243, 3055, 243, 3113, "k"], ["line", 307, 3055, 307, 3113, "k"], ["line", 371, 3055, 371, 3113, "k"]]}],
+    [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 3000, 624, 170], "marks": [["paint", "M26 3029L38 3040L26 3051Z", "o", 1], ["paint", "M39 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M90 3029L102 3040L90 3051Z", "o", 1], ["paint", "M103 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M154 3029L166 3040L154 3051Z", "o", 1], ["paint", "M167 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M218 3029L230 3040L218 3051Z", "o", 1], ["paint", "M231 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M282 3029L294 3040L282 3051Z", "o", 1], ["paint", "M295 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M346 3029L358 3040L346 3051Z", "o", 1], ["paint", "M359 3040a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M26 3119L38 3130L26 3141Z", "o", 1], ["paint", "M39 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M90 3119L102 3130L90 3141Z", "o", 1], ["paint", "M103 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M154 3119L166 3130L154 3141Z", "o", 1], ["paint", "M167 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M218 3119L230 3130L218 3141Z", "o", 1], ["paint", "M231 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M282 3119L294 3130L282 3141Z", "o", 1], ["paint", "M295 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M346 3119L358 3130L346 3141Z", "o", 1], ["paint", "M359 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M410 3119L422 3130L410 3141Z", "o", 1], ["paint", "M423 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M474 3119L486 3130L474 3141Z", "o", 1], ["paint", "M487 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["paint", "M538 3119L550 3130L538 3141Z", "o", 1], ["paint", "M551 3130a17 11 0 1 0 34 0a17 11 0 1 0 -34 0Z", "o", 1], ["line", 51, 3055, 51, 3113, "k"], ["line", 115, 3055, 115, 3113, "k"], ["line", 179, 3055, 179, 3113, "k"], ["line", 243, 3055, 243, 3113, "k"], ["line", 307, 3055, 307, 3113, "k"], ["line", 371, 3055, 371, 3113, "k"], ["path", "M410 3104h180a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-180a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}],
+    {"k": "own", "marks": [["path", "M227 -3h164a14 14 0 0 1 14 14v164a14 14 0 0 1 -14 14h-164a14 14 0 0 1 -14 -14v-164a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 422.0, 206.0]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Point to each shape. Which is like a can?",
+   "So this is the cylinder. Circle it."
+  ],
+  "why": "A cylinder has 2 flat circles and a curved side, like a can.",
+  "say": [
+   "A can is a cylinder.",
+   "It has a curved side."
+  ],
+  "answer": "The shape in the middle is the cylinder.",
+  "pic": {
+   "fp": "1d1zdza",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 358.0, 118.0]},
+    {"k": "own", "marks": [["path", "M22 6h54a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M151 6h36a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M260 6h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 358.0, 118.0]},
+    {"k": "own", "marks": [["path", "M151 6h36a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 358.0, 118.0]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the cone.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Touch the top of each. Which has a point?",
+   "So the cone has a point. Circle it."
+  ],
+  "why": "A cone has a point on top and a round flat bottom.",
+  "say": [
+   "A cone has a point.",
+   "This one is the cone."
+  ],
+  "answer": "The cone is the shape in the middle.",
+  "pic": {
+   "fp": "fsmc0k",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 396.0, 128.0]},
+    {"k": "own", "marks": [["dot", 62, 13, "y"], ["dot", 188, 14, "y"], ["dot", 322, 14, "y"]], "crop": [-10, -10, 396.0, 128.0]},
+    {"k": "own", "marks": [["path", "M161 7h54a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 396.0, 128.0]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape with only flat faces.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Find a curved part. Which has one?",
+   "The can is curved. Look at the box.",
+   "So the box is all flat. Circle it."
+  ],
+  "why": "A flat face does not bend. The box has no curved part.",
+  "say": [
+   "The can has a curved side.",
+   "The box is all flat."
+  ],
+  "answer": "The cuboid (the box shape) has only flat faces.",
+  "pic": {
+   "fp": "1gglux4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 298.0, 128.0]},
+    {"k": "own", "marks": [["paint", "M31.8 23.0L31.8 85.2A27.3 9.3 0 0 0 86.4 85.2L86.4 23.0A27.3 9.3 0 0 1 31.8 23.0Z", "y"]], "crop": [-10, -10, 298.0, 128.0]},
+    {"k": "own", "marks": [["paint", "M31.8 23.0L31.8 85.2A27.3 9.3 0 0 0 86.4 85.2L86.4 23.0A27.3 9.3 0 0 1 31.8 23.0Z", "y"], ["path", "M182 16h74a14 14 0 0 1 14 14v47a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-47a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 298.0, 128.0]},
+    {"k": "own", "marks": [["path", "M182 16h74a14 14 0 0 1 14 14v47a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-47a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 298.0, 128.0]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: what is the same about the 3 shapes.",
+  "steps": [
+   "Look at the ball, the cone and the can.",
+   "Touch each one. Find the curved part.",
+   "Push each one. Does it roll?",
+   "So all 3 shapes have curved surfaces."
+  ],
+  "why": "A curved surface bends round, so the shape can roll.",
+  "say": [
+   "Each one has a curved part.",
+   "They can all roll."
+  ],
+  "answer": "All these shapes have curved surfaces.",
+  "pic": {
+   "fp": "k9xd3s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["paint", "M16.299999999999997 104a87.7 87.7 0 1 0 175.4 0a87.7 87.7 0 1 0 -175.4 0Z", "y", 0], ["paint", "M364 16.4L289.3 167.6A74.7 23.9 0 0 0 438.7 167.6Z", "y"], ["paint", "M564.2 36.0L564.2 172.0A59.8 20.3 0 0 0 683.7 172.0L683.7 36.0A59.8 20.3 0 0 1 564.2 36.0Z", "y"]], "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["paint", "M16.299999999999997 104a87.7 87.7 0 1 0 175.4 0a87.7 87.7 0 1 0 -175.4 0Z", "y", 0], ["paint", "M364 16.4L289.3 167.6A74.7 23.9 0 0 0 438.7 167.6Z", "y"], ["paint", "M564.2 36.0L564.2 172.0A59.8 20.3 0 0 0 683.7 172.0L683.7 36.0A59.8 20.3 0 0 1 564.2 36.0Z", "y"], ["arrow", 60, 205, 150, 205, "o"], ["arrow", 320, 205, 410, 205, "o"], ["arrow", 580, 205, 670, 205, "o"]], "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["path", "M16.3 104a87.7 87.7 0 1 0 175.4 0a87.7 87.7 0 1 0 -175.4 0Z", "b"], ["path", "M289.3 167.6A74.7 23.9 0 0 0 438.7 167.6", "b"], ["path", "M564.2 172A59.8 20.3 0 0 0 683.7 172", "b"], ["path", "M23 9h162a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "b"], ["path", "M296 9h136a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-136a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "b"], ["path", "M571 9h106a14 14 0 0 1 14 14v163a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-163a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 748.0, 228.0]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: what is the same about the 3 shapes.",
+  "steps": [
+   "Look at the cube, the box and the pyramid.",
+   "Touch each face. Is it flat?",
+   "Look for a curved part. Is there one?",
+   "So all 3 shapes have flat faces."
+  ],
+  "why": "Every face is flat and nothing is curved, so they do not roll.",
+  "say": [
+   "Every face is flat.",
+   "No part is curved."
+  ],
+  "answer": "All these shapes have flat faces.",
+  "pic": {
+   "fp": "k9xd3s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["paint", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "y"], ["paint", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "y"], ["paint", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "y"], ["paint", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "y"]], "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["path", "M27 9h154a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "y"], ["path", "M283 36h162a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M543 18h162a14 14 0 0 1 14 14v143a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-143a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 748.0, 228.0]},
+    {"k": "own", "marks": [["path", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "b"], ["path", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "b"], ["path", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "b"], ["path", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "b"], ["path", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "b"], ["path", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "b"], ["path", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "b"], ["path", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "b"]], "crop": [-10, -10, 748.0, 228.0]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the shape that rolls down the ramp.",
+  "steps": [
+   "Look at the 2 shapes on the ramp.",
+   "Find the curved shape. Find the flat one.",
+   "So the ball rolls down. Circle it."
+  ],
+  "why": "A curved surface rolls. Flat faces stay or slide.",
+  "say": [
+   "The ball is curved.",
+   "The ball rolls.",
+   "The cube stays."
+  ],
+  "answer": "The sphere rolls down the ramp. The cube stays or slides.",
+  "pic": {
+   "fp": "1hc95e8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 580.0, 320.0]},
+    {"k": "own", "marks": [["path", "M33 25h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "y"], ["path", "M155 80h66a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 580.0, 320.0]},
+    {"k": "own", "marks": [["path", "M33 25h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"], ["path", "M112 60Q276.0 -10 440 262M440.1 251.0L440 262L430.2 256.9", "b"]], "crop": [-10, -10, 580.0, 320.0]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: if the ball can stack.",
+  "steps": [
+   "Look at the tower and the ball.",
+   "Look at the ball. Is it round all over?",
+   "Put the ball on top. Does it stay?",
+   "So no. The ball rolls off."
+  ],
+  "why": "A ball is curved all over, so it rolls off. It cannot stack.",
+  "say": [
+   "The ball is round all over.",
+   "It rolls off.",
+   "It cannot stack."
+  ],
+  "answer": "No. The sphere rolls off because it has a curved surface.",
+  "pic": {
+   "fp": "7g4xu5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -70, 392, 342]},
+    {"k": "own", "crop": [-6, -70, 392, 342], "marks": [["path", "M279 147h86a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-86a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -70, 392, 342], "marks": [["paint", "M82 14a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M96.0 3.0a7.0 5.0 0 1 0 14.0 0a7.0 5.0 0 1 0 -14.0 0Z", "w"], ["t", 170, -20, "?", "k", 40]]},
+    {"k": "own", "crop": [-6, -70, 392, 342], "marks": [["paint", "M82 14a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M96.0 3.0a7.0 5.0 0 1 0 14.0 0a7.0 5.0 0 1 0 -14.0 0Z", "w"], ["path", "M140 -10Q168.0 -50 196 40M198.7 29.3L196 40L187.7 32.8", "b"], ["t", 270, -30, "No", "b", 40]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the best shape for the bottom.",
+  "steps": [
+   "Look at the 4 shapes.",
+   "Touch the top of each. Is it flat?",
+   "Which one is wide and flat to sit on?",
+   "So the box is best. Circle it."
+  ],
+  "why": "The box has a flat top and a flat bottom, so it does not roll.",
+  "say": [
+   "It has a flat top.",
+   "It has a flat bottom.",
+   "The box is best."
+  ],
+  "answer": "The cuboid is best for the bottom. \"I have chosen this shape because it has a flat top and bottom.\"",
+  "pic": {
+   "fp": "w6m9h1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 748.0, 178.0]},
+    {"k": "own", "marks": [["paint", "M44.8 35.2L142.3 54.6L113.3 75.0L15.8 55.6Z", "y"], ["paint", "M225.9 29.9a43.1 14.7 0 1 0 86.2 0a43.1 14.7 0 1 0 -86.2 0Z", "y"], ["dot", 459, 22, "y"], ["dot", 649, 16, "y"]], "crop": [-10, -10, 748.0, 178.0]},
+    {"k": "own", "marks": [["path", "M23 28h112a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-112a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "y"], ["path", "M233 8h72a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 748.0, 178.0]},
+    {"k": "own", "marks": [["path", "M23 28h112a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-112a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 748.0, 178.0]}
+   ]
+  },
+  "note": "A cylinder standing up also has a flat top and bottom; accept it if the child says why."
+ },
+ "wedo-3": {
+  "goal": "We find: the best shape for the top.",
+  "steps": [
+   "Look at the tower. What goes on top?",
+   "Which shape has a point and a flat bottom?",
+   "So the cone goes on top. Circle it."
+  ],
+  "why": "The cone has a flat face to sit on and a point for a roof.",
+  "say": [
+   "The flat face sits down.",
+   "The point is the roof."
+  ],
+  "answer": "The cone is best for the top: its flat face sits on the tower and it makes a pointed roof.",
+  "pic": {
+   "fp": "8vlpek",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 576.0, 364.2]},
+    {"k": "own", "marks": [["path", "M297 117h69a14 14 0 0 1 14 14v83a14 14 0 0 1 -14 14h-69a14 14 0 0 1 -14 -14v-83a14 14 0 0 1 14 -14Z", "y"], ["path", "M450 116h84a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 576.0, 364.2]},
+    {"k": "own", "marks": [["path", "M297 117h69a14 14 0 0 1 14 14v83a14 14 0 0 1 -14 14h-69a14 14 0 0 1 -14 -14v-83a14 14 0 0 1 14 -14Z", "b"], ["arrow", 300, 140, 175, 40, "b"]], "crop": [-10, -10, 576.0, 364.2]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the shape that rolls down the ramp.",
+  "steps": [
+   "Look at the ramp and the 3 shapes.",
+   "Touch each shape. Find a curved side.",
+   "So the can rolls. Circle it."
+  ],
+  "why": "Lying down, the cylinder rolls on its curved side.",
+  "say": [
+   "The can has a curved side.",
+   "It rolls down."
+  ],
+  "answer": "The cylinder rolls down the ramp. It lies on its curved surface.",
+  "pic": {
+   "fp": "1en878q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 408.0, 284.0]},
+    {"k": "own", "marks": [["path", "M21 167h66a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M163 175h76a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M303 163h62a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 408.0, 284.0]},
+    {"k": "own", "marks": [["path", "M163 175h76a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"], ["arrow", 80, 26, 262, 96, "b"]], "crop": [-10, -10, 408.0, 284.0]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the best shape for a ball game.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "A ball must roll. Which is round all over?",
+   "So the sphere is best. Circle it."
+  ],
+  "why": "A sphere is curved all over, so it rolls every way.",
+  "say": [
+   "A sphere rolls every way.",
+   "It is best for a ball game."
+  ],
+  "answer": "The sphere is best for a ball game. It rolls every way.",
+  "pic": {
+   "fp": "1ihh6cb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 418.0, 138.0]},
+    {"k": "own", "marks": [["path", "M23 7h72a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "y"], ["path", "M161 12h76a14 14 0 0 1 14 14v67a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-67a14 14 0 0 1 14 -14Z", "y"], ["path", "M301 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 418.0, 138.0]},
+    {"k": "own", "marks": [["path", "M301 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 418.0, 138.0]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which shapes roll and which shapes stack.",
+  "steps": [
+   "Look at each shape.",
+   "Look at the ball. Roll or stack?",
+   "It rolls. Now look at the 2 boxes.",
+   "So the ball rolls. The boxes stack."
+  ],
+  "why": "A curved shape rolls. Flat faces stack.",
+  "say": [
+   "The ball rolls.",
+   "The cube stacks.",
+   "The box stacks."
+  ],
+  "answer": "The sphere rolls. The cube and the cuboid stack.",
+  "pic": {
+   "fp": "pqkz0l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 438.0, 402.0]},
+    {"k": "own", "marks": [["path", "M26 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 438.0, 402.0]},
+    {"k": "own", "marks": [["line", 146, 59, 192, 92, "b"], ["path", "M28 139h71a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "y"], ["path", "M22 282h83a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-83a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 438.0, 402.0]},
+    {"k": "own", "marks": [["line", 146, 59, 192, 92, "b"], ["line", 146, 191, 192, 290, "b"], ["line", 146, 323, 192, 290, "b"]], "crop": [-10, -10, 438.0, 402.0]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: a shape for a tower.",
+  "steps": [
+   "Look at the 4 shapes.",
+   "Which has flat faces to stack?",
+   "So the cube is good. It has flat faces."
+  ],
+  "why": "Flat faces sit on each other, so they stack.",
+  "say": [
+   "I chose the cube.",
+   "It has flat faces."
+  ],
+  "answer": "The cube is good for a tower. \"I chose it because it has flat faces.\"",
+  "pic": {
+   "fp": "907dh6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 628.0, 148.0]},
+    {"k": "own", "marks": [["path", "M16 2h96a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "y"], ["path", "M184 8h80a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "y"], ["path", "M349 8h69a14 14 0 0 1 14 14v93a14 14 0 0 1 -14 14h-69a14 14 0 0 1 -14 -14v-93a14 14 0 0 1 14 -14Z", "y"], ["path", "M502 23h84a14 14 0 0 1 14 14v55a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-55a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 628.0, 148.0]},
+    {"k": "own", "marks": [["path", "M184 8h80a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 628.0, 148.0]}
+   ]
+  },
+  "note": "The cuboid is right too. The sphere rolls off; the cone only works on top."
+ },
+ "youdo-3": {
+  "goal": "We find: a tower of shapes that stack.",
+  "steps": [
+   "Look at the empty box.",
+   "Draw a big box at the bottom.",
+   "Draw a cube on top of it.",
+   "So here is 1 way. A cone is on top."
+  ],
+  "why": "Flat faces stack. A cone can only go on top.",
+  "say": [
+   "A box at the bottom.",
+   "A cube on it.",
+   "A cone on top."
+  ],
+  "answer": "A tower of a cuboid, a cube and a cone on top.",
+  "pic": {
+   "fp": "thshwv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 428.0, 468.0]},
+    {"k": "own", "marks": [["paint", "M90.0 320.0L280.0 320.0L280.0 410.0L90.0 410.0Z", "o", 1], ["paint", "M90.0 320.0L140.0 290.0L330.0 290.0L280.0 320.0Z", "o"], ["paint", "M280.0 320.0L330.0 290.0L330.0 380.0L280.0 410.0Z", "o", 1]], "crop": [-10, -10, 428.0, 468.0]},
+    {"k": "own", "marks": [["paint", "M90.0 320.0L280.0 320.0L280.0 410.0L90.0 410.0Z", "o", 1], ["paint", "M90.0 320.0L140.0 290.0L330.0 290.0L280.0 320.0Z", "o"], ["paint", "M280.0 320.0L330.0 290.0L330.0 380.0L280.0 410.0Z", "o", 1], ["paint", "M135.0 210.0L245.0 210.0L245.0 320.0L135.0 320.0Z", "b", 1], ["paint", "M135.0 210.0L175.0 186.0L285.0 186.0L245.0 210.0Z", "b"], ["paint", "M245.0 210.0L285.0 186.0L285.0 296.0L245.0 320.0Z", "b", 1]], "crop": [-10, -10, 428.0, 468.0]},
+    {"k": "own", "marks": [["paint", "M90.0 320.0L280.0 320.0L280.0 410.0L90.0 410.0Z", "o", 1], ["paint", "M90.0 320.0L140.0 290.0L330.0 290.0L280.0 320.0Z", "o"], ["paint", "M280.0 320.0L330.0 290.0L330.0 380.0L280.0 410.0Z", "o", 1], ["paint", "M135.0 210.0L245.0 210.0L245.0 320.0L135.0 320.0Z", "b", 1], ["paint", "M135.0 210.0L175.0 186.0L285.0 186.0L245.0 210.0Z", "b"], ["paint", "M245.0 210.0L285.0 186.0L285.0 296.0L245.0 320.0Z", "b", 1], ["paint", "M200 50L142 178A58 17 0 0 0 258 178Z", "g", 1]], "crop": [-10, -10, 428.0, 468.0]}
+   ]
+  },
+  "note": "Any tower of cubes or cuboids is right; a cone or a pyramid only on top."
+ }
+}

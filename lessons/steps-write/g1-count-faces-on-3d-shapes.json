@@ -161,7 +161,7 @@
   "steps": [
    "A cube has 6 faces.",
    "This shape is a rectangular prism.",
-   "Count its faces: 2 + 2 + 2 = 6.",
+   "Count its faces in pairs. There are 3 pairs: 6 faces.",
    "It has 6 faces too, and it is not a cube.",
    "So circle No. A rectangular prism has 6 faces too."
   ],
@@ -171,7 +171,8 @@
    "A rectangular prism has 6 faces.",
    "I circle No."
   ],
-  "answer": "No. A rectangular prism has 6 faces too."
+  "answer": "No. A rectangular prism has 6 faces too.",
+  "keep": [{"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "this box"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}, {"k": "gk", "p": [["sol", "cube", "cube: 6 faces"]]}, {"k": "gk", "p": [["sol", "cuboid", "rectangular prism"]]}, {"k": "gk", "p": [["row", ["sol", "cuboid", null], ["tbl", [["Faces", "How many"], ["front and back", "2"], ["top and bottom", "2"], ["left and right", "2"]]]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "6 faces"], ["sol", "cuboid", "6 faces"], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6"], ["sol", "cuboid", "prism: 6"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: which shape Joud has.",
@@ -188,7 +189,8 @@
    "A cylinder has 2 circle faces.",
    "Joud has 5 cylinders."
   ],
-  "answer": "Joud has 5 cylinders."
+  "answer": "Joud has 5 cylinders.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["", [[2, "2", "y"], [2, "2", "y"], [2, "2", "y"], [2, "2", "y"], [2, "2", "y"]]]], {"top": "10 circle faces"}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder: 2"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder: 2"], ["sol", "cone", "cone: 1"], ["sol", "sphere", "sphere: 0"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "2"], ["sol", "cylinder", "4"], ["sol", "cylinder", "6"], ["sol", "cylinder", "8"], ["sol", "cylinder", "10"], {"gap": 0}], ["eq", "Joud has 5 {b:cylinders}.", 48]]}]
  },
  "pre-0": {
   "goal": "We find: the cube.",

@@ -351,7 +351,8 @@
    "I before X takes 1 away.",
    "IX is 9."
   ],
-  "answer": "The Roman numeral for 9 is IX."
+  "answer": "The Roman numeral for 9 is IX.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["opt", ["IX", "XI"], {}], ["eq", "IX = 10 − 1 = {b:9}", 30]]}]
  },
  "youdo-6": {
   "goal": "We decide: is IIII the way to write 4?",

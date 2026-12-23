@@ -343,7 +343,8 @@
    "Share the tens first.",
    "Then share the ones."
   ],
-  "answer": "We divide the tens first."
+  "answer": "We divide the tens first.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 1, 2, {"lab": "to share"}], {"gap": 60}], ["t", "52 ÷ 2", "k", 24]]}, 2, 3, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "2"]], {"hl": 0}], ["eq", "1st: tens       2nd: ones", 28], ["opt", ["a) the tens", "b) the ones"], {}]]}]
  },
  "wedo-3": {
   "goal": "We find: the fact that helps with 60 ÷ 3.",
@@ -359,7 +360,8 @@
    "6 ÷ 3 = 2.",
    "6 tens ÷ 3 = 2 tens."
   ],
-  "answer": "b) 6 ÷ 3 = 2. It gives 60 ÷ 3 = 20."
+  "answer": "b) 6 ÷ 3 = 2. It gives 60 ÷ 3 = 20.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "6 tens ÷ 3 = 2 tens", 30]]}, {"k": "gk", "p": [["opt", ["a) 6 + 3 = 9", "b) 6 ÷ 3 = 2", "c) 60 − 3 = 57"], {"z": 24, "w": 640}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "60 ÷ 3 = {b:20}", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: <, > or = for 88 ÷ 4 and 66 ÷ 3.",

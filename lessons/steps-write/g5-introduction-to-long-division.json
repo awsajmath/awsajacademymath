@@ -259,7 +259,8 @@
     ["So find how many 32s make 64. Write it in the ones. Read the share.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["O"]}]
    ]
   },
-  "fill": ["2"]
+  "fill": ["2"],
+  "mid": {"3": ["2"]}
  },
  "youdo-6": {
   "goal": "We find: how many flags Amir can make.",

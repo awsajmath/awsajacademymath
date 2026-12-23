@@ -314,7 +314,8 @@
    "1 ten is less than 4 tens.",
    "It is False."
   ],
-  "answer": "False. 1 ten is less than 4 tens, so 19 < 41."
+  "answer": "False. 1 ten is less than 4 tens, so 19 < 41.",
+  "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}], ["eq", "1 ten < 4 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"a": [0, 0, 0], "lab": "19"}], ["b10", 0, 4, 1, {"a": [0, 0, 0], "lab": "41"}], {"gap": 60}], ["eq", "19 {b:<} 41", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
   "goal": "We find: <, > or = for each pair.",
@@ -369,7 +370,7 @@
  "youdo-7": {
   "goal": "We find: a number greater than 48 and less than 61.",
   "steps": [
-   "Find 48 and 61 on a hundred square.",
+   "Find 48 and 61 on a number line.",
    "The numbers after 48 and before 61 fit.",
    "So any number from 49 to 60 works, for example 55."
   ],
@@ -379,7 +380,8 @@
    "Stop before 61.",
    "Pick a number between."
   ],
-  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61."
+  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 45, 65, 1, {"j": [], "m": {"48": "r", "55": "b", "61": "r"}, "l": 5}], ["eq", "48 < {b:55} < 61", 38]]}]
  },
  "pre-2": {
   "goal": "We decide: which is more, 8 or 3?",

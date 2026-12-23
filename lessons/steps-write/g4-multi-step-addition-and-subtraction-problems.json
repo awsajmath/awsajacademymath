@@ -429,9 +429,15 @@
     ["Now find the real numbers. Take the extra 40 off. 1,200 − 40 = ?", {"k": "own", "marks": [["x", 322, 74, 40, 54]]}],
     ["1,200 − 40 = 1,160. The 2 equal bars together are 1,160.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}]],
     ["So share 1,160 into 2 for the boys. Add 40 for the girls. Circle True or False.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "eq", "rows": ["Boys: 1,160 ÷ 2 = ?", "Girls: ? + 40 = ?", "True or False"], "size": 28}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 404, 48, 96, 42]], "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[600, "600", "b"], [640, "640", "g"]], "top": "1,240"}]}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]]}, {"k": "eq", "rows": ["1,200 − 40 = 1,160"], "size": 28}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "580", "b"], [580, "580", "g"]], "top": "1,160"}]}],
+    [{"k": "bar", "rows": [{"lab": "Boys", "parts": [[580, "580", "b"]]}, {"lab": "Girls", "parts": [[580, "580", "g"], [40, "40", "y"]]}]}, {"k": "eq", "rows": ["Girls: 580 + 40 = 620", "All: 580 + 620 = 1,200"], "size": 28}, {"k": "gk", "p": [["opt", ["True", "False"], {}]]}]
    ]
-  },
-  "fill": ["580", "580", "580", "580", "620"]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many pages are left.",
@@ -500,7 +506,8 @@
     ["So compare 795 and 735. Write the family with more, and how much more.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["A left: 795", "B left: 735", "Family ? has QR ? more"]}]]
    ]
   },
-  "fill": ["A", "60"]
+  "fill": ["A", "60"],
+  "mid": {"2": ["795"]}
  },
  "youdo-6": {
   "goal": "We find: how many stickers each person has.",
@@ -633,7 +640,8 @@
     ["So share 5,284 into 2 equal bars. Then add 1,200 to one. Write the 2 numbers.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["5,284 ÷ 2 = ?", "? + 1,200 = ?"]}]]
    ]
   },
-  "fill": ["2,642", "2,642", "2,642", "2,642", "3,842"]
+  "fill": ["2,642", "2,642", "2,642", "2,642", "3,842"],
+  "mid": {"3": ["2,642", "2,642", "2,642", "2,642", null]}
  },
  "exit-0": {
   "goal": "We find: the laps on Monday and Tuesday together.",

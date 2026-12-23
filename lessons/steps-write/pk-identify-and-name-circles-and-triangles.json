@@ -1,193 +1,430 @@
 {
  "exit-0": {
-  "goal": "We find: the triangle, and say how we know.",
+  "goal": "We find: the triangle and how we know.",
   "steps": [
-   "Look at each shape.",
-   "Touch the corners of each shape. Count them.",
-   "Find the shape with 3 corners.",
-   "Trace its sides: 1, 2, 3. All straight.",
-   "So it is a triangle: 3 straight sides and 3 corners."
+   "Look at the 3 shapes.",
+   "Touch the corners. Find 3.",
+   "Trace the sides. Are they straight?",
+   "So the middle shape is a triangle."
   ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 straight sides and 3 corners.",
   "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "This shape is a triangle."
-  ],
-  "answer": "This shape is a triangle because it has 3 straight sides and 3 corners.",
-  "note": "Answer key is empty; answer taken from the guide. The card's position is not given (the ELL frame shows [middle])."
- },
- "ido-0": {
-  "goal": "We decide: how we know this shape is a circle.",
-  "steps": [
-   "Put a finger on the edge.",
-   "Trace all the way around.",
-   "Feel for corners: there are none.",
-   "So this shape is a circle. It is round, with no corners."
-  ],
-  "why": "It is round all the way and has no corners, so it is a circle.",
-  "say": [
-   "A circle is round.",
-   "No corners.",
-   "This shape is a circle."
-  ],
-  "answer": "This shape is a circle because it is round."
- },
- "ido-1": {
-  "goal": "We decide: how we know this shape is a triangle.",
-  "steps": [
-   "Start at the top corner.",
-   "Touch each corner once: 1, 2, 3.",
-   "Trace each side once: 1, 2, 3.",
-   "So this shape is a triangle: 3 straight sides, 3 corners."
-  ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
-  "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "1, 2, 3 corners.",
+   "3 straight sides.",
+   "3 corners.",
    "It is a triangle."
   ],
-  "answer": "This shape is a triangle because it has 3 straight sides and 3 corners."
+  "answer": "The middle shape is a triangle. It has 3 straight sides and 3 corners.",
+  "note": "Answer key is empty; answer taken from the guide. The card's position is not given (the ELL frame shows [middle]).",
+  "pic": {
+   "fp": "1t21np2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 602, 198]},
+    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["path", "M228 20L395 20L311 176Z", "r"], ["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "3", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 602, 198], "marks": [["path", "M228 20L395 20L311 176Z", "r"], ["dot", 228, 20, "y"], ["dot", 395, 20, "y"], ["dot", 311, 176, "y"], ["t", 250, 36, "1", "k", 30], ["t", 373, 36, "2", "k", 30], ["t", 311, 140, "3", "b", 38], ["path", "M226 2h172a14 14 0 0 1 14 14v158a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-158a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the name of this shape.",
+  "steps": [
+   "Look at this shape.",
+   "Trace the edge. Any corners?",
+   "So it is round. It is a circle."
+  ],
+  "why": "A circle is round. It has no corners.",
+  "say": [
+   "Round, no corners.",
+   "This shape is a circle."
+  ],
+  "answer": "This shape is a circle. I know because it is round.",
+  "pic": {
+   "fp": "cmym2v",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 272, 272]},
+    {"k": "own", "crop": [-10, -10, 272, 272], "marks": [["path", "M6 126a120 120 0 1 0 240 0a120 120 0 1 0 -240 0Z", "r"], ["dot", 126, 6, "r"]]},
+    {"k": "own", "crop": [-10, -10, 272, 272], "marks": [["path", "M6 126a120 120 0 1 0 240 0a120 120 0 1 0 -240 0Z", "r"], ["oval", -1, -1, 254, 254, "b"], ["paint", "M56 104h140v44h-140Z", "w", 1], ["t", 126, 126, "circle", "b", 30]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the name of this shape.",
+  "steps": [
+   "Look at this shape.",
+   "Touch each corner. Count.",
+   "Trace each side. Count.",
+   "So it is a triangle."
+  ],
+  "why": "A triangle has 3 straight sides and 3 corners.",
+  "say": [
+   "3 corners, 3 sides.",
+   "This shape is a triangle."
+  ],
+  "answer": "This shape is a triangle. I know because it has 3 straight sides and 3 corners.",
+  "pic": {
+   "fp": "4somvg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-20, -10, 320, 290]},
+    {"k": "own", "crop": [-20, -10, 320, 290], "marks": [["t", 168, 22, "1", "k", 30], ["t", 262, 262, "2", "k", 30], ["t", 18, 262, "?", "k", 30]]},
+    {"k": "own", "crop": [-20, -10, 320, 290], "marks": [["path", "M140 22L260 230L20 230Z", "r"], ["t", 168, 22, "1", "k", 30], ["t", 262, 262, "2", "k", 30], ["t", 18, 262, "3", "k", 30], ["t", 218, 120, "1", "k", 30], ["t", 140, 212, "2", "k", 30], ["t", 62, 120, "?", "k", 30]]},
+    {"k": "own", "crop": [-20, -10, 320, 290], "marks": [["path", "M140 22L260 230L20 230Z", "r"], ["t", 168, 22, "1", "k", 30], ["t", 262, 262, "2", "k", 30], ["t", 18, 262, "3", "b", 38], ["t", 218, 120, "1", "k", 30], ["t", 140, 212, "2", "k", 30], ["t", 62, 120, "3", "b", 38]]}
+   ]
+  }
  },
  "wedo-0": {
-  "goal": "We find: a circle in the mouse.",
+  "goal": "We find: the circles in the mouse.",
   "steps": [
    "Look at the mouse.",
-   "Trace the ears: round, no corners. Circles.",
-   "Trace the nose: round, no corners. A circle.",
-   "Trace the eyes: round, no corners. Circles.",
-   "Trace the face: it has corners. Not a circle.",
-   "So the ears, the nose and the eyes are circles."
+   "Trace the ears. Any corners?",
+   "Trace the face. Any corners?",
+   "So the ears, eyes and nose are circles."
   ],
-  "why": "The ears, the nose and the eyes are round with no corners, so they are circles.",
+  "why": "A circle is round with no corners.",
   "say": [
-   "A circle is round.",
-   "No corners.",
-   "The ears and the nose",
-   "are circles."
+   "Round parts are circles.",
+   "Ears, eyes, nose."
   ],
-  "answer": "The ears and the nose are circles (the eyes too)."
+  "answer": "The ears, the eyes and the nose are circles.",
+  "pic": {
+   "fp": "63pt61",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 276, 248]},
+    {"k": "own", "crop": [-8, -8, 276, 248], "marks": [["path", "M28 52a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r"], ["path", "M164 52a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r"]]},
+    {"k": "own", "crop": [-8, -8, 276, 248], "marks": [["path", "M40 62L220 62L130 200Z", "r"], ["dot", 40, 62, "y"], ["dot", 220, 62, "y"], ["dot", 130, 200, "y"]]},
+    {"k": "own", "crop": [-8, -8, 276, 248], "marks": [["oval", 22, 12, 80, 80, "b"], ["oval", 158, 12, 80, 80, "b"], ["oval", 89, 82, 32, 32, "b"], ["oval", 139, 82, 32, 32, "b"], ["oval", 106, 182, 48, 48, "b"]]}
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We find: a triangle in the mouse.",
+  "goal": "We find: the triangle in the mouse.",
   "steps": [
    "Look at the mouse.",
-   "Find a part with corners: the face.",
-   "Touch each corner once: 1, 2, 3.",
-   "It points down. Turning does not change the shape.",
+   "Touch the face corners. Count.",
    "So the face is a triangle."
   ],
-  "why": "The face has 3 straight sides and 3 corners, so it is a triangle, even pointing down.",
+  "why": "A triangle has 3 corners, even when it points down.",
   "say": [
-   "A triangle can point down.",
-   "It is still a triangle.",
-   "The face is a triangle."
+   "The face has 3 corners.",
+   "It is a triangle."
   ],
-  "answer": "The face is a triangle (it points down)."
+  "answer": "The face is a triangle.",
+  "pic": {
+   "fp": "1h2d52t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 276, 248]},
+    {"k": "own", "crop": [-8, -8, 276, 248], "marks": [["dot", 40, 62, "y"], ["dot", 220, 62, "y"], ["dot", 130, 200, "y"], ["t", 64, 76, "1", "k", 30], ["t", 196, 76, "2", "k", 30], ["t", 130, 176, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 276, 248], "marks": [["dot", 40, 62, "y"], ["dot", 220, 62, "y"], ["dot", 130, 200, "y"], ["t", 64, 76, "1", "k", 30], ["t", 196, 76, "2", "k", 30], ["t", 130, 176, "3", "b", 38], ["path", "M24 53L236 53L130 220Z", "b"]]}
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the circle in the sun.",
   "steps": [
    "Look at the sun.",
-   "Trace the middle: round, no corners. A circle.",
-   "Count the corners of 1 ray: 3. A triangle.",
-   "So the middle of the sun is a circle. The rays are triangles."
+   "Trace the middle. Any corners?",
+   "Count the corners of 1 ray.",
+   "So the middle is a circle."
   ],
-  "why": "The middle is round with no corners, and each ray has 3 corners.",
+  "why": "The middle is round. The rays have 3 corners.",
   "say": [
-   "Round is a circle.",
-   "3 corners is a triangle.",
    "The middle is a circle.",
    "The rays are triangles."
   ],
-  "answer": "The middle of the sun is a circle, and the rays are triangles.",
-  "note": "Card asks only for the circle; the key also names the rays as triangles, so both are included."
+  "answer": "The middle of the sun is a circle. The rays are triangles.",
+  "note": "Card asks only for the circle; the key also names the rays as triangles, so both are included.",
+  "pic": {
+   "fp": "qwbhl6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 276, 276]},
+    {"k": "own", "crop": [-8, -8, 276, 276], "marks": [["path", "M60 130a70 70 0 1 0 140 0a70 70 0 1 0 -140 0Z", "r"]]},
+    [{"k": "own", "crop": [-8, -8, 276, 276], "marks": [["path", "M60 130a70 70 0 1 0 140 0a70 70 0 1 0 -140 0Z", "r"], ["ring", 104, 0, 52, 64]], "h": 260}, {"k": "own", "crop": [0, 3000, 624, 230], "marks": [["paint", "M312 3020L420 3200L204 3200Z", "o", 1], ["dot", 312, 3020, "r"], ["dot", 420, 3200, "r"], ["dot", 204, 3200, "r"], ["t", 340, 3024, "1", "k", 30], ["t", 446, 3208, "2", "k", 30], ["t", 178, 3208, "?", "k", 30]]}],
+    [{"k": "own", "crop": [-8, -8, 276, 276], "marks": [["oval", 59, 59, 142, 142, "b"], ["ring", 104, 0, 52, 64]], "h": 260}, {"k": "own", "crop": [0, 3000, 624, 230], "marks": [["paint", "M312 3020L420 3200L204 3200Z", "o", 1], ["dot", 312, 3020, "r"], ["dot", 420, 3200, "r"], ["dot", 204, 3200, "r"], ["t", 340, 3024, "1", "k", 30], ["t", 446, 3208, "2", "k", 30], ["t", 178, 3208, "3", "b", 38]]}]
+   ]
+  }
  },
  "wedo-3": {
-  "goal": "We find: a triangle in the bag, by touch.",
+  "goal": "We find: the triangle in the bag.",
   "steps": [
-   "Put your hand in the bag. Do not look.",
-   "Feel a shape. Feel for corners.",
-   "Round with no corners? That is a circle. Feel again.",
-   "Count the corners: 1, 2, 3.",
-   "So it is a triangle. I can feel 3 corners."
+   "A shape is in the bag.",
+   "Feel the corners. Count them.",
+   "So it is a triangle: 3 corners."
   ],
-  "why": "It has 3 corners, so it is a triangle.",
+  "why": "A shape with 3 corners is a triangle.",
   "say": [
-   "I feel for corners.",
    "I feel 3 corners.",
    "It is a triangle."
   ],
-  "answer": "I find a triangle because I can feel 3 corners."
+  "answer": "It is a triangle. I can feel 3 corners.",
+  "pic": {
+   "fp": "6ozobj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 580, 212]},
+    {"k": "own", "crop": [-8, -8, 580, 212], "marks": [["ring", 10, 0, 184, 196], ["dot", 313, 28, "r"], ["dot", 383, 157, "r"], ["dot", 243, 157, "r"], ["t", 313, 60, "1", "k", 30], ["t", 354, 140, "2", "k", 30], ["t", 272, 140, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 580, 212], "marks": [["paint", "M64 56Q10 100 24 170Q100 204 176 170Q190 100 136 56Z", "p", 1], ["paint", "M64 56Q100 40 136 56L124 24Q100 12 76 24Z", "p", 1], ["paint", "M60 50Q100 66 140 50L141 54Q100 71 59 54Z", "y", 1], ["paint", "M100 84L136 150L64 150Z", "r"], ["dot", 313, 28, "r"], ["dot", 383, 157, "r"], ["dot", 243, 157, "r"], ["t", 313, 60, "1", "k", 30], ["t", 354, 140, "2", "k", 30], ["t", 272, 140, "3", "b", 38], ["path", "M242 10h142a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-142a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: the triangles. We circle them.",
+  "goal": "We find: the triangles.",
   "steps": [
-   "Look at each shape.",
-   "Touch each corner once. Count the corners.",
-   "1st shape: 3 corners. A triangle.",
-   "3rd shape: 3 corners. A triangle.",
-   "The other shapes: not 3 corners. Not triangles.",
-   "So circle the 1st and 3rd shapes. They are triangles."
+   "Look at the 4 shapes.",
+   "Count the corners of each shape.",
+   "So circle the 2 triangles."
   ],
-  "why": "The 1st and 3rd shapes have 3 corners, so they are triangles, any way up.",
+  "why": "A triangle has 3 corners.",
   "say": [
-   "A triangle has 3 corners.",
-   "The 1st and 3rd",
-   "are triangles."
+   "3 corners is a triangle.",
+   "Circle the 1st and 3rd."
   ],
-  "answer": "I circle the 1st and 3rd shapes, the triangles."
+  "answer": "The 1st and the 3rd shapes are triangles.",
+  "pic": {
+   "fp": "15e0r1b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 624, 192]},
+    {"k": "own", "crop": [-8, -8, 624, 192], "marks": [["dot", 63, 17, "r"], ["dot", 113, 109, "r"], ["dot", 13, 109, "r"], ["dot", 331, 25, "r"], ["dot", 439, 25, "r"], ["dot", 379, 116, "r"], ["t", 67, 162, "3", "k", 30], ["t", 225, 162, "0", "k", 30], ["t", 383, 162, "?", "k", 30], ["t", 541, 162, "0", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 624, 192], "marks": [["dot", 63, 17, "r"], ["dot", 113, 109, "r"], ["dot", 13, 109, "r"], ["dot", 331, 25, "r"], ["dot", 439, 25, "r"], ["dot", 379, 116, "r"], ["t", 67, 162, "3", "k", 30], ["t", 225, 162, "0", "k", 30], ["t", 383, 162, "3", "b", 30], ["t", 541, 162, "0", "k", 30], ["path", "M10 -4h114a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"], ["path", "M326 -4h114a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-1": {
-  "goal": "We find: the circle to trace.",
+  "goal": "We find: how to trace the circle.",
   "steps": [
    "Put your crayon on the green dot.",
    "Go around on the dots.",
-   "Go slowly. Make no corners.",
-   "Stop at the green dot.",
-   "So the circle is traced: round, no corners."
+   "So the circle is traced."
   ],
-  "why": "A circle is round all the way, so the traced line has no corners.",
+  "why": "A circle is round all the way, with no corners.",
   "say": [
-   "A circle is round all the way.",
-   "I go around.",
-   "No corners."
+   "Start at the dot.",
+   "Go around.",
+   "Stop at the dot."
   ],
-  "answer": "I trace the circle all the way around."
+  "answer": "The circle is traced all the way around.",
+  "pic": {
+   "fp": "1y6ww04",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 252, 252], "marks": [["oval", 104, -6, 28, 28]]},
+    {"k": "own", "crop": [-8, -8, 252, 252], "marks": [["path", "M118 8A110 110 0 0 1 228 118", "b"], ["path", "M216 110L228 122L240 110", "b"]]},
+    {"k": "own", "crop": [-8, -8, 252, 252], "marks": [["path", "M8 118a110 110 0 1 0 220 0a110 110 0 1 0 -220 0Z", "b"]]}
+   ]
+  }
  },
  "youdo-2": {
-  "goal": "We find: the circles. We color them.",
+  "goal": "We find: the circles to color.",
   "steps": [
-   "Trace each shape: round, or corners?",
-   "1st, 3rd and 5th: round, no corners. Circles.",
-   "Big or small, round is a circle.",
-   "The other shapes are not round. Not circles.",
-   "So color the 1st, 3rd and 5th shapes. They are circles."
+   "Look at the 5 shapes.",
+   "Find the corners. Which have corners?",
+   "Find the round shapes. Trace them.",
+   "So color the 3 circles."
   ],
-  "why": "The 1st, 3rd and 5th shapes are round with no corners, big or small.",
+  "why": "Big or small, a round shape is a circle.",
   "say": [
-   "Big or small,",
-   "round is a circle.",
-   "I color the round shapes."
+   "Round shapes are circles.",
+   "Color the 3 circles."
   ],
-  "answer": "I color the 3 circles: the 1st, 3rd and 5th shapes."
+  "answer": "The 1st, 3rd and 5th shapes are circles. Color them.",
+  "pic": {
+   "fp": "123huw5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 742, 162]},
+    {"k": "own", "crop": [-10, -10, 742, 162], "marks": [["dot", 205, 12, "r"], ["dot", 150, 118, "r"], ["dot", 262, 118, "r"], ["dot", 437, 12, "r"], ["dot", 437, 118, "r"], ["dot", 535, 118, "r"]]},
+    {"k": "own", "crop": [-10, -10, 742, 162], "marks": [["path", "M6 71a55 55 0 1 0 110 0a55 55 0 1 0 -110 0Z", "r"], ["path", "M316 71a40 40 0 1 0 80 0a40 40 0 1 0 -80 0Z", "r"], ["path", "M586 71a65 65 0 1 0 130 0a65 65 0 1 0 -130 0Z", "r"]]},
+    {"k": "own", "crop": [-10, -10, 742, 162], "marks": [["paint", "M6 71a55 55 0 1 0 110 0a55 55 0 1 0 -110 0Z", "b", 1], ["paint", "M316 71a40 40 0 1 0 80 0a40 40 0 1 0 -80 0Z", "b", 1], ["paint", "M586 71a65 65 0 1 0 130 0a65 65 0 1 0 -130 0Z", "b", 1]]}
+   ]
+  }
  },
  "youdo-3": {
-  "goal": "We decide: how to draw a triangle.",
+  "goal": "We find: a triangle we can draw.",
   "steps": [
    "Draw 1 straight side.",
-   "Draw a 2nd straight side from its end.",
-   "Draw a 3rd straight side back to the start.",
-   "Check: 3 straight sides, 3 corners.",
-   "So my shape is a triangle."
+   "Draw 1 more side up.",
+   "Join the ends. Count the corners.",
+   "So here is 1 way."
   ],
-  "why": "It has 3 straight sides that join at 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 straight sides and 3 corners.",
   "say": [
-   "3 straight sides",
-   "join at 3 corners.",
-   "It is a triangle."
+   "3 straight sides.",
+   "3 corners.",
+   "A triangle."
   ],
-  "answer": "I draw a triangle with 3 straight sides and 3 corners."
+  "answer": "Here is a triangle with 3 straight sides and 3 corners.",
+  "pic": {
+   "fp": "11diqj7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"]]},
+    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"], ["line", 254, 190, 164, 40, "b"]]},
+    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"], ["line", 254, 190, 164, 40, "b"], ["line", 164, 40, 74, 190, "b"], ["dot", 74, 190, "r"], ["dot", 254, 190, "r"], ["dot", 164, 40, "r"], ["t", 60, 214, "1", "k", 30], ["t", 268, 214, "2", "k", 30], ["t", 190, 40, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["paint", "M74 190L254 190L164 40Z", "p", 1], ["dot", 74, 190, "r"], ["dot", 254, 190, "r"], ["dot", 164, 40, "r"], ["t", 60, 214, "1", "k", 30], ["t", 268, 214, "2", "k", 30], ["t", 190, 40, "3", "b", 38]]}
+   ]
+  },
+  "note": "Any triangle with 3 straight sides that meet at 3 corners is right."
+ },
+ "warm-0": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Read the cards: 1, 2.",
+   "Count on 1. What comes next?",
+   "So the next number is 3."
+  ],
+  "why": "Counting goes up by 1 each time.",
+  "say": [
+   "1, 2, 3.",
+   "3 comes after 2."
+  ],
+  "answer": "The next number is 3.",
+  "pic": {
+   "fp": "1chr4w0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -40, 264, 130]},
+    {"k": "own", "crop": [-6, -40, 264, 130], "marks": [["ring", 88, 0, 72, 84], ["path", "M124 2Q169.0 -30 214 6M210.3 -4.3L214 6L203.1 4.6", "o"]]},
+    {"k": "own", "crop": [-6, -40, 264, 130], "marks": [["path", "M124 2Q169.0 -30 214 6M210.3 -4.3L214 6L203.1 4.6", "o"], ["fill", 186, 14, 56, 56, "w"], ["t", 214, 44, "3", "b", 100]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the full bottle.",
+  "steps": [
+   "Look at the 3 bottles.",
+   "Find the water. Which is at the top?",
+   "So the middle bottle is full. Circle it."
+  ],
+  "why": "Full means the water is at the top.",
+  "say": [
+   "Full means filled to the top.",
+   "The middle bottle is full."
+  ],
+  "answer": "The middle bottle is full.",
+  "pic": {
+   "fp": "9fk5o0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 424, 150]},
+    {"k": "own", "crop": [-10, -10, 424, 150], "marks": [["line", 22, 106, 82, 106, "o"], ["line", 170, 43, 230, 43, "o"], ["line", 318, 81, 378, 81, "o"]]},
+    {"k": "own", "crop": [-10, -10, 424, 150], "marks": [["path", "M170 -6h60a14 14 0 0 1 14 14v110a14 14 0 0 1 -14 14h-60a14 14 0 0 1 -14 -14v-110a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many ducks there are.",
+  "steps": [
+   "Look at the ducks.",
+   "Touch each duck. Count.",
+   "So there are 2 ducks. Circle 2."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 ducks."
+  ],
+  "answer": "There are 2 ducks.",
+  "pic": {
+   "fp": "1w69ux3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 260, 204]},
+    {"k": "own", "crop": [-8, -8, 260, 204], "marks": [["t", 55, 96, "1", "k", 30], ["t", 165, 96, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 260, 204], "marks": [["t", 55, 96, "1", "k", 30], ["t", 165, 96, "2", "b", 38], ["path", "M98 106h48a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the dog and the leaf.",
+   "Which side is down?",
+   "So the dog is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The dog side is down.",
+   "The dog is heavier."
+  ],
+  "answer": "The dog is heavier.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 379, 222]},
+    {"k": "own", "crop": [-8, -8, 379, 222], "marks": [["oval", 0, 150, 148, 30]]},
+    {"k": "own", "crop": [-8, -8, 379, 222], "marks": [["path", "M34 74h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the 2 pictures that are the same.",
+  "steps": [
+   "Look at the 3 pictures.",
+   "This is a star. Find 1 more.",
+   "So circle the 2 stars."
+  ],
+  "why": "The same means they look just alike.",
+  "say": [
+   "A star and a star.",
+   "They are the same."
+  ],
+  "answer": "The 2 stars are the same.",
+  "pic": {
+   "fp": "10psxav",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 428, 136]},
+    {"k": "own", "crop": [-8, -8, 428, 136], "marks": [["ring", -2, -2, 124, 124]]},
+    {"k": "own", "crop": [-8, -8, 428, 136], "marks": [["path", "M10 -4h98a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "b"], ["path", "M304 -4h98a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count.",
+   "So there are 3 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 dots."
+  ],
+  "answer": "There are 3 dots.",
+  "pic": {
+   "fp": "vaml94",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 284, 84]},
+    {"k": "own", "crop": [-6, -6, 284, 84], "marks": [["paint", "M18 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M118 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M218 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["t", 36, 36, "1", "k", 30], ["t", 136, 36, "2", "k", 30], ["t", 236, 36, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 284, 84], "marks": [["paint", "M18 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M118 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M218 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["t", 36, 36, "1", "k", 30], ["t", 136, 36, "2", "k", 30], ["t", 236, 36, "3", "b", 38]]}
+   ]
+  }
  }
 }

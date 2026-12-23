@@ -379,7 +379,8 @@
    "2 hundreds is more.",
    "Film A is longer."
   ],
-  "answer": "Film A is longer: 200 > 185."
+  "answer": "Film A is longer: 200 > 185.",
+  "keep": [1, 3, {"k": "gk", "p": [["bar", [["Film A", [[200, "200 minutes", "r"]]], ["Film B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Film {b:A} is longer.", 30]]}]
  },
  "youdo-8": {
   "goal": "We find: a digit that makes 621 > 6?4 true.",

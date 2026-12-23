@@ -405,9 +405,16 @@
     ["6 − 1 = 5. Lulwa wrote 6 ones.", [{"k": "own", "marks": [["ring", 157, 155, 40, 42]], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [0]}]],
     ["Tens: 2 take away 3. Not enough. Exchange 1 hundred for 10 tens. How many tens now?", [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [1]}]],
     ["So take 3 tens from 12 tens. Is Lulwa right? Circle Yes or No. Finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h74 v40 h-74 Z", "n"], ["t", 261, 104, "Yes", "n", 22], ["path", "M314,84 h74 v40 h-74 Z", "n"], ["t", 351, 104, "No", "n", 22]], "crop": [0, -4, 400, 215], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "??5", "heads": true, "ex": {"1": "12", "2": "4"}}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 49, 99, 40, 42]], "h": 170}, {"k": "gk", "p": [["b10", 0, 3, 1, {"lab": "31"}]]}],
+    [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__?", "heads": true, "hi": [0]}],
+    [{"k": "own", "marks": [["ring", 157, 155, 40, 42]], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [0]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "ex": {"1": "12", "2": "4"}, "hi": [1]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "_95", "heads": true, "ex": {"1": "12", "2": "4"}, "hi": [1]}],
+    [{"k": "own", "marks": [["path", "M224,84 h74 v40 h-74 Z", "n"], ["t", 261, 104, "Yes", "n", 22], ["path", "M314,84 h74 v40 h-74 Z", "n"], ["t", 351, 104, "No", "n", 22], ["ring", 309, 79, 84, 50, "b"]], "crop": [0, -4, 400, 215], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "495", "heads": true, "ex": {"1": "12", "2": "4"}}]
    ]
-  },
-  "fill": ["9", "4"]
+  }
  },
  "youdo-7": {
   "goal": "We find: the 2 missing digits.",

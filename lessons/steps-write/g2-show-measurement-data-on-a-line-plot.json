@@ -228,17 +228,19 @@
  "warm-3": {
   "goal": "We find: 63 + 29 = ?",
   "steps": [
-   "Add the tens: 60 + 20 = 80.",
-   "Add the ones: 3 + 9 = 12.",
-   "Put them together: 80 + 12 = 92.",
+   "Write 63 and 29 in columns.",
+   "Add the ones: 3 + 9 = 12. Write 2. Exchange 10 ones for 1 ten.",
+   "Add the tens: 6 + 2 + 1.",
    "So 63 + 29 = 92."
   ],
-  "why": "Add tens to tens and ones to ones.",
+  "why": "10 ones make 1 ten. We add the new ten too.",
   "say": [
-   "Add the tens.",
+   "Add the ones first.",
+   "Exchange 10 ones for 1 ten.",
    "63 + 29 = 92."
   ],
-  "answer": "63 + 29 = 92."
+  "answer": "63 + 29 = 92.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "pre-2": {
   "goal": "We find: how many 4s are in the list.",

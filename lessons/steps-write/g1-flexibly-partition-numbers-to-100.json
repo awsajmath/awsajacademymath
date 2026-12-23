@@ -337,7 +337,8 @@
    "5 tens and 2 ones is 52.",
    "50 + 20 is 70."
   ],
-  "answer": "40 + 12, 30 + 22 and 20 + 32 make 52."
+  "answer": "40 + 12, 30 + 22 and 20 + 32 make 52.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 0, 5, 2, {"a": [0, 0, 0], "lab": "52"}], ["opt", ["40 + 12", "30 + 22", ["50 + 20", "dim"], "20 + 32"], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: 2 tens and 15 ones. Which number is it?",

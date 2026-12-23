@@ -1,0 +1,419 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch each dot once.",
+   "1, 2, 3, 4.",
+   "4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 150, 150]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 26], ["t", 105.4, 32.6, "2", "k", 26], ["t", 32.6, 105.4, "3", "k", 26], ["t", 105.4, 105.4, "?", "k", 26]]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 26], ["t", 105.4, 32.6, "2", "k", 26], ["t", 32.6, 105.4, "3", "k", 26], ["t", 105.4, 105.4, "4", "b", 26]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the hoop with 3 balls.",
+  "steps": [
+   "Look at the 2 hoops.",
+   "Count the balls in this hoop.",
+   "Now count this hoop. How many?",
+   "So the hoop on the right has 3 balls."
+  ],
+  "why": "The last number we say tells how many balls.",
+  "say": [
+   "This hoop has 2.",
+   "This hoop has 3.",
+   "Circle the hoop with 3."
+  ],
+  "answer": "The hoop on the right has 3 balls.",
+  "pic": {
+   "fp": "q8fl7m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -14, 424, 156]},
+    {"k": "own", "crop": [-14, -14, 424, 156], "marks": [["oval", -8, -8, 198, 144], ["t", 65, 64, "1", "k", 26], ["t", 123, 64, "2", "k", 26]]},
+    {"k": "own", "crop": [-14, -14, 424, 156], "marks": [["t", 65, 64, "1", "k", 26], ["t", 123, 64, "2", "k", 26], ["oval", 206, -8, 198, 144], ["t", 244, 64, "1", "k", 26], ["t", 302, 64, "2", "k", 26], ["t", 360, 64, "?", "k", 26]]},
+    {"k": "own", "crop": [-14, -14, 424, 156], "marks": [["t", 65, 64, "1", "k", 26], ["t", 123, 64, "2", "k", 26], ["t", 244, 64, "1", "k", 26], ["t", 302, 64, "2", "k", 26], ["t", 360, 64, "3", "b", 26], ["oval", 204, -10, 202, 148, "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the shorter tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Touch the bottoms. They line up.",
+   "Look at the tops. Which stops first?",
+   "So the blue tower is shorter. Circle it."
+  ],
+  "why": "The shorter tower does not go up as far.",
+  "say": [
+   "Line up the bottoms.",
+   "The blue tower stops first.",
+   "It is shorter."
+  ],
+  "answer": "The blue tower on the right is shorter.",
+  "pic": {
+   "fp": "3vdhwo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 174, 248]},
+    {"k": "own", "crop": [-12, -12, 174, 248], "marks": [["line", -6, 224, 156, 224, "o"]]},
+    {"k": "own", "crop": [-12, -12, 174, 248], "marks": [["line", -6, 224, 156, 224, "o"], ["line", -6, 110, 156, 110, "o"]]},
+    {"k": "own", "crop": [-12, -12, 174, 248], "marks": [["line", -6, 224, 156, 224, "o"], ["line", -6, 110, 156, 110, "o"], ["path", "M115 103h26a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 3 dates on each plate.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Draw 1 date on each plate.",
+   "Draw 1 more date on each plate.",
+   "So draw 1 more. 3 dates on each plate."
+  ],
+  "why": "Each plate gets the same: 3 and 3.",
+  "say": [
+   "1 on each plate.",
+   "Again and again.",
+   "3 dates on each plate."
+  ],
+  "answer": "There are 3 dates on each plate.",
+  "pic": {
+   "fp": "1odjv78",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 372, 152]},
+    {"k": "own", "crop": [-6, -6, 372, 152], "marks": [["paint", "M31 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M221 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1]]},
+    {"k": "own", "crop": [-6, -6, 372, 152], "marks": [["paint", "M31 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M67 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M221 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M257 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1]]},
+    {"k": "own", "crop": [-6, -6, 372, 152], "marks": [["paint", "M31 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M67 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M103 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["t", 80, 130, "3", "b", 30], ["paint", "M221 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M257 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["paint", "M293 55a13 20 0 1 0 26 0a13 20 0 1 0 -26 0Z", "o", 1], ["t", 270, 130, "3", "b", 30]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the ball next to the box.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find each ball. Where is it?",
+   "So the ball on the right is next to the box. Circle it."
+  ],
+  "why": "Next to means at the side, not on top.",
+  "say": [
+   "This ball is on top.",
+   "This ball is next to the box."
+  ],
+  "answer": "The ball in the picture on the right is next to the box.",
+  "pic": {
+   "fp": "t7qxyv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 494, 232]},
+    {"k": "own", "crop": [-10, -10, 494, 232], "marks": [["oval", 81, 27, 60, 60], ["oval", 399, 134, 58, 58]]},
+    {"k": "own", "crop": [-10, -10, 494, 232], "marks": [["path", "M261 -5h204a14 14 0 0 1 14 14v194a14 14 0 0 1 -14 14h-204a14 14 0 0 1 -14 -14v-194a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the giraffe and the tree.",
+  "steps": [
+   "Look at the picture. What do you see?",
+   "Find the animal with a long neck.",
+   "Now find the tree. Point to it.",
+   "So this is the giraffe. Circle it."
+  ],
+  "why": "A giraffe has a long neck.",
+  "say": [
+   "Here is the giraffe.",
+   "Here is the tree."
+  ],
+  "answer": "The giraffe is on the right, next to the tree.",
+  "pic": {
+   "fp": "rx5icb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["oval", 128, 36, 76, 100]]},
+    {"k": "own", "marks": [["oval", 128, 36, 76, 100], ["ring", 20, 18, 118, 166]]},
+    {"k": "own", "marks": [["arrow", 22, 206, 64, 160], ["path", "M142 36h120a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-120a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: where the giraffe is from each side.",
+  "steps": [
+   "Look at the giraffe and the log.",
+   "Ali's side: where is the giraffe?",
+   "Now Sara's side: where is it?",
+   "So Ali sees it in front. Sara sees it behind."
+  ],
+  "why": "From the other side, things look different.",
+  "say": [
+   "Ali: the giraffe is in front.",
+   "Sara: the giraffe is behind.",
+   "Both are right."
+  ],
+  "answer": "Ali sees the giraffe in front of the log. Sara sees it behind the log. Both are right.",
+  "pic": {
+   "fp": "8t1hl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 604, 302]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 80, 50, 140, 152], ["t", 141, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 404, 26, 134, 128], ["t", 141, 288, "in front", "k", 28], ["t", 463, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["t", 141, 288, "in front", "b", 28], ["t", 463, 288, "behind", "b", 28]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: if Sara can see the bird.",
+  "steps": [
+   "Look at the bird and the tree.",
+   "Ali's side: where is the bird?",
+   "Now Sara's side: can you find the bird?",
+   "So Ali sees the bird. Sara can't see it."
+  ],
+  "why": "The tree is in the way, so the bird is hidden. It is still there.",
+  "say": [
+   "Ali: bird next to the tree.",
+   "Sara: I can't see the bird."
+  ],
+  "answer": "Ali sees the bird next to the tree. Sara can't see the bird, because the tree is in the way.",
+  "pic": {
+   "fp": "grtbnt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 604, 302]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 184, 122, 72, 56], ["t", 141, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 385, 8, 143, 196], ["t", 141, 288, "next to the tree", "k", 28], ["t", 463, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["t", 141, 288, "next to the tree", "b", 28], ["t", 463, 288, "can't see it", "b", 28]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where the cow is from each side.",
+  "steps": [
+   "Look at the cow and the log.",
+   "Ali's side: where is the cow?",
+   "Now Sara's side: where is it?",
+   "So Ali sees it in front. Sara sees it behind."
+  ],
+  "why": "Where we sit changes the words.",
+  "say": [
+   "Ali: the cow is in front.",
+   "Sara: the cow is behind."
+  ],
+  "answer": "Ali sees the cow in front of the log. Sara sees the cow behind the log.",
+  "pic": {
+   "fp": "1pg8iny",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 604, 302]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 74, 86, 128, 120], ["t", 141, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 396, 62, 124, 92], ["t", 141, 288, "in front", "k", 28], ["t", 463, 288, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["t", 141, 288, "in front", "b", 28], ["t", 463, 288, "behind", "b", 28]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: if we can see the cat.",
+  "steps": [
+   "Look at the box.",
+   "From the front: can you see the cat?",
+   "Now from the back: can you see it?",
+   "So from the back we can see the cat."
+  ],
+  "why": "From the front the box is in the way. If we move, we see the cat.",
+  "say": [
+   "Front: I can't see the cat.",
+   "Back: I can see the cat."
+  ],
+  "answer": "From the front we can't see the cat. From the back we can see the cat in front of the box.",
+  "pic": {
+   "fp": "1nmjq9c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 604, 304]},
+    {"k": "own", "crop": [0, 0, 604, 304], "marks": [["ring", 62, 58, 160, 152], ["t", 141, 290, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 304], "marks": [["t", 141, 290, "no cat", "k", 28], ["ring", 388, 46, 152, 162], ["t", 463, 290, "?", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 604, 304], "marks": [["t", 141, 290, "no cat", "b", 28], ["oval", 410, 122, 86, 90, "b"], ["t", 463, 290, "I see the cat", "b", 28]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the shape of each thing from the top.",
+  "steps": [
+   "Look at the cup and the box.",
+   "Look down at the cup. What shape?",
+   "A circle. Now look down at the box.",
+   "So cup to circle, box to square."
+  ],
+  "why": "From the top we see only the top of a thing.",
+  "say": [
+   "The cup top is a circle.",
+   "The box top is a square."
+  ],
+  "answer": "The cup goes to the circle. The box goes to the square.",
+  "pic": {
+   "fp": "18i2fmp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 20, 30, 90, 100]]},
+    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["ring", 8, 166, 120, 102]]},
+    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["line", 138, 206, 302, 64, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the shape of each thing from the top.",
+  "steps": [
+   "Look at the box and the ball.",
+   "Look down at the box. What shape?",
+   "A square. Now look down at the ball.",
+   "So box to square, ball to circle."
+  ],
+  "why": "From the top we see only the top of a thing.",
+  "say": [
+   "The box top is a square.",
+   "The ball top is a circle."
+  ],
+  "answer": "The box goes to the square. The ball goes to the circle.",
+  "pic": {
+   "fp": "18i2fmp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 8, 30, 120, 96]]},
+    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["oval", 14, 166, 92, 92]]},
+    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["line", 138, 206, 302, 64, "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the teddy in front of the log.",
+  "steps": [
+   "Look at the 2 teddies.",
+   "Find each teddy. Is the log in the way?",
+   "So the teddy on the right is in front. Circle it."
+  ],
+  "why": "In front means nothing is in the way. We see all of the teddy.",
+  "say": [
+   "This teddy is behind the log.",
+   "This teddy is in front."
+  ],
+  "answer": "The teddy in the picture on the right is in front of the log.",
+  "pic": {
+   "fp": "1sr4pdr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 504, 282]},
+    {"k": "own", "crop": [-10, -10, 504, 282], "marks": [["oval", 86, 56, 80, 100], ["oval", 334, 82, 100, 132]]},
+    {"k": "own", "crop": [-10, -10, 504, 282], "marks": [["path", "M261 -5h214a14 14 0 0 1 14 14v244a14 14 0 0 1 -14 14h-214a14 14 0 0 1 -14 -14v-244a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the seat where the camel is in front.",
+  "steps": [
+   "Look at the camel and the log.",
+   "Seat 1: is the log in the way?",
+   "Now seat 2: is the log in the way?",
+   "So circle seat 2. The camel is in front."
+  ],
+  "why": "In front means nothing is in the way.",
+  "say": [
+   "Seat 1: the camel is behind.",
+   "Seat 2: the camel is in front.",
+   "Circle seat 2."
+  ],
+  "answer": "At seat 2 the camel is in front of the log.",
+  "pic": {
+   "fp": "v0kmxw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 644, 316]},
+    {"k": "own", "crop": [-10, -10, 644, 316], "marks": [["ring", 70, 52, 136, 110], ["t", 141, 294, "?", "k", 30]]},
+    {"k": "own", "crop": [-10, -10, 644, 316], "marks": [["t", 141, 294, "behind", "k", 28], ["ring", 414, 84, 126, 120], ["t", 483, 294, "?", "k", 30]]},
+    {"k": "own", "crop": [-10, -10, 644, 316], "marks": [["t", 141, 294, "behind", "k", 28], ["path", "M351 -5h264a14 14 0 0 1 14 14v246a14 14 0 0 1 -14 14h-264a14 14 0 0 1 -14 -14v-246a14 14 0 0 1 14 -14Z", "b"], ["t", 483, 294, "in front", "b", 28]]}
+   ]
+  },
+  "note": "Then use toys: children sit on each side of a toy log and camel and say where the camel is."
+ },
+ "youdo-1": {
+  "goal": "We find: the picture where we can see the ball.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at the first picture. Is there a ball?",
+   "Now look at the second picture.",
+   "So the second picture has the ball."
+  ],
+  "why": "From one side the box is in the way, so the ball is hidden.",
+  "say": [
+   "No ball here.",
+   "I see the ball here."
+  ],
+  "answer": "We can see the ball in the second picture, on the right.",
+  "pic": {
+   "fp": "180re6m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 568, 284]},
+    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["ring", -4, -4, 270, 240], ["t", 131, 260, "?", "k", 30]]},
+    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["ring", 282, -4, 270, 240]]},
+    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["path", "M295 -5h244a14 14 0 0 1 14 14v214a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-214a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: what Sara sees from the other side.",
+  "steps": [
+   "Look at Ali's picture.",
+   "Ali sees the duck in front of the log.",
+   "From Sara's side, where is the duck?",
+   "So Sara sees the duck behind the log. Circle it."
+  ],
+  "why": "From the other side, in front and behind change places.",
+  "say": [
+   "Ali: the duck is in front.",
+   "Sara: the duck is behind."
+  ],
+  "answer": "Sara sees the picture on the right. The duck is behind the log.",
+  "pic": {
+   "fp": "q83hyk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 524, 422]},
+    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["ring", 116, -5, 272, 202]]},
+    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["oval", 98, 312, 102, 80], ["oval", 336, 284, 114, 74]]},
+    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["path", "M271 205h224a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

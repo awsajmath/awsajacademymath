@@ -347,7 +347,7 @@
   "steps": [
    "The top is 6 squares. The bottom is 6 squares.",
    "The left is 4 squares. The right is 4 squares.",
-   "So opposite sides are equal."
+   "So circle equal. Opposite sides are equal."
   ],
   "why": "The 2 long sides match, and the 2 short sides match.",
   "say": [
@@ -355,7 +355,8 @@
    "Left equals right.",
    "Opposite sides are equal."
   ],
-  "answer": "Opposite sides of a rectangle are equal."
+  "answer": "Opposite sides of a rectangle are equal.",
+  "keep": [{"k": "gk", "p": [["rect", ["6 squares", null, "6 squares", null], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", [null, "4 squares", null, "4 squares"], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", ["6 squares", "4 squares", "6 squares", "4 squares"], {"g": [6, 4]}], ["opt", ["equal", "not equal"], {}]]}]
  },
  "wedo-1": {
   "goal": "We decide: who is right, Reem or Eman?",
