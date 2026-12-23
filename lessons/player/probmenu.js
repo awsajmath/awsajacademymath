@@ -190,7 +190,9 @@
     const r = el.querySelector(':scope > .pm-fb').getBoundingClientRect(); if (!r.width) return false;
     const u0 = +getComputedStyle(el).getPropertyValue('--pmu') || 1, u = Math.max(0.15, Math.min(8, u0 * SIZE / r.width));
     if (Math.abs(u - u0) / u0 < 0.03) return false;
-    el.style.setProperty('--pmu', u.toFixed(4)); return true;
+    el.style.setProperty('--pmu', u.toFixed(4));
+    if (el.classList.contains('pm-slide')) document.documentElement.style.setProperty('--pm-slide-u', u.toFixed(4));      // the Class echo strip leaves room for this corner
+    return true;
   }
   const scaleOf = e => { const r = e.getBoundingClientRect(); return e.offsetWidth ? r.width / e.offsetWidth : 1; };
 
