@@ -75,7 +75,7 @@
     const c = el.cloneNode(true);
     // a table drawn in the picture names the places ("nearest 10", "nearest 100")
     const pic = [...el.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(x => /^nearest\s/i.test(x)).join(' □ ');
-    c.querySelectorAll('.lc > .L, .aval, li > .a, .bar, .title, .badge, .num, .dtag, .wtag, .stars, .star, .hint, .ps-btn, .psb, .pm, .np-strip, .answer').forEach(x => x.remove());
+    c.querySelectorAll('.lc > .L, .aval, li > .a, .bar, .title, .badge, .num, .dtag, .wtag, .stars, .star, .hint, .ps-btn, .psb, .pm, .np-strip, .answer, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('[data-an], .box').forEach(x => { if (c.contains(x)) x.replaceWith(document.createTextNode(' □ ')); });
     return { text: sp(c) + (pic ? ' ' + pic + ' □' : ''), answer: an ? sp(an.cloneNode(true)).replace(/^\s*Answer\s*:?/i, '') : '', boxes };
   }

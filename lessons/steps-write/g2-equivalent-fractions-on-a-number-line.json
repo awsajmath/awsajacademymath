@@ -274,7 +274,8 @@
    "The amount is the same.",
    "Equivalent means the same amount."
   ],
-  "answer": "Equivalent means the same amount."
+  "answer": "Equivalent means the same amount.",
+  "keep": [{"k": "cards", "items": ["1/2", "2/4"]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]], {}]]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]], {}], ["t", "1/2 = 2/4: the same amount", "b", 30]]}]
  },
  "warm-3": {
   "goal": "We find: how many sides a hexagon has.",

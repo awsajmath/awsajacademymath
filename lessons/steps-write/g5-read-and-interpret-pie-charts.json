@@ -361,7 +361,8 @@
     ["3 × 12 = 36. Look at the 2 football parts, 24 and 36. Which is more?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}]],
     ["So decide: did more children choose football at School A? Circle True or False.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"]}
  },
  "exit-1": {
   "goal": "We find: the school where more children chose football.",
@@ -394,9 +395,15 @@
     ["3 × 10 = 30. School B has 56 children. 56 ÷ 8 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "?", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football"]]}]}]],
     ["56 ÷ 8 = 7. Football is 3 parts. 3 × 7 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}]],
     ["So work out 3 × 7. Write both numbers. Circle the school with more.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}, {"k": "cards", "items": ["School A", "School B"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: ?"]]}]}],
+    [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}]}],
+    [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: 21"]]}]}, {"k": "own", "marks": [["path", "M0,1000 h170 v50 h-170 Z", "n"], ["t", 85.0, 1026, "School A", "n", 26], ["path", "M190,1000 h170 v50 h-170 Z", "n"], ["t", 275.0, 1026, "School B", "n", 26], ["ring", -7, 993, 184, 64, "b"]], "crop": [-12, 988, 384, 74], "h": 95}]
    ]
-  },
-  "fill": ["21"]
+  }
  },
  "youdo-0": {
   "goal": "We find: the fruit that the most children chose.",
@@ -485,9 +492,14 @@
     ["Bus is 1 of 4 equal parts. School A has 40 children. 40 ÷ 4 = ?", [{"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "?", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}]}]],
     ["40 ÷ 4 = 10. School B has 80 children. 80 ÷ 4 = ?", [{"k": "own", "marks": [["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "?", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}]],
     ["So write both numbers. Are they the same? Circle Yes or No. Say why.", [{"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "?", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}, {"k": "cards", "items": ["Yes", "No, because ..."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"], ["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}]}],
+    [{"k": "own", "marks": [["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "20", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus: 10"]]}, {"lab": "School B", "n": [4, 20, "20", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus: 20"]]}]}, {"k": "own", "marks": [["path", "M0,1000 h90 v50 h-90 Z", "n"], ["t", 45.0, 1026, "Yes", "n", 26], ["path", "M110,1000 h90 v50 h-90 Z", "n"], ["t", 155.0, 1026, "No", "n", 26], ["ring", 103, 993, 104, 64, "b"]], "crop": [-12, 988, 224, 74], "h": 95}]
    ]
-  },
-  "fill": ["20", "20", "20", "20"]
+  }
  },
  "youdo-4": {
   "goal": "We decide: which sentences are true?",

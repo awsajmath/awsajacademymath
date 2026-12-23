@@ -303,7 +303,8 @@
    "One group has 3, not 2.",
    "They are not equal groups."
   ],
-  "answer": "No. One group has 3, not 2."
+  "answer": "No. One group has 3, not 2.",
+  "keep": [{"k": "gk", "p": [["row", ["grp", 3, 2, {}], ["grp", 1, 3, {}], {"gap": 14}], ["opt", ["Yes", "No"], {}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {}], ["grp", 1, 3, {}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["?"]}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["3"]}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["3"]}], {"gap": 14}], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-0": {
   "goal": "We find: how many are in each group.",

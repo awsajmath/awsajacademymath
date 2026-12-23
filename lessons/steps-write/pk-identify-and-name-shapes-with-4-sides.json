@@ -1,191 +1,426 @@
 {
  "exit-0": {
-  "goal": "We find: the shapes with 4 sides. We circle them.",
+  "goal": "We find: the shapes with 4 sides.",
   "steps": [
-   "Point to each shape.",
-   "Put a finger on one side. Count each side once.",
-   "Square: 1, 2, 3, 4 sides. Circle it.",
-   "Rectangle: 1, 2, 3, 4 sides. Circle it.",
-   "Other shapes: not 4 sides. Do not circle them.",
+   "Look at the 4 shapes.",
+   "Count the sides of each shape.",
    "So circle the square and the rectangle."
   ],
-  "why": "The square and the rectangle each have 4 straight sides.",
+  "why": "Squares and rectangles have 4 straight sides.",
   "say": [
-   "Count the sides.",
-   "The square and the rectangle",
-   "have 4 sides."
+   "Square: 4 sides.",
+   "Rectangle: 4 sides."
   ],
-  "answer": "I circle the square and the rectangle because they have 4 sides.",
-  "note": "Answer key is empty; answer taken from the guide (square and rectangle). The other shapes on the card are not named."
+  "answer": "The square and the rectangle have 4 sides.",
+  "note": "Answer key is empty; answer taken from the guide (square and rectangle). The other shapes on the card are not named.",
+  "pic": {
+   "fp": "jv8zo6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 648, 160]},
+    {"k": "own", "crop": [-8, -8, 648, 160], "marks": [["t", 48, 138, "4", "k", 30], ["t", 205, 138, "0", "k", 30], ["t", 388, 138, "?", "k", 30], ["t", 573, 138, "3", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 648, 160], "marks": [["t", 48, 138, "4", "k", 30], ["t", 205, 138, "0", "k", 30], ["t", 388, 138, "4", "b", 36], ["t", 573, 138, "3", "k", 30], ["path", "M10 7h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"], ["path", "M324 11h129a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many sides the square has.",
   "steps": [
-   "Put a finger on side 1. Mark the start.",
-   "Trace sides 2, 3 and 4.",
-   "Stop back at the start.",
+   "Look at the square.",
+   "Trace side 1. Then 2 and 3.",
+   "Trace the last side. How many?",
    "So the square has 4 sides."
   ],
-  "why": "We traced each side once and counted 4, all the same.",
+  "why": "We trace each side once and count.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "1, 2, 3, 4 sides.",
-   "It is a square."
+   "1, 2, 3, 4.",
+   "The square has 4 sides."
   ],
-  "answer": "This shape is a square. It has 4 sides."
+  "answer": "The square has 4 sides. This shape is a square. It has 4 sides.",
+  "pic": {
+   "fp": "1hq7tpc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 236, 236], "marks": [["fill", 98, 6, 30, 34, "w"], ["fill", 192, 97, 30, 34, "w"], ["fill", 98, 192, 30, 34, "w"], ["fill", 6, 97, 30, 34, "w"]]},
+    {"k": "own", "crop": [-6, -6, 236, 236], "marks": [["fill", 6, 97, 30, 34, "w"], ["t", 20, 113, "?", "k", 36], ["line", 44, 44, 180, 44, "r"], ["line", 180, 44, 180, 180, "r"], ["line", 180, 180, 44, 180, "r"]]},
+    {"k": "own", "crop": [-6, -6, 236, 236], "marks": [["fill", 6, 97, 30, 34, "w"], ["t", 20, 113, "?", "k", 36], ["line", 44, 44, 180, 44, "r"], ["line", 180, 44, 180, 180, "r"], ["line", 180, 180, 44, 180, "r"], ["line", 44, 180, 44, 44, "r"]]},
+    {"k": "own", "crop": [-6, -6, 236, 236], "marks": [["line", 44, 44, 180, 44, "r"], ["line", 180, 44, 180, 180, "r"], ["line", 180, 180, 44, 180, "r"], ["line", 44, 180, 44, 44, "r"], ["oval", 2, 95, 36, 36, "b"]]}
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: how many sides the rectangle has.",
   "steps": [
-   "Put a finger on side 1. Mark the start.",
-   "Trace each side once: 1, 2, 3, 4.",
-   "Find the 2 long sides and the 2 short sides.",
+   "Look at the rectangle.",
+   "Trace each side. Count.",
+   "Find the 2 long sides.",
    "So the rectangle has 4 sides."
   ],
-  "why": "It has 2 long sides and 2 short sides: 4 sides in all.",
+  "why": "A rectangle has 2 long sides and 2 short sides.",
   "say": [
-   "A rectangle has",
-   "2 long sides, 2 short sides.",
-   "1, 2, 3, 4 sides.",
-   "It is a rectangle."
+   "2 long, 2 short.",
+   "The rectangle has 4 sides."
   ],
-  "answer": "This shape is a rectangle. It has 4 sides."
+  "answer": "The rectangle has 4 sides. This shape is a rectangle. It has 4 sides.",
+  "pic": {
+   "fp": "ffuna3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 318, 222], "marks": [["fill", 138, 6, 30, 34, "w"], ["fill", 273, 90, 30, 34, "w"], ["fill", 138, 178, 30, 34, "w"], ["fill", 6, 90, 30, 34, "w"]]},
+    {"k": "own", "crop": [-6, -6, 318, 222], "marks": [["fill", 6, 90, 30, 34, "w"], ["t", 20, 106, "?", "k", 36], ["line", 44, 44, 261.6, 44, "r"], ["line", 261.6, 44, 261.6, 166.4, "r"], ["line", 261.6, 166.4, 44, 166.4, "r"], ["line", 44, 166.4, 44, 44, "r"]]},
+    {"k": "own", "crop": [-6, -6, 318, 222], "marks": [["fill", 6, 90, 30, 34, "w"], ["t", 20, 106, "?", "k", 36], ["line", 44, 44, 261.6, 44, "y"], ["line", 44, 166.4, 261.6, 166.4, "y"], ["line", 261.6, 44, 261.6, 166.4, "r"], ["line", 44, 44, 44, 166.4, "r"]]},
+    {"k": "own", "crop": [-6, -6, 318, 222], "marks": [["line", 44, 44, 261.6, 44, "y"], ["line", 44, 166.4, 261.6, 166.4, "y"], ["line", 261.6, 44, 261.6, 166.4, "r"], ["line", 44, 44, 44, 166.4, "r"], ["oval", 2, 88, 36, 36, "b"]]}
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the shapes with 4 sides.",
   "steps": [
-   "Point to one shape. Count its sides.",
-   "Square: 4 sides.",
-   "Tall rectangle: 4 sides.",
-   "Wide rectangle: 4 sides.",
-   "The other 2 shapes: not 4 sides.",
-   "So the square, the tall rectangle and the wide rectangle have 4 sides."
+   "Look at the 5 shapes.",
+   "Count the sides of each shape.",
+   "So 3 shapes have 4 sides."
   ],
-  "why": "Each of them has 4 straight sides. Color does not matter.",
+  "why": "Squares and rectangles have 4 straight sides.",
   "say": [
    "Count the sides.",
-   "The square and the 2 rectangles",
-   "have 4 sides."
+   "4 sides: square, rectangles."
   ],
-  "answer": "The square, the tall rectangle and the wide rectangle have 4 sides."
+  "answer": "The square, the tall rectangle and the wide rectangle have 4 sides.",
+  "pic": {
+   "fp": "19ufdhp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 588, 152]},
+    {"k": "own", "crop": [-8, -8, 588, 152], "marks": [["t", 40, 124, "4", "k", 30], ["t", 159, 124, "0", "k", 30], ["t", 264, 124, "4", "k", 30], ["t", 357, 124, "3", "k", 30], ["t", 510, 124, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 588, 152], "marks": [["t", 40, 124, "4", "k", 30], ["t", 159, 124, "0", "k", 30], ["t", 264, 124, "4", "k", 30], ["t", 357, 124, "3", "k", 30], ["t", 510, 124, "4", "b", 36], ["path", "M11 6h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"], ["path", "M249 1h30a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"], ["path", "M460 10h100a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We decide: which shapes have 4 sides, and which do not.",
+  "goal": "We find: which hoop each shape goes in.",
   "steps": [
-   "Rectangle: 4 sides. It goes in the 4 sides hoop.",
-   "Turned square: 4 sides. It goes in the 4 sides hoop.",
-   "Circle: no straight sides. Not 4 sides.",
-   "Triangle: 3 sides. Not 4 sides.",
-   "So 4 sides: rectangle, square. Not 4 sides: circle, triangle."
+   "Look at the 2 hoops.",
+   "Count the sides of each shape.",
+   "So 4 sides go in the left hoop."
   ],
-  "why": "The rectangle and the square have 4 sides; the circle has 0 and the triangle has 3.",
+  "why": "We sort by the number of sides.",
   "say": [
-   "Count the sides.",
-   "Then pick the hoop.",
-   "The rectangle and the square",
-   "have 4 sides."
+   "4 sides: rectangle, square.",
+   "Not 4: circle, triangle."
   ],
-  "answer": "The rectangle and the turned square have 4 sides. The circle and the triangle do not have 4 sides."
+  "answer": "4 sides: the rectangle and the turned square. Not 4 sides: the circle and the triangle.",
+  "pic": {
+   "fp": "1kkg32q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 544, 292]},
+    {"k": "own", "crop": [-8, -8, 544, 292], "marks": [["t", 83, 264, "4", "k", 30], ["t", 172, 264, "4", "k", 30], ["t", 366, 264, "0", "k", 30], ["t", 440, 264, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 544, 292], "marks": [["t", 83, 264, "4", "k", 30], ["t", 172, 264, "4", "k", 30], ["t", 366, 264, "0", "k", 30], ["t", 440, 264, "3", "b", 36], ["oval", -5, 90, 256, 158, "b"]]}
+   ]
+  }
  },
  "wedo-2": {
-  "goal": "We decide: is the turned shape still a square?",
+  "goal": "We find: if the turned shape is still a square.",
   "steps": [
-   "Count the sides of the square: 4.",
-   "Turn it onto a corner.",
-   "Count the sides again: 1, 2, 3, 4.",
-   "Check: the sides are still all the same.",
-   "So yes, it is still a square."
+   "Look at the 2 squares.",
+   "Count the sides of the first one.",
+   "Now count the turned one.",
+   "So 4 sides: still a square."
   ],
-  "why": "Turning does not change it: it still has 4 sides, all the same.",
+  "why": "Turning a shape does not change it.",
   "say": [
-   "Turning does not change the shape.",
-   "1, 2, 3, 4.",
-   "Yes, it is still a square."
+   "4 sides and 4 sides.",
+   "It is still a square."
   ],
-  "answer": "Yes, it still has 4 sides, so it is still a square."
+  "answer": "Yes. It still has 4 sides. It is still a square.",
+  "pic": {
+   "fp": "cza1qg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-30, -14, 340, 162]},
+    {"k": "own", "crop": [-30, -14, 340, 162], "marks": [["t", 52, 4, "1", "k", 30], ["t", 118, 66, "2", "k", 30], ["t", 52, 130, "3", "k", 30], ["t", -14, 66, "4", "k", 30]]},
+    {"k": "own", "crop": [-30, -14, 340, 162], "marks": [["t", 52, 4, "1", "k", 30], ["t", 118, 66, "2", "k", 30], ["t", 52, 130, "3", "k", 30], ["t", -14, 66, "4", "k", 30], ["line", 230, 4, 292, 66, "r"], ["line", 292, 66, 230, 128, "r"], ["line", 230, 128, 168, 66, "r"], ["line", 168, 66, 230, 4, "r"], ["t", 274, 26, "1", "k", 30], ["t", 274, 108, "2", "k", 30], ["t", 186, 108, "3", "k", 30], ["t", 186, 26, "?", "k", 30]]},
+    {"k": "own", "crop": [-30, -14, 340, 162], "marks": [["t", 52, 4, "1", "k", 30], ["t", 118, 66, "2", "k", 30], ["t", 52, 130, "3", "k", 30], ["t", -14, 66, "4", "k", 30], ["t", 274, 26, "1", "k", 30], ["t", 274, 108, "2", "k", 30], ["t", 186, 108, "3", "k", 30], ["t", 186, 26, "4", "b", 38], ["path", "M230 -8L304 66L230 140L156 66Z", "b"]]}
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: how many sticks make a square.",
   "steps": [
-   "A square has 4 sides.",
-   "Each stick makes 1 side.",
-   "Join the ends at the corners. Leave no gaps.",
-   "Count the sticks: 1, 2, 3, 4.",
+   "Look at the sticks.",
+   "Touch each stick. Count.",
    "So 4 sticks make a square."
   ],
-  "why": "A square has 4 sides, and each stick is 1 side.",
+  "why": "Each stick makes 1 side. A square has 4 sides.",
   "say": [
-   "4 sticks make 4 sides.",
-   "1, 2, 3, 4.",
-   "I make a square."
+   "1, 2, 3, 4 sticks.",
+   "4 sticks make a square."
   ],
-  "answer": "4 sticks make a square."
+  "answer": "4 sticks make a square.",
+  "pic": {
+   "fp": "n696yt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 330, 166]},
+    {"k": "own", "crop": [-8, -8, 330, 166], "marks": [["t", 75, 14, "1", "k", 26], ["t", 136, 75, "2", "k", 26], ["t", 75, 136, "3", "k", 26], ["t", 14, 75, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 330, 166], "marks": [["t", 75, 14, "1", "k", 26], ["t", 136, 75, "2", "k", 26], ["t", 75, 136, "3", "k", 26], ["t", 14, 75, "4", "b", 34], ["path", "M10 -4h130a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
-   "Look at each shape.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is in the middle. Circle it."
+   "Look at A, B and C.",
+   "Count the sides of each shape.",
+   "So B is the square. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 straight sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "4 sides, all the same.",
+   "B is the square."
   ],
-  "answer": "I circle the square in the middle."
+  "answer": "B, in the middle, is the square.",
+  "pic": {
+   "fp": "lopcka",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 610, 186]},
+    {"k": "own", "crop": [-8, -8, 610, 186], "marks": [["t", 124, 152, "0", "k", 30], ["t", 324, 152, "4", "k", 30], ["t", 527, 152, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 610, 186], "marks": [["t", 124, 152, "0", "k", 30], ["t", 324, 152, "4", "k", 30], ["t", 527, 152, "3", "b", 36], ["path", "M277 6h94a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-1": {
-  "goal": "We find: the shapes with 4 sides. We color them.",
+  "goal": "We find: the shapes with 4 sides to color.",
   "steps": [
+   "Look at A, B and C.",
    "Count the sides of each shape.",
-   "Rectangle: 4 sides. Color it.",
-   "Square: 4 sides. Color it.",
-   "Other shapes: not 4 sides. Do not color them.",
-   "So color the rectangle and the square."
+   "So color A and C."
   ],
-  "why": "The rectangle and the square each have 4 straight sides.",
+  "why": "A rectangle and a square have 4 sides.",
   "say": [
-   "Count the sides.",
-   "The rectangle and the square",
-   "have 4 sides."
+   "A has 4 sides.",
+   "C has 4 sides.",
+   "Color A and C."
   ],
-  "answer": "I color the rectangle and the square."
+  "answer": "Color A (the rectangle) and C (the square).",
+  "pic": {
+   "fp": "719voc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 618, 182]},
+    {"k": "own", "crop": [-8, -8, 618, 182], "marks": [["t", 125, 148, "4", "k", 30], ["t", 350, 148, "0", "k", 30], ["t", 546, 148, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 618, 182], "marks": [["t", 125, 148, "4", "k", 30], ["t", 350, 148, "0", "k", 30], ["t", 546, 148, "4", "b", 36], ["paint", "M64 30.4L186.9 30.4L186.9 99.5L64 99.5Z", "g", 1], ["paint", "M507.9 26.6L584.6999999999999 26.6L584.6999999999999 103.4L507.9 103.4Z", "b", 1]]}
+   ]
+  }
  },
  "youdo-2": {
-  "goal": "We find: the rectangle. We circle it.",
+  "goal": "We find: the rectangle.",
   "steps": [
+   "Look at A, B and C.",
    "Count the sides of each shape.",
    "Find 2 long sides and 2 short sides.",
-   "It stands up tall. It is still a rectangle.",
-   "So the tall rectangle is on the right. Circle it."
+   "So C is the rectangle. Circle it."
   ],
-  "why": "It has 2 long sides and 2 short sides, so it is a rectangle.",
+  "why": "A rectangle has 2 long sides and 2 short sides.",
   "say": [
-   "A rectangle has",
-   "2 long sides, 2 short sides.",
-   "The tall shape is a rectangle."
+   "2 long, 2 short.",
+   "C is the rectangle."
   ],
-  "answer": "I circle the tall rectangle on the right."
+  "answer": "C, the tall rectangle on the right, is the rectangle.",
+  "pic": {
+   "fp": "2vxyra",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 558, 182]},
+    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "?", "k", 30], ["line", 474.8, 17, 474.8, 109, "y"], ["line", 524.4, 17, 524.4, 109, "y"], ["line", 474.8, 17, 524.4, 17, "r"], ["line", 474.8, 109, 524.4, 109, "r"]]},
+    {"k": "own", "crop": [-8, -8, 558, 182], "marks": [["t", 107, 146, "0", "k", 30], ["t", 310, 146, "3", "k", 30], ["t", 500, 146, "4", "b", 36], ["path", "M468 -4h64a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-3": {
-  "goal": "We decide: how to draw a shape with 4 sides.",
+  "goal": "We find: a shape with 4 sides we can draw.",
   "steps": [
-   "Draw 4 dots, like the corners of a box.",
+   "Draw 4 dots for corners.",
    "Join 2 dots with a straight line.",
-   "Join the other dots. Make 4 straight sides.",
-   "Count the sides: 1, 2, 3, 4.",
-   "So my shape has 4 sides. It is a square or a rectangle."
+   "Join the rest. Count the sides.",
+   "So here is 1 way."
   ],
-  "why": "It has 4 straight sides that join at 4 corners.",
+  "why": "A shape with 4 straight sides can be a square or a rectangle.",
   "say": [
-   "4 straight sides",
-   "join at 4 corners.",
-   "A square or a rectangle."
+   "4 dots, 4 sides.",
+   "A rectangle."
   ],
-  "answer": "I draw a square or a rectangle with 4 straight sides."
+  "answer": "Here is a rectangle. It has 4 straight sides.",
+  "pic": {
+   "fp": "1ikfc20",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"]]},
+    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["line", 74, 50, 254, 50, "r"], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"]]},
+    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["line", 74, 50, 254, 50, "r"], ["line", 254, 50, 254, 160, "r"], ["line", 254, 160, 74, 160, "r"], ["line", 74, 160, 74, 50, "r"], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"], ["t", 164, 32, "1", "k", 30], ["t", 278, 105, "2", "k", 30], ["t", 164, 186, "3", "k", 30], ["t", 50, 105, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["paint", "M74 50L254 50L254 160L74 160Z", "g", 1], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"], ["t", 164, 32, "1", "k", 30], ["t", 278, 105, "2", "k", 30], ["t", 164, 186, "3", "k", 30], ["t", 50, 105, "4", "b", 38]]}
+   ]
+  },
+  "note": "Any closed shape with 4 straight sides is right, such as a square or a rectangle."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count.",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 150, 150]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 32.6, 105.4, "3", "k", 30], ["t", 105.4, 105.4, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 32.6, 105.4, "3", "k", 30], ["t", 105.4, 105.4, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. Count.",
+   "So there are 3 apples."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 apples."
+  ],
+  "answer": "There are 3 apples.",
+  "pic": {
+   "fp": "1x0ndg0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 320, 104]},
+    {"k": "own", "crop": [-6, -6, 320, 104], "marks": [["t", 46, 54, "1", "k", 30], ["t", 154, 54, "2", "k", 30], ["t", 262, 54, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 320, 104], "marks": [["t", 46, 54, "1", "k", 30], ["t", 154, 54, "2", "k", 30], ["t", 262, 54, "3", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the big teddy.",
+  "steps": [
+   "Look at the 2 teddies.",
+   "Look at each teddy. Which is bigger?",
+   "So teddy B is big. Circle it."
+  ],
+  "why": "Big means it takes up more space.",
+  "say": [
+   "Teddy B is bigger.",
+   "It takes more space."
+  ],
+  "answer": "Teddy B, on the right, is the big teddy.",
+  "pic": {
+   "fp": "2jeeze",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -10, 412, 174]},
+    {"k": "own", "crop": [-8, -10, 412, 174], "marks": [["ring", 44, 28, 98, 98], ["ring", 240, -2, 158, 158]]},
+    {"k": "own", "crop": [-8, -10, 412, 174], "marks": [["path", "M252 -4h134a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find each ball. Is it under the top?",
+   "So the right ball is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "This ball is under the table."
+  ],
+  "answer": "The second picture. The ball is under the table.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 436, 186]},
+    {"k": "own", "crop": [-10, -10, 436, 186], "marks": [["oval", 72.8, 33.599999999999994, 50.4, 50.4, "y"], ["oval", 292.8, 94.6, 50.4, 50.4, "y"], ["line", 265, 82, 371, 82, "o"], ["line", 45, 82, 151, 82, "o"]]},
+    {"k": "own", "crop": [-10, -10, 436, 186], "marks": [["path", "M230 -4h176a14 14 0 0 1 14 14v146a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-146a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Look at the cubes.",
+   "Touch each cube. Count.",
+   "So there are 4 cubes."
+  ],
+  "why": "We touch each cube once. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 cubes."
+  ],
+  "answer": "There are 4 cubes.",
+  "pic": {
+   "fp": "1dd06hu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 464, 110]},
+    {"k": "own", "crop": [-6, -6, 464, 110], "marks": [["t", 36, 62, "1", "k", 30], ["t", 154, 62, "2", "k", 30], ["t", 272, 62, "3", "k", 30], ["t", 391, 62, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 464, 110], "marks": [["t", 36, 62, "1", "k", 30], ["t", 154, 62, "2", "k", 30], ["t", 272, 62, "3", "k", 30], ["t", 391, 62, "4", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the straight line.",
+  "steps": [
+   "Look at line A and line B.",
+   "Trace each line. Does it bend?",
+   "So line A is straight. Circle it."
+  ],
+  "why": "A straight line does not bend.",
+  "say": [
+   "Line A does not bend.",
+   "It is straight."
+  ],
+  "answer": "Line A is straight.",
+  "pic": {
+   "fp": "1dtd6iq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 553, 152]},
+    {"k": "own", "crop": [-8, -8, 553, 152], "marks": [["line", 85.5, 68, 225.5, 68, "r"], ["path", "M362 104Q432 -8 502 104", "r"]]},
+    {"k": "own", "crop": [-8, -8, 553, 152], "marks": [["path", "M68 -4h175a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-175a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

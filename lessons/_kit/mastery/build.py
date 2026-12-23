@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Mastery Practice (Tim, 23 Dec): writes lessons/<slug>/mastery.js from content.py and links it in the lesson's page.
+  python3 lessons/_kit/mastery/build.py          write
+  python3 lessons/_kit/mastery/build.py --check  list what is out of date
+The lesson's player (lessons/player/mastery.js) makes the slides from it, lessons/mastery/?l=<slug> its paper and key."""
+import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from content import LESSONS
+from draw import T, keep, plain
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+fill = lambda s: re.sub(r'\[\[(?:w\|)?(.*?)\]\]', r'\1', plain(s))
+
+
+def prob(p):
+    return dict(prompt=T(keep(p['prompt'])), q=p['q'], text=plain(p['prompt']), ck=[T(x) for x in p['how']], how=[fill(x) for x in p['how']],
+                done=p['done'], ans=T(p['ans']), atext=p['ans'], tools=p['tools'], say=list(p['say']), pic=p['pic'], make=p['make'], see=p['see'])
+
+
+def data(slug, l):
+    return dict(slug=slug, grade=l['grade'], cls=l['cls'], std=l['std'], title=l['title'],
+                types=[dict(name=t['name'], chart=t['chart'], finish=[prob(p) for p in t['finish']], own=[prob(p) for p in t['own']]) for t in l['types']],
+                exit=[prob(p) for p in l['exit']])
+
+
+TAG = '<script src="mastery.js"></script>\n<script src="../player/mastery.js"></script>\n'
+CSS = '<link rel="stylesheet" href="../player/mastery.css">\n'
+
+
+def page(h):
+    if '../player/mastery.js' not in h:
+        h = h.replace('<script src="../player/tools.js"></script>', TAG + '<script src="../player/tools.js"></script>', 1)
+    if '../player/mastery.css' not in h:
+        h = h.replace('<link rel="stylesheet" href="../player/nav.css">', CSS + '<link rel="stylesheet" href="../player/nav.css">', 1)
+    assert '../player/mastery.js' in h and '../player/mastery.css' in h
+    return h
+
+
+def main():
+    stale = []
+    for slug, l in LESSONS.items():
+        d = os.path.join(ROOT, 'lessons', slug)
+        js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'
+        for f, make in (('mastery.js', lambda _: js), ('index.html', page)):
+            p = os.path.join(d, f)
+            old = open(p, encoding='utf-8', newline='').read() if os.path.isfile(p) else ''
+            new = make(old)
+            if new != old:
+                stale.append(f'{slug}/{f}')
+                if '--check' not in sys.argv:
+                    open(p, 'w', encoding='utf-8', newline='').write(new)
+    print('\n'.join(stale) or 'up to date')
+    sys.exit(1 if stale and '--check' in sys.argv else 0)
+
+
+if __name__ == '__main__':
+    main()

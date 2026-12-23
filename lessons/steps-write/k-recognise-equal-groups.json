@@ -143,7 +143,8 @@
    "3 is the same as 3.",
    "3 is equal to 3."
   ],
-  "answer": "Yes, 3 is the same as 3."
+  "answer": "Yes, 3 is the same as 3.",
+  "keep": [0, {"k": "arr", "r": 2, "c": 3, "rcuts": [1], "hc": [0, 1, 2]}, [{"k": "arr", "r": 2, "c": 3, "rcuts": [1], "hc": [0, 1, 2]}, {"k": "gk", "p": [["t", "0 left over", "n", 28]]}], [{"k": "arr", "r": 2, "c": 3, "rcuts": [1], "hc": [0, 1, 2]}, {"k": "gk", "p": [["eq", "3 = 3", 38], ["eq", "{b:Yes}", 38]]}]]
  },
  "pre-0": {
   "goal": "We find: how many counters are on the plate.",

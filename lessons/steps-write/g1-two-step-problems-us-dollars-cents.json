@@ -334,8 +334,8 @@
   "goal": "We find: how much more the book and the game cost than the cap.",
   "steps": [
    "Step 1: the book and the game cost 6 + 12 = 18.",
-   "Step 2: compare with the cap: 18 − 9 = 9.",
-   "So the book and the game cost QR 9 more."
+   "Step 2: compare with the cap. Find 18 − 9.",
+   "So the book and the game cost QR 9 more. 18 − 9 = 9."
   ],
   "why": "The gap between the 2 bars is how much more.",
   "say": [
@@ -343,7 +343,8 @@
    "18 − 9 = 9.",
    "QR 9 more."
   ],
-  "answer": "The book and the game cost QR 9 more than the cap."
+  "answer": "The book and the game cost QR 9 more than the cap.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [12, "12", "b"]]]], {"top": "18"}], ["eq", "6 + 12 = 18", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "?", "e"]]]], {"top": "18"}], ["eq", "18 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "9 more", "y"]]]], {"top": "18"}], ["eq", "18 − 9 = {b:9}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: the other part of QR 10.",

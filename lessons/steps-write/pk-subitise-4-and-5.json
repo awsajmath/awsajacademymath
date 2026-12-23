@@ -1,21 +1,509 @@
 {
  "warm-1": {
-  "goal": "We find: the circles. We color them.",
+  "goal": "We find: the shapes that are circles.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger around each edge.",
-   "1st shape: round, no corners. A circle.",
-   "2nd shape: 3 corners. Not a circle.",
-   "3rd shape: round, no corners. A circle.",
-   "So color the 1st and 3rd shapes. They are circles."
+   "Touch each shape. Find the corners.",
+   "So color the 2 round shapes. They are circles."
   ],
-  "why": "The 1st and 3rd shapes are round with no corners, so they are circles.",
+  "why": "A circle is round all the way with no corners.",
   "say": [
-   "A circle is round.",
-   "No corners.",
-   "I color the 1st",
-   "and the 3rd shapes."
+   "A circle has no corners.",
+   "The middle shape has 3 corners.",
+   "Color the 2 circles."
   ],
-  "answer": "I color the 1st and 3rd shapes, the circles."
+  "answer": "The 1st shape and the 3rd shape are circles. Color them.",
+  "pic": {
+   "fp": "1fdtiq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["dot", 212, 27, "r"], ["dot", 160, 104, "r"], ["dot", 264, 104, "r"]]},
+    {"k": "own", "marks": [["paint", "M17 62a45 45 0 1 0 90 0a45 45 0 1 0 -90 0Z", "r", 1], ["paint", "M317 62a45 45 0 1 0 90 0a45 45 0 1 0 -90 0Z", "r", 1]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Point and say: 1, 2, 3.",
+   "What number comes next?",
+   "So the next number is 4."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "1, 2, 3.",
+   "1 more than 3 is 4.",
+   "The next number is 4."
+  ],
+  "answer": "The next number is 4.",
+  "pic": {
+   "fp": "1w8f0ck",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 346.4, 84.0]},
+    {"k": "own", "marks": [["ring", 262, 2, 80, 80]], "crop": [0.0, 0.0, 346.4, 84.0]},
+    {"k": "own", "marks": [["fill", 268, 8, 68, 68, "w"], ["t", 302, 42, "4", "b", 56]], "crop": [0.0, 0.0, 346.4, 84.0]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find the ball below the table top.",
+   "So circle the ball under the table."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "This ball is under the table."
+  ],
+  "answer": "In the 2nd picture the ball is under the table. Circle it.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["oval", 74, 35, 48, 48], ["oval", 294, 96, 48, 48]]},
+    {"k": "own", "marks": [["oval", 292, 94, 52, 52, "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Read: apple, banana, apple, banana, apple.",
+   "Apple, banana. That part repeats.",
+   "What comes next after apple?",
+   "So circle the banana."
+  ],
+  "why": "A pattern repeats the same part again and again.",
+  "say": [
+   "Apple, banana, apple, banana.",
+   "After apple comes banana."
+  ],
+  "answer": "The banana comes next. Circle the banana.",
+  "pic": {
+   "fp": "1prv2ai",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, -6.8, 464.8, 179.0]},
+    {"k": "own", "marks": [["ring", 4, 0, 134, 68]], "crop": [0.0, -6.8, 464.8, 179.0]},
+    {"k": "own", "marks": [["ring", 388, -2, 72, 72]], "crop": [0.0, -6.8, 464.8, 179.0]},
+    {"k": "own", "marks": [["path", "M252 83h56a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -6.8, 464.8, 179.0]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many dots are on the plate.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "The dots make a triangle. How many?",
+   "So circle 3. There are 3 dots."
+  ],
+  "why": "A triangle of dots shows 3, so we see it at once.",
+  "say": [
+   "The dots make a triangle.",
+   "A triangle shows 3.",
+   "Circle 3."
+  ],
+  "answer": "There are 3 dots. Circle 3. Then show 3 fingers.",
+  "pic": {
+   "fp": "1945c5z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.1, 0.0, 299.1, 275.1]},
+    {"k": "own", "marks": [["path", "M147 54.2L122.2 99.6L171.8 99.6Z", "y"]], "crop": [-5.1, 0.0, 299.1, 275.1]},
+    {"k": "own", "marks": [["path", "M147 54.2L122.2 99.6L171.8 99.6Z", "y"], ["path", "M14 178h50a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.1, 0.0, 299.1, 275.1]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many cars there are.",
+  "steps": [
+   "Touch each car. Count them.",
+   "Count the cars. How many?",
+   "So circle 4. There are 4 cars."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 cars. Circle 4."
+  ],
+  "answer": "There are 4 cars. Circle 4.",
+  "pic": {
+   "fp": "1ie408z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 364.0, 198.8]},
+    {"k": "own", "marks": [["t", 41, 92, "1", "k", 25.7], ["t", 135, 92, "2", "k", 25.7], ["t", 229, 92, "3", "k", 25.7], ["t", 323, 92, "?", "k", 25.7]], "crop": [0.0, 0.0, 364.0, 198.8]},
+    {"k": "own", "marks": [["t", 41, 92, "1", "k", 25.7], ["t", 135, 92, "2", "k", 25.7], ["t", 229, 92, "3", "k", 25.7], ["t", 323, 92, "4", "b", 25.7], ["path", "M157 102h50a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 364.0, 198.8]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many dots we see at once.",
+  "steps": [
+   "Look at the dots. Do not count.",
+   "See 2 on top and 2 below.",
+   "So I see 4. Show 4 fingers."
+  ],
+  "why": "2 and 2 make 4, so we see 4 at once.",
+  "say": [
+   "2 on top, 2 below.",
+   "2 and 2 make 4.",
+   "Show 4 fingers."
+  ],
+  "answer": "There are 4 dots. I can see 4 without counting. Show 4 fingers.",
+  "pic": {
+   "fp": "oz6zwe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 492, 256]},
+    {"k": "own", "marks": [["ring", 64, 64, 120, 42], ["ring", 64, 143, 120, 42]], "crop": [-6, -4, 492, 256]},
+    {"k": "own", "marks": [["t", 300, 130, "4", "b", 52], ["path", "M352 20h114a14 14 0 0 1 14 14v194a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-194a14 14 0 0 1 14 -14Z", "b"]], "crop": [-6, -4, 492, 256]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many dots we see at once.",
+  "steps": [
+   "Look at the dots. Do not count.",
+   "See 2 dots and 3 dots.",
+   "So I see 5. Show 5 fingers."
+  ],
+  "why": "2 and 3 make 5, so we see 5 at once.",
+  "say": [
+   "2 dots and 3 dots.",
+   "2 and 3 make 5.",
+   "Show 5 fingers."
+  ],
+  "answer": "There are 5 dots. I can see 5 without counting. Show 5 fingers.",
+  "pic": {
+   "fp": "oz6zwe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 28, 112, 84, 44], ["ring", 114, 112, 126, 44]]},
+    {"k": "own", "marks": [["t", 306, 180, "5", "b", 52], ["path", "M358 24h112a14 14 0 0 1 14 14v196a14 14 0 0 1 -14 14h-112a14 14 0 0 1 -14 -14v-196a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many dots we see at once.",
+  "steps": [
+   "Look at the new plate of dots.",
+   "See 2 on top and 2 below.",
+   "So I see 4. Show 4 fingers."
+  ],
+  "why": "2 and 2 make 4, so we see 4 at once.",
+  "say": [
+   "2 on top, 2 below.",
+   "2 and 2 make 4.",
+   "Show 4 fingers."
+  ],
+  "answer": "There are 4 dots. I can see 4 without counting. Show 4 fingers.",
+  "pic": {
+   "fp": "oz6zwe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 800, 236]},
+    {"k": "own", "marks": [["ring", 500, 60, 108, 36], ["ring", 500, 133, 108, 36]], "crop": [-4, -4, 800, 236]},
+    {"k": "own", "marks": [["paint", "M754.1 138.7L754.2 150.4L755.6 162.6L755.3 164.4L753.8 166.1L750.8 166.9L719.2 166.9L716.7 166.3L715.0 165.0L714.4 162.4L715.8 150.4L716.1 138.9L713.7 137.2L711.2 134.7L708.0 130.1L705.7 124.5L704.1 115.9L703.8 108.9L704.1 100.2L705.1 92.1L706.5 84.7L698.4 61.1L691.4 39.8L691.6 38.3L692.4 36.4L693.7 35.0L695.6 33.9L699.3 33.5L701.2 34.2L702.7 35.6L703.8 37.7L717.8 73.6L718.2 73.8L711.6 23.0L712.4 20.1L713.3 18.9L715.0 17.5L719.0 16.7L722.1 17.5L724.2 19.4L725.2 21.7L733.1 65.1L733.5 65.4L737.4 15.7L738.1 13.3L739.5 11.6L741.5 10.3L743.9 9.9L746.5 10.1L749.3 11.5L750.8 13.3L751.5 15.7L750.0 70.4L750.4 70.2L764.9 23.3L766.0 21.0L767.0 19.8L768.9 18.6L771.1 18.2L773.4 18.5L775.7 19.5L777.0 20.6L778.2 22.4L778.6 24.6L778.3 27.1L772.0 51.2L764.4 79.3L768.2 103.9L768.4 112.2L767.4 119.6L765.2 126.1L762.0 131.6L757.9 136.0L754.1 138.7Z", "o"], ["paint", "M765.5 95.9C758.6 89.0 744.5 86.4 732.4 85.9C724.9 85.6 719.7 89.3 720.1 94.7C720.5 99.3 724.5 101.4 729.5 101.5C736.0 101.7 741.8 104.2 745.3 107.5L763.4 110.1Z", "o"], ["t", 735, 208, "4", "b", 52]], "crop": [-4, -4, 800, 236]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many dots we see at once.",
+  "steps": [
+   "Look at the dots. Do not count.",
+   "See 3 in a row and 1 below.",
+   "So I see 4. Show 4 fingers."
+  ],
+  "why": "3 and 1 make 4, so we see 4 at once.",
+  "say": [
+   "3 in a row, 1 below.",
+   "3 and 1 make 4.",
+   "Show 4 fingers."
+  ],
+  "answer": "There are 4 dots. I can see 4 without counting. Show 4 fingers.",
+  "pic": {
+   "fp": "oz6zwe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 450, 296]},
+    {"k": "own", "marks": [["ring", 60, 84, 168, 44], ["ring", 122, 164, 44, 44]], "crop": [-4, -4, 450, 296]},
+    {"k": "own", "marks": [["paint", "M387.8 180.4L387.9 194.2L389.5 208.8L389.1 211.0L387.4 213.0L383.8 213.9L346.2 213.9L343.2 213.2L341.2 211.6L340.5 208.6L342.1 194.2L342.5 180.6L339.6 178.6L336.6 175.6L332.9 170.1L330.1 163.5L328.2 153.2L327.9 144.9L328.2 134.5L329.4 124.9L331.1 116.1L321.4 88.0L313.1 62.6L313.4 60.9L314.2 58.6L315.9 56.9L318.1 55.6L322.5 55.1L324.8 56.0L326.5 57.6L327.9 60.1L344.5 102.9L345.0 103.1L337.1 42.6L338.1 39.1L339.1 37.8L341.2 36.1L346.0 35.1L349.6 36.1L352.1 38.4L353.4 41.1L362.8 92.8L363.2 93.1L367.9 33.9L368.8 31.1L370.4 29.0L372.8 27.5L375.6 27.0L378.8 27.2L382.0 28.9L383.8 31.1L384.6 33.9L382.9 99.0L383.4 98.8L400.6 43.0L401.9 40.2L403.1 38.8L405.4 37.4L408.0 36.9L410.8 37.2L413.5 38.5L415.0 39.8L416.4 41.9L416.9 44.5L416.5 47.5L409.0 76.2L400.0 109.6L404.5 138.9L404.8 148.8L403.6 157.6L401.0 165.4L397.1 171.9L392.2 177.1L387.8 180.4Z", "o"], ["paint", "M401.2 129.4C393.1 121.2 376.2 118.1 361.9 117.5C353.0 117.1 346.8 121.5 347.2 128.0C347.8 133.5 352.5 136.0 358.5 136.1C366.2 136.2 373.1 139.2 377.2 143.2L398.8 146.2Z", "o"], ["t", 365, 248, "4", "b", 56]], "crop": [-4, -4, 450, 296]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many dots we see at once.",
+  "steps": [
+   "Look at the dots. Do not count.",
+   "See 1, then 2, then 2 more.",
+   "So I see 5. Show 5 fingers."
+  ],
+  "why": "1 and 2 and 2 make 5.",
+  "say": [
+   "1 dot, 2 dots, 2 dots.",
+   "That makes 5.",
+   "Show 5 fingers."
+  ],
+  "answer": "There are 5 dots. I can see 5 without counting. Show 5 fingers.",
+  "pic": {
+   "fp": "oz6zwe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 450, 296]},
+    {"k": "own", "marks": [["ring", 122, 64, 44, 44], ["ring", 87, 122, 114, 44], ["ring", 52, 180, 184, 44]], "crop": [-4, -4, 450, 296]},
+    {"k": "own", "marks": [["paint", "M388.6 108.2L399.6 45.3L399.7 42.0L399.3 40.6L397.7 38.3L393.6 36.3L390.4 36.3L387.8 37.3L386.7 38.2L385.1 40.8L371.7 102.4L366.9 35.1L366.7 33.4L365.4 30.5L364.4 29.4L361.9 28.0L356.9 27.8L355.4 28.3L353.0 30.0L351.6 32.6L351.2 34.1L353.4 101.8L351.9 101.8L331.0 42.0L329.1 39.7L327.9 38.9L325.2 38.2L320.6 39.3L318.2 41.2L316.9 43.7L316.7 45.1L317.2 48.3L336.2 110.8L335.5 115.2L333.8 120.8L328.1 113.2L320.9 105.6L313.4 99.3L307.8 96.1L304.1 95.2L302.3 95.3L299.4 96.6L297.4 99.1L296.9 100.7L297.0 104.1L298.2 107.2L300.2 109.8L309.5 116.8L315.3 123.7L320.2 131.9L337.1 164.4L343.0 173.5L348.4 180.5L347.8 196.2L346.4 208.5L346.8 210.8L349.1 212.8L351.5 213.2L389.0 213.2L392.5 212.3L393.8 210.8L394.2 208.5L392.7 196.2L392.1 180.1L395.2 178.1L397.9 175.6L402.1 169.3L405.0 161.6L406.5 152.5L406.8 142.9L406.4 134.0L405.4 125.6L403.5 116.2L424.8 65.5L424.6 61.5L422.1 58.5L419.4 57.3L416.7 57.1L414.3 58.0L412.4 60.0L389.6 108.6L388.6 108.2Z", "o"], ["t", 365, 248, "5", "b", 56]], "crop": [-4, -4, 450, 296]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: which number goes with each plate.",
+  "steps": [
+   "Look at the top plate. Count the dots.",
+   "It has 5. Which card says 5?",
+   "Draw a line from 5 dots to 5.",
+   "So 5 dots go to 5. 4 dots go to 4."
+  ],
+  "why": "We match each plate to the number of its dots.",
+  "say": [
+   "Count the dots.",
+   "5 dots go to 5.",
+   "4 dots go to 4."
+  ],
+  "answer": "The plate with 5 dots goes to 5. The plate with 4 dots goes to 4.",
+  "pic": {
+   "fp": "lc0on2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 512.2, 494.0]},
+    {"k": "own", "marks": [["ring", 410, 326, 96, 102]], "crop": [0.0, 0.0, 512.2, 494.0]},
+    {"k": "own", "marks": [["line", 254, 117, 394, 377, "b"]], "crop": [0.0, 0.0, 512.2, 494.0]},
+    {"k": "own", "marks": [["line", 254, 117, 394, 377, "b"], ["line", 254, 377, 394, 117, "b"]], "crop": [0.0, 0.0, 512.2, 494.0]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: which number to throw the beanbag on.",
+  "steps": [
+   "Look at the dots. Do not count.",
+   "See 3 going down and 1 more.",
+   "So I see 4. Throw on 4."
+  ],
+  "why": "3 and 1 make 4, so we see 4 at once.",
+  "say": [
+   "3 down, 1 more.",
+   "3 and 1 make 4.",
+   "Throw on 4."
+  ],
+  "answer": "There are 4 dots. The beanbag lands on 4.",
+  "pic": {
+   "fp": "iir9pf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 470.0, 317.5]},
+    {"k": "own", "marks": [["ring", 191, 34, 36, 120], ["ring", 238, 118, 36, 36]], "crop": [0.0, 0.0, 470.0, 317.5]},
+    {"k": "own", "marks": [["path", "M308 224h50a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 470.0, 317.5]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the plate with 4 dots.",
+  "steps": [
+   "Look at the 3 plates of dots.",
+   "Count the dots on each plate.",
+   "So color the first plate. It has 4 dots."
+  ],
+  "why": "The first plate shows 2 and 2, so it has 4.",
+  "say": [
+   "Count each plate.",
+   "The first plate has 4.",
+   "Color that plate."
+  ],
+  "answer": "The first plate has 4 dots. Color it.",
+  "pic": {
+   "fp": "17i4s8x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.3, -5.3, 584.6, 168.6]},
+    {"k": "own", "marks": [["ring", 0, 0, 158, 158], ["ring", 208, 0, 158, 158], ["ring", 416, 0, 158, 158]], "crop": [-5.3, -5.3, 584.6, 168.6]},
+    {"k": "own", "marks": [["paint", "M4 79a75 75 0 1 0 150 0a75 75 0 1 0 -150 0Z", "o", 1], ["paint", "M70 43.9a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M37 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M103 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M70 114.1a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["path", "M15 1h128a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.3, -5.3, 584.6, 168.6]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many dots are on each plate.",
+  "steps": [
+   "Look at the dots on each plate.",
+   "First plate: see 2 dots and 2 dots.",
+   "Now look at the other plate.",
+   "So circle 4 and circle 5."
+  ],
+  "why": "We look at the parts, so we see how many at once.",
+  "say": [
+   "2 and 2 make 4.",
+   "The other plate has 5.",
+   "Circle 4 and 5."
+  ],
+  "answer": "The first plate has 4 dots. The other plate has 5 dots.",
+  "pic": {
+   "fp": "1945c5z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 566, 290]},
+    {"k": "own", "marks": [["ring", 70, 38, 56, 56], ["ring", 117, 85, 56, 56]], "crop": [-8, -4, 566, 290]},
+    {"k": "own", "marks": [["ring", 345, 4, 170, 170]], "crop": [-8, -4, 566, 290]},
+    {"k": "own", "marks": [["path", "M100 194h40a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"], ["path", "M496 194h40a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]], "crop": [-8, -4, 566, 290]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the plate with 5 dots.",
+  "steps": [
+   "Look at the 2 plates of dots.",
+   "Count the dots on each plate.",
+   "So color the plate on the right. It has 5 dots."
+  ],
+  "why": "The right plate shows 1, 2 and 2, so it has 5.",
+  "say": [
+   "Count each plate.",
+   "The right plate has 5.",
+   "Color that plate."
+  ],
+  "answer": "The plate on the right has 5 dots. Color it.",
+  "pic": {
+   "fp": "17iu7b6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.2, -4.2, 304.4, 136.4]},
+    {"k": "own", "marks": [["ring", 0, 0, 128, 128], ["ring", 168, 0, 128, 128]], "crop": [-4.2, -4.2, 304.4, 136.4]},
+    {"k": "own", "marks": [["paint", "M172 64a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z", "o", 1], ["paint", "M224.8 39.2a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M210.0 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M239.60000000000002 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M195.10000000000002 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M254.5 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["path", "M180 2h104a10 10 0 0 1 10 10v104a10 10 0 0 1 -10 10h-104a10 10 0 0 1 -10 -10v-104a10 10 0 0 1 10 -10Z", "b"]], "crop": [-4.2, -4.2, 304.4, 136.4]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the plate with 4 dots.",
+  "steps": [
+   "Look at the 2 plates of dots.",
+   "Count the dots on each plate.",
+   "So color the plate on the left. It has 4 dots."
+  ],
+  "why": "The left plate shows 3 and 1, so it has 4.",
+  "say": [
+   "Count each plate.",
+   "The left plate has 4.",
+   "Color that plate."
+  ],
+  "answer": "The plate on the left has 4 dots. Color it.",
+  "pic": {
+   "fp": "17i4s8x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.2, -4.2, 304.4, 136.4]},
+    {"k": "own", "marks": [["ring", 0, 0, 128, 128], ["ring", 168, 0, 128, 128]], "crop": [-4.2, -4.2, 304.4, 136.4]},
+    {"k": "own", "marks": [["paint", "M4 64a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z", "o", 1], ["paint", "M40.3 34.3a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M40.3 60.7a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M40.3 87.1a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M70.0 87.1a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["path", "M12 2h104a10 10 0 0 1 10 10v104a10 10 0 0 1 -10 10h-104a10 10 0 0 1 -10 -10v-104a10 10 0 0 1 10 -10Z", "b"]], "crop": [-4.2, -4.2, 304.4, 136.4]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: which hand goes with each plate.",
+  "steps": [
+   "Look at the top plate. Count the dots.",
+   "It has 5. Find the hand with 5 fingers.",
+   "Draw a line to that hand.",
+   "So 5 dots go to 5 fingers. 3 dots go to 3 fingers."
+  ],
+  "why": "We match each plate to a hand with the same number.",
+  "say": [
+   "Count the dots.",
+   "5 dots go to 5 fingers.",
+   "3 dots go to 3 fingers."
+  ],
+  "answer": "The plate with 5 dots goes to the hand with 5 fingers. The plate with 3 dots goes to the hand with 3 fingers.",
+  "pic": {
+   "fp": "1b1tchr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 453.7, 414.0]},
+    {"k": "own", "marks": [["ring", 311, 231, 137, 172]], "crop": [0.0, 0.0, 453.7, 414.0]},
+    {"k": "own", "marks": [["line", 214, 97, 294, 317, "b"]], "crop": [0.0, 0.0, 453.7, 414.0]},
+    {"k": "own", "marks": [["line", 214, 97, 294, 317, "b"], ["line", 214, 317, 294, 97, "b"]], "crop": [0.0, 0.0, 453.7, 414.0]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 plates with 5 dots.",
+  "steps": [
+   "Look at the 3 plates of dots.",
+   "Count the dots on each plate.",
+   "So circle these 2 plates. Both have 5 dots."
+  ],
+  "why": "A plate of 5 can look round or look like 2 and 3.",
+  "say": [
+   "Count each plate.",
+   "The first plate has 5.",
+   "The last plate has 5 too."
+  ],
+  "answer": "The first plate and the last plate each have 5 dots. Circle them.",
+  "pic": {
+   "fp": "16ads3x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.2, -5.2, 554.4, 158.4]},
+    {"k": "own", "marks": [["ring", 0, 0, 148, 148], ["ring", 198, 0, 148, 148], ["ring", 396, 0, 148, 148]], "crop": [-5.2, -5.2, 554.4, 158.4]},
+    {"k": "own", "marks": [["path", "M15 1h118a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "b"], ["path", "M411 1h118a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.2, -5.2, 554.4, 158.4]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: a way to draw 5 dots.",
+  "steps": [
+   "Look at the empty plate.",
+   "Draw 2 dots at the top.",
+   "So draw 3 more. 2 and 3 make 5."
+  ],
+  "why": "2 and 3 make 5, so a friend sees 5 at once.",
+  "say": [
+   "Draw 2 dots.",
+   "Draw 3 more dots.",
+   "2 and 3 make 5."
+  ],
+  "answer": "Here is 1 way: 2 dots and 3 dots make 5 dots.",
+  "pic": {
+   "fp": "64chyj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["paint", "M88 100a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M148 100a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1]]},
+    {"k": "own", "marks": [["paint", "M88 100a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M148 100a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M68 178a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M118 178a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M168 178a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1]]}
+   ]
+  },
+  "note": "Any 5 dots are right. Dots in small groups (2 and 3) are easiest to see at once."
  }
 }

@@ -370,7 +370,8 @@
    "20 − 12 is 8.",
    "It is 8 cm longer."
   ],
-  "answer": "Subtract: 20 − 12 = 8. Sara's stick is 8 cm longer."
+  "answer": "Subtract: 20 − 12 = 8. Sara's stick is 8 cm longer.",
+  "keep": [0, 2, {"k": "gk", "p": [["nl", 6, 22, 1, {"j": [[20, 10, "−10"], [10, 8, "−2"]], "m": {"20": "r", "8": "b"}, "l": [10, 15]}], ["eq", "20 − 12 = {b:8}", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "12 + 8 = 20", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "20 − 12 = {b:8} cm", 32], ["opt", ["add", "subtract", "double", "half"], {}]]}]
  },
  "youdo-5": {
   "goal": "We decide: do 4 cubes of 5 cm make 20 cm?",
@@ -401,6 +402,7 @@
    "Amal is 15 cm.",
    "15 − 6 is 9."
   ],
-  "answer": "The difference is 9 cm."
+  "answer": "The difference is 9 cm.",
+  "keep": [{"k": "gk", "p": [["bar", [["Dawood", [[6, "6", "k"], [6, "6", "k"]]], ["Majid", [[6, "6 cm", "r"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"]]], ["Amal", [[12, "12", "b"], [3, "3", "b"]]]], {}], ["eq", "12 + 3 = {b:15} cm", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "?", "e"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "9 cm", "g"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = {b:9} cm", 32]]}]
  }
 }

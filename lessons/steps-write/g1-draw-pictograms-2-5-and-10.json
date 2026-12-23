@@ -184,7 +184,8 @@
    "After means later.",
    "Now it is 3 o’clock."
   ],
-  "answer": "1 hour after 2 o’clock is 3 o’clock."
+  "answer": "1 hour after 2 o’clock is 3 o’clock.",
+  "keep": [{"k": "gk", "p": [["clk", 2, 0, {"lab": "2 o’clock"}]]}, {"k": "gk", "p": [["clk", 2, 0, {"lab": "1 hour on", "a": [10, 15]}]]}, {"k": "gk", "p": [["clk", 2, 0, {"lab": "minute hand: stays at 12"}]]}, {"k": "gk", "p": [["row", ["clk", 2, 0, {"lab": "2 o’clock"}], ["clk", 3, 0, {"lab": "3 o’clock"}], {"gap": 40}], ["eq", "1 hour after: {b:3 o’clock}", 28]]}]
  },
  "wedo-3": {
   "goal": "We decide: which key is better for 20, 35 and 40 votes.",

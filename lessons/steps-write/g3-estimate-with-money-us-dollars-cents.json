@@ -251,7 +251,8 @@
    "Half is 50 dh.",
    "QR 6 and 50 dh."
   ],
-  "answer": "QR 6 and 50 dh is halfway."
+  "answer": "QR 6 and 50 dh is halfway.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 100, 10, {"j": [[0, 50, "+50 dh", 1], [50, 100, "+50 dh", 1]], "m": {"50": "?"}, "n": {"0": "QR 6", "100": "QR 7", "50": "?"}, "l": [0, 100]}]]}, {"k": "gk", "p": [["nl", 0, 100, 10, {"j": [[0, 50, "+50 dh", 1], [50, 100, "+50 dh", 1]], "m": {"50": "b"}, "n": {"0": "QR 6", "100": "QR 7", "50": "QR 6 and 50 dh"}, "l": [0, 100]}], ["mon", ["n5", "n1", "c50"], {"lab": "QR 6 and 50 dh"}]]}]
  },
  "wedo-3": {
   "goal": "We find: the best estimate of QR 4 and 12 dh + QR 5 and 89 dh.",
@@ -317,7 +318,8 @@
    "Less than 50 dh: rest.",
    "Circle 2 amounts."
   ],
-  "answer": "QR 3 and 60 dh and QR 4 and 45 dh round to QR 4."
+  "answer": "QR 3 and 60 dh and QR 4 and 45 dh round to QR 4.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["QR 3 and 60 dh", "now"], ["QR 4 and 45 dh", "now"], ["QR 4 and 50 dh", "dim"], ["QR 3 and 49 dh", "dim"]], {"per": 2}], ["tbl", [["Amount", "QR 3.60", "QR 4.45", "QR 4.50", "QR 3.49"], ["Nearest", "QR 4", "QR 4", "QR 5", "QR 3"]], {"hl": [[1, 1], [1, 2]]}]]}]
  },
  "youdo-6": {
   "goal": "We decide: is QR 12 enough for the 3 things?",

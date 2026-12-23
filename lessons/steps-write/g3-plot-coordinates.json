@@ -298,7 +298,8 @@
    "x: go across.",
    "The x-axis is the bottom line."
   ],
-  "answer": "The x-axis is across the bottom."
+  "answer": "The x-axis is across the bottom.",
+  "keep": [1, 2, {"k": "gk", "p": [["row", ["t", "y-axis", "k", 24], ["col", ["grid", 6, 5, {"a": [[0, 5, 6, 5], [0, 5, 0, 0]]}], ["t", "x-axis: across the bottom", "b", 26]], {"gap": 14}]]}]
  },
  "warm-1": {
   "goal": "We find: the x-coordinate of (3, 5).",

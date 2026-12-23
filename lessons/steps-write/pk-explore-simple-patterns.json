@@ -1,0 +1,546 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the card. Where are the dots?",
+   "Touch and count. How many dots?",
+   "So there are 2 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2.",
+   "There are 2 dots."
+  ],
+  "answer": "There are 2 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 142, 142]},
+    {"k": "own", "crop": [-2, -2, 142, 142], "marks": [["paint", "M17.6 32.6a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y", 1], ["paint", "M90.4 105.4a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 105.4, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 142, 142], "marks": [["paint", "M17.6 32.6a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y", 1], ["paint", "M90.4 105.4a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 34], ["t", 105.4, 105.4, "2", "b", 42]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the top picture. What is it?",
+   "It is a sock. Is this a sock?",
+   "So C is the same: a sock. Circle it."
+  ],
+  "why": "The same means it matches: a sock and a sock.",
+  "say": [
+   "A sock and a sock.",
+   "They are the same."
+  ],
+  "answer": "The sock on the right is the same.",
+  "pic": {
+   "fp": "zsw7bq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 516, 274], "marks": [["path", "M204 -3h90a20 20 0 0 1 20 20v90a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-90a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 516, 274], "marks": [["path", "M64 147h70a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-70a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 516, 274], "marks": [["path", "M411 147h70a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-70a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: all the red buttons.",
+  "steps": [
+   "Point to each button. What color is it?",
+   "This one is blue. Find the red ones.",
+   "So these 2 buttons are red. Circle them."
+  ],
+  "why": "All the red buttons go together.",
+  "say": [
+   "Red and red.",
+   "2 buttons are red."
+  ],
+  "answer": "2 buttons are red.",
+  "pic": {
+   "fp": "a9iinf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 336, 84]},
+    {"k": "own", "crop": [-6, -6, 336, 84], "marks": [["oval", 88, 4, 64, 64]]},
+    {"k": "own", "crop": [-6, -6, 336, 84], "marks": [["oval", 4, 4, 64, 64, "b"], ["oval", 172, 4, 64, 64, "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the one that holds more.",
+  "steps": [
+   "Look at the bucket and the mug.",
+   "Which one is bigger inside?",
+   "So the bucket holds more. Circle it."
+  ],
+  "why": "The bucket is bigger inside, so more water fits.",
+  "say": [
+   "The bucket is big.",
+   "The mug is small.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more.",
+  "pic": {
+   "fp": "13i76ft",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, -8, 240, 132]},
+    {"k": "own", "crop": [0, -8, 240, 132], "marks": [["arrow", 59, 38, 59, 100], ["arrow", 200, 70, 200, 102]]},
+    {"k": "own", "crop": [0, -8, 240, 132], "marks": [["path", "M26 4h66a16 16 0 0 1 16 16v80a16 16 0 0 1 -16 16h-66a16 16 0 0 1 -16 -16v-80a16 16 0 0 1 16 -16Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the star. We name the other shape too.",
+  "steps": [
+   "Point to each shape. Which has points?",
+   "This one is round. It is a circle.",
+   "So the other one is the star. Circle it."
+  ],
+  "why": "A star has 5 points. A circle is round.",
+  "say": [
+   "A circle is round.",
+   "A star has points."
+  ],
+  "answer": "The star is on the right. The other shape is a circle.",
+  "pic": {
+   "fp": "1nufd0t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -10, 304, 132]},
+    {"k": "own", "crop": [-4, -10, 304, 132], "marks": [["oval", 5, 5, 108, 108]]},
+    {"k": "own", "crop": [-4, -10, 304, 132], "marks": [["path", "M195 -3h84a16 16 0 0 1 16 16v81a16 16 0 0 1 -16 16h-84a16 16 0 0 1 -16 -16v-81a16 16 0 0 1 16 -16Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how to copy: clap, jump.",
+  "steps": [
+   "Point to the first picture. Clap!",
+   "Point to the next picture. What is it?",
+   "So clap first. Then jump."
+  ],
+  "why": "To copy, we do the same thing in the same order.",
+  "say": [
+   "Clap, jump.",
+   "Now you: clap, jump."
+  ],
+  "answer": "We clap, then we jump.",
+  "pic": {
+   "fp": "x82piq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 262, 158], "marks": [["path", "M18 -2h82a20 20 0 0 1 20 20v82a20 20 0 0 1 -20 20h-82a20 20 0 0 1 -20 -20v-82a20 20 0 0 1 20 -20Z", "y"], ["t", 59, 136, "1", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 262, 158], "marks": [["path", "M150 -2h82a20 20 0 0 1 20 20v82a20 20 0 0 1 -20 20h-82a20 20 0 0 1 -20 -20v-82a20 20 0 0 1 20 -20Z", "y"], ["t", 59, 136, "1", "k", 34], ["t", 191, 136, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 262, 158], "marks": [["t", 59, 136, "1", "b", 38], ["t", 191, 136, "2", "b", 38], ["arrow", 78, 136, 172, 136, "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what pattern the cloth has.",
+  "steps": [
+   "Look at the cloth. What do you see?",
+   "Touch the spots. Do they happen again?",
+   "So this is a spotted pattern."
+  ],
+  "why": "The spots happen again and again.",
+  "say": [
+   "Spot, spot, spot.",
+   "Again and again.",
+   "A spotted pattern."
+  ],
+  "answer": "This is a spotted pattern.",
+  "pic": {
+   "fp": "14pj9gf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 332, 276]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["oval", 55.5, 115.9, 18, 18], ["oval", 103.9, 115.9, 18, 18], ["oval", 152.3, 115.9, 18, 18], ["oval", 200.7, 115.9, 18, 18], ["oval", 249.10000000000002, 115.9, 18, 18]]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["oval", 55.5, 115.9, 18, 18, "b"], ["oval", 79.7, 115.9, 18, 18, "b"], ["oval", 103.9, 115.9, 18, 18, "b"], ["oval", 128.1, 115.9, 18, 18, "b"], ["oval", 152.3, 115.9, 18, 18, "b"], ["oval", 176.5, 115.9, 18, 18, "b"], ["oval", 200.7, 115.9, 18, 18, "b"], ["oval", 224.9, 115.9, 18, 18, "b"], ["oval", 249.10000000000002, 115.9, 18, 18, "b"], ["t", 164, 250, "spotted", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what pattern the cloth has.",
+  "steps": [
+   "Look at the cloth. What do you see?",
+   "Run a finger down. Do stripes happen again?",
+   "So this is a striped pattern."
+  ],
+  "why": "The stripes happen again and again.",
+  "say": [
+   "Stripe, stripe, stripe.",
+   "Again and again.",
+   "A striped pattern."
+  ],
+  "answer": "This is a striped pattern.",
+  "pic": {
+   "fp": "14pj9gf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 332, 276]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["arrow", 58, 14, 58, 214], ["arrow", 106, 14, 106, 214], ["arrow", 154, 14, 154, 214]]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["arrow", 34, 14, 34, 214, "b"], ["arrow", 82, 14, 82, 214, "b"], ["arrow", 130, 14, 130, 214, "b"], ["arrow", 178, 14, 178, 214, "b"], ["arrow", 226, 14, 226, 214, "b"], ["arrow", 274, 14, 274, 214, "b"], ["t", 164, 250, "striped", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what pattern the cloth has.",
+  "steps": [
+   "Look at the cloth. What do you see?",
+   "Go across with a finger. Then go down.",
+   "So this is a check pattern."
+  ],
+  "why": "Lines go across and down, again and again.",
+  "say": [
+   "Lines go across.",
+   "Lines go down.",
+   "A check pattern."
+  ],
+  "answer": "This is a check pattern.",
+  "pic": {
+   "fp": "14pj9gf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 332, 276]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["arrow", 14, 106, 314, 106], ["arrow", 154, 14, 154, 214]]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["arrow", 14, 58, 314, 58, "b"], ["arrow", 14, 106, 314, 106, "b"], ["arrow", 14, 154, 314, 154, "b"], ["arrow", 82, 14, 82, 214, "b"], ["arrow", 154, 14, 154, 214, "b"], ["arrow", 226, 14, 226, 214, "b"], ["t", 164, 250, "check", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: what pattern the cloth has.",
+  "steps": [
+   "Look at the cloth. What do you see?",
+   "Touch the stars. Do they happen again?",
+   "So this is a star pattern."
+  ],
+  "why": "The stars happen again and again.",
+  "say": [
+   "Star, star, star.",
+   "Again and again.",
+   "A star pattern."
+  ],
+  "answer": "This is a star pattern.",
+  "pic": {
+   "fp": "14pj9gf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 332, 276]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["oval", 39.699999999999996, 89.4, 30, 30], ["oval", 107.29999999999998, 89.4, 30, 30], ["oval", 174.9, 89.4, 30, 30], ["oval", 242.49999999999994, 89.4, 30, 30]]},
+    {"k": "own", "crop": [-2, -2, 332, 276], "marks": [["oval", 39.699999999999996, 89.4, 30, 30, "b"], ["oval", 73.5, 89.4, 30, 30, "b"], ["oval", 107.29999999999998, 89.4, 30, 30, "b"], ["oval", 141.1, 89.4, 30, 30, "b"], ["oval", 174.9, 89.4, 30, 30, "b"], ["oval", 208.7, 89.4, 30, 30, "b"], ["oval", 242.49999999999994, 89.4, 30, 30, "b"], ["oval", 276.29999999999995, 89.4, 30, 30, "b"], ["t", 164, 250, "stars", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how the pattern goes: clap, jump.",
+  "steps": [
+   "Point and do it: clap, jump.",
+   "Do it again. What comes after clap?",
+   "So clap, jump happens again and again."
+  ],
+  "why": "The same 2 things happen again and again.",
+  "say": [
+   "Clap, jump.",
+   "Clap, jump.",
+   "Again and again."
+  ],
+  "answer": "The pattern is clap, jump, clap, jump.",
+  "pic": {
+   "fp": "1wf1at0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -14, 710, 132], "marks": [["ring", -4, -6, 230, 116]]},
+    {"k": "own", "crop": [-8, -14, 710, 132], "marks": [["ring", 232, -6, 230, 116]]},
+    {"k": "own", "crop": [-8, -14, 710, 132], "marks": [["path", "M17 -6h188a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-188a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "b"], ["path", "M253 -6h188a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-188a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "b"], ["path", "M489 -6h188a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-188a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  },
+  "note": "The students do the actions. Each blue ring is 1 time: clap, jump."
+ },
+ "wedo-3": {
+  "goal": "We find: the T-shirts with a pattern.",
+  "steps": [
+   "Point to each T-shirt. What do you see?",
+   "This one is plain. It has no pattern.",
+   "So these 4 have patterns. Find 1 near you."
+  ],
+  "why": "In a pattern, something happens again and again.",
+  "say": [
+   "Spots, stripes, checks, stars.",
+   "They happen again and again."
+  ],
+  "answer": "4 T-shirts have a pattern: spots, stripes, checks and stars.",
+  "pic": {
+   "fp": "13kr77t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 722, 146]},
+    {"k": "own", "crop": [-10, -10, 722, 146], "marks": [["path", "M160 -4h94a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-94a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 722, 146], "marks": [["path", "M16 -4h94a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-94a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "b"], ["path", "M304 -4h94a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-94a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "b"], ["path", "M448 -4h94a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-94a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "b"], ["path", "M592 -4h94a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-94a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  },
+  "note": "Then the students find any pattern in the room and say: This is a ___ pattern."
+ },
+ "youdo-0": {
+  "goal": "We find: the spotted T-shirt.",
+  "steps": [
+   "Point to each T-shirt. What do you see?",
+   "This one has stripes. Look for spots.",
+   "So the middle one is spotted. Circle it."
+  ],
+  "why": "The spots happen again and again.",
+  "say": [
+   "Spot, spot, spot.",
+   "This T-shirt is spotted."
+  ],
+  "answer": "The spotted T-shirt is in the middle.",
+  "pic": {
+   "fp": "1c3xib",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 484, 156]},
+    {"k": "own", "crop": [-8, -8, 484, 156], "marks": [["path", "M344 -4h108a20 20 0 0 1 20 20v108a20 20 0 0 1 -20 20h-108a20 20 0 0 1 -20 -20v-108a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 484, 156], "marks": [["path", "M180 -4h108a20 20 0 0 1 20 20v108a20 20 0 0 1 -20 20h-108a20 20 0 0 1 -20 -20v-108a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the check pattern.",
+  "steps": [
+   "Point to each square. What do you see?",
+   "This one has spots. Look for lines.",
+   "So the middle one has checks. Circle it."
+  ],
+  "why": "Check has lines across and lines down.",
+  "say": [
+   "Lines go across.",
+   "Lines go down.",
+   "This is check."
+  ],
+  "answer": "The check pattern is in the middle.",
+  "pic": {
+   "fp": "pium5q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 502, 142]},
+    {"k": "own", "crop": [-8, -8, 502, 142], "marks": [["path", "M356 -4h114a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-114a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 502, 142], "marks": [["path", "M186 -4h114a20 20 0 0 1 20 20v94a20 20 0 0 1 -20 20h-114a20 20 0 0 1 -20 -20v-94a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the striped T-shirt.",
+  "steps": [
+   "Point to each T-shirt. What do you see?",
+   "This one has spots. Look for stripes.",
+   "So the first one is striped. Circle it."
+  ],
+  "why": "The stripes happen again and again.",
+  "say": [
+   "Stripe, stripe, stripe.",
+   "This T-shirt is striped."
+  ],
+  "answer": "The striped T-shirt is on the left.",
+  "pic": {
+   "fp": "t1026j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 146]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M324 -4h98a20 20 0 0 1 20 20v98a20 20 0 0 1 -20 20h-98a20 20 0 0 1 -20 -20v-98a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M16 -4h98a20 20 0 0 1 20 20v98a20 20 0 0 1 -20 20h-98a20 20 0 0 1 -20 -20v-98a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the star pattern.",
+  "steps": [
+   "Point to each square. What do you see?",
+   "This one has spots. Look for stars.",
+   "So the last one has stars. Circle it."
+  ],
+  "why": "The stars happen again and again.",
+  "say": [
+   "Star, star, star.",
+   "This is a star pattern."
+  ],
+  "answer": "The star pattern is on the right.",
+  "pic": {
+   "fp": "1b7l10f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 468, 132]},
+    {"k": "own", "crop": [-8, -8, 468, 132], "marks": [["path", "M174 -4h104a20 20 0 0 1 20 20v84a20 20 0 0 1 -20 20h-104a20 20 0 0 1 -20 -20v-84a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 468, 132], "marks": [["path", "M332 -4h104a20 20 0 0 1 20 20v84a20 20 0 0 1 -20 20h-104a20 20 0 0 1 -20 -20v-84a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the T-shirt with no pattern.",
+  "steps": [
+   "Point to each T-shirt. What do you see?",
+   "This one has flowers again and again.",
+   "So the last one is plain. Circle it."
+  ],
+  "why": "Plain means nothing happens again and again.",
+  "say": [
+   "Checks. Flowers. Plain.",
+   "Plain has no pattern."
+  ],
+  "answer": "The T-shirt on the right is plain. It has no pattern.",
+  "pic": {
+   "fp": "19ham6t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 146]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M170 -4h98a20 20 0 0 1 20 20v98a20 20 0 0 1 -20 20h-98a20 20 0 0 1 -20 -20v-98a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M324 -4h98a20 20 0 0 1 20 20v98a20 20 0 0 1 -20 20h-98a20 20 0 0 1 -20 -20v-98a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: a pattern. We say its name.",
+  "steps": [
+   "Look at the T-shirts. Pick 1.",
+   "I pick this one. What do you see?",
+   "So I say: This is a striped pattern."
+  ],
+  "why": "The stripes happen again and again.",
+  "say": [
+   "Stripe, stripe, stripe.",
+   "This is a striped pattern."
+  ],
+  "answer": "This is a striped pattern.",
+  "pic": {
+   "fp": "1ujxn65",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 604, 196]},
+    {"k": "own", "crop": [-8, -8, 604, 196], "marks": [["path", "M16 -4h148a20 20 0 0 1 20 20v148a20 20 0 0 1 -20 20h-148a20 20 0 0 1 -20 -20v-148a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 604, 196], "marks": [["path", "M16 -4h148a20 20 0 0 1 20 20v148a20 20 0 0 1 -20 20h-148a20 20 0 0 1 -20 -20v-148a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  },
+  "note": "This is 1 way. The spotted T-shirt and the flower T-shirt are right too."
+ },
+ "youdo-1": {
+  "goal": "We find: the patterns that are the same.",
+  "steps": [
+   "Look at the stripes. Find more stripes.",
+   "Draw a line. Now find the spots.",
+   "Draw a line. Now find the stars.",
+   "So each pattern has a line to its match."
+  ],
+  "why": "The same thing happens again on both squares.",
+  "say": [
+   "Stripes go with stripes.",
+   "Spots go with spots.",
+   "Stars go with stars."
+  ],
+  "answer": "Stripes go with stripes, spots with spots, and stars with stars.",
+  "pic": {
+   "fp": "1qedh2g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["path", "M17 -3h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["path", "M17 127h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["line", 144, 182, 244, 312, "b"], ["path", "M17 257h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["line", 144, 182, 244, 312, "b"], ["line", 144, 312, 244, 52, "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the patterns that are the same.",
+  "steps": [
+   "Look at the checks. Find more checks.",
+   "Draw a line. Now find the flowers.",
+   "Draw a line. Now find the spots.",
+   "So each pattern has a line to its match."
+  ],
+  "why": "The same thing happens again on both squares.",
+  "say": [
+   "Checks go with checks.",
+   "Flowers go with flowers.",
+   "Spots go with spots."
+  ],
+  "answer": "Checks go with checks, flowers with flowers, and spots with spots.",
+  "pic": {
+   "fp": "1qedh2g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["path", "M17 -3h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["path", "M17 127h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["line", 144, 182, 244, 312, "b"], ["path", "M17 257h90a20 20 0 0 1 20 20v70a20 20 0 0 1 -20 20h-90a20 20 0 0 1 -20 -20v-70a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 408, 384], "marks": [["line", 144, 52, 244, 182, "b"], ["line", 144, 182, 244, 312, "b"], ["line", 144, 312, 244, 52, "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how the stripes go on.",
+  "steps": [
+   "Point to each stripe. What color is it?",
+   "Red, white, red, white. What comes next?",
+   "So color the 3 gray stripes red."
+  ],
+  "why": "The pattern is red, white, again and again.",
+  "say": [
+   "Red, white, red, white.",
+   "Red comes next."
+  ],
+  "answer": "All 3 gray stripes are red now.",
+  "pic": {
+   "fp": "1wqoybs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 376, 204]},
+    {"k": "own", "crop": [-4, -4, 376, 204], "marks": [["ring", 159, 1, 50, 176], ["t", 184, 89.0, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -4, 376, 204], "marks": [["paint", "M164 4h40v170h-40Z", "r", 1], ["paint", "M244 4h40v170h-40Z", "r", 1], ["paint", "M324 4h32a8 8 0 0 1 8 8v154a8 8 0 0 1 -8 8h-32Z", "r", 1]]}
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how the stripes go on.",
+  "steps": [
+   "Point to each stripe. What color is it?",
+   "Red, white, red, white. What comes next?",
+   "So color the 4 gray stripes red."
+  ],
+  "why": "The pattern is red, white, again and again.",
+  "say": [
+   "Red, white, red, white.",
+   "Red comes next."
+  ],
+  "answer": "All 4 gray stripes are red now.",
+  "pic": {
+   "fp": "1wqoybs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 456, 184]},
+    {"k": "own", "crop": [-4, -4, 456, 184], "marks": [["ring", 159, 1, 50, 156], ["t", 184, 79.0, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -4, 456, 184], "marks": [["paint", "M164 4h40v150h-40Z", "r", 1], ["paint", "M244 4h40v150h-40Z", "r", 1], ["paint", "M324 4h40v150h-40Z", "r", 1], ["paint", "M404 4h32a8 8 0 0 1 8 8v134a8 8 0 0 1 -8 8h-32Z", "r", 1]]}
+   ]
+  }
+ }
+}

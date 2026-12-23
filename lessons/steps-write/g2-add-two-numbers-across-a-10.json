@@ -184,7 +184,8 @@
    "Start with the greatest place.",
    "452 is greater than 425."
   ],
-  "answer": "452 > 425."
+  "answer": "452 > 425.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "5", "2"], ["4", "2", "5"]], {"hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "5", "2"], ["4", "2", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "5", "2"], ["4", "2", "5"]], {"hl": 1}], ["cmp", "452", "425"]]}]
  },
  "warm-3": {
   "goal": "We find: 395 + 10 = ?",
@@ -486,7 +487,8 @@
     ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}, {"k": "eq", "rows": ["? + ? = 672"]}]]
    ]
   },
-  "fill": ["3", "6", "436", "236"]
+  "fill": ["3", "6", "436", "236"],
+  "mid": {"3": ["6", "6", null, null]}
  },
  "youdo-3": {
   "goal": "We decide: which additions need an exchange?",

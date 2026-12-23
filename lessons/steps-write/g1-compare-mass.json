@@ -433,7 +433,8 @@
    "Heavy is harder to lift.",
    "Light is easy to lift."
   ],
-  "answer": "Heavy means harder to lift."
+  "answer": "Heavy means harder to lift.",
+  "keep": [0, {"k": "gk", "p": [["bal", "book", "pencil", -1]]}, 1]
  },
  "warm-2": {
   "goal": "We find: the next 2 numbers.",

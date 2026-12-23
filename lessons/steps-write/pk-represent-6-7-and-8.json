@@ -1,18 +1,523 @@
 {
  "warm-3": {
-  "goal": "We find: the circle. We circle it.",
+  "goal": "We find: the circle.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger around each edge.",
-   "Find the round one with no corners.",
-   "So the circle is on the right. Circle it."
+   "Find the corners. Which has none?",
+   "So the circle has no corners. Circle it."
   ],
-  "why": "It is round with no corners, so it is a circle.",
+  "why": "A circle is round. It has no corners.",
   "say": [
-   "A circle is round.",
-   "No corners.",
-   "I circle the circle."
+   "A triangle has corners.",
+   "A square has corners.",
+   "A circle is round."
   ],
-  "answer": "I circle the circle on the right."
+  "answer": "The circle is on the right.",
+  "pic": {
+   "fp": "1voxi8t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 360, 116]},
+    {"k": "own", "crop": [-6, -6, 360, 116], "marks": [["dot", 53, 21, "o"], ["dot", 17, 83, "o"], ["dot", 88, 83, "o"], ["dot", 141, 19, "o"], ["dot", 207, 19, "o"], ["dot", 207, 85, "o"], ["dot", 141, 85, "o"]]},
+    {"k": "own", "crop": [-6, -6, 360, 116], "marks": [["dot", 53, 21, "o"], ["dot", 17, 83, "o"], ["dot", 88, 83, "o"], ["dot", 141, 19, "o"], ["dot", 207, 19, "o"], ["dot", 207, 85, "o"], ["dot", 141, 85, "o"], ["path", "M257 -2h78a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 dots in all."
+  ],
+  "answer": "There are 5 dots in all.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 24], ["t", 105.4, 32.6, "2", "k", 24], ["t", 69, 69, "3", "k", 24], ["t", 32.6, 105.4, "4", "k", 24], ["t", 105.4, 105.4, "?", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 24], ["t", 105.4, 32.6, "2", "k", 24], ["t", 69, 69, "3", "k", 24], ["t", 32.6, 105.4, "4", "k", 24], ["t", 105.4, 105.4, "5", "b", 32]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the one that holds more.",
+  "steps": [
+   "Look at the cup and the jug.",
+   "Look inside. Which has more room?",
+   "So the jug holds more. Circle it."
+  ],
+  "why": "The jug is bigger inside, so more water fits in it.",
+  "say": [
+   "The cup is small.",
+   "The jug is big.",
+   "The jug holds more."
+  ],
+  "answer": "The jug holds more than the cup.",
+  "pic": {
+   "fp": "13i76ft",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 338, 188]},
+    {"k": "own", "crop": [-6, -6, 338, 188], "marks": [["ring", 12, 74, 88, 90], ["ring", 158, 22, 124, 142]]},
+    {"k": "own", "crop": [-6, -6, 338, 188], "marks": [["path", "M159 -2h155a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-155a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the bucket and the leaf.",
+   "Look at the balance. Which side is down?",
+   "So the bucket is heavier. Circle it."
+  ],
+  "why": "The heavy side goes down.",
+  "say": [
+   "The bucket side is down.",
+   "Down is heavier.",
+   "The bucket is heavier."
+  ],
+  "answer": "The bucket is heavier than the leaf.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 375, 218]},
+    {"k": "own", "crop": [-6, -6, 375, 218], "marks": [["arrow", 132, 52, 132, 100, "o"], ["arrow", 222, 104, 222, 62, "o"]]},
+    {"k": "own", "crop": [-6, -6, 375, 218], "marks": [["arrow", 132, 52, 132, 100, "o"], ["arrow", 222, 104, 222, 62, "o"], ["path", "M42 70h70a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many cars there are.",
+  "steps": [
+   "Look at the cars.",
+   "Touch each car. Count. How many?",
+   "So there are 7 cars."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 cars in all."
+  ],
+  "answer": "There are 7 cars in all.",
+  "pic": {
+   "fp": "1wyhcol",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 390, 222]},
+    {"k": "own", "crop": [-6, -6, 390, 222], "marks": [["t", 45, 96, "1", "k", 34], ["t", 141, 96, "2", "k", 34], ["t", 237, 96, "3", "k", 34], ["t", 333, 96, "4", "k", 34], ["t", 93, 198, "5", "k", 34], ["t", 189, 198, "6", "k", 34], ["t", 285, 198, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 390, 222], "marks": [["t", 45, 96, "1", "k", 34], ["t", 141, 96, "2", "k", 34], ["t", 237, 96, "3", "k", 34], ["t", 333, 96, "4", "k", 34], ["t", 93, 198, "5", "k", 34], ["t", 189, 198, "6", "k", 34], ["t", 285, 198, "7", "b", 42]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many counters there are, without counting.",
+  "steps": [
+   "Look at the ten frame.",
+   "The top row is full. How many?",
+   "So there are 5. A full row is 5."
+  ],
+  "why": "A full row of a ten frame is always 5.",
+  "say": [
+   "The row is full.",
+   "A full row is 5."
+  ],
+  "answer": "There are 5 counters. A full row is 5.",
+  "pic": {
+   "fp": "1whw34u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 340, 148]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["ring", -1, -1, 330, 74], ["t", 164, 100, "?", "k", 36]]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["ring", -1, -1, 330, 74], ["t", 164, 100, "5", "b", 48]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 6. 5 and 1 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6.",
+   "5 and 1 more is 6."
+  ],
+  "answer": "There are 6 dots. 5 and 1 more make 6.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M334.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30], ["t", 355.0, 189, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M334.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30], ["t", 355.0, 189, "6", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 8. 5 and 3 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7, 8.",
+   "5 and 3 more is 8."
+  ],
+  "answer": "There are 8 dots. 5 and 3 more make 8.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["fill", 393.0, 102.0, 64, 64, "w"], ["fill", 463.0, 102.0, 64, 64, "w"]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["fill", 393.0, 102.0, 64, 64, "w"], ["fill", 463.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["fill", 393.0, 102.0, 64, 64, "w"], ["fill", 463.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M334.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30], ["t", 355.0, 189, "6", "k", 30], ["t", 425.0, 189, "7", "k", 30], ["t", 495.0, 189, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 686, 252], "marks": [["fill", 323.0, 32.0, 64, 64, "w"], ["fill", 393.0, 32.0, 64, 64, "w"], ["fill", 463.0, 32.0, 64, 64, "w"], ["fill", 533.0, 32.0, 64, 64, "w"], ["fill", 603.0, 32.0, 64, 64, "w"], ["fill", 323.0, 102.0, 64, 64, "w"], ["fill", 393.0, 102.0, 64, 64, "w"], ["fill", 463.0, 102.0, 64, 64, "w"], ["paint", "M334.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M544.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M614.0 64.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M334.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M404.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M474.0 134.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 495.0, 10, "5", "k", 30], ["t", 355.0, 189, "6", "k", 30], ["t", 425.0, 189, "7", "k", 30], ["t", 495.0, 189, "8", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "The top row is full: 5.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 8. 5 and 3 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7, 8.",
+   "5 and 3 more is 8."
+  ],
+  "answer": "There are 8 dots. 5 and 3 more make 8.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 656, 240]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["ring", 305, 23, 340, 76], ["t", 475.0, 9, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "k", 30], ["t", 475.0, 180, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "k", 30], ["t", 475.0, 180, "8", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 7. 5 and 2 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7.",
+   "5 and 2 more is 7."
+  ],
+  "answer": "There are 7 dots. 5 and 2 more make 7.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 656, 240]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 7. 5 and 2 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7.",
+   "5 and 2 more is 7."
+  ],
+  "answer": "There are 7 dots. 5 and 2 more make 7.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 656, 240]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 8. 5 and 3 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7, 8.",
+   "5 and 3 more is 8."
+  ],
+  "answer": "There are 8 dots. 5 and 3 more make 8.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 656, 240]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "k", 30], ["t", 475.0, 180, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "k", 30], ["t", 409.0, 180, "7", "k", 30], ["t", 475.0, 180, "8", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how to show the dots on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Put 5 in the top row first.",
+   "Put 1 more for each dot left. How many?",
+   "So there are 6. 5 and 1 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6.",
+   "5 and 1 more is 6."
+  ],
+  "answer": "There are 6 dots. 5 and 1 more make 6.",
+  "pic": {
+   "fp": "6kz34h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 656, 240]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -14, 656, 240], "marks": [["paint", "M323.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M389.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M455.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M521.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M587.2 61.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["paint", "M323.2 127.0a19.8 19.8 0 1 0 39.6 0a19.8 19.8 0 1 0 -39.6 0Z", "r", 1], ["t", 475.0, 9, "5", "k", 30], ["t", 343.0, 180, "6", "b", 38]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how to draw 7 counters on the ten frame.",
+  "steps": [
+   "Look at the dots on the plate.",
+   "Draw 5 in the top row first.",
+   "Draw 1 more for each dot left. How many?",
+   "So there are 7. 5 and 2 more."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7.",
+   "5 and 2 more is 7."
+  ],
+  "answer": "There are 7 dots. 5 and 2 more make 7.",
+  "pic": {
+   "fp": "wl7zry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -30, 678, 252]},
+    {"k": "own", "crop": [-6, -30, 678, 252], "marks": [["paint", "M326.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M396.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M466.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M536.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M606.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 487.0, 0, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -30, 678, 252], "marks": [["paint", "M326.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M396.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M466.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M536.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M606.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M326.0 124.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M396.0 124.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 487.0, 0, "5", "k", 30], ["t", 347.0, 179, "6", "k", 30], ["t", 417.0, 179, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -30, 678, 252], "marks": [["paint", "M326.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M396.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M466.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M536.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M606.0 54.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M326.0 124.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["paint", "M396.0 124.0a21.0 21.0 0 1 0 42.0 0a21.0 21.0 0 1 0 -42.0 0Z", "r", 1], ["t", 487.0, 0, "5", "k", 30], ["t", 347.0, 179, "6", "k", 30], ["t", 417.0, 179, "7", "b", 38]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how to color 7 on the ten frame.",
+  "steps": [
+   "Look at the ten frame.",
+   "Color the top row: 1, 2, 3, 4, 5.",
+   "So color 2 more below. That is 7."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7.",
+   "5 and 2 more is 7."
+  ],
+  "answer": "The top row and 2 more boxes are colored. That is 7.",
+  "pic": {
+   "fp": "1rap8an",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 340, 148]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["paint", "M4 68h64v64h-64Z", "y", 1], ["paint", "M68 68h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34], ["t", 36, 100, "6", "k", 34], ["t", 100, 100, "7", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how to color 6 on the ten frame.",
+  "steps": [
+   "Look at the ten frame.",
+   "Color the top row: 1, 2, 3, 4, 5.",
+   "So color 1 more below. That is 6."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6.",
+   "5 and 1 more is 6."
+  ],
+  "answer": "The top row and 1 more box is colored. That is 6.",
+  "pic": {
+   "fp": "1arq5in",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 340, 148]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["paint", "M4 68h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34], ["t", 36, 100, "6", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how to color 8 on the ten frame.",
+  "steps": [
+   "Look at the ten frame.",
+   "Color the top row: 1, 2, 3, 4, 5.",
+   "So color 3 more below. That is 8."
+  ],
+  "why": "We fill the top row first: 5. Then we count on.",
+  "say": [
+   "Fill the top row: 5.",
+   "Count on: 6, 7, 8.",
+   "5 and 3 more is 8."
+  ],
+  "answer": "The top row and 3 more boxes are colored. That is 8.",
+  "pic": {
+   "fp": "8sk93o",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 340, 148]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 340, 148], "marks": [["paint", "M4 4h64v64h-64Z", "y", 1], ["paint", "M68 4h64v64h-64Z", "y", 1], ["paint", "M132 4h64v64h-64Z", "y", 1], ["paint", "M196 4h64v64h-64Z", "y", 1], ["paint", "M260 4h64v64h-64Z", "y", 1], ["paint", "M4 68h64v64h-64Z", "y", 1], ["paint", "M68 68h64v64h-64Z", "y", 1], ["paint", "M132 68h64v64h-64Z", "y", 1], ["t", 36, 36, "1", "k", 34], ["t", 100, 36, "2", "k", 34], ["t", 164, 36, "3", "k", 34], ["t", 228, 36, "4", "k", 34], ["t", 292, 36, "5", "k", 34], ["t", 36, 100, "6", "k", 34], ["t", 100, 100, "7", "k", 34], ["t", 164, 100, "8", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Look at the ten frame.",
+   "The top row is full: 5.",
+   "Count on below. How many?",
+   "So there are 6. Circle 6."
+  ],
+  "why": "A full row is 5. 5 and 1 more is 6.",
+  "say": [
+   "The top row is 5.",
+   "Count on: 6.",
+   "6 counters."
+  ],
+  "answer": "There are 6 counters, so we circle 6.",
+  "pic": {
+   "fp": "q3mzfl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 404, 242]},
+    {"k": "own", "crop": [-6, -6, 404, 242], "marks": [["ring", -1, 54, 290, 66], ["t", 144, 44, "5", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 404, 242], "marks": [["t", 144, 44, "5", "k", 30], ["t", 32, 194, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 404, 242], "marks": [["t", 144, 44, "5", "k", 30], ["t", 32, 194, "6", "b", 38], ["path", "M341 -1h38a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: which ten frame matches each plate.",
+  "steps": [
+   "Look at the plates and the ten frames.",
+   "This plate has 8. Find the frame with 8.",
+   "This plate has 6. Find the frame with 6.",
+   "So draw a line from each plate to its frame."
+  ],
+  "why": "A plate and a frame match when they show the same number.",
+  "say": [
+   "8 dots and 8 counters.",
+   "6 dots and 6 counters.",
+   "They match."
+  ],
+  "answer": "The plate of 8 goes to the frame of 8. The plate of 6 goes to the frame of 6.",
+  "pic": {
+   "fp": "19apzi0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 500, 318]},
+    {"k": "own", "crop": [-6, -6, 500, 318], "marks": [["ring", -1, -1, 136, 136], ["t", 67, 145, "8", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 500, 318], "marks": [["line", 154, 67, 234, 221, "o"], ["ring", -1, 153, 136, 136], ["t", 67, 300, "6", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 500, 318], "marks": [["line", 154, 67, 234, 221, "b"], ["line", 154, 221, 234, 67, "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many counters to draw to make 8.",
+  "steps": [
+   "Look at the ten frame.",
+   "Count the counters. How many?",
+   "It is 6. Draw 1 more. Count: 7.",
+   "So draw 1 more. 2 new ones make 8."
+  ],
+  "why": "6 and 2 more make 8. We count on: 7, 8.",
+  "say": [
+   "There are 6.",
+   "Count on: 7, 8.",
+   "2 more make 8."
+  ],
+  "answer": "We draw 2 more counters. 6 and 2 more make 8.",
+  "pic": {
+   "fp": "d9vlp1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -34, 340, 212]},
+    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "6", "k", 30], ["paint", "M80.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["t", 100, 158, "7", "k", 30]]},
+    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "6", "k", 30], ["paint", "M80.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["paint", "M144.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["t", 100, 158, "7", "k", 30], ["t", 164, 158, "8", "b", 38]]}
+   ]
+  }
  }
 }

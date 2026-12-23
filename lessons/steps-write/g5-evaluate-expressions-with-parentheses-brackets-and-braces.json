@@ -442,7 +442,8 @@
     ["So write the 2 answers. Circle = if they are the same. Circle ≠ if they are not.", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26], ["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 230}, {"k": "cards", "items": ["=", "≠"]}]]
    ]
   },
-  "box": ["4", "4"]
+  "box": ["4", "4"],
+  "mid": {"1": ["12", null, null, null]}
  },
  "youdo-7": {
   "goal": "We find: where the ( ) and [ ] go to make 12.",

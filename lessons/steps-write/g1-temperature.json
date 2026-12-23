@@ -206,7 +206,8 @@
    "5, 6, 7, 8, 9.",
    "It is 9 °C."
   ],
-  "answer": "It is 9 °C."
+  "answer": "It is 9 °C.",
+  "keep": [1, 0, 2, {"k": "gk", "p": [["row", ["thm", 0, 20, 1, 9, {}], ["eq", "{b:9} °C", 48], {"gap": 70}]]}]
  },
  "youdo-1": {
   "goal": "We find: the temperature on the thermometer.",
@@ -221,7 +222,8 @@
    "10, 20, 30, 40.",
    "It is 40 °C."
   ],
-  "answer": "It is 40 °C."
+  "answer": "It is 40 °C.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["thm", 0, 50, 10, 40, {}], ["eq", "{b:40} °C", 48], {"gap": 70}]]}]
  },
  "youdo-3": {
   "goal": "We find: how much 1 mark is, and the temperature.",
@@ -238,7 +240,8 @@
    "10, 12, 14, 16.",
    "It is 16 °C."
   ],
-  "answer": "1 mark is 2. It is 16 °C."
+  "answer": "1 mark is 2. It is 16 °C.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}}], ["eq", "2 + 2 + 2 + 2 + 2 = 10", 32]]}, 2, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]], "m": {"16": "?"}}]]}, {"k": "gk", "p": [["row", ["thm", 0, 20, 2, 16, {"l": 5}], ["col", ["eq", "1 mark = {b:2}", 36], ["eq", "{b:16} °C", 48]], {"gap": 50}]]}]
  },
  "youdo-5": {
   "goal": "We find: the coldest temperature.",

@@ -345,3 +345,10 @@ On the last written step the words give the answer, so the picture must show it 
 - No `fill`: the player only finishes a whole number sentence that the last step says, or that can be worked out ("4 × 6 = ?").
 
 A `write` picture for the last step (`pic.write`, or `keep` for other types) should hold the numbers themselves; then drop `fill` and `box`. When a last picture changes, its lists no longer fit: a list of the wrong length is ignored. `window.AWSAJ_FILL_OFF = true` switches all of this off for checks.
+
+## Middle steps and PreK (23 Dec, second part)
+- `<q>.mid = {"<written step, from 1>": [one value per "?"]}`: what goes in each "?" of a step on the way, when the words of that step already say the number. Without `mid` the player fills only the sum the step itself says ("3 × 8 = 24"). `null` leaves a "?" open.
+- PreK (110 lessons, 2,017 problems) has written steps only: no Make it, no See it. Every PreK problem has `pic: {fp, first: true, see: [], write: [one spec per written step]}`: the card's own picture first, then the same picture marked, the last one finished. With `see: []` the pictures come from `write` alone (ghWrite in cpa_types.js).
+- New `own` marks: `["ring", x, y, w, h, "b"]` (blue, the answer), `["oval", x, y, w, h, color]`, `["paint", "M..Z", color, 1]` (1 = the strong color of the cards).
+- The K to G3 one-off problems (gaps-k-g3) keep their pictures in `keep`, one entry per written step.
+- After a change, open the problem in the real player: a sheet drawn from the data alone does not show whether the player uses it.

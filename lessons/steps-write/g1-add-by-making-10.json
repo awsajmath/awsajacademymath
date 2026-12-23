@@ -314,7 +314,8 @@
    "a), b) and d) make 13.",
    "c) makes 12."
   ],
-  "answer": "a) 9 + 4, b) 8 + 5 and d) 6 + 7 make 13."
+  "answer": "a) 9 + 4, b) 8 + 5 and d) 6 + 7 make 13.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 9 + 4 = 13", "b) 8 + 5 = 13", "c) 7 + 5 = 12", "d) 6 + 7 = 13"], {"per": 2}]]}]
  },
  "youdo-6": {
   "goal": "We find: how many cars there are now.",

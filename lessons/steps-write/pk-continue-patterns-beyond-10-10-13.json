@@ -1,0 +1,464 @@
+{
+ "warm-0": {
+  "goal": "We find: the cube.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Point to each. Which has square faces?",
+   "So this is the cube. Circle it."
+  ],
+  "why": "A cube has flat faces. Each face is a square.",
+  "say": [
+   "The faces are squares.",
+   "This is the cube."
+  ],
+  "answer": "The cube is in the middle. Its faces are squares.",
+  "pic": {
+   "fp": "yb97sk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -26, 710, 202]},
+    {"k": "own", "crop": [-4, -26, 710, 202], "marks": [["arrow", 144, -22, 144, 24], ["arrow", 397, -22, 397, 24], ["arrow", 635, -22, 635, 20]]},
+    {"k": "own", "crop": [-4, -26, 710, 202], "marks": [["path", "M345 55L409 70V139L345 125Z", "o"], ["path", "M328 -1h139a14 14 0 0 1 14 14v145a14 14 0 0 1 -14 14h-139a14 14 0 0 1 -14 -14v-145a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the full glass.",
+  "steps": [
+   "Look at the 2 glasses.",
+   "Look at the water. Which is at the top?",
+   "So the glass on the right is full. Circle it."
+  ],
+  "why": "Full means the water is at the top.",
+  "say": [
+   "Full means to the top.",
+   "This glass is full."
+  ],
+  "answer": "The glass on the right is full.",
+  "pic": {
+   "fp": "1v3vnz9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 454, 170]},
+    {"k": "own", "crop": [-6, -6, 454, 170], "marks": [["line", 84, 117, 163, 117, "o"], ["line", 331, 30, 420, 30, "o"]]},
+    {"k": "own", "crop": [-6, -6, 454, 170], "marks": [["path", "M325 -2h105a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-105a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the pattern.",
+  "steps": [
+   "Look at the 2 strips.",
+   "Point and say the shapes. Which one repeats?",
+   "So the top strip repeats. Circle it."
+  ],
+  "why": "A pattern says the same part again and again.",
+  "say": [
+   "Circle, triangle. Circle, triangle.",
+   "This one is a pattern."
+  ],
+  "answer": "The top strip is a pattern: circle, triangle, circle, triangle.",
+  "pic": {
+   "fp": "1goj9is",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 404, 312]},
+    {"k": "own", "crop": [-6, -6, 404, 312], "marks": [["arrow", 30, 105, 362, 105], ["arrow", 32, 275, 358, 275]]},
+    {"k": "own", "crop": [-6, -6, 404, 312], "marks": [["ring", 27, 30, 163, 68], ["ring", 207, 30, 163, 68], ["path", "M13 -1h366a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-366a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 ladybugs.",
+   "Match the spots. Which has none left over?",
+   "So 3 and 3 match. Circle the double."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 and 3.",
+   "Both sides are the same."
+  ],
+  "answer": "The ladybug on the right is a double. It has 3 and 3.",
+  "pic": {
+   "fp": "1ezp2wj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 603, 212]},
+    {"k": "own", "crop": [-6, -6, 603, 212], "marks": [["line", 137, 79, 200, 90.5, "w"], ["line", 137, 117, 200, 139, "w"], ["line", 452.8, 79.3, 515.8, 79.3, "w"], ["line", 452.8, 116.8, 515.8, 116.8, "w"], ["line", 452.8, 154.3, 515.8, 154.3, "w"], ["oval", 124, 141, 26, 26]]},
+    {"k": "own", "crop": [-6, -6, 603, 212], "marks": [["line", 452.8, 79.3, 515.8, 79.3, "w"], ["line", 452.8, 116.8, 515.8, 116.8, "w"], ["line", 452.8, 154.3, 515.8, 154.3, "w"], ["path", "M389 -2h190a14 14 0 0 1 14 14v175a14 14 0 0 1 -14 14h-190a14 14 0 0 1 -14 -14v-175a14 14 0 0 1 14 -14Z", "b"], ["t", 412, 42, "3", "k", 31.0], ["t", 557, 42, "3", "k", 31.0]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the number after 9.",
+  "steps": [
+   "Point and say: 6, 7, 8, 9.",
+   "Step 1 more. What comes after 9?",
+   "So 10 comes after 9. Circle 10."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "6, 7, 8, 9, 10.",
+   "10 comes after 9."
+  ],
+  "answer": "10 comes after 9.",
+  "pic": {
+   "fp": "crwf2f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 346, 266]},
+    {"k": "own", "crop": [-4, -46, 346, 266], "marks": [["path", "M235.0 -1Q268.0 -41.92 301.0 3M300.3 -4.9L301.0 3L293.7 0.0", "o"], ["ring", 200, 2, 70, 70]]},
+    {"k": "own", "crop": [-4, -46, 346, 266], "marks": [["path", "M235.0 -1Q268.0 -41.92 301.0 3M300.3 -4.9L301.0 3L293.7 0.0", "o"], ["fill", 275, 11, 52, 52, "w"], ["t", 299.5, 40.42, "10", "b", 54.3], ["path", "M60 109h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Look. The top frame is full: 10.",
+   "Count on from 10. How many?",
+   "So there are 12 counters. Circle 12."
+  ],
+  "why": "A full frame is 10. We count on from 10.",
+  "say": [
+   "10. 11, 12.",
+   "10 and 2 is 12."
+  ],
+  "answer": "There are 12 counters. 10 and 2 is 12.",
+  "pic": {
+   "fp": "q3mzfl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8]]},
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8], ["t", 54, 143, "11", "k", 19.9], ["t", 93, 143, "?", "k", 19.9]]},
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8], ["t", 54, 143, "11", "k", 19.9], ["t", 88, 143, "12", "b", 27.3], ["path", "M13 193h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the number after 10.",
+  "steps": [
+   "Point and say: 8, 9, 10.",
+   "Step 1 more. What comes after 10?",
+   "So 11 comes after 10."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "8, 9, 10, 11.",
+   "11 comes after 10."
+  ],
+  "answer": "11 comes after 10.",
+  "pic": {
+   "fp": "oue3ip",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 508, 296]},
+    {"k": "own", "crop": [-4, -46, 508, 296], "marks": [["path", "M310.0 -1Q370.0 -53.08 430.0 3M426.9 -8.2L430.0 3L418.6 0.7", "o"], ["ring", 266, 2, 88, 62]]},
+    {"k": "own", "crop": [-4, -46, 508, 296], "marks": [["path", "M310.0 -1Q370.0 -53.08 430.0 3M426.9 -8.2L430.0 3L418.6 0.7", "o"], ["fill", 392, 8, 76, 50, "w"], ["t", 428.5, 36.42, "11", "b", 46.7]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number after 12.",
+  "steps": [
+   "Point and say: 10, 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So 13 comes after 12."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "10, 11, 12, 13.",
+   "13 comes after 12."
+  ],
+  "answer": "13 comes after 12.",
+  "pic": {
+   "fp": "tnp5dv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 508, 296]},
+    {"k": "own", "crop": [-4, -46, 508, 296], "marks": [["path", "M310.0 -1Q370.0 -53.08 430.0 3M426.9 -8.2L430.0 3L418.6 0.7", "o"], ["ring", 266, 2, 88, 62]]},
+    {"k": "own", "crop": [-4, -46, 508, 296], "marks": [["path", "M310.0 -1Q370.0 -53.08 430.0 3M426.9 -8.2L430.0 3L418.6 0.7", "o"], ["fill", 392, 8, 76, 50, "w"], ["t", 428.5, 36.42, "13", "b", 46.7]]}
+   ]
+  },
+  "note": "The child who says 13 sits down. Then the count starts again."
+ },
+ "wedo-0": {
+  "goal": "We find: the number after 11.",
+  "steps": [
+   "Point and say: 9, 10, 11.",
+   "Step 1 more. What comes after 11?",
+   "So 12 comes after 11."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "9, 10, 11, 12.",
+   "12 comes after 11."
+  ],
+  "answer": "12 comes after 11.",
+  "pic": {
+   "fp": "v9ec6s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 468, 268]},
+    {"k": "own", "crop": [-4, -46, 468, 268], "marks": [["path", "M285.0 -1Q340.0 -53.08 395.0 3M392.6 -7.4L395.0 3L384.6 0.4", "o"], ["ring", 241, 2, 88, 62]]},
+    {"k": "own", "crop": [-4, -46, 468, 268], "marks": [["path", "M285.0 -1Q340.0 -53.08 395.0 3M392.6 -7.4L395.0 3L384.6 0.4", "o"], ["fill", 357, 8, 76, 50, "w"], ["t", 393.5, 36.42, "12", "b", 50.7]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the number after 12.",
+  "steps": [
+   "Point and say: 9, 10, 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So 13 comes after 12."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "11, 12, 13.",
+   "13 is the next number."
+  ],
+  "answer": "13 comes after 12.",
+  "pic": {
+   "fp": "8xaonc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -50, 436, 146]},
+    {"k": "own", "crop": [-4, -50, 436, 146], "marks": [["path", "M298.0 -1Q340.0 -53.08 382.0 3M381.1 -6.9L382.0 3L372.7 -0.7", "o"], ["ring", 254, 2, 88, 88]]},
+    {"k": "own", "crop": [-4, -50, 436, 146], "marks": [["path", "M298.0 -1Q340.0 -53.08 382.0 3M381.1 -6.9L382.0 3L372.7 -0.7", "o"], ["fill", 347, 11, 70, 70, "w"], ["t", 380.5, 50.68, "13", "b", 74.4]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Eman says: 10, 11, 13. Point and count.",
+   "Step 1 more. What comes after 11?",
+   "So 12 is missing. 10, 11, 12, 13."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "10, 11, 12, 13.",
+   "12 is missing."
+  ],
+  "answer": "12 is missing. 12 comes after 11.",
+  "pic": {
+   "fp": "1o4rwft",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -50, 436, 146]},
+    {"k": "own", "crop": [-4, -50, 436, 146], "marks": [["path", "M214.0 -1Q256.0 -53.08 298.0 3M297.1 -6.9L298.0 3L288.7 -0.7", "o"], ["ring", 170, 2, 88, 88]]},
+    {"k": "own", "crop": [-4, -50, 436, 146], "marks": [["path", "M214.0 -1Q256.0 -53.08 298.0 3M297.1 -6.9L298.0 3L288.7 -0.7", "o"], ["fill", 263, 11, 70, 70, "w"], ["t", 296.5, 50.68, "12", "b", 74.4]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: what is the same and what changes.",
+  "steps": [
+   "Point to the red frames. Each is 10.",
+   "Count the blue ones in each row.",
+   "So we get 1 more blue each time."
+  ],
+  "why": "10 and 1 is 11. 10 and 2 is 12. 10 and 3 is 13.",
+  "say": [
+   "10 and 1 is 11.",
+   "10 and 2 is 12.",
+   "10 and 3 is 13."
+  ],
+  "answer": "There is a full 10 each time, and 1 more blue: 11, 12, 13.",
+  "pic": {
+   "fp": "aly0zr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["ring", 0, 0, 208, 88], ["ring", 0, 106, 208, 88], ["ring", 0, 212, 208, 88]]},
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["t", 246, 64, "?", "k", 25.4], ["t", 246, 170, "1", "k", 25.4], ["t", 286, 170, "?", "k", 25.4], ["t", 246, 276, "1", "k", 25.4], ["t", 286, 276, "2", "k", 25.4], ["t", 326, 276, "?", "k", 25.4]]},
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["t", 246, 65, "1", "b", 37.0], ["t", 246, 171, "1", "k", 25.4], ["t", 286, 171, "2", "b", 37.0], ["t", 246, 277, "1", "k", 25.4], ["t", 286, 277, "2", "k", 25.4], ["t", 326, 277, "3", "b", 37.0]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where we land when we count on.",
+  "steps": [
+   "Put a counter on 10.",
+   "Roll the dice. We get 3.",
+   "Jump 3 times. Where do we land?",
+   "So we land on 13."
+  ],
+  "why": "Each jump is 1 more.",
+  "say": [
+   "Start on 10.",
+   "11, 12, 13.",
+   "We land on 13."
+  ],
+  "answer": "From 10, count on 3: 11, 12, 13. We land on 13.",
+  "pic": {
+   "fp": "17hf8as",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [420, -112, 372, 184], "marks": [["fill", 538, 6, 72, 56, "w"], ["line", 544, 5, 544, 63, "k"], ["line", 604, 5, 604, 63, "k"], ["paint", "M548 34a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["t", 574, 37, "10", "k", 60.4]]},
+    {"k": "own", "crop": [420, -112, 372, 184], "marks": [["fill", 538, 6, 72, 56, "w"], ["line", 544, 5, 544, 63, "k"], ["line", 604, 5, 604, 63, "k"], ["paint", "M548 34a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["t", 574, 37, "10", "k", 60.4], ["paint", "M574 -108h36a10 10 0 0 1 10 10v36a10 10 0 0 1 -10 10h-36a10 10 0 0 1 -10 -10v-36a10 10 0 0 1 10 -10Z", "w"], ["paint", "M573 -66a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M587 -80a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M601 -94a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1]]},
+    {"k": "own", "crop": [420, -112, 372, 184], "marks": [["fill", 538, 6, 72, 56, "w"], ["line", 544, 5, 544, 63, "k"], ["line", 604, 5, 604, 63, "k"], ["paint", "M548 34a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["t", 574, 37, "10", "k", 60.4], ["paint", "M574 -108h36a10 10 0 0 1 10 10v36a10 10 0 0 1 -10 10h-36a10 10 0 0 1 -10 -10v-36a10 10 0 0 1 10 -10Z", "w"], ["paint", "M573 -66a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M587 -80a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M601 -94a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["path", "M576 0Q604.0 -38 632 0M631.3 -8.0L632 0L624.6 -3.0", "o"], ["path", "M636 0Q664.0 -38 692 0M691.3 -8.0L692 0L684.6 -3.0", "o"], ["path", "M696 0Q724.0 -38 752 0M751.3 -8.0L752 0L744.6 -3.0", "o"], ["t", 604, -33, "1", "k", 33.5], ["t", 664, -33, "2", "k", 33.5], ["t", 724, -33, "3", "k", 33.5], ["fill", 727, 7, 54, 54, "w"], ["t", 754, 34, "?", "k", 57.0]]},
+    {"k": "own", "crop": [420, -112, 372, 184], "marks": [["fill", 538, 6, 72, 56, "w"], ["line", 544, 5, 544, 63, "k"], ["line", 604, 5, 604, 63, "k"], ["t", 574, 37, "10", "k", 60.4], ["paint", "M574 -108h36a10 10 0 0 1 10 10v36a10 10 0 0 1 -10 10h-36a10 10 0 0 1 -10 -10v-36a10 10 0 0 1 10 -10Z", "w"], ["paint", "M573 -66a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M587 -80a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["paint", "M601 -94a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "r", 1], ["path", "M576 0Q604.0 -38 632 0M631.3 -8.0L632 0L624.6 -3.0", "o"], ["path", "M636 0Q664.0 -38 692 0M691.3 -8.0L692 0L684.6 -3.0", "o"], ["path", "M696 0Q724.0 -38 752 0M751.3 -8.0L752 0L744.6 -3.0", "o"], ["t", 604, -33, "1", "k", 33.5], ["t", 664, -33, "2", "k", 33.5], ["t", 724, -33, "3", "k", 33.5], ["paint", "M730 34a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "y", 1], ["t", 754, 37, "13", "k", 57.0], ["path", "M739.5 5.5h29a14 14 0 0 1 14 14v29a14 14 0 0 1 -14 14h-29a14 14 0 0 1 -14 -14v-29a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "If you roll 1 or 2, count on that many, then roll again until you reach 13."
+ },
+ "youdo-0": {
+  "goal": "We find: the number after 11.",
+  "steps": [
+   "Point and say: 9, 10, 11.",
+   "Step 1 more. What comes after 11?",
+   "So 12 comes after 11. Circle 12."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "9, 10, 11, 12.",
+   "12 comes after 11."
+  ],
+  "answer": "12 comes after 11.",
+  "pic": {
+   "fp": "1wicnom",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -50, 328, 290]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["ring", 158, 2, 82, 82]]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["fill", 245, 11, 64, 64, "w"], ["t", 275.5, 47.14, "12", "b", 60.3], ["path", "M40 121h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the number after 12.",
+  "steps": [
+   "Point and say: 10, 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So 13 comes after 12. Circle 13."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "10, 11, 12, 13.",
+   "13 comes after 12."
+  ],
+  "answer": "13 comes after 12.",
+  "pic": {
+   "fp": "1lra4qv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -50, 328, 290]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["ring", 158, 2, 82, 82]]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["fill", 245, 11, 64, 64, "w"], ["t", 275.5, 47.14, "13", "b", 60.3], ["path", "M40 121h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the number after 10.",
+  "steps": [
+   "Point and say: 8, 9, 10.",
+   "Step 1 more. What comes after 10?",
+   "So 11 comes after 10. Circle 11."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "8, 9, 10, 11.",
+   "11 comes after 10."
+  ],
+  "answer": "11 comes after 10.",
+  "pic": {
+   "fp": "1wicnol",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -50, 328, 290]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["ring", 158, 2, 82, 82]]},
+    {"k": "own", "crop": [-4, -50, 328, 290], "marks": [["path", "M199.0 -1Q238.0 -49.36 277.0 3M276.3 -4.5L277.0 3L270.0 0.2", "o"], ["fill", 245, 11, 64, 64, "w"], ["t", 275.5, 47.14, "11", "b", 60.3], ["path", "M208 121h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the number after 12.",
+  "steps": [
+   "Point and say: 10, 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So 13 comes after 12."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "10, 11, 12, 13.",
+   "13 comes after 12."
+  ],
+  "answer": "13 comes after 12.",
+  "pic": {
+   "fp": "1a8pvnp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -58, 400, 166]},
+    {"k": "own", "crop": [-4, -58, 400, 166], "marks": [["path", "M244.0 -1Q292.0 -60.519999999999996 340.0 3M339.1 -6.1L340.0 3L331.5 -0.3", "o"], ["ring", 194, 2, 100, 100]]},
+    {"k": "own", "crop": [-4, -58, 400, 166], "marks": [["path", "M244.0 -1Q292.0 -60.519999999999996 340.0 3M339.1 -6.1L340.0 3L331.5 -0.3", "o"], ["fill", 299, 11, 82, 82, "w"], ["t", 338.5, 57.4, "13", "b", 93.6]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Point and say: 9, 10. Then a gap.",
+   "Step 1 more. What comes after 10?",
+   "So 11 is missing. Circle 11."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "9, 10, 11.",
+   "11 is missing."
+  ],
+  "answer": "11 is missing. 11 comes after 10.",
+  "pic": {
+   "fp": "ow0es4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 366, 276]},
+    {"k": "own", "crop": [-4, -46, 366, 276], "marks": [["path", "M109.0 -1Q144.0 -44.4 179.0 3M178.3 -5.3L179.0 3L171.2 -0.1", "o"], ["ring", 72, 2, 74, 74]]},
+    {"k": "own", "crop": [-4, -46, 366, 276], "marks": [["path", "M109.0 -1Q144.0 -44.4 179.0 3M178.3 -5.3L179.0 3L171.2 -0.1", "o"], ["fill", 151, 11, 56, 56, "w"], ["t", 177.5, 42.69, "11", "b", 56.4], ["path", "M59 113h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 13.",
+  "steps": [
+   "Look: 10 and 1, 10 and 2.",
+   "13 is 10 and how many?",
+   "So draw 3 counters. 10 and 3 is 13."
+  ],
+  "why": "Each row has 1 more blue counter.",
+  "say": [
+   "10 and 1. 10 and 2.",
+   "10 and 3 is 13."
+  ],
+  "answer": "Draw 3 counters. 10 and 3 is 13.",
+  "pic": {
+   "fp": "bkri7r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["t", 246, 64, "1", "k", 27.7], ["t", 246, 170, "1", "k", 27.7], ["t", 286, 170, "2", "k", 27.7]]},
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["ring", 222, 212, 208, 88], ["t", 326, 256, "?", "k", 34.7]]},
+    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["paint", "M231.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["paint", "M271.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["paint", "M311.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["t", 246, 277, "1", "k", 27.7], ["t", 286, 277, "2", "k", 27.7], ["t", 326, 277, "3", "b", 37.0]]}
+   ]
+  }
+ }
+}

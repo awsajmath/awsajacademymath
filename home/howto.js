@@ -13,11 +13,11 @@
   const GROUPING = 'Analyze your class for natural groupings, and take class dynamics into account. 1 to 3 groups is generally best. Groups and pathways can be changed any time.';
   const PAGES = {
     home: { title: 'Home', sub: 'Your class at a glance',
-      steps: [['Your groups today', 'Each group\u2019s lesson for today. Press Lesson for its PDF, Slides, practice and help. Press the group\u2019s name for its full card and its next assessment.'],
+      steps: [['Your groups', 'Each group\u2019s lesson for today and its next assessment. Press Lesson for its PDF, Slides, practice and help. Press the group\u2019s name, or Open Your groups, for its full card.'],
         ['The two panels', 'Grade level pathway: pick a grade. Intervention pathway: pick a strand.'],
         ['Making groups', GROUPING],
         ['Which pathway', 'Intervention is for students more than 2 years behind AND who cannot access the grade level curriculum. Students who are low but can access it generally stay on grade level.'],
-        ['Your path', 'Six steps for each unit. Open all groups to see which step each group is on, and what to do next.']],
+        ['Your path', 'Six steps for each unit. Open Your groups to see which step each group is on, and what to do next.']],
       next: 'New here? Press Start next to Set up my groups. It takes 4 short steps.' },
     grade: { title: 'The grade page', sub: 'One domain at a time',
       steps: [['The poster', 'The open domain, the school days left (Countdown) and your pacing: Standard, Priority or Essential.'],
@@ -126,8 +126,8 @@
     ['[data-act=mygroups]', () => 'Change my groups: names, pathways and starting places. You can change them any time.'],
     ['[data-act=setup]', () => 'More settings: your name, the grades you teach and the pacing.'],
     ['.hm2-at', e => 'Today\u2019s lesson: ' + lab(e) + '. PDF and Slides are beside it.'],
-    ['.hm2-aup b', e => 'Upcoming assessment: ' + lab(e) + '. Paper prints it. Open the week for the key and slides.'],
-    ['.hm2-afoot', e => 'Open the week: this group\u2019s lessons and assessments in My Teaching.'],
+    ['.hm2-aup b', e => 'Upcoming assessment: ' + lab(e) + '. Paper prints it. The group\u2019s page in My Teaching has the key and slides.'],
+    ['.hm2-afoot', e => 'This group in My Teaching: its week, lessons and assessments.'],
     ['[data-hm2-page]', e => FOOT[e.dataset.hm2Page] || ''],
     // breadcrumbs and top-level page parts
     ['.ma-crumbs [data-crumb]', e => 'Go back: ' + lab(e) + '.'],

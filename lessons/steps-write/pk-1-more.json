@@ -2,18 +2,486 @@
  "warm-1": {
   "goal": "We find: the triangle.",
   "steps": [
-   "Look at each shape.",
-   "Touch and count the corners of each shape.",
-   "Find the shape with 3 corners.",
-   "So the triangle is in the middle. Circle it."
+   "Look at the 3 shapes.",
+   "Dot the corners. Which has 3?",
+   "So the triangle has 3 corners. Circle it."
   ],
-  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 sides and 3 corners.",
   "say": [
-   "A triangle has 3 corners.",
    "1, 2, 3 corners.",
-   "The triangle is",
-   "in the middle."
+   "It is a triangle."
   ],
-  "answer": "The triangle is in the middle."
+  "answer": "The triangle is in the middle.",
+  "pic": {
+   "fp": "9a5ese",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -16, 276, 108]},
+    {"k": "own", "crop": [-6, -16, 276, 108], "marks": [["dot", 134, 12, "r"], ["dot", 102, 68, "r"], ["dot", 166, 68, "r"], ["dot", 200, 12, "r"], ["dot", 256, 12, "r"], ["dot", 200, 68, "r"], ["dot", 256, 68, "r"]]},
+    {"k": "own", "crop": [-6, -16, 276, 108], "marks": [["dot", 134, 12, "r"], ["dot", 102, 68, "r"], ["dot", 166, 68, "r"], ["t", 148, 8, "1", "k", 24], ["t", 92, 60, "2", "k", 24], ["t", 176, 60, "3", "k", 24], ["path", "M96 -8h76a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count.",
+   "So there are 3 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 dots."
+  ],
+  "answer": "There are 3 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 54, 23, "1", "k", 34], ["t", 90, 59, "2", "k", 34], ["t", 80, 105, "?", "k", 34]]},
+    {"k": "own", "marks": [["t", 54, 23, "1", "k", 34], ["t", 90, 59, "2", "k", 34], ["t", 80, 105, "3", "b", 42]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the ball in the box.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is in?",
+   "So the ball on the right is in. Circle it."
+  ],
+  "why": "In means inside the box.",
+  "say": [
+   "In means inside.",
+   "The ball is in the box."
+  ],
+  "answer": "The ball is in the box in the picture on the right.",
+  "pic": {
+   "fp": "549k21",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 420, 174]},
+    {"k": "own", "crop": [-6, -6, 420, 174], "marks": [["oval", 31, 93, 48, 48], ["oval", 287, 70, 50, 30]]},
+    {"k": "own", "crop": [-6, -6, 420, 174], "marks": [["path", "M228 -2h167a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-167a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the teddy and the brick.",
+   "Heavy goes down. Which side is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side of the balance goes down.",
+  "say": [
+   "Heavy goes down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 371, 216]},
+    {"k": "own", "crop": [-4, -4, 371, 216], "marks": [["line", 6, 132, 142, 132, "y"], ["line", 222, 176, 356, 176, "y"]]},
+    {"k": "own", "crop": [-4, -4, 371, 216], "marks": [["path", "M245 111h88a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many strawberries there are.",
+  "steps": [
+   "Look at the strawberries.",
+   "Touch each strawberry. Count.",
+   "So there are 4 strawberries."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 strawberries."
+  ],
+  "answer": "There are 4 strawberries.",
+  "pic": {
+   "fp": "1uyogj0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 378, 122]},
+    {"k": "own", "crop": [-4, -4, 378, 122], "marks": [["t", 41, 97, "1", "k", 30], ["t", 137, 97, "2", "k", 30], ["t", 233, 97, "3", "k", 30], ["t", 329, 97, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 378, 122], "marks": [["t", 41, 97, "1", "k", 30], ["t", 137, 97, "2", "k", 30], ["t", 233, 97, "3", "k", 30], ["t", 329, 97, "4", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the number after 1, 2, 3.",
+  "steps": [
+   "Point and say: 1, 2, 3.",
+   "Step 1 more. What is next?",
+   "So the next number is 4."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "1, 2, 3, 4.",
+   "4 is next."
+  ],
+  "answer": "The next number is 4.",
+  "pic": {
+   "fp": "1qtq4jn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -46, 352, 136]},
+    {"k": "own", "crop": [-6, -46, 352, 136], "marks": [["path", "M36 -2Q80.0 -52 124 -2M122.8 -8.9L124 -2L117.3 -4.1", "o"], ["path", "M124 -2Q168.0 -52 212 -2M210.8 -8.9L212 -2L205.3 -4.1", "o"], ["path", "M212 -2Q257.0 -52 302 2M301.0 -4.9L302 2L295.4 -0.2", "o"]]},
+    {"k": "own", "crop": [-6, -46, 352, 136], "marks": [["path", "M36 -2Q80.0 -52 124 -2M122.8 -8.9L124 -2L117.3 -4.1", "o"], ["path", "M124 -2Q168.0 -52 212 -2M210.8 -8.9L212 -2L205.3 -4.1", "o"], ["path", "M212 -2Q257.0 -52 302 2M301.0 -4.9L302 2L295.4 -0.2", "o"], ["fill", 273, 13, 58, 58, "w"], ["t", 302, 46, "4", "b", 84]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many strawberries there are now.",
+  "steps": [
+   "3 strawberries. Here is 1 more.",
+   "Put it in. How many now?",
+   "So there are 4 strawberries now."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "3 strawberries and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "There are 4 strawberries now. 1 more than 3 is 4.",
+  "pic": {
+   "fp": "zhe29z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 722, 214]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M389 119C347 85 353 50 389 56C425 50 431 85 389 119Z", "r"], ["paint", "M363 60L380 50L389 35L398 50L415 60Z", "g"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M389 119C347 85 353 50 389 56C425 50 431 85 389 119Z", "r"], ["paint", "M363 60L380 50L389 35L398 50L415 60Z", "g"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "4", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many counters there are now.",
+  "steps": [
+   "1 counter. Here is 1 more.",
+   "Put it in. How many now?",
+   "So there are 2 counters now."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "1 counter and 1 more.",
+   "1 more than 1 is 2."
+  ],
+  "answer": "There are 2 counters now. 1 more than 1 is 2.",
+  "pic": {
+   "fp": "xom5fa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 722, 214]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M136 77a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M136 77a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many ducks there are now.",
+  "steps": [
+   "3 ducks. Here is 1 more.",
+   "Put it in. How many now?",
+   "So there are 4 ducks now."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "3 ducks and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "There are 4 ducks now. 1 more than 3 is 4.",
+  "pic": {
+   "fp": "1hzy67w",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 722, 226]},
+    {"k": "own", "crop": [-4, -4, 722, 226], "marks": [["fill", 590, -3, 128, 215, "w"], ["fill", 20, 160, 320, 54, "w"], ["paint", "M347 89a33 20 0 1 0 66 0a33 20 0 1 0 -66 0Z", "y"], ["paint", "M387 64a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["paint", "M416 62l14 4l-14 5Z", "o"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 722, 226], "marks": [["fill", 590, -3, 128, 215, "w"], ["fill", 20, 160, 320, 54, "w"], ["paint", "M347 89a33 20 0 1 0 66 0a33 20 0 1 0 -66 0Z", "y"], ["paint", "M387 64a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["paint", "M416 62l14 4l-14 5Z", "o"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "4", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many apples there are now.",
+  "steps": [
+   "2 apples. Here is 1 more.",
+   "Put it in. How many now?",
+   "So there are 3 apples now."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "2 apples and 1 more.",
+   "1 more than 2 is 3."
+  ],
+  "answer": "There are 3 apples now. 1 more than 2 is 3.",
+  "pic": {
+   "fp": "rsi7qz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 722, 214]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M246 81a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r"], ["paint", "M282 48q4 -20 24 -14q-6 14 -24 14Z", "g"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M246 81a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z", "r"], ["paint", "M282 48q4 -20 24 -14q-6 14 -24 14Z", "g"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many balls there are now.",
+  "steps": [
+   "4 balls. Here is 1 more.",
+   "Put it in. How many now?",
+   "So there are 5 balls now."
+  ],
+  "why": "1 more fills the last box. 1 more is the next number.",
+  "say": [
+   "4 balls and 1 more.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "There are 5 balls now. 1 more than 4 is 5.",
+  "pic": {
+   "fp": "jt0x98",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 722, 214]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M465 77a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "y"], ["path", "M466 77Q499 55 532 77", "y"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "4", "k", 30], ["t", 499, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 722, 214], "marks": [["fill", 590, -3, 128, 215, "w"], ["paint", "M465 77a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "y"], ["path", "M466 77Q499 55 532 77", "y"], ["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "4", "k", 30], ["t", 499, 184, "5", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the tower that is missing.",
+  "steps": [
+   "Look at the towers. 1 is missing.",
+   "The tower before has 2 cubes.",
+   "Put 1 more cube. How many now?",
+   "So the missing tower has 3 cubes."
+  ],
+  "why": "Each tower has 1 more cube than the one before.",
+  "say": [
+   "Each tower is 1 more.",
+   "1 more than 2 is 3."
+  ],
+  "answer": "The tower of 3 is missing. 3 is 1 more than 2.",
+  "pic": {
+   "fp": "6pld8h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 380, 260], "marks": [["ring", 152, -3, 64, 254]]},
+    {"k": "own", "crop": [-6, -6, 380, 260], "marks": [["ring", 74, 140, 64, 112], ["t", 106, 220, "1", "k", 30], ["t", 106, 172, "2", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 380, 260], "marks": [["fill", 168, 106, 32, 40, "w"], ["paint", "M160 196h48v48h-48Z", "b"], ["paint", "M160 148h48v48h-48Z", "b"], ["paint", "M160 100h48v48h-48Z", "y"], ["t", 184, 220, "1", "k", 30], ["t", 184, 172, "2", "k", 30], ["t", 184, 124, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 380, 260], "marks": [["fill", 168, 106, 32, 40, "w"], ["paint", "M160 196h48v48h-48Z", "b"], ["paint", "M160 148h48v48h-48Z", "b"], ["paint", "M160 100h48v48h-48Z", "b"], ["t", 184, 220, "1", "k", 30], ["t", 184, 172, "2", "k", 30], ["t", 184, 124, "3", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many the caterpillar eats on day 4.",
+  "steps": [
+   "Look at each day. 1, 2, 3.",
+   "Day 4 is 1 more than 3.",
+   "So the caterpillar eats 4 on day 4."
+  ],
+  "why": "Each day has 1 more, so it is the next number.",
+  "say": [
+   "Each day is 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "The caterpillar eats 4 strawberries on day 4.",
+  "pic": {
+   "fp": "fgq934",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-120, -4, 520, 398], "marks": [["t", -62, 48, "Day 1", "k", 26], ["t", -62, 148, "Day 2", "k", 26], ["t", -62, 250, "Day 3", "k", 26], ["t", -62, 346, "Day 4", "k", 26], ["fill", 0, 302, 392, 90, "w"], ["t", 46, 346, "?", "k", 30]]},
+    {"k": "own", "crop": [-120, -4, 520, 398], "marks": [["t", -62, 48, "Day 1", "k", 26], ["t", -62, 148, "Day 2", "k", 26], ["t", -62, 250, "Day 3", "k", 26], ["t", -62, 346, "Day 4", "k", 26], ["fill", 0, 302, 392, 90, "w"], ["ring", 0, 204, 300, 92], ["t", 46, 346, "?", "k", 30]]},
+    {"k": "own", "crop": [-120, -4, 520, 398], "marks": [["t", -62, 48, "Day 1", "k", 26], ["t", -62, 148, "Day 2", "k", 26], ["t", -62, 250, "Day 3", "k", 26], ["t", -62, 346, "Day 4", "k", 26], ["fill", 0, 302, 392, 90, "w"], ["paint", "M46 379.6C12.4 352.4 17.2 324.4 46 329.2C74.8 324.4 79.6 352.4 46 379.6Z", "r"], ["paint", "M25.2 332.4L38.8 324.4L46 312.4L53.2 324.4L66.8 332.4Z", "g"], ["paint", "M146 379.6C112.4 352.4 117.2 324.4 146 329.2C174.8 324.4 179.6 352.4 146 379.6Z", "r"], ["paint", "M125.2 332.4L138.8 324.4L146 312.4L153.2 324.4L166.8 332.4Z", "g"], ["paint", "M246 379.6C212.4 352.4 217.2 324.4 246 329.2C274.8 324.4 279.6 352.4 246 379.6Z", "r"], ["paint", "M225.2 332.4L238.8 324.4L246 312.4L253.2 324.4L266.8 332.4Z", "g"], ["paint", "M346 379.6C312.4 352.4 317.2 324.4 346 329.2C374.8 324.4 379.6 352.4 346 379.6Z", "r"], ["paint", "M325.2 332.4L338.8 324.4L346 312.4L353.2 324.4L366.8 332.4Z", "g"], ["t", 46, 346, "1", "k", 30], ["t", 146, 346, "2", "k", 30], ["t", 246, 346, "3", "k", 30], ["t", 346, 346, "4", "b", 38]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many fish there are now.",
+  "steps": [
+   "3 fish. Here is 1 more.",
+   "Count them all. How many now?",
+   "So there are 4 fish. Circle 4."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "3 fish and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "There are 4 fish now. 1 more than 3 is 4.",
+  "pic": {
+   "fp": "pwianm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 420, 216], "marks": [["ring", 326, 3, 82, 78]]},
+    {"k": "own", "crop": [-4, -4, 420, 216], "marks": [["t", 43, 92, "1", "k", 26], ["t", 141, 92, "2", "k", 26], ["t", 239, 92, "3", "k", 26], ["t", 367, 92, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 420, 216], "marks": [["t", 43, 92, "1", "k", 26], ["t", 141, 92, "2", "k", 26], ["t", 239, 92, "3", "k", 26], ["t", 367, 92, "4", "b", 34], ["ring", 164, 114, 84, 93, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many balls there are now.",
+  "steps": [
+   "2 balls. Here is 1 more.",
+   "Count them all. How many now?",
+   "So there are 3 balls. Circle 3."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "2 balls and 1 more.",
+   "1 more than 2 is 3."
+  ],
+  "answer": "There are 3 balls now. 1 more than 2 is 3.",
+  "pic": {
+   "fp": "1ebm3v6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 322, 216], "marks": [["ring", 230, 3, 82, 78]]},
+    {"k": "own", "crop": [-4, -4, 322, 216], "marks": [["t", 45, 97, "1", "k", 26], ["t", 143, 97, "2", "k", 26], ["t", 271, 97, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 322, 216], "marks": [["t", 45, 97, "1", "k", 26], ["t", 143, 97, "2", "k", 26], ["t", 271, 97, "3", "b", 34], ["ring", 114, 114, 84, 93, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cars there are now.",
+  "steps": [
+   "1 car. Here is 1 more.",
+   "Count them all. How many now?",
+   "So there are 2 cars. Circle 2."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "1 car and 1 more.",
+   "1 more than 1 is 2."
+  ],
+  "answer": "There are 2 cars now. 1 more than 1 is 2.",
+  "pic": {
+   "fp": "528em0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 290, 216], "marks": [["ring", 165, 3, 82, 78]]},
+    {"k": "own", "crop": [-4, -4, 290, 216], "marks": [["t", 78, 94, "1", "k", 26], ["t", 206, 94, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 290, 216], "marks": [["t", 78, 94, "1", "k", 26], ["t", 206, 94, "2", "b", 34], ["ring", 99, 114, 84, 93, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many counters there are now.",
+  "steps": [
+   "Look. There are 3 counters.",
+   "Put 1 more. How many now?",
+   "So there are 4. Point to 4."
+  ],
+  "why": "1 more is the next number on the track.",
+  "say": [
+   "3 counters and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "There are 4 counters now. 1 more than 3 is 4.",
+  "pic": {
+   "fp": "18l2a4x",
+   "first": true,
+   "see": [],
+   "write": [
+    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30]]}, {"k": "own", "crop": [540, -34, 440, 136]}],
+    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["paint", "M311 52a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r"], ["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30], ["t", 340, 122, "?", "k", 30]]}, {"k": "own", "crop": [540, -34, 440, 136]}],
+    [{"k": "own", "crop": [-4, -2, 496, 142], "marks": [["paint", "M311 52a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r"], ["t", 52, 122, "1", "k", 30], ["t", 148, 122, "2", "k", 30], ["t", 244, 122, "3", "k", 30], ["t", 340, 122, "4", "b", 38]]}, {"k": "own", "crop": [540, -34, 440, 136], "marks": [["path", "M762 5Q804.0 -48 846 5M844.9 -3.9L846 5L837.5 1.9", "o"], ["ring", 810, 15, 72, 74, "b"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many dates there are with 1 more.",
+  "steps": [
+   "Here are 3 dates.",
+   "Draw 1 more here. How many now?",
+   "So draw 1 date. Now there are 4."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "3 dates and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 date is drawn. Now there are 4 dates.",
+  "pic": {
+   "fp": "1b4oe3a",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 368, 238], "marks": [["t", 86, 170, "1", "k", 30], ["t", 144, 170, "2", "k", 30], ["t", 201, 170, "3", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 368, 238], "marks": [["t", 86, 170, "1", "k", 30], ["t", 144, 170, "2", "k", 30], ["t", 201, 170, "3", "k", 30], ["t", 259, 120, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 368, 238], "marks": [["paint", "M237 120a22 35 0 1 0 44 0a22 35 0 1 0 -44 0Z", "o"], ["path", "M250 100q4 18 1 38M262 98q4 20 1 42", "o"], ["paint", "M250 88q9 -7 18 0l-3 6h-12Z", "y"], ["t", 86, 170, "1", "k", 30], ["t", 144, 170, "2", "k", 30], ["t", 201, 170, "3", "k", 30], ["t", 259, 170, "4", "b", 38]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the group with 1 more duck.",
+  "steps": [
+   "There are 3 ducks on top.",
+   "Count each group. Which is 1 more?",
+   "So 4 is 1 more than 3. Circle the 4 ducks."
+  ],
+  "why": "1 more than 3 is the next number.",
+  "say": [
+   "3 ducks and 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "The group of 4 ducks, on the left, has 1 more.",
+  "pic": {
+   "fp": "9uf3fb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 412, 298], "marks": [["path", "M77 -1h246a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-246a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "y"], ["t", 111, 90, "1", "k", 22], ["t", 192, 90, "2", "k", 22], ["t", 274, 90, "3", "k", 22]]},
+    {"k": "own", "crop": [-6, -6, 412, 298], "marks": [["t", 111, 90, "1", "k", 22], ["t", 192, 90, "2", "k", 22], ["t", 274, 90, "3", "k", 22], ["t", 37, 208, "1", "k", 20], ["t", 106, 208, "2", "k", 20], ["t", 37, 273, "3", "k", 20], ["t", 106, 273, "4", "k", 20], ["t", 215, 208, "1", "k", 20], ["t", 283, 208, "2", "k", 20], ["t", 351, 208, "3", "k", 20], ["t", 215, 273, "4", "k", 20], ["t", 283, 273, "5", "k", 20]]},
+    {"k": "own", "crop": [-6, -6, 412, 298], "marks": [["t", 111, 90, "1", "k", 22], ["t", 192, 90, "2", "k", 22], ["t", 274, 90, "3", "k", 22], ["t", 37, 208, "1", "k", 20], ["t", 106, 208, "2", "k", 20], ["t", 37, 273, "3", "k", 20], ["t", 106, 273, "4", "b", 28], ["path", "M12 130h129a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many flowers there are with 1 more.",
+  "steps": [
+   "Here are 4 flowers.",
+   "Draw 1 more here. How many now?",
+   "So draw 1 flower. Now there are 5."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "4 flowers and 1 more.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 flower is drawn. Now there are 5 flowers.",
+  "pic": {
+   "fp": "1vs99w0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30], ["t", 280, 66, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["path", "M164 186Q236 156 280 66", "g"], ["paint", "M269.0 50.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M283.7 61.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M278.1 78.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M259.9 78.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M254.3 61.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M271 66a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "y"], ["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30], ["t", 280, 24, "5", "b", 38]]}
+   ]
+  },
+  "note": "The new flower may be any color."
  }
 }

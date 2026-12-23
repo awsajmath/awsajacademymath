@@ -235,7 +235,8 @@
    "Obtuse is greater.",
    "Line length does not matter."
   ],
-  "answer": "True. False, because the turn is the same. True."
+  "answer": "True. False, because the turn is the same. True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["t", "An acute angle is smaller than a right angle.", "k", 22], ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["t", "Longer lines make a greater angle.", "k", 22], ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["t", "An obtuse angle is greater than a right angle.", "k", 22], ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}]]}]
  },
  "ido-0": {
   "goal": "We decide: is the angle acute or obtuse?",

@@ -236,7 +236,7 @@
   "steps": [
    "Add the tens: 30 + 40 = 70.",
    "Add the ones: 6 + 7 = 13.",
-   "Put them together: 70 + 13 = 83.",
+   "Put them together: 70 + 13.",
    "So 36 + 47 = 83."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -244,7 +244,8 @@
    "Add the tens.",
    "36 + 47 = 83."
   ],
-  "answer": "36 + 47 = 83."
+  "answer": "36 + 47 = 83.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "30 + 40 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "6 + 7 = {b:13}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 13 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"], ["8", "3"]], {"names": [" ", "+", "="]}], ["eq", "70 + 13 = {b:83}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: 40, 50, 60, ?",
@@ -266,7 +267,7 @@
   "steps": [
    "1 m is as long as a meter stick.",
    "A pencil fits in your hand. It is much shorter than 1 m.",
-   "So a pencil is about 15 cm."
+   "So circle 15 cm. A pencil is about 15 cm."
   ],
   "why": "A pencil is short, and 15 cm is short.",
   "say": [
@@ -274,7 +275,8 @@
    "A pencil is short.",
    "A pencil is about 15 cm."
   ],
-  "answer": "A pencil is about 15 cm."
+  "answer": "A pencil is about 15 cm.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]], ["pencil", [[15, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]], ["pencil", [[15, "", "r"]]]], {}], ["opt", ["1 m", "15 cm"], {}]]}]
  },
  "ido-2": {
   "goal": "We find: the length that arrow A points to.",
