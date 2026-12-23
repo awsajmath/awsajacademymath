@@ -156,7 +156,10 @@ def step_lessons(uid, st, g, drop=()):
         if not RU.item_codes(l, g, uid): left.append((lid, f'no CCSS code at or below {g}')); continue
         cands = [x for x in RU.lesson_candidates(l, uid) if (lid, x[1].label) not in drop and
                  len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1 and (not pc or pc.get(x[1].label))]
-        if cands: good.append((l, cands))
+        if cands:
+            good.append((l, cands)); mine = {x[1].label for x in cands}
+            WIDE[(uid, lid)] = [x for x in RU.lesson_candidates(l, uid, wide=True) if x[1].label not in mine and (lid, x[1].label) not in drop and
+                                len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1 and (not pc or pc.get(x[1].label))]
         else: left.append((lid, 'no problem makes a parallel item'))
     return good, left
 
@@ -190,6 +193,15 @@ def as_lesson(uid, l, x, seed):
     return (d, i, x[1]) if d is not None else (x[2][0], x[2][1], x[1])
 
 
+WIDE = {}         # (uid, lesson id) -> its star 3 and multi-step problems, for a step that runs out of questions
+AGAIN = set()     # (uid, lesson id, problem) a question a step had to ask again
+
+
+def sig(d):
+    """a question's words and picture: the same on two forms = the same question"""
+    return tuple(re.sub(r'\s+', ' ', re.sub(r'id="[^"]*"|url\(#[^)]*\)', '', str(d.get(k) or ''))) for k in ('prompt', 'work', 'svg'))
+
+
 def slots(uid, good, k, nf):
     """k items for one skill: [(lesson, [(d, info, P)] one per form)]. Numbered problems first (new numbers on every
     form); then problems with no number to change, a different problem on each form where the lesson has enough."""
@@ -204,27 +216,42 @@ def slots(uid, good, k, nf):
         if len(out) >= k: break
     need = k - len(out)
     if need:
-        best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers']) for l, cands in good), key=lambda t: len(t[1]), default=None)
-        if not (best and len(best[1]) >= need):       # 13 Dec: a thin step: its numbered problems not used yet, as in the lesson
-            best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers' or x not in used]) for l, cands in good),
-                       key=lambda t: len(t[1]), default=None)
-        if not (best and len(best[1]) >= need):       # still short: any problem of the step again, with new numbers
-            best = max(((l, list(cands)) for l, cands in good), key=lambda t: len(t[1]), default=None)
-        if best and len(best[1]) >= need:
-            l, N = best; m = len(N); cnt = {}
+        # 22 Dec: no question twice in Before, After A and After B while the step has another one: first the problems with no
+        # number to change, then its numbered problems (new numbers each time), then its star 3 ones; only then one again
+        seen = {sig(v[0]) for _l, vs in out for v in vs}
+        good = sorted(good, key=lambda c: -(len(c[1]) + len(WIDE.get((uid, c[0].L['id']), []))))[:1]       # one lesson for the skill: the one with most problems
+        plain_ = [(l, x) for l, cands in good for x in cands if x[2][1]['how'] != 'numbers']
+        nums = [(l, x) for l, cands in good for x in cands if x[2][1]['how'] == 'numbers']
+        nums.sort(key=lambda t_: any(t_[1] is y for y in used))
+        wide = [(l, x) for l, _c in good for x in WIDE.get((uid, l.L['id']), [])]
+        pool, turn = plain_ + nums + wide, {}
+        if len(pool) < need: return out
+        def one(l, x):                             # this problem as a question not asked yet, or None
+            isn = x[2][1]['how'] == 'numbers'
+            for t_ in range(24 if isn else 1):
+                k_ = turn.get(id(x), 0); turn[id(x)] = k_ + 1
+                v = as_lesson(uid, l, x, k_ * (1000 if isn and k_ else 1))
+                if sig(v[0]) not in seen: return v
+            return None
+        grid = [[None] * nf for _ in range(need)]
+        order = ([1, 2, 0] if nf == 3 else list(range(nf)))      # After A and After B get their own questions first
+        q = list(pool); again = 0
+        for i in order:
             for j in range(need):
-                vs = []
-                for i in range(nf):
-                    x = N[(j + i * need) % m]
-                    cnt[x[1].label] = cnt.get(x[1].label, 0) + 1
-                    v = as_lesson(uid, l, x, cnt[x[1].label] - 1)
-                    if x[2][1]['how'] == 'numbers':     # a numbered problem used again: new numbers each time (13 Dec)
-                        seen_ = [(LI.visible_numbers(d), LI.svg_numbers(d)) for d, _, _ in vs + [w[i] for _l, w in out if len(w) > i]]
-                        for t in range(1, 40):
-                            if (LI.visible_numbers(v[0]), LI.svg_numbers(v[0])) not in seen_: break
-                            v = as_lesson(uid, l, x, cnt[x[1].label] - 1 + 1000 * t)
-                    vs.append(v)
-                out.append((l, vs))
+                v = None; lx = None
+                for a_ in range(len(q)):
+                    lx = q.pop(0); v = one(*lx)
+                    if v and lx[1][2][1]['how'] == 'numbers': q.append(lx)       # it can come again, with new numbers
+                    if v: break
+                if not v:                          # nothing new left: a problem again, not one already on this form
+                    here = {sig(g_[i][1][0]) for g_ in grid if g_[i]} | {sig(vs[i][0]) for _l, vs in out if len(vs) > i}
+                    for a_ in range(len(pool)):
+                        lx = pool[(again + a_) % len(pool)]; v = as_lesson(uid, lx[0], lx[1], turn.get(id(lx[1]), 0))
+                        if sig(v[0]) not in here: break
+                    again += a_ + 1; turn[id(lx[1])] = turn.get(id(lx[1]), 0) + 1
+                    AGAIN.add((uid, lx[0].L['id'], lx[1][1].label))
+                seen.add(sig(v[0])); grid[j][i] = (lx[0], v)
+        for row in grid: out.append((row[0][0], [v for _l, v in row]))
     return out
 
 
@@ -782,6 +809,7 @@ def main(argv):
     for R in rungs(arg('--strand'), arg('--grade')):
         res.append(run(R, check_only, fc, report))
     nf = sum(r['fail'] for r in res)
+    if AGAIN: print('asked again (the lesson has no other question):', sorted(AGAIN))
     print(f'Gate: {sum(1 for r in res if r["test"])} steps with a check, {sum(1 for r in res if not r["test"])} without; {nf} FAIL findings')
     summary = dict(gate=[dict(rung=r['R']['uid'], test=r['test'], fail=r['fail'], skills=len(r['P']['skills']), n_crit=r['P']['n_crit'],
                               n_crit_all=r['P']['n_crit_all'], roles=sorted({s['role'] for s in r['P']['skills']}),

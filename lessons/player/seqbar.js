@@ -303,7 +303,50 @@
     if (!SEQ) { S.ready = true; S.none = true; return; }
     build(); frame();
     S.ready = true;
+    if (SEQ.kind === 'intervention') {
+      // "ENRICHMENT · BEYOND CCSS" is about the grade level calendar: a strand's own lesson does not show it
+      document.querySelectorAll('#stage .enrbadge').forEach(e => { e.hidden = true; e.style.display = 'none'; });
+      whereWeAre().catch(() => { });
+    }
   })();
+  /* Intervention pathway (Tim, 22 Dec: the audit): the "Where we are" slide is made with the grade level order. A teacher who
+     came from a strand gets that strand's own last and next lessons on it, with the teacher's words for it (notes, Guide).
+     Each card is the neighbour lesson's own Today card (its picture, title and "we" words), read from that lesson's page. */
+  async function whereWeAre() {
+    const sec = document.querySelector('#stage > section[data-sec="Where we are"]'), path = sec && sec.querySelector('.wwa-path'), today = path && path.querySelector('.wwa-card.today');
+    if (!today) return;
+    const near = d => { for (let j = SEQ.cur + d; SEQ.items[j]; j += d) if (SEQ.items[j].it.k === 'l' && lessonOf(SEQ.items[j].it)[0]) return lessonOf(SEQ.items[j].it)[0]; return ''; };
+    const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    const read = async p => { if (!p) return null;
+      const url = new URL(p.replace(/\/?$/, '/index.html'), SITE).href, r = await fetch(url); if (!r.ok) throw new Error('no page');
+      const t = await r.text(), d = new DOMParser().parseFromString(t, 'text/html'), c = d.querySelector('section[data-sec="Where we are"] .wwa-card.today'); if (!c) throw new Error('no card');
+      c.querySelectorAll('img[src]').forEach(i => i.setAttribute('src', new URL(i.getAttribute('src'), url).href));
+      const full = (t.match(/STUDENTS: (?:Last lesson we learned to .*?\. )?This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\\n)/) || [])[1];
+      const b = c.querySelector('.wwa-txt b'), txt = document.createElement('textarea'); txt.innerHTML = full ? JSON.parse('"' + full + '"') : esc(b.textContent);
+      return { pic: c.querySelector('.wwa-pic').innerHTML, title: c.querySelector('.wwa-ttl').textContent, words: b.innerHTML, n: b.textContent.length, say: txt.value }; };
+    const [a, z] = await Promise.all([read(near(-1)), read(near(1))]);
+    const size = (n, x, y) => (n > y ? ' xlong' : n > x ? ' long' : '');
+    const card = (k, lab, frame, x) => { const pre = 'wwp' + k[0] + '-', ids = [...x.pic.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]).sort((p, q) => q.length - p.length);
+      let pic = x.pic; ids.forEach(i => { pic = pic.split(`id="${i}"`).join(`id="${pre + i}"`).split(`url(#${i})`).join(`url(#${pre + i})`).split(`href="#${i}"`).join(`href="#${pre + i}"`); });
+      return `<div class="wwa-card ${k}"><div class="wwa-lab">${lab}</div><div class="wwa-pic">${pic}</div><div class="wwa-ttl${size(x.title.length, 24, 44)}">${esc(x.title)}</div>` +
+        `<div class="wwa-txt${size(frame.length + 1 + x.n, 74, 100)}">${frame} <b>${x.words}</b>.</div></div>`; };
+    const arr = '<div class="wwa-arr">➜</div>';
+    path.querySelectorAll('.wwa-card.last, .wwa-card.next, .wwa-arr').forEach(e => e.remove());
+    if (a) today.insertAdjacentHTML('beforebegin', card('last', 'Last lesson', 'Last lesson we learned to', a) + arr);
+    if (z) today.insertAdjacentHTML('afterend', arr + card('next', 'Next', 'This will help us understand how to', z));
+    // the words: the note and the Guide, sentence by sentence
+    const i = [...document.querySelectorAll('#stage > section')].indexOf(sec), me = selfWords() || '';
+    const stu = (a ? `Last lesson we learned to ${a.say}. ` : '') + `This lesson we will explore how to ${me}.` + (z ? ` This will help us understand how to ${z.say}.` : '');
+    const spoken = ['Look at our path.', a && `Last lesson we learned to ${a.say}.`, `Today we ${me}.`, z && `Next we will learn to ${z.say}.`, 'Point to the star: we are here.'].filter(Boolean).join(' ');
+    const ask = a ? 'What did we learn last lesson?' : 'What will we learn today?';
+    const act = 'Point to each card as you read it: ' + [a && 'Last lesson', 'Today (the star)', z && 'Next'].filter(Boolean).join(', ') + '. Students point and repeat.';
+    if (me && L.notes && L.notes[i]) L.notes[i] = `STUDENTS: ${esc(stu)}\nSAY: "${esc(spoken)}"\nASK: "${ask}"\nDO: ${act}`;
+    if (me && L.guideSlides && L.guideSlides[i]) L.guideSlides[i] = `<h4>Introduce</h4><p>${esc(stu)}</p><h4>Teacher words</h4><p>“${esc(spoken)}”</p><h4>How to do it</h4><ol><li>${act}</li><li>Ask: “${ask}”</li></ol>`;
+    if (me && window.awsajGuide3Line) window.awsajGuide3Line(i + 1, e => { e.say = `Look at our path: today we ${me}.`; e.ask = ask;
+      e.look_for = { right: `We ${a ? 'learned' : 'will learn'} to ${a ? a.say : me}.`, mistake: a ? 'Names today’s lesson, not last lesson.' : 'Talks about the warm-up, not today’s lesson.' }; });
+    sec.dataset.wwaPath = SEQ.strand;
+    function selfWords() { const m = String((L.notes || [])[i] || '').match(/This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\n)/); if (!m) return ''; const x = document.createElement('textarea'); x.innerHTML = m[1]; return x.value; }
+  }
   /* re-audit 20 Dec (R01): the week and the lesson numbers come from the ONE school calendar (home/when.js AwsajWhen.lessonAt over
      home/calendar.js, made from My Teaching's calendar) for the teacher's grade and pacing, so the player says what Home, My
      Teaching and the grade page say: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". A lesson that is not on
