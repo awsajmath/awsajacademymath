@@ -707,7 +707,7 @@
      after it, and the numbers on both sides of + − × ÷ stay together (.mglue, no wrap). A long sentence may still turn at "=";
      a short one of numbers only ("5 + 3 = 8") stays whole. */
   function mathGlue(root) {
-    const NUM = '\\d[\\d,]*(?:\\.\\d+)?', TOK = new RegExp('(' + NUM + '(?:\\s?(?:%|°))?)|([+×÷−=<>]|(?<=\\s)-(?=\\s))|([.,;:?!)\\]”"]+)|([^\\s\\d+×÷−=<>.,;:?!)\\]”"]+|\\S)', 'g'), UNIT = /^(?:(?:mm|cm|km|m|kg|g|L|mL|dh)[²³]?|°|%)$/;
+    const NUM = '\\d+(?:,\\d{3}(?!\\d))*(?:\\.\\d+)?', TOK = new RegExp('(' + NUM + '(?:\\s?(?:%|°))?)|([+×÷−=<>]|(?<=\\s)-(?=\\s))|([.,;:?!)\\]”"]+)|([^\\s\\d+×÷−=<>.,;:?!)\\]”"]+|\\S)', 'g'), UNIT = /^(?:(?:mm|cm|km|m|kg|g|L|mL|dh)[²³]?|°|%)$/;
     const isAtom = n => n.nodeType === 1 && n.matches('.jbox, .sbox, .sfrac');
     const hosts = new Set(); root.querySelectorAll('.jbox, .sbox, .sfrac').forEach(e => { if (!e.closest('svg, .ylist, .seqglue, .mglue, .spick, .sch') && !(e.parentElement.closest('.sfrac, .jbox, .sbox'))) hosts.add(e.parentElement); });
     root.querySelectorAll('.prompt, .frame, .wtxt, .ctxt, .etxt').forEach(e => { if (!e.closest('.ylist') && /\d\s*[+×÷−]\s*\d|\(\d+,\s*\d+\)/.test(e.textContent)) hosts.add(e); });
