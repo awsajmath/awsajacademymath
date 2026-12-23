@@ -282,5 +282,120 @@
    "Now there are 5."
   ],
   "answer": "Cross out 4. First 9, then 4 taken away, now 5."
+ },
+ "warm-3": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "1 rod is 10 cubes.",
+   "Count in tens, 1 ten for each rod: 10, 20, 30 ...",
+   "So 7 tens are 70. There are 70 cubes."
+  ],
+  "why": "Each rod is 1 ten, so we count in tens.",
+  "say": [
+   "1 rod is 1 ten.",
+   "There are 7 tens.",
+   "7 tens are 70."
+  ],
+  "answer": "There are 70 cubes.",
+  "pic": {
+   "fp": "1c5pn31",
+   "see": [
+    ["Look at the top rod. How many cubes?", {"k": "own", "crop": [-6, -6, 216, 167], "marks": [["path", "M1,1 h156 v21 h-156 Z", "b"], ["t", 180, 11.5, "?", "b", 20]]}],
+    ["There are 10 cubes. 1 rod is 1 ten.", {"k": "own", "crop": [-6, -6, 216, 167], "marks": [["path", "M1,1 h156 v21 h-156 Z", "b"], ["t", 180, 11.5, "10", "b", 20]]}],
+    ["Count the rods in tens: 10, 20, 30 ...", {"k": "own", "crop": [-6, -6, 216, 167], "marks": [["t", 180, 11.5, "10", "b", 20], ["t", 180, 33.5, "20", "b", 20], ["t", 180, 55.5, "30", "b", 20], ["t", 180, 77.5, "?", "b", 20], ["t", 180, 99.5, "?", "b", 20], ["t", 180, 121.5, "?", "b", 20], ["t", 180, 143.5, "?", "b", 20]]}],
+    ["So count to the last rod. Write that number.", {"k": "own", "crop": [-6, -6, 216, 167], "marks": [["path", "M1,133 h156 v21 h-156 Z", "b"], ["t", 180, 11.5, "10", "b", 20], ["t", 180, 33.5, "20", "b", 20], ["t", 180, 55.5, "30", "b", 20], ["t", 180, 143.5, "?", "b", 20]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: Laith says now there are 9 cars. True or False?",
+  "steps": [
+   "First there were 7 cars.",
+   "2 drive away. Now there are fewer than 7.",
+   "9 is more than 7. It cannot be right.",
+   "So 7 − 2 = 5. Now there are 5 cars. Circle False."
+  ],
+  "why": "When we take away, we have fewer.",
+  "say": [
+   "First 7 cars.",
+   "2 drive away.",
+   "Now there are 5."
+  ],
+  "answer": "It is False. Now there are 5 cars.",
+  "pic": {
+   "fp": "118qrnq",
+   "make": [
+    ["Put out 7 counters for the cars.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}],
+    ["Take 2 away. They drive away.", {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 2, "per": 11}]]}],
+    ["Look at the ones still here. Are there more than 7 or fewer?", {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 2, "lab": "? left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the cars.", {"k": "own", "crop": [0, -6, 476, 112]}],
+    ["2 cars drive away. Are there more cars now, or fewer?", {"k": "own", "crop": [0, -6, 476, 112], "marks": [["path", "M344,2 h128 v64 h-128 Z", "b"], ["t", 408, 88, "2 drive away", "b", 22]]}],
+    ["There are fewer than 7. Laith says 9. Is 9 fewer than 7?", [{"k": "own", "crop": [0, -6, 476, 112], "h": 130, "marks": [["path", "M344,2 h128 v64 h-128 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[7, "first", "b"], [9, "Laith", "r"]]}]],
+    ["Count the cars with no cross: 1, 2 ...", {"k": "own", "crop": [0, -6, 476, 112], "marks": [["path", "M344,2 h128 v64 h-128 Z", "b"], ["t", 34, 86, "1", "b", 26], ["t", 102, 86, "2", "b", 26], ["t", 170, 86, "?", "b", 26], ["t", 238, 86, "?", "b", 26], ["t", 306, 86, "?", "b", 26]]}],
+    ["So circle True or False. Say how many cars now.", [{"k": "own", "crop": [0, -6, 476, 112], "h": 130}, {"k": "gk", "p": [["eq", "Now there are 9.", 38], ["eq", "7 − 2 = [?]", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: Khadija says 5 are left. True or False?",
+  "steps": [
+   "First there were 8 candies.",
+   "3 are eaten.",
+   "Count the candies with no cross.",
+   "So 8 − 3 = 5. 5 are left. Circle True."
+  ],
+  "why": "The candies with no cross are the ones left.",
+  "say": [
+   "First 8 candies.",
+   "3 are eaten.",
+   "5 are left."
+  ],
+  "answer": "It is True. 8 take away 3 leaves 5.",
+  "pic": {
+   "fp": "4r4bz1",
+   "make": [
+    ["Put out 8 counters for the candies.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Take 3 away. They are eaten.", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "per": 11}]]}],
+    ["Count the ones still here. How many are left?", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "lab": "? left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 8 candies.", {"k": "own", "crop": [0, -6, 544, 112]}],
+    ["3 candies are eaten. Point to the 3 crosses.", {"k": "own", "crop": [0, -6, 544, 112], "marks": [["path", "M344,2 h196 v64 h-196 Z", "b"], ["t", 442, 88, "3 eaten", "b", 24]]}],
+    ["Count the candies with no cross: 1, 2 ...", {"k": "own", "crop": [0, -6, 544, 112], "marks": [["path", "M344,2 h196 v64 h-196 Z", "b"], ["t", 34, 88, "1", "b", 26], ["t", 102, 88, "2", "b", 26], ["t", 170, 88, "?", "b", 26], ["t", 238, 88, "?", "b", 26], ["t", 306, 88, "?", "b", 26]]}],
+    ["So is it 5? Circle True or False.", [{"k": "own", "crop": [0, -6, 544, 112], "h": 130}, {"k": "gk", "p": [["eq", "5 are left.", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many there were first.",
+  "steps": [
+   "Now there are 3.",
+   "2 were taken away.",
+   "First means all of them. Put them back together.",
+   "So 3 + 2 = 5. There were 5 first."
+  ],
+  "why": "The ones left and the ones taken away make the whole.",
+  "say": [
+   "3 are left.",
+   "2 were taken away.",
+   "There were 5 first."
+  ],
+  "answer": "There were 5 first. 3 left and 2 taken away is 5.",
+  "pic": {
+   "fp": "1rliqhw",
+   "make": [
+    ["Put out 3 counters. These are left now.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}]]}],
+    ["2 were taken away. Put 2 back.", {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 11}]]}],
+    ["Count them all. How many were there first?", {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"lab": "? first", "per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the counters. 2 were taken away.", {"k": "own", "crop": [0, -6, 340, 112], "marks": [["path", "M208,2 h130 v64 h-130 Z", "b"], ["t", 273, 86, "2 taken away", "b", 18]]}],
+    ["Now there are 3. They have no cross.", {"k": "own", "crop": [0, -6, 340, 112], "marks": [["path", "M4,2 h196 v64 h-196 Z", "b"], ["t", 102, 86, "3 now", "b", 22], ["t", 273, 86, "2 taken away", "b", 18]]}],
+    ["First means all of them. Count them all: 1, 2, 3 ...", {"k": "own", "crop": [0, -6, 340, 112], "marks": [["t", 34, 34, "1", "w", 28], ["t", 102, 34, "2", "w", 28], ["t", 170, 34, "3", "w", 28], ["t", 238, 86, "?", "b", 28], ["t", 306, 86, "?", "b", 28]]}],
+    ["So write how many there were first.", [{"k": "own", "crop": [0, -6, 340, 112], "h": 150, "marks": [["t", 102, 86, "3 now", "b", 22], ["t", 273, 86, "2 taken away", "b", 18]]}, {"k": "gk", "p": [["eq", "First: [?]", 44]]}]]
+   ]
+  }
  }
 }

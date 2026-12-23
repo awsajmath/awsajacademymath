@@ -323,5 +323,93 @@
    "− is take away."
   ],
   "answer": "The take away sign is −."
+ },
+ "warm-2": {
+  "goal": "We find: the missing number on the track.",
+  "steps": [
+   "39 is 3 tens and 9 ones.",
+   "1 more makes 10 ones.",
+   "10 ones make a new ten.",
+   "So the number after 39 is 40. Write 40."
+  ],
+  "why": "After 9 ones, we make a new ten.",
+  "say": [
+   "39 is 3 tens and 9 ones.",
+   "1 more makes a new ten.",
+   "After 39 comes 40."
+  ],
+  "answer": "The missing number is 40. It comes after 39 and before 41.",
+  "pic": {
+   "fp": "1pndweg",
+   "see": [
+    ["Point to 38 and 39. Say them.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M4,4 h144 v70 h-144 Z", "b"]]}],
+    ["Each jump is 1 more. Jump from 39.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M43.0,0 Q76.0,-28 108.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 76.0, -28, "1 more", "g", 16], ["path", "M115.0,0 Q148.0,-28 180.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 148.0, -28, "1 more", "g", 16], ["t", 184.0, 39.0, "?", "b", 30]]}],
+    ["39 is 3 tens and 9 ones. Add 1 one. How many ones?", [{"k": "own", "h": 100, "marks": [["t", 184.0, 39.0, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1]}]]}]],
+    ["10 ones. That makes 1 new ten.", [{"k": "own", "h": 100, "marks": [["t", 184.0, 39.0, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1]}], ["t", "10 ones = 1 ten", "k", 30]]}]],
+    ["So write the number between 39 and 41.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M43.0,0 Q76.0,-28 108.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 76.0, -28, "1 more", "g", 16], ["path", "M115.0,0 Q148.0,-28 180.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 148.0, -28, "1 more", "g", 16], ["t", 184.0, 39.0, "?", "b", 30]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: Is Tariq right?",
+  "steps": [
+   "First there were 8. That is the whole.",
+   "3 are taken away.",
+   "The whole goes first in a subtraction.",
+   "So Tariq is wrong. Circle No. Write 8 − 3 = 5."
+  ],
+  "why": "We take away from the whole, so the whole goes first.",
+  "say": [
+   "The whole goes first.",
+   "Tariq started with 3.",
+   "8 − 3 = 5."
+  ],
+  "answer": "No. The whole goes first: 8 − 3 = 5.",
+  "pic": {
+   "fp": "yptyg8",
+   "make": [
+    ["Take 3 counters. Can you take 8 away?", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["t", "Take away 8?", "k", 30]]}],
+    ["No. 3 is not enough. Take 8 counters.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Take 3 away. 5 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "lab": "5 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the ten frame. 3 counters are crossed out.", {"k": "own", "crop": [-6, -6, 226, 84]}],
+    ["Look at all the counters, crossed out too. How many first?", {"k": "own", "crop": [-6, -6, 226, 84], "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"]]}],
+    ["There were 8 first. 8 is the whole.", {"k": "own", "crop": [-6, -6, 226, 84], "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"], ["t", 184, 36.0, "8", "b", 30]]}],
+    ["Tariq starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 165, "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"], ["t", 184, 36.0, "8", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 8 = 5", 44]]}]],
+    ["So circle Yes or No. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 140}, {"k": "gk", "p": [["eq", "3 − 8 = 5", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: Rashid writes 3 − 7 = 4. True or False?",
+  "steps": [
+   "First there were 7. That is the whole.",
+   "Rashid eats 3.",
+   "The whole goes first in a subtraction.",
+   "So Rashid is wrong. Circle False. Write 7 − 3 = 4."
+  ],
+  "why": "We take away from the whole, so the whole goes first.",
+  "say": [
+   "The whole goes first.",
+   "Rashid started with 3.",
+   "7 − 3 = 4."
+  ],
+  "answer": "It is False. The whole goes first: 7 − 3 = 4.",
+  "pic": {
+   "fp": "1ieq8gf",
+   "make": [
+    ["Take 3 counters. Can you take 7 away?", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["t", "Take away 7?", "k", 30]]}],
+    ["No. 3 is not enough. Take 7 counters.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}],
+    ["Take 3 away. 4 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 3, "lab": "4 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 3 crosses.", {"k": "own", "crop": [-6, -6, 296, 106]}],
+    ["Look at all the candies, crossed out too. How many first?", {"k": "own", "crop": [-6, -6, 296, 106], "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"]]}],
+    ["There were 7 first. 7 is the whole.", {"k": "own", "crop": [-6, -6, 296, 106], "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"], ["t", 254, 47.0, "7", "b", 30]]}],
+    ["Rashid starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 165, "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"], ["t", 254, 47.0, "7", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 7 = 4", 44]]}]],
+    ["So circle True or False. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 140}, {"k": "gk", "p": [["eq", "3 − 7 = 4", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

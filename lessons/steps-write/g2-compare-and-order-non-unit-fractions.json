@@ -100,8 +100,8 @@
   "steps": [
    "Shade 2 parts of the thirds bar: 2/3.",
    "Shade 2 parts of the fifths bar: 2/5.",
-   "Thirds are bigger parts. The 2/3 shading is longer.",
-   "So 2/3 > 2/5."
+   "Thirds are bigger parts than fifths.",
+   "So the 2/3 shading is longer. 2/3 > 2/5."
   ],
   "why": "Both have 2 parts, and thirds are bigger parts than fifths, so 2/3 is greater.",
   "say": [
@@ -109,25 +109,51 @@
    "Thirds are bigger parts than fifths.",
    "2/3 is greater than 2/5."
   ],
-  "answer": "2/3 > 2/5 (2/3 is greater than 2/5)."
+  "answer": "2/3 > 2/5 (2/3 is greater than 2/5).",
+  "pic": {
+   "fp": "usv4u7",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 3 parts and one into 5 parts.", {"k": "frac", "items": [[0, 3, "thirds"], [0, 5, "fifths"]]}],
+    ["Shade 2 parts on the thirds strip. Shade 2 parts on the fifths strip.", {"k": "frac", "items": [[2, 3, "2/3", "o"], [2, 5, "2/5", "g"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at one part of each bar. Which part is bigger, 1 third or 1 fifth?", {"k": "own", "marks": [["path", "M63.5,21.5 h76.7 v44 h-76.7 Z", "r"], ["path", "M63.5,108.5 h46.0 v44 h-46.0 Z", "r"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 2 parts of the thirds bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 2 parts of the fifths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"]], "crop": [0, 0, 300, 170]}],
+    ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"], ["line", 216.8, 12, 216.8, 162, "r"], ["line", 155.5, 99, 155.5, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is it true that 5/8 is greater than 5/6?",
   "steps": [
-   "Same numerator (top number): 5 parts each.",
+   "The numerators (top numbers) are the same: 5 parts each.",
    "The denominator (bottom number) names the size of the parts.",
-   "Eighths are smaller parts. 5/8 is less than 5/6.",
-   "Dhiyab is not right.",
-   "So circle False."
+   "Eighths are smaller parts than sixths.",
+   "So 5/8 is less than 5/6. Dhiyab is not right. Circle False."
   ],
   "why": "Both have 5 parts, but eighths are smaller parts than sixths, so 5/8 is less than 5/6.",
   "say": [
-   "The denominator names",
-   "the size of the parts.",
-   "5/8 is less than 5/6.",
-   "Dhiyab is not right."
+   "Same numerator: 5 parts each.",
+   "Eighths are smaller than sixths.",
+   "5/8 is less than 5/6."
   ],
-  "answer": "False: 5/8 < 5/6, because eighths are smaller parts than sixths."
+  "answer": "False: 5/8 < 5/6, because eighths are smaller parts than sixths.",
+  "pic": {
+   "fp": "23dcvu",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 8 parts and one into 6 parts.", {"k": "frac", "items": [[0, 8, "eighths"], [0, 6, "sixths"]]}],
+    ["Shade 5 parts on each strip.", {"k": "frac", "items": [[5, 8, "5/8"], [5, 6, "5/6"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Dhiyab looked at 8 and 6. These are the denominators. They name the size of the parts.", {"k": "own", "marks": [["ring", 14, 50, 30, 32], ["ring", 14, 137, 30, 32]], "crop": [0, 0, 350, 176]}],
+    ["Look at one part of each bar. Is 1 eighth bigger than 1 sixth?", {"k": "own", "marks": [["path", "M63.5,23.5 h35 v40 h-35 Z", "r"], ["path", "M63.5,110.5 h46.7 v40 h-46.7 Z", "r"]], "crop": [0, 0, 350, 176]}],
+    ["The top numbers are the same. Each bar has 5 shaded parts.", {"k": "own", "marks": [["t", 81, 43.5, "1", "n", 20], ["t", 116, 43.5, "2", "n", 20], ["t", 151, 43.5, "3", "n", 20], ["t", 186, 43.5, "4", "n", 20], ["t", 221, 43.5, "5", "n", 20], ["t", 86.8, 130.5, "1", "n", 20], ["t", 133.5, 130.5, "2", "n", 20], ["t", 180.2, 130.5, "3", "n", 20], ["t", 226.90000000000003, 130.5, "4", "n", 20], ["t", 273.6, 130.5, "5", "n", 20]], "crop": [0, 0, 350, 176]}],
+    ["So look where the shading ends. Is 5/8 greater than 5/6? Circle True or False.", [{"k": "own", "marks": [["line", 238.5, 14, 238.5, 164, "r"], ["line", 296.8, 14, 296.8, 164, "r"]], "crop": [0, 0, 350, 176]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the order of the fractions from smallest to greatest.",
@@ -193,8 +219,8 @@
   "steps": [
    "Shade 3 parts of the fourths bar: 3/4.",
    "Shade 3 parts of the eighths bar: 3/8.",
-   "Fourths are bigger parts. The 3/4 shading is longer.",
-   "So 3/4 > 3/8."
+   "Fourths are bigger parts than eighths.",
+   "So the 3/4 shading is longer. 3/4 > 3/8."
   ],
   "why": "Both have 3 parts, and fourths are bigger parts than eighths, so 3/4 is greater.",
   "say": [
@@ -202,7 +228,21 @@
    "Fourths are bigger parts than eighths.",
    "3/4 is greater than 3/8."
   ],
-  "answer": "3/4 > 3/8 (3/4 is greater than 3/8)."
+  "answer": "3/4 > 3/8 (3/4 is greater than 3/8).",
+  "pic": {
+   "fp": "usv4u7",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 4 parts and one into 8 parts.", {"k": "frac", "items": [[0, 4, "fourths"], [0, 8, "eighths"]]}],
+    ["Shade 3 parts on the fourths strip. Shade 3 parts on the eighths strip.", {"k": "frac", "items": [[3, 4, "3/4", "o"], [3, 8, "3/8", "g"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at one part of each bar. Which part is bigger, 1 fourth or 1 eighth?", {"k": "own", "marks": [["path", "M63.5,21.5 h57.5 v44 h-57.5 Z", "r"], ["path", "M63.5,108.5 h28.8 v44 h-28.8 Z", "r"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 3 parts of the fourths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 3 parts of the eighths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"]], "crop": [0, 0, 300, 170]}],
+    ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"], ["line", 236.0, 12, 236.0, 162, "r"], ["line", 149.8, 99, 149.8, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: < or > for each pair with the same numerator.",
@@ -259,18 +299,32 @@
  "youdo-7": {
   "goal": "We find: which is greater, 5/6 or 5/9, and why.",
   "steps": [
-   "Same numerator (top number): 5 parts each.",
+   "The numerators (top numbers) are the same: 5 parts each.",
+   "The denominators (bottom numbers) name the size of the parts.",
    "Sixths are bigger parts than ninths.",
-   "5 bigger parts make more. 5/6 is greater.",
-   "So write: 5/6 is greater because sixths are bigger parts than ninths."
+   "So 5/6 is greater because sixths are bigger parts than ninths."
   ],
   "why": "Both have 5 parts, and sixths are bigger parts than ninths, so 5/6 is greater.",
   "say": [
-   "Same numerator.",
-   "Sixths are bigger parts than ninths.",
+   "Same numerator: 5 parts each.",
+   "Sixths are bigger than ninths.",
    "5/6 is greater than 5/9."
   ],
-  "answer": "5/6 is greater because sixths are bigger parts than ninths."
+  "answer": "5/6 is greater because sixths are bigger parts than ninths.",
+  "pic": {
+   "fp": "cdve90",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 6 parts and one into 9 parts.", {"k": "frac", "items": [[0, 6, "sixths"], [0, 9, "ninths"]]}],
+    ["Shade 5 parts on each strip.", {"k": "frac", "items": [[5, 6, "5/6"], [5, 9, "5/9"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at the top numbers. They are the same. Each bar has 5 shaded parts.", {"k": "own", "marks": [["ring", 14, 13, 30, 28], ["ring", 14, 100, 30, 28]], "crop": [0, 0, 370, 176]}],
+    ["Look at one part of each bar. Which part is bigger, 1 sixth or 1 ninth?", {"k": "own", "marks": [["path", "M63.5,20.5 h50 v46 h-50 Z", "r"], ["path", "M63.5,107.5 h33.3 v46 h-33.3 Z", "r"]], "crop": [0, 0, 370, 176]}],
+    ["Look where the shading ends on each bar. Which shading is longer?", {"k": "own", "marks": [["line", 313.5, 12, 313.5, 164, "r"], ["line", 230.2, 99, 230.2, 164, "r"]], "crop": [0, 0, 370, 176]}],
+    ["So write the greater fraction. Then write why. Use the size of the parts.", [{"k": "own", "crop": [0, 0, 370, 176]}, {"k": "eq", "rows": ["? is greater because ..."]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 + 5 = ?",
@@ -351,5 +405,29 @@
    "52 − 17 = 35."
   ],
   "answer": "52 − 17 = 35."
+ },
+ "pre-1": {
+  "goal": "We find: the numerator of 5/8.",
+  "steps": [
+   "The bottom number, 8, is the denominator.",
+   "The numerator is the top number.",
+   "It tells how many parts we have.",
+   "So the numerator is 5. Circle 5."
+  ],
+  "why": "The numerator counts the parts we have. The denominator names the size of the parts.",
+  "say": [
+   "The numerator is on top.",
+   "It counts the parts we have.",
+   "In 5/8 it is 5."
+  ],
+  "answer": "The numerator is 5, the top number.",
+  "pic": {
+   "fp": "1yrieds",
+   "see": [
+    ["Look at 5/8. The whole bar has 8 equal parts. 5 parts are shaded.", [{"k": "own", "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]],
+    ["The bottom number is the denominator. It names the size of the parts: eighths.", [{"k": "own", "marks": [["ring", 15, 62, 40, 46]], "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]],
+    ["So the numerator tells how many parts we have. Which number is it? Circle it.", [{"k": "own", "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]]
+   ]
+  }
  }
 }

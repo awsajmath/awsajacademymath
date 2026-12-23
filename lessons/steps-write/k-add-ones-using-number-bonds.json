@@ -17,18 +17,26 @@
  "warm-1": {
   "goal": "We find: 12, 13, ?, ?",
   "steps": [
-   "Start at 12. Then 13.",
-   "1 more than 13 is 14.",
-   "1 more than 14 is 15.",
+   "Start at 12. Then say 13.",
+   "The next number is 1 more than 13.",
+   "Then count on 1 more again.",
    "So the numbers are 12, 13, 14, 15."
   ],
-  "why": "Each number is 1 more: 14 comes after 13, and 15 after 14.",
+  "why": "Each number is 1 more than the number before.",
   "say": [
    "I count on.",
    "1 more each time.",
    "12, 13, 14, 15."
   ],
-  "answer": "The missing numbers are 14 and 15."
+  "answer": "The missing numbers are 14 and 15.",
+  "pic": {
+   "fp": "i2mu45",
+   "see": [
+    ["Point to 12 and 13. Say them.", {"k": "own", "marks": [["ring", 4, 4, 148, 74]]}],
+    ["Jump 1 more. Then jump 1 more again.", {"k": "own", "crop": [-20, -50, 344, 132], "marks": [["fill", 164.0, 16.0, 50, 50, "w"], ["t", 189, 41, "?", "b", 26], ["fill", 238.0, 16.0, 50, 50, "w"], ["t", 263, 41, "?", "b", 26], ["path", "M45 0 Q78.0 -40 111 0 M100 -5 L111 0 L110 -12", "r"], ["t", 78.0, -34, "1 more", "r", 18], ["path", "M119 0 Q152.0 -40 185 0 M174 -5 L185 0 L184 -12", "r"], ["t", 152.0, -34, "1 more", "r", 18], ["path", "M193 0 Q226.0 -40 259 0 M248 -5 L259 0 L258 -12", "r"], ["t", 226.0, -34, "1 more", "r", 18]]}],
+    ["So say the next 2 numbers. Write them.", {"k": "own", "marks": [["ring", 152, 4, 148, 74]]}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the whole is 7, one part is 5. What is the other part?",
@@ -242,16 +250,32 @@
   "steps": [
    "Put the ones under the ones: 3 under 4.",
    "Add the ones: 4 + 3 = 7.",
-   "The 1 ten stays: 10 and 7 make 17.",
-   "So 14 + 3 = 17."
+   "The 1 ten stays.",
+   "So 10 + 7 = 17. 14 + 3 = 17."
   ],
-  "why": "4 + 3 = 7, and the 1 ten stays, so 17.",
+  "why": "We add only the ones. The 1 ten does not change.",
   "say": [
    "Ones under ones.",
-   "4 + 3 = 7.",
-   "So 14 + 3 = 17."
+   "4 add 3 is 7.",
+   "14 add 3 is 17."
   ],
-  "answer": "14 + 3 = 17."
+  "answer": "14 + 3 = 17.",
+  "pic": {
+   "fp": "aes7p9",
+   "make": [
+    ["Build 14: a ten and 4 ones.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 4, 0]]]}],
+    ["Add 3 ones. 4 + 3 = ?", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 4, 3]], ["eq", "4 + 3 = [?]", 40]]}],
+    ["4 + 3 = 7.", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 4, 3]], ["eq", "4 + 3 = 7", 40]]}],
+    ["Put the ten with the 7. How many now?", {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 4, 3]], ["eq", "10 + 7 = [?]", 40]]}]
+   ],
+   "see": [
+    ["Look at the ones: 4 and 3.", {"k": "own", "marks": [["path", "M84 16 H128 V150 H84 Z", "o"]]}],
+    ["Add the ones. 4 + 3 = ?", {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"a": [0, 0, 3]}]], ["eq", "4 + 3 = [?]", 40]]}],
+    ["4 + 3 = 7. There are 7 ones.", {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"a": [0, 0, 3]}]], ["eq", "4 + 3 = 7", 40]]}],
+    ["Look at the 1 ten. It stays.", {"k": "col", "op": "+", "rows": ["14", "3"], "ans": "_7", "heads": true, "hi": [1]}],
+    ["So write the ten in front of the ones.", {"k": "col", "op": "+", "rows": ["14", "3"], "ans": "_7", "heads": true}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the whole. The parts are 11 and 6.",

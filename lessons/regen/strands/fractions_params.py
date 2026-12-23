@@ -134,7 +134,65 @@ def wording(t, text, answer="", pic=(), P=None):
                 Q.update(order="xk", kind="mixed")
             else:
                 Q.update(order="kx", kind="mixed")
+    Q.update(decimal_level(t, text, Q))
     return Q
+
+
+# ---------------------------------------------------------------- the 22 Dec audit: decimal levels the size key gets wrong
+# "Write 3 tenths as a decimal." has only the number 3, so its size key fitted 16/25; "How many tenths make 1 whole?" fitted
+# the hundredths; 0.3 × 4 fitted 0.2 × 0.2; 135.40 and 135.4 fitted 0.1 and 0.9. Read the level from the words instead.
+_UNIT_DEN = {"tenth": 10, "hundredth": 100, "thousandth": 1000}
+
+
+def decimal_level(t, text, Q):
+    def dp(x):
+        return len(x.split(".")[1]) if "." in x else 0
+    if t == "fractions_dec_convert" and Q.get("form") != "choices" and "fraction" not in text:
+        m = re.search(r"\b(\d+) (tenth|hundredth|thousandth)s?\b(?! and)", text)
+        two = re.search(r"\b(\d) tenths? and (\d) hundredths?\b", text)
+        if two or m:  # the words stay words: "Write 7 hundredths as a decimal."
+            n, d = (int(two.group(1) + two.group(2)), 100) if two else (int(m.group(1)), _UNIT_DEN[m.group(2)])
+            return dict(form="words", tier=0 if d == 10 else 3 if d == 1000 else 2 if n < 10 else 1, key=None)
+        f = re.search(r"\| (\d) (2|4|5|8) =", text)
+        if f:
+            return dict(tier=5 if f.group(2) == "8" else 3, key=None)
+    if t == "fractions_dec_muldiv":
+        m = re.search(r"(?<![\d.])(\d+(?:\.\d+)?) × (\d+(?:\.\d+)?)(?![\d.])", text)
+        if m and (dp(m.group(1)) or dp(m.group(2))):
+            a, b = m.groups()
+            if dp(a) and dp(b):
+                return dict(tier=4 if float(a) < 1 and float(b) < 1 else 5, key=None)
+            a, b = (a, b) if dp(a) else (b, a)
+            if len(b) == 1:
+                return dict(tier=3 if dp(a) == 2 else 2 if float(a) > 1 else 1 if int(a[-1]) * int(b) >= 10 else 0, key=None)
+    if t == "fractions_dec_compare":
+        nums = re.findall(r"(?<![\d.])\d+\.\d+(?![\d.])", text)
+        if len(nums) in (2, 4):
+            lv = []
+            for x, y in zip(nums[::2], nums[1::2]):
+                (wx, fx), (wy, fy) = x.split("."), y.split(".")
+                diff = len(fx) != len(fy)
+                pos = 0 if wx != wy else next((i + 1 for i, (p, q) in enumerate(zip(fx.ljust(3, "0"), fy.ljust(3, "0"))) if p != q), 9)
+                lv.append(0 if pos == 0 else (3 if pos == 1 else 4) if diff else (1 if pos == 1 else 2))
+            return dict(tier=max(lv), key=None)
+    if t == "fractions_dec_units" and re.search(r"\bHow many tenths make 1 (?:one|whole)\b|\bHow many ones do 10 tenths make\b|\| 1 one = tenths|\| 10 tenths = one", text):
+        return dict(tier=0, key=None)
+    if t == "fractions_dec_round":
+        m = re.search(r"\bHow many decimal places does (\d+\.\d+) have\?", text)
+        if m:
+            return dict(ask="dps", tier=1, key=None)
+        m = re.match(r"^Round [\d,]+\.(\d+) to the nearest tenth\.", text)
+        if m and len(m.group(1)) == 3:  # 3,086.157 to the nearest tenth: never the hundredths level
+            return dict(tier=4, key=None)
+    if t == "check_decimal":
+        m = re.search(r"\d ([+−×÷]) \d", text)
+        if m:
+            k = {"op": m.group(1)}
+            f = re.search(r"(\d+(?:\.\d+)?) [×÷] (10|100|1,000) = ", text)
+            if f:
+                k.update(tier=len(f.group(2).replace(",", "")) - 2, key=None)
+            return k
+    return {}
 
 
 # ---------------------------------------------------------------- round 5 (18 Dec): fractions_claim (Tiny says ...)
@@ -1981,3 +2039,94 @@ _which10ab = ROUND10_PARAMS["fractions_which"]
 ROUND10_PARAMS["fractions_which"] = lambda text, answer, pic, P: _which10ab(text, answer, pic, P) or which10c_params(text, answer, pic, P)
 ROUND10_RULES.append({"type": "fractions_which", "grades": "G3 G4 G5", "note": "round 10: prerequisite circle-one (the same decimal, less than 1/2, a factor, the first common multiple, × and ÷ tens, the column, wholes, the smallest)",
                       "pattern": "|".join("(?:" + rx + ")" for rx, b in _W10C)})
+
+
+# ---------------------------------------------------------------- the 22 Dec audit: the level by the idea, not by the size
+# The size key put 2/5 + 1/5 on the level of 6/7 + 5/7, 2 3/5 + 5 on 1/2 + 1/3, 2/5 of 20 on 1/5 of 15 and "2/3 of a number
+# is 18" on 1/3 of a number. When the lesson's own words (else its answer) give the numbers, the idea sets the level.
+_FR22 = r"(?:(\d+) )?(\d+)/(\d+)"
+_ADD22 = re.compile(r"(?<![\d/])" + _FR22 + r" ?([+−]) ?(?:" + _FR22 + r"|(\d+))(?![\d/])")
+
+
+def _addsub22(s, Q):
+    m = _ADD22.search(s)
+    if not m or re.match(r" ?[+−] ?\d", s[m.end():]):
+        return {}
+    w1, n1, d1 = int(m.group(1) or 0), int(m.group(2)), int(m.group(3))
+    add = m.group(4) == "+"
+    if m.group(8):  # a mixed number and a whole number: the nearest level is the same denominator, no carry
+        return dict(op=m.group(4), mix=1, rel="same", tier=7, key=None) if w1 else {}
+    w2, n2, d2 = int(m.group(5) or 0), int(m.group(6)), int(m.group(7))
+    f1, f2, one = n1 * d2, n2 * d1, d1 * d2
+    rel = "same" if d1 == d2 else "tenhund" if {d1, d2} == {10, 100} else "related" if max(d1, d2) % min(d1, d2) == 0 else "any"
+    if w1 or w2:
+        if rel == "tenhund":
+            rel = "related"
+        tier = (8 if (f1 + f2 > one if add else f1 < f2) else 7) if rel == "same" else 9 if rel == "related" else 10
+        return dict(op=m.group(4), mix=1, rel=rel, tier=tier, key=None)
+    big = f1 + f2 > one if add else f1 > one
+    tier = {"same": 1 + big, "related": 3 + big, "tenhund": 5, "any": 6}[rel]
+    return dict(op=m.group(4), mix=0, rel=rel, tier=tier, key=None)
+
+
+def idea_level(t, text, answer, pic, Q):
+    s = text if _ADD22.search(text) else str(answer or "")
+    if t == "fractions_addsub" and "form" not in Q:
+        m = re.search(r"The whole is (\d+/\d+)\. One part is (\d+/\d+)", text)
+        if m:
+            return _addsub22(m.group(1) + " − " + m.group(2), Q)
+        if text.startswith("Add three fractions."):  # the same denominator, more than 1
+            return dict(op="+", mix=0, rel="same", tier=2, key=None)
+        if re.search(r"= \d+/\d+ ×", text) or "(" in text:
+            return {}
+        return _addsub22(s, Q)
+    if t == "fractions_of_amount":
+        m = re.search(r"(?<![\d/])(\d+)/(\d+) of (\d[\d,]*)(?! ?[\d/])", text)
+        two = re.findall(r"(?<![\d/])(\d+)/\d+ of \d", text)
+        if m:
+            a, b, n = int(m.group(1)), int(m.group(2)), int(m.group(3).replace(",", ""))
+            if any(int(x) > 1 for x in two):  # "1/4 of 28 = [], 3/4 of 28 = []": the last step is the problem
+                a = 2
+            if a > 1:
+                return dict(tier=5 if n <= 20 else 8 if n > 100 else 7 if Q.get("grade") == "G5" else 6, key=None)
+            if n <= 100 or Q.get("grade") in ("G4", "G5"):
+                return dict(tier=(0 if n <= 10 and b == 2 else 1 if b in (2, 4) else 2) if Q.get("grade") == "G1" else 2 if n <= 20 else 3 if Q.get("grade") == "G4" else 4, key=None)
+    if t == "fractions_whole":
+        m = re.search(r"(?<![\d/])(\d+)/(\d+) of (?:a number|an amount) is (\d+)", text)
+        if m:
+            a, b, n = (int(x) for x in m.groups())
+            w = n * b // a
+            return dict(tier=(6 if w > 100 else 4 if "bar model" in text else 5) if a > 1 else 3 if n * b > 20 and "bar model" not in text else 2, key=None)
+    if t == "fractions_as_division" and re.search(r"decimal|Exchange", text):
+        return dict(tier=4, key=None)
+    if t == "fractions_div_whole":
+        m = re.search(r"(?<![\d/])(\d+)/(\d+) ÷ (\d+)", text)
+        if m:
+            a, b, k = (int(x) for x in m.groups())
+            return dict(tier=1 if a % k == 0 else 2 if a == 1 else 3, key=None)
+    if t == "fractions_times_fraction":
+        m = re.search(r"(?<![\d/ ])(\d+)/(\d+) × (\d+)/(\d+)", text)
+        if m:
+            a, b, c, d = (int(x) for x in m.groups())
+            return dict(tier=1 if a == c == 1 else 3 if any(a * c % p == 0 and b * d % p == 0 for p in (2, 3, 5, 7)) else 2, key=None)
+    if t == "fractions_times_whole" and re.search(r"Partition the mixed number", text):
+        return dict(order="xk", kind="mixed", tier=4, key=None)
+    if t == "fractions_times_whole" and text.startswith("Write the answer as a mixed number"):
+        return dict(order="xk", kind="non", tier=3, key=None)
+    if t == "fractions_order":
+        k = {}
+        if "Start with the greatest" in text:
+            k["dir"] = "down"
+        if "Order 3/10, 1/5, 3/4." in text or "Order 2 1/5, 1 7/8, 4 3/4." in text:  # different denominators and numerators
+            k.update(kind="rel", tier=4, key=None)
+        return k
+    return {}
+
+
+_wording22 = wording
+
+
+def wording(t, text, answer="", pic=(), P=None):
+    Q = _wording22(t, text, answer, pic, P)
+    Q.update(idea_level(t, text, answer, pic, dict(P or {}, **Q)))
+    return Q

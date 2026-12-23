@@ -287,133 +287,15 @@
   "pic": {
    "fp": "1b9vvn7",
    "make": [
-    [
-     "Make 0.4 with 4 tenths.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4
-       }
-      ],
-      "rows": [
-       "0.4"
-      ]
-     }
-    ],
-    [
-     "Make 0.400: 4 tenths, 0 hundredths, 0 thousandths. Do the counters change?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4
-       }
-      ],
-      "rows": [
-       "0.4",
-       "0.400"
-      ]
-     }
-    ],
-    [
-     "Now make 0.004. Put it under 0.4. Are the counters the same?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "t": 4
-       },
-       {
-        "th": 4
-       }
-      ]
-     }
-    ]
+    ["Make 0.4 with 4 tenths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}], "rows": ["0.4"]}],
+    ["Make 0.400: 4 tenths, 0 hundredths, 0 thousandths. Do the counters change?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}], "rows": ["0.4", "0.400"]}],
+    ["Now make 0.004. Put it under 0.4. Are the counters the same?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"th": 4}]}]
    ],
    "see": [
-    [
-     "Write 0.4 and 0.400 in the chart. Look at the 4. Which column is it in?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "hl": [
-       "t"
-      ],
-      "ring": [
-       [
-        0,
-        "t"
-       ],
-       [
-        1,
-        "t"
-       ]
-      ],
-      "rows": [
-       "0.4",
-       "0.400"
-      ]
-     }
-    ],
-    [
-     "Write 0.4 and 0.004. Look at the 4 in each number. Is it in the same column?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "ring": [
-       [
-        0,
-        "t"
-       ],
-       [
-        1,
-        "th"
-       ]
-      ],
-      "rows": [
-       "0.4",
-       "0.004"
-      ]
-     }
-    ],
-    [
-     "1 tenth is 100 thousandths. Count 4 tenths: 100, 200, 300, 400 thousandths.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "0.4",
-        "n": [
-         4,
-         100,
-         "100",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "thousandths"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each one. Say where the 4 is.",
-     {
-      "k": "eq",
-      "rows": [
-       "0.4 = 0.400",
-       "0.4 = 0.004"
-      ]
-     }
-    ]
+    ["Write 0.4 and 0.400 in the chart. Look at the 4. Which column is it in?", {"k": "pv", "cols": "O . t h th", "hl": ["t"], "ring": [[0, "t"], [1, "t"]], "rows": ["0.4", "0.400"]}],
+    ["Write 0.4 and 0.004. Look at the 4 in each number. Is it in the same column?", {"k": "pv", "cols": "O . t h th", "ring": [[0, "t"], [1, "th"]], "rows": ["0.4", "0.004"]}],
+    ["1 tenth is 100 thousandths. Count 4 tenths: 100, 200, 300, 400 thousandths.", {"k": "bar", "rows": [{"top": "0.4", "n": [4, 100, "100", "o"], "under": [[0, 3, "thousandths"]]}]}],
+    ["So circle True or False for each one. Say where the 4 is.", {"k": "eq", "rows": ["0.4 = 0.400", "0.4 = 0.004"]}]
    ]
   }
  },
@@ -452,296 +334,15 @@
   "pic": {
    "fp": "jrruqv",
    "make": [
-    [
-     "Make 0.016 with counters.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "h": 1,
-        "th": 6
-       }
-      ],
-      "rows": [
-       "0.016"
-      ]
-     }
-    ],
-    [
-     "Split it. Put the 0.01 in one row and the other counters in the next row.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "h": 1
-       },
-       {
-        "th": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Put it together again. Exchange the 1 hundredth for 10 thousandths. Count the thousandths.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "th": 16
-       }
-      ],
-      "add": {
-       "th": 10
-      }
-     }
-    ]
+    ["Make 0.016 with counters.", {"k": "pv", "cols": "O . t h th", "cnt": [{"h": 1, "th": 6}], "rows": ["0.016"]}],
+    ["Split it. Put the 0.01 in one row and the other counters in the next row.", {"k": "pv", "cols": "O . t h th", "cnt": [{"h": 1}, {"th": 6}]}],
+    ["Put it together again. Exchange the 1 hundredth for 10 thousandths. Count the thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"th": 16}], "add": {"th": 10}}]
    ],
    "see": [
-    [
-     "Write 0.016 in the chart. It has 1 hundredth and 6 thousandths.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "hl": [
-       "h",
-       "th"
-      ],
-      "rows": [
-       "0.016"
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 0.016. One part is 0.01. What is the other part?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "0.016",
-        "parts": [
-         [
-          10,
-          "0.01",
-          "o"
-         ],
-         [
-          6,
-          "?",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the bar into thousandths. 0.01 is 1 hundredth. It is the same as 10 thousandths.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "0.016",
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          9,
-          "10 thousandths"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write the missing part. Then count all the thousandths and write how many.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "?",
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          9,
-          "0.01"
-         ],
-         [
-          10,
-          15,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Write 0.016 in the chart. It has 1 hundredth and 6 thousandths.", {"k": "pv", "cols": "O . t h th", "hl": ["h", "th"], "rows": ["0.016"]}],
+    ["Draw a bar for 0.016. One part is 0.01. What is the other part?", {"k": "bar", "rows": [{"top": "0.016", "parts": [[10, "0.01", "o"], [6, "?", "g"]]}]}],
+    ["Cut the bar into thousandths. 0.01 is 1 hundredth. It is the same as 10 thousandths.", {"k": "bar", "rows": [{"top": "0.016", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10 thousandths"]]}]}],
+    ["So write the missing part. Then count all the thousandths and write how many.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "0.01"], [10, 15, "?"]]}]}]
    ]
   }
  },
@@ -763,128 +364,80 @@
   "pic": {
    "fp": "11gx01y",
    "make": [
-    [
-     "Take the 5 number cards and a paper place value chart.",
-     {
-      "k": "cards",
-      "items": [
-       "0.004",
-       "0.4",
-       "1.024",
-       "0.040",
-       "3.104"
-      ]
-     }
-    ],
-    [
-     "Make 0.004, then 0.4 under it. Which columns do the 4 counters go in?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "th": 4
-       },
-       {
-        "t": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Make 1.024, then 0.040. Which columns do the 4 counters go in?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "O": 1,
-        "h": 2,
-        "th": 4
-       },
-       {
-        "h": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Make 3.104. Which columns do the counters go in?",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "cnt": [
-       {
-        "O": 3,
-        "t": 1,
-        "th": 4
-       }
-      ]
-     }
-    ]
+    ["Take the 5 number cards and a paper place value chart.", {"k": "cards", "items": ["0.004", "0.4", "1.024", "0.040", "3.104"]}],
+    ["Make 0.004, then 0.4 under it. Which columns do the 4 counters go in?", {"k": "pv", "cols": "O . t h th", "cnt": [{"th": 4}, {"t": 4}]}],
+    ["Make 1.024, then 0.040. Which columns do the 4 counters go in?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 1, "h": 2, "th": 4}, {"h": 4}]}],
+    ["Make 3.104. Which columns do the counters go in?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 1, "th": 4}]}]
    ],
    "see": [
-    [
-     "Shade the thousandths column (th). It is the third place after the point. Write 0.004.",
-     {
-      "k": "pv",
-      "cols": "O . t h th",
-      "hl": [
-       "th"
-      ],
-      "rows": [
-       "0.004"
-      ]
-     }
-    ],
-    [
-     "Write 0.4. Which column is the 4 in?",
-     {
-      "+": 1,
-      "rows": [
-       "0.004",
-       "0.4"
-      ]
-     }
-    ],
-    [
-     "Write 1.024. Then write 0.040. Look at the thousandths column.",
-     {
-      "+": 1,
-      "rows": [
-       "0.004",
-       "0.4",
-       "1.024",
-       "0.040"
-      ]
-     }
-    ],
-    [
-     "Write 3.104. Look at the thousandths column.",
-     {
-      "+": 1,
-      "rows": [
-       "0.004",
-       "0.4",
-       "1.024",
-       "0.040",
-       "3.104"
-      ]
-     }
-    ],
-    [
-     "So circle every number with a 4 in the thousandths column.",
-     {
-      "k": "cards",
-      "items": [
-       "0.004",
-       "0.4",
-       "1.024",
-       "0.040",
-       "3.104"
-      ]
-     }
-    ]
+    ["Shade the thousandths column (th). It is the third place after the point. Write 0.004.", {"k": "pv", "cols": "O . t h th", "hl": ["th"], "rows": ["0.004"]}],
+    ["Write 0.4. Which column is the 4 in?", {"+": 1, "rows": ["0.004", "0.4"]}],
+    ["Write 1.024. Then write 0.040. Look at the thousandths column.", {"+": 1, "rows": ["0.004", "0.4", "1.024", "0.040"]}],
+    ["Write 3.104. Look at the thousandths column.", {"+": 1, "rows": ["0.004", "0.4", "1.024", "0.040", "3.104"]}],
+    ["So circle every number with a 4 in the thousandths column.", {"k": "cards", "items": ["0.004", "0.4", "1.024", "0.040", "3.104"]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 45 thousandths 0.0045?",
+  "steps": [
+   "45 thousandths is 4 hundredths and 5 thousandths.",
+   "The 5 goes in the thousandths, the 3rd place after the point.",
+   "In 0.0045 the 5 is in the 4th place.",
+   "So circle No. The number is 0.045."
+  ],
+  "why": "The last digit of 45 thousandths must be in the thousandths column.",
+  "say": [
+   "4 hundredths and 5 thousandths.",
+   "0 ones and 0 tenths.",
+   "The number is 0.045."
+  ],
+  "answer": "No. 45 thousandths is 0.045 (4 hundredths and 5 thousandths).",
+  "pic": {
+   "fp": "m2hkhk",
+   "make": [
+    ["45 thousandths are too many for 1 column. How many hundredths can we make from 40 thousandths?", [{"k": "pv", "cols": "O . t h th", "cnt": [{}]}, {"k": "cards", "items": ["45 thousandths", "10 thousandths = 1 hundredth"]}]],
+    ["40 thousandths make 4 hundredths. Put 4 hundredths down.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"h": 4}]}, {"k": "cards", "items": ["10 thousandths = 1 hundredth"]}]],
+    ["5 thousandths are left. Put them down. Which columns are empty?", {"k": "pv", "cols": "O . t h th", "cnt": [{"h": 4, "th": 5}]}],
+    ["Read the chart. Write a digit under each column.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"h": 4, "th": 5}]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.???"]}]]
+   ],
+   "see": [
+    ["Read what Ebtisam wrote. Point to 45 thousandths and to 0.0045.", {"k": "own", "marks": []}],
+    ["Write 0.0045 in a chart. In which column is the last digit, 5?", [{"k": "own", "marks": [], "h": 120}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths", "4th place"], "rows": [["0", "0", "0", "4", "5"]]}]],
+    ["The 5 is in a 4th place, after the thousandths. That place is too small.", [{"k": "own", "marks": [], "h": 120}, {"k": "tab", "head": ["Ones", "Tenths", "Hundredths", "Thousandths", "4th place"], "rows": [["0", "0", "0", "4", "5"]], "ring": [[0, 4]]}]],
+    ["Now write 45 thousandths. The last digit, 5, goes in the thousandths. Where does the 4 go?", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["?.??5"], "hl": ["th"]}]],
+    ["So circle Yes or No. Then fill the other columns and write the number.", [{"k": "pv", "cols": "O . t h th", "rows": [["You", "?.??5"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the greatest number and the smallest number with the cards 0, 4, 7 and 2.",
+  "steps": [
+   "Greatest: put the biggest digits first: 7, 4, 2, 0.",
+   "Smallest: put the smallest digits first: 0, 2, 4, 7.",
+   "So the greatest number is 7.420 and the smallest number is 0.247."
+  ],
+  "why": "The first places are worth the most. The digit there matters most.",
+  "say": [
+   "Greatest: biggest digit first.",
+   "Smallest: smallest digit first."
+  ],
+  "answer": "The greatest number is 7.420. The smallest number is 0.247.",
+  "pic": {
+   "fp": "9u4rz5",
+   "make": [
+    ["Put the 4 cards on the table: 0, 4, 7, 2. Draw a chart with 4 places.", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["?.???"]}]],
+    ["Greatest number: which card do you put in the ones?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "?.???"]], "hl": ["O"]}]],
+    ["The ones place is worth the most. Put the card with 7 there.", [{"k": "own", "marks": [["ring", 143, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"]], "hl": ["O"]}]],
+    ["Put the other cards in from greatest to smallest. Then start again for the smallest number.", [{"k": "own", "marks": [["x", 153, 9, 48, 66]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "?.???"]]}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. We use each card once.", {"k": "own", "marks": [], "crop": [-6, -6, 294, 96]}],
+    ["Greatest number: the ones place is worth the most. Which card goes there?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "?.???"]], "hl": ["O"]}]],
+    ["7 is the greatest digit. It goes in the ones.", [{"k": "own", "marks": [["ring", 143, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"]], "hl": ["O"]}]],
+    ["Smallest number: we use all 4 cards again. Which card goes in the ones?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "?.???"]], "hl": ["O"]}]],
+    ["0 is the smallest digit. It goes in the ones.", [{"k": "own", "marks": [["ring", -1, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]], "hl": ["O"]}]],
+    ["So fill the places. Greatest: big digits first. Smallest: small digits first.", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]]}]]
    ]
   }
  }

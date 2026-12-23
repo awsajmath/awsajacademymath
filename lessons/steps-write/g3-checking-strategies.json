@@ -249,5 +249,215 @@
    "1,570 is far too big."
   ],
   "answer": "900 − 600 = 300. 1,570 is far too big. The missing number is 316."
+ },
+ "pre-0": {
+  "goal": "We find: the whole when the parts are 150 and 50.",
+  "steps": [
+   "The 2 parts join to make the whole.",
+   "5 tens and 5 tens make 10 tens. That is 1 hundred.",
+   "So 150 + 50 = 200. The whole is 200."
+  ],
+  "why": "Part + part = whole.",
+  "say": [
+   "Part and part make the whole.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "The whole is 200.",
+  "pic": {
+   "fp": "3hk1hd",
+   "see": [
+    ["Look at the bar. The parts are 150 and 50. The whole is on top.", {"k": "own", "marks": [["t", 154, 30, "?", "r", 34]]}],
+    ["Make the parts with blocks. 5 tens and 5 tens make 10 tens.", [{"k": "own", "h": 130, "marks": [["t", 154, 30, "?", "r", 34]]}, {"k": "gk", "p": [["row", ["b10", 1, 5, 0, {"lab": "150"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["So join the 2 parts. 10 tens make 1 hundred. Write the whole.", {"k": "gk", "p": [["row", ["b10", 1, 5, 0, {"lab": "150"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "150 + 50 = [?]"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the 4 facts for the bar.",
+  "steps": [
+   "The whole is 3,562. The parts are 2,747 and 815.",
+   "Part + part = whole. We can add the parts in 2 orders.",
+   "Whole − part = the other part. We can take away each part.",
+   "So the 4 facts are 2,747 + 815 = 3,562, 815 + 2,747 = 3,562, 3,562 − 2,747 = 815 and 3,562 − 815 = 2,747."
+  ],
+  "why": "The same whole and the same 2 parts make all 4 facts.",
+  "say": [
+   "Part and part make the whole.",
+   "Whole take away part.",
+   "That leaves the other part."
+  ],
+  "answer": "2,747 + 815 = 3,562. 815 + 2,747 = 3,562. 3,562 − 2,747 = 815. 3,562 − 815 = 2,747.",
+  "pic": {
+   "fp": "1atlj6h",
+   "make": [
+    ["Take 1 long strip for 3,562. Take 2 short strips for 2,747 and 815.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[3562, "3,562", "g"]]}, {"lab": "Parts", "parts": [[2747, "2,747", "p"], [815, "815", "o"]]}]}],
+    ["Turn the short strips around. Is the whole still the same length?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[3562, "3,562", "g"]]}, {"lab": "Parts", "parts": [[815, "815", "o"], [2747, "2,747", "p"]]}]}],
+    ["Lift the 2,747 strip off the long strip. Which part is left? Do it with 815 too.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[3562, "3,562", "g"]]}, {"lab": "Lift off", "parts": [[2747, "2,747", "p"], [815, "?", "y"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The top is the whole. The bottom has 2 parts.", {"k": "own", "marks": [["path", "M6 6H442V54H6Z", "r"]]}],
+    ["Join the 2 parts to make 3,562. You can start with either part.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = 3,562", "? + ? = 3,562"]}]],
+    ["Cross out one part: 2,747. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 8, 64, 331, 44]]}, {"k": "eq", "rows": ["3,562 − ? = ?"]}]],
+    ["Now cross out 815. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 347, 64, 93, 44]]}, {"k": "eq", "rows": ["3,562 − ? = ?"]}]],
+    ["So write 2 addition facts and 2 subtraction facts for this bar.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?", "? + ? = ?", "? − ? = ?", "? − ? = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the 4 facts for the bar.",
+  "steps": [
+   "The whole is 4,563. The parts are 2,160 and 2,403.",
+   "Part + part = whole. We can add the parts in 2 orders.",
+   "Whole − part = the other part. We can take away each part.",
+   "So the 4 facts are 2,160 + 2,403 = 4,563, 2,403 + 2,160 = 4,563, 4,563 − 2,160 = 2,403 and 4,563 − 2,403 = 2,160."
+  ],
+  "why": "One bar shows adding the parts and taking a part away.",
+  "say": [
+   "Part and part make the whole.",
+   "Whole take away part.",
+   "That leaves the other part."
+  ],
+  "answer": "2,160 + 2,403 = 4,563. 2,403 + 2,160 = 4,563. 4,563 − 2,160 = 2,403. 4,563 − 2,403 = 2,160.",
+  "pic": {
+   "fp": "1atlj6h",
+   "make": [
+    ["Take 1 long strip for 4,563. Take 2 short strips for 2,160 and 2,403.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[4563, "4,563", "g"]]}, {"lab": "Parts", "parts": [[2160, "2,160", "p"], [2403, "2,403", "o"]]}]}],
+    ["Turn the short strips around. Is the whole still the same length?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[4563, "4,563", "g"]]}, {"lab": "Parts", "parts": [[2403, "2,403", "o"], [2160, "2,160", "p"]]}]}],
+    ["Lift the 2,160 strip off the long strip. Which part is left? Do it with 2,403 too.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[4563, "4,563", "g"]]}, {"lab": "Lift off", "parts": [[2160, "2,160", "p"], [2403, "?", "y"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The top is the whole. The bottom has 2 parts.", {"k": "own", "marks": [["path", "M6 6H442V54H6Z", "r"]]}],
+    ["Join the 2 parts to make 4,563. You can start with either part.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = 4,563", "? + ? = 4,563"]}]],
+    ["Cross out one part: 2,160. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 8, 64, 200, 44]]}, {"k": "eq", "rows": ["4,563 − ? = ?"]}]],
+    ["Now cross out 2,403. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 216, 64, 224, 44]]}, {"k": "eq", "rows": ["4,563 − ? = ?"]}]],
+    ["So write 2 addition facts and 2 subtraction facts for this bar.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?", "? + ? = ?", "? − ? = ?", "? − ? = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: is 1,319 + 4,484 = 5,803 correct?",
+  "steps": [
+   "The whole is 5,803. Take away one part: 4,484.",
+   "0 tens is not enough. Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now we have 5 thousands, 7 hundreds, 9 tens and 13 ones.",
+   "Take away each column: 13 − 4, 9 − 8, 7 − 4 and 5 − 4.",
+   "So 5,803 − 4,484 = 1,319. This is the other part. The addition is correct."
+  ],
+  "why": "Subtraction undoes addition. The whole take away one part must give the other part.",
+  "say": [
+   "Start with the whole.",
+   "Take away one part.",
+   "Do we get the other part?"
+  ],
+  "answer": "5,803 − 4,484 = 1,319. The answer is correct.",
+  "pic": {
+   "fp": "fq9saa",
+   "make": [
+    ["Make the whole, 5,803, with counters. We will take away 4,484.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 8, "O": 3}]}],
+    ["There are no tens. Exchange 1 hundred for 10 tens. Now there are 7 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 7, "T": 10, "O": 3}], "add": {"T": 10}}],
+    ["We need more ones. Exchange 1 ten for 10 ones. Now there are 13 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 7, "T": 9, "O": 13}], "add": {"O": 10}}],
+    ["Take away 4 ones. Then take away 8 tens, 4 hundreds and 4 thousands. What is left?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 7, "T": 9, "O": 13}], "gone": {"O": 4}}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 5,803. The parts are 1,319 and 4,484.", {"k": "own", "marks": [["path", "M6 6H362V54H6Z", "r"]]}],
+    ["The inverse of adding is taking away. Cross out one part, 4,484.", {"k": "own", "marks": [["x", 98, 64, 262, 44]]}],
+    ["The other part must be left. If we get 1,319, the addition is correct.", {"k": "own", "marks": [["x", 98, 64, 262, 44], ["ring", 6, 62, 86, 48]]}],
+    ["Write 5,803 − 4,484 in columns. Exchange first to get 13 ones and 9 tens.", [{"k": "own", "h": 130, "marks": [["x", 98, 64, 262, 44]]}, {"k": "col", "op": "−", "rows": ["5,803", "4,484"], "ans": "?", "heads": true, "ex": {"0": "13", "1": "9", "2": "7"}}]],
+    ["So take away in each column. Is the answer the same as the other part?", [{"k": "col", "op": "−", "rows": ["5,803", "4,484"], "ans": "?", "heads": true, "ex": {"0": "13", "1": "9", "2": "7"}}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is doing the same addition again a good check?",
+  "steps": [
+   "325 has 3 hundreds, 2 tens and 5 ones. Talal wrote the 3 under the thousands.",
+   "The same addition can repeat the same mistake. The inverse finds it.",
+   "Line up the digits: 5 under the ones, 2 under the tens, 3 under the hundreds.",
+   "So 5,671 + 325 = 5,996, not 8,921. It is not a good check. Circle No."
+  ],
+  "why": "The same way can give the same mistake. Check with the inverse: take one part away from the total.",
+  "say": [
+   "The same way repeats the mistake.",
+   "Use the inverse to check.",
+   "Put ones under ones."
+  ],
+  "answer": "No. The same addition repeats the mistake. Use the inverse. 5,671 + 325 = 5,996.",
+  "pic": {
+   "fp": "16czoxo",
+   "make": [
+    ["Make 5,671 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 6, "T": 7, "O": 1}]}],
+    ["Make 325 under it: 3 hundreds, 2 tens and 5 ones. There are no thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 6, "T": 7, "O": 1}, {"H": 3, "T": 2, "O": 5}]}],
+    ["Look at Talal's grid. Talal put the 3 under the thousands. Is this the same?", {"k": "own", "marks": [["ring", 47, 97, 44, 44]]}]
+   ],
+   "see": [
+    ["Look at the 5 in 325. It is 5 ones. Did Talal write it under the ones?", {"k": "own", "marks": [["ring", 155, 97, 44, 44], ["arrow", 210, 119, 250, 119, "r"]]}],
+    ["Talal does the same addition again. Talal makes the same mistake and gets 8,921 again.", [{"k": "own", "h": 170, "marks": [["ring", 45, 151, 212, 48]]}, {"k": "eq", "rows": ["5,671 + 325 = 8,921"]}]],
+    ["Try the inverse: 8,921 − 325 = ?", [{"k": "own", "h": 170, "marks": [["ring", 45, 151, 212, 48]]}, {"k": "eq", "rows": ["8,921 − 325 = ?", ["5,671", "the part we must get"]]}]],
+    ["Try the inverse: 8,921 − 325 = 8,596. It is not 5,671. Now we see the mistake.", [{"k": "own", "h": 170, "marks": [["ring", 45, 151, 212, 48]]}, {"k": "eq", "rows": ["8,921 − 325 = 8,596", ["5,671", "the part we must get"]]}]],
+    ["Write 325 again. Put the 5 under the ones.", [{"k": "own", "h": 170, "marks": [["ring", 43, 94, 160, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": ["5,671", "325"], "hl": ["O"]}]],
+    ["So add each column. Write the sum. Is Talal's check good? Circle Yes or No.", [{"k": "col", "op": "+", "rows": ["5,671", "325"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: is 371 + 465 = 836 correct?",
+  "steps": [
+   "The whole is 836. Take away one part: 465.",
+   "3 tens is not enough. Exchange 1 hundred for 10 tens. Now there are 13 tens.",
+   "Take away each column: 6 − 5, 13 − 6 and 7 − 4.",
+   "So 836 − 465 = 371. This is the other part. The addition is correct."
+  ],
+  "why": "Subtraction undoes addition. The whole take away one part must give the other part.",
+  "say": [
+   "Start with the whole.",
+   "Take away one part.",
+   "Do we get the other part?"
+  ],
+  "answer": "836 − 465 = 371. The addition is correct.",
+  "pic": {
+   "fp": "wgp51l",
+   "make": [
+    ["Make the whole, 836, with counters. We will take away 465.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 3, "O": 6}]}],
+    ["We need 6 tens but we have 3. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 13, "O": 6}], "add": {"T": 10}}],
+    ["Take away 5 ones. Then take away 6 tens and 4 hundreds. What is left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 13, "O": 6}], "gone": {"O": 5}}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 836. The parts are 371 and 465.", {"k": "own", "marks": [["path", "M6 6H362V54H6Z", "r"]]}],
+    ["Take one part away from the whole. Cross out 465.", {"k": "own", "marks": [["x", 168, 64, 192, 44]]}],
+    ["The other part must be left. If we get 371, the addition is correct.", {"k": "own", "marks": [["x", 168, 64, 192, 44], ["ring", 40, 62, 88, 48]]}],
+    ["Write 836 − 465 in columns. Exchange 1 hundred. Now there are 13 tens.", [{"k": "own", "h": 130, "marks": [["x", 168, 64, 192, 44]]}, {"k": "col", "op": "−", "rows": ["836", "465"], "ans": "?", "heads": true, "ex": {"1": "13", "2": "7"}}]],
+    ["So take away in each column. Is the answer the same as the other part?", [{"k": "col", "op": "−", "rows": ["836", "465"], "ans": "?", "heads": true, "ex": {"1": "13", "2": "7"}}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is 567 − 152 = 415 correct?",
+  "steps": [
+   "The whole is 567. The parts are 152 and 415.",
+   "Add the 2 parts to check: 415 + 152.",
+   "Add each column: 5 + 2 ones, 1 + 5 tens and 4 + 1 hundreds.",
+   "So 415 + 152 = 567. This is the whole. The subtraction is correct."
+  ],
+  "why": "Addition undoes subtraction. The 2 parts must make the whole again.",
+  "say": [
+   "Find the 2 parts.",
+   "Add them.",
+   "Do we get the whole?"
+  ],
+  "answer": "415 + 152 = 567. The subtraction is correct.",
+  "pic": {
+   "fp": "1gn9390",
+   "make": [
+    ["Make 415 with counters. This is one part.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 5}]}],
+    ["Make 152 under it. This is the other part.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 5}, {"H": 1, "T": 5, "O": 2}]}],
+    ["Push the counters together in each column. Start with the ones. Do you get 567?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 5}, {"H": 1, "T": 5, "O": 2}]}, {"k": "eq", "rows": ["415 + 152 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the bar. 567 is the whole. We took away 152 and got 415.", {"k": "own", "marks": [["path", "M6 6H362V54H6Z", "r"]]}],
+    ["152 and 415 are the 2 parts. Put them together again.", {"k": "own", "marks": [["path", "M6 62H99V110H6Z", "r"], ["path", "M103 62H362V110H103Z", "r"]]}],
+    ["The 2 parts must make the whole. If we get 567, the subtraction is correct.", [{"k": "own", "marks": [["path", "M6 6H362V54H6Z", "r"]]}, {"k": "eq", "rows": ["415 + 152 = ?"]}]],
+    ["So add the 2 parts in columns. Is the answer the same as the whole?", [{"k": "col", "op": "+", "rows": ["415", "152"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
+   ]
+  }
  }
 }

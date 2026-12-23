@@ -29,7 +29,22 @@
    "is a common multiple.",
    "30 and 60."
   ],
-  "answer": "The common multiples of 5 and 6 are 30 and 60."
+  "answer": "The common multiples of 5 and 6 are 30 and 60.",
+  "pic": {
+   "fp": "1rlypjw",
+   "make": [
+    ["Make a train of 5-cube sticks and a train of 6-cube sticks. Start with 1 each.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"]]}, {"lab": "6s", "parts": [[6, "6", "b"]]}]}],
+    ["Which train is shorter? Add 1 stick to it. Do this again and again.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"], [5, "5", "o"]]}, {"lab": "6s", "parts": [[6, "6", "b"]]}]}],
+    ["Go on until both trains end at the same place. Count how long they are.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "?", "w", "d"]]}, {"lab": "6s", "parts": [[6, "6", "b"], [6, "6", "b"], [6, "6", "b"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the numbers 1 to 60. The 5s are blue squares. The 6s have a ring.", {"k": "own", "marks": [["path", "M140,4 L174,4 L174,38 L140,38 Z", "r"], ["path", "M174,4 L208,4 L208,38 L174,38 Z", "r"]]}],
+    ["Look down the 2 blue columns. These are the 5s: 5, 10, 15, 20 and more.", {"k": "own", "marks": [["path", "M140,4 L174,4 L174,208 L140,208 Z", "r"], ["path", "M310,4 L344,4 L344,208 L310,208 Z", "r"]]}],
+    ["Test 12. It has a ring, but it is not blue. It is only in the 6s.", {"k": "own", "marks": [["path", "M38,38 L72,38 L72,72 L38,72 Z", "r"]]}],
+    ["Test 15. It is blue, but it has no ring. It is only in the 5s.", {"k": "own", "marks": [["path", "M140,38 L174,38 L174,72 L140,72 Z", "r"]]}],
+    ["So find each square that is blue and has a ring. Write these numbers.", {"k": "own", "marks": []}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the common multiples of 4 and 6, and the first one.",
@@ -49,21 +64,36 @@
   "answer": "The common multiples are 12 and 24. The first common multiple is 12."
  },
  "ido-2": {
-  "goal": "We find: how tall the two towers could be.",
+  "goal": "We find: how tall the 2 towers could be.",
   "steps": [
    "The same height is a common multiple of 5 and 8.",
-   "5 cm tower: count in 5s: 5, 10, 15 ... 40.",
-   "8 cm tower: count in 8s: 8, 16, 24, 32, 40.",
-   "Both towers reach 40.",
-   "So the towers could be 40 cm tall."
+   "5 cm tower: count in 5s. 8 cm tower: count in 8s.",
+   "Look for the first number in both lists.",
+   "So 5 × 8 = 40 and 8 × 5 = 40. The towers could be 40 cm tall."
   ],
-  "why": "40 = 5 × 8 = 8 × 5. 80 cm and 120 cm work too.",
+  "why": "40 is in the 5s and in the 8s. 80 cm and 120 cm work too.",
   "say": [
    "The same height is",
    "a common multiple of 5 and 8.",
-   "The towers could be 40 cm."
+   "The towers could be 40 centimeters."
   ],
-  "answer": "The towers could be 40 cm tall."
+  "answer": "The towers could be 40 cm tall.",
+  "pic": {
+   "fp": "1g9duag",
+   "make": [
+    ["Lay down a tower of 5 cm bricks and a tower of 8 cm bricks. Start with 1 each.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5 cm", "o"]]}, {"lab": "8s", "parts": [[8, "8 cm", "b"]]}]}],
+    ["Which tower is shorter? Add 1 brick to it. Do this again and again.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"]]}, {"lab": "8s", "parts": [[8, "8 cm", "b"]]}]}],
+    ["Go on until both towers end at the same place. Count how tall they are.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "?", "w", "d"]]}, {"lab": "8s", "parts": [[8, "8 cm", "b"], [8, "8 cm", "b"], [8, "8 cm", "b"], [8, "8 cm", "b"], [8, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 5s. These are the heights of the 5 cm tower: 1 brick, 2 bricks, 3 bricks.", {"k": "own", "marks": [["path", "M70,6 L482,6 L482,58 L70,58 Z", "r"]]}],
+    ["Look at the 8s. These are the heights of the 8 cm tower.", {"k": "own", "marks": [["path", "M70,72 L482,72 L482,124 L70,124 Z", "r"]]}],
+    ["Test 8. Look for 8 in the 5s: 5, then 10. The 5 cm tower is never 8 cm tall.", {"k": "own", "marks": [["path", "M70,72 L118,72 L118,124 L70,124 Z", "r"], ["path", "M70,6 L170,6 L170,58 L70,58 Z", "r"]]}],
+    ["Put both towers on one line. After 7 and 4 bricks they are not the same height.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 42, "step": 1, "lab": [0, 5, 8, 10, 15, 16, 20, 24, 25, 30, 32, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"]]}]],
+    ["So test the other 8s. Find a number that is in both rows. Write it.", {"k": "own", "marks": []}]
+   ]
+  },
+  "note": "Any common multiple of 5 and 8 is right: 40 cm, 80 cm, 120 cm."
  },
  "wedo-0": {
   "goal": "We find: where 12, 35, 28, 70, 56, 20 go in the Venn diagram.",
@@ -81,23 +111,54 @@
    "4 only: 12, 20.",
    "7 only: 35, 70."
   ],
-  "answer": "4 only: 12, 20; both: 28, 56; 7 only: 35, 70."
+  "answer": "4 only: 12, 20; both: 28, 56; 7 only: 35, 70.",
+  "pic": {
+   "fp": "1u9g0yc",
+   "make": [
+    ["Make 2 loops of string. Label them 4 and 7. The loops cross in the middle.", {"k": "venn", "a": "multiples of 4", "b": "multiples of 7", "la": [], "both": [], "lb": []}],
+    ["Test card 12. Take 12 cubes. Can you make groups of 4? Can you make groups of 7?", {"k": "arr", "r": 1, "c": 12, "as": "cube"}],
+    ["12 cubes make 3 groups of 4. Groups of 7 leave 5 over.", [{"k": "grp", "n": 3, "each": 4, "as": "cube"}, {"k": "grp", "n": 1, "each": 7, "as": "cube", "left": 5}]],
+    ["Put the card 12 in loop 4 only. Test the other cards the same way.", {"k": "venn", "a": "multiples of 4", "b": "multiples of 7", "la": [12], "both": [], "lb": []}]
+   ],
+   "see": [
+    ["Look at the 2 circles. The middle is in both. A number goes there when it is in the 4s and in the 7s.", {"k": "own", "marks": []}],
+    ["Test 12. Jump in 4s above the line and in 7s below. Which jumps land on 12?", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 4, 7, 8, 12, 14], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 7, "7", "b"], [7, 14, "7", "b"]], "ring": [12]}]],
+    ["The 4s land on 12. The 7s do not. Write 12 in the 4s part only.", [{"k": "own", "marks": [["t", 134.7, 151, "12", "b", 26]], "h": 170}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 4, 7, 8, 12, 14], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 7, "7", "b"], [7, 14, "7", "b"]], "ring": [12]}]],
+    ["Test 35. Look at the 4s above the line and the 7s below. Which jump lands on 35?", [{"k": "own", "marks": [["t", 134.7, 151, "12", "b", 26]], "h": 170}, {"k": "line", "lo": 27, "hi": 37, "step": 1, "jumps": [[32, 36, "4"], [28, 35, "7", "b"]], "ring": [35]}]],
+    ["The 7s land on 35. The 4s do not. Write 35 in the 7s part only.", [{"k": "own", "marks": [["t", 134.7, 151, "12", "b", 26], ["t", 385.3, 151, "35", "b", 26]], "h": 170}, {"k": "line", "lo": 27, "hi": 37, "step": 1, "jumps": [[32, 36, "4"], [28, 35, "7", "b"]], "ring": [35]}]],
+    ["So test each number that is left. In both: middle. In one: outside part.", [{"k": "own", "marks": [["t", 134.7, 151, "12", "b", 26], ["t", 385.3, 151, "35", "b", 26]], "h": 170}, {"k": "cards", "items": ["28", "70", "56", "20"], "w": 8}]]
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We find: a common multiple of 5 and 7 by continuing the lists.",
+  "goal": "We find: a common multiple of 5 and 7.",
   "steps": [
-   "Continue the 5s: 20, 25, 30, 35.",
-   "Continue the 7s: 28, 35.",
-   "Ring the number in both lists.",
-   "So the common multiple is 35."
+   "Count on in 5s: 5, 10, 15, 20, 25, 30. Then keep going.",
+   "Count on in 7s: 7, 14, 21, 28. Then keep going.",
+   "Look for the first number in both lists.",
+   "So 7 × 5 = 35 and 5 × 7 = 35. Ring 35 in both lists."
   ],
-  "why": "35 = 5 × 7 = 7 × 5. The next one is 70.",
+  "why": "35 is in the 5s and in the 7s. The next one is 70.",
   "say": [
    "A common multiple is",
    "in both times tables.",
-   "5 × 7 = 35."
+   "5 times 7 is 35."
   ],
-  "answer": "The common multiple of 5 and 7 is 35."
+  "answer": "A common multiple of 5 and 7 is 35.",
+  "pic": {
+   "fp": "yt7hz8",
+   "make": [
+    ["Make a train of 5-cube sticks and a train of 7-cube sticks. Start with 1 each.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"]]}, {"lab": "7s", "parts": [[7, "7", "b"]]}]}],
+    ["Which train is shorter? Add 1 stick to it. Do this again and again.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"], [5, "5", "o"]]}, {"lab": "7s", "parts": [[7, "7", "b"]]}]}],
+    ["Go on until both trains end at the same place. Count how long they are.", {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "?", "w", "d"]]}, {"lab": "7s", "parts": [[7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 lists. The top list counts in 5s. The bottom list counts in 7s.", {"k": "own", "marks": []}],
+    ["Go on in 5s: 20, 25, 30. Go on in 7s: 28. Then keep going.", {"k": "own", "marks": [["t", 250, 32, "20", "b", 24], ["t", 302, 32, "25", "b", 24], ["t", 354, 32, "30", "b", 24], ["t", 406, 32, "?", "b", 24], ["t", 250, 98, "28", "b", 24], ["t", 302, 98, "?", "b", 24]]}],
+    ["Jump on a line. 5s are above, 7s are below. Make the next 2 jumps. Where do they land?", [{"k": "own", "marks": [["t", 250, 32, "20", "b", 24], ["t", 302, 32, "25", "b", 24], ["t", 354, 32, "30", "b", 24], ["t", 406, 32, "?", "b", 24], ["t", 250, 98, "28", "b", 24], ["t", 302, 98, "?", "b", 24]], "h": 140}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 5, 7, 10, 14, 15, 20, 21, 25, 28, 30], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [0, 7, "7", "b"], [7, 14, "7", "b"], [14, 21, "7", "b"], [21, 28, "7", "b"]]}]],
+    ["So fill the lists. Ring the number that is in both lists.", {"k": "own", "marks": [["t", 250, 32, "20", "b", 24], ["t", 302, 32, "25", "b", 24], ["t", 354, 32, "30", "b", 24], ["t", 406, 32, "?", "b", 24], ["t", 250, 98, "28", "b", 24], ["t", 302, 98, "?", "b", 24]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: who is right, Jassim or Reem?",
@@ -146,7 +207,22 @@
    "in both times tables.",
    "6 and 12."
   ],
-  "answer": "The common multiples of 2 and 3 are 6 and 12."
+  "answer": "The common multiples of 2 and 3 are 6 and 12.",
+  "pic": {
+   "fp": "wzmb81",
+   "make": [
+    ["Make a train of 2-sticks and a train of 3-sticks. Start with 1 each.", {"k": "bar", "rows": [{"lab": "2s", "parts": [[2, "2", "o"]]}, {"lab": "3s", "parts": [[3, "3", "b"]]}]}],
+    ["The 2s train is shorter. Add 1 more 2-stick. Which train is shorter now?", {"k": "bar", "rows": [{"lab": "2s", "parts": [[2, "2", "o"], [2, "2", "o"]]}, {"lab": "3s", "parts": [[3, "3", "b"]]}]}],
+    ["Always add to the shorter train. Stop when both trains end at the same place.", {"k": "bar", "rows": [{"lab": "2s", "parts": [[2, "2", "o"], [2, "2", "o"], [2, "?", "w", "d"]]}, {"lab": "3s", "parts": [[3, "3", "b"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 rows. The top row is the 2s. The bottom row is the 3s.", {"k": "own", "marks": []}],
+    ["Test 2. Look for 2 in the bottom row. The 3s start at 3. 2 is not there.", {"k": "own", "marks": [["path", "M70,6 L118,6 L118,58 L70,58 Z", "r"], ["path", "M70,72 L118,72 L118,124 L70,124 Z", "r"]]}],
+    ["Test 4. Look between 3 and 6 in the bottom row. 4 is not there.", {"k": "own", "marks": [["path", "M122,6 L170,6 L170,58 L122,58 Z", "r"], ["path", "M70,72 L170,72 L170,124 L70,124 Z", "r"]]}],
+    ["See it on a line. 2s are above, 3s are below. Make the next jumps. Where do they land?", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 2, 3, 4], "jumps": [[0, 2, "2"], [2, 4, "2"], [0, 3, "3", "b"]]}]],
+    ["So test each number in the top row. Ring the numbers that are in both rows.", {"k": "own", "marks": []}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We decide: is 36 a common multiple of 4 and 9?",
@@ -166,69 +242,14 @@
   "pic": {
    "fp": "1dbowur",
    "make": [
-    [
-     "Take 36 cubes.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 12,
-      "as": "cube"
-     }
-    ],
-    [
-     "Make groups of 4. Use all the cubes. Is any cube left over?",
-     {
-      "k": "grp",
-      "n": 9,
-      "each": 4,
-      "as": "cube",
-      "c": "b"
-     }
-    ],
-    [
-     "Put the cubes together again. Now make groups of 9. Is any cube left over?",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 9,
-      "as": "cube",
-      "c": "b"
-     }
-    ]
+    ["Take 36 cubes.", {"k": "arr", "r": 3, "c": 12, "as": "cube"}],
+    ["Make groups of 4. Use all the cubes. Is any cube left over?", {"k": "grp", "n": 9, "each": 4, "as": "cube", "c": "b"}],
+    ["Put the cubes together again. Now make groups of 9. Is any cube left over?", {"k": "grp", "n": 4, "each": 9, "as": "cube", "c": "b"}]
    ],
    "see": [
-    [
-     "Draw 36 squares in rows of 4. How many rows are there?",
-     {
-      "k": "arr",
-      "r": 9,
-      "c": 4,
-      "as": "sq",
-      "top": "4",
-      "side": "?"
-     }
-    ],
-    [
-     "Draw 36 squares in rows of 9. How many rows are there?",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 9,
-      "as": "sq",
-      "top": "9",
-      "side": "?"
-     }
-    ],
-    [
-     "So write the missing numbers. Circle Yes if both facts make 36.",
-     {
-      "k": "eq",
-      "rows": [
-       "4 × ? = 36",
-       "9 × ? = 36"
-      ]
-     }
-    ]
+    ["Draw 36 squares in rows of 4. How many rows are there?", {"k": "arr", "r": 9, "c": 4, "as": "sq", "top": "4", "side": "?"}],
+    ["Draw 36 squares in rows of 9. How many rows are there?", {"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9", "side": "?"}],
+    ["So write the missing numbers. Circle Yes if both facts make 36.", {"k": "eq", "rows": ["4 × ? = 36", "9 × ? = 36"]}]
    ]
   }
  },
@@ -267,274 +288,17 @@
   "pic": {
    "fp": "w32h15",
    "make": [
-    [
-     "Scott uses 3 cm blocks. Dana uses 8 cm blocks. Lay one of each side by side.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Scott",
-        "n": [
-         1,
-         3,
-         "3",
-         "g"
-        ]
-       },
-       {
-        "lab": "Dana",
-        "n": [
-         1,
-         8,
-         "8",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add one block at a time to the shorter tower.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Scott",
-        "n": [
-         5,
-         3,
-         "3",
-         "g"
-        ]
-       },
-       {
-        "lab": "Dana",
-        "n": [
-         2,
-         8,
-         "8",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The towers first match at 24 cm: 8 blocks of 3 cm and 3 blocks of 8 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Scott",
-        "n": [
-         8,
-         3,
-         "3",
-         "g"
-        ],
-        "top": "24 cm"
-       },
-       {
-        "lab": "Dana",
-        "n": [
-         3,
-         8,
-         "8",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add 24 cm more to both. They match again, at 48 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Scott",
-        "n": [
-         16,
-         3,
-         "3",
-         "g"
-        ],
-        "top": "48 cm"
-       },
-       {
-        "lab": "Dana",
-        "n": [
-         6,
-         8,
-         "8",
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Scott uses 3 cm blocks. Dana uses 8 cm blocks. Lay one of each side by side.", {"k": "bar", "rows": [{"lab": "Scott", "n": [1, 3, "3", "g"]}, {"lab": "Dana", "n": [1, 8, "8", "o"]}]}],
+    ["Add one block at a time to the shorter tower.", {"k": "bar", "rows": [{"lab": "Scott", "n": [5, 3, "3", "g"]}, {"lab": "Dana", "n": [2, 8, "8", "o"]}]}],
+    ["The towers first match at 24 cm: 8 blocks of 3 cm and 3 blocks of 8 cm.", {"k": "bar", "rows": [{"lab": "Scott", "n": [8, 3, "3", "g"], "top": "24 cm"}, {"lab": "Dana", "n": [3, 8, "8", "o"]}]}],
+    ["Add 24 cm more to both. They match again, at 48 cm.", {"k": "bar", "rows": [{"lab": "Scott", "n": [16, 3, "3", "g"], "top": "48 cm"}, {"lab": "Dana", "n": [6, 8, "8", "o"]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3 cm, 8 cm, 50 cm and 100 cm.",
-     {
-      "k": "story",
-      "nums": [
-       "3 cm",
-       "8 cm",
-       "50 cm",
-       "100 cm"
-      ],
-      "q": "How tall are the towers?"
-     }
-    ],
-    [
-     "Jump in 3s above the line and in 8s under it. They first land together at 24.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 24,
-      "step": 1,
-      "lab": [
-       0,
-       3,
-       6,
-       8,
-       12,
-       16,
-       21,
-       24
-      ],
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ],
-       [
-        3,
-        6,
-        "3"
-       ],
-       [
-        6,
-        9,
-        "3"
-       ],
-       [
-        9,
-        12,
-        "3"
-       ],
-       [
-        12,
-        15,
-        "3"
-       ],
-       [
-        15,
-        18,
-        "3"
-       ],
-       [
-        18,
-        21,
-        "3"
-       ],
-       [
-        21,
-        24,
-        "3"
-       ],
-       [
-        0,
-        8,
-        "8",
-        "b"
-       ],
-       [
-        8,
-        16,
-        "8",
-        "b"
-       ],
-       [
-        16,
-        24,
-        "8",
-        "b"
-       ]
-      ],
-      "ring": [
-       24
-      ]
-     }
-    ],
-    [
-     "Every 24 cm the towers match again. Jump in 24s.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100,
-      "step": 2,
-      "lab": [
-       0,
-       24,
-       48,
-       100
-      ],
-      "jumps": [
-       [
-        0,
-        24,
-        "24"
-       ],
-       [
-        24,
-        48,
-        "24"
-       ],
-       [
-        48,
-        72,
-        "24"
-       ],
-       [
-        72,
-        96,
-        "24"
-       ]
-      ]
-     }
-    ],
-    [
-     "Shade the part taller than 50 cm and shorter than 100 cm.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        50,
-        100,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the heights where the jumps land in the shaded part.",
-     {
-      "+": 1,
-      "ask": [
-       72,
-       96
-      ],
-      "lab": [
-       0,
-       24,
-       48
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 3 cm, 8 cm, 50 cm and 100 cm.", {"k": "story", "nums": ["3 cm", "8 cm", "50 cm", "100 cm"], "q": "How tall are the towers?"}],
+    ["Jump in 3s above the line and in 8s under it. They first land together at 24.", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 3, 6, 8, 12, 16, 21, 24], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"]], "ring": [24]}],
+    ["Every 24 cm the towers match again. Jump in 24s.", {"k": "line", "lo": 0, "hi": 100, "step": 2, "lab": [0, 24, 48, 100], "jumps": [[0, 24, "24"], [24, 48, "24"], [48, 72, "24"], [72, 96, "24"]]}],
+    ["Shade the part taller than 50 cm and shorter than 100 cm.", {"+": 1, "shade": [[50, 100, "y"]]}],
+    ["So write the heights where the jumps land in the shaded part.", {"+": 1, "ask": [72, 96], "lab": [0, 24, 48]}]
    ]
   }
  },
@@ -574,20 +338,34 @@
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "youdo-2": {
-  "goal": "We decide: which is the first common multiple of 3 and 4?",
+  "goal": "We decide: which number is the first common multiple of 3 and 4?",
   "steps": [
-   "Continue the 4s: 4, 8, 12.",
-   "Continue the 3s: 3, 6, 9, 12.",
+   "Count in 3s: 3, 6, 9. Then keep going.",
+   "Count in 4s: 4, 8. Then keep going.",
    "Find the first number in both lists.",
-   "So circle b) 12."
+   "So 4 × 3 = 12 and 3 × 4 = 12. Circle b) 12."
   ],
-  "why": "12 = 3 × 4 = 4 × 3. 24 is a common multiple too, but 12 comes first.",
+  "why": "24 is a common multiple too, but 12 comes first.",
   "say": [
-   "The first common multiple",
-   "is the least in both lists.",
-   "3 × 4 = 12."
+   "Count in 3s and in 4s.",
+   "Find the first number in both.",
+   "3 times 4 is 12."
   ],
-  "answer": "b) 12 is the first common multiple of 3 and 4."
+  "answer": "b) 12 is the first common multiple of 3 and 4.",
+  "pic": {
+   "fp": "87tamf",
+   "make": [
+    ["Make a train of 3-cube sticks and a train of 4-cube sticks. Start with 1 each.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[3, "3", "o"]]}, {"lab": "4s", "parts": [[4, "4", "b"]]}]}],
+    ["Which train is shorter? Add 1 stick to it. Do this again and again.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[3, "3", "o"], [3, "3", "o"]]}, {"lab": "4s", "parts": [[4, "4", "b"]]}]}],
+    ["Go on until both trains end at the same place. Count how long they are.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "?", "w", "d"]]}, {"lab": "4s", "parts": [[4, "4", "b"], [4, "4", "b"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 lists. The top list counts in 3s. The bottom list counts in 4s.", {"k": "own", "marks": []}],
+    ["Write the next number in the top list: 9. Then keep counting in both lists.", {"k": "own", "marks": [["t", 198, 32, "9", "b", 24], ["t", 250, 32, "?", "b", 24], ["t", 198, 98, "?", "b", 24]]}],
+    ["Jump on a line. 3s are above, 4s are below. Make the next 2 jumps. Where do they land?", [{"k": "own", "marks": [["t", 198, 32, "9", "b", 24], ["t", 250, 32, "?", "b", 24], ["t", 198, 98, "?", "b", 24]], "h": 140}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "lab": [0, 3, 4, 6, 8, 9], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [0, 4, "4", "b"], [4, 8, "4", "b"]]}]],
+    ["So fill the lists. Find the first number that is in both. Circle its letter.", [{"k": "own", "marks": [["t", 198, 32, "9", "b", 24], ["t", 250, 32, "?", "b", 24], ["t", 198, 98, "?", "b", 24]], "h": 140}, {"k": "cards", "items": ["a) 7", "b) 12", "c) 24", "d) 1"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: where the numbers go in the Venn diagram for multiples of 5 and 4.",
@@ -605,7 +383,24 @@
    "5 only: 25, 30, 75.",
    "4 only: 16 and 24."
   ],
-  "answer": "Both: 20, 40 and 60. 5 only: 25, 30 and 75. 4 only: 16 and 24."
+  "answer": "Both: 20, 40 and 60. 5 only: 25, 30 and 75. 4 only: 16 and 24.",
+  "pic": {
+   "fp": "14c767e",
+   "make": [
+    ["Make 2 loops of string. Label them 5 and 4. The loops cross in the middle.", {"k": "venn", "a": "multiples of 5", "b": "multiples of 4", "la": [], "both": [], "lb": []}],
+    ["Test card 25. Take 25 cubes. Can you make groups of 5? Can you make groups of 4?", [{"k": "arr", "r": 1, "c": 13, "as": "cube"}, {"k": "arr", "r": 1, "c": 12, "as": "cube"}]],
+    ["25 cubes make 5 groups of 5. Groups of 4 leave 1 over.", [{"k": "grp", "n": 5, "each": 5, "as": "cube"}, {"k": "grp", "n": 6, "each": 4, "as": "cube", "left": 1}]],
+    ["Put the card 25 in loop 5 only. Test the other cards the same way.", {"k": "venn", "a": "multiples of 5", "b": "multiples of 4", "la": [25], "both": [], "lb": []}]
+   ],
+   "see": [
+    ["Look at the 2 circles. The middle is in both. A number goes there when it is in the 5s and in the 4s.", {"k": "own", "marks": []}],
+    ["Test 25. Look at the 5s above the line and the 4s below. Which jump lands on 25?", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 19, "hi": 29, "step": 1, "jumps": [[20, 25, "5"], [24, 28, "4", "b"]], "ring": [25]}]],
+    ["The 5s land on 25. The 4s do not. Write 25 in the 5s part only.", [{"k": "own", "marks": [["t", 134.7, 151, "25", "b", 26]], "h": 170}, {"k": "line", "lo": 19, "hi": 29, "step": 1, "jumps": [[20, 25, "5"], [24, 28, "4", "b"]], "ring": [25]}]],
+    ["Test 16. Jump in 5s above the line and in 4s below. Which jumps land on 16?", [{"k": "own", "marks": [["t", 134.7, 151, "25", "b", 26]], "h": 170}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 4, 5, 8, 10, 12, 16], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [0, 4, "4", "b"], [4, 8, "4", "b"], [8, 12, "4", "b"], [12, 16, "4", "b"]], "ring": [16]}]],
+    ["The 4s land on 16. The 5s do not. Write 16 in the 4s part only.", [{"k": "own", "marks": [["t", 134.7, 151, "25", "b", 26], ["t", 385.3, 151, "16", "b", 26]], "h": 170}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 4, 5, 8, 10, 12, 16], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [0, 4, "4", "b"], [4, 8, "4", "b"], [8, 12, "4", "b"], [12, 16, "4", "b"]], "ring": [16]}]],
+    ["So test each number that is left. In both: middle. In one: outside part.", [{"k": "own", "marks": [["t", 134.7, 151, "25", "b", 26], ["t", 385.3, 151, "16", "b", 26]], "h": 170}, {"k": "cards", "items": ["30", "20", "24", "60", "75", "40"], "w": 8}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which numbers are common multiples of 6 and 9?",
@@ -623,7 +418,24 @@
    "27 and 45 are 9s only."
   ],
   "answer": "18, 36 and 54 are common multiples of 6 and 9.",
-  "note": "The card's choice list runs together in the lesson text (1827364554). The numbers 18, 27, 36, 45, 54 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (1827364554). The numbers 18, 27, 36, 45, 54 are read from the guide and key.",
+  "pic": {
+   "fp": "a6i3e4",
+   "make": [
+    ["Test 27. Put 27 cubes in rows of 9. How many rows?", {"k": "arr", "r": 3, "c": 9, "as": "cube", "side": "? rows"}],
+    ["There are 3 rows and 0 left over.", {"k": "arr", "r": 3, "c": 9, "as": "cube", "side": "3 rows"}],
+    ["Now put the 27 cubes in groups of 6. Will any be left over?", [{"k": "grp", "n": 2, "each": 6, "as": "cube"}, {"k": "arr", "r": 1, "c": 15, "as": "cube"}]],
+    ["There are 4 groups of 6 and 3 left over.", {"k": "grp", "n": 4, "each": 6, "as": "cube", "left": 3}],
+    ["Do the same with 18 cubes. Make rows of 9. Can you make groups of 6 too?", {"k": "arr", "r": 2, "c": 9, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at the 2 rows. The top row is the 6s. The bottom row is the 9s.", {"k": "own", "marks": []}],
+    ["Test 27. Find it in the 9s. Look in the 6s near 27: 24, then 30.", {"k": "own", "marks": [["path", "M174,72 L222,72 L222,124 L174,124 Z", "r"], ["path", "M226,6 L326,6 L326,58 L226,58 Z", "r"]]}],
+    ["Test 45. Find it in the 9s. Look in the 6s near 45: 42, then 48.", {"k": "own", "marks": [["path", "M278,72 L326,72 L326,124 L278,124 Z", "r"], ["path", "M382,6 L482,6 L482,58 L382,58 Z", "r"]]}],
+    ["Test 18. Find it in the 9s. Now look along the 6s. Is 18 there?", {"k": "own", "marks": [["path", "M122,72 L170,72 L170,124 L122,124 Z", "r"], ["path", "M70,6 L534,6 L534,58 L70,58 Z", "r"]]}],
+    ["So test 36 and 54 too. Circle every number that is in both rows.", [{"k": "own", "marks": [], "h": 140}, {"k": "cards", "items": ["18", "27", "36", "45", "54"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the smallest number of hot dogs and buns to have the same number.",
@@ -644,213 +456,17 @@
   "pic": {
    "fp": "1pdrkkw",
    "make": [
-    [
-     "Lay a pack of 10 hot dogs. Lay a pack of 8 buns under it.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Hot dogs",
-        "n": [
-         1,
-         10,
-         "10",
-         "o"
-        ]
-       },
-       {
-        "lab": "Buns",
-        "n": [
-         1,
-         8,
-         "8",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "There are fewer buns. Add 1 pack of buns. Now there are fewer hot dogs.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Hot dogs",
-        "n": [
-         1,
-         10,
-         "10",
-         "o"
-        ]
-       },
-       {
-        "lab": "Buns",
-        "n": [
-         2,
-         8,
-         "8",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add packs to the shorter row. 3 packs make 30 hot dogs. 4 packs make 32 buns.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Hot dogs",
-        "n": [
-         3,
-         10,
-         "10",
-         "o"
-        ]
-       },
-       {
-        "lab": "Buns",
-        "n": [
-         4,
-         8,
-         "8",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Keep adding a pack to the shorter row. Stop when the rows are the same length.",
-     {
-      "+": 1
-     }
-    ]
+    ["Lay a pack of 10 hot dogs. Lay a pack of 8 buns under it.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [1, 8, "8", "g"]}]}],
+    ["There are fewer buns. Add 1 pack of buns. Now there are fewer hot dogs.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [2, 8, "8", "g"]}]}],
+    ["Add packs to the shorter row. 3 packs make 30 hot dogs. 4 packs make 32 buns.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [3, 10, "10", "o"]}, {"lab": "Buns", "n": [4, 8, "8", "g"]}]}],
+    ["Keep adding a pack to the shorter row. Stop when the rows are the same length.", {"+": 1}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle packs of 10 and packs of 8.",
-     {
-      "k": "story",
-      "nums": [
-       "packs of 10",
-       "packs of 8"
-      ],
-      "q": "What is the smallest same number?"
-     }
-    ],
-    [
-     "Each pack of hot dogs is a jump of 10. Jump above the line.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 44,
-      "step": 2,
-      "lab": [
-       0,
-       10,
-       20,
-       30
-      ],
-      "jumps": [
-       [
-        0,
-        10,
-        "10"
-       ],
-       [
-        10,
-        20,
-        "10"
-       ],
-       [
-        20,
-        30,
-        "10"
-       ],
-       [
-        30,
-        40,
-        "10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Each pack of buns is a jump of 8. Jump under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        10,
-        "10"
-       ],
-       [
-        10,
-        20,
-        "10"
-       ],
-       [
-        20,
-        30,
-        "10"
-       ],
-       [
-        30,
-        40,
-        "10"
-       ],
-       [
-        0,
-        8,
-        "8",
-        "b"
-       ],
-       [
-        8,
-        16,
-        "8",
-        "b"
-       ],
-       [
-        16,
-        24,
-        "8",
-        "b"
-       ],
-       [
-        24,
-        32,
-        "8",
-        "b"
-       ],
-       [
-        32,
-        40,
-        "8",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Find the first place where both jumps land. That is the same number.",
-     {
-      "+": 1,
-      "ask": [
-       40
-      ]
-     }
-    ],
-    [
-     "So write that number. Count the jumps above and the jumps under for the packs.",
-     {
-      "+": 1
-     }
-    ]
+    ["Read the story two times. Circle packs of 10 and packs of 8.", {"k": "story", "nums": ["packs of 10", "packs of 8"], "q": "What is the smallest same number?"}],
+    ["Each pack of hot dogs is a jump of 10. Jump above the line.", {"k": "line", "lo": 0, "hi": 44, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}],
+    ["Each pack of buns is a jump of 8. Jump under the line.", {"+": 1, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"]]}],
+    ["Find the first place where both jumps land. That is the same number.", {"+": 1, "ask": [40]}],
+    ["So write that number. Count the jumps above and the jumps under for the packs.", {"+": 1}]
    ]
   }
  },
@@ -903,93 +519,9 @@
   "pic": {
    "fp": "1034sn",
    "see": [
-    [
-     "Start at 0. Jump in 7s: 7, 14.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 35,
-      "step": 1,
-      "lab": [
-       0,
-       7,
-       14,
-       28,
-       35
-      ],
-      "jumps": [
-       [
-        0,
-        7,
-        "7"
-       ],
-       [
-        7,
-        14,
-        "7"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 7 more from 14.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        7,
-        "7"
-       ],
-       [
-        7,
-        14,
-        "7"
-       ],
-       [
-        14,
-        21,
-        "7"
-       ]
-      ],
-      "ask": [
-       21
-      ]
-     }
-    ],
-    [
-     "So write the number where this jump lands. The next jump must land on 28.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        7,
-        "7"
-       ],
-       [
-        7,
-        14,
-        "7"
-       ],
-       [
-        14,
-        21,
-        "7"
-       ],
-       [
-        21,
-        28,
-        "7"
-       ],
-       [
-        28,
-        35,
-        "7"
-       ]
-      ]
-     }
-    ]
+    ["Start at 0. Jump in 7s: 7, 14.", {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": [0, 7, 14, 28, 35], "jumps": [[0, 7, "7"], [7, 14, "7"]]}],
+    ["Jump 7 more from 14.", {"+": 1, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"]], "ask": [21]}],
+    ["So write the number where this jump lands. The next jump must land on 28.", {"+": 1, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"]]}]
    ]
   }
  },
@@ -1011,68 +543,9 @@
   "pic": {
    "fp": "1aebrcu",
    "see": [
-    [
-     "Draw rows of 3 dots. Count in 3s: 3, 6, 9, 12.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 3,
-      "as": "dot",
-      "side": "4",
-      "top": "3"
-     }
-    ],
-    [
-     "3 goes into 12: it is a factor. What is 12?",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 3,
-       "as": "dot",
-       "side": "4",
-       "top": "3"
-      },
-      {
-       "k": "cards",
-       "items": [
-        [
-         "factor",
-         "goes into a number"
-        ],
-        [
-         "multiple",
-         "is in the times table"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the word that tells what 12 is.",
-     [
-      {
-       "k": "eq",
-       "rows": [
-        "4 × 3 = 12",
-        "12 is a ? of 3"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        [
-         "factor",
-         "goes into a number"
-        ],
-        [
-         "multiple",
-         "is in the times table"
-        ]
-       ]
-      }
-     ]
-    ]
+    ["Draw rows of 3 dots. Count in 3s: 3, 6, 9, 12.", {"k": "arr", "r": 4, "c": 3, "as": "dot", "side": "4", "top": "3"}],
+    ["3 goes into 12: it is a factor. What is 12?", [{"k": "arr", "r": 4, "c": 3, "as": "dot", "side": "4", "top": "3"}, {"k": "cards", "items": [["factor", "goes into a number"], ["multiple", "is in the times table"]]}]],
+    ["So circle the word that tells what 12 is.", [{"k": "eq", "rows": ["4 × 3 = 12", "12 is a ? of 3"]}, {"k": "cards", "items": [["factor", "goes into a number"], ["multiple", "is in the times table"]]}]]
    ]
   }
  },
@@ -1094,36 +567,9 @@
   "pic": {
    "fp": "1p0umtv",
    "see": [
-    [
-     "0.6 is 6 tenths. Shade 6 columns. That is 60 small squares.",
-     {
-      "k": "sq100",
-      "n": [
-       60,
-       0
-      ],
-      "names": [
-       "0.6",
-       "0.45"
-      ]
-     }
-    ],
-    [
-     "0.45 is 45 hundredths. Shade 45 small squares.",
-     {
-      "+": 1,
-      "n": [
-       60,
-       45
-      ]
-     }
-    ],
-    [
-     "So circle the decimal that covers more of its square.",
-     {
-      "+": 1
-     }
-    ]
+    ["0.6 is 6 tenths. Shade 6 columns. That is 60 small squares.", {"k": "sq100", "n": [60, 0], "names": ["0.6", "0.45"]}],
+    ["0.45 is 45 hundredths. Shade 45 small squares.", {"+": 1, "n": [60, 45]}],
+    ["So circle the decimal that covers more of its square.", {"+": 1}]
    ]
   }
  },
@@ -1144,53 +590,9 @@
   "pic": {
    "fp": "v69lrq",
    "see": [
-    [
-     "Draw a bar. Cut it into 2 equal parts. Shade 1 half.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw the other bars the same length. Shade 2 thirds, 3 sixths and 3 fifths.",
-     {
-      "+": 1,
-      "items": [
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        2,
-        3,
-        "2/3"
-       ],
-       [
-        3,
-        6,
-        "3/6"
-       ],
-       [
-        3,
-        5,
-        "3/5"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the fraction that ends at the same place as 1 half.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw a bar. Cut it into 2 equal parts. Shade 1 half.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Draw the other bars the same length. Shade 2 thirds, 3 sixths and 3 fifths.", {"+": 1, "items": [[1, 2, "1/2"], [2, 3, "2/3"], [3, 6, "3/6"], [3, 5, "3/5"]]}],
+    ["So circle the fraction that ends at the same place as 1 half.", {"+": 1}]
    ]
   }
  }

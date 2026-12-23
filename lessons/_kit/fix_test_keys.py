@@ -14,7 +14,7 @@ Three parts, all safe to run again:
     python3 lessons/_kit/fix_test_keys.py             correct the pages and question lists, print what changed
     python3 lessons/_kit/fix_test_keys.py --check     exit 1 if anything is still to correct
     /tmp/v/bin/python lessons/_kit/fix_test_keys.py --pdf    also print the changed pages again (weasyprint 70.0)
-The builders of the tests run all three at the end (fix_built)."""
+Then the questions above the grade are swapped (swap_questions.py). The builders of the tests run all of it at the end (fix_built)."""
 import glob, hashlib, html as H, json, os, re, sys
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +22,7 @@ ROOT = os.path.abspath(os.path.join(B, '..', '..'))
 TESTS = os.path.join(B, '..', 'tests')
 TABLE = os.path.join(B, 'tests', 'test_key_fixes.json')
 RED = '#c62828'
+SWAPPED = {}                                                           # folder -> ids of the questions swapped in this run: their pictures are made again
 
 
 PICK_CSS = f'<style>.pick.kc {{ outline: 0.9mm solid {RED}; outline-offset: 0.6mm; border-radius: 2mm; color: {RED}; }}</style>'
@@ -173,7 +174,18 @@ def online(it, e):
         if k in o:
             if o[k] is None: it.pop(k, None)
             else: it[k] = o[k]
-    if e.get('prompt'): it['prompt'] = e['prompt']
+    if e.get('prompt'):
+        for k in ('help', 'read_aloud'):                                # new words: read aloud too
+            t = it.get(k)
+            if not t or e['prompt'] in t: continue
+            old = next((o for o in (it.get('prompt'), e.get('q')) if o and o in t), None)
+            it[k] = t.replace(old, e['prompt']) if old else re.sub(r'^Say: "[^"]*"', lambda m: f'Say: "{e["prompt"]}"', t)
+        it['prompt'] = e['prompt']
+    if e.get('say'): it['help'] = it['read_aloud'] = e['say']
+    if 'line' in e:                                                     # the answer line on the page changed
+        it['answer_line'] = e['line'] or None
+        for k in ('help', 'read_aloud'):
+            if it.get(k): it[k] = re.sub(r' Read the answer line: "[^"]*"\.', f' Read the answer line: "{e["line"].replace("___", "blank")}".' if e['line'] else '', it[k])
     if e.get('full'): it['answer_full'] = it['paper_answer'] = e['full']
 
 
@@ -186,11 +198,22 @@ def circle_all(it):
         it.update(answer='; '.join(right), accept=right, multi=True)
 
 
-def teacher_row(h, num, e):
+def say_blanks(it):
+    """rule 3: a blank in the question is read as "blank", not left out ("The is bigger than the")."""
+    p = str(it.get('prompt') or '')
+    if '___' not in p: return
+    rx = r'\s*'.join('(?:blank)?' if w == '___' else re.escape(w) + ('?' if re.fullmatch(r'\W', w) else '') for w in re.findall(r'___+|\w+|[^\w\s]', p.replace('_' * 4, '___')))
+    for k in ('help', 'read_aloud'):
+        t = it.get(k) or ''
+        if 'blank' in t or '___' in t: continue
+        it[k] = re.sub(rx + r'\.?', lambda m: p.replace('___', 'blank'), t, count=1)
+
+
+def teacher_row(h, num, e, say=None):
     """the question's row in the key's teacher table: its answer and what counts as right."""
     o = e.get('online') or {}
     typed = [a for a in o.get('accept') or [] if o.get('form') != 'paper']
-    if not (e.get('full') or typed): return h
+    if not (e.get('full') or typed or say): return h
     i = h.find('<div class="knotes"')
     if i < 0: return h
     for t in re.finditer(r'<table class="kt">.*?</table>', h[i:], re.S):
@@ -203,6 +226,9 @@ def teacher_row(h, num, e):
             if e.get('full'): put[hd.index('Answer')] = e['full']
             c = next((k for k, x in enumerate(hd) if x.startswith(('Counts as right', 'Accepted forms'))), None)
             if c is not None and typed: put[c] = ('all of: ' if o.get('multi') else '') + ' · '.join(typed[:4])
+            if say:
+                k = hd.index('Read aloud') if 'Read aloud' in hd else -1        # new words: the teacher reads the new ones
+                if 0 <= k < len(td) and plain(td[k].group(2)) != say: row = row[:td[k].start(2)] + H.escape(say) + row[td[k].end(2):]; td = list(re.finditer(r'(<td\b[^>]*>)(.*?)(</td>)', row, re.S))
             for k in sorted(put, reverse=True):
                 if k < len(td): m = td[k]; row = row[:m.start()] + m.group(1) + H.escape(str(put[k]), quote=False) + m.group(3) + row[m.end():]
             a = i + t.start() + r.start()
@@ -226,6 +252,8 @@ def forms(J, d):
 
 def fix_dir(d, table, write=True, log=print):
     """correct one assessment folder. Returns the changed pages."""
+    import swap_questions as S
+    SW, swapped = S.load(), []
     jf = os.path.join(d, 'items.json'); s = open(jf, encoding='utf-8').read(); J = json.loads(s); before = json.dumps(J); changed = []
     for f in forms(J, d):
         base, its, p1 = f[0], list(f[1]), list(f[2]) if len(f) > 2 else []
@@ -235,18 +263,27 @@ def fix_dir(d, table, write=True, log=print):
         cg, ch = cells(g), cells(h)
         if len(cg) != len(ch): raise ValueError(f'{kf}: {len(ch)} questions, the student page has {len(cg)}')
         if len(cg) > len(its): its = p1 + its
-        for it in its: circle_all(it)
+        for it in its: circle_all(it); say_blanks(it)
         rows = []
         for n in range(len(cg) - 1, -1, -1):
             (a, z), (ka, kz) = cg[n], ch[n]; c = g[a:z]; e = table.get(sig(c))
-            if e is None: h = h[:ka] + points(h[ka:kz]) + h[kz:]; continue
+            if e is None:
+                h = h[:ka] + points(h[ka:kz]) + h[kz:]
+                if n < len(its) and '___' in str(its[n].get('prompt')): rows.append((number(c), {}, its[n].get('read_aloud')))
+                continue
             try:
                 g = g[:a] + student(c, e.get('student')) + g[z:]
                 h = h[:ka] + key_cell(h[ka:kz], e, sig(c) == e.get('sig_now')) + h[kz:]
             except ValueError as x: raise ValueError(f'{os.path.basename(d)}/{base} question {number(c)}: {x}')
             if n < len(its): online(its[n], e)
-            rows.append((number(c), e))
-        for num, e in rows: h = teacher_row(h, num, e)
+            new = 'line' in e or e.get('prompt') or n < len(its) and '___' in str(its[n].get('prompt'))
+            rows.append((number(c), e, its[n].get('read_aloud') if new and n < len(its) else None))
+        for num, e, say in rows: h = teacher_row(h, num, e, say)
+        places = SW.get((os.path.basename(d), base))
+        if places:                                                     # questions above the grade: another one in their place (swap_questions.py)
+            tg = J.get('grade') or (re.search(r'-(pk|k|g\d)$', os.path.basename(d)) or re.search(r'^(pk|k|g\d)-', os.path.basename(d)) or ['', ''])[1]
+            g, h, ids = S.swap_form(g, h, its, places, os.path.basename(d), tg)
+            swapped += ids
         if 'class="pick kc"' in h and '.pick.kc' not in h: h = h.replace('</head>', PICK_CSS + '</head>', 1)   # the ring was in the page, not drawn
         for p, t, t0 in ((bf, g, g0), (kf, h, h0)):
             if t != t0:
@@ -258,6 +295,7 @@ def fix_dir(d, table, write=True, log=print):
             m = re.match(r'\{\n( +)', s)
             open(jf, 'w', encoding='utf-8').write(json.dumps(J, ensure_ascii=False, indent=len(m.group(1)) if m else None,
                                                              separators=None if m or '": ' in s[:200] else (',', ':')) + ('\n' if s.endswith('\n') else ''))
+    if swapped and write: SWAPPED.setdefault(os.path.abspath(d), set()).update(swapped)
     return changed
 
 
@@ -271,7 +309,7 @@ def pictures(d, table):
         if len(f) > 2 and len(cs) > len(its): its = list(f[2]) + its
         for (a, z), it in zip(cs, its):
             e = table.get(sig(g[a:z]))
-            if e and re.search(r'<(?:text|rect|line|path|circle|g|svg|polygon)\b|</text>|\bx="|\d,\d+\.\d', str(e.get('student') or '')) and '/img/' in str(it.get('image')):
+            if it['id'] in SWAPPED.get(os.path.abspath(d), ()) and '/img/' in str(it.get('image')) or e and re.search(r'<(?:text|rect|line|path|circle|g|svg|polygon)\b|</text>|\bx="|\d,\d+\.\d', str(e.get('student') or '')) and '/img/' in str(it.get('image')):
                 sv = max(SVG.findall(g[a:z]), key=len, default='')
                 if sv: todo[it['id']] = dict(svg=re.sub(r'(<svg\b[^>]*?) style="[^"]*"', r'\1', sv, count=1), work=it.get('answer_line'))
     if not todo: return 0

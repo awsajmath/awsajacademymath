@@ -33,7 +33,7 @@ function right(f) {   // true, false, or null when this check cannot read the fa
   if ((m = /^(?:Half of|½ of) (\S+)$/.exec(t))) return near(N(m[1]) / 2, N(a));
   if ((m = /^(\S+) more than (\S+)$/.exec(t))) return near(N(m[2]) + N(m[1]), N(a));
   if ((m = /^(\S+) less than (\S+)$/.exec(t))) return near(N(m[2]) - N(m[1]), N(a));
-  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u) * u, N(a)); }
+  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u + 1e-6) * u, N(a)); }
   if ((m = /^From (\d+):(\d+) to (\d+):(\d+) is □ minutes$/.exec(t))) return (+m[3] * 60 + +m[4]) - (+m[1] * 60 + +m[2]) === N(a);
   if ((m = /^Pay QR ([\d,.]+) for QR ([\d,.]+?)\.? Change: QR □$/.exec(t))) return near(N(m[1]) - N(m[2]), N(a));
   if ((m = /^(A quarter of an hour|Half an hour|Half a day|[\d.,]+ \w+) = □ (\w+)$/.exec(t))) {
@@ -109,9 +109,10 @@ function measure(arg) {
       res.items.forEach((it, si) => {
         if (want && it.list.length !== want) fail(label, 'count', it.list.length);
         if (type === 'hwhalf' && (res.short ? it.list.length !== res.pn : ![10, 12].includes(it.list.length))) fail(label, 'hw count', it.list.length);
-        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < 20 && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
+        // facts that name the form of the answer ("Decimal: 7/100") are wide: 2 columns, so 16 fill the page
+        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < (it.list.some(f => /^(Decimal|Mixed number): /.test(f.t)) ? 16 : 20) && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
         it.list.forEach(f => { stats.facts++; const ok = right(f); if (ok === null) stats.mathSkipped++; else { stats.mathChecked++; if (!ok) fail(label, 'wrong answer', f.t, f.a); } });
-        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (a.join() !== b.join() && !res.short) fail(label, 'twin set skills differ'); }
+        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (type === 'ladder20') { a.sort(); b.sort(); }   /* a ladder climbs in every set, so only the mix of skills is the same */ if (a.join() !== b.join() && !res.short) fail(label, 'twin set skills differ'); }
       });
       await view.setContent(H, { waitUntil: 'load' });
       await view.evaluate(() => document.fonts.ready);

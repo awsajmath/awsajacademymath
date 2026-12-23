@@ -201,5 +201,414 @@
   ],
   "answer": "16, 13, 7.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: what number is the arrow on?",
+  "steps": [
+   "Find the arrow.",
+   "Go down to the line.",
+   "Count on: 15, 16, 17, then 1 more.",
+   "So the arrow is on 18."
+  ],
+  "why": "The number under the arrow is its place on the line.",
+  "say": [
+   "I find the arrow.",
+   "I go down to the line.",
+   "The arrow is on 18."
+  ],
+  "answer": "The arrow is on 18.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Look at the number line. Find the red arrow.", {"k": "own", "crop": [-4, -4, 472, 118], "marks": [["ring", 336, 2, 44, 44]]}],
+    ["Slide your finger down from the arrow to the line.", {"k": "own", "crop": [-4, -4, 472, 118], "marks": [["arrow", 358, 36, 358, 60, "g"]]}],
+    ["Read the numbers from 10. Stop under the arrow.", {"k": "own", "crop": [-4, -4, 472, 118], "marks": [["path", "M5,72 h34 v32 h-34 Z", "g"], ["path", "M47,72 h34 v32 h-34 Z", "g"], ["path", "M89,72 h34 v32 h-34 Z", "g"]]}],
+    ["So write the number under the arrow.", {"k": "own", "crop": [-4, -4, 472, 118]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: which tower has the fewest cubes?",
+  "steps": [
+   "Count the first tower: 5 cubes.",
+   "Count the next tower: 2 cubes.",
+   "Count the last tower: 7 cubes.",
+   "So 2 is the smallest. Circle the second tower."
+  ],
+  "why": "Fewest means the smallest number of cubes.",
+  "say": [
+   "Fewest means the smallest number.",
+   "5, 2, 7.",
+   "The second tower has the fewest."
+  ],
+  "answer": "The second tower has the fewest cubes. It has 2.",
+  "pic": {
+   "fp": "4k1cs1",
+   "see": [
+    ["Look at the 3 towers. Fewest means the smallest number.", {"k": "own", "crop": [-14, -4, 160, 150], "h": 300}],
+    ["Count the cubes in the first tower. How many?", {"k": "own", "crop": [-14, -4, 160, 150], "h": 300, "marks": [["t", 16, 130, "?", "k", 34], ["t", 66, 130, "", "k", 34], ["t", 116, 130, "", "k", 34]]}],
+    ["The first tower has 5 cubes. Now count the others.", {"k": "own", "crop": [-14, -4, 160, 150], "h": 300, "marks": [["t", 16, 130, "5", "k", 34], ["t", 66, 130, "?", "k", 34], ["t", 116, 130, "?", "k", 34]]}],
+    ["So circle the tower with the fewest cubes.", {"k": "own", "crop": [-14, -4, 160, 150], "h": 300}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: 19, 8 and 11 in order, smallest first",
+  "steps": [
+   "8 has no ten. It is the smallest.",
+   "19 and 11 both have 1 ten. Compare the ones.",
+   "1 one is less than 9 ones.",
+   "So the order is 8, 11, 19."
+  ],
+  "why": "A number with no ten is smaller than a number with a ten.",
+  "say": [
+   "8 has no ten.",
+   "11 is next. It has 1 one.",
+   "8, 11, 19."
+  ],
+  "answer": "In order: 8, 11, 19.",
+  "pic": {
+   "fp": "1240g80",
+   "make": [
+    ["Fill ten frames to match each child. A full frame is 1 ten.", {"k": "own", "crop": [-6, -4, 456, 176]}],
+    ["Look for the child with no full frame. Put that build first.", [{"k": "own", "crop": [-6, -4, 456, 176], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "smallest first", "k", 26]]}]],
+    ["Now look at the 2 with a full frame. Compare their second frames.", {"k": "own", "crop": [-6, -4, 456, 176], "marks": [["path", "M3,107 h130 v58 h-130 Z", "g"], ["path", "M311,107 h130 v58 h-130 Z", "g"]]}],
+    ["Now put all 3 builds in a row. Smallest first.", [{"k": "own", "crop": [-6, -4, 456, 176], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the 3 children. Count for Mona. A full frame is 10. Count on.", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "?", "k", 26]]}],
+    ["Mona has 19. How many do Amir and Noor have?", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "19", "k", 26], ["t", 222, 126, "?", "k", 26], ["t", 376, 184, "?", "k", 26]]}],
+    ["Amir has 8. Noor has 11. Which number has no ten?", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "19", "k", 26], ["t", 222, 126, "8", "k", 26], ["t", 376, 184, "11", "k", 26]]}],
+    ["8 has no ten. It comes first. Find 19 and 11 on the line.", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "19", "k", 26], ["t", 222, 126, "8", "k", 26], ["t", 376, 184, "11", "k", 26]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[8, "1st", "r"], [11, "", "r"], [19, "", "r"]]}]],
+    ["Go from left to right. Which number comes next?", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "19", "k", 26], ["t", 222, 126, "8", "k", 26], ["t", 376, 184, "11", "k", 26]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[8, "1st", "r"], [11, "?", "r"], [19, "?", "r"]]}]],
+    ["So write the 3 numbers in order. Start with the smallest.", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "19", "k", 26], ["t", 222, 126, "8", "k", 26], ["t", 376, 184, "11", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 16, 7 and 12 in order, smallest first",
+  "steps": [
+   "7 has no ten. It is the smallest.",
+   "16 and 12 both have 1 ten. Compare the ones.",
+   "2 ones is less than 6 ones.",
+   "So the order is 7, 12, 16."
+  ],
+  "why": "A number with no ten is smaller than a number with a ten.",
+  "say": [
+   "7 has no ten.",
+   "12 is next. It has 2 ones.",
+   "7, 12, 16."
+  ],
+  "answer": "In order: 7, 12, 16.",
+  "pic": {
+   "fp": "t50yl9",
+   "make": [
+    ["Fill ten frames to match each child. A full frame is 1 ten.", {"k": "own", "crop": [-6, -4, 456, 176]}],
+    ["Look for the child with no full frame. Put that build first.", [{"k": "own", "crop": [-6, -4, 456, 176], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "smallest first", "k", 26]]}]],
+    ["Now look at the 2 with a full frame. Compare their second frames.", {"k": "own", "crop": [-6, -4, 456, 176], "marks": [["path", "M3,107 h130 v58 h-130 Z", "g"], ["path", "M311,107 h130 v58 h-130 Z", "g"]]}],
+    ["Now put all 3 builds in a row. Smallest first.", [{"k": "own", "crop": [-6, -4, 456, 176], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the 3 children. Count for Omar. A full frame is 10. Count on.", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "?", "k", 26]]}],
+    ["Omar has 16. How many do Salma and Hamad have?", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "16", "k", 26], ["t", 222, 126, "?", "k", 26], ["t", 376, 184, "?", "k", 26]]}],
+    ["Salma has 7. Hamad has 12. Which number has no ten?", {"k": "own", "crop": [-6, -4, 456, 206], "marks": [["t", 68, 184, "16", "k", 26], ["t", 222, 126, "7", "k", 26], ["t", 376, 184, "12", "k", 26]]}],
+    ["7 has no ten. It comes first. Find 16 and 12 on the line.", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "16", "k", 26], ["t", 222, 126, "7", "k", 26], ["t", 376, 184, "12", "k", 26]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[7, "1st", "r"], [12, "", "r"], [16, "", "r"]]}]],
+    ["Go from left to right. Which number comes next?", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "16", "k", 26], ["t", 222, 126, "7", "k", 26], ["t", 376, 184, "12", "k", 26]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[7, "1st", "r"], [12, "?", "r"], [16, "?", "r"]]}]],
+    ["So write the 3 numbers in order. Start with the smallest.", [{"k": "own", "crop": [-6, -4, 456, 206], "h": 170, "marks": [["t", 68, 184, "16", "k", 26], ["t", 222, 126, "7", "k", 26], ["t", 376, 184, "12", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 13, 18 and 15 in order, both ways",
+  "steps": [
+   "Circle 13, 18 and 15 on the line.",
+   "All have 1 ten. Compare the ones.",
+   "8 ones is the most. 3 ones is the least.",
+   "Greatest first: go from right to left.",
+   "Smallest first: go from left to right.",
+   "So the orders are 18, 15, 13 and 13, 15, 18."
+  ],
+  "why": "The same 3 numbers turn around. 15 stays in the middle.",
+  "say": [
+   "Go left: greatest first.",
+   "18, 15, 13.",
+   "Go right: smallest first.",
+   "13, 15, 18."
+  ],
+  "answer": "Greatest first: 18, 15, 13. Smallest first: 13, 15, 18.",
+  "pic": {
+   "fp": "1rxi0xl",
+   "make": [
+    ["Build 13, 18 and 15. Each one has 1 full ten frame.", {"k": "gk", "p": [["row", ["col", ["cu", [[10, "r"]], {"per": 5}], ["cu", [[3, "y"]], {"per": 5}], ["t", "13", "k", 28]], ["col", ["cu", [[10, "r"]], {"per": 5}], ["cu", [[8, "y"]], {"per": 5}], ["t", "18", "k", 28]], ["col", ["cu", [[10, "r"]], {"per": 5}], ["cu", [[5, "y"]], {"per": 5}], ["t", "15", "k", 28]], {"gap": 40}]]}],
+    ["All have 1 ten. Look at the yellow ones. Which has the most?", {"k": "gk", "p": [["row", ["col", ["cu", [[3, "y"]], {"per": 5}], ["t", "13", "k", 28]], ["col", ["cu", [[8, "y"]], {"per": 5}], ["t", "18", "k", 28]], ["col", ["cu", [[5, "y"]], {"per": 5}], ["t", "15", "k", 28]], {"gap": 40}]]}],
+    ["Put the 3 cards in a row. Greatest first.", [{"k": "cards", "items": ["13", "18", "15"]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "greatest first", "k", 26]]}]],
+    ["Turn the row around. Now the smallest is first.", [{"k": "cards", "items": ["13", "18", "15"]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "smallest first", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 10 to 20.", {"k": "own", "crop": [-4, -46, 488, 130]}],
+    ["Circle 13, 18 and 15 on the line.", {"k": "own", "crop": [-4, -46, 488, 130], "marks": [["path", "M134,36 h36 v36 h-36 Z", "g"], ["path", "M354,36 h36 v36 h-36 Z", "g"], ["path", "M222,36 h36 v36 h-36 Z", "g"]]}],
+    ["Greatest first: start at the right. Go left.", {"k": "own", "crop": [-4, -46, 488, 130], "marks": [["path", "M134,36 h36 v36 h-36 Z", "g"], ["path", "M354,36 h36 v36 h-36 Z", "g"], ["path", "M222,36 h36 v36 h-36 Z", "g"], ["arrow", 460, -14, 20, -14, "r"], ["t", 240, -32, "greatest first", "r", 18]]}],
+    ["Smallest first: start at the left. Go right.", {"k": "own", "crop": [-4, -46, 488, 130], "marks": [["path", "M134,36 h36 v36 h-36 Z", "g"], ["path", "M354,36 h36 v36 h-36 Z", "g"], ["path", "M222,36 h36 v36 h-36 Z", "g"], ["arrow", 20, -14, 460, -14, "r"], ["t", 240, -32, "smallest first", "r", 18]]}],
+    ["So write the 3 numbers both ways.", [{"k": "own", "crop": [-4, -4, 488, 86], "marks": [["path", "M134,36 h36 v36 h-36 Z", "g"], ["path", "M354,36 h36 v36 h-36 Z", "g"], ["path", "M222,36 h36 v36 h-36 Z", "g"]]}, {"k": "gk", "p": [["row", ["t", "greatest first", "k", 24], ["trk", ["?", "?", "?"]], {"gap": 20}], ["row", ["t", "smallest first", "k", 24], ["trk", ["?", "?", "?"]], {"gap": 20}]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: nineteen, zero and fifteen in order, smallest first",
+  "steps": [
+   "Nineteen is 19. Zero is 0. Fifteen is 15.",
+   "Zero means none. It is the smallest.",
+   "19 and 15 both have 1 ten. Compare the ones.",
+   "5 ones is less than 9 ones.",
+   "So the order is 0, 15, 19."
+  ],
+  "why": "Zero is the smallest number here. Then we compare the ones.",
+  "say": [
+   "Zero is the smallest.",
+   "15 comes before 19.",
+   "0, 15, 19."
+  ],
+  "answer": "In order: 0, 15, 19.",
+  "pic": {
+   "fp": "1240g80",
+   "make": [
+    ["Put these number cards on the table.", {"k": "cards", "items": ["0", "19", "15"]}],
+    ["Put each word with its number card.", [{"k": "own", "crop": [-6, -4, 423, 74], "h": 150}, {"k": "cards", "items": ["0", "19", "15"]}]],
+    ["Build each number. Look for the smallest.", {"k": "gk", "p": [["row", ["col", ["cu", [[10, "r"], [9, "y"]], {"per": 5}], ["t", "19", "k", 28]], ["col", ["cu", [[10, "e"]], {"per": 5}], ["t", "0", "k", 28]], ["col", ["cu", [[10, "r"], [5, "y"]], {"per": 5}], ["t", "15", "k", 28]], {"gap": 40}]]}],
+    ["Put the cards in a row. Smallest first.", [{"k": "cards", "items": ["0", "19", "15"]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Read the 3 cards. Say each number.", {"k": "own", "crop": [-6, -4, 423, 112]}],
+    ["What number is this word: nineteen?", {"k": "own", "crop": [-6, -4, 423, 112], "marks": [["t", 79, 88, "?", "k", 34]]}],
+    ["Nineteen is 19. What numbers are zero and fifteen?", {"k": "own", "crop": [-6, -4, 423, 112], "marks": [["t", 79, 88, "19", "k", 34], ["t", 213, 88, "?", "k", 34], ["t", 339.5, 88, "?", "k", 34]]}],
+    ["Zero is 0. Fifteen is 15. Find the 3 numbers on the line.", [{"k": "own", "crop": [-6, -4, 423, 112], "h": 150, "marks": [["t", 79, 88, "19", "k", 34], ["t", 213, 88, "0", "k", 34], ["t", 339.5, 88, "15", "k", 34]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[19, "", "r"], [0, "", "r"], [15, "", "r"]]}]],
+    ["Go from left to right. Which number is first?", [{"k": "own", "crop": [-6, -4, 423, 112], "h": 150, "marks": [["t", 79, 88, "19", "k", 34], ["t", 213, 88, "0", "k", 34], ["t", 339.5, 88, "15", "k", 34]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[0, "", "r"], [15, "", "r"], [19, "", "r"]], "jumps": [[0, 20, "smallest first"]]}]],
+    ["So write the numbers in order. Start with the smallest.", [{"k": "own", "crop": [-6, -4, 423, 112], "h": 150, "marks": [["t", 79, 88, "19", "k", 34], ["t", 213, 88, "0", "k", 34], ["t", 339.5, 88, "15", "k", 34]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: eleven, 19 and eighteen in order, smallest first",
+  "steps": [
+   "Eleven is 11. Eighteen is 18.",
+   "All 3 numbers have 1 ten. Compare the ones.",
+   "1 one is the least. 9 ones is the most.",
+   "So the order is 11, 18, 19."
+  ],
+  "why": "All the numbers have 1 ten. The ones tell the order.",
+  "say": [
+   "All have 1 ten.",
+   "I compare the ones.",
+   "11, 18, 19."
+  ],
+  "answer": "In order: 11, 18, 19.",
+  "pic": {
+   "fp": "1240g80",
+   "make": [
+    ["Put these number cards on the table.", {"k": "cards", "items": ["19", "18", "11"]}],
+    ["Put each word with its number card.", [{"k": "own", "crop": [-6, -4, 408, 74], "h": 150}, {"k": "cards", "items": ["19", "18", "11"]}]],
+    ["Build each number. Look for the smallest.", {"k": "gk", "p": [["row", ["col", ["cu", [[10, "r"], [1, "y"]], {"per": 5}], ["t", "11", "k", 28]], ["col", ["cu", [[10, "r"], [9, "y"]], {"per": 5}], ["t", "19", "k", 28]], ["col", ["cu", [[10, "r"], [8, "y"]], {"per": 5}], ["t", "18", "k", 28]], {"gap": 40}]]}],
+    ["Put the cards in a row. Smallest first.", [{"k": "cards", "items": ["19", "18", "11"]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Read the 3 cards. Say each number.", {"k": "own", "crop": [-6, -4, 408, 112]}],
+    ["What number is this word: eleven?", {"k": "own", "crop": [-6, -4, 408, 112], "marks": [["t", 64, 88, "?", "k", 34], ["t", 183, 88, "19", "k", 34], ["t", 317, 88, "", "k", 34]]}],
+    ["Eleven is 11. What number is eighteen?", {"k": "own", "crop": [-6, -4, 408, 112], "marks": [["t", 64, 88, "11", "k", 34], ["t", 183, 88, "19", "k", 34], ["t", 317, 88, "?", "k", 34]]}],
+    ["Eighteen is 18. Find the 3 numbers on the line.", [{"k": "own", "crop": [-6, -4, 408, 112], "h": 150, "marks": [["t", 64, 88, "11", "k", 34], ["t", 183, 88, "19", "k", 34], ["t", 317, 88, "18", "k", 34]]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 1, "pts": [[11, "", "r"], [19, "", "r"], [18, "", "r"]]}]],
+    ["Go from left to right. Which number is first?", [{"k": "own", "crop": [-6, -4, 408, 112], "h": 150, "marks": [["t", 64, 88, "11", "k", 34], ["t", 183, 88, "19", "k", 34], ["t", 317, 88, "18", "k", 34]]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 1, "pts": [[11, "", "r"], [18, "", "r"], [19, "", "r"]], "jumps": [[10, 20, "smallest first"]]}]],
+    ["So write the numbers in order. Start with the smallest.", [{"k": "own", "crop": [-6, -4, 408, 112], "h": 150, "marks": [["t", 64, 88, "11", "k", 34], ["t", 183, 88, "19", "k", 34], ["t", 317, 88, "18", "k", 34]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: do 8, 17 and 14 all have a ten? What is the order?",
+  "steps": [
+   "Look for a full frame in each number.",
+   "8 has no full frame. 17 and 14 have 1 ten.",
+   "17 and 14: compare the ones. 4 ones is less than 7 ones.",
+   "So no, 8 has no ten. The order is 8, 14, 17."
+  ],
+  "why": "A number with no ten comes first. Then compare the ones.",
+  "say": [
+   "8 has no ten.",
+   "4 ones is less than 7 ones.",
+   "8, 14, 17."
+  ],
+  "answer": "No, 8 has no ten. In order: 8, 14, 17.",
+  "pic": {
+   "fp": "b4msil",
+   "make": [
+    ["Fill ten frames for 8, 17 and 14.", {"k": "own", "crop": [-6, -4, 426, 168]}],
+    ["Look for a full frame. A full frame is 1 ten. Do all 3 have one?", {"k": "own", "crop": [-6, -4, 426, 168], "marks": [["path", "M7,51 h112 v46 h-112 Z", "g"], ["path", "M151,51 h112 v46 h-112 Z", "g"], ["path", "M295,51 h112 v46 h-112 Z", "g"]]}],
+    ["Look at 17 and 14. Compare their second frames.", {"k": "own", "crop": [-6, -4, 426, 168], "marks": [["path", "M151,107 h112 v46 h-112 Z", "g"], ["path", "M295,107 h112 v46 h-112 Z", "g"]]}],
+    ["Put the 3 builds in a row. Smallest first.", [{"k": "own", "crop": [-6, -4, 426, 168], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the frames for 8, 17 and 14.", {"k": "own", "crop": [-6, -4, 426, 168]}],
+    ["Is the first frame of 8 full? Look for a ten in each number.", {"k": "own", "crop": [-6, -4, 426, 168], "marks": [["path", "M7,51 h112 v46 h-112 Z", "g"], ["path", "M151,51 h112 v46 h-112 Z", "g"], ["path", "M295,51 h112 v46 h-112 Z", "g"]]}],
+    ["Find 8, 17 and 14 on the line.", [{"k": "own", "crop": [-6, -4, 426, 168], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[8, "", "r"], [17, "", "r"], [14, "", "r"]]}]],
+    ["Go from left to right. Which number is first?", [{"k": "own", "crop": [-6, -4, 426, 168], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[8, "", "r"], [14, "", "r"], [17, "", "r"]], "jumps": [[0, 20, "smallest first"]]}]],
+    ["So answer Yes or No. Then write the numbers, smallest first.", [{"k": "own", "crop": [-6, -4, 426, 168], "h": 160}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a number that can go between 17 and 13",
+  "steps": [
+   "The numbers go from greatest to smallest.",
+   "The missing number is less than 17.",
+   "It is also more than 13.",
+   "So it can be 14, 15 or 16. Write one."
+  ],
+  "why": "The numbers go down. The missing number is between 17 and 13.",
+  "say": [
+   "Less than 17.",
+   "More than 13.",
+   "It can be 14, 15 or 16."
+  ],
+  "answer": "It could be 14, 15 or 16.",
+  "pic": {
+   "fp": "mrm4sd",
+   "make": [
+    ["Put down 17 and 13. Leave a gap.", {"k": "own", "crop": [-4, -4, 254, 78], "marks": [["fill", 86, 2, 74, 66, "w"]]}],
+    ["Take these cards. Try 18 in the gap. Is it less than 17?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "cards", "items": ["18", "15", "12"], "now": [0]}]],
+    ["Try the others. The card must be less than 17 and more than 13.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "cards", "items": ["18", "15", "12"], "now": [1, 2], "dim": [0]}]]
+   ],
+   "see": [
+    ["Look at the 3 cards. Greatest is first. Smallest is last.", {"k": "own", "crop": [-4, -4, 254, 78]}],
+    ["Find 17 and 13 on the line.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 1, "pts": [[17, "", "r"], [13, "", "r"]]}]],
+    ["The missing number is between them. Which numbers can go here?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": 1, "pts": [[17, "", "r"], [13, "", "r"]], "shade": [[13, 17, "y"]], "ask": [14, 15, 16]}]],
+    ["So write one number that fits.", {"k": "own", "crop": [-4, -4, 254, 78]}]
+   ]
+  },
+  "note": "14, 15 and 16 are all right. One is enough."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 10 in the middle both times?",
+  "steps": [
+   "Smallest first: 3, 10, 15.",
+   "Greatest first: 15, 10, 3.",
+   "Look at the middle number each time.",
+   "So it is true. 10 is in the middle both times."
+  ],
+  "why": "10 is more than 3 and less than 15, both ways.",
+  "say": [
+   "3, 10, 15.",
+   "15, 10, 3.",
+   "10 is in the middle."
+  ],
+  "answer": "It is true. 3, 10, 15 and 15, 10, 3: 10 is in the middle.",
+  "pic": {
+   "fp": "2y4maf",
+   "make": [
+    ["Build 3, 15 and 10. Match the cards.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 5}], ["cu", [[10, "r"], [5, "y"]], {"per": 5}], ["cu", [[10, "r"]], {"per": 5}], {"gap": 40}]]}]],
+    ["Put the cards in a row. Smallest first. Which is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]],
+    ["Turn the row around: greatest first. Which is in the middle now?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the 3 cards: 3, 15 and 10.", {"k": "own", "crop": [-4, -4, 254, 78]}],
+    ["Find 3, 15 and 10 on the line.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[3, "", "r"], [15, "", "r"], [10, "", "r"]]}]],
+    ["Go right: smallest first. Which one is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[3, "", "r"], [10, "", "r"], [15, "", "r"]], "jumps": [[0, 20, "smallest first"]]}]],
+    ["Go left: greatest first. Which one is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[3, "", "r"], [10, "", "r"], [15, "", "r"]], "jumps": [[20, 0, "greatest first"]]}]],
+    ["So is 10 in the middle both times? Circle True or False.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many tiles in each row, greatest first",
+  "steps": [
+   "Row A: 5, then 4 more. That is 9.",
+   "Row B: 5, 10, 15, then 2 more. That is 17.",
+   "Row C: 5, 10, then 4 more. That is 14.",
+   "9 has no ten. It is the smallest. 7 ones is more than 4 ones.",
+   "So the order is 17, 14, 9."
+  ],
+  "why": "Greatest first means we start with the biggest number.",
+  "say": [
+   "I count in 5s.",
+   "Row B has the most.",
+   "17, 14, 9."
+  ],
+  "answer": "Greatest first: 17, 14, 9.",
+  "pic": {
+   "fp": "syryxk",
+   "make": [
+    ["Make each row with square tiles. Put them in groups of 5.", {"k": "own", "crop": [-6, -6, 790, 158]}],
+    ["Count row B in 5s. Then count on.", {"k": "own", "crop": [-6, -6, 790, 158], "marks": [["path", "M38,52 h194 v38 h-194 Z", "g"], ["path", "M236,52 h194 v38 h-194 Z", "g"], ["path", "M434,52 h194 v38 h-194 Z", "g"], ["t", 209, 71, "5", "k", 22], ["t", 407, 71, "10", "k", 22], ["t", 605, 71, "15", "k", 22]]}],
+    ["Look at how long each row is. Put the rows in order, greatest first.", [{"k": "own", "crop": [-6, -6, 790, 158], "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "greatest first", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at the 3 rows. Row A: say 5, then count on. How many?", {"k": "own", "crop": [-6, -6, 790, 158], "marks": [["path", "M38,2 h194 v38 h-194 Z", "g"], ["t", 209, 21, "5", "k", 22], ["t", 748, 21, "?", "k", 32]]}],
+    ["Row A has 9. Row B: 5, 10, 15, then count on. How many?", {"k": "own", "crop": [-6, -6, 790, 158], "marks": [["path", "M38,52 h194 v38 h-194 Z", "g"], ["path", "M236,52 h194 v38 h-194 Z", "g"], ["path", "M434,52 h194 v38 h-194 Z", "g"], ["t", 209, 71, "5", "k", 22], ["t", 407, 71, "10", "k", 22], ["t", 605, 71, "15", "k", 22], ["t", 748, 21, "9", "k", 32], ["t", 748, 71, "?", "k", 32]]}],
+    ["Row B has 17. Row C: 5, 10, then count on. How many?", {"k": "own", "crop": [-6, -6, 790, 158], "marks": [["path", "M38,102 h194 v38 h-194 Z", "g"], ["path", "M236,102 h194 v38 h-194 Z", "g"], ["t", 209, 121, "5", "k", 22], ["t", 407, 121, "10", "k", 22], ["t", 748, 21, "9", "k", 32], ["t", 748, 71, "17", "k", 32], ["t", 748, 121, "?", "k", 32]]}],
+    ["Row C has 14. Find 9, 17 and 14 on the line.", [{"k": "own", "crop": [-6, -6, 790, 158], "h": 160, "marks": [["t", 748, 21, "9", "k", 32], ["t", 748, 71, "17", "k", 32], ["t", 748, 121, "14", "k", 32]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [17, "", "r"], [14, "", "r"]]}]],
+    ["Greatest first: start at the right. Go left. Which is first?", [{"k": "own", "crop": [-6, -6, 790, 158], "h": 150, "marks": [["t", 748, 21, "9", "k", 32], ["t", 748, 71, "17", "k", 32], ["t", 748, 121, "14", "k", 32]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [14, "", "r"], [17, "", "r"]], "jumps": [[20, 0, "greatest first"]]}]],
+    ["So write the 3 numbers. Greatest first.", [{"k": "own", "crop": [-6, -6, 790, 158], "h": 160, "marks": [["t", 748, 21, "9", "k", 32], ["t", 748, 71, "17", "k", 32], ["t", 748, 121, "14", "k", 32]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many counters can go in the middle",
+  "steps": [
+   "The first frame has 9 counters.",
+   "The last frames have 17 counters.",
+   "The middle number is more than 9.",
+   "It is also less than 17.",
+   "So any number from 10 to 16 is right. For example, 12."
+  ],
+  "why": "The numbers go from smallest to greatest. The middle one is between 9 and 17.",
+  "say": [
+   "More than 9.",
+   "Fewer than 17.",
+   "I can draw 12 counters."
+  ],
+  "answer": "Any number from 10 to 16. For example, 12 counters.",
+  "pic": {
+   "fp": "14g6ooo",
+   "make": [
+    ["Put counters on the first and last frames. Match the card.", {"k": "own", "crop": [-6, -6, 358, 104]}],
+    ["Put counters in the middle. Fill the top frame first.", {"k": "own", "crop": [-6, -6, 358, 104], "marks": [["fill", 129.2, 5.2, 15.6, 15.6, "r"], ["fill", 147.2, 5.2, 15.6, 15.6, "r"], ["fill", 165.2, 5.2, 15.6, 15.6, "r"], ["path", "M126,2 h94 v40 h-94 Z", "g"]]}],
+    ["Do you have more than the first? Do you have fewer than the last?", {"k": "own", "crop": [-6, -6, 358, 104], "marks": [["path", "M-2,-2 h98 v46 h-98 Z", "g"], ["path", "M246,-2 h98 v92 h-98 Z", "g"], ["t", 173, 22, "?", "k", 20], ["t", 173, 70, "?", "k", 20]]}]
+   ],
+   "see": [
+    ["Look at the frames. Count the first one. How many?", {"k": "own", "crop": [-6, -6, 358, 140], "marks": [["path", "M-2,-2 h98 v46 h-98 Z", "g"], ["t", 49, 108, "?", "k", 22], ["t", 173, 108, "", "k", 22], ["t", 297, 108, "", "k", 22]]}],
+    ["The first has 9. Now count the last two frames. A full frame is 10.", {"k": "own", "crop": [-6, -6, 358, 140], "marks": [["path", "M246,-2 h98 v92 h-98 Z", "g"], ["t", 49, 108, "9", "k", 22], ["t", 173, 108, "", "k", 22], ["t", 297, 108, "?", "k", 22]]}],
+    ["There are 17. The middle number is between 9 and 17.", {"k": "own", "crop": [-6, -6, 358, 140], "marks": [["t", 49, 108, "9", "k", 22], ["t", 173, 108, "?", "k", 22], ["t", 297, 108, "17", "k", 22]]}],
+    ["Find 9 and 17 on the line. Which numbers are between them?", [{"k": "own", "crop": [-6, -6, 358, 150], "h": 160, "marks": [["t", 49, 122, "9", "k", 22], ["t", 173, 122, "?", "k", 22], ["t", 297, 122, "17", "k", 22]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [17, "", "r"]], "shade": [[9, 17, "y"]], "hide": [10, 11, 12, 13, 14, 15, 16]}]],
+    ["So draw your counters in the middle. Write how many.", [{"k": "own", "crop": [-6, -6, 358, 104], "h": 170}, {"k": "gk", "p": [["eq", "I drew [?] counters.", 36]]}]]
+   ]
+  },
+  "note": "Many answers. Any number from 10 to 16 is right."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Majid right that 9, 15, 12 is greatest first?",
+  "steps": [
+   "Majid put 9 first.",
+   "9 has no ten. It is the smallest.",
+   "15 and 12 have 1 ten. 5 ones is more than 2 ones.",
+   "So no, Majid is not right. The order is 15, 12, 9."
+  ],
+  "why": "9 has no ten. It must be last, not first.",
+  "say": [
+   "9 has no ten.",
+   "15 is the greatest.",
+   "15, 12, 9."
+  ],
+  "answer": "No. Greatest first is 15, 12, 9.",
+  "pic": {
+   "fp": "1lu4du0",
+   "make": [
+    ["Build 9, 15 and 12. Match the cards.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "gk", "p": [["row", ["cu", [[9, "y"], [1, "e"]], {"per": 5}], ["cu", [[10, "r"], [5, "y"]], {"per": 5}], ["cu", [[10, "r"], [2, "y"]], {"per": 5}], {"gap": 40}]]}]],
+    ["Look at the first card, 9. Does it have a full frame of 10?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130, "marks": [["path", "M2,2 h74 v66 h-74 Z", "g"]]}, {"k": "gk", "p": [["cu", [[9, "y"], [1, "e"]], {"per": 5}]]}]],
+    ["Put the builds in order. Greatest first.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "gk", "p": [["trk", ["?", "?", "?"]], ["t", "greatest first", "k", 26]]}]]
+   ],
+   "see": [
+    ["Look at the cards Majid wrote. Greatest must be first.", {"k": "own", "crop": [-4, -4, 254, 78]}],
+    ["Find 9, 15 and 12 on the line.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [15, "", "r"], [12, "", "r"]]}]],
+    ["Greatest first: start at the right. Go left. Which is first?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [12, "", "r"], [15, "", "r"]], "jumps": [[20, 0, "greatest first"]]}]],
+    ["Now look at the first card Majid wrote. Is it the greatest?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150, "marks": [["path", "M2,2 h74 v66 h-74 Z", "g"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[9, "", "r"], [15, "", "r"], [12, "", "r"]]}]],
+    ["So circle Yes or No. Then write the numbers, greatest first.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 140}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["trk", ["?", "?", "?"]]]}]]
+   ]
+  }
  }
 }

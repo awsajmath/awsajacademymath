@@ -38,6 +38,7 @@
     'car', 'ball', 'balloon', 'star', 'flower', 'beanbag', 'cube', 'counter', 'pencil', 'crayon'].forEach(function (k) { KINDS[k] = k; KINDS[Regen.objNoun(k, 2)] = k; });
   function kindOf(w) { return KINDS[String(w || '').toLowerCase()] || null; }
   function noun(kind, n) { return kind === 'dot' ? (n === 1 ? 'dot' : 'dots') : Regen.objNoun(kind, n); }
+  function thereAre(n) { return 'There ' + (n === 1 ? 'is ' : 'are ') + n; }
   function r1(x) { return Math.round(x * 10) / 10; }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function NUMW(n) { return K.words(n); }
@@ -77,11 +78,11 @@
     7: [[-0.4, -0.5], [0.4, -0.5], [-0.4, 0], [0, 0], [0.4, 0], [-0.4, 0.5], [0.4, 0.5]],
     8: [[-0.5, -0.4], [-0.17, -0.4], [0.17, -0.4], [0.5, -0.4], [-0.5, 0.4], [-0.17, 0.4], [0.17, 0.4], [0.5, 0.4]],
     9: [[-0.45, -0.45], [0, -0.45], [0.45, -0.45], [-0.45, 0], [0, 0], [0.45, 0], [-0.45, 0.45], [0, 0.45], [0.45, 0.45]],
-    10: [[-0.56, -0.42], [-0.28, -0.42], [0, -0.42], [0.28, -0.42], [0.56, -0.42], [-0.56, 0.12], [-0.28, 0.12], [0, 0.12], [0.28, 0.12], [0.56, 0.12]]
+    10: [[-0.6, -0.3], [-0.3, -0.3], [0, -0.3], [0.3, -0.3], [0.6, -0.3], [-0.6, 0.3], [-0.3, 0.3], [0, 0.3], [0.3, 0.3], [0.6, 0.3]]
   };
   function plate(cx, cy, R, n, col, extra, extraCol) {
     var b = '<circle cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + R + '" fill="#fff" stroke="#8a8a8a" stroke-width="3"/><circle cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + r1(R * 0.82) + '" fill="none" stroke="#d0d0d0" stroke-width="2"/>';
-    var all = n + (extra || 0), pts = PLATE_PTS[all], dr = all > 7 ? R * 0.12 : R * 0.14;
+    var all = n + (extra || 0), pts = PLATE_PTS[all], dr = all > 9 ? R * 0.1 : all > 7 ? R * 0.12 : R * 0.14;
     for (var i = 0; i < all; i++) b += dot(cx + pts[i][0] * R * 0.95, cy + pts[i][1] * R * 0.95, dr, i < n ? (col || RED) : (extraCol || BLUE));
     return b;
   }
@@ -112,7 +113,7 @@
     return [{ k: 2, nlo: 1, nhi: 5, gap: 2, simple: 1 }, { k: 2, nlo: 6, nhi: 10, gap: 2, simple: 1 }, { k: 2, nlo: 6, nhi: 10, gap: 1 }, { k: 3, nlo: 6, nhi: 10, gap: 1 }];
   }
   function spPic(counts, P, kind, right, key) {
-    var look = P.look || 'obj', k = counts.length, body = '', x = 0, gap = P.hw === 'plate' || P.hw === 'bowl' ? 50 : 34, top = P.lt ? 38 : (P.hw === 'plate' || P.hw === 'bowl' ? 14 : 4), H = 0, boxes = [];
+    var look = P.look || 'obj', k = counts.length, body = '', x = 0, gap = P.hw === 'plate' || P.hw === 'bowl' ? 50 : 34, top = P.lt ? 44 : (P.hw === 'plate' || P.hw === 'bowl' ? 14 : 4), H = 0, boxes = [];
     var max = Math.max.apply(null, counts);
     counts.forEach(function (n, i) {
       var w, h, g = '';
@@ -147,6 +148,7 @@
   Regen.register('pk_setpick', {
     label: 'Circle the set (more, fewer, how many, zero)', grades: ['PK', 'K'], defaults: {},
     tiers: spTiers,
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'n', 1); },
     pick: function (r, t, P) {
       var which = P.which || 'more', k = t.k || (P.k3 ? 3 : 2);
@@ -206,7 +208,7 @@
         which === 'zero' ? { text: 'Zero means none.', change: 'none', say: 'Find the ' + hw + ' with nothing.' }
           : which === 'n' ? { text: 'Find the ' + hw + ' with ' + n + '.', change: String(n), say: 'Which one has ' + n + '?' }
             : { text: which === 'fewer' ? 'Find the fewest.' : 'Find the most.', change: n + (which === 'fewer' ? ' is the fewest' : ' is the most'), say: k === 2 ? (which === 'fewer' ? Math.min.apply(null, counts) + ' is fewer than ' + Math.max.apply(null, counts) + '.' : Math.max.apply(null, counts) + ' is more than ' + Math.min.apply(null, counts) + '.') : 'Compare all the groups.' },
-        { text: (q === 'color' ? 'Color' : 'Circle') + ' it.', change: 'circle ' + names[v.right], say: (q === 'color' ? 'Color ' : 'Circle ') + names[v.right] + '.' }];
+        { text: (q === 'color' ? 'Color' : 'Circle') + ' it.', change: (q === 'color' ? 'color ' : 'circle ') + names[v.right], say: (q === 'color' ? 'Color ' : 'Circle ') + names[v.right] + '.' }];
       return {
         prompt: prompt, frame: '', picture: spPic(counts, P, kind, v.right, false), ans: [names[v.right]], steps: steps,
         mistake: counts.map(function (c, i) { return i === v.right ? '' : names[i] + ': ' + why[i]; }).filter(Boolean).join('; ') + '.',
@@ -238,10 +240,10 @@
     n: [{ dlo: 1, dhi: 3, simple: 1 }, { dlo: 4, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 10, simple: 1 }],
     n5: [{ dlo: 1, dhi: 1, simple: 1 }, { dlo: 2, dhi: 4, simple: 1 }, { dlo: 5, dhi: 5, simple: 1 }],
     teen: [{ dlo: 11, dhi: 12, simple: 1 }, { dlo: 13, dhi: 15, simple: 1 }, { dlo: 16, dhi: 18, simple: 1 }, { dlo: 19, dhi: 20, simple: 1 }],
-    teen10: [{ dlo: 11, dhi: 11, simple: 1 }, { dlo: 12, dhi: 14, simple: 1 }, { dlo: 15, dhi: 17, simple: 1 }, { dlo: 18, dhi: 19, simple: 1 }],
-    make10: [{ dlo: 1, dhi: 2, simple: 1 }, { dlo: 3, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 9, simple: 1 }],
+    teen10: [{ dlo: 11, dhi: 12, simple: 1 }, { dlo: 13, dhi: 15, simple: 1 }, { dlo: 16, dhi: 17, simple: 1 }, { dlo: 18, dhi: 19, simple: 1 }],
+    make10: [{ dlo: 1, dhi: 2, simple: 1 }, { dlo: 3, dhi: 6, simple: 1 }, { dlo: 7, dhi: 9, simple: 1 }],
     makeN: [{ dlo: 4, dhi: 5, simple: 1 }, { dlo: 6, dhi: 8, simple: 1 }, { dlo: 9, dhi: 10, simple: 1 }],
-    more: [{ dlo: 1, dhi: 3, simple: 1 }, { dlo: 4, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 9, simple: 1 }],
+    more: [{ dlo: 1, dhi: 2, simple: 1 }, { dlo: 3, dhi: 5, simple: 1 }, { dlo: 6, dhi: 7, simple: 1 }, { dlo: 8, dhi: 9, simple: 1 }],
     less: [{ dlo: 2, dhi: 3, simple: 1 }, { dlo: 4, dhi: 6, simple: 1 }, { dlo: 7, dhi: 8, simple: 1 }, { dlo: 9, dhi: 10, simple: 1 }]
   };
   // teen with the box (12 has 1 ten and [] ones.): the number stays 12 to 19, as 20 has 2 tens
@@ -318,7 +320,8 @@
   }
   Regen.register('pk_draw', {
     label: 'Draw it (counters, dots, things)', grades: ['PK', 'K'], defaults: {},
-    tiers: function (P) { var t = DR_TIERS[drKey(P)]; return P.box === 1 && P.ask === 'teen' ? TEEN_BOX : t; },
+    tiers: function (P) { var t = DR_TIERS[drKey(P)]; return (P.box === 1 || P.box === 'is10') && P.ask === 'teen' ? TEEN_BOX : t; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'd', 1); },
     pick: function (r, t, P) {
       var a = P.ask || 'n';
@@ -347,48 +350,48 @@
         if (n === 1) what = what.replace(/s$/, '');
         prompt = 'Draw ' + said + ' ' + what + (h === 'plate' ? ' on the plate' : h === 'frame5' ? ' on the five frame' : h === 'frame10' ? ' on the ten frame' : '') + '.' + (P.top ? ' Fill the top row first.' : '');
         txt = n + ' ' + what + ' drawn' + (h === 'frame10' && n > 5 ? ': 5 on top and ' + (n - 5) + ' below' : '');
-        steps = [{ text: 'Say the number: ' + said + '.', change: String(n), say: 'We need ' + n + '.' }, { text: 'Draw one and count, one at a time.', change: '1, 2, 3 ...', say: 'Count as you draw.' }, { text: 'Stop at ' + n + '.', change: txt, say: 'The last number is ' + n + '.' }];
+        steps = [{ text: 'Say the number: ' + said + '.', change: String(n), say: 'We need ' + n + '.' }, { text: 'Draw one and count, one at a time.', change: (n > 3 ? '1, 2, 3 ... ' + n : [1, 2, 3].slice(0, n).join(', ')), say: 'Count as you draw.' }, { text: 'Stop at ' + n + '.', change: txt, say: 'The last number is ' + n + '.' }];
       } else if (a === 'color') {
         var cw = P.holder === 'frame10' ? '' : ' circles';
         if (n === 1) cw = cw.replace(/s$/, '');
         prompt = 'Color ' + n + cw + '.' + (P.holder === 'frame10' ? ' Fill the top row first.' : '');
         txt = n + ' colored' + (P.holder === 'frame10' ? (n > 5 ? ': the top row and ' + (n - 5) + ' below' : ' in the top row') : ', ' + (v.m - n) + ' left white');
-        steps = [{ text: 'Say the number: ' + n + '.', change: String(n), say: 'We color ' + n + '.' }, { text: 'Color one and count.', change: '1, 2, 3 ...', say: 'Count as you color.' }, { text: 'Stop at ' + n + '.', change: txt, say: 'The rest stay white.' }];
+        steps = [{ text: 'Say the number: ' + n + '.', change: String(n), say: 'We color ' + n + '.' }, { text: 'Color one and count.', change: (n > 3 ? '1, 2, 3 ... ' + n : [1, 2, 3].slice(0, n).join(', ')), say: 'Count as you color.' }, { text: 'Stop at ' + n + '.', change: txt, say: 'The rest stay white.' }];
       } else if (a === 'each') {
         prompt = 'Draw 1 counter for each ' + noun(kind, 1) + '.';
         if (P.box) { frameT = 'I need [] counters.'; ans = [String(n)]; }
-        txt = n + ' counters';
-        steps = [{ text: 'Count the ' + noun(kind, 2) + '.', change: String(n), say: 'Touch and count each one.' }, { text: 'Draw 1 counter for each one.', change: n + ' counters', say: 'One ' + noun(kind, 1) + ', one counter.' }, { text: 'I need ' + n + ' counters.', change: P.box ? String(n) : txt, say: 'The same number: ' + n + '.' }];
+        txt = n + (n === 1 ? ' counter' : ' counters');
+        steps = [{ text: 'Count the ' + noun(kind, 2) + '.', change: String(n), say: 'Touch and count each one.' }, { text: 'Draw 1 counter for each one.', change: txt, say: 'One ' + noun(kind, 1) + ', one counter.' }, { text: 'I need ' + txt + '.', change: P.box ? String(n) : txt, say: 'The same number: ' + n + '.' }];
       } else if (a === 'more') {
         if (P.box) { prompt = 'Draw 1 more counter.'; frameT = '1 more than ' + n + ' is [].'; ans = [String(n + 1)]; }
         else prompt = 'Draw 1 more ' + noun(kind, 1) + '.';
         txt = '1 drawn: now there are ' + (n + 1);
-        steps = [{ text: 'Count: ' + n + '.', change: String(n), say: 'There are ' + n + '.' }, { text: 'Draw 1 more.', change: n + ', ' + (n + 1), say: 'Count on 1: ' + (n + 1) + '.' }, { text: '1 more than ' + n + ' is ' + (n + 1) + '.', change: P.box ? String(n + 1) : txt, say: 'Now there are ' + (n + 1) + '.' }];
+        steps = [{ text: 'Count: ' + n + '.', change: String(n), say: thereAre(n) + '.' }, { text: 'Draw 1 more.', change: n + ', ' + (n + 1), say: 'Count on 1: ' + (n + 1) + '.' }, { text: '1 more than ' + n + ' is ' + (n + 1) + '.', change: P.box ? String(n + 1) : txt, say: 'Now there are ' + (n + 1) + '.' }];
       } else if (a === 'less' || a === 'same') {
         prompt = a === 'less' ? 'Draw 1 less dot than this.' : 'Draw the same number of dots.';
         txt = v.draw + (v.draw === 1 ? ' dot' : ' dots') + ' drawn';
-        steps = [{ text: 'Count the dots on the plate.', change: String(n), say: 'There are ' + n + '.' }, a === 'less' ? { text: '1 less: count back 1.', change: n + ', ' + (n - 1), say: '1 less than ' + n + ' is ' + (n - 1) + '.' } : { text: 'The same number: ' + n + '.', change: String(n), say: 'Draw the same amount.' }, { text: 'Draw ' + v.draw + ' dots.', change: txt, say: 'Check: count again.' }];
+        steps = [{ text: 'Count the dots on the plate.', change: String(n), say: thereAre(n) + '.' }, a === 'less' ? { text: '1 less: count back 1.', change: n + ', ' + (n - 1), say: '1 less than ' + n + ' is ' + (n - 1) + '.' } : { text: 'The same number: ' + n + '.', change: String(n), say: 'Draw the same amount.' }, { text: 'Draw ' + v.draw + (v.draw === 1 ? ' dot.' : ' dots.'), change: txt, say: 'Check: count again.' }];
       } else if (a === 'make10') {
         prompt = P.box ? 'Draw counters to fill the ten frame.' : 'Draw counters to make 10.';
         if (P.box) { frameT = v.given + ' and [] make 10.'; ans = [String(v.draw)]; }
         txt = v.draw + (v.draw === 1 ? ' counter' : ' counters') + ' drawn: the ten frame is full';
-        steps = [{ text: 'Count the counters: ' + v.given + '.', change: String(v.given), say: 'There are ' + v.given + '.' }, { text: 'Count the gaps.', change: String(v.draw), say: 'There are ' + v.draw + ' empty boxes.' }, { text: v.given + ' and ' + v.draw + ' make 10.', change: P.box ? String(v.draw) : txt, say: 'Fill the gaps to make 10.' }];
+        steps = [{ text: 'Count the counters: ' + v.given + '.', change: String(v.given), say: thereAre(v.given) + '.' }, { text: 'Count the gaps.', change: String(v.draw), say: thereAre(v.draw) + (v.draw === 1 ? ' empty box.' : ' empty boxes.') }, { text: v.given + ' and ' + v.draw + ' make 10.', change: P.box ? String(v.draw) : txt, say: 'Fill the gaps to make 10.' }];
       } else if (a === 'makeN') {
         prompt = 'Make ' + n + '. Draw more counters.';
         txt = v.draw + (v.draw === 1 ? ' counter' : ' counters') + ' drawn: ' + v.given + ' and ' + v.draw + ' make ' + n;
-        steps = [{ text: 'Count the counters: ' + v.given + '.', change: String(v.given), say: 'There are ' + v.given + '.' }, { text: 'Count on to ' + n + '.', change: (v.given + 1) + ' ... ' + n, say: 'Draw one and count on.' }, { text: v.given + ' and ' + v.draw + ' make ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
+        steps = [{ text: 'Count the counters: ' + v.given + '.', change: String(v.given), say: thereAre(v.given) + '.' }, { text: 'Count on to ' + n + '.', change: v.draw === 1 ? String(n) : (v.given + 1) + ' ... ' + n, say: 'Draw one and count on.' }, { text: v.given + ' and ' + v.draw + ' make ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
       } else if (a === 'teen10') {
         var pw = P.obj || 'counters', ones = n - 10;
         prompt = P.q === 'make' ? 'Draw ' + ones + ' ' + (ones === 1 ? pw.replace(/s$/, '') : pw) + ' in the empty box. Make ' + n + '.' : 'Draw the counters for ' + n + '.';
         txt = ones + ' ' + (ones === 1 ? pw.replace(/s$/, '') : pw) + ' drawn in the empty ' + (P.q === 'make' ? 'box' : 'frame') + ': 10 and ' + ones + ' is ' + n;
-        steps = [{ text: 'Count the full ' + (P.q === 'make' ? 'box' : 'ten frame') + ': 10.', change: '10', say: 'A full ten is 10.' }, { text: 'Count on from 10 to ' + n + '.', change: '11 ... ' + n, say: 'Draw one and count on.' }, { text: '10 and ' + ones + ' is ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
+        steps = [{ text: 'Count the full ' + (P.q === 'make' ? 'box' : 'ten frame') + ': 10.', change: '10', say: 'A full ten is 10.' }, { text: 'Count on from 10 to ' + n + '.', change: n === 11 ? '11' : '11 ... ' + n, say: 'Draw one and count on.' }, { text: '10 and ' + ones + ' is ' + n + '.', change: txt, say: 'Stop at ' + n + '.' }];
       } else {   // teen
         prompt = 'Draw counters to show ' + n + '.';
         if (P.q === 'fill') prompt = 'Draw ' + n + '. Fill the first ten frame. Draw the ones in the next frame.';
         if (P.box === 'is10') { frameT = n + ' is 10 and [].'; ans = [String(n - 10)]; }
         else if (P.box) { frameT = n + ' has 1 ten and [] ones.'; ans = [String(n - 10)]; }
         txt = '10 in the first frame and ' + (n - 10) + ' in the second';
-        steps = [{ text: 'Fill the first ten frame: 10.', change: '10', say: 'A full ten frame is 10.' }, { text: 'Draw the ones in the next frame.', change: String(n - 10), say: '10 and ' + (n - 10) + ' make ' + n + '.' }, { text: n + ' has 1 ten and ' + (n - 10) + ' ones.', change: P.box ? String(n - 10) : txt, say: 'Count on from 10 to check.' }];
+        steps = [{ text: 'Fill the first ten frame: 10.', change: '10', say: 'A full ten frame is 10.' }, { text: 'Draw the ones in the next frame.', change: String(n - 10), say: '10 and ' + (n - 10) + ' make ' + n + '.' }, { text: n + ' has 1 ten and ' + (n - 10) + (n === 11 ? ' one.' : ' ones.'), change: P.box ? String(n - 10) : txt, say: 'Count on from 10 to check.' }];
       }
       var core = { prompt: prompt, frame: frameT, picture: drPic(v, P, false), ans: ans, steps: steps, mistake: '',
         meta: { keyPicture: drPic(v, P, true), max: v.d, n: n } };
@@ -422,7 +425,7 @@
       var s = 44, cA = Math.max(cols5(a), 2), cB = Math.max(cols5(Math.max(b, 2)), 2), wA = cA * s + 30, wB = cB * s + 30, hh = Math.ceil(Math.max(a, b, 1) / 5) * s + 30;
       body += '<rect x="0" y="0" width="' + wA + '" height="' + hh + '" rx="20" fill="#a0703a" stroke="#6b4421" stroke-width="3"/>' +
         '<g data-part="a">' + grid('frog', a, cA, s, 15, 15) + '</g>';
-      body += '<ellipse cx="' + r1(wA + 30 + wB / 2) + '" cy="' + r1(hh / 2) + '" rx="' + r1(wB / 2 + 10) + '" ry="' + r1(hh / 2 + 6) + '" fill="#9fd3f0" stroke="#2f7fb5" stroke-width="3"/>' +
+      body += '<ellipse cx="' + r1(wA + 30 + wB / 2) + '" cy="' + r1(hh / 2) + '" rx="' + r1(wB / 2 + 10) + '" ry="' + r1(hh / 2 + 2) + '" fill="#9fd3f0" stroke="#2f7fb5" stroke-width="3"/>' +
         '<g data-part="b">' + (bCol ? '<g data-key="1">' : '') + grid('frog', bShown, cB, s, wA + 30 + 15, 15) + (bCol ? '</g>' : '') + '</g>';
       W = wA + 30 + wB + 12; H = hh + 8;
     } else if (sc === 'hoop') {
@@ -452,6 +455,7 @@
   Regen.register('pk_parts', {
     label: 'Parts and whole in a picture', grades: ['PK', 'K'], defaults: {},
     tiers: function () { return PT_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'w', 1); },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 200; tries++) {
@@ -482,7 +486,7 @@
         else prompt = 'The whole is ' + w + '. Draw the ' + thing + ' ' + sc.b + '.';
       }
       var circle = ask !== 'draw' && !frameT;
-      var steps = ask === 'count' ? [{ text: 'Find the ' + thing + ' ' + (P.part === 'a' ? sc.a : sc.b) + '.', change: 'one part', say: 'Look at one part only.' }, { text: 'Touch and count them.', change: String(target), say: 'There are ' + target + '.' }]
+      var steps = ask === 'count' ? [{ text: 'Find the ' + thing + ' ' + (P.part === 'a' ? sc.a : sc.b) + '.', change: 'one part', say: 'Look at one part only.' }, { text: 'Touch and count them.', change: String(target), say: thereAre(target) + '.' }]
         : [{ text: 'The whole is ' + w + '.', change: String(w), say: w + ' in all.' }, { text: 'One part is ' + a + '.', change: String(a), say: a + ' ' + sc.a + '.' }, { text: 'Count on from ' + a + ' to ' + w + '.', change: a + ' and ' + b + ' make ' + w, say: a + ' is a part and ' + b + ' is a part. The whole is ' + w + '.' }];
       var core = { prompt: prompt, frame: frameT, picture: ptPic(v, P, false), ans: [String(target)], steps: steps, mistake: '', meta: { keyPicture: ptPic(v, P, true), w: w, a: a, b: b, max: w } };
       if (ask === 'both') {
@@ -499,7 +503,7 @@
       } else if (circle) {
         var its = [target - 1, target, target + 1].filter(function (x) { return x >= 1; });
         if (its.length < 3) its.push(target + 2);
-        var why = its.map(function (x) { return x === target ? '' : ask === 'count' ? (x < target ? 'missed one' : 'counted one twice') : x === a ? 'the part given, not the missing part' : x < target ? 'counted on too few' : 'counted on too many'; });
+        var why = its.map(function (x) { return x === target ? '' : ask === 'count' ? (x < target ? (target - x > 1 ? 'missed some' : 'missed one') : x - target > 1 ? 'counted too many' : 'counted one twice') : x === a ? 'the part given, not the missing part' : x < target ? 'counted on too few' : 'counted on too many'; });
         if (ask === 'missing' && its.indexOf(w) < 0 && w !== target) { its[its.length - 1] = w; why[why.length - 1] = 'the whole, not the part'; }
         var srt = its.map(function (x, i) { return [x, why[i]]; }).sort(function (p, q) { return p[0] - q[0]; });
         core.choices = { style: 'circle', items: srt.map(function (x) { return String(x[0]); }), right: srt.findIndex(function (x) { return x[0] === target; }), why: srt.map(function (x) { return x[1]; }) };
@@ -518,7 +522,8 @@
   // params.q 'pot': Put 4 in the doubling pot. Circle what comes out.) | draw (Draw the same in the bottom row. Show double 2.
   // / params.q 'more': Make double 3. Draw 3 more. / 'wing': Draw the same spots on the other wing. / 'side': Draw the same
   // dots on the other side. / 'again': Draw the same again. Make double 2.); params.look: frame | bug | domino.
-  var DB_TIERS = [{ hlo: 1, hhi: 1, simple: 1 }, { hlo: 2, hhi: 4, simple: 1 }, { hlo: 5, hhi: 5, simple: 1 }];
+  var DB_TIERS = [{ hlo: 1, hhi: 1, simple: 1 }, { hlo: 2, hhi: 4, simple: 1 }, { hlo: 5, hhi: 5, simple: 1 }],
+    DB_LONG = [{ hlo: 1, hhi: 2, simple: 1 }, { hlo: 3, hhi: 5, simple: 1 }, { hlo: 6, hhi: 9 }];
   function domino(x, y, l, r2, key, arr) {
     var w = 90, h = 90, b = '<rect x="' + x + '" y="' + y + '" width="' + (2 * w) + '" height="' + h + '" rx="12" fill="#fff" stroke="#333" stroke-width="3"/><line x1="' + (x + w) + '" y1="' + (y + 8) + '" x2="' + (x + w) + '" y2="' + (y + h - 8) + '" stroke="#333" stroke-width="3"/>';
     var side = function (n, x0, part) { var pts = spotPts(n, arr), o = ''; for (var i = 0; i < n; i++) o += dot(x0 + w / 2 + pts[i][0] * 34, y + h / 2 + pts[i][1] * 34, 8, '#222'); return '<g data-part="' + part + '">' + o + '</g>'; };
@@ -569,7 +574,8 @@
   Regen.register('pk_double', {
     label: 'Doubles (PK)', grades: ['PK'], defaults: {},
     // round 4: the doubling pot and the ten frame forms go on to double 6 to 9 (two ten frames), so a page of 8 never repeats
-    tiers: function (P) { return P.q === 'potobj' || (P.ask === 'draw' && (P.look || 'frame') === 'frame') ? DB_TIERS.concat([{ hlo: 6, hhi: 9 }]) : DB_TIERS; },
+    tiers: function (P) { return P.q === 'potobj' || (P.ask === 'draw' && (P.look || 'frame') === 'frame') ? DB_LONG : DB_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'h', 1); },
     pick: function (r, t, P) {
       var h = ri(r, t.hlo, t.hhi), v = { h: h };
@@ -630,7 +636,7 @@
       // draw
       prompt = q === 'show' ? 'Show double ' + h + '.' : q === 'showis' ? 'Show double ' + h + '. Double ' + h + ' is ___.' : q === 'more' ? 'Make double ' + h + '. Draw ' + h + ' more.' : q === 'wing' ? 'Draw the same spots on the other wing.' : q === 'side' ? 'Draw the same dots on the other side.' : q === 'again' ? 'Draw the same again. Make double ' + h + '.' : 'Draw the same in the bottom ' + (h > 5 ? 'frame' : 'row') + '. Show double ' + h + '.';
       var txt = h + (h === 1 ? ' drawn' : ' drawn') + ': double ' + h + ' is ' + 2 * h;
-      steps = [{ text: 'Count the first side: ' + h + '.', change: String(h), say: 'There are ' + h + '.' }, { text: 'Draw the same: ' + h + ' more.', change: h + ' and ' + h, say: 'A double is the same again.' }, { text: 'Count all.', change: txt, say: 'Double ' + h + ' is ' + 2 * h + '.' }];
+      steps = [{ text: 'Count the first side: ' + h + '.', change: String(h), say: thereAre(h) + '.' }, { text: 'Draw the same: ' + h + ' more.', change: h + ' and ' + h, say: 'A double is the same again.' }, { text: 'Count all.', change: txt, say: 'Double ' + h + ' is ' + 2 * h + '.' }];
       if (q === 'showis') {   // round 4: draw it, then write the double in the box
         steps[2] = { text: 'Count all. Write it.', change: String(2 * h), say: 'Double ' + h + ' is ' + 2 * h + '.' };
         return { prompt: 'Show double ' + h + '.', frame: 'Double ' + h + ' is [].', picture: dbPic(h, h, P, false, v.arr), ans: [String(2 * h)], steps: steps, mistake: h + ' = only one side, not the double.',
@@ -660,6 +666,7 @@
   Regen.register('pk_pairs', {
     label: 'Pairs: odd or even (PK)', grades: ['PK', 'K'], defaults: {},
     tiers: function (P) { return P.ask === 'alone' ? [{ plo: 3, phi: 3, simple: 1 }, { plo: 5, phi: 9, simple: 1 }, { plo: 11, phi: 13, simple: 1 }] : PR_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'p', 1); },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 100; tries++) {
@@ -685,7 +692,7 @@
       pic = wrap(pp2.body);
       if (ask === 'alone') {
         var name = 'the ' + noun(kind, 1) + ' on its own';
-        steps = [{ text: 'Make pairs: 2 by 2.', change: (n - 1) / 2 + ' pairs', say: 'Each one finds a partner.' }, { text: 'Find the one left over.', change: '1 left over', say: n + ' is odd.' }, { text: 'Circle it.', change: 'circle ' + name, say: 'Circle the ' + noun(kind, 1) + ' with no partner.' }];
+        steps = [{ text: 'Make pairs: 2 by 2.', change: (n - 1) / 2 + (n === 3 ? ' pair' : ' pairs'), say: 'Each one finds a partner.' }, { text: 'Find the one left over.', change: '1 left over', say: n + ' is odd.' }, { text: 'Circle it.', change: 'circle ' + name, say: 'Circle the ' + noun(kind, 1) + ' with no partner.' }];
         return { prompt: 'Circle the ' + noun(kind, 1) + ' with no partner.', frame: '', picture: pic, ans: [name], steps: steps, mistake: 'Circling one that has a partner.',
           choices: { style: 'picture', items: [name, art(noun(kind, 1)) + ' in a pair'], right: 0, why: ['', 'it has a partner'] }, meta: { keyPicture: wrap(pairPic(n, kind, true, true, false, v.low).body), max: n } };
       }
@@ -697,12 +704,12 @@
       }
       if ((P.q || '') === 'npairs') {   // round 4: 6 apples. Make pairs. | [] pairs. [] left over.
         var np = Math.floor(n / 2), lf = n % 2;
-        steps = [{ text: 'Count: ' + n + '.', change: String(n), say: 'There are ' + n + '.' }, { text: 'Make pairs: 2 by 2.', change: np + ' pairs', say: 'Each one finds a partner.' }, { text: lf ? '1 is left over.' : 'None is left over.', change: np + ', ' + lf, say: n + ' is ' + (odd ? 'odd' : 'even') + '.' }];
+        steps = [{ text: 'Count: ' + n + '.', change: String(n), say: thereAre(n) + '.' }, { text: 'Make pairs: 2 by 2.', change: np + (np === 1 ? ' pair' : ' pairs'), say: 'Each one finds a partner.' }, { text: lf ? '1 is left over.' : 'None is left over.', change: np + ', ' + lf, say: n + ' is ' + (odd ? 'odd' : 'even') + '.' }];
         return { prompt: n + ' ' + many + '. Make pairs.', frame: '[] pairs. [] left over.', picture: pic, ans: [String(np), String(lf)], join: ', ', steps: steps, mistake: 'Counting each pair as 1 thing, or forgetting the one left over.', meta: { max: n } };
       }
       var q = P.q || 'find', prompt = q === 'noe' ? n + ' ' + many + '. Make pairs. Odd or even? Circle it.' : q === 'noe2' ? n + ' ' + many + '. Odd or even? Circle it.' : q === 'pairs' ? 'Make pairs. Odd or even? Circle it.' : q === 'circle' ? 'Make pairs. Circle odd or even.' : 'Count the ' + many + '. Find: odd or even. Circle it.';
       var word = odd ? 'odd' : 'even';
-      steps = [{ text: 'Count: ' + n + '.', change: String(n), say: 'There are ' + n + '.' }, { text: 'Make pairs.', change: Math.floor(n / 2) + ' pairs' + (odd ? ', 1 left over' : ''), say: odd ? 'One is left over.' : 'Everyone has a partner.' }, { text: n + ' is ' + word + '. Circle it.', change: 'circle ' + word, say: n + ' is ' + word + '.' }];
+      steps = [{ text: 'Count: ' + n + '.', change: String(n), say: thereAre(n) + '.' }, { text: 'Make pairs.', change: Math.floor(n / 2) + (n < 4 ? ' pair' : ' pairs') + (odd ? ', 1 left over' : ''), say: odd ? 'One is left over.' : 'Everyone has a partner.' }, { text: n + ' is ' + word + '. Circle it.', change: 'circle ' + word, say: n + ' is ' + word + '.' }];
       return { prompt: prompt, frame: '', picture: pic, ans: [word], steps: steps, mistake: '',
         choices: { style: 'circle', items: ['odd', 'even'], right: odd ? 0 : 1, why: odd ? ['', 'one is left over'] : ['everyone has a partner', ''] }, meta: { max: n } };
     }
@@ -742,7 +749,7 @@
         { text: ok ? 'Every ' + a1 + ' has ' + art(b1) + '.' : left + ' ' + noun(v.ka, left) + ' ' + (left === 1 ? 'has' : 'have') + ' no ' + b1 + '.', change: ok ? (left ? left + ' ' + noun(v.kb, left) + ' left over' : 'the same') : left + ' with no ' + b1, say: v.spread ? 'Spread out does not mean more.' : 'Look for one with no line.' },
         { text: 'Circle ' + ans + '.', change: 'circle ' + ans, say: ans + '.' }];
       return { prompt: prompt, story: story, frame: '', picture: mtPic(v.na, v.nb, v.ka, v.kb, v.spread), ans: [ans], steps: steps, mistake: '',
-        choices: { style: 'circle', items: ['Yes', 'No'], right: ok ? 0 : 1, why: ok ? ['', 'each ' + a1 + ' has ' + art(b1)] : ['1 ' + a1 + ' has no ' + b1, ''] }, meta: { max: Math.max(v.na, v.nb) } };
+        choices: { style: 'circle', items: ['Yes', 'No'], right: ok ? 0 : 1, why: ok ? ['', 'each ' + a1 + ' has ' + art(b1)] : [left + ' ' + noun(v.ka, left) + (left === 1 ? ' has no ' : ' have no ') + b1, ''] }, meta: { max: Math.max(v.na, v.nb) } };
     }
   });
 
@@ -755,6 +762,7 @@
   Regen.register('pk_words', {
     label: 'Circle the word: fewer, more, less than, greater than', grades: ['K', 'G1'], defaults: {},
     tiers: function (P) { return P.grade === 'G1' ? WD_TIERS : WD_TIERS.slice(0, 3); },
+    ownTier: true,
     defaultTier: function (P, list) { return tierOfD(list, P.d, 'x', P.grade === 'G1' ? 2 : 1); },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 100; tries++) {
@@ -782,9 +790,9 @@
       var its = P.eq ? ['less than', 'greater than', 'equal to'] : ['less than', 'greater than'];
       if (!P.eq && x === y) y = x + 1;
       var w2 = x < y ? 'less than' : x > y ? 'greater than' : 'equal to';
-      prompt = P.lead || 'Circle the words that fit.';
+      prompt = P.lead ? P.lead.replace(/^Count\. /, '') : 'Circle the words that fit.';   // no picture: nothing to count
       ch = { style: 'circle', items: its, right: its.indexOf(w2), why: its.map(function (w) { return w === w2 ? '' : x + ' is not ' + w + ' ' + y; }), pre: x + ' is', post: y + '.' };
-      steps = [{ text: 'Compare ' + x + ' and ' + y + '.', change: x + ' and ' + y, say: x > 10 || y > 10 ? 'Compare the tens, then the ones.' : 'Count both. Which is more?' }, { text: x + ' is ' + w2 + ' ' + y + '.', change: 'circle ' + w2, say: 'Circle ' + w2 + '.' }];
+      steps = [{ text: 'Compare ' + x + ' and ' + y + '.', change: x + ' and ' + y, say: x > 10 || y > 10 ? 'Compare the tens, then the ones.' : 'Which number is more?' }, { text: x + ' is ' + w2 + ' ' + y + '.', change: 'circle ' + w2, say: 'Circle ' + w2 + '.' }];
       return { prompt: prompt, frame: '', picture: '', ans: [w2], steps: steps, mistake: '', choices: ch, meta: { max: Math.max(x, y) } };
     }
   });
@@ -874,7 +882,7 @@
       var steps = parts.map(function (n, i) { return { text: (P.q === 'draw' ? 'Draw ' : 'Color ') + n + ' ' + cols[i] + '.', change: n + ' ' + cols[i], say: 'Count ' + n + ' as you ' + (P.q === 'draw' ? 'draw' : 'color') + '.' }; });
       steps.push({ text: 'Count them all.', change: txt, say: each.join(' and ') + ' make ' + w + '.' });
       return { prompt: prompt, frame: '', picture: coPic(v, P, false), ans: [], steps: steps,
-        mistake: 'Coloring one too many in a color: count each color again.',
+        mistake: (P.q === 'draw' ? 'Drawing' : 'Coloring') + ' one too many in a color: count each color again.',
         meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: coPic(v, P, true), max: w, n: w } };
     }
   });
@@ -951,8 +959,8 @@
   // "Draw towers to show 1 is less than 3." / "Draw towers to show 4 is greater than 3." / "Draw a picture to show 2 is equal
   // to 2." (params.rel lt | gt | eq). The picture: 2 empty places with the numbers under them; the key draws the 2 towers.
   // params.d: the lesson's bigger number.
-  var TW_TIERS = { ne: [{ dlo: 2, dhi: 2, simple: 1 }, { dlo: 3, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }],
-    eq: [{ dlo: 1, dhi: 1, simple: 1 }, { dlo: 2, dhi: 4, simple: 1 }, { dlo: 5, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }] };
+  var TW_TIERS = { ne: [{ dlo: 2, dhi: 3, simple: 1 }, { dlo: 4, dhi: 5, simple: 1 }, { dlo: 6, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }],
+    eq: [{ dlo: 1, dhi: 2, simple: 1 }, { dlo: 3, dhi: 5, simple: 1 }, { dlo: 6, dhi: 7, simple: 1 }, { dlo: 8, dhi: 10, simple: 1 }] };
   function twPic(a, b, key) {
     var s = 34, gap = 120, base = 10 * s + 10, W = 2 * s + gap + 80, body = '';
     [a, b].forEach(function (n, i) {
@@ -980,7 +988,7 @@
       var prompt = (P.rel === 'eq' ? 'Draw a picture to show ' : 'Draw towers to show ') + a + ' ' + rel + ' ' + b + '.';
       var steps = [{ text: 'Draw a tower of ' + cubes(a) + '.', change: cubes(a), say: 'Count as you draw.' }, { text: 'Draw a tower of ' + cubes(b) + '.', change: cubes(b), say: 'Count as you draw.' },
         { text: 'Compare the towers.', change: txt, say: a + ' ' + rel + ' ' + b + '.' }];
-      return { prompt: prompt, frame: a + ' ' + b, picture: twPic(a, b, false), ans: [], steps: steps, mistake: 'Drawing the towers the same height: count the cubes in each tower.',
+      return { prompt: prompt, frame: '', picture: twPic(a, b, false), ans: [], steps: steps, mistake: a === b ? 'Drawing one tower taller: the numbers are the same, so the towers are the same height.' : 'Drawing the towers the same height: count the cubes in each tower.',
         meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: twPic(a, b, true), max: Math.max(a, b) } };
     }
   });

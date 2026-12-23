@@ -58,7 +58,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Subtract. Use the columns.", svg=S(57315, 22104), a="35,211"),
-        dict(stars=1, prompt="Subtract. Is there an exchange?", svg=S(46832, 19024), a="27,808"),
+        dict(stars=1, prompt="Subtract. Is there an exchange?", svg=S(46832, 19024), a="27,808. Yes: exchange in the ones and in the thousands."),
         cq("Subtract.", "34,520 − 679 =", "33,841", stars=1),
         dict(stars=2, prompt="Subtract. Use the columns.", svg=S(245630, 128415), a="117,215"),
         dict(stars=2, prompt="Circle all the differences that are less than 20,000.",

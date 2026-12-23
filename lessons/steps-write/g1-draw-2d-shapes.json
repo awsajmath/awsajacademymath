@@ -31,7 +31,23 @@
    "can be drawn twice.",
    "I circle Yes."
   ],
-  "answer": "Yes, you can draw 2 rectangles that are the same."
+  "answer": "Yes, you can draw 2 rectangles that are the same.",
+  "note": "Any rectangle drawn two times is correct. 3 by 2 is only one example.",
+  "pic": {
+   "fp": "ed4n0l",
+   "make": [
+    ["Make a rectangle on a dot board with a rubber band.", {"k": "own", "marks": [["path", "M42 42L162 42L162 132L42 132Z", "b"], ["dot", 42, 42, "r"], ["dot", 162, 42, "r"], ["dot", 162, 132, "r"], ["dot", 42, 132, "r"]]}],
+    ["Count the spaces on each side: 4 long and 3 short.", {"k": "own", "marks": [["path", "M42 42L162 42L162 132L42 132Z", "b"], ["dot", 42, 42, "r"], ["dot", 162, 42, "r"], ["dot", 162, 132, "r"], ["dot", 42, 132, "r"], ["t", 102, 26, "4", "b", 22], ["t", 178, 87, "3", "b", 22]]}],
+    ["Make a second rectangle. Use the same numbers. Is it the same?", {"k": "own", "marks": [["path", "M42 42L162 42L162 132L42 132Z", "b"], ["dot", 42, 42, "r"], ["dot", 162, 42, "r"], ["dot", 162, 132, "r"], ["dot", 42, 132, "r"], ["t", 102, 26, "4", "b", 22], ["t", 178, 87, "3", "b", 22], ["dot", 192, 42, "g"], ["dot", 312, 42, "g"], ["dot", 312, 132, "g"], ["dot", 192, 132, "g"]]}]
+   ],
+   "see": [
+    ["Look at the dots. Is there room for 2 rectangles?", {"k": "own"}],
+    ["Draw a rectangle. This one is 3 spaces long and 2 spaces down.", {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22]]}],
+    ["Start again. Draw a side of 3 spaces.", {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["t", 237, 56, "3", "g", 22]]}],
+    ["Turn. Draw a side of 2 spaces.", {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["line", 282, 72, 282, 132, "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]]}],
+    ["So finish it. Are the 2 rectangles the same? Circle Yes or No.", [{"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["line", 282, 72, 282, 132, "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how to draw a rectangle, and its sides and vertices.",
@@ -150,28 +166,42 @@
  "wedo-2": {
   "goal": "We find: a shape with 4 vertices that is not a square or a rectangle.",
   "steps": [
-   "4 vertices means 4 sides.",
-   "Use a ruler. Start each line at a vertex.",
-   "Draw a kite: 2 short sides and 2 long sides.",
-   "Check: 4 sides, 4 vertices. Not a square or a rectangle.",
+   "Draw 4 dots for the 4 vertices.",
+   "Use a ruler. Join the vertices, one by one.",
+   "Make 2 short sides and 2 long sides. This is a kite.",
    "So Khadija's shape can be a kite. It has 4 sides."
   ],
-  "why": "4 vertices means 4 sides, and a kite has 4 sides but is not a square or a rectangle.",
+  "why": "A kite has 4 vertices and 4 sides, but it is not a square or a rectangle.",
   "say": [
-   "4 vertices",
-   "means 4 sides.",
+   "I draw 4 vertices.",
    "It has 4 sides.",
    "It is not a square."
   ],
-  "answer": "For example, a kite: it has 4 sides."
+  "answer": "For example, a kite. It has 4 sides.",
+  "pic": {
+   "fp": "1aixy1y",
+   "make": [
+    ["Put 4 counters on the dots. Do not make a box shape.", {"k": "own", "marks": [["dot", 72, 42, "r"], ["dot", 192, 72, "r"], ["dot", 222, 162, "r"], ["dot", 42, 162, "r"]]}],
+    ["Put a straw from one counter to the next counter.", {"k": "own", "marks": [["line", 72, 42, 192, 72, "b"], ["dot", 72, 42, "r"], ["dot", 192, 72, "r"], ["dot", 222, 162, "r"], ["dot", 42, 162, "r"]]}],
+    ["Put 1 more straw. Keep going, back to the first counter. Count the straws.", {"k": "own", "marks": [["line", 72, 42, 192, 72, "b"], ["line", 192, 72, 222, 162, "b"], ["dot", 72, 42, "r"], ["dot", 192, 72, "r"], ["dot", 222, 162, "r"], ["dot", 42, 162, "r"]]}]
+   ],
+   "see": [
+    ["Look at the dots. We draw Khadija's shape here.", {"k": "own"}],
+    ["Khadija's shape is not a square. It is not a rectangle.", {"k": "own", "marks": [["path", "M42 42L132 42L132 132L42 132Z", "n"], ["path", "M162 72L282 72L282 132L162 132Z", "n"], ["t", 87, 147, "square", "n", 18], ["t", 222, 147, "rectangle", "n", 18], ["x", 48, 48, 78, 78], ["x", 168, 78, 108, 48]]}],
+    ["Draw 4 dots for the 4 vertices.", {"k": "own", "marks": [["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]}],
+    ["Join the vertices with straight lines. Start each line at a vertex.", {"k": "own", "marks": [["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]}],
+    ["So join all the vertices. Then count the sides. Write the number.", [{"k": "own", "marks": [["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["line", 132, 192, 72, 72, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]], "h": 290}, {"k": "eq", "rows": ["? sides"], "size": 26}]]
+   ]
+  },
+  "note": "Many shapes are correct: any shape with 4 straight sides that is not a square or a rectangle."
  },
  "wedo-3": {
   "goal": "We decide: can Mo's shape be a triangle?",
   "steps": [
-   "Count the sides you can see: 4.",
+   "A triangle has just 3 sides.",
+   "Go along each side you can see. Count them.",
    "More sides may be under the paint.",
-   "A triangle has only 3 sides.",
-   "So circle No. I can see 4 sides."
+   "So I can see 4 sides. That is more than 3. Circle No."
   ],
   "why": "We can already see 4 sides, and a triangle has only 3.",
   "say": [
@@ -179,7 +209,21 @@
    "I can see 4 sides.",
    "I circle No."
   ],
-  "answer": "No, it cannot be a triangle: I can see 4 sides (it could be a pentagon)."
+  "answer": "No, it cannot be a triangle. I can see 4 sides.",
+  "pic": {
+   "fp": "1863zsb",
+   "make": [
+    ["Make a triangle with 3 straws. Count the sides.", {"k": "own", "marks": [["path", "M1060 180L1264 180L1162 30Z", "n"], ["t", 1096, 96, "1", "b", 26], ["t", 1228, 96, "2", "b", 26], ["t", 1162, 197, "3", "b", 26]], "crop": [1000, 14, 324, 200]}],
+    ["Hide 1 corner with paper. Can you see more than 3 sides?", {"k": "own", "marks": [["path", "M1060 180L1264 180L1162 30Z", "n"], ["fill", 1115, 14, 94, 66, "w"], ["path", "M1116 15L1208 15L1208 79L1116 79Z", "g"], ["t", 1162, 48, "paper", "g", 22]], "crop": [1000, 14, 324, 200]}],
+    ["Now go along each side of Mo's shape with a finger. Count.", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at Mo's shape. The green paint hides a part.", {"k": "own", "marks": [["ring", 80, 20, 104, 104]]}],
+    ["Count each side you can see.", {"k": "own", "marks": [["t", 26, 147, "1", "b", 26], ["t", 58, 66, "2", "b", 26], ["t", 184, 152, "?", "o", 24], ["t", 102, 176, "?", "o", 24]]}],
+    ["A triangle has 3 sides. Compare it with Mo's shape.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["sh", "triangle", {"n": 1, "z": 150}]]}]],
+    ["So can it be a triangle? Circle Yes or No. Write the sides you see.", [{"k": "own", "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "I can see [?] sides.", 28]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how to draw a square, and its sides and vertices.",
@@ -201,21 +245,33 @@
  "youdo-1": {
   "goal": "We find: how to draw the rectangle, and its sides and vertices.",
   "steps": [
-   "Start on a dot.",
-   "Draw a long side: 6 squares.",
+   "Start where 2 lines meet. Draw a long side: 6 squares.",
    "Turn. Draw a short side: 2 squares.",
-   "Draw 6 squares, then 2 squares. Join to the start.",
-   "Count the vertices: 4.",
+   "Turn. Draw 6 squares, then 2 squares. Join to the start.",
+   "Count the sides. Count the vertices.",
    "So the rectangle has 4 sides and 4 vertices."
   ],
-  "why": "2 long sides of 6 squares and 2 short sides of 2 squares make a rectangle with 4 vertices.",
+  "why": "A rectangle has 2 long sides and 2 short sides.",
   "say": [
-   "A rectangle has",
-   "2 long sides",
-   "and 2 short sides.",
+   "2 long sides and 2 short sides.",
    "It has 4 sides and 4 vertices."
   ],
-  "answer": "A 6 by 2 rectangle has 4 sides and 4 vertices."
+  "answer": "The rectangle is 6 squares by 2 squares. It has 4 sides and 4 vertices.",
+  "pic": {
+   "fp": "bsrg7c",
+   "make": [
+    ["Put 6 cubes in a row. This is a long side.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"]]}],
+    ["Put 1 cube under the last cube. The short side is 2 cubes.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"], ["fill", 192, 102, 30, 30, "g"], ["path", "M192 102H222V132H192Z", "g"]]}],
+    ["Fill the row below. Go round the outside with a finger. Count the sides.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"], ["fill", 192, 102, 30, 30, "g"], ["fill", 162, 102, 30, 30, "g"], ["path", "M192 102H222V132H192Z", "g"], ["path", "M162 102H192V132H162Z", "g"]]}]
+   ],
+   "see": [
+    ["Look at the squares. Pick a place to start.", {"k": "own", "marks": [["dot", 42, 72, "r"]]}],
+    ["Draw a long side. Count 6 squares along.", {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["t", 132, 56, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"]]}],
+    ["Turn. Draw a short side. Count 2 squares down.", {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"]]}],
+    ["Turn. Draw 6 squares back.", {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["t", 132, 150, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]]}],
+    ["So draw the last short side. Count the sides and the vertices.", [{"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]], "h": 280}, {"k": "eq", "rows": ["? sides and ? vertices"], "size": 26}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: how to draw a tall, thin triangle, and its sides and vertices.",

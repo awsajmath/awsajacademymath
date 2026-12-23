@@ -285,103 +285,9 @@
   "pic": {
    "fp": "12u4zac",
    "see": [
-    [
-     "Write one digit in each box. Start at the right: O ones, T tens, H hundreds.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "",
-       "",
-       "",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "3",
-        "4",
-        "6",
-        "0",
-        "8",
-        "2",
-        "1"
-       ]
-      ],
-      "hc": [
-       4,
-       5,
-       6
-      ]
-     }
-    ],
-    [
-     "Keep going left: Th thousands, TTh ten thousands, HTh hundred thousands.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "HTh",
-       "TTh",
-       "Th",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "3",
-        "4",
-        "6",
-        "0",
-        "8",
-        "2",
-        "1"
-       ]
-      ],
-      "hc": [
-       1,
-       2,
-       3
-      ]
-     }
-    ],
-    [
-     "So write the letter for the next column. The 3 is there.",
-     {
-      "k": "tab",
-      "head": [
-       "?",
-       "HTh",
-       "TTh",
-       "Th",
-       "H",
-       "T",
-       "O"
-      ],
-      "rows": [
-       [
-        "3",
-        "4",
-        "6",
-        "0",
-        "8",
-        "2",
-        "1"
-       ]
-      ],
-      "hc": [
-       0
-      ],
-      "ring": [
-       [
-        0,
-        0
-       ]
-      ]
-     }
-    ]
+    ["Write one digit in each box. Start at the right: O ones, T tens, H hundreds.", {"k": "tab", "head": ["", "", "", "", "H", "T", "O"], "rows": [["3", "4", "6", "0", "8", "2", "1"]], "hc": [4, 5, 6]}],
+    ["Keep going left: Th thousands, TTh ten thousands, HTh hundred thousands.", {"k": "tab", "head": ["", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["3", "4", "6", "0", "8", "2", "1"]], "hc": [1, 2, 3]}],
+    ["So write the letter for the next column. The 3 is there.", {"k": "tab", "head": ["?", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["3", "4", "6", "0", "8", "2", "1"]], "hc": [0], "ring": [[0, 0]]}]
    ]
   }
  },
@@ -403,175 +309,15 @@
   "pic": {
    "fp": "n1pk54",
    "make": [
-    [
-     "Make 834,501 with counters.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "HTh": 8,
-        "TTh": 3,
-        "Th": 4,
-        "H": 5,
-        "O": 1
-       }
-      ]
-     }
-    ],
-    [
-     "299,999 is almost 300,000. Take away 3 hundred thousands.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "HTh": 8,
-        "TTh": 3,
-        "Th": 4,
-        "H": 5,
-        "O": 1
-       }
-      ],
-      "gone": {
-       "HTh": 3
-      }
-     }
-    ],
-    [
-     "You took away 1 too many. Put 1 one back. Read the number.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "HTh": 5,
-        "TTh": 3,
-        "Th": 4,
-        "H": 5,
-        "O": 2
-       }
-      ],
-      "add": {
-       "O": 1
-      }
-     }
-    ]
+    ["Make 834,501 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 8, "TTh": 3, "Th": 4, "H": 5, "O": 1}]}],
+    ["299,999 is almost 300,000. Take away 3 hundred thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 8, "TTh": 3, "Th": 4, "H": 5, "O": 1}], "gone": {"HTh": 3}}],
+    ["You took away 1 too many. Put 1 one back. Read the number.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 3, "Th": 4, "H": 5, "O": 2}], "add": {"O": 1}}]
    ],
    "see": [
-    [
-     "Look at 299,999 on a number line. It is 1 less than 300,000.",
-     {
-      "k": "line",
-      "lo": 299998,
-      "hi": 300001,
-      "step": 1,
-      "pts": [
-       [
-        299999,
-        ""
-       ]
-      ],
-      "jumps": [
-       [
-        299999,
-        300000,
-        "1"
-       ]
-      ]
-     }
-    ],
-    [
-     "Start at 834,501. Jump back 300,000. You land on 534,501.",
-     {
-      "k": "open",
-      "stops": [
-       "534,501",
-       "",
-       "834,501"
-      ],
-      "at": [
-       0,
-       3.2,
-       10
-      ],
-      "jumps": [
-       [
-        2,
-        0,
-        "− 300,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "That jump was 1 too long. Jump forward 1.",
-     {
-      "k": "open",
-      "stops": [
-       "534,501",
-       "?",
-       "834,501"
-      ],
-      "at": [
-       0,
-       3.2,
-       10
-      ],
-      "jumps": [
-       [
-        2,
-        0,
-        "− 300,000"
-       ],
-       [
-        0,
-        1,
-        "+ 1",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the number 1 more than 534,501. Circle it.",
-     [
-      {
-       "k": "open",
-       "stops": [
-        "534,501",
-        "?",
-        "834,501"
-       ],
-       "at": [
-        0,
-        3.2,
-        10
-       ],
-       "jumps": [
-        [
-         2,
-         0,
-         "− 300,000"
-        ],
-        [
-         0,
-         1,
-         "+ 1",
-         "b"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 534,502",
-        "b) 534,500",
-        "c) 535,502"
-       ]
-      }
-     ]
-    ]
+    ["Look at 299,999 on a number line. It is 1 less than 300,000.", {"k": "line", "lo": 299998, "hi": 300001, "step": 1, "pts": [[299999, ""]], "jumps": [[299999, 300000, "1"]]}],
+    ["Start at 834,501. Jump back 300,000. You land on 534,501.", {"k": "open", "stops": ["534,501", "", "834,501"], "at": [0, 3.2, 10], "jumps": [[2, 0, "− 300,000"]]}],
+    ["That jump was 1 too long. Jump forward 1.", {"k": "open", "stops": ["534,501", "?", "834,501"], "at": [0, 3.2, 10], "jumps": [[2, 0, "− 300,000"], [0, 1, "+ 1", "b"]]}],
+    ["So write the number 1 more than 534,501. Circle it.", [{"k": "open", "stops": ["534,501", "?", "834,501"], "at": [0, 3.2, 10], "jumps": [[2, 0, "− 300,000"], [0, 1, "+ 1", "b"]]}, {"k": "cards", "items": ["a) 534,502", "b) 534,500", "c) 535,502"]}]]
    ]
   },
   "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is."
@@ -592,223 +338,17 @@
   "pic": {
    "fp": "1jzwcmd",
    "make": [
-    [
-     "Make 12,450 and 9,875 with counters. This is the money the school gets.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 1,
-        "Th": 2,
-        "H": 4,
-        "T": 5
-       },
-       {
-        "Th": 9,
-        "H": 8,
-        "T": 7,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Push them together. Exchange 10 for 1 each time you can. The school has 22,325.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 2,
-        "Th": 2,
-        "H": 3,
-        "T": 2,
-        "O": 5
-       }
-      ]
-     }
-    ],
-    [
-     "We must take away 5 thousands. There are only 2. Exchange 1 ten thousand for 10 thousands.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 1,
-        "Th": 12,
-        "H": 3,
-        "T": 2,
-        "O": 5
-       }
-      ],
-      "add": {
-       "Th": 10
-      }
-     }
-    ],
-    [
-     "Take away 15,000: 1 ten thousand and 5 thousands. Count what is left.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 1,
-        "Th": 12,
-        "H": 3,
-        "T": 2,
-        "O": 5
-       }
-      ],
-      "gone": {
-       "TTh": 1,
-       "Th": 5
-      }
-     }
-    ]
+    ["Make 12,450 and 9,875 with counters. This is the money the school gets.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 2, "H": 4, "T": 5}, {"Th": 9, "H": 8, "T": 7, "O": 5}]}],
+    ["Push them together. Exchange 10 for 1 each time you can. The school has 22,325.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 2, "H": 3, "T": 2, "O": 5}]}],
+    ["We must take away 5 thousands. There are only 2. Exchange 1 ten thousand for 10 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 12, "H": 3, "T": 2, "O": 5}], "add": {"Th": 10}}],
+    ["Take away 15,000: 1 ten thousand and 5 thousands. Count what is left.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 12, "H": 3, "T": 2, "O": 5}], "gone": {"TTh": 1, "Th": 5}}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 12,450, QR 9,875 and QR 15,000.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 12,450",
-       "QR 9,875",
-       "QR 15,000"
-      ],
-      "q": "How much is left?"
-     }
-    ],
-    [
-     "The school gets money 2 times. Draw the 2 parts in one bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          12450,
-          "12,450"
-         ],
-         [
-          9875,
-          "9,875",
-          "g"
-         ]
-        ],
-        "top": "all the money"
-       }
-      ]
-     }
-    ],
-    [
-     "Add the 2 parts: 12,450 + 9,875 = 22,325.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          12450,
-          "12,450"
-         ],
-         [
-          9875,
-          "9,875",
-          "g"
-         ]
-        ],
-        "top": "QR 22,325"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw the QR 15,000 it spends under the bar. The other part is what is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          12450,
-          "12,450"
-         ],
-         [
-          9875,
-          "9,875",
-          "g"
-         ]
-        ],
-        "top": "QR 22,325"
-       },
-       {
-        "parts": [
-         [
-          15000,
-          "15,000 spent",
-          "n"
-         ],
-         [
-          7325,
-          "?",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So take 15,000 away from 22,325. Write how much is left.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           12450,
-           "12,450"
-          ],
-          [
-           9875,
-           "9,875",
-           "g"
-          ]
-         ],
-         "top": "QR 22,325"
-        },
-        {
-         "parts": [
-          [
-           15000,
-           "15,000 spent",
-           "n"
-          ],
-          [
-           7325,
-           "?",
-           "y"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "col",
-       "op": "−",
-       "rows": [
-        "22,325",
-        "15,000"
-       ],
-       "ans": "?"
-      }
-     ]
-    ]
+    ["Read the story two times. Circle QR 12,450, QR 9,875 and QR 15,000.", {"k": "story", "nums": ["QR 12,450", "QR 9,875", "QR 15,000"], "q": "How much is left?"}],
+    ["The school gets money 2 times. Draw the 2 parts in one bar.", {"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "all the money"}]}],
+    ["Add the 2 parts: 12,450 + 9,875 = 22,325.", {"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "QR 22,325"}]}],
+    ["Draw the QR 15,000 it spends under the bar. The other part is what is left.", {"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "QR 22,325"}, {"parts": [[15000, "15,000 spent", "n"], [7325, "?", "y"]]}]}],
+    ["So take 15,000 away from 22,325. Write how much is left.", [{"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "QR 22,325"}, {"parts": [[15000, "15,000 spent", "n"], [7325, "?", "y"]]}]}, {"k": "col", "op": "−", "rows": ["22,325", "15,000"], "ans": "?"}]]
    ]
   }
  },
@@ -831,170 +371,16 @@
   "pic": {
    "fp": "1vwu0d7",
    "make": [
-    [
-     "Make a floor number line. Stand at 38,621. Which ten thousand is nearest?",
-     {
-      "k": "line",
-      "lo": 30000,
-      "hi": 50000,
-      "step": 1000,
-      "lab": 5000,
-      "pts": [
-       [
-        38621,
-        "38,621"
-       ]
-      ],
-      "jumps": [
-       [
-        38621,
-        40000
-       ]
-      ]
-     }
-    ],
-    [
-     "Now stand at 41,507. Which ten thousand is nearest?",
-     {
-      "k": "line",
-      "lo": 30000,
-      "hi": 50000,
-      "step": 1000,
-      "lab": 5000,
-      "pts": [
-       [
-        41507,
-        "41,507"
-       ]
-      ],
-      "jumps": [
-       [
-        41507,
-        40000
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 40,000 and 40,000 with counters. Count all the ten thousands. Is it near 70,128?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 4
-       },
-       {
-        "TTh": 4
-       }
-      ]
-     }
-    ]
+    ["Make a floor number line. Stand at 38,621. Which ten thousand is nearest?", {"k": "line", "lo": 30000, "hi": 50000, "step": 1000, "lab": 5000, "pts": [[38621, "38,621"]], "jumps": [[38621, 40000]]}],
+    ["Now stand at 41,507. Which ten thousand is nearest?", {"k": "line", "lo": 30000, "hi": 50000, "step": 1000, "lab": 5000, "pts": [[41507, "41,507"]], "jumps": [[41507, 40000]]}],
+    ["Make 40,000 and 40,000 with counters. Count all the ten thousands. Is it near 70,128?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4}, {"TTh": 4}]}]
    ],
    "see": [
-    [
-     "Round both numbers to the nearest 10,000. The estimate is 40,000 + 40,000 = 80,000.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          40000,
-          "40,000"
-         ],
-         [
-          40000,
-          "40,000",
-          "g"
-         ]
-        ],
-        "top": "estimate: 80,000"
-       }
-      ]
-     }
-    ],
-    [
-     "Mark the estimate and Ali's 70,128. Are they close?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100000,
-      "step": 10000,
-      "lab": 20000,
-      "pts": [
-       [
-        70128,
-        "Ali",
-        "r"
-       ],
-       [
-        80000,
-        "estimate",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Add in columns. Hundreds: 6 + 5 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "38,621",
-       "41,507"
-      ],
-      "heads": true,
-      "ans": "__,128",
-      "carry": {
-       "3": "1"
-      },
-      "hi": [
-       2
-      ]
-     }
-    ],
-    [
-     "Thousands: 8 + 1 + 1 = 10. Write 0. Exchange 10 thousands for 1 ten thousand.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "38,621",
-       "41,507"
-      ],
-      "heads": true,
-      "ans": "_0,128",
-      "carry": {
-       "3": "1",
-       "4": "1"
-      },
-      "hi": [
-       3
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Then add the ten thousands. Do not forget the exchanged 1.",
-     {
-      "k": "col",
-      "op": "+",
-      "rows": [
-       "38,621",
-       "41,507"
-      ],
-      "heads": true,
-      "ans": "?0,128",
-      "carry": {
-       "3": "1",
-       "4": "1"
-      },
-      "hi": [
-       4
-      ]
-     }
-    ]
+    ["Round both numbers to the nearest 10,000. The estimate is 40,000 + 40,000 = 80,000.", {"k": "bar", "rows": [{"parts": [[40000, "40,000"], [40000, "40,000", "g"]], "top": "estimate: 80,000"}]}],
+    ["Mark the estimate and Ali's 70,128. Are they close?", {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": 20000, "pts": [[70128, "Ali", "r"], [80000, "estimate", "g"]]}],
+    ["Add in columns. Hundreds: 6 + 5 = 11. Write 1. Exchange 10 hundreds for 1 thousand.", {"k": "col", "op": "+", "rows": ["38,621", "41,507"], "heads": true, "ans": "__,128", "carry": {"3": "1"}, "hi": [2]}],
+    ["Thousands: 8 + 1 + 1 = 10. Write 0. Exchange 10 thousands for 1 ten thousand.", {"k": "col", "op": "+", "rows": ["38,621", "41,507"], "heads": true, "ans": "_0,128", "carry": {"3": "1", "4": "1"}, "hi": [3]}],
+    ["So circle True or False. Then add the ten thousands. Do not forget the exchanged 1.", {"k": "col", "op": "+", "rows": ["38,621", "41,507"], "heads": true, "ans": "?0,128", "carry": {"3": "1", "4": "1"}, "hi": [4]}]
    ]
   }
  },
@@ -1016,174 +402,117 @@
   "pic": {
    "fp": "8qslc9",
    "make": [
-    [
-     "Make 72,000 with counters.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 7,
-        "Th": 2
-       }
-      ]
-     }
-    ],
-    [
-     "9,999 is almost 10,000. Add 1 ten thousand. Now it is 82,000.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 8,
-        "Th": 2
-       }
-      ],
-      "add": {
-       "TTh": 1
-      }
-     }
-    ],
-    [
-     "You added 1 too many. Stand at 82,000 on a floor number line. Step back 1.",
-     {
-      "k": "line",
-      "lo": 81997,
-      "hi": 82001,
-      "step": 1,
-      "ask": [
-       81999
-      ],
-      "jumps": [
-       [
-        82000,
-        81999,
-        "− 1"
-       ]
-      ],
-      "pts": [
-       [
-        82000
-       ]
-      ]
-     }
-    ]
+    ["Make 72,000 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 2}]}],
+    ["9,999 is almost 10,000. Add 1 ten thousand. Now it is 82,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 2}], "add": {"TTh": 1}}],
+    ["You added 1 too many. Stand at 82,000 on a floor number line. Step back 1.", {"k": "line", "lo": 81997, "hi": 82001, "step": 1, "ask": [81999], "jumps": [[82000, 81999, "− 1"]], "pts": [[82000]]}]
    ],
    "see": [
-    [
-     "Look at 9,999 on a number line. It is 1 less than 10,000.",
-     {
-      "k": "line",
-      "lo": 9997,
-      "hi": 10001,
-      "step": 1,
-      "pts": [
-       [
-        9999,
-        ""
-       ]
-      ],
-      "jumps": [
-       [
-        9999,
-        10000,
-        "1"
-       ]
-      ]
-     }
-    ],
-    [
-     "Start at 72,000. Jump forward 10,000. You land on 82,000.",
-     {
-      "k": "open",
-      "stops": [
-       "72,000",
-       "",
-       "82,000"
-      ],
-      "at": [
-       0,
-       7.3,
-       10
-      ],
-      "jumps": [
-       [
-        0,
-        2,
-        "+ 10,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "That jump was 1 too long. Jump back 1.",
-     {
-      "k": "open",
-      "stops": [
-       "72,000",
-       "?",
-       "82,000"
-      ],
-      "at": [
-       0,
-       7.3,
-       10
-      ],
-      "jumps": [
-       [
-        0,
-        2,
-        "+ 10,000"
-       ],
-       [
-        2,
-        1,
-        "− 1",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the number 1 less than 82,000.",
-     [
-      {
-       "k": "open",
-       "stops": [
-        "72,000",
-        "?",
-        "82,000"
-       ],
-       "at": [
-        0,
-        7.3,
-        10
-       ],
-       "jumps": [
-        [
-         0,
-         2,
-         "+ 10,000"
-        ],
-        [
-         2,
-         1,
-         "− 1",
-         "b"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "72,000 + 9,999 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Look at 9,999 on a number line. It is 1 less than 10,000.", {"k": "line", "lo": 9997, "hi": 10001, "step": 1, "pts": [[9999, ""]], "jumps": [[9999, 10000, "1"]]}],
+    ["Start at 72,000. Jump forward 10,000. You land on 82,000.", {"k": "open", "stops": ["72,000", "", "82,000"], "at": [0, 7.3, 10], "jumps": [[0, 2, "+ 10,000"]]}],
+    ["That jump was 1 too long. Jump back 1.", {"k": "open", "stops": ["72,000", "?", "82,000"], "at": [0, 7.3, 10], "jumps": [[0, 2, "+ 10,000"], [2, 1, "− 1", "b"]]}],
+    ["So write the number 1 less than 82,000.", [{"k": "open", "stops": ["72,000", "?", "82,000"], "at": [0, 7.3, 10], "jumps": [[0, 2, "+ 10,000"], [2, 1, "− 1", "b"]]}, {"k": "eq", "rows": ["72,000 + 9,999 = ?"]}]]
    ]
   },
   "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is."
+ },
+ "ido-0": {
+  "goal": "We find: 40,367 + 23,412.",
+  "steps": [
+   "Line up the columns. Start with the ones.",
+   "Ones: 7 + 2 = 9. Tens: 6 + 1 = 7.",
+   "Hundreds: 3 + 4 = 7. Thousands: 0 + 3 = 3.",
+   "So the ten thousands are 4 + 2 = 6. The answer is 63,779."
+  ],
+  "why": "Digits in the same column have the same value. No column has 10 or more. We do not exchange.",
+  "say": [
+   "Ones under ones.",
+   "Add each column.",
+   "The sum is 63,779."
+  ],
+  "answer": "40,367 + 23,412 = 63,779.",
+  "pic": {
+   "fp": "cbimt7",
+   "make": [
+    ["Build 40,367 with counters. Leave the thousands empty: 0.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "H": 3, "T": 6, "O": 7}]}],
+    ["Build 23,412 under it. Put ones under ones and tens under tens.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "H": 3, "T": 6, "O": 7}, {"TTh": 2, "Th": 3, "H": 4, "T": 1, "O": 2}]}],
+    ["Push the 2 groups together in each column. Start with the ones. Count each column.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "H": 3, "T": 6, "O": 7}, {"TTh": 2, "Th": 3, "H": 4, "T": 1, "O": 2}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the chart. Ones are under ones. Tens are under tens.", {"k": "own", "marks": [["arrow", 434, 122, 434, 142, "r"], ["arrow", 354, 122, 354, 142, "r"], ["arrow", 274, 122, 274, 142, "r"], ["arrow", 194, 122, 194, 142, "r"], ["arrow", 114, 122, 114, 142, "r"]]}],
+    ["Start with the ones. Add 7 and 2. Is it 10 or more?", {"k": "own", "marks": [["ring", 395, 70, 78, 126], ["t", 434, 236, "?", "r", 34]]}],
+    ["Go left. Add the tens: 6 and 1. Add the hundreds: 3 and 4.", {"k": "own", "marks": [["ring", 315, 70, 78, 126], ["ring", 235, 70, 78, 126], ["t", 434, 236, "?", "r", 34], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34]]}],
+    ["Add the thousands: 0 and 3. Add the ten thousands: 4 and 2.", {"k": "own", "marks": [["ring", 155, 70, 78, 126], ["ring", 75, 70, 78, 126], ["t", 114, 236, "?", "r", 34], ["t", 194, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 354, 236, "?", "r", 34], ["t", 434, 236, "?", "r", 34]]}],
+    ["So write one digit under each column. Then read the number.", {"k": "own", "marks": [["t", 114, 236, "?", "r", 34], ["t", 194, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 354, 236, "?", "r", 34], ["t", 434, 236, "?", "r", 34]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 34,608 + 29,087.",
+  "steps": [
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 8 + 1 = 9. Hundreds: 6 + 0 = 6.",
+   "Thousands: 4 + 9 = 13. Write 3. Exchange 10 thousands for 1 ten thousand.",
+   "Now add the ten thousands.",
+   "So 3 + 2 + 1 = 6. The answer is 63,695. It is near 64,000."
+  ],
+  "why": "One column can hold only 9. 10 ones make 1 ten, and 10 thousands make 1 ten thousand.",
+  "say": [
+   "15 ones is 1 ten, 5 ones.",
+   "Exchange 10 for 1.",
+   "The sum is 63,695."
+  ],
+  "answer": "34,608 + 29,087 = 63,695.",
+  "pic": {
+   "fp": "b7jes1",
+   "make": [
+    ["Build 34,608 with counters. Build 29,087 under it.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 4, "H": 6, "O": 8}, {"TTh": 2, "Th": 9, "T": 8, "O": 7}]}],
+    ["Push the counters together in each column. Count the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 13, "H": 6, "T": 8, "O": 15}], "hl": ["O"]}],
+    ["There are 15 ones. That is more than 9.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 13, "H": 6, "T": 8, "O": 15}], "hl": ["O"]}],
+    ["Exchange 10 ones for 1 ten. Put the new ten in the tens. 5 ones stay.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 13, "H": 6, "T": 9, "O": 5}], "add": {"T": 1}}],
+    ["Count the thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 13, "H": 6, "T": 9, "O": 5}], "hl": ["Th"]}],
+    ["There are 13. What will you exchange now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 13, "H": 6, "T": 9, "O": 5}], "hl": ["Th"]}]
+   ],
+   "see": [
+    ["Look at the 2 numbers. They are near 35,000 and 29,000. About how many in all?", [{"k": "own", "h": 170, "marks": [["path", "M76,70 H472 V130 H76 Z", "o"], ["path", "M76,134 H472 V194 H76 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[35000, "35,000"], [29000, "29,000", "g"]], "top": "?"}]}]],
+    ["35,000 + 29,000 = 64,000. The answer is near 64,000.", [{"k": "own", "h": 170, "marks": [["path", "M76,70 H472 V130 H76 Z", "o"], ["path", "M76,134 H472 V194 H76 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[35000, "35,000"], [29000, "29,000", "g"]], "top": "about 64,000"}]}]],
+    ["Ones: 8 + 7 = ?", {"k": "own", "marks": [["ring", 395, 70, 78, 126]]}],
+    ["8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 in the tens.", {"k": "own", "marks": [["ring", 395, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24]]}],
+    ["Tens: 0 + 8 and the small 1. Then add the hundreds: 6 + 0.", {"k": "own", "marks": [["ring", 315, 70, 78, 126], ["ring", 235, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34]]}],
+    ["Thousands: 4 + 9 = ?", {"k": "own", "marks": [["ring", 155, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34]]}],
+    ["4 + 9 = 13. Write 3. Exchange 10 thousands for 1 ten thousand.", {"k": "own", "marks": [["ring", 155, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 194, 236, "3", "b", 34], ["t", 139, 97, "1", "r", 24]]}],
+    ["So add the ten thousands: 3 + 2 and the small 1. Write the answer. Compare it with 64,000.", {"k": "own", "marks": [["ring", 75, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 194, 236, "3", "b", 34], ["t", 139, 97, "1", "r", 24], ["t", 114, 236, "?", "r", 34]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: did Rashid line up the numbers in the right columns?",
+  "steps": [
+   "Rashid put the 4 under the hundred thousands. The 4 of 421 is 4 hundreds.",
+   "Line up ones under ones.",
+   "Ones: 1 + 1 = 2. Tens: 2 + 2 = 4. Hundreds: 3 + 4 = 7.",
+   "So circle False. 438,321 + 421 = 438,742."
+  ],
+  "why": "421 has only hundreds, tens and ones. We line up from the ones, not from the left.",
+  "say": [
+   "Start with ones under ones.",
+   "The 4 is 4 hundreds.",
+   "The sum is 438,742."
+  ],
+  "answer": "False. Put ones under ones: 438,321 + 421 = 438,742.",
+  "pic": {
+   "fp": "1qmdzqn",
+   "make": [
+    ["Build 438,321 with counters on a place value chart.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 3, "Th": 8, "H": 3, "T": 2, "O": 1}]}],
+    ["Build 421 under it: 4 hundreds, 2 tens, 1 one. Look at the columns you use.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 3, "Th": 8, "H": 3, "T": 2, "O": 1}, {"H": 4, "T": 2, "O": 1}]}],
+    ["Push the 2 groups together in the last 3 columns. Count each column.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 3, "Th": 8, "H": 3, "T": 2, "O": 1}, {"H": 4, "T": 2, "O": 1}], "hl": ["H", "T", "O"]}]
+   ],
+   "see": [
+    ["Look at Rashid's chart. The 4 of 421 is under the hundred thousands.", {"k": "own", "marks": [["ring", 78, 71, 72, 122]]}],
+    ["In Rashid's chart, 421 has no digits in H, T and O. Is its last digit in the ones?", {"k": "own", "marks": [["ring", 238, 135, 72, 58], ["ring", 478, 135, 72, 58]]}],
+    ["421 is 4 hundreds, 2 tens and 1 one. Start with ones under ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421"], "hl": ["H", "T", "O"]}],
+    ["Add the ones, the tens and the hundreds. The other digits stay the same.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421", "438,???"], "hl": ["H", "T", "O"]}],
+    ["So circle True or False. Then write the correct sum.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421", "438,???"]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

@@ -123,7 +123,24 @@
    "24, 32, 40.",
    "48, 56, 64."
   ],
-  "answer": "The missing numbers are 32, 40, 48, 56, 64."
+  "answer": "The missing numbers are 32, 40, 48, 56, 64.",
+  "pic": {
+   "fp": "zh5ia",
+   "make": [
+    ["Put 8 cubes in a cup. Fill 3 cups. Count in 8s: 8, 16, 24.", {"k": "grp", "n": 3, "each": 8, "as": "cube", "names": ["8", "16", "24"]}],
+    ["Fill 1 more cup with 8 cubes. How many cubes are there now?", {"k": "grp", "n": 4, "each": 8, "as": "cube", "names": ["8", "16", "24", "?"]}],
+    ["Check: 2 cups have 16 cubes. 4 cups have double 16.", [{"k": "grp", "n": 4, "each": 8, "as": "cube", "names": ["8", "16", "24", "?"], "ring": [0, 1]}, {"k": "eq", "rows": ["16 + 16 = ?"]}]],
+    ["Fill 1 more cup each time. Say the new number each time.", {"k": "grp", "n": 6, "each": 8, "as": "cube", "names": ["8", "16", "24", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Read the track: 0, 8, 16, 24. The other boxes are empty.", {"k": "own"}],
+    ["Look from 0 to 8. How many more is it?", {"k": "own", "marks": [["path", "M34,2 Q64.0,-50 94,2", "g"], ["path", "M83.0,-7 L94,2 L96.0,-11", "g"], ["t", 64.0, -37, "+ ?", "g", 20]], "crop": [-4, -54, 556, 122]}],
+    ["It is 8 more. Each number is 8 more than the number before.", {"k": "own", "marks": [["path", "M34,2 Q64.0,-50 94,2", "g"], ["path", "M83.0,-7 L94,2 L96.0,-11", "g"], ["t", 64.0, -37, "+8", "g", 20], ["path", "M94,2 Q124.0,-50 154,2", "g"], ["path", "M143.0,-7 L154,2 L156.0,-11", "g"], ["t", 124.0, -37, "+8", "g", 20], ["path", "M154,2 Q184.0,-50 214,2", "g"], ["path", "M203.0,-7 L214,2 L216.0,-11", "g"], ["t", 184.0, -37, "+8", "g", 20]], "crop": [-4, -54, 556, 122]}],
+    ["Now 24 + 8. First add 10. 24 + 10 = ?", [{"k": "own", "marks": [["path", "M214,2 Q244.0,-50 274,2", "g"], ["path", "M263.0,-7 L274,2 L276.0,-11", "g"], ["t", 244.0, -37, "+8", "g", 20], ["t", 274, 31, "?", "r", 26]], "crop": [-4, -54, 556, 122]}, {"k": "line", "lo": 20, "hi": 36, "step": 1, "jumps": [[24, 34, "+10"]], "lab": [24], "ask": [34]}]],
+    ["24 + 10 = 34. 10 is 2 too many. Go back 2.", [{"k": "own", "marks": [["path", "M214,2 Q244.0,-50 274,2", "g"], ["path", "M263.0,-7 L274,2 L276.0,-11", "g"], ["t", 244.0, -37, "+8", "g", 20], ["t", 274, 31, "?", "r", 26]], "crop": [-4, -54, 556, 122]}, {"k": "line", "lo": 20, "hi": 36, "step": 1, "jumps": [[24, 34, "+10"], [34, 32, "−2", "b"]], "lab": [24, 34]}]],
+    ["So do this for each empty box: add 10, then go back 2. Write the numbers.", {"k": "own", "marks": [["path", "M214,2 Q244.0,-50 274,2", "g"], ["path", "M263.0,-7 L274,2 L276.0,-11", "g"], ["t", 244.0, -37, "+8", "g", 20], ["path", "M274,2 Q304.0,-50 334,2", "g"], ["path", "M323.0,-7 L334,2 L336.0,-11", "g"], ["t", 304.0, -37, "+8", "g", 20], ["path", "M334,2 Q364.0,-50 394,2", "g"], ["path", "M383.0,-7 L394,2 L396.0,-11", "g"], ["t", 364.0, -37, "+8", "g", 20], ["path", "M394,2 Q424.0,-50 454,2", "g"], ["path", "M443.0,-7 L454,2 L456.0,-11", "g"], ["t", 424.0, -37, "+8", "g", 20], ["path", "M454,2 Q484.0,-50 514,2", "g"], ["path", "M503.0,-7 L514,2 L516.0,-11", "g"], ["t", 484.0, -37, "+8", "g", 20], ["t", 274, 31, "?", "r", 26], ["t", 334, 31, "?", "r", 26], ["t", 394, 31, "?", "r", 26], ["t", 454, 31, "?", "r", 26], ["t", 514, 31, "?", "r", 26]], "crop": [-4, -54, 556, 122]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 2 × facts and 2 ÷ facts for 3 rows of 8.",
@@ -244,7 +261,23 @@
    "8 less each time.",
    "72, 64, 56, 48."
   ],
-  "answer": "The missing numbers are 72, 64, 56, 48."
+  "answer": "The missing numbers are 72, 64, 56, 48.",
+  "pic": {
+   "fp": "1a341wx",
+   "make": [
+    ["Build 80 with 8 rods. We need to take away 8 ones.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}],
+    ["Exchange 1 rod for 10 cubes. It is still 80: 7 rods and 10 cubes.", {"k": "gk", "p": [["b10", 0, 7, 10, {"lab": "80"}]]}],
+    ["Take 1 cube away. Then take 7 more cubes away. What number is left?", [{"k": "gk", "p": [["b10", 0, 7, 10, {"x": [0, 0, 1]}]]}, {"k": "eq", "rows": ["80 − 8 = ?"]}]]
+   ],
+   "see": [
+    ["Read the track: 96, 88, 80. The numbers get smaller. Some boxes are empty.", {"k": "own"}],
+    ["Look from 96 to 88. How many less is it?", {"k": "own", "marks": [["path", "M34,2 Q64.0,-50 94,2", "g"], ["path", "M83.0,-7 L94,2 L96.0,-11", "g"], ["t", 64.0, -37, "− ?", "g", 20]], "crop": [-4, -54, 436, 122]}],
+    ["It is 8 less. From 88 to 80 is 8 less too.", {"k": "own", "marks": [["path", "M34,2 Q64.0,-50 94,2", "g"], ["path", "M83.0,-7 L94,2 L96.0,-11", "g"], ["t", 64.0, -37, "−8", "g", 20], ["path", "M94,2 Q124.0,-50 154,2", "g"], ["path", "M143.0,-7 L154,2 L156.0,-11", "g"], ["t", 124.0, -37, "−8", "g", 20]], "crop": [-4, -54, 436, 122]}],
+    ["Now 80 − 8. First take away 10. 80 − 10 = ?", [{"k": "own", "marks": [["path", "M154,2 Q184.0,-50 214,2", "g"], ["path", "M203.0,-7 L214,2 L216.0,-11", "g"], ["t", 184.0, -37, "−8", "g", 20], ["t", 214, 31, "?", "r", 26]], "crop": [-4, -54, 436, 122]}, {"k": "line", "lo": 66, "hi": 82, "step": 1, "jumps": [[80, 70, "−10"]], "lab": [80], "ask": [70]}]],
+    ["80 − 10 = 70. We took away 2 too many. Go on 2.", [{"k": "own", "marks": [["path", "M154,2 Q184.0,-50 214,2", "g"], ["path", "M203.0,-7 L214,2 L216.0,-11", "g"], ["t", 184.0, -37, "−8", "g", 20], ["t", 214, 31, "?", "r", 26]], "crop": [-4, -54, 436, 122]}, {"k": "line", "lo": 66, "hi": 82, "step": 1, "jumps": [[80, 70, "−10"], [70, 72, "+2", "b"]], "lab": [70, 80]}]],
+    ["So do this for each empty box: 10 back, then 2 on. Write the numbers.", {"k": "own", "marks": [["path", "M154,2 Q184.0,-50 214,2", "g"], ["path", "M203.0,-7 L214,2 L216.0,-11", "g"], ["t", 184.0, -37, "−8", "g", 20], ["path", "M214,2 Q244.0,-50 274,2", "g"], ["path", "M263.0,-7 L274,2 L276.0,-11", "g"], ["t", 244.0, -37, "−8", "g", 20], ["path", "M274,2 Q304.0,-50 334,2", "g"], ["path", "M323.0,-7 L334,2 L336.0,-11", "g"], ["t", 304.0, -37, "−8", "g", 20], ["path", "M334,2 Q364.0,-50 394,2", "g"], ["path", "M383.0,-7 L394,2 L396.0,-11", "g"], ["t", 364.0, -37, "−8", "g", 20], ["t", 214, 31, "?", "r", 26], ["t", 274, 31, "?", "r", 26], ["t", 334, 31, "?", "r", 26], ["t", 394, 31, "?", "r", 26]], "crop": [-4, -54, 436, 122]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 4 × 8 = ? and 8 × 8 = ?",

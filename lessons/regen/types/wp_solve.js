@@ -4,7 +4,7 @@
 // unknown and unit): it finds the frame whose template matches the text, reads the two numbers into the template's
 // places, and works the unknown out with its own formulas. It never reads p.values or p.meta for the answer, and it does
 // not guess the operation from key words.
-// Frame checks: 12 frames per schema per grade (5 easy, 5 medium, 2 hard), and 6 in each edge tier (wp_style.json edges:
+// Frame checks: at least 12 frames per schema per grade (5 easy, 5 medium, 2 hard; more where each unknown needs its own), and 6 in each edge tier (wp_style.json edges:
 // K within 3 and 5, Grade 2 Equal groups below, Grade 6 above Grade 5); the text has exactly the two known numbers;
 // the question names the unit; sentences of 8 words or fewer; US spelling, no em dashes, no banned words; a Qatar or
 // school setting; "riyals" in stories and never "QR"; names from wp_style.json (a boy and a girl); every draw of every
@@ -130,7 +130,10 @@ function extra(H, R) {
     ok(new Set(bank.frames.map((f) => f.id)).size === bank.frames.length, 'wp ' + type + ': frame ids are all different');
     for (const g of S.grades) {
       const L = bank.frames.filter((f) => f.grade === g && !f.edge), n = (b) => L.filter((f) => f.band === b).length;
-      ok(L.length === 12 && n(0) === 5 && n(1) === 5 && n(2) === 2, 'wp ' + type + ' ' + g + ': 12 frames, 5 easy, 5 medium, 2 hard');
+      ok(n(0) >= 5 && n(1) >= 5 && n(2) >= 2, 'wp ' + type + ' ' + g + ': at least 12 frames, 5 easy, 5 medium, 2 hard');
+      // Easier and Harder keep the lesson's own unknown (audit, Dec 22): a sharing story never climbs down to a × story
+      if (type === 'wp_equalgroups' || type === 'wp_timesmany') [0, 1, 2].forEach((b) => { const us = new Set(L.filter((f) => f.band === b).map((f) => f.unknown));
+        ok((type === 'wp_equalgroups' ? (g === 'G1' ? [] : ['share', 'groups']) : ['one', 'times']).every((u) => us.has(u)), 'wp ' + type + ' ' + g + ' band ' + b + ': a story for each division unknown'); });
       ok(new Set(L.map((f) => f.text)).size === L.length, 'wp ' + type + ' ' + g + ': stories are all different');
     }
     // the edge tiers: 6 frames each, one band, in the edge's grade; a Practice page of 6 uses 6 different frames
@@ -157,6 +160,7 @@ function extra(H, R) {
       ok(!/\{[^ABa-z]\}/.test(fr.text), w + ': only {A} and {B} for names');
       const sent = sentences(fr.text), q = sent[sent.length - 1];
       ok(/\?$/.test(q) && q.includes(fr.unit) && !/\{[a-z]\}/.test(q), w + ': the question names the unit and has no number');
+      ok(!/\{A\} (\w+) \{a\}[^.]*\. \{B\} \1 \{b\} more\./.test(fr.text), w + ': "B has 2 more" can mean 2 more than A: say "B has 2."');
       ok(sent.every((s) => words(s) <= STYLE.max_words), w + ': sentences of ' + STYLE.max_words + ' words or fewer');
       ok(!UK.test(fr.text + ' ' + (fr.vocab || '')) && !BANNED.test(fr.text + ' ' + (fr.vocab || '')) && !/\bTA\b/.test(fr.text), w + ': US spelling, no em dashes, no banned words');
       ok(!/\bQR\b/.test(fr.text) && !/dirham/i.test(fr.text), w + ': money in stories is riyals (QR only beside prices)');
@@ -187,7 +191,7 @@ function extra(H, R) {
     for (const d of def.demo || []) ok(!!R.build(type, d.params, d.values).answer, 'wp ' + type + ': demo ' + d.label);
   }
   const edgeCells = Object.values(STYLE.edges).reduce((a, E) => a + E.schemas.length, 0);
-  ok(frames === 276 + edgeCells * STYLE.edge_frames, 'wp: ' + (276 + edgeCells * STYLE.edge_frames) + ' frames in all (23 grade-schema cells x 12, ' + edgeCells + ' edge tiers x ' + STYLE.edge_frames + ')');
+  ok(frames === 293 + edgeCells * STYLE.edge_frames, 'wp: ' + (293 + edgeCells * STYLE.edge_frames) + ' frames in all (23 grade-schema cells x 12, 17 more for the division unknowns, ' + edgeCells + ' edge tiers x ' + STYLE.edge_frames + ')');
   // the browser copy is in sync with the JSON files
   const bb = require(path.join(DIR, 'build_wp_banks.js'));
   const js = fs.existsSync(path.join(DIR, 'wp_banks.js')) ? fs.readFileSync(path.join(DIR, 'wp_banks.js'), 'utf8') : '';

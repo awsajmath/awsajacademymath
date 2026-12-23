@@ -20,11 +20,14 @@ const CASES = Object.entries(DATA).flatMap(([s, l]) => l.filter(f => f.new).map(
       const plan = d.demo({ start: JSON.stringify(S), loaded: cfg }, { text: 'words the tool can not read', ans: [987654], ex: null });
       if (!plan) return null;
       const x = document.createElement('div');
-      return { says: plan.steps.map(s => { x.innerHTML = s.say.replace(/<br\s*\/?>/g, ' ; '); return x.textContent; }), pics: plan.pics.map(f => f(440) + f(700)).join('') };
+      return { says: plan.steps.map(s => { x.innerHTML = s.say.replace(/<br\s*\/?>/g, ' ; '); return x.textContent; }), pics: plan.pics.map(f => f(440) + f(700)).join(''), eq: (x.innerHTML = plan.eq(true), x.textContent) };
     }, cfg);
     ok(r, `${name}: has steps`); if (!r) continue;
-    ok(r.says.length >= 2 && r.says.length <= 9, `${name}: 2 to 9 steps`);
+    ok(r.says.length >= 2 && r.says.length <= (cfg.pct ? 10 : 9), `${name}: 2 to 9 steps`);   // two easy percents take one more
     ok(!/NaN|undefined|Infinity/.test(r.pics + r.says.join()), `${name}: no NaN`);
+    // a percent is never money (it said "QR 50% of QR 500"), and never a number to work with ("500 ÷ 50 = 10")
+    ok(!/QR\s*\d+(?:\.\d+)?\s*%/.test(r.pics + r.eq + r.says.join()), `${name}: no QR on a percent`);
+    if (cfg.pct) ok(r.says.some(s => s.includes(`${Math.abs(cfg.pct[1])}%`)) && !new RegExp(`÷ ${cfg.pct[0]}(?!\\d)`).test(r.says[0]), `${name}: finds the two easy percents`);
     const last = r.says[r.says.length - 1];
     ok(/Why\?/.test(last) && /Class echo/.test(last) && !r.says.slice(0, -1).some(s => /Why\?|Class echo/.test(s)), `${name}: Why and echo on the last step only`);
     ok(!cfg.then || last.includes(cfg.then), `${name}: says what comes next`);

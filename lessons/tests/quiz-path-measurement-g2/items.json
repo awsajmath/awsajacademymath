@@ -478,25 +478,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "93",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "93"
        ],
-       "paper_answer": "9 cm",
-       "answer_full": "4 cm. 9 cm.",
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
        "points": 1,
-       "help": "Find the total. Convert first.",
-       "read_aloud": "Find the total. Convert first.",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -505,12 +504,16 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -524,31 +527,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total of 60 cm and 50 cm. Circle it.",
-       "form_prompt": "Find the total of 60 cm and 50 cm. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1 m 10 cm",
-        "b) 110 m",
-        "c) 1 m 1 cm",
-        "d) 11 cm"
-       ],
-       "answer": "a) 1 m 10 cm",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
        "accept": [
-        "a) 1 m 10 cm",
-        "a",
-        "1 m 10 cm"
+        "93"
        ],
-       "paper_answer": "a) 1 m 10 cm",
-       "answer_full": "a) 1 m 10 cm (60 + 50 = 110 cm)",
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
        "points": 1,
-       "help": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
-       "read_aloud": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "a) 1 m 10 cm b) 110 m c) 1 m 1 cm d) 11 cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -557,12 +553,16 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "35": "25",
+        "48": "68",
+        "83": "93"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -576,39 +576,42 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
-       "form_prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = (a) ___ cm. (b) ___ cm = (c) ___ m and (d) ___ cm. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench.",
+       "form_prompt": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench. 44 + / − 15 = ? ? = ___ in",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "126; 126; 1; 26",
+       "answer": "29",
        "accept": [
-        "126; 126; 1; 26",
-        "126, 126, 1, 26"
+        "29"
        ],
-       "paper_answer": "126 cm = 1 m and 26 cm",
-       "answer_full": "126 cm = 1 m and 26 cm",
+       "paper_answer": "44 − 15 = ?",
+       "answer_full": "44 − 15 = ? · ? = 29 inches",
        "points": 1,
-       "help": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
-       "read_aloud": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+       "help": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench.",
+       "read_aloud": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench.",
        "model_boxes": false,
-       "answer_line": "54 cm + 72 cm = ___ cm ___ cm = ___ m and ___ cm",
+       "answer_line": "44 + / − 15 = ? ? = ___ in",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Add_lengths",
-        "title": "Add lengths",
-        "url": "/lessons/g2-add-lengths/",
-        "slug": "g2-add-lengths",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G2_Solve_shorter_by_problems_bar_models",
+        "title": "Solve 'shorter by' problems using bar models",
+        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+        "slug": "g2-solve-shorter-by-problems-using-bar-models",
+        "week": "Week 5",
+        "problem": "You Do 5",
+        "helper": "cmp"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "25": "15",
+        "64": "44",
+        "39": "29"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -737,23 +740,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Subtract. Convert first.",
-       "form_prompt": "Subtract. Convert first. 30 mm = (a) ___ cm 8 cm − 30 mm = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract. 85 cm − 13 cm = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 5",
+       "answer": "72",
        "accept": [
-        "3; 5",
-        "3, 5"
+        "72"
        ],
-       "paper_answer": "5 cm",
-       "answer_full": "3 cm. 5 cm.",
+       "paper_answer": "72 cm",
+       "answer_full": "72 cm",
        "points": 1,
-       "help": "Subtract. Convert first.",
-       "read_aloud": "Subtract. Convert first.",
+       "help": "Subtract.",
+       "read_aloud": "Subtract.",
        "model_boxes": false,
-       "answer_line": "30 mm = ___ cm 8 cm − 30 mm = ___ cm",
+       "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -764,12 +766,16 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "Week 3",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "23": "13",
+        "65": "85",
+        "42": "72"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -799,8 +805,8 @@
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
        "points": 1,
-       "help": "Find the length of the brush in inches and in centimeters.",
-       "read_aloud": "Find the length of the brush in inches and in centimeters.",
+       "help": "Find the length of the brush in inches and to the nearest centimeter.",
+       "read_aloud": "Find the length of the brush in inches and to the nearest centimeter.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
        "scoring": "auto",

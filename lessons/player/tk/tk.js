@@ -168,8 +168,10 @@
   document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
   // Magic color over a tool's picture: magic.js (on window, first) colours the part; the tool's own tap (shade a part, add a
   // counter) must not also run, so the press stops here, before it reaches the picture (Tim 14 Dec item 7)
+  // (a drag is not a tap: magic.js marks it with mg-drag and hands it to the tool, so its pieces still move, Tim 23 Dec)
+  const wandOn = () => { const c = document.body.classList; return c.contains('mg-color') && !c.contains('mg-drag'); };
   ['pointerdown', 'pointerup'].forEach(t => document.addEventListener(t, e => {
-    if (document.body.classList.contains('mg-color') && e.target.closest && e.target.closest('.wyt .wy-svg')) e.stopPropagation();
+    if (wandOn() && e.target.closest && e.target.closest('.wyt .wy-svg')) e.stopPropagation();
   }, true));
   const SKIP = ['ink'];
   const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
@@ -270,7 +272,7 @@
     v.box.addEventListener('pointerdown', () => { if (ctx.stp && ctx.stp.play) { pauseLoop(ctx); paintBar(ctx); } }, true);
     inkBar(ctx); pen(ctx);
     // a magic pen over the tool: magic.js colours the part (partAt / setColour), so the tool's own gestures stand aside
-    root.addEventListener('pointerdown', e => { if (document.body.classList.contains('mg-color') && v.box.contains(e.target)) e.stopPropagation(); }, true);
+    root.addEventListener('pointerdown', e => { if (wandOn() && v.box.contains(e.target)) e.stopPropagation(); }, true);
     v.box.addEventListener('keydown', e => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
       const el = document.activeElement; if (!el || !v.box.contains(el)) return;
@@ -330,7 +332,7 @@
   let saveT = 0;
   function persist(ctx, now) {
     // while the steps play, the state under them is what is kept (the steps are a replay, not the class's work)
-    const go = () => LS.set(ctx.store, { v: 1, at: Date.now(), s: ctx.stp ? Object.assign(JSON.parse(ctx.stp.base), { ink: ctx.s.ink }) : JSON.parse(JSON.stringify(ctx.s)) });
+    const go = () => LS.set(ctx.store, { v: 1, at: Date.now(), s: ctx.stp ? Object.assign(JSON.parse(ctx.stp.base), { ink: (ctx._inkBy && ctx._inkBy.try) || [] }) : JSON.parse(JSON.stringify(ctx.s)) });
     if (now) return go();
     clearTimeout(ctx._saveT); ctx._saveT = setTimeout(go, 150); void saveT;
   }
@@ -393,11 +395,14 @@
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)
-    if (on && (ctrlH(ctx) + (v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+    const row = v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0;
+    if (on && (ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx) || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
     }
     if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
-    if (!on) ctx._topH = ctrlH(ctx);
+    // (the switch row goes in the column with the controls: left out of this height, the Scale and the Calendar went back
+    // and forth between the two layouts at every frame, 23 Dec)
+    if (!on) ctx._topH = ctrlH(ctx) + row;
     const topH = ctx._topH || 0;
     const top = on ? [aw + sw, ah - topH] : [aw, ah], sid = on ? [aw, ah] : [aw - sw, ah + topH];
     const wOf = q => (q[0] > 0 && q[1] > 0 ? Math.min(q[0], q[1] * ctx.W / ctx.H) : 0);
@@ -409,6 +414,8 @@
   // which controls show (textContent, not innerText: the "=" between the readings is hidden in the column, so innerText
   // changed with the layout and a tool whose controls did not fit the column went back and forth for ever, 21 Dec)
   const v0 = el => !!el && !el.hidden;
+  // a button of the bottom bar whose words are cut in the column (Show answer, Clear, Again on one short row)
+  const cutBtn = ctx => [...ctx.v.bar.querySelectorAll('button')].some(b => b.offsetWidth && b.scrollWidth > b.clientWidth + 2);
   const nCtl = ctx => ctx.v.vals.textContent.length + '.' + ctx.v.vals.querySelectorAll('button').length;
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
   const ctrlH = ctx => (ctx.root.classList.contains('wy-sayon') ? ['note', 'bar'] : ['say', 'note', 'bar']).reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
@@ -1385,8 +1392,9 @@
     const { v } = ctx; let g = null, ghost = null;
     const outside = e => { const r = (ctx.svg() || v.box).getBoundingClientRect(), m = 14; return e.clientX < r.left - m || e.clientX > r.right + m || e.clientY < r.top - m || e.clientY > r.bottom + m; };
     v.box.addEventListener('pointerdown', e => {
-      if (e.button || !ctx.svg() || document.body.classList.contains('mg-color')) return;
+      if (e.button || !ctx.svg() || wandOn()) return;
       g = { x: e.clientX, y: e.clientY, el: e.target, ref: o.grab ? o.grab(e.target) : null, mode: null };
+      if (!g.ref && document.body.classList.contains('mg-drag')) { g = null; return; }      // with the Magic pen a drag moves a piece; it does not shade
       try { v.box.setPointerCapture(e.pointerId); } catch (er) { /* synthetic */ }
     });
     v.box.addEventListener('pointermove', e => {
@@ -1581,7 +1589,7 @@
       const b = e.target.closest('[data-ink]'); if (!b) return;
       const k = b.dataset.ink;
       if (k === 'done') return setInk(ctx, false);
-      if (k === 'clear') { ctx.s.ink = []; paintInk(ctx); persist(ctx); return ctx.toast('Ink cleared'); }
+      if (k === 'clear') { const was = ctx.s.ink; ctx.setInk([]); if (was.length) inkPast(ctx, was); return ctx.toast('Ink cleared'); }
       if (k === 'c') {
         const p = popup(`<div class="wy-bt">Color</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
         p.onclick = ev => { const sb = ev.target.closest('[data-c]'); if (!sb) return; ctx.ink.c = sb.dataset.c; savePref(ctx); closePops(); paintInkBar(ctx); };
@@ -1608,11 +1616,26 @@
     ink.forEach((st, i) => { if (st.t !== 'pen' && st.t !== 'hi' || !closedLoop(st.d) || !inPoly(st.d, x, y)) return;
       let a = 0; st.d.forEach((p, k) => { const q = st.d[(k + 1) % st.d.length]; a += p[0] * q[1] - q[0] * p[1]; }); a = Math.abs(a); if (a < ba) { ba = a; best = i; } });
     if (best < 0) return false;
-    ctx.save();
-    const st = ink[best]; if (st.f === c) delete st.f; else st.f = c;
-    paintInk(ctx); persist(ctx); return true;
+    const st = Object.assign({}, ink[best]); if (st.f === c) delete st.f; else st.f = c;
+    ctx.setInk(ink.map((x, i) => i === best ? st : x)); inkPast(ctx, ink); return true;
+  }
+  // the pen on a tool shares the player's one Undo and Redo (Tim, 23 Dec: every pen works on every surface). was: the
+  // ink before the change; the change is on the tool already
+  function inkPast(ctx, was) {
+    const now = ctx.s.ink.slice(), k = inkStep(ctx), H = (window.AwsajPlayer || {}).hist; if (!H || !H.push) return;
+    const put = l => { if (inkStep(ctx) === k) ctx.setInk(l.slice()); else if (ctx._inkBy) ctx._inkBy[k] = l.slice(); };
+    H.push(() => put(was), () => put(now), () => ctx.root.isConnected);
+  }
+  // each step of Show me keeps its own ink, as the Steps view does; Try it has its own
+  const inkStep = ctx => ctx.stp ? 'd' + ctx.stp.i : 'try';
+  function stepInk(ctx) {
+    const k = inkStep(ctx);
+    if (!ctx._inkBy || ctx._inkFor !== ctx.start) { ctx._inkBy = ctx._inkBy ? {} : { try: ctx.s.ink || [] }; ctx._inkFor = ctx.start; if (k !== 'try') ctx.s.ink = []; }
+    else if (k !== ctx._inkK) { ctx._inkBy[ctx._inkK] = ctx._inkL; ctx.s.ink = ctx._inkBy[k] || []; }
+    ctx._inkK = k; ctx._inkL = ctx.s.ink = ctx.s.ink || []; ctx._inkBy[k] = ctx._inkL;
   }
   function paintInk(ctx) {
+    stepInk(ctx);
     const svg = ctx.svg(); if (!svg) return;
     const old = svg.querySelector('.wy-ink'); if (old) old.remove();
     const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'wy-ink');
@@ -1621,7 +1644,8 @@
   }
   function under(ctx, e) { const p = ctx.v.pen; p.style.pointerEvents = 'none'; const el = document.elementFromPoint(e.clientX, e.clientY); p.style.pointerEvents = ''; return el; }
   function pen(ctx) {
-    const { v, def } = ctx; let cur = null, mode = null, last = null;
+    const { v, def } = ctx; let cur = null, mode = null, last = null, was = null;
+    ctx.setInk = l => { ctx.s.ink = l; paintInk(ctx); persist(ctx); };
     const Pt = e => svgPt(ctx.svg(), e).map(n => Math.round(n));
     const erase = p => { const s = ctx.s, n = s.ink.length; s.ink = s.ink.filter(st => !st.d.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 24)); if (s.ink.length !== n) paintInk(ctx); };
     const magic = (e, first) => {
@@ -1631,7 +1655,7 @@
     };
     const tool = () => ctx.ink.on ? ctx.ink.tool : playerTool();
     v.pen.addEventListener('pointerdown', e => {
-      if (e.button || !ctx.svg()) return; v.pen.setPointerCapture(e.pointerId); mode = tool(); last = null; e.stopPropagation();
+      if (e.button || !ctx.svg()) return; v.pen.setPointerCapture(e.pointerId); mode = tool(); last = null; was = ctx.s.ink.slice(); e.stopPropagation();
       const col = ctx.ink.on ? ctx.ink.c : playerColour();
       if (mode === 'pen' || mode === 'hi') { cur = { t: mode, c: col, d: [Pt(e)] }; ctx.s.ink.push(cur); paintInk(ctx); }
       else if (mode === 'eraser') erase(Pt(e));
@@ -1643,7 +1667,7 @@
       else if (mode === 'eraser') erase(Pt(e));
       else if (mode === 'magic') magic(e, false);
     });
-    const up = () => { if (mode) persist(ctx); cur = null; mode = null; last = null; };
+    const up = () => { if (mode) persist(ctx); if (mode && was && was.length !== ctx.s.ink.length) inkPast(ctx, was); cur = null; mode = null; last = null; was = null; };
     v.pen.addEventListener('pointerup', up); v.pen.addEventListener('pointercancel', up);
   }
   // the player's own pen / highlighter / eraser over a tool window draws into the tool's ink (TOOL_DESIGN 5.2)

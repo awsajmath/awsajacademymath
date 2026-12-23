@@ -120,9 +120,9 @@
  "wedo-4": {
   "goal": "We find: the numbers we say when we count in 5s.",
   "steps": [
-   "Start at 0. Jump +5 each time.",
-   "Color where you land: 5, 10, 15, 20, 25.",
-   "Keep jumping +5: 30, 35, 40, 45, 50.",
+   "Start at 5. Count 5 more each time.",
+   "Color where you stop: 5, 10, 15, 20.",
+   "Look at the colored numbers. They end in 5 or 0.",
    "So we color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50."
   ],
   "why": "Every number in the 5s count ends in 5 or 0.",
@@ -132,7 +132,28 @@
    "5, 10, 15, 20, 25,",
    "30, 35, 40, 45, 50."
   ],
-  "answer": "We color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50."
+  "answer": "We color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50.",
+  "pic": {
+   "fp": "19svgp7",
+   "make": [
+    ["Put a counter on 5 on the hundred square.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"]]}],
+    ["Count 5 more squares. Put a counter on 10.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"], ["path", "M311 19A14 14 0 1 0 339 19A14 14 0 1 0 311 19Z", "r"]]}],
+    ["Count 5 more squares each time. Put a counter where you stop.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"], ["path", "M311 19A14 14 0 1 0 339 19A14 14 0 1 0 311 19Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"], ["path", "M311 53A14 14 0 1 0 339 53A14 14 0 1 0 311 53Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the numbers. They go from 1 to 50.", {"k": "own"}],
+    ["Count 5 squares: 1, 2, 3, 4, 5. Color 5.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30]]}],
+    ["Count 5 more squares: 6, 7, 8, 9, 10. Color 10.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30]]}],
+    ["Count 5 more. Color 15. Then color 20.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}],
+    ["So keep counting in 5s to 50. Color each number you say.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the missing numbers. Count the counters in 2s.",
@@ -251,11 +272,10 @@
  "youdo-5": {
   "goal": "We find: the missing numbers. Count in 10s: 30, 40, ?, ?, 70, ?, 90",
   "steps": [
-   "Start at 30, then 40. Each jump is +10.",
-   "40 + 10 = 50. 50 + 10 = 60.",
-   "Check: 60 + 10 = 70.",
-   "70 + 10 = 80. Check: 80 + 10 = 90.",
-   "So the missing numbers are 50, 60 and 80."
+   "Start at 30, then 40. Each jump is 10 more.",
+   "40 + 10 = 50. Write 50.",
+   "50 + 10 = 60. Write 60. Next is 70.",
+   "So 70 + 10 = 80. The missing numbers are 50, 60 and 80."
   ],
   "why": "Each number is 1 more ten. The ones digit stays 0.",
   "say": [
@@ -263,7 +283,24 @@
    "30, 40, 50, 60,",
    "70, 80, 90."
   ],
-  "answer": "The missing numbers are 50, 60 and 80."
+  "answer": "The missing numbers are 50, 60 and 80.",
+  "pic": {
+   "fp": "gt98dw",
+   "make": [
+    ["Put down 3 rods. That is 30.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}]]}],
+    ["Add 1 rod. How many now?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "?", "a": [0, 1, 0]}]]}],
+    ["Now you have 40.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "40", "a": [0, 1, 0]}]]}],
+    ["Add 1 more rod. Count in 10s. How many now?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "?", "a": [0, 1, 0]}]]}],
+    ["Add 1 rod each time. Say each number. Stop at 90.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}]
+   ],
+   "see": [
+    ["Read the numbers you see: 30, 40, 70, 90.", {"k": "own"}],
+    ["Jump from 30 to 40. The jump is 10 more.", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["Jump 10 more from 40. Then jump 10 more again.", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["Jump 10 more. Do you land on 70?", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["So write the missing numbers. Check: do you end at 90?", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26], ["path", "M265 2Q294.0 -32 323 2", "r"], ["t", 294.0, -28, "+10", "r", 26], ["path", "M323 2Q352.0 -32 381 2", "r"], ["t", 352.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing numbers. Count back in 5s: 55, 50, ?, ?, 35, ?",
@@ -412,5 +449,50 @@
    "5, 10, 15, 20."
   ],
   "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: the 2 missing numbers. Count: 86, 87, ?, ?",
+  "steps": [
+   "Start at 86, then 87. Each jump is 1 more.",
+   "1 more than 87 is 88. Write 88.",
+   "So 1 more than 88 is 89. The missing numbers are 88 and 89."
+  ],
+  "why": "We count in 1s. Each number is 1 more.",
+  "say": [
+   "Count in 1s.",
+   "86, 87, 88, 89."
+  ],
+  "answer": "The missing numbers are 88 and 89.",
+  "pic": {
+   "fp": "yjgt0n",
+   "see": [
+    ["Point to 86. Then point to 87.", {"k": "own", "marks": [["ring", 6, 6, 48, 46], ["ring", 58, 6, 48, 46]]}],
+    ["Jump from 86 to 87. That is 1 more.", {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26]], "crop": [0, -32, 216, 94]}],
+    ["So jump 1 more each time. Write the 2 missing numbers.", {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26], ["path", "M82 2Q108.0 -30 134 2", "r"], ["t", 108.0, -23, "+1", "r", 26], ["path", "M134 2Q160.0 -30 186 2", "r"], ["t", 160.0, -23, "+1", "r", 26]], "crop": [0, -32, 216, 94]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many counters are on each plate.",
+  "steps": [
+   "There are 3 plates.",
+   "Each plate has the same number of counters.",
+   "So count 1 plate: 1, 2. There are 2 counters on each plate."
+  ],
+  "why": "The plates are equal groups. Each group has the same number.",
+  "say": [
+   "3 plates.",
+   "Each plate has the same.",
+   "2 on each plate."
+  ],
+  "answer": "There are 2 counters on each plate.",
+  "pic": {
+   "fp": "82kxxn",
+   "see": [
+    ["Point to each plate. Count the plates.", {"k": "own", "marks": [["t", 33, 80, "1", "r", 28], ["t", 105, 80, "2", "r", 28], ["t", 177, 80, "3", "r", 28]], "crop": [0, 0, 210, 92]}],
+    ["Look at the plates. Does each plate have the same?", {"k": "own"}],
+    ["So count the counters on 1 plate. Write how many.", {"k": "own", "marks": [["ring", 1, 1, 64, 64]], "crop": [-4, -4, 218, 74]}]
+   ]
+  }
  }
 }

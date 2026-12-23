@@ -229,5 +229,279 @@
    "6 apples."
   ],
   "answer": "2 apples + 4 apples = 6 apples."
+ },
+ "ido-1": {
+  "goal": "We decide: is Rashid's total right?",
+  "steps": [
+   "The bar has 7 equal parts, not 14.",
+   "The parts stay sevenths. Keep 7 at the bottom.",
+   "Add only the top numbers.",
+   "So circle No. 2/7 + 4/7 = 6/7."
+  ],
+  "why": "When we add, the size of the parts stays the same.",
+  "say": [
+   "The parts are sevenths.",
+   "They stay sevenths.",
+   "The total is 6 sevenths."
+  ],
+  "answer": "No. The total is 6/7 (6 sevenths).",
+  "pic": {
+   "fp": "1i20jp1",
+   "make": [
+    ["Take a strip of 7 equal parts. Each part is 1 seventh.", {"k": "bar", "rows": [{"parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}],
+    ["Cover 2 parts. Then cover 4 more parts in a new color.", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "w"]]}]}],
+    ["Count all the parts of the strip, covered or not. Are there 14 parts?", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "w"]], "under": [[0, 6, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. 2 sevenths are yellow. 4 sevenths are blue.", {"k": "own", "marks": [["t", 60.9, 76, "2 sevenths", "o", 17], ["t", 189.4, 76, "4 sevenths", "b", 17]]}],
+    ["Count all the parts of the bar: 1, 2, 3, 4, 5, 6, 7.", {"k": "own", "marks": [["t", 39.4, 35, "1", "n", 24], ["t", 82.25999999999999, 35, "2", "n", 24], ["t", 125.12, 35, "3", "n", 24], ["t", 167.98, 35, "4", "n", 24], ["t", 210.84, 35, "5", "n", 24], ["t", 253.70000000000002, 35, "6", "n", 24], ["t", 296.55999999999995, 35, "7", "n", 24]]}],
+    ["Look at Rashid's total. Rashid added 7 + 7 and wrote 14 at the bottom.", {"k": "own", "marks": [["t", 39.4, 35, "1", "n", 24], ["t", 82.25999999999999, 35, "2", "n", 24], ["t", 125.12, 35, "3", "n", 24], ["t", 167.98, 35, "4", "n", 24], ["t", 210.84, 35, "5", "n", 24], ["t", 253.70000000000002, 35, "6", "n", 24], ["t", 296.55999999999995, 35, "7", "n", 24], ["path", "M165,173 H208 V199 H165 Z", "r"]]}],
+    ["So compare the 14 with the parts in the bar. Circle Yes or No.", [{"k": "own", "marks": [["t", 39.4, 35, "1", "n", 24], ["t", 82.25999999999999, 35, "2", "n", 24], ["t", 125.12, 35, "3", "n", 24], ["t", 167.98, 35, "4", "n", 24], ["t", 210.84, 35, "5", "n", 24], ["t", 253.70000000000002, 35, "6", "n", 24], ["t", 296.55999999999995, 35, "7", "n", 24], ["path", "M165,173 H208 V199 H165 Z", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the whole in the part-whole model.",
+  "steps": [
+   "The parts are 2/5 and 1/5.",
+   "Add the parts to make the whole.",
+   "The parts are fifths. Keep 5 at the bottom.",
+   "So 2/5 + 1/5 = 3/5. Write 3/5 in the whole."
+  ],
+  "why": "Fifths and fifths make fifths. Only the top number changes.",
+  "say": [
+   "Add the top numbers.",
+   "Keep the fifths.",
+   "The whole is 3 fifths."
+  ],
+  "answer": "The whole is 3/5 (3 fifths).",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Take a strip of 5 equal parts. Each part is 1 fifth.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}],
+    ["Cover 2 parts. This is the first part of the model.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}],
+    ["Take 1 more piece. Put it on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]], "lab": "strip"}, {"parts": [[1, "1/5", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Look at the 2 parts: 2 fifths and 1 fifth. The whole is empty.", {"k": "own", "marks": [["t", 121, 56, "?", "r", 40]]}],
+    ["The whole is the 2 parts together. Draw them in one bar.", [{"k": "own", "h": 170, "marks": [["t", 121, 56, "?", "r", 40]]}, {"k": "bar", "rows": [{"top": "?", "parts": [[2, "2/5", "o"], [1, "1/5", "g"]]}]}]],
+    ["All the parts are fifths. The whole is in fifths too. Write 5 at the bottom.", {"k": "own", "marks": [["line", 98, 56, 144, 56, "b"], ["t", 121, 80, "5", "b", 34], ["t", 121, 31, "?", "r", 30]]}],
+    ["So add the 2 top numbers. Write the top number in the whole.", {"k": "own", "marks": [["line", 98, 56, 144, 56, "b"], ["t", 121, 80, "5", "b", 34], ["t", 121, 31, "?", "r", 30], ["path", "M41,165 H71 V193.3 H41 Z", "r"], ["path", "M171,165 H201 V193.3 H171 Z", "r"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the whole in the part-whole model.",
+  "steps": [
+   "The parts are 4/9 and 3/9.",
+   "Add the parts to make the whole.",
+   "The parts are ninths. Keep 9 at the bottom.",
+   "So 4/9 + 3/9 = 7/9. Write 7/9 in the whole."
+  ],
+  "why": "Ninths and ninths make ninths. Only the top number changes.",
+  "say": [
+   "Add the top numbers.",
+   "Keep the ninths.",
+   "The whole is 7 ninths."
+  ],
+  "answer": "The whole is 7/9 (7 ninths).",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Take a strip of 9 equal parts. Each part is 1 ninth.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]]}]}],
+    ["Cover 4 parts. This is the first part of the model.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]]}]}],
+    ["Take 3 more pieces. Put them on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "strip"}, {"parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Look at the 2 parts: 4 ninths and 3 ninths. The whole is empty.", {"k": "own", "marks": [["t", 121, 56, "?", "r", 40]]}],
+    ["The whole is the 2 parts together. Draw them in one bar.", [{"k": "own", "h": 170, "marks": [["t", 121, 56, "?", "r", 40]]}, {"k": "bar", "rows": [{"top": "?", "parts": [[4, "4/9", "o"], [3, "3/9", "g"]]}]}]],
+    ["All the parts are ninths. The whole is in ninths too. Write 9 at the bottom.", {"k": "own", "marks": [["line", 98, 56, 144, 56, "b"], ["t", 121, 80, "9", "b", 34], ["t", 121, 31, "?", "r", 30]]}],
+    ["So add the 2 top numbers. Write the top number in the whole.", {"k": "own", "marks": [["line", 98, 56, 144, 56, "b"], ["t", 121, 80, "9", "b", 34], ["t", 121, 31, "?", "r", 30], ["path", "M41,165 H71 V193.3 H41 Z", "r"], ["path", "M171,165 H201 V193.3 H171 Z", "r"]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 3/8 + 4/8.",
+  "steps": [
+   "Start at 0. Jump 3/8.",
+   "Then jump 4/8 more.",
+   "The spaces are eighths. Keep 8 at the bottom.",
+   "So 3/8 + 4/8 = 7/8."
+  ],
+  "why": "Each space is the same size, 1/8. We count how many spaces we jump.",
+  "say": [
+   "Jump 3 eighths.",
+   "Jump 4 more eighths.",
+   "I land on 7 eighths."
+  ],
+  "answer": "3/8 + 4/8 = 7/8 (7 eighths).",
+  "pic": {
+   "fp": "fxz9c",
+   "make": [
+    ["Take a strip of 8 equal parts. Each part is 1 eighth.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}],
+    ["Start at the left. Cover 3 parts.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}],
+    ["Take 4 more pieces. Put them on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]], "lab": "strip"}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Count the spaces from 0 to 1.", {"k": "own", "marks": [["t", 314, 136, "?", "n", 24]]}],
+    ["There are 8 spaces. The yellow space is 1 eighth.", {"k": "own", "marks": [["fill", 34, 68, 70.0, 24, "y"], ["t", 314, 136, "8 spaces", "b", 24], ["t", 69.0, 104, "1", "b", 20], ["t", 139.0, 104, "2", "b", 20], ["t", 209.0, 104, "3", "b", 20], ["t", 279.0, 104, "4", "b", 20], ["t", 349.0, 104, "5", "b", 20], ["t", 419.0, 104, "6", "b", 20], ["t", 489.0, 104, "7", "b", 20], ["t", 559.0, 104, "8", "b", 20]]}],
+    ["Look at the first jump. It is 3 eighths.", {"k": "own", "marks": [["t", 139.0, 26, "3 eighths", "g", 22], ["t", 69.0, 104, "1", "g", 20], ["t", 139.0, 104, "2", "g", 20], ["t", 209.0, 104, "3", "g", 20]]}],
+    ["The next jump goes 4 more eighths.", {"k": "own", "marks": [["t", 139.0, 26, "3 eighths", "g", 22], ["t", 384.0, 26, "4 eighths", "p", 22], ["t", 69.0, 104, "1", "g", 20], ["t", 139.0, 104, "2", "g", 20], ["t", 209.0, 104, "3", "g", 20], ["t", 279.0, 104, "1", "p", 20], ["t", 349.0, 104, "2", "p", 20], ["t", 419.0, 104, "3", "p", 20], ["t", 489.0, 104, "4", "p", 20]]}],
+    ["So count all the eighths from 0 to the end of the jumps. Write the fraction.", {"k": "own", "marks": [["t", 139.0, 26, "3 eighths", "g", 22], ["t", 384.0, 26, "4 eighths", "p", 22], ["t", 524.0, 118, "?", "r", 28]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 2/10 + 5/10.",
+  "steps": [
+   "Start at 0. Jump 2/10.",
+   "Then jump 5/10 more.",
+   "The spaces are tenths. Keep 10 at the bottom.",
+   "So 2/10 + 5/10 = 7/10."
+  ],
+  "why": "Each space is the same size, 1/10. We count how many spaces we jump.",
+  "say": [
+   "Jump 2 tenths.",
+   "Jump 5 more tenths.",
+   "I land on 7 tenths."
+  ],
+  "answer": "2/10 + 5/10 = 7/10 (7 tenths).",
+  "pic": {
+   "fp": "fxz9c",
+   "make": [
+    ["Take a strip of 10 equal parts. Each part is 1 tenth.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}],
+    ["Start at the left. Cover 2 parts.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}],
+    ["Take 5 more pieces. Put them on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "lab": "strip"}, {"parts": [[1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Count the spaces from 0 to 1.", {"k": "own", "marks": [["t", 314, 136, "?", "n", 24]]}],
+    ["There are 10 spaces. The yellow space is 1 tenth.", {"k": "own", "marks": [["fill", 34, 68, 56.0, 24, "y"], ["t", 314, 136, "10 spaces", "b", 24], ["t", 62.0, 104, "1", "b", 20], ["t", 118.0, 104, "2", "b", 20], ["t", 174.0, 104, "3", "b", 20], ["t", 230.0, 104, "4", "b", 20], ["t", 286.0, 104, "5", "b", 20], ["t", 342.0, 104, "6", "b", 20], ["t", 398.0, 104, "7", "b", 20], ["t", 454.0, 104, "8", "b", 20], ["t", 510.0, 104, "9", "b", 20], ["t", 566.0, 104, "10", "b", 20]]}],
+    ["Look at the first jump. It is 2 tenths.", {"k": "own", "marks": [["t", 90.0, 26, "2 tenths", "g", 22], ["t", 62.0, 104, "1", "g", 20], ["t", 118.0, 104, "2", "g", 20]]}],
+    ["The next jump goes 5 more tenths.", {"k": "own", "marks": [["t", 90.0, 26, "2 tenths", "g", 22], ["t", 286.0, 26, "5 tenths", "p", 22], ["t", 62.0, 104, "1", "g", 20], ["t", 118.0, 104, "2", "g", 20], ["t", 174.0, 104, "1", "p", 20], ["t", 230.0, 104, "2", "p", 20], ["t", 286.0, 104, "3", "p", 20], ["t", 342.0, 104, "4", "p", 20], ["t", 398.0, 104, "5", "p", 20]]}],
+    ["So count all the tenths from 0 to the end of the jumps. Write the fraction.", {"k": "own", "marks": [["t", 90.0, 26, "2 tenths", "g", 22], ["t", 286.0, 26, "5 tenths", "p", 22], ["t", 426.0, 118, "?", "r", 28]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the fraction of the pizza that Noor and Sara eat altogether.",
+  "steps": [
+   "Noor eats 5/12. Sara eats 1/12.",
+   "Altogether means put the parts together. Add.",
+   "The pizza is cut in 12 equal parts. Keep 12 at the bottom.",
+   "So 5/12 + 1/12 = 6/12. They eat 6/12 altogether."
+  ],
+  "why": "The pizza still has 12 equal parts. We count the parts they eat.",
+  "say": [
+   "5 twelfths and 1 twelfth.",
+   "Keep the twelfths.",
+   "They eat 6 twelfths."
+  ],
+  "answer": "Noor and Sara eat 6/12 (6 twelfths) altogether.",
+  "pic": {
+   "fp": "1hbobsq",
+   "make": [
+    ["Take a strip of 12 equal parts. This is the pizza.", {"k": "bar", "rows": [{"parts": [[1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"]]}]}],
+    ["Noor eats 5 parts. Cover 5 parts.", {"k": "bar", "rows": [{"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"]]}]}],
+    ["Sara eats 1 part. Put 1 more piece on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"]], "lab": "strip"}, {"parts": [[1, "1/12", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bar. Yellow is Noor. Blue is Sara.", {"k": "own", "marks": [["t", 76.8, 70, "Noor", "o", 16], ["t", 159.3, 70, "Sara", "b", 16]]}],
+    ["Noor has 5 yellow parts: 5 twelfths. Sara has 1 blue part: 1 twelfth.", {"k": "own", "marks": [["t", 76.8, 70, "Noor", "o", 16], ["t", 159.3, 70, "Sara", "b", 16], ["t", 21.75, 33, "1", "n", 20], ["t", 49.25, 33, "2", "n", 20], ["t", 76.75, 33, "3", "n", 20], ["t", 104.25, 33, "4", "n", 20], ["t", 131.75, 33, "5", "n", 20], ["t", 159.25, 33, "1", "n", 20]]}],
+    ["Count all the parts of the bar.", {"k": "own", "marks": [["t", 76.8, 70, "Noor", "o", 16], ["t", 159.3, 70, "Sara", "b", 16], ["t", 273, 149, "?", "b", 26]]}],
+    ["There are 12 parts. Write 12 at the bottom.", {"k": "own", "marks": [["t", 76.8, 70, "Noor", "o", 16], ["t", 159.3, 70, "Sara", "b", 16], ["t", 273, 149, "12", "b", 26]]}],
+    ["So count the parts they eat. Write that number at the top.", {"k": "own", "marks": [["t", 76.8, 70, "Noor", "o", 16], ["t", 159.3, 70, "Sara", "b", 16], ["t", 273, 149, "12", "b", 26], ["t", 273, 106, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the missing top number.",
+  "steps": [
+   "The total is 7/9. One part is 4/9.",
+   "All the bottom numbers are 9. Look at the top numbers.",
+   "Take the part away from the total.",
+   "So 7 − 4 = 3. Write 3 in the box."
+  ],
+  "why": "The parts are all ninths. The top numbers tell how many ninths.",
+  "say": [
+   "The total is 7 ninths.",
+   "Take away 4 ninths.",
+   "3 ninths are left."
+  ],
+  "answer": "The missing top number is 3. 3/9 + 4/9 = 7/9.",
+  "pic": {
+   "fp": "106hqwr",
+   "make": [
+    ["Take a strip of 9 equal parts. Cover 7 parts. This is the total.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}]}],
+    ["Put 4 pieces under it. These are the 4 ninths we have.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}, {"lab": "part", "parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"]]}]}],
+    ["Which pieces are missing? Add ninths until the 2 rows match. Count the pieces you add.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}, {"lab": "part", "parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the total. It is 7 ninths.", {"k": "own", "marks": [["ring", 222, 4, 41, 96]]}],
+    ["One part is 4 ninths. The other part has an empty box.", {"k": "own", "marks": [["ring", 119, 4, 41, 96]]}],
+    ["Draw a bar for 7/9. Mark the part 4/9. Find the other part.", [{"k": "own", "h": 120, "marks": [["path", "M119,4 H160 V100 H119 Z", "r"]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[3, "?", "w"], [4, "4/9", "g"]]}]}]],
+    ["So find what goes with 4 to make 7. Write the top number.", [{"k": "own", "h": 120, "marks": [["t", 34.6, 27, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[3, "?", "w"], [4, "4/9", "g"]]}]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the total of 1/4 and 2/4.",
+  "steps": [
+   "The parts are fourths. Keep 4 at the bottom.",
+   "a) 3/8 has 8 at the bottom. No.",
+   "c) 1/4 is only the first part. No.",
+   "d) 5/4 is too many fourths. No.",
+   "So 1/4 + 2/4 = 3/4. Circle b)."
+  ],
+  "why": "The parts stay fourths. We add how many fourths.",
+  "say": [
+   "1 fourth and 2 fourths.",
+   "Keep the fourths.",
+   "The total is 3 fourths."
+  ],
+  "answer": "The answer is b) 3/4 (3 fourths).",
+  "pic": {
+   "fp": "1xmg0cn",
+   "make": [
+    ["Take a strip of 4 equal parts. Each part is 1 fourth.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]]}]}],
+    ["Cover 1 part.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]]}]}],
+    ["Take 2 more pieces. Put them on the strip. Count the covered parts.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "lab": "strip"}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"]], "lab": "more"}]}]
+   ],
+   "see": [
+    ["Look at the addition. We add 1 fourth and 2 fourths.", {"k": "own", "marks": [["path", "M74,4 H236 V96 H74 Z", "r"]]}],
+    ["Draw a bar with 4 equal parts. Color 1. Draw 2 more fourths under it.", [{"k": "own", "h": 120, "crop": [70, 0, 170, 98]}, {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "lab": "1/4"}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"]], "lab": "2/4"}]}]],
+    ["Look at the bottom numbers. The bar has 4 parts, but choice a) has 8.", [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "lab": "1/4"}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"]], "lab": "2/4"}]}, {"k": "own", "crop": [0, 112, 382, 160], "marks": [["path", "M16,177 H54 V214 H16 Z", "r"]]}]],
+    ["So count the colored fourths. Circle the choice that matches.", [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "lab": "1/4"}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"]], "lab": "2/4"}]}, {"k": "own", "crop": [0, 112, 382, 160]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 2/5 + 1/5 = 3/10 true or false?",
+  "steps": [
+   "Both fractions are fifths. The parts stay fifths.",
+   "Add only the top numbers, 2 and 1.",
+   "3/10 is made of tenths. Tenths are smaller than fifths.",
+   "So circle False. The total is 3/5."
+  ],
+  "why": "We add the top numbers. The bottom number stays the same.",
+  "say": [
+   "Fifths stay fifths.",
+   "2 fifths and 1 fifth.",
+   "The total is 3 fifths."
+  ],
+  "answer": "False. The total is 3/5 (3 fifths), because the parts stay fifths.",
+  "pic": {
+   "fp": "1von0n1",
+   "make": [
+    ["Take a strip of 5 equal parts. Cover 2 parts.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}],
+    ["Cover 1 more part in a new color.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}],
+    ["Count all the parts of the strip. Are there 10 parts?", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"]], "under": [[0, 4, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Read the sentence. It says the total is 3/10.", {"k": "own", "marks": [["path", "M224,6 H291 V110 H224 Z", "y"]]}],
+    ["Draw a bar with 5 equal parts. Color 2 parts, then 1 more.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"]], "lab": "2/5 + 1/5"}], "fit": true}]],
+    ["Draw another bar, the same length, with 10 equal parts. Color 3 parts. This is 3/10.", [{"k": "own", "h": 120, "marks": [["path", "M224,6 H291 V110 H224 Z", "y"]]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"]], "lab": "2/5 + 1/5"}, {"parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "3/10"}], "fit": true}]],
+    ["So compare the 2 bars. Circle True or False. Then write the correct total.", [{"k": "own", "h": 120, "marks": [["path", "M224,6 H291 V110 H224 Z", "y"], ["path", "M325,12 H420 V52 H325 Z", "n"], ["t", 372.5, 32.0, "True", "n", 20], ["path", "M325,62 H420 V102 H325 Z", "n"], ["t", 372.5, 82.0, "False", "n", 20]], "crop": [0, 0, 430, 114]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"]], "lab": "2/5 + 1/5"}, {"parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "3/10"}], "fit": true}]]
+   ]
+  }
  }
 }

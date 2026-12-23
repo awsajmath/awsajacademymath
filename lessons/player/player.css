@@ -53,6 +53,8 @@ section.on{display:block}
 .frame.huge{font-size:66px;margin-top:150px}
 .bignum{text-align:center;font:700 100px Andika;margin-top:170px;word-spacing:40px}
 .answer{position:absolute;right:60px;bottom:40px;background:#e6f4ea;border:4px solid #1E7B34;color:#1E7B34;border-radius:12px;padding:14px 30px;font:700 40px Andika;z-index:3}
+/* the boxes already show the whole answer: the card goes off the slide. right:auto, or right:60px stretches it back over the slide as an empty bar */
+.answer.inbox{left:-9999px!important;right:auto!important}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
 .ylist .st{color:#C0392B;width:90px;font-size:30px}.ylist .badge{background:#C0392B}

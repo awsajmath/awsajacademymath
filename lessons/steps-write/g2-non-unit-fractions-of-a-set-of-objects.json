@@ -95,7 +95,24 @@
    "Multiply by the top number.",
    "I disagree."
   ],
-  "answer": "Disagree. Divide by 4, then multiply by 3: 3/4 of 12 = 9."
+  "answer": "Disagree. Divide by 4, then multiply by 3: 3/4 of 12 = 9.",
+  "pic": {
+   "fp": "yy7kwt",
+   "make": [
+    ["Take 12 counters. Try Jassim's way. First, divide by 3.", {"k": "arr", "r": 1, "c": 12}],
+    ["Share 12 counters into 3 groups. How many are in each group?", [{"k": "arr", "r": 1, "c": 12}, {"k": "grp", "n": 3, "each": 4, "done": 0, "names": ["?", "?", "?"]}]],
+    ["There are 4 in each group. Then Jassim says: multiply by 4. 4 × 4 = ?", [{"k": "grp", "n": 3, "each": 4}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "4 × 4 = ?"]}]],
+    ["4 × 4 = 16. We have only 12 counters. Can a part of 12 be 16?", [{"k": "grp", "n": 3, "each": 4}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "4 × 4 = 16"]}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 12. 3/4 of the bar is blue.", {"k": "own"}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["t", 58, 172, "?", "r", 22], ["t", 163, 172, "?", "r", 22], ["t", 268, 172, "?", "r", 22], ["t", 373, 172, "?", "r", 22]], "crop": [0, 0, 432, 190]}],
+    ["There are 4 equal parts. The bottom number of 3/4 is 4. 12 ÷ 4 = ?", [{"k": "own", "marks": [["t", 58, 172, "1", "n", 28], ["t", 163, 172, "2", "n", 28], ["t", 268, 172, "3", "n", 28], ["t", 373, 172, "4", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["12 ÷ 4 = ?"]}]],
+    ["12 ÷ 4 = 3. There are 3 counters in each part.", [{"k": "own", "marks": [["path", "M6,79 h105 v74 h-105 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}]],
+    ["The top number of 3/4 is 3. We take 3 parts, the blue parts.", [{"k": "own", "marks": [["path", "M6,79 h105 v74 h-105 Z", "r"], ["path", "M111,79 h105 v74 h-105 Z", "r"], ["path", "M216,79 h105 v74 h-105 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["3 × 3 = ?"]}]],
+    ["So compare the 2 ways. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Jassim", "divide by 3", "multiply by 4"], ["The bar", "divide by 4", "multiply by 3"]]], ["opt", ["Agree", "Disagree"], {"per": 2}]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 5/8 of 16.",

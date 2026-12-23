@@ -13,7 +13,7 @@
   {"n": 11, "say": "Now find another way to make 10.", "ask": "5 and what make 10?", "look_for": {"right": "5 and 5 are a bond to 10.", "mistake": "Says 10: counts all the strawberries."}},
   {"n": 12, "say": "3 strawberries are on one plate.", "ask": "3 and what make 10?", "look_for": {"right": "3 and 7 are a bond to 10.", "mistake": "Says 3: copies the part on the first plate."}},
   {"n": 13, "say": "Count the gaps in the egg box.", "ask": "How many more make 10?", "look_for": {"right": "4 more: 6 and 4 are a bond to 10.", "mistake": "Says 6: counts the pom poms, not the gaps."}},
-  {"n": 14, "say": "10 cars go in 2 car parks.", "ask": "How many in each car park?", "look_for": {"right": "9 and 1 are a bond to 10.", "mistake": "Says 8 and 1: misses a car in the big car park."}},
+  {"n": 14, "say": "10 cars go in 2 parking lots.", "ask": "How many in each parking lot?", "look_for": {"right": "9 and 1 are a bond to 10.", "mistake": "Says 8 and 1: misses a car in the big parking lot."}},
   {"n": 15, "say": "Count the 4 counters, then draw more to make 10.", "ask": "How many counters do you draw?", "look_for": {"right": "4 counters drawn", "mistake": "Draws 4: copies the counters already in the frame."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many counters do you draw?", "look_for": {"right": "3 counters drawn", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Is the ten frame full?", "look_for": {"right": "1: 4 counters drawn · 2: 3 counters drawn", "mistake": "Draws too many, so some are outside the frame."}},

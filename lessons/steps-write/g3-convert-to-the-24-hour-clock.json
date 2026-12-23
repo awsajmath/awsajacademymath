@@ -126,7 +126,21 @@
    "It is a.m., so keep 10.",
    "10:22 a.m. is 10:22."
   ],
-  "answer": "False. 10:22 a.m. is 10:22."
+  "answer": "False. 10:22 a.m. is 10:22.",
+  "pic": {
+   "fp": "t2gczn",
+   "make": [
+    ["Make 10:22 with number cards. The hours come first.", {"k": "cards", "items": [["10", "hours"], ["22", "minutes"]]}],
+    ["Make Wafa's time under it: 22:10. Look at the hours in each time.", [{"k": "cards", "items": [["10", "hours"], ["22", "minutes"]]}, {"k": "cards", "items": [["22", "hours"], ["10", "minutes"]]}]],
+    ["Set a clock to 10:22. It is a.m., the morning. Is it 22 hours after midnight?", {"k": "clock", "times": ["10:22"], "names": ["10:22 a.m."]}]
+   ],
+   "see": [
+    ["Read the clock. Wafa says 22:10. The hours come first: 22.", {"k": "own", "marks": [["line", 62, 82, 116, 82, "o"]]}],
+    ["10:22 a.m. is in the morning. Find it on the day line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"]]}]],
+    ["Now find 22:10 on the day line. Is it in the morning or at night?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"], [1330, "22:10", "r"]]}]],
+    ["So are the 2 times the same? Circle True or False.", [{"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"], [1330, "22:10", "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the time 1 hour 15 minutes after 11:30 p.m., on the 24-hour clock.",
@@ -193,7 +207,21 @@
    "6:20 p.m. is 18:20."
   ],
   "answer": "The time is 18:20.",
-  "note": "Card text has no time (it is on the clock); 6:20 is from the guide."
+  "note": "Card text has no time (it is on the clock); 6:20 is from the guide.",
+  "pic": {
+   "fp": "peew6y",
+   "make": [
+    ["Set a clock to match the picture. The time is 6:20.", {"k": "clock", "times": ["6:20"]}],
+    ["It is evening. Put the p.m. card next to the clock.", [{"k": "clock", "times": ["6:20"]}, {"k": "cards", "items": [["a.m.", "morning"], ["p.m.", "after 12 noon"]], "now": [1]}]],
+    ["Put out number cards from 12. Take 1 step for each hour. 6 p.m. is 6 steps after 12.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "?"], {"j": "+1"}]]}]
+   ],
+   "see": [
+    ["Read the clock. The blue hand is past 6. The red hand is on 4: 20 minutes.", {"k": "own", "crop": [-4, -4, 400, 212]}],
+    ["Look at the moon. It is evening, after 12 noon: p.m.", {"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212]}],
+    ["Find 6 p.m. on the day line. Start at 12:00. Count on 6 hours.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[720, 1080, "+ 6 hours"]], "ask": [1080]}]],
+    ["So write the new hour first. The minutes stay the same.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["6:20 p.m. = [?] : 20"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: which time is 2:35 p.m.",
@@ -341,7 +369,21 @@
    "10:25 a.m. is 10:25."
   ],
   "answer": "The time is 10:25.",
-  "note": "Card text has no time (it is on the clock); 10:25 is from the guide."
+  "note": "Card text has no time (it is on the clock); 10:25 is from the guide.",
+  "pic": {
+   "fp": "qvkldd",
+   "make": [
+    ["Set a clock to match the picture. Read the time.", {"k": "clock", "times": ["10:25"]}],
+    ["It is morning. Put the a.m. card next to the clock.", [{"k": "clock", "times": ["10:25"]}, {"k": "cards", "items": [["a.m.", "morning"], ["p.m.", "after 12 noon"]], "now": [0]}]],
+    ["Look at the 24-hour rule for a.m. and for p.m. Which one do we use now?", {"k": "cards", "items": [["a.m.", "the hour stays"], ["p.m.", "add 12 hours"]]}]
+   ],
+   "see": [
+    ["Read the clock. The blue hand is past 10. The red hand is on 5.", {"k": "own", "crop": [-4, -4, 400, 212]}],
+    ["Look at the sun. It is morning, before 12 noon: a.m.", {"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212]}],
+    ["Find 10 a.m. on the day line. Count 10 hours from 0:00. It is before 12:00.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[0, 600, "10 hours"]]}]],
+    ["So does the hour stay the same in the morning? Write the hour, then the minutes.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["[?] : [?]"]}]]
+   ]
+  }
  },
  "youdo-10": {
   "goal": "We decide: which time is 9:10 p.m.",

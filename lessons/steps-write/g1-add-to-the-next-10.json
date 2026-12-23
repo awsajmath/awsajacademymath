@@ -335,5 +335,68 @@
    "54 + 6 = 60."
   ],
   "answer": "For example, 34 + 6 = 40, 44 + 6 = 50 and 54 + 6 = 60."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Reem right that 72 + 8 = 80?",
+  "steps": [
+   "72 has 2 ones.",
+   "2 + 8 = 10. The ones make a new ten.",
+   "7 tens and 1 new ten is 8 tens.",
+   "So 72 + 8 = 80. Reem is right. Circle Yes."
+  ],
+  "why": "2 and 8 make a ten, so 72 and 8 make the next ten.",
+  "say": [
+   "2 and 8 make 10.",
+   "72 and 8 make 80.",
+   "Reem is right."
+  ],
+  "answer": "Yes. 2 + 8 = 10, so 72 + 8 = 80.",
+  "pic": {
+   "fp": "3y2cr4",
+   "make": [
+    ["Build 72: 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72"}]]}],
+    ["Add 8 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72 + 8", "a": [0, 0, 8]}]]}],
+    ["Put the 2 cubes and 8 cubes on a ten frame. Is it full?", {"k": "gk", "p": [["tf", 2, 8]]}]
+   ],
+   "see": [
+    ["Read what Reem says. Then look at the number line.", [{"k": "own"}, {"k": "eq", "rows": ["2 + 8 = 10", "72 + 8 = 80"]}]],
+    ["Find 72 on the number line. It has 2 ones.", {"k": "own", "marks": [["ring", 80, 104, 36, 32]]}],
+    ["Look at the jump of 8 from 72.", {"k": "own", "marks": [["ring", 80, 104, 36, 32], ["ring", 236, -12, 44, 34]]}],
+    ["Look where the jump ends. Is it the same as Reem's number?", {"k": "own", "marks": [["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}],
+    ["So circle Yes if Reem is right. Circle No if not.", [{"k": "own", "h": 150, "marks": [["ring", 80, 104, 36, 32], ["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Saad right that 56 + 5 = 60?",
+  "steps": [
+   "56 has 6 ones.",
+   "6 + 5 = 11. That is more than 1 ten.",
+   "Find the bond to 10 for 6.",
+   "So 6 + 4 = 10 and 56 + 4 = 60. Circle No. Write 4."
+  ],
+  "why": "6 needs 4 to make a ten, not 5.",
+  "say": [
+   "6 and 4 make 10.",
+   "56 and 4 make 60.",
+   "Saad is not right."
+  ],
+  "answer": "No. 56 + 4 = 60.",
+  "pic": {
+   "fp": "z8ky2x",
+   "make": [
+    ["Build 56: 5 rods and 6 cubes.", {"k": "gk", "p": [["b10", 0, 5, 6, {"lab": "56"}]]}],
+    ["Put the 6 cubes on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["Add Saad's 5 cubes. Do they make just 1 ten?", {"k": "gk", "p": [["tf", 6, 5]]}],
+    ["Take the 5 cubes off. How many more cubes fill the frame?", {"k": "gk", "p": [["tf", 6, 0, {"e": 1}]]}]
+   ],
+   "see": [
+    ["Read what Saad says. Then look at the number line.", [{"k": "own", "crop": [0, 66, 396, 76]}, {"k": "eq", "rows": ["56 + 5 = 60"]}]],
+    ["Find 56 and 60 on the number line.", {"k": "own", "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32]], "crop": [0, -14, 436, 156]}],
+    ["Jump 5 from 56. Do you stop at 60?", {"k": "own", "marks": [["line", 388, 92, 428, 92, "n"], ["line", 414, 82, 414, 102, "n"], ["t", 414, 121, "61", "n", 24], ["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q324 6 414 86", "r"], ["t", 324, 22, "+5", "r", 26]], "crop": [0, -14, 436, 156]}],
+    ["Now jump from 56 to 60. How big is this jump?", {"k": "own", "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q306 16 378 86", "b"], ["t", 306, 28, "?", "b", 28]], "crop": [0, -14, 436, 156]}],
+    ["So circle Yes or No. Then write the missing number.", [{"k": "own", "h": 150, "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q306 16 378 86", "b"], ["t", 306, 28, "?", "b", 28]], "crop": [0, -14, 436, 156]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "56 + [?] = 60", 32]]}]]
+   ]
+  }
  }
 }

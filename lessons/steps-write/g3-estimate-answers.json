@@ -36,20 +36,35 @@
  "ido-0": {
   "goal": "We decide: can Rashid buy the bike and the helmet with QR 900?",
   "steps": [
-   "The bike is QR 437. QR 437 rounds to QR 400.",
-   "The helmet is QR 266. QR 266 rounds to QR 300.",
-   "QR 400 + QR 300 = QR 700.",
-   "QR 700 is less than QR 900.",
-   "So yes: Rashid can buy both. They cost about QR 700."
+   "The bike is QR 437. It rounds to QR 400.",
+   "The helmet is QR 266. It rounds to QR 300.",
+   "Add the rounded prices. Compare the total with QR 900.",
+   "So 400 + 300 = 700. QR 700 is less than QR 900. Yes, Rashid can buy both."
   ],
-  "why": "About QR 700 is less than QR 900, so Rashid has enough riyals.",
+  "why": "The estimate is less than QR 900. Rashid has enough money.",
   "say": [
    "Round each price.",
    "400 + 300 = 700.",
    "700 is less than 900.",
    "Rashid can buy both."
   ],
-  "answer": "Yes: Rashid can buy both. They cost about QR 700."
+  "answer": "Yes, Rashid can buy both. They cost about QR 700.",
+  "pic": {
+   "fp": "19w1jhf",
+   "make": [
+    ["Put down QR 437 for the bike. It is 4 hundreds and QR 37 more.", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100"]], ["mon", ["n10", "n10", "n10", "n5", "n1", "n1"]]]}],
+    ["37 is less than 50. Take it away. The bike is about QR 400.", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100"]], ["mon", ["n10", "n10", "n10", "n5", "n1", "n1"], {"x": [0, 1, 2, 3, 4, 5]}]]}],
+    ["The helmet is QR 266. 66 is more than 50. Put one more QR 100 in its place.", {"k": "gk", "p": [["mon", ["n100", "n100"]], ["mon", ["n50", "n10", "n5", "n1"], {"x": [0, 1, 2, 3]}], ["mon", ["n100"], {"lab": "one more QR 100"}]]}],
+    ["Rashid has QR 900. Pay about QR 400 and QR 300. Is there enough money?", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100", "n100", "n100", "n100", "n100", "n100"], {"lab": "Rashid: QR 900"}], ["row", ["mon", ["n100", "n100", "n100", "n100"], {"lab": "bike"}], ["mon", ["n100", "n100", "n100"], {"lab": "helmet"}], {"gap": 30}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 900, QR 437 and QR 266. Find the 2 prices on the lines.", [{"k": "own", "marks": [["ring", 116, 4, 50, 30], ["ring", 203, 137, 50, 30]]}, {"k": "story", "nums": ["QR 900", "QR 437", "QR 266"]}]],
+    ["The bike is QR 437. It is between 400 and 500. It is nearer to 400.", {"k": "own", "marks": [["ring", 6, 92, 48, 28], ["arrow", 138, 88, 44, 88, "r"]]}],
+    ["The helmet is QR 266. It is between 200 and 300. It is nearer to 300.", {"k": "own", "marks": [["ring", 6, 92, 48, 28], ["ring", 306, 227, 48, 25], ["arrow", 231, 218, 318, 218, "r"]]}],
+    ["Draw a bar for the QR 900. Put the 2 estimates under it.", [{"k": "own", "marks": [["ring", 6, 92, 48, 28], ["ring", 306, 225, 48, 28]], "h": 170}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}]],
+    ["So add the 2 estimates. Compare with QR 900. Write Yes or No.", [{"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: an estimate of 5,867 − 2,134.",

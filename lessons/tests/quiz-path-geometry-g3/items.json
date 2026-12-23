@@ -320,41 +320,43 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Write 2 attributes of this shape.",
-       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 1",
-       "accept": [
-        "4; 1",
-        "4, 1"
+       "prompt": "A shape has 4 equal sides and no right angles. Circle the name.",
+       "form_prompt": "A shape has 4 equal sides and no right angles. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) square",
+        "b) rhombus",
+        "c) rectangle"
        ],
-       "paper_answer": "4 sides; 1 pair of parallel sides",
-       "answer_full": "4 sides; 1 pair of parallel sides",
+       "answer": "b) rhombus",
+       "accept": [
+        "b) rhombus",
+        "b",
+        "rhombus"
+       ],
+       "paper_answer": "b) rhombus",
+       "answer_full": "b) rhombus",
        "points": 1,
-       "help": "Write 2 attributes of this shape.",
-       "read_aloud": "Write 2 attributes of this shape.",
+       "help": "A shape has 4 equal sides and no right angles. Circle the name. Is it a) square, b) rhombus or c) rectangle?",
+       "read_aloud": "A shape has 4 equal sides and no right angles. Circle the name. Is it a) square, b) rhombus or c) rectangle?",
        "model_boxes": false,
-       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
-       "scoring": "teacher",
-       "picture": true,
+       "answer_line": "a) square b) rhombus c) rectangle",
+       "scoring": "auto",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g3/w01.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
         "slug": "g3-quadrilaterals",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "qshape"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

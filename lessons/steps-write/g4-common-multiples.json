@@ -81,7 +81,21 @@
    "is a common multiple.",
    "20, 40, 60, 80 and 100."
   ],
-  "answer": "The common multiples of 4 and 10 are 20, 40, 60, 80 and 100."
+  "answer": "The common multiples of 4 and 10 are 20, 40, 60, 80 and 100.",
+  "pic": {
+   "fp": "14514dw",
+   "make": [
+    ["Make a tower of 10 cubes. Put 2 towers of 4 cubes above it.", {"k": "bar", "rows": [{"lab": "4s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 7, "8"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10"]]}]}],
+    ["Add 1 more tower of 4. The rows end at 12 and 10. They do not end together.", {"k": "bar", "rows": [{"lab": "4s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 11, "12"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10"]]}]}],
+    ["Put a tower at the end of the shorter row. Go on. Stop when the rows end together.", {"k": "bar", "rows": [{"lab": "4s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 11, "12"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 19, "20"]]}]}]
+   ],
+   "see": [
+    ["Look at the shaded squares: 4, 8, 12 ... These are the multiples of 4.", {"k": "own", "marks": [["ring", 124, 4, 40, 40], ["ring", 284, 4, 40, 40], ["ring", 44, 44, 40, 40]]}],
+    ["Look at the numbers with a circle. These are the multiples of 10.", {"k": "own", "marks": [["path", "M364,4 L404,4 L404,404 L364,404 Z", "g"]]}],
+    ["Look at 10. It has a circle, but it is not shaded. It is not a common multiple.", {"k": "own", "marks": [["path", "M364,4 L404,4 L404,404 L364,404 Z", "g"], ["ring", 364, 4, 40, 40]]}],
+    ["So look at each number with a circle. Write the ones that are shaded too.", {"k": "own", "marks": [["path", "M364,4 L404,4 L404,404 L364,404 Z", "g"]]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the common multiples of 3 and 5 in the lists.",
@@ -89,7 +103,7 @@
    "List the 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
    "List the 5s: 5, 10, 15, 20, 25, 30 ...",
    "Ring each number in both lists.",
-   "So the common multiples of 3 and 5 are 15 and 30."
+   "So 15 and 30 are in both lists. They are common multiples of 3 and 5."
   ],
   "why": "15 = 3 × 5 = 5 × 3 and 30 = 3 × 10 = 5 × 6.",
   "say": [
@@ -97,7 +111,7 @@
    "in both times tables.",
    "15 and 30."
   ],
-  "answer": "The common multiples of 3 and 5 are 15 and 30."
+  "answer": "15 and 30 are in both lists. They are common multiples of 3 and 5."
  },
  "ido-2": {
   "goal": "We find: the first common multiple of 8 and 12, listing the greater number first.",
@@ -147,23 +161,53 @@
    "2 only: 4, 14, 40.",
    "9 only: 9, 27, 45."
   ],
-  "answer": "Both: 18 and 36. Multiples of 2 only: 4, 14 and 40. Multiples of 9 only: 9, 27 and 45."
+  "answer": "Both: 18 and 36. Multiples of 2 only: 4, 14 and 40. Multiples of 9 only: 9, 27 and 45.",
+  "pic": {
+   "fp": "16nwtkq",
+   "make": [
+    ["Write the 8 numbers on cards. Put 2 hoops on the table. The hoops overlap.", [{"k": "cards", "items": ["4", "9", "14", "18", "27", "36", "40", "45"], "w": 8}, {"k": "own", "marks": []}]],
+    ["Take 14 cubes. Make groups of 2. No cubes are left. 14 is a multiple of 2.", {"k": "grp", "n": 7, "each": 2, "as": "cube"}],
+    ["Now make a group of 9. 5 cubes are left over. 14 is not a multiple of 9.", {"k": "grp", "n": 1, "each": 9, "as": "cube", "left": 5}],
+    ["Put 14 only in the 2s hoop. Test each other card the same way.", [{"k": "cards", "items": ["4", "9", "14", "18", "27", "36", "40", "45"], "w": 8, "dim": [2]}, {"k": "own", "marks": [["t", 195, 141, "14", "r", 30]]}]]
+   ],
+   "see": [
+    ["Look at the middle. It is in both circles. A number here is a multiple of 2 and of 9.", {"k": "own", "marks": [["path", "M300,67.3 A95,95 0 0 1 300,214.7 A95,95 0 0 1 300,67.3 Z", "r"]]}],
+    ["Ask: is it in the 2s? The ones digit is 0, 2, 4, 6 or 8. 14: yes. 27: no.", {"k": "tab", "head": ["number", "4", "9", "14", "18", "27", "36", "40", "45"], "rows": [["in the 2s?", "", "", "yes", "", "no", "", "", ""], ["in the 9s?", "", "", "", "", "", "", "", ""]], "first": true}],
+    ["Ask: is it in the 9s? Jump in 9s. 27: yes. 14: no.", [{"k": "line", "lo": 0, "hi": 45, "step": 1, "lab": [0, 9, 14, 18, 27, 36, 45], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"]], "ring": [14, 27]}, {"k": "tab", "head": ["number", "4", "9", "14", "18", "27", "36", "40", "45"], "rows": [["in the 2s?", "", "", "yes", "", "no", "", "", ""], ["in the 9s?", "", "", "no", "", "yes", "", "", ""]], "first": true}]],
+    ["14 goes only in the 2s circle. 27 goes only in the 9s circle.", {"k": "own", "marks": [["t", 195, 141, "14", "r", 30], ["t", 405, 141, "27", "r", 30]]}],
+    ["So ask the 2 questions for each number. Yes and yes: it goes in the middle.", [{"k": "tab", "head": ["number", "4", "9", "14", "18", "27", "36", "40", "45"], "rows": [["in the 2s?", "", "", "yes", "", "no", "", "", ""], ["in the 9s?", "", "", "no", "", "yes", "", "", ""]], "first": true}, {"k": "own", "marks": [["t", 195, 141, "14", "r", 30], ["t", 405, 141, "27", "r", 30]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Joud right that the first common multiple of 6 and 10 is 60?",
   "steps": [
    "Write the 10s: 10, 20, 30, 40, 50, 60.",
-   "Check each in the 6s: 6, 12, 18, 24, 30.",
-   "30 is in both rows, and it comes before 60.",
-   "So circle No. The first common multiple is 30."
+   "Write the 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60.",
+   "60 is in both rows. Look for a smaller number in both rows.",
+   "So circle No. 6 × 5 = 30 and 10 × 3 = 30. The first common multiple is 30."
   ],
-  "why": "30 = 6 × 5 = 10 × 3. 60 is a common multiple, but 30 comes first.",
+  "why": "6 × 10 is always a common multiple. But a smaller one can come first.",
   "say": [
-   "The first common multiple is 30.",
-   "6 × 5 = 30.",
-   "10 × 3 = 30."
+   "Count in 10s. Count in 6s.",
+   "30 is in both.",
+   "30 comes before 60."
   ],
-  "answer": "No. 60 is a common multiple, but 30 comes first."
+  "answer": "No. 60 is a common multiple, but the first common multiple is 30.",
+  "pic": {
+   "fp": "1ypa838",
+   "make": [
+    ["Make a tower of 10 cubes. Put a tower of 6 cubes above it.", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 5, "6"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10"]]}]}],
+    ["Add a tower of 6. The rows end at 12 and 10. They do not end together.", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 11, "12"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10"]]}]}],
+    ["Put a tower at the end of the shorter row. Go on. Do the rows end together before 60?", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 11, "12"]]}, {"lab": "10s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 19, "20"]]}]}]
+   ],
+   "see": [
+    ["Look at what Joud says. 60 is a common multiple. Is it the first one?", {"k": "own", "marks": [["path", "M12,46 H440 V106 H12 Z", "g"]]}],
+    ["Jump in 10s from 0 to 60. The jumps end on the multiples of 10.", {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"]]}],
+    ["Jump in 6s under the line: 6, 12, 18, 24. Not one of these is in the 10s.", {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [0, 6, "6", "b"], [6, 12, "6", "b"], [12, 18, "6", "b"], [18, 24, "6", "b"]]}],
+    ["So go on with the 6s. Is 60 the first place where they meet? Circle Yes or No.", [{"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [0, 6, "6", "b"], [6, 12, "6", "b"], [12, 18, "6", "b"], [18, 24, "6", "b"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: when Bus A and Bus B next leave together.",
@@ -184,159 +228,16 @@
   "pic": {
    "fp": "9qyvwk",
    "make": [
-    [
-     "Set 2 clocks to 8:00. One is for Bus A, one is for Bus B.",
-     {
-      "k": "clock",
-      "times": [
-       "8:00",
-       "8:00"
-      ],
-      "names": [
-       "Bus A",
-       "Bus B"
-      ]
-     }
-    ],
-    [
-     "Bus A: move the big hand 10 minutes. Bus B: move it 15 minutes.",
-     {
-      "+": 1,
-      "times": [
-       "8:10",
-       "8:15"
-      ]
-     }
-    ],
-    [
-     "Bus A is behind. Move it 10 minutes more. The times are not the same yet.",
-     {
-      "+": 1,
-      "times": [
-       "8:20",
-       "8:15"
-      ]
-     }
-    ],
-    [
-     "Keep moving the clock that is behind. Stop when both clocks show the same time.",
-     {
-      "+": 1,
-      "names": [
-       "Bus A: 10 more",
-       "Bus B: 15 more"
-      ]
-     }
-    ]
+    ["Set 2 clocks to 8:00. One is for Bus A, one is for Bus B.", {"k": "clock", "times": ["8:00", "8:00"], "names": ["Bus A", "Bus B"]}],
+    ["Bus A: move the big hand 10 minutes. Bus B: move it 15 minutes.", {"+": 1, "times": ["8:10", "8:15"]}],
+    ["Bus A is behind. Move it 10 minutes more. The times are not the same yet.", {"+": 1, "times": ["8:20", "8:15"]}],
+    ["Keep moving the clock that is behind. Stop when both clocks show the same time.", {"+": 1, "names": ["Bus A: 10 more", "Bus B: 15 more"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 10 minutes, 15 minutes and 8:00.",
-     {
-      "k": "story",
-      "nums": [
-       "10 minutes",
-       "15 minutes",
-       "8:00"
-      ],
-      "q": "When do they next leave together?"
-     }
-    ],
-    [
-     "Draw a time line from 8:00. Bus A leaves every 10 minutes. Jump in 10s above the line.",
-     {
-      "k": "line",
-      "lo": 480,
-      "hi": 525,
-      "step": 5,
-      "fmt": "t",
-      "lab": [
-       480,
-       490,
-       495,
-       500,
-       520,
-       525
-      ],
-      "jumps": [
-       [
-        480,
-        490,
-        "10"
-       ],
-       [
-        490,
-        500,
-        "10"
-       ],
-       [
-        500,
-        510,
-        "10"
-       ],
-       [
-        510,
-        520,
-        "10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Bus B leaves every 15 minutes. Jump in 15s under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        480,
-        490,
-        "10"
-       ],
-       [
-        490,
-        500,
-        "10"
-       ],
-       [
-        500,
-        510,
-        "10"
-       ],
-       [
-        510,
-        520,
-        "10"
-       ],
-       [
-        480,
-        495,
-        "15",
-        "b"
-       ],
-       [
-        495,
-        510,
-        "15",
-        "b"
-       ],
-       [
-        510,
-        525,
-        "15",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the first time after 8:00 where both jumps land.",
-     {
-      "+": 1,
-      "ask": [
-       510
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 10 minutes, 15 minutes and 8:00.", {"k": "story", "nums": ["10 minutes", "15 minutes", "8:00"], "q": "When do they next leave together?"}],
+    ["Draw a time line from 8:00. Bus A leaves every 10 minutes. Jump in 10s above the line.", {"k": "line", "lo": 480, "hi": 525, "step": 5, "fmt": "t", "lab": [480, 490, 495, 500, 520, 525], "jumps": [[480, 490, "10"], [490, 500, "10"], [500, 510, "10"], [510, 520, "10"]]}],
+    ["Bus B leaves every 15 minutes. Jump in 15s under the line.", {"+": 1, "jumps": [[480, 490, "10"], [490, 500, "10"], [500, 510, "10"], [510, 520, "10"], [480, 495, "15", "b"], [495, 510, "15", "b"], [510, 525, "15", "b"]]}],
+    ["So write the first time after 8:00 where both jumps land.", {"+": 1, "ask": [510]}]
    ]
   }
  },
@@ -359,237 +260,15 @@
   "pic": {
    "fp": "o642s3",
    "make": [
-    [
-     "Take rods of 5 cubes. Lay them end to end. Count: 5, 10, 15, 20, 25, 30.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "5s",
-        "n": [
-         6,
-         5,
-         "5",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Take rods of 10 cubes. Lay them under the 5s. Count: 10, 20, 30.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "5s",
-        "n": [
-         6,
-         5,
-         "5",
-         "g"
-        ]
-       },
-       {
-        "lab": "10s",
-        "n": [
-         3,
-         10,
-         "10",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put a finger where a 5 rod and a 10 rod end together. Say how many cubes.",
-     {
-      "+": 1
-     }
-    ]
+    ["Take rods of 5 cubes. Lay them end to end. Count: 5, 10, 15, 20, 25, 30.", {"k": "bar", "rows": [{"lab": "5s", "n": [6, 5, "5", "g"]}]}],
+    ["Take rods of 10 cubes. Lay them under the 5s. Count: 10, 20, 30.", {"k": "bar", "rows": [{"lab": "5s", "n": [6, 5, "5", "g"]}, {"lab": "10s", "n": [3, 10, "10", "o"]}]}],
+    ["Put a finger where a 5 rod and a 10 rod end together. Say how many cubes.", {"+": 1}]
    ],
    "see": [
-    [
-     "Draw a number line to 30. Jump in 5s above it. These are multiples of 5.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 1,
-      "lab": 5,
-      "jumps": [
-       [
-        0,
-        5,
-        "5"
-       ],
-       [
-        5,
-        10,
-        "5"
-       ],
-       [
-        10,
-        15,
-        "5"
-       ],
-       [
-        15,
-        20,
-        "5"
-       ],
-       [
-        20,
-        25,
-        "5"
-       ],
-       [
-        25,
-        30,
-        "5"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump in 10s under it. These are multiples of 10.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        5,
-        "5"
-       ],
-       [
-        5,
-        10,
-        "5"
-       ],
-       [
-        10,
-        15,
-        "5"
-       ],
-       [
-        15,
-        20,
-        "5"
-       ],
-       [
-        20,
-        25,
-        "5"
-       ],
-       [
-        25,
-        30,
-        "5"
-       ],
-       [
-        0,
-        10,
-        "10",
-        "b"
-       ],
-       [
-        10,
-        20,
-        "10",
-        "b"
-       ],
-       [
-        20,
-        30,
-        "10",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 5. Only the 5s land there. It is not a common multiple.",
-     {
-      "+": 1,
-      "ring": [
-       5
-      ]
-     }
-    ],
-    [
-     "So circle each number where both jumps land.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 30,
-       "step": 1,
-       "lab": 5,
-       "jumps": [
-        [
-         0,
-         5,
-         "5"
-        ],
-        [
-         5,
-         10,
-         "5"
-        ],
-        [
-         10,
-         15,
-         "5"
-        ],
-        [
-         15,
-         20,
-         "5"
-        ],
-        [
-         20,
-         25,
-         "5"
-        ],
-        [
-         25,
-         30,
-         "5"
-        ],
-        [
-         0,
-         10,
-         "10",
-         "b"
-        ],
-        [
-         10,
-         20,
-         "10",
-         "b"
-        ],
-        [
-         20,
-         30,
-         "10",
-         "b"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "5",
-        "10",
-        "15",
-        "20",
-        "25",
-        "30"
-       ]
-      }
-     ]
-    ]
+    ["Draw a number line to 30. Jump in 5s above it. These are multiples of 5.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"]]}],
+    ["Jump in 10s under it. These are multiples of 10.", {"+": 1, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"]]}],
+    ["Look at 5. Only the 5s land there. It is not a common multiple.", {"+": 1, "ring": [5]}],
+    ["So circle each number where both jumps land.", [{"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"]]}, {"k": "cards", "items": ["5", "10", "15", "20", "25", "30"]}]]
    ]
   }
  },
@@ -628,245 +307,17 @@
   "pic": {
    "fp": "qrdqlj",
    "make": [
-    [
-     "Take a chart of the days in March. Both swim on day 1. Color it for Noor. Ring it for Ali.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 31,
-      "shade": [
-       1
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Noor swims every 3 days. Color 4, 7, 10 and go on to 22.",
-     {
-      "+": 1,
-      "shade": [
-       1,
-       4,
-       7,
-       10,
-       13,
-       16,
-       19,
-       22
-      ]
-     }
-    ],
-    [
-     "Ali swims every 10 days. Ring 11 and 21. Noor does not swim on those days.",
-     {
-      "+": 1,
-      "shade": [
-       1,
-       4,
-       7,
-       10,
-       13,
-       16,
-       19,
-       22
-      ],
-      "ring": [
-       1,
-       11,
-       21
-      ]
-     }
-    ],
-    [
-     "Keep going for Noor and for Ali. Stop at the first day with both.",
-     {
-      "+": 1
-     }
-    ]
+    ["Take a chart of the days in March. Both swim on day 1. Color it for Noor. Ring it for Ali.", {"k": "sq100", "nums": true, "upto": 31, "shade": [1], "ring": [1]}],
+    ["Noor swims every 3 days. Color 4, 7, 10 and go on to 22.", {"+": 1, "shade": [1, 4, 7, 10, 13, 16, 19, 22]}],
+    ["Ali swims every 10 days. Ring 11 and 21. Noor does not swim on those days.", {"+": 1, "shade": [1, 4, 7, 10, 13, 16, 19, 22], "ring": [1, 11, 21]}],
+    ["Keep going for Noor and for Ali. Stop at the first day with both.", {"+": 1}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 3 days, 10 days and 1 March.",
-     {
-      "k": "story",
-      "nums": [
-       "3 days",
-       "10 days",
-       "1 March"
-      ],
-      "q": "When do they next swim on the same day?"
-     }
-    ],
-    [
-     "Count the days after 1 March. Noor swims every 3 days. Jump in 3s above the line.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 1,
-      "lab": [
-       0,
-       10,
-       20
-      ],
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ],
-       [
-        3,
-        6,
-        "3"
-       ],
-       [
-        6,
-        9,
-        "3"
-       ],
-       [
-        9,
-        12,
-        "3"
-       ],
-       [
-        12,
-        15,
-        "3"
-       ],
-       [
-        15,
-        18,
-        "3"
-       ],
-       [
-        18,
-        21,
-        "3"
-       ],
-       [
-        21,
-        24,
-        "3"
-       ],
-       [
-        24,
-        27,
-        "3"
-       ],
-       [
-        27,
-        30,
-        "3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Ali swims every 10 days. Jump in 10s under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        3,
-        "3"
-       ],
-       [
-        3,
-        6,
-        "3"
-       ],
-       [
-        6,
-        9,
-        "3"
-       ],
-       [
-        9,
-        12,
-        "3"
-       ],
-       [
-        12,
-        15,
-        "3"
-       ],
-       [
-        15,
-        18,
-        "3"
-       ],
-       [
-        18,
-        21,
-        "3"
-       ],
-       [
-        21,
-        24,
-        "3"
-       ],
-       [
-        24,
-        27,
-        "3"
-       ],
-       [
-        27,
-        30,
-        "3"
-       ],
-       [
-        0,
-        10,
-        "10",
-        "b"
-       ],
-       [
-        10,
-        20,
-        "10",
-        "b"
-       ],
-       [
-        20,
-        30,
-        "10",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "The jumps first land together at 30. That is 30 days after 1 March.",
-     {
-      "+": 1,
-      "ring": [
-       30
-      ]
-     }
-    ],
-    [
-     "So count on 30 days from 1 March and write the date.",
-     {
-      "k": "open",
-      "stops": [
-       "1 March",
-       "?"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 30 days"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 3 days, 10 days and 1 March.", {"k": "story", "nums": ["3 days", "10 days", "1 March"], "q": "When do they next swim on the same day?"}],
+    ["Count the days after 1 March. Noor swims every 3 days. Jump in 3s above the line.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 10, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"]]}],
+    ["Ali swims every 10 days. Jump in 10s under the line.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"]]}],
+    ["The jumps first land together at 30. That is 30 days after 1 March.", {"+": 1, "ring": [30]}],
+    ["So count on 30 days from 1 March and write the date.", {"k": "open", "stops": ["1 March", "?"], "jumps": [[0, 1, "+ 30 days"]]}]
    ]
   }
  },
@@ -910,7 +361,7 @@
    "Count on in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
    "Count on in 9s: 9, 18, 27, 36 ... 90.",
    "Ring each number in both lists.",
-   "So the common multiples are 9, 18 and 27."
+   "So 9, 18 and 27 are in both lists. They are common multiples."
   ],
   "why": "9, 18 and 27 are in the 3s list and the 9s list. Every multiple of 9 is a multiple of 3.",
   "say": [
@@ -918,7 +369,22 @@
    "in both times tables.",
    "9, 18 and 27."
   ],
-  "answer": "The common multiples of 3 and 9 in the lists are 9, 18 and 27."
+  "answer": "The common multiples of 3 and 9 in the lists are 9, 18 and 27.",
+  "pic": {
+   "fp": "f1fvbe",
+   "make": [
+    ["Make a tower of 9 cubes. Put 2 towers of 3 cubes above it.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 5, "6"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 8, "9"]]}]}],
+    ["Add towers of 3 until the rows end together. Say the number.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 5, "6"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 8, "9"]]}]}],
+    ["Now put 1 more tower of 9. Go on with the 3s. Look for the next place.", {"k": "bar", "rows": [{"lab": "3s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 11, "12"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 17, "18"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 rows. The top row is the 3s. The bottom row is the 9s.", {"k": "own"}],
+    ["Jump in 3s: 3, 6, 9, 12. Write the numbers in the 3s row.", [{"k": "own", "marks": [["t", 146, 32, "6", "r", 26], ["t", 198, 32, "9", "r", 26], ["t", 250, 32, "12", "r", 26]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]]}]],
+    ["Jump in 9s under the line: 9, 18. Write the numbers in the 9s row.", [{"k": "own", "marks": [["t", 146, 32, "6", "r", 26], ["t", 198, 32, "9", "r", 26], ["t", 250, 32, "12", "r", 26], ["t", 146, 98, "18", "r", 26]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [0, 9, "9", "b"], [9, 18, "9", "b"]]}]],
+    ["Look at 12. It is in the 3s row, not in the 9s row. Do not ring it.", [{"k": "own", "marks": [["t", 146, 32, "6", "r", 26], ["t", 198, 32, "9", "r", 26], ["t", 250, 32, "12", "r", 26], ["t", 146, 98, "18", "r", 26], ["ring", 222, 2, 56, 60]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [0, 9, "9", "b"], [9, 18, "9", "b"]]}]],
+    ["So finish both rows. Then ring each number that is in both rows.", {"k": "own", "marks": [["t", 146, 32, "6", "r", 26], ["t", 198, 32, "9", "r", 26], ["t", 250, 32, "12", "r", 26], ["t", 146, 98, "18", "r", 26]]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: true or false for each common multiple claim.",
@@ -940,201 +406,15 @@
   "pic": {
    "fp": "15fvvlt",
    "make": [
-    [
-     "36: Lay 9 rods of 4. Lay 4 rods of 9 under them. Do the rows end together?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "4s",
-        "n": [
-         9,
-         4,
-         "4",
-         "g"
-        ]
-       },
-       {
-        "lab": "9s",
-        "n": [
-         4,
-         9,
-         "9",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "20: Lay 5 rods of 4. Lay rods of 6 under them. Does a 6 rod end at 20?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "4s",
-        "n": [
-         5,
-         4,
-         "4",
-         "g"
-        ]
-       },
-       {
-        "lab": "6s",
-        "n": [
-         4,
-         6,
-         "6",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "30: Lay 10 rods of 3. Lay 6 rods of 5 under them. Do the rows end together?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "3s",
-        "n": [
-         10,
-         3,
-         "3",
-         "g"
-        ]
-       },
-       {
-        "lab": "5s",
-        "n": [
-         6,
-         5,
-         "5",
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["36: Lay 9 rods of 4. Lay 4 rods of 9 under them. Do the rows end together?", {"k": "bar", "rows": [{"lab": "4s", "n": [9, 4, "4", "g"]}, {"lab": "9s", "n": [4, 9, "9", "o"]}]}],
+    ["20: Lay 5 rods of 4. Lay rods of 6 under them. Does a 6 rod end at 20?", {"k": "bar", "rows": [{"lab": "4s", "n": [5, 4, "4", "g"]}, {"lab": "6s", "n": [4, 6, "6", "o"]}]}],
+    ["30: Lay 10 rods of 3. Lay 6 rods of 5 under them. Do the rows end together?", {"k": "bar", "rows": [{"lab": "3s", "n": [10, 3, "3", "g"]}, {"lab": "5s", "n": [6, 5, "5", "o"]}]}]
    ],
    "see": [
-    [
-     "Shade the 4s. Ring the 9s. Look at 36. Is it shaded and ringed?",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 40,
-      "shade": [
-       4,
-       8,
-       12,
-       16,
-       20,
-       24,
-       28,
-       32,
-       36,
-       40
-      ],
-      "ring": [
-       9,
-       18,
-       27,
-       36
-      ]
-     }
-    ],
-    [
-     "Shade the 4s. Ring the 6s. Look at 20. Is it shaded and ringed?",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 40,
-      "shade": [
-       4,
-       8,
-       12,
-       16,
-       20,
-       24,
-       28,
-       32,
-       36,
-       40
-      ],
-      "ring": [
-       6,
-       12,
-       18,
-       24,
-       30,
-       36
-      ]
-     }
-    ],
-    [
-     "Shade the 3s. Ring the 5s. Look at 30. Is it shaded and ringed?",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 40,
-      "shade": [
-       3,
-       6,
-       9,
-       12,
-       15,
-       18,
-       21,
-       24,
-       27,
-       30,
-       33,
-       36,
-       39
-      ],
-      "ring": [
-       5,
-       10,
-       15,
-       20,
-       25,
-       30,
-       35,
-       40
-      ]
-     }
-    ],
-    [
-     "So circle True when the number is in both tables. Circle False when it is not.",
-     {
-      "k": "tab",
-      "head": [
-       "Number",
-       "First table",
-       "Second table"
-      ],
-      "rows": [
-       [
-        "36",
-        "in the 4s?",
-        "in the 9s?"
-       ],
-       [
-        "20",
-        "in the 4s?",
-        "in the 6s?"
-       ],
-       [
-        "30",
-        "in the 3s?",
-        "in the 5s?"
-       ]
-      ]
-     }
-    ]
+    ["Shade the 4s. Ring the 9s. Look at 36. Is it shaded and ringed?", {"k": "sq100", "nums": true, "upto": 40, "shade": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "ring": [9, 18, 27, 36]}],
+    ["Shade the 4s. Ring the 6s. Look at 20. Is it shaded and ringed?", {"k": "sq100", "nums": true, "upto": 40, "shade": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "ring": [6, 12, 18, 24, 30, 36]}],
+    ["Shade the 3s. Ring the 5s. Look at 30. Is it shaded and ringed?", {"k": "sq100", "nums": true, "upto": 40, "shade": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39], "ring": [5, 10, 15, 20, 25, 30, 35, 40]}],
+    ["So circle True when the number is in both tables. Circle False when it is not.", {"k": "tab", "head": ["Number", "First table", "Second table"], "rows": [["36", "in the 4s?", "in the 9s?"], ["20", "in the 4s?", "in the 6s?"], ["30", "in the 3s?", "in the 5s?"]]}]
    ]
   }
  },
@@ -1152,7 +432,21 @@
    "is a common multiple.",
    "18, 36 and 54."
   ],
-  "answer": "The common multiples of 6 and 9 are 18, 36 and 54."
+  "answer": "The common multiples of 6 and 9 are 18, 36 and 54.",
+  "pic": {
+   "fp": "fo9kmd",
+   "make": [
+    ["Make a tower of 9 cubes. Put a tower of 6 cubes above it.", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 5, "6"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 8, "9"]]}]}],
+    ["Add a tower of 6. The rows end at 12 and 9. They do not end together.", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 11, "12"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 8, "9"]]}]}],
+    ["Put a tower at the end of the shorter row. Go on. Stop when the rows end together.", {"k": "bar", "rows": [{"lab": "6s", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 11, "12"]]}, {"lab": "9s", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 17, "18"]]}]}]
+   ],
+   "see": [
+    ["Count in 6s: 6, 12, 18 ... Shade each number up to 60.", {"k": "own", "marks": [["fill", 205, 5, 38, 38, "b"], ["fill", 45, 45, 38, 38, "b"], ["fill", 285, 45, 38, 38, "b"], ["fill", 125, 85, 38, 38, "b"], ["fill", 365, 85, 38, 38, "b"], ["fill", 205, 125, 38, 38, "b"], ["fill", 45, 165, 38, 38, "b"], ["fill", 285, 165, 38, 38, "b"], ["fill", 125, 205, 38, 38, "b"], ["fill", 365, 205, 38, 38, "b"], ["t", 224, 24.5, "6", "k", 22], ["t", 64, 64.5, "12", "k", 22], ["t", 304, 64.5, "18", "k", 22], ["t", 144, 104.5, "24", "k", 22], ["t", 384, 104.5, "30", "k", 22], ["t", 224, 144.5, "36", "k", 22], ["t", 64, 184.5, "42", "k", 22], ["t", 304, 184.5, "48", "k", 22], ["t", 144, 224.5, "54", "k", 22], ["t", 384, 224.5, "60", "k", 22]]}],
+    ["Count in 9s. Ring 9 first. Then count on 9 more each time.", {"k": "own", "marks": [["fill", 205, 5, 38, 38, "b"], ["fill", 45, 45, 38, 38, "b"], ["fill", 285, 45, 38, 38, "b"], ["fill", 125, 85, 38, 38, "b"], ["fill", 365, 85, 38, 38, "b"], ["fill", 205, 125, 38, 38, "b"], ["fill", 45, 165, 38, 38, "b"], ["fill", 285, 165, 38, 38, "b"], ["fill", 125, 205, 38, 38, "b"], ["fill", 365, 205, 38, 38, "b"], ["path", "M327,24 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "r"], ["t", 224, 24.5, "6", "k", 22], ["t", 64, 64.5, "12", "k", 22], ["t", 304, 64.5, "18", "k", 22], ["t", 144, 104.5, "24", "k", 22], ["t", 384, 104.5, "30", "k", 22], ["t", 224, 144.5, "36", "k", 22], ["t", 64, 184.5, "42", "k", 22], ["t", 304, 184.5, "48", "k", 22], ["t", 144, 224.5, "54", "k", 22], ["t", 384, 224.5, "60", "k", 22]]}],
+    ["Look at 9. It has a ring, but it is not shaded. It is not a common multiple.", {"k": "own", "marks": [["fill", 205, 5, 38, 38, "b"], ["fill", 45, 45, 38, 38, "b"], ["fill", 285, 45, 38, 38, "b"], ["fill", 125, 85, 38, 38, "b"], ["fill", 365, 85, 38, 38, "b"], ["fill", 205, 125, 38, 38, "b"], ["fill", 45, 165, 38, 38, "b"], ["fill", 285, 165, 38, 38, "b"], ["fill", 125, 205, 38, 38, "b"], ["fill", 365, 205, 38, 38, "b"], ["path", "M327,24 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "r"], ["t", 224, 24.5, "6", "k", 22], ["t", 64, 64.5, "12", "k", 22], ["t", 304, 64.5, "18", "k", 22], ["t", 144, 104.5, "24", "k", 22], ["t", 384, 104.5, "30", "k", 22], ["t", 224, 144.5, "36", "k", 22], ["t", 64, 184.5, "42", "k", 22], ["t", 304, 184.5, "48", "k", 22], ["t", 144, 224.5, "54", "k", 22], ["t", 384, 224.5, "60", "k", 22]]}],
+    ["So ring the other multiples of 9. Write the numbers that are shaded and ringed.", {"k": "own", "marks": [["fill", 205, 5, 38, 38, "b"], ["fill", 45, 45, 38, 38, "b"], ["fill", 285, 45, 38, 38, "b"], ["fill", 125, 85, 38, 38, "b"], ["fill", 365, 85, 38, 38, "b"], ["fill", 205, 125, 38, 38, "b"], ["fill", 45, 165, 38, 38, "b"], ["fill", 285, 165, 38, 38, "b"], ["fill", 125, 205, 38, 38, "b"], ["fill", 365, 205, 38, 38, "b"], ["path", "M327,24 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "r"], ["t", 224, 24.5, "6", "k", 22], ["t", 64, 64.5, "12", "k", 22], ["t", 304, 64.5, "18", "k", 22], ["t", 144, 104.5, "24", "k", 22], ["t", 384, 104.5, "30", "k", 22], ["t", 224, 144.5, "36", "k", 22], ["t", 64, 184.5, "42", "k", 22], ["t", 304, 184.5, "48", "k", 22], ["t", 144, 224.5, "54", "k", 22], ["t", 384, 224.5, "60", "k", 22]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which is the first common multiple of 9 and 12?",
@@ -1172,254 +466,16 @@
   "pic": {
    "fp": "ki4rto",
    "make": [
-    [
-     "Take a rod of 12 cubes and a rod of 9 cubes. Lay them side by side.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "12s",
-        "n": [
-         1,
-         12,
-         "12",
-         "o"
-        ]
-       },
-       {
-        "lab": "9s",
-        "n": [
-         1,
-         9,
-         "9",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The 9s row is shorter. Add one more 9. Now the 12s row is shorter.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "12s",
-        "n": [
-         1,
-         12,
-         "12",
-         "o"
-        ]
-       },
-       {
-        "lab": "9s",
-        "n": [
-         2,
-         9,
-         "9",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Add one more 12, then one more 9. The rows are 24 and 27. Not the same yet.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "12s",
-        "n": [
-         2,
-         12,
-         "12",
-         "o"
-        ]
-       },
-       {
-        "lab": "9s",
-        "n": [
-         3,
-         9,
-         "9",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Keep adding a rod to the shorter row. Stop when the rows are the same length.",
-     {
-      "+": 1
-     }
-    ]
+    ["Take a rod of 12 cubes and a rod of 9 cubes. Lay them side by side.", {"k": "bar", "rows": [{"lab": "12s", "n": [1, 12, "12", "o"]}, {"lab": "9s", "n": [1, 9, "9", "g"]}]}],
+    ["The 9s row is shorter. Add one more 9. Now the 12s row is shorter.", {"k": "bar", "rows": [{"lab": "12s", "n": [1, 12, "12", "o"]}, {"lab": "9s", "n": [2, 9, "9", "g"]}]}],
+    ["Add one more 12, then one more 9. The rows are 24 and 27. Not the same yet.", {"k": "bar", "rows": [{"lab": "12s", "n": [2, 12, "12", "o"]}, {"lab": "9s", "n": [3, 9, "9", "g"]}]}],
+    ["Keep adding a rod to the shorter row. Stop when the rows are the same length.", {"+": 1}]
    ],
    "see": [
-    [
-     "Draw a number line. Jump in 12s above it: 12, 24 and one more.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 42,
-      "step": 3,
-      "lab": [
-       0,
-       9,
-       12,
-       18,
-       24,
-       27
-      ],
-      "jumps": [
-       [
-        0,
-        12,
-        "12"
-       ],
-       [
-        12,
-        24,
-        "12"
-       ],
-       [
-        24,
-        36,
-        "12"
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump in 9s under it: 9, 18, 27 and one more.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        12,
-        "12"
-       ],
-       [
-        12,
-        24,
-        "12"
-       ],
-       [
-        24,
-        36,
-        "12"
-       ],
-       [
-        0,
-        9,
-        "9",
-        "b"
-       ],
-       [
-        9,
-        18,
-        "9",
-        "b"
-       ],
-       [
-        18,
-        27,
-        "9",
-        "b"
-       ],
-       [
-        27,
-        36,
-        "9",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look for the first place where both jumps land.",
-     {
-      "+": 1,
-      "ask": [
-       36
-      ]
-     }
-    ],
-    [
-     "So circle the choice that is this first number.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 42,
-       "step": 3,
-       "lab": [
-        0,
-        9,
-        12,
-        18,
-        24,
-        27
-       ],
-       "jumps": [
-        [
-         0,
-         12,
-         "12"
-        ],
-        [
-         12,
-         24,
-         "12"
-        ],
-        [
-         24,
-         36,
-         "12"
-        ],
-        [
-         0,
-         9,
-         "9",
-         "b"
-        ],
-        [
-         9,
-         18,
-         "9",
-         "b"
-        ],
-        [
-         18,
-         27,
-         "9",
-         "b"
-        ],
-        [
-         27,
-         36,
-         "9",
-         "b"
-        ]
-       ],
-       "ask": [
-        36
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 108",
-        "b) 36",
-        "c) 18",
-        "d) 3"
-       ]
-      }
-     ]
-    ]
+    ["Draw a number line. Jump in 12s above it: 12, 24 and one more.", {"k": "line", "lo": 0, "hi": 42, "step": 3, "lab": [0, 9, 12, 18, 24, 27], "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"]]}],
+    ["Jump in 9s under it: 9, 18, 27 and one more.", {"+": 1, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [0, 9, "9", "b"], [9, 18, "9", "b"], [18, 27, "9", "b"], [27, 36, "9", "b"]]}],
+    ["Look for the first place where both jumps land.", {"+": 1, "ask": [36]}],
+    ["So circle the choice that is this first number.", [{"k": "line", "lo": 0, "hi": 42, "step": 3, "lab": [0, 9, 12, 18, 24, 27], "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [0, 9, "9", "b"], [9, 18, "9", "b"], [18, 27, "9", "b"], [27, 36, "9", "b"]], "ask": [36]}, {"k": "cards", "items": ["a) 108", "b) 36", "c) 18", "d) 3"]}]]
    ]
   }
  },
@@ -1442,206 +498,16 @@
   "pic": {
    "fp": "1enkgfa",
    "make": [
-    [
-     "Make 7 rows of 9 cubes. That is 63. It is the first 9s number after 60.",
-     {
-      "k": "arr",
-      "r": 7,
-      "c": 9,
-      "as": "cube",
-      "side": "7",
-      "top": "9"
-     }
-    ],
-    [
-     "Add one row of 9 at a time. Write a card for each total. Stop before 100.",
-     [
-      {
-       "k": "arr",
-       "r": 8,
-       "c": 9,
-       "as": "cube",
-       "side": "8",
-       "top": "9",
-       "rcuts": [
-        7
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "63",
-        "72",
-        "81",
-        "90",
-        "99"
-       ]
-      }
-     ]
-    ],
-    [
-     "Count in 5s: 5, 10, 15, 20. Look at the ones digits: 5, 0, 5, 0.",
-     {
-      "k": "cards",
-      "items": [
-       "5",
-       "10",
-       "15",
-       "20"
-      ]
-     }
-    ],
-    [
-     "Look at the ones digit on each 9s card. Is one of them a 5s number?",
-     {
-      "k": "cards",
-      "items": [
-       "63",
-       "72",
-       "81",
-       "90",
-       "99"
-      ]
-     }
-    ]
+    ["Make 7 rows of 9 cubes. That is 63. It is the first 9s number after 60.", {"k": "arr", "r": 7, "c": 9, "as": "cube", "side": "7", "top": "9"}],
+    ["Add one row of 9 at a time. Write a card for each total. Stop before 100.", [{"k": "arr", "r": 8, "c": 9, "as": "cube", "side": "8", "top": "9", "rcuts": [7]}, {"k": "cards", "items": ["63", "72", "81", "90", "99"]}]],
+    ["Count in 5s: 5, 10, 15, 20. Look at the ones digits: 5, 0, 5, 0.", {"k": "cards", "items": ["5", "10", "15", "20"]}],
+    ["Look at the ones digit on each 9s card. Is one of them a 5s number?", {"k": "cards", "items": ["63", "72", "81", "90", "99"]}]
    ],
    "see": [
-    [
-     "Draw a number line from 60 to 100. The answer is between them.",
-     {
-      "k": "line",
-      "lo": 60,
-      "hi": 100,
-      "step": 1,
-      "lab": 10
-     }
-    ],
-    [
-     "Mark 63, because 9 × 7 = 63. Jump on in 9s above the line.",
-     {
-      "+": 1,
-      "pts": [
-       [
-        63,
-        null
-       ]
-      ],
-      "jumps": [
-       [
-        63,
-        72,
-        "9"
-       ],
-       [
-        72,
-        81,
-        "9"
-       ],
-       [
-        81,
-        90,
-        "9"
-       ],
-       [
-        90,
-        99,
-        "9"
-       ]
-      ],
-      "lab": [
-       60,
-       63,
-       70,
-       80,
-       90
-      ]
-     }
-    ],
-    [
-     "60 is a multiple of 5. Jump on in 5s under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        63,
-        72,
-        "9"
-       ],
-       [
-        72,
-        81,
-        "9"
-       ],
-       [
-        81,
-        90,
-        "9"
-       ],
-       [
-        90,
-        99,
-        "9"
-       ],
-       [
-        60,
-        65,
-        "5",
-        "b"
-       ],
-       [
-        65,
-        70,
-        "5",
-        "b"
-       ],
-       [
-        70,
-        75,
-        "5",
-        "b"
-       ],
-       [
-        75,
-        80,
-        "5",
-        "b"
-       ],
-       [
-        80,
-        85,
-        "5",
-        "b"
-       ],
-       [
-        85,
-        90,
-        "5",
-        "b"
-       ],
-       [
-        90,
-        95,
-        "5",
-        "b"
-       ],
-       [
-        95,
-        100,
-        "5",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the number where a 9 jump and a 5 jump land together.",
-     {
-      "+": 1,
-      "ask": [
-       90
-      ]
-     }
-    ]
+    ["Draw a number line from 60 to 100. The answer is between them.", {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": 10}],
+    ["Mark 63, because 9 × 7 = 63. Jump on in 9s above the line.", {"+": 1, "pts": [[63, null]], "jumps": [[63, 72, "9"], [72, 81, "9"], [81, 90, "9"], [90, 99, "9"]], "lab": [60, 63, 70, 80, 90]}],
+    ["60 is a multiple of 5. Jump on in 5s under the line.", {"+": 1, "jumps": [[63, 72, "9"], [72, 81, "9"], [81, 90, "9"], [90, 99, "9"], [60, 65, "5", "b"], [65, 70, "5", "b"], [70, 75, "5", "b"], [75, 80, "5", "b"], [80, 85, "5", "b"], [85, 90, "5", "b"], [90, 95, "5", "b"], [95, 100, "5", "b"]]}],
+    ["So write the number where a 9 jump and a 5 jump land together.", {"+": 1, "ask": [90]}]
    ]
   }
  },

@@ -321,5 +321,131 @@
    "The same distance: True."
   ],
   "answer": "True. Both halves are the same distance from the line."
+ },
+ "pre-0": {
+  "goal": "We decide: is the line vertical?",
+  "steps": [
+   "Vertical means straight up and down, like a door edge.",
+   "Look at the line. It goes straight up and down.",
+   "So the line is vertical. Circle Yes."
+  ],
+  "why": "A vertical line goes straight up and down.",
+  "say": [
+   "Vertical is up and down.",
+   "The line is vertical."
+  ],
+  "answer": "Yes. The line is vertical.",
+  "pic": {
+   "fp": "jp4nsd",
+   "see": [
+    ["Look at the line.", {"k": "own"}],
+    ["Look at the red edge of the door. It is vertical.", {"k": "own", "marks": [["path", "M180 14H240V110H180Z", "n"], ["dot", 190, 64, "n"], ["line", 240, 14, 240, 110, "r"], ["t", 210, 124, "door", "n", 14]], "crop": [-10, 0, 290, 132]}],
+    ["Vertical means straight up and down. Move your hand up and down.", {"k": "own", "marks": [["path", "M180 14H240V110H180Z", "n"], ["dot", 190, 64, "n"], ["line", 240, 14, 240, 110, "r"], ["t", 210, 124, "door", "n", 14], ["arrow", 256, 62, 256, 18, "r"], ["arrow", 256, 62, 256, 106, "r"]], "crop": [-10, 0, 290, 132]}],
+    ["So is our line the same way? Circle Yes or No.", [{"k": "own", "marks": [["path", "M180 14H240V110H180Z", "n"], ["dot", 190, 64, "n"], ["line", 240, 14, 240, 110, "r"], ["t", 210, 124, "door", "n", 14]], "crop": [-10, 0, 290, 132]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Ebtisam right?",
+  "steps": [
+   "Fold the left half over the line.",
+   "The left half touches the line at the top. The right half does not.",
+   "The halves do not match.",
+   "So circle No. Ebtisam drew the same half again, not a reflection."
+  ],
+  "why": "In a reflection, the 2 halves match when we fold on the line.",
+  "say": [
+   "Fold on the line.",
+   "The halves do not match.",
+   "Ebtisam is not right."
+  ],
+  "answer": "No. Ebtisam drew the same half again, not a reflection.",
+  "pic": {
+   "fp": "16b14tj",
+   "make": [
+    ["Draw the left half on paper. Fold on the line.", {"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["path", "M102 42L42 162H102Z", "b"]]}],
+    ["Cut both layers. Open the paper. Red is the new half.", {"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["path", "M102 42L42 162H102Z", "b"], ["path", "M102 42L162 162H102Z", "r"]]}],
+    ["Put it next to Ebtisam's shape. Are they the same?", [{"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["path", "M102 42L162 162H102Z", "r"]], "h": 190}, {"k": "own", "h": 190}]]
+   ],
+   "see": [
+    ["Look at Ebtisam's shape. Find the line in the middle.", {"k": "own", "marks": [["path", "M102 6V198", "r"]]}],
+    ["Look at the left half. Its top touches the line.", {"k": "own", "marks": [["dot", 102, 42, "r"]]}],
+    ["Look at the right half. Does its top touch the line?", {"k": "own", "marks": [["dot", 102, 42, "r"], ["dot", 162, 42, "b"]]}],
+    ["Fold the left half over. The red triangle shows where it lands.", {"k": "own", "marks": [["path", "M102 42L162 162H102Z", "r"]]}],
+    ["So do the halves match? Circle Yes or No.", [{"k": "own", "marks": [["path", "M102 42L162 162H102Z", "r"]], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which shapes have a line of symmetry?",
+  "steps": [
+   "A, the triangle: the halves do not match.",
+   "B, the rectangle: the halves match.",
+   "C, the house: the halves match.",
+   "D, the parallelogram: the halves do not match.",
+   "E, the hexagon: the halves match.",
+   "So circle B, C and E."
+  ],
+  "why": "A shape has a line of symmetry when the 2 halves match on a fold.",
+  "say": [
+   "Fold the shape.",
+   "The halves match.",
+   "It has a line of symmetry."
+  ],
+  "answer": "B, C and E have a line of symmetry.",
+  "pic": {
+   "fp": "1060jl1",
+   "make": [
+    ["Trace the 5 shapes on paper. Cut them out.", {"k": "own"}],
+    ["Fold B down the middle. Do the halves match?", {"k": "own", "marks": [["path", "M201 -2V4 M201 8V14 M201 18V24 M201 28V34 M201 38V44 M201 48V54 M201 58V64 M201 68V74 M201 78V84 M201 88V94 M201 98V104 M201 108V114", "r"]], "crop": [134, -6, 134, 174], "h": 300}],
+    ["Fold A. Do the halves match? Try the blue fold.", {"k": "own", "marks": [["path", "M67 -2V4 M67 8V14 M67 18V24 M67 28V34 M67 38V44 M67 48V54 M67 58V64 M67 68V74 M67 78V84 M67 88V94 M67 98V104 M67 108V114", "r"], ["path", "M7 58H13 M17 58H23 M27 58H33 M37 58H43 M47 58H53 M57 58H63 M67 58H73 M77 58H83 M87 58H93 M97 58H103 M107 58H113 M117 58H123", "b"]], "crop": [0, -6, 134, 174], "h": 300}],
+    ["Fold the other shapes: C, D and E. Which ones match?", {"k": "own", "marks": [["path", "M275 -4H665V116H275Z", "o"]], "crop": [0, -10, 670, 188]}]
+   ],
+   "see": [
+    ["Look at the 5 shapes. We fold each shape on a line.", {"k": "own"}],
+    ["A: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M97 8L97 108L37 108Z", "r"], ["path", "M67 -4V2 M67 6V12 M67 16V22 M67 26V32 M67 36V42 M67 46V52 M67 56V62 M67 66V72 M67 76V82 M67 86V92 M67 96V102 M67 106V112 M67 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["B: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M251 33L151 33L151 83L251 83Z", "r"], ["path", "M201 -4V2 M201 6V12 M201 16V22 M201 26V32 M201 36V42 M201 46V52 M201 56V62 M201 66V72 M201 76V82 M201 86V92 M201 96V102 M201 106V112 M201 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["C: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M335 8L291.5 47.1L291.5 108L378.5 108L378.5 47.1Z", "r"], ["path", "M335 -4V2 M335 6V12 M335 16V22 M335 26V32 M335 36V42 M335 46V52 M335 56V62 M335 66V72 M335 76V82 M335 86V92 M335 96V102 M335 106V112 M335 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["D: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M495.9 34.9L419 34.9L442.1 81.1L519 81.1Z", "r"], ["path", "M469 -4V2 M469 6V12 M469 16V22 M469 26V32 M469 36V42 M469 46V52 M469 56V62 M469 66V72 M469 76V82 M469 86V92 M469 96V102 M469 106V112 M469 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["E: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M578 14.7L553 58L578 101.3L628 101.3L653 58L628 14.7Z", "r"], ["path", "M603 -4V2 M603 6V12 M603 16V22 M603 26V32 M603 36V42 M603 46V52 M603 56V62 M603 66V72 M603 76V82 M603 86V92 M603 96V102 M603 106V112 M603 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["So circle each shape that matches when we fold it.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which shapes have a line of symmetry?",
+  "steps": [
+   "A, the square: the halves match.",
+   "B, the parallelogram: the halves do not match.",
+   "C, the pentagon: the halves match.",
+   "D, the triangle: the halves do not match.",
+   "E, the circle: the halves match.",
+   "So circle A, C and E."
+  ],
+  "why": "A shape has a line of symmetry when the 2 halves match on a fold.",
+  "say": [
+   "Fold the shape.",
+   "The halves match.",
+   "It has a line of symmetry."
+  ],
+  "answer": "A, C and E have a line of symmetry.",
+  "pic": {
+   "fp": "1060jl1",
+   "make": [
+    ["Trace the 5 shapes on paper. Cut them out.", {"k": "own"}],
+    ["Fold A down the middle. Do the halves match?", {"k": "own", "marks": [["path", "M67 -2V4 M67 8V14 M67 18V24 M67 28V34 M67 38V44 M67 48V54 M67 58V64 M67 68V74 M67 78V84 M67 88V94 M67 98V104 M67 108V114", "r"]], "crop": [0, -6, 134, 174], "h": 300}],
+    ["Fold B. Do the halves match? Try the blue fold.", {"k": "own", "marks": [["path", "M201 -2V4 M201 8V14 M201 18V24 M201 28V34 M201 38V44 M201 48V54 M201 58V64 M201 68V74 M201 78V84 M201 88V94 M201 98V104 M201 108V114", "r"], ["path", "M141 58H147 M151 58H157 M161 58H167 M171 58H177 M181 58H187 M191 58H197 M201 58H207 M211 58H217 M221 58H227 M231 58H237 M241 58H247 M251 58H257", "b"]], "crop": [134, -6, 134, 174], "h": 300}],
+    ["Fold the other shapes: C, D and E. Which ones match?", {"k": "own", "marks": [["path", "M275 -4H665V116H275Z", "o"]], "crop": [0, -10, 670, 188]}]
+   ],
+   "see": [
+    ["Look at the 5 shapes. We fold each shape on a line.", {"k": "own"}],
+    ["A: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M17 8L17 108L117 108L117 8Z", "r"], ["path", "M67 -4V2 M67 6V12 M67 16V22 M67 26V32 M67 36V42 M67 46V52 M67 56V62 M67 66V72 M67 76V82 M67 86V92 M67 96V102 M67 106V112 M67 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["B: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M227.9 34.9L151 34.9L174.1 81.1L251 81.1Z", "r"], ["path", "M201 -4V2 M201 6V12 M201 16V22 M201 26V32 M201 36V42 M201 46V52 M201 56V62 M201 66V72 M201 76V82 M201 86V92 M201 96V102 M201 106V112 M201 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["C: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M335 10.4L285 46.8L304.1 105.6L365.9 105.6L385 46.8Z", "r"], ["path", "M335 -4V2 M335 6V12 M335 16V22 M335 26V32 M335 36V42 M335 46V52 M335 56V62 M335 66V72 M335 76V82 M335 86V92 M335 96V102 M335 106V112 M335 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["D: fold on the line. Red shows the flipped shape. Do the halves match?", {"k": "own", "marks": [["path", "M499 8L499 108L439 108Z", "r"], ["path", "M469 -4V2 M469 6V12 M469 16V22 M469 26V32 M469 36V42 M469 46V52 M469 56V62 M469 66V72 M469 76V82 M469 86V92 M469 96V102 M469 106V112 M469 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["E: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M553 58a50 50 0 1 0 100 0a50 50 0 1 0 -100 0", "r"], ["path", "M603 -4V2 M603 6V12 M603 16V22 M603 26V32 M603 36V42 M603 46V52 M603 56V62 M603 66V72 M603 76V82 M603 86V92 M603 96V102 M603 106V112 M603 116V122", "n"]], "crop": [0, -8, 670, 186]}],
+    ["So circle each shape that matches when we fold it.", {"k": "own"}]
+   ]
+  }
  }
 }

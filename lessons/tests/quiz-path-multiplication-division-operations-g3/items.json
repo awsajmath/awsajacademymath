@@ -890,39 +890,42 @@
        "ccss": [
         "3.NBT.A.3"
        ],
-       "prompt": "Use 7 × 4 = 28.",
-       "form_prompt": "Use 7 × 4 = 28. 70 × 4 = (a) ___ 280 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "280; 40",
+       "answer": "180",
        "accept": [
-        "280; 40",
-        "280, 40"
+        "180"
        ],
-       "paper_answer": "40",
-       "answer_full": "280; 40",
+       "paper_answer": "180 pages",
+       "answer_full": "180 pages",
        "points": 1,
-       "help": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
-       "read_aloud": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
+       "help": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
        "model_boxes": false,
-       "answer_line": "70 × 4 = ___ 280 ÷ 7 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_7_times_table_and_division_facts",
-        "title": "7 times-table and division facts",
-        "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "slug": "g3-7-times-table-and-division-facts",
-        "week": "Week 3",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "6",
+        "40": "30",
+        "280": "180"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

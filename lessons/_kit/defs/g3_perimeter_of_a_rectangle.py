@@ -12,7 +12,7 @@ R = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
 WARM4 = [
     calc("6 × 7 =", "42", "Multiply", "fluency"),
     Wm(wq("Find the area. 1 square = 1 square cm.", gridshape([(0, 0), (4, 0), (4, 3), (0, 3)]), "{B} square cm"), "12 square cm",
-       "Count the squares: 4 rows of 3? 3 rows of 4.", "Area", "last week"),
+       "Count the squares: 3 rows of 4.", "Area", "last week"),
     calc("43 × 3 =", "129", "Multiply 2-digit by 1-digit", "last month"),
     Wm(wq("Round 4,362 to the nearest 100.", None, "{B}"), "4,400", "Round 4,362 to the nearest 100.", "Rounding", "last term"),
 ]

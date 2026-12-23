@@ -297,5 +297,150 @@
    "Draw quarter to 5."
   ],
   "answer": "The long hand points to 9. The short hand is nearly at 5."
+ },
+ "warm-2": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "The numbers go down in 5s.",
+   "Take 5 from 50.",
+   "So 50 − 5 = 45. Write 45."
+  ],
+  "why": "We count back in 5s. Each number is 5 less.",
+  "say": [
+   "Count back in 5s.",
+   "60, 55, 50, 45."
+  ],
+  "answer": "The next number is 45.",
+  "pic": {
+   "fp": "a9d6th",
+   "see": [
+    ["Read the numbers: 60, 55, 50.", {"k": "own"}],
+    ["Look at the jumps back. How big is each jump?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 40, 60, 5, {"j": [[60, 55, "?"], [55, 50, "?"]], "m": {"60": "r", "55": "r", "50": "r"}, "l": [40, 50, 55, 60]}]]}]],
+    ["We jump back 5 each time.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 40, 60, 5, {"j": [[60, 55, "−5"], [55, 50, "−5"]], "m": {"60": "r", "55": "r", "50": "r"}, "l": [40, 50, 55, 60]}]]}]],
+    ["So jump back 5 more. Write the number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 40, 60, 5, {"j": [[60, 55, "−5"], [55, 50, "−5"], [50, 45, "−5", 1]], "m": {"50": "r", "45": "?"}, "l": [40, 50, 55, 60]}]]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "The numbers go down in 5s.",
+   "Take 5 from 10.",
+   "So 10 − 5 = 5. Write 5."
+  ],
+  "why": "We count back in 5s. Each number is 5 less.",
+  "say": [
+   "Count back in 5s.",
+   "20, 15, 10, 5."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "1j4izpa",
+   "see": [
+    ["Read the numbers: 20, 15, 10.", {"k": "own"}],
+    ["Look at the jumps back. How big is each jump?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 0, 20, 5, {"j": [[20, 15, "?"], [15, 10, "?"]], "m": {"20": "r", "15": "r", "10": "r"}, "l": [0, 10, 15, 20]}]]}]],
+    ["We jump back 5 each time.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 0, 20, 5, {"j": [[20, 15, "−5"], [15, 10, "−5"]], "m": {"20": "r", "15": "r", "10": "r"}, "l": [0, 10, 15, 20]}]]}]],
+    ["So jump back 5 more. Write the number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 0, 20, 5, {"j": [[20, 15, "−5"], [15, 10, "−5"], [10, 5, "−5", 1]], "m": {"10": "r", "5": "?"}, "l": [0, 10, 15, 20]}]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it 20 minutes to 5?",
+  "steps": [
+   "Count back from 12 to 8: 5, 10, 15, 20.",
+   "The short hand is past 5. It is nearly at the next hour.",
+   "The clock does not show “to 5”.",
+   "So it is 20 minutes to 6. Circle False."
+  ],
+  "why": "“To” tells the next hour. The short hand is nearly there.",
+  "say": [
+   "20 minutes to go.",
+   "The next hour is 6.",
+   "False."
+  ],
+  "answer": "False. It is 20 minutes to 6.",
+  "pic": {
+   "fp": "1qmxqln",
+   "make": [
+    ["Set a toy clock to 5 o’clock.", {"k": "gk", "p": [["clk", 5, 0, {}]]}],
+    ["Turn the long hand to 8. Watch the short hand. Which number is it near now?", {"k": "gk", "p": [["clk", 5, 40, {}]]}],
+    ["Count back in 5s from 12 to the long hand. How many minutes to go?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 10.8 151.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["t", -5.7, 161.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}]
+   ],
+   "see": [
+    ["Look at the clock. Luay says: 20 minutes to 5.", {"k": "own"}],
+    ["Look at the long hand. It is on the left side: “to”.", {"k": "own", "marks": [["path", "M113.9 100.1L57.6 132.6L50.6 120.4L106.9 87.9Z", "o"], ["line", 100, 12, 100, 190, "g"]]}],
+    ["Count back from 12 in 5s. 1 jump is how many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["t", 39.0, -5.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["5 minutes. Keep going to the long hand.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 10.8 151.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["t", 39.0, -5.7, "5", "g", 26], ["t", -5.7, 39.0, "10", "g", 26], ["t", -22.0, 100.0, "15", "g", 26], ["t", -5.7, 161.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["Look at the short hand. It is past 5. Which hour comes next?", {"k": "own", "marks": [["path", "M106.7 86.6L117.9 148.6L100.2 151.8L89.0 89.8Z", "o"]]}],
+    ["So is it 20 minutes to 5? Circle True or False. Then write the time.", [{"k": "own", "marks": [["path", "M106.7 86.6L117.9 148.6L100.2 151.8L89.0 89.8Z", "o"]], "h": 190}, {"k": "cards", "items": ["True", "False", "? minutes to ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: all the clocks that show a “to” time.",
+  "steps": [
+   "A: the long hand is on 2, the right side. Past.",
+   "B: the long hand is on 8, the left side. To.",
+   "C: the long hand is on 11, the left side. To.",
+   "D: the long hand is on 5, the right side. Past.",
+   "So circle B and C."
+  ],
+  "why": "When the long hand is on the left side, it is going to the next hour.",
+  "say": [
+   "Look at the long hand.",
+   "Left side means “to”.",
+   "B and C."
+  ],
+  "answer": "B and C show a time “to” the hour.",
+  "pic": {
+   "fp": "zz9yc0",
+   "make": [
+    ["Fold a paper clock from 12 to 6. Left is the “to” half.", {"k": "own", "marks": [["fill", -20, -20, 260, 280, "w"], ["path", "M104 8A92 92 0 0 1 104 192A92 92 0 0 1 104 8Z", "n"], ["line", 104, 8, 104, 192, "g"], ["t", 60, 100, "to", "b", 44], ["t", 150, 100, "past", "n", 36], ["t", 104, 26, "12", "n", 28], ["t", 104, 176, "6", "n", 28]], "crop": [-6, -4, 220, 208]}],
+    ["Set clock A on a toy clock. Is the long hand on the “to” half?", {"k": "gk", "p": [["clk", 5, 10, {"lab": "A"}]]}],
+    ["Set clock B. Is the long hand on the “to” half?", {"k": "gk", "p": [["clk", 5, 40, {"lab": "B"}]]}],
+    ["Set clocks C and D. Look at the long hand each time.", {"k": "gk", "p": [["row", ["clk", 8, 55, {"lab": "C"}], ["clk", 8, 25, {"lab": "D"}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 4 clocks: A, B, C and D.", {"k": "own"}],
+    ["Draw a line from 12 to 6. Right side: “past”. Left side: “to”.", {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"]]}],
+    ["Look at A. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M5 2H203V238H5Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["path", "M90.1 99.9L146.4 67.4L153.4 79.6L97.1 112.1Z", "o"]], "crop": [-6, -6, 220, 250], "h": 230}]],
+    ["Look at B. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M229 2H427V238H229Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 328, 8, 328, 192, "g"], ["path", "M341.9 100.1L285.6 132.6L278.6 120.4L334.9 87.9Z", "o"]], "crop": [218, -6, 220, 250], "h": 230}]],
+    ["Look at C. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M453 2H651V238H453Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 552, 8, 552, 192, "g"], ["path", "M551.9 113.9L519.4 57.6L531.6 50.6L564.1 106.9Z", "o"]], "crop": [442, -6, 220, 250], "h": 230}]],
+    ["Look at D. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M677 2H875V238H677Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 776, 8, 776, 192, "g"], ["path", "M776.1 86.1L808.6 142.4L796.4 149.4L763.9 93.1Z", "o"]], "crop": [666, -6, 220, 250], "h": 230}]],
+    ["So circle all the clocks with the long hand on the “to” side.", {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many minutes to 4.",
+  "steps": [
+   "35 minutes is the time past 3.",
+   "“To 4” means the minutes still to go.",
+   "Count back from 12 to 7 in 5s.",
+   "So 5, 10, 15, 20, 25. It is 25 minutes to 4."
+  ],
+  "why": "Rania counted the minutes past. For “to”, we count back from 12.",
+  "say": [
+   "Count back from 12.",
+   "5, 10, 15, 20, 25.",
+   "25 minutes to 4."
+  ],
+  "answer": "It is 25 minutes to 4. Rania counted the minutes past 3.",
+  "pic": {
+   "fp": "udy5qj",
+   "make": [
+    ["Set the toy clock: long hand on 7, short hand nearly at 4.", {"k": "gk", "p": [["clk", 3, 35, {}]]}],
+    ["Move the long hand to 12. It is 4 o’clock. These minutes were still to go.", {"k": "gk", "p": [["clk", 4, 0, {"a": [35, 60], "lab": "to 4"}]]}],
+    ["Put the long hand back on 7. Count from 12 back to 7 in 5s. How many?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 189.2", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["dot", 48.5, 189.2, "g"], ["t", 39.0, 205.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}]
+   ],
+   "see": [
+    ["Look at the clock. The long hand is on 7.", {"k": "own", "marks": [["path", "M112.1 93.1L79.6 149.4L67.4 142.4L99.9 86.1Z", "o"]]}],
+    ["Rania counts this way: from 12 to 7. That is 35 minutes past 3.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 1 1 48.5 189.2", "r"], ["dot", 100.0, -3.0, "r"], ["dot", 151.5, 10.8, "r"], ["dot", 189.2, 48.5, "r"], ["dot", 203.0, 100.0, "r"], ["dot", 189.2, 151.5, "r"], ["dot", 151.5, 189.2, "r"], ["dot", 100.0, 203.0, "r"], ["dot", 48.5, 189.2, "r"], ["t", 39.0, 205.7, "35", "r", 26]], "crop": [-56, -36, 312, 272]}],
+    ["“To 4” is the other side. Look from 7 up to 12.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 189.2", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 189.2, "g"]], "crop": [-56, -36, 312, 272]}],
+    ["Count back from 12 in 5s. 1 jump is how many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["t", 39.0, -5.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["5 minutes. Keep going to 7.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 189.2", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["dot", 48.5, 189.2, "g"], ["t", 39.0, -5.7, "5", "g", 26], ["t", -5.7, 39.0, "10", "g", 26], ["t", -22.0, 100.0, "15", "g", 26], ["t", 39.0, 205.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["So write how many minutes to 4.", [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 189.2", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["dot", 48.5, 189.2, "g"], ["t", 31.1, -19.4, "5", "g", 26], ["t", -19.4, 31.1, "10", "g", 26], ["t", -37.9, 100.0, "15", "g", 26], ["t", 31.1, 219.4, "?", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "eq", "rows": ["_ minutes to 4"]}]]
+   ]
+  }
  }
 }

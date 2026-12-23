@@ -301,5 +301,102 @@
    "4 towers of 5."
   ],
   "answer": "Ali makes 4 towers."
+ },
+ "warm-1": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "15 + 5 = 20.",
+   "So 20 + 5 = 25. Write 20 and 25."
+  ],
+  "why": "When we count in 5s, each number is 5 more.",
+  "say": [
+   "5, 10, 15.",
+   "Then 20, 25."
+  ],
+  "answer": "20, 25.",
+  "pic": {
+   "fp": "1dbtw7d",
+   "see": [
+    ["Read the numbers. Point to each box.", {"k": "own"}],
+    ["Jump from 5 to 10. How many more?", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["t", 62.0, -38, "?", "r", 22]], "crop": [-2, -58, 302, 122]}],
+    ["It is 5 more. Each jump is +5.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22]], "crop": [-2, -58, 302, 122]}],
+    ["Now jump 5 more from 15.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22], ["t", 178.0, -38, "+5", "r", 22], ["t", 207, 32, "?", "r", 30]], "crop": [-2, -58, 302, 122]}],
+    ["So write the missing numbers.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["path", "M207 2Q236.0 -42 265 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22], ["t", 178.0, -38, "+5", "r", 22], ["t", 236.0, -38, "+5", "r", 22], ["t", 207, 32, "?", "r", 30], ["t", 265, 32, "?", "r", 30]], "crop": [-2, -58, 302, 122]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "The first plate has 3.",
+   "The next plate has 2.",
+   "The last plate has 3.",
+   "So the numbers are not the same. The groups are not equal. Circle no."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 2 and 3.",
+   "Not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "No. One plate has 2. The groups are not equal.",
+  "pic": {
+   "fp": "1frajds",
+   "see": [
+    ["Look at the 3 plates. Each plate is a group.", {"k": "own"}],
+    ["Count the counters on the first plate. How many?", {"k": "own", "marks": [["t", 52, 120, "?", "r", 26]], "crop": [0, 0, 324, 138]}],
+    ["The first plate has 3. Now count the next 2 plates.", {"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "?", "r", 26], ["t", 272, 120, "?", "r", 26]], "crop": [0, 0, 324, 138]}],
+    ["The next plates have 2 and 3.", {"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "2", "b", 26], ["t", 272, 120, "3", "b", 26]], "crop": [0, 0, 324, 138]}],
+    ["So are all the numbers the same? Circle yes or no.", [{"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "2", "b", 26], ["t", 272, 120, "3", "b", 26]], "crop": [0, 0, 324, 138]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Count in 2s: 2, 4, 6.",
+   "Each number is 2 more.",
+   "So 6 + 2 = 8. Write 8."
+  ],
+  "why": "When we count in 2s, each number is 2 more.",
+  "say": [
+   "2, 4, 6.",
+   "2 more is 8."
+  ],
+  "answer": "8.",
+  "pic": {
+   "fp": "1dzy5n8",
+   "see": [
+    ["Read the numbers. Point to each box.", {"k": "own"}],
+    ["Jump from 2 to 4. How many more?", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["t", 62.0, -38, "?", "r", 22]], "crop": [-2, -58, 244, 122]}],
+    ["It is 2 more. Each jump is +2.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["t", 62.0, -38, "+2", "r", 22], ["t", 120.0, -38, "+2", "r", 22]], "crop": [-2, -58, 244, 122]}],
+    ["So jump 2 more from 6. Write the next number.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["t", 62.0, -38, "+2", "r", 22], ["t", 120.0, -38, "+2", "r", 22], ["t", 178.0, -38, "+2", "r", 22], ["t", 207, 32, "?", "r", 30]], "crop": [-2, -58, 244, 122]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "Each ring has 2 counters.",
+   "Touch each ring and count: 1, 2 ...",
+   "So there are 3 rings. There are 3 groups of 2."
+  ],
+  "why": "1 ring is 1 group, so we count the rings.",
+  "say": [
+   "2 in each ring.",
+   "Count the rings.",
+   "3 groups of 2."
+  ],
+  "answer": "3 groups of 2.",
+  "pic": {
+   "fp": "1fta5h5",
+   "see": [
+    ["Look at the counters. Each ring is a group.", {"k": "own"}],
+    ["Look at the first ring. How many counters?", {"k": "own", "marks": [["arrow", 46, -28, 46, -2, "r"], ["t", 46, 72, "?", "r", 22]], "crop": [0, -34, 292, 122]}],
+    ["There are 2 counters. This is 1 group of 2.", {"k": "own", "marks": [["arrow", 46, -28, 46, -2, "r"], ["t", 46, 72, "1 group of 2", "b", 22]], "crop": [0, -34, 292, 122]}],
+    ["So touch each ring and count. Write how many groups of 2.", {"k": "own", "marks": [["t", 46, 72, "1 group", "b", 20], ["t", 196, 72, "? groups", "r", 20]], "crop": [0, -34, 292, 122]}]
+   ]
+  }
  }
 }

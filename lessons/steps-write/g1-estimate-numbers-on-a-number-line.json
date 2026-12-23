@@ -125,7 +125,23 @@
    "The arrow is past halfway.",
    "Amir is right."
   ],
-  "answer": "Amir is right. The arrow is closer to 30."
+  "answer": "Amir is right. The arrow is closer to 30.",
+  "pic": {
+   "fp": "bbvfyh",
+   "make": [
+    ["Make a paper strip from 20 to 30.", {"k": "line", "lo": 20, "hi": 30, "step": 1, "lab": [20, 30]}],
+    ["Fold it in half. The fold is 25.", {"k": "line", "lo": 20, "hi": 30, "step": 1, "lab": [20, 30], "half": 25, "pts": [[25, "25", "r"]]}],
+    ["Put a peg on 22 and a peg on 28.", {"k": "line", "lo": 20, "hi": 30, "step": 1, "lab": [20, 30], "half": 25, "pts": [[22, "Noor 22", "g"], [28, "Amir 28", "b"]]}],
+    ["Look at the card's arrow. Which peg is like it?", [{"k": "own", "crop": [120, 0, 144, 142], "h": 170}, {"k": "line", "lo": 20, "hi": 30, "step": 1, "lab": [20, 30], "half": 25, "pts": [[22, "Noor 22", "g"], [28, "Amir 28", "b"]]}]]
+   ],
+   "see": [
+    ["Read what Amir and Noor say. Find the arrow.", {"k": "own", "marks": [["ring", 192.96, 8, 36, 74]]}],
+    ["The arrow is between 20 and 30.", {"k": "own", "marks": [["ring", 139.4, 107, 42, 34], ["ring", 202.60000000000002, 107, 42, 34]]}],
+    ["Halfway between 20 and 30 is 25. Mark it.", {"k": "own", "marks": [["line", 192.0, 66, 192.0, 104, "r"], ["t", 192.0, 122, "25", "r", 32]], "crop": [120, 0, 144, 142], "h": 300}],
+    ["Is the arrow before 25 or past 25?", "="],
+    ["So circle the name. Write the 10 that is closer.", [{"k": "own", "marks": [["line", 192.0, 66, 192.0, 104, "r"], ["t", 192.0, 122, "25", "r", 24]], "crop": [120, 0, 144, 142], "h": 170}, {"k": "gk", "p": [["opt", ["Amir", "Noor"]], ["eq", "closer to [?]", 36]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: where 43, 97 and 61 go on the number line.",
@@ -162,18 +178,33 @@
  "wedo-4": {
   "goal": "We decide: does the arrow show 35?",
   "steps": [
+   "35 is between 30 and 40.",
    "The arrow is between 20 and 30.",
-   "Halfway between 20 and 30 is 25.",
-   "The arrow is on halfway.",
-   "So circle False. It is about 25."
+   "The arrow is halfway between 20 and 30.",
+   "So the arrow is not on 35. Circle False. It is about 25."
   ],
   "why": "35 is between 30 and 40, but the arrow is between 20 and 30.",
   "say": [
    "Find the two 10s.",
    "The arrow is halfway.",
-   "Circle False."
+   "It is about 25."
   ],
-  "answer": "Circle False. It is about 25."
+  "answer": "Circle False. It is about 25.",
+  "pic": {
+   "fp": "1juu2f6",
+   "make": [
+    ["Make a paper number line from 0 to 100. Put a peg on 35.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[35, "35", "g"]]}],
+    ["Put your peg on 35 on the card too. Is the arrow in the same place?", {"k": "own", "marks": [["dot", 255.20000000000002, 88, "g"], ["t", 255.20000000000002, 58, "35", "g", 22]]}],
+    ["Make a paper strip from 20 to 30. Fold it in half.", {"k": "line", "lo": 20, "hi": 30, "step": 1, "lab": [20, 30], "half": 25, "pts": [[25, "?", "r"]]}]
+   ],
+   "see": [
+    ["Read what Hamad says. Find the arrow.", {"k": "own", "marks": [["ring", 174.0, 8, 36, 74]]}],
+    ["The arrow is between 20 and 30.", {"k": "own", "marks": [["ring", 139.4, 107, 42, 34], ["ring", 202.60000000000002, 107, 42, 34]]}],
+    ["35 is between 30 and 40. Is the arrow there?", {"k": "own", "marks": [["ring", 202.60000000000002, 107, 42, 34], ["ring", 265.8, 107, 42, 34], ["line", 255.20000000000002, 58, 255.20000000000002, 98, "g"], ["t", 255.20000000000002, 44, "35", "g", 22]]}],
+    ["Look closer. The arrow is halfway between 20 and 30.", {"k": "own", "marks": [["path", "M160.4 98H192.0", "r"], ["path", "M192.0 98H223.60000000000002", "b"]], "crop": [120, 0, 144, 142], "h": 300}],
+    ["So circle True or False. Then write the number halfway.", [{"k": "own", "marks": [["path", "M160.4 98H192.0", "r"], ["path", "M192.0 98H223.60000000000002", "b"]], "crop": [120, 0, 144, 142], "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is about [?]", 36]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: about what number the arrow points to.",
@@ -270,7 +301,22 @@
    "Past halfway: next 10.",
    "Before halfway: 10 before."
   ],
-  "answer": "38 is closer to 40. 62 is closer to 60."
+  "answer": "38 is closer to 40. 62 is closer to 60.",
+  "pic": {
+   "fp": "1n89leq",
+   "make": [
+    ["Make a floor number line from 30 to 40. Stand on 38.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": 1, "pts": [[38, "38", "b"]]}],
+    ["Take steps to 40. Then go back to 38. Take steps to 30.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": 1, "pts": [[38, "", "b"]], "jumps": [[38, 39, ""], [39, 40, ""], [38, 37, "", "b"], [37, 36, "", "b"], [36, 35, "", "b"], [35, 34, "", "b"], [34, 33, "", "b"], [33, 32, "", "b"], [32, 31, "", "b"], [31, 30, "", "b"]]}],
+    ["Make a line from 60 to 70. Stand on 62. Do the same.", {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": 1, "pts": [[62, "62", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 number lines. The red marks are halfway: 35 and 65.", {"k": "own", "marks": [["ring", 257, 43, 46, 34], ["ring", 257, 137, 46, 34]], "crop": [0, 0, 560, 176]}],
+    ["Put 38 on the top line. It is past 35.", {"k": "own", "marks": [["path", "M427.6 14.8A7.2 7.2 0 0 0 427.6 29.2A7.2 7.2 0 0 0 427.6 14.8ZM427.6 17.8A4.2 4.2 0 0 0 427.6 26.2A4.2 4.2 0 0 0 427.6 17.8ZM427.6 20.8A1.2 1.2 0 0 0 427.6 23.2A1.2 1.2 0 0 0 427.6 20.8Z", "b"], ["t", 427.6, 58, "38", "b", 22]], "crop": [0, 0, 560, 176]}],
+    ["Put 62 on the other line. It is before 65.", {"k": "own", "marks": [["path", "M427.6 14.8A7.2 7.2 0 0 0 427.6 29.2A7.2 7.2 0 0 0 427.6 14.8ZM427.6 17.8A4.2 4.2 0 0 0 427.6 26.2A4.2 4.2 0 0 0 427.6 17.8ZM427.6 20.8A1.2 1.2 0 0 0 427.6 23.2A1.2 1.2 0 0 0 427.6 20.8Z", "b"], ["t", 427.6, 58, "38", "b", 22], ["path", "M132.4 108.8A7.2 7.2 0 0 0 132.4 123.2A7.2 7.2 0 0 0 132.4 108.8ZM132.4 111.8A4.2 4.2 0 0 0 132.4 120.2A4.2 4.2 0 0 0 132.4 111.8ZM132.4 114.8A1.2 1.2 0 0 0 132.4 117.2A1.2 1.2 0 0 0 132.4 114.8Z", "g"], ["t", 132.4, 152, "62", "g", 22]], "crop": [0, 0, 560, 176]}],
+    ["Look at 38. Which end is the shorter way?", {"k": "own", "marks": [["path", "M427.6 14.8A7.2 7.2 0 0 0 427.6 29.2A7.2 7.2 0 0 0 427.6 14.8ZM427.6 17.8A4.2 4.2 0 0 0 427.6 26.2A4.2 4.2 0 0 0 427.6 17.8ZM427.6 20.8A1.2 1.2 0 0 0 427.6 23.2A1.2 1.2 0 0 0 427.6 20.8Z", "b"], ["t", 427.6, 58, "38", "b", 22], ["path", "M132.4 108.8A7.2 7.2 0 0 0 132.4 123.2A7.2 7.2 0 0 0 132.4 108.8ZM132.4 111.8A4.2 4.2 0 0 0 132.4 120.2A4.2 4.2 0 0 0 132.4 111.8ZM132.4 114.8A1.2 1.2 0 0 0 132.4 117.2A1.2 1.2 0 0 0 132.4 114.8Z", "g"], ["t", 132.4, 152, "62", "g", 22], ["path", "M441.6 22H520", "r"], ["path", "M413.6 22H40", "n"]], "crop": [0, 0, 560, 176]}],
+    ["So do the same for 62. Write the closer 10 for each number.", [{"k": "own", "marks": [["path", "M427.6 14.8A7.2 7.2 0 0 0 427.6 29.2A7.2 7.2 0 0 0 427.6 14.8ZM427.6 17.8A4.2 4.2 0 0 0 427.6 26.2A4.2 4.2 0 0 0 427.6 17.8ZM427.6 20.8A1.2 1.2 0 0 0 427.6 23.2A1.2 1.2 0 0 0 427.6 20.8Z", "b"], ["t", 427.6, 58, "38", "b", 22], ["path", "M132.4 108.8A7.2 7.2 0 0 0 132.4 123.2A7.2 7.2 0 0 0 132.4 108.8ZM132.4 111.8A4.2 4.2 0 0 0 132.4 120.2A4.2 4.2 0 0 0 132.4 111.8ZM132.4 114.8A1.2 1.2 0 0 0 132.4 117.2A1.2 1.2 0 0 0 132.4 114.8Z", "g"], ["t", 132.4, 152, "62", "g", 22]], "crop": [0, 0, 560, 176], "h": 220}, {"k": "eq", "rows": ["38 is closer to ?", "62 is closer to ?"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
@@ -302,7 +348,22 @@
    "Find the two 10s.",
    "Match each letter."
   ],
-  "answer": "36 is C, 63 is A, 84 is B."
+  "answer": "36 is C, 63 is A, 84 is B.",
+  "pic": {
+   "fp": "zy8xju",
+   "make": [
+    ["Build 36: 3 rods and 6 cubes. It is more than 30.", {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36"}]]}],
+    ["Build 63: 6 rods and 3 cubes. It is more than 60.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}],
+    ["Build 84: 8 rods and 4 cubes. It is more than 80.", {"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "84"}]]}]
+   ],
+   "see": [
+    ["Look at the number line. Find the letters A, B and C.", {"k": "own"}],
+    ["Count in 10s from 0. Write the 10s under the marks.", {"k": "own", "marks": [["t", 97.2, 120, "10", "b", 20], ["t", 160.4, 120, "20", "b", 20], ["t", 223.60000000000002, 120, "30", "b", 20], ["t", 286.8, 120, "40", "b", 20], ["t", 413.20000000000005, 120, "60", "b", 20], ["t", 476.40000000000003, 120, "70", "b", 20], ["t", 539.6, 120, "80", "b", 20], ["t", 602.8000000000001, 120, "90", "b", 20]]}],
+    ["36 is between 30 and 40. Find 30 and 40.", {"k": "own", "marks": [["t", 97.2, 120, "10", "b", 20], ["t", 160.4, 120, "20", "b", 20], ["t", 223.60000000000002, 120, "30", "b", 20], ["t", 286.8, 120, "40", "b", 20], ["t", 413.20000000000005, 120, "60", "b", 20], ["t", 476.40000000000003, 120, "70", "b", 20], ["t", 539.6, 120, "80", "b", 20], ["t", 602.8000000000001, 120, "90", "b", 20], ["ring", 204.60000000000002, 105, 38, 31], ["ring", 267.8, 105, 38, 31]]}],
+    ["63 is between 60 and 70. 84 is between 80 and 90.", {"k": "own", "marks": [["t", 97.2, 120, "10", "b", 20], ["t", 160.4, 120, "20", "b", 20], ["t", 223.60000000000002, 120, "30", "b", 20], ["t", 286.8, 120, "40", "b", 20], ["t", 413.20000000000005, 120, "60", "b", 20], ["t", 476.40000000000003, 120, "70", "b", 20], ["t", 539.6, 120, "80", "b", 20], ["t", 602.8000000000001, 120, "90", "b", 20], ["ring", 394.20000000000005, 105, 38, 31], ["ring", 457.40000000000003, 105, 38, 31], ["ring", 520.6, 105, 38, 31], ["ring", 583.8000000000001, 105, 38, 31]]}],
+    ["So look up from the 10s. Write the letter for each number.", [{"k": "own", "marks": [["t", 97.2, 120, "10", "b", 20], ["t", 160.4, 120, "20", "b", 20], ["t", 223.60000000000002, 120, "30", "b", 20], ["t", 286.8, 120, "40", "b", 20], ["t", 413.20000000000005, 120, "60", "b", 20], ["t", 476.40000000000003, 120, "70", "b", 20], ["t", 539.6, 120, "80", "b", 20], ["t", 602.8000000000001, 120, "90", "b", 20]]}, {"k": "cards", "items": ["36 is ?", "63 is ?", "84 is ?"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: where 23, 31 and 98 go on the number line.",
@@ -334,7 +395,23 @@
    "The paint is between 40 and 60.",
    "Pick 2 numbers."
   ],
-  "answer": "It could be any 2 numbers between 40 and 60, such as 45 and 52."
+  "answer": "It could be any 2 numbers between 40 and 60, such as 45 and 52.",
+  "note": "Many answers: any 2 numbers between 40 and 60.",
+  "pic": {
+   "fp": "1pb2erw",
+   "make": [
+    ["Make a paper number line from 0 to 100. Mark the 10s.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1}],
+    ["Put a sticky note on it, like Salma's paint.", [{"k": "own", "h": 90, "crop": [0, -10, 700, 92]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 10, 20, 30, 40, 60, 70, 80, 90, 100], "shade": [[41, 59, "b"]]}]],
+    ["Read the 10 on each side of the note.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 10, 20, 30, 40, 60, 70, 80, 90, 100], "shade": [[41, 59, "b"]], "ring": [40, 60]}]
+   ],
+   "see": [
+    ["Look at the number line. Find the paint.", {"k": "own", "crop": [0, -42, 700, 124]}],
+    ["Count in 10s from 0. Stop at the paint: 40.", {"k": "own", "marks": [["t", 97.2, 56, "10", "b", 20], ["t", 160.4, 56, "20", "b", 20], ["t", 223.60000000000002, 56, "30", "b", 20], ["t", 286.8, 56, "40", "b", 20], ["ring", 267.8, 41, 38, 32]], "crop": [0, -42, 700, 124]}],
+    ["Count back in 10s from 100. Stop at the paint: 60.", {"k": "own", "marks": [["t", 97.2, 56, "10", "b", 20], ["t", 160.4, 56, "20", "b", 20], ["t", 223.60000000000002, 56, "30", "b", 20], ["t", 286.8, 56, "40", "b", 20], ["t", 413.20000000000005, 56, "60", "b", 20], ["t", 476.40000000000003, 56, "70", "b", 20], ["t", 539.6, 56, "80", "b", 20], ["t", 602.8000000000001, 56, "90", "b", 20], ["ring", 267.8, 41, 38, 32], ["ring", 394.20000000000005, 41, 38, 32]], "crop": [0, -42, 700, 124]}],
+    ["Point to the paint. It covers numbers more than 40 and less than 60.", {"k": "own", "marks": [["t", 97.2, 56, "10", "b", 20], ["t", 160.4, 56, "20", "b", 20], ["t", 223.60000000000002, 56, "30", "b", 20], ["t", 286.8, 56, "40", "b", 20], ["t", 413.20000000000005, 56, "60", "b", 20], ["t", 476.40000000000003, 56, "70", "b", 20], ["t", 539.6, 56, "80", "b", 20], ["t", 602.8000000000001, 56, "90", "b", 20], ["arrow", 350.0, -36, 350.0, 6, "r"]], "crop": [0, -42, 700, 124]}],
+    ["So write 2 numbers from under the paint.", [{"k": "own", "marks": [["t", 97.2, 56, "10", "b", 20], ["t", 160.4, 56, "20", "b", 20], ["t", 223.60000000000002, 56, "30", "b", 20], ["t", 286.8, 56, "40", "b", 20], ["t", 413.20000000000005, 56, "60", "b", 20], ["t", 476.40000000000003, 56, "70", "b", 20], ["t", 539.6, 56, "80", "b", 20], ["t", 602.8000000000001, 56, "90", "b", 20]], "crop": [0, -42, 700, 124]}, {"k": "eq", "rows": ["It could be ? or ?"]}]]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We decide: are both arrows good estimates for 57?",
@@ -351,7 +428,22 @@
    "Both arrows are past halfway.",
    "Circle Yes."
   ],
-  "answer": "Circle Yes. Both arrows are good estimates."
+  "answer": "Circle Yes. Both arrows are good estimates.",
+  "pic": {
+   "fp": "1tiqwfa",
+   "make": [
+    ["Make a paper strip from 50 to 60. Fold it in half. The fold is 55.", {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55, "pts": [[55, "55", "r"]]}],
+    ["Put a peg on 57. Is it before or past the fold?", {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55, "pts": [[57, "57", "b"]]}],
+    ["Look at the card's arrows. Is each arrow close to your peg?", [{"k": "own", "crop": [310, 0, 134, 298], "h": 240}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55, "pts": [[57, "57", "b"]]}]]
+   ],
+   "see": [
+    ["Look at the 2 number lines. Find Rami's arrow and Omar's arrow.", {"k": "own"}],
+    ["57 is between 50 and 60. Find 50 and 60 on both lines.", {"k": "own", "marks": [["ring", 329.0, 107, 42, 34], ["ring", 329.0, 263, 42, 34], ["ring", 392.20000000000005, 107, 42, 34], ["ring", 392.20000000000005, 263, 42, 34]]}],
+    ["Halfway is 55. 57 is just past 55.", [{"k": "own", "crop": [310, 0, 134, 298], "h": 220}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "pts": [[55, "55", "r"], [57, "57", "b"]]}]],
+    ["Look at each arrow. Is it just past the red mark?", {"k": "own", "marks": [["line", 381.6, 70, 381.6, 106, "r"], ["line", 381.6, 226, 381.6, 262, "r"], ["t", 381.6, 122, "55", "r", 22], ["t", 381.6, 278, "55", "r", 22]], "crop": [310, 0, 134, 298]}],
+    ["So circle Yes or No. Then write why.", [{"k": "own", "marks": [["line", 381.6, 70, 381.6, 106, "r"], ["line", 381.6, 226, 381.6, 262, "r"], ["t", 381.6, 122, "55", "r", 22], ["t", 381.6, 278, "55", "r", 22]], "crop": [310, 0, 134, 298], "h": 290}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: about what number the arrow points to.",
@@ -400,5 +492,27 @@
    "It is half past 7."
   ],
   "answer": "The time is half past 7. Circle half past 7."
+ },
+ "pre-0": {
+  "goal": "We decide: is 9 closer to 0 or 10?",
+  "steps": [
+   "From 9 to 0 is 9 jumps.",
+   "From 9 to the other end is 1 jump.",
+   "So 1 jump is shorter. 9 is closer to 10."
+  ],
+  "why": "Closer means fewer jumps.",
+  "say": [
+   "Count the jumps.",
+   "Fewer jumps is closer."
+  ],
+  "answer": "9 is closer to 10.",
+  "pic": {
+   "fp": "p2hzv4",
+   "see": [
+    ["Look at the number line. Find 9. Find 0 and 10.", {"k": "own", "marks": [["ring", 370.8, 40, 32, 30], ["ring", 18.0, 40, 32, 30], ["ring", 408.0, 40, 36, 30]], "crop": [0, -30, 460, 108]}],
+    ["Jump from 9 to 10. Count the jumps. Then jump from 9 to 0.", {"k": "own", "marks": [["ring", 370.8, 40, 32, 30], ["path", "M386.8 6Q406.4 -28 426.0 6", "r"], ["path", "M34.0 6Q53.6 -28 73.2 6", "b"], ["path", "M73.2 6Q92.80000000000001 -28 112.4 6", "b"], ["path", "M112.4 6Q132.0 -28 151.60000000000002 6", "b"], ["path", "M151.60000000000002 6Q171.20000000000002 -28 190.8 6", "b"], ["path", "M190.8 6Q210.4 -28 230.0 6", "b"], ["path", "M230.0 6Q249.60000000000002 -28 269.20000000000005 6", "b"], ["path", "M269.20000000000005 6Q288.80000000000007 -28 308.40000000000003 6", "b"], ["path", "M308.40000000000003 6Q328.0 -28 347.6 6", "b"], ["path", "M347.6 6Q367.20000000000005 -28 386.8 6", "b"]], "crop": [0, -30, 460, 108]}],
+    ["So find the shorter way. Circle the number that is closer.", [{"k": "own", "marks": [["ring", 370.8, 40, 32, 30], ["path", "M386.8 6Q406.4 -28 426.0 6", "r"], ["path", "M34.0 6Q53.6 -28 73.2 6", "b"], ["path", "M73.2 6Q92.80000000000001 -28 112.4 6", "b"], ["path", "M112.4 6Q132.0 -28 151.60000000000002 6", "b"], ["path", "M151.60000000000002 6Q171.20000000000002 -28 190.8 6", "b"], ["path", "M190.8 6Q210.4 -28 230.0 6", "b"], ["path", "M230.0 6Q249.60000000000002 -28 269.20000000000005 6", "b"], ["path", "M269.20000000000005 6Q288.80000000000007 -28 308.40000000000003 6", "b"], ["path", "M308.40000000000003 6Q328.0 -28 347.6 6", "b"], ["path", "M347.6 6Q367.20000000000005 -28 386.8 6", "b"]], "crop": [0, -30, 460, 108]}, {"k": "cards", "items": ["0", "10"]}]]
+   ]
+  }
  }
 }

@@ -3651,25 +3651,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "93",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "93"
        ],
-       "paper_answer": "9 cm",
-       "answer_full": "4 cm. 9 cm.",
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
        "points": 1,
-       "help": "Find the total. Convert first.",
-       "read_aloud": "Find the total. Convert first.",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -3678,12 +3677,16 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "W12",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4178,8 +4181,8 @@
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
        "points": 1,
-       "help": "Find the length of the brush in inches and in centimeters.",
-       "read_aloud": "Find the length of the brush in inches and in centimeters.",
+       "help": "Find the length of the brush in inches and to the nearest centimeter.",
+       "read_aloud": "Find the length of the brush in inches and to the nearest centimeter.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
        "scoring": "auto",
@@ -5972,42 +5975,49 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Change 4 minutes and 42 seconds to seconds.",
-       "form_prompt": "Change 4 minutes and 42 seconds to seconds. ___ seconds",
+       "prompt": "Circle all the months with 30 days.",
+       "form_prompt": "Circle all the months with 30 days.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "282",
-       "accept": [
-        "282"
+       "kind": "choice",
+       "choices": [
+        "April",
+        "July",
+        "June",
+        "May"
        ],
-       "paper_answer": "282",
-       "answer_full": "282 (240 + 42)",
+       "answer": "April; June",
+       "accept": [
+        "April",
+        "June"
+       ],
+       "paper_answer": "April and June",
+       "answer_full": "April and June",
        "points": 1,
-       "help": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
-       "read_aloud": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
+       "help": "Circle all the months with 30 days. Is it April, July, June or May?",
+       "read_aloud": "Circle all the months with 30 days. Is it April, July, June or May?",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": "April July June May",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "slug": "g2-years-months-and-days",
+        "week": "W19",
         "problem": "You Do 4",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-priority-w20-2",
@@ -6254,45 +6264,41 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Circle the time that is the same as 100 seconds.",
-       "form_prompt": "Circle the time that is the same as 100 seconds.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1 minute",
-        "b) 1 minute and 40 seconds",
-        "c) 2 minutes",
-        "d) 10 minutes"
-       ],
-       "answer": "b) 1 minute and 40 seconds",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
        "accept": [
-        "b) 1 minute and 40 seconds",
-        "b",
-        "1 minute and 40 seconds"
+        "4; 30",
+        "4, 30"
        ],
-       "paper_answer": "b) 1 minute and 40 seconds",
-       "answer_full": "b) 1 minute and 40 seconds",
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
        "points": 1,
-       "help": "Circle the time that is the same as 100 seconds.",
-       "read_aloud": "Circle the time that is the same as 100 seconds.",
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
        "model_boxes": false,
-       "answer_line": "a) 1 minute b) 1 minute and 40 seconds c) 2 minutes d) 10 minutes",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "2": "4"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6469,23 +6475,28 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more books Sara read than Mona.",
-       "form_prompt": "Find how many more books Sara read than Mona. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10; 4; 6",
-       "accept": [
-        "10; 4; 6",
-        "10, 4, 6"
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
        ],
-       "paper_answer": "10 − 4 = 6 more",
-       "answer_full": "10 − 4 = 6 more",
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
        "points": 1,
-       "help": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
+       "help": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
+       "read_aloud": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6499,11 +6510,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "C5"
+        "problem": "You Do 2",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6522,37 +6533,38 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Compare. Write <, > or =.",
-       "form_prompt": "Compare. Write <, > or =. 89 seconds ___ 1 minute and 34 seconds",
+       "prompt": "Write the month after June.",
+       "form_prompt": "Write the month after June.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "July",
        "accept": [
-        "<"
+        "July",
+        "july"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (89 < 94)",
+       "paper_answer": "July",
+       "answer_full": "July",
        "points": 1,
-       "help": "Compare. Write <, > or =.",
-       "read_aloud": "Compare. Write <, > or =.",
+       "help": "Write the month after June. What number is missing in box?",
+       "read_aloud": "Write the month after June. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "89 seconds ___ 1 minute and 34 seconds",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 6",
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "slug": "g2-years-months-and-days",
+        "week": "W19",
+        "problem": "You Do 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7069,37 +7081,37 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Change 4 minutes and 42 seconds to seconds.",
-       "form_prompt": "Change 4 minutes and 42 seconds to seconds. ___ seconds",
-       "form": "as on paper",
+       "prompt": "Draw the hands. Show 10:40.",
+       "form_prompt": "Draw the hands. Show 10:40. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "282",
+       "answer": "1",
        "accept": [
-        "282"
+        "1"
        ],
-       "paper_answer": "282",
-       "answer_full": "282 (240 + 42)",
+       "paper_answer": "Long hand on 8",
+       "answer_full": "Long hand on 8. Short hand between 10 and 11.",
        "points": 1,
-       "help": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
-       "read_aloud": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
+       "help": "Draw the hands. Show 10:40.",
+       "read_aloud": "Draw the hands. Show 10:40.",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "show_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

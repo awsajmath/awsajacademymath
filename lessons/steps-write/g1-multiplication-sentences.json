@@ -337,5 +337,29 @@
    "3 × 5 = 15."
   ],
   "answer": "3 × 5 = 15 (5 × 3, 1 × 15 and 15 × 1 are right too)."
+ },
+ "warm-2": {
+  "goal": "We find: the coin worth the most.",
+  "steps": [
+   "Read each coin: 5 dh, 25 dh, 10 dh.",
+   "10 is more than 5.",
+   "25 is more than 10.",
+   "So circle the 25 dh coin."
+  ],
+  "why": "The number on the coin tells how much it is worth.",
+  "say": [
+   "5, 25, 10.",
+   "25 is the biggest number.",
+   "25 dh is worth the most."
+  ],
+  "answer": "The 25 dh coin is worth the most.",
+  "pic": {
+   "fp": "vrf7ra",
+   "see": [
+    ["Read the number on each coin: 5, 25, 10.", {"k": "own"}],
+    ["The number tells how much. Look at the bars. Which is the longest?", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "5", "o"]]}, {"lab": "25 dh", "parts": [[25, "25", "n"]]}, {"lab": "10 dh", "parts": [[10, "10", "o"]]}]}]],
+    ["So circle the coin that is worth the most.", {"k": "own"}]
+   ]
+  }
  }
 }

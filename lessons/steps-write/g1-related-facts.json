@@ -265,5 +265,138 @@
    "80 − 30 = 50. True."
   ],
   "answer": "True, False (60 − 20 = 40), True."
+ },
+ "ido-0": {
+  "goal": "We find: 3 + 5 and 30 + 50.",
+  "steps": [
+   "3 + 5 = 8.",
+   "30 is 3 tens. 50 is 5 tens.",
+   "3 tens + 5 tens = 8 tens.",
+   "So 30 + 50 = 80. The answers are 8 and 80."
+  ],
+  "why": "The facts match: one is in ones, the other is in tens.",
+  "say": [
+   "3 plus 5 is 8.",
+   "3 tens plus 5 tens",
+   "is 8 tens: 80."
+  ],
+  "answer": "3 + 5 = 8 and 30 + 50 = 80.",
+  "pic": {
+   "fp": "geks6m",
+   "make": [
+    ["Put out 3 cubes.", {"k": "gk", "p": [["b10", 0, 0, 3, {}]]}],
+    ["Add 5 cubes. How many cubes in all?", [{"k": "gk", "p": [["b10", 0, 0, 3, {"a": [0, 0, 5]}]]}, {"k": "eq", "rows": ["3 ones + 5 ones = ? ones"]}]],
+    ["Exchange each cube for a ten rod.", [{"k": "gk", "p": [["b10", 0, 0, 3, {"a": [0, 0, 5]}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0]}]]}]],
+    ["Now count the rods. How many tens?", [{"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0]}]]}, {"k": "eq", "rows": ["3 tens + 5 tens = ? tens"]}]]
+   ],
+   "see": [
+    ["Look at the cubes. Then look at the rods.", {"k": "own"}],
+    ["Cubes first. 3 ones and 5 ones. How many ones?", [{"k": "own", "marks": [["path", "M0 0H262V32H0Z", "r"]], "crop": [-6, -6, 304, 149], "h": 210}, {"k": "eq", "rows": ["3 + 5 = ?"]}]],
+    ["Now the rods. Each rod is 10. How many tens in each group?", {"k": "own", "marks": [["t", 64, 118, "? tens", "b", 20], ["t", 146, 150, "? tens", "b", 20]], "crop": [-6, 44, 304, 120]}],
+    ["3 tens and 5 tens.", {"k": "own", "marks": [["t", 64, 118, "3 tens", "b", 20], ["t", 146, 150, "5 tens", "b", 20]], "crop": [-6, 44, 304, 120]}],
+    ["The numbers match: 3 and 5. First count ones, then tens.", [{"k": "own", "h": 210}, {"k": "eq", "rows": ["3 ones + 5 ones = ? ones", "3 tens + 5 tens = ? tens"]}]],
+    ["So write both answers.", [{"k": "own", "h": 210}, {"k": "eq", "rows": ["3 + 5 = ?", "30 + 50 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 1 + 7 and 10 + 70.",
+  "steps": [
+   "1 + 7 = 8.",
+   "10 is 1 ten. 70 is 7 tens.",
+   "1 ten + 7 tens = 8 tens.",
+   "So 10 + 70 = 80. The answers are 8 and 80."
+  ],
+  "why": "The facts match: one is in ones, the other is in tens.",
+  "say": [
+   "1 plus 7 is 8.",
+   "1 ten plus 7 tens",
+   "is 8 tens: 80."
+  ],
+  "answer": "1 + 7 = 8 and 10 + 70 = 80.",
+  "pic": {
+   "fp": "xqzlhu",
+   "make": [
+    ["Put out 1 cube.", {"k": "gk", "p": [["b10", 0, 0, 1, {}]]}],
+    ["Add 7 cubes. How many cubes in all?", [{"k": "gk", "p": [["b10", 0, 0, 1, {"a": [0, 0, 7]}]]}, {"k": "eq", "rows": ["1 one + 7 ones = ? ones"]}]],
+    ["Exchange each cube for a ten rod.", [{"k": "gk", "p": [["b10", 0, 0, 1, {"a": [0, 0, 7]}]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0]}]]}]],
+    ["Now count the rods. How many tens?", [{"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0]}]]}, {"k": "eq", "rows": ["1 ten + 7 tens = ? tens"]}]]
+   ],
+   "see": [
+    ["Look at the 2 models. The parts are below. The whole is missing.", {"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]]}],
+    ["First model. Put 1 and 7 together. How many?", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M-3 -1H133V128H-3Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "gk", "p": [["b10", 0, 0, 1, {"a": [0, 0, 7]}]]}]],
+    ["Second model. How many tens is 10? How many tens is 70?", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M151 -1H287V128H151Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "eq", "rows": ["10 = ? ten", "70 = ? tens"]}]],
+    ["10 is 1 ten. 70 is 7 tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M151 -1H287V128H151Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0]}]]}]],
+    ["Look: the same numbers, first in ones, then in tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["1 one + 7 ones = ? ones", "1 ten + 7 tens = ? tens"]}]],
+    ["So write the 2 wholes.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["1 + 7 = ?", "10 + 70 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 6 + 2 and 60 + 20.",
+  "steps": [
+   "6 + 2 = 8.",
+   "60 is 6 tens. 20 is 2 tens.",
+   "6 tens + 2 tens = 8 tens.",
+   "So 60 + 20 = 80. The answers are 8 and 80."
+  ],
+  "why": "The facts match: one is in ones, the other is in tens.",
+  "say": [
+   "6 plus 2 is 8.",
+   "6 tens plus 2 tens",
+   "is 8 tens: 80."
+  ],
+  "answer": "6 + 2 = 8 and 60 + 20 = 80.",
+  "pic": {
+   "fp": "xqzlhu",
+   "make": [
+    ["Put out 6 cubes.", {"k": "gk", "p": [["b10", 0, 0, 6, {}]]}],
+    ["Add 2 cubes. How many cubes in all?", [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 2]}]]}, {"k": "eq", "rows": ["6 ones + 2 ones = ? ones"]}]],
+    ["Exchange each cube for a ten rod.", [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 2]}]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 2, 0]}]]}]],
+    ["Now count the rods. How many tens?", [{"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 2, 0]}]]}, {"k": "eq", "rows": ["6 tens + 2 tens = ? tens"]}]]
+   ],
+   "see": [
+    ["Look at the 2 models. The parts are below. The whole is missing.", {"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]]}],
+    ["First model. Put 6 and 2 together. How many?", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M-3 -1H133V128H-3Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 2]}]]}]],
+    ["Second model. How many tens is 60? How many tens is 20?", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M151 -1H287V128H151Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "eq", "rows": ["60 = ? tens", "20 = ? tens"]}]],
+    ["60 is 6 tens. 20 is 2 tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22], ["path", "M151 -1H287V128H151Z", "r"]], "crop": [-8, -6, 300, 140], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 2, 0]}]]}]],
+    ["Look: the same numbers, first in ones, then in tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["6 ones + 2 ones = ? ones", "6 tens + 2 tens = ? tens"]}]],
+    ["So write the 2 wholes.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["6 + 2 = ?", "60 + 20 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 7 − 1 and 70 − 10.",
+  "steps": [
+   "7 − 1 = 6.",
+   "70 is 7 tens. 10 is 1 ten.",
+   "7 tens − 1 ten = 6 tens.",
+   "So 70 − 10 = 60. The answers are 6 and 60."
+  ],
+  "why": "The facts match: one is in ones, the other is in tens.",
+  "say": [
+   "7 minus 1 is 6.",
+   "7 tens minus 1 ten",
+   "is 6 tens.",
+   "6 tens is 60."
+  ],
+  "answer": "7 − 1 = 6 and 70 − 10 = 60.",
+  "pic": {
+   "fp": "tussac",
+   "make": [
+    ["Put out 7 cubes.", {"k": "gk", "p": [["b10", 0, 0, 7, {}]]}],
+    ["Take 1 cube away. How many ones are left?", [{"k": "gk", "p": [["b10", 0, 0, 7, {"x": [0, 0, 1]}]]}, {"k": "eq", "rows": ["7 ones − 1 one = ? ones"]}]],
+    ["Put out 7 cubes again. Exchange each cube for a ten rod.", [{"k": "gk", "p": [["b10", 0, 0, 7, {}]]}, {"k": "gk", "p": [["b10", 0, 7, 0, {}]]}]],
+    ["Take 1 rod away. How many tens are left?", [{"k": "gk", "p": [["b10", 0, 7, 0, {"x": [0, 1, 0]}]]}, {"k": "eq", "rows": ["7 tens − 1 ten = ? tens"]}]]
+   ],
+   "see": [
+    ["Look at the 2 models. The whole is on top.", {"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22]]}],
+    ["First model. Start at 7. Jump back 1. Where do you land?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22], ["path", "M1 1H145V145H1Z", "r"]], "crop": [-6, -6, 344, 158], "h": 170}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 7, 10], "ask": [6], "jumps": [[7, 6, "− 1"]]}]],
+    ["Second model. How many tens is 70? How many tens is 10?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22], ["path", "M187 1H331V145H187Z", "r"]], "crop": [-6, -6, 344, 158], "h": 170}, {"k": "eq", "rows": ["70 = ? tens", "10 = ? ten"]}]],
+    ["70 is 7 tens. 10 is 1 ten.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22], ["path", "M187 1H331V145H187Z", "r"]], "crop": [-6, -6, 344, 158], "h": 170}, {"k": "eq", "rows": ["70 = 7 tens", "10 = 1 ten"]}]],
+    ["Start at 70. Jump back 1 ten. Where do you land?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22], ["path", "M187 1H331V145H187Z", "r"]], "crop": [-6, -6, 344, 158], "h": 170}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 70, 100], "ask": [60], "jumps": [[70, 60, "− 10"]]}]],
+    ["So write both missing parts.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["7 − 1 = ?", "70 − 10 = ?"]}]]
+   ]
+  }
  }
 }

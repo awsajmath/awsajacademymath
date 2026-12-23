@@ -83,7 +83,7 @@
       "clip": "<svg x=\"-50\" y=\"-92\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><g transform=\"scale(1)\"><path d=\"M35 80 L35 28 C35 14 60 14 60 28 L60 72 C60 82 45 82 45 72 L45 34\" fill=\"none\" stroke=\"#6d7b88\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></svg>",
       "balloon": "<ellipse cx=\"0\" cy=\"-54\" rx=\"27\" ry=\"32.4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"0,-22.5 -4.5,-17.1 4.5,-17.1\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M0,-17.1 q6.8,9 0,17.1\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/>",
       "bag": "<svg x=\"-50\" y=\"-92\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><g transform=\"scale(1)\"><rect x=\"18\" y=\"34\" width=\"64\" height=\"56\" rx=\"10\" fill=\"#6aa86a\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M34 34 C34 12 66 12 66 34\" fill=\"none\" stroke=\"#222\" stroke-width=\"5\"/></g></svg>",
-      "sweet": "<polygon points=\"-22.5,-45 -45,-63 -45,-27\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"22.5,-45 45,-63 45,-27\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"0\" cy=\"-45\" rx=\"27.9\" ry=\"20.2\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/>",
+      "candy": "<polygon points=\"-22.5,-45 -45,-63 -45,-27\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"22.5,-45 45,-63 45,-27\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"0\" cy=\"-45\" rx=\"27.9\" ry=\"20.2\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.8\"/>",
       "pear": "<ellipse cx=\"0\" cy=\"-38.2\" rx=\"27.9\" ry=\"33.8\" fill=\"#9ccc3c\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"0\" cy=\"-60.8\" r=\"18.9\" fill=\"#9ccc3c\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"0\" cy=\"-38.2\" rx=\"27\" ry=\"32.4\" fill=\"#9ccc3c\"/><line x1=\"0\" y1=\"-72\" x2=\"4.5\" y2=\"-87.8\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"14.4\" cy=\"-81.9\" rx=\"11.2\" ry=\"5.4\" fill=\"#3f9b3a\"/>",
       "crayon": "<rect x=\"-9\" y=\"-78.8\" width=\"18\" height=\"54\" rx=\"2.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"-9\" y=\"-69.8\" width=\"18\" height=\"32.4\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"-9\" y=\"-66.6\" width=\"18\" height=\"3.6\" fill=\"#9a1d1d\"/><rect x=\"-9\" y=\"-44.1\" width=\"18\" height=\"3.6\" fill=\"#9a1d1d\"/><path d=\"M-5.4,-54 q2.7,-3.6 5.4,0 t5.4,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.8\"/><polygon points=\"-9,-24.8 9,-24.8 2.9,-5.4 -2.9,-5.4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>",
       "orange": "<circle cx=\"0\" cy=\"-40.5\" r=\"35.1\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"0\" y1=\"-72\" x2=\"4.5\" y2=\"-87.8\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"14.4\" cy=\"-81.9\" rx=\"11.2\" ry=\"5.4\" fill=\"#3f9b3a\"/>"
@@ -128,7 +128,7 @@
       "clip": [-15, -74.5, 10, -12],
       "balloon": [-27, -86.4, 27, 0],
       "bag": [-32, -74.5, 32, -2],
-      "sweet": [-45, -65.2, 45, -24.8],
+      "candy": [-45, -65.2, 45, -24.8],
       "pear": [-27.9, -87.8, 27.9, -4.4],
       "crayon": [-9, -78.8, 9, -5.4],
       "orange": [-35.1, -87.8, 35.1, -5.4]
@@ -136,11 +136,11 @@
   };
   // how heavy (an everyday order; a pair is only drawn when the two differ by 2 or more)
   var WT = { brick: 9, melon: 9, bucket: 7, bag: 6, book: 6, bottle: 6, car: 6, can: 5, teddy: 4, ball: 4, apple: 3, pear: 3, orange: 3,
-    cup: 3, plum: 2, spoon: 2, pencil: 1, crayon: 1, key: 1, sweet: 1, strawberry: 1, shell: 1, clip: 0, feather: 0, balloon: 0, button: 0 };
+    cup: 3, plum: 2, spoon: 2, pencil: 1, crayon: 1, key: 1, candy: 1, strawberry: 1, shell: 1, clip: 0, feather: 0, balloon: 0, button: 0 };
   // the objects each style draws (the lessons' own kinds)
   var SET = {
     pk: ['melon', 'bucket', 'book', 'bottle', 'brick', 'teddy', 'ball', 'apple', 'pear', 'orange', 'pencil', 'spoon', 'key', 'feather', 'balloon', 'strawberry', 'shell', 'button'],
-    k: ['melon', 'bucket', 'book', 'car', 'bottle', 'can', 'bag', 'ball', 'apple', 'pear', 'orange', 'cup', 'pencil', 'spoon', 'clip', 'balloon', 'sweet', 'crayon']
+    k: ['melon', 'bucket', 'book', 'car', 'bottle', 'can', 'bag', 'ball', 'apple', 'pear', 'orange', 'cup', 'pencil', 'spoon', 'clip', 'balloon', 'candy', 'crayon']
   };
   function lib(st) { return st === 'pka' || st === 'pkb' ? 'pk' : 'k'; }
   // an object of size s whose bottom middle sits at (x, by)
@@ -438,7 +438,7 @@
       core.frame = v.fr === 'balances' ? 'The ' + noun(v.kind) + ' balances [] cubes.' : '[] cubes';
       core.ans = [String(n)];
       core.steps.push({ text: 'Write the number.', change: A, say: 'The ' + noun(v.kind) + ' balances ' + A + '.' });
-      core.mistake = (n + 1) + ' = counted a cube twice; ' + (n - 1) + ' = missed a cube.';
+      core.mistake = (n + 1) + ' = counted a cube twice' + (n > 1 ? '; ' + (n - 1) + ' = missed a cube.' : '.');
       return core;
     }
   };

@@ -333,5 +333,50 @@
    "86 − 43 = 43."
   ],
   "answer": "86 − 43 = 43."
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count in 10s.",
+  "steps": [
+   "30 + 10 = 40. 40 + 10 = 50.",
+   "Each number is 1 ten more.",
+   "So 50 + 10 = 60. Write 60."
+  ],
+  "why": "When we count in 10s, the tens digit goes up by 1.",
+  "say": [
+   "Count in 10s.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60.",
+  "pic": {
+   "fp": "4y83v4",
+   "see": [
+    ["Read the numbers: 30, 40, 50. One box is empty.", {"k": "own", "marks": [["ring", 223, 1, 78, 64]]}],
+    ["Jump from 30 to 40, then to 50. Each jump is 10 more.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-48 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -37, "+10", "g", 20], ["path", "M114,0 Q151.0,-48 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -37, "+10", "g", 20]], "crop": [0, -58, 302, 124]}],
+    ["So jump 10 more from 50. Write the number.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-48 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -37, "+10", "g", 20], ["path", "M114,0 Q151.0,-48 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -37, "+10", "g", 20], ["path", "M188,0 Q225.0,-48 262,0", "g"], ["path", "M251.0,-9 L262,0 L264.0,-13", "g"], ["t", 225.0, -37, "+10", "g", 20], ["t", 262, 33, "?", "r", 28]], "crop": [0, -58, 302, 124]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 52.",
+  "steps": [
+   "The whole is 52. One part is 50.",
+   "52 is 5 tens and 2 ones. The 5 tens are 50.",
+   "So 52 − 50 = 2. The other part is 2."
+  ],
+  "why": "The two parts make the whole: 50 + 2 = 52.",
+  "say": [
+   "The whole is 52.",
+   "One part is 50.",
+   "The other part is 2."
+  ],
+  "answer": "52 is 50 and 2.",
+  "pic": {
+   "fp": "1sliil2",
+   "see": [
+    ["The whole is 52. One part is 50. The other part is empty.", {"k": "own", "marks": [["ring", 80, 80, 64, 64]]}],
+    ["Build 52: 5 tens and some ones. The 5 tens are 50.", [{"k": "own", "marks": [["ring", 80, 80, 64, 64]], "h": 150}, {"k": "gk", "p": [["b10", 0, 5, 2, {"lab": "52"}]]}]],
+    ["So take away the 5 tens. Write what is left.", [{"k": "own", "marks": [["t", 112, 112, "?", "r", 30]], "h": 150}, {"k": "gk", "p": [["b10", 0, 5, 2, {"x": [0, 5, 0]}]]}]]
+   ]
+  }
  }
 }

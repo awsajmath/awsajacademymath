@@ -148,7 +148,21 @@
    "1 is left over.",
    "I circle No."
   ],
-  "answer": "No, 7 cannot be shared into 2 equal groups: 3 and 4 leaves 1 over."
+  "answer": "No, 7 cannot be shared into 2 equal groups: 3 and 4 leaves 1 over.",
+  "pic": {
+   "fp": "10tc6nf",
+   "make": [
+    ["Take 7 counters and 2 plates.", {"k": "grp", "n": 2, "each": 0, "left": 7}],
+    ["Put 1 counter on each plate. Do it again and again.", {"k": "grp", "n": 2, "each": 2, "left": 3}],
+    ["Look at the plates. Look at the counter that is left.", {"k": "grp", "n": 2, "each": 3, "left": 1}]
+   ],
+   "see": [
+    ["Count the 7 counters.", {"k": "own"}],
+    ["Draw a line around 2 counters: 1 for each group.", {"k": "own", "marks": [["path", "M9 8H91V50H9Z", "b"]]}],
+    ["Go on in twos. Does the last counter have a partner?", {"k": "own", "marks": [["path", "M9 8H91V50H9Z", "b"], ["path", "M93 8H175V50H93Z", "b"], ["path", "M177 8H259V50H177Z", "b"]]}],
+    ["So circle Yes if the 2 groups are equal. Circle No if not.", [{"k": "own", "marks": [["path", "M9 8H91V50H9Z", "b"], ["path", "M93 8H175V50H93Z", "b"], ["path", "M177 8H259V50H177Z", "b"]], "h": 110}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how to color half of the rectangle.",
@@ -167,21 +181,33 @@
   "answer": "Color 1 of the 2 equal parts."
  },
  "wedo-3": {
-  "goal": "We find: how much of the shape is shaded.",
+  "goal": "We find: how much of the circle is shaded.",
   "steps": [
    "Count the equal parts: 2.",
    "Count the shaded parts: 1.",
-   "1 of 2 equal parts is one half.",
-   "So circle C, one half."
+   "So 1 of 2 equal parts is one half. Circle C."
   ],
-  "why": "The shape has 2 equal parts and 1 is shaded, so it is one half.",
+  "why": "The circle has 2 equal parts and 1 is shaded.",
   "say": [
-   "2 equal parts,",
-   "1 shaded,",
-   "is one half.",
-   "I circle C."
+   "2 equal parts.",
+   "1 part is shaded.",
+   "That is one half."
   ],
-  "answer": "C, one half, is shaded."
+  "answer": "C, one half, is shaded.",
+  "pic": {
+   "fp": "1rwr24q",
+   "make": [
+    ["Take a paper circle.", {"k": "frac", "items": [[0, 1]], "as": "circle"}],
+    ["Fold it so the 2 parts match. Open it.", {"k": "frac", "items": [[0, 2]], "as": "circle"}],
+    ["Color 1 part. Does it look like the picture?", {"k": "frac", "items": [[1, 2, "", "b"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the circle. 1 part is blue.", {"k": "own", "h": 250}],
+    ["Count the equal parts.", {"k": "own", "marks": [["t", 35, 66, "1", "r", 34], ["t", 97, 66, "2", "r", 34]], "h": 250}],
+    ["Count the shaded parts.", {"k": "own", "marks": [["t", 97, 66, "1", "r", 34]], "h": 250}],
+    ["So read the 4 choices. Circle the one that fits.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["A. one fourth", "B. one third", "C. one half", "D. one whole"], {"per": 2}]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: half of 6.",
@@ -303,19 +329,31 @@
  "youdo-7": {
   "goal": "We decide: is Dana right that half of 9 is 4?",
   "steps": [
-   "Halves are 2 equal parts. Add them: 4 + 4 = 8.",
-   "8 is not 9, so 4 is not half of 9.",
-   "Share 9 onto 2 plates: 4 and 4, with 1 left over.",
+   "Half means 2 equal groups. Make 2 groups of 4.",
+   "4 + 4 = 8. That is not 9.",
+   "1 counter is left over.",
    "So Dana is not right. Circle No."
   ],
-  "why": "4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups.",
+  "why": "4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.",
   "say": [
-   "4 and 4 make 8,",
-   "not 9.",
-   "9 has 1 left over.",
-   "I circle No."
+   "4 and 4 make 8.",
+   "8 is not 9.",
+   "1 is left over."
   ],
-  "answer": "Dana is not right: 4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups."
+  "answer": "Dana is not right: 4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups.",
+  "pic": {
+   "fp": "fhxudp",
+   "make": [
+    ["Take 9 counters and 2 plates.", {"k": "grp", "n": 2, "each": 0, "left": 9}],
+    ["Put 4 counters on each plate. Look what is left.", {"k": "grp", "n": 2, "each": 4, "left": 1}]
+   ],
+   "see": [
+    ["Read what Dana says. Count the 9 counters.", {"k": "own"}],
+    ["Dana says half is 4. Draw a line around 4 counters.", {"k": "own", "marks": [["path", "M9 7H151V45H9Z", "b"]]}],
+    ["Draw a line around 4 more. Is a counter left over?", {"k": "own", "marks": [["path", "M9 7H151V45H9Z", "b"], ["path", "M153 7H295V45H153Z", "g"]]}],
+    ["So write 4 + 4. Then circle Yes or No.", [{"k": "own", "marks": [["path", "M9 7H151V45H9Z", "b"], ["path", "M153 7H295V45H153Z", "g"]], "h": 90}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "4 + 4 = [?]", 34]]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 6 + 6 = ?",
@@ -362,5 +400,52 @@
    "34 + 20 = 54."
   ],
   "answer": "34 + 20 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at 1 side. Mark it.",
+   "Go round the shape. Count each side 1 time.",
+   "So the shape has 6 sides."
+  ],
+  "why": "A side is 1 straight line of the shape. We count each side 1 time.",
+  "say": [
+   "I count each side.",
+   "1, 2, 3, 4, 5, 6.",
+   "It has 6 sides."
+  ],
+  "answer": "The shape has 6 sides.",
+  "pic": {
+   "fp": "36zl0v",
+   "see": [
+    ["Look at the shape. Put a finger on 1 side.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
+    ["Go round. Count each side: 1, 2, 3 ...", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
+    ["So go on to the end. Write how many sides.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30], ["t", 34, 76, "?", "b", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count plate 1: 3 counters.",
+   "Count plate 2: 4 counters.",
+   "3 and 4 are not the same number.",
+   "So no, the groups are not equal."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3 on plate 1.",
+   "4 on plate 2.",
+   "The groups are not equal."
+  ],
+  "answer": "No, the groups are not equal: 3 and 4.",
+  "pic": {
+   "fp": "1frajds",
+   "see": [
+    ["Look at the 2 plates. Count each plate.", {"k": "own"}],
+    ["Put them in rows. Does every counter have a partner?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {}], ["cu", [[4, "r"]], {}]]]}]],
+    ["So circle: are the groups equal?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

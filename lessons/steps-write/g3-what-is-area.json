@@ -281,5 +281,167 @@
    "1 fourth < 1 third."
   ],
   "answer": "1 fourth < 1 third"
+ },
+ "pre-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Count the sides: 4 sides. All 4 sides are the same length.",
+   "Look at the corners: 4 right angles.",
+   "So the shape is a square."
+  ],
+  "why": "A shape with 4 equal sides and 4 right angles is a square.",
+  "say": [
+   "4 equal sides.",
+   "4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The shape is a square.",
+  "pic": {
+   "fp": "f1lhdj",
+   "see": [
+    ["Look at the shape. Trace the sides with a finger. How many sides?", {"k": "own", "marks": [["path", "M10,10 h130 v130 h-130 Z", "r"]], "crop": [-8, -8, 166, 166]}],
+    ["It has 4 sides. Are all the sides the same length?", {"k": "own", "marks": [["t", 75, 28, "1", "b", 22], ["t", 122, 75, "2", "b", 22], ["t", 75, 122, "3", "b", 22], ["t", 28, 75, "4", "b", 22]], "crop": [-8, -8, 166, 166]}],
+    ["The sides are the same length. Now look at the 4 corners.", {"k": "own", "marks": [["line", 75, 3, 75, 17, "r"], ["line", 133, 75, 147, 75, "r"], ["line", 75, 133, 75, 147, "r"], ["line", 3, 75, 17, 75, "r"]], "crop": [-8, -8, 166, 166]}],
+    ["The 4 corners are right angles, like the corner of a piece of paper.", {"k": "own", "marks": [["line", 75, 3, 75, 17, "r"], ["line", 133, 75, 147, 75, "r"], ["line", 75, 133, 75, 147, "r"], ["line", 3, 75, 17, 75, "r"], ["path", "M10,28 h18 v-18", "r"], ["path", "M122,10 v18 h18", "r"], ["path", "M140,122 h-18 v18", "r"], ["path", "M28,140 v-18 h-18", "r"]], "crop": [-8, -8, 166, 166]}],
+    ["So write the name of this shape.", [{"k": "own", "marks": [["line", 75, 3, 75, 17, "r"], ["line", 133, 75, 147, 75, "r"], ["line", 75, 133, 75, 147, "r"], ["line", 3, 75, 17, 75, "r"], ["path", "M10,28 h18 v-18", "r"], ["path", "M122,10 v18 h18", "r"], ["path", "M140,122 h-18 v18", "r"], ["path", "M28,140 v-18 h-18", "r"]], "crop": [-8, -8, 166, 166], "h": 230}, {"k": "cards", "items": ["circle", "square", "triangle"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is the area exactly 20?",
+  "steps": [
+   "The area is all the space inside the rectangle.",
+   "Circles do not fit together. They leave gaps.",
+   "The gaps are part of the area, but Khadija did not count them.",
+   "So the answer is No. The area is not exactly 20 counters."
+  ],
+  "why": "To measure area, cover all the space with no gaps. Squares fit with no gaps.",
+  "say": [
+   "Circles leave gaps.",
+   "The gaps are not counted.",
+   "Use squares to measure area."
+  ],
+  "answer": "No. Circles leave gaps, and the gaps are not counted. Use squares to measure area.",
+  "note": "The question is about counters. In this drawing, square tiles as wide as the counters would fit 5 by 4, so a student may say 20 squares. That is a good point: 20 square tiles cover it all, 20 counters do not.",
+  "pic": {
+   "fp": "1nra2ww",
+   "make": [
+    ["Take a paper rectangle. Cover it with 20 counters.", {"k": "own", "crop": [-6, -6, 240, 196]}],
+    ["Look between the counters. Is all the paper covered?", {"k": "own", "marks": [["ring", 28, 28, 40, 40]], "crop": [-6, -6, 240, 196]}],
+    ["Some paper is not covered. Each space is a gap.", {"k": "own", "marks": [["path", "M48,33 L52,44 L63,48 L52,52 L48,63 L44,52 L33,48 L44,44 Z", "r"], ["path", "M92,33 L96,44 L107,48 L96,52 L92,63 L88,52 L77,48 L88,44 Z", "r"], ["path", "M136,33 L140,44 L151,48 L140,52 L136,63 L132,52 L121,48 L132,44 Z", "r"], ["path", "M180,33 L184,44 L195,48 L184,52 L180,63 L176,52 L165,48 L176,44 Z", "r"], ["path", "M48,77 L52,88 L63,92 L52,96 L48,107 L44,96 L33,92 L44,88 Z", "r"], ["path", "M92,77 L96,88 L107,92 L96,96 L92,107 L88,96 L77,92 L88,88 Z", "r"], ["path", "M136,77 L140,88 L151,92 L140,96 L136,107 L132,96 L121,92 L132,88 Z", "r"], ["path", "M180,77 L184,88 L195,92 L184,96 L180,107 L176,96 L165,92 L176,88 Z", "r"], ["path", "M48,121 L52,132 L63,136 L52,140 L48,151 L44,140 L33,136 L44,132 Z", "r"], ["path", "M92,121 L96,132 L107,136 L96,140 L92,151 L88,140 L77,136 L88,132 Z", "r"], ["path", "M136,121 L140,132 L151,136 L140,140 L136,151 L132,140 L121,136 L132,132 Z", "r"], ["path", "M180,121 L184,132 L195,136 L184,140 L180,151 L176,140 L165,136 L176,132 Z", "r"]], "crop": [-6, -6, 240, 196]}],
+    ["Take away 4 counters. Put square tiles there. Are there gaps between the tiles?", {"k": "own", "marks": [["fill", 4, 4, 88, 88, "w"], ["path", "M5,5 h43 v43 h-43 Z", "g"], ["path", "M48,5 h43 v43 h-43 Z", "g"], ["path", "M5,48 h43 v43 h-43 Z", "g"], ["path", "M48,48 h43 v43 h-43 Z", "g"]], "crop": [-6, -6, 240, 196]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Khadija put 20 counters on it.", {"k": "own", "crop": [-6, -6, 240, 196]}],
+    ["The area is all the space inside the rectangle. Trace the edge.", {"k": "own", "marks": [["path", "M4,4 h220 v176 h-220 Z", "r"]], "crop": [-6, -6, 240, 196]}],
+    ["Look closely at 4 counters. Is the space between them covered?", {"k": "own", "marks": [["ring", 30, 30, 36, 36]], "crop": [0, 0, 96, 96]}],
+    ["It is not covered. This is a gap. Look for more gaps.", {"k": "own", "marks": [["path", "M48,33 L52,44 L63,48 L52,52 L48,63 L44,52 L33,48 L44,44 Z", "r"]], "crop": [0, 0, 96, 96]}],
+    ["There are gaps all over the rectangle. Did Khadija count the gaps?", {"k": "own", "marks": [["path", "M48,33 L52,44 L63,48 L52,52 L48,63 L44,52 L33,48 L44,44 Z", "r"], ["path", "M92,33 L96,44 L107,48 L96,52 L92,63 L88,52 L77,48 L88,44 Z", "r"], ["path", "M136,33 L140,44 L151,48 L140,52 L136,63 L132,52 L121,48 L132,44 Z", "r"], ["path", "M180,33 L184,44 L195,48 L184,52 L180,63 L176,52 L165,48 L176,44 Z", "r"], ["path", "M48,77 L52,88 L63,92 L52,96 L48,107 L44,96 L33,92 L44,88 Z", "r"], ["path", "M92,77 L96,88 L107,92 L96,96 L92,107 L88,96 L77,92 L88,88 Z", "r"], ["path", "M136,77 L140,88 L151,92 L140,96 L136,107 L132,96 L121,92 L132,88 Z", "r"], ["path", "M180,77 L184,88 L195,92 L184,96 L180,107 L176,96 L165,92 L176,88 Z", "r"], ["path", "M48,121 L52,132 L63,136 L52,140 L48,151 L44,140 L33,136 L44,132 Z", "r"], ["path", "M92,121 L96,132 L107,136 L96,140 L92,151 L88,140 L77,136 L88,132 Z", "r"], ["path", "M136,121 L140,132 L151,136 L140,140 L136,151 L132,140 L121,136 L132,132 Z", "r"], ["path", "M180,121 L184,132 L195,136 L184,140 L180,151 L176,140 L165,136 L176,132 Z", "r"]], "crop": [-6, -6, 240, 196]}],
+    ["Khadija counted the counters, not the gaps. Look at square tiles: they fit with no gaps.", [{"k": "own", "marks": [["path", "M48,33 L52,44 L63,48 L52,52 L48,63 L44,52 L33,48 L44,44 Z", "r"], ["path", "M92,33 L96,44 L107,48 L96,52 L92,63 L88,52 L77,48 L88,44 Z", "r"], ["path", "M136,33 L140,44 L151,48 L140,52 L136,63 L132,52 L121,48 L132,44 Z", "r"], ["path", "M180,33 L184,44 L195,48 L184,52 L180,63 L176,52 L165,48 L176,44 Z", "r"], ["path", "M48,77 L52,88 L63,92 L52,96 L48,107 L44,96 L33,92 L44,88 Z", "r"], ["path", "M92,77 L96,88 L107,92 L96,96 L92,107 L88,96 L77,92 L88,88 Z", "r"], ["path", "M136,77 L140,88 L151,92 L140,96 L136,107 L132,96 L121,92 L132,88 Z", "r"], ["path", "M180,77 L184,88 L195,92 L184,96 L180,107 L176,96 L165,92 L176,88 Z", "r"], ["path", "M48,121 L52,132 L63,136 L52,140 L48,151 L44,140 L33,136 L44,132 Z", "r"], ["path", "M92,121 L96,132 L107,136 L96,140 L92,151 L88,140 L77,136 L88,132 Z", "r"], ["path", "M136,121 L140,132 L151,136 L140,140 L136,151 L132,140 L121,136 L132,132 Z", "r"], ["path", "M180,121 L184,132 L195,136 L184,140 L180,151 L176,140 L165,136 L176,132 Z", "r"]], "crop": [-6, -6, 240, 196], "h": 170}, {"k": "arr", "r": 2, "c": 2, "as": "sq"}]],
+    ["So circle Yes or No. Use the word \"gaps\" to explain.", [{"k": "own", "marks": [["path", "M48,33 L52,44 L63,48 L52,52 L48,63 L44,52 L33,48 L44,44 Z", "r"], ["path", "M92,33 L96,44 L107,48 L96,52 L92,63 L88,52 L77,48 L88,44 Z", "r"], ["path", "M136,33 L140,44 L151,48 L140,52 L136,63 L132,52 L121,48 L132,44 Z", "r"], ["path", "M180,33 L184,44 L195,48 L184,52 L180,63 L176,52 L165,48 L176,44 Z", "r"], ["path", "M48,77 L52,88 L63,92 L52,96 L48,107 L44,96 L33,92 L44,88 Z", "r"], ["path", "M92,77 L96,88 L107,92 L96,96 L92,107 L88,96 L77,92 L88,88 Z", "r"], ["path", "M136,77 L140,88 L151,92 L140,96 L136,107 L132,96 L121,92 L132,88 Z", "r"], ["path", "M180,77 L184,88 L195,92 L184,96 L180,107 L176,96 L165,92 L176,88 Z", "r"], ["path", "M48,121 L52,132 L63,136 L52,140 L48,151 L44,140 L33,136 L44,132 Z", "r"], ["path", "M92,121 L96,132 L107,136 L96,140 L92,151 L88,140 L77,136 L88,132 Z", "r"], ["path", "M136,121 L140,132 L151,136 L140,140 L136,151 L132,140 L121,136 L132,132 Z", "r"], ["path", "M180,121 L184,132 L195,136 L184,140 L180,151 L176,140 L165,136 L176,132 Z", "r"]], "crop": [-6, -6, 240, 196], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with an area of 8 square units.",
+  "steps": [
+   "Each small square is 1 square unit.",
+   "Color 4 squares in a row. This is 4 square units.",
+   "Color 4 more squares under them, side to side.",
+   "So 4 + 4 = 8. The shape has an area of 8 square units."
+  ],
+  "why": "The area is the number of whole squares. The shape can be long, wide or bent.",
+  "say": [
+   "Join squares side to side.",
+   "Count every square.",
+   "The area is 8 square units."
+  ],
+  "answer": "Any shape of 8 whole squares joined side to side is right, for example 2 rows of 4.",
+  "note": "Many answers are right. Check that there are 8 whole squares and that they join along full sides.",
+  "pic": {
+   "fp": "1l2ndyy",
+   "make": [
+    ["Take 8 square tiles.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}]]]}],
+    ["Put 1 tile on the grid. Put the next tile beside it. The full sides touch.", {"k": "gk", "p": [["grid", 8, 3, {"f": [[2, 1, "b"], [3, 1, "b"]]}]]}],
+    ["Put down 1 more tile. You used 3. How many tiles are left?", [{"k": "gk", "p": [["grid", 8, 3, {"f": [[2, 1, "b"], [3, 1, "b"], [4, 1, "b"]]}]]}, {"k": "eq", "rows": ["3 + ? = 8"]}]],
+    ["5 tiles are left. Join them side to side. Make any shape you like.", [{"k": "gk", "p": [["grid", 8, 3, {"f": [[2, 1, "b"], [3, 1, "b"], [4, 1, "b"]]}]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}], ["sh", "square", {"z": 62}]]]}]]
+   ],
+   "see": [
+    ["Look at the grid. Each small square is 1 square unit.", {"k": "own", "marks": [["ring", 76, 40, 36, 36]]}],
+    ["Color 1 square. Then color a square next to it. How many square units?", {"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"]]}],
+    ["2 square units. The squares join side to side.", {"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"], ["t", 94, 58, "1", "n", 20], ["t", 130, 58, "2", "n", 20], ["line", 112, 40, 112, 76, "r"]]}],
+    ["Do not join squares only at a corner, like these two.", {"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"], ["t", 94, 58, "1", "n", 20], ["t", 130, 58, "2", "n", 20], ["fill", 292, 40, 36, 36, "b"], ["fill", 328, 76, 36, 36, "b"], ["x", 292, 40, 72, 72]]}],
+    ["Color 1 more square. You have 3 square units. How many more make 8?", [{"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"], ["fill", 148, 40, 36, 36, "b"], ["t", 94, 58, "1", "n", 20], ["t", 130, 58, "2", "n", 20], ["t", 166, 58, "3", "n", 20]]}, {"k": "eq", "rows": ["3 + ? = 8"]}]],
+    ["You need 5 more square units.", [{"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"], ["fill", 148, 40, 36, 36, "b"], ["t", 94, 58, "1", "n", 20], ["t", 130, 58, "2", "n", 20], ["t", 166, 58, "3", "n", 20]]}, {"k": "eq", "rows": ["3 + 5 = 8"]}]],
+    ["So color 5 more squares, side to side. Count to check that you have 8.", {"k": "own", "marks": [["fill", 76, 40, 36, 36, "b"], ["fill", 112, 40, 36, 36, "b"], ["fill", 148, 40, 36, 36, "b"], ["t", 94, 58, "1", "n", 20], ["t", 130, 58, "2", "n", 20], ["t", 166, 58, "3", "n", 20]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "Count A: 8 squares. \"A has an area of 8\": True.",
+   "Count B: 5 squares, not 6. \"B has an area of 6\": False.",
+   "Compare the areas: 8 > 5. \"A has a greater area than B\": True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "The area is the number of squares a shape covers. Count first, then check the sentence.",
+  "say": [
+   "A covers 8 squares.",
+   "B covers 5 squares.",
+   "8 is greater than 5."
+  ],
+  "answer": "True, False (B is 5 square units), True.",
+  "pic": {
+   "fp": "vwnp7n",
+   "make": [
+    ["Build shape A with square tiles. How many tiles did you use?", {"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"]]}]]}],
+    ["8 tiles. Now build shape B. How many tiles did you use?", {"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [5, 0, "p"], [6, 0, "p"], [7, 0, "p"], [5, 1, "p"], [6, 1, "p"]]}]]}],
+    ["5 tiles. Put the tiles of A in the top row. Put the tiles of B under them.", {"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"], [0, 1, "p"], [1, 1, "p"], [2, 1, "p"], [3, 1, "p"], [4, 1, "p"]]}]]}],
+    ["Check each sentence with your tiles. Say True or False.", [{"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"], [0, 1, "p"], [1, 1, "p"], [2, 1, "p"], [3, 1, "p"], [4, 1, "p"]]}]]}, {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["A has an area of 8 square units.", "True / False"], ["B has an area of 6 square units.", "True / False"], ["A has a greater area than B.", "True / False"]]}]]
+   ],
+   "see": [
+    ["Look at shapes A and B. Each small square is 1 square unit.", {"k": "own"}],
+    ["Count the squares in A. How many?", {"k": "own", "marks": [["path", "M4,4 h160 v80 h-160 Z", "r"]]}],
+    ["A covers 8 squares. Is the first sentence true?", [{"k": "own", "marks": [["path", "M4,4 h160 v80 h-160 Z", "r"], ["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 24, 64, "5", "n", 20], ["t", 64, 64, "6", "n", 20], ["t", 104, 64, "7", "n", 20], ["t", 144, 64, "8", "n", 20]], "h": 170}, {"k": "tab", "head": ["Sentence", "We counted", "Circle"], "rows": [["A has an area of 8 square units.", "A = 8", "True / False"]]}]],
+    ["Now count the squares in B. How many?", {"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 24, 64, "5", "n", 20], ["t", 64, 64, "6", "n", 20], ["t", 104, 64, "7", "n", 20], ["t", 144, 64, "8", "n", 20], ["path", "M232,4 h120 v40 h-40 v40 h-80 Z", "r"]]}],
+    ["B covers 5 squares. Is the second sentence true?", [{"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 24, 64, "5", "n", 20], ["t", 64, 64, "6", "n", 20], ["t", 104, 64, "7", "n", 20], ["t", 144, 64, "8", "n", 20], ["t", 252, 24, "1", "n", 20], ["t", 292, 24, "2", "n", 20], ["t", 332, 24, "3", "n", 20], ["t", 252, 64, "4", "n", 20], ["t", 292, 64, "5", "n", 20], ["path", "M232,4 h120 v40 h-40 v40 h-80 Z", "r"]], "h": 170}, {"k": "tab", "head": ["Sentence", "We counted", "Circle"], "rows": [["B has an area of 6 square units.", "B = 5", "True / False"]]}]],
+    ["Read the third sentence. Compare 8 and 5.", [{"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 24, 64, "5", "n", 20], ["t", 64, 64, "6", "n", 20], ["t", 104, 64, "7", "n", 20], ["t", 144, 64, "8", "n", 20], ["t", 252, 24, "1", "n", 20], ["t", 292, 24, "2", "n", 20], ["t", 332, 24, "3", "n", 20], ["t", 252, 64, "4", "n", 20], ["t", 292, 64, "5", "n", 20]], "h": 170}, {"k": "tab", "head": ["Sentence", "We counted", "Circle"], "rows": [["A has a greater area than B.", "A = 8, B = 5", "True / False"]]}]],
+    ["So circle True or False for each sentence.", [{"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 24, 64, "5", "n", 20], ["t", 64, 64, "6", "n", 20], ["t", 104, 64, "7", "n", 20], ["t", 144, 64, "8", "n", 20], ["t", 252, 24, "1", "n", 20], ["t", 292, 24, "2", "n", 20], ["t", 332, 24, "3", "n", 20], ["t", 252, 64, "4", "n", 20], ["t", 292, 64, "5", "n", 20]], "h": 150}, {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["A has an area of 8 square units.", "True / False"], ["B has an area of 6 square units.", "True / False"], ["A has a greater area than B.", "True / False"]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Talal right?",
+  "steps": [
+   "Shape A is longer than shape B.",
+   "Count the squares. A covers 7 squares. B covers 9 squares.",
+   "9 > 7. The shorter shape has the greater area.",
+   "So the answer is No. Talal is not right."
+  ],
+  "why": "The length is only one side. The area is all the squares inside.",
+  "say": [
+   "A is longer.",
+   "B covers more squares.",
+   "Count squares to find the area."
+  ],
+  "answer": "No. A is longer but covers 7 squares. B covers 9 squares. B has the greater area.",
+  "pic": {
+   "fp": "wn0ncn",
+   "make": [
+    ["Build shape A: one long row of tiles. How many tiles did you use?", {"k": "gk", "p": [["grid", 11, 3, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"]]}]]}],
+    ["7 tiles. Build shape B: 3 rows of 3 tiles. How many tiles did you use?", {"k": "gk", "p": [["grid", 11, 3, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [8, 1, "b"], [9, 1, "b"], [10, 1, "b"], [8, 2, "b"], [9, 2, "b"], [10, 2, "b"]]}]]}],
+    ["9 tiles. Now move the tiles of A on top of B. Is all of B covered?", {"k": "gk", "p": [["grid", 11, 3, {"f": [[8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [8, 1, "r"], [9, 1, "r"], [10, 1, "r"], [8, 2, "r"], [9, 2, "b"], [10, 2, "b"]]}]]}],
+    ["2 squares of B are not covered. What does this tell you about the areas?", {"k": "gk", "p": [["grid", 11, 3, {"f": [[8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [8, 1, "r"], [9, 1, "r"], [10, 1, "r"], [8, 2, "r"], [9, 2, "b"], [10, 2, "b"]]}]]}]
+   ],
+   "see": [
+    ["Look at shapes A and B. Talal says a longer shape always has a greater area.", {"k": "own"}],
+    ["The green line is as long as B. Compare it with the red line of A. Which shape is longer?", {"k": "own", "marks": [["line", 4, 46, 214, 46, "r"], ["line", 4, 62, 94, 62, "g"], ["line", 258, 105, 348, 105, "g"]]}],
+    ["A is longer. Now count the squares in A. How many?", {"k": "own", "marks": [["path", "M4,4 h210 v30 h-210 Z", "r"]]}],
+    ["A covers 7 squares. Now count the squares in B. How many?", [{"k": "own", "marks": [["t", 19, 19, "1", "n", 17], ["t", 49, 19, "2", "n", 17], ["t", 79, 19, "3", "n", 17], ["t", 109, 19, "4", "n", 17], ["t", 139, 19, "5", "n", 17], ["t", 169, 19, "6", "n", 17], ["t", 199, 19, "7", "n", 17], ["path", "M258,4 h90 v90 h-90 Z", "r"]]}, {"k": "tab", "head": ["", "Length", "Area"], "rows": [["A", "7 units", "7 squares"], ["B", "3 units", "?"]], "first": true}]],
+    ["B covers 9 squares. Compare the areas: 7 and 9.", [{"k": "own", "marks": [["t", 19, 19, "1", "n", 17], ["t", 49, 19, "2", "n", 17], ["t", 79, 19, "3", "n", 17], ["t", 109, 19, "4", "n", 17], ["t", 139, 19, "5", "n", 17], ["t", 169, 19, "6", "n", 17], ["t", 199, 19, "7", "n", 17], ["t", 273, 19, "1", "n", 17], ["t", 303, 19, "2", "n", 17], ["t", 333, 19, "3", "n", 17], ["t", 273, 49, "4", "n", 17], ["t", 303, 49, "5", "n", 17], ["t", 333, 49, "6", "n", 17], ["t", 273, 79, "7", "n", 17], ["t", 303, 79, "8", "n", 17], ["t", 333, 79, "9", "n", 17]]}, {"k": "tab", "head": ["", "Length", "Area"], "rows": [["A", "7 units", "7 squares"], ["B", "3 units", "9 squares"]], "first": true}]],
+    ["So circle Yes or No. Use the two areas to explain.", [{"k": "own", "marks": [["t", 19, 19, "1", "n", 17], ["t", 49, 19, "2", "n", 17], ["t", 79, 19, "3", "n", 17], ["t", 109, 19, "4", "n", 17], ["t", 139, 19, "5", "n", 17], ["t", 169, 19, "6", "n", 17], ["t", 199, 19, "7", "n", 17], ["t", 273, 19, "1", "n", 17], ["t", 303, 19, "2", "n", 17], ["t", 333, 19, "3", "n", 17], ["t", 273, 49, "4", "n", 17], ["t", 303, 49, "5", "n", 17], ["t", 333, 49, "6", "n", 17], ["t", 273, 79, "7", "n", 17], ["t", 303, 79, "8", "n", 17], ["t", 333, 79, "9", "n", 17]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

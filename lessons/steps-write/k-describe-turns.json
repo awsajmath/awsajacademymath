@@ -300,5 +300,110 @@
    "The arrow points down."
   ],
   "answer": "An arrow pointing down."
+ },
+ "pre-0": {
+  "goal": "We find: the shape with 2 equal parts.",
+  "steps": [
+   "Shape A has 2 parts. Shape B has 4 parts.",
+   "The parts in each shape are the same size.",
+   "So shape A has 2 equal parts. Circle A."
+  ],
+  "why": "2 equal parts are called halves.",
+  "say": [
+   "Equal parts are the same size.",
+   "A has 2 equal parts."
+  ],
+  "answer": "Shape A is cut into 2 equal parts.",
+  "pic": {
+   "fp": "17et51q",
+   "see": [
+    ["Look at A. Count the parts. Are they the same size?", {"k": "own", "marks": [["t", 45.5, 49, "1", "b", 30], ["t", 120.5, 49, "?", "b", 30], ["path", "M2,1 h162 v96 h-162 Z", "g"]]}],
+    ["Look at B. Count the parts. Are they the same size?", {"k": "own", "marks": [["t", 224.75, 49, "1", "b", 30], ["t", 262.25, 49, "2", "b", 30], ["t", 299.75, 49, "3", "b", 30], ["t", 337.25, 49, "?", "b", 30], ["path", "M200,1 h162 v96 h-162 Z", "g"]]}],
+    ["So circle the shape with 2 equal parts.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape with 4 equal parts.",
+  "steps": [
+   "Shape A has 2 parts. Shape B has 4 parts.",
+   "The parts in each shape are the same size.",
+   "So shape B has 4 equal parts. Circle B."
+  ],
+  "why": "4 equal parts are called quarters.",
+  "say": [
+   "Equal parts are the same size.",
+   "B has 4 equal parts."
+  ],
+  "answer": "Shape B is cut into 4 equal parts.",
+  "pic": {
+   "fp": "1cq3me1",
+   "see": [
+    ["Look at A. Count the parts. Are they the same size?", {"k": "own", "marks": [["t", 45.5, 49, "1", "b", 30], ["t", 120.5, 49, "?", "b", 30], ["path", "M2,1 h162 v96 h-162 Z", "g"]]}],
+    ["Look at B. Count the parts. Are they the same size?", {"k": "own", "marks": [["t", 224.75, 49, "1", "b", 30], ["t", 262.25, 49, "2", "b", 30], ["t", 299.75, 49, "3", "b", 30], ["t", 337.25, 49, "?", "b", 30], ["path", "M200,1 h162 v96 h-162 Z", "g"]]}],
+    ["So circle the shape with 4 equal parts.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: do 2 quarter turns make a half turn?",
+  "steps": [
+   "Start at the gray arrow. It points up.",
+   "Turn 1 quarter turn. Turn 1 more quarter turn.",
+   "Now the arrow points down, the other way.",
+   "So 2 quarter turns make a half turn. Circle True."
+  ],
+  "why": "A quarter turn and a quarter turn go half of the way round.",
+  "say": [
+   "1 quarter turn.",
+   "1 more quarter turn.",
+   "Now it is a half turn."
+  ],
+  "answer": "True. 2 quarter turns make a half turn.",
+  "pic": {
+   "fp": "emg9vt",
+   "make": [
+    ["Stand up. Face the front. Make 1 quarter turn.", {"k": "gk", "p": [["turn", 0, 90, "1 quarter turn"]]}],
+    ["Make 1 more quarter turn the same way.", {"k": "gk", "p": [["turn", 90, 90, "1 more quarter turn"]]}],
+    ["Look around. Do you face the front or the back?", [{"k": "gk", "p": [["turn", 0, 180, "gray: the start   blue: now"]]}, {"k": "cards", "items": ["the front", "the back"]}]]
+   ],
+   "see": [
+    ["Read what Mo says. The gray arrow is the start.", {"k": "own", "crop": [-8, -4, 214, 206], "marks": [["ring", 78, 30, 42, 66]]}],
+    ["Mark 1 quarter turn.", {"k": "own", "crop": [-8, -4, 214, 206], "marks": [["path", "M99,39 A60,60 0 0,1 159,99", "g"], ["t", 127, 70, "1", "g", 34]]}],
+    ["Mark 1 more quarter turn. That is 2.", {"k": "own", "crop": [-8, -4, 214, 206], "marks": [["path", "M99,39 A60,60 0 0,1 159,99", "g"], ["t", 127, 70, "1", "g", 34], ["path", "M159,99 A60,60 0 0,1 99,159", "p"], ["t", 127, 130, "2", "p", 34]]}],
+    ["A half turn ends the other way from the start. Look at red.", {"k": "own", "crop": [-8, -4, 214, 206], "marks": [["ring", 78, 102, 42, 66]]}],
+    ["So circle True or False.", [{"k": "own", "h": 220, "crop": [-8, -4, 214, 206]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: do Khadija and Mo end the same way?",
+  "steps": [
+   "Khadija's red arrow points right.",
+   "Mo's red arrow points right.",
+   "So they end the same way. Circle Yes."
+  ],
+  "why": "They turned different ways, but both arrows end pointing right.",
+  "say": [
+   "Khadija ends pointing right.",
+   "Mo ends pointing right.",
+   "They end the same way."
+  ],
+  "answer": "Yes. Both arrows end pointing right. They turned different ways.",
+  "pic": {
+   "fp": "lpi8vt",
+   "make": [
+    ["Khadija faces the front. Make 1 quarter turn.", {"k": "gk", "p": [["turn", 0, 90, "Khadija"]]}],
+    ["Mo faces the front. Make 3 quarter turns the other way.", {"k": "gk", "p": [["turn", 0, -270, "Mo"]]}],
+    ["Stop. Look at the 2 students. Where does each one face?", {"k": "gk", "p": [["row", ["turn", 0, 90, "Khadija"], ["turn", 0, -270, "Mo"], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Khadija. Point to Mo.", {"k": "own"}],
+    ["Count Khadija's quarter turns: 1.", {"k": "own", "marks": [["path", "M83,37 A42,42 0 0,1 125,79", "g"], ["t", 105, 57, "1", "g", 28]]}],
+    ["Count Mo's quarter turns: 1, 2, 3.", {"k": "own", "marks": [["path", "M291,37 A42,42 0 0,0 249,79", "g"], ["t", 270, 58, "1", "g", 28], ["path", "M249,79 A42,42 0 0,0 291,121", "p"], ["t", 270, 101, "2", "p", 28], ["path", "M291,121 A42,42 0 0,0 333,79", "o"], ["t", 311, 103, "3", "o", 28]]}],
+    ["Look at the 2 red arrows. Where does each one point?", {"k": "own", "marks": [["ring", 76, 64, 62, 30], ["ring", 284, 64, 62, 30]]}],
+    ["So circle Yes or No.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

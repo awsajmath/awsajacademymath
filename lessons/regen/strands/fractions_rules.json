@@ -895,6 +895,11 @@
   },
   {
    "type": "fractions_dec_sequence",
+   "grades": "G3 G5",
+   "pattern": "Count (?:on|up) in (?:tenths|0\\.\\d+s)\\."
+  },
+  {
+   "type": "fractions_dec_sequence",
    "grades": "G3 G4",
    "pattern": "^(?![\\s\\S]*(?:^\\| Find the next term\\. \\[PIC\\]))(?=[\\s\\S]*?(?:^(?![\\s\\S]*(?:^\\| Find the next term\\. \\[PIC\\]))(?=[\\s\\S]*?(?:Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track))))"
   },
@@ -992,6 +997,18 @@
    "type": "fractions_of_amount",
    "pattern": "^(?![\\s\\S]*(?:Compare the two))(?=[\\s\\S]*?(?:^(?![\\s\\S]*(?:Compare the two))(?=[\\s\\S]*?(?:\\b(\\d+/\\d+|half|a quarter|1 2|1 4) of \\d(?![\\d,]*\\.\\d)(?![\\d,]*\\.\\d)))))",
    "grades": "G1 G2 G3 G4 G5"
+  },
+  {
+   "type": "fractions_addsub",
+   "note": "audit, 22 Dec: an addition whose answer is a mixed number, and the other part of a whole of 9/10 (never a conversion, never the whole)",
+   "pattern": "^(?:Add|Add three fractions)\\. Write the answer as a mixed number|^Find \\d+/\\d+ \\+ \\d+/\\d+\\. Write the answer as a mixed number|^The whole is \\d+/\\d+\\. One part is \\d+/\\d+\\. Find the other part",
+   "grades": "G4 G5"
+  },
+  {
+   "type": "fractions_times_whole",
+   "note": "audit, 22 Dec: G5 Multiply fractions by integers, the answer as a mixed number",
+   "pattern": "^Write the answer as a mixed number in simplest form\\.",
+   "grades": "G5"
   },
   {
    "type": "fractions_whole",

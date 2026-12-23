@@ -4308,25 +4308,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "93",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "93"
        ],
-       "paper_answer": "9 cm",
-       "answer_full": "4 cm. 9 cm.",
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
        "points": 1,
-       "help": "Find the total. Convert first.",
-       "read_aloud": "Find the total. Convert first.",
+       "help": "Complete the column addition. The lengths are in cm.",
+       "read_aloud": "Complete the column addition. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -4335,12 +4334,16 @@
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "W13",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colc"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4821,8 +4824,8 @@
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
        "points": 1,
-       "help": "Find the length of the brush in inches and in centimeters.",
-       "read_aloud": "Find the length of the brush in inches and in centimeters.",
+       "help": "Find the length of the brush in inches and to the nearest centimeter.",
+       "read_aloud": "Find the length of the brush in inches and to the nearest centimeter.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
        "scoring": "auto",
@@ -4961,25 +4964,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Subtract. Convert first.",
-       "form_prompt": "Subtract. Convert first. 30 mm = (a) ___ cm 8 cm − 30 mm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Complete the column subtraction. The lengths are in cm.",
+       "form_prompt": "Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 5",
+       "answer": "37",
        "accept": [
-        "3; 5",
-        "3, 5"
+        "37"
        ],
-       "paper_answer": "5 cm",
-       "answer_full": "3 cm. 5 cm.",
+       "paper_answer": "37 cm",
+       "answer_full": "37 cm",
        "points": 1,
-       "help": "Subtract. Convert first.",
-       "read_aloud": "Subtract. Convert first.",
+       "help": "Complete the column subtraction. The lengths are in cm.",
+       "read_aloud": "Complete the column subtraction. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "30 mm = ___ cm 8 cm − 30 mm = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -4988,11 +4990,11 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "colc"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5289,29 +5291,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "A ribbon is 1 m long. 25 cm is cut off. How long is it now? Circle it.",
-       "form_prompt": "A ribbon is 1 m long. 25 cm is cut off. How long is it now? Circle it.",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract. 75 cm − 13 cm = ___ cm",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 75 cm",
-        "b) 125 cm",
-        "c) 85 cm",
-        "d) 75 m"
-       ],
-       "answer": "a) 75 cm",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
        "accept": [
-        "a) 75 cm",
-        "a",
-        "75 cm"
+        "62"
        ],
-       "paper_answer": "a) 75 cm",
-       "answer_full": "a) 75 cm (100 − 25 = 75)",
+       "paper_answer": "62 cm",
+       "answer_full": "62 cm",
        "points": 1,
-       "help": "A ribbon is 1 m long. 25 cm is cut off. How long is it now? Circle it. Is it a) 75 cm, b) 125 cm, c) 85 cm or d) 75 m?",
-       "read_aloud": "A ribbon is 1 m long. 25 cm is cut off. How long is it now? Circle it. Is it a) 75 cm, b) 125 cm, c) 85 cm or d) 75 m?",
+       "help": "Subtract.",
+       "read_aloud": "Subtract.",
        "model_boxes": false,
-       "answer_line": "a) 75 cm b) 125 cm c) 85 cm d) 75 m",
+       "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5322,12 +5317,16 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "W14",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "23": "13",
+        "65": "75",
+        "42": "62"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5995,23 +5994,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Subtract. Convert first.",
-       "form_prompt": "Subtract. Convert first. 30 mm = (a) ___ cm 8 cm − 30 mm = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract. 85 cm − 13 cm = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 5",
+       "answer": "72",
        "accept": [
-        "3; 5",
-        "3, 5"
+        "72"
        ],
-       "paper_answer": "5 cm",
-       "answer_full": "3 cm. 5 cm.",
+       "paper_answer": "72 cm",
+       "answer_full": "72 cm",
        "points": 1,
-       "help": "Subtract. Convert first.",
-       "read_aloud": "Subtract. Convert first.",
+       "help": "Subtract.",
+       "read_aloud": "Subtract.",
        "model_boxes": false,
-       "answer_line": "30 mm = ___ cm 8 cm − 30 mm = ___ cm",
+       "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6022,12 +6020,16 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "W14",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "23": "13",
+        "65": "85",
+        "42": "72"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6481,22 +6483,29 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Find the hours in 2 days.",
-       "form_prompt": "Find the hours in 2 days. 2 days = ___ hours",
+       "prompt": "Circle the hours in 1 day.",
+       "form_prompt": "Circle the hours in 1 day.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "48",
-       "accept": [
-        "48"
+       "kind": "choice",
+       "choices": [
+        "a) 7",
+        "b) 12",
+        "c) 24",
+        "d) 60"
        ],
-       "paper_answer": "48",
-       "answer_full": "48",
+       "answer": "c) 24",
+       "accept": [
+        "c) 24",
+        "c",
+        "24"
+       ],
+       "paper_answer": "c) 24",
+       "answer_full": "c) 24",
        "points": 1,
-       "help": "Find the hours in 2 days.",
-       "read_aloud": "Find the hours in 2 days.",
+       "help": "Circle the hours in 1 day. Is it a) 7, b) 12, c) 24 or d) 60?",
+       "read_aloud": "Circle the hours in 1 day. Is it a) 7, b) 12, c) 24 or d) 60?",
        "model_boxes": false,
-       "answer_line": "2 days = ___ hours",
+       "answer_line": "a) 7 b) 12 c) 24 d) 60",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6507,11 +6516,11 @@
         "url": "/lessons/g2-days-and-hours/",
         "slug": "g2-days-and-hours",
         "week": "W20",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6526,37 +6535,40 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Change 4 minutes and 42 seconds to seconds.",
-       "form_prompt": "Change 4 minutes and 42 seconds to seconds. ___ seconds",
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "282",
-       "accept": [
-        "282"
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
        ],
-       "paper_answer": "282",
-       "answer_full": "282 (240 + 42)",
+       "answer": "8:15 p.m.",
+       "accept": [
+        "8:15 p.m."
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
        "points": 1,
-       "help": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
-       "read_aloud": "Change 4 minutes and 42 seconds to seconds. How many seconds?",
+       "help": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "read_aloud": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": "8:15 p.m. 8:15 a.m.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "sky"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6571,40 +6583,41 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Compare. Write <, > or =.",
-       "form_prompt": "Compare. Write <, > or =.",
+       "prompt": "It takes 10 ___ to do 5 star jumps. Circle the unit.",
+       "form_prompt": "It takes 10 ___ to do 5 star jumps. Circle the unit.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "seconds",
+        "minutes",
+        "hours"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "seconds",
+       "accept": [
+        "seconds"
+       ],
+       "paper_answer": "seconds",
+       "answer_full": "seconds",
        "points": 1,
-       "help": "Compare. Write <, > or =.",
-       "read_aloud": "Compare. Write <, > or =.",
+       "help": "It takes 10 ___ to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
+       "read_aloud": "It takes 10 ___ to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "seconds minutes hours",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-standard/w20.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Units_of_time",
         "title": "Units of time",
         "url": "/lessons/g2-units-of-time/",
         "slug": "g2-units-of-time",
         "week": "W20",
-        "problem": "You Do 4",
-        "helper": "cmpcards"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6847,44 +6860,37 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Circle the time that is the same as 100 seconds.",
-       "form_prompt": "Circle the time that is the same as 100 seconds.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1 minute",
-        "b) 1 minute and 40 seconds",
-        "c) 2 minutes",
-        "d) 10 minutes"
-       ],
-       "answer": "b) 1 minute and 40 seconds",
+       "prompt": "Draw the hands. Show 10:40.",
+       "form_prompt": "Draw the hands. Show 10:40. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "b) 1 minute and 40 seconds",
-        "b",
-        "1 minute and 40 seconds"
+        "1"
        ],
-       "paper_answer": "b) 1 minute and 40 seconds",
-       "answer_full": "b) 1 minute and 40 seconds",
+       "paper_answer": "Long hand on 8",
+       "answer_full": "Long hand on 8. Short hand between 10 and 11.",
        "points": 1,
-       "help": "Circle the time that is the same as 100 seconds.",
-       "read_aloud": "Circle the time that is the same as 100 seconds.",
+       "help": "Draw the hands. Show 10:40.",
+       "read_aloud": "Draw the hands. Show 10:40.",
        "model_boxes": false,
-       "answer_line": "a) 1 minute b) 1 minute and 40 seconds c) 2 minutes d) 10 minutes",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "show_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7133,21 +7139,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more books Sara read than Mona.",
-       "form_prompt": "Find how many more books Sara read than Mona. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 4; 6",
+       "answer": "1",
        "accept": [
-        "10; 4; 6",
-        "10, 4, 6"
+        "1"
        ],
-       "paper_answer": "10 − 4 = 6 more",
-       "answer_full": "10 − 4 = 6 more",
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
        "points": 1,
-       "help": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
+       "help": "Draw the bar for Blue. 2 children chose blue.",
+       "read_aloud": "Draw the bar for Blue. 2 children chose blue.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7158,16 +7163,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "slug": "g2-interpret-bar-charts",
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "slug": "g2-draw-bar-charts",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "C5"
+        "problem": "You Do 2",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7239,22 +7244,22 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Compare. Write <, > or =.",
-       "form_prompt": "Compare. Write <, > or =. 30 hours ___ 1 day",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1 day = ___ hours",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "24",
        "accept": [
-        ">"
+        "24"
        ],
-       "paper_answer": ">",
-       "answer_full": "> (1 day is 24 hours)",
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
-       "help": "Compare. Write <, > or =.",
-       "read_aloud": "Compare. Write <, > or =.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
-       "answer_line": "30 hours ___ 1 day",
+       "answer_line": "1 day = ___ hours",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -7265,11 +7270,11 @@
         "url": "/lessons/g2-days-and-hours/",
         "slug": "g2-days-and-hours",
         "week": "W20",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7785,29 +7790,23 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Use the chart. Circle True or False for each one.",
-       "form_prompt": "Use the chart. Type True or False for each one. Ali read 6 books. (a) ___ Mona read the most books. (b) ___ Sara read 2 more than Omar. (c) ___ Type the answers in order, with a ; between them.",
-       "form": "as on paper",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "True; False; False",
+       "answer": "5; 3; 2",
        "accept": [
-        "True; False; False",
-        "true; false; false",
-        "T; F; F",
-        "t; f; f",
-        "True, False, False",
-        "true, false, false",
-        "T, F, F",
-        "t, f, f"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (Sara read the most). False (10 − 9 = 1 more).",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Use the chart. Circle True or False for each one.",
-       "read_aloud": "Use the chart. Circle True or False for each one.",
+       "help": "Find how many more children have a cat than a fish.",
+       "read_aloud": "Find how many more children have a cat than a fish.",
        "model_boxes": false,
-       "answer_line": "Ali read 6 books. True False Mona read the most books. True False Sara read 2 more than Omar. True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7821,11 +7820,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "W22",
-        "problem": "You Do 6",
-        "helper": "C5"
+        "problem": "You Do 3",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7844,37 +7843,38 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Compare. Write <, > or =.",
-       "form_prompt": "Compare. Write <, > or =. 89 seconds ___ 1 minute and 34 seconds",
+       "prompt": "Write the month after June.",
+       "form_prompt": "Write the month after June.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "July",
        "accept": [
-        "<"
+        "July",
+        "july"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (89 < 94)",
+       "paper_answer": "July",
+       "answer_full": "July",
        "points": 1,
-       "help": "Compare. Write <, > or =.",
-       "read_aloud": "Compare. Write <, > or =.",
+       "help": "Write the month after June. What number is missing in box?",
+       "read_aloud": "Write the month after June. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "89 seconds ___ 1 minute and 34 seconds",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "slug": "g2-minutes-and-seconds",
-        "week": "W20",
-        "problem": "You Do 6",
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "slug": "g2-years-months-and-days",
+        "week": "W19",
+        "problem": "You Do 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8399,23 +8399,22 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more books Sara read than Mona.",
-       "form_prompt": "Find how many more books Sara read than Mona. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find how many children have a dog.",
+       "form_prompt": "Find how many children have a dog. ___ children",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 4; 6",
+       "answer": "7",
        "accept": [
-        "10; 4; 6",
-        "10, 4, 6"
+        "7"
        ],
-       "paper_answer": "10 − 4 = 6 more",
-       "answer_full": "10 − 4 = 6 more",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more books Sara read than Mona. What numbers are missing in the number sentence?",
+       "help": "Find how many children have a dog.",
+       "read_aloud": "Find how many children have a dog.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8429,11 +8428,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "C5"
+        "problem": "You Do 1",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
