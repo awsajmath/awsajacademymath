@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build it with base 10 beside the counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the chart, read loose counters, draw a number, Hamad's chart. Leave Omar’s number and Mo's counters until the chart is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>528 is 5 hundreds, 2 tens, 8 ones. Shows: reads each column.</li><li>Nouf: No, 326. Shows: the order of the parts does not change the value.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>528 is 5 hundreds, 2 tens, 8 ones. Shows: reads each column.</li></ul>
 <h4>Show call</h4><p>Show 2 hundreds and 6 ones, no tens. “What number is it? Why is there a 0?” (206.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is made of ___ hundreds, ___ tens and ___ ones.” “This counter is worth ___.”</p><h4>Support</h4><p>Place value counters, a chart and base 10 on the tables.</p>""",

@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Reads IX as 11:</b> “The I is before the X. Take away: 9.”</li><li><b>Half past: hour hand on the number:</b> “At half past, the hour hand is halfway to the next number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the Roman clock face and the table on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: I = 1, V = 5, X = 10, the before / after rule, reading I to XII. Leave the clock problems until the numerals are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>IX = 9, XI = 11. Shows: reads position (before: take away, after: add).</li><li>4 = IV, 6 = VI. Shows: writes with the rule.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>IX = 9, XI = 11. Shows: reads position (before: take away, after: add).</li></ul>
 <h4>Show call</h4><p>Show “If I = 1, then IIII must equal 4.” True or false? (False: 4 is IV, 1 before 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The Roman numeral ___ represents the number ___.” “IV is 1 before 5, so it is 4.” “VI is 1 after 5, so it is 6.”</p><h4>Support</h4><p>Numeral cards I to XII and a clock with Roman numerals.</p>""",

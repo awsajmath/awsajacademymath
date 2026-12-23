@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many pints are in 3 gallons?",
+   "say": "Use your facts: foot and inches.",
+   "ask": "How many inches are in 1 foot?",
    "look_for": {
     "right": "12",
-    "mistake": "Dividing: 3 ÷ 8."
+    "mistake": "Writes 10: thinks every unit changes in 10s."
    }
   },
   {

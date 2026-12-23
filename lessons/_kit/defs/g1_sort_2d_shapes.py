@@ -144,7 +144,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Rashid):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ sort within 2 minutes. Shape tiles and hoops on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by number of sides into two labeled hoops and say the rule. Leave ordering, drawing and “make your own rule” until sorting by one rule is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Khawla's triangles and hexagons: correct. Shows: reads a sort by counting sides, not by look.</li><li>The right triangle: a) triangle. Shows: names a shape by counting its sides, not by look.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The right triangle: a) triangle. Shows: names a shape by counting its sides, not by look.</li></ul>
 <h4>Show call</h4><p>Two new hoops with blank labels: a square, a kite and a long rectangle in one; two different octagons in the other. “How have these shapes been sorted? Which rule is more useful: color or number of sides? Why?” (4 sides and 8 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“These shapes are grouped together because ___.” “I put the ___ in this group because ___.”</p><h4>Support</h4><p>Flat shape tiles, two hoops or circles of string, a feely bag.</p>""",

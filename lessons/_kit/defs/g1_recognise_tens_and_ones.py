@@ -95,7 +95,7 @@ L["guide"]["We Do"] = """<h4>Bundles of 10</h4><p>“Each bundle has 10 straws. 
 <h4>Watch for</h4><ul><li><b>Counts each bundle as 1:</b> “A bundle is ten. Count in tens.”</li><li><b>Counts every straw one by one:</b> “Each bundle is a ten. 10, 20, 30, then the ones.”</li></ul>"""
 L["guide"]["You Do"] = """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and straw bundles on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Joud and Yousef's candles (★★★) until the tens are secure.</p>"""
-L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Dawood says 14 for 8 tens and 6 ones: it is 86. Shows: value, not object count.</li></ul>
+L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li></ul>
 <h4>Show call</h4><p>5 bundles of 10 and 3 loose straws: “How many? Did you count in tens or in ones?” (53)</p>"""
 L["guide"]["Sheet"] = """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, ten frames and straw bundles on the tables.</p>"""

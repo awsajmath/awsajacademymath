@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Drop to the fact: “What is 3 + 2?”, then “so 3 hundreds + 2 hundreds”.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep flats, 100 counters and a place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract 100s on the chart and the fact link. Leave the ★★★ Eman and Tamim and cakes problems until flats are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>462 + 300 = 762 and 845 − 800 = 45. Shows: adds and subtracts 100s; no 0 in front.</li><li>963 − 500 = 463; the hundreds changed. Shows: uses the fact and names the place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>462 + 300 = 762 and 845 − 800 = 45. Shows: adds and subtracts 100s; no 0 in front.</li></ul>
 <h4>Show call</h4><p>Show “547 − 400 = 507. True or false?” “Which place changed? Prove it with counters.” (False, 147.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundreds plus ___ hundreds is ___ hundreds.” “I know ___, so I know ___ hundreds.” “The hundreds digit changed.”</p><h4>Support</h4><p>Base 10 flats, 100 counters and a place value chart on the tables.</p>""",

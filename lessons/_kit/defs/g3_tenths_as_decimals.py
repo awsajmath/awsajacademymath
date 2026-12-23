@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Count aloud along the number line 0.1, 0.2, 0.3, pointing, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. 0.1 counters and a 0 to 1 line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1/10 = 0.1, shade and write both. Leave the number line and ordering (★★★) until fraction to decimal is automatic.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/10 and 0.7. Shows: fraction and decimal for the same amount.</li><li>1. Shows: 10 tenths is 1 whole, not 0.10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/10 and 0.7. Shows: fraction and decimal for the same amount.</li></ul>
 <h4>Show call</h4><p>Show a bar of 10 with 6 shaded. “Say it 3 ways: tenths, fraction, decimal.” (6 tenths, 6/10, 0.6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Zero point ___ is equal to ___ tenths.” “1/10 = 0.1.”</p><h4>Support</h4><p>0.1 counters, a Ones | Tenths chart, a 0 to 1 number line.</p>""",

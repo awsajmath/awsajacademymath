@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use small parts first (1 + 2), build all 4 facts, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the part-whole mat, ten frames and + / = cards on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: one part-whole model, 2 facts each way (the 2 ★★ problems make one family of 4). Leave the digit-card task and the ★★★ questions until the 4-fact family is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 6 and 1, whole 7, whole first: 7 = 6 + 1, 7 = 1 + 6. Shows: puts the whole first and swaps the parts.</li><li>3 = 5 + 2: No, 5 is the whole: 5 = 3 + 2. Shows: keeps the whole as the whole.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 6 and 1, whole 7, whole first: 7 = 6 + 1, 7 = 1 + 6. Shows: puts the whole first and swaps the parts.</li></ul>
 <h4>Show call</h4><p>Show whole 7, parts 2 and 5: “Write the whole fact family. How do you know you have them all?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.” “The parts can swap. The whole stays the same.”</p><h4>Support</h4><p>Part-whole mat, two-color counters, ten frames, digit cards and + / = cards on the tables.</p>""",

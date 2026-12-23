@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 8 × 4 28 or 32?” Then double, double to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal groups of 4, repeated addition and the × fact, with the array and number line. Leave the ★★★ Rashid and juice problems until the core link is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li><li>6 → 12 → 24, so 6 × 4 = 24. Shows: applies the double, double strategy.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li></ul>
 <h4>Show call</h4><p>“7 × 4: show me double, double.” (7 → 14 → 28.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___ × 4 = ___.” “Double ___ is ___. Double again is ___.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 40 number line on the tables.</p>""",

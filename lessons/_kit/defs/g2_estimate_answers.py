@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Draw a number line for each number with the hundreds at the ends and the halfway mark in red.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep number lines on the tables. Exact calculations have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the close hundred, estimate, compare. Leave the ★★★ juice and money problems until estimates are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li><li>492 + 39: 500 + 40 = 540 (accept 490 + 40 = 530); exact 531. Shows: keeps the 2-digit number (39 is close to 40, not 0), then checks.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li></ul>
 <h4>Show call</h4><p>Show a student's 286 + 315 = 501. “Estimate: 300 + 300 = 600. Is 501 sensible?” (No; exact 601: the last exchange was lost.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is close to ___, so the answer is about ___.” “My answer is / is not close to my estimate, so it is / is not sensible.”</p><h4>Support</h4><p>Number lines with hundreds marked, a hundred square and place value charts.</p>""",

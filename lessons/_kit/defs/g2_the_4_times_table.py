@@ -194,7 +194,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 6 × 4 nearer 12 or 24?” Then explain with doubling.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and the 2s and 4s tracks visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Talal problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li></ul>
 <h4>Show call</h4><p>Show a 4 × 9 array. “Give me four facts. How do you know?” (4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",

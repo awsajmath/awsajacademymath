@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Jumps forwards (Khadija):</b> “Take away means go back.”</li><li><b>Mixes up the numbers:</b> “The first number is where we start. The second is how many jumps.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number track and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: circle the start, jump back, read the landing number. Leave the ★★★ problems until jumping back is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li><li>The jumps show 8 − 3: the answer is 5. Shows: the landing number is the answer.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li></ul>
 <h4>Show call</h4><p>Show 8 − 3 with Mo landing on 6: “Do you agree? How do you know?” (No: Mo counted the start. 8 − 3 = 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I start on ___. I jump back ___. I land on ___.”</p><h4>Support</h4><p>A floor number line, a number track and counters.</p>""",

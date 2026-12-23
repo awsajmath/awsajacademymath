@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds because of the word “more” (Faisal and Nouf):</b> “Who has more? Is the answer the bigger or smaller bar?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and number lines out.</p>
 <h4>Skip if overloaded</h4><p>Protect: choose the operation from a bar and solve one step. Leave the ★★★ two-step problems until one-step decisions are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>46 + 37 = 83 with a bar. Shows: chooses the operation from the bar.</li><li>65 − 19: −20 then +1 = 46. Shows: an efficient method.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>46 + 37 = 83 with a bar. Shows: chooses the operation from the bar.</li></ul>
 <h4>Show call</h4><p>Show one bar with the whole known and one with the parts known. “Add or subtract? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a part and ___ is a part, so I need to add.” “___ is the whole and ___ is a part, so I need to subtract.”</p><h4>Support</h4><p>Bar model strips, base 10 and number lines.</p>""",

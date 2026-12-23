@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes the digits in the order given (4 ones and 2 tens = 42):</b> “Tens first: 2 tens is 20, then 4 ones: 24.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count tens, count on ones, write the number. Leave 10 ones exchanged for a ten and the Fatima problem until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.</li><li>Draw 32: 3 rods and 2 cubes. Shows: builds tens and ones from a number.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.</li></ul>
 <h4>Show call</h4><p>“Noor says 3 tens and 6 ones is 63. Do you agree?” (No: 3 tens is 30, and 6 more is 36.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. There are ___ in total.”</p><h4>Support</h4><p>Rods and cubes, ten frames and bundles of 10 straws.</p>""",

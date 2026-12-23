@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Answer bigger than the whole (Majid's 14):</b> “Bigger than the whole? Then it cannot be right.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, part-whole mats and number lines on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: part-whole missing parts. Leave the ★★★ thinking problems until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li><li>9 − ___ = 7: 2. Shows: a First, Then, Now story to a missing part.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li></ul>
 <h4>Show call</h4><p>“6 + ___ = 8. Saad says 14. Do you agree? How do you know?” (No: a part cannot be bigger than the whole. 6 + 2 = 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ is the whole and ___ is a part, then the other part must be ___.”</p><h4>Support</h4><p>Counters, part-whole mats and number lines on the tables.</p>""",

@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a paper strip folded into the parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: take away with a bar, the difference, and Jassim's bar. Leave the missing numerator and 1 whole until the bar is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 eighths − 2 eighths = 4 eighths. Shows: subtracts the numerators only.</li><li>1 − 1 fifth = 4 fifths: True. Shows: 1 whole is 5 fifths.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 eighths − 2 eighths = 4 eighths. Shows: subtracts the numerators only.</li></ul>
 <h4>Show call</h4><p>Show 5 sixths − 5 sixths. “What is left? How do you know?” (0.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ sevenths subtract ___ sevenths is ___ sevenths.” “The denominator stays the same because the parts are the same size.”</p><h4>Support</h4><p>Fraction bars and paper strips on the tables.</p>""",
