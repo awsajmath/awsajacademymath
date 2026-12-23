@@ -161,7 +161,8 @@
    "72 ÷ 3 = 24."
   ],
   "answer": "72 ÷ 3 = 24.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "area", "w": [24], "h": [3], "wl": ["?"], "cells": [["72"]]}, [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34], ["eq", "12 − 12 = 0", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "20 + 4 = {b:24}", 36], ["eq", "72 ÷ 3 = {b:24}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 345 ÷ 5 = ?",
@@ -178,7 +179,8 @@
    "345 ÷ 5 = 69."
   ],
   "answer": "345 ÷ 5 = 69.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [-1, -1, -1, [{"k": "area", "w": [60, 9], "h": [5], "cells": [["300", "45"]]}, {"k": "eq", "rows": ["60 + 9 = 69", "345 ÷ 5 = 69"]}]]
  },
  "youdo-1": {
   "goal": "We find: 65 ÷ 5 = ?",

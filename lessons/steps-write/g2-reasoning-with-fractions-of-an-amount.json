@@ -272,7 +272,8 @@
    "1 part is plain.",
    "6 cakes are plain."
   ],
-  "answer": "6 cakes are plain."
+  "answer": "6 cakes are plain.",
+  "keep": [2, 3, 2, {"k": "gk", "p": [["bar", [["", [[6, "icing", "o"], [6, "icing", "o"], [6, "6 plain", "b"]]]], {"top": "18 cakes"}], ["eq", "18 ÷ 3 = {b:6}", 38]]}]
  },
  "youdo-6": {
   "goal": "We find: how many candies Eman has now.",
@@ -289,7 +290,8 @@
    "She gives Mo 6.",
    "She has 12 now."
   ],
-  "answer": "Eman has 12 candies now."
+  "answer": "Eman has 12 candies now.",
+  "keep": [2, 2, 3, 3, {"k": "gk", "p": [["bar", [["", [[6, "6 eaten", "e"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "24 candies"}], ["bar", [["", [[6, "6 to Mo", "e"], [6, "6", "b"], [6, "6", "b"]]]], {"top": "the rest: 18"}], ["eq", "18 − 6 = {b:12}", 36]]}]
  },
  "exit-0": {
   "goal": "We find: how many cakes are plain.",
@@ -307,7 +309,8 @@
    "9 cakes are plain."
   ],
   "answer": "9 cakes are plain.",
-  "note": "Exit answer key and guide are empty; 9 is worked out (15 ÷ 5 = 3, 3 plain parts)."
+  "note": "Exit answer key and guide are empty; 9 is worked out (15 ÷ 5 = 3, 3 plain parts).",
+  "keep": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "y"], [3, "3", "y"], [3, "3", "y"]], "top": "15 cakes", "under": [[0, 1, "icing"], [2, 4, "9 plain"]]}]}, {"k": "gk", "p": [["eq", "3 + 3 + 3 = {b:9}", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: how far Noor has left to walk.",
@@ -469,7 +472,8 @@
    "3 parts is 6.",
    "6 + 2 = 8."
   ],
-  "answer": "3/5 of 10 + 1/5 of 10 = 8."
+  "answer": "3/5 of 10 + 1/5 of 10 = 8.",
+  "keep": [0, 1, 3, 4, [{"k": "bar", "rows": [{"lab": "", "parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "g"], [2, "2", "w"]], "top": "10"}]}, {"k": "gk", "p": [["eq", "6 + 2 = 8", 36], ["eq", "3/5 of 10 + 1/5 of 10 = {b:8}", 34]]}]]
  },
  "warm-0": {
   "goal": "We find: 5 × 6 = ?",

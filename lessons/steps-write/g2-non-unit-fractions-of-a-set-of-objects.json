@@ -177,7 +177,8 @@
    "Three cards make 6.",
    "2/5 of 20 is 8."
   ],
-  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6."
+  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2/3 of 9 = 6", "now"], ["3/4 of 8 = 6", "now"], ["2/5 of 20 = 8", "dim"], ["3/5 of 10 = 6", "now"]], {"per": 2}]]}]
  },
  "exit-0": {
   "goal": "We find: 3/4 of 16.",

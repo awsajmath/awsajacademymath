@@ -277,7 +277,8 @@
    "The missing number is 65.",
    "35 + 65 = 100."
   ],
-  "answer": "35 + 65 = 100."
+  "answer": "35 + 65 = 100.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["nl", 30, 100, 10, {"l": [50, 60, 70, 80, 90], "j": [[35, 40, "+5", 0], [40, 100, "+60", 0]], "m": {"35": "r", "100": "b"}, "n": {"40": ""}}], ["eq", "5 + 60 = 65", 34], ["eq", "35 + {b:65} = 100", 38]]}]
  },
  "pre-2": {
   "goal": "We find: 3 × QR 2 = ?",
@@ -308,7 +309,8 @@
    "1,000 − 675 = 325.",
    "QR 3 and 25 dh."
   ],
-  "answer": "b) 1,000 dh − 675 dh. Her change is QR 3 and 25 dh."
+  "answer": "b) 1,000 dh − 675 dh. Her change is QR 3 and 25 dh.",
+  "keep": [1, 3, -1, -1, {"k": "gk", "p": [["bar", [["", [[675, "675 dh", "r"], [325, "325 dh", "b"]]]], {"top": "1,000 dh"}], ["opt", [["a) 1,000 dh + 675 dh", "dim"], ["b) 1,000 dh − 675 dh", "now"], ["c) 675 dh − 1,000 dh", "dim"]], {"z": 24, "per": 1}], ["eq", "QR {b:3} and {b:25} dh", 34]]}]
  },
  "wedo-3": {
   "goal": "We decide: is the book QR 3 and 45 dh cheaper?",
@@ -325,7 +327,8 @@
    "95 − 50 = 45 dirhams.",
    "Hamad is right."
   ],
-  "answer": "Yes. The book is QR 3 and 45 dh cheaper."
+  "answer": "Yes. The book is QR 3 and 45 dh cheaper.",
+  "keep": [2, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "?"]], {"hl": [[3, 1], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}], ["t", "Hamad: QR 3 and 45 dh"]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}], ["opt", [["yes", "now"], ["no", "dim"]]]]}]
  },
  "youdo-4": {
   "goal": "We decide: does the pen cost QR 3 and 50 dh?",

@@ -284,7 +284,8 @@
    "4 threes make 12.",
    "2 fives make 10."
   ],
-  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12."
+  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["6 + 6 = 12", "now"], ["4 + 4 + 4 = 12", "now"], ["5 + 5 = 10", "dim"], ["3 + 3 + 3 + 3 = 12", "now"]], {"per": 2}]]}]
  },
  "youdo-7": {
   "goal": "We decide: are 2, 2, 2 and 3 equal groups?",

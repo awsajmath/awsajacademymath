@@ -81,7 +81,8 @@
    "8 − 3 = 5.",
    "Subtract undoes add."
   ],
-  "answer": "The inverse of add is subtract."
+  "answer": "The inverse of add is subtract.",
+  "keep": [0, 1, 1, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[5, 8, "add 3"], [8, 5, "subtract 3", "b"]]}, {"k": "gk", "p": [["eq", "add → {b:subtract}", 38]]}]]
  },
  "pre-2": {
   "goal": "We find: is 5 + 3 equal to 3 + 5?",

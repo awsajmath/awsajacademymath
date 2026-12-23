@@ -286,7 +286,8 @@
    "The smallest is 350.",
    "The greatest is 449."
   ],
-  "answer": "The smallest is 350. The greatest is 449."
+  "answer": "The smallest is 350. The greatest is 449.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 300, 500, 10, {"l": [300, 500], "m": {"350": "b", "400": "r", "449": "b"}}], ["eq", "smallest {b:350}     greatest {b:449}", 32]]}]
  },
  "youdo-7": {
   "goal": "We decide: is Omar right that 40 cannot be rounded to the nearest 100?",

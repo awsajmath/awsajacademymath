@@ -354,7 +354,8 @@
    "60 + 10 = 70.",
    "It is false."
   ],
-  "answer": "False. 1 hour and 10 minutes is 70 minutes."
+  "answer": "False. 1 hour and 10 minutes is 70 minutes.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[60, "1 hour: 60", "r"], [10, "10", "b"]]]], {"top": "70 minutes"}], ["eq", "60 + 10 = {b:70}", 38], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: how much Ali pays for the bike.",

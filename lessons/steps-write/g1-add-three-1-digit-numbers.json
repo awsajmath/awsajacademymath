@@ -327,7 +327,8 @@
    "18 and 18: True.",
    "14 is not 15: False."
   ],
-  "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14."
+  "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "5 + 8 + 5 = 8 + 10", 36], ["opt", [["True", "now"], "False"], {"per": 4}], ["eq", "3 + 7 + 4 = 14, not 15", 36], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]
  },
  "pre-2": {
   "goal": "We decide: which 2 numbers make 10?",

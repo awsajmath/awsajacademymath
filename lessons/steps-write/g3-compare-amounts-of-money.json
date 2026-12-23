@@ -137,7 +137,8 @@
    "40 is more than 4.",
    "Write > in the box."
   ],
-  "answer": "QR 37 and 40 dh > QR 37 and 4 dh."
+  "answer": "QR 37 and 40 dh > QR 37 and 4 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 37 and 40 dh"], {"z": 26}], ["eq", "{b:>}", 50], ["opt", ["QR 37 and 4 dh"], {"z": 26}], {"gap": 16}]]}]
  },
  "youdo-0": {
   "goal": "We find: QR 7 and 43 dh ? QR 7 and 34 dh",
@@ -153,7 +154,8 @@
    "43 is more than 34.",
    "Write > in the box."
   ],
-  "answer": "QR 7 and 43 dh > QR 7 and 34 dh."
+  "answer": "QR 7 and 43 dh > QR 7 and 34 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["pv", ["QR tens", "QR ones", "dh tens", "dh ones"], [["", "7", "4", "3"], ["", "7", "3", "4"]], {"hl": [2, 3]}], ["eq", "{r:QR 7 and 43 dh} > {b:QR 7 and 34 dh}", 30]]}]
  },
  "youdo-1": {
   "goal": "We find: QR 4 and 7 dh ? QR 4 and 70 dh",
