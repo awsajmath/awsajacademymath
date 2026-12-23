@@ -3129,7 +3129,7 @@
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
+  const SKIP = '.bar, .badge, .pp-n, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {
@@ -3578,7 +3578,7 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {

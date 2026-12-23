@@ -66,6 +66,7 @@
     if (sec === 'Exit') return 'pill';
     if (sec === 'Learn' || sec === 'I Do' || (sec === 'We Do' && i === firstWeDo())) return 'full';
     if (sec === 'We Do' || sec === 'You Do') return 'line';
+    if (sec === 'Question' && L.paper && L.paper.help) return 'full';   // an assessment question with help on (lessons/paper/paper.js)
     return '';
   }
   // K: See it is pointing at the picture on the slide, not drawing it (Tim, 13 Dec)

@@ -118,3 +118,7 @@
 /* M13 (Tim, 10 Dec, option B): a sequence with a missing number keeps its answer box in the missing place, on one line
    with the numbers (paper.js seqSplit, seqFact): the run of numbers and boxes never wraps */
 .pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 4px}
+/* an assessment question with help on: Make it, See it, Write it, Know it in the bar, each on one line */
+.paperplayer .bar .cpa-chip{white-space:nowrap}
+.paperplayer .bar:has(.cpa-chips)>span,.paperplayer .bar:has(.cpa-chips)>small{white-space:nowrap}
+.paperplayer .bar:has(.cpa-chips)>small{overflow:hidden;text-overflow:ellipsis;min-width:0}

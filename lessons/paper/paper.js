@@ -1009,7 +1009,7 @@
     return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, st ? { psteps: st } : {});
   }
   const paperFile = src => { const m = /(?:^|\/)lessons\/papers\/([^/]+)\/([^/]+)\.json$/.exec(src || ''); return m ? m[1] + '/' + m[2] : ''; };
-  function build(d, F, isKey, srcPath, cells, nav, flu) {
+  function build(d, F, isKey, srcPath, cells, nav, flu, help) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
@@ -1018,8 +1018,8 @@
     // an optional extra page (section "extra": true; Tim, 6 Dec): its questions come last, counted on their own
     const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
     const label = (o, i) => (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
-    const stage = [], notes = [], GS = [], GI = [], GP = {};
-    const grade = A.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '');
+    const stage = [], notes = [], GS = [], GI = [], GP = {}, WR = {}, AS = {};
+    const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the pictures need one (its highest)
     // title slide
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
@@ -1039,8 +1039,12 @@
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
       stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i])}</div></section>`);
-      const g = guideFor(o, T, isKey, lab);
-      GS.push(g); GI.push(''); GP[k] = isKey || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
+      // the question's own teaching card (Best tools, Make it, See it, Write it), when help is on (lessons/tests/help/)
+      const H = help && help[o.id];
+      const g = H ? `<div class="gq"><div class="gqh">${esc(lab)}</div>${H.card}</div>` : guideFor(o, T, isKey, lab);
+      if (H && H.write) WR[k] = H.write;
+      if (H && H.ask) AS[k] = H.ask;
+      GS.push(g); GI.push(''); GP[k] = isKey || H || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
       notes.push(esc(o.read_aloud || words0(o)));
     });
     const L = {
@@ -1048,7 +1052,7 @@
       wrm: A.sub, ccss: '', enrichment: false, tools: ['counters', 'numberline', 'hundred'], notes,
       guide: { Title: launch }, guideSlides: GS, guideIntros: GI, guideProblems: GP,
       guideSrc: (isKey ? 'Key' : 'Student view') + ' · ' + esc(A.title),
-      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey, file: paperFile(srcPath) },
+      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey, file: paperFile(srcPath), help: help ? 1 : 0, write: WR, asks: AS },
       studentIntro: ''
     };
     if (nav) L.partsNav = nav;
@@ -1660,7 +1664,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
     let flu = null;
     if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
+    let help = null;
+    if (Q.get('help') === '1' && !F.generic) { try { help = await getJSON(site(src.replace(/^\/+/, '').replace(/([^/]+)\/items\.json$/, 'help/$1.json'))); } catch (e) { help = null; } }
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu, help);
     document.open(); document.write(html); document.close();
   })();
 })();

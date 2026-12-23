@@ -32518,7 +32518,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   } });
 
   function words(el) {
-    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
+    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, .pp-n, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; });   // 3/8, not 38
     c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim();
@@ -32529,7 +32529,16 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // They are not the card's picture, so the templates must not see them: take them out while the templates read the
   // problem and draw its pictures, then put them back (same nodes, so their clicks still work).
   const RUNTIME_UI = '.pm, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv';
+  // an assessment question with help on (lessons/paper/paper.js): the types read the problem as its lesson shows it (LESSON.paper.asks:
+  // the lesson's id, grade and title, and the problem in the lesson's own words), then the page's own values go back
   function forProblem(el, ctx) {
+    const L = window.LESSON || {}, a = L.paper && L.paper.asks && el && L.paper.asks[(el.dataset || {}).q || el.awsajQ];
+    if (!a) return forProblemHere(el, ctx);
+    const was = { id: L.id, grade: L.grade, title: L.title }, sec = document.createElement('section'); sec.innerHTML = a.html || ''; sec.awsajQ = el.awsajQ;
+    Object.assign(L, { id: a.id || L.id, grade: a.grade || L.grade, title: a.title || L.title });
+    try { return forProblemHere(a.html ? sec : el, Object.assign({}, ctx, { grade: L.grade })); } finally { Object.assign(L, was); }
+  }
+  function forProblemHere(el, ctx) {
     const out = [];
     if (el && el.querySelectorAll) el.querySelectorAll(RUNTIME_UI).forEach(n => { if (!out.some(o => o.n.contains(n))) out.push({ n, p: n.parentNode, s: n.nextSibling }); });
     out.forEach(o => o.n.remove());
