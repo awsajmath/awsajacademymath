@@ -8531,7 +8531,41 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       s += (tour ? fdpG(i, x + 3, y0 + 3, CW - 6, 174) + fdpAt(i, p) : p) + txt(x + CW / 2, y0 + 206, n, { size: 32, w: 800 }); }
     return svg(X * 2 + 3 * CW, y0 + 232, s);
   }
+  // a place value picture (pvPic) with a row under its columns: L[k] = {t: the text (or [number, unit]), c: its color}; plus: a + on each line between two parts
+  function pvgFoot(pic, L, plus) {
+    const M = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(pic), C = {}, re = /data-col="(\w+)"[^>]*? x="([-\d.]+)" y="[-\d.]+" width="([\d.]+)"/g; let m, s = ''; if (!M) return pic; while ((m = re.exec(pic))) C[PV_W.indexOf(m[1])] = [+m[2], +m[3]];
+    const H = +M[2], y = H + 24, ks = Object.keys(C).map(Number).sort((a, b) => b - a), on = ks.filter(k => L[k]);
+    ks.forEach(k => { const q = L[k], c = C[k]; if (!q) return; const cx = c[0] + c[1] / 2, p = [].concat(q.t);
+      if (p.length < 2) s += txt(cx, y, p[0], { size: Math.min(34, (c[1] - 28) / (p[0].length * .6)).toFixed(1), w: 800, fill: q.c || INK }); else { const a = String(p[0]).length * 17, b0 = p[1].length * 10.8 + 7, z = Math.min(1, (c[1] - 10 - a) / b0), b = b0 * z, x = cx - (a + b) / 2; s += txt(x + a / 2, y, p[0], { size: 28, w: 800, fill: q.c || INK }) + txt(x + a + 6, y + 1, p[1], { size: (18 * z).toFixed(1), w: 600, anchor: 'start', fill: q.c || INK }); }
+      if (plus && k !== on[0]) s += txt(c[0], y, '+', { size: 30, w: 700 }); });
+    return pic.replace(/<svg [^>]*>/, h => h.replace(M[0], `viewBox="0 0 ${M[1]} ${H + 50}"`).replace(/ height="[\d.]+"/, ` height="${H + 50}"`)).replace(/<\/svg>\s*$/, s + '</svg>');
+  }
+  // the exchange (flexible partition): the counts of the words, then the parts under their columns, the found part last and blue. mat(said, now): the counters or blocks of the step
+  function pvgFlex(K, mat) {
+    const val = k => K.cnt[k] ? fmt(K.cnt[k] * 10 ** k) : null, gv = k => { const i = K.cols.indexOf(k); return i >= 0 && K.ex[i] != null; }, X = /\bexchanges? /i;
+    return (said, now, o) => { const A = o.all.map(pvgT), lastX = A.reduce((a, s, i) => X.test(s) ? i : a, -1), firstX = A.findIndex(s => X.test(s)), L = {};
+      for (let k = K.N.hi; k >= 0; k--) { if (!val(k) && !K.N.d[k]) continue;
+        if (o.last) { if (val(k)) L[k] = { t: val(k), c: gv(k) ? INK : BLUE }; }
+        else if (o.k < firstX) L[k] = { t: [K.N.d[k] || 0, pv3Nm(k, K.N.d[k] || 0)] };
+        else if (gv(k)) L[k] = { t: val(k) };
+        else { const n = K.cnt[k], tell = o.k > lastX && new RegExp(`(?:make|leaves|is|are) ${n} ${pv3Nm(k, n)}|^${n} ${pv3Nm(k, n)} (?:is|are) left`).test(A.slice(lastX, o.k + 1).join(' ')); L[k] = { t: [tell ? n : '?', pv3Nm(k, tell ? n : 2)], c: '#6E4300' }; } }
+      return pvgFoot(mat(said, now), L, o.last || o.k >= firstX); };
+  }
+  // "Put the counters in order. Partition 425.": the counters in their columns, the digits, then the value of each digit
+  function pvgOrder(K) {
+    const N = K.N, arr = pv3Arr(pv3Cnt(N.v), N.hi);
+    return (said, now, o) => { const L = {}, dg = o.all.slice(0, o.k + 1).some(s => /^Write .* chart/.test(s)); for (let k = N.hi; k >= 0; k--) if (o.last ? N.d[k] : dg) L[k] = { t: o.last ? fmt(N.d[k] * 10 ** k) : String(N.d[k] || 0), c: o.last ? BLUE : INK }; return pvgFoot(pvPic(arr, {}), L, o.last); };
+  }
+  // a part-whole model with its whole empty: how many of each place under each part, then the whole
+  function pvgWhole(K) {
+    const it = K.items[0], n = it.ps.length, W = Math.max(420, n * 130 + 40), sp = (W - 120) / Math.max(1, n - 1);
+    return (said, now, o) => { const p = pv3PW(o.last ? '' : '?', it.ps.map(fmt)); let s = ''; it.ps.forEach((v, i) => { const k = String(v).length - 1, d = v / 10 ** k; s += txt(n === 1 ? W / 2 : 60 + i * sp, 246, `${d} ${pv3Nm(k, d)}`, { size: 21, w: 700, fill: PCOL[k] }); });
+      return (o.last ? pv3PW(' ', it.ps.map(fmt)) : p).replace(/viewBox="0 0 ([\d.]+) 232"/, 'viewBox="0 0 $1 266"').replace(/ height="232"/, ' height="266"').replace(/<\/svg>\s*$/, (o.last ? txt(W / 2, 53, fmt(it.v), { size: 32, w: 800, fill: BLUE }) : '') + s + '</svg>'); };
+  }
   function pvgW(K) {
+    if (K.k === 'fromExp' && K.pw && K.items.length === 1) return pvgWhole(K);
+    if (K.k === 'flex' && K.mat) return pvgFlex(K, K.mat);
+    if (K.k === 'part' && K.order) return pvgOrder(K);
     if (K.k === 'part' && K.more && K.more.length || (K.k === 'fromExp' || K.k === 'w2n') && K.items && K.items.length > 1) return pvgRowsW(K);
     if (K.k === 'units' && K.items && !K.fromPic && !K.num && !K.items[0].up && K.items[0].n > 0) return pvgUnitsW(K);
     if (K.k === 'units' && K.items && K.items.length === 1 && K.items[0].up) return pvgUpW(K);
@@ -8724,7 +8758,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
           K = { k: 'flex', N, ex, cols, cnt, steps, told, pw };
         }
       }
-      if (K && words) K.words = true;
+      if (K && words) K.words = true; if (K && K.k === 'part' && /^Put the counters in order/.test(s)) K.order = true;
       return K;
     })();
     if (more) { if (!K || K.k !== 'part' || K.pw) return null; K.more = more; }
@@ -9008,6 +9042,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       // Write it: the mat before the exchange, the exchange when the step makes it, then the mat after it
       const all = after.every(onMat) && xPics.every(Boolean), last = after[after.length - 1], endPic = onMat(last) ? () => pvPic(pv3Arr(last, N.hi), { blocks: blk }) : undefined;
       const write = !all ? undefined : (said, now) => { const n = Math.min(xPics.length, (said.match(/\bexchanges? /gi) || []).length); return n && /\bexchanges? /i.test(now) ? xPics[n - 1]() : pvPic(pv3Arr(after[n], N.hi), { blocks: blk }); };
+      K.mat = write;
       const bl = cols.filter((c, i) => ex[i] == null);
       make.push({ text: bl.length > 1 ? `Count the ${pv3List(bl.map(c => pv3Nm(c, 2)))} now. Write their values in the boxes.` : `Count the ${pv3Nm(bl[0], 2)} now. Write their value in the box.`, pic: endPic });
       see.push({ text: bl.length > 1 ? `How many ${pv3List(bl.map(c => pv3Nm(c, 2)))} now? Write the value of each.` : `How many ${pv3Nm(bl[0], 2)} now? Write their value in the box.`, pic: endPic || see[0].pic, write });
