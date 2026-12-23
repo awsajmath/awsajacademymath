@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice first: “Before or after halfway? Closer to which end?” then the number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labeled 0 to 100 line on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the line, find the interval value, place exact numbers. Leave the ★★★ estimating until reading marks is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 50, 5 intervals: each is worth 10, counting up in 10s. Shows: interval value = range ÷ intervals.</li><li>Estimate 75 on a 0 to 100 line in 10s: halfway between 70 and 80. Shows: estimating within an interval.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 50, 5 intervals: each is worth 10, counting up in 10s. Shows: interval value = range ÷ intervals.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 100 line in 10s with an arrow at 55. “What number? On a mark or between? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p><h4>Support</h4><p>Keep a large 0 to 100 number line visible, and 10 rods to show each interval is 10.</p>""",

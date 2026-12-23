@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a small 2 × 3 array first, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables to build each array.</p>
 <h4>Skip if overloaded</h4><p>Protect: read rows, read columns, write both facts, and one non-example. Leave the card match and Mo's 18 until reading one array both ways is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 10: 4 × 10 = 40 and 10 × 4 = 40. Shows: one array as two facts.</li><li>12 counters, 5 equal rows? No: the rows would not be equal. Shows: reasoning about non-examples.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 10: 4 × 10 = 40 and 10 × 4 = 40. Shows: one array as two facts.</li></ul>
 <h4>Show call</h4><p>Show 2 rows of 7. “Say two multiplications for this array. How do you know they are equal?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “I can see ___ × ___ and ___ × ___.” “They are equal because the total is the same.”</p><h4>Support</h4><p>Counters, squared paper and a ruler for drawing straight rows.</p>""",

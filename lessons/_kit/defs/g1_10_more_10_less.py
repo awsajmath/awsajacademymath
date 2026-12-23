@@ -152,7 +152,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to the hundred square and move one row down or up, then back to base 10.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or take 1 rod, say 10 more / 10 less, the ones stay the same. Leave the missing-start sentences and the ★★★ problems until the base 10 move is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 more than 13 is 23; 10 less than 81 is 71. Shows: finds 10 more and 10 less.</li><li>True: the ones digit does not change. Shows: justifies why.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 more than 13 is 23; 10 less than 81 is 71. Shows: finds 10 more and 10 less.</li></ul>
 <h4>Show call</h4><p>Show 56 in base 10: “Show me 10 more, then 10 less. Which digit never changed?” (the 6)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“10 more than ___ is ___. 10 less than ___ is ___.” “The ones stay the same.”</p><h4>Support</h4><p>Base 10 and hundred squares on the tables.</p>""",

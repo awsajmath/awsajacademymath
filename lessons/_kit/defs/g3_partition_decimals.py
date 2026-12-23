@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>One-place numbers first (0.6, 0.06), then back to two places.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a chart, the placeholder zero, one part-whole model. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3.45 = 3 + 0.4 + 0.05. Shows: standard partition.</li><li>3.04. Shows: uses the 0 placeholder.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3.45 = 3 + 0.4 + 0.05. Shows: standard partition.</li></ul>
 <h4>Show call</h4><p>Show 3.04 and 3.4 on two charts. “Are these the same? Where is the placeholder?”</p>""",
     "Sheet": sheet_guide("“There are ___ ones, ___ tenths and ___ hundredths. The number is ___.” “The 6 is worth 6 hundredths because it is in the hundredths column.”",
                          "Place value charts (ones, tenths, hundredths), place value counters, hundred grids."),

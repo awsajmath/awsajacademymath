@@ -29,6 +29,15 @@
    "lessons_per_week": 2,
    "lessons": [
     {
+     "id": "PK_Compose_shapes",
+     "title": "Compose shapes",
+     "week": "W00",
+     "codes": [
+      "K.G.B.6"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Equal_parts",
      "title": "Equal parts",
      "week": "W00",
@@ -37,53 +46,164 @@
       "1.G.A.3"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Compose_shapes",
+     "title": "Compose shapes from smaller shapes",
+     "week": "W00",
+     "codes": [
+      "K.G.B.6"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.K Step pre 1",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 2",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.K Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Equal_parts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.K Step",
-      "rule": "coverage",
-      "msg": "K.G.B.6: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.K Step post 1",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Equal_parts as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Equal_parts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.K Step post 2",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.K Step postb 1",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 1",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 2",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of K_Equal_parts as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 1",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 2",
+      "rule": "alignment",
+      "msg": "PK_Compose_shapes is a PK lesson, not K (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.K Step postb 2",
       "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 3",
+      "rule": "numbers",
       "msg": "no number to change: You Do 4 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Compose_shapes as the lesson has it"
      }
     ]
    },
@@ -92,12 +212,132 @@
      "name": "Before",
      "paper": "rung-fractions-decimals-percentages-k/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-k/rung-pre-key.pdf",
-     "pages": 1,
-     "minutes": 2,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_K-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Draw 3 lines. Make 4 small triangles.",
+       "form_prompt": "Draw 3 lines. Make 4 small triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 lines join the dots: 4 small triangles",
+       "answer_full": "3 lines join the dots: 4 small triangles",
+       "points": 1,
+       "help": "Say: \"Draw 3 lines. Make 4 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 lines. Make 4 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "dots_tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the 2 shapes that make the big triangle.",
+       "form_prompt": "Circle the 2 shapes that make the big triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red shape and a green triangle",
+       "answer_full": "the red shape and a green triangle (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces.",
+       "points": 1,
+       "help": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Share 10 dates equally on 2 plates. Draw them. How many on each plate?",
+       "form_prompt": "Share 10 dates equally on 2 plates. Draw them. How many on each plate?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Share 10 dates equally on 2 plates. Draw them. How many on each plate?\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 10 dates equally on 2 plates. Draw them. How many on each plate?\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-3.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.6"
        ],
@@ -125,7 +365,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Equal_parts",
         "title": "Equal parts",
@@ -136,51 +376,88 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-equal-parts"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-5",
+       "n": 5,
        "ccss": [
-        "K.CC.C.6"
+        "K.G.B.6"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.6",
-       "prompt": "Are the groups equal? Circle.",
-       "form_prompt": "Are the groups equal? Circle.",
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the squares in the big square.",
+       "form_prompt": "Count the squares in the big square.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "equal",
-        "not equal"
-       ],
-       "answer": "equal",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "equal"
+        "4"
        ],
-       "paper_answer": "equal",
-       "answer_full": "equal (2 and 2)",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the squares in the big square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the squares in the big square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "equal not equal",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-5.png",
        "source_lesson": {
-        "id": "K_Equal_parts",
-        "title": "Equal parts",
-        "url": "/lessons/k-equal-parts/",
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "plates"
+        "problem": "You Do 3",
+        "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "k-equal-parts"
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the triangles in the big triangle.",
+       "form_prompt": "Count the triangles in the big triangle.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the triangles in the big triangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the triangles in the big triangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "tiles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
       }
      ]
     },
@@ -188,55 +465,92 @@
      "name": "After · Form A",
      "paper": "rung-fractions-decimals-percentages-k/rung-post.pdf",
      "key": "rung-fractions-decimals-percentages-k/rung-post-key.pdf",
-     "pages": 1,
-     "minutes": 2,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_K-rung-post-1",
        "n": 1,
        "ccss": [
-        "K.CC.C.6"
+        "K.G.B.6"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.6",
-       "prompt": "Are the groups equal? Circle.",
-       "form_prompt": "Are the groups equal? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "equal",
-        "not equal"
-       ],
-       "answer": "not equal",
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the 2 shapes that make the big triangle.",
+       "form_prompt": "Circle the 2 shapes that make the big triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "not equal"
+        "1"
        ],
-       "paper_answer": "not equal",
-       "answer_full": "not equal (4 and 3)",
+       "paper_answer": "the red shape and a green triangle",
+       "answer_full": "the red shape and a green triangle (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces.",
        "points": 1,
-       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "equal not equal",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-1.png",
        "source_lesson": {
-        "id": "K_Equal_parts",
-        "title": "Equal parts",
-        "url": "/lessons/k-equal-parts/",
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "plates"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "k-equal-parts"
+       "step": "pk-compose-shapes"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_K-rung-post-2",
        "n": 2,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-3",
+       "n": 3,
        "ccss": [
         "K.CC.C.6"
        ],
@@ -264,7 +578,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Equal_parts",
         "title": "Equal parts",
@@ -275,21 +589,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-equal-parts"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-fractions-decimals-percentages-k/rung-postb.pdf",
-     "key": "rung-fractions-decimals-percentages-k/rung-postb-key.pdf",
-     "pages": 1,
-     "minutes": 2,
-     "items": [
+      },
       {
-       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-1",
-       "n": 1,
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.6"
        ],
@@ -316,7 +621,7 @@
        "answer_line": "equal not equal",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Equal_parts",
         "title": "Equal parts",
@@ -327,12 +632,184 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "rectangle"
+       ],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "join"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the squares in the rectangle.",
+       "form_prompt": "Count the squares in the rectangle.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "tiles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-fractions-decimals-percentages-k/rung-postb.pdf",
+     "key": "rung-fractions-decimals-percentages-k/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compose-shapes"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_K-rung-postb-2",
        "n": 2,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the 2 shapes that make the triangle.",
+       "form_prompt": "Circle the 2 shapes that make the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red shape and the green triangle",
+       "answer_full": "the red shape and the green triangle",
+       "points": 1,
+       "help": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-3",
+       "n": 3,
        "ccss": [
         "K.CC.C.6"
        ],
@@ -359,7 +836,7 @@
        "answer_line": "equal not equal",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-3.png",
        "source_lesson": {
         "id": "K_Equal_parts",
         "title": "Equal parts",
@@ -370,8 +847,131 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Draw a line to make 2 equal parts.",
+       "form_prompt": "Draw a line to make 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a line through the middle",
+       "answer_full": "a line through the middle (up and down, across or corner to corner)",
+       "points": 1,
+       "help": "Say: \"Draw a line to make 2 equal parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a line to make 2 equal parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-4.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "one"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the shape the 2 rectangles make.",
+       "form_prompt": "Circle the shape the 2 rectangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "circle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (one rectangle on top of the other)",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "square circle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-5.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stacked_q"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the triangles in the square.",
+       "form_prompt": "Count the triangles in the square.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-6.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "tiles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compose-shapes-from-smaller-shapes"
       }
      ]
     }
@@ -389,12 +989,32 @@
  "key_skills": [
   {
    "skill": 1,
+   "step": "pk-compose-shapes",
+   "title": "Compose shapes",
+   "ccss": "K.G.B.6",
+   "role": "earlier step",
+   "lessons": [
+    "PK_Compose_shapes"
+   ]
+  },
+  {
+   "skill": 2,
    "step": "k-equal-parts",
    "title": "Equal parts",
    "ccss": "1.G.A.3",
-   "role": "prerequisite",
+   "role": "core step",
    "lessons": [
     "K_Equal_parts"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "k-compose-shapes-from-smaller-shapes",
+   "title": "Compose shapes from smaller shapes",
+   "ccss": "K.G.B.6",
+   "role": "key skill",
+   "lessons": [
+    "K_Compose_shapes"
    ]
   }
  ],

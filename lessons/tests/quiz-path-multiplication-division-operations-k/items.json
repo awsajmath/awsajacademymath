@@ -430,5 +430,10 @@
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
  "skipped_optional": [],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "k-make-equal-groups-sharing",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

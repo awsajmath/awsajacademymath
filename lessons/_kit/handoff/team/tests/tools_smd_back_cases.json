@@ -3824,5 +3824,29 @@
 "q": "youdo-7",
 "k": "countingstick",
 "ri": 0
+},
+{
+"k": "datatable",
+"l": "g1-add-equal-groups",
+"q": "youdo-7",
+"ri": 0
+},
+{
+"k": "cube",
+"l": "g1-add-equal-groups",
+"q": "youdo-7",
+"ri": 0
+},
+{
+"k": "datatable",
+"l": "g4-area-of-compound-shapes",
+"q": "wedo-2",
+"ri": 0
+},
+{
+"k": "datatable",
+"l": "g5-numbers-to-10000000",
+"q": "youdo-9",
+"ri": 0
 }
 ]

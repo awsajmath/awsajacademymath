@@ -11310,7 +11310,7 @@
   },
   {
    "step": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
-   "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+   "title": "Riyals, tens, ones and dirhams",
    "unit": "G3.MD.3",
    "strand": "Measurement",
    "grade": "G3",
@@ -11383,7 +11383,7 @@
   },
   {
    "step": "g3-convert-between-pounds-and-pence",
-   "title": "Convert between pounds and pence",
+   "title": "Convert between riyals and dirhams",
    "unit": "G3.MD.3",
    "strand": "Measurement",
    "grade": "G3",
@@ -11420,7 +11420,7 @@
   },
   {
    "step": "g3-estimate-with-money-us-dollars-cents",
-   "title": "Estimate with money (US: dollars & cents)",
+   "title": "Estimate with money (riyals and dirhams)",
    "unit": "G3.MD.3",
    "strand": "Measurement",
    "grade": "G3",
@@ -11457,7 +11457,7 @@
   },
   {
    "step": "g3-calculate-with-money-us-dollars-cents",
-   "title": "Calculate with money (US: dollars & cents)",
+   "title": "Calculate with money (riyals and dirhams)",
    "unit": "G3.MD.3",
    "strand": "Measurement",
    "grade": "G3",
@@ -11494,7 +11494,7 @@
   },
   {
    "step": "g3-solve-problems-with-money-us-dollars-cents",
-   "title": "Solve problems with money (US: dollars & cents)",
+   "title": "Solve problems with money (riyals and dirhams)",
    "unit": "G3.MD.3",
    "strand": "Measurement",
    "grade": "G3",

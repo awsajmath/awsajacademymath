@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Drop to 2 digits on the chart (45 + 20), then go back to the 3-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract 10s with base 10 (★ and ★★ Khawla). Leave the missing numbers, 0 tens and the two-step money problem until the model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li><li>694 − 70 = 624; the hundreds and ones stay the same. Shows: names the place that changes.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li></ul>
 <h4>Show call</h4><p>Show 153 − 50 with Tariq's “13”. “Is Tariq right? Show me on the chart. What did Tariq do wrong?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens plus ___ tens is ___ tens.” “The tens digit will increase / decrease by ___.” “The hundreds and ones stay the same.”</p><h4>Support</h4><p>Base 10, 100 / 10 / 1 counters and a place value chart on the tables.</p>""",

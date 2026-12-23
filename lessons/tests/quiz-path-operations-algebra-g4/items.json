@@ -32,14 +32,17 @@
      "key": "quiz-path-operations-algebra-g4/w01-key.pdf",
      "html": "quiz-path-operations-algebra-g4/w01.html",
      "key_html": "quiz-path-operations-algebra-g4/w01-key.html",
-     "pages": 3,
-     "minutes": 12,
-     "merged_weeks": [
-      2
-     ],
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+       "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "title": "Follow a given rule to extend a number pattern"
+      },
       {
        "slug": "g4-extend-growing-shape-patterns",
        "id": "G4_Extend_growing_shape_patterns",
@@ -49,45 +52,17 @@
        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
        "id": "G4_Find_emergent_features",
        "title": "Find emergent features (e.g., units digit cycle)"
-      },
-      {
-       "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-       "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-       "title": "Follow a given rule to extend a number pattern"
-      },
-      {
-       "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-       "id": "G4_Divide_and_interpret_the_remainder",
-       "title": "Multi-step word problems: divide and interpret the remainder"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 11,
+      "warn": 8,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-operations-algebra-g4 W01 1",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -103,238 +78,42 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-operations-algebra-g4 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-operations-algebra-g4 W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-operations-algebra-g4 W01 8",
+        "where": "quiz-path-operations-algebra-g4 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-path-operations-algebra-g4-w01-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "prompt": "Draw step 4. How many squares?",
-       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
-       "accept": [
-        "11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 (2, 5, 8, 11: adds 3)",
-       "points": 1,
-       "help": "Draw step 4. How many squares?",
-       "read_aloud": "Draw step 4. How many squares?",
-       "model_boxes": false,
-       "answer_line": "Step 4 has ___ squares.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "slug": "g4-extend-growing-shape-patterns",
-        "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "SR"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g4-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
-       "form_prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has ___ squares.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
-       "accept": [
-        "11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 (3, 5, 7, 9, 11)",
-       "points": 1,
-       "help": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
-       "read_aloud": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
-       "model_boxes": false,
-       "answer_line": "Step 5 has ___ squares.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "slug": "g4-extend-growing-shape-patterns",
-        "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "step_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g4-w01-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "prompt": "Start at 3. Add 3. Odd or even?",
-       "form_prompt": "Start at 3. Add 3: 3, 6, 9, and so on. Odd or even?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Alternate",
-        "All odd",
-        "All even"
-       ],
-       "answer": "Alternate",
-       "accept": [
-        "Alternate"
-       ],
-       "paper_answer": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
-       "answer_full": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
-       "points": 1,
-       "help": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
-       "read_aloud": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
-       "model_boxes": false,
-       "answer_line": "Alternate All odd All even",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Find_emergent_features",
-        "title": "Find emergent features (e.g., units digit cycle)",
-        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
-        "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "two"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g4-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
-       "form_prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next? Next units digit: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0",
-       "accept": [
-        "0"
-       ],
-       "paper_answer": "18, 22, 26",
-       "answer_full": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",
-       "points": 1,
-       "help": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
-       "read_aloud": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
-       "model_boxes": false,
-       "answer_line": "Next units digit: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G4_Find_emergent_features",
-        "title": "Find emergent features (e.g., units digit cycle)",
-        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "two"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g4-w01-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -392,7 +171,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-4"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
@@ -418,8 +197,8 @@
        }
       },
       {
-       "id": "quiz-path-operations-algebra-g4-w01-6",
-       "n": 6,
+       "id": "quiz-path-operations-algebra-g4-w01-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -477,7 +256,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-5"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
@@ -503,8 +282,484 @@
        }
       },
       {
-       "id": "quiz-path-operations-algebra-g4-w01-7",
-       "n": 7,
+       "id": "quiz-path-operations-algebra-g4-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Draw step 4. How many squares?",
+       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (2, 5, 8, 11: adds 3)",
+       "points": 1,
+       "help": "Draw step 4. How many squares?",
+       "read_aloud": "Draw step 4. How many squares?",
+       "model_boxes": false,
+       "answer_line": "Step 4 has ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g4/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "slug": "g4-extend-growing-shape-patterns",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "SR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+       "form_prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (3, 5, 7, 9, 11)",
+       "points": 1,
+       "help": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+       "read_aloud": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+       "model_boxes": false,
+       "answer_line": "Step 5 has ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "slug": "g4-extend-growing-shape-patterns",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "step_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 3. Add 3. Odd or even?",
+       "form_prompt": "Start at 3. Add 3: 3, 6, 9, and so on. Odd or even?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "Alternate",
+       "accept": [
+        "Alternate"
+       ],
+       "paper_answer": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
+       "answer_full": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
+       "points": 1,
+       "help": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
+       "read_aloud": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
+       "model_boxes": false,
+       "answer_line": "Alternate All odd All even",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g4/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "form_prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next? Next units digit: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0",
+       "accept": [
+        "0"
+       ],
+       "paper_answer": "18, 22, 26",
+       "answer_full": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",
+       "points": 1,
+       "help": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "read_aloud": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "model_boxes": false,
+       "answer_line": "Next units digit: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g4/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Operations and algebra pathway · review day",
+     "paper": "quiz-path-operations-algebra-g4/w02.pdf",
+     "key": "quiz-path-operations-algebra-g4/w02-key.pdf",
+     "html": "quiz-path-operations-algebra-g4/w02.html",
+     "key_html": "quiz-path-operations-algebra-g4/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-inverse-operations-addition-and-subtraction",
+       "id": "G4_Inverse_operations_add_sub",
+       "title": "Inverse operations (addition and subtraction)"
+      },
+      {
+       "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+       "id": "G4_Divide_and_interpret_the_remainder",
+       "title": "Multi-step word problems: divide and interpret the remainder"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g4 W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-operations-algebra-g4-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "1,366 + 2,418 = 3,784. Write a subtraction that checks it.",
+       "form_prompt": "1,366 + 2,418 = 3,784. Write a subtraction that checks it. 3,784 − (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,418; 1,366",
+       "accept": [
+        "2,418; 1,366",
+        "2418, 1366",
+        "1,366; 2,418",
+        "1366, 2418"
+       ],
+       "paper_answer": "3,784 − 2,418 = 1,366",
+       "answer_full": "3,784 − 2,418 = 1,366 (or 3,784 − 1,366 = 2,418)",
+       "points": 1,
+       "help": "1,366 + 2,418 = 3,784. Write a subtraction that checks it. What numbers are missing in the number sentence?",
+       "read_aloud": "1,366 + 2,418 = 3,784. Write a subtraction that checks it. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "3,784 − ___ = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Inverse_operations_add_sub",
+        "title": "Inverse operations (addition and subtraction)",
+        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
+        "slug": "g4-inverse-operations-addition-and-subtraction",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "1346": "1366",
+        "2518": "2418",
+        "3864": "3784"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "5,196 − 3,356 = 1,840. Circle the addition that checks it.",
+       "form_prompt": "5,196 − 3,356 = 1,840. Circle the addition that checks it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5,196 + 3,356",
+        "1,840 + 3,356",
+        "5,196 + 1,840"
+       ],
+       "answer": "1,840 + 3,356",
+       "accept": [
+        "1,840 + 3,356",
+        "1840 + 3356"
+       ],
+       "paper_answer": "1,840 + 3,356",
+       "answer_full": "1,840 + 3,356",
+       "points": 1,
+       "help": "5,196 − 3,356 = 1,840. Circle the addition that checks it. Is it 5,196 + 3,356, 1,840 + 3,356 or 5,196 + 1,840?",
+       "read_aloud": "5,196 − 3,356 = 1,840. Circle the addition that checks it. Is it 5,196 + 3,356, 1,840 + 3,356 or 5,196 + 1,840?",
+       "model_boxes": false,
+       "answer_line": "5,196 + 3,356 1,840 + 3,356 5,196 + 1,840",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Inverse_operations_add_sub",
+        "title": "Inverse operations (addition and subtraction)",
+        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
+        "slug": "g4-inverse-operations-addition-and-subtraction",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "1740": "1840",
+        "2356": "3356",
+        "4096": "5196"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "8,731 − 1,063 = 7,668. Write the addition that checks it.",
+       "form_prompt": "8,731 − 1,063 = 7,668. Write the addition that checks it. (a) ___ + 1,063 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7,668; 1,063; 8,731",
+       "accept": [
+        "7,668; 1,063; 8,731",
+        "7668; 1063; 8731",
+        "7,668, 1,063, 8,731"
+       ],
+       "paper_answer": "7,668 + 1,063 = 8,731",
+       "answer_full": "7,668 + 1,063 = 8,731",
+       "points": 1,
+       "help": "8,731 − 1,063 = 7,668. Write the addition that checks it. What numbers are missing in the number sentence?",
+       "read_aloud": "8,731 − 1,063 = 7,668. Write the addition that checks it. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ + 1,063 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Inverse_operations_add_sub",
+        "title": "Inverse operations (addition and subtraction)",
+        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
+        "slug": "g4-inverse-operations-addition-and-subtraction",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "1053": "1063",
+        "7658": "7668",
+        "8711": "8731"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "There are 7 cakes. A box holds 2. How many full boxes?",
+       "form_prompt": "There are 7 cakes. A box holds 2. How many full boxes? 7 ÷ 2 = (a) ___ Answer: (b) ___ full boxes Type r for the remainder. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 r 1; 3",
+       "accept": [
+        "3 r 1; 3",
+        "3 r 1, 3",
+        "3 r1; 3",
+        "3 r1, 3",
+        "3r1; 3",
+        "3r1, 3",
+        "3 R 1; 3",
+        "3 R 1, 3",
+        "3 R1; 3",
+        "3 R1, 3",
+        "3R1; 3",
+        "3R1, 3",
+        "3 remainder 1; 3",
+        "3 remainder 1, 3"
+       ],
+       "paper_answer": "7 ÷ 2 = 3 r 1. Drop it: 3 full boxes.",
+       "answer_full": "7 ÷ 2 = 3 r 1. Drop it: 3 full boxes.",
+       "points": 1,
+       "help": "There are 7 cakes. A box holds 2. How many full boxes? What is 7 divided by 2?",
+       "read_aloud": "There are 7 cakes. A box holds 2. How many full boxes? What is 7 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "7 ÷ 2 = ___ Answer: ___ full boxes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g4/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "_svg"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g4-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -543,15 +798,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-6"
+        "html": "quiz-path-operations-algebra-g4/w02.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
         "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 5",
         "helper": "bar_model"
        },
@@ -564,60 +819,60 @@
        }
       },
       {
-       "id": "quiz-path-operations-algebra-g4-w01-8",
-       "n": 8,
+       "id": "quiz-path-operations-algebra-g4-w02-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "5 packs of 10 beads. 8 beads per bracelet. How many bracelets?",
-       "form_prompt": "5 packs of 10 beads. 8 beads per bracelet. How many bracelets? 5 × 10 = b, b = (a) ___. b ÷ 8 = (b) ___. Answer: (c) ___ bracelets. Type r for the remainder. Type the answers in order, with a ; between them.",
+       "prompt": "22 eggs. A box holds 6. How many full boxes?",
+       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___. Answer: (b) ___ full boxes. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "50; 6 r 2; 6",
+       "answer": "3 r 4; 3",
        "accept": [
-        "50; 6 r 2; 6",
-        "50, 6 r 2, 6",
-        "50; 6 r2; 6",
-        "50, 6 r2, 6",
-        "50; 6r2; 6",
-        "50, 6r2, 6",
-        "50; 6 R 2; 6",
-        "50, 6 R 2, 6",
-        "50; 6 R2; 6",
-        "50, 6 R2, 6",
-        "50; 6R2; 6",
-        "50, 6R2, 6",
-        "50; 6 remainder 2; 6",
-        "50, 6 remainder 2, 6"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3 r4; 3",
+        "3 r4, 3",
+        "3r4; 3",
+        "3r4, 3",
+        "3 R 4; 3",
+        "3 R 4, 3",
+        "3 R4; 3",
+        "3 R4, 3",
+        "3R4; 3",
+        "3R4, 3",
+        "3 remainder 4; 3",
+        "3 remainder 4, 3"
        ],
-       "paper_answer": "b = 50",
-       "answer_full": "b = 50. 50 ÷ 8 = 6 r 2. Drop it: 6 bracelets.",
+       "paper_answer": "22 ÷ 6 = 3 r 4",
+       "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
        "points": 1,
-       "help": "5 packs of 10 beads. 8 beads per bracelet. How many bracelets?",
-       "read_aloud": "5 packs of 10 beads. 8 beads per bracelet. How many bracelets?",
+       "help": "22 eggs. A box holds 6. How many full boxes? What is 22 divided by 6?",
+       "read_aloud": "22 eggs. A box holds 6. How many full boxes? What is 22 divided by 6?",
        "model_boxes": false,
-       "answer_line": "5 × 10 = b, b = ___ b ÷ 8 = ___ Answer: ___ bracelets",
+       "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-operations-algebra-g4/w01.html",
-        "cell": "youdo-7"
+        "html": "quiz-path-operations-algebra-g4/w02.html",
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
         "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "bar_model"
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Unequal rows when drawing:</b> “Every row the same.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and grid paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read rows and columns, write the addition and the multiplication. Leave the cakes story until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 rows of 6: 6 + 6 + 6 = 18, 3 × 6 = 18.</li><li>True, true, false. Shows: links × to repeated addition.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 rows of 6: 6 + 6 + 6 = 18, 3 × 6 = 18.</li></ul>
 <h4>Show call</h4><p>“Draw 2 different arrays for 12. What multiplications do they show?” (2 × 6, 3 × 4 ...)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ rows of ___. ___ × ___ = ___.”</p><h4>Support</h4><p>Counters, grid paper and a 10 by 10 array mat.</p>""",

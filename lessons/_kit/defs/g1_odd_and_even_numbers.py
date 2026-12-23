@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>70 is odd:</b> “Look at the ones digit: 0. 35 and 35: none left over.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables for pairing.</p>
 <h4>Skip if overloaded</h4><p>Protect: group in 2s, decide odd or even, then the ones digit. Leave the ★★★ problems until grouping is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>18 is even: 9 groups of 2, none left over. Shows: groups in 2s and decides.</li><li>Ends in 5: odd. Shows: uses the ones digit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>18 is even: 9 groups of 2, none left over. Shows: groups in 2s and decides.</li></ul>
 <h4>Show call</h4><p>Show 8 counters and 9 counters. “Group each in 2s. Which is odd? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I made groups of 2.” “There is 1 left over, so it is odd.” “None left over, so it is even.”</p><h4>Support</h4><p>Counters, ten frames and a 1 to 30 square.</p>""",

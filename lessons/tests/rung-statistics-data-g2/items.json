@@ -29,8 +29,8 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G2_Interpret_pictograms",
-     "title": "Interpret pictograms",
+     "id": "G2_Collect_and_represent_data",
+     "title": "Collect and represent data",
      "week": "W00",
      "codes": [
       "2.MD.D.10"
@@ -58,115 +58,79 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.statistics-data.G2 Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Interpret_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Interpret_pictograms as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 4",
+      "where": "RUNG.statistics-data.G2 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 5",
+      "where": "RUNG.statistics-data.G2 Step pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G2 Step postb 6",
+      "where": "RUNG.statistics-data.G2 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G2 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
      }
     ]
    },
@@ -175,7 +139,7 @@
      "name": "Before",
      "paper": "rung-statistics-data-g2/rung-pre.pdf",
      "key": "rung-statistics-data-g2/rung-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -186,37 +150,41 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many ice creams were sold on Friday.",
-       "form_prompt": "Find how many ice creams were sold on Friday.",
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "5; 7",
        "accept": [
-        "25"
+        "5; 7",
+        "5, 7"
        ],
-       "paper_answer": "25 ice creams",
-       "answer_full": "25 ice creams",
+       "paper_answer": "5; 7",
+       "answer_full": "5; 7",
        "points": 1,
-       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-1.png",
        "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Name"
+        "problem": "You Do 2",
+        "helper": "tchart"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "7"
+       },
        "skill": 1,
-       "step": "g2-interpret-pictograms"
+       "step": "g2-collect-and-represent-data"
       },
       {
        "id": "RUNG_statistics-data_G2-rung-pre-2",
@@ -226,86 +194,43 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "How many more children chose blue than red?",
-       "form_prompt": "How many more children chose blue than red? Each circle = 1 child. ___ more children",
-       "form": "as on paper",
+       "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 3 children?",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 3 children? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3",
-        "3 more children"
+        "1"
        ],
        "paper_answer": "3",
-       "answer_full": "6 − 3 = 3. 3 more children.",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"How many more children chose blue than red?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many more children chose blue than red?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 3 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 3 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ children",
+       "answer_line": "___ circles",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-2.png",
        "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pic_graph"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "a lesson problem with new numbers",
+       "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
+        "5": "3"
        },
        "skill": 1,
-       "step": "g2-interpret-pictograms"
+       "step": "g2-collect-and-represent-data"
       },
       {
        "id": "RUNG_statistics-data_G2-rung-pre-3",
        "n": 3,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ children",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "C4"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-interpret-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-pre-4",
-       "n": 4,
        "ccss": [
         "2.MD.D.10"
        ],
@@ -330,7 +255,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -345,6 +270,51 @@
        "step": "g2-interpret-bar-charts"
       },
       {
+       "id": "RUNG_statistics-data_G2-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "How many more children chose blue than red?",
+       "form_prompt": "How many more children chose blue than red? Each circle = 1 child. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "3 more children"
+       ],
+       "paper_answer": "3",
+       "answer_full": "6 − 3 = 3. 3 more children.",
+       "points": 1,
+       "help": "Say: \"How many more children chose blue than red?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more children chose blue than red?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "",
+        "problem": "You Do 3",
+        "helper": "pic_graph"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4",
+        "5": "7"
+       },
+       "skill": 2,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
        "id": "RUNG_statistics-data_G2-rung-pre-5",
        "n": 5,
        "ccss": [
@@ -352,22 +322,22 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "How many more chose Red than Blue?",
-       "form_prompt": "How many more chose Red than Blue? ___ more",
-       "form": "as on paper",
+       "prompt": "Draw the bars. Use the table.",
+       "form_prompt": "Draw the bars. Use the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "bars to 3, 6, 4 and 1",
+       "answer_full": "bars to 3, 6, 4 and 1",
        "points": 1,
-       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-5.png",
@@ -376,8 +346,8 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "bar_graph"
+        "problem": "You Do 4",
+        "helper": "tab_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -392,8 +362,8 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "3 children chose run. Draw the bar for Run.",
+       "form_prompt": "3 children chose run. Draw the bar for Run. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -401,11 +371,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a bar up to 4",
-       "answer_full": "a bar up to 4",
+       "paper_answer": "a bar up to 3",
+       "answer_full": "a bar up to 3",
        "points": 1,
-       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"3 children chose run. Draw the bar for Run.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 children chose run. Draw the bar for Run.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -416,7 +386,7 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -430,12 +400,98 @@
      "name": "After · Form A",
      "paper": "rung-statistics-data-g2/rung-post.pdf",
      "key": "rung-statistics-data-g2/rung-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
        "id": "RUNG_statistics-data_G2-rung-post-1",
        "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 8",
+       "accept": [
+        "5; 8",
+        "5, 8"
+       ],
+       "paper_answer": "5; 8",
+       "answer_full": "5; 8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "tchart"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "8"
+       },
+       "skill": 1,
+       "step": "g2-collect-and-represent-data"
+      },
+      {
+       "id": "RUNG_statistics-data_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children?",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children? ___ circles",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 4 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 4 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "skill": 1,
+       "step": "g2-collect-and-represent-data"
+      },
+      {
+       "id": "RUNG_statistics-data_G2-rung-post-3",
+       "n": 3,
        "ccss": [
         "2.MD.D.10"
        ],
@@ -460,12 +516,12 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
         "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W00",
+        "week": "",
         "problem": "You Do 3",
         "helper": "pic_graph"
        },
@@ -475,51 +531,231 @@
         "3": "4",
         "5": "7"
        },
-       "skill": 1,
-       "step": "g2-interpret-pictograms"
+       "skill": 2,
+       "step": "g2-interpret-bar-charts"
       },
       {
-       "id": "RUNG_statistics-data_G2-rung-post-2",
+       "id": "RUNG_statistics-data_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "How many more children chose red than green?",
+       "form_prompt": "How many more children chose red than green? Each circle = 1 child. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "2 more children"
+       ],
+       "paper_answer": "2",
+       "answer_full": "5 − 3 = 2. 2 more children.",
+       "points": 1,
+       "help": "Say: \"How many more children chose red than green?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more children chose red than green?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "",
+        "problem": "You Do 3",
+        "helper": "pic_graph"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4",
+        "5": "7"
+       },
+       "skill": 2,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-draw-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-draw-bar-charts"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-statistics-data-g2/rung-postb.pdf",
+     "key": "rung-statistics-data-g2/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_G2-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 8",
+       "accept": [
+        "7; 8",
+        "7, 8"
+       ],
+       "paper_answer": "7; 8",
+       "answer_full": "7; 8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "tchart"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "9": "8"
+       },
+       "skill": 1,
+       "step": "g2-collect-and-represent-data"
+      },
+      {
+       "id": "RUNG_statistics-data_G2-rung-postb-2",
        "n": 2,
        "ccss": [
         "2.MD.D.10"
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many ice creams were sold on Friday.",
-       "form_prompt": "Find how many ice creams were sold on Friday.",
-       "form": "as on paper",
+       "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children?",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children? ___ circles",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "6",
        "accept": [
-        "25"
+        "6"
        ],
-       "paper_answer": "25 ice creams",
-       "answer_full": "25 ice creams",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 6 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 6 children?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ circles",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-2.png",
+       "picture": false,
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-2.png",
        "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Name"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       },
        "skill": 1,
-       "step": "g2-interpret-pictograms"
+       "step": "g2-collect-and-represent-data"
       },
       {
-       "id": "RUNG_statistics-data_G2-rung-post-3",
+       "id": "RUNG_statistics-data_G2-rung-postb-3",
        "n": 3,
        "ccss": [
         "2.MD.D.10"
@@ -544,7 +780,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -559,7 +795,7 @@
        "step": "g2-interpret-bar-charts"
       },
       {
-       "id": "RUNG_statistics-data_G2-rung-post-4",
+       "id": "RUNG_statistics-data_G2-rung-postb-4",
        "n": 4,
        "ccss": [
         "2.MD.D.10"
@@ -590,7 +826,7 @@
        "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-4.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -605,7 +841,7 @@
        "step": "g2-interpret-bar-charts"
       },
       {
-       "id": "RUNG_statistics-data_G2-rung-post-5",
+       "id": "RUNG_statistics-data_G2-rung-postb-5",
        "n": 5,
        "ccss": [
         "2.MD.D.10"
@@ -630,7 +866,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-5.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -645,7 +881,7 @@
        "step": "g2-draw-bar-charts"
       },
       {
-       "id": "RUNG_statistics-data_G2-rung-post-6",
+       "id": "RUNG_statistics-data_G2-rung-postb-6",
        "n": 6,
        "ccss": [
         "2.MD.D.10"
@@ -670,7 +906,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -680,271 +916,6 @@
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-bar-charts"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-statistics-data-g2/rung-postb.pdf",
-     "key": "rung-statistics-data-g2/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "How many more children chose red than green?",
-       "form_prompt": "How many more children chose red than green? Each circle = 1 child. ___ more children",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2",
-        "2 more children"
-       ],
-       "paper_answer": "2",
-       "answer_full": "5 − 3 = 2. 2 more children.",
-       "points": 1,
-       "help": "Say: \"How many more children chose red than green?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many more children chose red than green?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ children",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pic_graph"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
-       },
-       "skill": 1,
-       "step": "g2-interpret-pictograms"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "How many children are there in all?",
-       "form_prompt": "How many children are there in all? Each circle = 1 child. ___ children",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "9",
-       "accept": [
-        "9",
-        "9 children"
-       ],
-       "paper_answer": "9",
-       "answer_full": "2 + 4 + 3 = 9 children",
-       "points": 1,
-       "help": "Say: \"How many children are there in all?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many children are there in all?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ children",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pic_graph"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
-       },
-       "skill": 1,
-       "step": "g2-interpret-pictograms"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many more children have a cat than a fish.",
-       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 3; 2",
-       "accept": [
-        "5; 3; 2",
-        "5, 3, 2"
-       ],
-       "paper_answer": "5 − 3 = 2 more",
-       "answer_full": "5 − 3 = 2 more",
-       "points": 1,
-       "help": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "C4"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-interpret-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ children",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-4.png",
-       "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "C4"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-interpret-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "Draw the bars. Use the table.",
-       "form_prompt": "Draw the bars. Use the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "bars to 3, 6, 4 and 1",
-       "answer_full": "bars to 3, 6, 4 and 1",
-       "points": 1,
-       "help": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "tab_graph"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G2-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.10",
-       "prompt": "Laith drew the graph. Circle the wrong bar.",
-       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Car",
-        "Walk",
-        "Bus"
-       ],
-       "answer": "Walk",
-       "accept": [
-        "Walk",
-        "walk"
-       ],
-       "paper_answer": "Walk",
-       "answer_full": "Walk (it shows 5, the table says 3)",
-       "points": 1,
-       "help": "Say: \"Laith drew the graph. Circle the wrong bar.\" Point to the picture. Read the choices: \"Car\", \"Walk\", \"Bus\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Laith drew the graph. Circle the wrong bar.\" Point to the picture. Read the choices: \"Car\", \"Walk\", \"Bus\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Car Walk Bus",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "side_by_side"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 3,
        "step": "g2-draw-bar-charts"
@@ -965,12 +936,12 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g2-interpret-pictograms",
-   "title": "Interpret pictograms",
+   "step": "g2-collect-and-represent-data",
+   "title": "Collect and represent data",
    "ccss": "2.MD.D.10",
-   "role": "key skill",
+   "role": "core step",
    "lessons": [
-    "G2_Interpret_pictograms"
+    "G2_Collect_and_represent_data"
    ]
   },
   {

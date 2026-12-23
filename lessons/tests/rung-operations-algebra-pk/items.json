@@ -29,99 +29,216 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "PK_Deepen_understanding",
-     "title": "Deepen understanding",
+     "id": "PK_Copy_and_continue_simple_patterns",
+     "title": "Copy and continue simple patterns",
+     "week": "W00",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Add_more",
+     "title": "Add more",
      "week": "W00",
      "codes": [
-      "K.CC.B.5"
+      "K.OA.A.1",
+      "K.OA.A.2"
      ],
      "tested": true
     },
     {
-     "id": "PK_Patterns_and_relationships",
-     "title": "Patterns and relationships",
+     "id": "PK_How_many_did_I_add",
+     "title": "How many did I add",
      "week": "W00",
      "codes": [
-      "K.MD.A.2"
+      "K.OA.A.1",
+      "K.OA.A.2"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step pre 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 1",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 2",
+      "rule": "ccss",
+      "msg": "K.OA.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Copy_and_continue_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.PK Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
      }
     ]
    },
@@ -130,174 +247,260 @@
      "name": "Before",
      "paper": "rung-operations-algebra-pk/rung-pre.pdf",
      "key": "rung-operations-algebra-pk/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "RUNG_operations-algebra_PK-rung-pre-1",
        "n": 1,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the marbles. Circle the number.",
-       "form_prompt": "Count the marbles. Circle the number.",
-       "form": "as on paper",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Draw the next 2.",
+       "form_prompt": "Draw the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "a dot, then a ring",
+       "answer_full": "a dot, then a ring (red counter, then empty circle)",
        "points": 1,
-       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-1.png",
        "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "You Do 4",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "pk-deepen-understanding"
+       "step": "pk-copy-and-continue-simple-patterns"
       },
       {
        "id": "RUNG_operations-algebra_PK-rung-pre-2",
        "n": 2,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the legs. Color a box for each leg.",
-       "form_prompt": "Count the legs. Color a box for each leg. How many legs? Type the number.",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube. What color is the next cube? Type the color.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "blue",
        "accept": [
-        "4",
-        "four",
-        "4 legs",
-        "4 boxes"
+        "blue",
+        "a blue cube",
+        "blue cube",
+        "the blue",
+        "the blue comes next"
        ],
-       "paper_answer": "4 boxes colored",
-       "answer_full": "4 boxes colored (2 legs and 2 legs)",
+       "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "points": 1,
-       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-2.png",
        "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "pk-deepen-understanding"
+       "step": "pk-copy-and-continue-simple-patterns"
       },
       {
        "id": "RUNG_operations-algebra_PK-rung-pre-3",
        "n": 3,
        "ccss": [
-        "K.MD.A.2"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Count the red rods. Match the brown rod.",
-       "form_prompt": "Count the red rods. Match the brown rod. How many red rods are as long as 1 brown rod? Type the number.",
-       "form": "as on paper",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Draw 4 more counters. Circle how many now.",
+       "form_prompt": "Draw 4 more counters. Circle how many now. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4",
-        "four",
-        "4 red rods",
-        "4 rods"
+        "1"
        ],
-       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.”",
-       "answer_full": "4. “4 red rods measure the same as 1 brown rod.”",
+       "paper_answer": "4 counters drawn; 9",
+       "answer_full": "4 counters drawn; 9",
        "points": 1,
-       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 4 more counters. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 4 more counters. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-3.png",
        "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "_rods"
+        "problem": "You Do 4",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-patterns-and-relationships"
+       "step": "pk-add-more"
       },
       {
        "id": "RUNG_operations-algebra_PK-rung-pre-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the small rods that match the long rod.",
-       "form_prompt": "Circle the small rods that match the long rod. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "7",
        "accept": [
-        "bottom"
+        "7",
+        "seven",
+        "7 in all"
        ],
-       "paper_answer": "the bottom row",
-       "answer_full": "the bottom row (4 small rods)",
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
-       "help": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-4.png",
        "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_rods"
+        "problem": "Exit ticket 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-patterns-and-relationships"
+       "step": "pk-add-more"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3 (on the left)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
       }
      ]
     },
@@ -305,102 +508,65 @@
      "name": "After · Form A",
      "paper": "rung-operations-algebra-pk/rung-post.pdf",
      "key": "rung-operations-algebra-pk/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "RUNG_operations-algebra_PK-rung-post-1",
        "n": 1,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the marbles. Circle the number.",
-       "form_prompt": "Count the marbles. Circle the number.",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube. What color is the next cube? Type the color.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "blue",
        "accept": [
-        "5"
+        "blue",
+        "a blue cube",
+        "blue cube",
+        "the blue",
+        "the blue comes next"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "points": 1,
-       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-1.png",
        "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "pk-deepen-understanding"
+       "step": "pk-copy-and-continue-simple-patterns"
       },
       {
        "id": "RUNG_operations-algebra_PK-rung-post-2",
        "n": 2,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the legs. Color a box for each leg.",
-       "form_prompt": "Count the legs. Color a box for each leg. How many legs? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 legs",
-        "4 boxes"
-       ],
-       "paper_answer": "4 boxes colored",
-       "answer_full": "4 boxes colored (2 legs and 2 legs)",
-       "points": 1,
-       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-2.png",
-       "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-deepen-understanding"
-      },
-      {
-       "id": "RUNG_operations-algebra_PK-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the rod that is double the red rod.",
-       "form_prompt": "Circle the rod that is double the red rod. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Color the next cube.",
+       "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -408,71 +574,194 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the purple rod",
-       "answer_full": "the purple rod (the third rod: 2 red rods measure the same)",
+       "paper_answer": "red",
+       "answer_full": "red",
        "points": 1,
-       "help": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-copy-and-continue-simple-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 in all"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+       "points": 1,
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-3.png",
        "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_rods"
+        "problem": "Exit ticket 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-patterns-and-relationships"
+       "step": "pk-add-more"
       },
       {
        "id": "RUNG_operations-algebra_PK-rung-post-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Count the red rods. Match the brown rod.",
-       "form_prompt": "Count the red rods. Match the brown rod. How many red rods are as long as 1 brown rod? Type the number.",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count all the counters. Circle how many.",
+       "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "8",
        "accept": [
-        "4",
-        "four",
-        "4 red rods",
-        "4 rods"
+        "8"
        ],
-       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.”",
-       "answer_full": "4. “4 red rods measure the same as 1 brown rod.”",
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle)",
        "points": 1,
-       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-4.png",
        "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "_rods"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-patterns-and-relationships"
+       "step": "pk-add-more"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1 (on the right)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
       }
      ]
     },
@@ -480,19 +769,227 @@
      "name": "After · Form B",
      "paper": "rung-operations-algebra-pk/rung-postb.pdf",
      "key": "rung-operations-algebra-pk/rung-postb-key.pdf",
-     "pages": 1,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "RUNG_operations-algebra_PK-rung-postb-1",
        "n": 1,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1",
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the marbles. Circle the number.",
-       "form_prompt": "Count the marbles. Circle the number.",
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Circle what comes next.",
+       "form_prompt": "Circle what comes next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the car",
+       "answer_full": "the car",
+       "points": 1,
+       "help": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-copy-and-continue-simple-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Color to copy the pattern.",
+       "form_prompt": "Color to copy the pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "red, yellow, red, yellow",
+       "answer_full": "red, yellow, red, yellow",
+       "points": 1,
+       "help": "Say: \"Color to copy the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color to copy the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-copy-and-continue-simple-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "There are 4 apples. Draw 2 more.",
+       "form_prompt": "There are 4 apples. Draw 2 more. How many apples now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 apples"
+       ],
+       "paper_answer": "2 apples drawn: now there are 6",
+       "answer_full": "2 apples drawn: now there are 6",
+       "points": 1,
+       "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-3.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "plate"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-add-more"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form_prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9 (in the middle)",
+       "points": 1,
+       "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-4.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-add-more"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (on the right)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-5.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -501,150 +998,27 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5",
+       "answer_full": "5 (on the right)",
        "points": 1,
-       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-6.png",
        "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
         "week": "W00",
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-deepen-understanding"
-      },
-      {
-       "id": "RUNG_operations-algebra_PK-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Count the legs. Color a box for each leg.",
-       "form_prompt": "Count the legs. Color a box for each leg. How many legs? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 legs",
-        "4 boxes"
-       ],
-       "paper_answer": "4 boxes colored",
-       "answer_full": "4 boxes colored (2 legs and 2 legs)",
-       "points": 1,
-       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-deepen-understanding"
-      },
-      {
-       "id": "RUNG_operations-algebra_PK-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the small rods that match the long rod.",
-       "form_prompt": "Circle the small rods that match the long rod. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "bottom",
-       "accept": [
-        "bottom"
-       ],
-       "paper_answer": "the bottom row",
-       "answer_full": "the bottom row (4 small rods)",
-       "points": 1,
-       "help": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-3.png",
-       "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_rods"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-patterns-and-relationships"
-      },
-      {
-       "id": "RUNG_operations-algebra_PK-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the rod that is double the red rod.",
-       "form_prompt": "Circle the rod that is double the red rod. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the purple rod",
-       "answer_full": "the purple rod (the third rod: 2 red rods measure the same)",
-       "points": 1,
-       "help": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-4.png",
-       "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_rods"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-patterns-and-relationships"
+       "skill": 3,
+       "step": "pk-how-many-did-i-add"
       }
      ]
     }
@@ -662,27 +1036,35 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "pk-deepen-understanding",
-   "title": "Deepen understanding",
+   "step": "pk-copy-and-continue-simple-patterns",
+   "title": "Copy and continue simple patterns",
    "ccss": "",
-   "role": "key skill",
+   "role": "core step",
    "lessons": [
-    "PK_Deepen_understanding"
+    "PK_Copy_and_continue_simple_patterns"
    ]
   },
   {
    "skill": 2,
-   "step": "pk-patterns-and-relationships",
-   "title": "Patterns and relationships",
-   "ccss": "",
+   "step": "pk-add-more",
+   "title": "Add more",
+   "ccss": "K.OA.A.1, K.OA.A.2",
    "role": "key skill",
    "lessons": [
-    "PK_Patterns_and_relationships"
+    "PK_Add_more"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "pk-how-many-did-i-add",
+   "title": "How many did I add",
+   "ccss": "K.OA.A.1, K.OA.A.2",
+   "role": "key skill",
+   "lessons": [
+    "PK_How_many_did_I_add"
    ]
   }
  ],
  "not_used": [],
- "dropped": {
-  "PK_Patterns_and_relationships You Do 1": "ccss"
- }
+ "dropped": {}
 }

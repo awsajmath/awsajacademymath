@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give a strip already cut into parts: “How many parts shaded? What kind of part?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add the numerators and keep the denominator on a bar. Leave the missing numerator and 3 fractions (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 eighths + 2 eighths = 7 eighths. Shows: adds the numerators, keeps the denominator.</li><li>2 fifths + 1 fifth = 3 tenths? False: 3 fifths. Shows: catches the “add the denominators” error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 eighths + 2 eighths = 7 eighths. Shows: adds the numerators, keeps the denominator.</li></ul>
 <h4>Show call</h4><p>Show Rashid's 2 sevenths + 4 sevenths = 6 fourteenths. “Do you agree? How do you know?” (No: 6 sevenths.)</p>""",
     "Sheet": sheet_guide("“___ sevenths and ___ more sevenths is ___ sevenths altogether.” “I add the numerators. The denominator stays the same.”",
                          "Fraction strips, a fraction number line, colored pencils."),

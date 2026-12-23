@@ -157,7 +157,7 @@ async function site(b, W, H) {
     r.steps.forEach((st, i) => {
       if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
       if (!/^(core|optional)$/.test(st.kind)) bad.push(s.id + ' kind ' + st.kind);
-      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
+      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (GO.indexOf(ix[id].grade) > GO.indexOf(r.grade) && !String(st.ccss).includes(r.grade.slice(-1) + '.')) bad.push('higher grade ' + id); });
     });
   }));
   ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);

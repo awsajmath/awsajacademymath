@@ -105,7 +105,7 @@
    "say": "Round each number, then add.",
    "ask": "Is Mo right?",
    "look_for": {
-    "right": "37,000. No: 96,497 is far too big.",
+    "right": "38,000. No: 96,497 is far too big.",
     "mistake": "Says Yes because the digits look right."
    }
   },

@@ -21602,6 +21602,7 @@
 "title": "Match objects",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21609,6 +21610,7 @@
 "title": "Match pictures and objects",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21616,6 +21618,7 @@
 "title": "Identify a set",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21623,6 +21626,7 @@
 "title": "Sort objects to a type",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21630,6 +21634,7 @@
 "title": "Explore sorting techniques",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21637,6 +21642,7 @@
 "title": "Create sorting rules",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.B.3"
 },
 {
@@ -21644,6 +21650,7 @@
 "title": "Compare amounts",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.C.6"
 },
 {
@@ -21651,6 +21658,7 @@
 "title": "Find 1, 2 and 3",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.4, K.CC.B.5"
 },
 {
@@ -21658,6 +21666,7 @@
 "title": "Subitise 1, 2 and 3",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5"
 },
 {
@@ -21665,34 +21674,15 @@
 "title": "Represent 1, 2 and 3",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.5"
-},
-{
-"slug": "pk-1-more",
-"title": "1 more",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.B.4"
-},
-{
-"slug": "pk-1-less",
-"title": "1 less",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.B.4"
-},
-{
-"slug": "pk-composition-of-1-2-and-3",
-"title": "Composition of 1, 2 and 3",
-"kind": "core",
-"critical": false,
-"ccss": "K.OA.A.3"
 },
 {
 "slug": "pk-find-4-and-5",
 "title": "Find 4 and 5",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.B.4, K.CC.B.5"
 },
 {
@@ -21700,6 +21690,7 @@
 "title": "Subitise 4 and 5",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5"
 },
 {
@@ -21707,6 +21698,7 @@
 "title": "Represent 4 and 5",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.A.3, K.CC.B.5"
 },
 {
@@ -21714,6 +21706,7 @@
 "title": "Composition of 4 and 5",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3"
 },
 {
@@ -21721,13 +21714,23 @@
 "title": "Composition of 1 - 5",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": "K.OA.A.3"
+},
+{
+"slug": "pk-1-more",
+"title": "1 more",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.B.4"
 },
 {
 "slug": "pk-introduce-zero",
 "title": "Introduce zero",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.4"
 },
 {
@@ -21735,13 +21738,31 @@
 "title": "Find 0 to 5",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.4, K.CC.B.5"
+},
+{
+"slug": "pk-1-less",
+"title": "1 less",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.B.4"
+},
+{
+"slug": "pk-composition-of-1-2-and-3",
+"title": "Composition of 1, 2 and 3",
+"kind": "core",
+"critical": false,
+"short": false,
+"ccss": "K.OA.A.3"
 },
 {
 "slug": "pk-subitise-0-to-5",
 "title": "Subitise 0 to 5",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.5"
 },
 {
@@ -21749,6 +21770,7 @@
 "title": "Represent 0 to 5",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.5"
 },
 {
@@ -21756,6 +21778,7 @@
 "title": "Composition",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3"
 },
 {
@@ -21763,6 +21786,7 @@
 "title": "Conceptual subitising to 5",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5, K.OA.A.3"
 },
 {
@@ -21770,6 +21794,7 @@
 "title": "Find 6, 7 and 8",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.4, K.CC.B.5"
 },
 {
@@ -21777,6 +21802,7 @@
 "title": "Represent 6, 7 and 8",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.5"
 },
 {
@@ -21784,6 +21810,7 @@
 "title": "Composition of 6, 7 and 8",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3"
 },
 {
@@ -21791,6 +21818,7 @@
 "title": "Make pairs-odd and even",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -21798,6 +21826,7 @@
 "title": "Double to 8 (find a double)",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -21805,6 +21834,7 @@
 "title": "Double to 8 (make a double)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -21812,6 +21842,7 @@
 "title": "Combine 2 groups",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1, K.OA.A.2"
 },
 {
@@ -21819,6 +21850,7 @@
 "title": "Conceptual subitising",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5, K.OA.A.3"
 },
 {
@@ -21826,20 +21858,15 @@
 "title": "Find 9 and 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.4, K.CC.B.5"
-},
-{
-"slug": "pk-compare-numbers-to-10",
-"title": "Compare numbers to 10",
-"kind": "core",
-"critical": true,
-"ccss": "K.CC.C.6, K.CC.C.7"
 },
 {
 "slug": "pk-represent-9-and-10",
 "title": "Represent 9 and 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.5"
 },
 {
@@ -21847,6 +21874,7 @@
 "title": "Conceptual subitising to 10",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5, K.OA.A.3"
 },
 {
@@ -21854,6 +21882,7 @@
 "title": "Composition to 10",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3"
 },
 {
@@ -21861,6 +21890,7 @@
 "title": "Bonds to 10 (2 parts)",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3, K.OA.A.4"
 },
 {
@@ -21868,6 +21898,7 @@
 "title": "Make arrangements of 10",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.5, K.OA.A.3"
 },
 {
@@ -21875,6 +21906,7 @@
 "title": "Bonds to 10 (3 parts)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1, K.OA.A.4"
 },
 {
@@ -21882,6 +21914,7 @@
 "title": "Doubles to 10 (find a double)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -21889,6 +21922,7 @@
 "title": "Doubles to 10 (make a double)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -21896,13 +21930,23 @@
 "title": "Explore even and odd",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
+},
+{
+"slug": "pk-compare-numbers-to-10",
+"title": "Compare numbers to 10",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.CC.C.6, K.CC.C.7"
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
 "title": "Build numbers beyond 10 (10 -13)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.5, K.NBT.A.1"
 },
 {
@@ -21910,6 +21954,7 @@
 "title": "Continue patterns beyond 10 (10-13)",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.A.2, K.CC.B.4"
 },
 {
@@ -21917,6 +21962,7 @@
 "title": "Build numbers beyond 10 (14-20)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.B.5, K.NBT.A.1"
 },
 {
@@ -21924,6 +21970,7 @@
 "title": "Continue patterns beyond 10 (14-20)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.2, K.CC.B.4"
 },
 {
@@ -21931,6 +21978,7 @@
 "title": "Verbal counting beyond 20",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.A.1"
 },
 {
@@ -21938,6 +21986,7 @@
 "title": "Verbal counting patterns",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.1, K.CC.A.2"
 }
 ]
@@ -21946,10 +21995,19 @@
 "grade": "K",
 "steps": [
 {
+"slug": "k-sort-objects",
+"title": "Sort objects",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.MD.B.3"
+},
+{
 "slug": "k-count-objects",
 "title": "Count objects",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.4, K.CC.B.5"
 },
 {
@@ -21957,6 +22015,7 @@
 "title": "Count objects from a larger group",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.B.5"
 },
 {
@@ -21964,6 +22023,7 @@
 "title": "Represent objects",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, K.CC.B.4"
 },
 {
@@ -21971,6 +22031,7 @@
 "title": "Recognize numbers as words",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.3, 2.NBT.A.3"
 },
 {
@@ -21978,6 +22039,7 @@
 "title": "Count on from any number",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.2"
 },
 {
@@ -21985,6 +22047,7 @@
 "title": "1 more",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.4"
 },
 {
@@ -21992,6 +22055,7 @@
 "title": "Count backwards within 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": ""
 },
 {
@@ -21999,6 +22063,7 @@
 "title": "1 less",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.B.4"
 },
 {
@@ -22006,6 +22071,7 @@
 "title": "Compare groups by matching",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.C.6"
 },
 {
@@ -22013,6 +22079,7 @@
 "title": "Fewer, more, same",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.CC.C.6"
 },
 {
@@ -22020,6 +22087,7 @@
 "title": "Less than, greater than, equal to",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.C.6, 1.NBT.B.3"
 },
 {
@@ -22027,6 +22095,7 @@
 "title": "Compare numbers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.C.7"
 },
 {
@@ -22034,6 +22103,7 @@
 "title": "Order objects and numbers",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -22041,6 +22111,7 @@
 "title": "The number line",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": ""
 },
 {
@@ -22048,111 +22119,15 @@
 "title": "Count within 20",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.1, K.CC.A.2, K.CC.B.5"
-},
-{
-"slug": "k-1-more-and-1-less",
-"title": "1 more and 1 less",
-"kind": "core",
-"critical": true,
-"ccss": "K.CC.B.4"
-},
-{
-"slug": "k-the-number-line-to-20",
-"title": "The number line to 20",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.A.3"
-},
-{
-"slug": "k-use-a-number-line-to-20",
-"title": "Use a number line to 20",
-"kind": "optional",
-"critical": false,
-"ccss": "K.CC.A.3"
-},
-{
-"slug": "k-estimate-on-a-number-line-to-20",
-"title": "Estimate on a number line to 20",
-"kind": "optional",
-"critical": false,
-"ccss": "K.CC.A.3"
-},
-{
-"slug": "k-compare-numbers-to-20",
-"title": "Compare numbers to 20",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.C.7, 1.NBT.B.3"
-},
-{
-"slug": "k-order-numbers-to-20",
-"title": "Order numbers to 20",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.C.7, 1.NBT.B.3"
-},
-{
-"slug": "k-count-from-20-to-50",
-"title": "Count from 20 to 50",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.A.1, 1.NBT.A.1"
-},
-{
-"slug": "k-20-30-40-and-50",
-"title": "20, 30, 40 and 50",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.A.1, 1.NBT.B.2"
-},
-{
-"slug": "k-the-number-line-to-50",
-"title": "The number line to 50",
-"kind": "optional",
-"critical": false,
-"ccss": "K.CC.A.2, 1.NBT.A.1"
-},
-{
-"slug": "k-estimate-on-a-number-line-to-50",
-"title": "Estimate on a number line to 50",
-"kind": "optional",
-"critical": false,
-"ccss": "K.CC.A.2, 1.NBT.A.1"
-},
-{
-"slug": "k-1-more-1-less",
-"title": "1 more, 1 less",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.B.4"
-},
-{
-"slug": "k-count-from-50-to-100",
-"title": "Count from 50 to 100",
-"kind": "core",
-"critical": true,
-"ccss": "K.CC.A.1, 1.NBT.A.1"
-},
-{
-"slug": "k-tens-to-100",
-"title": "Tens to 100",
-"kind": "core",
-"critical": false,
-"ccss": "K.CC.A.1, 1.NBT.B.2"
-},
-{
-"slug": "k-the-number-line-to-100",
-"title": "The number line to 100",
-"kind": "optional",
-"critical": false,
-"ccss": "K.CC.A.2, 1.NBT.A.1"
 },
 {
 "slug": "k-understand-10",
 "title": "Understand 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.NBT.A.1"
 },
 {
@@ -22160,6 +22135,7 @@
 "title": "Understand 11, 12 and 13",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.NBT.A.1"
 },
 {
@@ -22167,6 +22143,7 @@
 "title": "Understand 14, 15 and 16",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.NBT.A.1"
 },
 {
@@ -22174,6 +22151,7 @@
 "title": "Understand 17, 18 and 19",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.NBT.A.1"
 },
 {
@@ -22181,6 +22159,7 @@
 "title": "Understand 20",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.CC.A.3, K.NBT.A.1"
 },
 {
@@ -22188,28 +22167,112 @@
 "title": "Count by making groups of tens",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.NBT.A.1, 1.NBT.A.1"
 },
 {
-"slug": "k-groups-of-tens-and-ones",
-"title": "Groups of tens and ones",
+"slug": "k-1-more-and-1-less",
+"title": "1 more and 1 less",
 "kind": "core",
-"critical": false,
-"ccss": "K.NBT.A.1, 1.NBT.B.2"
+"critical": true,
+"short": true,
+"ccss": "K.CC.B.4"
 },
 {
-"slug": "k-partition-into-tens-and-ones",
-"title": "Partition into tens and ones",
+"slug": "k-the-number-line-to-20",
+"title": "The number line to 20",
 "kind": "core",
 "critical": false,
-"ccss": "K.NBT.A.1, 1.NBT.B.2"
+"short": true,
+"ccss": "K.CC.A.3"
 },
 {
-"slug": "k-sort-objects",
-"title": "Sort objects",
+"slug": "k-use-a-number-line-to-20",
+"title": "Use a number line to 20",
 "kind": "optional",
 "critical": false,
-"ccss": "K.MD.B.3"
+"short": false,
+"ccss": "K.CC.A.3"
+},
+{
+"slug": "k-estimate-on-a-number-line-to-20",
+"title": "Estimate on a number line to 20",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.CC.A.3"
+},
+{
+"slug": "k-order-numbers-to-20",
+"title": "Order numbers to 20",
+"kind": "core",
+"critical": false,
+"short": false,
+"ccss": "K.CC.C.7, 1.NBT.B.3"
+},
+{
+"slug": "k-count-from-20-to-50",
+"title": "Count from 20 to 50",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.A.1, 1.NBT.A.1"
+},
+{
+"slug": "k-20-30-40-and-50",
+"title": "20, 30, 40 and 50",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.A.1, 1.NBT.B.2"
+},
+{
+"slug": "k-the-number-line-to-50",
+"title": "The number line to 50",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.CC.A.2, 1.NBT.A.1"
+},
+{
+"slug": "k-estimate-on-a-number-line-to-50",
+"title": "Estimate on a number line to 50",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.CC.A.2, 1.NBT.A.1"
+},
+{
+"slug": "k-1-more-1-less",
+"title": "1 more, 1 less",
+"kind": "core",
+"critical": false,
+"short": false,
+"ccss": "K.CC.B.4"
+},
+{
+"slug": "k-count-from-50-to-100",
+"title": "Count from 50 to 100",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.CC.A.1, 1.NBT.A.1"
+},
+{
+"slug": "k-tens-to-100",
+"title": "Tens to 100",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.A.1, 1.NBT.B.2"
+},
+{
+"slug": "k-the-number-line-to-100",
+"title": "The number line to 100",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.CC.A.2, 1.NBT.A.1"
 }
 ]
 },
@@ -22221,13 +22284,39 @@
 "title": "Numbers to 20",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.2"
+},
+{
+"slug": "k-compare-numbers-to-20",
+"title": "Compare numbers to 20",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.CC.C.7, 1.NBT.B.3"
+},
+{
+"slug": "k-groups-of-tens-and-ones",
+"title": "Groups of tens and ones",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.NBT.A.1, 1.NBT.B.2"
+},
+{
+"slug": "k-partition-into-tens-and-ones",
+"title": "Partition into tens and ones",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.NBT.A.1, 1.NBT.B.2"
 },
 {
 "slug": "g1-count-objects-to-100-by-making-10s",
 "title": "Count objects to 100 by making 10s",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.A.1, 1.NBT.B.2"
 },
 {
@@ -22235,6 +22324,7 @@
 "title": "Recognize tens and ones",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.B.2"
 },
 {
@@ -22242,6 +22332,7 @@
 "title": "Use a place value chart",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.2"
 },
 {
@@ -22249,20 +22340,15 @@
 "title": "Partition numbers to 100",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.B.2"
-},
-{
-"slug": "g1-write-numbers-to-100-in-words",
-"title": "Write numbers to 100 in words",
-"kind": "optional",
-"critical": false,
-"ccss": "1.NBT.A.1, 2.NBT.A.3"
 },
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
 "title": "Flexibly partition numbers to 100",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.2, 2.NBT.A.1"
 },
 {
@@ -22270,13 +22356,23 @@
 "title": "Write numbers to 100 in expanded form",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "1.NBT.B.2, 2.NBT.A.3"
+},
+{
+"slug": "g1-write-numbers-to-100-in-words",
+"title": "Write numbers to 100 in words",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.NBT.A.1, 2.NBT.A.3"
 },
 {
 "slug": "g1-10s-on-the-number-line-to-100",
 "title": "10s on the number line to 100",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.A.1, 2.MD.B.6"
 },
 {
@@ -22284,6 +22380,7 @@
 "title": "10s and 1s on the number line to 100",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.A.1, 2.MD.B.6"
 },
 {
@@ -22291,6 +22388,7 @@
 "title": "Estimate numbers on a number line",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.A.1, 2.MD.B.6"
 },
 {
@@ -22298,6 +22396,7 @@
 "title": "Compare objects",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.3"
 },
 {
@@ -22305,34 +22404,31 @@
 "title": "Compare numbers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.B.3"
-},
-{
-"slug": "g1-count-on-to-120",
-"title": "Count on to 120",
-"kind": "core",
-"critical": true,
-"ccss": "1.NBT.A.1"
 },
 {
 "slug": "g1-order-objects-and-numbers",
 "title": "Order objects and numbers",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.3"
-},
-{
-"slug": "g1-count-in-2s-5s-and-10s",
-"title": "Count in 2s, 5s and 10s",
-"kind": "core",
-"critical": false,
-"ccss": "1.NBT.A.1, 2.NBT.A.2"
 },
 {
 "slug": "g1-count-in-3s",
 "title": "Count in 3s",
 "kind": "optional",
 "critical": false,
+"short": false,
+"ccss": "1.NBT.A.1"
+},
+{
+"slug": "g1-count-on-to-120",
+"title": "Count on to 120",
+"kind": "core",
+"critical": true,
+"short": true,
 "ccss": "1.NBT.A.1"
 }
 ]
@@ -22345,6 +22441,7 @@
 "title": "Represent numbers to 100",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.A.1"
 },
 {
@@ -22352,6 +22449,7 @@
 "title": "Partition numbers to 100",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.A.1, 2.NBT.A.3"
 },
 {
@@ -22359,6 +22457,7 @@
 "title": "Hundreds",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.A.1"
 },
 {
@@ -22366,6 +22465,23 @@
 "title": "Represent numbers to 1,000",
 "kind": "core",
 "critical": true,
+"short": true,
+"ccss": "2.NBT.A.1, 2.NBT.A.3"
+},
+{
+"slug": "g2-hundreds-tens-and-ones",
+"title": "Hundreds, tens and ones",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.A.1"
+},
+{
+"slug": "g2-partition-numbers-to-1000",
+"title": "Partition numbers to 1,000",
+"kind": "core",
+"critical": true,
+"short": true,
 "ccss": "2.NBT.A.1, 2.NBT.A.3"
 },
 {
@@ -22373,69 +22489,39 @@
 "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.NBT.A.3"
-},
-{
-"slug": "g2-partition-numbers-to-1000",
-"title": "Partition numbers to 1,000",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.A.1, 2.NBT.A.3"
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
 "title": "Flexible partitioning of numbers to 1,000",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.A.3"
-},
-{
-"slug": "g2-hundreds-tens-and-ones",
-"title": "Hundreds, tens and ones",
-"kind": "core",
-"critical": false,
-"ccss": "2.NBT.A.1"
 },
 {
 "slug": "g2-find-1-10-or-100-more-or-less",
 "title": "Find 1, 10 or 100 more or less",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.NBT.B.8"
 },
 {
-"slug": "g2-compare-numbers-to-1000",
-"title": "Compare numbers to 1,000",
+"slug": "g1-count-in-2s-5s-and-10s",
+"title": "Count in 2s, 5s and 10s",
 "kind": "core",
-"critical": true,
-"ccss": "2.NBT.A.4"
-},
-{
-"slug": "g2-order-numbers-to-1000",
-"title": "Order numbers to 1,000",
-"kind": "optional",
 "critical": false,
-"ccss": ""
-},
-{
-"slug": "g2-count-in-50s",
-"title": "Count in 50s",
-"kind": "optional",
-"critical": false,
-"ccss": "2.NBT.A.2"
-},
-{
-"slug": "g2-number-line-to-100",
-"title": "Number line to 100",
-"kind": "optional",
-"critical": false,
-"ccss": "2.MD.B.6, 2.NBT.A.1"
+"short": true,
+"ccss": "1.NBT.A.1, 2.NBT.A.2"
 },
 {
 "slug": "g2-number-line-to-1000",
 "title": "Number line to 1,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.MD.B.6, 2.NBT.A.1"
 },
 {
@@ -22443,6 +22529,39 @@
 "title": "Estimate on a number line to 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
+"ccss": "2.MD.B.6, 2.NBT.A.1"
+},
+{
+"slug": "g2-compare-numbers-to-1000",
+"title": "Compare numbers to 1,000",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.A.4"
+},
+{
+"slug": "g2-order-numbers-to-1000",
+"title": "Order numbers to 1,000",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "g2-count-in-50s",
+"title": "Count in 50s",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "2.NBT.A.2"
+},
+{
+"slug": "g2-number-line-to-100",
+"title": "Number line to 100",
+"kind": "optional",
+"critical": false,
+"short": false,
 "ccss": "2.MD.B.6, 2.NBT.A.1"
 }
 ]
@@ -22455,6 +22574,7 @@
 "title": "Represent numbers to 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.A.1, 2.NBT.A.3"
 },
 {
@@ -22462,6 +22582,7 @@
 "title": "Partition numbers to 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.A.1, 2.NBT.A.3"
 },
 {
@@ -22469,6 +22590,7 @@
 "title": "Number line to 1,000",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.MD.B.6, 2.NBT.A.1"
 },
 {
@@ -22476,6 +22598,7 @@
 "title": "Round to the nearest 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.1"
 },
 {
@@ -22483,6 +22606,7 @@
 "title": "Round to the nearest 100",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.1"
 },
 {
@@ -22490,6 +22614,7 @@
 "title": "Round to the nearest 10, 100 or 1,000",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.NBT.A.1, 4.NBT.A.3"
 }
 ]
@@ -22498,10 +22623,19 @@
 "grade": "G4",
 "steps": [
 {
+"slug": "g3-thousands",
+"title": "Thousands",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.A.1, 4.NBT.A.2"
+},
+{
 "slug": "g4-numbers-to-10000",
 "title": "Numbers to 10,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22509,6 +22643,7 @@
 "title": "Numbers to 100,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22516,6 +22651,7 @@
 "title": "Numbers to 1,000,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22523,13 +22659,31 @@
 "title": "Read and write numbers to 1,000,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.2"
+},
+{
+"slug": "g4-partition-numbers-to-1000000",
+"title": "Partition numbers to 1,000,000",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NBT.A.2"
+},
+{
+"slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+"title": "Place value: 10 times and one tenth of a digit's value",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NBT.A.1, 5.NBT.A.1"
 },
 {
 "slug": "g4-powers-of-10",
 "title": "Powers of 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.1, 5.NBT.A.2"
 },
 {
@@ -22537,20 +22691,15 @@
 "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.1"
-},
-{
-"slug": "g4-partition-numbers-to-1000000",
-"title": "Partition numbers to 1,000,000",
-"kind": "core",
-"critical": true,
-"ccss": "4.NBT.A.2"
 },
 {
 "slug": "g4-number-line-to-1000000",
 "title": "Number line to 1,000,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22558,6 +22707,7 @@
 "title": "Compare and order numbers to 100,000",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22565,6 +22715,7 @@
 "title": "Compare and order numbers to 1,000,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.2"
 },
 {
@@ -22572,6 +22723,7 @@
 "title": "Round to the nearest 10, 100 or 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.3"
 },
 {
@@ -22579,6 +22731,7 @@
 "title": "Round within 100,000",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.3"
 },
 {
@@ -22586,20 +22739,15 @@
 "title": "Round within 1,000,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.3"
-},
-{
-"slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-"title": "Place value: 10 times and one tenth of a digit's value",
-"kind": "core",
-"critical": true,
-"ccss": "4.NBT.A.1, 5.NBT.A.1"
 },
 {
 "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
 "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 \u00f7 30)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
 }
 ]
@@ -22612,6 +22760,7 @@
 "title": "Numbers to 1,000,000",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.A.1, 4.NBT.A.2"
 },
 {
@@ -22619,6 +22768,7 @@
 "title": "Numbers to 10,000,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.A.1, 4.NBT.A.2"
 },
 {
@@ -22626,6 +22776,7 @@
 "title": "Read and write numbers to 10,000,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.A.1, 4.NBT.A.2"
 },
 {
@@ -22633,6 +22784,7 @@
 "title": "Powers of 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.A.2"
 },
 {
@@ -22640,6 +22792,7 @@
 "title": "Number line to 10,000,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NBT.A.1"
 },
 {
@@ -22647,6 +22800,7 @@
 "title": "Compare and order any integers",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NBT.A.1, 4.NBT.A.2"
 },
 {
@@ -22654,6 +22808,7 @@
 "title": "Round any integer",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.3, 5.NBT.A.1"
 }
 ]
@@ -22668,10 +22823,51 @@
 "grade": "PK",
 "steps": [
 {
+"slug": "pk-composition",
+"title": "Composition",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.3"
+},
+{
+"slug": "pk-composition-of-6-7-and-8",
+"title": "Composition of 6, 7 and 8",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.3"
+},
+{
+"slug": "pk-combine-2-groups",
+"title": "Combine 2 groups",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, K.OA.A.2"
+},
+{
+"slug": "pk-composition-to-10",
+"title": "Composition to 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.3"
+},
+{
+"slug": "pk-bonds-to-10-2-parts",
+"title": "Bonds to 10 (2 parts)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.3, K.OA.A.4"
+},
+{
 "slug": "pk-add-more",
 "title": "Add more",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.1, K.OA.A.2"
 },
 {
@@ -22679,6 +22875,7 @@
 "title": "How many did I add",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": "K.OA.A.1, K.OA.A.2"
 },
 {
@@ -22686,6 +22883,7 @@
 "title": "Take away",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.1, K.OA.A.2"
 },
 {
@@ -22693,6 +22891,7 @@
 "title": "How many did I take away",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": "K.OA.A.1, K.OA.A.2"
 }
 ]
@@ -22705,6 +22904,7 @@
 "title": "Introduce parts and wholes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22712,6 +22912,7 @@
 "title": "Part-whole model",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.3"
 },
 {
@@ -22719,6 +22920,7 @@
 "title": "Write number sentences",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22726,6 +22928,7 @@
 "title": "Fact families - addition facts",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
 },
 {
@@ -22733,6 +22936,7 @@
 "title": "Number bonds within 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.3"
 },
 {
@@ -22740,6 +22944,7 @@
 "title": "Systematic number bonds within 10",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.3"
 },
 {
@@ -22747,6 +22952,7 @@
 "title": "Number bonds to 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.4"
 },
 {
@@ -22754,6 +22960,7 @@
 "title": "Addition - add together",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22761,6 +22968,7 @@
 "title": "Addition - add more",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.2"
 },
 {
@@ -22768,6 +22976,7 @@
 "title": "Addition problems",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.2"
 },
 {
@@ -22775,20 +22984,15 @@
 "title": "Find a part",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.3"
-},
-{
-"slug": "k-fact-families-the-eight-facts",
-"title": "Fact families - the eight facts",
-"kind": "optional",
-"critical": false,
-"ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4"
 },
 {
 "slug": "k-subtraction-find-a-part",
 "title": "Subtraction - find a part",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22796,6 +23000,7 @@
 "title": "Subtraction - take away cross out (How many left )",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22803,6 +23008,7 @@
 "title": "Subtraction - take away (How many left )",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.2"
 },
 {
@@ -22810,6 +23016,7 @@
 "title": "Subtraction on a number line",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.1"
 },
 {
@@ -22817,49 +23024,40 @@
 "title": "Add and subtract within 5 written vertically (column form)",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.OA.A.5"
-},
-{
-"slug": "k-add-or-subtract-1-or-2",
-"title": "Add or subtract 1 or 2",
-"kind": "core",
-"critical": true,
-"ccss": "K.OA.A.5"
-},
-{
-"slug": "k-add-by-counting-on-within-20",
-"title": "Add by counting on within 10",
-"kind": "core",
-"critical": false,
-"ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2"
 },
 {
 "slug": "k-doubles",
 "title": "Doubles",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.1, 1.OA.C.6"
+},
+{
+"slug": "k-add-by-counting-on-within-20",
+"title": "Add by counting on within 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2"
 },
 {
 "slug": "k-subtraction-counting-back",
 "title": "Subtraction - counting back",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.2, K.OA.A.1"
 },
 {
-"slug": "k-subtraction-finding-the-difference",
-"title": "Subtraction - finding the difference",
+"slug": "k-add-or-subtract-1-or-2",
+"title": "Add or subtract 1 or 2",
 "kind": "core",
-"critical": false,
-"ccss": "K.OA.A.1, 1.OA.C.5"
-},
-{
-"slug": "k-missing-number-problems",
-"title": "Missing number problems",
-"kind": "optional",
-"critical": false,
-"ccss": "K.OA.A.1, 1.OA.D.8"
+"critical": true,
+"short": true,
+"ccss": "K.OA.A.5"
 }
 ]
 },
@@ -22871,34 +23069,63 @@
 "title": "Bonds to 10",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "1.OA.C.6, K.OA.A.4"
+},
+{
+"slug": "k-fact-families-the-eight-facts",
+"title": "Fact families - the eight facts",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4"
+},
+{
+"slug": "k-missing-number-problems",
+"title": "Missing number problems",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.D.8"
+},
+{
+"slug": "k-subtraction-finding-the-difference",
+"title": "Subtraction - finding the difference",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.C.5"
+},
+{
+"slug": "k-add-ones-using-number-bonds",
+"title": "Add ones using number bonds",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.C.6"
+},
+{
+"slug": "k-subtract-ones-using-number-bonds",
+"title": "Subtract ones using number bonds",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.C.6"
 },
 {
 "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
 "title": "Fact families - addition and subtraction bonds within 20",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.OA.B.3, 1.OA.B.4, 1.OA.C.6"
-},
-{
-"slug": "g1-related-facts",
-"title": "Related facts",
-"kind": "optional",
-"critical": false,
-"ccss": "1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6"
-},
-{
-"slug": "g1-add-and-subtract-1s",
-"title": "Add and subtract 1s",
-"kind": "optional",
-"critical": false,
-"ccss": "1.OA.C.5, 1.NBT.C.4"
 },
 {
 "slug": "g1-add-by-making-10",
 "title": "Add by making 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.OA.B.3, 1.OA.C.6"
 },
 {
@@ -22906,48 +23133,55 @@
 "title": "Add three 1-digit numbers",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.OA.A.2, 1.OA.B.3"
-},
-{
-"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-"title": "Solve one-step word problems within 20 using bar models",
-"kind": "core",
-"critical": true,
-"ccss": "1.OA.A.1"
 },
 {
 "slug": "g1-subtract-across-10",
 "title": "Subtract across 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.OA.C.6"
 },
 {
-"slug": "g1-compare-number-sentences",
-"title": "Compare number sentences",
-"kind": "optional",
-"critical": false,
-"ccss": "1.OA.D.7"
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"title": "Solve one-step word problems within 20 using bar models",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "1.OA.A.1"
 },
 {
-"slug": "g1-missing-number-problems",
-"title": "Missing number problems",
-"kind": "core",
+"slug": "g1-related-facts",
+"title": "Related facts",
+"kind": "optional",
 "critical": false,
-"ccss": "1.OA.D.8"
+"short": true,
+"ccss": "1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6"
 },
 {
 "slug": "g1-bonds-to-100-tens",
 "title": "Bonds to 100 (tens)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
+},
+{
+"slug": "g1-add-and-subtract-1s",
+"title": "Add and subtract 1s",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.OA.C.5, 1.NBT.C.4"
 },
 {
 "slug": "g1-add-to-the-next-10",
 "title": "Add to the next 10",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.C.4, 1.OA.C.6"
 },
 {
@@ -22955,6 +23189,7 @@
 "title": "Add across a 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.C.4, 1.OA.C.6"
 },
 {
@@ -22962,6 +23197,7 @@
 "title": "10 more, 10 less",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.NBT.C.5"
 },
 {
@@ -22969,6 +23205,7 @@
 "title": "Add and subtract 10s",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.C.4, 1.NBT.C.6"
 },
 {
@@ -22976,6 +23213,7 @@
 "title": "Add two 2-digit numbers (not across a 10)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.C.4, 2.NBT.B.5"
 },
 {
@@ -22983,6 +23221,7 @@
 "title": "Add two 2-digit numbers (across a 10)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.NBT.C.4, 2.NBT.B.5"
 },
 {
@@ -22990,7 +23229,24 @@
 "title": "Mixed addition and subtraction",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "1.NBT.C.4, 1.OA.A.1"
+},
+{
+"slug": "g1-compare-number-sentences",
+"title": "Compare number sentences",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.OA.D.7"
+},
+{
+"slug": "g1-missing-number-problems",
+"title": "Missing number problems",
+"kind": "core",
+"critical": false,
+"short": false,
+"ccss": "1.OA.D.8"
 }
 ]
 },
@@ -23002,13 +23258,23 @@
 "title": "Add and subtract 1s",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-apply-number-bonds-within-10",
+"title": "Apply number bonds within 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7, 2.OA.B.2"
 },
 {
 "slug": "g2-add-and-subtract-10s",
 "title": "Add and subtract 10s",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.5, 2.NBT.B.8"
 },
 {
@@ -23016,6 +23282,7 @@
 "title": "Add and subtract 100s",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.7, 2.NBT.B.8"
 },
 {
@@ -23023,6 +23290,7 @@
 "title": "Spot the pattern",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.5, 2.NBT.B.8"
 },
 {
@@ -23030,6 +23298,7 @@
 "title": "Add 1s across a 10",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.5, 2.NBT.B.7"
 },
 {
@@ -23037,13 +23306,31 @@
 "title": "Add 10s across a 100",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.7"
+},
+{
+"slug": "g1-subtract-from-a-10",
+"title": "Subtract from a 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.OA.C.6, 2.NBT.B.5"
+},
+{
+"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+"title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.OA.C.6, 2.NBT.B.5"
 },
 {
 "slug": "g2-subtract-1s-across-a-10",
 "title": "Subtract 1s across a 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.NBT.B.5, 2.NBT.B.7"
 },
 {
@@ -23051,6 +23338,7 @@
 "title": "Subtract 10s across a 100",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.7"
 },
 {
@@ -23058,69 +23346,15 @@
 "title": "Make connections",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.5, 2.NBT.B.9"
-},
-{
-"slug": "g2-add-two-numbers-no-exchange",
-"title": "Add two numbers (no exchange)",
-"kind": "core",
-"critical": false,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-subtract-two-numbers-no-exchange",
-"title": "Subtract two numbers (no exchange)",
-"kind": "core",
-"critical": false,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-add-two-numbers-across-a-10",
-"title": "Add two numbers (across a 10)",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-add-two-numbers-across-a-100",
-"title": "Add two numbers (across a 100)",
-"kind": "optional",
-"critical": false,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-10",
-"title": "Subtract two numbers (across a 10)",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-100",
-"title": "Subtract two numbers (across a 100)",
-"kind": "optional",
-"critical": false,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-add-2-digit-and-3-digit-numbers",
-"title": "Add 2-digit and 3-digit numbers",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.B.7"
-},
-{
-"slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
-"title": "Subtract a 2-digit number from a 3-digit number",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.B.7"
 },
 {
 "slug": "g2-complements-to-100",
 "title": "Complements to 100",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.5"
 },
 {
@@ -23128,13 +23362,103 @@
 "title": "Estimate answers",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.NBT.B.7, 3.NBT.A.1"
+},
+{
+"slug": "g2-add-two-numbers-no-exchange",
+"title": "Add two numbers (no exchange)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-add-two-numbers-across-a-10",
+"title": "Add two numbers (across a 10)",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-add-up-to-four-two-digit-numbers",
+"title": "Add up to four two-digit numbers",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.B.6"
+},
+{
+"slug": "g2-add-two-numbers-across-a-100",
+"title": "Add two numbers (across a 100)",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+"title": "Subtract two 2-digit numbers (not across a 10)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.NBT.C.6, 2.NBT.B.5"
+},
+{
+"slug": "g2-subtract-two-numbers-no-exchange",
+"title": "Subtract two numbers (no exchange)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+"title": "Subtract two 2-digit numbers (across a 10)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.NBT.C.6, 2.NBT.B.5"
+},
+{
+"slug": "g2-subtract-two-numbers-across-a-10",
+"title": "Subtract two numbers (across a 10)",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-subtract-two-numbers-across-a-100",
+"title": "Subtract two numbers (across a 100)",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-add-2-digit-and-3-digit-numbers",
+"title": "Add 2-digit and 3-digit numbers",
+"kind": "core",
+"critical": true,
+"short": false,
+"ccss": "2.NBT.B.7"
+},
+{
+"slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+"title": "Subtract a 2-digit number from a 3-digit number",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.B.7"
 },
 {
 "slug": "g2-inverse-operations",
 "title": "Inverse operations",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.7, 3.NBT.A.2"
 },
 {
@@ -23142,21 +23466,8 @@
 "title": "Make decisions",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.NBT.B.5, 2.NBT.B.7"
-},
-{
-"slug": "g2-add-up-to-four-two-digit-numbers",
-"title": "Add up to four two-digit numbers",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.B.6"
-},
-{
-"slug": "g2-apply-number-bonds-within-10",
-"title": "Apply number bonds within 10",
-"kind": "core",
-"critical": false,
-"ccss": "2.NBT.B.7, 2.OA.B.2"
 }
 ]
 },
@@ -23168,6 +23479,7 @@
 "title": "Add two 4-digit numbers - one exchange",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.2"
 },
 {
@@ -23175,6 +23487,7 @@
 "title": "Add two 4-digit numbers - more than one exchange",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.2"
 },
 {
@@ -23182,6 +23495,7 @@
 "title": "Subtract two 4-digit numbers - one exchange",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.2"
 },
 {
@@ -23189,6 +23503,7 @@
 "title": "Subtract two 3-digit numbers - more than one exchange",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.2"
 },
 {
@@ -23196,6 +23511,7 @@
 "title": "Solve addition and subtraction word problems within 1,000 using bar models",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.2, 3.OA.D.8"
 }
 ]
@@ -23204,10 +23520,35 @@
 "grade": "G4",
 "steps": [
 {
+"slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+"title": "Add and subtract 1s, 10s, 100s and 1,000s",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NBT.A.2"
+},
+{
+"slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+"title": "Add up to two 4-digit numbers - no exchange",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NBT.A.2, 4.NBT.B.4"
+},
+{
+"slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+"title": "Subtract two 4-digit numbers - no exchange",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NBT.A.2, 4.NBT.B.4"
+},
+{
 "slug": "g4-mental-strategies",
 "title": "Mental strategies",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.B.4, 3.NBT.A.2"
 },
 {
@@ -23215,6 +23556,7 @@
 "title": "Add whole numbers with more than four digits",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.B.4"
 },
 {
@@ -23222,6 +23564,7 @@
 "title": "Subtract whole numbers with more than four digits",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.B.4"
 },
 {
@@ -23229,6 +23572,7 @@
 "title": "Round to check answers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.3, 4.NBT.B.4"
 },
 {
@@ -23236,6 +23580,7 @@
 "title": "Inverse operations (addition and subtraction)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4"
 },
 {
@@ -23243,6 +23588,7 @@
 "title": "Multi-step addition and subtraction problems",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.B.4, 4.OA.A.3"
 },
 {
@@ -23250,6 +23596,7 @@
 "title": "Compare calculations",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -23257,6 +23604,7 @@
 "title": "Find missing numbers",
 "kind": "optional",
 "critical": true,
+"short": false,
 "ccss": "4.OA.A.3"
 }
 ]
@@ -23275,6 +23623,7 @@
 "title": "Explore sharing",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.5"
 },
 {
@@ -23282,6 +23631,7 @@
 "title": "Sharing",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.B.5"
 },
 {
@@ -23289,6 +23639,7 @@
 "title": "Explore grouping",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.CC.B.5"
 },
 {
@@ -23296,6 +23647,7 @@
 "title": "Grouping",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.1"
 },
 {
@@ -23303,6 +23655,7 @@
 "title": "Even and odd sharing",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.OA.A.3"
 },
 {
@@ -23310,6 +23663,7 @@
 "title": "Play with and build doubles",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.1"
 }
 ]
@@ -23322,6 +23676,7 @@
 "title": "Count in 10s",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.CC.A.1, 2.NBT.A.2"
 },
 {
@@ -23329,7 +23684,16 @@
 "title": "Make doubles",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "K.OA.A.1, 1.OA.C.6"
+},
+{
+"slug": "k-make-equal-groups-sharing",
+"title": "Make equal groups - sharing",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
 }
 ]
 },
@@ -23337,10 +23701,35 @@
 "grade": "G1",
 "steps": [
 {
+"slug": "k-count-in-2s",
+"title": "Count in 2s",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "k-recognise-equal-groups",
+"title": "Recognize equal groups",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 3.OA.A.1"
+},
+{
+"slug": "k-make-equal-groups-grouping",
+"title": "Make equal groups - grouping",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
 "slug": "g1-doubling-and-halving",
 "title": "Doubling and halving",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "1.OA.C.6"
 }
 ]
@@ -23349,87 +23738,75 @@
 "grade": "G2",
 "steps": [
 {
+"slug": "k-count-in-5s",
+"title": "Count in 5s",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.A.2"
+},
+{
+"slug": "g1-count-in-2s-5s-and-10s",
+"title": "Count in 2s, 5s and 10s",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.NBT.A.1, 2.NBT.A.2"
+},
+{
+"slug": "g1-make-equal-groups",
+"title": "Make equal groups",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.1"
+},
+{
+"slug": "k-add-equal-groups",
+"title": "Add equal groups",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 3.OA.A.1 (readiness)"
+},
+{
+"slug": "g1-add-equal-groups",
+"title": "Add equal groups",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.A.1"
+},
+{
 "slug": "g2-multiplication-equal-groups",
 "title": "Multiplication - equal groups",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.OA.C.4, 3.OA.A.1"
 },
 {
-"slug": "g2-use-arrays",
-"title": "Use arrays",
-"kind": "core",
-"critical": true,
-"ccss": "2.OA.C.4"
-},
-{
-"slug": "g2-multiples-of-10",
-"title": "Multiples of 10",
+"slug": "k-make-arrays",
+"title": "Make arrays",
 "kind": "core",
 "critical": false,
-"ccss": "2.NBT.A.2, 3.NBT.A.3"
-},
-{
-"slug": "g2-multiples-of-2",
-"title": "Multiples of 2",
-"kind": "core",
-"critical": false,
-"ccss": "2.OA.C.3, 2.OA.C.4"
-},
-{
-"slug": "g2-multiples-of-5-and-10",
-"title": "Multiples of 5 and 10",
-"kind": "core",
-"critical": true,
-"ccss": "2.NBT.A.2, 2.OA.C.4"
-},
-{
-"slug": "g2-multiply-by-3",
-"title": "Multiply by 3",
-"kind": "core",
-"critical": false,
-"ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
-},
-{
-"slug": "g2-the-3-times-table",
-"title": "The 3 times table",
-"kind": "core",
-"critical": false,
-"ccss": "2.OA.C.4, 3.OA.C.7"
-},
-{
-"slug": "g2-multiply-by-4",
-"title": "Multiply by 4",
-"kind": "core",
-"critical": false,
-"ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
-},
-{
-"slug": "g2-the-4-times-table",
-"title": "The 4 times-table",
-"kind": "core",
-"critical": false,
-"ccss": "2.OA.C.4, 3.OA.C.7"
+"short": true,
+"ccss": "K.CC.B.5, 2.OA.C.4"
 },
 {
 "slug": "g2-odd-and-even-numbers",
 "title": "Odd and even numbers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.OA.C.3"
-},
-{
-"slug": "g2-reasoning-about-multiplication",
-"title": "Reasoning about multiplication",
-"kind": "optional",
-"critical": false,
-"ccss": "2.OA.C.4, 3.OA.B.5"
 },
 {
 "slug": "g2-doubling-and-halving",
 "title": "Doubling and halving",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
 }
 ]
@@ -23442,13 +23819,135 @@
 "title": "Multiples of 3",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.OA.C.7, 4.OA.B.4"
+},
+{
+"slug": "g1-introduce-the-multiplication-symbol",
+"title": "Introduce the multiplication symbol",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.1"
+},
+{
+"slug": "g2-use-arrays",
+"title": "Use arrays",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.OA.C.4"
+},
+{
+"slug": "g2-multiples-of-2",
+"title": "Multiples of 2",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.3, 2.OA.C.4"
+},
+{
+"slug": "g2-multiples-of-5-and-10",
+"title": "Multiples of 5 and 10",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.A.2, 2.OA.C.4"
+},
+{
+"slug": "g2-multiples-of-10",
+"title": "Multiples of 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.A.2, 3.NBT.A.3"
+},
+{
+"slug": "g1-make-equal-groups-grouping",
+"title": "Make equal groups \u2013 grouping",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2"
+},
+{
+"slug": "g1-make-equal-groups-sharing",
+"title": "Make equal groups \u2013 sharing",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2"
+},
+{
+"slug": "g2-sharing-and-grouping",
+"title": "Sharing and grouping",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2"
+},
+{
+"slug": "g1-divide-by-5",
+"title": "Divide by 5",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2, 3.OA.C.7"
+},
+{
+"slug": "g1-divide-by-10",
+"title": "Divide by 10",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2, 3.OA.C.7"
+},
+{
+"slug": "g2-multiply-by-3",
+"title": "Multiply by 3",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
+},
+{
+"slug": "g2-the-3-times-table",
+"title": "The 3 times table",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.C.7"
+},
+{
+"slug": "g2-multiply-by-4",
+"title": "Multiply by 4",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
+},
+{
+"slug": "g2-the-4-times-table",
+"title": "The 4 times-table",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.C.7"
+},
+{
+"slug": "g2-reasoning-about-multiplication",
+"title": "Reasoning about multiplication",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.OA.C.4, 3.OA.B.5"
 },
 {
 "slug": "g3-multiply-and-divide-by-6",
 "title": "Multiply and divide by 6",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.B.5, 3.OA.C.7"
 },
 {
@@ -23456,6 +23955,7 @@
 "title": "6 times-table and division facts",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
@@ -23463,6 +23963,7 @@
 "title": "Multiply and divide by 9",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.OA.B.5, 3.OA.C.7"
 },
 {
@@ -23470,6 +23971,7 @@
 "title": "9 times-table and division facts",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
@@ -23477,13 +23979,31 @@
 "title": "The 3, 6 and 9 times-tables",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.OA.C.7, 3.OA.D.9"
+},
+{
+"slug": "g2-multiply-by-8",
+"title": "Multiply by 8",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.1, 3.OA.C.7"
+},
+{
+"slug": "g2-the-8-times-table",
+"title": "The 8 times-table",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.C.7, 3.OA.A.3"
 },
 {
 "slug": "g3-multiply-and-divide-by-7",
 "title": "Multiply and divide by 7",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.OA.B.5, 3.OA.C.7"
 },
 {
@@ -23491,6 +24011,7 @@
 "title": "7 times-table and division facts",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
@@ -23498,6 +24019,7 @@
 "title": "11 times-table and division facts",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
@@ -23505,20 +24027,15 @@
 "title": "12 times-table and division facts",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.OA.B.6, 3.OA.C.7"
-},
-{
-"slug": "g3-one-step-multiplication-and-division-word-problems",
-"title": "One-step multiplication and division word problems",
-"kind": "core",
-"critical": true,
-"ccss": "3.OA.A.3"
 },
 {
 "slug": "g3-multiply-by-1-and-0",
 "title": "Multiply by 1 and 0",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.OA.B.5"
 },
 {
@@ -23526,13 +24043,23 @@
 "title": "Divide a number by 1 and itself",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.OA.B.5, 3.OA.B.6"
+},
+{
+"slug": "g3-one-step-multiplication-and-division-word-problems",
+"title": "One-step multiplication and division word problems",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "3.OA.A.3"
 },
 {
 "slug": "g3-multiply-three-numbers",
 "title": "Multiply three numbers",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.OA.B.5"
 },
 {
@@ -23540,6 +24067,7 @@
 "title": "Factor pairs",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.A.4, 4.OA.B.4"
 },
 {
@@ -23547,6 +24075,7 @@
 "title": "Use factor pairs",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.OA.B.5, 4.OA.B.4"
 },
 {
@@ -23554,35 +24083,32 @@
 "title": "Correspondence problems",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.OA.A.3, 3.OA.D.8"
-},
-{
-"slug": "g3-efficient-multiplication",
-"title": "Efficient multiplication",
-"kind": "optional",
-"critical": false,
-"ccss": "3.OA.B.5"
 },
 {
 "slug": "g3-multiply-by-10",
 "title": "Multiply by 10",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.NBT.A.3"
+},
+{
+"slug": "g2-link-multiplication-and-division",
+"title": "Link multiplication and division",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
 "slug": "g3-related-facts-multiplication-and-division",
 "title": "Related facts - multiplication and division",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.NBT.A.3, 3.OA.B.6"
-},
-{
-"slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
-"title": "Divide a 2-digit number by a 1-digit number (1)",
-"kind": "core",
-"critical": false,
-"ccss": "3.OA.B.5, 4.NBT.B.6"
 }
 ]
 },
@@ -23594,6 +24120,7 @@
 "title": "Multiply by 10, 100 and 1,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.A.1"
 },
 {
@@ -23601,20 +24128,55 @@
 "title": "Divide by 10, 100 and 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.A.1"
+},
+{
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"title": "Multiply a 2-digit number by a 1-digit number",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NBT.A.3, 4.NBT.B.5"
+},
+{
+"slug": "g3-efficient-multiplication",
+"title": "Efficient multiplication",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "3.OA.B.5"
+},
+{
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"title": "Multiply a 3-digit number by a 1-digit number",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.5"
 },
 {
 "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
 "title": "Multiply up to a 4-digit number by a 1-digit number",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.B.5"
+},
+{
+"slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+"title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 \u00f7 30)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
 },
 {
 "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
 "title": "Multiply a 2-digit number by a 2-digit number (area model)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NBT.B.5"
 },
 {
@@ -23622,83 +24184,23 @@
 "title": "Multiply a 2-digit number by a 2-digit number",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NBT.B.5"
 },
 {
-"slug": "g4-divide-with-an-area-model",
-"title": "Divide with an area model",
+"slug": "g2-scaling",
+"title": "Scaling",
 "kind": "core",
 "critical": false,
-"ccss": "4.NBT.B.6"
-},
-{
-"slug": "g4-short-division",
-"title": "Short division",
-"kind": "core",
-"critical": false,
-"ccss": "4.NBT.B.6"
-},
-{
-"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-"title": "Divide a 4-digit number by a 1-digit number",
-"kind": "core",
-"critical": true,
-"ccss": "4.NBT.B.6"
-},
-{
-"slug": "g4-divide-with-remainders",
-"title": "Divide with remainders",
-"kind": "core",
-"critical": false,
-"ccss": "4.NBT.B.6"
-},
-{
-"slug": "g4-efficient-division",
-"title": "Efficient division",
-"kind": "optional",
-"critical": false,
-"ccss": "4.NBT.B.6"
-},
-{
-"slug": "g4-multiples",
-"title": "Multiples",
-"kind": "core",
-"critical": false,
-"ccss": "4.OA.B.4"
-},
-{
-"slug": "g4-common-multiples",
-"title": "Common multiples",
-"kind": "optional",
-"critical": false,
-"ccss": "4.OA.B.4, 6.NS.B.4"
-},
-{
-"slug": "g4-factors",
-"title": "Factors",
-"kind": "core",
-"critical": true,
-"ccss": "4.OA.B.4"
-},
-{
-"slug": "g4-common-factors",
-"title": "Common factors",
-"kind": "optional",
-"critical": false,
-"ccss": "4.OA.B.4, 6.NS.B.4"
-},
-{
-"slug": "g4-prime-numbers",
-"title": "Prime numbers",
-"kind": "core",
-"critical": false,
-"ccss": "4.OA.B.4"
+"short": true,
+"ccss": "3.OA.A.1, 4.OA.A.1"
 },
 {
 "slug": "g4-multiplicative-comparison-times-as-many",
 "title": "Multiplicative comparison: times as many",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.OA.A.1"
 },
 {
@@ -23706,6 +24208,7 @@
 "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.OA.A.2"
 },
 {
@@ -23713,6 +24216,95 @@
 "title": "Multiples of 10, 100 and 1,000",
 "kind": "optional",
 "critical": false,
+"short": false,
+"ccss": "4.OA.B.4"
+},
+{
+"slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+"title": "Divide a 2-digit number by a 1-digit number (1)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.B.5, 4.NBT.B.6"
+},
+{
+"slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+"title": "Divide a 2-digit number by a 1-digit number - with remainders",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.OA.A.2, 4.NBT.B.6"
+},
+{
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"title": "Divide a 3-digit number by a 1-digit number",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-divide-with-an-area-model",
+"title": "Divide with an area model",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-short-division",
+"title": "Short division",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+"title": "Divide a 4-digit number by a 1-digit number",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-divide-with-remainders",
+"title": "Divide with remainders",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-efficient-division",
+"title": "Efficient division",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "4.NBT.B.6"
+},
+{
+"slug": "g4-multiples",
+"title": "Multiples",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.OA.B.4"
+},
+{
+"slug": "g4-factors",
+"title": "Factors",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.OA.B.4"
+},
+{
+"slug": "g4-prime-numbers",
+"title": "Prime numbers",
+"kind": "core",
+"critical": false,
+"short": true,
 "ccss": "4.OA.B.4"
 },
 {
@@ -23720,6 +24312,7 @@
 "title": "Solve problems with multiplication",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.OA.A.3"
 },
 {
@@ -23727,6 +24320,7 @@
 "title": "Solve problems with multiplication and division",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.OA.A.2, 4.OA.A.3"
 }
 ]
@@ -23739,13 +24333,23 @@
 "title": "Add and subtract integers",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4"
+},
+{
+"slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+"title": "Multiply a 3-digit number by a 2-digit number",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.B.5"
 },
 {
 "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
 "title": "Multiply up to a 4-digit number by a 2-digit number",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.B.5"
 },
 {
@@ -23753,6 +24357,7 @@
 "title": "Solve problems with multiplication",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.B.5, 4.OA.A.3"
 },
 {
@@ -23760,6 +24365,7 @@
 "title": "Short division",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.B.6"
 },
 {
@@ -23767,6 +24373,7 @@
 "title": "Division using factors",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "5.NBT.B.6, 3.OA.B.5"
 },
 {
@@ -23774,6 +24381,7 @@
 "title": "Divide by a 2-digit number with an area model",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.B.6"
 },
 {
@@ -23781,6 +24389,7 @@
 "title": "Introduction to long division",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.B.6"
 },
 {
@@ -23788,6 +24397,7 @@
 "title": "Long division with remainders",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NBT.B.6"
 },
 {
@@ -23795,20 +24405,15 @@
 "title": "Solve problems with division",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.B.6, 4.OA.A.3"
-},
-{
-"slug": "g5-reason-from-known-facts",
-"title": "Reason from known facts",
-"kind": "optional",
-"critical": false,
-"ccss": "5.NBT.B.5, 3.OA.B.5"
 },
 {
 "slug": "g5-multiply-by-10-100-and-1000",
 "title": "Multiply by 10, 100 and 1,000",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NBT.A.2"
 },
 {
@@ -23816,6 +24421,7 @@
 "title": "Divide by 10, 100 and 1,000",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NBT.A.2, 5.NBT.B.7"
 },
 {
@@ -23823,6 +24429,7 @@
 "title": "Common factors",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.OA.B.4, 6.NS.B.4"
 },
 {
@@ -23830,6 +24437,7 @@
 "title": "Common multiples",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.OA.B.4, 6.NS.B.4"
 },
 {
@@ -23837,6 +24445,7 @@
 "title": "Mental calculations and estimation",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.OA.A.2, 4.NBT.A.3"
 },
 {
@@ -23844,6 +24453,7 @@
 "title": "Rules of divisibility",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.OA.B.4"
 },
 {
@@ -23851,6 +24461,7 @@
 "title": "Primes to 100",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.OA.B.4"
 },
 {
@@ -23858,7 +24469,80 @@
 "title": "Factors",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.OA.B.4"
+},
+{
+"slug": "g5-reason-from-known-facts",
+"title": "Reason from known facts",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.B.5, 3.OA.B.5"
+},
+{
+"slug": "g4-common-factors",
+"title": "Common factors",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.OA.B.4, 6.NS.B.4"
+},
+{
+"slug": "g4-common-multiples",
+"title": "Common multiples",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.OA.B.4, 6.NS.B.4"
+},
+{
+"slug": "g5-add-or-multiply",
+"title": "Add or multiply?",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "5.NF.B.5, 4.OA.A.2"
+},
+{
+"slug": "g5-use-ratio-language",
+"title": "Use ratio language",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.1"
+},
+{
+"slug": "g5-introduction-to-the-ratio-symbol",
+"title": "Introduction to the ratio symbol",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.1"
+},
+{
+"slug": "g5-ratio-and-fractions",
+"title": "Ratio and fractions",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.1"
+},
+{
+"slug": "g5-ratio-problems",
+"title": "Ratio problems",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.3"
+},
+{
+"slug": "g5-proportion-problems",
+"title": "Proportion problems",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.3"
 }
 ]
 }
@@ -23869,6 +24553,43 @@
 "name": "Fractions, Decimals and Percentages",
 "rungs": [
 {
+"grade": "PK",
+"steps": [
+{
+"slug": "pk-explore-sharing",
+"title": "Explore sharing",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.CC.B.5"
+},
+{
+"slug": "pk-sharing",
+"title": "Sharing",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.CC.B.5"
+},
+{
+"slug": "pk-even-and-odd-sharing",
+"title": "Even and odd sharing",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.3"
+},
+{
+"slug": "pk-decompose-shapes",
+"title": "Decompose shapes",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.G.B.6"
+}
+]
+},
+{
 "grade": "K",
 "steps": [
 {
@@ -23876,7 +24597,16 @@
 "title": "Equal parts",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.3"
+},
+{
+"slug": "k-compose-shapes-from-smaller-shapes",
+"title": "Compose shapes from smaller shapes",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.G.B.6"
 }
 ]
 },
@@ -23888,6 +24618,7 @@
 "title": "Introduction to parts and whole",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
@@ -23895,6 +24626,15 @@
 "title": "Equal and unequal parts",
 "kind": "core",
 "critical": true,
+"short": true,
+"ccss": "1.G.A.3"
+},
+{
+"slug": "k-recognise-a-half-of-an-object-or-a-shape",
+"title": "Recognize a half of an object or a shape",
+"kind": "core",
+"critical": false,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
@@ -23902,13 +24642,15 @@
 "title": "Recognize a half",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
-"slug": "g1-find-a-half",
-"title": "Find a half",
+"slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+"title": "Recognize a quarter of an object or a shape",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
@@ -23916,6 +24658,15 @@
 "title": "Recognize a quarter",
 "kind": "core",
 "critical": true,
+"short": true,
+"ccss": "1.G.A.3"
+},
+{
+"slug": "g1-find-a-half",
+"title": "Find a half",
+"kind": "core",
+"critical": false,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
@@ -23923,6 +24674,7 @@
 "title": "Find a quarter",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.3"
 },
 {
@@ -23930,13 +24682,7 @@
 "title": "Find the whole",
 "kind": "core",
 "critical": false,
-"ccss": "1.G.A.3"
-},
-{
-"slug": "g1-unit-fractions",
-"title": "Unit fractions",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "1.G.A.3"
 },
 {
@@ -23944,6 +24690,7 @@
 "title": "Recognize three quarters",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "1.G.A.3"
 }
 ]
@@ -23956,13 +24703,31 @@
 "title": "Partition a rectangle into rows and columns of squares",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": "2.G.A.2"
+},
+{
+"slug": "g1-recognise-a-third",
+"title": "Recognise a third",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "g1-unit-fractions",
+"title": "Unit fractions",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.G.A.3"
 },
 {
 "slug": "g2-understand-the-whole",
 "title": "Understand the whole",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.G.A.3"
 }
 ]
@@ -23971,45 +24736,43 @@
 "grade": "G3",
 "steps": [
 {
-"slug": "g3-understand-the-whole",
-"title": "Understand the whole",
-"kind": "core",
-"critical": true,
-"ccss": "3.NF.A.1"
-},
-{
-"slug": "g3-understand-improper-fractions",
-"title": "Understand improper fractions",
-"kind": "core",
-"critical": true,
-"ccss": "3.NF.A.1, 3.NF.A.3.C"
-},
-{
-"slug": "g3-equivalent-fractions-on-a-number-line",
-"title": "Equivalent fractions on a number line",
+"slug": "g2-understand-the-denominators-of-unit-fractions",
+"title": "Understand the denominators of unit fractions",
 "kind": "core",
 "critical": false,
-"ccss": "3.NF.A.2, 3.NF.A.3.A"
+"short": true,
+"ccss": "2.G.A.3, 3.NF.A.1"
 },
 {
-"slug": "g3-equivalent-fraction-families",
-"title": "Equivalent fraction families",
+"slug": "g2-compare-and-order-unit-fractions",
+"title": "Compare and order unit fractions",
 "kind": "core",
-"critical": true,
-"ccss": "3.NF.A.3.B, 4.NF.A.1"
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 3.NF.A.3.D"
 },
 {
 "slug": "g3-understand-the-numerators-of-non-unit-fractions",
 "title": "Understand the numerators of non-unit fractions",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.G.A.3, 3.NF.A.1"
+},
+{
+"slug": "g3-understand-the-whole",
+"title": "Understand the whole",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "3.NF.A.1"
 },
 {
 "slug": "g3-compare-and-order-non-unit-fractions",
 "title": "Compare and order non-unit fractions",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.NF.A.1, 3.NF.A.3.D"
 },
 {
@@ -24017,20 +24780,15 @@
 "title": "Fractions on a number line",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.NF.A.2"
-},
-{
-"slug": "g3-tenths-as-fractions",
-"title": "Tenths as fractions",
-"kind": "optional",
-"critical": false,
-"ccss": "3.NF.A.1"
 },
 {
 "slug": "g3-tenths-as-decimals",
 "title": "Tenths as decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
 },
 {
@@ -24038,6 +24796,7 @@
 "title": "Tenths on a place value chart",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 4.NBT.A.1"
 },
 {
@@ -24045,6 +24804,7 @@
 "title": "Tenths on a number line",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.2, 4.NF.C.6"
 },
 {
@@ -24052,6 +24812,7 @@
 "title": "Divide a 1-digit number by 10",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.2"
 },
 {
@@ -24059,20 +24820,15 @@
 "title": "Divide a 2-digit number by 10",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.2"
-},
-{
-"slug": "g3-hundredths-as-fractions",
-"title": "Hundredths as fractions",
-"kind": "optional",
-"critical": false,
-"ccss": "3.NF.A.1, 4.NF.C.5"
 },
 {
 "slug": "g3-hundredths-as-decimals",
 "title": "Hundredths as decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
 },
 {
@@ -24080,6 +24836,7 @@
 "title": "Hundredths on a place value chart",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
 },
 {
@@ -24087,6 +24844,7 @@
 "title": "Divide a 1- or 2-digit number by 100",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.2"
 },
 {
@@ -24094,6 +24852,7 @@
 "title": "Make a whole with tenths",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
 },
 {
@@ -24101,6 +24860,7 @@
 "title": "Make a whole with hundredths",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
 },
 {
@@ -24108,6 +24868,7 @@
 "title": "Partition decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.3.A"
 },
 {
@@ -24115,20 +24876,15 @@
 "title": "Flexibly partition decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.3.A"
-},
-{
-"slug": "g3-compare-decimals",
-"title": "Compare decimals",
-"kind": "optional",
-"critical": false,
-"ccss": "4.NF.C.7"
 },
 {
 "slug": "g3-order-decimals",
 "title": "Order decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.7"
 },
 {
@@ -24136,6 +24892,7 @@
 "title": "Round to the nearest whole number",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -24143,7 +24900,48 @@
 "title": "Halves and quarters as decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NF.A.1, 4.NF.C.6"
+},
+{
+"slug": "g3-count-beyond-1",
+"title": "Count beyond 1",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1"
+},
+{
+"slug": "g3-understand-improper-fractions",
+"title": "Understand improper fractions",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "3.NF.A.1, 3.NF.A.3.C"
+},
+{
+"slug": "g2-equivalent-fractions-as-bar-models",
+"title": "Equivalent fractions as bar models",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.3.B"
+},
+{
+"slug": "g3-equivalent-fractions-on-a-number-line",
+"title": "Equivalent fractions on a number line",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.2, 3.NF.A.3.A"
+},
+{
+"slug": "g3-equivalent-fraction-families",
+"title": "Equivalent fraction families",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "3.NF.A.3.B, 4.NF.A.1"
 }
 ]
 },
@@ -24155,6 +24953,7 @@
 "title": "Find fractions equivalent to a unit fraction",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.A.1"
 },
 {
@@ -24162,6 +24961,7 @@
 "title": "Find fractions equivalent to a non-unit fraction",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NF.A.1"
 },
 {
@@ -24169,13 +24969,39 @@
 "title": "Recognize equivalent fractions",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.NF.A.1"
+},
+{
+"slug": "g4-compare-fractions-less-than-1",
+"title": "Compare fractions less than 1",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NF.A.2"
+},
+{
+"slug": "g3-add-two-or-more-fractions",
+"title": "Add two or more fractions",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.B.3"
+},
+{
+"slug": "g3-subtract-two-fractions",
+"title": "Subtract two fractions",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.B.3"
 },
 {
 "slug": "g4-convert-improper-fractions-to-mixed-numbers",
 "title": "Convert improper fractions to mixed numbers",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24183,13 +25009,15 @@
 "title": "Convert mixed numbers to improper fractions",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NF.B.3"
 },
 {
-"slug": "g4-compare-fractions-less-than-1",
-"title": "Compare fractions less than 1",
-"kind": "core",
-"critical": true,
+"slug": "g4-compare-and-order-fractions-greater-than-1",
+"title": "Compare and order fractions greater than 1",
+"kind": "optional",
+"critical": false,
+"short": true,
 "ccss": "4.NF.A.2"
 },
 {
@@ -24197,6 +25025,7 @@
 "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.B.3.B"
 },
 {
@@ -24204,20 +25033,23 @@
 "title": "Order fractions less than 1",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NF.A.2"
 },
 {
-"slug": "g4-compare-and-order-fractions-greater-than-1",
-"title": "Compare and order fractions greater than 1",
-"kind": "optional",
+"slug": "g3-subtract-from-whole-amounts",
+"title": "Subtract from whole amounts",
+"kind": "core",
 "critical": false,
-"ccss": "4.NF.A.2"
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.B.3"
 },
 {
 "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
 "title": "Add and subtract fractions with the same denominator",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24225,6 +25057,7 @@
 "title": "Add fractions within 1",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24232,6 +25065,7 @@
 "title": "Add fractions with total greater than 1",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24239,6 +25073,7 @@
 "title": "Add to a mixed number",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24246,6 +25081,7 @@
 "title": "Add two mixed numbers",
 "kind": "optional",
 "critical": true,
+"short": false,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24253,20 +25089,7 @@
 "title": "Subtract fractions",
 "kind": "core",
 "critical": false,
-"ccss": "4.NF.B.3"
-},
-{
-"slug": "g4-subtract-from-a-mixed-number",
-"title": "Subtract from a mixed number",
-"kind": "core",
-"critical": true,
-"ccss": "4.NF.B.3"
-},
-{
-"slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
-"title": "Subtract from a mixed number - breaking the whole",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "4.NF.B.3"
 },
 {
@@ -24274,13 +25097,31 @@
 "title": "Subtract two mixed numbers",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.3"
+},
+{
+"slug": "g3-add-fractions-and-mixed-numbers",
+"title": "Add fractions and mixed numbers",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.B.3"
+},
+{
+"slug": "g3-subtract-from-mixed-numbers",
+"title": "Subtract from mixed numbers",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.B.3"
 },
 {
 "slug": "g4-multiply-a-unit-fraction-by-an-integer",
 "title": "Multiply a unit fraction by an integer",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.B.4"
 },
 {
@@ -24288,6 +25129,7 @@
 "title": "Multiply a non-unit fraction by an integer",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NF.B.4"
 },
 {
@@ -24295,13 +25137,23 @@
 "title": "Multiply a mixed number by an integer",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.4"
+},
+{
+"slug": "g2-unit-fractions-of-a-set-of-objects",
+"title": "Unit fractions of a set of objects",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 3.OA.A.2"
 },
 {
 "slug": "g4-calculate-a-fraction-of-a-quantity",
 "title": "Calculate a fraction of a quantity",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.B.4"
 },
 {
@@ -24309,6 +25161,7 @@
 "title": "Fraction of an amount",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.4"
 },
 {
@@ -24316,6 +25169,7 @@
 "title": "Find the whole",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.4"
 },
 {
@@ -24323,41 +25177,71 @@
 "title": "Use fractions as operators",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.B.4"
 },
 {
-"slug": "g4-decimals-up-to-2-decimal-places",
-"title": "Decimals up to 2 decimal places",
-"kind": "core",
-"critical": true,
-"ccss": "4.NF.C.6"
+"slug": "g3-tenths-as-fractions",
+"title": "Tenths as fractions",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1"
 },
 {
 "slug": "g4-equivalent-fractions-and-decimals-tenths",
 "title": "Equivalent fractions and decimals (tenths)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.C.6"
 },
 {
-"slug": "g4-equivalent-fractions-and-decimals-hundredths",
-"title": "Equivalent fractions and decimals (hundredths)",
-"kind": "core",
-"critical": true,
-"ccss": "4.NF.C.6"
+"slug": "g3-hundredths-as-fractions",
+"title": "Hundredths as fractions",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "3.NF.A.1, 4.NF.C.5"
 },
 {
 "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
 "title": "Add tenths and hundredths (rename tenths as hundredths)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.NF.C.5"
+},
+{
+"slug": "g4-equivalent-fractions-and-decimals-hundredths",
+"title": "Equivalent fractions and decimals (hundredths)",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NF.C.6"
+},
+{
+"slug": "g4-decimals-up-to-2-decimal-places",
+"title": "Decimals up to 2 decimal places",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NF.C.6"
+},
+{
+"slug": "g3-compare-decimals",
+"title": "Compare decimals",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NF.C.7"
 },
 {
 "slug": "g4-equivalent-fractions-and-decimals",
 "title": "Equivalent fractions and decimals",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.C.6"
 },
 {
@@ -24365,48 +25249,23 @@
 "title": "Thousandths as fractions",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 5.NBT.A.3"
-},
-{
-"slug": "g4-thousandths-as-decimals",
-"title": "Thousandths as decimals",
-"kind": "optional",
-"critical": false,
-"ccss": "4.NBT.A.1, 5.NBT.A.3"
 },
 {
 "slug": "g4-thousandths-on-a-place-value-chart",
 "title": "Thousandths on a place value chart",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.A.1, 5.NBT.A.3"
-},
-{
-"slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
-"title": "Order and compare decimals (same number of decimal places)",
-"kind": "optional",
-"critical": true,
-"ccss": "4.NF.C.7, 5.NBT.A.3"
-},
-{
-"slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
-"title": "Order and compare any decimals with up to 3 decimal places",
-"kind": "optional",
-"critical": false,
-"ccss": "4.NF.C.7, 5.NBT.A.3"
 },
 {
 "slug": "g4-round-to-the-nearest-whole-number",
 "title": "Round to the nearest whole number",
 "kind": "optional",
 "critical": false,
-"ccss": "5.NBT.A.4"
-},
-{
-"slug": "g4-round-to-1-decimal-place",
-"title": "Round to 1 decimal place",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "5.NBT.A.4"
 },
 {
@@ -24414,6 +25273,7 @@
 "title": "Understand percentages",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 6.RP.A.3"
 },
 {
@@ -24421,6 +25281,7 @@
 "title": "Percentages as fractions",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 6.RP.A.3"
 },
 {
@@ -24428,6 +25289,7 @@
 "title": "Percentages as decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.6, 6.RP.A.3"
 },
 {
@@ -24435,6 +25297,7 @@
 "title": "Equivalent fractions, decimals and percentages",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3"
 },
 {
@@ -24442,6 +25305,7 @@
 "title": "Use known facts to add and subtract decimals within 1",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4, 5.NBT.B.7"
 },
 {
@@ -24449,6 +25313,7 @@
 "title": "Complements to 1",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.B.7"
 },
 {
@@ -24456,20 +25321,7 @@
 "title": "Add and subtract decimals across 1",
 "kind": "optional",
 "critical": false,
-"ccss": "4.NBT.B.4, 5.NBT.B.7"
-},
-{
-"slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
-"title": "Add decimals with the same number of decimal places",
-"kind": "optional",
-"critical": false,
-"ccss": "4.NBT.B.4, 5.NBT.B.7"
-},
-{
-"slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
-"title": "Subtract decimals with the same number of decimal places",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "4.NBT.B.4, 5.NBT.B.7"
 },
 {
@@ -24477,6 +25329,7 @@
 "title": "Add decimals with different numbers of decimal places",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4, 5.NBT.B.7"
 },
 {
@@ -24484,6 +25337,7 @@
 "title": "Subtract decimals with different numbers of decimal places",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4, 5.NBT.B.7"
 },
 {
@@ -24491,6 +25345,7 @@
 "title": "Efficient strategies for adding and subtracting decimals",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NBT.B.4, 5.NBT.B.7"
 },
 {
@@ -24498,6 +25353,7 @@
 "title": "Decimal sequences",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -24505,6 +25361,7 @@
 "title": "Multiply and divide decimals - missing values",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.A.2"
 }
 ]
@@ -24513,94 +25370,11 @@
 "grade": "G5",
 "steps": [
 {
-"slug": "g5-place-value-within-1",
-"title": "Place value within 1",
-"kind": "core",
-"critical": false,
-"ccss": "5.NBT.A.1, 5.NBT.A.3"
-},
-{
-"slug": "g5-place-value-integers-and-decimals",
-"title": "Place value - integers and decimals",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.A.1, 5.NBT.A.3"
-},
-{
-"slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
-"title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-"kind": "core",
-"critical": false,
-"ccss": "5.NBT.A.1"
-},
-{
-"slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
-"title": "Read and write decimals to thousandths in word form and expanded form",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.A.3.A"
-},
-{
-"slug": "g5-round-decimals",
-"title": "Round decimals",
-"kind": "optional",
-"critical": true,
-"ccss": "5.NBT.A.4"
-},
-{
-"slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
-"title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.A.2"
-},
-{
-"slug": "g5-add-and-subtract-decimals",
-"title": "Add and subtract decimals",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.B.7"
-},
-{
-"slug": "g5-divide-by-a-decimal",
-"title": "Divide by a decimal",
-"kind": "core",
-"critical": false,
-"ccss": "5.NBT.B.7"
-},
-{
-"slug": "g5-multiply-decimals-by-decimals",
-"title": "Multiply decimals by decimals",
-"kind": "core",
-"critical": false,
-"ccss": "5.NBT.B.7"
-},
-{
-"slug": "g5-multiply-decimals-by-integers",
-"title": "Multiply decimals by integers",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.B.7"
-},
-{
-"slug": "g5-divide-decimals-by-integers",
-"title": "Divide decimals by integers",
-"kind": "core",
-"critical": true,
-"ccss": "5.NBT.B.7"
-},
-{
-"slug": "g5-multiply-and-divide-decimals-in-context",
-"title": "Multiply and divide decimals in context",
-"kind": "optional",
-"critical": false,
-"ccss": "5.NBT.B.7"
-},
-{
 "slug": "g5-equivalent-fractions-and-simplifying",
 "title": "Equivalent fractions and simplifying",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.A.1"
 },
 {
@@ -24608,6 +25382,7 @@
 "title": "Equivalent fractions on a number line",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.NF.A.1"
 },
 {
@@ -24615,6 +25390,7 @@
 "title": "Compare and order (denominator)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.NF.A.2"
 },
 {
@@ -24622,6 +25398,7 @@
 "title": "Compare and order (numerator)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.A.2"
 },
 {
@@ -24629,6 +25406,7 @@
 "title": "Add and subtract simple fractions",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NF.A.1"
 },
 {
@@ -24636,6 +25414,7 @@
 "title": "Add and subtract any two fractions",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NF.A.1"
 },
 {
@@ -24643,83 +25422,47 @@
 "title": "Add mixed numbers",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NF.A.1"
+},
+{
+"slug": "g4-subtract-from-a-mixed-number",
+"title": "Subtract from a mixed number",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.NF.B.3"
+},
+{
+"slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+"title": "Subtract from a mixed number - breaking the whole",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NF.B.3"
 },
 {
 "slug": "g5-subtract-mixed-numbers",
 "title": "Subtract mixed numbers",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NF.A.1"
-},
-{
-"slug": "g5-multiplication-as-scaling",
-"title": "Multiplication as scaling",
-"kind": "core",
-"critical": false,
-"ccss": "5.NF.B.5, 5.NF.B.5.A, 5.NF.B.5.B"
-},
-{
-"slug": "g5-multi-step-problems",
-"title": "Multi-step problems",
-"kind": "optional",
-"critical": false,
-"ccss": "5.NF.A.2"
 },
 {
 "slug": "g5-multiply-fractions-by-integers",
 "title": "Multiply fractions by integers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NF.B.4"
-},
-{
-"slug": "g5-multiply-fractions-by-fractions",
-"title": "Multiply fractions by fractions",
-"kind": "core",
-"critical": true,
-"ccss": "5.NF.B.4"
-},
-{
-"slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
-"title": "Find the area of a rectangle with fractional side lengths",
-"kind": "core",
-"critical": false,
-"ccss": "5.NF.B.4.B"
-},
-{
-"slug": "g5-divide-a-fraction-by-an-integer",
-"title": "Divide a fraction by an integer",
-"kind": "core",
-"critical": true,
-"ccss": "5.NF.B.7"
-},
-{
-"slug": "g5-divide-any-fraction-by-an-integer",
-"title": "Divide any fraction by an integer",
-"kind": "optional",
-"critical": false,
-"ccss": "5.NF.B.7"
-},
-{
-"slug": "g5-mixed-questions-with-fractions",
-"title": "Mixed questions with fractions",
-"kind": "optional",
-"critical": false,
-"ccss": "5.NF.B.6"
-},
-{
-"slug": "g5-divide-a-whole-number-by-a-unit-fraction",
-"title": "Divide a whole number by a unit fraction",
-"kind": "core",
-"critical": true,
-"ccss": "5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C"
 },
 {
 "slug": "g5-fraction-of-an-amount",
 "title": "Fraction of an amount",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NF.B.4"
 },
 {
@@ -24727,13 +25470,239 @@
 "title": "Fraction of an amount - find the whole",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "5.NF.B.4"
+},
+{
+"slug": "g5-multiply-fractions-by-fractions",
+"title": "Multiply fractions by fractions",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NF.B.4"
+},
+{
+"slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+"title": "Find the area of a rectangle with fractional side lengths",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NF.B.4.B"
+},
+{
+"slug": "g5-multiplication-as-scaling",
+"title": "Multiplication as scaling",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NF.B.5, 5.NF.B.5.A, 5.NF.B.5.B"
+},
+{
+"slug": "g5-multi-step-problems",
+"title": "Multi-step problems",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "5.NF.A.2"
+},
+{
+"slug": "g5-divide-a-fraction-by-an-integer",
+"title": "Divide a fraction by an integer",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NF.B.7"
+},
+{
+"slug": "g5-divide-any-fraction-by-an-integer",
+"title": "Divide any fraction by an integer",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "5.NF.B.7"
+},
+{
+"slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+"title": "Divide a whole number by a unit fraction",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C"
+},
+{
+"slug": "g5-mixed-questions-with-fractions",
+"title": "Mixed questions with fractions",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "5.NF.B.6"
+},
+{
+"slug": "g4-thousandths-as-decimals",
+"title": "Thousandths as decimals",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.A.1, 5.NBT.A.3"
+},
+{
+"slug": "g5-place-value-within-1",
+"title": "Place value within 1",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.A.1, 5.NBT.A.3"
+},
+{
+"slug": "g5-place-value-integers-and-decimals",
+"title": "Place value - integers and decimals",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.A.1, 5.NBT.A.3"
+},
+{
+"slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+"title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.A.1"
+},
+{
+"slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+"title": "Read and write decimals to thousandths in word form and expanded form",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.A.3.A"
+},
+{
+"slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+"title": "Order and compare decimals (same number of decimal places)",
+"kind": "optional",
+"critical": true,
+"short": true,
+"ccss": "4.NF.C.7, 5.NBT.A.3"
+},
+{
+"slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"title": "Order and compare any decimals with up to 3 decimal places",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NF.C.7, 5.NBT.A.3"
+},
+{
+"slug": "g4-round-to-1-decimal-place",
+"title": "Round to 1 decimal place",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.A.4"
+},
+{
+"slug": "g5-round-decimals",
+"title": "Round decimals",
+"kind": "optional",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.A.4"
+},
+{
+"slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"title": "Add decimals with the same number of decimal places",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.4, 5.NBT.B.7"
+},
+{
+"slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"title": "Subtract decimals with the same number of decimal places",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.4, 5.NBT.B.7"
+},
+{
+"slug": "g5-add-and-subtract-decimals",
+"title": "Add and subtract decimals",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.B.7"
+},
+{
+"slug": "g5-multiply-by-10-100-and-1000",
+"title": "Multiply by 10, 100 and 1,000",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.A.2"
+},
+{
+"slug": "g5-divide-by-10-100-and-1000",
+"title": "Divide by 10, 100 and 1,000",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.A.2, 5.NBT.B.7"
+},
+{
+"slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+"title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.A.2"
+},
+{
+"slug": "g5-multiply-decimals-by-integers",
+"title": "Multiply decimals by integers",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.B.7"
+},
+{
+"slug": "g5-multiply-decimals-by-decimals",
+"title": "Multiply decimals by decimals",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.B.7"
+},
+{
+"slug": "g5-divide-decimals-by-integers",
+"title": "Divide decimals by integers",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.NBT.B.7"
+},
+{
+"slug": "g5-multiply-and-divide-decimals-in-context",
+"title": "Multiply and divide decimals in context",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "5.NBT.B.7"
+},
+{
+"slug": "g5-divide-by-a-decimal",
+"title": "Divide by a decimal",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.NBT.B.7"
 },
 {
 "slug": "g5-decimal-and-fraction-equivalents",
 "title": "Decimal and fraction equivalents",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.NF.B.3, 4.NF.C.6"
 },
 {
@@ -24741,6 +25710,7 @@
 "title": "Fractions as division",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.NF.B.3"
 },
 {
@@ -24748,6 +25718,7 @@
 "title": "Understand percentages",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "6.RP.A.3"
 },
 {
@@ -24755,6 +25726,7 @@
 "title": "Fractions to percentages",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "6.RP.A.3"
 },
 {
@@ -24762,6 +25734,7 @@
 "title": "Equivalent fractions, decimals and percentages",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.NF.C.6, 6.RP.A.3"
 },
 {
@@ -24769,6 +25742,7 @@
 "title": "Order fractions, decimals and percentages",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.NF.A.2, 6.RP.A.3"
 },
 {
@@ -24776,13 +25750,23 @@
 "title": "Percentage of an amount \u2013 one step",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "6.RP.A.3"
+},
+{
+"slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+"title": "Find a percent of a number with a percent bar",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.RP.A.3c"
 },
 {
 "slug": "g5-percentage-of-an-amount-multi-step",
 "title": "Percentage of an amount \u2013 multi-step",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "6.RP.A.3"
 },
 {
@@ -24790,6 +25774,7 @@
 "title": "Percentages - missing values",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "6.RP.A.3"
 }
 ]
@@ -24808,6 +25793,7 @@
 "title": "Compare size",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24815,6 +25801,7 @@
 "title": "Compare mass",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24822,55 +25809,15 @@
 "title": "Compare capacity",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.2"
-},
-{
-"slug": "pk-compare-mass-spring",
-"title": "Compare mass",
-"kind": "core",
-"critical": true,
-"ccss": "K.MD.A.2"
-},
-{
-"slug": "pk-compare-capacity-spring",
-"title": "Compare capacity",
-"kind": "optional",
-"critical": false,
-"ccss": "K.MD.A.2"
-},
-{
-"slug": "pk-my-day-and-night",
-"title": "My day and night",
-"kind": "core",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-find-a-balance",
-"title": "Find a balance",
-"kind": "optional",
-"critical": false,
-"ccss": "K.MD.A.2"
-},
-{
-"slug": "pk-explore-capacity",
-"title": "Explore capacity",
-"kind": "core",
-"critical": true,
-"ccss": "K.MD.A.1"
-},
-{
-"slug": "pk-explore-length",
-"title": "Explore length",
-"kind": "optional",
-"critical": false,
-"ccss": "K.MD.A.1"
 },
 {
 "slug": "pk-compare-length",
 "title": "Compare length",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24878,6 +25825,7 @@
 "title": "Compare height",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24885,13 +25833,63 @@
 "title": "Explore height",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.1"
+},
+{
+"slug": "pk-compare-mass-spring",
+"title": "Compare mass",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.MD.A.2"
+},
+{
+"slug": "pk-find-a-balance",
+"title": "Find a balance",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.2"
+},
+{
+"slug": "pk-explore-capacity",
+"title": "Explore capacity",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.MD.A.1"
+},
+{
+"slug": "pk-explore-length",
+"title": "Explore length",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.MD.A.1"
+},
+{
+"slug": "pk-compare-capacity-spring",
+"title": "Compare capacity",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.2"
+},
+{
+"slug": "pk-my-day-and-night",
+"title": "My day and night",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
 },
 {
 "slug": "pk-talk-about-time",
 "title": "Talk about time",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": ""
 },
 {
@@ -24899,6 +25897,7 @@
 "title": "Order and sequence time",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": ""
 }
 ]
@@ -24911,6 +25910,7 @@
 "title": "Sort into categories, count each group and find the total",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.B.3, K.CC.B.5"
 },
 {
@@ -24918,6 +25918,7 @@
 "title": "Compare lengths and heights",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.A.1, K.MD.A.2"
 },
 {
@@ -24925,6 +25926,7 @@
 "title": "Heavier and lighter",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.MD.A.1, K.MD.A.2"
 },
 {
@@ -24932,6 +25934,7 @@
 "title": "Measure mass",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.MD.A.1, K.MD.A.2"
 },
 {
@@ -24939,6 +25942,7 @@
 "title": "Compare mass",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24946,6 +25950,7 @@
 "title": "Full and empty",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.MD.A.1"
 },
 {
@@ -24953,6 +25958,7 @@
 "title": "Compare volume",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24960,6 +25966,7 @@
 "title": "Measure capacity",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.MD.A.1, K.MD.A.2"
 },
 {
@@ -24967,6 +25974,7 @@
 "title": "Compare capacity",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.MD.A.2"
 },
 {
@@ -24974,6 +25982,7 @@
 "title": "Before and after",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": ""
 },
 {
@@ -24981,6 +25990,7 @@
 "title": "Days of the week",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": ""
 },
 {
@@ -24988,6 +25998,7 @@
 "title": "Months of the year",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.CC.A.1"
 }
 ]
@@ -24996,24 +26007,27 @@
 "grade": "G1",
 "steps": [
 {
+"slug": "k-measure-length-using-objects",
+"title": "Measure length using objects",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.1, 1.MD.A.2"
+},
+{
 "slug": "g1-measure-in-centimetres",
 "title": "Measure length with cubes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.A.2, 1.MD.A.1"
-},
-{
-"slug": "g1-compare-lengths-and-heights",
-"title": "Compare lengths and heights",
-"kind": "core",
-"critical": false,
-"ccss": "1.MD.A.1, 2.MD.A.4"
 },
 {
 "slug": "g1-order-lengths-and-heights",
 "title": "Order lengths and heights",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.A.1"
 },
 {
@@ -25021,6 +26035,7 @@
 "title": "Compare mass",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.2"
 },
 {
@@ -25028,13 +26043,23 @@
 "title": "Compare volume and capacity",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.MD.A.2, 1.MD.A.1"
+},
+{
+"slug": "k-tell-the-time-to-the-hour",
+"title": "Tell the time to the hour",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.MD.B.3"
 },
 {
 "slug": "g1-o-clock-and-half-past",
 "title": "O'clock and half past",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.B.3"
 },
 {
@@ -25042,13 +26067,7 @@
 "title": "Hours in a day",
 "kind": "optional",
 "critical": false,
-"ccss": "4.MD.A.1"
-},
-{
-"slug": "g1-minutes-in-an-hour",
-"title": "Minutes in an hour",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "4.MD.A.1"
 },
 {
@@ -25056,6 +26075,7 @@
 "title": "Temperature",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 }
 ]
@@ -25064,17 +26084,19 @@
 "grade": "G2",
 "steps": [
 {
-"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
-"title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+"slug": "k-measure-length-in-centimetres",
+"title": "Measure length in centimeters",
 "kind": "core",
-"critical": true,
-"ccss": "2.MD.B.6, 2.NBT.B.5"
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.1, 2.MD.A.1"
 },
 {
 "slug": "g2-measure-in-metres-and-centimetres",
 "title": "Measure in meters and centimeters",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
 },
 {
@@ -25082,6 +26104,7 @@
 "title": "Measure in millimeters",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.MD.A.1"
 },
 {
@@ -25089,6 +26112,7 @@
 "title": "Measure in centimeters and millimeters",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
 },
 {
@@ -25096,6 +26120,23 @@
 "title": "Meters, centimeters and millimeters",
 "kind": "optional",
 "critical": false,
+"short": false,
+"ccss": "2.MD.A.1, 4.MD.A.1"
+},
+{
+"slug": "g1-compare-lengths-and-heights",
+"title": "Compare lengths and heights",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.MD.A.1, 2.MD.A.4"
+},
+{
+"slug": "g2-equivalent-lengths-metres-and-centimetres",
+"title": "Equivalent lengths (metres and centimetres)",
+"kind": "core",
+"critical": false,
+"short": true,
 "ccss": "2.MD.A.1, 4.MD.A.1"
 },
 {
@@ -25103,13 +26144,23 @@
 "title": "Compare lengths",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.A.4"
+},
+{
+"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+"title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.MD.B.6, 2.NBT.B.5"
 },
 {
 "slug": "g2-add-lengths",
 "title": "Add lengths",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.B.5"
 },
 {
@@ -25117,48 +26168,15 @@
 "title": "Subtract lengths",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.B.5"
-},
-{
-"slug": "g2-compare-units-inches-feet-yards-and-centimetres",
-"title": "Compare units: inches, feet, yards and centimeters",
-"kind": "core",
-"critical": false,
-"ccss": "2.MD.A.2, 2.MD.A.3"
-},
-{
-"slug": "g2-measure-and-estimate-in-inches-and-feet",
-"title": "Measure and estimate in inches and feet",
-"kind": "core",
-"critical": false,
-"ccss": "2.MD.A.3"
-},
-{
-"slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
-"title": "Measure lengths of a set of objects to the nearest whole unit",
-"kind": "core",
-"critical": false,
-"ccss": "2.MD.D.9"
-},
-{
-"slug": "g2-record-the-measurement-data-in-a-table",
-"title": "Record the measurement data in a table",
-"kind": "core",
-"critical": false,
-"ccss": "2.MD.D.9"
-},
-{
-"slug": "g2-show-measurement-data-on-a-line-plot",
-"title": "Show measurement data on a line plot",
-"kind": "core",
-"critical": true,
-"ccss": "2.MD.D.9"
 },
 {
 "slug": "g2-solve-longer-by-problems-using-bar-models",
 "title": "Solve 'longer by' problems using bar models",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.MD.B.5"
 },
 {
@@ -25166,13 +26184,79 @@
 "title": "Solve 'shorter by' problems using bar models",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "2.MD.B.5"
+},
+{
+"slug": "g2-measure-and-estimate-in-inches-and-feet",
+"title": "Measure and estimate in inches and feet",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.A.3"
+},
+{
+"slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+"title": "Measure lengths of a set of objects to the nearest whole unit",
+"kind": "core",
+"critical": false,
+"short": false,
+"ccss": "2.MD.D.9"
+},
+{
+"slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+"title": "Compare units: inches, feet, yards and centimeters",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.A.2, 2.MD.A.3"
+},
+{
+"slug": "g2-record-the-measurement-data-in-a-table",
+"title": "Record the measurement data in a table",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.D.9"
+},
+{
+"slug": "g2-show-measurement-data-on-a-line-plot",
+"title": "Show measurement data on a line plot",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.MD.D.9"
+},
+{
+"slug": "k-recognise-coins",
+"title": "Recognize coins (dirhams)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "k-count-in-coins",
+"title": "Count in coins (dirhams)",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "g1-count-money-pence-us-dollars-cents",
+"title": "Count money - dirhams",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.8"
 },
 {
 "slug": "g2-pounds-and-pence-us-dollars-cents",
 "title": "Riyals and dirhams",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.C.8"
 },
 {
@@ -25180,6 +26264,7 @@
 "title": "Convert riyals and dirhams",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.C.8"
 },
 {
@@ -25187,6 +26272,7 @@
 "title": "Add money (riyals and dirhams)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.MD.C.8"
 },
 {
@@ -25194,6 +26280,7 @@
 "title": "Subtract money (riyals and dirhams)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.C.8"
 },
 {
@@ -25201,13 +26288,39 @@
 "title": "Find change (riyals and dirhams)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.OA.A.1, 2.MD.C.8"
+},
+{
+"slug": "g1-quarter-past-and-quarter-to",
+"title": "Quarter past and quarter to",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.7"
+},
+{
+"slug": "g1-minutes-in-an-hour",
+"title": "Minutes in an hour",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.MD.A.1"
+},
+{
+"slug": "g1-tell-time-past-the-hour",
+"title": "Tell time past the hour",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.7"
 },
 {
 "slug": "g2-tell-the-time-to-5-minutes",
 "title": "Tell the time to 5 minutes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25215,6 +26328,7 @@
 "title": "Read time on a digital clock",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25222,6 +26336,7 @@
 "title": "Use am and pm",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25229,6 +26344,7 @@
 "title": "Years, months and days",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25236,6 +26352,7 @@
 "title": "Days and hours",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25243,6 +26360,7 @@
 "title": "Minutes and seconds",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.7"
 },
 {
@@ -25250,6 +26368,7 @@
 "title": "Units of time",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.7"
 }
 ]
@@ -25262,6 +26381,7 @@
 "title": "Partition shapes into equal areas",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.G.A.2"
 },
 {
@@ -25269,6 +26389,7 @@
 "title": "What is area?",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.C.5"
 },
 {
@@ -25276,6 +26397,7 @@
 "title": "Count squares",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.MD.C.6, 2.G.A.2"
 },
 {
@@ -25283,6 +26405,7 @@
 "title": "Make shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.C.5, 3.MD.C.6"
 },
 {
@@ -25290,6 +26413,7 @@
 "title": "Compare areas",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.MD.C.6"
 },
 {
@@ -25297,6 +26421,7 @@
 "title": "Area as multiplication",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B"
 },
 {
@@ -25304,13 +26429,23 @@
 "title": "Distributive and additive area",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
+},
+{
+"slug": "g2-what-is-perimeter",
+"title": "What is perimeter?",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.A.1, 3.MD.D.8"
 },
 {
 "slug": "g3-perimeter-on-a-grid",
 "title": "Perimeter on a grid",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25318,6 +26453,7 @@
 "title": "Perimeter of a rectangle",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25325,6 +26461,7 @@
 "title": "Perimeter of rectilinear shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25332,6 +26469,7 @@
 "title": "Find missing lengths in rectilinear shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25339,6 +26477,7 @@
 "title": "Calculate the perimeter of rectilinear shapes",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25346,13 +26485,55 @@
 "title": "Perimeter of regular polygons",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.MD.D.8"
+},
+{
+"slug": "g1-measure-in-grams",
+"title": "Measure in grams",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+},
+{
+"slug": "g1-measure-in-millilitres",
+"title": "Measure in millilitres",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
+},
+{
+"slug": "g2-use-scales",
+"title": "Use scales",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.B.6"
+},
+{
+"slug": "g2-measure-mass-in-kilograms-and-grams",
+"title": "Measure mass in kilograms and grams",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.B.6, 3.MD.A.2"
+},
+{
+"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+"title": "Measure capacity and volume in litres and millilitres",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.B.6, 3.MD.A.2"
 },
 {
 "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
 "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.A.2"
 },
 {
@@ -25360,6 +26541,7 @@
 "title": "Perimeter of polygons",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25367,48 +26549,31 @@
 "title": "Compare amounts of money",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.8"
 },
 {
-"slug": "g3-years-months-weeks-and-days",
-"title": "Years, months, weeks and days",
+"slug": "g2-add-and-subtract-mass",
+"title": "Add and subtract mass",
 "kind": "core",
 "critical": false,
-"ccss": "3.MD.A.1"
+"short": true,
+"ccss": "3.MD.A.2"
 },
 {
-"slug": "g3-hours-minutes-and-seconds",
-"title": "Hours, minutes and seconds",
+"slug": "g2-add-and-subtract-capacity-and-volume",
+"title": "Add and subtract capacity and volume",
 "kind": "core",
 "critical": false,
-"ccss": "3.MD.A.1"
-},
-{
-"slug": "g3-convert-between-analogue-and-digital-times",
-"title": "Convert between analogue and digital times",
-"kind": "core",
-"critical": true,
-"ccss": "3.MD.A.1"
-},
-{
-"slug": "g3-convert-to-the-24-hour-clock",
-"title": "Convert to the 24 hour clock",
-"kind": "optional",
-"critical": false,
-"ccss": "3.MD.A.1"
-},
-{
-"slug": "g3-convert-from-the-24-hour-clock",
-"title": "Convert from the 24 hour clock",
-"kind": "optional",
-"critical": false,
-"ccss": "3.MD.A.1"
+"short": true,
+"ccss": "3.MD.A.2"
 },
 {
 "slug": "g3-measure-to-the-half-and-quarter-inch",
 "title": "Measure to the half and quarter inch",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.4"
 },
 {
@@ -25416,49 +26581,88 @@
 "title": "Build a line plot from inch measurements",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.4"
 },
 {
 "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
-"title": "Pounds, tens, ones and pence (US: dollars & cents)",
+"title": "Riyals, tens, ones and dirhams",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.8"
 },
 {
-"slug": "g3-write-money-using-decimals",
-"title": "Write money using decimals",
-"kind": "optional",
-"critical": false,
-"ccss": "4.MD.A.2, 4.NF.C.6"
-},
-{
 "slug": "g3-convert-between-pounds-and-pence",
-"title": "Convert between pounds and pence",
+"title": "Convert between riyals and dirhams",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.C.8, 4.MD.A.1"
 },
 {
 "slug": "g3-estimate-with-money-us-dollars-cents",
-"title": "Estimate with money (US: dollars & cents)",
+"title": "Estimate with money (riyals and dirhams)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.NBT.A.1, 4.MD.A.2"
 },
 {
 "slug": "g3-calculate-with-money-us-dollars-cents",
-"title": "Calculate with money (US: dollars & cents)",
+"title": "Calculate with money (riyals and dirhams)",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "3.OA.D.8, 4.MD.A.2"
 },
 {
-"slug": "g3-solve-problems-with-money-us-dollars-cents",
-"title": "Solve problems with money (US: dollars & cents)",
+"slug": "g2-tell-the-time-to-the-minute",
+"title": "Tell the time to the minute",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.7, 3.MD.A.1"
+},
+{
+"slug": "g3-convert-between-analogue-and-digital-times",
+"title": "Convert between analogue and digital times",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "3.MD.A.1"
+},
+{
+"slug": "g3-convert-to-the-24-hour-clock",
+"title": "Convert to the 24 hour clock",
 "kind": "optional",
 "critical": false,
-"ccss": "2.MD.C.8, 4.MD.A.2"
+"short": false,
+"ccss": "3.MD.A.1"
+},
+{
+"slug": "g3-convert-from-the-24-hour-clock",
+"title": "Convert from the 24 hour clock",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "3.MD.A.1"
+},
+{
+"slug": "g2-hours-and-minutes-use-start-and-end-times",
+"title": "Hours and minutes - use start and end times",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.7, 3.MD.A.1"
+},
+{
+"slug": "g2-hours-and-minutes-use-durations",
+"title": "Hours and minutes - use durations",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.7, 3.MD.A.1"
 }
 ]
 },
@@ -25470,6 +26674,7 @@
 "title": "Perimeter of rectangles",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.3, 3.MD.D.8"
 },
 {
@@ -25477,6 +26682,7 @@
 "title": "Perimeter of rectilinear shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25484,6 +26690,7 @@
 "title": "Perimeter of polygons",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
 },
 {
@@ -25491,6 +26698,7 @@
 "title": "Area of rectangles",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.3, 3.MD.C.7"
 },
 {
@@ -25498,6 +26706,7 @@
 "title": "Area of compound shapes",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.MD.A.3"
 },
 {
@@ -25505,20 +26714,23 @@
 "title": "Estimate area",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.C.5, 3.MD.C.6, 4.MD.A.3"
 },
 {
-"slug": "g4-line-plots-with-fractions",
-"title": "Line plots with fractions",
+"slug": "g5-area-and-perimeter",
+"title": "Area and perimeter",
 "kind": "core",
-"critical": true,
-"ccss": "4.MD.B.4"
+"critical": false,
+"short": true,
+"ccss": "3.MD.D.8, 4.MD.A.3"
 },
 {
 "slug": "g4-kilograms-and-kilometres",
 "title": "Kilograms and kilometers",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.1"
 },
 {
@@ -25526,13 +26738,7 @@
 "title": "Millimeters and milliliters",
 "kind": "optional",
 "critical": false,
-"ccss": "4.MD.A.1"
-},
-{
-"slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
-"title": "Customary capacity: cups, pints, quarts and gallons",
-"kind": "core",
-"critical": false,
+"short": true,
 "ccss": "4.MD.A.1"
 },
 {
@@ -25540,13 +26746,31 @@
 "title": "Convert units of length",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.1, 5.MD.A.1"
+},
+{
+"slug": "g3-years-months-weeks-and-days",
+"title": "Years, months, weeks and days",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.MD.A.1"
+},
+{
+"slug": "g3-hours-minutes-and-seconds",
+"title": "Hours, minutes and seconds",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.MD.A.1"
 },
 {
 "slug": "g4-convert-units-of-time",
 "title": "Convert units of time",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.1"
 },
 {
@@ -25554,13 +26778,47 @@
 "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.MD.A.1"
+},
+{
+"slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+"title": "Customary capacity: cups, pints, quarts and gallons",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.MD.A.1"
+},
+{
+"slug": "g4-line-plots-with-fractions",
+"title": "Line plots with fractions",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.MD.B.4"
+},
+{
+"slug": "g3-write-money-using-decimals",
+"title": "Write money using decimals",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.MD.A.2, 4.NF.C.6"
+},
+{
+"slug": "g3-solve-problems-with-money-us-dollars-cents",
+"title": "Solve problems with money (riyals and dirhams)",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.MD.C.8, 4.MD.A.2"
 },
 {
 "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "title": "Measurement word problems: distance, time, mass, money and capacity",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.2"
 },
 {
@@ -25568,6 +26826,7 @@
 "title": "Convert between metric and imperial units",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.MD.A.1, 4.MD.A.2"
 },
 {
@@ -25575,6 +26834,7 @@
 "title": "Calculate with timetables",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.MD.A.2"
 },
 {
@@ -25582,6 +26842,7 @@
 "title": "Estimate capacity",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.A.2"
 }
 ]
@@ -25594,6 +26855,7 @@
 "title": "Metric measures",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.MD.A.1"
 },
 {
@@ -25601,6 +26863,7 @@
 "title": "Convert metric measures",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.A.1, 4.MD.A.1"
 },
 {
@@ -25608,6 +26871,7 @@
 "title": "Calculate with metric measures",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "5.MD.A.1"
 },
 {
@@ -25615,6 +26879,7 @@
 "title": "Convert customary units of length (inches, feet, yards, miles)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.A.1"
 },
 {
@@ -25622,6 +26887,7 @@
 "title": "Miles and kilometers",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.MD.A.1"
 },
 {
@@ -25629,6 +26895,7 @@
 "title": "Convert customary units of weight and capacity",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.A.1"
 },
 {
@@ -25636,27 +26903,31 @@
 "title": "Shapes - same area",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.D.8"
-},
-{
-"slug": "g5-area-and-perimeter",
-"title": "Area and perimeter",
-"kind": "core",
-"critical": false,
-"ccss": "3.MD.D.8, 4.MD.A.3"
 },
 {
 "slug": "g5-area-of-a-triangle-counting-squares",
 "title": "Area of a triangle (counting squares)",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "3.MD.C.6"
+},
+{
+"slug": "g4-cubic-centimetres",
+"title": "Cubic centimetres",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.MD.C.3, 5.MD.C.4"
 },
 {
 "slug": "g5-volume-counting-cubes",
 "title": "Volume - counting cubes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.C.3, 5.MD.C.4"
 },
 {
@@ -25664,6 +26935,7 @@
 "title": "Volume of a cuboid",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B"
 },
 {
@@ -25671,6 +26943,7 @@
 "title": "Volume of composite solids",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.C.5, 5.MD.C.5.C"
 },
 {
@@ -25678,6 +26951,7 @@
 "title": "Fraction line plots",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.MD.B.2"
 }
 ]
@@ -25696,20 +26970,7 @@
 "title": "Explore simple patterns",
 "kind": "core",
 "critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-copy-and-continue-simple-patterns",
-"title": "Copy and continue simple patterns",
-"kind": "core",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-create-simple-patterns",
-"title": "Create simple patterns",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -25717,6 +26978,7 @@
 "title": "Identify and name circles and triangles",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.A.2"
 },
 {
@@ -25724,6 +26986,7 @@
 "title": "Compare circles and triangles",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.G.B.4"
 },
 {
@@ -25731,13 +26994,7 @@
 "title": "Shapes in the environment",
 "kind": "optional",
 "critical": false,
-"ccss": "K.G.A.1"
-},
-{
-"slug": "pk-describe-position",
-"title": "Describe position",
-"kind": "core",
-"critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -25745,6 +27002,7 @@
 "title": "Identify and name shapes with 4 sides",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.G.A.2"
 },
 {
@@ -25752,6 +27010,7 @@
 "title": "Combine shapes with 4 sides",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.B.6"
 },
 {
@@ -25759,6 +27018,7 @@
 "title": "Recognize and name 3-D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.A.2, K.G.A.3"
 },
 {
@@ -25766,6 +27026,7 @@
 "title": "Find 2-D shapes within 3-D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.G.A.3, K.G.B.4"
 },
 {
@@ -25773,6 +27034,7 @@
 "title": "Find 2-D shapes within 3-D shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.3, K.G.B.4"
 },
 {
@@ -25780,48 +27042,23 @@
 "title": "Use 3-D shapes for tasks",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.B.4"
 },
 {
-"slug": "pk-copy-and-continue-patterns",
-"title": "Copy and continue patterns",
+"slug": "pk-describe-position",
+"title": "Describe position",
 "kind": "core",
 "critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-3-d-shapes-in-the-environment",
-"title": "3-D shapes in the environment",
-"kind": "optional",
-"critical": false,
+"short": true,
 "ccss": "K.G.A.1"
-},
-{
-"slug": "pk-identify-more-complex-patterns",
-"title": "Identify more complex patterns",
-"kind": "optional",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-patterns-in-the-environment",
-"title": "Patterns in the environment",
-"kind": "optional",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-select-shapes-for-a-purpose",
-"title": "Select shapes for a purpose",
-"kind": "optional",
-"critical": false,
-"ccss": "K.G.B.4"
 },
 {
 "slug": "pk-rotate-shapes",
 "title": "Rotate shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.G.A.2"
 },
 {
@@ -25829,6 +27066,7 @@
 "title": "Manipulate shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.G.B.6"
 },
 {
@@ -25836,6 +27074,7 @@
 "title": "Compose shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.B.6"
 },
 {
@@ -25843,6 +27082,7 @@
 "title": "Explain shape arrangements",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.B.6"
 },
 {
@@ -25850,6 +27090,7 @@
 "title": "Decompose shapes",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.G.B.6"
 },
 {
@@ -25857,41 +27098,15 @@
 "title": "Copy 2-D shape pictures",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.B.6"
-},
-{
-"slug": "pk-identify-units-of-repeating-patterns",
-"title": "Identify units of repeating patterns",
-"kind": "core",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-create-own-pattern-rules",
-"title": "Create own pattern rules",
-"kind": "optional",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-explore-own-pattern-rules",
-"title": "Explore own pattern rules",
-"kind": "optional",
-"critical": false,
-"ccss": ""
-},
-{
-"slug": "pk-replicate-and-build-scenes-and-constructions",
-"title": "Replicate and build scenes and constructions",
-"kind": "optional",
-"critical": false,
-"ccss": "K.G.B.5"
 },
 {
 "slug": "pk-describe-positions",
 "title": "Describe positions",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.A.1"
 },
 {
@@ -25899,6 +27114,7 @@
 "title": "Visualise from different positions",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -25906,6 +27122,7 @@
 "title": "Give instructions to build",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -25913,6 +27130,7 @@
 "title": "Explore mapping",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -25920,6 +27138,7 @@
 "title": "Represent maps with models",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -25927,6 +27146,7 @@
 "title": "Create own maps from familiar places",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
 },
 {
@@ -25934,7 +27154,96 @@
 "title": "Create own maps and plans from story situations",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": ""
+},
+{
+"slug": "pk-copy-and-continue-simple-patterns",
+"title": "Copy and continue simple patterns",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "pk-create-simple-patterns",
+"title": "Create simple patterns",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "pk-copy-and-continue-patterns",
+"title": "Copy and continue patterns",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "pk-3-d-shapes-in-the-environment",
+"title": "3-D shapes in the environment",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.G.A.1"
+},
+{
+"slug": "pk-identify-more-complex-patterns",
+"title": "Identify more complex patterns",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "pk-patterns-in-the-environment",
+"title": "Patterns in the environment",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "pk-select-shapes-for-a-purpose",
+"title": "Select shapes for a purpose",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.G.B.4"
+},
+{
+"slug": "pk-identify-units-of-repeating-patterns",
+"title": "Identify units of repeating patterns",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "pk-create-own-pattern-rules",
+"title": "Create own pattern rules",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "pk-explore-own-pattern-rules",
+"title": "Explore own pattern rules",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": ""
+},
+{
+"slug": "pk-replicate-and-build-scenes-and-constructions",
+"title": "Replicate and build scenes and constructions",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.G.B.5"
 }
 ]
 },
@@ -25942,45 +27251,27 @@
 "grade": "K",
 "steps": [
 {
-"slug": "k-describe-turns",
-"title": "Describe turns",
-"kind": "optional",
-"critical": false,
-"ccss": "K.G.A.1"
-},
-{
-"slug": "k-describe-position-left-and-right",
-"title": "Describe position - left and right",
+"slug": "k-recognise-and-name-2d-shapes",
+"title": "Recognize and name 2D shapes",
 "kind": "core",
 "critical": true,
-"ccss": "K.G.A.1"
+"short": true,
+"ccss": "K.G.A.2, K.G.A.3"
 },
 {
-"slug": "k-describe-position-forwards-and-backwards",
-"title": "Describe position - forwards and backwards",
-"kind": "core",
-"critical": false,
-"ccss": "K.G.A.1"
-},
-{
-"slug": "k-describe-position-above-and-below",
-"title": "Describe position - above and below",
-"kind": "core",
-"critical": false,
-"ccss": "K.G.A.1"
-},
-{
-"slug": "k-ordinal-numbers",
-"title": "Ordinal numbers",
+"slug": "k-sort-2d-shapes",
+"title": "Sort 2D shapes",
 "kind": "optional",
-"critical": false,
-"ccss": "K.CC.B.4"
+"critical": true,
+"short": true,
+"ccss": "K.G.A.2, K.G.B.4"
 },
 {
 "slug": "k-recognise-and-name-3d-shapes",
 "title": "Recognize and name 3D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.A.2, K.G.A.3"
 },
 {
@@ -25988,20 +27279,15 @@
 "title": "Sort 3D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": ""
-},
-{
-"slug": "k-recognise-and-name-2d-shapes",
-"title": "Recognize and name 2D shapes",
-"kind": "core",
-"critical": true,
-"ccss": "K.G.A.2, K.G.A.3"
 },
 {
 "slug": "k-build-and-draw-shapes",
 "title": "Build and draw shapes",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.G.B.5"
 },
 {
@@ -26009,20 +27295,55 @@
 "title": "Compose shapes from smaller shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "K.G.B.6"
 },
 {
-"slug": "k-sort-2d-shapes",
-"title": "Sort 2D shapes",
+"slug": "k-describe-position-above-and-below",
+"title": "Describe position - above and below",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.G.A.1"
+},
+{
+"slug": "k-ordinal-numbers",
+"title": "Ordinal numbers",
 "kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "K.CC.B.4"
+},
+{
+"slug": "k-describe-position-left-and-right",
+"title": "Describe position - left and right",
+"kind": "core",
 "critical": true,
-"ccss": "K.G.A.2, K.G.B.4"
+"short": true,
+"ccss": "K.G.A.1"
+},
+{
+"slug": "k-describe-position-forwards-and-backwards",
+"title": "Describe position - forwards and backwards",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.G.A.1"
+},
+{
+"slug": "k-describe-turns",
+"title": "Describe turns",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.G.A.1"
 },
 {
 "slug": "k-patterns-with-2d-and-3d-shapes",
 "title": "Patterns with 2D and 3D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "K.G.A.2"
 },
 {
@@ -26030,6 +27351,7 @@
 "title": "Sort 3-D shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.2, K.G.A.3, K.G.B.4"
 }
 ]
@@ -26042,6 +27364,7 @@
 "title": "Count sides on 2D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.1"
 },
 {
@@ -26049,6 +27372,7 @@
 "title": "Count vertices on 2D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.1"
 },
 {
@@ -26056,6 +27380,7 @@
 "title": "Draw 2D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5"
 },
 {
@@ -26063,27 +27388,31 @@
 "title": "Sort 2D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.1, K.G.B.4"
-},
-{
-"slug": "g1-count-faces-on-3d-shapes",
-"title": "Count faces on 3D shapes",
-"kind": "optional",
-"critical": false,
-"ccss": "1.G.A.1, 2.G.A.1"
 },
 {
 "slug": "g1-recognise-2d-and-3d-shapes",
 "title": "Recognize 2D and 3D shapes",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.1"
+},
+{
+"slug": "g1-count-faces-on-3d-shapes",
+"title": "Count faces on 3D shapes",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.G.A.1, 2.G.A.1"
 },
 {
 "slug": "g1-count-edges-on-3d-shapes",
 "title": "Count edges on 3D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.1, 2.G.A.1"
 },
 {
@@ -26091,6 +27420,7 @@
 "title": "Count vertices on 3D shapes",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.G.A.1, 2.G.A.1"
 },
 {
@@ -26098,6 +27428,7 @@
 "title": "Sort 3D shapes",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.1, K.G.B.4"
 },
 {
@@ -26105,6 +27436,7 @@
 "title": "Make patterns with 2D and 3D shapes",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.2"
 },
 {
@@ -26112,6 +27444,7 @@
 "title": "Compose and recompose shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.G.A.2"
 },
 {
@@ -26119,13 +27452,7 @@
 "title": "Language of position",
 "kind": "core",
 "critical": false,
-"ccss": "K.G.A.1"
-},
-{
-"slug": "g1-describe-movement",
-"title": "Describe movement",
-"kind": "optional",
-"critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -26133,6 +27460,7 @@
 "title": "Describe turns",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "K.G.A.1"
 },
 {
@@ -26140,6 +27468,7 @@
 "title": "Describe movement and turns",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "K.G.A.1"
 },
 {
@@ -26147,7 +27476,16 @@
 "title": "Shape patterns with turns",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "1.G.A.1"
+},
+{
+"slug": "g1-describe-movement",
+"title": "Describe movement",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.G.A.1"
 }
 ]
 },
@@ -26159,20 +27497,23 @@
 "title": "Measure and draw accurately",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.MD.A.1, 3.MD.B.4"
-},
-{
-"slug": "g2-turns-and-angles",
-"title": "Turns and angles",
-"kind": "core",
-"critical": false,
-"ccss": "4.MD.C.5"
 },
 {
 "slug": "g2-recognise-and-describe-2d-shapes",
 "title": "Recognize and describe 2D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
+"ccss": "2.G.A.1"
+},
+{
+"slug": "g2-draw-polygons",
+"title": "Draw polygons",
+"kind": "core",
+"critical": true,
+"short": true,
 "ccss": "2.G.A.1"
 },
 {
@@ -26180,6 +27521,7 @@
 "title": "Recognize and describe 3D shapes",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.G.A.1"
 },
 {
@@ -26187,21 +27529,24 @@
 "title": "Make 3D shapes",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "2.G.A.1"
+},
+{
+"slug": "g2-turns-and-angles",
+"title": "Turns and angles",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.MD.C.5"
 },
 {
 "slug": "g2-right-angles",
 "title": "Right angles",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.G.A.1"
-},
-{
-"slug": "g2-draw-polygons",
-"title": "Draw polygons",
-"kind": "core",
-"critical": true,
-"ccss": "2.G.A.1"
 }
 ]
 },
@@ -26213,6 +27558,7 @@
 "title": "Polygons",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.G.A.1"
 },
 {
@@ -26220,6 +27566,7 @@
 "title": "Triangles",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.G.A.1"
 },
 {
@@ -26227,6 +27574,7 @@
 "title": "Quadrilaterals",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.G.A.1"
 }
 ]
@@ -26239,13 +27587,31 @@
 "title": "Points, lines, line segments and rays",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.G.A.1"
+},
+{
+"slug": "g2-parallel-and-perpendicular",
+"title": "Parallel and perpendicular",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "2.G.A.1, 4.G.A.1"
+},
+{
+"slug": "g3-identify-angles",
+"title": "Identify angles",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.G.A.1, 4.MD.C.5"
 },
 {
 "slug": "g4-understand-and-use-degrees",
 "title": "Understand and use degrees",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.MD.C.5"
 },
 {
@@ -26253,55 +27619,15 @@
 "title": "Classify angles",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.G.A.1"
-},
-{
-"slug": "g4-measure-angles-up-to-180",
-"title": "Measure angles up to 180\u00b0",
-"kind": "core",
-"critical": true,
-"ccss": "4.MD.C.6"
-},
-{
-"slug": "g4-draw-lines-and-angles-accurately",
-"title": "Draw lines and angles accurately",
-"kind": "core",
-"critical": false,
-"ccss": "4.G.A.1, 4.MD.C.6"
-},
-{
-"slug": "g4-regular-and-irregular-polygons",
-"title": "Regular and irregular polygons",
-"kind": "core",
-"critical": false,
-"ccss": "4.G.A.2, 5.G.B.3"
-},
-{
-"slug": "g4-3d-shapes",
-"title": "3D shapes",
-"kind": "optional",
-"critical": false,
-"ccss": "1.G.A.1"
-},
-{
-"slug": "g4-lines-of-symmetry",
-"title": "Lines of symmetry",
-"kind": "core",
-"critical": true,
-"ccss": "4.G.A.3"
-},
-{
-"slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-"title": "Angles are additive: find an unknown angle in a decomposed angle",
-"kind": "core",
-"critical": true,
-"ccss": "4.MD.C.7"
 },
 {
 "slug": "g4-estimate-angles",
 "title": "Estimate angles",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.MD.C.6"
 },
 {
@@ -26309,13 +27635,31 @@
 "title": "Lengths and angles in shapes",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": "4.G.A.2, 4.MD.C.7"
 },
 {
-"slug": "g4-calculate-angles-around-a-point",
-"title": "Calculate angles around a point",
-"kind": "optional",
+"slug": "g4-measure-angles-up-to-180",
+"title": "Measure angles up to 180\u00b0",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.MD.C.6"
+},
+{
+"slug": "g4-draw-lines-and-angles-accurately",
+"title": "Draw lines and angles accurately",
+"kind": "core",
 "critical": false,
+"short": true,
+"ccss": "4.G.A.1, 4.MD.C.6"
+},
+{
+"slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"title": "Angles are additive: find an unknown angle in a decomposed angle",
+"kind": "core",
+"critical": true,
+"short": true,
 "ccss": "4.MD.C.7"
 },
 {
@@ -26323,7 +27667,48 @@
 "title": "Calculate angles on a straight line",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "4.MD.C.7"
+},
+{
+"slug": "g4-calculate-angles-around-a-point",
+"title": "Calculate angles around a point",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.MD.C.7"
+},
+{
+"slug": "g4-regular-and-irregular-polygons",
+"title": "Regular and irregular polygons",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.G.A.2, 5.G.B.3"
+},
+{
+"slug": "g4-3d-shapes",
+"title": "3D shapes",
+"kind": "optional",
+"critical": false,
+"short": false,
+"ccss": "1.G.A.1"
+},
+{
+"slug": "g3-lines-of-symmetry",
+"title": "Lines of symmetry",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "3.G.A.1, 4.G.A.3"
+},
+{
+"slug": "g4-lines-of-symmetry",
+"title": "Lines of symmetry",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.G.A.3"
 }
 ]
 },
@@ -26331,10 +27716,35 @@
 "grade": "G5",
 "steps": [
 {
+"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"title": "Classify two-dimensional figures in a hierarchy",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.G.B.3, 5.G.B.4"
+},
+{
+"slug": "g3-describe-position-using-coordinates",
+"title": "Describe position using coordinates",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.G.A.1"
+},
+{
+"slug": "g4-read-and-plot-coordinates",
+"title": "Read and plot coordinates",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.G.A.1, 5.G.A.1"
+},
+{
 "slug": "g5-the-first-quadrant",
 "title": "The first quadrant",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.G.A.1, 5.G.A.2"
 },
 {
@@ -26342,6 +27752,7 @@
 "title": "Measure and classify angles",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.MD.C.5, 4.MD.C.6"
 },
 {
@@ -26349,6 +27760,7 @@
 "title": "Calculate angles",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "4.MD.C.7"
 },
 {
@@ -26356,14 +27768,8 @@
 "title": "Draw shapes accurately",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "4.G.A.1, 4.MD.C.6"
-},
-{
-"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"title": "Classify two-dimensional figures in a hierarchy",
-"kind": "core",
-"critical": true,
-"ccss": "5.G.B.3, 5.G.B.4"
 }
 ]
 }
@@ -26374,6 +27780,32 @@
 "name": "Statistics and Data",
 "rungs": [
 {
+"grade": "PK",
+"steps": [
+{
+"slug": "pk-sort-objects-to-a-type",
+"title": "Sort objects to a type",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.MD.B.3"
+}
+]
+},
+{
+"grade": "K",
+"steps": [
+{
+"slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+"title": "Sort into categories, count each group and find the total",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.MD.B.3, K.CC.B.5"
+}
+]
+},
+{
 "grade": "G1",
 "steps": [
 {
@@ -26381,6 +27813,7 @@
 "title": "Make tally charts",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.C.4"
 },
 {
@@ -26388,6 +27821,7 @@
 "title": "Tables",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.MD.C.4"
 },
 {
@@ -26395,6 +27829,7 @@
 "title": "Block diagrams",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "1.MD.C.4, 2.MD.D.10"
 },
 {
@@ -26402,6 +27837,7 @@
 "title": "Draw pictograms (1-1)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.C.4, 2.MD.D.10"
 },
 {
@@ -26409,6 +27845,7 @@
 "title": "Interpret pictograms (1-1)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "1.MD.C.4, 2.MD.D.10"
 }
 ]
@@ -26417,31 +27854,11 @@
 "grade": "G2",
 "steps": [
 {
-"slug": "g2-interpret-pictograms",
-"title": "Interpret pictograms",
-"kind": "core",
-"critical": true,
-"ccss": "2.MD.D.10"
-},
-{
 "slug": "g2-draw-pictograms",
 "title": "Draw pictograms",
 "kind": "optional",
 "critical": false,
-"ccss": "2.MD.D.10"
-},
-{
-"slug": "g2-interpret-bar-charts",
-"title": "Interpret bar charts",
-"kind": "core",
-"critical": true,
-"ccss": "2.MD.D.10"
-},
-{
-"slug": "g2-draw-bar-charts",
-"title": "Draw bar charts",
-"kind": "core",
-"critical": true,
+"short": false,
 "ccss": "2.MD.D.10"
 },
 {
@@ -26449,14 +27866,24 @@
 "title": "Collect and represent data",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "2.MD.D.10"
 },
 {
-"slug": "g2-two-way-tables",
-"title": "Two-way tables",
-"kind": "optional",
-"critical": false,
-"ccss": "8.SP.A.4"
+"slug": "g2-interpret-bar-charts",
+"title": "Interpret bar charts",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.MD.D.10"
+},
+{
+"slug": "g2-draw-bar-charts",
+"title": "Draw bar charts",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.MD.D.10"
 }
 ]
 },
@@ -26464,10 +27891,19 @@
 "grade": "G3",
 "steps": [
 {
+"slug": "g2-interpret-pictograms",
+"title": "Interpret pictograms",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.MD.D.10"
+},
+{
 "slug": "g3-interpret-charts",
 "title": "Interpret charts",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.3"
 },
 {
@@ -26475,6 +27911,7 @@
 "title": "Draw scaled picture and bar graphs",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.3"
 },
 {
@@ -26482,6 +27919,7 @@
 "title": "Comparison, sum and difference",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.3"
 }
 ]
@@ -26494,6 +27932,23 @@
 "title": "Read and interpret tables",
 "kind": "optional",
 "critical": true,
+"short": true,
+"ccss": "4.OA.A.3"
+},
+{
+"slug": "g2-two-way-tables",
+"title": "Two-way tables",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "8.SP.A.4"
+},
+{
+"slug": "g4-two-way-tables",
+"title": "Two-way tables",
+"kind": "optional",
+"critical": true,
+"short": true,
 "ccss": "4.OA.A.3"
 },
 {
@@ -26501,14 +27956,8 @@
 "title": "Read and interpret timetables",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.MD.A.2"
-},
-{
-"slug": "g4-two-way-tables",
-"title": "Two-way tables",
-"kind": "optional",
-"critical": true,
-"ccss": "4.OA.A.3"
 }
 ]
 },
@@ -26520,6 +27969,7 @@
 "title": "Dual bar charts",
 "kind": "optional",
 "critical": true,
+"short": true,
 "ccss": "3.MD.B.3"
 },
 {
@@ -26527,13 +27977,31 @@
 "title": "The mean",
 "kind": "core",
 "critical": false,
+"short": false,
 "ccss": "6.SP.B.5"
+},
+{
+"slug": "g3-interpret-line-graphs",
+"title": "Interpret line graphs",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "g4-read-and-interpret-line-graphs",
+"title": "Read and interpret line graphs",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.G.A.2"
 },
 {
 "slug": "g5-line-graphs",
 "title": "Line graphs",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.G.A.2"
 }
 ]
@@ -26552,6 +28020,7 @@
 "title": "Deepen understanding",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": ""
 },
 {
@@ -26559,7 +28028,98 @@
 "title": "Patterns and relationships",
 "kind": "core",
 "critical": true,
+"short": false,
 "ccss": ""
+},
+{
+"slug": "pk-copy-and-continue-simple-patterns",
+"title": "Copy and continue simple patterns",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": ""
+},
+{
+"slug": "pk-add-more",
+"title": "Add more",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.OA.A.1, K.OA.A.2"
+},
+{
+"slug": "pk-how-many-did-i-add",
+"title": "How many did I add",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.OA.A.1, K.OA.A.2"
+}
+]
+},
+{
+"grade": "K",
+"steps": [
+{
+"slug": "k-patterns-with-2d-and-3d-shapes",
+"title": "Patterns with 2D and 3D shapes",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.G.A.2"
+},
+{
+"slug": "k-write-number-sentences",
+"title": "Write number sentences",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1"
+},
+{
+"slug": "k-addition-problems",
+"title": "Addition problems",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.2"
+},
+{
+"slug": "k-subtraction-take-away-how-many-left",
+"title": "Subtraction - take away (How many left )",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "K.OA.A.2"
+}
+]
+},
+{
+"grade": "G1",
+"steps": [
+{
+"slug": "k-missing-number-problems",
+"title": "Missing number problems",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "K.OA.A.1, 1.OA.D.8"
+},
+{
+"slug": "g1-compare-number-sentences",
+"title": "Compare number sentences",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "1.OA.D.7"
+},
+{
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"title": "Solve one-step word problems within 20 using bar models",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "1.OA.A.1"
 }
 ]
 },
@@ -26567,10 +28127,43 @@
 "grade": "G2",
 "steps": [
 {
+"slug": "g2-find-1-10-or-100-more-or-less",
+"title": "Find 1, 10 or 100 more or less",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "2.NBT.B.8"
+},
+{
+"slug": "g2-spot-the-pattern",
+"title": "Spot the pattern",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.5, 2.NBT.B.8"
+},
+{
+"slug": "g2-inverse-operations",
+"title": "Inverse operations",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "2.NBT.B.7, 3.NBT.A.2"
+},
+{
+"slug": "g1-missing-number-problems",
+"title": "Missing number problems",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.OA.D.8"
+},
+{
 "slug": "g2-solve-one-step-word-problems-using-bar-models",
 "title": "Solve one-step word problems using bar models",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.OA.A.1"
 },
 {
@@ -26578,6 +28171,7 @@
 "title": "Solve two-step word problems identifying both operations",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "2.OA.A.1"
 }
 ]
@@ -26590,6 +28184,7 @@
 "title": "Find the rule in an input-output table",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "3.OA.D.9"
 },
 {
@@ -26597,6 +28192,7 @@
 "title": "Patterns on the multiplication table",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.D.9, 3.OA.C.7"
 },
 {
@@ -26604,6 +28200,7 @@
 "title": "Properties of multiplication: commutative, identity and distributive",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.B.5"
 },
 {
@@ -26611,6 +28208,7 @@
 "title": "Two-step word problems with the four operations",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "3.OA.D.8"
 }
 ]
@@ -26619,10 +28217,19 @@
 "grade": "G4",
 "steps": [
 {
+"slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+"title": "Follow a given rule to extend a number pattern",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "4.OA.C.5"
+},
+{
 "slug": "g4-extend-growing-shape-patterns",
 "title": "Extend growing shape patterns",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.OA.C.5"
 },
 {
@@ -26630,20 +28237,23 @@
 "title": "Find emergent features (e.g., units digit cycle)",
 "kind": "core",
 "critical": false,
+"short": true,
 "ccss": "4.OA.C.5"
 },
 {
-"slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
-"title": "Follow a given rule to extend a number pattern",
-"kind": "core",
-"critical": true,
-"ccss": "4.OA.C.5"
+"slug": "g4-inverse-operations-addition-and-subtraction",
+"title": "Inverse operations (addition and subtraction)",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.NBT.B.4"
 },
 {
 "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
 "title": "Multi-step word problems: divide and interpret the remainder",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "4.OA.A.3"
 }
 ]
@@ -26652,24 +28262,19 @@
 "grade": "G5",
 "steps": [
 {
-"slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-"title": "Evaluate expressions with parentheses, brackets and braces",
-"kind": "core",
-"critical": true,
-"ccss": "5.OA.A.1"
-},
-{
-"slug": "g5-solve-multi-step-problems",
-"title": "Solve multi-step problems",
-"kind": "optional",
-"critical": false,
-"ccss": "4.OA.A.3"
-},
-{
 "slug": "g5-order-of-operations",
 "title": "Order of operations",
 "kind": "core",
 "critical": true,
+"short": true,
+"ccss": "5.OA.A.1"
+},
+{
+"slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+"title": "Evaluate expressions with parentheses, brackets and braces",
+"kind": "core",
+"critical": true,
+"short": true,
 "ccss": "5.OA.A.1"
 },
 {
@@ -26677,6 +28282,7 @@
 "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.OA.A.2"
 },
 {
@@ -26684,34 +28290,39 @@
 "title": "Add or multiply?",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.NF.B.5, 4.OA.A.2"
-},
-{
-"slug": "g5-1-step-function-machines",
-"title": "1-step function machines",
-"kind": "core",
-"critical": false,
-"ccss": "5.OA.A.2"
-},
-{
-"slug": "g5-form-ordered-pairs-from-corresponding-terms",
-"title": "Form ordered pairs from corresponding terms",
-"kind": "core",
-"critical": true,
-"ccss": "5.OA.B.3"
 },
 {
 "slug": "g5-generate-two-sequences-using-two-different-rules",
 "title": "Generate two sequences using two different rules",
 "kind": "core",
 "critical": true,
+"short": true,
 "ccss": "5.OA.B.3"
+},
+{
+"slug": "g5-form-ordered-pairs-from-corresponding-terms",
+"title": "Form ordered pairs from corresponding terms",
+"kind": "core",
+"critical": true,
+"short": true,
+"ccss": "5.OA.B.3"
+},
+{
+"slug": "g5-1-step-function-machines",
+"title": "1-step function machines",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.OA.A.2"
 },
 {
 "slug": "g5-2-step-function-machines",
 "title": "2-step function machines",
 "kind": "optional",
 "critical": false,
+"short": true,
 "ccss": "5.OA.A.2"
 },
 {
@@ -26719,6 +28330,7 @@
 "title": "Consolidation of arithmetic",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.OA.A.1"
 },
 {
@@ -26726,6 +28338,7 @@
 "title": "End-of-year investigation projects",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
 },
 {
@@ -26733,6 +28346,7 @@
 "title": "Problem solving across strands",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
 },
 {
@@ -26740,7 +28354,56 @@
 "title": "Reasoning tasks",
 "kind": "optional",
 "critical": false,
+"short": false,
 "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
+},
+{
+"slug": "g5-form-expressions",
+"title": "Form expressions",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.EE.A.2.A"
+},
+{
+"slug": "g5-substitution",
+"title": "Substitution",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "5.OA.A.2, 6.EE.A.2.C"
+},
+{
+"slug": "g5-form-equations",
+"title": "Form equations",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.EE.B.6, 6.EE.B.7"
+},
+{
+"slug": "g5-solve-one-step-equations-with-a-bar-model",
+"title": "Solve one-step equations with a bar model",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.EE.B.7"
+},
+{
+"slug": "g5-solve-1-step-equations",
+"title": "Solve 1-step equations",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "6.EE.B.7"
+},
+{
+"slug": "g5-solve-multi-step-problems",
+"title": "Solve multi-step problems",
+"kind": "optional",
+"critical": false,
+"short": true,
+"ccss": "4.OA.A.3"
 }
 ]
 }

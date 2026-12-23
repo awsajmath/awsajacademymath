@@ -136,7 +136,8 @@ async function today(b) {
   ok(T.grade.teach && require('fs').existsSync(require('path').join(__dirname, '../../../../..', T.grade.teach.href.split('#')[0], 'index.html')), 'Teach opens a real lesson');
   ok(/Choose another lesson/.test(T.grade.text), '"Choose another lesson" is there');
   ok(T.iv && T.iv.week.length === 2 && /Intervention week 2 of/.test(T.iv.text) && /Grade 1 Intervention/.test(T.iv.text) && !/\brung\b/i.test(T.iv.text), 'Intervention: Intervention week 2 (started W11), 2 lessons ' + JSON.stringify(T.iv && T.iv.week.map(x => x.t)));
-  ok(T.iv && T.iv.teach && /^lessons\/g1-/.test(T.iv.teach.href), 'Intervention Teach opens a Grade 1 lesson ' + (T.iv.teach || {}).href);
+  const PG1 = require(require('path').join(__dirname, '../../../../intervention/pathways.json')).strands.flatMap(s => s.rungs.filter(r => r.grade === 'G1').flatMap(r => r.steps.filter(x => x.short).map(x => x.step)));     // a Grade 1 step can start with a Kindergarten lesson
+  ok(T.iv && T.iv.teach && PG1.includes((/^lessons\/([^/]+)\//.exec(T.iv.teach.href) || [])[1]), 'Intervention Teach opens a lesson of the Grade 1 step ' + (T.iv.teach || {}).href);
   ok(!/\btest\b|\u2014/i.test(T.grade.text + T.iv.text), 'Today wording: no "test", no em dashes');
   // a lesson picked from This week stays on the card
   await p.click('#maToday [data-today=grade] [data-week-lesson="0"]'); await p.waitForTimeout(150);

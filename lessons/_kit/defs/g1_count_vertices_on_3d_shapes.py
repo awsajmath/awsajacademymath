@@ -281,7 +281,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts only the vertices in the picture (Rashid: 7):</b> hand them a real cube.</li><li><b>Counts edges or faces:</b> “A vertex is a point. Edges are lines. Faces are flat.”</li><li><b>Cone has 0:</b> “Feel the point at the top. That is 1 vertex.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids and stickers on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the vertices of a pyramid, a cuboid and a cylinder. Leave ordering, more or fewer, Dana and “fewer than 5” until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A square-based pyramid has 5 vertices. Shows: counts with a system and uses the stem.</li><li>A cylinder has fewer vertices than a cube (0 and 8). Shows: reasons with 0 and compares.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A square-based pyramid has 5 vertices. Shows: counts with a system and uses the stem.</li></ul>
 <h4>Show call</h4><p>Hold up a real cube and a sphere. “How many vertices? How do you know?” (Cube 8: 4 on the top and 4 on the bottom. Sphere 0: no corner points.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A ___ has ___ vertices.” “I marked each vertex so I did not miss one.” “A ___ has more / fewer vertices than a ___.”</p><h4>Support</h4><p>Real solids, sticky dots, the 3D shapes tool with vertices shown.</p>""",

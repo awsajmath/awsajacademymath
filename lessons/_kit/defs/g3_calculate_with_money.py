@@ -1,4 +1,4 @@
-"""Grade 3 · Calculate with money (US: dollars & cents) (3.OA.D.8, 4.MD.A.2), taught in Qatari money (QR 3 and 19 dh), no decimal point in Grade 3 (Tim, 27 Nov).
+"""Grade 3 · Calculate with money (riyals and dirhams) (3.OA.D.8, 4.MD.A.2), taught in Qatari money (QR 3 and 19 dh), no decimal point in Grade 3 (Tim, 27 Nov).
 Sources: WRM Y4 Summer Block 2 (Money) Step 5 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Add and subtract amounts by partitioning into riyals and dirhams and putting
 them back together (exchange 100 dh for QR 1), count up on a number line to subtract or find change, bar models for a
@@ -24,7 +24,7 @@ L = dict(
     id="G3_Calculate_with_money", warm_h=30, check_h=46,
     tools=["coins", "barmodel", "numberline", "column"],
     grade="Grade 3",
-    title="Calculate with money (US: dollars & cents)",
+    title="Calculate with money (riyals and dirhams)",
     ican="I can add and subtract amounts of money.",
     ccss="3.OA.D.8, 4.MD.A.2",
     wrm="WRM Year 4 · Summer Block 2 · Step 5",

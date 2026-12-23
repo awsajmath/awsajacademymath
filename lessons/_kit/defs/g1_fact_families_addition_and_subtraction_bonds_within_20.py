@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds 10 to both parts (14 + 16 = 20):</b> “Add 10 to one part only: 4 + 6 = 10, so 14 + 6 = 20.”</li><li><b>Writes only 1 or 2 facts:</b> “3 numbers, 4 facts. Which is missing?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a part-whole mat on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: part-whole model, 2 add facts, 2 subtract facts. Leave the number cards and the bar model family until one family is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9. Shows: builds all 4 facts.</li><li>13 + 2 = 15 and 15 − 2 = 13. Shows: finds a missing part in a family.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9. Shows: builds all 4 facts.</li></ul>
 <h4>Show call</h4><p>Show a family with “5 − 12 = 7” in it. “What mistake is here?” (The whole, 12, comes first: 12 − 5 = 7.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “part + part = whole.” “whole − part = part.”</p><h4>Support</h4><p>Two ten frames, red and yellow counters, a part-whole mat.</p>""",
