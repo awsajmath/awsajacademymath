@@ -14414,6 +14414,36 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     s += txt(W / 2, 24 + rows * g, lab, { size: 22, fill: col });
     return svg(Math.max(W, 120), 40 + rows * g, s);
   }
+  // the steps with no picture of their own get one from their words: the cubes or counters that are put together, taken away or counted
+  // (totals up to 20), the jumps of "Start at 9. Count on 5.", and the sum under the bar. The result is a ? until Write it
+  function bmFillPics(make, see) {
+    const n = t => +t.replace(/,/g, ''), N = '(\\d[\\d,]*)', all = (t, re) => [...t.matchAll(new RegExp(re, 'g'))].map(m => n(m[1]));
+    // piles: [{ n, col, gone }]; joined: in one row of counters; count: 1, 2, 3 on them, the last one is the ?
+    const draw = (P, o) => { const g = 40, r = 16, L = P.flatMap((p, i) => Array.from({ length: p.n }, (_, j) => ({ col: p.col, gone: p.gone, aside: p.aside, i }))), one = o.joined; let s = '', W = 0, y = 26, k = 0; const tot = L.filter(c => !c.gone && !c.aside).length;
+      const dot = (x, yy, c) => { s += cube ? `<rect x="${x - 18}" y="${yy - 18}" width="36" height="36" fill="${BM_FILL[c.col] || '#fff'}" stroke="${c.col}" stroke-width="2.6"/>` : `<circle cx="${x}" cy="${yy}" r="${r}" fill="${BM_FILL[c.col] || '#fff'}" stroke="${c.col}" stroke-width="2.6"/>`; if (c.gone) s += `<path d="M${x - 13} ${yy - 13}l26 26M${x + 13} ${yy - 13}l-26 26" stroke="${INK}" stroke-width="3"/>`; else if (o.count && !c.aside) { k++; s += txt(x, yy + 1, k === tot ? '?' : k, { size: 18, w: 800, fill: k === tot ? '#6E4300' : INK }); } W = Math.max(W, x + 26); };
+      const row = l => { l.forEach((c, i) => dot(26 + (i % 10) * (cube ? 37 : g) + (!cube && i % 10 >= 5 ? 14 : 0), y + Math.floor(i / 10) * g, c)); y += Math.ceil(l.length / 10) * g; };
+      if (one) row(L); else P.forEach((p, i) => { row(L.filter(c => c.i === i)); y += 14; });
+      return svg(Math.max(W, 200), y, s); };
+    let P = [], joined = false; const cube = make.some(x => /\bcubes?\b/.test(x.text)), cols = i => BM_COL[i] || INK, first = make[0] ? make[0].text : '', start = all(first, `(?:tower of|Put out|Take|Make|Count out) ${N}`);
+    if (start.length && start.reduce((a, b) => a + b, 0) <= 20) { P = start.map((v, i) => ({ n: v, col: start.length === 1 && /take away|one side/i.test(make.map(x => x.text).join(' ')) ? INK : cols(i) })); let ok = true;
+      make.forEach((x, i) => { if (!i || !ok) return; const t = x.text.replace(/\u00a0/g, ' '); let m;
+        if (/^(?:Put (?:the|both) towers|Put them (?:all )?together\.)/.test(t)) joined = true;
+        const add = all(t, `\\b[Pp]ut ${N} more`), off = all(t, `\\b(?:[Tt]ake(?: away)?) ${N}(?: cubes?)?(?: off|\\.|,| away)`); if ((m = /^Put back the (\d+)/.exec(t))) add.push(n(m[1]));
+        if (/same tower|same for|side by side/.test(t)) { ok = false; return; }
+        const aside = all(t, `[Mm]ove ${N}`); if (aside.length) { aside.forEach((v, k) => { if (P[0].n > v) { P[0].n -= v; P.push({ n: v, col: cols(k + 1), aside: 1 }); } }); joined = false; if (!x.pic) { const now = P.map(p => ({ ...p })); x.pic = () => draw(now, {}); } return; }
+        const had = P.reduce((a, p) => a + (p.gone ? 0 : p.n), 0); add.forEach(v => { P.push({ n: v, col: cols(P.length) }); joined = true; });
+        off.forEach(v => { joined = true; for (let j = P.length - 1; j >= 0 && v > 0; j--) { if (P[j].gone) continue; const q = Math.min(v, P[j].n); if (q === P[j].n) P[j].gone = 1; else { P[j].n -= q; P.splice(j + 1, 0, { n: q, col: P[j].col, gone: 1 }); } v -= q; } });
+        if (P.reduce((a, p) => a + p.n, 0) > 20) { ok = false; return; }
+        const now = P.map(p => ({ ...p })), j = joined, count = /^(?:Count|.*\. Count) /.test(t); if (!add.length && !off.length && !count && !joined) return;
+        if (!x.pic) x.pic = () => draw(now, { joined: j, count }); }); }
+    // See it: the bar stays, the sum stands under it; counting on is drawn as jumps
+    let bar = null; const under = (h, eq) => { const v = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(h); if (!v) return h; const W = +v[1], H = +v[2];
+      return svg(W, H + 58, h.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '') + txt(W / 2, H + 30, eq, { size: 34, w: 800 })); };
+    see.forEach(x => { const t = x.text.replace(/\u00a0/g, ' '); if (x.pic) { bar = x.pic; return; } if (!bar) return; const b = bar; let m;
+      if ((m = /^Start at (\d+)\. Count on (\d+)\.$/.exec(t)) && +m[2] > 0 && +m[2] <= 10) x.pic = () => jumpLinePic(+m[1], [Array(+m[2]).fill(1)], {});
+      else if ((m = new RegExp(`: (${N}(?: [+−] ${N})+)\\.$`).exec(t))) { const e = m[1]; x.pic = () => under(b(), `${e} = ?`); }
+      else x.pic = b; });
+  }
   // bars: rows [{name, segs:[{w, lab, col, dash}]}] drawn to one scale; o.top: a brace over row 0 with its label;
   // o.under: a brace under the last row with its label; o.right: a brace right of all the rows with its label
   function bmBars(rows, o) {
@@ -14753,6 +14783,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const read = { text: g1 ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' };
     const circ = { text: `Circle ${cmdList(vals.map(F))}.` };
     see = [read, circ, ...see, { text: last }];
+    try { bmFillPics(make, see); } catch (e) { console.warn('cpa bar pics', e); }
     return { type: 'bar-model-word-problem', kind, make, see };
   } });
 

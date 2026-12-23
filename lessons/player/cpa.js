@@ -245,6 +245,8 @@
     let pic = ''; const like = !x.pic && /\bdo the same\b/i.test(x.text) ? L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop() : null;   // "Do the same for ..." with no picture of its own: the one to copy stays
     if (like) try { pic = `<div class="cpa-pic cpa-own">${like.pic()}</div>`; } catch (e) { /* no picture */ }
     try { if (x.pic) pic = `<div class="cpa-pic cpa-own">${x.pic()}</div>`; } catch (e) { console.warn('cpa pic', e); }
+    // a step with no picture after steps that had one: what its words name, else the picture of the step before stays (the small question picture came back and the work was gone)
+    if (!pic && !x.pic) { const kept = L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop(); if (kept) try { const h = (x.fall && x.fall()) || kept.pic(); if (h) pic = `<div class="cpa-pic cpa-own">${h}</div>`; } catch (e) { /* the slide's picture */ } }
     box.classList.toggle('cpa-ownpic', !!pic);   // the step has its own picture: the slide's picture steps aside until Write it (it sat under the step card, and did not show what the words say)
     const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
     pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || (i && L2[i - 1].stage === x.stage ? slidePic(st, true) : '');   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
