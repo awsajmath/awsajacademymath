@@ -784,7 +784,8 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-dmside.wy-dmon .tr-pad { order: 1; flex-wrap: wrap; } .wyt.dmstack.wy-dmside.wy-dmon .tr-pad button { flex: 1 0 17%; min-height: 46px; }
 /* while the keys show, the picture to look at keeps as much room as it can: the sum is in the card already, everything a size smaller */
 .wyt.dmstack:has(.tr-pad) .wy-dm .dm-t { line-height: 1.25; } .wyt.dmstack:has(.tr-pad) .tr-of { line-height: 1.1; }
-.wyt.dmstack.wy-thin:has(.tr-pad) .wy-eqn { display: none; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-mrow { padding: 4px 6px 0; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.wy-mode button, .wy-mi) { min-height: 44px; height: 44px; }
+@media (max-height: 900px) { .wyt.dmstack.wy-thin:has(.tr-pad) .wy-eqn { display: none; } }
+ .wyt.dmstack.wy-thin:has(.tr-pad) .wy-mrow { padding: 4px 6px 0; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.wy-mode button, .wy-mi) { min-height: 44px; height: 44px; }
 .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm { gap: 6px; padding-bottom: 6px; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-t { font-size: calc(18px * var(--z, 1)); }
 .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-card { padding: 5px 10px; min-height: 0; } .wyt.dmstack.wy-thin .tr-pad button { min-height: 44px; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.dm-back, .dm-next) { min-height: 46px; height: 46px; }
 .wyt.dmstack.wy-thin:has(.tr-pad) .tr-s { min-height: 1.35em; margin: 0 2px; }

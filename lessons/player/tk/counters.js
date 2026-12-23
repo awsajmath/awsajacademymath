@@ -281,7 +281,13 @@
     if ((m = q.match(/\b(\d+) (?:is )?(?:odd or even|even|odd)\b/i)) && +m[1] > 0 && +m[1] <= 40 && qn.every(x => x === +m[1] || x < +m[1] && /\d \+ \d/.test(q))) { const n = +m[1], o = n % 2 ? 'odd' : 'even'; if (!at || new RegExp(`${n} is ${o}`, 'i').test(at) || new RegExp(`^\\W*${o}\\b`, 'i').test(at)) J.push({ kind: 'even', n, r: o }); }
     return J;
   }
-  const jobs = (P, H) => { try { const R = window.AwsajCount.read(P), L = jobsOf(R); const M = L.length || !H ? L : setJobs(R, H); // "First 3. Now 5. How many got in?": the number that was added is the one to find
+  // a share said another way: "4 muffins fit in 1 box. How many boxes?" makes groups of 4; "Majid says half of 12 is 10" ends with its yes or no
+  const shared = (J, q) => { if (J.kind !== 'share' || J.role !== 'r' || J.dq) return J; const t = String(q || ''); let m;
+    if (!J.grp && !J.unit && J.k > 1 && new RegExp(`\\b${J.k} (?:[a-z]+ )?fit (?:in|on)\\b`, 'i').test(t)) return Object.assign({}, J, { grp: true });
+    if ((m = t.match(/(?:\bhalf|\bquarter|\bfourth|\bthird|1\/\d) of (\d+) (?:is|=) (\d+)(?!\d|\.\d)/i)) && +m[1] === J.w && /\byes\b.*\bno\b|\btrue\b.*\bfalse\b/i.test(t)) return Object.assign({}, J, { said: [m[2], +m[2] === J.r, /\btrue\b/i.test(t)] });
+    return J; };
+  const jobs = (P, H) => jobs0(P, H).map(J => shared(J, (P || {}).text));
+  const jobs0 = (P, H) => { try { const R = window.AwsajCount.read(P), L = jobsOf(R); const M = L.length || !H ? L : setJobs(R, H); // "First 3. Now 5. How many got in?": the number that was added is the one to find
     const fix = J => { if (J.kind !== 'sum' || J.op !== '+' || J.role !== 'r' || J.same || J.tf != null || J.a === J.b) return J; const n = numsOf(noNo(R.q).replace(/\b2 (?=groups|plates|parts|cards|dominoes|ways)/gi, '')), an = numsOf(R.at).concat((R.ans || []).map(Number)), q = v => n.includes(v); return q(J.r) && !q(J.b) && !/[+=]/.test(R.q) && (q(J.a) ? an.includes(J.b) : an[0] === J.b) ? Object.assign({}, J, { role: 'b' }) : J; };
     const F = /\b[a-z] \+ [a-z] = \d/.test(R.q || '') ? [] : M.filter(J => !off(J, R)).map(fix); return F.length ? F : moreJobs(R, H); } catch (e) { return []; } };
 
@@ -577,7 +583,7 @@
       if (J.role === 'w') { go(`${u} 1 group has ${SP('o', r)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, it: mk(r, 'o').map(t => Object.assign(t, { g: 0 })) })); go(`Every group has ${SP('o', r)}.`, d => { for (let i = 1; i < g; i++) d.it.push(...mk(r, 'o', 0, i * r).map(t => Object.assign(t, { g: i }))); }); go(`${g} groups of ${r} make ${SP('a', wh)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [(i + 1) * r, i === g - 1 ? 'a' : 'g']; }); return st; }
       go(`Put out ${SP('y', wh)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, pile: 1, gs: 0, it: mk(wh) })); go(u, d => { d.gs = g; });
       go('Share: 1 to each group, again and again.', d => { d.it.forEach((t, i) => { t.g = i % g; t.at = Math.floor(i / g); t.c = 'o'; }); });
-      go(J.dq ? `Every group has ${SP('a', r)}.<br>So double ${SP('a', r)} is ${wh}.` : J.role === 'k' ? `There are ${SP('a', g)} groups of ${r}.` : `Every group has ${SP('a', r)}.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [r, 'a']; }); return st; }
+      go(J.dq ? `Every group has ${SP('a', r)}.<br>So double ${SP('a', r)} is ${wh}.` : J.role === 'k' ? `There are ${SP('a', g)} groups of ${r}.` : `Every group has ${SP('a', r)}.${J.said ? `<br>${J.said[1] ? `${J.said[0]} is right.` : `It is ${r}, not ${J.said[0]}.`} ${SP('a', J.said[2] ? (J.said[1] ? 'True' : 'False') : J.said[1] ? 'Yes' : 'No')}.` : ''}`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [r, 'a']; }); return st; }
     if (k === 'times' || k === 'groups' || k === 'skip') {
       let g = J.k, m = J.m, n = J.r; if (k === 'skip') { m = J.d; n = J.n; g = n / m; } if (k === 'groups') n = g * m;
       if (!(g >= 1 && g <= 10 && m >= 1 && m <= 10 && n <= 100)) return null;
