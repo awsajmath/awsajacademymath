@@ -189,8 +189,13 @@ html.aplus.ly44 #apPen .ap-rb.on{background:var(--ly-gold);color:var(--ly-ink);b
 html.aplus.ly44 #apPen .ap-rb .mini{top:6px;right:12px;border:1.5px solid #fff}
 html.aplus.ly44 #apPen .ap-rviews{display:none!important}
 html.aplus.ly44 #apPen .ap-rfs{margin-top:auto}
-html.aplus.ly44 #apPen .ap-fly{left:78px;color:var(--c-ink)}
-html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:78px}
+html.aplus.ly44 #apPen .ap-fly{color:var(--c-ink)}
+html.aplus.ly44 #apPen .ap-fly{left:112px}
+html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:112px}
+html.aplus.ly44 #apPen .ap-opt{left:70px;border-color:var(--ly-ink);background:var(--ly-gold);color:var(--ly-ink)}
+html.aplus.ly44.ap-penR #apPen .ap-opt{left:auto;right:70px}
+html.aplus.ly44 #apPen .ap-arr{left:82px}
+html.aplus.ly44.ap-penR #apPen .ap-arr{left:auto;right:82px}
 html.aplus.ly44.ap-penR #apdeck{right:72px}
 html.aplus.ly44.ap-deckL #apdeck{left:72px}
 html.aplus.ly44.ap-deckL.ap-penR #apdeck{left:0}

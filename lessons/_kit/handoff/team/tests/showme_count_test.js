@@ -197,7 +197,7 @@ const sums = t => { const bad = []; for (const m of t.replace(/−/g, '-').match
   const b = await chromium.launch(), fails = [], by = {}; let n = 0, steps = 0, moves = 0;
   CASES.filter(c => !ONLY || c[0] === ONLY || c[0].startsWith(ONLY + '-')).filter(PART).forEach(c => (by[c[1]] = by[c[1]] || []).push(c));
   for (const l in by) {
-    const cx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await cx.newPage(), errs = [];
+    const cx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await cx.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });   // one press a step; ask_why_test.js checks the questions
     await cx.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
     p.on('pageerror', e => errs.push(String(e).slice(0, 160))); await p.route(/^https?:\/\/(?!127)/, r => r.fulfill({ status: 204, body: '' }));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${l}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajTK, null, { timeout: 40000 }); await p.waitForTimeout(500);

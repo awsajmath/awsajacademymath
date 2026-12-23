@@ -154,14 +154,15 @@
   let pins = (() => { try { const v = JSON.parse(localStorage.getItem(PINK) || '[]'); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; } catch (e) { return []; } })();
   const savePins = () => { try { localStorage.setItem(PINK, JSON.stringify(pins)); } catch (e) { } };
   function togglePin(id) { pins = pins.includes(id) ? pins.filter(x => x !== id) : pins.concat(id); savePins(); build(); openMenu(true); }
-  function resetPins() { pins = []; savePins(); build(); openMenu(true); }
+  function resetPins() { pins = []; savePins(); if (window.AwsajAplus && window.AwsajAplus.resetRail) window.AwsajAplus.resetRail(); build(); openMenu(true); }
 
   /* ---------------------------------------------------------------- build */
   let bar, menu;
   let pinRail = [];
   const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing' };   // short rail words (the rail is 72 px)
   // the pinned buttons as rail buttons (word under the icon, like Pointer and Pen); aplus.js puts them under Undo / Redo
-  const railPinsHtml = () => pinRail.length ? '<hr><i class="ap-rg" aria-hidden="true">Pinned</i>' + pinRail.map(it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${icon(it.ic)}</button>`).join('') : '';
+  const railPin = it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${it.svg || icon(it.ic)}</button>`;
+  const railPinList = () => pinRail.map(it => ({ id: it.id, html: railPin(it) }));      // one by one: a teacher can put them in another order (aplus.js Arrange)
   const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${it.svg || icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
@@ -197,7 +198,8 @@
     // the one-top-bar layout (ly44): pinned buttons go on the pen rail at the left (aplus.js asks railPins()), which always
     // shows; the bottom bar folds away behind "Buttons" in the PDF view, so pins put there looked like they did nothing (Tim 22 Dec)
     const toRail = !!(ly && window.AwsajAplus && window.AwsajAplus.railRender);
-    pinRail = toRail ? pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())) : [];
+    const ONRAIL = ['point', 'hl', 'undo'];         // the rail has these itself: a pin would show the same button twice
+    pinRail = toRail ? pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP()) && !ONRAIL.includes(it.id)) : [];
     if (!toRail) pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
     if (window.AwsajAplus && window.AwsajAplus.railRender) setTimeout(() => window.AwsajAplus.railRender(), 0);
     const rail = document.getElementById('apPen');
@@ -212,12 +214,12 @@
       m += `<div class="sb-g"><div class="sb-gh">${g}</div><div class="sb-gl">`;
       its.forEach(it => {
         m += `<div class="sb-mi" data-mi="${it.id}"><button type="button" class="sb-mb" role="menuitem" data-sb="${it.id}" title="${esc(it.title || it.label)}">${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>` +
-          `<button type="button" class="sb-pin${pins.includes(it.id) ? ' on' : ''}" data-pin="${it.id}" aria-pressed="${pins.includes(it.id)}" title="${pins.includes(it.id) ? 'Take it off the toolbar' : 'Put it on the toolbar'}" aria-label="${pins.includes(it.id) ? 'Unpin' : 'Pin'} ${esc(it.label)}">${icon('pin')}</button></div>`;
+          (toRail && ONRAIL.includes(it.id) ? '' : `<button type="button" class="sb-pin${pins.includes(it.id) ? ' on' : ''}" data-pin="${it.id}" aria-pressed="${pins.includes(it.id)}" title="${pins.includes(it.id) ? 'Take it off the toolbar' : 'Put it on the toolbar'}" aria-label="${pins.includes(it.id) ? 'Unpin' : 'Pin'} ${esc(it.label)}">${icon('pin')}</button>`) + '</div>';
         if (it.special === 'colors') m += '<div class="sb-colors" id="sbColors"></div>';
       });
       m += '</div></div>';
     });
-    m += `<div class="sb-foot"><span>${icon('pin')} Pin a button to keep it on the toolbar.</span><button type="button" class="sb-reset" id="sbReset">${icon('rotate-ccw')}<span>Reset toolbar</span></button></div>`;
+    m += `<div class="sb-foot"><span>${icon('pin')} Pin a button to keep it on the toolbar.</span>${window.AwsajAplus && window.AwsajAplus.arrange ? `<button type="button" class="sb-reset" id="sbArr">${icon('grip')}<span>Arrange the pen bar</span></button>` : ''}<button type="button" class="sb-reset" id="sbReset">${icon('rotate-ccw')}<span>Reset toolbar</span></button></div>`;
     menu.innerHTML = m;
     if (window.AwsajLooks) window.AwsajLooks.menu(menu);      // the Look block at the top of More (looks.js)
     fillColors(); sync(); fitBar();
@@ -260,6 +262,7 @@
   function onMenu(e) {
     const pin = e.target.closest('[data-pin]'); if (pin) { e.stopPropagation(); return togglePin(pin.dataset.pin); }
     if (e.target.closest('#sbReset')) return resetPins();
+    if (e.target.closest('#sbArr')) { openMenu(false); window.AwsajAplus.arrange(true); return; }
     const sw = e.target.closest('[data-sw]'); if (sw) { press(document.querySelectorAll('#bar .sw')[+sw.dataset.sw]); const t = P().setTool; if (t && !/pen|hl/.test(P().tool ? P().tool() : '')) press(inkSel('pen')()); fillColors(); later(); return; }
     const sz = e.target.closest('[data-sz]'); if (sz) { press(document.querySelectorAll('#bar .sz')[+sz.dataset.sz]); fillColors(); return; }
     const b = e.target.closest('[data-sb]'); if (!b || b.disabled) return;
@@ -359,6 +362,6 @@
     const dk = $('#apdeck'); if (dk) new MutationObserver(later).observe(dk, { attributes: true, attributeFilter: ['class'] });
     setTimeout(fillColors, 1500);
   })();
-  Object.assign(B, { railPins: railPinsHtml });
+  Object.assign(B, { railPinList });
   Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, isOpen: () => !!(menu && !menu.hidden), rebuild: () => build(), sync: () => sync(), reset: resetPins, pin: togglePin });
 })();

@@ -505,7 +505,6 @@
     steps.push({ say: `Make ${SP('y', F(S0.aU))}: ${parts(S0, 0)}.<br>` + (add ? `Make ${SP('y', F(S0.bU))}: ${parts(S0, 1)}.` : `We take away ${SP('y', F(S0.bU))}: ${parts(S0, 1)}.`), run: () => {} });
     // play the tool's own steps on a copy, and word each one
     const X = JSON.parse(JSON.stringify(S0)), runOne = S => { const t = nextStep(S); if (t && !t.stuck) t.run(); };
-    let many = 2; { const Y = JSON.parse(JSON.stringify(S0)); for (let i = 0; i < 20; i++) { const t = nextStep(Y); if (!t || t.stuck) break; t.run(); many++; } }
     for (let i = 0; i < 20; i++) {
       const st = nextStep(X); if (!st) break; if (st.stuck) return null;
       let say;
@@ -525,17 +524,13 @@
       }
       st.run();
       const e = st.e, hi = st.x ? ['.b10-p.new', `[data-cell="0:${e}"]`] : [`[data-cell="0:${e}"]`, `[data-dig="${e}"]`];
-      const pv = steps[steps.length - 1];
-      // more than 6 steps: the exchange goes with the step it belongs to
-      if (many > 6 && st.x && steps.length > 1 && (add || pv.x)) { const r0 = pv.run; pv.run = S => { r0(S); runOne(S); }; pv.x = 1; pv.say += '<br>' + (add ? `Exchange 10 ${PL[e][2]} for 1 ${PL[e + 1][1]}.` : say.replace(/^.*<br>/, '').replace('Exchange', 'Then exchange')); pv.hi = hi; continue; }
       steps.push({ say, hi, x: st.x, e, run: runOne });
     }
     if (!near(valOf(X, rowU(X, 0)), R) || steps.length < 2) return null;
     const wl = W.steps[W.steps.length - 1].say, last = `Now we have ${parts(X, 0, sp)}.<br>` + wl.slice(wl.indexOf('<br>') + 4), l0 = /^(.*?<br>)Make /.exec(W.steps[0].say); if (l0) steps[0].say = l0[1] + steps[0].say;
-    // the answer gets its own step (one idea a step), even when that makes 7
-    if (steps.length + 1 <= 7) steps.push({ say: last, run: () => {} });
-    else { const L = steps[steps.length - 1]; L.say += '<br>' + last; }
-    if (steps.length > 7) return null;
+    // every exchange and the answer get their own step (one idea a step)
+    steps.push({ say: last, run: () => {} });
+    if (steps.length > 16) return null;
     const eq = W.eq;
     // each row's digits are written under its blocks; the last place worked out stays ? until the answer step
     const lastE = steps.length - 2;
