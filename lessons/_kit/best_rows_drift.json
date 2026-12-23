@@ -12388,211 +12388,6 @@ null
 "post": ""
 }
 ],
-"g4-multiples": [
-{
-"from": [
-{
-"k": "countingstick",
-"step": 10,
-"start": 0
-},
-{
-"k": "hundred",
-"end": 100,
-"multiples": 10
-},
-{
-"k": "datatable",
-"cols": [
-"Reem: of 3 and 5?",
-"Jassim: of 2 and 10?"
-],
-"rows": [
-"10",
-"20",
-"30"
-],
-"data": [
-[
-"?",
-"?"
-],
-[
-"?",
-"?"
-],
-[
-"?",
-"?"
-]
-],
-"answers": [
-"no",
-"yes",
-"no",
-"yes",
-"yes",
-"yes"
-],
-"corner": "Multiples of 10",
-"work": {
-"do": "table",
-"head": [
-"Multiples of 10",
-"Reem: of 3 and 5?",
-"Jassim: of 2 and 10?"
-],
-"rows": [
-[
-"10",
-"no@1",
-"yes@1"
-],
-[
-"20",
-"no@1",
-"yes@1"
-],
-[
-"30",
-"yes@2",
-"yes@2"
-]
-],
-"hl": [
--1,
-[
-0,
-1
-],
-2
-],
-"say": [
-"Jassim's number is a multiple of 10. {Try 10, 20, 30}.",
-"10 and 20 are in the 5 times table, but not in the 3 times table. |Not Reem's|.",
-"30 = 3 × 10 and 30 = 5 × 6. It works for both. [Yes, 30]. // 60 and 90 work too. // Both can think of *30*."
-],
-"eq": [
-"The same number?",
-"Yes, 30"
-],
-"ring": [
-2,
-0
-],
-"ans": 30
-}
-}
-],
-"to": [
-{
-"k": "countingstick",
-"step": 10,
-"start": 0
-},
-{
-"k": "datatable",
-"cols": [
-"Reem: of 3 and 5?",
-"Jassim: of 2 and 10?"
-],
-"rows": [
-"10",
-"20",
-"30"
-],
-"data": [
-[
-"?",
-"?"
-],
-[
-"?",
-"?"
-],
-[
-"?",
-"?"
-]
-],
-"answers": [
-"no",
-"yes",
-"no",
-"yes",
-"yes",
-"yes"
-],
-"corner": "Multiples of 10",
-"work": {
-"do": "table",
-"head": [
-"Multiples of 10",
-"Reem: of 3 and 5?",
-"Jassim: of 2 and 10?"
-],
-"rows": [
-[
-"10",
-"no@1",
-"yes@1"
-],
-[
-"20",
-"no@1",
-"yes@1"
-],
-[
-"30",
-"yes@2",
-"yes@2"
-]
-],
-"hl": [
--1,
-[
-0,
-1
-],
-2
-],
-"say": [
-"Jassim's number is a multiple of 10. {Try 10, 20, 30}.",
-"10 and 20 are in the 5 times table, but not in the 3 times table. |Not Reem's|.",
-"30 = 3 × 10 and 30 = 5 × 6. It works for both. [Yes, 30]. // 60 and 90 work too. // Both can think of *30*."
-],
-"eq": [
-"The same number?",
-"Yes, 30"
-],
-"ring": [
-2,
-0
-],
-"ans": 30
-}
-},
-{
-"k": "sortcircles",
-"type": "venn",
-"rules": [
-"multiple of 15",
-"multiple of 10"
-],
-"items": [
-10,
-15,
-20,
-30,
-45,
-60
-]
-}
-],
-"pre": "</div><h5>Teacher words</h5><p>“The number must be on both lists.”</p></details>",
-"post": ""
-}
-],
 "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier": [
 {
 "from": [
@@ -13651,6 +13446,70 @@ null
 }
 ],
 "pre": "cher words</h5><p>“Each quarter splits into 2 eighths. 1/4 = 2/8.”</p></details>",
+"post": ""
+}
+],
+"g4-subtract-whole-numbers-with-more-than-four-digits": [
+{
+"from": [
+{
+"k": "barmodel",
+"mode": "partwhole",
+"whole": 22658,
+"parts": [
+3600,
+"?"
+],
+"answer": 19058
+},
+{
+"k": "pvchart",
+"digits": "22658"
+},
+{
+"k": "barbuilder",
+"story": "A family has QR 22,658. They spend QR 3,600 on a holiday. How much money is left?",
+"target": {
+"mode": "partwhole",
+"whole": 22658,
+"parts": [
+3600,
+"?"
+],
+"answer": 19058
+}
+}
+],
+"to": [
+{
+"k": "barmodel",
+"mode": "partwhole",
+"whole": 22658,
+"parts": [
+3600,
+"?"
+],
+"answer": 19058
+},
+{
+"k": "pvchart",
+"digits": "22658"
+},
+{
+"k": "barbuilder",
+"story": "A family has QR 22,658. They spend QR 3,600 on a trip. How much money is left?",
+"target": {
+"mode": "partwhole",
+"whole": 22658,
+"parts": [
+3600,
+"?"
+],
+"answer": 19058
+}
+}
+],
+"pre": "><p>“Spend means take away. Line up the ones: 3,600 has 4 digits.”</p></details>",
 "post": ""
 }
 ],
