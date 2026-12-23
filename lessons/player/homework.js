@@ -32,7 +32,7 @@
         if (x.status === 200) flu = P.applyFluency(F, JSON.parse(x.responseText));
       }
       F.generic = Object.assign({}, F.generic, { teacher: Object.assign({}, (F.generic || {}).teacher, { launch: ['Say: "This is your homework. Do the quick facts first. Then do the other problems."'] }) });
-      const B = P.build(d, F, false, src, null, null, flu, { pfx: 'hw', name: 'Homework' });
+      const B = P.build(d, F, false, src, null, null, flu, { pfx: 'hw', name: 'Homework', color: '#1E6B2E' });
       const n0 = stage.querySelectorAll('section').length, last = [...stage.querySelectorAll(':scope > section')].pop();
       const pad = (k, v) => { const a = L[k] = Array.isArray(L[k]) ? L[k] : []; while (a.length < n0) a.push(''); a.push(...v); };
       last.insertAdjacentHTML('afterend', B.stage.join(''));
@@ -46,6 +46,20 @@
          print: B.print, printKey: B.printKey,
         support: sup ? B.print.replace(encodeURIComponent(src), encodeURIComponent(sup)) : '' });
       addEventListener('load', () => P.afterPlayer());
+      // each question as big as its slide allows (the lesson's own slides: fillSlide in player.js). A question with a drawing
+      // fills the slide by itself (paper.css .pp-fig) and is only made smaller when it does not fit
+      const fits = c => { const b = c.getBoundingClientRect(); return [...c.querySelectorAll('.pp-ch, .pp-pr, .pp-seq, .pp-aline > *, .pp-box, .pp-choices, .pp-circle > span, .pp-column, .pp-chs, .pp-wline')].every(x => { const r = x.getBoundingClientRect(); return !r.width || (r.left >= b.left - 1 && r.right <= b.right + 1 && r.top >= b.top - 1 && r.bottom <= b.bottom + 1); }); };
+      const fit = c => {
+        if (!c.offsetWidth) return;
+        const words = ((c.querySelector('.pp-pr') || {}).textContent || '').trim().length;
+        let z = c.querySelector('.pp-fig, .pp-fpic, .pp-pic, .pp-side') || c.matches('.pp-side') ? 1 : words > 60 ? 1.2 : words > 26 ? 1.5 : 2.2;
+        c.style.zoom = z; let k = 1; c.style.removeProperty('--cf');
+        if (c.querySelector('.pp-circle') && !c.querySelector('.pp-circle svg')) while (k > .4 && !fits(c)) c.style.setProperty('--cf', k = +(k - .05).toFixed(2));      // words to circle: they get smaller before the question does
+        for (c.style.zoom = z; z > .5 && !fits(c); c.style.zoom = z) z = +(z - .05).toFixed(2);
+      };
+      const seen = new ResizeObserver(es => es.forEach(e => fit(e.target)));
+      stage.querySelectorAll('section[data-sec="Homework"] .pp-card').forEach(c => seen.observe(c));
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => stage.querySelectorAll('section.on[data-sec="Homework"] .pp-card').forEach(fit));
       // Show answer in the PDF view (magic.js): on the homework page (its frame), each answer in red in its own place
       const RED = '#C62828', GP = L.guideProblems;
       const mark = el => { el.dataset.hwRev = '1'; el.style.outline = '3px solid ' + RED; el.style.outlineOffset = '2px'; el.style.borderRadius = '10px'; };
