@@ -25974,53 +25974,6 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const nnV = s => +String(s).replace('−', '-');
   const nnF = v => v < 0 ? '−' + (-v) : String(v);
   const nnFill = c => c === RED ? '#FDECEC' : c === BLUE ? '#E8F0FB' : '#fff';
-  // a number line through the slots vals (evenly spaced, or by value with o.prop). o.vert: up and down (vals[0] at the bottom).
-  // o.lab [i] numbers printed (default all), o.box [i] empty boxes, o.q i a gold ? in place of the number, o.dots {i: color},
-  // o.arcs [{a, b, lab}] gold jumps from slot a to slot b, o.cap a word over the line (°C), o.side {i: word} beside a slot
-  function nnDraw(vals, o) {
-    o = o || {}; const n = vals.length, vert = !!o.vert, span = vals[n - 1] - vals[0];
-    const pos = i => n === 1 ? 0 : o.prop ? (vals[i] - vals[0]) / span : i / (n - 1);
-    const lab = new Set(o.lab || vals.map((_, i) => i)), box = new Set(o.box || []), dots = o.dots || {};
-    const zi = vals.indexOf(0);
-    let s = defs;
-    if (!vert) {
-      const x0 = 46, x1 = 594, sp = (x1 - x0) / Math.max(1, n - 1), X = i => x0 + pos(i) * (x1 - x0);
-      const arcH = (o.arcs || []).length ? Math.min(70, 26 + Math.max(...o.arcs.map(r => Math.abs(X(r.b) - X(r.a)))) * .22) : 0;
-      const Y = 40 + arcH + ((o.arcs || []).some(r => r.lab) ? 30 : 0), fs = o.prop ? 22 : sp < 40 ? 17 : sp < 52 ? 20 : 24;
-      s += `<line x1="${x0 - 26}" x2="${x1 + 26}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-      vals.forEach((v, i) => { const z = i === zi; s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y - (z ? 17 : 11)}" y2="${Y + (z ? 17 : 11)}" stroke="${INK}" stroke-width="${z ? 3.4 : 2.2}"/>`; });
-      vals.forEach((v, i) => { const x = X(i), c = dots[i];
-        if (box.has(i)) { const w = Math.min(50, sp - 6); s += `<rect x="${x - w / 2}" y="${Y + 22}" width="${w}" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; }
-        else if (o.q === i) s += txt(x, Y + 40, '?', { size: 28, w: 800, fill: GOLD });
-        else if (lab.has(i)) { if (c) { const w = Math.max(38, nnF(v).length * fs * .62 + 12); s += `<rect x="${x - w / 2}" y="${Y + 22}" width="${w}" height="36" rx="6" fill="${nnFill(c)}" stroke="${c}" stroke-width="2.4"/>`; }
-          s += txt(x, Y + 40, nnF(v), { size: fs, w: i === zi || c ? 700 : 500, fill: c || INK }); }
-        if (c) s += `<circle cx="${x}" cy="${Y}" r="8" fill="${c}"/>`; });
-      (o.arcs || []).forEach(r => { const a = X(r.a), b = X(r.b), h = Math.min(70, 26 + Math.abs(b - a) * .22), m = (a + b) / 2;
-        s += `<path d="M${a} ${Y - 8}Q${m} ${Y - 8 - h * 1.6} ${b + (b > a ? -3 : 3)} ${Y - 9}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
-        if (r.lab) { const w = Math.max(40, String(r.lab).length * 13 + 16); s += `<rect x="${m - w / 2}" y="${Y - 8 - h * .8 - 44}" width="${w}" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, Y - 8 - h * .8 - 29, r.lab, { size: 19, fill: '#6E4300' }); } });
-      return svg(640, Y + 70, s);
-    }
-    const L = o.prop ? 400 : Math.min(48, 440 / Math.max(1, n - 1)) * Math.max(1, n - 1), sp = n > 1 ? L / (n - 1) : 40, top = o.cap ? 52 : 26, Y = i => top + (1 - pos(i)) * L;
-    const arcW = (o.arcs || []).length ? Math.min(90, 26 + Math.max(...o.arcs.map(r => Math.abs(Y(r.b) - Y(r.a)))) * .2) : 0, labW = (o.arcs || []).some(r => r.lab) ? 56 : 0;
-    const X = 40 + labW + arcW + 10, fs = o.prop ? 22 : sp < 22 ? 15 : sp < 30 ? 18 : 22;
-    if (o.cap) s += txt(X, 20, o.cap, { size: 20, w: 600, fill: '#5F6B7A' });
-    s += `<line x1="${X}" x2="${X}" y1="${top - 16}" y2="${top + L + 16}" stroke="${INK}" stroke-width="3"/>`;
-    vals.forEach((v, i) => { const z = i === zi; s += `<line x1="${X - (z ? 17 : 11)}" x2="${X + (z ? 17 : 11)}" y1="${Y(i)}" y2="${Y(i)}" stroke="${INK}" stroke-width="${z ? 3.4 : 2.2}"/>`; });
-    let wMax = 0;
-    vals.forEach((v, i) => { const y = Y(i), c = dots[i], lx = X + 24;
-      if (box.has(i)) { const h = Math.min(34, sp - 4); s += `<rect x="${lx}" y="${y - h / 2}" width="54" height="${h}" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; wMax = Math.max(wMax, 60); }
-      else if (o.q === i) { s += txt(lx + 4, y + 1, '?', { size: Math.max(20, fs + 4), w: 800, fill: GOLD, anchor: 'start' }); wMax = Math.max(wMax, 24); }
-      else if (lab.has(i)) { const w = nnF(v).length * fs * .62 + 12;
-        if (c) s += `<rect x="${lx - 4}" y="${y - Math.min(17, sp / 2)}" width="${w}" height="${Math.min(34, sp)}" rx="6" fill="${nnFill(c)}" stroke="${c}" stroke-width="2.4"/>`;
-        s += txt(lx + 2, y + 1, nnF(v), { size: fs, w: i === zi || c ? 700 : 500, fill: c || INK, anchor: 'start' }); wMax = Math.max(wMax, w); }
-      if (c) s += `<circle cx="${X}" cy="${y}" r="8" fill="${c}"/>`;
-      if (o.side && o.side[i]) { s += txt(X + 24 + wMax + 14, y + 1, o.side[i], { size: 18, w: 600, fill: '#5F6B7A', anchor: 'start' }); } });
-    (o.arcs || []).forEach(r => { const a = Y(r.a), b = Y(r.b), w = Math.min(90, 26 + Math.abs(b - a) * .2), m = (a + b) / 2;
-      s += `<path d="M${X - 8} ${a}Q${X - 8 - w * 1.6} ${m} ${X - 9} ${b + (b > a ? -3 : 3)}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
-      if (r.lab) { const lw = Math.max(40, String(r.lab).length * 13 + 16); s += `<rect x="${X - 8 - w * .8 - lw - 6}" y="${m - 15}" width="${lw}" height="30" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(X - 8 - w * .8 - lw / 2 - 6, m + 1, r.lab, { size: 19, fill: '#6E4300' }); } });
-    const sideW = o.side ? Math.max(...Object.values(o.side).map(t => String(t).length * 10)) + 20 : 0;
-    return svg(Math.max(220, X + 24 + wMax + sideW + 20), top + L + 30, s);
-  }
   // the card's own picture: a number line (across, or up and down) or a row of tiles, with numbers and empty boxes.
   // -> {kind: 'line' | 'row', vert, vals: [v], lab: [i], box: [i]} with equal integer steps, or null
   function nnPic(el) {
@@ -26069,16 +26022,79 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return { kind: 'row', vert: false, vals, lab: lab.map(x => x[0]), box };
   }
   const nnRange = (lo, hi) => Array.from({ length: hi - lo + 1 }, (_, i) => lo + i);
-  // a paper number strip: one box for each number lo..hi; lab: numbers written in, gold: empty boxes outlined gold, clip: a clip on a number (design check, 21 Dec)
-  function nnStrip(lo, hi, lab, gold, clip) {
-    const n = hi - lo + 1, bw = Math.min(60, 600 / n), X0 = (640 - n * bw) / 2, Y = clip != null ? 44 : 14, fs = bw < 26 ? 11 : bw < 34 ? 14 : bw < 46 ? 17 : 20;
-    let s = '';
-    for (let v = lo; v <= hi; v++) { const x = X0 + (v - lo) * bw, g = gold && gold.has(v), z = v === 0;
-      s += `<rect x="${x}" y="${Y}" width="${bw}" height="48" fill="${g ? '#FFF8E1' : z ? '#F1F4F8' : '#fff'}" stroke="${g ? GOLD : INK}" stroke-width="${g ? 2.8 : 1.8}"${g ? ' stroke-dasharray="6 4"' : ''}/>`;
-      if (lab.has(v)) s += txt(x + bw / 2, Y + 25, nnF(v), { size: fs, w: z ? 800 : 600 }); }
-    if (clip != null) { const x = X0 + (clip - lo) * bw + bw / 2; s += `<rect x="${x - 9}" y="${Y - 30}" width="18" height="40" rx="5" fill="#9AA5B1" stroke="${INK}" stroke-width="2"/>`; }
-    return svg(640, Y + 62, s);
-  }
+  /* the animated steps (23 Dec): 1 number line (or 1 paper strip) per problem, at the same place and size on every step */
+  const nnxSq = '#DCEAF9';
+  // the line. o.v: the marks; o.vert; o.strip: a paper strip of boxes; o.key: the numbers that get a mark on some step; o.only: the only numbers printed;
+  // o.mk {v: [kind, color]}: dot | clip | ring | box | neg | hot | fill | land; o.arcs [{a, b, lab, c}]; o.band [from, to]; o.side {v: word}; o.cap; o.right: pictures at the right of a line up and down; o.top: room for the jumps
+  function nnxLn(o) { const v = o.v, n = v.length, lo = v[0], hi = v[n - 1], V = !!o.vert, L = V ? (n > 20 ? 370 : 300) : 412, mk = o.mk || {}, A = o.arcs || [], sp = L / (hi - lo + (o.strip && !o.big ? 1 : 0)), top = o.top == null ? 62 : o.top, AX = V ? 104 : top, s0 = V ? 24 + (o.strip && !o.big ? sp / 2 : 0)   : (o.strip && !o.big ? 32 + sp / 2 : 32), P = x => V ? s0 + (hi - x) * sp : s0 + (x - lo) * sp;
+    const ln = x => nnF(x).length, W = V ? o.w || 500 : 476, H = V ? L + 46 : top + 58, key = (o.key || []).filter(x => x >= lo && x <= hi), gapU = n > 1 ? Math.min(...v.slice(1).map((x, i) => x - v[i])) * sp : 60; let lab, fs;
+    const need = (x, f) => V ? f * 1.08 : ln(x) * .6 * f + 4, fit = S => { S = [...S].sort((a, b) => a - b); let f = 26; for (let i = 1; i < S.length; i++) { const g = (S[i] - S[i - 1]) * sp; f = Math.min(f, V ? g / 1.08 : (g - 3) / ((ln(S[i]) + ln(S[i - 1])) * .3)); } return f; };
+    if (o.only) { lab = new Set(o.only); fs = fit(lab); } else { for (const k of [1, 2, 5, 10]) { const c = v.filter(x => x % k === 0); fs = Math.min(k > 1 ? 21 : 26, fit(c)); if (k === 1 && fs >= (V ? (o.strip ? 13 : 17) : o.strip ? 11 : 13)) { lab = new Set(v); break; } if (fs >= 15 && (k > 1 || !V) || k === 10) { lab = new Set(c.filter(x => key.includes(x) || !key.some(y => Math.abs(x - y) * sp < (need(x, fs) + need(y, V ? 24 : fs)) / 2 + 3)).concat(key)); break; } } }
+    fs = Math.max(11, fs); let s = defs; const S1 = o.strip && !o.big, NB = S1 && !V && sp < 21, S2 = S1 && !NB, th = NB ? 27 : S1 ? (V ? 64 : Math.max(44, Math.min(56, sp))) : 0, cel = Math.min(sp, 60), lp = NB ? AX + 45 : S1 ? AX + th / 2 : V ? AX + 20 : AX + 33;
+    if (o.band) { const a = P(o.band[0]), b = P(o.band[1]), q = Math.min(a, b), z = Math.abs(a - b); s += V ? `<rect x="${AX - 9}" y="${q}" width="18" height="${z}" fill="#A9CBF0"/>` : `<rect x="${q}" y="${AX - 9}" width="${z}" height="18" fill="#A9CBF0"/>`; }
+    if (S1) v.forEach(x => { const p = P(x), m = mk[x], g = m && /box|neg|hot|land/.test(m[0]), F = m && m[0] === 'fill' ? '#E8F0FB' : g ? '#FFF8E1' : x === 0 ? '#FFE9B0' : x < 0 ? nnxSq : '#fff'; s += V ? `<rect x="${AX}" y="${p - sp / 2}" width="${th}" height="${sp}" fill="${F}" stroke="${INK}" stroke-width="1.8"/>` : `<rect x="${p - sp / 2}" y="${AX}" width="${sp}" height="${th}" fill="${F}" stroke="${INK}" stroke-width="1.8"/>`; });
+    else { if (o.big && o.strip) s += V ? `<rect x="${AX - 13}" y="${s0 - 14}" width="26" height="${L + 28}" fill="#FFF8E1" stroke="${INK}" stroke-width="2"/>` : `<rect x="${s0 - 14}" y="${AX - 13}" width="${L + 28}" height="26" fill="#FFF8E1" stroke="${INK}" stroke-width="2"/>`;
+      else s += V ? `<line x1="${AX}" x2="${AX}" y1="${s0 - 16}" y2="${s0 + L + 16}" stroke="${INK}" stroke-width="3.4"/>` : `<line x1="${s0 - 17}" x2="${s0 + L + 17}" y1="${AX}" y2="${AX}" stroke="${INK}" stroke-width="3.4"/>`;
+      v.forEach(x => { const p = P(x), z = x === 0 ? 15 : lab.has(x) ? 10 : 6; s += V ? `<line x1="${AX - z}" x2="${AX + z}" y1="${p}" y2="${p}" stroke="${INK}" stroke-width="${x ? 2.4 : 4}"/>` : `<line x1="${p}" x2="${p}" y1="${AX - z}" y2="${AX + z}" stroke="${INK}" stroke-width="${x ? 2.4 : 4}"/>`; }); }
+    if (o.cap) s += txt(V ? AX - 40 : W - 20, V ? 14 : 14, o.cap, { size: 21, w: 700, fill: '#5F6B7A' });
+    const wordW = t => t.length * 12.4; let kt = 0;
+    v.forEach(x => { const p = P(x), m = mk[x], k = m && m[0], c = m && m[1], q = k === 'box' || k === 'hot' ? '?' : k === 'neg' ? '−?' : k === 'land' ? '?' : null; if (!q && !lab.has(x) && k !== 'fill') return; const T = q || nnF(x), f0 = Math.min(26, Math.max(fs, V || S2 ? 0 : 15)), f = q ? Math.max(f0, S2 ? 0 : 19) : V && !S1 && k ? Math.max(f0, 22) : f0, bw = S2 ? (V ? th : sp) - 5 : q ? Math.max(k === 'neg' ? 38 : 28, T.length * .62 * f + 13) : V ? T.length * .62 * f + 13 : Math.min(Math.max(28, T.length * .62 * f + 13), Math.max(T.length * .58 * f + 4, 2 * gapU - T.length * .58 * f - 6)), bh = S2 ? (V ? sp : th) - 5 : V ? Math.max(Math.min(sp - 2, 36), f + 3) : NB ? 28 : 38, cx = V ? (S1 ? lp : lp + bw / 2 - 2) : p, cy = V ? p : lp;
+      const bx = (st, w2, fl, da) => `<rect x="${cx - bw / 2}" y="${cy - bh / 2}" width="${bw}" height="${bh}" rx="7" fill="${fl}" stroke="${st}" stroke-width="${w2}"${da ? ' stroke-dasharray="6 4"' : ''}/>`;
+      if (k === 'ring') s += bx(GOLD, 3.6, '#FFF3C4'); else if (k === 'dot') s += bx(c, 3, nnFill(c)); else if (k === 'fill') s += bx(BLUE, 3, '#E8F0FB'); else if (k === 'hot') s += bx(GOLD, 4.4, '#FFE9A8'); else if (q) s += bx(GOLD, 2.8, '#FFF8E1', 1);
+      const tx = V && !S1 ? cx : cx; s += txt(tx, cy + 1, T, { size: f, w: x === 0 || k ? 800 : 600, fill: q ? '#B27700' : k === 'fill' ? BLUE : k === 'dot' ? c : INK }); if (k === 'ring' || k === 'hot') s += fdpG(kt++, cx - bw / 2, cy - bh / 2, bw, bh);
+      if (o.point === x) s += V ? `<path d="M${cx + bw / 2 + 46} ${p}H${cx + bw / 2 + 12}" fill="none" stroke="${GOLD}" stroke-width="6" marker-end="url(#cpaAh)"/>` : `<path d="M${p} ${AX - 50}V${AX - 18}" fill="none" stroke="${GOLD}" stroke-width="6" marker-end="url(#cpaAh)"/>`; });
+    v.forEach(x => { const m = mk[x], p = P(x); if (!m) return; if (m[0] === 'dot') s += V ? `<circle cx="${AX}" cy="${p}" r="9" fill="${m[1]}"/>` : `<circle cx="${p}" cy="${AX}" r="9" fill="${m[1]}"/>`; if (m[0] === 'clip' || m[2]) { const c = m[2] || m[1]; s += V ? `<rect x="${AX - 28}" y="${p - 7}" width="32" height="14" rx="6" fill="${c}" stroke="${INK}" stroke-width="2"/>` : `<rect x="${p - 7}" y="${AX - 24}" width="14" height="28" rx="6" fill="${c}" stroke="${INK}" stroke-width="2"/>`; } });
+    if (V && o.side) Object.keys(o.side).forEach(x => { s += txt(AX + 76, P(+x) + 1, o.side[x], { size: 22, w: 700, fill: '#5F6B7A', anchor: 'start' }); });
+    const of = S1 ? 4 : 10; A.forEach(r => { const a = P(r.a), b = P(r.b), z = Math.abs(b - a), h = r.h || Math.min(V ? 52 : 46, 22 + z * .2), m = (a + b) / 2, e = b > a ? -2 : 2, c = r.c || GOLD, lf = r.lab && String(r.lab).length < 3 && z < 34 ? Math.min(20, Math.max(13, z * .72)) : 23; s += V ? `<path d="M${AX - of} ${a}Q${AX - of - h * 1.5} ${m} ${AX - of - 1} ${b + e}" fill="none" stroke="${c}" stroke-width="3.8" marker-end="url(#cpaAh)"/>` : `<path d="M${a} ${AX - of}Q${m} ${AX - of - h * 1.5} ${b + e} ${AX - of - 1}" fill="none" stroke="${c}" stroke-width="3.8" marker-end="url(#cpaAh)"/>`; if (r.lab != null) s += V ? txt(AX - of - h * .75 - 6, m + 1, r.lab, { size: lf, w: 800, fill: r.lab === '?' ? GOLD : '#6E4300', anchor: 'end' }) : txt(m, AX - of - h * .75 - lf * .62, r.lab, { size: lf, w: 800, fill: r.lab === '?' ? GOLD : '#6E4300' }); });
+    if (V && o.right) { const R = hcxStack(o.right, 14), z = hcxSz(R), k = Math.min(1.3, 204 / z[0]); s += `<g transform="translate(${394 - z[0] * k / 2} ${(H - z[1] * k) / 2}) scale(${k})">${R.replace(/^<svg[^>]*>|<\/svg>$/g, '')}</g>`; }
+    return svg(W, H, s); }
+  const nnxE = () => svg(20, 54, ''), nnxQ = (s, a) => fmrLine(dhxL(s, a));
+  const nnxStory = (L, ring) => hcxStack(L.map(t => { const P = t.split(/(\[−?\d+\]|\?)/).filter(Boolean), z = 34; let x = 14, s = ''; P.forEach(p => { const m = /^\[(−?\d+)\]$/.exec(p), q = m ? m[1] : p, w = [...q].reduce((a, ch) => a + (ch === ' ' ? .34 : /[.,:il°]/.test(ch) ? .34 : /[mw]/.test(ch) ? .92 : /[a-z]/.test(ch) ? .63 : .68) * z, 0) + (m ? 26 : 0); if (m && ring) s += `<rect x="${x}" y="4" width="${w}" height="48" rx="24" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4"/>`; s += txt(x + w / 2, 29, q.trim(), { size: z, fill: q === '?' ? GOLD : INK }); x += w; }); return svg(x + 14, 58, s); }), 8);
+  // choices in a row or one under the other; on: the one circled in blue; hot: ? on the row
+  const nnxCh = (L, on, col, hot) => { let x = 6, s = ''; const P = L.map(t => t.length * 17 + 34); L.forEach((t, i) => { const w = col ? Math.max(...P) : P[i], X = col ? 6 : x, Y = col ? 6 + i * 66 : 6; s += `<rect x="${X}" y="${Y}" width="${w}" height="52" rx="26" fill="${on === i ? '#E8F0FB' : '#fff'}" stroke="${on === i ? BLUE : hot ? GOLD : MUTE}" stroke-width="${on === i ? 5 : hot ? 3.6 : 2}"/>` + txt(X + w / 2, Y + 27, t, { size: 28, w: 800, fill: on === i ? BLUE : INK }); x += w + 12; }); return svg(col ? Math.max(...P) + 12 : x - 6, col ? L.length * 66 : 64, s); };
+  const nnxU = (a, b, all) => { const n = Math.abs(b - a), d = b > a ? 1 : -1; return Array.from({ length: n }, (_, i) => ({ a: a + i * d, b: a + (i + 1) * d, lab: i + 1 })); };
+  // every picture of a problem, by the words of its step
+  function nnxPics(K) { const nm = s => [...String(s).matchAll(/(?<![\d])[−]?\d+/g)].map(x => nnV(x[0]));
+    if (K.k === 'fill') { const { vals, order, box, d, back, across, vert, dirV } = K, sg = back ? '−' : '+', bx = new Set(box.map(i => vals[i])), S = order.map(i => vals[i]), lo = Math.min(...vals), hi = Math.max(...vals), n0 = lo < 0 && hi > 0 && !vals.includes(0), known = S.filter(x => !bx.has(x)), T = n0 ? nnRange(lo, hi) : S.slice().sort((a, b) => a - b), only = n0 ? T.filter(x => vals.includes(x) || x === 0) : T, lb = (a, b) => `${b > a ? '+' : '−'}${Math.abs(b - a)}`;
+      const nxt = S.slice(1).map((b, i) => [S[i], b]), into = across ? [...bx].map(x => [bx.has(x - d) || x - d < lo ? x + d : x - d, x]).sort((p, q) => p[1] - q[1]) : nxt.filter(p => bx.has(p[1])), kp = nxt.filter(p => !bx.has(p[0]) && !bx.has(p[1])), arc = P => P.map(([a, b]) => ({ a, b, lab: lb(a, b) })), sp1 = P => P.flatMap(([a, b]) => a * b < 0 && d > 1 && !bx.has(a) ? [{ a, b: 0, lab: String(Math.abs(a)) }, { a: 0, b, lab: String(Math.abs(b)) }] : [{ a, b, lab: lb(a, b) }]);
+      const top = vert ? 0 : 72, all1 = kp.concat(into), dr = o => nnxLn({ v: T, only, vert, w: 230, top, band: o.band, arcs: o.arcs, mk: Object.fromEntries(S.map(x => [x, bx.has(x) ? (o.fill === 1 || o.fill && o.fill.has(x) ? ['fill'] : o.hot === 1 || o.hot === x ? ['hot'] : [o.neg && x < 0 ? 'neg' : 'box']) : o.ring && o.ring.has(x) ? ['ring'] : null]).filter(x => x[1])) });
+      const st = nnRange(lo, hi), so = st.filter(x => known.includes(x) || x === 0 || bx.has(x)), f0 = S.find(x => !bx.has(x)), go = f0 + (back ? -d : d), strip = o => nnxLn({ v: st, only: so, strip: 1, vert, w: 230, top: 76, arcs: o.arcs, mk: Object.assign(Object.fromEntries([...bx].map(x => [x, ['box']])), o.clip != null ? { [o.clip]: [bx.has(o.clip) ? 'box' : 'clip', '#9AA5B1', '#9AA5B1'] } : {}) });
+      const make = (t, i) => i === 0 ? strip({}) : i === 1 ? strip({ clip: f0, arcs: S.includes(go) ? arc([[f0, go]]) : [] }) : strip({ clip: S[S.length - 1], arcs: arc(nxt.slice(S.indexOf(f0))) });
+      return { make, any: (t, last, w, all, k) => { if (last) return dr(w ? { fill: 1, arcs: arc(all1) } : { hot: 1, arcs: arc(all1) });
+        const EQ = x => [...x.matchAll(/([−]?\d+) ([−+]) (\d+) = ([−]?\d+|\?)/g)].map(m => { const a = nnV(m[1]), b = m[2] === '+' ? a + +m[3] : a - m[3]; return [a, b, m[4] !== '?']; }).filter(q => S.includes(q[0]) && S.includes(q[1]));
+        if (w && all && all.some(x => EQ(x).length)) { const done = new Map(), fill = new Set(); let hot = null, cur = null; all.slice(0, k + 1).forEach((x, j) => EQ(x).forEach(([a, b, ok]) => { done.set(b, [a, b]); if (ok) { if (bx.has(b)) fill.add(b); hot = null; } else hot = b; if (j === k) cur = b; })); const s0 = /^Start at/.test(t) ? nm(t)[0] : null; return dr({ arcs: arc([...done.values()]), fill, hot: hot, ring: new Set(s0 != null ? [s0] : cur != null ? [cur] : []) }); }
+        if (/^Below 0/.test(t)) return dr({ neg: 1, band: [lo, 0], arcs: arc(all1) }); if (/^Read the/.test(t)) return dr({ ring: new Set(known) }); if (/^Start at/.test(t)) return dr({ ring: new Set([nm(t)[0]]) });
+        const m = /^Count (?:up|down) \d+ from ([−]?\d+)/.exec(t); if (m) { const a = nnV(m[1]); return dr({ ring: new Set([a]), arcs: arc(into.filter(p => p[0] === a)), hot: a + (back ? -d : d) }); }
+        if (/Each mark is|numbers go/.test(t) && !/Count to each|Fill each/.test(t)) return dr({ arcs: arc(kp.length ? kp : nxt.slice(0, 1)) });
+        return dr({ arcs: /gets you to 0/.test(t) ? sp1(all1) : arc(all1) }); } }; }
+    if (K.k === 'compare') { const { pairs, warm, ask, ch } = K, ns = [].concat(...pairs), lo = Math.min(...ns, 0) - 1, hi = Math.max(...ns, 0) + 1, V = warm, m1 = Math.max(5, ...ns.map(Math.abs)), low = p => Math.min(...p), pt = p => ask === 'sign' && !warm || ask === 'colder' ? Math.min(...p) : Math.max(...p);
+      const one = (p, o, right) => nnxLn({ v: nnRange(lo, hi), key: p, vert: V, cap: V ? '°C' : '', top: V ? 0 : pairs.length > 1 ? 46 : 60, mk: o.dot ? { [p[0]]: ['dot', RED], [p[1]]: ['dot', BLUE] } : {}, point: o.pt ? pt(p) : null, right });
+      const sig = (p, w) => nnxQ(`${nnF(p[0])} # ${nnF(p[1])}`, w ? (p[0] < p[1] ? '≺' : '≻') : null).replace('≺', '&lt;').replace('≻', '&gt;'), names = ch ? ns.map((v, i) => `${ch[i] || ''}${nnF(v)}${warm ? ' °C' : ''}`) : null, win = pt(pairs[0]) === ns[0] ? 0 : 1, res = w => ch ? nnxCh(names, w ? win : -1, V) : null;
+      const dirs = V ? [nnxQ('↑ warmer'), nnxE(), nnxQ('↓ colder')] : dhxRow([nnxQ('← less'), nnxQ('greater →')], 60);
+      const pic = o => V ? one(pairs[0], o, o.end ? [ch ? res(o.w) : sig(pairs[0], o.w)] : o.dirs ? dirs : o.ch ? [res()] : null) : hcxStack(pairs.map((p, i) => one(p, Object.assign({}, o, { dot: o.dot > i, pt: o.pt && o.dot > i }))).concat([o.end ? (ch ? res(o.w) : dhxRow(pairs.map(p => sig(p, o.w)), 60)) : o.dirs ? dirs : o.ch ? res() : nnxE()]), 2);
+      const sv = nnRange(-m1, m1), strip = o => nnxLn({ v: sv, key: ns, strip: 1, vert: V, top: 34, cap: '', mk: o ? { [pairs[o - 1][0]]: ['clip', RED], [pairs[o - 1][1]]: ['clip', BLUE] } : {} });
+      return { make: (t, i) => pairs.length > 1 ? hcxStack(pairs.map((p, j) => strip(i ? j + 1 : 0)), 8) : strip(i ? 1 : 0), any: (t, last, w) => last ? pic({ dot: 9, pt: w, end: 1, w }) : /^Read the choices/.test(t) ? pic({ ch: 1 }) : /^First/.test(t) ? pic({ dot: 1 }) : /^Next/.test(t) ? pic({ dot: 2 }) : /[Pp]oint to/.test(t) ? pic({ dot: 9, pt: 1, dirs: 1 }) : /is (less|greater|warmer|colder)/.test(t) ? pic({ dot: 9, dirs: 1 }) : pic({ dot: 9 }) }; }
+    if (K.k === 'change') { const { s, n, deg } = K, e = s - n, lo = e - 1, hi = s + 1, m1 = Math.max(5, s, -e), side = deg ? null : { 0: 'ground' }, U = [deg ? '°C' : '', deg ? '' : 'floor '], sh = v => deg ? `${v} °C` : `floor ${v}`;
+      const ln = o => nnxLn({ v: nnRange(lo, hi), key: [s, e], vert: 1, cap: deg ? '°C' : 'floor', side, mk: Object.assign({ [s]: ['dot', RED] }, o.j > s ? { [e]: [o.w ? 'fill' : o.hot ? 'hot' : 'land'] } : {}), arcs: nnxU(s, s - (o.j || 0)), right: o.r });
+      const strip = i => nnxLn({ v: nnRange(-m1, m1), key: [s, e], strip: 1, vert: 1, mk: i ? { [s]: ['clip', RED], [e]: ['land'] } : {}, arcs: i ? nnxU(s, e) : [] });
+      const story = r => nnxStory(deg ? [`start: [${s}] °C`, `down [${n}] degrees`, 'now: ? °C'] : [`start: floor [${s}]`, `down [${n}] floors`, 'now: floor ?'], r), dn = nnxQ(deg ? '↓ colder' : '↓ down');
+      return { make: (t, i) => strip(i), any: (t, last, w) => last ? ln({ j: n, w, hot: 1, r: [nnxQ(sh('#'), w ? nnF(e) : null)].concat(w ? [nnxQ(`${s} − ${n} = ${nnF(e)}`)] : []) }) : /^Read the story/.test(t) ? story(0) : /^Circle/.test(t) ? story(1) : /^Start at/.test(t) && !/means|Jump/.test(t) ? ln({}) : /means go down/.test(t) ? ln({ r: [dn] }) : /to 0/.test(t) ? ln({ j: s, r: [nnxQ(`${s} jump${s === 1 ? '' : 's'} to 0`)] }) : ln({ j: n, r: [nnxQ(w ? `${n} = ${s} + ${n - s}` : `${n} = ${s} + ?`)] }) }; }
+    if (K.k === 'calc') { const Q = K.Q, two = Q.length > 1, all = Q.flatMap(q => [q.a, q.e]).concat(0), lo = Math.min(...all) - 1, hi = Math.max(...all) + 1, m1 = Math.max(5, ...all.map(Math.abs)), R = nnRange(lo, hi), cr = q => (q.a > 0 && q.e < 0) || (q.a < 0 && q.e > 0);
+      const eq = (q, a) => K.less ? nnxQ(`${q.b} less than ${nnF(q.a)}: #`, a) : nnxQ(`${nnF(q.a)} ${q.op} ${q.b} = #`, a), row = (q, o) => [nnxLn({ v: R, key: [q.a, q.e], top: 58, mk: o ? Object.assign({ [q.a]: ['dot', RED] }, o.j === q.b ? { [q.e]: [o.w ? 'fill' : o.hot ? 'hot' : 'land'] } : {}) : {}, arcs: o && o.j ? nnxU(q.a, q.a + (q.e > q.a ? o.j : -o.j)) : [] }), !o ? nnxE() : o.dir ? dhxRow([eq(q), nnxQ(q.op === '+' ? `${q.b} right →` : `← ${q.b} left`)], 6) : o.past ? nnxQ(`${nnF(q.a)} ${q.op} ${q.b}`) : eq(q, o.w ? nnF(q.e) : null)];
+      const pic = L => hcxStack(Q.flatMap((q, i) => row(q, L[i])), 0), strip = i => nnxLn({ v: nnRange(-m1, m1), key: all, strip: 1, top: 60, mk: i ? { [i.a]: ['clip', RED], [i.e]: ['land'] } : {}, arcs: i ? nnxU(i.a, i.e) : [] });
+      return { make: (t, i) => two ? hcxStack(Q.map(q => strip(i ? q : 0)), 8) : strip(i ? Q[0] : 0), any: (t, last, w, L, k) => { if (last) return pic(Q.map(q => ({ j: q.b, w, hot: 1 }))); let c = 0; const prev = L ? L.slice(0, k + 1) : [t]; if (two && prev.some(x => x.startsWith(`${nnF(Q[1].a)} ${Q[1].op} ${Q[1].b}:`))) c = 1; const q = Q[c], h = /Then jump the rest|How many jumps are left|1 at a time|^Jump (left|right) \d+\.?$/.test(t) && !/^−?\d+ [−+] \d+:/.test(t) ? { j: q.b } : /to 0 first/.test(t) ? { j: Math.abs(q.a) } : /[Jj]ump (left|right) \d/.test(t) ? { dir: 1 } : {}; return pic(Q.map((z, i) => i < c ? { j: z.b, past: 1 } : i === c ? h : null)); } }; }
+    // diff
+    const { a, b, st, ch, big, kind } = K, lo0 = Math.min(a, b), hi0 = Math.max(a, b), X0 = lo0 < 0 && hi0 > 0, V = kind !== 'num', p1 = -lo0, p2 = hi0, tot = hi0 - lo0, vs = big ? [lo0, 0, hi0] : nnRange(Math.min(lo0, 0) - 1, Math.max(hi0, 0) + 1), m1 = Math.max(5, p1, Math.abs(p2)), un = kind === 'deg' ? ' °C' : kind === 'm' ? ' m' : '', side = st && st.side, NW = tot > 20 && !V;
+    const dots = { [a]: ['dot', RED], [b]: ['dot', BLUE] }, B1 = { a: lo0, b: 0, lab: String(p1) }, B2 = { a: 0, b: hi0, lab: String(p2) }, eqn = v => X0 ? nnxQ(`${p1} + ${p2} = #`, v) : ch ? null : nnxQ('difference: #', v);
+    const ln = o => { const E = o.eq === 2 ? nnxQ(`${p1} + ${p2}`) : o.eq ? eqn(o.w ? tot : null) : null, bot = ch ? nnxCh(ch, o.w ? ch.findIndex(q => nm(q.slice(2))[0] === tot) : -1, 0, o.find) : E, G = nnxLn({ v: vs, big, key: [lo0, 0, hi0], vert: V, cap: kind === 'deg' ? '°C' : kind === 'floor' ? 'floor' : kind === 'm' ? 'm' : '', side, top: 66, mk: o.no ? {} : dots, arcs: o.arcs, band: o.band, right: V && E ? [E] : null }); return V ? G : hcxStack([G, bot || nnxE()], 2); };
+    const strip = o => nnxLn(tot > 20 ? { v: [lo0, 0, hi0], big: 1, strip: 1, vert: V, side, top: 66, mk: { [lo0]: ['dot', a === lo0 ? RED : BLUE], [hi0]: ['dot', a === lo0 ? BLUE : RED] }, arcs: o ? [B1, B2] : [] } : { v: nnRange(-m1, m1), key: [lo0, 0, hi0], strip: 1, vert: V, side, top: 60, mk: o ? { [a]: ['clip', RED], [b]: ['clip', BLUE] } : {}, arcs: o ? (X0 ? nnxU(lo0, 0).concat(nnxU(0, hi0)) : hid(nnxU(lo0, hi0))) : [] });
+    const hid = A => A.map((r, i) => i === A.length - 1 ? Object.assign({}, r, { lab: '?' }) : r);
+    return { make: (t, i) => strip(i), any: (t, last, w, L, k) => { const sofar = L ? L.slice(0, k + 1).join(' ') : t, cnt = /[Cc]ount the jumps|: \d+ jumps?/.test(sofar), A = X0 ? (cnt && !big ? nnxU(lo0, 0) : [B1]) : nnxU(lo0, hi0), A2 = X0 ? (cnt && !big ? nnxU(0, hi0) : [B2]) : [], cnt2 = X0 ? A.concat(A2) : A;
+      if (/^Read the story/.test(t)) return nnxStory(st.lines, 0); if (/^Circle /.test(t) && st) return nnxStory(st.lines.concat(/Sea level is 0/.test(t) ? ['sea level: 0'] : []), 1);
+      if (/^Read the choices/.test(t)) return ln({ no: 1 }); if (last) return ln({ arcs: X0 ? cnt2 : w ? A : hid(A), eq: 1, w }); if (/^Both are below/.test(t)) return ln({ band: [vs[0], 0] });
+      if (/^Mark (?!.*Count)/.test(t)) return ln({}); if (/^(Add|Write the 2 counts)/.test(t)) return ln({ arcs: cnt2, eq: w ? 1 : 2 }); if (/^Find your answer/.test(t)) return ln({ arcs: hid(A), find: 1 });
+      if (!X0) return ln({ arcs: hid(A) }); const f1 = /to 0|Jump to 0/.test(t), f2 = /[Ff]rom 0 to|through 0/.test(t); return ln({ arcs: f1 && !f2 ? A : cnt2 }); } }; }
+
   T.push({ id: 'negative-numbers', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
@@ -26088,10 +26104,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!NN_L.test(LS) && !(quick && /^(?:Negative numbers ?)?Which is greater\? Circle\. ?[−-]\d{1,2} ?[−-]\d{1,2}$/.test(w.trim()))) return null;   // a Negative numbers warm-up in another lesson
     w = w.replace(/^Negative numbers ?(?=Which is greater)/, '');
     w = w.replace(/[★]/g, ' ').replace(/_+/g, ' ').replace(/-(?=\d)/g, '−').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    const ret = (kind, make, see) => {
-      if (!see.length || see.concat(make).some(x => !x || /undefined|NaN/.test(x.text) || (x.pic && /undefined|NaN/.test(x.pic())))) return null;
+    const ret = (kind, make, see, K) => {
+      if (!see.length || see.concat(make).some(x => !x || /undefined|NaN/.test(x.text))) return null;
       if (see.slice(0, -1).some(x => /^So\b/.test(x.text)) || (!quick && !/^So\b/.test(see[see.length - 1].text))) return null;
-      return quick ? { type: 'negative-numbers', kind, make: [], see: [see[0]] } : { type: 'negative-numbers', kind, make, see }; };
+      const X = nnxPics(K), sp = t => String(t).replace(/\u00a0/g, ' '), S1 = quick ? [see[0]] : see; make.forEach((x, i) => { x.pic = () => X.make(sp(x.text), i); }); S1.forEach((x, i) => { x.pic = () => X.any(sp(x.text), !quick && i === see.length - 1, false, S1.map(y => sp(y.text)), i); });
+      return cuMark({ type: 'negative-numbers', kind, make: quick ? [] : make, see: S1 }, (said, now, o) => X.any(sp(now), o.last, true, (o.all || [now]).map(sp), o.k || 0)); };
     const N = NN_N;
     let m;
 
@@ -26137,21 +26154,6 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const kn = order.filter(i => !box.includes(i)), first = kn[0];
         const knS = kn.map(i => nnF(vals[i])).join(', ');
         const lineLike = !!(P && P.kind === 'line'), across = lineLike && !dir;
-        let pic0 = () => nnDraw(vals, { vert, lab: vals.map((_, i) => i).filter(i => !box.includes(i)), box });
-        // gold jumps into each box, from the slot before it in the counting order
-        const arcs = []; order.forEach((i, k) => { if (k && box.includes(i)) arcs.push({ a: order[k - 1], b: i }); });
-        let pic1 = () => nnDraw(vals, { vert, lab: vals.map((_, i) => i).filter(i => !box.includes(i)), box, arcs });
-        let pic0b = null;
-        if (!lineLike) {   // spot check (21 Dec): a list or a row of tiles drawn in number order (less to the left), the jumps go left when counting back, a jump through 0 in 2 parts
-          const need0 = !vals.includes(0) && Math.min(...vals) < 0 && Math.max(...vals) > 0;
-          const dv = [...new Set(vals.concat(need0 ? [0] : []))].sort((x, y) => x - y), J = i => dv.indexOf(vals[i]), z = dv.indexOf(0);
-          const dlab = vals.map((_, i) => i).filter(i => !box.includes(i)).map(J).concat(need0 ? [z] : []), dbox = box.map(J);
-          const darcs = []; arcs.forEach(r => { const x = vals[r.a], y = vals[r.b];
-            if (need0 && x * y < 0) { darcs.push({ a: J(r.a), b: z, lab: String(Math.abs(x)) }); darcs.push({ a: z, b: J(r.b), lab: String(Math.abs(y)) }); }
-            else darcs.push({ a: J(r.a), b: J(r.b), lab: d > 1 ? String(d) : undefined }); });
-          pic0b = () => nnDraw(dv, { lab: dlab, box: dbox, prop: need0 });
-          pic1 = () => nnDraw(dv, { lab: dlab, box: dbox, arcs: darcs, prop: need0 });
-        }
         const zeroIn = vals.includes(0), zb = box.includes(vals.indexOf(0)), f0 = vals[first];
         // the count crosses 0 when 0 is a box, or a box is on the other side of 0 from the first number we know
         const crosses = zeroIn && (zb || (f0 !== 0 && !kn.some(i => vals[i] === 0) && box.some(i => vals[i] !== 0 && Math.sign(vals[i]) !== Math.sign(f0))));
@@ -26160,22 +26162,19 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (d > 1) for (let k = 1; k < order.length; k++) { const a = vals[order[k - 1]], b = vals[order[k]];
           if (!box.includes(order[k - 1]) && a !== 0 && a * b < 0) { split = ` From ${nnF(a)}, ${Math.abs(a)} gets you to 0, then ${d - Math.abs(a)} more.`; break; } }
         const negBox = box.some(i => vals[i] < 0);
-        if (pic0b) pic0 = pic0b;
-        const see = [{ text: kn.length === 1 ? `Start at ${knS}.` : `Read the numbers you know${across ? '' : ' in order'}: ${knS}.`, pic: pic0 },
-          { text: across ? (vert ? `Each mark is ${d} more than the mark below it.` : `Each mark is ${d} more than the mark to its left.`) : `The numbers go ${back ? 'down' : 'up'} ${d} for each box.`, pic: pic0 },
+        const see = [{ text: kn.length === 1 ? `Start at ${knS}.` : `Read the numbers you know${across ? '' : ' in order'}: ${knS}.`},
+          { text: across ? (vert ? `Each mark is ${d} more than the mark below it.` : `Each mark is ${d} more than the mark to its left.`) : `The numbers go ${back ? 'down' : 'up'} ${d} for each box.`},
           { text: (across ? `Fill each box from the mark next to it: ${d} more going ${vert ? 'up' : 'right'}, ${d} less going ${vert ? 'down' : 'left'}.`
-            : d === 1 ? `Count ${back ? 'down' : 'up'} 1 box at a time to each empty box.` : `Jump ${back ? 'back' : 'on'} ${d} for each empty box.${split}`) + (crosses ? ' Do not skip 0.' : ''), pic: pic1 }];
+            : d === 1 ? `Count ${back ? 'down' : 'up'} 1 box at a time to each empty box.` : `Jump ${back ? 'back' : 'on'} ${d} for each empty box.${split}`) + (crosses ? ' Do not skip 0.' : '')}];
         if (negBox) see.push({ text: 'Below 0, the numbers are negative. Write the − sign.' });
         see.push({ text: nextK ? `So write the next ${nextK} numbers.` : box.length === 1 ? 'So write the missing number.' : 'So write the missing numbers.' });
         if (quick) see[0] = { text: across ? `${knS}: each mark is ${d} more than the mark ${vert ? 'below it' : 'to its left'}. Fill each box.${crosses ? ' Do not skip 0.' : ''}`
-          : `${knS}: the numbers go ${back ? 'down' : 'up'} ${d} for each box. Count to each empty box.${crosses ? ' Do not skip 0.' : ''}`, pic: pic1 };
-        // Make it: a paper strip, one box for every number (as the words say), and a clip slid along it
-        const lo = Math.min(...vals), hi = Math.max(...vals), knV = new Set(kn.map(i => vals[i]).concat(zeroIn || (lo < 0 && hi > 0) ? [0] : [])), goldV = new Set(box.map(i => vals[i]));
-        const strip = hi - lo <= 26 ? () => nnStrip(lo, hi, knV, goldV) : null, stripC = hi - lo <= 26 ? () => nnStrip(lo, hi, knV, goldV, f0) : null;
-        const make = [{ text: `Make a number strip on paper: one box for each number from ${nnF(lo)} to ${nnF(hi)}. Write ${lo <= 0 && hi >= 0 ? '0 and ' : ''}the numbers you know.`, pic: strip },
-          { text: `Put a paper clip on ${nnF(f0)}. Slide it ${d} ${d === 1 ? 'box' : 'boxes'} ${vert ? (back ? 'down' : 'up') : back ? 'left' : 'right'}. Say each number as you go.${crosses ? ' Say zero when you get to it.' : ''}`, pic: stripC },
+          : `${knS}: the numbers go ${back ? 'down' : 'up'} ${d} for each box. Count to each empty box.${crosses ? ' Do not skip 0.' : ''}`};
+        const lo = Math.min(...vals), hi = Math.max(...vals);
+        const make = [{ text: `Make a number strip on paper: one box for each number from ${nnF(lo)} to ${nnF(hi)}. Write ${lo <= 0 && hi >= 0 ? '0 and ' : ''}the numbers you know.`},
+          { text: `Put a paper clip on ${nnF(f0)}. Slide it ${d} ${d === 1 ? 'box' : 'boxes'} ${vert ? (back ? 'down' : 'up') : back ? 'left' : 'right'}. Say each number as you go.${crosses ? ' Say zero when you get to it.' : ''}`},
           { text: 'Do it again for each empty box.' }];
-        return ret('fill', make, see);
+        return ret('fill', make, see, { k: 'fill', vals, order, box, d, back, across, vert });
       }
     }
 
@@ -26197,17 +26196,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       }
       if (pairs) {
         const ns = [].concat(...pairs); if (!ns.some(v => v < 0) || pairs.some(p => p[0] === p[1])) return null;
-        const vert = warm;
-        const pic = ([a, b]) => { const lo = Math.min(a, b, 0) - 1, hi = Math.max(a, b, 0) + 1, vals = nnRange(lo, hi), dots = {}; dots[a - lo] = RED; dots[b - lo] = BLUE;
-          return () => nnDraw(vals, { vert, dots, cap: warm ? '°C' : '' }); };
         const see = [];
-        pairs.forEach((p, k) => { see.push({ text: `${pairs.length > 1 ? (k ? 'Next: f' : 'First: f') : 'F'}ind ${nnF(p[0])} and ${nnF(p[1])} on the ${warm ? 'thermometer' : 'number line'}.`, pic: pic(p) }); });
-        see.push({ text: warm ? (ask === 'colder' ? 'Lower on the thermometer is colder.' : 'Higher on the thermometer is warmer.') : 'The number further left is less. The number further right is greater.', pic: pic(pairs[pairs.length - 1]) });
+        pairs.forEach((p, k) => { see.push({ text: `${pairs.length > 1 ? (k ? 'Next: f' : 'First: f') : 'F'}ind ${nnF(p[0])} and ${nnF(p[1])} on the ${warm ? 'thermometer' : 'number line'}.`}); });
+        see.push({ text: warm ? (ask === 'colder' ? 'Lower on the thermometer is colder.' : 'Higher on the thermometer is warmer.') : 'The number further left is less. The number further right is greater.'});
         see.push({ text: so });
-        if (quick) see[0] = { text: warm ? `Find ${nnF(pairs[0][0])} and ${nnF(pairs[0][1])} on the thermometer. ${ask === 'colder' ? 'Lower is colder.' : 'Higher is warmer.'}` : `Find ${nnF(pairs[0][0])} and ${nnF(pairs[0][1])} on the number line. Further right is greater.`, pic: pic(pairs[0]) };
+        if (quick) see[0] = { text: warm ? `Find ${nnF(pairs[0][0])} and ${nnF(pairs[0][1])} on the thermometer. ${ask === 'colder' ? 'Lower is colder.' : 'Higher is warmer.'}` : `Find ${nnF(pairs[0][0])} and ${nnF(pairs[0][1])} on the number line. Further right is greater.`};
         const make = [{ text: warm ? 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' : 'Make a paper number strip: 0 in the middle, negative numbers to the left of 0.' },
-          { text: `Put a red clip on ${nnF(pairs[0][0])} and a blue clip on ${nnF(pairs[0][1])}.${warm ? (ask === 'colder' ? ' The lower clip is colder.' : ' The higher clip is warmer.') : ' The clip further right is on the greater number.'}${pairs.length > 1 ? ' Do the same for the next pair.' : ''}`, pic: pic(pairs[0]) }];
-        return ret('compare', make, see);
+          { text: `Put a red clip on ${nnF(pairs[0][0])} and a blue clip on ${nnF(pairs[0][1])}.${warm ? (ask === 'colder' ? ' The lower clip is colder.' : ' The higher clip is warmer.') : ' The clip further right is on the greater number.'}${pairs.length > 1 ? ' Do the same for the next pair.' : ''}`}];
+        return ret('compare', make, see, { k: 'compare', pairs, warm, ask, ch: ask === 'sign' ? null : /A: /.test(w) ? ['A: ', 'B: '] : ['', ''] });
       }
     }
 
@@ -26218,24 +26214,20 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if ((m = /^It is (\d{1,2}) °C\. The temperature falls by (\d{1,2}) degrees\. Find the new temperature\. °C$/.exec(w))) C = { s: +m[1], k: +m[2], u: 'deg', so: 'So write the new temperature.' };
       else if ((m = /^A lift is on floor (\d{1,2})\. It goes down (\d{1,2}) floors\. Which floor is it on now\? floor$/.exec(w))) C = { s: +m[1], k: +m[2], u: 'floor', so: 'So write the floor the lift is on now.' };
       if (C) {
-        const { s, k } = C, e = s - k; if (k <= s || k > 12) return null;
-        const lo = e - 1, hi = s + 1, vals = nnRange(lo, hi), I = v => v - lo, deg = C.u === 'deg';
-        const dots = {}; dots[I(s)] = RED;
-        const arcsTo0 = nnRange(1, s).map(j => ({ a: I(s - j + 1), b: I(s - j) })), arcsAll = nnRange(1, k).map(j => ({ a: I(s - j + 1), b: I(s - j) }));
-        const o = x => Object.assign({ vert: true, dots, cap: deg ? '°C' : 'floor', side: deg ? null : { [I(0)]: 'ground' } }, x);
+        const { s, k } = C; if (k <= s || k > 12) return null;
+        const deg = C.u === 'deg';
         const thing = deg ? 'degree' : 'floor';
         // Read + Circle; jump to 0 first, then the jumps left (the card's bridge through 0). The landing number is never marked.
         const see = [{ text: 'Read the story two times.' }, { text: `Circle ${s} and ${k}.` },
-          { text: `Start at ${s} on the ${deg ? 'thermometer' : 'lift'} line.`, pic: () => nnDraw(vals, o({})) },
-          { text: deg ? (/ falls by /.test(w) ? 'Falls means go down.' : 'Colder means go down.') : 'Down means go down the line.', pic: () => nnDraw(vals, o({})) },
-          { text: `Jump down to 0 first: ${s} ${s === 1 ? 'jump' : 'jumps'} of 1 ${thing}.`, pic: () => nnDraw(vals, o({ arcs: arcsTo0 })) },
+          { text: `Start at ${s} on the ${deg ? 'thermometer' : 'lift'} line.`},
+          { text: deg ? (/ falls by /.test(w) ? 'Falls means go down.' : 'Colder means go down.') : 'Down means go down the line.'},
+          { text: `Jump down to 0 first: ${s} ${s === 1 ? 'jump' : 'jumps'} of 1 ${thing}.`},
           { text: `How many jumps are left? Jump them, 1 at a time, below 0.` },
           { text: C.so }];
-        if (quick) see[0] = { text: `Start at ${s}. Jump down ${s} to 0. Then jump the rest, below 0.`, pic: () => nnDraw(vals, o({ arcs: arcsTo0 })) };
-        void arcsAll;
+        if (quick) see[0] = { text: `Start at ${s}. Jump down ${s} to 0. Then jump the rest, below 0.`};
         const make = [{ text: deg ? 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' : 'Make a paper lift strip: floor 0 in the middle, floors above and below.' },
-          { text: `Put a clip on ${s}. Slide it down 1 mark at a time. Count ${k} marks.`, pic: () => nnDraw(vals, o({})) }];
-        return ret('change', make, see);
+          { text: `Put a clip on ${s}. Slide it down 1 mark at a time. Count ${k} marks.`}];
+        return ret('change', make, see, { k: 'change', s, n: k, deg });
       }
     }
 
@@ -26249,24 +26241,20 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if ((m = new RegExp(`^Complete\\. ${EQ}(?: ${EQ})?$`).exec(w))) { Q = [{ a: nnV(m[1]), op: m[2], b: +m[3] }]; if (m[4]) Q.push({ a: nnV(m[4]), op: m[5], b: +m[6] }); }
       if (Q) {
         for (const q of Q) { q.e = q.op === '+' ? q.a + q.b : q.a - q.b; if (!(q.a < 0 || q.e < 0 || (q.e === 0 && q.op === '−')) || q.b < 1 || q.b > 12 || Math.abs(q.a) > 12) return null; }
-        // across, as the card; every tick numbered, the start dot only; jump to 0 first, then the jumps left (design check, 21 Dec)
-        const picOf = (q, to0) => { const lo = Math.min(q.a, q.e, 0) - 1, hi = Math.max(q.a, q.e, 0) + 1, vals = nnRange(lo, hi), I = v => v - lo, dots = {}; dots[I(q.a)] = RED;
-          const up = q.op === '+', n0 = to0 ? Math.abs(q.a) : 0, as = nnRange(1, n0).map(j => ({ a: I(q.a + (up ? j - 1 : 1 - j)), b: I(q.a + (up ? j : -j)) }));
-          return () => nnDraw(vals, { dots, arcs: as }); };
         const see = [];
         Q.forEach((q, k) => { const up = q.op === '+', pass = (q.a > 0 && q.e < 0) || (q.a < 0 && q.e > 0);
-          see.push({ text: `${Q.length > 1 ? `${nnF(q.a)} ${q.op} ${q.b}: s` : 'S'}tart at ${nnF(q.a)} on the number line.`, pic: picOf(q, false) });
-          see.push({ text: `${up ? '+' : '−'} ${q.b} means jump ${up ? 'right' : 'left'} ${q.b}.`, pic: picOf(q, false) });
+          see.push({ text: `${Q.length > 1 ? `${nnF(q.a)} ${q.op} ${q.b}: s` : 'S'}tart at ${nnF(q.a)} on the number line.`});
+          see.push({ text: `${up ? '+' : '−'} ${q.b} means jump ${up ? 'right' : 'left'} ${q.b}.`});
           if (pass) {
-            see.push({ text: `Jump to 0 first: ${Math.abs(q.a)} ${Math.abs(q.a) === 1 ? 'jump' : 'jumps'}.`, pic: picOf(q, true) });
+            see.push({ text: `Jump to 0 first: ${Math.abs(q.a)} ${Math.abs(q.a) === 1 ? 'jump' : 'jumps'}.`});
             see.push({ text: `How many jumps are left? Jump them.` });
           } else see.push({ text: `Jump ${up ? 'right' : 'left'} 1 at a time. Count ${q.b} ${q.b === 1 ? 'jump' : 'jumps'}.` }); });
         see.push({ text: Q.length > 1 ? 'So write the 2 answers.' : /less than .* is$/.test(w) ? 'So write the number.' : 'So write the number.' });
         if (quick) { const q = Q[0], up = q.op === '+', pass = (q.a > 0 && q.e < 0) || (q.a < 0 && q.e > 0);
-          see[0] = { text: pass ? `Start at ${nnF(q.a)}. Jump ${up ? 'right' : 'left'} to 0 first. Then jump the rest.` : `Start at ${nnF(q.a)}. Jump ${up ? 'right' : 'left'} ${q.b}, 1 at a time.`, pic: picOf(q, pass) }; }
+          see[0] = { text: pass ? `Start at ${nnF(q.a)}. Jump ${up ? 'right' : 'left'} to 0 first. Then jump the rest.` : `Start at ${nnF(q.a)}. Jump ${up ? 'right' : 'left'} ${q.b}, 1 at a time.`}; }
         const make = [{ text: 'Make a paper number strip: 0 in the middle, negative numbers to the left of 0.' },
-          { text: Q.map((q, k) => `${k ? 'Then put' : 'Put'} a clip on ${nnF(q.a)}. Slide it ${q.op === '+' ? 'right' : 'left'} ${q.b} ${q.b === 1 ? 'mark' : 'marks'}.`).join(' '), pic: picOf(Q[0], false) }];
-        return ret('calc', make, see);
+          { text: Q.map((q, k) => `${k ? 'Then put' : 'Put'} a clip on ${nnF(q.a)}. Slide it ${q.op === '+' ? 'right' : 'left'} ${q.b} ${q.b === 1 ? 'mark' : 'marks'}.`).join(' ')}];
+        return ret('calc', make, see, { k: 'calc', Q, less: /less than .* is$/.test(w) });
       }
     }
 
@@ -26285,42 +26273,34 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         D = { a, b, pq, so, blanks, kind: deg ? 'deg' : 'num' };
       }
       else if ((m = new RegExp(`^What is the difference between (${N}) and (${N})\\? Circle\\. ?a\\) ?\\d+ ?b\\) ?\\d+ ?c\\) ?[−]?\\d+ ?d\\) ?\\d+$`).exec(w))) D = { a: nnV(m[1]), b: nnV(m[2]), so: 'So circle the difference.', choice: true, kind: 'num' };
-      else if ((m = new RegExp(`^([A-Z][a-z]+) is (${N}) °C\\. ([A-Z][a-z]+) is (${N}) °C\\. How much warmer is \\1\\? °C warmer$`).exec(w))) { if (!(nnV(m[2]) > nnV(m[4]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: `So write how many degrees warmer ${m[1]} is.`, kind: 'deg', story: [m[2], m[4]] }; }
-      else if ((m = new RegExp(`^The temperature is (${N}) °C\\. At night it is (${N}) °C\\. Find the difference\\. degrees$`).exec(w))) D = { a: nnV(m[1]), b: nnV(m[2]), so: 'So write the difference in degrees.', kind: 'deg', story: [m[1], m[2]] };
-      else if ((m = new RegExp(`^The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. How many floors up is it\\? floors up$`).exec(w))) { if (!(nnV(m[4]) > nnV(m[2]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: 'So write how many floors up it is.', kind: 'floor', story: [m[2], m[4]] }; }
-      else if ((m = /^A ship sits in the sea\. Its base is (\d{1,2}) m below sea level\. Its top is (\d{1,2}) m above sea level\. How tall is the ship\? m$/.exec(w))) D = { a: -m[1], b: +m[2], so: 'So write how tall the ship is.', kind: 'm', story: [m[1], m[2]] };
+      else if ((m = new RegExp(`^([A-Z][a-z]+) is (${N}) °C\\. ([A-Z][a-z]+) is (${N}) °C\\. How much warmer is \\1\\? °C warmer$`).exec(w))) { if (!(nnV(m[2]) > nnV(m[4]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: `So write how many degrees warmer ${m[1]} is.`, kind: 'deg', story: [m[2], m[4]], sd: [m[1], m[3]] }; }
+      else if ((m = new RegExp(`^The temperature is (${N}) °C\\. At night it is (${N}) °C\\. Find the difference\\. degrees$`).exec(w))) D = { a: nnV(m[1]), b: nnV(m[2]), so: 'So write the difference in degrees.', kind: 'deg', story: [m[1], m[2]], sd: ['day', 'night'] };
+      else if ((m = new RegExp(`^The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. The ([a-z]+(?: [a-z]+)?) is on floor (${N})\\. How many floors up is it\\? floors up$`).exec(w))) { if (!(nnV(m[4]) > nnV(m[2]))) return null; D = { a: nnV(m[2]), b: nnV(m[4]), so: 'So write how many floors up it is.', kind: 'floor', story: [m[2], m[4]], sd: [m[1], m[3]] }; }
+      else if ((m = /^A ship sits in the sea\. Its base is (\d{1,2}) m below sea level\. Its top is (\d{1,2}) m above sea level\. How tall is the ship\? m$/.exec(w))) D = { a: -m[1], b: +m[2], so: 'So write how tall the ship is.', kind: 'm', story: [m[1], m[2]], sd: ['base', 'top'] };
       if (D) {
         const lo0 = Math.min(D.a, D.b), hi0 = Math.max(D.a, D.b); if (lo0 === hi0 || lo0 >= 0) return null;
         if (D.pq) { const [p, q] = D.pq; if (!(lo0 < 0 && hi0 > 0 && p === -lo0 && q === hi0)) return null; }
         const cross = lo0 < 0 && hi0 > 0, big = hi0 - lo0 > 22;
         if (big && !(D.pq && cross)) return null;
-        const cap = D.kind === 'deg' ? '°C' : D.kind === 'floor' ? 'floor' : D.kind === 'm' ? 'm' : '';
         const vert = D.kind !== 'num';   // bare numbers across, as the card; temperature, lift and sea up and down
-        let vals, I, lab = null;
-        if (big) { vals = [lo0, 0, hi0]; I = v => vals.indexOf(v); }
-        else { const lo = Math.min(lo0, 0) - 1, hi = Math.max(hi0, 0) + 1; vals = nnRange(lo, hi); I = v => v - lo; }
-        const dots = {}; dots[I(D.a)] = RED; dots[I(D.b)] = BLUE;
-        const side = D.kind === 'm' ? { [I(0)]: 'sea level' } : D.kind === 'floor' ? { [I(0)]: 'ground' } : null;
-        const unit = (x, y) => big || y - x > 8 ? [{ a: I(x), b: I(y) }] : nnRange(1, y - x).map(j => ({ a: I(x + j - 1), b: I(x + j) }));
-        if (!big && vals.length > 16) lab = vals.map((v, i) => i).filter(i => vals[i] % 5 === 0 || vals[i] === D.a || vals[i] === D.b);
-        const o = x => Object.assign({ vert, dots, prop: big, cap, side, lab }, x);
-        const arcs = cross ? (D.pq ? [{ a: I(lo0), b: I(0), lab: String(D.pq[0]) }, { a: I(0), b: I(hi0), lab: String(D.pq[1]) }] : unit(lo0, 0).concat(unit(0, hi0))) : unit(lo0, hi0);
         const see = D.story ? [{ text: 'Read the story two times.' }, { text: `Circle ${D.story[0]} and ${D.story[1]}.` }] : [];
-        see.push({ text: `Mark ${nnF(D.a)} and ${nnF(D.b)} on the ${D.kind === 'deg' ? 'thermometer' : 'number line'}.`, pic: () => nnDraw(vals, o({})) });
-        if (cross && D.pq) see.push({ text: `Jump to 0. From ${nnF(lo0)} to 0 is ${D.pq[0]}. From 0 to ${hi0} is ${D.pq[1]}.`, pic: () => nnDraw(vals, o({ arcs })) });
-        else if (cross) see.push({ text: `Jump to 0. Count the jumps from ${nnF(lo0)} to 0. Then count the jumps from 0 to ${hi0}.`, pic: () => nnDraw(vals, o({ arcs })) });
-        else see.push({ text: `Count the jumps from ${nnF(lo0)} to ${nnF(hi0)}, 1 at a time.`, pic: () => nnDraw(vals, o({ arcs })) });
+        see.push({ text: `Mark ${nnF(D.a)} and ${nnF(D.b)} on the ${D.kind === 'deg' ? 'thermometer' : 'number line'}.`});
+        if (cross && D.pq) see.push({ text: `Jump to 0. From ${nnF(lo0)} to 0 is ${D.pq[0]}. From 0 to ${hi0} is ${D.pq[1]}.`});
+        else if (cross) see.push({ text: `Jump to 0. Count the jumps from ${nnF(lo0)} to 0. Then count the jumps from 0 to ${hi0}.`});
+        else see.push({ text: `Count the jumps from ${nnF(lo0)} to ${nnF(hi0)}, 1 at a time.`});
         if (D.blanks) see.push({ text: 'Write the 2 counts in the boxes.' });
-        if (cross && !/jumps in all/.test(D.so)) see.push({ text: D.blanks ? 'Add the 2 counts.' : 'Add the 2 parts.', pic: () => nnDraw(vals, o({ arcs })) });
+        if (cross && !/jumps in all/.test(D.so)) see.push({ text: D.blanks ? 'Add the 2 counts.' : 'Add the 2 parts.'});
         if (D.choice) see.push({ text: 'Find your answer in the list.' });
         see.push({ text: D.so });
-        if (quick) see[0] = { text: `Mark ${nnF(D.a)} and ${nnF(D.b)}. Count the jumps from one to the other${cross ? ', through 0' : ''}.`, pic: () => nnDraw(vals, o({ arcs })) };
+        if (quick) see[0] = { text: `Mark ${nnF(D.a)} and ${nnF(D.b)}. Count the jumps from one to the other${cross ? ', through 0' : ''}.`};
         const strip = D.kind === 'floor' ? 'Make a paper lift strip: floor 0 in the middle, floors above and below.' : D.kind === 'deg' ? 'Make a paper thermometer strip: 0 in the middle, numbers above 0 and below 0.' : D.kind === 'm' ? 'Make a paper strip up and down: sea level 0 in the middle.' : 'Make a paper number strip: 0 in the middle, negative numbers to the left of 0.';
         // a gap over 20: mark only the 2 numbers and 0 on a long strip (the card's own long strip)
-        const make = hi0 - lo0 > 20 ? [{ text: `Make a long paper strip${vert ? ' up and down' : ''}. Mark ${nnF(lo0)}, 0 and ${nnF(hi0)} on it.`, pic: () => nnDraw([lo0, 0, hi0], { prop: true, vert, dots: { 0: RED, 2: BLUE } }) },
+        const make = hi0 - lo0 > 20 ? [{ text: `Make a long paper strip${vert ? ' up and down' : ''}. Mark ${nnF(lo0)}, 0 and ${nnF(hi0)} on it.`},
           { text: `Write the count from ${nnF(lo0)} to 0. Write the count from 0 to ${nnF(hi0)}.` }]
-          : [{ text: strip }, { text: `Put a red clip on ${nnF(D.a)} and a blue clip on ${nnF(D.b)}. Count the marks from one clip to the other${cross ? ': to 0, then on from 0' : ''}.`, pic: () => nnDraw(vals, o({})) }];
-        return ret('diff', make, see);
+          : [{ text: strip }, { text: `Put a red clip on ${nnF(D.a)} and a blue clip on ${nnF(D.b)}. Count the marks from one clip to the other${cross ? ': to 0, then on from 0' : ''}.`}];
+        const cw = /Circle\. ?a\) ?([−]?\d+) ?b\) ?([−]?\d+) ?c\) ?([−]?\d+) ?d\) ?([−]?\d+)$/.exec(w), u1 = D.kind === 'deg' ? ' °C' : '', sd = D.sd;
+        const stry = D.story ? { lines: D.kind === 'm' ? [`base: [${D.story[0]}] m below 0`, `top: [${D.story[1]}] m above 0`] : D.story.map((x, i) => `${sd[i]}: ${D.kind === 'floor' ? 'floor ' : ''}[${nnF(nnV(x))}]${u1}`), side: Object.assign({ [D.a]: sd[0], [D.b]: sd[1] }, D.kind === 'm' ? { 0: 'sea level' } : D.kind === 'floor' ? { 0: 'ground' } : {}) } : null;
+        return ret('diff', make, see, { k: 'diff', a: D.a, b: D.b, kind: D.kind, big, st: stry, ch: cw ? cw.slice(1).map((x, i) => `${'abcd'[i]}) ${x}`) : null });
       }
     }
     return null;
