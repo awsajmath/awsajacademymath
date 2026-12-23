@@ -83,7 +83,7 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "justify-content:center;color:#c62828;font-weight:700}"
             # the Answer step fills the digits in red; the answer card goes when the boxes show the whole answer
             ".jbox .kd.ans{visibility:hidden}section:has(.answer:not([hidden])) .jbox .kd.ans{visibility:visible}"
-            ".answer.inbox{position:absolute!important;left:-9999px!important}")
+            ".answer.inbox{position:absolute!important;left:-9999px!important;right:auto!important}")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
