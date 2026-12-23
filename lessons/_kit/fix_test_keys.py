@@ -252,7 +252,7 @@ def teacher_row(h, num, e, say=None):
             c = next((k for k, x in enumerate(hd) if x.startswith(('Counts as right', 'Accepted forms'))), None)
             if c is not None and typed: put[c] = ('all of: ' if o.get('multi') else '') + ' · '.join(typed[:4])
             if say:
-                k = hd.index('Read aloud') if 'Read aloud' in hd else -1        # new words: the teacher reads the new ones
+                k = next((j for j, x in enumerate(hd) if x.startswith(('Read aloud', 'Read-aloud'))), -1)        # new words: the teacher reads the new ones
                 if 0 <= k < len(td) and plain(td[k].group(2)) != say: row = row[:td[k].start(2)] + H.escape(say) + row[td[k].end(2):]; td = list(re.finditer(r'(<td\b[^>]*>)(.*?)(</td>)', row, re.S))
             for k in sorted(put, reverse=True):
                 if k < len(td): m = td[k]; row = row[:m.start()] + m.group(1) + H.escape(str(put[k]), quote=False) + m.group(3) + row[m.end():]
