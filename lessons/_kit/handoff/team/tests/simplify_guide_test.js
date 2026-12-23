@@ -206,10 +206,30 @@ async function run(b, base, ap) {
   finally { await ctx.close(); }
 }
 
+// re-audit 23 Dec (S09 A "Show it once per lesson"): the lesson's "For the class" line (LESSON.studentIntro) shows once, on the
+// first slide where it appears (the lesson box on the title slide), not again in This problem on that slide or on the Learn slide
+async function introOnce(b, base) {
+  for (const slug of ['g3-find-the-rule-in-an-input-output-table', 'k-count-in-5s']) {
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.route(/workers\.dev/, r => r.abort());
+    try {
+      await pg.goto(`${base}/lessons/${slug}/index.html?layout=aplus&bar=simple#slides`); await pg.waitForTimeout(4000);
+      const count = () => pg.evaluate(() => { const si = (window.LESSON.studentIntro || '').trim().slice(0, 40), g = document.querySelector('#guide');
+        return [...g.querySelectorAll('*')].filter(e => e.offsetParent && (e.textContent || '').includes(si) && ![...e.children].some(c => (c.textContent || '').includes(si))).length; });
+      const n = await pg.evaluate(() => window.AwsajPlayer.slides.length), seen = [];
+      for (let i = 0; i < n; i++) { await pg.evaluate(i => window.AwsajPlayer.nav.go(i), i); await pg.waitForTimeout(350); const c = await count(); if (c) seen.push(i + ':' + c); }
+      ok(seen.length === 1 && seen[0] === '0:1', `${slug}: For the class line once per lesson (slide:copies ${seen.join(' ')})`);
+      await pg.evaluate(() => window.AwsajPlayer.nav.go(0)); await pg.waitForTimeout(400);
+      ok(!(await pg.evaluate(() => [...document.querySelectorAll('#guide .gthis')].some(e => e.offsetParent && !(e.textContent || '').replace(/This problem/, '').trim()))), `${slug}: no empty This problem block on the title slide`);
+    } catch (e) { ok(false, `${slug}: intro once crashed ${String(e.message).split('\n')[0]}`); }
+    finally { await ctx.close(); }
+  }
+}
+
 (async () => {
   const S = await serve(), b = await chromium.launch();
   await run(b, S.base, false);
   await run(b, S.base, true);
+  await introOnce(b, S.base);
   await b.close(); S.close();
   console.log(`simplify_guide: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

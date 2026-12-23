@@ -27,6 +27,13 @@ async function open(b, w, h, ls) {
     ok(!p.errs.length, `${n} ${w}x${h}: errors ${p.errs}`); await p.context().close();
   } }));
   const p = await open(b, 1440, 760, { awsaj_my_teaching_v1: MT });
+  // S06 A + S07 A (23 Dec): one name "Your groups"; each row's next assessment; an Intervention group's strand + start grade on its colour
+  const RW = await p.evaluate(() => { const r = document.querySelector('#hm2Row'), f = r.querySelector('[data-hm2-rc=gF] .hm2-rn');
+    return { head: r.querySelector('.hm2-rh>b').textContent, btn: r.querySelector('[data-act=opengroups]').textContent, nx: [...r.querySelectorAll('[data-hm2-rnx]')].map(e => e.textContent),
+      str: (f.querySelector('[data-hm2-rstr]') || {}).textContent, tip: f.title, bg: getComputedStyle(f).backgroundColor }; });
+  ok(RW.head === 'Your groups' && /^Open Your groups/.test(RW.btn), 'S06: the strip and its button say "Your groups": ' + RW.head + ' / ' + RW.btn);
+  ok(RW.nx.length === 3 && RW.nx.every(t => /^Next assessment:(Required|Suggested).+·\w{3} \d{1,2} \w{3}/.test(t)), 'S06: each row has "Next assessment: TAG name · day": ' + RW.nx.join(' | '));
+  ok(RW.str === '\u00d7 \u00f7 from Grade 2' && /Falcons · Intervention · Multiplication and Division, from Grade 2/.test(RW.tip) && RW.bg === 'rgb(139, 127, 192)', 'S07: Falcons shows "× ÷ from Grade 2" on the strand colour, the full name in the tip: ' + JSON.stringify(RW));
   ok(await p.evaluate(() => { const e = document.querySelector('#maBanner .aw-rule span'); return /Required: the strand assessment/.test(e.innerText) && getComputedStyle(e).color === 'rgb(246, 238, 220)' && getComputedStyle(document.querySelector('#maBanner')).backgroundColor === 'rgba(0, 0, 0, 0)'; }), 'the rule reads light on the black heading');
   await p.click('[data-hm2-lessonbtn=gT]'); await p.waitForSelector('.hm2-lpop');
   const title = await p.textContent('.hm2-lpop .pwl-ph b');
@@ -38,7 +45,8 @@ async function open(b, w, h, ls) {
   await p.click('[data-hm2-lessonbtn=gT]'); await p.click('[data-hm2-golesson]'); await p.waitForSelector('#maLessonList .sp-flash', { timeout: 10000 });
   ok(await p.evaluate(t => { const e = document.querySelector('#maLessonList .sp-flash'), r = e.getBoundingClientRect(); return e.innerText.includes(t) && r.top >= 0 && r.top < innerHeight; }, title), 'See it in the Lessons list: the grade page at that lesson\'s row');
   await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group=gT]');
-  ok(!(await p.$('#hm2Grade')) && (await p.$$('[data-hm2-group]')).length === 3, 'Open all groups: the three group cards');
+  ok(!(await p.$('#hm2Grade')) && (await p.$$('[data-hm2-group]')).length === 3, 'Open Your groups: the three group cards');
+  ok(await p.evaluate(() => document.querySelector('#hm2Groups h2').textContent === 'Your groups' && document.querySelector('[data-hm2-open=gT]').textContent === 'Tigers in My Teaching \u203a'), 'S06: the full view is "Your groups"; each card links "Tigers in My Teaching ›"');
   await p.goBack(); await p.waitForSelector('#hm2Row'); ok(!!(await p.$('#hm2Grade')), 'the browser Back returns to the tiles');
   await p.click('[data-act=opengroups]'); await p.click('[data-act=homeback]'); await p.waitForSelector('#hm2Row'); ok(!!(await p.$('#hm2Grade')), 'Back to all grades and strands');
   await p.click('[data-act=opengroups]'); await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.click('[data-act=homeback]'); await p.waitForTimeout(300); ok(!!(await p.$('#hm2Grade')), 'Back after Home was pressed in the groups view still lands on the tiles');
