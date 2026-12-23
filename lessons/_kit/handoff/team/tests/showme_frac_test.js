@@ -228,7 +228,7 @@ function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' Ã
         localStorage.setItem('awsajPlayer:tk:mode', '"show"'); AwsajAplus.openTool(AwsajPlayer.toolSwap(Object.assign({}, x.c))); await sl(600);
         const c = AwsajTK.live().filter(c => c.root.isConnected).pop(); if (!c) return { none: 'no tool' }; if (!c.dplan) return { none: 'no Show me' };
         const flat = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.fr').forEach(f => { f.textContent = ' ' + [...f.children].map(k => k.textContent).join('/') + ' '; }); return d.textContent.replace(/\u200a/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:;)])/g, '$1').trim(); };
-        const own = /^[A-E]$/.test(c.dplan.kind || ''), out = { lands: !own || AwsajTK.FracShow.judge(c.loaded, 'mixedfrac', c.dplan.tr.ans.c / c.dplan.tr.ans.d) !== false, kind: c.dplan.kind || '', own, n: c.dplan.steps.length, eq: flat(c.dplan.eq(true)), steps: [] };
+        const own = /^[A-E]$/.test(c.dplan.kind || ''), out = { lands: !own || (c.parts && c.parts.length > 1) /* part 1 of several: its own answer */ ? !own || Math.abs(c.dplan.tr.ans.c / c.dplan.tr.ans.d - c.part.v[0]) < 1e-6 : AwsajTK.FracShow.judge(c.loaded, 'mixedfrac', c.dplan.tr.ans.c / c.dplan.tr.ans.d) !== false, kind: c.dplan.kind || '', own, n: c.dplan.steps.length, eq: flat(c.dplan.eq(true)), steps: [] };
         for (let s = 1; s <= out.n; s++) {
           if (s > 1) { const q = c.v.dm.querySelector('[data-dm="next"]'); if (q) q.click(); } await sl(160);
           if (c.hop && c.hop.stop) c.hop.stop(); await sl(40);
