@@ -116,6 +116,11 @@
       const d = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return;
       e.preventDefault(); e.stopImmediatePropagation(); go(at() + d);
     }, true);
+    // the sheet's best tools, first in the Tools tab (home/mw4k_tools.json, made by lessons/_kit/build_mw4k_tools.js)
+    fetch(new URL('../../home/mw4k_tools.json', HERE)).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+      const list = d && (d.s[id] || []).map(i => d.t[i]); if (!list || !list.length) return;
+      let k = 0; const set = () => { if (A().setSheetBest) A().setSheetBest(list); else if (++k < 100) setTimeout(set, 100); }; set();
+    });
     // the answer key opens in its own tab, so the class does not see it here
     fetch(new URL('../../home/mw4k_keys.json', HERE)).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(k => { if (k[id]) bar.insertAdjacentHTML('beforeend', `<a class="b" style="order:2" href="https://drive.google.com/file/d/${esc(k[id])}/view" target="_blank" rel="noopener noreferrer">Answer key</a>`); });
     /* Print (Tim, 23 Dec): the clean sheet for students, or the sheet with the writing on it. Each page is drawn again from
