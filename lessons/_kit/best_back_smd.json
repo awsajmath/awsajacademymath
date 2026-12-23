@@ -2087,7 +2087,7 @@
        "n": "rectangle"
       },
       {
-       "n": "square"
+       "n": "circle"
       }
      ]
     }
@@ -2423,7 +2423,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "ue}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where faces meet.”</p></details>",
+   "pre": "ue}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where surfaces meet.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -30970,7 +30970,7 @@
  "g2-measure-capacity-and-volume-in-litres-and-millilitres": [
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "ta-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:50&quot;}]\"></div>",
+   "pre": "ta-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:20&quot;}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this box we read the time.</p><h4>Teaching point</h4><p>The short ",
    "add": [
     {
@@ -30979,7 +30979,7 @@
      "end": "10:00",
      "ticks": 5,
      "jumps": [
-      "9:50"
+      "9:20"
      ],
      "task": {
       "t": "line",
@@ -30998,8 +30998,8 @@
         ""
        ],
        [
-        50,
-        "9:50",
+        20,
+        "9:20",
         "",
         "g"
        ]
@@ -31007,32 +31007,26 @@
       "hops": [
        [
         0,
-        30,
-        "30",
+        5,
+        "5",
         "o"
        ],
        [
-        30,
-        35,
-        "35",
+        5,
+        10,
+        "10",
         "o"
        ],
        [
-        35,
-        40,
-        "40",
+        10,
+        15,
+        "15",
         "o"
        ],
        [
-        40,
-        45,
-        "45",
-        "o"
-       ],
-       [
-        45,
-        50,
-        "50",
+        15,
+        20,
+        "20",
         "o"
        ]
       ],
@@ -31043,24 +31037,24 @@
         "j": 0
        },
        {
-        "say": "The long hand is on [g:10]. Half of the hour is 30. Then count in 5s: [o:30, 35, 40, 45, 50].",
+        "say": "The long hand is on [g:4]. Count in 5s: [o:5, 10, 15, 20].",
         "p": 2,
-        "j": 5
+        "j": 4
        },
        {
-        "say": "The hour is still 9. It is [a:9:50].",
+        "say": "The hour is still 9. It is [a:9:20].",
         "p": 3,
-        "j": 5,
+        "j": 4,
         "on": 2,
         "why": "The short hand is past 9. The long hand tells the minutes.",
-        "echo": "*50* minutes *past* 9."
+        "echo": "*20* minutes *past* 9."
        }
       ],
       "ans": [
-       "9:50"
+       "9:20"
       ],
       "h": "The time:",
-      "show": "9:50"
+      "show": "9:20"
      }
     }
    ]
@@ -95678,8 +95672,8 @@
      "task": {
       "t": "unit",
       "u": "seconds",
-      "what": "Wash your hands",
-      "why": "We wash our hands for about 20 seconds."
+      "what": "Jump 1 time",
+      "why": "A jump takes about 1 second."
      }
     }
    ]
@@ -106790,7 +106784,7 @@
       "pic": "boat",
       "ask": "copy",
       "turn": {
-       "triangle": "turned, with the long side by the mast"
+       "triangle": "with its straight, upright side by the mast"
       }
      }
     },
@@ -116046,7 +116040,7 @@
        ],
        [
         1.6,
-        2,
+        1.4,
         "cow"
        ],
        [
@@ -116067,7 +116061,7 @@
       "the farm"
      ],
      "say1": "This is what we said. Look at the farm. Compare them.",
-     "words": "*Different*. The cow is next to the tree, not under it. Move the cow."
+     "words": "*Different*. The cow is next to the hay, not under the tree. Move the cow."
     }
    ]
   },
@@ -127421,12 +127415,11 @@
      "task": {
       "t": "sand",
       "s": [
-       "bread",
        "light toast",
        "dark toast"
       ],
-      "pick": 1,
-      "ans": "middle",
+      "pick": 0,
+      "ans": "left",
       "toast": 1,
       "h": "A short time:"
      }
@@ -127442,12 +127435,6 @@
       "b": 6,
       "tick": 1,
       "pts": [
-       [
-        0,
-        "bread",
-        "no time",
-        "w"
-       ],
        [
         5,
         "dark toast",
@@ -127477,29 +127464,29 @@
       ],
       "steps": [
        {
-        "say": "The white bread was [y:not in the toaster].",
-        "p": 1,
+        "say": "This line shows time in the toaster.",
+        "p": 0,
         "j": 0
        },
        {
         "say": "The dark toast was in for a [g:long time].",
-        "p": 2,
+        "p": 1,
         "j": 1
        },
        {
         "say": "The [a:light toast] was in for a [a:short time]. It changed only a little.",
-        "p": 3,
+        "p": 2,
         "j": 2,
-        "on": 2,
+        "on": 1,
         "why": "A longer time makes darker toast.",
         "echo": "*Light* toast: a short time."
        }
       ],
       "ans": [
-       "the light toast (middle)"
+       "the light toast (on the left)"
       ],
       "h": "A short time:",
-      "show": "the light toast (middle)"
+      "show": "the light toast (on the left)"
      }
     }
    ]

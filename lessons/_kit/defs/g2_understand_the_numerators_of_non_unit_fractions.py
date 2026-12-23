@@ -70,7 +70,7 @@ L = dict(
              work="", a="Any 2 of the 5 parts shaded in each shape."),
         dict(stars=2, wide=True, prompt="Circle all the non-unit fractions.", svg=cards2([(1, 7), (4, 7), (1, 2), (3, 10), (1, 9), (6, 9)], fs=38, write=False, ch=116),
              work="", a="4/7, 3/10 and 6/9"),
-        dict(stars=2, prompt="Complete.", svg="", work=LOTS(4, 5) + LOTS(3, 8), a="4 and 3"),
+        dict(stars=2, prompt="Complete.", svg="", work=col(LOTS(4, 5), LOTS(3, 8)), a="4 and 3"),
         dict(stars=3, prompt="Circle the fraction that is shaded.", svg=BAR(8, 3, w=300, h=130),
              work=choices(["3/5", "3/8", "5/8"]), a="3/8"),
         dict(stars=3, prompt="Reem says 3/5 is shaded. Explain Reem's mistake.", svg=BAR(8, 3, w=300, h=130),

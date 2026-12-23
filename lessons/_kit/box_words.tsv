@@ -430,7 +430,7 @@ g1-count-vertices-on-3d-shapes	Write the letters	4|6|8|10	D|C|A|B
 g1-sort-2d-shapes	Fewest sides first	3|4|5|6	B|D|C|A
 g1-sort-2d-shapes	Order by number of sides	0|3|4|5|8	E|D|B|A|C
 g1-shape-patterns-with-turns	The shape makes a turn counterclockwise	2	quarter
-g1-tell-the-time-to-5-minutes	What time is it?	4	quarter past 4
+g1-tell-the-time-to-5-minutes	@index:	4	quarter past 4
 g1-two-step-problems	My change is QR 16	16	4
 g1-recognise-a-quarter	Color 1 fourth. Write the fraction	1	4
 g1-recognise-2d-and-3d-shapes	This is a square	3	cube
@@ -567,3 +567,16 @@ g5-line-graphs	grew from week 1 to week 4	9|4|5	12|4|8
 g5-numbers-to-1000000	@sheet:warm-1	3	3/5
 g5-primes-to-100	@sheet:pre-2	Yes	6
 g5-solve-multi-step-problems	@sheet:warm-3	34	56
+g2-add-10s-across-a-100	Find the missing number 465	525	60
+g2-add-and-subtract-10s	Write the time	3:30|3	3|30
+g2-how-many-ways	Write the time	7:30|7	7|30
+g2-number-line-to-100	Write the time	3:45|4	3|45
+g2-add-up-to-four-two-digit-numbers	Find 14 + 26 + 33	4|6|10	60|13|73
+g2-add-up-to-four-two-digit-numbers	Find 17 + 13 + 25	7|3|10	40|15|55
+g2-complements-to-100	Find two pairs that make 100	37|63|37|63	37|63|45|55
+g2-reasoning-with-fractions-of-an-amount	He has 40 riyals left	40	60
+g2-roman-numerals-to-12	IIII is 4	4	IV
+g2-sharing-and-grouping	Find 3 ways to make equal groups	2|6|2|6|2|6	2|6|3|4|4|3
+k-number-bonds-to-10	10 red 0 yellow is it a bond to 10	0|10	10|0
+k-less-than-greater-than-equal-to	Circle all the numbers that make it true	9	
+g1-tell-the-time-to-5-minutes	@sheet:pre-2	quarter past 4	4

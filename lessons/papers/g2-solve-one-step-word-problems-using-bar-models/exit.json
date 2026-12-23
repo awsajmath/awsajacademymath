@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
    "kind": "text",
-   "answer_line": "___ ___ ___ = ?\n? = ___",
+   "answer_line": "___ − ___ = ?\n? = ___",
    "read_aloud": "Say: \"There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture.",
    "ccss": "2.OA.A.1",
    "source_lesson": {

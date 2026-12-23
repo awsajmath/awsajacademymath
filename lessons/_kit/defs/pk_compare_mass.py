@@ -63,9 +63,9 @@ L = dict(
              a="the balloon (its side is up)",
              notes="ASK: 'The balloon is big. Is it heavy?' Show the balance. SAY: 'The balloon side is up. The balloon is lighter than the suitcase.'"),
         dict(prompt="Is the big box heavy?", svg=side(one("gift", 150), one("gift", 70, BLU), gap=60, valign="bottom"),
-             a="test it: here the small box is heavier",
-             notes="Wrap a big light box and a small heavy box. ASK: 'Which is heavier? Guess.' A child holds one in each hand. "
-                   "SAY: 'The small box is heavier. Big things are not always heavy.'"),
+             a="We cannot tell by looking. Test it on a balance.",
+             notes="Wrap a big light box and a small heavy box. ASK: 'Can we tell by looking?' (No.) 'Guess, then test.' A child puts them on a balance, or holds one in each hand. "
+                   "SAY: 'Here the small box is heavier. Big things are not always heavy.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the heavier one.", svg=_w(bal("melon", "strawberry", heavy="left", s=100)),
@@ -147,7 +147,7 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["car"], "label": "Balance: balloon and suitcase"}], point="Big is not always heavy. The balloon is big, but its side is up, so it is lighter.", say="“The balloon is big. Is it heavy? How do you know?”", student="“The balloon is lighter than the suitcase.”",
         ell="Gesture: hand floats up.", tier2="Hold a real balloon.", watch="Saying the balloon is heavy because it is big. Response: “Test it. Which side is up? Up is lighter.”"),
     _gd(intro="Look at the 2 boxes. Guess, then test.", steps=["Guess: which is heavier?", "Hold one in each hand.", "Say what you find."],
-        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"], "label": "Balance: big light box and small heavy box"}], point="We test, we do not guess. A small box can be heavy; our hands or the balance tell us.", say="“Are all small boxes light? How did you find out?”", student="“The small box is heavier.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"], "label": "Balance: big light box and small heavy box"}], point="We test, we do not guess. A small box can be heavy; our hands or the balance tell us.", say="“Are all small boxes light? How did you find out?”", student="“I cannot tell by looking. I test it.”",
         ell="Frame: “I think ___. I found ___.”", tier2="Use real wrapped boxes.", watch="Keeping the guess after testing. Response: “What did your hands feel? The test tells us.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -344,7 +344,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one that is lighter.', correct_when='Points to the letter. “The letter is lighter than the hat.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['leaf'], 'label': 'Balance: hat and letter'}),
         dict(mode='point', prompt='Point to the one that is heavier.', correct_when='Points to the bottle of water (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['cup', 'cup'], 'label': 'Balance: key and bottle'}),
         dict(mode='point', prompt='Point to the one that is lighter.', correct_when='Points to the balloon (its side is up)', tool={'k': 'scale', 'mode': 'balance', 'left': ['leaf'], 'right': ['car'], 'label': 'Balance: balloon and suitcase'}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to test it: here the small box is heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['leaf'], 'right': ['cube', 'cube', 'cube'], 'label': 'Balance: big light box and small heavy box'}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Says we cannot tell by looking, then tests the 2 boxes', tool={'k': 'scale', 'mode': 'balance', 'left': ['leaf'], 'right': ['cube', 'cube', 'cube'], 'label': 'Balance: big light box and small heavy box'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the melon (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple'], 'right': ['cube'], 'label': 'Balance: melon and strawberry'}),
