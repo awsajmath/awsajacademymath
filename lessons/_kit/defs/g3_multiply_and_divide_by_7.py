@@ -176,7 +176,7 @@ _SUP = {
     ],
     "ido": [
         S(["Make 4 rows of 7 counters.", "Count in 7s or add: 7 + 7 + 7 + 7 = 28."], ["Draw 4 circles with 7 dots each.", "Write 7 in each circle and add."],
-          "“4 groups of 7. Repeated addition is the same as × 7.”", "Turn the array round: 7 × 4 is the same.", [ARR_T(4, 7), EQG_T(4, 7)]),
+          "“4 groups of 7. Repeated addition is the same as × 7.”", "Turn the array around: 7 × 4 is the same.", [ARR_T(4, 7), EQG_T(4, 7)]),
         SP7(6, 30, 12),
     ],
     "wedo": [

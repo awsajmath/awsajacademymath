@@ -282,7 +282,7 @@ L["warm4_guides"] = [
        point="Perimeter is the distance all the way around: add every side.", ell="Frame: “The perimeter is ___ cm.”", tier2="Give grid paper to draw the rectangle.",
        watch="Writing 9 (2 sides) or 18 squares as area. Response: “All 4 sides.”", tools=[{"k": "areatiles", "w": 6, "h": 3}, {"k": "grid", "cols": 8, "rows": 5}],
        support=S(["Lay strips of 6, 3, 6 and 3 squares round the rectangle.", "Count all the edge units: 18."], ["Draw the rectangle on grid paper. Count the edge units."],
-                 "“Go all the way round.”", "Double 6 + 3: 9 + 9.", [{"k": "areatiles", "w": 6, "h": 3}])),
+                 "“Go all the way around.”", "Double 6 + 3: 9 + 9.", [{"k": "areatiles", "w": 6, "h": 3}])),
     gd(intro="In this box we subtract 28 from 54.", steps=["Ones: 4 − 8? Exchange 1 ten for 10 ones.", "14 − 8 = 6.", "4 tens − 2 tens = 2 tens: 26."],
        point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “54 − 28 = ___.”", tier2="Give base 10 blocks to make 54.",
        watch="Writing 34 (8 − 4). Response: “Top number first: 4 − 8. Exchange.”",

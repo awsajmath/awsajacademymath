@@ -217,7 +217,7 @@ L = dict(
              notes="Hold a real cube. SAY: 'A vertex is a corner point. Edges meet here.' Put a sticker on each vertex: 4 on the top, 4 on the bottom. Turn the cube: the pale dot is the vertex at the back. Count the stickers: 8."),
         dict(prompt="Count the vertices of a triangular prism.", svg=mh(vsolid("prism", 190, "pink", dots=True), 26),
              work=frame(f'{SBOX} + {SBOX} = {SBOX}'), a="3 at the front and 3 at the back. A triangular prism has 6 vertices.",
-             notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it round: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
+             notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it around: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
         dict(prompt="How many vertices?", svg=mh(vsolids(["sphere", "cylinder"], 150, ["red", "yellow"], box=True), 26),
              work="", a="sphere 0 · cylinder 0",
              notes="Pass round a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
@@ -322,12 +322,12 @@ for p, g in zip(L["ido"], [
         tools=[S3("triangular prism")],
         point="Count in parts so no vertex is missed: 3 at the front and 3 at the back is 6.", say="“Count the front, then the back.”", student="“3 at the front and 3 at the back. 6 vertices.”",
         ell="Teach “front” and “back” with a real prism.", tier2="Put stickers on the front triangle in one color, the back in another.",
-        watch="Writing 3 (only the front triangle). Response: “Turn it round. Are there vertices at the back?”"),
+        watch="Writing 3 (only the front triangle). Response: “Turn it around. Are there vertices at the back?”"),
     _gd(intro="In this problem we look for vertices on a sphere and a cylinder.",
         steps=["Feel the sphere: no corner points.", "Feel the cylinder: the edges are curved.", "The edges never meet at a point.", "Write 0 and 0."],
         tools=[S3s("sphere", "cylinder")],
         point="No corner points means 0 vertices: a sphere and a cylinder have 0.", say="“Do any edges meet at a point? No, so 0 vertices.”", student="“Both shapes have 0 vertices.”",
-        ell="Gesture: a pinch for a vertex; an open round hand for curved.", tier2="Roll a real ball and a tin; run a finger round them.",
+        ell="Gesture: a pinch for a vertex; an open round hand for curved.", tier2="Roll a real ball and a tin; run a finger around them.",
         watch="Counting the cylinder's 2 curved edges as vertices. Response: “An edge is a line. A vertex is a point.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -382,7 +382,7 @@ for p, g in zip(L["youdo"], [
         tools=[S3s("cube", "sphere")],
         point="★★ Compare counts: 8 is more than 0.", tell="“Count both shapes first.”",
         ell="Read both words aloud: more, fewer.", tier2="Put 8 cubes and 0 cubes side by side.",
-        watch="Writing “fewer” (reading the sentence the wrong way round). Response: “Read it again. Does the cube have more?”"),
+        watch="Writing “fewer” (reading the sentence the wrong way around). Response: “Read it again. Does the cube have more?”"),
     _gd(intro="In this problem we compare the vertices of a sphere and a cone.", steps=["Count the sphere: 0.", "Count the cone: 1.", "0 is fewer than 1.", "Write “fewer”."],
         tools=[S3s("sphere", "cone")],
         point="★★ 0 is fewer than 1: the cone's point is a vertex.", tell="“Does the cone have a point?”",
@@ -441,7 +441,7 @@ def V3(kind, n, top=None):
 add_support(L, {
     "prereq": [
         S(["Hold a cube.", "Put a sticky dot on each face.", "Count: 6."], ["Draw the cube net: 6 squares."], "“A cube has 6 faces.”", [S3("cube", ["faces", "net"])]),
-        S(["Hold a cone and a tin.", "Stand each on paper and draw round the flat faces.", "The tin has 2 circles: cylinder."], ["Draw the faces of each."], "“A cylinder has 2 circle faces.”",
+        S(["Hold a cone and a tin.", "Stand each on paper and draw around the flat faces.", "The tin has 2 circles: cylinder."], ["Draw the faces of each."], "“A cylinder has 2 circle faces.”",
           [S3s("cone", "cylinder")]),
         S(["Make a triangle with 3 straws.", "Put a counter where 2 straws meet.", "Count: 3."], ["Draw the triangle. Dot each vertex."], "“3 vertices.”",
           [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}]),
@@ -453,9 +453,9 @@ add_support(L, {
           [S3s("sphere", "cylinder")]),
     ],
     "wedo": [
-        S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it round: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
+        S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it around: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
           "“Rashid counted only what he can see. 8 vertices.”", [S3("cube"), {"k": "counters", "n": 8, "rows": 4}]),
-        S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger round the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
+        S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger around the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
           [S3("cone")]),
         S(["Put stickers on the vertices of each real solid.", "Write the number on a card: 0, 8, 5, 6.", "Move the cards into order."], ["Write 0, 8, 5, 6 under the shapes.", "Circle the number out of order."],
           "“8 is the most, so the cube goes last.”", [S3s("sphere", "cube", "square pyramid", "triangular prism"), {"k": "numberline", "from": 0, "to": 10, "marks": [0, 5, 6, 8]}]),

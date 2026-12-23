@@ -175,8 +175,8 @@ def nline(lo, hi, step, label=None, at=None, box=None, w=520, fs=30, ticks_lab=F
 def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
     """two rows of a digit chart: a on top and b_ under it (b_ None = write-in boxes for every digit of the answer;
     a string uses '?' for boxes). places: how many columns the digits move (left, or right when down=True).
-    The move is shown with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b; defs/_yb21._shift_hops): the leading
-    digit (ringed) hops one place at a time above the chart, the move named above it (lab, e.g. '× 100'; a '?' in lab
+    The move is shown with the jumps (Tim, 4 Dec; DESIGN_RULES 4, variant 1b; defs/_yb21._shift_hops): the leading
+    digit (ringed) jumps one place at a time above the chart, the move named above it (lab, e.g. '× 100'; a '?' in lab
     hides the move) and the caption under the chart says every digit moves. Never straight arrows."""
     from defs._yb21 import _shift_hops
     k = len(cols)
@@ -192,7 +192,7 @@ def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
     for c, key in enumerate(cols):
         b += (f'<rect x="{lx + c * cw}" y="{y}" width="{cw}" height="34" fill="{HEAD[key]}" stroke="{INK}" stroke-width="2" '
               f'data-cell="0"/>' + T(lx + c * cw + cw / 2, y + 25, key, 22 if len(key) < 3 else 19))
-        if c:                                  # the columns carry on through the hop band
+        if c:                                  # the columns carry on through the jump band
             b += (f'<line x1="{lx + c * cw}" y1="{y + 34}" x2="{lx + c * cw}" y2="{y + 34 + hp["band"]:.1f}" stroke="#c9d3dc" '
                   f'stroke-width="1.5" stroke-dasharray="5 5"/>')
     y += 34 + hp["band"]

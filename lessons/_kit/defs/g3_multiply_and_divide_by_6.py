@@ -133,7 +133,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we share into 6 equal groups.", "Sharing: 6 plates, give 1 to each plate until all 24 are gone. 4 each, because 6 × 4 = 24.",
-          ["Draw 1 on each plate.", "Go round again.", "Stop at 24.", "Count 1 plate: 4."], "Pre-teach “share”, “each”. Frame: “Each plate has ___.”",
+          ["Draw 1 on each plate.", "Go around again.", "Stop at 24.", "Count 1 plate: 4."], "Pre-teach “share”, “each”. Frame: “Each plate has ___.”",
           "Real counters and 6 plates.", "Uneven plates. Response: “Equal: every plate the same.”", tools=[BAR_T(24, 6, 4)]),
         N("In this problem we write a fact family.", "One array gives 4 facts: 6 rows of 7 and 7 columns of 6 make 42; 42 ÷ 6 = 7, 42 ÷ 7 = 6.",
           ["Count rows: 6. Count in each row: 7.", "6 × 7 = 42, 7 × 6 = 42.", "42 ÷ 6 = 7, 42 ÷ 7 = 6."], "Partners point to rows, then columns.",

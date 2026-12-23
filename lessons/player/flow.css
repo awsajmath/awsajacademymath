@@ -85,7 +85,7 @@ html.ly44 .fl-tour .ft-mask{position:fixed;inset:0}
 html.ly44 .fl-tour .ft-mask path{fill:rgba(26,22,20,.55)}
 html.ly44 .fl-tour .ft-hole{position:fixed;border:3px solid #F6C96A;border-radius:8px;box-sizing:border-box;pointer-events:none}
 html.ly44 .fl-tour .ft-tip{position:fixed;width:380px;max-width:calc(100vw - 20px);box-sizing:border-box;background:#1A1614;color:#fff;border:3px solid #F6C96A;border-radius:12px;box-shadow:6px 6px 0 rgba(0,0,0,.6);padding:16px 18px 14px;font-family:Lexend,'Segoe UI',sans-serif}
-html.ly44 .fl-tour .ft-k{font:700 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#E9DFC9}
+html.ly44 .fl-tour .ft-k{font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#E9DFC9}
 html.ly44 .fl-tour .ft-tip b{display:block;margin-top:8px;font:800 26px/1.1 Archivo,Lexend,sans-serif;color:#F6C96A}
 html.ly44 .fl-tour .ft-tip p{margin:8px 0 12px;font:500 17px/1.4 Lexend,sans-serif}
 html.ly44 .fl-tour .ft-f{display:flex;align-items:center;gap:10px}

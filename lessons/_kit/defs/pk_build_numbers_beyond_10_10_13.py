@@ -1,4 +1,4 @@
-"""PK4 · Build numbers beyond 10 (10 -13) (WRM Reception Summer Block 1 Step 1).
+"""PK4 · Build numbers beyond 10 (10-13) (WRM Reception Summer Block 1 Step 1).
 Sources: the teaching slides (a child fills a 10-hole egg box with pom-poms, another adds 1, 2 or 3 more: "I can see
 13", "13 has 10 and 3"; then 11 and 12; the egg-box guessing game), the step page (notes and guidance, key questions,
 sentence stems "I can see ___", "I can build ___", "___ has ten and ___"; adult-led learning: counting books,
@@ -17,7 +17,7 @@ L = dict(
     id="PK_Build_numbers_beyond_10_10_13", warm_h=30, check_h=46,
     tools=["tenframe", "numbertrack", "cube", "counters"],
     grade="PK4",
-    title="Build numbers beyond 10 (10 -13)",
+    title="Build numbers beyond 10 (10-13)",
     ican="I can build 11, 12 and 13.",
     ccss="K.CC.B.5, K.NBT.A.1",
     wrm="WRM Reception · Summer Block 1 · Step 1",
@@ -85,7 +85,7 @@ finish(L, [
     wb("make10", "fluency"),
 ], "In this lesson we will build 11, 12 and 13. We will say 10 and some more.")
 
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 1 · Step 1 · Build numbers beyond 10 (10 -13)"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 1 · Step 1 · Build numbers beyond 10 (10-13)"
 L["guide_url"] = "https://drive.google.com/file/d/1xnT1gt_Ky0nk1szv7DBNK8_G9EkxErLr/view"
 L["guide"] = gdict(
     one="11, 12 and 13 are a full ten and some more. Children build them and say: “I can see 13.” “13 has 10 and 3.”",

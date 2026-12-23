@@ -342,7 +342,7 @@
    "Circle the 4 outside points.",
    "Look inside the star. 2 sides meet there too.",
    "Circle the 4 inside points.",
-   "Count all the dots. Start at the top. Go round once.",
+   "Count all the dots. Start at the top. Go around once.",
    "So it has 8 vertices."
   ],
   "why": "The star has 4 outside and 4 inside vertices: 4 + 4 = 8.",

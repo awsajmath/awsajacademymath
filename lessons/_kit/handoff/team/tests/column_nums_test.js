@@ -10,7 +10,7 @@ let ok = 0, bad = 0; const T = (c, w) => { if (c) ok++; else { bad++; console.lo
 (async () => {
   const b = await chromium.launch();
   await Promise.all([[1366, 768], [1024, 700]].map(async ([w, h]) => {
-    const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => T(false, 'page error ' + e.message));
+    const p = await b.newPage({ viewport: { width: w, height: h } }); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => T(false, 'page error ' + e.message));
     await p.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
     await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajTK && AwsajTK.defs.column, null, { timeout: 60000 }); await p.waitForTimeout(500);

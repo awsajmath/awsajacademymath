@@ -331,6 +331,18 @@ def hoops_txt(labels=("0", "not 0"), inside=((), ()), w=250, h=160, write=False)
     return _w(out) if write else out
 
 
+def sort_loose(labels, things):
+    """a sorting job not done yet: 4 things in a row on top, 2 empty hoops below with a word card on each."""
+    body = "".join(_place(s, 80 + 153 * i - _size(s)[0] / 2, 50 - _size(s)[1] / 2) for i, s in enumerate(things))
+    for lab, cx in zip(labels, (150, 470)):
+        fs = 48 if len(str(lab)) < 6 else 34
+        lw = max(80, len(str(lab)) * fs * 0.56 + 28)
+        body += (f'<ellipse cx="{cx}" cy="296" rx="140" ry="76" fill="white" stroke="#e8524a" stroke-width="7"/>'
+                 f'<rect x="{cx-lw/2:g}" y="168" width="{lw:g}" height="62" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>'
+                 f'<text x="{cx}" y="{199 + fs * 0.35:g}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{lab}</text>')
+    return svg._svg(620, 380, body)
+
+
 def bucket_in(n_in, n_out, s=60):
     """a big bucket with n_in bean bags inside (seen above the rim) and n_out bean bags on the floor beside it."""
     W = 220 + n_out * (s + 10)

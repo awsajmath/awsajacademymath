@@ -88,7 +88,7 @@ L["guide"] = guide(
     gate="ruler use must be secure: 0 at the end of the side. If students start at 1 or at the ruler's edge, reteach 0 first.",
     vocab=[("measure", "find the length with a ruler"), ("side", "one straight edge"), ("total", "all the sides added")],
     words=["“Line up 0 with the corner.”", "“Read the cm at the other end.”", "“Tick each side as you measure it.”", "“Add all the sides.”"],
-    routine="Line up 0 → read the cm → write it on the side → tick it → move round → add all the sides.",
+    routine="Line up 0 → read the cm → write it on the side → tick it → move around → add all the sides.",
     route=["Rectangle with rulers: 6, 4, 6, 4 = 20 cm.", "Square of 6 m: equal sides, 6 + 6 + 6 + 6 = 24 m.", "Then (You Do ★★★): draw a square with a given perimeter."],
     ido_watch=["<b>Starts at 1:</b> “Where is 0? Put 0 on the corner.”", "<b>Adds only 2 sides:</b> “Perimeter is all the sides: 4 of them.”"],
     talk="A measures and says the length. B writes it on the side and ticks it. Swap for the next side.",

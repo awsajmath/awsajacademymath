@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the hops of 1/5 on the number line.",
+   "say": "Count the jumps of 1/5 on the number line.",
    "ask": "How many fifths are in 2?",
    "look_for": {
     "right": "10",
-    "mistake": "Counting the hops to 1 only: 5."
+    "mistake": "Counting the jumps to 1 only: 5."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Count the hops of 1/8.",
+   "say": "Count the jumps of 1/8.",
    "ask": "How many eighths are in 2?",
    "look_for": {
     "right": "16",
-    "mistake": "Writes 8: counts the hops to 1 only, not all the way to 2."
+    "mistake": "Writes 8: counts the jumps to 1 only, not all the way to 2."
    }
   },
   {

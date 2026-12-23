@@ -257,7 +257,7 @@
   "goal": "We find: how many equal parts the shape has.",
   "steps": [
    "Look at the parts. They are the same size.",
-   "Go round the shape. Count each part 1 time.",
+   "Go around the shape. Count each part 1 time.",
    "So count 1, 2, 3, 4, 5. The shape has 5 equal parts."
   ],
   "why": "Every part is the same size, and there are 5 parts.",
@@ -276,7 +276,7 @@
    "see": [
     ["Look at the shape. Look at the size of each part.", {"k": "own"}],
     ["Trace 1 part. Are the other parts the same size?", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"]]}],
-    ["Start at the red part: 1. Go round: 2, 3.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18]]}],
+    ["Start at the red part: 1. Go around: 2, 3.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18]]}],
     ["So count until you are back at the red part. Write how many.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18], ["t", 34.199999999999996, 76.33333333333333, "?", "o", 20]]}]
    ],
    "write": [

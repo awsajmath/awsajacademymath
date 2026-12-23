@@ -301,7 +301,7 @@ def svgw(w, h, b):
 
 # ---------------------------------------------------------------- groups of ten
 def loops(kind, tens, ones, s=34, gap=6, col=None, circled=True, per=5, sizes=None, gpr=None):
-    """`tens` groups of 10 pictures (2 rows of 5), each with a loop round it when circled=True, then `ones` loose ones.
+    """`tens` groups of 10 pictures (2 rows of 5), each with a loop around it when circled=True, then `ones` loose ones.
     sizes = [10, 9]: the groups hold these many (a group of 9 shows a counting mistake). gpr = groups per row
     (default all in one row); the loose ones follow in the next free place."""
     d = s + gap

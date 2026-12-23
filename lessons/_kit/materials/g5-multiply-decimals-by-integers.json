@@ -113,7 +113,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Turn the minute hand of a clock all the way round: 60 minutes.",
+   "example": "Turn the minute hand of a clock all the way around: 60 minutes.",
    "sources": [
     "Warm-up 4"
    ]

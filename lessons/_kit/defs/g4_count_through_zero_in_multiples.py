@@ -132,7 +132,7 @@ attach(L, {
           "Mark each gap with a finger.", "Guessing a step of 1 or 4. Response: “Range ÷ gaps.”", tools=[NL_T(-10, 20, 5, hide=(-5, -10, 5, 10, 15))]),
         N("In this problem we split the step to land on 0.", "5 = 2 + 3: 2 takes us to 0, 3 more to −3. Then the jumps stay 5: −8, −13.",
           ["Split 5 into 2 and 3.", "2 back to 0, 3 more: −3.", "Jump 5: −8, −13."], "Frame: “I split 5 into 2 and 3.”",
-          "Draw the 2 small hops inside the first jump.", "Writing −5 (jumped from 0). Response: “Start at 2, not 0.”",
+          "Draw the 2 small jumps inside the first jump.", "Writing −5 (jumped from 0). Response: “Start at 2, not 0.”",
           tools=[NL_T(-15, 5, 1, labels=[-15, -10, -5, 0, 5], jumps=[[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]])]),
     ],
     "wedo": [
@@ -162,7 +162,7 @@ attach(L, {
           "Frame: “I count back in 6s.”", "A number line −12 to 24.", "Writing 6, 0, 6. Response: “Below 0 is negative.”", tell="“Keep going past 0.”",
           tools=[NL_T(-12, 24, 6)]),
         N("In this problem we choose the next number.", "9, 5, 1 go down 4. 1 − 4 = −3.", ["Step: 4.", "1 back 4: −3.", "Circle b)."],
-          "Frame: “1 − 4 = −3.”", "Count 4 hops back from 1.", "Circling −1 (mirror). Response: “Jump 4, not 2.”", tell="“Same jump through 0.”",
+          "Frame: “1 − 4 = −3.”", "Count 4 jumps back from 1.", "Circling −1 (mirror). Response: “Jump 4, not 2.”", tell="“Same jump through 0.”",
           tools=[NL_T(-5, 10, 1, jumps=[[9, 5, "−4"], [5, 1, "−4"], [1, -3, "−4"]])]),
         N("In this problem we circle all the numbers in a count.", "15, 10, 5, 0, −5, −10: so 10, −5 and −10.", ["Count back in 5s from 15.", "Circle each one you say."],
           "Pre-teach “circle all”. Frame: “I say ___.”", "Write the count first.", "Circling only 1 number. Response: “Circle all that apply.”",
@@ -172,7 +172,7 @@ attach(L, {
           "Agreeing with Tariq. Response: “Count the gap from 1 to −1.”", tell="“Check every jump.”", reveals="Keeps the step through 0. Skip if overloaded.",
           tools=[NL_T(-8, 10, 1, jumps=[[9, 5, "4"], [5, 1, "4"], [1, -3, "4"], [-3, -7, "4"]])]),
         N("In this problem we explain Jassim's split.", "2 is the distance to 0, so 5 = 2 + 3 lands on 0 first, then 3 more is −3. Next −8.",
-          ["2 back: 0.", "3 more: −3.", "Jump 5: −8."], "Frame: “Jassim splits 5 because ___.”", "Draw 2 small hops inside 1 jump.",
+          ["2 back: 0.", "3 more: −3.", "Jump 5: −8."], "Frame: “Jassim splits 5 because ___.”", "Draw 2 small jumps inside 1 jump.",
           "Writing −5. Response: “Start at 2.”", tell="“How far is 2 from 0?”", reveals="Partitions the step at 0. Skip if overloaded.",
           tools=[NL_T(-10, 5, 1, jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"]])]),
     ],
@@ -202,7 +202,7 @@ SUP = {
     "ido": [
         sup([FLOOR, "Start on 6 and take 2 small steps each jump, saying 4, 2, 0, −2, −4, −6, −8."], ["Draw the jumps of 2 on the line.", "Fold the line at 0: −2 meets 2, −4 meets 4."], "“The jump is 2 on both sides of 0.”", [NL_T(-8, 8, 2, hide=(-2, -4, -6, -8))]),
         sup(["Put 4 equal rods (5 cubes each) from 0 to 20.", "Copy a rod to the left of 0: −5, then −10."], ["Draw 4 equal gaps from 0 to 20 and label each 5."], "“Equal gaps: 20 shared into 4 is 5 each.”", [NL_T(-10, 20, 5, hide=(-5, -10, 5, 10, 15))]),
-        sup([FLOOR, "Stand on 2. Take 2 steps to 0 and 3 more steps: −3. That is 5 steps.", "Keep taking 5 steps: −8, −13."], ["Draw one jump of 5 split into a hop of 2 and a hop of 3."], "“5 is 2 and 3. 2 gets us to 0.”", [NL_T(-15, 5, 1, labels=[-15, -10, -5, 0, 5], jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"], [-8, -13, "5"]])]),
+        sup([FLOOR, "Stand on 2. Take 2 steps to 0 and 3 more steps: −3. That is 5 steps.", "Keep taking 5 steps: −8, −13."], ["Draw one jump of 5 split into a jump of 2 and a jump of 3."], "“5 is 2 and 3. 2 gets us to 0.”", [NL_T(-15, 5, 1, labels=[-15, -10, -5, 0, 5], jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"], [-8, -13, "5"]])]),
     ],
     "wedo": [
         sup([FLOOR, "Start on 6 and step back 3 each jump."], ["Draw the jumps of 3 left past 0."], "“The jump is 3 every time, past 0 too.”", [NL_T(-12, 6, 3, hide=(-3, -6, -9, -12))]),

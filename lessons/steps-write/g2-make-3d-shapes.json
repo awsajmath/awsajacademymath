@@ -413,7 +413,7 @@
    ],
    "see": [
     ["Look at the cone. It has 1 point at the top and a round bottom.", {"k": "own"}],
-    ["The red line goes round the cone. This is a curved surface.", {"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]]}],
+    ["The red line goes around the cone. This is a curved surface.", {"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]]}],
     ["Look at a cube. All its faces are flat. No face is curved.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["So can flat faces make the curved surface? Circle True or False.", [{"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
    ],

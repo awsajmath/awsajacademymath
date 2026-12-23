@@ -243,7 +243,7 @@ L["warm4_guides"] = [
         point="1 less is the number just before: 59, 60.", ell="Frame: “1 less than 60 is 59.”", tier2="Count back on a hundred square: 60, 59.",
         watch="Writing 61 or 50. Say: “1 less: one step back.”", tools=[{"k": "numbertrack", "from": 57, "to": 62, "marker": 60}],
         support=dict(concrete=["Build 60: 6 rods.", "Take 1 away: swap a rod for 10 cubes and take 1 cube.", "Count: 5 rods and 9 cubes is 59."],
-                     visual=["Draw a track 57 to 62. Ring 60.", "Hop 1 left: 59."], say="“1 less than 60 is 59. It comes just before 60.”",
+                     visual=["Draw a track 57 to 62. Ring 60.", "Jump 1 left: 59."], say="“1 less than 60 is 59. It comes just before 60.”",
                      tools=[{"k": "hundred", "shade": [59, 60]}, BU(60)])),
     _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",

@@ -200,7 +200,7 @@ add_support(L, {
         _t10(3, "cookies (counters)"),
         _t10(2),
         _t10(5, say="“5 groups of 10. The whole is 50.”"),
-        S(["Make a floor number line in 10s.", "Hop 10 at a time. Say each number.", "Fill the gaps: 20, 40, 50."], ["Draw jumps of 10 from 0 to 60."], "“10 more each time.”", [_J10(60), HUND(multiples=10)]),
+        S(["Make a floor number line in 10s.", "Jump 10 at a time. Say each number.", "Fill the gaps: 20, 40, 50."], ["Draw jumps of 10 from 0 to 60."], "“10 more each time.”", [_J10(60), HUND(multiples=10)]),
         _t10(9, say="“9 × 10 is 9 tens: 90.”"),
         S(["Put out 0 bags of 10.", "How many cubes? None: 0."], ["Draw 0 groups.", "There is nothing to count."], "“0 groups of 10 is 0. False.”", [EQG(0, 10, total=0), MULT(10)]),
         S(["Shade the 10s on a hundred square: 10, 20, 30 ...", "Find each number. Is it shaded?", "40, 70 and 100 are."], ["Look at the ones digit.", "The 10 times-table ends in 0."],
@@ -225,7 +225,7 @@ warm_guides(L, [
     W("In this box we count in 5s.", ["Say 10, 15.", "Add 5 each time.", "Next is 20."], "Counting in 5s: 5 more each time.",
       "Frame: “After 15 comes ___.”", "Count fingers on hands: 5 each.", "Writing 16. Response: “We count in 5s.”", [NL(0, 25, [10, 15, "+5"], [15, 20, "+5"], step=5, labels="all")],
       S(["Hold up hands: count in 5s from 10.", "15, 20."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [HUND([5, 10, 15, 20])])),
-    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go round: 6.", "Write 6."], "This shape (a hexagon) has 6 sides.",
+    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go around: 6.", "Write 6."], "This shape (a hexagon) has 6 sides.",
       "Frame: “The shape has ___ sides.”", "Trace each side with a finger.", "Counting a side twice. Response: “Start at the dot. Stop when you get back.”", [SH2("hexagon", show=["sides"])],
       S(["Give a card hexagon.", "Lay a straw on each side. Count the straws: 6."], ["Mark each side on the picture.", "Count the marks."], "“6 sides.”", [SH2("hexagon", show=["sides"])])),
 ])

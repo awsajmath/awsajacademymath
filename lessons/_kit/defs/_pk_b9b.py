@@ -73,7 +73,7 @@ def _sz(it):
 
 # ---------- pattern lines ----------
 def pline(items, s=70, gap=14, u=None, loops=0, blanks=0, q=False, write=False):
-    """a pattern in one line. u = items in one repeat; loops = draw a green loop round the first `loops` repeats.
+    """a pattern in one line. u = items in one repeat; loops = draw a green loop around the first `loops` repeats.
     blanks = dashed empty boxes after it (with a ? when q)."""
     body = ""
     for i, it in enumerate(items):

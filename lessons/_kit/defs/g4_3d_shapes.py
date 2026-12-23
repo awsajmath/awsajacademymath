@@ -259,7 +259,7 @@ _add_support(L, {
         _sup(["Take 2 paper triangles and 3 paper rectangles.", "Fold them into a solid.", "It is a triangular prism."],
              ["Draw the net: 3 rectangles in a row, a triangle at each side.", "Name the shape."],
              "“2 triangle faces at the ends: a triangular prism.”", [{"k": "shapes3d", "shape": "triangular prism", "show": ["net"], "hideNames": True}]),
-        _sup(["Hold a prism. Run a finger round each triangle: 3 + 3 = 6.", "Now run along the 3 long edges.", "6 + 3 = 9 edges."],
+        _sup(["Hold a prism. Run a finger around each triangle: 3 + 3 = 6.", "Now run along the 3 long edges.", "6 + 3 = 9 edges."],
              ["Color the triangle edges red, the long edges blue.", "Count all of them: 9."],
              "“Mo missed the 3 long edges.”", [F3("triangular prism")]),
     ],

@@ -38,7 +38,7 @@ html.aplus .ap-ib{width:var(--tap);height:var(--tap);border-radius:14px;border:2
 html.aplus .ap-ib:hover{background:var(--c-hover)}
 html.aplus .ap-ib:active{transform:scale(.95)}
 html.aplus .ap-ib.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
-html.aplus .ap-ib small{position:absolute;bottom:1px;left:0;right:0;font-size:10px;font-weight:700;letter-spacing:.02em;color:var(--c-mute);text-align:center}
+html.aplus .ap-ib small{position:absolute;bottom:1px;left:0;right:0;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--c-mute);text-align:center}
 html.aplus .ap-btn{min-height:var(--tap);min-width:var(--tap);padding:0 16px;border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);
   font-weight:700;font-size:17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,border-color .15s;flex:none;white-space:nowrap}
 html.aplus .ap-btn:hover{background:var(--c-hover)}
@@ -90,7 +90,7 @@ html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);w
 html.aplus #apCam.on{transform:none;opacity:1;pointer-events:auto}
 html.aplus #apCam .ap-ib{width:70px;height:60px;font-size:24px;padding-bottom:13px}
 html.aplus #apCam .ap-ib .ap-ic{width:26px;height:26px}
-html.aplus #apCam .ap-ib small{font-size:11px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
+html.aplus #apCam .ap-ib small{font-size:12px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
 html.aplus #apCam .ap-ib.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
 html.aplus #apCam .cellb{font-size:20px;font-weight:700}
 html.aplus #apCam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
@@ -349,7 +349,7 @@ html.aplus .ap-tb .tn{display:flex;flex-direction:column;font-weight:700;font-si
 html.aplus .ap-tb .tn small{font-weight:400;font-size:12px;color:var(--c-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html.aplus .ap-tb .tn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html.aplus .ap-tb.planned{border-style:dashed;opacity:.8}
-html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;line-height:18px}
+html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:12px;line-height:18px}
 html.aplus #apFbB .ct:empty{display:none}
 /* AA contrast for the guide's chips and block headings (the classic colours are a little light on white / on dark) */
 html.aplus #guide .c-ell,html.aplus #guide .c-tier2,html.aplus #guide .tws-pan.c-ell .tws-pl,html.aplus #guide .tws-pan.c-tier2 .tws-pl{color:#A84300}
@@ -447,7 +447,7 @@ html.aplus #sheet .sheetnote{display:none}
   html.aplus #apbar .ap-tb{flex-direction:column;gap:2px;min-height:62px;position:relative}
   html.aplus #apbar .ap-tb .tn{font-size:13px;max-width:92px;text-align:center}
   html.aplus #apbar .ap-tb .tn small{display:none}
-  html.aplus #apbar .ap-tb .rk{position:absolute;top:-3px;left:-3px;font-size:11px;padding:0 4px}
+  html.aplus #apbar .ap-tb .rk{position:absolute;top:-3px;left:-3px;font-size:12px;padding:0 4px}
   html.aplus #apbar .ap-tb{padding:4px 6px}
   html.aplus .ap-pos{min-width:96px;max-width:120px;font-size:15px}
   html.aplus #apbar{gap:6px;padding:0 6px}
@@ -545,7 +545,7 @@ html.aplus #guide details.gsplit{display:none!important}
 html.aplus #guide .tws-pt{font-size:16px}
 html.aplus .ap-tab{position:relative}
 html.aplus .ap-tab .tbadge{margin-left:4px;flex:none}
-html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:11.5px}
+html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:12px}
 html.aplus #apSupport .ap-sups{margin:6px 0 10px}
 html.aplus #apSupport .gsi{background:var(--c-panel2);font-size:16px;padding:8px 12px}
 html.aplus #apSupport .gsi .ap-sup{margin:0}
@@ -622,7 +622,7 @@ html.aplus #apPen .ap-rfs{margin-top:3px;flex:none}
 html.aplus #apViews{display:none!important}
 html.aplus #apPen .ap-rviews{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:2px;padding:2px;border-radius:12px;background:rgba(0,0,0,.06)}
 html.aplus[data-theme=dark] #apPen .ap-rviews{background:rgba(255,255,255,.07)}
-html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:10px;line-height:1}
+html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:12px;line-height:1}
 html.aplus #apPen .ap-rviews button .ap-ic{width:17px;height:17px}
 html.aplus #apPen .ap-rviews button.on{background:#FFC400;color:#1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 html.aplus #apPen .ap-rviews button:disabled{opacity:.4}

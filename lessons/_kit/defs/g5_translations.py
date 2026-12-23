@@ -140,19 +140,19 @@ L["guide"] = guide(
                "<b>Swaps left and right:</b> “Right or left? Up or down? Say both.”"],
     talk="Partner A slides a finger from a vertex and says the move. Partner B checks with a different vertex: “Every vertex moves ___ right and ___ up.” Swap.",
     wedo_watch=["<b>Agrees with Saad:</b> “Pick the bottom-left corner of A. Find the bottom-left corner of B. Count.”",
-                "<b>Circles C:</b> “Is it the same way round? A flip is not a translation.”",
+                "<b>Circles C:</b> “Is it the same way around? A flip is not a translation.”",
                 "<b>Puts the origin in the middle:</b> “The origin is where the axes meet: (0, 0).”"],
     stuck="Translate 1 point first, then the whole shape. Use tracing paper: trace, slide, mark.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. The ★★★ backwards problem has grid paper.",
     skip="Protect: translate a point in 2 directions and translate a shape vertex by vertex. Leave the ★★★ problems until the vertex method is secure.",
     exits=["(1, 4) moved 3 right, 6 down = (4, −2): applies a translation to coordinates across 0.", "(−1, 2) to (3, −1): describes a move with both directions."],
-    show="Show shapes A and C. “Is C a translation of A? How do you know?” (No: it is flipped. A translation keeps the same way round.)",
+    show="Show shapes A and C. “Is C a translation of A? How do you know?” (No: it is flipped. A translation keeps the same way around.)",
     stems="“Shape A is translated ___ squares right and ___ squares up.” “(__, __) translated ___ right is (__, __).” “I moved every vertex the same way.”",
     support="Tracing paper, the coordinate grid tool, a number line from −5 to 5, an arrow card for each direction.",
 )
 finish_warm(L, WARM4, "Counters in groups for box 1; a meter stick for box 2; a bar of 180 for box 3; place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: translate, vertex and corresponding vertex.",
-                      point="A translation slides the whole shape, so every vertex moves the same number of squares the same way. The shape stays the same size and the same way round.",
+                      point="A translation slides the whole shape, so every vertex moves the same number of squares the same way. The shape stays the same size and the same way around.",
                       ell="Slide a hand across the desk: “translate.” Touch a corner: “vertex.” Touch the same corner on 2 cards: “corresponding.” Students copy and echo.",
                       student="“Shape A is translated ___ squares right and ___ squares up.” Choral, partner, alone.",
                       tier2="Trace shape A on tracing paper. Slide it right, then down. Mark the corners. It still fits exactly.",
@@ -172,7 +172,7 @@ attach(L, {
         N("In this problem we describe a point's move.", "The orange arrow is the right move, the green arrow the up move: P slides 5 right and 2 up to Q.",
           ["Start at P.", "Count right to Q's x: 5.", "Count up to Q: 2.", "Say the stem."], "Frame: “P is translated 5 squares right and 2 squares up.”",
           "Trace the arrows with a finger.", "Counting diagonally. Response: “Right first, then up.”", say="“How many squares right? How many up?”", tools=[GR]),
-        N("In this problem we translate a shape.", "Every vertex moves 4 right and 3 down, so the shape stays the same size and way round.",
+        N("In this problem we translate a shape.", "Every vertex moves 4 right and 3 down, so the shape stays the same size and way around.",
           ["Mark 1 vertex.", "Count 4 right, 3 down. Plot it.", "Repeat for each vertex.", "Join the new vertices."],
           "Frame: “I moved every vertex 4 right and 3 down.”", "Use tracing paper: trace, slide, mark.",
           "Moving only 1 vertex. Response: “Every vertex moves the same way.”", say="“Move 1 vertex, then move every vertex the same way.”", tools=[GR]),
@@ -193,8 +193,8 @@ attach(L, {
           ["Write x on the across axis, y on the up axis.", "Write 0 where they meet: the origin.", "Number each axis 1 to 6.", "Plot A (0, 5): 0 across, 5 up.", "Plot B (3, 0): 3 across, 0 up."],
           "Frame: “The origin is (0, 0).”", "Point and say: across, up.", "Plotting A at (5, 0). Response: “0 across means you stay on the y-axis.”",
           tools=[CG([(0, 5, "A"), (3, 0, "B")])]),
-        N("In this problem we find translations.", "B and D are the same shape, size and way round as A: slides. C is flipped.",
-          ["Look at A's right angle corner.", "Check each shape: same way round?", "Circle every slide."],
+        N("In this problem we find translations.", "B and D are the same shape, size and way around as A: slides. C is flipped.",
+          ["Look at A's right angle corner.", "Check each shape: same way around?", "Circle every slide."],
           "Frame: “B and D are translations. C is not, because ___.”", "Trace A and slide the paper.", "Circling C. Response: “Is it flipped?”", tools=[GR]),
     ],
     "youdo": [
@@ -278,7 +278,7 @@ def SH(pts, dx, dy, say=None):
     v = f"{abs(dy)} {'up' if dy >= 0 else 'down'}" if dy else ""
     mv = " and ".join(m for m in (h, v) if m)
     return _S(["Trace the shape on tracing paper and mark each vertex.", f"Slide the paper {mv}. Do not turn it.", "Put a counter on each new vertex, then join them."],
-              [f"Move 1 vertex at a time: {pts[0]} → {new[0]}.", "Draw the new shape. Check it is the same size and way round."],
+              [f"Move 1 vertex at a time: {pts[0]} → {new[0]}.", "Draw the new shape. Check it is the same size and way around."],
               say or f"“Every vertex moves {mv}.”", [C4([(x, y, "") for x, y in pts] + [(x, y, "") for x, y in new])])
 
 
@@ -286,7 +286,7 @@ _add_support(L, {
     "prereq": [
         _S(["Walk on a floor grid from the origin: 2 steps right, 3 steps down.", "Stand on P."], ["Draw arrows: across 2, down 3. Write (2, −3)."], "“Across first, then up or down.”",
            [C4([(2, -3, "P")])]),
-        _S(["Put a counter on 1 on a floor number line.", "Hop 2 left: 0, −1."], ["Number line −3 to 3: jump back 2."], "“Left means count back, past 0.”",
+        _S(["Put a counter on 1 on a floor number line.", "Jump 2 left: 0, −1."], ["Number line −3 to 3: jump back 2."], "“Left means count back, past 0.”",
            [{"k": "numberline", "from": -3, "to": 3, "step": 1, "labels": "all", "jumps": [[1, -1, "− 2"]]}]),
         _S(["Slide a book across the desk: it does not turn or flip.", "Flip it, then turn it: compare."], ["Draw a shape and its slide with an arrow."], "“A translation is a slide.”",
            [{"k": "shapes2d", "shape": "right triangle"}]),
@@ -298,7 +298,7 @@ _add_support(L, {
         SH(REC, -3, 2),
         _S(["Lay 2 rulers as axes on squared paper. Write x across and y up.", "Put a counter where they meet: the origin (0, 0).", "Count 5 up the y-axis for A, 3 across for B."],
            ["Draw the axes, number them 0 to 6, mark A and B."], "“A point with x = 0 sits on the y-axis.”", [C4([(0, 5, "A"), (3, 0, "B")], 6)]),
-        _S(["Trace A. Slide the tracing paper onto B, C and D.", "It fits B and D without flipping. For C you must flip it."], ["Mark the right-angle corner on each shape."], "“A slide keeps the shape the same way round.”",
+        _S(["Trace A. Slide the tracing paper onto B, C and D.", "It fits B and D without flipping. For C you must flip it."], ["Mark the right-angle corner on each shape."], "“A slide keeps the shape the same way around.”",
            [C4([(-4, 2, "A"), (1, 2, "B"), (-4, -2, "C"), (2, -4, "D")])]),
     ],
     "youdo": [PT((-2, 3), 5, 0), PT((1, 4), 0, -3), SH(T3, -6, 0), PT((-1, 2), 4, -3),

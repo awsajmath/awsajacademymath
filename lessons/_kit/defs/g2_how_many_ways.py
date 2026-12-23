@@ -355,7 +355,7 @@ close_gaps(L, {
          support=S(["Use play coins. Count on: 10, 20, 25, 26."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [10, 10, 5, 1]}])),
     dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 7.", "Write 7:30."], point="Long hand on 6: 30 minutes.",
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 8:30. Response: “The short hand has not reached 8.”", tools=[CLK("7:30")],
-         support=S(["Set a clock to 7:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("7:30")])),
+         support=S(["Set a clock to 7:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way around: 30 minutes.”", [CLK("7:30")])),
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")

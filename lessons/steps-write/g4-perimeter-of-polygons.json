@@ -396,7 +396,7 @@
     ["Cut 2 paper squares. Each side is 5 cm. How many sides do you see in all?", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}],
     ["There are 8 sides. 8 × 5 = ?", [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]],
     ["8 × 5 = 40. This is Badr's number. It is for 2 squares that do not touch.", [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}, {"k": "eq", "rows": ["8 × 5 = 40"]}]],
-    ["Join the squares. Go round the outside with a finger. Which sides can you not touch?", {"k": "own", "marks": [["line", 276.9, 85.4, 276.9, 195.4, "r"]]}]
+    ["Join the squares. Go around the outside with a finger. Which sides can you not touch?", {"k": "own", "marks": [["line", 276.9, 85.4, 276.9, 195.4, "r"]]}]
    ],
    "see": [
     ["Look at the 2 squares. They are joined now.", {"k": "own", "marks": []}],
@@ -434,7 +434,7 @@
     ["It has 8 equal sides. The 3 red sides are 21 cm in all.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170]}],
     ["Share 21 cm between the 3 sides. 21 ÷ 3 = ?", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]], "top": "21 cm"}]}]],
     ["21 ÷ 3 = 7. Each side is 7 cm.", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]], "top": "21 cm"}]}]],
-    ["So go round all 8 sides. Multiply 7 by the number of sides.", [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 L128.9,96.4 L96.4,128.9 L50.5,128.9 L18,96.4 L18,50.5 L50.5,18 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "top": "21 cm"}, {"lab": "8 sides", "parts": [[7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"]], "under": [[0, 7, "? cm"]]}]}]]
+    ["So go around all 8 sides. Multiply 7 by the number of sides.", [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 L128.9,96.4 L96.4,128.9 L50.5,128.9 L18,96.4 L18,50.5 L50.5,18 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "top": "21 cm"}, {"lab": "8 sides", "parts": [[7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"]], "under": [[0, 7, "? cm"]]}]}]]
    ]
   },
   "fill": ["56"]

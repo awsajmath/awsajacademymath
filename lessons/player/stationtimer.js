@@ -231,7 +231,7 @@
 #stPanel .st-rot li small{display:block;font-weight:500;font-size:12.5px}
 #stPanel .st-sec{background:#fff;color:#1A1614;border-radius:7px;padding:4px 8px;margin-top:6px;font-size:16px;font-weight:700}
 #stPanel .st-sec em{font-style:normal;color:#1F5FA8;font-variant-numeric:tabular-nums}
-#stPanel .st-bar{display:flex;height:26px;border-radius:7px;overflow:hidden;margin-top:5px;font-size:11.5px;font-weight:700;color:#fff;border:1.5px solid #fff}
+#stPanel .st-bar{display:flex;height:26px;border-radius:7px;overflow:hidden;margin-top:5px;font-size:12px;font-weight:700;color:#fff;border:1.5px solid #fff}
 #stPanel .st-bar i{font-style:normal;display:grid;place-items:center;border-right:1.5px solid #fff;overflow:hidden;white-space:nowrap}
 #stPanel .st-bar i:last-child{border-right:0}
 #stPanel .st-bar i.past{opacity:.35}

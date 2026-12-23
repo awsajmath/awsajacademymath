@@ -269,7 +269,7 @@ L["warm4_guides"] = [
        point="Perimeter is the distance all the way around: add every side.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and write 4 cm on every side.",
        watch="Writing 8 (2 sides) or 16 squares as area. Response: “Go all the way around: 4 sides.”",
        tools=[{"k": "areatiles", "w": 4, "h": 4}, {"k": "grid", "cols": 6, "rows": 6}],
-       support=S(["Lay 4 rulers or 4 strips of 4 cm in a square.", "Walk a finger round. Add: 16 cm."], ["Draw a square on grid paper, 4 squares a side.", "Count the edge units all round: 16."],
+       support=S(["Lay 4 rulers or 4 strips of 4 cm in a square.", "Walk a finger around. Add: 16 cm."], ["Draw a square on grid paper, 4 squares a side.", "Count the edge units all around: 16."],
                  "“All 4 sides of a square are equal. Add all 4.”", "Count in 4s: 4, 8, 12, 16.", [{"k": "areatiles", "w": 4, "h": 4}])),
     gd(intro="In this box we subtract 276 from 503.", steps=["Ones: 3 − 6? Exchange. No tens, so exchange 1 hundred for 10 tens.", "Then 1 ten for 10 ones: 13 − 6 = 7.", "Tens: 9 − 7 = 2.", "Hundreds: 4 − 2 = 2. Write 227."],
        point="When the tens place is 0, exchange 1 hundred first, then 1 ten.", ell="Frame: “503 − 276 = ___.”", tier2="Give base 10 blocks to make 503.",

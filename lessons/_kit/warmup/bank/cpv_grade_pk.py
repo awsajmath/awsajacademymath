@@ -76,7 +76,7 @@ TITLES = {
     'Match objects': 'pk_match', 'Match pictures and objects': 'pk_shadow', 'Sort objects to a type': 'pk_sort',
     'Explore sorting techniques': 'pk_sortby', 'Create sorting rules': 'pk_rule', 'Identify a set': 'pk_set',
     'Compare amounts': 'pk_more', 'Compare numbers to 10': 'pk_more',
-    'Build numbers beyond 10 (10 -13)': 'pk_teen', 'Build numbers beyond 10 (14-20)': 'pk_teen',
+    'Build numbers beyond 10 (10-13)': 'pk_teen', 'Build numbers beyond 10 (14-20)': 'pk_teen',
     'Continue patterns beyond 10 (10-13)': 'pk_next', 'Continue patterns beyond 10 (14-20)': 'pk_next',
     'Verbal counting beyond 20': 'pk_next', 'Verbal counting patterns': 'pk_next',
 }

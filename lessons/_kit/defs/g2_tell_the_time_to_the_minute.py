@@ -212,7 +212,7 @@ def _add_support(L, cards):
 def _past(h, m, extra=None):
     """support card: read m minutes past h."""
     f = m // 5 * 5
-    return _S([f"Set a geared clock to {h}:{m:02d}.", f"Move a finger round from the 12 in 5s to {f}." if f else "Start at the 12.",
+    return _S([f"Set a geared clock to {h}:{m:02d}.", f"Move a finger around from the 12 in 5s to {f}." if f else "Start at the 12.",
                f"Then tap each small mark in 1s to {m}." if m % 5 else "The hand is on the number."],
               [f"Draw a number line 0 to 60 (the clock edge opened out).", f"Jump in 5s to {f}, then in 1s to {m}." if f else f"Jump in 1s to {m}."],
               f"“Each small mark is 1 minute. It is {m} minutes past {h}.”", [CL(f"{h}:{m:02d}"), {"k": "numberline", "from": 0, "to": 60, "step": 5, "marks": [m]}], extra)
@@ -245,7 +245,7 @@ L["warm4_guides"] = [
                   [{"k": "bundles", "tens": 6, "ones": 0}])),
     _G(intro="In this box we subtract 14 from 52.", steps=["Take 10: 42.", "Take 2: 40.", "Take 2 more: 38."],
        point="We take 14 as 10 and 4, and stop at 40 to cross the ten.", ell="Frame: “52 − 14 = ___.”", tier2="Rods and cubes; swap a rod for 10 cubes.",
-       watch="Writing 42 (2 − 4 turned round). Response: “Swap a ten for 10 ones.”", tools=[{"k": "column", "op": "-", "a": 52, "b": 14}],
+       watch="Writing 42 (2 − 4 turned around). Response: “Swap a ten for 10 ones.”", tools=[{"k": "column", "op": "-", "a": 52, "b": 14}],
        support=_S(["Show 52: 5 rods, 2 cubes.", "Take 1 rod: 42.", "Swap a rod for 10 cubes. Take 4 cubes: 38."], ["Draw a line 38 to 52.", "Jump −10, −2, −2."], "“Swap 1 ten for 10 ones to take 4.”",
                   [{"k": "bundles", "tens": 5, "ones": 2}, {"k": "numberline", "from": 35, "to": 55, "step": 1, "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 38, "−2"]]}])),
 ]

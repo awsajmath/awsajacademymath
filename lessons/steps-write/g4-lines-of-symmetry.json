@@ -279,7 +279,7 @@
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Mark one side. Start there.",
-   "Go round the hexagon. Count each side one time: 1, 2, 3 ...",
+   "Go around the hexagon. Count each side one time: 1, 2, 3 ...",
    "So the last side is number 6. A hexagon has 6 sides."
   ],
   "why": "Hexa means 6. Every hexagon has 6 straight sides.",
@@ -293,7 +293,7 @@
    "fp": "1a997pf",
    "see": [
     ["Draw a hexagon. A side is 1 straight line. Start with this side: 1.", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "", "", "", "", ""], "trace": [0]}]}],
-    ["Go round. Touch each side one time and count: 1, 2, 3 ...", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "", "", ""], "trace": [0, 1, 2]}]}],
+    ["Go around. Touch each side one time and count: 1, 2, 3 ...", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "", "", ""], "trace": [0, 1, 2]}]}],
     ["So count to the last side. Write how many sides there are.", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "4", "5", " ?"], "trace": [0, 1, 2, 3, 4, 5]}]}]
    ]
   },

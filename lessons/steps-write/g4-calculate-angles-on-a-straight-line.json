@@ -411,7 +411,7 @@
    "see": [
     ["Look at the picture. 100° and a are on a straight line.", {"k": "own", "marks": [["path", "M20,210 L440,210", "r"]]}],
     ["Draw a bar for the straight line, 180. The parts are 100 and a.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52], ["ring", 276, 142, 44, 42]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[100, "100", "o"], [80, "a", "w"]]}]}]],
-    ["Ebtisam used 360. That is a full turn, all the way round a point.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52]]}, {"k": "bar", "rows": [{"lab": "Line", "parts": [[180, "180", "y"]]}, {"lab": "Ebtisam", "parts": [[100, "100", "o"], [260, "260", "g"]], "under": [[0, 1, "360"]]}]}]],
+    ["Ebtisam used 360. That is a full turn, all the way around a point.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52]]}, {"k": "bar", "rows": [{"lab": "Line", "parts": [[180, "180", "y"]]}, {"lab": "Ebtisam", "parts": [[100, "100", "o"], [260, "260", "g"]], "under": [[0, 1, "360"]]}]}]],
     ["So decide: can a be 260°? Circle True or False. Then find the missing part of 180.", [{"k": "own", "h": 165, "marks": [["ring", 276, 142, 44, 42]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[100, "100", "o"], [80, "?", "w"]]}]}]]
    ]
   },

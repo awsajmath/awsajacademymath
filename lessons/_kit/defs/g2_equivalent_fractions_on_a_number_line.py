@@ -320,7 +320,7 @@ close_gaps(L, {
          support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
     dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Write 4:30."], point="Long hand on 6: 30 minutes.",
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 5:30. Response: “The short hand has not reached 5.”", tools=[CLK("4:30")],
-         support=S(["Set a clock to 4:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("4:30")])),
+         support=S(["Set a clock to 4:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way around: 30 minutes.”", [CLK("4:30")])),
     dict(intro="In this box we add 45 + 38.", steps=["Ones: 5 + 8 = 13. Exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 83."], point="13 ones is 1 ten and 3 ones.",
          ell="Frame: “45 + 38 = ___.”", tier2="Build with base 10.", watch="Writing 73. Response: “Add the exchanged ten.”", tools=[COL("+", 45, 38)],
          support=S(["Build 45 and 38. Swap 10 cubes for a rod: 83."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(83), COL("+", 45, 38)])),

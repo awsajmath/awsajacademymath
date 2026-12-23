@@ -419,10 +419,10 @@
   "steps": [
    "Start at the gray arrow.",
    "Follow the blue arrow to the red arrow.",
-   "Count the quarters it goes round: 1.",
+   "Count the quarters it goes around: 1.",
    "So it is a quarter turn."
   ],
-  "why": "A quarter turn goes 1 fourth of the way round; a half turn goes 2 quarters.",
+  "why": "A quarter turn goes 1 fourth of the way around; a half turn goes 2 quarters.",
   "say": [
    "Count the quarters.",
    "It goes round 1 quarter.",

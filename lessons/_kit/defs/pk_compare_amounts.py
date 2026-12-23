@@ -401,7 +401,7 @@ def _more(kind, plural, top, bot, col, at):
     note = dict(intro=f"In this problem we compare {top} {plural} and {bot} {plural}.", point=f"★ {big} {plural} is more than {small}. Line them up: the set with some left over has more.",
                 steps=["Look at the 2 sets.", "Match each one on top to one below.", "Some have no partner: that set has more.", f"Circle the {where} set."],
                 tell="“Which set has some left over?”", ell=f"Frame: “This set has more {plural}.”", tier2=f"Build the 2 sets with counters: {top} and {bot}. Line them up.",
-                watch="Circling the set with fewer. Response: “More means a lot. Match them. Which set has some left over?”",
+                watch="Circling the set with fewer. Response: “More has some left over. Match them. Which set has some left over?”",
                 stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
                 tools=[CMP(top, bot), OB((kind, top, None), (kind, bot, None))])
     sup = _S([f"Build the 2 sets with counters: {top} and {bot}.", "Line them up, one under one.", f"{big - small} counters have no partner."],

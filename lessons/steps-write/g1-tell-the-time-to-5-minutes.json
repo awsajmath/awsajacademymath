@@ -19,11 +19,11 @@
  "warm-2": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 3 and 4. It has gone past 3.",
    "So the time is half past 3."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 3.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -34,11 +34,11 @@
  "pre-2": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
    "The short hand is between 4 and 5. It has gone past 4.",
    "So the time is quarter past 4."
   ],
-  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 4.",
+  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 4.",
   "say": [
    "The long hand is on 3.",
    "That means quarter past.",

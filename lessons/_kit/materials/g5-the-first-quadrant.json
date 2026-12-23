@@ -108,7 +108,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hop a counter along a number line from 0: 1, 2, 3, 4.",
+   "example": "Jump a counter along a number line from 0: 1, 2, 3, 4.",
    "sources": [
     "Check 5"
    ]

@@ -72,7 +72,7 @@
   "goal": "We decide: is the turn from up to right a quarter turn or a half turn.",
   "steps": [
    "The arrow starts up. It ends right.",
-   "Go round clockwise, the way clock hands go.",
+   "Go around clockwise, the way clock hands go.",
    "Up to right is 1 quarter of the circle.",
    "So it is a quarter turn."
   ],
@@ -104,7 +104,7 @@
   "goal": "We decide: is up to down a quarter, half or full turn.",
   "steps": [
    "The arrow starts up. It ends down.",
-   "Go round the circle: 1 quarter, 2 quarters.",
+   "Go around the circle: 1 quarter, 2 quarters.",
    "2 quarters is half of the circle.",
    "So it is a half turn."
   ],

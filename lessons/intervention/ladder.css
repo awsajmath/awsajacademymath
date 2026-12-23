@@ -61,13 +61,13 @@
 .pwl-pop{position:absolute;z-index:1000;width:min(420px,calc(100vw - 16px));max-height:min(78vh,640px);overflow:auto;background:var(--paper,#fff);color:var(--ink,#1A1614);border:1px solid var(--line,#E0D8CC);border-top:6px solid #E8452C;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.22);font:15px/1.35 "Segoe UI",system-ui,sans-serif}
 .pwl-ph{position:sticky;top:0;z-index:1;display:flex;gap:8px;align-items:flex-start;padding:10px 12px 8px;background:var(--paper,#fff);border-bottom:1px solid var(--line,#E0D8CC)}
 .pwl-ph div{flex:1;min-width:0}
-.pwl-ph small{display:block;font:700 11px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:var(--ink-2,#4F473F);text-transform:uppercase}
+.pwl-ph small{display:block;font:700 12px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:var(--ink-2,#4F473F);text-transform:uppercase}
 .pwl-ph b{display:block;font-size:16px;margin-top:2px}
 .pwl-x{flex:none;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line,#E0D8CC);border-radius:10px;background:var(--paper,#fff);color:var(--ink,#1A1614);cursor:pointer;font:inherit;font-size:20px;line-height:1}
 .pwl-pb{padding:4px 12px 12px}
 .pwl-note{font-size:13.5px;color:var(--ink-2,#4F473F);background:var(--bg,#F7F3EC);border-radius:8px;padding:6px 8px;margin:8px 0 0}
 .pwl-sec{margin-top:10px}
-.pwl-sh{font:700 11px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--tone,var(--ink-2))}
+.pwl-sh{font:700 12px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--tone,var(--ink-2))}
 .pwl-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
 .pwl-c{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line-2,#D6CDBD);background:var(--paper,#fff);color:var(--ink,#1A1614);font:600 12.5px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
 .pwl-c:hover{border-color:var(--tone,var(--ink));color:var(--tone,var(--ink))}
@@ -76,7 +76,7 @@
 .pwl-c.std{cursor:default;font-weight:600}
 .pwl-ws{display:flex;align-items:center;gap:8px;margin-top:6px}
 .pwl-ws a.w{flex:1;min-width:0;color:var(--ink,#1A1614);font-size:14px;text-decoration:underline;text-decoration-color:var(--line-2,#D6CDBD);text-underline-offset:2px;min-height:32px;display:flex;align-items:center}
-.pwl-ws a.w small{margin-left:6px;font:600 11px "JetBrains Mono",ui-monospace,monospace;color:var(--ink-2,#4F473F)}
+.pwl-ws a.w small{margin-left:6px;font:600 12px "JetBrains Mono",ui-monospace,monospace;color:var(--ink-2,#4F473F)}
 .pwl-ws .pwl-c{min-height:32px}
 .pwl-pn{margin:12px 0 0;font-size:13px;color:var(--ink-2,#4F473F)}
 @media print{.pwl-pop,.pwl .ll-lb{display:none !important}}
@@ -95,7 +95,7 @@
 .pwl-map .gb-as.k-post{border-radius:0 14px 14px 0;box-shadow:0 0 0 2px #B3261E;color:#8C1D17;white-space:normal;width:64px;text-align:center}
 .pwl-map .gb-as.k-post::before{display:none}
 .pwl-map .gb-as.k-postb{margin-left:10px;border-radius:10px;box-shadow:none;outline:2px dashed #B3261E;outline-offset:-2px;color:#8C1D17;font-size:13.5px}
-.pwl-map .gb-as small{display:block;font-size:11.5px;font-weight:600}
+.pwl-map .gb-as small{display:block;font-size:12px;font-weight:600}
 .pwl-map .gb-as.k-strand{border-color:#6B4FBB;background:#F1EDFB;flex-direction:column;align-items:flex-start;gap:0}
 .pwl-map .gb-as.given{background:#fff;color:#1A1614}
 .pwl-map .gb-as.k-post.given,.pwl-map .gb-as.k-postb.given{color:#8C1D17}
@@ -105,7 +105,7 @@
 .pwl-map .gb-c.gb-qz{padding:0;display:inline-grid;place-items:center}
 .pwl-map .gb-sw.qz{display:inline-grid;place-items:center;width:30px;height:30px;background:#fff;border:2px solid var(--sd)}
 .pwl-map .gb-sw.qz.done{background:var(--sf)}
-.pwl-map .gb-sw.qz .gb-qb{width:18px;height:18px;font-size:11px}
+.pwl-map .gb-sw.qz .gb-qb{width:18px;height:18px;font-size:12px}
 .pwl-map .gb-sw.pr{background:#fff;border:2px solid #1A1614}
 .pwl-map .gb-sw.po{background:#fff;border:2px solid #B3261E}.pwl-map .gb-sw.po::after{display:none}
 .pwl-map .gb-sw.pb{background:#fff;border:2px dashed #B3261E}
@@ -183,7 +183,7 @@
 .pwl-hb{display:flex;align-items:center;gap:10px;background:#1A1614;color:#fff;padding:8px 14px;min-height:48px;margin:0 0 10px}
 .pwl-n{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 17px/1 Archivo,"Helvetica Neue",Arial,sans-serif}
 .pwl-hbt{display:flex;flex-direction:column;min-width:0}
-.pwl-hbt small{font:700 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#D9CFC2}
+.pwl-hbt small{font:700 12px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#D9CFC2}
 .pwl-hbt b{font:800 18px/1.15 Archivo,"Helvetica Neue",Arial,sans-serif}
 /* the panels: cream, thick ink outline; the rails go (the step row says which grade) */
 .pwl .pw-ladder>.ll-wk{grid-template-columns:minmax(0,1fr)}

@@ -24,5 +24,5 @@
   {"n": 22, "say": "A clap is very short.", "ask": "Is a clap seconds or hours?", "look_for": {"right": "seconds", "mistake": "Circles minutes: does not see that a clap is very short."}},
   {"n": 23, "say": "Each time happens 2 times a day.", "ask": "Is it night at 2 in the day?", "look_for": {"right": "a) and c)", "mistake": "Circles b) 2 in the day: misses that 2 also comes at night."}},
   {"n": 24, "say": "Long times use hours.", "ask": "Is a school day minutes or hours?", "look_for": {"right": "hours", "mistake": "Circles minutes: thinks a school day is short, like 1 lesson."}},
-  {"n": 25, "say": "Think of the hour hand.", "ask": "How many times does the hour hand go round?", "look_for": {"right": "2; 24", "mistake": "Writes 1 time and 12 hours."}}
+  {"n": 25, "say": "Think of the hour hand.", "ask": "How many times does the hour hand go around?", "look_for": {"right": "2; 24", "mistake": "Writes 1 time and 12 hours."}}
  ]}

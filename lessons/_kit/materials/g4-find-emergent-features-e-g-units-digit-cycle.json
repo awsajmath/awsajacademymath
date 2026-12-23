@@ -59,7 +59,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hop a counter along a 100 square, + 4 each time.",
+   "example": "Jump a counter along a 100 square, + 4 each time.",
    "sources": [
     "I Do (slide 9)",
     "I Do (slide 10)",
@@ -98,7 +98,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hop a counter on a number track: 1, 4, 7.",
+   "example": "Jump a counter on a number track: 1, 4, 7.",
    "sources": [
     "Check 7"
    ]

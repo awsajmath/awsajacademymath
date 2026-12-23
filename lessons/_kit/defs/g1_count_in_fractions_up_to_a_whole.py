@@ -136,7 +136,7 @@ attach(L, {
           "Say “zero quarters, one quarter, two quarters…”.", "Shade a paper strip 1 part at a time.", "Writing 1/4, 2/5. Response: “How many parts? Still 4.”",
           say="“The bottom number stays 4. The top number goes up by 1.”", student="“4/4 is 1 whole.”", tools=[FB(4, 4), NLF(4)]),
         N("In this problem we count on a number line.", "0 to 1 has 4 equal jumps. Each jump is 1/4.", ["Count the jumps: 4.", "First mark 1/4.", "Then 2/4, 3/4.", "The end is 1."],
-          "Frame: “The next fraction is ___.”", "Hop a finger along the line.", "Writing 2 and 3. Response: “What fraction of the way?”",
+          "Frame: “The next fraction is ___.”", "Jump a finger along the line.", "Writing 2 and 3. Response: “What fraction of the way?”",
           student="“1/4, 2/4, 3/4, 1.”", tools=[NLF(4)]),
     ],
     "wedo": [
@@ -159,7 +159,7 @@ attach(L, {
         N("In this problem we find the missing card.", "Count in fifths: 4/5 is missing.", ["Read 1/5, 2/5, 3/5.", "Next: 4/5."], "Say “fifths”.",
           "Count on fingers: 1, 2, 3, 4, 5.", "Writing 4/4. Response: “The bottom stays 5.”", tell="“The bottom number stays the same.”", tools=[FB(5, 4)]),
         N("In this problem we fill a number line.", "0 to 1 in 3 equal jumps: 1/3, 2/3.", ["Count the jumps: 3.", "Write 1/3.", "Write 2/3."], "Frame: “The jumps are thirds.”",
-          "Hop a finger.", "Writing 1/2. Response: “How many jumps to 1?”", tell="“Count the jumps to 1.”", tools=[NLF(3)]),
+          "Jump a finger.", "Writing 1/2. Response: “How many jumps to 1?”", tell="“Count the jumps to 1.”", tools=[NLF(3)]),
         N("In this problem we choose the next fraction.", "After 3/4 comes 4/4: the bottom stays 4.", ["Read the cards.", "Add 1 to the top.", "Circle 4/4."],
           "Read each choice aloud.", "Use a quarter strip.", "Circling 3/5. Response: “Does the bottom change?”", tell="“Only the top number changes.”", tools=[FB(4, 4)]),
         N("In this problem we spot the direction.", "The top number goes 5, 4, 3, 2: down.", ["Read the top numbers.", "Getting smaller.", "Circle down."],

@@ -29,7 +29,7 @@ def clk(h=None, m=0, r=92, hands=True, write=False, shade=None, five=False, hour
     hands=False: no hands (students draw them; write=True marks it a write-in picture).
     shade=(m1, m2): shade the face from minute m1 to m2 (a quarter: (0, 15)).
     five=True: 5, 10 ... 60 in small blue type round the outside (minutes past).
-    arc=("past"|"to"): a labeled arrow round the right (past) or left (to) side.
+    arc=("past"|"to"): a labeled arrow around the right (past) or left (to) side.
     hdeg: put the hour hand at this angle instead (a WRONG clock to spot, e.g. the hour hand left on the number)."""
     if not (shade or five or arc or hour_only or min_only or hdeg is not None) and ticks:   # the one shared clock (Tim, 4 Dec)
         from clock import clock_svg
@@ -98,7 +98,7 @@ def blank(r=92):
     """a clock face with no hands: draw them (a picture, not a write-in cell: the sheet scales it to fit the cell)."""
     c = clk(None, hands=False, write=False, r=r)
     inner = c[c.index('>') + 1:c.rindex('</svg>')]
-    S = 2 * r + 16       # a margin all round, so a clock scaled up to fill its cell never touches the cell edge
+    S = 2 * r + 16       # a margin all around, so a clock scaled up to fill its cell never touches the cell edge
     return nc(svg._svg(S + 40, S + 8, f'<g transform="translate(24,4)">{inner}</g>'))
 
 

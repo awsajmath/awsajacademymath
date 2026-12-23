@@ -274,7 +274,7 @@ _cards("youdo", [SQ(2, "cm", 10, 5), SQ(5, "cm", 15, 3), SQ(10, "m", 60, 6), SQ(
                  _sup(["1 square is 2 m. 3 m is 1 square and 1 more meter.", "1 m is half a square: 1 1/2 squares.", "We can draw half a square."],
                       ["Number line 0 to 4 m with squares 0, 1, 2 under 0, 2, 4."], "“Half a square stands for 1 m.”",
                       [{"k": "numberline", "from": 0, "to": 4, "step": 0.5, "labels": [0, 1, 2, 3, 4], "marks": [3]}]),
-                 _sup(["Real sides: 8 × 5 = 40 cm and 5 × 5 = 25 cm.", "Walk a string round: 40 + 25 + 40 + 25 = 130 cm."], ["Write the real length on each side of the drawing."],
+                 _sup(["Real sides: 8 × 5 = 40 cm and 5 × 5 = 25 cm.", "Walk a string around: 40 + 25 + 40 + 25 = 130 cm."], ["Write the real length on each side of the drawing."],
                       "“Find the real sides first, then add all 4.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25, 40, 25], "answer": 130}]),
                  _sup(["Count the squares: 6 long, 4 wide.", "Each square is 2 m: 12 m and 8 m."], ["Write 2 m in each square along the sides."], "“Each square stands for 2 m.”",
                       [NLS(2, 6), NLS(2, 4)])])

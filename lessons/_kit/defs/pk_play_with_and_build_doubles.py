@@ -135,7 +135,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; run a finger round each shape; lay 2 real pencils side by side; push real seeds into pairs.")
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; run a finger around each shape; lay 2 real pencils side by side; push real seeds into pairs.")
 L["learn_guide"] = _gd(intro="In this lesson we will build doubles.",
                        point="A double is 2 equal groups joined together.",
                        ell="Pre-teach 3 words: double (hold up the same fingers on both hands), the same (two hands level), in all (sweep hands together).",
@@ -294,7 +294,7 @@ L["warm4_guides"] = [
           point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square.”",
           tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”",
           tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
-          support=_S(["Hold a triangle, a square and a circle block.", "Run a finger round each. Count the sides."], ["Point to each side of the square.", "Count: 4 sides."],
+          support=_S(["Hold a triangle, a square and a circle block.", "Run a finger around each. Count the sides."], ["Point to each side of the square.", "Count: 4 sides."],
                      "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
     _gd26(intro="In this box we find the shorter pencil.", steps=["Look at the 2 pencils.", "Check the starts match.", "Find the one that stops first.", "Circle the blue pencil."],
           point="With the same start, the shorter one stops first.", ell="Frame: “The blue pencil is shorter.”",

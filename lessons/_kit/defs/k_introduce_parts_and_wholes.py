@@ -98,7 +98,7 @@ L = dict(
     ido=[
         dict(prompt="Swap the parts. Is the whole the same?", svg=svg.stack(tower(2, 3, s=50, gap=40, c2=GRN), tower(3, 2, s=50, gap=40, c1=GRN, c2=RED), gap=24),
              work=PF + yes_no(), a="2 and 3, or 3 and 2: the whole is 5. Yes, the same.",
-             notes="DO: Show 2 red and 3 green. SAY: '2 is a part. 3 is a part. The whole is 5.' Swap them round. ASK: 'Is the whole the same?' Count again: 5. 'It does not matter which part we say first.'"),
+             notes="DO: Show 2 red and 3 green. SAY: '2 is a part. 3 is a part. The whole is 5.' Swap them around. ASK: 'Is the whole the same?' Count again: 5. 'It does not matter which part we say first.'"),
         dict(prompt="Shake and drop 8 counters.", svg=crow(5, 3, split=True, r=24, gap=56),
              work=PF, a="5 is a part. 3 is a part. The whole is 8.",
              notes="DO: Shake 8 two-color counters in a cup and drop them. Sort red and yellow. SAY: '5 red: 5 is a part. 3 yellow: 3 is a part. 8 in all: the whole is 8.' ASK: 'Is the whole bigger than each part?'"),
@@ -313,7 +313,7 @@ add_support(L, {
         S(["Build a tower of 5 cubes.", "Break off 2. Count the rest: 3."], ["Draw 5 dots.", "Ring 2 dots. Count the others: 3."], "“5 is made of 2 and 3.”", [PWT(5, 2, "?")]),
     ],
     "ido": [
-        S(["Join 2 red cubes and 3 green cubes: 5.", "Swap them: 3 green, then 2 red.", "Count again: still 5."], ["Draw 2 squares and 3 squares in a row.", "Draw them again the other way round. Count both: 5."],
+        S(["Join 2 red cubes and 3 green cubes: 5.", "Swap them: 3 green, then 2 red.", "Count again: still 5."], ["Draw 2 squares and 3 squares in a row.", "Draw them again the other way around. Count both: 5."],
           "“No cube was added or taken away, so the whole is still 5.”", [PWT(5, 2, 3), PWT(5, 3, 2)]),
         S(["Shake 8 two-color counters in a cup and drop them.", "Sort them: 5 red, 3 yellow.", "Count all: 8."], PV(5, 3), "“5 is a part. 3 is a part. The whole is 8: it holds both parts.”", [CT(8), PWT(8, 5, 3)]),
     ],
@@ -351,7 +351,7 @@ L["warm4_guides"] = [
        S(["Build towers of 6 and 9 cubes.", "Stand them side by side."], ["Draw 6 dots and 9 dots in rows.", "Match them. 9 has more."], "“9 is greater than 6.”", [{"k": "compare", "a": 6, "b": 9}])),
     WG("In this box we count back.", ["Say 9, 8, 7.", "Say the next number: 6.", "Write 6."], "Counting back is 1 less each time: 7, then 6.",
        "Frame: “9, 8, 7, 6.”", "Point along a number track, going back.", "Writing 8. Response: “Back means smaller.”", [{"k": "numbertrack", "from": 9, "to": 5, "hide": [6]}],
-       S(["Build a tower of 9 cubes.", "Take 1 off at a time: 8, 7, 6."], ["Draw the track 9, 8, 7, ___.", "Hop back 1 box: 6."], "“1 less each time.”", [{"k": "objects", "kind": "cube", "n": 9}])),
+       S(["Build a tower of 9 cubes.", "Take 1 off at a time: 8, 7, 6."], ["Draw the track 9, 8, 7, ___.", "Jump back 1 box: 6."], "“1 less each time.”", [{"k": "objects", "kind": "cube", "n": 9}])),
 ]
 
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------

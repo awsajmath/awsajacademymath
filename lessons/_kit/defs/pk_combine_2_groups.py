@@ -121,7 +121,7 @@ attach(L,
     prereq=[
         _gd(intro="In this problem we count the fish. How many?", steps=["Touch each fish.", "Count: 1 to 7.", "Say: “There are 7.”"],
             tools=[{"k": "counters", "n": 7, "color": "red"}],
-            point="Count to 8. Touch each fish once: one number for each fish. The last number is how many.", say="“How many are here? How do you know?”", ell="Frame: “There are 7 fish.”",
+            point="Count to 7. Touch each fish once: one number for each fish. The last number is how many.", say="“How many are here? How do you know?”", ell="Frame: “There are 7 fish.”",
             tier2="Put a counter on each fish.",
             watch="Skipping a fish. Response: “One touch, one number. Put a counter on each fish so none is missed.”",
             stuck="Gate: if counting one group to 8 is not secure, count one group with real objects first."),

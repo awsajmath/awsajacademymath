@@ -115,7 +115,7 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: fill a cup to the top, then tip it out, before the lesson."),
     _gd(intro="Look at the 2 boxes. Show me the bigger box.", steps=["Look at both boxes.", "Touch the bigger one."],
         point="Bigger means it takes up more space. Put the boxes side by side to see.", say="“Which box is bigger? How do you know?”", ell="Frame: “This box is bigger.”",
-        tier2="Use real boxes.", watch="Touching the small box. Response: “Put them side by side. Which one is bigger all round?”"),
+        tier2="Use real boxes.", watch="Touching the small box. Response: “Put them side by side. Which one is bigger all around?”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find the one that holds more.", point="Fill it up to find which holds more.",
                        ell="Pre-teach 3 words: holds more (arms wide round), full (hand at top), empty (turn a cup over).",
@@ -153,7 +153,7 @@ for p, g in zip(L["youdo"], [
         tell="“Full is up to the top.”", watch="Circling the empty cup. Response: “Is there water in it? Can more go in?”"),
     _gd(intro="Each toy needs a box it fits in.", steps=["Look at the teddy.", "Find the box it fits in.", "Draw a line.", "Do the ball."],
         tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}], point="★★ An object fits in a box that is bigger than it.", ell="Frame: “The teddy fits in the big box.”", tier2="Try real toys in real boxes.",
-        tell="“Will it fit?”", watch="Teddy to the small box. Response: “Is the box bigger than the teddy? Then it will not fit.”"),
+        tell="“Will it fit?”", watch="Teddy to the small box. Response: “Is the box bigger than the teddy? No, so it will not fit.”"),
     _gd(intro="Draw something that fits in the box.", steps=["Look at the box.", "Think of something smaller.", "Draw it inside the box."],
         tools=[{"k": "objects", "label": "Small things for the box", "items": [{"kind": "car", "n": 1, "size": "small"}, {"kind": "ball", "n": 1, "size": "small"}, {"kind": "apple", "n": 1, "size": "small"}]}], point="★★★ Choose something smaller than the box, so it fits inside.", ell="Frame: “The ___ fits in the box.”", tier2="Offer small toys to choose from and copy.",
         tell="“Draw it inside the box.”", watch="Drawing a camel bigger than the box. Response: “Is it smaller than the box? Then it fits inside.”",

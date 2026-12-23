@@ -244,7 +244,7 @@ _add26(L, {
     "prereq": [
         _S(["Put a real box and a real ball on a slope.", "Let go. Which one rolls?"], ["Point to the round ball.", "Point to the flat sides of the box."],
            "“Round all over rolls. Flat sides slide.”", [S3("sphere", "cuboid")]),
-        _S(["Hold a square, a circle and a triangle card.", "Run a finger round each edge.", "Find the one with no corners."], ["Trace each shape with a finger.", "The circle is round all the way."],
+        _S(["Hold a square, a circle and a triangle card.", "Run a finger around each edge.", "Find the one with no corners."], ["Trace each shape with a finger.", "The circle is round all the way."],
            "“A circle is round. It has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}]),
     ],
     "ido": [

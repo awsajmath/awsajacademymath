@@ -233,7 +233,7 @@ _support(L, {
               S(["Act each card: clap, sleep, jump, school day.", "Sort the cards onto the seconds, minutes and hours cards."], ["Put a tick on each very short card.", "Clap and jump are ticked: seconds."],
                 "“Very short things take seconds.”", [TM20])],
     "exit": [UNIT("jump", "Jump 1 time. Count: 1.", "seconds", [TM20]),
-             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes round once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
+             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes around once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
                "“60 seconds make 1 minute.”", [TM60])],
 })
 L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "support": S(["Run a 1 minute timer.", "Count slowly with the class while it runs, 1 a second.", "The timer stops near 60."],

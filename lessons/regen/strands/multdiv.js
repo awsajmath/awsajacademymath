@@ -1625,7 +1625,7 @@
         prompt: 'Share ' + v.tot + ' ' + th + ' between ' + v.g + ' teddies. ' + (left ? 'Find the left over.' : 'Find how many each.'),
         frame: left ? '[] left over' : '[] each', picture: teddiesPic(v.tot, v.g, PK_KIND[v.th]), ans: [String(left ? rem : each)],
         steps: [{ text: 'Give one to each teddy.', change: '1 each', say: 'One for you, one for you.' },
-          { text: 'Keep going round the teddies.', change: each + ' each', say: 'Stop when there are not enough for every teddy.' },
+          { text: 'Keep going around the teddies.', change: each + ' each', say: 'Stop when there are not enough for every teddy.' },
           left ? { text: 'Count what is left.', change: rem + ' left over', say: rem + ' left over. It is not fair to give it to one teddy.' }
             : { text: 'Count one teddy\'s share.', change: each + ' each', say: 'Each teddy has ' + each + '. It is fair.' }],
         mistake: left ? (each === v.tot % v.g ? v.tot + ' = counted all of them, not the left over.' : each + ' = counted one teddy\'s share, not the left over.') : v.tot + ' = counted all of them, not one share.',
@@ -2154,7 +2154,7 @@
       if (ask === 'left' && rem > 1) prompt = prompt.replace('Circle the one left over.', 'Circle the ones left over.');
       var pic = sharePic4(v.obj, n, g, holder, false, g2), key = sharePic4(v.obj, n, g, holder, true, g2), one = holder === 'teddies' ? 'teddy' : 'plate';
       var steps = [{ text: 'Give one to each ' + (g2 ? 'group' : one) + '.', change: '1 each', say: 'One for you, one for you.' },
-        { text: 'Keep going round.', change: each + ' each', say: 'Stop when there are not enough for every ' + (g2 ? 'group' : one) + '.' }];
+        { text: 'Keep going around.', change: each + ' each', say: 'Stop when there are not enough for every ' + (g2 ? 'group' : one) + '.' }];
       var core = { prompt: prompt, picture: pic, steps: steps, meta: { keyPicture: key, n: n, g: g, max: n } };
       if (ask === 'box') {
         core.frame = form === 'equal' ? 'There are ' + g + ' equal groups of [].' : 'There are [] ' + th + ' in each group.';

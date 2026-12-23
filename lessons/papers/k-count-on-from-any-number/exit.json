@@ -63,10 +63,10 @@
    "boxes": 1,
    "teacher": {
     "introduce": "In this problem we count on 3.",
-    "say": "“Read it yourself. Start at 4. Count the hops.”",
+    "say": "“Read it yourself. Start at 4. Count the jumps.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: hop on a floor number track. Stand on the start, hop and say each number you land on."
+    "if_stuck": "Reteach the prerequisite: jump on a floor number track. Stand on the start, jump and say each number you land on."
    }
   }
  ]

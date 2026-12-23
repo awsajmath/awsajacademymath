@@ -307,7 +307,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides: 4, all the same.", "Circle the square."],
           point="A square has 4 straight sides, all the same, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger.",
           watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-          support=_S(["Hold a square, a triangle and a circle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+          support=_S(["Hold a square, a triangle and a circle block.", "Run a finger around each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
                      "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
     _gd26(intro="In this box we count 8 counters and 1 more.", steps=["Count the red counters: 8.", "1 more: count on, 9.", "Circle 9."],
           point="1 more is the next number: 8 and 1 more is 9.", ell="Frame: “1 more than 8 is 9.”", tier2="Put 1 more real counter on the frame.",

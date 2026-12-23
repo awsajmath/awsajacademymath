@@ -551,11 +551,11 @@
    "make": [
     ["Make a square with 4 sticks and a triangle with 3 sticks. Each stick is 6 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6 cm", "6 cm", "6 cm", "6 cm"]}, {"p": [[0, 0], [6, 0], [3, 5.196152422706632]], "sides": ["6 cm", "6 cm", "6 cm"]}]}],
     ["Push them together to make the shape. One side is now inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]]}]}],
-    ["Walk a finger round the outside. Start at the bottom. Count the outside sticks only.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]], "trace": [0]}]}]
+    ["Walk a finger around the outside. Start at the bottom. Count the outside sticks only.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]], "trace": [0]}]}]
    ],
    "see": [
     ["Look at the shape. It is a square and a triangle. All the sides are 6 cm.", {"k": "own", "marks": []}],
-    ["Perimeter is the way round the outside. Trace the outside. The dashed line is inside.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"]]}],
+    ["Perimeter is the way around the outside. Trace the outside. The dashed line is inside.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"]]}],
     ["Write 6 cm on each outside side. Do not write on the dashed line.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}],
     ["So count the outside sides. Work out the total length. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}, {"k": "eq", "rows": ["? × 6 = ? cm"]}]]
    ]
@@ -582,11 +582,11 @@
    "make": [
     ["Take 2 paper squares. Each side is 5 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "", "5 cm", "5 cm"]}, {"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""]}]}],
     ["Push them together. They make a rectangle. Two sides now touch in the middle.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]]}]}],
-    ["Walk a finger round the outside. Do not go along the middle line.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]], "trace": [0, 1, 2, 3]}]}]
+    ["Walk a finger around the outside. Do not go along the middle line.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]], "trace": [0, 1, 2, 3]}]}]
    ],
    "see": [
     ["Look at the 2 squares. Each square has sides of 5 cm.", {"k": "own", "marks": []}],
-    ["Perimeter is the way round the outside. Trace it. The middle line is inside.", {"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"]]}],
+    ["Perimeter is the way around the outside. Trace it. The middle line is inside.", {"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"]]}],
     ["Find the long side. It is 2 squares long: 5 cm and 5 cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "bar", "rows": [{"lab": "long side", "parts": [[5, "5 cm", "o"], [5, "5 cm", "g"]], "top": "? cm"}]}]],
     ["So add the 4 outside sides. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "eq", "rows": ["? + 5 + ? + 5 = ? cm"]}]]
    ]

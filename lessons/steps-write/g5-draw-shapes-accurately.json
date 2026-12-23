@@ -559,7 +559,7 @@
    "fp": "1mo9up4",
    "make": [
     ["Take 12 square tiles. The area is 12. Make 1 row of 12.", {"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}],
-    ["Count the edge all the way round: 12 + 1 + 12 + 1 = ?", [{"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}, {"k": "eq", "rows": ["12 + 1 + 12 + 1 = ?"], "size": 32}]],
+    ["Count the edge all the way around: 12 + 1 + 12 + 1 = ?", [{"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}, {"k": "eq", "rows": ["12 + 1 + 12 + 1 = ?"], "size": 32}]],
     ["12 + 1 + 12 + 1 = 26. We need 14. 26 is too long.", [{"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}, {"k": "eq", "rows": ["12 + 1 + 12 + 1 = 26"], "size": 32}]],
     ["Use the same tiles. Make 2 rows of 6. The edge: 6 + 2 + 6 + 2 = ?", [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2"}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = ?"], "size": 32}]],
     ["6 + 2 + 6 + 2 = 16. It is still too long.", [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2"}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = 16"], "size": 32}]],

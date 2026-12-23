@@ -462,7 +462,7 @@
   "steps": [
    "From 12 to 1 is 5 minutes.",
    "From 12 to 6 is 6 jumps: 6 × 5 = 30 minutes.",
-   "All the way round is 12 jumps of 5 minutes.",
+   "All the way around is 12 jumps of 5 minutes.",
    "So 12 × 5 = 60. There are 60 minutes in 1 hour."
   ],
   "why": "One full turn of the minute hand is 1 hour.",

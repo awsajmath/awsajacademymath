@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A translation only slides: same shape, same way round.",
+   "say": "A translation only slides: same shape, same way around.",
    "ask": "Which shapes face the same way as A?",
    "look_for": {
     "right": "B and D (C is flipped)",

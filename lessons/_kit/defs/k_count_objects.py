@@ -244,7 +244,7 @@ L["exit"][0]["guide"] = gd(**{**L["exit"][0]["guide"].kw, "tools": [OB("crayon",
 L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "tools": [TFR(9)]})
 add_support(L, {
     "prereq": [
-        S(["Build cube towers of 6, 7 and 8 in a row.", "Build the next tower: 1 more cube. Count: 9."], ["Draw the track 6, 7, 8, ___.", "Hop on 1 box: 9."],
+        S(["Build cube towers of 6, 7 and 8 in a row.", "Build the next tower: 1 more cube. Count: 9."], ["Draw the track 6, 7, 8, ___.", "Jump on 1 box: 9."],
           "“After 8 comes 9: 1 more.”", [{"k": "numbertrack", "from": 6, "to": 9, "hide": [9]}]),
         S(["Put a counter on each dot.", "Move each counter off as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each dot as you count."], "“One touch, one number: 5.”",
           [{"k": "dotcards", "n": 5, "layout": "line"}, CT(5)]),
@@ -291,7 +291,7 @@ L["warm4_guides"] = [
                  "“The last number tells how many: 5.”", [OB("star", 5), TFR(5)])),
     gd(intro="In this box we count the corners of a triangle.", steps=["Touch each corner.", "Count: 1, 2, 3.", "Write 3."],
        point="A corner is where 2 sides meet. A triangle has 3 corners.", ell="Frame: “A triangle has 3 corners.”",
-       tier2="Put a counter on each corner.", watch="Counting a corner twice. Response: “Start at the top. Go round once.”",
+       tier2="Put a counter on each corner.", watch="Counting a corner twice. Response: “Start at the top. Go around once.”",
        tools=[{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}],
        support=S(["Hold a triangle block.", "Put a counter on each corner. Count: 3."], ["Draw a triangle.", "Dot each corner. Count the dots: 3."],
                  "“3 sides meet at 3 corners.”", [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}])),
@@ -299,7 +299,7 @@ L["warm4_guides"] = [
        point="After 19 the ones fill a new ten: 20.", ell="Frame: “17, 18, 19, 20.”",
        tier2="Point along a number track.", watch="Writing 110 or 10. Response: “After 19 comes twenty.”",
        tools=[NT(17, 20)],
-       support=S(["Fill 1 ten frame and put 9 on the next: 19.", "Add 1 more: both frames full, 20."], ["Draw the track 17, 18, 19, ___.", "Hop on 1 box: 20."],
+       support=S(["Fill 1 ten frame and put 9 on the next: 19.", "Add 1 more: both frames full, 20."], ["Draw the track 17, 18, 19, ___.", "Jump on 1 box: 20."],
                  "“1 more than 19 makes 2 full tens: 20.”", [{"k": "numbertrack", "from": 17, "to": 20, "hide": [20]}, {"k": "tenframe", "count": 20, "frames": 2}])),
     gd(intro="In this box we write the number for 2 tens and 3 ones.", steps=["Touch each rod: 10, 20.", "Count on the ones: 21, 22, 23.", "Write 23."],
        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 3 ones is 23.”",

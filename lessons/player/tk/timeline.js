@@ -546,8 +546,8 @@
     const st = [{ say: `Look at the long hand. It points to ${on}.`, D: V }];
     let say, why, echo;
     if (mm === 0) { say = `The long hand is on 12. The short hand is on ${R0.hr}. It is ${Aa(R0.ans)}.`; why = 'The long hand on 12 means o\'clock.'; echo = 'Long hand on 12: o\'clock.'; }
-    else if (mm === 30) { say = `The long hand is on 6: half way round. 30 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'Half way round the clock is 30 minutes: half past.'; echo = 'Half way round is half past.'; }
-    else if (mm === 15) { say = `The long hand is on 3: a quarter of the way around. 15 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'A quarter of the way round is 15 minutes: quarter past.'; echo = 'A quarter round is quarter past.'; }
+    else if (mm === 30) { say = `The long hand is on 6: half way around. 30 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'Half way around the clock is 30 minutes: half past.'; echo = 'Half way around is half past.'; }
+    else if (mm === 15) { say = `The long hand is on 3: a quarter of the way around. 15 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'A quarter of the way around is 15 minutes: quarter past.'; echo = 'A quarter round is quarter past.'; }
     else if (R0.to) { say = `The long hand is on ${on}. ${60 - mm} minutes before ${R0.hr} is ${Aa(R0.ans)}.`; why = `${60 - mm} minutes before the hour is "${60 - mm === 15 ? 'quarter' : (60 - mm) + ' minutes'} to".`; echo = '“To” counts back to the next hour.'; }
     else { say = `The long hand is on ${on}. Count in 5s: ${Array.from({ length: on }, (_, i) => (i + 1) * 5).join(', ')}. ${mm} minutes past ${R0.hr} is ${Aa(R0.ans)}.`; why = 'The long hand counts the minutes in 5s from 12.'; echo = 'Count in 5s from 12.'; }
     const V1 = Object.assign({}, V, { arc: true, words: R0.words === R0.ans ? R0.words : `${R0.words} = ${R0.digits}`, note: null });
