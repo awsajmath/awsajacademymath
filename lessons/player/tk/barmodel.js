@@ -295,6 +295,21 @@
     S.m.whole = d; S.m.parts = S.m.parts.map((p, i) => fs[i] ? +fs[i][1] : p); S.st = {}; S.unit = '';
     return Object.assign(v => v === d ? '1' : `${v}/${d}`, { of: d });
   }
+  // fractions stay fractions (3 × 3/7 = 9/7, 9/10 − 4/10 = 5/10): worked in one size of part, never as 0.429
+  function fracs(S, text) {
+    const m = S.m, FR = /^(?:(\d+) )?(\d+)\/(\d+)$/, grp = ['equal', 'share'].includes(S.mode), n = grp ? num(m.groups) : 1;
+    const vs = grp ? [m.total, m.each] : S.mode === 'compare' ? m.bars.map(b => b.value).concat([m.diff]) : S.mode === 'partwhole' ? [m.whole].concat(m.parts) : [], fr = vs.map(v => FR.exec(String(v).trim())), kn = vs.filter(v => !isQ(v) && v != null);
+    if (!fr.some(Boolean) || !Number.isInteger(n) || n < 1 || n > 12 || /\d\.\d|decimal/i.test(text) || !kn.every(v => fin(num(v)))) return null;
+    const gcd = (a, b) => b ? gcd(b, a % b) : a, lcm = (a, b) => a * b / gcd(a, b); let d = fr.filter(Boolean).reduce((x, f) => lcm(x, +f[3]), 1);
+    if (S.mode === 'share' && fin(num(m.total))) { const t = Math.round(num(m.total) * d); d *= n / gcd(t, n); }
+    if (d < 2 || d > 100) return null; const up = v => isQ(v) || v == null ? v : Math.round(num(v) * d), whole = fr.some(f => f && f[1]);
+    if (grp) { m.total = up(m.total); m.each = up(m.each); } else if (S.mode === 'compare') { m.bars.forEach(b => { b.value = up(b.value); }); m.diff = up(m.diff); } else { m.whole = up(m.whole); m.parts = m.parts.map(up); }
+    S.st = {};
+    const say = v => { v = Math.round(v); const w = Math.floor(v / d), r = v - w * d; return !r ? String(w) : whole && w > 0 ? `${w} ${r}/${d}` : `${v}/${d}`; };
+    // the same amount in the new size of part, said first ("2 1/2 = 2 2/4")
+    const same = [...new Set(fr.filter(f => f && +f[3] !== d).map(f => `${f[0]} = ${say(num(f[0]) * d)}`))];
+    return Object.assign(say, { of: d, unit: true, same });
+  }
   // "3 caps at QR 3 and 60 dh each": the number of groups stays a plain number
   function riyalGroups(S, text) {
     const m = S.m, n = num(m.groups), k = S.unit === 'dh' ? 1 : S.unit === 'QR' ? 100 : 0; if (!k || !['equal', 'share'].includes(S.mode) || !Number.isInteger(n) || n > 12 || !/QR\s*\d/.test(text) || k === 100 && !/\d\s*dh\b/.test(text)) return null;
@@ -303,7 +318,7 @@
     return Object.assign(v => v <= n ? fmtU(v, '') : sayDh(v), { dh: 1 });
   }
   function mixed(S, text) {
-    const q = riyals(S, text) || riyalGroups(S, text) || parts1(S); if (q) return q;
+    const q = riyals(S, text) || riyalGroups(S, text) || parts1(S) || fracs(S, text); if (q) return q;
     if (S.mode !== 'partwhole') return null; const all = [S.m.whole].concat(S.m.parts), str = all.filter(v => typeof v === 'string' && !isQ(v)); if (!str.length) return null;
     for (const [b, s, k] of MIX) {
       const re = new RegExp(`^(?:(\\d+)\\s*${b})?\\s*(?:(\\d+)\\s*${s})?$`), val = v => { if (isQ(v)) return v; const m = re.exec(String(v).trim()); return m && (m[1] || m[2]) ? (+m[1] || 0) * k + (+m[2] || 0) : NaN; }, x = all.map(val);
@@ -325,7 +340,7 @@
     const strQ = it.some(x => typeof x.v === 'string' && /^QR \d/.test(x.v)), money = strQ ? 'QR' : ['QR', '$', 'dh', '¢', 'c'].includes(unit) ? unit : '', uw = W1.unitWord(unit);
     // "78 min" asked for as "1 h 18 min" (4,300 m as 4 km 300 m)
     const BIG = { min: [60, 'h'], m: [1000, 'km'], g: [1000, 'kg'], mL: [1000, 'L'], cm: [100, 'm'], dh: [100, 'QR'] }[unit], hm = v => !!BIG && v > BIG[0] && ans.some((a, i) => i + 1 < ans.length && ans[i + 1] < BIG[0] && near(a * BIG[0] + ans[i + 1], v));
-    const F = v => mix ? mix(v) : fmtU(v, money), U = v => { const t = F(v); if (mix) return t; if (hm(v)) { const n = Math.floor(v / BIG[0]), g = v % BIG[0]; return unit === 'dh' ? `QR ${n} and ${g} dh` : `${n} ${BIG[1]} ${g} ${unit}`; } return !uw ? t : /^[°%]$/.test(uw) ? t + uw : t + ' ' + (v === 1 ? uw.replace(/([^s])s$/, '$1').replace(/(ch|sh)e$/, '$1') : uw); };
+    const F = v => mix ? mix(v) : fmtU(v, money), U = v => { const t = F(v); if (mix && !mix.unit) return t; if (hm(v)) { const n = Math.floor(v / BIG[0]), g = v % BIG[0]; return unit === 'dh' ? `QR ${n} and ${g} dh` : `${n} ${BIG[1]} ${g} ${unit}`; } return !uw ? t : /^[°%]$/.test(uw) ? t + uw : t + ' ' + (v === 1 ? uw.replace(/([^s])s$/, '$1').replace(/(ch|sh)e$/, '$1') : uw); };
     const D = { text, grade: P.grade, many: P.many }, ang = unit === '°' || /angle|°/i.test(text), ns = numsOf(text);
     // algebra pairs ("3a + b = 12, find every pair"): many answers, no plan
     if (/\bpairs?\b/i.test(text) && (/\b\d*[a-z]\s*[+−-]\s*\d*[a-z]\b/i.test(text) || /\b(every|all|possible|find)\s+(the\s+)?pairs?\b/i.test(text))) return null;
@@ -357,7 +372,7 @@
     // the answer is not the last one the problem asks for: one more sum with a number not used yet (77 − 20 = 57)
     const next = (v, z) => { if (near(v, z)) return null; if (seen(v) || giv.some(g => near(g, z))) return null; const free = ns.filter(n => n > 0 && ns.filter(m => near(m, n)).length > giv.filter(g => near(g, n)).length && !near(n, v) && !near(n, z));
       for (const n of free) { if (near(v - n, z)) return ['-', n, z]; if (near(v + n, z)) return ['+', n, z]; if (n > 1 && near(v * n, z)) return ['*', n, z]; if (n > 1 && near(v / n, z) && Number.isInteger(n)) return ['/', n, z]; } return null; };
-    const how = [];
+    const how = mix && mix.same ? mix.same.slice() : [];
     const inProb = x => {
       if (x.q || fin(A) || mix || x.k[0] === 'b' && /\d/.test(x.label) && text.includes(x.label)) return true;
       const v = num(x.v); if (!fin(v)) return false;

@@ -29,9 +29,14 @@
   const nums = l => (Array.isArray(l) ? l : l == null ? [] : [l]).map(parseNum).filter(x => Number.isFinite(x));
 
   // the line's numbers as text: fixed places, or a fraction ("1 3/4") on a fraction line
+  // a line in two units (22 Dec): its values are the small unit (1,300 g), written as 1 kg 300 g
+  const UN2 = { kg: [1000, 'kg', 'g'], L: [1000, 'L', 'mL'], m: [100, 'm', 'cm'], cm: [10, 'cm', 'mm'], QR: [100, 'QR', 'dh'] };
+  function fmtU(u, v) { const [k, B, b] = UN2[u], x = Math.round(v), w = Math.floor(x / k), r = x % k, W = w.toLocaleString('en-US'); if (!x) return u === 'QR' ? 'QR 0' : `0 ${B}`; return u === 'QR' ? (w ? `QR ${W}` + (r ? ` and ${r} dh` : '') : `${r} dh`) : [w ? `${W} ${B}` : '', r ? `${r} ${b}` : ''].filter(Boolean).join(' '); }
   function fmtV(s, v) {
+    if (s.names && s.names[key(v)]) return s.names[key(v)]; // a name of its own: 3A: QR 24 and 17 dh
+    if (s.un && UN2[s.un]) return v < 0 ? '−' + fmtU(s.un, -v) : fmtU(s.un, v);
     if (s.D) { const N = Math.round(Math.abs(v) * s.D), w = Math.floor(N / s.D), r = N % s.D, sg = v < -1e-9 ? '−' : ''; return sg + (w ? (r ? `${w} ${r}/${s.D}` : String(w)) : r ? `${r}/${s.D}` : '0'); }
-    const st = stepOf(s), places = s.fixed != null ? s.fixed : Math.min(6, Math.max(dpl(st), dpl(s.a), Math.min(3, dpl(+(+v).toFixed(6)))));
+    const st = stepOf(s), places = s.fixed != null ? Math.max(s.fixed, Math.min(3, dpl(+(+v).toFixed(6)))) : Math.min(6, Math.max(dpl(st), dpl(s.a), Math.min(3, dpl(+(+v).toFixed(6)))));
     if (Math.abs(v) < 1e-9) v = 0;
     return v.toLocaleString('en-US', { minimumFractionDigits: s.fixed != null ? places : 0, maximumFractionDigits: places }).replace('-', '−');
   }
@@ -62,7 +67,7 @@
       pts = [...m.values()].sort((p, r) => p - r).map((v, i) => ({ i, v }));
     } else { pts = []; for (let i = 0; i <= n; i++) pts.push({ i, v: val(i) });
       // a jump that starts or lands between two ticks (and a "?" there): its own small tick and number (22 Dec)
-      if (!halfOn(s)) { const m = new Set(pts.map(p => key(p.v))); s.jumps.reduce((l, j) => l.concat([j.a, j.b]), []).concat(s.marks.filter(q => q.q).map(q => q.v)).forEach(v => { if (inR(v) && !m.has(key(v))) { m.add(key(v)); pts.push({ i: (v - a) / st, v, x2: true }); } }); }
+      if (!halfOn(s)) { const m = new Set(pts.map(p => key(p.v))); s.jumps.reduce((l, j) => l.concat([j.a, j.b]), []).concat(s.marks.filter(q => q.q || s.names).map(q => q.v)).forEach(v => { if (inR(v) && !m.has(key(v))) { m.add(key(v)); pts.push({ i: (v - a) / st, v, x2: true }); } }); }
     }
     pts.forEach(p => { p.w = labW(p.v); p.key = key(p.v); });
     const lw = Math.max(20, ...pts.map(p => p.w));
@@ -84,7 +89,7 @@
     // the room over the line is for every jump the model has (shown or not): revealing one draws it in place, the line never moves
     // the numbers over plain marks: one that would sit on the one before goes a row higher
     const mr = {}; let mrows = 0; if (!halfOn(s)) { const ends = [-1e9, -1e9, -1e9]; s.marks.map((m, i) => ({ m, i, x: X(m.v) })).filter(o => !o.m.q && inR(o.m.v)).sort((p, q) => p.x - q.x).forEach(o => { const w = tw(o.m.t || fmtV(s, o.m.v), fs) + 12; let r = ends.findIndex(e => o.x - w / 2 > e); if (r < 0) r = 2; ends[r] = o.x + w / 2; mr[o.i] = r; mrows = Math.max(mrows, r + 1); }); }
-    const jfs = Math.max(30, fs), top0 = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40, top = arcs.length ? top0 : Math.max(top0, mrows ? 12 + mrows * (fs + 6) : 0);
+    const jfs = Math.max(30, fs), top0 = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40, top = s.dot ? Math.max(top0, 190) : arcs.length ? top0 : Math.max(top0, mrows ? 12 + mrows * (fs + 6) : 0);
     const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14 + (halfOn(s) ? Math.round(fs * 0.8) + 16 : 0);
     const G = { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W, mr, z };
     layLabels(s, G); return G;
@@ -97,16 +102,16 @@
     const E = {}, up = (k, n) => { E[k] = Math.max(E[k] || 0, n); }, few = s.jumps.length <= 5;
     s.jumps.forEach((j, i) => { up(key(j.a), few || !i ? 2 : 1); up(key(j.b), few || i === s.jumps.length - 1 ? 2 : 1); });
     (s.ess || []).forEach(v => up(key(v), 2)); (s.setVals || []).forEach(v => up(key(v), 1.5)); if (s.marker != null) up(key(s.marker), 2);
-    Object.keys(s.hide || {}).forEach(k => up(k, 3)); s.marks.forEach(m => { if (m.q) up(key(m.v), 3); });
+    Object.keys(s.hide || {}).forEach(k => up(k, 3)); s.marks.forEach(m => { if (m.q) up(key(m.v), 3); else if (s.names) up(key(m.v), 2); });
     Object.keys(s.flip || {}).forEach(k => { if (s.flip[k]) up(k, 2); });
     const qw = k => { const m = s.marks.find(x => x.q && key(x.v) === k), a = m && m.ans != null ? String(m.ans) : ''; return m ? Math.max(68, (a ? a.length * 18 : fmtV(s, m.v).length * 18) + 26) : 0; };
-    const rows = [[], []], free = (r, a, b) => rows[r].every(q => b < q[0] || a > q[1]), base = q => s.lmode === 'none' || s.lmode === 'ends' && q.v !== s.a && q.v !== s.z || s.lmode === 'set' && !(s.setVals || []).some(x => Math.abs(x - q.v) < 1e-6);
+    const rows = s.names ? [[], [], [], []] : [[], []], free = (r, a, b) => rows[r].every(q => b < q[0] || a > q[1]), base = q => s.lmode === 'none' || s.lmode === 'ends' && q.v !== s.a && q.v !== s.z || s.lmode === 'set' && !(s.setVals || []).some(x => Math.abs(x - q.v) < 1e-6);
     // hidden numbers close together: smaller "?" boxes, so every other one fits in a row
     const need = G.pts.filter(p => (E[p.key] || 0) >= 2).sort((a, b) => a.x - b.x); G.qw = Math.max(44, Math.min(68, ...need.slice(2).map((p, i) => p.x - need[i].x - 4)));
     G.pts.map(p => ({ p, pr: E[p.key] || (p.i === 0 || p.i === G.n ? .5 : 0) })).filter(o => o.pr >= 1 || (!base(o.p) && (G.open || s.lmode === 'ends' || s.lmode === 'set' || G.thin(o.p)))).sort((a, b) => b.pr - a.pr || a.p.x - b.p.x).forEach(({ p, pr }) => {
-      const w = Math.max(p.w + (pr >= 2 ? 8 : 3), pr >= 3 ? qw(p.key) || G.qw : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 && free(1, a, b) ? 1 : -1;
-      if (r < 0) { p.on = false; return; } rows[r].push([a, b]); p.dy = r ? G.LH + 18 : 0; });
-    if (rows[1].length) G.H += G.LH + 18;
+      const w = Math.max(p.w + (pr >= 2 ? 8 : 3), pr >= 3 ? qw(p.key) || G.qw : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 ? rows.findIndex((_, i) => i && free(i, a, b)) : -1;
+      if (r < 0) { p.on = false; return; } rows[r].push([a, b]); p.dy = r * (G.LH + 18); });
+    G.H += rows.slice(1).filter(l => l.length).length * (G.LH + 18);
     // the sizes over the jumps: the same size again is not written twice on top of itself, a different one goes higher
     const put = [], step = G.jfs + 8; let last = null, lift = 0; G.arcs.slice().sort((a, b) => a.xa + a.xb - b.xa - b.xb).forEach(r => { const t = r.j.t === '?' ? '?' : r.j.t || (r.j.user ? diffTxt(s, r.j.b - r.j.a) : ''); r.up = 0; r.noT = false; if (!t) return;
       const w = Math.max(t === '?' ? 84 : 0, tw(t, G.jfs) + 10), x = (r.xa + r.xb) / 2, a = x - w / 2, b = x + w / 2, hit = u => put.some(q => a < q.b && b > q.a && Math.abs(q.h - r.h - u) < G.jfs);
@@ -190,7 +195,8 @@
   const pn = s => { s = String(s).trim(); const n = /^−/.test(s); if (n) s = s.slice(1); const v = parseNum(s.replace(/,(?!\d{3})/g, '')); return n ? -v : v; };
   // every number in a text (3/4, 1 3/4, −4, 6,200, "1 and 3 fourths", QR 3 and 45 dh = 345 too)
   function numsOf(t) {
-    t = wordsFr(plainT(t)); const out = []; (t.match(new RegExp(NT, 'gi')) || []).forEach(x => { const v = pn(x); if (Number.isFinite(v)) out.push(rnd(v)); });
+    t = wordsFr(plainT(t)).replace(/([a-z:]) −(?=\d)/gi, '$1 | −'); const out = [];      // "floor −2" is a number below 0
+    (t.match(new RegExp(NT, 'gi')) || []).forEach(x => { const v = pn(x); if (Number.isFinite(v)) out.push(rnd(v)); });
     for (const m of t.matchAll(/QR\s*(\d+)\s+and\s+(\d+)\s*dh/g)) out.push(+m[1] * 100 + +m[2]); return out;
   }
   // the problem on screen: { words (□ = a box to fill), ans (its answer as text), A (the answer's numbers) }
@@ -228,6 +234,7 @@
       if (!ok || want || v.length !== op.length + 1 || v.some(x => x != null && !Number.isFinite(x))) continue;
       const bx = v.filter(x => x == null).length, r = m[2] && m[2] !== '□' && !(m[3] && m[3] !== '=') ? pn(m[2]) : null;
       const pm = op.every(o => /[+−]/.test(o)), one = op.length === 1; if (!pm && !one && !(op.every(o => o === '×'))) continue;
+      if (v[0] > 0 && /−\s*$/.test(t.slice(0, m.index))) { v[0] = -v[0]; s[0] = '−' + s[0]; }      // −2 + 6: the sign belongs to the first number
       const calc = w => { let x = w[0]; op.forEach((o, i) => { const y = w[i + 1]; x = o === '+' ? x + y : o === '−' ? x - y : o === '×' ? x * y : x / y; }); return rnd(x); };
       const E = { v, s, op, r, miss: -1, res: null, val: null, txt: m[0].trim() };
       if (!bx) { E.res = calc(v); E.val = E.res; E.bad = r != null && !near(r, E.res); }
@@ -249,7 +256,39 @@
     }
     return out;
   }
-  window.AwsajNL = { problem, sums, patterns, numsOf, near, has, rnd };
+  /* the problem's own picture: { lines: [{ a, b, st, n, D, labels, arrows: [{ v, name }], boxes: [v], xs: [v] (line plot), un }], rows: [{ hd, c: [number or null] }], clock: 'h:mm' }.
+     Read from the drawing itself (its ticks, numbers, blank boxes and arrows), so the tool opens with the problem's own line or track. */
+  function picOf(el) {
+    const out = { lines: [], rows: [], clocks: [] }; if (!el) return out;
+    const f = (e, k) => parseFloat(e.getAttribute(k)), num1 = t => { const m = /^(?:QR ?)?(−?\d{1,3}(?:,\d{3})+|−?\d+(?:\.\d+)?) ?(kg|g|L|mL|m|cm|km|dh|)$/.exec(String(t).trim()); return m ? { v: pn(m[1]), u: m[2] || (/^QR/.test(t) ? 'QR' : '') } : null; };
+    [...el.querySelectorAll('svg')].forEach(g => {
+      if (g.closest('.answer, .a, .aval, .tk-svg, button')) return; const own = q => [...g.querySelectorAll(q)].filter(e => e.closest('svg') === g);
+      const al = /clock showing (\d{1,2}):(\d\d)/.exec(g.getAttribute('aria-label') || ''); if (al) { out.clocks.push({ h: +al[1], m: +al[2] }); return; }
+      const L = own('line').map(e => ({ x1: f(e, 'x1'), y1: f(e, 'y1'), x2: f(e, 'x2'), y2: f(e, 'y2'), c: e.getAttribute('stroke') })), T = own('text').map(e => ({ x: f(e, 'x') || 0, y: f(e, 'y') || 0, t: e.textContent.trim(), a: e.getAttribute('text-anchor') })), B = own('rect').map(e => ({ x: f(e, 'x') || 0, y: f(e, 'y') || 0, w: f(e, 'width'), h: f(e, 'height') }));
+      const vb = (g.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number), VW = vb[2] || f(g, 'width') || 0;
+      /* tracks and tables: boxes side by side */
+      const used = new Set(); B.forEach((b, i) => { if (used.has(i) || !(b.w > 18 && b.h > 18)) return; const row = [b]; used.add(i); for (;;) { const e = row[row.length - 1], j = B.findIndex((q, k) => !used.has(k) && Math.abs(q.y - b.y) < 1 && Math.abs(q.h - b.h) < 1 && Math.abs(q.x - (e.x + e.w)) < 3); if (j < 0) break; used.add(j); row.push(B[j]); }
+        if (row.length < 3) return; const c = row.map(q => T.filter(t => t.x > q.x && t.x < q.x + q.w && t.y > q.y && t.y < q.y + q.h + 4).map(t => t.t)); let hd = ''; if (c[0].length === 1 && !num1(c[0][0]) && !/^\?$/.test(c[0][0])) { hd = c[0][0]; c.shift(); }
+        const v = c.map(x => !x.length || x[0] === '?' ? null : x.length === 1 && num1(x[0]) ? num1(x[0]).v : NaN); if (v.length >= 2 && !v.some(Number.isNaN) && v.some(x => x != null)) out.rows.push({ hd, c: v }); });
+      /* a number line: one long flat line with marks across it */
+      const base = L.filter(l => Math.abs(l.y1 - l.y2) < 1 && Math.abs(l.x2 - l.x1) > Math.max(150, VW * .5)); if (base.length !== 1) return; const y0 = base[0].y1, bc = base[0].c;
+      const up = L.filter(l => Math.abs(l.x1 - l.x2) < .6), xs = []; up.filter(l => Math.min(l.y1, l.y2) < y0 - 2 && Math.max(l.y1, l.y2) > y0 + 2).forEach(l => { if (!xs.some(x => Math.abs(x - l.x1) < 1.5)) xs.push(l.x1); }); xs.sort((p, q) => p - q);
+      const n = xs.length - 1; if (n < 1 || n > 40) return; const gap = (xs[n] - xs[0]) / n; if (xs.some((x, i) => Math.abs(x - xs[0] - i * gap) > 1.6)) return;
+      const under = T.filter(t => t.y > y0 + 6 && t.y < y0 + 90), lab = []; under.forEach(t => { const i = xs.findIndex(x => Math.abs(x - t.x) < 3), z = num1(t.t); if (i < 0 || !z || under.some(o => o !== t && Math.abs(o.x - t.x) < 15 && Math.abs(o.y - t.y) < 30)) return; lab.push({ i, v: z.v, u: z.u }); });
+      if (lab.length < 2) return; const p = lab[0], q = lab.find(z => z.i !== p.i); if (!q || q.v === p.v) return; const st = (q.v - p.v) / (q.i - p.i), at = x => p.v + (x - xs[p.i]) / gap * st; if (st <= 0 || lab.some(z => Math.abs(at(xs[z.i]) - z.v) > 1e-6 * Math.max(1, Math.abs(z.v)))) return;
+      const u = lab.map(z => z.u).filter(Boolean), names = T.filter(t => t.y < y0 - 6 && /^[A-F]$/.test(t.t));
+      const arrows = up.filter(l => Math.max(l.y1, l.y2) < y0 + 1 && l.c !== bc && Math.abs(l.y2 - l.y1) > 14).map(l => { const nm = names.filter(t => Math.abs(t.x - l.x1) < 26).sort((a, b) => Math.abs(a.x - l.x1) - Math.abs(b.x - l.x1))[0]; return { v: rnd(at(l.x1)), name: nm ? nm.t : '' }; });
+      const boxes = B.filter(b => b.y > y0 && b.w > 18 && b.w < 130 && !T.some(t => t.t !== '?' && t.x > b.x && t.x < b.x + b.w && t.y > b.y && t.y < b.y + b.h)).map(b => xs.findIndex(x => Math.abs(x - b.x - b.w / 2) < 4)).filter(i => i >= 0).map(i => rnd(at(xs[i])));
+      under.forEach(t => { const i = t.t === '?' ? xs.findIndex(x => Math.abs(x - t.x) < 3) : -1; if (i >= 0 && !has(boxes, at(xs[i]))) boxes.push(rnd(at(xs[i]))); });
+      const X = T.filter(t => t.y < y0 && /^[X×✕]$/.test(t.t)).map(t => rnd(at(t.x)));
+      out.lines.push({ a: rnd(at(xs[0])), b: rnd(at(xs[n])), st: rnd(st), n, labels: lab.map(z => z.v).sort((c, d) => c - d), arrows, boxes: boxes.sort((c, d) => c - d), xs: X.sort((c, d) => c - d), un: u.length ? u[0] : '' });
+    });
+    return out;
+  }
+  // number words: "sixty-one and sixty-eight" → "61 and 68"
+  const N1 = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), N10 = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+  const wordNums = t => String(t || '').replace(new RegExp(`\\b(${N10.join('|')})(?:[- ](${N1.slice(0, 9).join('|')}))?\\b`, 'gi'), (m, a, b) => String((N10.indexOf(a.toLowerCase()) + 2) * 10 + (b ? N1.indexOf(b.toLowerCase()) + 1 : 0))).replace(new RegExp(`\\b(${N1.slice(1).join('|')})\\b`, 'gi'), (m, a) => String(N1.indexOf(a.toLowerCase()) + 1));
+  window.AwsajNL = { problem, sums, patterns, numsOf, near, has, rnd, pic: picOf, wordNums, raw: rawOf };
   /* ---------------- Show me (M18, Tim 11 Dec; all kinds 22 Dec): the line works through the problem on screen. think() finds
      what the line has to do (its kind, the jumps) from the problem's own words and numbers, and gives a plan only when it
      lands on the problem's answer; no plan is better than a wrong one. Kinds:
@@ -314,6 +353,8 @@
     const p = c._p, Q = problem(); if (!Q) return true; const W = Q.words, An = Q.ans, E = p.E;
     if (p.kind === 'times' && /use (it|these facts|this fact)/i.test(W)) return false;
     if (p.kind === 'part' && p.jumps && Math.abs(p.jumps[0].a) > 1e-9) return false;
+    if (p.kind === 'part' && p.jumps && (l => { const w = Math.abs(l[l.length - 1].b - l[0].a); return ![180, 360, 90].includes(w) && !has(numsOf(W), w) && !/QR 1\b|full turn|straight|right angle|right turn|whole|circle|quadrilateral|triangle/i.test(W); })(p.jumps)) return false;
+    if (/^(far|land)$/.test(p.kind) && /with an answer|(?:which|greatest) (?:answer|calculation)|calculation with/i.test(W)) return false;
     if ((p.jumps || []).some(j => /^[a-z]$/.test(j.t || ''))) return false;
     if (E && E.op && E.op[0] === '÷' && E.miss > 0 && p.rem) return false; if (E && E.rem && E.miss > 0) return false;
     if (/(longer|taller|heavier|shorter) than/i.test(W) && /\d ?cm/.test(W) && /\d ?m\b/.test(W)) return false;
@@ -328,6 +369,9 @@
   function think(C, P) {
     const Q = problem(); if (!Q) return null;
     C = finer(C, Q);
+    // "Count back in 2s. Write the missing numbers.": a count to fill in, never one jump to its last number
+    const CNT = /count (?:back|on|up|forwards?|backwards?)\b|find the step/i.test(Q.words) && /missing numbers/i.test(Q.words) && (C.marks || []).filter(m => m && m.show === '?').length > 1;
+    if (CNT && C.jumps) { C = Object.assign({}, C); delete C.jumps; }
     const S = def.init(Object.assign({}, C)), D = S.D; if (!S.jumps.length && isRound(Q.words + ' ' + (P.text || ''))) return null;
     const g = P.grade, st = stepOf(S), W = Q.words, A = Q.A, lc = W.toLowerCase();
     const T = { plan: 1, words: W.slice(0, 200) };
@@ -340,13 +384,19 @@
     const yes = /^\W*(yes|true|correct)/i.test(Q.ans), no = /^\W*(no|false)\b/i.test(Q.ans);
     /* ---- sums */
     const num1 = E => D && E.miss < 0 && !E.bad && E.r == null && A.length >= 1 && near(E.val * D, A[0]) && A.every(x => near(x, A[0]) || near(x, D)) && !isI(E.val);      // 2/6 + 1/6 = □/6: the answer is its top number
-    const vs = /^\s*[<>]/.test(Q.ans);
-    const cand = (vs ? [] : sums(W)).filter(E => hit(E.val) || num1(E) || (E.bad && no) || (!E.bad && E.r != null && E.miss < 0 && (yes || !A.length))).concat(sums(Q.ans).filter(E => !E.bad && E.miss < 0 && (near(E.res, lastA) || A.length < 4 && near(E.res, first)) && E.v.every(v => has(numsOf(W), v) || n0)));
+    const cnt = CNT && !n0;
+    const vs = cnt || /^\s*[<>]/.test(Q.ans);
+    const list = /\border\b|coldest|warmest|smallest|greatest/i.test(W) && /(?:^|\s)−\d/.test(plainT(W)) && !/=/.test(W);      // −2 3 −7 0 −4: numbers to order, not 3 − 7
+    const cand = (vs || list ? [] : sums(W)).filter(E => hit(E.val) || num1(E) || (E.bad && no) || (!E.bad && E.r != null && E.miss < 0 && (yes || !A.length))).concat(cnt || list ? [] : sums(Q.ans).filter(E => !E.bad && E.miss < 0 && (near(E.res, lastA) || A.length < 4 && near(E.res, first)) && E.v.every(v => has(numsOf(W), v) || n0)));
     // "10 more than 45", "3 less than 20", "double 6"
-    for (const m of plainT(W).replace(/\bQR\s*/g, '').matchAll(/(−?[\d,.]*\d(?:\/\d+)?)\s*(?:cm|dh|°C|kg|g|m|mL)?\s*(more|less|fewer) than\s+(−?\d[\d,]*(?:\.\d+)?(?:\/\d+)?)(?!\s*(?:=|is \d))/gi)) { const n = pn(m[1]), b = pn(m[3]), up = /more/i.test(m[2]), v = rnd(up ? b + n : b - n); if (Number.isFinite(v) && hit(v)) cand.unshift({ v: [b, n], s: [m[3], m[1]], op: [up ? '+' : '−'], res: v, val: v, miss: -1, more: up ? 'more' : 'less' }); }
+    for (const m of plainT(W).replace(/\bQR\s*/g, '').matchAll(/(−?[\d,.]*\d(?:\/\d+)?)\s*(?:cm|dh|°C|kg|g|m|mL)?\s*(more|less|fewer) than\s+(−?\d[\d,]*(?:\.\d+)?(?:\/\d+)?)(?!\d|\s*(?:= ?\d|is \d))/gi)) { const n = pn(m[1]), b = pn(m[3]), up = /more/i.test(m[2]), v = rnd(up ? b + n : b - n); if (Number.isFinite(v) && hit(v)) cand.unshift({ v: [b, n], s: [m[3], m[1]], op: [up ? '+' : '−'], res: v, val: v, miss: -1, more: up ? 'more' : 'less' }); }
     for (const m of W.matchAll(/(\d[\d,]*)\s*(more|less) than\s*(?:□|what number)?\s*(?:is|=)\s*(\d[\d,]*)/gi)) { const n = pn(m[1]), r = pn(m[3]), up = /more/i.test(m[2]), v = up ? r - n : r + n; if (hit(v)) cand.push({ v: [r, n], s: [m[3], m[1]], op: [up ? '−' : '+'], res: v, val: v, miss: -1, inv: `${m[1]} ${m[2]} than □ is ${m[3]}`, more: up ? 'more' : 'less' }); }
     { const m = /\bdouble (\d+)/i.exec(W); if (m && hit(2 * +m[1])) cand.push({ v: [+m[1], +m[1]], s: [m[1], m[1]], op: ['+'], res: 2 * +m[1], val: 2 * +m[1], miss: -1 }); }
     { const m = /\bstart(?:s)? at (\d[\d,]*)\b.{0,12}\b(count on|jump on|add|count back|jump back|subtract) (\d+)\b/i.exec(W); if (m) { const a = pn(m[1]), b = +m[3], up = /on|add/i.test(m[2]), v = up ? a + b : a - b; if (near(v, lastA) && A.length < 3) cand.push({ v: [a, b], s: [m[1], m[3]], op: [up ? '+' : '−'], res: v, val: v, miss: -1 }); } }
+    { const m = /\bon floor (−?\d+)\b.*?\bgoes (up|down) (\d+) floors?\b/i.exec(plainT(W)); if (m) { const a = pn(m[1]), b = +m[3], up = /up/i.test(m[2]), v = up ? a + b : a - b; if (hit(v) && A.length < 3) cand.unshift({ v: [a, b], s: [m[1], m[3]], op: [up ? '+' : '−'], res: v, val: v, miss: -1 }); } }
+    // the answer works in two sums, the second from the first one's result: −4 + 9 = 5, then 5 − 6 = −1
+    // (not 14 − 6 worked as 14 − 4, then − 2: that is one sum, with a stop at the ten)
+    { const l = sums(Q.ans); if (l.length === 2 && l.every(E => E.op.length === 1 && /[+−]/.test(E.op[0]) && E.miss < 0 && !E.bad) && near(l[1].v[0], l[0].res) && l[0].v.concat(l[1].v[1]).every(v => has(numsOf(W), v)) && !cand.some(E => E.v.length > 2 || (near(E.v[0], l[0].v[0]) && near(E.val, l[1].res))) && !new RegExp('(?<![\\d,.])' + l[0].s[0] + '\\s*' + (l[0].op[0] === '+' ? '\\+' : '−') + '\\s*' + rnd(Math.abs(l[1].res - l[0].v[0])) + '(?![\\d,.]*\\d)').test(W)) cand.unshift({ v: l[0].v.concat(l[1].v[1]), s: l[0].s.concat(l[1].s[1]), op: [l[0].op[0], l[1].op[0]], res: l[1].res, val: l[1].res, miss: -1 }); }
     // riyals and dirhams: QR 6 and 30 dh + QR 1 and 41 dh, worked in dirhams on an open line
     { const M1 = 'QR\\s*(\\d+)(?:\\s+and\\s+(\\d+)\\s*dh)?', m = new RegExp(M1 + '\\s*([+−])\\s*' + M1, 'i').exec(W);
       if (m && /dh/.test(W) && (m[2] || m[5])) { const a = +m[1] * 100 + +(m[2] || 0), b = +m[4] * 100 + +(m[5] || 0), up = m[3] === '+', v = up ? a + b : a - b;
@@ -450,23 +500,29 @@
       const m = /(\d+|one)\s*(?:wholes?)?\s*(?:=|make|is)?\s*(?:how many)?/i.exec(W); void m;
       if (v != null && isI(v) && v >= 1 && v <= 2 && hit(N) && /how many|=/i.test(W) && N <= 12) return mk('parts', { cfg: C, N, w: v, r: 0, jumps: chain(0, Array(N).fill(1 / D), 1), ask: 'count' }); }
     /* ---- read the arrow, missing numbers, or put a number on the line */
-    const no2 = /\bshare|\bcost|\bbuys?\b|\bbought|\bleft\b(?! of)|\btimes\b(?! does| is)|compare|true or false|\bequal to|order|digit|\bagree\b|\bin all\b|altogether|total|perimeter|area\b|percent|%|\bfit\b|partition|parts?\b.*\+|equivalent|how many more|÷|×|\bvalue\b|\bworth\b.*\?|standard form|\bchange\b/i.test(W) && !/arrow|number line/i.test(W);
-    const qv = S.marks.filter(m => m.q).map(m => rnd(m.v)).concat(Object.keys(S.hide).map(k => rnd(+k / 1e6))), pv = S.marks.filter(m => !m.q).map(m => rnd(m.v));
+    const no2 = /\bsays\b.*\bbecause\b.*\bright\b|vertices of a square|\bshare|\bcost|\bbuys?\b|\bbought|\bleft\b(?! of| vertex| corner)|\btimes\b(?! does| is)|compare|true or false|\bequal to|order|digit|\bagree\b|\bin all\b|altogether|total|perimeter|area\b|percent|%|\bfit\b|partition|parts?\b.*\+|equivalent|how many more|÷|×|\bvalue\b|\bworth\b.*\?|standard form|\bchange\b/i.test(W) && !/arrow|number line/i.test(W);
+    const qv = S.marks.filter(m => m.q).map(m => rnd(m.v)).concat(Object.keys(S.hide).map(k => rnd(+k / 1e6))).filter(v => !cnt || !A.length || hit(v)), pv = S.marks.filter(m => !m.q).map(m => rnd(m.v));
     const land1 = v => { const r = (v - S.a) / st; return Math.abs(r - Math.round(r)) < 1e-6 ? 1 : Math.abs(r * 2 - Math.round(r * 2)) < 1e-6 && nS <= 12 ? .5 : 0; };
     const draws = /draw|mark|show|plot|put|find|where|estimate|place/i.test(W);
-    if (!n0 && !S.open && !sums(W).length && !no2 && bare) {
-      const Ao = numsOf(Q.ans.replace(/\([^)]*\)/g, ' ')), A0 = Ao.length ? Ao : A, A1 = A0.length > 1 && near(A0[0], st) && !near(st, 1) ? A0.slice(1) : A0, odd = /mistake|circle all|\bwho\b|\bplot\b|graph|\bjoin\b/i.test(W);
+    if (!n0 && !S.open && (cnt || !sums(W).length && !no2) && bare) {
+      const Ao = numsOf(Q.ans.replace(/\([^)]*\)/g, ' ')), A0 = Ao.length ? Ao : A, any = /\bany\b/i.test(Q.ans), onL = v => v >= S.a - 1e-9 && v <= S.z + 1e-9 && land1(v), A2 = A0.length > 1 && near(A0[0], st) && !near(st, 1) ? A0.slice(1) : A0, A1 = any && A2.some(onL) ? A2.filter(onL) : A2, odd = /mistake|circle all|\bwho\b|\bplot\b|graph|\bjoin\b/i.test(W);
       let rv = qv.length ? qv : pv.length && pv.length <= 4 && pv.every(hit) && !pv.every(v => has(wn, v)) ? pv : [];
       if (!rv.length && (!pv.length || A1.length < A0.length && pv.every(hit)) && A1.length && A1.length <= 10 && A1.every(v => v >= S.a - 1e-9 && v <= S.z + 1e-9 && land1(v)) && !A1.every(v => has(wn, v)) && /arrow|missing|number line|complete|fill|track|count|how many|read|write/i.test(W) && !/arrows? to\b|draw/i.test(W)) rv = A1.slice();
       if (odd || /\bdraw\b|\bestimate \d/i.test(W)) rv = [];
+      // a note in brackets is not the answer: "7 (halfway between 6 and 8)" is 7, "B (24 °C is warmer than 18 °C)" is a letter to circle
+      if (/\([^)]*\d/.test(Q.ans)) { const own = rv.filter(v => has(Ao, v)); if (Ao.length ? own.length < rv.length : /^\s*[A-D]\b/.test(Q.ans)) rv = own; }
+      if (any && rv.some(onL)) rv = rv.filter(onL);
+      const abt = [...Q.ans.matchAll(/\babout (\d[\d,]*)/gi)].map(m => pn(m[1])), ev = rv.slice().sort((x, y) => x - y).every((v, i, l) => i < 2 || near(v - l[i - 1], l[1] - l[0])); if (abt.length && rv.some(v => has(abt, v))) rv = rv.filter(v => has(abt, v));
+      // "No. It starts at 1, not 0. It is 5 cm long.": the reason's numbers are no list to fill in
+      if (/^\s*(?:yes|no)\b/i.test(Q.ans) && rv.length > 1 && (!ev || /\bnot \d/i.test(Q.ans)) || st < 1 && /^k|^pk/i.test(String(g)) || /inside out|\bvertices\b|what time/i.test(W) && rv.length > 1 || /best unit|\btally|how many wholes|\bstarts at\b.*\blength\b/i.test(W)) rv = [];
       rv = rv.filter((v, i) => rv.findIndex(x => near(x, v)) === i).sort((x, y) => x - y);
-      if (rv.length && rv.length <= 10 && rv.every(v => hit(v) && land1(v) && v >= S.a - 1e-9 && v <= S.z + 1e-9) && (!qv.length || A.length) && (qv.length !== 1 || A0.length < 3 || near(A0[A0.length - 1], qv[0]))) { const R = readFrom(rv); if (R) return mk('read', Object.assign({ cfg: R.cfg, V: rv, say: rv.slice().sort((x, y) => { const i = v => { const k = A.findIndex(q => near(q, v)); return k < 0 ? 99 : k; }; return i(x) - i(y); }), marks: rv.map(v => ({ at: v, show: '?', answer: labA(v) })) }, R.o)); }
+      if (rv.length && rv.length <= 10 && rv.every(v => hit(v) && land1(v) && v >= S.a - 1e-9 && v <= S.z + 1e-9) && (!qv.length || A.length) && (qv.length !== 1 || A0.length < 3 || near(A0[A0.length - 1], qv[0]))) { const R = readFrom(rv); if (R) return mk('read', Object.assign({ cfg: R.cfg, V: rv, any: any && rv.length > 1, say: rv.slice().sort((x, y) => { const i = v => { const k = A.findIndex(q => near(q, v)); return k < 0 ? 99 : k; }; return i(x) - i(y); }), marks: rv.map(v => ({ at: v, show: '?', answer: labA(v) })) }, R.o)); }
       const dw = [...W.matchAll(/(?:estimate|arrows? (?:to|for|at)|(?:show|mark|find|put|place)(?: the number)?) (?=\d)([\d,.]*\d)((?:, \d[\d,.]*)*)(?: and (\d[\d,.]*\d|\d))?/gi)].flatMap(m => [m[1], ...(m[2] || '').split(/, /), m[3]].filter(Boolean).map(pn)).filter(Number.isFinite);
       const dv = (dw.length ? dw : pv.length ? pv : wn).filter((v, i, l) => l.findIndex(x => near(x, v)) === i);
       if (!qv.length && draws && dv.length && dv.length <= 3 && dv.every(v => has(wn, v) && land1(v) === 1 && v > S.a + 1e-9 && v < S.z - 1e-9)) { const R = readFrom(dv); if (R) { const od = [...Q.ans.matchAll(/(\d+)(?:st|nd|rd|th) mark/g)].map(m => +m[1]); if (!od.length || near(S.a + od[0] * st, dv[0])) if ((!A.length || dv.every(hit) || od.length || /halfway|between|just|closer|line/i.test(Q.ans)) && !/[abc]\) |right\?|correct|true|false|how many|bars?\b/i.test(W)) return mk('place', Object.assign({ cfg: R.cfg, V: dv.slice().sort((x, y) => x - y) }, R.o)); } }
     }
     return null;
-    function labA(v) { const m = S.marks.find(x => near(x.v, v)); return m && m.ans != null ? m.ans : m && m.t && !m.q ? m.t : undefined; }
+    function labA(v) { const m = S.marks.find(x => near(x.v, v)); return m && m.ans != null && !/\d.*(?:,\s|\bor\b|\bto\b)/.test(String(m.ans)) ? m.ans : m && m.t && !m.q ? m.t : undefined; }
     // where to count from: a number the line writes, at most 10 spaces before the first
     function readFrom(V) {
       const back = !S.D && /count back|backwards|less each/i.test(W), dn = back ? -1 : 1, v0 = back ? V[V.length - 1] : V[0], v1 = back ? V[0] : V[V.length - 1], q = has(V, S.a) || has(V, S.z);
@@ -479,6 +535,176 @@
       const lb = C.labels === 'all' || C.labels == null || typeof C.labels === 'string' ? { labels: S.lmode === 'none' ? 'ends' : C.labels } : { labels: C.labels }; if (lb.labels == null) delete lb.labels;
       return { cfg: Object.assign({}, C, lb), o: { from, dn: from > v0 + 1e-9 && !back ? 0 : dn, st, nS } }; }
   }
+  /* ---- more kinds (22 Dec, evening): read from the problem's own picture (picOf) and its words, only when think() has no plan:
+       read, place, space (the drawn line: arrows, blank boxes, "says the arrow is on 45")   count (a drawn track with gaps, a counting mistake)
+       order (amounts with units, letters, true or false)   cmpsum (which sum is greater)   next (after, before)   part (change from QR 1, 26 = 20 + □)
+       match (28 is at C)   up, total (a line plot: the difference, the total). Each is checked with the problem's answer when it has one. */
+  const FAC = { mm: ['len', 1], cm: ['len', 10], m: ['len', 1000], km: ['len', 1e6], g: ['mass', 1], kg: ['mass', 1000], mL: ['cap', 1], L: ['cap', 1000], second: ['time', 1], minute: ['time', 60], hour: ['time', 3600], day: ['time', 86400], dh: ['qr', 1], QR: ['qr', 100] };
+  const UR = 'mm|cm|km|kg|mL|m|g|L|seconds?|minutes?|hours?|days?|dh';
+  // every word and number on the problem, the picture's too, one space between them
+  function rawOf(el, sep) {
+    if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button').forEach(x => x.remove());
+    const w = document.createTreeWalker(c, 4), o = []; while (w.nextNode()) { const t = w.currentNode.nodeValue.trim(); if (t) o.push(t); } return plainT(o.join(typeof sep === 'string' ? sep : ' ').replace(/[★]+/g, ' '));
+  }
+  function amts(t) {
+    const out = [], P = x => parseFloat(String(x).replace(/,/g, '')), RE = new RegExp(`(?:\\b([A-F]) ?\\)? )?(?:QR ?(\\d[\\d,]*)(?: ?and (\\d+) dh)?(?!\\d|\\.\\d)|(?<![\\d.,/])(\\d[\\d,]*(?:\\.\\d+)?) ?(${UR})\\b(?:(?: and)? (\\d+) (${UR})\\b)?)`, 'g'); let m;
+    while ((m = RE.exec(t))) { if (m[2] != null) { out.push({ L: m[1] || '', g: 'qr', v: P(m[2]) * 100 + (+m[3] || 0), tx: `QR ${m[2]}` + (m[3] != null ? ` and ${m[3]} dh` : ''), us: m[3] != null ? ['QR', 'dh'] : ['QR'] }); continue; }
+      const u = m[5].replace(/s$/, ''), u2 = m[7] ? m[7].replace(/s$/, '') : null, F1 = FAC[u] || FAC[m[5]], F2 = u2 && (FAC[u2] || FAC[m[7]]); if (!F1) continue; const two = F2 && F2[0] === F1[0] && F2[1] < F1[1]; if (u2 && !two) RE.lastIndex = m.index + m[0].length - (` ${m[6]} ${m[7]}`).length;
+      out.push({ L: m[1] || '', g: F1[0], v: P(m[4]) * F1[1] + (two ? +m[6] * F2[1] : 0), tx: `${m[4]} ${m[5]}` + (two ? ` ${/ and /.test(m[0]) ? 'and ' : ''}${m[6]} ${m[7]}` : ''), us: two ? [u, u2] : [u] }); }
+    return out;
+  }
+  function mkT(C, kind, o, W) {
+    const c = Object.assign({}, o.cfg); ['mark', 'hide', 'answer', 'answers', 'jumps', 'marks'].forEach(k => { delete c[k]; }); c.k = c.k || C.k || 'numberline';
+    if (o.jumps) c.jumps = jcfg(o.jumps); if (o.marks && o.marks.length) c.marks = o.marks; if (o.hide && o.hide.length) c.hide = o.hide;
+    const x = Object.assign({ plan: 1, words: W.slice(0, 200), kind }, o); delete x.cfg; delete x.marks; delete x.hide; c._p = x; return c;
+  }
+  /* ---- plans told as a list (22 Dec): each step is { s: words, J: jumps, n: jumps on show, hi: numbers to color }; in the words
+     {y:..} {o:..} {g:..} are colored chips, {a:..} the answer, {b:..} the bold part of the class echo. A missing number stays "?" until the end */
+  function told(C, Q, W, P) {
+    const An = Q.ans, A = Q.A, hit = v => !A.length || has(A, v), fn = v => v.toLocaleString('en-US'), Y = '#Y', AN = '#A', T = (cfg, st, end, o) => mkT(C, 'told', Object.assign({ cfg: Object.assign({ k: C.k }, cfg), st, end, hide: o && o.q }, o || {}), W);
+    const line = (lo, hi, st) => { const a = Math.max(0, Math.floor(lo / st - 1e-9) * st), z = Math.ceil(hi / st + 1e-9) * st; return { from: a, to: z, step: st }; }, all = (l, c) => Object.fromEntries(l.map(v => [v, c])), arc = (a, b, c) => ({ a, b, t: `${b > a ? '+' : '−'}${fn(rnd(Math.abs(b - a)))}`, c: c || 0 });
+    let m;
+    /* a rule table: the rule is add 5 / find the rule, with the In and Out numbers read from the table */
+    if (/\brule\b/i.test(W) && /missing (?:output|input)/i.test(W)) {
+      const R = picOf(Q.el).rows, I = R.find(r => /^in/i.test(r.hd)), O = R.find(r => /^out/i.test(r.hd)); if (!I || !O || I.c.length !== O.c.length) return null;
+      const pr = I.c.map((x, i) => [x, O.c[i]]), kn = pr.filter(p => p[0] != null && p[1] != null), ms = pr.filter(p => (p[0] == null) !== (p[1] == null)); if (kn.length < 2 || !ms.length || ms.length > 2 || kn.length + ms.length !== pr.length) return null;
+      const d = rnd(kn[0][1] - kn[0][0]), say = /rule is (add|subtract) (\d+)/i.exec(W); if (!d || !kn.every(p => near(p[1] - p[0], d)) || say && !near(d, (/add/i.test(say[1]) ? 1 : -1) * +say[2])) return null;
+      const inp = ms[0][0] == null; if (ms.some(p => (p[0] == null) !== inp)) return null;
+      const J = ms.map((p, i) => inp ? arc(p[1], rnd(p[1] - d), i) : arc(p[0], rnd(p[0] + d), i)), v = J.map(j => j.b), k = fn(Math.abs(d)), w = d > 0 ? `add ${k}` : `subtract ${k}`, go = b => b ? 'back' : 'on', dir = go(inp ? d > 0 : d < 0), what = inp ? 'input' : 'output'; if (!v.every(hit)) return null;
+      const st = say ? [{ s: `The rule is {o:${w}}. ${inp ? `To find an input, jump ${dir} {o:${k}}.` : `Jump ${dir} {o:${k}} each time.`}`, J, n: 0, hi: { [J[0].a]: Y } }]
+        : [{ s: `Look at ${kn[0][0]} and ${kn[0][1]}. Jump ${go(d < 0)} {o:${k}}.`, J: [arc(...kn[0])], hi: { [kn[0][0]]: Y, [kn[0][1]]: Y } }, { s: `Check ${kn[1][0]} and ${kn[1][1]}. Jump ${go(d < 0)} {o:${k}} again. The rule is {o:${w}}.`, J: [arc(...kn[1])], hi: { [kn[1][0]]: Y, [kn[1][1]]: Y } }];
+      J.forEach((j, i) => st.push({ s: `The ${inp ? 'output' : 'input'} is ${j.a}. Start at {y:${j.a}}. Jump ${dir} {${i ? 'g' : 'o'}:${k}}.`, J: J.slice(0, i + 1), hi: { [j.a]: Y } }));
+      return T(line(Math.min(...pr.flat().concat(v).filter(x => x != null)), Math.max(...pr.flat().concat(v).filter(x => x != null)), 1), st, { s: `${say ? '' : `The rule is {a:${w}}. `}${v.length > 1 ? `The missing ${what}s are {a:${v[0]}} and {a:${v[1]}}.` : `The missing ${what} is {a:${v[0]}}.`}`, why: inp ? `We undo the rule. The opposite of ${w} is ${d > 0 ? 'subtract' : 'add'} ${k}.` : `The same rule works for every pair.`, echo: `The rule is ${w}. ${J.map(j => `${j.a} ${j.b > j.a ? '+' : '−'} ${k} = {b:${j.b}}.`).slice(0, 1).join(' ')}`, J, hi: all(v, AN) }, { q: v });
+    }
+    /* start at 4, add 6: count on, then look at the numbers */
+    if ((m = /start at (\d+)[.,] add (\d+)/i.exec(W)) && !/multiply/i.test(W)) {
+      const a = +m[1], k = +m[2], nth = /the (\d+)(?:st|nd|rd|th) number will be (even|odd)/i.exec(W), inP = /will (\d+) be in/i.exec(W), ev = /ever get an (even|odd) number/i.exec(W), circ = /circle all the numbers in the pattern/i.test(W), dig = /units digits|ones digits/i.test(W), oe = /odd\W.*even/i.test(W) && !nth;
+      const wants = ((An.replace(/^[^U]*Units:? /, '').match(/^\D*(\d(?:, \d)+)(?!\d)/) || [])[1] || '').split(',').length, n = nth ? +nth[1] : circ ? 0 : dig ? clamp(wants, 6, 8) : 6, lst = circ ? numsOf(W.slice(W.search(/in the pattern/i))) : [], top = circ ? Math.max(...lst) : 0, t = []; for (let v = a; circ ? v <= top : t.length < n; v += k) t.push(v); if (t.length < 4 || t.length > 9) return null;
+      const J = t.slice(1).map((b, i) => arc(t[i], b)), od = v => v % 2 ? 'odd' : 'even', un = /units/i.test(W) ? 'units' : 'ones', D = t.map(v => v % 10), ad = (An.replace(/^[^U]*Units:? /, '').match(/^\D*(\d(?:, \d)+)(?!\d)/) || [])[1];
+      const st = [{ s: `Start at {y:${a}}.`, J, n: 0, hi: { [a]: Y } }, { s: `Jump on {o:${k}} each time: ${t.slice(1).join(', ')}.`, J, hi: { [a]: Y } }]; let e = null, more = null;
+      if (nth) { const ok = od(t[n - 1]) === nth[2].toLowerCase(), w = /^\W*(yes|no)/i.exec(An); if (!w || (w[1].toLowerCase() === 'yes') !== ok || !hit(t[n - 1])) return null; more = `Count the numbers. ${a} is the 1st number.`; e = { s: `The ${nth[1]}th number is {a:${t[n - 1]}}. It is ${od(t[n - 1])}. The answer is {a:${ok ? 'Yes' : 'No'}}.`, why: k % 2 ? 'Adding an odd number changes odd to even, and even to odd.' : 'Adding an even number keeps odd odd, and even even.', echo: `The ${nth[1]}th number is {b:${t[n - 1]}}.`, hi: { [t[n - 1]]: AN } }; }
+      else if (inP || ev) { if (k % 2) return null; const ok = inP ? +inP[1] >= a && (+inP[1] - a) % k === 0 : od(a) === ev[1].toLowerCase(), w = /^\W*(yes|no)/i.exec(An); if (!w || (w[1].toLowerCase() === 'yes') !== ok || ok || inP && od(+inP[1]) === od(a)) return null; more = `Look at the numbers. They are all ${od(a)}.`; e = { s: `${inP ? `${inP[1]} is ${od(+inP[1])}, so it is not in the pattern` : `We never get an ${ev[1]} number`}. The answer is {a:No}.`, why: `${a} is ${od(a)}. Adding ${k} keeps it ${od(a)}.`, echo: `Every number is {b:${od(a)}}.`, hi: all(t, Y) }; }
+      else if (circ) { const v = lst.filter(x => has(t, x)); if (!v.length || !v.every(hit) || lst.some(x => !has(t, x) && has(numsOf(An.split('(')[0]), x))) return null; more = `Look for ${andL(lst.map(String))} where we land.`; e = { s: `We land on ${v.map(x => `{a:${x}}`).join(', ')}.`, why: `Each number is ${k} more than the one before.`, echo: `${v.map(x => `{b:${x}}`).join(', ')} are in the pattern.`, hi: all(v, AN) }; }
+      else if (oe) { const s = t.map(v => od(v)[0].toUpperCase()); if (!An.replace(/[^OE]/g, '').startsWith(s.join('').slice(0, 5))) return null; more = `Is each number odd or even? Look at the ones digit.`; e = { s: t.map((v, i) => `${v}: {a:${s[i]}}`).join(', ') + '.', why: k % 2 ? 'Adding an odd number changes odd to even, and even to odd.' : 'Adding an even number keeps it the same.', echo: k % 2 ? '{b:Odd, even, odd, even.}' : `All the numbers are {b:${od(a)}}.`, hi: all(t, AN) }; }
+      else if (dig) { if (!ad) return null; const x = ad.replace(/\D/g, ''), y = D.join(''); if (!x.startsWith(y) && !y.startsWith(x)) return null; const L = D.slice(0, Math.max(4, Math.min(x.length, D.length))); more = `Look at the ${un} digit of each number.`; e = { s: `The ${un} digits are ${L.map(v => `{a:${v}}`).join(', ')}.`, why: `Each number is ${k} more than the one before.`, echo: `The ${un} digits: ${L.slice(0, 4).map(v => `{b:${v}}`).join(', ')}.`, hi: all(t.slice(0, L.length), AN) }; }
+      if (!e) return null; st.push({ s: more, J, hi: all(t, Y) }); const pad = Math.max(1, Math.round((t[t.length - 1] - a) * .04)); return T({ from: Math.max(0, a - pad), to: t[t.length - 1] + pad, open: true }, st, Object.assign({ J }, e));
+    }
+    /* a bar on a scale, or circles in a picture graph: count in the scale to the number */
+    { const s = /the scale counts in (\d+)s/i.exec(W), b = s && /\bbar for (\w+): (\d+)/i.exec(W), c = /1 circle stands for (\d+) (\w+)/i.exec(W), x = c && (/: (\d+) \w+ = □ circles/i.exec(W) || /circles for (\d+) \w+/i.exec(W)), k = b ? +s[1] : x ? +c[1] : 0, v = b ? +b[2] : x ? +x[1] : 0, n = v / k;
+      if (k && isI(n) && n >= 2 && n <= 12 && hit(b ? v : n)) { const J = [...Array(n)].map((_, i) => arc(i * k, (i + 1) * k)), L = J.map(j => j.b); return T({ from: 0, to: Math.max(v + k, S0to(C)), step: k }, [{ s: b ? `The scale counts in {o:${k}s}. Start at {y:0}.` : `1 circle is {o:${k}} ${c[2]}. Start at {y:0}.`, J, n: 0, hi: { 0: Y } }, { s: `Count in ${k}s to ${v}: ${L.join(', ')}.`, J, hi: { 0: Y } }],
+        b ? { s: `Stop at {a:${v}}. The bar is ${n} spaces tall.`, why: `${n} jumps of ${k} make ${v}.`, echo: `Count in ${k}s. Stop at {b:${v}}.`, J, hi: { [v]: AN } } : { s: `Count the jumps: {a:${n}}. We need {a:${n}} circles.`, why: `${n} × ${k} = ${v}.`, echo: `${v} ÷ ${k} = {b:${n}}.`, J: J.map((j, i) => Object.assign({}, j, { t: String(i + 1) })), hi: { [v]: Y }, lb: 1 }); } }
+    /* 25 minutes after 3:40 ; from 1:20 to 2:45 (minutes past the hour on the line) */
+    if ((m = /(\d+) minutes after (\d+):(\d\d)/i.exec(W))) {
+      const d = +m[1], h = +m[2], a = +m[3], b = a + d, h2 = h === 12 ? 1 : h + 1, two = x => String(x).padStart(2, '0'), v = b >= 60 ? `${h2}:${two(b - 60)}` : `${h}:${two(b)}`; if (b > 90 || d % 5 || a % 5 || !An.includes(v)) return null; const J = a < 60 && b > 60 ? [arc(a, 60, 0), arc(60, b, 1)] : [arc(a, b, 0)], c = J.length > 1;
+      return T({ from: b > 60 ? Math.max(0, a - 5) : 0, to: Math.max(60, b + (b > 60 ? 5 : 0)), step: 5 }, [{ s: `${m[2]}:${m[3]} is {y:${a}} minutes after ${h}:00.`, J, n: 0, hi: { [a]: Y } }].concat(c ? [{ s: `Jump on {o:${60 - a}} minutes to 60. That is ${h2}:00.`, J, n: 1, hi: { [a]: Y } }, { s: `Jump on the last {g:${b - 60}} minutes.`, J, hi: { [a]: Y } }] : [{ s: `Jump on {o:${d}} minutes.`, J, hi: { [a]: Y } }]),
+        { s: `We land ${c ? `${b - 60} minutes after ${h2}:00` : `on ${b}`}. The time is {a:${v}}.`, why: c ? `${60 - a} minutes and ${b - 60} minutes make ${d} minutes.` : b === 60 ? '60 minutes make 1 hour.' : `${a} + ${d} = ${b}.`, echo: `${d} minutes later is {b:${v}}.`, J, hi: { [b]: AN } }); }
+    if ((m = /from (\d+):(\d\d) to (\d+):(\d\d)/i.exec(W)) && /how long|duration|how many minutes/i.test(W)) {
+      const h = +m[3] - +m[1], a = +m[2], b = +m[4], d = b - a; if (h < 0 || h > 1 || d <= 0 || a % 5 || b % 5 || !hit(d) || h && !/hour/i.test(W)) return null; const J = [arc(a, b, 0)], h1 = `${+m[1] + 1}:${m[2]}`;
+      return T({ from: 0, to: 60, step: 5 }, (h ? [{ s: `From ${m[1]}:${m[2]} to ${h1} is 1 hour. Now start at ${h1}.`, J, n: 0, hi: { [a]: Y } }] : []).concat([{ s: `Find {y:${a}} minutes and {y:${b}} minutes on the line.`, J, n: 0, hi: { [a]: Y, [b]: Y } }, { s: `Jump on from ${a} to ${b}. How long is it?`, J: [Object.assign({}, J[0], { t: '?' })], hi: { [a]: Y, [b]: Y } }]),
+        { s: `${b} − ${a} = ${d}. It is ${h ? '{a:1 hour} and ' : ''}{a:${d} minutes}.`, why: 'The jump shows how much time goes by.', echo: `From ${a} to ${b} is {b:${d}} minutes.`, J, hi: { [a]: Y, [b]: Y } }); }
+    /* 650 g + □ g = 1 kg */
+    if ((m = /(\d+) (g|mL|cm) \+ □ \2 = 1 (kg|L|m)\b/.exec(W))) {
+      const z = m[3] === 'm' ? 100 : 1000, a = +m[1], d = z - a, h = z / 10, mid = Math.ceil(a / h) * h, s = z / 20; if (d <= 0 || !hit(d) || a % s) return null; const J = mid > a && mid < z ? [arc(a, mid, 0), arc(mid, z, 1)] : [arc(a, z, 0)], lo = Math.max(0, Math.floor(a / h - 1) * h);
+      return T({ from: lo, to: z, step: s }, [{ s: `1 ${m[3]} is {y:${fn(z)}} ${m[2]}. Start at {y:${a}} ${m[2]}.`, J, n: 0, hi: { [a]: Y, [z]: Y } }].concat(J.map((j, i) => ({ s: `${i ? 'Then jump' : 'Jump'} on {${i ? 'g' : 'o'}:${j.b - j.a}} to ${fn(j.b)}.`, J, n: i + 1, hi: { [a]: Y, [z]: Y } }))),
+        { s: `${J.length > 1 ? `${J[0].b - a} + ${z - mid} = {a:${d}}. ` : ''}We need {a:${d} ${m[2]}} more.`, why: `${a} + ${d} = ${fn(z)}, and ${fn(z)} ${m[2]} is 1 ${m[3]}.`, echo: `${a} and {b:${d}} make ${fn(z)}.`, J, hi: { [a]: Y, [z]: Y } }); }
+    if ((m = /how many more is (\d+) than (\d+)/i.exec(W))) { const z = +m[1], a = +m[2], d = z - a; if (d <= 0 || z > 30 || !hit(d)) return null; const J = [arc(a, z, 0)]; return T({ from: 0, to: Math.ceil((z + 1) / 5) * 5, step: 1 }, [{ s: `Find {y:${a}} and {y:${z}}.`, J, n: 0, hi: { [a]: Y, [z]: Y } }, { s: `Jump on from ${a} to ${z}. How long is it?`, J: [Object.assign({}, J[0], { t: '?' })], hi: { [a]: Y, [z]: Y } }], { s: `${z} − ${a} = {a:${d}}. ${z} is {a:${d}} more than ${a}.`, why: 'The jump shows the difference.', echo: `${z} is {b:${d}} more than ${a}.`, J, hi: { [a]: Y, [z]: Y } }); }
+    /* 59 is to the left of 50 */
+    if ((m = /(\d+) is (?:to the )?(left|right) of (\d+)/i.exec(W)) && /yes no|true false|right\?/i.test(W)) { const x = +m[1], y = +m[3], ok = (x < y) === /left/i.test(m[2]), w = /^\W*(yes|no|true|false)/i.exec(An); if (x === y || !w || /yes|true/i.test(w[1]) !== ok) return null; const J = [arc(y, x, 0)], lo = Math.floor(Math.min(x, y) / 10) * 10, hi = Math.ceil((Math.max(x, y) + 1) / 10) * 10, r = x > y ? 'right' : 'left'; if (hi - lo > 40) return null;
+      return T({ from: lo, to: hi, step: 1 }, [{ s: `Find {y:${y}}.`, J, n: 0, hi: { [y]: Y } }, { s: `Find {y:${x}}. Jump ${x > y ? 'on' : 'back'} from ${y} to ${x}.`, J, hi: { [y]: Y, [x]: Y } }], { s: `${x} is to the ${r} of ${y}. The answer is {a:${w[1][0].toUpperCase() + w[1].slice(1).toLowerCase()}}.`, why: `${x} is ${x > y ? 'greater' : 'less'} than ${y}.`, echo: `${x} is to the {b:${r}}.`, J, hi: { [y]: Y, [x]: AN } }); }
+    return null;
+  }
+  const S0to = C => Number.isFinite(+C.to) ? +C.to : 0;
+  function more(C, P) {
+    const Q = problem(); if (!Q) return null; const W = wordNums(Q.words), An = Q.ans, A = Q.A, S = def.init(Object.assign({}, C)), g = P.grade, pc = picOf(Q.el), wn = numsOf(W), hit = v => !A.length || has(A, v), mk = (k, o) => mkT(C, k, o, W);
+    if (isRound(W) || /\b\d+ (?:more|less|fewer) than \d/i.test(W) && !/true or false/i.test(W)) return null;
+    { const x = told(C, Q, W, P); if (x) return x; }
+    const yn = /true or false|circle true|true false|\btrue\b.*\bfalse\b|yes no|yes or no|\bis \w+ (?:right|correct)|find the mistake|\bagree\b/i.test(W);
+    // the word that answers a claim (null: it does not fit the lesson's answer)
+    const word = ok => { const m = /^\W*(true|false|yes|no|agree|disagree)\b/i.exec(An); if (m) return /^(true|yes|agree)$/i.test(m[1]) === ok ? m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() : null; return /mistake/i.test(W) ? '' : /agree/i.test(W) ? (ok ? 'Agree' : 'Disagree') : /\btrue\b/i.test(W) ? (ok ? 'True' : 'False') : ok ? 'Yes' : 'No'; };
+    const quote = (/[“"]([^”"]+)[”"]/.exec(W) || [])[1] || W;
+    const L = pc.lines.length === 1 ? pc.lines[0] : null;
+    /* ---- the drawn number line */
+    if (L) {
+      const un = /^(kg|L|m)$/.test(L.un) ? L.un : '', m = un ? UN2[un][0] : 1, D = !un && L.st < 1 && !/\d\.\d/.test(An + W) && !/QR/.test(W) && Math.abs(1 / L.st - Math.round(1 / L.st)) < 1e-6 ? Math.round(1 / L.st) : 0, st = D ? 1 / D : rnd(L.st * m), X = v => rnd(v * m), a = X(L.a), b = X(L.b);
+      const cfg = { k: C.k, from: a, to: b, labels: L.labels.map(X) }; if (D) cfg.den = D; else cfg.step = st; if (un) cfg.un = un; if (/\d\.\d0\b/.test(An) && !D && st < 1) cfg.decimals = 2;
+      const snap = v => { const r = (v - a) / st, h = Math.round(r * 2) / 2; return Math.abs(r - h) < .07 ? rnd(a + h * st) : null; }, tick = v => { const r = (v - a) / st; return Math.abs(r - Math.round(r)) < 1e-6; };
+      const uv = t => { const l = amts(t).filter(x => un && x.g === FAC[un][0]).map(x => x.v / FAC[un][1] * m); return l; }, Au = un ? uv(An) : [], okV = v => un ? !An || has(Au, v) || Au.length === 0 && (has(A, v) || /□ (?:kg|L|m) □ (?:g|mL|cm)/.test(W) && has(A, Math.floor(v / m)) && has(A, rnd(v % m))) : hit(v);
+      const from = V => { const lo = Math.min(...V), k = cfg.labels.filter(v => v <= lo + 1e-9 && !has(V, v) && (!D || isI(v))); return k.length ? k[k.length - 1] : a; }, o1 = V => ({ from: from(V), dn: 1, st, nS: L.n }), far = (V, f) => (Math.max(...V) - f) / st;
+      const claim = (/(?:says|says:).{0,60}?\b(?:on|to|at|is|shows) (\d[\d,.]*\d|\d)/i.exec(W) || [])[1], cl = claim ? pn(claim) * 1 : null;
+      if (L.arrows.length && L.arrows.length <= 4) {
+        const names = L.arrows.every(x => x.name), V = L.arrows.map(x => snap(X(x.v)));
+        if (names && /match|write the letter|which letter/i.test(W)) {       // 28 is at C
+          const am = un || !/QR/.test(W) ? null : amts(W).filter(x => x.g === 'qr').map(x => ({ v: x.v / 100, tx: x.tx })), it = am && am.length ? am : wn.filter((v, i) => wn.indexOf(v) === i && v >= a && v <= b).map(v => ({ v, tx: null })), al = L.arrows.map(x => ({ v: X(x.v), n: x.name })), pr = it.map(q => { const z = al.filter(x => Math.abs(x.v - q.v) <= Math.max(st * .3, (b - a) * .012)); return z.length === 1 ? { v: q.v, tx: q.tx, n: z[0].n } : null; });
+          if (pr.length >= 2 && pr.length <= 4 && pr.every(Boolean) && new Set(pr.map(x => x.n)).size === pr.length && pr.every(x => !An || new RegExp(`\\b${x.n}\\b`).test(An))) { cfg.decimals = am && am.length ? undefined : cfg.decimals; if (cfg.decimals == null) delete cfg.decimals; return mk('match', { cfg, pr, st, marks: pr.map(x => ({ at: x.v, label: x.n })) }); }
+          return null; }
+        if (!names || L.arrows.length === 1) {
+          if (V.some(v => v == null) || !/draw/i.test(W) === false) return null; const V2 = V.filter((v, i) => V.indexOf(v) === i).sort((x, y) => x - y), O = o1(V2); if (far(V2, O.from) > 14 || far(V2, O.from) <= 0 || V2.some(v => !tick(v)) && V2.length > 2) return null;
+          if (/midpoint/i.test(W) && V2.length === 1 && near(V2[0], (a + b) / 2) && okV(V2[0]) && !yn && !D) return mk('half', { cfg: Object.assign({}, cfg, { labels: [a, V2[0], b] }), l: [a, b], h: V2[0], jumps: [{ a, b: V2[0] }, { a: V2[0], b }], hide: [V2[0]] });
+          let tf = null; if (yn && V2.length === 1 && cl != null && !/interval/i.test(quote)) { const w = word(near(cl, V2[0])); if (w == null) return null; if (!near(cl, V2[0]) && An && !okV(V2[0])) return null; tf = { w, c: cl, ok: near(cl, V2[0]) }; } else if (yn) return null; else if (!V2.every(okV)) return null;
+          return mk('read', Object.assign({ cfg, V: V2, say: V2.slice(), tf, arrow: 1, marks: V2.map(v => ({ at: v, show: '?' })) }, O)); }
+        if (names && V.every(v => v != null && tick(v)) && !yn) { const V2 = V.slice().sort((x, y) => x - y), O = o1(V2); if (far(V2, O.from) > 14 || !V2.every(okV)) return null; return mk('read', Object.assign({ cfg, V: V2, say: V.slice(), arrow: 1, marks: V2.map(v => ({ at: v, show: '?' })) }, O)); }
+        return null;
+      }
+      if (L.boxes.length && !/draw/i.test(W) && !yn && !L.xs.length) { const V = L.boxes.map(X).filter((v, i, l) => l.findIndex(z => near(z, v)) === i), O = o1(V); if (V.length <= 12 && far(V, O.from) <= 14 && far(V, O.from) > 0 && (V.every(okV) || V.length > 5 && okV(V[0]) && okV(V[V.length - 1]))) return mk('read', Object.assign({ cfg, V, say: V.slice(), box: 1, marks: V.map(v => ({ at: v, show: '?' })) }, O)); }
+      if (L.xs.length) {                                         // a line plot
+        const xs = L.xs.map(v => { const r = Math.round((v - a) / st); return rnd(a + r * st); }), u = (/\((inches|feet|kg|liters|cm|m|g|days)\)/.exec(rawOf(Q.el)) || [])[1] || ''; if (!D && !tick(1)) return null;
+        const dd = rnd(xs[xs.length - 1] - xs[0]), bare = Object.assign({}, cfg); delete bare.labels;
+        if (/difference between the (longest|heaviest|tallest|greatest)/i.test(W) && dd > 0 && hit(dd)) return mk('up', { cfg: bare, jumps: chain(xs[0], splitOf(xs[0], dd, 1, g, D), 1), d: dd, plot: [xs[0], xs[xs.length - 1]], u });
+        let l = null; const fr = /in the (\d+\/\d+|\d+)[ -]/.exec(W); if (/find the total/i.test(W) && !/share|each/i.test(W)) l = fr ? xs.filter(v => near(v, pn(fr[1]))) : /all|total/i.test(W) ? xs : null;
+        if (l && l.length >= 2 && l.length <= 8) { const T = rnd(l.reduce((p, q) => p + q, 0)); if (T <= 8 && hit(T)) return mk('total', { cfg: { k: C.k, from: 0, to: Math.ceil(T - 1e-9), den: D || 1 }, jumps: chain(0, l, 1), hide: [T], plotN: l.length, u }); }
+        return null; }
+      if (/each (?:interval|line|space|mark|jump)|intervals/i.test(W) && !/draw/i.test(W)) {
+        const m1 = /each (?:interval|line|space|mark) is (?:worth )?(\d[\d,.]*)/i.exec(W), c1 = m1 ? pn(m1[1]) : null; if (yn && c1 != null && L.n <= 20) { const w = word(near(c1, st)); if (w != null) return mk('space', { cfg, n: L.n, tf: { w, c: c1, ok: near(c1, st) } }); return null; }
+        const ci = /count the intervals from (\d+) to (\d+)/i.exec(W); if (ci && near(+ci[1], a) && near(+ci[2], b) && hit(L.n) && L.n <= 20) return mk('space', { cfg, n: L.n, cnt: 1 }); }
+      if (/draw|show|mark|put|place/i.test(W) && !yn) {
+        const t = W.replace(/each interval is.*$/i, ' '), all = un ? uv(t) : numsOf(t), V = all.filter((v, i) => all.findIndex(z => near(z, v)) === i && v >= a - 1e-9 && v <= b + 1e-9).sort((x, y) => x - y);
+        const halfs = V.every(v => { const r = (v - a) / st * 2; return Math.abs(r - Math.round(r)) < 1e-6; }); if (V.length && V.length <= 3 && V.length === new Set(all).size && halfs && (V.every(tick) || V.every(v => !tick(v))) && V.some(v => v > a) && L.n <= 14) { const od = [...An.matchAll(/(\d+)(?:st|nd|rd|th) mark/g)].map(z => +z[1]); if (!od.length || V.length > 1 || near(a + od[0] * st, V[0])) return mk('place', Object.assign({ cfg, V }, { from: a, dn: 1, st, nS: L.n, box: 1 })); }
+        return null; }
+    }
+    if (pc.clocks.length === 1 && S.a === 0 && S.z === 60 && near(st0(), 5) && !/draw|later|after|before|start|finish|minutes (?:from|until)/i.test(W)) { const k = pc.clocks[0], m = k.m, h = k.h, nh = h % 12 + 1, mm = String(m).padStart(2, '0'); if (m && m % 5 === 0 && (!An || new RegExp(`(?<!\\d)${h}:${mm}(?!\\d)|\\b${m} minutes past ${h}\\b|\\b${60 - m} minutes to ${nh}\\b`).test(An))) return mk('read', { cfg: { k: C.k, from: 0, to: 60, step: 5, labels: 'all' }, V: [m], say: [m], clk: { t: `${h}:${mm}`, to: / to /.test(An) || /minutes to/.test(W) ? `${60 - m} minutes to ${nh}` : '' }, marks: [{ at: m, show: '?' }], from: 0, dn: 1, st: 5, nS: 12 }); }
+    function st0() { return stepOf(S); }
+    /* ---- a drawn track with gaps, or a count with a mistake */
+    { const ql = [...(quote + ' ').matchAll(/(\d[\d,]*(?:, ?\d[\d,]*){2,})/g)].map(m => m[1].split(/, /).map(pn)), says = yn && ql.length ? ql[0] : null, by = /count(?:s|ing)?(?: back)? in (\d+)s/i.exec(W);
+      if (says && says.length >= 3 && says.length <= 9) { const d = rnd(by ? +by[1] * Math.sign(says[1] - says[0]) : says[1] - says[0]), i = says.findIndex((v, k) => k && !near(v - says[k - 1], d)); const w = d ? word(i < 0) : null; if (w != null && i !== 0 && d && Math.abs(d) <= 1000 && i > 1) { const v = says.slice(0, i), e = rnd(v[i - 1] + d); if (A.length && !has(A, e)) return null; const l = v.concat(e), J = chain(v[0], Array(i).fill(Math.abs(d)), Math.sign(d)), c = lineFor(C, S, l, J); if (c && !S.D) return mk('count', { cfg: c, L: v.map(x => ({ v: x })).concat({ v: e, q: true }), st: d, jumps: J, hide: [e], tf: { w, c: says[i] } }); } }
+      if (pc.rows.length === 1 && !pc.rows[0].hd && !yn && !S.D) { const c = pc.rows[0].c, K = c.map((v, i) => [v, i]).filter(x => x[0] != null); if (c.length <= 12 && K.length >= 2 && K.length < c.length) { const d = rnd((K[1][0] - K[0][0]) / (K[1][1] - K[0][1])), v = c.map((x, i) => rnd(K[0][0] + (i - K[0][1]) * d)); if (d && K.every(([x, i]) => near(x, v[i])) && (v.every((x, i) => c[i] != null || hit(x)) || A.length && A.every(x => v.some((z, i) => c[i] == null && near(z, x)))) && (!by || near(+by[1], Math.abs(d))) && Math.min(...v) >= 0) { const J = chain(v[0], Array(v.length - 1).fill(Math.abs(d)), Math.sign(d)), cf = lineFor(C, S, v, J); if (cf) return mk('count', { cfg: cf, L: v.map((x, i) => c[i] == null ? { v: x, q: true } : { v: x }), st: d, jumps: J, hide: v.filter((x, i) => c[i] == null), dig: /(units|ones) digit/i.test(W) ? 1 : 0 }); } } } }
+    /* ---- after, before */
+    { const m = /(?:what|which) (?:number )?comes (?:just |right |next )?(after|before) (\d+)(?!\d|, )/i.exec(W); if (m && !/\b\d+, \d+/.test(W) && +m[2] <= 1000) { const n = +m[2], by = /count in (\d+)s/i.exec(W), k = by ? +by[1] : 1, v = /after/i.test(m[1]) ? n + k : n - k; if (hit(v) && v >= 0 && A.length < 3) { const c = lineFor(C, S.D ? def.init({ from: 0, to: 10, step: 1 }) : S, [n, v], [{ a: n, b: v }]); if (c) return mk('next', { cfg: c, n, v, k, w: m[1].toLowerCase(), jumps: [{ a: n, b: v }], hide: [v] }); } } }
+    /* ---- change from QR 1 (or QR 2 to QR 10 in dirhams) */
+    if (/change/i.test(W) && /\bpays?\b|\bgives?\b/i.test(W)) { const say0 = /[“"]/.exec(W), cut = say0 ? W.replace(/[“"][^”"]*[”"]/g, ' ') : W, q = amts(cut).filter(x => x.g === 'qr'), pay = q.filter(x => x.us[0] === 'QR' && x.v % 100 === 0), cost = q.filter(x => x.us[0] === 'dh'); const c2 = cost.filter((x, i) => cost.findIndex(z => z.v === x.v) === i);
+      if (pay.length === 1 && c2.length >= 1 && c2.length <= 2 && pay[0].v <= 200) { const T = pay[0].v, l = c2.map(x => x.v), r = T - l.reduce((p, z) => p + z, 0); if (r > 0 && hit(r)) { const cm = say0 && amts(quote).filter(x => x.g === 'qr')[0]; let tf = null; if (yn) { if (!cm) return null; const w = word(cm.v === r); if (w == null) return null; tf = { w, c: cm.v, ok: cm.v === r }; } const J = chain(0, l.concat(r), 1); return mk('part', { cfg: { k: C.k, from: 0, to: T, step: 10, labels: 'all' }, jumps: J, q: l.length, d: r, chg: 1, tf }); } } }
+    /* ---- 26 = 20 + □ */
+    { const ms = [...W.matchAll(/(?<![\d+−×÷] ?)(\d[\d,.]*) = ((?:\d[\d,.]*|□)(?: ?\+ ?(?:\d[\d,.]*|□))+)(?! ?[×÷−+/])/g)], m = ms.length === 1 && ms[0]; if (m && !yn && !S.D) { const N = pn(m[1]), p = m[2].split('+').map(x => x.trim()), i = p.indexOf('□'); if (p.length <= 3 && i >= 0 && p.lastIndexOf('□') === i) { const k = p.map(x => x === '□' ? 0 : pn(x)), r = rnd(N - k.reduce((x, y) => x + y, 0)); k[i] = r; if (r > 0 && hit(r) && (A.length < 2 || p.length < 3) && k.every(x => x / N > .06)) { const c = lineFor(C, S, [0, N], chain(0, k, 1)); if (c) return mk('part', { cfg: c, jumps: chain(0, k, 1), q: i, d: r, eqn: 1 }); } } } }
+    /* ---- two sums with the same start, or the same jump: which is greater? */
+    { const N = '(\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)', O = ' ?([+−]) ?', m = [...W.matchAll(new RegExp(`(?<![\\d.,])(?<![×÷+−] ?)${N}${O}${N}(?!\\d|,\\d| ?[+−×÷])`, 'g'))].map(z => ({ a: pn(z[1]), o: z[2], b: pn(z[3]), t: `${z[1]} ${z[2]} ${z[3]}` }));
+      if (m.length === 2 && /greater|<|>|less|compare/i.test(W) && m[0].o === m[1].o && !S.D) { const [p, q] = m, up = p.o === '+', r = z => rnd(up ? z.a + z.b : z.a - z.b), rp = r(p), rq = r(q), sa = near(p.a, q.a), sb = near(p.b, q.b), sy = rp > rq ? '>' : '<', sm = (An.match(/[<>=]/) || [])[0] || (/^\W*greater\b(?!.*\d)/i.test(An) ? '>' : /^\W*less\b(?!.*\d)/i.test(An) ? '<' : null), win = /less|smaller/i.test(W) && !/greater/i.test(W) ? (rp < rq ? p : q) : rp > rq ? p : q; let tf = null; const cl2 = new RegExp(`${m[0].t.replace(/[+]/g, '\\+')} (?:is|=) ?(greater|less|more)?`).exec(W);
+        if ((sa || sb) && !near(rp, rq) && rp >= 0 && rq >= 0) { if (yn) { const c = cl2 && cl2[1] ? (/less/i.test(cl2[1]) ? '<' : '>') : null; if (!c) return null; const w = word(c === sy); if (w == null) return null; tf = { w }; } else if (sm ? sm !== sy : An && !plainT(An).includes(win.t)) return null;
+          const lo = Math.min(p.a, q.a, rp, rq), hi = Math.max(p.a, q.a, rp, rq), pad = (hi - lo) * .06, e = rnd(Math.abs(rp - rq));
+          // two landings side by side (651 − 286 and 651 − 283): only that part of the line, with the few more to jump
+          if (sa && e < (hi - lo) * .12 && isI(rp) && isI(rq)) { const s0 = p.b < q.b ? p : q, l0 = p.b < q.b ? rp : rq, l1 = p.b < q.b ? rq : rp, st = e <= 5 ? 1 : 0, g = st ? 3 : Math.max(1, Math.round(e / 2)); return mk('cmpsum', { cfg: Object.assign({ k: C.k, from: Math.max(0, Math.min(rp, rq) - g), to: Math.max(rp, rq) + g }, st ? { step: 1 } : { open: true }), p, q, rp, rq, sa, sy, tf, e, s0, l0, l1, win: /greater\?|greater answer|which|circle/i.test(W) && !sm && !tf ? win.t : '', jumps: [{ a: l0, b: l1, t: `${p.o}${e}` }] }); }
+          return mk('cmpsum', { cfg: { k: C.k, from: Math.max(0, Math.floor(lo - pad)), to: Math.ceil(hi + pad), open: true }, p, q, rp, rq, sa, sy, tf, win: /greater\?|greater answer|which|circle/i.test(W) && !sm && !tf ? win.t : '', jumps: [{ a: p.a, b: rp, t: `${p.o}${p.b.toLocaleString('en-US')}` }, { a: q.a, b: rq, t: `${q.o}${q.b.toLocaleString('en-US')}` }] }); } } }
+    /* ---- order and compare: amounts with units, letters, true or false */
+    { const R = rawOf(Q.el), cmp = /order|<|>|compare|warmer|warmest|colder|coldest|greatest|greater|longest|longer|shortest|shorter|heavi|lighte|smallest|least|more than|less than|\bmore\b|\bwins\b|faster/i.test(W) || /^\W*[\d,./ ]+ ?[<>] ?[\d,./ ]+/.test(An); if (!cmp || /how (?:much|many)|difference|altogether|in all|[+−×÷]|%|\bdigit|worth|estimate|about/i.test(W)) return null;
+      let it = amts(R), num = false; if (it.length < 2) { const N2 = numsOf(W); num = true; it = [...wordsFr(plainT(W)).matchAll(new RegExp(NT, 'g'))].map(m => ({ L: '', g: 'n', v: rnd(pn(m[0])), tx: m[0], us: ['n'] })); void N2; }
+      if (new Set(it.map(x => x.g)).size !== 1 || it.some(x => !Number.isFinite(x.v))) return null;
+      { let p0 = 0; it.forEach(x => { const i = R.indexOf(x.tx, p0); if (i < 0) return; const b = R.slice(p0, i), m = /((?:Class )?[A-Z0-9][A-Za-z0-9]*) (?:has|had|saves|saved|is|walks|jumps|runs|runs it|runs a race|swims)(?: in| for)? ?$/.exec(b); if (m) x.who = m[1].replace(/^Class /, ''); p0 = i + x.tx.length; }); }
+      const who = it.length === 2 && it.every(x => x.who) && it[0].who !== it[1].who; if (who) it.forEach(x => { x.L = ''; });
+      const let1 = it.every(x => x.L), un1 = [...new Set(it.flatMap(x => x.us))], big = un1.sort((x, y) => (FAC[y] || [0, 1])[1] - (FAC[x] || [0, 1])[1])[0], sml = un1[un1.length - 1], F0 = num ? 1 : FAC[sml] ? FAC[sml][1] : 1;
+      const uniq = it.filter((x, i) => it.findIndex(z => near(z.v, x.v) && z.L === x.L && z.tx === x.tx) === i); it = uniq; if (it.length < 2 || it.length > 5 || new Set(it.map(x => x.v)).size !== it.length) return null;
+      const V = it.map(x => rnd(x.v / F0)), up = V.slice().sort((x, y) => x - y), span = up[up.length - 1] - up[0], fr = it.map(x => (/\/(\d+)/.exec(x.tx) || [])[1]).filter(Boolean), D = num && fr.length ? +fr[0] : 0; if (D && (D > 12 || fr.some(x => +x !== D) || span > 6)) return null;
+      const nmA = num ? numsOf(An) : amts(An).map(x => rnd(x.v / F0)), seqA = let1 ? (An.match(/(?<![A-Za-z])[A-F](?![A-Za-z])/g) || []) : nmA, same = l => l.every((x, i) => let1 ? it[V.indexOf(x)].L === seqA[i] : near(x, seqA[i])) && seqA.length >= l.length;
+      let ask = null, N = null, ok = null, tf = null, whoW = null; const w0 = (/(?:start with the|from) (\w+)|\b(ascending|descending)\b/i.exec(W) || []).slice(1).find(Boolean) || '';
+      if (yn && it.length === 2) { const t = plainT(quote), ig = /([<>])/.exec(t), wd = /\b(longer|greater|more|heavier|bigger|taller|shorter|less|lighter|smaller|fewer)\b/i.exec(t); if (!ig && !wd) return null; const c = ig ? ig[1] : /longer|greater|more|heavier|bigger|taller/i.test(wd[1]) ? '>' : '<', sy = V[0] < V[1] ? '<' : '>', w = word(c === sy); if (w == null) return null; ask = sy; tf = { w }; }
+      else if (yn) return null;
+      else if (/order/i.test(W)) { const u = /shortest|smallest|least|lightest|lowest|ascending|fastest/i.test(w0), d = /longest|greatest|largest|heaviest|highest|biggest|descending/i.test(w0); if (!u && !d) return null; const l = u ? up : up.slice().reverse(), bareA = !num && !let1 && !amts(An).length ? numsOf(An) : null; /* boxes with the unit printed after them: 8, 7, 60 */ if (An && !(bareA ? bareA.length === l.length && l.every((x, i) => near(numsOf(it[V.indexOf(x)].tx)[0], bareA[i])) : same(l))) return null; ask = u ? 'up' : 'down'; }
+      else if (it.length === 2 && (/<|>/.test(W) || /^\W*[<>]/.test(An) || /compare/i.test(W) && /[<>]/.test(An) || /[\d] ?[<>]/.test(An))) { const sy = V[0] < V[1] ? '<' : '>', sm = (An.match(/[<>=]/) || [])[0]; if (sm && sm !== sy || !sm && An) return null; ask = sy; }
+      else { const m = /(longer|greater|more|heavier|bigger|taller|shorter|less|lighter|smaller) than/i.exec(W); if (m && it.length >= 3 && /circle|which|colou?r/i.test(W) && !/half/i.test(W)) { const am = num ? numsOf(W.slice(m.index)) : amts(W.slice(m.index)).map(x => rnd(x.v / F0)); N = am[0]; const gr = /longer|greater|more|heavier|bigger|taller/i.test(m[1]); if (N == null || !has(V, N)) return null; ok = V.filter(v => gr ? v > N + 1e-9 : v < N - 1e-9); if (!ok.length || ok.length === V.length - 0 || An && !(let1 ? 0 : ok.every(v => has(nmA, v)) && nmA.every(v => has(ok, v)))) return null; ask = gr ? 'over' : 'under'; }
+        else { const gr = /greatest|longest|heaviest|most|greater|longer|warmer|warmest|\bmore\b/i.test(W), le = /smallest|colder|coldest|shortest|lightest|least|fewest|shorter|\bless\b|faster|wins/i.test(W); if (gr === le || /both|same/i.test(An) || m) return null; const v = gr ? up[up.length - 1] : up[0], x = it[V.indexOf(v)]; if (An && !(let1 ? seqA[0] === x.L : plainT(An).replace(/^[a-d]\) /, '').startsWith(x.tx) || nmA.length === 1 && near(nmA[0], v) || who && new RegExp(`^(?:Class )?${x.who}\\b`).test(An) || who && new RegExp(`${x.who} (?:has more|is|wins)`).test(An))) return null; ask = gr ? 'max' : 'min'; whoW = who ? { n: x.who, w: /wins/i.test(W) ? 'wins' : ((/\b(faster|older|younger|taller|longer|shorter|heavier|lighter|more|less)\b/i.exec(W) || [])[1] || 'more').toLowerCase() } : null; } }
+      const un = !num && (big === 'QR' || sml === 'dh') ? 'QR' : null, mixed = !num && un1.length > 1 && !un, whole = un && it.every(x => Math.floor(x.v / 100) === Math.floor(it[0].v / 100)) ? Math.floor(it[0].v / 100) : null; let cfg;
+      if (D) cfg = { k: C.k, from: Math.floor(up[0] + 1e-9), to: Math.ceil(up[up.length - 1] - 1e-9), den: D }; else if (whole != null) cfg = { k: C.k, from: whole * 100, to: (whole + 1) * 100, step: 10, labels: 'ends', un }; else { const own = num && !S.D && !S.open && up[0] >= S.a - 1e-9 && up[up.length - 1] <= S.z + 1e-9 && up.every((x, i) => !i || (x - up[i - 1]) / (S.z - S.a) > .018); cfg = own ? Object.assign({}, C) : { k: C.k, from: Math.max(0, rnd(up[0] - span * .15)), to: rnd(up[up.length - 1] + span * .15), open: true }; if (!own && un) cfg.un = un; }
+      if (up.some((x, i) => i && (x - up[i - 1]) / (cfg.to - cfg.from || 1) < .012)) return null;
+      const lab = i => it[i].tx, note = mixed ? `Use ${({ second: 'seconds', minute: 'minutes', hour: 'hours', day: 'days' })[sml] || sml} for all: ${it.filter(x => x.us[0] !== sml).map(x => `${x.tx} = ${rnd(x.v / F0).toLocaleString('en-US')} ${({ second: 'seconds', minute: 'minutes', hour: 'hours', day: 'days' })[sml] || sml}`).join(', ')}.` : whole != null && it.length === 2 ? `Both have QR ${whole}. Look at the dirhams: ${it.map(x => `${x.v % 100} dh`).join(' and ')}.` : un && it.length > 1 && it.some(x => x.us.length > 1) ? 'Look at the riyals first. Then look at the dirhams.' : '';
+      return mk('order', { cfg, V, ask, N, whoW, ok: ok && ok.sort((x, y) => x - y), tf, tx: num && !D ? null : it.map((x, i) => lab(i)), nm: let1 ? it.map(x => x.L) : null, note, names: num && !D && !who && !let1 || D && !who && !let1 ? null : Object.fromEntries(it.map((x, i) => [key(V[i]), who ? `${x.who}: ${x.tx}` : let1 ? `${x.L}: ${x.tx}` : x.tx])), marks: V.slice() }); }
+  }
   // rounding (46,382 to the nearest 1,000): find it, the two numbers it is between, halfway, then hop to the nearer one
   const PLACE = { ten: 10, tens: 10, hundred: 100, hundreds: 100, thousand: 1000, thousands: 1000, 'ten thousand': 1e4, 'hundred thousand': 1e5, whole: 1, 'whole number': 1, one: 1, ones: 1, tenth: 0.1, tenths: 0.1, hundredth: 0.01, hundredths: 0.01 };
   function roundDemo(S0, P, F) {
@@ -490,18 +716,22 @@
     const near = v => Math.abs(v / pl - Math.round(v / pl)) < 1e-6, fx = v => +v.toFixed(6);
     // the number to round: a mark that is not a multiple of the place or its half (46,500 is the halfway dot)
     const mk = (S0.marks || []).map((x, i) => Object.assign({ i }, x)).filter(x => !x.q && !near(x.v) && !near(x.v * 2));
+    // "Round 8.5": the number is the halfway point itself
+    if (!mk.length) { const n = /\bround (\d[\d,]*(?:\.\d+)?)/i.exec(t), i = n ? (S0.marks || []).findIndex(x => near(x.v * 2) && !near(x.v) && Math.abs(x.v - parseNum(n[1])) < 1e-6) : -1; if (i >= 0) mk.push(Object.assign({ i }, S0.marks[i])); }
     if (mk.length !== 1) return null;
+    const tf = /true or false|true false/i.test(t) && /^\W*(true|false)\b/i.exec((problem() || {}).ans || '');
     const v = mk[0].v, lo = fx(Math.floor(v / pl + 1e-9) * pl), hi = fx(lo + pl), half = fx(lo + pl / 2), up = v >= half - 1e-9, r = up ? hi : lo;
     if (lo < S0.a - 1e-9 || hi > S0.z + 1e-9) return null;
+    F = x => +(+x).toFixed(6) === 0 ? '0' : (+x).toLocaleString('en-US', { maximumFractionDigits: 6 }).replace('-', '−');   // every number in full: 6.97 rounds to 7, not "7.0 rounds to 7.0"
     const exact = Math.abs(v - half) < 1e-9;
     const hm = (S0.marks || []).findIndex(x => Math.abs(x.v - half) < 1e-9);
     const steps = [
-      { say: `Find ${SP('y', F(v))} on the line.`, run: S => { S.col = Object.assign({}, S.col, { ['m' + mk[0].i]: C_Y }); } },
+      { say: `Find ${SP('y', F(v))} on the line.`, run: S => { S.col = Object.assign({}, S.col, { ['m' + mk[0].i]: C_Y }); S.names = Object.assign({}, S.names, { [key(lo)]: F(lo), [key(hi)]: F(hi) }); } },
       { say: `It is between ${SP('o', F(lo))} and ${SP('o', F(hi))}.`, run: S => { S.col['v' + key(lo)] = C_P[0]; S.col['v' + key(hi)] = C_P[0]; S.flip = Object.assign({}, S.flip); [lo, hi].forEach(x => { if (S.hide) delete S.hide[key(x)]; }); } },
       { say: `Halfway is ${SP('g', F(half))}.`, run: S => { S.col['v' + key(half)] = C_P[1]; if (hm >= 0) S.col['m' + hm] = C_P[1]; S.marker = half; } },
       { say: exact ? `${F(v)} is exactly halfway. We round up to ${SP('a', F(r))}.` : `${F(v)} is ${up ? 'after' : 'before'} halfway. It is closer to ${SP('a', F(r))}.`,
         run: S => { S.jumps = [{ a: v, b: r, t: '' }]; S.shown = 1; S.col['j0'] = C_A; S.col['v' + key(r)] = C_A; }, anim: c => hopJ(c, [0]) },
-      { say: `So ${F(v)} rounds to ${SP('a', F(r))}.`, run: S => { S.col['v' + key(r)] = C_A; } },
+      { say: `So ${F(v)} rounds to ${SP('a', F(r))}.${tf ? ` The answer is ${SP('a', tf[1][0].toUpperCase() + tf[1].slice(1).toLowerCase())}.` : ''}` + TK.EQ.end(exact ? 'It is the same distance to both. Halfway rounds up.' : `${F(v)} is nearer to ${F(r)} than to ${F(up ? lo : hi)}.`, exact ? `Halfway rounds up. The answer is <b>${F(r)}</b>.` : `${up ? 'Past' : 'Before'} halfway: the nearest is <b>${F(r)}</b>.`), run: S => { S.col['v' + key(r)] = C_A; } },
     ];
     return { eq: null, steps };
   }
@@ -526,6 +756,7 @@
     if (last) { box.querySelectorAll('.nl-lab').forEach(e => { if (/blue/.test(e.getAttribute('style') || '')) late.push(e); }); box.querySelectorAll('.abox, .atxt').forEach(e => { if (!e.closest('.nl-lab')) late.push(e); }); }
     if (late.first) q.fade(late.first);
     if (V.mk0) q.appear([...box.querySelectorAll('.nl-mk')], { gap: 500 });
+    { const mk = V.mk0 || N > n0 ? [] : Object.keys(V.mc || {}).filter(k => !(was && was.mc && was.mc[k] === V.mc[k])).map(k => box.querySelector(`.nl-mk[data-mark="${k}"]`)).filter(Boolean); if (mk.length) q.appear(mk, { gap: 250 }); }
     let i = n0; while (i < N) { const c = V.J[i].c, g = []; while (i < N && V.J[i].c === c) g.push(i++); const E = g.map(k => box.querySelector(`.nl-jump[data-jump="${k}"]`)).filter(Boolean);
       q.hop(E.map(e => e.querySelector('.nl-arc')), { fill: c, r: 11, show: E.map(e => [...e.querySelectorAll('.nl-head, text, [data-q]')]) }); }
     if (last && n0 === N && V.lb) q.appear([...box.querySelectorAll('.nl-jl')], { gap: 420 });
@@ -566,7 +797,7 @@
       else walk(G.length > 1 && G.length <= 3 ? `${Yy(fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0])} is ${andL(G.map(gs))}.` : E.more ? `${E.more === 'more' && !E.inv || E.inv && op === '+' ? 'More' : 'Less'} means go ${on}.`.replace(/^(More|Less) means go (on|back)\.$/, (m, a, b) => E.inv ? '' : `${a} means jump ${b}.`) : '');
       const bad = E.bad != null ? `, not ${esc(F(E.bad))}` : '', a1 = `${esc(E.s[0])} ${op} ${esc(E.s[1])}`, r = F(E.res);
       const why = T.adj ? `${E.s[1]} is ${F(Math.abs(G[1].s))} less than ${F(Math.abs(G[0].s))}, so we fix it at the end.` : cross10 || crossT || wh ? `${andL(G.map(g => fw(rnd(Math.abs(g.s) * g.i.length))))} make ${fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0]}. We stopped at ${F(ends(G[0]))} because it is easy to jump from.` : G.length > 1 ? `${andL(G.map(g => F(rnd(Math.abs(g.s) * g.i.length))))} make ${F(by)}.` : fr ? `All the parts are ${unit}, so we can count them.` : T.kind === 'add' ? 'Adding makes more, so we jump on.' : 'Subtracting makes less, so we jump back.';
-      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to the ten. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 && (fr || !isI(by)) ? (isI(G[0].s) ? 'Jump the wholes. Then jump the parts.' : `Jump ${on} part by part.`) : G.length > 1 ? `Jump ${on}: ${G.length === 3 ? 'hundreds, tens, ones' : G[0].s % 100 === 0 ? 'hundreds, then the rest' : 'tens, then ones'}.`.replace('hundreds, tens, ones', Math.abs(G[0].s) < 1000 && Math.abs(G[0].s) >= 100 ? 'hundreds, tens, ones' : 'biggest part first') : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
+      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to ${near(ends(G[0]), 0) ? '0' : 'the ten'}. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 && (fr || !isI(by)) ? (isI(G[0].s) ? 'Jump the wholes. Then jump the parts.' : `Jump ${on} part by part.`) : G.length > 1 ? `Jump ${on}: ${G.length === 3 ? 'hundreds, tens, ones' : G[0].s % 100 === 0 ? 'hundreds, then the rest' : 'tens, then ones'}.`.replace('hundreds, tens, ones', Math.abs(G[0].s) < 1000 && Math.abs(G[0].s) >= 100 ? 'hundreds, tens, ones' : 'biggest part first') : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
       fin(`We land on ${Aa(r)}.` + (E.inv ? '' : E.more ? ` ${esc(E.s[1])} ${E.more} than ${esc(E.s[0])} is ${Aa(r)}.` : ` So ${a1} = ${Aa(r)}${bad}.`), why, E.more && !E.inv ? `${E.s[1]} ${E.more}: jump ${on}. ${Bb(r)}.` : E.inv ? `Go the other way. ${Bb(r)}.` : `${ec} ${a1} = ${Bb(r)}.`, V(J0.length, { hi: { [begin]: C_Y, [E.res]: C_A }, w: [E.res] }));
       if (E.more) eq = null;
       hint = `Drag from ${F(T.s0)} to jump ${on}.`;
@@ -580,6 +811,7 @@
       else { let n = 0; G.slice(0, 4).forEach((g, k) => { n = k === 3 ? J0.length : n + g.i.length; add(`${k ? 'Then j' : 'J'}ump ${back ? 'back' : 'on'} ${G.length === 1 && g.i.length > 1 ? `${SP(PC[g.c], fw(Math.abs(g.s)))}, ${g.i.length} times,` : gt(g)} to ${F(k === 3 ? end : ends(g))}.`, X(n)); }); lastX = X(J0.length); }
       const how = ones ? `Count the jumps: ${Aa(F(d))}.` : J0.length > 1 ? `${sizes.map((s, i) => `<span class="dm-${PC[C_P.indexOf(J0[i].c)]}">${esc(fw(s))}</span>`).join(' + ')} = ${Aa(fw(d))}.` : `The jump is ${Aa(fD)}.`;
       const mny = /QR/.test(T.words) && /dh/.test(T.words) && d >= 100 && isI(d) ? ` ${F(d)} dh is QR ${Math.floor(d / 100)}${d % 100 ? ` and ${d % 100} dh` : ''}.` : '';
+      if (T.plot) rows[0].say = `The least is ${Yy(F(T.plot[0]))}. The greatest is ${Yy(F(T.plot[1]))}. How far is it?`;
       fin(how + mny + (E ? ` So ${eqn(Aa(F(E.val)))}.` : ''), T.kind === 'gap' ? (back ? `${F(begin)} take away ${fw(d)} is ${F(end)}.` : `${F(begin)} and ${fw(d)} more is ${F(end)}.`) : back ? `From ${F(begin)} back to ${F(end)} is ${fD}.` : `The jump from ${F(begin)} to ${F(end)} is the difference.`,
         T.kind === 'gap' ? `Start at ${F(begin)}. Jump to ${F(end)}. The jump is ${Bb(fw(d))}.` : `${back ? 'Count the jumps back.' : 'Count up to find the difference.'} ${Bb(fD)}.`, lastX);
       hint = `Drag from ${F(begin)} to ${F(end)}.`;
@@ -620,7 +852,8 @@
       else add(`Each jump is ${SP('o', sz)}. Jump ${on} by ${sz} each time.`, allOf);
       const hz = Object.assign({}, hi); q.forEach(v => { hz[v] = C_A; }); const pv = L[L.findIndex(x => x.q) - 1], nx = q[0];
       const tail = L.map(x => x.q ? Bb(F(x.v)) : F(x.v)); const i1 = Math.max(0, Math.min(L.findIndex(x => x.q) - 2, L.length - 4));
-      fin(q.length === 1 ? (pv ? `${F(pv.v)} and ${sz} ${st > 0 ? 'more' : 'less'} is ${Aa(F(nx))}.` : `The missing number is ${Aa(F(nx))}.`).replace(/and (\S+(?: \S+)?) less is/, 'take away $1 is') : `The missing numbers are ${q.map(v => Aa(F(v))).join(', ')}.`, `Each number is ${sz} ${st > 0 ? 'more' : 'less'} than the one before.`, `Count ${on} by ${sz}: ${tail.slice(i1, i1 + 4).join(', ')}.`, V(J0.length, { hi: hz, at: null, w: q }));
+      if (T.tf) fin(`After ${F(pv.v)} comes ${Aa(F(nx))}${T.tf.c != null ? `, not ${F(T.tf.c)}` : ''}.${T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}`, `Each number is ${sz} ${st > 0 ? 'more' : 'less'} than the one before.`, `Count ${on} by ${sz}: ${tail.slice(i1, i1 + 4).join(', ')}.`, V(J0.length, { hi: hz, at: null, w: q }));
+      else fin((q.length === 1 ? (pv ? `${F(pv.v)} and ${sz} ${st > 0 ? 'more' : 'less'} is ${Aa(F(nx))}.` : `The missing number is ${Aa(F(nx))}.`).replace(/and (\S+(?: \S+)?) less is/, 'take away $1 is') : `The missing numbers are ${q.map(v => Aa(F(v))).join(', ')}.`) + (T.dig ? ` The ones digits are ${L.map(x => Aa(String(Math.abs(x.v) % 10))).join(', ')}.` : ''), `Each number is ${sz} ${st > 0 ? 'more' : 'less'} than the one before.`, `Count ${on} by ${sz}: ${tail.slice(i1, i1 + 4).join(', ')}.`, V(J0.length, { hi: hz, at: null, w: q }));
       hint = `Drag from ${F(L[0].v)} to make the next jump.`;
     } else if (T.kind === 'read' || T.kind === 'place') {
       const st = T.st, sW = fr ? `1/${fr}` : F(st), Vv = T.V, half = Vv.some(v => { const r = (v - S0.a) / st; return Math.abs(r - Math.round(r)) > 1e-6; }), lo = Vv[0], hiV = Vv[Vv.length - 1], from = T.from;
@@ -633,17 +866,19 @@
       const kn = two.filter(v => place || !has(Vv, v)); const nsp = Math.round((two[1] - two[0]) / st);
       add(kn.length === 2 ? `The line goes from ${Yy(F(two[0]))} to ${Yy(F(two[1]))}.` : `We know ${Yy(F(kn[0] != null ? kn[0] : from))}.`, { J: [], n: 0, hi: kn.length ? ey : { [from]: C_Y } });
       const f1 = Math.max(0, 0); void f1; const first = J.length ? Object.assign({}, half ? { a: rnd(Math.floor((Vv[0] - S0.a) / st) * st + S0.a), b: rnd(Math.floor((Vv[0] - S0.a) / st) * st + S0.a + st) } : { a: Math.min(from, rnd(from + (hiV > from ? st : -st))), b: Math.max(from, rnd(from + (hiV > from ? st : -st))) }, { t: '+' + sW, c: C_P[1] }) : null;
-      const sp1 = fr ? `Each whole has ${fr} equal parts. Each part is ${SP('g', sW)}.` : near(st, 1) || nsp > 20 || kn.length < 2 ? `Each space is ${SP('g', sW)}.` : `There are ${nsp} equal spaces. Each space is ${SP('g', sW)}.`;
+      const u2 = S0.un ? UN2[S0.un] : null, sR = v => u2 ? String(Math.round(v) % u2[0] || F(v)) : F(v), sp1 = T.box && !fr && !u2 && nsp > 1 && nsp <= 20 && !near(st, 1) && kn.length === 2 ? `There are ${nsp} equal spaces. ${F(rnd(two[1] - two[0]))} ÷ ${nsp} = ${SP('g', sW)}. Each space is ${SP('g', sW)}.` : fr ? `Each whole has ${fr} equal parts. Each part is ${SP('g', sW)}.` : near(st, 1) || nsp > 20 || kn.length < 2 ? `Each space is ${SP('g', sW)}.` : `There are ${nsp} equal spaces. Each space is ${SP('g', sW)}.`;
       add(sp1, { J: [first], n: 1, hi: ey });
       const run = J.map(j => F(j.b)), back = !half && hiV <= from + 1e-9, hiF = Object.assign({}, ey, half ? {} : { [from]: C_Y });
       const upTo = run.slice(0, -1), n = J.length;
-      const cnt = half ? `Half a space is ${SP('o', F(st / 2))}.` : place ? `Start at ${F(from)}. Count ${back ? 'back' : 'on'} ${pl(n, 'space')}${n > 1 && n <= 6 ? `: ${run.join(', ')}` : ''}.` : n === 1 ? `Start at ${F(from)}. Jump ${back ? 'back' : 'on'} 1 space.` : Vv.length > 1 ? `Start at ${F(from)}. Count ${back ? 'back' : 'on'} by ${sW}.` : `Start at ${F(from)}. Count ${back ? 'back' : 'on'} ${n} spaces: ${upTo.slice(0, 9).join(', ')} ...`;
+      const cnt = half ? `Half a space is ${SP('o', F(st / 2))}.` : place ? `Start at ${F(from)}. Count ${back ? 'back' : 'on'} ${pl(n, 'space')}${n > 1 && n <= 6 ? `: ${run.map(x => x).join(', ')}` : ''}.`.replace(/: .*$/, u2 && n > 1 ? `: ${J.map(j => sR(j.b)).join(', ')} ${u2[2]}.` : '$&') : n === 1 ? `Start at ${F(from)}. Jump ${back ? 'back' : 'on'} 1 space.` : Vv.length > 1 ? `Start at ${F(from)}. Count ${back ? 'back' : 'on'} by ${sW}.` : `Start at ${F(from)}. Count ${back ? 'back' : 'on'} ${n} spaces: ${u2 ? J.slice(0, -1).slice(0, 9).map(j => sR(j.b)).join(', ') + ' ' + u2[2] : upTo.slice(0, 9).join(', ')} ...`;
       add(cnt, { J, hi: hiF });
       const hf = Object.assign({}, hiF); if (place) Vv.forEach(v => { hf[v] = C_A; });
       const Sv = T.say || Vv, names = Sv.map(v => Aa(lab(v))), arrow = /arrow/i.test(T.words);
-      if (half) { const v = Vv[0], b = J.find(j => near(j.b, v)); fin(Vv.length > 1 ? `The numbers are ${andL(names)}.` : `${F(b.a)} and ${F(st / 2)} more is ${names[0]}.`, Vv.length > 1 ? 'Each number is in the middle of a space.' : `${lab(v)} is halfway between ${F(b.a)} and ${F(rnd(b.a + st))}.`, `Halfway between ${F(b.a)} and ${F(rnd(b.a + st))} is ${Bb(lab(v))}.`, { J, hi: hf, w: Vv }); }
+      const tfS = T.tf ? `${T.tf.ok ? '' : `, not ${esc(F(T.tf.c))}`}.${T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}` : '.';
+      if (half && place) fin(`Mark ${andL(names)} in the middle of ${Vv.length > 1 ? 'the spaces' : 'the space'}.`, Vv.map(v => { const b = Math.floor((v - S0.a) / st + 1e-9) * st + S0.a; return `${lab(v)} is halfway between ${F(rnd(b))} and ${F(rnd(b + st))}`; }).join('. ') + '.', `Half of ${F(st)} is ${F(st / 2)}. ${Bb(lab(Vv[0]))} is in the middle.`, { J, hi: hf });
+      else if (half) { const v = Vv[0], b = J.find(j => near(j.b, v)); fin(Vv.length > 1 ? `The numbers are ${andL(names)}.` : `${F(b.a)} and ${F(st / 2)} more is ${names[0]}.`, Vv.length > 1 ? 'Each number is in the middle of a space.' : `${lab(v)} is halfway between ${F(b.a)} and ${F(rnd(b.a + st))}.`, `Halfway between ${F(b.a)} and ${F(rnd(b.a + st))} is ${Bb(lab(v))}.`, { J, hi: hf, w: Vv }); }
       else if (place) fin(Vv.length > 1 ? `Stop at ${andL(names)}. Mark them there.` : `Stop at ${names[0]}. Mark it there.`, Vv.length > 1 ? `Each space is ${sW}, so we can count to each number.` : `${lab(Vv[0])} is ${pl(Math.round(Math.abs(Vv[0] - from) / st), 'space')} ${back ? 'before' : 'after'} ${F(from)}.`, `Each space is ${sW}. Count to ${Bb(lab(Vv[Vv.length - 1]))}.`, { J, hi: hf });
-      else fin(Vv.length > 1 ? `The ${arrow ? '' : 'missing '}numbers are ${names.join(', ')}.` : arrow ? `The arrow points to ${names[0]}.` : `The number is ${names[0]}.`, Vv.length > 1 ? (Vv.every((v, i) => !i || near(v - Vv[i - 1], st)) ? `Each number is ${sW} ${back ? 'less' : 'more'} than the one before.` : `Each space is ${sW}, so we can count to each number.`) : `${lab(Vv[0])} is ${pl(n, 'space')} ${back ? 'before' : 'after'} ${F(from)}.`, `Each space is ${sW}. ${Vv.length > 1 ? `The numbers are ${Sv.slice(0, 4).map(v => Bb(lab(v))).join(', ')}.` : `The number is ${Bb(lab(Vv[0]))}.`}`, { J, hi: hf, w: Vv });
+      else fin(T.clk ? `The long hand is at ${names[0]} minutes. ${T.clk.to ? `That is ${Aa(T.clk.to)}` : `The time is ${Aa(T.clk.t)}`}.` : T.any ? `These numbers work: ${names.join(', ')}.` : Vv.length > 1 ? `The ${arrow || T.arrow || !Sv.every((v, i) => !i || v > Sv[i - 1]) && !back && !/missing|\bback\b/i.test(T.words) ? '' : 'missing '}numbers are ${names.join(', ')}.` : arrow || T.arrow ? `The arrow points to ${names[0]}${tfS}` : `The number is ${names[0]}.`, Vv.length > 1 ? (Sv.every((v, i) => !i || near(v - Sv[i - 1], st)) || Sv.every((v, i) => !i || near(Sv[i - 1] - v, st)) && (back || /\bback\b/i.test(T.words)) ? `Each number is ${sW} ${Sv[1] < Sv[0] ? 'less' : 'more'} than the one before.` : `Each space is ${sW}, so we can count to each number.`) : `${lab(Vv[0])} is ${pl(n, 'space')} ${back ? 'before' : 'after'} ${F(from)}.`, `Each space is ${sW}. ${Vv.length > 1 ? `The numbers are ${Sv.slice(0, 4).map(v => Bb(lab(v))).join(', ')}.` : `The number is ${Bb(lab(Vv[0]))}.`}`, { J, hi: hf, w: Vv });
       hint = place ? 'Drag from the start and count the spaces.' : 'Count the spaces. Then tap the ?.';
     } else if (T.kind === 'half') {
       const [a, b] = T.l, h = T.h, d = rnd(b - a); J0.forEach((j, i) => { j.c = C_P[i]; j.t = '+' + F(d / 2); }); const hi = { [a]: C_Y, [b]: C_Y };
@@ -653,14 +888,17 @@
     } else if (T.kind === 'space') {
       const n = T.n, d = rnd(S0.z - S0.a), st = fr ? `1/${fr}` : F(stepOf(S0)), hi = { [S0.a]: C_Y, [S0.z]: C_Y }, J = chain(S0.a, Array(n).fill(stepOf(S0)), 1).map(j => Object.assign(j, { t: '', c: C_P[0] })), N = J.map((j, i) => Object.assign({}, j, { t: String(i + 1) }));
       add(`The line goes from ${Yy(F(S0.a))} to ${Yy(F(S0.z))}. That is ${SP('g', F(d))} in all.`, { J: [], hi, quiet: 1 }); add(`Count the spaces: ${SP('o', n)}.`, { J: N, hi, quiet: 1 });
-      fin(fr ? `${n} equal parts make ${F(d)}. Each space is ${Aa(st)}.` : `${F(d)} ÷ ${n} = ${Aa(st)}. Each space is ${Aa(st)}.`, `All the spaces are equal. ${n} spaces of ${st} make ${F(d)}.`, `${n} equal spaces. Each space is ${Bb(st)}.`, { J: J.map((j, i) => Object.assign({}, j, { t: i ? '' : '+' + st, c: i ? C_P[0] : C_A })), hi }); eq = null;
+      if (T.cnt) fin(`There are ${Aa(n)} spaces from ${F(S0.a)} to ${F(S0.z)}.`, `Count the spaces, not the marks.`, `Count the spaces: ${Bb(n)}.`, { J: N, hi, quiet: 1 });
+      else if (T.tf) fin(`${F(d)} ÷ ${n} = ${Aa(st)}. Each space is ${Aa(st)}${T.tf.ok ? '' : `, not ${F(T.tf.c)}`}.${T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}`, `${n} spaces of ${st} make ${F(d)}.`, `${n} equal spaces. Each space is ${Bb(st)}.`, { J: J.map((j, i) => Object.assign({}, j, { t: i ? '' : '+' + st, c: i ? C_P[0] : C_A })), hi });
+      else fin(fr ? `${n} equal parts make ${F(d)}. Each space is ${Aa(st)}.` : `${F(d)} ÷ ${n} = ${Aa(st)}. Each space is ${Aa(st)}.`, `All the spaces are equal. ${n} spaces of ${st} make ${F(d)}.`, `${n} equal spaces. Each space is ${Bb(st)}.`, { J: J.map((j, i) => Object.assign({}, j, { t: i ? '' : '+' + st, c: i ? C_P[0] : C_A })), hi }); eq = null;
       hint = 'Drag along each space and count.';
     } else if (T.kind === 'order') {
-      const up = T.V.slice().sort((a, b) => a - b), dn = up.slice().reverse(), lo = up[0], hiV = dn[0], two = up.length === 2, J = up.slice(1).map((b, i) => ({ a: up[i], b, t: '', c: C_P[0] })), Fv = v => { const D = S0.fixed == null && S0.open ? Math.max(0, ...up.map(dpl)) : null; void D; return F(v); };
-      add(T.N != null ? `Find ${Yy(Fv(T.N))} on the line.` : `Find ${T.V.length > 3 ? 'each number' : andL(T.V.map(v => Yy(Fv(v))))} on the line.`, { J: [], mk0: 1 });
+      const up = T.V.slice().sort((a, b) => a - b), dn = up.slice().reverse(), lo = up[0], hiV = dn[0], two = up.length === 2, tight = up.length > 2 && T.names && up.some((v, i) => i && v - up[i - 1] < (hiV - lo) * .08), J = tight ? [{ a: lo, b: hiV, t: '', c: C_P[0] }] : up.slice(1).map((b, i) => ({ a: up[i], b, t: '', c: C_P[0] })), Fv = v => { const D = S0.fixed == null && S0.open ? Math.max(0, ...up.map(dpl)) : null; void D; return T.tx ? T.tx[T.V.findIndex(x => near(x, v))] || F(v) : F(v); }, Ln = v => T.nm ? T.nm[T.V.findIndex(x => near(x, v))] : Fv(v);
+      if (T.note) add(T.note, { J: [], mk0: 1 });
+      add(T.N != null ? `Find ${Yy(Fv(T.N))} on the line.` : `Find ${T.V.length > 3 ? 'each number' : andL(T.V.map(v => Yy(Fv(v))))} on the line.`, T.note ? { J: [], hi: T.names ? Object.fromEntries(T.V.map(v => [v, C_Y])) : {} } : { J: [], mk0: 1, hi: T.names ? Object.fromEntries(T.V.map(v => [v, C_Y])) : {} });
       add(T.N != null ? `Go ${T.ask === 'over' ? 'right' : 'left'} from ${Fv(T.N)}. Numbers get ${T.ask === 'over' ? 'greater' : 'less'}.` : two ? `Go right from ${Fv(lo)} to ${Fv(hiV)}. Numbers get greater.` : 'Go right along the line. Numbers get greater.', { J, mc: {} });
-      const mc = {}; T.V.forEach((v, i) => { mc[i] = C_A; }); const at = v => ({ [T.V.findIndex(x => near(x, v))]: C_A }), say = { up: `Read from left to right: ${up.map(v => Aa(Fv(v))).join(', ')}.`, down: `Read from right to left: ${dn.map(v => Aa(Fv(v))).join(', ')}.`, max: `${Aa(Fv(hiV))} is farthest right. It is the greatest.`, min: `${Aa(Fv(lo))} is farthest left. It is the least.`, over: `${andL((T.ok || []).map(v => Aa(Fv(v))))} ${(T.ok || []).length > 1 ? 'are' : 'is'} right of ${Fv(T.N || 0)}.`, under: `${andL((T.ok || []).map(v => Aa(Fv(v))))} ${(T.ok || []).length > 1 ? 'are' : 'is'} left of ${Fv(T.N || 0)}.`, '<': `${Fv(T.V[1])} is farther right. So ${Fv(T.V[0])} ${Aa('<')} ${Fv(T.V[1])}.`, '>': `${Fv(T.V[0])} is farther right. So ${Fv(T.V[0])} ${Aa('>')} ${Fv(T.V[1])}.` }[T.ask];
-      fin((two ? say.replace('farthest', 'farther').replace('the greatest', 'greater').replace('the least', 'less') : say), T.ask === 'down' ? 'Greatest is on the right, so start there.' : /min|under/.test(T.ask) ? 'Numbers on the left are less.' : 'Numbers on the right are greater.', /over|under/.test(T.ask) ? `${T.ask === 'over' ? 'Right is greater' : 'Left is less'}. Look ${T.ask === 'over' ? 'right' : 'left'} of ${Fv(T.N)}.` : T.ask === 'up' ? 'Left is less. Right is greater.' : T.ask === 'down' ? 'Start at the right: the greatest.' : T.ask === 'min' ? `Left is less. ${Bb(Fv(lo))} is less.`.replace(/is less\.$/, two ? 'is less.' : 'is the least.') : T.ask === 'max' ? `Right is greater. ${Bb(Fv(hiV))} is ${two ? 'greater' : 'the greatest'}.` : `Right is greater. ${Fv(T.V[0])} is ${Bb(T.ask === '<' ? 'less than' : 'greater than')} ${Fv(T.V[1])}.`, { J, mc: /^(up|down)$/.test(T.ask) ? mc : T.ok ? Object.assign({}, ...T.ok.map(at)) : T.ask === 'min' ? at(lo) : T.ask === 'max' ? at(hiV) : {} });
+      const mc = {}; T.V.forEach((v, i) => { mc[i] = C_A; }); const at = v => ({ [T.V.findIndex(x => near(x, v))]: C_A }), say = { up: `Read from left to right: ${up.map(v => Aa(Ln(v))).join(', ')}.`, down: `Read from right to left: ${dn.map(v => Aa(Ln(v))).join(', ')}.`, max: `${Aa(Ln(hiV))} is farthest right. It is the greatest.`, min: `${Aa(Ln(lo))} is farthest left. It is the least.`, over: `${andL((T.ok || []).map(v => Aa(Fv(v))))} ${(T.ok || []).length > 1 ? 'are' : 'is'} right of ${Fv(T.N || 0)}.`, under: `${andL((T.ok || []).map(v => Aa(Fv(v))))} ${(T.ok || []).length > 1 ? 'are' : 'is'} left of ${Fv(T.N || 0)}.`, '<': `${Fv(T.V[1])} is farther right. So ${Fv(T.V[0])} ${Aa('<')} ${Fv(T.V[1])}.`, '>': `${Fv(T.V[0])} is farther right. So ${Fv(T.V[0])} ${Aa('>')} ${Fv(T.V[1])}.` }[T.ask];
+      fin((two ? say.replace('farthest', 'farther').replace('the greatest', 'greater').replace('the least', 'less') : say) + (T.whoW ? ` So ${Aa(T.whoW.n)} ${T.whoW.w === 'wins' ? 'wins' : /more|less/.test(T.whoW.w) ? 'has ' + T.whoW.w : 'is ' + T.whoW.w}.` : '') + (T.tf && T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''), T.ask === 'down' ? 'Greatest is on the right, so start there.' : /min|under/.test(T.ask) ? 'Numbers on the left are less.' : 'Numbers on the right are greater.', /over|under/.test(T.ask) ? `${T.ask === 'over' ? 'Right is greater' : 'Left is less'}. Look ${T.ask === 'over' ? 'right' : 'left'} of ${Fv(T.N)}.` : T.ask === 'up' ? 'Left is less. Right is greater.' : T.ask === 'down' ? 'Start at the right: the greatest.' : T.ask === 'min' ? `Left is less. ${Bb(Fv(lo))} is less.`.replace(/is less\.$/, two ? 'is less.' : 'is the least.') : T.ask === 'max' ? `Right is greater. ${Bb(Fv(hiV))} is ${two ? 'greater' : 'the greatest'}.` : `Right is greater. ${Fv(T.V[0])} is ${Bb(T.ask === '<' ? 'less than' : 'greater than')} ${Fv(T.V[1])}.`, { J, hi: T.names && /max|min/.test(T.ask) ? { [T.ask === 'max' ? hiV : lo]: C_A } : {}, mc: /^(up|down)$/.test(T.ask) ? mc : T.ok ? Object.assign({}, ...T.ok.map(at)) : T.ask === 'min' ? at(lo) : T.ask === 'max' ? at(hiV) : {} });
       hint = 'Find each number. Which is farther right?';
     } else if (T.kind === 'parts') {
       const D = fr, w = T.w, r = T.r, N = T.N, mx = w ? (r ? `${w} ${r}/${D}` : String(w)) : `${r}/${D}`, imp = `${N}/${D}`;
@@ -679,12 +917,45 @@
     } else if (T.kind === 'part') {
       const q = T.q, JJ = J0.map((j, i) => Object.assign({}, j, i === q ? { t: '?', ans: fw(T.d) } : {})), hi = { [begin]: C_Y, [end]: C_Y }, first = q === 0 && near(begin, 0), X = n => ({ J: JJ, n, at: n ? null : begin, hi, quiet: first && n < JJ.length + 1 });
       add(`The whole is ${Yy(F(rnd(Math.abs(end - begin))))}. Start at ${F(begin)}.`, X(0)); JJ.forEach((j, i) => add(i === q ? first ? 'Jump for the first part. How long is it?' : `Jump to ${F(j.b)}. How long is this part?` : `Jump ${SP(PC[C_P.indexOf(j.c)], fw(sizes[i]))} for ${i ? 'the next' : 'the first'} part.`, X(i + 1)));
-      const oth = JJ.map((j, i) => i).filter(i => i !== q).map(i => fw(sizes[i])); fin(`${F(rnd(Math.abs(end - begin)))} − ${oth.join(' − ')} = ${Aa(fw(T.d))}.`, `The parts make the whole: ${sizes.map(fw).join(' + ')} = ${F(rnd(Math.abs(end - begin)))}.`, `Whole take away part is the other part. ${Bb(fw(T.d))}.`.replace('Whole take away part is the other part', 'Take the part from the whole'), Object.assign(X(JJ.length), { quiet: 0 })); hint = 'Drag from the end of one jump to make the next.';
+      const oth = JJ.map((j, i) => i).filter(i => i !== q).map(i => fw(sizes[i])); fin(`${F(rnd(Math.abs(end - begin)))} − ${oth.join(' − ')} = ${Aa(fw(T.d))}.${T.chg ? ` The change is ${Aa(fw(T.d) + ' dh')}${T.tf && !T.tf.ok ? `, not ${T.tf.c} dh` : ''}.` : ''}${T.tf && T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}`, `The parts make the whole: ${sizes.map(fw).join(' + ')} = ${F(rnd(Math.abs(end - begin)))}.`, `Whole take away part is the other part. ${Bb(fw(T.d))}.`.replace('Whole take away part is the other part', 'Take the part from the whole'), Object.assign(X(JJ.length), { quiet: 0 })); hint = 'Drag from the end of one jump to make the next.';
+    } else if (T.kind === 'told') {
+      const col = x => x === '#Y' ? C_Y : x === '#A' ? C_A : x, tk = s => esc(s).replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => c === 'y' ? Yy(t) : c === 'a' ? Aa(t) : c === 'b' ? `<b>${t}</b>` : SP(c, t)), VV = o => { const J = (o.J || []).map(j => ({ a: j.a, b: j.b, t: j.t, c: C_P[j.c || 0], ans: j.ans })); return { J, n: o.n == null ? J.length : o.n, at: o.n === 0 && J.length ? J[0].a : null, hi: Object.fromEntries(Object.entries(o.hi || {}).map(([k, c]) => [k, col(c)])), lb: o.lb }; };
+      T.st.forEach(o => add(tk(o.s), VV(o))); fin(tk(T.end.s), tk(T.end.why), tk(T.end.echo), VV(T.end), T.q ? { w: T.q } : {}); hint = 'Drag to make each jump.';
+    } else if (T.kind === 'next') {
+      const on = T.w === 'after' ? 'on' : 'back'; J0[0].c = C_P[0]; J0[0].t = (on === 'on' ? '+' : '−') + (T.k || 1);
+      add(`Start at ${Yy(F(T.n))}.`, V(0)); add(`${T.w === 'after' ? 'After' : 'Before'} means jump ${on} ${T.k || 1}.`, V(1)); fin(`We land on ${Aa(F(T.v))}. ${Aa(F(T.v))} comes ${T.w} ${F(T.n)}.`, `Each number is ${T.k || 1} ${on === 'on' ? 'more' : 'less'}.`, `${Bb(F(T.v))} comes ${T.w} ${F(T.n)}.`, V(1, { hi: { [T.n]: C_Y, [T.v]: C_A }, w: [T.v] })); hint = `Drag from ${F(T.n)} to jump ${on} ${T.k || 1}.`;
+    } else if (T.kind === 'cmpsum') {
+      const { p, q, rp, rq, sa } = T, up = p.o === '+', on = up ? 'on' : 'back', fn = x => x.toLocaleString('en-US'), J = J0.map((j, i) => Object.assign(j, { c: C_P[i], t: (up ? '+' : '−') + fn(i ? q.b : p.b) })), far = rp > rq ? p : q, y = sa ? { [p.a]: C_Y } : { [p.a]: C_P[0], [q.a]: C_P[1] };
+      if (T.e) { const b1 = T.s0 === p ? q : p; J.forEach(j => { j.c = C_P[0]; j.t = `${p.o === '+' ? '+' : '−'}${fn(T.e)}`; }); y[p.a] = undefined; delete y[p.a]; y[T.l0] = C_Y;
+        add(`Both start at ${fn(p.a)}. Both jump ${on} ${fn(T.s0.b)}. Stop at ${Yy(fn(T.l0))}.`, { J, n: 0, hi: y }); add(`${fn(b1.b)} is ${SP('o', fn(T.e))} more than ${fn(T.s0.b)}. Jump ${on} ${SP('o', fn(T.e))} more, to ${fn(T.l1)}.`, { J, n: 1, hi: y });
+      } else {
+      add(sa ? `Both start at ${Yy(fn(p.a))}.` : `One starts at ${SP('o', fn(p.a))}. One starts at ${SP('g', fn(q.a))}.`, { J, n: 0, hi: y });
+      add(sa ? `Jump ${on} ${SP('o', fn(p.b))} for ${esc(p.t)}.` : `Both jump ${on} ${fn(p.b)}. First jump from ${SP('o', fn(p.a))}.`, { J, n: 1, hi: y }); add(sa ? `Jump ${on} ${SP('g', fn(q.b))} for ${esc(q.t)}.` : `Then jump from ${SP('g', fn(q.a))}.`, { J, n: 2, hi: y }); }
+      fin(`${esc(far.t)} is farther right. ${T.win ? `${Aa(T.win)} is ${near(T.win === p.t ? rp : rq, Math.max(rp, rq)) ? 'greater' : 'less'}.` : `So ${esc(p.t)} ${Aa(T.sy)} ${esc(q.t)}.`}${T.tf && T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}`, sa ? (up ? 'The same start and a longer jump makes more.' : 'Take away more and less is left.') : `The same jump from a greater start ${up ? 'makes' : 'leaves'} more.`, sa ? `Same start. ${up ? 'The bigger jump is greater.' : 'The bigger jump back is less.'}` : 'Same jump. The greater start is greater.', { J, hi: Object.assign({}, y, { [Math.max(rp, rq)]: C_A }) }); hint = `Drag each jump. Which lands farther right?`;
+    } else if (T.kind === 'match') {
+      const pr = T.pr, tn = x => x.tx || F(x.v), st = T.st, fl = v => rnd(Math.floor((v - S0.a) / st + 1e-9) * st + S0.a), mc = {}; add(`Find each arrow on the line. Each space is ${SP('g', S0.a === 0 && near(st, 1) && pr[0].tx ? 'QR 1' : F(st))}.`, { J: [], hi: { [S0.a]: C_Y, [S0.z]: C_Y } });
+      pr.forEach((x, i) => { mc[i] = C_P[i % 3]; const on = near(fl(x.v), x.v), f = v => x.tx ? 'QR ' + F(v) : F(v), s1 = on ? `${SP(PC[i % 3], tn(x))} is on the ${f(x.v)} mark.` : `${SP(PC[i % 3], tn(x))} is between ${f(fl(x.v))} and ${f(rnd(fl(x.v) + st))}.`; if (i < 3 && !(i === pr.length - 1)) add(s1 + ` It is ${x.n}.`, { J: [], hi: { [S0.a]: C_Y, [S0.z]: C_Y }, mc: Object.assign({}, mc) }); });
+      const all = {}; pr.forEach((x, i) => { all[i] = C_A; }); const z = pr[pr.length - 1]; fin(pr.map(x => `${tn(x)} is at ${Aa(x.n)}`).join('. ') + '.', 'Numbers get greater as we go right.', `${tn(z)} is at ${Bb(z.n)}.`, { J: [], hi: { [S0.a]: C_Y, [S0.z]: C_Y }, mc: all }); hint = 'Find the two marks. Then find the arrow.';
     } else return null;
     const ess = []; rows.forEach(r => { Object.keys(r.V.hi || {}).concat(r.V.w || []).forEach(v => { if (!has(ess, +v)) ess.push(+v); }); });
-    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last) }); });
+    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last), try: last ? (T.any ? false : null) : tryJump(r, was, S0, F) }); });
     return { eq: eq && (done => st(eq(done))), steps: out, hint, kind: T.kind };
   }
+  /* Try it: a step that adds a jump is the student's own jump. The dot stands where the jumps so far end; drag it (or tap a
+     number) to land. Only on a line with marks to land on; an open line asks where the jump lands (the box after "to"). */
+  function tryJump(r, was, S0, F) {
+    const V = r.V; if (!was || !V.J || !was.J) return null;
+    const n1 = V.n == null ? V.J.length : V.n, n0 = was.n == null ? was.J.length : was.n; if (n1 <= n0) return null;
+    const J = V.J.slice(n0, n1), a = J[0].a, b = J[n1 - n0 - 1].b, d = rnd(Math.abs(b - a)), way = b > a ? 1 : -1; if (!d || J.some((j, i) => i && !near(j.a, J[i - 1].b)) || J.some(j => j.t === '?')) return null;
+    const land = / to (−?\d[\d,]*(?:\.\d+)?)(?=[.,])/, nums = (r.say.replace(/<[^>]+>/g, '').replace(land, '').match(/\d[\d,]*(?:\.\d+)?/g) || []).map(pn), told = nums.some(v => near(v, d));
+    const tick = v => near((v - S0.a) / stepOf(S0), Math.round((v - S0.a) / stepOf(S0))) && v >= S0.a - 1e-9 && v <= S0.z + 1e-9;
+    if (S0.open || !tick(a) || !tick(b) || (S0.z - S0.a) / stepOf(S0) > 40 || !told) return told && land.test(r.say) ? { ask: st(r.say.replace(land, ' to [[$1]]')) } : null;
+    return { move: true, ask: st(r.say.replace(land, '')) + ' Drag the dot.',
+      start: S => { S.jumps = S.jumps.slice(0, n0); S.shown = n0; S.hide = {}; S.marks = S.marks.filter(m => !m.q); S.marker = a; S.dot = { a, n: n0 }; },
+      check: S => { const x = S.marker, m = rnd(Math.abs(x - a)); if (near(x, b)) return true; if (near(x, a)) return 'Drag the dot along the line.'; return (x > a ? 1 : -1) !== way ? 'Go the other way.' : `Your jump is ${F(m)}.`; } };
+  }
+  // the student's jump (Try it): always one jump from where the dot started
+  function dotTo(ctx, t) { const s = ctx.s, D = s.dot; s.jumps = s.jumps.slice(0, D.n); s.shown = D.n; s.marker = D.a; if (near(t, D.a)) return; addJump(s, D.a, t); s.jumps[D.n].t = diffTxt(s, t - D.a); s.col['j' + D.n] = C_P[0]; }
   // fractions in the words: stacked, as in the picture
   const st = h => h.replace(/(\d+)\/(\d+)/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
   const UN = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths', 14: 'fourteenths', 15: 'fifteenths', 16: 'sixteenths', 20: 'twentieths', 100: 'hundredths' };
@@ -700,7 +971,10 @@
     key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
     demo,
     // the problem's own numbers, the answer hidden (22 Dec): think() makes the line for the problem on screen
-    fromProb(c, P) { if (c._p) return c; try { const t = think(c, P); return t && answers(t) ? plain(t) : null; } catch (e) { return null; } },
+    fromProb(c, P) { if (c._p) return c; let t = null, m = null; try { t = think(c, P); if (!(t && answers(t))) t = null; } catch (e) { t = null; } try { m = more(c, P) || null; } catch (e) { m = null; }
+      // the problem's own picture knows its arrows and its gaps better than the lesson's answer line ("300 and 700 (each interval is 100)")
+      if (t && m) { const a = t._p.kind, b = m._p.kind; if (a === 'read' && t._p.dn < 0 || !(a === 'read' && /^(read|count|next|match|half)$/.test(b) || a === 'count' && m._p.tf || /^(far|land|part)$/.test(a) && b === 'cmpsum')) m = null; }
+      return m || (t ? plain(t) : null); },
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
@@ -733,7 +1007,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {} };
+        marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },
@@ -755,7 +1029,9 @@
     // on show and the readings shown; drawn by draw()
     shows: ctx => (ctx._shows || []).concat(ctx.s.D ? [] : ['Count by ' + fmtV(ctx.s, ctx.s.step)]),   // the line counts by its step (30, 40, 50: by 10)
     hideAnswer(cfg, A) {      // an answer that is a number on the line: a "?" there until Show answer
-      const h = nums(cfg.hide); A.vals.forEach(v => { if (A.hit(v) && !h.some(x => Math.abs(x - v) < 1e-9)) h.push(v); });
+      const h = nums(cfg.hide), Q = Number(cfg.from) < 0 ? problem() : null, has1 = (l, v) => l.some(x => Math.abs(x - v) < 1e-9);
+      // below zero the answer keeps its sign: "A = −3" hides −3, never 3; a line for one coordinate ("x: across 4") only hides its own number
+      A.vals.forEach(v => { if (A.hit(v) && Q && has1(Q.A, -v) && !has1(Q.A, v) && !(/^\s*[xy]\s*:/.test(cfg.label || '') && !has1(nums(cfg.marks), -v))) v = -v; else if (!A.hit(v)) return; if (!h.some(x => Math.abs(x - v) < 1e-9)) h.push(v); });
       if (h.length) cfg.hide = h; return cfg;
     },
     controls(ctx) {
@@ -812,7 +1088,7 @@
         const wn = clamp(G.H * rm.w / rm.h, Math.min(G1.W, Math.max(420, rm.w * ref / (2 * T0))), G1.W);
         if (Math.abs(wn - G.W) < 4) break;
         // never so narrow that the line writes fewer of its numbers
-        const nOn = X => X.pts.filter(p => X.thin(p)).length, n1 = nOn(G1); let Gn = geom(s, wn);
+        const nOn = X => s.un ? 0 : X.pts.filter(p => X.thin(p)).length, /* 1 kg 300 g: long names, only the ones the steps use are written */ n1 = nOn(G1); let Gn = geom(s, wn);
         if (nOn(Gn) < n1) { let lo = wn, hi = G.W; for (let b = 0; b < 6; b++) { const m = (lo + hi) / 2; if (nOn(geom(s, m)) < n1) lo = m; else hi = m; } Gn = geom(s, hi); if (hi >= G.W - 4) break; }
         G = Gn;
       }
@@ -834,7 +1110,7 @@
       if (s.marker != null) ends.add(key(s.marker));
       // the problem's start (the first jump's start) and the ends of the jumps on show are always written (Load shows what the
       // problem gives, TOOLS_PLAN decision 4), unless the line shows no numbers
-      const base = p => !p.on ? false : s.quiet ? s.col['v' + p.key] != null : s.lmode !== 'none' && (p.key === firstA || ends.has(p.key)) ? true : s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
+      const base = p => !p.on ? false : s.names && markKeys.has(p.key) ? true : s.quiet ? s.col['v' + p.key] != null : s.lmode !== 'none' && (p.key === firstA || ends.has(p.key)) ? true : s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
         : s.lmode === 'set' ? (s.setVals || []).some(x => Math.abs(x - p.v) < 1e-6)
         : G.open ? (!s.jumps.length || p.key === firstA || ends.has(p.key) || markKeys.has(p.key)) : G.thin(p);
       const hw = G.open ? 60 : Math.max(28, G.u);
@@ -893,7 +1169,8 @@
         g += '</g>';
       });
       if (ctx.preview) { const xa = X(ctx.preview.a), xb = ctx.preview.x, hh = clamp(Math.abs(xb - xa) * 0.5, 36, 130); g += `<path class="nl-arc ghost" d="M${xa} ${G.lineY - 4} Q${(xa + xb) / 2} ${G.lineY - 4 - 2 * hh} ${xb} ${G.lineY - 4}" pointer-events="none"/>`; }
-      if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
+      if (s.dot && ctx.tr && ctx.tr.move) { const x = ctx.preview ? ctx.preview.x : X(s.marker); g += `<g class="nl-dot" pointer-events="none"><circle cx="${x}" cy="${G.lineY}" r="27" class="halo"/><circle cx="${x}" cy="${G.lineY}" r="15"/></g>`; }
+      else if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
       def.read(ctx).forEach(it => { if (s.all || s.rev[it.k]) SH.push(it.val); });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Number line from ${esc(fmtV(s, s.a))} to ${esc(fmtV(s, s.z))}">${g}</svg>`;
       ctx.minFs = ref; size(ctx, W, G.H);
@@ -933,6 +1210,7 @@
     // a tap acts at once (no pop-up)
     tap(ctx, el) {
       TK.closePops(); if (!el.closest) return;
+      if (ctx.s.dot) { const e = el.closest('[data-tick]'), t = e && this.vOf(ctx, e.dataset.tick); if (t != null) ctx.act(() => dotTo(ctx, t)); return; }
       const s = ctx.s, jp = el.closest('[data-jump]'), mk = el.closest('.nl-mk'), tk = el.closest('[data-tick]');
       const jumpTo = t => { const L = land(s); if (!s.jumps.length && s.marker == null) return ctx.act(() => { s.marker = t; ctx.toast(`Start at ${fmtV(s, t)}`); });
         if (Math.abs(L - t) < 1e-9) return ctx.toast('You are already there'); ctx.act(() => { addJump(s, L, t); hopNext(ctx, s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(s, t - L)}`); }); };
@@ -946,10 +1224,11 @@
       v.box.addEventListener('pointerdown', e => {
         if (e.button || !ctx.svg()) return;
         const s = ctx.s, qb = e.target.closest('[data-q]'), nj = e.target.closest('[data-nj]'), tk = e.target.closest('[data-tick]'), mk = e.target.closest('.nl-mk');
-        if (qb && !ctx.shown(qb.dataset.q)) { TK.closePops(); e.preventDefault(); return ctx.act(() => { s.rev[qb.dataset.q] = true; }); }
-        if (nj && !tk) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; hopNext(ctx, s.shown); s.shown++; }); }
+        if (qb && !s.dot && !ctx.shown(qb.dataset.q)) { TK.closePops(); e.preventDefault(); return ctx.act(() => { s.rev[qb.dataset.q] = true; }); }
+        if (nj && !tk && !s.dot) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; hopNext(ctx, s.shown); s.shown++; }); }
         const p = svgPt(ctx.svg(), e), near = this.nearest(ctx, p[0], Math.max(30, ctx.G.u / 2 + 4));
         const startV = mk ? s.marks[+mk.dataset.mark].v : tk ? +tk.dataset.v : null;
+        if (s.dot) { g = { x: e.clientX, y: e.clientY, a: Math.abs(p[1] - ctx.G.lineY) < 110 ? s.dot.a : null, el: e.target, moved: false }; if (g.a != null && s.shown > s.dot.n) dotTo(ctx, s.dot.a); return v.box.setPointerCapture(e.pointerId); }
         g = { x: e.clientX, y: e.clientY, a: startV != null ? startV : (near && Math.abs(p[1] - ctx.G.lineY) < 90 ? near.v : null), el: e.target, moved: false };
         v.box.setPointerCapture(e.pointerId);
       });
@@ -963,6 +1242,7 @@
         if (!g) return; const G0 = g; g = null; ctx.preview = null; ctx.hiT = null;
         if (G0.moved && e.type === 'pointerup') {
           const nb = this.nearest(ctx, svgPt(ctx.svg(), e)[0]);
+          if (ctx.s.dot) { if (nb) ctx.act(() => dotTo(ctx, nb.v)); else ctx.draw(); return; }
           if (nb && Math.abs(nb.v - G0.a) > 1e-9) return ctx.act(() => { addJump(ctx.s, G0.a, nb.v); hopNext(ctx, ctx.s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(ctx.s, nb.v - G0.a)}`); });
           return ctx.draw();
         }

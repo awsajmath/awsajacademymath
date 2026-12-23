@@ -224,8 +224,8 @@
     ctx.svg = () => v.box.querySelector('svg');
     ctx.toast = m => toast(root, m);
     ctx.save = () => { ctx.hist.push(snap(ctx.s)); if (ctx.hist.length > 30) ctx.hist.shift(); };
-    ctx.act = fn => { leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
-    ctx.undo = () => { if (ctx.stp) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
+    ctx.act = fn => { if (ctx.tr && !ctx.tr.move) return false; if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; } leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
+    ctx.undo = () => { if (ctx.stp && !ctx.tr) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
     ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
@@ -264,7 +264,7 @@
     v.vals.addEventListener('click', e => headClick(ctx, e));
     v.vals.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
     v.bar.addEventListener('click', e => barClick(ctx, e));
-    v.mrow.addEventListener('click', e => demoClick(ctx, e)); v.dm.addEventListener('click', e => demoClick(ctx, e));
+    v.mrow.addEventListener('click', e => demoClick(ctx, e)); v.dm.addEventListener('click', e => demoClick(ctx, e)); v.dm.tabIndex = -1; root.addEventListener('keydown', e => tryType(ctx, e));
     v.gear.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (!b) return; if (b.dataset.cc) return headClick(ctx, e); barClick(ctx, e); });
     v.gear.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
     v.gear.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); gear(ctx, false); } });
@@ -347,9 +347,9 @@
     // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
-    ctx.root.classList.toggle('slim', rw > 0 && rw < 760); ctx.root.classList.toggle('tight', rw > 0 && rw < 400);
+    ctx.root.classList.toggle('slim', rw > 0 && rw < 760); ctx.root.classList.toggle('wy-thin', rw > 0 && rw < 480);
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && ctx.mode === 'show' && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
+    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
     eqFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
@@ -549,7 +549,7 @@
       BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
     // the words of the step on show, big, under the picture
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
-    v.say.hidden = !say || ctx.mode === 'show';
+    v.say.hidden = !say || ctx.mode === 'show' || !!ctx.tr;
     const sayH = st && st.i > 0 && st.list[st.i - 1].html ? say : fracText(say);     // html: the tool's own trusted markup (FJ)
     v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${sayH}</span>` : '';
     sayPlace(ctx);
@@ -600,6 +600,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      (ctx.dplan && !ownTry(ctx.def) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
@@ -614,6 +615,7 @@
     const { s, def } = ctx;
     if (t === 'gear') return gear(ctx);
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
+    if (t === 'free') { ctx.free = !ctx.free; gear(ctx, false); return setMode(ctx, 'try'); }
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
     if (t === 'demo') return setMode(ctx, 'show');
@@ -848,7 +850,7 @@
   }
   // leave the steps: keep what shows now (keep) or go back to the state under the steps
   function leaveSteps(ctx, back) {
-    const st = ctx.stp; if (!st) return;
+    const st = ctx.stp; if (!st || ctx.tr) return;        // (Try it's steps stay while the student works on the picture)
     stopLoop(ctx); ctx.stp = null; ctx.stepI = null;
     if (back) { restore(ctx, JSON.parse(st.base)); }
     else if (ctx.s.all) { ctx.s.all = false; ctx.s.rev = Object.assign({}, ctx.s.revBefore || ctx.s.rev); delete ctx.s.revBefore; }
@@ -900,14 +902,14 @@
     return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: probWork(el), gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
-    stopAnim(ctx);
+    stopAnim(ctx); if (ctx.tr) { ctx.tr = null; ctx.stp = null; }
     let p = null;
     if (ctx.def.demo && ctx.loaded) { try { p = ctx.def.demo(ctx, probInfo()); } catch (e) { p = null; } }
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
     if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
     ctx.mode = keep && ctx.mode === 'try' ? 'try' : LS.get(K_PREF + 'mode', 'show') === 'try' ? 'try' : 'show';
-    if (ctx.mode === 'show') startDemo(ctx, 1, true);
+    if (ctx.mode === 'show') startDemo(ctx, 1, true); else if (guided(ctx)) startTry(ctx, 0, true);
   }
   function startDemo(ctx, i, quiet) {
     const p = ctx.dplan; if (!p) return;
@@ -956,14 +958,16 @@
     LS.set(K_PREF + 'mode', m);
     stopAnim(ctx);
     if (ctx.stp) stopLoop(ctx);
+    if (ctx.tr) { const st = ctx.stp; ctx.tr = null; ctx.stp = null; restore(ctx, JSON.parse(st.base)); }
     if (m === 'show') { ctx.mode = 'show'; ctx.stp = null; ctx.allOn = false; restore(ctx, JSON.parse(ctx.start)); startDemo(ctx, 1); return; }
+    if (guided(ctx)) { ctx.stp = null; restore(ctx, JSON.parse(ctx.start)); return startTry(ctx, 0); }
     ctx.mode = 'try'; leaveSteps(ctx, true); ctx.s.all = false; ctx.draw();
   }
   function paintDemo(ctx) {
     const { v } = ctx, p = ctx.dplan;
     // Show me needs its steps: a move on the picture leaves them (ctx.act), which is Try it
     if (ctx.mode === 'show' && !(ctx.stp && ctx.stp.demo)) ctx.mode = 'try';
-    const show = !!p && ctx.mode === 'show', st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
+    const show = !!p && (ctx.mode === 'show' || !!ctx.tr), st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
     ctx.root.classList.toggle('wy-hasdm', !!p);
     const sw = swapHTML(swapOf(ctx));
@@ -973,13 +977,21 @@
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
     v.mrow.innerHTML = `<div class="wy-eqn">${eq || ''}</div>` +
-      `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show}">${icon('play')}<span>Show me</span></button>` +
-      `<button type="button" data-mode="try" aria-pressed="${!show}"><span>Try it</span></button></div>` + sw +
+      `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
+      `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
         `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
       // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
       (!show && p.hint ? `<div class="wy-hint">${icon('hand') || ''}<span>${p.hint}</span></div>` : '');
     if (!show) { v.dm.innerHTML = ''; return; }
+    ctx.root.classList.toggle('wy-tr', !!ctx.tr);
+    if (ctx.tr) {
+      v.dm.innerHTML = tryHTML(ctx);
+      // the last step's number shows in the sum's answer box as it is written
+      const t = ctx.tr, b = v.mrow.querySelectorAll('.eq-box'); if (!t.done && t.k === n - 1 && b.length === 1 && t.slots.length === 1 && t.slots[0].v && !t.slots[0].own) { b[0].textContent = t.slots[0].v; b[0].classList.add('wr'); }
+      fit(ctx);      // the card grew or shrank: the picture keeps to the room that is left
+      return;
+    }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
         `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
@@ -1000,8 +1012,10 @@
     const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
     e.style.removeProperty('--eqs'); const r = ctx.root.classList;
     if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
-    e.style.justifyContent = 'flex-start'; const w = e.scrollWidth, c = e.clientWidth; e.style.justifyContent = '';
-    if (w > c) e.style.setProperty('--eqs', Math.max(0.55, c / w * 0.94).toFixed(3));
+    e.style.justifyContent = 'flex-start';
+    // the boxes' own edges do not get smaller, so it may take a second and third try
+    for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > 0.55; i++) { z = Math.max(0.55, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); }
+    e.style.justifyContent = '';
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
      own tool?"): def.swap(ctx) -> { k, label, title, ic, cfg } or null. One small button in the switch row; it opens that
@@ -1023,6 +1037,7 @@
     if (b.dataset.swap) return doSwap(ctx);
     if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
     const t = b.dataset.dm, st = ctx.stp; if (!t) return;
+    if (tryClick(ctx, t, b)) return;
     if (t === 'fb') return feedback(ctx, b);
     if (t === 'gear') return gear(ctx);
     if (!st) return;
@@ -1035,6 +1050,117 @@
     if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
     if (t === 'go') { ctx.allOn = false; return goDemo(ctx, +b.dataset.i); }
     if (t === 'opt' && ctx.dplan.opt) { const p = ctx.dplan; p.opt.set(!p.opt.on); const k = st.i; ctx.stp = null; replan(ctx); if (ctx.stp) goDemo(ctx, Math.min(k, ctx.stp.list.length)); else ctx.draw(); }
+  }
+  /* ---------------- Try it, one step at a time (Tim, 23 Dec: "A: one step at a time"; mockup tools-fit-22dec/24-try-it-mockup-1.png).
+     The student works through the same steps as Show me. Each step is one short task with Check after it: "Not yet" and a
+     hint (never the answer), then "Right!" and the step's own picture. The numbers go in on the keypad in the card.
+     Every tool with a Show me plan has this with no code of its own: the step's words, with the number it works out left as a
+     box (taskOf). A step may bring its own task instead:
+       step.try = { ask, move, start(S, ctx), check(S, ctx), hint } or a function (ctx) that gives one, or false (just read it)
+         ask    html; [[30]] is a box the student fills (30 = the right number), [[True|False:False]] is a choice
+         move   true: the student works on the picture (the tool's own touch: mode 'try'); start(S, ctx) sets the picture up
+                for it (S = the state after the steps before), check(S, ctx) gives true, or a short hint (html) when it is not right yet
+         hint   the words after "Not yet." for a wrong number (else: too big / too small)
+     def.ownTry = true: the tool has its own Try it with its own checks. More > "Use the tool freely" is the open tool. */
+  const NUMT = /−?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?::\d\d)?/g;
+  const nval = t => { t = String(t).replace(/[−–]/g, '-').replace(/,/g, '').trim(); return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? parseFloat(t) : t; };
+  // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
+  const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
+  const ownTry = def => !!def.ownTry || OWN_TRY.includes(def.key);
+  const guided = ctx => !!(ctx.dplan && !ownTry(ctx.def) && !ctx.free && !LS.get(K_PREF + 'free', 0));
+  const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
+    [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
+  // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
+  function taskOf(ctx, k) {
+    const p = ctx.dplan, st = p.steps[k], last = k === p.steps.length - 1, slots = [];
+    let t = st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
+    const box = (a, o) => { const same = !(o && o.own) && slots.findIndex(s => s.a === a && !s.own); const i = same !== false && same >= 0 ? same : slots.push(Object.assign({ a, v: '' }, o)) - 1; return `<span data-slot="${i}"></span>`; };
+    if (t && (t.ask || t.move)) {
+      const html = String(t.ask || '').replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
+      return { k, html, slots, move: !!t.move, start: t.start, check: t.check, hint: t.hint };
+    }
+    const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme').forEach(x => x.remove());
+    if (t === false) return { k, html: st.say, slots };
+    // what the class knows already: the problem's numbers and the steps before
+    const plain = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.dm-whyl, .dm-echo').forEach(x => x.remove()); return d.textContent; };
+    const seen = new Set((String(probInfo().text || '') + ' ' + p.steps.slice(0, k).map(x => plain(x.say)).join(' ')).replace(/[–-](?=\d)/g, '−').match(NUMT) || []);
+    const walk = (n, f) => { [...n.childNodes].forEach(c => c.nodeType === 3 ? f(c) : walk(c, f)); };
+    const fill = (node, one) => walk(node, tx => { const h = esc(tx.textContent).replace(NUMT, m => one(m, !!(tx.parentNode.closest && tx.parentNode.closest('.fr')))); if (/data-slot/.test(h)) { const s = document.createElement('span'); s.innerHTML = h; tx.replaceWith(...s.childNodes); } });
+    const A = [...el.querySelectorAll('.dm-a, .eq-a')];
+    if (A.length) {
+      A.forEach(a => {
+        const w = a.textContent.trim();
+        if (/\d/.test(w)) return fill(a, (m, fr) => slots.length < 6 || slots.some(s => s.a === m && !s.own) ? box(m, fr ? { own: 1 } : null) : m);
+        const c = CHOICE.find(x => x[0].test(w)); if (slots.length >= 6) return;
+        a.innerHTML = c ? box(c[1].find(o => o.toLowerCase() === w.toLowerCase()), { opts: c[1], own: 1 }) : box(w, { say: 1, own: 1 });
+      });
+      // the same answer said once more in plain words is a box too, unless the class was given that number
+      const L = slots.filter(s => !s.opts && !s.say && !s.own && !seen.has(s.a)).map(s => s.a); if (L.length) fill(el, m => L.includes(m) ? box(m) : m);
+    } else {
+      // a middle step: a sum's result ("40 ÷ 10 = 4"), else a new number in one of the parts' colors
+      const C = [...el.querySelectorAll('.dm-o, .dm-g, .dm-p, .dm-fb')], tx = el.textContent, r = tx.match(new RegExp('=\\s*(' + NUMT.source + ')(?!.*=)')), want = [];
+      if (r && !(tx.match(new RegExp('=\\s*' + NUMT.source + '\\s*[+−×÷]')))) want.push(r[1]);
+      else C.forEach(c => (c.textContent.match(NUMT) || []).forEach(m => { if (!seen.has(m) && !want.includes(m) && want.length < 2) want.push(m); }));
+      if (want.length) { const C2 = r && want[0] === r[1] ? null : C; if (C2) C2.forEach(c => fill(c, m => want.includes(m) ? box(m) : m)); else { const all = []; walk(el, x => all.push(x)); let eq = false; all.forEach(x => { const i = x.textContent.lastIndexOf('='); const s = document.createElement('span'); const cut = i >= 0 ? i + 1 : eq ? 0 : -1; if (i >= 0) eq = true; if (cut < 0) return; let n = 0; s.innerHTML = esc(x.textContent.slice(0, cut)) + esc(x.textContent.slice(cut)).replace(NUMT, m => m === want[0] && !n++ ? box(m) : m); x.replaceWith(...s.childNodes); }); } }
+    }
+    return { k, html: slots.length ? el.innerHTML : st.say, slots };
+  }
+  // step k + 1 as a task (k steps are done). A step with nothing to work out just shows, with Next
+  function startTry(ctx, k, quiet) {
+    const p = ctx.dplan; if (!p) return; stopLoop(ctx); stopAnim(ctx); k = clamp(k, 0, p.steps.length - 1);
+    ctx.tr = null; ctx.allOn = false; ctx.mode = 'show';
+    if (!ctx.stp || !ctx.stp.demo) { ctx.stp = { base: ctx.start || snap(ctx.s), list: p.steps, i: 0, play: false, looped: false, t: 0, demo: true }; }
+    const t = taskOf(ctx, k), ask = t.slots.length || t.move, was = ctx.stp.i;
+    if (!ask) { t.read = true; ctx.tr = t; if (quiet || was !== k) { goStepQuiet(ctx, k); if (quiet) { goStepQuiet(ctx, k + 1); return; } } return goDemo(ctx, k + 1); }
+    if (was !== k || t.move || quiet || !k) goStepQuiet(ctx, k);
+    ctx.tr = t; t.at = 0; t.tries = 0; ctx.hist.length = 0;
+    if (t.move) { ctx.mode = 'try'; if (t.start) { try { t.start(ctx.s, ctx); } catch (e) { /* the picture as it is */ } } }
+    if (!quiet) ctx.draw();
+  }
+  function tryDone(ctx, shown) { const t = ctx.tr; t.ok = !shown; t.done = true; t.msg = ''; ctx.mode = 'show'; ctx.stp.i = t.k; goStepQuiet(ctx, t.k); goDemo(ctx, t.k + 1); }
+  function tryCheck(ctx) {
+    const t = ctx.tr; if (!t || t.done) return;
+    const no = (m, i) => { t.msg = m; t.bad = true; if (i != null) t.at = i; paintDemo(ctx); };
+    const e = t.slots.findIndex(s => !s.say && s.v === ''); if (e >= 0) { t.bad = false; t.msg = t.slots[e].opts ? 'Pick one.' : t.slots.length > 1 ? 'Fill every box.' : 'Write a number in the box.'; t.at = e; return paintDemo(ctx); }
+    if (t.move) { let r = true; if (t.check) { try { r = t.check(ctx.s, ctx); } catch (x) { r = true; } } if (r !== true) { t.tries++; return no(r || t.hint || 'Look at the picture.'); } }
+    t.slots.forEach(s => { s.bad = !s.say && nval(s.v) !== nval(s.a); });
+    const b = t.slots.findIndex(s => s.bad);
+    if (b >= 0) { t.tries++; const s = t.slots[b], x = nval(s.v), y = nval(s.a); return no(t.hint || (s.opts ? 'Look at the picture again.' : typeof x === 'number' && typeof y === 'number' && !s.own ? `${esc(s.v)} is too ${x > y ? 'big' : 'small'}. ${t.tries > 1 ? 'Count again on the picture.' : 'Look at the picture.'}` : 'Look at the orange box.'), b); }
+    tryDone(ctx, !t.move && t.slots.length && t.slots.every(s => s.say));
+  }
+  function tryKey(ctx, v) {
+    const t = ctx.tr; if (!t || t.done || !t.slots.length) return; const s = t.slots[t.at] || t.slots[0]; if (s.opts || s.say) return;
+    if (s.bad || (s.again && v !== 'del')) { s.v = ''; s.bad = false; } s.again = false;      // a wrong number, or a box tapped again: the next key starts it over
+    if (v === 'del') s.v = s.v.slice(0, -1); else if (v === '−') s.v = s.v[0] === '−' ? s.v.slice(1) : '−' + s.v; else if ((v === '.' || v === ':') && s.v.includes(v)) return; else if (s.v.length < 9) s.v += v;
+    t.msg = ''; t.bad = false; paintDemo(ctx);
+  }
+  function tryHTML(ctx) {
+    const t = ctx.tr, st = ctx.stp, n = st.list.length, last = t.k === n - 1, ask = !t.read && !t.done;
+    let words = t.done || t.read ? st.list[t.k].say : t.html;
+    if (ask) words = words.replace(/<span data-slot="(\d+)"><\/span>/g, (m, i) => { const s = t.slots[i]; return `<button type="button" class="tr-s${+i === t.at ? ' on' : ''}${s.bad ? ' bad' : ''}" data-dm="tslot" data-i="${i}" aria-label="Box${s.v ? ': ' + esc(s.v) : ''}">${s.v ? esc(/^\d{4,}$/.test(s.v) ? (+s.v).toLocaleString('en-US') : s.v) : s.say ? '?' : '&nbsp;'}</button>`; });
+    const cur = ask && (t.slots[t.at] || t.slots[0]), A = t.slots.map(s => s.a).join(' ');
+    const key = (v, h, l) => `<button type="button" data-dm="tkey" data-v="${v}" aria-label="${l || v}">${h || v}</button>`;
+    const pad = !cur || cur.say ? '' : cur.opts ? `<div class="tr-pad tr-pick" role="group" aria-label="Pick one">${cur.opts.map(o => `<button type="button" data-dm="topt" data-v="${esc(o)}" aria-pressed="${cur.v === o}">${esc(o)}</button>`).join('')}</div>`
+      : `<div class="tr-pad" role="group" aria-label="Number keys">${'1234567890'.split('').map(d => key(d)).join('')}${/\./.test(A) ? key('.', '.', 'point') : ''}${/:/.test(A) ? key(':', ':', 'colon') : ''}${/−/.test(A) ? key('−', '−', 'below zero') : ''}${key('del', '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7z"/><path d="m12 9.5 5 5m0-5-5 5"/></svg>', 'Delete')}</div>`;
+    const head = t.done && t.ok ? '<b class="tr-ok">Right!</b> ' : ask && !t.msg && t.slots.length && t.slots.every(s => s.say) ? '<span class="tr-msg">Say your answer. Then Check.</span>' : t.msg ? (t.bad ? `<span class="tr-msg"><b>Not yet.</b> ${t.msg}</span>` : `<span class="tr-msg">${t.msg}</span>`) : '';
+    return `<div class="dm-card tr-card${ask && t.bad ? ' bad' : ''}${t.done || (t.read && last) ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${t.done && t.ok ? icon('check') : t.k + 1}</span><span class="dm-t"><span class="tr-of">Step ${t.k + 1} of ${n}</span>${head}${words}</span></div>` + pad +
+      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="tback" aria-label="Back a step"${t.k < 1 ? ' disabled' : ''}>${icon('back')}</button>` +
+      (ask ? `<button type="button" class="dm-next tr-check" data-dm="tcheck">${icon('check')}<span>Check</span></button>` : last ? `<button type="button" class="dm-next" data-dm="tagain">${icon('reset')}<span>Again</span></button>` : `<button type="button" class="dm-next" data-dm="tnext">${icon('fwd')}<span>Next step</span></button>`) + '</div>' +
+      (ask && t.tries > 1 ? `<button type="button" class="dm-play tr-show" data-dm="tshow">${icon('play')}<span>Show this step</span></button>` : '');
+  }
+  function tryClick(ctx, t, b) {
+    const r = ctx.tr; if (!r) return false;
+    if (t === 'tcheck') tryCheck(ctx); else if (t === 'tkey') tryKey(ctx, b.dataset.v); else if (t === 'tshow') tryDone(ctx, true);
+    else if (t === 'tslot') { r.at = +b.dataset.i; const s = r.slots[r.at]; s.again = true; if (s.say) tryDone(ctx, true); else paintDemo(ctx); }
+    else if (t === 'topt') { const s = r.slots[r.at]; s.v = b.dataset.v; s.bad = false; r.msg = ''; r.bad = false; const e = r.slots.findIndex(x => x.v === '' && !x.say); if (e >= 0) r.at = e; paintDemo(ctx); }
+    else if (t === 'tnext') startTry(ctx, r.k + 1); else if (t === 'tback') startTry(ctx, r.k - 1); else if (t === 'tagain') startTry(ctx, 0); else return false;
+    try { ctx.v.dm.focus({ preventScroll: true }); } catch (e) { /* */ } return true;
+  }
+  function tryType(ctx, e) {
+    const t = ctx.tr; if (!t || e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key;
+    if (t.done || t.read) return;
+    if (/^[0-9.:]$/.test(k)) tryKey(ctx, k); else if (k === '-') tryKey(ctx, '−'); else if (k === 'Backspace') tryKey(ctx, 'del'); else if (k === 'Enter' && !(e.target.closest && e.target.closest('button'))) tryCheck(ctx); else return;
+    e.preventDefault(); e.stopPropagation(); try { ctx.v.dm.focus({ preventScroll: true }); } catch (x) { /* */ }
   }
   // the equation strip's parts: a given number (yellow), the answer box (empty, or the answer in blue), the sign
   const EQ = {

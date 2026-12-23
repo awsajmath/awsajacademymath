@@ -241,7 +241,7 @@
     // long marked words wrap instead of running under the buttons
     e.textContent = `.wyt:is(${['sorter', 'matchline', 'sortcircles'].concat(MINE).map(k => `[data-tool="${k}"]`).join()}) .wy-dm :is(.dm-y, .dm-o, .dm-g, .dm-p, .dm-a) { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }` +
       // a narrow panel: the step's words take the full width, the buttons go in the row under them (as on the last step)
-      ['sorter', 'matchline', 'patternmaker', 'ruletable', 'functionmachine', 'sortcircles', 'actionpattern', 'ordercards'].concat(MINE).map(k => { const q = `.wyt.narrow.dmstack[data-tool="${k}"] .wy-dm:has(.dm-card)`; return `${q} .dm-card { grid-column: 1 / -1; grid-row: 1; } ${q} .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; } ${q} .dm-play { grid-column: 2; grid-row: 2; }`; }).join(' '); document.head.appendChild(e); }
+      ['sorter', 'matchline', 'patternmaker', 'ruletable', 'functionmachine', 'sortcircles', 'actionpattern', 'ordercards'].concat(MINE).map(k => { const q = `.wyt.narrow.dmstack[data-tool="${k}"] .wy-dm:has(.dm-card:not(.tr-card))`; return `${q} .dm-card { grid-column: 1 / -1; grid-row: 1; } ${q} .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; } ${q} .dm-play { grid-column: 2; grid-row: 2; }`; }).join(' '); document.head.appendChild(e); }
   let KIN = [];
   const NOUN = /^(cube|sphere|cylinder|cone|rectangular prism|pyramid|triangle|square|circle|rectangle|pentagon|hexagon|quadrilateral|polygon|coin|note|apple|car|ball|pear|dog|cat|star|leaf|cuboid|prime|square number|cube number|formula|expression|unit fraction|non-unit fraction)$/;
   function pred(g0) {

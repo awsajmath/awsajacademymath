@@ -786,18 +786,47 @@ html[data-tk-theme="dark"] #p-order .wy-psvg svg text[fill="#8a93a0"] { fill: #9
 .wyt.wy-side > .wy-top { padding-left: 8px; padding-right: 8px; }
 .wyt.wy-side > .wy-top .wy-sg { padding: 2px; gap: 1px; } .wyt.wy-side > .wy-top .wy-cv { min-width: 52px; padding: 0 2px; }
 .wyt.wy-side > .wy-top .wy-seg button { padding: 0 9px; }
-/* a small window (1100 wide): the Show me card is 120 px beside its buttons, one word a line and over the picture. It takes the full
-   row, the buttons go in the row under it, and the picture keeps a height it can be read at (the tool scrolls) */
-@media (max-width: 1200px) {
-  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; padding: 8px 10px; gap: 10px; }
-  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-t { font-size: calc(18px * var(--z, 1)); }
-  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; }
-  .wyt.tight.dmstack .wy-dm:has(.dm-card) :is(.dm-play, .dm-opt) { grid-column: 2; grid-row: 2; padding: 4px 8px; font-size: 15px; }
-  .wyt.tight.dmstack.wy-dmon .wy-main { overflow-y: auto; }
-  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-host { flex: 0 0 auto; min-height: 190px; }
-  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-dm { flex: none; position: sticky; bottom: -12px; background: var(--win); padding: 6px 4px 8px; }
-  .wyt.tight.dmstack.wy-dmon .wy-mrow { column-gap: 6px; padding-left: 8px; padding-right: 8px; }
-  .wyt.tight.dmstack.wy-dmon .wy-mode button { padding-left: 11px; padding-right: 11px; }
-}
 /* a tool open on the problem: its round "bigger" handle sat on the word More */
 .panel.wyp:not([data-docked="1"]) .wy-bar { padding-right: 48px; }
+
+/* a thin panel (an upright tablet): the step card on its own full row, the buttons in one row under it, the sum on its own row */
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) { grid-template-columns: auto minmax(0, 1fr); }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-play { grid-column: 2; grid-row: 2; min-height: 58px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-opt { grid-column: 1 / -1; grid-row: 3; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow { flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px 6px 2px; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow .wy-eqn { flex: 1 1 100%; justify-content: center; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mode button { padding: 6px 8px; font-size: 15px; }
+/* ---- Try it, one step at a time: the task card, its boxes, the number keys (tk.js tryHTML) */
+.wyt .wy-dm:focus, .wyt .wy-dm:focus-visible { outline: none !important; box-shadow: none; }
+.nl-dot circle { fill: var(--dm-blue); } .nl-dot .halo { fill: rgba(24, 87, 184, .14); stroke: var(--dm-blue); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.tr-of { display: block; font-size: .62em; line-height: 1.3; font-weight: 700; color: #4a5a6c; }
+.tr-ok { color: var(--dm-gb); } .tr-card .dm-n .ic { width: 28px; height: 28px; color: #fff; }
+.tr-msg { display: block; font-weight: 600; } .tr-msg b, .tr-card.bad .tr-msg b { color: #b4530a; }
+.tr-card.bad { border-left-color: var(--dm-ob); background: #fff4e6; }
+.tr-s { display: inline-grid; place-items: center; min-width: 1.9em; min-height: 1.45em; padding: 0 .35em; margin: 1px 2px; border: 2.5px solid var(--ink); border-radius: 10px; background: var(--win); color: var(--dm-blue); font: inherit; font-weight: 800; line-height: 1.2; cursor: pointer; vertical-align: middle; }
+.tr-s.on { border-color: var(--dm-blue); box-shadow: 0 0 0 3px rgba(24, 87, 184, .22); }
+.tr-s.bad { border: 2.5px dashed var(--dm-ob); color: #b4530a; }
+.dm-a:has(.tr-s), .dm-o:has(.tr-s), .dm-g:has(.tr-s), .dm-p:has(.tr-s), .dm-fb:has(.tr-s) { background: none; border: 0; padding: 0; white-space: normal; color: inherit; }
+.fr:has(.tr-s) > span { padding: 2px 0; }
+.tr-pad { display: flex; gap: 6px; }
+.tr-pad button { flex: 1 1 0; min-width: 0; min-height: 50px; display: grid; place-items: center; border: 2px solid var(--line); border-radius: 12px; background: var(--win); color: var(--ink); font: 700 24px var(--ui); cursor: pointer; touch-action: manipulation; }
+.tr-pad button:active { background: var(--accent-soft); border-color: var(--dm-blue); }
+.tr-pad.tr-pick button { font-size: 22px; min-width: max-content; padding: 0 8px; } .tr-pad.tr-pick button[aria-pressed="true"] { background: var(--dm-blue); border-color: var(--dm-blue); color: #fff; }
+.eq-box.wr { display: inline-grid; place-items: center; width: auto; min-width: 1.6em; padding: 0 10px; color: var(--dm-blue); font-weight: 800; line-height: 1; }
+.wyt:not(.dmstack) .tr-pad { flex-wrap: wrap; } .wyt:not(.dmstack) .tr-pad button { flex: 1 0 17%; min-height: 56px; } .wyt:not(.dmstack) .tr-pad.tr-pick button { flex-basis: 40%; }
+.wyt.dmstack .wy-dm:has(.tr-card) .tr-pad { grid-column: 1 / -1; grid-row: 4; }
+.wyt.dmstack .wy-dm:has(.tr-card) .dm-card { padding: 6px 12px; min-height: 84px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .tr-pad { grid-row: 2; flex-wrap: wrap; } .wyt.dmstack.wy-thin .tr-pad button { flex: 1 0 14%; min-height: 46px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; } .wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-next { flex: 1; justify-content: center; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-play { grid-column: 1 / -1; grid-row: 4; }
+.wyt.dmstack.wy-dmside.wy-dmon .tr-pad { order: 1; flex-wrap: wrap; } .wyt.dmstack.wy-dmside.wy-dmon .tr-pad button { flex: 1 0 17%; min-height: 46px; }
+/* while the keys show, the picture to look at keeps as much room as it can: the sum is in the card already, everything a size smaller */
+.wyt.dmstack:has(.tr-pad) .wy-dm .dm-t { line-height: 1.25; } .wyt.dmstack:has(.tr-pad) .tr-of { line-height: 1.1; }
+@media (max-height: 900px) { .wyt.dmstack.wy-thin:has(.tr-pad) .wy-eqn { display: none; } }
+ .wyt.dmstack.wy-thin:has(.tr-pad) .wy-mrow { padding: 4px 6px 0; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.wy-mode button, .wy-mi) { min-height: 44px; height: 44px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm { gap: 6px; padding-bottom: 6px; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-t { font-size: calc(18px * var(--z, 1)); }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-card { padding: 5px 10px; min-height: 0; } .wyt.dmstack.wy-thin .tr-pad button { min-height: 44px; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.dm-back, .dm-next) { min-height: 46px; height: 46px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .tr-s { min-height: 1.35em; margin: 0 2px; }
+html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dark .tr-of, .wyt.dark .tr-of { color: #b8c4d2; }

@@ -105,6 +105,170 @@
   }
 
 
+  /* more Show me on the grid (22 Dec), only when the shared fraction steps have no plan: a percent of an amount (the whole grid
+     is the amount), dirhams as hundredths of QR 1, halves and quarters as decimals, "6 hundreds" that are hundredths, the
+     number the grid shows. s.gl: labels on the grid ({ t, x0, x1 in columns, c }) */
+  const GC = { o: '#c45f12', g: '#1e7a45', a: '#1857b8', k: '#1d2733' };
+  function gridMore(ctx, P) {
+    const PV = TK.defs.pvchart; if (!ctx.start || !P || !PV) return null; const S0 = JSON.parse(ctx.start), E = TK.EQ, B = E.b, SP = (c, x) => `<span class="dm-${c}">${x}</span>`, bl = x => SP('a', x), EO = '<span class="eq-op">=</span>', W = x => `<span class="eq-w">${x}</span>`;
+    const nc = x => String(x || '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' '), t = nc(P.text), wk = nc(P.work), ans = (P.ans || []).filter(Number.isFinite), near = (x, y) => Math.abs(x - y) < 1e-9, okR = x => !ans.length || ans.some(y => near(x, y)), F = x => PV.numTxt(+(+x).toFixed(3)); let m;
+    const st = [], n0 = count(S0);
+    // a step: parts(n): [[from, to, 1 blue | 2 orange], ...] in squares, labels
+    let quad = 0; const qi = j => { const q = Math.floor(j / 25), k = j % 25; return ((q >> 1) * 5 + Math.floor(k / 5)) * 10 + (q & 1) * 5 + k % 5; };
+    const go = (say, n, parts, gl, last) => { const Q = quad; st.push({ say, run: S => { const a = new Array(n).fill(0); S.col = {}; (parts || []).forEach(([x, y, v]) => { const gr = v === 3 || (v === 1 && !last); for (let j = x; j < y; j++) { const i = Q ? qi(j) : j; a[i] = v === 3 ? 1 : v; if (gr) S.col[i] = '#8fd0a4'; else delete S.col[i]; } }); S.n = n; S.G = 1; S.c = a.join(''); S.rounded = false; S.gl = gl || []; S.dgm = 1; S.rev.d = !!last && !S.pc; }, anim: st.length ? gridAnim : null }); };
+    const done = (eq, hint) => st.length > 1 && st.length < 8 ? { eq: eq ? PV.fitRow(ctx, eq) : null, steps: st, hint: hint || 'Now you try. Shade the grid.' } : null;
+    /* percent of an amount */
+    { const PC = { 50: 2, 25: 4, 10: 10, 1: 100, 20: 5, 5: 20 }, L = [], okP = p => PC[p] || p === 75 || p === 99 || (p > 0 && p < 100 && p % 5 === 0); [...t.matchAll(/(?<![\d.])(\d+)% (?:of (?:QR )?(\d+)(?!\d| ?[%.]\d|%)|(?:and|or) (\d+)% of (?:QR )?(\d+))/g)].forEach(x => { if (x[2]) L.push([+x[1], +x[2]]); else L.push([+x[1], +x[4]], [+x[3], +x[4]]); });
+      if (L.length && (m = t.match(/then find (\d+)%/i))) L.push([+m[1], L[0][1]]); const am = [...new Set(L.map(x => x[1]))], tf = /true.*false/i.test(t), lf = /\bleft\b/i.test(t);
+      if ((m = t.match(/(?:costs?|tablet for) QR (\d+)/i)) && !L.length) [...t.matchAll(/(?<![\d.])(\d+)% = QR/g)].forEach(x => L.push([+x[1], +m[1]])); if (!am.length && L.length) am.push(L[0][1]);
+      if (am.length === 1) [...t.matchAll(/(?<![\d.])(\d+)% = (?!\d)/g)].forEach(x => { if (/show how|complete|find/i.test(t)) L.push([+x[1], am[0]]); });
+      let U = L.filter((x, i) => okP(x[0]) && L.findIndex(y => y[0] === x[0] && y[1] === x[1]) === i); if (U.length > 1 && am.length === 1 && !tf && !lf) U.sort((x, y) => x[0] - y[0]);
+      const R = x => +(x[0] * x[1] / 100).toFixed(4), P1 = x => `${x[0]}% of ${F(x[1])}`, cols = p => p / 10, bands = (p, d) => Array.from({ length: d }, (_, i) => [i * p, (i + 1) * p, (p === 25 ? i === 1 || i === 2 : i % 2) ? 2 : 1]);
+      const one = ([p, a]) => { const T = F(a / 10), k = Math.floor(p / 10); return p === 5 ? `10% is ${T}.<br>5% is half of that: ${T} ÷ 2` : PC[p] && p !== 20 ? `${p}% is ${F(a)} ÷ ${PC[p]}` : p === 75 ? `25% is ${F(a)} ÷ 4 = ${F(a / 4)}.<br>75% is 3 × ${F(a / 4)}` : p === 99 ? `1% is ${F(a)} ÷ 100 = ${F(a / 100)}.<br>99% is ${F(a)} − ${F(a / 100)}` : p % 10 ? `10% is ${T}. 5% is ${F(a / 20)}.<br>${p}% is ${k > 1 ? k + ' × ' : ''}${T} + ${F(a / 20)}` : `10% is ${F(a)} ÷ 10 = ${T}.<br>${p}% is ${k} × ${T}`; };
+      const eqc = t.match(/(\d+)% of (\d+) = (\d+)% of (\d+)/), whole = a => go(`The whole grid is 100%.<br>Here 100% is ${SP('y', F(a))}.`, 100, [], [{ t: F(a), x0: 0, x1: 10, c: 'k' }]);
+      if (eqc && tf) { const X = [+eqc[1], +eqc[2]], Y = [+eqc[3], +eqc[4]]; if (okP(X[0]) && okP(Y[0]) && okR(R(X))) { const e = near(R(X), R(Y)); go('The whole grid is 100%.<br>First it is ' + F(X[1]) + '.', 100, [], [{ t: F(X[1]), x0: 0, x1: 10, c: 'k' }]); go(`${one(X)} = ${SP('o', F(R(X)))}.`, 100, [[0, X[0], 2]], X[0] >= 10 ? [{ t: F(R(X)), x0: 0, x1: Math.max(1, cols(X[0])), c: 'o' }] : []); go(`Now 100% is ${F(Y[1])}.`, 100, [], [{ t: F(Y[1]), x0: 0, x1: 10, c: 'k' }]); go(`${one(Y)} = ${SP('g', F(R(Y)))}.`, 100, [[0, Y[0], 1]], Y[0] >= 10 ? [{ t: F(R(Y)), x0: 0, x1: Math.max(1, cols(Y[0])), c: 'g' }] : []); go(`${F(R(X))} and ${F(R(Y))} are ${e ? 'the same' : 'not the same'}.<br>The claim is ${bl(e ? 'true' : 'false')}.` + E.end(`${X[0]} × ${X[1]} and ${Y[0]} × ${Y[1]} are ${e ? 'equal' : 'not equal'}.`, e ? `Both are ${B(F(R(X)))}.` : `It is ${B('false')}.`), 100, [[0, Y[0], 1]], [], 1); return done(null); } return null; }
+      if (L.length && U.length === new Set(L.map(String)).size && U.length < 4 && U.every(x => near(R(x), +R(x).toFixed(3))) && (tf || U.some(x => okR(R(x))) || (/which finds|equal/i.test(t) && U.length === 1))) {
+        if (U.length === 1) { const [p, a] = U[0], r = R(U[0]), d = PC[p], k = Math.floor(p / 10), T = a / 10, tl = { t: F(T), x0: 0, x1: 1, c: 'o' }; let how = d ? `${F(a)} ÷ ${d}` : '', why = `${d} parts of ${p}% make 100%.`; whole(a); if (p === 25 || p === 75) quad = 1;
+          if (p === 1 || p === 99) { go('Each small square is 1%.<br>There are 100 squares.', 100, [[0, 1, 1]], []); go(`So 1% is ${F(a)} ÷ 100${p === 99 ? ` = ${SP('g', F(a / 100))}` : ''}.<br>Every digit moves 2 places right.`, 100, [[0, 1, 1]], []); if (p === 99) { go('99% is all but 1 square.<br>So take 1% away from 100%.', 100, [[0, 99, 1], [99, 100, 2]], []); how = `${F(a)} − ${F(a / 100)}`; why = '99% is 100% − 1%.'; } }
+          else if (d && p !== 20 && p !== 5) { go(`${p}% goes into 100% ${d} times.<br>Make ${SP('g', d)} equal parts.`, 100, bands(p, d), []); go(`${p}% is 1 of the ${d} parts.<br>So divide ${F(a)} by ${d}.`, 100, [[0, p, 1]], []); }
+          else if (p === 75) { go(`25% is 1 of 4 equal parts.<br>${F(a)} ÷ 4 = ${SP('o', F(a / 4))}.`, 100, [[0, 25, 2]], [{ t: F(a / 4), x0: 0, x1: 5, y: 0.25, c: 'o' }]); go('75% is 3 of these parts.', 100, [[0, 25, 2], [25, 50, 1], [50, 75, 2]], []); how = `3 × ${F(a / 4)}`; why = '3 lots of 25% make 75%.'; }
+          else { go(`1 column is 10%.<br>${F(a)} ÷ 10 = ${SP('o', F(T))}.`, 100, [[0, 10, 2]], [tl]);
+            if (p % 10) go(`Half a column is 5%.<br>Half of ${F(T)} is ${SP('g', F(T / 2))}.`, 100, k ? [[0, 10, 2], [10, 15, 1]] : [[0, 5, 1]], k ? [tl] : []);
+            if (k > 1 || (k && p % 10 === 0)) go(p % 10 ? `${p}% is ${k} columns and a half.` : `${p}% is ${k} columns.`, 100, [[0, k * 10, 2]].concat(p % 10 ? [[k * 10, p, 1]] : []), k < 6 ? Array.from({ length: k }, (_, i) => ({ t: F(T), x0: i, x1: i + 1, c: 'o' })) : []);
+            how = p === 5 ? `Half of ${F(T)}` : p % 10 ? `${k > 1 ? k + ' × ' : ''}${F(T)} + ${F(T / 2)}` : `${k} × ${F(T)}`; why = p === 5 ? '2 lots of 5% make 10%.' : p % 10 ? `${p}% is ${k * 10}% and 5%.` : `${p}% is ${k} lots of 10%.`; }
+          const cm = t.match(/=\s*(\d+(?:\.\d+)?)\s+true/i) || t.match(new RegExp(`(?<!\\d)${p}% of ${a} is (\\d+(?:\\.\\d+)?)`)); go(`${how} = ${bl(F(r))}.<br>So ${P1(U[0])} is ${bl(F(r))}.${cm && tf ? `<br>The claim is ${bl(near(+cm[1], r) ? 'true' : 'false')}.` : ''}` + E.end(why, `${p} percent of ${F(a)} is ${B(F(r))}.`), 100, [[0, p, 1]], p >= 10 ? [{ t: F(r), x0: 0, x1: quad ? 5 : Math.max(1, Math.floor(cols(p))), y: p === 25 ? 0.25 : 0.5, c: 'a' }] : [], 1);
+          return done(d1 => `${W(P1(U[0]))}${EO}${E.a(F(r), d1)}`); }
+        const left = lf && am.length === 1 && U.length === 2 ? +(U[0][1] - R(U[0]) - R(U[1])).toFixed(3) : null, cl = [...t.matchAll(/(\d+)% of (\d+) = (\d+(?:\.\d+)?)(?!\d|%)/g)].map(x => [+x[1], +x[2], +x[3]]);
+        if (tf && cl.length !== U.length) return null;
+        if (am.length === 1) whole(am[0]); else go('The whole grid is 100%.<br>It stands for the whole amount.', 100, [], []);
+        U.forEach((x, i) => { const k = i % 2 ? 'g' : 'o'; quad = x[0] === 25 || x[0] === 75 ? 1 : 0; go(`${one(x)} = ${SP(k, F(R(x)))}.`, 100, [[0, x[0], i % 2 ? 1 : 2]], x[0] >= 10 ? [{ t: F(R(x)), x0: 0, x1: quad ? 5 : Math.max(1, Math.floor(cols(x[0]))), y: x[0] === 25 ? 0.25 : 0.5, c: k }] : []); });
+        go((tf ? U.map((x, i) => `${P1(x)} = ${F(cl[i][2])} is ${bl(near(cl[i][2], R(x)) ? 'true' : 'false')}.`).join('<br>') : U.map(x => `${P1(x)} = ${bl(F(R(x)))}.`).join('<br>')) + (left != null && okR(left) ? `<br>${F(am[0])} − ${F(R(U[0]))} − ${F(R(U[1]))} = ${bl(F(left))} left.` : '') + E.end('Think how many equal parts make 100%.', [...new Set(U.map(x => x[0]))].filter(p => PC[p]).sort((x, y) => y - x).slice(0, 2).map(p => `${p} percent: divide by ${PC[p]}.`).join(' ') || 'Find 10 percent first.'), 100, left != null ? [[0, U[0][0], 2], [U[0][0], U[0][0] + U[1][0], 3]] : [[0, U[U.length - 1][0], 1]], [], 1);
+        return done(null); }
+      // the whole from a percent of it: 25% of a number is 45
+      const wh = [...t.matchAll(/(?<![\d.])(\d+)% of (?:a number |□ )?(?:is|=) (\d+)(?!\d|%)/g)]; if (wh.length === 1) { const p = +wh[0][1], v = +wh[0][2], T = v * 100 / p, d = PC[p], k = p / 10, sh = [[0, p, 2]], lb = p >= 10 ? [{ t: F(v), x0: 0, x1: Math.max(1, Math.floor(p / 10)), c: 'o' }] : []; if (p < 100 && near(T, +T.toFixed(2)) && okR(T)) { let how = ''; if (p === 25) { quad = 1; lb.splice(0, 1, { t: F(v), x0: 0, x1: 5, y: 0.25, c: 'o' }); }
+        go(`${p}% of the grid is ${SP('o', F(v))}.<br>The whole grid is the number.`, 100, sh, lb);
+        if (d) { go(`${p}% goes into 100% ${d} times.<br>Make ${SP('g', d)} equal parts.`, 100, p >= 10 ? bands(p, d) : sh, []); go(`Every part is ${F(v)}.<br>So multiply ${F(v)} by ${d}.`, 100, p >= 10 ? bands(p, d) : sh, p >= 20 ? Array.from({ length: d }, (_, i) => p === 25 ? { t: F(v), x0: (i >> 1) * 5, x1: (i >> 1) * 5 + 5, y: i & 1 ? 0.75 : 0.25, c: i === 1 || i === 2 ? 'o' : 'g' } : { t: F(v), x0: i * k, x1: (i + 1) * k, c: i % 2 ? 'o' : 'g' }) : []); how = `${d} × ${F(v)}`; }
+        else if (p % 10 === 0) { go(`${p}% is ${k} columns.<br>1 column is ${F(v)} ÷ ${k} = ${SP('g', F(v / k))}.`, 100, [[0, 10, 1], [10, p, 2]], [{ t: F(v / k), x0: 0, x1: 1, c: 'g' }]); go('The whole grid is 10 columns.', 100, bands(10, 10), []); how = `10 × ${F(v / k)}`; }
+        else { go(`${p}% is ${p} squares.<br>1 square is ${F(v)} ÷ ${p} = ${SP('g', F(v / p))}.`, 100, [[0, 1, 1], [1, p, 2]], []); go('The whole grid is 100 squares.', 100, bands(10, 10), []); how = `100 × ${F(v / p)}`; }
+        const cm = tf && t.match(/number is (\d+)/i); go(`${how} = ${bl(F(T))}.<br>The number is ${bl(F(T))}.${cm ? `<br>The claim is ${bl(near(+cm[1], T) ? 'true' : 'false')}.` : ''}` + E.end('100% is the whole number.', `${p} percent of ${B(F(T))} is ${F(v)}.`), 100, [[0, 100, 1]], [{ t: F(T), x0: 0, x1: 10, c: 'a' }], 1); return done(d1 => `${W(p + '% of')}${E.a(F(T), d1)}${EO}${E.g(F(v))}`); } }
+      // "To find 50%, I divide by 50."
+      if ((m = t.match(/to find (\d+)%,? I divide by (\d+)/i)) && PC[+m[1]] && +m[1] !== 20 && +m[1] !== 5 && okR(PC[+m[1]])) { const p = +m[1], d = PC[p], band = []; if (p >= 10) for (let i = 0; i < d; i++) band.push([i * p, (i + 1) * p, i % 2 ? 2 : 1]); go('The whole grid is 100%.', 100, [], [{ t: '100%', x0: 0, x1: 10, c: 'k' }]); go(`${p}% is ${p} of the 100 squares.`, 100, [[0, p, 1]], p >= 20 ? [{ t: p + '%', x0: 0, x1: p / 10, c: 'g' }] : []); go(`Count the equal parts: ${SP('g', d)}.`, 100, band.length ? band : [[0, p, 1]], []); go(`So to find ${p}%, divide by ${bl(d)}.<br>The claim is ${bl(+m[2] === d ? 'true' : 'false')}.` + E.end(`${d} parts of ${p}% make 100%.`, `${p} percent: divide by ${B(d)}.`), 100, [[0, p, 1]], [], 1); return done(null); }
+      if ((m = t.match(/(\d+)% as a fraction/i)) && +m[1] < 100) { const p = +m[1], g = (a, b) => b ? g(b, a % b) : a, k = g(p, 100); go('Percent means out of 100.<br>The grid has 100 squares.', 100, [], []); go(`${p}% is ${SP('g', p)} squares.`, 100, [[0, p, 1]], []); go(`${p}% = ${bl(p + '/100')}${k > 1 ? ` = ${bl(p / k + '/' + 100 / k)}` : ''}.` + E.end('Percent means out of 100.', `${p} percent is ${B(p)} hundredths.`), 100, [[0, p, 1]], [], 1); return done(d1 => `${E.g(p + '%')}${EO}${E.a(k > 1 ? `${p / k}/${100 / k}` : p + '/100', d1)}`); } }
+    /* dirhams: hundredths of QR 1 */
+    { const M = [...t.matchAll(/QR (\d+) and (\d+) dh/g)], dh = M.length === 1 ? +M[0][2] : null, q = M.length === 1 ? +M[0][1] : null, v = dh == null ? null : +(q + dh / 100).toFixed(2), tx = v == null ? '' : `${q}.${String(dh).padStart(2, '0')}`;
+      if (dh > 0 && dh < 100 && /decimal|which shows|true.*false|= QR/i.test(t) && okR(v)) { const cl = (t.match(/dh = QR (\d+(?:\.\d+)?)(?!\d)[.”"]/) || [])[1], c = Math.floor(dh / 10), o = dh % 10;
+        go('The whole grid is QR 1.<br>QR 1 is 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`1 small square is 1 dirham.<br>It is 1 hundredth of QR 1: 0.01.`, 100, [[0, 1, 1]], []); go(`${dh} dh is ${c ? `${c} column${c > 1 ? 's' : ''}` : ''}${c && o ? ' and ' : ''}${o ? `${o} square${o > 1 ? 's' : ''}` : ''}.<br>That is ${SP('g', dh)} hundredth${dh > 1 ? 's' : ''}: 0.${String(dh).padStart(2, '0')}.`, 100, [[0, dh, 1]], []);
+        go(`${q} whole riyal${q > 1 ? 's' : ''} go${q > 1 ? '' : 'es'} before the point.<br>QR ${q} and ${dh} dh = ${bl('QR ' + tx)}.${cl && +cl !== v ? `<br>So “QR ${cl}” is ${bl('false')}.` : ''}` + E.end('Dirhams need 2 places after the point.', `${dh} dirhams is ${B('0.' + String(dh).padStart(2, '0'))}.`), 100, [[0, dh, 1]], [], 1); return done(d1 => `<span class="eq-g">QR ${q} and ${dh} dh</span>${EO}${E.a('QR ' + tx, d1)}`); }
+      if ((m = t.match(/circle all that show (\d+) dirhams/i)) && +m[1] < 100) { const d = +m[1], T = '0.' + String(d).padStart(2, '0'), O = [...t.matchAll(/([a-h])\) (.*?)(?= [a-h]\)|$)/g)], yes = O.filter(x => { const y = x[2].trim(); return y === 'QR ' + T || y === `${d} hundredths of QR 1` || y === `${d} dh`; }).map(x => x[1] + ')'); if (yes.length) { go('The whole grid is QR 1.<br>QR 1 is 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`Shade ${d} dirhams.<br>That is ${SP('g', d)} hundredths of QR 1.`, 100, [[0, d, 1]], []); go(`${d} hundredths is ${T}.<br>The order of the digits matters.`, 100, [[0, d, 1]], []); go(`${yes.map(bl).join(' and ')} show ${d} dirhams.` + E.end(`QR ${d} is ${d} whole riyals. That is too much.`, `${d} dirhams is QR ${B(T)}.`), 100, [[0, d, 1]], [], 1); return done(null); } }
+      if (/QR 0 to QR 1/i.test(t) && n0 && okR(n0 / S0.n) && S0.n === 100) { const T = '0.' + String(n0).padStart(2, '0'); go('The whole is QR 1: 100 dirhams.', 100, [], [{ t: 'QR 1', x0: 0, x1: 10, c: 'k' }]); go(`1 column is 1 tenth: 10 dirhams.`, 100, [[0, 10, 1]], []); go(`The arrow is at ${n0 / 10} tenths.<br>That is ${n0} dirhams.`, 100, [[0, n0, 1]], []); go(`The amount is ${bl('QR ' + T)}.` + E.end('Dirhams need 2 places after the point.', `${n0} dirhams is QR ${B(T)}.`), 100, [[0, n0, 1]], [], 1); return n0 % 10 ? null : done(null); } }
+    /* "I can see 6 hundreds": hundredths */
+    if ((m = t.match(/["“].*?(\d) hundreds\b/)) && /correct|right/i.test(t) && n0 === +m[1]) { const d = +m[1]; go(`${d} hundreds is ${d}00.<br>That is ${d}00 whole grids. We have 1.`, 100, [], [{ t: '1', x0: 0, x1: 10, c: 'k' }]); go('The grid has 100 squares.<br>1 square is 1 hundredth.', 100, [[0, 1, 1]], []); go(`There are ${SP('g', d)} squares: ${d} hundredths.`, 100, [[0, d, 1]], []); go(`${bl('No')}. It is ${d} hundredths: ${bl('0.0' + d)}.` + E.end('Hundreds are big. Hundredths are parts of 1.', `Say hundred${B('ths')}. It is 0.0${d}.`), 100, [[0, d, 1]], [], 1); return done(null); }
+    /* the digit in the next place: 0.4 is 10 times 0.04 */
+    { const g = t.match(/two (\d)s in 0\.(\d)(\d)(?!\d)/i) || t.match(/value of each (\d)\b.*0\.(\d) is/i), x = t.match(/10 × 0\.0([1-9])(?!\d) =/), y = t.match(/1\/10 of 0\.([1-9])(?!\d) =/), d = g ? +g[1] : x ? +x[1] : y ? +y[1] : 0, big = '0.' + d, sm = '0.0' + d;
+      if (d && (g ? ans.includes(10) : okR(x ? d / 10 : d / 100))) { const G = [[0, d, 1]], O = [[0, d * 10, 2]];
+        if (y) { go(`${SP('o', big)} is ${d} column${d > 1 ? 's' : ''}.<br>1 column is 1 tenth.`, 100, O); go('Cut each column into 10 squares.<br>1 square is 1 hundredth.', 100, O.concat([[0, 1, 1]])); const T = []; for (let i = 0; i < d; i++) T.push([i * 10, i * 10 + 1, 1]); go(`Take 1/10 of each column.<br>That is 1 square from each.`, 100, O.concat(T)); go(`${d} square${d > 1 ? 's' : ''} is ${bl(sm)}.<br>So 1/10 of ${big} is ${bl(sm)}.` + E.end('A tenth of a tenth is a hundredth.', `1 tenth of ${big} is ${B(sm)}.`), 100, G, [], 1); return done(d1 => `${W('1/10 of')}${E.g(big)}${EO}${E.a(sm, d1)}`); }
+        go(`${SP('g', sm)} is ${d} square${d > 1 ? 's' : ''}.<br>1 square is 1 hundredth.`, 100, G); go(`Take 10 squares for each one.<br>That makes ${d} column${d > 1 ? 's' : ''}.`, 100, O.concat(G)); go(`1 column is 1 tenth.<br>So ${d} column${d > 1 ? 's are' : ' is'} ${d} tenth${d > 1 ? 's' : ''}.`, 100, O);
+        go(`10 × ${sm} = ${bl(big)}.` + (g ? `<br>${big} is ${bl('10 times')} ${sm}.` : '') + E.end('10 hundredths make 1 tenth.', `10 times ${sm} is ${B(big)}.`), 100, O.map(z => [z[0], z[1], 1]), [], 1); return done(d1 => `${E.g(sm)}${E.op('*')}${g ? E.a(10, d1) : E.g(10)}${EO}${g ? E.g(big) : E.a(big, d1)}`); } }
+    /* halves and quarters */
+    { const H = { '1/2': 50, '1/4': 25, '3/4': 75 }, L = [...t.matchAll(/(?<!\d)([13]\/[24])(?!\d) =/g)].map(x => x[1]).filter(x => H[x]); if (L.length && /as decimals?/i.test(t)) { go('Make 1 whole into 100 squares.', 100, [], [{ t: '1', x0: 0, x1: 10, c: 'k' }]); L.forEach(f => go(`${f} of 100 squares is ${SP('g', H[f])} squares.<br>That is ${H[f]} hundredths.`, 100, [[0, H[f], 1]], [])); go(L.map(f => `${f} = ${bl(F(H[f] / 100))}`).join('. &nbsp;') + '.' + E.end('Hundredths are easy to write as decimals.', `One half is ${B('0.5')}.`), 100, [[0, H[L[L.length - 1]], 1]], [], 1); return done(null); }
+      if ((m = t.match(/write (0\.\d\d?) as a fraction/i))) { const v = +m[1], k = Math.round(v * 100), g = (a, b) => b ? g(b, a % b) : a, z = g(k, 100); go(`Shade ${SP('g', m[1])}. That is ${k} squares.`, 100, [[0, k, 1]], []); go('The whole has 100 squares.', 100, [[0, k, 1], [k, 100, 2]], []); go(`${m[1]} = ${bl(k + '/100')}${z > 1 ? ` = ${bl(k / z + '/' + 100 / z)}` : ''}.` + E.end('Each square is 1 hundredth.', `${m[1]} is ${B(k)} hundredths.`), 100, [[0, k, 1]], [], 1); return done(d1 => `${E.g(m[1])}${EO}${E.a(z > 1 ? `${k / z}/${100 / z}` : k + '/100', d1)}`); } }
+    if (/10 hundredths = 1/i.test(t)) { go('1 square is 1 hundredth.', 100, [[0, 1, 1]], []); go(`Count 10 squares: ${SP('g', '10 hundredths')}.`, 100, [[0, 10, 1]], []); go(`They fill 1 column.<br>10 columns make the whole.`, 100, [[0, 10, 1]], []); go(`10 hundredths = 1 ${bl('tenth')}.` + E.end('1 of 10 equal columns is 1 tenth.', `10 hundredths make 1 ${B('tenth')}.`), 100, [[0, 10, 1]], [], 1); return done(null); }
+    // the number that is shown
+    if (/what number is (?:shown|on the (?:chart|grid))/i.test(t) && n0 && n0 < 100 && S0.n === 100 && okR(n0 / 100) && /0\.1/.test(t)) { const c = Math.floor(n0 / 10), o = n0 % 10, T = F(n0 / 100); go(`Count the 0.1 counters: ${SP('o', c)}.<br>Each is 1 column.`, 100, [[0, c * 10, 2]], []); if (o) go(`Count the 0.01 counters: ${SP('g', o)}.<br>Each is 1 square.`, 100, [[0, c * 10, 2], [c * 10, n0, 1]], []); go(`${c} tenths${o ? ` and ${o} hundredths` : ''} is ${bl(T)}.` + E.end('Tenths first. Then hundredths.', `The number is ${B(T)}.`), 100, [[0, n0, 1]], [], 1); return done(null); }
+    void wk; return null;
+  }
+  // the squares that are new come in, a column at a time
+  function gridAnim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!M || !svg || !st) return null; const A0 = JSON.parse(st.base); for (let k = 0; k < st.i; k++) { const f = st.list[k] && st.list[k].run; if (f) { A0.rev = A0.rev || {}; f(A0); } }
+    const a = String(A0.c || ''), b = ctx.s.c, q = M.seq(svg), G = {}; for (let i = 0; i < b.length; i++) if (b[i] !== '0' && a[i] !== b[i]) (G[Math.floor(i / 10)] = G[Math.floor(i / 10)] || []).push(svg.querySelector(`[data-u="${i}"]`));
+    const L = Object.values(G); L.forEach(g => q.appear(g, { gap: g.length > 1 && L.length < 3 ? 60 : 0 })); const lb = [...svg.querySelectorAll('.dg-gl')]; if (lb.length) q.fade(lb); return q.play();
+  }
+
+
+  /* Try it, one step at a time: the student shades the grid. The cells to shade come from the picture before and after a step (the
+     shared fraction steps draw s.dm.rows, gridMore draws s.c). Touch the grid: it shades up to that place; + and - for 1 part.
+     Crossing out (take away) goes the same way from the end. At most 2 a problem. */
+  const cl = x => JSON.parse(JSON.stringify(x));
+  function shadeHands(d, S0, P) {
+    const HD = TK.hand; if (!d || !HD) return d; const L = [], ans = ((P && P.ans) || []).slice(), txt = String(P && P.text || ''); let S = cl(S0); S.rev = S.rev || {}; S.col = S.col || {};
+    d.steps.forEach(x => { const e = document.createElement('div'); e.innerHTML = x.say; e.querySelectorAll('.dm-a').forEach(a => { if (!a.closest('.dm-whyl, .dm-echo')) (a.textContent.match(/^\d+(\.\d+)?/) || []).slice(0, 1).forEach(v => ans.push(+v)); }); });
+    d.steps.forEach((x, k) => {
+      const A = cl(S); try { x.run && x.run(S); } catch (e) { return; } const Z = cl(S), h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), w = HD.text(h.replace(/<br>/g, ' ')).replace(/\s+/g, ' ').trim(); if ('try' in x) return;
+      const R = Z.dm && Array.isArray(Z.dm.rows) ? rowRuns(A, Z, k) : Z.dgm ? cellRuns(Z) : null; let ask = null;
+      if (R && R.length && R.length < 3 && !/dm-a"/.test(h) && !/^Count\b/.test(w)) {
+        if (Z.dgm) { let m; if ((m = w.match(/^(\d+)% is (?:1 of the \d+ parts|3 of these parts|\d+ columns)/)) && R[0].n === +m[1]) ask = `${/columns/.test(w) ? '1 column is 10%.<br>' : ''}Shade <span class="dm-g">${m[1]}%</span>.`; else if ((m = w.match(/^(?:Shade )?(\d+) (?:dh|dirhams)\b/)) && R[0].n === +m[1]) ask = `${k && /1 small square is 1/.test(d.steps[k - 1].say) ? '' : '1 small square is 1 dirham.<br>'}Shade <span class="dm-g">${m[1]}</span> dirhams.`; }
+        else if (/\b(Show|Shade|shade|Add|Fill|cross out)\b/.test(w)) {
+          const shown = (w.match(/^Show (?:QR )?(\d+(?:\.\d+)?)/) || [])[1], news = v => !new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(txt);
+          ask = h.replace(/ That is [\s\S]*$/, '').trim();
+          if (/^Show/.test(w) && R.some(r => r.n > 1 && ans.some(a => Math.abs(a - r.n) < 1e-9) && news(r.n))) { ask = shown && news(shown) ? null : shown ? ask.replace(/\s*:[\s\S]*$/, '.') : null; }
+          else if (shown && ans.some(a => Math.abs(a - +shown) < 1e-9) && news(shown)) ask = null;
+          if (!ask && shown && news(shown) && !k) x._say = `How much is shaded? [[${shown}]]`;
+        }
+      }
+      if (ask) L.push({ k, R, Z, ask: ask + (R.length > 1 ? ' Tap the grids.' : ' Tap the grid.'), w: /Add|Fill|cross/.test(w) ? 3 : 2, dgm: !!Z.dgm, x: /cross out/.test(w) });
+    });
+    L.slice().sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2).forEach(m => { d.steps[m.k].try = shadeTry(m); });
+    d.steps.forEach(x => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), t = HD.text(h); if (x._say) { x.try = { ask: x._say }; return; } const a = boxes(h) || (/dm-a"/.test(h) || /^(Show|Fill|Add|Shade)\b| is 0\./.test(t) ? null : HD.ask(x.say)); if (a && a.includes('[[')) x.try = { ask: a, open: x === d.steps[0] && /^1 whole is cut into/.test(t) ? x.run : null }; else if (/^(Show|Fill|Add|Shade)\b/.test(t) && !/dm-a"/.test(h)) x.try = false; });
+    return d;
+  }
+  // questions for the steps that say what to count: the count is a box
+  function boxes(h) {
+    const sp = '(?:<[^>]+>)?', ab = z => { const d = document.createElement('div'); d.innerHTML = z; let ok = true; const go = n => [...n.childNodes].forEach(c => { if (c.nodeType === 3) c.textContent = c.textContent.replace(/\d+(?:\.\d+)?/g, '[[$&]]'); else go(c); });
+      d.querySelectorAll('.dm-a').forEach(a => { const w = a.textContent.trim(); a.className = ''; if (/^(true|false)$/i.test(w)) a.textContent = `[[True|False:${w[0].toUpperCase() + w.slice(1).toLowerCase()}]]`; else if (/^(yes|no)$/i.test(w)) a.textContent = `[[Yes|No:${w[0].toUpperCase() + w.slice(1).toLowerCase()}]]`; else if (/\d/.test(w)) go(a); else ok = false; }); return ok ? d.innerHTML : null; }; let m;
+    if (/^Count the green parts:/.test(h) && (m = h.match(new RegExp(`^Count the green parts: ${sp}(\\d+) ([a-z]+)${'(?:</[^>]+>)?'}`)))) return ab(h.replace(m[0], `Count the green parts: [[${m[1]}]] ${m[2]}`));
+    if ((m = h.match(/^Count all the [a-z]+: [\d +]+ = (\d+)\./))) { const r = ab(h.slice(m[0].length)); return r == null ? null : m[0].replace(/= (\d+)\.$/, '= [[$1]].') + r; }
+    if ((m = h.match(/Each part is 1 (tenth|hundredth|thousandth)(?=[.:])/)) && !/dm-a/.test(h)) return h.replace(m[0], `Each part is 1 [[tenth|hundredth|thousandth:${m[1]}]]`).replace(/(\]\]): [\d.]+%\./, '$1.');
+    if ((m = h.match(/^The rest is (<[^>]+>)?(\d+) ([a-z]+)(<\/[^>]+>)?\./))) { const r = ab(h.slice(m[0].length)); return r == null ? null : `The rest is [[${m[2]}]] ${m[3]}.` + r; }
+    if (/^Each full/.test(h) && !/dm-a/.test(h) && (m = h.match(/There (?:is|are)\s*(?:<[^>]+>)?(\d+)/))) { const i = h.indexOf('There '); return h.slice(0, i) + h.slice(i).replace(new RegExp(`(?<![\\d.])${m[1]}(?![\\d.])`, 'g'), `[[${m[1]}]]`); }
+    if ((m = h.match(/The (smallest|greatest|biggest) is (<[^>]+>)?(\d+(?:\.\d+)?)(<\/[^>]+>)?\.$/))) return h.slice(0, m.index) + `The ${m[1]} is [[${m[3]}]].`;
+    if ((m = h.match(new RegExp(`^Count the equal parts from 0 to 1: ${sp}10`)))) return 'Count the equal parts from 0 to 1: [[10]].';
+    return null;
+  }
+  // the parts a step shades: one run in a row; r.a: where it starts, r.n: how many, r.c: the color, r.x: crossed out from the end
+  function rowRuns(A, Z, k) {
+    const a = !k || !A.dm || !Array.isArray(A.dm.rows) ? [] : A.dm.rows, out = [];
+    for (let ri = 0; ri < Z.dm.rows.length; ri++) {
+      const z = Z.dm.rows[ri]; let b = a[ri] && a[ri].d === z.d && a[ri].c.length === z.c.length ? a[ri].c : 'w'.repeat(z.c.length); const ch = []; for (let i = 0; i < z.c.length; i++) if (z.c[i] !== b[i]) ch.push(i);
+      if (!ch.length) continue; if (z.c[ch[0]] !== 'x' && ch[0] && b.slice(0, ch[0]) === z.c[ch[0]].repeat(ch[0])) { for (let i = ch[0] - 1; i >= 0; i--) ch.unshift(i); b = 'w'.repeat(z.c.length); }      // the 1 part of the step before is the same shading
+      const c = z.c[ch[0]], a0 = ch[0], n = ch.length; if (!/^(1|2|4|5|8|10|100|1000)$/.test(z.d) || z.uq || ch[n - 1] - a0 !== n - 1 || ch.some(i => z.c[i] !== c || (c === 'x' ? !/[a-v]/.test(b[i]) : b[i] !== 'w')) || (c === 'x' ? /[^w]/.test(z.c.slice(a0 + n)) : /w/.test(z.c.slice(0, a0)))) return null;
+      const by = z.d === 1000 ? (n % 100 || a0 % 100 ? 10 : 100) : z.d === 100 && n % 10 === 0 && a0 % 10 === 0 ? 10 : 1; if (z.d === 1000 && (n % 10 || a0 % 10)) return null;
+      out.push({ ri, a: a0, n, c, d: z.d, by, x: c === 'x', from: b, max: c === 'x' ? a0 + n : z.c.length });
+    }
+    return out;
+  }
+  function cellRuns(Z) {
+    const c = Z.c, on = []; for (let i = 0; i < c.length; i++) if (c[i] !== '0') on.push(i); if (!on.length || Z.n !== 100) return null; const v = c[on[0]], col = Z.col[on[0]] || null; if (on.some(i => c[i] !== v)) return null;
+    const q = !on.includes(5) && on.includes(10), ord = q ? Array.from({ length: 100 }, (_, j) => { const u = Math.floor(j / 25), k = j % 25; return ((u >> 1) * 5 + Math.floor(k / 5)) * 10 + (u & 1) * 5 + k % 5; }) : Array.from({ length: 100 }, (_, j) => j);
+    if (ord.slice(0, on.length).some(i => c[i] === '0')) return null; return [{ ri: 0, a: 0, n: on.length, c: v, col, d: 100, by: q ? 25 : on.length % 10 ? 1 : 10, max: 100, ord }];
+  }
+  function shadeTry(m) {
+    const paint = S => m.R.forEach(r => { const v = S.tm.on[r.ri]; if (m.dgm) { const a = new Array(100).fill('0'); S.col = {}; for (let j = 0; j < v; j++) { a[r.ord[j]] = r.c; if (r.col) S.col[r.ord[j]] = r.col; } S.c = a.join(''); return; }
+      const f = r.from.split(''); for (let j = 0; j < v; j++) f[r.x ? r.max - 1 - j : r.a + j] = r.c; S.dm.rows[r.ri].c = f.join(''); });
+    const words1 = (r, v) => /%<\/span>/.test(m.ask) ? `${v}%` : r.by === 25 ? `${v / 25} part${v === 25 ? '' : 's'}` : r.d === 100 && v > 9 ? `${Math.floor(v / 10)} full column${v < 20 ? '' : 's'}${v % 10 ? ` and ${v % 10} more` : ''}` : UNIT[r.d] ? words(v, r.d) : `${v} part${v === 1 ? '' : 's'}`;
+    return { move: true, m, ask: m.x ? m.ask.replace(/ Tap the grid\.$/, ' Tap them.') : m.ask, paint,
+      start: S => { const B = S.dm; Object.assign(S, cl(m.Z)); S.rev = {}; S.gl = []; S.tm = { t: 'shade', on: {} }; m.R.forEach(r => { S.tm.on[r.ri] = 0; });
+        if (S.dm) S.dm.rows.forEach((r, i) => { const b = B && B.rows && B.rows[i]; ['val', 'over', 'under', 'pt', 'ring', 'end'].forEach(q => { if (!b || !b[q]) delete r[q]; }); if (r.lab && !(b && b.lab) && !/^\d+(\.\d+)?%?$/.test(r.lab)) delete r.lab; }); if (S.dm) delete S.dm.note; paint(S); },
+      check: S => { const r = m.R.find(q => S.tm.on[q.ri] !== q.n); if (!r) return true; const v = S.tm.on[r.ri]; if (!v) return m.x ? 'Tap the shaded parts to cross them out.' : m.R.length > 1 ? 'One grid is still empty.' : 'Tap the grid to shade it.';
+        if (r.a && r.a + r.n === r.d && v < r.n) return 'Some parts are still empty.'; return `You ${m.x ? 'crossed out' : 'shaded'} ${words1(r, v)}. Count again.`; } };
+  }
+  function shadeDraw(ctx) {
+    const HD = TK.hand; if (!HD || !HD.on(ctx)) return; const s = ctx.s, t = ctx.dplan.steps[ctx.tr.k].try; if (!t || !t.m) return; const svg = ctx.svg(), M = svg.getScreenCTM(), k = M ? M.a : 1, vb = svg.viewBox.baseVal, T = [], C = {};
+    t.m.R.forEach(r => { const B = [], q = i => svg.querySelector(t.m.dgm ? `[data-u="${r.ord[i]}"]` : `[data-id="p${r.ri}_${i}"]`); for (let i = 0; i < r.max; i++) { const e = q(i); if (e) { const b = e.getBBox(); B.push([b.x, b.y, b.width, b.height, i]); } } C[r.ri] = B; if (!B.length) return;
+      const x0 = Math.min(...B.map(b => b[0])), y0 = Math.min(...B.map(b => b[1])), x1 = Math.max(...B.map(b => b[0] + b[2])), y1 = Math.max(...B.map(b => b[1] + b[3])); T.push({ q: r.ri, b: [x0 - 7 / k, y0 - 7 / k, x1 - x0 + 14 / k, y1 - y0 + 14 / k], k: 'ring', l: 'The grid', f: null });
+      r._set = v => { v = clamp(v, 0, r.x ? r.max : r.max - r.a); if (v === s.tm.on[r.ri]) return false; s.tm.at = r.ri; s.tm.on[r.ri] = v; t.paint(s); }; });
+    // + and -: 1 part more or less, in the row touched last; beside the picture, or under it
+    { const L = t.m.R, r = L.find(z => z.ri === s.tm.at) || L[0], E = [...svg.querySelectorAll(t.m.dgm ? '.g-edge' : '[data-id^="e"]')].map(e => e.getBBox()), z = 54 / k, g = 16 / k; if (E.length) {
+      const x0 = Math.min(...E.map(b => b.x)), y0 = Math.min(...E.map(b => b.y)), x1 = Math.max(...E.map(b => b.x + b.width)), y1 = Math.max(...E.map(b => b.y + b.height)), rt = vb.x + vb.width - x1 >= z + g, lf = x0 - vb.x >= z + g, un = vb.y + vb.height - y1 >= z + g / 2, ab = y0 - vb.y >= z + g / 2, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+      const P2 = rt || lf ? [[rt ? x1 + g : x0 - g - z, cy - z - 6 / k], [rt ? x1 + g : x0 - g - z, cy + 6 / k]] : un || ab ? [[cx + 6 / k, un ? y1 + g / 2 : y0 - g / 2 - z], [cx - z - 6 / k, un ? y1 + g / 2 : y0 - g / 2 - z]] : null;
+      if (P2) T.push({ q: r.ri, up: 1, b: [...P2[0], z, z], k: 'plus', l: r.by > 1 ? 'Shade 1 more column' : 'Shade 1 more part', f: () => r._set(s.tm.on[r.ri] + r.by) }, { q: r.ri, b: [...P2[1], z, z], k: 'minus', l: 'Shade 1 less', f: () => r._set(s.tm.on[r.ri] - r.by) }); } }
+    const hit = (p, ri) => { let best = null, d = 1e9; t.m.R.forEach(r => { if (ri != null && r.ri !== ri) return; (C[r.ri] || []).forEach(b => { const dx = Math.max(b[0] - p[0], 0, p[0] - b[0] - b[2]), dy = Math.max(b[1] - p[1], 0, p[1] - b[1] - b[3]), e = dx * dx + dy * dy; if (e < d) { d = e; best = [r, b[4], Math.sqrt(e) * k]; } }); }); return best; };
+    const val = (r, i) => Math.ceil((r.x ? r.max - i : i - r.a + 1) / r.by) * r.by, go = (r, v) => { if (v === s.tm.on[r.ri] || v < 0) return; ctx.act(() => { r._set(v); }); }; let D = ctx._shD;
+    HD.show(ctx, T, {
+      down: (p, e) => { const h = e.target.closest && e.target.closest('[data-hd]'); if (h && ctx._hand[+h.dataset.hd] && ctx._hand[+h.dataset.hd].f) return false; const b = hit(p); if (!b || b[2] > 30) return false; const v = val(b[0], b[1]); D = ctx._shD = { ri: b[0].ri }; go(b[0], v === s.tm.on[b[0].ri] ? v - b[0].by : v); },
+      move: p => { const G = ctx._shD; if (!G) return; const b = hit(p, G.ri); if (!b) return; if (G.at == null) { G.at = b[1]; return; } if (b[1] === G.at) return; G.at = b[1]; go(b[0], Math.max(0, val(b[0], b[1]))); },
+      up: () => { ctx._shD = null; } });
+  }
+
   const def = {
     key: 'decimalgrid', fluid: 'both', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
     winW: (ctx, AW) => Math.min(ctx.s.G > 1 ? 1000 : 760, AW * 0.55),
@@ -136,7 +300,11 @@
     col0: () => ({}),
     // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). The amount shown stays a "?" when it is the answer;
     // a set-up that shows none of the problem's numbers opens with the problem's first one
-    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    demo(ctx, P) { const d = this.demo0(ctx, P); return d && ctx.start ? shadeHands(d, JSON.parse(ctx.start), P) : d; },
+    // "300 people chose a color. Red is 20%. How many chose red?" is 20% of 300
+    demo0(ctx, P) { const am = P && (String(P.text || '').match(/%/g) || []).length === 1 && String(P.text).match(/^\W*(\d+) (?:people|children|students|pupils)\b\D*(\d+)%.*\bhow many\b/i); if (am) P = Object.assign({}, P, { text: `${am[2]}% of ${am[1]} = ` });
+      if (P && /\d% (?:of|= QR|(?:and|or) \d+% of)/.test(P.text || '')) { try { const g = gridMore(ctx, P); if (g) return g; } catch (e) { /* the shared steps below */ } }
+      const d = TK.FracShow ? TK.FracShow.demo(ctx) : null; if (d && d.steps && d.steps.length) return d; try { return gridMore(ctx, P); } catch (e) { return d; } },
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;
       const s = def.init(c0), v = count(s) / s.n, t0 = (p.tr || [])[0], given = X.says(p), c = Object.assign({}, c0, { _c0: c0 });
@@ -194,7 +362,7 @@
       return out;
     },
     note(ctx) {
-      if (ctx.s.dm) return '';   // Show me has its own words
+      if (ctx.s.dm || (ctx.s.dgm && ctx.mode === 'show')) return '';   // Show me has its own words
       const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), on = ctx.shown('d'), bits = [];
       if (a && b) bits.push(`${dec(a, n)} + ${dec(b, n)} = ${on ? dec(t, n) : '?'}`);
       else if (on && !ctx.dplan && n >= 100 && t && t % (n / 10) === 0) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
@@ -203,7 +371,8 @@
     },
     summary: ctx => { const s = ctx.s; return { grid: s.n, wholes: s.G, shaded: count(s, 1), shaded2: count(s, 2), decimal: dec(count(s), s.n), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
+      { const r = ctx.tr, y = r && !r.done && !r.k && ctx.dplan && ctx.dplan.steps[0].try; if (y && y.open && !ctx.s.dm) y.open(ctx.s); }      // Try it opens on the empty grid of step 1, not on the shaded one
+      if (TK.FracShow && TK.FracShow.draw(ctx)) { shadeDraw(ctx); return; }
       fitRoom(ctx); ctx._ra = ctx.s._a;
       const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n;
       let g = '';
@@ -222,8 +391,9 @@
             `<text x="${cx}" y="${ty + 1}" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">1 whole</text></g>`;
         }
       }
+      if (s.gl && s.gl.length && ctx.mode === 'show') s.gl.forEach(l => { const w = (l.x1 - l.x0) * L.S / 10, up = l.x1 - l.x0 < 2 && String(l.t).length > 1, f = up ? Math.min(w * 0.72, L.SY * 0.8 / String(l.t).length / 0.6) : Math.min(l.x1 - l.x0 < 2 ? 70 : 150, w * 0.86 / Math.max(1, String(l.t).length * 0.6)), X = l.x0 * L.S / 10 + w / 2, Y = L.SY * (l.y || 0.5); g += `<text class="dg-gl" x="${X}" y="${Y}"${up ? ` transform="rotate(-90 ${X} ${Y})"` : ''} font-size="${f}" font-weight="800" fill="${GC[l.c]}" stroke="#fff" stroke-width="${f / 7}" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" dominant-baseline="central" pointer-events="none">${esc(String(l.t))}</text>`; });
       v.box.innerHTML = `<svg viewBox="${-MX} ${-MT} ${L.W + 2 * MX} ${L.H + MT + MX}" xmlns="${NS}" role="img" aria-label="Decimal grid">${g}</svg>`;
-      size(ctx, L.W + 2 * MX, L.H + MT + MX);
+      size(ctx, L.W + 2 * MX, L.H + MT + MX); shadeDraw(ctx);
       this.remember(ctx);
     },
     parts: '[data-u]', partLabel: (ctx, el) => `${UNIT[ctx.s.n][0].toUpperCase() + UNIT[ctx.s.n].slice(1)} ${+el.dataset.u % ctx.s.n + 1}${ctx.s.G > 1 ? ' of whole ' + (Math.floor(+el.dataset.u / ctx.s.n) + 1) : ''}`,

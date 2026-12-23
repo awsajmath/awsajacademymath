@@ -369,7 +369,7 @@
     const takeS = `${wb ? wh(wb) : ''}${wb && rb ? ' and ' : ''}${rb ? rb + ' ' + U(D, rb) : ''}`;
     if (!brk) st.push({ say: `Take away ${Gg(nT(b))}: cross out ${takeS}.`, D: Object.assign({}, out, { notes: [out.notes[0]] }) });
     st.push({ say: `${brk ? `${mxT(ca, D)} = ${wa - 1 ? wa - 1 + ' ' : ''}${ra + D}/${D}. Take away ${takeS}. ` : ''}${Aa(res)} is left.` + TK.EQ.end(brk ? `There were not enough ${U(D, 2)}, so 1 whole was broken into ${D} ${U(D, D)}.` : `Take away the wholes, then the parts.`, brk ? `Break a whole when the parts run out.` : `${B(nT(a))} take away ${B(nT(b))} is ${B(res)}.`), D: out });
-    return { kind: 'D', st, eq: done => [EQ.g(nH(a)), EQ.op('-'), EQ.g(nH(b)), EQ.op('='), EQ.a(mxH(c, D), done)], ans: { c, d: D, form: ex.imp ? 'improper' : 'mixed' }, tr: { kind: 'D', d: D, nW: nA, a: ca, b: cb } };
+    return { kind: 'D', st, nb: nT(b), eq: done => [EQ.g(nH(a)), EQ.op('-'), EQ.g(nH(b)), EQ.op('='), EQ.a(mxH(c, D), done)], ans: { c, d: D, form: ex.imp ? 'improper' : 'mixed' }, tr: { kind: 'D', d: D, nW: nA, a: ca, b: cb } };
   }
   function planE(f, n, D, ex) {   // multiply: equal groups
     const cf = cOf(f, D), c = cf * n, wf = f.w, rf = cf - wf * D, nW = Math.max(1, Math.ceil(c / D));
@@ -445,14 +445,80 @@
     const tr = pl0.tr;
     tr.ans = pl0.ans; tr.choices = choicesOf(pl0.ans, tr);
     return {
-      kind: pl0.kind, steps: frameSteps(pl0.st), tr,
+      kind: pl0.kind, steps: frameSteps(pl0.st).map((x, i) => Object.assign(x, { try: () => tryOwn(pl0, i, P) })), tr, openM: bareV(pl0.st[0].D, true),
       eq: done => {
         const s = ctx.s || S0, fin = done || (ctx.mode === 'try' && s.tr && (s.tr.done || s.all));
         const parts = pl0.eq(fin);
-        if (ctx.mode === 'try' && !fin) parts[parts.length - 1] = `<span class="eq-a" style="border-style:dashed;border-color:${C.q};color:${C.q}">?</span>`;
+        if (ctx.mode === 'try' && !ctx.tr && !fin) parts[parts.length - 1] = `<span class="eq-a" style="border-style:dashed;border-color:${C.q};color:${C.q}">?</span>`;
         return parts.join('');
       },
     };
+  }
+  /* ---------------- Try it, one step at a time (Tim, 23 Dec). The student makes the number (tap or drag: shaded up to there),
+     rings each full whole, and crosses out what goes. s.dm holds the picture; s.dm.mv the move on it:
+     { t: 'shade' | 'x', c0, c1 (the codes of each group, one letter a part: at the start, and the step's own) } or { t: 'ring', n } */
+  const flat = V => V.groups.map(g => g.wh.map(w => w.c).join(''));
+  const putC = (V, C) => { V.groups.forEach((g, j) => g.wh.forEach((w, k) => { w.c = C[j].slice(k * V.d, k * V.d + V.d); })); return V; };
+  const bareV = (V, keep) => { const X = JSON.parse(JSON.stringify(V)); delete X.notes; delete X.legend; delete X.arrow; X.groups.forEach(g => { g.wh.forEach(w => { const c = w.c; Object.keys(w).forEach(k => delete w[k]); w.c = keep ? c.replace(/g/g, 'o') : 'w'.repeat(c.length); }); }); return X; };
+  const offs = (a, b) => [...b].map((x, i) => (x !== a[i] ? i : -1)).filter(i => i >= 0);
+  function tryOwn(p, i, P) {
+    const X = TK.FracShow, tr = p.tr, d = tr.d, k = p.kind, st = p.st, V = st[i].D, last = i === st.length - 1, t = st[i].say.replace(/<span class="dm-(whyl|echo)".*$/, ''), txt = String((P && P.text) || '');
+    const A = p.ans, fb = (c, imp) => { const w = Math.floor(c / d), n = c % d; return imp ? `\u0001${c}/${d}\u0002` : `${w || !n ? `[[${w}]]` : ''}${w && n ? ' ' : ''}${n ? `\u0001${n === w ? '0' + n : n}/${d}\u0002` : ''}`; };
+    const fin = z => (z && z.ask ? Object.assign(z, { ask: X.boxFr(X.H(z.ask)) }) : z), NW = x => `<span style="white-space:nowrap">${x}</span>`;
+    // the sum in the words of the equation strip: "2 1/3 + 5/9"
+    const sum = { C: () => `${mxT0(st[0], 0)} + ${mxT0(st[0], 1)}`, D: () => `${mxT0(st[0], 0)} − ${p.nb}`, E: () => t.split(' = ')[0].replace(/^.*So /, '') }[k];
+    const conv = x => x.replace(/(\d+)\/(\d+) = (\d+)\/(\d+)/g, (m, a, b, c, e) => `${a}/${b} = \u0001${c}/${e}\u0002`);
+    // make the number: every part of it is shaded by hand
+    const shade = (V0, ask, box) => fin({ move: true, ask: `${ask} ${box ? '' : ''}Tap or drag to shade.`, start: S => { S.dm = V0(); },
+      check: S => { const m = S.dm.mv, C = flat(S.dm); for (let j = 0; j < C.length; j++) { const n = offs(m.c0[j], C[j]).length, w = offs(m.c0[j], m.c1[j]).length; if (n === w) continue; const l = m.lab && m.lab[j] && C.length > 1 ? `Look at ${X.H(m.lab[j])}. ` : ''; return l + (!n ? 'Tap a part to shade it.' : `You ${m.t === 'x' ? 'crossed out' : 'shaded'} ${X.H(mxT(n, d))}. ${n < w ? 'We need more.' : 'That is too many.'}`); } return true; } });
+    const from = (V0, V1, x, lab) => () => { const S = JSON.parse(JSON.stringify(V0)); S.mv = { t: x || 'shade', c0: flat(V0), c1: flat(V1), lab }; return S; };
+    const labs = [mxT0(st[0], 0), k === 'C' ? mxT0(st[0], 1) : ''];
+    if (i === 0) {
+      if ((k === 'A' || k === 'B') && /\b(shown|shaded|shows?|picture)\b/i.test(txt)) return fin({ ask: `Count the shaded parts: [[${tr.a}]]. Each part is 1/${d}.`, hint: 'Count again.' });
+      const V0 = bareV(V); if (k === 'C') V0.groups.forEach((g, j) => { g.lab = labs[j]; }); const w = k === 'E' ? t.replace(/ Make group 1: /, ' Show 1 group: ') : conv(t);
+      return shade(from(V0, V, 'shade', labs), w);
+    }
+    if (k === 'A') { const w = Math.floor(tr.a / d), r = tr.a % d, R = Array.from({ length: w }, (_, z) => (z + 1) * d);
+      return last ? fin({ ask: `${r ? `Count on ${r} more.` : `Count all the ${U(d, 2)}.`} ${NW(`${mxT(tr.a, d)} = ${fb(tr.a, true)}`)}`, hint: 'Count again.' }) : fin({ ask: w === 1 ? `Count the ${U(d, 2)} in 1 whole: [[${d}]].` : `Each whole is ${d} ${U(d, d)}. Count on in ${U(d, 2)}: ${R.slice(0, -1).join(', ')}, [[${R[w - 1]}]].`, hint: `Add ${d} more.` }); }
+    if (k === 'B') { const w = Math.floor(tr.a / d);
+      if (!last) return w ? { move: true, ask: X.H(`${d} ${U(d, d)} make 1 whole. Tap each full whole to ring it.`), start: S => { S.dm = JSON.parse(JSON.stringify(st[0].D)); delete S.dm.notes; S.dm.mv = { t: 'ring', n: w }; }, check: S => { const n = S.dm.groups[0].wh.filter(z => z.ring).length; return n === w ? true : !n ? 'Tap a full whole.' : `You have ${n === 1 ? '1 ring' : n + ' rings'}. Look for more full wholes.`; } } : null;
+      return fin({ ask: `Count the wholes${tr.a % d ? ' and the parts left' : ''}. ${NW(`${imT(tr.a, d)} = ${fb(tr.a)}`)}`, hint: 'Count again.' }); }
+    if (k === 'C') { if (last) { const over = (tr.a % d) + (tr.b % d), cy = over >= d && tr.a % d && tr.b % d; return fin({ ask: `${cy ? `${over} ${U(d, over)}: make 1 more whole.` : 'Put the wholes and the parts together.'} ${NW(`${sum()} = ${fb(A.c, A.form === 'improper')}`)}`, hint: 'Look at the wholes. Then the parts.' }); }
+      const wa = Math.floor(tr.a / d), wb = Math.floor(tr.b / d); let n = 0; return fin({ ask: t.replace(/(\d+ \+ \d+) = (\d+)\./, (m, a, b) => `${a} = [[${b}]].`).replace(/(\/\d+) = (\d+)\/(\d+)\./, (m, a, b, c) => `${a} = \u0001${+b === wa + wb ? '0' + b : b}/${c}\u0002${n++ ? '' : '.'}`), hint: 'Add again.' }); }
+    if (k === 'D') { const brk = /not enough/.test(st[1].say), V1 = st[i - 1].D;
+      if (brk && !last) return fin({ ask: t.replace(/= ((?:\d+ )?)(\d+)\/(\d+)\.$/, (m, w, a, b) => `= ${w}\u0001${a}/${b}\u0002.`), hint: `1 whole is ${d} ${U(d, d)}. Add them.` });
+      if (!last || brk) { const c1 = flat(V1).map(c => { const e = c.length - [...c].reverse().findIndex(z => z !== 'w'), n = tr.b; return [...c].map((z, q) => (q >= e - n && q < e ? 'x' : z)).join(''); }), V0 = JSON.parse(JSON.stringify(V1)); delete V0.notes; const V9 = putC(JSON.parse(JSON.stringify(V0)), c1);
+        const a = `Take away ${mxT(tr.b, d)}.`; return Object.assign(shade(from(V0, V9, 'x'), ''), { ask: X.boxFr(X.H(`${a} Tap or drag to cross out.${brk ? ` ${NW(`${sum()} = ${fb(A.c, A.form === 'improper')}`)}` : ''}`)) }); }
+      return fin({ ask: `Count what is left. ${NW(`${sum()} = ${fb(A.c, A.form === 'improper')}`)}`, hint: 'Count again.' }); }
+    if (k === 'E') { if (!last) return shade(from((() => { const Z = JSON.parse(JSON.stringify(st[0].D)); delete Z.notes; Z.legend = V.legend; return Z; })(), V), t.replace(/ \(.*?\)\.$/, '.').replace(/^Make/, 'Show'));
+      return fin({ ask: `Count all the parts. ${NW(`${sum()} = ${fb(A.c, A.form === 'improper')}`)}`, hint: 'Count again.' }); }
+    return null;
+  }
+  // the numbers as step 1 says them: "Make 2 1/3 and 5/9."
+  const mxT0 = (x, j) => (x.say.match(/<span class="dm-[og]">([^<]*)<\/span>/g) || []).map(z => z.replace(/<[^>]+>/g, ''))[j] || '';
+  // Try it's touch: a press or a drag on a part (before the tool's own gestures)
+  const movingM = ctx => !!(ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.s.dm && ctx.s.dm.mv), WIREM = new WeakSet();
+  function hitM(ctx, q, tap) {
+    const V = ctx.s.dm, m = V.mv, d = V.d, [g, k, i] = q.split('_').map(Number);
+    if (m.t === 'ring') { const w = V.groups[g].wh[k]; if (!tap || /w/.test(w.c)) return false; if (w.ring) delete w.ring; else w.ring = 1; return true; }
+    const C = flat(V), c0 = m.c0[g], c1 = m.c1[g], n = k * d + i, x = m.t === 'x', ok = z => (x ? /[og]/.test(c0[z]) : c0[z] === 'w'), done = offs(c0, C[g]), lt = [...c1].reverse().find(z => /[og]/.test(z)) || 'o';
+    let e = n; if (tap && done.length && (x ? done[0] : done[done.length - 1]) === n) e = x ? n + 1 : n - 1;
+    const c = [...c0].map((z, q2) => (!ok(q2) ? z : (x ? q2 >= e : q2 <= e) ? (x ? 'x' : /[og]/.test(c1[q2]) && c1[q2] !== z ? c1[q2] : lt) : z)).join(''); if (c === C[g]) return false; C[g] = c; putC(V, C); return true;
+  }
+  function wireM(ctx) {
+    const box = ctx.v.box; if (WIREM.has(box)) return; WIREM.add(box); let at = null; const stop = e => { e.stopImmediatePropagation(); e.preventDefault(); }, of = el => { const h = el && el.closest && el.closest('[data-part]'); return h && box.contains(h) ? h.dataset.part : null; };
+    box.addEventListener('pointerdown', e => { if (!movingM(ctx) || e.button) return; stop(e); const p = of(e.target); if (!p) return; at = p; try { box.setPointerCapture(e.pointerId); } catch (x) { /* */ } ctx.act(() => hitM(ctx, p, true)); }, true);
+    box.addEventListener('pointermove', e => { if (!movingM(ctx)) return; e.stopImmediatePropagation(); if (at == null) return; const p = of(document.elementFromPoint(e.clientX, e.clientY)); if (!p || p === at) return; at = p; ctx.act(() => hitM(ctx, p, false)); }, true);
+    ['pointerup', 'pointercancel', 'click', 'dblclick'].forEach(k => box.addEventListener(k, e => { if (k[0] === 'p') at = null; if (movingM(ctx)) stop(e); }, true));
+    box.addEventListener('keydown', e => { if (!movingM(ctx) || (e.key !== 'Enter' && e.key !== ' ')) return; const p = of(document.activeElement); if (!p) return; stop(e); ctx.act(() => hitM(ctx, p, true)); const n = box.querySelector(`[data-part="${p}"]`); if (n) n.focus({ preventScroll: true }); }, true);
+  }
+  // the next part to touch has the blue dashed halo
+  function haloM(ctx) {
+    const V = ctx.s.dm, m = V.mv, svg = ctx.svg(); if (!svg) return; const C = flat(V);
+    const put = (el, k) => { const b = el.getBBox(), x = b.x + b.width / 2, y = b.y + b.height / 2, h = document.createElementNS(NS, 'path'); h.setAttribute('d', el.getAttribute('d')); h.setAttribute('class', m.t === 'x' ? 'fh-halo on' : 'fh-halo'); h.setAttribute('transform', `translate(${x} ${y}) scale(${k}) translate(${-x} ${-y})`); el.parentNode.parentNode.appendChild(h); };
+    const part = (g, n) => svg.querySelector(`[data-part="${g}_${Math.floor(n / V.d)}_${n % V.d}"] path`);
+    if (m.t === 'ring') { const k = V.groups[0].wh.findIndex(w => !w.ring && !/w/.test(w.c)); if (k >= 0) { const h = document.createElementNS(NS, 'rect'), R = [0, V.d - 1].map(i => part(0, k * V.d + i)).concat(Array.from({ length: V.d }, (_, i) => part(0, k * V.d + i))).map(p => p.getBBox()), x0 = Math.min(...R.map(b => b.x)), y0 = Math.min(...R.map(b => b.y)), x1 = Math.max(...R.map(b => b.x + b.width)), y1 = Math.max(...R.map(b => b.y + b.height)); Object.entries({ x: x0 - 6, y: y0 - 6, width: x1 - x0 + 12, height: y1 - y0 + 12, rx: 12, class: 'fh-halo on' }).forEach(([a, b]) => h.setAttribute(a, b)); svg.appendChild(h); } return; }
+    C.forEach((c, g) => { if (m.c0[g] === m.c1[g]) return; const free = [...c].map((z, i) => ((m.t === 'x' ? /[og]/.test(z) : z === 'w') ? i : -1)).filter(i => i >= 0), n = m.t === 'x' ? free[free.length - 1] : free[0], el = n == null ? null : part(g, n); if (el) put(el, 0.8); });
   }
   /* ---------------- Try it (mockup F): 1 shade the first number; 2 add / take away / the other groups / ring the wholes;
      3 pick the answer. s.tr: { st, done, tc (a code a part: '' o g x), rg (the wholes ringed) } */
@@ -707,15 +773,17 @@
       // a tap in Show me leaves the steps: Try it starts at step 1
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
       // the pill row; in Show me in a short room (a Guide-panel tab) it waits behind the gear, so the picture keeps its room
-      FS.head(ctx, { kinds: SHAPES, shape, view: view || '', hide: !!s.dm && ctx.v.host.clientHeight < 380 });
+      FS.head(ctx, { kinds: SHAPES, shape, view: view || '', hide: !!ctx.tr || (!!s.dm && ctx.v.host.clientHeight < 380) });
+      if (ctx.tr && !ctx.tr.done && !ctx.tr.read && !s.dm && ctx.stp && !ctx.stp.i && ctx.dplan && ctx.dplan.openM) s.dm = JSON.parse(JSON.stringify(ctx.dplan.openM));
       if (s.dm && Array.isArray(s.dm.rows) && TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) { ctx._dmSvg = null; return; }
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; setDW(rm);
       const Hof = (lo, k) => clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : k)), lo, 1100);
       if (s.dm) {
         const H = Hof(120, 0.56); ctx._dmH = H; ctx._dmShape = shape;
-        const R = render(withView(s.dm, view), H, shape), svg = svgOf(R.g, H, 'Mixed numbers: the steps');
+        const mv = movingM(ctx), ask = ctx.tr && !ctx.tr.done && !ctx.tr.read, R = render(ctx.tr ? (ask ? Object.assign({}, s.dm, { notes: null }) : s.dm) : withView(s.dm, view), H, shape, mv ? { hit: (g, k, i) => `${g}_${k}_${i}` } : {}), svg = svgOf(R.g, H, 'Mixed numbers: the steps');
         if (ctx._dmSvg !== svg || !ctx.svg()) {
           ctx.v.box.innerHTML = svg; ctx._dmSvg = svg;
+          if (mv) { wireM(ctx); haloM(ctx); }
           const re = ctx._dmRe;
           if (re && !ctx._anim && !RMQ() && performance.now() < re.until && re.key === JSON.stringify(s.dm) + shape) ctx._anim = () => { ctx.hop = morph(ctx, re.A, re.B, true); };
         }
