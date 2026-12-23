@@ -642,6 +642,8 @@
   // the picture (viewBox 1000 wide): the number big (circled place, underlined neighbor), the rule card, the Rounding
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
+  // the arrow beside the rounded number: up in orange, down in blue (as in the Rounding tool); none when the number did not change
+  const rdArrow = (X, Y, x) => { if (Math.abs(x.n - (x.up ? x.hi : x.lo)) < 1e-9) return ''; const d = x.up ? 1 : -1; return `<path data-ud="${x.up ? 'up' : 'down'}" d="M${(+X).toFixed(1)},${Y - d * 25} l17,${d * 21} h-11 v${d * 29} h-12 v${-d * 29} h-11z" fill="${x.up ? RD.orange : RD.blue}"/>`; };
   // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
   const midSay = x => String(x.shown).includes('dh') ? String(x.midS).replace(/^(QR [\d,]+)\.(\d)0?$/, '$1 and $20 dh') : x.midS;   // "QR 6 and 50 dh", as the step says it
   function drawRoundLine(p, st) {
@@ -655,6 +657,7 @@
     if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', LF) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="${LF}" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
+    if (fin) { const t = String(ansHi ? x.hiS : x.loS); s += rdArrow(ansHi ? R0 - t.length * LF * 0.3 - 46 : L0 + t.length * LF * 0.3 + 46, NY + 62, x); }
     const nX = NX(x.n);
     if (fin) s += hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 70, ' class="ps-hop rd-ans"').svg;
     s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="16" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(Math.min(Math.max(nX, 30 + String(x.shown).length * 11), 970 - String(x.shown).length * 11), NY - (fin ? 96 : 36), x.shown, ` text-anchor="middle" font-size="${String(x.shown).length >= 7 ? 32 : 38}" font-weight="800" fill="${RD.orange}"`);
@@ -741,7 +744,8 @@
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 56, str, 'res', 36) : tx(X, NY + 62, str, ` text-anchor="middle" font-size="36" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     if (fin) { const arc = hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 60, ' class="ps-hop rd-ans"'); s += arc.svg; }
-    const nearEnd = Math.min(Math.abs(nX - L0), Math.abs(nX - R0)) < 26 * Math.max(3, x.shown.length) * 0.62;
+    const aw = String(ansHi ? x.hiS : x.loS).length * 11 + 46, AX = ansHi ? R0 - aw : L0 + aw; if (fin) s += rdArrow(AX, NY + 56, x);
+    const nearEnd = Math.min(Math.abs(nX - L0), Math.abs(nX - R0)) < 26 * Math.max(3, x.shown.length) * 0.62 || (fin && Math.abs(nX - (ansHi ? R0 : L0)) < aw + 26 + x.shown.length * 11);
     s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="15" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(nX, NY + (nearEnd ? 104 : 62), x.shown, ` text-anchor="middle" font-size="34" font-weight="800" fill="${RD.orange}"`);
     return s + '</svg>';
   }

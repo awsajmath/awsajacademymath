@@ -111,7 +111,7 @@
   // place value chart: the number, and the rounded number under it (st 4: the places from the circle up; 5: the zeros too)
   function chart(it, x0, y0, W, st, rowH) {
     const top = it.up && it.carry ? Math.max(it.top, ...Object.keys(it.rd).map(Number)) : it.top, es = []; for (let e = top; e >= it.bot; e--) es.push(e);
-    const lab = 92, pt = it.bot < 0 ? 20 : 0, cw = Math.min(132, (W - lab - pt) / es.length), full = es.every(e => tw(RR.name(e, 2), 20) < cw - 8), tot = cw * es.length + pt, x1 = x0 + Math.max(lab, (W - tot) / 2), hh = 38, fs = Math.min(46, rowH * 0.7, cw * 0.95);
+    const lab = 118, pt = it.bot < 0 ? 20 : 0, cw = Math.min(132, (W - lab - pt) / es.length), full = es.every(e => tw(RR.name(e, 2), 20) < cw - 8), tot = cw * es.length + pt, x1 = x0 + Math.max(lab, (W - tot) / 2), hh = 38, fs = Math.min(46, rowH * 0.7, cw * 0.95);
     let g = '', x = x1; const y1 = y0 + hh, y2 = y1 + rowH;
     es.forEach(e => {
       if (e === -1) { g += T(x + pt / 2, y1 + rowH / 2 + fs * 0.36, '.', { s: fs, w: 800 }) + (st >= 4 && (it.e < 0 || st >= 5) ? T(x + pt / 2, y2 + rowH / 2 + fs * 0.36, '.', { s: fs, w: 800, c: it.e >= 0 ? OFF : INK }) : ''); x += pt; }
@@ -121,7 +121,7 @@
       if (on && !(e > it.e && b === 0 && a == null)) g += T(x + cw / 2, y2 + rowH / 2 + fs * 0.36, b, { s: fs, w: 800, c: z || b !== a || e === it.e ? GR : INK, id: 'c-r' + e });
       x += cw;
     });
-    return g + T(x1 - 12, y1 + rowH / 2 + 8, 'start', { s: 22, a: 'end', c: SOFT }) + T(x1 - 12, y2 + rowH / 2 + 8, 'round', { s: 22, a: 'end', c: GR });
+    return g + T(x1 - 12, y1 + rowH / 2 + 8, 'start', { s: 22, a: 'end', c: SOFT }) + T(x1 - 12, y2 + rowH / 2 + 8, 'round', { s: 22, a: 'end', c: GR }) + (st >= 5 ? upDown(x1 - 100, y2 + rowH / 2, 36, it, 'ud') : '');
   }
   // the number line from the place below to the place above, halfway marked, the hop to the nearer end
   function line(it, x0, x1, y) {
@@ -135,6 +135,13 @@
   }
   const chip = (x, y, w, h, it, s, short) => { const up = it.up, t = it.same ? (short ? 'keep' : 'keep it') : short ? (up ? 'up' : 'rest') : up ? UP : REST; return R(x, y, w, h, { f: it.same ? HD : up ? ORF : BLF, c: it.same ? '#B9AFA2' : up ? OR : BL, sw: 4, r: 13, id: 'chip' }) + T(x + w / 2, y + h / 2 + s * 0.36, t, { s, w: 800, c: it.same ? SOFT : up ? OR : BL }); };
   const arrow = (x, y, c) => `<path d="M${f1(x)},${y}h20" stroke="${c || SOFT}" stroke-width="4.5" stroke-linecap="round"/><path d="M${f1(x + 18)},${y - 9}l13,9l-13,9z" fill="${c || SOFT}"/>`;
+
+  // did the number go up or down when it was rounded (Tim, 23 Dec): a thick arrow beside the rounded number, up in orange,
+  // down in blue; none for a number that stays as it is. x, y = its middle, h = its height
+  const moved = it => !it.same && !it.exact;
+  const upDown = (x, y, h, it, id) => { if (!moved(it)) return ''; const d = it.up ? 1 : -1, a = h / 2, w = h * 0.36, n = h * 0.13, k = y - d * (a - h * 0.42);
+    return `<path data-ud="${it.up ? 'up' : 'down'}"${id ? ` data-id="${id}"` : ''} d="M${f1(x)},${f1(y - d * a)} L${f1(x + w)},${f1(k)} H${f1(x + n)} V${f1(y + d * a)} H${f1(x - n)} V${f1(k)} H${f1(x - w)}Z" fill="${it.up ? OR : BL}" stroke="${it.up ? OR : BL}" stroke-width="2" stroke-linejoin="round"/>`; };
+  const goes = it => !moved(it) ? 'rounds to' : it.up ? 'rounds up to' : 'rounds down to';
 
   /* ---------------- the pictures. V = { kind, st, ... } -> { g, W, h }. Three shapes, the one that shows biggest in the
      room wins (render): 'w' wide (772: the number and the rule over the picture), 'n' narrow (520: stacked), 's' short (772:
@@ -158,12 +165,12 @@
     const W = DW;
     if (st >= 6) {
       // the check: the number, "rounds to", the answer, and the number line under it
-      const fs = Math.min(76, (N() ? W - 40 : 300) / numW(it, 1)), as = Math.min(80, (N() ? W - 60 : 250) / tw(it.ansS, 1)), aw = tw(it.ansS, as) + 36;
+      const gs = 27, mid = tw(goes(it), gs) + 34, room = W - 60 - mid, fs = Math.min(76, (N() ? W - 40 : room * 0.54) / numW(it, 1)), as = Math.min(80, (N() ? W - 120 : room * 0.46) / tw(it.ansS, 1)), aw = tw(it.ansS, as) + 36;
       let g, y0; const q0 = numW(it, fs), y = fs + 18;
-      if (N()) { const q = number(it, (W - q0) / 2, y, fs, { circle: true, under: true }); g = q.g + T(W / 2, y + 62, 'rounds to', { s: 28, c: SOFT }) + R((W - aw) / 2, y + 82, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(W / 2, y + 82 + as * 0.98, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 82 + as * 1.24 + 128; }
-      else { const mid = tw('rounds to', 27) + 36, x = (W - q0 - mid - aw) / 2, q = number(it, x, y, fs, { circle: true, under: true }), ax = x + q0 + mid; g = q.g + T(x + q0 + mid / 2, y - 8, 'rounds to', { s: 27, c: SOFT }) + R(ax, y - fs * 0.36 - as * 0.62, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(ax + aw / 2, y - fs * 0.36 + as * 0.36, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 146; }
-      if (S()) { const lw = 344, f2 = Math.min(80, (lw - 30) / numW(it, 1)), a2 = Math.min(72, (lw - 60) / tw(it.ansS, 1)), w2 = tw(it.ansS, a2) + 34, y2 = f2 + 16, q = number(it, (lw - numW(it, f2)) / 2, y2, f2, { circle: true, under: true }), m2 = Math.min(76, tw(it.hi, 26) / 2 + 22);
-        return { g: q.g + T(lw / 2, y2 + 56, 'rounds to', { s: 26, c: SOFT }) + R((lw - w2) / 2, y2 + 74, w2, a2 * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(lw / 2, y2 + 74 + a2 * 0.98, it.ansS, { s: a2, w: 800, c: BL, id: 'a' }) + line(it, lw + m2 - 6, W - m2 + 8, 138), W, h: Math.max(240, y2 + 78 + a2 * 1.24) }; }
+      if (N()) { const q = number(it, (W - q0) / 2, y, fs, { circle: true, under: true }); g = q.g + T(W / 2, y + 62, goes(it), { s: 28, c: SOFT }) + upDown((W - aw) / 2 - 34, y + 82 + as * 0.62, 56, it, 'ud') + R((W - aw) / 2, y + 82, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(W / 2, y + 82 + as * 0.98, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 82 + as * 1.24 + 128; }
+      else { const x = (W - q0 - mid - aw) / 2, q = number(it, x, y, fs, { circle: true, under: true }), ax = x + q0 + mid; g = q.g + upDown(x + q0 + mid / 2, y - fs * 0.36 - 22, 50, it, 'ud') + T(x + q0 + mid / 2, y - fs * 0.36 + (moved(it) ? 32 : 9), goes(it), { s: gs, c: SOFT }) + R(ax, y - fs * 0.36 - as * 0.62, aw, as * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(ax + aw / 2, y - fs * 0.36 + as * 0.36, it.ansS, { s: as, w: 800, c: BL, id: 'a' }); y0 = y + 146; }
+      if (S()) { const lw = 344, f2 = Math.min(80, (lw - 30) / numW(it, 1)), a2 = Math.min(72, (lw - 130) / tw(it.ansS, 1)), w2 = tw(it.ansS, a2) + 34, y2 = f2 + 16, q = number(it, (lw - numW(it, f2)) / 2, y2, f2, { circle: true, under: true }), m2 = Math.min(76, tw(it.hi, 26) / 2 + 22);
+        return { g: q.g + T(lw / 2, y2 + 56, goes(it), { s: 26, c: SOFT }) + upDown((lw - w2) / 2 - 26, y2 + 74 + a2 * 0.62, 50, it, 'ud') + R((lw - w2) / 2, y2 + 74, w2, a2 * 1.24, { c: BL, sw: 5, r: 16, id: 'a-box' }) + T(lw / 2, y2 + 74 + a2 * 0.98, it.ansS, { s: a2, w: 800, c: BL, id: 'a' }) + line(it, lw + m2 - 6, W - m2 + 8, 138), W, h: Math.max(240, y2 + 78 + a2 * 1.24) }; }
       const m = Math.max(74, tw(it.hi, 30) / 2 + 24); return { g: g + line(it, m, W - m, y0), W, h: y0 + 92 };
     }
     const hd = head(it, st), hh = N() ? 190 : 172;
@@ -183,7 +190,7 @@
       const x0 = 14 + ox;
       if (it.same) g += T(x0, by, it.raw, { a: 'start', s: fs, w: 800, id: id + '-k' }); else g += number(it, x0, by, fs, { circle: on, under: on, id, tap: V.tap && i === V.tapRow ? true : false }).g;
       const cx = W - colR - 40 - chW - 8, chH = Math.min(60, rh - 10), ty = cy - chH / 2;
-      if (on && !half) { g += `<g data-id="${id}-chip">${arrow(cx - 40, cy)}${chip(cx, ty, chW, chH, it, nar ? 26 : 25, nar)}</g><g data-id="${id}-arr">${arrow(cx + chW + 6, cy)}</g>`;
+      if (on && !half) { g += `<g data-id="${id}-chip">${arrow(cx - 40, cy)}${chip(cx, ty, chW, chH, it, nar ? 26 : 25, nar)}</g><g data-id="${id}-arr">${moved(it) ? upDown(cx + chW + 24, cy, Math.min(50, rh * 0.62), it) : arrow(cx + chW + 6, cy)}</g>`;
         const hit = V.end && V.target != null && it.ansS === V.target; if (hit) g += R(W - colR + 2, y + 6, colR - 8, rh - 12, { c: BL, sw: 5, r: 14, id: 'hit' + i });
         g += T(W - colR / 2, cy + as * 0.36, it.ansS, { s: as, w: 800, c: V.op || (V.target != null && !hit) || (V.steps && !V.end) ? GR : BL, id: id + '-a' }); }
       y += rh; if (!V.op && i < n - 1) g += `<path d="M14,${f1(y)}H${W - 14}" stroke="#E5DED1" stroke-width="2.5"/>`;
@@ -201,14 +208,15 @@
   // the check of several numbers: a number line each, the place below at the left end, the place above at the right end, the
   // number on it and the hop to its nearer end (green box); a table names the place of each line
   function picLines(V) {
-    const W = DW, its = V.items.filter(it => !it.same), n = its.length, tab = V.of === 'table', rh = clamp(430 / n, 62, 128), lab = its.map(it => RR.placeLabel(it.e, it.pre)), need = (tab ? Math.max(...lab.map(t => tw(t, 1))) : 0) + 2 * Math.max(...its.map(it => Math.max(tw(it.lo, 1), tw(it.hi, 1)))), s = Math.min(clamp(rh * 0.36, 24, 34), (W * 0.62 - 130) / need), half = it => it.pre && /\.\d$/.test(it.mid) ? it.mid + '0' : it.mid, lw = tab ? Math.max(...lab.map(t => tw(t, s))) + 22 : 0;
-    const ew = Math.max(...its.map(it => Math.max(tw(it.lo, s), tw(it.hi, s)))) + 24, x0 = 10 + lw + ew + 20, x1 = W - 10 - ew - 20; let g = '', y = 6;
+    const W = DW, its = V.items.filter(it => !it.same), n = its.length, tab = V.of === 'table', rh = clamp(430 / n, 62, 128), lab = its.map(it => RR.placeLabel(it.e, it.pre)), need = (tab ? Math.max(...lab.map(t => tw(t, 1))) : 0) + 2 * Math.max(...its.map(it => Math.max(tw(it.lo, 1), tw(it.hi, 1)))), s = Math.min(clamp(rh * 0.36, 24, 34), (W * 0.62 - 150) / need), ud = 34, half = it => it.pre && /\.\d$/.test(it.mid) ? it.mid + '0' : it.mid, lw = tab ? Math.max(...lab.map(t => tw(t, s))) + 22 : 0;
+    const ew = Math.max(...its.map(it => Math.max(tw(it.lo, s), tw(it.hi, s)))) + 24, x0 = 10 + lw + ud + ew + 20, x1 = W - 10 - ew - 20 - ud; let g = '', y = 6;
     its.forEach((it, i) => {
       const cy = y + rh * 0.6, nx = x0 + (x1 - x0) * it.f, ax = it.up ? x1 : x0, tk = clamp(rh * 0.12, 8, 14), id = 'v' + i, bh = s * 1.45;
       if (tab) g += T(10, cy + s * 0.36, lab[i], { a: 'start', s, w: 800, c: BL });
       g += `<path d="M${f1(x0)},${f1(cy)}H${f1(x1)}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
       for (let k = 0; k <= 10; k++) { const x = x0 + (x1 - x0) * k / 10, b = k % 5 === 0; g += `<path d="M${f1(x)},${f1(cy - (b ? tk : tk * 0.55))}v${f1(b ? tk * 2 : tk * 1.1)}" stroke="${INK}" stroke-width="${b ? 4 : 2.5}"/>`; }
       [[it.lo, x0 - 20 - ew / 2, !it.up], [it.hi, x1 + 20 + ew / 2, it.up]].forEach(([t, x, on]) => { g += (on ? R(x - ew / 2 + 2, cy - bh / 2, ew - 4, bh, { f: GRF, c: GR, sw: 4, r: 10, id: id + '-box' }) : '') + T(x, cy + s * 0.36, t, { s, w: 800, c: on ? GR : INK, id: on ? id + '-a' : '' }); });
+      g += upDown(it.up ? W - 22 : lw + 26, cy, Math.min(46, rh * 0.6), it, id + '-ud');
       g += T((x0 + x1) / 2, cy + tk + s * 0.72, n > 4 ? half(it) : `halfway ${half(it)}`, { s: s * 0.76, c: SOFT });
       if (!it.exact) { const far = Math.abs(ax - nx), h = clamp(far * 0.3, 10, rh * 0.2), e = ax + (it.up ? -5 : 5), d = it.up ? 1 : -1; g += `<path data-id="${id}-hop" d="M${f1(nx)},${f1(cy - 10)} Q${f1((nx + ax) / 2)},${f1(cy - 12 - h * 1.6)} ${f1(e)},${f1(cy - 9)}" fill="none" stroke="${GR}" stroke-width="5" stroke-linecap="round"/><path data-id="${id}-tip" d="M${f1(e + d * 4)},${f1(cy - 2)} l${-d * 15},${-4} l${d * 9},${-12}z" fill="${GR}"/>`; }
       const w = tw(it.raw, s), up = it.up ? -1 : 1, lx = clamp(nx + (it.exact ? 0 : up * w * 0.5), x0 + w / 2 - 14, x1 - w / 2 + 14);
@@ -220,28 +228,28 @@
   // several estimates: a, b, c, d: one sum a row
   function picEsts(V) {
     const W = DW, n = V.rows.length, nar = N(), rh = S() ? 66 : clamp((nar ? 520 : 400) / n, 92, 140); let g = '', y = 6;
-    V.rows.forEach((r, i) => { const on = i < V.on, q = r.items.map(it => it.raw).join(` ${r.op} `), a = r.items.map(it => it.ansS).join(` ${r.op} `), cy = y + rh / 2, qs = Math.min(44, (nar ? W - 40 : 270) / tw(q, 1)), s = Math.min(46, (nar ? W - 90 : 390) / tw(`${a} = ${r.ansS}`, 1.08));
+    V.rows.forEach((r, i) => { const on = i < V.on, q = r.items.map(it => it.raw).join(` ${r.op} `), a = r.items.map(it => it.ansS).join(` ${r.op} `), cy = y + rh / 2, qs = Math.min(44, (nar ? W - 40 : 270) / tw(q, 1)), s = Math.min(46, (nar ? W - 90 : 390) / (tw(`${a} = ${r.ansS}`, 1.08) + 0.62 * r.items.filter(moved).length));
       if (i === V.on - 1) g += R(4, y + 2, W - 8, rh - 4, { f: '#FFF9E6', r: 14, id: 'row' });
       g += nar ? T(20, cy - 10, q, { a: 'start', s: qs, w: 800 }) : T(18, cy + qs * 0.36, q, { a: 'start', s: qs, w: 800 });
-      if (on) { const x = nar ? 62 : 350, by = nar ? cy + 40 : cy + s * 0.36, w = tw(a + ' = ', s); g += `<g data-id="n${i}-arr">${arrow(x - 42, by - s * 0.34)}</g>` + T(x, by, a + ' =', { a: 'start', s, w: 800, c: GR, id: `n${i}-m` }) + T(x + w + tw(r.ansS, s) / 2 + 12, by, r.ansS, { s, w: 800, c: BL, id: `n${i}-a` }); }
+      if (on) { const x = nar ? 62 : 350, by = nar ? cy + 40 : cy + s * 0.36, w = tw(a + ' = ', s) + 0.62 * s * r.items.filter(moved).length; let xx = x, m = ''; r.items.forEach((it, j) => { if (j) { m += T(xx + s * 0.6, by, r.op, { s, w: 800, c: GR }); xx += s * 1.2; } if (moved(it)) { m += upDown(xx + s * 0.24, by - s * 0.34, s * 0.8, it); xx += s * 0.62; } m += T(xx, by, it.ansS, { a: 'start', s, w: 800, c: GR }); xx += tw(it.ansS, s); }); m += T(xx + s * 0.6, by, '=', { s, w: 800, c: GR }); g += `<g data-id="n${i}-arr">${arrow(x - 42, by - s * 0.34)}</g>` + `<g data-id="n${i}-m">${m}</g>` + T(x + w + tw(r.ansS, s) / 2 + 12, by, r.ansS, { s, w: 800, c: BL, id: `n${i}-a` }); }
       y += rh; if (i < n - 1) g += `<path d="M14,${f1(y)}H${W - 14}" stroke="#E5DED1" stroke-width="2.5"/>`; });
     return { g, W, h: y + 4 };
   }
   // the table: one number rounded to each place, a row a place; every digit to the right of the circle is a green 0
   function picTable(V) {
     const W = DW - 12, x0 = 6, its = V.items, dec = its[0].bot < 0, nar = N(), top = Math.max(...its.map(i => i.top), ...its.map(i => Math.max(...Object.keys(i.rd).map(Number)))), es = []; for (let e = top; e >= its[0].bot; e--) es.push(e);
-    const lab = its.map(i => RR.placeLabel(i.e, i.pre)), ls = dec ? (nar ? 19 : 22) : 27, lw = Math.max(nar ? 112 : 130, ...lab.map(t => tw(t, ls) + 22)), pt = dec ? 14 : 0, wl = Math.max(...its.map(i => tw(i.ansS, 1)), tw(its[0].raw, 0.85)), ww = clamp(wl * 32 + 22, nar ? 120 : 140, W * 0.27), cw = Math.min(112, (W - lw - ww - pt) / es.length), rh = S() ? clamp(250 / (its.length + 1), 42, 60) : clamp((nar ? 470 : 340) / (its.length + 1), 46, 82), fs = Math.min(40, rh * 0.68, cw * 0.86), hh = 38, tot = lw + ww + pt + cw * es.length, X = x0 + (W - tot) / 2;
-    const full = es.every(e => tw(RR.name(e, 2), 19) < cw - 6), px = []; let x = X + lw; es.forEach(e => { if (e === -1) { px['.'] = x + pt / 2; x += pt; } px[e] = x + cw / 2; x += cw; }); const xe = x, rid = V.on, ws = Math.min(32, (ww - 18) / wl);
+    const lab = its.map(i => RR.placeLabel(i.e, i.pre)), ls = dec ? (nar ? 19 : 22) : 27, lw = Math.max(nar ? 112 : 130, ...lab.map(t => tw(t, ls) + 22)), pt = dec ? 14 : 0, wl = Math.max(...its.map(i => tw(i.ansS, 1)), tw(its[0].raw, 0.85)), ww = clamp(wl * 32 + 54, nar ? 136 : 160, W * 0.3), cw = Math.min(112, (W - lw - ww - pt) / es.length), rh = S() ? clamp(250 / (its.length + 1), 42, 60) : clamp((nar ? 470 : 340) / (its.length + 1), 46, 82), fs = Math.min(40, rh * 0.68, cw * 0.86), hh = 38, tot = lw + ww + pt + cw * es.length, X = x0 + (W - tot) / 2;
+    const full = es.every(e => tw(RR.name(e, 2), 19) < cw - 6), px = []; let x = X + lw; es.forEach(e => { if (e === -1) { px['.'] = x + pt / 2; x += pt; } px[e] = x + cw / 2; x += cw; }); const xe = x, rid = V.on, ws = Math.min(32, (ww - 50) / wl);
     let y = 6, g = R(X, y, tot, hh, { f: HD, r: 0 }) + T(X + 10, y + 27, 'Round to', { s: 20, a: 'start' }) + T(xe + ww / 2, y + 27, 'We write', { s: 20 }); es.forEach(e => { g += T(px[e], y + 27, full ? RR.name(e, 2).replace(/^./, c => c.toUpperCase()) : SHORT[e], { s: full ? 19 : Math.min(22, cw / 2.4) }); }); y += hh;
     const base = y, mid = () => y + rh / 2;
-    g += R(X, y, tot, rh, { r: 0 }) + T(X + 10, mid() + 7, lw < 146 ? 'number' : 'the number', { s: 20, a: 'start', c: SOFT }) + T(xe + ww / 2, mid() + ws * 0.32, its[0].raw, { s: ws * 0.85 }); es.forEach(e => { if (its[0].dig[e] != null && !(its[0].pad && e === its[0].e)) g += T(px[e], mid() + fs * 0.36, its[0].dig[e], { s: fs, w: 800 }); }); if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800 }); y += rh;
+    g += R(X, y, tot, rh, { r: 0 }) + T(X + 10, mid() + 7, lw < 146 ? 'number' : 'the number', { s: 20, a: 'start', c: SOFT }) + T(xe + 34 + (ww - 34) / 2, mid() + ws * 0.32, its[0].raw, { s: ws * 0.85 }); es.forEach(e => { if (its[0].dig[e] != null && !(its[0].pad && e === its[0].e)) g += T(px[e], mid() + fs * 0.36, its[0].dig[e], { s: fs, w: 800 }); }); if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800 }); y += rh;
     its.forEach((it, i) => { const on = i < V.on, cur = i === rid - 1; g += R(X, y, tot, rh, { f: cur ? '#FFF9E6' : '#fff', r: 0 }) + T(X + 10, mid() + ls * 0.36, lab[i], { s: ls, a: 'start', w: 800, c: on ? BL : OFF });
       if (on && cur && V.half) { es.forEach(e => { const d = it.dig[e]; if (d == null) return; if (e === it.e) { const r = Math.min(rh * 0.44, cw * 0.48); g += `<path data-id="t${i}-c" d="M${f1(px[e])},${f1(mid() - r)} A${f1(r)},${f1(r)} 0 1 0 ${f1(px[e] + 0.1)},${f1(mid() - r)}" fill="#fff" stroke="${BL}" stroke-width="4"/>`; }
         if (e === it.e - 1) g += `<path data-id="t${i}-u" d="M${f1(px[e] - fs * 0.36)},${f1(mid() + fs * 0.48)}h${f1(fs * 0.72)}" stroke="${OR}" stroke-width="5" stroke-linecap="round"/>`; g += T(px[e], mid() + fs * 0.36, d, { s: fs, w: 800, c: e === it.e ? BL : e === it.e - 1 ? OR : INK, id: `t${i}-d${e}` }); }); if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800 }); }
       else if (on) { es.forEach(e => { const z = e < it.e, d = it.rd[e]; if (d == null) return; if (z) g += R(px[e] - cw / 2 + 4, y + 5, cw - 8, rh - 10, { f: GRF, r: 7, id: `t${i}-z${e}` });
         if (e === it.e) { const r = Math.min(rh * 0.44, cw * 0.48); g += `<path data-id="t${i}-c" d="M${f1(px[e])},${f1(mid() - r)} A${f1(r)},${f1(r)} 0 1 0 ${f1(px[e] + 0.1)},${f1(mid() - r)}" fill="#fff" stroke="${BL}" stroke-width="4"/>`; }
         g += T(px[e], mid() + fs * 0.36, d, { s: fs, w: 800, c: z ? GR : e === it.e ? BL : INK, id: `t${i}-d${e}` }); });
-      if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800, c: it.e >= 0 ? OFF : INK }); g += T(xe + ww / 2, mid() + ws * 0.36, it.ansS, { s: ws, w: 800, c: V.steps && !V.end ? GR : BL, id: `t${i}-a` }); }
+      if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800, c: it.e >= 0 ? OFF : INK }); g += upDown(xe + 20, mid(), Math.min(40, rh * 0.62), it, `t${i}-ud`) + T(xe + 34 + (ww - 34) / 2, mid() + ws * 0.36, it.ansS, { s: ws, w: 800, c: V.steps && !V.end ? GR : BL, id: `t${i}-a` }); }
       if (V.tap && !on) g += `<rect data-hit="row" data-i="${i}" x="${f1(X)}" y="${f1(y)}" width="${f1(tot)}" height="${f1(rh)}" fill="transparent" aria-label="Round to ${lab[i]}"/>` + (i === V.on ? T(X + lw + (xe - X - lw) / 2, mid() + 9, 'Tap to round', { s: 25, c: OR }) : '');
       y += rh; });
     for (let k = 0; k <= its.length; k++) g += `<path d="M${f1(X)},${f1(base + k * rh)}H${f1(xe + ww)}" stroke="#c9c0b2" stroke-width="2"/>`;
@@ -281,9 +289,9 @@
       if (V.st === 2) q.draw($('n-u'), { ms: 550 }).fade($('ln'));
       if (V.st === 3) q.light($$(['r-' + side])).appear($$(['h-ball', 'h-d']), { gap: 0 }).light($('h-' + side), { with: true }).roll($('h-roll'), { r: 13, fill: it.up ? OR : BL, ms: 1000 }).draw($('h-arr')).fade($('h-tip'));
       if (V.st === 4) { const hi = Object.keys(it.rd).map(Number).filter(e => e > it.e).sort((a, b) => b - a), t = $('c-r' + it.e); q.fade($$(hi.filter(e => it.rd[e] === it.dig[e]).map(e => 'c-r' + e))); if (t) { if (it.up) q.swap(t, String(it.dig[it.e])); else q.light($('c-b' + it.e)); } q.appear($$(hi.filter(e => it.rd[e] !== it.dig[e]).reverse().map(e => 'c-r' + e))); }
-      if (V.st === 5) { zs.forEach(e => { const t = $('n-d' + e); if (t) { q.fade($('n-zb' + e), { ms: 200 }); q.swap(t, String(it.dig[e] == null ? 0 : it.dig[e]), { with: true }); } if ($('c-r' + e)) q.appear($$(['c-r' + e]), { with: true }); }); q.fade($('lz')); }
-      if (V.st === 6) { q.fade($$(['l-dot', 'l-n'])); if ($('l-hop')) q.hop($$(['l-hop']), { show: [$$(['l-tip', 'l-box'])], fill: OR }); q.fade($$(['a-box', 'a'])); }
-    } else if (V.kind === 'table') { const from = prev ? prev.on : 0; for (let i = from; i < V.on; i++) { const it = V.items[i], zs = Object.keys(it.rd).map(Number).filter(e => e < it.e).sort((a, b) => b - a); q.draw($(`t${i}-c`), { ms: 500 }); zs.forEach(e => q.appear($$([`t${i}-z${e}`, `t${i}-d${e}`]), { gap: 0, ms: 240 })); q.fade($(`t${i}-a`)); } }
+      if (V.st === 5) { zs.forEach(e => { const t = $('n-d' + e); if (t) { q.fade($('n-zb' + e), { ms: 200 }); q.swap(t, String(it.dig[e] == null ? 0 : it.dig[e]), { with: true }); } if ($('c-r' + e)) q.appear($$(['c-r' + e]), { with: true }); }); q.fade($$(['lz', 'ud'])); }
+      if (V.st === 6) { q.fade($$(['l-dot', 'l-n'])); if ($('l-hop')) q.hop($$(['l-hop']), { show: [$$(['l-tip', 'l-box'])], fill: OR }); q.fade($$(['ud', 'a-box', 'a'])); }
+    } else if (V.kind === 'table') { const from = prev ? prev.on : 0; for (let i = from; i < V.on; i++) { const it = V.items[i], zs = Object.keys(it.rd).map(Number).filter(e => e < it.e).sort((a, b) => b - a); q.draw($(`t${i}-c`), { ms: 500 }); zs.forEach(e => q.appear($$([`t${i}-z${e}`, `t${i}-d${e}`]), { gap: 0, ms: 240 })); q.fade($$([`t${i}-ud`, `t${i}-a`])); } }
     else if (V.kind === 'ests') { const i = V.on - 1; q.fade($(`n${i}-arr`)).fade($(`n${i}-m`)).appear($(`n${i}-a`)); }
     else { const n = V.items.length, i = V.on - 1;
       if (V.op && V.on > n) { const s = []; for (let k = 0; k <= n * 2; k++) s.push('s' + k); q.appear($$(s), { gap: 180 }).fade($$(['a-box', 'a'])); }
