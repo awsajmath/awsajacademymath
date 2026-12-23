@@ -21293,6 +21293,48 @@
     "choices": [],
     "form": null
    }
+  },
+  {
+   "sig": "55a2f0eb138c",
+   "q": "Circle all the numbers with a 3 worth 30,000.",
+   "seen_in": "quiz-g5-priority/w02 5",
+   "why": "8,130,562 also has a 3 worth 30,000; the key left it out.",
+   "mark": [
+    "2,437,105",
+    "8,130,562",
+    "5,031,284"
+   ],
+   "note": "",
+   "full": "2,437,105, 8,130,562 and 5,031,284",
+   "online": {
+    "form_prompt": "Circle all the numbers with a 3 worth 30,000.",
+    "kind": "choice",
+    "answer": "2,437,105; 8,130,562; 5,031,284",
+    "accept": [
+     "2,437,105",
+     "8,130,562",
+     "5,031,284"
+    ],
+    "scoring": "auto",
+    "choices": [
+     "2,437,105",
+     "8,130,562",
+     "3,300,000",
+     "5,031,284"
+    ],
+    "multi": true
+   }
+  },
+  {
+   "sig": "942596bb5a01",
+   "q": "Omar wants a 10° angle. Omar marks the red dot. Is Omar right? Explain.",
+   "seen_in": "quiz-g4-standard/w26 7",
+   "why": "The key said the dot must be low, but Omar's dot is low too, on the wrong side.",
+   "mark": [
+    "No"
+   ],
+   "note": "No. The dot is at 170° on the scale that starts at 0 on his line. It must be at 10 on that scale, on the right.",
+   "full": "No. The dot is at 170° on the scale that starts at 0 on his line. It must be at 10 on that scale, on the right."
   }
  ]
 }
