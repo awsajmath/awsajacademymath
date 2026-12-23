@@ -1083,7 +1083,11 @@
     const p = ctx.dplan, st = p && p.steps[k]; if (!st || !k || askOff() || st.noAsk) return '';
     const M = ctx._ask && ctx._ask.p === p ? ctx._ask.m : (ctx._ask = { p, m: {} }).m; if (k in M) return M[k];
     const last = k === p.steps.length - 1; let t = null; try { t = taskOf(ctx, k, true); } catch (e) { t = null; }
-    if (!t || !t.slots.length || (!last && !t.eq)) return (M[k] = '');
+    if (!t || !t.slots.length || (!last && !t.eq)) {
+      // "How many 6s in 12? 2.": the step's own question first
+      const q = endOf(String(st.say))[0].match(/^([^?]{3,120}\?)(?:<\/[a-z]+>)*(?:\s|<br>)+\S/); if (!q) return (M[k] = '');
+      const d = document.createElement('div'); d.innerHTML = q[1]; return (M[k] = d.innerHTML);
+    }
     // the words up to the end of the line that asks: what comes after it would say more than the question
     let h = t.html; const i = h.indexOf('data-slot'), e = h.indexOf('<br>', i); if (e > 0) h = h.slice(0, e);
     return (M[k] = h.replace(/<span data-slot="\d+"><\/span>/g, '<b class="dm-q">?</b>'));
@@ -1361,7 +1365,22 @@
     // Tim (11 Dec, later): plain Class echo wording, no rhymes; a rhyme argument is ignored
     echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
     b: x => `<b>${x}</b>`,
-    end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
+    // a check ("15 − 6 = 9") is not a reason: it is said as what the numbers mean (parts and whole, equal groups)
+    reason: x => { const t = String(x); let m;
+      if ((m = t.match(/^Check: (.+?) − (.+?) = (.+?)\.$/))) return `${m[2]} and ${m[3]} are the 2 parts. ${m[1]} is the whole.`;
+      if ((m = t.match(/^Check: ([^+]+?) \+ ([^+]+?) = (.+?)\.$/))) return `${m[3]} is the whole. ${m[1]} and ${m[2]} are its 2 parts. Take one part away and the other is left.`;
+      if ((m = t.match(/^Check: ([^×+]+?) × ([^×+]+?)(?: \+ ([^×+]+?))? = ([^=]+?)(?:, and (.+?)(?: \+ (.+?) = .+?| more (?:make|is) .+?))?\.$/))) { const r = m[3] || m[6] || m[5], n = m[3] ? '' : ` make ${m[4]}`;
+        return r ? `${m[1]} equal groups of ${m[2]}${n || ' fit'}. The ${r} left ${r === '1' ? 'is' : 'are'} too few to share.` : `${m[1]} equal groups of ${m[2]} make ${m[4]}, with none left over.`; }
+      return t; },
+    // why a sum worked out place by place is right: an exchange keeps the number the same; no exchange, like goes with like
+    placeWhy: (op, L) => { const T = L.map(v => String(v).replace(/,/g, '')); if (T.some(v => !/^\d+(\.\d+)?$/.test(v))) return '';
+      const N = { '-3': 'thousandth', '-2': 'hundredth', '-1': 'tenth', 0: 'one', 1: 'ten', 2: 'hundred', 3: 'thousand', 4: 'ten thousand', 5: 'hundred thousand', 6: 'million', 7: 'ten million' }, F = Math.max(...T.map(v => (v.split('.')[1] || '').length)), I = Math.max(...T.map(v => v.split('.')[0].length));
+      const dg = (v, p) => { const [i, d = ''] = v.split('.'); return p < 0 ? +(d[-p - 1] || 0) : +(i[i.length - 1 - p] || 0); }; if (F > 3 || I > 7) return ''; let c = 0;
+      for (let p = -F; p < I; p++) { const s = op === '+' ? T.reduce((x, v) => x + dg(v, p), 0) : dg(T[0], p) - dg(T[1], p);
+        if (op === '+' ? s > 9 : s < 0) return op === '+' ? `10 ${N[p]}s and 1 ${N[p + 1]} are the same amount. So the exchange does not change the total.` : `1 ${N[p + 1]} and 10 ${N[p]}s are the same amount. So the exchange does not change ${L[0]}.`; c += s; }
+      const P = []; for (let p = -F; p < I; p++) if (T.every(v => dg(v, p))) P.push(N[p] + 's'); if (!P.length) return '';
+      const both = P.slice(0, 2).map(w => op === '+' ? `${w} to ${w}` : `${w} from ${w}`).join(', and '); return `Same places go together: ${op === '+' ? 'add' : 'take'} ${both}.`; },
+    end: (why, echo, rhyme) => (why ? EQ.why(EQ.reason(why)) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
   };
 
   /* ---------------- fraction parts (Tim 14 Dec: "show each part and how they join", 3/8 + 4/8): the problem's own

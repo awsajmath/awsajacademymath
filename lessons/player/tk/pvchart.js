@@ -814,7 +814,7 @@
       return { kind: 'change', v: V, eq: done => `${E.g(V)}${E.op(n > 0 ? '+' : '-')}${E.g(numTxt(k * Math.pow(10, p)))}${EQOP}${E.a(Rt, done)}`, steps: [
         { say: ch.seq ? `The numbers go ${n > 0 ? 'up' : 'down'} by ${numTxt(Math.pow(10, p))}.<br>Start at ${Y1(V)}. Look at the ${pl(p)}: ${d}.` : `Show ${Y1(V)}.<br>Look at the ${pl(p)}: ${d}.`, lit: [p], open: 'all' },
         { say: mid, lit: cross ? [p + 1, p].filter(x => x <= 6) : [p], v: Rt, open: cross ? 'all' : 'all', hideNew: true },
-        { say: `${k > 1 || ch.by == null ? '' : ''}${ch.seq ? 'The next number is' : 'The number is now'} ${A1(Rt)}.` + E.end(`${V} ${n > 0 ? '+' : '−'} ${numTxt(k * Math.pow(10, p))} = ${Rt}.`, `${numTxt(k * Math.pow(10, p))} ${n > 0 ? 'more' : 'less'} than ${V} is ${B(Rt)}.`), v: Rt, lit: [], open: 'all', blue: cross ? 'all' : [p] }] };
+        { say: `${k > 1 || ch.by == null ? '' : ''}${ch.seq ? 'The next number is' : 'The number is now'} ${A1(Rt)}.` + E.end(cross ? (n > 0 ? `10 ${pl(p)} are the same amount as 1 ${n1(p + 1)}. So the next place changes too.` : `1 ${n1(p + 1)} is the same amount as 10 ${pl(p)}. So the next place changes too.`) : `We ${n > 0 ? 'added' : 'took away'} only ${pl(p)}. So only the ${pl(p)} digit changes.`, `${numTxt(k * Math.pow(10, p))} ${n > 0 ? 'more' : 'less'} than ${V} is ${B(Rt)}.`), v: Rt, lit: [], open: 'all', blue: cross ? 'all' : [p] }] };
     }
 
     /* ---- × and ÷ by 10, 100, 1,000 */
@@ -1295,9 +1295,7 @@
       steps.push({ say: `Put in ${SP('y', fr(Bt))}: ${ways(b)}.`, run: S => { places.forEach(q => { S.n[q] += dig(b, q); }); } });
       places.forEach(q => { n[q] += dig(b, q); });
       ups.forEach(q => { if (q < hi && n[q] >= 10) { n[q] -= 10; n[q + 1] += 1; ex1.push(q); } });
-      const ch = ex1.map(q => `10 ${nm(q, 10)} make 1 ${nm(q + 1, 1)}`);
-      if (ex1.length) steps.push({ say: `${ch.length > 2 ? 'Exchange every 10 for 1 in the next place' : ch.join('.<br>')}.${ch.length > 2 ? '<br>Start with the smallest place.' : '<br>Exchange.'}`,
-        run: S => { ex1.forEach(q => { S.n[q] -= 10; S.n[q + 1] += 1; }); } });
+      ex1.forEach((q, i) => steps.push({ say: `${i ? 'Now ' : ''}10 ${nm(q, 10)} make 1 ${nm(q + 1, 1)}.<br>Exchange 10 for 1.`, run: S => { S.n[q] -= 10; S.n[q + 1] += 1; } }));
     } else {
       // break first, then take away (column by column, the smallest place first)
       const br = []; let why = '';
@@ -1305,17 +1303,15 @@
         if (!why) why = `${n[q] ? `Only ${n[q]}` : 'No'} ${nm(q, n[q])}: not enough to take away ${want}.`;
         let k = q + 1; while (k <= hi && !n[k]) k++; if (k > hi) return null;
         for (let j = k; j > q; j--) { n[j] -= 1; n[j - 1] += 10; br.push(j); } }
-      const ch = br.map(j => `break 1 ${nm(j, 1)} into 10 ${nm(j - 1, 10)}`);
-      if (br.length) steps.push({ say: `${why}<br>${(ch.length > 2 ? 'break 1 into 10 in the next place, again and again' : ch.join(', then ')).replace(/^b/, 'B')}.`,
-        run: S => { br.forEach(j => { S.n[j] -= 1; S.n[j - 1] += 10; }); } });
+      br.forEach((j, i) => steps.push({ say: `${i ? 'Next: b' : why + '<br>B'}reak 1 ${nm(j, 1)} into 10 ${nm(j - 1, 10)}.`, run: S => { S.n[j] -= 1; S.n[j - 1] += 10; } }));
       steps.push({ say: `Take away ${SP('o', fr(Bt))}: ${ways(b)}.`, run: S => { places.forEach(q => { S.n[q] -= dig(b, q); }); } });
     }
     if (cols.some(q => n[q] > MAX)) return null;
     const B = E.b, sum = `${fr(At)} ${pl ? '+' : '−'} ${fr(Bt)} = ${ex.miss ? fr(Rt) : SP('a', fr(Rt))}`, M = ex.miss, mt = M && M.map((x, i) => i === 1 ? (x === '+' ? '+' : '−') : x == null ? SP('a', Rt) : tx(x));
-    const end = E.end(pl ? `Check: ${fr(Rt)} − ${fr(Bt)} = ${fr(At)}.` : `Check: ${fr(Rt)} + ${fr(Bt)} = ${fr(At)}.`,
+    const end = E.end((!F && E.placeWhy(ex.op, [At, Bt])) || (pl ? `Check: ${fr(Rt)} − ${fr(Bt)} = ${fr(At)}.` : `Check: ${fr(Rt)} + ${fr(Bt)} = ${fr(At)}.`),
       U != null ? `${At} ${pl ? 'and' : 'take away'} ${Bt} is ${B(Rt)}.` : F ? `${ways(r)} is ${B(H + ' hundredths')}.` : pl ? `${At} plus ${Bt} is ${B(Rt)}.` : `${At} take away ${Bt} is ${B(Rt)}.`);
     steps.push({ say: `Read the chart: ${ways(r)}.<br>${U != null ? `That is ${un(r)}. ` : F ? `That is ${H} hundredths. ` : ''}${M ? `So ${mt[0]} ${mt[1]} ${mt[2]} = ${mt[3]}` : `So ${sum}`}.${end}`, run: S => { S.n = {}; cols.forEach(q => { S.n[q] = dig(r, q); }); S.rev.n = true; S.blank = {}; cols.forEach(q => { if (q > Math.max(0, topP(r))) S.blank[q] = true; else S.rev['d' + q] = true; }); } });
-    if (steps.length < 2 || steps.length > 6) return null;
+    if (steps.length < 2 || steps.length > 12) return null;
     const g = x => F ? `<span class="eq-g">${fr(x)}</span>` : E.g(x), eqM = M && (done => `${M[0] == null ? E.a(Rt, done) : E.g(tx(M[0]))}${E.op(M[1])}${M[2] == null ? E.a(Rt, done) : E.g(tx(M[2]))}${EQOP}${E.g(tx(M[3]))}`);
     const eqU = U != null && (done => `${E.g(Math.round(a / Math.pow(10, U)))}<span class="eq-w">${plural(U)}</span>${E.op(ex.op)}${E.g(Math.round(b / Math.pow(10, U)))}<span class="eq-w">${plural(U)}</span>${EQOP}${E.a(String(H), done)}<span class="eq-w">${plural(U)}</span>`);
     return { eq: eqM || eqU || (done => `${g(At)}${E.op(ex.op)}${g(Bt)}${EQOP}${F && done ? `<span class="eq-a">${fr(Rt)}</span>` : E.a(Rt, done)}`), steps, pm: 1 };
@@ -1385,8 +1381,8 @@
       if (near(q, 0)) return null;
       const f = `${numTxt(a)} ÷ ${b} = ${A1(numTxt(q))}${r ? ` r ${A1(r)}` : ''}`;
       S1(`Each ${G} has ${join(val(q))}.<br>So ${f}.` + E.end(`Check: ${b} × ${numTxt(q)}${r ? ` + ${r}` : ''} = ${numTxt(a)}.`, `${numTxt(a)} shared by ${b} is ${B(numTxt(q))}${r ? `, ${B(r)} left` : ''}.`), [], { left: r, ans: numTxt(q), rem: r });
-      // more than 7 steps: an exchange and the sharing after it are one step
-      for (let i = 1; sc.length > 7 && i < sc.length - 1; i++) if (/^Exchange|not enough/.test(sc[i].say) && /^Share/.test(sc[i + 1].say)) { sc[i + 1].say = sc[i].say.replace(/<br>Now there are[^.]*\./, '') + '<br>' + sc[i + 1].say.replace(/<br>.*$/, ''); sc.splice(i, 1); }
+      // very long shares only: an exchange and the sharing after it are one step
+      for (let i = 1; sc.length > 14 && i < sc.length - 1; i++) if (/^Exchange|not enough/.test(sc[i].say) && /^Share/.test(sc[i + 1].say)) { sc[i + 1].say = sc[i].say.replace(/<br>Now there are[^.]*\./, '') + '<br>' + sc[i + 1].say.replace(/<br>.*$/, ''); sc.splice(i, 1); }
     } else {
       for (let g = 0; g < b; g++) ps.forEach(p => { for (let k = 0; k < dAt(a, p); k++) mk(p, g); });
       S1(`Make ${Y1(b)} ${G}s of ${Y1(numTxt(a))}.<br>${join(val(a))} in each ${G}.`, []);

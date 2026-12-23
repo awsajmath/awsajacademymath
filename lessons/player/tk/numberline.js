@@ -883,7 +883,7 @@
       } else if (T.kind === 'share') {
         const none = J0.map(j => Object.assign({}, j, { t: '' })); add(`Go from 0 to ${Yy(F(T.end))} in ${Yy(n)} equal jumps.`, V(0, { quiet: 1, hi: { 0: C_Y, [T.end]: C_Y } }));
         add('Make each jump the same size.', V(n, { quiet: 1, J: none, hi: { 0: C_Y, [T.end]: C_Y } }));
-        fin(`Each jump is ${Aa(s)}.` + (E ? ` So ${eqn(Aa(F(E.val)))}.` : ''), `Check: ${L.join(', ')}. ${n} jumps of ${s} make ${F(T.end)}.`, `${n} equal jumps make ${F(T.end)}. Each jump is ${Bb(s)}.`, V(n, { J: J0.map(j => Object.assign({}, j, { t: s, c: C_A })), hi: { 0: C_Y, [T.end]: C_Y }, lb: 1 }));
+        fin(`Each jump is ${Aa(s)}.` + (E ? ` So ${eqn(Aa(F(E.val)))}.` : ''), `All ${n} jumps are the same size and land on ${F(T.end)}.`, `${n} equal jumps make ${F(T.end)}. Each jump is ${Bb(s)}.`, V(n, { J: J0.map(j => Object.assign({}, j, { t: s, c: C_A })), hi: { 0: C_Y, [T.end]: C_Y }, lb: 1 }));
       } else {
         add(`How many jumps of ${SP('o', s)} make ${Yy(F(all))}? Start at 0.`, V(0, { hi: { 0: C_Y, [all]: C_Y } }));
         if (n > 1) add(`Jump on ${SP('o', s)}.`, V(1, { hi: { 0: C_Y, [all]: C_Y } }));
